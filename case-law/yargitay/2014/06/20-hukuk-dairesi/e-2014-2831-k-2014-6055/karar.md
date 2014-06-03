@@ -1,0 +1,13 @@
+20. Hukuk Dairesi 2014/2831 E. , 2014/6055 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki davanın yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı ... Yönetimi vekili ve müdahil Hazine vekili tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+...İli, ... İlçesi, ... Köyü 1 parsel sayılı 28720 m² yüzölçümlü tarla, fındık bahçesi ve iki ev niteliğindeki taşınmaz, tapuda davalılar adına kayıtlıyken 5304 sayılı Kanunun 6. maddesi ile değişik 3402 sayılı Kanunun 22. maddesinin ikinci fıkrasının (a) bendi kapsamında yapılan çalışma sonucu 101 ada 1 sayılı parsel adı altında aynı niteliğiyle 27699,81 m² yüzölçümlü olarak davalılar adına tesbit edilmiş,... Köyünde 3402 sayılı Kanunun 22/2-a maddesi gereğince yenileme çalışmalarına ilişkin ilân cetveli, 23.06.2011 - 25.07.2011 tarihleri arasında askıya çıkarılarak kesinleşmiş ve tapuya kaydedilmiştir.
+Davacı ... Yönetimi vekili, dava konusu 101 ada 1 parsel sayılı taşınmazın orman vasfında olduğunu iddia ederek, taşınmazın dava dilekçesi ekinde bildirdiği koordinatlarla sınırlandırdıkları kısmının orman vasfıyla Hazine adına tesciline, davalıların müdahalelerinin men'ine karar verilmesini talep ederek dava açmıştır.
+Hazine vekili, 05.06.2013 tarihli müdahale dilekçesi ile; çekişmeli taşınmazın orman vasfını taşıyan yerlerden olduğunu iddia ederek, taşınmazın orman vasfıyla veya 6831 sayılı Kanunun 2/B maddesi gereğince orman sınırları dışına çıkarılmışsa tarla vasfıyla Hazine adına tesciline karar verilmesi talebinde bulunmuştur.
+Mahkemece davanın reddine karar verilmiş, hüküm davacı ... Yönetimi vekili ve müdahil Hazine vekili tarfından temyiz edilmiştir.
+Dava, tapu iptali ve tescil ile müdahalenin men'i istemlerine ilişkindir.
+Çekişmeli taşınmazın bulunduğu yerde 1963 yılında yapılan genel arazi kadastrosu ve 22.08.1983 tarihinde kesinleşen orman kadastrosu bulunmaktadır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye, uzman orman bilirkişi kurulu tarafından kesinleşmiş orman tahdit haritasına dayalı olarak yöntemine uygun biçimde yapılan uygulama ve araştırmada çekişmeli taşınmazın orman tahdidi dışında kalan yerlerden olduğu anlaşıldığına, genel arazi kadastrosunda tarla, fındık bahçesi ve iki ev niteliği ile tespit gören taşınmazın halen aynı nitelikte olup çevresindeki ziraat alanları ile bütünlük oluşturduğu belirlendiğine göre yerinde görülmeyen temyiz itirazlarının reddi ile usûl ve kanuna uygun olan hükmün ONANMASINA, aşağıda yazılı onama harcının Orman Yönetimine yükletilmesine, Hazineden harç alınmasına yer olmadığına 03/06/2014 tarihinde oy birliği ile karar verildi.
