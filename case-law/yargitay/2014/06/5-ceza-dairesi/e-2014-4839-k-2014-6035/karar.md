@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2014/4839 E. , 2014/6035 K.
+
+"İçtihat Metni"Kullanmak için uyuşturucu ve uyarıcı madde satın almak suçundan sanık ...'in yapılan yargılanması sırasında; ... 1. Sulh Ceza Mahkemesiyle ... 13. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve ... 1. Sulh Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 13. Ağır Ceza Mahkemesinin 07/10/2013 gün ve 2013/287 E. 2013/371 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 03/06/2014 tarihinde oybirliğiyle karar verildi.
