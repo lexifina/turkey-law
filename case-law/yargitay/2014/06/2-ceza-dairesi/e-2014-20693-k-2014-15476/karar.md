@@ -1,0 +1,10 @@
+2. Ceza Dairesi 2014/20693 E. , 2014/15476 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Karşılıksız yararlanma
+HÜKÜM : Ceza verilmesine yer olmadığına
+
+Dosya incelenerek gereği düşünüldü:
+Elektrik sayacı olmadan harici bir hat ile kaçak elektrik kullanan sanığın eyleminin eyleminin 765 sayılı Yasanın 491/ilk, 522. maddeleri ile 5237 sayılı Yasanın 142/1-f maddeleri kapsamında bulunması karşısında, 5237 sayılı TCK.'nın 7. ve 5252 Sayılı Yasanın 9.maddeleri uyarınca yapılan değerlendirmede, dava zamanaşımı bakımından, 765 sayılı TCK'nun 491/ilk. maddesindeki hırsızlık suçu için öngörülen cezanın türü ve üst sınırına göre, aynı Yasanın 102/4 ve104/2. maddelerinde belirtilen 7 yıl 6 aylık genel dava zamanaşımının, 5237 sayılı Yasanın 66/1-e, 66/2, 67/4.maddelerine göre belirlenen dava zamanaşımından daha lehe olduğu belirlenmekle yapılan incelemede;
+Sanığa atılı ve eylemine uyan 765 sayılı TCK.nun 491/ilk. maddesindeki hırsızlık suçu için öngörülen cezanın türü ve üst sınırına göre, aynı Yasanın 102/4 ve104/2. maddelerinde belirtilen 7 yıl 6 aylık genel dava zamanaşımının, hükmün açıklanmasının geri bırakılması kararının kesinleştiği 06.04.2011 tarihi itibariyle durduğu ve sanığın denetim süresi içerisinde işlediği kasıtlı suçtan dolayı verilen hükmün kesinleşmiş olması karşısında, denetim süresi içerisindeki suçun işlendiği 16.09.2012 günü yeniden işlemeye başladığı da dikkate alınarak, açıklanmasına karar verilen hükmün 28.07.2004 olan suç tarihinden inceleme tarihine kadar geçmiş bulunması,
+Bozmayı gerektirmiş, katılan vekilinin temyiz itirazları ile bu bakımdan yerinde görülmüş olduğundan, hükmün açıklanan nedenle BOZULMASINA, bozma nedeni yeniden yargılama yapılmasını gerektirmediğinden, 5320 sayılı Yasanın 8. maddesi uyarınca halen yürürlükte bulunan, 1412 sayılı CMUK.nun 322. maddesinin verdiği yetkiye dayanılarak, sanık hakkında açılan kamu davasının, 5271 sayılı CMK.nun 223/8. maddesi gereğince zamanaşımı nedeniyle DÜŞÜRÜLMESİNE, 03.06.2014 tarihinde oybirliğiyle karar verildi.
