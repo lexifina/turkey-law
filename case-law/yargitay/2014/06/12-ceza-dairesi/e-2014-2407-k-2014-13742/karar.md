@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2014/2407 E. , 2014/13742 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Dava : Koruma Tedbirleri Nedeniyle Tazminat
+Hüküm : 2640 TLmaddi, 350 TL manevi tazminatın davalıdan alınarak davacıya verilmesine dair hükme yönelik temyiz isteminin reddine ilişkin ek karar
+
+Davacı vekilinin 25.07.2013 tarihli dilekçesi ile müvekkilinin bir suç soruşturması nedeniyle gözaltında kaldığını, yapılan yargılama sonunda üzerine atılı suçtan beraatine hükmedildiğini belirterek CMK’nın 141. ve devamı maddeleri gereğince maddi ve manevi tazminat istemine ilişkin açılan davanın kısmen kabulüne ilişkin hükme yönelik temyiz isteminin reddine ilişkin ek karar davalı vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+HUMK’un 427. maddesi nazara alındığında temyizin kapsamı ve hükmolunan tazminat miktarına göre kararın kesin olmaması karşısında davalı vekilinin temyiz isteğinin reddine ilişkin 08.10.2013 tarihli ek karar kaldırılarak yapılan incelemede;
+Yapılan incelemeye, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, davalı vekilinin yerinde görülmeyen sair temyiz itirazlarının reddine, ancak;
+29/05/1957 tarih ve 4-16 sayılı Yargıtay İçtihadı Birleştirme Kararında belirtildiği üzere, ait olduğu davada hüküm altına alınması gereken vekalet ücreti, yargılama giderleri kapsamında olup bu hak asıl davadan bağımsız olarak dava konusu yapılamayacağından ceza davasında ödenmeyen vekalet ücretinin, maddi tazminat kapsamına dahil edilemeyeceği gözetilmeden, davacı lehine beraat kararının verildiği tarihte geçerli Avukatlık Asgari Ücret tarifesi gereğince, hükmedilmesi gereken vekalet ücretinin maddi tazminat hesabına dahil edilmesi suretiyle fazla tayini,
+Kanuna aykırı olup, hükmün bu nedenle 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılamayı gerektirmeyen bu konuda, aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden hüküm fıkrasının maddi tazminata ilişkin 1 numaralı bendinin çıkarılması suretiyle sair yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 04.06.2014 tarihinde oybirliğiyle karar verildi.
