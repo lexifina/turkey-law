@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2014/9496 E. , 2014/7798 K.
+
+"İçtihat Metni"MAHKEMESİ :SULH HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kullanım kadastrosu sırasında ... Köyü çalışma alanında bulunan 1427 parsel sayılı 2.650 metrekare yüzölçümündeki taşınmaz, beyanlar hanesine 6831 sayılı Yasa'nın 2/B maddesi uyarınca Hazine adına orman sınırları dışına çıkarıldığı ve ... kızı ... 'ın kullanımında olduğu şerhi verilerek tarla niteliği ile Hazine adına tespit ve tescil edilmiş, bilahare çekişmeli taşınmaz güncellemeye tabi tutulmuştur. Davacı ..., tespit tutanağında ve tapu kaydında baba adının yanlış yazıldığını belirterek düzeltilmesi istemi ile dava açmıştır. Mahkemece yapılan yargılama sonunda davanın kabulüne, 1427 parsel sayılı taşınmazın beyanlar hanesindeki "... kızı ... tarafından kullanılmaktadır." şeklindeki ibarenin "... kızı ... tarafından kullanılmaktadır." şeklinde tashihine karar verilmiş; hüküm, davalı ... Müdürlüğü vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, Tapu Sicil Müdürlüğü harçtan muaf olduğundan harç alınmasına yer olmadığına, 04.06.2014 gününde oybirliği ile karar verildi.
