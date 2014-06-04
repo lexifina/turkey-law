@@ -1,0 +1,8 @@
+11. Hukuk Dairesi 2014/2178 E. , 2014/10480 K.
+
+"İçtihat Metni"
+MAHKEMESİ :SULH HUKUK MAHKEMESİ
+
+Sulh Hukuk Mahkemesi’nce verilen 12.09.2013 tarih ve 2013/75-2013/75 sayılı kararın Yargıtayca incelenmesi tevdi mahalli tayini talep eden vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki tüm belgeler elektronik ortamda okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Talep, tevdi mahalli tayini istemine ilişkindir. Mahkemece yazılı gerekçe ile tevdi mahalli tayini talebinin reddine karar verilmiştir. Tevdi mahalli tayini istemine ilişkin kararlar, 1086 Sayılı HUMK'nın yürürlükte bulunduğu tarihte, geçici nitelikte olup işin esasını çözümleyen kararlardan olmadığından temyizi kabil değildir. Her ne kadar 6100 sayılı HMK'da, tevdi mahalli tayini isteminin çekişmesiz yargı kapsamına alınması nedeniyle, bu kararlara karşı istinaf yoluna gidilebilecekse de, aynı Yasa'nın geçici 3. maddesi gereğince Bölge Adliye Mahkemeleri göreve başlayıncaya kadar 1086 Sayılı HUMK'nın temyize ilişkin 427.- 454. madde hükümlerinin uygulanmaya devam edilecek olmasına göre, mahkemece tevdi mahalli tayini isteminin reddine dair verilen karar temyizi kabil bulunmadığından tevdi mahalli tayini talep eden .... Bankası A.Ş. vekilinin temyiz isteminin reddine karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, tevdi mahalli tayini talep eden Türkiye İş Bankası A.Ş. vekilinin temyiz isteminin REDDİNE, aşağıda yazılı bakiye 00,90 TL temyiz ilam harcının temyiz eden tevdi mahalli tayini talep edenden alınmasına, 04/06/2014 tarihinde oybirliğiyle karar verildi.
