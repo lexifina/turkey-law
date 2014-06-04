@@ -1,0 +1,16 @@
+15. Hukuk Dairesi 2013/5303 E. , 2014/3815 K.
+
+"İçtihat Metni"
+
+Davacı-birleşen dosya davalısı ... ile davalı-birleşen dosya davacısı ... arasındaki davadan dolayı Bodrum 2. Asliye Hukuk Hakimliğince verilen 02.05.2013 gün ve 2009/109-2013/184 sayılı hükmün Yargıtayca incelenmesi davalı bir.dosya davacısı vekili tarafından istenilmekle dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+
+- K A R A R -
+
+Mahalli mahkemesince verilen kararın temyiz edildiğinden bahisle dosya Dairemize gönderilmişse de, temyiz incelemesinin yapılabilmesi için;
+Davalı birleşen dosya davacısı tarafça sunulan temyiz dilekçesi içeriğinden hem davacı tarafından açılan asıl ve birleşen davada verilen kısmen kabul kararının hem de davalı tarafından açılan birleşen davada verilen ret kararının temyiz edildiği anlaşılmaktadır. Temyiz eden tarafça, asıl ve birleşen davanın kısmen kabulüne yönelik kararın temyiz incelemesinin yapılabilmesi için yatırılması gereken maktu temyiz başvuru harcı ile nisbi temyiz karar harcı yatırılmışsa da, alınması gereken nisbi temyiz karar harcının hatalı olarak eksik tahsil edildiği, ayrıca birleşen dosya için başvuru harcı alınmadığı, diğer birleşen dosyada verilen ret kararına yönelik temyiz incelemesinin yapılabilmesi için yatırılması gereken 119,00 TL maktu temyiz başvuru harcı ile 24,30 TL maktu temyiz karar harcının ise hiç yatırılmadığı görülmektedir.
+01.01.2013 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 69 Seri Numaralı Harçlar Kanunu Genel Tebliği uyarınca nisbi temyiz karar harcının oranı %068,31 olarak belirlenmiştir. Davalı birleşen dosya davacısı tarafından karar 12.07.2013 tarihinde temyiz edildiğinden, hesaplanacak nisbi temyiz karar harcının bu oran üzerinden hesaplanması zorunludur. 492 sayılı Harçlar Kanunu'nun 16, 30 ve 32. maddeleri uyarınca temyiz incelemesinin yapılabilmesi için davalı tarafça asıl dava yönünden TL'nin %068,31'inin ¼’ünün, birleşen dava yönünden ise 10.721,55 TL’nin %068,31’inin ¼’ünün yatırılması zorunludur. Bu miktar, asıl dava için 341,55 TL, birleşen dava için 183,09 TL olmak üzere toplam 524,64 TL olmasına rağmen 400,00 TL yatırıldığından, davalı birleşen dosya davacısınca asıl ve birleşen davada verilen kabul kararının temyiz incelemesinin yapılabilmesi için yatırılması gereken nisbi peşin temyiz karar harcının 124,64 TL eksik yatırıldığı anlaşılmaktadır.
+Harçlar Kanunu'nun 32. maddesi uyarınca eksik yatırılan harçlar ikmal edilmeden temyiz incelemesi yapılamayacağından, davacı birleşen dosya davalısı tarafından yatırılmayan birleşen dosyaların kısmen kabulüne ve reddine ilişkin kararlarının temyiz incelemesinin yapılabilmesi için yatırılması gerekli 119,00 TL maktu temyiz başvuru harcı, 24,30 TL maktu temyiz karar harcı ile 119,00 TL maktu temyiz başvuru harcı ve 124,64 TL
+./..
+
+eksik alınan nisbi temyiz karar harcı olmak üzere toplam 386,94 TL harcın 6100 sayılı HMK'nın geçici 3. maddesi yollamasıyla 1086 sayılı HUMK'nın 434/III. maddesinde gösterilen prosedürün uygulanması suretiyle ikmalinin sağlanması, sonrasında dosyanın temyiz incelemesinin yapılması için Dairemize gönderilmek üzere mahalline geri çevrilmesi gerekmiştir.
+SONUÇ:Yukarıda açıklanan nedenle dosyanın mahalline GERİ ÇEVRİLMESİNE, 04.06.2014 gününde oybirliğiyle karar verildi.
