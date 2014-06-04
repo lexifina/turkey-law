@@ -1,0 +1,14 @@
+12. Ceza Dairesi 2014/8825 E. , 2014/13718 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç :Taksirle Öldürme
+Hüküm :TCK'nın 85/1, 62, 50/4, 52/2-4. maddeleri gereğince mahkûmiyet
+
+Taksirle öldürme suçundan sanığın mahkûmiyetine ilişkin hüküm, sanık müdafii ve mahalli Cumhuriyet savcısı tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Gerekçeli karar başlığında CMK’nın 232/2-c maddesi uyarınca suçun işlendiği zaman diliminin gösterilmemesi mahallinde tamamlanabilir eksiklik olarak kabul edilmiştir.
+Bozma ilâmına uyularak yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, mahalli Cumhuriyet savcısının sair nedenlere; sanık müdafinin süre tutum dilekçesinde belirttiği, bir nedene dayanmayan temyiz itirazlarının reddine, ancak;
+1- Sanık hakkında hükmolunan 2 yıl 6 ay hapis cezasının, seçenek yaptırım olarak adli para cezasına çevrilmesi esnasında TCK'nın 50/1-a maddesinin gösterilmemesi suretiyle 5271 sayılı CMK'nın 232/6. maddesine aykırı davranılması,
+2- Sanık hakkında tayin olunan hapis cezasının adli para cezasına çevrilmesi esnasında bir yılın 365 gün yerine, 360 gün olarak kabulüyle, adli para cezasının belirlenmesine esas tam gün sayısının 910 gün yerine, 900 gün olarak ve netice adli para cezası miktarının 18.200,00 TL yerine, 18.000,00 TL olarak belirlenmesi suretiyle sanığa eksik ceza tayin edilmesi,
+3- Sanık hakkında tayin olunan adli para cezasının taksitlendirilmesinde taksit aralığının gösterilmemesi suretiyle TCK'nın 52/4. maddesine aykırı hareket edilmesi,
+4- Sanığın sürücü belgesinin geri alınmasına karar verilirken uygulanan kanun maddesinin gösterilmemesi suretiyle 5271 sayılı CMK'nın 232/6 maddesine aykırı davranılması,
+Kanuna aykırı olup, hükmün bu nedenlerle 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılamayı gerektirmeyen bu konularda, aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden hüküm fıkrasının 3. paragrafında yer alan “gereğince 900 GÜN ADLİ PARA CEZASI İLE CEZALANDIRILMASINA” ibaresinin hükümden çıkarılarak yerine “yollamasıyla TCK'nın 50/1-a maddesi gereğince adli para cezasına çevrilmesine; TCK'nın 52/3. maddesi gereğince adli para cezasının belirlenmesine esas tam gün sayısının 910 tam gün olarak belirlenmesine” ibaresinin eklenmesine, hükmün 4. paragrafında yer alan “18.00-TL” ibaresinin çıkarılarak yerine “18.200,00 TL” ibaresinin eklenmesine, hükmün 5. paragrafında yer alan “24 eşit” ibaresinden önce gelmek üzere “aylık” ibaresinin eklenmesine, hükmün 7. paragrafının başına “TCK'nın 53/6. maddesi gereğince” ibaresinin eklenmesi suretiyle sair yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 04.06.2014 tarihinde oybirliğiyle karar verildi.
