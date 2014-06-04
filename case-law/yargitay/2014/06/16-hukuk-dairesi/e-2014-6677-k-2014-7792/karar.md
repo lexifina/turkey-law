@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2014/6677 E. , 2014/7792 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+... ı Köyü çalışma alanında bulunan 444 parsel sayılı 25.900 metrekare yüzölçümündeki taşınmaz mahkeme ilamı nedeniyle 6831 sayılı Yasa'nın 2/B maddesi uyarınca orman sınırları dışına çıkarılan yerlerden olduğundan tarla niteliği ile davalı Hazine adına tescil edilmiştir. Davacılar ... ve ..., tapu kaydının şerhler bölümüne adlarına kullanıcı şerhi verilmesi istemi ile dava açmışlardır. Mahkemece yargılama sonunda davanın kabulüne, 444 parsel sayılı 25.900 m2 tarla niteliğindeki 6831 sayılı Kanun'un 2/B maddesi gereğince Hazine adına orman sınırı dışına çıkarılan taşınmazın beyanlar hanesine; "... oğlu ..., ... oğlu ... ve ... oğlu ... bu taşınmazı eşit olarak kullanmaktadırlar" ibaresinin yazılarak tapuya bu şekilde tesciline karar verilmiş; hüküm, davalı Hazine vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, 04.06.2014 gününde oybirliği ile karar verildi.
