@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2013/18644 E. , 2014/13873 K.
+
+"İçtihat Metni"
+SGK Başkanlığı adına Av. ... ile ...Elk.Bobinaj San. ve Tic.Ltd.Şti. adına Av. ... aralarındaki dava hakkında .... Asliye Hukuk (İş) Mahkemesinden verilen 05.03.2013 günlü ve 2011/131 esas ve 2013/75 karar sayılı hükmün temyizen incelenmesi davacı avukatı tarafından istenilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+....San ve Tic.Paz.Ltd.Şti. ile ... Elk.Bobinaj San. ve Tic.Ltd.Şti.'nin aynı tüzel kişi olup olmadığının (Unvan değişikliğine gidilip gidilmediği) ilgili ticaret sicil memurluğundan araştırılarak, farklı tüzel kişilerse, davalı vekili olduğunu söyleyen avukattan vekaletname celbedilerek, vekaletname ibraz edilemiyorsa, gerekçeli karar davalı şirkete yöntemince tebliğ edilerek, temyiz süresinin geçmesi beklendikten sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, bu eksiklik giderilip dosya geldikten sonra temyiz itirazlarının incelenmesine, 04.06.2014 gününde oybirliğiyle karar verildi.
