@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2014/8390 E. , 2014/7741 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında çalışma alanında bulunan 186 ada 21 parsel sayılı 1.017,98 metrekare yüzölçümündeki taşınmaz kazandırıcı zamanaşımı zilyetliği nedeniyle davalı ... adına tespit edilmiştir. Davacı ..., kazandırıcı zamanaşımı zilyetliğine dayanarak çekişmeli taşınmazın bir bölümünün tapu kaydının iptali ile adına tescili istemiyle dava açmıştır. Mahkemece yapılan yargılama sonunda davanın kısmen kabulüne, çekişmeli taşınmazın fen bilirkişi raporunda (C) harfi ile gösterilen 869,49 metrekare yüzölçümündeki bölümünün tespitinin iptali ile davacı adına tapuya tesciline, geriye kalan ve fen bilirkişi raporunda (A) harfi ile gösterilen 148,49 metrekare yüzölçümündeki bölümün davalı adına tapuya tesciline karar verilmiş; hüküm, davalı ... vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına ve davalının temyize konu bölüm üzerinde zilyetliği bulunmadığına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, temyiz karar harcı peşin yatırıldığından harç alınmasına yer olmadığına, 04.06.2014 gününde oybirliğiyle karar verildi.
