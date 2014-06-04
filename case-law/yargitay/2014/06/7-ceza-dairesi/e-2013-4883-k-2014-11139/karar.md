@@ -1,0 +1,11 @@
+7. Ceza Dairesi 2013/4883 E. , 2014/11139 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Marka hakkına tecavüz
+HÜKÜM : Hükümlülük ve müsadere
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+1-5237 sayılı TCK.nun 58 ve 5275 sayılı CGTİHK.nun 108.maddelerinde "mükerrirlere özgü infaz rejimi ve denetimli serbestlik tedbiri" uygulanmasına ilişkin düzenlemenin hapis cezasına özgü bulunduğu ve 5275 sayılı CGTİHK.nun adli para cezalarının infaz biçimini gösteren 106.maddesinde mükerrirlik ile ilgili bir düzenleme yer almadığı gözetilmeden, sanığa verilen adli para cezalarının infazında tekerrür hükümlerinin uygulanmasına karar verilmesi,
+2-Hükümden önce 01/03/2008 gün ve 26803 sayılı Resmi Gazetede yayımlanarak aynı gün yürürlüğe giren 5739 sayılı Yasanın 5. maddesi ile yapılan değişiklikle, 5237 sayılı TCK.nun 50/6. madde ve fıkrasında yer alan "yaptırım" ibaresinin "tedbir" olarak değiştirilip, 5275 sayılı Yasanın 106. maddesinin 4. ve 9. fıkralarının yeniden düzenlenip, 10. fıkrasının da yürürlükten kaldırılması karşısında, hükümde infaz yetkisini kısıtlayacak şekilde "ödenmeyen adli para cezasının hapse çevrileceğinin sanığa ihtarına" karar verilmesi,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olup, bu husus yeniden yargılama yapılmasını gerektirmediğinden 5320 sayılı Yasanın 8.maddesi uyarınca yürürlükte bulunan 1412 sayılı CMUK.nun 322.maddesi gereğince, hükmün 6 numaralı bendinde yer alan "ve ödenmeyen adli para cezasının hapse çevrileceğinin sanığa ihtarına (ihtarat yapıldı)," ibaresi ile 10 numaralı bendinde yer alan "Sanığın Çorum 4. asliye Ceza mahkemesinin 2006/245 esas, 2007/39 karar sayılı kararının kesinleştiği 07.03.2007 tarihinden sonra iş bu suçu işlediği
+anlaşıldığından cezasını 5237 sayılı TCK'nın 58/7. maddesi uyarınca mükerrirlere özgü infaz rejimine göre çekmesine, cezanın infazından sonra denetimli serbestlik tedbiri uygulanmasına," ibaresinin hükümden çıkarılması ve diğer hususların aynen bırakılması suretiyle hükmün DÜZELTİLEREK ONANMASINA, 04.06.2014 tarihinde oybirliğiyle karar verildi.
