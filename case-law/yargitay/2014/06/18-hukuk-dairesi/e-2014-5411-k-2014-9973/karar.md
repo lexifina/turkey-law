@@ -1,0 +1,9 @@
+(Kapatılan) 18. Hukuk Dairesi 2014/5411 E. , 2014/9973 K.
+
+"İçtihat Metni" MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Dava dilekçesinde, Kamulaştırma Yasasının 4650 Sayılı Yasayla değişik hükümleri uyarınca, kamulaştırma bedelinin tespiti ve taşınmaz malın idare adına tescili istenilmiştir. Mahkemece davanın kabulüne karar verilmiş, hüküm davacı vekili tarafından temyiz edilmiştir.
+Y A R G I T A Y K A R A R I
+1-Davalılar ..., ..., ... ve ...'a mahkemenin gerekçeli kararı ve davacı vekilinin temyiz dilekçesinin adresleri farklı olmasına rağmen "aynı konutta birlikte oturan" şerhi ile davalı ...'a tebliğ edilmiş ise de adresleri farklı olan bu kişilerin tamamı ile tebligat evrakını kabul eden davalı ...'ın aynı adreste birlikte oturmaları hayatın olağan akışına uygun bulunmadığından tebligatların gerçekçi olmadığı izlenimini uyandırmaktadır. Adı geçenlerin aynı çatı altında oturup oturmadıklarının, oturmuyorlarsa tebliğe elverişli mernis adreslerine gerkçeli karar ve davacı tarafın temyiz dilekçesinin tebliği ile temyiz ve cevap sürelerinin beklenmesinden,
+2-Davalı ...'a mahkemenin gerekçeli kararının Tebligat Yasası'nın 21. maddesi gereğince tebliğ edildiği bildirilmiş ise de, tebligat mazbatasındaki adresin “adres kayıt sistemi”nde gösterilen adres ile aynı olup olmadığı belirtilmemiştir. Bu durumda tebliğ işleminin Tebligat Yasası'nın değişik 21/2.maddesinde belirtilen usule uygun olduğu düşünülemez. Öte yandan muhatabın adreste bulunmama sebebine ilişkin bir kayıt ve komşu imzası da bulunmadığından Tebligat Kanunu'nun 21/1.maddesinde belirtilen usule de uyulmamıştır. Bu nedenle yapılan tebligat usulsüz olup mahkemece gerekçeli kararın adı geçen davalıya yöntemine uygun tebliği ile temyiz ve cevap sürelerinin beklenmesinden,
+Sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 05.06.2014 gününde oybirliğiyle karar verildi.
