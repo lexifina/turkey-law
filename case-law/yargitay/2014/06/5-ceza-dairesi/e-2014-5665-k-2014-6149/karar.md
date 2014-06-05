@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2014/5665 E. , 2014/6149 K.
+
+"İçtihat Metni"Hükümlünün yanlış hesaplanan müddetname nedeni ile eksik kalan infaz süresinin açık ceza infaz kurumunda çektirilmesi ile ilgili olarak yapılan yargılama sonunda, ... 1. İnfaz Hakimliğiyle ... 1. Çocuk Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine ve ... 1. Çocuk Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 1. İnfaz Hakimliğinin 31/12/2013 gün ve 2013/2237 E. 2013/2282 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 05/06/2014 tarihinde oybirliğiyle karar verildi.
