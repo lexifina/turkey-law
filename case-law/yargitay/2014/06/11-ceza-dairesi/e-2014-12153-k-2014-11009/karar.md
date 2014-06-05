@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2014/12153 E. , 2014/11009 K.
+
+"İçtihat Metni"Tebliğname No : KYB - 2014/148615
+
+Adalet Bakanlığı Ceza İşleri Genel Müdürlüğünün 09.04.2014 gün ve 2013-7070/25215 sayılı kanun yararına bozma istemine atfen Yargıtay Cumhuriyet Başsavcılığınca düzenlenen 05.05.2014 gün ve 2014/148615 sayılı ihbarnamesi ile;
+Ticareti usulüne aykırı terk etmek suçundan sanık Ö.. G..'un, 2004 sayılı İcra ve İflas Kanunu’nun 337/a maddesi gereğince 3 ay hapis cezası ile cezalandırılmasına dair, Antalya 5. İcra Ceza Mahkemesinin 28/04/2009 tarihli ve 2008/547 esas, 2009/828 sayılı kararını kapsayan dosyanın incelenmesinde;
+Dosya kapsamına göre, Anayasanın 36. ve Avrupa insan Hakları Sözleşmesinin 6.maddelerinde belirtilen adil yargılanma hakkı gözönünde bulundurularak, ticareti terk suçlarında duruşma davetiyesinin sanığın terk ettiği ileri sürülen adresine 7201 sayılı Tebligat Kanunu'nun 35. maddesine göre yapılan tebligat geçersiz olup, bu durumun sanığın savunma hakkının kısıtlanması sonucunu doğuracağı gözetilmeden yazılı şekilde karar verilmesinde isabet görülmediğinden bahisle 5271 sayılı Ceza Muhakemesi Kanunu’nun 309. maddesi uyarınca, anılan kararın bozulması istenilmiş olmakla, Dairemize gönderilen dosya incelenerek gereği görüşüldü:
+İncelenen dosya içeriğine göre, ihbarnamedeki düşünce yerinde görüldüğünden, Antalya 5. İcra Ceza Mahkemesinin 28.04.2009 gün, 2009/547 Esas ve 2009/828 sayılı kararının 5271 sayılı CMK’nun 309. maddesi uyarınca BOZULMASINA, müteakip işlemlerin mahallinde takdir ve ifasına, dosyanın Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 05.06.2014 gününde oybirliğiyle karar verildi.
