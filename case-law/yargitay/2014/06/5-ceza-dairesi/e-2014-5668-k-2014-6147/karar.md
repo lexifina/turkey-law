@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2014/5668 E. , 2014/6147 K.
+
+"İçtihat Metni"677 sayılı Yasaya muhalefet etmek suçundan sanık ...'nın yapılan yargılanması sırasında; ... 3. Ağır Ceza Mahkemesiyle ... 13. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve ... 3. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 13. Asliye Ceza Mahkemesinin 05/12/2013 gün ve 2013/739 E. 2013/801 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 05/06/2014 tarihinde oybirliğiyle karar verildi.
