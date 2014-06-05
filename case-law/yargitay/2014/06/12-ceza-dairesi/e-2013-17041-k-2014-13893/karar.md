@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2013/17041 E. , 2014/13893 K.
+
+"İçtihat Metni"Mahkemesi :Sulh Ceza Mahkemesi
+Suç : Trafik güvenliğini tehlikeye sokma
+Hüküm : TCK'nın 179/2, 62/1, 50/1-a-e, 52/1-2-3-4, 63. maddeleri gereğince mahkumiyet
+
+Trafik güvenliğini tehlikeye sokma suçundan sanığın mahkumiyetine ilişkin hüküm, mahalli Cumhuriyet savcısı tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, mahalli Cumhuriyet savcısının sair temyiz itirazlarının reddine, ancak;
+Sanık hakkında temel ceza belirlenirken TCK'nın 179/3. maddesinin gösterilmeyerek, CMK'nın 232/6. maddesine aykırı davranılması ve TCK'nın 50/1-e maddesi uyarınca, ehliyet ve ruhsatla veya meslek ve sanatın yerine getirilmesi ile bağlantılı bir suçun işlenmesi halinde kısa süreli hapis cezasının yerine böyle bir önleme başvurulabileği, işlenen suçun, yapılan meslek ve sanatla ilgili olmaması veya ruhsat yada ehliyeti gerektiren bir suç niteliğinde bulunmaması halinde bu hükmün uygulanamayacağı, anılan bendin uygulanabilmesi için sanığın meslek veya sanatını ya da sahip olduğu ehliyet yahut ruhsatın sağladığı hakları kötüye kullanarak veya gereken önlem ve özeni göstermeyerek suçu işlemiş olmasının gerektiği gözetilmeksizin, trafiği tehlikeye düşürecek şekilde araç sevk eden sanık hakkında TCK'nın 50/1-e maddesinin uygulanması,
+Kanuna aykırı olup, hükmün bu sebepten dolayı 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince BOZULMASINA, bu hususun yeniden yargılama yapılmaksızın aynı Kanunun 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, hükmün birinci bendine ''TCK'nın 179. maddesi delaletiyle'' ibaresi eklenmesi, hükmün TCK'nın 50/1-e maddesi ile ilgili olan 12. paragrafının hükümden çıkartılması suretiyle sair yönleri usul ve kanuna uygun bulunan hükmün isteme uygun olarak DÜZELTİLEREK ONANMASINA, 05.06.2014 tarihinde oybirliğiyle karar verildi.
