@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2013/19024 E. , 2014/13927 K.
+
+"İçtihat Metni"Mahkemesi :Sulh Ceza Mahkemesi
+Suç : Taksirle yaralama
+Hüküm : TCK'nın 89/1, 2-a, 62/1, 51/1-3. maddeleri gereğince mahkumiyet
+
+Taksirle yaralama suçundan sanığın mahkumiyetine ilişkin hüküm, sanık ve mahalli Cumhuriyet Savcısı tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Mahalli Cumhuriyet Savcısının temyiz isteminin lehe olduğu anlaşılmakla;
+Olay tarihinde, meskun mahalde, gündüz vakti, 150 cmlik yaya kaldırımının bulunduğu yolda belediye işçisi olan sanık idaresindeki belediyeye ait iş makinesi ile çalışma yaparken geri manevra yaptığı sırada yol içinde dolmuş bekleyen katılana çarparak yaralnmasına neden olduğu olayda, sanığın manevraları düzenleyen genel şartlara uymadığından asli, çalışma nedeniyle gerekli işaretlemeleri yapmayan belediye ve yol içinde bekleyen katılanın tali kusurlu olduğunun belirlendiği olayda, mahkemece sanığın asli kusurlu olarak kabulünde isabetsizlik bulunmadığından yeniden rapor alınması gerektiğinden bahisle bozma öneren görüşe iştirak edilmemiştir.
+Taksirli suçlar açısından temel cezanın belirlenmesinde TCK'nın 61/1 ve 22/4. madde ve fıkralarında yer alan ölçütlerden olan failin kusuru, meydana gelen zararın ağırlığı, suçun işleniş biçimi ile suçun işlendiği yer ve zaman nazara alınmak suretiyle TCK'nın 3/1. maddesi uyarınca işlenen fiilin ağırlığıyla orantılı olacak şekilde maddede öngörülen alt ve üst sınırlar arasında hakkaniyete uygun bir cezaya hükmolunması gerekirken, asli kusurlu olarak, katılanın organlarından birinin işlevinin sürekli zayıflaması niteliğinde yaralanmasına neden olan sanık hakkında, alt sınırdan uzaklaşılarak hak ve nasafete uygun bir ceza tayini yerine, asgari hadden ceza tayin edilmesi, aleyhe temyiz bulunmadığından bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre; sanığın, lehe hükümlerin uygulanmadığına, yeterli inceleme yapılmadığına, mahalli Cumhuriyet Savcısının eksik inceleme ile karar verildiğine ilişkin temyiz itirazlarının reddiyle, eleştiri dışında usul ve kanuna uygun hükmün isteme aykırı olarak ONANMASINA, 05/06/2014 tarihinde oybirliğiyle karar verildi.
