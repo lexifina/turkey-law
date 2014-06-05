@@ -1,0 +1,12 @@
+5. Ceza Dairesi 2013/1780 E. , 2014/6196 K.
+
+"İçtihat Metni"
+Tebliğname No : 5 - 2012/248106
+MAHKEMESİ : Ankara 1. Ağır Ceza Mahkemesi
+TARİHİ : 28/06/2012
+NUMARASI : 2011/45 Esas, 2012/270 Karar
+SUÇ : Görevi kötüye kullanma, özel belgede sahtecilik
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Ankara Barosuna kayıtlı avukat olan sanığın, Alanya 1. Ağır Ceza Mahkemesinin 2002/393 Esas sayılı dosyasında katılanların vekilliğini üstlendiği, vekalet ilişkisine istinaden düzenlenen 26/06/2002 tarihli avukatlık ücret sözleşmesine eklemeler yaparak sözleşme ücretini arttırdığı ve bu sözleşmeye dayanarak Ankara 32. İcra Müdürlüğünün 2008/659 sayılı dosyası kapsamında katılanlar aleyhine icra takibi yürütmek suretiyle özel belgede sahtecilik ve görevi kötüye kullanma suçlarını işlediği iddiası ile açılan kamu davasında; sanığın, atılı suçlamaları kabul etmeyerek eklemelerin katılanların rızaları dahilinde yapıldığı savunmasında bulunduğu, ancak katılanlarca bu iddianın doğrulanmadığı ve yapılan eklemeler için okuma yazma bilmedikleri iddia edilen katılanların imza veya parmak izlerinin alınmadığı, dosya arasında aslı mevcut iki sözleşmenin bulunduğu, sözleşmelerde 35.000 İsviçre Frangı ödeme yapılacağına ilişkin elle yazılan ibareler ile tarafların isim ve imzalarının yazıldığı, yazıların aynı nitelikte kalemle yazılmış olmakla birlikte eklemelerin farklı kalemle yazıldığının gözlemlendiği anlaşılmakla, eklemelerin farklı bir kalemle değişik bir zamanda yapılıp yapılmadığı konusunda grafolojik rapor aldırılmasından, katılan tarafın İsviçre Adli Yardım Kurumundan haksız yere ödeme yapılmasını sağlamak amacıyla söz konusu sözleşmenin düzenlendiği iddiası ve sanık tarafından söz konusu birime yazıldığı iddia edilen bila tarihli yazı içeriğinde sözleşme için talep edilen ücretin 35.000 İsviçre Frangı olduğu şeklindeki ibare nazara alınarak ilgili kuruluştan yardım talebine ilişkin tüm evrak asıllarının temininden, sanık müdafiinin 01/11/2010 havale tarihli dilekçesinde dinlenmesini talep ettiği tanıkların beyanlarının tespitinden sonra hukuki durumunun tayin ve takdiri gerektiği gözetilmeden eksik inceleme ve yetersiz gerekçeyle yazılı şekilde beraet kararları verilmesi,
+Kanuna aykırı, katılanlar vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden hükümlerin 5320 sayılı Kanunun 8/1. maddesi de gözetilerek CMUK'nın 321. maddesi uyarınca BOZULMASINA, 05/06/2014 tarihinde oybirliğiyle karar verildi.
