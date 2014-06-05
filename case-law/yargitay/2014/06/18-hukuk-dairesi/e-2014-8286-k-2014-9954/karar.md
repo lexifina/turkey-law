@@ -1,0 +1,10 @@
+(Kapatılan) 18. Hukuk Dairesi 2014/8286 E. , 2014/9954 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Dava dilekçesinde, kamulaştırmasız el atma nedenine dayalı olarak taşınmaz bedelinin faiz ve masraflarla birlikte davalı taraftan tahsili istenilmiştir. Mahkemece davanın ... yönünden kısmen kabulüne, ... yönünden ise reddine karar verilmiş, hüküm davacı vekili ve davalılardan ... vekili tarafından temyiz edilmiştir.
+Y A R G I T A Y K A R A R I
+Temyiz istemlerinin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+Dosyadaki yazılara, kararın dayandığı kanıtlarla yasal gerektirici nedenlere ve özellikle kanıtların takdirinde bir isabetsizlik görülmemesine göre sair temyiz itirazları yerinde değildir.
+Ancak;
+11.06.2013 tarihinde yürürlüğe giren 6487 sayılı Yasa ile 2942 sayılı Kamulaştırma Kanunu'nun değiştirilen Geçici 6. maddesinin 7. ve 13. fıkralarında “Bu madde kapsamında açılan davalarda mahkeme ve icra harçları ile her türlü vekalet ücretleri bedel tespiti davalarında öngörülen şekilde maktu olarak belirlenir” ve “Bu fıkra hükmü, bu fıkra kapsamında kalan taşınmazlar hakkında açılan ve kesinleşmeyen davalarda da uygulanır.” hükmü getirilmiştir. Bu düzenlemeler karşısında davacı lehine karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi uyarınca maktu vekalet ücretine ve Harçlar Tarifesi uyarınca maktu harca hükmedilmesi gerekirken yazılı şekilde hüküm kurulması doğru değil ise de, bu yanılgının giderilmesi yeniden yargılamayı gerektirmediğinden, gerekçeli kararın hüküm fıkrasının 4. maddesinde yer alan "1.251.23 TL" ibaresinin yerine "21.15 TL maktu karar harcı" yazılmak, 7 maddesinde yer alan " 2 527.74 TL vekalet ücreti" ve yine 8 maddesinde yer alan "3.019.51 TL vekalet ücreti" ibareleri metinden çıkartılarak yerine "1.200,00 TL vekalet ücreti" ibaresi yazılmak suretiyle hükmün düzeltilmesine ve düzeltilmiş bu şekli ile ONANMASINA, temyiz peşin harçlarının istek halinde temyiz edenlere iadesine, 05.06.2014 gününde oybirliğiyle karar verildi.
