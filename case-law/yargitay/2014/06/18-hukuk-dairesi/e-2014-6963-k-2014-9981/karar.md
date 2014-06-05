@@ -1,0 +1,7 @@
+(Kapatılan) 18. Hukuk Dairesi 2014/6963 E. , 2014/9981 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Dava dilekçesinde, Kamulaştırma Yasasının 4650 Sayılı Yasayla değişik hükümleri uyarınca, kamulaştırma bedelinin tespiti ve taşınmaz malın idare adına tescili istenilmiştir. Mahkemece davanın kabulüne karar verilmiş, hüküm davacı vekili tarafından temyiz edilmiştir.
+Y A R G I T A Y K A R A R I
+Dosya içerisinde yer alan ... Gıda Tarım ve Hayvancılık İlçe Müdürlüğü'nün 15.07.2013 tarih ve 2501 sayılı yazısı ekinde gönderilen veri listesinde bilirkişi kurulunca münavebeye alınan 2. ürün mısır ve ası mısırın 2013 yılı itibarıyla kilogram başına toptan satış fiyatı 0,70 TL bildirildiği halde aynı kamulaştırma kapsamında Dairemize intikal eden ... 1.Asliye Hukuk Mahkemesi'nin 2013/288 E-2013/842 K sayılı dosyası içerisinde yer alan veri listesinde 0,65TL olarak bildirilmiş olup bilirkişi kurulunca münavebeye alınan buğday, saman, 2. ürün mısır ve ası mısır'ın 2013 yılı itibarıyla kuru ve sulu şartlarda dekar başına asgari ve azami verimi, kilogram başına toptan satış fiyatı ve dekar başına ayrıntılı üretim giderine ilişkin bu farklılık ve çelişki giderilecek şekilde hazırlanmış olan veri listesinin gıda, tarım ve hayvancılık ilçe müdürlüğünden getirtilip dosya içerisine konulmasından sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 05.06.2014 gününde oybirliğiyle karar verildi.
