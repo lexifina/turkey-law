@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2014/5666 E. , 2014/6148 K.
+
+"İçtihat Metni"Birden fazla kişi ile tehdit suçundan sanıklar ... ve ...'un yapılan yargılanmaları sırasında; ... 10. Asliye Ceza Mahkemesiyle ... 6. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve ... 10. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 6. Ağır Ceza Mahkemesinin 26/12/2013 gün ve 2013/394 E. 2013/429 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 05/06/2014 tarihinde oybirliğiyle karar verildi.
