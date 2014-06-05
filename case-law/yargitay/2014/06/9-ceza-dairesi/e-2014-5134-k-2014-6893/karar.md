@@ -1,0 +1,11 @@
+9. Ceza Dairesi 2014/5134 E. , 2014/6893 K.
+
+"İçtihat Metni"Sayı : KYB-2014/182933
+Mahkemesi : Iğdır 1. Asliye Ceza Mahkemesi
+Tarihi : 15.05.2013
+Numarası : 2012/1147-2013/698
+
+İftira suçundan sanık Ö.. H..’ın, 5237 sayılı Türk Ceza Kanununun 267/1 ve 62/1. maddeleri uyarınca 10 ay hapis cezası ile cezalandırılmasına, aynı Kanunun 58. maddesi uyarınca cezasının mükerrirlere özgü infaz rejimine göre çektirilmesine dair Iğdır 1. Asliye Ceza Mahkemesinin 15.05.2013 tarihli ve 2012/1147 esas, 2013/698 sayılı kararı ile ilgili olarak;
+Dosya kapsamına göre, 5237 sayılı Türk Ceza Kanunu’nun 58. maddesindeki, “...Beş yıl veya daha az süreli hapis ya da adlî para cezasına mahkûmiyet hâlinde, bu cezanın infaz edildiği tarihten itibaren üç yıl geçtikten sonra işlenen suçlar dolayısıyla uygulanmaz... Fiili işlediği sırada onsekiz yaşını doldurmamış olan kişilerin işlediği suçlar dolayısıyla tekerrür hükümleri uygulanmaz...” şeklindeki düzenlemeler karşısında, tekerrüre esas alınan Bakırköy 3. Çocuk Mahkemesinin 30/05/2012 tarihli ve 2012/49-424 sayılı kararına konu suçun işlendiği tarihte sanığın onsekiz yaşını doldurmadığı gözetilmeksizin, sanığın cezasının mükerrirlere özgü infaz rejimine göre çektirilmesine karar verilmesinde isabet görülmediğinden bahisle, 5271 sayılı Ceza Muhakemesi Kanununun 309. maddesi uyarınca anılan kararın bozulması lüzumu Yüksek Adalet Bakanlığının 05.05.2014 tarih ve 2014/8822/30049 sayılı kanun yararına bozma talebine atfen, Yargıtay Cumhuriyet Başsavcılığının 21.05.2014 tarih ve 2014/182933 sayılı tebliğnamesi ile daireye ihbar ve dava evrakı tevdi kılınmakla;
+Dosya incelenerek gereği düşünüldü:
+Kanun yararına bozma talebine dayanılarak düzenlenen tebliğnamedeki bozma isteği incelenen dosya kapsamına nazaran yerinde görüldüğünden, Iğdır 1. Asliye Ceza Mahkemesinin 15.05.2013 tarih, 2012/1147 esas ve 2013/698 sayılı kararının CMK’nın 309. maddesi uyarınca BOZULMASINA, CMK’nın 309/4-d maddesi uyarınca bozma nedenine göre uygulama yapılarak; tekerrür ve denetimli serbestlik uygulanmasına ilişkin 7 ve 8. fıkraların hükümden çıkartılmasına, kararın diğer kısımlarının aynen bırakılmasına, infazın buna göre yapılmasına, dosyanın gereği için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 05.06.2014 tarihinde oybirliğiyle karar verildi.
