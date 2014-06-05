@@ -1,0 +1,9 @@
+20. Hukuk Dairesi 2014/3113 E. , 2014/6085 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tapu iptali ve tescil davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı ... Yönetimi tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+Davacı ... Yönetimi, ... Köyü, 132 ada 1 parsel sayılı taşınmazın eski tarihli belgelerde orman sayılan yer olduğunu iddia ederek, davalılar adına olan tapu kaydının iptali ve orman niteliğiyle Hazine adına tescili istemiyle dava açmıştır.Mahkemece davanın reddine karar verilmiş, hüküm davacı ... Yönetimi tarafından temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya göre dava, orman iddiasına dayalı tapu iptal ve tescil istemine ilişkindir.
+Çekişmeli taşınmazın bulunduğu yerde tesbit tarihinden önce 1948 yılında yapılıp kesinleşen orman kadastrosu ile daha sonra 1975 yılında 1744 sayılı Kanuna göre yapılıp dava tarihinde kesinleşen aplikasyon ve 2/B madde uygulaması vardır.İncelenen dosya kapsamına, kararın dayandığı gerekçeye, uzman orman bilirkişisi tarafından orman kadastrosuna, eski tarihli hava fotoğrafları ve memleket haritasına dayalı olarak yöntemine uygun biçimde yapılan inceleme ve araştırmada, çekişmeli taşınmazın orman sayılmayan yerlerden olduğu anlaşıldığına, taşınmaz üzerinde 15 - 50 yaşlarında aşılı ceviz ağaçları ile kavak ve fındık ağaçları bulunduğu ve bitişiğindeki 132 ada 2 sayılı parselin kişi adına kavaklık niteliğinde kayıtlı olduğu gözönünde bulundurularak yazılı biçimde hüküm kurulmasında bir isabetsizlik bulunmadığına göre, yerinde görülmeyen temyiz itirazlarının reddi ile usûl ve kanuna uygun olan hükmün ONANMASINA, aşağıda yazılı onama harcının Orman Yönetimine yükletilmesine 05/06/2014 gününde oy birliği ile karar verildi.
