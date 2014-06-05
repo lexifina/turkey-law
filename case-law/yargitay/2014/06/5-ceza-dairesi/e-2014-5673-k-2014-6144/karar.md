@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2014/5673 E. , 2014/6144 K.
+
+"İçtihat Metni"Kişiyi hürriyetinden yoksun kılma suçundan sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; ... 6. Ağır Ceza Mahkemesiyle ... 12. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine, 5235 sayılı Kanunun 14. maddesine ve ... 6. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 12. Asliye Ceza Mahkemesinin 19/07/2013 gün ve 2010/654 E. 2013/431 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 05/06/2014 tarihinde oybirliğiyle karar verildi.
