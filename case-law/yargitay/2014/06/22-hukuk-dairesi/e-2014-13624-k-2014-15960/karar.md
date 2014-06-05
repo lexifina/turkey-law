@@ -1,0 +1,9 @@
+22. Hukuk Dairesi 2014/13624 E. , 2014/15960 K.
+
+"İçtihat Metni"MAHKEMESİ : Aksaray İş Mahkemesi
+TARİHİ : 25/12/2013
+NUMARASI : 2013/79-2013/538
+
+Hüküm duruşmalı olarak süresi içinde davalı avukatı tarafından temyiz edilmiş ise de; işin mahiyeti itibarıyla duruşma isteminin reddine, incelemenin evrak üzerinde yapılmasına karar verilmiş olmakla dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten sonra dosya incelendi, gereği konuşulup düşünüldü:
+Y A R G I T A Y K A R A R I
+Dosyadaki yazılara, kararın dayandığı delillerle kanuni gerektirici sebeplere ve özellikle delillerin takdirinde bir isabetsizlik görülmemesine göre, yerinde bulunmayan bütün temyiz itirazlarının reddi ile usul ve kanuna uygun olan hükmün ONANMASINA, aşağıda yazılı temyiz giderinin temyiz edene yükletilmesine, 05.06.2014 gününde oybirliği ile karar verildi.
