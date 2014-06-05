@@ -1,0 +1,15 @@
+12. Hukuk Dairesi 2014/13609 E. , 2014/16325 K.
+
+"İçtihat Metni"MAHKEMESİ : Altıntaş İcra Hukuk Mahkemesi
+TARİHİ : 23/05/2013
+NUMARASI : 2012/4-2013/5
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki borçlu tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi . .. tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+İİK'nun 133/1.maddesinde; "Taşınmaz kendisine ihale olunan kimse derhal veya verilen mühlet içinde parayı vermezse, ihale kararı icra memuru tarafından kaldırılarak teminat akçesi alıcının ikinci fıkra gereğince mesul bulunduğu meblağa mahsup edilmek üzere alıkonulur. Kendisinden evvel en yüksek teklifte bulunan kimsenin ileri sürdüğü pey, 129.maddenin aradığı şartlara uygun bulunması ve bu kimsenin adresinin de malum olması halinde bir muhtıra tebliğ edilerek arzettiği bedelle taşınmaz kendisine teklif edilir ve üç gün zarfında almaya razı olursa ona ihale olunur. Razı olmaz veya cevapsız bırakılırsa veya bulunmazsa taşınmaz icra dairesince hemen artırmaya çıkarılır. Bu artırma ilgililere tebliğ edilmeyip yalnızca satıştan en az yedi gün önce yapılacak ilanla yetinilir. Bu artırmada, teklifin, 129.maddedeki hükümlere uyması şartıyla taşınmaz en çok artırana ihale olunur" düzenlemesine yer verilmiştir.
+Somut olayda, şikayete konu taşınmazlar 19.12.2011 tarihli birinci artırmada Bayram Keskin'e ihale edilmiş, ihale alıcısının ihale bedelini süresinde yatırmaması üzerine icra müdürünce 05.01.2012 tarihinde satışın İİK'nun 133. maddesi gereğince düşürüldüğü ve bu kişiden evvel en yüksek teklifte bulunan kimsenin de kendisine verilen süre zarfında ihale bedelini ödemediği, alacaklının 26.01.2013 tarihinde satış talebinde bulunması üzerine İİK'nun 133. maddesi gereğince artırmaya çıkarılması için satış kararı alındığı ancak İİK'nun 133. maddesinde belirtilen kurala uyulmayarak, tek satış günü yerine iki ayrı satış günü tayin edildiği anlaşılmaktadır.
+Bu durumda şikayete konu 20.02.2012 tarihli ihale İİK'nun 133. maddesine göre yapılan bir ihale olmayıp İİK'nun 134.maddesine göre normal ihale prosedürü içerisinde, yapılan yeni bir ihaledir.
+İİK'nun 127. maddesine göre; "İlanın bir sureti borçluya, alacaklıya ve taşınmazın tapu siciline kayıtlı bulunan alakadarların tapuda kayıtlı adresleri varsa bu adreslerine tebliğ olunur." Borçluya satış ilanının usulüne uygun olarak tebliğ edilmemesi ise, başlı başına ihalenin feshi nedenidir.
+Borçlu S.. K.. ile vekili Avukat.. 26.01.2012 tarihli satış ilanı tebliğ edilmemiştir.
+O halde, mahkemece, açıklanan nedenlerle istemin kabulü ile ihalenin feshine karar
+verilmesi gerekirken yazılı gerekçe ile davanın reddi yönünde hüküm tesisi isabetsizdir.
+SONUÇ : Borçlunun temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 05/06/2014 gününde oybirliğiyle karar verildi.
