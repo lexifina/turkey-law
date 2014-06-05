@@ -1,0 +1,15 @@
+10. Hukuk Dairesi 2013/21668 E. , 2014/14011 K.
+
+"İçtihat Metni"Mahkemesi : Ankara 7. İş Mahkemesi
+Tarihi : 12.09.2013
+No : 2012/1942-2013/854
+
+Davacı, Almanya’da geçen ve 3201 sayılı Yasaya göre borçlanılan süreler gözetilerek, 24.03.1986 tarihinin Türkiye’de sigorta başlangıcı olduğunun ve borçlanılan sürenin 5510 sayılı kanunun 4/1-a maddesi kapsamında değerlendirilmesi gerektiğinin tespitine karar verilmesini istemiştir.
+Mahkemece, sigorta başlangıcına ilişkin isteğin kabulüne, diğer istemin reddine karar verilmiştir.
+Hükmün, davalı Kurum avukatı tarafından temyiz edilmesi üzerine temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+Konuya ilişkin 10.04.1965 tarihli Resmi Gazetede yayımlanarak 01.11.1965 tarihi itibarıyla yürürlüğe giren Türkiye Cumhuriyeti ile Almanya Federal Cumhuriyeti arasında imzalanan Sosyal Güvenlik Sözleşmesinin uzun vadeli sigorta kollarından olan “Malullük, Yaşlılık ve Ölüm Sigortaları(aylıkları)” başlıklı beşinci bölüme 02.11.1984 tarihinde imzalanıp 05.12.1985 tarihli 3241 sayılı Yasayla onaylanıp yürürlüğe giren Ek Sözleşme ile getirilen sözleşmenin 29’uncu maddesinin 4’üncü bent hükmüne göre, bir kimsenin Türk sigortasına girişinden önce, bir Alman Rant Sigortasına girmiş bulunması halinde, Alman Rant Sigortasına giriş tarihi, Türk Sigortasına giriş tarihi olarak kabul edileceği açıkça ifade edilmiştir.
+3201 sayılı Kanununda, borçlanılacak süreler belirtilmiş olup; yukarıda da belirtildiği gibi, sözleşme gereği sigorta başlangıcına esas alınacak çalışmanın rant sigortasına (uzun vadeli sigorta kollarına –maluliyet, yaşlılık ve ölüm sigortası-) tabi olması gerekir.
+Dosyadaki TR-4 belgesinde, 24.03.1968 tarihinde doğan davacı için 15.05.1985 – 30.06.1985 tarihleri arasında schwangerschaff/Mutterschutz (gebelik/analık için prim), 01.07.1985 – 30.06.1986 tarihleri arasında pflictbeitragszeit für kindererziehung (çocuk yetiştirmeden dolayı zorunlu prim), 02.05.1988 tarihinden başlayarak pflictbeitragszeit (zorunlu prim) ödendiği yazılı olup; Mahkemece, tespitine karar verilen tarihteki primlerin sözleşme gereği rant
+sigortasına (uzun vadeli sigorta kollarından olan malüllük, yaşlılık ve ölüm sigortaları) dayalı olup-olmadığı araştırılmalı; rant sigortasına dayalı olmayan çalışmanın sigorta başlangıcına esas alınamayacağı, varsa sonraki rant sigortasına dayalı çalışma tarihinin sözleşme gereği sigorta başlangıcı olarak esas alınabileceği gözetilip, sonucuna göre karar verilmesi gerektiği gözetilerek sonucuna göre karar verilmesi gerekirken, bu yönde eksik inceleme ve araştırma sonucu yazılı şekilde karar verilmiş olması, usul ve yasaya aykırı olup, bozma nedenidir.
+O halde, davalı Kurum vekilinin, bu yönleri amaçlayan temyiz itirazları kabul edilmeli hüküm bozulmalıdır.
+SONUÇ: Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA, 05.06.2014 gününde oy birliğiyle karar verildi.
