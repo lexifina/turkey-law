@@ -1,0 +1,10 @@
+20. Hukuk Dairesi 2014/3701 E. , 2014/6115 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki davanın yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davalı Hazine tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+Davacı, dava dilekçesinde sınırlarını bildirdiği ... Köyünde bulunan taşınmazın tapuda kayıtlı olmadığını, kazandırıcı zaman aşımı zilyetliği yoluyla taşınmaz edinme koşullarının yararına oluştuğunu iddia ederek, Medeni Kanunun 713. maddesi hükmüne göre adına tescilini istemiştir.
+Mahkemece; davanın kabulüne, bilirkişi krokisinde (A) harfi ile gösterilen 1601.30 m2'lik taşınmazın davacı adına tapuya tesciline karar verilmiş; hüküm Hazine tarafından temyizi üzerine, Yargıtay 20. Hukuk Dairesinin 03/05/2011 tarih, 2011/1966 - 5474 sayılı kararı ile bozulmuştur.
+Hükmüne uyulan bozma kararında özetle; ..."yargılama sırasında çekişmeli taşınmazın bulunduğu yörede orman kadastrosuna başlandığı, davanın aynı zamanda orman kadastrosuna itiraz davası niteliği taşıdığı belirtilerek orman kadastrosuna itiraz davası ile tescil davasının birbirinden ayrılması, tescil davası elde tutularak orman kadastrosuna itiraz davasının kadastro mahkemesine aktarılması..." gereğine değinilmiştir.Mahkemece, bozma kararına uyularak orman kadastrosuna itiraz davası tefrik edilmiş ve kadastro mahkemesine aktarılmıştır.
+Kadastro mahkemesince, davanın kabulüne, bilirkişi krokisinde (A) harfi ile gösterilen 1601.30 m2'lik taşınmazın orman sayılmayan yerlerden olduğunun tesbitine karar verilmiş, hüküm Hazine tarafından temyiz edilmiştir. Dava dilekçesindeki açıklamaya göre dava, orman kadastrosuna itiraza ilişkindir.İncelenen dosya kapsamına ve kararın dayandığı gerekçeye göre, yerinde görülmeyen temyiz itirazlarının reddi ile usûl ve kanuna uygun olan hükmün ONANMASINA, Harçlar Kanununun değişik 13/j maddesi gereğince harç alınmasına yer olmadığına 05/06/2014 gününde oy birliği ile karar verildi.
