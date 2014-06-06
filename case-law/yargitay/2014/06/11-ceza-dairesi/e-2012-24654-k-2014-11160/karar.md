@@ -1,0 +1,12 @@
+11. Ceza Dairesi 2012/24654 E. , 2014/11160 K.
+
+"İçtihat Metni"Tebliğname No : 11 - 2012/69712
+MAHKEMESİ : Samsun 5. Asliye Ceza Mahkemesi
+TARİHİ : 08/12/2011
+NUMARASI : 2009/174 (E) ve 2011/707 (K)
+SUÇ : Vergi Usul Kanununa muhalefet
+
+Gerekçeli karar başlığına yanlış yazılan suç tarihinin 21.01.2006 şeklinde düzeltilmesi olanaklı görülmüştür.
+Yapılan duruşmaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma sonuçlarına uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre sanığın ve katılan vekilinin yerinde görülmeyen sair temyiz itirazlarının reddine, ancak;
+5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9/3. maddesi uyarınca, suç tarihinden sonra yürürlüğe giren 5728 sayılı Yasanın 276. maddesiyle değişik 213 sayılı Vergi Usul Kanununun 359/a-2 maddesinin, değişiklikten önceki ve sonraki halinin olaya ayrı ayrı uygulanarak ortaya çıkan sonuçların birbirleriyle karşılaştırılması suretiyle lehe Yasanın tespiti gerektiği, 5728 sayılı Yasanın 276. maddesi ile değiştirilmeden önceki 213 sayılı Yasanın 359/a-2-son maddesindeki hapis cezası 6 aydan 3 yıla kadar olup, hükmolunan hapis cezasının para cezasına çevrilmesinde 16 yaşından büyük sanayi sektöründe çalışan işçilerin bir aylık brüt tutarının yarısının esas alınacağı, 08.02.2008 tarihinden sonra ise aynı madde ile hükmolunacak hapis cezası 1 yıldan 3 yıla kadar olmasına rağmen maddedeki paraya çevirmeye ilişkin bölümdeki 16 yaşından büyük sanayi sektöründe çalışan işçilerin bir aylık brüt tutarının yarısının esas alınacağına dair düzenlemenin hükümden önce 08.02.2008 tarihinde yürürlüğe giren 5728 sayılı Yasanın 276. maddesiyle değişik halinde yer almaması nedeniyle, anılan madde ile hükmolunan kısa süreli hürriyeti bağlayıcı cezanın 5237 sayılı TCK'nun 50 ve 52. maddelerine göre seçenek yaptırıma çevrilmesi gerekeceği gözetilerek; lehe Yasa değerlendirilmesinin denetime olanak verecek şekilde 08.02.2008 tarihinden önceki ve sonraki hükümler bir bütün halinde ayrı ayrı uygulamalı olarak karar yerinde gösterilip sonucuna göre karar verilmesi gerekirken yazılı şekilde hüküm tesisi,
+Yasaya aykırı, sanığın ve katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nun 321. maddesi uyarınca istem gibi BOZULMASINA, 06.06.2014 gününde oybirliğiyle karar verildi.
