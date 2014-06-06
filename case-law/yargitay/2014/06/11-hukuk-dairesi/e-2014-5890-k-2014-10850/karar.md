@@ -1,0 +1,12 @@
+11. Hukuk Dairesi 2014/5890 E. , 2014/10850 K.
+
+"İçtihat Metni"
+MAHKEMESİ :TİCARET MAHKEMESİ
+
+Taraflar arasında görülen davada . Asliye Ticaret Mahkemesi’nce verilen 29/11/2012 gün ve 2011/72-2012/207 sayılı kararı bozan Daire’nin 03/12/2013 gün ve 2013/7149-2013/21984 sayılı kararı aleyhinde davalı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği görüşülüp düşünüldü:
+Davacı vekili, davalı tarafça müvekkili şirkete gönderilen talimat üzerine yüklenen konteyner muhteviyatının, müvekkili firmaya ait 05.11.2010 tarihli konşimento kapsamında ... Limanından ...'nın ... Limanına taşınarak 09.11.2010 tarihinde tam ve eksiksiz olarak limana tahliye edildiğini, ancak konşimento üzerinde gösterilen alıcısı.... Cons.Co. şirketi tarafından teslim alınmadığını, konşimentodaki ihbar yerine bildirilmesine rağmen teslim alınmayan konteynerin liman sahasında beklediği 70 günlük süre için tahakkuk eden demuraj ücretinin 640,00USD olduğunu, yine konşimento üzerinde konteynerin iade edilmemesi halinde demuraj ücreti ile birlikte konteyner bedeli tutarında tazminat ödeneceği, 40'lık konteyner bedelinin 5.500.USD olacağının kararlaştırıldığını, buna göre müvekkilinin toplam 6.140.USD alacağının bulunduğunu ileri sürerek, bu miktarın dava tarihinden itibaren işleyecek faizi ile birlikte davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
+Davalı vekili, davanın reddini istemiştir.
+Mahkemece, davanın reddine dair verilen karar, davacı vekilinin temyiz istemi üzerine Dairemizin 03.12.2013 tarihli kararı ile davacı yararına bozulmuştur.
+Bu kez davalı vekili, karar düzeltme isteminde bulunmuştur.
+Yargıtay ilamında benimsenen gerektirici sebeplere göre, davalı vekilinin HUMK’nın 440. maddesinde sayılan hallerden hiçbirini ihtiva etmeyen karar düzeltme isteğinin reddi gerekir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davalı vekilinin karar düzeltme isteğinin HUMK’nın 442. maddesi gereğince REDDİNE, alınması gereken 52,40 TL karar düzeltme harcı peşin ödenmiş olduğundan yeniden alınmasına yer olmadığına, 3506 sayılı Yasa ile değiştirilen HUMK'nın 442/3. maddesi hükmü uyarınca, takdiren 228,00 TL para cezasının karar düzeltilmesini isteyenden alınarak Hazine’ye gelir kaydedilmesine, 06/06/2014 tarihinde oybirliğiyle karar verildi.
