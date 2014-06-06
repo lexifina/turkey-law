@@ -1,0 +1,9 @@
+11. Hukuk Dairesi 2013/15384 E. , 2014/10856 K.
+
+"İçtihat Metni"MAHKEMESİ : BÜYÜKÇEKMECE 1. ASLİYE HUKUK MAHKEMESİ
+TARİHİ : 02/04/2013
+NUMARASI : 2012/206-2013/306
+
+Taraflar arasındaki menfi tespit davasından dolayı Büyükçekmece 1. Asliye Hukuk Mahkemesi’nce verilen yukarıda tarih ve numarası yazılı davanın reddine dair hükmün Yargıtayca incelenmesi davacı vekili tarafından istenilmekle dosya Dairemize gönderilmiş olup, bu aşamada mümeyyiz davacı asil ve vekillerinin yerel mahkemenin 15.5.2014 tarihli yazısı ekinde gönderilen dilekçesiyle davadan ve temyiz isteminden feragat ettiklerini bildirdikleri, keza davalı vekilinin masraf ve vekalet ücreti taleplerinden feragat ettiklerini, teminatın iadesine onay verdiklerini beyan ettiği dilekçelerin dosya ekinde olduğu gözlenmiş olmakla, dava dosyası re’sen ele alındı, gereği görüşülüp düşünüldü:
+Uyuşmazlık, tarafların üzerinde serbestçe tasarruf edebilecekleri nitelikte olup davadan feragat hüküm kesinleşinceye değin yapılabilir ve karşı tarafın kabulüne bağlı olmadığı gibi yapıldığı anda kesin hükmün sonuçlarını doğurur. Davacı vekilinin davadan feragate (vazgeçmeye) ilişkin beyanının usulen tevsik olunduğu ve vekaletnamesinde bu hususta özel yetkisi bulunduğu anlaşılmakla, HMK’nun 307 vd. maddeleri uyarınca sonuç doğurucu nitelikte olduğu kanısına varılmış, Yargıtay İBK’nun 11.4.1940 gün ve 70 sayılı ve HGK’nun 21.11.1981 gün ve 1981/2-551 sayılı kararları uyarınca, öncelikle, davadan feragate ilişkin bir hüküm verilmesini teminen yerel mahkeme kararının bozulmasına karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle yerel mahkeme kararının BOZULMASINA, bozma neden ve biçimine göre davacı vekilinin temyiz isteminden vazgeçmesiyle ilgili olarak bu aşamada bir karar verilmesine yer olmadığına, ödediği temyiz peşin harcın isteği halinde temyiz eden davacıya iadesine, 06.06.2014 tarihinde oybirliğiyle karar verildi.
