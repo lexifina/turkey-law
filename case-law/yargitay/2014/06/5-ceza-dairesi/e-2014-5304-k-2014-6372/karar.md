@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2014/5304 E. , 2014/6372 K.
+
+"İçtihat Metni"Şantaj suçundan sanık ...'un yapılan yargılanması sırasında; ... 2. Ağır Ceza Mahkemesiyle ... Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, ... 2. Ağır Ceza Mahkemesinin 30/09/2013 gün ve 2013/73 E. 2013/142 K. sayılı görevsizlik kararına karşı yapılan itiraz ile ilgili olarak CMK'nın 5/2 ve 268/3-c maddelerine göre itiraz merciince itirazın usulünce incelenip bir karar verilerek görevsizlik kararının kesinleştirilmesi gerekliliği karşısında, dairemizce çözümü gereken bir görev ihtilafı oluşmayan dosyanın, incelenmeksizin gereği yapılmak üzere mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 09/06/2014 tarihinde oybirliğiyle karar verildi.
