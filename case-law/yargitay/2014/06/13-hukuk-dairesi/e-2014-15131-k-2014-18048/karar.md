@@ -1,0 +1,16 @@
+13. Hukuk Dairesi 2014/15131 E. , 2014/18048 K.
+
+"İçtihat Metni"MAHKEMESİ : Adana 2. Tüketici Mahkemesi
+TARİHİ : 30/09/2013
+NUMARASI : 2012/1536-2013/1488
+
+Taraflar arasındaki istirdat davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kabulüne yönelik olarak verilen hükmün süresi içinde davalı avukatınca temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+KARAR
+
+Davacılar vekili;müvekkillerinin davalıdan konut satın aldığını, satışın kredi kullandırılarak yapıldığını ve imzalanan sözleşmenin 2.2 maddesine göre " taksit oranlarındaki artış oranı bir önceki altı aylık dönemdeki memur maaş artış oranı, tüfe ve üfe oranlarını içeren endeksler arasından düşük olanına göre arttırılacaktır" düzenlemesinin bulunduğunu, davanın bu hükme rağmen bu hükme rağmen memur maaş artış oranı daha düşük olmasına rağmen diğer kriterleri esas aldığını ve müvekkilinden fazladan bedel tahsil edildiğini ,beyanla fazlaya dair haklarını saklı tutarak belirsiz alacak davası niteliğinde her bir davacı için şimdilik 1.200,00 TL.nin müvekkillerine ödenmesini istemiş,27/02/2013 tarihli ıslah dilekçesiyle dava değerini davacı H.. D.. için 467,83TL arttırarak toplamda 1.667,83 TL 'ye , B.. K.. için 64,93TL arttırarak toplamda 1.264,93 TL 'ne , G.. Ü.. için 382,03 TL artırarak 1.582,03 TL'ne , Meltem İlbars için 142,00TL arttırarak 1.342,00 TL'ne , A.. A.. için 620,20TL arttırılarak 1.820,20 TL'ne çıkarmıştır.
+Davalı, davanın reddini savunmuştur.
+Mahkemece,davanın kabulüne karar verilmiş; hükmün davalı tarafından temyiz edilmiştir.
+Davacı ile davalı arasında düzenlenen sözleşmelerin 2.2. 2014/15131-18048
+maddesi gereğince; taksitlerdeki artış oranı, bir önceki altı aylık dönemdeki memur maaş artış oranı, TÜFE ve ÜFE oranlarını içeren endeksler arasından en düşük olanına göre artırılacaktır. Davalı Toki taksitlerdeki artış oranını hesaplarken, ek ödemelerde dahil olarak MMAO'nı nazara almakta ve bu durumda TÜFE oranı daha düşük olduğu için, TÜFE oranına göre artış oranını hesaplamaktadır. Hükme esas alınan bilirkişi raporunda ise, MMAO'nın içinde bulunması gereken ek ödemeler düşülerek sonuca gidilmiş ve bu durumda MMAO'nın en düşük oran olduğu görülmüştür. Hesap da bu MMAO üzerinden yapılmıştır.
+Maliye Bakanlığı Bütçe ve Mali Kontrol Genel Müdürlüğünün 19.12.2006 tarihli yazısına göre;devlet memurlarının maaşlarındaki ortalama artış oranı ;2006 yılı Temmuz-Aralık döneminde ortalama %8.38 olmuştur.MMAO ek ödemelerle birlikte bir bütün olarak ele alınmalıdır.Bu durumda TÜFE yada ÜFE oranları daha düşük olduğundan, bu oranlardan hangisi daha düşük ise o oran esas alınarak hesaplama yapılmalıdır. Sonuç olarak davalı Toki'nin yaptığı hesap yönteminin doğru olduğu kabul edilerek, dosyadaki delillere göre konusunda uzman bilirkişi tarafından yeniden hesaplama yapılması ve sonucuna uygun bir karar verilmesi gerekirken, yazılı şekilde davacıların savunduğu hesaplama yöntemi uygulanarak davanın kısmen kabulü, usul ve yasaya aykırı olup, bozma nedenidir.
+SONUÇ:Yukarıda açıklanan nedenlerle temyiz edilen kararın davalı yararına BOZULMASINA, peşin alınan harcın istek halinde iadesine, HUMK’nun 440/1 maddesi uyarınca tebliğden itibaren 15 gün içerisinde karar düzeltme yolu açık olmak üzere, 09.06.2014 gününde oybirliğiyle karar verildi.
