@@ -1,0 +1,6 @@
+10. Ceza Dairesi 2014/1374 E. , 2014/4489 K.
+
+"İçtihat Metni"Yüksek Adalet Bakanlığı’nın, kullanmak için uyuşturucu madde bulundurma suçundan sanık ... hakkında, Tavşanlı Sulh Ceza Mahkemesi’nce 11.10.2012 tarihinde 2012/229 esas ve 2012/972 karar sayı ile verilen denetimli serbestlik tedbiri uygulanmasına ilişkin karar ile, Tavşanlı Asliye Ceza Mahkemesi’nce 14.11.2013 tarihinde 2013/354 değişik iş sayı ile verilen itirazın reddi kararının kanun yararına bozulması talebi üzerine, Yargıtay Cumhuriyet Başsavcılığı’nca 13.01.2014 tarihli ihbar yazısı ekinde dosyanın Dairemize gönderildiği anlaşıldı.
+Dosya incelendi.
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ:
+Kanun yararına bozma talep yazısının son paragrafında Tavşanlı Asliye Ceza Mahkemesi'nin 14.11.2013 tarihli kararı ile birlikte Tavşanlı Sulh Ceza Mahkemesi'nin 11.10.2012 tarihli kararının da kanun yararına bozulması istenmiş ise de; talep yazısında Tavşanlı Sulh Ceza Mahkemesi'nin 11.10.2012 tarihli kararının ne konuda kanun yararına bozulmasının istendiği açıklanmadığından; belirtilen eksikliğin giderilmesi için dosyanın Adalet Bakanlığı'na iletilmek üzere Yargıtay Cumhuriyet Başsavcılığı’na gönderilmesine, 09.06.2014 tarihinde oybirliğiyle karar verildi.
