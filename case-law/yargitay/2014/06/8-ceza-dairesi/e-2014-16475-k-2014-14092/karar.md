@@ -1,0 +1,12 @@
+8. Ceza Dairesi 2014/16475 E. , 2014/14092 K.
+
+"İçtihat Metni"İhbarname No : KYB - 2014/147072
+
+Telefon hat ve frekansları ile elektromanyetik dalgalarla yapılan yayınlardan karşılıksız yararlanma suçundan sanık T.. Ç..'in, 5237 sayılı Türk Ceza Kanunu'nun 163/2, 62/1 ve 52/2. maddeleri gereğince 3.000,00 Türk lirası adlî para cezası ile cezalandırılmasına dair (MUĞLA) 1. Sulh Ceza Mahkemesinin 12/02/2014 tarihli ve 2013/574 esas, 2014/57 sayılı kararını kapsayan dosyası ile ilgili olarak;
+Yargıtay 7. Ceza Dairesinin 03/05/2011 tarihli ve 2008/18502 esas, 2011/6428 karar sayılı ilâmında belirtildiği üzere; sanığın üzerine atılı, şikâyetçi D.. TV Digital Platform İletişim Hizmetleri A.Ş. ile yapılan sözleşmeye aykırı olarak işyerinde ya da konutunda kullanmak üzere abonelik sözleşmesi ile teslim aldığı cihaz vasıtasıyla işyerinde L.. TV yayınlarını gösterime sunduğu iddiasıyla açılan davada eylemin hukuki ihtilaf niteliğinde olduğu ve suçun yasal unsurlarının oluşmadığı gözetilmeksizin beraati yerine yazılı şekilde mahkûmiyetine karar verilmesinde isabet görülmediğinden bahisle 5271 sayılı CMK.nun 309. maddesi uyarınca anılan kararın bozulması lüzumu Yüksek Adalet Bakanlığı Ceza İşleri Genel Müdürlüğünün 15/04/2014 gün ve 26138 sayılı kanun yararına bozma istemine atfen Yargıtay C.Başsavcılığının 29/04/2014 gün ve KYB/2014-147072 sayılı ihbarnamesi ile dairemize tevdii kılınmakla incelendi.
+
+TÜRK MİLLETİ ADINA
+
+Gereği görüşülüp düşünüldü:
+Sanığın üzerine atılı, katılan D.. TV Digital Platform İletişim Hizmetleri AŞ ile yapılan sözleşmeye aykırı olarak konutunda kullanmak üzere abonelik sözleşmesi ile teslim aldığı cihaz vasıtasıyla işyerinde yayınlarını gösterime sunduğu id- diasıyla açılan davada, eylemin hukuki ihtilaf niteliğinde olduğu ve suçun yasal unsur- larının oluşmadığı gözetilmeden, beraati yerine yazılı şekilde karşılıksız yararlanma suçundan mahkumiyetine karar verilmesi,
+Yasaya aykırı ve Adalet Bakanlığı'nın Kanun Yararına Bozma istemine dayalı Yargıtay Cumhuriyet Başsavcılığının ihbarname içeriği bu itibarla yerinde görüldüğünden Muğla 1. Sulh Ceza Mahkemesinin 12.02.2014 gün, 2013/574 esas, 2014/57 karar sayılı kararının CMK.nun 309. maddesi uyarınca (BOZULMASINA), sanığa yüklenen fiilin kanunda suç olarak tanımlanmamış olması nedeniyle 5271 sayılı CMK.nun 223/2-a maddesi uyarınca beraatine, tayin olunan cezanın çektirilmemesine, dosyanın Adalet Bakanlığına gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına tevdiine, 09.06.2014 gününde oybirliğiyle karar verildi.
