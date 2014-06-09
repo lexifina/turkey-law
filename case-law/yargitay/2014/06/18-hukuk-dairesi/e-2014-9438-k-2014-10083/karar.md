@@ -1,0 +1,14 @@
+18. Hukuk Dairesi 2014/9438 E. , 2014/10083 K.
+
+"İçtihat Metni"MAHKEMESİ : Maden Asliye Hukuk Mahkemesi
+TARİHİ : 18/04/2013
+NUMARASI : 2012/107-2013/98
+
+Dava dilekçesinde, kamulaştırmasız el atma nedenine dayalı olarak taşınmaz bedelinin tahsili istenilmiştir. Mahkemece davanın kabulüne karar verilmiş, hükmün temyiz incelemesi taraf vekillerince, incelemenin duruşmalı olarak yapılması ise davacı vekili tarafından yasal süresi içinde verilen temyiz dilekçesi ile istenilmekle taraflara yapılan tebligat üzerine duruşma için tayin olunan günde temyiz edenlerden davacı vekili Av. geldi. Davalı adına gelen olmadı. Gelen vekilin sözlü açıklamaları dinlendikten sonra dosya eksiklik nedeniyle mahalline geri çevrilmiş, bu kez iade edilmekle dosyadaki bütün kağıtlar okunarak, tetkik hakiminin açıklamaları dinlenip, gereği düşünüldü:
+Y A R G I T A Y K A R A R I
+Dava, kamulaştırmasız el atılan taşınmaz bedelinin tahsili istemine ilişkindir. Mahkemece davanın kabulüne karar verilmiş, hüküm taraf vekillerince temyiz edilmiştir.
+1-Kamulaştırmasız el atılan taşınmaz, el atan idare tarafından kamulaştırılarak 2942 sayılı Kamulaştırma Kanunu'nun 4650 sayılı Kanunla değişik 10. maddesine göre kamulaştırma bedelinin tespiti ve tescil davası açılabilir. Bu durumda kamulaştırmasız el atmadan söz edilemeyeceğinden mahkemece, kamulaştırma bedelinin tesbiti ve kamulaştırılan taşınmazın idare adına tescili davasının sonucu beklenerek karar verilmesi gerekir.
+Bu nedenle, dava konusu taşınmazın 16700 m²'lik kısmı ile ilgili Maden Asliye Hukuk Mahkemesi'nde 2011/180 Esas-2014/223 Karar sayılı kamulaştırma bedelinin tesbiti ve tescili davası bulunduğundan, bu dava neticesinin (kesinleşmesinin) beklenerek sonucuna göre karar verilmesi gerektiğinin düşünülmemiş olması doğru görülmemiştir.
+2-Kabule göre de;
+11.06.2013 tarihinde yürürlüğe giren 6487 sayılı Yasa ile 2942 sayılı Kamulaştırma Kanununun değiştirilen Geçici 6. maddesinin 7 ve 13. fıkralarında getirilen “Bu madde kapsamında açılan davalarda mahkeme ve icra harçları ile her türlü vekalet ücretleri bedel tespiti davalarında öngörülen şekilde maktu olarak belirlenir.” ve “…bu fıkra kapsamında kalan taşınmazlar hakkında açılan ve kesinleşmeyen davalarda da uygulanır.” düzenlemeleri karşısında karar ve ilam harcının maktu olarak belirlenmesi gerektiğinden hükmün bu nedenle de bozulması gerekmiştir.
+Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA, Yargıtay duruşmasında vekille temsil edilen davacı yararına takdir edilen 1.100,00 TL vekalet ücretinin davalıdan alınarak davacı tarafa verilmesine, temyiz peşin harçlarının istek halinde temyiz edenlere iadesine, 09.06.2014 gününde oybirliğiyle karar verildi.
