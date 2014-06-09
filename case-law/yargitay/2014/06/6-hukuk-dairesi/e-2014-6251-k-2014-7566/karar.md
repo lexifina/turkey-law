@@ -1,0 +1,7 @@
+(Kapatılan) 6. Hukuk Dairesi 2014/6251 E. , 2014/7566 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+DAVA TÜRÜ : Menfi tespit
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı menfi tespit davasına dair karar, davalı ve davacı tarafından süresi içinde temyiz edilmiş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Hükmün katılma yolu ile düzelterek onama talep edilerek davacı vekili taraından temyiz edilmesine rağmen dosyada davacıdan temyiz harcı alındığına ve temyiz dilekçesinin hangi tarihte temyiz defterine kaydedildiğine ilişkin bir belge ve kayda rastlanmadığından, temyiz harcı yatırılmış ise harç tahsil makbuzunun evraka eklenmesi ve temyiz dilekçesi temyiz defterine kaydedilmiş ise kayıt tarihinin tespit edilmesi, temyiz defterine kayıt tarihi itibariyle temyizin süresinde yapılıp yapılmadığının belirlenmesi, temyiz süresinde yapılmış, ancak temyiz harcı yatırılmamış ise davacı vekiline muhtıra gönderilerek temyiz harcının ve giderlerinin tamamlattırılması için geri çevrilen dosyada temyiz harcı eksikiği giderilmişse de katılma yoluyla temyiz başvurusunn yasal süresi içerisinde yapılıp yapılmadığını denetlenebilmesi için gerekli olan temyiz defterine kayıt tarihi belirtilmemiştir. Bu durumda, davacı vekiline ait katılma yoluyla temyiz dilekçesinin temyiz defterine kayıt tarihi açıkça tespit edildikten sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın mahalline GERİ ÇEVRİLMESİNE, 09.06.2014 tarihinde oybirliğiyle karar verildi.
