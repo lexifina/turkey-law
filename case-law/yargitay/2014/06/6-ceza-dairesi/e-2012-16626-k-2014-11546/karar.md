@@ -1,0 +1,10 @@
+6. Ceza Dairesi 2012/16626 E. , 2014/11546 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Yağma
+HÜKÜM : Önceki hükmün aynen infazına
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya görüşüldü:
+
+Ayrıntıları Ceza Genel Kurulunun 18.03.2008 günlü 2008/9-7-56 ve 13.05.2008 günlü 2008/10-101-113 sayılı kararlarında açıklandığı üzere, “kendisine zorunlu savunman atandığından hükümlünün haberdar edilmediği durumlarda, zorunlu savunmana yapılan tefhim veya tebliğ kendisine bağlanan hukuki sonuçları doğurmaz. Bu durumda zorunlu savunman velev ki hükümlünün lehine gibi görünen bazı işlemler yapmış olsa; örneğin temyiz dilekçesi vermiş olsa dahi, hükmün hükümlünün kendisine de tebliğ edilmesi ve hükümlü tarafından temyiz dilekçesinin verilmesi halinde, temyiz isteminin kabul edilmesi gerektiğinin” anlaşılması karşısında; ... 2. Ağır Ceza Mahkemesinin 19.11.2009 günlü hükmünün mahkemenin istemi üzerine atanan savunman Av. ...'nin yokluğunda verilip, adı geçen savunman tarafından süresi içerisinde temyiz edildiği ancak atanan anılan savunmandan hükümlünün haberdar olmadığı ve yokluğunda verilen hükmün hükümlüye tebliği edildiğine ilişkin belge dosya arasında bulunmadığından Yargıtay Cumhuriyet Başsavcılığının 07.03.2012 günlü eksikliğin giderilmesine ilişkin iade yazısı doğrultusunda gerekçeli kararın hükümlü ...'a “müdafisi tarafından kararın temyiz edildiği, temyiz talebini kabul edip etmediğini bildirmesi, temyiz dilekçesini 7 gün içinde göndermesi ve cevap vermediği takdirde hakkında verilen hükmün infaza verileceği ” açıklamasını içeren kayıt ile birlikte yöntemine uygun olarak tebliğ edildiği, adı geçen hükümlünün bu tebligata rağmen mahkemeye herhangi bir başvurusunun bulunmadığı ve temyiz dilekçesi vermediğinin anlaşılması karşısında;
+Temyize yetkisi olmadığından hükümlü ... savunmanının temyiz isteminin, 5320 sayılı Yasanın 8/1. maddesi yollaması ile 1412 sayılı CMUK.nun 317. maddesi gereğince istem gibi REDDİNE, 09.06.2014 tarihinde oybirliğiyle karar verildi.
