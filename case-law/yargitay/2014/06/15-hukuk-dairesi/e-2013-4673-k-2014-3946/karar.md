@@ -1,0 +1,12 @@
+15. Hukuk Dairesi 2013/4673 E. , 2014/3946 K.
+
+"İçtihat Metni"
+Mahkemesi :Ticaret Mahkemesi
+
+Yukarıda tarih ve numarası yazılı hükmün duruşmalı olarak temyizen tetkiki davalı vekili tarafından istenmiş olmakla duruşma için tayin edilen günde taraf vekilleri yapılan tebligata rağmen gelmediklerinden incelemenin evrak üzerinden yapılmasına karar verildikten ve temyiz dilekçesinin süresi içinde verildiği anlaşıldıktan sonra dosyadaki kağıtlar okundu işin gereği konuşulup düşünüldü:
+
+- K A R A R -
+Dava, eksik işler bedeliyle kira kaybının tahsili istemiyle açılmış, mahkemece davanın kısmen kabulüne dair verilen karar davalı yüklenici tarafından temyiz edilmiştir.
+1-Dosyadaki yazılara, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere ve özellikle delillerin takdirinde bir isabetsizlik bulunmamasına göre davalının aşağıdaki bendin kapsamı dışında kalan diğer temyiz itirazları yerinde görülmemiş, reddi gerekmiştir.
+2-Davacı iş sahibi davasında 18.580,00 TL eksik ve kusurlu işler bedeli ile birlikte işin süresinde bitirilmemesi nedeniyle uğranılan zarar karşılığı 15.000,00 TL olmak üzere toplam 33.580,00 TL'nin tahsilini talep etmiş, mahkemece dava kısmen kabul edilerek 18.580,00 TL'ye hükmedildiği halde reddedilen kısım üzerinden yargılamada vekille temsil edilen davalı yararına vekâlet ücretine hükmedilmemiştir. Karar bu yönüyle bozmayı gerektirmiş ise de bu yanlışlığın giderilmesi yeniden yargılamayı gerektirmediğinden reddedilen kısım üzerinden karar tarihinde yürürlükte olan Avukatlık Asgari Ücret Tarifesi uyarınca hesaplanan 1.800,00 TL vekâlet ücretine hükmedilmek suretiyle kararın 6100 sayılı HMK'nın geçici 3. maddesi yollamasıyla HUMK'nın 438/VII. HMK'nın geçici 3. maddesi yollamasıyla HUMK'nın 438/VII. maddesi uyarınca düzeltilerek onanması uygun görülmüştür.
+SONUÇ: Yukarıda 1. bentte yazılı nedenlerle davalının diğer temyiz itirazlarının reddine, 2. bent uyarınca yerel mahkeme kararının hüküm fıkrasına ayrı bir bent halinde “reddedilen kısım üzerinden tarihindeki tarife uyarınca 1.800,00 TL vekâlet ücretinin davacıdan alınarak davalıya verilmesine” cümlesinin eklenmesine, hükmün değiştirilmiş bu şekliyle DÜZELTİLEREK ONANMASINA, Yargıtay duruşmasında vekille temsil edilmediğinden davalı yararına vekâlet ücreti takdirine yer olmadığına, ödediği temyiz peşin harcının istek halinde temyiz eden davalıya geri verilmesine, karara karşı tebliğ tarihinden itibaren 15 gün içinde karar düzeltme isteminde bulunulabileceğine 09.06.2014 gününde oybirliğiyle karar verildi.
