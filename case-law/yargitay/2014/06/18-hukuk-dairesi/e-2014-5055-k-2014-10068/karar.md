@@ -1,0 +1,10 @@
+(Kapatılan) 18. Hukuk Dairesi 2014/5055 E. , 2014/10068 K.
+
+"İçtihat Metni"Davacı ... Sitesi Yön. İle davalı ... aralarındaki eski hale getirme davasına dair ... 12. Sulh Asliye Hukuk Mahkemesinden verilen 02.05.2013 günlü ve 2012/580-2013/769 sayılı hükmün onanması hakkında Dairece verilen 28.11.2013 günlü ve 2013/14538-2013/16635 sayılı ilama karşı davacı vekili tarafından karar düzeltme isteminde bulunulması üzerine dosya elektronik ortamda Dairemize gönderilmiştir.
+Y A R G I T A Y K A R A R I
+Adalet Bakanlığı ... Dairesi Başkanlığı'nın 30.12.2013 tarih 9919 ve Yargıtay 1. Başkanlığının 14.01.2014 tarih, 80803665/2013/51/674 sayılı yazıları ile karar düzeltme incelemesi için dosyaların fiziki değil içindeki belgelerin tamamının yerel mahkemece taranarak sisteme aktarılacağı ve bu şekilde dosyanın elektronik ortamda Yargıtay'a gönderileceği, karar düzeltme incelemesinin de elektronik ortamda yapılması gerektiği bildirilmiştir.
+Elektronik ortamdan Dairemize gönderilen karar düzeltmeye konu edilen yukarıda esas nosu yazılı dava dosyasının UYAP ortamında yapılan karar düzeltme incelemesinde;
+Dava dosyası içeriğinde yer alan bütün bilgi ve belgelerin elektronik ortama aktarılmadığı anlaşılmaktadır.
+Sağlıklı bir karar düzeltme incelemesi yapılabilmesi dosyadaki bütün belgelerin mahkemece UYAP'ta taranması ve UYAP ekranına aktarılması suretiyle mümkündür. Karar düzeltmeye konu dosyada bulunan bir kısım evrakın elektronik ortamda bulunmaması ve türüne uygun, okunaklı şekilde taranmaması halinde karar düzeltme incelemesinin yapılması mümkün değildir.
+İncelenmesi gereken Yargıtay ilamının taraflara tebliğine ve karar düzeltme dilekçesinin davacı tarafa tebliğine ilişkin taranmış belge veya kayıt elektronik ortamdan gönderilen dosya içerisinde bulunmamaktadır.
+Bu nedenlerle, mahkemece özellikle yukarıda taranmadığı tespit edilen eksiklikler ile tüm dava dosyasının yapılacak dizi pusulasına göre eksiksiz ve okunaklı bir şekilde taranması ve UYAP ortamına aktarılarak yeniden gönderilmesi için yerel mahkemesine GERİ ÇEVRİLMESİNE, 09.06.2014 gününde oybirliğiyle karar verildi.
