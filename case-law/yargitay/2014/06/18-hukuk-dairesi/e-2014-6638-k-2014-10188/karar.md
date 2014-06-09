@@ -1,0 +1,10 @@
+(Kapatılan) 18. Hukuk Dairesi 2014/6638 E. , 2014/10188 K.
+
+"İçtihat Metni"MAHKEMESİ : ... 2.Asliye Hukuk Mahkemesi
+
+Dava dilekçesinde, Kamulaştırma Yasasının 4650 Sayılı Yasayla değişik hükümleri uyarınca, kamulaştırma bedelinin tespiti ve taşınmaz malın idare adına tescili istenilmiştir. Mahkemece davanın davalı ... yönünden reddine, dahili davalı ... yönünden kabulüne karar verilmiş, hüküm davacı ve dahili davalı ... vekilleri tarafından temyiz edilmiştir.
+Y A R G I T A Y K A R A R I
+Temyiz istemlerinin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+Dosyadaki yazılara, kararın dayandığı kanıtlarla yasal gerektirici nedenlere ve özellikle kanıtların takdirinde bir isabetsizlik görülmemesine göre sair temyiz itirazları yerinde değildir.
+Ancak;
+Dava konusu taşınmaz üzerinde bulunan ipotek şerhinin kamulaştırma bedeline yansıtılması gerektiğinin düşünülmemesi ve tespit edilen kamulaştırma bedeline dava tarihinden itibaren 4 aylık süresi bittiği tarihten karar tarihine kadar yasal faiz uygulanması gerekirken yargılama sırasında davacı idare tarafından karar tarihinden önceki 17.05.2013 tarihine kadar hesaplanan faizin bankaya depo ettirilmesi doğru değil ise de bu hususların düzeltilmesi yeniden yargılamayı gerektirmediğinden gerekçeli kararın hüküm kısmının II. 1 numaralı bendinde yer alan "TESPİTİNE" sözcüğünden sonra gelmek üzere "dava konusu taşınmazın tapu kaydında bulunan ipotek şerhinin hükmedilen kamulaştırma bedeline yansıtılması" sözcüklerinin eklenmesine ve yine aynı bendin 3. paragrafında yer alan "işlemiş faizinin neması" sözcükleri metinden çıkartılarak yerine "hükmedilen kamulaştırma bedeline dava tarihinden itibaren 4 aylık sürenin bittiği tarih olan 08.03.2013 tarihinden itibaren karar tarihi olan 28.05.2013 tarihine kadar işleyecek yasal faiziyle" sözcükleri eklenmek suretiyle 6100 sayılı HMK.ya 6217 sayılı Kanunla eklenen Geçici 3. madde gözetilerek HUMK.nun 438. maddesi uyarınca hükmün düzeltilmesine ve düzeltilmiş bu şekli ile ONANMASINA, temyiz peşin harcının istek halinde temyiz edenlerden davalı tarafa iadesine, 09.06.2014 gününde oybirliğiyle karar verildi.
