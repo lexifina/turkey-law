@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2014/5420 E. , 2014/6346 K.
+
+"İçtihat Metni"1086 sayılı Yasanın 113/A maddesine aykırılık suçundan sanık ...'ın yapılan yargılanması sırasında; ... ... 4. Ağır Ceza Mahkemesiyle ... 25. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve ... 25. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... ... 4. Ağır Ceza Mahkemesinin 23/12/2013 gün ve 2013/373 E. 2013/346 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 09/06/2014 tarihinde oybirliğiyle karar verildi.
