@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2014/5686 E. , 2014/6407 K.
+
+"İçtihat Metni"Dolandırıcılık suçundan sanık ...'un yapılan yargılanması sırasında; ... 40. Asliye Ceza Mahkemesiyle ... 4. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine göre ... 40. Asliye Ceza Mahkemesinin görevsizlik kararı ile ... 4. Ağır Ceza Mahkemesinin görevli olduğunun belirtildiği ancak ... 4. Ağır Ceza Mahkemesi tarafından verilmiş bir karşı görevsizlik kararı bulunmadığından ortada çözümü gereken görev uyuşmazlığının doğmadığı anlaşıldığından, incelenmeyen dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 09/06/2014 tarihinde oybirliğiyle karar verildi.
