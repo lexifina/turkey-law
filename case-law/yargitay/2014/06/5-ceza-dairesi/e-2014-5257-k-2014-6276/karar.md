@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2014/5257 E. , 2014/6276 K.
+
+"İçtihat Metni"Göçmen kaçakçılığı ve insan ticareti suçundan sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; ... 12. Asliye Ceza Mahkemesiyle ... 8. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine göre, ... 12. Asliye Ceza Mahkemesinin görevsizlik kararına karşı sanıklar müdafiileri tarafından itiraz edilmiş olduğu, bu itirazın itiraz mercii olan ... 4. Ağır Ceza Mahkemesince usulünce incelenerek kararın kesinleşmesi sağlanmadan dosyanın Yargıtaya gönderildiği, bu haliyle henüz görev uyuşmazlığı oluşmadığı anlaşıldığından, gereği için incelenmeyen dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 09/06/2014 tarihinde oybirliğiyle karar verildi.
