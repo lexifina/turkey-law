@@ -1,0 +1,23 @@
+21. Hukuk Dairesi 2013/11687 E. , 2014/12968 K.
+
+"İçtihat Metni"MAHKEMESİ : Mersin 5. İş Mahkemesi
+TARİHİ : 28/03/2013
+NUMARASI : 2012/219-2013/100
+
+Davacı, davalılardan işverene ait işyerinde geçen çalışmalarının tespitine karar verilmesini istemiştir.
+Mahkeme, ilamında belirtildiği şekilde, hak düşürücü süre nedeniyle reddine karar vermiştir.
+Hükmün, davacı vekili tarafından temyiz edilmesi üzerine temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tesbit edildi.
+
+K A R A R
+
+1-Dosyadaki yazılara, toplanan delillere, hükmün dayandığı gerektirici nedenlere göre davacının aşağıdaki bendin kapsamı dışındaki diğer temyiz itirazlarının reddine,
+2-Dava, davacının 11.07.1995-10.09.1998 tarihleri arasında davalı işyerinde geçen ve davalı Kuruma bildirilmeyen sigortalı çalışmalarının tespiti ile sigorta başlangıç tarihinin 11.07.1995 tarihi olduğunun tespiti istemine ilişkindir.
+Mahkemece, davanın hak düşürücü sürenin geçtiğinden bahisle reddine karar verilmiştir.
+Dosyadaki kayıt ve belgelerden, davalı işveren tarafından davacı adına 10.09.1998 tarihli işe giriş bildirgesinin verildiği ve 48054 sicil numaralı davalı işyerinden 10.09.1998- 30.09.2001 tarihleri arasında hizmet bildirimi yapıldığı anlaşılmaktadır.
+Davanın yasal dayanağını oluşturan 506 sayılı Yasa'nın 79/10. ve 5510 sayılı Yasa'nın 86/9. maddeleri Yönetmelikle tespit edilen belgeleri işveren tarafından verilmeyen veya çalıştıkları Kurumca tespit edilemeyen sigortalılar, çalıştıklarını hizmetlerinin geçtiği yılın sonundan başlayarak 5 yıl içerisinde mahkemeye başvurarak alacakları ilam ile ispatlayabilirlerse, bunların mahkeme kararında belirtilen aylık kazanç toplamları ile prim ödeme gün sayıları nazara alınır." hükmünü içermektedir. Madde hükmünden yazılı hak düşürücü sürenin, yönetmelikte belirtilen belgeleri işveren tarafından Kuruma verilmeyen sigortalıları kapsamakta olduğu, işe giriş bildirgesi verilmiş sigortalılar yönünden hak düşürücü sürenin işlemeyeceği anlaşılmaktadır. Yargıtay HGK'nun 03.03.2004 tarih 2004/21-139 Esas-117 Karar ve 05.02.2003 tarih 2003/10-7 Esas-53 Karar sayılı ilamları da bu yönlere işaret etmektedir.
+İşverenin, sigortalılara ilişkin hangi belgeleri Kuruma vermesi gerektiği Kanunun 79/1. maddesinde açıkça ifade edildiği üzere yönetmeliğe bırakılmıştır. Atıf yapılan Sosyal
+Sigorta İşlemleri Yönetmeliğinde, işverence Kuruma verilecek belgeler; işe giriş bildirgesi, aylık sigorta primleri bildirgesi, dönem bordrosu ve diğerleri şeklinde sıralanmıştır. Bu belgelerden birisinin dahi Kuruma verilmiş olması veya Kurumca fiilen ya da kayden sigortalı çalışma olgusunun tespiti halinde hak düşürücü süreden söz edilemeyecektir.
+Somut olayda, davacı adına davalı işyerinden 10.09.1998 tarihli işe giriş bildirgesinin verildiği ve davacının işe giriş bildirgesinden önceki çalışmasının tespitini istediği anlaşılmaktadır. Davacının işe giriş bildirgesinin verildiği tarihten önceki çalışmalarının bildirgenin verildiği tarihi de kapsar şekilde kesintisiz devam etmesi halinde, işe giriş bildirgesinin verildiği tarihin öncesindeki çalışma bakımından hak düşürücü sürenin geçtiğinden söz edilemez.
+Yapılacak iş, işin esasına girilerek, çalışmanın kesintisiz devam ettiğinin ortaya çıkması halinde hak düşürücü sürenin geçmeyeceğini göz önünde bulundurarak, çalışmanın blok halinde gerçekleşip gerçekleşmediğini araştırmak, bunun için ihtilaflı döneme ilişkin dönem bordrolarını, ücret ödeme belgelerini, puantajları istemek, dönem bordrolarında kayıtlı ve tarafsız tanıklar saptanarak bunların bilgilerine başvurmak, beyanı alınan tanıkların davalı işyerinde çalıştıklarının denetimini sağlamak bakımından hizmet cetvellerini getirtmek, davalı işyerindeki bordolarda adı geçen kişilerin adreslerinin tespit edilememesi veya beyanları ile yetinilmemesi halinde, Sosyal Güvenlik Kurumu, zabıta, maliye, meslek odası aracılığı ve muhtarlık marifetiyle işyerine o tarihte komşu olan diğer işyerlerinde uyuşmazlık konusu dönemde çalıştığı tespit edilen kayıtlı komşu işyeri çalışanları; yoksa işyeri sahipleri araştırılıp tespit edilerek çalışmanın niteliği ile gerçek bir çalışma olup olmadığı yönünde yöntemince beyanlarını almak ve gerçek çalışma olgusunu somut ve inandırıcı bilgilere dayalı şekilde ortaya koyduktan sonra sonucuna göre karar vermekten ibarettir.
+O halde davacının bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ: Hükmün yukarıda açıklanan nedenlerle BOZULMASINA, temyiz harcının istek halinde davacıya iadesine, 09/06/2014 gününde oybirliğiyle karar verildi.
