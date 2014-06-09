@@ -1,0 +1,6 @@
+15. Ceza Dairesi 2014/12560 E. , 2014/11462 K.
+
+"İçtihat Metni"
+
+Nitelikli dolandırıcılık ve resmi belgede sahtecilik suçundan sanık ... hakkında yapılan yargılama sonunda İstanbul 2. Ağır Ceza Mahkemesinin 2007/235 Esas, 2009/407 sayılı kararı ile gelen dosya Dairemizin 07/05/2014 tarih ve 2012/16666 Esas, 2014/8985 Karar sayılı ilamdaki maddi hatanın düzeltilmesi talebi üzerine Yargıtay Cumhuriyet Başsavcılığının 2010/2099871 sayılı tebliğnamesi ile daireye gönderilmekle incelenerek gereği düşünüldü:
+07/05/2014 tarih ve 2012/16666 Esas, 2014/8985 Karar sayılı ilamın son paragrafında "tüm deliller birlikte değerlendirilmek suretiyle sonucuna göre sanığın hukuki durumunun takdir ve tayini yerine eksik incelemeye dayalı olarak yazılı şekilde beraat kararı verilmesi" yazılmakla maddi hatanın yapıldığı anlaşılmakla, 5560 sayılı Kanunun 29. maddesi ile değişik 5320 sayılı Kanunun 8. maddesinin 1. fıkrası gereğince düzeltilmesi mümkün görüldüğünden, ilamın son paragrafında "tüm deliller birlikte değerlendirilmek suretiyle sonucuna göre sanığın hukuki durumunun takdir ve tayini yerine eksik incelemeye dayalı olarak yazılı şekilde mahkumiyet kararı verilmesi" olarak düzeltilmesine, dosyadaki diğer kısımların aynen bırakılmasına, dosyanın mahalline gönderilmesi için Yargıtay C. Başsavcılığıa TEVDİİNE, 09/06/2014 tarihinde oybirliğiyle karar verildi.
