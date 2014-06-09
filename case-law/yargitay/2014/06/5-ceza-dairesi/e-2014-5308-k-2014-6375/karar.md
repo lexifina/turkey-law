@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2014/5308 E. , 2014/6375 K.
+
+"İçtihat Metni"Görevi kötüye kullanma suçundan sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; ... 19. Ağır Ceza Mahkemesiyle ... 36. Sulh Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve ... 36. Sulh Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 19. Ağır Ceza Mahkemesinin 29/11/2013 gün ve 2013/440 E. 2013/374 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 09/06/2014 tarihinde oybirliğiyle karar verildi.
