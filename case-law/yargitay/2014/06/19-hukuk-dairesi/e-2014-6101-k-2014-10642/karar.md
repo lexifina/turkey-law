@@ -1,0 +1,13 @@
+19. Hukuk Dairesi 2014/6101 E. , 2014/10642 K.
+
+"İçtihat Metni"Davacı ... vek. Av. ... ile davalılar 1)... A.Ş. vek. Av. ... 2)... A.Ş. vek. Av. ... aralarındaki alacak davası hakkında ... 11. Asliye Ticaret Mahkemesinden verilen 05.07.2012 gün ve 2010/64 E., 2012/171 K. sayılı kararının bozulmasına dair Dairemizin 11.09.2013 tarih 2013/15339 E. - 2013/13485 K. sayılı bozma ilamına karşı taraf vekillerince karar düzeltme talep edilmesi ve dosyanın karar düzeltme incelemesi yapılması için elektronik ortamdan Dairemize gönderilmesi üzerine dosya incelendi, gereği konuşuldu.
+
+- K A R A R -
+Adalet Bakanlığı Bilgi İşlem Dairesi Başkanlığı'nın 30.12.2013 tarih 9919 sayılı, Yargıtay 1. Başkanlığı'nın 14.01.2014 gün, 80803665/2013/51/674 sayılı yazıları ile temyiz incelemesi için dosyaların fiziki olarak gönderilmeyeceği dosyadaki tüm belgelerin yerel mahkemece taranarak sisteme aktarılacağı ve bu şekilde dosyanın elektronik ortamda Yargıtay'a gönderileceği, temyiz incelemesinin de elektronik ortamda yapılması gerektiği bildirilmiştir.
+Elektronik ortamdan Dairemize gönderilen temyize konu edilen yukarıda esas nosu yazılı dava dosyasının UYAP ortamında yapılan temyiz incelemesinde;
+Dava dosyası içerisinde yer alan tüm bilgi ve belgelerin elektronik ortama aktarılmadığı anlaşılmıştır.
+Sağlıklı bir temyiz incelemesi yapılabilmesi, dosyada bulunan tüm belgelerin mahkemece UYAP'ta taranması ve UYAP ekranına aktarılması suretiyle mümkündür. Temyize konu dosyada bulunan bir kısım evrakın elektronik ortamda bulunmaması ve türüne uygun, okunaklı şekilde taranmaması halinde temyiz incelemesinin yapılması olanaklı değildir.
+İncelenmesi gereken 08.06.2011 havale tarihli bilirkişi raporu, 01.02.2012 havale tarihli ek bilirkişi raporu, 26.12.2007 tarihli teknik rapor elektronik ortamdan gönderilen dosya içerisinde bulunmamaktadır.
+Bu nedenlerle, mahkemece dava dosyasının yapılacak dizi pusulasına göre eksiksiz ve okunaklı bir şekilde taranması ve UYAP ortamına aktarılarak yeniden gönderilmesi için yerel mahkemesine geri çevrilmesine 25.02.2014 tarih, 2014/2551 Esas, 2014/3651 Karar sayılı kararımız ile karar verilmiştir.
+Dairemizin önceki geri çevirme kararında belirtilen eksiklikler tam olarak giderilmemiş, dosya içerisindeki eksik evraklar istenilen şekilde aktarılmamıştır. Bu nedenle dosyanın ikinci kez geri çevrilmesi gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle dosyanın yerel mahkemesine GERİ ÇEVRİLMESİNE, geri çevirme kararlarının gereklerini tam olarak yerine getirmeyen ilgililer hakkında yasal sorumlulukların doğacağının bilinmesine ve ilgililerin uyarılmasına, 09.06.2014 gününde oybirliğiyle karar verildi.
