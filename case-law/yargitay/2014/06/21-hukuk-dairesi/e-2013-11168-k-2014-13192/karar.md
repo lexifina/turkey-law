@@ -1,0 +1,13 @@
+21. Hukuk Dairesi 2013/11168 E. , 2014/13192 K.
+
+"İçtihat Metni"MAHKEMESİ : Adana 6. İş Mahkemesi
+TARİHİ : 14/02/2013
+NUMARASI : 2012/724-2013/61
+
+Davacı, ödemiş olduğu 15.466,50-TL'nin kendisine ödenmesine karar verilmesini istemiştir.
+Mahkeme ilamında belirtildiği şekilde, isteğin reddine karar vermiştir.
+Hükmün davacı vekili tarafından temyiz edilmesi üzerine temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+
+K A R A R
+
+Dosyadaki yazılara, hükmün Dairemizce de benimsenmiş bulunan yasal ve hukuksal gerekçeleriyle dayanağı maddi delillere ve özellikle bu delillerin takdirinde bir isabetsizlik görülmemesine göre, davacı vekilinin yerinde bulunmayan bütün temyiz itirazlarının reddiyle usul ve kanuna uygun olan hükmün ONANMASINA, aşağıda yazılı temyiz harcının temyiz edene yükletilmesine 09/06/2014 gününde oybirliğiyle karar verildi.
