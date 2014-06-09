@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2014/5706 E. , 2014/6432 K.
+
+"İçtihat Metni"Hakaret suçundan sanık ...'ın yapılan yargılanması sırasında; ... 6. Sulh Ceza Mahkemesiyle ... 3. Sulh Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve ... 3. Sulh Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 6. Sulh Ceza Mahkemesinin 30/05/2013 gün ve 2013/978 E. 2013/808 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 09/06/2014 tarihinde oybirliğiyle karar verildi.
