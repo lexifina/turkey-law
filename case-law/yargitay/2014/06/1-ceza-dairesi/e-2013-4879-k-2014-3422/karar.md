@@ -1,0 +1,11 @@
+1. Ceza Dairesi 2013/4879 E. , 2014/3422 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Nitelikli yağma
+HÜKÜM : Her bir sanık için ayrı ayrı ; 5237 sayılı TCK.nun 149/1-a-c-h,53/1,63 mad. uyarınca 12'şer yıl hapis cezası
+
+TÜRK MİLLETİ ADINA
+
+Toplanan deliller karar yerinde incelenip, sanıklar ... ve ...’ın yağma suçlarının sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suçlarının niteliği tayin, cezayı azaltıcı bir sebep bulunmadığı takdir kılınmış, savunmaları inandırıcı gerekçelerle değerlendirilip reddedilmiş, incelenen dosyaya göre bozma üzerine verilen hükümlerde düzeltme nedeni dışında isabetsizlik görülmediğinden, sanık ... müdafıinin sübuta, takdiri indirim hükmünün uygulanması gerektiğine vs.ye, sanık ... müdafıinin temyiz dilekçesi ve duruşmalı incelemede eksik incelemeye, sübuta vs.ye yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle, T.C. Anayasası'nın 90.maddesi son fıkrası ve Avrupa İnsan Hakları Sözleşmesinin 6/3-c maddesi uyarınca, 5271 sayılı CMK’nun 150, 234 ve 239. maddeleri ile 5320 sayılı Yasanın 13.maddesine dayanılarak hazırlanan Ceza Muhakemesi Kanunu Gereğince Müdafii ve Vekillerin Görevlendirilmeleri ile Yapılacak Ödemelerin Usul ve Esaslarına İlişkin Yönetmeliğin 8.maddesi gereğince, sanık için baro tarafından görevlendirilen zorunlu müdafii ücretlerinin sanıktan alınmasına hükmedilemeyeceği, bu ücretlerin ... Bakanlığı bütçesinde bu amaçla ayrılan ödenekten karşılanacağı gözetilmeksizin, yazılı şekilde zorunlu müdafii ücretlerinin sanıklardan alınmasına karar verilmesi yasaya aykırı ise de, bu husus yeniden yargılamayı gerektirmediğinden, hüküm fıkrasında yargılama gideri ile ilgili
+bölümdeki zorunlu müdafii ücretlerinin çıkartılmasına, sanık...’dan alınmasına karar verilen (929.40) TL yargılama giderinin (57.40) TL olarak, sanık ...’den alınmasına karar verilen (498.40) TL yargılama giderinin (78.40) TL olarak değiştirilmesine karar verilmek suretiyle CMUK nun 322. maddesinin verdiği yetkiye dayanılarak DÜZELTİLEN, hükümlerin tebliğnamedeki düşünce gibi ONANMASINA, 09.06.2014 gününde oybirliği ile karar verildi.
+09.06.2014 gününde verilen iş bu karar Yargıtay Cumhuriyet Savcısı...'in huzurunda ve duruşmada savunmasını yapmış bulunan sanık ... müdafii Avukat ...'ın yokluğunda 12.06.2014 gününde usulen ve açık olarak anlatıldı.
