@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2014/5416 E. , 2014/6383 K.
+
+"İçtihat Metni"Örgüte bilerek ve isteyerek yardım etme suçundan hükümlüler ... ve ...'in yapılan yargılanmaları sırasında; ... 10. (CMK'nın 250. maddesi ile görevli) Ağır Ceza Mahkemesiyle ... 8. (CMK'nın 250. maddesi ile görevli) Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, hükümlülerin mahkum oldukları suçun niteliğine ve ... 10. (CMK'nın 250. maddesi ile görevli) Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 8. (CMK'nın 250. maddesi ile görevli) Ağır Ceza Mahkemesinin 08/01/2014 gün ve 2014/17 Değişik İş sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 09/06/2014 tarihinde oybirliğiyle karar verildi.
