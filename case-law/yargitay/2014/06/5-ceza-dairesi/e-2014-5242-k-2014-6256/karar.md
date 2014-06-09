@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2014/5242 E. , 2014/6256 K.
+
+"İçtihat Metni"Kasten yaralama, hakaret ve birden fazla kişiyle hukuki alacağını tahsil amacıyla tehdit suçlarından sanıklar ... ve ...'in yapılan yargılanmaları sırasında; ... Ağır Ceza Mahkemesiyle ... 1. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine ve CMK'nın 6. maddesi hükmüne aykırı olarak duruşmada görevsizlik kararı veren ... Ağır Ceza Mahkemesinin 04/10/2013 gün ve 2013/80 E. 2013/164 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 09/06/2014 tarihinde oybirliğiyle karar verildi.
