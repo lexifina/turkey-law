@@ -1,0 +1,5 @@
+(Kapatılan) 18. Hukuk Dairesi 2014/2586 E. , 2014/10086 K.
+
+"İçtihat Metni"Davacı ... ile davalı ... aralarındaki kamulaştırma bedelinin tespiti ve taşınmaz malın idare adına tescili davasına dair ... 4. Asliye Hukuk Mahkemesinden verilen 25.01.2013 günlü ve 2011/324-2013/41 sayılı hükmün düzeltilerek onanması hakkında Dairece verilen 08.10.2013 günlü ve 2013/11956-2013/13159 sayılı ilama karşı davalı vekili tarafından karar düzeltme isteminde bulunulmuştur.
+Y A R G I T A Y K A R A R I
+Yargıtay ilamının davacı ile davalı vekiline tebliğine ilişkin tebligat belgesine dosya içerisine rastlanılmamıştır. Yargıtay ilamı taraf vekillerine tebliğ edilmiş ise, tebliğ belgesinin dosyaya konulmasından veya kayıtlara dayanılarak tebliğ tarihinin bildirilmesinden, davacı vekiline tebliğ yapılmamış ise yöntemince tebliği sağlanıp karar düzeltme süresi de beklendikten sonra inceleme yapılmak üzere gönderilmesi için dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 09.06.2014 gününde oybirliğiyle karar verildi.
