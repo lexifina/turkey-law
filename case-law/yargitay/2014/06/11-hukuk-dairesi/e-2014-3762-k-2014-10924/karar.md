@@ -1,0 +1,12 @@
+11. Hukuk Dairesi 2014/3762 E. , 2014/10924 K.
+
+"İçtihat Metni"
+MAHKEMESİ :TİCARET MAHKEMESİ
+
+Taraflar arasında görülen davada .... Asliye Ticaret Mahkemesi’nce bozmaya uyularak verilen 08/10/2013 tarih ve 2013/49-2013/290 sayılı kararın Yargıtayca incelenmesi davalı vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, müvekkilinin iş yerinden alış veriş yapan ve isminin .... olduğunu söyleyen bir şahıstan 8.000 TL bedelli bir çek aldığını, bu çekin karşılıksız çıkması üzerine yapılan ceza yargılamasında söz konusu çek üzerindeki imzanın Erdal Tokat isimli kişiye ait olmadığının ve hesabın açılmasına esas kimlik üzerindeki fotoğrafın da farklı olduğunun ortaya çıktığını, söz konusu çeke dayalı olarak yapılan icra takibinin de semeresiz kaldığını, çek hesabı açarken gerekli dikkat ve özeni göstermeyen davalı bankanın meydana gelen zarardan sorumlu bulunduğunu ileri sürerek, masraflarla birlikte toplam 8.650,69 TL'nın avans faizi ile birlikte davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
+Davalı vekili, anılan çek hesabı açılırken müvekkilinin tüm yükümlülüklerini yerine getirdiğini, kimliği sahte olmasından dolayı müvekkilinin bir sorumluluğunun bulunmadığını, davacının ticari ilişkiye girdiği kişi hakkında gerekli araştırmayı yapmadığı için kusurlu olduğunu savunarak, davanın reddini istemiştir.
+Mahkemece, uyulan bozma ilamı, alınan bilirkişi raporu ve tüm dosya kapsamına göre, somut olayda birinci derecede kusurlu olan davalı bankanın %75, davacının ise %25 oranında zararın meydana gelmesinde müterafik kusurlarının bulunduğu gerekçesiyle, davanın kısmen kabulü ile 6.488,01 TL'nın 29/05/2007 tarihinden itibaren avans faiziyle birlikte davalıdan tahsiline karar verilmiştir.
+Kararı, davalı vekili temyiz etmiştir.
+Dosyadaki yazılara, mahkemece uyulan bozma kararı gereğince hüküm verilmiş olmasına ve delillerin takdirinde bir isabetsizlik bulunmamasına göre, davalı vekilinin bütün temyiz itirazları yerinde değildir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davalı vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı bakiye 308,10 TL temyiz ilam harcının temyiz eden davalıdan alınmasına, 09/06/2014 tarihinde oybirliğiyle karar verildi.
