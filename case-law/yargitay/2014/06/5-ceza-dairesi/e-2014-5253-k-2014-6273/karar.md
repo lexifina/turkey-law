@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2014/5253 E. , 2014/6273 K.
+
+"İçtihat Metni"Tehdit ve hakaret suçlarından sanık ...'nun yapılan yargılanması sırasında; ... ... 18. Sulh Ceza Mahkemesiyle ... 15. Sulh Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve ... ... 18. Sulh Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 15. Sulh Ceza Mahkemesinin 30/09/2013 gün ve 2013/791 E. 2013/755 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 09/06/2014 tarihinde oybirliğiyle karar verildi.
