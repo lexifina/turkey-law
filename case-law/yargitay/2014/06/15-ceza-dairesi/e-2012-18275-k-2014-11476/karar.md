@@ -1,0 +1,20 @@
+15. Ceza Dairesi 2012/18275 E. , 2014/11476 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Nitelikli dolandırıcılık, resmi belgede sahtecilik
+HÜKÜM : Beraat, mahkûmiyet
+
+Dosya incelenerek gereği düşünüldü;
+Dolandırıcılık suçunun oluşabilmesi için;
+Failin bir kimseyi, kandırabilecek nitelikte hileli davranışlarla hataya düşürüp, onun veya başkasının zararına, kendisine veya başkasına yarar sağlaması gerekmektedir. Hile nitelikli bir yalandır. Fail tarafından yapılan hileli davranış belli oranda ağır, yoğun ve ustaca olmalı, sergileniş açısından mağdurun inceleme olanağını ortadan kaldıracak nitelikte bir takım hareketler olmalıdır. Kullanılan hileli davranışlarla mağdur yanılgıya düşürülmeli ve bu yanıltma sonucu yalanlara inanan mağdur tarafından sanık veya bir başkasına haksız çıkar sağlanmalıdır. Hilenin kandırıcı nitelikte olup olmadığı olaysal olarak değerlendirilmeli, olayın özelliği, fiille olan ilişkisi, mağdurun durumu, kullanılmışsa gizlenen veya değiştirilen belgenin nitelikleri ayrı ayrı nazara alınmalıdır.
+TCK'nın 158/1-e bendinde belirtilen, Kamu kurum ve kuruluşlarının zararına olarak dolandırıcılık suçunun işlenmesi, nitelikli hal kabul edilmiştir. Hangi kurum ve kuruluşların, kamusal nitelik taşıdığı, o kurumun kadro bakımından bağlı olduğu durumu düzenleyen mevzuata göre belirlenir. Bu nitelikli halin oluşması için, eylemin kamu kurum ve kuruluşlarının mal varlığına zarar vermek amacıyla işlenmesi gerekir.
+Zarar vermek, kamu kurum ve kuruluşlarından hakkı olmayan bir parayı almak ya da bir borcu geri vermemek şeklinde olabilir. Bu suçun zarar göreni kamu kurum ve kuruluşunun tüzel kişiliğidir. Kamu kurum ve kuruluşlarının zarar görmesi söz konusu değilse bu suç oluşmayacaktır. Dolandırıcılık suçunun Kamu yararına çalışan hayır kurumlarının zararına işlenmesi madde kapsamında değildir.
+Sanığın tanık ... isimli şahsın yanında çalıştığı, tanık ...’nin kullandığı ilaçları hastaneye gidip yazdırmasını söylemesi üzerine, sanığın hastaneye gittiği ancak doktoru bulamayınca masa üzerinde bulunan doktor
+
+Haluk’a ait kaşeyi alarak tanık ...’nin sağlık karnesine ilaçları yazarak kaşe vurup imzalamak suretiyle sahte reçete düzenlediği ve ilaçları eczaneden alarak tanık ...’ye teslim ettiği olayda,
+1- Sanık hakkında nitelikli dolandırıcılık suçundan verilen hükme yönelik incelemede;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, katılan vekilinin yerinde görülmeyen temyiz itirazlarının reddiyle, hükmün ONANMASINA,
+2- Sanık hakkında resmi belgede sahtecilik suçundan verilen hükme yönelik incelemede;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın yerinde görülmeyen temyiz itirazlarının reddine, ancak;
+Sanığın tanık ...’nin kullandığı ilaçlar için sahte reçete düzenlediği, 03/05/2010 tarihli bilirkişi raporunda söz konusu reçetelerde yer alan ilaçların büyük bir çoğunluğunun tanık ...’nin hastalıkları ile ilgili ve bu hastalıkların tedavisinde sürekli kullanılan ilaçlar olduğu, reçetede yer alan az miktarda diğer ilaçların da, üst solunum yolu enfeksiyonu ve gribal enfeksiyon tedavisinde kullanılan antibiyotik, ağrı kesici ve septomatik ilaçlar olduğunun tespit edildiği, sahte olarak düzenlenen reçetelerdeki ilaçların ...’nin kullanmış olduğu hastalıklara ilişkin olduğu ve sağlık karnesinde daha önceden yazılmış bulunan ilaçlarla aynı nitelikte bulunduğunun kabul olunması karşısında, sanığın eyleminin 5237 sayılı TCK’nın 211. maddesinde öngörülen "gerçek bir durumun belgelenmesi amacıyla resmi belgede sahtecilik" suçunu oluşturup oluşturmayacağının karar yerinde tartışılmaması,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, 09/06/2014 tarihinde oybirliği ile karar verildi.
