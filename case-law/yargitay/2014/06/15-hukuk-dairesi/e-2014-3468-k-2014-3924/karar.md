@@ -1,0 +1,10 @@
+15. Hukuk Dairesi 2014/3468 E. , 2014/3924 K.
+
+"İçtihat Metni"
+Davacı birleşen dosyada davalı ... ile davalı birleşen dosyada davacı ... arasındaki davadan dolayı ... 3. Asliye Ticaret Mahkemesince verilen 16.01.2014 gün ve 2013/119-2014/8 sayılı hükmün Yargıtayca incelenmesi davacı birleşen dosyada davalı vekili tarafından istenilmekle dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+
+- K A R A R -
+
+Mahalli mahkemesince verilen kararın temyiz edildiğinden bahisle dosya Dairemize gönderilmiş ise de, temyiz incelemesinin yapılabilmesi için;
+Davacı birleşen dosyada davalı vekilince sunulan temyiz dilekçesi içeriğinden, hem asıl dava hakkında verilen redde dair kararın, hem de birleşen dava hakkında verilen kısmen kabul kararının temyiz edildiği anlaşılmaktadır. Asıl ve birleşen davalar birbirinden bağımsız davalar olup, her bir davada verilen kararın temyiz incelemesinin yapılabilmesi için ayrı ayrı temyiz harçlarının yatırılması zorunludur. İki ayrı uyuşmazlığın tek dosya üzerinden çözüme kavuşturulması bu davaların bağımsız niteliklerinin ortadan kalkmasına neden olmaz. Buna karşılık, asıl ve birleşen davada ayrı ayrı verilen kararları temyiz eden davacı birleşen dosyada davalıdan sadece birleşen davada verilen kısmen kabul kararının temyizinden dolayı 123,60 TL temyiz başvuru harcı ve 768,50 TL nispi peşin harç alınmış, asıl davada verilen ret kararının temyiz başvurusuna ilişkin olarak alınması gerekli 123,60 TL maktu temyiz başvuru harcı ile 25,20 TL maktu temyiz karar harcı alınmamıştır. Bu nedenle, 6100 Sayılı HMK’nın geçici 3. maddesi yollamasıyla 1086 Sayılı HUMK’nın 434/III. maddesinde gösterilen prosedürün uygulanması suretiyle davacı birleşen dosyada davalı ... Kuran tarafından eksik yatırılan 148,80 TL harcın ikmâlinin sağlanması, ondan sonra dosyanın Dairemize gönderilmesi için mahalline geri çevrilmesi gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle anılan eksikliğin giderilmesinden sonra Dairemize gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, 09.06.2014 gününde oybirliğiyle karar verildi.
