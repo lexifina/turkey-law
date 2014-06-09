@@ -1,0 +1,12 @@
+13. Ceza Dairesi 2014/14860 E. , 2014/20368 K.
+
+"İçtihat Metni"Hırsızlık suçundan sanıklar ... ve ... hakkında yapılan duruşma sonunda; hırsızlık suçundan mahkumiyetine ilişkin Afyonkarahisar 4. Asliye Ceza Mahkemesince verilen 03.05.2008 tarih 2007/54 esas 2008/179 sayılı hükmün sanıkların temyizi üzerine Dairemizin 14.05.2012 tarih ve 2011/8564-2012/10947 sayılı ilamı ile oybirliği ile onanması yolundaki kararına karşı, Yargıtay Cumhuriyet Başsavcılığı’nın 08.03.2014 tarih ve 2014/57632 sayılı yazısı ile kararın düzeltilerek onanması itirazı ile dosya gönderilmekle okunarak gereği görüşülüp düşünüldü:
+
+TÜRK MİLLETİ ADINA
+
+Yargıtay Cumhuriyet Başsavcılığı’nın 08.03.2014 tarih ve 2014/57632 sayılı itirazı yerinde görülmüş olduğundan Dairemizin 14.05.2012 tarih ve 2011/8564-2012/10947 sayılı kararının II numaralı kısmı kaldırılarak yeniden yapılan incelemede;
+TCK'nın 53. maddesinde belirtilen haklardan yoksun kılınma kararı verilmemiş ise de; anılan maddenin hükümlülüğün yasal sonucu olup, infaz aşamasında gözetilmesi olanaklı görüldüğünden bozma sebebi yapılmamıştır.
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre; suçun sanık tarafından işlendiğini kabulde ve nitelendirmede usul ve yasaya aykırılık bulunmadığı anlaşılmış, diğer temyiz itirazları da yerinde görülmemiştir.
+Ancak;
+Sanıklar hakkında mahkumiyet hükmü kurulurken gerekçeli kararda tekerrüre esas alınan Samsun 5 Asliye Ceza Mahkemesinin 2005/945 esas 2006/235 karar sayılı ilamının kesin nitelikte olması dikkate alınarak 5320 sayılı Yasanın 8/1. maddesi aracılığıyla halen yürürlükte bulunan 1412 sayılı CMUK'un 305/son maddesi uyarınca tekerrüre esas olamayacağının gözetilmemesi,
+Bozmayı gerektirmiş, sanıklar ... ve ...'in temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün açıklanan nedenle tebliğnameye uygun olarak BOZULMASINA, bozma nedeni yeniden yargılama yapılmasını gerektirmediğinden, 5320 sayılı Yasanın 8/1. maddesi yollamasıyla 1412 sayılı CMUK’un 322. maddesinin verdiği yetkiye dayanılarak hüküm fıkralarından adli sicil kayıtlarında başkaca tekerrüre esas kabul edilen ilam bulunmaması nedeniyle, TCK’nın 58. maddesinin uygulanması ile ilgili kısım çıkarılması suretiyle diğer yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 09.06.2014 tarihinde oybirliği ile karar verildi.
