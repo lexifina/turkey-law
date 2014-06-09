@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2014/5447 E. , 2014/6318 K.
+
+"İçtihat Metni"Aile hukukundan kaynaklanan yükümlülüğün ihlali suçundan sanıklar ... ve ...'ın yapılan yargılanmaları sırasında; ... 2. Ağır Ceza Mahkemesiyle ... 6. Sulh Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve ... 2. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 6. Sulh Ceza Mahkemesinin 11/10/2013 gün ve 2013/898 E. 2013/864 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 09/06/2014 tarihinde oybirliğiyle karar verildi.
