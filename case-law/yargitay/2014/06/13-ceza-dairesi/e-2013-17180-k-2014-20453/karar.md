@@ -1,0 +1,9 @@
+13. Ceza Dairesi 2013/17180 E. , 2014/20453 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Karşılıksız yararlanma
+HÜKÜM : Beraat
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek gereği düşünüldü:
+CMK'nın 260/1. maddesine göre katılan sıfatını alabilecek surette suçtan zarar görmüş bulunanlar için kanun yolunun açık olduğu, müşteki kurumun vekilinin şikayet dilekçesi ile sanığın cezalandırılmasını istediği, müşteki vekili tarafından duruşma günününden önce bildirilen mazeretin mahkemece kabul edildiği, ancak duruşma gününün müşteki vekiline tebliğ edilmediği, müşteki vekilinin mahkemece verilen hükmü temyiz etmekle açıkça katılma iradesinin ortaya koyduğu anlaşıldığından, Dairemizce de benimsenen Yargıtay Ceza Genel Kurulunun 19.10.2010 gün ve 2010/9-149 Esas, 2010/205 Karar sayılı kararında da belirtildiği üzere mağdurun katılan sıfatını alabilecek surette suçtan zarar gördüğü konusunda araştırma yapmayı gerektirecek bir tereddüt bulunmadığı görülmekle, CMK'nın 237/2. maddesi uyarınca suçtan zarar gören müşteki ...'ın davaya katılmasına ve vekilinin katılan vekili olarak kabul edilmesine karar verilmekle, katılan vekilinin temyizi üzerine yapılan incelemede;
+Dosya ve duruşma tutanakları içeriğine, kararın dayandığı gerekçeye, takdire, iddiaya dayanak alınan tespit tutanağında abonesiz sayaçtan elektrik kullanılması dışında, sayaca, yapılan tüketimi kaydetmesine engel olacak bir müdahalede bulunulduğuna, eksik kayda, tüketimin düşürülmesine veya sayacın kullanıcı tarafından sıklıkla değiştirilerek kullanıldığına dair hiçbir tespit yer almadığının, soruşturma evresinde de karşılıksız yararlanmayı ortaya koyan delil toplanmadığının anlaşılmasına göre, katılan vekilinin temyiz itirazı yerinde görülmemiş olduğundan reddiyle usul ve kanuna uygun ve takdire dayalı bulunan hükmün tebliğnameye aykırı olarak ONANMASINA, 09.06.2014 tarihinde oybirliğiyle karar verildi.
