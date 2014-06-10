@@ -1,0 +1,8 @@
+9. Ceza Dairesi 2013/16613 E. , 2014/7049 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : İftira, kişiyi hürriyetinden yoksun kılma
+Hüküm : Beraat
+
+Dosya incelenerek gereği düşünüldü:
+İddianamedeki sevk ve nitelendirmeye, temyizin kapsamına, sevkteki ağırlığa Yargıtay Kanununun 14. maddesi hükmüne, 29.01.2014 tarih ve 28897 sayılı Resmi Gazetede yayımlanan Yargıtay Büyük Genel Kurulunun 24.01.2014 tarih ve 2014/1 sayılı kararına göre işin incelenmesi Yüksek 14. Ceza Dairesinin görevine girdiğinden, Dairemizin GÖREVSİZLİĞİNE, dosyanın ilgili Daireye gönderilmesine, 10.06.2014 tarihinde oybirliğiyle karar verildi.
