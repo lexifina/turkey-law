@@ -1,0 +1,12 @@
+12. Hukuk Dairesi 2014/14791 E. , 2014/16896 K.
+
+"İçtihat Metni"MAHKEMESİ : Ankara 11. İcra Hukuk Mahkemesi
+TARİHİ : 04/02/2014
+NUMARASI : 2013/1229-2014/88
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki borçlu tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... . tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Borçlu, Ankara 8. İcra Müdürlüğü'nün 2007/11491 Esas (yeni Esas 2012/14069) ve Ankara 10. İcra Müdürlüğü'nün 2007/9335 sayılı dosyalarından emekli maaşına konulan haczin kaldırılmasını talep etmiş, mahkemece Ankara 8. İcra Müdürlüğü dosyasında davacı borçlunun emekli maaşına haciz konulması için yazılmış müzekkereye rastlanmadığı ve borçlu tarafından ispatlanamadığı gerekçesiyle Ankara 8. İcra Müdürlüğü'nün 2007/11491 sayılı dosyası ile ilgili şikayetin bu nedenle reddine, yine Ankara 10. İcra Müdürlüğü dosyası ile ilgili şikayeti inceleme görevinin mahkemenin görev alanına girmediği gerekçesiyle reddine karar verildiği anlaşılmıştır.
+Şikayet konusu edilen Ankara 8. İcra Müdürlüğü'nün 2012/14069 Esas (eski Esas 2007/11491) sayılı dosyasının incelenmesinde, borçlunun emekli maaşı üzerine haciz konulması için ilgili kuruma müzekkere yazıldığı ve bu müzekkereye Sosyal Güvenlik Kurumu Başkanlığı Kırıkkale İl Müdürlüğünce 16.05.2008 tarihinde verilen cevapta, haczin sıraya konulduğunun bildirildiği görülmüştür.
+O halde mahkemece, Ankara 8. İcra Müdürlüğü'nün 2012/14069 Esas (eski Esas 2007/11491) sayılı dosyası ile ilgili işin esası incelenerek borçlunun emekli maaşında haciz bulunup bulunmadığı Sosyal Güvenlik Kurumundan sorularak oluşacak sonuca göre karar verilmesi gerekirken eksik inceleme ile yazılı şekilde hüküm tesisi isabetsizdir.
+Öte yandan mahkemenin Ankara 10. İcra Müdürlüğü'nün 2007/9335 sayılı takip dosyasını iş bölümü nedeniyle tefrik ederek ilgili mahkemeye göndermesi gerekirken, mahkemenin görev alanı kapsamında olmadığı gerekçesiyle bu dosya ile ilgili şikayetin reddi yönünde hüküm tesisi de doğru bulunmamıştır.
+SONUÇ : Borçlunun temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 10/06/2014 gününde oybirliğiyle karar verildi.
