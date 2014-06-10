@@ -1,0 +1,9 @@
+8. Ceza Dairesi 2014/1961 E. , 2014/14191 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SEVK : Genel güvenliği kasten tehlikeye sokacak şekilde silahla ateş etme ve 6136 sayılı Yasaya aykırılık
+HÜKÜM : 6136 sayılı Yasanın 13/1 ve 5237 sayılı TCK.nun 106/2...a madde ve fıkraları gereğince hükümlülük ve müsadere
+
+Gereği görüşülüp düşünüldü:
+
+Yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin soruşturma sonucunda oluşan inanç ve takdirine, suçun oluşumuna ve niteliğine uygun kabul ve uygulamasına, hukuka uygun, yasal ve yeterli olarak açıklanan gerekçeye göre sanık müdafiinin, suçun sabit olmadığına ve lehe hükümlerin uygulanmadığına yönelik temyiz itirazları yerinde görülmediğinden reddiyle hükümlerin (ONANMASINA), 10.06.2014 gününde oybirliğiyle karar verildi.
