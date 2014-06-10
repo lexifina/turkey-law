@@ -1,0 +1,8 @@
+7. Ceza Dairesi 2013/16295 E. , 2014/13096 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5607 sayılı kanuna muhalefet
+HÜKÜM : Hükümlülük, müsadere
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Sanığın gıyabında verilen gerekçeli kararın, sanığın duruşmada bildirdiği ancak daha önce tebligat yapılmayan Kocaköy köyü Başkale adresine gönderildiği, tebligatın 06/10/2010 de iade edildiği, aynı adrese Tebligat kanununun 35.maddesine göre 22/12/2010 de tebliğ yapıldığı, mahkemece 26/01/2011 de temyiz olmadığından hükmü kesinleştirdiği ve infaza verdiği, sanığın infazla birlikte karardan haberdar olduğu ve Mahkemeye verdiği 15/09/2011 havale tarihli dilekçesi ile; "Kocaköy" köyünün nüfusa kayıtlı olduğu köy olup kendisinin "Yavuzlar" köyünde ikamet ettiğini, verilen karardan haberinin olmadığını, hükmün tebliğ edilmediğini ileri sürerek, infazın durdurulmasını, kararın tebliğ edilmesini istediğini beyan ettiği, ancak bu dilekçesinde kararın temyizine dair beyanı bulunmadığı, Mahkemenin de 22/09/2011 günlü 2008/591 Esas 2010/279 Karar sayılı ek kararı ile infazın durdurulmasına ve kararın sanığa tebliğine karar verdiği, bunun üzerine sanığa 10/05/2012 de bu ek kararın tebliğ edildiği ancak gerekçeli kararın sanığa tebliğ edilmediği nazara alınarak, kararın sanığa 6099 sayılı Yasa ile değişik 7201 sayılı Yasa hükümlerine göre usulüne uygun olarak tebliği ile temyiz edilmesi halinde temyiz dilekçesi eklendikten ve bu temyize ilişkin ek tebliğname de düzenlendikten sonra iadesi için dosyanın mahalline gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 10.06.2014 günü oybirliğiyle karar verildi.
