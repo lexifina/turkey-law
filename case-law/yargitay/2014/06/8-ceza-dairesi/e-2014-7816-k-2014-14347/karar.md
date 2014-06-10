@@ -1,0 +1,6 @@
+8. Ceza Dairesi 2014/7816 E. , 2014/14347 K.
+
+"İçtihat Metni" 6136 sayılı Yasaya aykırılık suçundan hükümlü ...'nin denetim süresi içinde kasıtlı suç işlediği ve mahkumiyet cezası aldığı anlaşıldığından, sanık hak- kında 04.11.2009 tarih ve 2009/1092 esas, 2009/1293 sayılı kararda belirtilen hükmün, TCK.nun 51/7 maddesi uyarınca aynen infazına ilişkin verilen karara karşı temyiz talebi- nin reddine dair (KAYSERİ) 5. Asliye Ceza Mahkemesinden verilen 15.03.2013 gün ve 2009/1092 esas, 2009/1293 ek karar sayılı hükmün süresi içinde Yargıtay'ca incelenmesi hükümlü tarafından istenilmiş olduğundan dava evrakı C.Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+
+Gereği görüşülüp düşünüldü:
+Hükümlü hakkında erteli hükmün aynen infazına ilişkin karar 5275 sayılı Yasanın 98, 101. maddeleri uyarınca itiraza tabi olup temyiz olanağı bulunmadığı itiraz üzerine verilen kararın da kesin olması nedeniyle, yerel mahkeme tarafından temyiz iste- minin reddine karar verilmesinde bir isabetsizlik görülmediğinden, hükümlü müdafiinin temyiz itirazlarının reddiyle usul ve yasaya uygun bulunan temyiz isteminin reddine ilişkin kararın (ONANMASINA), 10.06.2013 gününde oybirliğiyle karar verildi.
