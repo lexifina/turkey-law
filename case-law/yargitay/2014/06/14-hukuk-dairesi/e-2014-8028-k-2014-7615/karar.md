@@ -1,0 +1,11 @@
+14. Hukuk Dairesi 2014/8028 E. , 2014/7615 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+İhtiyati tedbir isteyenler tarafından, aleyhine ihtiyati tedbir istenen aleyhine 26.03.2014 günlü dilekçe ile ihtiyati tedbir konulması istenmesi üzerine; tedbir talebinin reddine dair verilen 31.03.2014 günlü kararın Yargıtayca incelenmesi davacılar vekili tarafından istenilmek süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya ve içerisindeki bütün evrak incelenerek gereği düşünüldü:
+
+KARAR
+6100 sayılı HMK' nın " Temyiz edilemeyen kararlar" başlıklı 362. maddesinin (f) bendi gereğince geçici hukuki korumalar hakkında verilen kararlar da temyiz edilemeyen kararlar arasında sayılmaktadır.
+Yargıtay İçtihatları Birleştirme Hukuk Genel Kurulunun 21.02.2014 tarihli 2013/1 Esas, 2014/1 sayılı kararı ile de ilk derece mahkemelerince verilen ihtiyati tedbir taleplerinin reddi veya bu taleplerin kabulü itiraz üzerine verilen kararların temyiz yoluyla incelenemeyeceğine karar verildiğinden temyiz talebinin reddi gerekmiştir.
+SONUÇ : Yukarıda açıklanan nedenlerle, temyiz isteğini içeren dilekçenin REDDİNE, gereksiz yatırılan harcın istek halinde yatıranlara iadesine, 10/06/2014 tarihinde oybirliği ile karar verildi.
