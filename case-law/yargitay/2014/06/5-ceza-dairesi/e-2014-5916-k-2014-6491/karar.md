@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2014/5916 E. , 2014/6491 K.
+
+"İçtihat Metni"4320 sayılı Kanuna muhalefet suçundan sanık ...'nun yapılan yargılanması sırasında; ... 1. Aile Mahkemesiyle ... 32. Sulh Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve ... 1. Aile Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 32. Sulh Ceza Mahkemesinin 12/06/2012 gün ve 2011/1743 E. 2012/1451 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 10/06/2014 tarihinde oybirliğiyle karar verildi.
