@@ -1,0 +1,15 @@
+{
+  "court": "Yargıtay",
+  "chamber": "18. Hukuk Dairesi",
+  "chamber_as_listed": "18. Hukuk Dairesi",
+  "esas_no": "2014/5807",
+  "karar_no": "2014/10227",
+  "decision_date": "2014-06-10",
+  "source_system": "Yargıtay Karar Arama",
+  "source_url": "https://karararama.yargitay.gov.tr/getDokuman?id=314705100",
+  "source_id": "314705100",
+  "source_sha256": "cc37426b6720c2e45438736a5a69ed933b8c387e059e4a8a1e79df6eff290e21",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row yargitay:314705100)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published by the Yargıtay (names replaced by \"...\")"
+}
