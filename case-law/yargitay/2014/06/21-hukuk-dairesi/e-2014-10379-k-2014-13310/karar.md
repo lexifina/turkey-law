@@ -1,0 +1,8 @@
+21. Hukuk Dairesi 2014/10379 E. , 2014/13310 K.
+
+"İçtihat Metni"MAHKEMESİ : İstanbul Anadolu 16. İş Mahkemesi
+TARİHİ : 13/02/2014
+NUMARASI : 2013/1315-2014/51
+
+Dava, iş kazası nedeniyle maddi ve manevi tazminat istemine ilişkin olup mahkemece davanın reddine karar verildiği, Hükmün Dairemizce 11.11.2013 gün ve 2013/15757 Esas, 2013/20233 Karar. sayılı ilamı ile bozulduğu, 05/07/2012 gün ve 6352 sayılı Yasa ile 5521 sayılı Yasaya eklenen geçici 2.maddesi uyarınca yapılan incelemeye ve Dairemiz bozma ilamı gerekçesindeki açıklamalar gözetildiğinde mahkemenin direnme kararı yerinde görülmediğinden talebin 10 gün içinde Yargıtay Hukuk Genel Kuruluna iletilmesi gerektiği anlaşılmıştır.
+SONUÇ: Yukarıda yazılı nedenle Yargıtay incelemesine konu olan karar eski hükümde direnmeye ilişkin olup direnme Dairemizce yerinde görülmediğinden dava dosyasının Yargıtay Hukuk Genel Kurulu’na sunulmak üzere Yargıtay Birinci Başkanlığına GÖNDERİLMESİNE, 10/06/2014 gününde oybirliğiyle karar verildi.
