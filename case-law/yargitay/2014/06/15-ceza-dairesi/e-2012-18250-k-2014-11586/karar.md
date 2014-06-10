@@ -1,0 +1,10 @@
+15. Ceza Dairesi 2012/18250 E. , 2014/11586 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hizmet nedeniyle güveni kötüye kullanma
+HÜKÜM : Beraat
+
+Dosya incelenerek gereği düşünüldü;
+Güveni kötüye kullanma suçunun oluşabilmesi için; failin bir malın zilyedi olması, malın iade edilmek veya belirli bir şekilde kullanmak üzere faile rızayla tevdi ve teslim edilmesi, failin kendisine verilen malı, veriliş gayesinin dışında, zilyedi olduğu malda malikmiş gibi satması, rehnetmesi tüketmesi, değiştirmesi veya bozması ve benzeri şekillerde tasarrufta bulunması ya da devir olgusunu inkar etmesi şeklinde, kendisine veya başkasına yarar sağlaması gerekmektedir.
+Sanığın, katılana ait olan otelde resepsiyon görevlisi olarak çalıştığı, görevi nedeniyle kendisine tevdi edilen 150 TL para, anahtar vs. eşyaları yanına alarak otelden ayrıldığı iddia olunan somut olayda; sanığın katılanın otelinde resepsiyon görevlisi olarak beş yıl çalıştığı, otelin anahtarlarının mutat olarak sanıkta bulunduğu, sanığın tanık ... ile birlikte Edremit’e katılandan izin almaksızın gezmeye gittikleri, katılanın ...’ı arayarak geri dönmelerini söylediği ve geri döndükleri, sanığın bu duruma sinirlenerek ani bir kararla işten ayrılmaya karar verdiği, otele gelir gelmez eşyalarını toplayarak ... ile birlikte işten ayrıldığı, sanığın daha sonra anahtarların kendisinde kaldığını fark edince otel çalışanı tanık ...’a teslim ettiği, sanığın mutat olarak kendisinde bulunan anahtarları savunmasının aksine kasten yanına aldığına ve otele ait 150 TL'nin sanık tarafından alındığına dair soyut iddia dışında, cezalandırılmasına yeterli delil elde edilemediği gerekçesiyle verilen beraat kararında bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, katılanın yerinde görülmeyen temyiz itirazlarının reddiyle, hükmün ONANMASINA, 10.06.2014 tarihinde oybirliğiyle karar verildi.
