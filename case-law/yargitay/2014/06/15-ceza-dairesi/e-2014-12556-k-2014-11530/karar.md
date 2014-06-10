@@ -1,0 +1,7 @@
+15. Ceza Dairesi 2014/12556 E. , 2014/11530 K.
+
+"İçtihat Metni"
+Dolandırıcılık ve yaralama suçlarından sanık ...'nin dolandırıcılık suçundan 5237 sayılı TCK'nın 157/1. maddesi uyarınca 2 yıl hapis ve 4.000 TL adli para cezası ve yaralama suçundan aynı Kanunun 86/2. maddesi uyarınca 4 ay hapis cezası ile cezalandırılmasına ilişkin İzmir 23. Asliye Ceza Mahkemesi'nin 28/04/2009 tarihli ve 2007/115 esas, 2009/365 sayılı karar aleyhine vaki temyiz istemi üzerine bozma talebine dayanılarak dava dosyası Yargıtay Cumhuriyet Başsavcılığının 24/01/2012 gün ve 2009/283208 sayılı tebliğnamesiyle dairemize gönderilmiş, Dairemizin, 06/05/2014 tarih ve 2014/8722 Esas-2014/8814 Karar sayılı kararıyla hükmün onanmasına karar verilmiştir.
+6352 sayılı Yargı Hizmetlerinin Etkinleştirilmesi Amacıyla Bazı Kanunlarda Değişiklik Yapılmasına ve Basın Yoluyla İşlenen Suçlara İlişkin Dava ve Cezaların Ertelenmesi Hakkında Kanunun yürürlüğe girmesi üzerine anılan kanunun 99. maddesiyle değişik 5271 sayılı sayılı CMK'nın 308. maddesi uyarınca Yargıtay Cumhuriyet Başsavcılığından yapılan itiraz üzerine dosya incelenerek gereği düşünüldü.
+Yargıtay Cumhuriyet Başsavcılığının itiraz dilekçesinde ileri sürülen düşünce yerinde görülmediğinden REDDİNE,
+Dairemizin 06/05/2014 gün ve 2014/8722 Esas, 2014/8814 Karar sayılı kararının KALDIRILMASINA YER OLMADIĞINA, itirazın incelenmesi için dosyanın Yargıtay Ceza Genel Kurul Başkanlığına sunulmak üzere Yargıtay Cumhuriyet Başsavcılığına GÖNDERİLMESİNE, 10/06/2014 tarihinde oybirliğiyle karar verildi.
