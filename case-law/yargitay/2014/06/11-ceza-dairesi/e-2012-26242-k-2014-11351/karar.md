@@ -1,0 +1,12 @@
+11. Ceza Dairesi 2012/26242 E. , 2014/11351 K.
+
+"İçtihat Metni"Tebliğname No : 11 - 2011/37237
+MAHKEMESİ : İzmir 18. Asliye Ceza Mahkemesi
+TARİHİ : 08/06/2010
+NUMARASI : 2010/25 (E) ve 2010/407 (K)
+SUÇ : Resmi belgede sahtecilik
+
+Yapılan duruşmaya toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma ve kovuşturma neticelerine uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre sanıklar müdafilerinin yerinde görülmeyen temyiz itirazlarının reddine ancak:
+1- Yargıtay İBK'nun 14.12.1992 tarih ve 1/5 ile Ceza Genel Kurulu’nun 24.03.1998 gün ve 54/106 sayılı kararlarında açıklandığı üzere, kambiyo senetlerinde yapılan sahteciliğin resmi belgede yapılmış sayılabilmesi için, ilgili kambiyo senedinin 6762 sayılı Türk Ticaret Kanununda öngörülen bütün unsurlarını taşıması gerekir. Aksi takdirde yasal unsurları taşımayan bir kambiyo senedinde sahtecilik yapılması halinde fiil, özel belgede sahtecilik suçunu oluşturacaktır. TTK.nun 688. maddesi uyarınca bonoda tanzim tarihinin yazılı bulunması zorunludur. Somut olayda dosya içerisinde fotokopisi bulunan suça konu bonoda tanzim tarihinin diğer yazı ve rakamlardan farklı olarak numaratör ile atıldığı görülmekle, tanzim tarihinin bononun sanık tarafından icra takibine verildiği tarihte bulunup bulunmadığı araştırılarak sonucuna göre karar verilmesi gerektiği gözetilmeden eksik soruşturma sonucu yazılı şekilde hüküm kurulması,
+2- Resmi belgede sahtecilik suçunun yaptırımı 765 sayılı TCK'nun 342. maddesinin 1. fıkrasında 2 yıldan 8 yıla kadar ağır hapis olarak öngörülmüş iken 5237 sayılı TCK'nun 204. maddesinin 1. fıkrasında 2 yıldan 5 yıla kadar hapis cezası şeklinde lehe düzenleme yapıldığı, 765 sayılı TCK'nun 29. maddesinde yer alan ölçütlerin 5237 sayılı TCK'nun 61. maddesinde bu suçla ilgili olarak değişmediği, mahkemece karşılaştırma yapılmaksızın 5237 sayılı TCK’nun 204/1 maddesi gereği teşdiden 2 yıl 6 ay hapis cezası verilmiş ise de, 5237 sayılı Yasa ile üst sınırın aşağı çekilmesi nedeniyle yasa koyucunun lehe yaptığı düzenleme de nazara alınarak, 5237 sayılı TCK'ya göre yapılan uygulamada 765 sayılı Yasaya göre belirlenecek cezadan daha az bir ceza takdir ve tayin olunması gerektiğinin gözetilmemesi,
+Yasaya aykırı, sanıklar müdafilerinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 10.06.2014 gününde oybirliğiyle karar verildi.
