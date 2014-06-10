@@ -1,0 +1,8 @@
+13. Ceza Dairesi 2013/16275 E. , 2014/20698 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık, resmi belgenin düzenlenmesinde yalan beyan kullanma
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+İddianamedeki nitelendirmeye, sevke, temyizin kapsamına, Yargıtay Kanunu'nun 14. maddesine ve Yargıtay Büyük Genel Kurulu'nun 09.02.2012 gün ve 2012/1 sayılı kararına göre, işin incelenmesi Yüksek 15. Ceza Dairesi'nin görevine girdiğinden Dairemizin GÖREVSİZLİĞİNE, dosyanın ilgili Daireye GÖNDERİLMESİNE, 10.06.2014 tarihinde oybirliğiyle karar verildi.
