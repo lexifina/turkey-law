@@ -1,0 +1,11 @@
+17. Hukuk Dairesi 2013/7276 E. , 2014/9347 K.
+
+"İçtihat Metni"
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda verilen hüküm davacılar ve davalılari ve ... vekillerince temyiz edilmiş, davalılar ve ... vekilince de duruşma talep edilmiş olmakla duruşma için tayin edilen 10.06.2014 Salı günü davacılar vekili ve ... vekili Av. ... geldiler. Diğer davalılar tarafından gelen olmadı. Temyiz dilekçesinin süresi içinde verildiği anlaşıldıktan ve hazır bulunan taraf vekilleri dinlendikten sonra dosya incelendi, gereği düşünüldü.
+-K A R A R-
+Davacılar vekili, davalı taraflara ait araç sürücülerinin kusurlu hareketleri ile meydana gelen kazada annelerinin öldüğünü açıklayıp, davacılar için 60.000'er TL manevi tazminatın kaza tarihinden itibaren işleyecek yasal faizi ile birlikte davalılardan müştereken ve müteselsilen tahsiline karar verilmesini talep etmiştir.
+Davalılar vekilleri, davanın reddini savunmuştur.
+Mahkemece, iddia, savunma ve toplanan kanıtlara göre; davanın kısmen kabulü ile, davacılar için 20.000'er TL manevi tazminatın kaza tarihinden itibaren işleyecek yasal faizi ile birlikte davalılardan müştereken ve müteselsilen karar verilmiş; hüküm, davalı vekili ile davacılar vekili tarafından temyiz edilmiştir.
+.
+
+Mahkemece toplanıp değerlendirilen delillere, özellikle oluşa ve dosya içeriğine uygun olarak düzenlenen uzman bilirkişi raporunda belirtilen kusur oranının hükme esas alınmasında bir usulsüzlük bulunmamasına ve manevi tazminatın takdirinde B.K.nun 47.maddesindeki özel haller dikkate alınarak hak ve nesafet kuralları çerçevesinde hüküm kurulmuş olmasına göre, davalıve vekili ile davacılar vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, 1.100,00 TL vekalet ücretinin davacılardan alınarak duruşmada vekille temsil olunan davalılar e ...'a verilmesine, 1.100,00 TL vekalet ücretinin davalılar ve ...'dan alınarak duruşmada vekille temsil olunan davacılara verilmesine, aşağıda dökümü yazılı 0,90 TL kalan onama harcının temyiz eden davacılardan alınmasına, aşağıda dökümü yazılı 3.073,60 TL kalan onama harcının temyiz eden davalı ve ...'dan alınmasına 10.6.2014 günü oybirliği ile karar verildi.
