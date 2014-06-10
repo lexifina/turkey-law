@@ -1,0 +1,17 @@
+12. Hukuk Dairesi 2014/14266 E. , 2014/16828 K.
+
+"İçtihat Metni"MAHKEMESİ : Ergani İcra Hukuk Mahkemesi
+TARİHİ : 04/03/2014
+NUMARASI : 2013/9-2014/14
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki alacaklı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+Alacaklı tarafından borçlu limited şirket aleyhine bonoya dayalı olarak kambiyo senetlerine mahsus haciz yoluyla icra takibine başlandığı, örnek 10 numaralı ödeme emri tebliği üzerine borçlunun yasal sürede icra mahkemesine başvurarak şirket yetkilisi S.S.'nın imzası taklit edilerek alınan 08.05.2012 tarihli ortaklar kurulu kararı ile borçlu şirketin 3. kişilere kefil edildiğini ileri sürüp takibin iptalini talep ettiği, mahkemece, ortaklar kurulu kararındaki imzanın S. S. ait olmadığından bahisle itirazın kabulüne karar verildiği anlaşılmıştır.
+Ticari mümessillik; bir sözleşme olmayıp, tek taraflı bir hukuki işlemle verilen temsil yetkisini içerir. Buna bağlı olarak, ticari mümessillik işletme sahibinin iradesine dayanır. Dolayısıyla burada söz konusu olan temsil yetkisi kanuni değil, iradi temsil yetkisidir.
+Ticari mümessilin temsil yetkisinin kapsamı kanunda tam olarak belirlenmiştir. Bu haliyle ticari mümessillik, sınırı kanunla çizilmiş iradi bir temsil yetkisidir. Ticari mümessil, iyiniyetli üçüncü kişilere karşı, işletme sahibi adına kambiyo taahhüdünde bulunmaya ve onun adına işletmenin amacına giren her türlü işlemleri yapmaya yetkili olup açıkça yetkili kılınmadıkça, taşınmazları devredemez veya bir hak ile sınırlandıramaz(BK 450; TBK 548).
+Ticari mümessillik ticaret siciline tescil olunur. Ancak işletme sahibi tescilden önce de temsilcinin yaptığı işlemden sorumludur.(BK. 449/2; TBK. 542/2)
+Ticari mümessil, işletme sahibini temsile yetkili bir kişi olmanın yanı sıra, aynı zamanda ticari işletmenin belirli yetkilere sahip idarecisi niteliğini de taşır. Örneğin bir bankanın genel müdürü, hukuki bakımdan bankanın ticari mümessilidir; ancak idari bakımdan da, yürütme organının bir parçasıdır. Nitekim, ticari mümessilliğin bu yönü, ticari mümessili tarif eden BK 449/l'de "...işlerini idare ..." ibaresiyle vurgulanmıştır.
+Ticaret şirketleri organları aracılığıyla idare ve temsil edildiğinden, ticari mümessil tayin etme yetkisi de organlarına aittir.
+Ticaret şirketlerinde idare ve temsil yetkisine sahip organlar, her ticaret şirketinin türüne göre değişiklik gösterir. Ancak şu hususu belirtmek gerekir ki, ticaret şirketlerinin tümünde ticari mümessil şirket ana sözleşmesiyle de tayin edilebilir.
+Tüm bu açıklamalar ışığında somut olaya bakıldığında; avalist şirket kaşesi üzerindeki imzanın şirketi münferiden temsile yetkili olan A.A. ait olduğu uyuşmazlık konusu değildir. A. A. ticari mümessil sıfatıyla şirketi borçlandırma yetkisi mevcut olup bu konuda kendisine açıkça kambiyo yetkisi verilmesine gerek bulunmamaktadır.
+O halde mahkemece borçlunun itirazının reddine karar verilmesi gerekirken, yazılı gerekçe ile itirazın kabulü yönünde hüküm tesisi isabetsizdir.
+SONUÇ : Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 10.06.2014 gününde oybirliğiyle karar verildi.
