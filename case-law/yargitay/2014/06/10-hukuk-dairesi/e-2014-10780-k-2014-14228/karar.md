@@ -1,0 +1,19 @@
+10. Hukuk Dairesi 2014/10780 E. , 2014/14228 K.
+
+"İçtihat Metni"Mahkemesi :Batman İş Mahkemesi
+Tarihi :25.12.2012
+No :2012/181-2012/1416
+
+Dava, rücuan tazminat istemine ilişkindir.
+Mahkemece, ilamında belirtildiği şekilde davanın kabulüne karar verilmiştir.
+Hükmün, davalı avukatı tarafından temyiz edilmesi üzerine temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+1-Dosyadaki yazılara, toplanan delillere ve hükmün dayandığı gerektirici sebeplere göre, sair temyiz itirazlarının reddine;
+2-Dava; 22.09.2004 tarihli iş kazasında, sürekli iş göremezlik durumuna giren sigortalıya bağlanan gelirler ile yapılan masrafların tahsili istemine ilişkin olup, 5510 sayılı Kanunun 21. maddesiyle yeniden getirilen “sigortalı veya hak sahiplerinin işverenden isteyebilecekleri tutarlarla sınırlı” tazmin hükmünün, 5510 sayılı Kanunun yürürlüğü öncesinde gerçekleşen iş kazalarından kaynaklanan rücuan tazminat davalarında uygulanmasına olanak veren bir düzenleme bulunmadığı gözetildiğinde, davanın yasal dayanağı 506 sayılı Kanunun 26. maddesidir.
+Peşin değer, gelecekte ödenecek gelirlerin, yaş, kesilme ihtimali ve Kurumca belirlenecek iskonto oranı dikkate alınarak hesaplanan tutarını ifade etmekte olup, Kurum iş kazası ya da meslek hastalığı ile malullük sonucu sigortalılara ve bunların ölümü halinde hak sahiplerine yaptığı her türlü ödemelerle bağlamış bulunduğu gelirin başladığı tarihteki ilk peşin sermaye değerini, zarara sebep olan işveren ya da üçüncü kişilere rücu etmektedir. Kurumun, sigortalı veya hak sahiplerine bağladığı ilk peşin sermaye değerli gelirden fazlasını isteme hakkı bulunmadığı gibi, Kurumun ödemediği veya ödemeyecek olduğu gelir kesimini rücuan isteyemeyeceği yönü de, tazmine yönelik davada gözetilmesi gereken genel ilkeler arasında bulunmaktadır.
+Somut olayda; iş kazasına uğrayan sigortalı Ş..Y..’a %23,2 sürekli iş göremezlik derecesine göre gelir bağlandığı, Ankara 13. İş Mahkemesinin 2008/694 E., 2009/9 K. Sayılı tazminat davasındaki Sürekli İş Göremezlik Derecesi Tespit Kararı ile 26.02.2007 tarihli aylık değişiklik kararından sigortalının sürekli iş göremezlik derecesinin %10,30’a düştüğü, 01.03.2005-25.03.2007 tarihleri arasında
+sigortalıya fuzulen ödenen 8.129,76 TL’nin adına borç kaydedildiği anlaşılmaktadır.
+Sürekli iş göremezlik derecesindeki düşmeye bağlı olarak değişime uğrayan gelir, yüksek iş göremezlik oranı nedeniyle bağlanmış olan başlangıçtaki gelir olup; gelir hesabındaki unsurlardan biri olan iş göremezlik oranındaki düşme karşısında, başlangıçtaki gelirin, değişen iş göremezlik oranına uyarlanması zorunluluğu bulunmaktadır.
+Bu durumda, peşin sermaye değerli gelirin, gelir başlangıç tarihi itibariyle, düşen iş göremezlik oranına göre belirlenmesi zorunlu olup; yeni oran üzerinden belirlenmiş olan peşin sermaye değerli gelire, gelir başlangıç tarihinden sürekli iş göremezlik derecesinin düştüğü tarihe kadar ödenen gelirin (fiili ödemelerin), yüksek iş göremezlik oranı ile düşen iş göremezlik oranı arasındaki fark iş göremezlik oranına karşılık gelen miktarının ilavesi gerekecektir. Öte yandan, başlangıçtaki gelir onay tarihinin esas alınması gereği de sürecektir.
+Mahkemece yukarıda açıklanan maddi ve hukuki ilkeler gözetilerek, davalının tazmin ile sorumlu olduğu miktar belirlendikten sonra hasıl olacak sonuca göre karar verilmesi gerekirken, eksik inceleme ve yanılgılı değerlendirme ile yazılı şekilde karar verilmiş olması, usul ve yasaya aykırı olup, bozma nedenidir.
+O halde, davalı vekilinin bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ: Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA, temyiz harcının istem halinde davalıya iadesine, 10.06.2014 gününde oybirliği ile karar verildi.
