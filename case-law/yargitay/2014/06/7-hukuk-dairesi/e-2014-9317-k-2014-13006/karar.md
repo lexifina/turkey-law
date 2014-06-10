@@ -1,0 +1,6 @@
+(Kapatılan) 7. Hukuk Dairesi 2014/9317 E. , 2014/13006 K.
+
+"İçtihat Metni"
+Yargıtay 7.Hukuk Dairesinin İş Bölümü alanı Yargıtay Büyük Genel Kurulunun 24/01/2014 tarih 2014/1 sayılı kararında belirtilen işlerle sınırlıdır.
+İnceleme konusu karar, kurumca yapılan ödemenin haksız olarak ödendiğinin anlaşılması sonrası tahsiline ilişkin olup, belirgin şekilde Yargıtay Büyük Genel Kurulu kararı kapsamı dışında bulunmakta ve niteliği bakımından Yargıtay (10) Hukuk Dairesinin işbölümü alanı içine girmektir.
+SONUÇ: Yukarıda açıklanan nedenlerden ötürü dava dosyasının Yargıtay (10). Hukuk Dairesine GÖNDERİLMESİNE, 10/06/2014 gününde oybirliğiyle karar verildi.
