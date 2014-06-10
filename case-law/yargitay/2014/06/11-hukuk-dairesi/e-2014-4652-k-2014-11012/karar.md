@@ -1,0 +1,12 @@
+11. Hukuk Dairesi 2014/4652 E. , 2014/11012 K.
+
+"İçtihat Metni"
+MAHKEMESİ : ....FİKRÎ VE SINAÎ HAKLAR HUKUK MAHKEMESİ
+
+Taraflar arasında görülen davada .....Fikrî ve Sınaî Haklar Hukuk Mahkemesi’nce verilen 31/12/2013 tarih ve 2011/107-2013/316 sayılı kararın Yargıtayca incelenmesi davalı vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla dava, 6100 sayılı Kanun'un geçici 3/2. maddesi delaletiyle uygulanması gereken HUMK'nın 3156 sayılı Kanun ile değişik 438/1 maddesi hükmü gereğince miktar veya değer söz konusu olmaksızın duruşmalı olarak incelenmesi gereken dava ve işlerin dışında bulunduğundan duruşma isteğinin reddiyle incelemenin dosya üzerinde yapılmasına karar verildikten sonra, dava dosyası için Tetkik Hakimi Sonay Demiralap Yavaş tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, müvekkilinin 2000/09030 sayılı ".....+ŞEKİL" markasının bulunduğunu, davalının 2008/2004 sayılı ".... " markasını tescil ettirdiği şekilde değil müvekkilinin tanınmış markasıyla iltibas oluşturacak şekilde "...." şeklinde kullandığını ileri sürerek, markaya tecavüzün durdurulmasına, fazlaya ilişkin hakları saklı kalmak koşuluyla şimdilik 10.000,00TL maddi, 5.000,00TL manevi tazminata karar verilmesini talep ve dava etmiştir.
+Davalı vekili, davacı markasının tanınmışlık kriterlerine uymadığını, "...." kelimesinin coğrafi bir işaret olduğunu savunarak, davanın reddini istemiştir.
+Mahkemece, iddia, savunma, benimsenen bilirkişi raporu ve dosya kapsamına göre, davalı eyleminin markaya tecavüz ve haksız rekabet oluşturduğu gerekçesiyle, davanın kısmen kabulü ile markaya tecavüzün ve haksız rekabetin tespiti ile tecavüzünün durdurulmasına, tecavüzün önlenmesine, 10.000,00TL maddi, 3.000,00TL manevi tazminatın tahsilene karar verilmiştir.
+Kararı, davalı vekili temyiz etmiştir.
+Dava dosyası içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre, davalı vekilinin tüm temyiz itirazları yerinde değildir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davalı vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı bakiye 665,05 TL temyiz ilam harcının temyiz edenden alınmasına, 10/06/2014 tarihinde oybirliğiyle karar verildi.
