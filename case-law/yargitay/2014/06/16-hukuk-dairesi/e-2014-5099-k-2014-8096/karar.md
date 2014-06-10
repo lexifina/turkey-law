@@ -1,0 +1,8 @@
+16. Hukuk Dairesi 2014/5099 E. , 2014/8096 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+1- Dava konusu 116 ada 32 parsel sayılı taşınmazın tespitine esas olan ve 4753 sayılı Yasaya göre oluşturulan 160 (ifrazen 526 ve 527) numaralı toprak tevzi parselinin dayanağı olan 13.12.1961 tarih 232 sıra numaralı tapu kaydının (köy, mahalle, mevki, cins, sınırlar, yüzölçümü, malik, hisse, geldi, gitti ve revizyona ilişkin tüm bilgileri içerir ve okunaklı şekilde) tüm tesis ve tedavüllerinin, varsa tesis ve ifraz haritalarının,
+2- Dava konusu 116 ada 32 parsel sayılı taşınmazın tespitine esas olan ve 4753 sayılı Yasaya göre oluşturulan 160 (ifrazen 526 ve 527) numaralı toprak tevzi parselinin dayanağı olan 98 tahrir numaralı vergi kaydının tesisinden itibaren tüm tedavüllerinin, ayrıca bu kaydın kadastro çalışmaları sırasında revizyon görüp görmediğinin Kadastro ve Tapu Müdürlüklerinden ayrı ayrı sorularak alınacak cevabi yazıların, varsa revizyon gördüğü parsellere ait kadastro tutanaklarının onaylı örneklerinin, kesinleşmişlerse tapu kayıtlarının onaylı örneklerinin,
+3- Dava konusu 116 ada 32 parsel sayılı taşınmaza komşu 36 ve 37 parsel sayılı taşınmazların kesinleşme durumlarını gösterir şekilde kadastro tutanaklarının, varsa tespit dayanağı belgelerinin (tüm tesis ve tedavülleri ile birlikte), tutanaklar kesinleşmiş ise kadastro sonucu oluşan tapu kayıtlarının onaylı örneklerinin getirtilerek dosyasına konulması, bundan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 10.06.2014 gününde oybirliğiyle karar verildi.
