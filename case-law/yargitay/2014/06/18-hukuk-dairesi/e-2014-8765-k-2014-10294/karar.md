@@ -1,0 +1,17 @@
+18. Hukuk Dairesi 2014/8765 E. , 2014/10294 K.
+
+"İçtihat Metni"MAHKEMESİ : Karacasu Asliye Hukuk Mahkemesi
+TARİHİ : 14/08/2013
+NUMARASI : 2007/236-2013/80
+
+Dava dilekçesinde, Kamulaştırma Yasasının 4650 Sayılı Yasayla değişik hükümleri uyarınca, kamulaştırma bedelinin tespiti ve taşınmaz malın idare adına tescili istenilmiştir. Mahkemece davanın kabulüne karar verilmiş, hüküm taraf vekillerince temyiz edilmiştir.
+Y A R G I T A Y K A R A R I
+Temyiz istemlerinin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+Dosyadaki yazılara, kararın dayandığı kanıtlarla yasal gerektirici nedenlere ve özellikle kanıtların takdirinde bir isabetsizlik görülmemesine göre sair temyiz itirazları yerinde değildir.
+Ancak;
+1-Kamulaştırma Yasasının 4650 Sayılı Yasayla değişik 11.maddesinin birinci fıkrasının (f) bendi uyarınca arazilerde değerlendirme, taşınmazın değerlendirme tarihindeki mevki ve şartlarına göre olduğu gibi kullanılması halinde getireceği yıllık net gelire göre yapılır. Birden çok ürün yetiştirilebilen yörelerde gerçek değere ulaşılabilmesi için tek ürünle yetinilmeyerek çevrede ekilmesi mutad olan ürünler dikkate alınır. Net gelirin hesaplanmasında münavebeye alınan ürünlerin dekar başına ortalama verimi ve üretim giderleri ile kg başına ortalama satış fiyatlarının gıda, tarım ve hayvancılık ilçe müdürlüğünden getirtilecek listelerde yazılı verilere uygun olması gerekir.
+Buna göre mahkemece, dava konusu taşınmazlardan . parsel için, taşınmazın bulunduğu yörede kuru şartlarda ekilmesi mutad olup münavebeye alınacak ürünlerin neler olduğu K. Gıda, Tarım ve Hayvancılık İlçe Müdürlüğün'den sorulup, buğdayın yanında en az bir ürün daha alınıp, bunun da değerlendirme yılında dekar başına asgari ve azami verimi, üretim gideri ve toptan satış fiyatı getirtilip ek rapor alınarak sonucuna göre hüküm kurulması gerekirken buğdayın yanında kuru ot un münavebeye alınarak yapılan hesaplamaya göre karar verilmiş olması,
+2-Dava konusu taşınmazlardan. parsel yönünden, taşınmazın ½ si zeytinlk, ½ si kuru tarım arazisi olduğuna göre zeytinlik olan kısmın kapama zeytinlik, diğer kısmın kuru tarım arazisi olarak buğday yanında mutad ürün alınarak hesaplama yapılması gerekirken Yargıtay uygulamalarına aykırı olarak zeytinin münvebeye alınarak değer verilmiş olması,
+3-01.10.2011 gün ve 662 sayılı Kanun Hükmünde Kararname ile 6200 sayılı Devlet Su İşleri Genel Müdürlüğü'nün Teşkilat ve Görevleri Hakkında Kanun'a eklenen geçici 9. maddenin 3. paragrafında ise DSİ'nin mülkiyetinde iken 5018 sayılı Kanunun geçici 12. maddesi gereğince Hazineye devredilen ve DSİ faaliyetleri için Hazine adına kamulaştırılan taşınmazlardan bu maddenin yayımı tarihi itibarıyla satışı yapılmamış, başka kurum ve kuruluşlara tahsis edilmemiş ve devredilmemiş olanların mülkiyetinin, bu maddenin yayımı tarihinden itibaren altı ay içinde DSİ adına re'sen tescil edileceği, tescil işlemi nedeniyle hiç bir bedel ve harç alınmayacağı hükmünü içerdiğinden, kamulaştırılan taşınmazın davacı Devlet Su İşleri Genel Müdürlüğü adına tesciline karar verilmesi gerekirken Hazine adına tesciline karar verilmiş olması,
+Doğru görülmemiştir.
+Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA, temyiz peşin harçlarının istek halinde temyiz edenlere iadesine, 10.06.2014 gününde oybirliğiyle karar verildi.
