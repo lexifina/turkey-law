@@ -1,0 +1,7 @@
+14. Hukuk Dairesi 2014/5557 E. , 2014/7735 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı-davalı vekili tarafından, davalı-davacılar aleyhine 15.01.2008 gününde verilen dilekçe ile elatmanın önlenmesi ve kal ikinci kademede tazminat; birleştirilen davada ise davacı ... vd. tarafından davalı ... aleyhine 02.02.2011 tarihli dilekçe ile TMK'nın 725. maddesi uyarınca temliken tescil istenmesi üzerine yapılan muhakeme sonunda; asıl davada elatmanın önlenmesi ve kal talebinin kabulüne, birleştirilen davanın reddine dair verilen 02.04.2013 günlü hükmün Yargıtayca, duruşmalı olarak incelenmesi asıl davanın davalıları vekilleri tarafından istenilmekle, tayin olunan 10.06.2014 günü için yapılan tebligat üzerine temyiz eden gelmedi. Karşı taraftan asıl dava davacısı vekili Av. ... geldi. Açık duruşmaya başlandı. Süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra gelen tarafın sözlü açıklamaları dinlendi. Duruşmanın bittiği bildirildi. İş karara bırakıldı. Bilahare dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+_K A R A R_
+Yapılan yargılamaya, toplanan delillere ve dosya içeriğine göre, mahkeme kararı ve dayandığı gerekçeler usul ve yasaya uygun bulunduğundan yerinde olmayan temyiz itirazlarının reddiyle hükmün ONANMASINA, 1.100 YTL Yargıtay duruşma vekalet ücretinin asıl dava davalılarından alınarak davacı ...'a verilmesine, aşağıda yazılı onama harcının temyiz edene yükletilmesine, 10.06.2014 tarihinde oybirliği ile karar verildi.
