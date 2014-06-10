@@ -1,0 +1,15 @@
+11. Ceza Dairesi 2012/27378 E. , 2014/11373 K.
+
+"İçtihat Metni"Tebliğname No : 11 - 2010/99485
+MAHKEMESİ : Çubuk Asliye Ceza Mahkemesi
+TARİHİ : 10/11/2009
+NUMARASI : 2008/806 (E) ve 2009/636 (K)
+SUÇ : Resmi belgede sahtecilik
+
+1- Belgelerde sahtecilik suçlarında aldatma yeteneğinin bulunup bulunmadığının takdiri hakime ait olduğu cihetle, mahkumiyet hükmünün konusunu teşkil eden suça konu bono celp edilip incelenmek suretiyle, özelliklerinin duruşma tutanağına yazılması, tahrifatın iğfal kabiliyetinin bulunup bulunmadığının karar yerinde tartışılması ve denetime olanak verecek şekilde dosya içine konulması gerektiğinin gözetilmemesi,
+2- Sanığın aşamalarda, katılanın kendisinden aldığı oto lastikleri karşılığında suça konu bononun düzenlendiğini savunması, dosya içerisinde bonodaki miktar ve tarihle uyumlu olarak katılan adına düzenlenmiş 03.04.2006 tarihli faturanın bulunması, bu tarihten önceki ve sonraki faturalarda tarih ve numaralar arasında uyumsuzluk bulunmaması, Ankara Vergi Dairesi'nin 08.09.2009 tarih ve 21510 sayılı bilgilendirme yazısında faturanın aynı tarihli olarak yevmiye defterine kaydedildiğinin bildirilmesi karşısında, sanığın eyleminin 5237 sayılı TCK.nun 211. maddesinde öngörülen "bir hukuki ilişkiye dayanan alacağın ispatı veya gerçek bir durumun belgelenmesi amacıyla resmi belgede sahtecilik" suçunu oluşturacağı gözetilmeden yazılı şekilde hüküm kurulması,
+Kabule göre;
+3- Ayrıntıları Yargıtay Ceza Genel Kurulu'nun 03.02.2009 gün ve 2008/250-13 sayılı kararında açıklandığı üzere, hükmün açıklanmasının geri bırakılmasına ilişkin 5271 sayılı CMK.nun 231/6-c madde ve bendinde işaret olunan, zarar kavramının kanaat verici basit bir araştırma ile belirlenebilir, ölçülebilir maddi zararlara ilişkin olduğu, manevi zararların bu kapsama dahil edilmemesi gerektiği, zarar koşulunun ancak zarar suçlarında dikkate alınması gereken bir unsur olduğu, suça konu senet ile ilgili başlatılan icra takibinin akıbeti araştırılıp somut zarara ilişkin katılanın da beyanına başvurularak senet bedelinin ödenip ödenmediğinin tespitinden sonra değerlendirme yapılması gerekirken yazılı şekilde "zararın karşılanmamış olması nedeniyle” sanık hakkında "hükmün açıklanmasının geri bırakılmasına yer olmadığına” karar verilmesi,
+4- Uzun süreli hapis cezası ertelenen sanık hakkında 5237 sayılı TCK’nun 53. maddesinin 3. fıkrası uyarınca aynı maddenin 1. fıkrasının c bendinde yer alan hak yoksunluğunun sanığın kendi alt soyu üzerindeki yetkileri açısından hiç bir şekilde uygulanamayacağı gözetilmeden yazılı şekilde hüküm kurulması,
+5- Suça konu bononun ilk düzenlendiği andaki 160 TL'lik değeri itibariyle geçerli olduğu gözetilerek, bonoya bu miktar üzerinden geçerli olduğu şerhi düşülüp, hak sahibine iadesi yerine yazılı şekilde müsaderesine karar verilmesi,
+Yasaya aykırı, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, 10.06.2014 gününde oybirliğiyle karar verildi.
