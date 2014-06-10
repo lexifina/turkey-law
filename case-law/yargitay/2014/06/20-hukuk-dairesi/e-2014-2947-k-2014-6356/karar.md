@@ -1,0 +1,8 @@
+20. Hukuk Dairesi 2014/2947 E. , 2014/6356 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki davanın yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+Davacı, ... Köyünde bulunan dava dilekçesinde sınırlarını bildirdiği taşınmazı 46 yıldır malik sıfatı ile zilyet olarak kullandığını, kazandırıcı zamanaşımı zilyetliği yoluyla taşınmaz edinme koşullarının yararına oluştuğunu iddia ederek taşınmazın adına tapuya tesciline karar verilmesini talep ve dava etmiştir.Mahkemece davanın reddine karar verilmiş, hüküm davacı tarafından temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya göre dava, Medenî Kanunun 713. maddesi hükmü uyarınca tapusuz olan taşınmazın tescili istemine ilişkindir.Çekişmeli taşınmazın bulunduğu yerde 1975 yılında orman kadastrosu ve 1744 sayılı Kanunla değişik 2. madde uygulaması, 1989 yılında sınırlandırması yapılmamış ormanların kadastrosu ile 3302 sayılı Kanun ile değişik 6831 sayılı Kanunun 2/B madde uygulaması ve aplikasyon yapılmıştır.İncelenen dosya kapsamına, kararın dayandığı gerekçeye, uzman orman bilirkişi tarafından 1975 yılında kesinleşen orman kadastrosu, eski tarihli hava fotoğrafı ve memleket haritasına dayalı olarak yöntemine uygun biçimde yapılan inceleme ve araştırmada çekişmeli taşınmazın orman sayılan yerlerden olduğu belirlenerek yazılı biçimde hüküm kurulmasında bir isabetsizlik bulunmadığına göre, yerinde görülmeyen temyiz itirazlarının reddi ile usûl ve kanuna uygun olan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edene yükletilmesine 10/06/2014 günü oy birliği ile karar verildi.
