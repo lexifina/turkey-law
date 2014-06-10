@@ -1,0 +1,11 @@
+11. Ceza Dairesi 2014/8765 E. , 2014/11360 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Sahte fatura düzenlemek
+HÜKÜM : 765 sayılı TCK'nun 102/4, 104/2. maddeleri gereğince zamanaşımı nedeniyle sanıklar hakkındaki kamu davasının ortadan kaldırılmasına
+
+I- Katılan idare vekilinin, “2002, 2003 ve 2004 takvim yıllarında sahte fatura düzenlemek” suçlarından açılan kamu davasının zamanaşımı nedeniyle düşürülmesi kararına yönelik hükümlerin temyizi üzerine yapılan incelemede;
+5237 sayılı Türk Ceza Kanununun 7 ve 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükmü karşısında; sanıklara yüklenen “2002, 2003 ve 2004 takvim yıllarında sahte fatura düzenlemek” suçlarının yasada gerektirdiği cezalarının türleri ve üst sınırları itibariyle tabi oldukları, suç tarihlerinde yürürlükte bulunan ve lehe olan 765 sayılı TCK'nun 102/4 ve 104/2 maddelerinde öngörülen dava zamanaşımlarının, suçların işlendiği 31.12.2002, 31.12.2003 ve 31.12.2004 tarihlerinden, hüküm tarihine kadar gerçekleştiğinin gerekçeleri mahkemece dosya içeriğine uygun biçimde gösterilerek kabul ve takdir kılınmış olduğundan, katılan idare vekilinin yerinde görülmeyen temyiz itirazlarının reddiyle, “2002, 2003 ve 2004 takvim yıllarında sahte fatura düzenlemek” suçlarından açılan kamu davasının zamanaşımı nedeniyle düşürülmesine ilişkin hükümlerin istem gibi ONANMASINA,
+II- Katılan vekilinin “2005 takvim yılında sahte fatura düzenlemek” suçundan açılan kamu davasının zamanaşımı nedeniyle düşürülmesine ilişkin hükme yönelik temyizine gelince;
+2005 takvim yılında hangi tarihe kadar sahte fatura düzenlendiğinin tespiti ile 5237 sayılı TCK.nun yürürlüğe girdiği 01.06.2005 tarihinden sonra da sahte fatura düzenlendiğinin belirlenmesi halinde anılan Kanunun 66/1-e ve 67/4 maddelerinde öngörülen 12 yıllık dava zamanaşımının gerçekleşmeyeceği gözetilmeden, 2005 yılında işlendiği iddia olunan suç tarihinin ne olduğu da gösterilmeden eksik soruşturma sonucu yazılı şekilde düşme kararı verilmesi,
+Yasaya aykırı, katılan vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden, sair yönleri incelenmeyen hükmün bu sebepten dolayı, 5320 sayılı Kanunun 8/1. maddesi uyarınca istem gibi BOZULMASINA, 10.06.2014 gününde oybirliğiyle karar verildi.
