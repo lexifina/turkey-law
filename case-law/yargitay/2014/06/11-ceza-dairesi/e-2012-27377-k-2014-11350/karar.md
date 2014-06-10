@@ -1,0 +1,12 @@
+11. Ceza Dairesi 2012/27377 E. , 2014/11350 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik, dolandırıcılık
+HÜKÜM : 1- Sahtecilik suçundan; 5237 sayılı TCK'nun 204/1, 62/1, 53 maddeleri gereğince 1 yıl 8 ay hapis cezası ile cezalandırılmasına, hükmün açıklanmasının geri bırakılmasına yer olmadığına,
+2- Dolandırıcılık suçundan; 5237 sayılı TCK'nun 157/1, 62/1, 52, 53. maddeleri gereğince 10 ay hapis cezası ile cezalandırılmasına, hükmün açıklanmasının geri bırakılmasına yer olmadığına
+
+1- Sanığın "resmi belgede sahtecilik" suçundan kurulan mahkumiyet hükmüne yönelik temyiz itirazlarının incelenmesinde;
+Toplanan deliller karar yerinde incelenip, sanığa yüklenen suçun sübutu kabul, soruşturma ve kovuşturma sonuçlarına uygun şekilde vasfı tayin, cezayı azaltıcı sebebin derecesi takdir kılınmış, CMK'nun 231. maddesinin uygulanmama gerekçesi gösterilmiş ve incelenen dosyaya göre verilen hükümde bir isabetsizlik görülmemiş olduğundan, sanık müdafiinin yerinde görülmeyen temyiz itirazlarının reddiyle hükmün istem gibi ONANMASINA,
+2- Sanığın "dolandırıcılık" suçundan kurulan mahkumiyet hükmüne yönelik temyiz itirazlarının incelenmesine gelince;
+Yargıtay Ceza Genel Kurulunun 03.03.1998 gün, 8/69 sayılı kararı ile buna uyumlu Daire kararlarında da açıklandığı üzere, önceden doğan bir borç nedeniyle sonradan senet düzenlenip verilmesi halinde, borç daha önce oluştuğundan senet ile arasında nedensellik bağı bulunmayacağı, bu nedenle hile unsuru olarak kabul edilemeyeceği katılanın duruşmadaki beyanında, sanığın kendisinden peyder pey gıda maddesi aldığını karşılığında, sanık tarafından kendisine suça konu üç adet senedin verildiğini belirtmesi karşısında, gerçeğin kuşkuya yer vermeyecek şekilde belirlenebilmesi ve suçun unsurlarının tespiti amacıyla, katılanın bu hususta ayrıntılı beyanı alınarak, suça konu senetlerin önceden doğan bir borca karşılık verilip verilmediğinin tespit edilmesi, senetlerin önceden doğan borç nedeniyle verilmiş olmaları halinde "dolandırıcılık" suçunun unsurları itibariyle oluşmayacağı gözetilmeden, eksik inceleme ile yazılı şekilde mahkumiyet hükmü kurulması,
+Yasaya aykırı, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükümlerin bu sebeplerden dolayı, 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 10.06.2014 gününde oybirliği ile karar verildi.
