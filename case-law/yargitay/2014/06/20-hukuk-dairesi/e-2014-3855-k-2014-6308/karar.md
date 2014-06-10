@@ -1,0 +1,10 @@
+20. Hukuk Dairesi 2014/3855 E. , 2014/6308 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasında görülen dava sırasında davalılardan ... vekili tarafından reddi hâkim yoluna başvurulmuştur.
+Ret talebini inceleyen merci tarafından verilen kararın Yargıtayca incelenmesi davalılardan ... vekili tarafından istenilmiş olmakla, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya içindeki tüm belgeler incelendi, gereği düşünüldü:
+K A R A R
+Taraflar arasında görülen dava sırasında davalılardan ... vekili tarafından 01.10.2013 tarihli dilekçe ile özetle "...bekletici mesele nedeniyle yargılamanın uzatıldığı, hâkim hakkında Hakimler ve Savcılar Yüksek Kurulu'na şikayette bulunulduğu...” gerekçeleriyle reddi hâkim yoluna başvurulmuştur.
+Reddedilen Hâkim ... ( ... )'ın, talebin reddinin gerektiği yönündeki görüşü üzerine dosyayı inceleyen merci tarafından reddi hâkim talebinin reddine ve ret talebinde bulunan hakkında disiplin para cezası tayinine yer olmadığına ilişkin verilen karar, davalılardan ... vekili Av. ... tarafından temyiz edilmiştir.
+Yargılamanın devamı sırasında taraflardan birinin mahkeme hâkimi hakkında şikayette bulunması veya aleyhine dava açması, H.M.K.’nın 36/1-d maddesinde belirtilen “davalı olmak” anlamında yorumlanamaz. Aksine bir yorum, yargılama yapan tüm hâkimlerin kötü niyetli taraflarca reddedilmesini kolaylaştıracağı gibi, bu hakkı kötüye kullanmak isteyenlerin davranışını da korumak anlamına gelir. Hiçbir hukuk kuralı, kötü niyetliyi korumaz. Aksini kabul etmek, kötü niyetli kişilerce açılacak uydurma dava ve şikayetler sonucu, davaya bakan hâkimlerin sağlıklı, baskıdan uzak ve hür iradeleri ile görev yapmalarına engel olacağı gibi, tabiî hâkim ilkesini de zedeleyecektir. Bu nedenle, konuyu inceleyen mercinin H.M.K.’nun 36/1-d. maddesi hükmünü yorumlaması usûl ve kanunlara uygun görüldüğünden, davalılardan ... vekilinin yerinde görülmeyen temyiz itirazlarının reddi ile hükmün ONANMASINA, aşağıda yazılı onama harcının davalı ...'a yükletilmesine 10/06/2014 günü oy birliği ile karar verildi.
