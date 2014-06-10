@@ -1,0 +1,9 @@
+20. Hukuk Dairesi 2014/4652 E. , 2014/6349 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Taraflar arasında görülen dava sırasında davacı tarafından reddi hâkim yoluna başvurulmuştur.
+Red talebini inceleyen merci tarafından verilen kararın Yargıtay'ca incelenmesi davacı tarafından istenilmiş olmakla, süresinde olduğu anlaşılan temyiz dilekçelerinin kabulüne karar verildikten sonra dosya içindeki tüm belgeler incelendi, gereği düşünüldü:
+K A R A R
+Taraflar arasında görülen dava sırasında davacı 04.04.2014 tarihli dilekçe ile özetle "...20.03.2014 tarihli duruşmada tarafına sözverilmemesi, babası ile arasında menfaat çatışması bulunmadığı, bunun ...'nun beyanına göre yazıldığı, bu hususun etraflıca araştırılması taleplerinin reddedildiğinden hâkimin tarafsızlığından şüphe duyulduğu...” gerekçesiyle reddi hâkim yoluna başvurulmuştur.
+Reddedilen Hâkim ... ( ... )'in, talebin reddinin gerektiği yönündeki görüşü üzerine dosyayı inceleyen merci tarafından Hâkimin reddi isteminin reddine ve ret talebinde bulunan davacının HMK'nın 42/4. maddesi uyarınca 1.000.-TL disiplin para cezası ile cezalandırılmasına ilişkin verilen karar davacı tarafından temyiz edilmiştir. İncelenen fiziki ve elektronik dosya kapsamına göre, hâkimin reddi için ileri sürülen hususlar H.M.K.’nın 36. maddesinde tanımı yapılan sebeplerden değildir. Ayrıca, 4721 sayılı Medeni Kanunun 418/3. maddesi uyarınca vasi atanacak kişi ile kendisine vasi atanacak kişi arasında menfaat çatışması bulunması halinin vasiliğe engel oluşturduğundan, menfaat çatışmasının bulunup bulunmadığının hâkim tarafından re'sen araştırılması gerekmektedir. Açıklanan nedenlerle yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edene yükletilmesine 10/06/2014 tarihinde oy birliği ile karar verildi.
