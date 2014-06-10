@@ -1,0 +1,13 @@
+18. Hukuk Dairesi 2014/6753 E. , 2014/10233 K.
+
+"İçtihat Metni"MAHKEMESİ : Korkuteli Asliye Hukuk Mahkemesi
+TARİHİ : 30/03/2012
+NUMARASI : 2010/109-2012/202
+
+Dava dilekçesinde, Kamulaştırma Yasasının 4650 Sayılı Yasayla değişik hükümleri uyarınca, kamulaştırma bedelinin tespiti ve taşınmaz malın idare adına tescili istenilmiştir. Mahkemece davanın kabulüne karar verilmiş, hüküm davacı vekili tarafından temyiz edilmiştir.
+Y A R G I T A Y K A R A R I
+Temyiz isteminin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+1-Dava konusu taşınmaz kuru tarım arazisi olduğu halde buğday-arpa ve patates münavebesine göre değer biçilmiş olup dosyada bulunan ilçe tarım müdürlüğü veri cetvelinde patates için sulu verisinin bulunduğu ve patatesin kuru tarım arazisi münavebe ürünü olmadığı bildirildiğine göre gıda, tarım ve hayvancılık ilçe müdürlüğünden kuru tarım arazilerinde uygulanan mutad münavebe ürünleri sorularak bilirkişi kurulundan ek rapor alınıp oluşacak sonuca göre karar verilmesi gerektiğinin düşünülmemesi,
+2-Kamulaştırma Yasasının 4650 sayılı Yasa ile değişik 11. maddesinin birinci fıkrasının arazilere ilişkin (f) bendinde taşınmaz malın kamulaştırma (dava) tarihindeki mevkii ve şartlarına göre olduğu gibi kullanılması halinde getireceği net gelir üzerinden değerlendirilip belirleneceği öngörülmektedir. Bu yöntemle taşınmazın değerinin saptanmasında münavebeye alınacak ürünler yönünden sulu ya da kuru tarım arazisi niteliğinde olup olmaması önem taşır. Mahkemece hükme esas alınan rapordan dava konusu taşınmazın kuru tarım arazisi olduğu anlaşılmasına rağmen kapitalizasyon faiz oranı %5 alınarak dava konusu taşınmaza değer biçildiği anlaşılmıştır. Yargıtay'ın yerleşmiş uygulamalarına göre, iklim koşulları, arazinin toprak ve topoğrafik yapısı ile bölgesindeki konumu (büyük yerleşim yerlerine uzaklığı vb.) gözetildiğinde, dava konusu taşınmazın bulunduğu yerle benzer nitelikte olan ülkemizin değişik yörelerindeki kuru tarım arazilerinin değerlendirilmesinde, (değeri önemli biçimde etkileyen, kanıtlanmış farklı ve özel bir etkenin bulunması durumu dışında) kapitalizasyon faiz oranı %6 olarak alınmaktadır. Hal böyle iken değerlendirmeye esas alınan bilirkişi kurulu raporunda taşınmazın değerinin belirlenmesinde kapitalizasyon faizi oranının %6 yerine %5 olarak kabulü,
+Doğru görülmemiştir.
+Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA, 10.06.2014 gününde oybirliğiyle karar verildi.
