@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2014/5966 E. , 2014/6492 K.
+
+"İçtihat Metni"Yaralama, ruhsatsız ateşli silahlarla mermileri satın alma veya taşıma veya bulundurma suçlarından sanık ...'ın yapılan yargılanması sırasında; ... Ağır Ceza Mahkemesiyle ... 2. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+... Ağır Ceza Mahkemesinin itiraz üzerine verdiği 28/01/2014 gün ve 2014/59 Değişik İş sayılı kararın zımni görevsizlik kararı niteliğinde olduğu gözetilerek yapılan incelemede;
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve ... Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 2. Asliye Ceza Mahkemesinin 26/12/2013 gün ve 2012/49 E. 2013/648 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 10/06/2014 tarihinde oybirliğiyle karar verildi.
