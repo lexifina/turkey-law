@@ -1,0 +1,6 @@
+4. Hukuk Dairesi 2014/5252 E. , 2014/9615 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacılar ... vd vekili Avukat ... tarafından, davalı ... aleyhine 20/03/2013 gününde verilen dilekçe ile manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın zamanaşımı nedeniyle reddine dair verilen 26/11/2013 günlü kararın Yargıtay’da duruşmalı olarak incelenmesi davacılar vekili tarafından istenilmekle, daha önceden belirlenen 10/06/2014 duruşma günü için yapılan tebligat üzerine temyiz eden davacılar asil ... ile davacılar vekili Avukat ... ile karşı taraf davalı vekili Avukat ... geldiler. Açık duruşmaya başlandı. Hazır bulunanların sözlü açıklamaları dinlendikten sonra taraflara duruşmanın bittiği bildirildi. Dosyanın görüşülmesine geçildi. Dosya içerisindeki kağıtlar incelenerek gereği düşünüldü.
+Dosyanın incelenmesinde, dava konusu olayla ilgili ... Asliye Ceza Mahkemesi'nin 2002/107 Esas, 2003/13 Karar sayılı dava dosyasının ve yeniden yargılamanın yapıldığı ... Asliye Ceza Mahkemesi'nin 2011/51 Esas, 2012/29 Karar sayılı dava dosyalarının dava dosyası içerisinde bulunmadığı, uyuşmazlığın çözümü için bu dosyaların incelenmesi gerektiği anlaşılmakla bu eksikliğin giderilmesi için dosyanın yerel mahkemesine GERİ ÇEVRİLMESİNE 10/06/2014 gününde oybirliğiyle karar verildi.
