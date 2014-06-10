@@ -1,0 +1,5 @@
+8. Ceza Dairesi 2014/5554 E. , 2014/14301 K.
+
+"İçtihat Metni" Hükümlü ... hakkında 5237 sayılı TCK.nun lehe hükümlerin- den yararlanması konusundaki vaki talep üzerine yapılan yargılaması sonunda; yeniden hüküm kurulmasına yer olmadığına dair (TEKİRDAĞ) 1. Ağır Ceza Mahkemesinden ve- rilen 06.03.2013 gün ve 2012/32 esas, 2013/60 karar sayılı hükmün süresi içinde Yargı- tay'ca incelenmesi hükümlü tarafından istenilmiş olduğundan dava evrakı C.Başsavcılı- ğından tebliğname ile daireye gönderilmekle incelendi:
+Gereği görüşülüp düşünüldü:
+Yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin soruşturma sonucunda oluşan inanç ve takdirine, suçun oluşumuna ve niteliğine uygun kabul ve uygulamasına, hukuka uygun, yasal ve yeterli olarak açıklanan gerekçeye göre hükümlünün, suçun oluşmadığına ve lehe hükümlerin uygulanmadığına yönelik temyiz itirazı yerinde görülmediğinden reddiyle hükmün (ONANMASINA), 10.06.2014 gününde oybirliğiyle karar verildi.
