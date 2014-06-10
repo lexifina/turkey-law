@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2013/11011 E. , 2014/14211 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : 2863 sayılı Kanuna aykırılık
+Hüküm : Beraat
+
+2863 sayılı Kanuna aykırılık suçundan sanıkların beraatlerine ilişkin hüküm, katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+İzmir 1 Numaralı Kültür ve Tabiat Varlıklarını Koruma Kurulu'nun, 04/04/1991 gün, 2809 sayılı kararı ile 1. derece arkeolojik sit alanı olarak tescil edilmiş sınırlar dahilinde yer alan ... Mevki, 1658 parsel sayılı taşınmaza suç tarihinde zeytin fidanları dikildiğinden bahisle açılan kamu davası ile ilgili olarak, sanıkların dosya kapsamında mevcut savunmalarında, taşınmazın evvelinde anne ve babalarına ait olduğunu, babalarının 1988 yılında, annelerinin ise 2004 yılında vefat ettiğini, taşınmazın 2009 yılında taksim ile kendilerine kaldığını, 2009 yılına kadar kim tarafından kullanıldığını bilmediklerini, arazi üzerindeki ağaçların anneleri tarafından ölmeden önce dikilmiş olabileceğini beyan ettikleri, keşif sırasında görevlendirilen zirai bilirkişisi tarafından düzenlenen raporda, arazi üzerinde herhangi bir zeytin fidanının bulunmadığı görülmekle birlikte, tespit anında çekilen fotoğraflardan, zeytin fidanlarının 4-5 yaşlarında olduğunun belirtildiği, zirai bilirkişi raporunun, sanıkların savunmalarını doğruladığı, kaldı ki keşif sırasında suça konu zeytin fidanlarının sonradan kaldırılmış olduğunun görülmesi karşısında, sanıkların meydana gelen olayda kastlarının da bulunmadığı anlaşılmakla;
+Yapılan yargılama sonunda, yüklenen suçun, sanıklar tarafından işlendiğinin sabit olmadığı, gerekçeleri gösterilerek mahkemece kabul ve takdir kılınmış olduğundan, katılan vekilinin, eksik inceleme ile karar verildiğine ilişkin temyiz itirazlarının reddiyle, beraata ilişkin hükmün isteme uygun olarak ONANMASINA, 10/06/2014 tarihinde oybirliğiyle karar verildi.
