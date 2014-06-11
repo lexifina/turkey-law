@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2014/3023 E. , 2014/14406 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Dava : 466 sayılı Kanun gereğince tazminat
+Hüküm : 1823,01 TL maddi ve 6500 TL manevi tazminatın davalıdan alınarak davacıya verilmesine
+
+Davacı vekilinin 20.04.2006 tarihli dilekçesi ile müvekkili davacının bir suç soruşturması nedeniyle tutuklu kaldığını, yapılan yargılama sonunda üzerine atılı suçtan beraatine hükmedildiğini belirterek 466 sayılı Kanun gereğince maddi ve manevi tazminat taleplerinde bulunması üzerine açılan davanın mahkemece kısmen kabulüne ilişkin hüküm, davalı vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü,
+Tazminat davasının dayanağı olan ceza dosyasında davacının fiilen 196 gün tutuklu kalmış olmasına rağmen ve tutukluluk süresinin mahkemece belirleneceği dikkate alınmadan, tutukluluk süresini 195 gün olarak belirleyen bilirkişi raporunun hükme esas alınması suretiyle eksik maddi tazminata hükmedilmesi temyiz edenin sıfatına göre bozma nedeni yapılmamış, manevi tazminatın davacının sosyal ve ekonomik durumu, üzerine atılı suçun vasıf, mahiyet ve niteliği, tutuklanmasına neden olan olayın cereyan tarzı, tutuklu kaldığı süre, faiz talebinin bulunmaması, tazminat davasının kesinleştiği tarihe kadar davacının elde edeceği parasal değer ve benzeri hususlar da gözetilmek suretiyle, hakkaniyet ölçüsünü aşmayacak bir şekilde, hak ve nasafet kurallarına uygun makul bir miktar olarak tayin ve tespit edildiğinden tebliğnamedeki bozma öneren görüşe iştirak edilmemiştir.
+Bozma üzerine yapılan incelemeye, toplanan ve karar yerinde açıklanan delillere, mahkemenin kovuşturma sonucunda oluşan inanç ve takdirine, gösterilen gerekçeye ve uygulamaya göre davalı vekilinin davanın reddedilmesi gerektiğine, eksik incelemeye, tazminat miktarına ve vekalet ücretine ilişkin temyiz itirazlarının reddiyle hükmün, isteme aykırı olarak, ONANMASINA, 11.06.2014 tarihinde oy birliğiyle karar verildi.
