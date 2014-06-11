@@ -1,0 +1,13 @@
+3. Ceza Dairesi 2014/20521 E. , 2014/23348 K.
+
+"İçtihat Metni"Tebliğname No :2014/149662
+MAHKEMESİ :Ardahan Asliye Ceza Mahkemesi
+TARİH VE NO :27/01/2010-2007/115(E), 2010/17(K)
+
+Kasten yaralama suçundan sanık R.. Y..'ın, 5237 sayılı Türk Ceza Kanunu'nun 86/2, 86/3-e, 52/2 ve 62. maddeleri gereğince 2.000 Türk Lirası adli para cezası ile cezalandırılmasına, aynı Kanun’un 58. maddesi uyarınca cezasının mükerrirlere özgü infaz rejimine göre çektirilmesine ve cezanın infazından sonra denetimli serbestlik tedbiri uygulanmasına dair Ardahan Asliye Ceza Mahkemesinin 27/01/2010 tarihli ve 2007/115 esas, 2010/17 sayılı kararına karşı Adalet Bakanlığı'nın 15.04.2014 tarih ve 2014/7336 – 26037 sayılı yazısıyla kanun yararına bozma isteminde bulunulduğundan bu işe ait dava dosyası Yargıtay Cumhuriyet Başsavcılığı'nın 05.05.2014 tarih ve 2014/149662 sayılı tebliğnamesi ile Dairemize gönderilmekle incelendi.
+Mezkur ihbarnamede;
+1) Yargıtay 2. Ceza Dairesinin 22/03/2007 tarihli ve 2006/10559 esas, 2007/4396 sayılı ilamında da belirtildiği gibi, 5237 sayılı Türk Ceza Kanunu’nun 58, 5275 sayılı Ceza ve Güvenlik Tedbirlerinin İnfazı Hakkında Kanun’un 106 ve 108. maddeleri birlikte değerlendirildiğinde, sadece özgürlüğü bağlayıcı cezaların mükerrirlere özgü infaz rejimine göre çektirilmesinin mümkün olduğu gözetilmeden, sanık hakkında hükmolunan adli para cezasının mükerrirlere özgü infaz rejimine göre çektirilmesine karar verilmesinde,
+2) Sanığın üzerine atılı olan kasten yaralama suçu nedeniyle hakkında uygulanan 5237 sayılı Kanun’un 86/2. maddesinde hapis veya adli para cezası seçimlik ceza olarak öngörüldüğü cihetle, 5237 Kanun’un 58/3. maddesindeki “Tekerrür halinde, sonraki suça ilişkin kanun maddesinde seçimlik olarak hapis cezası ile adli para cezası öngörülmüşse, hapis cezası hükmolunur.” şeklindeki düzenleme karşısında, aynı Kanun’un 86/2. maddesindeki adli para cezasına hükmedilmesinde; isabet görülmediğinden bahisle, 5271 sayılı CMK'nin 309.maddesi gereğince anılan kararın bozulması lüzumunun ihbar olunduğu anlaşıldı.
+Gereği görüşülüp düşünüldü:
+Adalet Bakanlığı'nın kanun yararına bozma isteyen yazısına dayanan tebliğnamede ileri sürülen düşünce yerinde görüldüğünden; Ardahan Asliye Ceza Mahkemesinin 27/01/2010 tarihli ve 2007/115 esas, 2010/17 sayılı kararının 5271 sayılı CMK'nin 309/4. ( d ) maddesi gereğince tebliğnamedeki 2 no'lu sebep yönünden aleyhe sonuç doğurmamak üzere kanun yararına BOZULMASINA, hüküm fıkrasından, TCK'nin
+58.maddesi gereğince tekerrür hükümlerinin uygulanmasına ilişkin parağrafın çıkartılmasına, infazın bu şekilde yapılmasına, dosyanın mahalline gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE; 11.06.2014 gününde oybirliğiyle karar verildi.
