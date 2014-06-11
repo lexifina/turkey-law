@@ -1,0 +1,11 @@
+11. Hukuk Dairesi 2014/5793 E. , 2014/11198 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Ticaret Mahkemesi
+
+Hasımsız olarak görülen davada Mahkemesi’nce verilen 17/12/2013 tarih ve 2013/37-2013/228 sayılı kararın Yargıtayca incelenmesi davacı vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı; 2006 takvim yılı defter ve belgelerini, fatura, sevk irsaliyesi , gider pusulası ve işletme defteri , büyük defter ve evrakları 28.01.2013 günü saat.13.30 sıralarında Eyüp ilçesinden Küçükköy yolu caddesine gitmek üzere binmiş olduğu ticari takside unutulmak suretiyle kaybolduğunu, durumu bildiren karakol zaptı ekte olduğunu, mağduriyetinin giderilmesi ve zayi kararının verilmesini talep ve dava etmiştir.
+Mahkemece, tüm dosya kapsamına göre, tanık sıfatı ile dinlenen şirket ortağının beyanına göre 2006 yılı ticari defterlerinin en geç 2008 yılında davacı ortağın elinde olduğunun anlaşıldığı, şirket defterlerinin aracın içinde unutulmasının TTK'nın 82/7 maddesinde sayılan sebeplerden olmadığı, davacının defterlerin saklanmasında gerekli özen ve ihtimamı göstermediği, defterlerin en geç 2008 yılında davacı elinde olmasına göre ve vergi incelemesi (yılı) sırasında da defterlerin ibraz edilemediği ve bu nedenle e ceza tahakkuk ettirildiği, TTK'nın .82/7 maddesine göre defterlerin ziyaa uğramasından sonra 15 gün içinde yetkili mahkemeye müracaat edilmediği gerekçesiyle davanın reddine karar verilmiştir.
+Kararı, davacı temyiz etmiştir.
+Dava dosyası içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre, davalı vekilinin tüm temyiz itirazları yerinde değildir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davalı vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, temyiz harcı peşin alındığından başkaca harç alınmasına mahal olmadığına, 11/06/2014 tarihinde oybirliğiyle karar verildi.
