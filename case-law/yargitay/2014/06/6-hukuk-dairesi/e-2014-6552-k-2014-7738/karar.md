@@ -1,0 +1,10 @@
+(Kapatılan) 6. Hukuk Dairesi 2014/6552 E. , 2014/7738 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+DAVA TÜRÜ : İtirazın kaldırılması
+
+İcra mahkemesince verilmiş bulunan yukarıda tarih ve numarası yazılı karar, davalı tarafından süresi içinde temyiz edilmiş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Davacı alacaklı tarafından davalı borçlu hakkında kira alacağı nedeniyle tahliye istekli olarak başlatmış olduğu icra takibi nedeniyle düzenlenen ödeme emrine borçlu tarafından itiraz edilmesi üzerine davacı alacaklı icra mahkemesine başvurarak itirazın kaldırılması, takibin devamı,icra tazminatı ve tahliye isteminde bulunmuştur.Mahkemece itirazın kısmen kaldırılmasına ve kiralananın tahliyesine karar verilmesi üzerine karar davalı tarafından temyiz edilmiştir.
+1-Tarafların karşılıklı iddia ve savunmalarına, dayandıkları belgelere, temyiz olunan kararda yazılı gerekçelere göre davalı borçlunun alacağa ilişkin temyiz itirazları yerinde değildir.
+2-Davalının tahliyeye yönelik temyiz itirazlarına gelince;Davacı, ödenmediğini iddia ettiği kira bedellerinin tahsili amacıyla davalı aleyhine 08.04.2013 tarihinde tahliye istekli icra takibi başlatmış ve davalıya bu talep üzerine düzenlenen 13 örnek ödeme emri gönderilmiştir. Ancak yapılan incelemede, ödeme emrinde, ödeme ve itiraz sürelerinin gösterilmediği görülmektedir. Bu durumda İİK.nun 269/1 maddesinin göndermesiyle uygulanması gereken yeni Türk Borçlar Kanunu'nun 315. maddesine uyulmadığı borçlu kiracıya ödeme emrinde 30 günlük ödeme süresi verilmediğinden, borçlunun temerrüdünden söz edilemeyeceği anlaşılmaktadır. Yasaya aykırı olarak düzenlenen ödeme emrine dayalı olarak kiralananın tahliyesine karar verilmesi doğru değildir.
+SONUÇ;Yukarıda 1 nolu bentte açıklanan nedenlerle kararın itirazın kaldırılmasına ilişkin kısmının ONANMASINA, 2 nolu bentte açıklanan nedenlerle kararın tahliyeye ilişkin kısmının 6100 sayılı HMK.ya 6217 Sayılı Kanunla eklenen geçici 3.madde hükmü gözetilerek HUMK.nın 428.maddesi uyarınca BOZULMASINA ve onanan kısım için aşağıda yazılı temyiz giderinin temyiz edenden alınmasına 11.06.2014 tarihinde oybirliğiyle karar verildi.
