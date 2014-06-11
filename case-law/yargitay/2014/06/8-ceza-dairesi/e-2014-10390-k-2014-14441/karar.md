@@ -1,0 +1,6 @@
+8. Ceza Dairesi 2014/10390 E. , 2014/14441 K.
+
+"İçtihat Metni" 6136 sayılı Yasaya aykırılık suçundan sanık ... hakkında 10.12.2009 tarihli verilen hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldı- rılarak hükmün açıklanmasına ve 6136 sayılı Yasanın 13/1. madde ve fıkrası uyarınca hükümlülüğüne dair; (KARS) 2. Asliye Ceza Mahkemesinin 17.09.2013 gün, 2013/251 esas, 2013/405 karar sayılı hükmün süresi içinde Yargıtay'ca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı C.Başsavcılığından tebliğname ile daireye gönderil- mekle incelendi:
+Gereği görüşülüp düşünüldü:
+231/11. madde ve fıkrası karşısında, mahkemenin uygulaması kazanılmış hak ihlali niteliğinde bulunmadığından, tebliğnamedeki bozma düşüncesine iştirak edil- memiştir.
+Bozmaya uyularak; yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin soruşturma sonucun- da oluşan inanç ve takdirine, suçun oluşumuna ve niteliğine uygun kabul ve uygulaması- na, hukuka uygun, yasal ve yeterli olarak açıklanan gerekçeye göre sanığın, suçun sübut bulmadığına yönelik temyiz itirazlarının reddiyle hükmün (ONANMASINA), 11.06.2014 gününde oybirliğiyle karar verildi.
