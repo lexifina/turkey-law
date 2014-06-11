@@ -1,0 +1,12 @@
+12. Ceza Dairesi 2013/19437 E. , 2014/14464 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm : TCK'nın 85/1, 62, 50/1-4, 52/2-4 maddeleri uyarınca mahkumiyet
+
+Taksirle öldürme suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii ile katılanlar vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanığın arkasında dorse takılı çekici ile gece vakti, yerleşim yeri dışındaki, kenarlarında banket bulunan, aydınlatma olmayan, bölünmüş yolda seyri sırasında aracının sağıyla yol içinde banket kenarında yürüyen yaya ...'ye çarparak ölümüne sebep olması şeklinde gelişen olayda sanığın beyanı, olayın olduğu yer ve ölenin koyu renkli elbiseler giymiş olması gözetildiğinde mahkemenin sanığın tali kusurlu olduğu yönündeki kabulunde isabetsizlik bulunmadığı anlaşılmakla tebliğnamedeki 1. numaralı bozma düşüncesine iştirak edilmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre sanık müdafii ile katılanlar vekilinin kusura ilişkin temyiz itirazlarının reddine, ancak;
+1- Yargıtay Ceza Genel Kurulu'nun 07/07/2009 tarih, 2009/9-62-191 sayılı kararında da vurgulandığı üzere, taksirli suçlar açısından 5237 sayılı TCK'nın 61/1. maddesinin (g) bendinde yer alan “failin güttüğü amaç ve saik” kıstasının uygulanamayacağı dikkate alınmadan, temel cezanın belirlenmesinde “sanığın güttüğü amaç ve saikinin” gerekçe olarak gösterilmesi,
+2- Tayin olunan 2 yıl 6 ay temel hapis cezasından, 5237 sayılı TCK'nın 62. maddesi gereğince 1/6 oranında indirim yapıldıktan sonra, hapis cezasının 2 yıl 1 ay yerine, 1 yıl 13 ay olarak belirlenmesi suretiyle eksik ceza tayini,
+Kanuna aykırı olup, sanık müdafii ile katılanlar vekilinin temyizi bu itibarla yerinde görüldüğünden, hükmün 5320 sayılı Kanunun 8. maddesi uyarınca uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince BOZULMASINA, bu hususun yeniden yargılama yapılmaksızın aynı Kanunun 322. maddesine göre düzeltilmesi mümkün bulunduğundan; hükmün 1. paragrafından “failin güttüğü amaç ve saik” ibaresinin çıkarılması 2. ve 3. paragraflarındaki “1 YIL 13 AY “ ibaresinin “2 YIL 1 AY” olarak, “15.100,00” ibaresinin ise “15.200,00 TL” olarak değiştirilmesi, sair hususların aynen bırakılmasına karar verilmek suretiyle hükmün DÜZELTİLEREK ONANMASINA, 11.06.2014 tarihinde oybirliği ile karar verildi.
