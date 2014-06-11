@@ -1,0 +1,14 @@
+15. Ceza Dairesi 2012/18094 E. , 2014/11717 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik, 5607 sayılı Kanun'a muhalefet
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+Yargıtay Ceza Daireleri Başkanlar Kurulunun 29.12.2011 gün ve 2011/Bşk-42-42 Esas-Karar sayılı kararında belirlendiği gibi;
+2797 sayılı Yargıtay Yasasının Dairelerin görevlerini düzenleyen 14. maddesinin 3.fıkrasının (a) bendinde; “Daireler arasında işbölümünün belirlenmesinde dava açılan belgedeki nitelendirme esas alınır. Açıklama ile sevk maddelerinin uyumsuz olduğu durumlarda, açıklamaya itibar edilir,” (b) bendinde de; “Çeşitli suçlara ait davalarda, suçların en ağırını incelemeye yetkili olan daire görevlidir” hükmüne yer verilmiştir.
+Çeşitli suçlara ilişkin açılan davalardan en ağırı saptanırken, hapis cezasının üst sınırı daha fazla olan suça ilişkin dava daha ağır kabul edilmeli, üst sınırların eşit olması halinde bu kez alt sınırı daha fazla hapsi gerektiren suça ilişkin davanın daha ağır olduğu sonucuna varılmalıdır. Hapis cezası ile birlikte öngörülen adli para cezaları ise, her iki suça ilişkin hapis cezalarının alt ve üst sınırlarının eşit olması halinde dikkate alınmalıdır,
+İncelenen dosya içeriğine göre;
+Üsküdar Cumhuriyet Başsavcılığının 06.06.2008 tarihli iddianamede gümrük müşaviri olan sanık ... ile ithalatçı firma yetkilisi olan diğer sanıkların, fikir ve eylem birliği içerisinde hareket ederek 14.04.2008 tarihli giriş beyannamesinde sahtecilik suçunu işlediklerinin iddia olunması, 04.02.2000 tarihinden sonra işlenen suçlarda 4458 sayılı Kanunun geçici 6/6. madde ve fıkrası uyarınca gümrük müşaviri ve yardımcılarının görevleri sırasında veya görevleri sebebiyle işledikleri suçtan dolayı devlet memuru gibi cezalandırılacağı hükmüne yer verilmesi karşısında, gümrük müşaviri olan sanık ..., memuriyet sıfatına bağlı olarak sanıkların tavsifi yapılan eylemlerinin Yargıtay 11. Ceza Dairesi'nin 22.10.2013 gün 2012/8918 Esas,
+2013/15005 Karar sayılı içtihadında belirlendiği gibi, 5237 sayılı TCK'nun 204/2. maddesinde düzenlenen memurun resmi belgede sahteciliği kapsamında olduğu gözetildiğinde; Temyiz incelemesine konu suçlardan iddianamede anlatılan ve sevk maddeleri gösterilen resmi belgede sahtecilik suçunun cezasının, 5237 sayılı TCK'nın 204/2.maddesinde üç yıldan sekiz yıla kadar hapis; 5607 sayılı kanunun 3/2. maddesine muhalefet suçunun cezasının bir yıldan beş yıla kadar hapis ve on bin güne kadar adlî para cezasından ibaret olduğu gözetildiğinde;
+İddianamedeki sevk maddeleri ve nitelendirmeye göre, Yargıtay Kanunu'nun Değişik 14. maddesi gereğince temyiz incelemesi Yüksek (11.) Ceza Dairesinin görevi dahilinde olduğundan Dairemizin GÖREVSİZLİĞİNE, görevli dairenin belirlenmesi için dosyanın Yargıtay Ceza Daireleri Başkanlar Kuruluna sunulmak üzere Yargıtay C. Başsavcılığına GÖNDERİLMESİNE, 11.06.2014 tarihinde oybirliğiyle karar verildi.
