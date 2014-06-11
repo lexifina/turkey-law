@@ -1,0 +1,11 @@
+3. Ceza Dairesi 2014/20522 E. , 2014/23349 K.
+
+"İçtihat Metni"Tebliğname No : 2014/152559 - Kanun Yararına Bozma
+MAHKEMESİ :Nazilli(Kapatılan) 2. Sulh Ceza Mahkemesi
+TARİH VE NO :19/04/2013-2013/311(E),2013/311(K)
+
+Kasten yaralama suçundan sanık A.. I..’ın, 5237 sayılı Türk Ceza Kanunu’nun 86/1. maddesi uyarınca 400 Türk Lirası adli para cezası ile cezalandırılmasına dair Kuyucak Sulh Ceza Mahkemesinin 03/02/2006 tarihli ve 2005/118 esas, 2006/5 sayılı kararma ilişkin arşiv kaydının silinmesine dair Nazilli 2. Sulh Ceza Mahkemesinin 19/04/2013 tarihli ve 2013/311 değişik iş sayılı kararına karşı Adalet Bakanlığı'nın 17.04.2014 tarih ve 2013/7868 – 27206 sayılı yazısıyla kanun yararına bozma isteminde bulunulduğundan bu işe ait dava dosyası Yargıtay Cumhuriyet Başsavcılığı'nın 05.05.2014 tarih ve 2014/152559 sayılı tebliğnamesi ile Dairemize gönderilmekle incelendi.
+Mezkur ihbarnamede;
+5352 sayılı Adli Sicil Kanunu’nun geçici 2. maddesi uyarınca arşiv kaydının silinmesine karar verilmiş ise de, karar tarihinden önce 11/04/2012 tarihli ve 28261 sayılı Resmi Gazete de yayımlanarak yürürlüğe giren 6290 sayılı Adli Sicil Kanunu ile Sporda Şiddet ve Düzensizliğini Önlenmesine Dair Kanunda Değişiklik Yapılması Hakkında Kanun’un 12. maddesinin 1. fıkrası (b) bendi ile arşiv kayıtlarının silinmesi koşulları yeniden düzenlenmiş olup, buna göre kanunun yürürlük tarihinden itibaren adli sicil ve arşiv kayıtlarının silinmesi işleminin münhasıran Adli Sicil ve İstatistik Genel Müdürlüğünce yapılması gerektiği gözetilmeden, yazılı şekilde karar verilmesinde; isabet görülmediğinden bahisle, 5271 sayılı CMK'nin 309. maddesi gereğince anılan kararın bozulması lüzumunun ihbar olunduğu anlaşıldı.
+Gereği görüşülüp düşünüldü:
+Adalet Bakanlığı'nın kanun yararına bozma isteyen yazısına dayanan tebliğnamede ileri sürülen düşünce yerinde görüldüğünden; Nazilli 2. Sulh Ceza Mahkemesinin 19/04/2013 tarihli ve 2013/311 değişik iş sayılı kararının 5271 sayılı CMK'nin 309/4. maddesi gereğince kanun yararına BOZULMASINA, müteakip işlemlerin mahallinde mahkemesince yerine getirilmesine, dosyanın mahalline gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE; 11.06.2014 gününde oybirliğiyle karar verildi.
