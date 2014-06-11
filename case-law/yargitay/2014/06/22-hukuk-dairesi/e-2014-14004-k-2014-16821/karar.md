@@ -1,0 +1,10 @@
+22. Hukuk Dairesi 2014/14004 E. , 2014/16821 K.
+
+"İçtihat Metni"MAHKEMESİ : Ankara 9. İş Mahkemesi
+TARİHİ : 05/03/2014
+NUMARASI : 2013/855-2014/90
+
+Hüküm süresi içinde davalı avukatı tarafından temyiz edilmiş olmakla, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten sonra dosya incelendi, gereği konuşulup düşünüldü:
+
+Y A R G I T A Y K A R A R I
+Dosyadaki yazılara, kararın bozmaya uygun olmasına delillerin takdirinde bir isabetsizlik bulunmamasına göre, yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun olan hükmün ONANMASINA, 11.06.2014 gününde oybirliği ile karar verildi.
