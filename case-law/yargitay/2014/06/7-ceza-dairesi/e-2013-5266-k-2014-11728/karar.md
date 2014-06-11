@@ -1,0 +1,9 @@
+7. Ceza Dairesi 2013/5266 E. , 2014/11728 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 1072 sayılı yasaya aykırılık
+HÜKÜM : Hükümlülük, müsadere
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Hükümden önce 01/03/2008 gün ve 26803 sayılı Resmi Gazetede yayımlanarak aynı gün yürürlüğe giren 5739 sayılı Yasanın 5. maddesi ile yapılan değişiklikle, 5237 sayılı TCK.nun 50/6. madde ve fıkrasında yer alan "yaptırım" ibaresinin "tedbir" olarak değiştirilip, 5275 sayılı Yasanın 106. maddesinin 4. ve 9. fıkralarının yeniden düzenlenip, 10.fıkrasının da yürürlükten kaldırılması ve sanık hakkında hükmolunan hapis cezasının TCK'nun 50/1-a maddesi uyarınca seçenek tedbire çevrilmemesi karşısında, adli para cezasının ödenmemesi halinde TCK'nun 50/6.maddesi uyarınca kısa süreli hapis cezasının tamamen veya kısmen infazına karar verileceğinin sanığa ihtarına hükmolunması,
+Yasaya aykırı, sanığın temyiz itirazları bu nedenle yerinde görüldüğünden ve bu husus yeniden yargılamayı gerektirmediğinden, 5320 sayılı yasanın 8/1.maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK.nun 322.maddesi uyarınca; hüküm fıkrasından "Hüküm kesinleştikten sonra C.Başsavcılığınca yapılan tebligata rağmen 30 gün içinde hükmedilen seçenek yaptırımı olan adli para cezasının ödenmeye başlanmaması, ödemeye başlanıp ta devam edilmemesi halinde 5275 sayılı yasanın 106/10 maddesi gözetilerek, 5237 sayılı TCK.nın 50/6. maddesi uyarınca mahkememizce kısa süreli hapis cezasının tamamen veya kısmen infazına karar verileceğinin sanığa ihtaratına, (İhtarat yapılamadı)" bölümlerinin çıkarılması ve diğer kısımlarının aynen bırakılması suretiyle hükmün DÜZELTİLEREK ONANMASINA, 11.06.2014 tarihinde oybirliğiyle karar verildi.
