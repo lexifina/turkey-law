@@ -1,0 +1,13 @@
+11. Hukuk Dairesi 2014/5969 E. , 2014/11168 K.
+
+"İçtihat Metni"
+MAHKEMESİ :TİCARET MAHKEMESİ
+
+Taraflar arasında görülen davada Asliye Ticaret Mahkemesi’nce bozmaya uyularak verilen 28/10/2013 tarih ve 2013/73-2013/272 sayılı kararın Yargıtayca incelenmesi davalılar vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, müvekkili banka ile davalı şirket arasındaki 06.12.2007 tarihli 1.150.000,00 TL tutarlı ve 11.04.2008 tarihli 2.000.100 USD tutarlı genel kredi sözleşmelerine, diğer davalıların müşterek borçlu ve kefil sıfatıyla taraf olduğunu, bu sözleşmelere istinaden müvekkilinin davalı şirket lehine 11.04.2008 tarihli 1.750.000 USD tutarlı kesin teminat mektubu verdiğini, bu teminat mektubunun 01.05.2014 tarihine kadar mer’i olduğunu, teminat mektubu bedelinin müvekkili bankaya depo edilmesi ve aslının da iade edilmesi için keşide edilen ihtarnameye rağmen davalıların edimlerini yerine getirmediğini ileri sürerek, teminat mektubu bedelinin müvekkili banka nezdinde faiz getirmeyen bir hesapta depo edilmesini, bu olmadığı takdirde teminat mektubunun iadesinin sağlanmasını, dava sırasında tazmin edilmesi halinde teminat mektubu bedelinin %60 oranında temerrüt faiziyle birlikte davalılardan tahsilini talep ve dava etmiştir.
+Davalılar vekili, halen mer'i olan teminat mektubunun risk gerçekleştiği halde muhatap ....Kiralama A.Ş. tarafından nakde çevrilmediğini savunarak, davanın reddini istemiştir.
+Mahkemece, tüm dosya kapsamı ve uyulan bozma ilamı doğrultusunda, davanın kabulü ile dava sırasında halen mer’iyetini koruyan 1.750.00,00 USD bedelli 11.04.2008 tarihli davacı bankanın asıl borçlu .... Ayakkabı A.Ş. lehine... Kiralama A.Ş. adına verdiği teminat mektubunun davalılarca iadesine, teminat mektubunun iade edilmemesi halinde davalıların teminat mektubu bedelini yatıracağı günde Merkez Bankasının döviz satış kuru üzerinden hesaplanacak TL karşılığının davacı bankanın faiz getirmeyen bir hesabına depo edilmesine karar verilmiştir.
+Kararı davalılar vekili temyiz etmiştir.
+
+Dosyadaki yazılara, mahkemece uyulan bozma kararı gereğince hüküm verilmiş olmasına ve delillerin takdirinde bir isabetsizlik bulunmamasına göre, davalılar vekilinin bütün temyiz itirazları yerinde değildir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davalılar vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, temyiz harcı peşin alındığından başkaca harç alınmasına mahal olmadığına, 11/06/2014 tarihinde oybirliğiyle karar verildi.
