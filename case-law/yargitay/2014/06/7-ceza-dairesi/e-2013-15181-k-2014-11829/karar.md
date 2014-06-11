@@ -1,0 +1,11 @@
+7. Ceza Dairesi 2013/15181 E. , 2014/11829 K.
+
+"İçtihat Metni"Tebliğname No : 7 - 2013/308730
+MAHKEMESİ : Reyhanlı 1. Asliye Ceza Mahkemesi
+TARİHİ : 30/01/2012
+NUMARASI : 2011/744 (E) ve 2012/91 (K)
+SUÇ : 5015 sayılı yasaya aykırılık
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Sanığın suç tarihinde üzerinde ve aracında yapılan aramada ele geçen 130 paket kaçak ve bandrolsüz sigara ile 140 litre kaçak mazot nedeniyle ayrı ayrı kamu davalarının açıldığı, kaçak ve bandrolsüz sigara bulundurma eylemi nedeniyle 5607 sayılı Yasaya muhalefet suçundan açılan kamu davasında Reyhanlı 1. Asliye Ceza Mahkemesinin 10.01.2012 tarih ve 2011/703 Esas-2012/37 Karar sayılı dosyasında 5607 sayılı yasanın 3/1-1. cümle maddesi uyarınca mahkumiyetine karar verilip dosyanın temyiz aşamasında Yargıtay Cumhuriyet Başsavcılığında bulunduğu, sanık hakkında kaçak akaryakıt bulundurma eyleminden dolayı ise temyiz incelemesine konu bu dosya ile yargılama yapılıp karar verildiğinin anlaşıldığı ve sanığın davaya konu akaryakıtı olay günü Suriye'ye gidip yurda dönüşünde Suriyeli şahıslardan aldığını savunması karşısında, savunmanın doğru olup olmadığının denetlenmesi açısından, Gümrük İdaresi'nden sanığın olay tarihi ve kısa süre öncesinde Suriye'den yurda araçla giriş yapıp yapmadığı, yapmış ise tarih ve zaman diliminin ne olduğunun belirlenmesi, sanığın ele geçen eşyayı yurtdışından getirdiğinin anlaşılması halinde sanığa atılı eylemlerin kül halinde 5607 sayılı yasanın 3/1.maddesinde düzenlenen suçu oluşturacağı nazara alınarak eldeki dava ile aralarında bağlantı bulunan Reyhanlı 1. Asliye Ceza Mahkemesinin 10.01.2012 tarih ve 2011/703 Esas-2012/37 Karar sayılı dosyasının birleştirilmesi suretiyle yargılamanın yapılması ve tüm deliller birlikte değerlendirilip, sanığın hukuki durumunun tayin ve takdiri gerektiği gözetilmeden, eksik araştırma ile yazılı şekilde karar verilmesi,
+Yasaya aykırı, sanık müdafii ve katılan vekilinin temyiz itirazları bu nedenle yerinde görüldüğünden hükmün 5320 sayılı Yasanın 8/1.maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK.nun 321.maddesi uyarınca BOZULMASINA, 11.06.2014 günü oybirliğiyle karar verildi.
