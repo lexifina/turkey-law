@@ -1,0 +1,8 @@
+8. Ceza Dairesi 2014/8323 E. , 2014/14500 K.
+
+"İçtihat Metni" Genel güvenliği kasten tehlikeye sokacak şekilde silahla ateş etme suçun- dan sanık ... hakkındaki davanın CMK.nun 231/10. maddesi uyarınca düşürülmesine ve emanet içeriğinin iadesine yer olmadığına dair ... 1. Asliye Ceza Mahkemesinin 08.10.2013 gün, 2007/35 esas, 2008/260 ek karar sayılı hükmün süresi içinde Yargıtay'ca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava evrakı C.Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+
+Gereği görüşülüp düşünüldü:
+Yerinde görülmeyen sair temyiz itirazlarının reddine, ancak:
+Sanık hakkındaki kamu davasının CMK.nun 231/10. madde ve fıkrası uyarınca düşürülmesine karar verilmesi nedeniyle sanık adına taşıma ruhsatı bulunan ve ruhsat süresi yargılama sırasında dolan tabancanın yönetmelikte belirtilen ruhsat ve devir işlemlerinin yapılması için idareye teslimine karar verilmesi gerekirken, yazılı şekilde iadesine yer olmadığına karar verilmesi,
+Yasaya aykırı ise de, yeniden yargılama yapılmasını gerektirmeyen bu hususun, 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nun 322. maddesi gereğince düzeltilmesi mümkün bulunduğundan, hükümden iadeye yer olmadığına ilişkin hüküm fıkrasının çıkarılarak, yerine ''gereğinin takdir ve ifası için adli emanetin 2007/31 sırasında kayıtlı 1 adet 3241 seri numaralı tabanca ve bu tabancaya ait şarjör ile mermilerin iadereye teslimine'' ibaresinin eklenmesi suretiyle sair yönleri usul ve yasaya uygun bulunan hükmün (DÜZELTİLEREK ONANMASINA), 11.06.2014 gününde oybirliğiyle karar verildi.
