@@ -1,0 +1,12 @@
+12. Hukuk Dairesi 2014/14559 E. , 2014/17015 K.
+
+"İçtihat Metni"MAHKEMESİ : İzmir 6. İcra Hukuk Mahkemesi
+TARİHİ : 01/04/2014
+NUMARASI : 2014/211-2014/175
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki alacaklı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi .. tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+Sair temyiz itirazları yerinde değil ise de;
+Alacaklı tarafından, borçlu hakkında bonoya dayalı olarak 08.3.2010 tarihinde kambiyo senetlerine mahsus haciz yolu ile icra takibine başlandığı, borçluya ödeme emrinin tebliğ edilemediği, borçlunun zamanaşımı gerçekleştiğini ileri sürerek icranın geri bırakılmasını talep ettiği, mahkemece, talebin kabulü ile İİK'nun 168/5. maddesi gereğince zamanaşımı süresi dolduğundan davacı yönünden icranın geri bırakılmasına karar verildiği anlaşılmaktadır.
+Takip borçlusunun takibin işlemsiz bırakıldığını iddia ettiği dönem, takibin kesinleşmesinden önceki devreye ilişkin olup başvuru, bu hali ile İİK'nun 169a/4-5. maddesine göre takibin kesinleşmesinden önceki dönemde bononun zamanaşımına uğradığı iddiasına dayalıdır.
+Bu durumda mahkemece, zamanaşımının gerçekleştiği kabul edildiğine ve somut olayda da itirazın takibin kesinleşmesinden önceki döneme ilişkin olduğunun anlaşılmasına göre, İİK'nun 169a/4-5. maddesi gereğince zamanaşımı itirazının kabulü ile takibin durdurulmasına karar verilmesi gerekirken, icranın geri bırakılmasına hükmedilmesi isabetsiz olup, kararın bu nedenle bozulması gerekir ise de, bu hatanın düzeltilmesi yeniden yargılama yapılmasını zorunlu kılmadığından mahkeme kararının düzeltilerek onanması gerekmiştir.
+SONUÇ : Alacaklının temyiz itirazlarının kısmen kabulü ile İzmir 6. İcra Hukuk Mahkemesinin 01.04.2014 tarih ve 2014/211-175 sayılı kararının hüküm bölümünün “1” nolu bendinde yer alan “İİK 168/5. maddesi uyarınca zamanaşımı süresi dolduğundan davacı yönünden icranın geri bırakılmasına” sözcüklerinin karar metninden çıkartılmasına, yerine “İİK'nun 169/4-5. maddesi gereğince zamanaşımı süresi dolduğundan davacı yönünden takibin durdurulmasına" sözcüklerinin yazılmasına, kararın düzeltilmiş bu şekliyle İİK'nun 366 ve HUMK'nun 438. maddeleri uyarınca (ONANMASINA), mahkeme kararı düzeltilerek onandığından harç alınmasına yer olmadığına, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 11.06.2014 gününde oybirliğiyle karar verildi.
