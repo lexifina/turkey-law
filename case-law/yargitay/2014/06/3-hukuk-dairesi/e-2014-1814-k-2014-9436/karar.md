@@ -1,0 +1,10 @@
+3. Hukuk Dairesi 2014/1814 E. , 2014/9436 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen alacak davasının yapılan muhakemesi sonunda mahalli mahkemece verilen hüküm taraf vekillerince temyiz edilmiştir.
+
+Y A R G I T A Y K A R A R I
+
+Dosya incelemesinde; davalı tarafça verilen temyiz dilekçesi incelemenin duruşmalı yapılmasının talep edildiği, mahkemece temyiz eden davalı taraftan 100 TL gider avansı alındığı yazılı ise de, dosya içerisinden Yargıtay duruşma davetiyelerinin tebliği için posta pullarının çıkmadığı tutanakla saptanmaktadır.
+Bu itibarla, davalı tarafça verilen gider avansının içinde duruşma giderinin de yer alıp almadığı ile gider avansından bakiye kalan miktarın ne olduğunun bildirilmesi ve var ise duruşma posta pullarının ikmali için dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 11.06.2014 gününde oybirliğiyle karar verildi.
