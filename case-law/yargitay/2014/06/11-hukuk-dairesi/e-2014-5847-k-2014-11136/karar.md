@@ -1,0 +1,8 @@
+11. Hukuk Dairesi 2014/5847 E. , 2014/11136 K.
+
+"İçtihat Metni"
+MAHKEMESİ :TİCARET MAHKEMESİ
+
+Taraflar arasındaki uyuşmazlık, hayat sigorta sözleşmesinden kaynaklanan menfi tespit istemine ilişkindir.
+Uyuşmazlığın niteliğine ve tarafların sıfatına göre, dosyanın temyiz incelemesi, Yargıtay 17. Hukuk Dairesinin görevine girmektedir.
+SONUÇ: Yukarıdaki açıklanan nedenlerle, dosyanın görevli Yargıtay 17. Hukuk Dairesi Başkanlığı’na GÖNDERİLMESİNE, 11.06.2014 tarihinde oybirliğiyle karar verildi.
