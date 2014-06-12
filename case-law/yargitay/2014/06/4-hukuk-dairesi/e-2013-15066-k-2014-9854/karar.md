@@ -1,0 +1,11 @@
+4. Hukuk Dairesi 2013/15066 E. , 2014/9854 K.
+
+"İçtihat Metni"MAHKEMESİ : Giresun 1. Asliye Hukuk Mahkemesi
+TARİHİ : 28/05/2013
+NUMARASI : 2010/12-2013/266
+
+Davacı M.. Ö.. tarafından, davalı K.. K.. aleyhine 12/01/2010 gününde verilen dilekçe ile maddi ve manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne dair verilen 28/05/2013 günlü kararın Yargıtay’ca incelenmesi davacı ile davalı vekili tarafından süresi içinde istenilmekle temyiz dilekçelerinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+1-Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre davalının tüm, davacının aşağıdaki bendin kapsamı dışında kalan temyiz itirazları reddedilmelidir.
+2-Davacının diğer temyiz itirazına gelince; dava haksız eyleme dayalı maddi ve manevi tazminat istemlerine ilişkindir. Mahkemece davanın kısmen kabulüne karar verilmiş; hüküm, taraflarca temyiz edilmiştir.
+Mahkemece, hüküm bölümünde davacı tarafından yapılan toplam yargılama giderinin 771,1 TL olarak gösterilmesi ve davanın kabul edilen kısmına göre paylaştırmanın yapılması gerekirken; toplam yargılama giderinin 449 TL olarak yazılması doğru değildir. Ne var ki; anılan yanılgının giderilmesi yeniden yargılamayı gerektirmediğinden, 6100 sayılı HMK'nun geçici 3. maddesi uyarınca uygulanmasına devam olunan 1086 sayılı HUMK’nun 438. maddesi gereğince karar düzeltilerek onanmalıdır.
+SONUÇ: Temyiz olunan kararın yukarıda (2) sayılı bentte gösterilen nedenle, hüküm kısmının yargılama giderlerine ilişkin (4) nolu bendinde yer alan “...449,00 TL...” biçimindeki ibarenin silinerek yerine “...771,1 TL...” ibaresinin yazılmasına, “...136,00 TL...” biçimindeki ibarenin silinerek yerine “...282,45 TL...”ibaresinin yazılmasına; davalının tüm, davacının diğer temyiz itirazlarının ilk bentte gösterilen nedenlerle reddiyle kararın düzeltilmiş bu haliyle ONANMASINA ve aşağıda yazılı onama harcının temyiz eden davalıya yükletilmesine, peşin alınan harcın bundan mahsubuna, temyiz eden davacıdan peşin alınan harcın istek halinde geri verilmesine 12/06/2014 gününde oybirliğiyle karar verildi.
