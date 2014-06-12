@@ -1,0 +1,7 @@
+19. Hukuk Dairesi 2013/14374 E. , 2014/10933 K.
+
+"İçtihat Metni"
+Davacı - birleşen dosya davalısı ... vek. Av. ... ile davalı - birleşen dosya davacısı ... İleri Teknolojileri Araştırma ve Geliştirme San. Tic. A.Ş vek. Av. ... aralarındaki karşılıklı itirazın iptali - alacak davası hakkında ... 4. Asliye Ticaret Mahkemesinden verilen 30.04.2013 gün ve 2009/201 E. - 2013/271 K. Sayılı hükmün davacı - birleşen dosya davalı vekilince duruşmalı olarak temyiz edilmesi üzerine ilgililere çağrı kağıdı gönderilmişti. Belli günde davacı birleşen dosya davalı şirket yetkili temsilcisi ... ve vek. Av. ... ile davalı vek. Av. ...'nın gelmiş olmalarıyla duruşmaya başlanarak hazır bulunan davacı-birleşen dosya davalı şirket yetkili temsilcisi ile avukatların sözlü açıklamaları dinlenildikten ve temyiz dilekçesinin süresinde olduğu anlaşıldıktan sonra dosya incelendi, gereği konuşulup düşünüldü.
+
+-K A R A R-
+Birleşen davalılar bağımsızlıklarını koruduğundan ve hükmü temyiz eden davacı - birleşen davanın davalı vekili kararı hem asıl hem de birleşen dava yönünden temyiz etmiş olduğundan asıl dava yönünden yatırılmadığı anlaşılan 119 TL temyiz yoluna başvurma harcının ikmali için davacı - birleşen davanın davalı vekiline muhtıra çıkarılarak HUMK'nun 434/3 maddesi uyarınca işlem yapıldıktan sonra gönderilmek üzere dosyanın yerel mahkemesine GERİ ÇEVRİLMESİNE, 12.06.2014 gününde oybirliğiyle karar verildi.
