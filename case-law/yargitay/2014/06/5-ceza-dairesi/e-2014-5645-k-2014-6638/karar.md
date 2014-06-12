@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2014/5645 E. , 2014/6638 K.
+
+"İçtihat Metni"Kasten yaralama, parada sahtecilik, mala zarar verme ve tehdit suçlarından şikayetçi sanık ...'in, parada sahtecilik suçundan şikayetçi sanık ...'nun yapılan yargılanmaları sırasında; ... ... 10. Ağır Ceza Mahkemesiyle ... ... 20. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, şikayetçi sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve ... ... 10. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... ... 20. Asliye Ceza Mahkemesinin 17/09/2013 gün ve 2013/128 E. 2013/405 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 12/06/2014 tarihinde oybirliğiyle karar verildi.
