@@ -1,0 +1,18 @@
+9. Ceza Dairesi 2013/16278 E. , 2014/7139 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Suç uydurma
+Hüküm : TCK'nın 271/1, 62/1, 53, 58/6. maddeleri uyarınca mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre sanığın yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA, 12.06.2014 tarihinde oyçokluğuyla karar verildi.
+
+KARŞI OY:
+Sayın çoğunluk ile aramızdaki uyuşmazlık sanığın üzerine atılı suçun oluşup oluşmadığı noktasındadır.
+Sanığın olay tarihinde 112 acil servis hattını arayarak Doğanyurt ilçesi Belkaya mevkiinde yaralamalı trafik kazası olduğu ihbarını yaptığı, 112 acil servis görevlilerinin de bu hususu jandarma komutanlığına bildirdiği, jandarmanın da yaralamalı trafik kazası olayıyla ilgili soruşturmaya başladığı daha sonra ihbarın asılsız olduğunun anlaşıldığı ve bu şekilde gerçekleştiği kabul edilen olayda, sayın çoğunluk ile aramızda olayın oluşuna ilişkin herhangi bir ihtilaf bulunmamaktadır.
+Suç uydurma suçu TCK'nın 271. maddesinde düzenlenmiştir. Buna göre "işlenmediğini bildiği bir suçu yetkili makamlara işlenmiş gibi ihbar eden ya da işlenmeyen bir suçun delil ve emarelerini soruşturma yapılmasını sağlayacak biçimde uyduran kimseye 3 yıla kadar hapis cezası verilir."
+Suçun oluşumu için maddede belirtilen yetkili makamdan ne anlaşılması gerektiğinin incelenmesi yerinde olacaktır. Burada önem arz eden, makamın kendisine bildirilen ihbar veya şikayeti soruşturma ya da kovuşturma makamlarına iletmekle yükümlü olup olmadığının tespitidir. Göreviyle bağlantılı olarak kamu adına soruşturma ve kovuşturmayı gerektiren bir suçun işlendiğini öğrenen kamu görevlisi bu durumu yetkili makamlara bildirmekle yükümlüdür.(TCK'nın 279. maddesi) Dolayısıyla görevleriyle bağlantılı olarak kamu adına soruşturma ve kovuşturmayı gerektiren suçlarda tüm kamu görevlilerinin yetkili makamlar olduğu hususunda şüphe bulunmamaktadır.
+Olayımızda, 112 acil servis hattı görevlilerinin yaptığı görev ve ihbara konu suçun niteliğine göre, 112 acil servis hattı görevlilerinin yetkili makam olarak değerlendirelemeyeceği açıktır.
+Ayrıca kanun koyucu ihbarın konusu olarak her suçu değil, kamu görevlisinin göreviyle bağlantılı olarak kamu adına kovuşturulması gereken suçların kendisine bildirilmesi halinde yetkili makam olarak kabul etmiştir. Dolayısıyla kamu görevlisinin göreviyle bağlantılı olarak şikayete bağlı suçlarla ilgili ihbarda bildirim yükümlülüğü bulunmamaktadır. Olayımızda sanığın asılsız ihbarına konu suç, yaralamalı trafik kazası şeklinde belirtilmiştir. Yaralamalı trafik kazası da TCK'nın 89. maddesinde düzenlenmiş ve şikayete bağlı suç olarak değerlendirilmiştir. Dolayısıyla sanığın suç uydurma suçuna konu ihbarındaki suç olarak belirtilen eylemin yaralamalı trafik kazası olduğu, bu suçun da takibi şikayete bağlı suç olduğu, 112 acil servis hattı görevlileri yetkili makam olarak kabul edilse bile, göreviyle bağlantılı olarak kamu adına soruşturma ve kovuşturmayı gerektiren bir suç olmadığından, 112 acil servis hattı görevlilerinin bu ihbarı soruşturma yapacak makamlara gönderme yükümlülüğü bulunmamaktadır.
+Dosyada belirtildiği gibi 112 acil servis hattı görevlileri bu asılsız ihbarı jandarmaya bildirmişse de sanık yönünden yukarıda belirtildiği üzere suç uydurma suçunun oluşmayacağı açıktır.
+Yukarıda belirtilen nedenlerden dolayı, sanığın üzerine atılı suçun unsurları oluşmadığından beraatiyle bozma kararı verilmesi yerine, sayın çoğunlukça anılan mahkeme kararının onanmasına karar verilmesine katılmıyoruz.12.06.2014
