@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2014/5657 E. , 2014/6633 K.
+
+"İçtihat Metni"Uyuşturucu veya uyarıcı madde imal ve ticareti ve kilitlenmek suretiyle muhafaza altına alınan eşya hakkında hırsızlık suçlarından hükümlü ...'ın mahsup istemi üzerine yapılan yargılanması sırasında; ... 6. Ağır Ceza Mahkemesiyle ... 15. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, hükümlünün üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve ... 15. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 6. Ağır Ceza Mahkemesinin 08/01/2014 gün ve 2004/303 Esas, 2007/369 Karar (ek karar) sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 12/06/2014 tarihinde oybirliğiyle karar verildi.
