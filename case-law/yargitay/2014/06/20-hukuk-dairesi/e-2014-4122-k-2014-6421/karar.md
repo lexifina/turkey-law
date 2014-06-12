@@ -1,0 +1,10 @@
+20. Hukuk Dairesi 2014/4122 E. , 2014/6421 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki davadan dolayı yerel mahkemece verilen hüküm davacı ... tarafından temyiz edilmekle, dosya incelendi gereği düşünüldü:
+K A R A R
+Temyiz incelemesi yapılabilmesi için;
+Dosya eksikliklerin giderilmesi için gönderildiği halde mahkemece iade gerekleri tam olarak yerine getirilmeden gönderildiği anlaşılmakla davanın uzamasına ve dosyanın sürüncemede kalmasına neden olunmadan;
+Dosya içinde bulunan, Orman Yüksek Mühendisi ... tarafından çekişmeli 156 ada 4 sayılı parsel hakkında düzenlenen ve Kadastro Mahkemesinin 2009/146 E. sayılı dosyasına hitaben verilen 30/07/2011 tarihli rapordaki aplikeli (kadastro paftası, memleket haritası ve hava fotoğrafları) krokiler orijinal renkli olmayıp siyah beyaz fotokopi olduğundan bu raporun aplikasyonların renkli gözüktüğü halinin dosya içine konulması, temin edilemediği takdirde dosya orman bilirkişi ... ve fen bilirkişi ...'a verilerek, eski tarihli memleket haritası ve dayanak hava fotoğrafları ölçeğini kadastro paftası ölçeğine, kadastro paftasının ölçeğinin de memleket haritası ve hava fotoğraflarının ölçeğine bilgisayar ortamında (Net-Cad veya benzeri programlar kullanılarak) çevrildikten sonra, memleket haritası ve hava fotoğrafları, komşu ve yakın komşu parselleri de gösterecek şekilde birbiri üzerine aplike edilmek suretiyle, çekişmeli taşınmazın bu haritalarda ne şekilde nitelendirildiği saptanmalı, memleket haritasında ve hava fotoğraflarında çekişmeli taşınmazın konumunu çevre parsellerle birlikte haritalar üzerinde gösterecekleri, müşterek imzalı rapor kendilerinden alınarak dosya içine konulması,Ayrıca, dava dosyasının 6100 sayılı Kanunun geçici 3. maddesi atfıyla H.U.M.K.'nun 433/3. maddesi ve Hukuk Muhakemeleri Kanunu Yönetmeliğine uygun olarak tarih ve işlem sırasına göre düzenlenip, dizi pusulasına bağlandıktan sonra gönderilmesi gerekmektedir.
+SONUÇ: Değinilen eksiklikler giderilmek üzere, dosyanın yerel mahkemeye gönderilmesine 12/06/2014 günü oy birliği ile karar verildi.
