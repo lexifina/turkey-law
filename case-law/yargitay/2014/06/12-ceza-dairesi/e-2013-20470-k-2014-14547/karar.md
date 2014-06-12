@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2013/20470 E. , 2014/14547 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm : TCK'nın 85/1, 22/3, 62, 50/1-a, 52/2-4, 63, 53/6. maddeleri gereğince mahkumiyet, sürücü belgesinin geri alınması
+
+Taksirle öldürme suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Olay esnasında 164 promil alkollü sanığın yönetimindeki otomobil ile gece vakti yerleşim yeri içerisinde bölünmemiş, çift yönlü aydınlatması bulunmayan, sağa tehlikeli devamlı viraj levhası bulunan 7.6 metre genişliğindeki hafif virajlı ve eğimsiz asfalt yolda seyir halinde iken direksiyon hakimiyetini kaybederek aracın yoldan çıkması ve takla atması sonucu araç içerisinde bulunan 1 kişinin ölümüne neden olduğu olayda, sanığın alkollü şekilde araç kullanması ile bilinçli taksirin koşullarının oluştuğu sanık hakkında sonuç olarak hükmedilen 2 yıl 2 ay 20 gün hapis cezasının TCK'nın 49. maddesi gereğince uzun süreli olup, bilinçli taksirin varlığı halinde uzun süreli hapis cezalarının adli para cezasına çevrilemeyeceğine ilişkin TCK'nın 50/4. maddesindeki amir hükme uygun adli para cezasına çevrilmesi ve tam kusurlu sanık hakkında ceza tayini sırasında alt sınırdan uzaklaşılması gerektiğinin gözetilmemesi, aleyhe temyiz bulunmadığından bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre sanık müdafinin, eksik inceleme ve araştırma ile hüküm kurulduğuna, ceza miktarına, hükmün açıklanmasının geri bırakılmasına karar verilmemesine ilişkin temyiz itirazlarının reddiyle, eleştirilen hususlar dışında sair yönleri usul ve kanuna uygun olan hükmün isteme uygun olarak ONANMASINA,12.06.2014 tarihinde oybirliği ile karar verildi.
