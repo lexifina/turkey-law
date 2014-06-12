@@ -1,0 +1,11 @@
+6. Hukuk Dairesi 2014/5275 E. , 2014/7796 K.
+
+"İçtihat Metni"MAHKEMESİ : Ankara 13. İcra Hukuk Mahkemesi
+TARİHİ : 07/03/2014
+NUMARASI : 2014/46-2014/150
+
+İcra mahkemesince verilmiş bulunan yukarıda tarih ve numarası yazılı karar, davalı ve davacı tarafından süresi içinde temyiz edilmiş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Dava, kira alacağının tahsili için başlatılan icra takibine vaki itirazın kaldırılması ve tahliye istemine ilişkindir. Mahkemece istemin reddine karar verilmiş, karar davacı vekili tarafından temyiz edilmiştir.
+Takibe dayanak yapılan ve karara esas alınan 10.03.2012 başlangıç tarihli ve beş yıl süreli kira sözleşmesi konusunda taraflar arasında bir uyuşmazlık bulunmamaktadır. Sözleşmeyi kiraya veren olarak davacı vekili Hüseyin Macun, kiracı olarak davalı H.. D.. imzalamıştır. Davacı bu kira sözleşmesine dayanarak davalı hakkında 20.11.2013 tarihinde başlattığı icra takibi ile aylık 3.000,-TL den 2013 yılı Ağustos ile 2017 yılı Şubat ayları arası ödenmeyen ve muacceliyet koşulu gereği muaccel hale gelen toplam 125.292,50,-TL kira alacağı ile 83,64-TL işlemiş faizin tahsilini istemiştir. Borçlu süresinde verdiği borca itiraz dilekçesinde kiracılık ilişkisine karşı çıkmayarak borca itirazda bulunmuş ve takibi durdurmuştur. Davalı borçlu itirazında kiracılık ilişkisine karşı çıkmadığına göre kiracılık ilişkisinin varlığı kesinleşmiştir. Davacının dava dilekçesinde davalının dava konusu işyerinde şirketin faaliyette bulunduğunu açıklaması davalının kiracı olmadığını göstermez. Bu şekilde açıklamanın TBK 346.maddesi ile 6353 Sayılı Yasanın 53.maddeleri karşısında davalının tacir olduğunu açıklamaya yönelik beyan olduğunun kabulü gerekir. Bu durumda mahkemece işin esasının incelenip, sonucuna göre bir karar verilmesi gerekirken yazılı şekilde davalı borçlunun husumet ehliyetinin bulunmadığı gerekçesiyle davanın reddine karar verilmesi usul ve yasaya aykırıdır.
+Karar bu nedenle bozulmalıdır.
+SONUÇ:Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulü ile 6100 sayılı HMK.ya 6217 Sayılı Kanunla eklenen geçici 3.madde hükmü gözetilerek HUMK.nın 428.maddesi uyarınca hükmün BOZULMASINA, bozma nedenine göre davalının temyiz isteminin incelenmesine şimdilik yer olmadığına, istek halinde peşin alınan temyiz harcının temyiz edenlere iadesine, 12.06.2014 tarihinde oybirliğiyle karar verildi.
