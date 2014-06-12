@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2014/5664 E. , 2014/6631 K.
+
+"İçtihat Metni"Banka veya kredi kartlarının kötüye kullanılması suçundan sanık ...'ın yapılan yargılanması sırasında; ... 17. Ağır Ceza Mahkemesiyle ... 46. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve ... 46. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 17. Ağır Ceza Mahkemesinin 27/12/2013 gün ve 2013/119 E. 2013/82 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın müteakip işlemler ... C.Başsavcılığı tarafından yerine getirilmek üzere mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 12/06/2014 tarihinde oybirliğiyle karar verildi.
