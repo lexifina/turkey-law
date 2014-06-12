@@ -1,0 +1,13 @@
+4. Hukuk Dairesi 2014/8100 E. , 2014/9867 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... tarafından, davalı ...Ş. aleyhine 09/01/2012 gününde verilen dilekçe ile itirazın iptali istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kabulüne dair verilen 21/06/2013 günlü kararın Yargıtay’ca incelenmesi davalı vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+1-Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre davalının aşağıdaki bendin kapsamı dışında kalan temyiz itirazları reddedilmelidir.
+2-Davalının diğer temyiz itirazlarına gelince;
+Dava, itirazın iptali istemine ilişkindir. Mahkemece açılan davanın kabulüne karar verilmiş; hüküm, davalı tarafından temyiz edilmiştir.
+Davacı, davalının fabrikasından çıkan atık sular nedeniyle kırmızı biber ekmiş olduğu taşınmazın sular altında kaldığını ve mahsulünün zarar gördüğünü, zararının tahsili amacıyla başlattığı takibe davalının itiraz ettiğini belirterek yapılan itirazın iptali ile icra inkar tazminatına hükmedilmesini istemiştir.
+Davalı davanın reddini savunmuştur.
+Mahkemece, itirazın iptali ile asıl alacağın %20'si tutarında icra inkar tazminatının davalıdan tahsiline hükmedilmiştir.
+Takibe konu alacak, haksız eylemden kaynaklanmaktadır. Haksız eyleme konu zararın miktarı başlangıçta belirli olmayıp, çözümü yargılamayı gerektirmektedir. Bu nedenle, likit bir alacaktan söz edilemez. Şu durumda, olayda uygulama yeri bulunmayan İ.İ.K'nun 67/2. maddesi gereğince davalının icra inkar tazminatı ile sorumlu tutulmasına yasal olanak bulunmamaktadır. Mahkemece açıklanan yön gözetilmeyerek davalının icra inkar tazminatı ile sorumlu tutulmuş olması usul ve yasaya uygun düşmediğinden kararın bozulması gerekirse de; belirlenen bu yanılgının giderilmesi yeniden yargılamayı gerektirmediğinden 6100 sayılı HMK'nın geçici 3. maddesi gereğince uygulanmasına devam olunan 1086 sayılı HUMK 438. maddesi uyarınca kararın düzeltilerek onanması uygun görülmüştür.
+SONUÇ: Temyiz olunan kararın yukarıda (2) sayılı bentte gösterilen nedenle hüküm fıkrasının icra inkar tazminatına ilişkin ikinci bendinin silinerek yerine “...alacak likit olmadığından davacının icra inkar tazminatı isteminin reddine” biçimindeki sözcük dizisinin yazılmasına, davalının diğer temyiz itirazlarının (1) sayılı bentte gösterilen nedenlerle reddi ile kararın düzeltilmiş bu biçimi ile ONANMASINA ve peşin alınan harcın istek halinde geri verilmesine 12/06/2014 gününde oybirliğiyle karar verildi.
