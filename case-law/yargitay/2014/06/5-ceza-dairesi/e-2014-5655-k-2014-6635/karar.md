@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2014/5655 E. , 2014/6635 K.
+
+"İçtihat Metni"5015 sayılı Petrol Piyasası Kanununa aykırılık ve resmi belgede sahtecilik suçlarından sanık ...'ın yapılan yargılanması sırasında; ... Ağır Ceza Mahkemesiyle ... 1. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve ... 1. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... Ağır Ceza Mahkemesinin 02/01/2014 gün ve 2013/226 E. 2014/1 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 12/06/2014 tarihinde oybirliğiyle karar verildi.
