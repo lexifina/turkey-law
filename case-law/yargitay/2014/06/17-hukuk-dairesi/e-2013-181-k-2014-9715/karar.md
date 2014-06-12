@@ -1,0 +1,15 @@
+17. Hukuk Dairesi 2013/181 E. , 2014/9715 K.
+
+"İçtihat Metni"
+
+Taraflar arasındaki tasarrufun iptali davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın kabulüne dair verilen hükmün süresi içinde davalılar vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+-K A R A R-
+
+Davacı vekili, davalı Kooperatifinin müvekkiline olan borcu nedeniyle hakkında yaptıkları icra takibi sırasında borcuna yetecek haczi kabil malının bulunmadığını, ancak alacaklılardan mal kaçrmak amacı ile kendisine ait taşınmazı diğer davalıya sattığını öne sürerek yapılan tasarrufun iptalini talep etmiştir.
+Davalılar davanın reddini savunmuşlardır.
+Mahkemece ivazlar arasında fahiş fark bulunması ve davalı ...'in borçlunun üyesi olması nedeniyle davanın kabulüne ve taşınmaz davalı ... tarafından elden çıkarılmış olması nedeniyle 40.000.00 TL tazminatın 14.03.2007 tarihinden itibaren işleyecek yasal faizi ile birlikte davalı ...'den alınarak davacı tarafa verilmesine karar verilmiş, hüküm davalılar vekili tarafından temyiz edilmiştir.
+Dava İİK 277 ve devamı maddeleri gereğince açılmış tasarrufun iptali istemine ilişkindir.
+1-Dosya içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde, dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına ve kararda yazılı diğer gerekçeler göre davalılar ... vekilinin aşağıdaki bendin kapsamı dışında kalan sair temyiz itirazlarının reddi gerekmiştir.
+
+2-Davacı tarafından dava konusu alacağın tahsili amacıyla açılan tasarrufun iptali davaları sonucu 010/379 Esas 2012/303 Karar ve anılan dosya ile birleşen aynı mahkemenin r ve bu dosya ile birleşenMahkemesinin 2012/110 Esas 2012/120 Karar, Yine aynı mahkemenin 2010/205 esas 2012/515 karar ve bu dosya ile birleştirilensas 2012/45 karar sayılı dava dosyası ile s sayılı dosyalarından davanın kabul edilerek davalı borçlurafından 3.kişilere satışı yapılan taşınmazlar yönünden tasarrufun iptaline karar verildiği anlaşıldığından anılan dosyalardan yapılacak tahsilatların eldeki bu dosya yönünden mükerrerlik oluşturmayacak şekilde tasarrufun iptaline karar verilmesi gerekirken bu konuda hükümde açıklık bulunmaması doğru değil bozma nedeni ise de yapılan yanlışlığın giderilmesi yargılamanın tekrarını gerektirir nitelikte görülmediğinden hükmün 6100 sayılı HMK'nın geçici 3/2 maddesi delaletiyle 1086 sayılı HUMK'nun 438/7.maddesi gereğince düzeltilerek onanmasına gerekmiştir.
+SONUÇ: Yukarıda 1 nolu bentte açıklanan nedenlerle davalıla... vekilinin sair temyiz itirazlarının reddine; 2 nolu bentte açıklanan nedenlerle adı geçen davalılar vekilinin temyiz itirazlarının kabulü ile hükmün A bendinin sonundaki “verilmesine” ibaresinden sonra gelmek üzer sayılı dosyalarından verilen karar nedeniyle yapılacak tahsilatların eldeki bu dosya yönünden tahsilatta tekerrür oluşturmamasına, borcun ödenmesi sırasında (infaz aşamasında) bu hususun gözönünde bulundurulmasına“ ibaresinin yazılmak suretiyle hükmün DÜZELTİLEREK ONANMASINA, peşin alınan harcın istek halinde temyiz eden davalılara geri verilmesine 12.6.2014 gününde oybirliğiyle karar verildi.
