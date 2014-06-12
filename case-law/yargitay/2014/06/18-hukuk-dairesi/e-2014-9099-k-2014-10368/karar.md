@@ -1,0 +1,7 @@
+(Kapatılan) 18. Hukuk Dairesi 2014/9099 E. , 2014/10368 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Dava dilekçesinde, Kamulaştırma Yasasının 4650 Sayılı Yasayla değişik hükümleri uyarınca, kamulaştırma bedelinin tespiti ve taşınmaz malın idare adına tescili istenilmiştir. Mahkemece davanın kabulüne karar verilmiş, hüküm bir kısım davalılar tarafından temyiz edilmiştir.
+Y A R G I T A Y K A R A R I
+Davalılardan ...'e mahkeme kararı yurt dışı adresi olan "... 69320 ..." adresine taahütlü posta yoluyla tebliğ edildiği anlaşılmış ise de, yapılan tebligatın büyükelçilik yahut başkonsolosluk vasıtasıyla yapılmamış olması sebebiyle yapılan tebligatın geçerli olmadığı anlaşılmıştır. Tebligat Yasası'nın 38. maddesinin 1.bendinde, "Yabancı ülkelerde bulunanlara tebliğ olunacak evrak, tebligatı çıkaran merciin bağlı bulunduğu bakanlık aracılığıyla Dışişleri Bakanlığına, oradan da o yerdeki Türkiye Büyükelçiliğine veya Başkonsolosluğuna gönderilir Dışişleri Bakanlığının aracılığına gerek görülmeyen hallerde, tebligat evrakı bakanlıklarca doğrudan o yerdeki Türkiye Büyükelçiliğine veya başkonsolosluğuna gönderilebilir" hükmünü içermekte olup, mahkemece adı geçen davalıya mahkeme kararının Tebligat Yasası hükümlerine uygun tebliğ edilip temyiz süresinin beklenmesinden sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 12.06.2014 gününde oybirliğiyle karar verildi.
