@@ -1,0 +1,12 @@
+19. Hukuk Dairesi 2014/8014 E. , 2014/10948 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Ticaret Mahkemesi
+vek. Av....
+Taraflar arasındaki menfi tespit davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı mahkemenin yetkisizliği sebebiyle davanın yetki yönünden reddine yönelik olarak verilen hükmün süresi içinde davacı vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+
+Davacı vekili, müvekkilinin davalıdan aldığı akaryakıtın faturalarını ödemek üzere ...Ticari Şubesi ile doğrudan borçlanmak sözleşmesi (DBS) imzalandığını, sözleşme gereği davalının faturasını kestiği akaryakıt bedeline ilişkin faturayı DBS hesabına tek taraflı girdiğini, ancak davalının teslim etmediği mallara ilişkin faturaları da kesip, DBS' ye girip bir kısmını da tahsil ettiğinin anlaşıldığını, davalının bu hususu düzenlenen protokolle de kabul ettiği halde protokole de uymadığını belirterek, 411.668,00 TL tutarındaki faturalar nedeniyle borçlu olunmadığının tespitine, DBS' ye davalı yanca girişi yapılan alacak toplamın9dan davacının borçlu olmadığı 411.668,00 TL' lik kısmın iptaline karar verilmesini talep ve dava etmiştir.
+Davalı vekili, DBS sözleşmesinin yapıldığı yer ile akdin ifa yerinin ve davalının muamele merkezinin ... olduğunu, yetkili mahkemenin ... Asliye Ticaret Mahkemesi olması nedeniyle yetki itirazında bulunmuştur.
+Mahkemece, davanın taraflar arasındaki ticari ilişki sebebiyle DBS sistemine girilen faturalardan dolayı borçlu olunmadığının tespiti ile tutarın DBS' den iptaline ilişkin menfi tespit davası olduğu, toplanan delilerden akdin ifa yerinin ... olmadığı, davalının yerleşim yerinin ... olduğu, davanın ödeme-yerinin ... olduğundan bahisle ...' da açıldığı halde, HMK'nın 6. ve 10. , İİK'nın 72/son maddeleri gereğince menfi tespit davasının takibin yapıldığı icra dairesinin bulunduğu yer mahkemesi veya devalının yerleşim yeri mahkemesi olduğu, davacının ...' dan ödeme yapmasının yetkiyi değiştiremeyeceği, yetkili mahkemenin davalının yerleşim yeri mahkemesi olan ... Asliye Ticaret Mahkemesi olduğu gerekçeleriyle, davanın mahkemenin yetkisizliği sebebiyle yetki yönünden reddine karar verilmiş, hüküm davacı vekili tarafından temyiz edilmiştir.
+Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davacı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenden alınmasına, 12.06.2014 gününde oybirliğiyle karar verildi.
