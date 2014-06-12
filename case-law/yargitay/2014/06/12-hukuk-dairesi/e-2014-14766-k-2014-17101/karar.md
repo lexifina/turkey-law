@@ -1,0 +1,12 @@
+12. Hukuk Dairesi 2014/14766 E. , 2014/17101 K.
+
+"İçtihat Metni"MAHKEMESİ : Kayseri 3. İcra Hukuk Mahkemesi
+TARİHİ : 21/03/2014
+NUMARASI : 2014/188-2014/235
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki alacaklı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi .. tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Alacaklı tarafından bonoya dayalı olarak kambiyo senetlerine mahsus haciz yoluyla başlatılan takibe karşı borçlunun yasal sürede icra mahkemesine başvurarak ödeme emrine ilişkin şikayet ile birlikte icra dairesinin yetkisine itiraz ettiği, mahkemece yetki itirazının kabulüne karar verildiği anlaşılmaktadır.
+Somut olayda, Kayseri 3. Asliye Ticaret Mahkemesi'nden alınan 11.02.2014 tarih ve 2014/71 D.İş sayılı ihtiyati haciz kararına istinaden, borçlu hakkında Kayseri 1. İcra Müdürlüğü'nde 13.02.2014 tarihinde asıl takibe geçilmiştir. İİK.nun 261. maddesi gereğince ihtiyati haciz kararının alındığı yerde de takip yapılabilir. Diğer taraftan borçlu tarafça ihtiyati haciz kararına itiraz edildiği veya anılan kararın kaldırıldığı da ileri sürülmemiştir.
+Özel hüküm olması sebebiyle uygulanması gereken İİK.nun 261. maddesi uyarınca alacaklı, mahkemeden aldığı ihtiyati haciz kararının infazını on gün içinde kararı veren mahkemenin yargı çevresindeki icra dairesinden istemek zorundadır. Aksi halde ihtiyati haciz kararı kendiliğinden kalkar. Ayrıca ihtiyati haciz kararı veren mahkemece bu karar kaldırılmadıkça hükmünü icra eder. Bu durumda, alınan ihtiyati haciz kararı kaldırılmadığı sürece, İİK.nun 261. maddesi hükmü doğrultusunda alacaklının ihtiyati haciz kararını veren Kayseri 3. Asliye Ticaret Mahkemesi'nin bulunduğu Kayseri İcra Müdürlüğü'nde icra takibi başlatmasında yasaya aykırılık bulunmamaktadır.
+O halde, mahkemece borçlunun yetki itirazının reddi ile ödeme emrine ilişkin şikayetinin esasının incelenerek oluşacak sonuca göre karar verilmesi gerekirken anılan yasal düzenleme gözardı edilmek suretiyle yetki itirazının kabulü yönünde hüküm tesisi isabetsizdir.
+SONUÇ : Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 12/06/2014 gününde oybirliğiyle karar verildi.
