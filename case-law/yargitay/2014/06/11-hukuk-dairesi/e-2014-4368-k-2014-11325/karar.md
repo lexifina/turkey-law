@@ -1,0 +1,12 @@
+11. Hukuk Dairesi 2014/4368 E. , 2014/11325 K.
+
+"İçtihat Metni"
+MAHKEMESİ :TİCARET MAHKEMESİ
+
+Taraflar arasında görülen davada . Asliye Ticaret Mahkemesi’nce verilen 19.12.2013 tarih ve 2011/22-2013/473 sayılı kararın Yargıtayca incelenmesi davacı vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, müvekkilinin davalı şirketin ortağı ve 11.08.2010 tarihli genel kurulda seçilen yönetim kurulu üyesi olduğunu, sonradan yönetim kurulu kararı ile şirketin 11.11.2010 tarihinde olağanüstü genel kurulunun toplanması kararı alındığını, alınan kararda müvekkilinin imzasının bulunmadığını, toplantı nisabına uyulmadığını, genel kurulu toplantıya çağıran yönetim kurulu kararının yasaya aykırı olduğunu, yasal nisaplara aykırı olarak alınan karar neticesi genel kurulda alınan kararların yok hükmünde bulunduğunu, ayrıca alınan kararların yasaya, anasözleşmeye, iyiniyet kurallarına aykırı olduğunu ileri sürerek, genel kurul toplantısının yoklukla butlanının tespitini, yasaya, ana sözleşmeye, iyiniyet kurallarına aykırı kararların iptalini talep ve dava etmiştir.
+Davalı vekili, davacının usulsüz eylemlerde bulunması nedeniyle yönetim kurulu kararı ile üyeliğinin düşürüldüğünü, genel kurulun yasalara uygun yapıldığını savunarak, davanın reddini istemiştir.
+Mahkemece, iddia, savunma, bilirkişi raporu ve dosya kapsamına göre, genel kurulun toplantıya çağrısındaki usulsüzlüğün tek başına butlan nedeni olmayacağı, ancak iptal sebebi olarak değerlendirilebileceği, davacının genel kurula katıldığı, muhalefetini bildirdiği, alınan kararların yasaya, anasözleşmeye, iyiniyet kurallarına aykırı bulunmadığı gerekçesiyle, davanın reddine karar verilmiştir.
+Kararı, davacı vekii temyiz etmiştir.
+Dava dosyası içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre, davacı vekilinin tüm temyiz itirazları yerinde değildir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacı vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, temyiz harcı peşin alındığından başkaca harç alınmasına mahal olmadığına, 13.06.2014 tarihinde oybirliğiyle karar verildi.
