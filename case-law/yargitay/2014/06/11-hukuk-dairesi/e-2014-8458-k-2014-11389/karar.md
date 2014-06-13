@@ -1,0 +1,12 @@
+11. Hukuk Dairesi 2014/8458 E. , 2014/11389 K.
+
+"İçtihat Metni"
+MAHKEMESİ :TÜKETİCİ MAHKEMESİ
+
+Taraflar arasında görülen davada Tüketici Mahkemesi’nce verilen 31/05/2011 tarih ve 2009/544-2011/401 sayılı kararın Yargıtayca incelenmesi davacı vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, müvekkili banka ile davalı ... arasında kredili mevduat hesabı kredi sözleşmesi düzenlendiğini, diğer davalıların da bu sözleşmeyi kefil sıfatıyla imzaladıklarını, kredi borcunun ödenmemesi üzerine davalı borçlulara ihtarname gönderilerek kredi borcunun faiziyle birlikte ödenmesinin istenildiğini, buna rağmen borcun ödenmediğini ileri sürerek toplam 45.106,32 TL'nin davalılardan müteselsilen tahsiline karar verilmesini talep ve dava etmiştir.
+Davalı ... vekili, davanın reddini istemiş, diğer davalılar davaya cevap vermemişlerdir.
+Mahkemece, iddia, savunma ve tüm dosya kapsamına göre, 4077 sayılı Kanun'un 23. maddesi uyarınca, bu yasadan kaynaklanan uyuşmazlıkların tüketici mahkemelerinde görüleceği, aynı Kanun'un 10. maddesinde tüketici kredisinin, tüketicilerin bir mal veya hizmet edinmek amacıyla kredi verenden nakit olarak aldıkları kredi şeklinde tanımlandığı, somut olayda ise taraflar arasındaki uyuşmazlığın, kredili mevduat hesabı sözleşmesinden kaynaklandığı, taraflar arasında tüketici kredisi sözleşmesi düzenlendiği ileri sürülmediği gibi bu nitelikte bir sözleşmenin varlığından da söz edilemeyeceği, dolayısıyla uyuşmazlığın genel mahkemelerde görülmesinde yasal zorunluluk olduğu gerekçesiyle dava dilekçesinin görev yönünden reddine, karar kesinleştiğinde ve istek halinde dosyanın görevli ve yetkili .... Nöbetçi Asliye Hukuk Mahkemesi'ne gönderilmesine karar verilmiştir.
+Kararı, davacı vekili temyiz etmiştir.
+Dosyadaki yazılara kararın dayandığı deliller ile gerektirici sebeplere göre, davacı vekilinin bütün temyiz itirazları yerinde değildir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacı vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı bakiye 0,90 TL temyiz ilam harcının temyiz eden davacıdan alınmasına, 13/06/2014 tarihinde oybirliğiyle karar verildi.
