@@ -1,0 +1,11 @@
+(Kapatılan) 18. Hukuk Dairesi 2014/9078 E. , 2014/10636 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Dava dilekçesinde, Kamulaştırma Yasasının 4650 Sayılı Yasayla değişik hükümleri uyarınca, kamulaştırma bedelinin tespiti ve taşınmaz malın idare adına tescili istenilmiştir. Mahkemece davanın kısmen kabulüne karar verilmiş, hüküm davacı vekili tarafından temyiz edilmiştir.
+Y A R G I T A Y K A R A R I
+1-Bilirkişi kurulunca somut emsal alınarak incelenen ... Mahallesi 2774, 2776, 2783, 2787, 3001 parsel, 5995 ada 6 parsel, 5991 ada 10 parsel, 6179 ada 8 parsel ve 6179 ada 11 parsel sayılı taşınmazların ve dava konusu taşınmazın değerlendirme tarihi olan 2007 yılındaki emlak vergisine esas asgari m² değerlerinin (belediyenin cadde, sokak itibariyle belirlediği m² değeri) belediye başkanlığından,
+2-Bilirkişi kurulunca somut emsal alınarak incelenen ... Mahallesi 2774, 2776, 2783, 2787, 3001 parsel, 5995 ada 6 parsel, 5991 ada 10 parsel, 6179 ada 8 parsel ve 6179 ada 11 parsel sayılı taşınmazların değerlendirmeye esas alınan satış tarihleri itibariyle ve dava konusu taşınmazın 06.12.2007 olan değerlendirme tarihi itibariyle imar düzenlemesi sonucu oluşmuş imar parseli olup olmadıkları, imar parseli iseler düzenleme ortaklık payının düşülüp düşülmediğinin, düşüldü ise ne oranda düşüldüğünün belediye başkanlığı imar müdürlüğü ve tapu müdürlüğünden,
+3-Bilirkişi kurulunca somut emsal olarak incelenen ... Mahallesi 2774 parsel sayılı taşınmazın 08.11.2006 tarihli; 2776 parsel sayılı taşınmazın 17.05.2007 tarihli, 2783 parsel sayılı taşınmazın 08.11.2006 tarihli, 2787 parsel sayılı taşınmazın 05.02.2007 tarihli, 3001 parsel sayılı taşınmazın 21.08.2007 tarihli, 5995 ada 6 parsel sayılı taşınmazın 27.07.2007 tarihli, 5991 ada 10 parsel sayılı taşınmazın 01.06.2007 tarihli, 6179 ada 8 parsel sayılı taşınmazın 25.09.2007 tarihli ve 6179 ada 11 parsel sayılı taşınmazın 21.08.2007 tarihli satışına esas (alıcısını, satıcısını ve satış bedelini gösterir) resmi satış akit tablolarının tapu müdürlüğünden,
+4-Tapu maliklerinden ...'ye ait veraset ilamının ilgililerden,
+Getirtilerek dosya içerisine konulmasından sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 16.06.2014 gününde oybirliğiyle karar verildi.
