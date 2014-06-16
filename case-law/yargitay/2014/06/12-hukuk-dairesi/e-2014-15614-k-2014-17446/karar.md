@@ -1,0 +1,12 @@
+12. Hukuk Dairesi 2014/15614 E. , 2014/17446 K.
+
+"İçtihat Metni"MAHKEMESİ : Şanlıurfa 1. İcra Hukuk Mahkemesi
+TARİHİ : 16/04/2014
+NUMARASI : 2013/715-2014/259
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki alacaklı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ..tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+Alacaklı vekili tarafından alacağın temliki sözleşmesine dayalı olarak genel haciz yolu ile icra takibine başlandığı, örnek 7 nolu ödeme emrinin tebliği üzerine borçlunun yasal sürede icra dairesine verdiği dilekçe ile takibin durduğu, alacaklının itirazın kaldırılması istemiyle icra mahkemesine başvurduğu, mahkemece takip dayanağı olan sözleşmenin iki tarafa borç yüklediği, dolayısıyla İİK.nun 68. maddesi kapsamında belgelerden olmadığı gerekçesiyle davanın reddine karar verildiği anlaşılmaktadır.
+İİK'nun 68/1.maddesi gereğince; talebine itiraz edilen alacaklının takibi, imzası ikrar veya noterlikçe tasdik edilen borç ikrarını içeren bir senede yahut resmi dairelerin veya yetkili makamların yetkileri dahilinde ve usulüne göre verdikleri bir makbuz veya belgeye müstenit ise, alacaklı itirazın kaldırılmasını isteyebilir.
+Taraflar arasında yapılan 06/12/2010 tarihli sözleşme ile 32.411,81 Euronun temlik edildiği, ödeme taksit ve miktarlarının açık şekilde belirtildiği, ödemelerin herhangi bir kayıt ve şarta tabi tutulmadığı, borçlu tarafından sözleşme altındaki imzaya da bir itiraz olmadığı, bu hali ile takip dayanağı belgenin İİK 'nun 68/1. maddesinde yer alan ve alacaklıya itirazın kaldırılması olanağını tanıyan "borç ikrarını içeren" belge niteliğinde olduğu görülmektedir.
+Takip talebinde 13.050.-Euro asıl alacak takibe konulmuş olup, mahkemece, yukarıda açıklanan ve takibe dayanak yapılan belge içeriği gözönüne alınarak takip tarihi itibariyle muaccel hale gelmiş borç miktarı tespit edilmek suretiyle oluşacak sonuca göre karar verilmesi gerekirken yazılı şekilde hüküm tesisi isabetsizdir.
+SONUÇ :Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK'nun 428. maddeleri uyarınca (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 16.06.2014 gününde oybirliğiyle karar verildi.
