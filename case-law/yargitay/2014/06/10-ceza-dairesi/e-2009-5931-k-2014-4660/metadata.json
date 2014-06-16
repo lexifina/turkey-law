@@ -1,0 +1,15 @@
+{
+  "court": "Yargıtay",
+  "chamber": "10. Ceza Dairesi",
+  "chamber_as_listed": "10. Ceza Dairesi",
+  "esas_no": "2009/5931",
+  "karar_no": "2014/4660",
+  "decision_date": "2014-06-16",
+  "source_system": "Yargıtay Karar Arama",
+  "source_url": "https://karararama.yargitay.gov.tr/getDokuman?id=101442200",
+  "source_id": "101442200",
+  "source_sha256": "5e494f5baf8f9df712116c957444fb6c9b68e52a57674d793979f164a9f83b4b",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row yargitay:101442200)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published by the Yargıtay (names replaced by \"...\")"
+}
