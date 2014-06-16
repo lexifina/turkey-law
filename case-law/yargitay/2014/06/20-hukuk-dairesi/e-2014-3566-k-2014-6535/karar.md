@@ -1,0 +1,18 @@
+20. Hukuk Dairesi 2014/3566 E. , 2014/6535 K.
+
+"İçtihat Metni"MAHKEMESİ : Antalya Kadastro Mahkemesi
+TARİHİ : 30/01/2014
+NUMARASI : 2010/1438 - 2014/60
+
+Taraflar arasındaki davanın yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı Orman Yönetimi ve davalı A.. S.. tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+
+K A R A R
+
+Hazine adına orman sınırları dışına çıkarılan yerlerde 3402 sayılı Kanuna 5831 sayılı Kanunun 8. maddesi ile eklenen Ek-4. madde uyarınca yapılan kullanım kadastrosu sırasında, K. İlçesi, G. Köyü 28046 ada 12 parsel sayılı 935,71 m² yüzölçümündeki taşınmaz, tarla niteliğiyle Hazine adına tesbit edilip beyanlar hanesine "6831 sayılı Kanunun 2/B maddesi uyarında orman sınırları dışına çıkarılmıştır, Ramazan kızı 1938 doğumlu A.. S.. kullanımında olduğu" yazılmıştır.
+Davacı Orman Yönetimi, çekişmeli taşınmazın orman sayılan yerlerden olduğu iddiasıyla tesbitinin iptalini ve orman niteliğiyle Hazine adına tescili istemiyle dava açmıştır.
+Mahkemece davanın kabulüne, çekişmeli taşınmazın kadastro tesbitin iptaliyle eylemli orman niteliğiyle Hazine adına tesciline, kadastro tutanağının beyanlar hanesine “6831 sayılı Kanunun 2/B maddesi uyarınca Hazine adına orman sınırları dışına çıkarılmıştır.” şerhinin yazılmasına karar verilmiş, hüküm davacı Orman Yönetimi tarafından eylemli orman şerhi bulunan taşınmazda 2/B şerhinin bulunamayacağı, davalı A.. S.. tarafından ise, taşınmazın eylemli orman olmadığı, kendisi tarafından kullanıldığı iddiasıyla temyiz edilmiştir.
+Dava, kullanım kadastrosuna itiraza ilişkindir.
+Mahkemece, davanın kabulüne karar verilmiş ise de, yapılan araştırma ve inceleme hüküm kurmaya yeterli değildir. Şöyle ki dava, 3402 sayılı Kanunun Ek-4. maddesine göre yapılan kullanım kadastrosuna itiraz niteliğinde olup, davacı Orman Yönetimi tarafından çekişmeli taşınmazın eylemli orman olduğu iddiasına dayalı olarak dava açılabilir. Somut olayda keşifte bilgisine başvurulan orman bilirkişinin 16/12/2013 tarihli raporunda çekişmeli taşınmazın üzerinde çalı formu odunsu bitkiler, soğanlı bitkiler ve diğer yabani otlara ile kaplı olduğu, kapalılık oluşturacak şekilde her hangi bir orman ağacı bulunmadığı bildirildiği halde, hükme dayanak alınan 18/01/2014 tarihli ek raporunda parsel üzerinde yaşlı zeytin ağacı, yer yer kapalılık oluşturan pırnal meşesi türünün, yer yer münferit halde dağılım gösteren pırnal meşesi türünün, yoğun halde soğanlı bitkilerin ve diğer yabani otlarını yayılış gösterdiği eylemli orman olduğu bildirilmiştir. Orman bilirkişisinin birbiriyle çelişkili rapor ve ek raporuna dayanılarak hüküm kurulamaz.
+Bu nedenle, mahkemece bir fen ve bir orman bilirkişi ile keşif yapılarak çekişmeli taşınmaz hâkim tarafından gözlemlenmeli, taşınmaz üzerinde neler bulunduğu (bitki örtüsü, ağaçların cinsi, sayısı, yaşları vb.) ayrıntılı olarak keşif tutanağına yazılmalı, taşınmaz üzerindeki, orman ağaçlarının sayısı, yaşı, cinsi, taşınmaz üzerinde toplu veya dağınık olarak bulunup bulunmadıkları, orman ağaçları taşınmaz üzerinde toplu halde bulunuyor ise o bölüm fen bilirkişi raporunda ayrıca gösterir ve çekişmeli taşınmazın tesbit tarihi itibariyle 6831 sayılı Kanunun 1. maddesine göre orman sayılan yerlerden olup olmadığını açıklar ayrıntılı rapor alınıp, sonucuna göre karar verilmelidir.
+Kabule göre de orman niteliği belirlendiği kabul edilen taşınmaz üzerindeki şerhlerin silinmesine karar verilmemiş olması da, usûl ve kanuna aykırıdır.
+SONUÇ: Yukarıda açıklanan nedenlerle; davacı Orman Yönetimi ve davalı A.. S..’in temyiz itirazlarının kabulüyle hükmün BOZULMASINA, temyiz harcının istek halinde iadesine 16/06/2014 günü oy birliği ile karar verildi.
