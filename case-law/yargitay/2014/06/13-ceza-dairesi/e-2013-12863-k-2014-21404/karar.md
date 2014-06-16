@@ -1,0 +1,12 @@
+13. Ceza Dairesi 2013/12863 E. , 2014/21404 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık, işyeri dokunulmazlığının ihlali, mala zarar verme, suç eşyasının kabul edilmesi
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+I-Sanıklar ... ve ... hakkında mala zarar verme suçundan kurulan hükümler ile ilgili temyiz taleplerinin incelemesinde;
+Hükmolunan cezaların miktar ve türüne göre; 14/04/2011 tarihinde yürürlüğe giren 6217 sayılı Kanunun 26. maddesiyle değişik 5320 sayılı yasaya eklenen geçiçi 2. madde gereğince hüküm tarihine göre temyizleri olanaklı olmadığından sanıklar ... ve ...'un temyiz isteklerinin 5320 sayılı Yasanın geçiçi 2.maddesi yollamasıyla 5271 sayılı CMK'nın 272. maddesi (1412 sayılı CMUK'un 317. maddesi) gereğince isteme uygun olarak REDDİNE,
+II-Sanık ... hakkında suç eşyasının satın alınması, sanıklar ... ve ... hakkında ise hırsızlık ve işyeri dokunulmazlığının ihlali suçlarından kurulan hükümler ile ilgili temyiz taleplerinin incelenmesine gelince;
+Sanık ...'ün adının hüküm fıkrasına '...'' olarak yanlış yazılması mahallinde düzeltilmesi mümkün yazım hatası kabul edilmiş, sanıklar ... ve ...'un suç tarihinde farklı zaman aralıklarında aynı suç işleme kararı ile aynı mağdura ait işyerinden iki defa hırsızlık yaptıkları, iddianamede de sanıkların eylemleri nedeniyle hırsızlık ve işyeri dokunulmazlığını ihlal suçları yönünden TCK'nın 43. maddesi ile uygulama yapılmasının istenilmesine karşın belirtilen madde ile uygulama yapılmaması, yine sanıkların mağdura ait işyerinden çaldıkları eşyaları sattıkları sanık ...'dan aldıkları parayı kazanç müsaderesine konu edilmek üzere soruşturma makamlarına teslim etmedikleri de gözetilerek, koşulları bulunmadığı hâlde sanıklar ... ve ... hakkında hırsızlık suçundan kurulan hükümde etkin pişmanlık hükümlerinin uygulanmasına karar verilmesi suretiyle sanıklar ... ve ... hakkında eksik ceza tayini ile tekerrüre esas sabıkası bulunan sanık ... hakkında kurulan hükümde TCK'nın 58. maddesinin uygulanması gerektiğinin gözetilmemesi karşı temyiz bulunmadığından bozma nedeni yapılmamıştır.
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hâkimin takdirine göre sanıklar ... ... ve ...'nın temyiz itirazları yerinde görülmemiş olduğundan reddiyle, eleştiri dışında usul ve kanuna uygun bulunan hükmün tebliğnameye uygun olarak ONANMASINA, 16.06.2014 tarihinde oybirliğiyle karar verildi.
