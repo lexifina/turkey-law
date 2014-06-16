@@ -1,0 +1,18 @@
+21. Hukuk Dairesi 2014/6377 E. , 2014/13825 K.
+
+"İçtihat Metni"MAHKEMESİ : İstanbul Anadolu 20. İş Mahkemesi
+TARİHİ : 28/01/2014
+NUMARASI : 2013/835-2014/57
+
+Davacı, davalı kurum tarafından ödeme emrinin iptaline karar verilmesini istemiştir.
+Mahkeme ilamında belirtildiği şekilde, isteğin kabulüne karar vermiştir.
+Hükmün davalı vekili tarafından temyiz edilmesi üzerine temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tesbit edildi.
+
+K A R A R
+Davacı, dava dışı YMV Eğitim Sağlık D.Turizm v e İnşaat Tic. Ltd Şirket'nin prim borçları nedeni ile SGK’nun 2012/14287 takip numaralı dosyası ile takip yapıldığını ve ödeme emri gönderildiğini, oysa kendisinin şirketi temsile yetkili olmadığını, şirketin eski ortağı olduğunu, üzerindeki tüm hisselerini Beykoz 2. Noterliğinin 25 Ocak 2013 tarih ve 4762 yevmiye numaralı L. Şirket Hisse Devri Sözleşmesi ile diğer ortak M. E.’na devretmiş olduğunu, ayrılma kararının şirketin 25/01/2013 tarih ve 2013/2 sayılı kararı ile kabul edilerek 29/01/2013 tarihinde İstanbul Ticaret Sicil Müdürlüğünde tescil edilmiş olması nedeniyle ödeme emrinin iptaline karar verilmesine istemiştir.
+Mahkemece, borcun bir kısmının teminat altına alındığı, şirket müdürünün taşınmazına haciz konulduğu, şirket hakkındaki takibin semeresiz kaldığından bahsedilemeyeceği, ortağın doğrudan sorumluluğu bulunmadığı anlaşıldığından davanın kabulüne karar verilmiştir.
+Somut olayda, davacı hakkında YMV Eğitim Sağlık D. Turizm ve İnşaat Tic. Ltd. Şti'nin 2010/12; 2011/1,2,3,4,5,6,7,8,9.ay prim borçları nedeni ile takip yapıldığı, ödeme emrinin davacıya 24.06.2013 tarihinde tebliğ edildiği; davanın süresinde açıldığı, Ticaret Sicil Memurluğu’nun cevabi yazısında davacının şirket temsilcisi olmadığı, şirket ortağı olduğu; davacının üzerindeki tüm hisselerini Beykoz 2. Noterliği’nin 25 Ocak 2013 tarih ve 4762 yevmiye numaralı Limited Şirket Hisse Devri Sözleşmesi ile diğer ortak M. E.’na devretmiş olduğu, ayrılma kararının şirketin 25/01/2013 tarih ve 2013/2 sayılı kararı ile kabul edilerek 29/01/2013 tarihinde İstanbul Ticaret Sicil Müdürlüğünde tescil edilmiş olduğu; YMV Eğit. Sağlık D. Turz Ve İnş Tic Ltd Şti nin icraya
+intikal etmiş muhtelif dönemlere ait borçlarının 6183 sayılı Yasa’ya istinaden tecil ve taksitlendirildiği , teminat olarak Ziraat Bankası Kavacık şubesince verilen 18.09.2012 tarih, 191OKRTM12000194 seri numaralı 39.000,00 TL değerinde kesin ve süresiz teminat mektubunun verildiği ve şirket müdürünün taşınmazına haciz konulduğu; eldeki davada iptali istenen 18.06.2013 tarihli ödeme emrinin konusu olan borç tutarının ise, 59.398,38.-TL olduğu; mahkemenin teminat mektubu ve hacizli malın değerinin borcu tamamen karşılayıp karşılamadığını araştırmaksızın, şirket hakkındaki takibin semeresiz kaldığından bahsedilemeyeceği, ortağın doğrudan sorumluluğu bulunmadığı gerekçesiyle davanın kabulüne karar verdiği anlaşılmıştır.
+Yapılacak iş, davacının ödeme emrine konu borç döneminde borçlu şirketin ortağı olduğu da dikkate alınarak; 39.000,00.- TL değerindeki kesin ve süresiz teminat mektubunun ve şirket müdürünün haczedilen taşınmazının toplam değerinin ; iptali istenen 18.06.2013 tarihli ödeme emrinin konusu olan borç tutarını (59.398,38.-TL) tamamen karşılayıp karşılamadığını araştırıp sonucuna göre bir karar verilmesinden ibarettir.
+O halde, davalının bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ: Hükmün yukarıda açıklanan nedenlerle BOZULMASINA, 16.06.2014 gününde oybirliğiyle karar verildi.
