@@ -1,0 +1,7 @@
+20. Hukuk Dairesi 2014/1387 E. , 2014/6467 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki davanın yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davalı ... Yönetimi tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+Davacılar, tapuda adlarına kayıtlı olan ... Köyü 479 parsel sayılı 3440 m2 yüzölçümlü taşınmazın kesinleşmiş orman sınırları dışında kaldığı halde, tapu kaydına hatalı olarak “Devlet Ormanıdır” şerhi konulduğunu ileri sürerek şerhin silinmesi istemiyle dava açmışlardır.Mahkemece, davanın kabulü ile taşınmazın tapu kaydındaki “Devlet Ormanıdır” şerhinin silinmesine karar verilmiş, hüküm davalı ... Yönetimi tarafından temyiz edilmiştir.Dava, tapu kaydındaki şerhin silinmesi istemine ilişkindir.Çekişmeli taşınmazın bulunduğu yerde 1992 yılında orman kadastrosu ve 2/B uygulaması yapılmıştır.İncelenen dosya kapsamına, kararın dayandığı gerekçeye, uzman orman bilirkişi tarafından kesinleşmiş orman kadastro haritasına dayalı olarak yöntemine uygun biçimde yapılan uygulama ve araştırma sonucunda çekişmeli taşınmazın orman tahdidi dışında kalan yerlerden olduğu anlaşıldığına ve yazılı biçimde hüküm kurulmasında bir isabetsizlik bulunmadığına göre, yerinde görülmeyen temyiz itirazlarının reddi ile usûl ve kanuna uygun olan hükmün ONANMASINA, aşağıda yazılı onama harcının Orman Yönetimine yükletilmesine 16/06/2014 gününde oy birliği ile karar verildi.
