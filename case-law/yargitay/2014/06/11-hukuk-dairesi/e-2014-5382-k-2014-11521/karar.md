@@ -1,0 +1,13 @@
+11. Hukuk Dairesi 2014/5382 E. , 2014/11521 K.
+
+"İçtihat Metni"
+MAHKEMESİ :TİCARET MAHKEMESİ
+
+Taraflar arasında görülen davada Asliye Ticaret Mahkemesi’nce verilen 30.12.2011 gün ve 2011/121-2011/94 sayılı kararı onayan Daire’nin 12.12.2013 gün ve 2012/5611-2013/22766 sayılı kararı aleyhinde davalı ... (... Bank A.Ş-...den borcu üstlenen) vekili ile ... Bank A.Ş. vekili ve müdahil ... İplik Tekstil San. A.Ş. vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği görüşülüp düşünüldü:
+Davacı vekili, müvekkilinin .... Asliye Ticaret Mahkemesi'nde fazlaya ilişkin haklarını saklı tutarak açtığı davada davanın kabulüne karar verildiğini, saklı tutulan kısmın 140.000 Euro olduğunu ileri sürerek, söz konusu miktarın hakkın doğumu tarihinden itibaren reeskont faiziyle birlikte tahsilini talep ve dava etmiştir.
+Davalı vekili davanın reddini savunmuştur.
+Mahkemece, davanın kabulüne dair verilen karar, davalı ... (... Bank-...den borcu üstlenen) vekili ile müdahil ... İplik Tekstil San. A.Ş. vekilinin temyiz istemi üzerine Dairemizce onanmıştır.
+Bu kez davalı ... (... Bank-...den borcu üstlenen) vekili ile ... Bank A.Ş. vekili ve müdahil ... İplik Tekstil San. A.Ş. vekili karar düzeltme isteminde bulunmuştur.
+Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre, davalı ... (... Bank A.Ş-...den borcu üstlenen) vekili ile ... Bank A.Ş. vekili ve müdahil ... İplik Tekstil San. A.Ş. vekilinin HUMK’nın 440. maddesinde sayılan hallerden hiçbirisini ihtiva etmeyen karar düzeltme isteğinin reddi gerekir.
+
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davalı ... (... Bank A.Ş-...den borcu üstlenen) vekili ile ... Bank A.Ş. vekili ve müdahil ... İplik Tekstil San. A.Ş. vekilinin karar düzeltme isteğinin HUMK’nın 442. maddesi gereğince REDDİNE, karar düzeltme isteyen davalı ... harç ve cezadan muaf olduğundan harç ve ceza alınmasına mahal olmadığına, ödediği karar düzeltme harcının isteği halinde karar düzeltme isteyen davalı ... Bank A.Ş'ye iadesine, alınması gereken 52,40 TL karar düzeltme harcı peşin ödenmiş olduğundan yeniden alınmasına yer olmadığına, 3506 sayılı Yasa ile değiştirilen HUMK'nın 442/3. maddesi hükmü uyarınca, takdiren 228,00 TL para cezasının karar düzeltilmesini isteyen müdahil ... İplik Tekstil San. A.Ş'den alınarak Hazine’ye gelir kaydedilmesine, 16.06.2014 tarihinde oybirliğiyle karar verildi.
