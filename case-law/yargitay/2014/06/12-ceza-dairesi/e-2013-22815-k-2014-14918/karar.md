@@ -1,0 +1,13 @@
+12. Ceza Dairesi 2013/22815 E. , 2014/14918 K.
+
+"İçtihat Metni"Tebliğname No : 12 - 2012/304044
+Mahkemesi :Çorum 1. Ağır Ceza Mahkemesi
+Tarihi :12/07/2012
+Numarası :2011/344 - 2012/181
+Suç :Taksirle öldürme
+
+Taksirle öldürme suçundan sanık Y.. C..'ün mahkûmiyetine, sanık E.. K.. hakkında ceza tertibine yer olmadığına ilişkin hükümler, sanık Y.. C.. müdafii, mahalli Cumhuriyet savcısı ve katılanlar vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık Y.. C.. müdafinin, kusura ve ceza miktarına, katılanlar vekilinin ise, sanık Y. C..'ün fiilinin kasıt olarak kabul edilmesi gerektiğine ve ceza miktarına ilişkin temyiz itirazlarının reddine, ancak;
+1-5237 sayılı TCK'nın 50. maddesinin sanık Y.. C.. hakkında uygulanıp uygulanmamasına karar verilirken, sanığın kişiliği, sosyal ve ekonomik durumu, suçun işlenmesindeki özellikler nazara alınarak, dosyaya yansıyan bilgi ve kanıtlar isabetle değerlendirilip, denetime olanak verecek ve somut gerekçeler de gösterilmek suretiyle takdir hakkının kullanılmasının gerektiği, dosya içeriğine göre; sanık olayda asli kusurlu ise de, sabıkasız oluşu,dosyaya yansıyan olumsuz bir davranışı da tespit edilmemesine rağmen yasal ve yeterli olmayan gerekçe ile 5237 sayılı TCK'nın 50/4. maddesi uyarınca adli para cezasına çevrilmemesine karar verilmesi,
+2- Sanık E.. K..'nın idaresindeki araçla, katılanlar M.,G.. ve müşterek çocuklarıda olduğu halde Çankırı'ya seyir halinde iken, olay mahallinde sanık Y.. C..'ün idaresindeki otomobille sanık Ercan'ın kullandığı aracı solladığı sırada sol ön taraftan çarpması nedeniyle, her iki sanığın idaresindeki araçların yoldan çıktıkları, bu esnada çarpma nedeniyle katılanlardan Mehmet'in kucağında ve gözetiminde olan ölen Mu. E..'in araç içerisinden fırlaması nedeniyle öldüğü olayda, ölenin babası olan Mehmet'in araçta çocuk koltuğu olmadığını bilerek araca bindiği ve çocuğun muhafazasına özen göstermediği dikkate alındığında, sanık Ercan'a atfedilecek bir kusur olmadığı, sanık E.. K..'nın CMK'nın 223/2/c maddesi gereğince beraatine karar verilmesi gerekirken, yazılı şekilde TCK'nın 22/6 maddasi gereğince ceza tertibine yer olmadığına karar verilmesi,
+Kanuna aykırı olup, sanık Y.. C.. müdafii,mahalli Cumhuriyet savcısı ve katılanlar vekilinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan, hükmün 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince isteme uygun olarak BOZULMASINA,16.06.2014 tarihinde oybirliğiyle karar verildi.
