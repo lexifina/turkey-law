@@ -1,0 +1,12 @@
+12. Ceza Dairesi 2013/8492 E. , 2014/14894 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Suç :Taksirle öldürme
+Hüküm :Sanık ... hakkında; TCK'nın 85/2, 22/3, 53/6. maddeleri gereğince mahkûmiyet, sürücü belgesinin geri alınması
+Sanık ... hakkında; CMK'nın 223/2-a maddesi gereğince beraat
+
+Taksirle öldürme suçundan sanık ...'ün mahkûmiyetine, sanık ...'nın beraatine ilişkin hükümler, sanık ... müdafii ve katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Taksirle öldürme suçundan, sanık ... hakkında yapılan yargılama sonunda; Sanığın TCK'nın 85/2, 22/3 ve 53/6. maddeleri gereğince 16 yıl hapis cezası ile cezalandırılmasına ve sürücü belgesinin 2 yıl süre ile geri alınmasına ilişkin, Ankara 1. Ağır Ceza Mahkemesinin 16/12/2011 tarih ve 2009/329 esas ve 2011/474 karar sayılı hükmün sanık ... müdafii tarafından süresinde duruşmalı olarak temyiz edildiği, taraflara usulüne uygun tebligat yapıldığı halde duruşma günü olan 11/04/2014 tarihinde tarafların gelmemeleri nedeniyle duruşmasız olarak yapılan dosyanın incelenmesinde;
+Sanık ...'ün aşırı alkollü olmasına rağmen, sevk ve idaresindeki ... plakalı araçla, yanında ölenler ... ve ... olduğu halde, bölünmüş yolda, olay yerine yaklaştığı sırada, aşırı hızlı, zeminin karlı ve kaygan olması nedeniyle araç hakimiyetini kaybettiği, bu nedenle karşı ters istikametteki şeride geçtiği, bu yolda normal şeridinde giden müteveffa ...'nun sevk ve idaresindeki ... plakalı araca çarpıp üzerine çıktığı, bu araçta bulunan ..., ..., ... ve ...'ın ölümüne, aynı araçta bulunan ...'ın da yaralanmasına, ayrıca kendi aracında bulunan ... ile araçtan fırlayan ve sanık ...'nın aracının önüne düşen ...'in öldüğü olayda, sanık ...'ün tam kusurlu, diğer sanık ...'in ise olayda bir kusurunun olmadığı anlaşılmakla,
+Sanık ... hakkında yapılan yargılama sonunda, yüklenen suç açısından suçun unsurları oluşmadığı gerekçeleri gösterilerek, mahkemece kabul ve takdir kılınmış olduğundan,
+Sanık ... hakkında yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafinin, aracı sanığın kullanmadığına, katılan vekilinin ise kusura ilişkin temyiz itirazlarının reddiyle, sanık ... hakkındaki beraat, sanık ... hakkındaki mahkumiyet hükümlerinin isteme uygun olarak ONANMASINA,16.06.2014 tarihinde oybirliğiyle karar verildi.
