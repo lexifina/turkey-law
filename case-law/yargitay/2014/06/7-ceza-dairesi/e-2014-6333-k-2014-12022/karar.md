@@ -1,0 +1,10 @@
+7. Ceza Dairesi 2014/6333 E. , 2014/12022 K.
+
+"İçtihat Metni"Tebliğname No : K.Y.B. - 2014/41915
+
+Y A R G I T A Y İ L A M I
+
+1918 sayılı Kaçakçılığın Men ve Takibine Dair Kanun’a muhalefet suçundan sanık A.. K..’ın, aynı Kanun’un 25/2 ve 33/son maddeleri gereğince 7.457.608 Türk Lirası tazmini mahiyette ağır para cezası ile cezalandırılmasına dair Gaziantep 1. Asliye Ceza Mahkemesinin 12/11/1997 tarihli ve 1992/152 esas, 1997/1093 sayılı kararının kesinleşmesini müteakip, hükümlünün adli sicil arşiv kaydının silinmesi talebinin kabulüne, adli sicil arşiv kaydının silinmesine ilişkin aynı mahkemenin 14/12/2012 tarihli ve 2012/314 değişik iş sayılı kararı aleyhine Yüksek Adalet Bakanlığından verilen 27.01.2014 gün ve 6641 sayılı kanun yararına bozma istemini içeren dava dosyası Yargıtay Cumhuriyet Başsavcılığının 07.02.2014 gün ve KYB. 2014/41915 sayılı ihbarnamesi ile daireye verilmekle okundu.
+Mezkür ihbarnamede;
+Dosya kapsamına göre; adli sicil kaydından çıkarılarak arşiv kaydına alındığı anlaşılan, Gaziantep 1. Asliye Ceza Mahkemesinin 12/11/1997 tarihli ve 1992/152 esas, 1997/1093 sayılı ilamı ile verilerek oluşturulan kaydıyla ilgili olarak, 5352 sayılı Adli Sicil Kanunu’nun 6290 sayılı Kanun’la değişik geçici 2/3 maddesi gereğince 11/04/2012 tarihinden itibaren bu tür kayıtların şartları oluştuğu takdirde Adalet Bakanlığı Adli Sicil ve İstatistik Genel Müdürlüğünce silinebileceği gözetilmeden yazılı şekilde karar verilmesinde isabet görülmemiş ve 5271 sayılı Ceza Muhakemesi Kanununun 309. maddesi uyarınca anılan kararın bozulması lüzumu kanun yararına bozmaya atfen ihbar olunmuş bulunmakla Türk Milleti adına gereği görüşülüp düşünüldü;
+Yargıtay Cumhuriyet Başsavcılığının kanun yararına bozma istemine dayanan ihbarname içeriği yerinde görüldüğünden, Gaziantep 1. Asliye Ceza Mahkemesinin 14/12/2012 tarihli ve 2012/314 değişik iş sayılı kararının CMK'nun 309/4-a maddesi uyarınca BOZULMASINA, müteakip işlemlerin mahallinde mahkemesince yapılmasına, 16/06/2014 gününde oybirliğiyle karar verildi.
