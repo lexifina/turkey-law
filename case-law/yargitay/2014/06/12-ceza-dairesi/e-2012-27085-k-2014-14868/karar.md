@@ -1,0 +1,12 @@
+12. Ceza Dairesi 2012/27085 E. , 2014/14868 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm : 5237 sayılı TCK 'nın 85/2, 62, 53/6, 51/1-3 maddeleri uyarınca mahkumiyet, erteleme ve sürücü belgesinin geri alınması
+
+Dairemizce verilen 14.12.2011 gün ve 2011/4496 esas, 2012/8227 sayılı karara Yargıtay Cumhuriyet Başsavcılığınca, Mahkemece adli sicil kaydı bulunmayan sanık hakkında karar tarihi itibari ile yürürlükte bulunmayan 5728 sayılı Kanunun 562. maddesi ile değişik 5271 sayılı CMK'nın 231. maddesinin 5. fıkrası hükmüne göre zarar giderme şartının değerlendirilmesinin yok hükmünde olduğu, hükmün açıklanmasının geri bırakılması müessesesi yönünden yeniden değerlendirme yapılması gerektiğinden bahisle itiraz edilmekle, 5271 sayılı CMK'nın 308. maddesine 02.07.2012 gün ve 6352 sayılı Kanunun 99. maddesiyle eklenen 2 ve 3. fıkralar uyarınca itiraz konusu değerlendirildi;
+İncelenen dosyada, sanığın 14.02.2007 tarihinde işlediği taksirle öldürme suçundan Samsun 1.Ağır Ceza Mahkemesince 24.12.2007 gün ve 2007/95 esas ve 2007/231 sayılı karar ile TCK'nın 85/4 ve 62. maddeleri uyarınca 1 yıl 8 ay hapis cezasıyla cezalandırılmasına ve cezasının aynı Kanunun 51. maddesi uyarınca ertelenmesine karar verildiği ve hükmün özel Dairece isteme aykırı olarak onanmasına karar verildiği görülmekle, dosya incelenerek gereği düşünüldü:
+Meydana gelen trafik kazasında sanık ...'in aracında bulunan annesi ...'in hayatını kaybettiği, diğer araçta bulunan ...'in de basıt tıbbi müdahale ile giderilebilir şekilde yaralandığı, sanık hakkında ölü yakınlarının şikayetçi olmadığı, ...'in ise sanık hakkında şikayetçi olup davaya katılmak istemediği, sanığın dosyaya yansıyan olumlu durumu nedeniyle hükmedilen cezanın ertelendiğinin anlaşılması karşısında;
+1- Yargıtay Cumhuriyet Başsavcılığı itirazının KABULÜNE,
+2- Sanık ... hakkındaki 14.12.2011 gün ve 2011/4496 esas, 2011/8227 sayılı ONAMA kararının KALDIRILMASINA,
+Adlî sicil kaydı bulunmayan sanık hakkında, 08.02.2008 tarihli Resmi Gazetede yayımlanarak yürürlüğe giren 5728 sayılı Kanunun 562. maddesi ile değişik 5271 sayılı CMK'nın 231. maddesi 5. fıkrası hükmünün uygulanıp uygulanmayacağının değerlendirilmesinde zorunluluk bulunması nedeniyle 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca tebliğnamedeki isteme uygun olarak BOZULMASINA, 16/06/2014 tarihinde oybirliğiyle karar verildi.
