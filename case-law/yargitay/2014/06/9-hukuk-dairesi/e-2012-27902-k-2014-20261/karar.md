@@ -1,0 +1,11 @@
+9. Hukuk Dairesi 2012/27902 E. , 2014/20261 K.
+
+"İçtihat Metni"MAHKEMESİ :İŞ MAHKEMESİ
+
+DAVA :Taraflar arasındaki, kıdem tazminatı, ücret, izin ücreti, genel tatil ücreti ile fazla çalışma ücreti alacaklarının ödetilmesi davasının yapılan yargılaması sonunda; ilamda yazılı nedenlerle gerçekleşen miktarın faiziyle birlikte davalıdan alınarak davacıya verilmesine ilişkin hükmün süresi içinde duruşmalı olarak temyizen incelenmesi davalı avukatınca istenilmesi üzerine dosya incelenerek işin duruşmaya tabi olduğu anlaşılmış ve duruşma için 17.06.2014 Salı günü tayin edilerek taraflara çağrı kağıdı gönderilmişti. Duruşma günü yapılan tebligata rağmen taraflar adına kimse gelmediğinden incelemenin evrak üzerinde yapılmasına karar verildikten sonra duruşmaya son verilerek Tetkik Hakimi ... tarafından düzenlenen rapor sunuldu, dosya incelendi gereği konuşulup düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+1-Dosyadaki yazılara toplanan delillerle kararın dayandığı kanuni gerektirici sebeplere göre, davalının aşağıdaki bendin kapsamı dışında kalan temyiz itirazı yerinde değildir.
+2-Davacı 4.382,47 TL fazla çalışma ve genel tatil ücreti talep etmiştir. Mahkemece hükme esas alınan bilirkişi raporunda fazla çalışma ve genel tatil alacağı 2.780,21 TL olarak hesaplanmış olup bu miktar üzerinden %30 hakkaniyet indirimi yapılarak hüküm kurulmuştur. Davacının talep ettiği fazla çalışma ve genel tatil alacağının 1.602,26 TL kısmı zamanaşımı nedeniyle esastan reddedilmiştir. 2012 yılı Avukatlık Asgari Ücret Tarifesinin 12/2-son maddesi uyarınca davalı lehine maktu 400 TL vekalet ücretine hükmedilmesi gerekirken vekalet ücretine hükmedilmemesi hatalı olup bozmayı gerektirmiş ise de bu husus yeniden yargılamayı gerektirmediğinden HMK Geçici 3. maddesi atfıyla HMUK 438/7. maddesi uyarınca düzeltilerek onanmasına karar verilmiştir.
+SONUÇ: Temyiz olunan kararda hüküm fıkrasının 9. bendinden sonra gelmek üzere “Davalı taraf kendisini vekille temsil ettirdiğinden 400 TL vekalet ücretinin davacıdan alınarak davalıya verilmesine,” hükmünün yazılmasına, hükmün bu şekilde DÜZELTİLEREK ONANMASINA, aşağıda yazılı temyiz giderinin temyiz edene yükletilmesine, 17.06.2014 gününde oybirliğiyle karar verildi.
