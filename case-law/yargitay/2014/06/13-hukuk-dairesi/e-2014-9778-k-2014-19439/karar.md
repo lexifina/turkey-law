@@ -1,0 +1,10 @@
+13. Hukuk Dairesi 2014/9778 E. , 2014/19439 K.
+
+"İçtihat Metni"... vekili avukat ... ile 1-... Anonim Şirketi vekili avukat ..., 2-... vekili avukat ... aralarındaki dava hakkında ... 3. Tüketici Mahkemesinden verilen 4/12/2013 gün ve 738-2788 sayılı hükmün taraflar avukatınca temyiz edilmesi üzerine dosya incelendi, gereği konuşuldu.
+
+K A R A R
+
+1-Temyiz eden davalı ... A.Ş.’nden peşin temyiz harcının alındığına dair dosyada herhangi bir bilgi ve belgeye rastlanmamıştır. 26.1.1985 günlü 1984/5 esas ve 1985/1 sayılı Y.İ.B kararı uyarınca temyiz harcının mahkeme kalemince hesaplanıp temyiz edenden istendiği halde süresinde ödenmediği belgelendirilmemiş olduğundan, harca tabi olmasına rağmen harç alınmadan temyiz defterine kayıt edilen temyiz dilekçesi hakkında HUMK.nun 434/3.maddesi uyarınca işlem yapılması gerekir.
+2-Davalı ... İnşaat …A.Ş.’ne kararın ve temyiz dilekçesinin tebliğine ilişkin dosyada 15.1.2014 tarihli tek bir tebligat parçası mevcut olup, adı geçen davalı tarafından 12.2.2014 tarihinde temyiz harcı yatırılmak suretiyle hükmün temyiz edildiği anlaşılmaktadır. Ne var ki, “Dosya Gönderme Formunda”ki, kararın adı geçen davalıya tebliğine ve temyiz tarihlerine ilişkin bilgilerin, dosyadaki bu bilgilerle örtüşmediği görülmektedir. Dosya gönderme formunda, gerek davacı gerekse davalılara kararın 9.3.2014 tarihinde tebliğ edildiği, davacı ve her iki davalı tarafından 4.1.2014 tarihinde kararın temyiz edildiği bilgisi mevcuttur.
+Bu durumda davalı ...İnşaat …A.Ş.’ne karar ve karşı tarafın temyiz dilekçesinin tebliğ tarihi ile temyiz tarihi konusunda tereddüt hasıl olduğundan, kararın süresinde temyiz edilip edilmediğinin denetlenmesi yönünden, kararın ... İnşaat …A.Ş.’ne tebliği ile adı geçen şirket tarafından yapılan temyiz başvuru tarihlerinin, dosyadaki ve dosya gönderme formundaki bilgiler arasındaki çelişki giderilmek suretiyle bildirilmesi için dosyanın mahalline geri çevrilmesine karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle dosyanın mahalline GERİ ÇEVRİLMESİNE, 17.06.2014 gününde oybirliğiyle karar verildi.
