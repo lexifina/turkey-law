@@ -1,0 +1,8 @@
+12. Ceza Dairesi 2013/23081 E. , 2014/14987 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm : TCK'nın 85/1, 62, 53/6, 63. maddeleri gereğince mahkûmiyet, sürücü belgesinin geri alınması
+
+Taksirle öldürme suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü: 5237 sayılı TCK'nın 50/4. maddesinin sanık hakkında uygulanıp uygulanmamasına karar verilirken, sanığın kişiliği, sosyal ve ekonomik durumu, yargılama sürecinde duyduğu pişmanlık ve suçun işlenmesindeki özellikler nazara alınarak, dosyaya yansıyan bilgi ve kanıtlar isabetle değerlendirilip, denetime olanak verecek ve somut gerekçeler de gösterilmek suretiyle takdir hakkının kullanılması gerektiği; sanığın sevk ve idaresindeki aracı ile meskun mahalde gündüz vakti kontrolsüzce geri manevra yaptığı sırada, arkadan geçmekte olan yayaya çarparak asli kusurlu olarak ölümüne neden olduğu olayda; şoför olarak çalışan ve beyanına göre aylık 700 TL geliri olan sanık hakkında “Sanığın kişiliği, sosyal ve ekonomik durumu ile suçun işlenmesindeki özellikler dikkate alınarak” şeklindeki gerekçeler ile verilen cezanın paraya çevrilmesine yer olmadığına karar verilmesinde isabetsizlik bulunmadığından, tebliğnamedeki görüşe iştirak edilmemiştir
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafinin, eksik incelemeye ve kusura ilişkin temyiz itirazlarının reddiyle, hükmün isteme aykırı olarak ONANMASINA, 17.06.2014 tarihinde oybirliğiyle karar verildi.
