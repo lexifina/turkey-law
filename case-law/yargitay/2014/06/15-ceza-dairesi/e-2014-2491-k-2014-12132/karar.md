@@ -1,0 +1,19 @@
+15. Ceza Dairesi 2014/2491 E. , 2014/12132 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Kamu yararına tahsis edilmiş eşya hakkında hırsızlık, kamu malına zarar verme
+HÜKÜM : Beraat,mahkûmiyet
+
+Dosya incelenerek gereği düşünüldü;
+1-Şikayetçi vekilinin sanıklar ..., ..., ..., ... hakkında Kamu yararına tahsis edilmiş eşya hakkında hırsızlık suçundan verilen mahkumiyet, ... hakkında suç eşyasının satın alınması suçundan verilen mahkumiyet, sanık ... hakkında suç eşyasının satın alınması suçundan verilen beraat kararlarına yönelik temyiz istemlerinin ve sanık ...'in Kamu yararına tahsis edilmiş eşya hakkında hırsızlık, kamu malına zarar verme suçlarından verilen mahkumiyet kararlarına yönelik temyiz istemlerinin incelenmesinde;
+Kovuşturma evresinde yöntemine uygun biçimde davetiye tebliğ olunmak suretiyle duruşmadan haberdar edilmesine karşın, 5271 sayılı CMK.un 238.maddesi uyarınca, davaya katılma isteminde bulunmayan ve katılan sıfatını almayan şikayetçi kurumun hükmü temyiz yetkisi bulunmaması nedeniyle yapmış olduğu temyiz başvurusunun ve sanık ... 'in yüzüne karşı tefhim olunan 27.12.2012 tarihli mahkumiyet hükmüne yönelik, 08.01.2013 tarihli yasal süresi geçtikten sonra yaptığı temyiz inceleme başvurusunun, 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.un 317.maddesi gereğince REDDİNE,
+2- Sanıklar ..., sanık ... hakkında kamu yararına tahsis edilmiş eşya hakkında hırsızlık, kamu malına zarar verme suçlarından verilen mahkumiyet kararlarının temyiz incelemesinde;
+Mala zarar verme suçu başkasının mülkiyetinde bulunan taşınır veya taşınmaz malın kısmen veya tamamen yıkılması, tahrip edilmesi, yok edilmesi, bozulması kullanılamaz hâle getirilmesi veya kirletilmesiyle oluşur. Bu bakımdan, söz
+konusu suç,seçimlik hareketli bir suçtur. Yıkma, yalnızca taşınmazlar için söz konusudur. Taşınmazın önceki kullanış biçimine uygun olarak bir daha kullanılamaz duruma getirilmesini ifade eder. Yok etme, suça konu şeyin maddî varlığını ortadan kaldırmaktır. Bozma, suça konu şeyin, amacına uygun olarak kullanılması olanağını ortadan kaldırmaktır. Kirletme, başkasının binasının duvarına yazı yazmak, resim yapmak, afiş ve ilân yapıştırmak şeklinde gerçekleştirilmektedir.
+Zilyedinin rızası olmadan başkasına ait taşınır bir malı, kendisine veya başkasına bir yarar sağlamak maksadıyla bulunduğu yerden almak, hırsızlık suçunun temel şeklidir. Taşınır malın alınmasının suç oluşturabilmesi için, zilyedinin rızasının bulunmaması gerekir.
+Sanıklardan ...'ın kiraladığı araçla ... ilçesi ... mah. .... sokağa gelen sanıkların, logar kapaklarını açarak Türk Telekoma ait yer altında bulunan 900-04-KPDF-AP özellikli 55 metre, 600-04-KPDF-AP özellikli 55 metre uzunluğundaki kabloları yanlarında getirdikleri balta ile kestikleri, 900-04 KPDF-AP özellikli kabloyu araçlarına sığacak şekilde parçalara ayırdıkları ve araçla ıssız bir yere götürerek kabloları yaktıkları, içinden çıkan bakırları sattıkları somut olayda;
+a-Kamu yararına tahsis edilmiş eşya hakkında hırsızlık suçu yönünden;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık ... müdafi, sanık ...'ın yerinde görülmeyen temyiz itirazlarının reddiyle, hükmün ONANMASINA,
+b-Kamu malına zarar verme suçu yönünden;
+Sanıkların hırsızlık amacıyla zorunlu olarak yerinden kesmek suretiyle çalmak istedikleri, malın aynına zarar vermekten ibaret eylemlerinin bir bütün halinde hırsızlık suçunu oluşturacağı gözetilmeden, sanıklar hakkında ayrıca mala zarar verme suçundan da mahkumiyet hükmü kurulması,
+Bozmayı gerektirmiş, sanık ... müdafi, sanık ...'ın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, 17.06.2014 tarihinde oybirliğiyle karar verildi.
