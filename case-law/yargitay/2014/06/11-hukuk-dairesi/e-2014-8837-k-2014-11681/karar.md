@@ -1,0 +1,12 @@
+11. Hukuk Dairesi 2014/8837 E. , 2014/11681 K.
+
+"İçtihat Metni"
+MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen davada .... Asliye Hukuk Mahkemesi’nce verilen 24.07.2013 tarih ve 2013/178-2013/50 sayılı kararın Yargıtayca incelenmesi davacı vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, davacının tahditli plaka sınıfına giren .... plakalı minibüs sahibi olduğunu, .... Odası ile davalı S.S. .......Kooperatifi arasında bir kısım protokoller imzalandığını, iş bu protokoller doğrultusunda davacının bono keşide ederek verdiğini, akabinde senet bedelini ödeyerek bono aslını geri aldığını, protokol şartlarının gerçekleşmediğini, düzenlenen bonoya dayalı olarak alınan bedelin haksız olduğunu ileri sürerek, toplam 38.100,00 TL'nin ödeme tarihinden itibaren değişen oranlarda avans faizi ile birlikte tüm davalılardan müştereken ve müteselsilen tahsiline, ..... Odası ile S.S. 21 Nolu.... Taşıyıcılar Kooperatifi arasında imzalanmış olan ön protokol, icra safahatı ve protokolün ve ilgili diğer sözleşmelerin geçersizlik sebebiyle feshine karar verilmesini istemiştir.
+Mahkemece, tüm dosya kapsamına göre, uyuşmazlığın çözümünde davacı tarafından keşide edilen ve ödenen bononun hukuki niteliğinin ve davalı Kooperatifle yapılan protokolün geçerlilik şartlarının değerlendirilmesinin zorunlu olduğu, Türk Ticaret Kanunu'nda düzenlenen hususlardan doğan hukuk davalarının ticari dava sayıldığı, 1163 sayılı Kooperatifler Kanunu'nun 99. Maddesi uyarınca bu kanunda düzenlenen hususlardan doğan hukuk davalarının, tarafların tacir olup olmadıklarına bakılmaksızın ticari dava sayıldığı gerekçesiyle, davanın HMK'nın 114/1-c ve 115.maddeleri uyarınca görev yönünden usulden reddine, talep halinde dosyanın yetkili ve görevli Antalya Asliye Ticaret Mahkemesi'ne gönderilmesine karar verilmiştir.
+Kararı, davacı vekili temyiz etmiştir.
+
+Dosyadaki yazılara kararın dayandığı deliller ile gerektirici sebeplere göre, davacı vekilinin bütün temyiz itirazları yerinde değildir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacı vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı bakiye 0,90 TL temyiz ilam harcının temyiz eden davacıdan alınmasına, 17.06.2014 tarihinde oybirliğiyle karar verildi.
