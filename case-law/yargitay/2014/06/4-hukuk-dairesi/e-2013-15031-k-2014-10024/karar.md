@@ -1,0 +1,9 @@
+4. Hukuk Dairesi 2013/15031 E. , 2014/10024 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacılar ... vdl vekili Avukat ... tarafından, davalı ... aleyhine 25/02/2011 gününde verilen dilekçe ile tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın maddi tazminat istemi yönünden reddine, manevi tazminat istemi yönünden ise kısmen kabulüne dair verilen 16/04/2013 günlü kararın Yargıtay’ca incelenmesi davalı tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+1-Davalının, davacılardan ... ve ...'ye yönelik temyiz itirazları yönünden; Hukuk Usulü Muhakemeleri Yasası’nın 5236 sayılı Yasa ile eklenen ek 4. madde gereğince HUMK’nun 427. maddesi uyarınca kararın temyize konu bölümünün 1.820,00 TL’yi geçmemesi durumunda karar kesindir Somut olayda temyize konu olan tutar, bu düzeye ulaşmadığından davalının, davacılardan ... ve ...'ye yönelik temyiz inceleme isteğinin reddine karar verilmesi gerekir.
+2-Davalının, davacılardan ...'ye yönelik temyiz itirazları yönünden; Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre yerinde bulunmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün onanması gerekmektedir.
+SONUÇ: Davalının, davacılardan ... ve ...'ye yönelik temyiz dilekçesinin yukarıda (1) nolu bentte gösterilen nedenle reddine, davacılardan ...'ye yönelik temyiz itirazlarının yukarıda (2) nolu bentte açıklanan nedenlerle reddine ve kararın ONANMASINA ve aşağıda yazılı onama harcının temyiz eden davalıya yükletilmesine, peşin alınan harcın bundan mahsubuna 17/06/2014 gününde oybirliğiyle karar verildi.
