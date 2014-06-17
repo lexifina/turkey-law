@@ -1,0 +1,15 @@
+6. Ceza Dairesi 2012/4649 E. , 2014/12331 K.
+
+"İçtihat Metni"MAHKEMESİ :ÇocukMahkemesi
+SUÇLAR : Hırsızlık, Konutdokunulmazlığınıbozmak, Malazararvermek
+HÜKÜM : Mahkumiyet
+
+YerelMahkemeceverilenhükümtemyizedilmekle; başvurununnitelik, cezatürü, süresivesuçtarihinegöredosyagörüşüldü:
+
+I-Sanıklarhakkındamalazararvermeksuçundankurulanhükmeyöneliktemyizistemininincelemesinde;
+
+Hükümtarihindeyürürlüktebulunan5237sayılıTCK.nun50/5. maddesindeöngörülendüzenlemeyegöre, hükmolunancezanıntürüvemiktarınagöre, 1412sayılıCMUK.nun5219sayılıYasailedeğişik305/1. maddesigereğincekesinolanhükmüntemyiziolanaklıbulunmadığından, 5320sayılıYasanın8/1. maddesiaracılığıile1412sayılıCMUK.nun317. maddesigereğincesanıklar...veMuratİzolsavunmanınıntemyiztaleplerininistemgibiREDDİNE,
+Sanıklarhakkındahırsızlıkvekonutdokunulmazlığınıbozmaksuçlarındankurulanhükümlereyöneliktemyizistemininincelemesinegelince;
+
+Suçtarihinde15-18yaşaralığındabulunansanık...'uneylemineuyan5237sayılıTCY.nın142/1-b, 35/2, 31/3; 116/1, 119/1-c, 31/3ilesuçtarihinde12-15yaşaralığındabulunansanıkMuratİzol'uneylemineuyan5237sayılıTCY.nın142/1-b, 35/2, 31/2; 116/1, 119/1-c, 31/2. maddesindekisuçlarıngerektirdiğicezalarıntürüveyukarısınırınagöre, aynıYasanın66/1-e, 66/2. maddelerindeöngörülensanık...için5yıl4aylık; sanıkMuratiçin4yıllık aslidavazamanaşımının, karartarihiolan29.01.2009tarihindenincelemetarihinekadargeçmişbulunması,
+Bozmayıgerektirmiş, sanıklar...veMuratİzolsavunmanınıntemyizitirazıbuitibarlayerindegörülmüşolduğundan, hükümlerinaçıklanannedenleBOZULMASINA, bozmanedeniyenidenyargılamayapılmasınıgerektirmediğinden, 5320sayılıYasanın8/1. maddesiyollamasıyla1412sayılıCMUK'nın322. maddesininverdiğiyetkiyedayanılarak, sanıklarhakkındaaçılankamudavalarınınzamanaşımınedeniyleDÜŞMESİNE, 17.06.2014tarihindeoybirliğiylekararverildi.
