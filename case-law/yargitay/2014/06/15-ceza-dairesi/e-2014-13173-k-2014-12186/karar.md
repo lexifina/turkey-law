@@ -1,0 +1,5 @@
+15. Ceza Dairesi 2014/13173 E. , 2014/12186 K.
+
+"İçtihat Metni"
+Dolandırıcılık ve resmi belgede sahtecilik suçundan sanık ... hakkında yapılan yargılama sonunda Amasya Ağır Ceza Mahkemesinin 2008/233 Esas, 2009/156 sayılı kararı ile gelen dosya Dairemizin 25.03.2014 tarih ve 2012/13819 Esas, 2014/5514 Karar sayılı ilama itiraz talebi üzerine Yargıtay Cumhuriyet Başsavcılığının 2010/102990 sayılı tebliğnamesi ile daireye verilmekle incelenerek gereği düşünüldü;
+Dairemize gönderilen ve 2014/13173 esasımıza kayıtlı dosya, daha önce 14.04.2014 tarih ve 2011/102990 sayıı itiraz dilekçesiyle dairemize gelmiş olup, dairemizin 20/05/2014 tarih ve 2014/9601 esas, 2014/9884 sayılı ilamıyla itiraz kabul olunmuş ve gerekli işlemler yapıldıktan sonra 29.05.2014 tarihinde Yargıtay Cumhuriyet Başsavcılığına gönderilmiştir. Aynı itiraza konu tebliğname sehven 06/06/2014 tarihinde tekrar dairemize gönderilmekle daha önce karar verildiğinden dolayı dosyanın işlemleri tamamlanmak üzere Yargıtay Cumhuriyet Başsavcılığına İADESİNE, 17/06/2014 tarihinde oybirliğiyle karar verildi.
