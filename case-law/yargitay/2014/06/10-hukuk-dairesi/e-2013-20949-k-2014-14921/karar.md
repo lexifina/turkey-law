@@ -1,0 +1,15 @@
+10. Hukuk Dairesi 2013/20949 E. , 2014/14921 K.
+
+"İçtihat Metni"Mahkemesi : Kocaeli 4. İş Mahkemesi
+Tarihi : 30.04.2013
+No : 2012/51-2013/197
+
+Dava, rücuen tazminat istemine ilişkindir.
+Mahkemece, ilamında belirtildiği şekilde davanın kısmen kabulüne karar verilmiştir.
+Hükmün, taraf avukatları tarafından temyiz edilmesi üzerine, temyiz isteklerinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+Davanın yasal dayanağı olan 506 sayılı Yasanın 26. maddesindeki, “İş kazası ve meslek hastalığı, işverenin kastı veya işçilerin sağlığını koruma ve iş güvenliği ile ilgili mevzuat hükümlerine aykırı hareketi veyahut suç sayılabilir bir hareketi sonucu olmuşsa, Kurumca sigortalıya veya hak sahibi kimselerine yapılan veya ileride yapılması gerekli bulunan her türlü giderlerin tutarları ile gelir bağlanırsa bu gelirlerinin 22. maddede belirtilen tarifeye göre hesaplanacak sermaye değerleri toplamı (Anayasa Mahkemesinin 23/11/2006 tarihli ve E:2003/10 K:2006/106 sayılı Kararı ile bu fıkrada geçen “sigortalı veya haksahibi kimselerin işverenden isteyebilecekleri miktarlarla sınırlı olmak üzere” bölümü iptal edilmiştir.) Kurumca işverene ödettirilir.…İş kazası veya meslek hastalığı, 3. bir kişinin kasıt veya kusuru yüzünden olmuşsa, Kurumca bütün sigorta yardımları yapılmakla beraber zarara sebep olan 3. kişilere ve şayet kusuru varsa bunları çalıştıranlara Borçlar Kanunu hükümlerine göre rücu edilir.” düzenlemesine göre; davalının davacı Kurumun rücu alacağından sorumluluğu ancak kusurunun varlığı halinde mümkündür.
+Anayasa Mahkemesi iptal kararı kapsamında, Kurumun rücu hakkının, halefiyet ilkesine dayanmayıp, yasadan doğan kendine özgü ve sigortalı, ya da, hak sahiplerinin hakkından bağımsız basit rücu hakkına dönüşmüş olması, bu bağlamda tazminat davasında alınan kusur raporunun, iş bu rücu davasında bağlayıcılığı olmayıp, güçlü delil niteliğinde olması karşısında, Mahkemece, kusur raporu aldırılmaksızın, Yargıtay denetiminden geçmeden kesinleşen tazminat dosyasındaki kusur raporunun hükme esas alınması isabetsiz bulunmuştur.
+O halde yapılacak iş; olay tarihinde yürürlükte bulunan 506 sayılı Yasanın 26. maddesine de uygun, soyut ifadelere dayanmayan, iş güvenliği mevzuatına göre hangi önlemlerin alınması gerekeceği, bu önlemlerin işverence alınıp alınmadığı ve alınmış önlemlere sigortalı işçinin uyup uymadığı ve dayanağı mevzuat hükümleri ayrıntılarıyla irdelenerek, iş kazasının olduğu meslek kolu ile iş ve işçi güvenliği konusunda uzman bilirkişi kurulundan alınacak kusur raporu ile sonuca gidilerek karar verilmesi gerekir.
+Mahkemece, açıklanan maddi ve hukuki ilkeler gözetilerek, bir karar verilmesi gerekirken, eksik araştırma ve inceleme ile yazılı şekilde hüküm kurulması, usul ve yasaya aykırı olup, bozma nedenidir.
+O halde, taraf avukatlarının bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ: Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA, temyiz harcının istek halinde davalıya iadesine, 17.06.2014 gününde oybirliği ile karar verildi.
