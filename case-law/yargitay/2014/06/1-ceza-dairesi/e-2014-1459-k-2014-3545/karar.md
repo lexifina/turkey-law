@@ -1,0 +1,14 @@
+1. Ceza Dairesi 2014/1459 E. , 2014/3545 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Kasten öldürmeye teşebbüs, kasten yaralama, hırsızlık
+HÜKÜM : TCK.nun 81/1, 35/2, 62, 53, 63, 86/2, 86/3-e, 62, 52, 142/1-b, 143/1, 62, 53, CMK.nun 231. md. uyarınca 11 yıl 8 ay hapis cezası, 1 yıl 9 ay 20 gün hapis cezası, 3000 TL apc. ve hükmün açıklanmasının geri bırakılmasına,
+
+TÜRK MİLLETİ ADINA
+
+1-Sanık...ı’nın, hırsızlık ve kasten yaralama suçlarından kurulan ve hükmün açıklanmasının geri bırakılmasına karar verilen hükümler yönünden;
+Söz konusu hükümler temyize tabi kararlardan olmayıp, CMK.nun 231/12. maddesi uyarınca itiraza tabi olduğundan, sanık müdafiinin temyiz istemi itiraz mahiyetinde kabul edilerek, bu hususta merciince bir karar verilmesi mümkün görülmüştür.
+2- Toplanan deliller karar yerinde incelenip,...’nın kasten insan öldürmeye teşebbüs suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suçun niteliği tayin, takdire ilişkin cezayı azaltıcı nedenin niteliği takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre verilen hükümde, düzeltme nedeni dışında isabetsizlik görülmemiş olduğundan, sanık müdafilerinin temyiz dilekçeleri ve duruşmalı inceleme sübuta, suç vasfına, eksik kovuşturmaya, TCK.nun 25,27 ve 29 maddelerinin uygulanması gerektiğine, vesaireye yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle, T.C. Anayasası’nın 90. maddesinin son fıkrası ve Avrupa İnsan Hakları Sözleşmesinin 6/3-c maddesi uyarınca, 5271 sayılı CMK.nun 150,234 ve 239. maddeleri ile 5320 sayılı yasanın 13. maddesine dayanılarak hazırlanan Ceza Muhakemesi Kanunu Gereğince Müdafii ve Vekillerin Görevlendirilmeleri İle Yapılacak Ödemelerin Usul ve Esaslarına İlişkin
+Yönetmeliğin 8. maddesi gereğince, sanık için Baro tarafından görevlendirilen zorunlu müdafii ücretlerinin sanıktan alınmasına hükmedilemeyeceği, bu ücretlerin ... Bakanlığı bütçesinde bu amaçla ayrılan ödenekten karşılanacağı gözetilmeksizin, yazılı şekilde zorunlu müdafii ücretlerinin sanıktan tahsiline karar verilmesi yasaya aykırı ise de; bu husus yeniden yargılama yapmayı gerektirmediğinden, CMUK.nun 322. maddesinin verdiği yetkiye dayanılarak, yargılama giderlerinin tahsiline ilişkin bölümdeki “... için müdafii ücreti 124,50 TL” ibaresinin hükümden çıkartılmasına ve aynı bölümdeki toplam yargılama gideri olan “580,50 TL” ibaresinin “456,50TL” olarak değiştirilmesine,
+Karar verilmek suretiyle düzeltilen, sair yönleri usul ve yasaya uygun bulunan, hükmün tebliğnamedeki düşünce gibi (ONANMASINA), 17.06.2014 gününde oybirliği ile karar verildi.
+17.06.2014 gününde verilen iş bu karar Yargıtay Cumhuriyet Savcıs...'in huzurunda ve duruşmada savunmasını yapmış bulunan sanık ... müdafii Avukat ...'ın yokluğunda 19.06.2014 gününde usulen ve açık olarak anlatıldı.
