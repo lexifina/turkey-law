@@ -1,0 +1,15 @@
+4. Hukuk Dairesi 2013/14873 E. , 2014/10049 K.
+
+"İçtihat Metni"MAHKEMESİ : İstanbul Anadolu 13. Asliye Hukuk Mahkemesi
+TARİHİ : 16/05/2013
+NUMARASI : 2010/522-2013/284
+
+Davacı M.. C.. vekili Avukat S. A.. tarafından, davalılar S.. N.. vdl aleyhine 05/07/2010 gününde verilen dilekçe ile maddi ve manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın reddine dair verilen 16/05/2013 günlü kararın Yargıtay’da duruşmalı olarak incelenmesi davacı vekili tarafından süresi içinde istenilmekle, daha önceden belirlenen 17/06/2014 duruşma günü için yapılan tebligat üzerine temyiz eden davacı adına gelen olmadı, karşı taraftan davalılardan S.. N.. vekili Avukat Z. A..geldi. Diğer davalılar adına gelen olmadı. Açık duruşmaya başlandı. Süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten ve hazır bulunanın sözlü açıklaması dinlendikten sonra tarafa duruşmanın bittiği bildirildi. Dosyanın görüşülmesine geçildi. Tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği düşünüldü.
+Dava, kamu görevlisinin kusuru sonucu uğranıldığı iddia olunan maddi ve manevi zararın tahsili istemine ilişkindir. Yerel mahkemece; davanın esasten reddine karar verilmiş, hüküm , davacı tarafından temyiz edimiştir.
+Kamu görevlilerinin yetkilerini kullanırken veya görevlerini yaparken kişilere zarar vermesi ilgili kamu kurumunun hizmet kusurunu oluşturur. Bu durumda sorumlu, kamu görevlisinin emrinde çalışmakta olduğu kamu kurumu olup dava o kurum aleyhine açılmalıdır.( TC Anayasası 40/III, 129/V, 657 Sy.K.13, HGK 2011/4-592 E., 2012/25 K.) Bu konuda yasal düzenlemeler emredici hükümler içermektedir. Diğer yandan Sorumluluk Hukukunun temel ilkeleri açısından bakıldığında da bu şekilde düzenlemenin mevzuatta yer almış olması zarar görenin zararının karşılanması yönünde önemli bir teminattır.
+Davaya konu edilen somut olayda; Sağlık Bakanlığı'nda doktor olan davalıların, tedavi sırasında yapmış olduğu iddia olunan haksız eylemleri nedeniyle maddi ve manevi tazminatla sorumlu tutulmaları istenmiştir.
+Şu durumda, yerel mahkemece kamu görevlisi olan davalılar hakkında, taraf sıfatı bulunmadığından, davanın husumet yönünden reddine karar verilmesi gerekirken, yerinde olmayan yazılı gerekçe ile işin esası incelenerek yazılı şekilde karar verilmiş olması usul ve yasaya uygun düşmediğinden kararın bozulması gerekmiştir.
+SONUÇ:Temyiz olunan kararın yukarıda gösterilen nedenlerle BOZULMASINA; bozma nedenine göre davacının öteki temyiz itirazlarının incelenmesine şimdilik yer olmadığına ve peşin alınan harcın istek halinde geri verilmesine 17/06/2014 gününde oyçokluğuyla karar verildi.
+KARŞI OY YAZISI
+
+Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre yerinde bulunmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün onanması görüşünde olduğumdan sayın çoğunluğun bozma kararına katılmıyorum.17/06/2014
