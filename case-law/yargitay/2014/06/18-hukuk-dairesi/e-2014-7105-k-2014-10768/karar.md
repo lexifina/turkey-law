@@ -1,0 +1,10 @@
+(Kapatılan) 18. Hukuk Dairesi 2014/7105 E. , 2014/10768 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Dava dilekçesinde, Kamulaştırma Yasasının 4650 Sayılı Yasayla değişik hükümleri uyarınca, kamulaştırma bedelinin tespiti ve taşınmaz malın idare adına tescili istenilmiştir. Mahkemece davanın kabulüne karar verilmiş, hüküm davacı vekili tarafından temyiz edilmiştir.
+Y A R G I T A Y K A R A R I
+Temyiz isteminin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+Dosyadaki yazılara, kararın dayandığı kanıtlarla yasal gerektirici nedenlere ve özellikle kanıtların takdirinde bir isabetsizlik görülmemesine göre sair temyiz itirazları yerinde değildir.
+Ancak;
+Davacı dava dilekçesinde; 860,63 m²'lik irtifak hakkı ve 24,72 m²'lik direk yeri için bedel tespiti ve tescil talebinde bulunduğu, ancak mahkemece, belirlenen 860,63 m²'lik irtifak hakkı ve 24,72 m²'lik direk yeri kamulaştırması bedeli toplamı 6.008,64 TL nin irtifak hakkı bedeli olarak tespitine karar verilmiş olması ve 24,72 m²'lik direk yerinin tescili yönünde hüküm kurulmamış olması, yine dava konusu taşınmazın tapu kaydında yer alan ipotek şerhinin bedele yansıtılmamış olması, doğru değil ise de; bu yanılgıların giderilmesi yeniden yargılamayı gerektirmediğinden gerekçeli kararın hüküm fıkrasının 1. bendindeki "860,63 m²'lik irtifak değerinin kamulaştırma bedelinin 6.008,64 TL olduğunun TESPİTİNE," ibaresinin yerine "860,63 m²'lik irtifak hakkı ve 24,72 m²'lik direk yeri kamulaştırması bedeli toplamı 6.008,64 TL nin kamulaştırma bedeli olarak tespitine, dava konusu taşınmazın tapu kaydında yer alan ipotek şerhinin bedele yansıtılmasına" cümlesinin yazılması, yine gerekçeli kararın hüküm fıkrasının 3. bendinin üçüncü satırında "tesisine" ibaresinden sonra gelmek üzere "ve 24,72 m²'lik direk yerinin davacı adına tesciline" cümlesi yazılmak suretiyle 6100 sayılı HMK.ya 6217 sayılı Kanunla eklenen Geçici 3. madde gözetilerek HUMK.nun 438. maddesi uyarınca hükmün düzeltilmesine ve düzeltilmiş bu şekli ile ONANMASINA, temyiz peşin harcının istek halinde temyiz edene iadesine, 17.06.2014 gününde oybirliğiyle karar verildi.
