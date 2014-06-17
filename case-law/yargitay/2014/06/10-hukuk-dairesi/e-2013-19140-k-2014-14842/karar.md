@@ -1,0 +1,17 @@
+10. Hukuk Dairesi 2013/19140 E. , 2014/14842 K.
+
+"İçtihat Metni"
+Mahkemesi :İş Mahkemesi
+
+Dava, iş kazası sonucu yaralanan sigortalıya yapılan ödemelerin 5510 sayılı Yasanın 21 ve 76. maddesi uyarınca tazmini istemine ilişkindir.
+Mahkemece, ilamında belirtildiği şekilde davanın kabulüne karar verilmiştir.
+Hükmün, davacı ve davalı avukatları tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kâğıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+1-Dosyadaki yazılara, kararın dayandığı delillerle kanunî gerektirici sebeplere göre sair temyiz itirazlarının reddine,
+2-a)1086 sayılı Hukuk Usulü Muhakemeleri Kanununun 74. maddesinde, Medeni Kanun ile belirtilen hükümler saklı olmak üzere, hakimin her iki tarafın iddia ve savunmalarıyla bağlı bulunduğu, ondan fazlası veya başka bir şey hakkında karar veremeyeceği belirtilmiş, 01.10.2011 günü yürürlüğe girerek 1086 sayılı Kanunu yürürlükten kaldıran 6100 sayılı Hukuk Muhakemeleri Kanununun “Taleple bağlılık ilkesi” başlığını taşıyan 26. maddesinde de, hakimin, tarafların istem sonuçlarıyla bağlı olduğu, ondan fazlasına veya başka bir şeye karar veremeyeceği açıklanmış olmakla, hukuk yargılamasına “istemle bağlılık” ilkesi egemen kılınmıştır.
+Mahkemece, davacı Kurumun talep ettiği 3.361,01 TL’nin hüküm altına alınması gerekirken, taleple bağlılık ilkesine aykırılık teşkil edecek şekilde 3.367,01 TL’nin tahsiline karar verilmiş olması,
+b)Avukatlık ücretinin takdirinde, 1136 sayılı Avukatlık Kanunu’nun 168. maddesinde yer alan “hukuki yardımın tamamlandığı veya dava sonunda hüküm verildiği tarihte yürürlükte olan tarife esas alınır.” şeklindeki açık yasal düzenleme uyarınca, karar tarihi itibariyle 29.12.2012 tarih 28512 sayılı Resmi Gazetede yayımlanarak yürürlüğe giren Avukatlık Asgari Ücret Tarifesinin 12. Maddesinde yer alan “Tarifenin ikinci kısmının ikinci bölümünde gösterilen hukuki yardımların konusu para veya para ile değerlendirilebiliyor ise avukatlık ücreti, (yedinci maddenin ikinci fıkrası, dokuzuncu maddenin birinci fıkrasının son cümlesi ile onuncu maddenin son fıkrası hükümleri saklı kalmak kaydıyla) tarifenin üçüncü kısmına göre belirlenir.
+Şu kadar ki asıl alacak miktarı 3.666,66 TL’ye kadar olan davalarda avukatlık ücreti, tarifenin ikinci kısmının, ikinci bölümünde, icra mahkemelerinde takip edilen davalar için öngörülen maktu ücret alınır. Ancak bu ücret asıl alacağı geçemez.” düzenleme gereğince, davacı yararına 440,00 TL vekalet ücretine hükmedilmesi gerekirken, yazılı şekilde 2012 yılında geçerli olan tarifenin esas alınması sonucu eksik vekalet ücretine hükmedilmiş olması, usul ve yasaya aykırı olup, bozma nedenidir.
+Ne var ki; bu hususun düzeltilmesi yeniden yargılama yapılmasını gerektirmediğinden hüküm bozulmamalı, 6217 sayılı Kanun’un 30. maddesi ile 6100 sayılı Hukuk Muhakemeleri Kanunu’na eklenen geçici 3. madde atfıyla uygulanmakta olan 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu’nun 438. maddesi gereğince düzeltilerek onanmalıdır.
+SONUÇ: Hüküm fıkrasının 1 numaralı bendinde yer alan “3.367,01” sayısının silinerek yerine “3.361,01” sayısının yazılmasına,
+Harç ile ilgili 2 numaralı bendinde yer alan “230,00” sayısının silinerek yerine “229,59” sayısının yazılmasına,
+Vekalet ücreti ile ilgili “400,00” sayısının silinerek yerine “440,00.” Sayısının yazılmasına ve kararın bu şekliyle DÜZELTİLEREK ONANMASINA, aşağıda yazılı temyiz harcının davalıdan alınmasına, 17.06.2014 gününde oybirliğiyle karar verildi.
