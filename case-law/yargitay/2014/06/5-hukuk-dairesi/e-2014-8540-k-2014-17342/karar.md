@@ -1,0 +1,9 @@
+5. Hukuk Dairesi 2014/8540 E. , 2014/17342 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın yol olarak tapudan terkini davasının kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca BOZULMASI hakkında Daireden çıkan kararı kapsayan 16.12.2013 gün ve 2013/13588 Esas - 2013/24173 Karar sayılı ilama karşı davalılar vekilince verilen dilekçe ile karar düzeltilmesi istenilmiş olmakla dosyadaki belgeler okunup gereği görüşülüp düşünüldü:
+- K A R A R –
+4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın yol olarak tapudan terkini istemine ilişkin davanın kabulüne dair mahkemece verilen karar, taraf vekillerinin temyizi üzerine Dairemizce bozulmuş, bu karara karşı davalılar vekilince karar düzeltme isteminde bulunulmuştur.
+Taşınmazın niteliği ve aynı bölgeden Dairemize intikal eden dava dosyaları nazara alındığında kapitalizasyon faiz oranının % 4 oranında kabulü ile hesaplama yapılması gerekirken daha yüksek oranda alınarak aza hükmedildiği, bu kez yapılan incelemede anlaşılmakla,
+Davalılar vekilinin karar düzeltme isteminin kabulü ile Dairemizin 26.12.2013 gün ve 13588-24173 sayılı bozma kararının sonuna ayrı bir bent olarak (Taşınmazın niteliği ve aynı bölgeden Dairemize intikal eden dava dosyaları nazara alındığında kapitalizasyon faiz oranının % 4 oranında kabulü ile hesaplama yapılması gerekirken daha yüksek oranda alınarak aza hükmedilmesi) cümlesinin yazılmasına, diğer bozma nedenlerinin aynen muhafazasına, bu düzeltmenin Dairemizdeki karar aslına da İŞLENMESİNE, davalılardan peşin alınan temyiz ve karar düzeltme harçlarının istenildiğinde iadesine ve temyize başvurma harcının Hazineye irad kaydedilmesine, 17.06.2014 gününde oybirliğiyle karar verildi.
