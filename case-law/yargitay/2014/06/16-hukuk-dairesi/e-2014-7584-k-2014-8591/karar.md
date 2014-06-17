@@ -1,0 +1,8 @@
+16. Hukuk Dairesi 2014/7584 E. , 2014/8591 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+1- Davaya konu eski 1183, yeni 28143 ada 17 parsel sayılı taşınmazın, 6831 sayılı Yasa'nın 2/B maddesi uyarınca orman sınırları dışına çıkarılan yerlerden olup olmadığının Kadastro Müdürlüğü ve Tapu Müdürlüğünden sorularak; 6831 sayılı Yasa'nın 2/B maddesi uyarınca orman sınırları dışına çıkarılan yerlerden olduğunun anlaşılması halinde ise, beyanlar hanesindeki “6831 sayılı Yasanın 2/B maddesi uyarınca orman sınırları dışına çıkarılmıştır.” şerhini de gösterecek şekilde dava konusu taşınmazın tapu kaydının,
+2- Davaya konu eski 1183, yeni 28143 ada 17 parsel sayılı taşınmaz yönünden kullanım kadastrosu yapılıp yapılmadığının, bu taşınmaz hakkında uygulama kadastro veya güncelleme tutanağı veya güncelleme listesi düzenlenip düzenlenmediğinin, taşınmazın 3402 sayılı Kadastro Yasası'na 5831 sayılı Yasa'nın 8. maddesi ile getirilen Ek 4. madde kapsamında değerlendirilip değerlendirilmediğinin Kadastro Müdürlüğünden sorularak varsa tutanak örneği, askı ilan tarihleri belirtilecek şekilde güncelleme listesi ve askı ilan tutanağına ilişkin belgelerinin,
+3- Davaya konu eski 1183, yeni 28143 ada 17 parsel sayılı taşınmazın tesciline esas Kadastro Mahkemesinin 1991/1473, 1993/1733 Esas-Karar sayılı dava dosyasının getirtilerek dosyaya konulması, bundan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 17.06.2014 gününde oybirliğiyle karar verildi.
