@@ -1,0 +1,15 @@
+13. Hukuk Dairesi 2014/20719 E. , 2014/19489 K.
+
+"İçtihat Metni"MAHKEMESİ :Tüketici Mahkemesi
+
+Taraflar arasındaki itirazın iptali davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kısmen kabulüne kısmen reddine yönelik olarak verilen hükmün süresi içinde taraflar avukatınca temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+
+KARAR
+
+Davacı davalı bankadan Konut Kredisi kullandığını, kendisinden dosya masrafı ve komisyon bedeli adı altında kesilen bedellerin tahsili amacıyla başlatılan icra takibine vaki itirazın iptali ile takibin devamına ve icra inkar tazminatına hükmedilmesine karar verilmesini talep etmiştir.
+Davalı, davanın reddini dilemiştir.
+Mahkemece, davanın kabulüne karar verilmiş, hüküm, davacı ve davalı tarafından temyiz edilmiştir.
+1-Dosyadaki yazılara, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere ve özellikle delillerin takdirinde bir isabetsizlik bulunmamasına göre davalının tüm davacının sair temyiz itirazlarının reddi gerekir.
+2-İİK’nın 67. maddesinin 2.fıkrası hükmünce, icra - inkar tazminatına hükmedilebilmesi için borçlunun takip sırasında ödeme emrine itiraz etmesi ve alacağını mahkemede dava ederek haklı çıkması gerekir. Burada borçlunun kötüniyetli itiraz etmiş bulunması yasal koşullardan değildir. İnkar tazminatı, aleyhinde yapılan icra kovuşturmasına itiraz edip duran ve işin itirazla çabuk bitirilmesine engel olan borçluya karşı konulmuş bir yaptırımdır. Bunlardan ayrı, alacağın likit ve belli olması gerekir. Daha geniş bir açıklama ile borçlu tarafından alacağın gerçek miktarı belli, sabit ve belirlenmek için bütün unsurların bilinmesi mümkün nitelikle olması 2014/20719-19489
+yeterlidir. Borçlu yalnız başına ne kadar borçlu olduğunu tespit edebilir durumda ise, alacağın likit ve muayyen olduğunun kabulü zorunludur. Öte yandan, alacağın muhakkak bir belgeye bağlı olması da şart değildir. Açıklanan yasal kuralların ışığında takip konusu alacak değerlendirildiğinde, borçlu yalnız başına ne kadar borçlu olduğunu tespit edebilecek konumda bulunması nedeniyle alacağın likit ve muayyen nitelikte olduğunun kabulü ile icra inkar tazminatına hükmedilmesi gerekir. Mahkemece, davacının bu istemi hakkında kabul kararı verilmesi gerekirken, yazılı şekilde icra inkar tazminatı talebinin reddedilmesi usul ve yasaya aykırı olup, bozma nedenidir. Ne var ki, bu yanlışlığın giderilmesi yeniden yargılamayı gerektirmediğinden hükmün düzeltilerek onanması HMK'nun 370.maddesi gereğidir.
+SONUÇ: Yukarıda açıklanan (1) nolu bent gereğince davalının tüm, davacının sair temyiz itirazlarının reddine, (2) nolu bent gereğince temyiz edilen kararın “Hüküm” başlıklı bölümünden (4) nolu bendinde yer alan “Davacı tarafın icra inkar tazminatı talebinin REDDİNE,” ifadesinin çıkartılarak yerine “"Davacı lehine hüküm altına alınan asıl alacak üzerinden % 20 icra inkar tazminatının davalıdan alınarak davacıya verilmesine”söz ve rakamlarının yazılarak kararın düzeltilmesine, kararın düzeltilmiş bu şekliyle ONANMASINA, peşin alınan 100,90 TL harcın istek halinde iadesine, 17.06.2014 gününde oybirliğiyle karar verildi.
