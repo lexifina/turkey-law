@@ -1,0 +1,9 @@
+10. Hukuk Dairesi 2014/7852 E. , 2014/14999 K.
+
+"İçtihat Metni"
+Mahkemesi :İş Mahkemesi
+
+Dava, 506 sayılı Kanunun 79/10. maddesine dayalı hizmet tespiti istemine ilişkindir.
+Mahkemece, davanın kabulüne karar verilmiştir.
+Hükmün, davalı taraflar avukatlarınca temyiz edilmesi üzerine, temyiz isteklerinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kâğıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+Dosyadaki yazılara, kararın dayandığı delillerle kanuni gerektirici sebeplere ve özellikle; 2527 sayılı Türk Soylu Yabancıların Türkiye’de Meslek ve Sanatlarını Serbestçe Yapabilmelerine, Kamu, Özel Kuruluş ve İşyerlerinde Çalıştırılabilmelerine İlişkin Kanunun 3. maddesinde yer alan, Türk soylu yabancıların, kanunlarda Türk vatandaşlarının yapabileceği belirtilen meslek, sanat ve işlerde çalışabilme ve çalıştırılabilmeleri için, özel kanunlarda aranan nitelikleri taşımak ve yükümlülükleri yerine getirmek koşuluyla, bu Kanun ve Yabancıların Çalışma İzinleri Hakkında Kanuna göre, İçişleri ve Dışişleri Bakanlıkları ile diğer ilgili bakanlık ve kuruluşların görüşleri alınarak Çalışma ve Sosyal Güvenlik Bakanlığınca izin verileceği yönündeki hüküm ile 5. maddesindeki, bu Kanunun kapsamına girenlerin; çalıştıkları kamu, özel kuruluş veya işyerinde uygulanan personel, sosyal güvenlik, çalışma, çalıştırma ve diğer konulara ilişkin mevzuat hükümlerine tabi olduklarına ilişkin düzenleme gereğince Türk asıllı yabancı uyruklu davacı tıp doktorunun asistan olarak geçen çalışmalarının 506 sayılı Kanun hükümleri kapsamında değerlendirilmesi gerektiğinin belirgin bulunmasına göre yerinde görülmeyen temyiz itirazlarının reddiyle usul ve kanuna uygun olan hükmün ONANMASINA, 18.06.2014 gününde oybirliğiyle karar verildi.
