@@ -1,0 +1,9 @@
+5. Ceza Dairesi 2013/3072 E. , 2014/6809 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Görevi yaptırmamak için direnme ve kamu görevlisine karşı görevinden dolayı hakaret
+HÜKÜM : Sanık ...’ın her iki suçtan mahkumiyetine, sanık ...’in kamu görevlisine karşı görevinden dolayı hakaret suçundan mahkumiyetine, görevliye direnme suçu ise basit tehdit vasfında görülerek şikayet yokluğu nedeniyle hakkındaki davanın düşürülmesine, sanık ... ve ...’nin atılı suçlardan mahkumiyetlerine ve hükümlerin açıklanmasının geri bırakılmasına,
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle dosya incelendi:
+Sanıklar ... ve ...’nin görevi yaptırmamak için direnme ve kamu görevlisine karşı görevinden dolayı hakaret suçlarından verilen hükmün açıklanmasının geri bırakılmasına dair kararların, 5271 sayılı CMK'nın 231/12. maddesi karşısında itiraza tabi olup temyizinin mümkün bulunmadığı, sanık ...’in itirazlarının mahallinde merciince değerlendirilip gerekli kararın verildiği, tebliğnamede adına yer verilmiş olmakla birlikte sanık ... hakkındaki kararlar bakımından kanun yolu başvurusunun bulunmadığı, sanık ...’in görevliye direnmeden dönüşen tehdit suçundan açılan kamu davasının şikayet yokluğu sebebiyle düşürülmesine ilişkin karar aleyhine temyiz isteğinin olmadığı anlaşıldığından, sanık ...’ın görevi yaptırmamak için direnme ve kamu görevlisine karşı görevinden dolayı hakaret, sanık ...’in ise kamu görevlisine karşı görevinden dolayı hakaret suçlarından mahkumiyetlerine ilişkin hükümlerle sınırlı inceleme yapılmasına karar verildikten sonra gereği düşünüldü:
+Delillerle iddia ve savunma duruşma göz önünde tutularak tahlil ve takdir edilmiş sübutu kabul olunan fiillerin unsurlarına uygun şekilde tavsif ve tatbikatı yapılmış bulunduğundan yerinde görülmeyen sanık ... müdafii ile sanık ...’in temyiz itirazlarının reddiyle usul ve kanuna uygun olan hükümlerin ONANMASINA, 18/06/2014 tarihinde oybirliğiyle karar verildi.
