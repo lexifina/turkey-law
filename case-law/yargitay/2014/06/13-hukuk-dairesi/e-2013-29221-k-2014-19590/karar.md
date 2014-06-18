@@ -1,0 +1,18 @@
+13. Hukuk Dairesi 2013/29221 E. , 2014/19590 K.
+
+"İçtihat Metni"MAHKEMESİ : Ankara 2. Asliye Hukuk Mahkemesi
+TARİHİ : 18/06/2013
+NUMARASI : 2012/5-2013/408
+
+Taraflar arasındaki maddi ve manevi tazminat davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kısmen kabulüne kısmen reddine yönelik olarak verilen hükmün süresi içinde davalılar avukatınca temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+
+KARAR
+
+Davacı, sol gözündeki görme zayıflığı nedeniyle davalı kliniğe müracaat ettiğini, diğer davalı doktor tarafından sol gözünün 4 defa ameliyat edildiğini ancak hatalı uygulamalar yapılması nedeniyle sol gözünün görme yeteneğini kaybettiğini ileri sürerek 5.000.00.TL maddi ve 30.000.00.TL manevi tazminatın tahsiline karar verilmesini istemiştir.
+Davalılar, davanın reddini dilemişlerdir.
+Mahkemece, davalı hekim yönünden açılan davanın reddine, diğer davalı şirket aleyhine açılan davanın kısmen kabulü ile davacının maddi ve manevi zararlarına karşılık olarak takdiren 10.000.00.TL tazminatın davalı şirketten tahsiline karar verilmiş; hüküm, davalılar tarafından temyiz edilmiştir.
+1-Yargıtay Hukuk Genel Kurulu' nun 2009/19-109 Esas ve 2009/123 Karar sayılı ilamında değinildiği üzere, 10.04.1992 tarih, 1991-7 Esas 1992-4 Karar Sayılı İçtihadı Birleştirme Kararı, hâkimin tefhim etmiş olduğu kısa kararla gerekçeli kararın uyum içinde olması gerektiğini öngörmektedir. Yargı erkinin görev ve yetkisi, Anayasa ile yasaları amaçlarına uygun olarak yorumlayıp uygulamak, keza İçtihadı Birleştirme Kararlarının bağlayıcılığını gözetmekten ibarettir. Kısa kararla gerekçeli karar arasındaki çelişkiye cevaz verilmemesinin amacı, kamunun mahkemelere olan güveninin sarsılmamasına yöneliktir. Tefhim edilen hüküm başka, gerekçeli karardaki hüküm başka ise bu durumun mahkemelere olan güveni sarsacağı tartışmasızdır.
+Öyle ki, İçtihadı Birleştirme Kararında bu konuya çok büyük bir önem verilmiş, çelişkinin varlığı tespit edildiği takdirde, başka hiçbir incelemeye gerek görülmeksizin ve tarafların bu konuyu temyiz sebebi yapıp yapmadıklarına bakılmaksızın kararın salt bu nedenle bozulması gerektiğine işaret edilmiştir. Ayrıca 01.10.2011 tarihinde yürürlüğe giren 6100 sayılı Hukuk Muhakemeleri Kanunu' nun 297. maddesinde hüküm fıkrasında nelerin yer alacağı açıklanmış; 297. maddenin 2. fıkrası ile "Hükmün sonuç kısmında gerekçeye ait herhangi bir söz tekrar edilmeksizin, taleplerden her biri hakkında verilen hükümle, taraflara yüklenen borç ve tanınan hakların, sıra numarası altında; açık, şüphe ve tereddüt uyandırmayacak şekilde gösterilmesi gereklidir" hükmü getirilmiştir.
+Somut uyuşmazlıkta, açıklanan yasal düzenleme gözetilmeyerek davacının, 5.000.00.TL maddi ve 30.000.00.TL manevi tazminat talebi yönünden hükümde ayrı ayrı hangi miktar üzerinden karar verildiği açıkça, tereddüt uyarmayacak şekilde yazılması gerekirken hükümde davanın kısmen kabulü ile maddi ve manevi tazminat talepleri yönünden toplam 10.000.00.TL üzerinden karar verilmesi nedeniyle 01.10.2011 tarihinde yürürlüğe giren 6100 sayılı Hukuk Muhakemeleri Kanunu' nun 297. maddesi gereğince hükmün bozulmasını gerektirmiştir.
+2-Bozma nedenine göre, davalıların temyiz itirazlarının incelenmesine gerek görülmemiştir.
+SONUÇ:Yukarıda 1. bentte açıklanan nedenle hükmün BOZULMASINA, 2.bent gereğince davalıların temyiz itirazlarının incelenmesine şimdilik yer olmadığına, peşin alınan harcın istek halinde iadesine, HUMK’nun 440/1 maddesi uyarınca tebliğden itibaren 15 gün içerisinde karar düzeltme yolu açık olmak üzere, 18.06.2014 gününde oybirliğiyle karar verildi.
