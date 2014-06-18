@@ -1,0 +1,6 @@
+4. Hukuk Dairesi 2013/14319 E. , 2014/10116 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Uyuşmazlığın haksız eyleme ilişkin bulunmasına göre, temyiz inceleme görevinin Yargıtay Yasası’nın 14. maddesi ve Başkanlar Kurulu kararı uyarınca 4. Hukuk Dairesine ait olduğu gerekçesiyle Yargıtay 1. Hukuk Dairesi tarafından dava dosyası Dairemize gönderilmiş, Dairemizce uyuşmazlığın sözleşme ilişkisinden kaynaklandığı bu nedenle temyiz inceleme görevinin 13. Hukuk Dairesi'ne ait olduğu gerekçesiyle görevsizlik kararı verilmiştir. Yargıtay 13. Hukuk Dairesi tarafından da uyuşmazlığın sözleşme ilişkisinden kaynaklanmadığı belirtilerek temyiz inceleme görevinin 3. Hukuk Dairesi'ne ait olduğu belirtilerek görevsizlik kararı verilmiş, Yargıtay 3. Hukuk Dairesi tarafından da temyiz inceleme görevinin 4. Hukuk Dairesi'ne ait olduğu gerekçesiyle görevsizlik kararı verilerek dosya Dairemize gönderilmiştir. Hal böyle olunca dosyanın Yargıtay Hukuk Daireleri Başkanlar Kurulu'na gönderilmesi gerekirken tekrar dairemize gönderildiği anlaşılmaktadır. Şu durumda olumsuz görev uyuşmazlığının çözümü için dosyanın Yargıtay Hukuk Daireleri Başkanlar Kurulu'na gönderilmesi gerekir.
+SONUÇ: Açıklanan nedenlerle, dosyanın Yargıtay Hukuk Daireleri Başkanlar Kurulu'na gönderilmesine 18/06/2014 gününde oybirliğiyle karar verildi.
