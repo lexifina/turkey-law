@@ -1,0 +1,10 @@
+2. Ceza Dairesi 2014/4792 E. , 2014/17446 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Karşılıksız yararlanma
+HÜKÜM : Beraat
+
+Dosya incelenerek gereği düşünüldü;
+Diğer temyiz itirazları yerinde görülmemiştir. Ancak;
+Katılan kurumun zararını tazmin etmiş olan sanık hakkında, 6352 sayılı Kanunun Geçici 2. maddesinin 2. fıkrası uyarınca ceza verilmesine yer olmadığına karar verilmesi gerektiği gözetilmeden, esastan inceleme yapılarak yazılı şekilde beraatine karar verilmesi,
+Bozmayı gerektirmiş, katılan vekilinin temyiz itirazları bu bakımdan yerinde görülmüş olduğundan, hükmün açıklanan nedenle isteme aykırı olarak BOZULMASINA, bozma nedeni yeniden yargılama yapılmasını gerektirmediğinden, 5320 sayılı Kanunun 8. maddesi uyarınca halen yürürlükte bulunan, 1412 sayılı CMUK.nun 322. maddesinin verdiği yetkiye dayanılarak, 6352 sayılı Kanunun Geçici 2/2 ve 5271 sayılı CMK.nun 223/4-(a) maddeleri uyarınca sanık hakkında CEZA VERİLMESİNE YER OLMADIĞINA, 18/06/2014 gününde oybirliğiyle karar verildi.
