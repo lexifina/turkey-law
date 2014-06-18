@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2014/5760 E. , 2014/6773 K.
+
+"İçtihat Metni"Suç işlemek amacıyla örgüt kurmak, yağma, dolandırıcılık, kişiyi hürriyetinden yoksun kılmak ve kasten yaralama suçlarından sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; ... 23. (TMK'nın 10. maddesi ile görevli) Ağır Ceza Mahkemesiyle ... ... 6. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve 6526 sayılı Kanun içeriğine göre, yerinde görülmeyen ... ... 6. Ağır Ceza Mahkemesinin 20/11/2013 gün ve 2013/385 E. 2013/390 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 18/06/2014 tarihinde oybirliğiyle karar verildi.
