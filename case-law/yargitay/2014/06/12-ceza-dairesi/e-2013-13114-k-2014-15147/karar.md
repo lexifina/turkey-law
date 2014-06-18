@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2013/13114 E. , 2014/15147 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : 2863 sayılı Kanun'a aykırılık
+Hüküm : CMK'nın 223/2-e. maddesi gereğince beraat
+
+2863 sayılı Kanuna aykırılık suçundan sanıkların beraatine ilişkin hüküm, katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Üsküdar İlçe Emniyet Müdürlüğü görevlilerince olay günü durumundan şüphelendikleri, hakkında hükmün açıklanmasını geri bırakılması uygulanan sanık ...'nın aracının durdurulduğu ve araç içerisinde yapılan aramada 2863 sayılı Kanun kapsamında korunması gerekli 5 adet sikkenin ele geçirildiği, her ne kadar sikkelerin sahibi olduğunu kabul eden sanık ... yanında, araç içerisinde bulunan sanıklar ... ile ... hakkında da 2863 sayılı Kanuna aykırılık suçundan dava açılmış ise de, sanıkların ifadelerinde suçlamaları kabul etmedikleri ve sikkelerin kendilerine ait olmadığını beyan ettikleri, hakkında hükmün açıklamasının geri bırakılması uygulanan ve kararı temyiz incelemesine gelmeyen sanık ...'nın da ifadelerinde sikkelerin kendisine ait olduğunu, ailesinden kaldığını ve diğer sanıkların sikkelerle ilgisinin olmadığını beyan ettiği, tüm bu nedenlerle sanıklar ... ile ...'in üzerine atılı bildirim yükümlülüğüne aykırılık suçunu işlediklerine dair mahkûmiyetlerine yeterli ölçüde delillerin bulunmadığı ve mahkemece sanıkların atılı suçtan beraatlerine karar verilmesinde bir isabetsizliğin olmadığı anlaşılmakla,
+Yapılan yargılama sonunda, yüklenen suçun sanıklar tarafından işlendiğinin delillerinin bulunmadığı gerekçeleri gösterilerek mahkemece kabul ve takdir kılınmış olduğundan, katılan vekilinin, sanıkların mahkûmiyetine karar verilmesi gerektiğine ilişkin, yerinde görülmeyen temyiz itirazlarının reddiyle, beraate ilişkin hükmün isteme uygun olarak ONANMASINA, 18/06/2014 tarihinde oybirliğiyle karar verildi.
