@@ -1,0 +1,12 @@
+11. Hukuk Dairesi 2014/4889 E. , 2014/11739 K.
+
+"İçtihat Metni"
+MAHKEMESİ :TİCARET MAHKEMESİ
+
+Taraflar arasında görülen davada .... Asliye Ticaret Mahkemesi’nce verilen 31/01/2012 gün ve 2011/50-2012/41 sayılı kararı bozan Daire’nin 03/12/2013 gün ve 2012/5852-2013/21968 sayılı kararı aleyhinde davacı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği görüşülüp düşünüldü:
+Davacı vekili, müvekkilinin davalı şirketin %25 paya sahip ortağı olduğunu ve ortaklar arasında ciddi anlaşmazlıklar bulunduğunu ileri sürerek, haklı nedenle ortaklıktan ayrılmasına izin verilmesini ve hissesine isabet eden değerin belirlenerek dava tarihinden itibaren işleyecek avans faizi ile tahsiline karar verilmesini talep ve dava etmiştir.
+Davalılar vekili, ortaklar arasında çıkan ihtilafın nedeninin davacı olduğunu savunarak, davanın reddini istemiştir.
+Mahkemece, özel dershane işleten davalı şirkette öğretmen olan davacının fiilen çalıştığı, ancak ortaklar arasında karşılıklı ihbar ve şikayetler olması nedeniyle davacının ortaklıktan çıkmak istemesinde haklı olduğu gerekçesiyle davanın kısmen kabulü ile davacının davalı şirket ortaklığından ayrılmasına izin verilmesine, 30.394,64 TL alacağın karar tarihinden itibaren işleyecek avans faiziyle birlikte davalı şirketten tahsiline, şirket dışındaki davalılar hakkındaki davanın husumet yokluğundan reddine dair verilen kararın davacı vekili ile davalı şirket vekili tarafından temyiz edilmesi üzerine karar Dairemizin 03.12.2013 günlü ilamında açıklanan nedenlerle temyiz eden taraflar yararına bozulmuştur.
+Davacı vekili bu kez karar düzeltme isteminde bulunmuştur.
+Yargıtay ilamında benimsenen gerektirici sebeplere göre, davacı vekilinin HUMK’nın 440. maddesinde sayılan hallerden hiçbirini ihtiva etmeyen karar düzeltme isteğinin reddi gerekir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacı vekilinin karar düzeltme isteğinin HUMK’nın 442. maddesi gereğince REDDİNE, alınması gereken 52,40 TL karar düzeltme harcı peşin ödenmiş olduğundan yeniden alınmasına yer olmadığına, 3506 sayılı Yasa ile değiştirilen HUMK'nın 442/3. maddesi hükmü uyarınca, takdiren 228,00 TL para cezasının karar düzeltilmesini isteyen davacıdan alınarak Hazine’ye gelir kaydedilmesine, 18/06/2014 tarihinde oybirliğiyle karar verildi.
