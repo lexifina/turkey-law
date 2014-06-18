@@ -1,0 +1,8 @@
+(Kapatılan) 6. Hukuk Dairesi 2014/5144 E. , 2014/8024 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+DAVA TÜRÜ : Kiralananın tahliyesi
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı tahliye davasına dair karar Dairemizin 05.03.2014 gün ve 2014/1431-2014/2489 sayılı ilamı ile onanmasına karar verilmesi üzerine bu defa davalı tarafından yasal süresinde karar düzeltme isteminde bulunulmuş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+1-Mahkemenin kararında ve Yargıtay ilamında yazılı sebeplere göre davalı vekilinin aşağıdaki bendin kapsamı dışında kalan karar düzeltme istemleri yerinde değildir.
+2-Davalı vekilinin, keşif ve bilirkişi ücretinin davalıdan tahsiline yönelik karar düzeltme istemine gelince; her ne kadar dairemizin 05.03.2014 tarihli ilamı ile mahkeme kararının onanmasına karar verilmiş ise de dosya üzerinde bu defa yapılan incelemede, mahkemenin 11.7.2013 tarihli oturumunda verilen iki nolu ara kararı gereğince keşif ve bilirkişi ücreti ile araç giderinin davalı tarafından karşılanmasına karar verildiği, mahkemece verilen hükümde ise bu giderleri davacının karşıladığı düşüncesiyle davalıdan tahsiline karar verildiği anlaşıldığından bu yöne ilişkin karar düzeltme talebinin kabulüne, dairemizin 05.03.2014 gün ve 2014/1431-2014/2489 sayılı onanma ilamı kaldırılarak mahkeme kararının hüküm kısmından ''845,80 TL keşif ve bilirkişi ücretinin davalıdan tahsiline'' ibaresi çıkarılarak hükmün düzeltilmiş bu şekliyle ONANMASINA ve aşağıda yazılı temyiz giderinin temyiz edenden alınmasına, 18.06.2014 tarihinde oybirliğiyle karar verildi.
