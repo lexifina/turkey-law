@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2014/5770 E. , 2014/6782 K.
+
+"İçtihat Metni"Suç işlemek amacıyla kurulan örgüte üye olmak, bilerek yardım etmek ve 1072 sayılı Kanuna aykırılık suçlarından sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; ... 5. Asliye Ceza Mahkemesiyle ... 2. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve ... 5. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 2. Ağır Ceza Mahkemesinin 13/06/2013 gün ve 2013/229 E. 2013/456 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 18/06/2014 tarihinde oybirliğiyle karar verildi.
