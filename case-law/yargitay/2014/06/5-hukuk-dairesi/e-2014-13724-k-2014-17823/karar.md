@@ -1,0 +1,5 @@
+5. Hukuk Dairesi 2014/13724 E. , 2014/17823 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Dava, zilyetliğe dayalı el atmanın önlenmesi istemine ilişkin olup, temyiz incelemesi Dairemizin görevi dışında bulunduğundan, dosyanın görevli 8. Hukuk Dairesi Başkanlığı'na GÖNDERİLMESİNE, 18.06.2014 tarihinde oybirliği ile karar verildi.
