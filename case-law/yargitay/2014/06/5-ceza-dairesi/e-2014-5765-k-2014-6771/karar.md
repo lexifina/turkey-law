@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2014/5765 E. , 2014/6771 K.
+
+"İçtihat Metni"Uyuşturucu madde ticareti suçundan sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; ... 2. Ağır Ceza Mahkemesiyle ... 11. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve 6526 sayılı Kanunun 1. maddesi hükmüne göre, yerinde görülmeyen ... 2. Ağır Ceza Mahkemesinin 28/01/2014 gün ve 2011/38 E. 2014/21 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 18/06/2014 tarihinde oybirliğiyle karar verildi.
