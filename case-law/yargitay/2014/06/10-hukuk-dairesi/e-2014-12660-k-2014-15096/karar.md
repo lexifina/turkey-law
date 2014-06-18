@@ -1,0 +1,13 @@
+10. Hukuk Dairesi 2014/12660 E. , 2014/15096 K.
+
+"İçtihat Metni"
+Mahkemesi :İş Mahkemesi
+
+Dava, faiz alacağı istemine ilişkindir.
+Mahkeme ilamında belirtildiği şekilde davanın kısmen kabulüne karar vermiştir.
+Hükmün, davalı ... Başkanlığı vekili tarafından temyiz edilmesi üzerine temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki belgeler okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+21.07.2004 gün ve 25529 sayılı Resmi Gazete’de yayımlanarak, öngördüğü istisnalar dışındaki hükümleri yayım tarihinde yürürlüğe giren, 14.07.2004 tarih ve 5219 sayılı “Çeşitli Kanunlarda Değişiklik Yapılmasına Dair Kanun” ve ayrıca 5236 sayılı Kanun; katsayı artışı da uygulanmak suretiyle bu kanunların yürürlük tarihinden sonra yerel mahkemelerce verilen hükümler yönünden 2013 yılı için, 6100 sayılı Hukuk Muhakemeleri Kanununun geçici 3. maddesindeki atıf gözetilerek, 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu’nun 427. maddesindeki temyiz (kesinlik) sınırını 1820,00 TL olarak değiştirmiştir.
+Alacağın bir kısmının dava edilmiş olması halinde temyiz (kesinlik) sınırının tespitinde alacağın tamamı gözetilmesi; tamamı dava edilen bir alacağın kısmen kabulünde ise temyiz (kesinlik) sınırının belirlenmesinde kabul ve reddedilen miktarların esas alınması, 6100 sayılı Hukuk Muhakemeleri Kanununun geçici 3. maddesindeki atıf gözetilerek, HUMK'nun 427. maddesi hükmü gereğidir.
+Somut olayda, dava konusu, faiz alacağının kabul edilen kısmı 1.244,05-TL olup, miktar yukarıda değinilen temyiz (kesinlik) sınırının altında bulunduğundan, anılan karara karşı davalı vekilince temyiz yoluna başvurulması mümkün değildir.
+Hal böyle olunca, davalı Kurum vekilinin temyiz dilekçesinin, miktar itibariyle kesinlik nedeniyle reddi gerekir.
+SONUÇ:Yukarıda açıklanan nedenlerle temyiz dilekçesinin REDDİNE, 18.06.2014 tarihinde oybirliği ile karar verildi
