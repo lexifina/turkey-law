@@ -1,0 +1,14 @@
+11. Hukuk Dairesi 2014/4845 E. , 2014/11706 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :TİCARET MAHKEMESİ
+
+Taraflar arasında görülen davada Asliye Ticaret Mahkemesi’nce verilen 11/10/2011 gün ve 2011/558-2011/579 sayılı kararı bozan Daire’nin 12.11.2013 gün ve 2012/3176 - 2013/20284 sayılı kararı aleyhinde davalılar vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği görüşülüp düşünüldü:
+Davacı vekili, davalı ...’ün Türkiye ve Almanya’da bir çok şirket kurduğunu, özellikle Almanya’da kurduğu şirketler vasıtasıyla talep edildiği an geri ödeneceği ve karşılığında yüksek faiz verileceği garantileriyle bu ülkede çalışan kişilerden para topladığını, müvekkilinden de aynı şekilde para tahsil edildiğini, talep edilmesine rağmen parasının iade edilmediğini, davalı gerçek kişinin SPK mevzuatına aykırı davranışları nedeniyle mahkum edildiğini, ayrıca yurt dışında kurduğu şirketler vasıtasıyla para toplaması ve bu parayı davalı şirkete aktarması nedeniyle hakkında dolandırıcılık suçundan ceza davası açıldığını, Jetpa GmbH ile Jetpa A.G’nin iflas ederek Almanya’daki ticaret sicilinden kayıtlarının silindiğinin ortaya çıktığını, müvekkilinin bu şirketlere başvurma şansının olmadığını, davalı gerçek kişi tarafından yurt dışında kurulan şirketlerin içlerinin boşaltılarak diğer davalı şirkete aktarıldığını, müvekkilinin iradesinin sakatlandığını, davalıların fiillerinin TTK, SPK, BK ve Bankalar Kanunu hükümlerine aykırı bulunduğunu ileri sürerek, davalıların doğrudan sorumluluklarının bulunduğuna, müvekkili ile davalılar arasında kurulan ilişkinin hükümsüzlüğüne ve 50.000 DM karşılığı 54.631,53 TL’nin tahsil tarihinden itibaren işleyecek avans faizi ile birlikte davalılardan tahsiline karar verilmesini talep ve dava etmiştir.
+Davalılar vekili davanın reddini istemiştir.
+Mahkemece davanın reddine dair verilen kararın davacı vekilince temyizi üzerine karar Dairemizin 2012/3176 E,2013/20284 K sayılı ilamıyla ilamda yer alan gerekçelerle bozulmuştur.
+Davalılar vekili karar düzeltme isteminde bulunmuştur.
+Yargıtay ilamında benimsenen gerektirici sebeplere göre, davalılar vekilinin HUMK’nın 440. maddesinde sayılan hallerden hiçbirini ihtiva etmeyen karar düzeltme isteğinin reddi gerekir.
+
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davalılar vekilinin karar düzeltme isteğinin HUMK’nın 442. maddesi gereğince REDDİNE, alınması gereken 52,40 TL karar düzeltme harcı peşin ödenmiş olduğundan yeniden alınmasına yer olmadığına, 3506 sayılı Yasa ile değiştirilen HUMK'nın 442/3. maddesi hükmü uyarınca, takdiren 228,00 TL para cezasının karar düzeltilmesini isteyen davalılardan alınarak Hazine’ye gelir kaydedilmesine, 18.06.2014 tarihinde oybirliğiyle karar verildi.
