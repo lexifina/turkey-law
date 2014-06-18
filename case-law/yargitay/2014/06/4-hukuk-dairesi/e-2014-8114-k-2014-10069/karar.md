@@ -1,0 +1,10 @@
+4. Hukuk Dairesi 2014/8114 E. , 2014/10069 K.
+
+"İçtihat Metni"MAHKEMESİ : Kocaeli 2. Sulh Hukuk Mahkemesi
+TARİHİ : 11/07/2013
+NUMARASI : 2011/1303-2013/1050
+
+Davacı Türk Telekomünikasyon A.Ş vekili Avukat Ö. Ö..tarafından, davalı Kocaeli Büyükşehir Belediye Başkanlığı vd aleyhine 08/09/2011 gününde verilen dilekçe ile maddi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne dair verilen 11/07/2013 günlü kararın Yargıtay’ca incelenmesi davalılardan Kocaeli Büyükşehir Belediye Başkanlığı vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dava, davalı belediye tarafından ihale edilen ve diğer davalının yürüttüğü yol yapım çalışmaları sırasında davacının tesislerine verilen zararın tazmini istemine ilişkindir. Mahkemece, davanın kısmen kabulüne karar verilmiş; hüküm, davalılardan Kocaeli Büyükşehir Belediye Başkanlığı tarafından temyiz edilmiştir.
+Davalı belediye başkanlığı kamu kurumu niteliğinde olup; dava konusu zarar kamusal görevin yerine getirilmesi sırasında meydana gelmiştir. İdarenin hizmet kusuru niteliğindeki eylemi sonucu meydana gelen zararlardan dolayı; İdari Yargılama Usulü Yasası’nın 2/1-b maddesi gereğince İdareye karşı, idari yargı yerinde tam yargı davası açılması gerekir. Görev sorunu, açıkça veya hiç ileri sürülmese de kendiliğinden (re’sen) dikkate alınır. Mahkemece, davalı belediye hakkında yargı yolu yönünden dava dilekçesinin reddine karar verilmesi gerekirken işin esasının incelenmesi usul ve yasaya aykırı bulunduğundan kararın bozulması gerekmiştir.
+SONUÇ: Temyiz edilen kararın, yukarıda (2) numaralı bentte açıklanan nedenle temyiz eden davalı Kocaeli Büyükşehir Belediye Başkanlığı yönünden BOZULMASINA; bozma nedenine diğer temyiz itirazlarının incelenmesine yer olmadığına ve peşin alınan harcın istek halinde geri verilmesine 18/06/2014 gününde oybirliğiyle karar verildi.
