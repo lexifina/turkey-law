@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2014/4187 E. , 2014/15160 K.
+
+"İçtihat Metni"Tebliğname no : 12 - 2013/253405
+Mahkemesi : Düzce 2. Asliye Ceza Mahkemesi
+Tarihi : 23/01/2013
+Numarası : 2012/474 - 2013/25
+Suç : Taksirle öldürme
+
+Taksirle öldürme suçundan sanık hakkındaki kamu davasının reddine ilişkin hüküm, sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanığın sevk ve idaresindeki araç ile 10/12/2002 tarihinde mağdur yaya B. Ö..'a çarparak yaralamasından dolayı açılan taksirle yaralama suçundan yapılan yargılama sonunda, mahkece 21.10.2003 tarihinde, 2002/558 Esas ve 2003/331 Karar sayı ile verilen mahkûmiyet hükmünün temyiz incelemesinden geçmeden 30/10/2003 tarihinde kesinleşmesinden sonra, mağdur B. Ö..'ın 10/07/2005 tarihinde öldüğü ve 12/09/2007 tarihli adli tıp raporuyla olay ile ölüm arasında illiyet bağı bulunduğunun saptandığı anlaşıldığından, sanık hakkında taksirle öldürme suçundan kamu davası açtırılması sağlanıp yapılacak yargılama sonucunda mevcut delillere göre sanığın bu suçtan cezalandırılması halinde taksirle yaralama suçundan önceden verilip kesinleşen cezanın mahsubu gerekirken, gerek Yargıtay 9. Ceza Dairesi'nin 28.09.2009 tarihli 2009/7301 - 9322 Esas ve Karar sayılı ve gerekse Yargıtay 12. Ceza Dairesi'nin 27.04.2012 tarihli 2012/2472 - 11235 Esas ve Karar sayılı bozma ilamlarına uyulduğu halde bozma gerekleri yerine getirilmeden ve taksirle öldürme suçundan açılmış ayrı bir kamu davası bulunmadığı, iş bu dosyanın yargılamanın yenilenmesi talebi üzerine yürütüldüğü, 5271 sayılı CMK'nın 314. maddesinde yargılamanın yenilenmesi için öngörülen koşullar oluşmadığından, aynı Kanun'un 315/2. maddesindeki "Hatanın giderilebilmesini sağlayacak başka bir yol varsa, yargılamanın yenilenmesi yoluna gidilemez" hükmü de dikkate alınarak, CMK'nın 314, 315. maddeleri gereğince davanın reddine karar verilmesi yerine, açılmış ayrı bir kamu davası varmış gibi hatalı değerlendirme yapılmak suretiyle mükerrer dava olduğundan bahisle CMK'nın 223/7. maddesi gereğince kamu davasının reddine karar verilmesi,
+Kanuna aykırı olup, sanık müdafinin temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu sebepten dolayı 5320 sayılı Kanun'un 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince isteme uygun olarak BOZULMASINA, 18.06.2014 tarihinde oybirliğiyle karar verildi.
