@@ -1,0 +1,12 @@
+12. Hukuk Dairesi 2014/15386 E. , 2014/17880 K.
+
+"İçtihat Metni"MAHKEMESİ : Şenkaya İcra Hukuk Mahkemesi
+TARİHİ : 10/05/2012
+NUMARASI : 2012/6-2012/5
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının onanmasını mutazammın 14.01.2014 tarih, 34970/453 sayılı daire ilamının müddeti içinde tashihen tetkiki alacaklı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi .. tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+Sair karar düzeltme itirazları yerinde değil ise de;
+Alacaklı tarafından borçlu aleyhine başlatılan genel haciz yoluyla ilamsız icra takibinde; 3.kişi şikayetçi şirket, kendisine gönderilen 1., 2., ve 3. haciz ihbarnamelerinin usulsüz tebliğ edildiğini ileri sürerek tebligatların iptalini ve hacizlerin kaldırılmasını talep etmiş, Mahkemece; haciz ihbarnamelerinin tebliğ işlemlerinin usulsüz olması nedeniyle tebligatların iptaline, hacizlerin kaldırılmasına karar verilmiştir.
+7201 Sayılı Tebligat Kanunu'nun 32. maddesine göre; “Tebliğ usulüne aykırı yapılmış olsa bile, muhatabı tebliğe muttali olmuş ise muteber sayılır. Muhatabın beyan ettiği tarih, tebliğ tarihi addolunur.” Şikayetçinin bildirdiği öğrenme tarihi esas olup, bu tarihin aksi karşı tarafça ancak yazılı belge ile ispatlanabilir. Hukuk Genel Kurulu'nun 12/02/1969 tarih ve 1967/172-107 sayılı kararında da benimsendiği üzere, beyan edilen öğrenme tarihinin aksi tanık beyanıyla ispat edilemez.
+O halde mahkemece 89/1 haciz ihbarnamesi tebliğ tarihinin 7201 Sayılı Tebligat Kanunu'nun 32. maddesi gereğince muhatabın öğrenme tarihi olarak beyan ettiği 04.05.2011 olarak düzeltilmesine, usulüne uygun olarak 89/1 haciz ihbarnamesi gönderilmeden 89/2 ve 89/3 haciz ihbarnameleri çıkarılamayacağından veya çıkarılırsa bile hükümsüz sayılacaklarından dolayı anılan haciz ihbarnamelerinin iptaline karar verilmesi gerekirken 89/1 haciz ihbarnamesi tebliğ işleminin de iptaline karar verilmesi isabetsiz olup, mahkeme kararının bu nedenle bozulması gerekirken onandığı anlaşılmakla, alacaklının karar düzeltme isteminin kabulü yoluna gidilmiştir.
+SONUÇ :Alacaklının karar düzeltme isteminin kabulü ile Dairemizin 14.01.2014 tarih ve 2013/34970 E. - 2014/ 453 K. sayılı onama kararının kaldırılmasına, Şenkaya İcra Hukuk Mahkemesi'nin 10.05.2012 tarih ve 2012/ 6 E. - 2012/ 5 K. sayılı kararının yukarıda yazılı gerekçelerle İİK. 366. ve HUMK. 438. maddeleri uyarınca (BOZULMASINA), 18.06.2014 gününde oybirliğiyle karar verildi.
