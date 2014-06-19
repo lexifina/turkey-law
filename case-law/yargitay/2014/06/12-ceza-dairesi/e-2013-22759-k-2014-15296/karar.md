@@ -1,0 +1,12 @@
+12. Ceza Dairesi 2013/22759 E. , 2014/15296 K.
+
+"İçtihat Metni"Tebliğname no : 12 - 2013/208410
+Mahkemesi : Antalya 6. Asliye Ceza Mahkemesi
+Tarihi : 18/04/2013
+Numarası : 2012/1080 - 2013/279
+Suç : Taksirle öldürme
+
+Taksirle öldürme suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafiinin, eksik incelemeye ve lehe olan hükümlerin uygulanmamasına ilişkin sair temyiz itirazlarının reddine, ancak;
+Olay günü gündüz saat 12:45 sıralarında, sanığın, yönetimindeki kamyonetle, meskun mahal içinde, 10 metre genişliğindeki iki yönlü sokakta seyir halindeyken, eşdeğer iki sokağın kesiştiği 4 yönlü kontrolsüz kavşak konumundaki olay mahalline geldiğinde, kavşaktan geçişini tamamladığı esnada, solundaki kavşak kolundan arkasında yolcu olarak mağdur-tanık A.. Ş.. bulunan sürücü belgesiz ve kaskı takılı olmayan ölenin, yönetimindeki motosikletle, kavşaklarda ilk geçiş hakkına riayet etmeyerek olay yeri kavşağa kontrolsüzce giriş yapması ve tanık A.. Ş..'in beyanlarından da anlaşıldığı üzere sanığın kavşağı geçmekte olan kamyonetini görür görmez fren yapması üzerine yan yatan motorsikletin, kavşak başından başlayan ve sola kavşak dışına doğru yönelen 10 m fren ve sürtünme iziyle kayarak sürüklenip, dosya arasındaki olay yeri fotoğrafları ve trafik kaza tesbit tutanağı krokisinde görülen çarpma noktasının yeri ve kamyonetin hasarlı kısımları dikkate alındığında yönetimindeki kamyonet ile nizami şekilde seyrederek geldiği olay yeri kavşaktan geçişini tamamlamak üzere olan sanığın aracının sol arka tekerlek kısımlarına, motorsikletin ön kısmıyla, kavşak çıkışının hemen yakınında çarpmasıyla motosiklet sürücüsünün ölümü ile sonuçlanan olayda, sanık sürücünun kazanın oluşumunda etken herhangi bir kural ihlali görülmediğinden kusursuz olduğu ve bu gerekçelerle sanığa kusur atfetmeyen Adli Tıp Kurumu Trafik İhtisas Dairesi raporu oluşa daha uygun düştüğü halde, delillerin takdirinde hataya düşülerek sanığın beraati yerine yazılı şekilde mahkumiyetine karar verilmesi,
+Kanuna aykırı olup, sanık müdafiinin temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu nedenle, 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA, 19/6/2014 tarihinde oybirliğiyle karar verildi.
