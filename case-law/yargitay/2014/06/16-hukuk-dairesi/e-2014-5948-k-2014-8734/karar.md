@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2014/5948 E. , 2014/8734 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kullanım kadastrosu sırasında ... Mahallesi çalışma alanında bulunan 198 ada 1121 parsel sayılı 31,70 metrekare yüzölçümündeki taşınmaz beyanlar hanesine 6831 sayılı Yasa'nın 2/B maddesi uyarınca Hazine adına orman sınırları dışına çıkarıldığı ve taşınmaz ve üzerindeki zeytin ağaçlarının ... Belediyesi Tüzel Kişiliğinin kullanımında olduğu şerhi verilerek tarla niteliği ile Hazine adına tespit edilmiştir. Davacı Hazine, kullanıcı şerhinin iptali istemi ile dava açmıştır. Mahkemece yapılan yargılama sonunda yargılamanın durdurulmasına, dava konusu taşınmazın davacı Hazine adına tapuya kayıt ve tesciline, mülkiyet hakkı davalı olmadığından tutanak ve dosyanın tescil için Tapu Müdürlüğüne gönderilmesine, şerh yönünden davalı olduğunun beyanlar hanesine işlenmesine karar verilmiş, hüküm taraf vekillerince temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, Hazine harçtan muaf olduğundan, Belediye Başkanlığı da temyiz karar harcı peşin yatırdığından harç alınmasına yer olmadığına, 19.06.2014 gününde oybirliğiyle karar verildi.
