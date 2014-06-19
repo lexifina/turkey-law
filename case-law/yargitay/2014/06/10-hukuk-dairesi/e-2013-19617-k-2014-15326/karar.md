@@ -1,0 +1,12 @@
+10. Hukuk Dairesi 2013/19617 E. , 2014/15326 K.
+
+"İçtihat Metni"
+... Başkanlığı adına Av. ... ile 1-... Sigorta A.Ş adına Av. ... 2) ... Sigorta A.Ş adına Av. ... 3) ... aralarındaki dava hakkında ... İş Mahkemesi’nden verilen 01/04/2013 gün 2011/82-2013/72 sayılı hükmün, davacı Kurum ve davalılardan ... Sigorta A.Ş vekillerince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+1) Dosya gönderme formu ve kontrol formunda , davalılar ... ve ...'nin davayı temyiz ettikleri belirtilmekle birlikte, dosyada temyiz dilekçesi bulunamadığından , temyiz defteri de incelenerek temyiz etmişlerse temyiz dilekçesi de eklendikten ve harcın ikmali sağlandıktan ,sonra gönderilmesi için,
+2) Gıyabi hükmün davalılardan ... 'a Tebligat Kanununun 21. maddesine göre tebliğ edildiği anlaşılmaktadır.
+Tebligat Kanununun 21 inci maddesine göre, muhatap veya adına tebligatı kabule kanunen yetkili kimseler adreste yok ise tebliğ imkansızlığının söz konusu olduğu bu durumda tebliğ memuru soruşturma işlemini yapmalıdır. Zira Tebligat Kanununun 21 inci maddesine göre kapıya yapıştırma tarihinin tebliğ tarihi kabul edilebilmesi için muhatap sadece tebligatın yapılacağı sırada adreste bulunmamalı ve fakat tevziat saatlerinden sonra o adrese geleceği belirli olmalıdır. (HGK. 13.10.1965 tarih ve 2/793-360; 16.09.1981 tarih ve 7/2371-604)
+Tebligat Kanununun Uygulanmasına Dair Yönetmelik'in 30. maddesinde göre, "...
+Tebliğ memurunun, adreste bulunmama sebebini bilmesi muhtemel komşu, yönetici, kapıcı, muhtar, ihtiyar heyeti veya meclisi üyeleri, kolluk amir ve memurlarından araştırarak beyanlarını tebliğ mazbatasına yazıp imzalatması, imzadan çekinmeleri halinde bu durumu yazarak imzalaması gerekir."
+Somut olayda, tebliğ mazbatasında, "muhatabın işte" olduğu belirtilmişse de, bu husus hakkında bilgi veren şahsın kimliği ve imzasına yer verilmemiştir.
+Belirtilen nedenlerle, anılan şahsa yapılan usulsüz olup; gıyabi hükmün, anılan davalıya, Tebligat Kanununun 21 inci ve Tebligat Kanununun Uygulanmasına Dair Yönetmelik'in 30. maddeleri gözetilerek, usulüne uygun şekilde tebligat yapılmalıdır.
+Davalı ... yönünden, temyiz süresi geçtikten ve 6100 sayılı Hukuk Muhakemeleri Kanunu'nun geçici 3. maddesindeki düzenleme gereği, gerektiğinde Hukuk Usulü Muhakemeleri Kanunu'nun 432. maddesindeki prosedür işletildikten sonra gönderilmek üzere, dosyanın mahalline GERİ ÇEVRİLMESİNE 19.06.2014 tarihinde oybirliğiyle karar verildi.
