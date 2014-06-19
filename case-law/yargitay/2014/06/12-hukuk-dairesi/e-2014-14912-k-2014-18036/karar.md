@@ -1,0 +1,11 @@
+12. Hukuk Dairesi 2014/14912 E. , 2014/18036 K.
+
+"İçtihat Metni"MAHKEMESİ : Kazan İcra Hukuk Mahkemesi
+TARİHİ : 12/11/2013
+NUMARASI : 2013/69-2013/113
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki alacaklı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi .. tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+İİK'nun 50. maddesinin göndermesi ile icra takiplerinde de uygulanan ihtiyati haczi veren mahkemelerin (yargı çevresi içinde bulunan icra dairesinin) yetkili olduğuna ilişkin HUMK'nun 12. maddesinde yer alan düzenleme, 01.10.2011 tarihinde yürürlüğe giren HMK'da yer almamakta ise de, özel kanun olan İİK'nun 261. maddesi yürürlüktedir. Anılan maddenin birinci fıkrasına göre alacaklı, ihtiyati haciz kararının verildiği tarihten itibaren 10 gün içinde haczi veren mahkemenin yargı çevresi içerisindeki icra dairesinden kararın infazını istemeye mecburdur. Bu hükme göre ihtiyati haciz kararını veren mahkemenin bulunduğu yer icra dairesi de takipte yetkili olmaktadır.
+Somut olayda Kazan Asliye Hukuk Mahkemesi'nin 2013/91 Değişik İş, 12.06.2013 tarihli ihtiyati haciz kararı ile borçlu hakkında Kazan İcra Müdürlüğü'nün 2013/454 E. sayılı takip dosyasında bonoya dayalı olarak kambiyo senetlerine mahsus haciz yoluyla 17.06.2013 tarihinde takibe geçilmiş olup, İİK.nun 261. maddesi gereğince ihtiyati haciz kararının alındığı yerde de takip yapılmasında yasaya aykırılık bulunmamaktadır. Diğer taraftan borçlu tarafından, ihtiyati haciz kararının, itiraz üzerine kaldırıldığı da ileri sürülmemiştir.
+O halde mahkemece, yetki itirazının reddi ile borçlunun imza itirazının incelenerek oluşacak sonuca göre karar verilmesi gerekirken eksik inceleme ile yazılı şekilde hüküm tesisi isabetsizdir.
+SONUÇ : Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 19/06/2014 gününde oybirliğiyle karar verildi.
