@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2014/7255 E. , 2014/12132 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : Görevsizlik
+
+353 sayılı Kanunun 9. maddesinde “Askeri mahkemeler kanunlarda aksi yazılı olmadıkça, asker kişilerin askeri olan suçları ile bunların asker kişiler aleyhine veya askeri mahallerde yahut askerlik hizmet ve görevleri ile ilgili olarak işledikleri suçlara ait davalara bakmakla görevlidirler”, 10. maddesinde er ve erbaşların asker kişi sayıldıkları hükmü yer almaktadır. Sanığın KKK EDOK Des.Grp. Komutanlığı emrinde bölük yazıcısı olarak askerlik görevini yaptığı sırada 2011 yılı Eylül ayı içerisinde izin bildirim çizelgesinde tahrifat yapmak suretiyle fazladan 14 gün izin kullandığı iddia edilen olayda; 1632 sayılı Askeri Ceza Kanunu’nun "Hakikata muhalif rapor layiha sair evrak tanzim ve ita edenler" başlıklı 134. maddesi; "Hizmete veya tevdi edilen bir vazifeye müteallik olarak kasten hakikata muhalif rapor veya takrir veya layiha ve sair resmi evrak tanzim eden ve veren veyahut bunların hakikata muhalif olduğunu bilerek mafevklere takdime delalet eden altı aydan üç seneye kadar hapis ile cezalandırılır" hükmü uyarınca suç tarihinde asker kişi olan sanığın eylemi; askerlik hizmet ve göreviyle ilgili askeri bir suç olduğu ve firar suçu ile de bağlantılı bulunduğundan, incelenen dosyaya göre verilen hükümde bir isabetsizlik görülmemiş olduğundan, sanığın yerinde görülmeyen temyiz itirazlarının reddiyle hükmün istem gibi ONANMASINA, 19.06.2014 gününde oybirliğiyle karar verildi.
