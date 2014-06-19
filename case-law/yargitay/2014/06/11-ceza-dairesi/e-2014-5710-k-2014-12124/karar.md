@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2014/5710 E. , 2014/12124 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Ceza Mahkemesi
+SUÇ : Alacaklıyı zarara uğratmak için mevcudu eksiltmek
+HÜKÜM : Mahkumiyet
+
+Bozmaya uyulmak suretiyle yapılan duruşmaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma neticelerine uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre sanığın yerinde görülmeyen sair temyiz itirazlarının reddine; ancak;
+Sanık hakkında Eskişehir 1. İcra Ceza Mahkemesince kurulan 20.07.2010 gün ve 2008/1807 - 2010/310 sayılı ilk hükme yönelik aleyhe temyiz bulunmamasına karşın, 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 326/son maddesine aykırı davranılıp, ceza miktarı itibari ile sanığın kazanılmış hakkı gözetilmeyerek yazılı şekilde fazla cezaya hükmolunması,
+Yasaya aykırı; sanığın temyiz itirazları bu nedenle yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, ancak yeniden duruşma yapılmasını gerektirmeyen bu hususun 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nun 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, 5. nolu hüküm fıkrasının çıkartılarak yerine “Eskişehir 1. İcra Ceza Mahkemesinin 20.07.2010 gün ve 2008/1807 - 2010/310 sayılı kararı yalnızca sanık müdafii tarafından temyiz edilmiş olduğundan, CMUK’nun 326/son maddesi uyarınca yeniden verilen hüküm evvelki hükümle tayin edilmiş olan cezadan daha ağır olamayacağından, sanığın kazanılmış hakkı gözetilerek cezasının hapis cezasından çevrilme 3.000,00 TL Adli para cezası ve doğrudan verilen 83,00 TL adli para cezasına indirilmesine” denilmek suretiyle sair yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 19.06.2014 gününde oybirliği ile karar verildi.
