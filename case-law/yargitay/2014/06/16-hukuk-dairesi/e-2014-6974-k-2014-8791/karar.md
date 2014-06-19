@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2014/6974 E. , 2014/8791 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kullanım kadastrosu sonucunda,... Köyü çalışma alanında bulunan, 565, 566 ve 567 parsel sayılı 7.056.00, 4.714,00 ve 4.366,00 metrekare yüzölçümündeki taşınmazlar, kadastro tutanağının beyanlar hanesine, 6831 sayılı Yasa'nın 2/B maddesi uyarınca orman sınırları dışına çıkarıldığı ve sırasıyla; ..., ...ve ...’ın fiili kullanımında olduğu şerhi yazılarak tarla vasfıyla, Hazine adına tespit ve tescil edilmiştir. 575 parsel sayılı taşınmaz ise 2/B ve kullanıcı şerhi olmaksızın çalılık niteliğinde Hazine adına tespit ve tescil edilmiştir. Yörede 2009 yılında yapılan güncelleme işlemleri sonucunda taşınmazların kullanıcıları hakkında değişiklik yapılmamıştır. Davacı ... Tapu ve Kadastro Müdürlüğüne husumet yönelterek adına kullanım şerhi verilmesi istemiyle dava açmıştır. Mahkemece yapılan yargılama sonunda davanın husumet yokluğu nedeniyle reddine karar verilmiş; hüküm, davacı ... vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, toplanan delillere, kararda yazılı gerektirici nedenlere göre yerinde bulunmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı bakiye temyiz karar harcının temyiz eden davacıdan alınmasına, 19.06.2014 gününde oybirliği ile karar verildi.
