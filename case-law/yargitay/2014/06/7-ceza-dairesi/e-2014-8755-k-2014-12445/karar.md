@@ -1,0 +1,9 @@
+7. Ceza Dairesi 2014/8755 E. , 2014/12445 K.
+
+"İçtihat Metni"Tebliğname No : K.Y.B - 2014/65526
+
+5651 sayılı İnternet Ortamında Yapılan Düzenlenmesi ve Bu Yayınlar Yoluyla İşlenen Suçlarla Mücadele Edilmesi Hakkında Kanun uyarınca N.. H.. vekilinin, müvekkili aleyhine internet yolu ile yapılan haberlerin yayından çıkarılması talebinin reddine dair İstanbul 19. Sulh Ceza Mahkemesinin 23/09/2013 tarihli ve 2013/462 değişik iş sayılı kararına yönelik itirazın kabulüne ilişkin İstanbul 18.Asliye Ceza Mahkemesinin 15/11/2013 tarihli ve 2013/185 değişik iş sayılı kararı aleyhine Yüksek Adalet Bakanlığından verilen 11.02.2014 gün ve 10622 sayılı kanun yararına bozma istemini içeren dava dosyası Yargıtay Cumhuriyet Başsavcılığının 24.02.2014 gün ve KYB. 2014-65526 sayılı ihbarnamesi ile daireye verilmekle okundu.
+Mezkür ihbarnamede;
+İstanbul 18. Asliye Ceza Mahkemesinin 2013/185 değişik iş sayılı kararının kesin olarak verilmesi karşısında İstanbul 19 Ağır Ceza Mahkemesinin kararının yok hükmünde olduğu değerlendirilerek yapılan incelemede;
+5271 sayılı Ceza Muhakemesi Kanununun 271/2 maddesindeki, İtiraz yerinde görülürse merci, aynı zamanda itiraz konusu hakkında da karar verir hükmü uyarınca, merci olan İstanbul 18. Asliye Ceza Mahkemesinin itirazı yerinde görmesine rağmen esas hakkında karar vermeyerek, yazılı şekilde karar vermesinde isabet görülmemiş ve 5271 sayılı Ceza Muhakemesi Kanununun 309. maddesi uyarınca anılan kararın bozulması lüzumu kanun yararına bozmaya atfen ihbar olunmuş bulunmakla Türk Milleti adına gereği görüşülüp düşünüldü;
+Yargıtay Cumhuriyet Başsavcılığının kanun yararına bozma istemine dayanan ihbarname içeriği yerinde görüldüğünden İstanbul 18.Asliye Ceza Mahkemesi'nin 15.11.2013 gün ve 2013/185 değişik iş sayılı kararının CMK.nın 309. maddesi uyarınca BOZULMASINA, müteakip işlemlerin mahallinde mahkemesince yapılmasına, 19.06.2014 günü oybirliğiyle karar verildi.
