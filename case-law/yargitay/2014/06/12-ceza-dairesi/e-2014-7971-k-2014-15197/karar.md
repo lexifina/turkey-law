@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2014/7971 E. , 2014/15197 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : 2863 sayılı Kanun'a aykırılık
+Hüküm : Tüm sanıklar hakkında; 2863 sayılı Kanun'un 74/2, 5237 sayılı TCK'nın 62, 51/1-3 maddeleri uyarınca mahkûmiyet, erteleme
+
+2863 sayılı Kanun'a aykırılık suçundan sanıkların mahkûmiyetlerine ilişkin hükümler, sanıklar ile şikayetçi vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Suçtan zarar gören İl Kültür ve Turizm Müdürlüğü'ne dava ihbar edilmemiş ise de, kovuşturma aşamasında suça konu yerin niteliğine ilişkin olarak adı geçen kurum ile yazışma yapıldığı, böylece, şikayetçi kurumun sanıkların eyleminden ve sanıklar hakkında açılan kamu davasından haberdar olduğu, buna rağmen davayı takip ederek usulüne uygun şekilde katılma hakkını kullanmadığı anlaşılmakla, şikayetçi vekilinin temyiz inceleme isteminin, 5320 sayılı Kanunun 8/1 maddesi gereğince yürürlükte bulunan CMUK'un 317. maddesi uyarınca isteme aykırı olarak REDDİNE,
+Sanıkların temyiz istemlerinin incelenmesine gelince;
+Sanıkların, fikir ve eylem birliği içerisinde hareket ederek, kültür varlıkları bulmak amacıyla, ... mevkinde kazı yapmak suretiyle 31 ve 35 cm derinliklerinde iki adet çukur açmaları karşısında, arkeolog bilirkişi refakate alınmaksızın keşif yapılarak, kazı mahallinin niteliğinin tereddütsüz biçimde saptanmaması ve kabule göre lehe kanun karşılaştırmasının, suç tarihi itibariyle yürürlükte olan 2863 sayılı Kanun'un 5728 sayılı Kanun ile değişmeden önceki 74/2. cümlesi ile suç tarihinden sonra yürürlüğe giren 5728 sayılı Kanun ile değişik 74/1-2. cümlesi arasında yapılıp, hapis cezasının asgari haddi yönünden daha lehe olan ilk düzenleme uyarınca sanıkların mahkumiyetlerine karar verilmesi gerektiği gözetilmeksizin, hatalı değerlendirme ile sanıklar hakkında eksik ceza tayini, aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+Bozmaya uyularak yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanıkların, bir nedene dayanmayan temyiz itirazlarının reddiyle, hükmün isteme uygun olarak ONANMASINA, 19/06/2014 tarihinde oybirliğiyle karar verildi.
