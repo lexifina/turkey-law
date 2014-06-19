@@ -1,0 +1,9 @@
+4. Hukuk Dairesi 2014/8050 E. , 2014/10208 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalı ... vd aleyhine 15/12/2009 gününde verilen dilekçe ile rücuen tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın davalı ... yönünden kısmen kabulüne, fazlaya ilişkin istemin reddine dair verilen 06/11/2013 günlü kararın Yargıtay’ca incelenmesi davacı vekili tarafından 27/02/2014 günlü ek kararın davalı ... tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+1-Hükmü temyiz eden tarafa kararın tebliğ edildiği tarih ile temyiz dilekçesinin mahkemeye verildiği tarih arasında yasada öngörülen temyiz süresi geçmiştir. Mahkemece bu yön belirlenmek suretiyle verilen temyiz isteminin reddine ilişkin kararda bir isabetsizlik bulunmamaktadır. Bu nedenle yerinde olmayan davalı ...'ın 27/02/2014 günlü temyiz isteminin süre yönünden reddine ilişkin ek karara yönelik temyiz isteminin incelenmesinde, dosyadaki yazılara, yasaya uygun gerektirici nedenlere göre yerinde görülmeyen temyiz itirazlarının reddi ile hükmün onanmasına karar verilmesi gerekmiştir.
+2-Davacının temyiz istemine gelince;
+Dosyadaki yazılara, kararın bozmaya uygun olmasına, delillerin değerlendirilmesinde bir isabetsizlik bulunmamasına göre yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün onanması gerekmiştir.
+SONUÇ: Yukarıda (1) sayılı bentte gösterilen nedenlerle davalı ...'ın temyiz isteminin (2) sayılı bentte gösterilen nedenlerle davacının temyiz itirazlarının reddiyle kararın ONANMASINA ve aşağıda yazılı onama harcının temyiz eden davalı ...'a yükletilmesine 19/06/2014 gününde oybirliğiyle karar verildi.
