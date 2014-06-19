@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2014/4102 E. , 2014/8813 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kullanım kadastrosu sırasında ... Köyü çalışma alanında bulunan 877 ve 1053 parsel sayılı 70.931,65 ve 4.882,85 metrekare yüzölçümündeki taşınmazlar, beyanlar hanesine 6831 sayılı Yasa'nın 2/B maddesi uyarınca Hazine adına orman sınırları dışına çıkarıldığı ve 1983 yılından beri ... oğulları... ve ...'in, kullanımında olduğu şerhi verilerek tarla niteliği ile Hazine adına tespit edilmiştir. Davacı ..., taşınmazların tamamının kendi kullanımında olduğu iddiasına dayanarak dava açmıştır. Mahkemece yargılama sonunda davanın kabulüne, çekişmeli taşınmazların beyanlar hanesindeki şerhin iptali ile 6831 sayılı Yasa'nın 2/B maddesi uyarınca Hazine adına orman sınırları dışına çıkarıldığı ve 1983 yılından beri ... oğlu 1954 doğumlu ...'in kullanımında olduğu şerhinin yazılmasına, taşınmazların tespit gibi Hazine adına tesciline karar verilmiş, hüküm davalı Hazine vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, 19.06.2014 gününde oybirliğiyle karar verildi.
