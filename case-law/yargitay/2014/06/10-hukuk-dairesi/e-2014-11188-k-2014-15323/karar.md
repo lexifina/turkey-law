@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2014/11188 E. , 2014/15323 K.
+
+"İçtihat Metni"... Başkanlığı adına Av. ... ile 1-... 2-... aralarındaki dava hakkında ... İş Mahkemesinden verilen 17.05.2012 günlü ve 2011/258-2012/247 sayılı hükmün, davacı Kurum avukatı ve davalı ... tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Önceki geri çevirme kararımızla, davalı ... l'a yapılan muhtıra tebliğinin akıbeti araştırılarak, süresinde gereğinin yerine getirilmemesi halinde ek kararla temyiz isteminin reddine karar verilerek, bu kararın da tebliği istenmişse de, 24.08.2012 tarihinde muhtıranın tebliğ edildiği anlaşıldığından, muhtıra gereğinin süresinde yerine getirilip getirilmediği araştırılarak yerine süresinde getirilmemişse ek kararla temyiz isteğinin reddine karar verilerek, ek kararın davalıya tebliğ edilmediği anlaşılmıştır.
+Bir daha geri çevirmeye mahal bırakmaksızın, hükmü davacı Kurumun da temyiz etmesi nedeniyle ek karar sonrası geri gönderilmek üzere, dosyanın mahalline GERİ ÇEVRİLMESİNE, temyiz itirazlarının bu noksanlıklar giderilip dosya geldikten sonra incelenmesine, 19.06.2014 gününde oybirliğiyle karar verildi.
