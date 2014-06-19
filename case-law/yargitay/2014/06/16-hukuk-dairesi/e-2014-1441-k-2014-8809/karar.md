@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2014/1441 E. , 2014/8809 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kullanım kadastrosu sırasında Baklacı Mahallesi çalışma alanında bulunan 1354 ada 3 parsel sayılı 887,62 metrekare yüzölçümündeki taşınmaz beyanlar hanesine 6831 sayılı Yasa'nın 2/B maddesi uyarınca Hazine adına orman sınırları dışına çıkarıldığı ve üzerindeki bir katlı binanın 20 yıldan beri ... oğlu ...’un kullanımında olduğu şerhi verilerek bahçe niteliği ile Hazine adına tespit edilmiştir. Davacı ...’un taşınmazın miktarının eksik olduğu iddiasıyla Kadastro Mahkcmesi’ne açtığı davada davaya konu taşınmaz hakkında kadastro tutanağı düzenlenmemiş olması nedeniyle görevsizlik kararı verilerek kararın kesinleşmesinden sonra dosya Asliye Hukuk Mahkemesine gönderilmiştir. Asliye Hukuk Mahkemesince yapılan yargılama sonunda, davanın reddine karar verilmiş, hüküm davacı ... vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı bakiye temyiz karar harcının temyiz edenden alınmasına, 19.06.2014 gününde oybirliği ile karar verildi.
