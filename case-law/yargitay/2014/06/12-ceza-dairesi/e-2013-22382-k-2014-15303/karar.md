@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2013/22382 E. , 2014/15303 K.
+
+"İçtihat Metni"Mahkemesi :Ağır ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm : TCK'nın 85/2, 62/1, 50/1-a, 4, 52/2-4, 53/6. maddeleri gereğince mahkûmiyet, sürücü belgesinin geri alınması
+
+Taksirle öldürme suçundan sanığın mahkûmiyetine ilişkin hüküm sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Taksirli suçlar açısından temel cezanın belirlenmesinde TCK'nın 61/1 ve 22/4. madde ve fıkralarında yer alan ölçütlerden olan failin kusuru, meydana gelen zararın ağırlığı, suçun işleniş biçimi ile suçun işlendiği yer ve zaman nazara alınmak suretiyle TCK'nın 3/1. maddesi uyarınca işlenen fiilin ağırlığıyla orantılı olacak şekilde maddede öngörülen alt ve üst sınırlar arasında hakkaniyete uygun bir cezaya hükmolunması gerekirken, mahkemenin kabulü ve oluşa göre sanığın asli kusurlu oluşu ve 2 kişinin ölümü, 1 kişininde nitelikli şekilde yaralanması gözetilerek, alt sınırdan daha fazla uzaklaşılarak hak ve nasafete uygun bir ceza tayini yerine, yazılı şekilde ceza tayini aleyhe temyiz bulunmadığından bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın, asli kusurlu olmadığına, hükme esas alınan raporun oluşa uygun olmadığına ilişkin temyiz itirazlarının reddine, ancak;
+Sanık hakkında temel ceza olarak tayin edilen 3 yıl 6 ay hapis cezasından TCK'nın 62. maddesi gereğince 1/6 oranında indirim yapılırken 2 yıl 11 ay yerine 2 yıl 9 ay hapis cezası tayini suretiyle sonuçta 21.200,00-TL yerine 20.000,00-TL olarak eksik adli para cezası tayini,
+Kanuna aykırı olup, hükmün 5320 sayılı Kanun'un 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince BOZULMASINA; kazanılmış hak teşkil etmeyip yeniden yargılama gerektirmeyen belirtilen hususun CMUK'un 322. maddesine göre düzeltilmesi mümkün bulunduğundan, hükmün 2. fıkrasındaki "2 yıl 9 ay" ibresinin "2 yıl 11 ay" şeklinde, 3. fıkrasındaki "20.000" ibaresinin "21.200,00" şeklinde değiştirilmesi suretiyle, sair yönleri usul ve kanuna uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 19/06/2014 tarihinde oybirliğiyle karar verildi.
