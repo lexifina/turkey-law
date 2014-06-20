@@ -1,0 +1,10 @@
+15. Hukuk Dairesi 2013/4778 E. , 2014/4317 K.
+
+"İçtihat Metni"
+Davacı-k.daval........ ile davalı-k.davacı .....arasındaki davadan dolayı ...
+
+2. Asliye Ticaret Mahkemesince verilen 28.03.2013 tarih ve 2009/831-2013/152 sayılı hüküm taraf vekillerince temyiz edilmiş, davacı-k.davalı vekili tarafından duruşma istenmiş olmakla duruşma için tayin edilen günde davacı-k.davalı vekili Avukat ... ile davalı-k.davacı vekili Avukat ... geldi. Temyiz dilekçelerinin süresi içinde verildiği anlaşıldıktan ve hazır bulunan taraflar avukatları dinlendikten sonra vaktin darlığından ötürü işin incelenerek karara bağlanması başka güne bırakılmıştı. Bu kere dosyadaki kağıtlar okunduktan sonra işin gereği konuşulup düşünüldü:
+
+- K A R A R -
+
+Davalı ve karşı davacı vekili tarafından sunulan temyiz dilekçesi içeriğinden hem asıl dava hakkında verilen davanın kabulüne dair kararın, hem de karşı davada verilen davanın reddine dair kararın temyiz edildiği anlaşılmaktadır. Asıl ve karşı dava birbirinden bağımsız davalar olup, her bir kararın temyiz incelemesinin yapılabilmesi için ayrı ayrı temyiz harçlarının yatırılması zorunludur. Asıl ve karşı davada ayrı ayrı verilen kararları temyiz eden davalı ve karşı davacıdan sadece asıl davanın kabulüne ilişkin karar nedeniyle 465,00 TL nispi temyiz harcı alınmış, karşı davanın reddine ilişkin verilen karar nedeniyle alınması gerekli maktu harç alınmamıştır. Davalı ve karşı davacıdan asıl davada hüküm altına alınan 112.555,97 TL üzerinden temyiz tarihi itibariyle binde 68,31 oranında 7.688,68 TL nispi harç hesaplanıp bu miktarın 1/4'ü oranında 1.922,17 TL nispi temyiz karar ilâm harcının temyiz başvurusu sırasında peşin olarak alınması gerekirken, (1.922,17 TL-465,00 =1.457,17 TL) eksik harç alınmıştır. Bu nedenle, 6100 sayılı HUMK'nın geçici 3. maddesi yollamasıyla 1086 sayılı HUMK'nın 434/III. maddesinde gösterilen prosedürün uygulanması suretiyle davalı ve karşı davacıya 1.457,17 TL eksik harcın tamamlatılması ve karşı davanın reddine ilişkin verilen karar nedeniyle yatırılması gereken maktu harcın yatırılmasının sağlanması için dosyanın mahalline GERİ ÇEVRİLMESİNE, 20.06.2014 gününde oybirliğiyle karar verildi.
