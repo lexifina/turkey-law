@@ -1,0 +1,12 @@
+12. Ceza Dairesi 2013/22861 E. , 2014/15439 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm : TCK'nın 85/1, 22/3, 62, 53/6, 63. maddeleri gereğince mahkûmiyet, sürücü belgesinin geri alınmasına
+
+Taksirle öldürme suçundan sanığın mahkûmiyetine ilişkin hüküm, sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Taksirli suçlar açısından temel cezanın belirlenmesinde TCK'nın 61/1 ve 22/4. maddesinde yer alan ölçütlerden olan failin kusuru, meydana gelen zararın ağırlığı, suçun işleniş biçimi ile suçun işlendiği yer ve zaman nazara alınmak suretiyle TCK'nın 3/1. maddesi uyarınca işlenen fiilin ağırlığıyla orantılı olacak şekilde maddede öngörülen cezanın alt ve üst sınırlar arasında hakkaniyete uygun bir cezaya hükmolunması gerekirken, tam kusurlu olan sanık hakkındaki temel cezanın asgari hadden uzaklaşılarak belirlenmesi gerektiğinin gözetilmemesi, aleyhe temyiz bulunmadığından bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, incelenen dosya kapsamına göre; sanık müdafinin, eksik incelemeye ve lehe hükümlerin uygulanması gerektiğine ilişkin temyiz itirazlarının reddine, ancak,
+1- Yargıtay Ceza Genel Kurulu'nun 07/07/2009 tarih 2009/9-62-191 sayılı kararında da vurgulandığı üzere, taksirli suçlar açısından temel cezanın belirlenmesinde TCK'nın 61/1. maddesinin (g) bendinde yer alan "failin güttüğü amaç ve saik” gerekçelerine dayanılamayacağının gözetilmemesi;
+2- Sanık hakkında belirlenen 2 yıl 8 ay hapis cezasından TCK'nın 62. maddesi uygulanarak 1/6 oranında indirim yapıldığı sırada, maddi hata yapılması sonucunda, 2 yıl 2 ay 20 gün hapis cezası yerine, 1 yıl 14 ay 20 gün olarak eksik ceza tayini,
+Kanuna aykırı olup, hükmün bu nedenlerle 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK’un 321. maddesi gereğince BOZULMASINA, ancak yeniden yargılamayı gerektirmeyen bu hususlarda aynı Kanunun 322. maddesi uyarınca karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden ve hesap hatasında kazanılmış hak olamayacağı da gözetilerek, sanık hakkındaki hükmün 1. fıkrasındaki “sanığın güttüğü amaç ve saik” ibaresinin çıkartılması ve 3. fıkrasındaki “1 YIL 14 AY 20 GÜN” ibaresinin “2 YIL 2 AY 20 GÜN” olarak değiştirilmesi suretiyle, sair yönleri usul ve kanuna uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 23/06/2014 tarihinde oybirliğiyle karar verildi.
