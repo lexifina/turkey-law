@@ -1,0 +1,10 @@
+7. Ceza Dairesi 2013/15598 E. , 2014/12804 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5607 sayılı kanuna muhalefet
+HÜKÜM : Hükümlülük, müsadere
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Gümrük Müdürlüğü'nün davaya katılma ve hükmü temyize yetkisi bulunduğu kabul edilerek yapılan incelemede;
+Sanıkların dava konusu eşyayı gümrük işlemlerine tabi tutmadan yurda getirdiği gerekçesiyle kamu davası açılmış olup, tüm dosya içeriğine göre sanıkların belirlenen gümrük kapısından yolcu olarak yurda giriş yaptığı, ele geçen ve yolcu beraberi statüsünde getirilen eşyanın ticari mahiyette bulunmadığı, ithalinin yasak olmadığının kabul edildiği cihetle, suç ve hüküm tarihinde yürürlükte bulunan 5607 sayılı Yasa'nın 6.maddesi gereğince gümrük idarelerince gümrük vergilerinin alınmasını gerektirir yaptırıma tabi bulunduğu gözetilerek, sanığın beraatine ve suç konusu eşya yönüyle, 5607 sayılı yasanın 6/1-2 madde-fıkrasının uygulanması gerektiği ancak bu madde, hükümden sonra 11.04.2013 tarihinde yürürlüğe giren 6455 sayılı yasanın 66.maddesi ile kaldırılmış ise de; yine 6455 sayılı kanunun 12.maddesi ile değişik 4458 sayılı yasanın 235/3.maddesi gereği işlem yapılmak üzere eşyanın gümrük idaresine teslimine karar verilmesi gerektiği halde yazılı şekilde eşyanın müsaderesi yönünde hüküm kurulması,
+Yasaya aykırı, katılan idare temsilcisinin temyiz itirazları bu nedenlerle yerinde görüldüğünden ve bu hususlar yeniden yargılamayı gerektirmediğinden 5320 sayılı yasanın 8/1.maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK.nun 322.maddesi uyarınca karardan " gümrük işlemlerine tabi tutulmadan getirilen eşyanın müsaderesine " ibaresinin çıkarılması ile yerine " 6455 sayılı kanunun 12.maddesi ile değişik 4458 sayılı yasanın 235/3.maddesi gereği işlem yapılmak üzere eşyanın gümrük idaresine teslimine karar verilmesi" ibaresinin eklenmesi, diğer kısımlarıın aynem bırakılması suretiyle hükmün DÜZELTİLEREK ONANMASINA, 23.06.2014 günü oybirliğiyle karar verildi.
