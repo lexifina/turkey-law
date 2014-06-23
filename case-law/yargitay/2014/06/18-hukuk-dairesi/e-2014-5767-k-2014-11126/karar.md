@@ -1,0 +1,8 @@
+(Kapatılan) 18. Hukuk Dairesi 2014/5767 E. , 2014/11126 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Y A R G I T A Y K A R A R I
+Dava, kat irtifakı kurulu yapıda iki ayrı bağımsız bölümde ortaklığın giderilmesi istemine ilişkindir.
+Davanın bu niteliğine göre, inceleme görevi Yargıtay 14.Hukuk Dairesinindir.
+Ancak, anılan Daire dosyayı Dairemize göndermiş olduğundan dosyanın Başkanlar Kurulunca temyiz incelemesini yapacak daire belirtilmek üzere Yüksek Birinci Başkanlığa gönderilmesine, 23.06.2014 gününde oybirliğiyle karar verildi.
