@@ -1,0 +1,11 @@
+8. Ceza Dairesi 2014/2199 E. , 2014/15815 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : 6136 sayılı Yasaya aykırılık, silahla kasten yaralamaya teşebbüs suçuna azmettirme, şartlı tehdit ve cürüm işlemek için teşekkül oluşturma
+HÜKÜM : Sanıkların üzerine atılı suçlardan açılan kamu davalarının 765 sayılı TCK.nun 102/4 ve 104/2. madde ve fıkraları uyarınca zamanaşımı nedeniyle ortadan kaldırılmasına,
+
+Gereği görüşülüp düşünüldü:
+
+Dairemizin 10.06.2013 gün ve 2012/14077 esas 2013/17547 sayılı kara rıyla, kendilerine zorunlu müdafii atandığından haberdar olmayan sanıklar ..., ...ve ayrıca sanıklar ... ile ...'ya zorunlu mü dafiilerinin istifa ettiği meşruhatı da verilerek gerekçeli karar, tebliğname ve katılanlar vekilinin temyiz dilekçesinin usulüne uygun olarak tebliğ edilip, buna ait belge ve hükmü temyiz etmeleri halinde temyiz dilekçeleri eklenip ek tebliğname de düzenlendikten sonra iadesi, temyiz etmemeleri halinde ise katılanlar vekilinin temyizine hasren inceleme ya pılmak üzere mahalline iade edilmiş tevdii kararı gereği yerine getirilmediği halde eksik liklerin giderildiğinden bahisle temyiz incelemesi yapılmak üzere Dairemize tekrar gön derilmiş ise de;
+7201 sayılı Tebligat Kanununun 35. maddesi uyarınca yapılan tebligatın geçerli olması için, aynı adrese daha önce geçerli bir tebligat yapılmış olması gerektiği ancak sanık ... .'ın duruşmada bildirmiş olduğu adrese daha önce ge çerli bir tebligat yapılmamış olduğu ve sanık ...'a tebligat yapılamadığı
+anlaşılmakla; Ceza Genel Kurulu'nun 18.03.2008 gün; 7/56, 07.04.2009 gün 16/50; 16.06.2009 gün, 57/168; 17.11.2009 gün, 212/269; 24.11.2009 gün, 164/275; 12.07.2010 gün, 155/172 sayılı kararlarında belirtildiği üzere, kendilerine zorunlu müdafii atandığın dan haberdar olmayan sanıklar ... ve....'a gerekçeli karar, tebliğname ve katılanlar vekilinin temyiz dilekçesi dosyadaki son adreslerine, bu adreste bulunmaları halinde MERNİS adreslerine usulüne uygun olarak tebliğ edilip, buna ait belge ve hükmü temyiz etmeleri halinde temyiz dilekçeleri eklenip ek tebliğname de dü zenlendikten sonra iadesi, temyiz etmemeleri halinde ise katılanlar vekilinin temyizine hasren inceleme yapılmak üzere geri gönderilmesi kaydıyla dosyanın incelenmeksizin mahalline gönderilmek üzere Yargıtay C.Başsavcılığına (TEVDİİNE), 23.06.2014 gü nünde oybirliğiyle karar verildi.
