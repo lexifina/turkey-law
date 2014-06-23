@@ -1,0 +1,9 @@
+8. Hukuk Dairesi 2014/6146 E. , 2014/13124 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+DAVA TÜRÜ : Tapu iptali ve tescil
+
+KARAR
+
+Adalet Bakanlığı Bilgi İşlem Dairesi Başkanlığı'nın 30.12.2013 tarih ve 9919 sayılı yazıları ile; dosyadaki tüm bgelgelerin taranarak sisteme aktarılması, dosyanın elektronik ortamda Yargıtay'a gönderilmesinin sağlanması, dosyada fiziki imkansızlık nedeniyle taranamamış belge varsa dosyanın fiziki olarak gitmesi seçeneğinin seçilerek temyiz formunun buna göre doldurularak, dosyanın fiziki olarak gönderilmesi gerektiği belirtilmiştir.
+Elektronik olarak Dairemize gönderilen dava dosyasının UYAP ortamında incelenmesinde; dosyanın taranarak elektronik ortama kısmen aktarıldığı görülmüştür. Geri çevirme kararımız ile istenilen ...Asliye Hukuk Mahkemesi'ne ait 1991/427-702 Esas ve Karar sayılı dava dosyası ile... Kadastro Mahkemesi'ne ait 1992/77-1993/86 Esas ve Karar sayılı dava dosyalarının, ayrıca Toprak Tevzi Komisyonu Çalışmaları sırasında, Komisyon tarafından dava konusu ... ada ... ve ... parsel sayılı taşınmazlar hakkında belirtmelik tutanağı düzenlenip düzenlenmediği, düzenlenmiş ise belirtme parsel numaraları da gösterilerek tutanakların onaylı ve okunaklı birer örneklerinin ve dayanağı bulunan vergi ve tapu kaydı mevcut ise bu kayıtların ilk tesisinden itibaren tüm revizyonları ile birlikte bulunduğu yerlerden getirtilerek taranmak suretiyle elektronik ortama aktarılmadığı görülmüştür. Temyiz incelemesinin bir an evvel ve sağlıklı yapılabilmesi amacıyla, yukarıda esas ve karar numaraları belirtilen dava dosyaları ile diğer eksik olup tamamlanması istenilen belgelerin bulunduğu yerlerden getirtilerek temyize konu dosya arasına eklenmek suretiyle, UYAP ekranından dosyanın fiziki gönderilmesi seçeneği seçilerek temyize konu dava dosyasının eklice fiziki olarak gönderilmesi için Yerel Mahkemesi'ne GERİ ÇEVRİLMESİNE, 23.06.2014 tarihinde oybirliğiyle karar verildi.
