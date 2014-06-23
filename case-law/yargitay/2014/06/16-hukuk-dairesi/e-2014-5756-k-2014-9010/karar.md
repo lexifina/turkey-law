@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2014/5756 E. , 2014/9010 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı; inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sonucu ... Köyü çalışma alanında bulunan 316 parsel sayılı 37.709,38 metrekare yüzölçümündeki taşınmaz irsen intikal, hibe ve kazandırıcı zamanaşımı zilyetliğine dayanılarak toplam 432 pay kabul edilerek 135 payı davalı ... adına diğer payları ise dava dışı ... ve paydaşları adına tespit ve tescil edilmiştir. Davacı ..., annesi ... ile davalı ...'in kardeş olduğu halde sadece davalı adına pay oluşturulduğunu öne sürerek davalı ...'in payına yönelik olarak miras payı oranında tapu iptali ve tescil, olmazsa tazminat istemiyle dava açmıştır. Mahkemece yapılan yargılama sonunda; davanın reddine karar verilmiş; hüküm, davacı ... vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, toplanan delillere, kararda yazılı gerektirici nedenlere ve kadastro tespitinin kesinleştiği tarih ile dava tarihi arasında 3402 sayılı Kadastro Kanununun 12/3. maddesinde yazılı 10 yıllık hak düşürücü süre geçmiş bulunduğuna göre, yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, temyiz karar harcı peşin yatırıldığından harç alınmasına yer olmadığına, 23.06.2014 gününde oybirliğiyle karar verildi.
