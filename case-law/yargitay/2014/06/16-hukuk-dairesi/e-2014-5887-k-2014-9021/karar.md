@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2014/5887 E. , 2014/9021 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında ... Köyü çalışma alanında bulunan 155 ada 1 parsel sayılı 3.162,37 metrekare yüzölçümündeki taşınmaz kazandırıcı zamanaşımı zilyetliğine dayanılarak davalı ... adına tespit edilmiştir. Davacı ... kazandırıcı zamanaşımı zilyetliğine dayanarak taşınmazın bir bölümüne yönelik olarak dava açmıştır. Mahkemece yapılan yargılama sonunda davanın reddine, çekişmeli 155 ada 1 parsel sayılı taşınmazın Komisyon Kararı gibi tesciline, taşınmaz üzerinde bulunan 15.11.2013 tarihli bilirkişiler ... ve Nejla Kıl tarafından düzenlenen rapora ekli haritada (A) harfi ile gösterilen bölümde bulunan 1 adet dut ağacının davacıya ait olduğunun tapunun beyanlar hanesinde gösterilmesine karar verilmiş; hüküm, davacı vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, temyiz karar harcı peşin yatırıldığından harç alınmasına yer olmadığına, 23.06.2014 gününde oybirliği ile karar verildi.
