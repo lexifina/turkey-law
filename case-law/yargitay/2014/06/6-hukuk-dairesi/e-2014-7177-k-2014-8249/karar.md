@@ -1,0 +1,9 @@
+(Kapatılan) 6. Hukuk Dairesi 2014/7177 E. , 2014/8249 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+DAVA TÜRÜ : İtirazın kaldırılması-kiralananın tahliyesi
+
+İcra mahkemesince verilmiş bulunan yukarıda tarih ve numarası yazılı karar, davacı tarafından süresi içinde temyiz edilmiş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Dava, kira alacağının tahsili için başlatılan icra takibine yapılan itirazın kaldırılması ve tahliye istemine ilişkindir. Mahkemece uyuşmazlığın yargılamayı gerektirdiği gerekçesiyle davanın reddine karar verilmiş, karar davacı vekili tarafından temyiz edilmiştir.
+İcra takibinde ve davada dayanılan, karara esas alınan 20/10/2007 başlangıç tarihli ve bir yıl süreli kira sözleşmesi konusunda taraflar arasında uyuşmazlık bulunmamaktadır. Kira sözleşmesi kiraya veren sıfatıyla ... adına ... tarafından imzalanmıştır. Bu durumda kiraya veren ... olduğu halde icra takibini yapan ve dava açan ...'dır. Kira sözleşmesini vekaleten imzalayan kişinin kendi adına takip yapma ve dava açma hakkı bulunmamaktadır. Takip ve dava hakkı kamu düzenine ilişkin olduğundan mahkemece resen gözetilmesi gereken bir husustur. Tahliye istekli takip yapma hakkı alacaklı sıfatıyla kiraya verene ait olup, mahkemece aktif husumet yokluğundan davanın reddine karar verilmesi gerekirken yazılı gerekçe ile davanın reddine karar verilmesi doğru değil ise de; Bu yüzden kararın bozularak yeniden yargılama yapılmasında yarar görülmediğinden sonucu itibariyle doğru olan kararın gerekçesinin düzeltilerek onanması gerekmiştir.
+SONUÇ: Kararın gerekçesinin yukarıdaki şekilde değiştirilmesine ve bu değişik gerekçeyle 6100 sayılı HMK.ya 6217 Sayılı Kanunla eklenen geçici 3.madde hükmü gözetilerek HUMK.'un 438/son maddesi uyarınca kararın düzeltilerek ONANMASINA ve temyiz harcı peşin alındığından başkaca harç alınmasına mahal olmadığına, 23.06.2014 tarihinde oybirliğiyle karar verildi.
