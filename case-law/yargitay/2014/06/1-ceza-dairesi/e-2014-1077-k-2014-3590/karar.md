@@ -1,0 +1,11 @@
+1. Ceza Dairesi 2014/1077 E. , 2014/3590 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Kasten öldürme
+HÜKÜM : Maktul ...'nu kasten öldürme suçundan TCK.nun 81/1 md. uyarınca sanığın müebbet hapis cezası ile cezalandırılmasına.
+
+TÜRK MİLLETİ ADINA
+
+Toplanan deliller karar yerinde incelenip, sanık ...'nın kasten öldürme suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suç niteliği tayin, cezayı azaltıcı bir sebep bulunmadığı takdir kılınmış, savunmaları inandırıcı gerekçelerle değerlendirilip reddedilmiş, incelenen dosyaya göre verilen hükümde düzeltme nedeni dışında isabetsizlik görülmediğinden, sanık müdafiilerinin temyiz dilekçesi ve duruşmalı incelemede eksik incelemeye, sübuta, delillerin takdirinde hata edildiğine vesaireye yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle; T.C. Anayasası'nın 90.maddesi son fıkrası ve Avrupa İnsan Hakları Sözleşmesinin 6/3-c maddesi uyarınca, 5271 sayılı CMK’nun 150, 234 ve 239. maddeleri ile 5320 sayılı Yasanın 13.maddesine dayanılarak hazırlanan Ceza Muhakemesi Kanunu Gereğince Müdafii ve Vekillerin Görevlendirilmeleri ile Yapılacak Ödemelerin Usul ve Esaslarına İlişkin Yönetmeliğin 8.maddesi gereğince, sanık için Baro tarafından görevlendirilen zorunlu müdafii ücretlerinin sanıktan alınmasına hükmedilemeyeceği, bu ücretlerin ...Bakanlığı bütçesinde bu amaçla ayrılan ödenekten karşılanacağı gözetilmeksizin, hakkında bu olay nedeniyle soruşturma başlatılan ve soruşturma sonunda takipsizlik kararı verilen şüphelilere atanan müdafiilere ait zorunlu müdafii ücretlerinin sanıktan tahsiline karar verilmesi yasaya aykırı ise de, bu husus yeniden yargılamayı gerektirmediğinden, hüküm fıkrasında yargılama giderleri ile ilgili
+bölümdeki zorunlu müdafii ücretlerinin hükümden çıkartılmasına “12.419,71 TL.” olarak sanıktan alınmasına karar verilen yargılama gideri toplamının “9.163,41 TL” olarak değiştirilmesine karar verilmek suretiyle CMUK.nun 322. maddesinin verdiği yetkiye dayanılarak DÜZELTİLEN, ceza miktarı itibariyle re’sen de temyize tabi bulunan hükmün tebliğnamedeki düşünce gibi ONANMASINA, 23.06.2014 gününde oybirliği ile karar verildi.
+23.06.2014 gününde verilen iş bu karar Yargıtay Cumhuriyet Savcısı 'in huzurunda ve duruşmada savunmasını yapmış bulunan sanık ... müdafii Avukat ...'nun yokluğunda 26.06.2014 gününde usulen ve açık olarak anlatıldı.
