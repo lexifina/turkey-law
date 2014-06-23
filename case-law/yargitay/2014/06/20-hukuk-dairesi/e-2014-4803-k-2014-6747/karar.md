@@ -1,0 +1,9 @@
+20. Hukuk Dairesi 2014/4803 E. , 2014/6747 K.
+
+"İçtihat Metni"MAHKEMESİ:Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tapu iptali ve tescil davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davalı Hazine tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+Davacı ... Yönetimi, ... Köyü 967 parsel sayılı 3896 m2 yüzölçümlü taşınmazın, tapuda davalılar adına kayıtlı olduğunu, Hazine lehine ipotek şerhi bulunduğunu, taşınmazın kesinleşen orman sınırları içinde kaldığını ve orman sayılan yerlerden olduğunu iddia ederek, tapusunun iptaliyle orman niteliği ile Hazine adına tescili ve davalıların elatmasının önlenmesi istemiyle dava açmıştır.Mahkemece, davanın kabulü ile dava konusu taşınmazın tapu kaydının iptali ile orman niteliğiyle Hazine adına tapuya kayıt ve tesciline, el atmanın önlenmesi talebinin reddine karar verilmiş, hüküm davalı Hazine tarafından temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya göre dava, dava tapu iptali ve tescil istemine ilişkindir.
+Çekişmeli taşınmazın bulunduğu yerde 01.10.2008 günü ilânı yapılarak kesinleşen orman kadastrosu bulunmaktadır.İncelenen dosya kapsamına, kararın dayandığı gerekçeye, uzman orman bilirkişi tarafından kesinleşmiş orman tahdit haritasına dayalı olarak yöntemine uygun biçimde yapılan uygulama ve araştırmada çekişmeli taşınmazın orman tahdidi içinde kalan yerlerden olduğu anlaşıldığına ve ormanlarda şerh olamayacağı gözönünde bulundurularak yazılı biçimde hüküm kurulmasında bir isabetsizlik bulunmadığına göre, yerinde görülmeyen temyiz itirazlarının reddi ile usûl ve kanuna uygun olan hükmün ONANMASINA, Harçlar Kanununun değişik 13/j maddesi gereğince harç alınmasına yer olmadığına 23/06/2014 gününde oy birliği ile karar verildi.
