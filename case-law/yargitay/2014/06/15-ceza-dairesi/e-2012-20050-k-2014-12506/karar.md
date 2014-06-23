@@ -1,0 +1,13 @@
+15. Ceza Dairesi 2012/20050 E. , 2014/12506 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Ceza Mahkemesi
+SUÇ : Güveni kötüye kullanma
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+Güveni kötüye kullanma suçunun oluşabilmesi için; failin bir malın zilyedi olması, malın iade edilmek veya belirli bir şekilde kullanmak üzere faile rızayla tevdi ve teslim edilmesi, failin kendisine verilen malı, veriliş gayesinin dışında, zilyedi olduğu malda malikmiş gibi satması, rehnetmesi tüketmesi, değiştirmesi veya bozması ve benzeri şekillerde tasarrufta bulunması ya da devir olgusunu inkar etmesi şeklinde, kendisine veya başkasına yarar sağlaması gerekmektedir.
+Katılana ait olan ve arızası bulunan bilgisayarın, tamirciye götürülmesi amacıyla katılan tarafından sanığa teslim edildiği; ancak sanığın, söz konusu bilgisayarı teslim amacının dışında uhdesinde bulundurmak suretiyle ve katılana iade etmeyerek üzerine atılı olan güveni kötüye kullanma suçunu işlediğinin iddia edildiği olayda;
+Oluşa, sanığın savunmalarına, katılanın aşamalardaki beyanlarına, tanıkların anlatımlarına ve tüm dosya kapsamına göre; sanığın, bu şekilde gerçekleştirdiği sabit görülen eyleminin güveni kötüye kullanma suçunu oluşturduğuna yönelik mahkemenin kabulünde bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, katılanın yerinde görülmeyen sair temyiz itirazlarının reddine, ancak;
+Hapis cezası alt sınırdan tayin edildiği halde adli para cezası belirlenirken yeterli ve yasal gerekçe gösterilmeksizin, aynı gerekçeyle tam gün sayısının asgari hadden uzaklaşılması suretiyle belirlenerek sanığa fazla ceza tayini,
+Bozmayı gerektirmiş, katılanın temyiz itirazları bu nedenlerle yerinde görülmüş olduğundan, hükmün 5320 sayılı Kanunun 8.maddesi uyarınca uygulanması gereken CMUK'nın 321.maddesi gereğince BOZULMASINA; fakat, bu aykırılığın yeniden duruşma yapılmaksızın aynı Kanun'un 322.maddesi uyarınca düzeltilmesi mümkün bulunduğundan; hükümde yer alan ''5237 sayılı TCK'nın 155/1, 62/1, 52/2. maddeleri gereğince sonuç olarak verilen 150 gün adli para cezası karşılığı aynı Kanunun 52. maddesi gereğince günlüğü 20.00 TL'den olmak üzere 3000 TL adli para cezası ile cezalandırılmasına ifadelerinin yerine "5237 sayılı TCK'nın 155/1. maddesi gereğince 5 gün adli para cezası ile cezalandırılmasına, aynı Kanunun 52/2 maddeleri gereğince verilen 5 gün adli para cezası karşılığı günlüğü 20.00 TL'den olmak üzere sonuç olarak 100 TL adli para cezası ile cezalandırılmasına" şeklinde yazılması suretiyle hükmün DÜZELTİLEREK ONANMASINA, 23.06.2014 tarihinde oybirliğiyle karar verildi.
