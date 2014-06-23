@@ -1,0 +1,7 @@
+3. Hukuk Dairesi 2014/3188 E. , 2014/10108 K.
+
+"İçtihat Metni"MAHKEMESİ:SULH HUKUK MAHKEMESİ
+
+Taraflar arasında görülen alacak davasının yapılan muhakemesi sonunda mahalli mahkemece verilen hüküm davalı vekili tarafından temyiz edilmiştir.
+Y A R G I T A Y K A R A R I
+Temyiz isteminin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kâğıtlar okunup gereği düşünüldü:Dosyadaki yazılara, kararın dayandığı delillerle kanuni gerektirici sebeplere ve özellikle delillerin takdirinde bir isabetsizlik görülmemesine göre, sair temyiz itirazları yerinde değildir.HMK. 326. maddesinin 1.fıkrası; "Kanunda yazılı haller dışında, yargılama giderlerinin, aleyhine hüküm verilen taraftan alınmasına karar verilir." hükmünü içermektedir.Buna göre, mahkemece; davanın reddedildiği gözönünde bulundurularak, davalı tarafça bilirkişi gideri olarak yatırılan 964 TL'nin davacı taraftan tahsiline karar verilmemesi usul ve yasaya aykırıdır.Ne var ki, kanuna aykırı olan bu hususun düzeltilmesi yeniden yargılama yapılmasını gerektirmediğinden bu yöne ilişen temyiz itirazlarının kabulü ile hüküm fıkrasının 4.bendinden sonra ayrı bir bend halinde "Davalı tarafça yapılan 964 TL yargılama giderinin davacıdan alınarak davalıya verilmesine” cümlesinin yazılması suretiyle hükmün düzeltilmesine ve düzeltilmiş bu şekliyle ONANMASINA, 0.90 TL bakiye temyiz harcının temyiz edene yükletilmesine, 23.06.2014 günü oybirliğiyle karar verildi.
