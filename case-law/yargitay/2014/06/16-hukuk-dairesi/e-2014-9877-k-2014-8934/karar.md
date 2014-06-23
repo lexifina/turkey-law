@@ -1,0 +1,9 @@
+16. Hukuk Dairesi 2014/9877 E. , 2014/8934 K.
+
+"İçtihat Metni"
+MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi süresinde duruşmalı olarak istenmiştir. Yargıtay duruşması için gerekli tebligat giderlerinin ödenmemesi nedeniyle duruşma isteminin reddine, incelemenin evrak üzerinde yapılmasına karar verildi. İnceleme raporu ve dosyadaki belgeler okundu. GEREĞİ GÖRÜŞÜLDÜ:
+
+Kadastro sırasında ...Köyü çalışma alanında bulunan 2894, 2895 ve 2896 parsel sayılı 6.073,43, 1.189,42 ve 5.980,25 metrekare yüzölçümündeki taşınmazlar... Kadastro Mahkemesinin 1975/439 Esas, 1991/9 sayılı kararı ile gerçek kadastronun, müstakil parseller halinde tespiti yapılmak üzere tutanak ve dosyanın Kadastro Müdürlüğüne gönderilmesi üzerine; kazandırıcı zamanaşımı zilyetliği ve kamulaştırma işleminin yapılmaması nedeniyle 2895 sayılı parsel kanal, 2894 ve 2896 sayılı parseller ise tarla vasfıyla davalılar ... ve ... adına tespit edilmiştir. Davacı Hazine, öncesinde Hazine adına tespit edilen taşınmazlar hakkında ikinci kadastronun geçersiz olduğu ve taşınmazların Hazineye ait yerlerden bulunduğu iddiasına dayanarak dava açmıştır. Mahkemece yapılan yargılama sonunda ikinci kadastrodan söz edilmesinin mümkün bulunmadığı belirtilerek, davanın kısmen kabulüne ve çekişmeli 2896 sayılı parselin tespit gibi davalılar adına, 2894 sayılı parselin ham toprak, 2895 sayılı parselin ise kanal vasfıyla davacı Hazine adına tesciline karar verilmiş; hüküm, davacı Hazine vekili ve davalılar vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, Hazine harçtan muaf olduğundan, davalılar da temyiz karar harcını peşin yatırdıklarından harç alınmasına yer olmadığına, 23.06.2014 gününde oybirliğiyle karar verildi.
