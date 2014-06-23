@@ -1,0 +1,15 @@
+14. Ceza Dairesi 2012/10230 E. , 2014/8563 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Sanık ... için kişiyi hürriyetinden yoksun kılma ve kasten yaralama, sanıklar ... ve ... .... için kişiyi hürriyetinden yoksun kılma
+HÜKÜM : Mahkûmiyet
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Mahkemece, sanık ...'in, mağdurun diğer sanıklar tarafından zorla bindirilip, boş bir araziye götürüldüğü aracı kullandığı oluşa uygun olarak kabul edildiği halde, adı geçen sanığın, diğer sanıkların kişiyi hürriyetinden yoksun kılma suçuna TCK'nın 37/1. maddesi kapsamında fiili birlikte gerçekleştiren fail olarak iştirak ettiği gözetilmeyerek, hakkında aynı Kanunun 39. maddesinin uygulanması ve sanık ... hakkında TCK.nın 86/1 ve 87/3. maddelerine göre tayin olunan 1 yıl 1 ay hapis cezası aynı Kanunun 62. maddesi ile indirilirken, sonuç hapis cezasının 10 ay 25 gün yerine 10 ay 15 gün olarak belirlenmesi suretiyle sanıkların cezalarının noksan tayini aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+Sanık ... hakkında kurulan hükmün incelenmesinde;
+Delillerle iddia ve savunma, duruşma göz önünde tutularak tahlil ve takdir edilmiş sübutu kabul olunan fiilin unsurlarına uygun şekilde tavsif ve tatbikatı yapılmış bulunduğundan, sanık müdafiin yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA,
+Sanıklar ... ve .... hakkında kurulan hükümlerin incelenmesine gelince;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma ve kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya içeriğine göre yerinde görülmeyen sair temyiz itirazlarının reddine,
+Ancak;
+Sanıklar hakkında hapis cezasına mahkûmiyetlerinin kanuni sonucu olarak 5237 sayılı TCK.nun 53/3. maddesine göre 53/1-c madde ve bendinde yer alan kendi alt soyları üzerindeki velâyet, vesayet ve kayyımlık yetkileri ile ilgili hak yoksunluğun koşullu salıvermeye kadar uygulanacağı, alt soyu haricindekiler yönünden ise bu hak yoksunluğunun hapis cezasının infazı tamamlanıncaya kadar devam edeceği gözetilmeden yazılı şekilde karar verilmesi,
+Kanuna aykırı, sanık ... ile sanık ... müdafiin temyiz itirazları bu itibarla yerinde görüldüğünden hükümlerin 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK.nın 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden duruşma yapılmaksızın CMUK.nın 322. maddesinin verdiği yetki uyarınca düzeltilmesi mümkün bulunduğundan, hüküm fıkralarında yer alan 5237 sayılı TCK.nın 53/1-c maddesinin uygulanmasına ilişkin bölümler hükümlerden çıkartılarak yerine “TCK.nın 53/1-c madde ve bendinde yer alan kendi alt soyları üzerindeki velâyet, vesayet ve kayyımlık yetkileri ile ilgili hak yoksunluğunun koşullu salıvermeye kadar; alt soyları haricindekiler yönünden ise bu hak yoksunluğunun hapis cezasının infazı tamamlanıncaya kadar yoksun bırakılmasına” ibaresi eklenmek suretiyle sair yönleri usul ve yasaya uygun olan hükümlerin DÜZELTİLEREK ONANMASINA, 23.06.2014 tarihinde oybirliğiyle karar verildi.
