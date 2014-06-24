@@ -1,0 +1,14 @@
+15. Ceza Dairesi 2012/19717 E. , 2014/12673 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hizmet nedeniyle güveni kötüye kullanma
+HÜKÜM : Mahkûmiyet
+
+Dosya incelenerek gereği düşünüldü;
+Güveni kötüye kullanma suçunun oluşabilmesi için; failin bir malın zilyedi olması,malın iade edilmek veya belirli bir şekilde kullanmak üzere faile rızayla tevdi ve teslim edilmesi, failin kendisine verilen malı,veriliş gayesinin dışında, zilyedi olduğu malda malikmiş gibi satması, rehnetmesi tüketmesi, değiştirmesi veya bozması ve benzeri şekillerde tasarrufta bulunması ya da devir olgusunu inkar etmesi şeklinde, kendisine veya başkasına yarar sağlaması gerekmektedir.
+Sanığın katılan şirkete ait pastanede çalıştığı, şirket borcuna karşılık alacaklı ... Gıda San. Ve Tic. Ltd. Şti.'ne ödemesi için kendisine verilen 4.000 TL parayı ödemeyip, yerine katılan şirket adına imzaya yetkili olmadığı halde şirket adına dört adet senet imzalayıp alacaklı şirkete verdiği, sonrasında 4.000 TL'yi de alarak işten ayrıldığı somut olayda; hizmet nedeniyle güveni kötüye kullanma suçunun oluştuğuna yönelik kabulde bir isabetsizlik görülmemiş, 5237 sayılı TCK'nın 51. maddesinde hapis cezasının ertelenebileceği ancak adli para cezalarının ve seçenek yaptırımların ertelenemeyeceği hükmünün düzenlenmesi karşısında sanık hakkında verilen adli para cezasının ertelenmesine karar verilmesi aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın sair temyiz itirazlarının reddine; ancak;
+1-5237 sayılı TCK’nın 53/4. maddesi gereğince, kısa süreli hapis cezası ertelenen sanık hakkında 5237 sayılı
+aynı Kanunun 53/1. maddesi maddesinde gösterilen hak yoksunluklarına hükmedilemeyeceğinin gözetilmemesi,
+2-Adli emanetin 2009/54 sırasına kayıtlı suçta kullanılan sahte çekin dosyada delil olarak saklanması gerektiği gözetilmeden yazılı şekilde müsaderesine karar verilmesi,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu nedenlerle yerinde görülmüş olduğundan, hükmün 5320 sayılı Kanunun 8/1. maddesi uyarınca uygulanması gereken CMUK'nın 321. maddesi gereğince BOZULMASINA; ancak yeniden duruşma yapılmasını gerektirmeyen bu hususların aynı kanunun 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, hüküm fıkrasından TCK’nın 53. maddesinin uygulanmasına ilişkin bölümün çıkarılması ayrıca hüküm fıkrasından müsadereye ilişkin kısmın çıkartılarak, yerine "Adli emanetin 2009/10218 sırasına kayıtlı suçta kullanılan sahte senetlerin dosyada delil olarak saklanmasına" cümlesi eklenmek suretiylesuretiyle, sair yönleri usul ve kanuna uygun olan hükmün DÜZELTİLEREK ONANMASINA, 24.06.2014 tarihinde oybirliğiyle karar verildi.
