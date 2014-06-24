@@ -1,0 +1,8 @@
+16. Hukuk Dairesi 2014/4456 E. , 2014/9102 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca duruşmalı olarak incelenmesi istenilmekle; duruşma için belli edilen gün ve saatte temyiz eden ... ile aleyhine temyiz istenilen Hazine vekili Avukat ... ve ... vekili Avukat Işıl ...geldiler. Gelenlerin yüzlerine karşı duruşmaya başlandı. Tarafların sözlü açıklamaları dinlendikten sonra duruşmanın bittiği bildirildi. Süresi içinde inceleme raporu ve dosyadaki belgeler okundu. GEREĞİ GÖRÜŞÜLDÜ:
+Davacı ... Mahkemesine verdiği dilekçe ile malik sıfatıyla zilyet olduğu taşınmazının 2/B çalışmaları sırasında orman sınırları içerisinde bırakıldığını öne sürerek bu bölümün orman sınırları dışına çıkarılarak adına tescili istemiyle dava açmıştır. Kadastro Mahkemesince yapılan yargılama sonunda mahkemenin görevsizliğine, dosyanın talep halinde Asliye Hukuk Mahkemesine gönderilmesine karar verilmesi üzerine Asliye Hukuk Mahkemesince yapılan yargılama sonunda davanın reddine karar verilmiş, hüküm davacı vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, Yargıtay duruşması için belirlenen 1100.00 TL vekalet ücretinin davacıdan alınarak duruşmada kendisini vekil ile temsil ettiren davalılara verilmesine,
+temyiz karar harcı peşin yatırıldığından harç alınmasına yer olmadığına, 24.06.2014 gününde oybirliği ile karar verildi.
