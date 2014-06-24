@@ -1,0 +1,19 @@
+3. Hukuk Dairesi 2014/3054 E. , 2014/10180 K.
+
+"İçtihat Metni"MAHKEMESİ : İSTANBUL 5.TÜKETİCİ MAHKEMESİ
+TARİHİ : 19/09/2013
+NUMARASI : 2012/322-2013/979
+
+Taraflar arasında görülen itirazın iptali davasının yapılan muhakemesi sonunda mahalli mahkemece verilen hüküm taraflarca temyiz edilmiştir.
+
+Y A R G I T A Y K A R A R I
+
+Temyiz isteminin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+Davacı vekili dilekçesinde; abone olan davalı aleyhine elektrik bedelinin tahsili amacı ile icra takibi yaptıklarını, davalının da bu takibe itirazda bulunduğunu beyan ederek, itirazın iptali ile %40 inkar tazminatına karar verilmesini talep ve dava etmiştir.
+Davalı savunmasında; elektrik borcunun ait olduğu taşınmazı kendisinin kullanmadığını beyan ederek, davanın reddine karar verilmesini talep etmiştir.
+Mahkemece; Müşteri Hizmetleri Yönetmeliği uyarınca ödemenin zamanında yapılmaması halinde, abonenin elektriğinin kesilmesi gerekirken, Yönetmeliğe uygun işlem yapmayan davacının borcun artmasına neden olduğu, son 3 adet faturadan ve gecikme bedelinden davalının sorumlu olup, geri kalan 7 adet fatura ve bunlara ait gecikme bedelinden ise, davacının müterafik kusuru nedeni ile davalının %20 oranında sorumlu olduğu gerekçesi ile davanın kısmen kabulü ve itirazın kısmen iptali ile takibin 591,29 TL asıl alacak olmak üzere toplam 2.450,02 TL üzerinden asıl alacağa değişen oranlarda avans faizi yürütülmek suretiyle devamına, fazlaya ilişkin talebin ise reddine karar verilmiştir.
+Dava konusu uyuşmazlık, davacı elektrik idaresinin olayda müterafik kusurunun bulunup bulunmadığı ve bu kusurun, davalının ödeyeceği elektrik bedelini ne oranda etkileyeceği noktasında toplanmaktadır.
+09/11/1995 tarihli Elektrik Tarifeleri Yönetmeliği ve 01/03/2003 tarihli Elektrik Piyasası Müşteri Hizmetleri Yönetmeliğinin ilgili hükümleri gereğince zamanında ödenmeyen faturalardan dolayı elektriğin kesilmesinin amir hüküm olduğu anlaşılmaktadır.
+Oysa, davacının uzunca bir süre elektrik tüketim bedeline esas faturaların ödenmemesine rağmen yönetmelik gereği elektrik kesmemesi davacı açısından müterafik kusur teşkil etse de bu kusur tüketilen enerji bedelinin aslından davalının beraatini gerektirmeyeceği gibi, tüketim bedeli olan ana borçtan hukuki sorumluluğunu da ortadan kaldırmaz. Olsa olsa davalının (normal tüketim bedeli dışında) gecikme zammı ve işleyecek yasal faizden sorumluluğunu ortadan kaldırır. Aksine düşünce, davalının sebepsiz zenginleşmesine yol açar ki, bu da usul ekonomisi ilkesine aykırılık teşkil eder. Mahkemeler bir davadan başka bir dava üreten kurumlar olmadığı gibi, hukuki uyuşmazlıkları nihai olarak sona erdiren yargı mercileridir.
+Hal böyle olunca; mahkemece yapılacak iş; dosyanın yeniden bilirkişiye tevdi ile dava konusu alacak döneminde yürürlükte bulunan Elektrik Tarifelerinin ilgili maddeleri uyarınca; davalının normal tüketim bedelinin aslından (ana borçtan) her halükarda sorumlu olduğu gözetilerek, Yönetmelik gereğince elektriğin kesilmesi gereken tarihin belirlenmesi bu tarihe kadar olan borcun tamamının hesap edilmesi, bu tarihten sonraki dönem için ise, davacının elektriği kesmemesinin müterafik kusur teşkil edeceği ve bununda, ancak, davalı için gecikme zammı ve faizden indirim sağlayacağı nazara alınarak, öncelikle olayda davacı idarenin müterafik kusur oranı ve ardından da sorumlu olacağı bedel konusunda, bilirkişiden rapor alınmak suretiyle bir karar verilmesi gerekirken, aksine düşüncelerle yazılı şekilde hüküm tesisi doğru görülmemiş, bozmayı gerektirmiştir.
+Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA ve peşin alınan temyiz harcının istek halinde temyiz edene iadesine, 24.06.2014 tarihinde oybirliğiyle karar verildi.
