@@ -1,0 +1,9 @@
+(Kapatılan) 18. Hukuk Dairesi 2014/8705 E. , 2014/11283 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Dava dilekçesinde, kamulaştırmasız el atma nedenine dayalı olarak taşınmaz bedelinin faiz ve masraflarla birlikte davalı taraftan tahsili istenilmiştir. Mahkemece davanın kabulüne karar verilmiş, hüküm davalı vekili tarafından temyiz edilmiştir.
+Y A R G I T A Y K A R A R I
+1-Kamulaştırma evrakının taşınmazın tüm maliklerine tebliğ için notere verilip verilmediğinin davalı idareden sorularak, notere verilmiş ise veriliş tarihi ile tebliğ tarihinin ve bununla ilgili tüm bilgi ve belgelerin ilgili noterlikten ve idareden,
+2-Değerlendirme tarihi olan 13.08.2012 tarihi itibariyle dava konusu taşınmazın imar planı içinde olup olmadığının, imar planı içinde ise ilk olarak imara alınış tarihi, ölçeği ve türü (nazım-uygulama), bu tarih itibariyle belediye veya mücavir alan sınırları içinde olup olmadığının, taşınmaz belediye nazım imar planı içinde ise Yargıtay İçtihadı Birleştirme Büyük Genel Kurulunun 17.04.1998 gün ve 1996/3-1998/1 sayılı kararı uyarınca (nazım imar planı içinde bulunan ancak, belediye hizmetlerinden yararlanmayan ve meskûn yerler arasında yer almayan bir taşınmazın arsa olarak değerlendirilebilmesi için) bu plan içine alındığı tarih ve plandaki konumu, hangi amaçla plan kapsamına alındığı, belediye ve diğer altyapı hizmetlerinden (yol, su, elektrik, çöp toplama, kanalizasyon, aydınlatma gibi) yararlanma durumunun, etrafının meskûn bulunup bulunmadığının, yerleşim merkezine uzaklığının, beldenin gelişme yönünde olup olmadığının ilgili belediye başkanlığından,
+Sorularak alınacak cevap yazıları ile belgelerin dosyaya konulmasından sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 24.06.2014 gününde oybirliğiyle karar verildi.
