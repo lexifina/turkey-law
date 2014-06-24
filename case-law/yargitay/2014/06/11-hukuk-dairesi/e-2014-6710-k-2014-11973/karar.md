@@ -1,0 +1,12 @@
+11. Hukuk Dairesi 2014/6710 E. , 2014/11973 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :TİCARET MAHKEMESİ
+
+Taraflar arasında görülen davada Asliye Ticaret Mahkemesi’nce bozmaya uyularak verilen 31/12/2013 tarih ve 2013/272-2013/308 sayılı kararın Yargıtayca incelenmesi davacı vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, davalı tarafça müvekkili aleyhine haksız rekabetin tespiti ve men'i talebiyle açılan dava sonunda, müvekkiline ait Büyümix marka ürününün içine konulduğu küçük renkli küp tabir edilen kapların davalıya ait Danino marka ürününe karşı TTK. 56/b-5 maddesi uyarınca haksız rekabet teşkil ettiğinden haksız rekabetin men'ine ve bu kapların kullanılmasının önlenmesine karar verildiğini, bu karara konu ürün kaplarının kullanımına müvekkili şirket tarafından son verildiğini, anılan kararın davalı tarafça icra takibine konu edilmiş olması sebebiyle müvekkili şirketin, piyasada satışa arz edilmiş olan ve davalı ... ile haksız rekabet oluşturmayan ürünlerinin toplatılması tehlikesi ile karşı karşıya kalındığını ileri sürerek, haksız rekabete konu ürün kaplarının hali hazırda müvekkili şirket tarafından kullanılmadığının tespitine karar verilmesini talep etmiştir.
+Mahkemece, Dairemizin bozma ilamına uyularak yapılan yargılama neticesinde, davacı tarafça....Asliye Ticaret Mahkemesi'nin 2006/674 esas, 2009/885 Karar sayılı ve 08/12/2009 tarihli kararın 2. maddesindeki haksız rekabete konu teşkil eden kapların kullanılmadığının tespiti talep edilmişse de, HMK'nın 106. maddesi çercevesinde davacının tespit davası açmakta hukuki yararının bulunmadığı gerekçesiyle, davanın reddine karar verilmiştir.
+Kararı, davacı vekili temyiz etmiştir.
+Dosyadaki yazılara, mahkemece uyulan bozma kararı gereğince hüküm verilmiş olmasına ve delillerin takdirinde bir isabetsizlik bulunmamasına göre, davacı vekilinin bütün temyiz itirazları yerinde değildir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacı vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı bakiye 0,90 TL temyiz ilam harcının temyiz edenden alınmasına, 24.06.2014 tarihinde oybirliğiyle karar verildi.
