@@ -1,0 +1,19 @@
+7. Hukuk Dairesi 2014/58 E. , 2014/14326 K.
+
+"İçtihat Metni"Mahkemesi : Antalya 4. İş Mahkemesi
+Tarihi : 16/09/2013
+Numarası : 2009/873-2013/410
+
+Taraflar arasındaki alacak davasının yapılan yargılaması sonunda; hüküm duruşmalı olarak A.. T... vekilince istenmiş, HUMK'nun 435.maddesi gereğince duruşma isteğinin süreden reddine ve incelemenin evrak üzerinde yapılmasına karar verildikten sonra davacı A.. T.. ve davalı M.. M.., N.. K.., A.. K.., M.. Petrol Ürünleri Paz. İnş. Tic. Ltd. Şti.'nin temyiz isteklerinin süresinde olduğu anlaşıldıktan sonra dosya incelendi, gereği konuşulup düşünüldü:
+1-Davalı A.. K.. temyizi yönünden;
+Davalı vekili temyiz yoluna başvurduktan sonra vekaletnamesindeki yetkisine dayanak temyiz isteminden vazgeçmiş olduğundan temyiz dilekçesinin feragattan REDDİNE, karar verilmelidir.
+2- Davacı, eski çalışan F.. E..’in zimmetine para geçirdiğini ve bu işlemi yaparken de diğer davalılar ile birlikte hareket ettiğinden oluşan kurum zararının davalılardan müşterek ve müteselsilen tahsiline karar verilmesini talep etmiştir.
+Davalı M.. Petrol vekili, müvekkil yetkilisi A.. Y.. hakkında takipsizlik kararı verildiğini, bu karara itiraz üzerine Manavgat Ağır Ceza Mahkemesinin 28.07.2009 tarihli kararı ile itirazın reddedildiğini ve takipsizlik kararının kesinleştiğini, bu nedenle tek taraflı olarak düzenlenen banka teftiş raporuna dayanılarak açılan bu dava yersiz olduğunu belirtmiştir.
+Davalılar, Feyzan ve S.. E.. vekili ise, talep edilen miktarın son derece yüksek olduğunu belirterek davanın reddini talep etmiştir.
+Diğer davalılar vekilleri ise, müvekkilleri hakkında ceza soruşturması sonucu takipsizlik verildiğini, ve dava konusu edilen olayla ilgili olarak sorumluluklarının olmadığını belirterek davanın reddini talep etmişlerdir.
+Mahkemece yapılan yargılamada 4 kez bilirkişi aldırılmış ve 29.05.2013 tarihli rapor hüküm kurmaya elverişli olarak kabul edilmiş ve buna göre banka zararından davalılar F.. E.. ve S.. E..’in müşterek müteselsil sorumlu oldukları, diğer davalıların zararın oluşumuna doğrudan ve dolayısıyla katılmadıkları belirtilerek davanın Feyzan ve S.. E.. hakkında kabulüne, diğer davalılar yönünden ise reddine karar verilmiştir.
+Dava, davalıların banka çalışanı F.. E.. ile birlikte müşteri hesaplarından bankacılık mevzuatına aykırı işlemlerle zimmete para geçirmek ve haksız menfaat temin etmek suretiyle oluşan banka zararının tazmini davasıdır.
+Olayla ilgili olarak ceza yargılaması da yapılmış davalılardan Feyzan ve S.. E..’in mahkumiyetine karar verilmiş olup karar kesinleşmiştir. Bir kısım davalılar hakkında da takipsizlik kararı verilmiştir.
+Banka zararının miktar olarak tespiti ve sorumluların belirlenmesi için birden fazla rapor alınmıştır. Ancak aldırılan raporların hiçbirinde davalıların yapmış oldukları işlemlerde hesaplarına kendi isimleri üzerinden para yatırılıp yatırılmadığı araştırılmamıştır. Bu nedenle mahkemece yapılacak iş tekrar alanında uzman bir heyetten rapor aldırılmak suretiyle davalıların hesabına paranın nasıl yattığını tespit etmek ve eğer bu kişilerin hesabına kendileri para yatırmış ise sorumlu olduklarının tespitine, eğer başka bir hesaptan havale yapılmışsa şimdiki gibi karar verilmesi gerekmektedir.
+Kabule göre ise, dava konusu alacak hakkında en yüksek mevduat faizine karar verilmesi gerekirken yasal faize karar verilmesi ve her bir davalı için dava sebebi ortak olup hepsi için tek bir vekalet ücretine hükmedilmesi gerekirken ayrı ayrı vekalet ücretine hükmedilmesi hatalıdır.
+SONUÇ: Temyiz olunan kararın yukarıda yazılı nedenle BOZULMASINA, bozma nedenine göre davalıların temyiz itirazlarının incelenmesine yer olmadığına, peşin alınan temyiz harcının istek halinde taraflara iadesine, davalı A.. K..'ın temyiz dilekçesinin feragattan REDDİNE, 24.06.2014 gününde oybirliği ile karar verildi.
