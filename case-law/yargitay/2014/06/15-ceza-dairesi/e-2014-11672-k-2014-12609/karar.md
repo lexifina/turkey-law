@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2014/11672 E. , 2014/12609 K.
+
+"İçtihat Metni"Tebliğname No : KYB - 2014/147046
+
+Hakaret, mala zarar verme ve tehdit suçundan sanık M.. B..’ın, 5237 sayılı Türk Ceza Kanunu’nun 125/1, 62, 151/1, 152/2-a, 62, 106/1 ve 62. maddeleri gereğince 2 ay 15 gün hapis, 1 yıl 8 ay hapis ve 5 ay hapis cezası ile cezalandırılmasına dair Samsun 1. Asliye Ceza Mahkemesinin 10/12/2013 tarihli ve 2013/758 esas, 2013/924 sayılı karar aleyhine Yüksek Adalet Bakanlığınca verilen 15/04/2014 gün ve 2014/7499/26220 sayılı kanun yararına bozma talebine dayanılarak dava dosyası Yargıtay Cumhuriyet Başsavcılığının 29/04/2014 gün ve 2014/147046 sayılı tebliğnamesiyle dairemize gönderilmekle okundu.
+Kanun yararına bozma isteyen tebliğnamede;
+Dosya kapsamına göre; sanık M.. B.. ile müşteki M..B..’ın baba-oğul oldukları, 5237 sayılı Türk Ceza Kanunu’nun 167/1-b. maddesi uyarınca mala zarar verme suçunun üstsoyun zararına olarak işlenmesi hâlinde, ilgili akraba hakkında cezaya hükmolunmayacağının belirtilmesi karşısında sanık hakkında ceza verilmesine yer olmadığına dair karar verilmesi gerekirken, yazılı şekilde mahkûmiyet kararı verilmesinde isabet görülmediğinden 5271 Sayılı CMK'nın 309. maddesi uyarınca anılan kararın bozulması lüzumu kanun yararına bozma talebine dayanılarak ihbar olunmuştur.
+GEREĞİ DÜŞÜNÜLDÜ:
+Kanun yararına bozmaya atfen düzenlenen ihbarnamedeki düşünce yerinde görüldüğünden Samsun 1. Asliye Ceza Mahkemesi'nin 10/12/2013 tarih 2013/758 esas, 2013/924 karar sayılı hükmünün 5271 sayılı CMK'nın 309. maddesinin 4. fıkrasının “d” bendi gereğince BOZULMASINA, bozma nedenine göre, 5237 Sayılı TCK'nın 167/1-b maddesi ve CMK'nın 223/4-b maddeleri gereğince hükümlü hakkında cezaya hükmolunmamasına ve bu nedenle verilen cezanın KALDIRILMASINA, 24/06/2014 tarihinde oy birliğiyle karar verildi.
