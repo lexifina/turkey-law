@@ -1,0 +1,12 @@
+12. Hukuk Dairesi 2014/13772 E. , 2014/18371 K.
+
+"İçtihat Metni"MAHKEMESİ : Konya 2. İcra Hukuk Mahkemesi
+TARİHİ : 27/03/2014
+NUMARASI : 2013/1464-2014/390
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki borçlu tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+Alacaklı tarafından kambiyo senetlerine özgü haciz yolu ile başlatılan icra takibine karşı borçlunun icra mahkemesine başvurarak borca ve imzaya itiraz ettiği, mahkemece, 2 haftalık kesin süre içinde delil avansının yatırılmasına ilişkin tebligat yapıldığı halde borçlu tarafından anılan avansın süresinde yatırılmadığından bahisle istemin reddine karar verildiği anlaşılmıştır.
+İİK'nun 170. maddesinin üçüncü fıkrasının ilk cümlesine göre; "İcra mahkemesi 68/a maddesinin dördüncü fıkrasına göre yapacağı inceleme sonunda, inkar edilen imzanın borçluya ait olmadığına kanaat getirirse itirazın kabulüne karar verir." Senetteki imzanın borçluya ait olduğunu ispat külfeti senet elinde olup, takibe başlayan ve imzanın borçluya ait olduğunu iddia eden alacaklıya aittir (HGK'nun 26.04.2006 tarih, 2006/12-259 E, 2006/231 K. sayılı kararı). Bu nedenle yukarıda açıklanan şekilde borçluya delil avansını yatırması ve emsal imza örneklerinin bulunduğu yerleri bildirmesi için süre verilmek suretiyle sonuca gidilemez.
+Somut olayda, mahkemece, itiraz eden borçluya delil avansını yatırması için 2 haftalık kesin süre verilmiş, süresinde avansın yatırılmadığı gerekçesiyle ispatlanamayan davanın reddine karar verildiği görülmüştür.
+Mahkemece, ispat yükünün alacaklıda olduğu göz önünde bulundurularak, öncelikle imzanın borçluya ait olduğu yönünde alacaklının elindeki deliller sorulup HMK'nun 324. maddesi kapsamında delil avansının yatırılması yönünde işlem yapıldıktan ve borçlunun da göstereceği deliller varsa aynı yöntemle toplandıktan sonra İİK'nun 170. maddesi uyarınca imza incelemesi yapılarak sonucuna göre karar verilmesi gerekirken yazılı gerekçe ile itirazın reddi yönünde hüküm tesisi isabetsizdir.
+SONUÇ :Borçlunun temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK'nun 428. maddeleri uyarınca (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 24.06.2014 gününde oybirliğiyle karar verildi.
