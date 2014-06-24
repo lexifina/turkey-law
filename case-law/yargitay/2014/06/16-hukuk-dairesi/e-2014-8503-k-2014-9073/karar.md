@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2014/8503 E. , 2014/9073 K.
+
+"İçtihat Metni"MAHKEMESİ :SULH HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+1- Dava konusu 126 ada 117 parsel sayılı taşınmazın kesinleşme durumunu da belirtecek şekilde kadastro tutanağının onaylı örneği ile varsa tespitin dayanağı olan belgelerin, tespiti kesinleşmiş ise kadastro sonucu oluşan tapu kaydının, davalı ise düzenlenecek dosya inceleme tutanağının, hükmen kesinleşmiş ise mahkeme ilamının onaylı örneğinin,
+2- Çekişmeli 126 ada 117 parsel sayılı taşınmaza komşu ... Köyü kadastro çalışma alanında bulunan 126 ada 115, 116, 118, 119, 120, 121, 122, 123, 124, 125, 126 ve 127 parsel sayılı taşınmazlar ile İnebey Köyü kadastro çalışma alanında bulunan 148 ada 4, 5, 8, 9, 12 ve 13 parsel sayılı taşınmazların kesinleşme durumlarını da belirtecek şekilde kadastro tutanaklarının onaylı örnekleri ile tespitlerin dayanağı olan belgelerin, tespitleri kesinleşmiş ise kadastro sonucu oluşan tapu kayıtlarının, davalı iseler düzenlenecek dosya inceleme tutanaklarının, hükmen kesinleşmiş iseler mahkeme ilamlarının onaylı örneklerinin getirtilerek dosyaya konulması, bundan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 24.06.2014 gününde oybirliğiyle karar verildi.
