@@ -1,0 +1,7 @@
+4. Hukuk Dairesi 2013/15188 E. , 2014/10422 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalı ...... vd aleyhine 26/06/2011 gününde verilen dilekçe ile el konulan paranın iadesi istenmesi üzerine yapılan yargılama sonunda; Mahkemece davalı ...... yönünden husumet yokluğu nedeniyle davanın reddine, davalı ... yönünden reddine dair verilen 16/10/2012 günlü kararın Yargıtay’da duruşmalı olarak incelenmesi davacı vekili tarafından süresi içinde istenilmekle, daha önceden belirlenen 24/06/2014 duruşma günü için yapılan tebligat üzerine temyiz eden davacı vekilleri Avukat ... ve Avukat ... ile karşı taraf davalılardan hazine vekili Avukat Sema Selçuk geldiler, diğer davalı adına gelen olmadı. Açık duruşmaya başlandı. Süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten ve hazır bulunanların sözlü açıklamaları dinlendikten sonra taraflara duruşmanın bittiği bildirildi. Dosyanın görüşülmesine geçildi. Tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği düşünüldü.
+
+Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre yerinde bulunmayan bütün temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA ve davalı hazine yararına takdir olunan 1.100,00 TL duruşma avukatlık ücreti ile aşağıda yazılı onama harcının temyiz eden davacıya yükletilmesine 24/06/2014 gününde oybirliğiyle karar verildi.
