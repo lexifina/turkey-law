@@ -1,0 +1,8 @@
+13. Ceza Dairesi 2014/21098 E. , 2014/22304 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Sanık ...’ın yokluğunda verilen 17.06.2004 tarihli kararın, savunması sırasında bildirdiği “... Mah. ... sokak No: 12 ...” adresinde hazır bulunan birlikte sakin annesi ...’a 09.09.2004 tarihinde tebliğ edildiğinin ancak muhatap yerine tebliği alan şahıs ile muhatabın birlikte sakin olup olmadıkları ve muhatabın adreste bulunmama sebebi araştırılmadan tebliğ edildiğinin anlaşılması karşısında; 7201 sayılı Yasanın 16 ve 20. maddelerine aykırı tebligatın geçersiz olduğu, bu nedenle anılan kararın kesinleşmediğinden sanık müdafiinin temyiz dilekçesinin anılan karara yönelik olduğu kabul edilerek, sanık ...’ın hakkında verilen 17.06.2004 tarihli karara ilişkin olarak; diğer taraftan sanık ...’nın yokluğunda verilen 06.07.2006 tarihli kararın, savunması sırasında bildirdiği “...Mah.... sokak No: 29 ...” adresine tebliğ edilmeden, sanık müdafiinin temyiz dilekçesinde sanığın adresi olarak bildirdiği “... Mahallesi ... sok No: 18 ...” adresinde yapılan tebligatın bila tebliğ iadesi üzerine, aynı adrese 7201 sayılı Yasanın 35. maddesi gereğince yapılan tebliğ işleminin geçersiz olduğu, bu nedenle anılan kararın kesinleşmediğinden sanık müdafiinin temyiz dilekçesinin anılan karara yönelik olduğu kabul edilerek, Sanık ...’nın hakkında verilen 06.07.2006 tarihli karara ilişkin olarak ek tebliğname düzenlendikten sonra incelenmek üzere Dairemize gönderilmesi için dosyanın Yargıtay Cumhuriyet Başsavcılığına İADESİNE, 24.06.2014 tarihinde oybirliğiyle karar verildi.
