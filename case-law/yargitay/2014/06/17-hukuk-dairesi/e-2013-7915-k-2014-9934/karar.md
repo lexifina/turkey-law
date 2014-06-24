@@ -1,0 +1,7 @@
+17. Hukuk Dairesi 2013/7915 E. , 2014/9934 K.
+
+"İçtihat Metni"
+
+-K A R A R-
+
+Nisbi harca tabi davalarda, hükmü temyiz eden davalının ilam harcının 1/4'nü peşin olarak yatırması gerekir (10.5.1965 gün ve 1/1 sayılı İçtihatı Birleştirme Kararı) temyiz eden davalının peşin temyiz harcını eksik yatırdığı anlaşılmaktadır. Bu durumda davalıya eksik harcı ikmal etmesi için HUMK.'nun 434. maddesi uyarınca mehil verilmesi, süresi içinde harcın ikmal edildiğinde dosyanın temyiz incelemesi yapılmak üzere gönderilmesi, süresi içinde harcı yatırılmadığı takdirde kararın temyiz edilmemiş sayılmasına karar verilmesi için dosyanın mahkemesine GERİ ÇEVRİLMESİNE 24.06.2014 tarihinde oybirliğiyle karar verildi.
