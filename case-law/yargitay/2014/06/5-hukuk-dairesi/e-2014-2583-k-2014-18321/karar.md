@@ -1,0 +1,15 @@
+5. Hukuk Dairesi 2014/2583 E. , 2014/18321 K.
+
+"İçtihat Metni"MAHKEMESİ : Yalova 3. Asliye Hukuk Mahkemesi
+TARİHİ : 09/10/2013
+NUMARASI : 2013/85-2013/63
+
+Taraflar arasındaki 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın yol olarak tapudan terkini davasının kabulüne dair verilen yukarıda tarih ve numaraları yazılı hükmün Yargıtayca incelenmesi davacı idare ve Z.. Y.. vd. vekillerince verilen dilekçelerle istenilmiş, davalı Z.. Y.. vd. vekili de temyiz dilekçesinde duruşma isteminde bulunmuş olmakla, duruşma için belirlenen 24.06.2014 günü temyiz eden davacı idare ve davalı Z.. Y.. vd. vekillerinin yüzlerine karşı duruşmaya başlanarak, davacı idare ve davalı Z.. Y.. vd. vekillerinin sözlü açıklamaları dinlendikten ve dosyadaki kağıtlar okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü.
+- K A R A R -
+Dava, 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın yol olarak tapudan terkini istemine ilişkindir.
+Mahkemece, davanın kabulüne karar verilmiş; hüküm, davacı idare ve davalı Z.. Y.. vd. vekillerince temyiz edilmiştir.
+Bilirkişi incelemesi yaptırılmıştır. Alınan rapor geçersizdir. Şöyle ki;
+Bir taşınmazın belediye imar planı içinde olması, olmadığı takdirde belediye veya mücavir alan sınırları içerisinde bulunmakla birlikte belediye hizmetlerinden yararlanması ve etrafının meskun olması halinde arsa olarak kabul edilmesi gerekir.
+Dosyada bulanan kanıt ve belgeler, Çiftlikköy Belediye Başkanlığı’nın yazıları ve taşınmazın bilirkişi kurulu raporunda yazılı özellikleri dikkate alındığında, dava konusu taşınmazın arsa olarak kabulü ile Kamulaştırma Kanununun 11/1-g maddesi uyarınca emsal karşılaştırması yapılmak suretiyle değer biçilmesi gerektiği düşünülerek; taraflara dava konusu taşınmaza yakın bölgelerden ve yakın zaman içinde satışı yapılan benzer yüzölçümlü satışları bildirmeleri için imkan tanınması, lüzumu halinde re’sen emsal celbi yoluna gidilmesi ve bu emsallere göre değer biçilmesi; üzerindeki ağaçlara ise değerlendirme tarihi olan 2011 yılı Çiftlikköy Gıda, Tarım ve Hayvancılık İlçe Müdürlüğü resmi verilerine göre maktuen değer biçilmesi için yeniden oluşturulacak bilirkişi kuruluyla keşif yapılarak sonucuna göre karar verilmesi gerekirken, taşınmazı arazi olarak nitelendirip net gelirine göre değer belirleyen rapora itibar edilerek hüküm kurulması,
+Doğru görülmemiştir.
+Davacı idare ve davalı Z.. Y.. vd. vekillerinin temyiz itirazları yerinde olduğundan hükmün açıklanan nedenle HUMK’nun 428.maddesi gereğince BOZULMASINA, davalı Z.. Y.. vd.'den peşin alınan temyiz harcının istenildiğinde iadesine, temyize başvurma harcının Hazineye irad kaydedilmesine, temyiz eden taraflar yararına yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi uyarınca takdir olunan 1.100,00-TL. vekalet ücretinin karşılıklı olarak karşı tarafa yükletilmesine, 24.06.2014 gününde oybirliğiyle karar verildi.
