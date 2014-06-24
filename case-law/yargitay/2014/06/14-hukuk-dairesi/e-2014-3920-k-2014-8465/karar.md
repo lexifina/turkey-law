@@ -1,0 +1,7 @@
+14. Hukuk Dairesi 2014/3920 E. , 2014/8465 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı vekili tarafından, davalı aleyhine 09.03.2007 gününde verilen dilekçe ile inanç sözleşmesine dayalı tapu iptali ve tescil ikinci kademede tazminat; birleştirilen davada ise davacı ... vekili tarafından 01.06.2010 günlü dilekçe ile davalı ... ... aleyhine tazminat istenmesi üzerine yapılan muhakeme sonunda; asıl ve birleştirilen davaların reddine dair verilen 17.12.2013 günlü hükmün Yargıtayca, duruşmalı olarak incelenmesi davacı ... vekili tarafından istenilmekle, tayin olunan 24.06.2014 günü için yapılan tebligat üzerine temyiz eden davacı vekili Av. ... ile karşı taraf davalılar vekili Av. ... geldi. Açık duruşmaya başlandı. Süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra gelen tarafların sözlü açıklamaları dinlendi. Duruşmanın bittiği bildirildi. İş karara bırakıldı. Bilahare dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü.
+K A R A R
+Mahkemece, Dairemizin bozma ilamı doğrultusunda araştırma ve inceleme yapılarak verilmiş olan karar usul ve yasaya uygun bulunduğundan yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA, 1100 TL Yargıtay duruşma vekalet ücretinin davacı ...'den alınarak davalılara verilmesine aşağıda yazılı onama harcının temyiz edene yükletilmesine, 24.06.2014 tarihinde oybirliği ile karar verildi.
