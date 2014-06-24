@@ -1,0 +1,5 @@
+17. Hukuk Dairesi 2014/3955 E. , 2014/9849 K.
+
+"İçtihat Metni"Davacılar ile davalı .... aralarındaki dava hakkındaverilen 3.4.2012 gün ve 2009/781 Esas 2012/51 sayılı hüküm Dairemizin 31/10/2013 gün, 2013/13354 Esas ve 2013/14631 sayılı Kararı ile onanmasına karar verilmişti. Süresi içinde davacı ... AŞ. ve davalı .... vekilleri tarafından kararın düzeltilmesi istenilmiş olmakla, dosya incelendi, gereği düşünüldü:
+- K A R A R -
+Dosya içeriğine, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre 6100 Sayılı HMK.nin geçici 3.maddesinin 2.fıkrası delaletiyle 1086 Sayılı HUMK.nin 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteğinin REDDİNE, aynı Yasanın 442. maddesi uyarınca 228,00'şer TL para cezasının davacı ... AŞ. ve davalı ....'den alınarak Hazineye gelir kaydettirilmesine ve aşağıda dökümü yazılı 1,95 TL kalan red harcının karar düzeltme isteyen davacı ... AŞ'den alınmasına, aşağıda dökümü yazılı 52,40 TL peşin harcın karar düzeltme harcına mahsubuna 24.6.2014 tarihinde oybirliğiyle karar verildi.
