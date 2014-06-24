@@ -1,0 +1,8 @@
+2. Ceza Dairesi 2014/7330 E. , 2014/17972 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Elektrik enerjisi hırsızlığı
+HÜKÜM : Beraat
+
+Dosya incelenerek gereği düşünüldü;
+Sanığa yüklenen elektrik enerjisi hırsızlığı suçunun gerektirdiği cezanın miktar ve nev'i itibariyle tabi olduğu 765 sayılı TCK.nun 102/4. ve 104/2. maddelerine göre hesaplanan 7 yıl 6 aylık zamanaşımı süresinin, suç tarihi ve hüküm tarihi arasında gerçekleştiği gözetilmeden, sanık hakkındaki davanın zamanaşımı nedeniyle düşürülmesine karar verilmesi yerine yazılı şekilde hüküm kurulması yasaya aykırı olup, katılan vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden hükmün bu nedenle BOZULMASINA, ancak, bu aykırılığın 1412 sayılı CMUK.nun 322. maddesine göre düzeltilmesi mümkün bulunduğundan sanık hakkındaki kamu davasının 5271 sayılı CMK.nun 223/8. maddesi uyarınca zamanaşımı nedeniyle istem gibi DÜŞÜRÜLMESİNE, 24.06.2014 gününde oybirliğiyle karar verildi.
