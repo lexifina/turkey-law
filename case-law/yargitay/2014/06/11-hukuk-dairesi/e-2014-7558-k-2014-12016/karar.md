@@ -1,0 +1,14 @@
+11. Hukuk Dairesi 2014/7558 E. , 2014/12016 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :FİKRİ VE SINAÎ HAKLAR HUKUK MAHKEMESİ
+
+Taraflar arasında görülen davada ... Fikri ve Sınaî Haklar Hukuk Mahkemesi’nce verilen 18/04/2013 gün ve 2011/308-2013/208 sayılı kararı onayan Daire’nin 03.03.2014 gün ve 2014/14256 - 2014/4010 sayılı kararı aleyhinde davalı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği görüşülüp düşünüldü:
+Davacı vekili, davalı adına 24, 25 ve 26. sınıflarda tescilli .... ibareli markanın tescil edildiği 25. sınıftaki bir kısım emtia yönünden hiç kullanılmadığını ileri sürerek, 25. sınıftaki ''Ayak giysileri: Ayakkabılar, çizmeler, botlar, terlikler, patikler ve bunların parçaları, spor ayakkabıları ve bunların çivileri, ayakkabı parçaları yani pençeler, topuklar, konçlar, sayalar... Başlıklar, şapkalar, bereler, kepler, kasketler... Bebekler için bu sınıfa dahil özel eşyalar: Bebekler için tekstilden bezler, bebekler için tekstilden kundak bezleri, zıbınlar, naylon donlar, mama önlükleri (kağıt mama önlükleri hariç), kravatlar, papyonlar, fularlar, şallar, başörtüleri, pareolar, geçme elbise yakaları, bandanalar, manşonlar, kol bantları, baş bantları, bileklikler...'' emtiaları yönünden, 556 sayılı KHK.'nin 14 ve 42/1-c maddeleri uyarınca kullanmama nedeniyle kısmen hükümsüzlüğüne, sicilden terkinine karar verilmesini talep ve dava etmiştir.
+Davalı vekili, davanın reddini istemiştir.
+Mahkemece, toplanan kanıtlara göre, haklı nedenlere dayandığını usulünce ispat edemediği, davalının delil olarak süresi geçtikten sonra dosyaya sunduğu markanın kullanımına ilişkin katalog, ürün, fatura, tanıtım malzemelerinin dikkate alınmadığı, 556 sayılı KHK'nın 14. ve 42/1-c maddeleri uyarınca hükümsüzlük şartlarının oluştuğu gerekçesiyle davanın kabulüne dair tesis edilen karar, davalı vekilinin temyizi üzerine, Dairemizce onanmıştır.
+Davalı vekili, karar düzeltme isteminde bulunmuştur.
+Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre, davalı vekilinin HUMK’nın 440. maddesinde sayılan hallerden hiçbirisini ihtiva etmeyen karar düzeltme isteğinin reddi gerekir.
+
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davalı vekilinin karar düzeltme isteğinin HUMK’nın 442. maddesi gereğince REDDİNE, alınması gereken 52,40 TL karar düzeltme harcı peşin ödenmiş olduğundan yeniden alınmasına yer olmadığına, 3506 sayılı Yasa ile değiştirilen HUMK'nın 442/3. maddesi hükmü uyarınca, takdiren 228,00 TL para cezasının karar düzeltilmesini isteyenden alınarak Hazine’ye gelir kaydedilmesine, 24.06.2014 tarihinde oybirliğiyle karar verildi.
