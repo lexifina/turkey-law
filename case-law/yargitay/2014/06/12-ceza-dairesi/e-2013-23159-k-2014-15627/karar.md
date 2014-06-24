@@ -1,0 +1,13 @@
+12. Ceza Dairesi 2013/23159 E. , 2014/15627 K.
+
+"İçtihat Metni"Tebliğname No : 12 - 2013/217409
+Mahkemesi : Ankara 3. Asliye Ceza Mahkemesi
+Tarihi : 08.05.2013
+Numarası : 2012/1241-2013/308
+Suç : Taksirle öldürme
+
+Taksirle öldürme suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii ve katılanlar vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafinin kusura ve TCK'nın 22/6. maddesinin uygulanması gerektiğine, katılanlar vekilinin ise bilinçli taksir hükümlerinin uygulanması gerektiğine ilişkin sair temyiz itirazlarının reddine, ancak;
+1-Taksirli suçlar açısından temel cezanın belirlenmesinde TCK’nın 61/1 ve 22/4. maddelerinde yer alan ölçütlerden olan suçun işleniş biçimi, failin taksire dayalı kusurunun yoğunluğu, meydana gelen zararın ağırlığı ve maddede öngörülen cezanın alt sınırı nazara alınmak suretiyle TCK’nın 3/1. maddesi uyarınca işlenen fiilin ağırlığıyla orantılı olacak şekilde maddede öngörülen alt ve üst sınırlar arasında hakkaniyete uygun bir cezaya hükmolunması gerekirken, olay gecesi, sanığın idaresindeki 1985 model otomobili ile meskun mahalde, iniş eğimli çift yönlü sokağın seyir yönüne göre sol tarafındaki evinin önüne park ettiği aracından indikten kısa bir süre sonra aracının hareket ettiğini farketmesi üzerine, durmasına engel olamadığı, aracın ivme kazanarak kendiliğinden seyrine devam edip ön ilerisinde aynı yönde yürümekte olan yayaya çarparak yaklaşık 10 metre sürükledikten sonra sol tarafta park halinde bulunan başka bir araca çarparak, durabilmesi şeklinde gerçekleşen olayda, el fren sisteminin sağlıklı ve normlara uygun şekilde çalışmadığı tespit edilen, bu şekilde trafiğe çıkması salih olmayan ve muayene tarihi iki yıl kadar geçmiş aracın kontrol ve bakımlarını önceden yapmayan, eğimli yolda aracı güvenli şekilde park etmeyip sonrasında da gerekli önlemleri almayan ve böylece asli kusurlu olarak bir kişinin ölümüne sebep olan sanık hakkında alt sınırdan uzaklaşılarak temel ceza tayini gerektiğinin gözetilmemesi,
+2-Gerekçeli karar başlığında, kendilerini aynı vekille temsil ettiren diğer katılanlar Ş. S.., M. S..(İ.), E. S..(Ş..) ve Ü. S..'nun katılanlar bölümünde gösterilmemeleri suretiyle CMK’nın 232/2-b maddesine aykırı davranılması,
+Kanuna aykırı olup, katılanlar vekilinin ve sanık müdafinin temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu sebeplerden dolayı 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince isteme uygun olarak BOZULMASINA, 24.06.2014 tarihinde oybirliğiyle karar verildi.
