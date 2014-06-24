@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2014/11671 E. , 2014/12610 K.
+
+"İçtihat Metni"Tebliğname No : KYB - 2014/147378
+
+Mala zarar verme suçundan sanık N.. G.. (Kurt)’ün, 5237 sayılı Türk Ceza Kanunu’nun 151/1, 21/2, 29 ve 52. maddeleri gereğince 600 Türk lirası adlî para cezası ile cezalandırılmasına dair Küçükçekmece 13. Asliye Ceza Mahkemesinin 15/11/2013 tarihli ve 2013/62 esas, 2013/336 sayılı karar aleyhine Yüksek Adalet Bakanlığınca verilen 16/04/2014 gün ve 2014/7677/26658 sayılı kanun yararına bozma talebine dayanılarak dava dosyası Yargıtay Cumhuriyet Başsavcılığının 29/04/2014 gün ve 2014/147378 sayılı tebliğnamesiyle dairemize gönderilmekle okundu.
+Kanun yararına bozma isteyen tebliğnamede;
+Dosya kapsamına göre; sanık N.. G.. (Kurt) ile müşteki A..K..un suç tarihi olan 18/09/2008 tarihinde resmen evli oldukları, 5237 sayılı Türk Ceza Kanunu’nun 167/1-a. maddesi uyarınca mala zarar verme suçunun eşler zararına olarak işlenmesi hâlinde, ilgili akraba hakkında cezaya hükmolunmayacağının belirtilmesi karşısında sanık hakkında ceza verilmesine yer olmadığına dair karar verilmesi gerekirken, yazılı şekilde mahkûmiyet kararı verilmesinde isabet görülmediğinden 5271 Sayılı CMK'nın 309. maddesi uyarınca anılan kararın bozulması lüzumu kanun yararına bozma talebine dayanılarak ihbar olunmuştur.
+GEREĞİ DÜŞÜNÜLDÜ:
+Kanun yararına bozmaya atfen düzenlenen ihbarnamedeki düşünce yerinde görüldüğünden Küçükçekmece 13. Asliye Ceza Mahkemesi'nin 15/11/2013 tarih 2013/62 esas, 2013/336 karar sayılı hükmünün 5271 sayılı CMK'nın 309. maddesinin 4. fıkrasının “d” bendi gereğince BOZULMASINA, bozma nedenine göre, 5237 Sayılı TCK'nın 167/1-a maddesi ve CMK'nın 223/4-b maddeleri gereğince hükümlü hakkında cezaya hükmolunmamasına ve bu nedenle verilen cezanın KALDIRILMASINA, 24/06/2014 tarihinde oy birliğiyle karar verildi.
