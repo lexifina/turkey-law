@@ -1,0 +1,10 @@
+15. Ceza Dairesi 2012/20292 E. , 2014/12735 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Ceza Mahkemesi
+SUÇ : Güveni kötüye kullanma
+HÜKÜM : Beraat
+
+Dosya incelenerek gereği düşünüldü;
+Güveni kötüye kullanma suçunda, başkasına ait olup da, muhafaza etmek veya belirli bir şekilde kullanmak üzere zilyetliği kendisine devredilmiş olan mal üzerinde, kendisinin veya başkasının yararına olarak, zilyetliğin devri amacı dışında tasarrufta bulunan veya bu devir olgusunu inkar eden kişi, şikayet üzerine, cezalandırılmaktadır.
+Katılanın 2006 yılında eşi ile biriktirmiş oldukları altınları evde çalınmaması amacıyla sanıkların sahibi olduğu ... isimli sarraf dükkanında muhafaza etmeleri amacıyla teslim ettiği, bundan bir müddet sonra katılanın sünnet düğünü yapacak olması nedeniyle teslim etmiş olduğu altınları sanıklardan geri istemesine rağmen sanıkların iade etmedikleri iddia edilen somut olayda; katılanın şikayet tarihinden yaklaşık bir yıl önce sanıklardan altınlarını istemesi ve sanıkların vermemesi şeklindeki eyleminin, şikâyete tabî olan 5237 sayılı TCK'nın 155/1. maddesi kapsamında olması ve katılanın aynı Kanun'un 73/1. maddesinde belirtilen 6 aylık süre geçtikten sonra şikâyet hakkını kullanması karşısında; hakkında 5237 sayılı TCK’nın 73/4 ve 5271 sayılı CMK'nın 223/8. maddesi gereğince düşme kararı verilmesi gerekirken beraat kararı verilmesi,
+Bozmayı gerektirmiş, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca hükmün BOZULMASINA, ancak bu husus yeniden yargılama yapılmasını gerektirmediğinden aynı kanunun 322. maddesinin verdiği yetkiye dayanılarak sanık hakkında soruşturulması ve kovuşturulması şikayete bağlı güveni kötüye kullanma suçundan açılan kamu davasının, şikayetin TCK'nın 73. maddesinde belirlenen altı aylık yasal süresi içinde yapılmaması ve dava şartının gerçekleşmemesi nedeniyle CMK'nın 223/8. maddesi uyarınca DÜŞMESİNE, 24/06/2014 tarihinde oybirliğiyle karar verildi.
