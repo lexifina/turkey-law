@@ -1,0 +1,12 @@
+10. Hukuk Dairesi 2014/10569 E. , 2014/15624 K.
+
+"İçtihat Metni"
+Mahkemesi :İş Mahkemesi
+
+Dava, sigortalıya yapılan tedavi giderinin %50’ sinin 506 sayılı yasa hükümlerine göre tahsili istemine ilişkindir.
+Mahkemece, bozma sonrası yapılan yargılama sonunda yazılı gerekçelerle davanın reddine karar verilmiştir.
+Hükmün, davacı Kurum avukatı tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kâğıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+1-Dosyadaki yazılara, toplanan delillere ve hükmün dayandığı gerektirici sebeplere göre, davacı Kurum avukatının sair temyiz itirazlarının reddi gerekir.
+2-Davacı Kurum, askeri tatbikat sırasında arazide kalan roketatar mermisinin daha sonra patlaması nedeniyle Kurum sigortalısı ...’ın 06.03.1989 tarihinde yaralandığını öne sürerek, 2.869,32 TL tedavi giderinin %50’si olan 1.434,66 TL’nin tahsilini talep etmiştir. İstek gibi davanın kabulüne dair önceki hüküm, davalı ... tarafından temyiz edilmediğinden hükmedilen miktara ilişkin olarak davacı Kurum lehine usulü kazanılmış hak durumu meydana gelmiştir. Hal böyle olmasına rağmen, bozma sonrası yapılan yargılama sonunda, sigortalı ...’ın ilk defa 27.05.2000 tarihinde sigortalı olarak tescil edildiği gerekçe gösterilerek ve usulü kazanılmış hak durumu gözetilmeksizin davanın reddine hükmedilmesi isabetsiz bulunmuştur.
+Ne var ki; bu aykırılığın giderilmesi yeniden yargılamayı gerektirmediğinden hüküm bozulmamalı, 6100 sayılı Hukuk Muhakemeleri Kanununun Geçici 3. maddesi delaletiyle 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu’nun 438. maddesi uyarınca düzeltilerek onanmalıdır.
+SONUÇ : Hüküm fıkrasının (1), (2), (3), (4) no’lu bentlerinin silinerek yerine “1-Davanın kabulü ile 1.434,66 TL tedavi giderinin ödeme tarihi olan 26.11.2007 tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan tahsili ile davacı tarafa ödenmesine, 2-Davalı harçtan muaf olduğundan bu konuda hüküm kurulmasına yer olmadığına, 3-Karar tarihi itibariyle yürürlükte bulunan tarife uyarınca 1.434,66 TL vekâlet ücretinin davalıdan alınarak davacı Kuruma ödenmesine, 4-Davacı Kurum tarafından yapılan tebligat gideri, posta gideri ve bilirkişi giderinden oluşan toplam 935,20 TL yargılama giderinin davalıdan alınıp davacı Kuruma verilmesine” hükümlerinin yazılmasına, kısa kararın da bu şekilde düzeltilmesine ve kararın düzeltilmiş bu biçimiyle ONANMASINA, 24.06.2014 gününde oy birliğiyle karar verildi.
