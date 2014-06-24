@@ -1,0 +1,17 @@
+5. Hukuk Dairesi 2013/29181 E. , 2014/18297 K.
+
+"İçtihat Metni"MAHKEMESİ : İspir Asliye Hukuk Mahkemesi
+TARİHİ : 14/12/2012
+NUMARASI : 2012/210-2012/596
+
+Taraflar arasındaki 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davacı idare adına tescili davasının kısmen kabulüne dair verilen yukarıda tarih ve numaraları yazılı hükmün Yargıtay’ca incelenmesi davalı G.. A.. vekilince verilen dilekçeler ile istenilmiş olmakla, duruşma için belirlenen 24.06.2014 günü aleyhine temyiz olunan davalı İ.. M.. vekilinin yüzüne karışı; usulüne göre çağrı kağıdı gönderilmesine rağmen gelmediklerinden diğer taraf vekillerinin yokluklarında duruşmaya başlanarak davalı Mal Müdürlüğü vekilinin sözlü açıklamaları dinlendikten ve dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü.
+- K A R A R -
+Dava, 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davacı idare adına tescili istemine ilişkindir.
+Mahkemece İ.. M.. ve davalı E.. Ç.. aleyhine açılan davanın reddine, diğer davalılar hakkındaki davanın kabulüne karar verilmiş; hüküm, davalı G.. A.. vd. vekilince temyiz edilmiştir.
+Bilirkişi incelemesi yaptırılmıştır. Alınan rapor geçersizdir. Şöyle ki;
+1-Bir taşınmazın belediye imar planı içinde olması, olmadığı takdirde belediye veya mücavir alan sınırları içerisinde bulunmakla birlikte belediye hizmetlerinden yararlanması ve etrafının meskun olması halinde arsa olarak kabul edilmesi gerekir.
+Dosyada bulanan kanıt ve belgeler, Çamlıkaya Belediye Başkanlığı’nın yazıları ve taşınmazın bilirkişi kurulu raporunda yazılı özellikleri dikkate alındığında, dava konusu taşınmazın arsa olarak kabulü ile Kamulaştırma Kanununun 11/1-g maddesi uyarınca emsal karşılaştırması yapılmak suretiyle değer biçilmesi gerektiği düşünülerek; taraflara dava konusu taşınmaza yakın bölgelerden ve yakın zaman içinde satışı yapılan benzer yüzölçümlü satışları bildirmeleri için imkan tanınması, lüzumu halinde re’sen emsal celbi yoluna gidilmesi ve bu emsallere göre değer biçilmesi; üzerindeki ağaçlara ise değerlendirme tarihi olan 2012 yılı İspir Gıda, Tarım ve Hayvancılık İlçe Müdürlüğü resmi verileri getirtilerek bu verilere göre maktuen değer biçilmesi için yeniden oluşturulacak bilirkişi kuruluyla keşif yapılıp sonucuna göre karar verilmesi gerekirken, taşınmazı arazi olarak nitelendirip net gelirine göre değer belirleyen rapora itibar edilerek hüküm kurulması,
+2-Kamulaştırılan taşınmaz, baraj göl alanı içinde kaldığından, 3402 sayılı Kadastro Kanununun 16/C. maddesi uyarınca tapudan terkini yerine tesciline karar verilmesi,
+Doğru olmadığı gibi,
+3-2942 sayılı Kamulaştırma Kanununun 10. maddesine 6459 sayılı Yasanın 6. maddesi ile eklenen hüküm uyarınca, dava dört ay içerisinde sonuçlandırılamadığından, Anayasa Mahkemesi’nin 19.12.2013 tarih ve 2013/817 başvuru numaralı 1. Bölüm kararı da göz önüne alınarak, kamulaştırma bedeline bu sürenin bitimi tarihinden, karar tarihine kadar geçen süre için yasal faiz yürütülmesi gerektiğinden,
+Mahkeme kararının açıklanan nedenlerle davalı G.. A.. vd vekilinin temyiz itirazları doğrultusunda BOZULMASINA, davalıdan peşin alınan temyiz harcının istenildiğinde iadesine, peşin alınan temyize başvurma harcının Hazineye irad 24.06.2014 gününde oybirliğiyle karar verildi.
