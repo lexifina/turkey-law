@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2014/5925 E. , 2014/7015 K.
+
+"İçtihat Metni"677 sayılı Yasaya muhalefet, hakaret ve suçu bildirmeme suçlarından sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; ... 1. Asliye Ceza Mahkemesiyle ... Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+... Ağır Ceza Mahkemesinin itiraz üzerine verdiği 13/01/2014 gün ve 2014/17 Değişik İş sayılı kararın zımni görevsizlik kararı niteliğinde olduğu gözetilerek yapılan incelemede;
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve ... Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 1. Asliye Ceza Mahkemesinin 26/11/2013 gün ve 2012/412 E. 2013/737 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 25/06/2014 tarihinde oybirliğiyle karar verildi.
