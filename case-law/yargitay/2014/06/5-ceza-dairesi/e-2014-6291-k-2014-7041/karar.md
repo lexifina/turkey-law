@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2014/6291 E. , 2014/7041 K.
+
+"İçtihat Metni"Hakaret, tehdit, yağmaya kalkışma, basit yaralama ve evlenme olmaksızın dinsel törenle evlenme suçlarından sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; ... Ağır Ceza Mahkemesiyle ... 1. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve ... 1. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... Ağır Ceza Mahkemesinin 05/02/2014 gün ve 2014/19 E. 2014/28 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 25/06/2014 tarihinde oybirliğiyle karar verildi.
