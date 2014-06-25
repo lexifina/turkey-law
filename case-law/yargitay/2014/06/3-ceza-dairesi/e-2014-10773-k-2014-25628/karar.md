@@ -1,0 +1,10 @@
+3. Ceza Dairesi 2014/10773 E. , 2014/25628 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Ceza Mahkemesi
+HÜKÜM : Sanığın mahkumiyetine dair
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü;
+Yerinde görülmeyen diğer temyiz itirazlarının reddine, ancak;
+Sanık hakkında tekerrür hükümleri uygulanırken, 5275 sayılı Kanun'un 108/2 ve 5237 sayılı TCK'nin 58/7. maddeleri dikkate alınarak, tekerrüre esas mahkûmiyetlerden en ağır cezayı içeren ...Ağır Ceza Mahkemesi'nin 06.06.2005 tarih ve 2002/46 esas, 2002/115 karar sayılı ilamı ile 5237 Sayılı TCK'nin 149/1-a-c ve 62. maddeleri gereğince hükmolunan 8 yıl 4 ay hapis cezasına ilişkin mahkûmiyet hükmünün tekerrüre esas alınması gerektiği gözetilmeden, ...1. Asliye Ceza Mahkemesi'nin 09/10/2008 tarih ve 2007/228 esas, 2008/388 karar sayılı ilamı ile 5237 Sayılı TCK'nin 265/1 maddesi gereğine hükmolunan 6 ay hapis cezasının tekerrüre esas alınması,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Kanunun 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK’un 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılamayı gerektirmediğinden 1412 sayılı CMUK'un 322. maddesi gereğince, hüküm fıkrasının sanık hakkında tekerrür hükümlerinin uygulanmasına ilişkin fıkrasının karar metninden çıkarılarak, yerine "...Ağır Ceza Mahkemesi'nin 06.06.2005 tarih ve 2002/46 esas, 2002/115 karar sayılı ilamı ile hükmolunan 8 yıl 4 ay hapis cezası gereğince sanığın cezasının 5237 sayılı TCK'nin 58/6. maddesi uyarınca mükerrirlere özgü infaz rejimine göre çektirilmesine, cezanın infazından sonra sanık hakkında denetimlik serbestlik tedbiri uygulanmasına, kazanılmış hak nedeniyle 5275 sayılı Kanunun 108/2. maddesi yönünden ...1. Asliye Ceza Mahkemesi'nin 09/10/2008 tarih ve 2007/228 esas, 2008/388 karar sayılı ilamı ile hükmolunan 6 ay hapis cezasının dikkate alınmasına" ibaresinin eklenmesi suretiyle, hükmün DÜZELTİLEREK ONANMASINA, 25.06.2014 gününde oybirliğiyle karar verildi.
