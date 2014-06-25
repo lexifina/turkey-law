@@ -1,0 +1,8 @@
+15. Ceza Dairesi 2014/14050 E. , 2014/12912 K.
+
+"İçtihat Metni"
+Dolandırıcılık ve resmi belgede sahtecilik suçundan sanık ...'in 5237 sayılı Türk Ceza Kanunu'nun 204/1, 62. maddeleri gereğince 1 yıl 8 ay hapis ve aynı Kanunun 158/1-f maddesi gereğince 2 yıl 6 ay hapis 21.660,00 Türk Lirası adli para cezası ile cezalandırılmasına dair Bursa 5. Ağır Ceza Mahkemesi'nin 10/09/2008 tarihli ve 2007/262 Esas, 2008/271 Karar sayılı kararı aleyhine vaki temyiz istemi üzerine bozma talebine dayanılarak dava dosyası Yargıtay Cumhuriyet başsavcılığının 18/02/2011 gün ve 2009/62966 sayılı tebliğnamesiyle dairemize gönderilmiş, Dairemizin 03/05/2013 gün ve 2011/23483 Esas, 2013/8238 Karar sayılı kararıyla hükmün onanmasına karar verilmiştir.
+6352 sayılı Yargı Hizmetlerinin Etkinleştirilmesi Amacıyla Bazı Kanunlarda Değişiklik Yapılmasına ve Basın Yoluyla İşlenen Suçlara İlişkin Dava ve Cezaların Ertelenmesi Hakkında Kanunun yürürlüğe girmesi üzerine anılan kanunun 99. maddesiyle değişik 5271 sayılı CMK'nın 308. maddesi uyarınca Yargıtay Cumhuriyet Başsavcılığından yapılan itiraz üzerine Dosya incelenerek gereği düşünüldü.
+Suça konu çekin aslı dosya içerisine konulmuş olup heyetimizce yapılan incelemede iğfal kabiliyeti bulunduğunun anlaşılması karşısında;
+Yargıtay Cumhuriyet Başsavcılığının itiraz dilekçesinde ileri sürülen düşünce yerinde görülmediğinden REDDİNE,
+Dairemizin 03/05/2013 gün ve 2011/23483 Esas, 2013/8238 Karar sayılı kararının KALDIRILMASINA YER OLMADIĞNA, itirazın incelenmesi için dosyanın Yargıtay Ceza Genel Kurul Başkanlığına sunulmak üzere Yargıtay Cumhuriyet Başsavcılığına GÖNDERİLMESİNE, 25.06.2014 tarihinde oybirliğiyle karar verildi.
