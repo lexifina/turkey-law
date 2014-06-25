@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2013/28086 E. , 2014/15700 K.
+
+"İçtihat Metni"Mahkemesi :Sulh Ceza Mahkemesi
+Suç : Trafik güvenliğini tehlikeye sokma
+Hüküm : TCK'nın 179/3, 62, 50, 52. maddeleri uyarınca mahkumiyet
+
+Trafik güvenliğini tehlikeye sokma suçundan sanık hakkındaki hükmün açıklanmasının geri bırakılmasına dair kararın, denetim süresi içerisinde kasten yeni bir suç işlenmesi nedeniyle duruşma açılarak hükmün açıklanmasına ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Trafik güvenliğini tehlikeye sokma suçundan Saruhanlı Sulh Ceza Mahkemesi’nin 13/04/2011 tarih ve 2010/358 E. 2011/65 K. sayılı, 24/05/2011 tarihinde kesinleşmiş bulunan ilamı ile hakkında hükmün açıklanmasının geri bırakılması kararı verilip, 5 yıl denetim süresi belirlenen sanığın denetim süresi içinde işlediği kasıtlı suç nedeniyle Saruhanlı Sulh Ceza Mahkemesi’nin 16/11/2012 tarih ve 2012/127 E. 2012/405 K. sayılı ilamı ile mahkumiyetine karar verildiği ve bu hükmün 16/11/2012 tarihinde kesinleştiği, CMK’nın 231/11. maddesi gereğince yapılan ihbar üzerine duruşma açılarak önceki hükmün açıklanması ile yetinilmesi gerekirken, 5271 sayılı CMK'nın 231. maddesinin 11. fıkrası uyarınca ancak, kendisine yüklenen yükümlülükleri yerine getiremeyen sanık hakkında durumu değerlendirilerek, kısmi infaz veya koşulların varlığı halinde TCK'nın 50 ve 51. maddelerinin uygulanması suretiyle yeni bir mahkumiyet hükmü kurulabileceği gözetilmeksizin, yeniden suç işleyen sanık hakkında kurulan hükümdeki hapis cezasının, adli para cezasına çevrilmesi, aleyhe temyiz bulunmadığından bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın, bir nedene dayanmayan temyiz itirazlarının reddiyle, hükmün isteme uygun olarak ONANMASINA, 25.06.2014 tarihinde oybirliği ile karar verildi.
