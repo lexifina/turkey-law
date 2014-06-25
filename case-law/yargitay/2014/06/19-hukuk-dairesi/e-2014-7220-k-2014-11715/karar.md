@@ -1,0 +1,10 @@
+19. Hukuk Dairesi 2014/7220 E. , 2014/11715 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Taraflar arasındaki itirazın iptali davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın reddine yönelik olarak verilen hükmün süresi içinde davacı vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Davacı vekili; taraflar arasında iki yıl süreli doğalgaz satım sözleşmesi akdedilmiş ise de, davalı yanın birinci yıl sonunda sözleşme gereği tesisinde taahhüt ettiği gazı kullanmadığının saptandığını, sözleşme kapsamında üstlendiği edimlerini ifa etmeyen davalının haksız şekilde akdi feshetmesi üzerine asgari alım taahhüdü, sayaç kirası ve sabit hizmet ücreti kalemlerini konu alan fatura borcunu ödememesi neticesi belirtilen alacağın tahsili için aleyhine takip başlatıldığını, itiraz sonucu takibin durduğunu belirterek, itirazın iptaliyle, takibin devamına ve %40 oranında icra inkar tazminatının davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
+Davalı vekili; ülkede yaşanan ekonomik krizin oluşturduğu mücbir sebep sonucu müvekkilinin işyerini tasfiye ettiği ve sözleşme hükümlerine uygun olarak akdi feshetmesi nedeniyle davacı yanın alacak isteminin haklı bulunmadığını bildirerek, davanın reddini savunmuştur.
+Mahkemece; taraflar arasındaki yazışmalar ve dosyaya sunulan tüm deliller birlikte irdelenmek suretiyle benimsenen bilirkişi raporu doğrultusunda ekonomik kriz nedeniyle oluşan mücbir sebep üzerine davalının işini tasfiye ederek sözleşme hükümlerine uygun şekilde akdi feshetmekte haklı bulunduğunun saptandığı ve böylece davacı yanın alacak istemin haklı olmadığı gerekçesiyle kanıtlanamayan davanın reddine karar verilmiş, hüküm davacı vekilince temyiz edilmiştir.
+Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davacı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenden alınmasına, 25.06.2014 gününde oybirliğiyle karar verildi.
