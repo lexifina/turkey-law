@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2014/3291 E. , 2014/15838 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Dava : Koruma Tedbirleri Nedeniyle Tazminat
+Hüküm : 1.680,42 TL maddi, 2.000 TL manevi tazminatın davalıdan alınarak davacıya verilmesine
+
+Davacı vekilinin 19.11.2012 tarihli dilekçesi ile müvekkilinin bir suç soruşturması nedeniyle tutuklandığını, yapılan yargılama sonunda üzerine atılı suçtan beraatine hükmedildiğini belirterek CMK’nın 141. ve devamı maddeleri gereğince maddi ve manevi tazminat istemine ilişkin açılan davanın kısmen kabulüne ilişkin hüküm, davalı vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Tazminat davasının dayanağını oluşturan Siirt Ağır Ceza Mahkemesi'nin 2012/83 Esas – 2012/99 Karar sayılı ceza dava dosyasının incelenmesinde; sanığın (davacının) uyuşturucu veya uyarıcı madde ticareti yapma veya sağlama suçundan tutuklu kaldığı ve yargılama sonunda 30.05.2012 tarihinde beraatine hükmedildiği, kararın 07.06.2012 tarihinde kesinleştiği, tazminat davasının 19.11.2012 tarihinde yetkili ve görevli mahkemeye açıldığı anlaşılmış; 19.11.2012 olan dava tarihinin gerekçeli karar başlığında 22.11.2012 olarak yazılması, mahallinde düzeltilmesi mümkün yazım yanlışlığı olarak kabul edilmiş; asgari ücret üzerinden maddi tazminata hükmedilmiş olması karşısında hesaplamada hafta sonu, dini ve milli bayram tatilleri nedeniyle indirim yapılamayacağının dikkate alınmaması, temyiz edenin sıfatına göre bozma nedeni yapılmamıştır.
+Yapılan incelemeye, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, davalı vekilinin, davanın reddedilmesi gerektiğine, eksik incelemeye, tazminat miktarına ve vekalet ücretine ilişkin temyiz itirazlarının reddiyle, hükmün isteme uygun olarak ONANMASINA, 25.06.2014 tarihinde oybirliğiyle karar verildi.
