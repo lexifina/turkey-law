@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2014/1173 E. , 2014/15770 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : 2863 Sayılı Kanuna Aykırılık
+Hüküm : 765 sayılı TCK'nın 102/4, 104/2, CMK'nın 223/8. maddeleri gereğince davanın düşmesi
+
+2863 sayılı Kanun'a aykırılık suçundan sanık hakkındaki davanın zamanaşımı nedeniyle düşmesine ilişkin hüküm, katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Taşınmaz Kültür ve Tabiat Varlıkları Yüksek Kurulu'nun 03.07.1987 tarih ve 3492 sayılı kararıyla 3. derece arkeolojik sit alanı ilan edilen ... mahallesi, 3 pafta, 10 ada, 40 sayılı parselde yer alan ve tapuda sanık adına kayıtlı olan iki katlı binaya, sanık tarafından izin alınmadan ilave kat çıkıldığı ve bu yapıya bitişik iki katlı eklenti yapıldığı, bu durumların tespit edilmesi üzerine sanık hakkında soruşturmaya başlandığı, her ne kadar sanık hakkında 2863 sayılı Kanun'a aykırılık suçundan dava açılmış ise de, sanığın ifadelerinde bu uygulamaları 1995-1996 tarihinde yaptığını beyan ettiği, olay yerinde yapılan 28.09.2012 tarihli keşfe iştirak eden inşaat mühendisinden alınan bilirkişi raporunda da davaya konu izinsiz uygulamaların, kullanılan malzemelerdeki eskime ve yıpranmalardan 1999 yılında yapılmış olduğunun tespit edildiği, yine kolluk marifetiyle yaptırılan olay yeri araştırmasında, davaya konu uygulamaların 1995 yılı içerisinde yapıldığının tespit edildiği, böylece sanığın inşai ve fiziki müdahale kapsamında kalan izinsiz uygulamasının 2000 yılı ve öncesinde yapılmış olduğu anlaşılmakla,
+Yapılan yargılama sonunda sanık hakkında açılan kamu davasının, zamanaşımının dolduğu gerekçe gösterilerek mahkemece düşmesine karar verilmesinde isabetsizlik bulunmadığından, katılan vekilinin, zamanaşımının gerçekleşmediğine ilişkin temyiz itirazlarının reddiyle, kamu davalarının düşmesine ilişkin hükmün isteme uygun olarak ONANMASINA, 25.06.2014 tarihinde oybirliği ile karar verildi.
