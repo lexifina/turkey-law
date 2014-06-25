@@ -1,0 +1,8 @@
+12. Ceza Dairesi 2014/1658 E. , 2014/15834 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Dava : Koruma tedbirleri nedeniyle tazminat
+Hüküm : 313,97 TL maddi ve 600 TL manevi tazminatın davalıdan alınarak davacıya verilmesine
+
+Davacı vekilinin 15.09.2011 tarihli dilekçesi ile müvekkili davacının bir suç soruşturması nedeniyle tutuklu kaldığını, yapılan yargılama sonunda üzerine atılı suçtan beraatine hükmedildiğini belirterek CMK’nın 141. ve devamı maddeleri gereğince maddi ve manevi tazminat istemine ilişkin açılan davanın kısmen kabulüne ilişkin hüküm, davalı vekili tarafından temyiz edilmekle,
+6100 sayılı HMK’nın geçici 3. Maddesi uyarınca halen uygulanmakta olan ve 21.07.2004 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 5219 sayılı Kanun'un 2. maddesi ile değişik HUMK’un 427. ve ek 4. maddelerindeki temyiz sınırı ve hükmolunan tazminat miktarına göre hükmün kesin olması nedeniyle temyiz isteğinin 1086 sayılı HUMK’un 432. maddesi gereğince isteme uygun olarak REDDİNE, 25.06.2014 tarihinde oy birliğiyle karar verildi.
