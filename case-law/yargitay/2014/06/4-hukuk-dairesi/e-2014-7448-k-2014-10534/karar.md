@@ -1,0 +1,5 @@
+4. Hukuk Dairesi 2014/7448 E. , 2014/10534 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+Davacı ... vd vekili Avukat ... tarafından, davalı ... vd aleyhine 04/06/2004-07/02/2005 günlerinde verilen dava ve birleşen dava dilekçeleri ile tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; asıl ve birleşen davanın davalı ... yönünden kısmen kabulüne, davalılar ... ve ... yönünden davanın feragat nedeniyle reddine dair verilen 17/05/2005 günlü kararın Yargıtay’ca incelenmesi davalılardan ... ve ... vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dosyadaki yazılara, kararın bozmaya uygun olmasına, delillerin değerlendirilmesinde bir isabetsizlik bulunmamasına göre yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA ve aşağıda yazılı onama harcının 25,20 TL'sinin davalı ...'e 1.136,00 TL'sinin de diğer davalı ...'e yükletilmesine, peşin alınan harcın bundan mahsubuna 25/06/2014 gününde oybirliğiyle karar verildi.
