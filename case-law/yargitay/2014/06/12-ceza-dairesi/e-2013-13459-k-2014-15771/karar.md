@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2013/13459 E. , 2014/15771 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : 2863 sayılı Kanun'a aykırılık
+Hüküm : 2863 sayılı Kanunun 74/1-2.cümle, TCK'nın 62, 53/1, 58. maddeleri uyarınca mahkûmiyet.
+
+2863 sayılı Kanun'a aykırılık suçundan sanığın mahkûmiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Kaynaşlı İlçe Jandarma Komutanlığı'na yapılan bir ihbar üzerine, olay yeri olan Kaynaşlı ilçesi, Mengencik köyüne giden kolluk görevlilerinin, sanık ...'a ait tarlada sanık ...'un, yargılama neticesinde haklarında hükmün açıklanmasının geri bırakılması düzenlemesi uygulanan ve kararları temyiz incelemesine gelmeyen sanıklar ... ve ...'ın izinsiz kazı yaparlarken, suç aletleri ile birlikte yakalandıkları, olay yerinin incelenmesi ile sanıklar tarafından 1,5x1,5 metre genişliğinde ve 50 cm derinliğinde kazı yaptıklarının tespit edildiği, dosya kapsamından anlaşılacağı üzere, olay yerinin sit alanı veya 2863 sayılı Kanun'un 6. maddesi kapsamında korunması gerekli yerlerden olmadığı, gerek sanıkların kollukta verdikleri beyanlarından, gerekse sanıkların olay yerinde suç aletleri ile birlikte yakalanış şekillerinden ve tüm dosya kapsamından; sanık ...'ın, haklarında hükmün açıklanmasının geri bırakılması uygulanan ve kararları temyiz incelemesine gelmeyen diğer sanıklar ile fikir ve eylem birliği içerisinde, 2863 sayılı Kanun'un 6. maddesi kapsamında korunması gerekli olmayan yerde, define bulmak amacıyla izinsiz kazı yaptığı ve eyleminin sabit olduğu anlaşılmış; tebliğnamedeki bozma öneren düşünceye iştirak edilmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın, bir sebebe dayanmayan temyiz itirazlarının reddiyle, hükmün isteme aykırı olarak ONANMASINA, 25.06.2014 tarihinde oybirliğiyle karar verildi.
