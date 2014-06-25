@@ -1,0 +1,13 @@
+7. Hukuk Dairesi 2014/7610 E. , 2014/14413 K.
+
+"İçtihat Metni"Mahkemesi : Bursa 2. İş Mahkemesi
+Tarihi : 18/12/2013
+Numarası : 2012/181-2013/775
+
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davalı vekili tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Davacı, davalı işyerinde makineci olarak çalışırken iş akdinin işveren tarafından haksız olarak sonlandırıldığından, kıdemi hakkedecek kadar çalışmadığını, çalışmasına dair tüm haklarının ödendiğini hiçbir alacağı olmadığını savunarak, davanın reddini talep etmiştir.
+Mahkemece, davanın kısmen kabulüne karar verilmiştir.
+Dava şartlarının oluşup oluşmadığı konularında taraflar arasında uyuşmazlık bulunmaktadır.
+6100 Sayılı Hukuk Muhakemeleri Kanunu derdestlik konusunu dava şartı olarak düzenlemiştir. HMK 114/1 maddesinde aynı davanın, daha önceden açılmış ve halen görülmekte olmaması gerektiği dava şartı olarak belirtilmiştir. 6100 sayılı HMK 448.maddesine göre "Bu Kanun hükümleri, tamamlanmış işlemleri etkilememek kaydıyla derhal uygulanır." 450.maddesinde "(1) 18/6/1927 tarihli ve 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu ek ve değişiklikleri ile birlikte tümüyle yürürlükten kaldırılmıştır." düzenlemesi mevcuttur. Anılan düzenlemelerden de anlaşılacağı üzere 6100 Sayılı HMK hükümleri tamamlanmış işlemleri etkilememek kaydıyla derhal yürürlüğe girecektir. 1086 Sayılı HUMK döneminde açılan davalara ilişkin olarak eski kanun hükümlerinin uygulanması istisnai olarak HMK geçici 1 ve 2.maddelerinde düzenlenmiştir. Buna göre, 6100 sayılı HMK'nın yargı yolu ve göreve ilişkin hükümleri, ile senetle ispat, istinaf ve temyiz ile temyizde duruşma yapılmasına ilişkin parasal sınırlarla ilgili hükümleri Kanunun yürürlüğe girmesinden önceki tarihte açılmış olan dava ve işlerde uygulanmaz. Kanun açıkça bir istisna getirmediğine göre dava şartı olarak düzenlenen derdestlik itirazı incelenerek olumlu veya olumsuz bir karar verilmesi gerekir.
+Somut olayda, davanın açıldığı tarihte HMK 114. Maddesine göre açılmış derdest bir dava vardır. Derdestlik dava şartıdır. Davanın dava şartı yokluğundan usulden reddine karar verilmesi gerekirken esasına girilerek hüküm kurulması hatalıdır. O halde davalı vekilinin bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve karar bozulmalıdır.
+SONUÇ: Temyiz olunan kararın, yukarıda yazılı nedenle BOZULMASINA, bozma nedenine göre davalının diğer temyiz itirazlarının incelenmesine yer olmadığına, peşin alınan temyiz harcının istek halinde davalıya iadesine, 25/06/2014 tarihinde oybirliğiyle karar verildi.
