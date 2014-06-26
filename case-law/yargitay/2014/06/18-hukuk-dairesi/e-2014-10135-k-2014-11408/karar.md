@@ -1,0 +1,7 @@
+(Kapatılan) 18. Hukuk Dairesi 2014/10135 E. , 2014/11408 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Dava dilekçesinde, ortak gider ve aidat alacağı nedeniyle yapılan takibe davalı tarafından yapılan itirazın iptali istenilmiştir. Mahkemece görevsizlik kararı verilmiş, hüküm davalı vekili tarafından temyiz edilmiştir.
+Y A R G I T A Y K A R A R I
+Dairemizin 23.01.2014 tarihli geri çevirme kararı üzerine gelen belgelerden, tapu kayıtlarının taraflarla ilgisinin tespit edilemediği, yönetim planının da ... sitesi hakkında olduğu, davalının icra dosyasına yaptığı itirazda davacı sitede dairesinin olduğunu beyan ettiği ancak tapu kayıtlarında adına taşınmaz bulunmadığı, davacı vekilinin 13.03.2014 havale tarihli dilekçesine ekli kat malikleri kurulu toplantısında isimleri geçen maliklerin tapu kaydında yer almadığı anlaşılmaktadır. Bu nedenlerle tereddüt oluştuğundan doğru kaydın tespiti ile davacı sitenin bulunduğu taşınmazlara ait tapu kaydı ile davaya konu sitede ayrıca toplu yapı yönetim planı olup olmadığının, toplu yapıya geçilip geçilmediğinin, geçilmiş ise tarihinin ve yönetim planının davacı yönetim ve tapu müdürlüğünden sorularak, geri çevirme karar gereğinin yerine getirildiğinin bizzat hakimlikçe denetlenmesinden sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın mahkemesine yeniden GERİ ÇEVRİLMESİNE, 26.06.2014 gününde oybirliğiyle karar verildi.
