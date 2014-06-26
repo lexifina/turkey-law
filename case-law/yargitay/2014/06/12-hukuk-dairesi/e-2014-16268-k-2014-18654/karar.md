@@ -1,0 +1,14 @@
+12. Hukuk Dairesi 2014/16268 E. , 2014/18654 K.
+
+"İçtihat Metni"MAHKEMESİ : İstanbul 19. İcra Hukuk Mahkemesi
+TARİHİ : 18/02/2014
+NUMARASI : 2013/589-2014/120
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki borçlu tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi .. tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+Sair temyiz itirazları yerinde değilse de;
+Alacaklı tarafından bonoya dayalı olarak kambiyo senetlerine mahsus haciz yoluyla başlatılan takibe karşı borçlunun, senedin vade tarihinde tahrifat yapıldığını, yapılan değişiklikte kendisinin parafının bulunmadığını ve senedin teminat senedi olduğunu ileri sürerek takibin iptali istemi ile icra mahkemesine başvurduğu, mahkemece istemin reddine karar verildiği anlaşılmaktadır.
+Ayrıca; 6100 Sayılı Hukuk Muhakemeleri Kanunu'nun 207. maddesinde "Senetteki çıkıntı, kazıntı veya silinti ayrıca onanmamışsa, inkar halinde göz önünde tutulmaz. Bu tür çıkıntı, kazıntı veya silinti mahkemece senedin geçerliliğine ve anlamına etkili olacak nitelikte görülürse, senet kısmen veya tamamen hükümsüz sayılabilir." hükmü yer almaktadır. (1086 Sayılı HUMK 298. madde). Buna göre mevcut olan çıkıntı veya senet metni altındaki hak ve silinti ayrıca tasdik edilmemiş ise inkar halinde yok hükmündedir. Bir başka anlatımla senet üzerinde yapılan değişikliklerin geçerli olabilmesi için, düzenleyen tarafından imza ve paraf edilmek suretiyle onaylanması gerekir. Onaylanmamış çıkıntı, kazıntı veya silintinin tespit edilmesi halinde, senedin düzeltme öncesi durumuna göre değerlendirme yapılır.
+Tahrifat öncesi tanzim tarihinin, bononun vade tarihinden sonrasına ilişkin olduğunun belirlenmesi halinde senet kambiyo vasfını yitireceğinden ya da vade tarihinde tahrifat yapıldığının tespiti halinde yazı ile belirtilen vade tarihi ile rakam olarak belirtilen vade tarihleri farklı olması halinde çift vadeli olarak düzenlene bonolar kambiyo vasfını kaybedeceğinden İİK. nun 170/a maddesi uyarınca takibin iptali sonucunu doğuracaktır.
+Tahrifat iddiasının incelenmesi ise HMK. nun 266. maddesi gereğince çözümü özel ve teknik bir bilgiyi gerektirdiğinden, hakim tarafından bilirkişi incelemesi yaptırılmaksızın tahrifatın olduğu ya da olmadığı sonucuna varılamaz.
+O halde mahkemece, HMK. nun 266.maddesi uyarınca borçlunun tahrifat iddiası yönünden bilirkişi incelemesi yaptırılarak alınacak sonucuna göre bir karar verilmesi yerine eksik inceleme ile yazılı şekilde hüküm tesisi isabetsizdir.
+SONUÇ : Borçlunun temyiz itirazlarının kısmen kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 26.06.2014 gününde oybirliğiyle karar verildi.
