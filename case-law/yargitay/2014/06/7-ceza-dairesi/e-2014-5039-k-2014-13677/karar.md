@@ -1,0 +1,8 @@
+7. Ceza Dairesi 2014/5039 E. , 2014/13677 K.
+
+"İçtihat Metni"Tebliğname No : K.Y.B.YE - 2014/23026
+
+Taşıma sımrı üzerinde yük alınması eyleminden dolayı H.. G.. hakkında, 2918 sayılı Karayolları Trafik Kanunu’nun 65/1 -b maddesi uyarınca 1.321,00 Türk lirası idari para cezası uygulanmasına dair Ulaştırma Bakanlığı Antalya Ulaştırma Bölge Müdürlüğünün 09/02/2010 tarihli ve FD-764361 sayılı idari para cezası tutanağına yönelik başvurunun reddine ilişkin Antalya 6. Sulh Ceza Mahkemesinin 18/09/2013 tarihli ve 2012/972 değişik iş sayılı kararına yönelik itirazın kabulüne dair mercii Antalya 13. Asliye Ceza Mahkemesi'nin 31/10/2013 tarihli ve 2013/333 değişik iş sayılı kararı aleyhine Yüksek Adalet Bakanlığından verilen 13/01/2014 gün ve 3013 sayılı kanun yararına bozma istemini içeren dava dosyası Yargıtay Cumhuriyet Başsavcılığı'nın 24/01/2014 gün ve KYB. 2014/23026 sayılı ihbarnamesi ile daireye verilmekle okundu.
+Mezkür ihbarnamede;
+Dosya kapsamına göre, 5326 sayılı Kabahatler Kanunu'nun 28. maddesinin son fikrası gereğince, üçbin Türk Lirası dahil idari para cezalarına karşı başvuru üzerine verilen kararların kesin olduğu gözetilmeksizin, itirazın bu nedenle reddi yerine, yazılı şekilde karar verilmesinde isabet görülmemiş ve 5271 sayılı Ceza Muhakemesi Kanununun 309. maddesi uyarınca anılan kararın bozulması lüzumu kanun yararına bozmaya atfen ihbar olunmuş bulunmakla Türk Milleti adına gereği görüşülüp düşünüldü;
+Yargıtay Cumhuriyet Başsavcılığının kanun yararına bozma istemine dayanan ihbarname içeriği yerinde görüldüğünden Antalya 13. Asliye Ceza Mahkemesi'nin 31/10/2013 tarihli ve 2013/333 Değişik İş sayılı kararının CMK'nun 309/4. maddesi uyarınca BOZULMASINA, 26/06/2014 günü oybirliğiyle karar verildi.
