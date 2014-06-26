@@ -1,0 +1,8 @@
+16. Hukuk Dairesi 2014/4740 E. , 2014/9114 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sonucu ... Köyü çalışma alanında bulunan 143 ada 105 parsel sayılı 6399,19 metrekare yüzölçümündeki taşınmaz kazandırıcı zamanaşımı zilyetliği nedeniyle eşit paylarla Sümani Akçay, ... ve ... adına tespit ve tescil edilmiştir. Davacılar ... ve müşterekleri, tapu kaydı, irsen intikal ve kazandırıcı zamanaşımı zilyetliğine dayanarak tapu iptal ve tescil istemiyle dava açmışlardır. Mahkemece yapılan yargılama sonunda davanın reddine karar verilmiş; hüküm, davacılar vekili tarafından hükmün esası yönünden, davalı ... vekili tarafından vekalet ücreti yönünden temyiz edilmiştir.
+1- Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davacılar ... ve müşterekleri vekilinin yerinde bulunmayan temyiz itirazlarının REDDİNE,
+2- Davada, davalı ... kendisini vekille temsil ettirmiş olduğu halde mahkemece karar başlığında HMK'nın 297. maddesine aykırı olarak ... vekilinin isminin gösterilmemesi ve ayrıca Avukatlık Asgari Ücret Tarifesi gereği davalı ... lehine vekalet ücretine hükmedilmesi gerektiğinin göz ardı edilmesi isabetsiz olup, davalı ... vekilinin temyiz itirazları açıklanan nedenle yerinde görüldüğünden kabulü ile hükmün BOZULMASINA, peşin yatırılan temyiz karar harcının talep halinde temyiz eden davalıya iadesine, 26.06.2014 gününde oybirliğiyle karar verildi.
