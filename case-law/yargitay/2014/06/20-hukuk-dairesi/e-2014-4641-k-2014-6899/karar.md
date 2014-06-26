@@ -1,0 +1,9 @@
+20. Hukuk Dairesi 2014/4641 E. , 2014/6899 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki davanın yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı ... vekili tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+Davacı, 02/08/2010 tarihli dava dilekçesinde;... İlçesi, ...Mahallesi 1448 ada 11 parsel sayılı taşınmazın 3402 sayılı Kanunu Ek 4. maddesi uyarınca yapılan kullanım kadastrosunda Hazine adına tesbit edilip beyanlar hanesine kendi kullanımında olduğunun yazıldığını, ancak; taşınmazın ormanla sınır teşkil eden kuzey sınırının yanlış tesbit edildiğini, orman sınırının zemindeki tel çit sınırına göre düzeltilmesine karar verilmesini talep etmiştir.
+Kadastro mahkemesince görevsizlik kararı verilerek dosya asliye hukuk mahkemesine gönderilmiş, asliye hukuk mahkemesince davanın reddine karar verilmiş, hüküm davacı vekili tarafından temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya göre dava, 3402 sayılı Kanunun Ek - 4. maddesi gereğince yapılan kadastroya itiraz olarak açılmış, ancak dava konusu taşınmazın orman tahdidi içinde kaldığının belirlenmesi nedeniyle orman tahdidinin iptaline dönüşmüştür.Çekişmeli taşınmazın bulunduğu yörede 3116 sayılı Kanun hükümleri gereğince 1940 yılında yapılan orman tahdidi ile 27.06.1990 tarihinde ilân edilerek kesinleşen 3302 sayılı Kanun ile değişik 2/B madde uygulaması bulunmaktadır.İncelenen dosya kapsamına, kararın dayandığı gerekçeye ve çekişmeli taşınmazın 2/B alanı dışında kesinleşen orman tahdidi içerisinde kalan yerlerden olduğu belirlendiğine ve bu gibi yerlerde Ek -4 çalışması yapılamayacağına göre, yerinde görülmeyen temyiz itirazlarının reddi ile usûl ve kanuna uygun olan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edene yükletilmesine 26/06/2014 gününde oy birliği ile karar verildi.
