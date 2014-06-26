@@ -1,0 +1,18 @@
+21. Hukuk Dairesi 2013/11896 E. , 2014/15018 K.
+
+"İçtihat Metni"MAHKEMESİ : Mersin 3. İş Mahkemesi
+TARİHİ : 25/04/2013
+NUMARASI : 2012/620-2013/174
+
+Davacı, 14/11/1994-02/08/2012 tarihleri arasında tarım Bağ-Kur sigortalısı olduğunun tespitine karar verilmesini istemiştir.
+Mahkeme, ilamında belirtildiği şekilde, isteğin kısmen kabulüne karar vermiştir.
+Hükmün, taraf vekilleri tarafından temyiz edilmesi üzerine temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tesbit edildi.
+
+K A R A R
+
+1-Dosyadaki yazılara, toplanan delillere, hükmün dayandığı gerektirici nedenlere göre davacının tüm, davalı Kurumun aşağıdaki bendin kapsamı dışındaki diğer temyiz itirazlarının reddine,
+2-Dava, davacının limited şirket ortaklığından ötürü 14.11.1994-2.8.2012 tarihleri arasında 1479 sayılı Yasa kapsamında sigortalı sayılması gerektiğinin tespiti istemine ilişkindir.
+Davanın yasal dayanağını oluşturan, 1479 sayılı Yasa ya 4956 sayılı Yasa ile eklenen Geçici 18. maddesinde "Bu Kanuna göre sigortalılık niteliği taşıdıkları halde 04.10.2000 tarihine kadar kayıt ve tescilini yaptırmamış olan sigortalıların sigortalılık hak vemükellefiyetleri 04.10.2000 tarihinden itibaren başlayacağı ancak bu Kanuna göre zorunlu, sigortalı olarak tescil edilmiş olanların sigortalılıklarının, bu kanunun yürürlük tarihinden itibaren altı ay içinde kuruma yazılı olarak başvurmaları ve 20.4.1982-4.10.2000 tarihleri arasındaki vergi kayıtlarını belgelemek ve belgelenen bu sürelere ilişkin olarak prim borçlarının tamamını tebliğ tarihinden itibaren 1 yıl içinde ödemek kaydıyla bu sürelerin sigortalılık süresi olarak değerlendirileceği bildirilmiştir. Aynı şekilde 8.5.2008 tarihli 5754 sayılı Kanunun 68. maddesi ile değişik 5510 sayılı Kanunun Geçici 8.maddesinde, "Bu Kanunun 4 üncü maddesinin birinci fıkrasının (b) bendinin (4) numaralı altbendi hariç diğer alt bentlerine göre sigortalılık niteliği taşıdıkları halde bu Kanununyürürlük tarihine kadar kayıt ve tescillerini yaptırmayanların sigortalılık hak veyükümlülüğünün bu Kanunun yürürlük tarihinden itibaren başlayacağı; ancak, bu Kanunun 4 üncü maddesinin birinci fıkrasının (b) bendinin (1) ve (3) numaralı alt bentlerine göre sigortalı sayılanlardan bu Kanunun yürürlük tarihinden itibaren sigortalılıkları başlatılanların, bu Kanunun yürürlük tarihi ile 4/10/2000 tarihi arasında geçen vergi mükellefiyet süreleri bulunmak kaydıyla, sigortalının bu Kanunun yürürlük tarihinden itibaren 6 ay içinde talepte bulunmak ve kendisine tebliğ edilen borçlanma tutarının tamamını tebliğ tarihinden itibaren 6 ay içinde ödemesi halinde, bu sürelerin sigortalılıksüresi olarak değerlendirileceği bildirilmiştir.
+Somut olayda, davacınını 14.11.1994 tarihinden itibaren A. İnşaat San. Tic.Ltd. Şti ortağı olması nedeniyle 1479 sayılı Yasa’nın 24. maddesi ve 5510 sayılı Yasa'nın 4/1-b bendi kapsamında sigortalı sayılması gerekir ise de davacının zorunlu sigortalılık koşullarına sahip olduğu dönemde ve 1479 sayılı Kanunun Geçici 18. maddesinde ve 5510 sayılı Kanunun Geçici 8. maddesinde belirtilen sürede zorunlu Bağ-Kur sigortalısı olarak tescili yönünde herhangi bir talebi bulunmadığı anlaşılmakla davanın reddine karar verilmesi gerekirken mahkemece bu maddi ve hukuki olgular gözetilmeksizin davanın kabulüne karar verilmiş olması usul ve yasaya aykırı olup bozma nedenidir.
+O halde, davalı Kurumun bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ: Hükmün yukarıda açıklanan nedenlerle BOZULMASINA, aşağıda yazılı temyiz harcının temyiz edenlerden davacıya yükletilmesine, 26/06/2014 gününde oybirliğiyle karar verildi.
