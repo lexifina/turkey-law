@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2014/11878 E. , 2014/12619 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Sahte fatura düzenlemek
+HÜKÜM : Beraat
+
+Suçtan zarar gören şikayetçi vekilinin 02.02.2010 tarihli celsede, 05.10.2009 tarihli dilekçe ile katılma isteminde bulunmuş olması karşısında, bu isteğinin karara bağlanmadığının anlaşılmasına göre; şikayetçinin 5271 sayılı CMK'nun 260/1. maddesi gereğince yasa yollarına başvurma hakkı bulunduğu kabul edilip aynı Yasanın 237/2. maddesi uyarınca davaya katılan olarak katılmasına karar verilerek, katılan vekilinin temyizinin ... hakkında verilen beraat kararına ilişkin olduğu anlaşılmakla bu kararlara hasren yapılan incelemede;
+5237 sayılı Türk Ceza Kanununun 7 ve 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükmü uyarınca; sanığa yüklenen “2004 ve 2005 takvim yılında sahte fatura düzenlemek” suçunun yasada gerektirdiği cezasının türü ve üst sınırı itibariyle tabi olduğu, suç tarihlerinde yürürlükte bulunan ve lehe olan 765 sayılı TCK’nun 102/4 ve 104/2. maddelerinde öngörülen dava zamanaşımının, suçun işlendiği 31.12.2004 ile 28.02.2005 tarihlerinden hüküm tarihine kadar gerçekleştiği gözetilmeden, yargılamaya devamla yazılı şekilde hüküm kurulması,
+Yasaya aykırı ve katılan vekilinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün bu sebepten dolayı 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nun 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılama yapılmasını gerektirmediğinden, aynı Yasanın 322. maddesindeki yetkiye dayanılarak sanık hakkında açılan kamu davalarının gerçekleşen zamanaşımı nedeniyle 765 sayılı TCK’nun 102/4, 104/2 ve 5271 sayılı Kanun'un 223/8. maddeleri uyarınca DÜŞÜRÜLMESİNE, 26.06.2014 gününde oybirliği ile karar verildi.
