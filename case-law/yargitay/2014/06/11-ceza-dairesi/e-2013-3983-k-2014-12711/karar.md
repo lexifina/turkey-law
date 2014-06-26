@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2013/3983 E. , 2014/12711 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Ceza Mahkemesi
+SUÇ : Ticareti usulüne aykırı terk etmek
+HÜKÜM : Sanığın beraatine dair
+
+Yüklenen suçun yasal unsurları itibariyle oluşmadığı dosya içeriğine uygun şekilde gerekçeleri gösterilerek mahkemece kabul ve takdir kılınmış olduğundan şikayetçi vekilinin temyiz itirazlarının reddiyle hükmün istem gibi ONANMASINA, 26.06.2014 gününde oybirliği ile karar verildi.
