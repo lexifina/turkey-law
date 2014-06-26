@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2014/8012 E. , 2014/9137 K.
+
+"İçtihat Metni"MAHKEMESİ :SULH HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Yargıtay bozma ilamında özetle; “tapu iptal tescil davalarında davanın tapu kaydında malik görünen kişi ya da kişilere yöneltilmesi gerektiği, somut olayda her ne kadar davalı olarak gösterilmiş ise de Hazinenin, iptali istenen tapu kaydının maliki olmadığı belirtilerek Hazine hakkındaki davanın husumet nedeniyle reddi gerekirken yazılı şekilde karar verilmesinin isabetsiz olduğu" gereğine değinilmiştir. Mahkemece bozma ilamına uyularak yapılan yargılama sonunda davacının davasının ... yönünden kabulü ile, çekişmeli 110 ada 6 parsel sayılı 56,37 m2 yüzölçümlü değirmen ve arsası cinsi taşınmazın tapusunun iptali ile davacı Abdülkadir Karakadıoğlu adına tapuya kayıt ve tesciline, davalılardan Hazine aleyhine açılan davanın husumet nedeniyle reddine karar verilmiş; hüküm, davalı Hazine temsilcisi tarafından temyiz edilmiştir.
+Dosya içeriğine, mahkemece hükmüne uyulan bozma kararında açıklandığı gibi işlem yapılıp sonucuna göre hüküm verilmiş olmasına, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde bulunmayan temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, 26.06.2014 gününde oybirliği ile karar verildi.
