@@ -1,0 +1,16 @@
+18. Hukuk Dairesi 2014/10355 E. , 2014/11472 K.
+
+"İçtihat Metni"MAHKEMESİ : İzmir 1. Asliye Hukuk Mahkemesi
+TARİHİ : 12/12/2012
+NUMARASI : 2011/450-2012/566
+
+Dava dilekçesinde, kamulaştırmasız el atma nedenine dayalı olarak taşınmaz bedelinin tahsili istenilmiştir. Mahkemece davanın kısmen kabulüne karar verilmiş, hüküm davalı idare vekili tarafından temyiz edilmiştir.
+Y A R G I T A Y K A R A R I
+Temyiz isteminin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+Mahkemece bilirkişi incelemesi yaptırılmışsa da alınan rapor hüküm kurmaya elverişli değildir. Şöyle ki;
+1-2942 sayılı Kamulaştırma Yasası'nın 4650 sayılı Yasayla değişik 11. maddesinin birinci fıkrasının (g) bendi gereğince arsalarda kamulaştırma gününden önceki özel amacı olmayan emsal satışlara göre değer tespiti gerekir. Satış akit tablosunun incelenmesinden, hükme esas alınan bilirkişi kurulu raporunda somut emsal alınarak incelenen E.Mahallesi .ada .parsel sayılı taşınmazın 04.10.2007 tarihli satışının serbest satış olmadığı, tarafları ve taşınmazın nitelikleri dikkate alındığında belediye encümeni kararıyla açık artırma ile B.S. İnşaat Sanayi Ticaret Limited Şirketine satıldığı, bu haliyle ticari amaçlı bir satış olduğu ve taşınmazın gerçek değerini yansıtmadığı izlenimini uyandırmaktadır.
+Öte yandan dosya içerisindeki bilgi ve belgelerin incelenmesinden dava konusu taşınmazın dava tarihi itibariyle zayiat nedeniyle kesinti yapılmış imar parseli olduğu, emsal olarak alınan E. Mahallesi.ada . parsel sayılı taşınmazın ise satış tarihi itibariyle kadastro parseli olduğu anlaşılmaktadır. Bursa gibi büyük şehirlerde yukarıda açıklanan bu özellikler itibarıyla dava konusu taşınmaza daha yakın konumda ve değerlendirme tarihine yakın satış tarihli taşınmaz satışlarının bulunması mümkün olduğu halde hükme esas alınan bilirkişi raporunda dava konusu taşınmaz ile yukarıda açıklanan özellikler itibarıyla benzer özellikler taşımayan E.Mahallesi .ada . parselin satışının somut emsal alınmış olması ve dava konusu taşınmazın belirlenen m² değerine % 40 düzenleme ortaklık payı ilave edilmesi,
+Bu sebeple bilirkişi kurulunun emsal seçimini isabetli yaptıklarından söz edilemez. Emsalin özel amaçlı olmayan, özel nitelikleri bulunmayan taşınmaz satışlarından seçilmesi gerekirken, bu hususlar dikkate alınmadan düzenlenen bilirkişi kurulu raporuna göre hüküm kurulması,
+2-11.06.2013 tarihinde yürürlüğe giren 6487 sayılı Yasa ile 2942 sayılı Kamulaştırma Kanununun değiştirilen Geçici 6. maddesinin 7 ve 13. fıkralarında getirilen “Bu madde kapsamında açılan davalarda mahkeme ve icra harçları ile her türlü vekalet ücretleri bedel tespiti davalarında öngörülen şekilde maktu olarak belirlenir.” ve “…bu fıkra kapsamında kalan taşınmazlar hakkında açılan ve kesinleşmeyen davalarda da uygulanır.” düzenlemeleri karşısında maktu vekalet ücreti takdir edilmesi ve karar ve ilam harcının maktu olarak alınması gerektiğinin düşünülmemesi,
+Doğru görülmemiştir.
+Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA, temyiz peşin harcının istek halinde temyiz edene iadesine, 26.06.2014 gününde oybirliğiyle karar verildi.
