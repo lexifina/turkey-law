@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2014/10847 E. , 2014/15924 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+
+Dairemizce verilen 28/01/2014 gün ve 2013/26381 Esas, 2014/1753 sayılı karara Yargıtay Cumhuriyet Başsavcılığınca itiraz edilmekle, 5271 sayılı CMK'nın 308. maddesine 02/07/2012 gün ve 6352 sayılı Kanunun 99. maddesi ile eklenen 3. fıkra uyarınca itiraz konusu değerlendirildi;
+İncelenen dosyada, Nizip 2. Asliye Ceza Mahkemesi'nin 02/02/2012 tarih, 2009/126 Esas, 2012/90 sayılı kararı ile 2863 sayılı Kültür ve Tabiat Varlıklarını Koruma Kanunu'na aykırılık suçundan sanıklar ..., ..., ..., ..., ... ve ...'ın 5271 sayılı CMK'nın 223/2-e maddesi uyarınca beraatlerine hükmedildiği, kararın katılan vekili ve mahalli Cumhuriyet savcısı tarafından temyizi üzerine Dairemizin itiraza konu ilamı ile, katılan vekilinin temyiz isteminin süre yönünden reddine, mahalli Cumhuriyet savcısının temyiz istemi süresinde kabul edilerek, sanıklar hakkındaki beraat hükmünün bozulmasına karar verildiği anlaşılmakla;
+Gereği düşünüldü:
+1- Yargıtay Cumhuriyet Başsavcılığı itirazının KABULÜNE,
+2- 28/01/2014 gün ve 2013/26381-2014/1753 sayılı ilamın (B) bendinde yer alan BOZMA kararının KALDIRILMASINA,
+3- Ayrıntıları Yargıtay Ceza Genel Kurulu'nun 10/06/2014 gün ve 2013/834 Esas, 2014/321 sayılı kararında belirtildiği üzere, 6217 sayılı Kanun'un 26. maddesi ile 5320 sayılı Ceza Muhakemesi Kanunu'nun Yürürlük ve Uygulama Şekli Hakkında Kanuna eklenen geçici 3. madde uyarınca mahalli Cumhuriyet savcılarının, duruşmalarına iştirak etmedikleri Asliye Ceza Mahkemesi kararlarına karşı, 5320 sayılı Kanun'un 8. maddesi uyarınca halen yürürlükte olan 1412 sayılı CMUK'un 310. maddesinin 3. fıkrası kıyasen uygulanmak suretiyle, tefhim tarihinden itibaren bir ay içinde temyiz kanun yoluna başvurabilecekleri, temyiz süresinin görüldü ile değil tefhimle başlayacağı, 02/02/2012 tarihinde verilen hükme karşı 05/03/2012 tarihinde yapılan temyiz isteminin süresinde olmadığı anlaşılmakla, mahalli Cumhuriyet savcısının temyiz isteminin 1412 sayılı CMUK'un 310 ve 317. maddeleri uyarınca REDDİNE, 26/06/2014 tarihinde oybirliğiyle karar verildi.
