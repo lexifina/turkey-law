@@ -1,0 +1,7 @@
+15. Ceza Dairesi 2014/13815 E. , 2014/12994 K.
+
+"İçtihat Metni"
+Mala zarar verme suçundan sanıklar ... ve ...'nun, 5237 sayılı Türk Ceza Kanunu'nun 5237 sayılı TCK'nın 151/1,29/1,62, 51 maddeleri gereğince; 2 ay 15 gün hapis cezası ile cezaladırılmalarına dair Denizli 8. Asliye Ceza Mahkemesi'nin 13.07.2011 tarihli ve 2010/558 esas, 2011/634 karar sayılı karar lehine vaki temyiz istemi üzerine bozma talebine dayanılarak dava dosyası Yargıtay Cumhuriyet Başsavcılığının 08.10.2012 tarih ve 2012/230784 sayılı tebliğnamesi ile dairemize gönderilmiş, Dairemizin 29.05.2014 tarih ve 2013/23021 Esas 2014/10751 sayılı kararıyla mala zarar verme suçundan kurulan hükmün bozulmasına karar verilmiştir.
+6352 sayılı Yargı Hizmetlerinin Etkinleştirilmesi Amacıyla Bazı Kanunlarda Değişiklik Yapılmasına ve Basın Yoluyla İşlenen Suçlara İlişkin Dava ve Cezaların Ertelenmesi Hakkında Kanunun yürürlüğe girmesi üzerine anılan kanunun 99. maddesiyle değişik 5271 sayılı CMK'nın 308. maddesi uyarınca Yargıtay Cumhuriyet Başsavcılığından yapılan itiraz üzerine Dosya incelenerek gereği düşünüldü.
+Yargıtay Cumhuriyet Başsavcılığının itiraz dilekçesinde ileri sürülen düşünce yerinde görülmediğinden REDDİNE,
+Dairemizin 29.05.2014 tarih ve 2013/23021 Esas 2014/10751 sayılı kararının KALDIRILMASINA YER OLMADIĞINA, itirazın incelenmesi için dosyanın Yargıtay Ceza Genel Kurul Başkanlığına sunulmak üzere Yargıtay Cumhuriyet Başsavcılığına GÖNDERİLMESİNE, 26.06.2014 tarihinde oybirliğiyle karar verildi.
