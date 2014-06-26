@@ -1,0 +1,9 @@
+16. Hukuk Dairesi 2014/9522 E. , 2014/9179 K.
+
+"İçtihat Metni"MAHKEMESİ : BOYABAT ASLİYE HUKUK MAHKEMESİ
+TARİHİ : 06/11/2013
+NUMARASI : 2013/48-2013/1655
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Davacı, D.. (..) Köyü çalışma alanında bulunan ve 1956 yılında yapılan kadastro çalışmaları sırasında nehir yatağı olarak tespit harici bırakılan taşınmazın bir bölümü hakkında kazandırıcı zamanaşımı zilyetliğine dayanarak tescil istemiyle dava açmıştır. Mahkemece yapılan yargılama sonunda davanın kabulüne, 17.04.2012 tarihli bilirkişi raporunda (A) harfi ile gösterilen 3.032,49 metrekare yüzölçümündeki taşınmazın davacı M.. M.. adına tesciline karar verilmiş; hüküm, davalı Hazine temsilcisi tarafından temyiz edilmiştir.
+Kadastro sırasında tescil harici yerler için açılan tescil davalarında, TMK’nın 713/3. maddesi uyarınca Hazine ve ilgili kamu tüzel kişilerine yasal hasım olarak husumetin yöneltilmesi zorunludur. Somut olayda; dava konusu yerin Ç.. Köyünde bulunması nedeniyle Hazine ile birlikte Ç..Köyü Tüzel Kişiliğine de husumet yöneltilmesi gerekmektedir. Ç..Köyü Tüzel Kişiliğine husumet yöneltilmemiş, dolayısıyla davada taraf teşkili sağlanmamıştır. Ç.. Köyü Tüzel Kişiliğinin davaya dahil edilmesi suretiyle husumet yaygınlaştırılmalı, dava dilekçesi ve duruşma günü yöntemine uygun şekilde Ç.. Köyü Tüzel Kişiliğine tebliğ edilerek taraf teşkili sağlanmalı, bundan sonra işin esası hakkında bir karar verilmelidir. Temyiz itirazları açıklanan nedenlerle yerinde görüldüğünden kabulü ile hükmün BOZULMASINA, bozma nedenine göre sair yönlerin şimdilik incelenmesine yer olmadığına, 26.06.2014 gününde oybirliği ile karar verildi.
