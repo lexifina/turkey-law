@@ -1,0 +1,10 @@
+5. Ceza Dairesi 2014/4286 E. , 2014/7123 K.
+
+"İçtihat Metni"
+Esas No : 2014/4286
+Karar No : 2014/7123
+Tebliğname No : KYB - 2013/394246
+
+Kullanmak için uyuşturucu ve uyarıcı madde kabul etmek veya bulundurmak suçundan sanıklar M.. A.. ve Y.. O.. haklarında yapılan yargılama sonucunda, mahkemenin görevsizliğine, 5237 sayılı Türk Ceza Kanununun 188. maddesi uyarınca yargılama yapılmak üzere dosyanın yetkili ve görevli nöbetçi Kocaeli Ağır Ceza Mahkemesine gönderilmesine dair Gölcük 2. Sulh Ceza Mahkemesinin 07/10/2013 tarihli ve 2013/527 Esas, 2013/83 sayılı Kararına karşı yapılan itirazın kabulüne ve görevsizlik kararının kaldırılmasına ilişkin Gölcük 2. Asliye Ceza Mahkemesinin 31/10/2013 tarihli ve 2013/81 Değişik İş sayılı Kararının;
+Dosya kapsamına göre, sanıkların üzerlerine atılı eylemlerin uyuşturucu madde ticareti yapmaya aracılık suçunu oluşturabileceği, bu eylemi yargılama görevinin de 5235 sayılı Kanunun 10. maddesi gereğince Ağır Ceza Mahkemesine ait olacağı ve delillerin takdiri ile değerlendirilmesinin üst dereceli mahkemeye ait olduğu hususları dikkate alınmaksızın, itirazın reddi yerine yazılı şekilde kabulüne karar verilmiş olmasında isabet görülmediğinden bahisle 5271 sayılı Ceza Muhakemesi Kanununun 309. maddesi uyarınca bozulması lüzumu Yüksek Adalet Bakanlığı Ceza İşleri Genel Müdürlüğü ifadeli 12/12/2013 gün ve 94660652-105-41-10470-2013-18802/75968 sayılı kanun yararına bozmaya atfen Yargıtay Cumhuriyet Başsavcılığından tebliğname ve Yüksek 10. Ceza Dairesinden görevsizlik kararı ile Daireye ihbar ve dava evrakı ile birlikte tevdii kılınmakla gereği düşünüldü:
+Kanun yararına bozma istemine dayanan ihbarname mündeceratı yerinde görüldüğünden talebin kabulü ile Gölcük 2. Asliye Ceza Mahkemesince verilen 31/10/2013 gün ve 2013/81 Değişik İş sayılı kararın CMK'nın 309. maddesi uyarınca BOZULMASINA, bozma sebebine nazaran müteakip işlemlerin merciince yapılmasına, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 26/06/2014 tarihinde oybirliğiyle karar verildi.
