@@ -1,0 +1,11 @@
+20. Hukuk Dairesi 2014/3995 E. , 2014/6882 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki davadan dolayı yerel mahkemece verilen hüküm davalılar Hazine ve Köy Tüzel Kişiliği tarafından temyiz edilmekle, dosya incelendi gereği düşünüldü:
+K A R A R
+Temyiz incelemesi yapılabilmesi için;
+1) Çekişmeli 557 parsel sayılı taşınmaza komşu bulunan 569, 553, 555, 549, 450, 558, 559, 560, 561, 568, 590, 591, 592, 594, 595, 596, 637, 638, 639, 640 ve 641 parseller; 321 parsele komşu bulunan 257, 256, 255, 239, 298, 299, 302, 303, 306, 307, 308, 309, 310, 311, 317, 315, 316 ve 375 parseller ile güneyinde kalıp parsel numarası anlaşılamayan taşınmaz; 570 parsele komşu bulunan 551, 550, 549, 548, 547, 546, 544, 543, 485, 486, 571, 572, 573, 574, 575, 576, 577, 578 ve 579 sayılı parsellere ait kesinleşme şerhleri de bulunan tutanak örneklerinin, varsa tesbitte esas alınan tapu ve vergi kaytılarının, itirazlı olmaları halinde ilgili dava dosyalarının,
+2) Bilirkişilerce incelemesi yapılmış bulunan 1959- 1960 tarihli memleket haritalarının yapımında yararlanılan hava fotoğrafının getirtilerek,
+3) Daha sonra dava dosyasının, hükme esas alınan raporu düzenleyen fen ve orman bilirkişilerine verilerek getirtilen bu orijinal renkli 1959- 1960 basım tarihli memleket haritası ile bu haritaların yapılında kullanılan hava fotoğrafının (1/5000 ve 1/10000 ölçekli olarak ayrı ayrı) ölçeğini kadastro paftası ölçeğine, yine kadastro paftası ölçeğinin de memleket haritası ve hava fotoğrafı ölçeğine bilgisayar ortamında (Net-Cad veya benzeri programlar kullanılarak) çevrildikten sonra, her iki harita komşu ve yakın komşu parselleri de gösterecek şekilde birbiri üzerine aplike edilmek suretiyle, çekişmeli taşınmazların konumunu çevre parsellerle birlikte haritalar üzerinde gösterecekleri müşterek imzalı raporun bu dosya arasına konulması,Ayrıca, dava dosyasının 6100 sayılı Kanunun geçici 3. maddesi atfıyla H.U.M.K.'nun 433/3. maddesi ve Hukuk Muhakemeleri Kanunu Yönetmeliğine uygun olarak tarih ve işlem sırasına göre düzenlenip, dizi pusulasına bağlandıktan sonra gönderilmesi gerekmektedir.
+SONUÇ: Değinilen eksiklikler giderilmek üzere, dosyanın yerel mahkemeye gönderilmesine 26/06/2014 günü oy birliği ile karar verildi.
