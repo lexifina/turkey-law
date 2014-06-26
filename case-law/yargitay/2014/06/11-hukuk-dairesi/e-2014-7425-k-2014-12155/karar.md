@@ -1,0 +1,12 @@
+11. Hukuk Dairesi 2014/7425 E. , 2014/12155 K.
+
+"İçtihat Metni"
+MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen davada Asliye Hukuk Mahkemesi’nce verilen 27.12.2012 gün ve 2010/246-2012/626 sayılı kararı bozan Daire’nin 04.12.2013 gün ve 2013/9364-2013/22012 sayılı kararı aleyhinde davacılar vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği görüşülüp düşünüldü:
+Davacılar vekili, müvekkillerinin ortağı oldukları yapı kooperatifi aracılığıyla toplu konut kredisi kullandıklarını, davacıların TOKİ’nin 2008 yılının Temmuz-Ağustos aylarında borcun tamamını kapatmak isteyenlere tanıdığı indirimden yararlanmak için bankaca hesaplanan 4.500,00 TL ve 5.245,00 TL tutarındaki iki ayrı kredi miktarını 29.08.2008 tarihinde yatırmalarına rağmen şube müdürünün işlemi onaylamaması sebebiyle TOKİ hesabına geçmeyip 12.09.2008 tarihinde davacılara iade edildiğini, müvekkillerinin erken ödemeye dayalı indirim imkanından yararlanamadıklarını, kredi şartları nedeniyle sigorta primi ödemek zorunda kaldıklarını, fazlaya ilişkin haklarını saklı tutarak Aydın 2. Sulh Hukuk Mahkemesi'nin 2008/910 Esas sayılı dosyasında açtıkları davada alınan bilirkişi raporunda toplam 14.420,22 TL alacaklı olduklarının belirlendiğini, o dosyada 1.000,00 TL talep ettiklerini ileri sürerek, 13.420,22 TL’nin temerrüt faiziyle birlikte tahsilini talep ve dava etmiştir.
+Davalı temsilcisi, davaya cevaplarını bildirmemiştir.
+Mahkemece, davanın kabulüne dair verilen karar, davalı vekilinin temyiz istemi üzerine Dairemizce bozulmuştur.
+Bu kez davacılar vekili karar düzeltme isteminde bulunmuştur.
+Yargıtay ilamında benimsenen gerektirici sebeplere göre, davacılar vekilinin HUMK’nın 440. maddesinde sayılan hallerden hiçbirini ihtiva etmeyen karar düzeltme isteğinin reddi gerekir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacılar vekilinin karar düzeltme isteğinin HUMK’nın 442. maddesi gereğince REDDİNE, alınması gereken 52,40 TL karar düzeltme harcı peşin ödenmiş olduğundan yeniden alınmasına yer olmadığına, 3506 sayılı Yasa ile değiştirilen HUMK'nın 442/3. maddesi hükmü uyarınca, takdiren 228,00 TL para cezasının karar düzeltilmesini isteyen davacılardan alınarak Hazine’ye gelir kaydedilmesine, 26.06.2014 tarihinde oybirliğiyle karar verildi.
