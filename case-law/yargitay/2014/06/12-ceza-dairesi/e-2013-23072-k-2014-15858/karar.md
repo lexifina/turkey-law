@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2013/23072 E. , 2014/15858 K.
+
+"İçtihat Metni"Mahkemesi :Sulh Ceza Mahkemesi
+Suç : Trafik güvenliğini tehlikeye sokma
+Hüküm : TCK’nın 179/3-2, 62/1, 50/1-a, 52/4. maddeleri yarınca mahkumiyet
+
+Trafik güvenliğini tehlikeye sokma suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, incelenen dosya kapsamına göre, sanığın sair temyiz itirazlarının reddine, ancak;
+Sanık hakkında hükmedilen 5 ay hapis cezasının adli para cezasına çevrilmesi sırasında adli para cezasının belirlenmesine esas tam gün sayısının belirtilmemesi, keza bir gün karşılığı adli para cezasının belirlenmesine yasal dayanak oluşturan TCK'nın 52/2. maddesinin gösterilmemesi suretiyle 5271 sayılı CMK'nın 232/6. ve TCK'nın 52/2-3. maddelerine aykırı davranılması,
+Kanuna aykırı olduğundan, hükmün bu sebeplerden dolayı 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince BOZULMASINA, belirtilen hususların yeniden yargılama yapılmaksızın aynı Kanunun 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, hükmün adli para cezasına çevirme konulu 5. paragrafının karardan çıkartılarak yerine “sanık hakkında hükmolunan kısa süreli hürriyeti bağlayıcı cezanın suçun işlenmesindeki özelliklere ve sanığın kişiliği ile sosyal ve ekonomik durumuna göre TCK'nın 50/1-a maddesi uyarınca adli para cezasına çevrilmesine; TCK'nın 52/3. maddesi gereğince adli para cezasının belirlenmesine esas tam gün sayısının 125 tam gün olarak belirlenmesine; TCK'nın 52/2. maddesi gereğince sanığın ekonomik ve diğer şahsi halleri göz önünde bulundurularak bir gün karşılığı adli para cezasının takdiren 20 TL olarak hesabıyla 3.000 TL adli para cezası ile cezalandırılmasına” bendinin eklenmesi suretiyle, sair yönleri usul ve kanuna uygun bulunan hükmün isteme uygun olarak DÜZELTİLEREK ONANMASINA, 26. 06.2014 tarihinde oybirliğiyle karar verildi.
