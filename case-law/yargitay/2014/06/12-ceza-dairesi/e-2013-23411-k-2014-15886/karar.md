@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2013/23411 E. , 2014/15886 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm : TCK'nın 85/1, 22/3, 62/1, 53/6. maddeleri gereğince mahkûmiyet, sürücü belgesinin geri alınması
+
+Taksirle öldürme suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Taksirli suçlar açısından temel cezanın belirlenmesinde TCK'nın 61/1 ve 22/4. maddelerinde yer alan ölçütlerden olan failin kusuru, meydana gelen zararın ağırlığı, suçun işleniş biçimi ile suçun işlendiği yer ve zaman nazara alınmak suretiyle TCK'nın 3/1. maddesi uyarınca işlenen fiilin ağırlığıyla orantılı olacak şekilde maddede öngörülen alt ve üst sınırlar arasında hakkaniyete uygun bir cezaya hükmolunması gerekirken, mahkemenin kabulü ve oluşa göre; 213 promil alkollü sanığın idaresindeki otomobil ile seyri sırasında direksiyon hakimiyetini kaybederek, önce orta refüj taşlarına çarparak, savrulup yaklaşık 21 metre sonra orta refüjdeki ağaca çarpması üzerine karşı yön şeridine geçmesi nedeniyle karşı yönden nizami olarak gelen otomobil ile çarpışması sonucunda bir kişinin öldüğü olayda; sanığın tam kusurlu olduğu gözetilerek, alt sınırdan daha fazla uzaklaşılarak hak ve nasafete uygun bir ceza tayini yerine, yazılı şekilde eksik ceza tayini; aleyhe temyiz bulunmadığından bozma nedeni yapılamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafinin, kazaya ölenin neden olduğuna, sanığın kusuru bulunmadığına, cezanın miktarına ve hükmün açıklanmasının geri bırakılmasına karar verilmesi gerektiğine ilişkin temyiz itirazının reddiyle, eleştirilen bu husus dışında sair yönleri usul ve kanuna uygun bulunan hükmün isteme uygun olarak ONANMASINA, 26/06/2014 tarihinde oybirliğiyle karar verildi.
