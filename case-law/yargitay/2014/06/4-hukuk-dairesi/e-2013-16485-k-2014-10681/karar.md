@@ -1,0 +1,10 @@
+4. Hukuk Dairesi 2013/16485 E. , 2014/10681 K.
+
+"İçtihat Metni"MAHKEMESİ : Malkara Asliye Hukuk Mahkemesi
+
+Davacı M.. D.. vekili tarafından, davalı M.. M.. aleyhine 21/02/2011 gününde verilen dilekçe ile manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne dair verilen 04/06/2013 günlü kararın Yargıtay’ca incelenmesi davacı vekili ile davalı tarafından süresi içinde istenilmekle temyiz dilekçelerinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+1-Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre davacının tüm, davalının aşağıdaki bendin kapsamı dışındaki temyiz itirazları reddedilmelidir.
+2-Davalının diğer temyiz itirazlarına gelince;
+Dava, haksız şikayet iddiasına dayalı manevi tazminat istemine ilişkindir. Mahkemece davanın kısmen kabulüne karar verilmiş, hüküm, taraflarca temyiz edilmiştir.
+6100 sayılı HMK' nın 26. maddesi uyarınca hakim, tarafların talep sonuçlarıyla bağlı olup; ondan fazlasına hükmedemez. Dava dilekçesinde, faiz başlangıcı yönünden herhangi bir tarih belirtilmemiştir. Mahkemece bu kurala aykırı olarak olay tarihinden faize hükmedilmesi doğru değildir. Ancak; bu yanılgının giderilmesi yeniden yargılamayı gerektirmediğinden, 6100 sayılı HMK'nun geçici 3. maddesi uyarınca temyiz hükümleri bakımından halen yürürlükte bulunan 1086 sayılı HUMK.'nun 438. maddesi uyarınca kararın düzeltilerek onanması gerekmiştir.
+SONUÇ: Temyiz olunan kararın, yukarıda (2) no'lu bentte gösterilen nedenle hüküm fıkrasının 1. bendindeki "27/10/2008" tarihinin silinerek yerine "dava" sözcüğünün yazılmasına, davacının tüm, davalının diğer temyiz itirazlarının ise ilk bentte gösterilen nedenle reddi ile kararın düzeltilmiş bu şeklinin ONANMASINA ve aşağıda yazılı onama harcının davacıya yükletilmesine, peşin alınan harcın bundan mahsubuna, davalıdan peşin alınan harcın istek halinde geri verilmesine 26/06/2014 gününde oybirliğiyle karar verildi.
