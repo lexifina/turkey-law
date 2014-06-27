@@ -1,0 +1,8 @@
+12. Ceza Dairesi 2014/8947 E. , 2014/15975 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm : 765 sayılı TCK'nın 455/1, 455/son ve 2918 sayılı Kanun'un 119. maddeleri gereğince mahkumiyet
+
+Taksirle öldürme suçundan sanığın mahkûmiyetine ilişkin hüküm, sanık müdafii ve mahalli Cumhuriyet savcısı tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Sanığa isnat edilen ve daha ağır bir suçu oluşturma ihtimali bulunmayan eylem 765 sayılı TCK’nın 455/1-son maddesinde yaptırıma bağlanmış olup, anılan suç aynı Kanun'un 102/4. maddesi uyarınca 5 yıllık zamanaşımına tabidir. Kesen nedenlerin varlığı halinde süre yeniden işlemekte ise de, bu süre 104/2. maddesi uyarınca en fazla yarı oranında uzayacağından, suç tarihi olan 11.03.2005 tarihinden itibaren 765 sayılı TCK’nın 102/4 ve 104/2. maddelerinde öngörülen 7 yıl 6 aylık zamanaşımı karar tarihinden önce gerçekleştiğinden, davanın zamanaşımı nedeniyle düşmesi yerine yargılamaya devamla sanığın mahkûmiyetine karar verilmesi kanuna aykırı olup, sanık müdafinin ve mahalli Cumhuriyet savcısının temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu sebeple 5320 sayılı Kanun'un 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK’nın 321. maddesi gereğince BOZULMASINA, yeniden yargılamayı gerektirmeyen bu hususta aynı Kanun'un 322. maddesinin verdiği yetkiye dayanılarak karar verilmesi unsurları bulunduğundan, 765 sayılı TCK’nın 102/4, 104/2 ve 5271 sayılı CMK’nın 223/8. maddeleri gereğince kamu davasının isteme uygun olarak DÜŞMESİNE, 27.06.2014 tarihinde oybirliğiyle karar verildi.
