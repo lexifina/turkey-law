@@ -1,0 +1,12 @@
+11. Hukuk Dairesi 2013/5309 E. , 2014/12281 K.
+
+"İçtihat Metni"
+MAHKEMESİ :TİCARET MAHKEMESİ
+
+Taraflar arasında görülen davada Asliye Ticaret Mahkemesi’nce bozmaya uyularak verilen 18.12.2012 tarih ve 2012/437-2012/712 sayılı kararın duruşmalı olarak incelenmesi davalılar vekili tarafından istenmiş olup, duruşma için belirlenen 27.06.2014 günü tebligata rağmen gelen olmadığı yoklama ile anlaşıldı, duruşmalı işlerin yoğunluğu ve süre darlığından ötürü işin incelenerek karara bağlanması ileriye bırakıldı. Tetkik Hakimi ... tarafından düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, müvekkilinin istenildiği an geri alınabileceği ve yüksek oranda faiz verileceği vaadi ile davalı şirkete bağlı yurtdışındaki .... International Marketıng and Tradıng şirketine 25.000 DM ödeme yaptığını, anılan şirketin iflas ettiğini, bu şirket aracılığı ile yurtdışında toplanan paraların davalıların hesabına aktarıldığını, müvekkilinin ortak olma amacının bulunmadığını, davalıların SPK, Bankalar Kanunu ve TTK’ya aykırı olarak para topladıklarını ileri sürerek, müvekkili ile davalılar arasında var olduğu iddia edilen ilişkinin hükümsüzlüğünü ve 26.253,54 TL’nin temerrüt faizi ile birlikte davalılardan tahsilini talep ve dava etmiştir.
+Davalılar vekili, davacının dava dışı .... International Marketing and Tradıng AG'ye sessiz ortak olduğunu ve bu şirkete para verdiğini, davacı ile davalılar arısında ticari ya da hukuki ilişki bulunmadığından davalılara husumet yöneltilemeyeceğini, zamanaşımı süresinin dolduğunu savunarak, davanın reddini istemiştir.
+Mahkemece, bozma ilamına uyularak yapılan yargılama sonunda, davacının davasının kabulü ile 26.253,54 TL’nin faizi ile birlikte davalılardan müştereken ve müteselsilen tahsiline karar verilmiştir.
+Kararı, davalılar vekili temyiz etmiştir.
+Dosyadaki yazılara, mahkemece uyulan bozma kararı gereğince hüküm verilmiş olmasına ve delillerin takdirinde bir isabetsizlik bulunmamasına göre, davalılar vekilinin bütün temyiz itirazları yerinde değildir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davalılar vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı bakiye 1.378,55 TL temyiz ilam harcının temyiz eden davalılardan alınmasına, 27.06.2014 tarihinde oybirliğiyle karar verildi.
