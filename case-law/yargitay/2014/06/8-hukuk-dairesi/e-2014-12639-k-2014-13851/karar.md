@@ -1,0 +1,10 @@
+8. Hukuk Dairesi 2014/12639 E. , 2014/13851 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+DAVA TÜRÜ : Tapu iptali, tescil ve tazminat
+
+K A R A R
+
+1- Davacı vekili Av. ... 05.06.2012 tarihli dilekçesiyle..... Asliye Hukuk Mahkemesi'nin 2010/132 Esas sayılı dosyasına sunduğu....l Ticaret Sicil Memurluğu'nun 21.01.1983 tarih ve 1983/1057 sayılı belge ile idare meclisi reisi ....ve idare meclisi azası .... ’ın birlikte ya da gerektiğinde ayrı ayrı bir takım yetkilerin tanındığı, ancak gerek dosya arasında bulunan ve gerekse dairece eksiklikten istenen ticaret sicil gazetesinde yayınlanan davalı ....Tarım İnşaat ve Turizm A.Ş.’ye ait sözleşmelerde tarih ve sayısı verilen yazıda yer alan yetkiyi içeren herhangi bir açıklamaya rastlanılmadığından .... Ticaret Sicil Memurluğu'nun 21.01.1983 tarih ve 1983/1057 sayılı belgesi esas alınarak buna göre bu tarihlerde ticaret sicil gazetesinde belgede yer alan yetkileri içeren ticaret sicil gazetesinin olup olmadığı hususunun sözü edilen belge eklenmek suretiyle bağlı olduğu ticaret sicil memurluğundan sorulması, varsa bu yetkiyi kapsayan ticaret sicil gazetesinin gönderilmesinin istenmesi, gönderildiğinde dosya arasına konulması, veya yazı cevabının dosyaya eklenmesi,
+2- Yine ....Ticaret Sicil Müdürlüğü'nün 21.01.1983 tarih 1983/1057 sayılı belgesi eklenmek suretiyle durumun şirketin tasfiye halinde olduğu göz önünde bulundurularak tasfiye kurulundan aynı hususların sorulması, belgede yer alan 18.06.1982 tarihli idare meclisi kararının getirtilerek dava dosyası ile birleştirilmesi ya da buna ilişkin yazı cevabının dosyaya konulması,
+3- Harici satışın yapıldığı 25.05.1992 tarihi itibariyle .... Şirketi'nde imzaya yetkili kişileri gösteren idare meclisi kararlarıyla buna ilişkin ticaret sicil gazetesinin hem tasfiye kurulundan hem de ilgili ticaret sicil memurluğundan sorulması, alınacak cevapların dosyayla birleştirilmesi, ondan sonra temyiz incelemesi yapılmak üzere geri çevrilmesi için dosyanın Yerel Mahkeme'ye GÖNDERİLMESİNE, 30.06.2014 tarihinde oybirliğiyle karar verildi.
