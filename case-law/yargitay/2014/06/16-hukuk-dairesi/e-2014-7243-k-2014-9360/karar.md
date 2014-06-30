@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2014/7243 E. , 2014/9360 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında ... Köyü çalışma alanında bulunan temyize konu 115 ada 234 parsel sayılı 5491,08 metrekare yüzölçümündeki taşınmaz kazandırıcı zamanaşımı zilyetliği nedeniyle davalı ... adına tespit edilmiştir. Davacı ..., miras yoluyla gelen hakka dayanarak dava açmıştır. Yargılama sırasında Hazine taşınmazın ... Yaylası olarak bilinen kadim yayla sınırları içinde kaldığı, devletin hüküm ve tasarrufu altındaki yerlerden olduğu ve zilyetlikle iktisap şartlarının oluşmadığı iddiası ile Hazine adına tescil istemiyle davaya katılmıştır. Mahkemece yapılan yargılama sonunda davacı ...'ın davasının reddine, katılan Hazine'nin davasının kabulüne, çekişmeli 115 ada 234 parsel sayılı taşınmazın yayla vasfıyla sınırlandırılarak özel siciline yazılmasına karar verilmiş; hüküm, davalı ... vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı bakiye temyiz karar harcının temyiz edenden alınmasına, 30.06.2014 gününde oybirliği ile karar verildi.
