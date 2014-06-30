@@ -1,0 +1,12 @@
+11. Hukuk Dairesi 2014/6564 E. , 2014/12457 K.
+
+"İçtihat Metni"
+MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen davada .... Asliye Hukuk Mahkemesi’nce bozmaya uyularak verilen 23/05/2013 tarih ve 2013/185-2013/255 sayılı kararın Yargıtayca incelenmesi davacı vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili,davalının, şirkete ortak olurken koymayı taahhüt ettiği sermayeyi ödemediğini, daha sonra sahip olduğu 18.000 hissenin 17.595 adedini diğer ortak Yılmaz Atila'nın oğlu Bülent Atila'ya devrettiğini ancak ana sözleşme gereğince tamamı devredilemediği için 405 hisseyi uhdesinde tuttuğu ve ana sözleşme gereğince 405 hissenin 2 yıllık süre bitiminde hiç bir bedel talep edilmeden devredilmesinin kararlaştırıldığını, davalının buna ilişkin taahhütnameyi imzaladığı halde bu taahhüdünü yerine getirmediğini, ayrıca diğer ortaklara karşı olumsuz tavırlar sergileyerek ortaklar arasına nifak soktuğunu ve şirketin gelişmesini engellediğini, bu nedenlerle 17.02.2009 tarihli toplantı ile davalının ortaklıktan çıkartılması yönünde karar alınarak noter marifetiyle davalıya bildirildiğini, davalının kararı kabul etmeyerek soyut iddialarda bulunup şirketin tasfiye haline girmesine sebep olduğunu, davalının haksız olarak ortaklık hisselerini elinde bulundurduğunu ve şirketin işleyişi ve gelişmesine engel olduğunu ileri sürerek, davalının ortaklıktan çıkarılmasına karar verilmesini talep ve dava etmiştir.
+Davalı vekili, ortaklıktan çıkarılma sebeplerinin gerçekleşmediğini savunarak, davanın reddini istemiştir.
+Mahkemece, uyulan bozma ilamı ve tüm dosya kapsamına göre, ortaklıktan çıkarılma şartları oluşmadığı gerekçesiyle, davanın reddine karar verilmiştir.
+Kararı, davacı vekili temyiz etmiştir.
+Dosyadaki yazılara, mahkemece uyulan bozma kararı gereğince hüküm verilmiş olmasına göre, davacı vekilinin bütün temyiz itirazları yerinde değildir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacı vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, temyiz harcı peşin alındığından başkaca harç alınmasına mahal olmadığına, 30/06/2014 tarihinde oybirliğiyle karar verildi.
