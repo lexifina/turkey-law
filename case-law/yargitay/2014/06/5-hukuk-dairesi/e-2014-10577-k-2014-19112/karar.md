@@ -1,0 +1,9 @@
+5. Hukuk Dairesi 2014/10577 E. , 2014/19112 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+Taraflar arasındaki tavzih isteminden dolayı yapılan yargılama sonunda: Tavzih talebinin kabulüne dair verilen yukarıda gün ve sayıları yazılı tavzihi Yargıtay'ca incelenmesi, tavzih isteyen dahili davalı ... vekilince verilen dilekçe ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+- K A R A R –
+İstem, Dairemizin düzeltilerek onama kararının tavzihen düzeltilmesine ilişkindir.
+Davalı ... vekili 12.02.2014 havale tarihli dilekçesinde; Dairemizin 23.12.2013 gün ve 2013/20405 – 23569 sayılı ilamında yanlışlıkla (Mahkemece ... hakkındaki davanın husumetten reddine, ... aleyhine açılan davanın kabulüne karar verilmiş; hüküm, davalı ... Başkanlığınca temyiz edilmiştir.) yazıldığını, oysa aleyhine açılan davada husumetten reddine karar verilen idarenin kendileri olduğunu beyanla, bu hususun tavzihen düzeltilmesini istemiştir.
+Davalılar aleyhine açılan davada davalı ... yönünden açılan davanın husumetten reddine, diğer davalı idare yönünden kabulüne karar verildiği ve bu hususun Dairemizce de uygun görülmesine rağmen davalı ... Belediye Başkanlığı vekilinin karar düzeltme isteminin kabulü ile düzeltilerek onama ilamında sehven yazılı şekilde hüküm kurulduğu anlaşıldığından,
+Davalı ... vekilinin tavzih isteminin kabulü ile Dairemizin 23.12.2013 gün ve 2013/20405 – 23569 sayılı ilamının 6.paragrafının (Mahkemece ... hakkındaki davanın husumetten reddine, İstanbul Büyükşehir Belediye Başkanlığı aleyhine açılan davanın kabulüne karar verilmiş, hüküm davalı ... Belediye Başkanlığı vekilince temyiz edilmiştir.) şeklinde tavzihen düzeltilmesine, ilamda yapılan bu düzeltminin Dairemizde bulunan aslına da İŞLENMESİNE, 30.06.2014 gününde oybirliğiyle karar verildi.
