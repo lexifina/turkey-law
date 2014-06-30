@@ -1,0 +1,13 @@
+10. Hukuk Dairesi 2014/13131 E. , 2014/16149 K.
+
+"İçtihat Metni"
+Mahkemesi :İş Mahkemesi
+
+Dava, yersiz ödenen aylıkların iadesi için yapılan takipte davalı ...’nin itirazının iptali ile diğer davalı ...’dan ödenen yersiz aylıkların tahsili istemine ilişkindir.
+
+Mahkemece, bozmaya uyularak yapılan yargılama sonunda ilamında belirtildiği şekilde davanın kabulüne karar verilmiştir.
+Hükmün, davalılar avukatı tarafından temyiz edilmesi üzerine, temyiz isteklerinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kâğıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+1-Dosyadaki yazılara, hükmün bozmaya uygun olmasına, toplanan delillere ve hükmün dayandığı gerektirici sebeplere göre, sair temyiz itirazlarının reddi gerekir.
+2-Hukuk Muhakemeleri Kanunu’nun 297. maddesinin (2). fıkrasında, “hükmün sonuç kısmında, gerekçeye ait herhangi bir söz tekrar edilmeksizin, taleplerden her biri hakkında verilen hükümle, taraflara yüklenen borç ve tanınan hakların, mümkünse sıra numarası altında açık, şüphe ve tereddüt uyandırmayacak şekilde gösterilmesi gereklidir”, hükmü öngörülmesine rağmen, Mahkemece hükmün infazında tereddüt oluşturacak şekilde, asıl alacağa takip tarihinden itibaren faiz işletilmesi gerekirken, takip toplamı üzerinden faiz işletilebileceği anlamına gelecek şekilde karar verilmesi, usul ve yasaya aykırı olup, bozma nedenidir.
+Ne var ki; bu aykırılığın düzeltilmesi, yeniden yargılama yapılmasını gerektirmediğinden, hüküm bozulmamalı, 6100 sayılı Hukuk Muhakemeleri Kanunu'nun geçici 3. maddesi gereğince uygulanmakta olan Mülga 1086 sayılı Hukuk Usulü Muhakemeleri Kanununun 438. maddesi uyarınca düzeltilerek onanmalıdır
+SONUÇ: 1-Hüküm fıkrasının 1’inci bendinin silinerek, yerine, “1-Davanın kabulüne; davalı ...’ın ... 1.İcra Müd.nün 2009/647 Esas sayılı icra takibine vaki itirazının iptali ile alacağın % 40 oranındaki inkar tazminatının davalıdan alınıp davacıya verilmesine, davacı kurumca davalı ...’a yersiz ödenen aylıklar tutarı olan 3.592,30 TL nin yersiz çekildiği tarihlerden itibaren ay be ay 22.01.2009 takip tarihine kadar işlemiş 5.839,50 TL nin ve 22.01.2009 tarihinden itibaren asıl alacak olan 3592,30TL’ye işleyecek yasal faizi ile birlikte toplam alacak tutarı olan 9.431,80 TL’nin tahsilde tekerrür olmamak kaydı ile davalılar ... ve ...'tan müştereken ve müteselsilen alınarak davacıya verilmesine,” ibaresinin yazılmasına ve bu şekliyle hükmün DÜZELTİLEREK ONANMASINA, aşağıda yazılı temyiz harcının temyiz eden davalılardan alınmasına, 30.06.2014 gününde oybirliğiyle karar verildi.
