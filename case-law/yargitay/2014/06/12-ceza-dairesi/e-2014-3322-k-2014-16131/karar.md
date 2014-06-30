@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2014/3322 E. , 2014/16131 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Dava : Koruma tedbirleri nedeniyle tazminat
+Hüküm : 5.249,57 TL maddi Ve 10.000 TL manevi tazminatın gözaltı tarihinden itibaren işleyecek yasal faiziyle birlikte davalıdan alınarak davacıya verilmesi
+
+Davacının tazminat talebinin kısmen kabulüne ilişkin hüküm, davacı vekili ve davalı vekili tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Tazminat davasının dayanağını oluşturan Malatya C. Başsavcılığının 17.4.2012 tarih ve 2012/214-2012/34 nolu kovuşturmaya yer olmadığına dair soruşturma dosyasının incelenmesinden; sanık (davacı) hakkında terör örgütü üyesi olma suçundan yürütülen soruşturma sonunda kovuşturmaya yer olmadığına karar verildiği, kararın itiraz edilmeksizin 15.05.2012 tarihinde kesinleştiği, davanın işlem tarihi itibariyle yürürlükte bulunan CMK'nın 142/1. maddesinde öngörülen süre içinde yetkili ve görevli mahkemeye açıldığı, dava için kanunda öngörülen yasal şartların oluştuğu anlaşılmıştır.
+Yapılan incelemeye, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, davacı vekilinin, yerinde görülmeyen tüm; davalı vekilinin ise, diğer temyiz itirazlarının reddine, ancak;
+Davacı tarafından ibraz edilen vekalet ücretine ilişkin banka dekontunun kovuşturmaya yer olmadığına ilişkin karardan sonra 08.10.2012 tarihinde düzenlendiği gözetilerek, karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi gereğince maktu vekalet ücreti olan 360 lira yerine dekontta yazılı 2005 TL'nın maddi tazminata ilave edilmesi suretiyle fazla maddi tazminata hükmedilmesi,
+Kanuna aykırı olup, hükmün bu nedenle 5320 sayılı Kanun'un 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılamayı gerektirmeyen bu konuda, aynı Kanun'un 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden; hükümdeki maddi tazminat miktarının "3.604,57 TL'ye" indirilmesi suretiyle, sair yönleri usul ve kanuna uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 30.06.2014 tarihinde oybirliği ile karar verildi.
