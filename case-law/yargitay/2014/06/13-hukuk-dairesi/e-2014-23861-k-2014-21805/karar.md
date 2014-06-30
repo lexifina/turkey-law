@@ -1,0 +1,6 @@
+13. Hukuk Dairesi 2014/23861 E. , 2014/21805 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Tarafların sıfatına ve uyuşmazlığın niteliğine göre kararın temyizen incelenmesi görevi 2797 sayılı Yargıtay Kanununun 14.maddesi uyarınca 11.Hukuk Dairesinindir.
+SONUÇ: Dairemizin görevsizliğine aynı konuda 11 ve 4 Hukuk Dairesince de görevsizlik kararı verildiğinden görev uyuşmazlığının çözümlenmesi için dosyanın Başkanlar Kuruluna sunulmak üzere Yargıtay Birinci Başkanlığa GÖNDERİLMESİNE, 30.6.2014 gününde oybirliğiyle karar verildi.
