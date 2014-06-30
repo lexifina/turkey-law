@@ -1,0 +1,13 @@
+8. Ceza Dairesi 2014/20375 E. , 2014/16758 K.
+
+"İçtihat Metni"İhbarname No : KYB - 2014/194652
+
+Ruhsatsız silah taşımak suçundan sanık M.. G..'ın, 6136 sayılı Ateşli Silâhlar ve Bıçaklar ile Diğer Aletler Hakkında Kanun'un 13/1, 5237 sayılı Türk Ceza Kanunu'nun 62/1 ve 52. maddeleri gereğince 6.000 Türk lirası adli para cezası ve 25 gün adli para cezası ile cezalandırılmasına dair İstanbul Anadolu 33. Asliye Ceza Mahkemesinin (kapatılan ÜMRANİYE 5. Asliye Ceza Mahkemesi) 24.03.2010 tarihli ve 2009/936 esas, 2010/118 sayılı kararını kapsayan dosyasıyla ilgili olarak;
+Dosya kapsamına göre, 5237 sayılı Türk Ceza Kanunu'nun 52/1 ve 2. fıkrasında yer alan “Adlî para cezası, beş günden az ve kanunda aksine hüküm bulunmayan hâllerde yediyüzotuz günden fazla olamamak üzere belirlenen tam gün sayısının, bir gün karşılığı olarak takdir edilen miktar ile çarpılması suretiyle hesaplanan meblağın hükümlü tarafından Devlet Hazinesine ödenmesinden ibarettir. En az yirmi ve en fazla yüz Türk lirası olan bir gün karşılığı adlî para cezasının miktarı, kişinin ekonomik ve diğer şahsi hâlleri göz önünde bulundurularak takdir edilir.” şeklindeki düzenleme karşısında, 25 gün adlî para cezasının adlî para cezasına çevrilmesi gerektiğinin gözetilmemesinde isabet görülmediğinden bahisle 5271 sayılı CMK.nun 309. maddesi uyarınca anılan kararın bozulması lüzumu Yüksek Adalet Bakanlığı Ceza İşleri Genel Müdürlüğünün 16.05.2014 gün ve 33870 sayılı Kanun Yararına Bozma istemine atfen Yargıtay C.Başsavcılığının 2014/20375 gün ve KYB/2014-194652 sayılı ihbarnamesi ile dairemize tevdii kılınmakla incelendi.
+
+TÜRK MİLLETİ ADINA
+
+Gereği görüşülüp düşünüldü:
+
+Hükümlü hakkında 6136 sayılı Yasaya muhalefet suçundan hürriyeti bağlayıcı ceza yanında hükmedilen 25 gün adli para cezasının TCK.nun 52/2.madde ve fıkrası gereğince adli para cezasına çevrilmemesi,
+Yasaya aykırı ve Adalet Bakanlığı'nın Kanun Yararına Bozma istemine dayalı Yargıtay Cumhuriyet Başsavcılığının ihbarname içeriği bu itibarla yerinde görül- düğünden Ümraniye 5. (İstanbul Anadolu 33.) Asliye Ceza Mahkemesinin 24.03.2010 gün, 2009/936 esas, 2010/118 sayılı kararının CMK.nun 309. maddesi uyarınca (BOZULMASINA), hükme “sanık hakkında hürriyeti bağlayıcı ceza yanında hükmedilen 25 gün adli para cezasının, TCK.nun 52/2. madde ve fıkrası uyarınca günlüğü 20 liradan adli para cezasına çevrilerek 500 TL adli para cezası ile cezalandırılmasına” ibaresinin eklenmesine, infazın bu şekilde yapılmasına, dosyanın Adalet Bakanlığına gönderilmesi için Yargıtay Cumhuriyet Başsavcılığına (TEVDİİNE), 30.06.2014 gününde oybirliğiyle karar verildi.
