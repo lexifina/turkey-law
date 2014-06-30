@@ -1,0 +1,10 @@
+5. Hukuk Dairesi 2014/9389 E. , 2014/19061 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki kamulaştırmasız el atılan muhdesat bedelinin tahsili davasının kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca BOZULMASI hakkında Daireden çıkan kararı kapsayan 04.12.2013 gün ve 2013/8893 Esas - 2013/21590 Karar sayılı ilama karşı davacı vekilince verilen dilekçe ile karar düzeltilmesi istenilmiş olmakla dosyadaki belgeler okunup gereği görüşülüp düşünüldü:
+- K A R A R –
+Dava, kamulaştırmasız el atılan muhdesat bedelinin tahsili istemine ilişkin olup, mahkemece, davanın kabulüne dair verilen karar Dairemizce bozulmuş, bu karara karşı davacı vekilince karar düzeltme isteğinde bulunulmuştur.
+Dosyada bulunan kanıt ve belgelerden; davacının dayandığı 28.11.1971 tarih, cilt 28, sayfa 89, sıra no 20 de kayıtlı bulunan taşınmazın yer aldığı alanın, 18.11.2008 tarihinde tapuya tescili sağlanan tesis kadastrosu nedeniyle orman vasfı ile Hazine adına 102 ada 1 parsel olarak tescil edilmesinden sonra, davacı tarafından yukarıda sözü edilen tapu kaydına dayanılarak, orman vasfındaki taşınmaz üzerinde bulunan ve Alkumru baraj suları altında kalan ağaç bedellerinin tahsili için iş bu davanın açıldığı anlaşılmış olup, kamulaştırmasız el atmadan kaynaklanan tazminat davası açılabilmesi için, muhdesatın kendisine ait olduğunun ispatlanması gerekir.
+Bu durumda; eski tapu kaydına dayanan davacının, ağaçların kendisine ait olduğunu ispatlaması açısından muhdesatın aidiyetinin tespiti davası açarak, verilecek karardan sonra iş bu davayı açması gerektiği gözetilerek, davanın bu gerekçe ile reddine karar verilmesi gerekirken, davanın kabulüne karar verildiği, bu kez yapılan incelemede anlaşıldığından,
+Davacı vekilinin karar düzeltme talebinin kabulüne, Dairemizin 04.12.2013 gün ve 2013/8893 – 21590 sayılı bozma kararının kaldırılarak hükmün yukarda açıklanan nedenlerle BOZULMASINA, davacıdan alınan karar düzeltme ve davalı Enerji Piyasası Düzenleme Kurumu'ndan alınan temyiz harçlarının istenildiğinde iadesine, temyize başvurma harcının Hazineye irad kaydedilmesine, 30.06.2014 gününde oybirliğiyle karar verildi.
