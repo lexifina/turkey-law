@@ -1,0 +1,12 @@
+12. Ceza Dairesi 2013/16064 E. , 2014/16108 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm : Beraat
+
+Taksirle öldürme suçundan sanıkların beraatlerine ilişkin hükümler, katılan vekili ve sanık ... müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+1- Sanık ... müdafinin temyiz itirazlarının incelenmesinde;
+Sanık müdafinin yüze karşı verilen 11/09/2012 tarihli hükmü CMUK'un 310/1. maddesinde öngörülen yasal bir haftalık temyiz süresi geçtikten sonra 18/10/2012 tarihinde temyiz ettiği anlaşılmakla, CMUK'un 317. maddesi uyarınca temyiz isteminin REDDİNE,
+2- Katılan vekilinin temyiz itirazlarının incelenmesine gelince;
+Ölen ...'ın 12.06.2007 günü trafik kazası sonucu, ... Devlet Hastanesi'ne yatırıldığı, burada tedavisi için gerekli ekipman bulunmadığı gerekçesi ile sevki için ... Üniversitesi Hastanesi Ortopedi servisinin nöbetçi asistanı sanık ...'nın arandığı, sanık ...'nın da icapçı doktor sanık ... 'yu telefonla aradığı, yoğun bakımda boş yatak olmadığının anlaşılması üzerine, sanık ... 'nun hastanın ... Devlet Hastanesinde yoğun bakım şartlarında bakılmasının iyi olacağı, boş yatak olmadığından sevkinin uygun olmayacağı, İzmir'e gönderilmesi halinde yolda ölebileceğini söylediği, sanık ...'nın bu görüşleri Manisa Devlet Hastanesi Ortopedi ve Travmatoloji bölümünde görevli doktor ...'e aktardığı, hastanın durumunun kötüleşmesi üzerine ... Devlet Hastanesi'nden ... Fakültesi Hastanesi'ne sevk edildiği, buradaki müdahalelerin ardından hastanın 13.06.2009 tarihinde öldüğü; olay nedeni ile düzenlenen Yüksek Sağlık Şurası'nın raporu gereğince, yoğun bakım servisinde boş yatak bulunmaması nedeni ile üniversite hastanesinde görevli olan sanıkların kusurlarının bulunmadığına ilişkin mahkemenin kabulünde isabetsizlik görülmediğinden tebliğnamedeki bozma düşüncesine iştirak edilmemiştir.
+Yapılan yargılama sonunda, suç açısından faillerin taksirinin bulunmadığı gerekçeleri gösterilerek mahkemece kabul ve takdir kılınmış olduğundan, katılan vekilinin, 1219 sayılı Tababet ve Şuabatı Sanatlarının Tarzı İcrasına Dair Kanun'un 75. maddesinin Anayasa Mahkemesi tarafından iptal edilmesi nedeni Yüksek Sağlık Şurası tarafından düzenlenen raporun hükme esas alınamayacağına, eksik incelemeye, kusurlu olan sanıkların eylemlerinin TCK'nın 83. maddesinde düzenlenen suçu oluşturduğuna ilişkin temyiz itirazlarının reddiyle, sanıkların beraatlerine ilişkin hükümlerin isteme aykırı olarak ONANMASINA, 30/06/2014 tarihinde oybirliğiyle karar verildi.
