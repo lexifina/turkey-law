@@ -1,0 +1,18 @@
+17. Hukuk Dairesi 2014/12614 E. , 2014/10292 K.
+
+"İçtihat Metni"MAHKEMESİ : Aliağa 1. Asliye Hukuk Mahkemesi
+TARİHİ : 03/10/2013
+NUMARASI : 2012/260-2013/505
+
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın reddine dair verilen hükmün süresi içinde davacılar vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+
+-K A R A R-
+
+Davacı vekili, müvekkillerinin maliki olduğu aracın park halinde olduğu sırada, davalı sigorta şirketine zorunlu mali mesuliyet sigortalı aracın tam kusurlu olarak çarpması sonucu hasarlandığını belirtip, hasar bedeli olan 3.315,00 TL’nin davalı sigorta şirketine başvuru tarihinden işleyecek yasal faiziyle davalıdan tahsiline karar verilmesini istemiştir.
+Davalı vekili, kazanın karayolu sayılmayan bir alanda meydana gelmesi nedeniyle trafik poliçesi teminatı dışında kaldığını belirterek davanın reddini savunmuştur.
+Mahkemece tüm dosya kapsamına göre zorunlu sigortaların 6102 sayılı Türk Ticaret Kanunu’nda düzenlendiği ve aynı yasanın 4. maddesi uyarınca bu konuda düzenlenen işlerden kaynaklanan hukuk davalarının Ticaret Mahkemesinde görülmesi gerektiği bildirilerek dava şartı yokluğu nedeniyle dava dilekçesinin görev yönünden reddine, mahkemenin görevsizliği ile Karşıyaka Asliye Ticaret Mahkemesi’nin görevli olduğuna karar verilmiş; hüküm, davacılar vekili tarafından temyiz edilmiştir.
+Dava trafik kazasından kaynaklanan araç hasarına yönelik maddi tazminat istemine ilişkindir.
+Bilindiği gibi Asliye Mahkemeleri, Asliye Hukuk ve Asliye Ticaret Mahkemeleri olarak ikiye ayrılır. Asliye Ticaret Mahkemeleri, Asliye Hukuk Mahkemesinin görevine giren ticari davaların çözümlendiği mahkemelerdir. Asliye Ticaret Mahkemesi'nin görevine giren işler dışında kalan tüm uyuşmazlıklar Asliye Hukuk Mahkemesince çözümlenir. Dava tarihinde yürürlükte bulunan 6762 sayılı TTK'nun 4.maddesinde hangi davaların ticari dava olduğu sayılmıştır. Bundan başka, bir yerde ticaret mahkemesi varsa Asliye Hukuk Mahkemesinin görevi, içinde bulunan ve bu kanunun 4.maddesi hükmünce ticari sayılan davalarla hususi hükümler uyarınca ticaret mahkemesinde görülecek diğer işlere Asliye Ticaret Mahkemesinde bakılacağı düzenlenmiştir. (TTK'nun 5/2) Asliye ticaret mahkemesi ile asliye hukuk mahkemesi arasındaki ilişki görev değil iş bölümü ilişkisidir. (TTK'nun 4 ve 5.maddeleri) Asliye Ticaret Mahkemesi kanunla belirtilmiş olan ticari davalara bakar. Asliye Hukuk Mahkemesi ise ticari davalar dışında kalan hukuk davalarına (dar anlamda hukuk davalarına) bakar.
+Somut olayda, uyuşmazlık 14/05/2012 tarihinde yani 6102 ve 6335 sayılı Yasaların yürürlüğe girmesinden önce mahkemeye getirilmiştir. Ancak 01.07.2012 tarihinde yayınlanarak yürürlüğe giren 6335 sayılı Yasanın 38. maddesi ile 6102 sayılı TTK'ya eklenen geçici 9. maddesi “bu kanunun göreve ilişkin hükümleri, bu Kanunun yürürlüğe girdiği tarihten önce açılmış olan davalarda uygulanmaz. Bu davalar, açıldıkları tarihte yürürlükte bulunan Kanun hükümlerine tabidir” hükmünü içermektedir.
+Yukarıda açıklanan ilkelere göre; davalının iş bölümü itirazının bulunmadığı davada mahkemece yargılamaya devamla davanın esasına ilişkin hüküm kurulması gerekirken 6335 sayılı yasanın 38.maddesi ile 6102 sayılı TTK'ya eklenen geçici 9.madde hükümlerinin gözardı edilmesi suretiyle yazılı şekilde görevsizlik kararı verilmesi doğru görülmemiş, kararın bozulması gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, davacılar vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA, peşin alınan harcın istek halinde temyiz eden davacılara geri verilmesine 30.6.2014 gününde oybirliğiyle karar verildi.
