@@ -1,0 +1,10 @@
+13. Hukuk Dairesi 2014/22376 E. , 2014/22383 K.
+
+"İçtihat Metni"
+
+... vekili avukat ... ile ... A.Ş. vekili avukat ... aralarındaki dava hakkında Varto Asliye Hukuk Mahkemesinden (Tüketici Mahkemesi Sıfatıyla) verilen 25.2.2014 gün ve 2013/319 2014/58 sayılı hükmün davalı avukatınca temyiz edilmesi üzerine dosya incelendi, gereği konuşuldu.
+
+K A R A R
+
+492 sayılı Kanunun değişik 123/son maddesinde, yargı harçlarından istisna olan işlemler açıklanmış olup, temyiz konusu davada, temyiz harcından istisna kapasmında olmamasına rağmen, temyiz eden davalı Banka tarafından peşin temyiz harcının alındığına dair dosyada herhangi bir bilgi ve belgeye rastalanmamıştır. 26.1.1985 günlü 1984/5 esas ve 1985/1 sayılı Y.İ.B kararı uyarınca temyiz harcının mahkeme kalemince hesaplanıp temyiz eden davalıdan istendiği halde süresinde ödenmediği belgelendirilmemiş olduğundan, harca tabi olmasına rağmen harç alınmadan temyiz defterine kayıt edilen temyiz dilekçesi hakkında HUMK.nun 434/3 maddesi uyarcın işlem yapılması gerekir.
+SONUÇ:Anılan usul hükmü uyarınca işlem yapılmak üzere dosyanın mahalli mahkemesine GERİ ÇEVRİLMESİNE, 01.07.2014 gününde oybirliğiyle karar verildi.
