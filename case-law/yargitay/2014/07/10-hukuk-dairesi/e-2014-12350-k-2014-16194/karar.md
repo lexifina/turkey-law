@@ -1,0 +1,4 @@
+10. Hukuk Dairesi 2014/12350 E. , 2014/16194 K.
+
+"İçtihat Metni"... adına Av. ... ile SGK Başkanlığı adına Av. ... aralarındaki dava hakkında ... 3. İş Mahkemesinden verilen 06.05.2014 günlü ve 2013/684-2014/245 sayılı hükmün, davacı Avukatı tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Davalı Kurum tarafından davacıya 18.12.2011 tarihinde tebliğ edilen ve 2009/ 31366, 2009/ 31365, 2009/ 31364 sayılı takip dosyalarından gönderilen ödeme emirlerin ön ve arka yüzeylerinin aslı ya da okunaklı örneklerinin taraflardan celbi ile eklendikten sonra gönderilmek üzere gönderilmek üzere dava dosyasının mahalline GERİ ÇEVRİLMESİNE, davacı vekilinin temyiz itirazlarının bu noksanlık giderilip dosya geldikten sonra incelenmesine, 01.07.2014 gününde oybirliğiyle karar verildi.
