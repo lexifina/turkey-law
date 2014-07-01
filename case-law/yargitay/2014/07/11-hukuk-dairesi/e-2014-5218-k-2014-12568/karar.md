@@ -1,0 +1,11 @@
+11. Hukuk Dairesi 2014/5218 E. , 2014/12568 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen davada ... 3. Asliye Hukuk Mahkemesi’nce bozmaya uyularak verilen 16/05/2013 tarih ve 2013/169-2013/294 sayılı kararın Yargıtayca incelenmesi davalı vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler elektronik ortamda okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, müvekkilinin 17.09.2007 tarihinde davalı bankada vadeli hesap açtığını, davalının hesabında bulunan 13.400,00 TL'nin kendisinin bilgisi ve rızası dışında dava dışı davalı banka çalışanı tarafından kendi hesabına aktarıldığını, bankanın adam çalıştıran sıfatıyla sorumlu olduğunu ileri sürerek, fazlaya dair hakları saklı kalmak kaydıyla 13.400,00 TL alacağın 20.10.2009 tarihinden itibaren işleyecek temerrüt faizi ile birlikte davalıdan tahsilini talep ve dava etmiştir.
+Davalı vekili, görev, yetki ve zamanaşımı itirazında bulunarak, husumetin banka çalışanına yöneltilmesi gerektiğini, müvekkilinin herhangi bir sorumluluğunun bulunmadığını savunarak, davanın reddini istemiştir.
+Mahkemece, Dairemizin bozma ilamına uyularak yapılan yargılama neticesinde, davalı bankanın objektif özen yükümlülüğünün ihlali suretiyle kusurlu olduğu gerekçesiyle, davanın kabulü ile 13.400,00 TL'nin 20.10.2009 ile 21.12.2009 tarihleri arasında mevduat hesabına uygulanan faiz, 21.12.2009 tarihinden sonra da avans faizi ile birlikte davalıdan tahsiline karar verilmiştir.
+Kararı, davalı vekili temyiz etmiştir.
+Dosyadaki yazılara, mahkemece uyulan bozma kararı gereğince hüküm verilmiş olmasına ve delillerin takdirinde bir isabetsizlik bulunmamasına göre, davalı vekilinin bütün temyiz itirazları yerinde değildir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davalı vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı bakiye 686,00 TL temyiz ilam harcının temyiz edenden alınmasına, 01/07/2014 tarihinde oybirliğiyle karar verildi.
