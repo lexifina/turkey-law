@@ -1,0 +1,13 @@
+21. Hukuk Dairesi 2014/5541 E. , 2014/15830 K.
+
+"İçtihat Metni"MAHKEMESİ:Asliye Hukuk (İş) Mahkemesi
+
+Davacı, davalılardan işverenlere ait işyerlerinde geçen çalışmalarının tespitine karar verilmesini istemiştir.
+Mahkeme ilamında belirtildiği şekilde, HMK 150/5. maddesi gereğince açılmamış sayılmasına karar vermiştir.
+Hükmün davacı tarafından temyiz edilmesi üzerine temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi ... Hüsaoğlu tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tesbit edildi.
+K A R A R
+1-Dosyadaki yazılara, toplanan deliller ile hükmün dayandığı yasal gerektirici nedenlere göre davacının aşağıdaki bendin kapsamı dışında kalan sair temyiz itirazlarının reddine,
+2- Dava, davacının 10/05/1998-29/02/2004 tarihleri arasında davalıya ait işyerinde geçen ve davalı Kuruma bildirilmeyen çalışmalarının tespiti istemine ilişkindir.
+Mahkemece, davanın HMK 150/5. maddesi gereğince 11/10/2013 tarihi itibariyle açılmamış sayılmasına karar verilmiştir. Karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesinin 7.maddesinde; Görevsizlik, yetkisizlik nedeniyle dava dilekçesinin reddine, davanın nakline veya davanın açılmamış sayılmasına; delillerin toplanmasına ilişkin ara kararı gereğinin yerine getirilmesinden önce karar verilmesi durumunda, Tarifede yazılı ücretin yarısına, karar gereğinin yerine getirilmesinden sonraki aşamada ise tamamına hükmolunacağı, davanın görüldüğü mahkemeye göre hükmolunacak avukatlık ücretinin ikinci kısmın ikinci bölümünde yazılı miktarları geçemeyeceği,3.maddesinde ise müteselsilen sorumlu olanlar aleyhine açılan davanın reddinde ,ret sebebi ortak olan davalılar yararına tek avukatlık ücretine hükmedileceği belirtilmiştir.
+Mahkemece, dava açıldıktan ve deliller toplandıktan sonra davanın açılmamış sayılmasına karar verilmiş olup, red sebebi ortak olan davalılar lehine tek vekalet ücreti yerine, ayrı ayrı vekalet ücretine karar verilmesi usul ve yasaya aykırı olup bozma nedenidir. Ne var ki, bu yanlışlığın giderilmesi yeniden yargılama yapılmasını gerektirmediğinden H.U.M.K.’nun 438/7. maddesi uyarınca hüküm bozulmamalı düzeltilerek onanmalıdır.
+SONUÇ: Yukarıda açıklanan nedenlerle hüküm fıkrasının vekalet ücretine ilişkin (3.) bendi tamamen silinerek yerine ... Ltd. Şti, ...AŞ ve ...Kurumu kendilerini vekil ile temsil ettirdiklerinden AAÜT'nin 7/1. maddesi gereğince delillerin toplandığı dikkate alınarak 1320,00 TL vekalet ücretinin davacıdan alınarak davalılara verilmesine,” rakam ve sözcüklerinin yazılmasına ve hükmün bu düzeltilmiş şekli ile ONANMASINA, aşağıda yazılı temyiz harcının temyiz edene yükletilmesine, 01/07/2014 gününde oybirliği ile karar verildi.
