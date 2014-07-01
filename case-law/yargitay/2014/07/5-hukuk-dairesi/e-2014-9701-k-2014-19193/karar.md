@@ -1,0 +1,12 @@
+5. Hukuk Dairesi 2014/9701 E. , 2014/19193 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki kamulaştırmasız el atılan taşınmaz bedelinin tahsili davasının kabulüne dair verilen yukarıda tarih ve numaraları yazılı hükmün Yargıtayca incelenmesi taraf vekillerince verilen dilekçeler ile istenilmiş, davalı idare vekili de temyiz dilekçesinde duruşma isteminde bulunulmuş olmakla, duruşma için belirlenen 01.07.2014 günü temyiz eden davalı idare vekilinin yüzüne karşı; usulüne göre çağrı kağıdı gönderilmesine rağmen gelmediğinden temyiz eden davacı vekilinin yokluğunda duruşmaya başlanarak, davalı idare vekilinin sözlü açıklamaları dinlendikten ve dosyadaki kağıtlar okunup iş anlaşıldıktan sonra gereği görüşülüp düşünüldü.
+- K A R A R -
+...-Dava konusu taşınmazın bulunduğu yere ait imar paftası getirtilip, bu pafta üzerinde taşınmazın konumu fen bilirkişisine işaretlettirilerek, taşınmazın, hükme esas alınan bilirkişi raporunda emsal kabul edilen 311 ada 364 parsel sayılı taşınmaza, hükümet konağına, ticaret ve alışveriş merkezlerine olan uzaklıkları da gösterilerek,
+...-Değerlendirme tarihi olan 2013 yılında, dava konusu taşınmaz ile hükme esas alınan bilirkişi raporunda emsal kabul edilen 311 ada 364 parsel sayılı taşınmazın, Arsa Metrekare Rayiç Bedeli Takdir Komisyonu tarafından resen belirlenen emlak vergisine esas olan m2 değerlerinin, ilgili Belediye Başkanlığı Emlak Vergi Dairesinden araştırılarak,
+...-Dava konusu taşınmazın değerlendirme tarihi itibariyle; hükme esas alınan bilirkişi raporunda somut emsal kabul edilen Kooperatif Mahallesi 311 ada, 364 parsel sayılı taşınmazın ise bilirkişilerce değerlendirmeye esas alınan satış tarihi itibariyle fiili imar uygulaması sonucu oluşan imar parselleri mi, yoksa imar planına dahil olmakla birlikte olduğu gibi bırakılan kadastro parselleri mi olduklarının ilgili Belediye İmar Müdürlüğü ile ... Müdürlüğünden ayrı ayrı sorulmasından sonra,
+...-Bilirkişi kurullarınca incelenen ve değer biçmeye esas alınan Kooperatif Mahallesi 311 ada, 364 parsel sayılı taşınmazın, bilirkişi raporlarında belirtilen tarihteki satışına ilişkin alıcı, satıcı, satış tarihi, satış bedeli ve yüzölçümünü gösterir şekilde tapu kayıtlarının ... Müdürlüğü’nden getirtilerek,
+...-Değerlendirmede esas alınan fıstığında 2013 yılı hasat zamanı ortalama toptan satış fiyatı İl ... Müdürlüğü ve diğer resmi kuruluşlardan sorularak,
+Alınacak cevaplarla birlikte gönderilmek üzere dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 01.07.2014 günüdne oybirliğiyle karar verildi.
