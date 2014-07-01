@@ -1,0 +1,12 @@
+11. Hukuk Dairesi 2014/8119 E. , 2014/12594 K.
+
+"İçtihat Metni"
+MAHKEMESİ :FİKRÎ VE SINAÎ HAKLAR HUKUK MAHKEMESİ
+
+Taraflar arasında görülen davada ... ... 1. Fikrî ve Sınaî Haklar Mahkemesi’nce verilen 05/06/2012 gün ve 2009/115-2012/187 sayılı kararı bozan Daire’nin 14/01/2014 gün ve 2012/17179-2014/704 sayılı kararı aleyhinde davalı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği görüşülüp düşünüldü:
+Davacı vekili, davalı adına tescil edilen ''...'' ibareli markanın müvekkilinin tanınmış ''...'' ibareli markaları ile iltibas yaratacak derecede benzer olduğunu, yine davalı tarafça markanın üzerinde kullanıldığı ürünlere ait ambalajların/ambalaj kutularının/stick paketlerin müvekkiline ait olan ve piyasada yaygın olarak bilinen stick paket ve kutu ambalajları ile ayniyet yaratacak kadar benzer olduğunu, davalı kullanımlarının müvekkili marka hakkına tecavüz ettiği gibi haksız rekabet yarattığını belirterek davalı markasının hükümsüzlüğüne, davalının müvekkilinin marka hakkına tecavüz ve haksız rekabet yaratan kullanımlarının tespiti ile davalının haksız rekabetinin men'ine, maddi durumun ortadan kaldırılmasına, hükmün ilanına karar verilmesini talep ve dava etmiştir.
+Davalı vekili, davanın reddini istemiştir.
+Mahkemece, davanın kısmen kabulüne dair verilen karar taraf vekillerinin temyizi üzerine Dairemizce davacılar yararına bozulmuştur.
+Davalı vekili bu kez karar düzeltme isteminde bulunmuştur.
+Yargıtay ilamında benimsenen gerektirici sebeplere ve her ne kadar davalı vekili temyiz incelemesinin duruşmalı olarak yapılmasını istemiş ise de uyuşmazlığın HUMK'nın 438/1.maddesinde belirtilen davalardan olmadığı gibi anılan maddenin 3.fıkrası uyarınca da duruşma yapılmasına gerek görülmemiş olmasına göre, davalı vekilinin HUMK’nın 440. maddesinde sayılan hallerden hiçbirisini ihtiva etmeyen karar düzeltme isteminin reddi gerekmiştir.
+SONUÇ:Yukarıda açıklanan nedenlerle davalı vekilinin karar düzeltme isteminin HUMK’nun 442. maddesi gereğince REDDİNE, alınması gereken 52,40 TL karar düzeltme harcı peşin ödenmiş olduğundan yeniden alınmasına yer olmadığına, 3506 sayılı Yasa ile değiştirilen HUMK'nın 442/3. maddesi hükmü uyarınca, takdiren 228,00 TL para cezasının karar düzeltilmesini isteyen davalıdan alınarak Hazine’ye gelir kaydedilmesine, 01/07/2014 tarihinde oybirliğiyle karar verildi.
