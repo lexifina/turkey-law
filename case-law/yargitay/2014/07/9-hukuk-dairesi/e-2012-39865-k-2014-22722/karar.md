@@ -1,0 +1,6 @@
+9. Hukuk Dairesi 2012/39865 E. , 2014/22722 K.
+
+"İçtihat Metni"
+DAVA :Davacı-karşı davalı, kıdem tazminatı ile ihbar tazminatı alacaklarının ödetilmesi, davalı-karşı davacı ise ihbar tazminatı alacağının ödetilmesi davasının yapılan yargılaması sonunda; ilamda yazılı nedenlerle asıl davanın reddine, karşı davanın da kabulüne ilişkin hükmün süresi içinde duruşmalı olarak temyizen incelenmesi davalı-karşı davacı avukatınca istenilmesi üzerine dosya incelenerek işin duruşmaya tabi olduğu anlaşılmış ve duruşma için 01.07.2014 Salı günü tayin edilerek taraflara çağrı kağıdı gönderilmişti. Duruşma günü davacı-karşı davalı Asil ... ile karşı taraf adına geldiler. Duruşmaya başlanarak hazır bulunan avukatın sözlü açıklaması dinlendikten sonra duruşmaya son verilerek Tetkik Hakimi ... tarafından düzenlenen rapor sunuldu, dosya incelendi gereği konuşulup düşünüldü:
+Y A R G I T A Y K A R A R I
+Dosyadaki yazılara, kararın dayandığı delillerle kanuni gerektirici sebeplere ve özellikle delillerin takdirinde bir isabetsizlik görülmemesine göre, yerinde bulunmayan bütün temyiz itirazlarının reddi ile usul ve kanuna uygun olan hükmün ONANMASINA, davalı-karşı davacı yararına takdir edilen 1.100.00 TL.duruşma avukatlık parası ile aşağıda yazılı temyiz giderinin temyiz edene yükletilmesine, 01.07.2014 gününde oybirliğiyle karar verildi.
