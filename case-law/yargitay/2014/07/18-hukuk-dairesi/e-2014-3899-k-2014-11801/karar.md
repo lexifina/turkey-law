@@ -1,0 +1,14 @@
+(Kapatılan) 18. Hukuk Dairesi 2014/3899 E. , 2014/11801 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Dava dilekçesinde, kamulaştırma bedelinin tespiti ve taşınmaz malın idare adına tescili istenilmiştir. Mahkemece davanın kabulüne karar verilmiş, hüküm davalı ... tarafından temyiz edilmiştir.
+
+Y A R G I T A Y K A R A R I
+Dosyanın incelenmesinde davalılardan ...'na mahkemenin gerekçeli kararının ilanen tebliğ edildiği anlaşılmıştır.
+7201 sayılı Tebligat Kanunu'nun, bilinen adrese tebligatı düzenleyen .... maddesinin .... fıkrasına göre tebligat, muhatabın bilinen en son adresine yapılır. Aynı maddenin, 6099 sayılı Yasa ile eklenen .... fıkrasına göre ise, bilinen en son adresin tebligata elverişli olmadığının anlaşılması veya tebligat yapılamaması halinde, muhatabın adres kayıt sisteminde bulunan yerleşim yeri adresi, bilinen en son adresi olarak kabul edilir ve tebligat bu adrese yapılır.
+Yine aynı Kanunun .... maddesinin 6099 sayılı Kanun ile eklenen .... fıkrasında "Gösterilen adres muhatabın adres kayıt sistemindeki adresi olup, muhatap o adreste hiç oturmamış veya o adresten sürekli olarak ayrılmış olsa dahi, tebliğ memuru tebliğ olunacak evrakı, o yerin muhtar veya ihtiyar heyeti azasından birine veyahut zabıta amir veya memurlarına imza karşılığında teslim eder ve tesellüm edenin adresini ihtiva eden ihbarnameyi gösterilen adresteki binanın kapısına yapıştırır. İhbarnamenin kapıya yapıştırıldığı tarih, tebliğ tarihi sayılır." hükmü yer almaktadır. Bu suretle Tebligat Kanunu'nun .../.... maddesi uyarınca, tebliği çıkaran mercice, tebligat çıkarılan adresin, muhatabın, adres kayıt sistemindeki adresi olduğuna dair kayıt düşülmek suretiyle bu adrese çıkarılan tebligatlarda, Tebligat Kanunu'nun Uygulanmasına Dair Yönetmeliğin .... maddesinde öngörülen araştırma yapılmaksızın, aynı yönetmeliğin 31/...-c maddesinde belirlenen usulde yapılması halinde tebliğ yapılmış sayılacaktır.
+Tüm bunlara rağmen muhatabın bilinen adresine tebligat yapılamıyor ve adres kayıt sisteminde de kayıtlı herhangi bir adresi mevcut değilse 7201 sayılı Tebligat Kanunu'nun .... maddesi ve Tebligat Kanunu'nun Uygulanmasına Dair Yönetmeliğin 483. maddesi uyarınca muhatabın adresi meçhul sayılır ve ilanen tebligat ancak başvurulacak son çare olarak adresi meçhul olanlara yapılır.
+Dosya kapsamında davalıya ilanen yapılan gerekçeli karar tebliğinin Tebligat Kanunu'nun .... maddesi ve Tebligat Kanunu'nun Uygulanmasına Dair Yönetmeliğin 48. maddesinin ... ve .... fıkralarında öngörülen usulde yapılmadığı, adres kayıt sistemindeki adresi mevcut olduğu halde, bu adrese tebligat çıkartılmadığı görülmüştür.
+
+Bu itibarla adı geçen davalının nüfus kayıt sisteminde bulunan adresine mahkeme kararının usulüne uygun şekilde tebliğinin sağlanıp, temyiz ve cevap sürelerinin beklenmesinden sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 01.07.2014 gününde oybirliğiyle karar verildi.
