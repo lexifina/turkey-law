@@ -1,0 +1,9 @@
+16. Hukuk Dairesi 2014/5376 E. , 2014/9416 K.
+
+"İçtihat Metni"
+MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+1- Davacı Şükrü Gedik dayanağı olan (hangi yıla ait olduğu belli olmayan) 419 tahrir numaralı vergi kaydının okunaklı şekilde onaylı örneğinin getirtilerek dosyasına konulması, vergi kaydının kadastro sırasında revizyon görüp görmediği, revizyon görmüş ise revizyon gördüğü parsellere ait tespitlerin kesinleşip kesinleşmediğinin araştırılarak revizyon gördükleri parsellere ait tutanakların onaylı örneklerinin ve mahkeme kararı ile kesinleşmiş olanlar var ise bunlara ilişkin onaylı karar örnekleri ile Yargıtay denetiminden geçenlere ait ilgili Yargıtay kararlarının onaylı örneklerinin,
+2- Çekişmeli 91 parsel sayılı taşınmazın doğu ve kuzey sınırında Kerişli Köyü çalışma alanında bulunan, güney sınırında ise Köseli Köyü çalışma alanında bulunan taşınmazların ada ve parsel numaraları belirlenerek, bu taşınmazlara ait onaylı kadastro tespit tutanak örnekleri ve dayanak belgeleri ile kesinleşmiş iseler tapu kayıtlarının, davalı iseler dava dosyalarının,
+3- Çekişmeli 91 parsel sayılı taşınmaza komşu olan 90 ve 92 parsel sayılı taşınmazlara ait kesinleşme durumunu gösterecek şekilde onaylı tutanak örnekleri ile varsa dayanak belgelerinin, tutanaklar kesinleşmiş ise kadastro sonucu oluşan tapu kayıtlarının, mahkeme kararı ile kesinleşmiş olanlar var ise bunlara ilişkin onaylı karar örnekleri ile Yargıtay denetiminden geçenlere ait ilgili Yargıtay kararlarının onaylı örneklerinin, şayet davalı iseler ilgili dava dosyalarının getirtilerek dosyasına konulmasına, bundan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 01.07.2014 gününde oybirliğiyle karar verildi.
