@@ -1,0 +1,20 @@
+14. Hukuk Dairesi 2014/4688 E. , 2014/8830 K.
+
+"İçtihat Metni"MAHKEMESİ : Kahramanmaraş 2. Asliye Hukuk Mahkemesi
+TARİHİ : 26/12/2013
+NUMARASI : 2011/910-2013/735
+
+Davacı vekili tarafından, davalılar aleyhine 18.10.2011 gününde verilen dilekçe ile geçit irtifakı kurulması istenmesi üzerine yapılan duruşma sonunda; davanın kabulüne dair verilen 26.12.2013 günlü hükmün Yargıtayca incelenmesi davalı A.. A.. tarafından istenilmekle süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+K A R A R
+Dava, Türk Medeni Kanununun 747. maddesi gereğince geçit hakkı kurulması isteğine ilişkindir.
+Davalı A.. A.., 394 sayılı parselin de kendisine ait olduğunu davacının 374 ve 394 parselin sınırından geçebileceğini beyan etmiştir.
+Mahkemece, davanın kabulüne karar verilerek 369 sayılı parsel lehine 368 ve 374 sayılı parseller aleyhine geçit kurulmuştur.
+Hükmü, davalı A.. A.. temyiz etmiştir.
+Bu tür davalar ülkemizde arazi düzenlenmesinin sağlıklı bir yapıya kavuşmamış olması ve her taşınmazın yol ihtiyacına cevap verilmemesi nedeniyle zorunlu olarak açılmaktadır. Geçit hakkı verilmesiyle genel yola bağlantısı olmayan veya yolu bulunsa bile bu yol ile ihtiyacı karşılanamayan taşınmazın genel yolla kesintisiz bağlantısı sağlanır. Uygulama ve doktrinde genellikle bunlardan ilkine “mutlak geçit ihtiyacı” veya “geçit yoksunluğu”, ikincisine de “nispi geçit ihtiyacı” ya da “geçit yetersizliği” denilmektedir.
+Türk Medeni Kanununun 747/2 maddesi gereğince geçit isteği, önceki mülkiyet ve yol durumuna göre en uygun komşuya, bu şekilde ihtiyacın karşılanmaması halinde geçit tesisinden en az zarar görecek olana yöneltilmelidir. Zira geçit hakkı taşınmaz mülkiyetini sınırlayan bir irtifak
+hakkı olmakla birlikte, özünü komşuluk hukukundan alır. Bunun doğal sonucu olarak yol saptanırken komşuluk hukuku ilkeleri gözetilmelidir. Geçit ihtiyacının nedeni, taşınmazın niteliği ile bu ihtiyacın nasıl ve hangi araçlarla karşılanacağı davacının sübjektif arzularına göre değil, objektif esaslara uygun olarak belirlenmeli, taşınmaz mülkiyetinin sınırlandırılması konusunda genel bir ilke olan fedakârlığın denkleştirilmesi prensibi dikkatten kaçırılmamalıdır.
+Uygun güzergah saptanırken önemle üzerinde durulması gereken diğer bir yön ise, aleyhine geçit kurulan taşınmaz veya taşınmazlar bölünerek kullanım şekli ve bütünlüğünün bozulmamasıdır. Şayet başka türlü geçit tesisi mümkün değilse bunun gerekçesi kararda açıkça gösterilmelidir.
+Saptanan geçit nedeniyle yükümlü taşınmaz malikine ödenmesi gereken bedel taşınmazın niteliği gözetilerek uzman bilirkişiler aracılığı ile objektif kıstaslar esas alınarak belirlenmelidir. Bu bedel de hükümden önce depo ettirilmelidir. Hemen belirtmek gerekir ki, bedelin belirlenmesinden sonra hüküm tarihine kadar taşınmazın değerinde önemli derecede değişime neden olabilecek uzunca bir süre geçmiş veya bedel tespitinden sonra yörede taşınmazın değerini artıracak değişiklikler meydana gelmiş olabilir. Bu gibi durumlarda mülkiyet hakkı kısıtlanan taşınmaz malikinin mağduriyetine neden olmamak ve diğer tarafın hakkın kötüye kullanılması sonucunu doğuracak olası davranışlarını önlemek için hüküm tarihine yakın yeni bir değer tespiti yapılmalıdır.
+Geçit davalarında uygulanan fedakarlığın denkleştirilmesi ilkesi gereğince yüzölçümü daha büyük olan parsellerden geçit kurulması tercih edilmelidir.
+Somut olayda kuzeydeki 376 sayılı parselin yüzölçümünün aleyhine geçit kurulan 368 sayılı parselden daha fazla olduğu anlaşıldığından bu parsel üzerinden geçit kurulup kurulamayacağı değerlendirilmeden ayrıca 368 sayılı parselin üzerindeki fiili yoldan bu parselin ekonomik kullanım bütünlüğü de bozulmak suretiyle parsel ikiye bölünerek geçit kurulması da doğru görülmemiş, bu sebeple kararın bozulması gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle temyiz olunan hükmün BOZULMASINA, peşin alınan temyiz harcının istek halinde temyiz edene iadesine, 01.07.2014 tarihinde oybirliği ile karar verildi.
