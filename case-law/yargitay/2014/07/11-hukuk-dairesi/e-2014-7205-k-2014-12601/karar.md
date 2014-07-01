@@ -1,0 +1,12 @@
+11. Hukuk Dairesi 2014/7205 E. , 2014/12601 K.
+
+"İçtihat Metni"
+MAHKEMESİ :FİKRÎ VE SINAÎ HAKLAR HUKUK MAHKEMESİ
+
+Taraflar arasında görülen davada ... 4. Fikrî ve Sınaî Haklar Hukuk Mahkemesi’nce verilen 26.06.2012 gün ve 2010/184-2012/172 sayılı kararı bozan Daire’nin 12.11.2013 gün ve 2013/433-2013/20297 sayılı kararı aleyhinde taraf vekilleri tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği görüşülüp düşünüldü:
+Davacı vekili, davalı tarafın değişik tarihlerde ...'ye başvurarak “..., ... since 1960, M since 1960,...” ibarelerini marka olarak tescil ettirdiğini, bu tescillerden müvekkilinin sonradan haberdar olduğunu, oysa bu markanın ilk kez müvekkilinin ve davalı tarafın babası ... tarafından birlikte bulunduğunu ve 1991 yılında davacı ve davalının babasının birahane ve kafeterya işletmeciliği olarak beraber kurdukları işletmenin adı olarak bu markayı kullanmaya başladıklarını, markayı birlikte ihdas ettiklerini ve birlikte maruf hale getirdiklerini buna rağmen davalı tarafın kimseye haber vermeden markayı tek taraflı olarak ve kötü niyetle kendi adına tescil ettirdiği bu marka üzerinde öncelikli ve gerçek hak sahipliğinin müvekkiline ait olduğunu dolayısıyla davalının tek başına tescil ettirdiği markaların hükümsüz kılınmasının gerektiğini ileri sürerek, davalı adına tescilli 2008/56471, 2008/56470, 2008/75091 ve 186026 nolu markaların hükümsüzlüğünü ve ... sicilinden terkinini talep ve dava etmiştir.
+Davalı vekili, davanın reddini istemiştir.
+Mahkemece, davanın kısmen kabulüne dair verilen karar davalı vekilinin temyizi üzerine Dairemizce davalı yararına bozulmuştur.
+Bu kez taraf vekilleri karar düzeltme isteminde bulunmuştur.
+Yargıtay ilamında benimsenen gerektirici sebeplere göre, taraf vekillerinin HUMK’nın 440. maddesinde sayılan hallerden hiçbirini ihtiva etmeyen karar düzeltme isteğinin reddi gerekir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, taraf vekillerinin karar düzeltme isteğinin HUMK’nın 442. maddesi gereğince REDDİNE, alınması gereken 52,40 TL karar düzeltme harcı peşin ödenmiş olduğundan yeniden alınmasına yer olmadığına, 3506 sayılı Yasa ile değiştirilen HUMK'nın 442/3. maddesi hükmü uyarınca, takdiren 228,00 TL para cezasının karar düzeltilmesini isteyen taraflardan ayrı ayrı alınarak Hazine’ye gelir kaydedilmesine, 01.07.2014 tarihinde oybirliğiyle karar verildi.
