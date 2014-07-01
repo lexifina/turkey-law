@@ -1,0 +1,19 @@
+18. Hukuk Dairesi 2014/7274 E. , 2014/11856 K.
+
+"İçtihat Metni"MAHKEMESİ : Ankara 3. Asliye Hukuk Mahkemesi
+TARİHİ : 18/07/2013
+NUMARASI : 2013/188-2013/477
+
+Dava dilekçesinde, davalı Ö.. S..'nun eğitim ve öğretim masrafı sebebiyle ... 32.527,40 TL'nin faiz ve masraflarla birlikte davalı taraftan tahsili istenilmiştir. Mahkemece davanın kısmen kabulüne karar verilmiş, hüküm davacı kurum ve davalılardan Ö.. S.. tarafından temyiz edilmiştir.
+
+Y A R G I T A Y K A R A R I
+
+Temyiz isteminin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+Davacı vekili dava dilekçesinde; davalılardan Ö.. S.. 'nun Maltepe Askeri Lisesi öğrencisi iken 31.03.2009 tarihinde kendi isteği ile ilişiğinin kesildiğini belirterek davalıya eğitimi süresince yapılan 32 302.40 TL masrafın sarf tarihinden itibaren işleyecek faiziyle birlikte davalılardan tahsilini istemiş; alınan bilirkişi raporunda "6000 sayılı Askeri Mahkemeler Kuruluşu Ve Yargılama Usulü Kanunu İle Bazı Kanun ve Kanun Hükmünde Kararnamelerde Değişiklik Yapılmasına Dair Kanun" ile "6353 sayılı Bazı Kanun ve Kanun Hükmünde Kararnamelerde Değişiklik Yapılmasına Dair Kanun'un Geçici 1. maddesi" ile yapılan düzenlemeler çerçevesinde davalıların borcu belirlenmiş ve mahkemece bu rapor doğrultusunda hüküm kurulmuştur.
+Dosyadaki yazılara, kararın dayandığı kanıtlarla yasal gerektirici nedenlere ve özellikle kanıtların takdirinde bir isabetsizlik görülmemesine göre sair temyiz itirazları yerinde değildir.
+Ancak;
+1-09.11.2013 tarih ve 28816 sayılı Resmi Gazete’de yayımlanarak yürürlüğe giren, "Türk Silahlı Kuvvetleri Personelinin Öğrenim, Eğitim ve Yetiştirme Masraflarının Tespitine Dair Yönetmelikte Değişiklik Yapılmasına Dair Yönetmelik"in 1. maddesi ile 17.12.2005 tarihli Yönetmeliğin 5. maddesinin birinci fıkrasının (a) bendinde yapılan değişiklik gereğince, davalının öğrencilik dönemine ait masraf kalemlerinden; "yiyecek masraflarının yarısının", "öğrenci harçlıklarının, kitap-kırtasiye giderlerinin ve ilaç-tedavi giderlerinin ise tamamının" ve " personel ve amortisman giderlerinin" düşülmesi suretiyle kalan masraf tutarı üzerinden yükümlülük süresinin eksik kalan kısmı ile orantılı olarak borcunun hesaplanması gerekirken, hükme esas alınan bilirkişi raporunda, öğrenci harçlıklarının, kitap-kırtasiye giderlerinin ve ilaç-tedavi giderlerinin de yarısının düşülmesi suretiyle hesaplama yapılmış olması,
+2-Davalıların borcu yargılama sırasında yürürlüğe giren yasa hükümlerine göre yeniden belirlendiğinden; taraflar yararına hükmedilecek vekalet ücreti ile yargılama giderlerinin, dava tarihindeki haklılık miktarlarına göre tespiti gerekir. Bu sebeple; mahkemece, yargılama sırasında yürürlüğe giren 6000 sayılı Askeri Mahkemeler Kuruluşu ve Yargılama Usulü Kanunu İle Bazı Kanun ve Kanun Hükmünde Kararnamelerde Değişiklik Yapılmasına Dair Kanun ile 6353 sayılı Bazı Kanun ve Kanun Hükmünde Kararnamelerde Değişiklik Yapılmasına Dair Kanun yürürlüğe girmemiş olsaydı davaya konu alacağın red ve kabul edilecek miktarları bilirkişiye hesap ettirilip bu miktarlar üzerinden davada kendisini vekille temsil ettiren taraflar yararına vekalet ücretine ve yargılama giderlerine hükmedilmesi gerektiğinin düşünülmemesi,
+3-Hükme esas alınan bilirkişi raporunda, faizin dava tarihine kadar hesaplanmış olduğu dikkate alınarak, asıl alacağa dava tarihinden itibaren yasal faiz uygulanmasına karar vermek gerekirken hükümde asıl alacağa öğrenim yılının bittiği 31 Ağustos tarihinden itibaren işleyecek yasal faiz şeklinde hüküm kurulmuş olması,
+Doğru görülmemiştir
+Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA, temyiz peşin harcının istek halinde temyiz edenlerden davalı tarafa iadesine, 01.07.2014 gününde oybirliğiyle karar verildi.
