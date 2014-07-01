@@ -1,0 +1,16 @@
+5. Ceza Dairesi 2013/3716 E. , 2014/7284 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Görevi yaptırmamak için direnme, hakaret, trafik güvenliğini tehlikeye sokma
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelendi;
+Anayasa Mahkemesinin 07/10/2009 tarih ve 27369 sayılı Resmi Gazete'de yayımlanan 23/07/2009 gün ve 2006/65 Esas, 2009/114 sayılı; iki milyar liraya kadar (iki milyar dahil) para cezalarına dair hükümlerin temyiz olunamayacağına ilişkin 1412 sayılı CMUK'nın 305. maddesinin 2842 ve 5219 sayılı Yasalar ile değişik (1) numaralı bendinin Anayasaya aykırı olması nedeniyle iptaline ilişkin kararı 07/10/2010 tarihi itibariyle yürürlüğe girmiş olmakla birlikte, Ceza Genel Kurulunun Dairemizce de benimsenen 21/06/2005 gün ve 61/82 sayılı Kararında vurgulandığı üzere, hükmün temyiz edilebilir olup olmadığını belirleme bakımından hüküm tarihindeki yasal düzenlemenin dikkate alınması gerektiğinden, hüküm tarihinde yürürlükte bulunan CMUK'nın 305/1. maddesi gereğince trafik güvenliğini tehlikeye sokma suçundan verilen cezanın miktarına göre kesin olan hükmün temyizi kabil olmadığından sanığın temyiz isteminin 5320 sayılı Yasanın 8/1. maddesi de gözetilerek CMUK'nın 317. maddesi uyarınca REDDİNE, incelemenin görevi yaptırmamak için direnme ve hakaret suçlarından kurulan mahkumiyet hükümlerine yönelik temyiz itirazları ile sınırlı olarak yapılmasına karar verildikten sonra gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya içeriğine göre yerinde görülmeyen sair temyiz itirazlarının reddine,
+Ancak;
+1 Haziran 2005 tarihinden önceki mahkumiyetlerin adli sicilden silinme koşullarının oluşması durumunda; hükmün açıklanmasının geri bırakılmasının objektif koşullarının değerlendirilmesinde engel bir neden olarak kabul edilmeyeceğine dair Yargıtay Ceza Genel Kurulunun Dairemizce de benimsenen 2010/4-71 Esas, 2010/76 Karar sayılı içtihadı da göz önünde bulundurularak, adli sicil kaydının silinme koşulları gerçekleşen
+sanık hakkında CMK'nın 231/6. maddesinde hükmün açıklanmasının geri bırakılması için öngörülen objektif ve subjektif koşullar irdelenmeksizin, "sanık hakkında yasal şartlar oluşmadığından CMK'nın 231/5. maddesinin uygulanmasına yer olmadığına" şeklindeki yetersiz gerekçe ile hükümlerin açıklanmasının geri bırakılmasına yer olmadığına karar verilmesi,
+Kabule göre de,
+Görevli memura hakaret suçunu düzenleyen TCK'nın 125/3-a maddesinde hakaret eylemi için hapis cezası ile adli para cezası seçenek yaptırım olarak öngörüldüğü halde, aynı Kanunun 50/2. maddesinde belirtilen "suç tanımında hapis cezası ile adli para cezasının seçenek olarak öngörüldüğü hallerde, hapis cezasına hükmedilmişse; bu ceza artık adli para cezasına çevrilmez." hükmüne aykırı şekilde hapis cezası takdir ve tercih edilmiş olmasına rağmen bu cezanın daha sonra adli para cezasına çevrilmesi,
+Direnme ve hakaret suçları birden fazla kamu görevlisine karşı işlendiği halde TCK'nın 43/2. maddesinin uygulanmaması,
+Kanuna aykırı, sanığın temyiz itirazları bu nedenle yerinde görülmüş olduğundan hükümlerin 5320 sayılı Kanunun 8/1. maddesi de gözetilerek CMUK'nın 321 ve 326/son maddeleri uyarınca BOZULMASINA, 01/07/2014 tarihinde oybirliğiyle karar verildi.
