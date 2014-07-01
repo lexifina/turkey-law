@@ -1,0 +1,16 @@
+1. Hukuk Dairesi 2013/11432 E. , 2014/12689 K.
+
+"İçtihat Metni"MAHKEMESİ : SİLİVRİ 2. ASLİYE HUKUK MAHKEMESİ
+TARİHİ : 14/02/2013
+NUMARASI : 2011/426-2013/61
+
+Taraflar arasında görülen tapu iptali ve tescil davası sonunda, yerel mahkemece davanın, kabulüne ilişkin olarak verilen karar davalı vekili tarafından yasal süre içerisinde duruşma istekli temyiz edilmiş olmakla, duruşma günü olarak saptanan 01.07.2014 Salı günü için yapılan tebligat üzerine temyiz eden vekili Avukat Z. A. geldi, davetiye tebliğine rağmen temyiz edilenler vekili Avukat gelmedi yokluğunda duruşmaya başlandı, süresinde verildiği ve kayıt olunduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra gelen vekillerin sözlü açıklamaları dinlendi, duruşmanın bittiği bildirildi, iş karara bırakıldı. Bilahare Tetkik Hakimi .tarafından düzenlenen rapor okundu, düşüncesi alındı. Dosya incelenerek gereği görüşülüp düşünüldü:
+
+-KARAR-
+
+Dava, muris muvazaası hukuksal nedenine dayalı tapu iptal ve tescil isteğine ilişkindir.
+Mahkemece, iddianın sabit olduğu gerekçesiyle davanın kabulüne karar verilmiştir.
+Dosya içeriği ve toplanan delillerden, davacıların 29.03.2011 tarihinde ölen mirasbırakan Hüseyin’in mirasçıları oldukları, davalının çekişme konusu 20 parsel sayılı taşınmazdaki 8 numaralı bağımsız bölümün çıplak mülkiyetini 23.01.1987 tarihli resmi akit ile dava dışı kişiden edindiği, davacıların bedelin muris tarafından ödendiğini ve mal kaçırma amaçlı ve muvazaalı olarak davalı adına tescil edildiğini ileri sürerek tapu iptal ve tescil isteği ile eldeki davayı açtıkları anlaşılmaktadır.
+Davada ileri sürülen iddianın içeriğine ve davalının savunmasına göre; yanlar arasındaki uyuşmazlık, murisin gerçekte bedelini bizzat ödeyip, üçüncü kişiden satın aldığı taşınmazı mirastan mal kaçırmak amacıyla tapu siciline yarar sağlamak istediği kişi (davalı) adına kaydettirmesi halinde 1.4.1974 tarih 1/2 sayılı Yargıtay İçtihadı Birleştirme Kararının uygulama yeri bulup bulamayacağı noktasında toplanmaktadır. Gerçekten, 1.4.1974 tarihli İçtihadı Birleştirme Kararı, konusu ve sonuç bölümü itibariyle, murisin kendi üzerindeki tapulu taşınmazlar yönünden yaptığı temliki işlemler için bağlayıcıdır. Somut Olayda olduğu gibi bedeli ödenerek "gizli bağış" şeklinde gerçekleştirilen işlemler hakkında anılan Yargıtay İçtihadı Birleştirme Kararının doğrudan bağlayıcı olma niteliği yoktur. Bunun yanı sıra, karara, yorum yoluyla gizli bağış iddialarına yönelik olarak uygulama olanağı sağlanamayacağı; Hukuk Genel Kurulunun 30.12.1992 tarih 586/782; 21.9.1994 tarih 248/538; 21.12.1994 tarih 667/856; 11.10.1995 tarih 1995/1-608 sayılı kararlarında belirtilmiş; Dairenin yargısal uygulaması bu doğrultuda kararlılık kazanmıştır.
+Hal böyle olunca, değinilen hususlar gözetilerek davanın reddine karar verilmesi gerekirken yanılgılı değerlendirme ile yazılı şekilde karar verilmesi doğru değildir.
+Davalının temyiz itirazları yerindedir. Kabulü ile (6100 sayılı Yasanın geçici 3.maddesi yollaması ile) 1086 sayılı HUMK'un 428.maddesi gereğince BOZULMASINA, alınan peşin harcın temyiz edene geri verilmesine, 28.12.2013 tarihinde yürürlüğe giren Avukatlık Ücret Tarifesinin 14. maddesi gereğince gelen temyiz eden vekili için 1.100.-TL. duruşma avukatlık parasının temyiz edilenden alınmasına, 01.07.2014 tarihinde oybirliğiyle karar verildi.
