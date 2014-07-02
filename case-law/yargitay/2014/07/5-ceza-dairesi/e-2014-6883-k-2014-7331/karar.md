@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2014/6883 E. , 2014/7331 K.
+
+"İçtihat Metni"Resmi belgede sahtecilik, nitelikli dolandırıcılık ve suç işlemek amacıyla kurulan örgüte üye olma suçlarından sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; ... 6. Ağır Ceza Mahkemesiyle ... 4. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve ... 6. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 4. Ağır Ceza Mahkemesinin 28/03/2014 gün ve 2014/180 E. 2014/148 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 02/07/2014 tarihinde oybirliğiyle karar verildi.
