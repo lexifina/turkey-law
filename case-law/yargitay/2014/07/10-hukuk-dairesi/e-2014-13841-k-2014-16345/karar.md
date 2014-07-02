@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2014/13841 E. , 2014/16345 K.
+
+"İçtihat Metni"... adına Av. ... ile 1-) Sosyal Güvenlik Kurumu Başkanlığı adına Av. ... 2-) ... Halk Otobüsleri İşl. Nak. Tem. Tic. Ltd. Şti. adına Av. ... arasındaki dava hakkında ... 1. İş Mahkemesi’nden verilen 30.12.2013 gün ve 2011/857-2013/716 sayılı hükmün, Dairemizin 14.04.2014 gün ve 7511/8581 sayılı ilamı ile onanmasına karar verilmiş olup davalı ... Halk Otobüsleri İşl. Nak. Tem. Tic. Ltd. Şti. vekilince bu kez anılan kararın düzeltilmesi istenilmiş olmakla dosya incelendi, gereği konuşulup düşünüldü.
+5521 sayılı İş Mahkemeleri Kanununun 8. maddesinin son fıkrasında, iş mahkemelerinden verilen hükümlerin Yargıtay tarafından incelenip karara bağlanmasından sonra bu kararlara karşı karar düzeltme yoluna başvurulamayacağı öngörülmüş olup özellikle ilamda herhangi bir maddi hata da bulunmadığından başvurunun reddi gerekmektedir.
+S O N U Ç : Yukarıda açıklanan nedenle karar düzeltme isteminin REDDİNE, 02.07.2014 gününde oybirliğiyle karar verildi.
