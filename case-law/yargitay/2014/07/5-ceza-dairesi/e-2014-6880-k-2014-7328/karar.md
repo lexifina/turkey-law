@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2014/6880 E. , 2014/7328 K.
+
+"İçtihat Metni"Bankacılık zimmeti suçundan sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında;...1. Ağır Ceza Mahkemesiyle...2. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+....2. Ağır Ceza Mahkemesinin itiraz üzerine verdiği 14/05/2014 gün ve 2014/596 Değişik İş sayılı kararın zımni görevsizlik kararı niteliğinde olduğu gözetilerek yapılan incelemede;
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine, mahkemeler arasında aynı husustaki uyuşmazlığın Dairemizin 23/11/2009 tarihli ilamıyla çözülmüş olmasına ve...2. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen...1. Ağır Ceza Mahkemesinin 27/01/2014 gün ve 2010/26 E. 2014/11 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 02/07/2014 tarihinde oybirliğiyle karar verildi.
