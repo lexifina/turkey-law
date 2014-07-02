@@ -1,0 +1,8 @@
+16. Hukuk Dairesi 2014/4897 E. , 2014/9485 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca duruşmalı olarak incelenmesi istenilmekle; duruşma için belli edilen 25.12.2012 gün ve saatte temyiz eden davalılar ... vs. vekili Av. ... mirasçıları vekili Av. ..., ... vs. vekili Av. ... ile aleyhine temyiz istenilen Hazine vekili Av. ...., ... vs. vekili Av. ... , ... vekili Av. ..... geldiler. Gelenlerin yüzlerine karşı duruşmaya başlandı. Tarafların sözlü açıklamaları dinlendikten sonra duruşmanın bittiği bildirildi. Süresi içinde inceleme raporu ve dosyadaki belgeler okundu. GEREĞİ GÖRÜŞÜLDÜ:
+Dairemizin 25.12.2012 tarihli geri çevirme kararının 1. fıkrası hükmü gereği ile aynı hususa ilişkin 17.09.2013 tarihli geri çevirme kararının 1. fıkrası hükmü gereği de yerine getirilmemiştir. Kadastro davalarında, çekişmeli taşınmazlara ait kadastro tutanağı asıllarının dosya içinde bulunması zorunlu olduğu halde; Kurna Mahallesi çalışma alanında bulunan çekişmeli 177 ada 5 parsel sayılı taşınmaza ait kullanım kadastrosu tutanağı aslı dosya içinde bulunmamaktadır. Çekişmeli 177 ada 5 parsel sayılı taşınmaza ait kullanım kadastrosu tutanağı aslının bulunabileceği yerlerden araştırılıp getirtilerek dosya içine konulması; varsa aynı taşınmaz hakkında açılmış diğer dava dosyaları ve eklerinin de getirtilerek dosya içine konulması; geri çevirme kararı gereğinin önemle ve yeni gecikmelere neden olunmaması amacıyla ivedilik ve öncelikle yerine getirilmesi; bundan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 02.07.2014 gününde oybirliğiyle karar verildi.
