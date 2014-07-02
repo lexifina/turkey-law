@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2014/6272 E. , 2014/7296 K.
+
+"İçtihat Metni"Suç işlemek amacıyla kurulan örgüte üye olma, petrol kaçakçılığı 5607 sayılı Kanuna aykırılık, Vergi Usul Kanuna aykırılık ve suçtan elde edilen mal varlığı değerlerini aklamak suçlarından sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında;...1. Asliye Ceza Mahkemesiyle... Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine göre her iki mahkeme arasında ihtilafın olumsuz birleştirme ihtilafı niteliğinde olduğu anlaşılmakla; incelenmeyen dosyanın... Ağır Ceza Mahkemesinin 2013/235 Esas sayılı dosyası ile birlikte gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 02/07/2014 tarihinde oybirliğiyle karar verildi.
