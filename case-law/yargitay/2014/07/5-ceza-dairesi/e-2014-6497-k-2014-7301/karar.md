@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2014/6497 E. , 2014/7301 K.
+
+"İçtihat Metni"Bilişim sistemine hukuka aykırı girmek, yağma, verileri yok etmek veya değiştirmek suçlarından sanık ...'ın yapılan yargılanması sırasında; ... 23. Asliye Ceza Mahkemesiyle ... 14. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve ... 23. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 14. Ağır Ceza Mahkemesinin 13/11/2013 gün ve 2013/363 E. 2013/511 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 02/07/2014 tarihinde oybirliğiyle karar verildi.
