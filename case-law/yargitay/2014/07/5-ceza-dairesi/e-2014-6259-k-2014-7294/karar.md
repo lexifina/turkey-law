@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2014/6259 E. , 2014/7294 K.
+
+"İçtihat Metni"2863 sayılı Kanuna aykırılık, tehlikeli maddeleri izinsiz bulundurmak, suç işlemek amacıyla örgüt kurmak ve kaçakçılık suçlarından sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; ... 1. Asliye Ceza Mahkemesiyle ... 1. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine göre, yerinde görülmeyen ... 1. Asliye Ceza Mahkemesinin 12/11/2013 gün ve 2012/231 E. 2013/727 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 02/07/2014 tarihinde oybirliğiyle karar verildi.
