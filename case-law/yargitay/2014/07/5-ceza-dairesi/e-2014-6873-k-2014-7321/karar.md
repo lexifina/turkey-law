@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2014/6873 E. , 2014/7321 K.
+
+"İçtihat Metni"Görevi kötüye kullanma suçundan sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; ... 7. Sulh Ceza Mahkemesiyle ... 2. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve ... 2. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 7. Sulh Ceza Mahkemesinin 20/01/2014 gün ve 2013/986 E. 2014/55 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 02/07/2014 tarihinde oybirliğiyle karar verildi.
