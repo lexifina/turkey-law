@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2014/6885 E. , 2014/7332 K.
+
+"İçtihat Metni"Suç işlemek amacıyla örgüt kurma, kurulan örgüte üye olma, cebir, tehdit veya hile kullanarak kişiyi hürriyetinden yoksun kılma suçlarından sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; ...18. Ağır Ceza Mahkemesiyle ...5. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve... 5. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 18. Ağır Ceza Mahkemesinin 06/05/2014 gün ve 2014/141 E. 2014/167 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 02/07/2014 tarihinde oybirliğiyle karar verildi.
