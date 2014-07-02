@@ -1,0 +1,4 @@
+10. Hukuk Dairesi 2014/4065 E. , 2014/16449 K.
+
+"İçtihat Metni"... adına Av. ... ile SGK Başkanlığı adına Av. ... aralarındaki dava hakkında ... İş Mahkemesi tarafından verilen 30.12.2013 günlü ve 2013/61-2013/584 sayılı hükmün, temyizen incelenmesi davalı Kurum avukatı tarafından istenilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Davacının, tapu sicil kayıtlarının, İlçe Tarım kayıtlarının, Ziraat Bankası kayıtlarının, Tarım Kredi Kooperatifi kayıtlarının, Ziraat Odası kayıtlarının, Birlik ve Kooperatif kayıtlarının ilgili mercilerden celbedilip 2926 sayılı Yasaya ilişkin sicil dosyası ile birlikte gönderilmesi için dosyanın mahalline GERİ ÇEVRİLMESİNE, davalı Kurum avukatının temyiz itirazlarının bu noksanlık giderilip dosya geldikten sonra incelenmesine 02.07.2014 gününde oybirliğiyle karar verildi.
