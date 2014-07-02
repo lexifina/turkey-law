@@ -1,0 +1,4 @@
+11. Ceza Dairesi 2014/12167 E. , 2014/13211 K.
+
+"İçtihat Metni"Mühür bozma suçundan sanık ... hakkında yapılan yargılama sonucunda; mahkumiyetine ilişkin Bakırköy 31. Asliye Ceza Mahkemesi tarafından verilen 27.12.2011 gün 2011/199 Esas, 2011/1381 Karar sayılı hükmün sanık tarafından temyizi üzerine Dairemizin 24.03.2014 gün 2013/18944 Esas 2014/5517 Karar sayılı bozma kararına karşı Yargıtay Cumhuriyet Başsavcılığının 14.05.2014 tarihli vaki itirazı üzerine dosya Dairemize gönderilmekle incelenerek gereği görüşüldü:
+Dosya içeriği ve Dairemizin kararındaki gerekçeye göre Yargıtay Cumhuriyet Başsavcılığının itirazları yerinde görülmediğinden KARARIN DÜZELTİLMESİNE YER OLMADIĞINA, 6352 sayılı Yasa ile değişik 5271 sayılı CMK.nun 308/3. maddesi uyarınca itiraz konusunda karar verilmek üzere dosyanın YARGITAY CEZA GENEL KURULUNA gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 02.07.2014 gününde oybirliği ile karar verildi.
