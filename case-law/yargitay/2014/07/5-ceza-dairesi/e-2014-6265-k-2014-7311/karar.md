@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2014/6265 E. , 2014/7311 K.
+
+"İçtihat Metni"Suç örgütü kurmak, üye olmak, göçmen kaçakçılığı ve sahtecilik suçlarından sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; ... 17. Asliye Ceza Mahkemesiyle...Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve ... Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 17. Asliye Ceza Mahkemesinin 13/01/2014 gün ve 2014/31 E. 2014/8 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 02/07/2014 tarihinde oybirliğiyle karar verildi.
