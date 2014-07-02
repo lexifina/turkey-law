@@ -1,0 +1,11 @@
+10. Hukuk Dairesi 2014/10067 E. , 2014/16433 K.
+
+"İçtihat Metni"Mahkemesi :İş Mahkemesi
+
+Dava, sigortalı hizmetlerin tespiti istemine ilişkindir.
+Mahkeme, bozmaya uyularak ilâmında belirtildiği şekilde isteğin kabulüne karar vermiştir.
+Hükmün, davalıların avukatları tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+Dava Kuruma bildirilmeyen çalışmaların tespiti istemine ilişkindir. Davanın yasal dayanağı 506 sayılı Kanunun 79/10. maddesi olup Mahkemece davanın kabulüne karar verilmiştir.
+Bilindiği gibi, 506 sayılı Kanunun 60/G maddesinde "bu maddenin uygulanmasında; 18 yaşından önce malullük, yaşlılık ve ölüm sigortalarına tâbi olanların sigortalılık süresi, 18 yaşını doldurdukları tarihte başlamış kabul edilir. Ancak bu tarihten önceki süreler için ödenen Malullük, Yaşlılık ve Ölüm Sigortaları primleri, prim ödeme gün sayılarının hesabına dahil edilir" hükmü öngörülmüştür. Maddedeki "malullük, yaşlılık ve ölüm sigortalarına tâbi olanlar" sözcüklerinin, sigortalılar yararına bir yorumla, tâbi olması gerekenleri de kapsadığının kabulü gerekir. Öte yandan davacının, aynı Kanunun geçici 54. maddesi kapsamında 01.04.1981 tarihinden önce malullük, yaşlılık ve ölüm sigortalarına tescili bulunmadığı da belirgindir. Bu nedenle, 11.10.1983 doğumlu olan davacının murisi yönünden sigortalılık başlangıç tarihinin 18 yaşın doldurulduğu 11.10.2001 olarak kabulü, bu tarihten önceki hizmet sürelerinin ise yalnızca prim ödeme gün sayısına dahil edilmesi gerekirken yazılı şekilde karar verilmesi usul ve yasaya aykırı olup bozma nedenidir.
+Ne var ki; bu yanlışlıkların düzeltilmesi yeniden yargılama yapılmasını gerektirmediğinden hüküm bozulmamalı, Hukuk Usulü Muhakemeleri Kanununun 438. maddesi gereğince düzeltilerek onanmalıdır.
+SONUÇ : Hüküm fıkrasına, "sigortalılık başlangıç tarihinin 11.10.2001 olduğunun ve 15.6.1998-11.10.2001 dönemindeki süre yönünden ödenecek sigorta primlerinin, prim ödeme gün sayısının hesabına dahil edilmesi gerektiğinin tespitine" sözcüklerinin eklenmesine ve hükmün bu şekliyle DÜZELTİLEREK ONANMASINA, aşağıda yazılı temyiz harcının davalı şirketten alınmasına, 02.07.2014 gününde oybirliğiyle karar verildi.
