@@ -1,0 +1,13 @@
+2. Ceza Dairesi 2014/8745 E. , 2014/18901 K.
+
+"İçtihat Metni"
+Tebliğname No : 2 - 2013/236142
+MAHKEMESİ : İstanbul 38. Asliye Ceza Mahkemesi
+TARİHİ : 13/02/2013
+NUMARASI : 2012/1417 (E) ve 2013/140 (K)
+SUÇ : Karşılıksız yararlanma
+
+Dosya incelenerek gereği düşünüldü;
+02.07.2012 tarihinde kabul edilip 28344 sayılı Resmi Gazetede yayımlanan ve 05.07.2012 tarihinde yürürlüğe giren 6352 sayılı Yargı Hizmetlerinin Etkinleştirilmesi Amacıyla Bazı Kanunlarda Değişiklik Yapılması ve Basın Yoluyla İşlenen Suçlara İlişkin Dava ve Cezaların Ertelenmesi Hakkındaki Kanun’un geçici 2.maddesinin 1. ve 2. fıkrası hükümleri birlikte ele alınıp değerlendirildiğinde "yapılan değişiklikle amaçlananın bu kapsam dâhilindeki suçlar bakımından kurum zararının ödenmesi halinde, olayın sanık ya da sanıkları hakkında ceza verilmesine yer olmadığı kararı verilerek işin esasına girilmesinin önlenmesi" olduğu, bu nedenle anılan Kanun’un geçici 2.maddesi gereğince öncelikle sanığa "6352 sayılı Yasanın geçici 2.maddesinin 2.fıkrası uyarınca belirlenen süre içinde zararı tamamen tazmin etmesi halinde hakkında cezaya hükmolunmayacağı” hususunda bildirimde bulunulması, ödeme yapabilmesi için sanığa makul bir süre verilmesi, ödemeye yanaşmaması halinde, sanığın suç işlemek kastı ile hareket edip etmediğinin belirlenmesi ve bunun için de, hangi tarihten itibaren sayacı kullandığının, kurulu güç ile abone olmadan taktırdığı sayacın gösterdiği tüketim miktarı arasında orantısızlık bulunup bulunmadığının saptanması gerekir.
+Muhtarlık kayıtları, kira sözleşmesi, telefon ve su aboneliğine ilişkin belgeler getirtilip incelenerek, gerektiğinde kolluk araştırması da yaptırılarak sanığın hangi tarihten beri suça konu evde oturduğunun ve kurumda kaydı bulunmayan sayacı ne zamandan beri kullandığının kesin olarak saptanması, kayıtlı olmayan sayacın kullanıldığı süreye ve evindeki kurulu güce göre kaçak elektrik tespit tutanağında belirtilen endeks değerinin uyumlu olup olmadığı konusunda bilirkişi raporu alınması, sonucuna göre sanığın karşılıksız yararlanma kastı ile hareket edip etmediğinin değerlendirilmesi gerekirken, kurumun zararını tazmin edebilmesi için sanığa usulüne uygun bir bildirim yapılmadan, sanığın suça konu evde hangi tarihten beri oturduğu hususu araştırılmadan ve kuruma kaydı bulunmayan sayacın kullanıcısı tarafından istenildiği zaman değiştirilmesinin mümkün olduğu da gözetilmeden eksik araştırmaya dayanılarak yazılı şekilde karar verilmesi,
+Bozmayı gerektirmiş, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün açıklanan sebeplerden dolayı istem gibi BOZULMASINA, 02.07.2014 tarihinde oybirliğiyle karar verildi.
