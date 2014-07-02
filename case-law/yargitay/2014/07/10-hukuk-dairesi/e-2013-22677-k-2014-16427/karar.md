@@ -1,0 +1,4 @@
+10. Hukuk Dairesi 2013/22677 E. , 2014/16427 K.
+
+"İçtihat Metni"... adına Av. ... ile 1-... adına Av. ..., 2-SS ... Yapı Koop. adına Av. ... arasındaki dava hakkında ... 1. Asliye Hukuk(İş) Mahkemesinden verilen 06.03.2013 günlü ve 2008/269-2013/86 sayılı hükmün, davalılar avukatları tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Davalı Kooperatif adına kararı temyiz eden Av. ...'ın dosyada bulunan vekaletnamesinin taraf sıfatı bulunmayan site yöneticiliği adına olduğu anlaşılmakla, davalı kooperatif adına vekaletname celbedilerek, vekaletname sunulamıyorsa, gerekçeli karar kooperatif tasfiye kuruluna yöntemince tebliğ edilerek, temyiz süresinin geçmesi beklendikten sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, bu eksiklik giderilip dosya geldikten sonra temyiz itirazlarının incelenmesine, 02.07.2014 gününde oybirliğiyle karar verildi.
