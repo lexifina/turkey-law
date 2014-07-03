@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2013/22734 E. , 2014/16554 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm : TCK'nın 85/1, 62/1, 53/6. maddeleri gereğince mahkumiyet, sürücü belgesinin geri alınması
+
+Taksirle öldürme suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Olay tarihinde alacakaranlıkta saat 20.45 sıralarında, sanık sevk ve idaresindeki otoyla, yol çalışması nedeniyle bölünmüş yolun diğer bölümünün kapalı olmasından dolayı ... - ... istikametine çift yönlü çalışan, meskun mahal dışı, 7 m genişliğindeki, 2 m banketi bulunan, görüşü far ışığında açık, sağa hafif virajlı yol üzerinde ... istikametinden ...istikametine, mahal ve yol şartlarının üzerinde ve 120 km hızla seyir halindeyken, diğer şeride geçerek, karşı yönden kendi şeridinde nizami olarak gelmekte olan ölen ...'ın yönetimindeki otomobile sol ön kısmından çarpması sonucunda ...'ın öldüğü olayda; mahkemece de isabetle kabul edildiği üzere olayda asli ve tam kusurlu olan sanık hakkında, TCK'nın 61. maddesindeki ölçütler, hak ve nasafet kuralları dikkate alınarak, temel ceza tayininde alt sınırdan daha fazla uzaklaşılması gerektiğinin gözetilmemesi suretiyle eksik ceza tayini, temyiz edenin sıfatına göre bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafinin, teşdiden ceza tayinine, lehe hükümlerin ve hükmün açıklanmasının geri bırakılması hükümlerinin uygulanması gerektiğine ilişkin temyiz itirazlarının reddiyle, eleştirilen husus dışında sair yönleri usul ve kanuna uygun bulunan hükmün isteme uygun olarak ONANMASINA, 03/07/2014 tarihinde oy birliğiyle karar verildi.
