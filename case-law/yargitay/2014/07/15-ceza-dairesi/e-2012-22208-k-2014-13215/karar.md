@@ -1,0 +1,10 @@
+15. Ceza Dairesi 2012/22208 E. , 2014/13215 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+Dolandırıcılık suçunun oluşabilmesi için; failin bir kimseyi, kandırabilecek nitelikte hileli davranışlarla hataya düşürüp, onun veya başkasının zararına, kendisine veya başkasına yarar sağlaması gerekmektedir. Hile nitelikli bir yalandır. Fail tarafından yapılan hileli davranış belli oranda ağır, yoğun ve ustaca olmalı, sergileniş açısından mağdurun inceleme olanağını ortadan kaldıracak nitelikte bir takım hareketler olmalıdır. Kullanılan hileli davranışlarla mağdur yanılgıya düşürülmeli ve bu yanıltma sonucu yalanlara inanan mağdur tarafından sanık veya bir başkasına haksız çıkar sağlanmalıdır. Hilenin kandırıcı nitelikte olup olmadığı olaysal olarak değerlendirilmeli, olayın özelliği, fiille olan ilişkisi, mağdurun durumu, kullanılmışsa gizlenen veya değiştirilen belgenin nitelikleri ayrı ayrı nazara alınmalıdır.
+Katılanın, Bağ-Kur'a bağlı sigortalı olarak çalıştığı ve emeklilik için 42.000 TL prim borcu bulunduğu, bu durumu mahalleden arkadaşı olan tanık ....'a söylediği, tanık ...'ın da daha önceden kendi emeklilik işlemlerine yardımcı olan sanığı bu işlerden anladığını söyleyerek katılanla tanıştırdığı, sanığın da Bağ-Kur'da tanıdıkları olduğunu, emeklilik işlemlerini halledebileceğini söyleyerek katılandan 30.000 TL aldığı, ancak emeklilik işlemlerini yapmadığı gibi almış olduğu paraları da katılana iade etmediği, bu şekilde sanığın hileli hareketlerle haksız menfaat sağlamak suretiyle dolandırıcılık suçunu işlediğinin iddia edildiği olayda, sanık savunması, katılan ile tanık ifadesi, banka hesap ekstresi ve tüm dosya kapsamına göre suçun sanık tarafından işlendiği sabit olmakla bu gerekçelere dayanan mahkemenin kabulünde bir isabetsizlik bulunmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafinin temyiz itirazlarının reddiyle hükmün ONANMASINA, 03.07.2014 tarihinde oy birliğiyle karar verildi.
