@@ -1,0 +1,8 @@
+10. Hukuk Dairesi 2013/21241 E. , 2014/16519 K.
+
+"İçtihat Metni"Mahkemesi :İş Mahkemesi
+
+Dava, rücuan tazminat istemine ilişkindir.
+Mahkemece, ilamında belirtildiği şekilde davanın kısmen kabulüne karar verilmiştir.
+Hükmün, davacı Kurum vekili tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi Dr. ... tarafından düzenlenen raporla dosyadaki kâğıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+Dosyadaki yazılara, kanuni gerektirici sebeplere, davanın yasal dayanağını oluşturan ve işverenin iş kazası veya meslek hastalığından sorumluluğunu düzenleyen 5510 sayılı Kanunun 21/1’inci maddesinde; sigortalıya veya hak sahiplerine yapılan ya da ileride yapılması gereken harcama ve ödemeler yönünden herhangi bir sınır öngörülmemişken; bağlanan gelirler yönünden, gelirin başladığı tarihteki ilk peşin sermaye değeri toplamına, sigortalı veya hak sahibinin işverenden isteyebilecekleri tutarlarla sınırlı olmak üzere hükmedilebileceği öngörülmüş olmasına, yapılan tazminat hesabında; Ülkemize özgü ve güncel verileri içeren TRH 2010 tablosunun bakiye ömrün belirlenmesinde nazara alınmamasının, iskonto oranının % 5 yerine % 10 olarak uygulanmasının, 5510 sayılı Kanunun 19. ve 34 maddeleri uyarınca, ölenin gelirinin % 70’i dağıtıma esas tutulması gerektiğinin , çocuk yoksa bu meblağın % 75’i eşe bağlanacağının, çocuk varsa eşin payının (% 70 üzerinden) % 50’ye düşeceğinin ve her bir çocuk için % 25 gelir bağlanması gerektiğinin gözetilmemiş olmasının sonuca etkili bulunmadığının anlaşılmasına göre , yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun olan hükmün ONANMASINA, 03.07.2014 gününde oybirliğiyle karar verildi.
