@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2013/22727 E. , 2014/16562 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle yaralama
+Hüküm : CMK'nın 223/2-c maddesi gereğince beraat
+
+Taksirle yaralama suçundan sanığın beraatine ilişkin hüküm, katılanlar vekili tarafından temyiz edilmekle , dosya incelenerek gereği düşünüldü :
+Olay günü, saat 17.20 sıralarında, meskun mahal dışı, 7 m genişliğinde, iki yönlü ve düz yolda ... istikametinden Reyhanlı istikametine yönetimindeki otobüsle sağ şeritte seyir halindeki sanığın, olay mahalli olan kontrolsüz 3 yönlü ... köyü yol kavşağına yaklaşırken, kendisiyle aynı yönde önünde seyreden katılan ...'nın yönetimindeki, diğer katılanların içinde yolcu olarak bulunduğu otomobilin sinyal vermeksizin hızını azaltmaya başlaması nedeniyle, otomobili soldan geçmeye başladığı sırada, katılan ...'nın, arkadan gelen araç trafiğini kontrol etmeden ve sinyal vermeksizin ani, hatalı ve tehlikeli bir şekilde soldaki köy yoluna doğru dönüşe geçerek, arkadan sol şeritte gelen otobüsün önünü kapatması sonucu, sanığın yönetimindeki otobüsün ön bölümüyle katılanların aracının arka sol kısmının sol şerit ortalarında çarpışması üzerine kontrolden çıkan otomobilin yolun sol kenarında bulunan su kanalına devrilmesi sonucunda, katılanlardan üçünün basit tıbbi müdahaleyle giderilebilecek, birinin ise basit tıbbi müdahaleyle giderilemeyecek derecede yaralandıkları olayda; sanığa atfı kabil bir kusur bulunmadığı kanatine varıldığından, tebliğnamedeki bozma düşüncesine iştirak edilmemiştir.
+Yapılan yargılama sonunda, yüklenen suç açısından failin taksirinin bulunmadığı, gerekçeleri gösterilerek mahkemece kabul ve takdir kılınmış olduğundan, katılanlar vekilinin, eksik incelemeye ve kusura ilişkin temyiz itirazlarının reddiyle, beraate ilişkin hükmün isteme aykırı olarak ONANMASINA, 03/07/2014 tarihinde oybirliğiyle karar verildi.
