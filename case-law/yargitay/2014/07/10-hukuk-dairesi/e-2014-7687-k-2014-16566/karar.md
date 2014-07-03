@@ -1,0 +1,6 @@
+10. Hukuk Dairesi 2014/7687 E. , 2014/16566 K.
+
+"İçtihat Metni"... adına Av. ... ile 1-Sosyal Güvenlik Kurumu Başkanlığı adına Av. ... 2- S.S. ... Konut Yapı Kooperatifi 3-... aralarındaki dava hakkında ... 1. İş Mahkemesi’nce verilen 30.01.2014 günlü ve 2007/406 Esas ve 2014/94 Karar sayılı hükmün, davalılardan SGK Başkanlığı vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Dosya kapsamında, 11.07.2008 tarihli ... Ticaret Sicili Memurluğu yazısı ile S.S. ... Konut Yapı Kooperatifinin tasfiye halinde olduğu belirtilmiş olup,
+(a)S.S. ... Konut Yapı Kooperatifinin tasfiyenin sonuçlanıp sonuçlanmadığı Ticaret Sicil Müdürlüğünden araştırılarak, ilgili belgeler dosya arasına getirtilip;
+(b)Tasfiye henüz sonuçlanmamış ise, gıyabî hükmün yasal temsilci olan tasfiye memuruna yöntemince tebliğinin sağlanıp, temyiz süresi geçtikten ve gerektiğinde 6100 sayılı Hukuk Muhakemeleri Kanununun geçici 3. maddesi gözetilerek, Hukuk Usulü Muhakemeleri Kanununun 432. maddesindeki prosedür işletildikten sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, temyiz itirazlarının bu noksanlıklar giderilip dosya geldikten sonra incelenmesine 03.07.2014 gününde oybirliğiyle karar verildi.
