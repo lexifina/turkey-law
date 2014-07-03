@@ -1,0 +1,11 @@
+19. Hukuk Dairesi 2014/8586 E. , 2014/12228 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki menfi tespit (yargılamanın iadesi yolu ile) davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın reddine yönelik olarak verilen hükmün süresi içinde davacı vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+
+- K A R A R -
+Davacı vekili, ... 13. İcra Müdürlüğü’ nün 2007/5522 esas sayılı dosyasında takibe konulan çeklerle ilgili açtıkları menfi tespit davasının reddine karar verilip, Yargıtay incelemesinden de geçip kesinleştiğini, sözkonusu icra dosyasında çek bedellerini ödemeyi kabul ile ilgili tutanağı düzenleyen icra memuru hakkında bu tutanaktan dolayı görevi kötüye kullanma suçundan ceza mahkemesince mahkumiyet kararı verilip, kararın kesinleştiğini, bunun dışında takip ve dava konusu çeklerin çalındığı kabul edilerek temlik eden ... aleyhine ceza davası açıldığını iddia ederek yargılamanın iadesi isteminin kabulü ile borçlu olmadıklarının tespitine karar verilmesini talep ve dava etmiştir.
+Davalı vekili cevabında, yargılamanın iadesi talebinin koşullarının bulunmadığını savunarak davanın reddini istemiştir.
+Mahkemece iddia, savunma ve toplanan delillere göre, ceza mahkemesinde açılan hırsızlık suçu ile ilgili dava, sanığın ölümü nedeniyle düşürülmesine karar verilmiş olup sözkonusu karar temyiz edilmekle birlikte TCK uyarınca sanığın ölümü sonrası ceza mahkemesinin yapılmaya devam etme hakkı bulunmadığı, verilen kararın bu nedenle yasaya uygun olduğu, hırsızlık iddiası ile ilgili davacı delilerinin mahkememizce toplandığı, bu nedenle ceza mahkemesi ile ilgili Yargıtay inceleme sonucunun beklenmesine gerek olmadığı, davaya konu çekleri temlik eden ...’ ın hırsızlık yolu ile ele geçirdiğinin kanıtlanamadığı, bu hali ile yargılamanın iadesi davasının kabulü için gereken koşulların oluşmadığı gerekçesi ile davanın reddine karar verilmiş, hüküm davacı tarafından temyiz edilmiştir.
+Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davacı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, 03.07.2014 gününde oybirliğiyle karar verildi.
