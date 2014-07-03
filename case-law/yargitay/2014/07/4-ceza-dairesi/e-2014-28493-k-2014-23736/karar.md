@@ -1,0 +1,9 @@
+4. Ceza Dairesi 2014/28493 E. , 2014/23736 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Ceza Mahkemesi
+SUÇ : Tehdit
+HÜKÜM : Temyiz isteğinin reddi, mahkumiyet
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü:
+Temyiz süresinin geçmesi,
+Nedeniyle Yerel Mahkemece verilen temyiz isteğinin reddine ilişkin karara karşı yapılan itirazın, tebliğnameye uygun olarak REDDİNE, Yerel Mahkemenin redde ilişkin kararının ONANMASINA, 03/07/2014 tarihinde oybirliğiyle karar verildi.
