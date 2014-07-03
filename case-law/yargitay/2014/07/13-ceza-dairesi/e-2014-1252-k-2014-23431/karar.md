@@ -1,0 +1,8 @@
+13. Ceza Dairesi 2014/1252 E. , 2014/23431 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık, konut dokunulmazlığını bozmak, mala zarar vermek
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Sanık ... hakkında, katılan ... ... yönelik eylemi nedeniyle Mahkemenin 2007/407 Esas, katılan ...'e yönelik eylemi nedeniyle 2007/408 Esas, müşteki ...'a yönelik eylemi nedeniyle 2007/470 Esas sayılı dosyaları ile kamu davası açıldığı, kovuşturma aşamasında anılan dosyaların katılan ... hakkında açılan Mahkemenin 2007/405 Esas sayılı dosyası ile birleştirildiği, 2007/405 Esas sayılı dosyanın 12.04.2010 tarihli celsesinde 2007/407-408-470 Esas sayılı dosyalar ile birlikte 2007/420 Esas sayılı dosyanın da dosya arasına alındığı belirtilmiş ise de, Mahkemenin 2007/420 Esas sayılı dosyasının dosya içerisinde bulunmadığı gibi, UYAP üzerinden yapılan incelemede de görünmediği, öte yandan 2007/405 Esas sayılı dosyaya ait hüküm fıkrasında, sanığın müşteki ... ... yönelik eylemi nedeniyle de cezalandırıldığı ancak bu müştekiye yönelik dosyanın dosya arasına konulmadığı anlaşılmakla, sanığın müşteki ...'a yönelik eylemine ait dava dosyasının; yine sanığın katılan ... ... yönelik eylemine ait 2007/407 Esas sayılı dava dosyasının UYAP üzerinden de görünmeyen 19.12.2007 tarihli celsesine ait duruşma zaptının 2. sayfası ile 3. celsesine ait duruşma zaptının da dosyaya eklendikten ve gerekli görülürse ek tebliğname de düzenlendikten sonra incelenmek üzere Dairemize gönderilmesi için dosyanın Yargıtay Cumhuriyet Başsavcılığına İADESİNE, 03.07.2014 gününde oy birliğiyle karar verildi.
