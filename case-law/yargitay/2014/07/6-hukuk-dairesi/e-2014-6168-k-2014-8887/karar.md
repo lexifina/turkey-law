@@ -1,0 +1,16 @@
+6. Hukuk Dairesi 2014/6168 E. , 2014/8887 K.
+
+"İçtihat Metni"
+MAHKEMESİ : Balıkesir 2. Sulh Hukuk Mahkemesi
+TARİHİ : 19/11/2013
+NUMARASI : 2013/141-2013/1348
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı tahliye davasına dair karar, davacı tarafından süresi içinde temyiz edilmiş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Dava, iki haklı ihtar nedeniyle tahliye istemine ilişkindir. Mahkemece istemin reddine karar verilmiş, hüküm davacı vekili tarafından temyiz edilmiştir.
+Davacı dava dilekçesinde iki haklı ihtar nedeniyle kiralananın tahliyesini istemiştir. Davalı kira paraların henüz muaccel olmadığını kira paralarının her ayın 15-20 arası ödendiğinden bahisle davanın reddine karar verilmiştir. Mahkemece davalının savunması doğrultusunda davanın reddine karar verilmiştir.
+Türk Borçlar Kanununun 352/2. maddesi uyarınca iki haklı ihtar nedeniyle açılacak tahliye davasının kira süresinin, bir yıldan uzun süreli kiralarda ihtarların yapıldığı kira yılının bitiminden başlayarak bir ay içinde açılması zorunludur.
+İki haklı ihtar nedeniyle açılan davada tahliyeye karar verilebilmesi için kiracıya bir yıldan kısa süreli kira sözleşmelerinde kira süresi içinde, bir yıl ve daha uzun süreli kira sözleşmelerinde ise bir kira yılı veya bir kira yılını aşan süre içinde kira bedelini ödemediği için yazılı olarak iki haklı ihtarda bulunulması gerekir. İhtar tebliğinden sonra yapılan ödemeler iki haklı ihtarın oluşmasına engel teşkil etmez. Süresiz sözleşmelerde ve kira parasının yıllık ödenmesi gereken hallerde iki haklı ihtar oluşmaz.
+Davada dayanılan ve hükme esas alınan 01.01.2007 başlangıç tarihli ve bir yıl süreli kira sözleşmesi konusunda taraflar arasında bir uyuşmazlık bulunmamaktadır. Kira sözleşmesinde kira parasın her ay elden veya bankaya peşin ödeneceği kararlaştırılmıştır. Sözleşme serbestisi kuralı çerçevesinde geçerliliği çekişmesiz olan açık hükmün bulunmasına, bu hükmün sonradan şifahi anlaşmayla değiştirildiği yönündeki davacı iddiasının yasal delillerle kanıtlanamamış olmasına;, sözleşmede kararlaştırılandan başka bir tarihte ödeme yapılması yolunda taraflar arasında teamül veya fiili uygulama oluştuğunun kabul edilebilmesi için, kira paralarının uzun bir süre, her ayın belli bir gününde muntazam şekilde ödenmesinin gerekli bulunmasına; 2012 Yılı Şubat Ayı öncesindeki kira paralarının, ilişkin oldukları ayların belli bir gününde düzenli olarak değil, farklı tarihlerde, düzensiz bir şekilde ödendiklerinin dosya kapsamından açıkça anlaşılması karşısında, somut olayda böylesi bir teamülden veya fiili uygulamadan söz edilmesi mümkün değildir. Davaya konu ihtarların şubat ayı için 6/2/2012 tarihinde mart ayı için ise 6/3/2012 tarihinde tanzim edildiğine ve ihtarlara konu kira paralarının ihtarların tebliğinden sonra ödendiğine göre iki hakli ihtar olgusu gerçekleşmiştir. Mahkemece kiralananın tahliyesine karar verilmesi gerekirken yazılı gerekçesi ile reddine karar verilmesi doğru değildir.
+
+Hüküm bu nedenle bozulmalıdır.
+SONUÇ:Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulü ile 6100 sayılı HMK.ya 6217 Sayılı Kanunla eklenen geçici 3.madde hükmü gözetilerek HUMK.nın 428.maddesi uyarınca hükmün BOZULMASINA, istek halinde peşin alınan temyiz harcının temyiz edene iadesine, 03/07/2014 tarihinde oybirliğiyle karar verildi.
