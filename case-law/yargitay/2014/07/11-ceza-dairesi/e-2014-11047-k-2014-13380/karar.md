@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2014/11047 E. , 2014/13380 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : 765 sayılı TCK'nun 342/1, 59/2. maddeleri uyarınca 1 yıl 8 ay hapis cezasına hükmedilmesine dair.
+
+Gerekçeli karar başlığında yanlış yazılan suç tarihinin, sanığın suça konu bonoyu, ölmesi nedeniyle düşme kararı verilen ...'ya 2004 yılı Ocak ayında vermek suretiyle kullanması nedeniyle “ 2004 yılı Ocak ayı” olarak mahallinde düzeltilmesi olanaklı görülmüş, Mahkemenin, “-Sanığın kişilik özellikleri, hükmün açıklanmasının geri bırakılması durumunda tekrar suç işlemeyeceği hususunda mahkememizde olumlu kanaat oluşmaması” şeklindeki hükmün açıklanmasının geri bırakılmasını uygulamama gerekçesi yasal ve yeterli görüldüğünden tebliğnamede bozma isteyen düşünceye iştirak olunmamıştır
+Bozmaya uyularak toplanan deliller karar yerinde incelenip, sanığın suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde vasfı tayin, cezayı azaltıcı sebeplerin nitelik ve derecesi takdir edilmiş, savunması inandırıcı gerekçelerle reddedilmiş, suç tarihinde yürürlükte olan 765 sayılı TCK ile 01.06.2005 tarihinde yürürlüğe giren 5237 sayılı TCK'nun somut olaya ilişkin ilgili hükümleri ayrı ayrı tatbik olunarak ortaya çıkan sonuçların birbiriyle karşılaştırılması suretiyle lehe kanun belirlenmiş, ertelemeye ve hükmün açıklanmasını geri bırakılmasına karar verilmeme gerekçeleri gösterilmiş, incelenen dosyaya göre verilen hükümde bir isabetsizlik görülmemiş olduğundan sanık müdafiinin yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA, 03.07.2014 gününde oybirliğiyle karar verildi.
