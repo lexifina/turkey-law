@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2013/23503 E. , 2014/16483 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm : TCK'nın 85/1, 62, 50/4, 52/2-4. maddeleri gereğince mahkumiyet, sürücü belgesinin geri alınması
+
+Taksirle öldürme suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanık yönetimindeki otomobil ile gündüz vakti yerleşim yeri dışında yol şerit çizgisi bulunan bölünmemiş asfalt çift yönlü 7.5 metre genişliğindeki zemini ıslak düz hafif eğimli devlet yolunda seyir halindeyken, aynı istikamette kaza tespit tutanağına göre 88 km hızla seyir halinde bulunan beraat eden sanık ...'un yönetimindeki kamyonun sol arka kısmına aracının ön sağ kısmı ile çarpması sonucu sanığın aracında yolcu olarak bulunan 1 kişinin öldüğü olayda; TCK'nın 22/5 maddesi gereğince, “Birden fazla kişinin taksirle işlediği suçlarda, herkes kendi kusurundan dolayı sorumlu olur. Her failin cezası kusuruna göre belirlenir.” hükmü dikkate alındığında, sanığın, arkadan çarpmak suretiyle olayın gerçekleşmesine asli kusurlu olarak sebep olduğu değerlendirildiğinden, mahkemece verilen kararda isabetsizlik bulunmadığı ve beraat eden sanık hakkında temyiz talebinin de bulunmadığı hususları nazara alınarak; tebliğnamedeki bozma öneren görüşe iştirak edilmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafinin eksik incelemeye, savunma hakkının kısıtlandığına ilişkin temyiz itirazlarının reddine, ancak;
+Sanık hakkında sürücü belgesinin geri alınmasına karar verilirken, TCK'nın 53/6. maddesinin gösterilmemesi suretiyle CMK'nın 232/6. maddesine aykırı davranılması,
+Kanuna aykırı olup, hükmün bu sebepten dolayı 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince BOZULMASINA, ancak, yeniden yargılamayı gerektirmeyen bu hususun aynı Kanunun 322. maddesindeki yetkiye dayanılarak, düzeltilmesi mümkün bulunduğundan, hükmün 5 nolu bendine "TCK'nın 53/6. maddesi gereğince" ibaresinin eklenmesi suretiyle, sair yönleri usul ve kanuna uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 03.07.2014 tarihinde oybirliğiyle karar verildi.
