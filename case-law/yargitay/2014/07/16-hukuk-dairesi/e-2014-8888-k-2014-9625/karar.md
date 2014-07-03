@@ -1,0 +1,10 @@
+16. Hukuk Dairesi 2014/8888 E. , 2014/9625 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sonucu, davalı Hazine adına tespit ve tescil edilen 174 ada 28 parsel sayılı taşınmaz hakkında davacı ... tarafından tapu iptali ve tescil istemiyle açılan dava sonucu, mahkemece davanın kabulüne, çekişme konusu 174 ada 28 parsel sayılı taşınmazın Hazine adına olan tapu kaydının iptaliyle davacı adına tapuya tesciline, yargılama giderlerinin davacı üzerinde bırakılmasına dair verilen karar, Yargıtay 8. Hukuk Dairesinin 30.11.2012 tarih ve 2012/2374-11493 sayılı ilamıyla, davalı Hazinenin temyiz itirazlarının reddiyle hükmün esasının onanmasına, davacı ... vekilinin temyiz itirazlarının kabulüyle, hükmün vekalet ücreti, harç ve yargılama giderleriyle ilgili bölümünün, davalı Hazinenin vekalet ücreti dahil yargılama giderlerinden sorumlu tutulması gerektiği belirtilerek bozulmasına karar verilmiştir. Mahkemece bozma ilamına uyularak yapılan yargılama sonunda çekişme konusu 174 ada 28 parsel sayılı taşınmaz hakkında önceki mahkeme kararının tescil yönünden kesinleşmesi nedeniyle yeniden hüküm kurulmasına yer olmadığına, davacı tarafından yatırılan 200,40 TL harcın davacıya iadesine, 1.612,57 TL vekalet ücretinin davalıdan tahsiliyle davacıya verilmesine karar verilmiş; hüküm, davacı ... vekili tarafından dava harcına yönelik olarak temyiz edilmiştir.
+Davacı vekilinin temyizi fazla yatırılan 631,02 TL harcın iadesine yöneliktir. Mahkemece davacı tarafından yatırılan 631,02 TL harcın iadesine karar verilmemesi doğru değil ise de, anılan bu husus, yeniden yargılama yapılmasını gerektirmediğinden; hükmün 2. bendinde "toplamı 200,40" TL ibaresinden sonra gelmek üzere "ve davacı tarafından 26.06.2012 tarihinde yatırılan 631,02 TL" sözcüklerinin yazılmasına ve hükmün DÜZELTİLMİŞ bu şekli ile ONANMASINA, peşin yatırılan temyiz karar harcının talep halinde temyiz edene iadesine,
+03.07.2014 gününde oybirliğiyle karar verildi.
