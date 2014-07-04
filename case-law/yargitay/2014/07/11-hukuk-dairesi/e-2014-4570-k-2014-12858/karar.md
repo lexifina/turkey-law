@@ -1,0 +1,7 @@
+11. Hukuk Dairesi 2014/4570 E. , 2014/12858 K.
+
+"İçtihat Metni"MAHKEMESİ :FİKRİ VE SINAÎ HAKLAR HUKUK MAHKEMESİ
+
+Taraflar arasındaki davadan dolayı ... .... Fikri ve Sınaî Haklar Hukuk Mahkemesi’nce verilen 04/.../2013 gün ve 2012/216-2013/233 sayılı hükmün Yargıtayca incelenmesi asıl dosya davalıları ve birleşen dosya davalısı vekili tarafından istenilmekle dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+Karar, asıl dosya davalıları ve birleşen dosya davalısı vekili olarak Av. ... tarafından temyiz edilmiş ise de, dosya kapsamına sunulan vekaletname ve eki yetki belgesinin davalı ETS Eser Tic. ve San. A.Ş. ve ESPM Eser Projeleri ve Müh. A.Ş. dışında dava dışı şirketler (Eser Holding A.Ş., Eser Taah. ve San. A.Ş., Eser Proje ve Müh. A.Ş., Göksu Enerji Üretim A.Ş. vb.) adına düzenlenmiş olduğu ve bu vekaletname ve yetki belgesinde dahi Av. ...'in vekil olarak tayin edilmemiş olduğu anlaşılmakla, davalı şirketler ETS Eser Tic. ve San. A.Ş. ve ESPM Eser Projeleri ve Müh. A.Ş. adına kararı temyiz eden Av. ...'in usulüne uygun olarak düzenlenmiş vekaletname veya yetki belgesinin dosya kapsamına sunulmasının sağlanmasından sonra, her halükarda asıl dosya davalıları ve birleşen dosya davalısı vekilinin temyiz itirazlarının incelenmesi için iade edilmek üzere dosyanın mahalline geri çevrilmesine karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle dosyanın mahalline GERİ ÇEVRİLMESİNE, 04.07.2014 tarihinde oybirliğyle karar verilmiştir.
