@@ -1,0 +1,15 @@
+11. Hukuk Dairesi 2014/9392 E. , 2014/12909 K.
+
+"İçtihat Metni"MAHKEMESİ : UZUNKÖPRÜ 1. ASLİYE HUKUK MAHKEMESİ
+TARİHİ : 13/06/2013
+NUMARASI : 2013/94-2013/94 D.İŞ
+
+Uzunköprü 1. Asliye Hukuk Mahkemesi’nce verilen 13/06/2013 tarih ve 2013/94-2013/94 D.İş sayılı kararın Yargıtayca incelenmesi ihtiyati hacze itiraz edenler vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+İhtiyati hacze itiraz edenler vekili, çekin kambiyo senedi vasfında bulunduğunu, ifa mahallinin alacaklının ikametgahı olmadığını, çekin keşide yeri, borçluların adresi, muhatap bankanın yeri itibariyle mahkemenin yetkisinin bulunmadığını, alınan teminatın yetersiz olduğunu ileri sürerek, ihtiyati haczin kaldırılmasına talep etmiştir.
+Mahkemece, evrak üzerinden yapılan inceleme sonunda, ihtiyati hacze konu çekin vadesinin geçtiği, alacaklının ikametgahı mahkemesinin yetkili olduğu gerekçesiyle, itirazın reddine karar verilmiştir.
+Kararı, ihtiyati hacze itiraz edenler vekili temyiz etmiştir.
+1- Talep, kambiyo senedine dayalı ihtiyati haciz istemine ilişkin olup, mahkemece muteriz vekillerinin yetki itirazının reddine karar verilmiştir. Oysa, kambiyo senetlerinden doğan alacaklar aranacak alacaklar niteliğinde olduğundan bu alacaklar için 6098 sayılı TBK'nın 89/1. (818 sayılı BK'nın 73/1) hükmü uygulanmaz. Kambiyo senedi alacaklısı kendi yerleşim yerinde kambiyo senedine mahsus alacağı için ihtiyati haciz talebinde bulunamaz, ancak borçlunun yerleşim yerinde, birden fazla borçlu bulunması halinden borçlulardan birinin yerleşim yerinde, çekin keşide yerinde, ödeme yerinde (6102 sayılı TTK'nın 781/2 fıkrası uyarınca çekte açıklık yoksa, muhatabın ticaret unvanı yanında gösterilen yer ödeme yeri sayılır. Muhatabın ticaret unvanı yanında birden fazla yer gösterildiği takdirde, çek, ilk gösterilen yerde ödenir. Böyle bir açıklık ve başka bir kayıt da yoksa, çek muhatabın merkezinin bulunduğu yerde ödeme yeri sayılır.) ihtiyati haciz talebinde bulunabilir.
+Somut olayda, keşide yeri, borçluların adresi itibariyle mahkeme yetkili değildir.
+Bu itibarla, mahkemece ihtiyati hacze itiraz edenlerin yetki itirazının kabulüne karar vermek gerekirken, yanılgılı değerlendirmelerle yazılı şekilde hüküm tesisi doğru olmamış, kararın bu nedenle bozulması gerekmiştir.
+2-Bozma neden ve şekline göre, ihtiyati hacze itiraz edenler vekilinin sair temyiz itirazlarının şimdilik incelenmesine gerek görülmemiştir.
+SONUÇ:Yukarıda (1) numaralı bentte açıklanan nedenlerle açıklanan nedenlerle ihtiyati hacze itiraz edenler vekilinin temyiz itirazının kabulü ile kararın anılan taraf yararına BOZULMASINA, (2) numaralı bentte açıklanan nedenlerle ihtiyati hacze itiraz edenler vekilinin sair temyiz itirazlarının şimdilik incelenmesine gerek olmadığına, ödedikleri temyiz peşin harcın istekleri halinde temyiz edenlere iadesine, 04.07.2014 tarihinde oybirliğiyle karar verildi.
