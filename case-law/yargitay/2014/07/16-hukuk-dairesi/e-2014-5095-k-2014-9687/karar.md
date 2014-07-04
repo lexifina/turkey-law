@@ -1,0 +1,10 @@
+16. Hukuk Dairesi 2014/5095 E. , 2014/9687 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+1- Dava konusu 116 ada 58 parsel sayılı taşınmazın tespitine esas olan ve 4753 sayılı Yasaya göre oluşturulan 559 numaralı toprak tevzi parselinin dayanağı olan belirtmelik tutanağı, tablendikatif, toprak tevzi haritası ve belirtmelik tutanağında varsa taşınmaza uygulanan tapu ve vergi kayıtlarının tesisinden itibaren tüm tedavüllerinin, ayrıca bu kayıtların kadastro çalışmaları sırasında revizyon görüp görmediklerinin Kadastro Müdürlüğü ile Tapu Müdürlüğünden ayrı ayrı sorularak alınacak cevabi yazıların, varsa revizyon gördükleri parsellere ait kadastro tutanaklarının onaylı örneklerinin, kesinleşmişlerse tapu kayıtlarının onaylı örneklerinin,
+2- Dava konusu 116 ada 58 parsel sayılı taşınmazın tespitine esas olan 12.02.1961 tarih 208 sıra numaralı ve 12.02.1966 tarih 5 sıra numaralı tapu kayıtlarının tesislerinden itibaren tüm tedavüllerini gösterir şekilde ayrıntılı kayıtlar (bilgisayar ya da daktilo ile yazılı şekilde) ile varsa kroki ve haritalarının Mahalli Tapu Müdürlüğünden (eski yazı tapu kayıtları varsa Tapu Kadastro Genel Müdürlüğü Arşiv Dairesi Başkanlığından) sorulup getirtilmesi, aynı tapu kayıtları ile tedavüllerinin kadastro çalışmaları sırasında revizyon görüp görmediğinin Kadastro Müdürlüğü ile Tapu Müdürlüğünden ayrı ayrı sorularak alınacak cevabi yazıların, varsa revizyon gördüğü parsellere ait kadastro tutanaklarının onaylı örneklerinin, kesinleşmişlerse tapu kayıtlarının onaylı örneklerinin,
+3- Dava konusu 116 ada 58 parsel sayılı taşınmazın tespitine esas olan Hamur Asliye Hukuk Mahkemesinin 1962/58 Esas 1966/31 Karar sayılı dava dosyasının getirtilmesi, bulunamaması halinde durumun tutanağa bağlanması, ayrıca varsa mahkeme ilamı ile kokisinin onaylı örneklerinin getirtilerek dosyasına konulması, bundan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 04.07.2014 gününde oybirliğiyle karar verildi.
