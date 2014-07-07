@@ -1,0 +1,7 @@
+13. Ceza Dairesi 2014/25497 E. , 2014/23642 K.
+
+"İçtihat Metni"Katılan ...'a karşı hırsızlık ve mağdur ...'a karşı hırsızlığa teşebbüs suçlarından sanık ... hakkında yapılan duruşma sonunda; hırsızlık ve hırsızlığa teşebbüs suçlarından mahkumiyetine ilişkin İzmir 6. Asliye Mahkemesince verilen 28.12.2010 tarih 2009/594 Esas 2010/951 Karar sayılı hükmün sanık müdafii tarafından temyizi üzerine Dairemizin 02.06.2014 tarih ve 2013/3608 Esas 2014/19569 Karar sayılı ilamı ile oy birliğiyle verilen sanık hakkında hırsızlık ve hırsızlığa teşebbüs suçlarının TCK'nın 53. maddesinin uygulaması düzeltilmek suretiyle onanması yönündeki kararına karşı, Yargıtay Cumhuriyet Başsavcılığının 21.06.2014 tarih ve 6-2011/156337 sayılı yazısı ile sanık hakkında katılan ...'a karşı hırsızlık suçunda, sanığın eyleminin TCK'nın 142/1-a maddesi kapsamında olduğundan kurulan hükmün bu yönüyle bozulması yönünde itiraz talebinde bulunulması üzerine dosya Dairemize gönderilmekle okunarak gereği görüşülüp düşünüldü:
+
+TÜRK MİLLETİ ADINA
+
+Dairemizin anılan kararında usul ve yasaya aykırı bir yön bulunmaması nedeniyle Yargıtay Cumhuriyet Başsavcılığının 21.06.2014 tarih ve 6-2011/156337 sayılı itiraz istemi yerinde görülmemiş olduğundan itirazın reddi ile 5271 sayılı CMK’nın 308/2. fıkrası uyarınca Dairemizin 02.06.2014 tarih ve 2013/3608 Esas 2014/19569 Düzelterek Onama kararı ile ilgili itirazı incelemek üzere dosyanın Yargıtay Ceza Genel Kuruluna GÖNDERİLMESİNE, 07.07.2014 gününde oy birliğiyle karar verildi.
