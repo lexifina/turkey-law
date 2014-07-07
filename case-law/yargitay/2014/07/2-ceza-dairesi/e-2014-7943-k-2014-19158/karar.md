@@ -1,0 +1,13 @@
+2. Ceza Dairesi 2014/7943 E. , 2014/19158 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Karşılıksız Yararlanma
+HÜKÜM : Beraat
+
+Dosya incelenerek gereği düşünüldü:
+1)04.12.2010 tarihli suç tutanağına konu dava ile ilgili, sanıklar hakkında verilen beraat kararına yönelik hükmün incelenmesinde;
+Yapılan duruşmaya, toplanan delillere, gerekçeye, hakimin kanaat ve takdirine göre temyiz itirazları yerinde olmadığından reddiyle hükmün istem gibi ONANMASINA,
+2)28.01.2011 tarihli suç tutanağına konu dava ile ilgili, sanık ... hakkında verilen beraat kararına yönelik hükmün incelenmesinde ,
+I- 02.07.2012 tarihinde kabul edilerek, 28344 sayılı Resmi Gazetede yayımlanan ve 05.07.2012 tarihinde yürürlüğe giren 6352 sayılı Yargı Hizmetlerinin Etkinleştirilmesi Amacıyla Bazı Kanunlarda Değişiklik Yapılması Ve Basın Yoluyla İşlenen Suçlara İlişkin Dava Ve Cezaların Ertelenmesi Hakkında Kanunun Geçici 2. maddesinin l. fıkrası uyarınca aynı maddenin 2. fıkrası gereğince, katılan kurumun zararını tazmin etmesi halinde sanık hakkında ceza verilmesine yer olmadığına karar verilmesi gerektiği gözetilerek, sanığın kurumun zararını giderip gidermediği sorularak, gidermediğinin tespiti halinde, “dosyada bilirkişi tarafından hesap olunacak katılan kurumun zararını gidermesi halinde 6352 sayılı Yasının Geçici 2/2 maddesi gereğince hakkında ceza verilmesine yer olmadığına karar verileceğine” dair bildirimde bulunularak sonucuna göre hukuki durumunun belirlenmesi gerektiği gözetilmeden, eksik inceleme ve araştırma ile yazılı şekilde beraatine karar verilmesi,
+II-Sanık hakkında tutulan kaçak elektrik tespit tutanağında "idareye kayıtsız sayaçtan enerji kullandığının tespit edildiği" şeklinde tutanak tutulması karşısında; kuruma kaydı bulunmayan sayacın kullanıcı tarafından istenildiği zaman değiştirilmesinin mümkün olduğu da dikkate alındığında, faydalanma kastının bulunup bulunmadığının belirlenmesi yönünden, sayacın hangi tarihte takıldığı tespit edildikten sonra, bilirkişi aracılığıyla suç tutanağının düzenlendiği meskendeki kurulu güç ile sayaçtaki tüketim miktarının, sayacın takıldığı tarihe göre karşılaştırılması yapılarak, tespit edilen kurulu güç ile sayaçta okunan tüketim miktarının orantılı olup olmadığı ve sayaca herhangi bir müdahalenin de bulunup bulunmadığı belirlenerek sonucuna göre sanığın hukuki durumunun tayin ve takdiri gerekirken eksik inceleme ile yazılı şekilde karar karar verilmesi,
+Bozmayı gerektirmiş, katılan vekilinin temyiz itirazları bu bakımdan yerinde görülmüş olduğundan, hükmün açıklanan nedenle istem gibi BOZULMASINA, 07.07.2014 gününde oybirliğiyle karar verildi.
