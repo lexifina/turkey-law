@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2014/3140 E. , 2014/16717 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Dava : 466 sayılı Kanun gereğince tazminat
+Hüküm : Davanın kısmen kabulü ile 2.719 TL maddi, 5.000 TL manevi tazminatın davalı Hazineden alınarak davacıya verilmesine
+
+Davacının tazminat talebinin kısmen kabulüne ilişkin hüküm, davalı vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Nesnel bir ölçüt olmamakla birlikte, hükmedilecek manevi tazminatın davacının sosyal ve ekonomik durumu, üzerine atılı suçun niteliği, tutuklanmasına neden olan olayın cereyan tarzı, tutuklu kaldığı süre ve benzeri hususlar ile tazminat davasının kesinleşeceği tarihe kadar davacının elde edeceği parasal değer dikkate alınıp, hak ve nasafet ilkelerine uygun makul bir miktar olarak tayin ve tespiti gerekirken, davacı lehine belirlenen ölçütlere uymayacak miktarda az manevi tazminata hükmolunması, temyiz edenin sıfatına göre bozma nedeni yapılmamış ve davacı vekilinin, ...3. Noterliği tarafından düzenlenmiş 0... yevmiye numaralı 31.03.2005 tarihli vekaletnameye istinaden, haksız tutuklama nedenine dayalı olarak, davacı adına tazminat talebinde bulunduğu, ilgili vekaletnamenin davacı vekiline davacı adına dava açma hak ve yetkisini içerdiği ve dava tarihinden sonra vekilin davacı tarafından azledildiğine dair bir azilnamenin dosyaya sunulmamış olması nedeniyle, davacı ile vekili arasında vekalet ilişkisinin devam etmekte olduğunun kabul edilmesi gerektiğinin anlaşılması nedeniyle tebliğnamedeki bozma düşüncesine iştirak edilmemiştir.
+Yapılan incelemeye, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, davalı vekilinin temyiz itirazlarının reddiyle, hükmün isteme aykırı olarak ONANMASINA, 07.07.2014 tarihinde oybirliğiyle karar verildi.
