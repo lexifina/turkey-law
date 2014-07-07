@@ -1,0 +1,17 @@
+17. Hukuk Dairesi 2014/12872 E. , 2014/10852 K.
+
+"İçtihat Metni"MAHKEMESİ : Trabzon Asliye Ticaret Mahkemesi
+TARİHİ : 20/03/2014
+NUMARASI : 2013/12-2014/85
+
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın kısmen kabulüne dair verilen hükmün süresi içinde davalı vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+
+-K A R A R-
+
+Davacı vekili, müvekkiline ait, davalıya kasko sigortalı aracın çalındığını, başvuruya rağmen davalı sigorta şirketinin ödeme yapmadığını belirterek şimdilik 10.000,00 TL'nin davalıdan tahsiline karar verilmesini talep etmiş, ıslah dilekçesi ile tazminat taleplerini 14.058,17 TL'ye yükselttiklerini bildirmiştir.
+Davalı vekili, dava açılmadan önce davacının araca ilişkin tüm hak ve alacaklarından feragat ettiğini müvekkil şirkete bildirdiğini, bu nedenle davanın reddi gerektiğini savunmuştur.
+Mahkemece, toplanan deliller ve benimsenen bilirkişi raporuna göre; davacının, aracının bulunduğunu zannederek davalı sigorta şirketine feragat dilekçesi sunduğu, davacının gerçek iradesini yansıtmadığı gerekçesiyle davanın kısmen kabulü ile 14.058,17 TL'nin davacının davalıya başvuru süresi ve vermiş olduğu ek süre de dikkate alınarak 19.11.2012 tarihinden itibaren işleyecek temerrüt faiziyle birlikte davalıdan alınarak davacıya verilmesine karar verilmiş; hüküm, davalı vekili tarafından temyiz edilmiştir.
+Dava, kasko sigorta sözleşmesinden kaynaklanan tazminat istemine ilişkindir.
+Davacı, 16/11/2011 tarihinde aracının park ettiği pazar yerinden çalındığını ileri sürerek karakola müracaat etmiş, davalı sigorta şirketine olayla ilgili ihbarda bulunmuştur. Davacı, henüz araç bulunmadan ve kendisine davalı sigorta şirketi tarafından ödeme yapılmadan, sigorta şirketine sunduğu 19/12/2011 tarihli dilekçede “... Aracımın 16/11/2011 tarihinde çalınmasıyla ilgili olarak kaskodan yararlanmak için şirketinize başvurulmuş ve bu hususta 2011/63135592 sayılı dosya açılmıştır. Ancak gördüğümüz lüzum üzerine aracım ile ilgili olarak talep ettiğim tüm hak ve alacaklarımdan feragat ediyorum. Tüm bu sebeplerle dosyanın işlemden kaldırılmasını saygı ile arz ederim.” şeklinde beyanda bulunmuştur. Her ne kadar, davacı vekili, müvekkilinin aracını bulduğunu zannederek bu dilekçeyi davalı sigorta şirketine verdiğini, daha sonra aracın kendisine ait olmadığının soruşturma sonucu anlaşıldığını iddia etmişse de, davacının, kendisinin olduğunu iddia ettiği araç ile ilgili müracaatı 19/01/2012 tarihinde Esiroğlu Jandarma Karakol Komutanlığı'na yaptığı ve aracını o gün bir şahısta gördüğünü, incelediğini, plakasının farklı olduğunu ancak aracı bazı yerlerinden tanıdığını, bu aracın kendisinin olduğunu iddia ettiği görülmüştür. Görüldüğü üzere, davacının aracını bulduğuna yönelik karakol müracaatı, davacının sigorta şirketine sunduğu feragat dilekçesinden çok daha sonradır. Bu durumda mahkemece, davacının feragat dilekçesinin, aracını bulduğunu zannetmesinden kaynaklanmadığı, iradesini sakatlayan başka bir unsurunda iddia ve ispat edilemediği gözetilerek davanın feragat nedeniyle reddine karar verilmesi gerekirken yazılı şekilde hüküm kurulması doğru görülmemiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle davalı vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA,
+peşin alınan harcın istek halinde temyiz eden davalıya geri verilmesine 7.7.2014 gününde oybirliğiyle karar verildi.
