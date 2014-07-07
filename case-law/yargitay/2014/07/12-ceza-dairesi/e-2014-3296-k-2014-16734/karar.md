@@ -1,0 +1,12 @@
+12. Ceza Dairesi 2014/3296 E. , 2014/16734 K.
+
+"İçtihat Metni"Tebliğname no : 12 - 2013/221706
+Mahkemesi : İstanbul 21. Ağır Ceza Mahkemesi
+Tarihi : 07/05/2013
+Numarası : 2013/26 - 2013/174
+Dava : 466 sayılı Kanun gereğince tazminat
+
+Davacının tazminat talebinin kısmen kabulüne ilişkin hüküm, davalı vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Yapılan incelemeye, toplanıp karar yerinde gösterilen delillere, incelenen dosya kapsamına göre, davalı vekilinin sair temyiz itirazlarının reddine, ancak;
+Dava 466 sayılı Kanun hükümlerine dayalı tazminat istemine ilişkin olup, Ceza Genel Kurulunun 23/03/2010 tarih ve 2009/256 esas-2010/57 sayılı kararında 466 sayılı Kanunun 2. maddesindeki üç aylık sürenin başlangıcı için 21/04/1975 tarih ve 3-5 sayılı Yargıtay İçtihadı Birleştirme Kararına atıf yapılarak kesinleşen beraat kararından davacının haberdar olmasının arandığı, adı geçen kararda tazminat davasının ne zamana kadar açılması gerektiğine dair bir açıklama bulunmamakla birlikte, hiçbir hakkın sonsuza dek dava konusu yapılamayacağı, özel hukuk kapsamında değerlendirilmesi gereken bu talebin de makul bir süre içinde dava konusu edilmesi gerektiği ve dairemizce benimsenen Yargıtay Ceza Genel Kurulunun 06.05.2014 tarih, 2014/141 esas, 2014/229 sayılı kararında da belirtildiği üzere beraat veya kovuşturmaya yer olmadığına dair kararların Yazı İşleri Yönetmeliğine göre süresinde tebliğ edilip kesinleşme tarihinden itibaren her halükarda 10 yıl, kesinleşmiş kararların tebliğinden itibaren ise, 3 ay içinde tazminat davalarının açılması gerektiği ve dava süresi bakımından en lehe olan Borçlar Kanununun 60. maddesindeki sürenin kabulü ile her koşulda davanın 10 yıllık süre içinde açılması gerektiği kabul edilmekle, tazminat talebinin dayanağı olan ceza dava dosyasında 09.09.2002 tarihinde verilen beraat hükmü ile, tazminat davasının açılmış olduğu 02/01/2013 tarihine kadar, 10 yıldan fazla süre geçtiği, davacının bu uzun süre içerisinde hakkındaki beraat hükmünden haberdar olmadığından söz etmenin yaşamın olağan akışına uymayacağı, bu halde davanın süresinde açıldığı kabulünün mümkün olamayacağı gözetilmeden, süresinde açılmayan davanın reddi yerine yazılı gerekçe ile davacı lehine tazminata hükmedilmesi,
+Kanuna aykırı olup, davalı vekilinin temyiz itirazları bu nedenle yerinde görüldüğünden hükmün 5320 sayılı Kanunun 8/1. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince isteme uygun olarak BOZULMASINA, 07.07.2014 tarihinde oybirliğiyle karar verildi.
