@@ -1,0 +1,12 @@
+6. Hukuk Dairesi 2014/6711 E. , 2014/9110 K.
+
+"İçtihat Metni"
+MAHKEMESİ : Antalya 3. Sulh Hukuk Mahkemesi
+TARİHİ : 19/11/2008
+NUMARASI : 2007/900-2008/2154
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı ortaklığın giderilmesi davasına dair karar, davalılardan G.. D.. tarafından süresi içinde temyiz edilmiş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Dava, bir adet taşınmazda ortaklığın giderilmesi istemine ilişkindir. Mahkemece ortaklığın satış sıretiyle giderilmesine karar verilmiş, hüküm davalılardan G.. D.. tarafından temyiz edilmiştir.
+Paydaşlığın (ortaklığın) giderilmesi davasını paydaşlardan (ortaklardan) biri veya bir kaçı diğer paydaşlara (ortaklara) karşı açar. HMK.'nun 27. maddesi hükmü uyarınca, davanın tarafları, müdahiller ve yargılamanın diğer ilgilileri, kendi haklarıyla bağlı olarak hukuki dinlenilme hakkına sahiptirler. Hukuki dinlenilme hakkı, Anayasının 36. maddesinde ve Avrupa İnsan Hakları Sözleşmesinin 6. maddesinde düzenlenen adil yargılama hakkının en önemli unsurudur. Bu itibarla, paydaşlardan veya ortaklardan birisinin ölmesi halinde alınacak mirasçılık belgesine göre mirasçılarının davaya katılmaları sağlandıktan sonra işin esasının incelenmesi gerekir.
+Olayımıza gelince; dava konusu edilen ve satışına karar verilen 170 parsel sayılı taşınmazın paydaşlarından davalılar M.. D.., F.. B.., Dudu Ayana, H.. B.. ve Mustafa Balcak'ın davadan önce öldükleri dosyaya ibraz edilen M.. D..'e ait mirasçılık belgesi ve diğer davalılara ait nüfus kayıtlarından anlaşılmıştır. Bu durumda mahkemece davalılar D.. A.., F.., H.. ve M.. B..'ın mirasçılık belgelerinin ilgililerden temin edilerek bu davalılar ile davalı M.. D..'ün mirasçılık belgesinde belirtilen tüm mirasçıların davaya dahil edilmesi, mirasçılara usulüne uygun dava dilekçesinin tebliğ olunması ve taraf teşkili sağlandıktan sonra işin esası hakkında bir karar verilmesi gerekirken, taraf teşkili sağlanmadan yazılı şekilde karar verilmesi doğru olmadığından hükmün bozulması gerekmiştir.
+SONUÇ:Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulü ile 6100 sayılı HMK.ya 6217 Sayılı Kanunla eklenen geçici 3.madde hükmü gözetilerek HUMK.nın 428.maddesi uyarınca hükmün BOZULMASINA, bozma nedenine göre davalının sair temyiz itirazlarının bu aşamada incelenmesine yer olmadığına, istek halinde peşin alınan temyiz harcının temyiz edene iadesine, 07.07.2014 tarihinde oybirliğiyle karar verildi.
