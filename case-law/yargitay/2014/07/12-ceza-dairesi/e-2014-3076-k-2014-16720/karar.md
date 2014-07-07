@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2014/3076 E. , 2014/16720 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Dava : Koruma Tedbirleri Nedeniyle Tazminat
+Hüküm : Davanın kısmen kabulü ile 24.398,57 TL maddi, 30.000 TL manevi tazminatın davalı Hazineden alınarak davacıya verilmesine
+
+Davacının tazminat talebinin kısmen kabulüne ilişkin hüküm, davalı vekili ve davacı vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Yapılan incelemeye, toplanıp karar yerinde gösterilen delillere, incelenen dosya kapsamına göre, davacı vekilinin tüm, davalı vekilinin sair temyiz itirazlarının reddine, ancak;
+Tutuklandığı tarihte sabit gelir getiren bir işi olmayan ve maddi tazminata esas teşkil edebilecek gelir kaybına ilişkin belge ibraz etmediği anlaşılan davacının, vasıfsız işçi gibi değerlendirilerek tutuklu kaldığı dönem içerisinde, 23/07/2009 ile 24/08/2009 tarihleri arasında infazının durdurulduğu da nazara alınarak geçerli olan net asgari ücret üzerinden hesaplanacak miktarın maddi tazminat olarak hüküm altına alınması gerektiği gözetilmeden ve gerekçeleri gösterilmeden denetim olanağını ortadan kaldıracak şekilde, davacının sondaj ustası olarak çalıştığı kabul edilerek elde edilebilecek gelir üzerinden yapılan hesaplamaları içeren bilirkişi raporunun ilgili kısmı esas alınarak yazılı şekilde davacı yararına fazla maddi tazminata hükmedilmesi,
+İsabetsiz olup, davalı vekilinin temyiz itirazları bu nedenle yerinde görüldüğünden hükmün 5320 sayılı Kanunun 8/1. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince BOZULMASINA, ancak yeniden yargılama yapmayı gerektirmeyen bu hususun aynı Kanunun 322. maddesine göre düzeltilmesi mümkün bulunduğundan, hüküm fıkrasının birinci bendinin (A) bölümünde davacı lehine hükmolunan maddi tazminat miktarının ''18.688,4'' TL'ye indirilmesi ve sonuç miktar nazara alınarak hükmün vekalet ücretine ilişkin ikinci bendinden ''6.233,00'' ibaresi çıkartılıp yerine, ''5.605,72'' ibaresinin yazılması suretiyle, sair yönleri usul ve kanuna uygun olan hükmün isteme uygun olarak DÜZELTİLEREK ONANMASINA, 07.07.2014 tarihinde oybirliğiyle karar verildi.
