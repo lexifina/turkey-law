@@ -1,0 +1,12 @@
+15. Ceza Dairesi 2012/21278 E. , 2014/13452 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Nitelikli güveni kötüye kullanma
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+Güveni kötüye kullanma suçunun oluşabilmesi için; failin bir malın zilyedi olması, malın iade edilmek veya belirli bir şekilde kullanmak üzere faile rızayla tevdi ve teslim edilmesi, failin kendisine verilen malı, veriliş gayesinin dışında, zilyedi olduğu malda malikmiş gibi satması, rehnetmesi tüketmesi, değiştirmesi veya bozması ve benzeri şekillerde tasarrufta bulunması ya da devir olgusunu inkar etmesi şeklinde, kendisine veya başkasına yarar sağlaması gerekmektedir.
+Somut olayda; Katılanın aralarındaki sözlü anlaşma gereği hayvancılık yapan sanığa bakım-gözetim için bir kaç ay evvel teslim ettiği keçilerinin iadesini istediğinde, alamaması üzerine Jandarma refakatinde ağıla 3.12.2008 tarihinde gidildiğinde 24 adet olması gereken hayvanlardan on üçünün dağda kurtlar tarafından boğulduğu gerekçesiyle sanık tarafından geri verilmemesi eyleminin "nitelikli güveni kötüye kullanma" suçunu oluşturduğunu takdir eden mahkemenin kabul ve uygulamasında aşağıdaki bozma nedeni dışında bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine incelenen dosya kapsamına göre sanığın yerinde görülmeyen sair temyiz itirazlarının reddine, ancak;
+Temel hapis cezası alt sınırdan takdir ve tayin olunduğu halde, yasal olmayan (takdiren-teşdiden şeklindeki) gerekçeye dayanılarak, adli para cezasının belirlenmesine esas alınan tam gün birim sayısının asgari hadden uzaklaşılarak belirlenmesi,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. Maddesi uyarınca BOZULMASINA, ancak; yeniden duruşma yapılmasını gerektirmeyen bu hususun aynı kanunun 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, hüküm fıkrasının birinci paragrafındaki "60" ikinci paragraftaki "50"; 4 nolu paragraftaki "50" ve "1000,00" ve sonra gelen 4 nolu paragraftaki "1000" rakamlarının çıkartılarak yerlerine sırasıyla "5"; "4"; "4" ve "80"; "80" rakamları yazılmak suretiyle sair yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA 7.7.2014 tarihinde oybirliğiyle karar verildi.
