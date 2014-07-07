@@ -1,0 +1,10 @@
+11. Ceza Dairesi 2014/779 E. , 2014/13538 K.
+
+"İçtihat Metni"Tebliğname No : 11 - 2012/288295
+MAHKEMESİ : Bakırköy 31. Asliye Ceza Mahkemesi
+TARİHİ : 05/09/2012
+NUMARASI : 2012/362 (E) ve 2012/729 (K)
+SUÇ : Mühür bozma
+
+UYAP sorgulamasında sanık hakkında Bakırköy Asliye Ceza Mahkemelerinde mühür bozma suçundan açılmış başka kamu davalarının bulunduğunun anlaşılması karşısında; mükerrer cezalandırılmaya sebebiyet vermemek ve zincirleme suç hükümlerinin değerlendirilmesi bakımından UYAP kayıtları üzerinden araştırma yapılmak ve güncel adli sicil kaydı dosya içerisine konulmak suretiyle, sanık hakkında aynı yere ilişkin 'mühür bozma’ iddiasıyla açılan davaların tespitine çalışılması, derdest kamu davası var ise birleştirme hususunun düşünülmesi, olmazsa dosyalardaki ilgili belgelerin onaylı suretlerinin bu dosya içine alınarak suç ve iddianame tarihlerinin belirlenmesi ile, sonucuna göre sanığın hukuki durumunun takdir ve tayini gerekirken eksik araştırma sonucu yazılı şekilde hüküm tesisi,
+Yasaya aykırı, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, 07.07.2014 gününde oybirliği ile karar verildi.
