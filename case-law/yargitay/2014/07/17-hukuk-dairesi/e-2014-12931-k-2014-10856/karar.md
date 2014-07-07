@@ -1,0 +1,19 @@
+17. Hukuk Dairesi 2014/12931 E. , 2014/10856 K.
+
+"İçtihat Metni"MAHKEMESİ : İstanbul 12. Asliye Hukuk Mahkemesi
+TARİHİ : 06/03/2014
+NUMARASI : 2011/583-2014/91
+
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın kısmen kabulüne dair verilen hükmün süresi içinde davalı vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+
+- K A R A R -
+
+Davacı vekili, davalıya trafik sigortalı, müvekkili tarafından kiralanan aracın, yaya Hale Sontaş'a çarparak yaralanmasına neden olduğunu, Hale Sontaş'ın tedavi gideri bedeli 37.402,00 TL'nin müvekkili tarafından karşılandığını, rücuan tahsili için davalıya yönelik başlatılan icra takibine davalının itiraz ettiğini belirterek itirazın iptaline, takibin devamına ve davalının icra inkar tazminatı ödemesine karar verilmesini talep etmiştir.
+Davalı vekili, tedavi gideri bedellerinin SUT'a göre belirlenmesi gerektiğini, 6111 sayılı yasa gereği tedavi giderlerinden müvekkilinin sorumlu olmadığını ileri sürerek davanın reddini savunmuştur.
+Mahkemece, toplanan deliller ve benimsenen bilirkişi raporuna göre; davanın kısmen kabulü ile davalının icra takibine yaptığı itirazın 37.402,00 TL asıl alacak ve 15,37 TL işlemiş faiz üzerinden iptaline, takip tarihinden itibaren asıl alacağa yasal faiz yürütülmesine, icra inkar tazminatı talebinin reddine karar verilmiş; hüküm, davalı vekili tarafından temyiz edilmiştir.
+Dava, trafik kazasından kaynaklanan cismani zarar nedeniyle yapılan tedavi gideri istemine ilişkindir.
+Dava açılmadan önce yürürlüğe giren ve 2918 sayılı yasanın 98.maddesinde değişiklik yapan 6111 sayılı Yasanın 59. maddesinde, “trafik kazaları nedeniyle üniversitelere bağlı hastaneler ve diğer resmi ve özel sağlık kuruluşlarının sundukları sağlık hizmet bedellerinin kazazedenin sosyal güvencesi olup olmadığına bakılmaksızın "Sosyal Güvenlik Kurumu tarafından karşılanacağı", Yasanın geçici 1.maddesi ile de "Bu Kanunun yayımlandığı tarihten önce meydana gelen trafik kazaları nedeniyle sunulan sağlık hizmet bedellerinin Sosyal Güvenlik Kurumu tarafından karşılanacağı, sözkonusu sağlık hizmet bedelleri için bu Kanunun 59 uncu maddesine göre belirlenen tutarın %20'sinden fazla olmamak üzere belirlenecek tutarın üç yıl süreyle ayrıca aktarılmasıyla anılan dönem için ilgili sigorta şirketleri ve Güvence Hesabının yükümlülüklerinin sona ereceği" öngörülmüştür.
+2918 sayılı Karayolları Trafik Kanununun 91. maddesi ve Zorunlu Mali Sorumluluk Sigortası Genel Şartları A-l.maddesinde, sigortacı poliçede belirtilen aracın işletilmesi sırasında bir kimsenin ölümüne veya yaralanmasına veya bir şeyin zarara uğramasına sebebiyet vermiş olmasından dolayı 2918 sayılı Karayolları Trafik Kanununa göre işletene düşen hukuki sorumluluğu zorunlu sigorta limitlerine kadar temin edeceği, düzenlenmiştir.
+Sigorta poliçesinde belirtilen motorlu aracın işletilmesinden kaynaklanan kaza nedeniyle sigorta şirketi zarar görenlerin tedavisi için ödenen giderleri zorunlu olarak teminat altına alır. Sigorta şirketinin yasadan ve sözleşmeden doğan bu yükümlülüğü, 6111 sayılı Yasa ile getirilen düzenleme ile sona erdirilmiş bulunmaktadır.
+Yukarıda açıklanan yasal düzenlemelere göre, 2918 sayılı Yasanın 98.maddesinde belirtilen tedavi giderleri yönünden sorumluluk dava tarihinden önce "Sosyal Güvenlik Kurumu'na" geçtiğinden davanın "Sosyal Güvenlik Kurumu" aleyhine açılması gerekirdi. O halde mahkemece, davalı sigorta şirketine yönelik davanın pasif sıfat (husumet) yokluğu nedeniyle reddine karar verilmesi gerekirken yazılı şekilde hüküm kurulması doğru görülmemiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle davalı vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA, peşin alınan harcın istek halinde temyiz eden davalıya geri verilmesine 7.7.2014 gününde oybirliğiyle karar verildi.
