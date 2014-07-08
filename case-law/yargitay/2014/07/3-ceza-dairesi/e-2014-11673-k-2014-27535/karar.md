@@ -1,0 +1,11 @@
+3. Ceza Dairesi 2014/11673 E. , 2014/27535 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+HÜKÜM : Mahkumiyet, hükmün açıklanmasının geri bırakılmasına dair
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü;
+1) Sanık ... hakkında katılan ...'ı kasten yaralama suçundan kurulan ve hükmün açıklanmasının geri bırakılması kararı içeren hükme karşı katılanın temyiz isteminde, 5271 sayılı CMK’nin 231/12. maddesi gereği “hükmün açıklanmasının geri bırakılması” kararlarına karşı başvurulacak yasa yolunun “itiraz” olması ve 5271 sayılı CMK’nin 264/1. maddesi uyarınca kanun yolu ve merciindeki yanılmanın başvuru hakkını ortadan kaldırmayacağına dair hüküm nazara alındığında, katılan ...'ın dilekçesinin itiraz niteliğinde olduğu kabul edilerek, temyizen incelenmeyen dosyanın itiraz merciince incelenmesi için mahalli mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+2) Sanık ... hakkında mağdur ...'nu kasten yaralama suçundan kurulan hükme yönelik temyiz itirazının incelenmesinde;
+Yerinde görülmeyen diğer temyiz itirazının reddine, ancak;
+6352 sayılı Kanun'un 100. maddesi ile 5271 sayılı CMK'nin 324. maddesinin 4. fıkrasına eklenen "Devlete ait yargılama giderlerinin 21/07/1953 tarihli ve 6183 sayılı Amme Alacaklarının Tahsil Usulü Hakkında Kanunun 106 ncı maddesindeki terkin edilmesi gereken tutarlardan az olması halinde, bu giderin Devlet Hazinesine yüklenmesine karar verilir" Hükmü karşısında, sanık hakkında mahkemece yapılan yargılama giderinin 20 TL'nin altında olması sebebiyle Devlet Hazinesi'nin üzerinde bırakılması gerektiğinin gözetilmemesi, Bozmayı gerektirmiş, sanığın temyiz itirazı bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten 5320 sayılı Kanun'un 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK'un 321. maddesi uyarınca talebe uygun olarak BOZULMASINA, ancak bu husus yeniden yargılamayı gerektirmediğinden 1412 sayılı CMUK'un 322. maddesi gereğince, hükmün yargılama giderlerine ilişkin fıkrasında yer alan “tüm sanıklardan eşit olarak tahsil edilerek ile hazineye irat kaydına” ifadesinin çıkarılması ve yerine “kamu hazinesi üzerinde bırakılmasına" ifadesinin eklenmesi ile diğer kısımların aynen bırakılması suretiyle hükmün DÜZELTİLEREK ONANMASINA, 08/07/2014 gününde oybirliğiyle karar verildi.
