@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2014/7384 E. , 2014/16745 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Suç : 2863 Sayılı Kanuna Aykırılık
+Hüküm : CMK’nın 231/10, 223/8. maddeleri gereğince davaların düşmesi
+
+2863 sayılı Kanuna muhalefet suçundan sanıklar hakkındaki davaların düşmesine ilişkin hüküm, katılan vekili tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü:
+... Cumhuriyet Başsavcılığı'nca yürütülen bir soruşturma kapsamında sanıklar ... ve ...'ın ... ilçesi, ... köyü, ... mevkiinde kaçak kazı yaptıkları bilgisine ulaşıldığı, ... İlçe Jandarma Komutanlığı görevlilerince olay yerinde yapılan incelemede sanıklar tarafından kazılmış 1,5 metre derinliğinde çukurun tespit edildiği, sanıkların da beyanlarında üzerlerine atılı suçu ikrar ettikleri, sanıkların sabit olan bu eyleminden dolayı haklarında 2863 sayılı Kanuna aykırılık suçundan 01.04.2002 tarihinde davanın açıldığı, 08.07.2008 tarihli karar ile sanıkların atılı suçtan mahkumiyetlerine karar verildiği ve haklarında CMK'nın 231. maddesi uyarınca hükmün açıklanmasının geri bırakılmasına karar verildiği, kararın 24.07.2008 tarihinde kesinleşmesiyle 5 yıllık denetim süresinin işlemeye başladığı, sanıkların bu 5 yıllık süre içerisinde kasıtlı bir suç işlememeleri nedeniyle dosyanın mahkemesince tekrar ele alındığı ve 04.09.2013 tarihli kararla CMK'nın 231/10. maddesi uyarınca davaların düşmesine karar verilmesinde bir aykırılığın bulunmadığı anlaşılmakla,
+CMK'nın 231/10. maddesi gereğince 5 yıllık denetim süresinin kasıtlı bir suç işlemeden geçirilmiş olması nedeniyle, CMK’nın 223/8. maddeleri uyarınca verilen düşme kararında bir isabetsizlik bulunmadığından, katılan vekilinin, bir nedene dayanmayan temyiz itirazlarının reddiyle, hükmün isteme uygun olarak ONANMASINA, 08.07.2014 tarihinde oybirliği ile karar verildi.
