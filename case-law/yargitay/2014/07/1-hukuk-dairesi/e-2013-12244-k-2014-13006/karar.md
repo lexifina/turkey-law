@@ -1,0 +1,11 @@
+1. Hukuk Dairesi 2013/12244 E. , 2014/13006 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen davada;
+Davacı, maliki olduğu 12 parsel sayılı taşınmazına, komşu parsel maliki tarafından kömürlük yapılmak suretiyle müdahale edildiğini ileri sürerek elatmanın önlenmesi ve yıkıma karar verilmesini istemiştir.
+Davalı ve dahili davalılar, yapının imar uygulamasından önce yapıldığını, tecavüz varsa imar uygulamasından kaynaklandığını, iyiniyetli olduklarını belirterek davanın reddine, tecavüzlü kısmın adlarına tesciline karar verilmesini istemişlerdir.
+Mahkemece; çekişme konusu taşınmaza müdahalenin keşfen saptandığı gerekçesiyle davanın kabulüne karar verilmiştir.
+Karar, davalı ve dahili davalılar vekili tarafından süresinde duruşma istekli temyiz edilmiş olmakla, duruşma günü olarak saptanan 08.07.2014 Salı günü için yapılan tebligat üzerine temyiz edenler vekili Avukat .... ile temyiz edilen vekili Avukat .... geldiler duruşmaya başlandı, süresinde verildiği ve kayıt olunduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra gelen vekillerin sözlü açıklamaları dinlendi, duruşmanın bittiği bildirildi, iş karara bırakıldı. Bilahare Tetkik Hakimi ... tarafından düzenlenen rapor okundu, düşüncesi alındı. Dosya incelenerek gereği görüşülüp düşünüldü:
+-KARAR-
+Dosya içeriğine, toplanan delillere, hükmün dayandığı yasal ve hukuksal gerekçeye, delillerin takdirinde bir isabetsizlik bulunmamasına ve özellikle; teknik verilere uygun ve denetime elverişli şekilde harita mühendisi bilirkişi tarafından düzenlenen 03.09.2013 tarihli rapor ve eki krokide gösterildiği şekilde davacıya ait taşınmazın A,B ve C harfleriyle gösterilen kısımlarına haksız müdahalenin varlığı saptanarak, anılan bölümler yönünden elatmanın önlenmesi ve yıkım kararı verilmesinde bir isabetsizlik bulunmadığı anlaşıldığına göre; davalı ve dahili davalıların temyiz itirazı yerinde değildir. Reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 28.12.2013 tarihinde yürürlüğe giren Avukatlık Ücret Tarifesinin 14. maddesi gereğince gelen temyiz edilen vekili için 1.100.-TL. duruşma avukatlık parasının temyiz edenlerden alınmasına ve aşağıda yazılı 11.036.30.-TL bakiye onama harcının temyiz eden davalı ve dahili davalılardan alınmasına, 08.07.2014 tarihinde oybirliğiyle karar verildi.
