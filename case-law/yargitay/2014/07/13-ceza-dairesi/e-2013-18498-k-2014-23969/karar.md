@@ -1,0 +1,11 @@
+13. Ceza Dairesi 2013/18498 E. , 2014/23969 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre; atılı suçun sanık tarafından işlendiğini kabulde usul ve yasaya aykırılık bulunmadığı anlaşılmış, diğer temyiz itirazları da yerinde görülmemiştir.
+Ancak;
+Sanığın tekerrüre esas alınan Ceyhan Asliye Ceza Mahkemesi'nin 2004/136-88 Esas-Karar sayılı ilamı ile verilen 7 ay hapis cezası ile mahkumiyet hükmünün 27.3.2006 tarihinde infaz edildiği, temyiz incelemesine konu olan suç tarihinin ise 25.5.2009 tarihi olup, TCK nın 58/2-b maddesi uyarınca infaz tarihinin üzerinden 3 yıl geçmiş olduğundan bu ilam yönünden tekerrür hükümlerinin uygulanamayacağı, sanığın adli sicil kaydında yer alan Kozaklı Asliye Ceza Mahkemesinin 2003/113 Esas 2007/24 Karar sayılı 24.8.2007 tarihinde infaz edilen 2 ay 15 gün hapis cezası ile mahkumiyete ilişkin ilamın ise tekerrüre esas bulunduğunun ve bu ilam yönünden tekerrür hükümlerinin uygulanması gerektiğinin gözetilmemesi,
+Bozmayı gerektirmiş, sanık ...'ın temyiz itirazları bu bakımdan yerinde görülmüş olduğundan, hükmün açıklanan nedenle tebliğnameye aykırı olarak BOZULMASINA, bozma nedeni yeniden yargılama yapılmasını gerektirmediğinden, 5320 sayılı Yasanın 8/1.maddesi yollamasıyla 1412 sayılı CMUK’nın 322.maddesinin verdiği yetkiye dayanılarak, hüküm fıkrasından tekerrür hükümleri ile ilgili bölüm çıkarılarak yerine “sanığın adli sicil kaydında yer alan Kozaklı Asliye Ceza Mahkemesinin 2003/113 Esas 2007/24 Karar sayılı 24.8.2007 tarihinde infaz edilen 2 ay 15 gün hapis cezası ile mahkumiyete ilişkin ilam nedeniyle sanık hakkında TCK nın 58. maddesi uyarınca tekerrür hükümlerinin uygulanmasına, hükmolunan cezanın, mükerrirlere özgü infaz rejimine göre çektirilmesine, mükerrir sanık hakkında cezanın infazından sonra denetimli serbestlik tedbiri uygulanmasına ve koşullu salıverme süresi yönünden bu ilamın esas alınmasına” ibaresi eklenmek suretiyle, diğer yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 08.07.2014 gününde oy birliğiyle karar verildi.
