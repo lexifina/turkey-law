@@ -1,0 +1,24 @@
+7. Hukuk Dairesi 2014/6799 E. , 2014/15533 K.
+
+"İçtihat Metni"Mahkemesi : Cihanbeyli Asliye Hukuk Mahkemesi
+(İş Mahkemesi Sıfatıyla)
+Tarihi : 26/12/2013
+Numarası : 2012/163-2013/674
+
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtay'ca incelenmesi davalı tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşılmakla, dosya incelendi, gereği görüşüldü:
+1.Dosyadaki yazılara, hükmün Dairemizce de benimsenmiş bulunan yasal ve hukuksal gerekçeleriyle dayandığı maddi delillere ve özellikle bu delillerin takdirinde bir isabetsizlik görülmemesine göre davalının aşağıdaki bendin kapsamı dışında kalan temyiz itirazlarının reddine.
+2.Davacı vekili, alacaklarının tahsilini talep etmiştir.
+Davalı davanın reddine karar verilmesini istemiştir.
+Mahkemece davanın kabulüne karar verilmiştir.
+Davacı tarafından yapılan ıslahın, süresinde olup olmadığı konusunda taraflar arasında uyuşmazlık bulunmaktadır.
+6100 sayılı HMK'nun 176 ve devamı maddelerinde düzenlenmiş olan ıslah müessesesi, mahkemeye yöneltilmesi gereken tek taraflı ve açık bir irade beyanı ile tarafların dilekçelerinde belirttikleri vakıaları, dava konusunu veya talep sonucunu değiştirebilmesi imkânını sağlamaktadır. İki taraf da duruşmada hazır iseler ıslah sözlü olarak yapılabilir. Usule ilişkin işlemlerin tamamen ya da kısmen ıslahı mümkündür. Ancak, her iki durumda da usulüne uygun açılmış bir davanın bulunması şarttır. Başka bir anlatımla ıslah, açılmış bir davada taraflarca yapılmış usule ilişkin işlemlere yönelik olarak yapılmalıdır.
+HMK 181.maddesinde kısmi ıslah için, bir haftalık süre verileceği ve süresi içinde yapılmaması durumunda ıslah hiç yapılmamış gibi davaya devam edileceği açıkça hükme bağlanmıştır. Ayrıca HMK'nun 90. maddesinde sürelerin kanunda belirtileceği veya hakim tarafından tespit edileceği, kanunda belirtilen istisna durumlar dışında hakimin kanundaki süreleri artırıp eksiltemeyeceği bildirilmiştir.(Dairemiz 2013/16098 -2014/92 ve 2013/16110-2014/94 E-K sayılı 13.01.2014 tarihli kararları)
+HMK. 181. maddesi emredici nitelikte bir hüküm olup mahkemece ve Yargıtayca resen nazara alınır.
+Somut olayda davacı vekili, bilirkişi raporunun dosyaya sunulmasında sonra 12.03.2013 tarihli duruşmada davasını ıslah etmek üzere mahkemeden talepte bulunmuş, mahkemece kendisine iki haftalık süre verilmiştir. Davacı, kendisine verilen iki haftalık süre içinde ama yasal bir haftalık süresinin geçmesinden sonra 25.03.2013 tarihinde davasını ıslah etmiş ve harcını da aynı gün yatırmış, mahkemece de ıslah edilen değerler üzerinden hüküm kurulmuştur. Ne var ki süresinde yapılmayan ıslaha değer verilerek hüküm kurulmuş olması usul ve yasaya aykırı olup bozma nedenidir.
+SONUÇ: Temyiz olunan kararın, yukarıda yazılı nedenle BOZULMASINA, peşin alınan temyiz harcının istek halinde davalıya iadesine, 08.07.2014 gününde oyçokluğuyla karar verildi.
+
+KARŞI OY
+
+Dairemizce Cihanbeyli Asliye Hukuk Mahkemesi(İş Mahkemesi Sıfatıyla)'nin 2012/163 Esas-2013/674 Karar sayılı ilamının ıslahın süresinde yapılmadığı belirtilerek ıslah ile artırılan kısım için talebin reddine, karar verilmesi gerekçesi ile kararın bozulması gerektiği belirtilmiştir.
+6100 sayılı HMK'nun 176 ve devamı maddelerinde ıslah müessesesi düzenlenmiştir. HMK'nun 177. maddesinde “ıslahın tahkikatın sona ermesine kadar yapılabileceği”, 2. fıkrasında ise ıslahın sözlü veya yazılı olarak yapılabileceği karşı taraf duruşmada hazır değilse veya ıslah talebi duruşma dışında yapılıyorsa bu yazılı talep veya tutanak örneği haber vermek amacıyla karşı tarafa bildirileceği belirtilmiş 178. maddede ise “ıslah eden tarafın ıslah sebebi ile geçersiz hale gelen işlemler için yapılan yargılama giderleri ile karşı tarafın uğradığı ve uğrayabileceği zararları karşılamak üzere hakimin takdir edeceği teminatı bir hafta içinde mahkeme veznesine yatırmak zorunda olduğu, aksi halde ıslahın yapılmamış sayılacağı açıklanmıştır.
+Davacı tarafından yapılan ıslah HMK'nun 181. maddesinde belirtilen kısmi ıslahtır. Davacı vekili tarafından 25/03/2013 tarihinde ıslah dilekçesi verilip artırılan miktar için harç yatırılmıştır. Davacı vekiline 12/03/2013 tarihinde ıslah talebi konusunda beyanda bulunmak üzere süre verilmiştir. HMK'nun 181. maddesinde belirtilen süre kesin süre niteliğinde olup artırılıp eksiltilemez. Ancak hakim tarafından bu sürenin kesin süre olduğu belirtilip sonuçlarının hatırlatılması gerekir. 12/03/2013 tarihli celsede bu hükme uygun kesin süre verilmemiştir. Kaldı ki bu konuda davalı tarafından itirazda bulunulmamış temyiz konusu da yapılmamıştır. Usul ekonomisi ve kesin sürenin sonuçlarının hatırlatılmaması gözönüne alındığında yapılan ıslah işleminin usulüne uygun yapıldığı gözönüne alınarak bu konuda bozma yapılmaması görüşünde olduğumdan bu konudaki çoğunluk görüşüne katılmamaktayım. 08.07.2014
