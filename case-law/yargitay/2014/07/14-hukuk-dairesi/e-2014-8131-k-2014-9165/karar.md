@@ -1,0 +1,19 @@
+14. Hukuk Dairesi 2014/8131 E. , 2014/9165 K.
+
+"İçtihat Metni"MAHKEMESİ : Ödemiş Sulh Hukuk Mahkemesi
+TARİHİ : 07/01/2014
+NUMARASI : 2013/279-2014/24
+
+Davacı vekili tarafından, davalı aleyhine 12.04.2011 gününde verilen dilekçe ile tapu iptali ve tescil ikinci kademede geçit tesisi istenmesi üzerine yapılan duruşma sonunda; geçit tesisi isteminin kabulüne dair verilen 07.01.2014 günlü hükmün Yargıtayca incelenmesi davalı vekili tarafından istenilmekle süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya ve içerisindeki bütün evrak incelenerek gereği düşünüldü:
+K A R A R
+Dava, zilyetliğe dayalı tapu iptali ve tescil ikinci kademede davacının maliki olduğu 286 ada 19 parsel numaralı taşınmaz yararına davalıya ait 286 ada 17 parselden geçit tesisi istemine ilişkindir.
+Davalı, davanın reddini savunmuştur.
+Mahkemece, tapu iptali ve tescil isteminin reddine, geçit isteminin kabulü ile 286 ada 19 parsel numaralı taşınmaz yararına 27.02.2012 tarihli bilirkişi rapor ve krokisinde 286 ada 17 parsel üzerinden (A) ve (B) harfleri ile gösterilen toplam 53,88 m2’lik kısımdan geçit tesisine karar verilmiştir.
+Hükmün taraf vekillerince temyizi üzerine, Dairemizin 14.01.2013 tarihli bozma ilamı ile özetle; “…1-Yapılan yargılamaya, toplanan delillere ve tüm dosya kapsamına göre davacı vekilinin tüm temyiz itirazları, davalı vekilinin ise aşağıdaki bendin kapsamı dışındaki sair temyiz itirazları yerinde görülmemiş ve reddi gerekmiştir…..2-…Mahkemece, davalının 286 ada 17 parsel numaralı taşınmazını ikiye bölecek, kullanım şekli ve ekonomik bütünlüğü bozulacak şekilde hüküm kurulması doğru olmamıştır. Bu durumda mahkemece, yeniden keşif yapılarak 286 ada 19 parsel sayılı taşınmazın kuzeyindeki 286 ada 23 ve 24 parsel numaralı taşınmazlardan genel yola ulaşacak şekilde parseller bölünmeksizin geçit kurulmasının mümkün olup olmadığı araştırılmalı…” gerekçeleriyle hükmün bozulmasına karar verilmiştir.
+Bozma ilamı sonrasında mahkemece, 286 ada 23 ve 24 sayılı parseller ile yol arasında yaklaşık 10 metre kot farkı bulunduğundan bu parsellerden geçit tesisinin mümkün olmadığı belirtilerek davacıya ait 286 ada 19 sayılı parsel yararına, fen bilirkişilerinin 27.12.2013 tarihli rapor ve ekli krokide gösterdikleri 286 ada 17 parsel numaralı taşınmazın 53,88 m2’lik kısmı üzerinden 161,40 TL bedel karşılığında geçit hakkı kurulmuştur.
+Hükmü, davalı vekili temyiz etmiştir.
+Bozma ilamında davalıya ait 286 ada 17 sayılı parseli ikiye bölecek şekilde geçit tesisinin doğru olmadığı belirtilmesine rağmen, hükme esas alınan bilirkişi raporunun bozma öncesi 27.02.2012 tarihli bilirkişi rapor ve krokisinde olduğu gibi 17 sayılı parsel üzerinden (A) ve (B) harfleri ile gösterilen toplam 53,88 m2’lik yerden geçit tesisine karar verilmiştir.
+Davalıya ait 286 ada 17 parsel 458,26 m2 miktarında bahçe niteliği ile tapuda kayıtlıdır. Taşınmazı ikiye bölecek şekilde geçit tesisi halinde 53,88 m2’lik kısım yanında (C) harfli 44,49 m2 ve (E) harfli 5,73 m2’lik kısımlar artık kısım olarak kalacak ve taşınmazın ekonomik kullanım bütünlüğü bozulacaktır. Bu durumda komşuluk hukuku ilkelerine ve taşınmaz mülkiyetinin sınırlandırılması konusunda genel bir ilke olan fedakârlığın denkleştirilmesi prensibine aykırıdır.
+Hal böyle olunca; mahallinde yeniden keşif yapılarak 17 sayılı parseli ikiye bölmeden parselin doğu sınırından ve geçitin genişliği de belirtilecek şekilde ayrıca bu kısma ilişkin geçit bedeli karar tarihine yakın rayiçlere göre hesaplattırılarak ve mahkeme veznesine depo ettirilmesi sağlandıktan sonra geçit tesisine karar verilmesi gerekir.
+Mahkemece, belirtilen hususlar gözetilmeden yazılı şekilde hüküm kurulması doğru görülmediğinden kararın bozulması gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle davalı vekilinin temyiz itirazının kabulü ile hükmün BOZULMASINA, peşin yatırılan temyiz harcının istek halinde yatırana iadesine, 08.07.2014 gününde oybirliği ile karar verildi.
