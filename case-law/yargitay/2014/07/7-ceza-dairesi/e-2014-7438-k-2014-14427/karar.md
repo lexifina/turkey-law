@@ -1,0 +1,9 @@
+7. Ceza Dairesi 2014/7438 E. , 2014/14427 K.
+
+"İçtihat Metni"Tebliğname No : K.Y.B.- 2014/62723
+
+Karayoluyla yurt içinde yetki belgesiz taşımacılık yapmak eyleminden S.. K..'ın, 4925 sayılı Karayolu Taşıma Kanunu'nun 26/a.maddesi gereğince 2.615,00 Türk lirası idari para cezası ile cezalandırılmasına yönelik Erzurum Ulaştırma Bölge Müdürlüğünün 08/04/2013 tarihli ve 065069 sayılı ceza tutanığına vaki itirazın reddine ilişkin Erzurum 2.Sulh Ceza Mahkemesinin 03/12/2013 tarihli ve 2013/517 değişik iş sayılı kararı aleyhine Yüksek Adalet Bakanlığından verilen gün ve 04/02/2014 8350 sayılı kanun yararına bozma istemini içeren dava dosyası Yargıtay Cumhuriyet Başsavcılığının 21.02.2014 gün ve KYB. 2014-62723 sayılı ihbarnamesi ile daireye verilmekle okundu.
+Mezkür ihbarnamede;
+Dosya kapsamına göre; yetki belgesiz yolcu taşımacılığı yaptığından bahisle 4925 sayılı Karayolu Taşıma Kanunu'nun 26/a.maddesi gereğince Erzurum Ulaştırma Bölge Müdürlüğünün 08/04/2013 tarihli ve 065069 sayılı ceza tutanağı ile muteriz S.. K.. hakkında İdari para cezası düzenlenmiş ise de; muterizin ticari taşımacılık yapıp yapmadığı konusunda gerekli araştırma yapılmadan varsa tanıkları dinlenmeden eksik araştırma ile yazılı şekilde karar verilmesinde isabet görülmemiş ve 5271 sayılı Ceza Muhakemesi Kanununun 309. maddesi uyarınca anılan kararın bozulması lüzumu kanun yararına bozmaya atfen ihbar olunmuş bulunmakla Türk Milleti adına gereği görüşülüp düşünüldü;
+Sanık tarafından bildirilen tanıklar dinlenmeden sanığın savunma hakkının kısıtlandığı gözetilerek;
+Yargıtay Cumhuriyet Başsavcılığı'nın kanun yararına bozma istemine dayanan ihbarname içeriği yerinde görüldüğünden, Erzurum 2. Sulh Ceza Mahkemesi'nin 03.12.2013 gün ve 2013/517 Değişik iş sayılı kararının CMK'nun 309/4-b maddesi uyarınca BOZULMASINA, müteakip işlemlerin mahallinde mahkemesince yapılmasına, 08/07/2014 gününde oybirliğiyle karar verildi.
