@@ -1,0 +1,10 @@
+15. Ceza Dairesi 2012/22430 E. , 2014/13916 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hizmet nedeniyle güveni kötüye kullanma
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+Güveni kötüye kullanma suçunun oluşabilmesi için; failin bir malın zilyedi olması, malın iade edilmek veya belirli bir şekilde kullanmak üzere faile rızayla tevdi ve teslim edilmesi, failin kendisine verilen malı, veriliş gayesinin dışında, zilyedi olduğu malda malikmiş gibi satması, rehnetmesi tüketmesi, değiştirmesi veya bozması ve benzeri şekillerde tasarrufta bulunması ya da devir olgusunu inkâr etmesi şeklinde, kendisine veya başkasına yarar sağlaması gerekmektedir.
+Sanığın 2009 yılı Nisan ayından beri katılanın hayvanlarının bakıcılığını yaptığı, her ne kadar sanığa bakıcılığını yaptığı hayvanlar sayılmak suretiyle teslim edilmemişse de mahkemede tanık olarak dinlenen ...'ın beyanlarından ve Lalapaşa İlçe Tarım Müdürlüğünün 02.06.2009 tarihli katılanın hayvanlarına ilişkin aşılama ve serumlama makbuzundan anlaşıldığı üzere, katılanın 2009 yılı Haziran ayında 153 adet koyun ile 137 adet kuzuya sahip olduğunun anlaşıldığı, ancak 13.08.2009 günü katılanın koyunlarını sayması üzerine 33 tanesinin eksik olduğunu farkettiği; sanığın eksik olan koyun ve kuzulara ilişkin bir bilgisinin olmadığını savunduğu, ancak bu durumun olağan hayat akışına aykırı olması sebebiyle sanığın hizmet ilişkisi nedeniyle güveni kötüye kullanma suçunu işlemiş olduğunun iddia edildiği olayda, sanık, katılan ve tanık ifadeleri, keşif ve bilirkişi raporu, katılanın koyun ve kuzularına ait aşılama makbuzu ile tüm dosya kapsamına göre suçun sanık tarafından işlendiği sabit olmakla bu gerekçelere dayanan mahkemenin kabulünde bir isabetsizlik bulunmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre sanığın yerinde görülmeyen temyiz itirazlarının reddiyle, hükmün ONANMASINA, 09.07.2014 tarihinde oybirliğiyle karar verildi.
