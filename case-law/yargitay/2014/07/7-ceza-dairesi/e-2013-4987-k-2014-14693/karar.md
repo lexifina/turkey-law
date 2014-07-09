@@ -1,0 +1,11 @@
+7. Ceza Dairesi 2013/4987 E. , 2014/14693 K.
+
+"İçtihat Metni"
+MAHKEMESİ : Kahramanmaraş 3. Asliye Ceza Mahkemesi
+TARİHİ : 22/10/2010
+NUMARASI : 2009/757 (E) ve 2010/841 (K)
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Olay tarihinde Kahramanmaraş ilinde dondurma üretimi yapmayı düşünen sanığın kendi ürünü için marka araştırması yaptığı ve orkide isminin sakıncalı olmadığını düşünerek orkide ismiyle 27.04.2009 tarihinde Patent Enstitüsüne marka başvurusunda bulunduğu, Türk Patent Enstitüsü Markalar Dairesi Başkanlığının 30.04.2009 gün 149429 sayılı yazısı ile başvurusunun alındığının bildirilmesi üzerine orkide ismiyle dondurma üretimi ve satışına başladığı, bu sırada orkide markasıyla pastahanecilik alanında faaliyet gösteren müdahil firmanın sanığa 24.06.2009 tarihli ihtarname göndermesi üzerine sanığın bu ihtarnameye vekili aracılığı ile 09.07.2009 tarihinde verdiği cevapta orkide isminin tescilli marka olduğunu bilmediğini, marka hakkına tecavüz kastının bulunmadığını, orkide ismiyle dondurma üretimini durduracağını ve "Kahramanmaraş'tan Edik Dondurma" adıyla marka başvurusunda bulunduğunu, gerekli değişiklikleri yapmak için iki ay süreye ihtiyacı olduğunu bildirip suç kastı olmadığını savunması karşısında;
+Sanığın Orkide ismiyle üretime geçmeden önce bu ismin tescilli marka olup olmadığını araştırarak marka başvurusunda bulunduğu, tescilini talep ettiği markanın Orkide yazısı dışında katılan firmanın tescilli markalarının tasarım ve renklerinden farklı olduğu, katılan tarafından yapılan ihtar sonrasında Orkide ismiyle üretimine son vererek yeni marka başvurusu yaptığı gözetilerek sanığın savunmasının aksine katılana ait markayı bilerek kullandığı ve marka hakkına tecavüz kastıyla hareket ettiğine dair mahkumiyetine yeterli delil olmadığından sanığın beraatine hükmedilmesi gerekirken yerine yazılı şekilde karar verilmesi,
+Yasaya aykırı, katılan vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün 5320 sayılı Yasa'nın 8/1.maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321.maddesi uyarınca istem gibi BOZULMASINA, 09.07.2014 tarihinde oybirliğiyle karar verildi.
