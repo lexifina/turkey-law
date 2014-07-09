@@ -1,0 +1,13 @@
+7. Hukuk Dairesi 2014/10167 E. , 2014/15710 K.
+
+"İçtihat Metni"Mahkemesi : Antalya 5. İş Mahkemesi
+Tarihi : 19/03/2014
+Numarası : 2013/215-2014/202
+
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davalılar vekilleri tarafından istenilmekle, temyiz isteklerinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Davacı vekili, davacının 11/05/2000 tarihinden itibaren temizlik işçisi olarak çalışmaya başladığını, 2012 yılı Aralık ayında emekliye ayrıldığını, kıdem tazminatının ödenmediğini ileri sürerek kıdem tazminatının davalılardan tahsilini talep etmiştir.
+Davalı şirket vekili, davacının iş sözleşmesinin devamsızlık nedeniyle sonlandırıldığını, davacıya başka şirketler tarafından başka ödemelerin yapılıp yapılmadığının araştırılması gerektiğini, asıl işverenin diğer davalı idare olduğunu, müvekkil şirket ile davalı idare arasında Antalya 1. İş Mahkemesinin 2010/188-2012/640 E.K. Sayılı dosyasında kurulan asıl-alt işveren ilişkisinin muvazaalı olduğuna karar verildiğini, davacının en başından beri davalı idare işçisi olduğunu, davalı Üniversite vekili, davacı ile herhangi bir iş akitlerinin olmadığını, İdarenin asıl işveren olmadığını, sözleşmeler ve şartnameler uyarınca işçilerle ilgili tüm alacakların yüklenici tarafından ödeneceğini, bu sebeple husumet itirazında bulunduklarını belirterek davanın reddini savunmuşlardır.
+Mahkemece, davanın kabulüne karar verilmiştir.
+Taraflar arasında davacıya dava dışı alt işverenler tarafından ödeme yapılıp yapılmadığı noktasında uyuşmazlık bulunmaktadır.
+Somut olayda, davacının A.. R..’ne ait işyerinde alt işverenler nezdinde çalıştığı anlaşılmaktadır. Davacı, davalı T.. E.. Proje ve Uyg. Tic. Ltd. Şti. nezdinde çalışırken emekliliği haketmesi nedeniyle işten ayrılmış olup, kıdem tazminatı talebinde bulunmuştur. Davalı şirket ve davalı rektörlük ise davalı şirketten önceki alt işverenler tarafından davacıya kıdem tazminatı için ödeme yapılıp yapılmadığının araştırılmasını talep etmişlerdir. Mahkemece, bu husus araştırılmaksızın davacının talep konusu alacağının hüküm altına alınması hatalıdır. Davacının davalı şirketten önce nezdinde çalıştığı alt işverenler tespit edilmeli, davacıya kıdem tazminatı ödemesi yapılıp yapılmadığı araştırılmalı, ödeme yapılmış ise bu miktar mahsup edilmelidir. Bu yönler dikkate alınmaksızın yazılı şekilde eksik inceleme ve araştırma ile hüküm kurulması hatalı olup bozmayı gerektirmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle hükmün BOZULMASINA, bozma nedenine göre davalıların diğer temyiz itirazlarının incelenmesine şimdilik yer olmadığına, peşin alınan harcın istek halinde davalı şirkete iadesine, 09.07.2014 gününde oybirliğiyle karar verildi.
