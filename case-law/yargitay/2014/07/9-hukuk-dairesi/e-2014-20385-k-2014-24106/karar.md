@@ -1,0 +1,11 @@
+9. Hukuk Dairesi 2014/20385 E. , 2014/24106 K.
+
+"İçtihat Metni"MAHKEMESİ : SİLİVRİ 1. ASLİYE HUKUK (İŞ) MAHKEMESİ
+TARİHİ : 30/06/2011
+NUMARASI : 2010/453-2011/396
+
+Y A R G I T A Y K A R A R I
+
+Davalılar vekilinin temyizinden sonra davacı vekili 20.06.2014 tarihli dilekçesi ile davadan feragat ettiğinden feragat konusunda bir karar verilmek üzere hükmün BOZULMASINA karar vermek gerekmiştir.
+SONUÇ:
+Temyiz edilen kararın yukarıda gösterilen sebeple BOZULMASINA, nisbi temyiz harcının istek halinde temyiz edene iadesine 09.07.2014 tarihinde oybirliğiyle karar verildi.
