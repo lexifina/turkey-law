@@ -1,0 +1,7 @@
+2. Ceza Dairesi 2014/20705 E. , 2014/19536 K.
+
+"İçtihat Metni"Hırsızlık suçundan sanık ... hakkında ... Asliye Ceza Mahkemesinin 27/09/2012 tarih ve 2012/415 Esas - 2012/594 Karar sayılı kararının, O yer Cumhuriyet savcısı tarafından temyizi üzerine, dairemizce yapılan temyiz incelemesi sonunda; 09/04/2014 gün, 2014/11014 Esas - 2014/9821 Karar sayılı ilam ile sanık hakkında kurulan hükmün gerçekleşen zamanaşımı nedeniyle düşürülmesine karar verilip, Yargıtay Cumhuriyet Başsavcılığının, sanık hakkındaki düşme hükmünün kaldırılarak, O yer Cumhuriyet savcısının süresinden sonra yaptığı temyiz inceleme isteminin reddine karar verilmesi istemine yönelik 05/05/2014 gün, 2013/21735 sayılı itirazı üzerine, dosya dairemize gönderilmekle, 5271 sayılı CMK'nın 308.maddesinin, 6352 sayılı Kanunun 99.maddesi ile eklenen 3.fıkrası uyarınca yapılan incelemede;
+GEREĞİ DÜŞÜNÜLDÜ;
+Sanık ... hakkında hırsızlık suçundan kurulan hükmün zamanaşımı nedeniyle düşürülmesine ilişkin dairemiz ilamının kaldırılarak, temyiz isteminin reddi yönündeki Yargıtay Cumhuriyet Başsavcılığı itirazının KABULÜNE,
+Dairemizin 09/04/2014 gün, 2014/11014 Esas – 2014/ 9821 Karar sayılı ilamı ile sanık ... hakkında hırsızlık suçundan kurulan hükmün zamanaşımı nedeniye düşürülmesine ilişkin dairemiz ilamının KALDIRILMASINA karar verilerek yapılan incelemede;
+1412 sayılı CMUK'un 310.maddesinde öngörülen yasal bir aylık süreden sonra hükmü temyiz eden O yer Cumhuriyet savcısının temyiz isteminin aynı Kanunun 317. maddesi gereğince istem gibi REDDİNE, 09/07/2014 gününde oybirliğiyle karar verildi.
