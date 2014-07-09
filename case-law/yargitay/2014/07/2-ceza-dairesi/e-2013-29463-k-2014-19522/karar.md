@@ -1,0 +1,10 @@
+2. Ceza Dairesi 2013/29463 E. , 2014/19522 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+Dosya içeriğine göre diğer temyiz itirazları yerinde görülmemiştir. Ancak;
+Sanığın adli sicil kaydına konu ve tekerrüre esas olan en ağır cezaya ilişkin ... Asliye Ceza Mahkemesinin 14/05/2009 gün, 2007/155 - 2009/380 sayılı ve 11/06/2009 tarihinde kesinleşerek, 14/07/2011 tarihinde infaz edildiği anlaşılan 1 yıl 8 ay hapis cezasını içeren kararı yerine, daha hafif cezayı içeren ... Asliye Ceza Mahkemesinin 17/07/2008 gün ve 2007/135 - 2008/324 sayılı 6.000,00 TL adli para cezasını içeren kararı ile birlikte, her iki kararın birden tekerrüre esas alınarak sanık hakkında mükerrirlere özgü infaz rejiminin ve buna bağlı olarak denetimli serbestlik tedbirinin uygulanmasına karar verilmesi,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 1412 Sayılı CMUK'un 321.maddesi gereğince BOZULMASINA, ancak bu aykırılığın aynı Kanunun 322.maddesine göre düzeltilmesi mümkün olduğundan, hüküm fıkrasından “Sanığın sabıkasında ... Asliye Ceza Mahkemesinin 2007/155 esas - 2009/380 sayılı kararı ile cezaevine yasak eşya sokmak suçundan 1 yıl 8 ay hapis, ... Asliye Ceza Mahkemesinin 2007/135 Esas - 2008/324 nolu kararı ile hırsızlık suçundan 6.000 TL adli para cezası bulunduğundan sanığa verilen cezanın TCK'nın 58/6-7 maddesi gereğince mükerrirlere özgü infaz rejimine göre çektirilmesine, cezanın infazından sonra denetimli serbestlik tedbirinin uygulanmasına” ilişkin bölüm çıkartılarak “... Asliye Ceza Mahkemesinin 14/05/2009 gün, 2007/155 - 2009/380 sayılı 1 yıl 8 ay hapis cezasını içeren kararın tekerrüre esas olduğu anlaşıldığından, 5237 sayılı TCK'nın 58/6. maddesi gereğince sanığa hükmolunan cezanın mükerrirlere özgü infaz rejimine göre çektirilmesine ve cezanın infazından sonra denetimli serbestlik tedbiri uygulanmasına'' karar verilmek suretiyle diğer yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 09/07/2014 gününde oybirliğiyle karar verildi.
