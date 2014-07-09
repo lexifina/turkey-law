@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2014/7315 E. , 2014/7536 K.
+
+"İçtihat Metni"Uyuşturucu veya uyarıcı madde ticareti yapma veya sağlama ve suç işlemek amacıyla kurulan örgüte üye olma suçlarından sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; ... 5. Ağır Ceza Mahkemesiyle... Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve ... 5. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen... Ağır Ceza Mahkemesinin 16/06/2014 gün ve 2014/59 E. 2014/56 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 09/07/2014 tarihinde oybirliğiyle karar verildi.
