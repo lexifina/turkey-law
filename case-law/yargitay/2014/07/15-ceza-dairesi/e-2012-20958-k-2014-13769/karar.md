@@ -1,0 +1,11 @@
+15. Ceza Dairesi 2012/20958 E. , 2014/13769 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+HÜKÜM : Mahkumiyet
+
+Dosya incelendi gereği düşünüldü,
+Dolandırıcılık suçunun oluşabilmesi için; failin bir kimseyi, kandırabilecek nitelikte hileli davranışlarla hataya düşürüp, onun veya başkasının zararına, kendisine veya başkasına yarar sağlaması gerekmektedir. Hile nitelikli bir yalandır. Fail tarafından yapılan hileli davranış belli oranda ağır, yoğun ve ustaca olmalı, sergileniş açısından mağdurun inceleme olanağını ortadan kaldıracak nitelikte bir takım hareketler olmalıdır. Kullanılan hileli davranışlarla mağdur yanılgıya düşürülmeli ve bu yanıltma sonucu yalanlara inanan mağdur tarafından sanık veya bir başkasına haksız çıkar sağlanmalıdır. Hilenin kandırıcı nitelikte olup olmadığı olaysal olarak değerlendirilmeli, olayın özelliği, fiille olan ilişkisi, mağdurun durumu, kullanılmışsa gizlenen veya değiştirilen belgenin nitelikleri ayrı ayrı nazara alınmalıdır.
+Şikayetçinin .... köyünde emlakçılık yapan sanıkla ...'den arsa alımı konusunda görüşüp anlaştığı, sanığın "satıcılarla bağlantı kurdum" diyerek şikayetçiden değişik seferlerde olmak üzere 13.000 TL para aldığı, sanığın bu eylemiyle dolandırıcılık suçunu işlediğinin iddia edildiği olayda; sanık savunması, katılan ve tanık beyanı ile tüm dosya kapsamına göre, atılı suçun sanık tarafından işlendiğinin sabit olduğu gerekçesine dayanan mahkemenin kabulünde bir isabetsizlik görülmemiştir.
+5237 sayılı TCK'nın 61/8 maddesi hükmü karşısında, adli para cezası hesaplanırken, bu madde hükmüne göre cezanın belirlenmesi ve bireyselleştirilmesine yönelik arttırma ve indirimlerin gün üzerinden yapılması ve sonuç gün ile kişinin Bir gün karşılığı ödeyebileceği miktarın çarpılması sonucu cezanın belirlenmesi gerektiği halde gün olarak belirlenen adli para cezasının hemen paraya çevrilerek, indirim bu miktar üzerinden yapılmış ise de sonuç ceza değişmediğinden, bu husus bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafiinin yerinde görülmeyen temyiz itirazlarının reddiyle, hükmün ONANMASINA, 09.07.2014 tarihinde oybirliğiyle karar verildi.
