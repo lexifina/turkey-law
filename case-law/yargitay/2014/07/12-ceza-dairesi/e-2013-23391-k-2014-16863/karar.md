@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2013/23391 E. , 2014/16863 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm : TCK' nın 85/2, 62/1, 50/4, 52/4, 63. maddeleri gereğince mahkumiyet
+
+Taksirle öldürme suçundan sanığın mahkûmiyetine ilişkin hüküm, sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanık sevk ve idaresindeki çekici ve dorsesi ile gece vakti aydınlatması bulunmayan meskun mahal dışındaki orta refüjle bölünmüş iki şeritli, bir şerit de emniyet şeridi ve yanında su menfezi bulunan yolda, 77 km hızla sağ şeridi takiben seyri sırasında, olay mahalline geldiğinde, kendisiyle aynı istikamete sağ şerit üzerinde yakıtı bittiği için durmakta olan ölen sürücü idaresindeki otomobilin arka kısmına, aracının sağ ön kısmı ile çarpması akabinde otomobilin savrularak sağ taraftan yol dışı kalması sonucunda, 1 kişinin öldüğü, 2 kişinin basit tıbbi müdahale ile giderilebilecek, 1 kişinin hayati fonksiyonlarını 4. derecede etkileyecek kemik kırığı oluşacak şekilde yaralandığı olayda; olayın meydana gelmesinde eşit oranda kusurlu olmasına karşın mahkemece tali kusurlu kabul edilen sanık hakkında hapis cezası tayin edilip, belirlenen hapis cezasının adli para cezasına çevrilmesi sırasında birim gün için esas alınan miktar yönünden alt sınırdan uzaklaşılarak tayin edilmiş olması, sonuç adli para cezası miktarında isabetsizlik ve hakkaniyete aykırılık bulunmadığından bozma öneren görüşe iştirak edilmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafinin, sanığın asli kusurlu kabul edildiğine gerekçe gösterilmeden teşdit uygulandığına ilişkin temyiz itirazlarının reddiyle hükmün isteme aykırı olarak ONANMASINA, 09/07/2014 tarihinde oybirliğiyle karar verildi.
