@@ -1,0 +1,17 @@
+6. Hukuk Dairesi 2014/7399 E. , 2014/9252 K.
+
+"İçtihat Metni"
+MAHKEMESİ : Mersin 3. Sulh Hukuk Mahkemesi
+TARİHİ : 19/09/2013
+NUMARASI : 2012/718-2013/813
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı itirazın iptali ve tahliye davasına dair karar, davalı tarafından süresi içinde temyiz edilmiş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Dava, itirazın iptali ve tahliye istemine ilişkin olup, mahkemece davanın kabulüne karar verilmesi üzerine karar davalı vekili tarafından temyiz edilmiştir.
+1-Dosya kapsamına, toplanan delillere, hükmün dayandığı gerekçelere göre, davalı vekilinin aşağıdaki bendin kapsamı dışında kalan temyiz itirazları yerinde değildir.
+2-Davalı adına çıkarılan Örnek 13 ödeme emrinde itiraz ve ödeme süresi verilmemiştir. Türk Borçlar Kanunu’nun 315/2. maddesinde belirtildiği gibi konut ve çatılı işyeri kiralarında en az otuz günlük ödeme süresi verilmesi gerekir. Otuz günlük ödeme süresi verilmeyen hukuki sonuç doğurmayan ödeme emrine dayalı olarak tahliye istenemeyeceği göz önünde bulundurularak tahliye isteminin reddine karar verilmesi gerekirken, yazılı şekilde kiralananın tahliyesine karar verilmesi hatalıdır.
+Davalının faize ilişkin temyiz itirazlarına gelince;01.07.2012 tarihinde yürürlüğe giren 6098 sayılı Türk Borçlar Kanunu'nun 346.maddesinde “Kiracıya, kira bedeli ve yan giderler dışında başka bir ödeme yükümlülüğü getirilemez. Özelikle, kira bedelinin zamanında ödenmemesi halinde ceza koşulu ödeneceğine veya sonraki kira bedellerinin muaccel olacağına ilişkin anlaşmalar geçersizdir.” hükmüne yer verilmiştir. 6101 sayılı Türk Borçlar Kanunu'nun Yürürlüğü ve Uygulama Şekli Hakkındaki Kanun'un Geçmişe Etkili Olma başlıklı 2.maddesinde “Türk Borçlar Kanunu'nun kamu düzenine ve genel ahlâka ilişkin kuralları gerçekleştikleri tarihe bakılmaksızın bütün fiil ve işlemlere uygulanacağı, yine Görülmekte Olan Davalara İlişkin Uygulama başlıklı 7.maddesinde de “Türk Borçlar Kanunu'nun; kamu düzenine ve genel ahlaka ilişkin kuralları ile geçici ödemelere ilişkin 76., faize ilişkin 88., temerrüt faizine ilişkin 120., aşırı ifa güçlüğüne ilişkin 138.maddesinin, görülmekte olan davalarda da uygulanacağı” öngörülmüştür.
+TBK 120.maddesinde "Uygulanacak yıllık temerrüt faizi oranı, sözleşmede kararlaştırılmamışsa, faiz borcunun doğduğu tarihte yürürlükte olan mevzuat hükümlerine göre belirlenir. Sözleşme ile kararlaştırılacak yıllık temerrüt faizi oranı, birinci fıkra uyarınca belirlenen yıllık faiz oranının yüzde yüz fazlasını aşamaz." hükmüne yer verilmiştir.
+
+Olayımızda, davacı alacaklı ödenmeyen kira bedelleri ile birlikte sözleşmenin 2. maddesine göre aylık %5 temerrüt faizi tahsilini istemiştir. Yukarıda açıklandığı üzere, kiracı hakkında Türk Borçlar Kanunu Yürürlük kanunu madde 7 gereğince, Türk Borçlar Kanunu'nun 120 maddesinin uygulanması gerekir. Mahkemece TBK 120/2 m.gereğince getirilen faiz sınırlaması nazara alınarak karar verilmesi gerekirken, yazılı gerekçeyle faiz alacağının tahsiline karar verilmesi doğru değildir.
+Hüküm bu nedenlerle bozulmalıdır.
+SONUÇ:Yukarıda (2) No'lu bentte yazılı nedenlerle davalının temyiz itirazlarının kabulü ile 6100 sayılı HMK.ya 6217 Sayılı Kanunla eklenen geçici 3.madde hükmü gözetilerek HUMK.nın 428.maddesi uyarınca hükmün BOZULMASINA, istek halinde peşin alınan temyiz harcının temyiz edene iadesine, 09/07/2014 tarihinde oybirliğiyle karar verildi.
