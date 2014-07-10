@@ -1,0 +1,11 @@
+8. Hukuk Dairesi 2013/12277 E. , 2014/14725 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+DAVA TÜRÜ : İstihkak
+
+Yukarıda tarih ve numarası yazılı Mahkeme kararının müddeti içinde temyizen tetkiki temyiz eden tarafından istenmesi üzerine bu işle ilgili dosya mahallinden Daire'ye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+K A R A R
+
+Üçüncü kişi, İstanbul 32. İcra Müdürlüğü’nün 2003/20 İflas sayılı takip dosyasında seferden men kararı verilen geminin, ... Karasularında yanması sonrasında tamir kabul etmez hale geldiğini, yangın söndürmeyardımında bulunan ... Hükümeti’nin yaptığı masrafların İflas Masası tarafından karşılanmadığını ve bunun üzerine yapılan ihalede mülkiyetin kendilerine geçtiğini, tamir için gemiyi Türkiye’ye getirdiklerinde seferden men kararı verildiğini, belirterek yasaya aykırı bu kararın kaldırılmasına karar verilmesi istemi ile istihkak davasının kabulüne karar verilmesi isteminde bulunmuştur.
+Somut olayda üçüncü kişi İİK’nun 228. vd. maddeleri gereğince istihkak davasını açmıştır. Yargıtay yüksek 12. Hukuk Dairesi 11.06.2013 gün, 2013/18612-21967 sayılı kararı ile dava türünü istihkak olarak kabul etmiş ve dosyayı Dairemize göndermiştir.
+Bununla birlikte 2797 sayılı Yargıtay Yasası’nın 14. maddesi ile Başkanlar Kurulu'nun 26.01.2009 tarih ve 1 sayılı kararında Yargıtay 8. Hukuk Dairesi’nin temyiz inceleme görevi “İcra mahkemeleri tarafından geneI hükümler çerçevesinde görülen istihkak davaları sonucu verilen hüküm ve kararlar ile İİK'nın 96 vd maddeleri uyarınca açılan istihkak davaları ile icra müdürlüğünce haczin uygulanması işlemlerine yönelik şikâyetler üzerine (İİK 96, 97, 99) verilen hüküm ve kararların temyiz inceleme görevi ” konuları ile sınırlı tutulmuş, ancak iflastan doğan istihkak davalarının temyiz incelemesinin nerede yapılacağı konusunda açıklayıcı bir düzenleme getirilmemiştir. Bu durumda anılan yasa hükmü ve Başkanlar Kurulu kararı uyarınca temyiz inceleme yerinin Yargıtay yüksek 23. Hukuk Dairesi olarak kabulü gerektiğinden dosyanın, ilgili Daire Başkanlığı’na GÖNDERİLMESİNE, 10.07.2014 tarihinde oybirliğiyle karar verildi.
