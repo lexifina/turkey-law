@@ -1,0 +1,8 @@
+2. Ceza Dairesi 2013/29710 E. , 2014/19700 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Beraat
+
+Dosya incelenerek gereği düşünüldü;
+Yapılan duruşmaya, toplanan delillere, gerekçeye, hakimin kanaat ve takdirine göre temyiz itirazları yerinde olmadığından reddiyle hükmün istem gibi ONANMASINA, 10.07.2014 gününde oybirliğiyle karar verildi.
