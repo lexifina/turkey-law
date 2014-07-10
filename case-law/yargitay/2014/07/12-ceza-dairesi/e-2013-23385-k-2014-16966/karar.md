@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2013/23385 E. , 2014/16966 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm : TCK’nın 85/1, 22/3.maddeleri uyarınca mahkumiyet
+
+Taksirle öldürme suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sürücü belgesiz sanığın, saat 00.00 sıralarında aracına arkadaşları ... ve ...’ı alarak... baraj gölü civarına eğlenmeye gittikleri ve alkol aldıkları, sanığın ifadesinde olaydan önce 3 adet bira içtiğini beyan ettiği, olayın meydana geldiği saat 04.00 sıralarında aracında dolu bira şişeleri ile baraj kenarına gidip alkol almaya devam etmek istediklerini, baraj gölüne gitmek için eski Görmeli yoluna girdikleri ve yolun bittiği yerde, sanığın aracı ile 15 metre fren izi yaparak baraj gölünün içine düştükleri, yüzme bilen sanık ve arkadaşı...’nın araçtan çıktığı, ancak yüzme bilmeyen ...’ın boğularak öldüğü olayda; sanığın tam kusurlu olduğunun mahkemece de kabul edildiği; taksirin yoğunluğu ile bir kişinin ölümüne sebebiyet veren sanık hakkında, cezanın alt ve üst sınırı da dikkate alındığında tayin olunan netice ceza miktarında isabetsizlik görülmediğinden, suçun işlenmesindeki özellikler de gözönünde bulundurularak; tebliğnamede bozma öneren 1 nolu görüşe ve sanığın ifadesine göre olaydan önce 3 adet bira içtiğinin kabulü ve aracı ile suya düşen sanığın olaydan 2 saat sonra koklamakla alkol tespit edilmesinde bilinçli taksirin koşulları oluştuğundan 2 nolu görüşlere iştirak edilmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın cezanın fazla olduğuna ilişkin temyiz itirazlarının reddiyle, hükmün isteme aykırı olarak ONANMASINA, 10.07.2014 tarihinde oybirliğiyle karar verildi.
