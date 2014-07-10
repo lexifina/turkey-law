@@ -1,0 +1,9 @@
+23. Hukuk Dairesi 2014/6586 E. , 2014/5180 K.
+
+"İçtihat Metni"MAHKEMESİ : Erdemli 1. Asliye Hukuk Mahkemesi
+TARİHİ : 03/11/2009
+NUMARASI : 2009/104-2009/569
+
+-K A R A R-
+Yargıtay Büyük Genel Kurulu'nun 24.01.2014 tarih ve 2014/1 sayılı Kararı'nın dayanağı olan 2797 sayılı Yargıtay Yasası'nın 14. maddesini değiştiren 6110 sayılı Yasa'nın 8. maddesinde, daireler arası iş bölümünün belirlenmesinde mahkeme kararındaki nitelendirmenin esas alınacağı öngörülmüştür. Mahkemenin nitelendirmesine göre, uyuşmazlık; sebepsiz zenginleşmeden kaynaklanan alacak istemine ilişkin olup, hükmün temyiz incelemesi Dairemizin görevi dışındadır.
+SONUÇ: Yukarıda açıklanan nedenlerle dosyanın, temyiz incelemesini yapmakla görevli Yüksek 3. Hukuk Dairesi Başkanlığı'na GÖNDERİLMESİNE, 10.07.2014 tarihinde oybirliğiyle karar verildi.
