@@ -1,0 +1,6 @@
+(Kapatılan) 7. Hukuk Dairesi 2014/6910 E. , 2014/16035 K.
+
+"İçtihat Metni"
+Taraflar arasındaki dava sonucunda verilen hükmün, Yargıtayca duruşmalı olarak incelenmesi istenilmekle, duruşma için tebliğ edilen 09.10.2012 günü belirlenen saatte temyiz eden .... Otomotiv Teks.İnş.San.Tic.Ltd.Şti. vekili Av..... ve aleyhine temyiz istenilen .... Çimento San. ve Tic.A.Ş. vekili Av.... geldiler, gelenlerin huzuru ile duruşmaya başlandı. Duruşmada hazır bulunan tarafların sözlü açıklamaları dinlendi. Duruşmanın bittiği bildirildi. Dosyadaki belgeler incelendi, gereği görüşüldü:
+Dava, haksız fiilden kaynaklanan maddi tazminat alacağının tahsili istemine ilişkindir.
+İddia ve savunmaya, duruşma tutanaklarına yansıyan bilgi ve belgelere, toplanıp değerlendirilen delillere ve hüküm yerinde gösterilen gerekçelere göre mahkemece davanın reddine karar verilmesinde bir isabetsizlik bulunmadığından davacı tarafın yerinde görülmeyen temyiz itirazlarının reddi ile hükmün ONANMASINA, peşin alınan harcın mahsubu ile geriye kalan 7,00 TL harcın davacıdan alınmasına, Yargıtay duruşmasında kendisini vekille temsil ettiren davalı taraf yararına takdir ve tespit olunan 900,00 TL avukatlık ücretinin davacıdan alınarak davalıya verilmesine, 10.07.2014 gününde oybirliğiyle karar verildi.
