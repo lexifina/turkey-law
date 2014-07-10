@@ -1,0 +1,12 @@
+7. Hukuk Dairesi 2013/12782 E. , 2014/16034 K.
+
+"İçtihat Metni"Mahkemesi : Tavşanlı Sulh Hukuk Mahkemesi
+Tarihi : 29/02/2012
+Numarası : 2011/259-2012/205
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi taraflarca istenilmiş olup, temyiz isteminin süresinde olduğu anlaşılmakla; dosya incelendi, dosyadaki belgeler okundu. Gereği görüşüldü:
+Dava, haksız fiilden kaynaklanan maddi tazminat alacağının tahsili istemine ilişkindir.
+Mahkemece davanın kısmen kabulüne karar verilmiş ise de, yapılan araştırma ve soruşturma, toplanan deliller hüküm vermeye yeterli değildir.
+Davanın haksız fiilden kaynaklandığı ve 4721 sayılı TMK.nun 6. maddesi hükmüne göre de kural olarak taraflardan her birinin öne sürdüğü iddia ve savunmasını kanıtlamakla yükümlü olduğu gözetildiğinde davalının davaya konu zarardan sorumlu tutulabilmesi için davacı tarafın haksız fiil sorumluluğunun doğabilmesi için gerekli tüm unsurları, bir başka deyişle davalının zarara neden olan fiilini, zararını, davalının kusurunu, davalının fiili ile zarar arasındaki uygun illiyet bağını ve davalının fiilinin hukuka aykırı olduğunu kanıtlaması gerektiği, davacı tarafın bu unsurları her türlü delille kanıtlayabileceği kuşkusuzdur. Bunun yanında mahkemece hüküm verilebilmesi için taraflarca gösterilen ve davanın sonucuna etkili tüm delillerin eksiksiz toplanması zorunlu olduğu gibi, elinde davanın sonuçlandırılabilmesi için gerekli bilgi ve belge bulunan resmi ve özel kurum ve kuruluşlardan bu bilgi ve belgelerin de getirtilmesi gerekir.
+O halde mahkemece az yukarıda açıklanan doğrultuda araştırma ve soruşturma yapılarak davalı tarafın haksız fiil sorumluluğunun doğduğu ve varsa muvazaa iddiasının kanıtlanması için davacıdan tüm delilleri sorulup, davanın sonucuna etkili bütün bilgi ve belgeler getirtilmeli, deliller tam olarak toplanmalı, daha sonra toplanan ve toplanacak tüm deliller birlikte değerlendirilerek sonucuna göre bir hüküm verilmelidir.
+Mahkemece davada haksız fiil koşullarının ne şekilde oluştuğu gerekçeleriyle açıklanmadan, eksik araştırma ve soruşturma ile yazılı şekilde hüküm verilmesi isabetsiz, davalı tarafın temyiz itirazları bu nedenlerle yerinde görüldüğünden kabulü ile hükmün BOZULMASINA, bozma nedenine göre de davacı tarafın temyiz itirazlarının incelenmesine şimdilik yer olmadığına, peşin alınan temyiz harçlarının istek halinde ilgililerine iadesine, 10/07/2014 gününde oybirliği ile karar verildi.
