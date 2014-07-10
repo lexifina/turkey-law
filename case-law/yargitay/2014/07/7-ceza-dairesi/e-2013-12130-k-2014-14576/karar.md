@@ -1,0 +1,11 @@
+7. Ceza Dairesi 2013/12130 E. , 2014/14576 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5607 sayılı kanuna muhalefet
+HÜKÜM : Hükümlülük, müsadere
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Suç tarihi ve ele geçen eşyanın niteliğine göre, sanığın 4733 sayılı Yasanın 8/4.fıkrası uyarınca cezalandırılması gerektiği gözetilmeksizin yazılı şekilde hüküm tesisi ile 5607 sayılı Yasanın 3/5.fıkrası hapis cezası yanında adli para cezasını da öngördüğü halde, sadece hapis cezasına hükmedilerek eksik ceza tayini aleyhe temyiz olmadığından bozma sebebi yapılmamıştır.
+Sanık hakkında daha önce kasıtlı suçtan mahkum olması nedeniyle hükmün açıklanmasının geri bırakılmasına yer olmadığına karar verilmiş olup, sanığın sabıkasına esas olan elektrik hırsızlığı suçunun 05.07.2012 tarihinde Resmi Gazete'de yayımlanarak yürürlüğe giren 6352 sayılı Kanunun 82.maddesi uyarınca yürürlükten kaldırılarak TCK'nun 163/3.maddesinde yeniden düzenlenmesi ve anılan Kanunun Geçici 2.maddesinin 2.fıkrasında; elektrik enerjisi hakkında hırsızlık suçundan mahkumiyeti bulunan kişinin anılan Kanunun yürürlüğe girdiği tarihten itibaren 6 ay içinde zararı tamamen tazmin etmesi halinde verilen cezanın tüm sonuçlarıyla ortadan kaldırılacağı hükme bağlanmış ise de; kaçakçılık suçundan doğan ve kamu zararı olarak kabul edilen "eşyanın ithalinde öngörülen gümrük vergileri ve diğer eş etkili vergiler ile mali yükler" toplam tutarının sanık tarafından giderilmediği cihetle, 5271 sayılı CMK'nun 231.maddesinin uygulanma imkanı bulunmadığından bu husus sonuca etkili görülmeyerek bozma nedeni yapılmamıştır.
+Açılan davanın niteliğine göre, suçtan zarar görmeyen ve davaya katılma hakkı olmayan gümrük idaresi lehine vekalet ücretine hükmedilmesi;
+Yasaya aykırı olup, sanığın temyiz itirazları bu nedenle yerinde görüldüğünden ve bu husus yeniden yargılamayı gerektirmediğinden, 5320 sayılı Yasanın 8/1.maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK’nun 322.maddesi uyarınca; hükümden gümrük idaresi lehine vekalet ücreti verilmesine ilişkin kısmın çıkarılmasına karar verilmek suretiyle, sair kısımları aynen bırakılan hükmün DÜZELTİLEREK ONANMASINA, 10.07.2014 günü oybirliğiyle karar verildi.
