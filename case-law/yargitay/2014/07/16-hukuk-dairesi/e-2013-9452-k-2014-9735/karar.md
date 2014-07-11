@@ -1,0 +1,8 @@
+16. Hukuk Dairesi 2013/9452 E. , 2014/9735 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+1) Dairemizin geri çevirme kararında belirtilen kayıtların ve dayanakları belgelerin yerine farklı köydeki parsellere ilişkin kayıt ve belgelerin getirtildiği anlaşılmakla; dava konusu Evren Mahallesi 246 ada 1, 2, 3 parsel sayılı taşınmazlar ile 834 ada 1 sayılı imar parselinin ilk tesislerinden itibaren tedavüllü tapu kayıtlarının (geldi ve gitti kayıtları denetlenebilir biçimde kütük sayfalarının) ve dayanakları olan belgelerin (imar uygulamasına ilişkin Belediye Encümen kararı ve dağıtım cetvelleri, vs.nin noksansız olarak) temini;
+2) Dosya gönderme formunda davacı idarenin temyizi varmış gibi düzenlendiği, ancak dosya içerisinde temyiz dilekçesinin bulunmadığı anlaşıldığından, davacı idarenin temyiz isteminde bulunup bulunmadığının açıklığa kavuşturularak, temyiz etmiş olması halinde temyiz dilekçesinin ve harçlandırma ve temyiz giderlerine ilişkin makbuzların dosyaya konulması;
+3) Birleşen dosyada davalı ...'ın vekili olarak Av. ...'in belirtilmiş olduğu görülmekle, adı geçenin vekili olup olmadığının netleştirilerek, vekili olması halinde vekaletnamenin evraka eklenmesi;
+4) Komşu 246 ada 4 parsel sayılı taşınmaza revizyon gören tapunun dayanağı olan Siirt Asliye Hukuk Mahkemesinin 30.11.1977 tarih 168-251 sayılı mesaha tashihi dosyasının veya kesinleşme şerhli onaylı ilam örneği ile tescil krokisinin getirtilmesi; bu noksanlıklar tamamlandıktan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 11.07.2014 gününde oybirliği ile karar verildi.
