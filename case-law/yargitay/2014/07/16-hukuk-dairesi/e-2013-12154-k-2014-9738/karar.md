@@ -1,0 +1,11 @@
+16. Hukuk Dairesi 2013/12154 E. , 2014/9738 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi
+1- 302 ada 1, 303 ada 1, 304 ada 1, 305 ada 1, 306 ada 1, 307 ada 1, 308 ada 1 ve 309 ada 1 parsel sayılı taşınmazın geldileri olan 2572, 2574 ve 2020 sayılı kütük sayfalarında kayıtlı tapuların (geldi ve gitti kayıtları denetlenebilir biçimde kütük sayfalarının) ilk tesislerinden itibaren tedavülleriyle ve dayanak belgeleriyle birlikte getirtilmesi,
+2- 5003, 2041, 1242, 1243, 1297 parsel sayılı taşınmazlar ile 803 ada 1, 804 ada 2, 805 ada 1, 806 ada 1, 807 ada 1, 2, 7 ve 8 sayılı imar parsellerinin ilk tesislerinden itibaren tedavüllü tapu kayıtlarının (geldi ve gitti kayıtları denetlenebilir biçimde kütük sayfalarının) ve dayanakları olan tüm belgelerin (ihdas ve imar uygulamalarına ilişkin Belediye Encümen Kararlan, şuyulandırma cetvelleri, vs) ve de krokilerinin temin edilerek evraka eklenmesi,
+3- Dava konusu taşınmazın ilk defa hangi tarihte hangi imar planı kapsamına alındığının ve bu planın kesinleşme tarihinin kuşkuya yer bırakmayacak şekilde belirlenerek ilgili belgelerin temini,
+4- Dava konusu taşınmaza komşu 1304, 1305, 1321, parsel sayılı taşınmazlar ile ayrıca 1230 sayılı parselin tapu kayıtları ve dayanakları olan kadastro tutanakları ile kadastroya uygulanan tapu kayıtları varsa bu kayıtların da temin edilmesi ile bu parsellerin orijinal pafta suretinin celbi,
+5- Hükme dayanak alınan bilirkişi raporunda “G” harfi ile gösterilen alanın imar planı kapsamı içerisinde olup olmadığının araştırılarak, imar planı kapsamındaysa imar durumunun ve imar planının temin edilerek dosya arasına alınması,
+6- 25.11.2010 tarih ve 52 sayılı Belediye Encümen Kararının idari yargı yerinde iptal edilip edilmediğinin araştırılarak, iptal söz konusuysa kesinleşme şerhli ve onaylı ilam örneğinin temin edilmesi bu noksanlıklar tamamlandıktan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 11.07.2014 gününde oybirliğiyle karar verildi.
