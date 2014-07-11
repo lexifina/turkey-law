@@ -1,0 +1,16 @@
+7. Hukuk Dairesi 2014/8115 E. , 2014/16144 K.
+
+"İçtihat Metni"Mahkemesi : Serik 1. Asliye Hukuk Mahkemesi
+(İş Mahkemesi Sıfatıyla)
+Tarihi : 19/02/2014
+Numarası : 2011/475-2014/161
+
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtay'ca incelenmesi davalılar vekilleri tarafından istenilmekle, temyiz isteklerinin süresinde olduğu anlaşılmakla, dosya incelendi, gereği görüşüldü:
+1- Dosyadaki yazılara, hükmün Dairemizce de benimsenmiş bulunan yasal ve hukuksal gerekçeleriyle dayandığı maddi delillere ve özellikle bu delillerin takdirinde bir isabetsizlik görülmemesine göre davalıların aşağıdaki bendin kapsamı dışında kalan temyiz itirazlarının reddine,
+2-Davacı, emekli olmak için iş akdini feshettiğini ileri sürerek, bazı işçilik alacaklarının tahsilini istemiştir.
+Davalı Bakanlık, davacının taşeronlar bünyesinde çalıştığını beyan ederek davanın husumet yönünden reddini talep etmiştir. Diğer davalı, davanın reddini savunmuştur.
+Mahkemece, davanın kısmen kabulüne karar verilmiştir.
+Uyuşmazlık kıdem tazminatına hangi tarihten itibaren faizin işletileceğine ilişkindir.
+4857 sayılı İş Kanununun 120'nci maddesi yollamasıyla, halen yürürlükte olan 1475 sayılı Yasanın 14'üncü maddesinin birinci fıkrasının dördüncü bendinde, işçinin bağlı bulunduğu kurum veya sandıktan yaşlılık, emeklilik veya malullük aylığı yahut toptan ödeme almak amacıyla ayrılması halinde, kıdem tazminatına hak kazanılabileceği hükme bağlanmıştır. O halde anılan hüküm uyarınca, fesih bildiriminde bulunulabilmesi için işçinin bağlı bulunduğu kurum veya sandıktan yaşlılık, emeklilik, malullük ya da toptan ödemeye hak kazanmış olması şarttır. Bundan başka işçinin bağlı bulunduğu kurum ya da sandığa bahsi geçen işlemler için başvurması ve bu yöndeki yazıyı işverene bildirmesi gerekir. Böylece işçinin yaşlılık, emeklilik, mamullük ve toptan ödeme yönlerinden bağlı bulunduğu mevzuata göre hak kazanıp kazanmadığı denetlenmiş olur. Öte yandan işçinin, sosyal güvenlik anlamında bu hakkı kazanmasının ardından, ilgili kurum ya da sandığa başvurmaksızın kıdem tazminatı talebiyle işyerinden ayrılması ve bu yolla hakkın kötüye kullanılmasının önüne geçilmiş olur. İşçi tarafından bağlı bulunduğu kurum ya da sandıktan tahsise ya da tahsis yapılabileceğine dair yazının işverene bildirildiği anda işverenin kıdem tazminatı ödeme yükümü doğar. Faiz başlangıcında da bu tarih esas alınmalıdır.
+Somut olayda davacının emekliliğe ilişkin belgeyi kurumdan alıp işverene ibraz ettiğine dair veya Sosyal Güvenlik Kurumu tarafından davalılara bu yönde bir bildirim yapıldığına dair bir belgeye dosya içerisinde rastlanılamamıştır. Mahkemece yapılacak iş Sosyal Güvenlik Kurumundan veya davacıdan yaşlılık aylığın hak kazandığına dair belgeyi hangi tarihte işverene gönderildiği sorulup açıklığa kavuşturulduktan sonra belgenin işverene verildiği tarih aksi taktirde dava tarihinden itibaren faize hükmedilmesi gerektiği halde yazılı şekilde fesih tarihinden itibaren faize hükmedilmiş olması hatalı olup bozma sebebidir.
+SONUÇ:Temyiz olunan kararın, yukarıda açıklanan nedenlerle BOZULMASINA, peşin alınan temyiz harcının istek halinde davalı O.. Taah. Anonim Şirketi'ne iadesine, 11/07/2014 tarihinde oybirliğiyle karar verildi.
