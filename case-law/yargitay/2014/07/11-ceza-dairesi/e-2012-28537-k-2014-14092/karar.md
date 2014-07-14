@@ -1,0 +1,10 @@
+11. Ceza Dairesi 2012/28537 E. , 2014/14092 K.
+
+"İçtihat Metni"Tebliğname No : 11 - 2010/289177
+MAHKEMESİ : İskenderun 2. Asliye Ceza Mahkemesi
+TARİHİ : 24/03/2010
+NUMARASI : 2009/83 (E) ve 2010/200 (K)
+SUÇ : Resmi belgede sahtecilik
+
+Müşteki B.. Ç..'nin 04/12/2001 tarihinde Ankara'da çalınan ..sayılı plakalı Brodway marka aracının üzerinde .. sayılı plaka takılı halde İs..İlçesi .. Mahallesi .. Caddesi üzerinde trafik ekiplerince durdurulduğu, dosya içerisinde mevcut emniyet fezlekesinde 27/12/2001 tarihinde oto hırsızlığı ve diğer suçlardan Ankara Emniyet Müdürlüğünce Y. Y.., Ş..D.., Me. Ö.., S. U.., Yü. B.., M.Ç.. ve A. Y.. isimli şahısların yakalandıkları, yapılan araştırmada ..plakalı Renault Brodway marka otoyu çaldıklarını ve sahte plaka ve belgelerle sattıklarını beyan ettiklerinin bildirildiği, 10.11.2006 tarihli tutanakla araç değerinin 7.500 TL olduğunun tespit edilmesine karşın sanığın hazırlık beyanında suça konu aracı 4.500 TL ye 3.000 TL.si peşin olmak üzere dosyada bulunan oto satış sözleşmesi ile adresini bilmediği E. D..adlı kişiden aldığını, mahkeme beyanında ise 1.500 TL.sini peşin geri kalanını ise devirden sonra vermek üzere anlaştıklarını belirterek çelişkili beyanlarda bulunduğu ve aracın değeri de dikkate alınarak gerçeğin kuşkuya yer bırakmayacak biçimde belirlenmesi bakımından, sanığın aracı aldığını belirttiği E. D.. usulünce araştırılarak tanık olarak dinlenmesi, emniyet fezlekesine konu hırsızlık dosyası getirtilip incelenerek iddia konusu aracı çalıp sahte plaka ve belgelerle sattıklarını söyenen şahısların beyanlarının alınması hazırlık ve mahkeme beyanları arasındaki çelişki giderildikten sonra tüm deliller birlikte değerlendirilip sanığın hukuki durumunun tayin ve takdiri gerektiği gözetilmeden yazılı şekilde eksik inceleme ile beraatine karar verilmesi,
+Yasaya aykırı, Cumhuriyet savcısının temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 14.07.2014 gününde oybirliği ile karar verildi.
