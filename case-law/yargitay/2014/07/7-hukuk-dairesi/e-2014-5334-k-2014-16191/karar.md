@@ -1,0 +1,11 @@
+(Kapatılan) 7. Hukuk Dairesi 2014/5334 E. , 2014/16191 K.
+
+"İçtihat Metni"
+
+Mahkemesi :İş Mahkemesi
+
+Dava Türü : Alacak
+
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtay'ca incelenmesi davalılar tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşılmakla, dosya incelendi, gereği görüşüldü:
+Dosyadaki yazılara, hükmün Dairemizce de benimsenmiş bulunan yasal ve hukuksal gerekçeleriyle dayanağı maddi delillere ve özellikle davalının yerinde bulunmayan bütün temyiz itirazlarının reddiyle usul ve kanuna uygun olan hükmün 12.11.2012 tarihinde kabul edilen 06.12.2012 tarihli Resmi Gazetede yayınlanarak yürürlüğe giren 6360 sayılı yasa 1.madde 2.fıkrasına göre....Büyükşehir Belediyesinin sınırları il mülki sınırları olduğu, 3.fıkraya göre birinci ve ikinci fıkrada sayılan illere bağlı ilçelerin mülki sınırları içerisinde yer alan köy ve belde belediyelerinin tüzel kişiliği kaldırıldığı, köylerin mahalle olarak, belediyelerin ise belde ismiyle tek mahalle olarak bağlı bulundukları ilçenin belediyesine katıldığı, geçici 1. madde 3.fıkrasına göre 1 inci maddeye göre tüzel kişilikleri kaldırılan belediye ve köylerin personeli, her türlü taşınır ve taşınmaz malları, hak, alacak ve borçları, komisyon kararıyla ilgisine göre bakanlıklara, büyükşehir belediyesi, bağlı kuruluşu veya ilçe belediyesine devredildiği, devir işleminin ilk mahalli idareler genel seçimi itibarıyla uygulamaya konulacağı,....Valiliği 19.03.2014 tarihli yazısından ve geçici 1.maddeden de anlaşılacağı üzere ilk mahalli seçimleri takip eden 30.03.2014 tarihi itibariyle ...’nın tüzel kişiliğinin ortadan kalktığı ve bağlı bulunduğu ilçenin mahallesi haline geldiği, geçici 1.madde 13.fıkraya göre 1 inci maddeye göre tüzel kişiliği kaldırılan belediye ve köylerin mahkemelerde süren davalarında katıldıkları ilçe belediyesinin taraf olacağı, sonuç itibariyle 6360 Sayılı
+Yasa gereği ...’nın köy tüzel kişiliği kaldırılıp davalı ... Belediyesi’ne devredildiğinden sorumluluğun Belediyeye ait olacağı dikkate alındığında infazda tereddüt yaşanmayacağından karar tarihi itibariyle doğru olan hükmün bu ilave gerekçe ile ONANMASINA, aşağıda yazılı temyiz harcının davalılara yükletilmesine, 14.07.2014 gününde oybirliğiyle karar verildi.
