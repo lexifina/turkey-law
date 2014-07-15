@@ -1,0 +1,9 @@
+19. Hukuk Dairesi 2014/11435 E. , 2014/12454 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+- K A R A R -
+
+Uyuşmazlığın şirketler hukukundan kaynaklanmasına (şirket genel kurulu kararının iptali) göre, dosyanın temyiz incelemesi Dairemizin görevi dışındadır.
+
+SONUÇ : Yukarıda açıklanan nedenlerle dosyanın temyiz incelemesini yapmakla görevli Yüksek 11.Hukuk Dairesi Başkanlığına gönderilmesine, 15.07.2014 gününde oybirliğiyle karar verildi.
