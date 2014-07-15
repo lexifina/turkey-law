@@ -1,0 +1,8 @@
+7. Ceza Dairesi 2014/14305 E. , 2014/14634 K.
+
+"İçtihat Metni"Tebliğname No : K.Y.B. - 2014/114065
+
+Emre aykırı davranmaktan B.. Ş.. hakkında yapılan ihbar üzerine karar verme yetkisi bulunmadığından bahisle idari para cezası verilmesine yer olmadığına dair, Niğde Cumhuriyet Başsavcılığının 22/05/2013 tarihli ve 2013/105-309 kabahat sayılı kararına karşı yapılan itirazın kabulüne, Niğde Cumhuriyet Başsavcılığının 22/05/2013 tarihli ve 2013/105-309 sayılı kararının kaldırılmasına ilişkin Niğde 2. Sulh Ceza Mahkemesinin 30/09/2012 tarihli ve 2013/404 değişik iş sayılı kararına yönelik itirazın keza kabulüne dair Niğde 3. Asliye Ceza Mahkemesinin 22/11/2013 tarihli ve 2013/95 değişik iş sayılı kararı aleyhine Yüksek Adalet Bakanlığından verilen 19.03.2014 gün ve 20200 sayılı kanun yararına bozma istemini içeren dava dosyası Yargıtay Cumhuriyet Başsavcılığının 10.04.2014 gün ve KYB. 2014-114065 sayılı ihbarnamesi ile daireye verilmekle okundu.
+Mezkür ihbarnamede;
+Dosya kapsamına göre, maaş haczi talimatını uygulamama biçimindeki eylemin 5326 sayılı Kabahatler Kanunu'nun 32. maddesinde öngörülen kabahati oluşturması karşısında, itirazın reddi yerine, yazılı şekilde karar verilmesinde isabet görülmemiş ve 5271 sayılı Ceza Muhakemesi Kanununun 309. maddesi uyarınca anılan kararın bozulması lüzumu kanun yararına bozmaya atfen ihbar olunmuş bulunmakla Türk Milleti adına gereği görüşülüp düşünüldü;
+Yargıtay Cumhuriyet aşsavcılığı'nın kanun yararına bozma istemine dayanan ihbarname içeriği yerinde görüldüğünden Nigde 3. Asliye Ceza Mahkemesi'nin 22.11.2013 tarih ve 2013/95 değişik iş sayılı kararının 5271 sayılı CMK'nun 309/4-c maddesi uyarınca aleyhe tesir etmemek üzere BOZULMASINA, 15.07.2014 tarihinde oybirliğiyle karar verildi.
