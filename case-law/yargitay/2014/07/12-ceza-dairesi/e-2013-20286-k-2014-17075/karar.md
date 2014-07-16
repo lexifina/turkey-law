@@ -1,0 +1,8 @@
+12. Ceza Dairesi 2013/20286 E. , 2014/17075 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm : TCK'nın 85/1, 62, 50/4-1-a, 52/2-4. maddeleri gereğince mahkumiyet, adli emanette kayıtlı tabanca ve şarjörün iadesi
+
+Taksirle öldürme suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii ve katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü :
+Tezcan Han adlı 18 yaşındaki genci, olaydan kısa süre önce kavga ettiği şahsın akrabalarından oluşan 10 kişi civarındaki ellerinde sopa ve bıçaklar bulunan grubun zarar vermesinden korumak için olay yeri olan pazar yerinden uzaklaştırmak isterken, kendilerine yaklaşan grubu dağıtmak için ruhsatlı resmi tabancası ile havaya birkaç el ateş eden sanık polis memurunun, dağılmayan grubun takibe devam etmesi nedeniyle, ölenle birlikte ekip aracını park ettikleri yere götürmek için ilerdeki dar sokağa girdikleri sırada ölenin gelen gruba doğru gitmek için sanığın elinden kurtulduğu, sanığın ise sağ elinde tabancası olduğu halde sol eliyle onu montundan tuttuğu sırada, olayın telaşıyla elindeki tabancanın tetiğine dokunmasıyla, sol yanında bulunan ölenin sanığın tabancasından çıkan tek kurşunla bitişik atış sonucu vurularak olay yerinde öldüğü olayda, yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafinin, eksik incelemeye, kusura, eylemin hukuka uygunluk kapsamında kaldığına ve ceza miktarına; katılan vekilinin ise, görevsizlik kararı verilmesi gerektiğine, eksik incelemeye ve ceza miktarına ilişkin temyiz itirazlarının reddiyle, hükmün isteme uygun olarak ONANMASINA, 16/07/2014 tarihinde oy birliğiyle karar verildi.
