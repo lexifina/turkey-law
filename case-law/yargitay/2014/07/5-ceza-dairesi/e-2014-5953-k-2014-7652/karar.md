@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2014/5953 E. , 2014/7652 K.
+
+"İçtihat Metni"Uyuşturucu madde ticareti yapma suçundan sanık ... ve arkadaşlarının yapılan yargılanmaları sırasında; Salihli Ağır Ceza Mahkemesiyle ... (...) 12. Ağır (TMK 10. maddesi ile görevli) Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve ... (...) 12. Ağır (TMK 10. maddesi ile görevli) Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ...Ağır Ceza Mahkemesinin 14/11/2013 gün ve 2013/203 E. 2013/323 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 25/07/2014 tarihinde oybirliğiyle karar verildi.
