@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2014/7311 E. , 2014/7665 K.
+
+"İçtihat Metni"Suç işlemek amacıyla örgüt kurma, tefecilik, silahla tehdit ve kişiyi hürriyetinden yoksun kılma suçundan sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; ... 2. Asliye Ceza Mahkemesiyle ... 5. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine... birden fazla Ağır Ceza Mahkemesi bulunmakla ... 2. Asliye Ceza Mahkemesinin görevsizlik kararını itirazen inceleyip kararı kaldıran ... 5. Ağır Ceza Mahkemesinin kararı kesin nitelikte olup ortada çözümü gereken bir uyuşmazlık doğmadığı anlaşılmakla, incelenmeyen dosyanın mahalline iade edilmek üzere Yargıtay C.Başsavcılığına TEVDİİNE, 06/08/2014 tarihinde oybirliğiyle karar verildi.
