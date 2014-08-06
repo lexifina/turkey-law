@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2014/7310 E. , 2014/7666 K.
+
+"İçtihat Metni"Suç işlemek amacıyla örgüt kurma ve uyuşturucu madde ticareti yapmak suçlarından sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında;... 2. Ağır Ceza Mahkemesiyle ... 15. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve ... 15. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen... 2. Ağır Ceza Mahkemesinin 28/04/2014 gün ve 2014/122 E. 2014/100 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 06/08/2014 tarihinde oybirliğiyle karar verildi.
