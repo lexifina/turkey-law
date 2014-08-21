@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2014/5958 E. , 2014/7671 K.
+
+"İçtihat Metni"Görevi kötüye kullanma suçundan sanık... ve suç ortaklarının yapılan yargılanmaları sırasında; ... 3. Sulh Ceza Mahkemesiyle ... 3. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay Cumhuriyet Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve ... 3. Sulh Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 3. Ağır Ceza Mahkemesinin 07/01/2014 gün ve 2013/262 E. 2014/4 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 21/08/2014 tarihinde oybirliğiyle karar verildi.
