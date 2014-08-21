@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2014/5993 E. , 2014/7705 K.
+
+"İçtihat Metni"Kasten yaralama ve hürriyetten yoksun kılma suçlarından sanık ...'ın yapılan yargılanması sırasında; ... 10. Asliye Ceza Mahkemesiyle ... 3. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay Cumhuriyet Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine göre ...'de birden fazla Ağır Ceza Mahkemesi bulunmakla ... 10. Asliye Ceza Mahkemesinin görevsizlik kararını itirazen inceleyip kararı kaldıran ... 3. Ağır Ceza Mahkemesinin kararı kesin nitelikte olup ortada çözümü gereken bir uyuşmazlık doğmadığı anlaşılmakla, incelenmeyen dosyanın mahalline iade edilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 21/08/2014 tarihinde oybirliğiyle karar verildi.
