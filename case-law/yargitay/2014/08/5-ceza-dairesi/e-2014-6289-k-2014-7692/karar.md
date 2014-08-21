@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2014/6289 E. , 2014/7692 K.
+
+"İçtihat Metni"Güveni kötüye kullanmak suçundan sanık ... ve suç ortaklarının yargılanması sırasında; ... 21. Asliye Ceza Mahkemesiyle, ... 4. Ağır Ceza Mahkemesi arasındaki olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay Cumhuriyet Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve ... 4. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 21. Asliye Ceza Mahkemesinin 14/02/2013 gün ve 2009/1140 E. 2013/106 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 21/08/2014 tarihinde oybirliğiyle karar verildi.
