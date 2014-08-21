@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2014/5988 E. , 2014/7706 K.
+
+"İçtihat Metni"İhtiyati tedbir kararına uymama suçundan sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında;...Sulh Ceza Mahkemesiyle...Kadastro Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay Cumhuriyet Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve...Kadastro Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen...Sulh Ceza Mahkemesinin 21/03/2013 gün ve 2012/198 E. 2013/90 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 21/08/2014 tarihinde oybirliğiyle karar verildi.
