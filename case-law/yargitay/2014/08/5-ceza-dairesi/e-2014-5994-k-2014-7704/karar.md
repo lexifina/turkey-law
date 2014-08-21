@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2014/5994 E. , 2014/7704 K.
+
+"İçtihat Metni"Suçu ve suçluyu övme suçundan sanık ...'nin yapılan yargılanması sırasında; ... 5. Ağır (TMK'nın 10. maddesi ile görevli) Ceza Mahkemesiyle ... Sulh Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay Cumhuriyet Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve ... 5. Ağır (TMK'nın 10. maddesi ile görevli) Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... Sulh Ceza Mahkemesinin 27/11/2013 gün ve 2013/85 E. 2013/63 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 21/08/2014 tarihinde oybirliğiyle karar verildi.
