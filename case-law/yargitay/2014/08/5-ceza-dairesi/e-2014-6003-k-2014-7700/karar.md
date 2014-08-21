@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2014/6003 E. , 2014/7700 K.
+
+"İçtihat Metni"Uyuşturucu madde ticareti yapmak suçundan sanık ...'in yapılan yargılanması sırasında; ... ... 13. Sulh Ceza Mahkemesiyle ... ... 10. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay Cumhuriyet Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve ... ... 13. Sulh Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... ... 10. Ağır Ceza Mahkemesinin 11/12/2013 gün ve 2013/101 E. 2013/106 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 21/08/2014 tarihinde oybirliğiyle karar verildi.
