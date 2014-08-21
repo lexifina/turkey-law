@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2014/6008 E. , 2014/7699 K.
+
+"İçtihat Metni"Uyuşturucu madde ticareti yapmak suçundan sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; ... Ağır Ceza Mahkemesiyle ... 23. Ağır Ceza Mahkemesi (TMK'nın 10. maddesiyle görevli) arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay Cumhuriyet Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve ... 23. Ağır Ceza Mahkemesi (TMK'nın 10. maddesiyle görevli) kararındaki gerekçeye göre, yerinde görülmeyen Silivri Ağır Ceza Mahkemesinin 02/10/2013 gün ve 2013/237 E. 2013/149 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 21/08/2014 tarihinde oybirliğiyle karar verildi.
