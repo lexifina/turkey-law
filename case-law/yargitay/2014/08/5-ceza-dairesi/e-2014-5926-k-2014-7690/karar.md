@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2014/5926 E. , 2014/7690 K.
+
+"İçtihat Metni"Suç işlemek amacıyla kurulan örgüte üye olmak ve hürriyetten yoksun kılma suçlarından sanıklar ... ve ...'ın yargılaması sırasında; ... 2. Çocuk Mahkemesiyle, ... Çocuk Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay Cumhuriyet Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve ... 2. Çocuk Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... Çocuk Ağır Ceza Mahkemesinin 09/02/2011 gün ve 2011/49 E. 2011/45 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 21/08/2014 tarihinde oybirliğiyle karar verildi.
