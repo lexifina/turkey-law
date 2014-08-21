@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2014/5946 E. , 2014/7683 K.
+
+"İçtihat Metni"Kasten yaralama suçundan sanık ... Turan Kazak'ın yargılanması sırasında; ... 17. Asliye Ceza Mahkemesiyle, ... 17. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay Cumhuriyet Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve ... 17. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 17. Ağır Ceza Mahkemesinin 27/01/2014 gün ve 2014/33 E. 2014/15 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 21/08/2014 tarihinde oybirliğiyle karar verildi.
