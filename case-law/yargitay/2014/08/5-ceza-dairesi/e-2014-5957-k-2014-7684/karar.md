@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2014/5957 E. , 2014/7684 K.
+
+"İçtihat Metni"Sahtecilik suçundan sanık ...'nin yapılan yargılanması sırasında; ... 5. Asliye Ceza Mahkemesiyle ... 9. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay Cumhuriyet Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve ... 5. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 9. Asliye Ceza Mahkemesinin 09/12/2013 gün ve 2013/815 E. 2013/967 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 21/08/2014 tarihinde oybirliğiyle karar verildi.
