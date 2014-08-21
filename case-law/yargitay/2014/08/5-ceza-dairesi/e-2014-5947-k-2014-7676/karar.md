@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2014/5947 E. , 2014/7676 K.
+
+"İçtihat Metni"İhtiyati tedbir kararına uymama suçundan sanık ...'ın yargılanması sırasında; ... 4. Sulh Ceza Mahkemesiyle ... 11. Asliye Ticaret Mahkemesi arasındaki olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay Cumhuriyet Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve ... 11. Asliye Ticaret Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 4. Sulh Ceza Mahkemesinin 20/06/2012 gün ve 2012/315 E. 2012/498 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 21/08/2014 tarihinde oybirliğiyle karar verildi.
