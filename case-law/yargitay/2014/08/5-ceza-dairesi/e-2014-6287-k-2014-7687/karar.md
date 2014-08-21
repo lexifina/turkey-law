@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2014/6287 E. , 2014/7687 K.
+
+"İçtihat Metni"Hizmet nedeniyle güveni kötüye kulanmak suçundan sanıklar ... ve ...'ın yargılanması sırasında;... 2. Asliye Ceza Mahkemesiyle... 2. Ağır Ceza Mahkemesi arasındaki olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay Cumhuriyet Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve... 2. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen... 2. Ağır Ceza Mahkemesinin 23/01/2014 gün ve 2014/13 E. 2014/6 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 21/08/2014 tarihinde oybirliğiyle karar verildi.
