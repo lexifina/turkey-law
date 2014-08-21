@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2014/5998 E. , 2014/7702 K.
+
+"İçtihat Metni"6136 sayılı Kanuna muhalefet suçundan sanık ...'nın yapılan yargılanması sırasında; ... 12. Asliye Ceza Mahkemesiyle ... Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay Cumhuriyet Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve ... Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 12. Asliye Ceza Mahkemesinin 03/08/2013 gün ve 2013/415 E. 2013/12 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 21/08/2014 tarihinde oybirliğiyle karar verildi.
