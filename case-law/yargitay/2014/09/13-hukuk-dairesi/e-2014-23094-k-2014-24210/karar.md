@@ -1,0 +1,9 @@
+13. Hukuk Dairesi 2014/23094 E. , 2014/24210 K.
+
+"İçtihat Metni"
+... vekili avukat ... ile ... vekili avukat ... aralarındaki dava hakkında Batman 3. Asliye Hukuk Mahkemesinden verilen 30/01/2014 gün ve 2013/250-2014/67 sayılı hükmün davalı avukatınca temyiz edilmesi üzerine dosya incelendi, gereği konuşuldu.
+K A R A R
+Adalet Bakanlığı Bilgi İşlem Dairesi Başkanlığının 30/12/2013 tarih ve 9919 sayılı yazıları ile; dosyadaki tüm belgelerin taranarak sisteme aktarılması,dosyanın elektronik ortamda Yargıtay'a gönderilmesinin sağlanması, fiziki dosyanın ise gönderilmemesi gerektiği belirtilmiştir.
+Elektronik olarak dairemize gönderilen temyize konu edilen dava dosyasının UYAP ortamında incelenmesinde; dairemizin geri çevirme kararına rağmen dava dosyasında bulunan belgelerin usulüne uygun olarak elektronik ortama aktarılmadığı 18.4.2014 tarihinde dosyaya eklenecek evrak olarak 118, 173 ve 68 sayfalık belgenin evrakın türüne göre ayrımı yapılmaksızın elektronik ortama aktarılmadığı anlaşılmıştır.
+Sağlıklı bir temyiz incelemesi yapılabilmesi dosyada bulunan tüm dilekçe ve evrakların mahkemece UYAP'a taranması ve UYAP ekranına aktarılması suretiyle mümkündür. Temyize konu dosyada bulunan evrakların elektronik ortamda bulunmaması ve evrakın türüne uygun taranmaması halinde temyiz incelemesinin yapılması olanaklı değildir. Bu bağlamda, mahkemece elektronik ortama aktarılan dava dosyasının kontrolünün yapılarak UYAP'taki evrak kayıt ekranları kullanılarak dosyada bulunan evrakların türüne uygun olarak (örneğin dava dilekçesinin dava dilekçesi,cevap dilekçesinin cevap dilekçesi,delil listesinin delil listesi olarak) kaydedilmesi ve tekrar temyiz incelemesi için dairemize gönderilmesi bakımından dosyanın ikinci kez mahalline geri çevrilmesi gerekmiştir.
+SONUÇ:Yukarıda açıklanan nedenle, dosyanın mahalline GERİ ÇEVRİLMESİNE, 01.09.2014 gününde oybirliğiyle karar verildi.
