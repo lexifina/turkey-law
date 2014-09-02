@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2014/6338 E. , 2014/7765 K.
+
+"İçtihat Metni"Sahtecilik suçundan sanık ...'un yapılan yargılanması sırasında; ... 21. Asliye Ceza Mahkemesiyle ... 7. Ağır Ceza Mahkemesi arasındaki olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay Cumhuriyet Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine, CMK'nın 225/1. maddesine ve ... 7. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 21. Asliye Ceza Mahkemesinin 03/01/2013 gün ve 2013/17 E. 2013/2 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 02/09/2014 tarihinde oybirliğiyle karar verildi.
