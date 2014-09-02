@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2014/6313 E. , 2014/7788 K.
+
+"İçtihat Metni"Kişilerin huzur ve sükununu bozma, tehdit ve mala zarar verme suçlarından sanık ...ve suç ortaklarının yapılan yargılanmaları sırasında; ... 10. Asliye Ceza Mahkemesiyle ... 2. Ağır Ceza Mahkemesi arasındaki olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay Cumhuriyet Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine ve iddianamede olayın anlatılış biçimine göre, yerinde görülmeyen ... 10. Asliye Ceza Mahkemesinin 28/11/2013 gün ve 2012/765 E. 2013/818 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 02/09/2014 tarihinde oybirliğiyle karar verildi.
