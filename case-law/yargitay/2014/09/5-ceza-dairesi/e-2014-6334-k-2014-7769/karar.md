@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2014/6334 E. , 2014/7769 K.
+
+"İçtihat Metni"Trafik idari para cezasına itiraz edilmesi üzerine yapılan yargılama sırasında; ... 10. Sulh Ceza Mahkemesiyle ... 2. Sulh Ceza Mahkemesi ve ... 3. Sulh Ceza Mahkemesi arasındaki olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay Cumhuriyet Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, idari para cezasına konu olayın niteliğine ve ... 3. Sulh Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 10. Sulh Ceza Mahkemesinin 01/10/2012 gün ve 2012/1523 Değişik İş sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 02/09/2014 tarihinde oybirliğiyle karar verildi.
