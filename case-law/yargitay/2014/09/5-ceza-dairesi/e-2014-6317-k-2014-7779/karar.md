@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2014/6317 E. , 2014/7779 K.
+
+"İçtihat Metni"Dernekler Kanununa muhalefet suçundan sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında;... Asliye Ceza Mahkemesiyle ... 9. Ağır Ceza Mahkemesi (TMK'nın 10. maddesi ile görevli) arasındaki olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay Cumhuriyet Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve ... 9. Ağır Ceza Mahkemesi (TMK'nın 10. maddesi ile görevli) kararındaki gerekçeye göre, yerinde görülmeyen... Asliye Ceza Mahkemesinin 17/09/2013 gün ve 2011/72 E. 2013/477 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 02/09/2014 tarihinde oybirliğiyle karar verildi.
