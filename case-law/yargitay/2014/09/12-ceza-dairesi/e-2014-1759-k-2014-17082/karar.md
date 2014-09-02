@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2014/1759 E. , 2014/17082 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Dava : Koruma tedbirleri nedeniyle tazminat
+Hüküm : Davanın kısmen kabulüyle 2.357,91 TL maddi, 2.000 TL manevi tazminatın davalı Hazineden alınarak davacıya verilmesi
+
+Davacının maddi ve manevi tazminat talebinin kısmen kabulüne ilişkin hüküm davalı vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Tazminat davasının dayanağını oluşturan Uşak 2.Ağır Ceza Mahkemesinin 2009/422-2011/126 karar sayılı ceza dosyasının incelenmesinden, sanığın ( davacının ) adam öldürmeye azmettirme suçundan tutuklu kaldığı ve yargılama sonunda beraatine hükmedildiği, hükmün temyiz incelemesi sonucunda 07.06.2012 tarihinde kesinleştiği, davanın haksız işlem tarihi itibariyle yürürlükte bulunan CMK'nın 142/1. maddesinde öngörülen 1 yıllık süre içinde yetkili ve görevli mahkemeye açıldığı ve kanunda öngörülen yasal şartların oluştuğu anlaşılmış, asgari ücret üzerinden maddi tazminata hükmedilmiş olması karşısında, hesaplamada hafta sonu, dini ve milli bayram tatilleri nedeniyle indirim yapılamayacağının dikkate alınmaması ve nesnel bir ölçüt olmamakla birlikte, hükmedilecek manevi tazminatın davacının sosyal ve ekonomik durumu, üzerine atılı suçun niteliği, tutuklanmasına neden olan olayın cereyan tarzı, tutuklu kaldığı süre ve benzeri hususlar da gözetilmek suretiyle, hak ve nasafet kurallarına uygun makul bir miktar olarak tayin ve tespiti gerekirken, davacı lehine bu ölçütlere uymayacak miktarda az manevi tazminata hükmolunması; temyiz edenin sıfatına göre bozma nedeni yapılmamıştır.
+Yapılan incelemeye, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, davalı vekilinin tazminat miktarına, vekalet ücretine ilişkin temyiz itirazlarının reddiyle, hükmün istem gibi ONANMASINA, 02/09/2014 tarihinde oybirliğiyle karar verildi.
