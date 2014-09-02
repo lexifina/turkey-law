@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2014/6316 E. , 2014/7725 K.
+
+"İçtihat Metni"Kasten yaralama, mala zarar verme ve tehdit suçlarından sanık ... ve suç ortaklarının yargılanması sırasında; ... ... 16. Asliye Ceza Mahkemesiyle, ... ... 10. Ağır Ceza Mahkemesi arasındaki olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay Cumhuriyet Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve ... ... 16. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... ... 10. Ağır Ceza Mahkemesinin 31/12/2013 gün ve 2013/450 Esas, 2013/128 Karar sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 02/09/2014 tarihinde oybirliğiyle karar verildi.
