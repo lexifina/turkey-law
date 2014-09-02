@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2014/6309 E. , 2014/7720 K.
+
+"İçtihat Metni"Kasten yaralama, genel güvenliği kasten tehlikeye sokma ve mala zarar verme suçlarından sanık ...'in yapılan yargılanması sırasında; ... 10. Asliye Ceza Mahkemesiyle ... 17. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve ... 10. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 17. Ağır Ceza Mahkemesinin 15/01/2014 gün ve 2014/19 E. 2014/7 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 02/092014 tarihinde oybirliğiyle karar verildi.
