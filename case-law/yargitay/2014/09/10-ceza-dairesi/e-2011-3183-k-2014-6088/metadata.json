@@ -1,0 +1,15 @@
+{
+  "court": "Yargıtay",
+  "chamber": "10. Ceza Dairesi",
+  "chamber_as_listed": "10. Ceza Dairesi",
+  "esas_no": "2011/3183",
+  "karar_no": "2014/6088",
+  "decision_date": "2014-09-02",
+  "source_system": "Yargıtay Karar Arama",
+  "source_url": "https://karararama.yargitay.gov.tr/getDokuman?id=101457300",
+  "source_id": "101457300",
+  "source_sha256": "5a78dd893c8e0beee4a45fcf2e55b40d37431fcf6a9f8a3c2dc91daaca503340",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row yargitay:101457300)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published by the Yargıtay (names replaced by \"...\")"
+}
