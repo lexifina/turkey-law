@@ -1,0 +1,7 @@
+22. Hukuk Dairesi 2014/17962 E. , 2014/22658 K.
+
+"İçtihat Metni"MAHKEMESİ : Bakırköy 8. İş Mahkemesi
+TARİHİ : 13/02/2013
+NUMARASI : 2009/536-2013/110
+
+Bir kısım işçilik alacaklarının ödetilmesi istemi ile açılan davada mahkemece davanın kısmen kabulüne ilişkin verilen karar davalı vekili tarafından temyiz edilmiş ise de, davalı vekili 12.03.2014 tarihli dilekçesi ile temyiz isteminden feragat etmiş olup, dosyada mevcut vekaletnamesinde temyizden feragate yetkisinin bulunduğu anlaşıldığından 6100 sayılı Hukuk Muhakemeleri Kanunu'nun geçici 3. maddesi uyarınca uygulanmasına devam olunan mülga 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu'nun 432/4. maddesi uyarınca davalı vekilinin temyiz isteminin REDDİNE, nispi temyiz harcının istek halinde ilgiliye iadesine, 02/09/2014 günü oybirliği ile karar verildi.
