@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2014/6335 E. , 2014/7768 K.
+
+"İçtihat Metni"Hakaret, tehdit ve kasten yaralama suçlarından sanıklar ... 'un yapılan yargılanmaları sırasında; Kuşadası 1. Asliye Ceza Mahkemesiyle... 2. Ağır Ceza Mahkemesi arasındaki olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay Cumhuriyet Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine göre,...'de birden fazla Ağır Ceza Mahkemesi bulunmakla Kuşadası 1. Asliye Ceza Mahkemesinin görevsizlik kararını itirazen inceleyip kararı kaldıran... 2. Ağır Ceza Mahkemesinin kararı kesin nitelikte olup ortada çözümü gereken bir uyuşmazlık doğmadığı anlaşılmakla, incelenmeyen dosyanın mahalline iade edilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 02/09/2014 tarihinde oybirliğiyle karar verildi.
