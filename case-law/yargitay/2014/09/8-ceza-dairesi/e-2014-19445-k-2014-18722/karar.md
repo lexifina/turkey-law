@@ -1,0 +1,7 @@
+8. Ceza Dairesi 2014/19445 E. , 2014/18722 K.
+
+"İçtihat Metni"
+Parada sahtecilik suçundan sanık ... hakkında 16.11.2009 tarihli verilen hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanmasına ve 5237 sayılı TCK.nun 197/1. madde ve fıkrası uyarınca verilen temyiz isteminin reddine dair;... 2. Ağır Ceza Mahkemesinin 30.04.2014 gün, 2013/284 - 2014/23 ek karar sayılı hükmün süresi içinde Yargıtay'ca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı C.Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+
+Gereği görüşülüp düşünüldü:
+Sanığa 03.03.2014 tarihinde usulüne uygun olarak tebliğ edilen hükmü, 5320 sayılı Yasanın 8/1 maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 310. maddesinde belirlenen bir haftalık süre geçtikten sonra 21.04.2014 tarihinde temyiz etmesi nedeniyle 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken CMUK.nun 315. maddesi yerine, henüz yürürlüğe girmeyen 5721 sayılı CMK.nun 296/1. maddesi uyarınca temyiz talebinin reddine karar verilmesi yasaya aykırı ise de, yeniden yargılama yapılmasını gerektirmeyen bu hususta CMUK.nun 322. maddesinin verdiği yetkiye dayanılarak 30.04.2014 günlü temyiz talebinin reddine ilişkin kararda yazılı "CMK.nun 296" ibaresi çıkarılıp yerine, "1412 sayılı CMUK.nun 315" yazılmak suretiyle temyiz talebinin reddine ilişkin kararın (DÜZELTİLEREK ONANMASINA), 03.09.2014 gününde oybirliğiyle karar verildi.
