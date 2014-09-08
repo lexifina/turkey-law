@@ -1,0 +1,7 @@
+15. Ceza Dairesi 2014/12555 E. , 2014/14022 K.
+
+"İçtihat Metni"Dolandırıcılık suçundan sanık ...'ın TCK'nın 158/1-b, 52/2 maddeleri gereğince 3 yıl hapis ve 5.000 TL adli para cezası ile cezalandırılmasına, dair Edirne 1. Ağır Ceza Mahkemesinin 15/11/2011 tarih ve 2011/-56 esas, 2011/159 karar sayı ile verilen kararına karşı, Yargıtay Cumhuriyet Başsavcılığının 28/06/2013 gün ve 2012/21647 sayılı tebliğnamesiyle onanması istemi üzerine, Dairemizin 28/04/2014 gün ve 2013/19429 esas, 2014/8089 karar sayılı ilamıyla bozulmasına karar verilmiş olup,
+Yargıtay C. Başsavcılığınca 22/05/2014 tarih ve 2012/21647 sayılı itirazname ile,itiraz yoluna gidilmiştir.
+6352 sayılı Yargı Hizmetlerinin Etkinleştirilmesi Amacıyla Bazı Kanunlarda Değişiklik Yapılmasına ve Basın Yoluyla İşlenen Suçlara İlişkin Dava ve Cezaların Ertelenmesi Hakkında Kanunun yürürlüğe girmesi üzerine anılan kanunun 99. maddesiyle değişik 5271 sayılı CMK'nın 308.maddesi uyarınca Yargıtay Cumhuriyet Başsavcılığından yapılan itiraz üzerine incelenerek gereği düşünüldü.
+Yargıtay Cumhuriyet Başsavcılığının itiraz dilekçesinde ileri sürülen düşünce yerinde görülmediğinden REDDİNE,
+Dairemizin 28.04.2014 gün ve 2013/19429 esas 2014/8089 sayılı kararının KALDIRILMASINA YER OLMADIĞINA, itirazın incelenmesi için dosyanın Yargıtay Ceza Genel Kurul Başkanlığına sunulmak üzere Yargıtay C. Başsavcılığına GÖNDERİLMESİNE, 08/09/2014 tarihinde oy birliğiyle karar verildi.
