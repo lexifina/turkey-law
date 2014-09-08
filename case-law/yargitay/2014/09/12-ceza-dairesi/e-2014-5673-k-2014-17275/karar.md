@@ -1,0 +1,8 @@
+12. Ceza Dairesi 2014/5673 E. , 2014/17275 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : 2863 sayılı Kanuna aykırılık
+Hüküm : Hükmün açıklanmasının geriye bırakılması kararına konu dosyada, suça konu eşyaların müsaderesine ilişkin sonradan verilen ek karar
+
+2863 sayılı Kanuna aykırılık suçundan sanıklar hakkında verilen 02.02.2012 tarihli hükmün açıklanmasının geri bırakılmasına ilişkin karara, sanıklar müdafii ve katılan vekilinin itirazı ile Bafra Ağır Ceza Mahkemesi'nin itirazı reddetmesi üzerine, anılan kararın 23.05.2012 tarihinde kesinleşmesinden sonra, suça konu eşyaların müsaderesi hakkında dosya üzerinde yapılan inceleme sonucu verilen 03.06.2013 tarih, 2011/88 Esas, 2012/53 Karar sayılı ek karar, sanıklar müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+5271 sayılı CMK'nın 231/12. maddesi uyarınca, hükmün açıklanmasının geri bırakılması kararlarına karşı itiraz yasa yolu açık olup, kararın temyizi mümkün bulunmadığından ve bu kararla birlikte veya hükmün açıklanmasının geriye bırakılması kararına konu dosyada sonradan ek kararla verilen suça konu eşyaların müsaderesine dair kararın yasa yolu yönünden asıl hükme tabi bulunduğu anlaşılmakla; 5271 sayılı CMK'nın 264. maddesi uyarınca kabul edilebilir bir başvuruda mercide yanılmanın başvuranın hakkını ortadan kaldırmayacağı nazara alınarak, sanık müdafinin temyiz isteminin, itiraz mahiyetinde değerlendirilmesi suretiyle aynı Kanunun 264/2. maddesi uyarınca gereği merciince yapılmak üzere dosyanın incelenmeksizin mahkemesine iadesinin temini için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 08.09.2014 tarihinde oybirliğiyle karar verildi.
