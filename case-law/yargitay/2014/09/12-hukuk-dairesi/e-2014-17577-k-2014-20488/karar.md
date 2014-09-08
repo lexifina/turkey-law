@@ -1,0 +1,11 @@
+12. Hukuk Dairesi 2014/17577 E. , 2014/20488 K.
+
+"İçtihat Metni"MAHKEMESİ : İstanbul 17. İcra Hukuk Mahkemesi
+TARİHİ : 09/03/2012
+NUMARASI : 2009/1702-2012/279
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki alacaklı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ...... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+İİK.'nun 134/2. maddesi uyarınca; “İhalenin feshini, Borçlar Kanunu'nun 226. maddesinde yazılı sebepler de dahil olmak üzere yalnız satış isteyen alacaklı, borçlu, tapu sicilindeki ilgililer ve pey sürmek suretiyle ihaleye iştirak edenler yurt içinde bir adres göstermek koşuluyla icra mahkemesinden şikayet yolu ile ihale tarihinden itibaren yedi gün içinde isteyebilirler.” Aynı maddenin 7. fıkrasına göre ise; “Satış ilanı tebliğ edilmemiş veya satılan malın esaslı vasıflarındaki hataya veya ihalede fesada bilahare vakıf olunmuşsa şikayet müddeti ıttıla tarihinden başlar. Şu kadar ki, bu müddet ihaleden itibaren bir seneyi geçemez.”
+Somut olayda, taşınmazın ihalesinin 02.10.2009 tarihinde yapıldığı, şikayetçi haciz alacaklısı banka vekiline satış ilanının 10.08.2009 tarihinde tebliğ edildiği, ihalenin feshine yönelik şikayetin ise İİK'nun 134/2. maddesinde öngörülen yasal 7 günlük süreden sonra 06.11.2009 tarihinde yapıldığı anlaşılmaktadır. Öte yandan, ihalenin feshi istemine ilişkin şikayet dilekçesinde, satış ilanının usulsüz tebliğ edildiği yönünde bir iddianın bulunmadığı, ayrıca, fesat olgusuna ya da satılan taşınmazın esaslı niteliklerindeki hata nedenine dayanılmadığı görülmekte olup; bu haliyle İİK.'nun 134/7. maddesinde öngörülen sürenin burada uygulanması da mümkün değildir.
+Hal böyle olunca, mahkemece, ihalenin feshi isteminin süre aşımı sebebiyle reddine karar verilmesi gerekirken yazılı gerekçe ile kabulü yönünde hüküm tesisi isabetsizdir.
+SONUÇ : Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 08/09/2014 gününde oybirliğiyle karar verildi.
