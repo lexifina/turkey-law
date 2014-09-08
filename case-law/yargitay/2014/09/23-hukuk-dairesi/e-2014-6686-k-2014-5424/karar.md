@@ -1,0 +1,12 @@
+23. Hukuk Dairesi 2014/6686 E. , 2014/5424 K.
+
+"İçtihat Metni"MAHKEMESİ : Ankara(Kapatılan) 14. Asliye Ticaret Mahkemesi
+TARİHİ : 21/03/2013
+NUMARASI : 2012/76-2013/74
+
+-KARAR-
+Dairemizin 21.10.2013 tarihli geri çevirme kararının gereği kısmen yerine getirilmememiştir. Mahkemece, geri çevirme kararı gereği, davalı şirketin ticaret sicil kaydı istenip, temsile yetkili kişisinin M.. Ç.. olduğu belirlenmiş ise de, gerekçeli karar, Av.K.. C... tarafından sunulan temyiz dilekçesi ve geri çevirme kararı, davalı şirket yerine, muhatap olarak " temsilci Davalı ....... Eml.Mad.İnş.Elek.Nak.San.Tic.A.Ş. Temsilci Mürsel Çelik" ibaresi yazılmak suretiyle, temsilci M.. Ç.. adresine tebliğ edilmekle yetinilip, dosya iade edilmiştir.
+7201 sayılı Tebligat Kanunu'nun 12/1. maddesinde, ''Hükmi şahıslara tebliğ, salahiyetli mümesillerine, bunlar birden ziyade ise, yalnız birine yapılır.'' ve 13. maddesinde de, ''Hükmi şahıslar namına kendine tebliğ yapılacak kimseler herhangi bir sebeple mutad iş saatlerinde işyerinde bulunmadıkları veya o sırada evrakı bizzat alamıyacak bir halde oldukları takdirde tebliğ, orada hazır bulunan memur ve müstahdemlerinden birine yapılır'' hükümlerine yer verilmiştir.
+Bu durumda mahkemece, gerekçeli karar, Av.K..C... tarafından sunulan temyiz dilekçesi ve geri çevirme kararı davalı şirketin Ticaret Sicil Memurluğu'nca bildirilen adresine davalı şirket adına tebliğe çıkarılarak, Tebligat Kanunu'nun 12 ve 13. maddeleri ile Tebligat Kanunu'nun uygulanmasına Dair Yönetmeliğin 20 ve 21. maddeleri uyarınca şirket temsilcisine ya da koşulları oluştuğunda memur veya müstahdemlerinden birine şirket adına tebliğ edilmesiyle işlemeye başlayan temyiz süresinin beklenmesi,hükmün şirketi temsile yetkili kişi tarafından temyizi halinde temyiz dilekçesinin eklenmesi, temyiz etmemesi halinde temyize muvafakat edip etmediği hususunda temyiz süresi içinde imzalı yazılı dilekçe vermesi halinde usulüne uygun kimlik tespiti de yapılarak, bu hususun bir tutanak ile belirlenmesi, temyiz dilekçesinin ya da temyiz dilekçesini benimsediğini yazılı olarak beyan etmesi halinde bu dilekçesinin davacı vekiline tebliği ile temyize cevap süresi beklendikten sonra temyiz incelemesi yapılmak üzere Dairemize gönderilmesi,
+İçin dosyanın yerel mahkemesine ikinci kez geri çevrilmesi gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, dosyanın yerel mahkemesine İKİNCİ KEZ GERİ ÇEVRİLMESİNE, 08.09.2014 tarihinde oybirliğiyle karar verildi.
