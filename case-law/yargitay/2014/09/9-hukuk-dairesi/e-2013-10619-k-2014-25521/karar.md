@@ -1,0 +1,28 @@
+9. Hukuk Dairesi 2013/10619 E. , 2014/25521 K.
+
+"İçtihat Metni"MAHKEMESİ : İZMİR 6. İŞ MAHKEMESİ
+TARİHİ : 17/09/2012
+NUMARASI : 2012/25-2012/449
+
+DAVA :Davacı, ücret farkı, ilave tediye ücreti farkı, ikramiye farkı, iş güçlüğü tazminatı farkı, bakım tazminatı farkı, fazla mesai ücreti farkı alacaklarının ödetilmesine karar verilmesini istemiştir.
+Yerel mahkeme, isteğin reddine karar vermiştir.
+Hüküm süresi içinde davacı avukatı tarafından temyiz edilmiş olmakla, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten sonra dosya incelendi, gereği konuşulup düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+A) Davacı İsteminin Özeti:
+Davacı vekili dava dilekçesinde özetle; müvekkilinin davalıya ait işyerinde teknisyen olarak çalıştığını, 15.06.2004 tarihine kadar 31 TL/gün ücret üzerinden çalışmakta iken oluru alınmaksızın İş Yasası’nın 62, 22. md.'si, TİSGLK. nun 6/2 md.'sine aykırı olarak 24,44 TL'sına düşürüldüğünü, sonraki TİS zamlarının eksik ücret üzerinden uygulanan, dolayısıyla ücret ve ücrete bağlı ilave tediye, ikramiye, iş güçlüğü tazminatı, bakım tazminatı ve fazla çalışma ücretlerinin eksik ödendiğini iddia ederek ücret farkı, ilave tediye ücreti farkı, ikramiye farkı, iş güçlüğü tazminatı farkı, bakım tazminatı farkı, fazla mesai ücreti farkı alacaklarının hüküm altına alınmasını talep etmiştir.
+B) Davalı Cevabının Özeti:
+Davalı vekili cevap dilekçesinde özetle; İçlerinde davacının da bulunduğu bir grup işçinin sınavla kayıp kaçak taramaları, kaçak ihbarlarının değerlendirilmesi, abone bilgi kütüklerinin incelenmesi endeks okuma, açma, sayaç sökme - takma işlerini üstlenen yüklenicilerin denetlenmesi işinde geçici işçi kadrosu ile işe alındığını, TEDAŞ Genel Müdürlüğü'nün 28.08.2007 tarihli yazıları uyarınca sürekli işçi kadrolarına geçirildiğini, davacının T..-İ..Sendikası üyesi olduğunu, TEDAŞ Genel Müdürlüğü ile üyesi T..-İ.. Sendikası arasında 31.05.2004 tarihli bir protokol yapıldığını, bu protokol uyarınca davacının ücretinin sözleşmede öngörülen görev tanımının karşılığı 31 TL'den 24,44 TL'ye çekildiğini ve TİS'ne uygun olarak ücret ve ücrete bağlı alacaklarının ödendiğini, muvafakati alınmaksızın ve TİS' ne aykırı olarak ücretinin düşürülmesinin söz konusu olmadığını, zira TİS gereği temel ücret dışında öngörülen sosyal yardım ve ek ödemelerin ilavesi ile davacının giydirilmiş ücretlerinde herhangi bir düşme olmadığını, davanın reddi gerektiğini, kaldı ki bir kısım talep ve dava konusu yapılan alacakların zamanaşımına uğradığını savunarak davanın reddini talep etmiştir.
+C) Yerel Mahkeme Kararının Özeti:
+Mahkemece, davanın reddine karar verilmiştir.
+D) Temyiz:
+Kararı davacı yasal süresi içerisinde temyiz etmiştir.
+E) Gerekçe:
+Davacı işçi davalı işverenlik nezdinde hizmet ilişkisi çerçevesinde çalışmaya başladığını, daha sonra sendikaya üye olduğunu, TİS’nden yararlanmaya başlaması ile birlikte iş sözleşmesinde kararlaştırılan ücret miktarının düşürüldüğünü iddia ederek ücret farkından kaynaklı işçilik alacaklarını taleplerinde bulunmaktadır.
+Dava tarihinde yürürlükte bulunan 2822 sayılı TİSGLK’un 6. Maddesinde, “Toplu iş sözleşmesinde aksi belirtilmedikçe hizmet akitleri toplu iş sözleşmesine aykırı olamaz. Hizmet akitlerinin toplu iş sözleşmesine aykırı hükümlerinin yerini toplu iş sözleşmesindeki hükümler alır. Hizmet akdinde düzenlenmeyen hususlarda toplu iş sözleşmesindeki hükümler uygulanır. Toplu iş sözleşmesinde hizmet akitlerine aykırı hükümlerin bulunması halinde hizmet akdinin işçi lehindeki hükümleri geçerlidir…” düzenlemesi yer almaktadır.
+Yukarıdaki hüküm “işçi lehine şart ilkesi” olarak adlandırılan kuralın Türk İş Hukukundaki pozitif yansımasını oluşturmaktadır. Söz konusu hüküm gereğince normlar hiyerarşisinde iş sözleşmesine nazaran daha üstte bulunan toplu iş sözleşmeleri hükümleri yerine iş sözleşmeleri hükümleri ancak işçi lehine olmak koşuluyla uygulanma kabiliyetine sahiptir. Bir başka ifadeyle iş sözleşmesi ile toplu iş sözleşmesi karşı karşıya geldiğinde yani aynı konuda iş sözleşmesi ile toplu iş sözleşmesinde farklı düzenlemeler yer aldığında iş sözleşmesi hükmü daha işçi lehine olmak koşuluyla somut olaya tatbik edilebilir.
+Somut olaya dönüldüğünde davacının iş sözleşmesi ile kararlaştırılan temel ücretinin düşürüldüğü anlaşılmaktadır. Bu ücretin düşürülmesi işlemi 4857 sayılı İş Kanunu'nun 22. maddesine göre değil toplu iş sözleşmesi ile yapılmıştır. Nitekim İş Kanunu’nun 22. maddesindeki prosedüre uyulup işçinin yazılı rızasının alındığı da iddia ve ispat edilmiş değildir. Öte taraftan TİS’lerle belirlenen ücretlerin ödendiği savunulmuş ise de öncelikle dosyada yer alan TİS’lerde davacının ücretine ilişkin doğrudan bir düzenleme ve cetvele rastlanılmamıştır. Sadece TİS’in 72. Maddesinde sözleşme anlamında asgari ücret tanımlanmış ve sözleşmenin eki niteliğindeki cetvellere göre belirleneceği ifade edilmiştir.
+İşveren tarafından toplu iş sözleşmelerinin uygulanması neticesinde iş sözleşmesinde kararlaştırılan ücretin davacının sendikaya üyeliği ve TİS'nden yararlanmaya başlanması üzerine düşürülmesi 2822 sayılı TİSGLK’nın 6. maddesi uyarınca işçi lehine şart ilkesinin ihlali niteliğinde olup, kanuna aykırıdır. Mahkemece davalının zamanaşımı savunması nazara alınarak hesap dönemine ilişkin tüm ücret bordroları dosyaya getirtilmek suretiyle gerekirse bilirkişiden ek rapor alınmak suretiyle davacının ücret farkından kaynaklı taleplerine ilişkin yeniden bir karar verilmelidir.
+F) Sonuç:
+Temyiz olunan kararın, yukarıda yazılı sebepten dolayı BOZULMASINA, peşin alınan temyiz harcının istek halinde ilgiliye iadesine 08.09.2014 tarihinde oybirliğiyle karar verildi.
