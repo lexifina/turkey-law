@@ -1,0 +1,11 @@
+5. Hukuk Dairesi 2014/6694 E. , 2014/20143 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tapu kaydının mahkeme kararı ile iptal edilmesi nedeniyle uğranılan zararın 4721 sayılı TMK’nun 1007. maddesi uyarınca tazmini davasından dolayı yapılan yargılama sonunda: Davanın reddine dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca incelenmesi, davacı vekilince verilen dilekçe ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+- K A R A R -
+Dava, tapu kaydının mahkeme kararı ile iptal edilmesi nedeniyle uğranılan zararın 4721 sayılı TMK’nun 1007. maddesi uyarınca tazmini istemine ilişkindir.
+Mahkemece, davanın zamanaşımı nedeniyle reddine karar verilmiş; hüküm, davacı vekilince temyiz edilmiştir.
+Dosyada bulunan kanıt ve belgelerden, Antalya ili Kemer ilçesi Beldibi Çifteçeşmeler mevkiinde bulunan 120 parsel sayılı taşınmazın 1971 yılında yapılan tapulama çalışmalarında dava dışı Murat Demir adına tespit ve tescilinden sonra davacının 1972 yılında satış yoluyla edinerek adına tescilinden sonra, Orman Genel Müdürlüğünce Antalya 1. Asliye Hukuk Mahkemesinde açılıp 1972/598 esas sayılı dosyada görülen davada, 120 parsel sayılı taşınmazın 1941 yılında kesinleşen orman sınırları içerisinde kaldığı ve özel mülkiyete konu olacak yerlerden olmadığı tespit edilerek davacı ... Çiftçi adına olan tapu kaydının iptaline karar verildiği, söz konusu kararın kesinleşmesi üzerine 120 parselin 07.09.1990 yılında orman vasfı ile Hazine adına tescil edilmesi üzerine, davacı tarafından TMK’nun 1007. maddesine dayalı olarak tazminat istemli işbu davanın açıldığı anlaşılmıştır.
+4721 sayılı TMK’nun 1007. maddesi uyarınca tazminat istemli olarak açılan davalarda 6098 sayılı TBK’nun 146. maddesindeki 10 yıllık genel zamanaşımı süresinin uygulanması esas olup, tapu kaydının iptaline ilişkin mahkeme kararının kesinleşip tapuda infaz edilmesinden sonra 10 yıllık genel zamanaşımı süresi içerisinde açılmayan davanın reddine karar verilmesinde bir isabetsizlik görülmemiştir.
+Davacı vekilinin temyiz itirazları yerinde olmadığından usul ve yasaya uygun hükmün ONANMASINA, peşin alınan temyiz ve temyize başvurma harçlarının Hazineye irad kaydedilmesine, 08.09.2014 gününde oybirliğiyle karar verildi.
