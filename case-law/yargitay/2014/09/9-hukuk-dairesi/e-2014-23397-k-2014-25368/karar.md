@@ -1,0 +1,13 @@
+9. Hukuk Dairesi 2014/23397 E. , 2014/25368 K.
+
+"İçtihat Metni"MAHKEMESİ :İŞ MAHKEMESİ
+
+Davacı vekili, davacı işçinin kıdem ve ihbar tazminatı ile yıllık ücretli izin alacağının davalıdan tahsiline karar verilmesini talep etmiştir.
+Mahkemece davanın kısmen kabulüne, kıdem ve ihbar tazminatı isteklerinin reddine, yıllık ücretli izin alacağının tahsiline dair verilen kararın davacı vekili tarafından temyiz edilmesi üzerine Dairemizin 23.01.2014 gün ve 2011/51908 Esas, 2014/1609 Karar sayılı kararı ile “davacıya atfedilen davalı işverenin eşiyle ilgili sözler, 4857 sayılı Yasanın 25/2-b maddesi kapsamında değerlendirilebilecek ağırlıkta bulunmadığı; kaldı ki bu sözlerin doğrudan davacıya ait olmayıp başka biri tarafından sarf edildiğinin dinlenen tutanak tanığının yeminli beyanından anlaşılmakla, işveren tarafından yapılan feshin haklı nedene dayandığından bahsedilemeyeceği göz önüne alınarak davacı lehine kıdem ve ihbar tazminatlarına hükmedilmesi gerekirken yanılgılı değerlendirme sonucu bu taleplerin yazılı şekilde reddine kararı verilmesinin isabetsiz olduğu” gerekçesi ile bozulmasına karar verilmiştir.
+Mahkemece bozma sonrası yapılan yargılama sonunda, “davacının aktardığı sözlerin daha ağır olaylara neden olabilecek sözler olduğu, sözleri aktarmasının hukuken korunmaması gerektiği” gerekçesi ile bozmaya karşı direnilmiştir.
+Direnme kararının süresi içinde davacı vekili tarafından temyiz edilmiş olup, Dairemizin 6352 sayılı kanunun 40. maddesi ile eklenen 5521 sayılı İş Mahkemeleri Kanunu’nun geçici ikinci maddesi uyarınca öncelikle inceleme yetkisi olduğu anlaşılmakla dava dosyası için Tetkik Takimi ... tarafından rapor dinlendikten sonra dosya incelendi gereği konuşulup düşünüldü;
+
+Y A R G I T A Y K A R A R I
+
+Dairemizin “davacıya atfedilen davalı işverenin eşiyle ilgili sözler, 4857 sayılı Yasanın 25/2-b maddesi kapsamında değerlendirilebilecek ağırlıkta bulunmadığı; kaldı ki bu sözlerin doğrudan davacıya ait olmayıp başka biri tarafından sarf edildiğinin dinlenen tutanak tanığının yeminli beyanından anlaşılmakla, işveren tarafından yapılan feshin haklı nedene dayandığından bahsedilemeyeceği göz önüne alınarak davacı lehine kıdem ve ihbar tazminatlarına hükmedilmesi gerekirken yanılgılı değerlendirme sonucu bu taleplerin yazılı şekilde reddine kararı verilmesinin isabetsiz olduğu” gerekçesi ile verdiği bozma kararı usul ve yasaya uygun olup direnmenin yerinde olmadığı anlaşıldığından,
+temyiz incelemesinin yapılmak üzere dosyanın 5521 sayılı İş Mahkemeleri Kanunu’nun geçici ek ikinci maddesi uyarınca yetkili ve görevli Yargıtay Hukuk Genel Kurulu’na GÖNDERİLMESİNE, 08.09.2014 tarihinde oy birliği ile karar verildi.
