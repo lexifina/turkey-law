@@ -1,0 +1,12 @@
+11. Hukuk Dairesi 2014/10995 E. , 2014/13327 K.
+
+"İçtihat Metni"
+MAHKEMESİ :TİCARET MAHKEMESİ
+
+... Asliye Ticaret Mahkemesi’nce verilen 15/08/2013 tarih ve 2013/386-2013/386 D.İş. sayılı kararın Yargıtayca incelenmesi ihtiyati haciz kararına itiraz eden vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı (İhtiyati haciz kararına itiraz eden) vekili, davalının başvurusu üzerine müvekkili aleyhine ihtiyati haciz kararı verildiğini, müvekkilinin belirli bir adresinin bulunduğunu ve faaliyetlerine halen devam ettiğini, müvekkilinin tüm mal varlığı değerleri üzerende ihtiyati tedbir kararının bulunduğunu ayrıca müvekkili hakkında ... Asliye Ticaret Mahkemesince iflas erteleme kararı verildiğini, bu nedenlerle ihtiyati haciz kararının koşullarının bulunmadığını ileri sürerek mahkemece verilen ihtiyati haciz kararının kaldırılmasına karar verilmesini talep ve dava etmiştir.
+Davalı (İhtiyati haciz isteyen) vekili, ihtiyati hacize konu alacak yönünden ihtiyati haciz koşullarının bulunduğunu, iflas erteleme kararının veya ihtiyati tedbir kararının ihtiyati haciz kararına engel teşkil etmediğinini, borçlulardan ... hakkında verilmiş iflas ertelemesi veya ihtiyati tedbir kararının da bulunmadığını savunarak davanın reddini istemiştir.
+Mahkemece, iddia, savunma ve dosya kapsamına göre; İİK'nın 256. maddesinde ihtiyati haciz kararına itiraz nedenlerinin sınırlı şekilde sayıldığı, iflas erteleme kararının ve diğer itiraz sebeplerinin esas hakkında açılacak davada değerlendirilebileceği, ihtiyati hacize konu alacağın muaccel olduğu ve rehinle temin edilmediği gerekçesiyle istemin reddine karar verilmiştir.
+Kararı, davacı (İhtiyati haciz kararına itiraz eden) vekili temyiz etmiştir.
+Dava dosyası içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre, ihtiyati haciz kararına itiraz eden vekilinin tüm temyiz itirazları yerinde değildir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, ihtiyati haciz kararına itiraz eden vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı bakiye 0,90 TL temyiz ilam harcının temyiz edenden alınmasına,08/09/2014 tarihinde oybirliğiyle karar verildi.
