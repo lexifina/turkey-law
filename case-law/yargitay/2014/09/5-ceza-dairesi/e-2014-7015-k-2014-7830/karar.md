@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2014/7015 E. , 2014/7830 K.
+
+"İçtihat Metni"Kişiyi hürriyetinden yoksun kılma, basit yaralama, tehdit ve hakaret suçlarından sanık ...'in yapılan yargılanması sırasında; ... 14. Asliye Ceza Mahkemesiyle ... 9. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve ... 9. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 14. Asliye Ceza Mahkemesinin 02/07/2013 gün ve 2012/682 E. 2013/519 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 08/09/2014 tarihinde oybirliğiyle karar verildi.
