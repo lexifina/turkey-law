@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2014/6480 E. , 2014/7822 K.
+
+"İçtihat Metni"Hükümlü ...'ın koşullu salıverilme tarihine kadar olan cezasının infazı için kapalı ceza infaz kurumuna gönderilmesi talebi üzerine yapılan yargılama sırasında; ...İnfaz Hakimliğiyle ... İnfaz Hakimliği arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay Cumhuriyet Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine ve ... İnfaz Hakimliği kararındaki gerekçeye göre, yerinde görülmeyen ...İnfaz Hakimliği 22/01/2014 gün ve 2014/11 Esas, 2014/12 Karar sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 08/09/2014 tarihinde oybirliğiyle karar verildi.
