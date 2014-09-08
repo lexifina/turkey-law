@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2014/6476 E. , 2014/7816 K.
+
+"İçtihat Metni"Dolandırıcılık suçundan sanıklar ... ve ...'nin yapılan yargılanmaları sırasında; ... 10. Ağır Ceza Mahkemesiyle ... 2. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve ... 10. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 2. Ağır Ceza Mahkemesinin 23/09/2013 gün ve 2013/342 E. 2013/625 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 08/09/2014 tarihinde oybirliğiyle karar verildi.
