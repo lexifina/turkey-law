@@ -1,0 +1,36 @@
+9. Hukuk Dairesi 2012/33092 E. , 2014/25457 K.
+
+"İçtihat Metni"MAHKEMESİ : KAHRAMANMARAŞ İŞ MAHKEMESİ
+TARİHİ : 22/05/2012
+NUMARASI : 2010/459-2012/257
+
+DAVA :Davacı, kıdem tazminatı, ihbar tazminatı, izin ücreti, ulusal bayram ve genel tatil ücreti, fazla mesai ücreti, hafta tatil ücreti, ücret alacağı, asgari geçim indirimi alacaklarının ödetilmesine karar verilmesini istemiştir.
+Yerel mahkeme, isteği hüküm altına almıştır.
+Hüküm süresi içinde davalı avukatı tarafından temyiz edilmiş olmakla, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten sonra dosya incelendi, gereği konuşulup düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+A) Davacı İsteminin Özeti:
+Davacı, davalıya ait işyerinde şoför olarak çalışırken iş sözleşmesinin işverence haksız şekilde fesh edildiğini ileri sürerek, kıdem ve ihbar tazminatı ile fazla çalışma, asgari geçim indirimi, yıllık izin, hafta tatili, ulusal bayram ve genel tatil alacaklarının tahsilini, istemiştir.
+B) Davalı Cevabının Özeti:
+Davalı, davacının devamsızlık yaptığını, ardından iş aktinin sona erdiğini, tazminat ve alacak istemlerinin haksız olduğunu, savunarak davanın reddini istemiştir.
+C) Yerel Mahkeme Kararının Özeti:
+Mahkemece, toplanan kanıtlar ve bilirkişi raporuna dayanılarak, davalının, davacının 18.06.2010 tarihinde gerekçesiz şekilde iş akdinin sona erdirildiğine ve bu durumun da asgari geçim indirimi alacaklarının istenmesinden kaynaklandığına ilişkin iddianın aksini kanıtlayamadığı, davacı hakkında düzenlenmiş işten ayrılma bildirgesindeki ayrılış kodunun 04 (belirsiz süreli iş sözleşmesinin işveren tarafından haklı sebep bildirilmeden feshi) olduğu, davalı tarafından düzenlenmiş devamsızlık tutanaklarına itibar edilemeyeceği, iş sözleşmesinin işveren tarafından haksız olarak fesh edildiği, davacının diğer istemlerin de de kısmen haklı olduğu gerekçesi ile davanın kısmen kabulüne, karar verilmiştir.
+D) Temyiz:
+Kararı davalı taraf temyiz etmiştir.
+E) Gerekçe:
+1-Dosyadaki yazılara toplanan delillerle kararın dayandığı kanuni gerektirici sebeplere göre, davalının aşağıdaki bentlerin kapsamı dışında kalan temyiz itirazları yerinde değildir.
+2-Davacı, dava dilekçesinde birikmiş ücret alacağının 580,00 TL olduğunu açıklayıp kendini sınırlamışken, Mahkemece bu miktarın üstünde ücret alacağına hükmedilmesi hatalıdır.
+3-Fazla çalışma ücretlerinin hesabı konusunda taraflar arasında uyuşmazlık bulunmaktadır.
+4857 sayılı İş Kanununun 63 üncü maddesinde çalışma süresi haftada en çok 45 saat olarak belirtilmiştir. Ancak tarafların anlaşması ile bu normal çalışma süresinin, haftanın çalışılan günlerine günde onbir saati aşmamak koşulu ile farklı şekilde dağıtılabileceği ilkesi benimsenmiştir. Yasanın 41 inci maddesine göre fazla çalışma, kanunda yazılı koşullar çerçevesinde haftalık 45 saati aşan çalışmalar olup, 63 üncü madde hükmüne göre denkleştirme esasının uygulandığı hallerde, işçinin haftalık çalışma süresi, normal haftalık iş süresini aşmamak koşulu ile bazı haftalarda toplam 45 saati aşsa dahi bu çalışmalar fazla çalışma sayılmaz.
+Yargıtay Hukuk Genel Kurulunca da benimsenen Dairemizin yerleşik uygulamasına göre, bir işçinin günde en fazla fiilen 14 saat çalışabileceğinin kabulü gerekir. Bu durumda 24 saat çalışıp 24 saat dinlenme usulüyle yapılan çalışmalarda bir hafta 3 gün diğer hafta ise 4 gün çalışma yapılacağından, yukarıda bahsedilen 63 üncü madde hükmü gereğince, haftalık normal çalışma süresi dolmamış olsa dahi günlük 11 saati aşan çalışmalar fazla çalışma sayılması nedeniyle, bu çalışma sisteminde işçi ilk bir hafta (3x3=) 9 saat takip eden hafta ise (4x3=) 12 saat fazla çalışma yapmış sayılmalıdır.
+Çalışma şeklinin 24 saat mesai 48 saat dinlenme şeklinde olduğu durumlarda ise, işçi birinci hafta 3 gün ikinci ve üçüncü haftalar 2 gün dördüncü hafta yine 3 gün çalışacağından, ilk hafta (3x3=) 9 saat, ikinci ve üçüncü haftalarda (2x3=) 6 saat, dördüncü hafta ise yine (3x3=) 9 saat fazla çalışmış sayılacaktır.
+1475 sayılı önceki İş Yasasında günlük 11 saati aşan çalışmaların fazla çalışma sayılacağına ilişkin bir hüküm bulunmadığından, söz konusu Yasanın yürürlükte olduğu dönemde gerçekleşen, 24 saat çalışıp 48 saat dinlenme usulüyle yapılan çalışmalarda, haftalık 45 saatlik normal çalışma süresinden fazla çalışma yapılması mümkün olmadığından, işçinin fazla çalışma yaptığının kabulü mümkün değildir. Ancak değinilen Yasa döneminde gerçekleşen 24 saat mesai 24 saat dinlenme usulüyle yapılan çalışmalarda, 4 gün çalışılan haftalarda (4x14=) 56 saat çalışma yapılacağından, sadece bu haftalarda işçinin haftalık (56‑45=) 11 saat fazla çalışma yaptığının kabulü gerekir.
+4857 sayılı İş Kanununun 41 inci maddesinin ikinci fıkrası uyarınca, fazla çalışma saat ücreti, normal çalışma saat ücretinin yüzde elli fazlasıdır. İşçiye fazla çalışma yaptığı saatler için normal çalışma ücreti ödenmişse, sadece kalan yüzde elli kısmı ödenir.
+Kanunda öngörülen yüzde elli fazlasıyla ödeme kuralı nispi emredici niteliktedir. Tarafların sözleşmeyle bunun altında bir oran belirlemeleri mümkün değilse de, daha yüksek bir oran tespiti olanaklıdır.
+Fazla çalışma ücretinin son ücrete göre hesaplanması doğru olmayıp, ait olduğu dönem ücretiyle hesaplanması gerekir. Yargıtay kararları da bu yöndedir (Yargıtay 9.HD. 16.2.2006 gün 2006/20318 E, 2006/3820 K.). Bu durumda fazla çalışma ücretlerinin hesabı için işçinin son ücretinin bilinmesi yeterli olmaz. İstek konusu dönemler açısından da ücret miktarlarının tespit edilmesi gerekir. İşçinin geçmiş dönemlere ait ücretinin belirlenememesi halinde, bilinen ücretin asgari ücrete oranı yapılarak buna göre tespiti gerekir. Ancak işçinin işyerinde çalıştığı süre içinde terfi ederek çeşitli unvanlar alması veya son dönemlerde toplu iş sözleşmesinden yararlanılması gibi durumlarda, meslek kuruluşundan bilinmeyen dönemler için ücret araştırması yapılmalı ve dosyadaki diğer delillerle birlikte değerlendirmeye tabi tutularak bir karar verilmelidir.
+Somut olayda, davacının genel olarak günde 12 saat süre ile çalışma yaptığı ayrıca bazı günler 12 saatlik vardiya saatlerini aşacak şekilde gün içinde 18,19,20 vb. saatlerde çalıştığı belirlenmiş olup, dosyada çalışma saatlerine ilişkin delil olarak imzalı vardiya çizelgeleri de bulunmaktadır.
+Mahkmece hükme esas alınan bilirkişi raporunda, imzalı çizelgelerin kapsadığı dönemler için bu çizelgelerde belirtilen çalışma saatleri esas alınıp fazla çalışma ücreti belirlenmiş ise de, yukarıdaki ilke kararında da açıklandığı üzere, bir işçinin günde en fazla fiilen 14 saat çalışabileceğinin kabulü gerekir. Bu nedenle vardiya çizelgelerinde ara dinlenme süresi düşümü sonucu 14 saati aşan çalışmaların fiilen 14 saat olarak dikkate alınması gerektiği hususu göz ardı edilerek, 14 saati aşan çalışmalarda 2 saat ara dinlenme süresi belirlenip hesap yapılması hatalıdır.
+Öte yandan, fazla çalışma ücreti hesaplanırken bilirkişice, vardiya çizelgeleri sunulmayan zamanlar için de bu çizelgelerdeki fazla çalışma oranının dikkate alınması hatalıdır. Çizelge bulunmayan dönemler için dosyadaki diğer delillere göre davacının çalışma saati belirlenip haftalık fazla çalışma süresi tespit edilerek hesap yapılmalıdır.
+F) Sonuç:
+Temyiz olunan kararın, yukarıda yazılı sebeplerden dolayı BOZULMASINA, peşin alınan temyiz harcının istek halinde ilgiliye iadesine 08/09/2014 tarihinde oybirliğiyle karar verildi.
