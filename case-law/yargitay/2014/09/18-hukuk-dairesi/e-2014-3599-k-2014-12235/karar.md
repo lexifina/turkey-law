@@ -1,0 +1,14 @@
+(Kapatılan) 18. Hukuk Dairesi 2014/3599 E. , 2014/12235 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Dava dilekçesinde, kamulaştırmasız el atma nedenine dayalı olarak taşınmaz bedelinin faiz ve masraflarla birlikte davalı taraftan tahsili istenilmiştir. Mahkemece davanın kabulüne karar verilmiş, hüküm davalı vekili tarafından temyiz edilmiştir.
+
+1-Dava konusu taşınmaza, hangi kurum tarafından hangi tarihte (gün, ay, yıl olarak) el atıldığının taraflardan,
+2-El atma tarihi tespit edildikten sonra dava konusu taşınmazın el atma tarihi itibariyle imar planı içinde kalıp kalmadığının, imar planı içinde ise ilk olarak imara alınış tarihi, ölçeği ve türü (nazım-uygulama), belediye veya mücavir alan sınırları içinde olmakla beraber tüm belediye ve altyapı hizmetlerinden (yol, su, elektrik, çöp toplama, kanalizasyon, aydınlatma vd. gibi) yararlanıp yararlanmadığı, özellikle etrafının meskûn olup olmadığı, taşınmaz belediye nazım imar planı içinde ise Yargıtay İçtihadı Birleştirme Büyük Genel Kurulu'nun 17.04.1998 gün ve 1996/3-1998/1 sayılı kararı uyarınca (nazım imar planı içinde bulunan ancak, belediye hizmetlerinden yararlanmayan ve meskûn yerler arasında yer almayan bir taşınmazın arsa olarak değerlendirilebilmesi için) bu plan içine alındığı tarih ve plandaki konumu, hangi amaçla plan kapsamına alındığı, yerleşim merkezlerine uzaklığı, sınırları ve mücavir alan içinde yer aldığı belediyenin nüfus ve yapılaşma yoğunluğu, genişleme hızı, taşınmazın altyapı hizmetlerine yakınlığı, ulaşım olanakları, kullanma biçimi itibariyle iskan amacına yönelik yapılaşma imkanları, bu verilere göre taşınmazın nazım planının hazırlanma amacı olan uygulama imar planı kapsamına alınmasının yakın bir olasılık olması vs. hususlarının belediye başkanlığından,
+3-Davaya konu taşınmaz üzerinde bulunan ağaçların yaş ve cinslerine göre 2010 yılı itibariyle rayiç değerinin gıda, tarım ve hayvancılık ilçe müdürlüğünden,
+Sorulup alınacak cevap yazılarının dosyaya konulmasından,
+4-Davalıya ait temyiz dilekçesinin davacıya tebliğ edildiğine ilişkin tebligat parçasına dosyada rastlanmadığından tebliğ edilmiş ise buna ilişkin belgelerin, edilmemiş ise yöntemine uygun şekilde tebliği sağlanarak tebligat evrakının dosya içerisine konulmasından,
+5-İhbar olunana mahkemenin gerekçeli kararının tebliğ edildiğine ilişkin tebligat parçasına dosyada rastlanmadığından tebliğ edilmiş ise buna ilişkin belgelerin, edilmemiş ise yöntemine uygun şekilde tebliği sağlanarak tebligat evrakının dosya içerisine konulmasından,
+6-Mahkemenin temyize konu kararının 4. sayfasının dosya arasında olmadığı anlaşıldığından, imzalı gerekçeli kararın dosya arasına alınmasından,
+Sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 08.09.2014 gününde oybirliğiyle karar verildi.
