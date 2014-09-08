@@ -1,0 +1,10 @@
+9. Hukuk Dairesi 2014/25627 E. , 2014/25409 K.
+
+"İçtihat Metni"MAHKEMESİ : İŞ MAHKEMESİ
+
+DAVA : Davacı vekili, davacı işçinin iş sözleşmesinin geçerli neden olmadan feshedildiğini belirterek 4857 sayılı İş Kanunu’nun 18 ve devamı maddeleri uyarınca feshin geçersizliğine ve işe iadesine karar verilmesini talep etmiştir.
+Mahkemece, davanın kabulüne dair kararın davalılar vekilleri tarafından temyiz edilmesi üzerine Dairemizin 17.04.2014 gün ve 2014/1435 Esas, 2014/13113 Karar sayılı kararı ile “uyuşmazlıkta davalı işveren tarafından iş sözleşmesinin 05/10/2011 tarihi itibariyle feshedileceğinin 06/09/2011 tarihinde davacıya işçiye bildirildiği, davanın ise 03/11/2011 tarihinde açıldığı, bildirim tarihine göre davanın bir aylık dava açma süresi geçtikten sonra açıldığı” gerekçesi ile kararın bozulmasına ve 4857 sayılı İş Kanunu’nun 20/3 maddesi uyarınca davanın kesin olarak reddine karar verilmiştir.
+Davacı vekili, belirtilen 06.09.2011 tarihinde davacıya tebliğ edilen bir fesih bildirimi olmadığını, belgedeki imzanın da davacıya ait olmadığını, maddi hataya dayalı Dairemiz kararının kaldırılarak yerel mahkeme kararının onanmasını talep etmiş olmakla, dava dosyası için Tetkik Hakimi B.Kar tarafından düzenlenen rapor dinlendikten sonra dosya incelendi, gereği konuşulup düşünüldü:
+Y A R G I T A Y K A R A R I
+Dairemizce yapılan temyiz incelemesi sonucu verilen kararda maddi yapıldığı ileri sürülerek verilen kararın ortadan kaldırılması ve maddi hatanın giderilmesi talep olunuştur. Maddi hata talebini içeren dilekçe diğer tarafa tebliğ edilmemiştir.
+6100 sayılı Hukuk Muhakemeleri Kanunu’nun 27. maddesine göre davanın tarafları, müdahiller ve yargılamanın diğer ilgilileri, kendi hakları ile bağlantılı olarak hukuki dinlenilme hakkına sahiptirler. Sözü edilen hak yargılamayla ilgili bilgi sahibi olmayı da kapsadığından, karar düzeltme talebini içeren dilekçenin diğer tarafa tebliği sağlanmalıdır. Maddi hata dilekçesinin diğer tarafa tebliği yönünde usulü işlemler tamamlanarak Dairemize gönderilmesi için dosyanın yerel mahkemesine GERİ ÇEVRİLMESİNE, 08.09.2014 tarihinden oybirliği ile karar verildi.
