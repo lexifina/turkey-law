@@ -1,0 +1,16 @@
+20. Hukuk Dairesi 2014/2759 E. , 2014/7214 K.
+
+"İçtihat Metni"...
+Taraflar arasındaki davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı ... vekili tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+
+K A R A R
+
+Kadastro sırasında ... 1 parsel sayılı taşınmaz, orman niteliği ile ... adına tespit ve tescil edilmiştir.
+Davacı... vekili 02/09/2010 havale tarihli dilekçesi ile zilyetlik iddiasına dayanarak 15.000 m² yerin orman sınırları dışına çıkarılması istemiyle dava açmıştır.
+Kadastro mahkemesince, davanın görev yönünden reddine karar verilmiş, hüküm davacı ... vekili tarafından temyiz edilmekle, dairemizin 29/03/2011 gün ve 2011/368E-3458K sayılı kararı ile onanmıştır.
+Sulh hukuk mahkemesince yapılan yargılama sonucunda, hak düşürücü sürenin geçtiği gerekçesi ile davanın reddine karar verilmiş, hüküm davacı .. vekili tarafından temyiz edilmiştir.
+Dava, orman kadastrosunun iptali istemine ilişkindir.
+Çekişmeli taşınmazın bulunduğu yerde 5304 sayılı Kanunun 4. maddesi ile değişik 3402 sayılı Kanunun 4. maddesi gereğince yapılıp 28/12/2006 - 29/01/2007 tarihleri arasında ilân edilen orman kadastrosu vardır.
+İncelenen dosya kapsamına göre, yerel mahkemece keşif yapılmadan 6831 sayılı Kanunun 11/1. maddesine göre orman olarak kesinleşen taşınmazın tapusunun iptali isteminin 10 yıllık süre içinde tapuya dayalı olarak açılabileceği, davacının ise, zilyetliğe dayalı dava açtığı gerekçesiyle davanın hak düşürücü süreden reddine karar verilmişse de, karar tarihinden sonra 01 Mart 2014 tarihli Resmî Gazetede yayımlanıp aynı gün yürürlüğe giren 6527 sayılı Kanunun 1. maddesinde 6831 sayılı ... Kanununun 11. maddesinin birinci, ikinci, üçüncü ve dördüncü fıkraları değiştirilmiş "...kadastro komisyonlarınca alınan kararlara ilişkin düzenlenen tutanak ve haritalar askı suretiyle otuz gün süre ile ilân edilir. Bu ilan ilgililere şahsen yapılan tebliğ hükmündedir. Tutanak ve haritalara karşı itirazı olanlar; askı tarihinden itibaren otuz gün içinde kadastro mahkemelerinde, kadastro mahkemesi olmayan yerlerde kadastro davalarına bakmakla görevli mahkemelerde dava açabilirler. İlan süresi geçtikten sonra, dava açılmayan kararlara ilişkin düzenlenen tutanak ve haritalar kesinleşir. .... kadastro komisyonlarınca düzenlenen tutanak ve haritaların kesinleştiği tarihten itibaren on yıl geçtikten sonra, kadastrodan önceki hukuki sebeplere dayanarak ....hariç itiraz olunamaz ve dava açılamaz." hükmü getirilmiştir. Yapılan bu kanunî düzenleme ile orman olarak tesbiti yapılıp kesinleşen tutanaklara karşı 10 yıllık hak düşürücü süre içinde zilyetliğe dayalı olarak da dava açılabileceği kabul edilmiştir.
+Açıklanan kanunî düzenleme karşısında, zilyetliğe dayalı olarak dava açılabileceği de gözününde bulundurularak tarafların delilleri toplanıp oluşacak sonuca göre bir karar verilmesi gerekirken, yazılı olduğu gibi hüküm kurulması usûl ve kanuna aykırı olup bozma nedenidir.
+SONUÇ: Yukarıda açıklanan nedenlerle; davacı...'ün temyiz itirazlarının kabulü ile hükmün BOZULMASINA, temyiz harcının istek halinde iadesine 08/09/2014 günü oy birliği ile karar verildi.
