@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2014/6504 E. , 2014/7804 K.
+
+"İçtihat Metni"Kasten yaralama ve tehdit suçlarından sanıklar Haruntuna Yekeler ve diğerlerinin yargılanmaları sırasında; ... 4. Ağır Ceza Mahkemesiyle...Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay Cumhuriyet Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve ... 4. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen...Asliye Ceza Mahkemesinin 05/09/2013 gün ve 2012/507 Esas, 2013/248 Karar sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 08/09/2014 tarihinde oybirliğiyle karar verildi.
