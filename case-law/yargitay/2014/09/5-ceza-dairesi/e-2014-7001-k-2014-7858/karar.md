@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2014/7001 E. , 2014/7858 K.
+
+"İçtihat Metni"Kasten yaralama, silahla tehdit, genel güvenliğin kasten tehlikeye sokulması, 6136 sayılı Yasaya muhalefet suçlarından sanıklar... ve suç ortaklarının yapılan yargılanmaları sırasında; ... 14. Asliye Ceza Mahkemesiyle ... 3. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve ... 3. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 14. Asliye Ceza Mahkemesinin 10/09/2013 gün ve 2013/450 E. 2013/670 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 08/09/2014 tarihinde oybirliğiyle karar verildi.
