@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2014/6509 E. , 2014/7794 K.
+
+"İçtihat Metni"Gerçeğe aykırı bilirkişilik veya tercümanlık suçundan sanık ...'in yapılan yargılanması sırasında; ... 2. Asliye Ceza Mahkemesiyle ... 1. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+... 1. Ağır Ceza Mahkemesinin itiraz üzerine verdiği 27/01/2014 gün ve 2014/76 Değişik İş sayılı kararın zımni görevsizlik kararı niteliğinde olduğu gözetilerek yapılan incelemede;
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve ... 1. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 2. Asliye Ceza Mahkemesinin 09/01/2014 gün ve 2013/218 E. 2014/6 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 08/09/2014 tarihinde oybirliğiyle karar verildi.
