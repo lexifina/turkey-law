@@ -1,0 +1,7 @@
+15. Ceza Dairesi 2014/12554 E. , 2014/14017 K.
+
+"İçtihat Metni"Dolandırıcılık suçundan sanık ...'ın TCK'nın 158/1-b, 62, 52/2 maddeleri gereğince 2 yıl hapis ve 80 TL adli para cezası ile cezalandırılmasına, dair Denizli 1. Ağır Ceza Mahkemesinin 06/09/2011 tarih ve 2011/58 esas, 2011/272 karar sayı ile verilen kararına karşı, Yargıtay Cumhuriyet Başsavcılığının 30/05/2013 tarih ve 2011/395399 sayılı tebliğnamesiyle onanması istemi üzerine, Dairemizin 28/04/2014 tarih ve 2013/15240 esas, 2014/8090 karar sayılı ilamıyla bozulmasına karar verilmiş olup,
+Yargıtay C. Başsavcılığınca 29/05/2014 tarih ve 2011/395399 sayılı itirazname ile, itiraz yoluna gidilmiştir.
+6352 sayılı Yargı Hizmetlerinin Etkinleştirilmesi Amacıyla Bazı Kanunlarda Değişiklik Yapılmasına ve Basın Yoluyla İşlenen Suçlara İlişkin Dava ve Cezaların Ertelenmesi Hakkında Kanunun yürürlüğe girmesi üzerine anılan kanunun 99. maddesiyle değişik 5271 sayılı CMK'nın 308. Maddesi uyarınca Yargıtay Cumhuriyet Başsavcılığından yapılan itiraz üzerine incelenerek gereği düşünüldü
+Yargıtay Cumhuriyet Başsavcılığının itiraz dilekçesinde ileri sürülen düşünce yerinde görülmediğinden REDDİNE,
+Dairemizin 28.04.2014 gün ve 2013/15240 esas 2014/8090 sayılı kararının KALDIRILMASINA YER OLMADIĞINA, itirazın incelenmesi için dosyanın Yargıtay Ceza Genel Kurul Başkanlığına sunulmak üzere Yargıtay C. Başsavcılığına GÖNDERİLMESİNE, 08/09/2014 tarihinde oy birliğiyle karar verildi.
