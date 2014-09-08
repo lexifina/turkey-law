@@ -1,0 +1,4 @@
+10. Hukuk Dairesi 2014/11123 E. , 2014/16756 K.
+
+"İçtihat Metni"... ile 1-... Başkanlığı adına Av. ... 2-... Beton Şti. 3-... arasındaki dava hakkında ... 9. İş Mahkemesinden verilen 13.02.2014 günlü ve 2012/1216-2014/58 sayılı hükmün, davalılardan Kurum avukatı tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Dosyanın tetkikinde, davalı ...'a gerekçeli kararın tebliğ edildiğine dair bir evrakın tespit edilemediği anlaşılmıştır. Gıyabi hüküm davalıya tebliğ edildi ise tebliğ belgesinin şayet tebliğ edilmedi ise gıyabi hükmün aleyhine hüküm tesis edilen davalı ...'a yöntemince tebliğ edilerek, temyiz süresi geçtikten ve gerektiğinde Hukuk Usulü Muhakemeleri Kanununun 432.maddesindeki prosedür işletildikten sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, temyiz itirazlarının bu noksanlıklar giderilip dosya geldikten sonra incelenmesine, 08.09.2014 gününde oybirliğiyle karar verildi.
