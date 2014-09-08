@@ -1,0 +1,10 @@
+11. Ceza Dairesi 2012/28905 E. , 2014/14350 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : Mahkumiyet
+
+Tekerrüre esas sabıkası bulunan sanık hakkında TCK'nun 58. maddesinin uygulanmaması aleyhe temyiz olmadığından bozma nedeni yapılmamış, hapis cezasına mahkumiyetinin yasal sonucu olarak TCK'nun 53. maddesi uygulanmamış ise de, infaz aşamasında dikkate alınması mümkün görülmüştür.
+Yapılan duruşmaya, toplanıp karar yerinde gösterilen delillere, mahkemenin tahkikat neticelerine uygun olarak tecelli eden kanaat ve takdirine, tetkik olunan dosya içeriğine göre sanık müdafiinin yerinde görülmeyen temyiz itirazlarının reddine; ancak:
+5237 sayılı TCK'nun 43. maddesine göre “Bir suç işleme kararının icrası kapsamında, değişik zamanlarda bir kişiye karşı aynı suçun birden fazla işlenmesi durumunda ya da aynı suçun birden fazla kişiye karşı tek bir fiille işlenmesi” durumunda zincirleme suç hükümlerinin uygulanması mümkün olup; aynı anda işlenen eylemlerde zincirleme suça ilişkin hükümlerin uygulanma olanağı bulunmadığı cihetle, suça konu belgelerin aynı anda icra takibine konularak kullanıldığı ve farklı zamanlarda düzenlendiğine dair delil bulunmadığı cihetle, tek bir resmi belgede sahtecilik suçundan hüküm kurulması gerektiği gözetilmeden yazılı şekilde hüküm kurulması,
+Yasaya aykırı; sanık müdafiinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, ancak yeniden duruşma yapılmasını gerektirmeyen bu hususun 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nun 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, 5237 sayılı Yasanın 43. maddesinin uygulanmasına ilişkin bölümün hükümden çıkartılıp, sonuç cezanın 2 yıl hapis olarak belirlenmesi suretiyle, eleştiri dışında sair yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 08.09.2014 gününde oybirliği ile karar verildi.
