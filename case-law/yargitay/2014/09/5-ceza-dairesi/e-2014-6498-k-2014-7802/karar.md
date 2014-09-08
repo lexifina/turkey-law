@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2014/6498 E. , 2014/7802 K.
+
+"İçtihat Metni"..., Cumhuriyet Başsavcılıkları arasındaki soruşturmaya ilişkin yetki uyuşmazlığı ile ilgili olarak yetkili savcılığın hangi mercii tarafından belirleneceği hususunda ... 2. Ağır Ceza Mahkemesiyle ... 1. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğnameyle daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, 5271 sayılı CMK'nın 161/7. hükmüne ve ... 1. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 2. Ağır Ceza Mahkemesinin 20/12/2013 gün ve 2013/900 D. İş sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 08/09/2014 tarihinde oybirliğiyle karar verildi.
