@@ -1,0 +1,15 @@
+10. Hukuk Dairesi 2014/11840 E. , 2014/16763 K.
+
+"İçtihat Metni"Mahkemesi : Bursa 1. İş Mahkemesi
+Tarihi : 26.02.2014
+No : 2013/519-2014/109
+
+Dava, itirazın iptali ve icra inkar tazminatı istemine ilişkindir.
+Mahkeme, ilamında belirtildiği şekilde mahkemenin yetkisizliğine, dosyanın yetkili ve görevli Gemlik Asliye Hukuk (iş) Mahkemesine gönderilmesine karar vermiştir.
+Hükmün, davalı tarafından temyiz edilmesi üzerine temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hakim tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+Somut olayda; davalı hakkında 01.11.2008- 01.12.2011 tarihleri arası yersiz ödendiği belirtilen aylıkların tahsili için Bursa 14. İcra Müdürlüğünün 2012/10675 sayılı dosyası üzerinden icra takibi yapıldığı, ödeme emrinin davalıya tebliğinden sonra süresinde yapılan 03.12.2012 tarihli itiraz dilekçesinde ikametgâhının Y.Y. Cad. O sok. 26/1 K. G./B. olduğunu ileri sürerek, yöntemine uygun biçimde Bursa İcra Dairesi’nin yetkisine ve borca itirazda bulunduğu, itirazın iptaline ilişkin iş bu davada, dava dilekçesinin kendisine Y. Y. Cad. O. sok. 26/1 K. G./B. adresinde tebliğ edilmesi üzerine icra dairesinin ve mahkemenin yetkisiz olduğuna ilişkin itirazda bulunduğu anlaşılmaktadır.
+Yargıtay Hukuk Genel Kurulu’nun 06.10.2004 tarih E:2004/19-410 K:2004/471 sayılı kararında belirtildiği üzere; itirazın iptali davasının görülebilmesi için, öncelikle ortada takip hukuku kuralları çerçevesinde yasaya ve yöntemine uygun şekilde yapılmış geçerli bir icra takibinin bulunması gerekir. Bir icra takibinde icra dairesinin yetkisine itiraz edilmiş ise, bu itiraz usulünce incelenip sonuçlandırılmadığı sürece, açıklanan nitelikte bir icra takibinin varlığından söz edilemez.
+Bu nedenle, itirazın iptali davasını gören mahkeme, öncelikle, bu yönü inceleyip karara bağlamalıdır. Esasen, itirazın iptali davasına bakma yetkisi takibin yapıldığı yer mahkemesine ait olduğundan, mahkemenin, icra dairesinin yetkisine yönelik itirazı incelemesi zorunludur. Mahkeme bu inceleme sonucunda kendisinin yetkili olup olmadığını da belirlemiş olacaktır. Yine, mahkemenin açıklanan yönde yapacağı inceleme ve değerlendirme bakımından kendi yetkisine yönelik bir itirazın bulunup bulunmaması da önem taşımaz. Kısaca, itirazın iptali davasını gören mahkeme, kendi yetkisine itiraz edilmiş olsun veya olmasın, öncelikle icra dairesinin yetkisine ilişkin itirazı incelemek ve sonuçlandırmak zorundadır.
+Mahkemece, yukarıda açıklanan Hukuk Genel Kurulu kararı gözetilerek, öncelikle icra dairesinin yetkili olup olmadığı üzerinde durularak bir karar verilmesi gerekirken, yazılı gerekçeler ile mahkemenin yetkisizliğine karar verilmiş olması, usul ve yasaya aykırı olup, bozma nedenidir.
+O hâlde; davalının bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ : Açıklanan nedenlerle temyiz edilen hükmün BOZULMASINA, temyiz harcının istek halinde davalıya iadesine, 08.09.2014 gününde oy birliğiyle karar verildi.
