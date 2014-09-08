@@ -1,0 +1,14 @@
+9. Ceza Dairesi 2014/2029 E. , 2014/8659 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Suç : Silahlı terör örgütüne üye olmamakla birlikte örgüt adına suç işleme, silahlı terör örgütünün propagandasını yapma, 2911 sayılı Kanuna aykırılık
+Hüküm : 1- TCK'nın 314/3, 220/6. maddeleri yollamasıyla 314/2, 6352 sayılı Kanunun 85. maddesiyle değişik 220/6, 62, 53/1-2-3, 58/9, 3713 sayılı Kanunun 5. maddeleri uyarınca mahkumiyet
+2- 3713 sayılı Kanunun 7/2, TCK'nın 62, 53/1-2-3. maddeleri uyarınca mahkumiyet
+3- 2911 sayılı Kanunun 32/1, TCK'nın 62/1, 53/1-2-3, 63. maddeleri uyarınca mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+Hükmedilen cezaların süresine göre şartları bulunmadığından, sanık müdafiinin duruşmalı inceleme isteğinin 1412 sayılı CMUK'nın 318. maddesi uyarınca REDDİNE,
+TCK'nın 58/9. maddesi infaz rejimi ile ilgili olup kazanılmış hak oluşturmayacağı da gözetilerek örgüt faaliyeti çerçevesinde işlenen silahlı terör örgütünün propagandasını yapma ve 2911 sayılı Kanuna aykırılık suçlarından mahkum olan sanık hakkında anılan maddenin uygulanması konusunda her zaman bir karar verilmesi mümkün görülmüştür.
+Silahlı terör örgütüne üye olmamakla birlikte örgüt adına suç işleme suçundan hüküm kurulurken öncelikle TCK’nın 314/3, 220/6. maddeleri delaletiyle 314/2. maddesiyle temel ceza tayin edilip sonrasında TCK'nın 220. maddesinin 6. fıkrasının 2. cümlesinde öngörülen indirim uygulandıktan sonra devamında 3713 sayılı Kanunun 5. maddesi gereğince arttırım yapılması gerekirken yazılı şekilde uygulama yapılması, sonuç cezanın değişmemesi karşısında sonuca etkili görülmemiştir.
+Sanığın örgüt adına işlediği 2911 sayılı Kanunun 32/1. maddesinde düzenlenen suçun hükümden sonra 30.04.2013 tarihli Resmi Gazetede yayımlanarak yürürlüğe giren 6459 sayılı Kanunun 8. maddesi ile 3713 sayılı Kanunun 7. maddesine eklenen 4. fıkra kapsamında sayılan suçlardan olmadığı, terör örgütünün propagandasına dönüştürülen gösteri yürüyüşünde kimliğin gizlenmesi amacıyla yüzün kapatılması suretiyle işlenen terör örgütünün propagandasını yapma suçu için gereken saik de nazara alındığında, 3713 sayılı Kanunun 7. maddesinin 2. fıkrasına 6459 sayılı Kanunla yapılan değişiklikle, örgüt propagandası ile oluşacak tehlikeyi somutlaştırmak amacıyla getirilen unsurun aynı fıkranın (a) bendinde düzenlenen suç için öngörülmediği belirlenerek yapılan incelemede;
+Yapılan yargılama sonunda toplanan deliller karar yerinde incelenip, sanığın suçlarının sübutu kabul, olay niteliğine ve kovuşturma sonuçlarına uygun şekilde vasfı tayin edilmiş, cezayı azaltıcı sebebin niteliği takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre verilen hükümlerde bir isabetsizlik görülmemiş olduğundan, sanık müdafiinin yerinde görülmeyen temyiz itirazlarının reddiyle hükümlerin ONANMASINA, 08.09.2014 tarihinde oybirliğiyle karar verildi.
