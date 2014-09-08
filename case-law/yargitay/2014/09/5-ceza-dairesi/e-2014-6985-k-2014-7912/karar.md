@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2014/6985 E. , 2014/7912 K.
+
+"İçtihat Metni"Başkasına ait banka veya kredi kartının izinsiz kullanılması suçundan ...'ın yapılan yargılanması sırasında; ... 16. Asliye Ceza Mahkemesiyle ... 6. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve ... 16. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde Ö0görülmeyen ... 6. Asliye Ceza Mahkemesinin 10/10/2013 gün ve 2013/72 E. 2013/62 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 08/09/2014 tarihinde oybirliğiyle karar verildi.
