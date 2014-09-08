@@ -1,0 +1,10 @@
+17. Hukuk Dairesi 2014/11281 E. , 2014/11307 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın kısmen kabulüne dair verilen hükmün süresi içinde davalı ... vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+
+- K A R A R -
+
+Davacılar vekili, müvekkilinin sürücüsü ve aynı zamanda işleteni olduğu aracı, davalıların işleteni, sürücüsü ve trafik sigortacısı olduğu aracın çarpması sonucu hasarlandığını, kazanın meydana gelmesine yolda bulunan çukurun neden olduğunu belirterek 7.212,43 TL tamir bedelinin tüm davalılardan, 1.000,00 TL değer kaybının davalı ... şirketi dışındaki davalılardan yasal faizi ile birlikte müştereken ve müteselsilen tahsiline karar verilmesini talep etmiştir.Davalılar, davanın reddini savunmuştur.Yapılan yargılama sonucu davanın reddine dair verilen hüküm; davacı vekili tarafından temyiz edilmekle Dairemizin 06/05/2013 gün 2013/2672 Esas 2013/6439 Karar sayılı ilamı ile bozulmuştur.
+Mahkemece, toplanan deliller ve benimsenen bilirkişi raporuna göre; davalılar ... ve ... ve ... Sigorta A.Ş. hakkındaki maddi tazminat davasının reddine, davalı ...'na yönelik davanın kısmen kabulü ile 7.563,42 TL maddi tazminatın dava tarihinden itibaren işleyecek yasal faizi ile birlikte davalı ...'ndan alınarak davacıya verilmesine, karar verilmiş; hüküm, davalı ... vekili tarafından temyiz edilmiştir.Dosya içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp değerlendirilmesinde, özellikle oluşa uygun olarak düzenlenen uzman bilirkişi raporunda belirtilen kusur oranlarının ve maddi tazminata ilişkin hesaplamanın hükme esas alınmasında bir usulsüzlük bulunmamasına göre, davalı ... vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddiyle usul ve yasaya uygun bulunan hükmün ONANMASINA, aşağıda dökümü yazılı 386,66 TL kalan onama harcının temyiz eden davalı ...'ndan alınmasına 08/09/2014 gününde oybirliğiyle karar verildi.
