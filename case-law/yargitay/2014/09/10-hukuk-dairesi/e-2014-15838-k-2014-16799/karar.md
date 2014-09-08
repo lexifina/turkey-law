@@ -1,0 +1,4 @@
+10. Hukuk Dairesi 2014/15838 E. , 2014/16799 K.
+
+"İçtihat Metni"... adına Av. ... ile Sosyal Güvenlik Kurumu Başkanlığı adına Av. ... aralarındaki dava hakkında ... 12. İş Mahkemesi tarafından verilen 14.05.2013 günlü ve 2011/401 Esas 2013/278 Karar sayılı hükmün, temyizen incelenmesi davalı Kurum avukatı tarafından istenilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Davaya konu 2007/24302–2007/24303–2007/24304–2007/24305 sayılı ödeme emirlerinin arka sayfalarını da içerir şekilde onaylı birer suretleri ile davacıya tebliğine ilişkin tebligat belgesinin ve ayrıca davacının itirazı var ise, bu itirazın ve Kurumca itiraza verilen cevabi yazının tebliğ tarihini de belirtir belge ile birlikte Kurumdan sorularak istenip eklenmesi için dosyanın mahalline GERİ ÇEVRİLMESİNE, davalı Kurum avukatının temyiz itirazlarının bu noksanlık giderilip dosya geldikten sonra incelenmesine 08.09.2014 gününde oybirliğiyle karar verildi.
