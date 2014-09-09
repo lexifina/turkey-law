@@ -1,0 +1,8 @@
+17. Hukuk Dairesi 2014/14847 E. , 2014/11364 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+-K A R A R-
+
+Davalı ...’a daha önce tebligat yapılan adresine Tebligat kanunu 35. maddesine göre tebligat yapılmış ise de davalının yargılama aşamasında duruşmaya katılarak yeni adresini bildirdiği anlaşıldığından davalının "...mah. 21. sokak....apt.Kat;1 Daire;5 merkez ..." adresine usulüne uygun tebligat yapılarak temyiz süresinin beklenmesi ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın mahkemesine geri çevrilmesine karar verilmiş, mahkemece belirtilen adrese kararın tebliği için çıkarılan tebligat muhatabın adresinin kapalı olduğu ve tanınmadığı belirtilerek iade edilmiş, mahkemece davalı ...’a karar tebliği yapılmadan dosyanın gönderildiği anlaşılmıştır.
+Mahkemece davalının bizzat bildirdiği adrese tebligat yapılamadığına ve davalı tarafından yeni bir adres bildirilmediğine göre Tebligat Kanunu’nun 35. maddesi gereğince “Kendisine veya adresine kanunun gösterdiği usullere göre tebliğ yapılmış olan kimse, adresini değiştirirse, yenisini hemen tebliği yaptırmış olan kaza merciine bildirmeye mecburdur. Bu takdirde bundan sonraki tebliğler bildirilen yeni adrese yapılır. Adresini değiştiren kimse yenisini bildirmediği ve adres kayıt sisteminde yerleşim yeri adresi de tespit edilemediği takdirde, tebliğ olunacak evrakın bir nüshası eski adrese ait binanın kapısına asılır ve asılma tarihi tebliğ tarihi sayılacağı da gözetilerek davalı ...’a kararın usulen tebliği ile temyiz süresinin beklenmesi ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın mahkemesine GERİ ÇEVRİLMESİNE 9.9.2014 tarihinde oybirliğiyle karar verildi.
