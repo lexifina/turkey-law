@@ -1,0 +1,13 @@
+12. Ceza Dairesi 2014/12861 E. , 2014/17325 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Dava : 466 sayılı Kanun gereğince tazminat
+Hüküm : Davanın reddi.
+
+Davacı vekilinin 25.04.2005 tarihli dilekçesi ile müvekkili davacının bir suç soruşturması nedeniyle tutuklu kaldığını, yapılan yargılama sonunda üzerine atılı suçtan beraatine hükmedildiğini belirterek 466 sayılı Kanun gereğince maddi ve manevi tazminat istemine ilişkin açılan davanın mahkemece reddine ilişkin hüküm, davalı vekili ve davacı vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Davacı vekilinin temyiz itirazlarının incelenmesinde;
+Davacı vekilinin 03.01.2014 tarihinde tebliğ edilen hükmü, 5320 sayılı Kanun’un 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK’un 310. maddesindeki 1 haftalık yasal temyiz süresinden sonra 30.01.2014 tarihinde temyiz ettiği anlaşılmakla, davacı vekilinin temyiz isteminin 5320 sayılı Kanunun 8/1. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK’un 317. maddesi gereğince REDDİNE,
+Davalı vekilinin temyiz itirazlarının incelenmesine gelince;
+Bozmaya uyularak yapılan incelemeye, toplanan ve karar yerinde açıklanan delillere, mahkemenin kovuşturma sonucunda oluşan inanç ve takdirine, gösterilen gerekçeye ve uygulamaya göre, davalı vekilinin, sair temyiz itirazlarının reddine, ancak;
+Hüküm fıkrasında uygulama maddesi gösterilmeyerek CMK’nın 232/6. maddesine aykırı davranılması, davanın tümüyle reddedilmesi karşısında, davalı hazine yararına Avukatlık Asgari Ücret Tarifesine göre maktu vekalet ücretine hükmedilmesi gerekirken bu konuda ve yine yargılama gideri konusunda hüküm kurulmaması,
+Kanuna aykırı olup, davalı vekilinin kendileri lehine vekalet ücretine hükmedilmesi gerektiğine ve eksik incelemeye ilişkin temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu nedenlerle 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA; ancak, yeniden yargılamayı gerektirmeyen bu konuda, aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden, hükmün 1. fıkrasında yer alan “reddine” ibaresinden önce gelmek üzere “5271 sayılı CMK’nın 223/7. maddesi gereğince” ibaresinin eklenmesi, 2. fıkranın hükümden çıkartılarak “2-Yapılan yargılama giderlerinin davacıdan alınarak hazineye gelir kaydına” “3-Avukatlık Asgari Ücreti Tarifesine göre karar tarihinde geçerli olan 2.640 TL maktu vekalet ücretinin davacıdan alınarak davalı hazineye verilmesine" fıkralarının hükme eklenmesi suretiyle, sair yönleri usul ve kanuna uygun bulunan hükmün isteme uygun olarak DÜZELTİLEREK ONANMASINA, 09.09.2014 tarihinde oybirliğiyle karar verildi.
