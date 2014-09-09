@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2014/7321 E. , 2014/8021 K.
+
+"İçtihat Metni"Güveni kötüye kullanma ve suç eşyasının satın alınması suçlarından sanıklar ... 'ın yapılan yargılanmaları sırasında; ... 9. Sulh Ceza Mahkemesiyle ... 1. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine, CMK'nın 225/1. maddesine ve ... 1. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 9. Sulh Ceza Mahkemesinin 10/10/2013 gün ve 2013/394 E. 2013/775 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 09/09/2014 tarihinde oybirliğiyle karar verildi.
