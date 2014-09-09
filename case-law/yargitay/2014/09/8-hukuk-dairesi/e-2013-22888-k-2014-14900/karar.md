@@ -1,0 +1,15 @@
+8. Hukuk Dairesi 2013/22888 E. , 2014/14900 K.
+
+"İçtihat Metni"MAHKEMESİ : Konya 3. İcra Hukuk Mahkemesi
+TARİHİ : 24/10/2013
+NUMARASI : 2012/867-2013/955
+
+Yukarıda tarih ve numarası yazılı Mahkeme kararının müddeti içinde temyizen tetkiki davalı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden Daire'ye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+KARAR
+
+Alacaklı Vakıflar Bankası A.Ş. tarafından, ipoteğin paraya çevrilmesi yolu ile ilamlı takip başlatılmış, icra emrinin tebliği üzerine ipotek veren üçüncü kişi, icra mahkemesine başvurarak, gönderilen hesap özetine İİK'nun 150/ı maddesi gereğince 8 gün içerisinde itiraz etmiş olması sebebi ile, ilamlı takip yapılamayacağını ileri sürerek icra emrinin iptalini talep ettiği görülmektedir.
+İİK'nun 150/ı maddesinde: "....ipotek akit tablosu kayıtsız ve şartsız bir para borcunu ihtiva etmese dahi, krediyi kullandıran taraf, kredi kullanan tarafa ait cari hesabın kesilmesine veya kısa, orta, uzun vadeli kredi hesabının muacccel kılınmasına ilişkin hesap özetinin veya gayrinakdi kredinin ödenmiş olması nedeniyle tanzim talebinin noter marifetiyle krediyi kullandırıcı tarafa gönderildiğine dair noterde tasdikli bir sureti icra müdürüne ibraz ederse icra müdürü bu Kanun'un 149. maddesi uyarınca işlem yapar" hükmüne yer verilmiştir. Anılan maddenin devamında ihtara itiraz halinde borçlunun İcra Mahkemesine şikayet hakkı bulunduğu, bu halde de krediyi kullandıran tarafın alacağını İİK'nun 68/6 maddesi çerçevesinde diğer belgelerle ispat etmesi gerekliliğine yer verilmiştir.
+Alacaklı Banka tarafından borçluya, noter aracılığıyla ihtarname gönderilmiş, bu ihtarnameye borçlu tarafından itiraz edilmiş ise de, maddede açıklandığı üzere ipoteğin limit ipoteği olması ve ihtarnameye süresi içinde itiraz edilmesi borçluya icra emri gönderilmesine engel teşkil etmez. Sadece İcra Mahkemesine şikayet hakkı verir.
+Şikayetçi N.. Ç.. takipte ipotek veren üçüncü kişi olduğuna göre yukarıda belirtildiği üzere İİK'nun 150/ı. maddesinin son cümlesine göre, ipotek veren üçüncü kişiye hesap özetinin tebliği zorunlu olmayıp, borcun muaccel olması bakımından hesap kat ihtarının tebliği yeterlidir. Bu durumda ipotek veren üçüncü kişinin, İcra Mahkemesinden İİK'nun 33. maddesindeki sebeplere dayanarak icranın durdurulmasını isteme hakkı vardır. İpotek veren anılan maddede öngörülen nitelikte bir itiraz ileri sürülmediğine göre İcra Mahkemesince şikayetin reddine karar verilmesi gerekirken, davacının hesap özetine itiraz ettiği, borcu kabul etmediği ve alacağın yargılamayı gerektirdiği gerekçesiyle takibin iptaline karar verilmesi isabetsizdir..
+SONUÇ: Alacaklı vekilinin temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca BOZULMASINA, taraflarca HUMK'nun 388/4. (HMK m.297/ç) ve İİK'nun 366/3. maddeleri gereğince Yargıtay Daire ilamının tebliğinden itibaren ilama karşı 10 gün içinde karar düzeltme isteğinde bulunulabileceğine,
+09/09/2014 gününde oybirliğiyle karar verildi.
