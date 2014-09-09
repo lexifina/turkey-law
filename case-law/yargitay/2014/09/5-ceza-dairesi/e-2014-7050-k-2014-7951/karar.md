@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2014/7050 E. , 2014/7951 K.
+
+"İçtihat Metni"Silahlı terör örgütüne silah sağlama suçundan sanık ...'in yapılan yargılanması sırasında; ... 1. Çocuk Ağır Ceza Mahkemesiyle ... 5. Çocuk Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve ... 5. Çocuk Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 1. Çocuk Ağır Ceza Mahkemesinin 28/02/2014 gün ve 2014/65 E. 2014/57 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 09/09/2014 tarihinde oybirliğiyle karar verildi.
