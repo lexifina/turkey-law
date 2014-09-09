@@ -1,0 +1,13 @@
+17. Hukuk Dairesi 2014/8154 E. , 2014/11391 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın kısmen kabulüne dair verilen hükmün süresi içinde davalı ... Kurye Ltd.Şti vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+
+-K A R A R-
+
+Davacı vekili, davalı... Kurye Ltd. Şti.nde çalışmakta olan davalı ...’in sürücüsü ve işleteni olduğu ve davalı ...'ne Zorunlu mali mesuliyet sigorta poliçesi ile sigortalı motosiklet ile müvekkiline çarparak yaralanmasına sebep olduğunu belirterek tedavi gideri için harcanan 3.736,00 TL.nin, kaza nedeniyle çalışamadığı günler nedeniyle mahrum kaldığı kazanç kaybı için 16.000,00 TL.nin davalı sürücü ... ve ... Sigorta A.Ş'den tahsiline, 8.000,00 TL manevi tazminatın sürücü ve istihdam eden davalı ... Kurye Ltd. Şti.nden tahsiline karar verilmesini talep etmiştir.
+Davalı ... vekili, sigortalı sürücünün kusuru tespit edilemediğinden davacıya kaza nedeniyle ödeme yapılmadığını, kazanç kaybının ve manevi tazminatın teminat dışı kaldığını belirterek davanın reddini savunmuştur.
+Davalı ... vekili, kazanın davacının telefonla konuşurken aniden yola çıkması nedeniyle gerçekleştiğini ve müvekkilinin kusuru bulunmadığını belirterek davanın reddini savunmuştur.
+Davalı ... Kurye Ltd. Şti, usulüne uygun davetiye tebliğine rağmen davaya cevap vermemiştirMahkemece, bozmaya uyularak yapılan yargılama sonunda, tüm dosya kapsamına göre, davalı ... şirketi hakkında açılan davanın feragat nedeniyle reddine, davacı tarafın maddi tazminat davasının kısmen kabulüne, dava konusu 2.802,00-TL tedavi gideri ile 8.320,50-TL işgücü kaybına yönelik tazminatın davalı ...'dan kaza tarihinden itibaren işleyecek yasal faiziyle birlikte tahsili ile davacı tarafa verilmesine, davacının fazlaya ilişkin maddi tazminat isteminin reddine, davacının manevi tazminat isteminin kısmen kabulü ile 5.000,00-TL manevi tazminatın kaza tarihinden itibaren işleyecek yasal faiziyle birlikte davalı ... ve ... Kurye Gıda Turz. İnş. Rek. San. Tic. Ltd. Şti.nden müştereken ve müteselsilen tahsiline, davacının fazlaya ilişkin manevi tazminat isteminin reddine karar verilmiş; hüküm, davalı ...Kurye Ltd.Şti vekili tarafından temyiz edilmiştir.
+Dosyadaki yazılara, mahkemece uyulan bozma kararı gereğince hüküm verilmiş olmasına göre, davalı ...Kurye Ltd.Şti vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA ve aşağıda dökümü yazılı 66,55 TL kalan onama harcının temyiz eden davalı ... Kurye Ltd. Şti'nden alınmasına 9.9.2014 gününde oybirliğiyle karar verildi.
