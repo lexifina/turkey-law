@@ -1,0 +1,16 @@
+5. Hukuk Dairesi 2014/6339 E. , 2014/20328 K.
+
+"İçtihat Metni"MAHKEMESİ : Özalp Asliye Hukuk Mahkemesi
+TARİHİ : 07/02/2014
+NUMARASI : 2013/15-2014/72
+
+Taraflar arasındaki kamulaştırmasız el atılarak üzerine pilon dikilip enerji nakil hattı geçirilen taşınmazın, pilon yeri bedeli ile irtifak hakkı karşılığının tahsili davasından dolayı yapılan yargılama sonunda: Davanın kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca incelenmesi, davalı idare vekilince verilen dilekçe ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+- K A R A R –
+Dava, kamulaştırmasız el atılarak üzerine pilon dikilip enerji nakil hattı geçirilen taşınmazın, pilon yeri bedeli ile irtifak hakkı karşılığının tahsili istemine ilişkindir.
+Mahkemece, davanın kabulüne karar verilmiş; hüküm, davalı idare vekilince temyiz edilmiştir.
+Bilirkişi incelemesi yaptırılmıştır. Alınan rapor geçersizdir. Şöyle ki;
+1)Bir taşınmazın belediye imar planı içinde olması, olmadığı takdirde belediye veya mücavir alan sınırları içerisinde bulunmakla birlikte belediye hizmetlerinden yararlanması ve etrafının meskun olması halinde arsa olarak kabul edilmesi gerekir.
+Bu nedenle ilgili belediyeden dava konusu taşınmazın belediye sınırları içerisinde kalıp kalmadığı,belediye hizmetlerinden yararlanıp yararlanmadığı , imar planına dahil olup olmadığı sorularak gelecek cevaba göre arsa olarak kabulü durumunda, Kamulaştırma Kanununun 11/1-g maddesi uyarınca emsal karşılaştırması yapılmak suretiyle değer biçilmesi gerektiği düşünülerek; taraflara dava konusu taşınmaza yakın bölgelerden ve yakın zaman içinde satışı yapılan benzer yüzölçümlü satışları bildirmeleri için imkan tanınması, lüzumu halinde re’sen emsal celbi yoluna gidilmesi ve bu emsallere göre değer biçilmesi;emsal alınacak taşınmazların ise satış tarihi itibariyle imar ya da kadastro parselleri olup olmadığı ilgili Belediye Başkanlığı ve Tapu Sicil Müdürlüğünden sorulması, ayrıca dava konusu taşınmazın; imar planındaki konumu, emsallere olan mesafesini de gösterir krokisi ve dava konusu taşınmaz ile emsal taşınmazların resen belirlenen vergi değerleri ve emsal taşınmazların satış akit tablosu getirtilerek, dava konusu taşınmazın değerlendirmeye esas alınacak emsallere göre ayrı ayrı üstün ve eksik yönleri ve oranları açıklanmak suretiyle yapılacak karşılaştırma sonucu değerinin belirlenmesi bakımından, yeniden oluşturulacak bilirkişi kurulu marifetiyle mahallinde keşif yapılarak alınacak rapor sonucuna göre hüküm kurulması gerektiğinin düşünülmemesi,
+2)Dava konusu taşınmazın nitelikleri, geometrik durumları, yüzölçümü ve enerji nakil hatlarının güzergahı dikkate alındığında irtifak hakkı nedeniyle değer düşüklüğü oranlarının taşınmazların tüm değerinin % (2)'sini geçemeyeceği gözetilmeden daha yüksek oranlarda değer düşüklüğü olduğunun kabulü ile irtifak hakkı bedellerinin fazla tespiti,
+Doğru görülmemiştir.
+Davalı idare vekilinin temyiz itirazları yerinde olduğundan hükmün açıklanan nedenlerle H.U.M.K.nun 428. maddesi gereğince BOZULMASINA, peşin alınan temyiz harcının istenildiğinde iadesine ve temyize başvurma harcının Hazineye irad kaydedilmesine, 09.09.2014 gününde oybirliğiyle karar verildi.
