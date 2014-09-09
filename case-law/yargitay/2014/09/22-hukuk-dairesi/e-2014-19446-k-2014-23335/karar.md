@@ -1,0 +1,9 @@
+22. Hukuk Dairesi 2014/19446 E. , 2014/23335 K.
+
+"İçtihat Metni"Y A R G I T A Y İ L A M I
+
+Davacı R.. U.. adına Avukat A.. Ö..davalı Konya S.. Krom M.. Tuğla San. A.Ş. adına Avukat M. T..aralarındaki dava hakkında Konya 1. İş Mahkemesinden verilen 17.04.2013 tarihli ve 2011/446 esas, 2013/232 sayılı kararı Dairenin 15.04.2014 tarihli ve 2013/13053 esas, 2014/8233 karar sayılı ilamıyla BOZULMASINA karar verilmiştir. Davacı avukatınca kararın maddi hataya dayandığı gerekçesiyle ortadan kaldırılması istenilmiş olmakla dosya incelendi, gereği konuşulup düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+Dosya içeriğine göre, Dairemizce temyiz incelemesi sonucunda verilen kararda maddi hata saptanamadığı gibi, maddi hataya dayandığı ileri sürülen hususun hukuki takdire ilişkin olduğu ve 5521 sayılı İş Mahkemeleri Kanunu’nun 8. maddesi gereğince İş Mahkemelerinin kararları ile ilgili Yargıtay kararlarına karşı karar düzeltme istenemeyeceği de dikkate alınarak davacı vekilinin dilekçesinin REDDİNE, 09.09.2014 gününde oybirliği ile karar verildi.
