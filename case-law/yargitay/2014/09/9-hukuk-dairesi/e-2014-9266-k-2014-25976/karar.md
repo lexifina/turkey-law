@@ -1,0 +1,9 @@
+9. Hukuk Dairesi 2014/9266 E. , 2014/25976 K.
+
+"İçtihat Metni"MAHKEMESİ :İŞ MAHKEMESİ
+
+DAVA :Taraflar arasındaki, kıdem tazminatı, ihbar tazminatı, izin ücreti, fazla mesai ücreti, hafta tatili ücreti ile bayram ve genel tatil ücreti alacaklarının ödetilmesi davasının yapılan yargılaması sonunda; ilamda yazılı nedenlerle gerçekleşen miktarın faiziyle birlikte davalıdan alınarak davacıya verilmesine ilişkin hükmün süresi içinde duruşmalı olarak temyizen incelenmesi davalı ... Enerji Üretim Ticaret ve Sanayi A.Ş. Avukatınca istenilmesi üzerine dosya incelenerek işin duruşmaya tabi olduğu anlaşılmış ve duruşma için 09.09.2014 Salı günü tayin edilerek taraflara çağrı kağıdı gönderilmişti. Duruşma günü davalı ... Enerji Üretim Ticaret ve Sanayi A.Ş. adına Avukat ... ile karşı taraf adına Avukat ... geldiler. Duruşmaya başlanarak hazır bulunan avukatların sözlü açıklamaları dinlendikten sonra duruşmaya son verilerek Tetkik Hakimi ... tarafından düzenlenen rapor sunuldu, dosya incelendi gereği konuşulup düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+Dosyadaki yazılara, kararın dayandığı delillerle kanuni gerektirici sebeplere ve özellikle davacı işçinin iş sözleşmesi 05.05.2011 tarihinde feshedilmiş olmakla hükme esas alınan bilirkişi raporunda hesaplamaların bu tarihe kadar yapılmış olmasına, kıdem tazminatı faizinin daha sonraki bir tarih olan 16.12.2011 tarihinden başlatılmasının temyiz eden davalı işveren yararına bulunmasına göre davalı ... Enerji Üretim Ticaret ve Sanayi A.Ş.'nin yerinde görülmeyen temyiz itirazlarının reddiyle usul ve yasaya uygun olan ilk derece mahkemesi kararının bu ilave gerekçeyle ONANMASINA, davacı yararına takdir edilen 1.100.00 TL duruşma avukatlık parası ile aşağıda yazılı temyiz giderinin temyiz eden davalı ... Enerji Üretim Ticaret ve Sanayi A.Ş.'ne yükletilmesine, 09.09.2014 gününde oybirliğiyle karar verildi.
