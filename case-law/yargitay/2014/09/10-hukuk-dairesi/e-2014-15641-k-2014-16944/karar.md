@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2014/15641 E. , 2014/16944 K.
+
+"İçtihat Metni"SGK Başkanlığı adına Av. ... ile 1-... adına Av. ... 2-... Seyahat Tur. Akary. İnş. Gıda Tekstil San. Tic. A.Ş. adına Av. ... 3-... Sigorta A.Ş. adına Av. ... aralarındaki dava hakkında ... 1. Asliye Hukuk Hâkimliğinden İş Mahkemesi sıfatıyla verilen 12.03.2013 günlü ve 2011/227-2013/201 sayılı hükmün Dairemizin 08.04.2014 tarih ve 2013/14958-2014/8136 sayılı ilâmı ile bozulmasına karar verilmiştir. Davalılardan ... vekili tarafından kararın düzeltilmesi istenilmiş olmakla dosya incelendi, gereği konuşulup düşünüldü.
+5521 sayılı İş Mahkemeleri Kanununun 8. maddesinin son fıkrası hükmüne göre, iş mahkemelerinden verilen kararlara karşı karar düzeltme yoluna başvurulamaz. Bu bakımdan, herhangi bir maddi hata da içermeyen Dairemizin bozma ilamına karşı, karar düzeltme isteği niteliğini taşıyan başvurusunun reddi gerekir.
+SONUÇ : Yukarıda yazılı sebepten ötürü karar düzeltme talebinin REDDİNE, 09.09.2014 gününde oybirliğiyle karar verildi.
