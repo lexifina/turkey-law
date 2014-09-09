@@ -1,0 +1,12 @@
+13. Ceza Dairesi 2014/1596 E. , 2014/24671 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre; suçun sanık tarafından işlendiğini kabulde ve nitelendirmede usul ve yasaya aykırılık bulunmadığı anlaşılmış, diğer temyiz itirazları da yerinde görülmemiştir.
+Ancak;
+1-Temel cezanın tayininde dayanılan gerekçelere göre takdir hakkı kullanılarak hürriyeti bağlayıcı cezanın alt sınırdan belirlenmesine karşılık adalet ve hakkaniyet ölçülerine aykırı olarak aynı gerekçelerle alt sınırın üzerinde adli para cezası tespit etmek ve 5237 sayılı TCK'nın 52/1 maddesindeki düzenlemeye göre “tam gün” ibaresi yerine “iş günü” ibaresi kullanılmak suretiyle temel adli para cezasının belirlenmesi,
+2-6183 sayılı Kanunun 106/1. maddesinde belirlenen 20 TL’den az gerçekleşen yargılama masrafının, 6352 sayılı Kanunun 100. maddesi ile eklenen 5271 sayılı CMK'nın 324/4 maddesi gereğince Devlet Hazinesine yüklenmesine karar verilmesi gerektiğinin düşünülmemesi,
+Bozmayı gerektirmiş, sanık ...’un temyiz istemi bu itibarla yerinde görülmüş olduğundan, hükmün açıklanan nedenle isteme aykırı olarak BOZULMASINA, bozma nedeni yeniden yargılama yapılmasını gerektirmediğinden, 5320 sayılı Yasanın 8/1. maddesi yollamasıyla 1412 sayılı CMUK'un 322. maddesinin verdiği yetkiye dayanılarak, hüküm fıkrasının 5237 sayılı TCK'nın 165/1. maddesinin uygulanmasına ilişkin bölümünden “100 iş günü” ibaresinin çıkarılarak, yerine “5 tam gün” ve 62. maddesinin uygulanmasına ilişkin bölümünden “83 iş günü karşılığı 1.660 TL.” ibaresinin çıkarılarak, yerine “4 tam günü karşılığı 80 TL.” ibarelerinin eklenmesi suretiyle sonuç doğrudan adli para cezasının 80 TL. olarak belirlenmesi; yargılama gideri ile ilgili bölümünden 19,65 TL yargılama giderinin sanıktan tahsiline ilişkin bölümün çıkartılması ve yerine "toplam 19,65 TL yargılama giderinin 6183 sayılı Kanunun 106/1. maddesinde belirlenen 20 TL’den az olması nedeniyle 6352 sayılı Kanunun 100. maddesi ile eklenen 5271 sayılı CMK'nın 324/4 maddesi gereğince Devlet Hazinesine yüklenmesine” cümlesinin eklenmesi suretiyle, diğer yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 09.09.2014 tarihinde oybirliğiyle karar verildi.
