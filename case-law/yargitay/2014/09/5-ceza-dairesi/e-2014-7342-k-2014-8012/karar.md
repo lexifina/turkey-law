@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2014/7342 E. , 2014/8012 K.
+
+"İçtihat Metni"... Valiliği İl Gıda, Tarım ve Hayvancılık Müdürlüğü'nce hakkında idari para cezası verilmiş olan ... Tohum A.Ş vekilinin idari para cezasına itiraz istemine ilişkin olarak yapılan yargılama sırasında; ... 1. Sulh Ceza Mahkemesiyle ... 1. Sulh Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, ... 1. Sulh Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 1. Sulh Ceza Mahkemesinin 02/05/2013 gün ve 2013/314 Değişik İş sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 09/09/2014 tarihinde oybirliğiyle karar verildi.
