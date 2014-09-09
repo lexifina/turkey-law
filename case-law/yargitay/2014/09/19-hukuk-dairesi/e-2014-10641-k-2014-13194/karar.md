@@ -1,0 +1,10 @@
+19. Hukuk Dairesi 2014/10641 E. , 2014/13194 K.
+
+"İçtihat Metni" Davacı ... vek.Av.... ile davalı ....arasında görülen dava hakkında ... 1.Asliye Hukuk (Ticaret Mah.sıfatıyla) Mahkemesinden verilen 18.12.2012 gün ve 2010/141-2012/550 E.K.sayılı hükmün onanmasına ilişkin Dairemizin 27.02.2014 gün ve 2014/433-3852 E.K. sayılı ilamına karşı davacı vekili tarafından süresi içinde karar düzeltme yoluna başvurulmuş olmakla dosya incelendi, gereği konuşulup düşünüldü.
+
+- K A R A R -
+
+Dava, satın alınan biçerdöverin ayıplı olduğu iddiasına dayalı tazminat istemine ilişkindir. Mahkemece, davalı vekili tarafından süresinde zamanaşımı definin ileri sürülmediği, ancak davacı vekilinin savunmanın genişletilmesine itirazda bulunmadığı, dava zamanaşımın da geçtiği gerekçeleriyle davanın reddine karar verilmiştir. Hükmün davacı vekili tarafından temyiz edilmesi üzerine karar Dairemizce onanmış olup, davacı vekili karar düzeltme isteminde bulunmuştur.
+Dava dilekçesinin 22.2.2010 tarihinde tebliği üzerine yasal cevap süresi geçtikten sonra 12.3.2012 tarihinde zamanaşımı def’ini de içeren cevap dilekçesi davalı vekili tarafından mahkemeye sunulmuştur. 8.4.2010 tarihli duruşmada cevap dilekçesi davacı vekiline duruşma sırasında okunmadan sadece tebliğ edilmiş, davacı vekili tarafından aynı günlü (8.4.2010) dilekçe ile cevap verme süresinin geçmesinden sonra zamanaşımı def’inde bulunulamayacağı belirtilerek savunmanın genişletilmesine muvafakat etmediklerini bildirmiştir. Bu durumda davacı vekilinin savunmanın genişletilmesine itirazda bulunmadığı gerekçesiyle zamanaşımından dolayı davanın reddine karar verilmesi doğru değildir.
+Davacı vekilinin bu yöne ilişkin karar düzeltme talebi yerinde olduğundan Dairemizin onama kararının kaldırılarak, yerel mahkeme kararının açıklanan gerekçeyle bozulmasına karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin karar düzeltme isteminin kabulü ile Dairemizin 27.2.2014 gün, 2014/433 E, 2014/3852 K sayılı onama kararının kaldırılmasına ve yerel mahkeme hükmünün BOZULMASINA, peşin harcın istek halinde iadesine, 09.09.2014 gününde oybirliğiyle karar verildi.
