@@ -1,0 +1,10 @@
+15. Ceza Dairesi 2013/3479 E. , 2014/14187 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Ceza Mahkemesi
+SUÇ : Güveni kötüye kullanma
+HÜKÜM : Beraat
+
+Dosya incelenerek gereği düşünüldü;
+Güveni kötüye kullanma suçunun oluşabilmesi için; failin bir malın zilyedi olması, malın iade edilmek veya belirli bir şekilde kullanmak üzere faile rızayla tevdi ve teslim edilmesi, failin kendisine verilen malı, veriliş gayesinin dışında, zilyedi olduğu malda malikmiş gibi satması, rehnetmesi tüketmesi, değiştirmesi veya bozması ve benzeri şekillerde tasarrufta bulunması ya da devir olgusunu inkar etmesi şeklinde, kendisine veya başkasına yarar sağlaması gerekmektedir.
+Katılanın, bir suçtan ... Cezaevi'ne girmesi nedeni... plakalı aracını içindeki eşya ve evraklarla birlikte boşandığı eşi Berin'in evine bırakılması için yanında çalışan tanık ... teslim ettiği, tanığın o dönem katılanın ortağı olan sanık ...'u aradığı ve birlikte eşyaları ... evine bırakmak için gittikleri, birkaçı dışında eşyaları araçla birlikte teslim ettikleri, ardından kalan eşyaları sanığın katılana teslim edilmesi amacıyla kargo vasıtası ile cezaevine yolladığı kargo faturası ve Cezaevi tutanağı, sanık savunması, katılan ve tanıkların beyanları ve tüm dosya kapsamıdan anlaşılmakla, sanığın katılana ait olan eşyaları teslim etmediği ve kendi üzerinde katılana ait eşya kaldığına dair her türlü şüpeden uzak kesin ve inandırıcı delil bulunmadığı, keza katılanın eşyaları teslim gayesi ile sanığa teslim etmemesi karşısında sanık ile katılan arasında bir güven ilişkisi bulunmadığı, bu kapsamda ardaki ilişkinin hukuki ihtilaf konusu teşkil ettiği anlaşılmakla sanığın beraatine yönelik mahkemenin kabul ve uygulamasında bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, katılan vekilinin yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA, 09/09/2014 tarihinde oybirliği ile karar verildi.
