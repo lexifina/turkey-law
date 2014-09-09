@@ -1,0 +1,11 @@
+10. Hukuk Dairesi 2014/13593 E. , 2014/16926 K.
+
+"İçtihat Metni"Mahkemesi :İş Mahkemesi
+
+Dava, tarım Bağ-Kur sigortalılığının tespiti istemine ilişkindir.
+Mahkemece, bozma üzerine, ilamında belirtildiği şekilde, davanın kısmen kabulüne, kısmen reddine karar verilmiştir.
+Hükmün, davalı Kurum avukatı tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+Dairemizin, 2012/ 19799 - 2012/ 19435 sayılı bozma ilamına direnilmesi sonrası YHGK'nın 2013/ 10 – 1865, 2013/ 1731 sayılı bozma ilamına uyulması üzerine yapılan yargılama sonunda, davacı vekilinin, prim tevkifatı bulunmayan yıllar yönünden vazgeçtiklerine dair beyanı esas alınarak yazılı şekilde karar verildiği anlaşılmkatadır.
+Davanın yasal dayanağı, 01.10.2008 tarihinde yürürlüğe giren 5510 sayılı Sosyal Sigortalar ve Genel Sağlık Sigortası Kanununun geçiş hükümlerini içeren Geçici 7. maddesi gereğince 2926 sayılı Kanun olup, anılan Kanunun 5/2. maddesinde, “sigortalı olmak hak ve yükümlülüğünden vazgeçilemeyeceği ve kaçınılamayacağı belirtilmiştir.
+Öte yandan, 1086 sayılı Mülga Hukuk Usulü Muhakemeleri Kanunu ile 6100 sayılı Hukuk Muhakemeleri Kanununda “davanın atiye bırakılması” veya “davanın atiye terki” olarak adlandırılan kavramlara yer verilmemiştir. Davanın atiye bırakılması, somut uyuşmazlıkta olduğu gibi, çoğunlukla davanın geri alınması şeklinde ortaya çıkmaktadır. “Davanın geri alınması”nda davacı hakkından feragat etmemekte, ileride tekrar dava açabilme hakkını saklı tutarak, şimdilik davayı takip etmeyerek, geri almaktadır. Davanın geri alınması ile, dava baştan itibaren açılmamış sayılır ve sonuçları ortadan kalkar.
+Yukarıda belirtilen nedenlerle, dosyadaki yazılara, kararın dayandığı delillerle kanuni gerektirici sebeplere ve özellikle, 01.5.1995- 31.12.2003 döneminin dışına ilişkin olarak, hüküm fıkrasının 2. bendinde yer alan "vazgeçme nedeniyle DAVANIN REDDİNE" ifadesinin, davanın anılan geri alınması şeklinde değerlendilmesinin mümkün bulunmasına göre, yerinde görülmeyen bütün temyiz itirazlarının reddiyle usûl ve kanuna uygun olan hükmün ONANMASINA, 09.09.2014 gününde oybirliğiyle karar verildi.
