@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2014/7065 E. , 2014/8000 K.
+
+"İçtihat Metni"Çocuğun kaçırılması ve alıkonulması suçundan sanık ...'nin yapılan yargılanması sırasında; ... 11. Sulh Ceza Mahkemesiyle (kapatılan ...4. Sulh Ceza Mahkemesi), ... 6. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve ... 6. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 11. Sulh Ceza Mahkemesiyle (kapatılan Beyoğlu 4. Sulh Ceza Mahkemesi) 02/06/2011 gün ve 2010/2723 E. 2011/1754 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 09/09/2014 tarihinde oybirliğiyle karar verildi.
