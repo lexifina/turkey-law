@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2014/7332 E. , 2014/8018 K.
+
+"İçtihat Metni"6136 sayılı Yasa kapsamında kalan bıçağın müsadere talebi ile ilgili olarak yapılan yargılaması sırasında; ... 1. Sulh Ceza Mahkemesiyle ... 5. Çocuk Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve ... 5. Çocuk Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 1. Sulh Ceza Mahkemesinin 23/09/2013 gün ve 2013/445 Değişik İş sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 09/09/2014 tarihinde oybirliğiyle karar verildi.
