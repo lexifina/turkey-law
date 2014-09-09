@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2014/7343 E. , 2014/8011 K.
+
+"İçtihat Metni"...Gıda Sanayi Ticaret A.Ş. hakkında ... Valiliği İl Gıda Tarım ve Hayvancılık Müdürlüğünce verilen idari para cezasına şirket vekili tarafından yapılan itiraz üzerine yapılan yargılanması sırasında; ... 1. Sulh Ceza Mahkemesiyle Pamukova Sulh Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine ve Pamukova Sulh Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 1. Sulh Ceza Mahkemesinin 16/07/2012 gün ve 2012/411 Değişik İş sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 09/09/2014 tarihinde oybirliğiyle karar verildi.
