@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2014/7029 E. , 2014/7976 K.
+
+"İçtihat Metni"Mala zarar verme ve silahla tehdit suçlarından sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında;... 2. Asliye Ceza Mahkemesiyle... Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+Bergama Ağır Ceza Mahkemesinin itiraz üzerine verdiği 20/02/2014 gün ve 2014/204 Değişik İş sayılı kararın zımni görevsizlik kararı niteliğinde olduğu gözetilerek yapılan incelemede;
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve... Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen... 2. Asliye Ceza Mahkemesinin 17/12/2013 gün ve 2013/49 E. 2013/196 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 09/09/2014 tarihinde oybirliğiyle karar verildi.
