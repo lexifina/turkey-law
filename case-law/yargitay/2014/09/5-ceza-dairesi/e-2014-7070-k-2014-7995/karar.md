@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2014/7070 E. , 2014/7995 K.
+
+"İçtihat Metni"Kasten yaralama ve hakaret suçlarından sanıklar ..., 'ün yapılan yargılanmaları sırasında; ... 10. Asliye Ceza Mahkemesiyle ... 11. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve ... 10. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 11. Ağır Ceza Mahkemesinin 19/02/2014 gün ve 2014/44 E. 2014/21 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 09/09/2014 tarihinde oybirliğiyle karar verildi.
