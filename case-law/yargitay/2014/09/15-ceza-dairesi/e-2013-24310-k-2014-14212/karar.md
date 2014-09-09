@@ -1,0 +1,10 @@
+15. Ceza Dairesi 2013/24310 E. , 2014/14212 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Mala zarar verme
+HÜKÜM : Beraat
+
+Dosya incelenerek gereği düşünüldü;
+Mala zarar verme suçu başkasının mülkiyetinde bulunan taşınır veya taşınmaz malın kısmen veya tamamen yıkılması, tahrip edilmesi, yok edilmesi, bozulması kullanılamaz hâle getirilmesi veya kirletilmesiyle oluşur. Bu bakımdan,söz konusu suç, seçimlik hareketli bir suçtur. Yıkma, yalnızca taşınmazlar için söz konusudur. Taşınmazın önceki kullanış biçimine uygun olarak bir daha kullanılamaz duruma getirilmesini ifade eder. Yok etme, suça konu şeyin maddî varlığını ortadan kaldırmaktır. Bozma,suça konu şeyin, amacına uygun olarak kullanılması olanağını ortadan kaldırmaktır. Kirletme, başkasının binasının duvarına yazı yazmak, resim yapmak, afiş ve ilân yapıştırmak şeklinde gerçekleştirilmektedir.
+Katılan ...'ın sütünden faydalandığı ineğini yazın otlatması için köyün çobanı sanık ...'a verdiği, sabahları ineği toplanma yerine kendisinin götürüp çobana teslim ettiği, akşamları da toplanma yerine gidip teslim aldığı, 9 Temmuz 2010 günü hayvanı sanık ...'dan teslim aldığında kuyruğunun kesilmiş olduğunu gördügü, ...'a sorduğunda, "onu bilmiyorum, görmedim" dediği, bu olaydan bir hafta on gün sonra ...'ın işi nedeni ile yerine hayvanlara bakması için sanık ...'u getirdiği, 19 Temmuz 2010 günü sanık ...'dan ineğini teslim alan katılan ...'ın hayvanın cinsel organının kesilmiş olduğunu gördügü, bu şekilde sanıkların katılanın hayvanına zarar verdikleri iddia edilen somut olayda; hayvanda meydana gelen zararı sanıkların gerçekleştirdikleri yönünde her türlü şüpheden uzak, kesin ve inandırıcı delil bulunmadığı anlaşılmakla, mahkemenin sanıkların beraatlerine yönelik kabul ve uygulamasında bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, o yer Cumhuriyet savcısının yerinde görülmeyen temyiz itirazlarının reddiyle, hükmün ONANMASINA, 09/09/2014 tarihinde oybirliği ile karar verildi.
