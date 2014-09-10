@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2014/6939 E. , 2014/8166 K.
+
+"İçtihat Metni"Tehdit suçundan sanık ...'nin yapılan yargılanması sırasında; ... 37. Sulh Ceza Mahkemesiyle ... 6. Sulh Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve ... 37. Sulh Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 6. Sulh Ceza Mahkemesinin 21/10/2013 gün ve 2013/1355 E. 2013/1430 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 10/09/2014 tarihinde oybirliğiyle karar verildi.
