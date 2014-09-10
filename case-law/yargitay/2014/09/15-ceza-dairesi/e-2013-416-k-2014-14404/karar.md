@@ -1,0 +1,10 @@
+15. Ceza Dairesi 2013/416 E. , 2014/14404 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Ceza Mahkemesi
+SUÇ : Bedelsiz senedi kullanma
+HÜKÜM : Beraat
+
+Dosya incelenerek gereği düşünüldü;
+Bedelsiz senedi kullanma suçunun oluşabilmesi için; sanığın elinde borçlusunca bedelinin tamamı ya da kısmen ödenmiş bir senet olmalı ve bunu kısmen veya tamamen ödenmemiş gibi tahsile sokması veya bir başkasına devretmesi gerekmektedir. Borcun bir bölümü ödenmiş ve geri kalan miktar için elinde tuttuğu senedi, tümü veya kalandan fazla miktarı için kullanan sanığın fiili de bedelsiz senedi kullanma suçunu oluşturacaktır.
+Somut olayda, katılanların sanığın iş yerine giderek ... A.Ş den aldıkları ... marka ...plakalı traktörü 4.000 liralık borcunu ödeyemediklerinden dolayı sanığa satmak istedikleri, ayrıca bu traktörün yerine sanığın iş yerinden, ... marka ..plakalı traktörü 10.000,00 TL senet karşılığı borçlanarak satın aldıkları, ve eski traktörü sanığa sattıkları,katılanların aldıkları yeni traktör için bir miktar ödeme yaptıktan sonra kalan borcunu ödeyemedikleri, bu nedenle ... marka traktörü satması için sanığa geri getirdikleri, sanığın 10.000 liralık senedi iade ettiği, katılanların traktörün noterden devrini yapıncaya kadar teminat olarak 5.000 liralık senet imzalattığı, katılanların ... marka traktörün devrini yapmalarına rağmen sanığın 5.000 liralık senedi iade etmeyip icraya koyarak üzerine atılı bedelsiz senedi kullanma suçunu işlediği iddia edilmiş ise de; katılanlar ve sanık beyanları, çeklerin fotokopisi, ödeme emri, tanık beyanları ile tüm dosya kapsamına göre sanığın üzerine atılı suçu işlediğine dair her hangi bir delil elde edilmediğinden bu gerekçelere dayanan mahkemenin kabulünde bir isabetsizlik bulunmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre katılanların yerinde görülmeyen temyiz itirazlarının reddiyle, hükmün ONANMASINA, 10.09.2014 tarihinde oybirliğiyle karar verildi.
