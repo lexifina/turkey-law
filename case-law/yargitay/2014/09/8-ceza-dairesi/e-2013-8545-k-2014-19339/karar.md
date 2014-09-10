@@ -1,0 +1,11 @@
+8. Ceza Dairesi 2013/8545 E. , 2014/19339 K.
+
+"İçtihat Metni"Tebliğname No : 11 - 2011/269986
+MAHKEMESİ : Antalya 12. Asliye Ceza Mahkemesi
+TARİHİ : 24/05/2011
+NUMARASI : 2011/7 (E) ve 2011/225 (K)
+SUÇ : Banka veya kredi kartlarının kötüye kullanılması
+
+Gereği görüşülüp düşünüldü:
+
+Oluşa ve tüm dosya kapsamına göre; bir firmada görevli olan sanığın, suç tarihine yakın tarihlerde müşterilerden elde ettiği kart bilgileri ile bir internet hizmetleri firmasına ait internet sitesinden, internet ortamında alışveriş için sanal kartlar oluşturduğu iddiasıyla başkaca soruşturma ve dava açıldığı, sanık hakkında, çalıştığı firmadan alışveriş yapan Sefure isimli müşterinin bilgi ve rızası dışında kart bilgileri ile bahsi geçen internet sitesinden işlem yapıldığından Antalya Cumhuriyet Başsavcılığı'nın 2009/65298 esas no'lu soruşturma yürütüldüğü, yine aynı şekilde sanığın çalıştığı firmadan alışveriş yapan Halil'in kart bilgilerini kullanarak yukarda belirtilen internet sitesinden sanal kart alımları yaptığından hakkında Antalya 4. Asliye Ceza Mahkemesine 2009/645 esas no'lu dosya kapsamında kovuşturma bulunduğu, sanığın bu dosya kapsamında alınan beyanın- da atılı suçu ikrar ederek, bahis oynamak için müşteriden elde ettiği kart bilgileri ile sanal kart satın aldığını beyan ettiği gözetilerek anılan dosyalar incelenip bu davayı ilgilendiren delillerin onaylı suretlerinin yöntemince dosya arasına konulması, ayrıca sanığın iş bu dosyadaki harcamaları yaptığı yerler ile bahsi geçen dosyalardaki yerlerin aynı olup olmadığının tespiti, sanığın suç tarihinde çalıştığı firmada gerekli araştırma yapılarak müştekiye satışı yapan görevli olup olmadığının tespiti, satın alınan sanal kartların kullanılp kullanılmadıkları, kullanıldıkları takdirde nerede kullanıldıkları, teslimat olup olmadığı, teslimat fişi var ise, temini ile gerekli imza inlemesi yapılarak sonucuna göre sanığın hukuki durumunun takdir ve tayini gerektiği gözetilmeden, eksik araştırma ile yazılı şekilde hükümler kurulması, Yasaya aykırı, Cumhuriyet Savcısının ve katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi gereğince (BOZULMASINA), 10.09.2014 gününde oybirliğiyle karar verildi.
