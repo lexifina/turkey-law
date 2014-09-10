@@ -1,0 +1,8 @@
+3. Ceza Dairesi 2014/24631 E. , 2014/29022 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Ceza Mahkemesi
+HÜKÜM : Hükmün açıklanmasının geri bırakılması
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü;
+Hükmün açıklanmasının geri bırakılması kararın 5271 sayılı CMK’nin 231/12 madde ve fıkrası uyarınca itirazı kabil olduğu gözetilerek, ilgili merci tarafından tetkik edilmek üzere dosyanın incelenmeksizin mahalline İADESİNE, 10.09.2014 gününde oybirliğiyle karar verildi.
