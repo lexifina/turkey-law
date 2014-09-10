@@ -1,0 +1,11 @@
+8. Ceza Dairesi 2014/11253 E. , 2014/19335 K.
+
+"İçtihat Metni"
+
+Banka veya kredi kartlarının kötüye kullanılması suçundan sanık ... hakkında 22.03.2010 tarihli verilen hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanmasına ve 5237 sayılı TCK.nun 245/1. madde ve fıkrası uyarınca hükümlülüğüne dair; (...) Asliye Ceza Mahkemesinin 18.03.2013 gün, 2012/1597 esas, 2013/285 karar sayılı hükmün süresi içinde Yargıtay'ca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı C.Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+Gereği görüşülüp düşünüldü:
+Denetim süresi içinde kasten yeni bir suç işleyen sanık hakkında açıklanan hükümde, CMK.nun 231/11. madde ve fıkrasına aykırı olarak, hapis cezasının paraya çevrilmesine karar verilmesi aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin soruşturma sonucunda oluşan inanç ve takdirine, suçların oluşumuna ve niteliğine uygun kabul ve uygulamasına, hukuka uygun, yasal ve yeterli olarak açıklanan gerekçeye göre sanığın, yerinde görülmeyen temyiz itirazlarının reddine, ancak:
+1- Sanık hakkında temel hapis cezaları alt sınırdan tayin edildiği halde, aynı gerekçelerle adli para cezasına esas birim gün sayılarının alt sınırın üstünde belirlenmesi suretiyle hükümlerde çelişkiye neden olunması,
+2- 5237 sayılı TCK.nun 52/4. madde ve fıkrası uyarınca infazda durak- samaya neden olacak şekilde ödenmeyen adli para cezasının hapse çevrileceğinin belirtilmemesi,
+Yasaya aykırı ise de, yeniden yargılama yapılmasını gerektirmeyen bu hususların, 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nun 322. maddesi gereğince düzeltilmesi mümkün bulunduğundan, TCK.nun 245/1. madde ve fıkraları uyarınca hapis cezası yanında tayin olunan adli para cezasına esas alınan 30 günün 5 güne, TCK.nun 168/1. madde uyarınca belirlenen 10 günün 1 güne, TCK.nun 62. maddesi uyarınca belirlenen 8 günün 1 güne ve aynı yasanın 52. maddesi uyarınca tayin olunan 160 lira adli para cezasının ise 20 liraya indirilmesi ve hükümde 6. fıkranın sonuna “ödenmeyen adli para cezasının hapse çevrileceğinin ihtarına” ibaresi eklenmek suretiyle hükmün (DÜZELTİLEREK ONANMASINA), 10.09.2014 gününde oybirliğiyle karar verildi.
