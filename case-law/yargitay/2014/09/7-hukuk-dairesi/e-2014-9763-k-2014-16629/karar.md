@@ -1,0 +1,16 @@
+7. Hukuk Dairesi 2014/9763 E. , 2014/16629 K.
+
+"İçtihat Metni"Mahkemesi : Çorum 2. İş Mahkemesi
+Tarihi : 10/04/2014
+Numarası : 2013/292-2014/158
+
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davacı vekili tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+1- Dosyadaki yazılara, hükmün Dairemizce de benimsenmiş bulunan yasal ve hukuksal gerekçeleriyle dayandığı maddi delillere ve özellikle bu delillerin takdirinde bir isabetsizlik görülmemesine göre davacının aşağıdaki bendin kapsamı dışında kalan temyiz itirazlarının reddine,
+2- Davacı, davalı işyerinde 06/05/2011 - 20/09/2012 tarihleri arasında şoför olarak çalıştığını, iş akdinin davalı tarafından haksız şekilde feshedildiğini, haftada 7 gün 6.30-22.30 saatleri arasında çalıştığını bildirerek kıdem ve ihbar tazminatı ile fazla mesai, genel tatil, hafta tatili ve yıllık izin ücreti alacaklarının tahsilini talep etmiştir.
+Davalı, davacının başka bir iş bulmak suretiyle işten ayrıldığını, çıkarken de el yazısı ile istifa dilekçesi verdiğini ve başka bir alacağının da bulunmadığını savunarak davanın reddini istemiştir.
+Mahkemece davanın kısmen kabulüne karar verilmiştir.
+Taraflar arasında düzenlenen ibranamenin geçerliliği konusunda uyuşmazlık bulunmaktadır.
+Türk Hukukunda ibra sözleşmesi 01.07.2012 tarihinde yürürlüğe giren 6098 sayılı Türk Borçlar Kanunu’nda düzenlenmiş olup, kabul edilen Yasanın 132 inci maddesinde “Borcu doğuran işlem kanunen veya taraflarca belli bir şekle bağlı tutulmuş olsa bile borç, tarafların şekle bağlı olmaksızın yapacakları ibra sözleşmesiyle tamamen veya kısmen ortadan kaldırılabilir” şeklinde kurala yer verilmiştir.
+İş ilişkisinde borcun ibra yoluyla sona ermesi ise 6098 sayılı Türk Borçlar Kanunu’nun 420 inci maddesinde öngörülmüştür. Sözü edilen hükme göre, işçinin işverenden alacağına ilişkin ibra sözleşmesinin yazılı olması, ibra tarihi itibarıyla sözleşmenin sona ermesinden başlayarak en az bir aylık sürenin geçmiş bulunması, ibra konusu alacağın türünün ve miktarının açıkça belirtilmesi, ödemenin hak tutarına nazaran noksansız ve banka aracılığıyla yapılması şarttır. Bu unsurları taşımayan ibra sözleşmeleri veya ibraname kesin olarak hükümsüzdür. Hakkın gerçek tutarda ödendiğini ihtiva etmeyen ibra sözleşmeleri veya ibra beyanını muhtevi diğer ödeme belgeleri, içerdikleri miktarla sınırlı olarak makbuz hükmündedir. Bu hâlde dahi, ödemelerin banka aracılığıyla yapılmış olması gerekir.
+Somut olayda davacının imzasını havi, iş akdinin fesih tarihi olan 15.11.2012 tarihli “İbra ve Feragatname” başlıklı belgeden, hangi alacağın ne miktarda olduğu ve ne surette ödendiği belirtilmeden, davacının bazı işçilik alacakları yönünden davalıyı ibra ettiği anlaşılmaktadır. Söz konusu ibraname yukarıda da belirtildiği üzere, 6098 sayılı Türk Borçlar Kanunu 420. maddesi çerçevesinde geçerli bir ibraname olmayıp, mahkemece bu husus göz önüne alınmadan yazılı gerekçe ile fazla mesai, milli bayram ve genel tatil ücreti ile yıllık izin ücreti alacakları yönünden davanın reddine karar verilmiş olması hatalı olup bozma nedenidir.
+SONUÇ: Temyiz olunan kararın yukarıda yazılı nedenle BOZULMASINA, temyiz harcının istek halinde davacıya iadesine, 10.09.2014 gününde oybirliği ile karar verildi.
