@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2014/6412 E. , 2014/8077 K.
+
+"İçtihat Metni"Uyuşturucu ve uyarıcı madde ticareti suçundan sanık ...'in yapılan yargılanması sırasında; ... 23. Ağır Ceza Mahkemesiyle (TMK'nın 10. madde ile görevli)... 2. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve ... 23. Ağır Ceza Mahkemesi (TMK'nın 10. madde ile görevli) kararındaki gerekçeye göre, yerinde görülmeyen... 2. Ağır Ceza Mahkemesinin 18/11/2013 gün ve 2013/278 E. 2013/210 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 10/09/2014 tarihinde oybirliğiyle karar verildi.
