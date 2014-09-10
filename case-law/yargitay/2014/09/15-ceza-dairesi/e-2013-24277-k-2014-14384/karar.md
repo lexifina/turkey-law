@@ -1,0 +1,10 @@
+15. Ceza Dairesi 2013/24277 E. , 2014/14384 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Kamu malına zarar verme
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+Mala zarar verme suçu başkasının mülkiyetinde bulunan taşınır veya taşınmaz malın kısmen veya tamamen yıkılması, tahrip edilmesi, yok edilmesi, bozulması kullanılamaz hâle getirilmesi veya kirletilmesiyle oluşur. Bu bakımdan, söz konusu suç, seçimlik hareketli bir suçtur. Yıkma, yalnızca taşınmazlar için söz konusudur. Taşınmazın önceki kullanış biçimine uygun olarak bir daha kullanılamaz duruma getirilmesini ifade eder. Yok etme, suça konu şeyin maddî varlığını ortadan kaldırmaktır. Bozma, suça konu şeyin, amacına uygun olarak kullanılması olanağını ortadan kaldırmaktır. Kirletme, başkasının binasının duvarına yazı yazmak, resim yapmak, afiş ve ilân yapıştırmak şeklinde gerçekleştirilmektedir.
+Somut olayda; 18/03/2011 günü saat 19:30 sıralarında tanık olarak dinlenilen ...'ın yönetimindeki.... plakalı ... numaralı İETT otobüsü ile ... doğru seyir halindeyken ... ışıklara geldiğinde sanığın yönetimindeki ... plakalı otomobil ile karşılaşmış, yol otobüse aitken havale geçirdiği iddia edilen küçük çocuğu hastahaneye götürmek telaşındaki sanığın ters yöne girmesine rağmen yol istediği, bu nedenle tartıştıkları, tartışma sırasında karşılıklı olarak küfürleştikleri, sinirlenen sanığın otomobilinden inip otobüsün camına vurarak onun kırılmasına neden olduğu, sanığın bu şekilde üzerine atılı kamu malına zarar verme suçunu işlediğinin iddia edildiği olayda; tanıkların ifadeleri, sanığın ikrarı ve tüm dosya kapsamına göre suçun sanık tarafından işlendiği sabit olmakla bu gerekçelere dayanan mahkemenin kabulünde bir isabetsizlik bulunmamıştır
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın yerinde görülmeyen temyiz itirazlarının reddiyle, hükmün ONANMASINA, 10.09.2014 tarihinde oybirliğiyle karar verildi.
