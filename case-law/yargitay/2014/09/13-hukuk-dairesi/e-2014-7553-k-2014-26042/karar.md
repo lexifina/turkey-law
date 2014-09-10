@@ -1,0 +1,17 @@
+13. Hukuk Dairesi 2014/7553 E. , 2014/26042 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki alacak davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın reddine yönelik olarak verilen hükmün süresi içinde davacı avukatınca temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+
+KARAR
+
+Davacı, davalılardan ... Otosan Otomotiv A.Ş.'nin ürettiği aracı diğer davalı şirketten satın aldığını, fabrikasyon hatası sebebi ile yetkili bayide durumu tespit ettirdiğini; ihtarname çekilmesine rağmen yanıt verilmediğini ileri sürerek aracın yenisi ile değiştirilmesine, mümkün değilse, imalat hataları nedeniyle 20.000 TL değer kaybına mahsuben şimdilik 10.000,00 TL'nin davalılardan tahsiline karar verilmesini istemiştir.
+Davalı ... Otosan Otomotiv A.Ş davanın reddini dilemiştir.
+Mahkemece, Asliye Ticaret Mahkemesi sıfatı ile yargılamaya devam edilerek davanın reddine karar verilmiş, hüküm; davacı, tarafından temyiz edilmiştir.
+1-4822 sayılı yasa ile değişik 4077 sayılı Tüketicinin Korunması Hakkında Kanunun Amaç başlıklı 1. maddesinde yasanın amacı açıklandıktan sonra kapsam başlıklı 2. maddesinde “Bu kanun, birinci maddesinde belirtilen amaçlarla mal ve hizmet piyasalarında tüketicinin taraflardan birini oluşturduğu her türlü tüketici işlemini kapsar” hükmüne yer verilmiştir. Yasanın 3. maddesinde mal; alışverişe konu olan taşınır eşyayı, konut ve tatil amaçlı taşınmaz malları ve elektronik ortamda kullanılmak üzere hazırlanan yazılım, ses, görüntü ve benzeri gayri maddi malları ifade eder. Satıcı; kamu tüzel kişileri de dahil olmak üzere ticari veya mesleki faaliyetleri kapsamında tüketiciye mal sunan gerçek veya tüzel kişileri kapsar. Tüketici ise bir mal veya hizmeti 2014/7553-26042
+ticari veya mesleki olmayan amaçlarla edinen kullanan veya yararlanan gerçek yada tüzel kişiyi, Hizmet; bir ücret veya menfaat karşılığında yapılan mal sağlama dışındaki her türlü faaliyeti sağlayıcı; Kamu tüzel kişileri de dahi olmak üzere ticari veya mesleki faaliyetleri kapsamında tüketiciye hizmet sunan gerçek veya tüzel kişileri ifade eder şeklinde tanımlanmıştır.
+Bir hukuki işlemin 4077 sayılı yasa kapsamında kaldığının kabul edilmesi için yasanın amacı içerisinde yukarıda tanımları verilen taraflar arasında mal ve hizmet satışına ilişkin bir hukuki işlemin olması gerekir. Somut olayda uyuşmazlık, araç satım konusundan kaynaklanmakta olup aracın ruhsatında hususi kaydı mevcut olup taraflar arasında 4077 Sayılı Yasa kapsamında kalan bir hukuki ilişkinin kurulduğu anlaşılmaktadır.
+4077 Sayılı Yasa'nın 23. maddesi bu kanunu uygulanması ile ilgili her türlü ihtilafa tüketici mahkemelerinde bakılacağı öngörmüştür. Taraflar arasındaki uyuşmazlık Tüketici'nin Korunması Hakkında Kanun kapsamında kaldığına göre davaya bakmaya Tüketici Mahkemesi görevlidir. Görevle ilgili düzenlemeler kamu düzenine ilişkin olup taraflar ileri sürmese dahi yargılamanın her aşamasında resen gözetilir. Görevle ilgili hususlarda kazanılmış hak da söz konusu olmaz. Bu durumda mahkemece tüketici mahkemesi sıfatı ile yargılamaya devam edilmesi gerekirken yazılı şekilde hüküm tesisi usul ve yasaya aykırı olup, bozmayı gerektirir.
+2-Bozma nedenine göre davacının sair temyiz itirazlarının incelenmesine gerek görülmemiştir.
+SONUÇ:Yukarıda birinci bentde açıklanan nedenlerle hükmün BOZULMASINA, ikinci bentde açıklanan nedenle sair temyiz itirazlarının incelenmesine yer olmadığına, peşin alınan harcın istek halinde iadesine, 10.9.2014 gününde oybirliğiyle karar verildi.
