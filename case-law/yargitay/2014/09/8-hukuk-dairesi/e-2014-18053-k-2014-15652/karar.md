@@ -1,0 +1,5 @@
+8. Hukuk Dairesi 2014/18053 E. , 2014/15652 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliyeukukahkemesi
+
+Dava,urisuvazaasınaayananapuptalieescilavasıdır.ahkemeceyuşmazlıkuekildeitelendirilereközümeavuşturulduğunaöre,argıtayaşkanlarurulu'nun7.12.2013arih8ayılıararıleazırlanıp,argıtayüyükenelurulu'nun4.01.2014ariholuararıleabuldilene9.01.2014arih8897ayılıesmiazete'deayımlanarakürürlüğeirenukukaireleri'nelişkinşölümüyarınca,ükmeöneltilenemyiztirazlarınınncelenmesiYargıtay1.)ukukairesi’ninöreviümlesindenulunmakla,ereğiçinosyanınnılanaireaşkanlığı'naÖNDERİLMESİNE,0.09.2014arihindeybirliğiyleararerildi.
