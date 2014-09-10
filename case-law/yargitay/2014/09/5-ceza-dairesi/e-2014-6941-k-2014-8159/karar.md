@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2014/6941 E. , 2014/8159 K.
+
+"İçtihat Metni"Yasadışı terör örgütüne üye olmak, mala zarar verme ve görevli memura mukavemet suçlarından sanık ...'un yapılan yargılanması sırasında; ... 2. Çocuk Ağır Ceza Mahkemesiyle ... 8. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve ... 8. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 2. Çocuk Ağır Ceza Mahkemesinin 06/11/2013 gün ve 2013/275 E. 2013/266 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 10/09/2014 tarihinde oybirliğiyle karar verildi.
