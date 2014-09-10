@@ -1,0 +1,12 @@
+13. Ceza Dairesi 2013/35524 E. , 2014/24828 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Karşılıksız yararlanma, mühür bozma
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+A- Mühür bozma suçundan kurulan hükmün incelenmesinde;
+6352 sayılı Kanunun 2. maddesinin 2. fıkrası uyarınca dosyanın iadesinin sadece elektrik enerjisi hakkında hırsızlık suçundan kurulan hükümle ilgili olup, mühür bozma suçundan kurulan 15/11/2011 tarih, 2011/392 esas ve 2011/849 karar sayılı hükme yönelik o yer Cumhuriyet Savcısı ve sanık ... tarafından yapılan temyiz başvuruları geçerli olduğundan, anılan kararda hükmolunan cezanın türü ve miktarına göre, 1412 sayılı CMUK'un 5219 sayılı Yasa ile değişik 305/1 maddesi gereğince hükmün temyizi olanaklı bulunmadığından, 5320 sayılı Yasanın 8/1. maddesi aracılığı ile 1412 sayılı CMUK'un 317. maddesi gereğince o yer Cumhuriyet Savcısı ve sanık ...'in temyiz taleplerinin tebliğnameye aykırı olarak REDDİNE,
+B- Elektrik enerjisi hakkında hırsızlık suçundan kurulan hükmün incelenmesinde;
+02.07.2012 tarihinde kabul edilip 28344 sayılı Resmi Gazetede yayımlanan ve 05.07.2012 tarihinde yürürlüğe giren 6352 sayılı “Yargı Hizmetlerinin Etkinleştirilmesi Amacıyla Bazı Kanunlarda Değişiklik Yapılması ve Basın Yoluyla İşlenen Suçlara İlişkin Dava ve Cezaların Ertelenmesi Hakkındaki” Kanun’un geçici 2. maddesinin 1. ve 2. fıkrası hükümleri birlikte ele alınıp değerlendirildiğinde yapılan değişiklikle amaçlananın bu kapsam dâhilindeki suçlar bakımından kurum zararının ödenmesi halinde, olayın sanık ya da sanıkları hakkında ceza verilmesine yer olmadığı kararı verilerek işin esasına girilmesinin önlenmesi olduğu gözetilerek, sanığın, normal tarifeye göre cezasız kaçak kullanım bedelini ödeyerek katılan kurumun zararını giderip gidermediği araştırılarak, gidermediğinin tespiti halinde sanığa “kurum tarafından hesaplanan normal tarifeye göre cezasız kaçak kullanım bedelini ödeyerek şikayetçi kurumun zararını gidermesi halinde 6352 sayılı Yasanın Geçici 2/2 maddesi gereğince hakkında ceza verilmesine yer olmadığına karar verileceğine” dair bildirimde bulunularak sonucuna göre hukuki durumunun belirlenmesi gerektiği gözetilmeden yazılı şekilde karar verilmesi,
+Bozmayı gerektirmiş, o yer Cumhuriyet Savcısının temyiz itirazı bu bakımdan yerinde görülmüş olduğundan, hükmün açıklanan nedenle tebliğnameye aykırı olarak BOZULMASINA, 10.09.2014 gününde oybirliğiyle karar verildi.
