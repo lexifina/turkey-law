@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2014/6952 E. , 2014/8147 K.
+
+"İçtihat Metni"Kasten yaralamaya teşebbüs, 6136 sayılı Kanununa aykırılık ve genel güvenliği kasten tehlikeye sokma suçlarından sanıklar ... ve ...'in yapılan yargılanmaları sırasında;... Ağır Ceza Mahkemesiyle... Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve... Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen... Ağır Ceza Mahkemesinin 11/02/2014 gün ve 2014/42 E. 2014/22 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 10/09/2014 tarihinde oybirliğiyle karar verildi.
