@@ -1,0 +1,10 @@
+4. Hukuk Dairesi 2014/9877 E. , 2014/11552 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalılar ... vdl. vdl aleyhine 03/10/2011 gününde verilen dilekçe ile araç mülkiyetinin tespiti ve tescil istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kabulüne dair verilen 05/11/2013 günlü kararın Yargıtay’ca incelenmesi davalılardan ... vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+1-)Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre aşağıdaki bendin kapsamı dışında kalan temyiz itirazları reddedilmelidir.
+2-) Diğer temyiz itirazlarına gelince;
+Dava, araç mülkiyetinin tespiti ve tescili istemine ilişkindir. Mahkemece, davanın kabulüne karar verilmiş; hüküm, davalılardan ... tarafından temyiz edilmiştir.
+Mahkemece, ... plakalı aracın davalı ... adına kayıtlı trafik kaydının iptali ile davacı ... adına tesciline, aracın davalı ...'dan alınarak davacı ...'e teslimine, şeklinde hüküm kurulmuştur. 2918 sayılı Yasa'nın 19. maddesi ve devamı hükümleri uyarınca, araçların trafik tescil işlemleri idari nitelik taşımaktadır. Bu bakımdan, idari makamları belirli bir biçimde işlem tesisine zorlayıcı nitelikte iptal ve tescil kararı verilmesi doğru görülmemiştir. Ancak bu yanılgının giderilmesi yeniden yargılama yapılmasını gerektirmediğinden HUMK'nun 438. maddesi uyarınca kararın düzeltilerek onanması gerekmiştir.
+SONUÇ: Temyiz edilen kararın yukarıda (2) nolu bentte gösterilen nedenle hüküm bölümünün 1 sayılı bendinin silinerek yerine "Davanın Kabulü ile ... plakalı aracın mülkiyetinin davacıya ait olduğunun tespiti ile davacıya teslimine" cümlesinin yazılmasına; diğer temyiz itirazlarının ilk bentte açıklanan nedenle reddiyle kararın düzeltilmiş bu biçimi ile ONANMASINA ve peşin alınan harcın istek halinde geri verilmesine 10/09/2014 gününde oybirliğiyle karar verildi.
