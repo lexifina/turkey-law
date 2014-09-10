@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2014/6380 E. , 2014/8046 K.
+
+"İçtihat Metni"5188 sayılı Kanuna aykırılık suçundan sanık ...'un yapılan yargılanması sırasında; ... ... 4. Sulh Ceza Mahkemesiyle ...Sulh Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve ...Sulh Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... ... 4. Sulh Ceza Mahkemesinin 31/05/2013 gün ve 2013/530 E. 2013/884 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 10/09/2014 tarihinde oybirliğiyle karar verildi.
