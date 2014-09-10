@@ -1,0 +1,12 @@
+15. Ceza Dairesi 2013/24281 E. , 2014/14387 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Kamu malına zarar verme
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+Mala zarar verme suçu başkasının mülkiyetinde bulunan taşınır veya taşınmaz malın kısmen veya tamamen yıkılması, tahrip edilmesi, yok edilmesi, bozulması kullanılamaz hâle getirilmesi veya kirletilmesiyle oluşur. Bu bakımdan, söz konusu suç, seçimlik hareketli bir suçtur. Yıkma, yalnızca taşınmazlar için söz konusudur. Taşınmazın önceki kullanış biçimine uygun olarak bir daha kullanılamaz duruma getirilmesini ifade eder. Yok etme, suça konu şeyin maddî varlığını ortadan kaldırmaktır. Bozma, suça konu şeyin, amacına uygun olarak kullanılması olanağını ortadan kaldırmaktır. Kirletme, başkasının binasının duvarına yazı yazmak, resim yapmak, afiş ve ilân yapıştırmak şeklinde gerçekleştirilmektedir.
+Somut olayda, 29/04/2010 günü sanık ...'ın, ...'ne ait kapı girişinde bulunan alüminyum bariyere kaçmak için kasten araç ile çarparak zarar verdiği, sanığın bu şekilde üzerine atılı kamu malına zarar verme suçunu işlediğinin iddia edildiği olayda; tanıkların ifadeleri, sanığın beyanı, tutanaklar ve tüm dosya kapsamına göre suçun sanık tarafından işlendiği sabit olmakla bu gerekçelere dayanan mahkemenin kabulünde bir isabetsizlik bulunmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre sanık ve katılan vekilinin yerinde görülmeyen sair temyiz itirazlarının reddine, ancak;
+Katılan hazine vekili lehine vekalet ücretine hükmedilmesi gerekirken yazılı biçimde dilekçe yazımı ücretine hükmedilmesi
+Bozmayı gerektirmiş, sanık ve katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün bu nedenlerle, 5320 sayılı Kanun’un 8/1. maddesine istinaden uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, ancak yeniden duruşma yapılmasını gerektirmeyen bu hususun aynı kanunun 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, hüküm fıkrasından "220,00 TL" ve "dilekçe yazım ücreti" ibarelerinin tamamen çıkarılarak yerine, karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi hükümlerine göre "1.200.TL vekalet ücretinin sanıktan alınarak Hazine vekiline verilmesine" ibarelerinin eklenmesi suretiyle hükmün DÜZELTİLEREK ONANMASINA, 10.09.2014 tarihinde oybirliğiyle karar verildi.
