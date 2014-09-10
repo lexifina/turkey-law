@@ -1,0 +1,12 @@
+3. Ceza Dairesi 2014/29419 E. , 2014/28909 K.
+
+"İçtihat Metni"Tebliğname No : 2014/202597 - Kanun Yararına Bozma
+MAHKEMESİ : Elbistan 2. Sulh Ceza Mahkemesi
+TARİHİ VE NO : 13/02/2014 tarihli ve 2011/78 esas, 2014/92 sayılı karar
+SUÇ : Kasten yaralama suçu
+
+Kasten yaralama suçundan sanık M.. B..’nin, 5237 sayılı Türk Ceza Kanununun 86/2, 62/1. maddeleri uyarınca 3 ay 10 gün hapis cezası ile cezalandırılmasına, sanığın cezasının aynı Kanun’un 58. maddesi uyarınca mükerrirlere özgü infaz rejimine göre çektirilmesine dair Elbistan 2. Sulh Ceza Mahkemesinin 13/02/2014 tarihli ve 2011/78 esas, 2014/92 sayılı kararına karşı Adalet Bakanlığı'nın 22.05.2014 tarih ve 2014/10224 – 35059 sayılı yazısıyla kanun yararına bozma isteminde bulunulduğundan bu işe ait dava dosyası Yargıtay Cumhuriyet Başsavcılığı'nın 10.06.2014 tarih ve 2014/202597 sayılı tebliğnamesi ile Dairemize gönderilmekle incelendi.
+Mezkur ihbarnamede;
+Dosya kapsamına göre; sanığın, mahkeme kararında tekerrüre esas alınan Elbistan 1. Sulh Ceza Mahkemesinin 11/06/2008 tarihli ve 2005/502 esas, 2008/425 sayılı ilamına konu fiili işlediği sırada onsekiz yaşından küçük bulunması itibariyle 5237 sayılı Türk Ceza Kanununun 58/5. maddesine göre sanık hakkında tekerrür hükümlerinin uygulanamayacağı gibi, bahsi geçen ilama konu 40 Türk lirası adli para cezasının halen yürürlükte olan 1412 sayılı Ceza Muhakemeleri Usulü Kanunu’nun 305/1 fıkra 1. bent gereğince kesin olduğu ve aynı madde son fıkra uyarınca tekerrüre esas alınamayacağı gözetilmeden hükmolunan cezanın mükerrirlere özgü infaz rejimine göre çektirilmesine karar verilmesinde; isabet görülmediğinden bahisle, 5271 sayılı CMK'nin 309.maddesi gereğince anılan kararın bozulması lüzumunun ihbar olunduğu anlaşıldı.
+Gereği görüşülüp düşünüldü:
+Adalet Bakanlığı'nın kanun yararına bozma isteyen yazısına dayanan tebliğnamede ileri sürülen düşünce yerinde görüldüğünden; Elbistan 2. Sulh Ceza Mahkemesinin 13/02/2014 tarihli ve 2011/78 esas, 2014/92 sayılı kararının 5271 sayılı CMK'nin 309/4. maddesi ( d ) bendi gereğince kanun yararına BOZULMASINA, hüküm fıkrasından, TCK'nin 58/6. maddesi gereğince hükmolunan "cezanın mükerrirlere özgü infaz rejimine göre çektirilmesine, cezanın infazından sonra denetimli serbestlik tedbiri uygulanmasına" ilişkin parağrafın çıkarılmasına, infazın bu şekilde yapılmasına, hükmün diğer bölümlerinin aynen korunmasına, dosyanın Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 10.09.2014 gününde oybirliğiyle karar verildi.
