@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2014/6957 E. , 2014/8155 K.
+
+"İçtihat Metni" Dolandırıcılık ve sahtecilik suçlarından sanıklar ... ve ...'ın yapılan yargılanmaları sırasında; ... 11. Ağır Ceza Mahkemesiyle ... 18. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve ... 11. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 18. Ağır Ceza Mahkemesinin 14/11/2013 gün ve 2013/493 Esas, 2013/359 Karar sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 10/09/2014 tarihinde oybirliğiyle karar verildi.
