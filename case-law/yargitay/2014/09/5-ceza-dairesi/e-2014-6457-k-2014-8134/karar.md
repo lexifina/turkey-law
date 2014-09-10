@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2014/6457 E. , 2014/8134 K.
+
+"İçtihat Metni"Kişiyi hürriyetinden yoksun kılma suçundan sanıklar ... ve ...'ın yapılan yargılanmaları sırasında; ... 4. Asliye Ceza Mahkemesiyle ... 1. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine göre; ... 4. Asliye Ceza Mahkemesinin 2013/603 E. 2013/648 K. sayılı görevsizlik kararının itirazen ... 1. Ağır Ceza Mahkemesince incelenip 23/01/2014 gün 2014/220 Değişik İş sayılı Kararı ile kaldırılmış olmasına ve ...'de birden fazla Ağır Ceza Mahkemesi bulunmasına göre ortada çözümü gereken görev uyuşmazlığının doğmadığı anlaşıldığından, incelenmeyen dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 10/09/2014 tarihinde oybirliğiyle karar verildi.
