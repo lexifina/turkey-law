@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2014/6938 E. , 2014/8165 K.
+
+"İçtihat Metni" Dolandırıcılık ve sahtecilik suçlarından sanık ...'nun yapılan yargılanması sırasında; ... 15. Ağır Ceza Mahkemesiyle ... 45. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve ... 15. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 45. Asliye Ceza Mahkemesinin 07/11/2013 gün ve 2013/299 E. 2013/699 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 10/09/2014 tarihinde oybirliğiyle karar verildi.
