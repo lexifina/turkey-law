@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2014/6427 E. , 2014/8108 K.
+
+"İçtihat Metni"Hakaret ve tehdit suçlarından sanık ...'nin yapılan yargılanması sırasında;... 3. Sulh Ceza Mahkemesiyle ... 2. Sulh Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve... 3. Sulh Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 2. Sulh Ceza Mahkemesinin 13/09/2013 gün ve 2013/727 E. 2013/1067 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 10/09/2014 tarihinde oybirliğiyle karar verildi.
