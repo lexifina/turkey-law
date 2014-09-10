@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2014/6956 E. , 2014/8151 K.
+
+"İçtihat Metni"Hırsızlık suçundan sanıklar ..., ... ve ...'un yapılan yargılanmaları sırasında; ... 6. Ağır Ceza Mahkemesiyle ... 22. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve ... 6. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 22. Asliye Ceza Mahkemesinin 09/10/2013 gün ve 2013/135 E. 2013/517 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 10/09/2014 tarihinde oybirliğiyle karar verildi.
