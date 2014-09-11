@@ -110,6 +110,7 @@ c) (h) bendinde yer alan "D.P.T. Planlama Uzmanları" ibaresi "Kalkınma Bakanl�
 4228-7
 l) (Değişik: 7/7/2010-6004/23 md.) Dışişleri Bakanlığı meslek memurları için (aday meslek memurları dahil) % 140'ına, konsolosluk ve ihtisas memurları için (aday konsolosluk ve ihtisas memurları dahil) % 130'una,
 m) M.İ.T. fiili kadrosuna dahil personel için % 345 ine,
+n) (Ek: 10/9/2014 - 6552/68 md.) Türkiye İş Kurumu iş ve meslek danışmanları için %150 sine,
 B - EĞİTİM, ÖĞRETİM TAZMİNATI (1)
 Eğitim ve Öğretim Hizmetleri Sınıfına dahil öğretmen unvanlı kadrolarda fiilen öğretmenlik yapanlara; (Öğretmen unvanlı kadrolarda bulunanlardan okul müdürü ve okul müdür yardımcısı, yönetici ve eğitim uzmanı olarak görevlendirilenler ile cezaevi okullarında çalışan öğretmenler dahil (…) (1) olmak üzere)
 a) 1-2 nci derecelerden aylık alanlar için % 100 üne,

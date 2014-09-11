@@ -4,6 +4,6 @@ Türk kültürünün yurt dışında tanıtılması, yayılması ve korunması, 
 Kapsama dahil personel, yurt dışı görevleri karşılığında diğer kurumlar tarafından ödeme yapılması suretiyle Bakanlıklararası Ortak Kültür Komisyonu tarafından bu maddeye göre görevlendirilebilir.
 Bu madde uyarınca yurt dışında görevlendirilecek personelin unvanı, sayısı, nitelikleri, seçim esas ve usulleri, görev yerleri ve süreleri, izinleri, yurt dışındaki görevlerinin sona erdirilmesi ile bu maddenin uygulanmasına ilişkin diğer esas ve usuller, Dışişleri, Milli Eğitim ve Kültür Bakanlıkları ile Diyanet İşleri Başkanlığı ve Yurtdışı Türkler ve Akraba Topluluklar Başkanlığının görüşleri ve Maliye Bakanlığının teklifi üzerine Bakanlar Kurulunca belirlenir.(2)
 ––––––––––––––––––
-(1) Bu fıkraya 17/9/2004 tarihli ve 5234 sayılı Kanunun 1 inci maddesiyle, “geçmemek üzere” ibaresinden sonra gelmek üzere “hiçbir vergiye tâbi tutulmaksızın” ibaresi eklenmiş ve metne işlenmiştir.
+(1) Bu fıkraya 17/9/2004 tarihli ve 5234 sayılı Kanunun 1 inci maddesiyle,“geçmemek üzere” ibaresinden sonra gelmek üzere “hiçbir vergiye tâbi tutulmaksızın”ibaresi eklenmiş ve metne işlenmiştir.
 (2) 24/10/2011 tarihli ve 661 sayılı KHK’nın 102 nci maddesiyle bu fıkrada yer alan “Diyanet İşleri Başkanlığının” ibaresi “Diyanet İşleri Başkanlığı ve Yurtdışı Türkler ve Akraba Topluluklar Başkanlığının” şeklinde değiştirilmiştir.
 4251
