@@ -1,0 +1,12 @@
+20. Hukuk Dairesi 2014/2211 E. , 2014/7460 K.
+
+"İçtihat Metni"...
+
+Taraflar arasındaki davadan dolayı yerel mahkemece verilen hüküm davacı Hazine ve davalılardan ... tarafından temyiz edilmekle, dosya incelendi gereği düşünüldü:
+K A R A R
+Temyiz incelemesi yapılabilmesi için;
+1) Davacı ... tarafından dayanılan Aralık 1951 tarih ve 152, 201, 217 ve 234 sıra numaralı tapu kayıtları ve çekişmeli 101 ada 2, 3, 77, 219, 220, 221 ve 222 parsel sayılı taşınmazlara uygulandığı belirtilen dayanak tapu kayıtları ile çekişmeli taşınmazlara komşu parselde bulunan taşınmazların var ise dayanak kayıtlarının ilk tesisinden itibaren tüm tedavülleriyle birlikte tüm geldi ve gittilerini gösterir örneklerinin istenmesi, dayanılan tapu kayıtlarının revizyon görüp görmediklerinin sorulması, revizyon görmüşlerse revizyon gördükleri parsellere ait kadastro tutanak örneklerinin, kesinleşmişlerse tapu kayıt örneklerinin istenmesi, revizyon görmemişlerse nedeninin sorularak alınacak cevabî yazının,
+2) Çekişmeli taşınmazların bulunduğu ... Köyünde 3116, 6831, 1744, 2896 ve 3302 sayılı kanunlara göre orman kadastrosu yapılıp yapılmadığı, yapılmışsa buna ilişkin ayrı ayrı işe başlama, çalışma, işi bitirme tutanakları ile sonuçlarının askı ilân tutanağının ve tahdit haritasının orjinalinden çekilmiş fotokopi örneğinin dosya arasına konulması, daha sonra;
+Dava dosyası, raporları hükme dayanak yapılan orman ve fen bilirkişilerine verilerek; kesinleşmiş orman kadastrosu, varsa aplikasyon ve 2/B madde haritaları ile tapulama paftası ölçekleri denkleştirilip birbiri üzerine aplike edilerek değişik açı ve uzaklıklarda olan, en az 4 ya da 5 orman tahdit sınır (...) noktası görülecek biçimde dava konusu taşınmazların ve komşu taşınmazların orman kadastrosu ve aplikasyon hattına göre konumu, orman kadastro haritasındaki sınır noktaları ile varsa aplikasyon haritasındaki sınır noktaları kadastro paftası üzerinde ayrı renkli kalemlerle çizilmek suretiyle müşterek imzalı krokili ek rapor alınıp,
+bu dosyaya konulması; ayrıca, dava dosyasının 6100 sayılı Kanunun geçici 3. maddesi atfıyla H.U.M.K.'nun 433/3. maddesi ve Hukuk Muhakemeleri Kanunu Yönetmeliğine uygun olarak tarih ve işlem sırasına göre düzenlenip, dizi pusulasına bağlandıktan sonra gönderilmesi gerekmektedir.
+SONUÇ: Değinilen eksiklikler giderilmek üzere, dosyanın yerel mahkemeye gönderilmesine 11/09/2014 günü oy birliği ile karar verildi.
