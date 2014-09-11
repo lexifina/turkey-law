@@ -1,0 +1,41 @@
+9. Hukuk Dairesi 2012/32980 E. , 2014/26294 K.
+
+"İçtihat Metni"MAHKEMESİ : ÇORLU 1. İŞ MAHKEMESİ
+TARİHİ : 26/06/2012
+NUMARASI : 2011/246-2012/465
+
+DAVA :Davacı, kıdem tazminatı, yıllık izin ücreti ile fazla mesai ücreti alacaklarının ödetilmesine karar verilmesini istemiştir.
+Yerel mahkeme, isteği kısmen hüküm altına almıştır.
+Hüküm süresi içinde davalı avukatı tarafından temyiz edilmiş olmakla, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten sonra dosya incelendi, gereği konuşulup düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+A) Davacı İsteminin Özeti:
+Davacı vekili,müvekkilinin iş sözleşmesinin fazla çalışma ücreti ödenmediği ve son yıllık izni kullandırılmadığı için kendisi tarafından 02.04.2010 tarihli noter ihtarnamesi ile feshedildiğini iddia ederek, kıdem tazminatı, yıllık izin ücreti ve fazla çalışma ücreti alacaklarının davalıdan tahsiline karar verilmesini istemiştir.
+B) Davalı Cevabının Özeti:
+Davalı vekili, davacının 01.04.2010, 02.04.2010, 03.04.2010 tarihlerinde mazeret bildirmeksizin ve izin almaksızın işe gelmediğini, iş sözleşmesinin 05.04.2010 tarihli noter ihtarnamesi ile 4857 Sayılı Yasanın 25/II-g maddesi gereğince feshedildiğini savunarak davanın reddini istemiştir.
+C) Yerel Mahkeme Kararının Özeti:
+Mahkemece, toplanan kanıtlar ve bilirkişi raporuna dayanılarak, hizmet akdinin davacı tarafından fazla çalışma ücretlerinin ödenmediğinden bahisle feshedildiği, gerekçesiyle davanın kısmen kabulüne karar verilmiştir.
+D) Temyiz:
+Kararı davalı vekili temyiz etmiştir.
+E) Gerekçe:
+1- Dosyadaki yazılara toplanan delillerle kararın dayandığı kanuni gerektirici sebeplere göre, davalının aşağıdaki bentlerin kapsamı dışında kalan temyiz itirazları yerinde değildir.
+2- Taraflar arasında, fazla çalışma hesabı noktasında uyuşmazlık bulunmaktadır.
+4857 sayılı İş Kanununun 63 üncü maddesinde çalışma süresi haftada en çok 45 saat olarak belirtilmiştir. Ancak tarafların anlaşması ile bu normal çalışma süresinin, haftanın çalışılan günlerine günde onbir saati aşmamak koşulu ile farklı şekilde dağıtılabileceği ilkesi benimsenmiştir. Yasanın 41 inci maddesine göre fazla çalışma, kanunda yazılı koşullar çerçevesinde haftalık 45 saati aşan çalışmalar olup, 63 üncü madde hükmüne göre denkleştirme esasının uygulandığı hallerde, işçinin haftalık çalışma süresi, normal haftalık iş süresini aşmamak koşulu ile bazı haftalarda toplam 45 saati aşsa dahi bu çalışmalar fazla çalışma sayılmaz.
+Yargıtay Hukuk Genel Kurulunca da benimsenen Dairemizin yerleşik uygulamasına göre, bir işçinin günde en fazla fiilen 14 saat çalışabileceğinin kabulü gerekir. Bu durumda 24 saat çalışıp 24 saat dinlenme usulüyle yapılan çalışmalarda bir hafta 3 gün diğer hafta ise 4 gün çalışma yapılacağından, yukarıda bahsedilen 63 üncü madde hükmü gereğince, haftalık normal çalışma süresi dolmamış olsa dahi günlük 11 saati aşan çalışmalar fazla çalışma sayılması nedeniyle, bu çalışma sisteminde işçi ilk bir hafta (3x3=) 9 saat takip eden hafta ise (4x3=) 12 saat fazla çalışma yapmış sayılmalıdır.
+Çalışma şeklinin 24 saat mesai 48 saat dinlenme şeklinde olduğu durumlarda ise, işçi birinci hafta 3 gün ikinci ve üçüncü haftalar 2 gün dördüncü hafta yine 3 gün çalışacağından, ilk hafta (3x3=) 9 saat, ikinci ve üçüncü haftalarda (2x3=) 6 saat, dördüncü hafta ise yine (3x3=) 9 saat fazla çalışmış sayılacaktır.
+1475 sayılı önceki İş Yasasında günlük 11 saati aşan çalışmaların fazla çalışma sayılacağına ilişkin bir hüküm bulunmadığından, söz konusu Yasanın yürürlükte olduğu dönemde gerçekleşen, 24 saat çalışıp 48 saat dinlenme usulüyle yapılan çalışmalarda, haftalık 45 saatlik normal çalışma süresinden fazla çalışma yapılması mümkün olmadığından, işçinin fazla çalışma yaptığının kabulü mümkün değildir. Ancak değinilen Yasa döneminde gerçekleşen 24 saat mesai 24 saat dinlenme usulüyle yapılan çalışmalarda, 4 gün çalışılan haftalarda (4x14=) 56 saat çalışma yapılacağından, sadece bu haftalarda işçinin haftalık (56‑45=) 11 saat fazla çalışma yaptığının kabulü gerekir.
+4857 sayılı İş Kanununun 41 inci maddesinin ikinci fıkrası uyarınca, fazla çalışma saat ücreti, normal çalışma saat ücretinin yüzde elli fazlasıdır. İşçiye fazla çalışma yaptığı saatler için normal çalışma ücreti ödenmişse, sadece kalan yüzde elli kısmı ödenir.
+Kanunda öngörülen yüzde elli fazlasıyla ödeme kuralı nispi emredici niteliktedir. Tarafların sözleşmeyle bunun altında bir oran belirlemeleri mümkün değilse de, daha yüksek bir oran tespiti olanaklıdır.
+4857 sayılı Yasanın 41 inci maddesinin dördüncü fıkrası, işçiye isterse ücreti yerine serbest zaman kullanma hakkı tanımıştır. Bu süre, fazla çalışma için her saat karşılığı bir saat otuz dakika, fazla süreli çalışmada ise bir saat onbeş dakika olarak belirlenmiştir. Bu sürelerin de sözleşmelerle attırılması mümkündür.
+Somut olayda, fazla çalışma hesabının yukarıda belirtilen ilke kararımıza aykırı olarak haftalık yerine günlük olarak hesaplanması hatalıdır.
+3- İşçiye, işyerinde çalıştığı sırada verilen ara dinlenmesinin süresi konusunda taraflar arasında uyuşmazlık bulunmaktadır.
+İşçinin günlük iş süresi içinde kesintisiz olarak hiç ara vermeden çalışması beklenemez. Gün içinde işçinin yemek, çay, sigara gibi ihtiyaçlar sebebiyle ya da dinlenmek için belli bir zamana ihtiyacı vardır.
+Ara dinlenme 4857 sayılı İş Kanununun 68 inci maddesinde düzenlenmiştir. Anılan hükümde ara dinlenme süresi, günlük çalışma süresine göre kademeli bir şekilde belirlenmiştir. Buna göre dört saat veya daha kısa süreli günlük çalışmalarda ara dinlenmesi en az onbeş dakika, dört saatten fazla ve yedibuçuk saatten az çalışmalar için en az yarım saat ve günlük yedibuçuk saati aşan çalışmalar bakımından ise en az bir saat ara dinlenmesi verilmelidir. Uygulamada yedibuçuk saatlik çalışma süresinin çok fazla aşıldığı günlük çalışma sürelerine de rastlanılmaktadır. İş Kanununun 63 üncü maddesi hükmüne göre, günlük çalışma süresi onbir saati aşamayacağından, 68 inci maddenin belirlediği yedibuçuk saati aşan çalışmalar yönünden en az bir saatlik ara dinlenmesi süresinin, günlük en çok onbir saate kadar olan çalışmalarla ilgili olduğu kabul edilmelidir. Başka bir anlatımla günde onbir saate kadar olan (onbir saat dahil) çalışmalar için ara dinlenmesi en az bir saat, onbir saatten fazla çalışmalarda ise en az birbuçuk saat olarak verilmelidir.
+İşçi, ara dinlenme saatinde tamamen serbesttir. Bu süreyi işyeri içinde ya da dışında geçirebilir. İşyerinde geçirmesi ve bu süre içinde çalışmaya devam etmesi durumunda ara dinlenmesi verilmemiş sayılır. Ancak işçi işyerinde kalsa bile, ara dinlenmesi süresini serbestçe kullanabilir, bu süre içinde çalışmaya zorlanamaz.
+Ara dinlenmesi için ücret ödenmesi gerekmez. Ancak, bu süre işçiye dinlenme zamanı olarak tanınmamışsa, işçinin normal ücretinin ödenmesi gerekir. Bu sürenin haftalık 45 saati aşan kısmını oluşturması halinde ise, zamlı ücret ödenmelidir.
+Ara dinlenme süreleri kural olarak aralıksız olarak kullandırılır. Ara dinlenmesinin kullandırılması zorunlu ise de, bunun kullanılacağı zamanı belirlemek işverenin yönetim hakkıyla ilgilidir. İşçilerin tamamı aynı anda ara dinlenme zamanını kullanılabileceği gibi, belli bir plan dahilinde sırayla kullanmaları da mümkündür. Ancak ara dinlenme süresinin, işe, ara dinlenme süresi kadar geç başlama veya aynı süreyle erken bırakma şeklinde kullandırılması doğru olmaz. Ara dinlenme süresinin günlük çalışma içinde belli bir zamanda amaca uygun şekilde kullandırılması gerekir (Yargıtay 9.HD. 17.11.2008 gün 2007/35281 E, 2008/30985 K.).
+İş Kanununa İlişkin Çalışma Süreleri Yönetmeliğinin 3 üncü maddesinin ikinci fıkrasında, ara dinlenmelerinin iklim, mevsim, yöredeki gelenekler ve işin niteliğine göre yirmidört saat içinde kesintisiz oniki saat dinlenme süresi dikkate alınarak verileceği hükme bağlanmıştır. Değinilen maddenin birinci fıkrasında ise, ara dinlenme süresinin çalışma süresinden sayılmayacağı açıklanmıştır.
+Somut olayda, günlük 7,5 saati aşan çalışma düzeninde ara dinlenmenin 1 saat yerine 0,5 saat olarak düşülmesi hatalıdır.
+F) Sonuç:
+Temyiz olunan kararın, yukarıda yazılı sebeplerden dolayı BOZULMASINA, peşin alınan temyiz harcının istek halinde ilgiliye iadesine 11.09.2014 tarihinde oybirliğiyle karar verildi.
