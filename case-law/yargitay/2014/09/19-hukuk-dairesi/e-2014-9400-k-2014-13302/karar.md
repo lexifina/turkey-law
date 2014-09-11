@@ -1,0 +1,10 @@
+19. Hukuk Dairesi 2014/9400 E. , 2014/13302 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki menfi tespit davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kısmen kabulüne, kısmen reddine yönelik olarak verilen hükmün süresi içinde davalı vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Davacı vekili, davalının müvekkili aleyhine ilamsız icra takibi başlattığını, takibe konu sözleşmenin dava dışı ......Ltd.Şti. adına müvekkilince imzalandığını, müvekkilinin sözleşmede kefaletinin de bulunmadığını, kaldı ki müvekkilinin 03.11.2009 tarihinde adı geçen şirketteki hisselerinin tamamını devrettiğini, öte yandan davalı banka tarafından müvekkiline kefaleten borcu bulunmadığına dair yazı da verildiğini belirterek müvekkilinin davalıya borçlu olmadığının tespitine ve takibin iptaline karar verilmesini talep ve dava etmiştir.
+Davalı vekili, müvekkili banka ile dava dışı ......Ltd. Şti. arasında hem genel kredi sözleşmesinin hem de takibe konu şirket kredi kartı üyelik sözleşmesinin imzalandığını, davacının her iki sözleşmeye de kefil olduğunu, kredi kartından kaynaklanan borçların ödenmemesi üzerine takip başlatıldığını, davacının dayandığı ibra yazısının genel kredi sözleşmesiyle ilgili olduğunu bildirerek davanın reddini istemiştir.
+Mahkemece, toplanan delillere göre, takibe konu şirket kredi kartı sözleşmesinde kefalet limitinin gösterilmediği ve limitin sözleşme metninden açıkça anlaşılmadığı, davalı vekilince ibraz edilen ortak ve/veya kefil bilgileri isimli belgede ise davacının imzasının bulunmadığı gerekçesiyle davanın kabulüne, takip nedeniyle davacının davalıya borçlu olmadığının tespitine karar verilmiş, hüküm davalı vekilince temyiz edilmiştir.
+Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davalı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenden alınmasına, 11.09.2014 gününde oybirliğiyle karar verildi.
