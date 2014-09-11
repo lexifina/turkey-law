@@ -1,0 +1,15 @@
+6. Hukuk Dairesi 2014/7951 E. , 2014/9710 K.
+
+"İçtihat Metni"
+MAHKEMESİ : Antalya 1. İcra Hukuk Mahkemesi
+TARİHİ : 17/12/2013
+NUMARASI : 2013/957-2013/1242
+
+İcra mahkemesince verilmiş bulunan yukarıda tarih ve numarası yazılı karar, davalı tarafından süresi içinde temyiz edilmiş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Davacı alacaklı kira alacağının tahsili için tahliye talepli olarak başlattığı icra takibinin itiraz edilmeksizin kesinleşmesi üzerine icra mahkemesinden kiralananın tahliyesini istemiştir.
+Bilindiği üzere HMK.nun hukuki dinlenilme başlıklı 27.maddesi uyarınca davanın tarafları, kendi haklarıyla bağlantılı olarak hukuki dinlenme hakkına sahip olup, bu hak yargılama ile ilgili bilgi sahibi olunmasını da içerir. Bu kapsamda kural olarak, duruşma yapılması zorunlu olan çekişmeli yargıda hakim, Kanunun gösterdiği istisnalar dışında tarafları dinlemeden veya iddia ve savunmalarını bildirmeleri için Kanuna uygun biçimde davet etmeden hükmünü veremez.
+Hukuki dinlenme hakkının gereği olarak, taraflar duruşmaya çağrılmadan hüküm verilememesi, Anayasa'nın 36.maddesiyle düzenlenen iddia ve savunma hakkının kullanılmasına olanak tanınması ilkesinin, doğal bir sonucudur. Aynı zamanda Avrupa İnsan Hakları Sözleşmelerinin 6.maddesinde düzenlenen adil yargılanma hakkının da en önemli unsurudur. Gerçekten savunma hakkını güvence altına alan T.C. Anayasası'nın 36.maddesi ile 6100 Sayılı HMK.nun 27.maddesinde açıkça belirtildiği üzere, mahkemece davalı taraf, dinlenmek ve savunması alınmak üzere kanuni şekillere uygun olarak davet edilmediği için hüküm verilmesi mümkün bulunmamaktadır.
+Tebligat Yasasının 20, 21 ve Tüzüğün 28. maddesi gereğince muhatap veya muhatap adına tebliğ yapılabilecek olanlardan her biri gösterilen adreste bulunmaz iseler tebliğ memurunun adreste bulunmama sebebini bilmesini muhtemel komşu, yönetici, kapıcı, muhtar, ihtiyar heyeti, zabıta amir ve memurlarından tahkik ederek beyanlarını tebliğ tutanağına yazıp imzalatması, imzadan çekinmeleri halinde de bu durumu yazıp imzalaması gerekir.
+Olayımıza gelince; ödeme emri davalıya Tebligat Yasasının 21. maddesi gereğince tebliğ edildiği bildirilmişse de tahkik beyanı alınan komşudan davalının adreste bulunmama sebebine ilişkin açıklama tebligat parçasına yazılmamıştır. Yapılan tebliğ işlemi usulsüzdür. Mahkemece ödeme emrinin bu şekilde tebliğ edildiği Sahil caddesi no: 90 D: V3 Kemer/Alanya adresine TK 35 uyarınca dava dilekçesi ve hüküm de usulsüz olarak tebliğ edilmiştir. Davalı vekili aracılığı ile yapmış olduğu temyiz başvurusunda yurtdışı adresini bildirmiştir.
+Davalının hukuki dinlenilme hakkı ihlal edilerek taraf teşkili sağlanmadan işin esası incelenerek sonuca gidilmesi doğru olmadığından kararın bozulması gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle davalının ve davacının temyiz itirazlarının kabulü ile 6100 sayılı HMK.ya 6217 Sayılı Kanunla eklenen geçici 3.madde hükmü gözetilerek HUMK.nın 428.maddesi uyarınca kararın BOZULMASINA, istek halinde peşin alınan temyiz harcının temyiz edene iadesine, 11.09.2014 tarihinde oybirliğiyle karar verildi.
