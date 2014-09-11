@@ -1,0 +1,6 @@
+4. Hukuk Dairesi 2013/8365 E. , 2014/11689 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Uyuşmazlık, davalının dava dışı şahıstan olan alacağından dolayı haczedilen aracın, davacıya ait otoparka bırakılmasından dolayı oluşan yedieminlik ücretinin tahsili amacıyla başlatılan takibe yönelik itirazın iptali istemine ilişkindir. Yargıtay Kanunu’nun 14 maddesi uyarınca; Dairemizin görevi, yedieminlerin sorumluluğuna ilişkin davalar sonucu verilen hüküm ve kararlar ile sınırlı olup dosyanın temyiz incelemesi dairemizin görevi dışındadır. Bu husus, Dairemiz ile Yargıtay 19. Hukuk Dairesi ve 13. Hukuk Dairesi arasında meydana gelen görev uyuşmazlığı sonucu verilen Yargıtay Hukuk Daireleri Başkanlar Kurulu’nun 22/05/2014 gün 2014/1320 Esas, 2014/1257 Karar sayılı kararı ile vurgulanmıştır. Tarafların sıfatına ve uyuşmazlığın yediemin ücretinin tahsili istemine ilişkin olmasına göre temyiz inceleme görevi 13. Hukuk Dairesi’ne aittir.
+SONUÇ: Dairemizin görevsizliğine, aynı konuda 13. Hukuk Dairesi tarafından da görevsizlik kararı verildiğinden görev uyuşmazlığının çözümlenmesi için dosyanın Yargıtay Hukuk Daireleri Başkanlar Kurulu’na gönderilmesine 11/09/2014 gününde oybirliğiyle karar verildi.
