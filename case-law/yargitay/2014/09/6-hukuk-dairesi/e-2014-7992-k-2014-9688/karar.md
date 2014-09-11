@@ -1,0 +1,9 @@
+(Kapatılan) 6. Hukuk Dairesi 2014/7992 E. , 2014/9688 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+DAVA TÜRÜ : İtirazın kaldırılması ve tahliye
+
+İcra mahkemesince verilmiş bulunan yukarıda tarih ve numarası yazılı karar, davalı tarafından süresi içinde temyiz edilmiş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Dava, kira alacağının tahsili için başlatılan icra takibine vaki itirazın kaldırılması ve tahliye istemine ilişkindir. Mahkemece istemin kısmen kabulü ile itirazın 34,98-TL üzerinden kaldırılmasına, kiralananın tahliyesine karar verilmiş, karar davalı vekili tarafından temyiz edilmesi üzerine, mahalli mahkemece kararın kesin nitelikte olduğu gerekçesiyle davalı vekilinin temyiz talebinin reddine karar verilmiş, karar davalı vekili tarafından temyiz edilmiştir.
+Davacı dava dilekçesinde icra takibine vaki itirazın kaldırılması yani alacak talebi ile beraber kiralananın tahliyesi talebinde de bulunmuştur. İ.İ.K.nun 4949 Sayılı Kanunla değiştirilen 363.maddesinin 1.fıkrasının son cümlesi ve İ.İ.K.na 4949 Sayılı Kanunla eklenen Ek madde 1 uyarınca yapılacak değerlendirme sadece kira alacağı açısından geçerlidir. İtirazın kaldırılması ve tahliye davası neticesinde verilen kararlar temyiz yolu açık olmak üzere verilen kararlardan olduğundan mahalli mahkemenin 12.05.2014 tarihli davalının temyiz itirazlarının reddine ilişkin ek kararının kaldırılmasına karar verilip, dosyanın esasına ilişkin olarak yapılan inceleme neticesinde gereği görüşülüp düşünüldü;
+Tarafların karşılıklı iddia ve savunmalarına, dayandıkları belgelere, temyiz olunan kararda yazılı gerekçelere göre yerinde bulunmayan temyiz itirazlarının reddiyle usul ve kanuna uygun kararın ONANMASINA ve temyiz harcı peşin alındığından başkaca harç alınmasına mahal olmadığına, 11.09.2014 tarihinde oybirliğiyle karar verildi.
