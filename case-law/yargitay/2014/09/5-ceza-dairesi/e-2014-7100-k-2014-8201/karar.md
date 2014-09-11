@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2014/7100 E. , 2014/8201 K.
+
+"İçtihat Metni"2918 sayılı yasa uyarınca verilen idari para cezasına itiraz üzerine yapılan yargılama sırasında; ... Sulh Ceza Mahkemesiyle ... 20. Sulh Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, idari para cezasına konu olayın niteliğine ve ... 20. Sulh Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... Sulh Ceza Mahkemesinin 17/09/2013 gün ve 2013/351 Değişik İş sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın 6545 sayılı Yasa uyarınca gerekli işlemler yapılmak üzere mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 11/09/2014 tarihinde oybirliğiyle karar verildi.
