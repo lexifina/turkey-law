@@ -1,0 +1,13 @@
+(Kapatılan) 7. Hukuk Dairesi 2014/11301 E. , 2014/16778 K.
+
+"İçtihat Metni"Mahkemesi :İş Mahkemesi
+Dava Türü : Alacak
+
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davalı vekili tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Davacı vekili, iş sözleşmesinin emeklilik suretiyle sona erdiğini ileri sürerek, kıdem tazminatının hüküm altına alınmasını talep etmiştir.
+Davalı Bakanlık vekili, idareye husumet yöneltilemeyeceğini savunarak, davanın reddini istemiştir.
+Mahkemece, toplanan kanıtlar ve bilirkişi raporuna dayanılarak davanın kısmen kabulüne karar verilmiştir.
+1-Dosyadaki yazılara toplanan delillerle kararın dayandığı kanuni gerektirici sebeplere göre, davalının aşağıdaki bendin kapsamı dışında kalan temyiz itirazlarının reddine,
+2-Yargılama giderlerinden sayılan ve 6100 sayılı Hukuk Muhakemeleri Kanununun 323 üncü, Avukatlık Kanunu’nun 169 uncu ve Avukatlık Ücret Tarifesinin 1 inci maddelerinde düzenlenen, ancak müstakil bir varlığı olmayan ve ait olduğu davanın konusunu teşkil eden hak ve alacağa sıkı sıkıya bağlı bulunan avukatlık ücretinin, davada haksız çıkan tarafa yükletilmesi gerekir. Zira, haksız davranışta bulunan bir kimsenin, bu haksız davranışının bütün sonuçlarından sorumlu tutulması, hukukun genel kurallarındandır. Konuya ilişkin 6100 sayılı Yasanın 329 uncu maddesinin birinci fıkrası bu ilkeye dayanmaktadır. Değinilen Yasanın 330 uncu maddesi uyarınca, vekâlet ücretine yönelik hüküm fıkrasının taraf lehine kurulması gerekir. Kural olarak, davada haklı çıkan taraf kendisini vekil ile temsil ettirmiş ise, vekâlet ücreti diğer yargılama giderleri gibi haksız çıkan taraftan alınarak haklı çıkan tarafa verilir. Her iki tarafın kısmen haklı kısmen haksız çıkması durumunda, her iki taraf ayrı ayrı vekâlet ücretinden sorumlu tutulacak, vekâlet ücreti kabul edilen miktara göre davacı yararına, reddedilen miktara göre ise davalı yararına hüküm altına alınacaktır.
+Mahkemece davanın kısmen kabul kısmen reddine karar verilmesine karşın davalı taraf lehine vekalet ücretine hükmedilmemesi hatalı olup bozma sebebi ise de, yanlışlığın giderilmesi yeniden yargılamayı gerektirmediğinden HUMK’nun 436/2.(HMK 370/2) maddesi uyarınca hükmün düzeltilerek onanmasına karar verilmiştir.
+SONUÇ: Temyiz olunan kararın hüküm fıkrasının 4/a bendinden sonra gelmek üzere; “b-Hüküm tarihinde yürürlükte bulunan avukatlık asgari ücret tarifesi gereğince 1.500,00 TL avukatlık ücretinin davacıdan alınarak davalıya verilmesine,” rakam ve sözcüklerinin yazılmasına, hükmün bu düzeltilmiş şekliyle ONANMASINA, 11/09/2014 gününde oybirliğiyle karar verildi.
