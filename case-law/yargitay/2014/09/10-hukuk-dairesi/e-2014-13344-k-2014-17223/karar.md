@@ -1,0 +1,4 @@
+10. Hukuk Dairesi 2014/13344 E. , 2014/17223 K.
+
+"İçtihat Metni"SGK adına Av. ... ile ... ile ... Mirasçıları olan ..., ..., ..., ..., ..., ..., ... adlarına Av.... aralarındaki dava hakkında ... Asliye Hukuk (İş) Mahkemesi’nce verilen 28.6.2012 günlü ve 2010/600 esas ve 2012/247 karar sayılı hükmün temyizen incelenmesi davalıların avukatı tarafından istenilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+Davalılardan ...'a ait vekaletnamenin dosyaya konulması için mahalline iade edildiği halde anılan eksiklik giderilmeksizin dosyanın geri gönderildiği anlaşılmaktadır. Yeni bir geri çevirmeye meydan vermeksizin anılan eksiklik giderildikten sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, bu eksiklik giderilip dosya geldikten sonra temyiz itirazlarının incelenmesine, 11.09.2013 gününde oybirliğiyle karar verildi.
