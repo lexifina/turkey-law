@@ -1,0 +1,12 @@
+15. Ceza Dairesi 2013/23644 E. , 2014/14499 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Mala zarar verme
+HÜKÜM : Mahkûmiyet
+
+Dosya incelenerek gereği düşünüldü;
+Mala zarar verme suçu başkasının mülkiyetinde bulunan taşınır veya taşınmaz malın kısmen veya tamamen yıkılması, tahrip edilmesi, yok edilmesi, bozulması kullanılamaz hâle getirilmesi veya kirletilmesiyle oluşur. Bu bakımdan, söz konusu suç, seçimlik hareketli bir suçtur. Yıkma, yalnızca taşınmazlar için söz konusudur. Taşınmazın önceki kullanış biçimine uygun olarak bir daha kullanılamaz duruma getirilmesini ifade eder. Yok etme, suça konu şeyin maddî varlığını ortadan kaldırmaktır. Bozma, suça konu şeyin, amacına uygun olarak kullanılması olanağını ortadan kaldırmaktır. Kirletme, başkasının binasının duvarına yazı yazmak, resim yapmak, afiş ve ilân yapıştırmak şeklinde gerçekleştirilmektedir.
+Sanık ile katılan ... arasında alacak verecek meselesi nedeniyle anlaşmazlık bulunduğu, sanığın bu çerçevede konuşmak amacıyla katılanın evine gittiği, ancak katılanın görüşmek istemediği, bu duruma sinirlenen sanığın ele geçirilemeyen kesici bir cisimle katılana ait evin kapısına iki kez vurarak zarar verdiğinin iddia edildiği olayda, sanık savunması, katılan ile tanık ifadesi, görgü tespit tutanağı ve tüm dosya kapsamına göre suçun sanık tarafından işlendiği sabit olmakla bu gerekçelere dayanan mahkemenin kabulünde bir isabetsizlik bulunmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, katılan vekili ve sanığın sair temyiz itirazlarının reddine; Ancak;
+5237 sayılı TCK’nın 53/4. maddesi gereğince, kısa süreli hapis cezası ertelenen sanık hakkında 5237 sayılı aynı Kanunun 53/1 maddesi maddesinde gösterilen hak yoksunluklarına hükmedilemeyeceğinin gözetilmemesi,
+Bozmayı gerektirmiş, katılan vekili ve sanığın temyiz itirazları bu nedenlerle yerinde görülmüş olduğundan, hükmün 5320 sayılı Kanunun 8.maddesi uyarınca uygulanması gereken CMUK'nın 321.maddesi gereğince BOZULMASINA; fakat, bu aykırılığın yeniden duruşma yapılmaksızın aynı Kanun'un 322.maddesi uyarınca düzeltilmesi mümkün bulunduğundan; hüküm fıkrasından “”TCK 53.madde gereğince sanık hakkında güvenlik tedbirlerine hükmedilmesine” ilişkin kısmın çıkartılması suretiyle hükmün DÜZELTİLEREK ONANMASINA, 11.09.2014 tarihinde oybirliğiyle karar verildi.
