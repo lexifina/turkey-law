@@ -1,0 +1,4 @@
+10. Hukuk Dairesi 2014/14100 E. , 2014/17227 K.
+
+"İçtihat Metni"... adına Av. ... ile ... vasisi ... aralarındaki dava hakkında ... Anadolu 2. İş Mahkemesinden verilen 18.04.2012 günlü ve 2009/554 Esas ve 2012/399 Karar sayılı hükmün, temyizen incelenmesi davacı Kurum avukatı tarafından istenilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+17.04.2014 tarihli geri çevirme kararı ile davalıya vasi atanmasına ilişkin kararın Mahkemesi'nden getirtilerek vasinin Okan Öztürk'ten başka bir kişi olduğu anlaşılırsa gerekçeli kararın bu şahsa tebliği istenmişse de, geri çevirme kararının yerine getirilmediği anlaşılmıştır. Belirtilen eksiklik giderildikten sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, bu eksiklik giderilip dosya geldikten sonra temyiz itirazlarının incelenmesine, 11.09.2014 gününde oybirliğiyle karar verildi.
