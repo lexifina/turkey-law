@@ -1,0 +1,16 @@
+13. Hukuk Dairesi 2014/28972 E. , 2014/26382 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi (Tüketici Mahkemesi Sıfatıyla)
+
+Taraflar arasındaki alacak davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı mahkemenin görevsizliğine yönelik olarak verilen hükmün süresi içinde davacı avukatınca temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+
+KARAR
+
+Davacı, davalı bankadan konut kredisi kullandığını, bankanın kendisinden yapılandırma ve dosya masrafı adı altında toplam 2.500,00-TL fazla para tahsil ettiğini belirterek bu meblağın kesinti tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan tahsiline karar verilmesini istemiştir.
+Davalı, davanın reddini dilemiştir.
+Mahkemece, 30/03/2014 Yerel seçimler sonrası Büyükşehir olunması nedeniyle Tüketici Hakem Heyetinin bakabileceği değerin artması ve bu dosyalarda esasa girilmemesi ve hiçbir işlem yapılmamış olması, görev ile ilgili olan hususların resen araştırma yetkisine tabi olup ve görevle ilgili usul kurallarının derhal uygulanırlık ilkesi gereğince ve Büyükşehir Belediye Kanununda bu yeni düzenlemeye ilişkin istisna bir hüküm bulunmaması nedeniyle açılan davanın miktar itibariyle Gölköy ilçe Tüketici Sorunları Hakem Heyetinin görev sınırına girmesi - 3.321,17 TL 'nin altında olması- nedeni ile mahkemenin görevsizliğine karar verilmiş; hüküm, davacı tarafından temyiz edilmiştir.
+4077 sayılı Yasanın 22.maddesi gereğince; değeri beş yüz milyon liranın altında bulunan uyuşmazlıklarda Tüketici Sorunları Hakem Heyetine başvuru zorunlu olup, bu uyuşmazlıklarda heyetin vereceği kararların tarafları bağlayacağı, bu kararların ise İcra ve İflas Kanununun ilamların yerine getirilmesi hakkındaki hükümlerine göre 2014/28972-26382
+yerine getirileceği, Tüketici Sorunları Hakem Heyeti kararlarına karşı yapılan itiraz üzerine tüketici mahkemesinin vereceği kararın kesin olduğu, değeri beş yüz milyon lira ve üstündeki uyuşmazlıklarda ise tüketici sorunları hakem heyetlerinin verecekleri kararların ancak tüketici mahkemelerinde delil olarak ileri sürülebileceği, kararların bağlayıcı veya delil olacağına ilişkin parasal sınırların ise her yılın Ekim ayı sonunda Devlet İstatistik Enstitüsünün Toptan Eşya Fiyatları Endeksinde meydana gelen yıllık ortalama fiyat artışı oranında artacağı belirtilmiştir.
+Tüketici Sorunları Hakem Heyetleri Yönetmeliğinin 5.maddesindeki düzenleme ise büyükşehir statüsünde bulunan illerde kurulan il hakem heyetleri ile büyükşehir belediyesi sınırları dahilinde kurulu ilçelerdeki hakem heyetlerinin görev sınırını belirlemeye ilişkin olup, bu heyetlerce verilecek kararların miktar itibariyle bağlayıcılığına dair bir düzenleme içermemektedir.
+4077 sayılı yasanın 22.maddesinde belirlenen kesinlik sınırı 01.01.2014 tarihi itibariyle 1.272,19-TL olarak belirlenmiş olup, davaya konu olan bedelin 2.500,00- TL olduğu nazara alındığında Tüketici Mahkemelerinin görevli olduğu anlaşılmaktadır. Hal böyle olunca mahkemece işin esasına girilerek hasıl olacak sonuca göre bir karar verilmesi gerekirken yazılı aksi düşüncelerle yazılı şekilde görevsizlik kararı verilmesi usul ve yasaya aykırı olup bozma gerektirir.
+SONUÇ:Yukarıda açıklanan nedenlerle temyiz edilen kararın BOZULMASINA, peşin alınan harcın istek halinde iadesine, 11.9.2014 gününde oybirliğiyle karar verildi.
