@@ -1,0 +1,14 @@
+12. Hukuk Dairesi 2014/16712 E. , 2014/21063 K.
+
+"İçtihat Metni"MAHKEMESİ : Bursa 2. İcra Hukuk Mahkemesi
+TARİHİ : 31/12/2013
+NUMARASI : 2013/752-2013/784
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki alacaklı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi . tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+Alacaklının, 23.08.2011 tarihinde kambiyo senetlerine mahsus haciz yoluyla 44.500,00 TL asıl alacağın tahsili için takip yapması üzerine, borçlu tarafından, Bursa 1. Asliye Ticaret Mahkemesi'nin 2011/595 esas sayılı dosyası ile açılan menfi tesbit davasında, mahkemece İİK.nun 72/3. maddesi gereğince 26.08.2011 tarihinde ihtiyati tedbir kararı verildiği görülmektedir.
+Kural olarak, borçlu tarafından İİK’nun 72/3. maddesi koşullarında menfi tespit davası açılması halinde, alacağın %15’inden aşağı olmamak üzere gösterilecek teminat karşılığında mahkemeden ihtiyati tedbir yoluyla icra veznesindeki paranın alacaklıya ödenmemesi istenebilir.
+İİK'nun 72/4. maddesinde ise; menfi tespit davasının alacaklı lehine neticelenmesi halinde ihtiyati tedbir kararının kalkacağı, buna dair hükmün kesinleşmesi halinde alacaklının ihtiyati tedbir dolayısıyla alacağını geç almış bulunmaktan doğan zararlarını gösterilen teminattan alacağı ve alacaklının uğradığı zararın aynı davada takdir olunarak karara bağlanacağı hüküm altına alınmıştır.
+Somut olayda; borçlu, açtığı menfi tesbit davası üzerine Bursa 1. Asliye Ticaret Mahkemesi'nin 26.08.2011 tarih ve 2011/595 Esas sayılı ara kararı ile belirlenen %15 teminatı yatırmış olduğundan, icra kasasına girecek paranın alacaklıya ödenmemesi yönünde tedbir konulmasına karar verilmiştir.
+Bursa 1. Asliye Ticaret Mahkemesi'nin 07.11.2013 tarih ve 2011/595 Esas, 2013/361 Karar sayılı kararı ile menfi tespit davasının kısmen kabulü ile, borçlunun 44.500,00 TL tutarındaki alacağın 2.200,59 TL'lik kısmı yönünden borçlu olmadığının tespitine, 42.299,41 TL'lik kısmı yönünden ise davanın reddine karar verilmiştir. Menfi tesbit davasında reddedilen miktar yönünden ihtiyati tedbir kalktığından, alacaklının reddedilen miktar yönünden takibe devam etmesinde ve icra veznesindeki paranın reddedilen alacak tutarında kendisine verilmesini istemesinde yasaya aykırılık bulunmamaktadır.
+O halde mahkemece alacaklının şikayetinin kabulüne karar verilmesi gerekirken, istemin reddi yönünde hüküm tesisi isabetsizdir.
+SONUÇ : Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 11.09.2014 gününde oybirliğiyle karar verildi.
