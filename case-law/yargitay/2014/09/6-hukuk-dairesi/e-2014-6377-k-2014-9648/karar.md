@@ -1,0 +1,7 @@
+(Kapatılan) 6. Hukuk Dairesi 2014/6377 E. , 2014/9648 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+DAVA TÜRÜ : Kiracılık sıfatının tespiti
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı kiracılık sıfatının tespiti davasına dair kararın Dairemizin 25/09/2013 gün ve 3877-3002 sayılı ilamı ile onanmasına karar verilmesi üzerine bu defa davacı vekili tarafından yasal süresinde karar düzeltme isteminde bulunulmuş, ancak davacının karar düzeltme isteminin Dairemizin 14/03/2014 gün ve 2919-3138 sayılı ilamı ile davacı vekili tarafından yargılama sırasında yıllık kira bedeli 215.820 TL üzerinden eksik harç tamamlanmasına rağmen maddi hata sonucu dava değerinin karar düzeltme sınırı altında kaldığından bahisle reddedildiği anlaşıldığından Dairemizin bu ret kararının kaldırılmasına oybirliği ile karar verildi. Karar düzeltme isteminin esastan incelenmesine geçildi. Dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Mahkemenin kararında ve Yargıtay ilamında yazılı sebeplere göre 6100 sayılı ...ya 6217 Sayılı Kanunla eklenen geçici 3.madde hükmü gözetilerek HUMK.nın 440.maddesinde yazılı hallerden hiçbirine uymayan karar düzeltme isteminin REDDİNE ve aynı yasanın 442.maddesi gereğince takdiren 226.-TL para cezasının karar düzeltme isteyenden alınmasına, karar düzeltme harcı peşin alındığından başkaca harç alınmasına yer olmadığına 11/09/2014 tarihinde oybirliğiyle karar verildi.
