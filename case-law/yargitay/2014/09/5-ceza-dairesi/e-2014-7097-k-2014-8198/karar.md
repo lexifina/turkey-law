@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2014/7097 E. , 2014/8198 K.
+
+"İçtihat Metni"Hakaret ve tehdit suçlarından sanık ...'in yapılan yargılanması sırasında; ... 2. Sulh Ceza Mahkemesiyle ... 1. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine, CMK'nın 225/1. maddesine ve ... 1. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 2. Sulh Ceza Mahkemesinin 14/01/2014 gün ve 2014/33 E. 2014/4 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın 6545 sayılı Kanun uyarınca mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 11/09/2014 tarihinde oybirliğiyle karar verildi.
