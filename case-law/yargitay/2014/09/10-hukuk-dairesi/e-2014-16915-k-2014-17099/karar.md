@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2014/16915 E. , 2014/17099 K.
+
+"İçtihat Metni" ... adına Av. ... ile 1-) ... adına Av. ... 2-) ... adına Av. ... arasındaki dava hakkında ... 1. Asliye Hukuk (İş) Mahkemesi’nden verilen 14.11.2013 gün ve 2006/51-2013/1355 sayılı hükmün, Dairemizin 27.03.2014 tarih ve 24222/7162 sayılı ilamı ile düzeltilerek onanmasına karar verilmiştir. Davalı ... vekilince bu kez Dairemizin anılan kararının düzeltilmesi istenilmiş olmakla dosya incelendi, gereği konuşulup düşünüldü.
+5521 sayılı İş Mahkemeleri Kanununun 8. maddesinin son fıkrasında, iş mahkemelerinden verilen hükümlerin Yargıtay tarafından incelenip karara bağlanmasından sonra bu kararlara karşı karar düzeltme yoluna başvurulamayacağı öngörülmüş olup özellikle ilamda herhangi bir maddi hata da bulunmadığından, anılan davalı vekilinin karar düzeltme istemi niteliğini taşıyan başvurusunun reddi gerekmektedir.
+SONUÇ: Yukarıda açıklanan nedenle karar düzeltme isteminin REDDİNE, 11.09.2014 gününde oybirliğiyle karar verildi.
