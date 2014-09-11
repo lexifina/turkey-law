@@ -1,0 +1,14 @@
+11. Ceza Dairesi 2014/4884 E. , 2014/14595 K.
+
+"İçtihat Metni"Tebliğname No : 11 - 2013/155745
+MAHKEMESİ : Hınıs Asliye Ceza Mahkemesi
+TARİHİ : 08/03/2011
+NUMARASI : 2010/390 (E) ve 2011/109 (K)
+SUÇ : Mühür bozma
+
+Sanık hakkında mühür bozma ve elektrik hırsızlığı suçundan verilen 08.03.2011 tarih ve 2010/390 Esas, 2011/109 Karar sayılı hükümlerin sanık tarafından temyiz edildiği, ancak aynı ilamda elektrik hırsızlığı suçundan kurulan hükmün Yargıtay Cumhuriyet Başsavcılığı'nın 23.07.2012 tarihli yazısı ile 6352 sayılı Yasanın geçici 2/1-2. maddeleri uyarınca yeniden değerlendirilmesi için iadesi üzerine mühür bozma suçundan yeniden hüküm kurulmadığı anlaşıldığından, sanığın 08.03.2011 tarihli ilk hükme yönelik yaptığı temyizine hasren dosya incelenip gereği görüşüldü:
+Başbakanlık Özelleştirme İdaresi Başkanlığınca Dairemize gönderilen 12.11.2013 tarih ve 29415146-2525 sayılı cevabi yazıdan, suça konu mühürleme tutanağını düzenleyen A.. Elektrik Dağıtım A.Ş'nin suç tarihinden sonra 28.06.2013 tarihinde özelleştirildiği anlaşıldığından, tebliğnamedeki bozma düşüncesine iştirak edilmemiştir.
+Yapılan duruşmaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma sonuçlarına uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre sanığın yerinde görülmeyen sair temyiz itirazlarının reddine, ancak;
+1- 5271 sayılı CMK'nun 5728 sayılı Yasa ile değişik 231/5. maddesi uyarınca 2 yıl veya daha az süreli hapis veya adli para cezasına ilişkin mahkumiyet hükmünün açıklanmasının geri bırakılmasına karar verilebilmesi için, sanığın daha önce kasıtlı bir suçtan mahkum olmamış bulunması, mahkemece sanığın kişilik özellikleri ile duruşmadaki tutum ve davranışları gözönünde bulundurularak yeniden suç işlemeyeceği hususunda kanaate varılması ve suçun işlenmesiyle mağdurun veya kamunun uğradığı zararın aynen iade, suçtan önceki hale getirme veya tazmin suretiyle tamamen giderilmesi gerekmektedir. İncelenen dosyada cezası ertelenen sanığa yüklenen "mühür bozma" suçu neticesinde meydana gelen somut bir zarar bulunmadığı gözetilerek, suç tarihi itibarıyla engel sabıkası da bulunmayan sanığın hukuksal durumunun belirtilen yasal ölçütlere göre değerlendirilmesi yerine "zararın giderilmediğinden'' bahisle yazılı şekilde dosya kapsamına uymayan yetersiz gerekçeyle hükmün açıklanmasının geri bırakılmasına yer olmadığına karar verilmesi,
+2- Mahkum olduğu kısa süreli hapis cezası ertelenen sanık hakkında 5237 sayılı TCK'nun 53/4. maddesi uyarınca anılan Yasanın 53/1. maddesindeki hak yoksunluklarına hükmedilemeyeceğinin gözetilmemesi,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, 11.09.2014 gününde oybirliği ile karar verildi.
