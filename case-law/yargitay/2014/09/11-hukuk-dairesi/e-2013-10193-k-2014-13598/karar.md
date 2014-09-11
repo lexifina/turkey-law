@@ -1,0 +1,11 @@
+11. Hukuk Dairesi 2013/10193 E. , 2014/13598 K.
+
+"İçtihat Metni"
+
+Taraflar arasında görülen davada ozmaya uyularak verilen 15/03/2013 tarih ve 2013/10-2013/98 sayılı kararın duruşmalı olarak incelenmesi davalı vekili tarafından istenmiş olup, duruşma için belirlenen 09.09.2014 günü başkaca gelen olmadığı yoklama ile anlaşılıp hazır bulunan davalı vekili dinlenildikten sonra duruşmalı işlerin yoğunluğu ve süre darlığından ötürü işin incelenerek karara bağlanması ileriye bırakıldı. Tetkik Hakimi ... tarafından düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, müvekkiline ait kayısı bahçelerinin “don” rizikolarına karşı davalı tarafından sigorta örtüsüne alındığını, 2010 yılı Mart ayı içinde meydana gelen don olayı nedeniyle kayısı ağaçlarındaki meyvelerin zarar gördüğünü, talep edilmesine rağmen davalı tarafından hasar bedelinin ödenmediğini ileri sürerek, yapılan ıslah sonucu 57.811,20 TL’nin faizi ile birlikte davalıdan tahsilini talep ve dava etmiştir.
+Davalı vekili, hasarın ağaçların çiçeklenme döneminde meydana geldiğini, don rizikosunun ise meyve dönemini kapsadığını, bu nedenle rizikonun sigorta teminatı dışında kaldığını savunarak, davanın reddini istemiştir.
+Mahkemece bozma ilamına uyularak yapılan yargılama sonucu davaya konu edilen taşınmazlar üzerinde bulunan kayısı meyvesinin gördüğü zararın ağaçların çiçeklenme dönemini bitirip meyveye döndüğü dönemde meydana geldiği gerekçesiyle davanın kabulü ile 57.811,20 TL'nin davalıdan alınarak davacıya verilmesine, alacağın 30.000 TL'lik kısmına 05.09.2010 tarihinden itibaren, kalan kısmına ise ıslah tarihi olan 25.11.2011 tarihinden itibaren yasal faiz işletilmesine karar verilmiştir.
+Kararı, davalı vekili temyiz etmiştir.
+Dosyadaki yazılara, mahkemece uyulan bozma kararı gereğince hüküm verilmiş olmasına ve delillerin takdirinde bir isabetsizlik bulunmamasına göre, davalı vekilinin bütün temyiz itirazları yerinde değildir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davalı vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı bakiye 2.961,05 TL temyiz ilam harcının temyiz eden davalı ...'den alınmasına, 11.09.2014 tarihinde oybirliğiyle karar verildi.
