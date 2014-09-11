@@ -1,0 +1,12 @@
+15. Hukuk Dairesi 2014/2892 E. , 2014/5103 K.
+
+"İçtihat Metni"
+Davacı .... ile davalı ... İnş. San. Tic. Ltd. Şti. arasındaki davadan dolayı ... .... Asliye Ticaret Mahkemesince verilen ........2013 gün ve 2013/268-367 sayılı hükmün Yargıtayca incelenmesi davacı vekili tarafından istenilmekle eksiklik nedeniyle mahalline iade edilen dosya ikmal edilerek gelmiş dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+
+- K A R A R -
+
+Dava, hakem kararının iptâli talebinden ibarettir. Mahkemece yapılan yargılama sonucunda davanın reddine karar verilmiş, karar davacı vekili tarafından süresinde temyiz edilmiştir.
+Dosya kapsamından ve özellikle Dairemizin 27.03.2014 tarihli geri çevirme kararı üzerine mahkemesince ... .... Asliye Hukuk ve .... Asliye Hukuk mahkemelerine yazı yazılarak hakem dosyası sorulmuş ve bu mahkemelerden alınan cevabî yazılardan hakem dosyasının bulunmadığı anlaşılmaktadır.
+4473 sayılı Yangın, Yersarsıntısı, ... .... Sebebiyle Mahkeme ve Adliye Dairelerinde ... ... Dosyalar Hakkında Yapılacak Muamelelere Dair Kanun'un .... maddesinde; "Yangın, yersarsıntısı, seylap veya heyelan sebebiyle mahkeme ve adliye dairelerinde ziyaa uğrayan dosyaların yenilenmesi bu kanun hükümleri dairesinde yapılır." hükmü, .... maddesinde "Birinci maddede yazılan hallerde bu kanunun tatbik edilebilmesi Adliye vekâletinin kararına bağlıdır. Karar Resmi Gazete ve ayrıca mahallinde mutat vasıtalarla neşir ve ilan olunur." hükmü ve 45. maddesinde "Bu kanunda tarif edilen yenileme muamelesi, mahkeme ve adliye binaları içinde iken birinci maddede yazılı hadiselerden dolayı zayi olmuş veya okunamayacak dereceye gelmiş olan bütün evraka şamildir." hükmü bulunmaktadır. Ayrıca sözü edilen Kanun'un ...-... .maddelerinde yenileme sırasında yapılacak işlemler sayılmış bulunmaktadır.
+İptâle konu hakem dosyası bulunmadan temyiz incelemesinin yapılması mümkün bulunmadığından; hakem dosyasının ihyasının yapılması zorunludur.
+4473 sayılı Yangın, Yersarsıntısı, .... .. veya .... ... Mahkeme ve Adliye Dairelerinde Ziyaa Uğrayan Dosyalar Hakkında Yapılacak Muamelelere Dair Kanun hükümleri gereğince öncelikle ... .... .....ca karar alınması için sürecin başlatılması, bu kararın Resmî Gazete'de ve mutat vasıtalarla yayınlanmasından sonra yasal sürelere uygun olarak hakem dosyanın ihyası sağlanmalı, usulünce ihya edildikten sonra dosyanın temyiz incelemesi için Dairemize gönderilmesi için mahalline GERİ ÇEVRİLMESİNE, ....09.2014 gününde oybirliğiyle karar verildi.
