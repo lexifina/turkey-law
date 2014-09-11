@@ -1,0 +1,10 @@
+15. Ceza Dairesi 2013/24190 E. , 2014/14518 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Mala zarar verme, kasten yaralama
+HÜKÜM : Beraat
+
+Dosya incelenerek gereği düşünüldü;
+Mala zarar verme suçu başkasının mülkiyetinde bulunan taşınır veya taşınmaz malın kısmen veya tamamen yıkılması, tahrip edilmesi, yok edilmesi, bozulması kullanılamaz hâle getirilmesi veya kirletilmesiyle oluşur. Bu bakımdan, söz konusu suç, seçimlik hareketli bir suçtur. Yıkma,yalnızca taşınmazlar için söz konusudur. Taşınmazın önceki kullanış biçimine uygun olarak bir daha kullanılamaz duruma getirilmesini ifade eder. Yok etme, suça konu şeyin maddî varlığını ortadan kaldırmaktır. Bozma, suça konu şeyin, amacına uygun olarak kullanılması olanağını ortadan kaldırmaktır. Kirletme, başkasının binasının duvarına yazı yazmak, resim yapmak, afiş ve ilân yapıştırmak şeklinde gerçekleştirilmektedir.
+Katılan ... ... evinde yüksek sesle müzik dinlemesi üzerine rahatsız olan mahalle sakinlerinden sanıklar ..., ..., ... ve ...'un katılanların evine taş atarak demir giriş kapısının camları ile tüm pencerelerini kırdıkları, odunluk diye tabir edilen yerin direklerini ve çatısını yıktıkları, katılan ...'ya ait motosiklete zarar verdikleri, muhtar olan sanık ...'ın katılanların aleyhine mahallede imza toplamaya başladığını öğrenen katılanların sanık ...'ın evine gittikleri, aralarında tartışma çıktığı, sanık ...'ın katılan ...'yı kasten yaraladığının iddia edildiği somut olayda; dinlenen tanıklar ve sanıkların aşamalarda değişmeyen savunmalarına göre üzerlerine atılı suçları işlediklerine yönelik mahkûmiyetlerine yeter, her türlü şüpheden uzak, kesin ve inandırıcı delil elde edilmediği gerekçesi ile verilen beraat kararlarında bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, katılanların yerinde görülmeyen temyiz itirazlarının reddiyle hükümlerin ONANMASINA, 11.09.2014 tarihinde oybirliğiyle karar verildi.
