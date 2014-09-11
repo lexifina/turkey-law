@@ -1,0 +1,8 @@
+13. Ceza Dairesi 2014/23883 E. , 2014/25283 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Temyiz isteminin reddi
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Dosya içeriğine ve gerekçeye göre sanık ...'in temyiz itirazı yerinde görülmemiş olduğundan reddiyle, usul ve kanuna uygun bulunan 24.04.2014 tarihli temyiz talebinin reddine ilişkin kararın istem gibi ONANMASINA, 11.09.2014 tarihinde oybirliğiyle karar verildi.
