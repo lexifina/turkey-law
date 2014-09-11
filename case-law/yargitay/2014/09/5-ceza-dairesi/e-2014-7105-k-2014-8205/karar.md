@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2014/7105 E. , 2014/8205 K.
+
+"İçtihat Metni"Bina içinde muhafaza altına alınmış olan eşya hakkında hırsızlık, mala zarar verme ve konut dokunulmazlığının ihlali suçlarından sanık ...’ın yapılan yargılanması sırasında; ... Ağır Ceza Mahkemesiyle ... 1. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve ... Ağır Ceza Mahkemesinin kararındaki gerekçeye göre, yerinde görülmeyen ... 1. Asliye Ceza Mahkemesinin 14/11/2013 gün ve 2013/419 E. 2013/731 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 11/09/2014 tarihinde oybirliğiyle karar verildi.
