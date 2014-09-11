@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2014/7107 E. , 2014/8207 K.
+
+"İçtihat Metni"Tehdit suçundan sanık ...'ın yapılan yargılanması sırasında; ... 7. Sulh Ceza Mahkemesiyle ... 9. Sulh Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve ... 7. Sulh Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 9. Sulh Ceza Mahkemesinin 21/02/2013 gün ve 2013/364 E. 2013/272 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 11/09/2014 tarihinde oybirliğiyle karar verildi.
