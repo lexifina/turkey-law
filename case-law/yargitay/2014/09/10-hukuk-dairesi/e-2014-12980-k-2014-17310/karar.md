@@ -1,0 +1,14 @@
+10. Hukuk Dairesi 2014/12980 E. , 2014/17310 K.
+
+"İçtihat Metni"Mahkemesi :İş Mahkemesi
+
+Dava, hizmet tespiti istemine ilişkindir.
+Mahkemece, davanın reddine karar verilmiştir.
+Hükmün davacı avukatı tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kâğıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+03.02.1999 tarihinde tescil edilerek 506 sayılı Kanun kapsamına alınan davalı işverene ait işyerinden davalı Kuruma bildirimleri bulunmayan davacının istemi, 01.05.2000 tarihinden itibaren hizmet akdine tabi olarak geçen çalışma sürelerinin tespitine ilişkindir.
+Davanın yasal dayanağı 506 sayılı Kanunun 79/10. maddesi olup anayasal haklar arasında yer alan sosyal güvenliğin yaşama geçirilmesindeki etkisi gözetildiğinde, sigortalı konumunda geçen çalışma sürelerinin saptanmasına ilişkin bu tür davalar kamu düzeni ile ilgili olduğundan özel bir duyarlılıkla ve özenle yürütülmeleri zorunludur. Bu bağlamda, hak kayıplarının ve gerçeğe aykırı sigortalılık süresi edinme durumlarının önlenmesi, temel insan haklarından olan sosyal güvenlik hakkının korunabilmesi için, tarafların gösterdiği kanıtlarla yetinilmeyip gerek görüldüğünde kendiliğinden araştırma yapılarak delil toplanabileceği açıktır.
+İnceleme konusu davada, dinlenen tanıkların anlatımlarına göre iddianın kanıtlanamadığı gerekçesiyle talep reddedilmiş ise de dosyada yer alan bilgi ve belgeler karar vermeye elverişli değildir. Bu bakımdan, öncelikle hüküm altına alınması istenilen çalışma dönemi davacı vekilinden sorulup bu konudaki çelişki ve belirsizlik giderilmeli, sonrasında, 07.10.1984 doğumlu davacının askerlik ödevini yerine getirdiği dönem saptanmalı, uyuşmazlık konusu tarihleri içerir dönemsel sigorta primleri bordroları ile aylık prim ve hizmet belgelerinin tümü getirtilerek
+anılan bordro ve belgelerde kayıtlı sigortalıların bilgi ve görgülerine başvurulmalı, ayrıca aynı çevrede faaliyet yürüten işverenler ve çalışanlar yöntemince tespit edilerek ifadeleri alınmalı, işyerinin ve davacının yaptığı işin nitelik itibarıyla mevsimlik olup olmadığı, çalışmanın tam gün üzerinden gerçekleşip gerçekleşmediği ortaya konulmalı, belirdiği takdirde tanık anlatımları arasındaki çelişkiler giderilmeli, toplanan tüm kanıtlar değerlendirildikten sonra elde edilecek sonuca göre karar verilmelidir.
+Bu maddi ve hukuki olgular göz önünde bulundurulmaksızın, mahkemece eksik inceleme ve araştırma sonucu davanın reddedilmesi, usul ve yasaya aykırı olup bozma nedenidir.
+O halde, davacı vekilinin bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+S O N U Ç : Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA, temyiz harcının isteği durumunda davacıya geri verilmesine, 12.09.2014 gününde oybirliğiyle karar verildi.
