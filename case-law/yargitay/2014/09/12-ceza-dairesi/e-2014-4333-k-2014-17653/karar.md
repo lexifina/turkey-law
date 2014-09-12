@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2014/4333 E. , 2014/17653 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Dava : Koruma tedbirleri nedeniyle tazminat
+Hüküm : 2746,15 TL maddi, 5000 TL manevi tazminatın davalıdan alınarak davacıya verilmesi
+
+Davacı vekilinin 14.08.2009 tarihli dilekçesi ile müvekkilinin bir suç soruşturması nedeniyle tutuklandığını, yapılan yargılama sonunda üzerine atılı suçtan beraatine hükmedildiğini belirterek CMK’nın 141. ve devamı maddeleri gereğince maddi ve manevi tazminat istemine ilişkin açılan davanın kısmen kabulüne ilişkin hüküm, davalı vekili ve davacı vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Tazminat davasının dayanağını oluşturan Van 4. Ağır Ceza Mahkemesinin 2009/87 Esas – 2009/132 Karar sayılı ceza dava dosyasının incelenmesinde; sanığın (davacının) silahlı terör örgütüne üye olma suçundan tutuklu kaldığı ve yargılama sonunda 22.05.2009 tarihinde beraatine hükmedildiği, kararın 01.06.2009 tarihinde kesinleştiği, tazminat davasının 14.08.2009 tarihinde, CMK’nın 142/1. maddesinde öngörülen süre içinde yetkili ve görevli mahkemeye açıldığı, kanunda öngörülen yasal şartların oluştuğu anlaşılmakla,
+Bozmaya uyularak yapılan incelemeye, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, davalı vekilinin, tüm; davacı vekilinin ise, yerinde görülmeyen sair temyiz itirazlarının reddine, ancak;
+Davacının tutuklu kaldığı döneme ilişkin olarak hesaplanacak 3048,5 TL’nin maddi tazminat olarak ödenmesine karar verilmesi gerekirken, bilirkişi raporunda brüt asgari ücret üzerinden yasal kesintilerin hatalı yapılması suretiyle belirlenen 2746,15 TL'nin hükme esas alınması nedeniyle maddi tazminatın eksik tayini,
+Kanuna aykırı olup, hükmün bu nedenle 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılamayı gerektirmeyen bu konuda, aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden, maddi tazminat miktarının "3048,5 TL’ye" yükseltilmesi suretiyle, sair yönleri usul ve kanuna uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 12.09.2014 tarihinde oybirliğiyle karar verildi.
