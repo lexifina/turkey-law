@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2013/19507 E. , 2014/17264 K.
+
+"İçtihat Metni"Sosyal Güvenlik Kurumu Başkanlığı adına Av.... ile ... adına vasisi ... vekili Av. ... aralarındaki dava hakkında ... Anadolu 8. İş Mahkemesinden verilen 15.05.2013 günlü ve 2010/1441-2013/207 sayılı hükmün temyizen incelenmesi davacı Kurum Avukatı tarafından istenilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+Vasinin görevi, kısıtlının ölümü ile sona ermiştir (TMK.md.479). Vasinin ölmüş olması vasilik görevini sona erdirir.Bu durumda gerekçeli kararın vesayetin son bulduğu gözetilerek kısıtlının mirasçılarına tebliğ edilmesi gerekir.
+Gerekçeli kararın , aleyhine hüküm kurulan Zeki Özyeğen mirasçılarına yöntemince tebliğ edilerek, temyiz süresi geçtikten ve gerektiğinde Hukuk Usulü Muhakemeleri Kanununun 432. maddesindeki prosedür işletildikten sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, ... avukatının temyiz itirazlarının bu noksanlıklar giderilip dosya geldikten sonra incelenmesine, 12.09.2014gününde oybirliğiyle karar verildi.
