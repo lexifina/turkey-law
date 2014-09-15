@@ -1,0 +1,9 @@
+10. Ceza Dairesi 2011/18218 E. , 2014/7768 K.
+
+"İçtihat Metni"Tebliğname No : 10 - 2009/217419
+Mahkeme : KÖRFEZ Sulh Ceza Mahkemesi
+Karar Tarihi- Numarası : 18/06/2009 - 2007/560 esas ve 2009/253 karar
+Suç : Kullanmak için uyuşturucu madde bulundurma
+
+Kendisinde herhangi bir uyuşturucu veya uyarıcı madde bulunmayan sanığın daha önce kullandığını söylediği maddenin ele geçmemesi nedeniyle bu nitelikte bir madde olarak kabul edilemeyeceği, uyuşturucu veya uyarıcı madde kullandığının teknik yöntemlerle de belirlenmediği gözetilmeden, atılı suçu işlediğine ilişkin kuşkuyu aşan delil bulunmayan sanık hakkında “beraat” yerine “mahkûmiyet” hükmü kurulması,
+Kanuna aykırı, sanığın temyiz itirazları bu nedenle yerinde olduğundan, hükmün BOZULMASINA, 15.09.2014 tarihinde oybirliğiyle karar verildi.
