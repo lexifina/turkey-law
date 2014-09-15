@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2014/7640 E. , 2014/8447 K.
+
+"İçtihat Metni"Kişiyi hürriyetinden yoksun kılma suçundan sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; ... 23. Asliye Ceza Mahkemesiyle ... 32. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve ... 23. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 32. Asliye Ceza Mahkemesinin 30/10/2013 gün ve 2013/413 E. 2013/346 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 15/09/2014 tarihinde oybirliğiyle karar verildi.
