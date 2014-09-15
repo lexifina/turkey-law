@@ -1,0 +1,10 @@
+7. Ceza Dairesi 2014/8309 E. , 2014/15880 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5607 sayılı kanuna muhalefet
+HÜKÜM : Sanıkların hükümlülüklerine, ertelemeye, müsadereye
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Suç tarihinde,sanığın eylemi 5607 sayılı Yasanın 3/5 maddesinde öngörülen kaçakçılık ve sigaraların bandrolsüz olmaları nedeniyle aynı zamanda 5752 sayılı Yasa ile değişik 4733 sayılı Yasanın 8/4 maddesinde düzenlenen suçu oluşturduğundan, fikri içtima nedeniyle 5237 sayılı TCK'nun 44. maddesi uyarınca sanığın daha ağır cezayı öngören 5752 sayılı yasa ile değişik 4733 sayılı Yasanın 8/4-maddesine göre cezalandırılması gerektiğinin gözetilmemesi aleyhe temyiz olmadığından, hükümde sanığa tayin olunacak cezanın alt sınırdan tayin olunacağı belirtildiği halde alt sınırdan uzaklaşılarak hüküm kurulması,4733 sayılı Yasanın 8/4 maddesinde düzenlenen, yaptırımın "2 yıldan 5 yıla kadar hapis ve 10000 güne kadar adli para cezası" öngörmesi karşısında, sanığa verilen sonuç cezanın alt sınırın altında kalması nedeniyle tebliğnamede belirtilen husus bozma nedeni yapılmamıştır.
+Davaya katılma hakkı bulunmayan Gümrük İdaresinin katılan olarak kabulü hukuken geçersiz olup,lehine maktu vekalet ücreti hükmedilemeyeceğinin gözetilmemesi ile nakil aracı hakkında müsadere kararı verilirken uygulama maddesi olan 5237 sayılı TCK'nun 54. maddesinin gösterilmemesi;
+Yasaya aykırı, sanıkların ve malen sorumlunun temyiz itirazları bu itibarla yerinde görülmüş olduğundan ve bu husus yeniden yargılamayı gerektirmediğinden, 5320 sayılı yasanın 8/1.maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK.nun 322.maddesi uyarınca vekalet ücreti tayinine ilişkin bendin hükümden çıkarılması ile nakil aracının müsaderesine ilişkin bende "5237 sayılı TCK'mn 54. maddesi gereğince" ibaresi eklenmesi suretiyle hükmün DÜZELTİLEREK ONANMASINA, 15/09/2014 günü oybirliğiyle karar verildi.
