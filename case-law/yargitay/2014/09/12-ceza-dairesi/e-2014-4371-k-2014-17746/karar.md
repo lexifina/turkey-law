@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2014/4371 E. , 2014/17746 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Dava : Koruma Tedbirleri Nedeniyle Tazminat
+Hüküm : 526,22 TL maddi, 1.000 TL manevi tazminatın davalıdan alınarak davacıya verilmesine
+
+Davacı vekilinin 05.10.2011 tarihli dilekçesi ile müvekkilinin bir suç soruşturması nedeniyle tutuklandığını, yapılan yargılama sonunda üzerine atılı suçtan beraatine hükmedildiğini belirterek CMK’nın 141. ve devamı maddeleri gereğince maddi ve manevi tazminat istemine ilişkin açılan davanın kısmen kabulüne ilişkin hüküm, davalı vekili ve davacı vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Tazminat davasının dayanağını oluşturan Van 3. Ağır Ceza Mahkemesinin 2008/342 Esas – 2011/405 Karar sayılı ceza dava dosyasının incelenmesinde; sanığın (davacının) suç işlemek amacıyla örgüt kurma ve uyuşturucu veya uyarıcı madde ticareti yapma veya sağlama suçlarından tutuklu kaldığı ve yargılama sonunda 27.09.2011 tarihinde beraatine hükmedildiği, kararın 05.10.2011 tarihinde kesinleştiği, tazminat davasının 05.10.2011 tarihinde, CMK’nın 142/1. maddesinde öngörülen süre içinde yetkili ve görevli mahkemeye açıldığı, kanunda öngörülen yasal şartların oluştuğu anlaşılmakla,
+Yapılan incelemeye, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre davalı vekilinin davanın reddedilmesi gerektiğine, tazminat miktarına ve vekalet ücretine, davacı vekilinin tazminat miktarına ilişkin temyiz itirazlarının reddiyle hükmün, isteme uygun olarak ONANMASINA, 15.09.2014 tarihinde oybirliğiyle karar verildi.
