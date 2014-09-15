@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2014/7494 E. , 2014/8368 K.
+
+"İçtihat Metni"Nitelikli hırsızlık ve suç işlemek amacıyla örgüt kurma suçlarından sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; ... 2. Asliye Ceza Mahkemesiyle ... 2. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve ... 2. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 2. Asliye Ceza Mahkemesinin 20/12/2012 gün ve 2012/1112 E. 2012/1019 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 15/09/2014 tarihinde oybirliğiyle karar verildi.
