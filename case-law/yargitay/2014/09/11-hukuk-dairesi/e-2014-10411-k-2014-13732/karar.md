@@ -1,0 +1,11 @@
+11. Hukuk Dairesi 2014/10411 E. , 2014/13732 K.
+
+"İçtihat Metni"
+
+Taraflar arasında görülen davada 21/02/2014 tarih ve 2013/110-2014/46 sayılı kararın Yargıtayca incelenmesi davalı vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, davalı şirkete ait bayraklı gemide üçüncü kaptan olarak çalışmakta iken iş sözleşmesinin feshedildiğini, alması gereken dört aylık maaş ve ikramiye tutarının kendisine ödenmediğini, müvekkilinin sözleşmesi feshedildikten sonra hiçbir işe karışmaması için 11 gün boyunca geminin kamarasında hapsedilmesi ve vardiyası sırasında bir balıkçı teknesine çarpacağı iddiasıyla sözleşmesinin feshedilmesinin kendisini manevi olarak olumsuz etkilediğini ileri sürerek, 18.000 USD ücret alacağı ve 18.000 USD manevi tazminatın davalıdan tahsilini talep ve dava etmiştir.
+Davalı, davaya cevap vermemiştir.
+Mahkemece, iddia ve tüm dosya kapsamına göre, davanın tarafları arasındaki temel ilişkinin TBK'nın 393 ve devamı maddelerinde düzenlenen hizmet sözleşmesinden kaynaklandığı, davada ihtilafın 6102 sayılı TTK'nın 5. maddesinde yer alan deniz ticaretine ilişkin bir ihtilaf olmaması, uyuşmazlığ öngörülen yada diğer kanunlarda öngörülen deniz ticaretine ilişkin düzenlemelerin bulunduğu bir kanunun uygulanmasının söz konusu bulunmaması ve her iki tarafın ticari işletmesi ile ilgili hususlardan doğan bir ihtilafın da olmaması nedeniyle davanın ticari dava olmadığı, davacının alacak hakkının doğup doğmadığını tartışacak ve tespit edecek mahkemenin asliye hukuk mahkemesi olduğu gerekçesiyle, görevsizlik kararı verilmiştir.
+Kararı, davalı vekili temyiz etmiştir.
+Dosyadaki yazılara kararın dayandığı deliller ile gerektirici sebeplere göre, davalı vekilinin bütün temyiz itirazları yerinde değildir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davalı vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, temyiz harcı peşin alındığından başkaca harç alınmasına mahal olmadığına, 15/09/2014 tarihinde oybirliğiyle karar verildi.
