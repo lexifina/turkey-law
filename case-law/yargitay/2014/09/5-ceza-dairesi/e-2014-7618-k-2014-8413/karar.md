@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2014/7618 E. , 2014/8413 K.
+
+"İçtihat Metni"Özel belgede sahtecilik suçundan sanık ...'in yapılan yargılanması sırasında; ... 2. Ağır Ceza Mahkemesiyle Karakoçan Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Karakoçan Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 2. Ağır Ceza Mahkemesinin 04/03/2014 gün ve 2014/108 E. 2014/57 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 15/09/2014 tarihinde oybirliğiyle karar verildi.
