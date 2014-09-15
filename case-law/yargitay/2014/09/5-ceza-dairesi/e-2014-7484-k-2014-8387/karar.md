@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2014/7484 E. , 2014/8387 K.
+
+"İçtihat Metni"Bilişim sistemine hukuka aykırı olarak müdahale suretiyle haksız çıkar sağlama suçundan sanık ...'ın yapılan yargılanması sırasında; ... ... 4. Ağır Ceza Mahkemesiyle ... ... 8. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve ... ... 4. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... ... 8. Asliye Ceza Mahkemesinin 03/07/2013 gün ve 2013/134 E. 2013/251 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 15/09/2014 tarihinde oybirliğiyle karar verildi.
