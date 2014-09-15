@@ -1,0 +1,10 @@
+(Kapatılan) 18. Hukuk Dairesi 2014/10603 E. , 2014/12572 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Dava dilekçesinde, eğitim ve öğretim giderlerinden kaynaklanan 23.446,00 TL alacağın sarf tarihinden itibaren işleyecek yasal faiz ve masraflarla birlikte davalı taraftan tahsili istenilmiştir. Mahkemece davanın kısmen kabulüne karar verilmiş, hüküm davacı vekili tarafından temyiz edilmiştir.
+
+Temyiz isteminin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+Dosyadaki yazılara, kararın dayandığı kanıtlarla yasal gerektirici nedenlere ve özellikle kanıtların takdirinde bir isabetsizlik görülmemesine göre sair temyiz itirazları yerinde değildir.
+Ancak;
+Mahkemece hükme esas alınan bilirkişi raporunda, yargılama sırasında yürürlüğe giren "6000 Sayılı Askeri Mahkemeler Kuruluşu ve Yargılama Usulü Kanunu İle Bazı Kanun ve Kanun Hükmünde Kararnamelerde Değişiklik Yapılmasına Dair Kanun" ve "6353 Sayılı Bazı Kanun ve Kanun Hükmünde Kararnamelerde Değişiklik Yapılmasına Dair Kanun'un Geçici 1. maddesi" uyarınca davalıların borcu belirlendiğine göre; davanın açıldığı tarihteki tarafların haklılık durumu dikkate alınarak taraflar yararına vekalet ücreti ile yargılama giderlerine hükmedilmesi gerekirken, sadece 6353 Sayılı Yasa öncesindeki haklılık durumu dikkate alınarak yazılı şekilde hüküm kurulması doğru değil ise de; bu yanılgının giderilmesi yeniden yargılama yapılmasını gerektirmediğinden, gerekçeli kararın hüküm fıkrasının 3. bendinde yer alan "358,25 TL" ibaresinin hükümden çıkartılarak yerine "569,00 TL" yazılması, hüküm fıkrasının 3. bendinde yer alan "37,71 TL" ibaresinin hükümden çıkartılarak yerine "3,40 TL" yazılması ve hüküm fıkrasının 5. bendinde yer alan "1.708,42 TL" ibaresi hükümden çıkartılarak yerine "2.713,84 TL" yazılmak suretiyle 6100 sayılı HMK.ya 6217 sayılı Kanunla eklenen Geçici 3. madde gözetilerek, HUMK.nun 438. maddesi uyarınca hükmün düzeltilmesine ve düzeltilmiş bu şekli ile ONANMASINA, 15.09.2014 gününde oybirliğiyle karar verildi.
