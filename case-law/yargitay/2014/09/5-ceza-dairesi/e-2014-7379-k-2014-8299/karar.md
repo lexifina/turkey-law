@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2014/7379 E. , 2014/8299 K.
+
+"İçtihat Metni"Kasten yaralama, mala zarar verme ve tehdit suçlarından sanıklar ... ve ...'ün yapılan yargılanmaları sırasında; ... 15. Ağır Ceza Mahkemesiyle ... 6. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine, 5271 sayılı CMK'nın 6. maddesi hükmüne ve ... 6. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 15. Ağır Ceza Mahkemesinin 13/02/2014 gün ve 2013/445 E. 2014/28 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 15/09/2014 tarihinde oybirliğiyle karar verildi.
