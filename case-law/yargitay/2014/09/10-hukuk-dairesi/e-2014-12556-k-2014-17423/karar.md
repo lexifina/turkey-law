@@ -1,0 +1,6 @@
+10. Hukuk Dairesi 2014/12556 E. , 2014/17423 K.
+
+"İçtihat Metni"... ile 1-SGK Başkanlığı adına Av. ... 2-.... adına Av. ... arasındaki dava hakkında ... 1. İş Mahkemesinden verilen 06.02.2014 günlü ve 2013/346-2014/120 sayılı hükmün Dairemizin 24.03.2014 tarihi ve 5069/6551 sayılı ilamı ile onanmasına karar verilmiştir. Davacı tarafından kararın düzeltilmesi istenilmiş olmakla dosya incelendi, gereği konuşulup doüşünüldü.
+1-) 1086 sayılı Hukuk Usulü Muhakemeleri Kanununun 440 – 442/A maddelerinde düzenlenen karar düzeltme kurumu Yargıtay kararlarına karşı başvurulabilecek bir yasa yolu olup, bu yöndeki istemin, aleyhine başvurulan ilamı veren Yargıtay ilgili dairesince karara bağlanmasının zorunlu olduğu belirgin bulunmakla, ilk derece mahkemesince verilen 07.05.2014 günlü ek kararın BOZULMASINA;
+2-) Karar düzeltme başvurusu yönünden;
+5521 sayılı İş Mahkemeleri Kanununun 8. maddesinin son fıkrasında, iş mahkemelerinden verilen hükümlerin Yargıtay tarafından incelenip karara bağlanmasından sonra bu ilamlara karşı karar düzeltme yoluna başvurulamayacağı öngörülmüş olup, özellikle Dairemizin kararında herhangi bir maddi hata da bulunmadığından, Dairemizin kararının düzeltilmesi isteminin REDDİNE, 15.09.2014 gününde oybirliğiyle karar verildi.
