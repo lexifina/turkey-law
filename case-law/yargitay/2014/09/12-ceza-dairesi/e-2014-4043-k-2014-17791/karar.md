@@ -1,0 +1,12 @@
+12. Ceza Dairesi 2014/4043 E. , 2014/17791 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Dava : Koruma Tedbirleri Nedeniyle Tazminat
+Hüküm : Davanın kısmen kabulü ile 16.624 TL maddi, 35.000 TL manevi tazminatın davalı Hazineden alınarak davacıya verilmesine
+
+Davacının tazminat talebinin kısmen kabulüne ilişkin hüküm, davalı vekili ve davacı vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+02/04/2013 tarihli hüküm duruşmasında hazır bulunduğu anlaşılan Cumhuriyet savcısının isim ve sicil bilgilerinin duruşma zaptına yazılmamış olması mahallinde tamamlanması mümkün yazım eksikliği olarak kabul edilmiştir.
+Yapılan incelemeye, toplanıp karar yerinde gösterilen delillere, incelenen dosya kapsamına göre, davalı vekili ve davacı vekilinin yerinde görülmeyen sair temyiz itirazlarının reddine, ancak;
+1-Dairemizce benimsenen görüşe göre; asgari ücret üzerinden maddi tazminata hükmedilmiş olması karşısında hesaplamada hafta sonu, dini ve milli bayram tatilleri nedeniyle indirim yapılamayacağının dikkate alınmaması,
+2-29/05/1957 tarih ve 4-16 sayılı Yargıtay İçtihadı Birleştirme Kararında da belirtildiği üzere, vekalet ücreti, yargılama giderleri kapsamında olup, bu hakkın asıl davadan bağımsız olarak dava konusu yapılamayacağı ancak ait olduğu davada hüküm altına alınması gereken ve ilgili davada temyizen incelenebilecek haklardan olduğundan, ceza davasında ödenmeyen vekalet ücretinin ayrıca dava konusu edilemeyeceğinin belirtilmiş olması karşısında, tazminat talebinin dayanağı olan ceza dava dosyasında, beraatine hükmedilen davacının kendisini vekil ile temsil ettirmiş olması nedeniyle, ''900'' TL vekalet ücretinin maddi tazminat kapsamında hüküm altına alınması,
+İsabetsiz olup, davalı ve davacı vekillerinin temyiz itirazları bu nedenle yerinde görüldüğünden hükmün 5320 sayılı Kanunun 8/1. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince BOZULMASINA, ancak yeniden yargılama yapmayı gerektirmeyen bu hususların aynı Kanunun 322. maddesine göre düzeltilmesi mümkün bulunduğundan, hüküm fıkrasının 1. bendinde davacı lehine hükmolunan maddi tazminat miktarının ''18.902,25'' TL'ye yükseltilmesi ve hükmün vekalet ücretine ilişkin ikinci bendinde yer alan ''5.928,64'' ibaresi çıkartılarak yerine, "6.179,24 TL '' ibaresinin yazılması suretiyle, sair yönleri usul ve kanuna uygun olan hükmün DÜZELTİLEREK ONANMASINA, 15.09.2014 tarihinde oybirliğiyle karar verildi.
