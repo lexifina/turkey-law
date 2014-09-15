@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2014/7514 E. , 2014/8404 K.
+
+"İçtihat Metni"Kasten yaralama ve kişilerin huzur ve sükununu bozma suçlarından sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında;...Ağır Ceza Mahkemesiyle... Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+Akşehir Ağır Ceza Mahkemesinin itiraz üzerine verdiği 27/02/2014 gün ve 2014/120 Değişik İş sayılı kararın zımni görevsizlik kararı niteliğinde olduğu gözetilerek yapılan incelemede;
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve...Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen... Asliye Ceza Mahkemesinin 14/01/2014 gün ve 2013/40 E. 2014/11 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 15/09/2014 tarihinde oybirliğiyle karar verildi.
