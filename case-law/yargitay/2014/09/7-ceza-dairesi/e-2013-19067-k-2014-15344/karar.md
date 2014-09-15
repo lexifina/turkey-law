@@ -1,0 +1,13 @@
+7. Ceza Dairesi 2013/19067 E. , 2014/15344 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 4733 sayılı Yasa'ya aykırılık
+HÜKÜM : Hükümlülük, erteleme ve müsadere
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+I-Katılan ... adına hazine vekilinin temyiz istemine yönelik yapılan incelemede;
+Suçtan doğrudan doğruya zarar görmeyen Gümrük İdaresi'nin 4733 sayılı Yasaya muhalefet suçundan davaya katılma ve hükmü temyize yetkisi bulunmadığından, Gümrük İdaresi adına hazine vekilinin temyiz inceleme isteğinin 5320 sayılı yasanın 8/1 maddesiyle yürürlükte bulunan 1412 sayılı CMUK'un 317. maddesi uyarınca REDDİNE;
+II- Sanığın temyiz istemine yönelik yapılan incelemede;
+1-CMK.nun 231.maddesinde düzenlenen hükmün açıklanmasının geri bırakılması müesesesine engel hali bulunmayan sanığa, dava konusu eşyanın bilirkişi tarafından belirlenen Cif değeri esas alınarak gümrük idaresince hesaplanacak "eşyanın ithalinde öngörülen gümrük vergileri ve diğer eş etkili vergiler ile mali yükler toplam tutarı" olan miktarın kamu zararı olduğunun bildirilmesi ve sonucuna göre, gerektiğinde Ceza Muhakemesi Kanunun 231/9.fıkrası da gözetilerek bir karar verilmesi gerekirken, gümrüklenmiş değerin kamu zararı olduğu bildirilerek bu zararı ödemediğinden bahisle hükmün açıklanmasının geri bırakılmasına yer olmadığına karar verilmesi,
+2-Sanığa verilen gün para cezası adli para cezasına çevrilirken kanun maddesinin gösterilmemesi suretiyle CMK.nun 232/6. maddesine muhalefet edilmesi,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün 5320 sayılı Yasanın 8/1. maddesi uyarınca yürürlükte bulunan 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, 15.09.2014 tarihinde oybirliğiyle karar verildi.
