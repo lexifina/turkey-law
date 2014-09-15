@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2014/7377 E. , 2014/8308 K.
+
+"İçtihat Metni"Güveni kötüye kullanma suçundan sanık ...'nın yapılan yargılanması sırasında; ... 10. Sulh Ceza Mahkemesiyle ... 8. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+Aynı Ağır Ceza Mahkemesi yargı çevresinde bulunan ... 10. Sulh Ceza Mahkemesiyle ... 8. Asliye Ceza Mahkemesi arasında meydana gelen olumsuz görev uyuşmazlığının çözüm yeri CMK'nın 4/2. maddesi uyarınca müşterek görevli Ağır Ceza Mahkemesi olduğundan Dairemizin GÖREVSİZLİĞİNE, gereği yapılmak üzere dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 15/09/2014 tarihinde oybirliğiyle karar verildi.
