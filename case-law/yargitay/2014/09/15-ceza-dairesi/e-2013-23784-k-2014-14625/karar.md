@@ -1,0 +1,10 @@
+15. Ceza Dairesi 2013/23784 E. , 2014/14625 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Kamu malına zarar verme, alkollü araç kullanma, suç üstlenme
+HÜKÜM : Mahkûmiyet
+
+Dosya incelenerek gereği düşünüldü;
+Mala zarar verme suçu başkasının mülkiyetinde bulunan taşınır veya taşınmaz malın kısmen veya tamamen yıkılması, tahrip edilmesi, yok edilmesi, bozulması kullanılamaz hâle getirilmesi veya kirletilmesiyle oluşur. Bu bakımdan, söz konusu suç,seçimlik hareketli bir suçtur. Yıkma,yalnızca taşınmazlar için söz konusudur. Taşınmazın önceki kullanış biçimine uygun olarak bir daha kullanılamaz duruma getirilmesini ifade eder. Yok etme, suça konu şeyin maddî varlığını ortadan kaldırmaktır. Bozma,suça konu şeyin, amacına uygun olarak kullanılması olanağını ortadan kaldırmaktır. Kirletme, başkasının binasının duvarına yazı yazmak, resim yapmak, afiş ve ilân yapıştırmak şeklinde gerçekleştirilmektedir.
+Olay tarihinde polise yapılan ihbarda, iki kişinin bir araçta bir kadını darp ettiğinin ihbar edildiği, olay yerine polis ekiplerinin gittiği, sanık ...'in, sevk ve idaresindeki araçla kaçmaya başladığı, uzunca bir süre sanığın ters şeritten gittiği, sanık yakalanacağını anlayınca bilerek görevli olan ekip aracına çarptığı, geri manevra yaparak ikinci kez aynı araca çarptığı, daha sonra yakalandıklarında sanık ...'ın, suçu üstlenerek, söz konusu aracı kendisinin kullandığını belirmesine rağmen yargılama sırasında gerçekte aracı kullanan kişinin sanık ... olduğunu belirttiği, böylece sanık ...'in, alkollü araç kullanma ve kamu malına zarar verme suçlarını, sanık ...'ın da suç üstlenme suçunu işlediğinin iddia edildiği olayda, sanık, katılan ve tanık beyanları,görgü ve tespit tutanağı ile tüm dosya kapsamına göre, suçların sanıklar tarafından işlendiği sabit olmakla bu gerekçelere dayanan mahkemenin kabulünde bir isabetsizlik bulunmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanıkların temyiz itirazlarının reddiyle hükümlerin ONANMASINA, 15/09/2014 tarihinde oybirliğiyle karar verildi.
