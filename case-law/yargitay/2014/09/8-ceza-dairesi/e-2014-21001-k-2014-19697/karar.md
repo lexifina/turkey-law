@@ -1,0 +1,11 @@
+8. Ceza Dairesi 2014/21001 E. , 2014/19697 K.
+
+"İçtihat Metni" 6136 sayılı Ateşli Silâhlar ve Bıçaklar ile Diğer Aletler Hakkında Kanun’a aykırılık suçundan sanık ... ... anılan Kanun'un 13/1 ve 14/1. maddeleri gereğince 1 yıl hapis, 450 Türk lirası adlî para ve 6 ay hapis, 450 Türk lirası adli para cezaları ile cezalandırılmasına dair (...) 11. Asliye Ceza Mahkemesinin 17.03.2014 tarihli ve 2013/837 esas, 2014/247 sayılı kararını kapsayan dosyası ile ilgili olarak;
+Dosya kapsamına göre,
+1- ... 11. Asliye Ceza Mahkemesince yazılan gerekçeli kararda, sanığın savunmasının sanığın duruşmada belirttiği beyanlarla çeliştiği, dosya kapsamında herhangi bir katılan bulunmamasına rağmen gerekçeli kararda katılan vekilinin beyanından bahsedildiği, bahse konu kısımların tamamen farklı başka bir olaya ilişkin olduğu cihetle, 5271 sayılı Ceza Muhakemesi Kanunu'nun 230. maddesine aykırı şekilde karar verilmesinde,
+2- Suç tarihi itibarıyla sanığın ikametinde yapılan aramada bir adet tabanca ve bir adet bıçak bulunmasının fikri içtima ilkesi uyarınca tek suç oluşturacağı gözetilmeden, sanık hakkında iki kez 6136 sayılı Kanun hükümleri uygulanmak suretiyle yazılı şekilde hüküm kurulmasında isabet görülmediğinden bahisle 5271 sayılı CMK.nun 309. maddesi uyarınca anılan kararın bozulması lüzumu Yüksek Adalet Bakanlığı Ceza İşleri Genel Müdürlüğünün 09.06.2014 gün ve 39574 sayılı Kanun Yararına Bozma istemine atfen Yargıtay C.Başsavcılığının 18.06.2014 gün ve KYB/2014-225030 sayılı ihbarnamesi ile dairemize tevdii kılınmakla incelendi.
+TÜRK MİLLETİ ADINA
+
+Gereği görüşülüp düşünüldü:
+Sanığın yüzüne karşı verilen hükümde, temyiz süresinin tebliğden itibaren başlayacağının belirtildiği ve kararın sanığa tebliğ edilmediği, bu şekilde CMK.nun 232/6. madde ve fıkrasına aykırılık yapıldığı gözetildiğinde, kararın henüz kesinleşmediği cihetle; Kanun Yararına Bozmaya konu edilemeyeceği anlaşıldığından,
+Adalet Bakanlığının Kanun Yararına Bozma istemine dayalı Yargıtay Cumhuriyet Başsavcılığınca düzenlenen ihbarname içeriği açıklanan nedenlerle yerinde görülmediğinden Kanun Yararına Bozma isteminin (REDDİNE), dosyanın Adalet Bakanlığına gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına tevdiine, 15.09.2014 gününde oybirliğiyle karar verildi.
