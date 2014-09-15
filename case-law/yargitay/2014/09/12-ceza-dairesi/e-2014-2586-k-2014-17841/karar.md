@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2014/2586 E. , 2014/17841 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Verileri Hukuka Aykırı Olarak Verme Veya Ele Geçirme
+Hüküm : Beraat
+
+Verileri hukuka aykırı olarak verme veya ele geçirme suçundan sanığın beraatine ilişkin hüküm, mahalli cumhuriyet savcısı tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanığın, mağdurun elektronik posta hesabının şifresini kırarak hesaba girdiği ve mağdurun kişisel verilerine ulaşıp bazı arkadaşlarından kontör istediği iddia edilerek açılan kamu davasında, sanığın suçu ısrarla inkarı, tanıklar ... ve ...'in, sanığın babaları olduğu, şoförlük yaptığı için devamlı dışarıda olduğu, bilgisayar kullanmayı pek bilmediği, evlerinde bulunan iki bilgisayarı kendilerinin kullandığı, mağdurun elektronik posta adresini ilk kez duydukları, bu adrese girmedikleri yönündeki beyanları, IP araştırmasına göre, mağdura ait elektronik posta hesabına olaydan 1 gün sonra sanığa ait IP bilgileri ile 1 kez erişim sağlandığının tespit edilmesine karşın olay günü erişim sağlandığına ilişkin tespitin bulunmaması, mağdurun elektronik posta adresine olay günü farklı IP bilgileri ile erişim sağlayan başka şüpheliler hakkında başkaca soruşturmaların bulunması ve bir kısım şüpheliler hakkında takipsizlik kararı verilmiş olması, değişken tipli IP bilgilerinin çeşitli yöntemlerle aynı zamanda farklı bilgisayarlara verilmesinin mümkün olması karşısında, sanığa atılı suç sabit olmadığından beraatine karar verilmesinde isabetsizlik görülmemiştir.
+Yapılan yargılama sonunda yüklenen suçun sanık tarafından işlendiğinin sabit olmadığı, gerekçeleri gösterilerek mahkemece kabul ve takdir kılınmış olduğundan, mahalli Cumhuriyet Savcısının sübuta ilişkin temyiz itirazlarının reddiyle, beraate ilişkin hükmün isteme uygun olarak ONANMASINA, 15.09.2014 tarihinde oybirliğiyle karar verildi.
