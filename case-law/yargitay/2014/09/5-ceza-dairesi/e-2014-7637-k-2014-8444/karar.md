@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2014/7637 E. , 2014/8444 K.
+
+"İçtihat Metni"Dolandırıcılık ve resmi belgede sahtecilik suçlarından sanık ...'nın yapılan yargılanması sırasında; ... 3. Ağır Ceza Mahkemesiyle ... 2. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve ... 2. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 3. Ağır Ceza Mahkemesinin 30/01/2014 gün ve 2013/301 E. 2014/20 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 15/09/2014 tarihinde oybirliğiyle karar verildi.
