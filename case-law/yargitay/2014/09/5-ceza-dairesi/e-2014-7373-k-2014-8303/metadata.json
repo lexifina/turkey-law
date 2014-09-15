@@ -1,0 +1,15 @@
+{
+  "court": "Yargıtay",
+  "chamber": "5. Ceza Dairesi",
+  "chamber_as_listed": "5. Ceza Dairesi",
+  "esas_no": "2014/7373",
+  "karar_no": "2014/8303",
+  "decision_date": "2014-09-15",
+  "source_system": "Yargıtay Karar Arama",
+  "source_url": "https://karararama.yargitay.gov.tr/getDokuman?id=254130600",
+  "source_id": "254130600",
+  "source_sha256": "1ffb612d81ae62c0f03751eb067b56b4271f4229030c6e5dbdf2c65edd5b9c3b",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row yargitay:254130600)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published by the Yargıtay (names replaced by \"...\")"
+}
