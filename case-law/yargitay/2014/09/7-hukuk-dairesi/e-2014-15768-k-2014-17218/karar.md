@@ -1,0 +1,6 @@
+(Kapatılan) 7. Hukuk Dairesi 2014/15768 E. , 2014/17218 K.
+
+"İçtihat Metni"
+Yargıtay 7. Hukuk Dairesinin İş Bölümü alanı Yargıtay Büyük Genel Kurulunun 17/07/2014 tarih 2014/2 sayılı kararında belirtilen işlerle sınırlıdır.
+İnceleme konusu karar, Yargıtay 10. Hukuk Dairesinin 2014/18673 E. 2014/16894 K. sayılı ilamı ile işçilik alacaklarının ödetilmesi isteğine ilişkin olduğundan Dairemize gönderilmiş ise de, Mahkemece hizmet tespiti talebine yönelik "1-Hizmet tespiti davası yönünden 19/08/2011-30/03/2012 tarihleri arasına ilişkin davanın konusuz kalması nedeniyle KARAR VERİLMESİNE YER OLMADIĞINA" şeklinde verilen hükme yönelik davalı ... Başkanlığı temyizi bulunduğundan istek hizmet tespiti talebine ilişkin olup, temyiz incelemesi Yargıtay Büyük Genel Kurulu kararı gereği Dairemizin inceleme kapsamı dışında bulunmakta ve niteliği bakımından Yargıtay (10.) Hukuk Dairesine ait olduğu anlaşıldığından inceleme merciinin Yüksek Başkanlar Kurulu tarafından belirlenmesi gerekmektedir.
+SONUÇ: Yukarıda açıklanan nedenle temyiz incelemesinin yapılması için dosya Yargıtay 10. Hukuk Dairesi'nin kararı üzerine Dairemize gönedirildiğinden inceleme merciinin belirlenmesi açısından dosyanın YÜKSEK HUKUK DAİRELERİ BAŞKANLAR KURULUNA GÖNDERİLMESİNE, 15/09/2014 gününde oybirliğiyle karar verildi.
