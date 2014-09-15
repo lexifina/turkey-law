@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2014/7397 E. , 2014/8318 K.
+
+"İçtihat Metni"5015 sayılı Petrol Piyasası Kanununa muhalefet suçundan sanık ...'in yapılan yargılanması sırasında; ... 12. Asliye Ceza Mahkemesiyle Enerji Piyasası Düzenleme Kurulu arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+1684 sayılı Umumi Mahkemeler ve Karar Hakimleri ve Müstantiklerle Umumi ve Hususi Kaza Selahiyetine Haiz Makamlar arasındaki İhtilafın Halli Hakkındaki Kanunun 1. maddesi ile Yargıtay Ceza Genel Kurulunun 07/10/2008 tarih 2008/189 E. 2008/213 K. sayılı ilamı karşısında uyuşmazlığın çözümü görevi Ceza Genel Kuruluna ait olduğundan dosyanın incelenmeksizin Yargıtay Ceza Genel Kuruluna gönderilmek üzere Yargıtay C.Başsavcılığına TEVDİİNE, 15/09/2014 tarihinde oybirliğiyle karar verildi.
