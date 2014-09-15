@@ -1,0 +1,4 @@
+10. Hukuk Dairesi 2013/19828 E. , 2014/17397 K.
+
+"İçtihat Metni"... adına Av. ... ile Sosyal Güvenlik Kurumu Başkanlığı adına Av. ... arasındaki dava hakkında ... 8. İş Mahkemesinden verilen 19.07.2013 günlü ve 2012/752-2013/306 sayılı hükmün, davalı avukatı tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+2006/26660 takip sayılı ve muhtelif dosyalardan davacının yaşlılık aylığına haciz konulduğu görüldüğünden; yaşlılık aylığına haciz konulan icra takip dosyalarının içinde davaya konu 2003/5331 takip sayılı dosya olup olmadığı, varsa, 2003/5331 takip sayılı dosya için davacının yaşlılık aylığından kesinti yapılıp yapılmadığı, kesinti yapılmışsa miktarı davalı kurumdan ayrıntılı olarak sorularak, alınacak cevap eklendikten sonra gönderilmek üzere dosyanın mahalli mahkemesine GERİ ÇEVRİLMESİNE, 15.09.2014 gününde oybirliğiyle karar verildi.
