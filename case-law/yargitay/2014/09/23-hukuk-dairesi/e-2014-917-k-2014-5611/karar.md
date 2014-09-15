@@ -1,0 +1,12 @@
+23. Hukuk Dairesi 2014/917 E. , 2014/5611 K.
+
+"İçtihat Metni"MAHKEMESİ : Ankara Batı 1. Asliye Hukuk Mahkemesi
+TARİHİ : 09/10/2001
+NUMARASI : 1999/942-2001/636
+
+Taraflar arasında görülen tapu iptali tescil davası sonucunda verilen hükmün onanmasına ilişkin Dairemizin 04.10.2013 gün ve 6149 Esas, 6092 Karar sayılı ilamının karar düzeltme yoluyla incelenmesi davalı K.. K.. miras şirketi temsilcisi S.. K.. vekilince istenilmekle, dosya incelendi, gereği görüşüldü:
+- KARAR -
+7201 sayılı Tebligat Kanunu'nun 10. maddesi uyarınca Tebligat, tebliğ yapılacak şahsa bilinen en son adresinde yapılır. Bilinen en son adresin tebligata elverişli olmadığının anlaşılması veya tebligat yapılamaması hâlinde, muhatabın adres kayıt sisteminde bulunan yerleşim yeri adresi, bilinen en son adresi olarak kabul edilir ve tebligat buraya yapılır. Mezkur Yasa'nın 21/2. maddesi gereğince ise gösterilen adres muhatabın adres kayıt sistemindeki adresi olup, muhatap o adreste hiç oturmamış veya o adresten sürekli olarak ayrılmış olsa dahi, tebliğ memuru tebliğ olunacak evrakı, o yerin muhtar veya ihtiyar heyeti azasından birine veyahut zabıta amir veya memurlarına imza karşılığında teslim eder ve tesellüm edenin adresini ihtiva eden ihbarnameyi gösterilen adresteki binanın kapısına yapıştırır. İhbarnamenin kapıya yapıştırıldığı tarih, tebliğ tarihi sayılır.
+Davalı A.. K.. (T..) gerekçeli karar ".... Mah. Kayı Blokları Yenikent Sincan/Ankara" adresine çıkarılmış ve bu adreste Tebligat Kanunu'nun 21/1. maddesine göre tebliğ yapıldığı şerhi düşülmüşse de, UYAP'tan temin edilen MERNİS kayıtlarından adı geçenin yerleşim yeri adresinin, "Menderes Mah. Dicle Sokak No:8 Sincan/Ankara" olduğu anlaşılmaktadır.
+Bu durumda, mahkemece, gerekçeli karar ile Dairemizin 04.10.2013 tarih ve 6149 Esas, 6092 Karar sayılı onama ilamının davalı A.. K.. (T..) 7201 sayılı Tebligat Kanunu'nun 21/2. maddesi ve 25.01.2012 tarih ve 28184 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren Tebligat Kanunu'nun Uygulanmasına Dair Yönetmelik hükümlerine uygun tebliği ile temyiz süresinin beklenmesi ve temyiz edilmesi halinde temyiz dilekçesinin davacılar vekiline tebliğ edilerek, temyize cevap süresi beklendikten sonra temyiz incelemesi yapılmak üzere Dairemize gönderilmesi için dosyanın yerel mahkemesine geri çevrilmesi gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, dosyanın yerel mahkemesine GERİ ÇEVRİLMESİNE, 15.09.2014 tarihinde oybirliğiyle karar verildi.
