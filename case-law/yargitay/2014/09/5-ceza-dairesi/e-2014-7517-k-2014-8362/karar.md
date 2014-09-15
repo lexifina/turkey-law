@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2014/7517 E. , 2014/8362 K.
+
+"İçtihat Metni"Başkasına ait banka veya kredi kartının izinsiz kullanılması suretiyle yarar sağlama suçundan sanıklar... ve ...'in yapılan yargılanmaları sırasında; ...4. Asliye Ceza Mahkemesiyle ... 23. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve ... 23. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ...4. Asliye Ceza Mahkemesinin 12/12/2013 gün ve 2013/650 E. 2013/790 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE,15/09/ 2014 tarihinde oybirliğiyle karar verildi.
