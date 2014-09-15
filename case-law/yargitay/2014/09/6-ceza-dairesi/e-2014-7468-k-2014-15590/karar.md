@@ -1,0 +1,9 @@
+6. Ceza Dairesi 2014/7468 E. , 2014/15590 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi (CMK. 250. maddesi İle Görevli)
+SUÇ : Örgüt içindeki hiyerarşik yapıya dahil olmamakla birlikte örgüte bilerek ve isteyerek yardım etme, Suç işlemek amacıyla kurulan örgüte üye olma, Yağma
+HÜKÜM : Mahkumiyet
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya görüşüldü:
+Sanıklar ..., hakkında mağdurlar ... ve ...'a karşı eylemlerinden ötürü nitelikli yağma suçundan cezalandırılmaları için açılan davada, mahkeme tarafından 25.10.2011 tarihinde, sanıkların eylemlerinin alacağı tahsil amacıyla örgütün korkutucu gücünden yararlanarak tehdit suçunu oluşturduğundan bahisle TCK'nın 106/2-d maddesi gereğince ceza verildiği, bu kararın sanık savunmanları tarafından temyiz edilmesi üzerine Dairemiz tarafından yapılan 06.06.2013 tarihli incelemede, sanıkların bu mağdurlara yönelik eylemlerinin yağma suçunu oluşturacağı belirtilerek kararın bozulduğu, mahkemenin bozmaya uyduğu, 21.01.2014 tarihinde adı geçen sanıklar hakkında yukarıda ismi yazılı mağdurlara yönelik eylemlerinden ötürü yağma suçundan hüküm kurulduğu, bu kararın sanıklar savunmanları tarafından temyiz edilmesi üzerine Yargıtay Cumhuriyet Başsavcılığı tarafından düzenlenen tebliğnamede, sanıklar hakkında sadece mağdur ...'a yönelik eylemleri nedeniyle verilen cezadan dolayı görüş bildirildiği, aynı sanıkların mağdur ...'a yönelik eylemleri nedeniyle verilen ceza yönünden bir düşünce
+bulunmadığının anlaşılması karşısında; adı geçen sanıkların mağdur ...'a yönelik işledikleri yağma suçu yönünden ek tebliğname düzenlendikten sonra incelenmek üzere Dairemize iadesi için, dosyanın Yargıtay Cumhuriyet Başsavcılığına GÖNDERİLMESİNE, 15.09.2014 tarihinde oybirliğiyle karar verildi.
