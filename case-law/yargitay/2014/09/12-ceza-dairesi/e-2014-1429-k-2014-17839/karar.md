@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2014/1429 E. , 2014/17839 K.
+
+"İçtihat Metni"Tebliğname No : 12 - 2013/182483
+Mahkemesi : Çumra Asliye Ceza Mahkemesi
+Tarihi : 08.02.2013
+Numarası : 2012/327-2013/58
+Suç : Haberleşmenin Gizliliğini İhlal
+
+Haberleşmenin gizliliğini ihlal suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Dosya kapsamına göre; katılanın icra memuru olarak görev yaptığı, sanık hakkında borçlusu olduğu bir icra dosyasında 24.02.2012 tarihinde araç haczi yapmak isteyen katılana karşı haciz mahallinde işlediği iddia edilen bazı suçlar nedeniyle soruşturma başlatılarak yakalama kararı çıkartıldığı, 01.03.2012 tarihinde yakalanarak tutuklanma talebiyle sorgu için Sulh Ceza Mahkemesine sevkedilen sanığın, mahkemede, yakalanmadan kısa bir süre önce olay nedeniyle katılanla yaptığı telefon görüşmesine ilişkin cep telefonuyla yaptığı ses kaydını delil olarak sunduğu, görüşmeye ilişkin ses kaydının CD'ye aktarılarak soruşturma dosyasına konulduğu olayda; sanığın, olay nedeniyle katılanla anlaşmaya vardığı, katılanın kendisinden şikayetçi olmayacağını göstermek için ses kaydını delil olarak soruşturma dosyasına ibraz ettiği, suç isnadı veya tehdit etme gibi bir kastı olmadığı yönündeki savunması ile ses kaydı inceleme tutanağına göre, sanığın, olay nedeniyle katılanla anlaşabilmek için görüşme yaptığının anlaşılması karşısında, ses kaydını bir başkasına verdiği veya yaydığına ilişkin hakkında bir iddia ileri sürülmeyen sanığın, hakkındaki soruşturma sırasında, soruşturmaya konu olay nedeniyle katılanla anlaşmaya vardıkları yönündeki iddiasını ispatlama amacı taşıyan eyleminde, hukuka aykırı hareket etmek bilinciyle hareket etmediği, eylemin savunma sınırı kapsamında kaldığı, atılı suçun kanuni unsurlarının somut olayda gerçekleşmediği anlaşılmakla, sanığın beraati yerine yazılı düşüncelerle mahkumiyetine karar verilmesi,
+Kanuna aykırı olup, sanık müdafinin temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu sebepten dolayı 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince isteme uygun olarak BOZULMASINA, 15.09.2014 tarihinde oybirliğiyle karar verildi.
