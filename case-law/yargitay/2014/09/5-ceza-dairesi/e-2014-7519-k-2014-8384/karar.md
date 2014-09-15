@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2014/7519 E. , 2014/8384 K.
+
+"İçtihat Metni"4733 ve 5607 sayılı Kanuna muhalefet suçlarından sanık ...'ün yapılan yargılanması sırasında; ... 1. Asliye Ceza Mahkemesiyle... Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve... Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 1. Asliye Ceza Mahkemesinin 17/03/2014 gün ve 2014/159 E. 2014/145 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 15/09/2014 tarihinde oybirliğiyle karar verildi.
