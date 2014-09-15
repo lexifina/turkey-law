@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2013/15170 E. , 2014/17753 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : 2863 Sayılı Kanuna Aykırılık
+Hüküm : CMK'nın 223/2-a. maddesi gereğince beraat
+
+2863 sayılı Kanuna aykırılık suçundan sanıkların beraatine ilişkin hüküm, katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Edirne Kültür ve Tabiat Varlıklarını Koruma Kurulu'nun 09.05.1996 tarih ve 3087 sayılı kararıyla 3. derece arkeolojik sit alanı ilan edilen ve aletli dalışların, trol gibi su altı tabakasına zarar veren faaliyetlerin yasaklandığı ...ili,... içerisinde yer alan Perinthos antik kenti sınırları içerisinde, Sahil Güvenlik Komutanlı görevlilerince deniz üzerinde yapılan denetimde, sanıklardan ...'in tekne üzerinde, ... ile ...'ın da deniz içerisinde iken nargile ile dalış yaptıklarını ve deniz salyangozu topladıkları esnada yakalandıkları, her ne kadar sanıklar hakkında 2863 sayılı Kanuna aykırılık suçundan dava açılmış ise de, davaya konu alanda alet kullanmadan salyangoz avcılığının serbest olduğu, gerek sanık beyanlarından, gerekse kolluk görevlilerince tutulan olay yeri tespit tutanağından anlaşılacağı üzere, sanıkların su altı tabakasına zarar vermedikleri, nargile denilen ve su altında nefes almayı sağlayan teçhizatla dalış yaptıkları, bu nedenlerle sanıkların üzerlerine atılı suçun unsurlarının oluşmadığı ve mahkemece sanıkların atılı suçtan beraatlerine karar verilmesinde bir aykırılığın bulunmadığı anlaşılmakla,
+Yapılan yargılama sonunda, sanıkların üzerine atılı suçun unsurlarının oluşmadığı gerekçeleri gösterilerek mahkemece kabul ve takdir kılınmış olduğundan, katılan vekilinin sanıkların mahkumiyetine karar verilmesi gerektiğine ilişkin, yerinde görülmeyen temyiz itirazlarının reddiyle, beraate ilişkin hükmün isteme uygun olarak ONANMASINA, 15/09/2014 tarihinde oybirliğiyle karar verildi.
