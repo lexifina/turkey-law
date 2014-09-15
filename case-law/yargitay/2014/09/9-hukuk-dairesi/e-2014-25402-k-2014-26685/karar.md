@@ -1,0 +1,12 @@
+9. Hukuk Dairesi 2014/25402 E. , 2014/26685 K.
+
+"İçtihat Metni"
+MAHKEMESİ :İŞ MAHKEMESİ
+
+DAVA : Davacı vekili, davacı işçinin iş sözleşmesinin geçerli neden olmadan feshedildiğini belirterek 4857 sayılı İş Kanunu’nun 18 ve devamı maddeleri uyarınca feshin geçersizliğine ve işe iadesine karar verilmesini talep etmiştir.
+Mahkemece, davanın kabulüne dair kararın davalı vekili tarafından temyiz edilmesi üzerine Dairemizin 08.04.2014 gün ve 2014/4832 Esas, 2014/11787 Karar sayılı kararı ile “davacının, ... İlköğretim Okulu'nda okuyan öğrencilerin velilerinden toplanan paralar ile oluşturulan özel bütçeden ücretini aldığı, 5510 Sayılı Yasa'nın 4/a maddesi kapsamında sigortalı olup, hasren ... İlköğretim Okulu öğrencilerine hizmet vermek üzere çalıştığı, otuz işçi sayısının belirlenmesinde sadece bu iş yerinde çalışan işçi sayısının dikkate alınması gerektiği, buna göre davacının çalıştığı iş yerinde fesih tarihi itibari ile otuz işçiden az sayıda işçi çalıştığı anlaşıldığından, davacının 4857 sayılı Kanun’un 18. maddesinin birinci fıkrasına göre iş güvencesi hükümlerinden yararlanmasının mümkün olmadığı, davanın reddi gerekirken yazılı şekilde karar verilmesinin hatalı olduğu” gerekçesi ile kararın bozulmasına ve 4857 sayılı İş Kanunu’nun 20/3 maddesi uyarınca davanın kesin olarak reddine karar verilmiştir.
+Davacı vekili, davalı işyerinin Milli Eğitim Müdürlüğü’ne ait olduğunu, bakanlığa ait tüm işyerlerindeki işçi sayısının dikkate alınması gerektiğini, emsal karar bulunduğunu, maddi hataya dayalı Dairemiz kararının kaldırılarak yerel mahkeme kararının onanmasını talep etmiş olmakla, dosya incelendi, gereği konuşulup düşünüldü.
+
+Y A R G I T A Y K A R A R I
+Dairemizce yapılan temyiz incelemesi sonucu verilen kararda maddi hata yapıldığı ileri sürülerek verilen kararın ortadan kaldırılması ve maddi hatanın giderilmesi talep olunmuştur. Maddi hata talebini içeren dilekçe diğer tarafa tebliğ edilmemiştir.
+6100 sayılı Hukuk Muhakemeleri Kanunu’nun 27. maddesine göre davanın tarafları, müdahiller ve yargılamanın diğer ilgilileri, kendi hakları ile bağlantılı olarak hukuki dinlenilme hakkına sahiptirler. Sözü edilen hak yargılamayla ilgili bilgi sahibi olmayı da kapsadığından, karar düzeltme talebini içeren dilekçenin diğer tarafa tebliği sağlanmalıdır. Maddi hata dilekçesinin diğer tarafa tebliği yönünde usulü işlemler tamamlanarak Dairemize gönderilmesi için dosyanın yerel mahkemesine GERİ ÇEVRİLMESİNE, 15.09.2014 gününde oybirliği ile karar verildi.
