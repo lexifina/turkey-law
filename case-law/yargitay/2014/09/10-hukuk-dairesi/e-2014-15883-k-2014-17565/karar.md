@@ -1,0 +1,4 @@
+10. Hukuk Dairesi 2014/15883 E. , 2014/17565 K.
+
+"İçtihat Metni"... adına Av. ... ile ... adına Av. ... arasındaki dava hakkında ... 1. İş Mahkemesinden verilen 05.05.2014 günlü ve 2013/572-2014/290 sayılı hükmün, davalı Avukatı tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Faiz alacağı istemli davada, davacı tarafça faiz hakkını saklı tuttuğuna ilişkin (ihtirazi kayıt) dekont, dilekçe gibi belgenin bulunup bulunmadığının, davalı Kurumdan, birikmiş aylıkların ödemesinin yapıldığı ilgili PTT şubesi ya da bankadan, davacı vekilinden sorulup, ilgili belgelerin asıl ya da onaylı suretlerinin, dosya içerisine alındıktan sonra gönderilmek üzere, dosyanın mahalline GERİ ÇEVRİLMESİNE, temyiz itirazlarınn bu noksanlık giderilip dosya geldikten sonra incelenmesine, 16.09.2014 gününde oybirliğiyle karar verildi.
