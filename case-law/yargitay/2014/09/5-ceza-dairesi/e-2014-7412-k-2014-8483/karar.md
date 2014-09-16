@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2014/7412 E. , 2014/8483 K.
+
+"İçtihat Metni"Dolandırıcılık ve resmi evrakta sahtecilik suçlarından sanık ...'ın yapılan yargılanması sırasında;... 1. Ağır Ceza Mahkemesiyle... 4. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve... 4. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen... 1. Ağır Ceza Mahkemesinin 03/06/2013 gün ve 2013/134 E. 2013/132 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 16/09/2014 tarihinde oybirliğiyle karar verildi.
