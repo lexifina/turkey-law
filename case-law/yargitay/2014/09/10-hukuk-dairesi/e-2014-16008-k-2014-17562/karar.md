@@ -1,0 +1,6 @@
+10. Hukuk Dairesi 2014/16008 E. , 2014/17562 K.
+
+"İçtihat Metni"... adına Av. ... ile ... adına Av. ... arasındaki dava hakkında ... 3. İş Mahkemesinden verilen 17.04.2014 günlü ve 2013/68-2014/272 sayılı hükmün, davalı avukatı tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Davalı Kuruma müzekkere yazılarak;
+1 -) Davacı adına düzenlenen, 25.12.2012 onay tarihli aylık kararında birikmiş aylık tutarı ve ek ödeme tutarı toplamı gönderilen 39.481,14 TL olmasına rağmen, dosya kapsamındaki 24.01.2013 tarihli PTT ödeme belgesinde ödeme yapılan tutarın 40.505,50 TL olduğu görüldüğü, aradaki fark tutarın nedeni anlaşılmadığından, aylık bağlama kararındaki gönderilen tutar ile anılan PTT ödeme belgesi arasındaki fark tutara ilişkin ödeme nedeninin sorularak, cevabi yazının celbedilip, dosya içerisine alındıktan sonra gönderilmek üzere;
+2 -) Davacıya bağlanan 01.03.2009 – 23.01.2014 tarihleri arasındaki aylıkların, syz ve ek ödemelerin aylar itibariyle gösteren listesinin celbedilip, dosya içerisine alındıktan sonra gönderilmek üzere; dosyanın mahalline GERİ ÇEVRİLMESİNE, temyiz itirazlarının bu noksanlık giderilip dosya geldikten sonra incelenmesine 16.09.2014 gününde oybirliğiyle karar verildi.
