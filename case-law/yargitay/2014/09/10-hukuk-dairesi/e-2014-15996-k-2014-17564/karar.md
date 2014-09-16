@@ -1,0 +1,4 @@
+10. Hukuk Dairesi 2014/15996 E. , 2014/17564 K.
+
+"İçtihat Metni"... adına Av. ... ile Sosyal Güvenlik Kurumu Başkanlığı adına Av. ... arasındaki dava hakkında ... 3. İş Mahkemesinden verilen 29.04.2014 günlü ve 2013/265-204/299 sayılı hükmün, davalı kurum vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Davacının, Borçlar Kanunu'nun 131. maddesi anlamında, en geç ödeme tarihine kadar faiz hakkının saklı tutulduğuna ilişkin ihtirazi kayıt içeren talebinin Kurum, ya da, banka kayıtlarında bulunup bulunmadığı tespiti için Kuruma ve aylıkların ödemesinin yapıldığı bankaya müzekkere yazılarak, ilgili belge ya da banka dekontunun aslı veya onaylı örneğinin celbedilip, dosyaya eklendikten sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, davalı Kurum vekilinin temyiz itirazlarının bu noksanlık giderilip dosya geldikten sonra incelenmesine, 16.09.2014 gününde oybirliğiyle karar verildi.
