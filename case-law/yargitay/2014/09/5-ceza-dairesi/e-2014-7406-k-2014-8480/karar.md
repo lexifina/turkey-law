@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2014/7406 E. , 2014/8480 K.
+
+"İçtihat Metni"Bilişim sistemine hukuka aykırı olarak girme ve orada kalma suçundan sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; ... Asliye Ceza Mahkemesiyle ... 18. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve ... Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 18. Asliye Ceza Mahkemesinin 05/02/2014 gün ve 2014/99 E. 2014/44 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 16/09/2014 tarihinde oybirliğiyle karar verildi.
