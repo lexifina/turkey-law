@@ -1,0 +1,15 @@
+11. Ceza Dairesi 2012/28763 E. , 2014/14897 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik, iftira
+HÜKÜM : TCK.nun 204/1, 62, 53, 58. maddeleri uyarınca 1 yıl 8 ay hapis cezası; TCK.nun 268/1.maddesi delaletiyle 267/1, 269/1, 62, 53, 58. maddeleri uyarınca 2 ay hapis cezası
+
+1- Sanığın, "resmi belgede sahtecilik" suçundan kurulan hükme yönelik temyiz itirazlarının incelenmesinde;
+Yapılan duruşmaya, toplanıp karar yerinde gösterilen delillere, mahkemenin tahkikat neticelerine uygun olarak tecelli eden kanaat ve takdirine, tetkik olunan dosya içeriğine göre sanığın yerinde görülmeyen sair temyiz itirazlarının reddine; ancak:
+Sanık hakkında 5237 sayılı TCK'nun 58/7. maddesi gereğince "mükerrirlere özgü infaz rejiminin ve cezanın infazından sonra denetimli serbestlik tedbirinin uygulanmasına" karar verilmesi ile yetinilmesi gerekirken, infazda duraksamaya, karışıklığa neden olacak ve infaz yetkisini kısıtlayacak şekilde denetimli serbestlik tedbirinin süresinin de belirlenmesi,
+Yasaya aykırı; sanığın temyiz itirazları bu nedenle yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, ancak yeniden duruşma yapılmasını gerektirmeyen bu hususun 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nun 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, TCK'nun 58. maddesinin uygulanmasıyla ilgili denetim süresinin belirlenmesine ilişkin bölümün hükümden çıkartılmak suretiyle sair yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA,
+2- Sanığın, "iftira" suçundan kurulan hükme yönelik temyiz itirazlarına gelince;
+a- Suç tarihinde bir başka suçtan aranması nedeniyle yakalanan sanığın üzerinde suça konu ve kardeşinin adına tanzim edilen sahte sürücü belgesinin ele geçirildiği olay da; sanığın, işlediği suç nedeniyle kendisi hakkında soruşturma ve kovuşturma yapılmasını engellemediği, başkasının kimliğini ya da kimlik bilgilerini kullanarak kendisini suçsuz, kimliğini ya da kimlik bilgilerini kullandığı gerçek kişiyi ise işlemediği bir suçun faili olarak göstermediği cihetle, 5237 sayılı TCK'nun 268. maddesinde düzenlenen iftira suçunun unsurlarının oluşmadığı gözetilmeden beraati yerine yazılı şekilde mahkûmiyetine karar verilmesi,
+b- Kabule göre de;
+Mükerrir olan sanık hakkında 5237 sayılı TCK'nun 58/7. maddesi gereğince “mükerrirlere özgü infaz rejiminin ve cezanın infazından sonra denetimli serbestlik tedbirinin uygulanmasına” karar verilmesi ile yetinilmesi gerekirken, infazda duraksamaya, karışıklığa neden olacak ve infaz yetkisini kısıtlayacak şekilde denetimli serbestlik tedbirinin süresinin de belirlenmesi,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nun 321. maddesi uyarınca BOZULMASINA, 16.09.2014 gününde oybirliğiyle karar verildi.
