@@ -1,0 +1,8 @@
+13. Ceza Dairesi 2014/28634 E. , 2014/25669 K.
+
+"İçtihat Metni"Tebliğname No : KD - 2013/325649
+
+Hırsızlık suçundan hükümlü Z.. Ç.. hakkında yapılan duruşma sonunda; 5237 sayılı TCK'nın 141/1 maddesi gereğince mahkumiyetine ilişkin Zonguldak 2 Asliye Ceza Mahkemesince verilen 29.05.2008 tarih 2007/294-2008/277 sayılı kararı sanığın temyizi üzerine Dairemizin 26.02.2013 tarih ve 2011/31485-2013/4224 sayılı ilamı ile kararın onanması yönündeki kararına karşı, Yargıtay Cumhuriyet Başsavcılığı’nın 16.07.2014 tarih ve 2013/325649 sayılı yazısı ile sanığın izinsiz maden ocağı açıp kömür çıkarması eyleminin 5995 sayılı Kanunun 6. maddesi ile değişik 3213 sayılı Maden Kanunun 12/5 maddesi gereğince suç olmaktan çıkarılıp idari para cezasını gerektiren kabahate dönüştürüldüğünden, onama kararının kaldırılarak kararın bozulması yönünde yeniden değerlendirme yapılmak üzerine dosya Daireye gönderilmekle okunarak gereği görüşülüp düşünüldü:
+Yargıtay Cumhuriyet Başsavcılığının 16.07.2014 tarih ve 2013/325649 sayılı itiraz istemi yerinde görülmüş olduğundan Dairemizin 26.02.2013 tarih ve 2011/31485-2013/4224 sayılı hükümlü Z.. Ç.. hakkındaki onama kararının kaldırılarak yeniden yapılan incelemede;
+UYAP'tan alınan nüfus kaydına göre, sanığın 16.03.2014 tarihinde öldüğünün belirtilmiş olması karşısında 5271 sayılı CMK'nın 223/8 ve TCK'nın 64/1. maddeleri uyarınca sanığın öldüğünün anlaşılması hâlinde kamu davasının düşürülmesine karar verilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık Z.. Ç..’ın temyiz istemi bu bakımdan yerinde görülmüş olduğundan, hükmün açıklanan nedenle isteme uygun olarak BOZULMASINA, 16.09.2014 tarihinde oybirliğiyle karar verildi.
