@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2014/7727 E. , 2014/8579 K.
+
+"İçtihat Metni"Güveni kötüye kullanmak suçundan sanık ...'ın yapılan yargılanması sırasında; ... 11. Asliye Ceza Mahkemesiyle ... 1. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve ... 1. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 11. Asliye Ceza Mahkemesinin 05/02/2014 gün ve 2013/601 E. 2014/22 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 16/09/2014 tarihinde oybirliğiyle karar verildi.
