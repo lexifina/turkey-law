@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2014/7861 E. , 2014/8621 K.
+
+"İçtihat Metni"Çocuğun alıkonulması suçundan sanık ...'nin yapılan yargılanması sırasında; ... Sulh Ceza Mahkemesiyle ... 4. Sulh Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve ... 4. Sulh Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... Sulh Ceza Mahkemesinin 14/11/2013 gün ve 2013/129 E. 2013/175 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, 6545 sayılı Yasa hükümlerine göre işlem yapılmak üzere dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 16/09/ 2014 tarihinde oybirliğiyle karar verildi.
