@@ -1,0 +1,18 @@
+13. Ceza Dairesi 2014/9163 E. , 2014/25711 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık, konut dokunulmazlığını bozma
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+A-Sanık hakkında kamu malına karşı hırsızlık ve şikayetçi ...'e karşı konut dokunulmazlığının ihlali suçlarından kurulan hükümlerin temyiz incelemesinde;
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre sanık ...'ın temyiz itirazı yerinde görülmemiş olduğundan reddiyle, usul ve kanuna uygun bulunan hükümlerin tebliğnameye uygun olarak ONANMASINA,
+B-Sanık hakkında şikayetçi ...'e karşı hırsızlık suçundan kurulan hükmün temyiz incelemesine gelince;
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre; suçun sanık tarafından işlendiğini kabulde ve nitelendirmede usul ve yasaya aykırılık bulunmadığından, diğer temyiz itirazları yerinde görülmemiştir.
+Ancak;
+5237 sayılı TCK'nın 61/1. maddesine göre malın değerinin az ya da çok olması, temel cezanın belirlenmesinde alt sınırdan uzaklaşmak için bir kriter olup, hırsızlık suçuna konu malın değerinin az olmasının TCK'nın 145. maddesinde ayrı olarak düzenlenmesi, kanunkoyucunun hırsızlık suçunda malın değerinin az olmasına verdiği önemi göstermektedir.
+Yargıtay Ceza Genel Kurulu'nun 15.12.2009 gün ve 6/242-291 sayılı içtihadında belirtildiği üzere, "...daha çoğunu alabilme olanağı varken yalnızca gereksinimi kadar ve değer olarak az olan şeyi alma" görüşünün, TCK'nın 145. madde uygulamasında bütünüyle reddedilmesi mümkün değil ise de, maddenin, yalnızca bu tanımlamayla sınırlandırılması da olanaklı değildir. 145. maddenin gerek ilk şekli, gerekse değiştirilmiş biçimi; ortak tanımlama ile, hırsızlık suçunun konusunu oluşturan değerin az olmasını temel almaktadır.
+TCK'nın 145. maddesine göre, faile verilen cezada indirim yapılabilmesi için malın değerinin az olması yeterli olup, hâkim indirim oranını TCK'nın 3. maddesinde öngörüldüğü üzere “işlenilen fiilin ağırlığıyla orantılı” olacak şekilde saptamalıdır.
+Değer azlığı nedeniyle ceza vermekten vazgeçme kararı verilecek ise; malın değerinin azlığı yanında “suçun işleniş şekli ve özellikleri” de dikkate alınmalıdır. TCK'nın 145. maddesinin uygulanmasında hâkime takdir hakkı tanınmış olup, hâkim takdir hakkını kullanırken keyfiliğe kaçmadan, her somut olaya uygun, yasal ve yeterli gerekçe göstermek suretiyle uygulama yapmalıdır.
+Somut olayda ise; tanık ...'in polis tutanağında; sanık ile dosya dışı sanığı elinde şikayetçinin bahçesinden çaldıkları 5,00 TL değerindeki saksıyla kapıları ve camları zorlarken görmesi üzerine ne yaptıklarını sorduğunda sanıkların saksıyı bırakarak kaçtıklarını belirttiği, soruşturma aşamasındaki beyanında ise; ellerinde saksıyı görürken ne yaptıklarını sorduğu ve bunun üzerine sanıkların kaçtığını belirttiği, buna göre olayın tek tanığı olan ve kovuşturma aşamasında dinlenmeyen tanığın duruşmaya çağrılarak; sanıkları ellerindeki saksıyla kapı ve camları zorlarken görüp görmediği, saksı dışında başkaca bir şey çalmaya çalışıp çalışmadıkları tespit edilip çalınmak istenen eşyaların belirlenebilir olup olmadığı araştırılıp sonucuna göre; anılan maddenin uygulanıp uygulanmayacağı tartışılmadan yazılı şekilde hüküm kurulması,
+Bozmayı gerektirmiş, sanık ...'ın temyiz itirazı bu itibarla yerinde görülmüş olduğundan, hükmün açıklanan nedenle tebliğnameye uygun olarak BOZULMASINA, 16.09.2014 tarihinde oy birliği ile karar verildi.
