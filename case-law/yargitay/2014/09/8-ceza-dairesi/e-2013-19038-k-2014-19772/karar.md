@@ -1,0 +1,17 @@
+8. Ceza Dairesi 2013/19038 E. , 2014/19772 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hakkı olmayan yere tecavüz
+HÜKÜM : Hükümlülük
+
+Gereği görüşülüp düşünüldü:
+I- Sanıklar ..., ..., ..., ..., ... ve ... hakkında kurulan hükümlerin temyiz incelemesinde;
+Yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin soruşturma sonucunda oluşan inanç ve takdirine göre sanıkların, sair temyiz itirazlarının reddine, ancak:
+1- Sanıklara yüklenen suçun kesintisiz suçlardan olması nedeniyle, suç tarihinin hukuki kesintinin gerçekleştiği 30.06.2009 iddianame tarihi olacağı gözetilmeden, gerekçeli karar başlığında 01.01.2009 olarak yazılması,
+2- Sanıklar hakkında temel ceza tayin olunurken hapis cezası alt sınırdan tayin olunduğu halde, aynı gerekçeyle adli para cezasına esas alınan birim gün sayısının alt sınırdan uzaklaşılarak belirlenmesi suretiyle çelişkiye neden olunması,
+Yasaya aykırı ise de, yeniden yargılama yapılmasını gerektirmeyen bu hususların, 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nun 322. maddesi gereğince düzeltilmesi mümkün bulunduğundan, gerekçeli karar başlığında suç tarihinin 30.06.2009 olarak düzeltilmesi ile sanıklar hakkında hapis cezası yanında hükmolunan adli para cezasına esas alınan 6 günün 5 güne, TCK.nun 62. maddesi uyarınca tayin olunan 5 günün 4 güne, mahkemenin takdirine uygun olarak TCK.nun 52/2. maddesi uyarınca günlüğü 20 liradan hükmolunan 100 TL adli para ceza- sının 80 TL'ye indirilmesi suretiyle sair yönleri usul ve yasaya uygun bulunan hükümlerin oybirliğiyle (DÜZELTİLEREK ONANMASINA),
+II- Sanıklar ... ve ... hakkında kurulan hükümlerin temyiz incelemesine gelince;
+1- Sanık tarafından farklı parsellere veya aynı parselin değişik kısım larına yapılan tecavüzünün aynı zamanda ve aynı karar altında olması halinde tek suçun oluştuğu ve tecavüz edilen alanın miktarı gözetilerek alt sınırdan uzaklaşılarak ceza tayini gerektiği, farklı zamanlarda farklı parsellere veya aynı parselin değişik bölümlerine tecavüzde bulunulması halinde, suçun kısa zaman aralığında aynı karar altında işlenmesinde zincirleme suç hükümlerinin uygulanması, aksi halde yani yeni bir suç işleme kararı altında işlendiğinin tespiti halinde ise, iki ayrı suçun oluşacağı gözetilerek uygulama yapılması gerektiğinden, somut olayda, sanık ...'in ... ve ... parsel sayılı, sanık ...'in ise ... ve ... parsel sayılı mera parsellerine tecavüz tarihleri ve aynı veya ayrı bir suç işleme kararları bulunup bulunmadığı değerlendirilerek sonucuna göre sanıkların hukuki durumunun tayin edilmesi gerektiği gözetilmeden, yazılı şekilde hüküm kurulması,
+2- Sanıklara yüklenen suçun kesintisiz suçlardan olması nedeniyle, suç tarihinin hukuki kesintinin gerçekleştiği 30.06.2009 iddianame tarihi olacağı gözetilmeden, gerekçeli karar başlığında 01.01.2009 olarak yazılması,
+3- Sanıklar hakkında temel ceza tayin olunurken hapis cezası alt sınırdan tayin olunduğu halde, aynı gerekçeyle adli para cezasına esas alınan birim gün sayısının alt sınırdan uzaklaşılarak belirlenmesi suretiyle çelişkiye neden olunması,
+Yasaya aykırı, sanıkların temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükümlerin bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi gereğince (BOZULMA SINA), 16.09.2014 gününde oybirliğiyle karar verildi.
