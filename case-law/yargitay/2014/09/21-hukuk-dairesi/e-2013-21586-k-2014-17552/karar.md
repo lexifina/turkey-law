@@ -1,0 +1,19 @@
+21. Hukuk Dairesi 2013/21586 E. , 2014/17552 K.
+
+"İçtihat Metni"MAHKEMESİ : Karşıyaka 4. İş Mahkemesi
+TARİHİ : 03/10/2013
+NUMARASI : 2012/1036-2013/327
+
+Davacı, davalı işyerinde çalıştığı sürenin 506 sayılı Kanun'un ek 5/11. Bentte geçen itibari hizmet süresi kapsamında değerlendirilmesi gerektiğinin tespitine karar verilmesini istemiştir.
+Mahkeme ilamında belirtildiği şekilde, isteğin kabulüne karar vermiştir.
+Hükmün davalılardan Kurum vekili tarafından temyiz edilmesi üzerine temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+K A R A R
+Davacı, davalı şirkete ait iş yerinde 04.08.1998 tarihinden 31.10.2007 tarihine kadar baskı makinesi operatörü olarak çalıştığı sürenin 506 sayılı Yasa'nın Ek-5/II bentte geçen itibari hizmet süresi kapsamında değerlendirilmesi gerektiğinin tespitini talep ve dava etmiştir.
+Mahkemece, davanın kabulü ile davacı 509....... T.C. kimlik nolu ve 350..... SS sicil nolu M.. Ç..'in basım işyeri olan davalı E... Baskı Ambalaj San.ve Tic A.Ş nin SGK ve işyeri kayıtlarına göre 4.. sok.no:9 P.. İzmir adresinde bulunan 11....35 sicil nolu işyerinde çalıştığı 04/08/1998-31/05/2007 döneminde 3015 gün, 1.. sok.no:... A.O.S.B. Ç.. İzmir adresinde bulunan 12.....35 sicil nolu işyerinde 01/06/2007-31/10/2007 döneminde 150 gün olmak üzere toplam 3165 günlük fiili çalışma süresinin %25 nin itibari hizmet süresi olarak hizmetlerine eklenmesi gerektiğinin tespitine karar verilmiştir.
+Dosyadaki kayıt ve belgelerden; davacının davalı işyerinde 04.08.1998-31.10.2007 tarihleri arasında çalıştığı ve belirsiz süreli iş sözleşmesinden işinin makine operatörü olduğu, mahkemece keşif yapıldığı, işyerinin mahiyetinin her nevi baskı ambalaj işleri olarak yer aldığı, dinlenen tanıkların davacının basım işinde çalıştığını, cilt yolu ile vücuda geçen kimyasal etkilere maruz kaldıklarını, çalışma ortamında zehirleyici maddeleri soluduklarını beyan ettikleri anlaşılmıştır.
+Basım ve gazetecilik işyerindeki çalışma koşulları nedeniyle itibari hizmet süresinden yararlanabilmenin yasal dayanağı 506 sayılı Yasa'nın Ek 5/II. maddesidir. Anılan maddeye göre, sigortalıların itibari hizmetten yararlanması için iki koşulun birlikte gerçekleşmesi zorunludur. Bunlardan birinci koşul, sigortalının "basım ve gazetecilik" işyerinde çalışmış olmasıdır. Sözkonusu maddede, basım ve gazetecilik işyeri birlikte ifade edilmiş ise de; gazetecilik işi yapılmayan sadece basım işi yapılan işyerlerinde çalışan sigortalılar da maddenin alt bentlerinde sayılan koşullardan herhangi birisi oluştuğu takdirde itibari hizmetten yararlanacakları açıktır. "Basım" işinin matbaa işyerinde mevkute çıkarmaya yönelik olduğu ise söz götürmez. İkinci koşul ise, yine aynı maddenin II. alt bendinin (a-f) işaretli alt bentlerinde yazılı fiziksel dış etkenlerden birinin olayda ayrıca gerçekleşmiş bulunmasıdır.
+Somut olayda, davalı işyerinde çeşitli esnek gıda ambalajı üretildiği,gıda maddelerinin değişik ebatta ambalajlanmasını sağlayan materyalin üzerine baskı ve laminasyon yapıldığı ve davacının "basım" işyeri özelliği bulunmayan bu işyerinde “Flesko Baskı Makinesi Operatörü” olarak çalıştığı dosya içeriğinden anlaşılmaktadır.
+Hal böyle olunca, yukarıda sözü geçen maddenin öngördüğü birinci koşulun davacı yönünden oluşmadığı, giderek davacı "basım" işinde çalışmadığından itibari hizmetten yararlanamayacağı açık-seçiktir.
+Mahkemece, bu maddi ve hukuki olgular göz önünde tutulmaksızın ve özellikle davanın reddine karar vermek gerekirken yazılı şekilde hüküm kurulması usul ve yasaya aykırı olup, bozma nedenidir.
+O halde, davalı taraf vekillerinin bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ: Temyiz olunan kararın yukarıda açıklanan nedenlerle BOZULMASINA, 16/09/2014 gününde oybirliğiyle karar verildi.
