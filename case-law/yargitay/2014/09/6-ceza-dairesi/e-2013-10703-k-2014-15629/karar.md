@@ -1,0 +1,8 @@
+6. Ceza Dairesi 2013/10703 E. , 2014/15629 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇLAR : Yağma, Kişiyi hürriyetinden yoksun kılma, kasten yaralama
+HÜKÜM : Mahkumiyet
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya görüşüldü:
+Mahkemenin 07.12.2007 tarihli oturumunda, yakınanlar ..., 'in "sanıklardan şikayetçi olduklarını ve davaya katılmak istediklerini" beyan ettikleri, soruşturma aşamasında şikayetçi olan yakınan ...'in mahkemenin 30.07.2008 günlü oturumunda alınan ifadesinde, şikayetinin devam edip etmediğinin ve katılma talebinin olup olmadığının sorulmadığı, yakınan ...'ın... Asliye Ceza Mahkemesi'nce alınan 13.10.2009, yakınan ...'ın ... Asliye Ceza Mahkemesi'nce alınan 06.02.2009 günlü talimat ifadelerinde, "sanıklardan şikayetçi olduklarını ve davaya katılmak istediklerini söyledikleri, yakınan ...'in ... 11. Ağır Ceza Mahkemesi'nce alınan 02.04.2007 günlü talimat ifadesinde, sanıklardan şikayetçi olup cezalandırılmalarını" talep ettiği ve yokluklarında verilen 30.04.2012 tarihli hükmün tebliğine ilişkin belgelere dosyada rastlanılmadığının anlaşılması karşısında; 30.04.2012 tarihli hükmün yakınanlar ..., 'e tebliğine ilişkin belgelerin varsa dosyaya eklenmesi, yoksa hükmün adı geçen yakınanlara ayrı ayrı ve usulüneuygun şekilde tebliğ edilerek, buna ilişkin belgelerin ve sunarlarsa temyiz dilekçesi ile bu konuda gerekirse ek tebliğname de düzenlendikten sonra incelenmek üzere Dairemize iletilmesi için mahkemesine gönderilmek üzere dosyanın Yargıtay Cumhuriyet Başsavcılığına İADESİNE, 16.09.2014 tarihinde oybirliğiyle karar verildi.
