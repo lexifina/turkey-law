@@ -1,0 +1,5 @@
+8. Ceza Dairesi 2014/24479 E. , 2014/19886 K.
+
+"İçtihat Metni" Memnu hakların iadesi talebinde bulunan hükümlü ... hakkında yapılan inceleme sonunda; talebinin reddine dair (...) Asliye Ceza Mahkemesinden verilen 07.06.2013 gün ve 2013/83 esas 2013/83 karar sayılı hükmün süresi içinde Yargıtay'ca incelenmesi hükümlü tarafından istenilmiş olduğundan dava evrakı C.Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+Gereği görüşülüp düşünüldü:
+Yargıtay Ceza Genel Kurulu'nun 10.10.2006 gün, 2006/8-186 esas, 2006/209 sayılı kararında belirtildiği üzere, 5271 sayılı CMK.nun 223. maddesinde yazılı hüküm türlerine dahil bulunmayan, niteliği ve hasıl ettiği etki ve neticeleri itibariyle, infaza ilişkin yasaklanmış hakların geri verilmesine ilişkin kararlar 5275 sayılı Yasanın 98. ila 101. maddeleri uyarınca itiraz mümkün olup temyizi mümkün bulunmadığı gibi itiraz üzerine verilen kararın da kesin olması nedeniyle, hükümlünün temyiz isteminin 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken CMUK.nun 317. maddesi uyarınca (REDDİNE), mahalline iadesi için dosyanın Yargıtay C.Başsavcılığına tevdiine, 16.09.2014 gününde oybirliğiyle karar verildi.
