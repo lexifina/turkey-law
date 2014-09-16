@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2014/7721 E. , 2014/8590 K.
+
+"İçtihat Metni"Kullanmak için uyuşturucu ve uyarıcı madde kabul etmek veya bulundurmak ya da uyuşturucu veya uyarıcı madde kullanmak suçlarından sanık ...'in yapılan yargılanması sırasında; ... 5. Sulh Ceza Mahkemesiyle ... 9. Sulh Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve ... 5. Sulh Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 9. Sulh Ceza Mahkemesinin 24/10/2013 gün ve 2013/520 E. 2013/1001 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 16/09/2014 tarihinde oybirliğiyle karar verildi.
