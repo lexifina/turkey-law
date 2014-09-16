@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2014/7907 E. , 2014/8597 K.
+
+"İçtihat Metni"6136 sayılı Yasaya aykırılık ve kullanmak için uyuşturucu madde bulundurma suçlarından sanıklar ... ve ...'ın yapılan yargılanmaları sırasında; ... 10. Asliye Ceza Mahkemesiyle ... 6. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve ... 10. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 6. Ağır Ceza Mahkemesinin 21/03/2014 gün ve 2014/124 E. 2014/56 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, tahliye talebinin mahallinde değerlendirilmesine, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 16/09/2014 tarihinde oybirliğiyle karar verildi.
