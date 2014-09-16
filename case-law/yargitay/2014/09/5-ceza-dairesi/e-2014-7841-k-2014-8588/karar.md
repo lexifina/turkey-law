@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2014/7841 E. , 2014/8588 K.
+
+"İçtihat Metni"Kasten yaralama suçundan sanık ...'nın yapılan yargılanması sırasında; ... 16. Sulh Ceza Mahkemesiyle ... 5. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve ... 5. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 16. Sulh Ceza Mahkemesinin 07/01/2014 gün ve 2014/53 E. 2014/4 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 16/09/2014 tarihinde oybirliğiyle karar verildi.
