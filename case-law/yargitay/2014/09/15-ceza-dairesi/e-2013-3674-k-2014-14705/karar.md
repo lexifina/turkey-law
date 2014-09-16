@@ -1,0 +1,10 @@
+15. Ceza Dairesi 2013/3674 E. , 2014/14705 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Güveni kötüye kullanma
+HÜKÜM : Beraat
+
+Dosya incelenerek gereği düşünüldü;
+Güveni kötüye kullanma suçunun oluşabilmesi için; failin bir malın zilyedi olması, malın iade edilmek veya belirli bir şekilde kullanmak üzere faile rızayla tevdi ve teslim edilmesi, failin kendisine verilen malı, veriliş gayesinin dışında, zilyedi olduğu malda malikmiş gibi satması, rehnetmesi tüketmesi, değiştirmesi veya bozması ve benzeri şekillerde tasarrufta bulunması ya da devir olgusunu inkar etmesi şeklinde, kendisine veya başkasına yarar sağlaması gerekmektedir.
+Somut olayda; sanığın 23/07/2005 tarihinde ..... ... Konut Yapı Kooperatifinin yönetim kurulu başkanı seçildiği, 21/06/2008 tarihinde yapılan yönetim kurulu toplantısında söz konusu kooperatifin yönetim kurulu başkanlığına katılanın seçildiği, katılanın 04/09/2008 tarihinde Alanya 4. Noterliği aracılığı ile kooperatife ait tüm defter ve belgeleri kendisine teslim etmesi hususunda sanığa ihtarname gönderdiği, buna rağmen sanığın S.S. ... Konut Yapı Kooperatifine ait defter ve belgeleri teslim etmediği, bu nedenle hakkında hizmet nedeniyle güveni kötüye kullanmak suçunu işlediği gerekçesiyle kamu davası açılmış ise de; gerek yargılama aşamasında dinlenen tanık beyanlarından gerekse dava konusu edilip de teslim edilmediği iddia edilen kooperatife ait tüm defter ve belgelerin adı geçen kooperatifin her iki yönetim zamanında muhasebeciliğini yapan ... ... olduğu ve bilirkişi incelemelerine de konu olarak varlığının tespit edildiği ve katılan tarafından teslim alınmadığı anlaşılmakla atılı suçun sanık tarafından işlenmediğinin sabit olması nedeniyle beraatına dair mahkemenin kabulünde bir isabetsizlik görülmemiştir,
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, katılan vekilinin yerinde görülmeyen temyiz itirazlarının reddiyle, hükmün ONANMASINA, 16.09.2014 tarihinde oybirliğiyle karar verildi.
