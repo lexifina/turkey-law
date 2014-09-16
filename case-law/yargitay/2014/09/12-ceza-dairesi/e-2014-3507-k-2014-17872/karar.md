@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2014/3507 E. , 2014/17872 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Dava : Koruma Tedbirleri Nedeniyle Tazminat
+Hüküm : 29.710,44 TL maddi ve 10.000 TL manevi tazminatın davalıdan alınarak davacıya verilmesine
+
+Davacı vekilinin 21.01.2010 tarihli dilekçesi ile müvekkili davacının bir suç soruşturması nedeniyle tutuklu kaldığını, yapılan yargılama sonunda üzerine atılı suçtan beraatine hükmedildiğini belirterek CMK’nın 141. ve devamı maddeleri gereğince maddi ve manevi tazminat istemine ilişkin açılan davanın mahkemece kısmen kabulüne ilişkin hüküm, davalı vekili ve davacı vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Tazminat davasının dayanağı olan İstanbul 7. Ağır Ceza Mahkemesinin, 2009/168 Esas - 2009/477 Karar sayılı ceza dava dosyasının incelenmesinde; sanığın (davacının) Kasten öldürme suçundan, 24.12.2005 – 03.03.2009 tarihleri arasında tutuklu kaldığı, yapılan yargılama sonunda beraatine hükmedildiği, hükmün temyiz edilmeksizin 18.11.2009 tarihinde kesinleştiği, tazminat davasının 21.01.2010 tarihinde, CMK’nın 142/1. maddesinde öngörülen süre içinde yetkili ve görevli mahkemeye açıldığı, kanunda öngörülen yasal şartların oluştuğu anlaşılmış, davacının nufüs ve sabıka kayıtları UYAP ortamından alınarak dosya arasına konulmuş, karar başlığına 21.01.2010 olan dava tarihinin yazılmaması mahallinde düzeltilmesi mümkün yazım yanlışlığı olarak kabul edilmiştir.
+Yapılan incelemeye, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, davacı vekilinin hükmedilen tazminat miktarına, davalı vekilinin tazminat miktarına, eksik incelemeye ve tutuklamanın hukuka uygun olduğuna ilişkin temyiz itirazlarının reddiyle hükmün, isteme uygun olarak ONANMASINA, 16.09.2014 tarihinde oy birliğiyle karar verildi.
