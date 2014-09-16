@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2014/7699 E. , 2014/8560 K.
+
+"İçtihat Metni"Kasten yaralama, kasten yaralamaya teşebbüs, hakaret, 6136 sayılı Kanuna muhalefet suçlarından sanık ...'in yapılan yargılanması sırasında; ... 2. Asliye Ceza Mahkemesiyle ... Ağır Ceza Mahkemesi arasındaki olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+... Ağır Ceza Mahkemesinin itiraz üzerine verdiği 14/01/2014 gün ve 2014/26 Değişik İş sayılı kararın zımni görevsizlik kararı niteliğinde olduğu gözetilerek yapılan incelemede;
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve ... Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 2. Asliye Ceza Mahkemesinin 26/11/2013 gün ve 2013/188 E. 2013/568 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 16/09/2014 tarihinde oybirliğiyle karar verildi.
