@@ -1,0 +1,6 @@
+8. Ceza Dairesi 2014/24513 E. , 2014/19885 K.
+
+"İçtihat Metni" 6136...sayılı...Yasaya...aykırılık...suçundan...sanık ... hakkında...de- netim...süresi...içerisinde...suç...işlediği...gerekesiyle...açıklanması...geri...bırakılan...hükmün...açıklanmasına...yer...olmadığına...dair; (...) Asliye...Ceza...Mahkemesinin...12.11.2013...gün, 2013/272...esas, 2013/261...ek...karar...sayılı...hükmün...süresi...içinde...Yargıtay'ca...incelen- mesi...sanık...tarafından...istenilmiş...olduğundan...dava...evrakı...C.Başsavcılığından...tebliğname...ile...daireye...gönderilmekle...incelendi:
+
+Gereği...görüşülüp...düşünüldü:
+Denetim...süresi...içerisinde...suç...işlendiği...gerekçesi...ile...açıklanması...geri...bırakılan...hükmün...açıklanmasına...yer...olmadığına...ilişkin...kararlar...da...5271...sayılı...CMK.nun...231/12. maddesi...uyarınca...itiraza...tabi...olup...temyiz...yasa...yoluna...başvurulması...olanaklı...bu- lunmadığından; sanığın...isteminin...5320...sayılı...Yasanın...8/l. maddesi...uyarınca...uygulanması...gereken...1412...sayılı...CMUK.nun...317. maddesi...gereğince (REDDİNE), mercide...yanılma...nedeniyle...CMK.nun...264. maddesi...gözetilerek...sanığın isteminin...itiraz...olarak...kabulüyle...gereğinin...mahallinde...yerine...getirilmesi...için...dosyanın...Yargıtay...C.Başsavcılığına...tevdiine, 16.09.2014...gününde...oybirliğiyle...karar...verildi.
