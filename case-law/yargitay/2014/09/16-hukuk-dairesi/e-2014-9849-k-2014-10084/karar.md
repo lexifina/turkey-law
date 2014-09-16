@@ -1,0 +1,8 @@
+16. Hukuk Dairesi 2014/9849 E. , 2014/10084 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+7. Hukuk Dairesinin, 11.12.2013 tarihli geri çevirme kararının gerekleri tam olarak yerine getirilmemiştir. Dava konusu 101 ada 14, 27 ve 28, 102 ada 12, 111 ada 1 ve 4 parsel sayılı taşınmazlar hakkında 1972 yılında 77 nolu Toprak Tevzii Komisyonu tarafından 4753 ve 5618 sayılı Kanunlar uyarınca yapılan çalışmaların kesinleşip kesinleşmediğinin dava konusu parsellere ait toprak tevzii numaraları ( 77 nolu Toprak Tevzii Komisyonunun 30K paftasında, Toprak ve İskan Genel Müdürlüğünün ve tablendikatif listesinde 31, 105, 117, 120, 130 ve 192 nolu parsel) da belirtilmek suretiyle İl Özel İdaresinden sorularak, toprak tevzii çalışmalarının kesinleştiğini gösterir belgelerin ve işleme dayanak tüm belgelerin (77 nolu Toprak Tevzii Komisyonunun 30K paftasında, Toprak ve İskan Genel Müdürlüğünün ve tablendikatif listesinde gösterilen 31, 105, 117, 120, 130 ve 192 nolu parselleri içerir belirtmelik tutanakları da dahil) İl Özel İdaresinden getirtilerek dosyaya konulması, geri çevirme kararında sözü edilen eksikliklerin eksiksiz olarak yerine getirildiğinin yetkili hâkim tarafından titizlikle takip edilerek tam olarak yerine getirilmesi, yargılamanın uzamasına sebebiyet verecek bu tür davranışların sorumluluğu gerektirdiğinin dikkate alınması, belirtilen işlemler tamamlandıktan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine GERİ ÇEVRİLMESİNE, 16.09.2014 gününde oybirliğiyle karar verildi.
