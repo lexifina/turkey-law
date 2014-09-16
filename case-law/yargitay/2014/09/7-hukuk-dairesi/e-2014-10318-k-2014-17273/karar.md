@@ -1,0 +1,8 @@
+(Kapatılan) 7. Hukuk Dairesi 2014/10318 E. , 2014/17273 K.
+
+"İçtihat Metni"Mahkemesi :İş Mahkemesi
+Dava Türü : Alacak
+
+Taraflar arasındaki dava sonucunda verilen hükmün, Yargıtayca duruşmalı olarak incelenmesi süresi içinde davalılar vekilleri tarafından istenilmekle, duruşma için tebliğ edilen 16.09.2014 günü belirlenen saatte temyiz eden davalı .... vekili Av...., davalı ... A.Ş. vekili Av.... ve davacı ... vekili Av.... geldiler. Gelenlerin huzuru ile duruşmaya başlandı. Duruşmada hazır bulunan tarafların sözlü açıklamaları dinlendi. Duruşmanın bittiği bildirildi. Dosyadaki belgeler incelendi. Gereği görüşüldü:
+Harçlar Yasası’na ekli (1) sayılı Tarife’nin III-1-a maddesi uyarınca nispi karar ve ilam harcı, konusu belli bir değerle ilgili bulunan davalarda davanın kabulüne karar verilmesi halinde hüküm altına alınan anlaşmazlık konusu değer üzerinden alınır. Davanın reddine karar verilmesi halinde ise, harcın maktu olarak alınması gerekir (Harçlar Yasası’na ekli (1) sayılı Tarife’nin III-2-a maddesi). Davacı da, kararın ret edilen kısmını temyiz ettiğinden, maktu temyiz harcı yatırması gerekli ve yeterlidir.
+Somut olayda, davacı vekili tarafından temyiz edilmiş ise de gerek dosyadaki fiziki makbuz örneğinden gerekse uyap üzerinden görüldüğü üzere davacının temyiz başvuru harcı dışında harç ödemesi olmadığı görülmekle, davacıya eksik harcı ikmal etmesi için HUMK'nun 434.maddesi uyarınca mehil verilmesi, süresi içinde harcın ikmal edilmesi halinde dosyanın temyiz incelemesi yapılmak üzere geri gönderilmesi, süresi içinde harç yatırılmadığı takdirde kararın temyiz edilmemiş sayılmasına karar verilmesi için dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 16.09.2014 gününde oybirliğiyle karar verildi.
