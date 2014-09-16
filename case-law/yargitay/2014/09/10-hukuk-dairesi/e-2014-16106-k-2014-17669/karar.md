@@ -1,0 +1,8 @@
+10. Hukuk Dairesi 2014/16106 E. , 2014/17669 K.
+
+"İçtihat Metni"Mahkemesi :İş Mahkemesi
+
+Dava, 15.03.2009 tarihinde meydana gelen olayın iş kazası olduğunun tespiti istemine ilişkindir.
+Mahkemece, ilâmında belirtilen gerekçelerle davanın kısmen kabulüne karar verilmiştir.
+Hükmün, davalı kurum ve davalı ... Denizcilik Lojistik İnş. Turz. Tic. ve San. Ltd. Şti. avukatları tarafından temyiz edilmesi üzerine, temyiz isteklerinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okundu. Temyiz konusu hükme ilişkin dava, 01.10.2011 tarihinde yürürlüğe giren 6100 sayılı Hukuk Muhakemeleri Kanununun Geçici 3. maddesi delaletiyle 1086 sayılı Hukuk Usulü Muhakemeleri Kanununun 438. maddesinde sayılı ve sınırlı olarak gösterilen hâllerden hiçbirine uymadığından, temyiz incelemesinin duruşmalı olarak yapılmasına ilişkin isteğin reddine karar verildikten sonra işin gereği düşünüldü ve aşağıdaki karar tesbit edildi.
+Dosyadaki yazılara, kararın dayandığı delillerle kanuni gerektirici sebeplere ve özellikle, davacılar murisinin ölümü ile sonuçlanan 15.03.2009 tarihinde meydana gelen olayda, kusuru bulunanlar ile kusur oranlarının ileride açılacak tazminat davasında belirlenmesinin mümkün bulunmasına, dolayısıyla, inceleme konusu eldeki davada yanılgılı değerlendirme sonucu kusur oranlarının belirlenmesine yönelik inceleme yapılmasının dava sonucuna etkisi olmamasına göre, yerinde görülmeyen bütün temyiz itirazlarının reddiyle, usul ve kanuna uygun olan hükmün ONANMASINA, aşağıda yazılı temyiz harcının temyiz eden davalılardan ... Denizcilik Lojistik İnş. Turz. Tic. ve San. Ltd. Şti.'den alınmasına, 16.09.2014 gününde oybirliği ile karar verildi.
