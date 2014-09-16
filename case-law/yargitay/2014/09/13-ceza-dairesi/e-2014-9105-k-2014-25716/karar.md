@@ -1,0 +1,9 @@
+13. Ceza Dairesi 2014/9105 E. , 2014/25716 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Olay gecesi şüpheli şahıslar olduğu ihbarını alan polis olay yerine intikal ettiğinde inşaatın gece bekçisinin mercedes marka araçla gelen üç erkek şahsın suç konusu mazotun bulunduğu vince yanaşarak yakıt deposundan hortumla mazot çalıp bidonlara koyarak kaçtıklarını beyan etmesi üzerine, polis söylenen kaçış güzergahında plakası inşaat bekçisi tarafından belirtilen aracı seyir halinde görüp durdurduğunda sanıklardan ...'i şoför mahallinde yakaladığı ve aracın bagajında da suça konu vinçten çalınan mazotu bulduğu, yakalanan sanığın yanındaki şahısların diğer sanıklar ... ve ... olduğunu söylemesi üzerine adı geçen sanıklar yakalandığında, soruşturma aşamasında müdafii huzurunda alınan ifadelerinde; olay gecesi üçünün hep birlikte sanık ...'in aracına binip birlikte alkol aldıklarını, bir ara kendileri araçta alkol alırken sanık ...'in arkası inşaat olan bir arsada durduğunu, sanık ...'in bir yere kadar gidip geleceğini söyleyerek araçtan ayrıldığını, kendilerinin de su almaya gidip geldiklerinde; geldikleri aracın yerinde olmadığını hatta o sırada bir bekçinin gelip kendilerine burada kapak açılmış diyerek polisi aradığını, polis gelmeyince olay yerinden ayrıldıklarını beyan ederek suçu dolaylı olarak ikrar ettiklerinin anlaşılması karşısında, sanıklar ... ve ... hakkında tebliğnamede bozma isteyen düşünceye iştirak edilmemiştir.
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre sanıklar ... müdafii ve sanıklar ... ile ...'ın temyiz itirazları yerinde görülmemiş olduğundan reddiyle, usul ve kanuna uygun bulunan hükümlerin tebliğnameye kısmen uygun olarak ONANMASINA, 16.09.2014 tarihinde oy birliğiyle karar verildi.
