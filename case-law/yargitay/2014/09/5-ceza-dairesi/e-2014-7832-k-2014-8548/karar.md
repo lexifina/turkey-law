@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2014/7832 E. , 2014/8548 K.
+
+"İçtihat Metni"Disiplin cezasının kaldırılması ve uygulanmasının durdurulması talebinde bulunan tutuklu ... hakkında yapılan yargılama sırasında; ... İnfaz Hakimliğiyle, ... İnfaz Hakimliği arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine göre ... İnfaz Hakimliğinin yetkisizlik kararı ile ... İnfaz Hakimliğinin yetkili olduğunun belirtildiği, ancak ... İnfaz Hakimliği tarafından verilmiş bir karşı yetkisizlik kararı bulunmadığı, bu itibarla ortada çözümü gereken yetki uyuşmazlığının olmadığı anlaşıldığından, incelenmeyen dosya mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 16/09/2014 tarihinde oybirliğiyle karar verildi.
