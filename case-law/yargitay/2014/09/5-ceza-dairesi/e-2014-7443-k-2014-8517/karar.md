@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2014/7443 E. , 2014/8517 K.
+
+"İçtihat Metni"Kasten yaralama ve tehdit suçlarından sanık ...'in yapılan yargılanması sırasında; ... ... 10. Ağır Ceza Mahkemesiyle ... ... 27. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve ... ... 27. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... ... 10. Ağır Ceza Mahkemesinin 10/12/2013 gün ve 2013/97 E. 2013/102 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 16/09/2014 tarihinde oybirliğiyle karar verildi.
