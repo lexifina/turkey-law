@@ -1,0 +1,12 @@
+17. Hukuk Dairesi 2014/14063 E. , 2014/11815 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın kısmen kabulüne dair verilen hükmün süresi içinde davalı ... vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+
+-K A R A R-
+
+Davacılar vekili, davalı tarafa ait araç sürücüsünün kusurlu hareketi ile meydana gelen kazada desteklerinin öldüğünü açıklayıp, fazlaya dair haklarını saklı tutarak davacı ... için babası öldüğünden 55.149,89 TL, annesi öldüğünden 22.713,20 TL'den toplam 77.863,09 TL, davac...için babası öldüğünden 38.468,18 TL, annesi öldüğünden 13.607 TL'den toplam 52.075,35 TL destek, 2.300 TL hasar bedeli ve 2631 TL defin gideri, davacı ... ve ...için 30.000'er TL manevi, ... ve ... için 20.000'er TL manevi tazminatın kaza tarihinden itibaren işleyecek yasal faizi ile birlikte müştereken ve müteselsilen karar verilmesini talep etmiştir.
+Davalılar vekilleri, davanın reddini savunmuştur.
+Mahkemece, iddia, savunma ve toplanan kanıtlara göre bozma ilamına uyularak; davanın kısmen kabulü ile, Davac...için 52.075,35 TL destekten yoksun kalma tazminatının (38.468,18 TL'si ölen babadan dolayı, 13.607,17 TL'si ölen anneden dolayı), ... için 77.863,09 TL destekten yoksun kalma tazminatının (55.149,89 TL'sinin ölen babadan dolayı, 22.713,22 TL'sinin ölen anneden dolayı) kaza tarihinden itibaren işleyecek yasal faizi ile birlikte (sigorta şirketi limit dahilinde temerrüt tarihi 10.9.2009 dan işleyecek yasal faizden sorumlu olarak) davalılardan müştereken ve müteselsilen tahsiline, 2.342 TL defin ve 2.300 TL hasar bedelinin kaza tarihinden itibaren işleyecek yasal faizi ile birlikte davalılardan (sigorta şirketi limit dahilinde temerrüt tarihi 10.9.2009'dan işleyecek yasal faizden sorumlu olarak) müştereken ve müteselsilen tahsiline, Davacı...ve ... için 25.000'er TL, ... ve ... için 7.500'er TL manevi tazminatın kaza tarihinden itibaren işleyecek yasal faizi ile birlikte davalı ... ve ...'ten müştereken ve müteselsilen tahsiline karar verilmiş, hüküm davalı ... tarafından temyiz edilmiştir.
+Dosyadaki yazılara, mahkemece uyulan bozma kararı gereğince hüküm verilmiş olmasına göre, davalı ... vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddiyle usul ve yasaya uygun bulunan hükmün ONANMASINA ve aşağıda dökümü yazılı 12.951,34 TL kalan onama harcının temyiz eden davalı ...'dan alınmasına 16.9.2014 gününde oybirliğiyle karar verildi.
