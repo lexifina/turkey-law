@@ -1,0 +1,14 @@
+15. Ceza Dairesi 2013/897 E. , 2014/14956 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hizmet nedeniyle güveni kötüye kullanma
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+Güveni kötüye kullanma suçunun oluşabilmesi için; failin bir malın zilyedi olması, malın iade edilmek veya belirli bir şekilde kullanmak üzere faile rızayla tevdi ve teslim edilmesi, failin kendisine verilen malı, veriliş gayesinin dışında, zilyedi olduğu malda malikmiş gibi satması, rehnetmesi tüketmesi, değiştirmesi veya bozması ve benzeri şekillerde tasarrufta bulunması ya da devir olgusunu inkâr etmesi şeklinde, kendisine veya başkasına yarar sağlaması gerekmektedir.
+Sanığın şikayetçi sigorta şirketinin acentası olarak tahsil etmiş olduğu bir kısım poliçe bedellerini şikayetçi şirkete ödemediği ve bu şekilde sanığın eyleminin hizmet nedeniyle güveni kötüye kullanmak suçunu oluşturduğunun iddia edildiği olayda; sanığın beyanı, acentelik sözleşmesi, fesihname, Beyoğlu 1. Asliye Ticaret Mahkemesi'nin 2009/12 E, 2009/187 K sayılı kararı ile tüm dosya kapsamından sanığın eyleminin hizmet nedeniyle güveni kötüye kullanma suçunu oluşturduğuna yönelik kabulde isabetsizlik bulunmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, yerinde görülmeyen diğer temyiz itirazlarının reddine, ancak;
+Her ne kadar sanık hakkında 5237 sayılı TCK'nın 53. maddesi uygulanmamış ise de, sanığın belli hakları kullanmaktan yoksun bırakılmasının, kasten işlenen suçtan dolayı hapis cezası ile cezalandırılmasının kanuni sonucu olması nedeniyle, bu hususun infaz aşamasında gözetilmesi mümkün görülmüştür.
+1-Hapis cezasının alt sınırdan tayin edilmesine rağmen, adli para cezasının belirlenmesi sırasında, yeterli ve yasal gerekçe gösterilmeksizin, aynı gerekçeye dayanarak tam gün sayısının asgari hadden uzaklaşılması suretiyle sanığa fazla ceza tayini;
+2-5237 sayılı TCK'nın 52/4. maddesine göre; kararda, "para cezasının yirmi eşit taksitle ödenmesine" karar verildiği halde, taksit aralığının açık bir şekilde gösterilmemiş olması,
+Bozmayı gerektirmiş, sanık müdafinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün bu nedenlerle, 5320 sayılı Kanun’un 8/1. maddesine istinaden uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, ancak yeniden duruşma yapılmasını gerektirmeyen bu hususun aynı kanunun 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, hüküm fıkrasından adli para cezasına ilişkin sırasıyla "365 gün”, "304 gün" ve "6.080 TL" adli para cezası terimlerinin tamamen çıkarılarak yerine, sırasıyla "5 gün", "4 gün" ve “80 TL" adli para cezası ibarelerinin eklenmesi ve hükmün ilgili kısmına "para cezasının birer ay arayla yirmi eşit taksitle ödenmesine" ifadesi yazılmak suretiyle hükmün DÜZELTİLEREK ONANMASINA, 17.09.2014 tarihinde oybirliğiyle karar verildi.
