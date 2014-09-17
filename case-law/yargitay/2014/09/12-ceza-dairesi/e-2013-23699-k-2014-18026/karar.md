@@ -1,0 +1,13 @@
+12. Ceza Dairesi 2013/23699 E. , 2014/18026 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç :Taksirle Öldürme
+Hüküm :TCK'nın 85/1, 62/1, 51/1-3-6-7, 53/6. maddeleri gereğince mahkûmiyet
+
+Taksirle öldürme suçundan sanığın mahkûmiyetine ilişkin hüküm, sanık müdafii ve katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sürücü belgesinin onaylı örneği getirtilmeden TCK'nın 53/6. maddesi uyarınca geri alınmasına karar verilmesi, UYAP sisteminden temin edilen ve dosya içine konulan, sanığa ait sürücü belgesinin, suç tarihi itibariyle ve halen geçerli olduğunun anlaşılması sebebiyle bozma konusu yapılmamış; gerekçeli karar başlığında CMK’nın 232/2-c maddesi uyarınca suçun işlendiği zaman diliminin gösterilmemesi mahallinde tamamlanabilir eksiklik olarak kabul edilmiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafinin, meydana gelen kazada sanığın kusursuz olduğuna, sanık hakkında TCK'nın 25/2. maddesinin uygulanma şartlarının gerçekleştiğine, eksik inceleme ile hüküm kurulduğuna; katılan vekilinin bir nedene dayanmayan ve yerinde görülmeyen temyiz itirazlarının reddine, ancak;
+1- Tali kusurlu olduğu kabul edilen sanık hakkında temel cezanın belirlenmesi sırasında, taksire dayalı kusurun ağırlığının gerekçe olarak gösterilmesi,
+2- Hapis cezası ertelenen sanık hakkında 5237 sayılı TCK'nın 51/8. maddesi uyarınca denetim süresini iyi halli olarak geçirdiği taktirde cezanın infaz edilmiş sayılacağının kararda belirtilmemesi,
+3- Sanığın gözaltında ve tutuklulukta geçirdiği sürelerin 5237 sayılı TCK’nın 63. maddesi uyarınca cezasından mahsubuna karar verilmesi gerektiğinin gözetilmemesi,
+İsabetsiz olup, hükmün bu nedenlerle 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılamayı gerektirmeyen bu konularda, aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden hüküm fıkrasının 1. paragrafında yer alan “Sanığın taksirinin yoğunluğu” ibaresinin hükümden çıkarılmasına, hükmün 8. paragrafının sonuna sonuna “TCK'nın 51/8. maddesi gereğince sanık denetim süresini iyi halli olarak geçirdiği taktirde cezanın infaz edilmiş sayılmasına” ibaresinin eklenmesine, hüküm fıkrasına “sanığın gözaltında ve tutuklulukta geçirdiği sürelerin 5237 sayılı TCK’nın 63. maddesi uyarınca cezasından mahsubuna” cümlesinin eklenmesi suretiyle sair yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 17.09.2014 tarihinde oybirliğiyle karar verildi.
