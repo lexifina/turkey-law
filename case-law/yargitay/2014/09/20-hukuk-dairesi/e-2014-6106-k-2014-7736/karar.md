@@ -1,0 +1,12 @@
+20. Hukuk Dairesi 2014/6106 E. , 2014/7736 K.
+
+"İçtihat Metni"
+K A R A R
+Dairemizin 12/11/2013 gün 2013/5441 E. - 10028 K. sayılı iade kararının tam olarak yerine getirilmediği anlaşılmaktadır.
+Temyiz incelemesi yapılabilmesi için; iade gereklerinin eksiksiz olarak yerine getirilmesi zorunludur. Aksi durum işin sürüncemede kalmasına neden olacağından ilgililerin sorumluluklarını doğurur. Bu nedenle;
+1) Çekişmeli taşınmazın bulunduğu yere ait en eski tarihli hava fotoğrafı ve en eski tarihli hava fotoğrafından üretilmiş olan en eski tarihli memleket haritası harita genel komutanlığından getirtilerek dosyaya konulduktan sonra,
+2) Dava dosyası hükme esas alınan raporu düzenleyen fen ve orman bilirkişilerine verilerek;
+a) Mahkemece getirtilecek olan en eski tarihli orijinal-renkli (renkli fotokopi) memleket haritasının (1/5000 ve 1/10000 ölçekli olarak ayrı ayrı) ölçeğini kadastro paftası ölçeğine, yine kadastro paftası ölçeğinin de memleket haritası ölçeğine bilgisayar ortamında veya benzeri programlar kullanılarak) çevrildikten sonra, her iki harita komşu ve en yakın kadastro parsellerini de gösterecek şekilde birbiri üzerine aplike edilmek suretiyle, çekişmeli taşınmazın konumunu çevre parsellerle birlikte haritalar üzerinde gösterecekleri,
+b) Yine, en eski tarihi hava fotoğrafının (1/5000 ve 1/10000 ölçekli olarak ayrı ayrı) ölçeğini kadastro paftası ölçeğine, yine kadastro paftası ölçeğinin de hava fotoğrafı ölçeğine bilgisayar ortamında veya benzeri programlar kullanılarak) çevrildikten sonra, her iki harita komşu ve yakın komşu parselleri de gösterecek şekilde birbiri üzerine aplike edilmek suretiyle, çekişmeli taşınmazın konumunu, en yakın kadastro parselleri ile birlikte hava fotoğrafı üzerinde gösterecekleri, hava fotoğrafı stereoskopik alet ile üç boyutlu olarak incelemeye tâbi tutularak çekişmeli taşınmazın niteliği ve üzerinde neler gözüktüğünü belirtir şekilde müşterek imzalı, taşınmazın memleket ve hava fotoğrafındaki durumunu ayrıntılı olarak açıklayan ek rapor alınıp dosyaya konulması,
+Ayrıca, dava dosyasının 6100 sayılı Kanunun geçici 3. maddesi atfıyla H.U.M.K.'nun 433/3. maddesi ve Hukuk Muhakemeleri Kanunu Yönetmeliğine uygun olarak tarih ve işlem sırasına göre düzenlenip, dizi pusulasına bağlandıktan sonra gönderilmesi gerekmektedir.
+SONUÇ: Değinilen eksiklikler giderilmek üzere, dosyanın yerel mahkemeye gönderilmesine 17/09/2014 günü oy birliği ile karar verildi.
