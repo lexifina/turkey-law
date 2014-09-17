@@ -1,0 +1,9 @@
+22. Hukuk Dairesi 2014/17913 E. , 2014/24202 K.
+
+"İçtihat Metni"MAHKEMESİ : Ankara 15. İş Mahkemesi
+TARİHİ : 16/05/2014
+NUMARASI : 2014/451-2014/394
+
+Dava, kıdem, ihbar ve kötüniyet tazminatı, maddi tazminat, iş arama izin ücreti ile fazla çalışma ücreti alacaklarının ödetilmesi istemine ilişkin olup, mahkemece davanın kabulüne ilişkin verilen hükmün Dairemizce 21.01.2014 tarihli, 2013/35476 esas ve 2014/575 karar sayılı ilamı ile bozulduğu anlaşılmıştır.
+02.07.2012 gününde kabul edilip 05.07.2012 günlü Resmi Gazete'de yayınlanarak yürürlüğe giren 6352 sayılı Yargı Hizmetlerinin Etkinleştirilmesi Amacıyla Bazı Kanunlarda Değişiklik Yapılması ve Basın Yayın Yoluyla İşlenen Suçlara İlişkin Dava ve Cezaların Ertelenmesi Hakkında Kanun'un 40. maddesi gereğince 5521 sayılı Kanun'a eklenen geçici 2. maddesi ile "Bölge adliye mahkemelerinin 5235 sayılı Kanun'un geçici 2. maddesi uyarınca Resmi Gazete'de ilan edilecek göreve başlama tarihine kadar, Yargıtay'ın bozma kararlarına karşı verilen direnme kararının temyizi halinde dava dosyası, önce kararı veren daireye gönderilir. Direnme kararları daireler tarafından öncelikle incelenir. Kararı veren daire, direnmeyi yerinde görürse kararı düzeltir; yerinde görmezse talebi on gün içinde Yargıtay Hukuk Genel Kurulu'na iletir." şeklinde düzenleme getirilmiştir.
+21.01.2014 tarihli, 2013/35476 esas ve 2014/575 karar sayılı bozma ilamına mahkemece direnilmesi üzerine karar taraflar vekilleri tarafından süresi içinde temyiz edilmekle 5521 sayılı Kanun'a 6352 sayılı Kanun'un 40. maddesi ile eklenen Ek 2. maddesi gereğince Dairemizce yapılan incelemede Dairemizin anılan kararının usul ve kanuna uygun olduğu anlaşılmakla, dosyanın temyiz incelemesi için Yargıtay Hultuly Genel Kuruluna GÖNDERİLMESİNE, 17.09.2014 tarihinde oybirliği ile karar verildi.
