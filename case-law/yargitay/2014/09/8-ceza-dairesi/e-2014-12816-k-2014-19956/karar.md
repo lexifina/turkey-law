@@ -1,0 +1,12 @@
+8. Ceza Dairesi 2014/12816 E. , 2014/19956 K.
+
+"İçtihat Metni"Tebliğname No : 8 - 2013/253251
+MAHKEMESİ : Gaziantep 2. Sulh Ceza Mahkemesi
+TARİHİ : 04/04/2013
+NUMARASI : 2011/1125 (E) ve 2013/239 (K)
+SUÇ : Bilişim suçu
+
+Gereği görüşülüp düşünüldü:
+
+Katılan şirkete ait mail adresine aynı gün içerisinde birden fazla giril- meye çalışılarak gizli verilere ulaşılmak istendiğinden bahisle açılan davada, katılan şir- ketin 28.06.2010 tarihli şikayeti üzerine mail adresine erişim sağlamak isteyen IP adresi ve abonesi tespit edilerek sanık F.. Ö..'e ait firmaya ulaşıldığı, 16.07.2010 tarihinde işyerinde bulunan bilgisayara el konulup katılan şirketin log kayıtları ile karşılaştırma yapılmak üzere incelendiğinde, sanığa ait bilgisayarın formatlanması nedeniyle sadece 28.06.2010 tarihi itibariyle log kayıtları bulunduğu, format öncesine dönüş yapılmasına kullandığı sistemin izin vermediği, katılan şirketin log kayıtları üzerinde gerek soruşturma gerek kovuşturma aşamalarında yapılan incelemelerde aynı IP numarasından 233 kez giriş yapılmak istendiği ancak başarılı olunamadığının tespit edildiği ve sanığın; "işi gereği bir çok firmayla çalıştığını, güvenlik sisteminin dışardan kendi sistemine girişlere izin verme- diğini, 25.06.2010 tarihinde gelen maillerin fazlalığından aşırı yüklenme nedeniyle siste- min kullanılamaz hale geldiği bu nedenle formatladıklarını, ancak kablosuz modem kullanıldığından hattına başkaları tarafından girilip kullanılmış olabileceğine" ilişkin savun- ması karşısında; sanığın belirtilen internet hattında ne özellikte modem kullanıldığı, kab- lolu veya kablosuz ve şifreli olup olmadığı, modemden başka kullanıcıların internete bağlanılıp bağlanılmadığı ve kendisinin başkalarına ait hesaplara girişinin olup olmadığının belirlenmesi açısından ilgili internet sağlayıcısından bilgi istenmesi, tüm deliller toplandığında gerektiğinde uzman bilirkişiden de görüş alınarak katılan şirkete ait mail adresine giriş yapmaya teşebbüs edip etmediği hususunda değerlendirme yapılıp sonucuna göre hukuki durumlarının takdir ve tayini gerekirken, eksik incelemeye dayanarak yazılı şekilde hüküm kurulması,
+Yasaya aykırı, C.Savcısının temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükümlerin bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi gereğince (BOZULMASINA), 17.09.2014 gününde oybirliğiyle karar verildi.
