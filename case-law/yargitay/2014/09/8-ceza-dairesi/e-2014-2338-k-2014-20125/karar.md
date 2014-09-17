@@ -1,0 +1,8 @@
+8. Ceza Dairesi 2014/2338 E. , 2014/20125 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hakkı olmayan yere tecavüz
+HÜKÜM : Beraat
+
+Gereği görüşülüp düşünüldü:
+Dava konusu meranın ... Beldesi ... mahallesinde bulunması karşısında zarar görme ihtimali bulunan ... Belediye Başkanlığına, gıyabi hükmün CMK.nun 34/2. madde ve fıkrasında belirtilen başvurulabilecek kanun yolu, süresi, mercii ve şekli de belirtilmek suretiyle yöntemine uygun olarak tebliği sağlanarak tebellüğ belgesi ve temyiz edilmesi halinde dilekçesi de eklenip ek tebliğname düzenlendikten sonra iadesi, temyiz etmemesi halinde ise müşteki Hazine vekili ile C.Savcısının temyizine hasren inceleme yapılmak üzere dosyanın geri gönderilmesi için Yargıtay C.Başsavcılığına (TEVDİİNE), 17.09.2014 gününde oybirliğiyle karar verildi.
