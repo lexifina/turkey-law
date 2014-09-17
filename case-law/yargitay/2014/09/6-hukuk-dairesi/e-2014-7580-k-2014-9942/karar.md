@@ -1,0 +1,10 @@
+(Kapatılan) 6. Hukuk Dairesi 2014/7580 E. , 2014/9942 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+DAVA TÜRÜ : İtirazın iptali ve menfi tespit
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı itirazın iptali ve menfi tespit davasına dair karar, asıl dava davalı-birleşen dava davacısı tarafından süresi içinde temyiz edilmiş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Asıl dava, 1776,08 TL toplam alacağın tahsili sitemi ile yapılan takibe vaki itirazın iptali, birleşen dava (2012/619 E.) 10.629,17 TL kira alacağının tahsili istemiyle yapılan takibe vaki itirazın iptali istemi, diğer birleşen dava (2013/146 E.) yapılan her iki icra takibi nedeniyle borçlu olmadığının tespiti istemine ilişkindir. Mahkemece kiraya veren tarafından açılan asıl davanın ve itirazın iptali istemiyle açılan birleşen davanın kısmen kabulüne, kiracı tarafından açılan menfi tespit davasının ise reddine karar verilmiş hüküm asıl dava davalısı - birleşen dava davacısı tarafından temyiz edilmiştir.
+1. Asıl davaya yönelik olarak; 6100 sayılı HMK.ya 6217 Sayılı Kanunla eklenen geçici 3.madde hükmü gözetilerek HUMK.nın 14.7.2004 tarih, 5219 sayılı kanunla değişik 427.maddesi ve Yargıtay Hukuk Genel Kurulu’nun 2.3.2005 tarih ve 9-82 esas ve 126 karar sayılı ilamı uyarınca temyiz konusu alacak hüküm tarihinde 1.820. -TL’nin altında bulunduğundan hükmün kesin olması nedeniyle temyiz isteminin reddine karar vermek gerekmiştir.
+2. Birleşen itirazın iptali davası ve Birleşen Menfi tespit davasına yönelik temyiz itirazlarına gelince; Dosya kapsamına, toplanan delillere, mevcut deliller mahkemece takdir edilerek karar verilmiş olmasına ve takdirde de bir isabetsizlik bulunmamasına göre yerinde görülmeyen temyiz itirazlarının reddi ile usul ve kanuna uygun olan hükmün ONANMASINA karar vermek gerekmiştir.
+SONUÇ: Yukarıda 1 nolu bentte açıklanan nedenlerle asıl davaya ilişkin temyiz isteminin hüküm kesin olması nedeniyle REDDİNE, 2 nolu bentte açıklanan nedenlerle birleşen davalar yönünden hükmün ONANMASINA, onanan kısım için aşağıda yazılı harcın temyiz edenden alınmasına 17.09.2014 tarihinde oybirliğiyle karar verildi.
