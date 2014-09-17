@@ -1,0 +1,12 @@
+12. Ceza Dairesi 2013/23657 E. , 2014/18021 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç :Taksirle Öldürme
+Hüküm :TCK'nın 85/1, 62/1, 51, 51/6-7-8, 53/6, 63. maddeleri gereğince mahkûmiyet
+
+Taksirle öldürme suçundan sanığın mahkûmiyetine ilişkin hüküm, sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Olay günü gece saat 19:30 sularında yağmurlu havada, aydınlatmanın bulunduğu meskun mahalde, bölünmemiş, 2 yönlü, 7,1 metre genişliğindeki yüzeyi ıslak, asfalt kaplama, eğimsiz düz yolda idaresindeki kamyonetle seyir halinde bulunan sanığın, banketin otlarla kaplı olması sebebiyle yol kenarında eşiyle birlikte yürüyen yaya öleni farketmeyerek çarpması şeklinde gelişen ve yayanın ölümüyle sonuçlanan olayda, mahkemece hükme esas alınan ve oluşa uygun görülen Adli Tıp Kurumu raporuna göre ölenle eşit derecede kusurlu olan sanık hakkında temel cezanın tayininde alt sınırdan uzaklaşılması gerektiğinin gözetilmemesi, aleyhe temyiz bulunmadığından bozma konusu yapılmamış; gerekçeli karar başlığında CMK’nın 232/2-c maddesi uyarınca suçun işlendiği zaman diliminin gösterilmemesi mahallinde tamamlanabilir eksiklik olarak kabul edilmiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafinin kusura ve eksik incelemeye ilişkin yerinde görülmeyen temyiz itirazlarının reddine, ancak;
+1- Yargıtay Ceza Genel Kurulu'nun 07/07/2009 tarih 2009/9-62-191 sayılı kararında da vurgulandığı üzere, taksirli suçlar açısından temel cezanın belirlenmesinde TCK'nın 61/1. maddesinin (g) bendinde yer alan "failin güttüğü amaç ve saik" gerekçesine dayanılamayacağının gözetilmemesi,
+2- Hapis cezası ertelenen sanık hakkında denetim süresi belirlenirken uygulama maddesinin gösterilmemesi sureti ile CMK'nın 232/6. maddesine aykırı davranılması,
+İsabetsiz olup, hükmün bu nedenle 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılamayı gerektirmeyen bu konuda, aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden hüküm fıkrasının 1. bendinde yer alan “sanığın amaç ve saiki” ibaresinin hükümden çıkarılmasına, hükmün 4. bendinin başına “TCK'nın 51/3. maddesi gereğince” ibaresinin eklenmesi suretiyle sair yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 17.09.2014 tarihinde oybirliğiyle karar verildi.
