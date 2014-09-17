@@ -1,0 +1,8 @@
+14. Ceza Dairesi 2014/5791 E. , 2014/10078 K.
+
+"İçtihat Metni"MAHKEMESİ :SulhCeza Mahkemesi
+SUÇ : Aralarında resmi evlenme olmaksızın evlenmenin dinsel törenini yaptırma/yapma
+HÜKÜM : Mahkûmiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Ulusal Yargı Ağı Bilişim Sistemi (UYAP) aracılığıyla temin edilen nüfus kaydından sanık ... ile davaya konu dini töreni yaptıran ... hükümden sonra 15.10.2012 tarihinde resmen evlendikleri ve 5237 sayılı TCK.nın 230/5. maddesinin 2. cümlesi gereğince de medeni nikah yapıldığında kamu davasının ve hükmedilen cezanın bütün sonuçlarıyla ortadan kalkacağı anlaşılmakla, 5320 sayılı Kanunun 8/1. maddesi gözetilmek suretiyle hükmün CMUK.nın 321. maddesi uyarınca BOZULMASINA, ancak bu hususta karar verilmesi yeniden yargılamayı gerektirmediğinden, sanık hakkında açılan kamu davasının aynı Kanunun 322 ve 5271 sayılı CMK.nın 223/8. maddeleri uyarınca DÜŞMESİNE, 17.09.2014 tarihinde oybirliğiyle karar verildi.
