@@ -1,0 +1,11 @@
+23. Hukuk Dairesi 2014/1523 E. , 2014/5683 K.
+
+"İçtihat Metni"MAHKEMESİ : Sivas 2. Asliye Hukuk Mahkemesi
+TARİHİ : 18/07/2013
+NUMARASI : 2010/581-2013/227
+
+-KARAR-
+Temyiz dilekçesinin verilme usulü HUMK'nın 434. maddesinde açıklanmış olup, buna göre harca tabi ise temyiz dilekçesinin temyiz defterine kayıt ettirilip, temyiz harcının yatırılmış olması gerekmektedir. Temyiz defterine kayıt ettirilip, harcı alınmayan temyiz dilekçeleri bakımından çözüm getiren 21.05.1985 gün ve 1984/5 Esas, 1985/1 Karar sayılı Yargıtay İçtihadı Birleştirme Kararında, harca tabi olmasına rağmen hesap edilip ilgilisinden alınmadan temyiz defterine kaydedilen temyiz dilekçeleri hakkında da HUMK`nın 434/3. maddesinde öngörülen eksik harç ödenmesi ile ilgili işlemin kıyasen uygulanması ve bu durumda temyiz isteminin, temyiz defterine kaydedildiği tarihte yapılmış sayılması gerektiği açıklanmıştır.
+Somut olayda, asıl dava arsa payı karşılığı inşaat sözleşmesinin feshi ve men'i müdahele, birleşen dava ise yine aynı arsa payı karşılığı inşaat sözleşmesine dayalı tapu iptal ve tescil istemine ilişkin olup, mahkemece asıl davanın kabulüne, birleşen davanın reddine karar verilmiştir. Asıl davada davalı-birleşen davada davacı vekili temyiz dilekçesinde her iki davaya ilişkin olarak temyiz itirazlarını ileri sürerek hem asıl dava hem de birleşen davada verilen hükmü temyiz ettiği halde, sadece asıl dava yönünden temyiz başvuru harcı ve nisbi temyiz harcı yatırmıştır. Oysa, 03.04.2012 tarihinde yürürlüğe giren Hukuk Muhakemeleri Kanunu Yönetmeliği'nin 48. maddesi uyarınca süresinde temyiz kaydı yapılmış ise de, asıl ve birleşen davada davacı tarafça ayrı ayrı temyiz başvuru ve temyiz harcının yatırılması gerekmektedir. Hükmü temyiz eden asıl davada davalı-birleşen davada davacı vekili tarafından birleşen dava yönünden temyiz başvuru ve maktu temyiz harcı yatırılmışsa buna ilişkin belgenin eklenmesi, yatırılmamışsa belirtilen harçları yatırması için anılan vekile HUMK'nın 434/3. maddesi uyarınca muhtıra çıkarılması, sonucuna göre gerektiğinde aynı hüküm uyarınca mahkemece bir karar verilmesi,
+İçin dosyanın yerel mahkemesine geri çevrilmesi gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, dosyanın yerel mahkemesine GERİ ÇEVRİLMESİNE, 17.09.2014 tarihinde oybirliğiyle karar verildi.
