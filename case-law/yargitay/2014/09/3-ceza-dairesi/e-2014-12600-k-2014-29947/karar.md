@@ -1,0 +1,10 @@
+3. Ceza Dairesi 2014/12600 E. , 2014/29947 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Ceza Mahkemesi
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü;
+Yerinde görülmeyen diğer itirazların reddine, Ancak;
+Sanığın adli diğer kaydında tekerüre esas alınan ...Asliye Ceza Mahkemesinin 07/07/2011 tarihli 2011/174 esas, 2011/68 karar sayılı hükmünde yaş küçüklüğü nedeniyle TCK'nin 31 maddesinin tatbik edilmiş olmasına göre, sanık hakkında bu ilamın TCK'nin 58/5 maddesine aykırı olarak tekerrüre esas alınması ,
+Bozmayı gerektirmiş sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK'nun 321. maddesi uyarınca isteme aykırı olarak BOZULMASINA, Ancak sanığın tekerrüre esas başka bir ilamı bulunduğu anlaşılmakla ve bu husus yeniden yargılamayı gerektirmediğinden CMUK’nın 322. maddesi gereğince, TCK 58. madde uyarınca tekerrüre esas alınan ...Asliye Ceza Mahkemesinin 07/07/2011 tarihli 2011/174 esas, 2011/68 karar sayılı ilamının hükümden çıkartılarak, “... Asliye Ceza Mahkemesinin 31/03/2010 tarihli 2009/289 esas, 2010/104 karar sayılı ilâmı ile silahla tehdit suçundan TCK’nun 106/2-a,62 maddeleri ile neticeten 1 yıl 8 ay hapis cezası ile cezalandırıldığı, 07/03/2012 tarihinde ilam infaz edildiğinden, 5237 sayılı TCK’nın 58. maddesine göre, sanık hakkında mükerrirlere özgü infaz rejiminin ve cezanın infazından sonra denetimli serbestlik tedbirinin UYGULANMASINA, CMUK'un 326/son maddesi uyarınca da, 5275 sayılı yasanın 108/2 maddesi uyarınca mükerrir olan sanık hakkında koşullu salıverme süresine eklenecek miktarın, tekerrüre esas alınamayan ... Asliye Ceza Mahkemesinin 07/07/2011 tarihli 2011/174 esas, 2011/68 karar sayılı kararındaki verilen ceza miktarının esas alınması suretiyle” ve diğer kısımların aynen bırakılması suretiyle usul ve yasaya uygun hükmün 5320 sayılı Yasanın 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK'nun 322. maddesi uyarınca DÜZELTİLEREK ONANMASINA,17.09.2014 gününde oybirliğiyle karar verildi.
