@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2014/2795 E. , 2014/15056 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Mühür bozma
+HÜKÜM : Beraat
+
+15.11.2012 tarihli mühür bozma tutanağına konu 09.08.2012 tarihli mühürleme işlemini gerçekleştiren katılan ...nin mühürleme tarihinden önce 01.01.2011 tarihinde özelleştirildiği, lisans sahibi özel şirket görevlileri tarafından konulan mührün kaldırılması eyleminde, 5237 sayılı TCK'nun 203. maddesinde düzenlenen “mühür bozma” suçunun unsurları oluşmayacağı anlaşıldığından, katılan vekilinin temyiz itirazlarının reddiyle, sonucu itibariyle doğru bulunan hükmün ONANMASINA, 17.09.2014 gününde oybirliğiyle karar verildi.
