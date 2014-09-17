@@ -1,0 +1,9 @@
+(Kapatılan) 6. Hukuk Dairesi 2013/17020 E. , 2014/9893 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+DAVA TÜRÜ : Alacak
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı alacak davasına dair karar, davacı ve davalı tarafından süresi içinde temyiz edilmiş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Dava, alacak istemine ilişkindir. Mahkemece mahkemenin yetkisizliğine karar verilmiş, hüküm davacı vekili ve davalı vekili tarafından ayrı ayrı vekalet ücretine yönelik temyiz edilmiştir.
+Dosya kapsamına, toplanan delillere, delillerin taktirinde bir isabetsizlik bulunmamasına göre hükmün esasına yönelik temyiz itirazları yerinde değildir.
+Ancak; 01.10.2011 tarihinde yürürlüğe girmiş olan 6100 sayılı Hukuk Muhakemeleri Kanunu’nun 331/2 maddesinde; “Görevsizlik, yetkisizlik veya gönderme kararından sonra davaya bir başka mahkemede devam edilmesi hâlinde, yargılama giderlerine o mahkeme hükmeder. Görevsizlik, yetkisizlik veya gönderme kararından sonra davaya bir başka mahkemede devam edilmemiş ise talep üzerine davanın açıldığı mahkeme dosya üzerinden bu durumu tespit ile davacıyı yargılama giderlerini ödemeye mahkûm eder.” düzenlemesi mevcut olup, mahkemece verilen yetkisizlik kararı uyarınca davaya yetkili ve görevli...Merkez Adliyesi Nöbetçi Sulh Hukuk Mahkemesinde devam edilecek olması nedeniyle vekalet ücretine hükmedilmesi doğru değilse de, bu yüzden hükmün bozularak yeniden yargılama yapılmasında yarar görülmediğinden, hüküm fıkrasından vekalet ücreti taktiri ile ilgili 3. kısmın kaldırılarak hükmün 6100 sayılı HMK.ya 6217 Sayılı Kanunla eklenen geçici 3.madde hükmü gözetilerek HUMK.nın 438. maddesi uyarınca düzeltilmesine ve bu düzeltilmiş şekli ile ONANMASINA ve aşağıda yazılı temyiz giderinin temyiz edenlerden ayrı ayrı alınmasına 17.09.2014 tarihinde oybirliğiyle karar verildi.
