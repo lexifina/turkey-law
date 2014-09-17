@@ -1,0 +1,32 @@
+22. Hukuk Dairesi 2014/17261 E. , 2014/24231 K.
+
+"İçtihat Metni"MAHKEMESİ : İzmir 10. İş Mahkemesi
+TARİHİ : 27/03/2014
+NUMARASI : 2013/614-2014/140
+
+Hüküm süresi içinde davacı avukatı tarafından temyiz edilmiş olmakla, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten sonra dosya incelendi, gereği konuşulup düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+Davacı işçi, iş sözleşmesinin geçerli sebep olmadan işverence feshedildiğini ileri sürerek feshin geçersizliğine ve işe iadesine karar verilmesini, işe başlatılmama halinde ödenmesi gereken tazminat ile boşta geçen süre ücret ve diğer haklarının belirlenmesini istemiştir.
+Davalı işveren, iş sözleşmesinin performans düşüklüğü sebebi ile geçerli olarak feshedildiğini belirterek davanın reddine karar verilmesini savunmuştur.
+Mahkemece feshin geçerli sebebe dayandığı gerekçesi ile davanın reddine karar verilmiştir.
+Kararı davacı temyiz etmiştir.
+Taraflar arasında iş sözleşmesinin feshinin geçerli sebebe dayanıp dayanmadığı uyuşmazlık konusu olup, normatif dayanak 4857 sayılı İş Kanunu’nun 18 ve devamı maddeleridir.
+4857 sayılı Kanunu’nun 18. maddesine göre otuz veya daha fazla işçi çalıştıran işyerlerinde en az altı aylık kıdemi olan işçinin belirsiz süreli iş sözleşmesini fesheden işveren, işçinin yeterliliğinden veya davranışlarından ya da işletmenin, işyerinin veya işin gereklerinden kaynaklanan geçerli bir sebebe dayanmak zorundadır.
+Performans, en basit tanımıyla verimliliğin ölçülmesidir. İşçinin iş sürecinde harcadığı ve işin üretimine kattığı emeğin kalitesi ve düzeyi, işçinin performansını oluşturur.
+Birim zamanda işçinin harcadığı emeğin sonucu olan üretimin düzeyi ise işçinin verimliliğini gösterir. Başka bir anlatımla performans, iş sürecinde yer alan emeğin bir boyutu, verimlilik ise birim zamanda harcanan emeğin sonucudur. Buna göre performansı yüksek olan işçinin verimlilik düzeyinin de yüksek olması beklenir.
+İşçinin performans ve verimlilik sonuçlarının geçerli bir sebebe dayanak olabilmesi için objektif ölçütlerin belirlenmesi zorunludur. Performans ve verimlilik standartları işyerine özgü olmalıdır. Objektiflik ölçütü o işyerinde aynı işi yapanların aynı kurallara bağlı olması şeklinde uygulanmalıdır. Performans ve verimlilik standartları gerçekçi ve makul olmalıdır. Performans ve verimlilik sonuçlarına dayalı geçerli bir nedenin varlığı için süreklilik gösteren düşük veya düşme eğilimli sonuçlar olmalıdır. Koşullara göre değişen, süreklilik göstermeyen sonuçlar geçerli sebep için yeterli kabul edilmeyebilir. Ayrıca performans ve verimliliğin yükseltilmesine dönük hedeflere ulaşılamaması tek başına geçerli sebep olmamalıdır. İşçinin kapasitesi yüksek hedefler için yeterli ise ancak işçi bu hedefler için gereken gayreti göstermiyorsa geçerli sebep söz konusu olabilir.
+Diğer taraftan, performans değerlendirilmesinde objektif olabilmek ve geçerli sebebi kabul edebilmek için, performans değerlendirme kriterleri önceden saptanmalı, işçiye tebliğ edilmeli, işin gerektirdiği bilgi, beceri, deneyim gibi yetkinlikler, işyerine uygun davranışlar ve çalışandan gerçekleştirmesi beklenen iş ve kişisel gelişim hedeflerinde bu kriterler esas alınmalıdır. Bir başka anlatımla, çalışanın niteliği, davranışları ve sonuçta ulaştığı hedef önemli olmaktadır. Bu kriterler çalışanın görev tanımına, verimine, işverenin kurumsal ilkelerine, uyulması gereken işyeri kurallarına uygun olarak objektif ve somut olarak ortaya konmalı ve buna yönelik performans değerlendirme formları hazırlanmalıdır. İşyerine özgü çalışanların performansının değerlendirileceği, Performans Değerlendirme Sistemi geliştirilmeli ve uygulanmalıdır.
+İşçinin, deneme süresi de belirli (ki bu en az altı ay olmalı) bekleme süresi içinde saptanan mesleki özelliklerine dayanarak, bu süreden sonra performans ve verim düşüklüğü sebebiyle iş sözleşmesi feshedilirse bu geçerli sebep olarak kabul edilemez. Yani bu süre içinde işçinin çalışma standartları ve mesleki özellikleri daha sonraki performans ve verimlilik ölçümü bakımından işverenin kabul ettiği sınırlar olarak dikkate alınır. Ancak bu sınırların altına düşülmesi ve bunun süreklilik göstermesi halinde geçerli neden doğabilir. İşveren, bu sınırların üstünde bir performans ve verimlilik beklentisinde haklı olduğunu ileri sürüyorsa, bu beklentiyi doğrulayacak eğitim ve iş koşullarının iyileştirilmesi gibi performans artırıcı olanakları sağladığını da ispatlamalıdır.
+Somut olayda, davalı işyerinde bölge satış sorumlusu olarak çalışan davacının iş sözleşmesinin 15.07.2013 tarihinde performansının düşük olduğu gerekçesiyle feshedilmiştir. Dosyadaki bilgi ve belgelere göre;davalı işyerinde objektif, önceden öngörülebilir bir şekilde belirlenmiş bir performans değerlendirme sisteminin bulunduğu davalı tarafından ispatlanamamıştır. Feshin geçerli sebebe dayandığının ispat yükü davalıda olup, davalı taraf davacının performans düşüklüğü gösterdiğini, bu düşüklüğün süreklilik arz ettiğini, davacının performansını geliştirmesi yönünde davacıya eğitim verildiğini ve davacının performansını artırmak için bir çaba harcamadığını yeterli ve inandırıcı delillerle ispatlayamamıştır. Bu durumda davanın kabulüne karar verilmesi gerekirken yazılı gerekçe ile reddi hatalı olup bozmayı gerektirmiştir.
+Belirtilen sebeplerle, 4857 sayılı Kanun'un 20. maddesinin 3. fıkrası uyarınca, hükmün bozulmak suretiyle ortadan kaldırılması ve aşağıdaki gibi karar verilmesi gerekmiştir.
+SONUÇ: Yukarıda belirtilen sebeplerle;
+1-Mahkemenin yukarıda tarih ve sayısı belirtilen kararının BOZULARAK ORTADAN KALDIRILMASINA,
+2-İşverence yapılan FESHİN GEÇERSİZLİĞİNE,
+3-Davacının kanuni sürede işe başvurmasına rağmen, işverenin süresi içinde işe başlatmaması halinde ödenmesi gereken tazminat miktarının işçinin beş aylık ücreti olarak belirlenmesine,
+4-Davacının işe iade için işverene süresi içinde başvurması halinde hak kazanılacak olan ve kararın kesinleşmesine kadar doğmuş bulunan en çok dört aylık ücret ve diğer haklarının davacıya ödenmesi gerektiğinin belirlenmesine,
+5-Harç peşin alındığından yeniden alınmasına yer olmadığına,
+6-Davacı vekille temsil edildiğinden, karar tarihinde yürürlükte olan tarifeye göre 1.500,00 TL vekâlet ücretinin davalıdan alınıp davacıya verilmesine,
+7-Davacı tarafından yapılan 301,35 TL yargılama giderinin davalıdan alınıp davacıya verilmesine, davalının yaptığı yargılama giderinin üzerinde bırakılmasına,
+8-Peşin alınan temyiz harcının istek halinde ilgiliye iadesine, kesin olarak 17.09.2014 tarihinde oybiriği ile karar verildi.
