@@ -1,0 +1,14 @@
+6. Hukuk Dairesi 2014/7972 E. , 2014/9895 K.
+
+"İçtihat Metni"
+MAHKEMESİ : Silivri Sulh Hukuk Mahkemesi
+TARİHİ : 11/12/2013
+NUMARASI : 2013/110-2013/904
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı kira bedelinin tespiti davasına dair karar, davalı tarafından süresi içinde temyiz edilmiş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Dava, kira parasının tespiti istemine ilişkin olup mahkemece davanın kısmen kabulüne karar verilmiş hüküm davalı vekili tarafından temyiz edilmiştir.
+Davacı vekili dilekçesinde; davacının 1/3 hisse oranında malik olduğu mecurun kira bedelinin yeni kira döneminden itibaren aylık 1.000 TL olarak tespitini istemiştir. Mahkemece davanın kısmen kabulü ile; aylık kira bedelinin 01/10/2012 tarihinden itibaren geçerli olmak üzere 500 TL olarak tespitine karar verilmiş, kararın taraf vekillerince temyiz edilmesi üzerine Yargıtay 3. Hukuk Dairesinin 14/11/2012 tarih ve 2012/18802 – 23535 EK sayılı ilamı ile bozulmuştur. Mahkemece yapılan yargılama sonunda bozma ilamına uyularak davanın kısmen kabulü ile dava 01/01/2011 tarihinden itibaren geçerli olmak üzere bir sonraki kira dönemine kadar kira bedelinin 500,00 TL olarak tespitine karar verilmiştir.
+Tarafların kira ilişkisinin başlangıcında her türlü etken dışında ve serbest iradeleri ile yaptıkları kira sözleşmesinde belirledikleri kira parasının aksi iddia edilip kanıtlanmadıkça dönemin olağan rayicine uygun olduğu kabul edilmelidir. Şartlar değişmediği ve özel gelişmelerin varlığı iddia ve ispat edilmedikçe kira sözleşmesinde olağan rayice uygun olarak kararlaştırılan kira parasına ilk yıl için sözleşmedeki artış şartı, takip eden iki yıl ise Üretici Fiyat Endeksindeki artışın uygulanması suretiyle bulunacak kira parasının o dönemin hak ve nesafet kurallarına uygun ve aşırı olmayan bir kira parası olduğu ilke olarak kabul edilmeli ve ona göre uygulama yapılmalıdır. Bundan sonra ise hak ve nesafet ilkeleri uygulanarak kira parası tespit edilmelidir.
+Somut olayda mahkemece davalının kiracılığının eskiye dayalı olup olmadığı araştırılarak kira ilişkisinin hangi tarihte başladığının tespiti ile davalının eski kiracılığı söz konusu ve kiracılık ilişkisi başlayalı üç yıl dolmuş ise hak ve nesafet uygulamasına göre, aksi halde endeks uygulaması suretiyle kira parasının tespitine karar verilmelidir. Mahkemece davalının kiracılığının hangi tarihte başladığı araştırılmadan yazılı şekilde karar verilmesi doğru değildir.
+Hüküm bu nedenle bozulmalıdır
+SONUÇ:Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulü ile 6100 sayılı HMK.ya 6217 Sayılı Kanunla eklenen geçici 3.madde hükmü gözetilerek HUMK.nın 428.maddesi uyarınca hükmün BOZULMASINA, istek halinde peşin alınan temyiz harcının temyiz edene iadesine, 17.09.2014 tarihinde oybirliğiyle karar verildi.
