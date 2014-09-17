@@ -1,0 +1,9 @@
+8. Ceza Dairesi 2014/17883 E. , 2014/19984 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgeyi bozma, yok etme veya gizleme
+HÜKÜM : Hükümlülük
+
+Gereği görüşülüp düşünüldü:
+Kazı kazan biletinin 320 sayılı Kanun Hükmünde Kararname ile düzenlendiği, ceza hükümlerinin ise kanunlaştığı tarihte yürürlüğe gireceğinin hükme bağlanması ve sözü edilen kanun hükmünde kararnamenin henüz kanunlaşmamış bulunması karşısında; kazı kazan kuponu satan sanığın, kuponları satışa çıkarmadan önce toplu iğne ile kazıyarak ikramiye çıkan kuponları kendisine almak ve ikramiye çıkmayan kuponların ise kazıdığı yerlerini aldatma niteliği bulunacak şekilde aynı renk suluboya ile boyadıktan sonra satışa arz etmekten ibaret eyleminin, piyango biletinde sahtecilik suçunu değil dolandırıcılık suçunu oluşturacağı, 5237 sayılı Türk Ceza Kanununun 7, 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri karşısında; sanığa yüklenen suçun yasa maddesinde öngörülen cezaların türü ve üst sınırı itibariyle tabi olduğu suç tarihinde yürürlükte bulunan ve lehe olan 765 sayılı TCK.nun 102/4 ve 104/2. maddelerinde belirlenen 7 yıl 6 aylık dava zamanaşımının suç tarihinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış ve sanığın temyiz itirazları bu nedenle yerinde görülmekle sair yönler incelenmeyen hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca (BOZULMASINA), ancak; yeniden yargılama yapılmasını gerektirmeyen bu hususta anılan yasanın 322. maddesinin verdiği yetkiye dayanılarak karar verilmesi mümkün olduğundan sanık hakkında açılan kamu davasının gerçekleşen dava zamanaşımı nedeniyle
+765 sayılı TCK.nun 102/4, 104/2 ve CMK.nun 223. maddeleri gözetilerek (DÜŞÜRÜLMESİNE), 17.09.2014 gününde oybirliğiyle karar verildi.
