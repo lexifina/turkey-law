@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2014/6490 E. , 2014/8720 K.
+
+"İçtihat Metni"Dolandırıcılık ve sahtecilik suçlarından sanık ...'ın yapılan yargılanması sırasında; ... 18. Ağır Ceza Mahkemesiyle ... 16. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve ... 16. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 18. Ağır Ceza Mahkemesinin 21/11/2012 gün ve 2012/488 E. 2012/353 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 18/09/2014 tarihinde oybirliğiyle karar verildi.
