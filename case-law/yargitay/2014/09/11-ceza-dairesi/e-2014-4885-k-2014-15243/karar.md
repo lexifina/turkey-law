@@ -1,0 +1,12 @@
+11. Ceza Dairesi 2014/4885 E. , 2014/15243 K.
+
+"İçtihat Metni"Tebliğname No : 11 - 2012/307398
+MAHKEMESİ : Mersin 6. Asliye Ceza Mahkemesi
+TARİHİ : 10/10/2012
+NUMARASI : 2012/764 (E) ve 2012/1042 (K)
+SUÇ : Mühür bozma
+
+Başbakanlık Özelleştirme İdaresi Başkanlığınca Dairemize gönderilen 12.11.2013 tarih ve 29415146-2525 sayılı cevabi yazıdan, suça konu mühürleme tutanağını düzenleyen T.. A..'nin suç tarihinden sonra özelleştirildiği anlaşıldığından, tebliğnamedeki bozma düşüncesine iştirak edilmemiştir.
+Yapılan duruşmaya toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma ve kovuşturma neticelerine uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre sanığın yerinde görülmeyen sair temyiz itirazlarının reddine; ancak:
+5271 sayılı CMK'nun 5728 sayılı Yasa ile değişik 231/5. maddesi uyarınca 2 yıl veya daha az süreli hapis veya adli para cezasına ilişkin mahkumiyet hükmünün açıklanmasının geri bırakılmasına karar verilebilmesi için, sanığın daha önce kasıtlı bir suçtan mahkum olmamış bulunması, mahkemece sanığın kişilik özellikleri ile duruşmadaki tutum ve davranışları gözönünde bulundurularak yeniden suç işlemeyeceği hususunda kanaate varılması ve suçun işlenmesiyle mağdurun veya kamunun uğradığı zararın aynen iade, suçtan önceki hale getirme veya tazmin suretiyle tamamen giderilmesi gerekmektedir. İncelenen dosyada yüklenen "mühür bozma" suçu neticesinde meydana gelen somut bir zarar bulunmadığı gibi sanığın adli sicil kaydında yer alan hükmün açıklanmasının geri bırakılmasına dair ilamın, 5271 sayılı CMK'nun 231/6-a maddesi kapsamında kasıtlı suçtan mahkumiyet olarak değerlendirilemeyeceği ve hükmün açıklanmasının geri bırakılmasına engel teşkil etmeyeceği de gözetilerek, yargılama süresince gösterdiği pişmanlık dolayısıyla tekrar suç işlemeyeceği konusunda olumlu kanaat gerekçesiyle cezası ertelenen sanığın hukuksal durumunun belirtilen yasal ölçütlere göre değerlendirilmesi yerine "hapis cezasının" ertelenmiş ve daha önce hükmün açıklanmasının geri bırakılması hükümlerinin uygulanmış olması şeklindeki yasal ve yeterli olmayan gerekçelerle hakkında hükmün açıklanmasının geri bırakılmasına yer olmadığına karar verilmesi,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nun 321. maddesi uyarınca BOZULMASINA, 18.09.2014 gününde oybirliği ile karar verildi.
