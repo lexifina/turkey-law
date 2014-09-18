@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2014/14645 E. , 2014/17761 K.
+
+"İçtihat Metni"... ile SGK Başkanlığı adına Av. ... arasındaki dava hakkında ... 5. İş Mahkemesi’nden verilen 15.05.2012 gün ve 390/137 sayılı hükmün, Dairemizin 01.10.2012 tarih ve 2012/16090-2012/16713 sayılı ilamı ile onanmasına karar verilmiştir. Davacı vekilince bu kez Dairemizin anılan kararının düzeltilmesi istenilmiş olmakla dosya incelendi, gereği konuşulup düşünüldü.
+5521 sayılı İş Mahkemeleri Kanununun 8. maddesinde, iş mahkemelerinden verilen hükümlerin Yargıtay tarafından incelenip karara bağlanmasından sonra bu kararlara karşı karar düzeltme yoluna başvurulamayacağı öngörülmüş olup mahkeme hükmünde yazılı 01.03.1977 tarihinin, Dairemizin ilamında 01.03.1997 olarak belirtilmesinin, hükmün yerine getirilmesi aşamasında değerlendirilebilecek, sonuca etkisiz maddi yanılgı niteliğinde olduğu belirgin bulunmakla karar düzeltme istemi niteliğini taşıyan başvurunun reddi gerekmektedir.
+S O N U Ç : Yukarıda açıklanan nedenle Dairemizin 01.10.2012 gün ve 16090/16713 sayılı onama ilâmının düzeltilmesi isteminin REDDİNE, 18.09.2014 gününde oybirliğiyle karar verildi.
