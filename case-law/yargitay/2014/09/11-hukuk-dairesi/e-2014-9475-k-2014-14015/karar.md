@@ -1,0 +1,6 @@
+11. Hukuk Dairesi 2014/9475 E. , 2014/14015 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen davada verilen 12.06.2012 gün ve 2008/193-2012/109 sayılı kararı onayan Daire’nin 24.02.2014 gün ve 2012/18892-2014/3464 sayılı kararı aleyhinde davalı ... vekili tarafından karar düzeltilmesi isteğinde bulunulmuş olmakla, tüm belgeler okunup, incelendikten sonra gereği görüşülüp düşünüldü:
+Hukuk Usulü Muhakemeleri Kanunu'nun 5219 sayılı Kanun ile değişik 440/III-1. Maddesi uyarınca 01.01.2014 tarihinden sonra karar düzeltme sınırı 11.540 TL’ye yükseltilmiştir. 24.02.2014 tarihinde temyiz incelemesi yapılan davada davacı toplam 10.000 TL manevi ve 11.250.TL maddi tazminat talep etmiş, mahkemece, davanın kısmen kabulü ile 623.25 TL telif tazminatı ve 5.000 TL manevi tazminata karar verilmiştir. Dairemizce anılan karar onanmıştır. Karar düzeltme istemine konu miktar 11.540 TL’nin altında olduğundan davalı ... vekilinin karar düzeltme dilekçesinin miktar yönünden reddi gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle davalı ... vekilinin karar düzeltme dilekçesinin REDDİNE, ödediği karar düzeltme peşin harcın isteği halinde karar düzeltme isteyen davalı ...'e iadesine, 18.09.2014 tarihinde oybirliğiyle karar verildi.
