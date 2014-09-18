@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2014/6489 E. , 2014/8718 K.
+
+"İçtihat Metni"Parada sahtecilik suçundan sanık ...'un yapılan yargılanması sırasında; ... 4. Ağır Ceza Mahkemesiyle ... 26. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve ... 26. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 4. Ağır Ceza Mahkemesinin 10/11/2013 gün ve 2013/455 E. 2013/402 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 18/09/2014 tarihinde oybirliğiyle karar verildi.
