@@ -1,0 +1,11 @@
+20. Hukuk Dairesi 2014/6692 E. , 2014/7784 K.
+
+"İçtihat Metni"
+Taraflarrasın daki avadanolayı erelahkeme ceerilenük ümavalılard nesutıveece pıvar fındanem yizdilmekle,osyancelendiereğiüşünüldü:
+
+K
+
+Temyizncelemesiapılabilmesiçin;
+Davaonusuaşınmazaomşulan400,401,402,403,405,399e398arselayılıaşınmazlaraitapuayıtlarıleuaşınmazlarçinrmandaresiarafındançılmışiravaluplmadığıraştırılarakavalıseavaosyalarınınbuosyadaeralması,
+Ayrıca,avaosyasının100ayılıanununeçici.addesitfıyla.U.M.K.'nun33/3.addesieukukuhakemelerianunuönetmeliğineygunlarakariheşlemırasınaöreüzenlenip,iziusulasınaağlandıktanonraönderilmesierekmektedir.
+SONUÇ:eğinilenksiklikleriderilmekzere,osyanınerelahkemeyeönderilmesine8/09/2014ünüyirliğileararerildi.
