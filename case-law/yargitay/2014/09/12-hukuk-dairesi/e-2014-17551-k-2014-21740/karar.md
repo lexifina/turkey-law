@@ -1,0 +1,13 @@
+12. Hukuk Dairesi 2014/17551 E. , 2014/21740 K.
+
+"İçtihat Metni"MAHKEMESİ : Edirne İcra Hukuk Mahkemesi
+TARİHİ : 01/04/2014
+NUMARASI : 2014/95-2014/143
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki alacaklı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+Genel haciz yolu ile ilamsız takipte borçlu belediye vekili, icra mahkemesindeki şikayetinde, 02.12.2013 tarihinde ödeme emrini tebliğ aldıktan sonra E.. B.. Mali Hizmetler Müdürlüğü’nün 2778 Sayılı borca itiraza ilişkin dilekçesinin 04.12.2013 günü zimmet defteri ile icra müdürlüğüne teslim edildiğini, buna rağmen icra müdürlüğünce itiraz süresinde kabul edilmeyerek belediyenin banka hesaplarına haciz konulduğunu ileri sürerek itirazlarının süresinde sayılmasını ve hacizlerin kaldırılmasını istemiş; mahkemece, zimmet defterinde icra müdürlüğünün imzasının bulunduğu, itirazın süresinde olduğu, evrak teslim alındığında dilekçe üzerine havale yapılmadığı gerekçesi ile şikayetin kabulüne karar verilmiştir.
+İİK.nun 8. maddesinde"İcra ve iflas daireleri yaptıkları muamelelerle kendilerine vaki talep ve beyanlar hakkında bir tutanak yaparlar. Sözlü itirazlar ile talep ve beyanların altları ilgililer ve icra memuru veya muavini veya katibi tarafından imzalanır. İcra ve iflas dairelerince verilen kararlar gerekçeli olarak tutanaklara yazılır. İlgililer bu tutanakları görebilir ve bunların örneğini alabilir. İcra ve iflas dairelerinin tutanakları, hilafı sabit oluncaya kadar muteberdir." hükmüne yer verilmiştir.
+İcra müdürlüğüne yapılan işlemlerde aslolan icra müdürlüğü kayıtları olup, yukarıdaki yasa hükmü uyarınca bu kayıtlar, aksi sabit oluncaya kadar geçerlidir.
+Somut olayda, borçlu belediyeye ait itiraz dilekçesi üzerinde yer alan havale tarihi 11.12.2013 olup bu dilekçenin icra tutanağına geçirildiği tarih ise 25.02.2014 tarihidir. Sözü edilen her iki tarih itibarı ile de borçlunun itirazı, İİK’nun 62. Maddesinde öngörülen yasal 7 günlük sürede değildir.
+O halde mahkemece; yukarıda açıklanan nedenlerle şikayetin reddine karar verilmesi gerekirken takipte taraf olan belediyeye ait kayıtlar uyuşmazlığın çözümünde esas alınarak yazılı şekilde hüküm tesisi isabetsizdir.
+SONUÇ : Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 18.09.2014 gününde oybirliğiyle karar verildi.
