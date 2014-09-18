@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2013/23887 E. , 2014/18175 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm : TCK’nın 85/1, 62, 51.maddeleri uyarınca mahkumiyet, erteleme
+
+Taksirle öldürme suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii ve katılanlar vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanıklar müdafinin ve katılan vekilinin bir nedene dayanmayan temyiz itirazlarının reddine, ancak;
+1-1 yıl 8 ay hapis cezasına mahkum edilen ve bu cezası ertelenen sanık hakkında TCK'nın 51/3. maddesi uyarınca en az ceza süresi kadar denetim süresi belirlenmesi gerektiğinin gözetilmemesi,
+2- TCK'nın 51/6. madde ve fıkrası gereğince denetim süresi içinde sanığa rehberlik edecek uzman bir kişi görevlendirilip görevlendirilmeyeceği hususu ile ertelemeye dair TCK'nın 51. maddesinin 7. ve 8. fıkralarındaki ihtar ve açıklamalara hüküm fıkrasında yer verilmemesi,
+Kanuna aykırı olup, hükmün bu nedenlerle 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca isteme uygun olarak BOZULMASINA, ancak yeniden yargılamayı gerektirmeyen bu konuda, aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden hükmün 3 nolu bendinden sonra gelmek üzere hükme “Hapis cezası ertelenen sanık Celalettin Erkal hakkında TCK'nın 51/3. maddesi gereğince 1 yıl 8 ay denetim süresi belirlenmesine, sanığın kişiliği ve sosyal durumu gözetilerek denetim süresinin herhangi bir yükümlülük belirlenmeden ve uzman kişi görevlendirilmeden geçirilmesine, sanığın denetim süresi içinde kasıtlı bir suç işlemesi veya kendisine yüklenen yükümlülüklere, hakimin uyarısına rağmen uymamakta ısrar etmesi halinde ertelenen cezasının kısmen veya tamamen infaz kurumunda çektirileceğinin sanığa ihtarına, denetim süresi iyi halli olarak geçirildiği takdirde cezanın infaz edilmiş sayılmasına” ibaresinin yazılması suretiyle sair yönleri usul ve kanuna uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 18.09.2014 tarihinde oybirliğiyle karar verildi.
