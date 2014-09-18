@@ -1,0 +1,5 @@
+17. Hukuk Dairesi 2014/4961 E. , 2014/11959 K.
+
+"İçtihat Metni"Davacı 3.kişi ... Asfalt Maden İnş. Nakl. San. ve TAŞ ile davalı alacaklı ... İnş. ve Tic Ltd. Şti ve davalı borçlu ...İnş. Tur. TAŞ aralarındaki dava hakkında... 5. İcra Hukuk Mahkemesinden verilen 27.12.2011 gün ve 2011/680-1257 sayılı hükmün Dairenin 05.11.2013 gün ve 2013/14280-15106 sayılı kararı ile düzeltilerek onanmasına karar verilmiş olup, süresi içinde davalı alacaklı ile davacı 3.kişi tarafından kararın düzeltilmesi istenilmekle, dosya incelendi, gereği düşünüldü:
+- K A R A R -
+Dosya içeriğine, Yargıtay ilamında benimsenen gerektirici sebeplere göre davacı üçüncü kişi vekilinin ve davalı alacaklı vekilinin 6100 sayılı HMK'nun geçici 3.maddesi 2. fıkrası delaletiyle 1086 sayılı HUMK'nun 440.maddesinde sayılan nedenlerden hiçbirisine uygun olmayan karar düzeltme isteklerinin REDDİNE, aynı Yasanın 442. maddesi uyarınca 228,00 TL para cezasının davacı 3.kişi ve davalı alacaklıdan alınarak Hazineye gelir kaydettirilmesine ve aşağıda dökümü yazılı 52,40 TL peşin harcın karar düzeltme harcına mahsubuna, 18.09.2014 tarihinde oybirliğiyle karar verildi.
