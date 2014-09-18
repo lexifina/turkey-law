@@ -1,0 +1,15 @@
+10. Hukuk Dairesi 2014/14098 E. , 2014/17886 K.
+
+"İçtihat Metni"Mahkemesi :İş Mahkemesi
+
+Dava, rücuan tazminat istemine ilişkindir.
+Mahkemece, ilamında belirtildiği şekilde davanın kısmen kabulüne karar verilmiştir.
+Hükmün, davacı Kurum vekili ile davalılar ... ve ... vekilleri tarafından temyiz edilmesi üzerine, temyiz isteklerinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kâğıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+1- Dosyadaki yazılara, toplanan delillere ve hükmün dayandığı gerektirici sebeplere göre, davalılar vekillerinin tüm, davacı Kurum vekilinin sair temyiz itirazlarının reddi gerekir.
+2- 30.04.2002 tarihinde meydana gelen iş kazası sonucunda sürekli iş göremezlik durumuna giren sigortalıya bağlanan gelirler ile yapılan harcama ve ödemelerden oluşan sosyal sigorta yardımlarının rücuan tahsiline ilişkin davada; davalılardan işveren ... ile işveren vekili ...'nın davaya konu rücu alacağından hem 506 sayılı Kanunun 10 hem de 26/1'inci maddeleri kapsamında, davalılardan ...'in ise anılan Kanunun 26/2'inci maddesi kapsamında sorumlu oldukları anlaşıldığı halde; istem ve kanun gereği olan teselsül hükümlerinin gözardı edilmesi sonucu, yazılı şekilde hüküm kurulması; usul ve yasaya aykırı olup bozma nedenidir
+Ne var ki; bu hususun düzeltilmesi yeniden yargılama yapılmasını gerektirmediğinden hüküm bozulmamalı, 6217 sayılı Kanunun 30'uncu maddesi ile 6100 sayılı Hukuk Muhakemeleri Kanunu'na eklenen Geçici 3'üncü madde atfıyla uygulanmakta olan 1086 sayılı Hukuk Muhakemeleri Kanununun 438'inci maddesi gereğince düzeltilerek onanmalıdır.
+SONUÇ: Hüküm fıkrasını birinci bendi tümüyle silinerek yerine;
+1- Davanın KISMEN KABULÜ ile 54.049,16 TL. ilk peşin sermaye değerli gelirin 31.05.2005 tahsis onay tarihinden itibaren işleyecek yasal faizi ile; 5.567,84 TL. geçici iş göremezlik ödeneği ve 4.210,05 TL. tedavi giderinin tediye ve sarf tarihlerinden yasal faizi ile birlikte davalılardan müştereken ve müteselsilen tahsili ile davacı Kuruma verilmesine; 6.756,18 TL.ilk peşin sermaye değerli gelirin 31.05.2005 tahsis onay tarihinden itibaren işleyecek yasal faizi ile; 695,98 TL. geçici iş göremezlik ödeneği ve 526,25 TL. tedavi giderinin tediye ve sarf tarihlerinden yasal faizi ile birlikte davalılar ... ve ...'dan müştereken ve müteselsilen tahsili ile davacı Kuruma verilmesine;” bendinin yazılmasına;
+Hüküm fıkrasının üçüncü bendinde yer alan “1.041,41” rakamı silinerek yerine “4.360,02” rakamının; aynı bentte yer alan “3.644,93” rakamı silinerek yerine “545,00” rakamının yazılmasına;
+Hüküm fıkrasının dördüncü bendinde yer alan “1.829,44” rakamı silinerek yerine”6.660,97” rakamının; aynı bentte yer alan “6.017,00” rakamı silinerek yerine “957,40” rakamının yazılmasına;
+Hüküm fıkrasının altıncı bendinde yer alan “235,68” rakamı silinerek yerine “980,26” rakamının; aynı bentte yer alan “824,88” rakamı silinerek yerine “122,53” rakamının yazılmasına ve hükmün bu şekliyle DÜZELTİLEREK ONANMASINA, aşağıda yazılı temyiz harcının davalılardan ... ve ...'dan alınmasına, 18.09.2014 gününde oybirliği ile karar verildi.
