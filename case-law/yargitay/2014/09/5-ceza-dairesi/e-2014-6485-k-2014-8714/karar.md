@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2014/6485 E. , 2014/8714 K.
+
+"İçtihat Metni"Kişiyi hürriyetinden yoksun kılma suçundan sanık ...'nın yapılan yargılanması sırasında; ... 5. Ağır Ceza Mahkemesiyle ... 5. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve ... 5. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 5. Ağır Ceza Mahkemesinin 30/01/2014 gün ve 2014/20 E. 2014/20 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 18/09/2014 tarihinde oybirliğiyle karar verildi.
