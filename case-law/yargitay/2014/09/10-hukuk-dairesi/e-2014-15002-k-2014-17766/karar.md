@@ -1,0 +1,4 @@
+10. Hukuk Dairesi 2014/15002 E. , 2014/17766 K.
+
+"İçtihat Metni"... adına Av. ... ile 1-) Sosyal Güvenlik Kurumu Başkanlığı adına Av. ... 2-)... Spor Etkinlikleri ve İşletmeciliği Ticaret A.Ş. adına Av. ... arasında İstanbul 8. İş Mahkemesi’nde görülen hizmet tespiti davasının yapılan yargılaması sonunda verilen 31.10.2013 gün ve 2011/183-2013/905 sayılı kararın davalı Kurum vekilince temyiz edildiği Dosya Gönderme Formu’nda belirtilerek dosya Dairemize gönderilmiş ise de yapılan inceleme ve araştırmada anılan temyiz dilekçesinin farklı davada verilen karara yönelik olduğu ve yanlışlıkla işbu dosyaya sunulduğu anlaşılmıştır.
+S O N U Ç : Taraflarca temyiz başvurusu ve dolayısıyla Dairemizce yapılacak herhangi bir işlem bulunmadığından dava dosyasının mahkemesine GERİ GÖNDERİLMESİNE, 18.09.2014 gününde oybirliğiyle karar verildi.
