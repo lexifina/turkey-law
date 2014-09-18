@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2014/7676 E. , 2014/8698 K.
+
+"İçtihat Metni"Görevi yaptırmamak için direnme, 2911 sayılı Yasaya muhalefet, nitelikli hırsızlık, mala zarar verme suçlarından sanıklar ... ve ...'ın yapılan yargılanmaları sırasında; ... 4. Ağır Ceza Mahkemesiyle ... 7. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve ... 4. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 7. Asliye Ceza Mahkemesinin 27/02/2014 gün ve 2013/752 E. 2014/126 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 18/09/2014 tarihinde oybirliğiyle karar verildi.
