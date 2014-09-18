@@ -1,0 +1,6 @@
+(Kapatılan) 7. Hukuk Dairesi 2014/14887 E. , 2014/17435 K.
+
+"İçtihat Metni"Mahkemesi :İş Mahkemesi
+Dava Türü : Alacak
+
+Davalı Üniversite ile davacının çalıştığı şirketler arasında imzalanan hizmet alım sözleşmeleri ve ilgili evrak, davacının davalı Üniversitede çalıştığı dönemi kapsayan tüm işe giriş bildirgeleri ile davacının davalı Üniversitede çalıştığı tüm süre boyunca fiilen yaptığı işleri gösteren tüm işveren belgelerinin (davalı tarafça davacı ile ilgili resen tutulan kayıtlara dair evraklar, davacının yaptığı işle ilgili oluşturduğu ya da imzasını içeren belgeler yine işveren tarafından tutulan davacının adının da yer aldığı işe giriş çıkış kayıtları, imza föyleri vb.) eklenerek gönderilmesi amacıyla dosyanın GERİ ÇEVRİLMESİNE, 11/09/2014 tarihinde oybirliğiyle karar verildi.
