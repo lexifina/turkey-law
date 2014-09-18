@@ -1,0 +1,9 @@
+(Kapatılan) 18. Hukuk Dairesi 2014/6940 E. , 2014/12859 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Dava dilekçesinde, apartman giderine vaki itirazın iptali ile %40 icra inkar tazminatı istenilmiştir. Mahkemece davanın kabulüne karar verilmiş, hüküm davalı vekili tarafından temyiz edilmiştir.
+
+Temyiz isteminin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup, gereği düşünüldü.
+Temyize konu miktar karar tarihi itibarıyla 1.820,00 TL.sını geçmemektedir.
+HUMK.nun 5219 Sayılı Yasa ile değişik 427. maddesinin ikinci fıkrası uyarınca miktar veya değeri 1.820,00 TL.yi geçmeyen kararlar kesin olduğundan miktar yönünden temyiz dilekçesinin REDDİNE, temyiz peşin harcının istek halinde temyiz edene iadesine, 18.09.2014 gününde oybirliğiyle karar verildi.
