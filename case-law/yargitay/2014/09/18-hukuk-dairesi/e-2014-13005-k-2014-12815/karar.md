@@ -1,0 +1,10 @@
+(Kapatılan) 18. Hukuk Dairesi 2014/13005 E. , 2014/12815 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Dava dilekçesinde, Kamulaştırma Yasasının 4650 Sayılı Yasayla değişik hükümleri uyarınca, kamulaştırma bedelinin tespiti ve taşınmaz malın idare adına tescili istenilmiştir. Mahkemece davanın kabulüne karar verilmiş, hüküm davacı ile davalı ... vekilleri tarafından temyiz edilmiştir.
+Y A R G I T A Y K A R A R I
+Geri çevirme kararının gereği tam olarak yerine getirilmeden dosyanın gönderildiği anlaşılmaktadır.
+Şöyle ki;
+19.12.2013 tarihli geri çevirme kararında dahili davalılar ... ve ...'ya Tebligat Yasası'nın 21/1. maddesine göre yapılan tebligatların usulsüz olduğu belirtilerek adı geçenlere usulüne uygun tebligat yapılması gereği belirtilmiş olup, mahkemece geri çevirme kararı sonrası doğrudan Tebligat Yasasının 35. maddesine göre tebligat yapılmıştır.
+Tebligat Kanunu'nun 35/2. maddesi “Adresini değiştiren kimse yenisini bildirmediği ve adres kayıt sisteminde yerleşim yeri adresi de tespit edilemediği takdirde, tebliğ olunacak evrakın bir nüshası eski adrese ait binanın kapısına asılır ve asılma tarihi tebliğ tarihi sayılır.” hükümlerini içermektedir. Açıklanan yasa hükmüne göre, adres kayıt sisteminde adresleri tespit edilebilen taraflara Tebligat Kanunu 35. maddesine göre tebligat yapılması yerinde değildir. Dahili davalılardan ...'a gerekçeli karar ile temyiz dilekçesi diğer dahili davalı ...'ya ise temyiz dilekçesi Tebligat Yasasının 35. maddesine göre tebliğ edilmiş olup, tebligatlar 6099 Sayılı Yasanın yürürlüğe girmesinden sonra yapılmış olması nedeni ile usulsüzdür. Dahili davalı ...'a gerekçeli karar ile temyiz dilekçesinin, ...'ya ise temyiz dilekçesinin, adı geçenlerin kimlik bilgilerine göre adres kayıt sistemindeki son adresleri tespit edilerek, tespit edilen adreslerine tebliğ edilmesi ve temyiz süresinin beklenilmesi, tebligatların geçerliliğinin mahkeme hakimince bizzat denetlenmesinden sonra temyiz incelemesi yapılmak üzere iadesi için dosyanın mahkemesine yeniden GERİ ÇEVRİLMESİNE, 18.09.2014 gününde oybirliğiyle karar verildi.
