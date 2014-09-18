@@ -1,0 +1,9 @@
+16. Hukuk Dairesi 2014/8808 E. , 2014/10159 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Yargıtay bozma ilamında özetle; “Mahkemece sağlıklı bir sonuca varılabilmesi için öncelikle davacı ...nin tapu kayıtları varsa uygulanması, tapu kayıtları taşınmazı kapsamıyorsa dava konusu taşınmaz hakkında toprak komisyonunca ne gibi işlem yapıldığının ve ne olarak bırakıldığının belirlenmesi, dava konusu taşınmazın geçmişte ne durumda bulunduğu, kime ait olduğu, kimden nasıl intikal ettiği yerel bilirkişi ve tanıklardan sorulup saptanması, taşınmazın geleneksel mera olup olmadığının araştırılması, teknik bilirkişiye tapu kaydı, belirtmelik tutanağı varsa mera tahsis haritası ve dava dosyası kapsamını belirtir ve keşfi takibe imkan veren kroki düzenlettirilmesi, ziraat bilirkişisinden taşınmazın toprak yapısı, eğimi, niteliği, mera vasfında olup olmadığı hususunda gerekçeli rapor alınması ve bundan sonra toplanan ve toplanacak tüm deliller birlikte değerlendirilerek sonucuna uygun bir karar verilmesi” gereğine değinilmiştir. Mahkemece bozma ilamına uyularak yapılan yargılama sonunda davanın reddine, 112 ada 1 parsel sayılı taşınmazın tespit gibi tapuya tesciline karar verilmiş; hüküm, davalı ... vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, mahkemece hükmüne uyulan bozma kararında açıklandığı gibi işlem yapılıp sonucuna göre hüküm verilmiş olmasına, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde bulunmayan temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, ... harçtan muaf olduğundan harç alınmasına yer olmadığına, 18.09.2014 gününde oybirliği ile karar verildi.
