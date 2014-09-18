@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2014/16471 E. , 2014/17763 K.
+
+"İçtihat Metni"Davacılar 1-) ... 2-) ... adlarına Av. ... ile davalılar 1-) ... Başkanlığı adına Av. ... 2-) ... Turizm Spor Bilgisayar Müzik Yapım Fotoğraf ve Dijital Kopyalama Ltd. Şti. arasındaki dava hakkında ... İş Mahkemesi’nden verilen 02.05.2013 gün ve 2011/442-2013/578 sayılı hükmün, Dairemizin 17.02.2014 tarih ve 19808/2842 sayılı ilamı ile onanmasına karar verilmiştir. Davacılar vekilince bu kez Dairemizin anılan kararının düzeltilmesi istenilmiş olmakla dosya incelendi, gereği konuşulup düşünüldü.
+5521 sayılı İş Mahkemeleri Kanununun 8. maddesinin son fıkrasında, iş mahkemelerinden verilen hükümlerin Yargıtay tarafından incelenip karara bağlanmasından sonra bu kararlara karşı karar düzeltme yoluna başvurulamayacağı öngörülmüş olup özellikle ilamda herhangi bir maddi hata da bulunmadığından davacılar vekilinin karar düzeltme istemi niteliğini taşıyan başvurusunun reddi gerekmektedir.
+S O N U Ç : Yukarıda açıklanan nedenle karar düzeltme isteminin REDDİNE, 18.09.2014 gününde oybirliğiyle karar verildi.
