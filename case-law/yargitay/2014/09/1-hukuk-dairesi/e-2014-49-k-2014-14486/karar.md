@@ -1,0 +1,19 @@
+1. Hukuk Dairesi 2014/49 E. , 2014/14486 K.
+
+"İçtihat Metni"MAHKEMESİ : İZNİK ASLİYE HUKUK MAHKEMESİ
+TARİHİ : 26/05/2011
+NUMARASI : 2011/110-2011/163
+
+Taraflar arasında görülen tapu iptali ve tescil davası sonunda, yerel mahkemece davanın reddine ilişkin olarak verilen karar davacılar vekili tarafından yasal süre içerisinde temyiz edilmiş olmakla dosya incelendi, Tetkik Hakimi raporu okundu, açıklamaları dinlendi, gereği görüşülüp düşünüldü;
+
+-KARAR-
+
+Dava; ehliyetsizlik ve muris muvazaası hukuksal nedenlerine dayalı tapu iptali ve tescil isteğine ilişkindir.
+Mahkemece, davanın reddine karar verilmiştir.
+Dosya içeriği ve toplanan delillerden; davacıların miras bırakanı M. G.’un, 01/02/2005 tarihinde vekil tayin ettiği dava dışı oğlu R.’dan olma torunu G. tarafından, anılan vekaletnameye istinaden murisin kayden maliki olduğu .. parsel sayılı taşınmazının 11.04.2008 tarihinde ve satış suretiyle davalıya temlik edildiği anlaşılmaktadır.
+Davacılar; mirasbırakanın akıl sağlığının yerinde olmadığı iddiasıyla açtıkları vasi tayini davası sırasında öldüğünü, davalıya yapılan temliki işlemin diğer mirasçılardan mal kaçırma amaçlı ve muvazaalı olduğunu ileri sürerek; tapu iptali ile tüm mirasçılar adına tescil isteğinde bulunmuşlardır.
+Bilindiği üzere; elbirliği (İştirak) halinde mülkiyet, yasa veya yasada belirtilen sözleşmeler uyarınca aralarında ortaklık bağı bulunan kişilerin, bu ortaklık nedeniyle bir mala veya hakka birlikte malik olma durumudur.
+4721 sayılı Türk Medeni Kanununun (TMK) 701 ila 703 maddelerinde düzenlenen bu tür mülkiyetin (ortaklığın) tüzel kişiliği olmadığı gibi eşya üzerinde ortaklardan her birinin doğrudan doğruya bir hakkı da yoktur. Mülkiyet bir bütün olarak ortaklardan tümüne aittir. Başka bir anlatımla ortaklık tasfiye oluncaya kadar ortaklardan birinin ayrı mal veya hak sahipliği bulunmayıp, hak sahibi ortaklıktır. Değinilen mülkiyet türünde malikler mülkiyet payları ayrılmadığından paydaş değil, ortaktır. Bu kural, TMK'nin 701. maddesinde (...Kanun ve kanunda öngörülen sözleşmeler uyarınca oluşan topluluk dolayısıyla mallara birlikte malik olanların mülkiyeti, elbirliği mülkiyetidir. Elbirliği mülkiyetinde ortakların belirlenmiş payları olmayıp her birinin hakkı, ortaklığa giren malların tamamına yaygındır.) biçiminde açıklanmıştır. Elbirliği (İştirak) halinde mülkiyetin bu özelliği itibariyle ortaklar arasında zorunlu dava arkadaşlığı bulunmaktadır. Şayet yasa veya elbirliği (iştirak) halinde mülkiyeti oluşturan anlaşmada ortaklık adına hareket etme yetkisinin kime ait olacağı belirtilmemişse, ortaklığın tasfiyesini isteme hakkı dışındaki tüm işlemlerde ortakların (iştirakçilerin) oybirliğiyle karar almaları ve birlikte hareket etmeleri zorunluluğu vardır.
+TMK'nin 702/2 maddesi bu yönde açık hüküm getirmiştir. Ancak, açıklanan kural yargısal uygulamada kısmen yumuşatılmış bir ortağın tek başına dava açabileceği, ne var ki, davaya devam edebilmesi için öteki ortakların olurlarının (onaylarının) alınması veya miras şirketine atanacak temsilci aracılığı ile davanın sürdürülmesi gerektiği kabul edilmiştir. (11.10.1982 tarih 1982/3-2 sayılı İçtihadı Birleştirme Kararı) Nitekim bu görüş bilimsel alanda da aynen benimsenmiştir.
+Somut olayda, elbirliği (iştirak) halinde mülkiyet söz konusu olup, dava dışı ortaklar bulunmaktadır. Hal böyle olunca, davaya katılmayan ortakların olurlarının alınması yada miras şirketine TMK'nin 640. m. uyarınca atanacak temsilci aracılığı ile davanın sürdürülmesi gerekirken, davanın görülebilirlik koşulu gözardı edilerek yazılı olduğu üzere davanın esası hakkında hüküm kurulması doğru değildir.
+Davacılar vekilinin temyiz itirazı yerindedir. Kabulüyle hükmün açıklanan nedenlerden ötürü 6100 Sayılı Hukuk Muhakemeleri Kanununun Geçici 3. maddesi yollamasıyla 1086 Sayılı HUMK'nun 428. maddesi gereğince BOZULMASINA, bozma nedenine göre diğer hususların incelenmesine şimdilik yer olmadığına, 18.09.2014 tarihinde oybirliğiyle karar verildi.
