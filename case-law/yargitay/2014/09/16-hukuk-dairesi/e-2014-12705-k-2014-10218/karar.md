@@ -1,0 +1,9 @@
+16. Hukuk Dairesi 2014/12705 E. , 2014/10218 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :SULH HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro Müdürlüğünce 3402 sayılı Kadastro Kanunu'nun 41. maddesi uyarınca re'sen yapılan düzeltme işlemi sırasında ... Köyü çalışma alanında bulunan ve tapuda ... ve müşterekleri adına kayıtlı olan 25 parsel sayılı 33.500 metrekare yüzölçümündeki taşınmaz, 38.704,03 metrekare yüzölçümlü olarak belirlenerek tapu kaydında düzeltme yapılmasına karar verilmiştir. Davacı ..., taşınmazın yüzölçümünün haklı bir nedene dayanılmaksızın artırıldığı iddiasına dayanarak dava açmıştır. Mahkemece yapılan yargılama sonunda davanın reddine karar verilmiş; hüküm, davacı ... temsilcisi tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre davacı ...nin sair temyiz itirazları yerinde değildir. Ancak, 3402 sayılı Kadastro Kanunu'nun 41. maddesine göre Kadastro Müdürlüğünce yapılan düzeltme işlemine karşı süresi içinde dava açılmış olması nedeni ile bu karar kesinleşmemiş ve dava da reddedilmiş olduğuna göre, davalılara ait dava konusu taşınmazın düzeltilmiş yüzölçümü ile tesciline karar verilmesi gerekirken, davanın reddine karar verilmekle yetinilmiş olması isabetsiz ise de; bu hususun düzeltilmesi yeniden yargılama yapmayı gerektirmediğinden kararın hüküm fıkrasının 1. bendindeki "davanın reddine" sözcüklerinden sonra gelmek üzere "Kadastro Müdürlüğünün kararı gibi dava konusu ... İli, Merkez İlçesi, ... Köyünde kain 174 parsel sayılı taşınmazın düzeltilmiş yüzölçümü ile tapuya tesciline" sözcüklerinin eklenmesine ve hükmün DÜZELTİLMİŞ bu şekli ile ONANMASINA, 18.09.2014 gününde oybirliği ile karar verildi.
