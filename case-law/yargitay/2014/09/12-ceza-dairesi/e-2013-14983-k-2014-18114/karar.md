@@ -1,0 +1,17 @@
+12. Ceza Dairesi 2013/14983 E. , 2014/18114 K.
+
+"İçtihat Metni"Tebliğname no : 7 - 2011/302727
+Mahkemesi : Kemer Asliye Ceza Mahkemesi
+Karar tarihi : 20/04/2011
+Numarası : 2010/428 - 2011/305
+Suç : 2863 sayılı Kanuna aykırılık
+
+2863 sayılı Kanuna aykırılık suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+08/10/2013 tarih ve 6498 sayılı Kanun ile değişik 2863 sayılı Kanunun 7. maddesine göre, tek yapı ölçeğindeki kültür ve tabiat varlıkları ile korunma alanlarına ilişkin tescil kararlarının, 7201 sayılı Tebligat Kanunu uyarınca maliklere tebliğ edileceği; sit alanlarının, tabiat varlıklarının ve tek yapı ölçeğinde tescil edilen taşınmazlar da dâhil olmak üzere malikleri idarece tespit edilemeyen taşınmazlara ilişkin tescil kararlarının da Resmî Gazete’de yayımlanmakla birlikte, Bakanlığın internet sayfasında bir ay süreyle duyurulacağı;
+Belirtilen değişiklik öncesinde işlenen suçlar bakımından ise, tek yapı ölçeğindeki kültür ve tabiat varlıkları ile korunma alanlarına ilişkin olarak, taşınmaza ait tapu kaydının beyanlar hanesinde tescil şerhi bulunup bulunmadığına; sit alanları, tabiat varlıkları ve tek yapı ölçeğinde tescil edilen taşınmazlar da dâhil olmak üzere malikleri idarece tespit edilemeyen taşınmazlara ilişkin olarak, tescil kararının mahallinde mutat vasıtalarla ilan edilip edilmediğine bakılması gerektiği;
+Bu kapsamda somut olay değerlendirildiğinde; sanığın, Antalya Kültür ve Tabiat Varlıklarını Koruma Kurulu'nun 27/03/1990 tarih ve 711 sayılı kararı ile tescil edilip, aynı Kurul'un 16/06/2000 tarih ve 4666 sayılı kararı ile sınırları yeniden düzenlenen 3. derece doğal sit alanı içerisinde mevcut ailesine ait pansiyonun üzerine izinsiz olarak tek katlı bir yapı inşa ettiği, sit kararının mahallinde mutat vasıtalarla ilan edilip edilmediği araştırılmamış ise de, sanığın savunmasında, bölgenin sit alanı olduğunu bildiğini beyan etmesi karşısında, anılan eksikliğin sonuca etkili olmayacağı, suç tarihi itibariyle Antalya Büyükşehir Belediyesi bünyesinde faaliyette olan koruma uygulama ve denetim bürosu bulunduğu anlaşılmakla;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın, olayda kastının olmadığını, çaresizliğinden dolayı ev yaptığına ilişkin yerinde görülmeyen sair temyiz itirazlarının reddine, ancak;
+1- 5237 sayılı TCK'nın 53/1-c maddesinde belirtilen güvenlik tedbirinin, aynı maddenin 3. fıkrası uyarınca cezası ertelenen hükümlü hakkında sadece kendi alt soyu üzerindeki yetkileri bakımından uygulanamayacağı gözetilmeksizin, anılan hak yoksunluğunun tamamen uygulama dışı bırakılması,
+2- Hapis cezası ertelenen sanık hakkında denetim süresi belirlenirken uygulanan kanun maddesinin gösterilmemesi suretiyle 5271 sayılı CMK'nın 232/6 maddesine muhalefet edilmesi kanuna aykırı,
+3- Hükümden sonra, 11/10/2013 günlü Resmi Gazete'de yayınlanarak yürürlüğe giren 6498 sayılı Kanun ile 2863 sayılı Kanun'da, 65/1 ve 65/4 maddelerinin uygulanmasına ilişkin olarak getirilen değişiklikler karşısında, sanığın hukuki durumunun yeniden tayin ve takdirinde zorunluluk bulunması,
+Bozmayı gerektirmiş olup, sanığın temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu sebeplerden dolayı 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince isteme aykırı olarak BOZULMASINA, 18/09/2014 tarihinde oybirliğiyle karar verildi.
