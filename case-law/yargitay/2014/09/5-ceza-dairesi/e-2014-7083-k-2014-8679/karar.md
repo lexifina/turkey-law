@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2014/7083 E. , 2014/8679 K.
+
+"İçtihat Metni"Hukuki ilişkiye dayanan alacağı tahsil etmek amacıyla yağma suçundan sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; ...Asliye Ceza Mahkemesiyle ... 1. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve ... 1. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ...Asliye Ceza Mahkemesinin 12/07/2013 gün ve 2013/98 E. 2013/223 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 18/09/2014 tarihinde oybirliğiyle karar verildi.
