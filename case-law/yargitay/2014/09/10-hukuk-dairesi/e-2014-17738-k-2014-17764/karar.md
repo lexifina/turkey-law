@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2014/17738 E. , 2014/17764 K.
+
+"İçtihat Metni" Davacı ... adına Av. ... ile davalılar 1-) ... Başkanlığı adına Av. ... 2-) ... 3-) ... 4-) Avrupa Turizm Seyahat İnş. San. ve Tic. A.Ş. arasındaki dava hakkında Karabük İş Mahkemesi’nden verilen 17.09.2013 gün ve 2010/78-2013/192 sayılı hükmün, Dairemizin 29.04.2014 tarih ve 2013/25386-2014/9463 sayılı ilamı ile düzeltilerek onanmasına karar verilmiştir. Davacı vekilince bu kez Dairemizin anılan kararının düzeltilmesi istenilmiş olmakla dosya incelendi, gereği konuşulup düşünüldü.
+5521 sayılı İş Mahkemeleri Kanununun 8. maddesinin son fıkrasında, iş mahkemelerinden verilen hükümlerin Yargıtay tarafından incelenip karara bağlanmasından sonra bu kararlara karşı karar düzeltme yoluna başvurulamayacağı öngörülmüş olup özellikle ilamda herhangi bir maddi hata da bulunmadığından davacı vekilinin karar düzeltme istemi niteliğini taşıyan başvurusunun reddi gerekmektedir.
+S O N U Ç : Yukarıda açıklanan nedenle karar düzeltme isteminin REDDİNE, 18.09.2014 gününde oybirliğiyle karar verildi.
