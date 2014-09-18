@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2014/7085 E. , 2014/8685 K.
+
+"İçtihat Metni"Kasten yaralama ve 6136 sayılı Yasaya muhalefet etmek suçlarından sanık ...'in yapılan yargılanması sırasında; ... 5. Ağır Ceza Mahkemesiyle ... 3. Sulh Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine, CMK'nın 225/1. maddesi hükmüne ve ... 5. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 3. Sulh Ceza Mahkemesinin 27/11/2013 gün ve 2013/862 E. 2013/906 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, 6545 sayılı Yasa uyarınca dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 18/09/2014 tarihinde oybirliğiyle karar verildi.
