@@ -1,0 +1,21 @@
+18. Hukuk Dairesi 2014/13397 E. , 2014/12944 K.
+
+"İçtihat Metni"MAHKEMESİ : Bursa 1. Asliye Hukuk Mahkemesi
+TARİHİ : 05/09/2013
+NUMARASI : 2012/394-2013/552
+
+Dava dilekçesinde, Kamulaştırma Yasasının 4650 Sayılı Yasayla değişik hükümleri uyarınca, kamulaştırma bedelinin tespiti ve taşınmaz malın idare adına tescili istenilmiştir. Mahkemece davanın kabulüne karar verilmiş, hüküm taraf vekillerince temyiz edilmiştir.
+
+Y A R G I T A Y K A R A R I
+
+Temyiz istemlerinin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+Dosyadaki yazılara, kararın dayandığı kanıtlarla yasal gerektirici nedenlere ve özellikle kanıtların takdirinde bir isabetsizlik görülmemesine göre sair temyiz itirazları yerinde değildir.
+Ancak;
+1-Bilirkişi kurulunca somut emsal olarak alınan Ç.. Mah../ ......ada 3 parselin, dava konusu taşınmaz ile karşılaştırılması sonucunda, emsal olarak incelenen taşınmazın dava konusu taşınmazdan %11 oranında daha değerli olduğu kabul edilmiş ise de, 2942 Sayılı Yasanın 11. maddesinin (d) bendi gereğince emlak vergi değerlerinin de dava konusu taşınmaz ile emsalin karşılaştırılmasında göz önünde tutulması gerektiğinden, dava konusu taşınmazın ve emsalin emlak vergisine esas tutulan asgari m² değerlerinin oranı ile bilirkişi raporunda değerlendirmeye esas alınan oran birbirinden fahiş ölçüde farklı olduğunda bu farklılık ve çelişki giderilmelidir. Dairenin geri çevirme kararı üzerine dosyaya getirtilen yazıya göre dava konusu taşınmazın emlak vergisine esas asgari m² değeri 431,68 TL, emsal alınan taşınmazın asgari m² değeri ise 64,13 TL'dir. Emlak vergi değerleri, dava konusu taşınmazın emsal olarak alınan taşınmazdan daha değerli olduğunu göstermektedir. Buna göre, dava konusu taşınmazın en fazla emsal ile eşdeğer olduğunun tespiti gerekirken emsalin dava konusu taşınmazdan daha değerli olduğu kabul edilerek vergi değerlerine ters düşecek şekilde yeterli, inandırıcı ve somut gerekçelere de dayandırılmayan rapor alınarak hüküm kurulması,
+2-Dava konusu taşınmazın tapu kaydında mevcut "Selçuk Sultan Vakfı İcareli" ibaresi nedeniyle taşınmazın mevcut şerh ile birlikte tesciline karar verilmesi ile yetinilmesi gerekirken infazda tereddüt yaratacak şekilde tespit edilen 643.967,00 TL kamulaştırma bedelinden %10 taviz bedeli kesilerek noksan bedel ödenmesine karar verilmesi,
+Doğru görülmemiştir.
+Ayrıca;
+3-Anayasa Mahkemesi 1. Bölümünün 19.12.2013 tarih ve 2013/817 sayılı kararında kamulaştırma bedelinin tespiti için açılan davada uzun süren bir yargılama sonunda dava tarihi itibarıyla belirlenen bedele hükmedilmesinin Anayasa'nın 35. maddesinde güvence altına alınan mülkiyet hakkının ihlal edildiği kabul edilerek mal sahibine tazminat ödenmesi gerektiği belirtilmiştir.
+Yasa koyucu da, bu hak ihlalini dikkate alarak, 6459 sayılı Kanunun 6. maddesiyle 2942 sayılı Kanunun 10. maddesine eklenen fıkrada (yürürlük tarihi 30.04.2013) kamulaştırma bedelinin tespiti için açılan davanın dört ay içinde sonuçlandırılmaması halinde tespit edilen bedele bu sürenin bitiminden itibaren faiz uygulanmasına ilişkin düzenleme getirmiştir.
+Her ne kadar getirilen bu faiz hükmü maddi hukuka ilişkin olup, aynı Yasanın 29. maddesi gereğince yayımı tarihinden sonra açılacak davalara uygulanması gerekir ise de; 30.04.2013 tarihinden sonra açılacak davalar için yapılan bu düzenleme ile Anayasa Mahkemesi'nin makul süreyi aşan yargılamanın hak ihlali oluşturduğuna ilişkin kararı birlikte değerlendirildiğinde, 30.04.2013 tarihinden önce açılmış ve henüz kesinleşmemiş kamulaştırma bedelinin tespiti ile tescil davalarında öngörülen dört aylık yargılama süresinin makul süre kabul edilerek hakkaniyet gereğince taşınmaz malikinin zararının giderilmesi amacıyla dava tarihinden itibaren dört aylık sürenin bittiği tarihten ilk karar tarihine kadar tespit edilen kamulaştırma bedeline faiz uygulanması gerektiğinden de hükmün bozulması gerekmiştir.
+Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA, temyiz peşin harçlarının istek halinde temyiz edenlere iadesine, 18.09.2014 gününde oybirliğiyle karar verildi.
