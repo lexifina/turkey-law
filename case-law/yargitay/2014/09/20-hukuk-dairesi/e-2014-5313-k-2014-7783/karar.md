@@ -1,0 +1,12 @@
+20. Hukuk Dairesi 2014/5313 E. , 2014/7783 K.
+
+"İçtihat Metni"....
+Taraflar arasındaki davadan dolayı yerel mahkemece verilen hüküm davalılardan ... tarafından temyiz edilmekle, dosya incelendi gereği düşünüldü:
+K A R A R
+
+Temyiz incelemesi yapılabilmesi için;
+Dava konusu ... Köyü 578 parsel sayılı taşınmaza komşu olan .... Köyü ve ... Köyünde arazi ve ... ...sunun yapılıp yapılmadığı, yapılmış ise hangi tarihlerde yapılıp kesinleştiği ... müdürlüğü ve ... işletme müdürlüğünden sorularak alınacak cevabî yazının bu dosyada yeralması,
+Dava konusu taşınmazı yakın komşuları ile birlikte gösterir (.... ve ... Köylerinde bulunan taşınmazlar da dahil olmak üzere) ... paftası ile dosya içerisindeki bilirkişi raporunda dava konusu taşınmaza komşu olarak görünen 516, 518, 515, 512, 513, 576, 430, 428, 426 ve 577 sayılı parseller ile rapor kapsamında gösterilmeyen ve komşu köy olan .... ve ... Köylerinde kalıp dava konusu taşınmaza sınır oluşturan diğer taşınmazlara ait ... tutanakları, tapuda kayıtlı iseler tapu kayıtları, davalı iseler dava dosyalarının bu dosya içerisine alınması,
+Bu belge ve kayıtlar dosya içerisine alındıktan sonra; dava dosyasının, raporları hükme dayanak yapılan ... ve fen bilirkişilerine verilerek; .... Köyü, ... Köyü ve ... Köyüne ait ... paftaları kenarlaştırılarak kesinleşen ... ...su, varsa aplikasyon ve 2/B madde uygulama haritalarının ölçekleri ... paftası ölçeğine, yine ... paftası ölçeği de bu haritaların ölçeğine bilgisayar ortamında (... veya benzeri programlar kullanılarak) çevrildikten sonra, bu haritalar birbiri üzerine aplike edilerek düzenlenecek bu haritalarda komşu ve yakın komşu parsellerin birlikte gösterilmeli, yine değişik açı ve uzaklıklarda olan, en az 8 ya da 10 ... tahdit sınır (...) noktası görülecek biçimde, dava konusu taşınmaz ile komşu taşınmazların, ... paftası, ... ... haritası ile aplikasyon ve 2/B madde uygulama haritasına göre konumu ve ... ... haritasındaki sınır noktaları ile varsa aplikasyon haritasındaki sınır noktaları bu haritalar ile paftaların tümü üzerinde ayrı renkli kalemlerle çizilip gösterecekleri müşterek imzalı krokili ek rapor alınıp dosyaya konulması,
+Ayrıca, dava dosyasının 6100 sayılı Kanunun geçici 3. maddesi atfıyla H.U.M.K.'nun 433/3. maddesi ve Hukuk Muhakemeleri Kanunu Yönetmeliğine uygun olarak tarih ve işlem sırasına göre düzenlenip, dizi pusulasına bağlandıktan sonra gönderilmesi gerekmektedir.
+SONUÇ: Değinilen eksiklikler giderilmek üzere, dosyanın yerel mahkemeye gönderilmesine 18/09/2014 günü oy birliği ile karar verildi.
