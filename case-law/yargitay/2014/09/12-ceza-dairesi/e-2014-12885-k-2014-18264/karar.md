@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2014/12885 E. , 2014/18264 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : 2863 sayılı Kanuna aykırılık
+Hüküm : Beraat
+
+2863 sayılı Kanuna aykırılık suçundan sanıkların beraatine ilişkin hüküm, katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Kültür ve Turizm Bakanlığı adına katılma talebinde bulunulduğu ve bu talebe istinaden katılma kararı verildiği halde, gerekçeli karar başlığında Kültür ve Tabiat Varlıklarını Koruma Bölge Kurulunun katılan olarak gösterilmesi, mahallinde düzeltilebilir yazım yanlışlığı olarak değerlendirilmiştir.
+Suç tarihinde, Bursa Kültür ve Tabiat Varlıklarını Koruma Kurulu'nun 22/05/2004 gün 10539 sayılı kararı ile 3. derece doğal sit alanı olarak tescil edilen sınırlar dahilinde yer alan, ...İlçesi, ... Köyü,... Mevkinde bulunan taşınmaz üzerine ahşaptan bir yapı inşa edildiğinden bahisle açılan kamu davası ile ilgili olarak, atılı eylem sebebiyle sanıklardan ... hakkında imar kirliliğine neden olmak suçundan hükmün açıklanmasının geri bırakılmasına karar verildiği, sanıklar ... ve ...'nın ise suça konu yapıda işçi olarak çalışma yaptıkları, çalışma yapılan alanın doğal sit alanı içerisinde kaldığı hususunda bilgi sahibi olduklarına ilişkin herhangi bir delil bulunmadığı gibi koruma altına alınan yerde çalışma yaptırmak için ilgili koruma kurulundan izin alması gereken kişininde arazi sahibinin olduğu, dava konusu yerin niteliğini araştırma yükümlülüğünün kendilerinden beklenemeyeceği, anlaşılmakla;
+Bozmaya uyularak yapılan yargılama sonunda, sanıklardan ... hakkında imar kirliliğine neden olmak suçundan hükmün açıklanmasının geri bırakılmasına karar verildiği, diğer sanıklar ... ve ...'nın ise atılı suç bakımından kastlarının bulunmadığı, gerekçeleri gösterilerek mahkemece kabul ve takdir kılınmış olduğundan, katılan vekilinin, beraat kararının usul ve yasaya aykırı olduğuna ilişkin yerinde görülmeyen temyiz itirazlarının reddiyle, beraata ilişkin hükmün isteme uygun olarak ONANMASINA, 19/09/2014 tarihinde oybirliğiyle karar verildi.
