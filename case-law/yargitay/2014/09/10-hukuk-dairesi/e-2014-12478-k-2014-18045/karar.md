@@ -1,0 +1,4 @@
+10. Hukuk Dairesi 2014/12478 E. , 2014/18045 K.
+
+"İçtihat Metni"... adına Av. ... ile SGK Başkanlığı adına Av. ... aralarındaki dava hakkında ... Anadolu 20. İş Mahkemesinden verilen 18.03.2014 günlü ve 2013/1039-2014/181 sayılı hükmün, davalı Kurum Avukatı tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Davacının babası (27.11.1982 tarihinde öldüğü anlaşılan sigortalı) ...’e ait sigortalılık durumunu, süresini ve prim borcu olup-olmadığını gösterir hizmet cetveli (varsa 506, 1479, 2926, 5434 sayılı Yasa kapsamındaki sigortalılık sürelerine ilişkin hizmet cetvellerinin her biri ayrı ayrı olmak üzere bildirilmesi istenilmelidir) Kurum’dan getirtilip dosyaya konulduktan sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, bu eksiklikler giderilip dosya geldikten sonra temyiz itirazlarının incelenmesine, 19.09.2014 gününde oybirliğiyle karar verildi.
