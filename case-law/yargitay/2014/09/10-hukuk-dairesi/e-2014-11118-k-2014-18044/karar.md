@@ -1,0 +1,4 @@
+10. Hukuk Dairesi 2014/11118 E. , 2014/18044 K.
+
+"İçtihat Metni"... adına Av. ... ile SGK Başkanlığı adına Av. ... aralarındaki dava hakkında ... 12. İş Mahkemesinden verilen 09.04.2014 günlü ve 2013/510-2014/301 sayılı hükmün, davacı Avukatı tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Davacının babası (06.07.1990 tarihinde öldüğü anlaşılan sigortalı) Hikmet Ertur’a ait sigortalılık durumunu, süresini ve prim borcu olup-olmadığını gösterir hizmet cetveli (varsa 506, 1479, 2926, 5434 sayılı Yasa kapsamındaki sigortalılık sürelerine ilişkin hizmet cetvellerinin her biri ayrı ayrı olmak üzere bildirilmesi istenilmelidir) Kurum’dan getirtilip dosyaya konulduktan sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, bu eksiklikler giderilip dosya geldikten sonra temyiz itirazlarının incelenmesine, 19.09.2014 gününde oybirliğiyle karar verildi.
