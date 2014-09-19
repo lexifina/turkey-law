@@ -1,0 +1,4 @@
+10. Hukuk Dairesi 2014/12647 E. , 2014/17951 K.
+
+"İçtihat Metni"... adına Av. ... ile 1-Sosyal Güvenlik Kurumu Başkanlığı adına Av. ... 2-... adına Av. ... 3-... 4-... Tic. Tur. Ltd. Şti. aralarındaki dava hakkında ... 1. Asliye Hukuk Mahkemesinden verilen 12.06.2010 günlü ve 2009/551-2013/686 sayılı hükmün, davalılardan Kurum vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Gıyabi hüküm davalı ... Tic. Tur. Ltd. Şti. tebliğ ya da tefhim edilmemiştir. Bu nedenle gıyabi hükmün anılan davalı .... Tic. Tur. Ltd. Şti.’ye yöntemince tebliğ edilerek, temyiz süresi geçtikten ve gerektiğinde 6100 sayılı Hukuk Muhakemeleri Kanununun geçici 3. maddesindeki düzenleme de gözetilerek, Hukuk Usulü Muhakemeleri Kanununun 432. maddesindeki prosedür işletildikten sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, 19.09.2014 gününde oybirliğiyle karar verildi.
