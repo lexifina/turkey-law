@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2014/17225 E. , 2014/15284 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Sahte kredi kartı oluşturmak ve kullanmak, resmi belgede sahtecilik
+HÜKÜM : Sahte kredi kartı oluşturmak ve kullanmak suçundan mahkumiyet resmi belgede sahtecilik suçundan mahkumiyet, hükmün açıklanmasının geri bırakılması
+
+... Asliye Ceza Mahkemesinin 19.01.2012 gün ve 2010/752- 2012/59 E,K sayılı dosyasının yapılan temyiz incelemesi sonucunda, Yüksek 8. Ceza Dairesinin 05.05.2014 gün ve 2013/12570 Esas, 2014/11320 Karar sayılı ilamı ile suçtan zarar görme olasılığı bulunan bankalara yokluklarında verilen hükmün tebliğ edilerek, verilmesi halinde temyiz dilekçelerinin alınıp bu konuda ek tebliğname düzenlenmesi için mahkemesine gönderilmesine karar verilen dosyanın ilamda belirtildiği şekilde Yüksek 8. Ceza Dairesine iadesi yerine sehven Dairemize gönderildiği; Yargıtay Büyük Genel Kurulu'nun işbölümüne ilişkin 21.01.2013 tarih ve 2013/1 sayılı kararının, ortak hükümler kısmının 2. maddesindeki "Daireler, bu işbölümü kararının yürürlüğe girdiği tarihte esasına kayıtlı bulunan işler ile daha önce kendisine gelip bozma veya herhangi bir nedenle Daire dışına gönderdiği işlerden geri gelenlere bakarlar" şeklindeki düzenlemeye göre, temyiz inceleme görevinin Yüksek 8. Ceza Dairesine ait olduğu anlaşıldığından Dairemizin GÖREVSİZLİĞİNE, dosyanın görevli Daireye gönderilmesine, 19.09.2014 tarihinde oybirliğiyle karar verildi.
