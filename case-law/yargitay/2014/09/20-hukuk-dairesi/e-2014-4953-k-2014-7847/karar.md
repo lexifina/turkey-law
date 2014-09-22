@@ -1,0 +1,11 @@
+20. Hukuk Dairesi 2014/4953 E. , 2014/7847 K.
+
+"İçtihat Metni"
+Taraflar arasındaki davanın yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı ... Yönetimi ve davalı ... vekilleri tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+
+K A R A R
+
+Davacı ... Yönetimi, 17.01.2013 tarihli dava dilekçesi ile; tapuda davalı ... adına kayıtlı, 2139 parsel sayılı taşınmazın yörede ilk kez yapılan ve 18.12.2012 - 18.01.2013 tarihleri arasında ilân edilen orman kadastrosu sırasında orman sınırı dışında bırakıldığını, taşınmazın orman bütünlüğü içinde, orman sayılan yerlerden olduğunu ileri sürerek, bu yere ait sınırlamanın iptali ile taşınmazın orman sınırları içine alınmasını istemiştir.
+Mahkemece, davalı ... yönünden husumet yokluğu nedeniyle davanın reddine, diğer davalı yönünden davanın kısmen kabulü ile; rman bilirkişilerinin 30/09/2013 tarihli müşterek rapor ve krokilerinde (B) harfi ile gösterilen 11.784,83 m2'lik kısmın orman sayılan yerlerden olduğu anlaşılmakla, orman sınırları içerisine alınmasına karar verilmiş, hüküm davacı ... Yönetimi vekili tarafından krokide (A) ve (C) ile gösterilen bölümlere, davalı ... vekili tarafından (B) ile gösterilen bölüme yönelik olarak temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya göre dava, 6831 sayılı Kanunun 11/1 maddesi gereğince bir aylık süre içinde açılan orman kadastrosuna itiraz niteliğindedir.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye, uzman orman bilirkişi tarafından eski tarihli hava fotoğrafları ve memleket haritasına dayalı olarak yöntemine uygun biçimde yapılan inceleme ve araştırma sonucunda çekişmeli taşınmazın temyize konu (A) ve (C) bölümlerinin orman sayılmayan, (B) bölümünün orman sayılan yerlerden olduğu anlaşıldığına ve yazılı biçimde hüküm kurulmasında bir isabetsizlik bulunmadığına göre, yerinde görülmeyen temyiz itirazlarının reddi ile usûl ve kanuna uygun olan hükmün ONANMASINA, 19.01.2011 tarihinde yürürlüğe giren 6099 sayılı Kanunun 16. maddesi ile 3402 sayılı Kanuna eklenen 36/A madde gereğince davalı ...'dan onama harcı alınmasına yer olmadığına ve yatırdığı temyiz harcının istek halinde iadesine, aşağıda yazılı onama harcının Orman Yönetimine yükletilmesine 22/09/2014 gününde oy birliği ile karar verildi.
