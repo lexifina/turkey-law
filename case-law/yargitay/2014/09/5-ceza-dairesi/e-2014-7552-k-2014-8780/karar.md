@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2014/7552 E. , 2014/8780 K.
+
+"İçtihat Metni"Özel belgede sahtecilik suçundan sanık ...'un yapılan yargılanması sırasında;... 4. Asliye Ceza Mahkemesiyle ... 18. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve... 4. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 18. Asliye Ceza Mahkemesinin 12/11/2013 gün ve 2013/677 E. 2013/770 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 22/09/2014 tarihinde oybirliğiyle karar verildi.
