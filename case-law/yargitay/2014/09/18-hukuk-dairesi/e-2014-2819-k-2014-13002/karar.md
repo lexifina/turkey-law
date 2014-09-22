@@ -1,0 +1,7 @@
+(Kapatılan) 18. Hukuk Dairesi 2014/2819 E. , 2014/13002 K.
+
+"İçtihat Metni"
+Davacı ... ile davalılar ... vd. aralarındaki kamulaştırma bedelinin tespiti ve taşınmaz malın idare adına tescili davasına dair ... 2.Asliye Hukuk Mahkemesinden verilen 21.02.2012 günlü ve 2009/911-2012/81 sayılı hükmün düzeltilerek onanması hakkında Dairece verilen 22.10.2013 günlü ve 2013/13296-2013/13830 sayılı ilama karşı davalılar vekili tarafından karar düzeltme isteminde bulunulmuştur.
+Bu isteğin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+
+Düzeltilmesi istenilen Yargıtay ilamında ve benimsenen mahkeme kararındaki gerekçelere göre düzeltme dileğinde ileri sürülen sebepler HUMK.nun 440. maddesindeki yazılı hallerden hiç birisine uymadığından vaki düzeltme isteğinin REDDİNE, takdiren 228,00 TL para cezası ile aşağıda yazılı bakiye karar düzeltme red harcının düzeltme isteyenden alınarak hazineye gelir kaydettirilmesine, 22.09.2014 gününde oybirliğiyle karar verildi.
