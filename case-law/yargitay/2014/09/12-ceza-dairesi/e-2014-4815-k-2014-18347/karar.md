@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2014/4815 E. , 2014/18347 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Dava : Koruma Tedbirleri Nedeniyle Tazminat
+Hüküm : Davanın kısmen kabulü ile 6.063,60 TL maddi, 8.000 TL manevi tazminatın davalı Hazineden alınarak davacıya verilmesi
+
+Davacının tazminat talebinin kısmen kabulüne ilişkin hüküm, davalı vekili tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Mahkemece tazminat tazminat talebinin dayanağı olan Erzurum 3. Ağır Ceza Mahkemesinin 2012/69 esas, 2012/112 karar sayılı dosya örneğinin 23.08.2012 tarihinde Ulusal Yargı Ağı Sistemi üzerinden elektronik imza ile (e-imza) imzalanarak elektronik ortamda gönderildiği ve hükme esas alınan ilgili kararın sahteliğinin iddia olunmaması ve nesnel bir ölçüt olmamakla birlikte, davacının sosyal ve ekonomik durumu, üzerine atılı suçun niteliği, tutuklanmasına neden olan olayın cereyan tarzı, tutuklu kaldığı süre ve benzeri hususlar ile tazminat davasının kesinleşeceği tarihe kadar davacının elde edeceği parasal değer dikkate alınıp, birlikte değerlendirildiğinde, hükmedilen manevi tazminatın hak ve nasafet ilkelerine uygun makul bir miktar olduğunun anlaşılması karşısında, tebliğnamedeki (1) ve (2-b) nolu bozma düşüncelerine iştirak edilmemiştir.
+Yapılan incelemeye, toplanıp karar yerinde gösterilen delillere, incelenen dosya kapsamına göre, davalı vekilinin, sair temyiz itirazlarının reddine, ancak;
+Maddi tazminat miktarının tayin ve tespitine esas alınan bilirkişi raporunda, davacı lehine hükmedilecek maddi tazminatın, davacının tutuklu kaldığı döneme ilişkin net asgari ücret yerine, brüt asgari ücret üzerinden belirlendiği dikkate alınmaksızın, davacı lehine maddi tazminatın fazla tayini,
+İsabetsiz olup, hükmün bu nedenle 5320 sayılı Kanunun 8/1. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321.maddesi gereğince BOZULMASINA; ancak, yeniden yargılamayı gerektirmeyen bu hususun aynı Kanunun 322. maddesine göre düzeltilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden, hüküm fıkrasının birinci bendinde davacı lehine hükmolunan maddi tazminat miktarının ''4.807,58'' TL'ye indirilmesi suretiyle, sair yönleri usul ve kanuna uygun olan hükmün DÜZELTİLEREK ONANMASINA, 22.09.2014 tarihinde oybirliğiyle karar verildi.
