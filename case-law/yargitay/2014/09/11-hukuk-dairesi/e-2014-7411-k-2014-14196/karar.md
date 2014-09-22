@@ -1,0 +1,12 @@
+11. Hukuk Dairesi 2014/7411 E. , 2014/14196 K.
+
+"İçtihat Metni"
+MAHKEMESİ :FİKRİ VE SINAÎ HAKLAR HUKUK MAHKEMESİ
+
+Taraflar arasında görülen davada ... 2. Fikri ve Sınaî Haklar Hukuk Mahkemesi’nce verilen 19/02/2014 tarih ve 2013/242-2014/29 sayılı kararın Yargıtayca incelenmesi davalı vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, davalı adına ... nezdinde tescilli bulunan 2010/05979 nolu faydalı model belgesinin (...) yenilik ve sanayiye uygulanabilirlik vasfını taşımadığını, müvekkili adına tescilli 2009/08836 nolu faydalı model belgesi ile birebir aynı olduğunu, kötü niyetli tescil yaptırıldığını ileri sürerek davalı adına tescilli faydalı modelin hükümsüzlüğüne, haksız rekabetin tespitine, men'ine ve 5.000 TL manevi tazminatın 21.07.2010 tarihinden itibaren işleyecek avans faizi ile birlikte davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
+Davalı davanın reddini istemiştir.
+Mahkemece, iddia, savunma ve benimsenen bilirkişi raporuna göre, dava konusu faydalı model belgesinin 551 sayılı KHK'nın 156. maddesi kapsamında yenilik unsuru taşımadığı ve 165/1-a maddesi uyarınca hükümsüzlük şartlarının oluştuğu, ancak faydalı model belgesi tescilli olduğu sürece koruma altında olup, terkin veya iptal ettirilmediği sürece yasal korumadan yararlanacağından, tescilli bir faydalı model belgesinin haksız kullanımından söz edilemeyeceği gerekçeleriyle davanın kısmen kabulü ile davalı adına ... nezdinde tescilli 2010/05979 nolu "... " buluş başlıklı faydalı model belgesinin hükümsüzlüğüne, sicilden terkinine, haksız rekabetin tespiti, men'i ve manevi tazminat istemlerinin reddine karar verilmiştir.
+Kararı davalı temyiz etmiştir.
+Dava dosyası içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre, davalı vekilinin tüm temyiz itirazları yerinde değildir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davalı vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, temyiz harcı peşin alındığından başkaca harç alınmasına mahal olmadığına, 22/09/2014 tarihinde oybirliğiyle karar verildi.
