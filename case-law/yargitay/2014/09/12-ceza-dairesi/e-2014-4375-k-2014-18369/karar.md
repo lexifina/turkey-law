@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2014/4375 E. , 2014/18369 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Dava : Koruma Tedbirleri Nedeniyle Tazminat
+Hüküm : 3.314,30'ar TL maddi, 4.225'er TL manevi tazminatın davalıdan alınarak davacılara verilmesi
+
+Davacılar vekilinin 25.07.2012 tarihli dilekçesi ile müvekkillerinin bir suç soruşturması nedeniyle tutuklandıklarını, yapılan yargılama sonunda üzerlerine atılı suçtan beraatlerine hükmedildiğini belirterek CMK’nın 141. ve devamı maddeleri gereğince maddi ve manevi tazminat istemine ilişkin açılan davanın kısmen kabulüne ilişkin hüküm, davalı vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Tazminat davasının dayanağını oluşturan Mersin 1. Ağır Ceza Mahkemesinin 2011/282 Esas – 2012/221 Karar sayılı ceza dava dosyasının incelenmesinde; sanıkların (davacıların) kasten öldürme suçundan tutuklu kaldıkları ve yargılama sonunda 14.06.2012 tarihinde beraatlerine hükmedildiği, kararın 22.06.2012 tarihinde kesinleştiği, tazminat davasının 25.07.2012 tarihinde, CMK’nın 142/1. maddesinde öngörülen süre içinde yetkili ve görevli mahkemeye açıldığı, kanunda öngörülen yasal şartların oluştuğu anlaşılmakla,
+Davacıların tutuklu kaldıkları döneme ilişkin olarak belirlenen net asgari ücret üzerinden hesaplanacak 3.639'ar TL’nin maddi tazminat olarak ödenmesine karar verilmesi gerekirken, bilirkişi raporunda brüt asgari ücret üzerinden yasal kesintilerin hatalı yapılması suretiyle belirlenen 3.314,30'ar TL'nin hükme esas alınması suretiyle maddi tazminatın eksik tayini temyiz edenin sıfatına göre bozma nedeni yapılmamıştır.
+Yapılan incelemeye, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, davalı vekilinin, eksik incelemeye, tazminat miktarına ve vekalet ücretine ilişkin temyiz itirazlarının reddiyle, eleştirilen husus dışında usul ve kanuna uygun bulunan hükmün isteme uygun olarak ONANMASINA, 22.09.2014 tarihinde oybirliğiyle karar verildi.
