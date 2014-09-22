@@ -1,0 +1,8 @@
+8. Ceza Dairesi 2014/11301 E. , 2014/20487 K.
+
+"İçtihat Metni"
+
+6136 sayılı Yasaya aykırılık ve genel güvenliğin kasten tehlikeye sokulması suçlarından sanık ... hakkında 17.06.2009 tarihli verilen hükmün açıklanmasının geri bırakılmasına ilişkin kararlar kaldırılarak hükümlerin açıklanmasına ve 6136 sayılı Yasanın 13/1, TCK.nun 170/1-c madde ve fıkraları uyarınca hükümlülüğüne dair; (...) 14. Asliye Ceza Mahkemesi'nin 16.05.2013 gün, 2008/30 esas 2009/858 ek karar sayılı hükmün süresi içinde Yargıtay'ca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı C.Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+Gereği görüşülüp düşünüldü:
+Denetim süresi içinde kasten yeni bir suç işleyen sanık hakkında açıklanan hükümlerde, CMK.nun 231/11. madde ve fıkrasına aykırı olarak, hapis cezalarının ertelenmesine karar verilmesi aleyhe temyiz olmadığından bozma nedeni yapılmamış; genel güvenliğin kasten tehlikeye sokulması suçundan kurulan hükümde temel ceza belirlenirken dayanak yasa maddesinin TCK.nun 170/1-c. madde ve fıkrası yerine, aynı yasanın 170/1-a madde ve fıkrası olarak yazılmasının mahallinde düzeltilmesi mümkün görülmüştür.
+Yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin soruşturma sonucunda oluşan inanç ve takdirine, suçun oluşumuna ve niteliğine uygun kabul ve uygulamasına, hukuka uygun, yasal ve yeterli olarak açıklanan gerekçeye göre sanığın, cezaların ağır olduğuna ve lehe hükümlerin uygulanmasına yönelik temyiz itirazları yerinde görülmediğinden reddiyle hükümlerin (ONANMASINA), 22.09.2014 gününde oybirliğiyle karar verildi.
