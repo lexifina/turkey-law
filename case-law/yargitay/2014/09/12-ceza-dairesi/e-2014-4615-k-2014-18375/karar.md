@@ -1,0 +1,12 @@
+12. Ceza Dairesi 2014/4615 E. , 2014/18375 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Dava : Koruma Tedbirleri Nedeniyle Tazminat
+Hüküm : 18.864,53 TL maddi ve 30.000 TL manevi tazminatın davalıdan alınarak davacıya verilmesi
+
+Davacı vekilinin 14.01.2013 tarihli dilekçesi ile müvekkili davacının bir suç soruşturması nedeniyle tutuklu kaldığını ve yapılan yargılama sonunda üzerine atılı suçtan beraatine hükmedildiğini belirterek CMK’nın 141. ve devamı maddeleri gereğince maddi ve manevi tazminat istemine ilişkin açılan davanın kısmen kabulüne ilişkin hüküm, davalı vekili ve davacı vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Tazminat davasının dayanağını oluşturan Malatya 1. Ağır Ceza Mahkemesinin 2010/229 Esas – 2011/171 Karar sayılı ceza dava dosyasının incelenmesinde; sanığın (davacının) kasten öldürme suçundan tutuklu kaldığı ve yargılama sonunda 26.07.2011 tarihinde beraatine hükmedildiği, kararın 12.11.2012 tarihinde kesinleştiği, tazminat davasının 14.01.2013 tarihinde, CMK’nın 142/1. maddesinde öngörülen süre içinde yetkili ve görevli mahkemeye açıldığı, kanunda öngörülen yasal şartların oluştuğu anlaşılmakla,
+Yapılan incelemeye, toplanan ve karar yerinde açıklanan delillere, mahkemenin kovuşturma sonucunda oluşan inanç ve takdirine, gösterilen gerekçeye ve uygulamaya göre, davalı vekili ve davacı vekilinin, sair temyiz itirazlarının reddine, ancak;
+1- Davacının tutuklu kaldığı dönemde geçerli olan net asgari ücret üzerinden hesaplanacak 17.795 TL’nin maddi tazminat olarak ödenmesine karar verilmesi gerekirken, hükme esas alınan bilirkişi raporunda brüt asgari ücret üzerinden eksik yasal kesinti yapılması suretiyle belirlenen 18.864,53 TL'nin maddi zarar olarak ödenmesine karar verilmesi,
+2- Davacı yararına hükmedilen toplam tazminat miktarına göre karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi uyarınca hükmedilmesi gereken nisbi vekalet ücretinin eksik tayini,
+Kanuna aykırı olup, hükmün bu nedenlerle 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılamayı gerektirmeyen bu konularda, aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden maddi tazminat miktarının 17.795 TL'ye indirilmesi ve hükmün 3 numaralı bendindeki nisbi vekalet ücreti miktarının 5.507,4 TL'ye yükseltilmesi suretiyle, sair yönleri usul ve kanuna uygun bulunan hükmün, DÜZELTİLEREK ONANMASINA, 22.09.2014 tarihinde oybirliğiyle karar verildi.
