@@ -1,0 +1,15 @@
+18. Hukuk Dairesi 2014/8020 E. , 2014/13036 K.
+
+"İçtihat Metni"MAHKEMESİ : İncesu Asliye Hukuk Mahkemesi
+TARİHİ : 21/02/2014
+NUMARASI : 2013/174-2014/161
+
+Dava dilekçesinde, Kamulaştırma Yasasının 4650 Sayılı Yasayla değişik hükümleri uyarınca, kamulaştırma bedelinin tespiti ve taşınmaz malın idare adına tescili istenilmiştir. Mahkemece davanın kabulüne karar verilmiş, hüküm davalı vekili tarafından temyiz edilmiştir.
+
+Y A R G I T A Y K A R A R I
+
+Temyiz isteminin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+Dosyadaki yazılara, kararın dayandığı kanıtlarla yasal gerektirici nedenlere ve özellikle kanıtların takdirinde bir isabetsizlik görülmemesine göre sair temyiz itirazları yerinde değildir.
+Ancak;
+2942 sayılı Kamulaştırma Yasası'nın 4650 sayılı Yasayla değişik 15. maddesinin son fıkrasında; bilirkişilerce -aynı Yasanın 11. maddesinin (f) bendi hükmü gözetilerek- yapılacak değer tespitinde, idarece belgelerin mahkemeye verildiği günün (dava tarihinin) esas tutulacağı öngörüldüğünden, davanın açıldığı 2013 yılı İncesu ilçe verilerin esas alınarak kamulaştırma bedelinin tespit edilmesi gerekirken, bilirkişi kurulunca Kayseri İl Merkezi 2012 yılı verilerinin esas alınarak değer biçilmesi doğru görülmemiştir.
+Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA, temyiz peşin harcının istek halinde temyiz edene iadesine, 22.09.2014 gününde oybirliğiyle karar verildi.
