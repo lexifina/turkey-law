@@ -1,0 +1,19 @@
+1. Hukuk Dairesi 2014/175 E. , 2014/14604 K.
+
+"İçtihat Metni"MAHKEMESİ : SİİRT 2. ASLİYE HUKUK MAHKEMESİ
+TARİHİ : 07/11/2013
+NUMARASI : 2013/388-2013/832
+
+Yanlar arasında görülen elatmanın önlenmesi ve ecrimisil davası sonunda yerel mahkemece davanın reddine ilişkin olarak verilen karar davacı tarafından yasal süre içerisinde temyiz edilmiş olmakla dosya incelendi, Tetkik Hâkimi raporu okundu, açıklamaları dinlendi, gereği görüşülüp düşünüldü.
+
+-KARAR-
+
+Dava; çaplı taşınmaza elatmanın önlenmesi ve ecrimisil isteklerine ilişkindir.
+Mahkemece, davaya konu edilen 10 nolu bağımsız bölümün davalıya ait olduğu gerekçesiyle davanın reddine karar verilmiş, hüküm davacı tarafından temyiz edilmiştir.
+Ne var ki, ileri sürülen hususların değerlendirilebilmesi öncelikle yöntemine uygun olarak açılmış ve harçlandırılmış bir dava ile mümkündür.
+Oysa dava dilekçesinde; dava değerinin talep edilen ecrimisil miktarı kadar gösterildiği ve bu değer üzerinden harç yatırıldığı, elatmanın önlenmesi isteği bakımından bir değer gösterilmediği, yargılama sırasında da bu istek yönünden bir açıklama yaptırılmadığı, keşfen elatılan kısmın değerinin saptanmadığı, bu şekilde harç tamamlatılmadan hüküm tesis edildiği görülmektedir.
+Hemen belirtilmelidir ki; iddianın içeriği ve ileri sürülüş biçiminden davanın taşınmaz malın aynına ilişkin olduğu ve konusunu oluşturan hakkın para ile değerlendirilmesinin mümkün bulunduğu açıktır. Bu tür davalarda, 1086 sayılı Hukuk Usulü Muhakemeleri Kanununun 413 (6100 sayılı Hukuk Muhakemeleri Kanunu 120. maddesi) ve 492 Sayılı Harçlar Kanununun 16.maddesi uyarınca dava değerinin elatılan yerin değeri ile talep edilen ecrimisil veya tazminatın toplamından, elatmanın önlenmesi isteğinin yanında yıkım isteği de varsa dava değerinin elatılan yerin değeri ile yıkımı istenilen yapı değerinin toplamından (4.3.1953 tarih 10/2 Sayılı İçtihadı Birleştirme Kararı) ibaret olacağı ve belirlenen bu değer üzerinden 492 sayılı Harçlar Kanununun 26, 27, 28, 30 ve 32 maddelerinde öngörüldüğü şekilde işlemlerin yerine getirilerek gerekli olan harcın alınacağı tartışmasızdır.
+Öte yandan, Harçlar Kanunu harç alınmasını veya tamamlanmasını yanların isteklerine bırakmamış; değinilen yönün mahkemece kendiliğinden (re'sen) gözetilmesini hükme bağlamıştır. 492 Sayılı Kanunun 32.maddesinde yargı işlemlerinden alınacak harçlar ödenmedikçe müteakip işlemlerin yapılamayacağı vurgulanırken, 30.maddede "... muhakeme sırasında tespit olunan değerin dava dilekçesinde bildirilen değerden fazla olduğu anlaşılırsa yalnız o celse için muhakemeye devam olunur; takip eden celseye kadar noksan değer üzerinden peşin karar ve ilam harcı tamamlanmadıkça davaya devam edilemeyeceği, HUMK.'nın 409. maddesinde (6100 sayılı HMK'nın 150. maddesinde ) ise; gösterilen süre içinde dosyanın muameleye konulması noksan olan harcın ödenmesine bağlı olduğu hükmüne yer verilmiştir.
+Hal böyle olunca, öncelikle davada ileri sürülen isteklerden elatmanın önlenmesi isteği ile ilgili olarak elatılan kısmın keşfen değerinin saptanması, saptanan dava değeri üzerinden peşin harcın alınması, bu zorunluluk yerine getirildiği takdirde davaya devam edilmesi gerekirken, anılan husus göz ardı edilerek işin esası bakımından hüküm kurulması doğru değildir.
+Kabule göre de; dosyanın esasına uygun olmayan, hatalı bilirkişi raporu esas alınmak suretiyle yazılı şekilde karar verilmiş olması da isabetsizdir.
+Davacı vekilinin temyiz itirazları değinilen yön itibariyle yerindedir. Kabulü ile hükmün öncelikle açıklanan nedenden ötürü (6100 sayılı Yasanın geçici 3.maddesi yollaması ile) 1086 sayılı HUMK.'nın 428.maddesi gereğince BOZULMASINA, bozma nedenine göre işin esasının incelenmesine şimdilik yer olmadığına, alınan peşin hacrın temyiz edene geri verilmesine, 22.09.2014 tarihinde oybirliğiyle karar verildi.
