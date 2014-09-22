@@ -1,0 +1,14 @@
+12. Hukuk Dairesi 2014/19230 E. , 2014/21972 K.
+
+"İçtihat Metni"MAHKEMESİ : İstanbul 24. İcra Hukuk Mahkemesi
+TARİHİ : 18/04/2014
+NUMARASI : 2014/386-2014/466
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki borçlu tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi .. tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+Sair temyiz itirazları yerinde değil ise de;
+Alacaklı tarafından İstanbul 5. Asliye Ticaret Mahkemesi'nin 18.03.2014 tarih ve 2014/119 D. İş sayılı ihtiyati haciz kararının infazı isteğiyle icra dairesine başvurularak borçlu şirketin menkul, gayrimenkul malları ile üçüncü şahıslardaki hak ve alacakları üzerine ihtiyati haciz uygulatıldığı, 21.03.2014 tarihinde alacaklının çeke dayalı olarak kambiyo senetlerine mahsus haciz yolu ile icra takibi başlattığı, borçlunun İstanbul Anadolu 15. Asliye Ticaret Mahkemesi'nde borçlu şirket hakkında görülmekte olan iflasın ertelenmesi davasında verilen 03.02.2014 tarihli tedbir kararına dayanarak takibin iptali ve ihtiyati hacizlerin kaldırılması isteğiyle şikayet yoluyla icra mahkemesine başvurduğu görülmektedir.
+Borçlu şirketin, istemine dayanak yaptığı İstanbul Anadolu 15. Asliye Ticaret Mahkemesi'nin 2014/42 Esas ve 03.02.2014 tarihli tedbir kararı ile “...İİK 206/1. maddesindeki takipler ve rehinli takipler hariç olmak üzere... tüm icra ve iflas takipleri, haciz, ihtiyati haciz, e-haciz, tedbir, satış ve muhafaza işlemlerinin ihtiyati tedbir yoluyla durdurulmasına... " karar verildiği anlaşılmaktadır.
+Bu durumda, 03.02.2014 tarihli tedbir kararında, tedbirin ihtiyati hacizleri kapsayacağı açıkça belirtildiğinden söz konusu tedbir kararı, ihtiyati haczin infazını engeller mahiyette olup; anılan tedbir kararı uyarınca, borçlu şirket hakkında tedbir devam ettiği sürece ihtiyati haciz işlemi uygulanması mümkün değildir.
+Öyleyse, alacaklı tarafından borçlu şirket hakkında 03.02.2014 tarihli tedbir kararından sonra alınan 18.03.2014 tarihli ihtiyati haciz kararına istinaden ihtiyati haciz tatbik edilmesinin ihtiyati tedbir kararı içeriğine uygun olduğunu söyleyebilme olanağı yoktur.
+Hal böyle olunca, mahkemece, ihtiyati hacizlerden önce alınan tedbir kararı gereğince, ihtiyati hacizlerin kaldırılmasına ilişkin şikayetin kabulüne karar verilmesi gerekirken, yanılgılı değerlendirmeyle, bu yöndeki şikayetin reddi isabetsizdir.
+SONUÇ: Borçlunun temyiz itirazlarının kısmen kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 22.09.2014 gününde oybirliğiyle karar verildi.
