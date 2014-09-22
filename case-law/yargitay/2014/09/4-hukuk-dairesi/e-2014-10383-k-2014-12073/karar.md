@@ -1,0 +1,9 @@
+4. Hukuk Dairesi 2014/10383 E. , 2014/12073 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalı ... aleyhine 26/05/2005 gününde verilen dilekçe ile maddi ve manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne dair verilen 10/12/2013 günlü kararın Yargıtay’ca incelenmesi davalı vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+1-Dosyadaki yazılara, kararın bozmaya uygun olmasına, delillerin değerlendirilmesinde bir isabetsizlik bulunmamasına göre aşağıdaki bendin kapsamı dışında kalan temyiz itirazları reddedilmelidir.
+2-Davalının diğer temyiz itirazlarına gelince; dava, haksız eylem nedeniyle maddi ve manevi tazminat istemlerine ilişkindir. Mahkemece, davanın kısmen kabulüne karar verilmiş; hüküm, davalı tarafından temyiz olunmuştur.
+Mahkemece, manevi tazminat isteminin bir bölümü kabul edilmiş; ancak, reddedilen kısım itibariyle davalı yararına avukatlık ücreti takdir edilmemiştir. Karar, bu bakımdan yerinde görülmemiştir. Ne var ki,yanılgının giderilmesi yeniden yargılama yapılmasını gerektirmediğinden; hükmün, HUMK'nun 438. maddesi uyarınca düzeltilerek onanması gerekmiştir.
+SONUÇ: Temyiz olunan kararın, yukarıda (2) nolu bentte gösterilen nedenle hüküm bölümüne: "7-Manevi tazminatın reddedilen kısmı yönünden davalı yararına takdir edilen 1.500,00 TL maktu avukatlık ücretinin davacıdan alınarak davalıya verilmesine" biçimindeki sözcük dizisinin yazılmasına; öteki temyiz itirazlarının ise (1) nolu bentte açıklanan nedenlerle reddine ve kararın düzeltilmiş bu biçiminin ONANMASINA ve peşin alınan harcın istek halinde geri verilmesine 22/09/2014 gününde oybirliğiyle karar verildi.
