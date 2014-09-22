@@ -1,0 +1,14 @@
+12. Ceza Dairesi 2014/4618 E. , 2014/18370 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Dava : Koruma Tedbirleri Nedeniyle Tazminat
+Hüküm : 4.416,50 TL maddi, 3.000 TL manevi tazminatın davalıdan alınarak davacıya verilmesi
+
+Davacı vekilinin 12.04.2011 tarihli dilekçesi ile müvekkilinin bir suç soruşturması nedeniyle tutuklandığını, yapılan yargılama sonunda üzerine atılı suçtan beraatine hükmedildiğini belirterek CMK’nın 141. ve devamı maddeleri gereğince maddi ve manevi tazminat istemine ilişkin açılan davanın kısmen kabulüne ilişkin hüküm, davalı vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Tazminat davasının dayanağını oluşturan İstanbul 13. Ağır Ceza Mahkemesinin 2009/128 Esas – 2010/220 Karar sayılı ceza dava dosyasının incelenmesinde; sanığın (davacının) suç işlemek amacıyla örgüt kurma ve uyuşturucu veya uyarıcı madde ticareti yapma veya sağlama suçlarından tutuklu kaldığı ve yargılama sonunda 12.10.2010 tarihinde beraatine hükmedildiği, kararın 20.10.2010 tarihinde kesinleştiği, tazminat davasının 12.04.2011 tarihinde, CMK’nın 142/1. maddesinde öngörülen süre içinde yetkili ve görevli mahkemeye açıldığı, kanunda öngörülen yasal şartların oluştuğu anlaşılmakla,
+Tazminat davasının dayanağı olan ceza dosyasında davacının fiilen 261 gün tutuklu kalmış olmasına rağmen tutukluluk süresinin 259 gün olarak belirlenmesi ve davacının tutuklu kaldığı döneme ilişkin olarak belirlenen net asgari ücret üzerinden hesaplanacak 4.908 TL’nin maddi tazminat olarak ödenmesine karar verilmesi gerekirken, bilirkişi raporunda brüt asgari ücret üzerinden yasal kesintilerin hatalı yapılması suretiyle belirlenen 4.416,50 TL'nin hükme esas alınması suretiyle maddi tazminatın ve manevi tazminat miktarı belirlenirken objektif bir kriter olmamakla birlikte, hükmedilecek manevi tazminatın davacının sosyal ve ekonomik durumu, üzerine atılı suçun niteliği, tutuklanmasına neden olan olayın cereyan tarzı, tutuklu kaldığı süre,dava tarihinden itibaren faize hükmedilmesine göre ele geçirilen toplam tazminat miktarı ve benzeri hususlar da gözetilmek suretiyle hakkaniyet ölçüsünü aşmayacak bir şekilde, hak ve nesafet kurallarına uygun makul bir miktar olarak tayin ve tespiti gerekirken, 261 gün süreyle tutuklu kalan davacı hakkında hükmedilen manevi tazminat miktarının bu ölçülere uymaksızın eksik olarak tayini; temyiz edenin sıfatına göre bozma nedeni yapılmamıştır.
+
+./.
+-2-
+
+Yapılan incelemeye, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, davalı vekilinin, davanın reddi gerektiğine ve tazminat miktarına ilişkin temyiz itirazlarının reddiyle, eleştirilen husus dışında sair yönleri usul ve kanuna uygun bulunan hükmün isteme uygun olarak ONANMASINA, 22.09.2014 tarihinde oybirliğiyle karar verildi.
