@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2014/7571 E. , 2014/8794 K.
+
+"İçtihat Metni"2313 sayılı Kanuna aykırılık suçundan sanıklar ... ve ...'in yapılan yargılanmaları sırasında;... Ağır Ceza Mahkemesiyle... Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve... Ağır Ceza Mahkemesinin kararındaki gerekçeye göre, yerinde görülmeyen... Asliye Ceza Mahkemesinin 20/11/2013 gün ve 2013/451 E. 2013/556 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 22/09/2014 tarihinde oybirliğiyle karar verildi.
