@@ -1,0 +1,23 @@
+1. Hukuk Dairesi 2014/494 E. , 2014/14605 K.
+
+"İçtihat Metni"MAHKEMESİ : BEYKOZ 2. ASLİYE HUKUK MAHKEMESİ
+TARİHİ : 12/06/2013
+NUMARASI : 2012/387-2013/396
+
+Taraflar arasında görülen ecrimisil davası sonunda, yerel mahkemece davanın kabulüne ilişkin olarak verilen karar davalı vekili tarafından yasal süre içerisinde temyiz edilmiş olmakla dosya incelendi, Tetkik Hâkimi . raporu okundu, açıklamaları dinlendi, gereği görüşülüp düşünüldü;
+
+-KARAR-
+
+Dava, ecrimisil isteğine ilişkindir.
+Dosya içeriğinden ve toplanan delillerden; gaip olmaları nedeniyle payları kayyım tarafından idare edilen kişiler ile davalının çekişme konusu 50 parsel sayılı taşınmazda paydaş oldukları kayden sabittir.
+Davacı kayyım, davalının çekişme konusu 50 parsel sayılı taşınmazın bir kısmını işyeri olarak kiraya vermek suretiyle işgal ettiğini ileri sürerek, ecrimisil istekli eldeki davayı açmış, davalı ise, olağanüstü zamanaşımına dayalı olarak tapu iptal-tescil davası açtığını, ayrıca intifadan men koşulunun yerine getirilmediğini belirterek davanın reddini savunmuştur.
+Mahkemece, davalının işgalinin haksız olduğu gerekçesiyle davanın kabulüne karar verilmiştir.
+Bilindiği, gerek öğretide ve gerekse yargısal uygulamalarda ifade edildiği üzere ecrimisil, diğer bir deyişle haksız işgal tazminatı, zilyet olmayan malikin, malik olmayan kötüniyetli zilyetten isteyebileceği bir tazminat olup, 08.03.1950 tarih 22/4 sayılı İçtihadı Birleştirme Kararında, fuzuli işgalin tarafların karşılıklı birbirine uygun iradeleri ile kurduğu kira sözleşmesine benzetilemeyeceği, niteliği itibarı ile haksız bir eylem sayılması gerektiği, haksız işgal nedeniyle oluşan zararın tazmin edilmesi gerekeceği vurgulanmıştır. Ecrimisil, haksız işgal nedeniyle tazminat olarak nitelendirilen özel bir zarar giderim biçimi olması nedeniyle, en azı kira geliri karşılığı zarardır. Bu nedenle, haksız işgalden doğan normal kullanma sonucu eskime şeklinde oluşan olumlu zarar ile kullanmadan kaynaklanan olumlu zarar ile malik ya da zilyedin yoksun kaldığı fayda (olumsuz zarar) ecrimisilin kapsamını belirler. Haksız işgal, haksız eylem niteliğindedir (YHGK'nin 25.02.2004 gün ve 2004/1-120-96 sayılı kararı).
+25.05.1938 tarih ve 29/10 sayılı Yargıtay İçtihadı Birleştirme Kararı ve Yargıtay'ın aynı yoldaki yerleşmiş içtihatları uyarınca ecrimisil davaları beş yıllık zamanaşımına tabi olup bu beş yıllık süre dava tarihinden geriye doğru işlemeye başlar.
+Öte yandan, ecrimisil hesabı uzmanlık gerektiren bir husus olup, taşınmazın niteliğine uygun bilirkişi marifetiyle keşif ve inceleme yapılarak ve taleple bağlı kalınarak haksız işgal tazminatı miktarı belirlenmelidir. Alınan bilirkişi raporu, somut bilgi ve belgeye dayanmalı, tarafların ve hakimin denetimine açık olmalı ve değerlendirmenin gerekçelerinin bilimsel verilere uygun şekilde HMK'nin 266 vd. maddelerine uygun olarak açıklanması gereklidir.
+Bu nedenle, eğer arsa ve binalarda kira esasına göre talep varsa, taraflardan emsal kira sözleşmeleri istenmeli, gerekirse benzer nitelikli yerlerin işgal tarihindeki kira bedelleri araştırılıp, varsa emsal kira sözleşmeleri de getirtilmeli, dava konusu taşınmaz ile emsalin somut karşılaştırması yapılmalı, üstün veya eksik tarafları belirlenmelidir.
+İlke olarak, kira geliri üzerinden ecrimisil belirlenmesinde, taşınmazın dava konusu ilk dönemde mevcut haliyle serbest şartlarda getirebileceği kira parası, emsal kira sözleşmeleri ile karşılaştırılarak, taşınmazın büyüklüğü, niteliği ve çevre özellikleri de nazara alınarak yöredeki rayiçe göre belirlenir. Sonraki dönemler için ecrimisil değeri ise ilk dönem için belirlenen miktara ÜFE artış oranının tamamının yansıtılması suretiyle bulunacak miktardan az olmamak üzere takdir edilir.
+Somut olayda; mahkemece taşınmaz başında keşif yapılmış ise de alınan bilirkişi raporunun hüküm kurmaya elverişli olduğunu söyleyebilme olanağı yoktur.
+Şöyle ki; taraflardan emsal kira sözleşmelerinin istenmediği, benzer nitelikteki yerlerin işgal tarihindeki bedellerinin araştırılmadığı, dava konusu taşınmaz ile emsalin somut karşılaştırması yapılmadığı görülmektedir.
+Hal böyle olunca; yukarıda belirtilen ilke ve açıklamalar doğrultusunda araştırma ve incelemenin yapılması, bilirkişiden yukarıda değinilen hususları yansıtır şekilde denetime elverişli rapor alınması, varılacak sonuca göre bir karar verilmesi gerekirken eksik bilirkişi raporu ile yetinilerek yazılı şekilde hüküm kurulmuş olması isabetsizdir.
+Davalının temyiz itirazı değinilen yönler itibariyle yerindedir. Kabulüyle, hükmün açıklanan nedenlerle (6100 sayılı Yasanın geçici 3.maddesi yollaması ile) 1086 sayılı HUMK'un 428.maddesi gereğince BOZULMASINA, alınan peşin harcın temyiz edene geri verilmesine, 22.09.2014 tarihinde oybirliğiyle karar verildi.
