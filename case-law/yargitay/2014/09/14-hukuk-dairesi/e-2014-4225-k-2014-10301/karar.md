@@ -1,0 +1,8 @@
+14. Hukuk Dairesi 2014/4225 E. , 2014/10301 K.
+
+"İçtihat Metni"MAHKEMESİ :Tüketici Mahkemesi
+
+Davacılar vekili tarafından, davalılar aleyhine 15.03.2005, 23.03.2005, 21.03.2005 gününde verilen dilekçeler ile asıl ve birleştirilen davalarda yüklenicinin temlikine dayalı tapu iptali ve tescil ikinci kademede tazminat istenmesi üzerine yapılan muhakeme sonunda; tapu iptali ve tescil ile tazminat taleplerinden feragat edildiğinden feragat nedeniyle davanın reddine, davalı ... hakkında açılan davanın reddine dair verilen 19.12.2013 günlü hükmün Yargıtayca, duruşmalı olarak incelenmesi davacılar ..., ... ... ve ... vekili ile duruşmasız temyizi davacı ... vekili, davacı ... vekili, davalı arsa sahibi... vekili ile katılma yollu davalı ... tarafından istenilmekle, tayin olunan 23.09.2014 günü için yapılan tebligat üzerine temyiz eden davacı ... vekili Av. ...... davacı ... vekili Av. ..., davacı ... vekili Av. ..., davacı ......v.d. vekili Av. ... geldiler. Başka gelen olmadı. Açık duruşmaya başlandı. Süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra gelenlerin sözlü açıklamaları dinlendi. Duruşmanın bittiği bildirildi. İş karara bırakıldı. Bilahare dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+_K A R A R_
+Dosya içerisinde; hükmü temyiz eden arsa sahibi ... vekili ile katılma yollu temyiz talebinde bulunan ... vekilinin temyiz karar ve başvuru harcı yatırdığına dair belgeye rastlanamamıştır.
+Adı geçen davalılar "tüketici" olmadıklarından HUMK'nın 434/3 maddesince işlem yapılarak Dairemize gönderilmek üzere dosyanın MAHALLİNE İADESİNE, 23.09.2014 gününde oybirliği ile karar verildi.
