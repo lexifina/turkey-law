@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2014/7624 E. , 2014/8888 K.
+
+"İçtihat Metni"İhtiyati tedbir kararına aykırılık suçundan sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; ... Sulh Ceza Mahkemesiyle ... Asliye Hukuk Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve ... Sulh Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... Asliye Hukuk Mahkemesinin 27/04/2012 gün ve 2012/341 E. 2012/89 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 23/09/2014 tarihinde oybirliğiyle karar verildi.
