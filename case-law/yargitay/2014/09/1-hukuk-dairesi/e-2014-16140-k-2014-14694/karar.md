@@ -1,0 +1,17 @@
+1. Hukuk Dairesi 2014/16140 E. , 2014/14694 K.
+
+"İçtihat Metni"MAHKEMESİ : KARŞIYAKA 2. SULH HUKUK MAHKEMESİ
+TARİHİ : 10/04/2014
+NUMARASI : 2013/1346-2014/420
+
+Taraflar arasında görülen tapu kaydında düzeltim davası sonunda, yerel mahkemenin görevsizliğine ilişkin olarak verilen karar davacı tarafından yasal süre içerisinde temyiz edilmiş olmakla dosya incelendi, Tetkik Hakimi raporu okundu, açıklamaları dinlendi, gereği görüşülüp düşün
+
+-KARAR-
+
+Dava, kayıt maliki ile davacının murisinin aynı kişi olduğunun tespiti isteğine ilişikin olup, 6100 sayılı Hukuk Muhakemeleri Kanunu'nun(HMK) yürürlüğü zamanında asliye hukuk mahkemesinde açılmış; anılan mahkemece, uyuşmazlığın sulh hukuk mahkemesinde görülmesi gerektiği belirtilerek görevsizliğe hükmedilmiş, hüküm temyiz edilmeksizin kesinleşmiş ve dosya sulh hukuk mahkemesine gönderilmiş; sulh hukuk mahkemesi de, davanın mülkiyet hakkına yönelik bulunduğu ve asliye hukuk mahkemesinin görevinde kaldığı gerekçesiyle görevsizlik kararı vermiştir.
+Bilindiği üzere, HMK'nın 382/1 maddesinde; "Çekişmesiz yargı, hukukun, mahkemelerce, aşağıdaki üç ölçütten birine veya birkaçına göre bu yargıya giren işlere uygulanmasıdır" hükmüne yer verilmiş; bu ölçütler ise ilgililer arasında uyuşmazlık olmayan haller, ilgililerin ileri sürebileceği herhangi bir hakkın bulunmadığı haller ve hakimin re’sen harekete geçtiği haller olarak ifade edilmiştir.
+Kanunda çekişmesiz yargı işlerinin neler olduğu, önce genel çerçevesi belirlenerek daha sonra da mümkün olduğunca sayılarak belirtilmiştir. Ancak bu sayma sınırlı olmadığından, yasa maddesinde sayılmayan fakat çekişmesiz yargı ölçütlerini taşıyan diğer işlerin de çekişmesiz yargı işi olarak kabulü gerekir. Başka bir ifadeyle, 382. maddede sayılmamakla beraber çekişmesiz yargının ölçütlerinden birini veya birkaçını taşıyan bir iş de çekişmesiz yargı işi olarak değerlendirilebilir.
+Bu tür işlerde, talep eden taraf ile hasım gösterilen Tapu Müdürlüğü arasında bir uyuşmazlık yoktur. Tapu Müdürlüğü davada sadece yasal hasım olarak yer almaktadır. Gerçekte, yargılamada taraf değil, sadece ilgilidir. İlgililerin uzlaşması halinde çekişmenin ortadan kalktığından söz edilemiyeceği gibi, ilgili tarafın davayı kabulü de sonuç doğurmaz. Taraflar arasında bu anlamda gerçek bir çekişmenin varlığı söz konusu değildir.
+Diğer taraftan, 382. maddenin 2-ç/1 fıkrasında "Taşınmaz üzerinde taraf oluşturulmasına ve hak ihlaline sebebiyet vermeyecek düzeltmelerin yapılması" çekişmesiz yargı işi olarak sayılmış olup, niteliği itibariyle tapu kayıt maliki ile davacının ya da murisinin aynı kişi olduğunun tespiti işleri de bu tanıma uymaktadır.
+Hal böyle olunca, davada ileri sürülen isteğin HMK'nın 382. maddesi kapsamında çekişmesiz yargı işlerinden bulunduğu ve aynı Kanunun 383. maddesi uyarınca uyuşmazlığın Sulh Hukuk Mahkemesinde görülmesi gerektiği dikkate alınarak işin esasının incelenmesi, istenen tespit ve düzeltmenin mülkiyetin nakli sonucunu doğuracağı kanaatine varılması halinde ise davanın reddedilmesi yerine görevsizlik kararı verilmesi doğru değildir.
+Davacının temyiz itirazı açıklanan nedenden ötürü yerindedir. Kabulü ile, hükmün (HMK'nın geçici 3. maddesi yollamasıyla) 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu'nın 428. maddesi uyarınca BOZULMASINA, bozma nedenine göre diğer hususların incelenmesine şimdilik yer olmadığına, alınan peşin harcın temyiz edene geri verilmesine, 23.09.2014 tarihinde oybirliğiyle karar verildi.
