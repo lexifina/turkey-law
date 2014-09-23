@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2013/23942 E. , 2014/18550 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm : TCK'nın 85/1, 62/1, 50/1a-4, 52/2-4. maddeleri gereğince mahkûmiyet
+
+Taksirle öldürme suçundan sanığın mahkumiyetine ilişkin hüküm, mahalli Cumhuriyet savcısı ile sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Olay günü gündüz saat 17:30 sıralarında, meskun mahalde, dört yönlü kontrolsüz kavşakta kamyoneti ile seyir halinde olan sanığın, yoldan geçmekte olan çocuğa aracın sağ tarafı ile çarpıp arka tekeri ile üzerinden geçerek ölümüne sebep olduğu, olay sonrası alınan savunmasında “kavşaktan sağa doğru aracı ile pazar yerine girmek istediğini ancak yolun kapalı olduğunu görünce geri manevra yaparak olduğu yerde döndüğünü daha sonra gelmekte olduğu yöne tekrar aracı çevirdiğini, bu sırada aracın sağ tarafında 12-13 yaşlarında iki tane çocuk gördüğünü dikkatli bir şekilde yoluna devam ettiğini, daha sonra tekrar yukarı doğru dönmek istediğinde aracın arka sağ tarafından bir ses geldiğini hemen firene bastığını araçtan indiğinde bir kız çocuğunun yerde yattığını gördüğü” şeklindeki beyanı ve aracın arka tekerleği ile üzerinden geçmesi şeklindeki oluş karşısında sanığın asli kusurlu olduğu ve hükme esas alınan keşif sonrası düzenlenen raporun oluşa uygun olduğu ve mahkemenin kabulünde bir isabetsizlik bulunmadığı anlaşılmakla yeniden bilirkişi raporu alınması yönünde bozma öneren görüşe iştirak edilmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın, kusura; mahalli Cumhuriyet savcısının, TCK'nın 53/6. maddesinin uygulanması gerektiğine ilişkin temyiz itirazlarının reddiyle, hükmün isteme aykırı olarak ONANMASINA, 23.09.2014 tarihinde oybirliğiyle karar verildi.
