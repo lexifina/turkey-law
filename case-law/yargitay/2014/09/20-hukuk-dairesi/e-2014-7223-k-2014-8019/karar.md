@@ -1,0 +1,11 @@
+20. Hukuk Dairesi 2014/7223 E. , 2014/8019 K.
+
+"İçtihat Metni"MAHKEMESİ:Kadastro Mahkemesi
+
+Taraflar arasındaki davadan dolayı yerel mahkemece verilen hüküm davacı ... Yönetimi tarafından temyiz edilmekle, dosya incelendi gereği düşünüldü:
+K A R A R
+Temyiz incelemesi yapılabilmesi için;
+1) Çekişmeli taşınmazın bulunduğu yörede yapıldığı anlaşılan 6831 sayılı yasanın 2/B madde uygulamasına ilişkin işe başlama, çalışma, işi bitirme ve sonuçlarının askı ilan tutanakları ile taşınmazın bulunduğu yeri ilgili orman tahdit sınır noktalarıyla birlikte gösterir 2/B madde uygulamasına ilişkin orjinalinden çekilmiş onaylı orman tahdit harita örneğinin bulunduğu yerden getirtilerek,
+2) Dava dosyasının, raporları hükme dayanak yapılan orman ve fen bilirkişilerine verilerek; orman kadastro haritası ile kadastro paftası birbiri üzerine aplike edilmek suretiyle, dava dilekçesi ve ekindeki krokide davalı alan olarak gösterilen bölümün, orman sınırları içinde kalan bölümüyle 2/B madde uygulamasına konu edilen bölümünün kroki üzerinde gösterilmesi, yine, Orman Yönetiminin dava dilekçesi ve ekindeki krokiye göre 2/B madde uygulamasının iptalini istediği bölümün kadastro paftası, 1981 tarihli memleket haritası ile dayanağı hava fotoğrafları ve 2/B madde haritası ölçekleri eşitlenerek çakıştırılmak suretiyle düzenlenecek haritalar üzerinde gösterilmesi, yine, 1982 tarihli memleket haritasının dayanağı hava fotoğraflarının, stereoskop aleti vasıtasıyla üç boyutlu incelemesi yapılarak, taşınmazlar üzerindeki bitki örtüsünün niteliği ile bitki örtüsünü oluşturan ağaçların cinsi, yaşı, kapalılık oranı, hakim ağaç türü, kullanım şekli ile memleket haritası ve hava fotoğraflarındaki belirlemeye göre 2/B'lik alanın 31.12.1982 tarihinden önce nitelik yitirip yitirmediği hususunu da açıklayıcı krokili ek rapor alınarak,
+bu dosya içine konulması; ayrıca, dava dosyasının 6100 sayılı Kanunun geçici 3. maddesi atfıyla H.U.M.K.'nun 433/3. maddesi ve Hukuk Muhakemeleri Kanunu Yönetmeliğine uygun olarak tarih ve işlem sırasına göre düzenlenip, dizi pusulasına bağlandıktan sonra gönderilmesi gerekmektedir.
+SONUÇ: Değinilen eksiklikler giderilmek üzere, dosyanın yerel mahkemeye gönderilmesine 23/09/2014 günü oy birliği ile karar verildi.
