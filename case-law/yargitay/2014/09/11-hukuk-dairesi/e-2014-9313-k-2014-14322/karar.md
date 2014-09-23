@@ -1,0 +1,12 @@
+11. Hukuk Dairesi 2014/9313 E. , 2014/14322 K.
+
+"İçtihat Metni"
+MAHKEMESİ :FİKRİ VE SINAÎ HAKLAR HUKUK MAHKEMESİ
+
+Taraflar arasında görülen davada ... 1. Fikri ve Sınaî Haklar Hukuk Mahkemesi’nce verilen 11/06/2013 gün ve 2012/139-2013/286 sayılı kararı onayan Daire’nin 18/02/2014 gün ve 2013/13577-2014/2792 sayılı kararı aleyhinde davalı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği görüşülüp düşünüldü:
+Davacı vekili, davalının adına tescili 2000/19967 sayılı "... ", 2006/322235 sayılı "... " markalarını kullanmadığını ileri sürerek, davalı adına tescilli markaların 25. sınıfta yer alan "ayak giysileri: ayakkabılar, çizmeler, botlar, terlikler, patikler ve bunların parçaları, spor ayakkabıları..." için 556 sayılı KHK'nın 14, 42/1-c maddesi uyarınca hükümsüzlüğüne, sicilden terkinine karar verilmesini talep ve dava etmiştir.
+Davalı vekili, davanın reddini istemiştir.
+Mahkemece, davanın kısmen kabulüne dair verilen karar davalı vekilinin temyizi üzerine Dairemizce onanmıştır.
+Davalı vekili bu kez karar düzeltme isteminde bulunmuştur.
+Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere ve Anayasa Mahkemesi’nin 09.04.2014 gün 2013/147 esas, 2014/75 karar sayılı 556 sayılı Markaların Korunması Hakkında Kanun Hükmünde Kararname'nin 42.maddesinin birinci fıkrasının (c) bendinin Anayasa'nın 91. maddesinin birinci fıkrası uyarınca Anayasa'ya aykırı olduğuna ve iptaline ilişkin kararının aynı KHK'nın 14. maddesi uyarınca markanın iptali hukuki sonucunu doğurması nedeniyle işbu davada varılan sonuca bir etkisinin bulunmayacağının da anlaşılmış olmasına göre davalı vekilinin HUMK'nın 440.maddesinde sayılan hallerden hiçbirisini ihtiva etmeyen karar düzeltme isteğinin reddi gerekir.
+SONUÇ:Yukarıda açıklanan nedenlerle,davalı vekilinin karar düzeltme isteğinin HUMK.nun 442.maddesi gereğince REDDİNE, alınması gereken 52,40 TL karar düzeltme harcı peşin ödenmiş olduğundan yeniden alınmasına yer olmadığına, 3506 sayılı Yasa ile değiştirilen HUMK'nın 442/3. maddesi hükmü uyarınca, takdiren 228,00 TL para cezasının karar düzeltilmesini isteyenden alınarak Hazine’ye gelir kaydedilmesine, 23/09/2014 tarihinde oybirliğiyle karar verildi.
