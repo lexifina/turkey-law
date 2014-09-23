@@ -1,0 +1,13 @@
+12. Hukuk Dairesi 2014/17778 E. , 2014/22238 K.
+
+"İçtihat Metni"MAHKEMESİ : İstanbul 6. İcra Hukuk Mahkemesi
+TARİHİ : 16/04/2014
+NUMARASI : 2013/541-2014/367
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki şikayetçi tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Alacaklı tarafından borçlular hakkında kambiyo senetlerine mahsus haciz yoluyla yapılan icra takibinde 16.05.2013 günü borçlu adresinde yapılan hacizde düzenlenen haciz tutanağında şikayetçi Sönmez Üsküdar'ın icra kefili olduğu ve adı geçene henüz bir icra emri tebliğ edilmeden 23.05.2013 tarihinde icra mahkemesine başvurusunda eşinin rızası bulunmaması nedeniyle BK. 584. maddesi uyarınca icra kefaletinin geçersiz olduğunu ileri sürerek iptalini istediği anlaşılmıştır.
+İcra kefaletinin geçersizliği nedeniyle iptali istemi yargılamayı gerektireceğinden, genel mahkemede ileri sürülebilecek bir husus olup, şikayet yoluyla icra mahkemesine başvurularak iptali talep edilemez.
+Ancak, İİK.nun 38.maddesi uyarınca icra dairesindeki kefaletler, ilamların icrası hakkındaki hükümlere tabidir. Buna göre ilamlı icra takibine konu edilebilmesi, bir diğer ifade ile icra kefiline icra emri tebliğ edilebilmesi için icra kefaletinin yasada öngörülen şekil şartlarına uygun olarak yapılmış olması gerekir. Bu nedenle de icra emri tebliği üzerine İİK. nun 16.maddesine göre şikayet yoluyla icra mahkemesine başvurulması halinde mahkemece icra kefalet işleminin İİK. nun 38.maddesi uyarınca ilamlı icra takibine konu edilip edilemeyeceği değerlendirilerek bir karar verilmesi gerekir.
+Somut olayda şikayet tarihinde, icra takip dosyasında şikayetçiye tebliğ edilmiş bir icra emrinin bulunmadığı görülmüştür. Şikayetçinin talebi ise icra kefaletinin iptaline ilişkindir.
+Bu durumda mahkemece, icra kefilliğinin geçersizliğine ilişkin şikayetin, şikayet hakkı doğmadığından reddine karar verilmesi gerekirken yazılı gerekçe ile ret kararı verilmesi isabetsiz ise de sonuçta istem reddedildiğinden, sonucu itibariyle doğru olan kararın onanması gerekmiştir.
+SONUÇ: Şikayetçinin temyiz itirazlarının reddi ile sonucu doğru mahkeme kararının yukarıda yazılı nedenlerle İİK. 366. ve HUMK. 438. maddeleri uyarınca (ONANMASINA), alınması gereken 25,20 TL temyiz harcından, evvelce alınan harç varsa mahsubu ile eksik harcın temyiz edenden tahsiline, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 23/09/2014 gününde oybirliğiyle karar verildi.
