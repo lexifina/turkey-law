@@ -1,0 +1,10 @@
+15. Ceza Dairesi 2013/6577 E. , 2014/15322 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık, hizmet nedeni ile güveni kötüye kullanma
+HÜKÜM : Beraat
+
+Dosya incelenerek gereği düşünüldü;
+Güveni kötüye kullanma suçunun oluşabilmesi için; failin bir malın zilyedi olması,malın iade edilmek veya belirli bir şekilde kullanmak üzere faile rızayla tevdi ve teslim edilmesi,failin kendisine verilen malı,veriliş gayesinin dışında,zilyedi olduğu malda malikmiş gibi satması, rehnetmesi tüketmesi,değiştirmesi veya bozması ve benzeri şekillerde tasarrufta bulunması ya da devir olgusunu inkar etmesi şeklinde, kendisine veya başkasına yarar sağlaması gerekmektedir.
+Sanık ...'nın katılana ait ... Otomotiv şirketinin İzmir ... ... ... ... ...adresinde bulunan ofisinin yetkilisi olduğunu, 31/05/2009 tarihinde katılanın sanık ...'yı işten çıkardığı ancak sanığın daha önce kendisine teslim edilen şirkete ait ... plakalı araç ile ... marka dizüstü bilgisayarın şirkete teslim etmediği ayrıca şirket kasasından 8.500 TL parayı da alarak hırsızlık ve hizmet nedeni ile güveni kötüye kullanma suçunu işlediği iddia edilen somut olayda; yargılama sırasında defaatlerce katılan şirketten bilirkişi incelemesi yaptırılmak üzere defter ve belgelerinin sunulması ve şirketin yetkililerinden ...'nın tanık olarak dinlenmesi gayesi ile adres ve kimlik bilgilerinin bildirilmesi istenmesine karşın katılan vekilinin defter ve belgelerle tanığa ulaşılamadığı yönündeki beyanı karşısında bilirkişi incelemesi yaptırılamadığı ve tanığın dinlenemediği bu kapsamda sanığın üzerine atılı suçları işlediği yönünde katılanın soyut kalan iddiası dışında her türlü şüpheden uzak kesin ve inandırıcı delil bulunmadığı anlaşılmakla mahkemenin sanığın beraatine yönelik kabul ve uygulamasında bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, katılan vekilinin temyiz itirazlarının reddiyle hükmün ONANMASINA, 23/09/2014 tarihinde oybirliğiyle karar verildi.
