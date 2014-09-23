@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2014/20088 E. , 2014/18262 K.
+
+"İçtihat Metni"Davacı .... adına Av. ... ile davalı SGK Başkanlığı adına Av. ... arasındaki dava hakkında ... 1. İş Mahkemesi’nden verilen 19.12.2013 gün ve 2013/310-2013/554 sayılı hükmün, Dairemizin 01.04.2014 tarih ve 6318/7446 sayılı ilamı ile onanmasına karar verilmiştir. Davacı vekilince bu kez Dairemizin anılan kararının düzeltilmesi 02.06.2014 günü dilekçeyle istenilmiş olmakla dosya incelendi, gereği konuşulup düşünüldü.
+5521 sayılı İş Mahkemeleri Kanununun 8. maddesinin son fıkrasında, iş mahkemelerinden verilen hükümlerin Yargıtay tarafından incelenip karara bağlanmasından sonra bu kararlara karşı karar düzeltme yoluna başvurulamayacağı öngörülmüş olup özellikle, temyiz yoluna başvurmayan taraf yararına hükmün bozulamayacağı veya düzeltilerek onanamayacağı yönündeki temel usul hukuku ilkesi karşısında onama ilamında herhangi bir maddi hatanın da bulunmadığı gözetildiğinde davacı vekilinin karar düzeltme istemi niteliğini taşıyan başvurusunun reddi gerekmektedir.
+S O N U Ç : Yukarıda açıklanan nedenle karar düzeltme isteminin REDDİNE, 23.09.2014 gününde oybirliğiyle karar verildi.
