@@ -1,0 +1,11 @@
+11. Hukuk Dairesi 2014/9851 E. , 2014/14327 K.
+
+"İçtihat Metni"
+
+Taraflar arasında görülen davada verilen 19/08/2013 gün ve 2013/5-2013/32 D.İş sayılı kararı bozan Daire’nin 16.01.2014 gün ve 2013/18075-2014/900 sayılı kararı aleyhinde borçlu vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği görüşülüp düşünüldü:
+İhtiyati haciz isteyen vekili, dava dışı . tarafından borçlu ...'a kullandırılan krediden kaynaklı alacak ile ilgili temlik sözleşmesi uyarınca davacı şirkete devir ve temlik edildiğini, borçlunun kullanmış olduğu kredi borcunu zamanında ödemediğini, 21/10/2009 tarih itibariyle faiz ve masraflar hariç olmak üzere 46.278,78 TL borçlu bulunduğunu, alacağa ilişkin bir teminat bulunmadığını ve borçlunun mal kaçırma amacında olduğundan bu tutar için ihtiyati hacze karar verilmesini talep ve dava etmiştir.
+Karşı taraf vekili, ihtiyati haciz talebinin reddine karar verilmesini talep etmiştir.
+Mahkemece, ihtiyati haciz isteminin reddine dair verilen karar ihtiyati haciz isteyen vekilinin temyizi üzerine alacaklı yararına bozulmuştur.
+Bu kez borçlu vekili karar düzeltme isteminde bulunmuştur.
+Yargıtay ilamında benimsenen gerektirici sebeplere ve ihtiyati haciz isteminin 01.03.2013 tarihinde talep edilmesine rağmen borçlu vekilinin karar düzeltme dilekçesine ekli tensip tutanağından itirazın iptali davasının 13.09.2013 tarihinde açıldığının anlaşılmış bulunmasına göre borçlu vekilinin HUMK'nın 440. maddesinde sayılan hallerden hiçbirini ihtiva etmeyen karar düzeltme isteminin reddi gerekir.
+SONUÇ: Yukarıda açıklanan nedenlerle, borçlu vekilinin karar düzeltme isteğinin HUMK'nın 442. maddesi gereğince REDDİNE, alınması gereken 52,40 TL karar düzeltme harcı peşin ödenmiş olduğundan yeniden alınmasına yer olmadığına, 3506 sayılı Yasa ile değiştirilen HUMK'nın 442/3. maddesi hükmü uyarınca, takdiren 228,00 TL para cezasının karar düzeltilmesini isteyenden alınarak gelir kaydedilmesine, 23.09.2014 tarihinde oybirliğiyle karar verildi.
