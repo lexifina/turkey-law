@@ -1,0 +1,9 @@
+16. Hukuk Dairesi 2013/14263 E. , 2014/10362 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında ... Köyü çalışma alanında bulunan 193 ada 15 parsel sayılı 1.344,54 metrekare yüzölçümündeki taşınmaz miras yoluyla gelen hak, paylaşma ve kazandırıcı zamanaşımı zilyetliği nedeniyle davalı ... adına, aynı nedenle 193 ada 14 parsel sayılı 10.030,00 metrekare yüzölçümündeki taşınmaz ise davacı ... adına tespit edilmiştir. Davalı ...'un itirazı Kadastro Komisyonunca kabul edilerek, krokide (A) harfi ile gösterilen 911,75 metrekare yüzölçümündeki taşınmaz bölümünün 193 ada 14 parsel sayılı taşınmazdan ifraz edilerek 193 ada 15 parsel sayılı taşınmaza ilave edilmesine, 193 ada 15 parsel sayılı taşınmazın yüzölçümünün 2.256,29 metrekare, 193 ada 14 parsel sayılı taşınmazın yüzölçümünün ise 9.118,25 metrekare olarak düzeltilmesine karar verilmiştir. Davacı ..., tapu kaydına dayanarak, 05.11.2008 tarihli krokide (A) harfi ile gösterilen 911,75 metrekare yüzölçümündeki bölüme yönelik dava açmıştır. Yargılama sırasında davalı ..., 26.10.2007 tarihli anlaşma tutanağına dayanmıştır. Mahkemece yapılan yargılama sonunda davanın reddine, çekişmeli 193 ada 14 ve 15 parsel sayılı taşınmazların komisyon tutanağı gibi tapuya tesciline karar verilmiş; hüküm, davacı ... tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı bakiye temyiz karar harcının temyiz eden davacıdan alınmasına, 23.09.2014 gününde oybirliği ile karar verildi.
