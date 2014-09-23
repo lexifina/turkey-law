@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2014/7582 E. , 2014/8907 K.
+
+"İçtihat Metni"Resmi belgede sahtecilik suçundan sanıklar ..., ... ve ...'nun yapılan yargılanmaları sırasında; ... Asliye Ceza Mahkemesiyle ... 7. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve ... 7. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... Asliye Ceza Mahkemesinin 31/03/2010 gün ve 2010/35 E. 2010/43 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 23/09/2014 tarihinde oybirliğiyle karar verildi.
