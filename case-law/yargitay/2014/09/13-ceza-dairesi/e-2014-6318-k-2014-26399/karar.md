@@ -1,0 +1,13 @@
+13. Ceza Dairesi 2014/6318 E. , 2014/26399 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Tekerrüre esas sabıkası bulunan sanık hakkında TCK'nın 58. maddesinin uygulanması gerektiğinin gözetilmemesi ise karşı temyiz bulunmadığından bozma nedeni yapılmamıştır.
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye, hakimin takdirine göre; suçun sanık tarafından işlendiğini kabulde usul ve yasaya aykırılık bulunmadığı anlaşılmış, diğer temyiz itirazları yerinde görülmemiştir.
+Ancak;
+1-Sanığın suçlamayı kabul etmediği, müştekinin suça konu stepne lastiğinin 07:20 sıralarında çalındığını komşusundan öğrendiğini beyan ettiği, UYAP'tan alınan güneş doğuş batış çizelgesine göre olay günü güneşin saat 04:55'de doğduğunun anlaşılması karşısında, hırsızlık suçunun 5237 sayılı TCK'nın 6/1-e maddesi tanımlaması uyarınca gece sayılan zaman diliminde işlendiğinin kesin olarak belli olmaması nedeniyle, şüpheden sanık yararlanır ilkesi gereğince hırsızlık eyleminin gündüz vakti işlendiğinin kabulü ile hüküm kurulması gerekirken, 5237 sayılı TCK'nın 143. maddesince artırım yapılarak fazla ceza tayin edilmiş olması,
+2-Sanıktan tahsiline karar verilen toplam 12 TL yargılama giderinin inceleme tarihi itibariyle 6183 sayılı Amme Alacaklarının Tahsil Usulü Hakkında Kanunun 106. maddesindeki terkin edilmesi gereken tutardan (20 TL'den) daha az olması nedeniyle 5271 sayılı CMK'nın 324/4. maddesi gereğince Devlet hazinesine yüklenilmesi gerektiğinin gözetilmemesi,
+Bozmayı gerektirmiş, sanık ...'ın temyiz istemi bu itibarla yerinde görülmüş olduğundan, hükmün açıklanan nedenlerle tebliğnameye aykırı olarak BOZULMASINA, bozma nedenleri yeniden yargılama yapılmasını gerektirmediğinden, 5320 sayılı Yasa'nın 8/1. maddesi yollamasıyla, 1412 sayılı CMUK’un 322. maddesinin verdiği yetkiye dayanılarak, hüküm fıkrasından 5237 sayılı TCK'nın 143. maddesinin uygulanmasına ilişkin bölümün çıkartılarak, aynı yasanın 142/1-b, maddesi gereğince sonuç cezanın 2 yıl hapis cezası olarak belirlenmesine ve yargılama giderlerinin tahsiline ilişkin bölümün çıkarılarak yerine, “yargılama gideri olarak yapılan toplam 12 TL'nin inceleme tarihi itibariyle 6183 sayılı Amme Alacaklarının Tahsil Usulü Hakkında Kanunun 106. maddesindeki terkin edilmesi gereken tutardan (20 TL'den) daha az olması nedeniyle 5271 sayılı CMK'nın 324/4. maddesi gereğince Devlet hazinesine yüklenilmesine'' cümlesinin eklenmesi suretiyle, diğer yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 23.09.2014 tarihinde oybirliğiyle karar verildi.
