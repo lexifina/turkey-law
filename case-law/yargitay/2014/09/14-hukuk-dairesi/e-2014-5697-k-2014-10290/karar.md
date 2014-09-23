@@ -1,0 +1,16 @@
+14. Hukuk Dairesi 2014/5697 E. , 2014/10290 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı vekili tarafından, davalı aleyhine 13.03.2006 gününde verilen dilekçe ile elatmanın önlenmesi istenmesi üzerine yapılan duruşma sonunda; davanın reddine dair verilen 17.07.2012 günlü hükmün Yargıtayca incelenmesi davacı vekili tarafından istenilmekle süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+
+K A R A R
+
+Dava, şahsi hakka dayalı elatmanın önlenmesi isteğine ilişkindir.
+Davacı vekili, dava konusu 736 parsel sayılı taşınmazda müvekkilinin muhdesat sahibi ....'tan satış vaadi sözleşmesi ile bu hakkını satın almasına rağmen davalının muhdesatı haksız yere işgale devam ettiğini belirterek elatmanın önlenmesini istemiştir.
+Davalı vekili, müvekkilinin dava konusu taşınmazdaki muhdesatı paydaşlardan .... adına kullandığını, haksız işgalinin bulunmadığını, davanın reddini savunmuştur.
+Mahkemece, dava konusu muhdesatın davalı tarafından malik ....'e tebaan kullanıldığı ve davacının muhdesat şerhine konu kişisel hakkını malike karşı kullanamayacağı gerekçesiyle davanın reddine karar verilmiştir.
+Hükmü, davacı vekili temyiz etmiştir.
+Kaynağını Borçlar Kanununun 22. maddesinden alan taşınmaz satış vaadi sözleşmeleri, Borçlar Kanununun 213. maddesi ile TMK'nın 706. ve Noterlik Kanununun 89. maddesi hükümleri uyarınca noter önünde re’sen düzenlenmesi gereken, bir başka anlatımla geçerliliği resmi şekil şartına bağlı kılınan, tam iki tarafa borç yükleyen ve kişisel hak sağlayan sözleşme türüdür. Vaat alacaklısı, taşınmaz satış vaadi sözleşmesi ile mülkiyet devir borcu yüklenen satıcıdan edim yerine getirilmediğinde TMK'nın 716. maddesi uyarınca açacağı tapu iptali ve tescil davasında borcun hükmen yerine getirilmesini isteyebilir.Bir şeyin, başka kanunlar uyarınca taşınmaz kabul edilse bile, satış vaadi sözleşmesine konu teşkil edebilmesi için tapu sicilinde gayrimenkul olarak kayıtlı olması gerekir. Örneğin, bütünleyici parça (TMK md.684), doğal ürünler (TMK md. 685) taşınmaz değildir. Bağlı olduğu taşınmazla beraber satış vaadi sözleşmesine konu teşkil ederlerse de yalnız başına satış vaadi sözleşmesinin konusu olamazlar. Bu tür malların bağlı olduğu esas taşınmaz ile birlikte taşınmaz satış vaadi sözleşmesine konu olabilmeleri bir zorunluluk değil yasal bir sonuçtur.
+Somut olaya gelince; dava konusu 736 parsel sayılı taşınmaz tapuda kargir ahır ve ev müştemilatı vasfı ile dava dışı kişler adına kayıtlıdır. Talep, 736 parsel sayılı taşınmazda bulunduğu belirtilen kargir ahır ve ev vasfındaki binalara yöneliktir. Satış vaadi sözleşmesine konu olamayacak bir muhdesatın temliki geçersiz olduğundan, muhdesattan kaynaklanan şahsi hakkın temlikine dayanılarak elatmanın önlenmesi ve ecrimisil talep edilmesi mümkün değildir. Bu nedenle davanın reddine karar verilmesi gerekirken yazılı gerekçe ile reddi doğru değil ise de hüküm sonucu esas bakımından usul ve kanuna uygun olduğundan HUMK’nın 438/son maddesi gereğince hükmün gerekçesinin değiştirilerek onanmasına karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle hükmün gerekçesinin yukarıdaki şekilde DEĞİŞTİRİLEREK DÜZELTİLMİŞ bu gerekçe ile ONANMASINA, peşin yatırılan harcın istek halinde yatırana iadesine, 23.09.2014 tarihinde oybirliği ile karar verildi.
