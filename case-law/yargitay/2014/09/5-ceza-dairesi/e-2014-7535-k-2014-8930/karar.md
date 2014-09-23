@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2014/7535 E. , 2014/8930 K.
+
+"İçtihat Metni"Resmi belgede sahtecilik ve dolandırıcılık suçlarından sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; ... 20. Asliye Ceza Mahkemesiyle ... 5. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve ... 20. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 5. Ağır Ceza Mahkemesinin 10/03/2014 gün ve 2014/89 E. 2014/57 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 23/09/2014 tarihinde oybirliğiyle karar verildi.
