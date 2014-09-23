@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2014/7525 E. , 2014/8913 K.
+
+"İçtihat Metni"5683 sayılı Yasaya muhalefet suçundan sanık ...'in yapılan yargılanması sırasında; ... Sulh Ceza Mahkemesiyle ... Sulh Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve ... Sulh Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... Sulh Ceza Mahkemesinin 04/08/2011 gün ve 2011/403 E. 2011/564 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 23/09/2014 tarihinde oybirliğiyle karar verildi.
