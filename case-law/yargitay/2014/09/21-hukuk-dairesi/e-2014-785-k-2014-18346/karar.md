@@ -1,0 +1,7 @@
+21. Hukuk Dairesi 2014/785 E. , 2014/18346 K.
+
+"İçtihat Metni"MAHKEMESİ :İş Mahkemesi
+
+Davacılar murisinin iş kazası sonucu ölümünden doğan manevi tazminatın ödetilmesi davasının yapılan yargılaması sonunda ilamda yazılı nedenlerle 30,000 TL manevi tazminatın yasal faiziyle birlikte davalılardan müştereken ve müteselsilen alınarak davacılara verilmesine ilişkin hükmün süresi içinde temyizen incelenmesi davacılar ile davalılar vekillerince istenilmesi ve davalılardan ... . İnş A.Ş vekilince de duruşma talep edilmesi üzerine, dosya incelenerek, işin duruşmaya tabi olduğu anlaşılmış ve duruşma için 23/09/2014 Salı günü tayin edilerek taraflara çağrı kağıdı gönderilmişti. Duruşma günü davalılardan ... . İnş San. A.Ş vekili Avukat ..., ... Genel Müdürlüğü vekili Avukat ... ile karşı taraf vekili Avukat ... geldiler. Duruşmaya başlanarak hazır bulunan Avukatların sözlü açıklamaları dinlendikten sonra duruşmaya son verilerek aynı gün Tetkik Hakimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği konuşulup düşünüldü ve aşağıda karar tespit edildi.
+KARAR
+Dosyadaki yazılara, kararın dayandığı delillerle kanuni gerektirici sebeplere ölenin olayda kusurunun bulunmadığının belli bulunmasına ve özellikle davalılar arasındaki kusur dağılımının kendi aralarında görülmesi muhtemel rücu davasında yeniden değerlendirilmesinin mümkün bulunmasına göre taraf vekillerinin yerinde bulunmayan bütün temyiz itirazlarının reddiyle susul ve kanuna uygun olan hükmün ONANMASINA, 23/09/2014 gününde oybirliğiyle karar verildi.
