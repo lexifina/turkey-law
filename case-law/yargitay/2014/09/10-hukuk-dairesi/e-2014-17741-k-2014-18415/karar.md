@@ -1,0 +1,4 @@
+10. Hukuk Dairesi 2014/17741 E. , 2014/18415 K.
+
+"İçtihat Metni"... adına Av. ... ile 1- Sosyal Güvenlik Kurumu Başkanlığı adına Av. ..., 2- ..., 3- ... adlarına Av. ... arasındaki dava hakkında ... 7. İş Mahkemesinden verilen 18.09.2013 gün ve 2010/49 E. - 2013/701 K. sayılı hükmün davalılar vekilleri tarafından temyiz edilmesi üzerine doysa incelendi, gereği konuşulup düşünüldü.
+Davalılardan ...’e ait işyerlerinin ihtilaflı dönemde faal olup olmadığına ilişkin vergi kayıtlarının, bir daha geri çevirmeye neden olunmaksızın nakil geldikleri vergi daireleri de dahil olmak üzere ilgili tüm vergi dairelerinden (yoklama fişleri, muhtasar beyannameler ve konuya ilişkin bütün belgeler) ikmal edilerek gönderilmek üzere, dosyanın mahalline GERİ ÇEVRİLMESİNE, davalılar vekillerinin temyiz itirazlarının bu noksanlık giderilip dosya geldikten sonra incelenmesine, 23.09.2014 gününde oybirliğiyle karar verildi.
