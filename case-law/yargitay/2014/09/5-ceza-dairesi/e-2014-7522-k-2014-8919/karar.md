@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2014/7522 E. , 2014/8919 K.
+
+"İçtihat Metni"Kredi kartlarının kötüye kullanılması suçundan sanıklar ...'nın yapılan yargılanmaları sırasında; ... 1. Asliye Ceza Mahkemesiyle ... 47. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve ... 47. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 1. Asliye Ceza Mahkemesinin 18/04/2012 gün ve 2011/540 E. 2012/1392 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 23/09/2014 tarihinde oybirliğiyle karar verildi.
