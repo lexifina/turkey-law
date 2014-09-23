@@ -1,0 +1,16 @@
+12. Ceza Dairesi 2014/4903 E. , 2014/18434 K.
+
+"İçtihat Metni"Tebliğname no : 12 - 2013/244108
+Mahkemesi : Adana 4. Ağır Ceza Mahkemesi
+Tarihi : 21/05/2013
+Numarası : 2013/153 – 2013/280
+Dava : Koruma tedbirleri nedeniyle tazminat
+
+Davacı vekilinin 20.03.2013 tarihli dilekçesi ile müvekkili davacının bir suç soruşturması nedeniyle tutuklu kaldığını, yapılan yargılama sonunda üzerine atılı suçtan beraatine hükmedildiğini belirterek CMK’nın 141. ve devamı maddeleri gereğince maddi ve manevi tazminat istemine ilişkin açılan davanın mahkemece kısmen kabulüne ilişkin hüküm, davalı vekili ve davacı vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Tazminat davasının dayanağı olan Adana 7. Ağır Ceza Mahkemesinin, 2012/304 Esas - 2013/29 Karar sayılı ceza dava dosyasının incelenmesinde; sanığın (davacının) silahlı terör örgütüne üye olmak suçundan, 27.07.2007 – 24.12.2008 tarihleri arasında tutuklu kaldığı, yapılan yargılama sonunda beraatine hükmedildiği, hükmün temyiz edilmeksizin 14.02.2013 tarihinde kesinleştiği, tazminat davasının 20.03.2013 tarihinde, CMK’nın 142/1. maddesinde öngörülen süre içinde yetkili ve görevli mahkemeye açıldığı, kanunda öngörülen yasal şartların oluştuğu anlaşılmakla,
+Yapılan incelemeye, toplanan ve karar yerinde açıklanan delillere, mahkemenin kovuşturma sonucunda oluşan inanç ve takdirine, gösterilen gerekçeye ve uygulamaya göre, davalı vekilinin, sair; davacı vekilinin ise, tazminat miktarına ilişkin diğer temyiz itirazlarının reddine, ancak;
+1- Manevi tazminat miktarı belirlenirken objektif bir kriter olmamakla birlikte, hükmedilecek manevi tazminatın davacının sosyal ve ekonomik durumu, üzerine atılı suçun niteliği, gözaltına alınmasına neden olan olayın cereyan tarzı, tutuklu kaldığı süre, 27.07.2007 tarihinden itibaren faize hükmedilmesi suretiyle tazminat davasının kesinleştiği tarihe kadar davacının elde edeceği parasal değer ve benzeri hususlar da gözetilmek suretiyle, hakkaniyet ölçüsünü aşmayacak bir şekilde, hak ve nasafet kurallarına uygun makul bir miktar olarak tayin ve tespiti gerekirken, 516 gün süreyle tutuklanan davacı için hükmedilen manevi tazminat miktarının bu ölçütlere uymaksızın fazla tayini,
+2- Dairemizce yapılan temyiz incelemeleri sırasında aynı konu ve haksız tutuklama nedenine dayalı olarak birden fazla davanın açıldığının tespit edildiğinin anlaşılması karşısında; hazine zararına yol açan mükerrer davalara ilişkin ödemelerin önlenmesinin temini ve kamu kaynaklarının etkili, verimli ve hukuka uygun kullanılması bakımından, aynı konu ve haksız tutuklama nedenine dayalı açılmış dava olup olmadığının ilgili birimlerden sorulup, Ulusal Yargı Ağı Sistemi üzerinden de araştırılarak tespit edilmesi gerektiğinin gözetilmemesi,
+Kabule göre de;
+Davacı yararına hükmedilen toplam tazminat miktarına göre karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi uyarınca nisbi vekalet ücreti yerine maktu vekalet ücretine hükmedilmesi,
+Kanuna aykırı olup, davalı vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden, bu sebeplerden 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK’un 321. maddesi gereğince, hükmün isteme uygun olarak BOZULMASINA, 23.09.2014 tarihinde oy birliğiyle karar verildi.
