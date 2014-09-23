@@ -1,0 +1,13 @@
+5. Ceza Dairesi 2013/3317 E. , 2014/8838 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : İhaleye fesat karıştırma
+HÜKÜM : Mahkumiyet, hükmün açıklanmasının geri bırakılması
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle dosya incelendi;
+CMK'nın 260/1. maddesine göre ihaleye fesat karıştırma suçundan katılan sıfatını alabilecek surette zarar görmüş olan Hazinenin kanun yoluna başvurma hakkının bulunması ve hükümlerin vekili tarafından temyiz edilmesi karşısında 3628 sayılı Yasanın 18. maddesinin verdiği yetkiye dayanılarak katılma talebinin kabulüne, ... hakkında kasten yaralama suçundan verilen hükmün açıklanmasının geri bırakılmasına dair kararın, CMK'nın 231/12. maddesi uyarınca itiraza tabi olup merciince değerlendirildiği, katılan ... vekilinin itirazının da ayrıca mahallinde incelenebileceği, 5320 sayılı Kanuna 6217 sayılı Kanunla eklenen geçici 2. madde gereğince ... hakkında kasten yaralama suçundan tayin olunan adli para cezasının miktarına göre kesin olan hükmün temyizi kabil olmamakla birlikte katılan ... vekili ve O yer Cumhuriyet Savcısının suçun vasfına yönelik temyiz itirazlarının değerlendirilmesi gerektiği anlaşılmakla incelemenin ... hakkında kurulan hükme yönelik O yer C.Savcısı ve katılan ... vekilinin temyiz itirazlarıyla sınırlı olarak yapılmasına karar verildikten sonra gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya içeriğine yerinde görülmeyen sair temyiz itirazlarının reddine,
+Ancak;
+Katılan ...'in oluşa uygun istikrarlı anlatımları, bu hususu doğrulayan adli rapor, olayın oluş biçimi, hayatın olağan akışı ve tüm dosya kapsamı karşısında sanık ...'ın, Kocaali Devlet Hastanesince 16/12/2008 tarihinde düzenlenen temizlik hizmet alımı ihalesine teklif vermek üzere gelen katılanın "siz ihaleye girmeyin, size istediğiniz kadar para veririm" şeklindeki teklifi kabul etmemesi üzerine ...'yla birlikte saldırıp basit tıbbi müdahale ile giderilebilecek şekilde kasten yaralayarak ihale
+sürecindeki işlemlere katılmasını engellemeye çalışmalarına rağmen katılanın ihaleye katılarak kazanması şeklinde gerçekleştiği anlaşılan olayda eylemin TCK’nın 235/2-c, 35. maddelerinde düzenlenen cebir kullanmak suretiyle ihaleye fesat karıştırmaya teşebbüs suçunu oluşturduğu gözetilmeden dosya kapsamı, oluşa uygun düşmeyen gerekçeler ve yanılgılı değerlendirme sonucu yazılı şekilde hüküm kurulması,
+Kanuna aykırı, katılan vekili ve O yer C.Savcısının temyiz itirazları bu nedenle yerinde görülmüş olduğundan, hükmün 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK'nın 321. maddesi uyarınca BOZULMASINA, 23/09/2014 tarihinde oybirliğiyle karar verildi.
