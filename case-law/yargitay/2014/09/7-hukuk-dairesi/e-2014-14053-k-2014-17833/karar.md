@@ -1,0 +1,7 @@
+(Kapatılan) 7. Hukuk Dairesi 2014/14053 E. , 2014/17833 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Hukuk Mahkemesi
+Dava Türü : İtirazın iptali
+
+Davacı ... adına vekili Av.... ile davalı ... A.Ş. adına vekili Av.... aralarındaki dava hakkında ... Asliye Hukuk (İş Mahkemesi Sıfatı ile) Mahkemesi'nden verilen 30.05.2013 günlü ve 2011/12 Esas 2013/259 Karar sayılı karar, Dairenin 20.03.2014 gün ve 2013/23119 Esas 2014/6445 Karar sayılı kararı ile davalının temyiz talebinin süre aşımı nedeni ile REDDİNE karar verilmiştir. Davalı vekilince süre aşımı nedeni ile red ilamının maddi hataya dayandığı gerekçesiyle ortadan kaldırılması istenilmiş olmakla dosya incelendi, gereği konuşulup düşünüldü:
+Dosya içeriğine göre, Dairemizce temyiz incelemesi sonucunda verilen kararda maddi hata saptanamadığı gibi, maddi hataya dayandığı ileri sürülen hususun hukuki takdire ilişkin olması ve özelllikle kararın tüm unsurları ve gerekçesi ile birlikte tefhim edilmemiş olması nedeni ile temyiz süresinin tebliğ ile başlamasına rağmen davalı vekilinin gerekçeli kararın 18.07.2013 tarihinde tebliğinden itibaren 8 günlük sürenin sonu olan 26.07.2013 tarihinden sonra 30.07.2013 tarihinde temyiz ettiğinin anlaşılmasına göre ayrıca İş Mahkemeleri Kanununun 8.maddesi gereğince iş mahkemelerinin kararları ile ilgili Yargıtay kararlarına karşı karar düzeltme istenemeyeceği de dikkate alınarak davalı vekilinin dilekçesinin REDDİNE, 23/09/2014 gününde oybirliğiyle karar verildi.
