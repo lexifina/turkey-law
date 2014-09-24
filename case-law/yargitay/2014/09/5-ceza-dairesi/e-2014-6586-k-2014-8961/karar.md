@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2014/6586 E. , 2014/8961 K.
+
+"İçtihat Metni"... Bakanlığı Ceza İşleri Genel Müdürlüğünün 16/05/2014 gün ve 75723908-106-02-0447- 2014-1771/30661 sayılı yazıyla;
+DHKP/C terör örgütünün yöneticisi kadrosunda bulunduğu şüphesiyle 05/11/2008 tarihinde Almanya’da tutuklanan Türk vatandaşı ...’in Türkiye'de yakalanmadığı ve Türkiye'de ikametinin de bulunmadığı belirtilerek Türkiye'de takibat yapılabilmesi için Ceza Muhakemesi Kanunun 14/3. maddesi gereğince yetkili mahkemenin tayini talebinde bulunulması üzerine dosya Yargıtay C.Başsavcılığının 10/06/2014 tarih 2014/195573 sayılı yazısı ekinde Dairemize gönderilmekle incelenerek gereği düşünüldü:
+Yabancı ülkede işlenen ve kanun hükümleri uyarınca Türkiye'de soruşturulması ve kovuşturulması gereken bir suç söz konusu olduğundan ve suçun şüphelisi Türkiye'de yakalanmamış, yerleşmemiş veya adresi bulunmadığından 5271 sayılı CMK'nın 14/1 ve 13/3. maddeleri gözetildiğinde ilk usul işleminin yapıldığı yer olan ... Cumhuriyet Başsavcılığının ve mahkemesinin yetkili kılınmasına CMK'nın 14/3. maddesi uyarınca, 24/09/2014 tarihinde oybirliğiyle karar verildi.
