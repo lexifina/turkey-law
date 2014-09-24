@@ -1,0 +1,8 @@
+6. Ceza Dairesi 2014/1470 E. , 2014/15728 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi (CMK 250 ile Yetkili)
+SUÇLAR : Yağma, tehdit, çıkar amaçlı suç örgütü kurmak ve yönetmek, mala zarar verme, iftira, suç örgütüne üye olmak, suç örgütüne yardım etmek, iş ve çalışma hürriyetini ihlal, 6136 sayılı Yasaya aykırılık, genel güvenliği tehlikeye sokmak, kasten yaralama, kişiyi hürriyetinden yoksun bırakma
+HÜKÜM : Mahkumiyet-Beraat
+
+Yerel Mahkemece verilen hüküm sanıklar ..., savunmanları tarafından duruşmalı olarak da temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre sanık ... hakkında tayin edilen günde yapılan duruşma sonunda dosya okunarak gereği görüşülüp düşünüldü;
+Sanıklar ..., hakkında tefecilik suçundan kamu davası açıldığı, 3628 sayılı Yasanın 18.maddesine göre Hazinenin bu suçun mağduru ve suçtan zarar göreni olduğu, bu sıfatının gereği olarak Hazine'nin kovuşturma aşamasında CMK'nın 234/b maddesinde belirtilen davaya katılma ve diğer haklarını kullanabilmesi için duruşmadan haberdar edilmesi gerektiği, Hazinenin duruşmadan haberdar edildiğine veya temyiz hakkını kullanabilmesi için 07.03.2013 tarihli gerekçeli kararın tebliğ edildiğine ilişkin bilgi ve belgeye dosyada rastlanmadığı anlaşılmakla; varsa tebliğ belgelerinin dosyaya eklenmesi aksi takdirde anılan kararın Hazineye usulüne uygun şekilde tebliğ edilerek, sunulursa temyiz dilekçesinin eklenmesi ve bu konuda ek tebliğname de düzenlendikten sonra incelenmek üzere Dairemize gönderilmesi için dosyanın Yargıtay Cumhuriyet Başsavcılığına İADESİNE, 24.09.2014 tarihinde oybirliği ile karar verildi.
