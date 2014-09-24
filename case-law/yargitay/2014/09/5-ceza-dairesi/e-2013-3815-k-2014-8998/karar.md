@@ -1,0 +1,14 @@
+5. Ceza Dairesi 2013/3815 E. , 2014/8998 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Görevi kötüye kullanma
+HÜKÜM : Mahkumiyet
+
+İlk derece mahkemesince verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+... Barosu'na kayıtlı avukat olan sanığın, davacı ... vekili sıfatıyla 16/03/2007 tarihinde ... 2. Sulh Hukuk Mahkemesi'nde ihtiyaç nedeniyle tahliye davası açtığı, Mahkemece 13/06/2007 tarihli oturumda cevap dilekçesine karşı beyanda bulunması ve delillerini ibraz etmesi için sanığa 20 günlük kesin süre verildiği, ancak sanığın bu süre geçtikten sonra delillerini bildirmesi nedeniyle ihtiyaç iddiası kanıtlanamadığından 09/07/2008 tarihinde mahkemece davanın reddine karar verildiği, tahliye talebi karşılanamayan ve yargılama giderlerine mahkum edilen katılanın, sanığın ihmali nedeniyle mağdur olduğu sübut bulan olayda;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya içeriğine göre yerinde görülmeyen sair temyiz itirazlarının reddine,
+Ancak;
+Hükümden sonra 19/12/2010 tarihinde yürürlüğe giren 6086 sayılı Kanunun 1. maddesi ile TCK'nın 257/1-2. madde-fıkralarında yer alan "kazanç" sözcüğünün "menfaat" olarak değiştirilmesi ve bu fıkralarda öngörülen cezaların alt ve üst sınırlarının da indirilmesi karşısında TCK'nın 7/2. madde-fıkrasındaki "suçun işlendiği zaman yürürlükte bulunan kanun ile sonradan yürürlüğe giren kanunların hükümleri farklı ise, failin lehine olan kanun uygulanır ve infaz olunur" hükmü gözetilerek sanığın hukuki durumunun yeniden değerlendirilmesi zorunluluğu,
+Suçu 5237 sayılı TCK'nın 53/1-e maddesindeki yetkiyi kötüye kullanmak suretiyle işleyen sanık hakkında aynı Kanunun 53/5. madde ve fıkrası gereğince cezanın infazından sonra başlamak üzere, hükmolunan cezanın yarısından bir katına kadar bu hak ve yetkiyi kullanmasının yasaklanmasına karar verilmesi gerektiğinin gözetilmemesi,
+Hükümden önce 08/02/2008 tarihinde yayımlanarak yürürlüğe giren ve TCK'nın 7/2. maddesi uyarınca sanık yararına olan 5728 sayılı Kanunun 562. maddesinin 1. fıkrası ile değişik CMK'nın 231/5. maddesinde hapis cezası için öngörülen sınırın 2 yıla çıkarılması ve anılan maddenin 2. fıkrası ile de 231/14. maddesindeki soruşturulması ve kovuşturulması şikayete bağlı suç olma koşulunun kaldırılması ve sanığın suç tarihi itibariyle sabıkasının bulunmaması karşısında, bu maddenin 6. fıkrasına 25/07/2010 tarihinde yürürlüğe giren 6008 sayılı Kanunun 7. maddesi ile eklenen cümle de nazara alınarak mahkemece hükmün açıklanmasının geri bırakılıp bırakılmayacağı yönünde bir karar verilmesi zorunluluğuna uyulmaması,
+Kanuna aykırı, sanık müdafiin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün 5320 sayılı Kanunun 8/1. maddesi de gözetilerek CMUK'nın 321 ve 326/son maddeleri uyarınca BOZULMASINA, 24/09/2014 tarihinde oybirliğiyle karar verildi.
