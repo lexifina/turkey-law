@@ -1,0 +1,12 @@
+4. Hukuk Dairesi 2014/11740 E. , 2014/12162 K.
+
+"İçtihat Metni"MAHKEMESİ : Kütahya 1. Asliye Hukuk Mahkemesi
+TARİHİ : 27/03/2014
+NUMARASI : 2014/18-2014/119
+
+Davacı İ.. B.. vekili Avukat A.. B.. S...tarafından, davalılar G.. Ç.. vdl aleyhine 27/08/2012 gününde verilen dilekçe ile rücuen tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davalılardan A.. A.. aleyhine açılan davanın reddine, diğer davalılar aleyhine açılan davanın kısmen kabulüne dair verilen 27/03/2014 günlü kararın Yargıtay’ca incelenmesi davalı G.. Ç.. tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dava, rücuen tazminat istemine ilişkindir. Mahkemece, davanın kısmen kabulüne karar verilmiş; hüküm, davalı G.. Ç.. tarafından temyiz edilmiştir.
+Taraflar arasındaki yapılan yargılamanın son oturumunda hüküm olarak; “Davalılardan A.. A.. aleyhine açılan davanın reddine, diğer davalılar yönünden karar kesinleşmiş olup bu konuda karar verilmesine yer olmadığına” karar verilmişken, daha sonra yazılan gerekçeli kararda; “Davalılardan A.. A.. aleyhine açılan davanın reddine, diğer davalılar aleyhine açılan davanın kısmen kabulüne, 8.470,80 TL rücu tazminatının 15/06/2012 tarihinden itibaren işleyecek yasal faizi ile birlikte davalı A.. A.. dışındaki davalılardan müştereken ve müteselsilen tahsili ile davacıya ödenmesine, fazlaya ilişkin talebin reddine” karar verilmiş, böylece kısa kararla gerekçeli karar arasında açık bir çelişki ortaya çıkmıştır.
+Böyle bir durumun bozma nedeni oluşturacağına ve bozmadan sonra mahkemenin önceki kısa kararla bağlı olmaksızın çelişkiyi giderme koşuluyla vicdani kanaatine göre karar verebileceğine, Yargıtay İçtihadı Birleştirme Kurulu’nca 10/04/1992 gün ve 7/4 sayıyla karar verilmiştir. O halde, mahkemece yapılacak iş; önceki kısa kararla bağlı olmaksızın; kısa karara uygun olarak gerekçesini yeniden düzenlemek veya gerekçeye uygun nitelikte yeni bir kısa karar oluşturmak ve bu şekilde kısa kararla gerekçeli karar arasındaki çelişkiyi gidermektir.
+Mahkemece kısa kararla gerekçeli karar arasındaki çelişkinin giderilmesi için kararın bozulması gerekmiştir.
+SONUÇ: Temyiz edilen kararın yukarıda açıklanan nedenle BOZULMASINA, bozma nedenine göre diğer temyiz itirazlarının bu aşamada incelenmesine yer olmadığına ve peşin alınan harcın istek halinde geri verilmesine 24/09/2014 gününde oybirliğiyle karar verildi.
