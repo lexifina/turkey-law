@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2013/29140 E. , 2014/18654 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm : TCK' nın 85/1, 62/1, 50/1-a, 52/2-4, 50/6, 53/6. maddeleri gereğince mahkumiyet
+
+Taksirle öldürme suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii ve katılanlar vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanık müdafiinin, 10.07.2013 tarihinde yüzüne karşı tefhim edilen hüküm, müdafii tarafından 16.07.2013 tarihinde temyiz edildiği Ulusal Yargı Ağı Sistemi üzerinden yapılan incelemeden görülmekle; temyizin süresinden sonra yapıldığına ilişkin tebliğnamedeki görüşe iştirak edilmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafiinin, ceza miktarına, hükmün açıklanmasının geri bırakılması gerektiğine; katılanlar vekilinin ise, bilinçli taksirin koşulların oluştuğuna ve ceza miktarına ilişkin sair temyiz itirazlarının reddine, ancak;
+TCK'nın 50/6. maddesinde bulunan “yaptırımın” ibaresinin 01/03/2008 tarihli Resmi Gazete'de yayımlanan 26/02/2008 tarih 5739 sayılı Kanunun 4. maddesi ile “tedbirin” olarak değiştirilmesi, maddenin birinci fıkrasının “a” bendi uyarınca hapis cezasının paraya çevrilmesi seçenek yaptırım, diğer bentlerde düzenlenen hususların ise seçenek tedbir niteliğinde olması, TCK'nın 50/6. maddesinde hüküm kesinleştikten sonra Cumhuriyet Başsavcılığı'nca yapılan tebligata rağmen otuz gün içinde seçenek tedbirin gereklerinin yerine getirilmesine başlanmaması veya başlanıp da devam edilmemesinin sonuçlarının düzenlenmesi karşısında, sanık hakkında hükmolunan hapis cezasının adli para cezasına çevrilmesi esnasında TCK'nın 50/6. maddesine yer verilmesi,
+Kanuna aykırı olup, hükmün bu nedenle 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince BOZULMASINA; ancak yeniden yargılamayı gerektirmeyen bu husus, aynı Kanunun 322. maddesine göre düzeltilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden; hüküm fıkrasının 6. bendinin hükümden çıkartılması suretiyle, sair yönleri usul ve kanuna uygun olan hükmün DÜZELTEREK ONANMASINA, 24.09.2014 tarihinde oybirliğiyle karar verildi.
