@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2013/25659 E. , 2014/18643 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm : TCK'nın 85/2, 62, 50/4, 50/1-a, 52/1-2-4, 53/6. maddeleri gereğince mahkumiyet
+
+Taksirle öldürme suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii ve katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Olay günü saat 13:05 sıralarında, sanık sevk ve idaresindeki kamyonla meskun mahalde ... Bulvarı'nda kırmızı ışıkta bekleyen araçların arkasında bekledikten sonra, ışıkların yeşile dönmesiyle beraber hareket ettiği sırada, kendisiyle aynı istikamette yolun sağ tarafında duraklayan minibüsten inip karşıya geçiş yapan ve yolu bitirmek üzere olan yayalara, kamyonunun sol ön kısımlarıyla çarpması sonucunda, 1 kişinin öldüğü, 1 kişinin basit tıbbi müdahale ile giderilebilecek şekilde yaralandığı olayda; tali kusurlu olan sanık hakkında, mahkemece, hükmedilen temel ceza miktarında isabetsizlik görülmediğinden, tebliğnamede bu yönden bozma öneren görüşe iştirak edilmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafii ve katılan vekilinin, sair temyiz itirazlarının reddine, ancak;
+Kendisini vekil ile temsil ettiren katılan lehine, karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi uyarınca vekalet ücretine hükmedilmesi gerektiğinin gözetilmemesi,
+Kanuna aykırı olup, hükmün bu nedenle 5320 sayılı Kanun'un 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA; ancak, yeniden yargılamayı gerektirmeyen bu konuda, aynı Kanun'un 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden; hükmün, yargılama giderlerine ilişkin bendinden önce gelmek üzere “kendisini vekil ile temsil ettiren katılan lehine karar tarihinde yürürlükte olan Avukatlık Asgari Ücret Tarifesi uyarınca maktu 2.400 TL vekalet ücretinin hazineden alınarak katılana verilmesine” bendinin eklenmesi suretiyle, sair yönleri usul ve kanuna uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 24.09.2014 tarihinde oybirliğiyle karar verildi.
