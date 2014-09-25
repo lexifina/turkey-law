@@ -1,0 +1,9 @@
+16. Hukuk Dairesi 2014/15146 E. , 2014/10579 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında ... Köyü çalışma alanında bulunan 109 ada 3 parsel sayılı 2.285,62 metrekare yüzölçümündeki taşınmaz kazandırıcı zamanaşımı zilyetliği ve satın alma nedeni ile ve eşit paylarla davalılar ... ve ..., 109 ada 9 parsel sayılı 604,81 metrekare yüzölçümündeki taşınmaz aynı nedenle davalı ... adına tespit edilmiştir. Davacı ..., 4753 sayılı Yasa'ya göre oluşan tapu kaydına ve taşınmazların 1936 yılından beri ...nin hüküm ve tasarrufu altında bulunduğu iddiası, davacı ... ise 109 ada 9 parsel sayılı taşınmazın kendisine ait olduğu iddiası ile dava açmıştır. Mahkemece, yapılan yargılama sonunda ... tarafından açılan davanın reddine, dava konusu 109 ada 3 parsel sayılı taşınmazın tespit gibi tapuya kayıt ve tesciline, davacı ... tarafından açılan davanın kabulüne, 109 ada 9 parsel sayılı taşınmazın kadastro tespitinin iptali ile davacı adına tapuya kayıt ve tesciline karar verilmiş; hüküm, davacı ... vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına ve ... tapusunun oluşturulduğu tarihe kadar 3402 sayılı Kadastro Kanunu'nun 46/1 ve 14. maddelerinde öngörülen zilyetlikle mülk edinme şartlarının gerçekleştiği mahkemece yapılan keşif, uygulama, bilirkişi ve tanık sözleri ile belirlendiğine göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, ... harçtan muaf olduğundan harç alınmasına yer olmadığına, 25.09.2014 gününde oybirliği ile karar verildi.
