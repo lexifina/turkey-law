@@ -1,0 +1,12 @@
+1. Ceza Dairesi 2014/2923 E. , 2014/4178 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Kasten öldürme
+HÜKÜM : Sanık ... - ...'i öldürmekten 5237 sayılı TCK.nun 81, 62, 53. maddeleri uyarınca 25 yıl hapis cezası ile cezalandırılmasına,
+Sanık ... - ...'i öldürmekten 5237 sayılı TCK.nun 81, 62, 53. maddeleri uyarınca 25 yıl hapis cezası ile cezalandırılmasına,
+
+TÜRK MİLLETİ ADINA
+
+1-Sanıklar... ve ... müdafıilerinin yasal süreden sonra yaptıkları durulmalı inceleme istemlerinin reddine karar verilmiştir.
+2-Toplanan deliller karar yerinde incelenip, sanıklar ... vc ...'ın maktül ...'ı kasten öldürme suçlarının sübutu kabul, oluşa ve sorutturma sonuçlarına uygun şekilde suç nitelikleri tayin, takdire ilişen cezayı azaltıcı nedenin niteliği takdir kılınmış, savunmaları inandırıcı gerekçelerle değerlendirilerek reddedilmiş, incelenen dosyaya göre verilen hükümlerde düzeltme nedeni dışında isabetsizlik görülmemiş olduğundan, sanık ... ve müdafıinin usule, eksik incelemeye, suç vasfına, haksız tahrikin varlığına vesaireye ilişen, sanık ... ve müdafıinin usule, eksik incelemeye, sübuta, haksız tahrikin varlığına vesaireye yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle,
+T.C. Anayasası'nın 90. maddesi son fıkrası ve Avrupa İnsan Hakları Sözleşmesinin 6/3-c maddesi uyarınca, 5271 sayılı CMK'nm 150, 234 ve 239. maddeleri ile 5320 sayılı Yasanın 13. maddesine dayanılarak hazırlanan Ceza Muhakemesi Kanunu Gereğince Müdafii ve Vekillerin Görevlendirilmeleri ile Yapılacak Ödemelerin Usul ve Esaslarına ilişkin Yönetmeliğin 8. maddesi gereğince, sanık için Baro tarafından görevlendirilen zorunlu müdafii ücretinin sanıktan alınmasına hükmedilemeyeceği, bu ücretlerin ... Bakanlığı bütçesinde bu amaçla ayrılan ödenekten karşılanacağı gözetilmeksizin, yazılı şekilde zorunlu müdafii ücretinin sanıklardan tahsiline karar verilmesi Yasaya aykırı ise de, bu husus yeniden yargılamayı gerektirmediğinden, CMUK’nun 322. maddesindeki yetkiye dayanılarak, hüküm fıkrasının yargılama giderine mahsus bölümünde yer alan ve sanıklardan tahsiline karar verilen toplam 996,00 TL müdafii ücretinden ibaret yargılama giderinin hükümden çıkartılarak, " toplam 2.728,02 TL" olarak tesbit olunan miktarın 11 1.732,02 TL" olarak değiştirilmesine karar verilmek suretiyle DÜZELTİLEN ve resen de temyiz incelemesine tabi olan hükümlerin tebliğnamedeki düşünce gibi ONANMASINA, 25/09/2014 gününde oybirliği ile karar verildi.
