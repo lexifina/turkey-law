@@ -1,0 +1,10 @@
+(Kapatılan) 18. Hukuk Dairesi 2014/1361 E. , 2014/13423 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Dava dilekçesinde, kamulaştırmasız el atma nedenine dayalı olarak taşınmaz bedelinin faiz ve masraflarla birlikte davalı taraftan tahsili istenilmiştir. Mahkemece davanın kısmen kabulüne karar verilmiş, hüküm taraf vekillerince temyiz edilmiştir.
+
+1-Değerlendirme tarihi olan 01.08.2011 tarihi itibariyle dava konusu ... Köyü 1669 parsel ve 1213 parsel sayılı taşınmazların imar planı içinde olup olmadığının, imar planı içinde ise ilk olarak imara alınış tarihi, ölçeği ve türü (nazım-uygulama), bu tarih itibariyle belediye veya mücavir alan sınırları içinde olup olmadığının, taşınmaz belediye nazım imar planı içinde ise Yargıtay İçtihadı Birleştirme Büyük Genel Kurulunun 17.04.1998 gün ve 1996/3-1998/1 sayılı kararı uyarınca (nazım imar planı içinde bulunan ancak, belediye hizmetlerinden yararlanmayan ve meskûn yerler arasında yer almayan bir taşınmazın arsa olarak değerlendirilebilmesi için) bu plan içine alındığı tarih ve plandaki konumu, hangi amaçla plan kapsamına alındığı, belediye ve diğer altyapı hizmetlerinden (yol, su, elektrik, çöp toplama, kanalizasyon, aydınlatma gibi) yararlanma durumunun, etrafının meskûn bulunup bulunmadığının, yerleşim merkezine uzaklığının, beldenin gelişme yönünde olup olmadığının ilgili belediye başkanlığından,
+2-Dava konusu taşınmazın değerlendirilmesine esas alınan kuru ot'un 2011 yılı itibarıyla dekar başına asgari ve azami verimi, ayrıntılı üretim giderleri çizelgesi (üretim maliyet cetvelini oluşturan masraf kalemlerini gösterir biçimde tüm harcama kalemlerini açıklayan) ve kilogram başına toptan satış fiyatını gösterir biçimde veri cetvelinin gıda, tarım ve hayvancılık ilçe müdürlüğünden,
+3-Dava konusu taşınmazların ilk tesis tarihinde itibaren tüm tedavülleri ile birlikte tapu kayıt örneklerinin tapu müdürlüğünden,
+Getirtilip dosyaya konulmasından sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 25.09.2014 gününde oybirliğiyle karar verildi.
