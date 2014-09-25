@@ -1,0 +1,10 @@
+15. Ceza Dairesi 2014/17599 E. , 2014/15506 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Nitelikli mala zarar verme, görevi yaptırmamak için direnme
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+Mala zarar verme suçu başkasının mülkiyetinde bulunan taşınır veya taşınmaz malın kısmen veya tamamen yıkılması, tahrip edilmesi, yok edilmesi, bozulması kullanılamaz hâle getirilmesi veya kirletilmesiyle oluşur. Bu bakımdan, söz konusu suç, seçimlik hareketli bir suçtur. Yıkma, yalnızca taşınmazlar için söz konusudur. Taşınmazın önceki kullanış biçimine uygun olarak bir daha kullanılamaz duruma getirilmesini ifade eder. Yok etme, suça konu şeyin maddî varlığını ortadan kaldırmaktır. Bozma, suça konu şeyin, amacına uygun olarak kullanılması olanağını ortadan kaldırmaktır.Kirletme, başkasının binasının duvarına yazı yazmak, resim yapmak, afiş ve ilân yapıştırmak şeklinde gerçekleştirilmektedir.
+Somut olayda; Sabahın erken saatlerinde, uyuşturucu veya uyarıcı ilaç kullandığı aldırılan doktor raporunda belirtilen ve trafik güvenliğini tehlikeye düşürecek şekilde yol ortasında hareketlerde bulunması nedeniyle hakkında işlem yapılmak üzere 63-33 kod'lu Çevik Kuvvet Şube Müdürlüğüne bağlı ekip tarafından polis otosuna alınan sanığın, aracın nezarethane kısmı demirlerine vurup bağlantı yerlerinden kırması ve eğmesi, orada bulunan bir polis kalkanının tutma kolunu kırması, ekip aracına alınması ve polis merkezine götürülmesi ile binaya girilmesi aşamalarında ekip amir vekili katılana tekme atması ve görevlilere hitaben "...hepinizi sürdüreceğim, ...tanıdıklarım var sizinle uğraşacağım, evlerinizi biliyorum siz görürsünüz..." gibi sözler sarfetmesi eylemlerinin "nitelikli mala zarar verme" ve "görevi yaptırmamak için direnme" suçlarını oluşturduğunu takdir eden mahkemenin kabul ve uygulamasında bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın yerinde görülmeyen temyiz itirazlarının reddiyle hükümlerin ONANMASINA, 25.09.2014 tarihinde oybirliğiyle karar verildi.
