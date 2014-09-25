@@ -1,0 +1,9 @@
+13. Ceza Dairesi 2014/2005 E. , 2014/26810 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Karşılıksız yararlanma
+HÜKÜM : Beraat
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Sanık hakkında 13.04.2012 tarihinde verilen beraat hükmünün, katılan vekili tarafından temyiz edilmesi üzerine, dosya, Yargıtay'a gönderilmeden 02/07/2012 tarihinde kabul edilip, 28344 sayılı R.G.'de yayımlanarak, 05/07/2012 tarihinde yürürlüğe giren 6352 sayılı Kanun değişikliği nedeniyle mahkeme tarafından re'sen ele alınarak, sanığın üzerine yüklenen suçtan sanık hakkında 18.03.2014 tarihli karar ile yeniden beraate dair hüküm verilmişse de, bozma ya da bu nitelikteki iade kararı olmadan (Yargıtay Ceza Genel Kurulunun 27/06/2006 gün, 173-169 sayılı kararı ve genel uygulama da dikkate alındığında, 6352 sayılı Yasanın Geçici 2. maddesi uyarınca gerek Yargıtay Cumhuriyet Başsavcılığınca gerek ilgili Yargıtay Dairesince yapılan mahalline gönderme gibi) verilen bu kararın hukuki değerden yoksun ve yok hükmünde olduğu anlaşılmakla 13.04.2012 tarihli hükmün yapılan temyiz incelemesinde;
+Dosya ve duruşma tutanakları içeriğine, kararın dayandığı gerekçeye, takdire, iddiaya dayanak alınan tespit tutanaklarında kayıtsız sayaç ile elektrik kullanmak dışında, sayaca, yapılan tüketimi kaydetmesine engel olacak bir müdahalede bulunulduğuna, eksik kayda, tüketimin düşürülmesine veya sayacın kullanıcı tarafından sıklıkla değiştirilerek kullanıldığına dair hiçbir tespit yer almadığının, soruşturma evresinde de karşılıksız yararlanmayı ortaya koyan delil toplanmadığının anlaşılmasına göre, katılan vekilinin temyiz itirazı yerinde görülmemiş olduğundan reddiyle usul ve kanuna uygun ve takdire dayalı bulunan hükmün tebliğnameye aykırı olarak ONANMASINA, 25/09/2014 tarihinde oy birliğiyle karar verildi.
