@@ -1,0 +1,7 @@
+8. Ceza Dairesi 2014/7563 E. , 2014/20888 K.
+
+"İçtihat Metni" 6136 sayılı Yasaya aykırılık suçundan sanık ... hakkında 16.02.2010 tarihli verilen hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanmasına ve 6136 sayılı Yasanın 13/1. madde ve fıkrası uyarınca hükümlülüğüne, ertelemeye ve müsadereye dair; (HINIS) Asliye Ceza Mahkemesinin 05.11.2013 gün, 2013/66 esas, 2013/300 karar sayılı hükmün süresi içinde Yargıtay'ca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı C.Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+
+Gereği görüşülüp düşünüldü:
+CMK.nun 231/11. maddesi uyarınca denetim süresi içerisinde kasten yeni bir suç işlemesi nedeniyle hükmün açıklanması halinde verilen hapis cezasının ertelenemeyeceğinin gözetilmemesi ve deneme süresi içersinde işlediği silah ticareti suçundan mahküm olan sanığın bir daha suç işlemeyeceğine dair soyut ifadelerle cezasının ertelenmesi aleyhe temyiz bulunmadığından bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin soruşturma sonucunda oluşan inanç ve takdirine, suçun oluşumuna ve niteliğine uygun kabul ve uygulamasına, hukuka uygun, yasal ve yeterli olarak açıklanan gerekçeye göre sanığın, kararın usul ve yasaya aykırı olduğuna yönelik temyiz itirazları yerinde görülmediğinden reddiyle hükmün (ONANMASINA), 25.09.2014 gününde oybirliğiyle karar verildi.
