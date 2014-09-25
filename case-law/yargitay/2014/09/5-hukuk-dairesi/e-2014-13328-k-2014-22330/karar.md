@@ -1,0 +1,12 @@
+5. Hukuk Dairesi 2014/13328 E. , 2014/22330 K.
+
+"İçtihat Metni"MAHKEMESİ : Batman 1. Asliye Hukuk Mahkemesi
+TARİHİ : 13/12/1999
+NUMARASI : 1998/143-1999/632
+
+Taraflar arasındaki kamulaştırmasız el atılan taşınmaz bedelinin tahsiline ilişkin olarak açılan ve davanın kabulüne dair verilip kesinleşen hükümde bedeline hükmedilmeyen, el atmadan arta kalan kısımlarında sehven idare adına tescili nedeniyle hükmün bu yönden tavzihi davasından dolayı yapılan yargılama sonunda: Tavzih talebinin kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca incelenmesi, davalı idare vekilince verilen dilekçe ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+- K A R A R –
+Talep, kamulaştırmasız el atıla taşınmaz bedelinin tahsiline ilişkin olarak açılan ve davanın kabulüne dair verilip kesinleşen hükümde bedeline hükmedilmeyen, el atmadan arta kalan kısımlarında sehven idare adına tescili nedeniyle hükmün bu yönden tavzihi istemine ilişkindir.
+Mahkemece tavzih talebinin kabulüne karar verilmiş; hüküm, davalı idare vekilince temyiz edilmiştir.
+Yapılan incelemede; davacı tarafından Batman 1.Asliye Hukuk Mahkemesinde davalı idare aleyhine kamulaştırmasız el atma nedeniyle tazminat davası açıldığı 13.12.2009 tarihinde davanın kabulüne dair verilen hükmün davalı idare vekilinin temyiz istemi Dairemizce görüşüldükten sonra, tarafların karar düzeltme yoluna gitmemesi üzerine 26.06.2000 tarihinde kesinleştiği, sözü edilen kararda bedeline hükmedilmeyen 290,58 m2 ve 172,82 m2’ lik bölümlerin davalı idare adına tesciline karar verildiği ve Tapu Sİcil Müdürlüğünün 18/04/2014 tarihli yazısından kararın infaz edildiği anlaşılmıştır.
+HMK.nın 305.maddesindeki "Hüküm yeterince açık değilse veya icrasında tereddüt uyandırıyor yahut birbirine aykırı fıkralar içeriyorsa icrası tamamlanıncaya kadar taraflardan her biri hükmün açıklanmasını veya tereddüt ya da aykırılığın giderilmesini isteyebilir.’ hükmü gözetildiğinde kararın infazı tamamlandığından, artık tavzih edilmesi mümkün olamayacağından tavzih isteminin reddi gerekirken, Batman 1.Asliye Hukuk Mahkemesinin 02.07.2013 gün ve 1998/143 – 1999/632 sayılı tavzih talebinin kabulüne ilişkin ek kararının BOZULMASINA, peşin alınan temyiz harcının istenildiğinde iadesine ve temyize başvurma harcının Hazineye irad kaydedilmesine, 25.09.2014 gününde oybirliğiyle karar verildi.
