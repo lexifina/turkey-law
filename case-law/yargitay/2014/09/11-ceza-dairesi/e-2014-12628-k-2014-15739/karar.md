@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2014/12628 E. , 2014/15739 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : Mahkumiyet
+
+Sanık müdafiinin duruşmalı inceleme isteminin, yasal şartları oluşmadığından 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 318. maddesi uyarınca reddine, suçtan zarar gördüğü anlaşılan, vekili vasıtasıyla verdiği temyiz dilekçesi ile katılma isteğini ortaya koyan şikayetçi ...'ın CMK'nun 237/2. maddesi uyarınca davaya katılmasına karar verilerek yapılan incelemede gereği görüşüldü;
+Bozmaya uyularak yapılan yargılama sonucunda, toplanan deliller karar yerinde incelenip yüklenen suçun sübutu kabul, soruşturma ve kovuşturma sonuçlarına uygun şekilde vasfı tayin edilmiş, cezayı artırıcı ve azaltıcı sebeplerin nitelik ve derecesi takdir kılınmış, 01.06.2005 tarihinde yürürlüğe giren 5237 sayılı Türk Ceza Kanununun 7 ve 5349 sayılı Kanunla değişik 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri uyarınca mahkemece 765 ve 5237 sayılı Yasa hükümleri olaya uygulanarak ortaya çıkan sonuçların denetime imkân verecek şekilde gösterilip birbiriyle karşılaştırılması suretiyle lehe yasa belirlenerek sonucuna göre karar verilmiş, 5271 sayılı CMK’nun 231. maddesinin uygulanmama gerekçesi gösterilmiş, incelenen dosyaya göre verilen hükümde bir isabetsizlik görülmemiş olduğundan, katılan ... vekilinin, cezanın eksik verildiğine, sanık müdafiinin ise, tüm eylemlerin zincirlemeli tek suç oluşturduğuna, CMK'nun 231. maddesinin uygulanması gerektiğine ilişen ve yerinde görülmeyen temyiz itirazlarının reddiyle hükümlerin istem gibi ONANMASINA, 25.09.2014 gününde oybirliğiyle karar verildi.
