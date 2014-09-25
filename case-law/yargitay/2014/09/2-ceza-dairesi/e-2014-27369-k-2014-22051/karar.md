@@ -1,0 +1,12 @@
+2. Ceza Dairesi 2014/27369 E. , 2014/22051 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Suç eşyasının satın alınması veya kabul edilmesi
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+Sanığın eylemine uyan 5237 sayılı TCK'nın 165. maddesi uyarınca adli para cezası ile birlikte 5 ay hapis cezasına da hükmolunduğundan kararın temyizi kabil nitelikte olduğu anlaşılmakla, tebliğnamedeki red görüşüne katılınmamıştır.
+Suç tarihinin gerekçeli karar başlığında 16.03.2008 olarak mahallinde düzeltilmesi olanaklı görülmüştür.
+Yapılan duruşmaya toplanan delillere mahkemenin soruşturma sonuçlarına uygun oluşan kanaat ve takdirine göre diğer itirazlar yerinde görülmemiştir.Ancak;
+Sanığa atılı suç eşyasının satın alınması veya kabul edilmesi suçu için 5237 sayılı TCK'nın 165/1. maddesinin 09.07.2009 tarihli Resmi Gazete'de yayımlanarak aynı gün yürürlüğe giren 5918 Sayılı Yasanın 3. maddesi ile yapılan değişiklik sonucu altı aydan üç yıla kadar hapis ve onbin güne kadar adli para cezası yaptırımlarının, her ikisinin de birlikte öngörüldüğü, yasada hapisle birlikte öngörülen adli para cezasının gün sayısının alt sınırının gösterilmediği hallerde aynı Yasanın 52/1. maddesi gereğince alt sınırın beş gün olduğu; somut olayda hükmün gerekçesinde sanık hakkında yüklenen suçtan dolayı temel cezanın alt sınırdan belirlenmesine karar verildiği belirtilerek ve bu karar doğrultusunda hapis cezası yasa maddesinde gösterilen alt sınırdan belirlendiği halde, adli para cezasının, gün sayısının 5 gün yerine, 180 gün olarak belirlenmesi suretiyle TCK'nın 165/1 ve 52/1. maddelerine açıkça aykırı davranılması sonucu, fazla adli para cezasına hükmedilmesi,
+Bozmayı gerektirmiş sanığın temyiz itirazları bu itibarla yerinde görüldüğünden hükmün CMUK.nun 321. maddesi gereğince (BOZULMASINA), ancak bu aykırılığın aynı kanunun 322. maddesi gereğince düzeltilmesi mümkün bulunduğundan; “TCK'nın 165/1. maddesi uyarınca hükmolunan temel adli para cezasının 5 gün olarak belirlenmesine, aynı Yasanın 62. maddesi uyarınca takdire göre 1/6 oranında indirim yapılarak, sanığın 4 gün adli para cezası ile cezalandırılmasına, TCK'nın 52/2. maddesi uyarınca mahkemenin takdiri gözetilerek bir gün karşılığı 20 TL kabul edilerek sonuç adlı para cezasının 80 TL olarak belirlenmesine” karar verilmek suretiyle diğer yönleri usul ve yasaya uygun olan hükmün DÜZELTİLEREK ONANMASINA, 25/09/2014 tarihinde oybirliğiyle karar verildi.
