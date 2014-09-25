@@ -1,0 +1,11 @@
+(Kapatılan) 18. Hukuk Dairesi 2014/12552 E. , 2014/13297 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Dava dilekçesinde, Kamulaştırma Yasasının 4650 Sayılı Yasayla değişik hükümleri uyarınca, kamulaştırma bedelinin tespiti ve taşınmaz malın idare adına tescili istenilmiştir. Mahkemece davanın kabulüne karar verilmiş, hüküm taraf vekillerince temyiz edilmiştir.
+Y A R G I T A Y K A R A R I
+Dava konusu 2324 parsel sayılı taşınmazın bulunduğu cadde veya sokak itibariyle belediyece belirlenen 2012 yılı emlak vergisine esas asgari m² değerlerinin belediye başkanlığından getirtilmesi iki kez geri çevirme kararlarımızla talep edildiği halde dava konusu taşınmaz yerine 6056 ada 8 parsel sayılı taşınmaza ait değerlerin gönderildiği, ayrıca dava konusu taşınmazın değerlendirme tarihi itibariyle imar düzenlemesi sonucu meydana gelen imar parseli olup olmadığının, imar parseli ise düzenleme ortaklık payının düşülüp düşülmediğinin, düşülmüş ise oranının belediye imar ve tapu müdürlüklerinden sorulması istenilmesi üzerine, Çukurova İlçe Belediyesinin 18.03.2014 tarihli cevabi yazısında dava konusu 2324 parsel sayılı taşınmazın kadastral parsel olduğunun, buna karşılık Tapu Müdürlüğünün 16.05.2014 tarihli cevabi yazısında ise imar parseli olduğunun belirtilerek çelişki yaratıldığı görülmüştür.
+Bu itibarla;
+1-Dava konusu 2324 parsel sayılı taşınmazın bulunduğu cadde veya sokak itibariyle belediyece belirlenen 2012 yılındaki emlak vergisine esas asgari m² değerinin belediye başkanlığından istenildikten,
+2-Dava konusu 2324 parsel sayılı taşınmazın 03.10.2012 olan değerlendirme tarihi itibariyle imar düzenlemesi sonucu meydana gelen imar parseli olup olmadığının, imar parseli ise düzenleme ortaklık payının düşülüp düşülmediğinin, düşülmüş ise oranının belediye imar ve tapu müdürlüklerinden sorulduktan, yukarıda belirtilen çelişki giderildikten ve dosyaya getirtilen bilgi ve belgelerin yeterliliğinin bizzat hakimlikçe denetlenmesinden sonra geri çevirme kararında belirtilen bu eksiklikler yerine getirilmeden dosyanın gönderilmesi halinde sorumlular hakkında yasal işlem yapılacağı hususu da dikkate alınarak temyiz incelemesi yapılmak üzere iadesi için dosyanın mahkemesine bir kez daha GERİ ÇEVRİLMESİNE, 25.09.2014 gününde oybirliğiyle karar verildi.
