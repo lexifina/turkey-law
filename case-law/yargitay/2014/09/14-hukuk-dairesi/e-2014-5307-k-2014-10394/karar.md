@@ -1,0 +1,20 @@
+14. Hukuk Dairesi 2014/5307 E. , 2014/10394 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki geçit hakkı tesisi davasından dolayı mahal mahkemesinden verilen yukarıda gün ve sayısı yazılı hükmün; Dairemizin 10.02.2014 gün ve 2013/14686-2014/1743 sayılı ilamı ile onanmasına karar verilmişti. Süresi içinde davalı vekili tarafından kararın düzeltilmesi istenilmiş olmakla, dosya içerisindeki bütün evrak incelenerek gereği düşünüldü:
+
+K A R A R
+
+Dava, Türk Medeni Kanununun 747. maddesi gereğince geçit hakkı kurulması isteğine ilişkindir.
+Davalı vekili, davanın reddini savunmuştur.
+Mahkemece, davanın kabulüne karar verilmiş hükmü davalı vekili temyiz etmiş, karar Dairemizin 10.02.2014 tarihli 2013/14686 E., 2014/1743 sayılı kararı ile onanmıştır.
+Davalı vekili, karar düzeltme isteminde bulunmuştur.
+Bu tür davalar ülkemizde arazi düzenlenmesinin sağlıklı bir yapıya kavuşmamış olması ve her taşınmazın yol ihtiyacına cevap verilmemesi nedeniyle zorunlu olarak açılmaktadır. Geçit hakkı verilmesiyle genel yola bağlantısı olmayan veya yolu bulunsa bile bu yol ile ihtiyacı karşılanamayan taşınmazın genel yolla kesintisiz bağlantısı sağlanır. Uygulama ve doktrinde genellikle bunlardan ilkine “mutlak geçit ihtiyacı” veya “geçit yoksunluğu”, ikincisine de “nispi geçit ihtiyacı” ya da “geçit yetersizliği” denilmektedir.
+TMK'nın 747/2 maddesi gereğince geçit isteği, önceki mülkiyet ve yol durumuna göre en uygun komşuya, bu şekilde ihtiyacın karşılanmaması halinde geçit tesisinden en az zarar görecek olana yöneltilmelidir. Zira geçit hakkı taşınmaz mülkiyetini sınırlayan bir irtifak hakkı olmakla birlikte, özünü komşuluk hukukundan alır. Bunun doğal sonucu olarak yol saptanırken komşuluk hukuku ilkeleri gözetilmelidir. Geçit ihtiyacının nedeni, taşınmazın niteliği ile bu ihtiyacın nasıl ve hangi araçlarla karşılanacağı davacının sübjektif arzularına göre değil, objektif esaslara uygun olarak belirlenmeli, taşınmaz mülkiyetinin sınırlandırılması konusunda genel bir ilke olan fedakârlığın denkleştirilmesi prensibi dikkatten kaçırılmamalıdır.
+Uygun güzergah saptanırken önemle üzerinde durulması gereken diğer bir yön ise, aleyhine geçit kurulan taşınmaz veya taşınmazlar bölünerek kullanım şekli ve bütünlüğünün bozulmamasıdır. Şayet başka türlü geçit tesisi mümkün değilse bunun gerekçesi kararda açıkça gösterilmelidir.
+Yararına geçit kurulacak taşınmazın tapuda kayıtlı niteliği ve kullanım amacı nazara alınarak özellikle tarım alanlarında, nihayet bir tarım aracının geçeceği genişlikte (emsaline göre 2,5-3 m.) geçit hakkı tesisine karar vermek gerekir. Bu genişliği aşan bir yol verilmesinin zorunlu olduğu hallerde, gerekçesi kararda dayanakları ile birlikte gösterilmelidir.
+Geçit davalarında uygulanan fedakarlığın denkleştirilmesi ilkesi gereğince yüzölçümü daha büyük olan parsellerden geçit kurulması tercih edilmelidir. Somut olayda lehine geçit hakkı tesis edilen 2463 parsel sayılı taşınmazın güneydoğusundaki 6 parsel sayılı taşınmaz 21.075 m2 yüzölçümünde olup aleyhine geçit kurulan ve 6.403 m2 yüzölçümündeki 4374 sayılı parselden daha büyüktür. Mahkemece, yapılan keşif sonucu alınan 07.03.2013 tarihli uzman bilirkişi raporunda 3. alternatif olarak 6 parsel sayılı taşınmazdan geçit kurulabileceği belirtilmesine karşılık gerekçesi açıklanmaksızın yüzölçümü daha küçük olan taşınmazdan geçit hakkı kurulduğu görülmüştür.
+Bu durumda mahkemece, 6 parsel sayılı taşınmazın malikleri de davaya dahil edilerek taraf teşkili tamamlandıktan sonra bir karar vermek gerekirken eksik inceleme ile yazılı şekilde hüküm kurulması doğru görülmemiş, bu sebeple kararın bozulması gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle davalı vekilinin karar düzeltme isteminin kabulü ile onamaya ilişkin Dairemizin 10.02.2014 tarihli 2013/14686 E., 2014/1743 Karar sayılı ilamının KALDIRILMASINA, temyiz olunan mahkeme kararının açıklanan nedenlerle BOZULMASINA, peşin harcın istek halinde yatırana iadesine 25.09.2014 tarihinde oybirliği ile karar verildi.
