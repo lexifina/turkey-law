@@ -1,0 +1,16 @@
+14. Hukuk Dairesi 2014/8912 E. , 2014/10409 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Davacı vekili tarafından, davalı aleyhine 14.01.2011 gününde verilen dilekçe ile ortaklığın giderilmesi istenmesi üzerine yapılan duruşma sonunda; davanın kabulüne dair verilen 22.04.2013 günlü hükmün Yargıtayca incelenmesi davalı ... vekili tarafından istenilmekle süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+
+K A R A R
+
+Dava, İİK'nın 121. maddesi uyarınca alınan yetki belgesine dayalı olarak açılan ortaklığın giderilmesi isteğine ilişkindir.
+Mahkemece 16343, 1414, 2817, 3671, 3687, 3744, 12534, 13051, 13053, 13599, 13879, 14683, 14714 ve 20624 parsel sayılı taşınmazlar üzerindeki ortaklığın satış suretiyle giderilmesine karar verilmiştir.
+Hükmü, davalılardan ... vekili temyiz etmiştir.
+1-Yapılan yargılamaya, toplanan delillere ve dosya içeriğine göre davalı vekilinin 16343, 1414, 2817, 3671, 3687, 3744, 12534, 13051, 13053, 13599,, 13879, 14683 ve 14714 parsel sayılı taşınmazlara yönelik temyiz itirazları yerinde görülmemiş, reddi gerekmiştir.
+2- Davalı vekilinin dava konusu 20624 parsel sayılı taşınmaza ilişkin hükme yönelik temyiz itirazlarına gelince;
+5578 Sayılı Kanunla değiştirilen 5403 Sayılı Toprak Koruma ve Arazi Kullanımı Kanununun 8. maddesi gereğince bölünemez büyüklükteki tarım arazilerinin mirasa konu olmaları ve üzerlerinde her ne sebeple gerçekleşmiş olursa olsun birlikte mülkiyetin mevcut olması durumunda bu arazilerin ifraz edilemeyeceği, payların 3. şahıslara satılamayacağı, devredilemeyeceği hükmü mevcutken, 5403 Sayılı Kanunun 8. maddesinde 30.04.2014 tarihli ve 6537Sayılı Kanunun 4. maddesi ile yapılan değişiklikle "Tarım arazileri Bakanlıkça belirlenen büyüklüklerin altında ifraz edilemez, hisselendirilemez. Hazine taşınmazlarının satış işlemleri hariç olmak üzere pay ve paydaş adedi artırılamaz...." şeklinde düzenleme yapıldığından artık asgari tarımsal arazi büyüklüklerinin altındaki arazilerde de payın üçüncü şahıslara satışı ve devri mümkün hale gelmiştir.
+Somut uyuşmazlıkta 20624 parsel sayılı taşınmazda borçlu (davalı) ... paydaş durumundadır. Yukarıda bahsedilen yasal değişiklikle alacaklı (davacı) tarafından borçlu ...'nın haczedilen payının doğrudan icra yolu ile satışı mümkün hale geldiğinden alacaklının (davacı) İcra ve İflas Kanununun 121. maddesi gereğince yetki alarak bu parseller yönünden ortaklığın giderilmesi davası açmasında hukuki yararı kalmamıştır. Bu nedenle 20624 parsel sayılı taşınmaz yönünden davanın reddi gerekirken yazılı şekilde hüküm kurulması doğru görülmemiştir.
+SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle davalı vekilinin 16343, 1414, 2817, 3671, 3687, 3744, 12534, 13051, 13053, 13599, 13879, 14683 ve 14714 parsel sayılı taşınmazlara ilişkin temyiz itirazlarının reddi ile bu parsellere ilişkin hüküm sonucunun ONANMASINA, taşınmaz malın satış bedelinden payına düşecek paranın % 011,38 oranında hesaplanacak onama harcından peşin alınan 24.30 TL’nin mahsubu ile bakiyesinin temyiz edene yükletilmesine, (2) numaralı bent uyarınca davalı vekilinin temyiz itirazlarının kabulü ile 20624 parsel sayılı taşınmaz yönünden hükmün BOZULMASINA, 25.09.2014 gününde oybirliği ile karar verildi.
