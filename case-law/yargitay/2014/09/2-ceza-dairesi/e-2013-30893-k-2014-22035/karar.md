@@ -1,0 +1,9 @@
+2. Ceza Dairesi 2013/30893 E. , 2014/22035 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+Cep telefonunun kamu kurumundan çalınması karşısında; sanığın eylemi 5237 sayılı TCK.nun 142. maddesinin 1. fıkrası (a) bendindeki suçu oluşturduğu halde, sanık hakkında hüküm kurulurken aynı madde-fıkranın (b) bendinden uygulama yapılması sonuca etkili olmadığından bozma nedeni yapılmamıştır.
+Yapılan duruşmaya toplanan delillere, gerekçeye, hakimin kanaat ve takdirine göre temyiz itirazları yerinde olmadığından reddiyle hükmün istem gibi ONANMASINA, 25/09/2014 tarihinde oybirliğiyle karar verildi.
