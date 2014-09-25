@@ -1,0 +1,16 @@
+13. Ceza Dairesi 2014/1981 E. , 2014/26793 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Karşılıksız yararlanma, mühür bozma
+HÜKÜM : Beraat
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Suç Tespit Tutanağı’nda “Sözleşmesiz enerji kullanmak” kaydı mevcut olup, söz konusu sayacın değiştirilerek kullanıldığına veya tüketim kaydına engel olunduğuna dair hiçbir tespit mevcut değildir. Tam tersine kullanılan elektriğin sayaçtan geçtiği anlaşılmaktadır.
+Suç tespit etmeyen bu tutanak temel alınarak ve başkaca bir soruşturma yapılmadan “Sözleşmesiz enerji kullanmak” iddiasıyla düzenlenen iddianamenin CMK’nun 174. maddesine dayanılarak iadesi yoluna gidilmesi mümkünken bu yapılmamıştır.
+Katılanın duruşmaya katılmış, sanıklar ise kovuşturma evresinde dinlenememiş olup; duruşma sonucunda “dava konusu eylemde sanıkların iddia edilen eylemlerinin idareye kayıtlı olmayan sayaçtan elektrik kullanma iddiası olup, sanıkların tüketim miktarının belirlenmesini engelleyecek bir müdahalesi olduğuna veya mühür bozulduğuna dair bir tespit veya iddianın olmadığı ” gerekçesiyle beraat hükmü kurulmuştur.
+Açıkça görülüyor ki ne soruşturma evresinde ne de kovuşturma evresinde sayaçtan geçirilmeksizin elektrik kullanıldığına dair bulgu bulunmadığı, dolayısıyla TCK’nun 163. maddesinin üçüncü fıkrasındaki “ve tüketim miktarının belirlenmesini engelleyecek şekilde tüketilmesi hâlinin mevcut olmadığı açıktır.
+CMK’nun 193. maddesine 2253 sayılı Kanun’un 28. maddesiyle eklenen ikinci fıkrada aynan şu hüküm mevcuttur: “Sanık hakkında, toplanan delillere göre mahkûmiyet dışında bir karar verilmesi gerektiği kanısına varılırsa, sorgusu yapılmamış olsa da dava yokluğunda bitirilebilir.”
+Anılan hükmün değişiklik gerekçesi de şu şekildedir. “5271 sayılı Kanunun 193 üncü maddesine bir fıkra eklenmiştir. Buna göre, sanık hakkında, toplanan delillere göre mahkûmiyet dışında bir karar verilmesi gerektiği kanısına varılırsa, sorgusu yapılmamış olsa dahi dava gıyabında bitirilebilir. Böylece sanığın lehine bir düzenleme getirilmiş ve gereksiz yere davanın uzaması önlenmek istenmiştir.”
+Görülüyor ki “ilk bakışta eylemin suç oluşturmayacağı ve derhal beraat kararı verilebilecek hallerle sınırlı olarak uygulanabileceği, delil takdiri yapılamayacağı” şeklindeki sınırlamalara hem madde metninde hem de değişiklik gerekçesinde de yer verilmemiştir.
+Açıklanan sebepler ve CMK’nun 193. maddesinin ikinci fıkrasının açık hükmü karşısında; toplanan deliller beraat kararı verilmesi kanaatine vardırdığında sanıkların sorgusunun yapılmasına gerek bulunmadığı, kaynakların vaktinde ve doğru sonuç almak yolunda özenli kullanılması gerektiği, eksik soruşturmayla açılan davada sanığın mutlaka sorgusunun yapılmasını şart koşmanın sanıkların mağduriyetine yol açacak dayanaksız bir uygulama olacağı, usul ekonomisi ile adalet duygusunun da böyle gerektirdiği sonucuna varılmakla bozma düşüncesine iştirak edilmemiştir.
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre katılan vekilinin temyiz itirazı yerinde görülmemiş olduğundan reddiyle, usul ve kanuna uygun bulunan hükümlerin isteme aykırı olarak ONANMASINA, 25.09.2014 tarihinde oybirliğiyle karar verildi.
