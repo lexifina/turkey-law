@@ -1,0 +1,9 @@
+11. Hukuk Dairesi 2014/13820 E. , 2014/14558 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :SULH HUKUK MAHKEMESİ
+
+Taraflar arasındaki dava, kredi kartı sözleşmesinden kaynaklanan alacağın tahsili amacıyla yapılan ilamsız icra takibine yönelik itirazın iptali istemine ilişkin olup, 13. Hukuk Dairesinin onama kararı mevcuttur.
+Uyuşmazlığın niteliğine ve tarafların sıfatına göre, dosyanın temyiz incelemesi, Yargıtay 13. Hukuk Dairesinin görevine girmektedir.
+SONUÇ: Yukarıdaki açıklanan nedenlerle, dosyanın görevli Yargıtay 13. Hukuk Dairesi Başkanlığı’na GÖNDERİLMESİNE, 25.09.2014 tarihinde oybirliğiyle karar verildi.
