@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2014/16337 E. , 2014/15726 K.
+
+"İçtihat Metni"Tebliğname No : KYB - 2014/231570
+
+Adalet Bakanlığı Ceza İşleri Genel Müdürlüğünün 11.06.2014 gün ve 2014-11731/40143 sayılı kanun yararına bozma istemine atfen Yargıtay Cumhuriyet Başsavcılığınca düzenlenen 23.06.2014 gün ve KYB. 2014/231570 sayılı ihbarnamesi ile;
+Ödeme şartını ihlâl suçundan sanık A.. D.. hakkında yapılan yargılama sonucunda sanığın beraatine dair Çorlu İcra Ceza Mahkemesinin 06/03/2014 tarihli ve 2013/934 esas. 2014/209 sayılı kararına karşı yapılan itirazın kabulü ile sanık hakkındaki beraat kararının kaldırılmasına ilişkin Çorlu 3. Asliye Ceza Mahkemesinin 14/04/2014 tarihli ve 2014/77 değişik iş sayılı kararını kapsayan dosyanın incelemesinde;
+Yargıtay 11. Ceza Dairesinin 16/05/2013 tarihli ve 2013/11074 esas, 2013/8061 sayılı ilamında da belirtildiği üzere, Çorlu 3. Asliye Ceza Mahkemesince itirazın kabulüne karar verilmiş olunması karşısında, 5271 sayılı Ceza Muhakemesi Kanunu'nun 271/2. maddesi uyarınca, itirazı yerinde gören merciin, aynı zamanda itiraz konusu hakkında da bir karar vermesi gerektiği gözetilmeden, yazılı şekilde hüküm kurulmasında isabet görülmediğinden bahisle 5271 sayılı Ceza Muhakemesi Kanunu’nun 309. maddesi uyarınca, anılan kararın bozulması istenilmiş olmakla, Dairemize gönderilen dosya incelenerek gereği görüşüldü:
+İncelenen dosya içeriğine göre, kanun yararına bozma istemine atfen düzenlenen ihbarnamedeki düşünce yerinde görüldüğünden Çorlu 3. Asliye Ceza Mahkemesinin 14.04.2014 tarih, 2014/77 Değişik İş sayılı kararının 5271 sayılı CMK’nun 309. maddesi uyarınca BOZULMASINA, müteakip işlemlerin mahallinde takdir ve ifasına, dosyanın Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 25.09.2014 gününde oybirliğiyle karar verildi.
