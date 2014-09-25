@@ -1,0 +1,9 @@
+16. Hukuk Dairesi 2014/11539 E. , 2014/10560 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında ... Köyü çalışma alanında bulunan 102 ada 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51 ve 52 parsel sayılı 886.91, 617.78, 1.704.57, 2.924.29, 16.799.78, 4.799.33, 1.094.24, 1.674.19, 2.478.78, 3.615.48, 5.607,80 ve 2.943,16 metrekare yüzölçümündeki taşınmazlar Asliye Hukuk Mahkemesinde dava konusu olduklarından söz edilerek malik haneleri açık bırakılmak suretiyle tespit edilmiştir. Davacılar ... ve ... tarafından davalı ... aleyhine Asliye Hukuk Mahkemesinde açılan ve birleştirilen tapu iptali ve tescil davası davaya konu olan parseller hakkında tutanak düzenlenmiş olması nedeniyle Kadastro Mahkemesine aktarılmıştır. Kadastro Mahkemesinde çekişmeli parsel tutanakları ile dava dosyası birleştirilerek yapılan yargılama sonunda davanın kabulüne, dava konusu 102 ada 41, 42, 43, 44, 45, 46, 47, 48, 49 ve 50 taşınmazların davacı ... adına, 102 ada 51 ve 52 parsel sayılı taşınmazların ise davacı... mirasçısı ... adına tapuya tesciline karar verilmiş; hüküm, davalı ... vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına ve ... tapusunun oluşturulduğu tarihe kadar 3402 sayılı Kadastro Kanunu'nun 46/1 ve 14. maddelerinde öngörülen zilyetlikle mülk edinme şartlarının gerçekleştiği mahkemece yapılan keşif, uygulama, bilirkişi ve tanık sözleri ile belirlendiğine göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, ... harçtan muaf olduğundan harç alınmasına yer olmadığına, 25.09.2014 gününde oybirliği ile karar verildi.
