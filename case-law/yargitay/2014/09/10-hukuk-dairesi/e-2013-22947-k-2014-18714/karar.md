@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2013/22947 E. , 2014/18714 K.
+
+"İçtihat Metni"Sosyal Güvenlik Kurumu Başkanlığı adına Av. ... ile 1-...San. Tic. Ltd. 2) ... adlarına Av ... 3) ... aralarındaki dava hakkında İstanbul Anadolu 13. İş Mahkemesinden verilen 02.07.2013 günlü ve 2013/733-2013/310 sayılı hükmün, davacı Kurum ve davalılar ...San. Tic. Ltd. ve ... vekilleri tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Davalılardan ...San. Tic. Ltd. adına dosyayı temyiz eden Av. ... adına anılan davalı tarafından verilmiş usulüne uygun vekaletname veya yetki belgesi aslı veya onaylı örneği dosya içerisinde bulunmamaktadır.
+Hal böyle olunca, Hukuk Muhakemeleri Kanunu’nun 77. maddesi gereğince, anılan vekile vekaletname ibrazı için; bu yerine getirilmezse davalı şirkete yapılan işlemleri kabul ettiğini dilekçe ile bildirmesi için kesin süre içerir muhtıra tebliğ edildikten sonra gönderilmek üzere, dosyanın mahalline GERİ ÇEVRİLMESİNE, 26.09.2014gününde oybirliğiyle karar verildi.
