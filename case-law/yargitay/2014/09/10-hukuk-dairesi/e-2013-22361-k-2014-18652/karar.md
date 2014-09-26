@@ -1,0 +1,4 @@
+10. Hukuk Dairesi 2013/22361 E. , 2014/18652 K.
+
+"İçtihat Metni"... vekili Av. ... ile Sosyal Güvenlik Kurumu Başkanlığı vekili Av. ... arasındaki dava hakkında ... İş Mahkemesinden verilen 07/05/2013 günlü ve 2012/611 E. 2013/461 K. sayılı hükmün davacı tarafından temyiz edilmesi üzerine doysa incelendi, gereği konuşulup düşünüldü,
+Davaya konu 2010/6-2011/3 dönemleri için gönderilen ödeme emirlerine ilişkin tüm tebliğ evrakları ile davacının hissedarı olduğunu iddia ettiği ... Eğitim Turizm AŞ. hakkında ilgili ödeme emri dönemlerine ilişkin ticaret sicil gazetesi kayıtlarının da ikmal edilip gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, davacı vekilinin temyiz itirazlarının bu noksanlık giderilip dosya geldikten sonra incelenmesine, 26.09.2014 gününde oybirliğiyle karar verildi.
