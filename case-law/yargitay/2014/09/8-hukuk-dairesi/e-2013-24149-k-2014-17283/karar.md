@@ -1,0 +1,10 @@
+8. Hukuk Dairesi 2013/24149 E. , 2014/17283 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+DAVA TÜRÜ : Tapu iptali ve tescil
+
+... ve ... ile ... ve müşterekleri aralarındaki tapu iptali ve tescil davasının reddine Asliye Hukuk Mahkemesi'nden verilen 05.11.2012 gün ve 512/694 sayılı hükmün Yargıtay'ca incelenmesi davacılar vekili tarafından süresinde istenilmiş olmakla; dosya incelendi, gereği düşünüldü:
+
+KARAR
+
+Dosya muhtevasına, dava evrakı ile yargılama tutanakları münderecatına, mevcut deliller Mahkemece takdir edilerek karar verildiğine ve takdirde bir isabetsizlik bulunmadığına, davacıların mirasbırakanı ... tarafından taşınmazın haricen satın alındığı belirlendiğine, 30.12.1976 tarihinde ölümü ile mirasçıları tarafından taşınmazın kullanıldığı saptandığına, ölüm tarihi itibarıyla muris İlyas'ın terekesi TMK'nun 701 ve 702. maddeleri gereğince elbirliği mülkiyet hükümlerine tabii olduğuna., elbirliği mülkiyetinde mirasçıların belirlenmiş payları olmayıp her birinin payı taşınmazı tamamı üzerinde söz konusu olup, bir veya birkaç mirasçının tek bayına üçüncü kişilere karşı dava açma sıfat ve hukuki ehliyeti olmadığına, TMK'nun 702. maddesi uyarınca tasarrufi bir işlem olan davanın da üçüncü kişilere karşı tüm mirasçıların katılımıyla (oybirliğiyle) açılması gerektiğine, davacılar dışında muris İlyas'ın başka mirasçılarında bulunduğu UYAP üzerinden alınan nüfus aile kayıt tablosu ile tespit edildiğine, davacıların sadece kendi adlarına iptal ve tescil isteğinde bulundukları anlaşıldığına, böyle bir durumda eldeki dava da yargılama sırasında taraf teşkilinin sağlanması olanaklı görülmediğine göre davacılar vekilinin temyiz itirazları yerinde görülmediğinden reddiyle hükmün açıklanan nedenlerle ONANMASINA, taraflarca HUMK'nun 388/4. (HMK m.297/ç) ve HUMK'nun 440/I maddeleri gereğince Yargıtay Daire ilamının tebliğinden itibaren ilama karşı 15 gün içinde karar düzeltme isteğinde bulunulabileceğine ve aşağıda dökümü yazılı 24,30 TL peşin harcın onama harcına mahsubu ile kalan 0,90 TL'nin temyiz eden davacılar vekilinden alınmasına, 26.09.2014 tarihinde oybirliğiyle karar verildi.
