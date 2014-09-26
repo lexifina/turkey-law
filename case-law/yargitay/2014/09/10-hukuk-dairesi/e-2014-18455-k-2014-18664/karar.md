@@ -1,0 +1,4 @@
+10. Hukuk Dairesi 2014/18455 E. , 2014/18664 K.
+
+"İçtihat Metni"Davacı ... adına Av. ... ile davalı ... adına Av. ... arasındaki dava hakkında ... İş Mahkemesinden verilen 10.04.2013 günlü ve 2012/823 E. 2013/217K. sayılı hükmün davacı vekili tarafından temyiz edilmesi üzerine doysa incelendi, gereği konuşulup düşünüldü,
+Bir önceki Geri Çevirme Kararında, Davacı ...’ın babası ...’e ait sigorta sicil dosyasının işbu dava dosyasında bulunmadığı anlaşılmakla, ikmal edilip gönderilmek üzere dosyanın mahalline Geri Çevrilmesine karar verilmiş ise de, davacının eşi ...’a ait sicil dosyasının gönderildiği anlaşılmış olup, ...’e ait sigorta sicil dosyasının ikmal edilip gönderilmek üzere dosyanın GERİ ÇEVRİLMESİNE, davacı vekilinin temyiz itirazlarının bu noksanlık giderilip dosya geldikten sonra incelenmesine, 26.09.2014 gününde oybirliğiyle karar verildi.
