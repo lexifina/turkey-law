@@ -1,0 +1,6 @@
+10. Hukuk Dairesi 2014/12817 E. , 2014/18769 K.
+
+"İçtihat Metni"... adına Av. ... ile 1-Sosyal Güvenlik Kurumu Başkanlığı adına Av. ... 2-... Gıda Ürünleri San. ve Tic AŞ adına Av. ... 3-... Doğrudan Pazarlama Tur. ve Dış Tic. Ltd. Şti’nin aralarındaki dava hakkında ... 22. İş Mahkemesinden verilen 03.04.2014 günlü ve 2013/251 Esas, 2014/165 Karar sayılı hükmün, davalı ... Güvenlik Kurumu Başkanlığı avukatı tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Dosyanın tetkikinde, hakkında hüküm kurulan ... Doğrudan Pazarlama Tur. ve Dış Tic. Ltd. Şti’ne gerekçeli kararın tebliğe çıktığı, 29.04.2014 tarihinde taşındığı gerekçesiyle tebliğin yapılamadığı anlaşılmıştır.
+Yeni bir geri çevirmeye ve temyiz incelemesinin geciktirilmesine mahal bırakılmaksızın;
+Gıyabi hükmün aleyhine hüküm kurulan ... Doğrudan Pazarlama Tur. ve Dış Tic. Ltd. Şti’ne yöntemince tebliğ edilerek, temyiz süresi geçtikten ve gerektiğinde 6100 sayılı Hukuk Muhakemeleri Kanunu'nun geçici 3’üncü maddesi gereğince uygulanan Hukuk Usulü Muhakemeleri Kanunu'nun 432. maddesindeki prosedür işletildikten sonra, gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, davalı ... Güvenlik Kurumu Başkanlığı avukatının temyiz itirazlarının bu noksanlıklar giderilip dosya geldikten sonra incelenmesine, 29.09.2014 günü oybirliği ile karar verildi.
