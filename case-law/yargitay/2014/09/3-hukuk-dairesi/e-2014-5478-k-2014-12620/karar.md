@@ -1,0 +1,15 @@
+3. Hukuk Dairesi 2014/5478 E. , 2014/12620 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE ... (TÜKETİCİ) MAHKEMESİ
+
+Taraflar arasında görülen ... Heyeti Kararının iptali davasının yapılan muhakemesi sonucunda verilen hüküm davacı vekili tarafından temyiz edilmiş, mahkemece verilen ek karar ile temyiz isteminin reddine karar verilmesi üzerine, davacı vekili asıl hükümle birlikte red kararını temyiz etmiştir.
+
+Y A R G I T A Y K A R A R I
+Dava; elektrik abonelerinden tahsil edilen kayıp/kaçak bedeli hakkında verilen ... Heyeti kararının itiraz yolu ile iptali istemine ilişkindir.
+Davaya konu kayıp/kaçak bedeli, miktar itibariyle karar tarihinde yürürlükte bulunan 4077 sayılı Tüketicinin Korunması Hakkında Kanunun .... maddesinde ve HUMK. nun 427. maddesinde öngörülen kesinlik sınırının altında bulunmakta ise de; kayıp/kaçak bedelinin alınıp alınmaması hususunda verilen hükmün salt alınan bu bedele münhasır olmayıp, sonraki faturaların düzenleme biçimine de etkisi olacağı, bir başka deyişle kararın ard etkisinin bulunduğu ve bu yöndeki talebinde devamlılık arz eden bir isteme ilişkin olduğu kuşkusuzdur.
+Yine, kayıp/kaçak bedeli uygulaması nedeniyle eldeki dosyada tek bir abone uyuşmazlığı yargıya taşımış olmasına karşın, ortada tüm aboneleri ilgilendiren, toplu bir hak uyuşmazlığının bulunduğu her türlü duraksamadan uzaktır.
+Bu itibarla, kayıp/kaçak bedelinin yürürlükteki mevzuat hükümlerine uygun olduğu yönünde tespit istemini de içeren böyle bir davada verilen karar, konu ile ilgili mevzuat hükümlerinin ileriye dönük uygulanıp uygulanmaması yönünde de sonuç doğuracağından, temyiz incelemesinde 4077 sayılı Tüketicinin Korunması Hakkında Kanunun .... maddesi ve ... Usulü Muhakemeleri Kanunu’nun 427. maddesinde belirtilen kesinlik sınırının gözetilmemesi gerektiğine; dolayısıyla bu davanın miktar ve değerine bakılmaksızın temyizinin olanaklı bulunduğuna oybirliğiyle karar verilmiştir.
+
+Nitekim ... Genel Kurulunun ....05.2009 günlü ve 2009/...-122 E.-2009/189 K., ........2010 günlü ve 2010/...-406 E.-2010/503 K., ....05.2014 günlü ve 2013/...-2454 E.-2014/679 K sayılı kararlarında da aynı hususlara değinilmiştir.
+Bu nedenle kararın kesin olduğundan bahisle temyiz dilekçesinin reddine dair mahkemece verilen ek kararın kaldırılmasına karar verilerek, yasal süresi içinde verilen temyiz dilekçesinin incelemesine geçildi:
+Dosyadaki yazılara, kararın dayandığı delillerle kanuni gerektirici sebeplere ve özellikle HGK. nun aynı konuya ilişkin ....05.2014 günlü ve 2013/...-2454 E.-2014/679 K. sayılı kararına göre, yerinde görülmeyen bütün temyiz itirazlarının reddi ile usul ve kanuna uygun olan hükmün ONANMASINA, 29.09.2014 gününde oybirliğiyle karar verildi.
