@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2014/4594 E. , 2014/18889 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Dava : Koruma Tedbirleri Nedeniyle Tazminat
+Hüküm : 5.000 TL maddi ve 7.000 TL manevi tazminatın davalıdan alınarak davacıya verilmesi
+
+Davacı vekilinin 26.02.2013 tarihli dilekçesi ile müvekkili davacının bir suç soruşturması nedeniyle tutuklandığını, yapılan yargılama sonunda üzerine atılı suçtan beraatine hükmedildiğini belirterek CMK’nın 141. ve devamı maddeleri gereğince maddi ve manevi tazminat istemine ilişkin açılan davanın kısmen kabulüne ilişkin hüküm, davalı vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Tazminat davasının dayanağını oluşturan Diyarbakır 1. Ağır Ceza Mahkemesinin 2011/75 Esas – 2012/288 Karar sayılı ceza dava dosyasının incelenmesinde; sanığın (davacının) uyuşturucu veya uyarıcı madde ticareti yapma veya sağlama suçundan tutuklu kaldığı ve yargılama sonunda 22.05.2012 tarihinde beraatine hükmedildiği, hükmün 30.05.2012 tarihinde kesinleştiği, tazminat davasının 26.02.2013 tarihinde, CMK’nın 142/1. maddesinde öngörülen süre içinde yetkili ve görevli mahkemeye açıldığı, kanunda öngörülen yasal şartların oluştuğu anlaşılmakla;
+Yapılan incelemeye, toplanan ve karar yerinde açıklanan delillere, mahkemenin kovuşturma sonucunda oluşan inanç ve takdirine, gösterilen gerekçeye ve uygulamaya göre, davalı vekilinin, yerinde görülmeyen sair temyiz itirazlarının reddine, ancak;
+Davacı tarafından açıkça yasal faiz talep edilmemesine karşılık, kabul edilen maddi ve manevi tazminat miktarları için tutuklama kararının infaz edilmeye başlandığı tarihten itibaren yasal faize hükmedilmesi,
+Kanuna aykırı olup, hükmün bu nedenle 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca, BOZULMASINA, ancak yeniden yargılamayı gerektirmeyen bu konuda, aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden; hükmün (1) ve (2) numaralı bentlerin ''tutuklama kararının infaz görmeye başladığı tarih olan 02.05.2011 tarihinden itibaren işleyecek yasal faizi ile birlikte'' ibarelerinin çıkartılması suretiyle eleştirilen husus dışında sair yönleri usul ve kanuna uygun bulunan hükmün, isteme uygun olarak DÜZELTİLEREK ONANMASINA, 29.09.2014 tarihinde oybirliğiyle karar verildi.
