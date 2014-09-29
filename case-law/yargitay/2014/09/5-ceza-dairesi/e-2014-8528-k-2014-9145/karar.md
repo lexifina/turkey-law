@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2014/8528 E. , 2014/9145 K.
+
+"İçtihat Metni"Tehdit ve sesli yazılı veya görüntülü bir ileti ile hakaret suçlarından sanık... ve suç ortaklarının yapılan yargılanmaları sırasında; ... 7. Sulh Ceza Mahkemesiyle ... 6. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve ... 6. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 7. Sulh Ceza Mahkemesinin 13/02/2014 gün ve 2013/1370 E. 2014/142 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 29/09/2014 tarihinde oybirliğiyle karar verildi.
