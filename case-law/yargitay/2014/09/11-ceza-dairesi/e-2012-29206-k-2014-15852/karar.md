@@ -1,0 +1,14 @@
+11. Ceza Dairesi 2012/29206 E. , 2014/15852 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik, Nitelikli dolandırıcılık
+HÜKÜM : Sanık ... hakkında dolandırıcılık suçundan, beraat ; resmi belgede sahtecilik suçundan, mahkumiyet
+Sanık ... hakkında her iki suçtan: Beraat
+
+Gerekçeli kararda yanlış gösterilen suç tarihinin 12.08.2004 olarak mahallinde düzeltilmesi mümkün görülmüştür.
+I- Sanık ... müdafiinin "resmi belgede sahtecilik" suçundan sanığın mahkumiyetine, katılan ... vekilinin ise sanık ...'in “resmi belgede sahtecilik” suçundan beraatine dair kararlara yönelik temyiz itirazlarının incelenmesinde;
+Toplanan deliller karar yerinde incelenip sanık ...'a yüklenen suçun sübutu kabul, soruşturma ve kovuşturma sonuçlarına uygun şekilde vasfı tayin edilmiş, cezayı azaltıcı sebebin nitelik ve derecesi takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, 01.06.2005 tarihinde yürürlüğe giren 5237 sayılı Türk Ceza Kanununun 7 ve 5349 sayılı Kanunla değişik 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri uyarınca mahkemece lehe yasa belirlenerek sonucuna göre karar verilmiş, erteleme ve 5271 sayılı CMK’nun 231. maddesinin uygulanmama gerekçesi gösterilmiş ve incelenen dosyaya göre hükümde eleştiri dışında bir isabetsizlik görülmemiş olduğundan, sanık ...'in yargılaması sonucunda ise, elde edilen delillerin hükümlülüğe yeter nitelik ve derecede bulunmadığı gerekçeleri gösterilerek mahkemece kabul ve takdir kılınmış olduğundan, sanık ... müdafii ile katılan vekilinin yerinde görülmeyen temyiz itirazlarının reddiyle hükümlerin istem gibi ONANMASINA,
+II- Katılan .. vekilinin sanıkların “nitelikli dolandırıcılık” suçundan beraatine dair karara yönelik temyiz itirazlarının incelenmesinde ise;
+5237 sayılı Türk Ceza Kanununun 7 ve 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükmü karşısında; sanıklara yüklenen “nitelikli dolandırıcılık” suçunun yasada gerektirdiği cezasının türü ve üst sınırı itibariyle tabi olduğu, suç tarihinde yürürlükte bulunan ve lehe olan 765 sayılı TCK’nun 102/4 ve 104/2. maddelerinde öngörülen dava zamanaşımının, suçun işlendiği 12.08.2004 tarihinden, temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış ve katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, sair yönleri incelenmeyen hükümlerin 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nun 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılamayı gerektirmeyen bu hususta aynı Yasanın 322. maddesinde öngörülen yetkiye dayanılarak karar verilmesi mümkün olduğundan sanıklar hakkındaki kamu davalarının gerçekleşen zamanaşımı nedeniyle 765 sayılı TCK’nun 102/4, 104/2 ve 5271 sayılı CMK’nun 223/8. maddeleri uyarınca DÜŞÜRÜLMESİNE, 29.09.2014 gününde oybirliğiyle karar verildi.
+
+...
