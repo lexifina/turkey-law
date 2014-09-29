@@ -1,0 +1,10 @@
+11. Ceza Dairesi 2014/2401 E. , 2014/15861 K.
+
+"İçtihat Metni"Tebliğname No : 11 - 2013/198833
+MAHKEMESİ : İstanbul 10. Asliye Ceza Mahkemesi
+TARİHİ : 17/04/2013
+NUMARASI : 2011/537 (E) ve 2013/236 (K)
+SUÇ : Mühür bozma
+
+Sanığın, S.. Mahallesi Nato Caddesi .../..-İstanbul adresinde bulunan işyerinin ruhsatsız olması nedeniyle birden çok kez mühürlenmesine rağmen mühürleri bozarak faaliyetine devam ettiğinin iddia ve kabul edilmesi, İstanbul Cumhuriyet Başsavcılığı'nın bu davaya konu 13.12.2011 tarih ve 2011/73809 Esas sayılı iddianamesi ile 28/05/2010, 23/09/2010, 08/10/2010 15/10/2010, 17/10/2010 ve 21/10/2010 tarihli mühür bozma eylemlerinden kamu davasının açılması, sanığın işyerini 2009 yılının Mayıs ayında devrettiğini savunması, davaya konu mühürleme ve fek tutanaklarında işletmeci olarak S.. K..'in adının yazılı olması, sanık ve S.. K.. hakkında yapılan UYAP sorgulamasında haklarında aynı işyeri ile ilgili aynı tarihlerde işledikleri iddia edilen mühür bozma suçlarından açılmış birden fazla kamu davalarının bulunduğu anlaşılmakla; maddi gerçeğin kuşkuya yer bırakmayacak şekilde tespiti, mükerrer cezalandırılmaya sebebiyet vermemek ve zincirleme suç hükümlerinin değerlendirilmesi bakımından, S.. K..'in tanık olarak beyanı alınıp, UYAP kayıtları üzerinden araştırma yapılmak ve güncel adli sicil kayıtları dosya içerisine konulmak suretiyle, sanık ve S. K. hakkında aynı işyeri ile ilgili açılmış kamu davalarının tespitine çalışılması, derdest kamu davası var ise birleştirme hususunun düşünülmesi, olmazsa dosyalardaki ilgili belgelerin onaylı suretlerinin bu dosya içine alınarak suç ve iddianame tarihlerinin belirlenmesi ile, sonucuna göre sanığın hukuki durumunun takdir ve tayini gerekirken eksik araştırma sonucu yazılı şekilde hüküm tesisi,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, 29.09.2014 gününde oybirliğiyle karar verildi.
