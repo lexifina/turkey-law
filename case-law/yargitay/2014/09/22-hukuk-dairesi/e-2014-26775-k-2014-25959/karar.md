@@ -1,0 +1,7 @@
+22. Hukuk Dairesi 2014/26775 E. , 2014/25959 K.
+
+"İçtihat Metni"MAHKEMESİ : İzmir 12. İş Mahkemesi
+TARİHİ : 14/05/2014
+NUMARASI : 2012/430-2014/365
+
+Dava dosyası, kararı temyiz eden davalının peşin ödemesi gereken nispi temyiz karar harcını tamamlaması konusunda anılan tarafa muhtıra çıkartılarak gönderilmesi için 02.09.2014 tarihinde mahkemesine geri çevrilmiştir. Mahkemece davalının 52,00 TL nispi temyiz karar harcını yatırdığı gerekçesi ile dosya işlemsiz olarak gönderilmiştir. Ancak nispi harca tabi davaların kabulüne ilişkin kararların temyizi halinde, mahkemece hükmedilen miktar üzerinden hesaplanan nispi temyiz karar harcının dörtte birinin peşin olarak yatırılması gerekirken, kararı temyiz eden davalı vekilince temyiz karar harcı olarak 52,00 TL yatırılmıştır. Bakiye nisbi temyiz karar harcının yatırıldığına dair dosya içerisinde harç tahsil makbuzu da bulunmamaktadır. Bu durumda, hesaplanan nispi temyiz karar harcının dörtte birinin bakiyesinin (312,56 TL'nin) kanunda öngörülen yedi günlük kesin süre içinde tamamlanması, aksi halde temyiz başvurusundan vazgeçilmiş sayılacağı konusunda 6100 sayılı Hukuk Muhakemeleri Kanunu'nun geçici 3. maddesi uyarınca uygulanmasına devam olunan 1086 sayılı Hukuk Usulü Muhakemeleri Kanununun 434. maddesi uyarınca davalı tarafa muhtıra çıkartılarak kanuni süre beklendikten sonra gönderilmesi için dosyanın İKİNCİ KEZ mahkemesine GERİ ÇEVRİLMESİNE 29.09.2014 tarihinde oybirliği ile karar verildi.
