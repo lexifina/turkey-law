@@ -1,0 +1,12 @@
+8. Ceza Dairesi 2014/7778 E. , 2014/21156 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 6136 sayılı Yasaya aykırılık ve görevi yaptırmamak için direnme
+HÜKÜM : Hükümlülük
+
+Gereği görüşülüp düşünüldü:
+Tekerrüre esas sabıkası bulunan ve birden fazla görevliye direnen sanık hakkında TCK.nun 43/2. ve 58. maddelerinin uygulanması gerektiğinin gözetilmemesi, aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin soruşturma sonucunda oluşan inanç ve takdirine, suçun oluşumuna ve niteliğine uygun kabul ve uygulamasına, hukuka uygun, yasal ve yeterli olarak açıklanan gerekçeye göre C.Savcısı ve sanık müdafiinin, suçların sabit olmadığına, teşdide ve lehe hükümlerin uygulanmamasına yönelik yerinde görülme- yen sair temyiz itirazlarının reddine, ancak:
+1- Görevi yaptırmamak için direnme suçundan kurulan hükümde, TCK.- nun 265/4. maddesi uyarınca ½ oranında artırım yapılırken 1 yıl 12 ay yerine 2 yıl 8 ay, TCK.nun 62. maddesi uyarınca 1/6 oranında indirilmesi sırasında ise sonuç cezanın 1 yıl 8 ay yerine 1 yıl 14 ay 20 gün olarak hesaplanması suretiyle fazla ceza tayini,
+2- 6136 sayılı Yasaya aykırılık suçunun tarihi itibari ile sanık hakkında tayin edilen temel adli para cezasının 5252 sayılı Yasanın 4, 5/2. madde ve fıkrası uyarınca 450 TL'den fazla olamayacağı gözetilmeden, sanığın aleyhine olacak şekilde suç tarihinde yürürlükte olmayan ve 08.02.2008 tarihinde yürürlüğe giren 5728 sayılı Yasa ile değişik 13/1. maddesi uyarınca birim gün üzerinden fazla ceza tayini,
+Yasaya aykırı ise de, yeniden yargılama yapılmasını gerektirmeyen bu hususların, 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nun 322. maddesi gereğince düzeltilmesi mümkün bulunduğundan; görevi yaptırmamak için direnme suçundan kurulan hükümde ''2 yıl 8 ay'' ibaresi çıkarılarak yerine ''1 yıl 12 ay'', TCK.nun 62. maddesinin uygulandığı bölümde yer alan “1 yıl 14 ay 20 gün” ibaresi çıkarılarak yerine “1 yıl 8 ay'' ibaresinin yazılması; 6136 sayılı yasaya aykırılık suçundan kurulan hükümde ise hapis cezası yanında tayin olunan ''30 gün'' yerine “450 TL”, TCK.nun 62. maddesinin uygulanması suretiyle 1/6 indirim yapılarak bulunan “25 gün” yerine “375 TL” yazılması ve TCK.nun 52/2. maddesinin uygulanmasına ilişkin paragrafın tamamen çıkarılması suretiyle hükümlerin (DÜZELTİLEREK ONANMASINA), 29.09.2014 gününde oybirliğiyle karar verildi.
