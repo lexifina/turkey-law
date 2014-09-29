@@ -1,0 +1,10 @@
+1. Hukuk Dairesi 2014/16907 E. , 2014/14999 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ : KURUM ZARARI NEDENİYLE
+
+-KARAR-
+
+Mahkeme kararındaki nitelendirmeye göre dava; Kamulaştırma Yasasından kaynaklanan alacak istemine ilişkindir.
+Yargıtay Büyük Genel Kurulunun 24.01.2014 tarih ve 1 sayılı kararı ile aynen kabul edilen ve 29.01.2014 günü Resmi Gazetede yayımlanarak 01.02.2014 tarihinde yürürlüğe giren hukuk dairelerine ilişkin işbölümü uyarınca temyiz incelemesi Yargıtay 5.Hukuk Dairesine ait bulunmaktadır.
+Hal böyle olunca, yukarıda açıklanan nedenlerle, dosyanın ilgisi yönünden anılan Daire Başkanlığına GÖNDERİLMESİNE,29.9.2014 tarihinde oybirliğiyle karar verildi.
