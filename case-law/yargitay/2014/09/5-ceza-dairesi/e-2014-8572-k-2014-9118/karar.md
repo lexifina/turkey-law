@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2014/8572 E. , 2014/9118 K.
+
+"İçtihat Metni"Görevi kötüye kullanma, kamu görevlisinin resmi belgede sahteciliği ve kamu kurum ve kuruluşlarının zararına dolandırıcılık suçlarından sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; ... 14. Ağır Ceza Mahkemesiyle ... 9. Sulh Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve ... 9. Sulh Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 14. Ağır Ceza Mahkemesinin 13/11/2013 gün ve 2013/358 E. 2013/506 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 29/09/2014 tarihinde oybirliğiyle karar verildi.
