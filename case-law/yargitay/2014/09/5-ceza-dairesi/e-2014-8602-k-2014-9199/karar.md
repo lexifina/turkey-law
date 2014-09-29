@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2014/8602 E. , 2014/9199 K.
+
+"İçtihat Metni"Tehdit suçundan sanık ...'ın yapılan yargılanması sırasında; ... ... (...) 11. Sulh Ceza Mahkemesiyle... Sulh Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve... Sulh Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... ... (...) 11. Sulh Ceza Mahkemesinin 30/10/2012 gün ve 2012/1151 E. 2012/1162 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın 6545 sayılı Yasa hükümlerine göre işlem yapılmak üzere mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 29/09/2014 tarihinde oybirliğiyle karar verildi.
