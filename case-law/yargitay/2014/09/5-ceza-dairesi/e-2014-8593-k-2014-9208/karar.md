@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2014/8593 E. , 2014/9208 K.
+
+"İçtihat Metni"Hizmet nedeniyle güveni kötüye kullanma, kamu kurum ve kuruluşlarının zararına dolandırıcılık ve muhafaza görevini kötüye kullanma suçlarından sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; ... 8. Asliye Ceza Mahkemesiyle ... 2. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve ... 8. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 2. Ağır Ceza Mahkemesinin 03/03/2014 gün ve 2014/102 E. 2014/101 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 29/09/2014 tarihinde oybirliğiyle karar verildi.
