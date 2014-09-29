@@ -1,0 +1,12 @@
+8. Ceza Dairesi 2014/11358 E. , 2014/21272 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Parada sahtecilik
+HÜKÜM : Hükümlülük ve müsadere
+
+Gereği görüşülüp düşünüldü:
+
+Dosya kapsamına göre; Sanık ...'nun diğer sanık ...'dan temin ettiği sahte paralar ile yakalanıp sahte paralara el konulmasından sonra İstanbul iline giderek sanık ...'dan yeniden sahte para almaya devam etmesi ve sanık ...'un ise, sanık ...'ın kendisinden para talep ettiği tarihlerde her defasında bir başkasından temin ettiği sahte paraları sanık ...'a komisyon karşılığında teslim ettiğinin anlaşılması karşısında; sanıklar ... ile ... yenilenen suç işleme kastı ile hareket edip etmedikleri ve eylemlerinin ayrı ayrı suçları oluşturup oluşturmayacağı tartışılmadan, eylemlerinin tek suç olarak kabulü ile yazılı şekilde hüküm kurulması C.Savcısının temyizinin lehe olup aleyhe temyiz bulunmadığından bozma nedeni yapılmamış; sanık ...'nun üzerinde ele geçirilen gerçek paraların akıbeti hakkında mahallinde her zaman karar verilmesi mümkün görülmüştür.
+Yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin soruşturma sonucunda oluşan inanç ve takdirine, suçun oluşumuna ve niteliğine uygun kabul ve uygulamasına, hukuka uygun, yasal ve yeterli olarak açıklanan gerekçeye göre sanıklar ... ve ...'ın, bir sebebe dayanmayan; sanık ... müdafiinin, suçun sabit olmadığına; Cumhuriyet Savcısının, sanık ...'ın eyleminin teşebbüs aşa- masında kaldığına yönelik yerinde görülmeyen sair temyiz itirazlarının reddine, ancak:
+Suça konu sahte paraların 5320 sayılı Ceza Muhakemesi Kanunu'nun Yürürlük ve Uygulama Şekli Hakkında Kanun'un 17. maddesi uyarınca çıkarılan Sahte Banknotların İncelenmesi ve Değerlendirilmesinde Uyulacak Usul ve Esaslar Hakkında Yönetmelik'in 16. maddesi gereğince işlem yapılmak üzere T.C. Merkez Bankasına gön- derilmesine karar verilmesi gerekirken, T.C. Merkez Bankasına "imha edilmek üzere" gönderilmesi,
+Yasaya aykırı ise de, yeniden yargılama yapılmasını gerektirmeyen bu hususun, 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nun 322. maddesi gereğince düzeltilmesi mümkün bulunduğundan, hüküm fıkrasından suça konu sahte paraların T.C Merkez Bankasına gönderilmesine ilişkin bölümde "imha edilmek üzere" ibaresinin çıkartılması suretiyle sair yönleri usul ve yasaya uygun olan hükümlerin (DÜZELTİLEREK ONANMASINA), 29.09.2014 gününde oybiriğiyle karar verildi.
