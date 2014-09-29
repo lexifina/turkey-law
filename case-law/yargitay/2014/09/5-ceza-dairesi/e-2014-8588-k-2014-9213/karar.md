@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2014/8588 E. , 2014/9213 K.
+
+"İçtihat Metni"Hırsızlık suçundan sanıklar ..., ... ve ...'in yapılan yargılanmaları sırasında; ... 8. Ağır Ceza Mahkemesiyle ... 27. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve ... 27. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 8. Ağır Ceza Mahkemesinin 24/03/2014 gün ve 2014/130 E. 2014/62 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 29/09/2014 tarihinde oybirliğiyle karar verildi.
