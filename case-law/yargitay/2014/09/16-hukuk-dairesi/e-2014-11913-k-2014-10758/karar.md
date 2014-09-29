@@ -1,0 +1,9 @@
+16. Hukuk Dairesi 2014/11913 E. , 2014/10758 K.
+
+"İçtihat Metni"
+MAHKEMESİ :SULH HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Dairemizin önceki günlü geri çevirme kararında sözü edilen ve davacının tutunduğu 10.05.1951 tarih, 58 ve 60 sıra numaralı tapu kayıtlarının oluşumuna esas sulh hukuk mahkemesinin 1950/201 Esas sayılı tescil dosyasının Tapu Müdürlüğünden sorulmakla yetinilerek yöntemince araştırılmadığı, ayrıca yine davacının tutunduğu ve tescil ilamı ile oluştuğu anlaşılan 17.01.1989 tarih 22 ve 23 sıra numaralı tapu kayıtlarının oluşumuna esas Asliye Hukuk Mahkemesinin 1987/78 Esas, 1988/238 Karar sayılı tescil dosyasının dosya arasına konulmadığı gibi bulunamama nedeninin belgelendirilmediği, temyiz incelemesinin sağlıklı şekilde yapılabilmesi için sözü edilen dava dosyaları ve onaylı karar örneklerine ihtiyaç duyulduğundan,
+1- ... Sulh Hukuk Mahkemesinin 1950/201 Esas sayılı tescil dosyasının, dava dosyası bulunamadığı takdirde onaylı karar örneğinin mahkeme arşiv kayıtlarından ve mahalli Tapu Müdürlüğünden ayrı ayrı titizlikle araştırılıp dosya içine konulması, dava dosyasının veya karar örneğinin bulunamaması halinde durumun belgelendirilmesi,
+2- 17.01.1989 tarih 22 ve 23 sıra numaralı tapu kayıtlarının oluşumuna esas ... Asliye Hukuk Mahkemesinin 1987/78 Esas, 1988/238 Karar sayılı tescil dosyasının, dava dosyası bulunamadığı takdirde onaylı karar örneğinin mahkeme arşiv kayıtlarından titizlikle araştırılıp dosya içine konulması, dava dosyasının bulunamaması halinde durumun belgelendirilmesi, eksikliklerin ikmal edilip edilmediğinin yetkili hakim tarafından denetlenmesi, eksikliklerin giderildiğinin tespit edilmesi halinde temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 29.09.2014 gününde oybirliğiyle karar verildi.
