@@ -1,0 +1,9 @@
+8. Ceza Dairesi 2014/11526 E. , 2014/21230 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Karşılıksız yararlanma
+HÜKÜM : Ceza verilmesine yer olmadığına
+
+Gereği görüşülüp düşünüldü:
+Katılan vekilinin vekalet ücretine yönelik temyizi ile sınırlı olarak yapılan incelemede,
+Mahkemece ceza verilmesine yer olmadığına karar verilmiş olmakla katılan vekilinin, vekalet ücretine hükmolunması gerektiğine yönelik yerinde görülmeyen temyiz itirazlarının reddiyle hükmün (ONANMASINA), 29.09.2014 gününde oybirliğiyle karar verildi.
