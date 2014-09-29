@@ -1,0 +1,11 @@
+15. Ceza Dairesi 2013/1079 E. , 2014/15681 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+HÜKÜM : Mahkûmiyet
+
+Dosya incelenerek gereği düşünüldü;
+Dolandırıcılık suçunun oluşabilmesi için; failin bir kimseyi, kandırabilecek nitelikte hileli davranışlarla hataya düşürüp, onun veya başkasının zararına, kendisine veya başkasına yarar sağlaması gerekmektedir. Hile nitelikli bir yalandır. Fail tarafından yapılan hileli davranış belli oranda ağır, yoğun ve ustaca olmalı, sergileniş açısından mağdurun inceleme olanağını ortadan kaldıracak nitelikte bir takım hareketler olmalıdır. Kullanılan hileli davranışlarla mağdur yanılgıya düşürülmeli ve bu yanıltma sonucu yalanlara inanan mağdur tarafından sanık veya bir başkasına haksız çıkar sağlanmalıdır. Hilenin kandırıcı nitelikte olup olmadığı olaysal olarak değerlendirilmeli, olayın özelliği, fiille olan ilişkisi, mağdurun durumu, kullanılmışsa gizlenen veya değiştirilen belgenin nitelikleri ayrı ayrı nazara alınmalıdır.
+Sanığın, yanında açık kimlik bilgileri tespit edilemeyen ... isimli kişi ile birlikte şikâyetçinin işyerine giderek kendilerini vergi müfettişi olarak tanıtıp, 25.000-30.000 dolar civarında vergi borcu olduğunu, bu sorunu 500 TL karşılığında çözebileceklerini söylemeleri üzerine şikâyetçinin iki saat sonra gelmeleri halinde parayı verebileceğini belirterek bu sürede yapmış olduğu araştırmada vergi dairesinde çalışmadıklarını öğrenmesi nedeniyle durumu karakola bildirdiği, yapılan plan doğrultusunda hazırlanan seri numarası tespitli 500 TL’yi şikâyetçiden alması üzerine polisler tarafından suçüstü yakalandığının iddia edildiği olayda;
+Sanığın, daha önce kararlaştırmış oldukları 500 TL’yi aldıktan sonra yakalanmış olması nedeniyle haksız menfaatin temin edilerek suçun tamamlandığı gözetilmeden, yazılı gerekçelerle teşebbüs hükümlerinin uygulanması suretiyle eksik ceza tayin edilmesi aleyhe temyiz bulunmadığından bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafiinin temyiz itirazlarının reddiyle hükmün ONANMASINA, 29.09.2014 tarihinde oybirliğiyle karar verildi.
