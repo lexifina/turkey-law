@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2014/8540 E. , 2014/9137 K.
+
+"İçtihat Metni"Silahla basit yaralama, hakaret ve hayati tehlike geçirecek şekilde silahla yaralama suçlarından sanıklar ... ve ...'ın yapılan yargılanmaları sırasında; ... 1. Ağır Ceza Mahkemesiyle (...) Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+... 1. Ağır Ceza Mahkemesinin itiraz üzerine verdiği 24/03/2014 gün ve 2014/887 Değişik İş sayılı kararın zımni görevsizlik kararı niteliğinde olduğu gözetilerek yapılan incelemede;
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve ı (...) Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 1. Ağır Ceza Mahkemesinin 24/03/2014 gün ve 2014/887 Değişik İş sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 29/09/2014 tarihinde oybirliğiyle karar verildi.
