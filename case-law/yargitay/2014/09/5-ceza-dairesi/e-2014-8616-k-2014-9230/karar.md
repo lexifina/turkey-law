@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2014/8616 E. , 2014/9230 K.
+
+"İçtihat Metni"Kişiyi hürriyetinden yoksun kılma, tehdit ve 6136 sayılı Kanuna muhalefet suçlarından sanık ...'ın yapılan yargılanması sırasında; ... 2. Ağır Ceza Mahkemesiyle ... 1. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine, CMK 225/1. maddesine ve ... 2. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 1. Asliye Ceza Mahkemesinin 16/01/2014 gün ve 2013/553 E. 2014/11 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 29/09/2014 tarihinde oybirliğiyle karar verildi.
