@@ -1,0 +1,10 @@
+5. Hukuk Dairesi 2014/14792 E. , 2014/22494 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki kamulaştırmasız el atılan taşınmaz bedelinin tahsili davasının reddine dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca DÜZELTİLEREK ONANMASI hakkında Daireden çıkan kararı kapsayan 20.03.2014 gün ve 2013/23173 Esas - 2014/7714 Karar sayılı ilama karşı davacılar vekilince verilen dilekçe ile karar düzeltilmesi istenilmiş olmakla dosyadaki belgeler okunup gereği görüşülüp düşünüldü:
+
+- K A R A R –
+Dava, kamulaştırmasız el atılan taşınmaz bedelinin tahsili istemine ilişkin olup, mahkemece, davanın reddine dair verilen karar Dairemizce düzeltilerek onanmış, bu karara karşı davacılar vekilince karar düzeltme isteğinde bulunulmuştur.
+Dosyada bulunan kanıt ve belgelerden; 1979 yılında kamulaştırılan dava konusu taşınmaz ile ilgili olarak, idare tarafından yapılan adres araştırması sonucunda, davacılar murisinin adresinin tespit edilememesi üzerine, kamulaştırma işleminin 13.11.1982 ve 27.11.1982 tarihlerinde gazete ile ilanen tebliğ edildiği ancak, gazete ilanında davacılar murisinin (....) olan isminin (...) olarak yazıldığı gibi, ilanda yer alan parsel numarasının da dava konusu taşınmaza ait olmadığı ve dolayısıyla davacılara ya da murislerine usulüne uygun olarak yapılmış bir kamulaştırma tebligatından ve tamamlanmış bir kamulaştırmadan söz edilemeyeceği, bu durumda da, davacılar tarafından kamulaştırmasız el atılan taşınmaz bedelinin tahsili istemi ile açılan davada işin esasına girilip, bir karar verilmesi gerekirken, yasal olmayan gerekçelerle davanın reddine karar verildiği bu kez yapılan incelemede anlaşıldığından,
+Davacılar vekilinin karar düzeltme isteğinin kabulüne, Dairemizin 20.03.2014 gün ve 2013/23173-2014/7714 sayılı düzeltilerek onama ilamının kaldırılmasına, hükmün yazılı gerekçelerle BOZULMASINA, davacılardan peşin alınan temyiz ve karar düzeltme harçlarının istenildiğinde iadesine ve temyize başvurma harcının Hazineye irad kaydedilmesine, 29.09.2014 gününde oybirliğiyle karar verildi.
