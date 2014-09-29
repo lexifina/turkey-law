@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2014/8554 E. , 2014/9105 K.
+
+"İçtihat Metni"Dini inanç ve duyguların istismarı suretiyle dolandırıcılık, özel hayata ilişkin ses ve görüntüleri ifşa etmek, şantaj suçlarından sanık ...'nın yapılan yargılanması sırasında; ... 19. Ağır Ceza Mahkemesiyle ... 39. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve ... 39. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 19. Ağır Ceza Mahkemesinin 19/07/2012 gün ve 2012/273 E. 2012/178 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 29/09/2014 tarihinde oybirliğiyle karar verildi.
