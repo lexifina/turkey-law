@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2014/8567 E. , 2014/9115 K.
+
+"İçtihat Metni"Özel belgede sahtecilik suçundan sanıklar ... ve ...'nın yapılan yargılanması sırasında; ...4. Asliye Ceza Mahkemesiyle ...2. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine, CMK'nın 225/1. maddesi hükmüne ve ...2. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ...4. Asliye Ceza Mahkemesinin 15/01/2014 gün ve 2013/354 E. 2014/20 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 29/09/2014 tarihinde oybirliğiyle karar verildi.
