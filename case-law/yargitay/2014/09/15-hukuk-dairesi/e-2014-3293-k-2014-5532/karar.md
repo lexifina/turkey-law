@@ -1,0 +1,9 @@
+15. Hukuk Dairesi 2014/3293 E. , 2014/5532 K.
+
+"İçtihat Metni"
+Davacı ... ......... ile davalı ... İnş. Teks. Tic. Ltd.Şti. arasındaki davadan dolayı ......... Asliye Hukuk Hakimliğince verilen ....01.2013 tarih ve 2010/93-2013/48 sayılı hükmün duruşmalı olarak temyizen tetkiki davalı vekili tarafından istenmiş olmakla duruşma için tayin edilen günde davacı vekili Avukat .......... ile davalı vekili Avukat ......... geldi. Hazır bulunan taraflar avukatları dinlendikten sonra eksiklik nedeniyle mahalline iade edilen dosya gelmiş dosyadaki kağıtlar okunduktan sonra işin gereği konuşulup düşünüldü:
+- K A R A R -
+
+Mahalli mahkemesince verilen hükmün temyizen incelenmesi amacıyla dosya, Dairemize gönderilmiş ve Dairemice yapılan inceleme sonucunda bir kısım eksiklik nedeniyle geri çevrilmesine karar verildikten sonra eksikliklerin ikmâl edildiğinden bahisle yeniden temyiz incelemesi yapılmak üzere Dairemize gönderilmişse de;
+Dairemizden verilen ....03.2014 Tarih ve 2014/2686-1806 Esas ve Karar sayılı ilamda gösterilen eksikliklerin ikmali amacıyla mahalli mahkemesince .... .... .... (... .... ....ne) yazılan yazıdan sonra, .... .... ..Müdürlüğü tarafından ... .... ...'na yazılan ....05.2014 tarihli dağıtımlı yazının bilgi mahiyetinde mahkemeye verilen örneği ile eksikliklerin tamamlandığı düşünülerek dosya ... .... Bakanlığı'nca gönderilecek cevap beklenmeksizin ve bu şekilde eksik hususlar tamamlanmadan Dairemize gönderildiğinden; ilk geri çevirme kararında gösterilen eksikliklerin ikmâlinin sağlanması, akabinde temyiz incelemesi yapılmak üzere Dairemize gönderilmesi için dosyanın ikinci kez mahalline geri çevrilmesine karar verilmesi gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle dosyanın ayrıca bir yazışmaya daha mahal bırakmayacak şekilde, bizzat mahkemenin hakimi tarafından yapılacak inceleme sonrasında eksikliklerin ikmâliyle Dairemize gönderilmek üzere mahalline GERİ ÇEVRİLMESİNE, 29.09.2014 gününde oybirliğiyle karar verildi.
