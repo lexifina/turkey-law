@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2014/8604 E. , 2014/9197 K.
+
+"İçtihat Metni"Kasten yaralama suçundan sanık ...'ın yapılan yargılanması sırasında; ... 21. Ağır Ceza Mahkemesiyle ... 40. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve ... 40. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 21. Ağır Ceza Mahkemesinin 21/10/2011 gün ve 2011/272 E. 2011/254 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 29/09/2014 tarihinde oybirliğiyle karar verildi.
