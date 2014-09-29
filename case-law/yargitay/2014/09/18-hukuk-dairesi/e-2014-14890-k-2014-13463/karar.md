@@ -1,0 +1,24 @@
+18. Hukuk Dairesi 2014/14890 E. , 2014/13463 K.
+
+"İçtihat Metni"MAHKEMESİ : Afşin Sulh Hukuk Mahkemesi
+TARİHİ : 13/06/2013
+NUMARASI : 2013/125-2013/307
+
+Dava dilekçesinde, davalı derneğin kendiliğinden sona erdiğinin tespiti istenilmiştir. Mahkemece davanın kabulüne karar verilmiş, hüküm davalı tarafından temyiz edilmiştir.
+
+Y A R G I T A Y K A R A R I
+
+Temyiz isteminin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+1-A.. K..'nın 19.03.2013 tarihli yazısı ile; "D.. D..'nin" ilk genel kurul toplantısının kanunda öngörülen sürede yapılmaması ve zorunlu organlarını oluşturmaması nedeniyle kendiliğinden dağıldığının tespiti amacıyla dernek dosyasının gönderildiği belirtilerek verilecek kararın iletilmesi istenmiş, mahkemece davanın kabulüne karar verilmiştir.
+6100 sayılı Hukuk Muhakemeleri Kanunu'nun 115. maddesinde mahkemenin dava şartlarının mevcut olup olmadığını, davanın her aşamasında kendiliğinden araştıracağı, dava şartı noksanlığını tespit ederse davanın usulden reddine karar vereceği, ancak dava şartı noksanlığının giderilmesi mümkün ise bunun tamamlanması için kesin süre verileceği, bu süre içinde dava şartı noksanlığı giderilmemişse davayı dava şartı yokluğu sebebiyle usulden reddedeceği belirtilmiştir. Aynı Yasanın 119.maddesinde ise; tahdidi olarak dava dilekçesinde bulunması gereken hususlar sayılmıştır. Anılan maddenin ikinci fıkrasında ise, dava dilekçesinde bulunması gereken bu unsurlardan mahkemenin adı, dava konusu ve değeri, vakıalar, deliller ve hukuki sebepler dışında kalanlardan herhangi birinin eksik bırakılmış, yazılmamış olması durumunda hakimin davacıya eksikliğin tamamlanması için kesin süre vermesi gerektiği belirtilmiştir. Gerek 115 ve gerekse 119. maddelerde verilen kesin sürenin bir haftalık süre olacağı da belirtilmiştir. Bu süre içinde eksikliğin tamamlanmaması halinde dava açılmamış sayılır.
+Somut olayda; Kaymakamlık tarafından mahkemeye verilen yazının usulüne uygun dava dilekçesi niteliğinde olmadığı, yasada belirtilen hususları içermediği gibi hakim tarafından davacıya eksikliklerin tamamlanması için kesin süre de verilmediği anlaşılmaktadır. Gerçekleşen bu durum karşısında mahkemece yukarıda açıklanan hususlar dikkate alınmadan ve davacıya eksikliklerin tamamlanması için kesin süre verilmeden davanın kabulüne karar verilmesi,
+2-Kabule göre de;
+5253 sayılı Dernekler Kanununun 18/1. maddesinde “bu Kanunla ilgili olarak hukuk mahkemelerinde bakılacak davalarda basit yargılama usulü uygulanır” hükmü yer almaktadır.
+6100 sayılı Hukuk Muhakemeleri Kanunu'nun 317. maddesinde; davalıya tebligat yapılması gerektiği, 320/1. maddesinde ise; “Mahkeme, mümkün olan hallerde tarafları duruşmaya davet etmeden dosya üzerinden karar verir.” hükmü öngörülmüştür. Mahkemece, bu madde hükmü gözetilerek, dosya üzerinden karar verilmişse de, varılan sonucun maddenin yanlış yorumlanmasından kaynaklandığı anlaşılmıştır.
+Öncelikle belirtmek gerekir ki; anılan maddeye göre, duruşma yapmadan karar verilebilmesi için, hukuken bunun mümkün olması gerekir. Başka bir anlatımla, ancak hukukun cevaz verdiği hallerde duruşma açmadan dosya üzerinden karar verilebilir (Örneğin ihtiyati tedbir ve ihtiyati haciz kararları gibi) veya kanunun duruşma açılmadan dosya üzerinden karar verilmesinde hakime takdir hakkı tanındığı hallerde dosya üzerinden karar verilebilir (Örneğin İİK.nun 17-18. maddelerinde öngörülen şikayet davası gibi). Kanunun açıkça duruşma açılarak yargılama yapılmasını emrettiği hallerde dosya üzerinden karar verilemez.
+Bilindiği üzere HMK.nun hukuki dinlenme hakkı başlıklı 27. maddesi uyarınca davanın tarafları, kendi hakları ile bağlantılı olarak hukuki dinlenilme hakkına sahip olup, bu hak yargılama ile ilgili bilgi sahibi olunmasını da içerir.
+Hukuki dinlenme hakkının gereği olarak, taraflar duruşmaya çağrılmadan hüküm verilememesi, Anayasanın 36. maddesi ile düzenlenen iddia ve savunma hakkının kullanılmasına olanak tanınması ilkesinin doğal bir sonucudur. Aynı zamanda Avrupa İnsan Hakları Sözleşmesinin 6. maddesinde düzenlenen adil yargılama hakkının da en önemli unsurudur.
+Gerçekten savunma hakkını güvence altına alan T.C.Anayasası’nın 36. maddesi ile 6100 sayılı HMK.nun 27. maddesinde açıkça belirtildiği üzere, mahkemece davalı taraf, dinlenmek ve savunması alınmak üzere kanuni şekillere uygun olarak davet edilmedikçe hüküm verilmesi mümkün bulunmamaktadır.
+Bu nedenlerle, duruşma açılmak suretiyle inceleme yapılması gerekirken, dosya üzerinden inceleme yapılarak yazılı şekilde karar verilmesi,
+Doğru görülmemiştir.
+Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile şimdilik diğer yönleri incelenmeksizin hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA, temyiz peşin harcının istek halinde temyiz edene iadesine, 29.09.2014 gününde oybirliğiyle karar verildi.
