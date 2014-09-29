@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2014/8576 E. , 2014/9122 K.
+
+"İçtihat Metni"5729 sayılı Kanuna aykırılık, 2521 sayılı Kanuna aykırılık, ruhsatsız ateşli silahlarla mermileri satın alma veya taşıma veya bulundurma suçlarından sanık ...'ın yapılan yargılanması sırasında; ... Asliye Ceza Mahkemesiyle ... 2. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve ... 2. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... Asliye Ceza Mahkemesinin 27/12/2013 gün ve 2012/99 E. 2013/416 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 29/09/2014 tarihinde oybirliğiyle karar verildi.
