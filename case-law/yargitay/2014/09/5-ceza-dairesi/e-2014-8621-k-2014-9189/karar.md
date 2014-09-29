@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2014/8621 E. , 2014/9189 K.
+
+"İçtihat Metni"İnfaz kurumu veya tutukevine yasak eşya sokmak ve kullanmak için uyuşturucu madde satın almak suçlarından sanık ...'nın yapılan yargılanması sırasında; ... 3. Ağır Ceza Mahkemesiyle... Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve... Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 3. Ağır Ceza Mahkemesinin 26/03/2014 gün ve 2014/116 E. 2014/96 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 29/09/2014 tarihinde oybirliğiyle karar verildi.
