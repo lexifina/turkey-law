@@ -1,0 +1,11 @@
+11. Hukuk Dairesi 2014/7609 E. , 2014/14842 K.
+
+"İçtihat Metni"
+
+Taraflar arasında görülen davada verilen 14/01/2014 tarih ve 2010/9-2014/2 sayılı kararın Yargıtayca incelenmesi davalı vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla dava, 6100 sayılı Kanun'un geçici 3/2. maddesi delaletiyle uygulanması gereken HUMK'nın 3156 sayılı Kanun ile değişik 438/1 maddesi hükmü gereğince miktar veya değer söz konusu olmaksızın duruşmalı olarak incelenmesi gereken dava ve işlerin dışında bulunduğundan duruşma isteğinin reddiyle incelemenin dosya üzerinde yapılmasına karar verildikten sonra, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, davalıya ait sayılı patentin hiç bir isteminin yenilik kriterine ve buluş basamağına sahip olmadığını, buluş konusunun ilgili olduğu teknik alanında bir uzmanın onu uygulamaya koyabilmesini mümkün kılacak yeterlilikte açık ve tam tanımını içermediğini ileri sürerek hükümsüzlüğünü talep ve dava etmiştir.
+Davalı vekili, müvekkiline ait patentin buluş basamağı ve yenilik kriterini sağladığını, yurt dışında bir çok ülkede de patentli olan dava konusu buluş gibi farklı unsurların sinerji ile biraraya gelmeleri sonucu her bir unsurun aşikar olduğunun kanıtlanmasının da buluşu aşikar kılmayacağını savunarak davanın reddini istemiştir.
+Mahkemece, iddia, savunma, benimsenen bilirkişi raporları ve tüm dosya kapsamına göre, dava konusu patentin buluş basamağı şartının bulunmadığı gerekçesiyle davanın kabulüne karar verilmiştir.
+Kararı, davalı vekili temyiz etmiştir.
+Dava dosyası içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre, davalı vekilinin tüm temyiz itirazları yerinde değildir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davalı vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, temyiz harcı peşin alındığından başkaca harç alınmasına mahal olmadığına, 29/09/2014 tarihinde oybirliğiyle karar verildi.
