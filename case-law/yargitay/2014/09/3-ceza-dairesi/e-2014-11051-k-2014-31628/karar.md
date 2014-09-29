@@ -1,0 +1,18 @@
+3. Ceza Dairesi 2014/11051 E. , 2014/31628 K.
+
+"İçtihat Metni"Tebliğname No : 3 - 2014/65724
+MAHKEMESİ : Gaziosmanpaşa 3. Asliye Ceza Mahkemesi
+TARİHİ : 11/05/2012
+NUMARASI : 2010/359 (E) ve 2012/690 (K)
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü;
+Sanık Erhan'ın hakkında kurulan mahkumiyet hükmüne, o yer Cumhuriyet savcısının sanık Hüseyin hakkında kurulan mahkumiyet hükmüne yönelik temyiz itirazlarının incelenmesinde;
+Sanık Erhan hakkında 5237 sayılı TCK'nin 86/2. maddesindeki seçenekli cezalardan hapis cezası tercih edildikten sonra, bu cezanın 5237 sayılı TCK'nin 50/2. maddesi uyarınca yeniden adli para cezasına çevrilemeyeceğinin gözetilmemesi aleyhe temyiz olmadığından bozma nedeni yapılmamış, yine dosya kapsamında sanıkların birbirlerinin zararını giderdiklerine ilişkin bilgi-belge bulunmaması karşısında, 5271 sayılı CMK'nin 231/6-c maddesindeki "suçun işlenmesiyle mağdurun veya kamunun uğradığı zararın, aynen iade, suçtan önceki hale getirme veya tazmin suretiyle tamamen giderilmesi" koşulu gerçekleşmediğinden sanıklar hakkında 5271 sayılı CMK'nin 231. maddesinin uygulanıp uygulanmayacağı hususunun karar yerinde tartışılmaması bozma nedeni yapılmamış ve tebliğnamedeki (3) numaralı bozma düşüncesine iştirak edilmemiştir.
+Yerinde görülmeyen diğer temyiz itirazlarının reddine, ancak;
+1) Mahkumiyet hükümlerinin gerekçesinde, iddia ve savunmada ileri sürülen görüşlerin gösterilmemesi, delillerin tartışılıp değerlendirilmemesi, hükme esas alınan ve reddedilen delillerin belirtilmemesi suretiyle 5271 sayılı CMK'nin 230/1. maddesine aykırı davranılması,
+2) Kabule göre de;
+a) Sanık Hüseyin'in, mağdur Erhan'ı silahtan sayılan bıçakla yaşamını tehlikeye sokacak şekilde yaralaması eyleminden dolayı, 5237 sayılı TCK'nin 86/1, 86/3-e ve 87/1-d maddeleri gereğince tayin olunan hapis cezasının 5237 sayılı TCK'nin 87/1-son maddesi uyarınca 5 yıl hapis cezasına çıkarılması gerektiğinin gözetilmemesi suretiyle sanık Hüseyin hakkında eksik ceza tayini,
+b) Sanık Erhan hakkında 5237 sayılı TCK'nin 50/6. maddesi uyarınca ihtarat yapılmasına karar verilmiş ise de; 5237 sayılı TCK'nin 50/6. maddesi, 5237 sayılı TCK'in 50/1. maddesinde sayılan adli para cezası seçenek yaptırımı dışındaki kısa süreli hapis cezasına seçenek tedbirlere uyulmaması halinde yapılacak uygulamayı düzenlemiş olup, bu tedbirlerin yasal süresi içerisinde yerine getirilmeye başlanmaması ya da yerine getirilmeye başlandığı halde devam edilmemesi halinde 5237 sayılı TCK'nin 50/6. maddesi uyarınca hükmü veren mahkemece hapis cezasının kısmen ya da tamamen infazına dair bir karar verileceği, adli para cezası seçenek yaptırımının yerine getirilmemesi halinde ise 5275 sayılı Kanunun 106/3. maddesi gereğince Cumhuriyet savcısının kararı ile adli para cezasının ödenmeyen kısmına karşılık gelen gün miktarınca hapse çevrileceği gözetilmeksizin, hükmolunan hapis cezası adli para cezasına çevrilen sanık Erhan'a 5237 sayılı TCK'nin 50/6. maddesine göre ihtarat yapılmasına karar verilerek infazı kısıtlayacak şekilde hüküm kurulması,
+c) Sanıklara, sebebiyet verdikleri yargılama giderlerinin ayrı ayrı yükletilmesi yerine tüm yargılama giderlerinin sanıklardan müteselsilen alınmasına karar verilmek suretiyle 5271 sayılı CMK'nin 326/2. maddesine muhalefet edilmesi,
+Bozmayı gerektirmiş, sanığın ve o yer Cumhuriyet savcısının temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükümlerin bu sebeplerden dolayı 5320 sayılı Kanunun 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK’un 321. maddesi uyarınca kısmen istem gibi BOZULMASINA, 29.09.2014 gününde oybirliğiyle karar verildi.
