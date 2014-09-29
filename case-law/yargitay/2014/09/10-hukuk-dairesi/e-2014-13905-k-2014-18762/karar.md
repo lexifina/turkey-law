@@ -1,0 +1,13 @@
+10. Hukuk Dairesi 2014/13905 E. , 2014/18762 K.
+
+"İçtihat Metni"Mahkemesi : Gebze 1. İş Mahkemesi
+Tarihi : 06.05.2014
+No : 2013/386-2014/416
+
+Davacı Kurum, iş kazası sonucu ölen sigortalının hak sahiplerine bağlanan peşin değerli gelirler ile yapılan ödeme nedeniyle uğradığı zararın tahsiline karar verilmesini istemiştir.
+Mahkeme, bozma ilamına uyduktan sonra yaptığı yargılama sonucu davanın kısmen kabulüne karar verilmiştir.
+Hükmün, davalı Ç. Demir Çelik Endüstri A.Ş. avukatı tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi .tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+Dosyadaki yazılara, kararın bozmaya uygun olmasına, delillerin taktirinde bir isabetsizlik bulunmamasına göre sair temyiz itirazlarının REDDİNE;
+Mahkemenin uyma kararı verdiği Dairemizin bozma kararlarında ayrıntılı olarak açıklandığı üzere; Davanın yasal dayanağını oluşturan 506 sayılı Kanunun 26. maddesindeki halefiyet ilkesi uyarınca, Kurumun rücu alacağı; hak sahiplerinin tazmin sorumlularından isteyebileceği maddi zarar (Tavan) miktarı ile sınırlı iken, Anayasa Mahkemesi’nin, 21.03.2007 gün ve 26649 sayılı Resmi Gazetede yayımlanan 23.11.2006 gün ve E:2003/10, K:2006/106 sayılı kararı ile 26. maddedeki “…sigortalı veya hak sahibi kimselerin işverenden isteyebilecekleri miktarla sınırlı olmak üzere…” bölümünün Anayasaya aykırılık nedeniyle iptali sonrasında, Kurumun rücu hakkının, kanundan doğan kendine özgü ve sigortalı ya da hak sahiplerinin hakkından bağımsız basit rücu hakkına dönüşmüş olması ve Anayasanın 152 ile 153. maddelerinde öngörülen düzenlemelere göre; Anayasa Mahkemesinin iptal kararlarının Resmi Gazetede yayımlanarak yürürlüğe girmesi ile birlikte, elde bulunan ve kesinleşmemiş tüm davalarda uygulanmasının zorunlu olması karşısında, davaya konu ilk peşin değerli gelir 6304,93 TL. ve 38,75 TL. cenaze gideri toplamının davalıların % 75 kusur karşılığı olan 4757,76 TL. den davalı Ç. Demir Çelik Endüstri A.Ş. tazminle sorumlu olup, davacı Kurum lehine oluşan usulü kazanılmış hak nedeniyle bu miktar üzerindeki tazmin sorumluluğunun diğer davalılara ait olduğu gözetilmeksizin yazılı şekilde karar verilmiş olması, usul ve yasaya aykırı olup bozma nedenidir.
+O halde, davalı Ç. Demir Çelik Endüstrisi Anonim Şirketi avukatının bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ:Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA, temyiz harcının istek halinde davalı şirkete iadesine,29.09.2014 gününde oybirliğiyle karar verildi.
