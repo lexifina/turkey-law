@@ -1,0 +1,11 @@
+8. Hukuk Dairesi 2014/15581 E. , 2014/17376 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+DAVA TÜRÜ : İmar ihya ve zilyetliğe dayalı tescil
+
+K A R A R
+
+Tapulama Mahkemesi Hakimliği'nin 16.11.1976 tarih 1976/16 Esas, 1976/92 sayılı Kararın onaylı fotokopisi de eklenmek suretiyle 13 sayılı parsele ait tapulama tutanağının tüm sayfalarının okunaklı örneğinin Tapu Müdürlüğü ile ayrıca Tapu Kadastro Müdürlüğü'nden sorulmak suretiyle aslından, yoksa onaylı örneklerinin getirtilerek dosya arasına konulması, bundan ayrı 13 nolu parselin malik hanesinin boş bırakılıp bırakılmadığı; tapulama tespitine itiraz davası açıldığına göre, malik hanesinin doldurulmuş olması gerektiği düşünülerek bu konuda açıklayıcı bilginin Tapu Müdürlüğü'nden ve ilgili Kadastro Müdürlüğü'nden bir yazı ile istenmesi, gelecek yazı cevabının dosyaya eklenmesi, ondan sonra temyiz incelemesi yapılmak üzere dosyanın geri çevrilmesine karar verilmiş olmasına rağmen, dosya içerisinde mevcut olan tek sayfalık tapulama tutanağı aynen yeniden gönderilmiş olup mahkemece başka bir yazışma yapılmasına neden olunmadan; bu kez daha dikkatli davranılarak ve bizzat hakim denetiminde olmak üzere;
+1-) Tapulama Mahkemesi Hakimliği'nin 16.11.1976 tarih 1976/16 esas, 1976/92 sayılı kararın onaylı fotokopisi de eklenmek suretiyle 13 sayılı parsele ait tapulama tutanağının tüm sayfalarının okunaklı örneğinin Tapu Müdürlüğü ile ve ayrıca Tapu Kadastro Müdürlüğü'nden sorulmak suretiyle aslından tüm sayfalarının onaylı örneklerinin getirtilmesi;
+2-) Dava konusu 13 nolu parselin malik hanesinin boş bırakılıp bırakılmadığı; tapulama tespitine itiraz davası açıldığına göre, malik hanesinin doldurulmuş olması gerektiği düşünülerek bu konuda açıklayıcı bilginin Tapu Müdürlüğü ve ilgili Kadastro Müdürlüğü'nden istenmesi;
+3-) En son 16.06.2014 tarihli Tapu Müdürlüğü cevabi yazısı ile bildirilen dava konusu 13 nolu parselin kadastro yenilemesi yapılarak 101 ada 25 parsel numarasını aldığından eski 13 nolu parsel ve kadastro yenilemesi ile oluşan yeni 101 ada 25 nolu parsele ait tüm evrakı müsbitelerin aslından ve onaylı örneklerinin dosya içerisine konulmasına ve ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın Yerel Mahkemesi'ne İADESİNE, 29.09.2014 tarihinde oybirliği ile karar verildi.
