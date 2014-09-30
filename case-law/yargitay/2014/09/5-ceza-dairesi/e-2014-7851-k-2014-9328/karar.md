@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2014/7851 E. , 2014/9328 K.
+
+"İçtihat Metni"Resmi belgede sahtecilik ve petrol kaçakçılığı suçlarından sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; ... ... 9. Ağır Ceza Mahkemesiyle ... ... 1. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve ... ... 9. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... ... 1. Ağır Ceza Mahkemesinin 06/03/2014 gün ve 2014/96 E. 2014/96 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 30/09/2014 tarihinde oybirliğiyle karar verildi.
