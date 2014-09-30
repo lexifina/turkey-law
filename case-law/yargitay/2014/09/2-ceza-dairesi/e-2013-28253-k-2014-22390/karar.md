@@ -1,0 +1,11 @@
+2. Ceza Dairesi 2013/28253 E. , 2014/22390 K.
+
+"İçtihat Metni"Tebliğname No : 2 - 2012/179534
+MAHKEMESİ : Gebze 1. Asliye Ceza Mahkemesi
+TARİHİ : 12/01/2012
+NUMARASI : 2010/1030 (E) ve 2012/34 (K)
+SUÇ : Hırsızlık
+
+Dosya incelenerek gereği düşünüldü;
+Katılanın olay tarihinde gece saat 18:00 sıralarında aracını işyerinin yanında bulunan sokağa park ederek işyerine gittiği, saat 19:30 sıralarında aracın yanına geldiğinde ise aracın ön ve arka plakalarının çalındığını anladığı ve şikayetçi olduğu; sanıklar hakkında suç işlemek amacıyla örgüt kurmak, örgüt faaliyeti altında elde veya üste taşınan eşyayı çekip almak suretiyle hırsızlık, birden fazla kişi tarafından yağma suçlarından Pendik Cumhuriyet Başsavcılığının 2009/24872 soruşturmalı nolu dosyası üzerinden yürütülen teknik takip sonucunda sanıkların müştekinin aracından çalınan plakayı başka çalıntı araca takarak kullandıklarının tespit edilmesi sonucunda, bu müşteki yönünden evrakın tefrik edilerek Gebze Cumhuriyet Başsavcılığına gönderildiği, Gebze Cumhuriyet Başsavcılığının 28/08/2010 gün ve 2010/6739 esas sayılı iddianmesi ile sanıkların müştekiye ait ..FP plakalı aracın plakalarını çaldıkları iddiasıyla cezalandırılmaları istemiyle kamu davasının açıldığı anlaşılmakla; sanıklar hakkında Pendik Cumhuriyet Başsavcılığınca yetkisizlik kararında belirtilen eylemlerinden açılan kamu davasının akıbeti araştırılarak, 25/03/2010 tarihli Pendik Cumhuriyet Başsavcılığının yetkisizlik kararı da nazara alındığında açılmış olan dava ile bu dava arasında sanıkları ve suçu yönünden şahsi, hukuki ve fiili irtibat bulunduğu halde iki dava birleştirilmeden, anılan dosya karara çıkmış ise getirtilip incelenerek sonucuna göre sanıkların hukuki durumunun değerlendirilmesi gerektiği gözetilmeden, eksik araştırma ile yazılı şekilde hüküm kurulması,
+Bozmayı gerektirmiş, sanıklar ile sanık Oktay müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı isteme aykırı olarak BOZULMASINA, 5320 sayılı Yasanın 8/1.maddesinin yollamasıyla 1412 sayılı CYUY.nın 326/son. maddesi uyarınca yeni hüküm kurulurken bozma öncesi hükmolunan yaptırımın (cezanın) ve sonuçlarının ağırlaştırılamayacağı kuralının gözetilmesine, 30/09/2014 gününde oybirliğiyle karar verildi.
