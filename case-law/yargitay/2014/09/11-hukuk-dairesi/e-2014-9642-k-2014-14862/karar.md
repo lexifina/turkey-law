@@ -1,0 +1,11 @@
+11. Hukuk Dairesi 2014/9642 E. , 2014/14862 K.
+
+"İçtihat Metni"
+
+Taraflar arasında görülen davada verilen 05/07/2012 gün ve 2011/266-2012/156 sayılı kararı onayan Daire’nin 14/03/2014 gün ve 2012/13783-2014/5000 sayılı kararı aleyhinde davalılar vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği görüşülüp düşünüldü:
+Davacı vekili, müvekkilinin istediği an geri alabileceği ve yüksek kâr verileceği vaadi ile davalılara 55.000 yatırdığını, davalıların binlerce kişiden bu şekilde para topladıklarını, müvekkilinin talebine rağmen parasının iade edilmediğini, davalıların, halka arz yönünde izinleri olmadığı halde faaliyetlerini hükümlerine aykırı olarak hisse senedi satışı gibi gösterdiklerini, gerçekte bu paranın ortak yapma amacıyla toplanmadığını,aktarılarak Jetpa Holding yararına kullanıldığını, müvekkilinin dolandırılmış olduğunu, söz konusu paranın iadesinin gerektiğini, yönetim kurulu başkanı olana davalı ...'ün 6762 Sayılı TTK'nın 336. maddesi uyarınca ayrıca zarardan sorumlu olduğunu ileri sürerek, taralar arasında kurulan ilişkinin hükümsüzlüğünü, 50.000 DM (25.564,59EURO) karşılığı 46.016 TL'nin yasal faiziyle birlikte davalılardan tahsilini talep ve dava etmiştir.
+Davalılar vekili, husumet itirazında bulunmuş, davanın reddini istemiştir.
+Mahkemece, bozma ilamına uyularak davanın kısmen kabulüne ilişkin verilen karar taraf vekillerinin temyizi üzerine Dairemizce onanmıştır.
+Bu kez, davalılar vekili karar düzeltme isteminde bulunmuştur.
+Yargıtay ilamında benimsenen gerektirici sebeplere göre, davalılar vekilinin HUMK’nın 440. maddesinde sayılan hallerden hiçbirini ihtiva etmeyen karar düzeltme isteğinin reddi gerekir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davalılar vekilinin karar düzeltme isteğinin HUMK’nın 442. maddesi gereğince REDDİNE, alınması gereken 52,40 TL karar düzeltme harcı peşin ödenmiş olduğundan yeniden alınmasına yer olmadığına, 3506 sayılı Yasa ile değiştirilen HUMK'nın 442/3. maddesi hükmü uyarınca, takdiren 228,00 TL para cezasının karar düzeltilmesini isteyen davalılardan alınarak gelir kaydedilmesine, 30/09/2014 tarihinde oybirliğiyle karar verildi.
