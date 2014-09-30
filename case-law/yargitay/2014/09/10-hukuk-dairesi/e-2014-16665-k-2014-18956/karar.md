@@ -1,0 +1,4 @@
+10. Hukuk Dairesi 2014/16665 E. , 2014/18956 K.
+
+"İçtihat Metni"... adına Av. ... ile 1-... 2- ... Sigorta A.Ş. adına Av. ... arasındaki dava hakkında ... 7. İş Mahkemesinden verilen 16/07/2013 günlü ve 2012/1074-2013/439 sayılı hükmün, davalılardan ... Sigorta A.Ş. vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Gecikmeye ve yeni bir geri çevirmeye mahal verilmeksizin, ... Sigorta A.Ş.'den sigortalı aracın zorunlu mali sorumluluk sigortası poliçesinin istenerek eklendikten sonra ayrıca, davalı ...'ya yapılan tebliğatın usulsüz olması nedeniyle, davalı ...'ya yeniden tebliğ yapılarak takiben, temyiz süresi geçtikten ve 01.10.2011 tarihinde yürürlüğe giren 6100 sayılı Hukuk Muhakemeleri Kanunu'nun geçici 3. maddesi yollamasıyla gerektiğinde Hukuk Usulü Muhakemeleri Kanunu'nun 432. maddesindeki prosedür işletildikten sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, 30.09.2014 gününde oybirliğiyle karar verildi.
