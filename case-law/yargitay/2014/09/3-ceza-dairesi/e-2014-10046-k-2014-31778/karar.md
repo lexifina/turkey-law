@@ -1,0 +1,14 @@
+3. Ceza Dairesi 2014/10046 E. , 2014/31778 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Ceza Mahkemesi
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü;
+1)Sanık ... hakkında verilen hükmün yapılan temyiz incelemesinde:
+Tekerrür uygulamasına esas sabıka kaydı bulunmayan sanık hakkında mükerrir olduğu gerekçesiyle 5237 sayılı TCK'nin 58/3 maddesi uyarınca 5237 sayılı TCK'nin 86/2 maddesinde belirlenen seçimlik cezalardan hapis cezası tercih edilmiş olmasına rağmen daha sonra bu cezanın aynı yasanın 50/2 maddesine aykırı şekilde adli para cezasına çevrilmesi aleyhe temyiz bulunmadığından bozma nedeni yapılmamıştır.
+5237 sayılı TCK'nin 50/6. maddesi, 5237 sayılı TCK'nin 50/1. maddesinde sayılan adli para cezası seçenek yaptırımı dışındaki kısa süreli hapis cezasına seçenek tedbirlere uyulmaması halinde yapılacak uygulamayı düzenlemiş olup, bu tedbirlerin yasal süresi içerisinde yerine getirilmeye başlanmaması ya da yerine getirilmeye başlandığı halde devam edilmemesi halinde 5237 sayılı TCK'nin 50/6. maddesi uyarınca hükmü veren mahkemece hapis cezasının kısmen ya da tamamen infazına dair bir karar verileceği, adli para cezası seçenek yaptırımının yerine getirilmemesi halinde ise 5275 sayılı Kanunun 106/3. maddesi gereğince Cumhuriyet savcısının kararı ile adli para cezasının ödenmeyen kısmına karşılık gelen gün miktarınca hapse çevrileceği gözetilmeksizin, hükmolunan hapis cezası adli para cezasına çevrilen sanığa 5237 sayılı TCK'nin 50/6. maddesine göre ihtarat yapılmasına karar verilerek infazı kısıtlayacak şekilde hüküm kurulması,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Kanunun 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılamayı gerektirmediğinden, 5237 sayılı TCK'nin 50/6. maddesinin uygulanmasına ilişkin hüküm fıkrasının (6) numaralı bendinin karar metninden çıkarılması suretiyle hükmün DÜZELTİLEREK ONANMASINA, ,
+2)Sanık ... hakkında verilen hükmün yapılan temyiz incelemesinde:
+Sanık hakkında düzenlenen iddianamede sanığın müşteki ...'a karşı 29.05.2011 ve 30.05.2011 tarihlerinde ayrı ayrı kasten yaralama suçunu gerçekleştirdiğinin belirtilmesi karşısında, sanığın müştekiye karşı eylemlerinin iki ayrı kasten yaralama suçunu oluşturduğu ve her bir kasten yaralama suçundan ayrı ayrı hüküm kurulması gerektiği gözetilmeden zincirleme suç hükümleri uygulanmak suretiyle 5237 sayılı TCK'nin 43/3. maddesine aykırı davranılması,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten 5320 sayılı Yasanın 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK'un 321. maddesi uyarınca CMUK'un 326. maddesi gereğince sanığın kazanılmış hakları saklı tutulmak kaydıyla isteme aykırı olarak BOZULMASINA, 30.09.2014 gününde oybirliğiyle karar verildi.
