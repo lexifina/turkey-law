@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2014/7898 E. , 2014/9266 K.
+
+"İçtihat Metni"Kullanmak için uyuşturucu ve uyarıcı madde satın almak suçundan sanık ...'nun yapılan yargılanması sırasında; ... Sulh Ceza Mahkemesiyle ... ... 2. Çocuk Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine CMK'nın 18/2. maddesi hükmüne ve ... ... 2. Çocuk Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... Sulh Ceza Mahkemesinin 19/03/2013 gün ve 2012/99 E. 2013/82 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın 6545 sayılı Yasa hükümlerine göre işlem yapılmak üzere mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 30/09/2014 tarihinde oybirliğiyle karar verildi.
