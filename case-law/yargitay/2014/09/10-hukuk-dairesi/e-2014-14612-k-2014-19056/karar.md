@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2014/14612 E. , 2014/19056 K.
+
+"İçtihat Metni"
+... adına Av. ... ile 1-... adına Av. ... ve 2-...arasındaki dava hakkında...1. İş Mahkemesinden verilen 21/02/2014 günlü ve 2010/620 Esas 2014/110 Karar sayılı hükmün, davalı Kurum vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Gerekçeli kararın, ...nin sicil adresi olan ...Sitesi 71. Sk. No 27 ...adresine tebliğ edilmediği anlaşılmakla, ilgili davalıya yöntemince gerekçeli karar tebliği yapılarak, temyiz süresi geçtikten ve gerektiğinde (6100 sayılı Hukuk Muhakemeleri Kanununun Geçici 3. maddesinde yer alan 1086 sayılı Yasanın temyize ilişkin hükümlerinin uygulanmasının gerektiğine ilişkin düzenleme gereğince) Hukuk Usulü Muhakemeleri Kanununun 432. maddesindeki prosedür işletildikten sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, davalı Kurum vekilinin temyiz itirazlarının bu noksanlık giderilip dosya geldikten sonra incelenmesine, 30.09.2014 gününde oybirliğiyle karar verildi.
