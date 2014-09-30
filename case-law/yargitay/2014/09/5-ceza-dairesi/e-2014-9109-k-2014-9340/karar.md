@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2014/9109 E. , 2014/9340 K.
+
+"İçtihat Metni"Silahlı terör örgütüne üye olma, devletin birliğini ve ülke bütünlüğü bozma, 6136 sayılı Yasaya muhalefet, tehlikeli maddeleri bulundurma veya değiştirme suçlarından sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; ... Ağır Ceza Mahkemesiyle ...Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve ...Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... Ağır Ceza Mahkemesinin 07/04/2014 gün ve 2014/172 E. 2014/117 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 30/09/2014 tarihinde oybirliğiyle karar verildi.
