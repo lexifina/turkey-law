@@ -1,0 +1,12 @@
+5. Hukuk Dairesi 2014/7339 E. , 2014/22704 K.
+
+"İçtihat Metni"MAHKEMESİ : Sulh Hukuk Mahkemesi
+
+Taraflar arasındaki kamulaştırmasız el atılan taşınmaz bedelinin tahsili davasından dolayı yapılan yargılama sonunda: Davanın kısmen kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca incelenmesi, davalı idare vekilince verilen dilekçe ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+
+- K A R A R –
+Adalet Bakanlığı ... Başkanlığının 30.12.2013 tarih 9919 sayılı, Yargıtay Birinci Başkanlığının 14.01.2014 gün, 80803665/2013/51/674 sayılı yazıları ile temyiz incelmesi için dosyaların fiziki olarak gönderilmeyeceği dosyadaki tüm belgelerin yerel mahkemece taranarak sisteme aktarılacağı ve bu şekilde dosyanın elektronik ortamda Yargıtay’a gönderileceği, temyiz incelemesinin de elektronik ortamda yapılması gerektiği bildirilmiştir.
+Elektronik ortamdan Dairemize gönderilen temyize konu edilen yukarıda esas nosu yazılı dava dosyasının ...ortamında yapılan temyiz incelemesinde;
+Dava dosyası içerisinde yer alan tüm bilgi ve belgelerin elektronik ortama aktarılmadığı anlaşılmıştır.
+Sağlıklı bir temyiz incelemesi yapılabilmesi, dosyada bulunan tüm belgelerin mahkemece ...’ta taranması ve ... ekranına aktarılması suretiyle mümkündür. Temyize konu dosyada bulunan bir kısım evrakın elektronik ortamda bulunmaması ve türüne uygun, okunaklı şekilde taranmaması nedeniyle temyiz incelemesinin yapılması olanaklı değildir.
+Yukarıda açıklanan nedenlerle ve yargılamanın gecikmeye mahal verilmeden süratle sonuçlandırılması bakımında, dosyanın fiziki olarak gönderilmesi için mahkemesine GERİ ÇEVRİLMESİNE, 30.09.2014 gününde oybirliğiyle karar verildi
