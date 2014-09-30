@@ -11,7 +11,7 @@ d) Özel kanunlarındaki ve 657 sayılı Kanundaki hükme dayanılarak kazai rü
 e) Teknik hizmetler sınıfı, sağlık hizmetleri ve yardımcı sağlık hizmetleri sınıfında bulunanlar ile bu sınıflara girecek nitelikte olanların yurt içinde veya yurt dışında 87 nci madde kapsamına girmeyen yerlerde, (12 yılı geçmemek üzere, meslekleri ile ilgili hizmetlerin 3/4'ü),
 f) Özel okullarda yöneticilik ve öğretmenlik yapanlardan Milli Eğitim Bakanlığı emrinde görev kabul etmiş olanların, özel öğretim kurumlarında (12 yılı geçmemek üzere bu hizmetlerin 2/3'ü),
 g) Serbest avukatlıkta, (12 yılı geçmemek üzere bu sürenin 3/4'ü),
-4254-6
+4254-8
 h) Basın kartları yönetmeliğine göre, basın kartına sahip olmak suretiyle gazetecilik yaparak memurluğa girenlerin; meslekleriyle ilgili görevlerde istihdam edilmeleri şartıyle; fiilen gazetecilik yaparak geçirdikleri sürenin 2/3'ü,
 i) Vekil imam olup da sonradan din hizmetleri sınıfında asli kadrolara geçmiş olanların vekillikte geçen hizmetlerinin tamamı,
 k) Yabancı memleketlerde öğretmen olarak Türk kültürüne hizmet edenlerden Türk vatandaşlığına geçmiş ve Devlet memuru olmuş olanların, yurt dışında öğretmenlikte geçen hizmetlerinin, (12 yılı geçmemek üzere 2/3'ü),
