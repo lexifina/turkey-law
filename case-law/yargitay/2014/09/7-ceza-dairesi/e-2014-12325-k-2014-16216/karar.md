@@ -1,0 +1,8 @@
+7. Ceza Dairesi 2014/12325 E. , 2014/16216 K.
+
+"İçtihat Metni"
+
+5846 sayılı Fikir ve Sanat Eserleri Kanunu'na muhalefet suçundan şüpheli ... hakkında Ankara Cumhuriyet Başsavcılığı tarafından verilen 15.10.2012 tarihli ve 2012/109389 soruşturma, 2012/58064 sayılı kovuşturmaya yer olmadığına dair karara karşı yapılan itirazın reddine dair ... 1.Ağır Ceza Mahkemesinin 24.01.2013 tarihli ve 2013/390 değişik iş sayılı kararı aleyhine Yüksek Adalet Bakanlığından verilen 12.03.2014 gün ve 17949 sayılı kanun yararına bozma istemini içeren dava dosyası Yargıtay Cumhuriyet Başsavcılığının 20.03.2014 gün ve KYB. 2014-99074 sayılı ihbarnamesi ile daireye verilmekle okundu.
+Mezkür ihbarnamede;
+Yargıtay 7.Ceza Dairesinin 31.10.2013 tarihli, 2012/7181 esas, 2013/20587 karar sayılı ilamında belirtildiği üzere 5728 sayılı Kanunun 578.maddesi uyarınca 5846 sayılı kanunun atılı suçun yaptırımını düzenleyen 80/son fıkrası yürürlükten kaldırılmış ve atılı suç ve yaptırımı aynı yasanın 138.maddesi ile değişik 5846 sayılı Kanunun 71.maddesinde yeniden düzenlendiğinden anılan değişiklik değerlendirilmediği cihetle, itirazın kabulü yerine yazılı şekilde reddine karar verilmesinde isabet görülmemiş ve 5271 sayılı Ceza Muhakemesi Kanununun 309.maddesi uyarınca anılan kararın bozulması lüzumu kanun yararına bozmaya atfen ihbar olunmuş bulunmakla Türk Milleti adına gereği görüşülüp düşünüldü;
+İtirazın reddine ilişkin ... 1.Ağır Ceza Mahkemesinin 24.01.2013 tarih ve 2013/390 değişik iş sayılı kararı usul ve yasaya uygun bulunduğundan, Yargıtay Cumhuriyet Başsavcılığı'nın yerinde görülmeyen kanun yararına bozma isteminin REDDİNE, 30.09.2014 tarihinde oybirliğiyle karar verildi.
