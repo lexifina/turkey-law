@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2014/4886 E. , 2014/19024 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Dava : Koruma Tedbirleri Nedeniyle Tazminat
+Hüküm : 5.212,16 TL maddi ve 8.000 TL manevi tazminatın davalıdan alınarak davacıya verilmesine
+
+Davacı vekilinin 05.04.2011 tarihli dilekçesi ile müvekkili davacının bir suç soruşturması nedeniyle nedeniyle tutuklu kaldığını, yapılan yargılama sonunda üzerine atılı suçtan beraatine hükmedildiğini belirterek CMK’nın 141. ve devamı maddeleri gereğince maddi ve manevi tazminat istemine ilişkin açılan davanın mahkemece kısmen kabulüne ilişkin hüküm, davalı vekili ve davacı vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Tazminat davasının dayanağı olan Bakırköy 7. Ağır Ceza Mahkemesinin, 2007/170 Esas - 2008/158 Karar sayılı ceza dava dosyasının incelenmesinde; sanığın (davacının) Kasten öldürme suçundan, 14.03.2007 – 31.03.2008 tarihleri arasında tutuklu kaldığı, yapılan yargılama sonunda beraatine hükmedildiği, hükmün temyiz incelemesi sonucu onanmak suretiyle 02.02.2011 tarihinde kesinleştiği, tazminat davasının 05.04.2011 tarihinde, CMK’nın 142/1. maddesinde öngörülen süre içinde yetkili ve görevli mahkemeye açıldığı, kanunda öngörülen yasal şartların oluştuğu anlaşılmakla,
+Yapılan incelemeye, toplanan ve karar yerinde açıklanan delillere, mahkemenin kovuşturma sonucunda oluşan inanç ve takdirine, gösterilen gerekçeye ve uygulamaya göre, davalı vekilinin tüm, davacı vekilinin sair temyiz itirazlarının reddine, ancak;
+Asgari ücret üzerinden maddi tazminata hükmedilmiş olması karşısında hesaplamada hafta sonu, dini ve milli bayram tatilleri nedeniyle indirim yapılamayacağının dikkate alınmaması,
+Kanuna aykırı olup, davacı vekilinin bir nedene dayanmayan temyiz itirazı bu itibarla yerinde görüldüğünden, hükmün bu nedenle 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca, BOZULMASINA, ancak yeniden yargılamayı gerektirmeyen bu konuda, aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden hükmün 1. bendinde yer alan maddi tazminat miktarının 5.469,51 TL’ye yükseltilmesi suretiyle sair yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 30.09.2014 tarihinde oybirliğiyle karar verildi.
