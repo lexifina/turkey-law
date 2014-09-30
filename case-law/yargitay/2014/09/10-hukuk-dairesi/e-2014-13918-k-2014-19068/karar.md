@@ -1,0 +1,6 @@
+10. Hukuk Dairesi 2014/13918 E. , 2014/19068 K.
+
+"İçtihat Metni"Mahkemesi :İş Mahkemesi
+
+Rucüan tazminat davasının bozmaya uyarak yapılan yargılaması sonunda; ilâmda yazılı nedenlerle davanın kabulüne ilişkin hükmün süresi içinde temyizen incelenmesi davacı ve davalılardan ... Fidan Nak. Gıda Pet. Teks. İş Mak. San. ve Tic. Ltd. Şti. avukatlarınca istenilmesi ve davalı avukatınca da duruşma talep edilmesi üzerine, dosya incelenerek, işin duruşmaya tâbi olduğu anlaşılmış ve duruşma için 30.09.2014 Salı günü tayin edilerek taraflara çağrı kağıdı gönderilmiştir. Duruşma günü davalı adına Av. ... ile karşı taraf adına Av. ... geldiler. Diğer davalı adına gelen olmadı. Duruşmaya başlandı. Hazır bulunan avukatların sözlü açıklamaları dinlendikten sonra duruşmaya son verilerek aynı günde Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tesbit edildi.
+Dosyadaki yazılara, kararın bozmaya uygun olmasına, delillerin takdirinde bir isabetsizlik bulunmamasına göre, yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun olan hükmün ONANMASINA, aşağıda yazılı temyiz harcının davalılardan Yeni Fidan Nak. Gıda Pet. Teks. İş Mak. San. ve Tic. Ltd. Şti.'den alınmasına, 30.09.2014 gününde oybirliğiyle karar verildi.
