@@ -1,0 +1,6 @@
+4. Hukuk Dairesi 2013/18053 E. , 2014/12634 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalılar ... Tic. Ltd. Şti. vd aleyhine 22/03/2012 gününde verilen dilekçe ile faiz alacağının tahsili istenmesi üzerine yapılan yargılama sonunda; Mahkemece davanın kabulüne dair verilen 24/04/2013 günlü kararın Yargıtay’da duruşmalı olarak incelenmesi davalılardan ... Tic. Ltd. Şti. vekili tarafından süresi içinde istenilmekle, daha önceden belirlenen 30/09/2014 duruşma günü için yapılan tebligat üzerine temyiz eden davalı şirket vekili Avukat ... , karşı taraftan davacı adına gelen olmadı. Açık duruşmaya başlandı. Süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten ve hazır bulunanın sözlü açıklaması dinlendikten sonra tarafa duruşmanın bittiği bildirildi. Dosyanın görüşülmesine geçildi. Tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği düşünüldü.
+Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre yerinde bulunmayan bütün temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA ve aşağıda yazılı onama harcının temyiz edene yükletilmesine 30/09/2014 gününde oybirliğiyle karar verildi.
