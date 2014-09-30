@@ -1,0 +1,10 @@
+11. Hukuk Dairesi 2014/7859 E. , 2014/14878 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen davadaverilen 09/02/2012 tarih ve 2007/192-2012/16 sayılı kararın Yargıtayca incelenmesi davacı vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava, 6100 sayılı Kanun'un geçici 3/2. maddesi delaletiyle uygulanması gereken HUMK'nın 3156 sayılı Kanun ile değişik 438/1 maddesi hükmü gereğince miktar veya değer söz konusu olmaksızın duruşmalı olarak incelenmesi gereken dava ve işlerin dışında bulunduğundan duruşma isteğinin reddiyle incelemenin dosya üzerinde yapılmasına karar verildikten sonra, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, davalı tarafça tescil edilmiş bulunan 2006/02482 nolu ''Döner taşıma ve şoklama arabası'' başlıklı faydalı modelin yenilik vasfı taşımadığını ayrıca ürünün şoklama ile ilgili olmayıp kapsamında faydalı model konusunun başvurunun kapsamı dışına çıkmış olduğunu belirterek davalı adına tescilli faydalı model belgesinin hükümsüzlüğüne karar verilmesini talep ve dava etmiştir.
+Davalı vekili, davanın reddini istemiştir.
+Mahkemece yapılan yargılama sonunda iddia, savunma, bilirkişi raporları ve tüm dosya kapsamına göre, davalıya ait faydalı modelin 551 sayılı KHK m.154, 155, 156 ve 165 bakımından yenilik vasfının bulunmadığının ve hükümsüzlük şartlarının oluştuğunun kanıtlanamadığı gerekçesiyle davanın reddine karar verilmiştir.
+Kararı, davacı vekili temyiz etmiştir.
+Dava dosyası içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre, davacı vekilinin tüm temyiz itirazları yerinde değildir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacı vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, temyiz harcı peşin alındığından başkaca harç alınmasına mahal olmadığına, 30.09.2014 tarihinde oybirliğiyle karar verildi.
