@@ -1,0 +1,10 @@
+11. Hukuk Dairesi 2014/7898 E. , 2014/14936 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen davada verilen 09/04/2013 tarih ve 2012/159-2013/47 sayılı kararın Yargıtayca incelenmesi davacı vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava, 6100 Sayılı Kanun'un geçici 3/2. maddesi delaletiyle uygulanması gereken HUMK'nın 3156 sayılı Kanun ile değişik 438/1 maddesi hükmü gereğince miktar veya değer söz konusu olmaksızın duruşmalı olarak incelenmesi gereken dava ve işlerin dışında bulunduğundan duruşma isteğinin reddiyle incelemenin dosya üzerinde yapılmasına karar verildikten sonra dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, müvekkiline ait “" ve "” ürünü için, nezdinde ruhsat başvurusunda bulunulduğunu ileri sürerek, müvekkiline ait ürünün ve fiillerin, davalı yan adına koruma altına alınmış olan TR 1999 00261 B sayılı patente tecavüz etmediğinin tespitine karar verilmesini talep ve dava etmiştir.
+Davalı, davaya cevap vermemiştir.
+Mahkemece, iddia ve dosya kapsamına göre, 551 sayılı 149 maddesi gereğince dava açmadan önce davalıya ihtarname keşide edilmediği gibi, davacı başvurusundan haberdar olmayan, bu konuda davacıya hiç bir itiraz getirmeyen ve muaraza çıkarmayan davalıya karşı açılan işbu davada hukuki yarar da bulunmadığı gerekçesiyle, davanın reddine karar verilmiştir.
+Kararı, davacı vekili temyiz etmiştir.
+Dava dosyası içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre, davacı vekilinin tüm temyiz itirazları yerinde değildir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacı vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı bakiye 0,90 TL temyiz ilam harcının temyiz edenden alınmasına, 30/09/2014 tarihinde oybirliğiyle karar verildi.
