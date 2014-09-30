@@ -1,0 +1,14 @@
+13. Hukuk Dairesi 2014/34244 E. , 2014/29706 K.
+
+"İçtihat Metni"MAHKEMESİ : Edirne 1. Asliye Hukuk Mahkemesi (Tüketici Mahkemesi sıfatıyla)
+TARİHİ : 19/06/2014
+NUMARASI : 2014/136-2014/295
+
+Taraflar arasındaki alacak davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kısmen kabulüne kısmen reddine yönelik olarak verilen hükmün süresi içinde davacı avukatınca temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+KARAR
+Davacı, davalı banka şubesinden konut kredisi kullandığını, kullandığı konut kredisi sırasında davalı bankaca dosya masrafı ve yapılandırma masrafı adı altında 3.116,66 TL kesinti yapıldığını ileri sürerek haksız şekilde alınan toplam 3.116,66 TL.'nin ticari faizi ile birlikte davalıdan tahsiline karar verilmesini istemiştir.
+Davalı, davanın reddini dilemiştir.
+Mahkemece, davanın kısmen kabulüne karar verilmiş, hüküm davacı tarafından temyiz edilmiştir.
+Davacı eldeki dava ile kendisinden haksız olarak tahsil edilen 3.116,66 TL nin davalıdan tahsilini istemiş olup, mahkemece, davanın kısmen kabulü ile, 1.000,00 TL.'nin dava tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan tahsiline, 2.116,66 TL’nin faiz revizyon komisyonu olduğu ve bunun tüketici ile müzakere edilerek alındığı gerekçesi ile iade edilemeyeceğine karar verilmiştir. Davalı bankanın tacir olup, yaptığı masrafları tüketiciden isteme hakkı bulunduğu anlaşılmakta ise de, somut uyuşmazlığın tüketici hukukundan kaynaklandığı da gözetildiğinde, bankanın ancak davaya konu kredinin verilmesi için zorunlu, makul ve belgeli masrafları tüketiciden isteyebileceğinin kabulü gerekir. Aynı doğrultuda sabit taksitli ve sabit faiz oranlı konut finansman kredilerinde, faiz oranlarındaki düşüş nedeniyle aynı bankadan olmak kaydı ile yeni faiz oranları üzerinden ödeme miktarları ve tarihlerinin yeniden yapılandırılmasına dair işlemin ise yasal mevzuat kapsamında erken ödeme niteliğinde bulunmayıp bu tür durumlarda da, tüketicilerden yapılandırma ücreti veya komisyon adı altında yapılan tahsilatlarda da hukuka uygunluk bulunmamaktadır.
+Yargılama kapsamında hükme esas alınan bilirkişi raporunun incelenmesinde, bilirkişi raporunun tarafların, mahkemenin ve Yargıtay’ın denetimine elverişli olmadığı, banka tarafından faiz revizyon komisyonu adı altında yapılan kesintinin mahiyetinin incelenmesi gerektiği tespit edilmiştir. Buna göre; mahkemece, konusunda uzman yeni bir bilirkişi ya da heyetinden, yukarıda belirtilen açıklamalar ışığında ve kredinin kullanılması için zorunlu ve belgeli masrafların neler olduğunun tespiti noktasında rapor alınarak hasıl olacak sonuca göre bir karar verilmesi gerekirken bu yönler gözetilmeksizin yazılı şekilde hüküm tesisi usul ve yasaya aykırı olup, bozmayı gerektirir.
+SONUÇ:Yukarıda açıklanan nedenle kararın davacı yararına BOZULMASINA, 30.09.2014 gününde oybirliğiyle karar verildi.
