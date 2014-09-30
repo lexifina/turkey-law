@@ -1,0 +1,14 @@
+13. Hukuk Dairesi 2014/33854 E. , 2014/29832 K.
+
+"İçtihat Metni"MAHKEMESİ :Tüketici Mahkemesi
+
+Taraflar arasındaki kredi masraf iadesi davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kısmen kabul kısmen reddine yönelik olarak verilen hükmün süresi içinde taraflar avukatınca temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+
+KARAR
+Davacı, davalı bankadan konut kredisi kullandığını, faizlerin düşmesi üzerine krediyi yeniden yapılandırdığını, davalı banka tarafından haksız olarak yapılandırma ücreti ve masraf adı altında kendisinden 5.971,00 TL'sı kesildiğini, yersiz yapılan kesintilerin tahsili amacıyla icra takibine giriştiğini ve davalının takibe haksız olarak itiraz ettiğini ileri sürerek itirazın iptaline ile icra inkar tazminatına karar verilmesini istemiştir.
+Davalı, davanın reddini dilemiştir.
+Mahkemece, davanın kısmen kabulüne karar verilmiş; hüküm, her iki tarafça temyiz edilmiştir.
+1-Dosyadaki yazılara, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere ve özellikle delillerin takdirinde bir isabetsizlik bulunmamasına göre davalının tüm temyiz itirazlarının reddi gerekir.
+2-Davacının temyiz itirazına gelince; davacı eldeki dava ile kendisinden haksız yere tahsil edilen toplam 5.971.00 TL’sı için girişilen takibe yapılan itirazın iptalini ve asıl alacağa avans faizi işletilmesini talep etmiş olup mahkemece, itirazın iptaline ve asıl alacağa takip tarihinden itibaren değişen yasal faiz uygulanmasına karar verilmiştir. Yeni TTK 19. maddesi (eski TTK 21.madde) hükmü uyarınca tacir olan bankanın borçlarının ticari olması asıl olup taraflardan yalnız biri için ticari iş niteliğinde olan sözleşmelerin, 2014/33854-29832
+kanunda aksine hüküm bulunmadıkça diğer taraf içinde ticari iş sayıldığı anlaşılmakla, davacının ticari faiz talep edebileceğinin kabulü gerekir. Bu nedenle; mahkemece, hükmolunan alacağa davacının davalıyı takip tarihinde temerrüde düşürmüş olduğu hususu da dikkate alınarak takip tarihinden itibaren ticari avans faizi yürütülmesi gerekirken yasal faize hükmedilmiş olması usul ve yasaya aykırı olup bozmayı gerektirir. Ne var ki bu yanlışlığın giderilmesi yeniden yargılama yapılmasını gerektirmediğinden hükmün düzeltilerek onanması HUMK.’nun 438/6. maddesi gereğidir.
+SONUÇ :Yukarıda birinci bentte belirtilen nedenlerle davalının temyiz itirazlarının reddine, ikinci bentte belirtilen nedenle temyiz olunan kararın hüküm fıkrasının 1. bendinde yer alan "…5.971.00 TL asıl alacağa takip tarihinden itibaren değişen yasal faiz oranı uygulanmak suretiyle devamına" ibaresinin hükümden çıkartılarak yerine ""…5.971.00 TL asıl alacağa takip tarihinden itibaren ticari avans faizi uygulanmak suretiyle devamına” sözcüklerinin yazılmasına, hükmün düzeltilmiş bu şekli ile ONANMASINA, peşin alınan harcın istek halinde davalıya iadesine, HUMK’nun 440/III-2 maddesi uyarınca karar düzeltme yolu kapalı olmak üzere, 30.9.2014 gününde oybirliğiyle karar verildi.
