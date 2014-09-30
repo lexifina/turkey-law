@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2014/7892 E. , 2014/9272 K.
+
+"İçtihat Metni"Vergi Usul Kanununa muhalefet suçundan sanık ...'un yapılan yargılanması sırasında; ... Asliye Ceza Mahkemesiyle ... ... 6. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve ... Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... ... 6. Asliye Ceza Mahkemesinin 28/01/2014 gün ve 2014/20 E. 2014/23 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 30/09/2014 tarihinde oybirliğiyle karar verildi.
