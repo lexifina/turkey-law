@@ -1,0 +1,8 @@
+8. Ceza Dairesi 2014/8042 E. , 2014/21614 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Parada sahtecilik
+HÜKÜM : Hükümlülük ve müsadere
+
+Gereği görüşülüp düşünüldü:
+Yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin soruşturma sonucunda oluşan inanç ve takdirine, suçun oluşumuna ve niteliğine uygun kabul ve uygulamasına, hukuka uygun, yasal ve yeterli olarak açıklanan gerekçeye göre sanık ... müdafii le sanıklar ... ve ...'ın, suçun sübut bulmadığına yönelik temyiz itirazlarının reddiyle hükümlerin (ONANMASINA), 01.10.2014 gününde oybirliğiyle karar verildi.
