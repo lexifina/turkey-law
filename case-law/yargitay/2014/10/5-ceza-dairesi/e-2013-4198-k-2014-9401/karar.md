@@ -1,0 +1,9 @@
+5. Ceza Dairesi 2013/4198 E. , 2014/9401 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Görevi kötüye kullanma
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+2797 sayılı Yargıtay Kanununun 6545 sayılı Kanun ile değiştirilmeden önceki 14. maddesinde, "Daireler arasındaki işbölümünün belirlenmesinde dava açılan belgedeki nitelendirme esas alınır. Açıklama ile sevk maddelerinin uyumsuz olduğu durumlarda, açıklamaya itibar edilir." hükmü yer almaktadır. Ayrıca "tavsif"in ve buna bağlı olarak görevli dairenin neye göre belirleneceğine ilişkin Ceza Daireleri Başkanlar Kurulunun 15/07/2009 gün ve 2009/7-7, 15/07/2009 gün ve 2009/8-8, 25/12/2009 gün ve 2009/13-13 sayılı ve benzeri kararlarında da belirtildiği üzere, iddianamedeki anlatım ile sevk maddeleri arasında uyumsuzluk bulunması ve sevk maddelerinin yanılgı sonucu belirlenmesi durumunda görevli dairenin yanlış belirlenmiş sevk maddelerine göre değil, vasfı iddianame metninden açıkça saptanabilen suça göre belirlenmesi gerekmektedir.
+İddianame içeriğine göre özetle "avukat olan sanığın müvekkilleri olan müştekiler adına tahsil ettiği 10.000 avroyu müştekilere vermeyerek uhdesinde tuttuğu" iddia edilmiş ve sevk maddesi olarak 5237 sayılı TCK'nın 257/1-2. maddeleri gösterilmiş ise de, niteleme ve anlatımın hizmet nedeniyle güveni kötüye kullanma suçuna ait olduğu, Yargıtay Kanununun 14. maddesi ve yukarıda açıklanan Ceza Daireleri Başkanlar Kurulu kararlarında ortaya konan ilkeler doğrultusunda, tesis edilen hükmün incelemesini yapmakla görevli dairenin belirlenmesinde, yanlış gösterilen sevk maddesinin değil vasfı iddianame metninde açıkça anlatılan suçun dikkate alınması gerektiği ve bu durumda temyiz inceleme görevinin tebliğname tarihi de gözetildiğinde Yüksek 15. Ceza Dairesine ait olduğu anlaşıldığından Dairemizin GÖREVSİZLİĞİNE, dosyanın ilgili daireye GÖNDERİLMESİNE, 01/10/2014 tarihinde oybirliğiyle karar verildi.
