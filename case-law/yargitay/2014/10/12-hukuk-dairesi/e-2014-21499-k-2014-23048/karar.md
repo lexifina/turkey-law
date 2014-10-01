@@ -1,0 +1,11 @@
+12. Hukuk Dairesi 2014/21499 E. , 2014/23048 K.
+
+"İçtihat Metni"MAHKEMESİ : İzmir 2. İcra Hukuk Mahkemesi
+TARİHİ : 03/04/2014
+NUMARASI : 2013/492-2014/221
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki alacaklı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Sair temyiz itirazları yerinde değil ise de;
+İİK'nun 170/3. maddesine göre, icra mahkemesi, aynı kanunun 68/a maddesine göre yapacağı inceleme sonunda inkar edilen imzanın borçluya ait olmadığı kanaatine varırsa, itirazın kabulü ile birlikte takibin durdurulmasına ve 4.fıkra uyarınca alacaklının senedi takibe koymada kötü niyeti veya ağır kusuru bulunduğu takdirde, borçlu yararına takip konusu alacağın %20’sinden aşağı olmamak üzere tazminata ve alacağın %10’u oranında para cezasına hükmeder.
+Somut olayda, mahkemece imzaya itirazın kabulüne karar verildiğine göre takibin durdurulması yerine iptali yönünde hüküm tesisi doğru değildir. Ayrıca, senedi ciro yoluyla iktisap eden alacaklının, senetteki imzanın keşidecinin eli ürünü olup olmadığını bilebilecek konumda olmadığı anlaşıldığından icra mahkemesince alacaklı aleyhine asıl alacağın %20'si oranında tazminata hükmedilmesi isabetsiz olup, kararın açıklanan nedenlerle bozulması gerekir ise de, anılan yanlışlıkların giderilmesi yeniden yargılama yapılmasını zorunlu kılmadığından hükmün düzeltilerek onanması gerekmiştir.
+SONUÇ : Alacaklının temyiz itirazlarının kısmen kabulü ile İzmir 2. İcra Hukuk Mahkemesi'nin 03/04/2014 tarih ve 2013/492 E, 2014/221 K. sayılı kararının hüküm bölümünün 1. bendinin son cümlesinde yer alan "icra takibinin iptaline" sözcüklerinin karar metninden çıkartılarak yerine "icra takibinin durdurulmasına" sözcüklerinin yazılmasına, ayrıca hüküm bölümünün tazminata ilişkin 2. bendinin tamamının karar metninden çıkarılmasına, kararın düzeltilen bu şekliyle İİK. 366 ve HUMK.’nun 438. maddeleri uyarınca (ONANMASINA), mahkeme kararı düzeltilerek onandığından harç alınmasına yer olmadığına, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere 01/10/2014 gününde oybirliğiyle karar verildi.
