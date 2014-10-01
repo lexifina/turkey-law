@@ -1,0 +1,12 @@
+3. Ceza Dairesi 2014/33067 E. , 2014/32169 K.
+
+"İçtihat Metni"Tebliğname No : 2014/250850
+Mahkemesi:Niğde 2. Asliye Ceza Mahkemesi
+Esas No : 2012/60
+Karar No : 2014/126
+
+Kasten yaralama suçundan sanık G.. C..'in, 5237 sayılı Türk Ceza Kanun’un 86/2,86/3-e, 29,62, 52. maddeleri uyarınca 2.240,00 Türk lirası adlî para cezası ile cezalandırılmasına dair Niğde 2. Asliye Ceza Mahkemesinin 06/03/2014 tarihli ve 2012/60 Esas, 2014/126 sayılı kararına karşı Adalet Bakanlığı'nın 16.06.2014 tarih ve 2014/12344 – 41361 sayılı yazısıyla kanun yararına bozma isteminde bulunulduğundan bu işe ait dava dosyası Yargıtay Cumhuriyet Başsavcılığı'nın 23.06.2014 tarih ve 2014/231569 sayılı tebliğnamesi ile Dairemize gönderilmekle incelendi.
+Mezkur ihbarnamede;
+Dosya kapsamına göre, suç tarihi itibarıyla 15-18 yaş grubunda yer alan sanık hakkında hükmedilen cezadan 5237 sayılı Kanun'un 31/3. maddesi uyarınca indirim yapılması gerektiğinin gözetilmemesinde; isabet görülmediğinden bahisle, 5271 sayılı CMK'nin 309. maddesi gereğince anılan kararın bozulması lüzumunun ihbar olunduğu anlaşıldı.
+Gereği görüşülüp düşünüldü:
+Adalet Bakanlığı'nın kanun yararına bozma isteyen yazısına dayanan tebliğnamede ileri sürülen düşünce yerinde görüldüğünden; Kahramanmaraş 3. Sulh Ceza Mahkemesinin 25/09/2013 tarihli ve 2013/181 Esas, 2013/835 sayılı kararının 5271 sayılı CMK'nin 309/4. maddesinin (d) bendi gereğince kanun yararına BOZULMASINA, sanığın 5237 sayılı TCK'nin 86/2. maddesi gereğince takdiren 120 gün adli para cezası ile cezalandırılmasına, aynı kanunun 86/3-e maddesi gereğince cezasında ½ oranında artırım yapılarak 180 gün adli para cezası ile cezalandırılmasına, sanığın eylemini tahrik altında işlediği kabul edildiğinden cezasında TCK'nin 35. maddesi gereğince 1/4 oranında indirim yapılarak 135 gün adli para cezası ile cezalandırılmasına, sanığın suç tarihinde 15-18 yaş grubunda olduğu anlaşıldığından cezasında TCK'nin 31/3. maddesi uyarınca 1/3 oranında indirim yapılarak 90 gün adli para cezasıyla cezalandırılmasına, TCK'nin 62/1. maddesi gereğince cezasında takdiren 1/6 oranında indirim yapılarak 75 gün adli para cezası ile cezalandırılmasına, aynı kanunun 52/2. maddesi gereğince günlüğü takdiren 20 Türk Lirasından hesaplanarak sanığın sonuç itibariyle 1500 Türk Lirası Adli Para Cezası ile cezalandırılmasına; infazın bu miktar üzerinden yapılmasına, hükmün diğer kısımlarının aynen korunmasına, dosyanın mahalline gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 01.10.2014 gününde oybirliğiyle karar verildi.
