@@ -1,0 +1,9 @@
+15. Hukuk Dairesi 2013/6510 E. , 2014/5615 K.
+
+"İçtihat Metni"Mahkemesi :Ticaret Mahkemesi
+
+Yukarıda tarih ve numarası yazılı hükmün duruşmalı olarak temyizen tetkiki davacı-k.davalı vekili tarafından istenmiş olmakla duruşma için tayin edilen günde davacı-k.davalı vekili Avukat ... ile davalı-k.davacı vekili Avukat ... geldi. Temyiz dilekçesinin süresi içinde verildiği anlaşıldıktan ve hazır bulunan taraflar avukatları dinlendikten sonra vaktin darlığından ötürü işin incelenerek karara bağlanması başka güne bırakılmıştı. Bu kere dosyadaki kağıtlar okunduktan sonra işin gereği konuşulup düşünüldü:
+
+- K A R A R -
+
+Dosyadaki yazılara, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere ve özellikle delillerin takdirinde bir isabetsizlik bulunmamasına göre, yerinde olmayan bütün temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 1.100,00 TL duruşma vekâlet ücretinin davacı-k.davalıdan alınarak Yargıtay'daki duruşmada vekille temsil olunan davalı-k.davacıya verilmesine, aşağıda yazılı bakiye 675,30 TL temyiz ilam harcının temyiz eden davacı-k.davalıdan alınmasına, karar düzeltme yolu kapalı olmak üzere 01.10.2014 gününde oybirliğiyle karar verildi.
