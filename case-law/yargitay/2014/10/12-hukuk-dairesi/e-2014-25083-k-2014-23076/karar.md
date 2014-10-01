@@ -1,0 +1,10 @@
+12. Hukuk Dairesi 2014/25083 E. , 2014/23076 K.
+
+"İçtihat Metni"MAHKEMESİ : Mersin 2. İcra Hukuk Mahkemesi
+TARİHİ : 23/05/2014
+NUMARASI : 2014/169-2014/228
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki şikayetçi tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ...tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+Takip hukukuna özgü kanun yolu olan şikayet teknik anlamda bir dava olmadığından şikayet dilekçesinde alacaklı tarafın yanlış gösterilmiş olması HMK'nun 113. maddesi gereğince husumet nedeni ile şikayetin reddini gerektirmez. Dilekçede şikayete konu icra dosyası belirtildiğine göre işin esasının incelenmesi gerekir.
+Somut olayda; borçlu şirkete gönderilen örnek 10 ödeme emrinin Tebligat Kanunu'nun 12 ve 13. Tebligat Yönetmeliği'nin 17 ve 18. maddeleri gereğince usulüne uygun olarak borçlu şirketin ticaret sicili adresinde 22.07.2013 tarihinde usulüne uygun olarak tebliğ edildiği görülmektedir. Borçlu şirket yetkilisinin tebligat anında cezaevinde bulunması tebligatın geçersizliğine neden olmaz. İİK'nun 168/5. maddesi uyarınca 5 günlük itiraz süresi içerisinde borçlu yetki itirazında bulunmadığından itirazın süre yönünden reddi yerine itiraz dilekçesinde alacaklının isminin yanlış yazıldığından bahisle usulden ret kararı verilmesi isabetsiz olmakla birlikte anılan yalnışlığın giderilmesi yeniden yargılama yapılmasını zorunlu kılmadığından ve sonuçta istem reddedildiğinden sonucu doğru mahkeme kararının onanması gerekmiştir.
+SONUÇ : Şikayetçinin temyiz itirazlarının reddi ile sonucu doğru mahkeme kararının yukarıda yazılı nedenlerle İİK.'nun 366. ve HUMK.'nun 438. maddeleri uyarınca (ONANMASINA), alınması gereken 25,20 TL temyiz harcından, evvelce alınan harç varsa mahsubu ile eksik harcın temyiz edenden tahsiline, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 01/10/2014 gününde oybirliğiyle karar verildi.
