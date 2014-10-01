@@ -1,0 +1,6 @@
+4. Hukuk Dairesi 2014/8121 E. , 2014/12719 K.
+
+"İçtihat Metni"....
+
+Taraflar arasındaki rücuen tazminat davasından dolayı yerel mahkemece verilen gün ve sayısı yukarıda yazılı kararın; Dairemizin 17/03/2014 gün ve 2013/8770-2014/4525 sayılı ilamıyla bozulmasına karar verilmiştir. Davacı vekili tarafından kararın düzeltilmesi istenilmiş olmakla dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Hukuk Usulü Muhakemeleri Yasası’nın 5236 sayılı Yasa ile eklenen Ek Madde 4’e göre karar düzeltmeye konu bölümünün 11.530,00 TL’den az olması durumunda karar düzeltilmesi yoluna gidilemez. Somut olayda karar düzeltmeye konu olan tutar bu düzeye ulaşmadığından dilekçenin reddine 01/10/2014 gününde oybirliğiyle karar verildi.
