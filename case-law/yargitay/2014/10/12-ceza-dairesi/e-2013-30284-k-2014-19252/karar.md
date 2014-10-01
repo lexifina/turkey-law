@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2013/30284 E. , 2014/19252 K.
+
+"İçtihat Metni"Mahkemesi :Sulh Ceza Mahkemesi
+Suç : Trafik güvenliğini tehlikeye sokma
+Hüküm : CMK'nın 231/11. maddesine göre açıklanan; TCK'nın 179/2-3, 62/1, 50, 52, 52/4. maddeleri gereğince
+mahkûmiyet.
+
+Trafik güvenliğini tehlikeye sokma suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Trafik güvenliğini tehlikeye sokma suçundan sanık hakkında yapılan yargılama sonucunda, 5237 sayılı Türk Ceza Kanunu'nun 179/3-2, 62 maddeleri gereğince 2 ay 15 gün hapis, 5271 sayılı Ceza Muhakemesi Kanunu'nun 231/5. maddesi gereğince sanık hakkındaki hükmün açıklanmasının geri bırakılmasına, aynı maddenin 8. fıkrası uyarınca 5 yıllık denetim süresine tâbi tutulmasına dair Posof Sulh Ceza Mahkemesi'nin 13/07/2010 tarihli ve 2010/29 -2010/47 sayılı kararını müteakip sanığın deneme süresi içerisinde 2012 yılında kasten yaralama ve tehdit suçlarını işlemesi üzerine Posof Asliye Ceza Mahkemesi’nin bu suçlardan sanığın mahkûmiyetine karar verdiği ve hükmün 22.03.2013 tarihinde kesinleştiği ve ihbar üzerine dosyanın yeniden ele alınarak önceki hükmün 5271 sayılı Ceza Muhakemesi Kanunu'nun 231/11. maddesi gereğince açıklanmasına dair aynı mahkemenin 17.09.2013 tarih ve 2013/26 - 2013/49 sayılı kararını kapsayan dosya incelendi;
+CMK'nın 231. maddesinin 11. fıkrası uyarınca ancak, kendisine yüklenen yükümlülükleri yerine getiremeyen sanık hakkında durumunun değerlendirilerek, kısmi infaz veya koşulların varlığı halinde TCK'nın 50 ve 51. maddelerinin uygulanması suretiyle yeni bir mahkumiyet hükmü kurulabileceği gözetilmeksizin, yeniden suç işleyen sanık hakkında, daha önce verilen hükmün aynen açıklanmasıyla yetinilmesi gerekirken, sanık hakkında tayin olunan hapis cezasının adli para cezasına çevrilmesi; aleyhe temyiz bulunmadığından bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın, kusura ilişkin temyiz itirazlarının reddiyle, eleştirilen husus dışında sair yönleri usul ve kanuna uygun bulunan hükmün isteme uygun olarak ONANMASINA, 01.10.2014 tarihinde oybirliğiyle karar verildi.
