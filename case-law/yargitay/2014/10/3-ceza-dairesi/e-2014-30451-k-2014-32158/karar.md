@@ -1,0 +1,8 @@
+3. Ceza Dairesi 2014/30451 E. , 2014/32158 K.
+
+"İçtihat Metni"
+Kasten yaralama suçundan sanık ...’ün, 5237 sayılı Türk Ceza Kanunu’nun 86/2, 29/1, 62 ve 52/2. maddeleri uyarınca 1.000,00 Türk Lirası adli para cezası ile cezalandırılmasına dair İzmir 6. Sulh Ceza Mahkemesinin 28/04/2014 tarihli ve 2013/1040 esas, 2014/542 sayılı kararına karşı Adalet Bakanlığı'nın 16.06.2014 tarih ve 2014/12330 – 41345 sayılı yazısıyla kanun yararına bozma isteminde bulunulduğundan bu işe ait dava dosyası Yargıtay Cumhuriyet Başsavcılığı'nın 26.06.2014 tarih ve 2014/236919 sayılı tebliğnamesi ile Dairemize gönderilmekle incelendi.
+Mezkur ihbarnamede;
+Dosya kapsamına göre, kasten yaralama suçunun mağduru...., 26/02/2014 tarihli oturumda şikayetinden vazgeçmesi sebebiyle, sanığın müştekiye yönelik basit yaralama biçimindeki eyleminden dolayı düşme kararı verilmesi gerektiği gözetilmeksizin, yazılı şekilde ceza tayin olunmasında; isabet görülmediğinden bahisle, 5271 sayılı CMK'nin 309.maddesi gereğince anılan kararın bozulması lüzumunun ihbar olunduğu anlaşıldı.
+Gereği görüşülüp düşünüldü:
+Adalet Bakanlığı'nın kanun yararına bozma isteyen yazısına dayanan tebliğnamede ileri sürülen düşünce yerinde görüldüğünden; İzmir 6. Sulh Ceza Mahkemesinin 28/04/2014 tarihli ve 2013/1040 esas, 2014/542 sayılı kararının 5271 sayılı CMK'nin 309/4. maddesinin (d) bendi gereğince kanun yararına BOZULMASINA, sanık hakkında açılan kamu davasının 5237 sayılı Türk Ceza Kanununun 73/4. maddesi delaletiyle 5271 sayılı CMK'nin 223/8. maddesi gereğince mağdur Erdoğan Çetin’in şikayetten vazgeçmesi nedeniyle DÜŞÜRÜLMESİNE, dosyanın mahalline gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 01.10.2014 tarihinde oybirliğiyle karar verildi.
