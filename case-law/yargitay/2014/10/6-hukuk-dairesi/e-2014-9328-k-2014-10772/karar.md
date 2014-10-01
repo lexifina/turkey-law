@@ -1,0 +1,11 @@
+(Kapatılan) 6. Hukuk Dairesi 2014/9328 E. , 2014/10772 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+DAVA TÜRÜ : İtirazın kaldırılması ve tahliye
+
+İcra mahkemesince verilmiş bulunan yukarıda tarih ve numarası yazılı karar, davalı tarafından süresi içinde temyiz edilmiş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Davacı alacaklının, davalı borçlu hakkında kira alacağının tahsili amacıyla tahliye istemli olarak başlatmış olduğu icra takibine davalı borçlunun itirazı üzerine, davacı alacaklı vekili, icra mahkemesinde itirazın kaldırılması ve kiralananın tahliyesi isteminde bulunmuştur. Mahkemece itirazın kaldırılması ve tahliyeye karar verilmesi üzerine karar, davalı vekili tarafından temyiz edilmiştir.
+1-Tarafların karşılıklı iddia ve savunmalarında dayandıkları belgelere, temyiz olunan kararda yazılı gerekçelere göre temyiz eden davalı vekilinin aşağıdaki bendin dışında kalan temyiz itirazları yerinde değildir.
+2- Davalının tahliyeye yönelik temyiz itirazlarına gelince;Takibe dayanak yapılan ve hükme esas alınan 15.7.2012 başlangıç tarihli ve 1 yıl süreli kira sözleşmesine dayanarak 2012 yılı Ekim ila 2013 yılı Şubat ayları kira bedeli 12.500 TL’nin işlemiş faizi ile birlikte tahsili için davacı, ... 3. İcra Müdürlüğü'nün 2013/7767 Esas sayılı dosyasında tahliye istemli icra takibine başlamıştır. Ne var ki davalı adına çıkarılan Örnek 13 ödeme emrinde ödeme süresi verilmemiştir. Ödeme emrinde İcra İflas Kanunu’nun 269/1 maddesinin göndermesi ile Türk Borçlar Kanunu’nun 315/2. maddesinde belirtildiği gibi konut ve çatılı işyeri kiralarında en az otuz günlük ödeme süresi verilmesi gerekir. Otuz günlük ödeme süresi verilmeyen ödeme emrine dayalı olarak açılan davada temerrüt koşullarının gerçekleşmediği göz önünde bulundurularak tahliye isteminin reddine karar verilmesi gerekirken, yazılı şekilde kiralananın tahliyesine karar verilmesi isabetsiz olup bozmayı gerektirmiştir.
+Karar bu nedenle bozulmalıdır.
+SONUÇ: Yukarıda, (1) nolu bentte yazılı nedenle alacağa ilişkin kararın ONANMASINA, (2) No’lu bentte açıklanan nedenlerle davalının temyiz itirazlarının kabulü ile kararın tahliyeye ilişkin kısmının BOZULMASINA, onanan kısım için temyiz harcı peşin alındığından başkaca harç alınmasına mahal olmadığına, 01.10.2014 tarihinde oybirliğiyle karar verildi.
