@@ -1,0 +1,10 @@
+3. Ceza Dairesi 2014/27988 E. , 2014/31961 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Ceza Mahkemesi
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü:
+İddianamedeki nitelendirmeye, sevk maddelerine, temyizin kapsamına göre, işin incelenmesi Yüksek Yargıtay 4. Ceza Dairesine ait olduğundan Dairemizin görevsizliğine, dosyanın ilgili Yargıtay 4. Ceza Dairesine GÖNDERİLMESİNE, 01.10.2014 gününde oybirliğiyle karar verildi.
+
+.
