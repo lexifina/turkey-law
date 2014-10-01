@@ -1,0 +1,14 @@
+13. Hukuk Dairesi 2014/32753 E. , 2014/30166 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi (Tüketici Mahkemesi sıfatıyla)
+
+Taraflar arasındaki alacak davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kabulüne yönelik olarak verilen hükmün süresi içinde davalı avukatınca temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+KARAR
+Davacı, davalı bankadan konut kredisi kullandığını, bankanın kendisinden yapılandırma ve dosya masrafı adı altında toplam 1300-TL fazla para tahsil ettiğini belirterek bu meblağın dava tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan tahsiline karar verilmesini istemiş; 10.07.2014 tarihli dilekçe ile talebini ıslah ederek 2458,40-TL’ye çıkarmıştır.
+Davalı, davanın reddini dilemiştir.
+Mahkemece, davanın kabulü ile 2458,40-TL’nin dava tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan alınarak davacıya verilmesine karar verilmiş; hüküm, davalı tarafından temyiz edilmiştir.
+1-Dosyadaki yazılara, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere ve özellikle delillerin takdirinde bir isabetsizlik bulunmamasına göre davalının aşağıdaki bendin kapsamı dışında kalan sair temyiz itirazlarının reddi gerekir.
+2-Dava, Konut Kredisi Sözleşmesinden kaynaklanan kesintilerin iadesine ilişkin olup, mahkemece davanın kabulü ile 2458,40-TL'nin dava tarihinden itibaren hesaplanacak yasal faiziyle birlikte davalıdan alınarak davacıya verilmesine karar verilmiştir. Davacı dava dilekçesi ile 1300-TL talepte bulunmuş, 10.07.2014 tarihli ıslah dilekçesi ile talebini 1158,40-TL artırarak davasını ıslah etmiştir. Mahkemece, kabul edilen miktarın 1300 TL'sine dava tarihinden; 1158,40-TL'sine ise ıslah tarihi olan 10.07.2014 tarihinden itibaren yasal faizi işletilerek davalıdan tahsiline karar verilmesi gerekirken yazılı şekilde tüm alacak yönünden dava tarihinden itibaren faize hükmedilmesi usul ve yasaya aykırı olup bozma nedenidir.
+2014/32753-30166
+Ne var ki, bu yanlışlığın giderilmesi yeniden yargılamayı gerektirmediğinden hükmün düzeltilerek onanması HMK'nun 370.maddesi gereğidir.
+SONUÇ: Yukarıda birinci bentte belirtilen nedenlerle davalının diğer temyiz itirazlarının reddine, ikinci bentte belirtilen nedenle temyiz olunan kararın hüküm bölümünün birinci bendinde yazılı “2458,40 TL'nin dava tarihinden itibaren yasal faizi ile birlikte davalıdan alınarak davacıya verilmesine,” söz ve rakamlarının karardan çıkartılarak yerine "2458,40 TL nin 1.300-TL’sine dava tarihinden, 1158,40-TL'sine ise ıslah tarihi olan 10.07.2014 tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan alınarak davacıya verilmesine” söz ve rakamlarının yazılmasına, hükmün düzeltilmiş bu şekli ONANMASINA, peşin alınan 167,95 TL harcın istek halinde iadesine, 1.10.2014 gününde oybirliğiyle karar verildi.
