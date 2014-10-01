@@ -1,0 +1,14 @@
+4. Ceza Dairesi 2013/22278 E. , 2014/27768 K.
+
+"İçtihat Metni"Tebliğname No : 4 - 2012/170535
+MAHKEMESİ : Gemlik 2. Asliye Ceza Mahkemesi
+TARİHİ : 17/01/2012
+NUMARASI : 2011/249 (E) ve 2012/23 (K)
+SUÇ : İmar kirliliğine neden olma
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar belgeler ve gerekçe içeriğine göre yapılan incelemede başkaca nedenler yerinde görülmemiştir.
+Ancak;
+Gemlik Belediyesinin 07/09/2011 tarihli yazısı ve bilirkişi raporundan, suça konu ruhsatsız binanın yıkılarak eski hale getirildiği anlaşıldığından, TCK'nın 184/5 maddesi gereğince düşme kararı verilmesi verilmesi gerektiği gözetilmeden, beraat hükmü kurulması,
+Kanuna aykırı ve katılan G.. B.. vekilinin temyiz nedenleri ile tebliğnamedeki düşünce yerinde görüldüğünden HÜKMÜN BOZULMASINA, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın esas/hüküm mahkemesine gönderilmesine, 01/10/2014 tarihinde oybirliğiyle karar verildi.
