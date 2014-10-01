@@ -1,0 +1,8 @@
+12. Ceza Dairesi 2013/15482 E. , 2014/19249 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : 2863 sayılı Kanuna aykırılık
+Hüküm : Sanıklar ..., ..., ..., ... hakkında CMK'nın 223/2-b maddesi gereğince beraat Sanık ... hakkında CMK'nın 223/7. maddesi gereğince ret
+
+2863 sayılı Kanuna aykırılık suçundan sanıklar ..., ..., ... ve ...'nın beraatine, sanık ... hakkında açılan kamu davasının ise reddine ilişkin hükümler mahalli Cumhuriyet savcısı ve katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Yapılan yargılama sonunda, ...1 Numaralı Kültür ve Tabiat Varlıklarını Koruma Kurulunun 07/05/1992 gün 3683 sayılı kararı ile 1. derece doğal sit alanı olarak tescil edilen sınırlar dahilinde yer alan, ... 116 ada 88 parsel sayılı taşınmaz üzerine, sanıklar tarafından betonarme nitelikte bir yapı inşa edildiğinden bahisle açılan kamu davası ile ilgili olarak, suça konu yapının 2002 yılında sanık ... tarafından yaptırılıp, diğer sanıklar ..., ..., ... ve ...'nın atılı eylemle herhangi bir ilgilerinin bulunmadığı, sanık ...'nın eylemi ile ilgili olarak ise İzmir 1. Ağır Ceza Mahkemesi'nin 2003/264 esas sayılı dosyası üzerinden yapılan yargılama sonucunda verilen hükmün 09/09/2004 tarihinde kesinleştiği, bu tarihten itibaren aynı taşınmaz üzerine yeni bir müdahalede bulunulmadığı, gerekçeleri gösterilerek mahkemece kabul ve takdir kılınmış olduğundan, mahalli Cumhuriyet savcısı ve katılan vekilinin, eksik incelemeye ve sanıkların mahkumiyetlerine karar verilmesi gerektiğine ilişkin temyiz itirazlarının reddiyle, sanıklar, ..., ..., ... ve ...'nın beraatine, sanık ... hakkında açılan davanın ise reddine ilişkin hükümlerin, isteme uygun olarak ONANMASINA, 01/10/2014 tarihinde oybirliğiyle karar verildi.
