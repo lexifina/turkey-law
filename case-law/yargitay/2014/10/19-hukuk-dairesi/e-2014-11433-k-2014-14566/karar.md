@@ -1,0 +1,10 @@
+19. Hukuk Dairesi 2014/11433 E. , 2014/14566 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki menfi tespit davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kabulüne yönelik olarak verilen hükmün süresi içinde davalı vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Davacı vekili, davalının müvekkili şirket aleyhine icra takibi yaptığını, takibe konu bonolardan dolayı müvekkilinin davalıya borcu bulunmadığını, taraflar arasında süre gelen ticari bir ilişki olup, takip tarihi itibari ile vadesi gelmiş 18.000,00 TL' lik borcun dava konusu bonolarla ilgisi bulunmadığını iddia ederek müvekkilinin davalı tarafa takip konusu bonolardan dolayı 62.000,00 TL borçlu olmadığının tespiti ile davalının tazminata mahkum edilmesini talep ve dava etmiştir.
+Davalı vekili cevabında, alacakların bonoya dayalı olup, davacının borçlu olmadığını yazılı delille kanıtlaması gerektiğini savunarak davanın reddi ile lehlerine tazminata karar verilmesini istemiştir.
+Mahkemece iddia, savunma, toplanan deliller ve bilirkişi raporuna göre davalının tanzim ettiği alındı makbuzları incelendiğinde senet bedellerini aşar mahiyette ödeme yapıldığı, ödemelerde takibe konu bonoya atıf yapılmamış ise de senet tanzim tarihinden sonra yapılan ödemelerin senede mahsuben yapıldığının kabulu gerektiği, davacıların tahsilat makbuzları ile takibe konu bonolardaki 62.000,00 TL' yi ödedikleri, bonoları dava dışı ... ... cirosu ile davalının aldığı, tahsilat makbuzlarında da bu kooperatifin ödemelerinin bulunduğu, davalının davacılar ile sözkonusu kooperatifin ödemelerini bile bile bonoları icra takibine koyduğu gerekçesiyle davanın kabulüne karar verilmiş, hüküm davalı vekili tarafından temyiz edilmiştir.
+Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davalı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenden alınmasına, 02.10.2014 gününde oybirliğiyle karar verildi.
