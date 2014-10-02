@@ -1,0 +1,13 @@
+15. Hukuk Dairesi 2014/716 E. , 2014/5634 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Hukuk Hakimliği
+
+Yukarıda tarih ve numarası yazılı hükmün duruşmalı olarak temyizen tetkiki davacı vekili tarafından istenmiş olmakla duruşma için tayin edilen günde davacı vekili Avukat Adem Kesebir ile davalı vekili Avukat ... geldi. Temyiz dilekçesinin süresi içinde verildiği anlaşıldıktan ve hazır bulunan taraflar avukatları dinlendikten sonra vaktin darlığından ötürü işin incelenerek karara bağlanması başka güne bırakılmıştı. Bu kere dosyadaki kağıtlar okunduktan sonra işin gereği konuşulup düşünüldü:
+
+- K A R A R -
+
+1-Dosyadaki yazılara, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere ve özellikle delillerin takdirinde bir isabetsizlik bulunmamasına göre davacı vekilinin aşağıdaki bendin kapsamı dışında kalan sair temyiz itirazları yerinde görülmemiş, reddi gerekmiştir.
+2-Mahkemece davanın reddi ile takip konusu alacağın %40'ı oranında kötüniyet tazminatının davacıdan alınarak davalıya verilmesine karar verilmiştir.
+İİK'nın 67/II. maddesi uyarınca davalı borçlu yararına tazminata hükmedilmesi için alacaklının icra takibinde haksız olması yanında, kötüniyetli olması da gerekir.
+Somut olayda, davacı taşeronun alacağının tahsili amacıyla icra takibi yaptığı anlaşılmakta olup, kötüniyetli takip yaptığına ilişkin ispat bulunmamaktadır. Bu nedenle davalı iş sahibinin şartları oluşmayan kötüniyet tazminatı isteminin reddine karar verilmesi gerekirken kabulü doğru olmamıştır. Kararın bu nedenle bozulması gerekirse de, bu yanlışlığın giderilmesi yeniden yargılama yapılmasını gerektirmediğinden, 6100 sayılı HMK'nın geçici 3. maddesi yollamasıyla HUMK'nın 438/VII. maddesi uyarınca kararın düzeltilerek onanması uygun bulunmuştur.
+SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle davacı vekilinin sair temyiz itirazlarının reddine, 2. bent uyarınca diğer temyiz itirazlarının kabulüyle, gerekçeli kararın hüküm fıkrasının ikinci satırında yer alan “Asıl alacak miktarı olan 70.336,00 TL üzerinden, %40 oranında tazminatın davacıdan alınarak davalıya verilmesine” cümlesinin hükümden çıkarılarak yerine, "koşulları oluşmadığından davalı iş sahibinin tazminat talebinin reddine” cümlesinin yazılmasına, kararın değiştirilmiş bu şekliyle DÜZELTİLEREK ONANMASINA, 1.100,00 TL duruşma vekâlet ücretinin davalıdan alınarak Yargıtay'daki duruşmada vekille temsil olunan davacıya verilmesine, ödediği temyiz peşin harcının istek halinde temyiz eden davacıya geri verilmesine, karara karşı tebliğ tarihinden itibaren 15 gün içinde karar düzeltme isteminde bulunulabileceğine 02.10.2014 gününde oybirliğiyle karar verildi.
