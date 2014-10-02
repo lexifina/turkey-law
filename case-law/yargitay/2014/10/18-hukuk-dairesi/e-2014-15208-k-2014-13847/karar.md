@@ -1,0 +1,14 @@
+18. Hukuk Dairesi 2014/15208 E. , 2014/13847 K.
+
+"İçtihat Metni"MAHKEMESİ : Erciş Sulh Hukuk Mahkemesi
+TARİHİ : 05/02/2014
+NUMARASI : 2013/454-2014/57
+
+Dava dilekçesinde, tapu kayıtlarında malik olarak belirtilen ancak kimlikleri tespit edilemeyen şahıslara kayyım tayin edilmesi talep edilmiştir. Mahkemece davanın reddine karar verilmiş, hüküm davacı vekili tarafından temyiz edilmiştir.
+Y A R G I T A Y K A R A R I
+Temyiz isteminin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+Dava dilekçesinde,..... İlçesi ..... köyünde 520 parsel sayılı taşınmazın maliki Ş..K.. kimlik ve adres bilgileri tespit edilemediğinden, kayyım tayin edilmesi talep edilmiştir. Mahkemece davanın reddine karar verilmiştir.
+3561 Sayılı Mal Memurlarının Kayyım Tayin Edilmesine Dair Kanunun 2. maddesi ve 4721 Sayılı Türk Medeni Kanunu'nun 427. maddesinde, "bir kimsenin uzun süreden beri bulunamaması veya oturduğu yerin bilinememesi veya ortada bulunmayan ve miras açıldığında sağ olup olmadığı ispatlanamayan mirasçının payının resmen yönetilmesi amacıyla kayyım atanmasının gerektiği hallerde, vesayet makamı; bu kimselerin malları üzerinde Hazine'nin hak ve menfaati bulunup bulunmadığını, mahallin en büyük mal memurluğundan araştırır. Hazinenin hak ve menfaatinin söz konusu olduğunun anlaşılması halinde, mahallin en büyük mal memurunu yönetim kayyımı tayin eder" hükmü yer almaktadır.
+Dosya içindeki bilgi ve belgelerden; 520 parsel sayılı taşınmazın, maliki Ş.. K.. adına 27.07.1953 tarihinde tapulamadan tescil edildiği, 01.03.2013 tarihli kolluk tutanağına göre adı geçen kişinin öldüğü, ancak bu kişinin nüfus kayıt bilgilerine ulaşılamadığı, Ş.. K...açık kimlik ve adres bilgilerinin yeterince araştırılmadığı anlaşılmıştır.
+Mahkemece, konuya ilişkin kanun hükümleri ve kanunun amacı gözetilerek ve sadece zabıta araştırmasıyla yetinilmeden, dava konusu taşınmaza ait tapu kaydının ilk tesisinden itibaren tüm tedavül kayıtları ve dayanak belgelerinin tapu müdürlüğünden, vergi kaydıyla ilgili bilgi ve belgelerin belediye başkanlığından ve vergi dairesi müdürlüğünden getirtilip kayıt ve belgelerde kimlik bilgilerinin bulunması halinde nüfus müdürlüğünden ilgililerin nüfus aile kayıtlarının getirtilerek tapu kaydı malikleriyle irtibatı araştırılması, varsa mirasçılara ilişkin veraset belgelerinin istenilmesi ve toplanan tüm delillerin birlikte değerlendirilerek oluşacak sonuç dairesinde bir karar verilmesi gerekirken eksik inceleme ve araştırmayla davanın reddine karar verilmesi doğru görülmemiştir.
+SONUÇ: Davacı Maliye Hazinesi vekilinin temyiz itirazları yerinde olduğundan kabulüne, yukarıda yazılı nedenlerden dolayı 6217 sayılı Kanunla 6100 sayılı Hukuk Muhakemeleri Kanununa eklenen Geçici 3. maddesindeki atıf nedeniyle 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu'nun 428. maddesi gereğince hükmün BOZULMASINA, 02.10.2014 gününde oybirliğiyle karar verildi.
