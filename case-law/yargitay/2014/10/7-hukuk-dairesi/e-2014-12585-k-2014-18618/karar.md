@@ -1,0 +1,4 @@
+(Kapatılan) 7. Hukuk Dairesi 2014/12585 E. , 2014/18618 K.
+
+"İçtihat Metni"Taraflar arasında görülen dava sonucunda verilen kararın ONANMASINA ilişkin 25/04/2014 gün ve 2012/7909-2014/8916 E.K sayılı ilamın karar düzeltme yoluyla incelenmesi davalı ... tarafından istenilmekle, dosya incelendi, gereği görüşüldü:
+Hukuk Usulü Muhakemeleri Kanununun 5219 sayılı Kanunla değiştirilen 440/III-1 maddesi hükmünce miktar ya da değeri Yargıtay kararının verildiği gün itibarıyla karar düzeltmeye esas parasal sınır olan 11,530 TL’den az olan davalarla ilgili onanma ve bozmaya ilişkin Yargıtay kararına karşı karar düzeltme yoluna gidilemez. Belli edilen değer (10,000 TL) bu miktarın altındadır. Bu nedenle, davalı ....nin karar düzeltme isteminin REDDİNE, peşin ödenen 52,40 TL harcın istek halinde davalıya iadesine, 02/10/2014 gününde oybirliğiyle karar verildi.
