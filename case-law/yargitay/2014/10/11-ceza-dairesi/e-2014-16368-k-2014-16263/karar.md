@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2014/16368 E. , 2014/16263 K.
+
+"İçtihat Metni"Tebliğname No : KYB - 2014/239928
+
+Adalet Bakanlığı Ceza İşleri Genel Müdürlüğünün 23.06.2014 gün ve 2014-12680/42429 sayılı kanun yararına bozma istemine atfen Yargıtay Cumhuriyet Başsavcılığınca düzenlenen 02.07.2014 gün ve KYB. 2014/239928 sayılı ihbarnamesi ile;
+Ödeme şartını ihlal suçundan sanık Y.. G..’nun, 2004 sayılı İcra ve İflas Kanunu’nun 340. maddesi gereğince 3 aya kadar tazyik hapsi ile cezalandırılmasına dair Uzunköprü İcra Ceza Mahkemesinin 02/10/2013 tarihli ve 2013/248 esas, 2013/332 sayılı kararına yönelik itirazın reddine ilişkin Uzunköprü Asliye Ceza Mahkemesinin 25/11/2013 tarihli ve 2013/399 değişik iş sayılı kararını kapsayan onaylı dosyanın incelenmesinde;
+Ödeme taahhüdünde sanığın ödemesi gereken tahsil harcının belirlenmemesi nedeniyle ödenecek toplam borç miktarının bütün fer'ileri ile birlikte hesaplanıp açıkça gösterilmediğinden sanık tarafından yapılan taahhüdünün hukuken geçersiz bulunduğu gözetilmeden yazılı şekilde karar verilmesinde isabet görülmediğinden bahisle 5271 sayılı Ceza Muhakemesi Kanunu’nun 309. maddesi uyarınca, anılan kararın bozulması istenilmiş olmakla, Dairemize gönderilen dosya incelenerek gereği görüşüldü:
+İncelenen dosya içeriğine, kanun yararına bozma istemine atfen düzenlenen ihbarnamedeki düşünce yerinde görüldüğünden, Uzunköprü Asliye Ceza Mahkemesinin 25.11.2013 gün, 2013/399 Değişik İş sayılı kararının 5271 sayılı CMK’nun 309. maddesi uyarınca BOZULMASINA, bu konuda CMK'nun 309/4-d maddesi gereğince karar verilmesi mümkün olduğundan, sanık hakkında hükmolunan tazyik hapsi cezasının çektirilmemesine, dosyanın Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 02.10.2014 gününde oybirliğiyle karar verildi.
