@@ -1,0 +1,12 @@
+4. Hukuk Dairesi 2014/12284 E. , 2014/12785 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalılaaleyhine 28/03/2008 gününde verilen dilekçe ile kanal çalışması nedeniyle binada meydana gelen hasarın tazmini istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne dair verilen 25/03/2014 günlü kararın Yargıtay’ca incelenmesi davalılar vekilleri tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+1-Dosyadaki yazılara, kararın bozmaya uygun olmasına, delillerin değerlendirilmesinde bir isabetsizlik bulunmamasına, karar başlığında davacılardan sadece ...'un adının yazılıp diğer davacılar ... ve isimlerinin yazılmamış olması, mahallinde her zaman düzeltilebileceğinden; davalıların aşağıdaki bendin kapsamı dışında kalan temyiz itirazları reddedilmelidir.
+2-Davalıların diğer temyiz itirazına gelince;
+Dava, haksız fiil nedeniyle uğranılan maddi zararın ödetilmesi istemine ilişkindir. Mahkemece davanın kısmen kabulüne karar verilmiş, hüküm; davalılar tarafından temyiz edilmiştir.
+Dosya kapsamından, davalılar kendilerini vekille temsil ettirmelerine rağmen, reddedilen maddi tazminat talebi yönünden davalılar yararına vekalet ücretine hükmedilmediği anlaşılmaktadır.
+Yargılama giderleri arasında bulunan avukatlık ücreti, haklılık durumuna göre vekille temsil edilen taraf yararına hesap ve takdir edilir. Mahkemece, davalılar yararına red edilen maddi tazminat açısından avukatlık ücreti hesap ve takdir edilmemesi doğru değil ise de; bu yanılgının giderilmesi yeniden yargılamayı gerektirmediğinden kararın HUMK’nun 438./son maddesi uyarınca düzeltilerek onanması uygun görülmüştür.
+SONUÇ: Temyiz olunan kararın yukarıda (2) no'lu bentte gösterilen nedenlerle 4. bendin sonuna gelmek üzere; "Davalılar kendilerini vekille temsil ettirmiş olduğundan karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi uyarınca reddedilen maddi tazminat yönünden 1500,00 TL vekalet ücretinin davacıdan alınarak davalılara verilmesine" ibaresinin eklenmesine, davalıların diğer temyiz itirazlarının (1) no'lu bentte gösterilen nedenlerle reddi ile kararın bu şekilde düzeltilerek ONANMASINA ve peşin alınan harcın istek halinde geri verilmesine 02/10/2014 gününde oybirliğiyle karar verildi.
