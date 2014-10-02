@@ -1,0 +1,4 @@
+(Kapatılan) 7. Hukuk Dairesi 2014/16314 E. , 2014/18608 K.
+
+"İçtihat Metni"Taraflar arasında görülen dava sonucunda verilen hükmün ONANMASINA ilişkin olarak daireden verilen 03/04/2014 gün ve 2012/8851-2014/7305 E.K.sayılı ilamın karar düzeltme yoluyla incelenmesi davalı ... İnş. Enj. Ltd. Şti. tarafından istenilmekle, dosya incelendi, gereği görüşüldü:
+Karar düzeltme nedeni olarak ileri sürülen yönler daire kararında gerekçesi gösterilmek suretiyle karşılanmıştır. Düzeltilmesi istenilen karar, dosya içeriğine, usul ve kanuna uygundur. Bu nedenlerle, yerinde olmayan karar düzeltme isteğinin Hukuk Usulü Muhakemeleri Kanununun 440. maddesi gereğince REDDİNE, aynı kanunun 442.maddesi hükmünce 226,00 TL para cezasının ve 52,40 TL red harcının karar düzeltme isteğinde bulunan davalıdan alınmasına, 02/10/2014 gününde oybirliğiyle karar verildi.
