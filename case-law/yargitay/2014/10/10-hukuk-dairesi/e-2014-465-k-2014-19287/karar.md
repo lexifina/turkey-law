@@ -1,0 +1,13 @@
+10. Hukuk Dairesi 2014/465 E. , 2014/19287 K.
+
+"İçtihat Metni"Mahkemesi :Mersin 1. İş Mahkemesi
+Tarihi :09.10.2013
+No :2012/144-2013/416
+
+Dava, itirazın iptali ile takibin devamı ve icra inkar tazminatı istemine ilişkindir.
+Mahkemece, hükümde belirtilen gerekçelerle davanın kısmen kabulüne karar verilmiştir.
+Hükmün, davacı Kurum ve davalılar vekilleri tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra, işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+Davanın yasal dayanağı 1479 sayılı Yasanın Ek 12. maddesidir. Anılan maddede, “Bu Kanuna göre ilk defa sigortalı olanların sağlık yardımından yararlanmaları, en az sekiz ay, yeniden sigortalı olanların ise en az dört ay eksiksiz sağlık sigortası primi ödemiş olmaları, sağlık ve sigorta prim borcu bulunmaması şartına bağlıdır.” hükmüne yer verilmiştir. 24.10.1985 tarihinden itibaren anılan Yasa kapsamında sigortalı bulunan davacının 04.09.2009 tarihli Kurum yazısı ile prim borcu taksitlendirmesi iptal olduğundan 29.08.2006 tarihinden bu tarihe kadar tedavi bedellerinin borç kaydedildiği anlaşılmaktadır. Mahkemece, yukarıda zikredilen yasal düzenleme karşısında, sağlık yardımlarından yararlanabilmek için prim borcunun bulunmaması gerekmekte olup, davacının sağlık yardımlarından yararlandığı dönemde pirim borcunun varlığı araştırılmalı, 19.01.2013 tarihli Resmi Gazetede yayımlanarak yürürlüğe giren 6385 sayılı Yasanın 12. maddesi ile 5510 sayılı Yasaya eklenen Geçici 45. maddenin “Bu Kanuna göre genel sağlık sigortalısı ya da bakmakla yükümlü olunan kişi kapsamına girmekle birlikte, asli olarak hak etmediği bir kapsamda sağlık hizmeti alanlara 31/1/2012 tarihine kadar verilen sağlık hizmetlerine ilişkin Kurumca tahakkuk ettirilmiş veya ettirilecek borçlar, varsa ilgililerin bu nedenle açtıkları davadan vazgeçmeleri halinde tahsil edilmez. Bu borçlara ilişkin açılmış olan dava ve icra takiplerinden Kurumca vazgeçilir.” hükmü gözetilerek, davacıya anılan yasal düzenleme kapsamında Kuruma başvuru için süre verilerek, varılacak sonuca göre karar verilmelidir.
+Mahkemece, bu maddi ve hukuki olgular gözetilmeksizin, eksik araştırma ve inceleme sonucu, yazılı şekilde hüküm kurulması, usul ve yasaya aykırı olup bozma nedenidir.
+O halde, davacı Kurum ve davalılar vekillerinin bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ: Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA, temyiz harcının istem halinde davalılara iadesine, 02.10.2014 gününde oy birliğiyle karar verildi.
