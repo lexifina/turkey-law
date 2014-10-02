@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2014/17588 E. , 2014/16242 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik, dolandırıcılık
+HÜKÜM : Sanığın dolandırıcılık suçundan: Beraatine
+Resmi belgede sahtecilik suçundan: Mahkumiyetine, hükmün açıklanmasının geri bırakılmasına
+
+Sanık hakkında, resmi belgede sahtecilik ve dolandırıcılık suçlarından kamu davası açılmış, yapılan yargılama sonucunda; dolandırıcılık suçundan beraatine, resmi belgede sahtecilik suçundan mahkumiyetine ve hükmün açıklanmasının geri bırakılmasına karar verildiği; ayrıntısı Ceza Daireleri Başkanlar Kurulu'nun 14.05.2013 tarih ve 20-26 E, K sayılı ve bu konudaki benzer kararlarında belirtildiği üzere; CMK'nun 231. maddesi uyarınca hükmün açıklanmasının geri bırakılmasına karar verilen resmi belgede sahtecilik suçunun, CMK'nun 231/12. maddesi uyarınca itiraza tabi olup katılan vekilinin itirazı üzerine ...5. Ağır Ceza Mahkemesinin 25.06.2013 gün ve 2013/535 D.iş sayılı kararı ile kesin olarak karara bağlanması nedeniyle temyizinin mümkün olmadığı, diğer yandan 2297 sayılı Yargıtay Yasası'nın 6545 sayılı Yasa ile değişik 14. maddesindeki “Daireler arasındaki iş bölümünün belirlenmesinde mahkeme kararındaki nitelendirme, mahkûmiyet dışındaki kararlarda ise iddianamede veya iddianame yerine geçen belgedeki nitelendirme esas alınır” hükmü uyarınca; ...21. Asliye Ceza Mahkemesinin 20.11.2012 gün ve 2012/983 esas, 2012/1254 sayılı görevsizlik kararındaki sevk ve tavsife, tebliğname tarihine, hükmün konusuna, temyizin kapsamına, Yargıtay Kanununun 14. maddesine göre temyiz inceleme görevi Yargıtay Yüksek 15. Ceza Dairesine ait olduğundan Dairemizin GÖREVSİZLİĞİNE, dosyanın görevli Daireye gönderilmesine, 02.10.2014 gününde oybirliğiyle karar verildi.
