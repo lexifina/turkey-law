@@ -1,0 +1,9 @@
+16. Hukuk Dairesi 2014/15065 E. , 2014/11076 K.
+
+"İçtihat Metni"
+
+Taraflar arasında görülen dava sonucunda verilen kararın reddine ve onanmasına ilişkin yukarda belirtilen ilamın karar düzeltme yolu ile incelenmesi .... ve paydaşları, Bedii Burak Bozbey ve paydaşları tarafından istenilmekle; inceleme raporu ve dosyadaki belgeler okundu GEREĞİ GÖRÜŞÜLDÜ:
+1- Karar düzeltme isteyen davacı .... yönünden; Yargıtay ilamlarına karşı 1086 sayılı HUMK’nın 440. maddesi uyarınca, kararın tebliğ tarihinden itibaren 15 gün içinde karar düzeltme isteminde bulunulabilir. Yargıtay ilamı karar düzeltme isteyene 2.4.2012 tarihinde tebliğ edilmiş, karar düzeltme dilekçesi ise yasal süreden sonra 03.05.2013 tarihinde verilmiştir. Bu nedenle karar düzeltme isteminin süre yönünden REDDİNE, peşin yatırılan karar düzeltme harcının talep halinde düzeltme isteminde bulunana iadesine,
+
+2- Karar düzeltme isteyen davacı .... ve paydaşları yönünden; Yargıtay ilamlarına karşı 1086 sayılı HUMK’nın 440. maddesi uyarınca, kararın tebliğ tarihinden itibaren 15 gün içinde karar düzeltme isteminde bulunulabilir. Yargıtay ilamı karar düzeltme isteyene 6.4.2012 tarihinde tebliğ edilmiş, karar düzeltme dilekçesi ise yasal süreden sonra 7.5.2012 tarihinde verilmiştir. Bu nedenle karar düzeltme isteminin süre yönünden REDDİNE, peşin yatırılan karar düzeltme harcının talep halinde düzeltme isteminde bulunana iadesine,
+3- Karar düzeltme isteyen .... ve paydaşları yönünden; Dosya içeriğine, mahkeme kararında belirtilip, Yargıtay ilamında benimsenen gerektirici sebeplere göre Hukuk Usulü Muhakemeleri Kanunu’nun 440. maddesinde sayılan nedenlerden hiçbirisine uygun olmayan karar düzeltme isteğinin REDDİNE, aynı Kanun'un 442. maddesi uyarınca 227.60 TL para cezası ile aşağıda yazılı bakiye red karar düzeltme harcının düzeltme isteminde bulunanlardan alınmasına, 02.10.2014 gününde oybirliğiyle karar verildi.
