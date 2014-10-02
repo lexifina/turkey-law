@@ -1,0 +1,12 @@
+13. Hukuk Dairesi 2014/24602 E. , 2014/30596 K.
+
+"İçtihat Metni"... vekili avukat ... ile 1-... vekili avukat ... 2-... İnş. San. Tic. A.Ş. vekili avukat ... aralarındaki dava hakkında ... Tüketici Mahkemesinden verilen 11/06/2013 gün ve 2011/417-2013/490 sayılı hükmün Dairemizin 27.03.2014 tarih ve 2013/28184-2014/9002 sayılı ilamıyla bozulmasına karar verilmişti. Süresi içinde davacı avukatınca kararın düzeltilmesi istenilmiş olmakla dosya incelendi, gereği konuşuldu.
+K A R A R
+Mahkemenin 11.6.2013 tarihli 2011/417 esas 2013/490 karar sayılı kararı Dairemizin 27.3.2014 tarihli 2013/28184 esas 2014/9002 karar sayılı ilamı ile bozulmuş olup davacı tarafından duruşma avukatlık ücretine yönelik maddi hatanın giderilmesi ve esasa yönelik karar düzeltme isteğinde bulunulmuş olmakla;
+1-Davacının maddi hatanın düzeltilmesine yönelik taleplerinin incelenmesinde;Dairemizce yapılan duruşmaya davacı vekili ile davalı ... vekili katıldığı ve karar her iki taraf yararına bozulduğu halde davacı yararına duruşma avukatlık ücretine hükmedilmediği gibi 1.100TL duruşma avukatlık ücretinin davacıdan alınarak davalılara ödenmesine karar verildiğinden davacının maddi hatanın düzeltilmesine yönelik taleplerinin kabulü gerekmiştir.
+2-Temyiz ilamında belirtilen gerektirici nedenler karşısında davacının usulün 440. maddesinde sayılan nedenlerden hiçbirisine uygun olmayan karar düzeltme talebinin reddi gerekir.
+SONUÇ:Yukarda birinci bentte açıklanan nedenlerle davacının maddi hatanın düzeltilmesine yönelik taleplerinin kabulü ile Dairemizin 27.3.2014 tarihli 2013/28184 esas 2014/9002 karar sayılı ilamının “SONUÇ” kısmında bulunan “...1.100,00TL duruşma avukatlık parasının davacıdan alınarak davalılara ödenmesine...” söz ve rakamlarının metinden çıkarılarak yerine “1.100,00TL duruşma avukatlık parasının davalılardan alınarak davacıya ödenmesine,1.100TL duruşma avukatlık parasının davacıdan alınarak davalı ... Belediyesine ödenmesine” söz ve rakamlarının yazılmasına, ikinci bent gereğince davacının karar düzeltme talebinin REDDİNE ve aynı kanunun 442 maddesi hükmünce 228.00 (ikiyüzyirmisekiz) Lira para cezasının karar düzeltme isteyene yükletilmesine, 02.10.2014 gününde oyçokluğuyla karar verildi.
+(Muhalif)
+2014/24602-30596
+MUHALEFET ŞERHİ
+Dairemizin 27.3.2014 tarih ve 2013/28184 Esas, 2014/9002 Karar sayılı ilamında belirttiğimiz nedenlerle sayın çoğunluğun aksi yöndeki kararına katılmıyorum.
