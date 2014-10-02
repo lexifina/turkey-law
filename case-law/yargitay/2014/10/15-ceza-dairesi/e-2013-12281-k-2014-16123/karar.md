@@ -1,0 +1,12 @@
+15. Ceza Dairesi 2013/12281 E. , 2014/16123 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Nitelikli dolandırıcılık, Banka veya kredi kartlarının kötüye kullanılması, Resmi belgede sahtecilik, Özel belgede sahtecilik
+HÜKÜM : Mahkûmiyet
+
+Dosya incelenerek gereği düşünüldü;
+6545 sayılı Kanun'un 31. maddesiyle, 04/02/1983 tarih ve 2797 sayılı Yargıtay Kanunu'nun 14. maddesinde yapılan değişikliğin, 28/06/2014 tarih ve 29044 sayılı Resmi Gazete'de yayımlanarak yürürlüğe girdiği dikkate alınarak ve söz konusu Kanun değişikliğine göre, “Ceza dairelerinde, daireler arasındaki işbölümünün belirlenmesinde; mahkeme kararındaki nitelendirme, mahkumiyet dışındaki kararlarda ise iddianamede veya iddianame yerine geçen belgedeki nitelendirme esas alınır, çeşitli suçlara ait davalarda, suçların en ağırını incelemeye yetkili olan daire görevlidir” hükmüne yer verildiği,
+Çeşitli suçlara ilişkin açılan davalardan en ağırı saptanırken, hapis cezasının üst sınırı daha fazla olan suça ilişkin dava daha ağır kabul edilmeli, üst sınırların eşit olması halinde bu kez alt sınırı daha fazla hapsi gerektiren suça ilişkin davanın daha ağır olduğu sonucuna varılmalıdır. Hapis cezası ile birlikte öngörülen adli para cezaları ise, her iki suça ilişkin hapis cezalarının alt ve üst sınırlarının eşit olması halinde dikkate alınmalıdır.
+11/05/2011 tarihli kararda, sanığın, 5237 sayılı TCK'nın 245/3, 158/1-j, 204/1 ve 207/1 maddeleri gereğince banka veya kredi kartlarının kötüye kullanılması, nitelikli dolandırıcılık, resmi belgede sahtecilik ve özel belgede sahtecilik suçlarından mahkumiyetine karar verilmiş olmakla,
+İncelenen dosya içeriğine göre; temyiz incelemesine konu suçlardan banka veya kredi kartlarının kötüye kullanılması suçunun cezası 5237 sayılı TCK'nın 245/3 maddesine göre, dört yıldan sekiz yıla kadar hapis ve beş bin güne kadar adli para, nitelikli dolandırıcılık suçunun cezası 5237 sayılı TCK'nın 158/1-j maddesi gereğince üç yıldan yedi yıla kadar hapis ve beş bin güne kadar adli para, resmi belgede sahtecilik suçunun cezası 5237 sayılı TCK'nın 204/1 maddesi gereğince iki yıldan beş yıla kadar hapis; özel belgede sahtecilik suçunun cezası ise aynı Kanun'un 207/1 maddesi gereğince bir yıldan üç yıla kadar hapis cezasından ibaret olduğu gözetildiğinde;
+Mahkumiyet kararındaki nitelendirme ve Yargıtay Kanunu'nun Değişik 14. maddesi gereğince temyiz incelemesi Yüksek (8.) Ceza Dairesi'nin görevi dahilinde olduğundan Dairemizin GÖREVSİZLİĞİNE, dosyanın ilgili Daireye gönderilmesine, 02/10/2014 tarihinde oybirliğiyle karar verildi.
