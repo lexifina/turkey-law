@@ -1,0 +1,11 @@
+11. Hukuk Dairesi 2014/9990 E. , 2014/15240 K.
+
+"İçtihat Metni"MAHKEMESİ :TİCARET MAHKEMESİ
+
+Taraflar arasında görülen davada ... 1. Asliye Ticaret Mahkemesi’nce verilen 11/04/2013 gün ve 2013/115-2013/221 sayılı kararı onayan Daire’nin 13/03/2014 gün ve 2013/15553-2014/4886 sayılı kararı aleyhinde davalı ... vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği görüşülüp düşünüldü:
+Davacı vekili, müvekkilinin davalı şirketin hissedarı iken şirketteki ortaklık payını yeğeni ...'e devrettiğini, davalının 21.10.2004 tarihli belgeyi imzalayarak istenildiği zaman devredilen payın müvekkiline iade edileceğini kabul ettiğini, ancak davalının bu taahhüdüne aykırı davranarak uhdesinde bulunan payların büyük bir kısmını üçüncü şahıslara devrettiğini ileri sürerek, davalı adına kayıtlı payların müvekkili adına kayıt ve tescilini, taahhüdünün yerine gelmemesi sebebiyle şimdilik 20.000 TL maddi tazminata hükmedilmesini; birleşen davada ise, TTK'nın 520. maddesi uygun hisse devri gerçekleşmediğinden davalı şirketin ortaklarının ..., ... ve ... olduğunun tespiti ile ticaret sicil kaydı ile tescil ve ilanını talep ve dava etmiştir.
+Davalılar vekili, davanın reddini istemiştir.
+Mahkemece, asıl davanın kısmen kabulüne, birleşen davanın reddine dair verilen karar davacı ve davalı ... vekilinin temyizi üzerine Dairemizce onanmıştır.
+Davalı ... vekili bu kez karar düzeltme isteminde bulunmuştur.
+Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre, davalı ... vekilinin HUMK’nın 440. maddesinde sayılan hallerden hiçbirisini ihtiva etmeyen karar düzeltme isteğinin reddi gerekir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davalı ... vekilinin karar düzeltme isteğinin HUMK’nın 442. maddesi gereğince REDDİNE, alınması gereken 52,40 TL karar düzeltme harcı peşin ödenmiş olduğundan yeniden alınmasına yer olmadığına, 3506 sayılı Yasa ile değiştirilen HUMK'nın 442/3. maddesi hükmü uyarınca, takdiren 228,00 TL para cezasının karar düzeltilmesini isteyenden alınarak Hazine’ye gelir kaydedilmesine, 09/10/2014 tarihinde oybirliğiyle karar verildi.
