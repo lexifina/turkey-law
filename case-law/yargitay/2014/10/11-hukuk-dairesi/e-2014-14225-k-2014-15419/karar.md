@@ -1,0 +1,10 @@
+11. Hukuk Dairesi 2014/14225 E. , 2014/15419 K.
+
+"İçtihat Metni"MAHKEMESİ :TİCARET MAHKEMESİ
+
+... 1. Asliye Ticaret Mahkemesi’nce verilen 13/06/2014 tarih ve 2014/169-2014/169 D. İş sayılı kararın Yargıtayca incelenmesi ihtiyati hacze itiraz eden vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+İhtiyati hacze itiraz eden vekili, ihtiyati haciz kararına konu bono üzerindeki imzanın müvekkiline ait olmadığını, senedin protesto edilmediğini ileri sürerek ihtiyati haciz kararının kaldırılmasını talep etmiştir.
+Mahkemece, iddia, savunma ve dosya kapsamına göre, somut olayda ileri sürülen itiraz sebeplerinin İİK’nın 265. maddesinde sayılan sebeplerden olmadığı gerekçesiyle, itirazın reddine karar verilmiştir.
+Kararı, ihtiyati hacze itiraz eden vekili temyiz etmiştir.
+Dosyadaki yazılara, kararın dayandığı delillere gerektirici sebeplere, 6102 sayılı TTK'nın 730. maddesi hükmü gereğince yetkili hamilin cirantalara, bunlar lehine aval verenlere ve bunların yetkisiz temsilcilerine karşı ihtiyati haciz isteyebilmesi için ödememe protestosu çekmiş ve bu protestonun ihtiyati haciz istemine eklenmiş olmasının gerekmesine, alacaklının keşideciye, onun lehine aval verenlere ve bunların yetkisiz temsilcilerine karşı ihtiyati haciz isteyebilmesi için protesto çekmesinin gerekli olmamasına, somut uyuşmazlığa konu bonoda muterizin keşideciye aval veren konumunda bulunması nedeniyle TTK'nın 730. maddesi uyarınca protestoya gerek bulunmamasına göre ihtiyati hacze itiraz eden vekilinin tüm temyiz itirazlarının reddi ile hükmün onanması gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, ihtiyati hacze itiraz eden vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, temyiz harcı peşin alındığından başkaca harç alınmasına mahal olmadığına, 13/10/2014 tarihinde oybirliğiyle karar verildi.
