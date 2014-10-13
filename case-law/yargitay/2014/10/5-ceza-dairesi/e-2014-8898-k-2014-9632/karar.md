@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2014/8898 E. , 2014/9632 K.
+
+"İçtihat Metni"Silahlı terör örgütüne üye olma, kamu malına zarar vermek ve 6136 sayılı Kanuna muhalefet suçlarından sanık ...'in yapılan yargılanması sırasında; ... 18. Ağır Ceza Mahkemesiyle ... 15. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve ... 15. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 18. Ağır Ceza Mahkemesinin 08/04/2014 gün ve 2014/275 E. 2014/113 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 13/10/2014 tarihinde oybirliğiyle karar verildi.
