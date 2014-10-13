@@ -1,0 +1,6 @@
+(Kapatılan) 7. Hukuk Dairesi 2014/17308 E. , 2014/18712 K.
+
+"İçtihat Metni"Mahkemesi :İş Mahkemesi
+
+...İş Mahkemesi davacı ... ile davalılar, ..., ....arasında görülen 2013/135-2014/199 E. K. sayılı dosyada Dairemizin 23/06/2014 tarih 2014/9679 Esas ve 2014/14058 sayılı kararı ile bozma ilamı ile iade edilmesine rağmen ilgili dosyada sistemde bozma yerine onama kaydı bulunduğu için yeni esasa kaydedemediğinden Uyap sistemi kaydında kayıtlı olan onama kararı ile dosyada bulunan ilgili bozma kararı arasındaki çelişkinin giderilmesini talep etmekle dosya incelendi:
+Dairemizce verilen 2014/9679 Esas ve 2014/14058 sayılı dosya kapsamı, temyiz sebepleri, takrir kağıdı ve dosya sonucunun yazıldığı takrir listesinin incelenmesi sonucunda: talebe konu dosyanın seri dava dosyalarından sonuncusu olduğu, diğer dosyalar gibi bozma kararı verildiği, Dairemiz heyeti tarafından imzalanan takrir raporunda bozma kararı verilmesine rağmen maddi hata sonucu listeye onama olarak yazıldığı, asıl olanın heyet tarafından imzalanan dosya özet ve temyiz sebeplerinin incelendiği rapor altındaki imzanın olması karşısında UYAP sistemindeki onama yazısının maddi hata niteliğinde olduğu anlaşılmakla, rapor doğrultusunda UYAP sisteminde karar aslına uygun olarak bozma şeklinde düzeltilerek evrakın Mahkemesine gönderilmesine, 13/10/2014 gününde oybirliğiyle karar verildi.
