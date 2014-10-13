@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2014/8659 E. , 2014/9569 K.
+
+"İçtihat Metni"Sahte banka veya kredi kartı kullanmak suretiyle yarar sağlama suçundan sanık ... ve suç ortaklarının yargılanmaları sırasında... 11. Asliye Ceza Mahkemesi ile ...5. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C. Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve... 11. Asliye Ceza Mahkemesinin kararındaki gerekçeye göre, yerinde görülmeyen ...5. Asliye Ceza Mahkemesinin 25/12/2013 gün ve 2013/703 E. 2013/556 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 13/10/2014 tarihinde oy birliğiyle karar verildi.
