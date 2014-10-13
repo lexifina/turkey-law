@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2014/8643 E. , 2014/9564 K.
+
+"İçtihat Metni"Özel belgede sahtecilik ve dolandırıcılık suçlarından sanıklar... ve ...'ın yapılan yargılanmaları sırasında;... 6. Ağır Ceza Mahkemesiyle... 20. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve... 20. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen... 6. Ağır Ceza Mahkemesinin 30/01/2014 gün ve 2013/300 E. 2014/37 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 13/10/2014 tarihinde oybirliğiyle karar verildi.
