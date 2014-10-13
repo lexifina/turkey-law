@@ -1,0 +1,8 @@
+3. Hukuk Dairesi 2014/15717 E. , 2014/12993 K.
+
+"İçtihat Metni"MAHKEMESİ:TİCARET MAHKEMESİ
+
+Taraflar arasında görülen menfi tespit davasının yapılan muhakemesi sonunda mahalli mahkemece verilen hüküm davacı tarafından temyiz edilmiştir.
+Y A R G I T A Y K A R A R I
+Temyiz talebinin reddine dair ek karar davacı vekiline 19/09/2013 günü tebliğ edilmiştir. Davacı bu ek kararı yasal temyiz süresi olan (HUMK 432/5) 7 günlük süre geçtikten sonra, yani 04/10/2013 tarihinde temyiz etmiştir.Kanun yoluna (ve bu arada temyiz yoluna) başvurma belli bir süreye tabidir. Temyiz süresinin ne kadar olduğu kanun hükmü ile açıkça belirtilmiştir. (HUMK 163.md-HMK 94.md) Bu nedenle, temyiz süresi kesin ve hak düşürücü niteliktedir.Temyiz talebi reddolunan taraf yerel mahkemenin temyiz talebinin reddine ilişkin ek kararını kendisine tebliğinden itibaren 7 günlük yasal süreyi geçirdikten sonra temyiz ederse bu (ikinci) temyiz dilekçesinin süre açısından reddine karar verilir. Bu halde esas hakkındaki temyiz talebi de incelenmez.(HGK. 18.04.990 tarih 2/115-1144).
+Somut olayda temyiz talebi ek kararla reddedilmiştir. Ek karar 7 günlük yasal süreden sonra temyiz edilmiştir. Esasa ilişkin kararın Yargıtay tarafından incelenebilmesi için bu ek kararın HUMK'nun 432.maddesi gereğince 7 günlük süre içinde temyiz edilmesi gerekir. Davacı vekili ek karara ilişkin temyiz talebini süresinde yerine getirmediğinden temyiz talebinin süreden reddi gerekir.Yukarıda açıklanan nedenlerle davacı vekilinin ek kararın temyizi isteminin süre yönünden REDDİNE, peşin alınan temyiz harcının istek halinde temyiz edene iadesine, 13.10.2014 tarihinde oybirliğiyle karar verildi.
