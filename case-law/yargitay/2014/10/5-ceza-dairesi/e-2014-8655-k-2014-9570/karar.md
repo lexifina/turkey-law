@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2014/8655 E. , 2014/9570 K.
+
+"İçtihat Metni"Uyuşturucu madde kullanımını kolaylaştırmak, çocuğun kaçırılması ve alıkonulması, kullanmak için uyuşturucu madde kabul etmek veya bulundurmak suçlarından sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; ... 6. Ağır Ceza Mahkemesiyle ... 33. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve ... 33. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 6. Ağır Ceza Mahkemesinin 10/03/2014 gün ve 2014/77 E. 2014/118 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 13/10/2014 tarihinde oybirliğiyle karar verildi.
