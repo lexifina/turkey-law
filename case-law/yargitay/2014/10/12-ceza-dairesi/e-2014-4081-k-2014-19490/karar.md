@@ -1,0 +1,14 @@
+12. Ceza Dairesi 2014/4081 E. , 2014/19490 K.
+
+"İçtihat Metni"Tebliğname No : 12 - 2013/228392
+Mahkemesi : İstanbul Anadolu 12. Asliye Ceza Mahkemesi
+Tarihi : 07.05.2013
+Numarası : 2012/27-2013/196
+Suç : Özel hayatın gizliliğini ihlal
+
+Özel hayatın gizliliğini ihlal suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın, sair temyiz itirazlarının reddine, ancak;
+1- Sanığın, katılanın, internette facebook hesabındaki herkese açık profil resmini kopyalayarak rıza olmaksızın kendi facebook hesabına koyduğu olayda; resmin ele geçirilemediği ve içeriğinin belirlenemediği gözetildiğinde, sanık tarafından, katılanın sürekli takip, denetim ve gözetim altına alınması sonucu elde edilmiş özel hayatın gizliliğini ihlale yol açacak bir görüntü bulunmadığı gibi; katılanın, facebooktaki profil resmi, katılanın başkalarınca görülmesi ve bilinmesini istemediği, hukuk tarafından gizliliği ve korunması temel bir şahsiyet hakkı kabul edilmiş özel yaşam alanına ilişkin görüntü olarak değerlendirilemeyeceğinden, atılı suçun yasal unsurları itibariyle oluşmadığı; TCK'nın 136. maddesindeki verileri hukuka aykırı olarak verme veya ele geçirme suçu yönünden değerlendirme yapıldığında, katılanın facebook hesabındaki resmi kişisel veri kapsamında kabul edilebilir ise de; sanığın, resmi, katılanın internette facebook hesabındaki herkese açık profil resminden elde etmesi ve katılana ait başkaca bir kişisel bilgiye yer vermeden kendi facebook hesabına koyması nedeniyle hukuka aykırı olarak ele geçirme ve yaymadan da söz edilemeyeceğinden, bu suçun da unsurlarının oluşmayacağı anlaşılmakla; beraati yerine yazılı düşüncelerle mahkumiyetine karar verilmesi,
+Kabule göre de;
+2- Hükümden önce 02.07.2012 tarihinde kabul edilip, 28344 sayılı Resmi Gazetede yayımlanarak ve 05.07.2012 tarihinde yürürlüğe giren 6352 sayılı Yargı Hizmetlerinin Etkinleştirilmesi Amacıyla Bazı Kanunlarda Değişiklik Yapılması ve Basın Yoluyla İşlenen Suçlara İlişkin Dava ve Cezaların Ertelenmesi Hakkında Kanun'un Geçici 1. maddesi ile, "31/12/2011 tarihine kadar, basın ve yayın yoluyla ya da sair düşünce ve kanaat açıklama yöntemleriyle işlenmiş olup; temel şekli itibarıyla adlî para cezasını ya da üst sınırı beş yıldan fazla olmayan hapis cezasını gerektiren suçlar bakımından "kovuşturmanın ertelenmesi" kurumunun düzenlenmesi karşısında, TCK'nın 7/2 maddesi de gözetilerek, sanığın hukuki durumunun değerlendirilmesi zorunluluğu,
+Kanuna aykırı olup, sanığın temyiz itirazları bu itibarla yerinde görüldüğünden, bu sebeplerden dolayı 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca hükmün isteme aykırı olarak BOZULMASINA, 13.10.2014 tarihinde oybirliğiyle karar verildi.
