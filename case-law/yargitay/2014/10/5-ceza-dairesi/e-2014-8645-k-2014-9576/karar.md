@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2014/8645 E. , 2014/9576 K.
+
+"İçtihat Metni" Kasten yaralama ve tehdit suçlarından sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; ... 1. Ağır Ceza Mahkemesiyle ... 1. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+... 1. Ağır Ceza Mahkemesinin itiraz üzerine verdiği 21/03/2014 gün ve 2014/879 Değişik İş sayılı kararın zımni görevsizlik kararı niteliğinde olduğu gözetilerek yapılan incelemede;
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve ... 1. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 1. Ağır Ceza Mahkemesinin 21/03/2014 gün ve 2014/879 D.İş. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 13/10/2014 tarihinde oybirliğiyle karar verildi.
