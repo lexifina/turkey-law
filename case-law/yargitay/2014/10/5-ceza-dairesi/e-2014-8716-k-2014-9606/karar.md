@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2014/8716 E. , 2014/9606 K.
+
+"İçtihat Metni"Cebir tehdit veya hile kullanarak kişiyi hürriyetinden yoksun kılma suçundan sanık ...'nın yapılan yargılanması sırasında... Asliye Ceza Mahkemesiyle... 1. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+Aynı Ağır Ceza Mahkemesi yargı çevresinde bulunan... 1. Asliye Ceza Mahkemesi ile ... Asliye Ceza Mahkemesi arasında meydana gelen olumsuz yetki uyuşmazlığının çözüm yerinin CMK'nın 17. maddesi uyarınca ortak yüksek görevli Ağır Ceza Mahkemesi olduğundan Dairemizin GÖREVSİZLİĞİNE, gereği yapılmak üzere dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 13/10/2014 tarihinde oybirliğiyle karar verildi.
