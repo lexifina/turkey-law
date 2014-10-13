@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2014/14086 E. , 2014/19453 K.
+
+"İçtihat Metni"Mahkemesi :Sulh Ceza Mahkemesi
+Suç : Taksirle yaralama
+Hüküm : TCK'nın 89/1, 3-a-b, 22/3, 62, 52/2 maddeleri gereğince mahkumiyet.
+
+Taksirle yaralama suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii ve katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Bozmaya uyularak yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafinin, hükmün açıklanmasının geri bırakılması veya cezanın ertelenmesi gerektiğine; katılan vekilinin, olayda olası kast hükümlerinin uygulanması gerektiğine ve ceza miktarına ilişkin temyiz itirazlarının reddine, ancak;
+TCK'nın 61/2. maddesine aykırı olarak TCK'nın 22/3. maddesinin TCK'nın 89/1. maddesi gereğince belirlenen temel cezadan sonra uygulanması yerine, 89/3-a-b. maddesinden sonra uygulanması,
+Kanuna aykırı olup, hükmün bu nedenle 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA; ancak, yeniden yargılamayı gerektirmeyen bu konuda, aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden; hükmün 2.ve 3. bentlerinin hükümden çıkarılmasına, yerlerine "2- Sanığın üzerine atılı suçu bilinçli taksirle işlemiş olması nedeniyle TCK'nın 22/3. maddesi uyarınca cezası takdiren 1/3 oranında arttırılarak sanığın 240 GÜN ADLİ PARA CEZASI İLE CEZALANDIRILMASINA, 3-Sanığın eylemi nedeniyle katılanın duyularından veya organlarından birinin işlevinin sürekli yitirilmesine ve iyileşmesi olanağı bulunmayan bir hastalığa neden olunduğu anlaşıldığından TCK'nın 89/3-a-b maddesi uyarınca sanığa verilen ceza bir kat arttırılarak sanığın 480 GÜN ADLİ PARA CEZASI İLE CEZALANDIRILMASINA," ilişkin bentlerin eklenmesi suretiyle sair yönleri usul ve kanuna uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 13/10/2014 tarihinde oybirliğiyle karar verildi.
