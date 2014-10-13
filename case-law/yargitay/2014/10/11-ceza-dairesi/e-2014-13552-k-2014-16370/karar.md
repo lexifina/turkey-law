@@ -1,0 +1,10 @@
+11. Ceza Dairesi 2014/13552 E. , 2014/16370 K.
+
+"İçtihat Metni"Tebliğname No : 11 - 2013/115506
+MAHKEMESİ : Bursa 3. Ağır Ceza Mahkemesi
+TARİHİ : 04/03/2013
+NUMARASI : 2012/383 (E) ve 2013/94 (K)
+SUÇ : Resmi belgede sahtecilik
+
+Sanık M.. T..'ın tanık Y.. Y..’ın evinin alt katında yaptığı tadilat sırasında traktör ile kum çimento v.s. taşıma işi yaparak işçi olarak çalıştığını savunması, bina sahibi olan ve adına işyeri dosyası açılan tanık Y.. Y..’ın ise evinin alt katındaki bir odayı dükkana çevirdiğini, duvarı kaldırıp doğramaya dönüştürdüğünü ve bu işi H. Ö.’e fatura karşılığı yaptırdığını, sanık Mustafa’nın muhasebeci olan diğer sanık N. A.’ın yanında çalıştığını bildiğini iddia etmesi karşısında; tanık Y.. Y..’ın evinin alt katında doğrama dışındaki duvar, sıva, boya ve badana işlerini kime yaptırdığı, sanık Mustafa’nın kum çimento v.s. taşıma işlerinde çalışıp çalışmadığı araştırılıp anlatımlar arasındaki çelişki giderildikten sonra sonucuna göre, suçun sübutu halinde ise 3568 sayılı Serbest Muhasebecilik, Serbest Mali Müşavirlik ve Yeminli Mali Müşavirlik Kanunu'nun 47. maddesinin "meslek mensupları görevleri sırasında veya görevleri sebebiyle işledikleri suçlardan dolayı fiilinin niteliğine göre Türk Ceza Kanununun kamu görevlilerine ait hükümleri gereğince cezalandırılırlar" hükmü gözetilerek, sanık N. A.'ın eyleminin 3568 sayılı Kanunun 2-A maddesinde belirtilen "muhasebecilik ve mali müşavirlik mesleğinin konusu" kapsamındaki işlerden olduğunun kabul edilmesi durumunda aynı Yasanın 47. maddesi aracılığıyla suç tarihinde yürürlükte olan 765 sayılı TCK'nun 339/1. (5237 sayılı TCK'nun 204/2.) maddesindeki suçu oluşturacağı, diğer sanık M.. T..'ın eylemlerinin ise bu suça iştirak kapsamında değerlendirilmesi gerektiği gözetilmeden yazılı şekilde kamu davasının düşürülmesine karar verilmesi,
+Yasaya aykırı, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 13.10.2014 gününde oybirliğiyle karar verildi.
