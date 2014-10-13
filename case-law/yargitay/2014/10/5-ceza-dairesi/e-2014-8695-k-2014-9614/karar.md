@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2014/8695 E. , 2014/9614 K.
+
+"İçtihat Metni"Nitelikli hırsızlık suçundan sanık ...'nun yapılan yargılanması sırasında;... 2. Asliye Ceza Mahkemesiyle... 2. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve... 2. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen... 2. Ağır Ceza Mahkemesinin 04/03/2014 gün ve 2014/49 E. 2014/132 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 13/10/2014 tarihinde oybirliğiyle karar verildi.
