@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2014/8900 E. , 2014/9633 K.
+
+"İçtihat Metni"Tefecilik yapmak, suç işlemek amacıyla örgüt kurma, örgüte üye olma ve tehdit suçlarından sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; ...1. Asliye Ceza Mahkemesiyle ... 8. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve ... 8. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ...1. Asliye Ceza Mahkemesinin 23/02/2009 gün ve 2009/60 E. 2009/78 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 13/10/2014 tarihinde oybirliğiyle karar verildi.
