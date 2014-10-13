@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2014/4695 E. , 2014/19567 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Dava : Koruma tedbirleri nedeniyle tazminat
+Hüküm : Davanın kısmen kabulü ile 418,34 TL maddi, ceza dava dosyasına ilişkin olarak 2.000 TL vekalet ücreti ile 1.450 TL manevi tazminatın davalı Hazineden alınarak davacıya verilmesine
+
+Davacının tazminat talebinin kısmen kabulüne ilişkin hüküm, davalı vekili tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Bozmaya uyularak yapılan incelemeye, toplanıp karar yerinde gösterilen delillere, incelenen dosya kapsamına göre, davalı vekilinin sair temyiz itirazlarının reddine, ancak;
+29/05/1957 tarih ve 4-16 sayılı Yargıtay İçtihadı Birleştirme Kararında da belirtildiği üzere, vekalet ücreti, yargılama giderleri kapsamında olup, bu hakkın asıl davadan bağımsız olarak dava konusu yapılamayacağı, ancak ait olduğu davada hüküm altına alınması gereken ve ilgili davada temyizen incelenebilecek haklardan olduğundan, ceza davasında ödenmeyen vekalet ücretinin, maddi tazminat kapsamında ayrıca dava konusu edilemeyeceğine ilişkin içtihadı birleştirme kararı doğrultusunda, dairemizce kabul edilen içtihad değişikliğine göre, tazminat talebinin dayanağı olan ceza dava dosyasında, beraatine hükmedilen davacının kendisini vekil ile temsil ettirmiş olması ve talep nedeniyle, ''2.000'' TL vekalet ücretinin maddi tazminat kapsamında hüküm altına alınması suretiyle, davacı yararına fazla maddi tazminata hükmedilmesi,
+İsabetsiz olup, hükmün 5320 sayılı Kanunun 8/1. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA; ancak, yeniden yargılamayı gerektirmeyen bu hususta aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden hüküm fıkrasının birinci bendinin ikinci paragrafı hüküm fıkrasından çıkartılarak, davacı lehine hükmolunan maddi tazminat miktarının ''418,34'' TL ile sınırlandırılması suretiyle sair yönleri usul ve kanuna uygun olan hükmün DÜZELTİLEREK ONANMASINA, 13.10.2014 tarihinde oybirliğiyle karar verildi.
