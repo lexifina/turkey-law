@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2014/8652 E. , 2014/9573 K.
+
+"İçtihat Metni"213 sayılı Vergi Usul Kanununa muhalefet suçundan sanık ...'ın yapılan yargılanması sırasında; ...5. Asliye Ceza Mahkemesiyle ... 7. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve ...5. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 7. Asliye Ceza Mahkemesinin 04/03/2014 gün ve 2013/463 E. 2014/69 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 13/10/2014 tarihinde oybirliğiyle karar verildi.
