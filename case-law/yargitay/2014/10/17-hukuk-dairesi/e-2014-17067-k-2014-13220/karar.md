@@ -1,0 +1,7 @@
+17. Hukuk Dairesi 2014/17067 E. , 2014/13220 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+-K A R A R-
+Dosyanın incelenmesinden, 30.10.2012 günlü tutanaktan 24.10.2012 tarihinde yaşanan sel nedeniyle duruşma salonları ve mahkeme kalemlerini su bastığı, suyun birkaç gün çekilmemesi nedeniyle dosyalar ve diğer evrakların zarar gördüğü anlaşılmış, dosya arasında dava dilekçesi ile cevap dilekçesinin, bilirkişi raporunun, ... dosyasının, temyiz dilekçesinin, ayrıca davacıya kararın hangi tarihte tebliğ edildiğine ilişkin evrakın bulunmadığı tespit edilmiş, dosya bu haliyle temyiz incelemesi için Dairemize gönderilmiştir.
+Bir dava dosyasının yangın, yer sarsıntısı, seylap veya heyelan sebebiyle ziyaa uğraması halinde nasıl yenileneceği 4473 sayılı Yasa ile özel bir şekilde düzenlenmiş olup, dava dosyasının yenilenebilmesi zorunlu bulunduğundan bu konuda 4473 sayılı Yasadaki hükümlerden faydalanılarak yenileme işlemlerinin tamamlanması gerekmektedir.
+Anılan yasanın "Hukuk ve Ticaret dosyaları" ile ilgili 4-17 "Müşterek Hükümler" başlığı altında 30 ila 35. maddelerinde zayi olan bir dosyanın ne şekilde ve hangi koşullara uyularak yenilenebileceği hükme bağlanmış bulunmaktadır. Mahkemece anılan hükümlerden yararlanılarak dava dosyası ihya edilerek eksik evrakların dosya arasına konulması, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 13.10.2014 tarihinde oybirliğiyle karar verildi.
