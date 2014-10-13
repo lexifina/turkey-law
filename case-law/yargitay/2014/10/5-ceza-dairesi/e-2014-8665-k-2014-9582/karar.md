@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2014/8665 E. , 2014/9582 K.
+
+"İçtihat Metni"Kullanmak için uyuşturucu ve uyarıcı madde satın almak suçundan sanık ...'in yapılan yargılanması sırasında; ... 2. Sulh Ceza Mahkemesiyle... Sulh Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve... Sulh Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 2. Sulh Ceza Mahkemesinin 17/12/2012 gün ve 2012/731 E. 2012/925 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 13/10/2014 tarihinde oybirliğiyle karar verildi.
