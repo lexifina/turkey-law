@@ -1,0 +1,8 @@
+8. Ceza Dairesi 2014/7512 E. , 2014/22002 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hakkı olmayan yere tecavüz
+HÜKÜM : Beraat
+
+Gereği görüşülüp düşünüldü:
+Dairemizin 20.11.2012 gün ve 2011/18374 esas, 2012/35047 sayılı bozma kararındaki, sanık hakkında “hazineye ait taşınmaza şezlong koymak, bar, duş yeri, Wc, ve su sporları ünitesi yapmak suretiyle tecavüz ettiğinden bahisle dava açılmış ise de; dosyada tapu kaydı, ayrıntılı kroki, ada ve parseli gösteren pafta örneği bulunmadığından, tecavüze konu taşınmazın varsa tapu kaydı, pafta örneği getirtilerek gerektiğinde refakate inşaat mühendisi bilirkişi alınarak yeniden keşif yapılıp taşınmazın niteliği, bina vasfında olup olmadığı, yapımı için ruhsat gerekip gerekmediği, İmar mevzuatı kapsamında kalıp kalmadığı belirlenmek suretiyle sanığın tecavüz ettiği iddia olunan taşınmazın Kıyı Kanunu'na göre kıyıda veya uygulama imar planı varsa sahil şeridinde kalıp kalmadığı, tecavüze konu binanın belediye sınırları içinde veya özel imar rejimine tabi yerde olup olmadığı ve yapım tarihi de araştırılarak sonucuna göre gerekirse Belediye Başkanlığı da duruşmadan haberdar edilerek TCK.nun 184. ve Kıyı Kanununun 15. maddesi uyarınca sanığın hukuki durumunun tayin ve takdiri gerektiği”ne dair bozma nedenine yerel mahkemece direnildiği anlaşılmakla; Yargıtay Kanununun 15. maddesi hükmüne göre direnme nedeni ile dosyayı inceleme görevi Yargıtay Yüksek Ceza Genel Kuruluna ait olup Dairemezin görevsizliğine, dosyanın Ceza Genel Kuruluna gönderilmek üzere Yargıtay C.Başsavcılığına (TEVDİİNE), 13.10.2014 gününde oybirliğiyle karar verildi.
