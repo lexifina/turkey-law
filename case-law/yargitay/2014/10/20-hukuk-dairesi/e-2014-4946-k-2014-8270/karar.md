@@ -1,0 +1,12 @@
+20. Hukuk Dairesi 2014/4946 E. , 2014/8270 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki davanın yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı ... Yönetimi vekili ve davalı ... vekili tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+
+K A R A R
+
+Davacı ... Yönetimi, 17.01.2013 tarihli dava dilekçesi ile; tapuda davalı ... adına kayıtlı, ... Köyü ... parsel sayılı taşınmazın yörede ilk kez yapılan ve 18.12.2012 - 18.01.2013 tarihleri arasında ilân edilen orman kadastrosu sırasında orman sınırı dışında bırakıldığını, taşınmazın orman bütünlüğü içinde, orman sayılan yerlerden olduğunu ileri sürerek, bu yere ait sınırlamanın iptali ile taşınmazın orman sınırları içine alınması istemiyle dava açmıştır.
+Mahkemece, davalı ... yönünden husumet yokluğu nedeniyle davanın reddine, diğer davalılar yönünden davanın kısmen kabulü ile; ... İli, ... İlçesi, ... (...) Köyünde kain ... parsel sayılı taşınmazın ekli fen ve orman bilirkişilerinin 18/09/2013 tarihli müşterek rapor ve krokilerinde (B) harfi ile gösterilen 3356,39 m2'lik kısmın orman sayılan yerlerden olduğu anlaşılmakla, orman sınırları içerisine alınmasına karar verilmiş, hüküm davalı vekili tarafından krokide (B) harfi ile gösterilen bölüme yönelik, davacı ... Yönetimi vekili tarafından krokide (A) harfi ile gösterilen bölüme yönelik olarak temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya göre dava, 6831 sayılı Kanunun 11/1. maddesi gereğince bir aylık süre içinde açılan orman kadastrosuna itiraza ilişkindir.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye, uzman orman bilirkişi kurulu tarafından eski tarihli hava fotoğrafları ve memleket haritasına dayalı olarak yöntemine uygun biçimde yapılan inceleme ve araştırma sonucunda çekişmeli taşınmazın (B) harfi ile gösterilen bölümünün orman sayılan, (A) harfi ile gösterilen bölümünün orman sayılmayan yerlerden olduğu anlaşıldığına ve yazılı biçimde hüküm kurulmasında bir isabetsizlik bulunmadığına göre, yerinde görülmeyen temyiz itirazlarının reddi ile usûl ve kanuna uygun olan hükmün ONANMASINA, 19.01.2011 tarihinde yürürlüğe giren 6099 sayılı Kanunun 16. maddesi ile 3402 sayılı Kanuna eklenen 36/A maddesi gereğince davalıdan onama harcı alınmasına yer olmadığına ve yatırdığı temyiz harcının istek halinde iadesine, aşağıda yazılı onama harcının Orman Yönetimine yükletilmesine 13/10/2014 gününde oy birliği ile karar verildi.
