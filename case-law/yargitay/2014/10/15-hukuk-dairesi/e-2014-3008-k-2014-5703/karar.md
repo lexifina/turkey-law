@@ -1,0 +1,7 @@
+15. Hukuk Dairesi 2014/3008 E. , 2014/5703 K.
+
+"İçtihat Metni"Davacı ... Genel Makine İnş. ... ve ... Ürn. San. Tic. Ltd.Şti. ile davalı ... Müh. San. ve Tic. Ltd. Şti. ve birleşen 2008/447 Esas sayılı davada davacı ... Genel Makine İnş. ... ve ... Ürn. San. Tic. Ltd. Şti. ile davalı ... Müh. San. ve Tic. Ltd. Şti. ve birleşen 2009/229 Esas sayılı davada davacı ... Müh. San. ve Tic. Ltd.Şti. ile davalı ... Genel Makine İnş. ... ... ve Ürn. San. Tic. Ltd. Şti. arasındaki davadan dolayı ... 1. Asliye Ticaret Mahkemesince verilen 09.11.2012 gün ve 2008/446-2012/494 sayılı hükmü düzelterek onayan Dairemizin 05.03.2014 gün ve 2013/2357-2014/1547 sayılı ilamı aleyhinde taraf vekillerince karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçelerinin süresi içinde verildiği anlaşılmış olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+
+- K A R A R -
+
+Yargıtay ilâmında belirtilen gerektirici nedenler karşısında ve özellikle bedelinin iadesine karar verilen 4 adet ... külsuyu pompası ile 12 adet fanın yüklenici ... Genel Makine İnşaat Ltd. Şti. tarafından alt yüklenici ... Mühendislik San. ve Tic. Ltd. Şti.'ye iadesinin tabi bulunmasına göre HUMK’nın 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteğinin REDDİNE ve HUMK’nın 442. maddesi hükmünce 226,00'er TL para cezasının karar düzeltme isteyen taraflara yükletilmesine, 13.10.2014 gününde oybirliğiyle karar verildi.
