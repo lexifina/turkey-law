@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2014/8904 E. , 2014/9604 K.
+
+"İçtihat Metni"Silahla tehdit, elde veya üstte taşınan eşyayı özel beceri ile almak suretiyle hırsızlık suçundan sanık ...'in yapılan yargılanması sırasında; ...Asliye Ceza Mahkemesinin görevsizlik kararına karşı temyiz istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine göre ... Asliye Ceza Mahkemesinin görevsizlik kararı yönünden temyiz yoluna başvurulduğu, ancak görevsizlik kararına karşı CMK'nın 5/2. maddesine göre sadece itiraz yoluna başvurulması mümkün olup, temyiz istemiyle Yargıtaya gönderilmesi isabetsiz olduğundan, gereğinin yerine getirilmesi için itiraz merciine gönderilmek üzere incelenmeyen dosyanın mahalline iade edilmek üzere Yargıtay C.Başsavcılığına TEVDİİNE, 13/10/2014 tarihinde oybirliğiyle karar verildi.
