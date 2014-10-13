@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2014/8692 E. , 2014/9612 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık ve resmi belgede sahtecilik suçlarından sanık ...'ın yapılan yargılanması sırasında; ... ... 3. Ağır Ceza Mahkemesiyle ... ... 32. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve ... ... 32. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... ... 3. Ağır Ceza Mahkemesinin 07/11/2013 gün ve 2013/310 E. 2013/254 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 13/10/2014 tarihinde oybirliğiyle karar verildi.
