@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2014/8918 E. , 2014/9645 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık ve hizmet nedeniyle güveni kötüye kullanma suçlarından sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında;... 3. Ağır Ceza Mahkemesiyle... 10. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve... 3. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen... 10. Asliye Ceza Mahkemesinin 03/04/2014 gün ve 2014/231 E. 2014/229 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 13/10/2014 tarihinde oybirliğiyle karar verildi.
