@@ -1,0 +1,14 @@
+9. Hukuk Dairesi 2014/29761 E. , 2014/29228 K.
+
+"İçtihat Metni"MAHKEMESİ :İŞ MAHKEMESİ
+
+Davacı vekili, davacı işçinin kıdem ve ihbar tazminatı ile ücret, yıllık ücretli izin ve fazla mesai ücret alacaklarının davalılardan tahsiline karar verilmesini talep etmiştir.
+Mahkemece davanın kısmen kabulüne dair verilen kararın taraf vekilleri tarafından temyiz edilmesi üzerine Dairemizin 01.11.2013 gün ve 2011/36726 Esas, 2013/27856 Karar sayılı kararı ile “8 yıla yakın çalışması bulunan davacının tüm işçilik haklarından vazgeçecek biçimde sebepsiz olarak işyerinden ayrılması hayatın olağan akışına aykırı olduğu, davacının işverenin trafik cezasına kızıp kendisine hakaret ettiğini iddia etmesi, davacının işveren hakkında hakaret fiilinden şikâyetçi olması, bizzat davalı vekilinin işyerindeki tartışmayı doğrulaması hususları birlikte değerlendirildiğinde davacının iş akdini haklı nedenle fiilen sonlandırdığı göz önüne alınarak davacının kıdem tazminatı talebinin kabulü gerekirken yerinde olmayan gerekçe ile kıdem tazminatı talebinin reddinin hatalı olduğu” gerekçesi ile bozulmasına karar verilmiştir.
+Mahkemece bozma sonrası yapılan yargılama sonunda, “dava dilekçesinde iş aktinin davacı tarafından haklı nedenle feshedildiğine dair bir iddia bulunmadığı, davacının iş aktinin davalı tarafından sona erdirilmediği; davacı, davalı işveren yetkilisinin kendisine hakaret ettiğini ispat edemediği, dolayısıyla davacının, davalı işveren yetkilisi ile tartışma sonucu kendisinin iş aktini sona erdirdiği, davacı feshin haklı nedene dayandığını somut delillerle ispat edemediği” gerekçesi ile bozmaya karşı direnilmiştir.
+Direnme kararının süresi içinde davacı vekili tarafından temyiz edilmiş olup, Dairemizin 6352 sayılı kanunun 40. maddesi ile eklenen 5521 sayılı İş Mahkemeleri Kanunu’nun geçici ikinci maddesi uyarınca öncelikle inceleme yetkisi olduğu anlaşılmakla dosya incelendi, gereği konuşulup düşünüldü.
+
+Y A R G I T A Y K A R A R I
+
+Dairemizin “8 yıla yakın çalışması bulunan davacının tüm işçilik haklarından vazgeçecek biçimde sebepsiz olarak işyerinden ayrılması hayatın olağan akışına aykırı olduğu, davacının işverenin trafik cezasına kızıp kendisine hakaret ettiğini iddia etmesi, davacının işveren hakkında hakaret fiilinden şikâyetçi olması, bizzat davalı vekilinin işyerindeki tartışmayı doğrulaması hususları birlikte değerlendirildiğinde davacının iş akdini haklı nedenle fiilen sonlandırdığı göz önüne alınarak davacının kıdem tazminatı talebinin kabulü gerekirken yerinde olmayan gerekçe ile kıdem tazminatı talebinin reddinin hatalı
+
+olduğu” gerekçesi ile verdiği bozma kararı usul ve yasaya uygun olup direnmenin yerinde olmadığı anlaşıldığından, temyiz incelemesinin yapılmak üzere dosyanın 5521 sayılı İş Mahkemeleri Kanunu’nun geçici ek ikinci maddesi uyarınca yetkili ve görevli Yargıtay Hukuk Genel Kurulu’na GÖNDERİLMESİNE, 13.10.2014 tarihinde oy birliği ile karar verildi.
