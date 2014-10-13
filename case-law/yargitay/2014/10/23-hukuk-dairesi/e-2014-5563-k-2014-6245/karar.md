@@ -1,0 +1,10 @@
+23. Hukuk Dairesi 2014/5563 E. , 2014/6245 K.
+
+"İçtihat Metni"MAHKEMESİ : Giresun 2. Asliye Hukuk Mahkemesi
+TARİHİ : 11/04/2012
+NUMARASI : 2010/422-2012/123
+
+7201 sayılı Tebligat Kanunu'nun 21/1. maddesi "Kendisine tebligat yapılacak kimse veya yukarıdaki maddeler mucibince tebligat yapılabilecek kimselerden hiçbiri gösterilen adreste bulunmaz veya tebellüğden imtina ederse, tebliğ memuru tebliğ olunacak evrakı, o yerin muhtar veya ihtiyar heyeti azasından birine veyahut zabıta amir veya memurlarına imza mukabilinde teslim eder ve tesellüm edenin adresini ihtiva eden ihbarnameyi gösterilen adresteki binanın kapısına yapıştırmakla beraber, adreste bulunmama halinde tebliğ olunacak şahsa keyfiyetin haber verilmesini de mümkün oldukça en yakın komşularından birine, varsa yönetici veya kapıcıya da bildirilir. İhbarnamenin kapıya yapıştırıldığı tarih, tebliğ tarihi sayılır." hükmünü içermektedir.
+Dairemizin 07.10.2013 tarihli geri çevirme kararı üzerine davalı N.. T..'in tebligata yarar adresinin tespiti için zabıtaya yazılan müzekkere cevabında bildirilen adrese gerekçeli karar ve davacı vekilinin temyiz dilekçesi tebliğe çıkarılmış ise de, olayda uygulama yeri bulunmamasına rağmen, Tebligat Kanunu 20, Tebligat Yönetmeliği 30-31 şerhi düşülerek Tebligat Kanunu'nun 21/1 maddesi hükmü doğrultusunda tebligat yapılmaya çalışıldığı ancak, muhatabın adreste bulunmama nedeni sorulan en yakın komşusunun adı ve soyadı yazılmadığı gibi, imzasının alınmadığı, imzadan imtina edip etmediği hususunda bir açıklamaya yer verilmediğinden tebligat usulüne uygun olmamıştır. Mahkemece, gerekçeli kararın ve davacı vekilinin temyiz dilekçesinin davalı N.. T..'e 7201 sayılı Tebligat Kanunu ve 25.01.2012 tarih ve 28184 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren Tebligat Kanunu'nun Uygulanmasına Dair Yönetmelik hükümlerine uygun olarak tebliği ile temyiz süresinin beklenmesi, hükmün temyiz edilmesi halinde temyiz dilekçesinin eklenmesi,
+İçin dosyanın yerel mahkemesine geri çevrilmesi gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, dosyanın yerel mahkemesine GERİ ÇEVRİLMESİNE, 13.10.2014 tarihinde oybirliğiyle karar verildi.
