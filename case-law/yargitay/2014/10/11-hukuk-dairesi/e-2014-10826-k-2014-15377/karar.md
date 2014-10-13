@@ -1,0 +1,11 @@
+11. Hukuk Dairesi 2014/10826 E. , 2014/15377 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen davada ... 5. Asliye Hukuk Mahkemesi’nce bozmaya uyularak verilen 29/04/2014 tarih ve 2014/97-2014/273 sayılı kararın Yargıtayca incelenmesi davacı vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, ... Asliye Hukuk Mahkemesi tarafından verilen 23.08.2010 tarih ve 7 O 399/08 numaralı kararın kesinleştiğini ileri sürerek, bu kararın ve masraf tespit kararının tenfizine karar verilmesini talep ve dava etmiştir
+Davalı vekili, davanın reddini istemiştir.
+Mahkemece, uyulan bozma ilamı ve tüm dosya kapsamına göre, yabancı mahkeme ilamının davalı şirkete Lahey sözleşmesi uyarınca 23/03/2011 tarihinde tebliğ edildiği, davalı şirket tarafından yabancı mahkeme nezdinde temyiz yoluna başvurulduğu, yabancı mahkeme tarafından, kararın 10/09/2010 tarihinde posta yoluyla tebliğ edildiği ve kararın kesinleştiğinden bahisle davalı şirketin temyiz itirazının reddedildiği, bu karara karşı davalı şirket tarafından ... Yüksek Eyalet Mahkemesi nezdinde yapılan temyiz başvurusunun da süre yönünden reddedildiği, Türkiye ile ... arasında 28.4.1972 tarihinde yürürlüğe giren 1965 tarihli Adli Yardımlaşmaya İlişkin Lahey Sözleşmesi hükümleri gereğince tebligatların diplomatik yolla yapılacağının kararlaştırıldığı, bu yolla tebliğ edilmeyen bir yabancı mahkeme ilamının kesinleşmesinin mümkün olmadığı gerekçesiyle, davanın reddine karar verilmiştir.
+Kararı, davacı vekili temyiz etmiştir.
+Dosyadaki yazılara, mahkemece uyulan bozma kararı gereğince hüküm verilmiş olmasına ve delillerin takdirinde bir isabetsizlik bulunmamasına göre, davacı vekilinin bütün temyiz itirazları yerinde değildir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacı vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, temyiz harcı peşin alındığından başkaca harç alınmasına mahal olmadığına, 13.10.2014 tarihinde oybirliğiyle karar verildi.
