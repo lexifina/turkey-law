@@ -1,0 +1,14 @@
+18. Hukuk Dairesi 2014/3385 E. , 2014/14010 K.
+
+"İçtihat Metni"MAHKEMESİ : Milas 2. Asliye Hukuk Mahkemesi
+TARİHİ : 24/06/2013
+NUMARASI : 2010/780-2013/643
+
+Dava dilekçesinde, vakfın sona ermesi istenilmiştir. Mahkemece davanın kabulüne karar verilmiş, hüküm taraf vekillerince temyiz edilmiştir.
+Y A R G I T A Y K A R A R I
+Temyiz istemlerinin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+Dosyadaki yazılara, kararın dayandığı kanıtlarla yasal gerektirici nedenlere ve özellikle kanıtların takdirinde bir isabetsizlik görülmemesine göre sair temyiz itirazları yerinde değildir.
+Ancak;
+4721 sayılı Türk Medeni Yasası’nın 52. maddesinde; sona eren tüzel kişinin kişiliği, ehliyeti tasfiye amacıyla sınırlı olmak üzere tasfiye sırasında da devam edeceği, 5737 sayılı Vakıflar Yasasının 27. ve Türk Medeni Kanunu Hükümlerine Göre Kurulan Vakıfların Tescil ve İlanı Hakkında Tüzük'ün 7. maddelerinde; sona eren yeni vakıfların borçlarının tasfiyesinden arta kalan mal ve haklar; vakıf senedinde yazılı hükümlere göre, senetlerinde özel bir hüküm bulunmayanlarda ise Genel Müdürlüğün (Vakıflar Genel Müdürlüğü) görüşü alınarak mahkeme kararıyla benzer amaçlı bir vakfa intikal edeceği, 27.09.2008 tarihli Resmi Gazete'de yayımlanan Vakıflar Yönetmeliğinin 19. maddesinde ise; amacının gerçekleşmesi imkânsız hale gelen ve değiştirilmesinde de olanak bulunmadığı takdirde, vakfın kendiliğinden sona ereceği, vakfın yönetim organı veya Genel Müdürlük, vakfın amacının gerçekleşmesinin imkânsız hale geldiği kanısına varırsa dilekçe ile mahkemeye başvurarak durumun mahkeme siciline tescilini isteyeceği, mahkemenin, gereğine göre Genel Müdürlüğün veya vakfın yönetim organının yazılı düşüncesini alarak vakfın dağılması ve tasfiye kurulu oluşumu istemini karara bağlayıp dağılma kararını sicile tescil edeceği, sona eren vakfın kişiliğinin, ehliyeti tasfiye amacıyla sınırlı olmak üzere tasfiye sırasında da devam edeceği hüküm altına alınmıştır.
+Mahkemece, mevzuatın yukarıda belirtilen emredici düzenlemeleri dikkate alınarak vakfın sona ermesi (dağılması) halinde arta kalan mal ve hakların devredileceği yerin (vakfın), vakıf senedinin 22. maddesi gereğince belirlenmesi, bu mümkün olmazsa Vakıflar Genel Müdürlüğü aracılığıyla somut olarak tespit edilerek uygulamada duraksamaya sebebiyet vermemek için gerektiğinde bir tasfiye kurulunun da oluşturulmasından sonra vakfın sona ermesine karar verilmesi gerekirken malvarlığının devri konusunda uygulamada çelişki oluşturabilicek şekilde bir vakıf ismi gösterilmeden davanın kabulü yolunda hüküm kurulmuş olması doğru görülmemiştir.
+Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA, temyiz peşin harçlarının istek halinde temyiz edenlere iadesine, 13.10.2014 gününde oybirliğiyle karar verildi.
