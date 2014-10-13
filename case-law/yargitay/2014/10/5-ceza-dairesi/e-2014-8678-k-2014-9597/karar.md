@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2014/8678 E. , 2014/9597 K.
+
+"İçtihat Metni"Silahlı terör örgütüne üye olmak, terör örgütü propagandası yapmak ve patlayıcı madde kullanarak mala zarar vermek suçlarından sanık.... ve suç ortaklarının yapılan yargılanmaları sırasında;... 3. Asliye Ceza Mahkemesiyle... 1. Çocuk Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve... 1. Çocuk Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen... 3. Asliye Ceza Mahkemesinin 28/02/2014 gün ve 2014/59 E. 2014/50 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 13/10/2014 tarihinde oybirliğiyle karar verildi.
