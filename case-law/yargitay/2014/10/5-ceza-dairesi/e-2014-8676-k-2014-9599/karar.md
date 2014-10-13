@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2014/8676 E. , 2014/9599 K.
+
+"İçtihat Metni"Resmi belgede sahtecilik ve nitelikli dolandırıcılık suçlarından sanık ...'nun yapılan yargılanması sırasında;... 21. Asliye Ceza Mahkemesiyle... 10. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve... 21. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen... 10. Ağır Ceza Mahkemesinin 18/11/2013 gün ve 2013/405 E. 2013/328 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 13/10/2014 tarihinde oybirliğiyle karar verildi.
