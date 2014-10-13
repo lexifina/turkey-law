@@ -1,0 +1,12 @@
+11. Ceza Dairesi 2012/30225 E. , 2014/16383 K.
+
+"İçtihat Metni"Tebliğname No : 11 - 2010/177093
+MAHKEMESİ : Antalya 9. Asliye Ceza Mahkemesi
+TARİHİ : 19/10/2009
+NUMARASI : 2008/1129 (E) ve 2009/963 (K)
+SUÇ : Suç eşyasının satın alınması veya kabul edilmesi, resmi belgede sahtecilik
+
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma sonuçlarına uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre sanık müdafiinin yerinde görülmeyen sair temyiz itirazlarının reddine, ancak;
+Sanık hakkında, hükmün açıklanmasının geri bırakılmasına yer olmadığına karar verilirken, 5271 sayılı CMK’nun 231. maddesinde sayılan nesnel (objektif) ve öznel koşulların değerlendirilip buna ilişkin gerekçelerin gösterilmesi gerektiği, sanığın adli sicil kaydına göre kasıtlı suçtan sabıkasının bulunmadığı, dolayısıyla hükmün açıklanmasının geri bırakılmasına karar verilmesi için aranan 5271 sayılı CMK’nun 231/6-a maddesinde gösterilen, “kasıtlı suçtan mahkum olmama” nesnel (objektif) koşulunun bulunduğu, aynı Yasanın 231/6-c maddesinde gösterilen ve hükmün açıklanmasının geri bırakılmasına ilişkin nesnel (objektif) koşullardan bir diğeri olan suçun işlenmesi ile mağdurun veya kamunun uğradığı zararın aynen iade, suçtan önceki hale getirme veya tazmin suretiyle tamamen giderilmesinde esas alınacak zararın, kanaat gerici basit bir araştırmayla belirlenecek maddi zarar olduğu, manevi zararın bu kapsama dahil edilmemesi gerektiği, somut olayda sanığa yüklenen suçlardan dolayı doğrudan herhangi bir zarar doğmadığı, olumlu kişilik özellikleri nedeniyle takdiri indirim hükümlerinin uygulandığı ve suç eşyasının satın alınması suçuna ilişkin cezasının adli para cezasına çevrildiği, resmi belgede sahtecilik suçuna ilişkin cezasının ise ertelendiği de gözetilerek, sanık hakkında 5271 sayılı CMK’nun 231. maddesinin 6. fıkrasının (b) bendinde belirtilen, “sanığın kişilik özellikleri ile duruşmadaki tutum ve davranışları” göz önünde bulundurularak sonucuna göre sanığın hukuki durumunun belirlenmesi gerekirken, “mağdurun zararının karşılanmaması” biçimindeki yasal ve yeterli olmayan gerekçe ile sanık hakkında hükmün açıklanmasının geri bırakılmasına yer olmadığına karar verilmesi,
+
+Yasaya aykırı, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 13.10.2014 gününde oybirliği ile karar verildi.
