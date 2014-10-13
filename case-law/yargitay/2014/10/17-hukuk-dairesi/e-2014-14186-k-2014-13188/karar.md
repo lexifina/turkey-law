@@ -1,0 +1,13 @@
+17. Hukuk Dairesi 2014/14186 E. , 2014/13188 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+DAVALILAR : 1-...
+2-...
+3-...
+4-...
+
+-K A R A R-
+
+Dosya içeriğine göre dava, kira sözleşmesiyle kiraya verilen davacıya ait aracın trafik kazasında hasarlanması nedenine dayalı tazminat istemine ilişkin olup, uyuşmazlık kira sözleşmesinden kaynaklandığından Başkanlar Kurulu Kararı ve ... Yasasının 14. maddesine göre temyiz inceleme görevi ... ... 6.Hukuk Dairesine aittir.
+Bu nedenlerle, dosyanın anılan Daire Başkanlığına GÖNDERİLMESİNE, 13.10.2014 tarihinde oybirliğiyle karar verildi.
