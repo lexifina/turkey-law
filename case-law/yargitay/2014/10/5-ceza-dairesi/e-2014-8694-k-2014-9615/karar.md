@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2014/8694 E. , 2014/9615 K.
+
+"İçtihat Metni"Silahla tehdit, mala zarar verme, 6136 sayılı Yasaya aykırılık ve korku, kaygı veya panik yaratabilecek tarzda silahla ateş etme suçlarından sanık ...'in yapılan yargılanması sırasında;... 11. Asliye Ceza Mahkemesiyle... 3. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine, CMK'nın 225. maddesi hükmüne ve... 3. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen... 11. Asliye Ceza Mahkemesinin 18/02/2014 gün ve 2013/402 E. 2014/118 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 13/10/2014 tarihinde oybirliğiyle karar verildi.
