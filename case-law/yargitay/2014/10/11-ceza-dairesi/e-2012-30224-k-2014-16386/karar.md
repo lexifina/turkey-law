@@ -1,0 +1,11 @@
+11. Ceza Dairesi 2012/30224 E. , 2014/16386 K.
+
+"İçtihat Metni"Tebliğname No : 11 - 2010/176232
+MAHKEMESİ : Seferihisar Asliye Ceza Mahkemesi
+TARİHİ : 10/02/2010
+NUMARASI : 2009/510 (E) ve 2010/72 (K)
+SUÇ : Resmi belgede sahtecilik
+
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma sonuçlarına uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre sanığın yerinde görülmeyen sair temyiz itirazlarının reddine, ancak;
+Sanık hakkında, hükmün açıklanmasının geri bırakılmasına yer olmadığına karar verilirken, 5271 sayılı CMK’nun 231. maddesinde sayılan nesnel (objektif) ve öznel koşulların değerlendirilip buna ilişkin gerekçelerin gösterilmesi gerektiği, sanığın adli sicil kaydına göre sabıkasız olduğu, dolayısıyla hükmün açıklanmasının geri bırakılmasına karar verilmesi için aranan 5271 sayılı CMK’nun 231/6-a maddesinde gösterilen, “kasıtlı suçtan mahkum olmama” nesnel (objektif) koşulunun bulunduğu, aynı Yasanın 231/6-c maddesinde gösterilen ve hükmün açıklanmasının geri bırakılmasına ilişkin nesnel (objektif) koşullardan bir diğeri olan suçun işlenmesi ile mağdurun veya kamunun uğradığı zararın aynen iade, suçtan önceki hale getirme veya tazmin suretiyle tamamen giderilmesinde esas alınacak zararın, kanaat gerici basit bir araştırmayla belirlenecek maddi zarar olduğu, manevi zararın bu kapsama dahil edilmemesi gerektiği, somut olayda sanığa yüklenen suçtan dolayı doğrudan herhangi bir zarar doğmadığı ve fiilden sonraki tutum ve davranışları, geçmişi nedeniyle takdiri indirim hükümlerinin uygulandığı, bir daha suç işlemeyeceği konusunda kanaat oluşması sebebiyle cezasının ertelendiği de gözetilerek, sanık hakkında 5271 sayılı CMK’nun 231. maddesinin 6. fıkrasının (b) bendinde belirtilen, “sanığın kişilik özellikleri” göz önünde bulundurularak sonucuna göre hukuki durumunun belirlenmesi gerekirken, “sanığın kamunun zararını karşılamadığı” biçimindeki yasal ve yeterli olmayan gerekçe ile hakkında hükmün açıklanmasının geri bırakılmasına yer olmadığına karar verilmesi,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 13.10.2014 gününde oybirliği ile karar verildi.
