@@ -1,0 +1,16 @@
+13. Hukuk Dairesi 2014/5401 E. , 2014/30849 K.
+
+"İçtihat Metni"MAHKEMESİ : Denizli 3. Asliye Hukuk Mahkemesi
+TARİHİ : 03/10/2013
+NUMARASI : 2011/455-2013/351
+
+Taraflar arasındaki itirazın iptali davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın reddine yönelik olarak verilen hükmün süresi içinde davacı avukatınca temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+
+KARAR
+
+Davacı, davacının gayrimenkul piyasasında aracılık hizmeti verdiğini, Denizli Merkez -mahallesi 184 ada 6 parsel 5 bağımsız bölüm nolu taşınmazın davacı tarafça davalıya gösterildiği, taşınmazın beğenilmesi üzerine 10.02.2011 tarihli gayrimenkul görme sözleşmesinin davalı tarafça imzalandığını, akdi ilişkiyi sonlandırmadan davalının komisyon ücretini ödememek amacıyla hileli yollarla taşınmazı eşi Ç. S.. adına satın aldığını, davacının komisyon alacağının tahsili için Denizli 3.İcra Müdürlüğünün 2011/2639 sayılı dosyasıyla başlattığı takibin davalının itirazı üzerine durduğunu, davalının itirazının haksız olduğunu, davacının yer göstermekle komisyon ücretine hak kazandığını belirterek davalının itirazının iptali ile asgari % 40 inkar tazminatına hükmedilmesini talep ve dava etmiştir.
+Davalı, sözleşmenin boş olarak davalıya imzalatıldığını, sonradan davacı tarafça doldurulduğunu, doldurulmuş hali dikkate alınsa dahi geçerli bir gayrimenkul tellallığı sözleşmesinin mevcut olmadığını, davacının tellallığa konu daireyi davalıya gezdirip göstermediğini, tellallık görevini yapmadığını, söz konusu dairenin davalının eşi tarafından başka bir gayrimenkul tellalı aracılığıyla satın alındığını savunarak davanın reddini dilemiştir.
+Mahkemece, davanın reddine karar verilmiş;hüküm,davacı tarafından temyiz edilmiştir.
+1-Dosyadaki yazılara kararın dayandığı delillerle yasaya uygun gerektirici nedenlere ve özellikle delillerin takdirinde bir isabetsizlik bulunmamasına göre davacıların sair temyiz itirazlarının reddi gerekir.
+2-Dava, taraflar arasındaki tellallık hizmet sözleşmesinden kaynaklanan ücretin tahsili istemine yöneliktir.Taraflar arasında yazılı şekilde düzenlenmiş olan gayrimenkul görme ve bilgi formu gereğince, davalıya gösterilip tanıtılacak taşınmazın satış bedeli üzerinden %2 oranında tellaliye ücretinin ödenmesinin taahhüt edildiği anlaşılmaktadır. Davalının,davacı komisyoncuyu devre dışı bırakarak taşınmazı eşi adına satın almış olması nedeniyle sözleşmede öngörülen ve dava konusu yapılan satış bedeli üzerinden sözleşme gereğince üstlendiği ücreti ödemekle yükümlü olduğunda duraksama olmamalıdır. Sözleşmede düzenlenen taşınmazın satın alınması halinde tellallık ücreti ödeneceğine ilişkin hüküm, taraflarca itiraz edilmeksizin imzalanmış olmakla ve aksi yönde yasa hükmü de bulunmamakla sözleşme serbestisi ilkesi gereğince geçerlidir ve sözleşmenin taraflarını bağlar.Bu ilkeler ışığında davacı tellalın ücrete hak kazandığı ve davalının bu ücretten sorumlu olduğu gözetilerek davacının alacağı yönünden gerektiğinde bilirkişi incelemesi yapılarak neticesine göre hüküm kurulması gerekirken yazılı gerekçe ile davanın reddine karar verilmesi usul ve yasaya aykırı olup bozma nedenidir.
+SONUÇ:Yukarıda açıklanan nedenlerle temyiz olunan hükmün davacı yararına BOZULMASINA, peşin alınan harcın istek halinde iadesine, 13.10.2014 gününde oybirliğiyle karar verildi.
