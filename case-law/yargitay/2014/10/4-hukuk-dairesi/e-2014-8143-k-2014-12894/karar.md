@@ -1,0 +1,12 @@
+4. Hukuk Dairesi 2014/8143 E. , 2014/12894 K.
+
+"İçtihat Metni"MAHKEMESİ : İstanbul 12. Asliye Ticaret Mahkemesi
+TARİHİ : 10/03/2014
+NUMARASI : 2014/83-2014/57
+
+Davacı T.. A.. vekili Avukat M...S.. tarafından, davalı S.. N.. aleyhine 07/03/2014 gününde verilen dilekçe ile maddi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; mahkemenin görevsizliğine dair verilen 10/03/2014 günlü kararın Yargıtay’ca incelenmesi davacı vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dava, haksız eylemden kaynaklanan maddi zararın ödetilmesi istemine ilişkindir. Mahkemece, Asliye Hukuk Mahkemesinin görevli olduğundan bahisle görevsizlik kararı verilmiş; hüküm, davacı tarafından temyiz edilmiştir.
+Dosya kapsamından; davanın, 6335 sayılı Yasa ile değişik 6102 sayılı TTK'nun 5. maddesi hükmünün yürürlüğe girdiği 01/07/2012 tarihinden sonra Asliye Ticaret Mahkemesinde açıldığı anlaşılmaktadır. Anılan yasa hükmüne göre; “Asliye Ticaret Mahkemesi ile Asliye Hukuk Mahkemesi ve diğer Hukuk Mahkemeleri arasındaki ilişki görev ilişkisi olup, bu durumda göreve ilişkin usul hükümleri uygulanır.” Nitekim mahkemece de davanın ticari dava niteliğinde olmadığı kabul edilerek anılan yasa hükmü uyarınca görevsizlik kararı verilmiştir.
+6102 sayılı TTK'nun 4. maddesine göre, bir davanın ticari dava olabilmesi için uyuşmazlığın her iki tarafının da tacir olması ve ticari işletmeleriyle ilgili hususlardan doğmuş bulunması veya anılan yasa maddesinde sayılan mutlak ticari davalardan olması gerekli ve yeterlidir. Bu tür ticari davalara ise, ayrı Asliye Ticaret Mahkemesi olan yerlerde, o yerdeki Asliye Ticaret Mahkemesinde bakılır. (TTK m.5/2) Eldeki dosyada ise, taraflar tacir olup, davalı tarafından yapılan inşaat hafriyat çalışması esnasında davacıya ait kabloya zarar vermesi şeklinde gerçekleşen olay, her iki tarafın ticari işletmeleriyle ilgilidir.
+Şu halde, haksız fiilden kaynaklanan eldeki ticari davada, Asliye Ticaret Mahkemesinin görevli olduğu gözetilip yargılamaya devam edilmesi gerekirken, anılan yasal mevzuata aykırı olacak şekilde görevsizlik kararı verilmesi doğru olmamış, kararın bu nedenle bozulması gerekmiştir.
+SONUÇ: Temyiz olunan kararın yukarıda gösterilen nedenle BOZULMASINA ve peşin alınan harcın istek halinde geri verilmesine 13/10/2014 gününde oybirliğiyle karar verildi.
