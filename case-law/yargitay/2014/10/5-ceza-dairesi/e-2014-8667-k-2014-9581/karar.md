@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2014/8667 E. , 2014/9581 K.
+
+"İçtihat Metni"6831 sayılı Yasanın 91/1. maddesine aykırılık ve genel güvenliğin taksirle tehlikeye sokulması suçlarından sanık ...'ın yapılan yargılanması sırasında;... 2. Ağır Ceza Mahkemesiyle... Sulh Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve... 2. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen... Sulh Ceza Mahkemesinin 17/01/2014 gün ve 2014/14 E. 2014/2 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 13/10/2014 tarihinde oybirliğiyle karar verildi.
