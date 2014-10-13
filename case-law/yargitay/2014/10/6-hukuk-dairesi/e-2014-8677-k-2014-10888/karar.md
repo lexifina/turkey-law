@@ -1,0 +1,10 @@
+6. Hukuk Dairesi 2014/8677 E. , 2014/10888 K.
+
+"İçtihat Metni"MAHKEMESİ : KDZ.Ereğli 1. İcra Hukuk Mahkemesi
+TARİHİ : 29/05/2014
+NUMARASI : 2014/32-2014/192
+
+İcra mahkemesince verilmiş bulunan yukarıda tarih ve numarası yazılı karar, davalı tarafından süresi içinde temyiz edilmiş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Davacı alacaklı kira alacağının tahsili için tahliye talepli başlattığı icra takibine itiraz edilmesi üzerine icra mahkemesinden temerrüt nedeniyle kiralananın tahliyesini istemiştir. Mahkemece itirazın kaldırılmasına ve kiralanın tahliyesine karar verilmiş, karar davalı tarafından temyiz edilmiştir.
+Takibe dayanak yapılan ve hükme esas alınan 14.01.2013 başlangıç tarihli ve bir yıl süreli kira sözleşmesi konusunda taraflar arasında bir uyuşmazlık bulunmamaktadır.Davacı alacaklı bu kira sözleşmesine dayanarak 02.12.2013 tarihinde tahliye talepli başlattığı icra takibi ile ödenmeyen 2013 Mart-Ekim aylar arası kira bedeli faiziyle birlikte toplam 4.811,98 TL'nin tahsilini istemiştir.Ödeme emri davalıya 17.12.2013 tarihinde tebliği üzerine davalı süresinde borca ve ferilerine itiraz etmiştir.Davacı 04.02.2014 tarihli dilekçesi ile Temerrüt nedeniyle tahliye isteminde bulunmuş itirazın kaldırılmasını istememiştir. Davacı yargılamada dava dilekçesini tekrar ettiğini beyan etmiştir.HMK 26 maddesine göre hakim tarafların talep sonuçları ile bağlıdır.Ondan fazlasına veya başka bir şeye karar veremez.Duruma göre talep sonucundan daha azına karar verebilir hükmüne yer verilmiştir.Somut olayda itirazın kaldırılmasına ilişkin bir talep olmadığı dikkate alınarak karar verilmesi gerekirken yazılı şekilde karar verilmesi doğru olmadığından hükmün bozulması gerekmiştir.
+SONUÇ:Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulü ile 6100 sayılı HMK.ya 6217 Sayılı Kanunla eklenen geçici 3.madde hükmü gözetilerek HUMK.nın 428 ve İİK.nın 366.maddesi uyarınca kararın BOZULMASINA, istek halinde peşin alınan temyiz harcının temyiz edene iadesine, 13.10.2014 tarihinde oybirliğiyle karar verildi.
