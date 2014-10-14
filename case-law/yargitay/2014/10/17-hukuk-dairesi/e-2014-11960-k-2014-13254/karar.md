@@ -1,0 +1,15 @@
+17. Hukuk Dairesi 2014/11960 E. , 2014/13254 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+DAVALILAR : 1-...
+2-...
+3-... ... A.Ş.
+
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın görevsizlik nedeniyle usulden reddine dair verilen hükmün süresi içinde davacı vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+-K A R A R-
+Davacı vekili, davalıların sürücüsü, işleteni ve zorunlu mali sorumluluk sigortacısı olduğu aracın davacı sigortalısı yaya ... ’e çarpması sonucu yaralandığını, davacının sigortalısının tedavi giderlerini ödediğini belirterek 105.420,48 Euro tazminatın davalılardan tahsiline karar verilmesini talep etmiştir.
+Mahkemece davacının davasını araç işleteni, sürücüsü ve zorunlu mali sorumluluk sigortasına yönelttiğini, davanın ... poliçesine dayalı olarak açıldığı 6102 sayılı TTK’nın 4/1-a maddesi gereğince görevli mahkemenin Asliye Ticaret Mahkemesi olduğu gerekçesi ile davanın görevsizlik nedeniyle usulden reddine karar verilmiş; hüküm davacı vekili tarafından temyiz edilmiştir.
+1-Dosya içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde, dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına ve Türk Ticaret Kanunun 1483 ve devamı maddelerinde “zorunlu sorumluluk sigortalar” düzenlendiği, Türk Ticaret Kanunun 4. maddesinde, bu kanundan doğan hukuk "davalarının" ticari dava sayıldığı, aynı kanunun 5. maddesinin 2. fıkrasında, bir yerde ticaret mahkemesi varsa asliye hukuk mahkemesinin vazifesi içinde bulunan ve bu kanunun 4. maddesi hükmünce ticari sayılan "davalara", ticaret mahkemesinde bakılacağı hususları düzenlenmiş olmasına göre davacı vekilinin aşağıdaki bendin kapsamı dışında kalan diğer temyiz itirazlarının reddi gerekmiştir.
+2-6100 sayılı HMK'nin 331/II. maddesi “Görevsizlik, yetkisizlik veya gönderme kararından sonra davaya bir başka mahkemede devam edilmesi hâlinde, yargılama giderlerine o mahkeme hükmeder. Görevsizlik, yetkisizlik veya gönderme kararından sonra davaya bir başka mahkemede devam edilmemiş ise talep üzerine davanın açıldığı mahkeme dosya üzerinden bu durumu tespit ile davacıyı yargılama giderlerini ödemeye mahkûm eder” hükmünü içermektedir. Buna göre mahkemece görevsizlik kararı ile yargılama giderlerinden sayılan vekalet ücretine ne hükmedilmesi doğru değil bozma nedeni ise de, bu yanılgının giderilmesi yargılamanın tekrarını gerektirir nitelikte görülmediğinden hükmün 6100 sayılı HMK’nin geçici 3/II. maddesi delaletiyle 1086 sayılı HMUK’nın 438/7 maddesi uyarınca düzeltilerek onanmasına karar vermek gerekmiştir.
+SONUÇ: Yukarıda 1 numaralı bentte açıklanan nedenlerle davacı vekilinin diğer temyiz itirazlarının reddine, 2 numaralı bentte açıklanan nedenlerle davacı vekilinin temyiz itirazlarının kabulü ile hüküm fıkrasının (5) numaralı bendinin çıkartılarak düzeltilmesine ve hükmün bu şekli ile DÜZELTİLEREK ONANMASINA, peşin alınan harcın istek halinde temyiz eden davacıya geri verilmesine 14.10.2014 gününde oybirliğiyle karar verildi.
