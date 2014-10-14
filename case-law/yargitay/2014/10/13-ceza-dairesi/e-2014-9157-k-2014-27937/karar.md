@@ -1,0 +1,11 @@
+13. Ceza Dairesi 2014/9157 E. , 2014/27937 K.
+
+"İçtihat Metni"Tebliğname No : 6 - 2013/172688
+MAHKEMESİ : Başkale 1. Asliye Ceza Mahkemesi
+TARİHİ : 25/12/2012
+NUMARASI : 2012/80 (E) ve 2012/535 (K)
+SUÇ : Hırsızlık
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Olay günü Türk Telekom'a ait direklerdeki tellerin indirilip yakılmak suretiyle çalındığı ihbarı üzerine olay yerine intikal eden kolluk görevlileri, dumanın çıktığı yere 50 metre kala bir grup insanın kendilerini görerek kayalıklara doğru kaçmaya çalıştığını ve kaçan şahıslardan olan sanığın kaçarken üzerinde bulunan kazağı attığını görünce, kayalıklara doğru giderken, sanığın kayalıkların olduğu yerden çıkıp kolluğun yanına gelerek diğer şahısların atlarına binip kaçtığını beyan ettiği, ancak kaçan şahıslardan K.K.ve F. A.'ın olay yerinden 50 metre uzaklıktaki kayalıkların arasında bulunduğu, diğer şahıslardan R. Ş. ve E. P.'ın ise, 300 metre ilerideki telefon direkleri yanından kaçarken yakalandığının olay yeri tespit tutanağı ile sabit olduğu, anılan tutanağı düzenleyen kolluk görevlilerinin tanık sıfatıyla dinlenerek tutanak içeriğinin doğru olduğunu beyan ettiklerinin anlaşılması karşısında, olay günü ihbarda bulunmak üzere geldiği belirtilen Başkale Türk Telekom Şefliği'nde görevli personelin tespit edilip sanıkla yüzleştirmesinin yapılması veya sanığın teşhise yarar fotoğraflarının gösterilmesi suretiyle telleri direklerden indirip yakanlar arasında sanık olup olmadığının sorulması, ayrıca olay yerinde yakalanan K. K., F.Acar, R. Ş. ve E. P.hakkında yürütülen bir soruşturma veya kovuşturma olup olmadığı araştırılıp varsa ilgili dosyanın aslı ya da onaylı örneğinin dosya içine alınması, böyle bir dosyanın bulunmaması durumunda anılan şahısların tanık sıfatıyla bilgi ve görgü tespitinin yapılması suretiyle sanığın hukuki durumunun değerlendirilmesi gerekirken delillerin takdirinde yanılgıya düşülerek yerinde ve yeterli olmayan gerekçe ile beraatine karar verilmesi,
+Bozmayı gerektirmiş, Türk Telekomünikasyon A.Ş. vekilinin temyiz itirazı bu itibarla yerinde görülmüş olduğundan, hükmün açıklanan nedenle tebliğnameye uygun olarak BOZULMASINA, 14.10.2014 gününde oy birliğiyle karar verildi.
