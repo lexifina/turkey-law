@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2014/9105 E. , 2014/9671 K.
+
+"İçtihat Metni"Suç işlemek amacıyla örgüt kurmak, kurulan örgüte üye olma ve uyuşturucu veya uyarıcı madde ticareti yapma suçundan sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; ... 7. Ağır Ceza Mahkemesiyle... 2. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve... 2. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 7. Ağır Ceza Mahkemesinin 21/04/2014 gün ve 2014/139 E. 2014/152 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 14/10/2014 tarihinde oybirliğiyle karar verildi.
