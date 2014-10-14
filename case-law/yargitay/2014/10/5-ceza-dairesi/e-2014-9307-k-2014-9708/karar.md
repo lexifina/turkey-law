@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2014/9307 E. , 2014/9708 K.
+
+"İçtihat Metni"Örgüte üye olmamakla birlikte örgüt adına suç işlemek ve terör örgütünün propagandasını yapmak suçlarından sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; ... Ağır Ceza Mahkemesiyle... Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve... Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... Ağır Ceza Mahkemesinin 08/04/2014 gün ve 2014/143 E. 2014/151 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 14/10/2014 tarihinde oybirliğiyle karar verildi.
