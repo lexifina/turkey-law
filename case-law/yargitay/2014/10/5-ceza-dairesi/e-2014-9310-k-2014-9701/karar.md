@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2014/9310 E. , 2014/9701 K.
+
+"İçtihat Metni"
+Suç işlemek amacıyla örgüt kurma ve uyuşturucu veya uyarıcı madde ticareti yapma veya sağlama suçları..da.. sa..ık ... ve suç ortakları..ı.. yapıla.. yargıla..maları sırası..da;...1. Ağır Ceza Mahkemesiyle ... Ağır Ceza Mahkemesi arası..daki olumsuz yetki uyuşmazlığı..ı.. giderilmesi ve yargı yeri..i.. belirle..mesi istemiyle gö..derile.. dosya Yargıtay C.Başsavcılığı..da.. tebliğ..ame ile daireye verilmekle i..cele..erek gereği düşü..üldü:
+İ..cele..e.. dosya içeriği..e, sa..ıkları.. üzeri..e atıla.. suçları.. ..iteliği..e, iddia..amede olayı.. a..latılış biçimi..e ve...1. Ağır Ceza Mahkemesi kararı..daki gerekçeye göre, yeri..de görülmeye.. ... Ağır Ceza Mahkemesi..i.. 14/04/2014 gü.. ve 2014/56 E., 2014/87 K. sayılı YETKİSİZLİK kararı..ı.. KALDIRILMASI..A, tutukla..ma tarihi, sevk maddeleri ve CMK'..ı.. 102/2. maddesi..deki süre..i.. aşılmamış olması ..azara alı..dığı..da tahliye istemleri..i.. mahalli..de değerle..dirilmesi..e, dosya..ı.. mahalli..e gö..derilmesi içi.. Yargıtay C.Başsavcılığı..a TEVDİİ..E, 14/10/2014 tarihi..de oybirliğiyle karar verildi.
