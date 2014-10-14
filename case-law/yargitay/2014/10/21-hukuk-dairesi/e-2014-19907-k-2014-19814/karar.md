@@ -1,0 +1,9 @@
+21. Hukuk Dairesi 2014/19907 E. , 2014/19814 K.
+
+"İçtihat Metni"MAHKEMESİ :İş Mahkemesi
+
+K A R A R
+Dava, 19.04.2009 tarihinde meydana gelen iş kazası sonucu % 90,00 oranında sürekli iş göremezlik nedeniyle; maddi ve manevi tazminat istemine ilişkin olup, mahkemece; Dairemizin 29.01.2013 gün ve 2012/11302Esas, 2013/1459Karar sayılı bozma ilamına uyularak yapılan yargılama sonunda, maddi tazminat isteminin kabulüne, manevi tazminat isteminin ise kısmen kabulüne karar karar verildiği,
+Bu kararın, davalılardan ... İnş ve Tic AŞ vekilince temyiz edilmesi üzerine Dairemizce yapılan inceleme sonunda 24.02.2014 gün ve 2014/1131E, 2014/2916K sayılı kararla “Davacının bozma konusu mahkeme kararını, hesap raporunda değerlendirme ve hesap hatası olduğu yönünde temyizi bulunmadığından, davalı yararına oluşan usuli kazanılmış hak gözetilerek mahkemenin 08.03.2012 tarihli hükmüne esas alınan hesap raporunda davacının karşılanmamış zararı olarak belirtilen miktarı geçmemek üzere tüm deliller tartışılarak bir karar verilmesinin usul ve yasaya aykırı olduğundan bahisle” bozulmasına karar verildiği,
+Dairemiz bozma ilamı üzerine Mahkemece önceki kararda direnildiği anlaşılmakla: 05.07.2012 gün ve 6352 sayılı Yasa ile 5521 sayılı Yasaya eklenen geçici 2.maddesi uyarınca yapılan incelemeye göre, Dairemiz bozma ilamı gerekçesindeki açıklamalar gözetildiğinde mahkemenin direnme kararı yerinde görülmediğinden talebin 10 gün içinde Yargıtay Hukuk Genel Kuruluna iletilmesi gerektiği anlaşılmıştır.
+SONUÇ: Yukarıda yazılı nedenle Yargıtay incelemesine konu olan karar eski hükümde direnmeye ilişkin olup direnme Dairemizce yerinde görülmediğinden dava dosyasının Yargıtay Hukuk Genel Kurulu’na sunulmak üzere Yargıtay Birinci Başkanlığına GÖNDERİLMESİNE, 14/10/2014.2014 gününde oybirliğiyle karar verildi.
