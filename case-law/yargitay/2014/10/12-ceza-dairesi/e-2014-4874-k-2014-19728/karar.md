@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2014/4874 E. , 2014/19728 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Dava : 466 sayılı Kanun gereğince tazminat
+Hüküm : 20.136,41 TL maddi ve 30.000 TL manevi tazminatın davalıdan alınarak davacıya verilmesine.
+
+Davacı vekilinin 27.12.2010 tarihli dilekçesi ile müvekkili davacının bir suç soruşturması nedeniyle tutuklu kaldığını, yapılan yargılama sonunda üzerine atılı suçtan beraatine hükmedildiğini belirterek 466 sayılı Kanun gereğince maddi ve manevi tazminat istemine ilişkin açılan davanın mahkemece kısmen kabulüne ilişkin hüküm, davalı vekili ve davacı vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Tazminat davasının dayanağı olan Rize Ağır Ceza Mahkemesinin, 2008/244 Esas - 2009/71 Karar sayılı ceza dava dosyasının incelenmesinde; sanığın (davacının) adam öldürme suçundan, 14.04.2005 – 23.03.2009 tarihleri arasında tutuklu kaldığı, yapılan yargılama sonunda beraatine hükmedildiği, hükmün temyiz incelemesi sonucu onanmak suretiyle 04.11.2010 tarihinde kesinleştiği, tazminat davasının 27.12.2010 tarihinde, işlem tarihi itibariyle yürürlükte bulunan 466 sayılı Kanun gereğince öngörülen süre içinde yetkili ve görevli mahkemeye açıldığı, kanunda öngörülen yasal şartların oluştuğu anlaşılmakla,
+Yapılan incelemeye, toplanan ve karar yerinde açıklanan delillere, mahkemenin kovuşturma sonucunda oluşan inanç ve takdirine, gösterilen gerekçeye ve uygulamaya göre, davalı vekilinin tüm, davacı vekilinin yerinde görülmeyen temyiz itirazlarının reddine, ancak;
+Davacı yararına hükmedilen toplam tazminat miktarına göre karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi uyarınca nisbi vekalet ücreti yerine maktu vekalet ücretine hükmedilmesi,
+Kanuna aykırı olup, hükmün bu nedenle 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA; ancak, yeniden yargılamayı gerektirmeyen bu konuda, aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden; hükmün 3. fıkrasında yer alan “2.640,00 TL” ibaresinin hükümden çıkartılarak yerine “5.765 TL nisbi” ibaresinin eklenmesi suretiyle, sair yönleri usul ve kanuna uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 14.10.2014 tarihinde oybirliğiyle karar verildi.
