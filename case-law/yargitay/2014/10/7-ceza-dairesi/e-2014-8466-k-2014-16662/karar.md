@@ -1,0 +1,8 @@
+7. Ceza Dairesi 2014/8466 E. , 2014/16662 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 4250 sayılı Yasa'ya aykırılık
+HÜKÜM : Hükümlülük ve müsadere
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Suç tarihi olan 09.06.2004 günü itibariyle temyiz inceleme gününde 765 sayılı TCK'nun 102/4 ve 104/2.maddelerinde öngörülen dava zamanaşımı gerçekleşmiş bulunduğundan 5320 sayılı Yasa'nın 8/1.maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321.maddesi uyarınca hükmün BOZULMASINA, anılan maddeler uyarınca sanık hakkındaki kamu davasının zamanaşımı nedeniyle ORTADAN KALDIRILMASINA, dava konusu sahte içkilerin 5237 sayılı TCK'nun 54.maddesi uyarınca müsaderesine 14.10.2014 günü oybirliğiyle karar verildi.
