@@ -1,0 +1,9 @@
+4. Hukuk Dairesi 2013/18372 E. , 2014/12911 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalı ... aleyhine 06/08/2009 gününde verilen dilekçe ile maddi ve manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne dair verilen 04/09/2013 günlü kararın Yargıtay’ca incelenmesi davacı vekili tarafından istenilmekle dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Davacı vekili, hükmün temyiz edilerek Yargıtay’a gönderilmesinden sonra vermiş olduğu 06/11/2013 tarihli dilekçesiyle kararı temiz etmekten feragat ettiğini bildirmiştir.
+Kararı temyiz eden davacı vekilinin temyizden feragat etmiş bulunduğu, temyizden feragate yetkisi de olduğu anlaşıldığından temyiz dilekçesinin reddine ve peşin alınan harcın istek halinde geri verilmesine 14/10/2014 gününde oybirliğiyle karar verildi.
