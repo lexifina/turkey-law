@@ -1,0 +1,7 @@
+4. Hukuk Dairesi 2013/19138 E. , 2014/12970 K.
+
+"İçtihat Metni"....
+Davacılar ... vd. vekili Avukat ... tarafından, davalı ... aleyhine 09/05/2012 gününde verilen dilekçe ile manevi tazminat istenmesi üzerine yapılan yargılama sonunda; Mahkemece davacı ... yönünden açılan davanın kısmen kabulüne, davacı ... yönünden açılan davanın reddine dair verilen 11/04/2013 günlü kararın Yargıtay’da duruşmalı olarak incelenmesi davacı ... vekili, duruşmasız olarak incelenmesi de davalı vekili tarafından süresi içinde istenilmekle, daha önceden belirlenen 14/10/2014 duruşma günü için yapılan tebligat üzerine temyiz eden davacılar vekili .. ile karşı taraftan davalı vekil....geldiler. Açık duruşmaya başlandı. Süresinde olduğu anlaşılan temyiz dilekçelerinin kabulüne karar verildikten ve hazır bulunanların sözlü açıklamaları dinlendikten sonra taraflara duruşmanın bittiği bildirildi. Dosyanın görüşülmesine geçildi. Tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği düşünüldü.
+Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre tarafların yerinde bulunmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA ve davalı yararına takdir olunan 1.100,00 TL duruşma avukatlık ücreti ile aşağıda yazılı onama harcının 25,20 TL'sinin davacıya, 410,00 TL'sinin de davalıya yükletilmesine, peşin alınan harçların bundan mahsubuna 14/10/2014 gününde oybirliğiyle karar verildi.
+
+....
