@@ -1,0 +1,15 @@
+23. Hukuk Dairesi 2014/576 E. , 2014/6259 K.
+
+"İçtihat Metni"MAHKEMESİ : Seferihisar Sulh Hukuk Mahkemesi
+TARİHİ : 04/04/2013
+NUMARASI : 2012/393-2013/103
+
+Taraflar arasında görülen itirazın iptali davası sonucunda verilen hükmün bozulmasına ilişkin Dairemizin 24.09.2014 gün ve 5001 Esas, 5715 Karar sayılı ilamının karar düzeltme yoluyla incelenmesi davacı vekilince istenilmekle, dosya incelendi, gereği görüşüldü.
+-KARAR-
+Adalet Bakanlığı Bilgi İşlem Dairesi Başkanlığı'nın 30.12.2013 tarih 9919 sayılı, Yargıtay 1. Başkanlığı'nın 14.01.2014 gün, 80803665/2013/51/674 sayılı yazıları ile temyiz incelemesi için dosyaların fiziki olarak gönderilmeyeceği, dosyadaki tüm belgelerin yerel mahkemece taranarak sisteme aktarılacağı ve bu şekilde dosyanın elektronik ortamda Yargıtay'a gönderileceği, karar düzeltme incelemesinin de elektronik ortamda yapılması gerektiği bildirilmiştir.
+Elektronik ortamda Dairemize gönderilen karar düzeltmeye konu edilen yukarıda esas nosu yazılı dava dosyasının UYAP ortamında yapılan karar düzeltme incelemesinde;
+Dava dosyası içeriğinde yer alan tüm bilgi ve belgelerin elektronik ortama aktarılmadığı anlaşılmıştır.
+Sağlıklı bir temyiz incelemesi yapılabilmesi dosyada bulunan tüm belgelerin mahkemece UYAP'ta taranması ve UYAP ekranına aktarılması suretiyle mümkündür. Temyize konu dosyada bulunan bir kısım evrakın elektronik ortamda bulunmaması ve türüne uygun, okunaklı şekilde taranmaması halinde karar düzeltme incelemesinin yapılması olanaklı değildir.
+İncelenmesi gereken bir kısım evrakın, elektronik ortamdan gönderilen dosya içerisinde bulunmadığı, bir kısmının ise okunamadığı anlaşılmaktadır. (karar düzeltme dilekçesinin 4. sayfasında yer alan ek 8 olarak belirtilen karar)
+Bu nedenlerle, mahkemece dava dosyasının yapılacak dizi pusulasına göre eksiksiz ve okunaklı bir şekilde fiziki olarak gönderilmesi için yerel mahkemesine geri çevrilmesi gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenle, elektronik ortamda gönderilen dava dosyasının yerel mahkemesine GERİ ÇEVRİLMESİNE, 14.10.2014 tarihinde oybirliğiyle karar verildi.
