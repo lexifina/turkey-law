@@ -1,0 +1,14 @@
+12. Ceza Dairesi 2014/4840 E. , 2014/19762 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Dava : Koruma tedbirleri nedeniyle tazminat
+Hüküm : 646,78 TL maddi ve 5.000 TL manevi tazminatın davalıdan alınarak davacıya verilmesi
+
+Davacının 18.04.2008 tarihli dilekçesi ile bir suç soruşturması nedeniyle tutuklu kaldığını, yapılan yargılama sonunda üzerine atılı suçtan beraatine hükmedildiğini belirterek CMK’nın 141. ve devamı maddeleri gereğince maddi ve manevi tazminat istemine ilişkin açılan davanın mahkemece kısmen kabulüne ilişkin hüküm, davalı vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Tazminat davasının dayanağı olan Bağcılar 4. Asliye Ceza Mahkemesinin, 2005/103 Esas - 2005/639 Karar sayılı ceza dava dosyasının incelenmesinde; sanığın (davacının) karşılıksız çek keşide etmek suçundan, 27.04.2006 – 17.06.2006 tarihleri arasında tutuklu kaldığı, yapılan yargılama sonunda beraatine hükmedildiği, hükmün temyiz edilmeksizin 13.09.2007 tarihinde kesinleştiği, tazminat davasının 18.04.2008 tarihinde, CMK’nın 142/1. maddesinde öngörülen süre içinde yetkili ve görevli mahkemeye açıldığı, kanunda öngörülen yasal şartların oluştuğu anlaşılmış, dosya kapsamına göre, Denizli ilinde kapıcı olarak çalışan davacı hakkında kimliğinin kaybolmasından itibaren karşılıksız çek keşide etmek suçu nedeniyle büyük çoğunluğu İstanbul’da olmak üzere bir çok kamu davası açıldığı, hiçbir dahli olmadığı bir eylem nedeniyle haksız ceza infaz işlemine maruz kalması nedeni ile yaşadığı manevi çöküntü, çektiği hasret ve üzüntü, cezaevi koşulları nedeniyle duyduğu acı da gözetilerek manevi tazminatın davacının sosyal ve ekonomik durumu, üzerine atılı suçun vasıf, mahiyet ve niteliği, tutuklanmasına neden olan olayın cereyan tarzı, tutuklu kaldığı süre, tazminat davasının kesinleştiği tarihe kadar davacının elde edeceği parasal değer ve benzeri hususlar da gözetilmek suretiyle, hakkaniyet ölçüsünü aşmayacak bir şekilde, hak ve nasafet kurallarına uygun makul bir miktar olarak tayin ve tespit edildiğinden, tebliğnamede yer alan bozma düşüncesine iştirak edilmemiştir.
+Yapılan incelemeye, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, davalı vekilinin tüm temyiz itirazlarının reddiyle, hükmün kısmen isteme aykırı olarak ONANMASINA, 14.10.2014 tarihinde oy çokluğuyla karar verildi.
+
+MUHALEFET ŞERHİ
+
+Davacı lehine hükmedilen manevi tazminat miktarı fazla olduğundan çoğunluk görüşüne katılmıyoruz. Şöyle ki;
+51 gün tutuklu kalan davacı lehinee 5000 TL manevi tazminata hükmedilmiş, inceleme tarihi itibariyle faiziyle birlikte 7500 TL olmakta ve aylık 4410 TL'ye tekabül etmektedir. Dairemizin genel uygulaması manevi tazminatın aylık 1000-1500 TL olması yönünde olduğundan, kararın bozulması görüşündeyiz.
