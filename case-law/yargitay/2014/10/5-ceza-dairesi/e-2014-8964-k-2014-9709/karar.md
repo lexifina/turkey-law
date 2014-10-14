@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2014/8964 E. , 2014/9709 K.
+
+"İçtihat Metni"Suçtan kaynaklanan malvarlığı değerlerini aklama suçundan sanıklar ... ve ...'in yapılan yargılanmaları sırasında; ... 9. Ağır Ceza Mahkemesiyle... 16. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve... 16. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 9. Ağır Ceza Mahkemesinin 16/05/2014 gün ve 2014/34 E. 2014/9 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 14/10/2014 tarihinde oybirliğiyle karar verildi.
