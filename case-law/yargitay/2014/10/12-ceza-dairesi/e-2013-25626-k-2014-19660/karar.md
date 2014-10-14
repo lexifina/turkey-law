@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2013/25626 E. , 2014/19660 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç :Taksirle öldürme
+Hüküm :Sanıklar hakkında TCK'nın 85/1, 62/1, 50/1-a, 52, 52/4. maddeleri gereğince mahkumiyet
+
+Taksirle öldürme suçundan sanıkların mahkûmiyetlerine ilişkin hükümler, sanıklar müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanıklar müdafiinin, sair temyiz itirazlarının reddine, ancak;
+Sanıklar hakkında tayin edilen uzun süreli hapis cezalarının adli para cezasına çevrilmesi sırasında uygulanan kanun maddesinin eksik gösterilmesi, tam gün sayısının ve bir gün karşılığı olarak takdir edilen miktarın belirlenmesi sırasında uygulanan kanun maddesinin gösterilmemesi suretiyle CMK'nın 232/6. ve TCK'nın 52/2-3. maddelerine aykırı davranılması,
+Kanuna aykırı olup, hükmün bu nedenle 5320 sayılı Kanun'un 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA; ancak, yeniden yargılamayı gerektirmeyen bu konuda, aynı Kanun'un 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden; hükmün adli para cezasına çevirme konulu A-4 ve B-4. bentlerinin karardan çıkartılarak yerine “Sanığa verilen ceza miktarı ve sanığın geçmişteki hali göz önüne alınarak TCK'nın 50/4. maddesi delaletiyle TCK’nın 50/1-a maddesi gereğince hürriyeti bağlayıcı cezanın adli para cezasına çevrilmesine, para cezasının belirlenmesine esas tam gün sayısının 760 tam gün olarak belirlenmesine; TCK'nın 52/2. maddesi gereğince bir gün karşılığı adli para cezasının takdiren 20 TL hesabıyla 15.200.- TL ADLİ PARA CEZASI İLE CEZALANDIRILMASINA,” ilişkin bendin yazılması suretiyle, sair yönleri usul ve kanuna uygun bulunan hükmün isteme uygun olarak DÜZELTİLEREK ONANMASINA, 14/10/2014 tarihinde oybirliğiyle karar verildi.
