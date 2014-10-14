@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2014/8929 E. , 2014/9715 K.
+
+"İçtihat Metni"Güveni kötüye kullanma ve resmi belgede sahtecilik suçlarından sanık ...'un yapılan yargılanması sırasında; ...3. Asliye Ceza Mahkemesiyle ...1. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve ...3. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ...1. Ağır Ceza Mahkemesinin 08/04/2014 gün ve 2014/85 E. 2014/90 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 14/10/2014 tarihinde oybirliğiyle karar verildi.
