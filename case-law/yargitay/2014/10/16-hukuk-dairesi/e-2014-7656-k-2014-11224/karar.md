@@ -1,0 +1,9 @@
+16. Hukuk Dairesi 2014/7656 E. , 2014/11224 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca duruşmalı olarak incelenmesi istenilmekle; duruşma için belli edilen gün ve saatte temyiz eden ..... ile aleyhine temyiz istenilen Hazine vekili Av. .... ile ... vekili Av. .... geldiler. Gelenlerin yüzlerine karşı duruşmaya başlandı. Tarafların sözlü açıklamaları dinlendikten sonra duruşmanın bittiği bildirildi. Süresi içinde inceleme raporu ve dosyadaki belgeler okundu. GEREĞİ GÖRÜŞÜLDÜ:
+Kullanım kadastrosu sırasında ..... Köyü çalışma alanında bulunan 102 ada 8 parsel sayılı 6.520 metrekare yüzölçümündeki taşınmaz, kadastro tutanağının beyanlar hanesine, 6831 sayılı Yasa'nın 2/B maddesi uyarınca orman sınırları dışına çıkarıldığı ve İsa oğlu ...'nin fiili kullanımında bulunduğu şerhi yazılarak tarla niteliği ile davalı Hazine adına tespit ve tescil edilmiştir. Davacı ..., çekişmeli taşınmazın müşterek muristen kalmadığını öne sürerek kazandırıcı zamanaşımı zilyetliğine dayanarak müşterek muris ... adına olan zilyetlik şerhinin iptali ve kendi lehine kullanıcı şerhi verilmesi istemi ile dava açmıştır. Mahkemece yapılan yargılama sonunda davanın reddine karar verilmiş; hüküm, davacı ... vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, Yargıtay duruşması için belirlenen 1.100.00 TL vekalet ücretinin davacıdan alınarak duruşmada kendisini vekil ile temsil ettiren davalı tarafa verilmesine, temyiz karar harcı peşin yatırıldığından harç alınmasına yer olmadığına, 14.10.2014 gününde oybirliğiyle karar verildi.
