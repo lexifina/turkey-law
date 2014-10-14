@@ -1,0 +1,6 @@
+3. Hukuk Dairesi 2014/17649 E. , 2014/13516 K.
+
+"İçtihat Metni"MAHKEMESİ :SULH HUKUK MAHKEMESİ
+
+Dava, trafik kazasından kaynaklanan tazminat istemine ilişkindir.
+Davanın bu niteliğine göre inceleme görevi Yargıtay 17.Hukuk Dairesinindir. Bu itibarla dosyanın gerekli inceleme yapılmak üzere Yüksek 17.Hukuk Dairesine gönderilmesine, 14.10.2014 tarihinde oybirliğiyle karar verildi.
