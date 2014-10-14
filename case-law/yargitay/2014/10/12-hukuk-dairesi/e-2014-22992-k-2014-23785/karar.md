@@ -1,0 +1,11 @@
+12. Hukuk Dairesi 2014/22992 E. , 2014/23785 K.
+
+"İçtihat Metni"MAHKEMESİ : Samsun 3. İcra Hukuk Mahkemesi
+TARİHİ : 19/02/2014
+NUMARASI : 2014/5-2014/111
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının onanmasını mutazammın 14.04.2014 tarih ve 2014/8489-10836 Karar sayılı daire ilamının müddeti içinde tashihen tetkiki borçlu tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ...tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Alacaklı tarafından bonoya dayalı olarak kambiyo senetlerine mahsus haciz yolu ile icra takibine başlandığı, örnek 10 numaralı ödeme emrinin borçlu S.Y. 07.11.2013 tarihinde tebliğ edildiği, adı geçen borçlunun ise İ.İ.K.nun 168/5. maddesinde öngörülen yasal beş günlük süreden sonra 03.01.2014 tarihinde mahkemeye başvurarak senet bedelini 08.11.2013 tarihinde ödediğini belirterek takibin iptalini istediği görülmektedir.
+Borçlu takibin kesinleşmesinden önceki döneme ait belge sunarak borcu ödediği iddiasında bulunmuş olmakla; başvuru bu hali ile İİK.nun 169/a maddesine dayalı takipten önceki döneme ilişkin borca itirazdır. İİK.nun 168/5. maddesine göre borcun itfa itirazı, ödeme emrinin tebliğinden itibaren 5 gün içinde icra mahkemesine yapılmalıdır.
+O halde mahkemece dayanak belge ve ödeme iddiası takibin kesinleşmesinden önceki döneme ilişkin olduğundan İİK'nun 169/a maddesine göre itfa itirazı yasal süreden sonra olması nedeniyle istemin süre aşımından reddi gerekirken işin esası incelenerek istemin reddi kararı isabetsiz olup mahkeme kararının bu nedenle bozulması gerekir ise de anılan yanlışlığın giderilmesi yeniden yargılama yapılmasını zorunlu kılmadığından sonucu doğru kararın bu gerekçe ile onanması yoluna gidilmesi gerekirken Dairemizce İİK'nun 71. maddesine göre borcun ödendiğinin ispat edilemediği gerekçesiyle onama yapıldığı anlaşılmakla mahkeme kararının yukarıda yazılı gerekçe ile onanmasına karar vermek gerekmiştir.
+SONUÇ : Borçlunun karar düzeltme isteminin reddi ile Dairemizin 14.04.2014 tarih ve 2014/8489 E., 2014/10836 K. sayılı onama ilamının kaldırılmasına, sonucu doğru mahkeme kararının yukarıdaki yazılı gerekçe ile İİK. 366. ve HUMK. 438. maddeleri uyarınca (ONANMASINA), 14/10/2014 gününde oybirliğiyle karar verildi.
