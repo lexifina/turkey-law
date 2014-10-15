@@ -1,0 +1,6 @@
+Hukuk Genel Kurulu 2014/711 E. , 2014/748 K.
+
+"İçtihat Metni"MAHKEMESİ : Yargıtay 4. Hukuk Dairesi (İlk Derece)
+
+Taraflar arasındaki "tazminat" davasından dolayı, Yargıtay 4. Hukuk Dairesi’nden verilen 18/06/2013 gün ve 2013/44 E.- 2013/63 K. sayılı karara karşı ileri sürülen temyiz isteminin reddini kapsayan ve Yargıtay Hukuk Genel Kurulu'ndan çıkan 20/12/2013 gün, 2013/4-2247 Esas, 2013/1667 Karar sayılı ilamın, karar düzeltme yoluyla incelenmesi davacı vekili tarafından verilen dilekçe ile istenilmiş olmakla; Hukuk Genel Kurulu'nca dilekçe, düzeltilmesi istenen ilam ve dosyadaki ilgili bütün kağıtlar okunduktan sonra gereği görüşüldü:
+Temyiz ilamında yer alan açıklamalara göre 6217 sayılı Kanunun 30.maddesi ile 6100 sayılı Hukuk Muhakemeleri Kanunu’na eklenen “Geçici madde 3” atfıyla uygulanmakta olan 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu’nun 440.maddesinde sayılan sebeplerden hiçbirisine uygun olmayan karar düzeltme isteğinin REDDİNE, aynı Kanunun 442/3. ve 4421 sayılı Kanunun 4/b-1 maddeleri gereğince takdiren 218 TL para cezasının karar düzeltme isteyenden alınarak Hazineye gelir kaydedilmesine; 492 sayılı Harçlar Kanunu uyarınca 52,40 TL. karar düzeltme harcı alındığından başkaca harç alınmasına mahal olmadığına, 15/10/2014 gününde oybirliğiyle karar verildi.
