@@ -1,0 +1,13 @@
+6. Hukuk Dairesi 2014/9238 E. , 2014/11117 K.
+
+"İçtihat Metni"
+MAHKEMESİ : Bakırköy 2. Sulh Hukuk Mahkemesi
+TARİHİ : 15/04/2014
+NUMARASI : 2013/691-2014/316
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı tahliye davasına dair karar, davalı tarafından süresi içinde temyiz edilmiş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Dava, akde aykırılık nedeniyle kiralananın tahliyesi istemine ilişkindir. Mahkemece, davanın kabulüne karar verilmiş, hüküm davalı vekili tarafından temyiz edilmiştir.
+Türk Borçlar Kanununun 316.maddesi hükmü uyarınca kiracı kiralananı sözleşmeye uygun olarak özenle kullanmak ve kiralananın bulunduğu taşınmazda oturan kişiler ile komşulara gerekli saygıyı göstermekle yükümlüdür. Kiracının bu yükümlülüğe aykırı davranması durumunda sözleşmeye aykırılık nedeniyle tahliyesine karar verilebilmesi için kiraya verenin konut ve çatılı işyeri kirasında kiracıya en az otuz gün süre vererek aykırılığın giderilmesini, aksi takdirde sözleşmeyi feshedeceğini yazılı olarak bildirmesi ve tanınan bu süre içerisinde de akde aykırılığın giderilmemiş olması gerekir. Diğer kira ilişkilerinde ise, kiraya veren, kiracıya önceden bir ihtarda bulunmaksızın, yazılı bir bildirimle sözleşmeyi hemen feshedebilir. Konut ve çatılı işyeri kirasında, kiracının kiralanana kasten ağır bir zarar vermesi, kiracıya verilecek sürenin yararsız olacağının anlaşılması veya kiracının bu yükümlülüğe aykırı davranışının kiraya veren veya aynı taşınmazda oturan kişiler ile komşular bakımından çekilmez olması durumlarında kiraya veren, yazılı bir bildirimle sözleşmeyi hemen feshedebilir.
+Olayımıza gelince;Davacı 24.07.2013 tarihinde keşide ettiği ihtarname ile kiralananın 3.kişiye kullandırıldığını öğrenildiğini, bu durumun kira sözleşmesine aykırı olduğunu belirterek akde aykırılığın 10 gün içinde giderilmesini ihtar etmiştir. Dava konusu yerin çatılı işyeri olduğu çekişmesizdir. Yukarıda belirtilen yasa hükmüne göre kiracıya en az otuz gün süre verilerek aykırılığın giderilmesinin talep edilmesi gerekirken 10 gün süre verilmiştir. Bu durumda akde aykırılık nedeniyle tahliye davası açma şartları gerçekleşmediğinden istemin reddine karar verilmesi gerekirken yazılı gerekçe ile tahliyeye karar verilmesi doğru değildir.
+Hüküm bu nedenle bozulmalıdır.
+SONUÇ:Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulü ile 6100 sayılı HMK.ya 6217 Sayılı Kanunla eklenen geçici 3.madde hükmü gözetilerek HUMK.nın 428.maddesi uyarınca hükmün BOZULMASINA, istek halinde peşin alınan temyiz harcının temyiz edene iadesine, 15.10.2014 tarihinde oybirliğiyle karar verildi.
