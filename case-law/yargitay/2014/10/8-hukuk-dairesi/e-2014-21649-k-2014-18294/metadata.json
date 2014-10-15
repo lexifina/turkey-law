@@ -1,0 +1,15 @@
+{
+  "court": "Yargıtay",
+  "chamber": "8. Hukuk Dairesi",
+  "chamber_as_listed": "8. Hukuk Dairesi",
+  "esas_no": "2014/21649",
+  "karar_no": "2014/18294",
+  "decision_date": "2014-10-15",
+  "source_system": "Yargıtay Karar Arama",
+  "source_url": "https://karararama.yargitay.gov.tr/getDokuman?id=304922800",
+  "source_id": "304922800",
+  "source_sha256": "9659e032c20d7e6ef8eaa0581627344fd12d7a1dc4677ce9657f59b99b1732ec",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row yargitay:304922800)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published by the Yargıtay (names replaced by \"...\")"
+}
