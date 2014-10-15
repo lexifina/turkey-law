@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2013/19419 E. , 2014/19816 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : 2863 sayılı Kanuna aykırılık
+Hüküm : Beraat
+
+2863 sayılı Kanun'a aykırılık suçundan sanığın beraatine ilişkin hüküm, katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Yapılan yargılama sonunda, Gayrimenkul Eski Eserler ve Anıtlar Yüksek Kurulu'nun 13/11/1976 gün 9514 sayılı kararı ve ... Kültür ve Tabiat Varlıklarını Koruma Kurulu'nun 04/07/2003 gün 7697 sayılı kararı ile korunması gerekli kültür varlığı olarak tescil edilen,... mahallesi, ... caddesi, ... ada... parsel üzerinde yer alan yapının yıkılıp, bodrum ve iki kat olarak yeninden inşa edildiğinin tespit edilmesi üzerine açılan kamu davası ile ilgili olarak, sanığın atılı suç bakımından kastı bulunmadığından 2863 sayılı Kanun'a aykırılık suçundan beraatine karar verilmiş ise de; aynı fiilden dolayı imar kirliliğine neden olma suçundan hükmün açıklanmasının geri bırakılması kararı verilmiş olması karşısında, 2863 sayılı Kanun'a aykırılık suçundan karar verilmesine yer olmadığına dair hüküm tesisi gerektiğinin gözetilmemesi,
+Kanuna aykırı olup, hükmün bu nedenle 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA; ancak, yeniden yargılamayı gerektirmeyen bu konuda, aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden; hüküm fıkrasının (1) numaralı bendi, “mahkememizce yapılan değerlendirme sonucu sanık hakkında imar kirliliğine neden olma suçundan hükmün açıklanmasının geri bırakılmasına karar verilmiş olup, 2863 sayılı Kanun'a aykırılık suçundan ayrıca karar verilmesine yer olmadığına” şeklinde düzeltilmesi suretiyle, sair yönleri hükümdeki usul ve kanuna uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 15/10/2014 tarihinde oybirliğiyle karar verildi.
