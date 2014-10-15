@@ -1,0 +1,12 @@
+2. Ceza Dairesi 2013/31727 E. , 2014/23520 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü :
+I- Mala zarar verme suçundan kurulan hükmün incelenmesinde;
+Mala zarar verme suçundan doğrudan hükmolunan adli para cezasının miktar ve türüne göre hükmün; 14/04/2011 tarihinde yürürlüğe giren 6217 sayılı Kanun'un 26. maddesi ile Ceza Muhakemesi Kanunu'nun Yürürlük ve Uygulama Şekli Hakkındaki Kanun'a eklenen geçici 2. madde uyarınca hüküm tarihi itibariyle temyizi mümkün olmadığından, sanığın temyiz isteminin 5320 sayılı Kanun'un 8. maddesi uyarınca yürürlükte bulunan CMUK'nın 317. maddesi uyarınca istem gibi REDDİNE,
+II- Hırsızlık suçundan kurulan hükmün incelenmesinde;
+Ceza Muhakemesi Kanunu'nun 231/11. maddesinde yer alan "Denetim süresi içinde kasten yeni bir suç işlenmesi veya denetimli serbestlik tedbirine ilişkin yükümlülüklere aykırı davranılması halinde, mahkeme hükmü açıklar. Ancak mahkeme, kendisine yüklenen yükümlülükleri yerine getirmeyen sanığın durumunu değerlendirerek, cezanın yarısına kadar belirleyeceği bir kısmının infaz edilmemesine ya da koşulların varlığı hâlinde hükümdeki hapis cezasının ertelenmesine veya seçenek yaptırımlara çevrilmesine karar vererek yeni bir mahkûmiyet hükmü kurabilir" hükmü uyarınca, denetim süresi içerisinde kasıtlı suç işleyen sanık hakkında açıklanması geri bırakılan hükmün açıklanması ile yetinilmesi gerekirken sanığa verilen hapis cezasının adli para cezasına çevrilmesine karar verilmek suretiyle hükmün değiştirilmesi; sanığın sokakta park halindeki motosikletin benzin hortumunu kesip benzin çalmaya teşebbüs etmekten ibaret eyleminin 5237 sayılı TCK'nın 142/1-e maddesinde düzenlenen suçu oluşturduğu gözetilmeden, yazılı şekilde hüküm kurulması, ayrıca, sanığın çalmak istediği benzini kapaksız pet şişeye doldurduğu, mağdurun kendisine müdahale etmesi üzerine pet şişeyi yere atıp kaçtığı, bu sırada pet şişe içindeki benzinin yere döküldüğünün anlaşılması karşısında hırsızlık suçunun tamamlandığı kabul edilerek sanığın cezalandırılmasına karar verilmesi gerektiği gözetilmeden teşebbüste kaldığı kabul edilerek yazılı şekilde hüküm kurulması karşı temyiz olmadığından bozma nedeni yapılmamıştır.
+Yapılan duruşmaya, toplanan delillere, gerekçeye, hakimin kanaat ve takdirine göre temyiz itirazları yerinde olmadığından reddiyle hükmün istem gibi ONANMASINA, 15/10/2014 gününde oybirliğiyle karar verildi.
