@@ -1,0 +1,10 @@
+15. Ceza Dairesi 2013/25981 E. , 2014/16572 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Mala zarar verme, kasten yaralama
+HÜKÜM : Beraat
+
+Dosya incelenerek gereği düşünüldü;
+Mala zarar verme suçu başkasının mülkiyetinde bulunan taşınır veya taşınmaz malın kısmen veya tamamen yıkılması, tahrip edilmesi, yok edilmesi, bozulması kullanılamaz hâle getirilmesi veya kirletilmesiyle oluşur. Bu bakımdan, söz konusu suç, seçimlik hareketli bir suçtur. Yıkma, yalnızca taşınmazlar için söz konusudur. Taşınmazın önceki kullanış biçimine uygun olarak bir daha kullanılamaz duruma getirilmesini ifade eder. Yok etme, suça konu şeyin maddî varlığını ortadan kaldırmaktır. Bozma, suça konu şeyin, amacına uygun olarak kullanılması olanağını ortadan kaldırmaktır. Kirletme, başkasının binasının duvarına yazı yazmak, resim yapmak, afiş ve ilân yapıştırmak şeklinde gerçekleştirilmektedir.
+Çiftçi Malları Koruma Başkanlığına bağlı olarak bekçi olarak görev yapan katılanın, sanığa hayvanlarının yasak bölgeye girmesi nedeniyle idari para cezası uyguladığı ve taraflar arasında buna bağlı olarak oluşan husumet neticesinde, sanığın 27.09.2011 tarihinde, motosikletiyle kasaba yolunda giden katılana tekme atarak ve demir çubukla vurarak motosikletten düşmesine neden olmak ve 29.09.2011 tarihinde aracını, katılanın motosikletinin üzerine sürerek katılanın düşmesine ve motosikletin zarar görmesine neden olmak suretiyle mala zarar verme ve kasten yaralama suçlarını işlediğinin iddia edildiği olayda; sanığın suçu kabul etmeyen beyanlarına ve üzerine atılı suçu işlediğine ilişkin katılanın soyut iddiasından başka cezalandırılmasını gerektirir yeterli, her türlü şüpheden uzak, kesin, inandırıcı ve somut delil elde edilmediğine dair kurulan beraat hükmünde isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, o yer Cumhuriyet savcısının temyiz itirazlarının reddiyle hükmün ONANMASINA, 15/10/2014 tarihinde oybirliğiyle karar verildi.
