@@ -1,0 +1,7 @@
+15. Hukuk Dairesi 2014/5305 E. , 2014/5786 K.
+
+"İçtihat Metni"Davacı ... İnş. Malz. Paz. İnş. Ltd. Şti. ile davalı ... arasındaki davadan dolayı ... 1. Asliye Hukuk Hakimliğince verilen 26.09.2013 gün ve 2011/149-2013/474 sayılı hükmü onayan Dairemizin 21.05.2014 gün ve 2014/2229-2014/3420 sayılı ilamı aleyhinde davacı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+
+- K A R A R -
+
+Davada 5.394,96 TL'nin 30.03.2004 tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan tahsiline karar verilmesi talep edilmiş, mahkemece davanın kısmen kabulü ile 1.000,57 TL alacağın dava tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan tahsiline hükmedilmiştir. Kararın davacı tarafça temyizi üzerine Dairemizin 21.05.2014 tarih, 2014/2229 Esas ve 2014/3420 karar sayılı kararı ile onanmasına karar düzeltme yolu kapalı olmak üzere karar verilmiştir. 14.07.2004 gün ve 5219 sayılı Yasa'nın 2 A-e maddesiyle değiştirilen HUMK'nın 440. maddesi uyarınca 01.01.2014 tarihinden itibaren miktar ve değeri 11.530,00 TL'den az olan davalara ait hükümlerin onanması veya bozulmasına ilişkin Yargıtay kararlarına karşı “Karar düzeltme” yoluna başvurulamayacağından karar düzeltme dilekçesinin REDDİNE, ödediği karar düzeltme peşin harcının istek halinde karar düzeltme isteyen davacıya geri verilmesine, 15.10.2014 gününde oybirliğiyle karar verildi.
