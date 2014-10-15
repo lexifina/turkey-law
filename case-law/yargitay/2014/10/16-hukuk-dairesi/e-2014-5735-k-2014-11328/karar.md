@@ -1,0 +1,9 @@
+16. Hukuk Dairesi 2014/5735 E. , 2014/11328 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+1- Çekişmeli 117 ada 56 parsel sayılı taşınmazın bulunduğu yerde yapılan toprak tevzi çalışmaları sonucu oluşturulan 259 tevzi parselinin kapsamında kaldığı ve komşusu olduğu anlaşılan 117 ada 47, 48, 49, 50, 51, 52, 53, 54 ve 55; 121 ada 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17,19, 21, 22, 23, 24, 25, 26, 27 ve 28 ; 122 ada 1 ve 2 parsel sayılı taşınmazların kesinleşme durumlarını da belirtecek şekilde kadastro tutanaklarının onaylı örneklerinin ve varsa tespitlerin dayanağı olan belgelerin, tespitleri kesinleşmiş ise kadastro sonucu oluşan tapu kayıtlarının, davalı iseler düzenlenecek dosya inceleme tutanaklarının, hükmen kesinleşmiş iseler mahkeme ilamlarının onaylı örneklerinin,
+2- 117 ada 51, 52 ve 53 parsel sayılı taşınmazlar ile 122 ada 1, 3, 4 ve 5 parsel sayılı taşınmazlara batı yönden komşu olan taşınmaz veya taşınmazlar dosya içindeki paftalardan izlenemediğinden Kadastro Müdürlüğünden geniş kapsamlı pafta örneğinin getirtilip bu taşınmazlara batı yönünden komşu olan taşınmazlar belirlenerek; bu taşınmaz ya da taşınmazların kesinleşme durumlarını da belirtecek şekilde kadastro tutanaklarının onaylı örneklerinin ve varsa tespitlerin dayanağı olan belgelerin, tespitleri kesinleşmiş ise kadastro sonucu oluşan tapu kayıtlarının, davalı iseler düzenlenecek dosya inceleme tutanaklarının, hükmen kesinleşmiş iseler mahkeme ilamlarının onaylı örneklerinin getirtilerek dosyasına konulması, bundan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 15.10.2014 gününde oybirliğiyle karar verildi.
