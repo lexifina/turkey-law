@@ -1,0 +1,11 @@
+11. Hukuk Dairesi 2014/4199 E. , 2014/15587 K.
+
+"İçtihat Metni"MAHKEMESİ :TİCARET MAHKEMESİ
+
+Taraflar arasında görülen davada ...(Kapatılan) 51. Asliye Ticaret Mahkemesi’nce verilen 25/06/2013 tarih ve 2012/28-2013/180 sayılı kararın Yargıtayca incelenmesi davacı vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, davalının gemi mali mesuliyet sigortacısı olduğu Nassia isimli geminin ... isimli gemiye çatması sonucu meydana gelen deniz kazasında oluşan çevre kirliliğinin müvekkili tarafından giderildiğini, bunun için 61.905 $ masraf yapıldığını ileri sürerek, anılan bedelin faiziyle tahsilini talep ve dava etmiştir.
+Davalı vekili, husumet itirazında bulunarak davanın reddini istemiştir.
+Mahkemece, bozma sonrası yapılan yargılamada iddia, savunma ve tüm dosya kapsamı uyarınca davalı sigorta şirketinin çevre kirliliğine sebebiyet veren ... gemisinin mali mesuliyet sigortacısı bulunduğu, klüp sigortasının, üye donatanın tekne sigortası kapsamına girmeyen üçüncü şahıslara karşı doğan sorumluluk ve menfaatlerini karşılıklı sigorta ilkeleri gereğince sigortaladığı, klüp sigortacısı aleyhine dava açılabilmesi için, klüp sigorta sözleşmesi şartlarına göre üyenin zarar gören üçüncü kişinin zararını tamamen karşılaması ve bu nedenle mal varlığında somut bir eksilmenin meydana gelmesi gerektiği, üyeye yöneltilmiş tazminat talepleri karara bağlanmadan üyenin klübüne başvurmanın mümkün olmadığı, davacının ise doğrudan doğruya davalı klüp sigortasına başvurduğu gerekçesiyle davanın pasif husumet ehliyeti yokluğundan reddine karar verilmiştir.
+Kararı, davacı vekili temyiz etmiştir.
+Dosyadaki yazılara, mahkemece uyulan bozma kararı gereğince hüküm verilmiş olmasına göre, davacı vekilinin bütün temyiz itirazları yerinde değildir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacı vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, temyiz harcı peşin alındığından başkaca harç alınmasına mahal olmadığına, 15.10.2014 tarihinde oybirliğiyle karar verildi.
