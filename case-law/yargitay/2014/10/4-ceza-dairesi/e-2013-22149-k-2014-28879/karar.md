@@ -1,0 +1,15 @@
+4. Ceza Dairesi 2013/22149 E. , 2014/28879 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : İmar kirliliğine neden olma
+HÜKÜM : Mahkumiyet
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre, yapı tatil tutanağı, iddianame ve sanık savunmasında, ruhsatlı bina üzerine sanığın ruhsatsız bina yaptığından bahsedilmesi ve 5216 sayılı Büyükşehir Belediyesi Kanunu'nun geçici 2. maddesinin "Bu Kanunun yürürlüğe girdiği tarihte; büyükşehir belediye sınırları, İstanbul ve Kocaeli ilinde, il mülkî sınırıdır. Diğer büyükşehir belediyelerinde, mevcut valilik binası merkez kabul edilmek ve il mülkî sınırları içinde kalmak şartıyla, nüfusu birmilyona kadar olan büyükşehirlerde yarıçapı yirmi kilometre, nüfusu bir milyondan ikimilyona kadar olan büyükşehirlerde yarıçapı otuz kilometre, nüfusu ikimilyondan fazla olan büyükşehirlerde yarıçapı elli kilometre olan dairenin sınırı büyükşehir belediyesinin sınırını oluşturur." şeklindeki hükmü karşısında, Bu nedenle suça konu yerin belediye sınırları dahilinde bulunduğunun anlaşılması nedeniyle tebliğnamedeki bozma düşüncesine iştirak edilmeyerek yapılan incelemede,
+Sanığa yükletilen imar kirliliğine neden olma eylemiyle ulaşılan çözümü haklı kılıcı zorunlu öğelerinin ve bu eylemin sanık tarafından işlendiğinin Kanuna uygun olarak yürütülen duruşma sonucu saptandığı, bütün kanıtlarla aşamalarda ileri sürülen iddia ve savunmaların temyiz denetimini sağlayacak biçimde ve eksiksiz sergilendiği, özleri değiştirilmeksizin tartışıldığı, vicdani kanının kesin, tutarlı ve çelişmeyen verilere dayandırıldığı,
+Eylemin doğru olarak nitelendirildiği ve Kanunda öngörülen suç tipine uyduğu,
+Anlaşılmış ve ileri sürülen başkaca temyiz nedenleri yerinde görülmediği gibi hükmü etkileyecek oranda hukuka aykırılığa da rastlanmamıştır.
+Ancak,
+Kısa süreli hapis cezasından çevrilip ödenmeyen adli para cezalarının nasıl infaz edileceğinin 5275 sayılı CGTİK’nın 109 ve bu Kanunun uygulanmasını öngören, 20.03.2006 tarihli Bakanlar Kurulu kararıyla yürürlüğe giren 2006/10218 numaralı Tüzüğün 51. maddesinde belirtildiği ve hükmün kesinleşmesinden sonra Cumhuriyet Savcılığının görevi dahilinde değerlendirilmesi gereken bir husus olduğu gözetilmeden, ödenmemesi halinde hapse çevrilmesine karar verilmesi,
+Kanuna aykırı ve sanık ...'nin temyiz iddiaları bu nedenle yerinde ise de, bu aykırılık, yeniden duruşma yapılmasına gerek olmaksızın düzeltilebilir nitelikte bir yanılgı olduğundan, temyiz edilen kararın açıklanan noktası tebliğnameye aykırı olarak, "ödenmeyen para cezasının hapse çevrilmesine" ilişkin ibarenin hüküm fıkrasından çıkarılması biçiminde DÜZELTİLMEK ve başkaca yönleri Kanuna uygun bulunan hüküm, bu bağlamda ONANMAK suretiyle 5320 sayılı Kanunun 8/1. madde ve fıkrası aracılığıyla 1412 sayılı CMUK’nın 322. maddesi uyarınca davanın esasına, 15.10.2014 tarihinde oybirliğiyle karar verildi.
