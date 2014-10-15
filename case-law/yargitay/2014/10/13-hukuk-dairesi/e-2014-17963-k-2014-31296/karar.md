@@ -1,0 +1,5 @@
+13. Hukuk Dairesi 2014/17963 E. , 2014/31296 K.
+
+"İçtihat Metni"Milli Savunma Bakanlığına İzafeten ... Muhakemat Müdürlüğü vekili avukat ... ile 1-... vekili avukat ... 2-... vekili avukat ... 3-... vekili avukat ... 4-... Sağlık İnşaat Turizm ve Dış Tic. San. A.Ş. 5-... 6-... 7-... 8-... 9-... 10-... mirasçıları; a-... b-... c-... d-... aralarındaki dava hakkında ... 43.Asliye Ticaret Mahkemesinden verilen 28/11/2012 tarih ve 2011/27-2012/249 sayılı hükmün Dairenin 21.01.2014 tarih ve 2013/20009-2014/1376 sayılı ilamıyla onanmasına karar verilmişti. Süresi içinde davacı avukatınca kararın düzeltilmesi istenilmiş olmakla dosya incelendi, gereği konuşuldu.
+KARAR
+Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre HUMK.nun 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteğinin REDDİNE, ve aynı kanunun 442 maddesi hükmünce 228.00 (ikiyüzyirmisekiz) Lira para cezasının karar düzeltme isteyene yükletilmesine, 15.10.2014 gününde oybirliğiyle karar verildi.
