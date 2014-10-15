@@ -1,0 +1,11 @@
+11. Hukuk Dairesi 2014/7407 E. , 2014/15592 K.
+
+"İçtihat Metni"MAHKEMESİ :FİKRİ VE SINAÎ HAKLAR HUKUK MAHKEMESİ
+
+Taraflar arasında görülen davada ... 2. Fikri ve Sınaî Haklar Hukuk Mahkemesi’nce verilen 10/03/2014 tarih ve 2013/296-2014/48 sayılı kararın Yargıtayca incelenmesi davalı vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava konusu meblağ 19,292 TL'nin altında bulunduğundan 6100 sayılı Kanun'un geçici 3/2. maddesi delaletiyle uygulanması gereken HUMK'nın 3156 sayılı Kanunla değişik 438. maddesi gereğince duruşma isteğinin reddiyle incelemenin dosya üzerinde yapılmasına karar verildikten sonra, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, davalı adına TPE nezdinde tescilli 2002/00159 nolu çoklu endüstriyel tasarım tescil belgesinin yenilik ve ayırt edicilik vasfını taşımaması nedeni ile hükümsüzlüğüne ve sicilden terkinine karar verilmesini talep ve dava etmiştir.
+Davalı vekili, müvekkili ürününün yeni ve ayırt edici olduğunu savunarak davanın reddini istemiştir.
+Mahkemece, iddia, savunma ve tüm dosya kapsamı uyarınca davalı adına 2002/00159 sayı ile tescilli ETTB'nin (1), (2), (4), (5), (6) no'lu tasarımların ayrıntı düzeyinde kalan küçük farklılıklar dışında bilgilenmiş kullanıcı nezdinde ayırt edilemeyecek kadar benzer olduğu, 554 sayılı KHK'nın 5, 6, 7 maddeleri uyarınca yeni, özgün ve ayırt edici unsurlara sahip olmadığı, aynı KHK'nın 43/1-a maddesi kapsamında hükümsüzlük şartlarının oluştuğu gerekçesiyle davanın kabulüne karar verilmiştir.
+Kararı, davalı vekili temyiz etmiştir.
+Dava dosyası içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre, davalı vekilinin tüm temyiz itirazları yerinde değildir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davalı vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, temyiz harcı peşin alındığından başkaca harç alınmasına mahal olmadığına, 15/10/2014 tarihinde oybirliğiyle karar verildi.
