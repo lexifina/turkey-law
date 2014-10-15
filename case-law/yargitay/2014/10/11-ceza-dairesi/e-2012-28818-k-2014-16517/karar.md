@@ -1,0 +1,11 @@
+11. Ceza Dairesi 2012/28818 E. , 2014/16517 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Defter ve belgeleri ibraz etmemek
+HÜKÜM : 213 sayılı Vergi Usul Yasasının 359/a-2, 5237 sayılı TCK.nun 62, 50/1-a, 52/2, 52/4. maddeleri gereğince sanığın 3.000 TL adli para cezası ile cezalandırılmasına. Hükmün açıklanmasının geri bırakılmasına yer olmadığına.
+
+I-Sanık müdafiinin, yokluğunda verilip 30.09.2009 tarihinde usulüne uygun tebliğ olunan hükmü, yasal süresinden sonra 09.10.2009 tarihinde temyiz ettiği anlaşıldığından vaki temyiz isteminin 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 317. maddesi uyarınca REDDİNE,
+II-Katılan vekilinin temyizine gelince:
+Yapılan duruşmaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma neticelerine uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre katılan vekilinin yerinde görülmeyen sair temyiz itirazlarının reddine; ancak:
+5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9/3. maddesi uyarınca, suç tarihinden sonra yürürlüğe giren 5728 sayılı Yasanın 276. maddesiyle, 213 sayılı Vergi Usul Kanununun 359/a-2. maddesinde yapılan değişiklikten önceki haliyle 213 sayılı VUK'nun hükümleri olaya ayrı ayrı uygulanarak ortaya çıkan sonuçların birbirleriyle karşılaştırılması suretiyle lehe Yasanın tespiti gerektiği, Vergi Usul Kanununun 359/a-2. maddesinde yapılan değişiklikten önceki hali lehe kabul edildiği takdirde hükmolunan hapis cezasının paraya çevrilmesinde hapis cezasının her bir günü için sanayi sektöründe çalışan onaltı yaşından büyük işçiler için hüküm tarihinde yürürlükte bulunan asgari ücretin bir aylık brüt tutarının yarısının esas alınması gerektiği gözetilmeden, temel cezanın 5728 sayılı Yasayla yapılan değişiklikten önceki haliyle 6 ay hapis cezası olarak belirlenip, paraya çevirmede TCK’nun 50. maddesinin esas alınması suretiyle karma uygulama yapılması,
+Yasaya aykırı, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı, 5320 Sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 Sayılı CMUK.nun 321 nci maddesi uyarınca istem gibi BOZULMASINA, 15.10.2014 gününde oybirliği ile karar verildi.
