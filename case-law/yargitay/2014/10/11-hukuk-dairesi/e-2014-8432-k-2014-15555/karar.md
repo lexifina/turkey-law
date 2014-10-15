@@ -1,0 +1,13 @@
+11. Hukuk Dairesi 2014/8432 E. , 2014/15555 K.
+
+"İçtihat Metni"MAHKEMESİ : AKÇADAĞ ASLİYE HUKUK MAHKEMESİ
+TARİHİ : 18/07/2013
+NUMARASI : 2009/231-2013/183
+
+Taraflar arasında görülen davada Akçadağ Asliye Hukuk Mahkemesi’nce verilen 18.07.2013 tarih ve 2009/231-2013/183 sayılı kararın Yargıtayca incelenmesi davacı vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, müvekkiline ait kayısı bahçesinin “don” rizikolarına karşı davalı tarafından sigorta örtüsüne alındığını, 2009 yılı Nisan ayı içinde meydana gelen don olayı nedeniyle kayısı ağaçlarındaki meyvelerin zarar gördüğünü, talep edilmesine rağmen davalı tarafından hasar bedelinin ödenmediğini ileri sürerek fazlaya ilişkin hakları saklı kalmak kaydı ile 7.090,00 TL'nin faiziyle tahsilini talep ve dava etmiştir.
+Davalı vekili, teminatın çiçeklenmenin son bulmasıyla başladığını, somut olayda çiçeklenmenin son bulmadığını, bu nedenle hasarın teminat kapsamı dışında olduğunu savunarak, davanın reddini istemiştir.
+Mahkemece, iddia, savunma, benimsenen 2. bilirkişi raporu ve tüm dosya kapsamına göre; dava konusu don olayının sigortalı ağaçların çiçeklenme döneminde meydana geldiği, bu nedenle hasarın teminat dışı olduğu gerekçesiyle davanın reddine karar verilmiştir.
+Kararı, davacı vekili temyiz etmiştir.
+Dava, bitkisel ürün sigorta poliçesinden kaynaklanan alacak istemine ilişkin olup, mahkemece don olayının çiçeklenme döneminde gerçekleştiği, bu nedenle oluşan hasarın poliçe teminatı kapsamında kalmadığı kabul edilmiş ise de, bu konuda mahkemece benimsenen 2. bilirkişi heyeti raporu ve 1. bilirkişi heyeti raporu ile aynı olay ile ilgili Akçadağ Sulh Hukuk Mahkemesi'nin 2009/30 D.İş sayılı dosyasına sunulan bilirkişi raporu arasında çelişki bulunmaktadır. Bu durumda, mahkemece yeni bir bilirkişi heyetinden, raporlar arasındaki çelişkiyi giderecek ayrıntılı ve gerekçeli rapor alınarak, bu suretle dava konusu rizikonun hangi dönemde meydana geldiği tespit edilip, sonucuna göre karar verilmesi gerekirken yazılı şekilde eksik incelemeye dayalı olarak hüküm tesisi doğru olmamış kararın bu nedenle davacı yararına bozulmasına karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarının kabulü ile kararın davacı yararına BOZULMASINA, ödediği temyiz peşin harcın isteği halinde temyiz edene iadesine, 15.10.2014 tarihinde oybirliğiyle karar verildi.
