@@ -1,0 +1,18 @@
+22. Hukuk Dairesi 2014/20066 E. , 2014/27916 K.
+
+"İçtihat Metni"MAHKEMESİ : Bursa 4. İş Mahkemesi
+TARİHİ : 26/02/2013
+NUMARASI : 2011/618-2013/100
+
+Hüküm süresi içinde davalı avukatı tarafından temyiz edilmiş olmakla, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten sonra dosya incelendi, gereği konuşulup düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+Davacı vekili, müvekkili işçinin iş sözleşmesinin haklı sebep olmadan işverence feshedildiğini, kıdem ve ihbar tazminatı alacaklarının hüküm altına alınmasını talep etmiştir.
+Davalı vekili, davacının iş sözleşmesinin haklı sebeple feshedildiğini bu sebeple dava konusu alacaklara hak kazanılmadığını beyanla davanın reddini savunmuştur.
+Mahkemece, toplanan deliller ve bilirkişi raporuna dayanılarak, davalının iş sözleşmesini fesihte haksız olduğu gerekçesiyle davanın kabulüne karar verilmiştir.
+Karar davalı vekilince temyiz edilmiştir.
+Taraflar arasında, davacının kıdem ve ihbar tazminatı alacaklarına hak kazanıp kazanmadığı noktasında uyuşmazlık vardır.
+Somut olayda, davalı işyerinde montaj ustası olarak çalışan davacının iş sözleşmesi 03.05.2011 de şirket çalışanına fiili ve sözlü saldırıda bulunması sebebiyle uyarıldığı halde yine aynı kişiye karşı eylemlerini tekrar ettiği gerekçesiyle haklı sebeple feshedilmiştir. Davacı savunmasında, davalı işyerinde çalışan Ramazan'ın çalıştığı tarafa daldığını bu esnada Ramazan'ın kendisine kafa sallayarak ağzını kıpırdattığını gördüğünü kendisinin Ramazan'ın yanına giderek küfür edip etmediğini sorduğunu onunda nasıl kabul ediyorsan dediğini birbirlerinin üstüne gittiklerini beyan etmiştir. Davalı işyerinde çalışanlar tarafından düzenlenen tutanak ile davacının, diğer işçinin çalışma bölgesine giderek işçiyi kışkırttığı ve olayın kavgaya dönüştüğü belirtilmiştir. Davacı şahitlerinin görgüye dayalı bilgisi bulunmamaktadır. Dinlenen davalı şahidi Rıdvan Mert, davacının eksik çay verilmesi sebebi ile başka çalışana bağırdığını, Ramazan'ın da davacının bağırmamasını istediğini, davacının Ramazan'ın çalıştığı bölüme geldiğini ve ona küfür ettiğini daha sonra karşılıklı küfürleşmeler olduğunu bu olaydan bir ay sonra taraflar arasında yine tartışma olduğunu ancak tartışmanın sebebini ve kimin başlattığını bilmediğini bildirmiş, diğer davalı tanığı R.. S.. ise, davacı ile aralarında birden fazla tartışma olduğunu, ilk olarak izinden döndüğünde davacının kendisinden izin almadan izne gitmesi sebebiyle küfür ettiğini, daha sonra davacının çaycıya kızması sebebi ile araya girdiğini kendisine karışmamasını söylediğini, en son olarak karşılıklı bakışmalar sonucunda davacının kendisinin yanına gelerek "birşey mi söylüyorsun, birşey mi oldu" diye sorduğunda kendisinin "ne anladıysan o" şeklinde cevap verdiğini bunun üzerine sen bana küfür ettiysen diyerek küfür etmeye başladığını beyan etmiştir.
+Dosya kapsamına ve özellikle işyeri tutanaklarıyla inandırıcı ve samimi görülen davalı şahit beyanlarına göre, davacının çalışma bölgesini terk edip dava dışı işçinin yanına giderek tartışmayı başlattığı, davacı ile dava dışı işçinin kavga ettiği, davacının ve kavgaya taraf olan dava dışı işçinin yazılı savunmalarında bu durumu kabul ettikleri anlaşılmıştır. Hal böyle olunca davacının işverenin diğer işçisine sataştığı ve feshin haklı sebebe dayandığı kabul edilmelidir. Bu sebeple kıdem ve ihbar tazminatı taleplerinin reddi yerine yazılı gerekçe ile kabulüne karar verilmesi hatalı olup, bozmayı gerektirmiştir
+SONUÇ: Temyiz olunan kararın yukarıda yazılı sebeplerden BOZULMASINA, peşin alınan temyiz harcının istek halinde ilgiliye iadesine,15.10.2014 gününde oybirliğiyle karar verildi.
