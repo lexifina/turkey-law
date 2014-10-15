@@ -1,0 +1,12 @@
+12. Ceza Dairesi 2013/27643 E. , 2014/19930 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle yaralama
+Hüküm : TCK'nın 89/4, 62/1, 51/1-3-6-(7)-8, 53/6. maddeleri gereğince mahkûmiyet
+
+Taksirle yaralama suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanığın seyrettiği yönde düz çizgi ile sola dönüşünün yasaklandığı yerden dönüşe geçtiğinde aynı yönden gelen motosikletin önünü kapatıp çarpışmasıyla sonuçlanan olayda, bilinçli taksirin koşullarının gerçekleştiğinin ve cezasından TCK'nın 22/3. maddesi ile arttırım yapılması gerektiğinin gözetilmemesi; aleyhe temyiz bulunmadığından bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın, kusura ilişkin sair temyiz itirazlarının reddine, ancak;
+1-Yargıtay Ceza Genel Kurulu'nun 07/07/2009 tarih 2009/9-62-191 sayılı kararında da vurgulandığı üzere, taksirli suçlar açısından temel cezanın belirlenmesinde TCK'nın 61/1. maddesinin (g) bendinde yer alan "failin güttüğü amaç ve saik" gerekçesine dayanılamayacağının gözetilmemesi,
+2-Hakkında tayin olunan hapis cezası ertelenen sanığa denetim süresi içinde kasıtlı bir suç işlemesi ve kendisine yüklenen yükümlülüklere hakimin uyarısına rağmen uymamakta ısrar etmesi halinde ertelenen cezanın kısmen veya tamamen infaz kurumunda çektirilmesi ihtarı yapılırken uygulanan kanun maddesinin TCK'nın 51/7. maddesi yerine 51/3. maddesi olarak gösterilmesi,
+Kanuna aykırı olup, hükmün bu nedenlerle 5320 sayılı Kanun'un 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA; ancak, yeniden yargılamayı gerektirmeyen bu konularda, aynı Kanun'un 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden sanığa verilen temel cezanın belirlenmesinde gösterilen diğer gerekçeler yasal ve yeterli olduğundan, hüküm fıkrasının temel cezanın belirlenmesine ilişkin ilk bentte "suçun sebep ve saikleri'' ibarelerinin gerekçeden çıkartılması; hüküm fıkrasının 9. bendindeki "TCK.nun 51/3." ibaresinin "TCK'nın 51/7. " şeklinde değiştirilmesi suretiyle, eleştirilen husus dışında sair yönleri usul ve kanuna uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 15.10.2014 tarihinde oybirliğiyle karar verildi.
