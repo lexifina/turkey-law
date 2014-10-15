@@ -1,0 +1,11 @@
+15. Ceza Dairesi 2014/530 E. , 2014/16432 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Silahla tehdit, mala zarar verme, 6136 sayılı Kanun'a aykırılık, 7478 sayılı Kanun'a aykırılık
+HÜKÜM : Mahkumiyet, beraat
+
+Dosya incelenerek gereği düşünüldü;
+6545 sayılı Kanun'un 31. maddesiyle, 04/02/1983 tarih ve 2797 sayılı Yargıtay Kanunu'nun 14. maddesinde yapılan değişikliğin, 28/06/2014 tarih ve 29044 sayılı Resmi Gazete'de yayımlanarak yürürlüğe girdiği dikkate alınarak ve söz konusu Kanun değişikliğine göre, “Ceza dairelerinde, daireler arasındaki işbölümünün belirlenmesinde; mahkeme kararındaki nitelendirme, mahkumiyet dışındaki kararlarda ise iddianamede veya iddianame yerine geçen belgedeki nitelendirme esas alınır.” hükmüne yer verilmiştir.
+17/11/2011 tarihli kararda, sanık ..., 5237 sayılı TCK'nın 106/2-a,c maddesi ve 7478 sayılı Kanun'un 16/1. maddesi gereğince nitelikli tehdit ve 7478 sayılı Kanun'a aykırılık suçlarından mahkumiyetine; sanık ...'ın 6136 sayılı Kanun'un 16/1. maddesi; 5237 sayılı TCK'nın 151/1. ve 106/2-a maddesi gereğince silahla tehdit, mala zarar verme ve 6136 sayılı Kanun'a aykırılık suçlarından beraatine karar verilmiş olmakla,
+6545 sayılı Kanun ile yapılan değişikliğe göre; temyiz incelemesine konu suçlardan mala zarar verme suçunun cezası, 5237 sayılı TCK'nın 151/1. maddesinde dört aydan üç yıla kadar hapis veya adlî para; nitelikli tehdit suçunun cezası TCK'nın 106/2-a,c maddesi uyarınca iki yıldan beş yıla kadar hapis; 6136 sayılı Kanun'a aykırılık suçunun cezası, 6136 sayılı Kanun'un 13/1. maddesi uyarınca bir yıldan üç yıla kadar hapis ve otuz günden yüz güne kadar adlî para; 7478 sayılı Kanun'a aykırılık suçunun cezası ise 7478 sayılı Kanun'un 5728 sayılı Kanun'un 267. maddesi ile değiştirilmeden önceki 16/1. maddesi uyarınca 3 aydan 2 seneye kadar hapis ve (200) liradan (1500) liraya kadar adli para cezası cezasından ibaret olduğu gözetildiğinde;
+İddianamedeki kararındaki nitelendirme ve Yargıtay Kanunu'nun Değişik 14. maddesi gereğince temyiz incelemesinin Yüksek (4.) Ceza Dairesinin görevi dahilinde olduğundan Dairemizin GÖREVSİZLİĞİNE, dosyanın ilgili Daireye gönderilmesine, 15/10/2014 tarihinde oybirliğiyle karar verildi.
