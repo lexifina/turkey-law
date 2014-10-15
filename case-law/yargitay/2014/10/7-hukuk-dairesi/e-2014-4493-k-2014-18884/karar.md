@@ -1,0 +1,23 @@
+7. Hukuk Dairesi 2014/4493 E. , 2014/18884 K.
+
+"İçtihat Metni"Mahkemesi : Akşehir 1. Asliye Hukuk Mahkemesi
+(İş Mahkemesi Sıfatıyla)
+Tarihi : 01/10/2013
+Numarası : 2011/680-2013/402
+
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davalı vekili tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+1-Dosyadaki yazılara, hükmün Dairemizce de benimsenmiş bulunan yasal ve hukuksal gerekçeleriyle dayandığı maddi delillere ve özellikle bu delillerin takdirinde bir isabetsizlik görülmemesine göre davalının aşağıdaki bendin kapsamı dışında kalan temyiz itirazlarının reddine,
+2-Davacı, Davalı işyerinde 09.08.2007 tarihinden 02.01.2013 tarihleri arasında bakım-onarım görevlisi olarak çalıştığını, iş akdinin kendisi tarafından askere gittiğinden dolayı feshedildiğini bildirerek kıdem tazminatı ile hafta tatili ve genel tatil ücreti alacaklarının tahsilini talep etmiştir.
+Davalı, davacının kendi işçileri olmadığını ve başka bir alacağının da bulunmadığını savunarak davanın reddini istemiştir.
+Mahkemece davanın kabulüne karar verilmiştir.
+Taraflar arasında davacının bazı alacaklarının zamanaşımına uğrayıp uğramadığı konusunda uyuşmazlık bulunmaktadır.
+Zamanaşımı, alacak hakkının belli bir süre kullanılmaması yüzünden dava edilebilme niteliğinden yoksun kalmasını ifade eder. Bu tanımdan da anlaşılacağı üzere zamanaşımı, alacak hakkını sona erdirmeyip sadece onu "eksik bir borç" haline dönüştürür ve "alacağın dava edilebilme özelliği"ni ortadan kaldırır.
+
+Bu itibarla zamanaşımı savunması ileri sürüldüğünde, eğer savunma gerçekleşirse hakkın dava edilebilme niteliği ortadan kalkacağından, artık mahkemenin işin esasına girip onu incelemesi mümkün değildir.
+4857 sayılı Kanundan daha önce yürürlükte bulunan 1475 sayılı yasada ücret alacaklarıyla ilgili olarak özel bir zamanaşımı süresi öngörülmediği halde, 4857 sayılı İş Kanunun 32/8 maddesinde, işçi ücretinin beş yıllık özel bir zamanaşımı süresine tabi olduğu açıkça belirtilmiştir. Ancak bu Kanundan önce tazminat niteliğinde olmayan, ücret niteliği ağır basan işçilik alacakları, Borçlar Kanununun 126/1 maddesi (6098 Sayılı TBK 147) uyarınca beş yıllık zamanaşımına tabidir.
+Dava konusunun ıslah yoluyla arttırılması durumunda, 1086 sayılı HUMK hükümlerinin uygulandığı dönemde, ıslah dilekçesinin tebliğini izleyen ilk oturuma kadar ya da ilk oturumda yapılan zamanaşımı defi de ıslaha konu alacaklar yönünden hüküm ifade eder. Ancak Hukuk Muhakemeleri Kanunu’nun yürürlüğe girdiği 01.10.2011 tarihinden sonraki uygulamada, 317/2 ve 319. maddeler uyarınca ıslah dilekçesinin davalı tarafa tebliği üzerine iki haftalık süre içinde ıslaha konu kısımlar için zamanaşımı definde bulunulabileceği kabul edilmelidir.
+Cevap dilekçesinde zamanaşımı defi ileri sürülmemiş ya da süresi içince cevap dilekçesi verilmemişse ilerleyen aşamalarda 6100 Sayılı Hukuk Muhakemeleri Kanunu’nun 141/2 maddesi uyarınca zamanaşımı defi davacının açık muvafakati ile yapılabilir.
+1086 sayılı HUMK yürürlükte iken süre geçtikten sonra yapılan zamanaşımı define davacı taraf süre yönünden hemen ve açıkça karşı çıkmamışsa (suskun kalınmışsa) zamanaşımı defi geçerli sayılmakta iken, 6100 sayılı Hukuk Muhakemeleri Kanunu’nun uygulandığı dönemde süre geçtikten sonra yapılan zamanaşımı definin geçerli sayılabilmesi için davacının açıkça muvafakat etmesi gerekir. Başka bir anlatımla 01.10.2011 tarihinden sonraki uygulamalar bakımından süre geçtikten sonra ileri sürülen zamanaşımı define davacı taraf muvafakat etmez ise zamanaşımı defi dikkate alınmaz.
+Zamanaşımı definin cevap dilekçesinin ıslahı yoluyla ileri sürülmesi de mümkündür (Yargıtay HGK. 04.06.2011 gün 2010/ 9-629 E. 2011/ 70. K.).
+Somut olayda, dava dilekçesi incelendiğinde davanın belirsiz alacak davası olarak değil, fazlaya ilişkin haklar saklı tutularak kısmi dava olarak açılmış olduğu anlaşılmaktadır. Davacı 25.07.2013 tarihinde ıslah talebinde bulunmuştur. Islah dilekçesi davalı tarafa tebliğ edilmiş olup, davalı taraf ıslah talebine karşı süresi içinde zamanaşımı definde bulunmuştur. Mahkemece, bu hususta ek bilirkişi raporu alınmadan bilirkişi raporu doğrultusunda karar verilmiştir. Ancak, kısmi dava olarak açılmış davada ıslah tarihi itibarıyla hafta tatili ve genel tatil alacakları zamanaşımına uğramış olup, zamanaşımı savunması değerlendirilmek suretiyle hesaplama yapılarak sonucuna göre karar verilmesi gerekirken, zamanaşımı savunması dikkate alınmadan hüküm kurulmuş olması isabetli olmayıp bozma nedenidir.
+SONUÇ: Temyiz olunan kararın yukarıda yazılı nedenle BOZULMASINA, temyiz harcının istek halinde davalıya iadesine, 15.10.2014 gününde oybirliği ile karar verildi.
