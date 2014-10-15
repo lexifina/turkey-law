@@ -1,0 +1,16 @@
+17. Hukuk Dairesi 2014/10094 E. , 2014/13417 K.
+
+"İçtihat Metni"MAHKEMESİ : Mersin 2. Asliye Ticaret Mahkemesi
+TARİHİ : 03/02/2014
+NUMARASI : 2014/44-2014/30
+
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı mahkemenin görevsizliğine dair verilen hükmün süresi içinde davacı vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+-K A R A R-
+Davacı vekili, davalı tarafın işleteni, sürücüsü ve zorunlu mali sorumluluk sigortacısı olduğu aracın sebep olduğu kazada müvekkilinin yaralandığını ve malul olduğunu açıklayıp maddi-manevi tazminat talebinde bulunmuştur.
+Mahkemece tüm dosya kapsamına göre davalı G. Sigorta A.Ş. hakkında açılan davanın tefriki ile davacı tarafından açılan davada ise davanın araç işleteninin sorumluluğu ve haksız fiil sorumluluğundan kaynaklanması ve ticari dava niteliğinde olmaması nedeniyle mahkemenin görevsizliğine karar verilmiş; hüküm, davacı vekili tarafından temyiz edilmiştir.
+Dava trafik kazasından kaynaklanan cismani zarar nedeniyle maddi ve manevi tazminat istemine ilişkindir.
+Türk Ticaret Kanunun 4.maddesinde, bu kanundan doğan hukuk "davalarının" ticari dava sayıldığı, aynı kanunun 5. maddesinin 2. fıkrasında, bir yerde ticaret mahkemesi varsa asliye hukuk mahkemesinin vazifesi içinde bulunan ve bu kanunun 4.maddesi hükmünce ticari sayılan "davalara", ticaret mahkemesinde bakılacağı hususları düzenlenmiş, 1483 ve devamı maddelerinde de “zorunlu sorumluluk sigortaları” ile ilgili hükümlere yer verilmiştir.
+6100 sayılı Hukuk Muhakemeleri Kanunu’nun 30. maddesinde ise usul ekonomisi ilkesi düzenlenmiş, hâkimin, yargılamanın makul süre içinde ve düzenli bir biçimde yürütülmesini ve gereksiz gider yapılmamasını sağlamakla yükümlü olduğu belirtilmiştir.
+T.B.K. 61.maddesi "Birden çok kişi birlikte bir zarara sebebiyet verdikleri veya aynı zarardan çeşitli sebeplerden dolayı sorumlu oldukları takdirde haklarında müteselsil sorumluluğa ilişkin hükümler uygulanır." hükmünü öngörmektedir.
+Somut olayda, istemin trafik kazasından kaynaklanan cismani zarar nedeniyle uğranılan maddi ve manevi tazminat istemine ilişkin olduğu, davanın Asliye Ticaret Mahkemesine açıldığı ve anılan mahkemece de davalı Generali Sigorta aleyhine açılan dava yönünden dosyanın tefrik edildiği, eldeki davanın ise araç işleteni ve sürücüsü aleyhine devam ettirilerek Asliye Hukuk Mahkemesine görevsizlik kararı verildiği anlaşılmaktadır. Her ne kadar dosya sigorta şirketi yönünden tefrik edilmiş ise de, davalı sigorta şirketi, araç işleteni ve sürücüsüne karşı birlikte açılan ancak sonrasında tefrik edilen davalar arasında bağlantı olduğu, biri hakkında verilecek kararın diğerini etkileyeceği kuşkusuzdur. Hal böyle olunca, açıklanan maddi ve hukuksal olgulara göre usul ekonomisi ve daha isabetli bir karar verilmesi açısından, davanın tefrik kararı verilmeksizin Asliye Ticaret mahkemesinde görülüp sonuçlandırılması gerektiği gözetilmeden usul ekonomisine aykırı olarak yazılı olduğu biçimde hüküm kurulması doğru görülmemiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazının kabulü ile hükmün BOZULMASINA, peşin alınan harcın istek halinde temyiz eden davacıya geri verilmesine 15.10.2014 gününde oybirliğiyle karar verildi.
