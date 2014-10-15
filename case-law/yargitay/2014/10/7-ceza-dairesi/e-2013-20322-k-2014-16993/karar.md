@@ -1,0 +1,10 @@
+7. Ceza Dairesi 2013/20322 E. , 2014/16993 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5607 sayılı yasaya muhalefet
+HÜKÜM : Hükümlülük, müsadere
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Ele geçen eşyanın niteliğine ve suç tarihine göre, sanığın 5752 sayılı Yasa ile değişik 4733 sayılı Yasa'nın 8/4. maddesi uyarınca cezalandırılması gerektiği gözetilmeksizin yazılı şekilde hüküm tesisi aleyhe temyiz olmadığından, kaçakçılık suçunda kamu zararının "eşyanın ithalinde öngörülen gümrük vergileri ve diğer eş etkili vergiler ile mali yükler" toplam tutarının olduğu ve sanık tarafından giderilmediği cihetle, sanık hakkında bir daha suç işlemeyeceği hususunda mahkemeye olumlu kanaat gelmediği gerekçesiyle hükmün açıklanmasının geri bırakılmasına yer olmadığına karar verilirken, cezanın ertelenmesi halinde bir daha suç işlemeyeceği hususunda mahkemeye olumlu kanaat geldiğinden bahisle hapis cezasının ertelenmesine karar verilerek çelişkiye düşülmesi ve sanığın adli sicil kaydında yer alan mahkumiyet hükmünün Adli Sicil Kanununa göre silinme koşullarının oluşması sebebiyle hükmün açıklanmasının geri bırakılmasına engel teşkil etmeyeceği gözetilmeden, kasıtlı suçtan mahkumiyetinin bulunduğundan bahisle hükmün açıklanmasının geri bırakılmasına yer olmadığına karar verilmesi, bozma sebebi yapılmayarak yapılan incelemede;
+Suçtan doğrudan doğruya zarar görmeyen ve katılma hakkı bulunmayan Gümrük İdaresinin davaya katılan olarak kabul edilip lehine vekalet ücretine hükmolunması,
+Yasaya aykırı, sanığın temyiz itirazları bu nedenle yerinde görüldüğünden ve bu husus yeniden yargılamayı gerektirmediğinden, 5320 sayılı yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 322. maddesi gereğince, hüküm fıkrasından vekalet ücretine ilişkin kışımın çıkarılmasına, sair hususların aynen bırakılması suretiyle hükmün DÜZELTİLEREK ONANMASINA, 15/10/201/4 günü oybirliğiyle karar verildi.
