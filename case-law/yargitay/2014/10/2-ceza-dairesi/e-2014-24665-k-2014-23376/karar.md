@@ -1,0 +1,8 @@
+2. Ceza Dairesi 2014/24665 E. , 2014/23376 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Ceza Mahkemesi
+SUÇ : Kasten yaralama, kişilerin huzur ve sükununu bozma
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+Dairemizin 21.10.2103 tarih ve 2011/36077 Esas, 2013/23586 Karar sayılı ilamı ile sanık ...'in temyiz isteminin, kendisi hakkında kasten yaralama, kişilerin huzur ve sükununu bozma suçlarından kurulan mahkumiyet hükümlerine yönelik olduğu, katılan sanık ... hakkında hakaret suçundan verilen hükme yönelik bir temyiz isteminin ise bulunmadığı belirlenerek, iddianamedeki anlatıma, 2797 sayılı Yargıtay Kanununun 14. maddesine, Yargıtay Büyük Genel Kurulu'nun 12.05.2011 gün ve 2011/1 sayılı iş bölümü kararına, temyiz isteğinin içeriğine göre, sanık ...'e yüklenen temyize konu suçlardan en ağır cezayı içeren ve 5237 sayılı TCK'nun 86/2. maddesinde düzenlenen kasten yaralama suçunun temyiz incelemesinen Yargıtay 3. Ceza Dairesinin görevine dahil olduğu anlaşılmakla dairemizin görevsizliğine dair kararından sonra dosyanın gönderildiği Yargıtay 3. Ceza Dairesi'nin, temyiz incelemesi görevinin 4. Ceza Dairesi'ne ait olduğuna ilişkin 12.03.2014 tarih ve 2013/29322 Esas, 2014/10439 Karar sayılı kararı, ardından ise 4. Ceza Dairesinin dosyayı inceleme görevinin dairemize ait olduğuna ilişkin 05.06.2014 gün 2014/15486-20532 Esas-Karar sayılı kararı ile oluşan görev uyuşmazlığının çözümlenmesi için dosyanın Yargıtay Ceza Daireleri Başkanlar Kurulu'na gönderilmesi gerekirken, yeniden dairemize gönderildiği belirlenmekle, görev uyuşmazlığının çözümlenmesi için dosyanın Yargıtay Ceza Daireleri Başkanlar Kurulu'na GÖNDERİLMESİNE, 15.10.2014 gününde oybirliğiyle karar verildi.
