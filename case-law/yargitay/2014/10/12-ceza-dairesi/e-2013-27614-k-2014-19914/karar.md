@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2013/27614 E. , 2014/19914 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm : TCK'nın 85/1, 62, 50/4, 50/1-a, 52/2-4, 63. maddeleri gereğince mahkûmiyet
+
+Taksirle öldürme suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanığın, idaresindeki kum yüklü kamyon ile, meskun mahal dışındaki olay mahalli orta refüj aralığından dönüş yapmak amacıyla kontrolsüz şekilde anayola çıkış yaparak, ilk geçiş hakkını vermediği solundan gelen motosiklet sürücüsünün önünü kapatması neticesi, orta refüj ile bölünmüş yolda seyir halinde olan motosiklet sürücüsünün duramayarak kontrolsüz şekilde dönüş yapmak üzere refüj aralığına yönelen sanığın idaresindeki kamyonun sol yan kısmına çarparak ölmesi şeklinde gerçekleşen olayda, sanığın kusurunun yoğunluğu gözetilerek, alt sınırdan daha fazla uzaklaşılarak hak ve nasafete uygun bir ceza tayininin gerektiği gözetilmeden, ayrıca sanık hakkında hükmolunan 2 yıl 2 ay hapis cezasından TCK'nın 62. maddesi gereğince 1/6'sı kadar indirim yapılması sonucu 1 yıl 9 ay 20 gün hapis cezası yerine 1 yıl 9 ay 15 gün hapis cezası olarak belirlenmesi ve sonuç cezanın adli para cezasına çevrilmesi sırasında, 650 gün yerine 645 gün üzerinden yine hesap hatası neticesi sanığa 12.900 TL adli para cezası hükmedilmek suretiyle eksik ceza tayini, aleyhe temyiz bulunmadığından bozma nedeni yapılamıştır
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafinin, kusura, erteleme veya hükmün açıklanmasının geri bırakılması kararı verilmesi gerektiğine ilişkin temyiz itirazlarının reddiyle, eleştirilen hususlar dışında sair yönleri usul ve kanuna uygun bulunan hükmün isteme uygun olarak ONANMASINA, 15.10.2014 tarihinde oybirliğiyle karar verildi.
