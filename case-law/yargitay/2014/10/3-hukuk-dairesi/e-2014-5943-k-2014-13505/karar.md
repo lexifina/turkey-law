@@ -1,0 +1,8 @@
+3. Hukuk Dairesi 2014/5943 E. , 2014/13505 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen harici taşınmaz satımına dayalı sebebsiz zenginleşme davasının yapılan muhakemesi sonunda mahalli mahkemece verilen hüküm davalı vekili tarafından temyiz edilmiştir.
+Y A R G I T A Y K A R A R I
+Temyiz isteminin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:Dosyadaki yazılara, kararın dayandığı delillerle kanuni gerektirici sebeplere, kararın bozmaya uygun olmasına ve delillerin takdirinde bir isabetsizlik görülmemesine göre, davalı vekilinin sair temyiz itirazları yerinde değildir.Dava sebepsiz zenginleşmeye dayanan iade davasıdır. BK.101/1 maddesi uyarınca muaccel bir borcun borçlusu, alacaklının ihtarı ile mütemerrit olur. Bu nedenle, sebepsiz zenginleşmede gecikme faizi yürümesi için borçlunun yani haksız mal edinenin ya bir ihtar ile ya da aleyhine bir dava açılmak suretiyle temerrüde düşürülmesi gerekir. BK. nun 101. maddesi uyarınca; davalının dava tarihinden önce temerrüde düşürüldüğü ispat edilmediğinden, sebebsiz zenginleşmeden kaynaklanan alacağa dava tarihinden itibaren faize hükmedilmesi gerekirken, alacağın ödendiği tarihten itibaren faize hükmedilmesi doğru görülmemiştir.
+Ancak, bu hususun düzeltilmesi yeniden yargılamayı gerektirmediğinden bu yöne ilişen temyiz itirazlarının kabulü ile hükmün birinci fıkrasında yer alan “..29.06.2010 tarihinden itibaren..” ifadesinin karar metninden çıkartılarak yerine "..dava tarihinden itibaren...” ifadesinin yazılması suretiyle hükmün düzeltilmesine ve düzeltilmiş bu şekliyle ONANMASINA, 2.151,00 TL bakiye temyiz harcının temyiz edene yükletilmesine, 16.10.2014 tarihinde oybirliği ile karar verildi.
