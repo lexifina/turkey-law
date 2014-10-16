@@ -1,0 +1,22 @@
+17. Hukuk Dairesi 2014/12119 E. , 2014/13555 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Tapu kaydında düzeltme istemine ilişkin davada ... 17. Asliye Hukuk Mahkemesi ve ... 6. Sulh Hukuk Mahkemelerince ayrı ayrı görevsizlik kararı verilmesi nedeni ile yargı yerinin belirlenmesi için gönderilen dosya içindeki tüm belgeler incelendi, gereği düşünüldü:
+
+-K A R A R-
+
+Dava,tapu kaydında kimlik bilgilerinin düzeltilmesi istemine ilişkindir.
+Asliye Hukuk Mahkemesince, davanın çekişmesiz yargı işi olduğu gerekçesiyle görevsizlik kararı verilmiştir.
+Sulh Hukuk Mahkemesi ise, mülkiyetin tespiti davası olduğu, çekişmesiz yargı işi olmadığı gerekçesiyle görevsizlik kararı vermiştir.
+Somut olayda davacı, dava konusu taşınmazın malik hanesinde ismi yazılı olan...ve ... kızı ...’nin mirasbırakanları olan dedesi ve babanesi olduğunu ileri sürerek bunun tespit edilmesini ve tapu kayıtlarının nüfus kayıtlarına uygun hale getirilmesini talep etmektedir.
+Bu tür taleplerle, Tapu Sicil Tüzüğünün 25. maddesinde belirtilen ve kütükte bulunması zorunlu olan kimlik bilgilerinden tapu malikinin adı ve soyadı, baba adı ile edinme nedeni, tarih ve yevmiye numarasına ilişkin yanlış yazılan bilgilerin düzeltilmesi istenebilir.
+6100 sayılı Hukuk Muhakemeleri Kanununun 382/1 maddesinde; “Çekişmesiz yargı, hukukun mahkemelerce, aşağıdaki üç ölçütten birine veya bir kaçına göre bu yargıya giren işlere uygulanmasıdır.” hükmüne yer verilmiş; bu ölçütler ise ilgililer arasında uyuşmazlık olmayan haller, ilgililerin ileri sürebileceği herhangi bir hakkın bulunmadığı haller ve hakimin re’sen harekete geçtiği haller olarak ifade edilmiştir.
+Kanunda çekişmesiz yargı işlerinin neler olduğu önce genel çerçevesi belirlenerek, daha sonra da mümkün olduğunca sayılarak belirtilmiştir. Ancak bu sayma sınırlı olmadığından yasa maddesinde sayılmayan fakat çekişmesiz yargı ölçütlerini taşıyan diğer işlerin de çekişmesiz yargı işi olarak kabulü gerekir. Yani, 382. maddede sayılmamakla beraber çekişmesiz yargının ölçütlerinden birini veya birkaçını taşıyan bir iş de çekişmesiz yargı işi olarak değerlendirilebilir.
+Tapu kayıtlarında kimlik bilgilerinin düzeltilmesi taleplerinde, talep eden taraf tapu kayıtlarındaki kimlik bilgilerinin nüfus kayıtlarına uygun hale getirilmesini istemekte olup bu tür işlerde hasım gösterilen Tapu Müdürlüğü ile aralarında bir uyuşmazlık yoktur. Tapu Müdürlüğü davada sadece yasal hasım olarak yer almaktadır. Gerçekte yargılamada taraf değil, sadece ilgilidir. İlgililerin uzlaşması halinde çekişmenin ortadan kalktığından söz edilemez veya bu iş ilgili tarafın davayı kabulü sonuç doğurmaz. Taraflar arasında bu anlamda gerçek bir çekişmenin varlığı söz konusu değildir.
+Bu tür taleplerde yukarıda belirtildiği gibi talep edenlerin tapu kayıtlarının malik hanesindeki kimlik bilgilerinin nüfus kayıtlarına uygun biçimde düzeltilmesi dışında ileri sürebilecekleri herhangi bir hakları da bulunmamaktadır.
+Yine bu tür taleplerde, kimlik bilgilerinde düzeltme yapılması istenen tapu maliki ile ilgili araştırmada mülkiyet nakline neden olunmaması için, taraf delilleri dışında gerekli görülen hususlarda re'sen araştırma yapılması gerekmektedir. Ayrıca, bu yargılamanın sonucunda verilen kararlar kesin hüküm sayılmamaktadır. Kararın haksız veya hatalı görülmesi halinde ileri sürülen delillere göre yeniden düzeltme talebinde bulunulabilmesi, hükmün değiştirilebilmesi mümkündür.
+Bütün bu değerlendirmelere göre; tapu kayıtlarında kimlik bilgilerinin düzeltilmesi işleri de 6100 sayılı Hukuk Muhakemeleri Kanununun 382. maddesinde belirtilen çekişmesiz yargı işlerinden sayılmalıdır. Kaldı ki, 382. maddenin 2-ç/1 fıkrasında “Taşınmaz üzerinde taraf oluşturulmasına ve hak ihlaline sebebiyet vermeyecek düzeltmelerin yapılması” çekişmesiz yargı işi sayılmış olup, niteliği itibariyle tapu kayıtlarında kimlik bilgilerinin düzeltilmesi işleri de bu tanıma uymaktadır.
+Talep tarihi itibariyle yürürlükte bulunan 6100 sayılı Hukuk Muhakemeleri Kanununun 383. maddesine göre de, çekişmesiz yargı işlerinde görevli mahkeme, aksine bir düzenleme bulunmadığı sürece sulh hukuk mahkemeleridir. Bu itibarla, çekişmesiz yargı işi olan tapu kayıtlarında kimlik bilgilerinin düzeltilmesi taleplerine sulh hukuk mahkemelerince bakılması gerekir.
+SONUÇ: Yukarıda açıklanan nedenlerle; 6100 Sayılı HMK.'nın 21. Ve 22. maddeleri gereğince ... 6. Sulh Hukuk Mahkemesinin YARGI YERİ OLARAK BELİRLENMESİNE, 16.10.2014 gününde oybirliğiyle karar verildi.
