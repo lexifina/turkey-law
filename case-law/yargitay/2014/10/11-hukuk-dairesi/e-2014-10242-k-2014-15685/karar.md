@@ -1,0 +1,11 @@
+11. Hukuk Dairesi 2014/10242 E. , 2014/15685 K.
+
+"İçtihat Metni"MAHKEMESİ :FİKRİ VE SINAÎ HAKLAR HUKUK MAHKEMESİ
+
+Taraflar arasında görülen davada ... 4. Fikri ve Sınaî Haklar Hukuk Mahkemesi’nce verilen 13.05.2013 gün ve 2011/204-2013/111 sayılı kararı bozan Daire’nin 28.02.2014 gün ve 2013/13951-2014/3757 sayılı kararı aleyhinde davacı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği görüşülüp düşünüldü:
+Davacı vekili, müvekkilinin 10 yıldır TUS kitapları yayınladığını, ... isimli eserleri olduğunu, davalının da bu eserlerini taklit ederek ... isimli eseri piyasaya sürdüğünü ileri sürerek, FSEK'nin 68. maddesi uyarınca şimdilik 10.000 TL'nin davalıdan tahsilini talep ve dava etmiş, sonradan ıslah dilekçesiyle talebini yükseltmiştir.
+Davalı vekili, davanın reddini istemiştir.
+Mahkemece, davacının test kitabının sahibinin hususiyetini taşıyan eser mahiyetinde olduğu, davalının mali hakları davacıya ait olan eserlerin basımını yaptığı, FSEK'nin 68. maddesi uyarınca üç kat tazminat istenebileceği gerekçesiyle davanın kabulü ile 77.106 TL tazminatın son baskı tarihi olan 10.08.2010 tarihinden itibaren avans faiziyle birlikte davalıdan tahsiline dair verilen kararın davalı vekili tarafından temyiz edilmesi üzerine karar Dairemizin 28.02.2014 günlü ilamında açıklanan nedenlerle davalı yararına bozulmuştur.
+Davacı vekili karar düzeltme isteminde bulunmuştur.
+Yargıtay ilamında benimsenen gerektirici sebeplere göre, davacı vekilinin HUMK’nın 440. maddesinde sayılan hallerden hiçbirini ihtiva etmeyen karar düzeltme isteğinin reddi gerekir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacı vekilinin karar düzeltme isteğinin HUMK’nın 442. maddesi gereğince REDDİNE, alınması gereken 52,40 TL karar düzeltme harcı peşin ödenmiş olduğundan yeniden alınmasına yer olmadığına, 3506 sayılı Yasa ile değiştirilen HUMK'nın 442/3. maddesi hükmü uyarınca, takdiren 228,00 TL para cezasının karar düzeltilmesini isteyenden alınarak Hazine’ye gelir kaydedilmesine, 16.10.2014 tarihinde oybirliğiyle karar verildi.
