@@ -1,0 +1,9 @@
+16. Hukuk Dairesi 2014/12353 E. , 2014/11409 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında ... Köyü çalışma alanında bulunan 109 ada 177 ve 185 parsel sayılı 5.449,49 ve 6.009,47 metrekare yüzölçümündeki taşınmazlar Hazine tapu kaydının oluştuğu tarihten önce kazandırıcı zamanaşımı zilyetliği ile edinme koşullarının gerçekleştiği belirtilerek davalı ..., 109 ada 161 parsel sayılı 4.458,91 metrekare yüzölçümündeki taşınmaz aynı nedenle davalı ..., 109 ada 163 parsel sayılı 4.894,89 metrekare yüzölçümündeki taşınmaz aynı nedenle davalı ..., 109 ada 178 parsel sayılı 5.725,49 metrekare yüzölçümündeki taşınmaz aynı nedenle davalı ...., 109 ada 179 parsel sayılı 6.329,29 metrekare yüzölçümündeki taşınmaz aynı nedenle davalı ... adlarına tespit edilmiştir. Davacı Hazine tapu kaydına dayanarak dava açmıştır. Yargılama sırasında ... irsen intikal ve kazandırıcı zamanaşımı zilyetliğine dayanarak 109 ada 161 parsel sayılı taşınmazın adına tescili istemi ile davaya katılmıştır. Mahkemece, yapılan yargılama sonunda Hazine tarafından açılan davanın reddine, çekişmeli 109 ada 163, 177, 178, 179 ve 185 parsel sayılı taşınmazların tespit gibi tesciline, katılanın davasının kabulüne, 109 ada 161 parsel sayılı taşınmazın kadastro tespitinin iptali ile katılan ... adına tapuya kayıt ve tesciline karar verilmiş; hüküm, davacı Hazine vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, 16.10.2014 gününde oybirliği ile karar verildi.
