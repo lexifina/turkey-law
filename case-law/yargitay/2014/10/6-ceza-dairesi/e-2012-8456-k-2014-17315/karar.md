@@ -1,0 +1,9 @@
+6. Ceza Dairesi 2012/8456 E. , 2014/17315 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Suç eşyasınınsatın alınması veya kabul edilmesi
+HÜKÜM : Mahkumiyet
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya görüşüldü:
+
+İddianamedeki sevk maddesine, uygulamaya, temyizin kapsamına, Yargıtay Kanununun 14.maddesine ve 6110 sayılı Yasanın 8. maddesi ile 2797 sayılı Yargıtay Kanununun 14. maddesinde yapılan değişiklik ve 6110 sayılı Yasanın Geçici 1. maddesinin 2. fıkrası ve Yargıtay Büyük Genel Kurulu'nun 09.02.2012 gün ve 2012/1 sayılı kararları gereğince işin incelenmesinin Yargıtay 2. Ceza Dairesi’nin görevine ait bulunduğu anlaşıldığından, Dairemizin GÖREVSİZLİĞİNE, dosyanın ilgili daireye GÖNDERİLMESİNE, 16.10.2014 tarihinde oybirliğiyle karar verildi.
