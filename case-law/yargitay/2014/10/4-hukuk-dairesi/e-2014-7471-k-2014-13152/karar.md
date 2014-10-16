@@ -1,0 +1,16 @@
+4. Hukuk Dairesi 2014/7471 E. , 2014/13152 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki maddi ve manevi tazminat davasından dolayı yerel mahkemece verilen gün ve sayısı yukarıda yazılı kararın; Dairemizin 05/02/2014 gün ve 2013/4346-2014/1698 Sayılı ilamıyla onanmasına karar verilmiştir. Süresi içinde davacı vekili tarafından kararın düzeltilmesi istenilmiş olmakla HUMK’nun 440-442. maddeleri uyarınca tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+1-Temyiz ilamında bildirilen gerektirici nedenler karşısında Hukuk Usulü Muhakemeleri Kanunu’nun değişik 440. maddesinde sayılan nedenlerden hiç birine uygun olmayan davalının aşağıdaki bendin kapsamı dışında kalan kararın düzeltimesi itirazlar reddolunmalıdır.
+2- Davalının diğer karar düzeltme itirazına gelince; dava, haksız eyleme dayalı maddi ve manevi tazminat istemine ilişkindir. Mahkemece; davanın kısmen kabulüne dair verilen karar, Dairemizin 05/02/2014 tarih 2013/4346 Esas ve 2014/1698 Karar sayılı ilamı ile onanmış, davalı tarafından kararın düzeltilmesi istenilmiştir.
+Davacılar, davalının eylemi nedeniyle desteklerinin öldüğünü ileri sürerek destekten yoksun kalma tazminatı ve manevi tazminat isteminde bulunmuşlardır.
+Borçlar Yasası'nın 47. maddesi gereğince yargıcın, özel durumları göz önünde tutarak manevi zarar adı ile hak sahibine verilmesine karar vereceği para tutarı adalete uygun olmalıdır. Takdir edilecek bu tutar, zarara uğrayanda manevi huzuru doğurmayı gerçekleştirecek tazminata benzer bir işlevi (fonksiyonu) olan özgün bir nitelik taşır. Bir ceza olmadığı gibi malvarlığı hukukuna ilişkin bir zararın karşılanmasını da amaç edinmemiştir. O halde bu tazminatın sınırı onun amacına göre belirlenmelidir. Takdir edilecek tutar, var olan durumda elde edilmek istenilen doyum (tatmin) duygusunun etkisine ulaşmak için gerekli olan kadar olmalıdır. 22/06/1966 gün ve 7/7 sayılı Yargıtay İçtihadı Birleştirme Kararı'nın gerekçesinde takdir olunacak manevi tazminatın tutarını etkileyecek özel durum ve koşullar da açıkça gösterilmiştir. Bunlar her olaya göre değişebileceğinden yargıç, bu konuda takdir hakkını kullanırken ona etkili olan nedenleri de karar yerinde nesnel (objektif) ölçülere göre uygun (isabetli) bir biçimde göstermelidir.
+Davaya konu olayda; olay tarihi, olayın gelişim biçimi ve yukarıdaki ilkeler gözetildiğinde davacı ... yararına takdir edilen manevi tazminat tutarı fazladır. Davacı ... yararına daha alt düzeyde manevi tazminat takdir edilmek üzere kararın bozulması gerekirken onanması doğru bulunmadığından davalının karar düzeltme isteminin kabulüne karar verilmesi gerekmiştir.
+-/-
+-2-
+2014/7471-2014/13152
+
+SONUÇ: Davalının karar düzeltme isteğinin Hukuk Usulü Muhakemeleri Yasasının 440-442. maddeleri gereğince (2) nolu bentte gösterilen nedenle kabulü ile, Dairemizin 05/02/2014 tarih 2013/4346 Esas ve 2014/1698 Karar sayılı onama kararının kaldırılmasına, Mahkeme kararının yukarıda gösterilen nedenlerle BOZULMASINA, davalının öteki karar düzelteme itirazlarının (1) nolu bentte gösterilen nedenlerle reddine ve tashihi karar talep eden davalıdan önceki onama kararımızla alınan harç ile peşin alınan tashihi karar harcının istek halinde geri verilmesine 16/10/2014 gününde oybirliğiyle karar verildi.
