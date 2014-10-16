@@ -1,0 +1,12 @@
+12. Ceza Dairesi 2013/19435 E. , 2014/20006 K.
+
+"İçtihat Metni"Tebliğname no : 12 - 2012/196152
+Mahkemesi : Vize Asliye Ceza Mahkemesi
+Karar tarihi : 11/01/2012
+Numarası : 2009/134 - 2012/6
+Suç : 2863 sayılı Kanuna aykırılık
+
+2863 sayılı Kanuna aykırılık suçundan sanıkların mahkumiyetlerine ilişkin hükümler, sanıklar, mahalli Cumhuriyet savcısı ve üst Cumhuriyet savcısı tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanıkların, kazı yapmadıklarına, haklarında lehe hükümlerin uygulanmadığına ilişkin yerinde görülmeyen temyiz itirazlarının reddine, ancak;
+Sanıkların, fikir ve eylem birliği içerisinde hareket ederek, kültür varlıkları bulmak amacıyla, 2863 sayılı Kanunun 6. maddesi kapsamı dışında kalan Kıyıköy Kastro mevkinde izinsiz kazı çukuru açtıkları, sanıklar tarafından gerçekleştirilen eylemin, 5728 sayılı Kanun ile değişik 2863 sayılı Kanunun 74/1 maddesinde düzenlenen “kültür varlıkları bulmak amacıyla izinsiz kazı yapma” suçunu oluşturduğu, aynı Kanunun 74/2 maddesinde düzenlenen “izinsiz define araştırma” suçunun oluşabilmesi için, sanıkların sit alanı ya da korunması gerekli taşınmaz kültür varlığı niteliğini haiz yerde kazı eylemi olmaksızın, yüzeysel faaliyetler ile araştırma yapmış olmaları gerektiği, bu bakımdan, “kültür varlığı” ya da “define” bulmak kastı ile hareket edilmesinin anılan suçları birbirinden ayırmada esas alınacak bir kriter olmayıp, kazı fiilinin gerçekleşip gerçekleşmediği hususunun bu noktada belirleyici olduğu, dolayısıyla sanıklar hakkında 2863 sayılı Kanunun 74/1-1. cümlesine göre tayin edilecek temel cezadan, aynı maddenin 2. cümlesi uyarınca indirim yapılarak hüküm tesisi gerektiği gözetilmeksizin, “suça konu yerin sit alanı içinde kalmadığı, sanıkların kültür varlığı bulmak amacıyla hareket ettiklerine dair delil olmadığı” gerekçesine dayanılarak, hatalı nitelendirme ile “izinsiz define araştırma” suçundan mahkumiyet kararı verilmesi,
+Kanuna aykırı olup, mahalli ve üst Cumhuriyet savcılarının temyiz itirazları bu itibarla yerinde görüldüğünden, bu sebepten dolayı 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince hükümlerin, isteme aykırı olarak BOZULMASINA, 16/10/2014 tarihinde oybirliğiyle karar verildi.
