@@ -1,0 +1,14 @@
+15. Ceza Dairesi 2013/25858 E. , 2014/16668 K.
+
+"İçtihat Metni"Tebliğname No : 15 - 2012/101234
+MAHKEMESİ : Zonguldak 1. Asliye Ceza Mahkemesi
+TARİHİ : 29/12/2011
+NUMARASI : 2011/252 (E) ve 2011/378 (K)
+SUÇ : Mala zarar verme
+
+Dosya incelenerek gereği düşünüldü;
+Adli emanetin 2011/344 sırasına kayıtlı eşya hakkında mahkemesince her zaman karar verilmesi mümkün görülmüştür.
+Mala zarar verme suçu başkasının mülkiyetinde bulunan taşınır veya taşınmaz malın kısmen veya tamamen yıkılması, tahrip edilmesi, yok edilmesi, bozulması kullanılamaz hâle getirilmesi veya kirletilmesiyle oluşur. Bu bakımdan, söz konusu suç, seçimlik hareketli bir suçtur. Yıkma, yalnızca taşınmazlar için söz konusudur. Taşınmazın önceki kullanış biçimine uygun olarak bir daha kullanılamaz duruma getirilmesini ifade eder. Yok etme, suça konu şeyin maddî varlığını ortadan kaldırmaktır. Bozma, suça konu şeyin, amacına uygun olarak kullanılması olanağını ortadan kaldırmaktır. Kirletme, başkasının binasının duvarına yazı yazmak, resim yapmak, afiş ve ilân yapıştırmak şeklinde gerçekleştirilmektedir.
+Bahçesi olan aynı binada alt-üst katlarda ikamet eden ve "elti" olmakla akrabalıkları bulunan taraflardan Perihan'ın; katılan Hacer tarafından yaklaşık 15 yıl kadar önce bahçeye dikildiği söylenen ve 25.04.2011 tarihli tespit tutanağında belirlendiği şekliyle "çam ağacının dalını", kendisinin üç yıl kadar önce diktiği elma ağacına zarar verdiği gerekçesiyle kesmesi sonrası çıkan tartışma sonrası eve gelen ve tartışma vakasını öğrenen sanık Perihan'ın oğlu sanık Salih'in, adli emanete alınan balta ile bahçeye inip, yine anılan tutanakla tespit edildiği şekliyle bahçedeki çitin içindeki katılan Hacer tarafından dikildiği ileri sürülen 10 adet gül fidanını ve çitin ortasındaki kiraz fidanını kesmesi eylemlerinin "mala zarar verme" suçunu oluşturduğu iddia edilen somut olayda;
+Gerçeğin kuşkuya yer bırakmayacak biçimde belirlenebilmesi amacına yönelik olarak; katılan Hacer'in 15.08.2011 havale tarihli dilekçesi içeriği de nazara alınarak bahçesinde bina da bulunan ve ortak muristen intikal ettiği dile getirilen taşınmazın maliklerini de gösterir tedavüllü tapu kayıtları ile taşınmaz komşularını da gösterir krokisinin ve murisle miras ilişkilerini gösteren kayıtların ilgili birimlerden getirtilmesi, gerektiğinde ehil bilirkişiler refakate alınarak mahallinde keşif yapılıp rapor alınması, toplanan deliller birlikte değerlendirilerek varılacak sonuca göre sanıkların hukuki durumları ile suç vasfının takdir ve tayini gerekirken eksik soruşturmayla yazılı şekilde kararlar verilmesi,
+Bozmayı gerektirmiş, sanıklar müdafinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan "mala zarar verme" suçundan verilen "mahkumiyet" hükümlerinin bu sebeplerden dolayı 5320 sayılı Kanunun 8/1.maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, 16/10/2014 tarihinde oybirliğiyle karar verildi.
