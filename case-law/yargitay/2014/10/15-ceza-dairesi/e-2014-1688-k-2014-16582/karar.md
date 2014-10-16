@@ -1,0 +1,11 @@
+15. Ceza Dairesi 2014/1688 E. , 2014/16582 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Nitelikli dolandırıcılık, banka veya kredi kartlarının kötüye kullanılması
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+6545 sayılı Kanun'un 31. maddesiyle, 04/02/1983 tarih ve 2797 sayılı Yargıtay Kanunu'nun 14. maddesinde yapılan değişikliğin, 28/06/2014 tarih ve 29044 sayılı Resmi Gazete’de yayımlanarak yürürlüğe girdiği dikkate alınarak ve söz konusu Kanun değişikliğine göre, “Ceza dairelerinde, daireler arasındaki işbölümünün belirlenmesinde; mahkeme kararındaki nitelendirme, mahkumiyet dışındaki kararlarda ise iddianamede veya iddianame yerine geçen belgedeki nitelendirme esas alınır.” hükmüne yer verilmiş olunması karşısında;
+29.05.2012 tarihli kararda, sanığın 5237 sayılı TCK'nın 158/1-j ve 245/3 maddeleri gereğince nitelikli dolandırıcılık ve banka veya kredi kartlarının kötüye kullanılması suçlarından mahkumiyetine karar verilmiş olmakla,
+İncelenen dosya içeriğine göre; temyiz incelemesine konu suçlardan nitelikli dolandırıcılık suçunun cezası, 5237 sayılı TCK'nın 158/1-j maddesinde üç yıldan yedi yıla kadar hapis; banka veya kredi kartlarının kötüye kullanılması suçunun cezası ise 5237 sayılı TCK'nın 245/3 maddesi uyarınca dört yıldan sekiz yıla kadar hapis cezasından ibaret olduğu gözetildiğinde;
+Mahkumiyet kararındaki nitelendirme ve Yargıtay Kanunu'nun Değişik 14. maddesi gereğince temyiz incelemesi Yüksek (8.) Ceza Dairesi'nin görevi dahilinde olduğundan Dairemizin GÖREVSİZLİĞİNE, dosyanın ilgili Daireye gönderilmesine, 16.10.2014 tarihinde oybirliğiyle karar verildi.
