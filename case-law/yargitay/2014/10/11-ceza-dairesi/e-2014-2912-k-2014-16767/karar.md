@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2014/2912 E. , 2014/16767 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Mühür bozma
+HÜKÜM : TCK'nun 203/1, 62/1, 51/1, 51/3. maddeleri gereğince 5 ay hapis cezası ile cezalandırılmasına, cezanın ertelenmesine, 2 yıl süreyle denetime tabi tutulmasına
+
+Sanık hakkında elektrik enerjisi hakkında hırsızlık ve mühür bozma suçlarından verilen 18.01.2011 tarih ve 2010/863 Esas, 2011/1 Karar sayılı mahkumiyet hükümlerinin sanık tarafından yasal sürede temyiz edildiği, ancak aynı ilamda elektrik enerjisi hakkında hırsızlık suçundan kurulan hükmün Yargıtay Cumhuriyet Başsavcılığının 23.07.2012 tarihli yazısı ile 6352 sayılı Yasanın geçici 2/1-2. maddeleri uyarınca yeniden değerlendirilmesi için iadesi üzerine iade kapsamında bulunmayan mühür bozma suçundan yeniden kurulan 03.10.2012 tarihli hüküm hukuki değerden yoksun olduğundan, sanığın mühür bozma suçundan verilen 18.01.2011 tarihli ilk mahkumiyet hükmüne yönelik süresinde yaptığı temyizine hasren dosya incelenip gereği görüşüldü:
+Başbakanlık Özelleştirme İdaresi Başkanlığınca Dairemize gönderilen 12.11.2013 tarih ve 29415146-2525 sayılı cevabi yazıdan, suça konu mühürleme tutanağını düzenleyen ... Elektrik Dağıtım A.Ş'nin özelleştirmesinin mühürleme tarihinden sonra yapıldığı anlaşıldığından tebliğnamedeki bozma düşüncesine iştirak edilmemiştir.
+Toplanan deliller karar yerinde incelenip, sanığa yüklenen suçun sübutu kabul, soruşturma ve kovuşturma sonuçlarına uygun şekilde vasfı tayin, cezayı azaltıcı sebebin nitelik ve derecesi takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş,hükmün açıklanmasının geri bırakılmasına karar verilmeme gerekçesi gösterilmiş ve incelenen dosyaya göre verilen hükümde bir isabetsizlik görülmemiş olduğundan, sanığın yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA, 16.10.2014 gününde oybirliği ile karar verildi.
