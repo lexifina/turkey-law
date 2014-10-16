@@ -1,0 +1,12 @@
+(Kapatılan) 7. Hukuk Dairesi 2014/398 E. , 2014/18917 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Hukuk Mahkemesi
+Dava Türü : Alacak
+
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi taraf vekillerince istenilmekle, temyiz isteklerinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+1-Davalı temyizi yönünden; Dosyadaki yazılara, kararın dayandığı delillerle kanuni gerektirici sebeplere ve özellikle davalı vekilinin sunduğu temyiz dilekçesinde mahkeme kararının hangi nedenlerle bozulması gerektiğine dair temyiz nedeni bildirilmemiş olması, Dairemizce gerekçeli temyiz dilekçesi sunularak temyiz edilen dosyalarda da temyiz dilekçesinde belirtilen temyiz nedenleriyle bağlı kalınarak temyiz incelemesi yapılıyor olması ile yine mahkeme kararında Dairemizce kamu düzenini ilgilendiren ve re'sen bozma nedeni yapılmasını gerektirecek bir hata bulunmadığının anlaşılmasına göre davalı vekilinin bozma isteğinin reddine,
+2-Dosyadaki yazılara, hükmün Dairemizce de benimsenmiş bulunan yasal ve hukuksal gerekçeleriyle dayandığı maddi delillere ve özellikle bu delillerin takdirinde bir isabetsizlik görülmemesine göre, davacı vekilinin aşağıdaki bendin kapsamı dışında kalan temyiz itirazlarının reddine,
+3-Dava, su arıza ustası olarak davalı nezdinde çalışan davacının 6111 sayılı Kanunun 166.maddesi uyarınca naklen başka kuruma atanması nedeniyle davalı işyerindeki çalışmalarının karşılığı olarak ödenmeyen gece zammı, hafta tatili, ulusal bayram genel tatili, ilave tediye ve fazla mesai ücreti ile TİS gereği ödenmesi gereken sosyal yardımlardan oluşan işçilik alacaklarının ödetilmesi istemine ilişkindir.
+Mahkemece davanın kısmen kabulüne karar verilmiştir.
+Mahkemece reddedilen alacak miktarı 1.487,06 TL olmakla hüküm tarihinde yürürlükte bulunan 2012 tarihli Avukatlık Asgari Ücret Tarifesi dikkate alınmadan fazla avukatlık ücretine hükmedilmesi hatalı olup bozma sebebi ise de, bu yanlışlığın giderilmesi yeniden yargılamayı gerektirmediğinden karar bozulmamalı düzeltilerek onanmalıdır.
+SONUÇ: Temyiz olunan kararın yukarıda açıklanan nedenle hüküm fıkrasının 12.bendinden "1.320 TL" rakamının çıkarılarak yerine "440,00 TL" yazılmasına; kararın düzeltilmiş bu şekliyle ONANMASINA, peşin alınan temyiz harcının istek halinde davacıya iadesine, aşağıda yazılı temyiz harcının temyiz eden davalıya yükletilmesine, 16/10/2014 gününde oybirliğiyle karar verildi.
