@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2014/8720 E. , 2014/9802 K.
+
+"İçtihat Metni"Silahlı terör örgütü kurma ve yönetme ve silahlı terör örgütüne üye olma suçlarından sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; ... 5. Ağır Ceza Mahkemesiyle ... 6. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve ... 6. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 5. Ağır Ceza Mahkemesinin 15/04/2014 gün ve 2014/81 E. 2014/92 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 16/10/2014 tarihinde oybirliğiyle karar verildi.
