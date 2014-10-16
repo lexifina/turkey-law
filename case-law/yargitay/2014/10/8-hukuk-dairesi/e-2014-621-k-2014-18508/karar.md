@@ -1,0 +1,16 @@
+8. Hukuk Dairesi 2014/621 E. , 2014/18508 K.
+
+"İçtihat Metni"MAHKEMESİ : İzmir 8. İcra Hukuk Mahkemesi
+TARİHİ : 15/11/2013
+NUMARASI : 2013/627-2013/564
+
+Yukarıda tarih ve numarası yazılı Mahkeme kararının müddeti içinde temyizen tetkiki davacı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden Daire'ye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+
+KARAR
+
+Borçlu hakkında başlatılan menkul rehninin paraya çevrilmesi yolu ile takipte, ödeme emrinin bilatebliğ döndüğü, borçlunun borca itiraz ettiği, alacaklının talebi üzerine aracın muhafazasının yapılarak yediemine teslim edildiği anlaşılmıştır.
+Borçlu vekili İcra Mahkemesine başvurusunda, ödeme emrinin kendilerine tebliğ olunmadığını, belirterek aracın muhafaza altına alınması işleminin iptalini talep etmiştir.
+Mahkemece, taşıt rehninde takibin kesinleşmesi beklenmeksizin takipten yasaklanıp kıymet takdirinin yapılabileceği gerekçesi ile istemin reddine karar verilmiştir.
+İcra dosyasının incelenmesinde, takibin rehnin paraya çevrilmesi yoluyla ilamsız takip olduğu ödeme emrinin 05.09.2013 tarihinde bila tebliğ iade edildiği, 22.10.2013 tarihinde aracın mahafazaya alındığı anlaşılmaktadır.
+Taşınır rehninin paraya çevrilmesi yoluna ilişkin ilamsız takiplerde İİK'nun 147. maddesi göndermesi ile uygulanması gereken aynı Yasa'nın 62 ila 72. maddelerine göre süresi içinde yapılan itiraz ile takip durur, yapılan takiple birlikte rehinli aracın kaydı üzerine rehinli takibe başlandığına dair şerh verilmesi mümkün ise de; İİK'nun 150/d maddesindeki, satış hazırlıkları başlıklı kıymet taktiri ile ilgili hükmün, gayrimenkuller için uygulanacak ipoteğin paraya çevrilmesi yoluyla takiplere ilişkin olduğu, müşterek hükümler arasında yer almadığı, İİK'nun 150/h maddesinden 153. maddeye kadar müşterek hükümler arasında, belirtilen hususun düzenlenmediği, paraya çevrilme usulüyle ilgili atıf yapılan ve kıyasen uygulanacak hükümlerin de açıkça düzenlendiği, İİK'nun 150/g maddesinde, İİK'nun 150/d maddesinin kıyasen uygulanacak hükümler arasında bulunmadığı, kıyasen uygulanacağı belirtilen İİK'nun 92. madde de dahil diğer maddelerin ancak takibin kesinleşmesinden sonraki safhada uygulanabileceği, itiraz üzerine durması gereken takiplerde icra müdürlüğünce takiple birlikte kıymet taktiri için veya başka gerekçelerle rehin konusu aracın yakalanıp muhafaza altına alınması yönünde tedbirler uygulanamayacağı, belirtilen tedbirlerin ancak takibin rehnin paraya çevrilmesi yoluyla ilamlı takip olması halinde uygulanabileceği ve ilamsız takipte takip kesinleşmeden rehinli menkulun muhafazaya alınamayacağı gözetilerek şikayetin kabulüne karar verilmesi gerekirken yazılı şekilde reddine karar verilmesi isabetsiz olmuştur.
+SONUÇ:. Borçlu vekilinin temyiz itirazının kabulü ile Mahkeme kararının yukarıda yazılı nedenlerle, İİK'nun 366. ve HUMK'nun 428. maddeleri uyarınca BOZULMASINA, taraflarca HUMK'nun 388/4. (HMK m.297/ç) ve İİK'nun 366/3. maddeleri gereğince Yargıtay Daire ilamının tebliğinden itibaren ilama karşı 10 gün içinde karar düzeltme isteğinde bulunulabileceğine, 16.10.2014 tarihinde oybirliğiyle karar verildi.
