@@ -1,0 +1,10 @@
+11. Ceza Dairesi 2012/30008 E. , 2014/16784 K.
+
+"İçtihat Metni"Tebliğname No : 11 - 2010/191373
+MAHKEMESİ : İstanbul Anadolu 16. (Kartal 4.) Asliye Ceza Mahkemesi
+TARİHİ : 18/11/2009
+NUMARASI : 2007/879 (E) ve 2009/1205 (K)
+SUÇ : Resmi belgede sahtecilik
+
+Sanığın İstanbul Cumhuriyet Başsavcılığı'nda alınan 21.08.2006 tarihli ifadesinde suça konu çeki Bursa'da faaliyet gösteren A. K. isimli şahsa verdiği fason iş karşılığında aldığını ve bu şahsın çeki verirken keşideci firmanın temsilcisi olduğunu söyleyerek çeki adına düzenlediğini beyan etmesine rağmen Şişli Cumhuriyet Başsavcılığı'nda alınan 14.03.2007 tarihli beyanında A. K.'nın çeki alacaklı olduğu keşideci firmaya düzenlettirdiğini söyleyerek verdiğini ve çekin kendi adına düzenlenmesi nedeniyle keşideci firma adına fatura kestiğini savunduğu, sanığın beyanları arasında çelişkiler mevcut olduğu gibi ticari ilişki içinde bulunmadığı firma adına fatura düzenlemesinin hayatın olağan akışına da uygun olmadığının anlaşılması karşısında; gerçeğin şüpheye yer bırakmayacak şekilde tespiti bakımından, nüfus kaydına göre 11.02.2006 tarihinde öldüğü tespit edilen H. K.'nın sağlığında gerçekten konfeksiyon işi ile uğraşıp uğraşmadığının araştırılması, yine adı geçen şahsın sağlığında kullandığı tatbike medar yazı ve imza örneklerinin kamu kurum ve kuruluşları, seçim kurulları ve banka şubelerinden araştırılıp varsa getirtilerek suça konu çek üzerindeki yazı ve imzaların bu şahsın eli ürünü olup olmadığı konusunda bilirkişi incelemesi yaptırılması ve toplanan tüm deliller birlikte değerlendirilerek sonucuna göre sanığın hukuki durumunun belirlenmesi gerektiği gözetilmeden, eksik soruşturma ile yazılı şekilde beraatine karar verilmesi,
+Yasaya aykırı, katılan şirket vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükümlerin bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 16.10.2014 gününde oybirliği ile karar verildi.
