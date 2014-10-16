@@ -1,0 +1,13 @@
+7. Ceza Dairesi 2014/7487 E. , 2014/16939 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5607 sayılı yasaya aykırılık
+HÜKÜM : Hükümlülük, müsadere
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+1- Gümrük Müdürlüğüne izafeten hazine vekilinin temyiz istemine yönelik yapılan incelemede;
+Sanığın eyleminin suç tarihi ve ele geçen eşyanın niteliği itibariyle 5752 sayılı Yasa ile değişik 4733 sayılı Yasa kapsamında kaldığı cihetle, suçtan doğrudan doğruya zarar görmeyen Gümrük Müdürlüğünün davaya katılma ve hükmü temyize yetkisi bulunmadığından, Gümrük Müdürlüğü adına hazine vekilinin temyiz inceleme isteğinin 5320 sayılı yasanın 8/1.maddesiyle yürürlükte bulunan 1412 sayılı CMUK'nun 317.maddesi uyarınca REDDİNE,
+2- Sanığın temyiz istemine yönelik yapılan incelemede;
+a) Yargıtay CGK.nun 20.04.1999 gün ve 1999/61-74 sayılı Kararında belirtildiği gibi aynı suç işleme kararının varlığı, suçun işlenmesindeki özellikler, suçun işleniş biçimi, fiillerin işlendikleri yer ve işlenme zamanı, fiiller arasında geçen süre, mağdurların farklı olup olmadıkları, ihlal edilen değer ve yarar ile korunan değer ve yarar, olayların oluşum ve gelişimi ile tüm özellikleri değerlendirilerek belirlenecektir. Önceki ve sonraki eylemler arasında sübjektif bir bağlantı, aynı suç işleme kararı bulunduğunu gösterir. Bu nedenle, sanık ...'ün ticari amaçla bandrolsüz sigara satışı yaparken yakalandığı ve üzerine atılı eylemlerin benzer mahiyette olduğu dikkate alınarak, hakkında ... 1.Asliye Ceza Mahkemesinde yargılaması sonuçlandırılan ve dairemize gelen 2011/154 Esas sayılı dava dosyası daha olduğu anlaşılmakla, suç tarihine ve işlenen suçun niteliğine göre adı geçen sanığın eylemlerinin zincirleme biçimde kaçakçılık suçunu oluşturup oluşturmadığının takdir ve değerlendirilmesi bakımından dosyaların incelenmesi ve gerektiğinde birleştirilmesi hususu düşünülerek sonucuna göre sanığın hukuki durumunun değerlendirilmesi gerekirken yazılı şekilde hüküm tesisi,
+b) Sanığın tekerrüre esas alınan sabıkasının kesin nitelikte adli para cezası olduğu ve tekerrüre esas alınamayacağı, ancak sanığın ... 2.Asliye Ceza Mahkemesinin 21.12.2006 tarih ve 2000/303 Esas ve 2006/833 Karar sayılı mahkumiyet kararının tekerrüre esas olduğu anlaşıldığından, anılan kaydın tekerrüre esas alınması gerektiğinin gözetilmemesi,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün 5320 sayılı Yasa'nın 8/1.maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321.maddesi uyarınca BOZULMASINA, 16/10/2014 günü oybirliğiyle karar verildi.
