@@ -1,0 +1,18 @@
+17. Hukuk Dairesi 2014/10119 E. , 2014/13610 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+DAVACILAR 1-...
+2-...
+3-...
+4-...
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın kabulüne dair verilen hükmün süresi içinde davalı .... vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+-K A R A R-
+Davacı vekili, davalının trafik sigortacısı olduğu aracın sürücüsü olan davacılar desteğinin meydana gelen trafik kazasında vefat ettiğini belirterek fazlaya dair haklarını saklı tutarak eş için 700,00.-TL, çocukların her biri için ayrı ayrı 100,00.-TL olmak üzere toplam 1.000,00.-TL destek tazminatının dava tarihinden itibaren işleyecek avans faizi ile tahsilini talep etmiştir.
+Davalı .... vekili, davalıya sigortalı araç sürücüsünün kusuruyla meydana gelen kaza sonucu davacıların tazminat talep etme haklarının bulunmadığını, davacıların 3. kişi sayılamayacağını belirterek davanın reddini savunmuştur.
+Mahkemece, davanın kabulü ile davacılar için destekten yoksun kalma nedeni ile toplam 150.000,00.-TL maddi tazminatın dava tarihinden itibaren işleyecek avans faizi ile tahsiline karar verilmiş; hüküm, davalı .... vekili tarafından temyiz edilmiştir.
+1-Dosya içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp değerlendirilmesinde, özellikle davacıların, ölenin salt mirasçısı sıfatıyla değil, destekten yoksun kalan üçüncü kişi sıfatıyla dava açtıklarına, ölüm nedeniyle doğrudan davacılar üzerinde doğan destekten yoksunluk zararının oluşumundaki kusurun davacılara yansıtılamayacağına; dolayısıyla araç sürücüsü desteğin tam kusurlu olması halinde, desteğinden yoksun kalan davacıları etkilemeyeceğine; 2918 sayılı Karayolları Trafik Kanunu ve Karayolları Motorlu Araçlar
+Zorunlu Mali Sorumluluk Sigortası Genel Şartları’na göre, aracın zorunlu mali sorumluluk sigortacısı davalı ... şirketi, işletenin üçüncü kişilere verdiği zararları teminat altına aldığına ve olayda sürücü tam kusurlu olsa bile, destekten yoksun kalan davacılar da zarar gören üçüncü kişi konumunda bulunduğundan, davalı ... şirketinin sorumlu olacağına göre, davalı .... vekilinin aşağıdaki bendin kapsamı dışında kalan sair temyiz itirazlarının reddi gerekmiştir.
+2-Dava, 2918 sayılı Karayolları Trafik Kanunu kapsamında, haksız eyleme dayalı maddi tazminat istemine ilişkindir.
+Davalıya sigortalı araç özel araç olup, asıl zarar verenden istenilemeyecek ticari temerrüt faizinin, onun sorumluluğunu üstlenen davalı sigortadan da istenemeyeceği, dolayısıyla bu aracın haksız eyleminin de TTK'nın 3. maddesi uyarınca ticari iş niteliği taşımamasına, bu durumda da bu davalıdan ancak yasal faiz istenebileceğine, bu davalının hukuki sorumluluğunu üzerine alan davalı ... şirketinden de ancak aynı oranda temerrüt faizi istenebileceğine göre, davalı ... bakımından istem gibi ticari işlerde öngörülen temerrüt faizine hükmedilmesi doğru görülmemiştir.
+Ne var ki, bu bentte açıklanan yanılgıların giderilmesi yargılamanın tekrarını gerektirir nitelikte görülmediğinden hükmün 6100 sayılı HMK’nın geçici 3/II maddesi delaletiyle 1086 sayılı HMUK’nın 438/7 maddesi uyarınca düzeltilerek onanmasına karar vermek gerekmiştir.
+SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle, davalı .... vekilinin sair temyiz itirazlarının reddine; (2) numaralı bentte açıklanan nedenlerle davalı .... vekilinin temyiz itirazlarının kabulü ile, hüküm fıkrasının 1. bendindeki “avans faiziyle" ibarelerinin çıkarılarak yerine “yasal faiziyle” ibaresinin yazılmasına ve hükmün bu şekli ile DÜZELTİLEREK ONANMASINA, peşin alınan harcın istek halinde temyiz eden davalıya geri verilmesine 16.10.2014 gününde oybirliğiyle karar verildi.
