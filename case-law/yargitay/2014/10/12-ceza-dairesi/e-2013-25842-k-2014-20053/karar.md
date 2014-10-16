@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2013/25842 E. , 2014/20053 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : 2863 sayılı Kanuna aykırılık
+Hüküm : Tüm sanıklar hakkında; 5271 sayılı CMK'nın 223/2-e maddesi uyarınca Beraat
+
+2863 sayılı Kanuna aykırılık suçundan sanıkların beraatlerine ilişkin hüküm, sanıklar müdafii ve şikayetçi temsilcisi tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Suçtan zarar gören ... adına müdür vekilinin temyiz istemi davaya katılma talebi olarak değerlendirilmiş olup, tebliğnamedeki (1) numaralı bozma görüşüne iştirak edilmeyerek, şikayetçi kurumun 5271 sayılı CMK'nın 237/2 maddesi uyarınca kamu davasına katılan olarak kabulüne karar verilmek suretiyle yapılan incelemede;
+Yapılan yargılama sonunda, yüklenen suçun sanıklar tarafından işlendiğinin sabit olmadığı, sanıkların müsnet suçu işlediklerine dair husumetli oldukları tanık ...'in beyanı dışında mahkumiyetlerine yeterli, her türlü şüpheden uzak, kesin ve inandırıcı delil bulunmadığı, gerekçeleri gösterilerek mahkemece kabul ve takdir kılınmış olduğundan, katılan temsilcisinin, beraat kararının yasal koşullarının oluşmadığına ilişkin yerinde görülmeyen temyiz itirazlarının reddine, ancak;
+Beraat eden sanıkların, aynı vekaletname ile ortak müdafii tayin etmeleri karşısında, her bir sanık lehine karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi uyarınca ayrı vekalet ücretine hükmedilmesi gerektiğinin gözetilmemesi,
+Kanuna aykırı olup, hükmün bu nedenle 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince BOZULMASINA; ancak, yeniden yargılamayı gerektirmeyen bu hususta aynı Kanunun 322. maddesi uyarınca karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden; hüküm fıkrasının (3) numaralı bendinin, “Kendilerini vekil ile temsil ettiren sanıklar lehine karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi uyarınca 1.100'er TL vekalet ücretinin hazineden alınarak sanıklara ayrı ayrı verilmesine” şeklinde düzeltilmesi suretiyle sair yönleri usul ve kanuna uygun bulunan sanıkların beraatlerine ilişkin hükmün DÜZELTİLEREK ONANMASINA, 16/10/2014 tarihinde oybirliğiyle karar verildi.
