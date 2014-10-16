@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2014/7641 E. , 2014/16721 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Ceza Mahkemesi
+SUÇ : Alacaklıyı zarara uğratmak için mevcudu eksiltmek
+HÜKÜM : Mahkumiyet
+
+Sanık müdafiinin yüzüne karşı verilen hükümde temyiz süresinin kararın tebliğinden itibaren iki hafta olarak gösterilmesi, sanık müdafiine gerekçeli kararın 27.08.2012 tarihinde tebliğ edilip, temyiz isteminin 10.09.2012 tarihinde yapılması karşısında, kararda temyiz hakkının başlama ve süresinin yanlış gösterilmesinin sanık aleyhine değerlendirilemeyeceğinden, sanık müdaafiinin temyiz isteminin süresinde olduğu kabul edilerek, tebliğnamedeki düşünceye iştirak edilmemiştir.
+Şikayet dilekçesinde özetle, borçlu sanık ...'in taşınmazına, sanık ... lehine alacaklıyı zarara sokmak kastıyla ipotek tesis edildiğinden, sanıkların İİK'nun 331. maddesi uyarınca cezalandırılmaları istemiyle şikayette bulunulduğu, hükümden sonra şikayetçi vekilinin 23.07.2012 havale tarihli dilekçesi ile sanıklardan ... hakkındaki şikayetten vazgeçtiği, mahkemenin 03.08.2012 tarihli ek kararı ile de şikayetten vazgeçme nedeni ile sanıklardan ... hakkındaki cezanın İİK'nun 354. maddesi uyarınca düşürülmesine karar verildiği, sanıklara atılı suçun iştirak halinde işlendiği, 5237 sayılı TCK'nun 73/5. maddesi uyarınca iştirak halinde işlenen suçlarda sanıklardan birisi hakkındaki vazgeçmenin, diğerine de sirayet edeceğinin gözetilmemesi,
+Yasaya aykırı, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca istem gibi BOZULMASINA, ancak bu husus yeniden yargılama yapılmasını gerektirmediğinden aynı Yasa'nın 322. maddesinde öngörülen yetkiye dayanılarak sanıklardan ... hakkındaki davanın, İİK'nun 354. maddesi gereğince DÜŞÜRÜLMESİNE, 16.10.2014 gününde oybirliği ile karar verildi.
