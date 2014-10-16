@@ -1,0 +1,10 @@
+8. Hukuk Dairesi 2013/23813 E. , 2014/18473 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+DAVA TÜRÜ : Muhdesat aidiyetinin tespiti
+
+... ile ... ve ... aralarındaki muhdesat aidiyetinin tespiti davasının kabulüne Nazilli 2. Asliye Hukuk Mahkemesi'nden verilen 22/11/2012 gün ve 305/253 sayılı hükmün Yargıtay'ca incelenmesi davalı ... vekili tarafından süresinde istenilmiş olmakla; dosya incelendi, gereği düşünüldü:
+
+KARAR
+
+İddia ve savunmaya, duruşma tutanaklarına yansıyan bilgi ve belgelere, bu yolla saptanan dava niteliğine, hükme dayanarak yapılan uzman bilirkişi raporunun niteliği, içeriği ve dosya kapsamından toplanıp değerlendirilen delillere, delillerin takdir, tahlil ve tartışımına ilişkin hükümde gösterilen gerekçelere göre, dava konusu muhdesatın davacı tarafça meydana getirildiğinin belirlenmesinde bir isabetsizlik bulunmayıp davalı tarafın sair temyiz itirazları yerinde değildir. Ne var ki, gerek eski Medeni Kanun ve gerekse sonradan yürürlüğe geren Türk Medeni Kanunu hükümlerine göre arz üzerindeki bütünleyici parça nitelikli muhtesatların mülkiyetinin arzın mülkiyetine tabi olduğu gözetildiğinde, sadece muhtesatın davacı tarafça meydana getirildiğinin tespitine karar verilmekle yetinilmesi, mülkiyetin tespiti isteminin ise reddine karar verilmesi gerekirken, yazılı şekilde hüküm kurulması isabetsiz, davalı tarafın temyiz itirazları bu nedenlerle yerinde ise de, yanılgının giderilmesi yargılamanın tekrarını gerektirmediğinden, hüküm yerinin birinci fıkrasından "...mülkiyetinin davacı ...'a ait olduğunun..." sözlerinin çıkarılmasına, yerine "... Davacı ... tarafından meydana getirildiğinin..." sözlerinin yazılmasına, hükmün düzeltilen bu şekli ile ONANMASINA, taraflarca HUMK'nun 388/4. (HMK m.297/ç) ve HUMK'nun 440/I maddeleri gereğince Yargıtay Daire ilamının tebliğinden itibaren ilama karşı 15 gün içinde karar düzeltme isteğinde bulunulabileceğine ve 408,25 TL peşin harcın istek halinde temyiz eden davalı ...'e iadesine, 16.10.2014 tarihinde oybirliğiyle karar verildi.
