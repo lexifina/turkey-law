@@ -1,0 +1,7 @@
+8. Ceza Dairesi 2014/25517 E. , 2014/22566 K.
+
+"İçtihat Metni"Hükümlü ... hakkında 5728 sayılı Kanunun 562. maddesi ile değişik 5271 sayılı Ceza Muhakemesi Kanununun 231. maddesinin uygulanması konusunda vaki talep üzerine yapılan yargılama sonunda; hükmün açıklanmasının geri bırakılmasına ilişkin verilen karardan sonra yeniden suç işlemesi nedeniyle, açıklanması geri bırakılan hükmün açıklanmasına, 6136 sayılı Yasanın 13/1. madde ve fıkrası uyarınca hükümlülüğüne dair (...) 1. Ceza Mahkemesinden verilen 03.12.2013 gün ve 2013/433 esas, 2013/553 karar sayılı hükmün süresi içinde Yargıtay'ca incelenmesi hükümlü tarafından istenilmiş olduğundan dava evrakı C.Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+
+Gereği görüşülüp düşünüldü:
+
+Hükmün kesinleşmesinden sonra, infaz aşamasında lehe yasa değerlendirmesi talebi üzerine verilen hükmün açıklanmasının geri bırakılmasına ilişkin ek karar sonrası sanığın yeni suç işlediğinden bahisle verilen karara karşı 5275 sayılı Ceza ve Güvenlik Tedbirlerinin İnfazı Hakkında Kanunun 98 ve 101. maddeleri uyarınca itiraz yasa yoluna başvurulabileceği, bu tür kararların temyizinin mümkün olmadığı anlaşıldığından, hükümlünün temyiz isteğinin CMUK.nun 317. maddesi uyarınca (REDDİNE), CMK.nun 264. maddesi gereğince mercide yanılma nedeniyle temyiz dilekçesinin itiraz olarak kabulü ile gereğinin mahallinde takdir ve ifasına, 16/10/2014 gününde oybirliğiyle karar verildi.
