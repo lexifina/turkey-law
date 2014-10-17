@@ -1,0 +1,17 @@
+17. Hukuk Dairesi 2014/12517 E. , 2014/13728 K.
+
+"İçtihat Metni"
+MAHKEMESİ : ...(Kapatılan) 2. Asliye
+Ticaret Mahkemesi
+
+Taraflar arasındaki davada ... 4. Asliye Hukuk Mahkemesi ve ... 2. Asliye Ticaret Mahkemelerince ayrı ayrı görevsizlik kararı verilmesi nedeni ile yargı yerinin belirlenmesi için gönderilen dosya içindeki tüm belgeler incelendi, gereği düşünüldü:
+
+- K A R A R -
+Dava, maddi ve manevi tazminat istemine ilişkindir.
+Asliye Hukuk Mahkemesince, uyuşmazlığın zorunlu mali mesuliyet ... poliçesine dayandığı gerekçesiyle görevsizlik yönünde hüküm kurulmuştur.
+Asliye Ticaret Mahkemesi ise, davanın haksız fiil hükümlerine göre çözülmesi gerektiği belirtilerek görevsizlik kararı verilmiştir.
+Haksız fiil 6098 Sayılı Türk Borçlar Kanunu'nun 49 ve devamı maddelerinde düzenlenmiş, tazminatın mahiyeti ve kapsamı hakkında çeşitli hükümlere yer verilmiştir.
+Diğer taraftan, dava tarihi itibariyle yürürlükte bulunan 6102 Sayılı Türk Ticaret Kanunu'nun 1483/I. maddesinde sigortacıların diğer kanunlardaki hükümler saklı kalmak üzere faaliyet gösterdikleri dalların kapsamında bulunan zorunlu sigortaları yapmaktan kaçınamayacakları belirtilmiş, aynı yasanın 4/I-a maddesinde de, her iki tarafın da ticari işletmesiyle ilgili hususlardan doğan hukuk davaları ve çekişmesiz yargı işleri ile tarafların tacir olup olmadıklarına bakılmaksızın, bu kanunda öngörülen hususlardan doğan hukuk davaları ve çekişmesiz yargı işlerinin ticari dava ve ticari nitelikte çekişmesiz yargı işi sayılacağı açıkça düzenlenmiştir.
+Somut olayda davacı, davalı tarafından sigortalanan araç nedeniyle meydana gelen kaza neticesinde araçta oluşan hasar bedelinin ve manevi tazminatın davalılardan tahsilini
+talep etmektedir. Bu durumda uyuşmazlık, davalı ... açısından ... poliçesindeki miktar ile sınırlı olarak ödeme yapılmasına ilişkin olup, zorunlu sigortanın 6102 Sayılı TTK.nda düzenlenmesine göre ticari dava niteliğindeki uyuşmazlığın Ticaret Mahkemesinde görülüp sonuçlandırılması gerekmektedir.
+SONUÇ: Yukarıda açıklanan nedenlerle; 6100 Sayılı HMK.’nın 21. ve 22. maddeleri gereğince ... 2. Asliye Ticaret Mahkemesi'nin YARGI YERİ OLARAK BELİRLENMESİNE, 17.10.2014 gününde oybirliğiyle karar verildi.
