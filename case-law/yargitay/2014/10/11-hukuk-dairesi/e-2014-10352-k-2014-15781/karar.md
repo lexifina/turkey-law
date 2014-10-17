@@ -1,0 +1,11 @@
+11. Hukuk Dairesi 2014/10352 E. , 2014/15781 K.
+
+"İçtihat Metni"MAHKEMESİ :TİCARET MAHKEMESİ
+
+Taraflar arasında görülen davada ... (Kapatılan) 37. Asliye Ticaret Mahkemesi’nce verilen 16.04.2013 gün ve 2013/37-2013/63 sayılı kararı bozan Daire’nin 04.03.2014 gün ve 2013/13871-2014/4055 sayılı kararı aleyhinde davalı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği görüşülüp düşünüldü:
+Davacı vekili, dava dışı şirket ile müvekkili şirket arasında gerçekleşen ticari ilişki neticesinde 12.650 TL bedelli 30.12.2010 tarihli ...'den verilme çek karnesinden bir adet çekin müvekkili şirkete keşide edilerek verildiğini, çekin karşılıksız çıktığını, yapılan icra takibinin aciz vesikasına bağlandığını, takibe konu çek sebebiyle müvekkili şirketin 15.179,48 TL zarara uğradığını, davalı bankanın özen borcuna aykırı davranarak dava dışı şirket lehine güven yaratarak müvekkili şirketin dava dışı şirketle ticari münasebet kurmasına neden olduğunu, davalının kusuru oranında sorumluluğu bulunduğunu ileri sürerek, davalıdan kusuru oranında tazminatın faizi ile birlikte tahsiline karar verilmesini talep ve dava etmiştir.
+Davalı vekili, davanın reddini istemiştir.
+Mahkemece, iddia, savunma ve tüm dosya kapsamına göre; davanın reddine dair verilen kararın davacı vekilince temyizi üzerine karar Dairemizce bozulmuştur.
+Davalı vekili, bu kez karar düzeltme isteminde bulunmuştur.
+Yargıtay ilamında benimsenen gerektirici sebeplere göre, davalı vekilinin HUMK’nın 440. maddesinde sayılan hallerden hiçbirini ihtiva etmeyen karar düzeltme isteğinin reddi gerekir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davalı vekilinin karar düzeltme isteğinin HUMK’nın 442. maddesi gereğince REDDİNE, alınması gereken 52,40 TL karar düzeltme harcı peşin ödenmiş olduğundan yeniden alınmasına yer olmadığına, 3506 sayılı Yasa ile değiştirilen HUMK'nın 442/3. maddesi hükmü uyarınca, takdiren 228,00 TL para cezasının karar düzeltilmesini isteyenden alınarak Hazine’ye gelir kaydedilmesine, 17.10.2014 tarihinde oybirliğiyle karar verildi.
