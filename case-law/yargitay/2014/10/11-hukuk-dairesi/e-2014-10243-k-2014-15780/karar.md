@@ -1,0 +1,11 @@
+11. Hukuk Dairesi 2014/10243 E. , 2014/15780 K.
+
+"İçtihat Metni"MAHKEMESİ :FİKRİ VE SINAÎ HAKLAR HUKUK MAHKEMESİ
+
+Taraflar arasında görülen davada ... 4. Fikri ve Sınaî Haklar Hukuk Mahkemesi’nce verilen 13/05/2013 gün ve 2012/6-2013/116 sayılı kararı bozan Daire’nin 17/02/2014 gün ve 2013/13997-2014/2749 sayılı kararı aleyhinde davacı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği görüşülüp düşünüldü:
+Davacı vekili, müvekkili şirketin 2009/66785 sayılı ''...+şekil'' unsurlu marka başvurusuna, davalının KHK'nın 8/1-b maddesi uyarınca 186941, 2000/10416 sayılı markalarını mesnet göstererek yaptığı itirazın, TPE tarafından kabul olunarak başvurunun YİDK'nın 2011-M-4090 sayılı kararı ile reddedildiğini, müvekkilinin tekstil ürünleri imal ettiğini, dava konusu marka ile satış yaptığını, bu marka için yatırımlarda bulunduğunu, markaya ayırt edicilik kazandırdığını, markanın asıl unsurunun ... olduğunu, 2 C harfi arasında I harfinin bulunduğunu, davalı şirket markasının ise iç içe geçmiş 2 C harfi olduğunu, tüketicilerin markaları karıştırmadıklarını, markalar arasında benzerlik bulunmadığını ileri sürerek YİDK kararının iptaline karar verilmesini talep ve dava etmiştir.
+Davalılar vekilleri, davanın reddini savunmuşlardır.
+Mahkemece, davanın kabulü ile TPE YİDK'nın 2011-M-4090 sayılı kararının iptaline dair verilen kararın davalılar vekillerince temyizi üzerine karar Dairemizce bozulmuştur.
+Davacı vekili, bu kez karar düzeltme isteminde bulunmuştur.
+Yargıtay ilamında benimsenen gerektirici sebeplere göre, davacı vekilinin HUMK’nın 440. maddesinde sayılan hallerden hiçbirini ihtiva etmeyen karar düzeltme isteğinin reddi gerekir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacı vekilinin karar düzeltme isteğinin HUMK’nın 442. maddesi gereğince REDDİNE, alınması gereken 52,40 TL karar düzeltme harcı peşin ödenmiş olduğundan yeniden alınmasına yer olmadığına, 3506 sayılı Yasa ile değiştirilen HUMK'nın 442/3. maddesi hükmü uyarınca, takdiren 228,00 TL para cezasının karar düzeltilmesini isteyenden alınarak Hazine’ye gelir kaydedilmesine, 17/10/2014 tarihinde oybirliğiyle karar verildi.
