@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2013/28374 E. , 2014/20146 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm : CMK 223/2-c maddesi gereğince beraat
+
+Taksirle öldürme suçundan sanığın beraatine ilişkin hüküm, katılan vekili tarafından temyiz edilmekle, dosya incelendi gereği düşünüldü;
+Olay gecesi sanığın idaresindeki otomobil ile aşağı meyilli cadde üzerinde seyri sırasında, sağdaki kaldırım üzerinde yürüyen yayanın ayağının takılması sebebiyle yola doğru düşmesi sonucu, otomobilin sağ ön çamurluk kısmına sağ şeritte çarpması şeklinde meydana gelen olayda; ölü muayenesi tutanağına göre, ölümünün kendisinde mevcut böbrek yetmezliğine bağlı gelişen metabolik asidoz ve buna bağlı solunum yetmezliği sonucu meydana geldiği, kişinin trafik kazasına maruz kaldığının ve bu nedenle öldüğünün kesin tıbbi delilleri de tespit edilmediği, yine aynı tutanakta mevcut bulgularla olay nedeni ile sağ uyluk ve her iki diz altı bölgesinde tespit edilen ekimozların kişinin hikayesine bağlı kaldırımda yürüdüğü sırada kaldırımdan aşağı düşmesi suretiyle meydana gelmesi mümkün nitelikte olduğunun belirtilmesi karşısında; ölüm ile kaza arasında illiyet bağının bulunmadığının anlaşıldığı, olay akabinde otomobil üzerinde yapılan incelemede, kazaya ait bir iz ve emarenin bulunmadığının tespit edilmesi, ölenin olay sonrası alınan beyanlarında da sokak üzerinde yürüdüğü sırada, ayağının takılması sonucu yola doğru düştüğünü beyan etmesi karşısında, sanığın trafik kazası sonucu meydana gelen yaralama olayında da kusurunun bulunmadığı anlaşılmakla yapılan incelemede;
+Yapılan yargılama sonunda yüklenen suç açısından sanığın taksirinin bulunmadığı gerekçeleri gösterilerek mahkemece kabul ve takdir kılınmış olduğundan, katılan vekilinin, bir nedene dayanmayan temyiz itirazlarının reddiyle, beraate ilişkin hükmün isteme uygun olarak ONANMASINA, 17.10.2014 tarihinde oybirliğiyle karar verildi.
