@@ -1,0 +1,13 @@
+8. Hukuk Dairesi 2013/21504 E. , 2014/18581 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+DAVA TÜRÜ : İstihkak
+
+Yukarıda tarih ve numarası yazılı Mahkeme kararının müddeti içinde temyizen tetkiki temyiz eden tarafından istenmesi üzerine bu işle ilgili dosya mahallinden Daire'ye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+
+K A R A R
+
+Taraflar arasında görülen istihkak davasının yapılan yargılaması sonunda, dava dilekçesinin yetki yönünden reddine, dosyanın talep halinde yetkili İstanbul İcra Hukuk Mahkemesi'ne gönderilmesine, davalı kendisini vekille temsil ettirdiğinden Avukatlık Asgari Ücret Tarifesi'ne göre hesap edilen 440 TL avukatlık ücretinin davacıdan alınarak davalıya verilmesine karar verilmiştir. Hüküm, davacı vekili tarafından temyiz edilmiştir.
+Dosya muhtevasına, dava evrakı ile yargılama tutanakları münderecatına ve ilâmda belirlenip dayanılan gerektirici sebeplere göre, davacı vekilinin aşağıda belirtilen husus dışındaki diğer tüm temyiz itirazlarının reddine,
+Davacı vekilinin avukatlık ücretine ilişkin temyiz itirazlarına gelince, hüküm tarihi itibari ile 6100 sayılı HMK'nun 448. maddesi uyarınca yürürlükte bulunan 6100 sayılı HMK'nın 331/2. maddesinde “Görevsizlik, yetkisizlik veya gönderme kararından sonra davaya başka mahkemede devam edilmesi halinde yargılama giderine o mahkeme hükmeder. Görevsizlik, yetkisizlik ve gönderme kararından sonra davaya bir başka mahkemede devam edilmemiş ise talep üzerine davanın açıldığı mahkeme dosya üzerinden bu durumu tespit ile davacıyı yargılama giderini ödemeye mahkum eder” biçiminde düzenleme yapılmıştır. Bu durumda yetkisizlik kararı veren Mahkemenin bu kararla birlikte yargılama giderlerinden olan avukatlık ücretine ( 6100 sayılı HMK 323/1-ğ md) hükmetmesi doğru olmamıştır. Bu kapsamda, davacı vekilinin temyiz itirazları yerindedir. Ne var ki, HUMK'nun 438/7. maddesi (HMK. m.370/2) uyarınca bu husus yeniden yargılamayı gerektirmediğinden; hüküm fıkrasında "5- Davalı kendisini vekil ile temsil ettirdiğinden avukatlık asgari ücret tarifesine göre hesaplanan 440 TL vekalet ücretinin davacıdan alınarak davalıya verilmesine," ibaresinin çıkarılmasına, hükmün düzeltilmiş bu haliyle ONANMASINA, taraflarca HUMK'nun 388/4. (HMK m.297/ç) ve İİK'nun 366/3. maddeleri gereğince Yargıtay Daire ilamının tebliğinden itibaren ilama karşı 10 gün içinde karar düzeltme isteğinde bulunulabileceğine ve 24,30 TL peşin harcın istek halinde temyiz edene iadesine,
+17.10.2014 tarihinde oybirliğiyle karar verildi.
