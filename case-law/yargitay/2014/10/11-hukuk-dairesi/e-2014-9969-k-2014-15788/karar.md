@@ -1,0 +1,11 @@
+11. Hukuk Dairesi 2014/9969 E. , 2014/15788 K.
+
+"İçtihat Metni"MAHKEMESİ :TİCARET MAHKEMESİ
+
+Taraflar arasında görülen davada ... 17. Asliye Ticaret Mahkemesi’nce verilen 23/10/2012 gün ve 2011/451-2012/267 sayılı kararı bozan Daire’nin 16.01.2014 gün ve 2013/11009-2014/910 sayılı kararı aleyhinde davalı ... Bank A.Ş. vekili ve ... vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği görüşülüp düşünüldü:
+Davacı vekili, müvekkilinin, yönetimine ... tarafından el konularak önce ...bank A.Ş., daha sonra davalı bankayla birleştirilen ... A.Ş. ... Şubesi'ne yatırdığı 60.000 DM'nin banka görevlileri tarafından ... Off Shore Ltd. adlı paravan bankanın hesabına aktarılarak usulsüz krediler verilmek suretiyle tüketildiğini, bankaya olan güvenin kötüye kullanıldığını, müvekkilinin iradesi sakatlanarak havale talimatının imzalatıldığını, bankaya el konulması üzerine müvekkilinin durumdan haberdar olduğunu ileri sürerek, 50.000 DM'nin faiziyle davalıdan tahsilini talep ve dava etmiştir.
+Davalı vekili, zamanaşımı def'inde bulunmuş, davanın usulden ve esastan reddini istemiştir.
+Mahkemece, iddia, savunma ve tüm dosya kapsamına göre, davanın zamanaşımı nedeniyle reddine dair verilen kararın davacı vekilince temyizi üzerine karar dairemizce bozulmuştur.
+Davalı ... Bank AŞ vekili ve ... vekili, bu kez karar düzeltme isteminde bulunmuştur.
+Yargıtay ilamında benimsenen gerektirici sebeplere göre, davalı ... Bank A.Ş. vekili ve ... vekilinin HUMK’nın 440. maddesinde sayılan hallerden hiçbirini ihtiva etmeyen karar düzeltme isteğinin reddi gerekir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davalı ... Bank A.Ş. vekili ve ... vekilinin karar düzeltme isteğinin HUMK’nın 442. maddesi gereğince REDDİNE, alınması gereken 52,40 TL karar düzeltme harcı peşin ödenmiş olduğundan yeniden alınmasına yer olmadığına, 3506 sayılı Yasa ile değiştirilen HUMK'nın 442/3. maddesi hükmü uyarınca, takdiren 228,00 TL para cezasının karar düzeltilmesini isteyen davalı ... Bank A.Ş'den alınarak Hazine’ye gelir kaydedilmesine, 17.10.2014 tarihinde oybirliğiyle karar verildi.
