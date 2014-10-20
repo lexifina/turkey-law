@@ -1,0 +1,9 @@
+22. Hukuk Dairesi 2014/29033 E. , 2014/28449 K.
+
+"İçtihat Metni"MAHKEMESİ : Emet Asliye Hukuk Mahkemesi
+TARİHİ : 12/06/2014
+NUMARASI : 2012/212-2014/227
+
+Yargıtay Büyük Genel Kurulunun dairelerin iş bölümüne ilişkin 24/01/2014 tarihli ve 2014/1 sayılı kararı, 29 Ocak 2014 tarih 28897 sayılı Resmi Gazete'de yayımlanarak 01/02/2014 tarihinde yürürlüğe girmiştir.
+Taraflar arasındaki uyuşmazlığın niteliğine ve Yargıtay Büyük Genel Kurulunun anılan kararına göre iş kazasından kaynaklanan maddi ve manevi davaları sonucu verilen hüküm ve kararların temyiz incelemesi Yargıtay 21. Hukuk Dairesinin görev alanı içerisine girmektedir.
+SONUÇ: Taraflar arasındaki uyuşmazlığın niteliğine ve Yargıtay Büyük Genel Kurulunun anılan kararına göre, dosyanın Yargıtay 21. Hukuk Dairesine GÖNDERİLMESİNE 20/10/2014 tarihinde oybirliği ile karar verildi.
