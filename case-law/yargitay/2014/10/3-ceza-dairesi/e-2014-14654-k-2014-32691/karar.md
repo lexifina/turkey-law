@@ -1,0 +1,11 @@
+3. Ceza Dairesi 2014/14654 E. , 2014/32691 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Ceza Mahkemesi
+HÜKÜM : Sanığın mahkumiyetine dair
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü;
+1) Katılanın temyiz itirazlarının incelenmesinde;
+Katılanın yüzüne karşı verilip 19.12.2013 tarihinde usulüne uygun olarak tefhim edilen hükme karşı 1412 sayılı CMUK'un 310. maddesinde gösterilen bir haftalık yasal süre geçtikten sonra 07.01.2014 havale tarihli dilekçe ile yaptığı temyiz isteğinin 1412 sayılı CMUK'un 317. maddesi gereğince istem gibi REDDİNE,
+2) Sanığın, hakkındaki mahkumiyet hükmüne yönelik temyiz itirazlarının incelenmesinde;
+Bozmaya uyularak yapılan yargılamaya, toplanan ve karar yerinde açıklanan delillere, mahkemenin kovuşturma sonucunda oluşan inanç ve takdirine, gösterilen gerekçeye ve uygulamaya göre sanığın temyiz itirazlarının reddiyle hükmün istem gibi ONANMASINA, 20.10.2014 gününde oybirliğiyle karar verildi.
