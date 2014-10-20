@@ -1,0 +1,14 @@
+16. Hukuk Dairesi 2014/7178 E. , 2014/11527 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+1- Hükmü vekilleri vasıtasıyla temyiz eden müdahil davacı ..., ... ve ...'ın Av. ...'e verdiği vekaletnameler dosyada bulunmadığından vekaletnamelerin temin edilerek dosya içine konulması,
+2- Asliye Hukuk Mahkemesinde dava açan ..., ..., ... ve Mehmet Yıldız'ın mirasçılarından sadece Celal, Mahfuz ve ...'in vekil ile temsil edildikleri diğer mirasçılarının vekillerinin olmadığı ve mahkeme kararının tebliğ edilmediği anlaşılmakla; Abdurrehim mirasçıları evlatları ..., ..., ... kızı ... mirasçısı ..., ...., ... mirasçıları evlatları ... mirasçısı evlatları ...evladı ... mirasçıları .... evladı ... mirasçıları ....evladı ....mirasçıları ...., evladı ... mirasçısı .... ve ...; .... evladı ... mirasçıları ...., ..., ..., ..., ..... evladı ... mirasçıları ...., ..., ...., ..., .... evladı .... mirasçıları ...., ....evlatları ... mirasçıları ...'e mahkeme kararının usulüne uygun tebliği ile temyiz süresinin beklenilmesi,
+3- Davaya müdahil olan ... Köyü Tüzel Kişiliğine mahkeme kararının usulüne uygun tebliği ile temyiz süresinin beklenilmesi,
+4- ... kızı ....'in vukuatlı nüfus kayıt örneğinin getirtilerek dosya içine konulması;
+5- .... Sulh Hukuk Mahkemesinin 2005/25 Esas 2011/34 Karar sayılı ve 28.03.2011 tarihli veraset belgesinin iptali ile yeniden veraset ilamı verilmesine ilişkin kararının kesinleşip kesinleşmediği araştırılarak karar kesinleşmiş ise bu ilamla belirlenen ....'ın mirasçılarına mahkeme kararının usulüne uygun tebliğ edilerek temyiz süresinin beklenilmesi, ayrıcı .... Sulh Hukuk Mahkemesinin 2005/25 Esas sayılı dava dosyasının mahkemesinden getirtilerek dosya içine konulması,
+6- Müdahil davacılar ... ve arkadaşları vekili Av. ...'in dosyada bulunan 12.03.2014 tarihli temyiz dilekçesinde vekilin imzası, hakim havalesi olmadığı gibi temyiz giderlerinin alındığına dair de makbuzun bulunmadığı anlaşılmakla adı geçen müdahil davacılar vekilinin imzalı temyiz dilekçesinin varsa dosyaya konularak ayrıca temyiz dilekçesinin temyiz defterine kayd edilip edilmediği araştırılarak kayd edilmiş ise temyiz karar ve başvuru harcının alınarak makbuzun dosyasına konulması,
+7- Müdahil davacı ... oğlu ...'ın mirasçılarını gösterir şekilde nüfus aile kayıt örneği getirtilerek ölü ise mirasçılarına mahkeme kararının usulüne uygun tebliği ile temyiz süresinin beklenilmesi ayrıca dava dosyasının 6100 sayılı Kanunun geçici 3. maddesi atfıyla HUMK'nın 433/3. maddesi ve Hukuk Muhakemeleri Kanunu Yönetmeliğine uygun olarak tarih ve işlem sırasına göre düzenlenip, dizi pusulasına bağlandıktan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 20.10.2014 gününde oybirliğiyle karar verildi.
