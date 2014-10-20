@@ -1,0 +1,11 @@
+7. Ceza Dairesi 2013/19482 E. , 2014/17043 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 4733 SAYILI YASAYA MUHALEFET
+HÜKÜM : Hükümlülük, müsadere
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+1- Sanığın erteli cezasının infazı hususunda mahkemesine ihbarda bulunması ile yetinilmesi gerektiği gözetilmeden, yazılı biçimde TCK.nun 51/7.maddesi uyarınca erteli mahkumiyet hükmünün infazına karar verilmesi,
+2- Suça konu kaçak eşyanın 5607 sayılı kanunun 13/1 maddesi delaletiyle TCK 54/1.maddesi gereğince müsaderesine yerine, doğrudan TCK'nın 54.maddesi uyarınca müsaderesine karar verilmesi,
+3- Hükümden önce 01.03.2008 tarihinde yürürlüğe giren 5739 sayılı Yasanın 5.maddesi ile yapılan değişiklikle 5237 sayılı TCK.nun 50/6.madde ve fıkrasında yer alan "yaptırım" ibaresinin "tedbir" olarak değiştirilip, 5275 sayılı Yasanın 106.maddesinin 4. ve 9.fıkralarının yeniden düzenlenip, 10.fıkrasının da yürürlükten kaldırılması karşısında, hükümde infazda yetkisini kısıtlayacak şekilde adli para cezasının ödenmemesi durumunda hapse çevrileceği ihtarına karar verilmesi,
+Yasaya aykırı, sanığın temyiz itirazları bu nedenle yerinde görüldüğünden ve bu husus yeniden yargılamayı gerektirmediğinden, 5320 sayılı yasanın 8/1 maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK.nun 322.maddesi uyarınca; hükmün 5 nolu bendinin "Davaya konu eşyanın 5607 sayılı Yasanın 13.maddesi yollamasıyla 5237 sayılı TCK.nun 54.maddesi uyarınca müsaderesine" şeklinde değiştirilmesi, hüküm fıkrasından erteli cezanın aynen infazına ilişkin 7.bendin çıkartılarak, bunun yerine "... 1. Asliye Ceza Mahkemesinin 2011/229 Esas 2011/330 Karar sayılı ilamındaki erteli cezanın infazı hususunda mahkemesine ihbarda bulunulmasına" ibaresinin eklenmesi ve hüküm fıkrasının 4.bendinde yer alan "teksitlerden birinin zamanında ödenmemesi halinde tamamının tahsil edileceğinin, adli para cezasının ödenmemesi halinde de hapse çevrileceğinin sanığa ihtarına, (ihtarat yapıldı)" ilişkin kısmın çıkarılması suretiyle sair yönleri aynen bırakılan hükmün DÜZELTİLEREK ONANMASINA, 20/10/2014 günü oybirliğiyle karar verildi.
