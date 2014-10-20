@@ -1,0 +1,15 @@
+13. Hukuk Dairesi 2014/15303 E. , 2014/32160 K.
+
+"İçtihat Metni"MAHKEMESİ : İzmir 1. Tüketici Mahkemesi
+TARİHİ : 04/03/2014
+NUMARASI : 2013/1480-2014/187
+
+Taraflar arasındaki alacak davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın reddine yönelik olarak verilen hükmün süresi içinde davacı tarafından temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+KARAR
+
+Davacı, davalı şirket elemanlarınca aldatıcı vaad ve tahhütler ile psikolojik baskı uygulayarak 12.10.1997 tarihinde 99 yıllığına devre tatil sözleşmesi imzalandığını, kendisine cayma bildirim belgesi verilmediğini, tatil hakkını kullanmadığını, tesisin yapı kullanma izin belgesinin bulunmadığını, binaların kaçak yapı durumunda olduğunu, sözleşmenin haksız şartlar içerdiğini, bu nedenlerle fesih koşullarının oluştuğunu, ileri sürerek, sözleşmenin feshi ile ödediği sözleşme bedelinin faizi ile birlikte tahsilini istemiştir.
+Davalı, davacının tesisi görerek sozleşmeyi imzaladığını, kapıdan satışın söz konusu olmadığını süresinde cayma hakkını kullanmadığını savunarak, davanın reddini dilemiştir.
+Mahkemece, davanın reddine karar verilmiş; hüküm, davacı tarafından temyiz edilmiştir.
+Davacı, kuşadasında bir otelde şov amaçlı gösterimden sonra, davalı şirket elemanlarınca aldatıcı vaad ve taahhütler ile psikolojik baskı uygulayarak 10.09.2006 tarihli devre tatil sözleşmesini imzaladığını, ancak tatil hakkını hiç kullanmadığını, tesisin yapı ruhsatının olmadığını kaçak durumda olduğunu, sözleşmenin feshi ile, ödemiş olduğu bedelin iadesi istemiyle eldeki davayı açmış, davalı ise devre tatil sözleşmesinin kapıdan satış şeklinde yapılmadığını, davacının tesisleri bizzat görerek sözleşmeyi imzaladığını savunmuştur.
+Davacı ile davalı arasında imzalanan devre tatil sözleşmesinde devre tatile konu tesisin, 125 parsel üzerinde yapımı bitmiş tesis olduğu açıklanmıştır. Dava konusu tesise ait olduğu bildirilen benzer dosyalara ibraz edilen Kuşadası Belediyesinin 4.10.2007 tarihli yazısında prestij clup adı altında işletilen alana ait taşınmaza 1999 yılında 2126,68 metrekare apart konut cafeterya ve iadri bina için 2001 yılında 720 metrekarelik otel için ve 2004 yılında ise 3321,18 metrekarelik apart için ruhsat verildiğini, bu bölümlerden 720 metrekarelik kısmına yapı kullanma izin belgesi verildiğini bildirmiştir. O halde mahkemece, sözleşmeye konu devre tatil alanı için yapı kullanma izninin bulunup bulunmadığı, kullanıma hazır olup olmadığı, tesisin sözleşme şartlarını taşıyıp taşımadığı hususları gerektiğinde Belediye ve ilgili kurumlardan ayrıntılı şekilde sorulup araştırıp, davacının yapı kullanma izninin bulunmadığı tesiste tatil hakkını kullanma ve sözleşmeyi ayakta tutma zorunluluğunun bulunmadığı gözetilerek, sonucuna uygun bir karar verilmelidir. Mahkemece, eksik inceleme ve yanlış değerlendirme ile yazılı şekilde karar verilmesi usul ve yasaya aykırı olup, bozmayı gerektirir.
+SONUÇ:Yukarıda açıklanan nedenlerle temyiz edilen kararın temyiz eden davacı yararına BOZULMASINA, 20.10.2014 gününde oybirliğiyle karar verildi.
