@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2014/5094 E. , 2014/20257 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Dava : Koruma tedbirleri nedeniyle tazminat
+Hüküm : 1.495,20 TL maddi, 4.000 TL manevi tazminatın davalıdan alınarak davacıya verilmesine
+
+Davacı vekilinin 18.07.2012 tarihli dilekçesi ile müvekkilinin bir suç soruşturması nedeniyle tutuklandığını, yapılan yargılama sonunda üzerine atılı suçtan beraatine hükmedildiğini belirterek CMK’nın 141. ve devamı maddeleri gereğince maddi ve manevi tazminat istemine ilişkin açılan davanın kısmen kabulüne ilişkin hüküm, davalı vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Tazminat davasının dayanağını oluşturan Adana 2. Ağır Ceza Mahkemesinin 2012/235 Esas – 2012/269 Karar sayılı ceza dava dosyasının incelenmesinde; sanığın (davacının) uyuşturucu veya uyarıcı madde ticareti yapma veya sağlama suçundan tutuklu kaldığı ve yargılama sonunda 14.06.2012 tarihinde beraatine hükmedildiği, kararın 22.06.2012 tarihinde kesinleştiği, tazminat davasının 18.07.2012 tarihinde, CMK’nın 142/1. maddesinde öngörülen süre içinde yetkili ve görevli mahkemeye açıldığı, kanunda öngörülen yasal şartların oluştuğu anlaşılmakla,
+18.07.2012 olan dava tarihinin gerekçeli karar başlığında 23.10.2012 olarak yazılması mahallinde düzeltilebilir yazım yanlışlığı kabul edilmiş; asgari ücret üzerinden maddi tazminata hükmedilmiş olması karşısında hesaplamada hafta sonu, dini ve milli bayram tatilleri nedeniyle indirim yapılamayacağının dikkate alınmaması; temyiz edenin sıfatına göre bozma nedeni yapılmamıştır.
+Yapılan incelemeye, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, davalı vekilinin, davanın reddedilmesi gerektiğine, tazminat miktarına ve vekalet ücretine ilişkin temyiz itirazlarının reddiyle, eleştirilen hususlar dışında sair yönleri usul ve kanuna uygun bulunan hükmün, isteme uygun olarak ONANMASINA, 20.10.2014 tarihinde oybirliğiyle karar verildi.
