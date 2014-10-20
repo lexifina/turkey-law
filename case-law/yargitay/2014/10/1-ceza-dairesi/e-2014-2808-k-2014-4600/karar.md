@@ -1,0 +1,11 @@
+1. Ceza Dairesi 2014/2808 E. , 2014/4600 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Kasten öldürmeye teşebbüsten dönüşen olası kastla yaralama
+HÜKÜM : Sanık ... hakkında;
+TCK'nun 86/1-3e, 87/2b, 86/3, 21/2, 62, 53 maddeleri uyarınca; 4 yıl 2 ay hapis cezası ile cezalandırılmasına.
+
+TÜRK MİLLETİ ADINA
+
+Toplanan deliller karar yerinde incelenip, sanık ...’in mağdur ...’ı olası kastla yaralama sucunun sübutu kabul, oluşa ve soruşturma sonuçuna uygun şekilde suç niteliği tayin, takdire ilişen cezayı azaltıcı sebebin niteliği takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre bozma üzerine verilen hükümde düzeltme nedeni dışında isabetsizlik görülmemiş olduğundan sanık müdafıinin vasfa, eksik incelemeye vesaireye yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle,
+Sanığın meskun mahalde yönetiminde bulunan araçla alkollü olarak düğün konvoyuna katıldığı, ruhsatsız silahıyla araçtan dışarıya rastgele atışlar yaptığı, silahından çıkan mermilerden birinin isabeti sonucu evinde banyoda bulunan mağdur ...'ı toraksa nafiz yaşamsal tehlike yaratır, organlardan birinin işlevini yitirmesi niteliğinde, ayrıca sol klavikulada hayat fonksiyonlarına etkisi orta (3.) derece parçalı kırık oluşacak şekilde yaralandığı olayda; sanığın eylemine, en ağır cezayı gerektiren hükümlerin uygulanması ve kemik kırığının ancak teşdit nedeni sayılabileceğinin gözetilmemesi suretiyle, sanığın 5237 sayılı TCK'nun 86/1, 86/3-e, 87/2-b, 21/2, 62. maddeleri uyarınca cezalandırılması yerine yazılı şekilde cezanın, suçun silahla işlendiğinden bahisle tekrar 86/3-son maddesi uyarınca artırılmasına karar verilerek 86/1, 86/3-3, 87/2-b, 86/3-son, 21/2, 62. maddeleriyle cezalandırılarak fazla ceza tayini bozmayı gerektirmekte ise de; bu husus yeniden yargılamayı gerektirmediğinden, mağdur ...’ın olası kastla yaralama suçundan kurulan hükmün “5237 sayılı TCK'nun 86/1, 86/3-e, 87/2-b. maddelerinden sonra gelmek üzere 21/2.maddesi uyarınca 4 yıl 6 ay hapis, 62.maddesi uyarınca 3 yıl 9 ay hapis cezası ile cezalandırılmasına” şeklinde değiştirilmesine karar verilmesi suretiyle DÜZELTİLEN, tebliğnamedeki düşünceye aykırı olarak (ONANMASINA), 20/10/2014 gününde oybirliği ile karar verildi.
