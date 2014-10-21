@@ -1,0 +1,12 @@
+6. Hukuk Dairesi 2014/9525 E. , 2014/11350 K.
+
+"İçtihat Metni"
+MAHKEMESİ : Bulancak İcra Hukuk Mahkemesi
+TARİHİ : 06/03/2013
+NUMARASI : 2012/62-2013/15
+
+İcra mahkemesince verilmiş bulunan yukarıda tarih ve numarası yazılı karar, davacı tarafından süresi içinde temyiz edilmiş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Davacı alacaklı tarafından davalı borçlular hakkında kira alacağının tahsili amacıyla tahliye istekli olarak başlatmış olduğu icra takibi nedeniyle düzenlenen ödeme emrine davalı borçluların yasal süresinde itiraz etmemesi üzerine davacı alacaklı icra mahkemesine başvurarak tahliye isteminde bulunmuştur. Mahkemece husumet yokluğu nedeniyle davanın reddine karar verilmesi üzerine karar davacı tarafından temyiz edilmiştir.
+Davacı, 24.08.2012 tarihinde başlatmış olduğu icra takibinde, sözlü kira akdine dayanarak 45.000 TL asıl alacağın işlemiş faizi ile birlikte tahsili ve tahliye isteminde bulunmuştur. Ödeme emrinin davalı borçlulara 28.08.2012 tarihinde tebliği üzerine borçlular takibe itiraz etmemiştir. Alacaklı tarafından İİK.nun 269/a maddesi gereğince icra mahkemesinde tahliye davası açılması üzerine davalılardan Y..-İ.. P..Turizm İnş. Mad. Nak. Gıda Tar. Ürn. San. Ltd. Şti. temsilcisi M. K.. İ..'in davayı kabul ettiği, diğer davalı T.. İ..'in duruşmalara katılmadığı gibi cevap dilekçesi vermediği görülmüştür. Her ne kadar mahkemece, davalı vekilinin ibraz ettiği sözleşmede davacının kiralayan olarak taraf olmadığı gerekçesiyle davanın husumet yokluğu nedeniyle reddine karar verilmiş ise de, davacı takip talebinde sözlü kira akdine dayanmış ve borçlular tarafından ödeme emrine itiraz edilmemesi üzerine takip kesinleşmiştir. Kaldı ki, 01.06.2011 tarihli Ticaret Sicil Gazetesi'ne göre 23.05.2011 tarihinde 10 yıl süre ile davalı şirket müdürlüğüne seçildiği anlaşılan davalı şirket temsilcisi davayı kabul etmiştir. Bu durumda mahkemece,esas hakkında bir karar verilmesi gerekirken davacının davalının ibraz ettiği sözleşmede taraf olmadığından bahisle husumet yokluğu nedeniyle davanın reddine karar verilmesi doğru değildir.
+Karar bu nedenle bozulmalıdır.
+SONUÇ:Yukarıda açıklanan nedenlerle davacının temyiz itirazlarının kabulü ile 6100 sayılı HMK.ya 6217 Sayılı Kanunla eklenen geçici 3.madde hükmü gözetilerek HUMK.nın 428 ve İİK.nın 366.maddesi uyarınca kararın BOZULMASINA, istek halinde peşin alınan temyiz harcının temyiz edene iadesine, 21.10.2014 tarihinde oybirliğiyle karar verildi.
