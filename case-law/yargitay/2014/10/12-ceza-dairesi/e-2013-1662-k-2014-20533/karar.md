@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2013/1662 E. , 2014/20533 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm : TCK’nın 86/2, 23. maddeleri yollamasıyla aynı Kanunun 85/1, 62, 50, 52/2-4, 63. maddeleri gereğince mahkumiyet
+
+Taksirle öldürme suçundan sanığın mahkumiyetine ilişkin hüküm sanık müdafii tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Olay günü birbirlerine komşu olan sanık ve ölenin apartman önünde oynayan çocuklar nedeniyle tartıştıkları, tartışmanın kavgaya dönüşmesi üzerine aralarında itişme başladığı sanığın öleni itip düşmesine neden olduğu, basit tıbbi müdahale ile giderilebilir şekilde yaralanan ölenin araya girenlerce alınarak olay yerinden uzaklaştırıldığı, bu sırada ölenin "sinirlerim boşaldı" diyerek rahatsızlandığı, yere yığıldığı, hırıltı sesi çıkartarak ağzından kusmuk geldiği, olay yerine çağrılan ambülansla hastaneye götürüldüğü sırada hayatını kaybettiği, yapılan otopsi neticesinde olayın efor ve stresiyle kendisinde mevcut kronik kalp ve damar hastalığının aktif hale geçmesi sebebiyle ölümün meydana gelmesi şeklinde gerçekleşen olayda, sanığın ölenin kalp hastalığını bilmediği ve dosya içindeki Adli Tıp 1. İhtisas Kurulu raporuna göre ölüm olayı ile eylem arasında illiyet bağının bulunduğunun belirtildiği de dikkate alındığında, eyleminin 5237 sayılı TCK'nın 85/1. maddesinde düzenlenen taksirle öldürme suçunu oluşturduğu ve mahkemenin takdir ve kabulünde bir isabetsizlik bulunmadığından, tebliğnamedeki bozma düşüncesine iştirak edilmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafinin, eylemle ölüm arasında illiyet bulunmadığına, haksız tahrik hükümleriyle CMK'nın 231. maddesinin uygulanması gerektiğine ilişkin temyiz itirazlarının reddiyle, hükmün isteme aykırı olarak ONANMASINA, 21.10.2014 tarihinde oybirliği ile karar verildi.
