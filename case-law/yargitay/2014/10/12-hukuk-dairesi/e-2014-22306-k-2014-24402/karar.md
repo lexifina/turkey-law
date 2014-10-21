@@ -1,0 +1,13 @@
+12. Hukuk Dairesi 2014/22306 E. , 2014/24402 K.
+
+"İçtihat Metni"MAHKEMESİ : Ankara 3. İcra Hukuk Mahkemesi
+TARİHİ : 03/04/2014
+NUMARASI : 2014/188-2014/297
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının onanmasını mutazammın 04.06.2014 tarih, 12888/16133 sayılı daire ilamının müddeti içinde tashihen tetkiki alacaklı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ...tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+Alacaklı tarafından genel haciz yolu ile başlatılan icra takibine karşı borçlu, dayanak kredi sözleşmesinde kefil sıfatı ile imzası bulunduğu, asıl borçlu hakkındaki takip semeresiz kalmadan kendisine müracaat edilemeyeceği iddiasıyla takibin iptalini talep etmiştir.
+Takip dayanağı 25.07.2005 tarihli ticari kart sözleşmesinin ....Hayvancılık … Ltd. Şti ile banka arasında imzalandığı, borçlu M.. K..’ın da bu sözleşmeyi müteselsil kefil sıfatıyla imzaladığı anlaşılmaktadır.
+Takip dayanağı trio kart sözleşmesi içeriğinin de incelenmesinden borçlu şirketle banka arasında ticari kredi kapsamında düzenlendiği, dolayısıyla 4077 Sayılı Tüketicinin Korunması Hakkındaki Kanunun 10. maddesi kapsamında tüketici kredisi niteliğinde olmadığı görülmüştür.
+6098 Sayılı Türk Borçlar Kanunu' nun müteselsil kefalet başlıklı 586. maddesinde (eski Borçlar Kanunu'nun 487. maddesi) ise, “Kefil, müteselsil kefil sıfatıyla veya bu anlama gelen herhangi bir ifadeyle yükümlülük altına girmeyi kabul etmişse alacaklı, borçluyu takip etmeden veya taşınmaz rehnini paraya çevirmeden kefili takip edebilir.” Yasa koyucu anılan madde ile alacaklının haklarını güvence altına almak istemiş ve doğrudan kefili takip etmek hakkını vermiştir.
+Bu durumda ticari nitelikteki kredi sözleşmesine dayanılarak müteselsil kefil hakkında genel haciz yolu ile takip yapılmasında usulsüzlük bulunmayıp, şikayetin reddi gerektiği ortadadır. Mahkemenin ilk kararının bu nedenle onanması gerekirken, dairemizce maddi hataya dayalı olarak bozulması doğru olmadığı gibi, bu durum taraflar yönünden usulü müktesep hak teşkil etmeyeceğinden maddi hataya dayalı bozmaya uyularak verilen mahkeme kararının bozulması gerekmiştir.
+SONUÇ :Alacaklının karar düzeltme isteminin kabulü ile Dairemizin 04/06/2014 tarih ve 2014/12888 E. - 2014/16133 K. sayılı onama ilamının kaldırılmasına, Ankara 3.İcra Hukuk Mahkemesi'nin 03.04.2014 tarih ve 2014/188 E. - 2014/297 K.sayılı kararının yukarıda açıklanan nedenlerle İİK'nun 366 ve HUMK'nun 428. maddeleri uyarınca (BOZULMASINA), 21.10.2014 gününde oybirliğiyle karar verildi.
