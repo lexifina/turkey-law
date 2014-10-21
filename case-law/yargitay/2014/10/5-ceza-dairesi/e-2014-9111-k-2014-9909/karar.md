@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2014/9111 E. , 2014/9909 K.
+
+"İçtihat Metni"Suçtan kaynaklanan malvarlığı değerlerini aklama suçundan sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; ...... 4. Ağır Ceza Mahkemesiyle ...... 35. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, ...... 35. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ...... 4. Ağır Ceza Mahkemesinin 25/03/2014 gün ve 2014/128 E. 2014/128 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 21/10/2014 tarihinde oybirliğiyle karar verildi.
