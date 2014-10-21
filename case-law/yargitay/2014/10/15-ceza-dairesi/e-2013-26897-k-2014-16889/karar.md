@@ -1,0 +1,13 @@
+15. Ceza Dairesi 2013/26897 E. , 2014/16889 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Mala zarar verme, kişilerin huzur ve sükununu bozma
+HÜKÜM : Beraat
+
+Dosya incelenerek gereği düşünüldü;
+Mala zarar verme suçu başkasının mülkiyetinde bulunan taşınır veya taşınmaz malın kısmen veya tamamen yıkılması, tahrip edilmesi, yok edilmesi, bozulması kullanılamaz hâle getirilmesi veya kirletilmesiyle oluşur. Bu bakımdan, söz konusu suç, seçimlik hareketli bir suçtur. Yıkma, yalnızca taşınmazlar için söz konusudur. Taşınmazın önceki kullanış biçimine uygun olarak bir daha kullanılamaz duruma getirilmesini ifade eder. Yok etme, suça konu şeyin maddî varlığını ortadan kaldırmaktır. Bozma, suça konu şeyin, amacına uygun olarak kullanılması olanağını ortadan kaldırmaktır. Kirletme, başkasının binasının duvarına yazı yazmak, resim yapmak, afiş ve ilân yapıştırmak şeklinde gerçekleştirilmektedir.
+Olay tarihinde sanık ...'ın, eski eşi olan katılan ...'nın kız kardeşi olan diğer katılan ... ile birlikte yaşamakta olduğu ... adresine gelerek sürekli kapının ziline basıp, kapıyı tekmelediği bu sırada giriş çelik kapısının kilit kısmının olduğu yerin yaklaşık 1 cm kadar içeri çöktüğü ayrıca şüphelinin şikayetçilere yönelik olarak "sizden hesap soracağım" diyerek bağırarak şikayetçilere tehdit ettiği iddia olunan somut olayda,
+1- Sanık hakkında kişilerin huzur ve sükununu bozma suçundan kurulan beraat hükmü yönünden yapılan temyiz itirazlarının incelenmesinde; sanığın "sürekli" katılanların evinin kapısını çalarak huzur ve sükunu bozduğu yönünde her türlü şüpheden uzak kesin ve inandırıcı delil bulunmadığı anlaşılmakla, sanığın beraatine yönelik mahkemenin kabul ve uygulamasında bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, o yer Cumhuriyet savcısının temyiz itirazlarının reddiyle hükmün ONANMASINA,
+2- Sanık hakkında mala zarar verme suçundan kurulan beraat hükmü yönünden yapılan temyiz itirazlarının incelenmesinde; olay yeri görgü tespit tutanağı, sanık savunması ve katılanların beyanlarından sanığın yumruk atarak kapıda 1 cm ebadında hasar meydana getirdiğinin anlaşılmasına karşın sanığın mahkumiyeti yerine yazılı şekilde beraat ine hükmedişmesi,
+Bozmayı gerektirmiş, o yer Cumhuriyet savcısının temyiz itirazları bu nedenlerle yerinde görülmüş olduğundan, hükmün 5320 sayılı Kanun'un 8/1. maddesi uyarınca uygulanması gereken CMUK'nın 321. maddesi gereğince BOZULMASINA, 21/10/2014 tarihinde oybirliği ile karar verildi.
