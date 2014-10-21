@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2014/9316 E. , 2014/9948 K.
+
+"İçtihat Metni"Suç işlemek amacıyla örgüt kurma, nitelikli hırsızlık, konut dokunulmazlığını ihlal etme, mala zarar verme ve tehdit suçlarından sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; ... 15. Asliye Ceza Mahkemesiyle ... 2. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve ... 15. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 2. Ağır Ceza Mahkemesinin 25/08/2014 gün ve 2014/249 E. 2014/299 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 21/10/2014 tarihinde oybirliğiyle karar verildi.
