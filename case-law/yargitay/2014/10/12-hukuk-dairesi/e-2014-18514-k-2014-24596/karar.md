@@ -1,0 +1,12 @@
+12. Hukuk Dairesi 2014/18514 E. , 2014/24596 K.
+
+"İçtihat Metni"MAHKEMESİ : Ankara 5. İcra Hukuk Mahkemesi
+TARİHİ : 07/11/2013
+NUMARASI : 2013/998-2013/1248
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının onanmasını mutazammın 10.04.2014 tarih ve 2014/8010-10603 Karar sayılı daire ilamının müddeti içinde tashihen tetkiki borçlu tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Sair karar düzeltme nedenleri yerinde değil ise de ;
+Alacaklı tarafından, borçlu şirket aleyhine genel haciz yoluyla ilamsız takip başlatıldığı, borçlunun örnek 7 ödeme emrinin tebliği üzerine borcun tamamını ödediğini ileri sürerek yetkiye, borca, faize itiraz ettiği, alacaklının itirazın kaldırılması istemiyle icra mahkemesine başvurduğu, mahkemece yetkiye ve borca yapılan itirazın kaldırılmasına karar verildiği anlaşılmaktadır.
+Somut olayda borçlu dayanak sözleşmeden kaynaklanan borcu ödediğini iddia etmiş ve ödemeye ilişkin belgeler sunmuştur. Ödemeye ilişkin sunulan belgelerden internet şubesi aracılığı ile yapılan Yapıkredi Bankasına ait 04.10.2012 tarihli dekontun incelenmesinde; alacaklı hesabına "......70.19.09 TYI referans nolu sözleşmeye mahsuben ödeme" açıklaması ile 50.000 TL'lik ödeme yapıldığı anlaşılmıştır.
+O halde mahkemece, taraflar arasında çekişme konusu olmayan ve fatura alacağı ile birlikte takibe dayanak olarak da gösterilen sözleşmenin celbi sağlanarak, dosya arasında bulunan ve yukarıda bahsi geçen dekonttaki sözleşmeye atfen yapılan ödemenin takip konusu borca mahsuben yapılıp yapılmadığı araştırılıp oluşacak sonucuna göre karar verilmesi gerekirken, borcun ödendiğinin İİK'nun 68.maddesinde sayılan belgelerle ispatlanamadığı gerekçesiyle hüküm tesisi isabetsiz olup, kararın bu nedenle bozulması gerekirken Dairemizce onandığı anlaşılmakla borçlunun karar düzeltme isteminin kısmen kabulüne karar vermek gerekmiştir.
+SONUÇ : Borçlunun karar düzeltme isteminin kısmen kabulü ile Dairemizin 10.04.2014 tarih ve 2014/8010 E.-10603 K. sayılı onama ilamının kaldırılmasına, Ankara 5. İcra Hukuk Mahkemesi'nin 07.11.2013 tarih ve 2013/998 E.- 2013/1248 K. sayılı mahkeme kararının yukarıda yazılı nedenlerle İİK 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), 21/10/2014 gününde oybirliğiyle karar verildi.
