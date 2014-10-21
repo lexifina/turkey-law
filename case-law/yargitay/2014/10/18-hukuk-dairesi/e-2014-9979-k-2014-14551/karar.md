@@ -1,0 +1,15 @@
+18. Hukuk Dairesi 2014/9979 E. , 2014/14551 K.
+
+"İçtihat Metni"MAHKEMESİ : Manavgat 1. Asliye Hukuk Mahkemesi
+TARİHİ : 06/06/2013
+NUMARASI : 2010/341-2013/396
+
+Dava dilekçesinde, kamulaştırmasız el atma nedenine dayalı olarak taşınmaz bedelinin faiz ve masraflarla birlikte davalı taraftan tahsili istenilmiştir. Mahkemece davanın reddine karar verilmiş, hüküm davacı vekili tarafından temyiz edilmiştir.
+Y A R G I T A Y K A R A R I
+Temyiz isteminin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+Mahkemece yapılan araştırma ve inceleme sonucu alınan bilirkişi raporu hüküm kurmaya yeterli değildir.
+Şöyle ki;
+Kamulaştırma Yasası'nın 10. maddesi ile bedelin tespiti esaslarını düzenleyen 11. maddenin (g) bendi hükmüne göre; kamulaştırılacak taşınmazın arsa olarak kabulü halinde kamulaştırma (değerlendirme) gününden önceki özel amacı olmayan emsallerin satış değeri esas alınarak değerinin tespit edilmesi gerekir.
+Satışı emsal alınacak taşınmazın dava konusu taşınmazla aynı mevkii ve konumda ve aynı yüzölçümde olması, birbirine komşu ya da yakın mesafede bulunması, kamulaştırma (değerlendirme) gününe yakın tarihlerde satılması zorunlu değildir. Buna göre dava konusu taşınmaza emsal alınabilecek nitelik ve özellikleri taşıyan emsal arsa satışlarının belirlenip bilirkişi kurullarınca bu emsal satışların esas alınması suretiyle yapılacak karşılaştırma ve değerlendirme sonunda dava konusu taşınmazın değeri tespit edilmelidir. Dava konusu taşınmazın yer aldığı Manavgat gibi bir ilçede emsal olabilecek özel amacı olmayan arsa satışlarının bulunmadığı da düşünülemez. Yukarıda açıklanan bu özellikler itibarıyla emsal olarak değerlendirilebilecek taşınmaz satışlarının bulunması mümkün olduğu halde hükme esas alınan bilirkişi raporunda dava konusu taşınmazın bedelinin tespiti için emsal gösterilen taşınmazların hiç birinin uygun olmadığı değerlendirmesi üzerine davacı tarafça yeni emsal bildirilmediği gerekçesiyle davanın reddine karar verilmesi doğru değildir.
+Mahkemece re'sen, Manavgat ilçe sınırlarında yukarıda açıklanan ilkelere uygun taşınmaz satışları araştırılarak emsal olabilecek nitelikte bulunanlar tespit edildikten sonra bu emsallerin 11. maddenin (d) bendinde öngörülen vergiye esas olmak üzere ilgili belediyelerce bulundukları cadde veya sokak için değerlendirme tarihindeki asgari m² değerleri getirtilip, dava konusu taşınmazın değerlendirme, emsal taşınmazların ise değerlendirmeye esas alınan satış tarihleri itibarıyla imar düzenlemesi sonucu meydana gelen imar parselleri olup olmadıkları da belediye imar ve tapu müdürlüklerinden araştırılıp bu emsallere göre ve ayrıntılı olarak karşılaştırma yapan raporlar alınarak oluşacak duruma göre karar verilmelidir.
+Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA, temyiz peşin harcının istek halinde temyiz edene iadesine, 21.10.2014 gününde oybirliğiyle karar verildi.
