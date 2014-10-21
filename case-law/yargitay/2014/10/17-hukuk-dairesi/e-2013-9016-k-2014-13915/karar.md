@@ -1,0 +1,16 @@
+17. Hukuk Dairesi 2013/9016 E. , 2014/13915 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+DAVACILAR : 1-...
+2-...
+3-...
+DAVALILAR : 1-... Servis ve Dağıtım Ltd.Şti.
+2-... Gıda Paz.Tic.Ltd.Şti.
+3-... ...
+4-...
+
+-K A R A R-
+
+Hükmü temyiz eden davalılar... Meşrubat Gıda Paz.Tic.Ltd.Şti ve sürücü ... vekili temyiz harç ve masraflarını ödenmemiş olduklarından dolayı mahkemece 2.5.2013 tarihli ek karar ile bu davalıların temyizden vazgeçmiş sayılmasına karar verilmiş ancak masraf olmadığından dolayı harç eksikliğinin giderilmesi için ihtar ve ek karar adı geçen davalılara tebliğ edilmemiştir. HUMK nun 434/3 (HMK 352-366) maddesi gereği ek kararın usulen ilgililere tebliğinden ve ek kararın temyiz süresi beklendikten sonra diğer tarafların talebi yönünden temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın mahkemesine GERİ ÇEVRİLMESİNE 21.10.2014 tarihinde oybirliğiyle karar verildi.
