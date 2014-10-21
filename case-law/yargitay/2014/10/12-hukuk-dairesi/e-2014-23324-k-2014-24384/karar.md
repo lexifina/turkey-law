@@ -1,0 +1,11 @@
+12. Hukuk Dairesi 2014/23324 E. , 2014/24384 K.
+
+"İçtihat Metni"MAHKEMESİ : Erzincan 1. İcra Hukuk Mahkemesi
+TARİHİ : 26/03/2014
+NUMARASI : 2014/48-2014/123
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının onanmasını mutazammın 27/05/2014 tarih, 2014/12518-15152 sayılı daire ilamının müddeti içinde tashihen tetkiki alacaklı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+Sair karar düzeltme istemi yerinde değilse de;
+İİK.nun 68/1. maddesi uyarınca ilamsız icra takibi itiraza uğrayan alacaklının takibi, imzası ikrar veya noterlikçe tasdik edilen borç ikrarını içeren bir senede yahut resmi dairelerin veya yetkili makamların yetkileri dahilinde ve usulüne göre verdikleri bir makbuz veya belgeye dayanıyorsa icra hukuk mahkemesinden itirazın kaldırılmasını isteyebilir. Maddenin son fıkrasında ise itirazın kaldırılması talebinin esasa ilişkin nedenlerle kabulü halinde borçlu, takibin aynı nedenlerle reddi halinde ise alacaklının diğer tarafın talebi üzerine yüzde yirmi tazminata mahkum edileceği hükme bağlanmıştır.
+Mahkemece, alacaklının itirazın kaldırılması talebinin, alacağın varlığının yargılamayı gerektirdiğinden bahisle esasa ilişkin olmayan nedenle reddedildiği anlaşılmakla alacaklının İİK. nun 68/7. maddesi uyarınca tazminata mahkum edilmesi isabetsiz olup, kararın bu nedenle bozulması gerekir ise de; yapılan yanlışlığın giderilmesi yeniden yargılama yapılmasını zorunlu kılmadığından kararın düzeltilerek onanmasına karar verilmesi gerekirken Dairemizce doğrudan onandığı anlaşıldığından alacaklının karar düzeltme isteminin kısmen kabulüne karar vermek gerekmiştir.
+SONUÇ : Alacaklının karar düzeltme isteminin kısmen kabulü ile Dairemizin 27/05/2014 tarih ve 2014/ 12518 E. 2014/15152 K. sayılı onama ilamının kaldırılmasına, Erzincan 1. İcra Hukuk Mahkemesi' nin 26.03.2014 tarih ve 2014/ 48 E., 2014/ 123 K. sayılı kararının hüküm bölümünün tazminata ilişkin 2. bendinin tümüyle karar metninden çıkarılmasına kararın düzeltilmiş bu şekliyle İİK 366. ve HUMK’nun 438. maddeleri uyarınca (ONANMASINA), 21.10.2014 gününde oybirliğiyle karar verildi.
