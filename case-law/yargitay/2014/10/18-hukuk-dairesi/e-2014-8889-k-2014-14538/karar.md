@@ -1,0 +1,17 @@
+18. Hukuk Dairesi 2014/8889 E. , 2014/14538 K.
+
+"İçtihat Metni"MAHKEMESİ : Gemlik 1. Asliye Hukuk Mahkemesi
+TARİHİ : 14/03/2013
+NUMARASI : 2012/174-2013/262
+
+Dava dilekçesinde, Kamulaştırma Yasasının 4650 Sayılı Yasayla değişik hükümleri uyarınca, kamulaştırma bedelinin tespiti ve taşınmaz malın idare adına tescili istenilmiştir. Mahkemece davanın kabulüne karar verilmiş, hüküm davacı vekili tarafından temyiz edilmiştir.
+Y A R G I T A Y K A R A R I
+Temyiz isteminin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+Dosyadaki yazılara, kararın dayandığı kanıtlarla yasal gerektirici nedenlere ve özellikle kanıtların takdirinde bir isabetsizlik görülmemesine göre sair temyiz itirazları yerinde değildir.
+Ancak;
+1-Kamulaştırma Yasasının 4650 sayılı Yasayla değişik 11. maddesinin birinci fıkrasının arazilere ilişkin (f) bendinde taşınmaz malın kamulaştırma (dava) tarihindeki mevki ve şartlarına göre olduğu gibi kullanılması halinde getireceği net gelir üzerinden değerinin belirleneceği öngörülmektedir. Bu yöntemle taşınmazın değerinin saptanmasında taşınmazın sulu ya da kuru tarım arazisi niteliğinde olup olmaması önem taşır.
+Mahallinde yapılan keşif sonucu alınan bilirkişi raporlarında; dava konusu taşınmazın fiilen sulanıp sulanmadığı, sulanıyor ise kaynağı, suyun kendi doğal akışı ile mi taşınmaza ulaştığı, dereden sulanıyorsa bu suyun taşınmazın tamamının sulanmasında her mevsim için yeterli olup olmadığı, ayrıca dereden sulanamadığı zamanlarda taşınmazın ne şekilde sulandığı, yapılan sulamanın başkasının taşınmazındaki bir kuyudan yapılıyor olması durumunda bu sulamanın daimi ve geçerli kabul edilebilmesi için kaynak üzerinde dava konusu taşınmaz lehine bir mükellefiyet kurulmuş olması gerektiğinden bu hususun varlığı ve suyun yeterliliği vb. gibi hususlar tam olarak araştırılmadan, hükme esas alınan bilirkişi kurulu raporunda " Taşınmaz ve çevresinde sulu şartlara uygun yoğun bir şekilde ve ileri tarım teknikleriyle ... ziraat yapmaktadır. Taşınmaza yakın ve komşu parsellerde çiftçi kendi imkanlarıyla sulama yapmaktadır” belirtmesi yeterli görülerek, arazinin sulu tarım arazisi sayılması,
+2-Dava konusu taşınmazın bulunduğu beldenin Gemlik ilçesine yakın ve Gemlik ilçesinin ihracat merkezi konumunda oluşu, bu gibi arazilerde mandıra, ağıl, tarımsal amaçlı depo tesislerinin yapılabilmesi ve ihracat imkanının taşınmazda %50 oranında objektif değer artışına neden olabileceği düşünülmeden %75 oranında objektif değer artışı uygulayan bilirkişi raporuna göre hüküm kurulmuş olması,
+3-Kamulaştırılan taşınmazda bulunan enkazın alınması mal sahibinden istenemez. Başka bir ifade ile taşınmaz maliki enkazı almaya zorlanamaz. Takdir komisyonu, enkazın mal sahibine ait olduğunu belirtmiş, mal sahibi de buna itiraz etmemiş ve dava konusu yapmamış ise enkaz değeri tespit edilerek bu bedelin kamulaştırma bedelinden düşülmesi gerekir. Böyle bir durum yoksa enkaz, belirlenen bedelden düşülemez. Mahkemece kıymet takdir raporuda getirilerek mal sahibinin enkazı alıp almadığı, isteyip istemediği belirlenip enkazın akıbetinin araştırılması, enkazın mal sahibi tarafından alındığının anlaşılması halinde ağaç enkaz bedelinin tespit edilen kamulaştırma bedelinden düşürülmesi gerektiğinin düşünülmemesi,
+Doğru görülmemiştir.
+Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA, 21.10.2014 gününde oybirliğiyle karar verildi.
