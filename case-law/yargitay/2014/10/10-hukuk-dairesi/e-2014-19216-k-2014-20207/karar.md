@@ -1,0 +1,8 @@
+10. Hukuk Dairesi 2014/19216 E. , 2014/20207 K.
+
+"İçtihat Metni"
+Mahkemesi :İş Mahkemesi
+Dava, meslek hastalığı sonucu gelir almakta iken ölen muris kocadan, ölüm geliri bağlanması istemine ilişkindir.
+Mahkeme, 5510 sayılı Yasanın .... maddesinin üçüncü fıkrası uyarınca 01.....2008 tarihini takip eden aybaşından itibaren gelir bağlanması gerektiğinin tespitine, alacak talebi hakkında karar verilmesine yer olmadığına biçiminde hüküm tesis etmiştir.
+Hükmün, davalı Kurum avukatı tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kâğıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+Dosyadaki yazılara, kararın dayandığı delillerle kanuni gerektirici sebeplere ve özellikle, 5510 sayılı Yasanın .... maddesinin üçüncü fıkrasının “İş kazası veya meslek hastalığı sonucu meslekte kazanma gücünü %50 oranının altında kaybetmesi nedeniyle sürekli iş göremezlik geliri bağlanmış iken ölenlerin, ölümün iş kazası veya meslek hastalığına bağlı olmaması halinde sigortalının almakta olduğu sürekli iş göremezlik geliri, 34. madde hükümlerine göre hak sahiplerine gelir olarak bağlanır” hükmünü içermesine, 29.08.1990 tarihinde yakalandığı meslek hastalığı nedeniyle %25,48 oranında iş göremezlik derecesine göre gelir almakta olan kocanın 28.09.2006 tarihinde vefat etmiş olmasına, gelir miktarı başlangıcının 01.....2008 tarihi olduğunun ve gelir miktarına etkisinin Kurumca infazda nazara alınmasının mümkün bulunmasına göre, yerinde görülmeyen bütün temyiz itirazlarının reddi ile usul ve kanuna uygun olan hükmün ONANMASINA, ........2014 gününde oybirliğiyle karar verildi.
