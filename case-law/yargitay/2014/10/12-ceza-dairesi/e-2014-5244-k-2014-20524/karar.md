@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2014/5244 E. , 2014/20524 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Dava : Koruma tedbirleri nedeniyle tazminat
+Hüküm : 845,68 TL maddi ve 1.000 TL manevi tazminatın davalıdan alınarak davacıya verilmesi
+
+Davacı vekilinin 10.08.2012 tarihli dilekçesi ile müvekkili davacının bir suç soruşturması nedeniyle tutuklu kaldığını, yapılan soruşturma sonunda üzerine atılı suçtan ek kovuşturmaya yer olmadığına dair karar verildiğini belirterek CMK’nın 141. ve devamı maddeleri gereğince maddi ve manevi tazminat istemine ilişkin açılan davanın mahkemece kısmen kabulüne ilişkin hüküm, davalı vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+5271 sayılı Ceza Muhakemesi Kanunu'nun 142/1. maddesine göre, koruma tedbirleri nedeniyle tazminat taleplerininin kararın kesinleştiğinin ilgilisine tebliğinden üç ay ve her halde karar veya hükümlerin kesinleşme tarihini izleyen bir yıl içinde dava konusu edilebileceğinin belirtildiği, bu kapsamda dava dosyası incelendiğinde, tazminat talebinin dayanağı olan Antalya Cumhuriyet Başsavcılığı'nın 2010/7762 soruşturma sayılı kovuşturmaya yer alınmadığına ilişkin kararı 02.04.2010 tarihinde verilmiş olmasına karşın, sözkonusu kararın Antalya Cumhuriyet Başsavcılığı hazırlık bürosunun 22.03.2013 tarihli yazısına göre, davacı yönünden tebliğe çıkartılmadığının tespit edilmiş olması ve bu nedenle davacı yönünden tazminat davası için öngörülen sürenin başlangıç tarihinin davacının hakkındaki karardan haberdar olduğu 10.08.2012 tarihi olduğu anlaşıldığından, tebliğnamedeki görüşe iştirak edilmemiştir.
+Yapılan incelemeye, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, davalı vekilinin, temyiz itirazlarının reddiyle, hükmün isteme aykırı olarak ONANMASINA, 21.10.2014 tarihinde oy birliğiyle karar verildi
