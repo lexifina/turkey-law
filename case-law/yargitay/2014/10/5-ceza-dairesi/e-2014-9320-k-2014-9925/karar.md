@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2014/9320 E. , 2014/9925 K.
+
+"İçtihat Metni"Suçtan doğan malvarlığı değerlerini aklama suçundan sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında;... 5. Asliye Ceza Mahkemesiyle... 3. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve... 5. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen... 3. Ağır Ceza Mahkemesinin 29/05/2014 gün ve 2014/165 E. 2014/258 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 21/10/2014 tarihinde oybirliğiyle karar verildi.
