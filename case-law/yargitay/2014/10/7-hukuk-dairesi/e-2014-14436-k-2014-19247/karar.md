@@ -1,0 +1,6 @@
+(Kapatılan) 7. Hukuk Dairesi 2014/14436 E. , 2014/19247 K.
+
+"İçtihat Metni"Mahkemesi :İş Mahkemesi
+Dava Türü : Alacak
+
+Yukarıda mahkemesi, tarafları, esas ve karar numarası yazılı kararın temyiz incelemesi sırasında dosyada bulunmayan istek dönemini kapsayan TİS ile ücret bordrolarının eklenerek gönderilmesi için dosyanın 10.06.2014 tarihinde geri çevrilmesine karar verilmiş, mahkemece TİS ile 2012 yılına ait ücret bordroları gönderilmiş ise de, davacının 2011 yılına kadar İl Özel İdaresinde çalıştığı, hesaplamanın da İl Özel İdaresi ve bu idareye devredilen mülga Köy Hizmetleri Genel Müdürlüğü ile ... Sendikası arasında imzalanan TİS'lerine göre yapıldığı halde ... ile ... Sendikası arasında yapılan TİS'lerinin gönderildiği ve ücret bordrolarının hepsinin gönderilmediği anlaşıldığından gecikmeye, gereksiz masraf ve zaman kaybına neden olmayacak şekilde 1999-2011 yıllarını kapsayan İl Özel İdaresi ve bu idareye devredilen mülga Köy Hizmetleri Genel Müdürlüğü ile Yol İş Sendikası arasında imzalanan TİS'lerinin ve hesap döneminin tümünü kapsayan ücret bordrolarının eklenerek gönderilmesi için dosyanın mahkemesine ikinici kez GERİ ÇEVRİLMESİNE, 21.10.2014 tarihinde oybirliğiyle karar verildi.
