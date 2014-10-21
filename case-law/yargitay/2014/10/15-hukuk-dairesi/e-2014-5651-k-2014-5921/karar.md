@@ -1,0 +1,9 @@
+15. Hukuk Dairesi 2014/5651 E. , 2014/5921 K.
+
+"İçtihat Metni"Davacı ... ile davalı ... Taah. Tasarım İnş. A.Ş arasındaki davadan dolayı ... 13. Asliye Hukuk Hakimliğince verilen 03.04.2014 gün ve 212-174 sayılı hükmün Yargıtayca incelenmesi davalı vekili tarafından istenilmekle dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+
+- K A R A R -
+
+Dava, eser sözleşmesinden kaynaklı ödenmeyen iş bedelinin tahsiline dair verilen yabancı mahkeme kararının tanınması ve tenfizine ilişkin olup, davanın kabulüne dair verilen karar davalı vekilince temyiz edilmekle dairemize gönderilmiş ise de, yapılan incelemede;
+1-Tanıma ve Tenfiz davaları 492 sayılı Harçlar Kanunu'nun 4. maddesi gereğince nispi harca tabi olup mahkemece 149.157,00 USD bedelin kabulüne ilişkin yabancı mahkeme ilamının tanınması ve tenfizine karar verildiğinden, kararı temyiz eden davalı vekilinden 4.639,77 TL nispi temyiz karar harcı alınması gerekirken 25,20 TL maktu temyiz karar harcı alındığından, noksan 4.614,57 TL temyiz karar harcının 6100 sayılı HMK’nın geçici 3. maddesi yollamasıyla 1086 sayılı HUMK’nın 434/III. maddesinde gösterilen prosedürün uygulanması suretiyle davalı vekiline tamamlatılması,
+2-Davalı .... vekili Av.... adına Beşiktaş 7.Noterliği'nin 01.10.2010 gün, 17127 yevmiye nosu ile düzenlenen vekaletnamenin süreli olduğu ve sürenin 30.12.2011 tarihi mesai bitimi ile sona erdiği belirtildiğinden, dava, karar ve temyiz tarihleri itibari ile de sürenin sona erdiği anlaşıldığından varsa yeniden düzenlenen vekaletname örneğinin ibraz ettirilmesi, aksi takdirde mahkeme kararının davalı asıla tebliği ile temyiz süresi de beklendikten, temyiz isteminde bulunulduğunda gerekli işlemler ikmâl edildikten sonra gönderilmesi için dosyanın mahalline GERİ ÇEVRİLMESİNE, 21.10.2014 gününde oybirliğiyle karar verildi.
