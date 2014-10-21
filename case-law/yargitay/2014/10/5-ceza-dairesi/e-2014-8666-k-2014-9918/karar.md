@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2014/8666 E. , 2014/9918 K.
+
+"İçtihat Metni"Mahsup talebinin reddine itiraz eden hükümlü ...'ün itirazının değerlendirilmesi sırasında; ...33. Asliye Ceza Mahkemesiyle ...6. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriği ile hükümlü ...'ün mahsup talebinin ...33. Asliye Ceza Mahkemesince reddedilmesi üzerine itirazı neticesinde ...6. Ağır Ceza Mahkemesince verilen karar nazara alınmak suretiyle yerinde görülmeyen ...6. Ağır Ceza Mahkemesinin 07/01/2014 gün ve 2013/1355 Değişik İş Ek-1 Karar sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 21/10/2014 tarihinde oybirliğiyle karar verildi.
