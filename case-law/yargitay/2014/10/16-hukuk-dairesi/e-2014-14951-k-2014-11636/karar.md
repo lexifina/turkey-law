@@ -1,0 +1,9 @@
+16. Hukuk Dairesi 2014/14951 E. , 2014/11636 K.
+
+"İçtihat Metni"MAHKEMESİ : TRABZON KADASTRO MAHKEMESİ
+TARİHİ : 30/12/2013
+NUMARASI : 2013/80-2013/31
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında .... Mahallesi çalışma alanında bulunan temyize konu 287 ada 1 parsel sayılı 159.83 metrekare yüzölçümündeki taşınmaz kazandırıcı zamanaşımı zilyetliği nedeniyle A.. O.. adına tespit edilmiştir. Davacı A.. K.., yasal süresi içinde kazandırıcı zamanaşımı zilyetliğine dayanarak dava açmıştır. Mahkemece yapılan yargılama sonunda davanın kabulüne ve çekişmeli parselin davacı adına tesciline karar verilmiş; hüküm, davalı A.. O..'ın bazı mirasçıları tarafından temyiz edilmiştir.
+Dosya içeriğine, toplanan delillere, kararda yazılı gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre davalıların sair temyiz itirazları yerinde değildir. Ancak dava dilekçesi ile temyiz konusu 287 ada 1 parsel sayılı taşınmazla birlikte 267 ada 12 parsel sayılı taşınmazda dava konusu edildiğine ve mahkemece bu iki taşınmaz hakkındaki davanın kabulü ile davacı adına tescillerine karar verildiğine göre; harç ve yargılama giderleri açısından temyiz eden davalıların sorumlu olacağı kısmın sadece murisleri adına tespit gören 287 ada 1 parsel sayılı taşınmaz dikkate alınmak sureti ile hesaplanması gerektiği göz ardı edilerek, temyize konu olmayan 267 ada 12 parsele ilişkin harç ve yargılama giderleri dahil edilmek sureti ile hüküm kurulması isabetsiz olup, temyiz itirazları açıklanan nedenlerle yerinde görüldüğünden kabulü ile hükmün BOZULMASINA, peşin yatırılan temyiz karar harcının talep halinde temyiz edenlere iadesine, 21.10.2014 gününde oybirliğiyle karar verildi.
