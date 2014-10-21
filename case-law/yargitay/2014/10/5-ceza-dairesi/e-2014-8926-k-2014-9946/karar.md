@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2014/8926 E. , 2014/9946 K.
+
+"İçtihat Metni"Taksirle ölüme ve yaralamaya neden olma suçundan sanıklar ... ve ...'ın yapılan yargılanmaları sırasında;... Asliye Ceza Mahkemesiyle ... 1. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve... Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 1. Ağır Ceza Mahkemesinin 11/04/2014 gün ve 2014/245 E. 2014/187 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 21/10/2014 tarihinde oybirliğiyle karar verildi.
