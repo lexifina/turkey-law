@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2014/9317 E. , 2014/9933 K.
+
+"İçtihat Metni" Silahlı terör örgütüne üye olma ve resmi belgenin düzenlenmesinde yalan beyan suçlarından sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; ... 8. Ağır Ceza Mahkemesiyle ... 1. Ağır Ceza Mahkemesi arasındaki olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve ... 8. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 1. Ağır Ceza Mahkemesinin 02/05/2014 gün ve 2014/116 E. 2014/121 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 21/10/2014 tarihinde oybirliğiyle karar verildi.
