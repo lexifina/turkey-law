@@ -1,0 +1,11 @@
+23. Hukuk Dairesi 2014/5416 E. , 2014/6454 K.
+
+"İçtihat Metni"MAHKEMESİ : Ankara 8. Asliye Ticaret Mahkemesi
+TARİHİ : 26/06/2013
+NUMARASI : 2008/379-2013/398
+
+-KARAR-
+1-Temyiz dilekçesinin verilme usulü HUMK'nın 434. maddesinde açıklanmış olup, buna göre harca tabi ise temyiz dilekçesinin temyiz defterine kayıt ettirilip, temyiz harcının yatırılmış olması gerekmektedir. Temyiz defterine kayıt ettirilip, harcı alınmayan temyiz dilekçeleri bakımından çözüm getiren 21.05.1985 gün ve 1984/5 E., 1985/1 K. sayılı Yargıtay İçtihadı Birleştirme Kararında, harca tabi olmasına rağmen hesap edilip ilgilisinden alınmadan temyiz defterine kaydedilen temyiz dilekçeleri hakkında da HUMK'nın 434/3. maddesinde öngörülen eksik harç ödenmesi ile ilgili işlemin kıyasen uygulanması ve bu durumda temyiz isteminin, temyiz defterine kaydedildiği tarihte yapılmış sayılması gerektiği açıklanmıştır.
+Somut olayda, asıl ve birleşen davada davalı O.. K.. vekili hem asıl dava hem de birleşen davalarda verilen hükmü temyiz ettiği halde tek bir temyiz başvuru ve temyiz karar harcı yatırmıştır. Oysa, 03.04.2012 tarihinde yürürlüğe giren Hukuk Muhakemeleri Kanunu Yönetmeliği'nin 48. maddesi uyarınca süresinde temyiz kaydı yapılmış ise de, asıl ve birleşen davalarda davacı tarafça ayrı ayrı temyiz başvuru ve temyiz karar harcının yatırılması gerekmektedir. Bu durumda hükmü temyiz eden asıl ve birleşen davada davalı vekili tarafından her iki dava yönünden anılan harçlar yatırılmışsa buna ilişkin belgenin eklenmesi, yatırılmamışsa hangi dava yönünden anılan harçları yatırdığına ilişkin yazılı açıklama alındıktan sonra harçları yatırılmayan dava yönünden temyiz başvuru ve temyiz karar harcını yatırması için davacı vekiline HUMK'nın 434/3. maddesi uyarınca muhtıra çıkarılması, sonucuna göre gerektiğinde aynı hüküm uyarınca mahkemece bir karar verilmesi, harçları yatan dava yönünden,
+2-Diğer yandan, Yargıtay duruşma davetiyelerinin tebliği için 34,00 TL posta pulu alınması gerekirken, dosya içinden 24,00 TL'lik mürafaa pulu çıkmış olup, 10,00 TL pulun eksik olduğu görüldüğünden, eksik duruşma pullarının dosyasına eklenmesinden sonra, temyiz incelemesi için Dairemize gönderilmek üzere geri çevrilmesi gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, dosyanın yerel mahkemesine GERİ ÇEVRİLMESİNE, 21.10.2014 tarihinde oybirliğiyle karar verildi.
