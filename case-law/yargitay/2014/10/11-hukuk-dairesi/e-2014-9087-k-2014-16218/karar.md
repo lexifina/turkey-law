@@ -1,0 +1,7 @@
+11. Hukuk Dairesi 2014/9087 E. , 2014/16218 K.
+
+"İçtihat Metni"MAHKEMESİ :SULH HUKUK MAHKEMESİ
+
+Taraflar arasında görülen davada ... 2. Sulh Hukuk Mahkemesi’nce verilen 27/02/2014 tarih ve 2013/160-2014/162 sayılı kararın Yargıtayca incelenmesi davalı ... Genel Müdürlüğü vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Hüküm tarihinde yürürlükte bulunan HUMK’nun 21.07.2004 tarihinde yürürlüğe giren 5219 sayılı Kanun ile değişik 427/2. maddesi hükmüne göre, miktar veya değeri 1.000 TL’nı geçmeyen taşınır mal ve alacak davalarına ilişkin nihai kararlar kesindir. Bu miktar, karar tarihi olan 27.02.2014 tarihi itibariyle 1.890,00 TL'dir. Dava dilekçesinde, 2.333,90 TL alacağın davalılardan tahsili istenilmiş olup, temyiz eden davalı yönünden 1.116,95 TL'nin tahsiline karar verilmiştir. Temyiz eden davalı yönünden hüküm altına alınan miktar, yukarıda anılan madde hükmüne göre temyiz sınırının altında kaldığından davalı vekilinin temyiz isteminin reddine karar verilmesi gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, davalı vekilinin temyiz isteminin HUMK’nun 432/4. maddesi hükmü uyarınca REDDİNE, temyiz harcı peşin alındığından başkaca harç alınmasına mahal olmadığına, 22.10.2014 tarihinde oybirliğiyle karar verildi.
