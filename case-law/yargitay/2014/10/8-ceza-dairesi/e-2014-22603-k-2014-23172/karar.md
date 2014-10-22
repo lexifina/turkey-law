@@ -1,0 +1,7 @@
+8. Ceza Dairesi 2014/22603 E. , 2014/23172 K.
+
+"İçtihat Metni"Hükümlü ... hakkında 5728 sayılı Kanunun 562. maddesi ile değişik 5271 sayılı Ceza Muhakemesi Kanununun 231. maddesinin uygulanması konusunda vaki talep üzerine yapılan yargılama sonunda; hükmün açıklanmasının geri bırakılmasına ilişkin verilen karardan sonra yeniden suç işlemesi nedeniyle, açıklanması geri bırakılan hükmün açıklanmasına ve 6136 sayılı Yasanın 13/1. madde ve fıkrası uyarınca hükümlülüğüne dair (...) Asliye Ceza Mahkemesinden verilen 03.04.2014 gün ve 2014/15 esas, 2014/200 karar sayılı hükmün süresi içinde Yargıtay'ca incelenmesi hükümlü tarafından istenilmiş olduğundan dava evrakı C.Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+
+Gereği görüşülüp düşünüldü:
+
+Kesinleşmiş hükümlerde dosya üzerinde uyarlama yargılaması yapılarak sonucu verilen kararlar ile 5271 sayılı CMK.nun 231/11. maddesi uyarınca hükmün açıklanmasına ilişkin kararların 5252 sayılı Yasanın 9. maddesi ile ilgisi bulunmayıp 5275 sayılı Yasanın 98, 101. maddeleri uyarınca itiraza tabi olup temyiz yasa yoluna başvurulması olanaklı bulunmadığından; hükümlünün isteminin 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nun 317. maddesi gereğince (REDDİNE), mercide yanılma nedeniyle CMK.nun 264. maddesi gözetilerek hükümlünün isteminin itiraz olarak kabulüyle gereğinin mahallinde yerine getirilmesi için dosyanın Yargıtay C.Başsavcılığına tevdiine, 22.10.2014 günününde oybirliğiyle karar verildi.
