@@ -1,0 +1,14 @@
+11. Hukuk Dairesi 2014/9029 E. , 2014/16181 K.
+
+"İçtihat Metni"MAHKEMESİ : BAKIRKÖY (KAPATILAN) 12. ASLİYE TİCARET MAHKEMESİ
+TARİHİ : 18/07/2014
+NUMARASI : 2014/240-2014/232
+
+Taraflar arasında görülen davada Bakırköy (Kapatılan) 12. Asliye Ticaret Mahkemesi’nce verilen 18.07.2014 tarih ve 2014/240-2014/232 sayılı kararın Yargıtayca incelenmesi davalı İ.. M.. vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi Meltem Akdeniz tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, davacının eşi UUzun'un, Y.Yemek Hizm. San. Tic. Ltd. Şti. işçisi olarak çalışırken iş kazası geçirerek hayatını kaybettiğini, davacının Bakırköy 2. İş Mahkemesi'nin 2009/183 Esas sayılı dosyası ile 27/02/2009 tarihinde destekten yoksun kalma tazminat davası açtığını, anılan davada şirketin tasfiye edildiğini öğrendiklerini ileri sürerek Y. Yemek Hizm. San. Tic. Ltd. Şti'nin ihyasına karar verilmesini talep etmiştir.
+Mahkemece, dosya üzerinden, davanın kabulü ile davacı talepleri ile sınırlı olmak kaydı ile davalı Y. Yemek Hizm. San. Tic. Ltd. Şti'nin ihyasına ve tasfiye memuru M.F. Y.'ın görevinin iş mahkemesindeki dava konusunun tasfiyesini de sağlamakla sınırlı olmak üzere devamına karar verilmiştir.
+Kararı, davalı İ.. M.. vekili temyiz etmiştir.
+1-Dava, 6102 sayılı Türk Ticaret Kanunu'nun 547. maddesinde düzenlenen ek tasfiye ve şirketin yeniden tescili istemine ilişkin olup mahkemece, taraflar çağrılmaksızın, dosya üzerinden, dava basit yargılama usulüne tabi olarak görülmek suretiyle davanın kabulüne karar verilmiştir. Türk Ticaret Kanunu'nun 547. maddesinde gösterilen dava çekişmesiz yargıya tabi olmayıp, 6100 sayılı HMK'nın 316. maddesinde gösterilen basit yargılama usulüne tabi dava ve işler arasında da sayılmamıştır.
+Kural olarak, hakim, davanın taraflarını kanuna uygun bir şekilde davet edip onları dinlemeden kararını veremez (HUMK'nın 73. maddesi, HMK'nın 27. maddesi). Bu kapsamda, yazılı yargılama usulüne tabi bulunan işbu dava yönünden, dava ve karar tarihi itibariyle yürürlükte bulunan HMK hükümlerine aykırı olarak, taraflar çağrılmadan ve dinlenmeden, dosya üzerinden hüküm kurulmuş olması doğru olmamış, kararın bozulmasına karar vermek gerekmiştir.
+2-Kabule göre de, mahkemece davalı Ticaret Sicil Memurluğu'nun yasal hasım konumunda olduğu gözden kaçırılarak aleyhine vekalet ücretine hükmedilmesi doğru görülmemiş, hükmün bu nedenle de mümeyyiz davalı yararına bozulmasına karar vermek gerekmiştir.
+SONUÇ: Yukarıda (1) ve (2) nolu bentte açıklanan nedenlerle davalı Ticaret Sicil Memurluğu vekilinin temyiz itirazlarının kabulü ile kararın BOZULMASINA, ödediği temyiz peşin harcın isteği halinde temyiz eden davalı İ.. M..'na iadesine, 22.10.2014 tarihinde oybirliğiyle karar verildi.
