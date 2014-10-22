@@ -1,0 +1,12 @@
+1. Ceza Dairesi 2014/3596 E. , 2014/4763 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Kasten öldürmeye teşebbüs, 6136 sayılı Yasaya muhalefet
+HÜKÜM : 81/1, 35/2, 29, 62, 63 maddeleri uyarınca 6 yıl 3 ay hapis cezası,
+6136 sayılı Kanunun 13/1, TCK.nun 62, 53, 54 maddeleri uyarınca 10 ay hapis, 375.TL adli para cezası.
+
+TÜRK MİLLETİ ADINA
+
+A-) Sanık ... hakkında 6136 sayılı Yasaya aykırılık suçundan kurulan hüküm yönünden; sabıka kaydına göre ... Asliye Ceza Mahkemesinin 23.12.2004 tarih, 2004/42 esas, 2004/ 659 karar sayılı, 25.01.2005 tarihinde kesinleşen, 6136 sayılı Yasaya aykırılık suçundan verilen 4.565.088.000.TL. erteli ağır para cezası nedeniyle sanık hakkında tekerrür hükümlerinin uygulanması gerektiğinin gözetilmemesi aleyhe temyiz bulunmadığından bozma nedeni sayılmamıştır.
+B-) Toplanan deliller karar yerinde incelenip, sanık ...’ın kasten öldürmeye teşebbüs ve 6136 sayılı Yasaya aykırılık suçlarının sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suçların niteliği tayin, tahrike ve takdire ilişen cezayı azaltıcı sebeplerin nitelik ve derecesi takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre bozmaya uyularak verilen hükümlerde düzeltme ve eleştiri nedenleri dışında isabetsizlik görülmemiş olduğundan, sanık ... müdafiinin teşebbüs uygulamasında belirlenen ceza miktarına, tahrik oranına ilişen, katılan vekilinin vesaireye yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle,
+Sabıka kaydına göre, tekerrüre esas sabıkası bulunan sanık hakkında tekerrür hükümlerinin uygulanması gerektiği gözetilmeden, yazılı şekilde TCK.nun 58. maddesinin uygulanmasına yer olmadığına karar verilmesi yasaya aykırı ise de bu husus yeniden yargılamayı gerektirmediğinden, hüküm fıkrasının mahsus bölümündeki TCK.nun 58. maddesinin uygulanmasına yer olmadığına ilişkin bendin çıkartılmasına, yerine "sanık hakkında 6136 sayılı Yasaya aykırılık suçundan ... Asliye Ceza Mahkemesinin 23.12.2004 tarih, 2004/42 esas, 2004/ 659 karar sayılı, 25.01.2005 tarihinde kesinleşen 4.565.088.000.TL. erteli ağır para cezası nedeniyle TCK.nun 58/6-7 maddesi uyarınca mükerrirlere özgü infaz rejiminin ve cezanın infazından sonra denetimli serbestlik tedbirinin uygulanmasına" ibaresinin yazılmasına karar verilmek suretiyle CMUK.nun 322. maddesinin verdiği yetkiye dayanılarak DÜZELTİLEN, kasten öldürmeye teşebbüs suçundan kurulan hüküm ile 6136 sayılı Yasaya aykırılık suçundan kurulan hükmün tebliğnamedeki düşünce gibi ONANMASINA, 22/10/2014 gününde oybirliği ile karar verildi.
