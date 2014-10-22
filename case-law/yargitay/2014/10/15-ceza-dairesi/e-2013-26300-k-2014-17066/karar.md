@@ -1,0 +1,13 @@
+15. Ceza Dairesi 2013/26300 E. , 2014/17066 K.
+
+"İçtihat Metni"Tebliğname No : 15 - 2012/90598
+MAHKEMESİ : İkizce Asliye Ceza Mahkemesi
+TARİHİ : 26/01/2012
+NUMARASI : 2011/31 (E) ve 2012/3 (K)
+SUÇ : Nitelikli mala zarar verme
+
+Dosya incelenerek gereği düşünüldü;
+Mala zarar verme suçu başkasının mülkiyetinde bulunan taşınır veya taşınmaz malın kısmen veya tamamen yıkılması, tahrip edilmesi, yok edilmesi, bozulması kullanılamaz hâle getirilmesi veya kirletilmesiyle oluşur. Bu bakımdan, söz konusu suç, seçimlik hareketli bir suçtur. Yıkma, yalnızca taşınmazlar için söz konusudur. Taşınmazın önceki kullanış biçimine uygun olarak bir daha kullanılamaz duruma getirilmesini ifade eder. Yok etme, suça konu şeyin maddî varlığını ortadan kaldırmaktır. Bozma, suça konu şeyin, amacına uygun olarak kullanılması olanağını ortadan kaldırmaktır. Kirletme, başkasının binasının duvarına yazı yazmak, resim yapmak, afiş ve ilân yapıştırmak şeklinde gerçekleştirilmektedir.
+Türk Medeni Kanununun "Mülkiyet hakkının içeriği" başlıklı 683. maddesi: "Bir şeye malik olan kimse, hukuk düzeninin sınırları içerisinde o şey üzerinde dilediği gibi kullanma, yararlanma ve tasarrufta bulunma yetkisine sahiptir" hükmü ile malikin mülkiyet hakkını yasal sınırlar içinde kullanabilme yetkisini düzenlemiştir. Öte yandan, anılan Kanunun taşınmaz mülkiyet hakkının kısıtlamalarını düzenleyen "komşu hakkı" bölümünde yer alan 740. maddesi ise başkasının mülküne taşarak zarar veren dal ve köklerin, zarar gören mülk sahibinin istemi üzerine uygun bir süre içinde kaldırılmaması halinde, zarar gören mülk sahibi tarafından kesilebileceği ve kendi mülkiyetine geçirilebileceği hükmünü içermektedir. Görüleceği üzere bu madde ile de mülkiyetin taşkın kullanımına kısıtlama getirilmiştir. Buna göre, mülk sahibi bu hakkını, önceden istemde bulunmasına karşın taşan dalları uygun bir süre içinde kaldırılmadığı takdirde kendisi kullanabileceği gibi, bu zararın mahkeme aracılığı ile giderilmesini de isteyebilir.
+Sanık ile şikayetçinin fındık dikili arazilerinin birbirlerine sınır komşusu olduğu, sanığın şikayetçiye ait sınırda bulunan fındık ağaçlarının kendi arazisine gölge yaptığı gerekçesiyle ağacın dallarını kestiğinin iddia edildiği olayda, sanığın katılandan taşan dalları kaldırmasını önceden isteyip istemediğinin tespiti ile sonucuna göre sanığın hukuki durumunun takdir ve tayini gerekirken eksik araştırma ile yazılı şekilde hüküm kurulması,
+Bozmayı gerektirmiş, sanık ve Cumhuriyet savcısının temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, 22/10/2014 tarihinde oybirliğiyle karar verildi.
