@@ -1,0 +1,8 @@
+3. Ceza Dairesi 2014/30655 E. , 2014/33328 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü;
+Hükmolunan adli para cezasının 14.04.2011 tarihinde yürürlüğe giren 31.03.2011 tarih ve 6217 sayılı Kanunun 26. maddesiyle 5320 sayılı Ceza Muhakemesi Kanununun Yürürlük ve Uygulama Şekli Hakkındaki Kanuna eklenen Geçici 2. madde uyarınca kesin nitelikte bulunduğundan sanığın temyiz isteminin 5320 sayılı Kanunun 8. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'un 317. maddesi uyarınca REDDİNE, 22.10.2014 tarihinde oybirliğiyle karar verildi.
