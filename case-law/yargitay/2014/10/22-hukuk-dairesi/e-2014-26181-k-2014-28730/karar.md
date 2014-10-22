@@ -1,0 +1,23 @@
+22. Hukuk Dairesi 2014/26181 E. , 2014/28730 K.
+
+"İçtihat Metni"MAHKEMESİ : Ankara 1. İş Mahkemesi
+TARİHİ : 15/07/2014
+NUMARASI : 2014/1029-2014/940
+
+Hüküm süresi içinde davalı avukatı tarafından temyiz edilmiş olmakla, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten sonra dosya incelendi, gereği konuşulup düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+Davacı İsteminin Özeti:
+Davacı vekili, davacının, Sağlık-İş Sendikası üyesi olup Sağlık Bakanlığı’na bağlı İstanbul Kartal Yavuz Selim Devlet Hastanesi’nde veri hazırlama ve otomasyon hizmetlerini alan değişen alt işverenler nezdinde çalıştığını, davacının toplu iş sözleşmesinden yararlandığını, en son 2011 yılı Ocak ayında ücretinin düşürüldüğünü iddia ederek ücret zammı farkı, sosyal yardım alacağı, ücret farkı alacaklarının hüküm altına alınmasını istemiştir.
+Davalı Cevabının Özeti:
+Davalı vekili, davacının idarenin işçisi olmadığını, davacının yüklenici firmaların işçisi olduğunu, davalı idarenin ihale makamı olduğunu, husumet itirazları bulunduğunu, ayrıca hizmet alım sözleşmelerinde de sorumluluğun yüklenicilerde olduğunun kararlaştırıldığını, bunun dışında idarenin kamu kurumu olması nedeniyle 4857 sayılı İş Kanunu'nun 2. maddesi gereğince davacının taleplerinden de sorumlu tutulamayacağını ifade ederek davanın reddini savunmuştur.
+Mahkeme Kararının Özeti:
+Mahkemece, toplanan kanıtlar ve bilirkişi raporuna dayanılarak, davacı işçinin ücretinin düşürüldüğü ve taleplerinin yerinde olduğu gerekçesiyle davanın kabulüne karar verilmiştir.
+Temyiz:
+Kararı davalı vekili temyiz etmiştir.
+Gerekçe:
+1-Dosyadaki yazılara, toplanan delillerle kararın dayandığı kanuni gerektirici sebeplere göre davalı vekilinin aşağıdaki bendin kapsamı dışında kalan temyiz itirazları yerinde değildir.
+2-Dairemizce daha önce karar; “Dosya kapsamında yer alan hizmet cetveline göre davacının hizmet süresi bilirkişice hesaplamaya esas alınan hizmet süresinden daha az bulunmaktadır. Bu şekilde davacının talepleri bakımından fazladan alacağa hükmedilmesi hatalı olup, kararın bu nedenle bozulması gerekmiştir.” bozma nedeni yapılarak bozulmuştur. Mahkeme tarafından bozmaya uyulmasına rağmen yukarıdaki bozma nedeni ile ilgili bir inceleme, araştırma ve değerlendirme yapılmamıştır. Bu şekilde bozma gereğinin yerine getirilmemesi hatalıdır.
+Sonuç:
+Temyiz olunan kararın yukarıda yazılı sebepten BOZULMASINA, 22.10.2014 tarihinde oybirliğiyle karar verildi.
