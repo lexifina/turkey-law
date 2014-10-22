@@ -1,0 +1,6 @@
+13. Hukuk Dairesi 2014/34499 E. , 2014/32547 K.
+
+"İçtihat Metni"... ile 1-..., 2-..., 3-..., 4-... vekilleri avukat ... aralarındaki dava hakkında ... 2. Asliye Hukuk Mahkemesinden verilen 17/04/2013 gün ve 2010/964-2013/191 sayılı hükmün davalılar avukatınca temyiz edilmesi üzerine dosya incelendi, gereği konuşuldu.
+K A R A R
+Dairemizin 02.07.2014 tarih ve 2013/30995 Esas 2014/22591 Karar sayılı ilamı ile incelenmesine gerek görülen, Mahkemenizin 2009/602 Esas sayılı dava dosyası ile ... 2. İcra Müdürlüğünün 2008/233 Esas sayılı takip dosyasına dayanak yapılan 569 6698951 numaralı kredi sözleşmesinin celbedilerek gönderilmesi istenmiş ise de; yapılan inceleme de dosya içerisinde Mahkemenizin 2009/602 Esas sayılı dava dosyasının dosya içerisine konulmadığı böylece yazımız içeriğinin tam olarak karşılanmadığı anlaşılmıştır.
+Dairemizin 02.07.2014 tarih ve 2013/30995 Esas 2014/22591 Karar sayılı ilamı ile incelenmesine gerek görülen, Mahkemenizin 2009/602 Esas sayılı dava dosyasının bu kez herhangi bir yanlışlığa neden olmaksızın titizlikle araştırma yapılarak dosya arasına alınıp ivedilikle gönderilmesi aksi durumun yargılamanın uzamasına sebep olan sorumlular hakkında yasal işlem yapılmasına neden olabileceği dikkate alınması için dosyanın yeniden mahalline GERİ ÇEVRİLMESİNE 22.10.2014 gününde oybirliğiyle karar verildi.
