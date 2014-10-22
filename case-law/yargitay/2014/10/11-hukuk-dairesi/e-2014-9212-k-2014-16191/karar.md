@@ -1,0 +1,11 @@
+11. Hukuk Dairesi 2014/9212 E. , 2014/16191 K.
+
+"İçtihat Metni"MAHKEMESİ :SULH HUKUK MAHKEMESİ
+
+Taraflar arasında görülen davada ... 3. Sulh Hukuk Mahkemesi’nce verilen 23.10.2013 tarih ve 2011/1395-2013/1108 sayılı kararın Yargıtayca incelenmesi davalı vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, 31/12/2010 tarihli 2.301,00 TL bedelli fatura karşılığında davalı şirket adına kargo hizmeti verildiğini, ancak bu hizmet bedelinin davalı şirketçe ödenmemesi üzerine başlatılan icra takibine davalı tarafça itiraz edildiğini ileri sürerek, takibe vaki itirazın iptali ile müvekkili lehine icra-inkar tazminatına hükmedilmesini talep ve dava etmiştir.
+Davalı yargılamaya katılmamıştır.
+Mahkemece, davacının delil olarak davalı tarafın defterlerine dayandığı, davalı şirketin defter ve belgelerinin incelenmesi için talimat mahkemesince çıkarılan meşruhatlı tebligata rağmen davalı şirketin defter ve belgelerini ibraz etmediği, davacı şirketin davalı şirket adına tekstil ürünlerini taşıdığı, ancak 2.301,00 TL olan taşıma bedelinin davalı şirket tarafından davacıya ödenmediği, itirazın haksız olduğu gerekçesi ile davanın kabulü ile icra takibine vaki itirazının iptali ile takibin kaldığı yerden aynen devamına, alacağın faturaya dayalı likit bir alacak olması sebebiyle asıl alacağın %40'ı oranında icra inkar tazminatının davalıdan tahsiline karar verilmiştir.
+Kararı, davalı vekili temyiz etmiştir.
+Dava dosyası içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre, davalı vekilinin tüm temyiz itirazları yerinde değildir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davalı vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı bakiye 131,00 TL temyiz ilam harcının temyiz edenden alınmasına, 22.10.2014 tarihinde oybirliğiyle karar verildi.
