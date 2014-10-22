@@ -1,0 +1,13 @@
+13. Hukuk Dairesi 2014/34165 E. , 2014/32581 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi(Tüketici Mahkemesi Sıfatıyla)
+
+Taraflar arasındaki alacak davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kabulüne yönelik olarak verilen hükmün süresi içinde davalı avukatınca temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+KARAR
+Davacı, davalı bankadan konut kredisi kullandığını, kendisinden dosya masrafı adı altında fazlaya ilişkin hakları saklı kalmak kaydı ile 2.989,00 TL kesinti yapıldığını ileri sürerek yapılan bu kesintinin kesinti tarihinden itibaren işleyecek mevduata uygulanan en yüksek faiziyle birlikte davalıdan tahsiline karar verilmesini istemiştir.
+Davalı, davanın reddini dilemiştir.
+Mahkemece, davanın kabulü ile dava konusu 2.989,20 TL nin 30,00 TL sine 31/05/2013 tarihinden, 1.399,20 TL sine 16/10/2009 tarihinden, 1560,00 TL sine 27/06/2008 tarihinden itibaren işleyecek avans faizi ile birlikte davalıdan alınarak davacıya verilmesine karar verilmiş; hüküm, davalı tarafından temyiz edilmiştir.
+1-Dosyadaki yazılara, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere ve özellikle delillerin takdirinde bir isabetsizlik bulunmamasına göre davalının aşağıdaki bendin dışında kalan sair temyiz itirazlarının reddi gerekir.
+2-Davacı, dava dilekçesinde alacağın kesinti tarihinden itibaren işleyecek faizi ile birlikte tahsilini istemiştir. Mahkemece, her bir alacak için kesinti tarihinden itibaren faiz başlatılmıştır. Muaccel bir borcun borçlusu alacaklının ihtarı ile mütemerrit olur(BK. 101.madde).Davacının, davadan önce davalı bankayı temerrüde düşürdüğüne ilişkin dosyada 2014/34165-32581
+delil ve bilgi bulunmamaktadır. Mahkemece, kabulüne karar verilen miktarın dava tarihinden itibaren yasal faizi ile tahsiline karar verilmesi gerekirken yazılı şekilde her bir kesinti için tahsil tarihinden itibaren faizi ile tahsiline karar verilmesi usul ve yasaya aykırı olup bozmayı gerektirir. Ne var ki bu yanlışlığın düzeltilmesi için yeniden yargılama yapılması gerekmeyip hükmün düzeltilerek onanması HMK'un 370. maddesi gereğidir.
+SONUÇ:Yukarıda 1.bentte açıklanan nedenle davalının sair temyiz taleplerinin reddine,2.bentte açıklanan nedenle kararın hüküm fıkrasındaki “ 1.500,00.TL'sinin 05/02/2009 tarihinden, 952,38.TL'sinin 19/08/2009 tarihinden, 285,71.TL'sinin 03/08/2012 tarihinden ” ibaresinin silinerek yerine “dava tarihinden itibaren ” ibaresinin yazılarak kararın düzeltilmesine ve düzeltilmiş bu şekliyle ONANMASINA, peşin alınan harcın istek halinde iadesine, 22.10.2014 gününde oybirliğiyle karar verildi.
