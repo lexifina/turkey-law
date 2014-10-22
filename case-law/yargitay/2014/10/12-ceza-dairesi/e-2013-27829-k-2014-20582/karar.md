@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2013/27829 E. , 2014/20582 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm : TCK'nın 22/6, CMK'nın 223/4-b. maddeleri gereğince ceza verilmesine yer olmadığı
+
+Taksirle öldürme suçundan sanık hakkında ceza verilmesine yer olmadığına ilişkin hüküm, sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafinin, sair temyiz itirazlarının reddine, ancak;
+Olay günü, sanığın bilgisi dahilinde köylerindeki düğün merasimine katılan 9 yaşındaki oğlunun, yanında arkadaşları da olduğu halde, hakkında hükmün açıklanmasının geri bırakılması kararı verilip kesinleşen sanık ...'ın çeyiz malzemelerini nakletmek için kullandığı traktörün römorkuna bindiği, sanık annenin haberdar olmadığı bu durumdan traktör şoförünün haberdar olduğu, çeyiz malzemelerini boşaltmak için düğün evinin avlusuna geri geri yaklaştığı sırada, aracın durmasını beklemeden ceyiz yüklü römorktan inişe geçtiği sırada, dengesini kaybederek düşmesi sonucu geri geri gelen traktörün römorkunun çarpması neticesi ölümü ile sonuçlanan olayda; ölenin yaşı, olayın meydana geldiği mahal ve sosyo-ekonomik şartlar da gözönünde bulundurularak, ölenin annesi olan sanığa atfedilecek bir kusur bulunmadığı gözetilmeksizin; sanığın beraati yerine yazılı şekilde ceza verilmesine yer olmadığına karar verilmesi,
+Kanuna aykırı olup, hükmün bu nedenle 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA; ancak, yeniden yargılamayı gerektirmeyen bu hususta, aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden; sanık ... hakkında ceza verilmesine yer olmadığına dair bölümün hükümden çıkartılarak
+yerine "Sanık ...'in, yüklenen suç açısından taksirinin bulunmaması nedeniyle, CMK'nın 223/2-c maddesi uyarınca BERAATİNE,” cümlesinin yazılması suretiyle sair yönleri usul ve kanuna uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 22.10.2014 tarihinde oybirliğiyle karar verildi.
