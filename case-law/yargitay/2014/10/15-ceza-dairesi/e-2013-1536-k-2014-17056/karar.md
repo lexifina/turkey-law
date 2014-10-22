@@ -1,0 +1,12 @@
+15. Ceza Dairesi 2013/1536 E. , 2014/17056 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Bedelsiz senedi kullanma
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+Bedelsiz senedi kullanma suçunun oluşabilmesi için;sanığın elinde borçlusunca bedelinin tamamı yada kısmen ödenmiş bir senet olmalı ve bunu kısmen veya tamamen ödenmemiş gibi tahsile sokması veya bir başkasına devretmesi gerekmektedir. Borcun bir bölümü ödenmiş ve geri kalan miktar için elinde tuttuğu senedi, tümü veya kalandan fazla miktarı için kullanan sanığın fiili de bedelsiz senedi kullanma suçunu oluşturacaktır.
+Katılanın, sanığın sahibi olduğu dershaneye 2004-2005 öğretim yılı için çocuğunun kaydını yaptırdığı, dershane ücreti olarak 15/09/2004 tanzim, 25/07/2005 vade tarihli 1.000 TL meblağlı bonoyu verdiği, katılanın borcunun 800 TL'sini taksitler halinde ödediği, dershanenin ise maddi zorluklar nedeniyle süresinden önce kapandığı ve sanık tarafından ... 'a devredildiği, sanığın dershane ile birlikte borçları nedeniyle katılandan almış olduğu bonoyu da borcun bir kısmı ödenmiş olduğu halde hiç ödenmemiş gibi göstererek ciro ederek devrettiği, ... 'un da katılan hakkında icra takibi yaptığının iddia edildiği olayda, sanık, tanık ve katılan beyanları ile tüm dosya kapsamına göre eylemin bedelsiz senedi kullanma suçunu oluşturduğuna yönelik mahkemenin kabulünde bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre; sanığın yerinde görülmeyen sair temyiz itirazlarının reddine, ancak;
+Hapis cezası alt sınırdan tayin olunduğu halde, ayrıca yasal ve yeterli gerekçe gösterilmeden aynı gerekçeyle adli para cezasına esas alınması gereken tam gün sayısının alt sınırdan uzaklaşılarak tayini suretiyle çelişkiye düşülmesi,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı Kanunu'nun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, ancak yeniden duruşma yapılmasını gerektirmeyen bu hususun aynı kanunun 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, hüküm fıkrasından adli para cezasına ilişkin sırasıyla "30 gün", "25 gün" ve “500 TL” adli para cezası terimlerinin tamamen çıkarılarak, yerlerine sırasıyla "5 gün", “4 gün” ve "80 TL" adli para cezası ibarelerinin eklenmesi suretiyle hükmün DÜZELTİLEREK ONANMASINA, 22/10/2014 tarihinde oybirliğiyle karar verildi.
