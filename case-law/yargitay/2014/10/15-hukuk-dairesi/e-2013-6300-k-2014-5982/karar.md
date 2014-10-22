@@ -1,0 +1,14 @@
+15. Hukuk Dairesi 2013/6300 E. , 2014/5982 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Hukuk Hakimliği
+
+Yukarıda tarih ve numarası yazılı hükmün duruşmalı olarak temyizen tetkiki davacı vekili tarafından istenmiş olmakla duruşma için tayin edilen günde davacı vekili Avukat ... ile davalı vekili Avukat ...geldi. Temyiz dilekçesinin süresi içinde verildiği anlaşıldıktan ve hazır bulunan taraflar avukatları dinlendikten sonra vaktin darlığından ötürü işin incelenerek karara bağlanması başka güne bırakılmıştı. Bu kere dosyadaki kağıtlar okunduktan sonra işin gereği konuşulup düşünüldü:
+
+- K A R A R -
+
+Dava, eser sözleşmesinden kaynaklanan ödenmeyen iş bedeli alacağının tahsili için başlatılan ilamsız icra takibine itirazın iptâli, takibin devamı ve icra inkâr tazminatının tahsili istemleriyle açılmış, mahkemece davanın reddine, % 20 oranında tazminatın davacıdan tahsiliyle davalıya ödenmesine dair verilen karar, davacı vekili tarafından temyiz edilmiştir.
+1-Dosyadaki yazılara, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere ve özellikle delillerin takdirinde bir isabetsizlik bulunmamasına göre davacının aşağıdaki bendin kapsamı dışında kalan sair temyiz itirazlarının reddi gerekmiştir.
+2-İcra İflas Kanunu'nun 67/II. maddesi uyarınca hakkındaki dava reddedilen davalı yararına tazminatın karar altına alınabilmesi için takip alacaklısının icra takibinde haksız ve kötüniyetli olması zorunludur.
+Somut olayda davacı, davalı şirket aleyhine yaptığı icra takibinde haksız ise de, kötüniyetli olduğu konusunda dosyada herhangi bir delil bulunmamaktadır. Bu durumda davalı yararına verilen kötüniyet tazminatının yasal dayanağı yoktur. Kararın bu nedenle bozulması gerekir ise de, bu yanlışlığın giderilmesi yeniden yargılama yapılmasını gerektirmediğinden, 6100 sayılı HMK'nın geçici 3. maddesinin yollamasıyla 1086 sayılı HUMK'nın 438/VII. maddesi uyarınca kararın düzeltilerek onanması uygun bulunmuştur.
+SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle davacı vekilinin sair temyiz itirazlarının reddine, 2. bent uyarınca diğer temyiz itirazlarının kabulü ile, kararın hüküm fıkrasının ikinci maddesinde yer alan " Davacının haksız yaptığı takip nedeni ile ... 6. İcra Müdürlüğü'nün 2007/13827 takip dosyasındaki 50.000,00 TL asıl alacağın % 20'si
+olan haksız takip tazminatının davacıdan tahsili ile davalıya ödenmesine" cümlesinin hükümden çıkartılarak yerine “Şartları oluşmadığından davalının tazminat isteminin reddine” cümlesinin yazılmasına, kararın değiştirilmiş bu şekliyle DÜZELTİLEREK ONANMASINA, 1.100,00 TL duruşma vekalet ücretinin davacıdan alınarak Yargıtay duruşmasında vekille temsil olunan davalıya verilmesine, ödediği temyiz peşin harcının istek halinde temyiz eden davacıya geri verilmesine, karara karşı tebliğ tarihinden itibaren 15 gün içinde karar düzeltme isteminde bulunulabileceğine 22.10.2014 gününde oybirliğiyle karar verildi.
