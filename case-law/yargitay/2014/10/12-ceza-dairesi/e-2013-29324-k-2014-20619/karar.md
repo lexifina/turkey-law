@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2013/29324 E. , 2014/20619 K.
+
+"İçtihat Metni"Mahkemesi :Sulh Ceza Mahkemesi
+Suç :Taksirle yaralama
+Hüküm :TCK'nın 89/1, 62/1, 52, 52/4, 53/6. maddeleri gereğince mahkûmiyet
+
+Taksirle yaralama suçundan sanığın mahkûmiyetine ilişkin hüküm, sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Olay günü gece saat 21:00 sıralarında açık havada, aydınlatmanın bulunduğu meskun mahalde, bölünmüş, tek yönlü, 8 metre genişliğindeki yüzeyi kuru, asfalt kaplama, eğimsiz düz yolda idaresindeki otomobille seyir halinde bulunan sanığın, önünde aynı istikamete doğru idaresindeki otomobille seyreden katılanın aracının sol arka kısımlarına asli ve tam kusurlu olarak çarpması şeklinde gelişen ve katılanın yaralanmasıyla sonuçlanan olayda; sanık hakkında iki sınır arasında temel ceza belirlenirken suçun işleniş biçimi, failin taksire dayalı kusurunun yoğunluğu, meydana gelen zararın ağırlığı, maddede öngörülen cezanın üst sınırı ve sanığın ağırlıklı asli kusurlu oluşu nazara alınmak suretiyle, adalet ve hakkaniyet kurallarına uygun bir cezaya hükmedilerek asgari hadden daha fazla uzaklaşılması gerektiği gözetilmeden yazılı şekilde ceza tayini, aleyhe temyiz bulunmadığından bozma konusu yapılmamış; gerekçeli karar başlığında CMK’nın 232/2-c maddesi uyarınca suçun işlendiği zaman diliminin gösterilmemesi mahallinde tamamlanabilir eksiklik olarak kabul edilmiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafinin, adil yargılanma hakkının ihlal edildiğine, kusura, ceza miktarına, hükmün açıklanmasının geri bırakılmasına, lehe hükümlerin uygulanmasına, eksik incelemeye ilişkin temyiz itirazlarının reddiyle, eleştirilen husus dışında sair yönleri usul ve kanuna uygun bulunan hükmün isteme uygun olarak ONANMASINA, 22.10.2014 tarihinde oybirliğiyle karar verildi.
