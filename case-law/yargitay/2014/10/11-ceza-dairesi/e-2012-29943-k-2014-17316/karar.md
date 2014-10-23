@@ -1,0 +1,10 @@
+11. Ceza Dairesi 2012/29943 E. , 2014/17316 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : Mahkumiyet
+
+Hükümde gösterilmemiş ise de kasıtlı suçtan hapis cezasına mahkumiyetin kanuni sonucu olan 5237 sayılı TCK'nun 53. maddesinin 1. fıkrasında yazılı hak yoksunluğunun infazda gözetilmesi mümkün görülmüş, sanığın adli sicil kaydındaki 3 aydan fazla hapis cezasına ilişkin hükümlülüğünün ertelemeye engel teşkil ettiği ve aynı zamanda tekerrüre esas olduğu halde sanık hakkındaki cezanın ertelenmesi ve tekerrür hükümlerinin uygulanmaması isabetsizlikleri aleyhe temyiz bulunmadığından bozma nedeni yapılmamıştır.
+Yapılan duruşmaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma sonuçlarına uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre sanık müdafiinin yerinde görülmeyen sair temyiz itirazlarının reddine, ancak;
+Sanık hakkında; 5237 sayılı TCK'nun 51/7. maddesinde "hükümlünün deneme süresi içinde kasıtlı bir suç işlemesi veya kendisine yüklenen yükümlülüklere hakimin uyarısına rağmen uymamakta ısrar etmesi halinde ertelenen cezanın kısmen veya tamamen infaz kurumunda çektirilmesine karar verileceğinin" belirtilmesi karşısında; mahkemece "denetim süresi içinde kasıtlı bir suç işlemesi halinde sanığın ertelenen cezasının aynen çektirilmesine" karar verilerek infazı kısıtlayacak şekilde hüküm tesisi,
+Yasaya aykırı ise de; yeniden duruşma yapılmasını gerektirmeyen bu hususun 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, hüküm fıkrasındaki "... denetim süresi içinde kasıtlı bir suç işlemesi halinde ertelenen cezasının aynen çektirilmesine," ibaresi çıkartılarak yerine "....denetim süresi içinde kasıtlı bir suç işlemesi halinde sanığın ertelenen cezasının tamamen veya kısmen infaz kurumunda çektirileceğinin sanığa ihtarına," denilmek suretiyle, sair yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 23.10.2014 gününde oybirliğiyle karar verildi.
