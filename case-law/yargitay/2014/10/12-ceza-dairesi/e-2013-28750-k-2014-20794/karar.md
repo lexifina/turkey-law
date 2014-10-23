@@ -1,0 +1,12 @@
+12. Ceza Dairesi 2013/28750 E. , 2014/20794 K.
+
+"İçtihat Metni"Tebliğname no : 12 - 2013/250014
+Mahkemesi : Ankara Batı 1. Ağır Ceza Mahkemesi
+Tarihi : 28/05/2013
+Numarası : 2013/33 - 2013/177
+Suç : Taksirle öldürme
+
+Taksirle öldürme suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii ve katılanlar vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, katılanlar vekilinin, ceza miktarına ve sair nedenlere ilişkin tüm; sanık müdafiinin ise bilinçli taksir koşulunun bulunmadığına ve sair temyiz itirazlarının reddine, ancak;
+Sanık hakkında tayin edilen temel cezanın bilinçli taksirle artırılması sırasında, bilinçli taksir oluşturan ihlalin yalnızca kırmızı ışıkta geçilmesinden ibaret bulunduğu gözetilerek, TCK'nın 22/3. maddesi uyarınca temel cezanın 1/3 oranı yerine, 1/2 oranında artırılmak suretiyle fazla ceza tayini,
+Kanuna aykırı olup, sanık müdafiinin temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu sebeplerden dolayı 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince isteme uygun olarak BOZULMASINA, 23.10.2014 tarihinde oybirliğiyle karar verildi.
