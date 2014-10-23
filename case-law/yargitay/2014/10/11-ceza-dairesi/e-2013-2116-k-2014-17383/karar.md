@@ -1,0 +1,14 @@
+11. Ceza Dairesi 2013/2116 E. , 2014/17383 K.
+
+"İçtihat Metni"Tebliğname No : 11 - 2010/318818
+MAHKEMESİ : Karşıyaka 2. Asliye Ceza Mahkemesi
+TARİHİ : 27/07/2010
+NUMARASI : 2010/48 (E) ve 2010/435 (K)
+SUÇ : Vergi Usul Kanununa muhalefet
+
+Defter ve belgeleri ibraz etmeme suçunun varlığı noter tasdik kayıtları veya sair suretlerle sabit ve saklama mecburiyeti bulunan defter ve belgelerin vergi incelemesine yetkili kimselere ibraz edilmemesi ile oluştuğu, ibraz için verilen sürenin bitimini izleyen tarihin suç tarihi olduğu cihetle; sanığa 05.11.2009 tarihinde tebligat yapıldığı ve ibraz için 15 gün süre verildiği gözetildiğinde suç tarihinin 21.11.2009 olduğu nazara alınarak gerekçeli karar başlığına yanlış yazılan suç tarihinin 21.11.2009 olarak mahallinde düzeltilmesi mümkün görülmüştür.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma neticelerine uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre sanık müdafiinin yerinde görülmeyen sair temyiz itirazlarının reddine; ancak:
+1- 213 sayılı VUK'nun 5728 sayılı Yasa ile değişik 359. maddesinin (a) fıkrasındaki cezanın alt sınırının "bir yıldan”, "on sekiz ay'a yükseltilmesine ilişkin, 03.07.2009 tarih ve 27277 sayılı Resmi Gazete’de yayımlanan 16.06.2009 tarih ve 5904 sayılı Kanunun 23. maddesiyle yapılan değişiklik nazara alınarak suç tarihi itibariyle temel cezanın 18 ay olarak belirlenmesi gerekirken yazılı şekilde eksik ceza tayini,
+2- Ayrıntıları Yargıtay Ceza Genel Kurulu'nun 03.02.2009 gün ve 2008/250-13 sayılı kararında açıklandığı üzere, hükmün açıklanmasının geri bırakılmasına ilişkin 5271 sayılı CMK.nun 231/6-c madde ve bendinde işaret olunan, zarar kavramının kanaat verici basit bir araştırma ile belirlenebilir, ölçülebilir maddi zararlara ilişkin olduğu, manevi zararların bu kapsama dahil edilmemesi gerektiği, zarar koşulunun ancak zarar suçlarında dikkate alınması gereken bir unsur olduğu, defter ve belge ibraz etmeme suçunda anılan maddenin aradığı anlamda somut bir zarardan söz edilemeyeceği dikkate alındığında; engel adli sicil kaydı bulunmayan ve cezası ertelenen sanık hakkında yasanın aradığı objektif ve sübjektif şartlar karar yerinde tartışılmadan, ''katılan kurumun zararının karşılanmaması ve koşulları gerçekleşmediğinden'' bahisle yazılı şekilde hükmün açıklanmasının geri bırakılmasına yer olmadığına karar verilmesi,
+3- Kabule göre; TCK.nun 53/4 maddesi gereğince, kısa süreli hapis cezasının ertelenmesine karar verilmesi halinde, anılan maddenin 1. fıkrasındaki hak yoksunluğuna hükmolunamayacağının gözetilmemesi,
+Yasaya aykırı, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nun 321. maddesi uyarınca BOZULMASINA, sanığın ceza miktarı itibariyle kazanılmış hakkının saklı tutulmasına 23.10.2014 gününde oybirliğiyle karar verildi.
