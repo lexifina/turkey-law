@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2014/17848 E. , 2014/17286 K.
+
+"İçtihat Metni"Tebliğname No : KYB - 2014/262925
+
+Adalet Bakanlığı Ceza İşleri Genel Müdürlüğünün 08.07.2014 gün ve 2014-13922/46839 sayılı kanun yararına bozma istemine atfen Yargıtay Cumhuriyet Başsavcılığınca düzenlenen 17.07.2014 gün ve KYB. 2014/262925 sayılı ihbarnamesi ile;
+Ödeme şartını ihlâl suçundan sanık E.. Ö.. hakkında yapılan yargılama sonucunda sanığın beraatine dair Bakırköy 2. İcra Ceza Mahkemesinin 24/04/2014 tarihli ve 2013/351 esas, 2014/97 sayılı kararına karşı yapılan itirazın kabulü ile kararın kaldırılmasına ilişkin Bakırköy 3. İcra Ceza Mahkemesinin 14/05/2014 tarihli ve 2014/48 değişik iş sayılı kararını kapsayan dosyanın incelemesinde;
+Yargıtay 11. Ceza Dairesinin 16/05/2013 tarihli ve 2013/11074 esas, 2013/8061 sayılı ilamında da belirtildiği üzere, Bakırköy 3. İcra Ceza Mahkemesince itirazın kabulüne karar verilmiş olunması karşısında, 5271 sayılı Ceza Muhakemesi Kanunu'nun 271/2. maddesi uyarınca, itirazı yerinde gören merciin, aynı zamanda itiraz konusu hakkında da bir karar vermesi gerektiği gözetilmeden, yazılı şekilde hüküm kurulmasında isabet görülmediğinden bahisle 5271 sayılı Ceza Muhakemesi Kanunu’nun 309. maddesi uyarınca, anılan kararın bozulması istenilmiş olmakla, Dairemize gönderilen dosya incelenerek gereği görüşüldü:
+İncelenen dosya içeriğine göre, ihbarnamedeki düşünce yerinde görüldüğünden, Bakırköy 3. İcra Ceza Mahkemesinin 14.05.2014 tarih, 2014/48 Değişik İş sayılı kararının 5271 sayılı CMK’nun 309. maddesi uyarınca BOZULMASINA, müteakip işlemlerin mahallinde takdir ve ifasına, dosyanın Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 23.10.2014 gününde oybirliğiyle karar verildi.
