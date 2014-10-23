@@ -1,0 +1,11 @@
+13. Ceza Dairesi 2013/23398 E. , 2014/29374 K.
+
+"İçtihat Metni"Tebliğname No : 2 - 2013/121028
+MAHKEMESİ : Eskişehir 4. Asliye Ceza Mahkemesi
+TARİHİ : 30/01/2013
+NUMARASI : 2012/478 (E) ve 2013/114 (K)
+SUÇ : Karşılıksız yararlanma
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Sanık hakkında kuruma kayıtlı olmayan sayaçtan geçirerek kaçak elektrik kullanıldığına dair tutanak tutulması karşısında; eylemin nasıl gerçekleştirildiğine dair tutanak tanıklarının dinlenilmesi ile sanığın tutanağa konu iş yerini hangi tarihler aralığında kullandığının kolluk marifetiyle kesin olarak belirlenip suç tutanağı öncesi ve sonrası tüketim föyleri getirtilerek, mümkünse mahallinde uzman bilirkişi marifetiyle keşif yapılarak kurulu güç belirlenip, kayıtsız sayaçtan kullanım süresi içerisinde normal kullanıma göre tüketebileceği ortalama elektrik miktarı bilirkişiye hesaplattırılıp, kayıtsız sayaçtan geçirilen tüketim miktarıyla karşılaştırılarak, aralarında aşırı bir oransızlık bulunup bulunmadığına dair bilirkişiden rapor alınıp, sanığın karşılıksız yararlanma kastıyla hareket edip etmediği değerlendirilerek, suç kastının varlığının tespiti halinde, 02.07.2012 tarihinde kabul edilerek, 28344 sayılı Resmi Gazetede yayımlanan ve 05.07.2012 tarihinde yürürlüğe giren 6352 sayılı Yargı Hizmetlerinin Etkinleştirilmesi Amacıyla Bazı Kanunlarda Değişiklik Yapılması Ve Basın Yoluyla İşlenen Suçlara İlişkin Dava Ve Cezaların Ertelenmesi Hakkında Kanunun Geçici 2. maddesinin l. fıkrası uyarınca aynı maddenin 2. fıkrası gereğince, şikayetçi kurumun zararını tazmin etmesi halinde sanık hakkında ceza verilmesine yer olmadığına karar verilmesi gerektiği gözetilerek, sanığın kurumun zararını giderip gidermediği sorularak, gidermediğinin tespiti halinde, “bilirkişi tarafından tespit edilecek normal tarifeye göre vergisiz ve cezasız kaçak kullanım bedeline ilişkin zararı gidermesi halinde 6352 sayılı Yasanın Geçici 2/2 maddesi gereğince hakkında ceza verilmesine yer olmadığına karar verileceğine” dair bildirimde bulunularak ve 6 aylık yasal süre beklenerek sonucuna göre karar verilmesi gerektiğinin düşünülmemesi,
+Bozmayı gerektirmiş, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı tebliğnameye uygun olarak BOZULMASINA, 23.10.2014 gününde oy birliğiyle karar verildi.
