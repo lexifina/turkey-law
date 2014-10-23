@@ -1,0 +1,7 @@
+15. Hukuk Dairesi 2014/1050 E. , 2014/6032 K.
+
+"İçtihat Metni"Davacılar 1-...2-...'dan oluşan Tekfen/... Ortak Girişimi ile davalı ... arasında çıkan anlaşmazlığın çözülmesi için seçilen Prof.Dr. ..., Prof.Dr...., Prof.Dr....'dan oluşan Hakem Kurulu tarafından verilen 09.11.2013 tarih ve 2013/262 D.İş sayılı kararın duruşmalı olarak temyizen tetkiki davalı vekili tarafından istenmiş ve dosya ... 12. Asliye Ticaret Mahkemesince 20.02.2014 tarihli yazı ile gönderilmiş olmakla duruşma için tayin edilen günde davacı vekilleri Avukat ... ve Av....ile davalı vekili Avukat ... geldi. Hazır bulunan taraflar avukatları dinlendikten sonra dosyadaki kağıtlar okundu işin gereği konuşulup düşünüldü:
+- K A R A R -
+
+1-Hakem kararının kararı temyiz eden davalı vekiline tebliğ edildiğine dair tebligat parçası veya bu konuda düzenlenmiş belge dosya içerisinde bulunmadığından, hakem kararının davalı vekiline tebliğ edildiğine dair tebligat parçasının ya da kalemde tebliğ edilmişse buna ilişkin olarak düzenlenen tutanağın eklenmesi ve,
+2-Yine davacı vekiline hakem kararının tebliğ edildiğine dair bir kayda rastlanmamış olup mahkemece de 04.02.2014 tarihinde ... Posta Dağıtım ve Toplama Merkezi'ne müzekkere yazılarak tebliğe dair evrakın gönderilmesi istenmiş ise de, müzekkere cevabı beklenmeksizin dosyanın Dairemize gönderildiği anlaşıldığından, davacı vekiline yapılan tebliğ ile ilgili müzekkere cevabının eklenerek dosyanın gönderilmesi için mahalline GERİ ÇEVRİLMESİNE, 23.10.2014 gününde oybirliğiyle karar verildi.
