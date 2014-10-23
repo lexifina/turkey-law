@@ -1,0 +1,19 @@
+17. Hukuk Dairesi 2014/18516 E. , 2014/14131 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+DAVACILAR 1-...
+2-...
+3-...
+4-...
+DAVALILAR 1-... ... A.Ş.
+2-...
+3-...
+
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın görevsizlik nedeniyle usulden reddine dair verilen hükmün süresi içinde davalı ... ve ... tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+
+-K A R A R-
+
+Davacılar vekili, davalıların işleteni, sürücüsü ve trafik sigortacısı olduğu aracın müvekkilleri desteği idaresindeki motosiklete çarpması sonucu vefatına neden olduğunu belirterek 6100 sayılı HMK 107. maddesi uyarınca belirlenecek destekten yoksun kalma nedeni ile maddi tazminatın tüm davalılardan, ayrıca toplam 90.000,00.-TL manevi tazminatın ... şirketi dışındaki davalılardan olay tarihinden itibaren işleyecek yasal faizi ile tahsilini talep etmiştir.
+Mahkemece davanın davalı ... şirketine karşı ... poliçesine dayalı olarak açıldığı, zorunlu mali sorumluluk sigortasının 6102 sayılı TTK’nın 1483 ve devamı maddelerinde düzenlendiği, sözkonusu Kanun'un 4/1-a maddesi gereğince görevli mahkemenin Asliye Ticaret Mahkemesi olduğu gerekçesi ile davanın görevsizlik nedeniyle usulden reddine karar verilmiş; hüküm, davalılar ... ve ... tarafından temyiz edilmiştir.
+Dosya içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde, dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına ve Türk Ticaret Kanunun 1483 ve devamı maddelerinde “zorunlu sorumluluk sigortalar” düzenlendiği, Türk Ticaret Kanunun 4.maddesinde, bu kanundan doğan hukuk "davalarının" ticari dava sayıldığı, aynı kanunun 5.maddesinin 2.fıkrasında, bir yerde ticaret mahkemesi varsa asliye hukuk mahkemesinin vazifesi içinde bulunan ve bu kanunun 4.maddesi hükmünce ticari sayılan "davalara", ticaret mahkemesinde bakılacağı hususları düzenlenmiş olmasına göre davalılar Turgay ve ...'ün yerinde görülmeyen tüm temyiz itirazlarının reddiyle usul ve yasaya uygun bulunan hükmün ONANMASINA ve aşağıda dökümü yazılı 25,20 TL peşin harcın onama harcına mahsubuna 23.10.2014 gününde oybirliğiyle karar verildi.
