@@ -1,0 +1,11 @@
+11. Hukuk Dairesi 2014/8766 E. , 2014/16407 K.
+
+"İçtihat Metni"MAHKEMESİ :TİCARET MAHKEMESİ
+
+Taraflar arasında görülen davada ... 1. Asliye Ticaret Mahkemesi’nce verilen 18/02/2014 tarih ve 2013/602-2014/100 sayılı kararın Yargıtayca incelenmesi davalı vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, müvekkilinin davalı şirkete nakliye hizmeti verdiğini,bu hizmet karşılığında düzenlenerek davalıya gönderilen 3 adet faturaya itiraz edilmemiş ve kısmen ödeme yapılmış ise de, davalının bakiye kısmın tahsili için başlatılan takibe haksız olarak itiraz ettiğini ileri sürerek, itirazın iptalini ve davalı aleyhine %20 oranında icra inkar tazminatına hükmedilmesini talep ve dava etmiştir.
+Davalı vekili, tarafların, faturalaların müvekkiline ulaşmasından itibaren en az 120 gün sonra ödeme yapılacağı konusunda anlaştıklarını, ödeme günü gelmeden tahsil talep edildiğini, muaccel olmayan alacak için takip başlatıldığı, ayrıca borcun da ödenmiş olduğunu savunarak, davanın reddini istemiştir.
+Mahkemece, iddia, savunma ve tüm dosya kapsamına göre, dava açıldıktan sonra davaya konu borcun ödendiği, davanın konusuz kaldığı, borç ödenmekle davalının itirazını geri aldığı, davacı lehine icra inkar tazminatına hükmedilmesi gerektiği gerekçesiyle, dava konusuz kaldığından karar verilmesine yer olmadığına, 1.675,80 TL icra inkar tazminatının davalıdan tahsiline karar verilmiştir.
+Kararı, davalı vekili temyiz etmiştir.
+Dava dosyası içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre, davalı vekilinin tüm temyiz itirazları yerinde değildir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davalı vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, temyiz harcı peşin alındığından başkaca harç alınmasına mahal olmadığına, 23.10.2014 tarihinde oybirliğiyle karar verildi.
