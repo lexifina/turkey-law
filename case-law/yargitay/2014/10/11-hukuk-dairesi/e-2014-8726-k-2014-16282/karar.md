@@ -1,0 +1,11 @@
+11. Hukuk Dairesi 2014/8726 E. , 2014/16282 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen davada ... 1. Asliye Hukuk Mahkemesi’nce verilen 05/01/2012 gün ve 2011/342-2012/11 sayılı kararı düzelterek onayan Daire’nin 19/12/2013 gün ve 2012/6367-2013/23289 sayılı kararı aleyhinde davalı şirket vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği görüşülüp düşünüldü:
+Davacı vekili, müvekkilinin üst taşıyanı olduğu transit beyanname muhteviyatı 35.320 kg fuel-oil yükünün davalıların sürücüsü ve maliki olduğu araç ile taşındığını, davalı sürücünün mezkur transit emtiayı ... Gümrük Müdürlüğü gözetimindeki ...-... Tesislerine götürmesi gerekirken ... içinde kendi hesabına sattığını, bu nedenle müvekkilinin dava dışı taşıtan şirketle yaptığı nakliye sözleşmesi gereğince istihkakından mal bedelinin kesildiğini ve yine gümrük vergi ve resimleri ödediğini ileri sürerek, 11.306,64 TL mal bedeli ile 6.247,90 TL gümrük vergi ve resimden doğan tazminat alacağının ödeme tarihlerinden itibaren faiziyle birlikte davalılardan tahsilini talep ve dava etmiştir.
+Davalılar davaya yanıt vermemişlerdir.
+Mahkemece, davanın kabulüne dair verilen karar, davalı Şirket vekilinin temyiz istemi üzerine Dairemizce düzeltilerek onanmıştır.
+Bu kez davalı Şirket vekili karar düzeltme isteminde bulunmuştur.
+Yargıtay ilamında benimsenen gerektirici sebeplere göre, davalı şirket vekilinin HUMK’nın 440. maddesinde sayılan hallerden hiçbirini ihtiva etmeyen karar düzeltme isteğinin reddi gerekir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davalı şirket vekilinin karar düzeltme isteğinin HUMK’nın 442. maddesi gereğince REDDİNE, alınması gereken 52,40 TL karar düzeltme harcı peşin ödenmiş olduğundan yeniden alınmasına yer olmadığına, 3506 sayılı Yasa ile değiştirilen HUMK'nın 442/3. maddesi hükmü uyarınca, takdiren 228,00 TL para cezasının karar düzeltilmesini isteyenden alınarak Hazine’ye gelir kaydedilmesine, 23/10/2014 tarihinde oybirliğiyle karar verildi.
