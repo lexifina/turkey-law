@@ -1,0 +1,12 @@
+12. Ceza Dairesi 2013/27356 E. , 2014/20707 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : 2863 sayılı Kanuna aykırılık
+Hüküm : 5271 sayılı CMK'nın 231/11 maddesi uyarınca hüküm açıklanarak, 2863 sayılı Kanunun 74/1, 5237 sayılı TCK'nın 62/1, 53/1, 63 maddeleri uyarınca mahkumiyet
+
+2863 sayılı Kanuna aykırılık suçundan sanığın mahkumiyetine ilişkin hüküm, sanık ... katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Katılan vekilince ibraz edilen 05/11/2012 tarihli temyiz dilekçesi içeriğine göre, sadece vekalet ücreti yönünden hükmün temyiz edildiği değerlendirilerek yapılan incelemede;
+Sanığın, haklarında aynı suçtan hükmün açıklanmasının geri bırakılması kararı verilen diğer sanıklar ..., ...ve... ile fikir ve eylem birliği içerisinde hareket ederek, kültür varlıkları bulmak amacıyla, I. derece arkeolojik ve I. derece doğal sit alanı içerisindeki ... ören yerinde bulunan, 2863 sayılı Kanunun 6. maddesi kapsamında korunması gerekli taşınmaz kültür varlığı niteliğini haiz mezar içinde, 1.50 metre derinliğinde, 1.70 metre uzunluğunda ve 1 metre eninde çukur açmak suretiyle kazı yaptığı anlaşılmakla;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın, eksik inceleme ile karar verildiğine ilişkin yerinde görülmeyen temyiz itirazlarının reddine, ancak;
+Kendisini vekil ile temsil ettiren katılan kurum lehine karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi uyarınca vekalet ücretine hükmedilmesi gerektiğinin gözetilmemesi,
+Kanuna aykırı olup, katılan vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu nedenle 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA; ancak, yeniden yargılamayı gerektirmeyen bu hususta, aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden; hüküm fıkrasına, yargılama giderlerinden önce gelmek üzere, “Kendisini vekil ile temsil ettiren katılan kurum lehine karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi uyarınca 1.200 TL vekalet ücretinin sanıktan alınarak katılan kuruma verilmesine” cümlesi eklenmesi suretiyle, sair yönleri usul ve kanuna uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 23/10/2014 tarihinde oybirliğiyle karar verildi.
