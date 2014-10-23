@@ -1,0 +1,14 @@
+11. Ceza Dairesi 2013/20769 E. , 2014/17343 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Sahte fatura düzenlemek, defter ve belgeleri ibraz etmemek
+HÜKÜM : 2004 takvim yılına ilişkin eylem nedeniyle; 213 sayılı yasanın 359/b-1, 765 sayılı TCK.nun 102 ve 104. maddeleri uyarınca kamu davasının zamanaşımı nedeniyle düşürülmesine ilişkin.
+Defter ve belgeleri ibraz etmemek suçu için; 213 sayılı yasanın 359/a-2, 5237 sayılı TCK.nun 62, 51. maddeleri uyarınca 10 ay hapis cezası ile cezalandırılmasına, hapis cezasının ertelenmesine, 1 yıl denetim süresi tayinine,denetim süresinde herhangi bir yükümlülük belirlenmemesine ilişkin.
+
+1- “2004 takvim yılında sahte fatura düzenlemek” suçundan zamanaşımı nedeniyle verilen düşme kararına yönelik temyiz itirazalarının incelenmesinde ;
+5237 sayılı Türk Ceza Kanununun 7 ve 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükmü karşısında; sanığa yüklenen “2004 takvim yılında sahte fatura düzenlemek” suçunun yasada gerektirdiği cezasının türü ve üst sınırı itibariyle tabi olduğu, suç tarihinde yürürlükte bulunan ve lehe olan 765 sayılı TCK’nun 102/4 ve 104/2. maddelerinde öngörülen dava zamanaşımının, suç tarihi 31.12.2004'den hüküm tarihine kadar gerçekleşmediği gözetilmeden, suç tarihinin belirlenmesinde yanılgıya düşülerek yazılı şekilde hüküm kurulması,
+Yasaya aykırı ve katılan vekilinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün bu sebepten dolayı 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nun 321. maddesi uyarınca BOZULMASINA, ancak, inceleme tarihi itibariyle anılan sürenin gerçekleştiği anlaşıldığından aynı Kanunun 322. maddesindeki yetkiye dayanılarak sanıklar hakkındaki kamu davasının gerçekleşen zamanaşımı nedeniyle 765 sayılı TCK’nun 102/4, 104/2 ve 5271 sayılı CMK’nun 223/8. maddeleri gereğince DÜŞÜRÜLMESİNE,
+2- Defter ve belgeleri ibraz etmemek suçundan kurulan mahkumiyet hükmüne yönelen temyiz itirazlarının incelenmesine gelince;
+Yapılan duruşmaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma neticelerine uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre sanık müdafiinin yerinde görülmeyen sair temyiz itirazlarının reddine; ancak:
+Defter ve belgeleri gizleme suçunun işlendiği tarihte yürürlükte bulunan 5728 sayılı Yasa ile değişiklikten önceki hali olan 213 sayılı Yasanın 359/a-2. maddesinde öngörülen hapis cezasının alt sınırının 6 ay hapis cezası olduğu gözetilmeden fazla ceza tayini
+Yasaya aykırı, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca istem gibi BOZULMASINA, 23.10.2014 gününde oybirliğiyle karar verildi.
