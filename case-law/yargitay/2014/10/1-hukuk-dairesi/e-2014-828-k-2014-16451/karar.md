@@ -1,0 +1,9 @@
+1. Hukuk Dairesi 2014/828 E. , 2014/16451 K.
+
+"İçtihat Metni"MAHKEMESİ : ...ASLİYE HUKUK MAHKEMESİ
+
+-KARAR-
+
+Dava, baz istasyonunun kaldırılması suretiyle elatmanın önlenmesi istemine ilişkin olup mahkemece, davanın reddine dair verilen karar davacı vekili tarafından temyiz edilmiştir.
+2797 sayılı Yargıtay Kanunu'nun 14/son maddesi gereğince 01.02.2014 tarihinde yürürlüğe giren Yargıtay Büyük Genel Kurulunun Hukuk Dairelerine ilişkin iş bölümünü düzenleyen 24.01.2014 tarihli ve 2014/1 sayılı kararı uyarınca ve davanın açıklanan niteliği itibariyle temyiz inceleme görevi Yargıtay 14. Hukuk Dairesine ait bulunmaktadır.
+Ne var ki, Dairenin 04/06/2012 tarihli, 2012/3959E., 2012/6533 sayılı kararı ile "dava baz istasyonun kaldırılması suretiyle elatmanın önlenmesi ve ecrimisil" isteğine ilişkin olduğu gerekçesiyle dosyanın Yargıtay 14. Hukuk Dairesi Başkanlığı'na gönderilmesine karar verildiği, Yargıtay 14. Hukuk Dairesi tarafından ise 11.10.2012 tarihli 2012/8569E., 2012/11652K., sayılı görevsizlik kararı ile uyuşmazlığın "Hazinenin mülkiyet hakkına dayalı olarak açtığı elatmanın önlenmesi ve ecrimisil istemlerine ilişkin" olduğu gerekçesiyle bu defa Yargıtay 8. Hukuk Dairesi Başkanlığı'na gönderilmesine karar verildiği, anılan Dairece ise; uyuşmazlığın, "tapu kaydı esas alınarak çözüme kavuşturalacağı" gerekçesiyle 16.09.2013 tarihli 2012/12108E., 2013/12235K. sayılı görevsizlik kararı ile yeniden Yargıtay 14. Hukuk Dairesi Başkanlığı'na gönderildiği, ne var ki; anılan Dairece uyuşmazlığın " tapu kaydına dayalı elatmanın önlenmesi ve ecrimisil isteğine ilişkin" olduğu gerekçesiyle 13.01.2014 tarihli 2013/13504E., 2014/494K. sayılı görevsizlik kararı yeniden Dairemize gönderildiği temyiz incelemesi yönünden Daireler arasında ortaya çıkan uyuşmazlığın Hukuk Başkanlar Kurulunca giderilmesi için dosyanın Yüksek Birinci Başkanlığa sunulmasına, 23.10.2014 tarihinde oybirliğiyle karar verildi.
