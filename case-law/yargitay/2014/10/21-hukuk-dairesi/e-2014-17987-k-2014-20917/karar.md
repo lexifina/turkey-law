@@ -1,0 +1,6 @@
+21. Hukuk Dairesi 2014/17987 E. , 2014/20917 K.
+
+"İçtihat Metni"MAHKEMESİ :İş Mahkemesi
+
+K A R A R
+Dava dilekçesinin davalı şirketin dava dilekçesinde bildirilen adresine tebliğe çıkartıldığı ve usulüne uygun olarak tebliğ edildiği, gerekçeli kararın da aynı adrese tebliğe çıkartıldığı ancak bila tebliğ döndüğü, davalı şirketin Ticaret Sicil Müdürlüğü tarafından bildirilen adresine gerekçeli kararın TK 35'e göre tebliğ edildiği, davalı şirket temsilcisinin 27/02/2012 havale tarihli dilekçesi ile şirketin adresinin değiştiğini bildirdiği, Ticaret Sicil Müdürlüğü tarafından bildirilen ve TK 35'e göre tebligat yapılan adresin de davalı şirket temsilcisi tarafından bildirilen adres ile aynı olduğu, davalı şirketin söz konusu adresine usulüne uygun şekilde tebligat yapılmadan TK 35'e göre tebligat yapılmasının doğru olmadığı anlaşıldığından davalı şirket adına davalı şirket temsilcisi tarafından bildirilen ve aynı zamanda Ticaret Sicil Müdürlüğünde kayıtlı olduğu anlaşılan adresine hükmün yöntemince tebliğ edilerek temyiz süresi geçtikten ve gerektiğinde Hukuk Usulü Muhakemeleri Kanunu' nun 432. maddesindeki prosedür işletildikten sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, 23/10/2014 gününde oybirliğiyle karar verildi.
