@@ -1,0 +1,23 @@
+23. Hukuk Dairesi 2014/3436 E. , 2014/6607 K.
+
+"İçtihat Metni"MAHKEMESİ : Ankara 5. İcra Hukuk Mahkemesi
+TARİHİ : 07/03/2013
+NUMARASI : 2012/656-2013/184
+
+Taraflar arasında görülen sıra cetveline şikayet davası sonucunda verilen hükmün bozulmasına ilişkin Dairemizin 30.09.2013 gün ve 4685 Esas, 5861 Karar sayılı ilamının karar düzeltme yoluyla incelenmesi şikayetçi vekilince istenilmekle, dosya incelendi, gereği görüşüldü.
+- KARAR -
+Şikayetçi vekili, şikayet olunan alacaklılar tarafından süresinde satış talep edilerek yeterli miktarda satış avansı yatırılmadığından hacizlerinin düştüğünü ileri sürerek, sıra cetvelinin iptaline karar verilmesini talep ve şikayet etmiştir.
+Şikayet olunan .... İnş. Nak. Tur. San. ve Tic. Ltd. Şti. vekili, şikayetin reddini istemiştir.
+Şikayet olunan Y.. A... vekili, cevap vermemiştir.
+Mahkemece şikayetin kabulü ile sıra cetvelinin iptaline dair verilen karar, Şikayet olunan .... İnş. Nak. Tur. San. ve Tic. Ltd. Şti. vekilinin temyiz itirazı üzerine Dairemizin 30.09.2013 gün ve 4685 E., 5861 K. sayılı ilamıyla bozulmuştur.
+Bu kez, şikayetçi vekili kararın düzeltilmesini istemiştir.
+Dosyadaki yazılara, İcra Mahkemesi kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre İİK'nın 366. maddesi ve HUMK'nın 440. maddesinde sayılan hallerden hiçbirisine uymayan karar düzeltme isteminin reddi gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, şikayetçi vekilinin karar düzeltme isteminin REDDİNE, alınması gereken harç peşin yatırıldığından yeniden harç alınmasına yer olmadığına, 226,00 TL para cezasının karar düzeltme isteyenden alınarak Hazine'ye gelir kaydedilmesine, 24.10.2014 tarihinde oyçokluğuyla karar verildi.
+
+- KARŞI OY YAZISI -
+Dava; şikayete konu edilen derece kararının 1. sırasında yer alan Ankara 22. İcra Müdürlüğü'nün 2011/660 esas sayılı dosyasında 16.03.2011 ve 07.02.2012 tarihlerinde satış talebinde bulunulmuş ise de; bu taleplerin İcra Müdürlüğünce reddedildiği, yapılan şikayet üzerine ret kararının kaldırılmadığı, bu nedenle geçerli bir satış talebinin bulunmadığı ve haczin düştüğü iddiası ile sıra cetvelinin iptali istemine ilişkindir.
+Mahkemece davanın kabulüne karar verilmiştir.
+İcra hukuku bir talep hukukudur. İcra takibinin tüm aşamalarında tarafların (alacaklı ve borçlunun) talepte bulunması ve icra müdürünün bu kapsamda işlem yapması gerekir.
+Kanun bazı işlemleri icra müdürünün kendiliğinden yapacağını öngörmüştür. Ancak satış talebi alacaklı tarafından yapılması gereken işlemlerden biridir. Alacaklı satış talebi ile birlikte gerekli masrafları İİK'nın 59. maddesi uyarınca avans olarak yatırmak zorundadır. Aksi takdirde İİK'nın 110. maddesi gereğince mahcuz üzerindeki haciz düşer. Sicil üzerinde haczedilmiş bir motorlu aracın elde olmaması, mahcuz taşınmazın kıymet takdirinin yapılmamış olması, satış talebine engel değildir. Bu işlemler satışa hazırlık işlemleri niteliğinde olduğundan, satış talebinden sonra da yakalama, kıymet takdiri vb. eksikliklerin tamamlanması mümkündür.Geçici hacze (İİK.108) veya borçlu ve alacaklı arasında satış talebinden evvel borcun taksitlendirilmesinin (İİK'nın 111.) yapılması halinde, satış talebi icra müdürünce yasal engeller bulunması nedeni ile reddedilecektir.
+Gerek yasal, gerekse yasal olmayan nedenlerle satış talebi icra müdürlüğünce reddedilmesi halinde, bu ret kararının yerinde olup olmadığının İcra Hakimi tarafından İİK'nın 16. maddesi uyarınca şikayet yolu ile huzuruna gelen uyuşmazlığın yasaya uygun olup olmadığını incelenip karara bağlaması gerekmektedir. Aksi halde icra müdürünün reddettiği bir kararın yasal olduğunu kabul etmek demek, icra mahkemelerinin kuruluş amacına ters düşer. Öğretide de; yasal süresi içerisinde şikayet yoluna gitmeyen ilgilinin kanuna uygun verilmeyen kararını kabul ettiği varsayılmaktadır. Uygulamada da; HGK'nın 13.10.2010 gün, 19-507 E, 140 K, 19 HD'nin 24.03.2010 gün 9534 - 3280 K, 05.06.2008 gün, 4756 E - 6197 K, 23. HD'nin 05.11.2012 gün 4479 - 6395 K sayılı ilamları bu yöndedir.
+Açıklanan nedenler karşısında; şikayete konu sıra cetvelinde 1. sırada yer alan Ankara 2. İcra Müdürlüğü'nün 2011/660 Esas sayılı dosyasında alacaklı olduğunu iddia eden tarafça 16.03.2011 ve 07.02.2012 tarihlerinde satış talebinde bulunulmuş ise de; talebinin icra müdürlüğünce reddedilmesi ve şikayet üzerine İcra Hakimliğince kaldırılmaması sonucu geçerli bir satış talebinin varlığından sözedilemeyeceğinden ve süresinde geçerli bir satış talebi de olmadığından usul ve yasaya uygun olan davanın kabulüne dair mahkeme ilamının onanması görüşünde olduğumdan sayın çoğunluğun bozma yönündeki görüşüne katılamıyorum. 24.10.2014
