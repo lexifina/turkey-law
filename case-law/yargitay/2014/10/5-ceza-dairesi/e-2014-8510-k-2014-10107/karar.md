@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2014/8510 E. , 2014/10107 K.
+
+"İçtihat Metni"Göçmen kaçakçılığı ve insan ticareti suçlarından sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında;... 12. Asliye Ceza Mahkemesiyle... 8. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve... 12. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen... 8. Ağır Ceza Mahkemesinin 13/03/2007 gün ve 2007/65 E. 2007/69 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 24/10/2014 tarihinde oybirliğiyle karar verildi.
