@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2014/8517 E. , 2014/10104 K.
+
+"İçtihat Metni"
+
+1086 sayılı Hukuk Usulü Muhakemesi Kanununun 113/A maddesine aykırılık suçundan Sanık ... hakkında yapılan yargılama sırasında; ... 20. Asliye Hukuk Mahkemesiyle ... 25. Sulh Ceza Mahkemesi arasındaki olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ve Yargıtay 17. Hukuk Dairesinin görevsizlik kararı ile daireye verilmekle incelenerek gereği düşünüldü:
+Dairemizin 28/01/2014 tarih, 2014/1344 Esas, 2014/911 sayılı Kararı ile uyuşmazlığı çözme görevinin 17. Hukuk Dairesi'ne ait olduğu gerekçesiyle görevsizlik kararı verilerek dosyanın ilgili daireye gönderildiği, 17. Hukuk Dairesi'nin 07/05/2014 tarih, 2014/2981 Esas, 2014/7313 sayılı Kararı ile Dairemizin görevli olduğundan bahisle karşı görevsizlik kararı verilerek dosyanın Başkanlar Kurulu yerine Dairemize gönderildiği anlaşılmakla, Yargıtay Kanunu'nun 17/1-a maddesi uyarınca Yüksek 17. Hukuk Dairesi ile Dairemiz arasında doğan görev uyuşmazlığının giderilmesi için dosyanın Yargıtay Başkanlar Kuruluna gönderilmek üzere Yargıtay C.Başsavcılığına TEVDİİNE, 24/10/2014 tarihinde oybirliğiyle karar verildi.
