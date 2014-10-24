@@ -1,0 +1,10 @@
+10. Hukuk Dairesi 2014/13489 E. , 2014/20458 K.
+
+"İçtihat Metni"
+Mahkemesi :İş Mahkemesi
+Dava, .../07/1984 tarihinde ... günlük sigortalı çalışma süresinin tespiti istemine ilişkindir.
+Mahkemece, davacının, sigorta başlangıç tarihinin .../07/1984 olduğunun tespitine karar verilmiştir.
+Hükmün, davalı Kurum vekili tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+506 sayılı Kanunun 60/G maddesi; malüllük, yaşlılık ve ölüm sigortaları uygulanmasında ... yaşından önce malüllük, yaşlılık ve ölüm sigortalarına tabi olanların sigortalılık sürelerinin ... yaşını doldurdukları tarihte başlamış kabul edileceği ancak bu tarihten önceki sürelerin prim ödeme gün sayısına dahil edileceği hükmünü içermekte olup, aynı Kanunun Geçici 54.maddesi kapsamında 01.04.1981 tarihinden önce malullük,yaşlılık ve ölüm sigortalarına tescili bulunmayan ve 01/02/1967 doğumlu olan davacı sigortalının; sigortalılık başlangıcı olarak ... yaşını ikmal ettiği 01/02/1985 tarihinin esas alınması gerektiğinin karar yerinde gösterilmemiş olması, usul ve yasaya aykırı olup, bozma nedenidir.
+Ne var ki, bu konuların düzeltilmesi yeniden yargılama yapılmasını gerektirmediğinden hüküm bozulmamalı, 01.....2011 tarihinde yürürlüğe giren 6100 sayılı Hukuk Muhakemeleri Kanunu'nun geçici .... maddesi yollamasıyla 1086 sayılı Hukuk Usulü Muhakemeleri Kanununun 438. maddesi gereğince düzeltilerek onanmalıdır.
+S O N U Ç :Hüküm fıkrasının sigortalılık süresine ilişkin birinci paragrafında yazılı cümle sonuna “506 sayılı Yasanın 60/G maddesi gereğince, malüllük, yaşlılık ve ölüm sigortalarına esas olmak üzere sigortalılık başlangıcı olarak ... yaşını ikmal ettiği 01/02/1985 tarihinin esas alınması ve tespitine karar verilen ... günlük sürenin prim ödeme gün sayısına dahil edilmesi gerektiğinin tespitine” rakam ve sözcüklerinin yazılmasına ve hükmün bu şekliyle DÜZELTİLEREK ONANMASINA, 24.....2014 gününde oybirliğiyle karar verildi.
