@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2014/17181 E. , 2014/17410 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : Mahkumiyet
+
+Yapılan duruşmaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma ve kovuşturma neticelerine uygun şekilde oluşan inanç ve takdirine ve incelenen dosya içeriğine göre hükümlünün sair temyiz itirazlarının reddine; ancak:
+5237 sayılı Yasa ile hükümlü lehine bir düzenleme getirilmediğinden “Yeniden hüküm kurulmasına yer olmadığına, hükümlü hakkındaki kesinleşen önceki hükmün 5252 sayılı Yasanın 5. maddesi uyarınca “ağır para” cezasının “adli para” cezasına dönüştürülmesi ve 5083 sayılı Yasanın 2/3. maddesi uyarınca bir Türk Lirası’nın (1,00 TL) altında kalan tutarların atılması suretiyle aynen infazına karar verilmesi gerektiği gözetilmeden yazılı şekilde yeni bir hüküm kurulması,
+Yasaya aykırı, hükümlülünün temyiz itirazları bu nedenle yerinde görüldüğünden, hükmün bu sebepten dolayı 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılama yapılmasını gerektirmeyen bu hususta 5320 sayılı Yasanın 8. maddesi uyarınca uygulanması gereken 1412 sayılı Yasanın 322. maddesi gereğince karar verilmesi mümkün bulunduğundan;; hüküm fıkrasının bütünüyle çıkarılıp yerine “5237 sayılı Yasa ile hükümlü lehine bir düzenleme getirilmediği anlaşılmakla, yeniden hüküm kurulmasına yer olmadığına, hükümlü hakkındaki kesinleşen 18.11.2003 gün ve 2003/543-526 E.K sayılı önceki hükmün 5252 sayılı Yasanın 5. maddesi uyarınca “ağır para” cezasının “adli para” cezasına dönüştürülmesi ve 5083 sayılı Yasanın 2/3. maddesi uyarınca bir Türk Lirası’nın (1,00 TL) altında kalan tutarlar atılarak sonuç adli para cezasının 3.300,00 TL’ye indirilmesi suretiyle aynen infazına” denilmesi suretiyle sair yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 24.10.2014 gününde oybirliği ile karar verildi.
