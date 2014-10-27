@@ -1,0 +1,21 @@
+13. Ceza Dairesi 2014/4902 E. , 2014/29740 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık, konut dokunulmazlığını bozma, mala zarar verme
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+I-Sanık hakkında mala zarar verme suçundan kurulan hükmün temyiz incelemesinde;
+Hükmolunan cezaların miktar ve türüne göre; 6217 sayılı Kanunun 26. maddesiyle 5320 sayılı yasaya eklenen geçici 2. madde gereğince hüküm tarihine göre temyizi olanaklı olmadığından sanık ... müdafiinin temyiz itirazı 5320 sayılı Yasanın 8/1. maddesi yollamasıyla 1412 sayılı CMUK'nın 317. maddesi gereğince REDDİNE,
+II-Sanık hakkında hırsızlık suçundan kurulan hükmün temyiz incelemesine gelince;
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre; suçun sanık tarafından işlendiğini kabulde ve nitelendirmede usul ve yasaya aykırılık bulunmadığı anlaşılmış, diğer temyiz itirazları da yerinde görülmemiştir.
+Ancak;
+1-Suç tarihinde güneşin yaz saati uygulaması ile 20:24'te battığı, müştekinin aşamalarda tutarlı olarak eylemin saat 20:00 ile 23:00 arasında gerçekleşmiş olduğunu ifade etmesi, sanığın da atılı suçu işlediğini kabul etmemesi karşısında karşısında hırsızlık suçunun TCK'nın 6/1-e. maddesi tanımlaması uyarınca gece sayılan zaman diliminde işlendiğinin kesin olarak tespit edilememesine rağmen bahse konu suçun geceleyin işlendiğinin kabulü ile artırım yapılarak fazla cezaya hükmolunması,
+2-Sanık hakkında hırsızlık suçundan hüküm kurulurken, TCK'nın 168/1. maddesinin, aynı Yasanın 31/3. maddesinden önce uygulanması suretiyle, TCK'nın 61. maddesine aykırı davranılması,
+3-Sanık hakkında hırsızlık suçundan kurulan hükümde elde edilen 5 ay 3 gün hapis cezası TCK'nın 50/1-a. Maddesi uyarınca adli para cezasına çevrilirken ''neticeten 3.000 TL hapisten çevrilme adli para cezası ve 60 TL doğrudan verilen adli para cezası ile cezalandırılması'' ifadesine yer verilerek infazda karışıklığa yol açacak şekilde hüküm kurulması,
+Bozmayı gerektirmiş, sanık ... müdafiinin temyiz itirazı bu itibarla yerinde görülmüş olduğundan, hükmün açıklanan nedenle tebliğnameye uygun olarak BOZULMASINA, bozma nedeni yeniden yargılama yapılmasını gerektirmediğinden, 5320 sayılı Yasanın 8/1. maddesi aracılığıyla 1412 sayılı CMUK'nın 322. maddesinin verdiği yetkiye dayanılarak, hırsızlık suçuna ait hüküm fıkrasından kurulan ceza kısımları çıkartılarak yerine ''Sanık hakkında hırsızlık suçundan TCK'nın 142/1-b maddesi uyarınca hükmolunan 2 yıl hapis cezasından aynı Yasanın 31/3. maddesi uyarınca 1/3 oranında indirim yapılarak 1 yıl 4 ay hapis cezasına, bu cezadan aynı Yasanın 168/1. maddesi uyarınca 2/3 oranında indirim yapılarak 5 ay 10 gün hapis cezasına, bu cezadan aynı yasanın 62. maddesi uyarınca 1/6 oranında indirim yapılarak 4 ay 13 gün hapis cezasına, bu cezanın aynı yasanın 50/1-a maddesi uyarınca günlüğü 20 TL'den paraya çevrilerek sonuçta 2.660 TL adli para cezasıyla cezalandırılmasına'' cümleleri eklenmek suretiyle suretiyle, diğer yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA,
+III-Sanık hakkında konut dokunulmazlığını ihlal suçundan kurulan hükmün temyiz incelemesine gelince;
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre; suçun sanık tarafından işlendiğini kabulde ve nitelendirmede usul ve yasaya aykırılık bulunmadığı anlaşılmış, diğer temyiz itirazları da yerinde görülmemiştir.
+Ancak;
+Suç tarihinde güneşin yaz saati uygulaması ile 20:24'te battığı, müştekinin aşamalarda tutarlı olarak eylemin saat 20:00 ile 23:00 arasında gerçekleşmiş olduğunu ifade etmesi, sanığın da atılı suçu işlediğini kabul etmemesi karşısında konut dokunulmazlığını ihlal suçunun TCK'nın 6/1-e. maddesi tanımlaması uyarınca gece sayılan zaman diliminde işlendiğinin kesin olarak tespit edilememesine rağmen bahse konu suçun geceleyin işlendiğinin kabulü ile artırım yapılarak fazla cezaya hükmolunması,
+Bozmayı gerektirmiş, sanık ... müdafiinin temyiz itirazı bu itibarla yerinde görülmüş olduğundan, hükmün açıklanan nedenle tebliğnameye uygun olarak BOZULMASINA, 27.10.2014 gününde oybirliğiyle karar verildi.
