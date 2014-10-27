@@ -1,0 +1,6 @@
+(Kapatılan) 7. Hukuk Dairesi 2014/10363 E. , 2014/19436 K.
+
+"İçtihat Metni"Mahkemesi :Kadastro Mahkemesi
+
+Taraflar arasında görülen dava sonucunda verilen hükmün ONANMASINA ilişkin olarak daireden verilen 21.11.2013 gün ve 2013/17074-19800 E.K. sayılı ilamın karar düzeltme yoluyla incelenmesi davalılar ... mirasçıları ... ,... ve arkadaşları tarafından istenilmekle, dosya incelendi, gereği görüşüldü:
+Dava konusu 75 ada 4 parsel sayılı taşınmazın komisyon kararı ve krokisine göre yüzölçümü 203,36 m², 75 ada 11 parsel sayılı taşınmazın da yüzölçümü 20,75 m² olduğundan mahkemenin 21.11.2008 günlü hükmünde yüzölçümlerin bu şekilde düzeltilmesine, karar düzeltme nedeni olarak ileri sürülen diğer yönler daire kararında gerekçesi gösterilmek suretiyle karşılanmıştır. Düzeltilmesi istenilen karar, dosya içeriğine, usul ve kanuna uygundur. Bu nedenlerle, yerinde olmayan karar düzeltme isteğinin Hukuk Usulü Muhakemeleri Kanununun 440. maddesi gereğince REDDİNE, aynı kanunun 442.maddesi hükmü uyarınca yüzölçüm ve parsel düzeltilmesi yapıldığından karar düzeltme isteğinde bulunan davalılar ... mirasçıları ... ,... ve arkadaşlarından para cezası alınmasına yer olmadığına, peşin alınan red harcının istek halinde davalılar ... mirasçıları, ... ,... ve arkadaşlarına iadesine, 27/10/2014 gününde oybirliğiyle karar verildi.
