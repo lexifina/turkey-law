@@ -1,0 +1,19 @@
+17. Hukuk Dairesi 2014/10496 E. , 2014/14310 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+DAVALILAR : 1-...
+2-...
+3-...
+4-...
+5-...
+6-...
+
+Taraflar arasındaki tasarrufun iptali davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın reddine dair verilen hükmün süresi içinde davacı vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+
+-K A R A R-
+
+Hükmüne uyulan bozma ilamında, ... 4.... Müdürlüğü’nün 2010/4437 esas sayılı takip dosyası açısından davalı ...’in takip dosyasında asıl borçlu olmadığı halde asıl takip borçlusu ...’dan olan alacağı nedeniyle gönderilen haciz ihbarnamelerine itiraz etmemek suretiyle borçlu durumuna gelmiş olduğu, takipteki sorumluluğunun haciz ihbarnamesindeki miktar kadar olacağı, asıl borçlu ...’ın davalı ...’den olan alacağının ne zaman doğduğu hususunun da araştırılarak davanın diğer şartları da değerlendirilmesi gereğine değinilmiştir.
+Mahkemece bozmaya uyularak yapılan yargılama sonunda alacağın doğum tarihine ilişkin bir delil sunulmadığından haciz ihbarnamesinin tebliği üzerine borcun doğacağından hareketle belirtilen ... dosyası yönünden davanın reddine karar verilmiş; hüküm, davacı vekili tarafından temyiz edilmiştir.
+Dosya içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre, davacı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddiyle usul ve yasaya uygun bulunan hükmün ONANMASINA ve aşağıda dökümü yazılı 25,20 TL peşin harcın onama harcına mahsubuna 27.10.2014 gününde oybirliğiyle karar verildi.
