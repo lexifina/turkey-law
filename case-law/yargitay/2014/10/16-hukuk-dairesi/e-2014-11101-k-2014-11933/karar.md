@@ -1,0 +1,8 @@
+16. Hukuk Dairesi 2014/11101 E. , 2014/11933 K.
+
+"İçtihat Metni"MAHKEMESİ : BURSA 1. İCRA MAHKEMESİ
+TARİHİ : 22/10/2013
+NUMARASI : 2012/33-2013/832
+
+Gerçeğe aykırı beyanda bulunmak suçundan sanık K.. T..'in İİK'nın 338/1. maddesi gereğince 3 ay hapis cezası ile cezalandırılmasına karar verilmiş, hüküm yasal süresi içerisinde sanık K.. T.. tarafından temyiz edildiğinden, Yargıtay C. Başsavcılığının bozma istemli tebliğnamesiyle dosya Daireye gönderilmiş olmakla, inceleme raporu ve dosyadaki belgeler okunarak GEREĞİ GÖRÜŞÜLDÜ:
+Sanığın mal beyanında bildirmediği Yalova İli ... İlçe .... Mah. 317 ada 123 parsel üzerindeki 13 nolu evin değeri suç tarihi olan 06.04.2009 tarihi itibariyle 75.000.- TL olarak tespit edilmiş, bu tarih itibariyle borçlunun haline münasip daha mütevazi bir semte kendisi ve ailesi ile birlikte oturabileceği evin değerinin 50.000. TL olarak belirlendiği dosya içerisinde bulunan 06 Şubat 2013 havale tarihli bilirkişi raporundan anlaşılması karşısında, suç tarihi itibariyle mal beyanında bildirmediği evi üzerinde başka borçlardan dolayı ipotek bulunup bulunmadığı, varsa haline münasip evin değerinden (50.000 TL) daha kıymetli olan (75.000. TL) olan evinin değeri arasındaki 25.000. TL'lik değer farkının ipotek borcunu karşıladıktan sonra bu dosya borcu yönünden bir meblağ kalıp kalmadığı araştırılıp sonucuna göre sanığın hukuki durumunun takdiri gerekirken eksik inceleme ile yazılı şekilde mahkumiyet kararı verilmesi isabetsizdir. Temyiz itirazları bu itibarla yerinde görülmekle kabulü ile hükmün istem gibi BOZULMASINA, 27.10.2014 gününde oybirliğiyle karar verildi.
