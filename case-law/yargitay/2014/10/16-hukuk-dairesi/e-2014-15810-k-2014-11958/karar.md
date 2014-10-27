@@ -1,0 +1,8 @@
+16. Hukuk Dairesi 2014/15810 E. , 2014/11958 K.
+
+"İçtihat Metni"MAHKEMESİ : İZMİR 7. İCRA MAHKEMESİ
+TARİHİ : 09/07/2013
+NUMARASI : 2012/167-2013/652
+
+Alacaklısını zarara sokmak kastiyle mevcudunu eksiltmek suçundan sanık R.. Ş..'nin İİK'nın 331, TCK'nın 52. maddeleri gereğince hapisten çevrili 3.600,00 TL ve gün adli para cezasından çevrili 100 TL Adli para cezası ile cezalandırılmasına karar verilmiş, hüküm yasal süresi içerisinde sanık vekili tarafından temyiz edildiğinden, Yargıtay C.Başsavcılığının onama istemli tebliğnamesiyle dosya Daireye gönderilmiş olmakla, inceleme raporu ve dosyadaki belgeler okunarak GEREĞİ GÖRÜŞÜLDÜ:
+Sanığın üzerine atılı bulunan alacaklısını zarara sokmak kastiyle mevcudunu eksiltmek suçunun oluşabilmesi için borçlunun mallarını veya bunlardan bir kısmını mülkünden çıkarması, telef etmesi veya kıymetten düşürerek hakiki suretle yahut gizleyerek muvazaa yoluyla başkasının uhdesine geçirmesi suretiyle mevcudunu suni suretle eksiltmesi gerekmekte olup somut olayda muvazalı olarak devredildiği ileri sürülen işyerinin sanığın üzerine kayıtlı olmadığı annesi Emine Gülerden Şahinci’nin üzerine kayıtlı iken 31.12.2005 tarihinde ticareti terk etmesi üzerine bu kez aynı işyerini gelini F..Ş..nin 27.01.2006 tarihinden itibaren işletmeye başladığının dosya içerisindeki Şirinyer Vergi Dairesi Müdürlüğü ile Basmahane Vergi Dairesi Müdürlüğünün ve İzmir Ticaret Müdürlüğünün yazılarından anlaşılması nedeniyle sanığın üzerine atılı suç oluşmadığından beraatine karar verilmesi gerekirken mahkumiyetine karar verilmesi isabetsiz olup, temyiz itirazları bu itibarla yerinde görüldüğünden kabulü ile hükmün isteme aykırı olarak BOZULMASINA, 27.10.2014 gününde oybirliğiyle karar verildi.
