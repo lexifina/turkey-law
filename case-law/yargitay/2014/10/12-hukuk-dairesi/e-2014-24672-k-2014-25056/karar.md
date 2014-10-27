@@ -1,0 +1,13 @@
+12. Hukuk Dairesi 2014/24672 E. , 2014/25056 K.
+
+"İçtihat Metni"MAHKEMESİ : Bursa 1. İcra Hukuk Mahkemesi
+TARİHİ : 12/05/2014
+NUMARASI : 2014/242-2014/307
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki alacaklı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ...tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Alacaklı tarafından borçlu hakkında 29.04.2014 tarihinde çeke dayalı olarak kambiyo senetlerine mahsus haciz yolu ile icra takibine geçildiği, örnek 10 numaralı ödeme emrinin tebliği üzerine borçlu tarafından icra mahkemesine başvurularak, çekte ibraz tarihinin olmadığı, dolayısıyla çekin kambiyo vasfında bulunmadığına yönelik şikayet ile ayrıca imzaya ve borca itirazda bulunulduğu, mahkemece çekte ibraz tarihinin yazılı olmadığı gerekçesiyle takibin iptaline karar verildiği görülmektedir.
+6102 Sayılı TTK.nun 796. ve 808. maddeleri gereğince çekin yasal süresinde ödenmek üzere muhataba ibraz edilmesi zorunludur. Süresinde ibraz edilmiş olan çekin ödenmediğinin, aynı Kanunun 808/2. maddesi gereğince; muhatap tarafından, ibraz günü de gösterilmek suretiyle "çekin üzerine yazılmış olan tarihli bir beyanla" belirlenmesi halinde, hamilin, cirantalar, keşideci ve diğer çek borçlularına karşı müracaat hakkının varlığından söz edilebilir.
+TTK.nun 809/1.maddesine göre de; çekin ibraz müddeti içinde muhatap bankaya ibrazı, protesto veya buna muadil işlemle tespit edildiği takdirde yasal şekilde ibraz edildiğinin kabulü gerekir.
+Somut olayda, takip dayanağı 22.04.2014 keşide tarihli çek muhatap bankaya ibraz edilmesine rağmen ibraz tarihinin yazılı olmadığı anlaşılmıştır. TTK.nun 796/1.maddesi uyarınca çekin keşide edildiği yer ile ödeme yerinin (muhatap bankanın bulunduğu yerin) aynı olması halinde ibraz süresi 10 gündür. Takip dayanağı çek 29.04.2014 tarihinde icra takibine konulmuş olup, bu durumda takip, çekin keşide tarihinden itibaren 10 gün içerisinde yapılmış olduğundan TTK.nun 809. maddesi uyarınca anılan çekin yasal sürede muhatap bankaya ibraz edildiğinin kabulü gerekmektedir.
+O halde mahkemece, borçlunun imzaya ve borca itirazlarının incelenerek oluşacak sonuca göre karar verilmesi gerekirken yazılı gerekçe ile takibin iptali yönünde hüküm tesisi isabetsizdir.
+SONUÇ : Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366. ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 27/10/2014 gününde oybirliğiyle karar verildi.
