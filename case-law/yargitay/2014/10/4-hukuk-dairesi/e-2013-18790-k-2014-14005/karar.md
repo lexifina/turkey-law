@@ -1,0 +1,6 @@
+4. Hukuk Dairesi 2013/18790 E. , 2014/14005 K.
+
+"İçtihat Metni"....
+
+Davacı ... vekili Avukat ... tarafından, davalılar ... vdl. aleyhine 15/04/2011 gününde verilen dilekçe ile manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davalı ... yönünden pasif husumet yokluğu nedeniyle davanın reddine, diğer davalılar yönünden davanın kısmen kabulüne dair verilen 26/12/2012 günlü kararın Yargıtay’ca incelenmesi davalı ... vekili tarafından istenmiş, mahkemece 10/09/2013 tarihinde kanuni süresi içinde yapılmayan temyiz isteminin reddine karar verilmiş, bu kararın da temyizi davalı ... vekili tarafından istenilmekle dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Mahkemenin, kanuni süresinde yapılmayan temyiz isteminin redine ilişkin 10/09/2013 tarihli kararı davalı ... vekili Avukat ...'e 27/09/2013 gününde tebliğ edilmiş, temyiz dilekçesi ise 04/10/2013 tarihinde verilmiştir. HUMK’nun 432/son maddesi uyarınca temyiz isteminin reddine ilişkin kararların temyiz süresi yedi gündür. Kararın tebliğ tarihi ile temyiz edildiği gün gözetildiğinde yedi günlük yasal süresinin geçtiği anlaşılmaktadır. Bu nedenle temyiz dilekçesinin REDDİNE ve peşin alınan harcın istek halinde geri verilmesine 27/10/2014 gününde oybirliğiyle karar verildi.
