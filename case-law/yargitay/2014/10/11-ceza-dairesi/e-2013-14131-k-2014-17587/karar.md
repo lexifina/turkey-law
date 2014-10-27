@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2013/14131 E. , 2014/17587 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : Mahkumiyet
+
+Dosya kapsamına göre, yokluğunda verilen hüküm sanık ...'ya 7201 sayılı Tebligat Kanunu’nun 21. maddesine göre mernis adresine 21.07.2011 tarihinde tebliğ edilmiş ise de, tebliğ tarihinde yürürlükte bulunan 6099 sayılı Kanun ile değişik 7201 sayılı Kanun’un 10. maddesinde yer alan, "(1) Tebligat, tebliğ yapılacak şahsa bilinen en son adresinde yapılır. Şu kadar ki; kendisine tebliğ yapılacak şahsın müracaatı veya kabulü şartıyla her yerde tebligat yapılması caizdir. (2) Bilinen en son adresin tebligata elverişli olmadığının anlaşılması veya tebligat yapılamaması halinde, muhatabın adres kayıt sisteminde bulunan yerleşim yeri adresi, bilinen en son adresi olarak kabul edilir ve tebligat buraya yapılır." şeklindeki düzenlemeye nazaran, öncelikle sanığın savunmasında bildirdiği ve dosya kapsamında bilinen en son adresine gerekçeli kararın tebliğ yapılması gerektiği cihetle; 21.07.2011 günü yapılan tebliğ adresinin de sorguda beyan ettiği adreslerden bulunmaması karşısında belirtilen tebligatın usulsüz olduğu, sanık ... müdafiinin temyiz isteminin bu nedenle süresinde bulunduğu kabulüyle yapılan incelemede:
+Toplanan deliller karar yerinde incelenip, sanıkların suçlarının sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde vasıfları tayin, cezalarını artırıcı nedenin bulunmadığı, azaltıcı sebebin ise nitelik ve derecesi takdir kılınmış, incelenen dosyaya göre verilen hükümlerde bir isabetsizlik görülmemiş olduğundan sanık ... müdafiinin ve sanık ...'in yerinde" görülmeyen temyiz itirazlarının reddiyle hükümlerin istem gibi ONANMASINA, 27.10.2014 gününde oybirliği ile karar verildi.
