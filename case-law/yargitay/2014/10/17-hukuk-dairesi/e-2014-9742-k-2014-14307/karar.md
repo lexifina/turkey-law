@@ -1,0 +1,8 @@
+17. Hukuk Dairesi 2014/9742 E. , 2014/14307 K.
+
+"İçtihat Metni"
+Davacı ... Hazinesi ile davalı ... AŞ arasındaki dava hakkında ... Asliye 38. Ticaret Mahkemesinden verilen 09/04/2012 gün ve 2011/277 E. ve 2012/74 K. sayılı hükmün Dairenin 12/12/2013 gün ve 2013/18436 Esas ve 2013/17567 Karar sayılı ilamı ile bozulmasına karar verilmişti. Süresi içinde davacı vekili tarafından kararın düzeltilmesi istenilmekle, dosya incelendi, gereği düşünüldü:
+
+- K A R A R -
+
+Dosya içeriğine, ... ilamında benimsenen gerektirici sebeplere göre 6100 Sayılı HMK.nin geçici 3.maddesinin 2.fıkrası delaletiyle 1086 Sayılı HUMK.nin 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteğinin REDDİNE, aynı Yasanın 442. maddesi uyarınca 228,00 TL para cezasının davacıdan alınarak Hazineye gelir kaydettirilmesine, 492 Sayılı Harçlar Yasası'nın 13/J maddesi uyarınca davacıdan harç alınmamasına 27.10.2014 tarihinde oybirliğiyle karar verildi.
