@@ -1,0 +1,9 @@
+16. Hukuk Dairesi 2014/7646 E. , 2014/11852 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında ... Köyü çalışma alanında bulunan 110 ada 40 parsel sayılı 584,99 metrekare yüzölçümündeki taşınmaz Asliye Hukuk Mahkemesinde dava konusu olduğundan söz edilerek malik hanesi açık bırakılmak suretiyle tespit edilmiştir. Davacı ... tarafından davalılar Hazine ve Köy Tüzel Kişiliği aleyhine Asliye Hukuk Mahkemesinde açılan tescil davası, davaya konu olan parsel hakkında tutanak düzenlenmiş olması nedeniyle Kadastro Mahkemesine aktarılmıştır. Yargılama sırasında ... ve müşterekleri irsen intikal ve kazandırıcı zamanaşımı zilyetliğine dayanarak davaya katılmışlardır. Kadastro Mahkemesinde, çekişmeli parsel tutanakları ile aktarılan dava dosyası birleştirilerek yapılan yargılama sonunda müdahiler ... ve müştereklerinin davasının reddine, davacı ...'in davasının kabulü ile 110 ada 40 parsel numaralı taşınmazın davacı ... adına tapuya tesciline, taşınmaz üzerindeki tek katlı kargir evin ... ve ölü eşi ... tarafından yaptırıldığının tapunun beyanlar hanesine şerh düşülmesine karar verilmiş; hüküm, müdahiller ... ve müşterekleri vekili ile davalı Hazine vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, aşağıda yazılı bakiye temyiz karar harcının temyiz eden müdahillerden alınmasına, 27.10.2014 gününde oybirliği ile karar verildi.
