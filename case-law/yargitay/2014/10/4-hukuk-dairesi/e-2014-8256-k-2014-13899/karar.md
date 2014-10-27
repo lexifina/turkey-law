@@ -1,0 +1,13 @@
+4. Hukuk Dairesi 2014/8256 E. , 2014/13899 K.
+
+"İçtihat Metni"MAHKEMESİ : Düzce 2. Asliye Hukuk Mahkemesi
+TARİHİ : 04/02/2014
+NUMARASI : 2013/155-2014/44
+
+Davacı R.. K.. vekili Avukat H.Y. tarafından, davalı Boğaziçi Belediye Başkanlığı aleyhine 28/09/2009 gününde verilen dilekçe ile itirazın iptali istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne dair verilen 04/02/2014 günlü kararın Yargıtay’ca incelenmesi davalı vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dava, itirazın iptali istemine ilişkindir. Mahkemece, işin esası incelenerek davanın kısmen kabulüne karar verilmiş; hüküm, davalı idare tarafından temyiz edilmiştir.
+Davacı, belediye başkanı olarak bir dönem görev yaptığı davalı idarenin bütçe yetersizliğinden dolayı maaş alacaklarını ödeyemediğini, bu nedenle başlattığı icra takibine davalının itiraz ettiğini belirterek, itirazın iptali isteminde bulunmuştur.
+Dosya kapsamından; davacının maaş alacağının ödenmesi için davalı idareye başvurduğu, ancak bu isteminin reddedildiği ve bu işleme karşı idari yargı yoluna başvurulmadığı anlaşılmaktadır. Davacının maaş alacağının olup olmadığı ve varsa kapsamının belediyelere ilişkin ilgili kanun ve yönetmeliklerde yer alan düzenlemelere göre belirlenmesi gerekir. Bunun ise, idare hukuku kuralları çerçevesinde ve idari yargı yerinde belirlenmesi gerektiği açıktır. İtirazın iptali davası sırasında, icra takibinin temelini oluşturan ve aslı da idari olan maaş alacağının varlığının ve kapsamının, hukuk mahkemesi tarafından çözümlenmesi kabul edilemez.
+Diğer yandan, idari yargı yerinde "itirazın iptali" biçiminde bir dava yolu düzenlenmediğinden, adli yargı yerinde yargı yolu bakımından görevsizlik kararı da verilemez. Bu durumda, maaş alacağına ilişkin istem idari yargı yerinde dava konusu edilip oradan bu konuda bir karar alınmadan icra takibi yapılması ve icra takibine itiraz üzerine adli yargı yerinden itirazın iptalinin istenmesine yasal olanak bulunmadığından, davacının istemi dinlenilebilir nitelikte değildir.
+Mahkemece açıklanan yönler gözetilerek idari yargının görevli olması nedeniyle dava dilekçesinin reddedilmesi gerekirken, uyuşmazlığın esası çözümlenerek yazılı biçimde karar verilmiş olması usul ve yasaya uygun düşmediğinden kararın bozulması gerekmiştir.
+SONUÇ: Temyiz olunan kararın, yukarıda gösterilen nedenle BOZULMASINA; bozma nedenine göre davalının diğer temyiz itirazlarının şimdilik incelenmesine yer olmadığına ve peşin alınan harcın istek halinde geri verilmesine 27/10/2014 gününde oybirliğiyle karar verildi.
