@@ -1,0 +1,10 @@
+15. Ceza Dairesi 2014/16797 E. , 2014/17249 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Zimmet
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+6545 sayılı Kanun'un 31. maddesiyle, 04/02/1983 tarih ve 2797 sayılı Yargıtay Kanunu'nun 14. maddesinde yapılan değişikliğin, 28/06/2014 tarih ve 29044 sayılı Resmi Gazete'de yayımlanarak yürürlüğe girdiği dikkate alınarak ve söz konusu Kanun değişikliğine göre, “Ceza dairelerinde, daireler arasındaki iş bölümünün belirlenmesinde; mahkeme kararındaki nitelendirme, mahkumiyet dışındaki kararlarda ise iddianamede veya iddianame yerine geçen belgedeki nitelendirme esas alınır, çeşitli suçlara ait davalarda, suçların en ağırını incelemeye yetkili olan daire görevlidir” hükmüne yer verilmiştir.
+İncelenen dosya içeriğine göre; iddianame yerine geçen İstanbul 5. Asliye Ceza Mahkemesinin 26/04/2012 tarihli görevsizlik kararında sanık hakkında zimmet suçundan TCK'nın 247. maddesine göre cezalandırılması istemiyle dava açıldığı gibi, suç vasfının zimmet olarak kabulü ile hüküm kurulmuş olduğu gözetildiğinde;
+Görevsizlik kararındaki sevk maddelerine, karara ve nitelendirmeye göre, Yargıtay Kanunu'un Değişik 14. maddesi gereğince temyiz incelemesi Yüksek (5.) Ceza Dairesinin görevi dahilinde olduğundan Dairemizin GÖREVSİZLİĞİNE, ancak ilgili daire tarafından da görevsizlik kararı verilmiş bulunmakla, dosyanın Yargıtay Başkanlar Kurulu'na sunulmak üzere Yargıtay C. Başsavcılığı'na gönderilmesine, 27/10/2014 tarihinde oy birliğiyle karar verildi.
