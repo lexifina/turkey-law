@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2013/40 E. , 2014/17544 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Defter ve belgeleri ibraz etmemek
+HÜKÜM : Mahkumiyet
+
+Yokluğunda verilen hükmün sanığa tebliğ edildiğine dair belgenin dosyada bulunmaması nedeniyle, sanığın öğrenme üzerine hükmü süresinde temyiz ettiği kabul edilerek yapılan inceleme de;
+5237 sayılı Türk Ceza Kanununun 7/2. maddesi gözetilerek, 08.02.2008 tarihinde yürürlüğe giren ve karar tarihinde yürürlükte bulunan 5728 sayılı Yasanın 276. maddesiyle 213 sayılı VUK'nun 359/a-2. madde ve fıkrasında yapılan değişiklik öncesi ve sonrasındaki bütün hükümleri olaya ayrı ayrı uygulanarak ortaya çıkan sonuçların birbirleriyle karşılaştırılması suretiyle lehe yasanın tespiti gerektiği gözetilmeden, temel cezanın 5728 sayılı Yasayla yapılan değişiklikten önceki 213 sayılı VUK’nun 359/a-2. maddesi uyarınca belirlenmesi, bu hapis cezasının paraya çevrilmesinde maddenin 5728 sayılı Yasa ile değişmeden önceki halinde belirtilen “hükmedilecek hapis cezasının para cezasına çevrilmesinde hapis cezasının her bir günü için sanayi sektöründe çalışan 16 yaşından büyük işçiler için yürürlükte bulunan asgari ücretin bir aylık brüt tutarının yarısının esas alınacağı” hükmüne rağmen, 5237 sayılı TCK’ nın paraya çevirmeye ilişkin maddesine göre uygulama yapılarak eksik ceza tayini aleyhe temyiz bulunmadığından bozma nedeni yapılmamıştır.
+Toplanan deliller karar yerinde incelenip yüklenen suçun sübutu kabul, soruşturma ve kovuşturma sonuçlarına uygun şekilde vasfı tayin, cezayı azaltıcı sebeplerin nitelik ve derecesi takdir kılınmış, savunmaları inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre verilen hükümde eleştiri dışında bir isabetsizlik görülmemiş olduğundan, sanığın yerinde görülmeyen temyiz itirazlarının reddiyle hükmün istem gibi ONANMASINA, 27.10.2014 gününde oybirliğiyle karar verildi.
