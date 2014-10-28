@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2012/22894 E. , 2014/17697 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Dolandırıcılık, resmi belgede sahtecilik
+HÜKÜM : Dolandırıcılık suçundan açılan davanın TCK.nun 102/4, 104/2. maddelerine göre ortadan kaldırılmasına,
+Resmi belgede sahtecilik suçundan; 5237 sayılı TCK.nun 204/1, 204/3, 43, 53/1. maddelerine göre 3 yıl 9 ay hapis cezası, hak yoksunluğu
+
+Toplanan deliller karar yerinde incelenip, yüklenen resmi belgede sahtecilik suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde vasıfı tayin, cezayı artırıcı sebebin nitelik ve derecesi ile azaltıcı sebebin bulunmadığı takdir kılınmış, 01.06.2005 tarihinde yürürlüğe giren 5237 sayılı Türk Ceza Kanununun 7 ve 5349 sayılı Kanunla değişik 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri uyarınca mahkemece 765 ve 5237 Sayılı Yasa hükümleri olaya uygulanarak ortaya çıkan sonuçların denetime imkan verecek şekilde gösterilip birbiriyle karşılaştırılması suretiyle lehe hüküm belirlenerek sonucuna göre karar verilmiş ve incelenen dosyaya göre hükümde bir isabetsizlik görülmemiş, “dolandırıcılık” suçunun ise yasada öngörülen cezasının türü ve üst sınırı itibariyle tabi olduğu suç tarihinde yürürlükte bulunan ve lehe olan 765 sayılı TCK.nun 102/4. maddesinde öngörülen asli dava zamanaşımının, suçun işlendiği 11.04.2004 tarihinden iddianamenin düzenlendiği 01.09.2009 tarihine kadar gerçekleştiği gerekçeleri gösterilerek kabul ve takdir kılınmış bulunduğundan, katılan banka vekili ile sanığın yerinde görülmeyen temyiz itirazlarının reddiyle hükümlerin istem gibi ONANMASINA, 28.10.2014 gününde oybirliği ile karar verildi.
