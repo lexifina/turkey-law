@@ -1,0 +1,12 @@
+12. Ceza Dairesi 2014/5662 E. , 2014/21181 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Dava : Koruma tedbirleri nedeniyle tazminat
+Hüküm : 1.429,30 TL maddi ve 4.080 TL manevi tazminatın gözaltı tarihinden itibaren işleyecek yasal faiziyle birlikte davalıdan alınarak davacıya verilmesi
+
+Davacının tazminat talebinin kısmen kabulüne ilişkin hüküm, davacı vekili ve davalı vekili tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Tazminat davasının dayanağını oluşturan Diyarbakır 5. Ağır Ceeza Mahkemesinin 2006/159-2008/98 Esas, Karar sayılı ceza dava dosyasının incelenmesinden; sanığın (davacının) Terör örgütü adına suç işleme suçundan beraatine hükmedildiği, hükmün Yargıtay 9. Ceza Dairesi tarafından 31.01.2012 tarihinde onanarak kesinleştiği, davanın işlem tarihi itibariyle yürürlükte bulunan CMK'nın 142/1. maddesinde öngörülen süre içinde yetkili ve görevli mahkemeye açıldığı, dava için kanunda öngörülen yasal şartların oluştuğu anlaşılmakla;
+Yapılan incelemeye, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, davacı vekilinin tüm, davalı vekilinin ise diğer temyiz itirazlarının reddine, ancak;
+1-Tutuklandığı sırada vasıfsız işçi olarak çalışmakta olduğu kabul edilen davacının maddi kaybının, Çalışma ve Sosyal Güvenlik Bakanlığı tarafından ilan edilen tutluluk döneminde geçerli listede yer alan net asgari ücret miktarı esas alınmadan ve 30.03.2006-16.08.2006 tarihleri arasında davacının toplam 139 gün tutuklu kaldığı gözetilmeden 106 gün üzerinden hesaplama yapılmak suretiyle eksik maddi tazminata hükmedilmesi,
+2-Davanın kısmen kabulü halinde davalı Hazine yararına vekalet ücretine hükmedilemeyeceğinin gözetilmemsi,
+Kanuna aykırı olup, hükmün bu nedenlerle 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA; ancak, yeniden yargılamayı gerektirmeyen bu hususlarda aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden; hükümdeki maddi tazminat miktarının 1.762,52 TL'ye yükseltilmesi, hükümdeki davalı lehine vekalet ücreti tayin edilmesine ilişkin "4-b" bendinin çıkartılması suretiyle, sair yönleri usul ve kanuna uygun bulunan hükmün isteme uygun olarak DÜZELTİLEREK ONANMASINA, 28.10.2014 tarihinde oybirliği ile karar verildi.
