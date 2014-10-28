@@ -1,0 +1,23 @@
+20. Hukuk Dairesi 2014/6178 E. , 2014/8907 K.
+
+"İçtihat Metni"MAHKEMESİ : Manavgat 4. Asliye Hukuk Mahkemesi
+TARİHİ : 09/04/2014
+NUMARASI : 2012/293-2014/108
+
+Taraflar arasındaki davanın yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davalı M.. B.. vekili tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+Davacı Orman Yönetimi 06.12.2012 günlü dilekçede, davalı adına tapuda kayıtlı Manavgat İlçesi, Y. K. bulunan 110 ada 1 parsel sayılı taşınmaz kesinleşen orman kadastrosu sınırları içinde kaldığı iddiasıyla davalı adına olan tapu kaydının iptali ile orman niteliğiyle Hazine adına tescilini, davalının müdahalesinin önlenmesini talep ve dava etmiştir.
+Mahkemece, davanın kısmen kabulü ile: Y.Köyü 110 ada 1 nolu parselin tapusunun iptali ile orman niteliği ile Hazine adına tesciline, elatmanın önlenmesi talebinin reddine karar verilmiş, hüküm davalı M.. B.. vekili tarafından temyiz edilmiştir.
+Dava, kesinleşen orman kadastrosu sınırları içinde kalan taşınmazın tapu kaydının iptal ve tescil istemine ilişkindir.
+Çekişmeli taşınmazın bulunduğu yörede seri bazında yapılıp 09.06.1972 yılında ilân edilerek kesinleşen orman kadastrosu, 30/05/1991 tarihinde ilân edilerek 6831 sayılı Kanun ve 6831 sayılı Kanunun 2/B maddesi uyarınca 3302 tahdit çalışması 09/06/1993 tarihinde ilân edilerek kesinleşmiş ve 27.12.2005 yılında ilân edilerek kesinleşen 3402 sayılı Kanunun hükmüne göre yapılan tesis kadastro çalışmaları vardır
+İncelen dosya kapsamına göre, dava davacı Orman Yönetimi tarafından, davalı Y. K.. K..ne karşı husumet yöneltilerek açılan kesinleşen orman kadastrosu sınırları içinde kalan taşınmazın tapu kaydının iptal ve tescil istemine ilişkindir. 6100 sayılı HMK'nun 50. maddesinde medenî haklardan yararlanma ehliyetine sahip olanın davada taraf ehliyetine de sahip olacağı, 51. maddesinde dava ehliyetinin medenî hakları kullanma ehliyetine göre belirleneceği, 114/d maddesinde ise taraf ve dava ehliyetinin dava şartlarından olduğu ve 115. madde uyarınca da mahkemenin dava şartlarının mevcut olup olmadığını davanın her aşamasında kendiliğinden araştıracağı belirtilmektedir.
+4721 sayılı TMK'nun 47, 48, 49 ve 50. maddelerinde de tüzel kişiliğin kazanılması, hak ehliyeti ile fiil ehliyeti ve bunun kullanılmasına ilişkin hükümler yer almaktadır.
+442 sayılı Köy Kanununun 37/7 maddesi uyarınca da K.. K.. adına dava açmak ve açılan davayı takip yetkisi köy muhtarına aittir. Köy muhtarının hukukî bir engelinin çıkması durumunda bu yetki aynı Kanunun 33/b maddesine göre köy derneğinin seçeceği temsilciye tanınmıştır.
+Ancak, On Dört İlde Büyükşehir Belediyesi ve Yirmi Yedi İlçe Kurulması İle Bazı Kanun Ve Kanun Hükmünde Kararnamelerde Değişiklik Yapılmasına Dair 6360 sayılı Kanunun 1. maddesi gereğince;
+1-Aydın, Balıkesir, Denizli, Hatay, Malatya, Manisa, Kahramanmaraş, Mardin, Muğla, Ordu, Tekirdağ, Trabzon, Şanlıurfa ve Van illerinde, sınırları il mülki sınırları olmak üzere aynı adla büyükşehir belediyesi kurulmuş ve bu illerin il belediyeleri büyükşehir belediyesine dönüştürülmüştür.
+2- Adana, Ankara, Antalya, Bursa, Diyarbakır, Eskişehir, Erzurum, Gaziantep, İzmir, Kayseri, Konya, Mersin, Sakarya ve Samsun Büyükşehir Belediyelerinin sınırları il mülki sınırlarıdır.
+3- Birinci ve ikinci fıkrada sayılan illere bağlı ilçelerin mülki sınırları içerisinde yer alan köy ve belde belediyelerinin tüzel kişiliği kaldırılmış, köyler mahalle olarak, belediyeler ise belde ismiyle tek mahalle olarak bağlı bulundukları ilçenin belediyesine katılmıştır.
+Aynı Kanunun Geçici 1. maddesinin 13. fıkrasında; "1. maddeye göre tüzel kişiliği kaldırılan belediye ve köylerin mahkemelerde süren davalarında katıldıkları ilçe belediyesi taraf olur" hükmü yer almaktadır.
+Bu hüküm Kanunun "'Yürürlük" başlıklı 36. maddesi uyarınca ilk mahalli idareler genel seçiminin yapıldığı 30.03.2014 tarihinde yürürlüğe girmiş bulunmaktadır.
+Somut olaya gelince; davalı köyün 6360 sayılı Kanunun yukarıda belirtilen hükümleri gereğince tüzel kişiliği kaldırılarak mahalle olarak Manavgat İlçesinin belediyesine katılması nedeniyle görülmekte olan davada taraf sıfatı kalmadığından ve katıldığı ilçe belediyesi taraf olacağından 6360 sayılı Kanunun geçici 1. maddesinin 13. fıkrası gereğince işlem yapılması için kararın bozulması gerekmiştir.
+SONUÇ : Yukarıda açıklanan nedenlerle; davalı M.. B.. vekilinin temyiz istemlerinin kabulü ile hükmün BOZULMASINA, bozma nedenine göre diğer temyiz itirazlarının bu aşamada incelenmesine yer olmadığına, temyiz harcının istek halinde iadesine 28/10/2014 günü oy birliği ile karar verildi.
