@@ -1,0 +1,22 @@
+21. Hukuk Dairesi 2014/14540 E. , 2014/21617 K.
+
+"İçtihat Metni"MAHKEMESİ : Silvan Asliye Hukuk (İş) Mahkemesi
+TARİHİ : 27/03/2013
+NUMARASI : 2011/159-2013/223
+
+Davacı, davalılardan işverene ait işyerinde geçen çalışmalarının tespitine karar verilmesini istemiştir.
+Mahkeme, ilamında belirtildiği şekilde, isteğin kısmen kabulüne karar vermiştir.
+Hükmün, davalılardan Kurum ve S.. V.. vekileri tarafından temyiz edilmesi üzerine temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tesbit edildi.
+
+K A R A R
+
+1-Dosyadaki yazılara, toplanan delillere, hükmün dayandığı gerektirici nedenlere göre davalılar Sosyal Güvenlik Kurumu ve S.. V.. vekillerinin aşağıdaki bendin kapsamı dışında kalan temyiz itirazlarının reddine,
+2-Dava, davacının Mart 2006-Kasım 2010 tarihleri arasında S. Polis Evinde geçen çalışmalarının tespiti istemine ilişkindir.
+Mahkemece,davalılardan İçişleri Bakanlığına karşı açılan davanın pasif dava ehliyeti ( husumet ) yokluğundan reddine, davalılardan SGK ve Silvan Sosyal Yardımlaşma ve Dayanışma bakımından davanın kısmen kabulü ile; davacının davalı vakıfta 01/03/2006- 09/10/2009 tarihleri arasında kesintisiz ve sürekli olarak asgari ücretle çalıştığının tespitine, fazlaya ilişkin talebin reddine karar verilmiştir.
+Davanın yasal dayanağını oluşturan 506 sayılı Yasa'nın 79/10. ve 5510 sayılı Yasa'nın 86/9. maddeleri bu tip hizmet tespiti davaları için özel bir ispat yöntemi öngörmemiş ise de, davanın niteliği kamu düzenini ilgilendirdiği ve bu nedenle özel bir duyarlılık ve özenle yürütülmesi gerektiği Yargıtay'ın ve giderek Dairemizin yerleşmiş içtihadı gereğidir.
+Bu tür davalarda öncelikle davacının çalışmasına ilişkin belgelerin işveren tarafından verilip verilmediği yöntemince araştırılmalıdır. Bu koşul oluşmuşsa işyerinin gerçekten var olup olmadığı kanun kapsamında veya kapsama alınacak nitelikte bulunup bulunmadığı eksiksiz bir şekilde belirlenmeli daha sonra çalışma olgusunun varlığı özel bir duyarlılıkla araştırılmalıdır. Çalışma olgusu her türlü delille ispat edilebilirse de çalışmanın konusu niteliği başlangıç ve bitiş tarihleri hususlarında tanık sözleri değerlendirilmeli, dinlenen tanıkların davacı ile aynı dönemlerde işyerinde çalışmış ve işverenin resmi kayıtlara geçmiş bordro tanıkları yada komşu işverenlerin aynı nitelikte işi yapan ve bordrolarına resmi kayıtlarına geçmiş çalışanlardan seçilmesine özen gösterilmelidir. Bu tanıkların ifadeleri ile çalışma olgusu hiçbir kuşku ve duraksamaya yer vermeyecek şekilde belirlenmelidir. Yargıtay Hukuk Genel Kurulunun 16.9.1999 gün 1999/21-510-527, 30.6.1999 gün 1999/21-549-555- 3.11.2004 gün 2004/21- 480-579 sayılı kararları da bu doğrultudadır.
+Somut olayda, tanık beyanları arasında davacının çalışmalarıyla ilgili çelişki bulunduğu, bu çelişkilerin giderilmediği, dönem bordrolarının getirtilip resen tanık tespit edilip dinlenmediği, böylece davacının çalışma olgusunun yeterli ve gerekli bir araştırmayla hiç bir kuşku ve duraksamaya yer bırakmayacak sağlıklı bir biçimde belirlenmediği anlaşılmaktadır.
+Yapılacak iş, davalıya ait işyerinin uyuşmazlık konusu dönemi kapsayacak şekilde dönem bordrolarını getirtmek, bordro tanıklarını resen tespit edip dinlemek, gerek görüldüğü takdirde Kurumdan sorulmak suretiyle veya zabıta araştırması ile resen tespit edilecek komşu işyerlerinin işverenlerini veya bu işverenlerin resmi kayıtlarına geçmiş çalışanlarının beyanlarına başvurmak, komşu işyeri tanıklarının çalışma süresini tereddütsüz belirlemek amacıyla gerek görüldüğü takdirde hizmet döküm cetvellerini getirtmek, davacının çalışmalarının geçtiğini iddia ettiği polisevinde puantaj kaydı veya devam çizelgeleri bulunup bulunmadığını araştırmak ve gerçek çalışma olgusunu somut ve inandırıcı bilgilere dayalı şekilde ortaya koyduktan sonra davacının çalışmasının sürekli çalışma olduğu anlaşılırsa sonucuna göre karar vermekten ibarettir.
+Mahkemece, bu maddi ve hukuki olgular gözönünde tutulmaksızın eksik inceleme ve araştırma ile yazılı şekilde hüküm kurulması usul ve yasaya aykırı olup bozma nedenidir.
+O halde, davalılar Sosyal Güvenlik Kurumu ve S.. V..'nın bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ: Hükmün yukarıda açıklanan nedenlerle BOZULMASINA, temyiz harcının istek halinde davalılardan S.. V..'na iadesine, 28/10/2014 gününde oybirliğiyle karar verildi.
