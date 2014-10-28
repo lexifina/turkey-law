@@ -1,0 +1,8 @@
+13. Hukuk Dairesi 2014/598 E. , 2014/33108 K.
+
+"İçtihat Metni"... vekili avukat ... ile ... vekili avukat ... aralarındaki dava hakkında ... 1. Tüketici Mahkemesinden verilen 05/04/2013 gün ve 2012/520-2013/374 sayılı hükmün davalı avukatınca temyiz edilmesi üzerine dosya incelendi, gereği konuşuldu.
+K A R A R
+Adalet Bakanlığı ... Dairesi Başkanlığının 30/12/2013 tarih ve 9919 sayılı yazıları ile dosyadaki tüm belgelerin taranarak sisteme aktarılması, dosyanın elektronik ortamda Yargıtay'a gönderilmesinin sağlanması ve fiziki dosyanın ise gönderilmemesi gerektiği belirtilmiştir.
+Elektronik olarak dairemize gönderilen karar düzeltme talebine konu edilen dava dosyasının UYAP ortamında incelenmesinde; karar düzeltme talebine ilişkin dilekçenin elektronik ortama aktarılmadığı anlaşılmıştır.
+Sağlıklı bir karar düzeltme incelemesi yapılabilmesi dosyada bulunan tüm dilekçe ve evrakların mahkemece UYAP'a taranması ve UYAP ekranına aktarılması suretiyle mümkündür. Karar Düzeltmeye konu dosyada bulunan evrakların elektronik ortamda bulunmaması ve evrakın türüne uygun taranmaması halinde incelemenin yapılması olanaklı değildir. Bu bağlamda, mahkemece elektronik ortama aktarılan dava dosyasının kontrolünün yapılarak UYAP'taki evrak kayıt ekranları kullanılarak dosyada bulunan evrakların türüne uygun olarak (örneğin dava dilekçesinin dava dilekçesi,cevap dilekçesinin cevap dilekçesi, delil listesinin delil listesi olarak) kaydedilmesi ve tekrar karar düzeltme incelemesi için dairemize gönderilmesi bakımından dosyanın mahalline geri çevrilmesi gerekmiştir.
+SONUÇ:Yukarıda açıklanan nedenle, dosyanın mahalline GERİ ÇEVRİLMESİNE, 28.10.2014 gününde oybirliğiyle karar verildi.
