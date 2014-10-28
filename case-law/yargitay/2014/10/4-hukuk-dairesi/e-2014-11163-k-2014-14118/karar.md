@@ -1,0 +1,7 @@
+4. Hukuk Dairesi 2014/11163 E. , 2014/14118 K.
+
+"İçtihat Metni"
+
+Taraflar arasındaki maddi ve manevi tazminat davasından dolayı yerel mahkemece verilen gün ve sayısı yukarıda yazılı kararın; Dairemizin 01/04/2014 gün ve 2013/4902-2014/5548 sayılı ilamıyla onanmasına karar verilmiştir. Feri müdahil vekili tarafından kararın düzeltilmesi istenilmiş olmakla dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dava, haksız fiil nedeniyle maddi ve manevi tazminat istemine ilişkindir. Davanın kabulüne dair kararın davalılar ve feri müdahil tarafından temyizi üzerine, Dairemizce hükmün onanmasına karar verilmiştir.
+Dairemizin 01/04/2014 gün ve 2013/4902 – 2014/5548 sayılı onama ilamına karşı yalnızca, davalılar yanında davaya katılan feri müdahil ... mirasçıları tarafından karar düzeltme isteminde bulunulmuştur. 6100 sayılı HMK’nın 65 vd (HUMK’un 53 vd) maddelerinde üçüncü şahsın davaya müdahalesi düzenlenmiş olup belirtilen hükümler uyarınca; lehine müdahale edilen taraf karar düzeltme yoluna başvurmazsa, lehine katıldığı taraf ile birlikte hareket edebilecek olan feri müdahil, yalnız başına karar düzeltme isteminde bulunamaz. Feri Müdahil ... mirasçılarının tek başlarına karar düzeltme isteminde bulunma hakları olmadığından inceleme isteğinin reddine karar verilmesi gerekmiştir. Açıklanan nedenle karar düzelme dilekçesinin reddine ve peşin alınan harcın istek halinde geri verilmesine 28/10/2014 gününde oybirliğiyle karar verildi.
