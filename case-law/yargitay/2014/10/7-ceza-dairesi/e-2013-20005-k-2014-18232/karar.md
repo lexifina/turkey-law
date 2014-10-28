@@ -1,0 +1,14 @@
+7. Ceza Dairesi 2013/20005 E. , 2014/18232 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5607 sayılı Yasa'ya aykırılık
+HÜKÜM : Hükümlülük, erteleme ve müsadere
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+I-Katılan ... İdaresi vekilinin temyizine göre yapılan incelemede;
+Eylemin 4733 sayılı Yasa'ya muhalefet suçunu oluşturduğu, bu suçtan zarar gören ... olup suçtan doğrudan zarar görmeyen Gümrük İdaresi'nin kamu davasına katılmasına karar verilmiş olması hükmü temyize hak vermeyeceğinden Gümrük daresi adına hazine vekilinin temyiz isteğinin 5320 sayılı Yasa'nın 8/1.maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 317.maddesi uyarınca REDDİNE,
+II- Sanığın temyiz isteminin incelenmesine gelince;
+1- Suç tarihi ve suça konu eşyanın niteliğine göre sanığa atılı eylemin 15.05.2008 tarihinde yürürlüğe giren 5752 sayılı kanunun 3. maddesiyle değişik 4733 sayılı kanunun 8/4 maddesinde öngörülen suçu oluşturacağı gözetilmeden oluşa ve dosya kapsamına uygun düşmeyen gerekçelerle yazılı şekilde hüküm tesisi,
+2-Sanığın savunmasında hakkında hükmün açıklanmasının geriye bırakılmasını talep ettiği halde, sanığın savunması için yazılan talimat ekinde zararla ilgili bir bilgi ve belge de bulunmadığı gibi kendisine zarar miktarı da bildirilmediği, sanığın hükmün açıklanmasının geriye bırakılmasına engel halinin bulunmadığı da nazara alınarak, davaya konu eşyanın bilirkişiye hesaplattırılacak cif değerine göre, gümrük idaresince tespit edilecek eşyanın ithalinde öngörülen gümrük vergileri ve diğer eş etkili vergiler ile mali yükler toplamının kamu zararı olduğunun sanığa bildirilmesi ve sonucuna göre gerektiğinde Ceza Muhakemesi Kanununun 231/9.madde fıkrası da gözetilerek bir karar verilmesi gerekirken yazılı şekilde hüküm kurulması,
+3. Nakil aracının iadesiyle ilgili olarak, aracın kayden maliki iyi niyetli 3. kişiye ait olup olmadığının tespiti bakımından; fiilen kim tarafından kulllanıldığının kolluk marifetiyle araştırılması, geçmişe yönelik olarak varsa bu aracın sürücü olarak sanık ... hakkında trafik kurallarına aykırılıktan verilmiş para cezası bulunup bulunmadığının araştırılması, kayden malik ...'in celbedilerek aracın kime ait olduğunun sorulması tüm hususlar birlikte değerlendirilerek sonucuna göre nakil aracının müsaderesine ya da iadesine karar verilmesi gerekirken eksik soruşturma ile yazılı şekilde hüküm kurulması,
+Yasaya aykırı olup, sanığın temyiz itirazları bu itibarla yerinde görüldüğünden 5320 sayılı Yasa'nın 8/1.maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321.maddesi uyarınca BOZULMASINA, sanığın cezada kazanılmış hakkının saklı tutulmasına 28.10.2014 tarihinde oybirliğiyle karar verildi.
