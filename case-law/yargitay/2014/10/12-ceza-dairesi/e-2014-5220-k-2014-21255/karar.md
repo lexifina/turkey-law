@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2014/5220 E. , 2014/21255 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Dava : Koruma Tedbirleri Nedeniyle Tazminat
+Hüküm : Davanın reddi
+
+Davacının 29.03.2013 tarihli dilekçesi ile bir suç soruşturması nedeniyle tutuklu kaldığını, yapılan yargılama sonunda üzerine atılı suçtan beraatine hükmedildiğini belirterek CMK’nın 141. ve devamı maddeleri gereğince tazminat istemine ilişkin açılan davanın mahkemece reddine ilişkin hüküm, davacı tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+5271 sayılı CMK 142/1. maddesine göre koruma tedbirleri nedeniyle tazminat istemlerinin kararın kesinleştiğinin ilgilisine tebliğinden üç ay ve her halde kararın kesinleşme tarihini izleyen bir yıl içinde dava konusu edilebileceği, dava dosyası incelendiğinde beraat hükmünün kesinleştiğinin davacıya tebliğ edildiğine ilişkin belgeye dosya içerisinde rastlanılmadığı ancak tazminat davasına dayanak teşkil eden beraat hükmünün 01.06.2007 tarihinde kesinleştiğinin, davanın ise 29.03.2013 tarihinde açıldığının anlaşılması karşısında süresinde açılmayan davanın reddine karar verilmesinde isabetsizlik görülmemiş; davacı tarafından açılan tazminat davası üzerine, davacıya ve Maliye Hazinesine duruşmaya davet yönünden açıklamalı çağrı kağıdı tebliğ edilmeden, Cumhuriyet savcısının da duruşmaya iştiraki şağlanarak duruşmalı inceleme sonucunda bir karar verilmeden, Cumhuriyet savcısının yazılı mütalaası ile yetinilip dosya üzerinde yapılan inceleme sonucu karar verildiği anlaşılmış ise de; tüm bu nedenlerle bozma yapılması esasa etkili görülmediğinden, tebliğnamedeki görüşe iştirak edilmemiştir.
+Yapılan incelemeye, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, davacının temyiz itirazlarının reddiyle, hükmün isteme aykırı olarak ONANMASINA, 28.10.2014 tarihinde oy birliğiyle karar verildi.
