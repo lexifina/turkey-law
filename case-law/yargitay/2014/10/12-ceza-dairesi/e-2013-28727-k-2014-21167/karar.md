@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2013/28727 E. , 2014/21167 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç :Taksirle yaralama
+Hüküm :TCK'nın 89/4, 62/1, 50/1-a, 52, 52/4, 53/6. maddeleri gereğince mahkumiyet, sürücü belgesinin geri alınması.
+
+Taksirle yaralama suçundan sanığın mahkûmiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanığın saat 16:30 sıralarında idaresindeki kapalı kasa kamyoneti ile tek yönlü yolda seyredip, karşı yön trafiğin kullandığı yol bölümünü geçerek, solundaki köy yoluna girmek amacıyla soluna döndüğü sırada, sağından karşı yol bölümünü takiben seyreden ... idaresindeki araçla çarpışmaları sonucu katılan ... ve aracındaki katılan ...’nın basit tıbbi müdahale ile giderilebilir şekilde, katılan ...’nın yüzünde sabit iz kalıp hayati fonksiyonlarını 4. derecede etkileyen kemik kırıkları ve katılan ...’nın hayati fonksiyonlarını 6. derecede etkileyen kemik kırıkları oluşacak, katılan ...’in yüzünde sabit iz kalıp, duyularından veya organlarından birinin işlevi sürekli zayıflayacak ve katılan ...’ın yüzde sabit iz kalacak şekilde yaralanmalarına neden olduğu olayda; sanığın asli kusurlu olduğunun tespit ve kabul edilmesi karşısında; iki sınır arasında temel ceza belirlenirken adalet, hakkaniyet ve nasafet kurallarına uygun makul bir cezaya hükmedilmesi gerektiği gözetilmeden, asgari hadden çok az uzaklaşılarak ceza tayini; aleyhe temyiz bulunmadığından bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın TCK’nın 51. maddesinin uygulanması gerektiğine ilişkin temyiz itirazlarının reddiyle, eleştirilen husus dışında sair yönleri usul ve kanuna uygun bulunan hükmün isteme uygun olarak ONANMASINA, 28/10/2014 tarihinde oybirliğiyle karar verildi.
