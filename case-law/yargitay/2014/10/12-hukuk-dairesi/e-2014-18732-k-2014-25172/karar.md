@@ -1,0 +1,10 @@
+12. Hukuk Dairesi 2014/18732 E. , 2014/25172 K.
+
+"İçtihat Metni"MAHKEMESİ : İstanbul 14. İcra Hukuk Mahkemesi
+TARİHİ : 20/03/2014
+NUMARASI : 2013/1030-2014/327
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki alacaklı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Sair temyiz itirazları yerinde değil ise de;
+Borçlunun icra mahkemesine başvurusu, İİK'nun 168/5. maddesine dayalı, takibin kesinleşmesinden önceki döneme ilişkin zamanaşımı itirazı niteliğindedir. Bu durumda, itiraz hakkında İİK'nun 169/a maddesinin uygulanması gerekip, anılan maddenin 5. fıkrasına göre; "İtirazın kabulü kararı ile takip durur." Mahkemece, borçlunun, zamanaşımı itirazı kabul edildiğine göre, İİK'nun 169/a-5. maddesi uyarınca takibin durdurulması yerine icranın geri bırakılmasına karar verilmesi ve kendisini vekille temsil ettirmeyen borçlu lehine vekalet ücretine hükmedilmesi isabetsiz olup, hükmün bu nedenle bozulması gerekmekle beraber anılan yanlışlıkların giderilmesi yeniden yargılama yapılmasını zorunlu kılmadığından kararın düzeltilerek onanması yoluna gidilmiştir.
+SONUÇ : Alacaklının temyiz itirazlarının kısmen kabulü ile İstanbul 14. İcra Mahkemesi'nin 20/03/2014 tarih ve 2013/1030 E.-2014/327 K. sayılı kararının hüküm bölümünün ikinci paragrafında yer alan "icranın geri bırakılmasına" kısmının karar metninden çıkarılmasına, yerine "İİK'nun 169/a-5. maddesi gereğince takibin durdurulmasına" yazılmasına ve hüküm bölümünün vekalet ücretiyle ilgili beşinci bendinin karar metninden çıkarılmasına, kararın düzeltilmiş bu şekliyle İİK'nun 366. ve HUMK’nun 438. maddeleri uyarınca (ONANMASINA), mahkeme kararı düzeltilerek onandığından harç alınmasına yer olmadığına, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 28/10/2014 gününde oybirliğiyle karar verildi.
