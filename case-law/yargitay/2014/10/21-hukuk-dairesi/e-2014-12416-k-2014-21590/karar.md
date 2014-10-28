@@ -1,0 +1,9 @@
+21. Hukuk Dairesi 2014/12416 E. , 2014/21590 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk (İş) Mahkemesi
+
+K A R A R
+Mahkemece davalılardan ... İnş Mak Nak gıda Tekstil İletişim Tic Ltd Şti’ne dava dilekçesinin tebliğ edildiği adreste 7201 sayılı Yasanın 35. maddesine göre yokluğunda verilen kararın tebliği çıkarılan tebligatın, adresin Pazar yeri iken yıkılarak yerine park yapıldığından bahisle iade edilmesi üzerine, bu kez anılan davalı şirketin temsilcisinin adres kayıt sisteminde bulunan yerleşim yeri adresinde 35. Madde gereğince tebligat yapılarak dosyanın temyiz incelemesine gönderildiği anlaşılmaktadır.
+Tüzel kişilere tebligat yöntemi 7201 sayılı Yasanın 12. Maddesinde düzenlenmiş olup anılan düzenlemeye göre “Hükmi şahıslara tebliğ, salahiyetli mümessillerine, bunlar birden ziyade ise, yalnız birine yapılır. Bir ticarethanenin muamelelerinden doğan ihtilaflarda, ticari mümessiline yapılan tebliğ muteberdir.” Mahkemece Tüzel kişilik adına çıkarılan tebligatın kimlere yapılacağına ilişkin yasal düzenlemenin hatalı yorumlanarak, davada taraf sıfatı bulunmayan gerçek kişiye tüzel kişilik temsilcisi olduğundan bahisle çıkarılan tebligat geçerli değildir.
+Yapılacak iş gıyabi hükmün davalı tüzel kişiliğin resmi kayıtlardaki adresleri araştırılarak bu adreslere, böyle bir adres bulunmaması halinde ise adresin meçhul olduğunu kabulle 7201 sayılı Yasanın 28. Maddesi gereğince tebligat noksanını gidermekten ibarettir.
+Yukarıda açıklanan nedenlerle yokluğunda verilen kararın davalılardan ... İnş Mak Nak gıda Tekstil İletişim Tic Ltd Şti’ne yöntemince tebliğ edilerek temyiz süresi geçtikten sonra ve gerektiğinde temyiz süresi geçtikten ve gerektiğinde Hukuk Usulü Muhakemeleri Kanununun 432 ve 433. maddelerindeki prosedür işletildikten sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, davalı ... İnş Tic AŞ vekilinin duruşma isteminin bu noksanlık giderildikten sonra değerlendirilmesine, 28/10/2014 gününde oybirliğiyle karar verildi.
