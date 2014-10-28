@@ -1,0 +1,13 @@
+13. Hukuk Dairesi 2014/39230 E. , 2014/33329 K.
+
+"İçtihat Metni"MAHKEMESİ :Tüketici Mahkemesi
+
+Taraflar arasındaki alacak davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kısmen kabulüne kısmen reddine yönelik olarak verilen hükmün süresi içinde taraflar avukatınca temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+KARAR
+Davacı, davalı banka ile Konut Destek Kredisi Sözleşmesi imzaladığını, kendisinden dosya masrafı ve komisyon bedeli adı altında tahsil edilen 5.238,71 TL'nin dava tarihinden itibaren işleyecek yasal faiziyle birlikte davalıdan tahsiline karar verilmesini talep etmiştir.
+Davalı, davanın reddini dilemiştir.
+Mahkemece, davacının davasının kısmen kabulü ile 4.288,71 TL'nin dava tarihinden itibaren işleyecek yasal faiziyle birlikte davalıdan tahsiline karar verilmiş, hüküm davacı ve davalı tarafından temyiz edilmiştir.
+1-Dosyadaki yazılara, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere ve özellikle delillerin takdirinde bir isabetsizlik bulunmamasına göre davalının tüm davacının sair temyiz itirazlarının reddi gerekir.
+2-Dava, Konut Kredisi Sözleşmesinden kaynaklanan kesintilerin iadesine ilişkin olup, davacı 5.238,71 TL'nin tahsilini talep etmiş, mahkemece davanın kısmen kabulü ile 4.288,71 TL'nin davalıdan tahsiline karar verilmiştir. Karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesinin 12 maddesine göre; mahkemece reddedilen miktar üzerinden 750,00 TL vekâlet ücretine hükmedilmesi gerekirken yazılı şekilde 1.040,00 TL nispî vekâlet ücretine hükmedilmiş olması usul ve yasaya aykırı olup bozmayı gerektirir. Ne var ki bu yanlışlığın giderilmesi yeniden yargılamayı gerektirmediğinden hükmün düzeltilerek onanması HMK'nun 370.maddesi gereğidir.
+2014/39230-33329
+SONUÇ: Yukarıda açıklanan (1) nolu bent gereğince davalının tüm davacının sair temyiz itirazlarının reddine, (2) nolu bentte açıklanan nedenlerle temyiz edilen kararın “Hüküm” başlıklı bölümünün 4. bendinde yer alan “Davalı kendisini bir vekille temsil ettiğinden reddedilen kısım üzerinden Avukatlık Asgari Ücret Tarifesine göre belirlenen 1040,00TL vekalet ücretinin davacıdan alınarak adı geçen davalıya verilmesine, ” ifadesinin çıkarılarak yerine “Davalı kendisini bir vekille temsil ettiğinden reddedilen kısım üzerinden Avukatlık Asgari Ücret Tarifesine göre belirlenen 750,00 TL vekâlet ücretinin davacıdan alınarak davalıya verilmesine” söz ve rakamlarının yazılarak kararın düzeltilmesine, kararın düzeltilmiş bu şekliyle ONANMASINA, peşin alınan harcın istek halinde iadesine, 28.10.2014 gününde oybirliğiyle karar verildi.
