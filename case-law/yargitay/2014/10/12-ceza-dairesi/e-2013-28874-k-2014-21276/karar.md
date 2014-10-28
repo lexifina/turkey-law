@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2013/28874 E. , 2014/21276 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm: TCK'nın 85/2, 62, 50/4, 50/1-a, 52/4, 53/6. maddeleri gereğince mahkûmiyet
+
+Taksirle öldürme suçundan sanığın mahkûmiyetine ilişkin hüküm, sanık müdafii ve katılanlar vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafinin kusura; katılanlar vekilinin ise seçenek yaptırımın uygulanmaması gerektiğine ilişkin sair temyiz itirazlarının reddine, ancak;
+1-Hükmün esasını teşkil eden kısa kararda ve gerekçeli kararın hüküm kısmında, sanığa hükmolunan hapis cezasının adli para cezasına çevrilmesine karar verilirken, adli para cezasının belirlenmesine esas tam gün sayısının gösterilmemesi suretiyle TCK'nın 52/3. maddesine ve bir gün karşılığı olarak takdir edilen miktarın belirlenmesi sırasında uygulanan kanun ve maddesinin gösterilmemesi suretiyle CMK'nın 232/6. maddesine aykırı hareket edilmesi,
+2-05.08.2010 olan suç tarihinin gerekçeli karar başlığında 06.08.2010 olarak gösterilmesi,
+Kanuna aykırı olup, hükmün bu nedenlerle 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA; ancak, yeniden yargılamayı gerektirmeyen bu hususlarda, aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden; hüküm fıkrasının 3. bendindeki "günlüğü sanığın ekonomik ve sosyal durumuna göre" ibarelerinin çıkartılarak yerine "adli para cezasına çevrilmesine; TCK'nın 52/3. maddesi Gereğince adli para cezasının belirlenmesine esas tam gün sayısının 1215 tam gün olarak belirlenmesine; TCK'nın 52/2. maddesi gereğince sanığın ekonomik ve diğer şahsi halleri göz önünde bulundurularak bir gün karşılığı adli para cezasının" ibarelerinin eklenmesi ve gerekçeli karar başlığındaki suç tarihinin 05.08.2010 olarak değiştirilmesi suretiyle, sair yönleri usul ve kanuna uygun bulunan hükmün isteme uygun olarak DÜZELTİLEREK ONANMASINA, 28.10.2014 tarihinde oybirliğiyle karar verildi.
