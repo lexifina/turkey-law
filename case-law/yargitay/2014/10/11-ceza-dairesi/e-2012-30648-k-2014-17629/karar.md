@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2012/30648 E. , 2014/17629 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Vergi usul kanununa muhalefet
+HÜKÜM : Mahkumiyet
+
+Adli sicil kaydında yer alan ve Adana 2.Asliye Ceza Mahkemesince 19.09.2002 gün, 2000/510 esas, 2002/901 karar sayı ile 765 sayılı TCK.nun 416/3, 418/2 ve 647 sayılı Kanunun 4. maddelerinin uygulanması suretiyle verilen hükümlülüğünün, 22/12/2000 gün ve 24268 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 4616 sayılı Kanunun 1. maddesinin 5-a fıkrası hükmü gereğince, anılan Kanun kapsamı dışında olması nedeniyle 05.03.2003 tarihinde infaz edildiği, TCK.nun 430/son maddesinde düzenlenen “alıkoyma” suçundan açılan kamu davasının ise 4616 sayılı Kanunun ¼ maddesi uyarınca “kesin hükme bağlanmasının ertelenmesine” ilişkin kararın, ilamdaki şerhe göre başka mahkemece çektirilmesine karar verilmediği anlaşılmakla, daha önce kasıtlı suçtan mahkumiyeti bulunan sanık hakkında 5271 sayılı CMK.nun 231. maddesinin uygulanmayacağına ilişkin mahkemenin kabul ve takdirinde bir isabetsizlik görülmediğinden, tebliğnamedeki bozma düşüncesine iştirak olunmamıştır.
+Toplanan deliller karar yerinde incelenip, sanığa yüklenen “defter ve belgeleri ibraz etmemek” suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde vasfı tayin edilmiş, cezayı azaltıcı sebebin nitelik ve derecesi takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş ve incelenen dosyaya göre verilen hükümde bir isabetsizlik görülmemiş olduğundan, sanığın yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA, 28.10.2014 gününde oybirliğiyle karar verildi.
