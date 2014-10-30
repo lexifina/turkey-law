@@ -1,0 +1,18 @@
+10. Hukuk Dairesi 2013/24504 E. , 2014/21746 K.
+
+"İçtihat Metni"Mahkemesi :Samsun 2. İş Mahkemesi
+Tarihi :03.10.2013
+No :2010/297-2013/562
+
+Dava, rücuen tazminat istemine ilişkindir.
+Mahkemece, davanın kabulüne karar verilmiştir.
+Hükmün, davacı ve davalı avukatları tarafından temyiz edilmesi üzerine, temyiz isteklerinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+1-)Davalı vekilinin tüm, davacı vekilinin ise aşağıda belirtilen temyiz itirazları dışında kalan sair temyiz itirazlarının reddine,
+Dava, 23.2.2004 tarihli iş kazasından doğan rücu tazminatı istemine ilişkin olup, davanın yasal dayanağı 506 sayılı Yasanın 10 ve 26. maddeleridir. Mahkemece uygulama önceliği bulunduğu halde, 10. madde şartlarının oluşup oluşmadığı yöntemince araştırılmadığı anlaşılmaktadır.
+506 sayılı Yasanın 9. maddesi - (Değişik : 25.08.1999 - 4447 / 12 md. Y.T. 08.09.1999) ''İşveren çalıştıracağı kimseleri, işe başlatmadan önce örneği Kurumca hazırlanacak işe giriş bildirgeleriyle Kuruma doğrudan bildirmekle veya bu belgeleri iadeli-taahhütlü olarak göndermekle yükümlüdür. İnşaat işyerlerinde işe başlatılacak kimseler için işe başlatıldığı gün Kuruma veya iadeli-taahhütlü olarak postaya verilen işe giriş bildirgeleri ile Kuruma ilk defa işyeri bildirgesi verilen işyerlerinde işe alınan işçiler için en geç bir ay içinde Kuruma verilen veya iadeli-taahhütlü olarak gönderilen işe giriş bildirgeleri de süresi içinde verilmiş sayılır.
+(Ek : 14.07.1999 - 4410 / 1 md.) Dışişleri Bakanlığının sigortalı olarak yurtdışı göreve atanan personeli için işe giriş bildirgeleri ise, Kuruma en geç üç ay içinde gönderilir. ''
+Düzenlemesini öngörmektedir. Anılan yasanın 10. maddesine göre ise 9. maddede öngörülen işe giriş bildirgesini süresinde Kuruma intikal ettirmeyen işverenler hakkında 26. maddede öngörülen sorumluluk halleri aranmaksızın, zararlandırıcı sigorta olayı nedeniyle Kurum tarafından bağlanan gelir ve harcamanın işverenden tahsil edileceğini düzenlemiştir.Yani, davalı işverenin 506 sayılı Kanunun 25.08.1999 tarih ve 4447 sayılı Kanunun 2.maddesiyle değiştirilen ve 08.09.1999 tarihinden itibaren yürürlüğe giren 9 ve 10.maddesi hükmüne göre rücu alacağından sorumluluğu için;işe giriş bildirgesinin sigortalının, işe başlatılmasından önce verilmemiş olması ve zararlandırıcı sigorta olayının da işe giriş bildirgesinin kuruma verilmesinden önce meydana gelmesi gerekir.
+İş kazasının meydana geldiği boyacılık işyerinin hangi tarih itibarıyla 506 sayılı Yasa kapsamına alınması gerektiği, işe giriş bildirgesinin verilip verilmediği ve şayet verilmişse, Kuruma intikal tarihi ve sigortalının işverene ait işyerinde işe başladığı tarih açık ve net biçimde saptanmalı ve özellikle işyerinin yeni açılan bir işyeri olduğu ve kazanın 1 aylık süre içinde meydana geldiği saptanırsa, işe giriş bildirgesinin 1 ay içinde verilip verilmediği ile bütün bu olgular hep birlikte değerlendirilerek somut olayda 506 sayılı Yasanın 9. ve 10.maddesi hükmündeki koşulların oluşup oluşmadığı tespit edilerek varılacak sonuca göre bir karar verilmesi gerekmektedir.
+Mahkemenin, yukarıda açıklanan maddi ve hukuki esaslar doğrultusunda yargılama yaparak elde edilecek sonuca göre karar vermesi gerekirken, eksik inceleme sonucu yazılı şekilde hüküm kurması, usul ve yasaya aykırı olup, bozma nedenidir.
+O halde, davacı vekilinin bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ: Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA, 30.10.2014 gününde oybirliğiyle karar verildi.
