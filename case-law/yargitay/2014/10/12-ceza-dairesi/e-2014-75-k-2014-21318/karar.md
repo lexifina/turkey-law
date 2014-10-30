@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2014/75 E. , 2014/21318 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle yaralama
+Hüküm : TCK' nın 89/4, 22/3. maddeleri gereğince mahkumiyet
+
+Taksirle yaralama suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü:
+5237 sayılı TCK'nın 62. maddesinin uygulanıp uygulanmaması yönünden 5237 sayılı TCK'da hakime geniş bir takdir yetkisi tanınmış taktiri indirim nedenleri ise sınırlı olmamak üzere örnekseme yoluyla sayılmış, 765 sayılı TCK'nın 59. maddesinden farklı olarak, takdiri indirim nedeni olarak kabul edilen hususların kararda gösterilmesi gerektiği belirtilmiştir. Anılan hüküm uyarınca taktiri indirim nedeni uygulandığında, hangi nedenlerle bu müessesenin uygulandığı kararda gösterilecek, uygulanmadığı takdirde ise fiili takdirin bu yönde olduğu kabul edilecek ve bu husus ancak gösterilen gerekçenin yasal ve yeterli olmaması veya fiili takdirin uygulanan diğer müesseler karşısında hukuka aykırılık oluşturduğu ya da dosya kapsamı itibariyle açıkça kanuna aykırı olduğunun saptanması halinde bozma nedeni oluşturacaktır. Mahkemece, olayda takdiri indirim nedenlerinin bulunmadığı kabul edilerek sanık hakkında TCK'nın 62. maddesinin uygulanmaması yönündeki takdirde dosya kapsamına bir uyumsuzluk veya açık bir hukuka aykırılık bulunmadığından, TCK'nın 62. maddesinin uygulanıp, uygulanmayacağının karar yerinde tartışılmadığı düşüncesiyle bozma öneren görüşe iştirak edilmemiştir
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın, lehe hükümlerin uygulanmadığına ilişkin temyiz itirazının reddiyle, hükmün isteme aykırı olarak ONANMASINA, 30/10/2014 tarihinde oybirliğiyle karar verildi.
