@@ -1,0 +1,9 @@
+16. Hukuk Dairesi 2014/9038 E. , 2014/11999 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca duruşmalı olarak incelenmesi istenilmekle; duruşma için belli edilen gün ve saatte temyiz eden taraftan gelen olmadı. Aleyhine temyiz istenilen Hazine vekili Avukat .... geldi. Gelenin yüzüne karşı duruşmaya başlandı. Sözlü açıklamaları dinlendikten sonra duruşmanın bittiği bildirildi. Süresi içinde inceleme raporu ve dosyadaki belgeler okundu. GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sonucu Kızılyatak (Güzelyayla) Köyü çalışma alanında bulunan 713 parsel sayılı 117050 metrekare yüzölçümündeki taşınmaz kamu orta malı niteliğinde mera vasfıyla sınırlandırılarak özel siciline kaydedilmiştir. Davacı ..., 18.7.2011 tarihli dava dilekçesiyle, miras yoluyla gelen hakka ve kazandırıcı zamanaşımı zilyetliğine dayanarak dava açmıştır. Mahkemece yapılan yargılama sonunda davanın reddine karar verilmiş; hüküm, davacı ... vekili tarafından temyiz edilmiştir.
+Mahkemece davanın esasına girilerek davacı tarafından ispatlanamayan davanın reddine karar verilmiştir. Dava konusu 713 parsel sayılı taşınmaza ait kadastro tespit tutanağı 15.1.1987 tarihinde kesinleşmiştir. Bu durumda tutanağın kesinleştiği 15.1.1987 tarihinden davanın açıldığı 18.7.2011 tarihine kadar 3402 sayılı Kadastro Kanunu'nun 12/3. maddesinde öngörülen 10 yıllık hak düşürücü sürenin geçirilmiş olması nedeni ile davanın reddine karar verilmesi gerekirken davanın esasına girilerek ret kararı verilmesi isabetsiz ise de, ret kararı sonucu itibari ile doğru olduğundan hükmün, gerekçesi açıklanan şekilde DÜZELTİLEREK ONANMASINA, Yargıtay duruşması için belirlenen 1100.00 TL vekalet ücretinin davacıdan alınarak, duruşmada kendisini vekil ile temsil ettiren Hazineye verilmesine, temyiz karar harcı peşin yatırıldığından harç alınmasına yer olmadığına, 30.10.2014 gününde oybirliğiyle karar verildi.
