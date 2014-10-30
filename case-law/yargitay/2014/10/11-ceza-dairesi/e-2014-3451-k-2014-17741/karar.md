@@ -1,0 +1,10 @@
+11. Ceza Dairesi 2014/3451 E. , 2014/17741 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Mühür bozma
+HÜKÜM : TCK'nun 203/1, 62/1, 51/1, 51/3. maddeleri gereğince 5 ay hapis cezası ile cezalandırılmasına, cezanın ertelenmesine, 1 yıl süreyle denetime tabi tutulmasına
+
+Özelleştirme İdaresi Başkanlığının 12.11.2013 tarih ve 2525 sayılı Dairemize hitaben gönderilen cevabi yazısında belirtildiği üzere ... Elektrik Dağıtım A.Ş.’nin 28.05.2013 tarihinde hisselerinin özel şirkete devredildiği, mühürlemenin yapıldığı 14/07/2010 tarihinde kurumun özelleşmediği anlaşılmakla tebliğnamedeki bozma düşüncesine iştirak olunmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma sonuçlarına uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre sanığın yerinde görülmeyen sair temyiz itirazlarının reddine, ancak;
+5271 sayılı CMK'nun 5728 sayılı Yasa ile değişik 231/5. maddesi uyarınca 2 yıl veya daha az süreli hapis veya adli para cezasına ilişkin mahkumiyet hükmünün açıklanmasının geri bırakılmasına karar verilebilmesi için, sanığın daha önce kasıtlı bir suçtan mahkum olmamış bulunması, mahkemece sanığın kişilik özellikleri ile duruşmadaki tutum ve davranışları gözönünde bulundurularak yeniden suç işlemeyeceği hususunda kanaate varılması ve suçun işlenmesiyle mağdurun veya kamunun uğradığı zararın aynen iade, suçtan önceki hale getirme veya tazmin suretiyle tamamen giderilmesi gerekmektedir. Yüklenen "mühür bozma" suçu neticesinde meydana gelen somut bir zarar bulunmadığı da gözetilerek, suç tarihi itibarıyla engel sabıkası da bulunmayan sanığın hukuksal durumunun belirtilen yasal ölçütlere göre değerlendirilmesi yerine "kurum zararını gidermediği" gerekçesiyle hükmün açıklanmasının geri bırakılmasına yer olmadığına karar verilmesi,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı, 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nun 321. maddesi uyarınca istem gibi BOZULMASINA, 30.10.2014 gününde oybirliğiyle karar verildi.
