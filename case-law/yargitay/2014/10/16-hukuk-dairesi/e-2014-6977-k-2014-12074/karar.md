@@ -1,0 +1,9 @@
+16. Hukuk Dairesi 2014/6977 E. , 2014/12074 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kullanım kadastrosu sırasında, .... Mahallesi çalışma alanında bulunan temyize konu 112 ada 1, 2 ve 14 parsel sayılı 216.13, 154.86 ve 514.40 metrekare yüzölçümündeki taşınmazlar, kadastro tutanağının beyanlar hanesine, 6831 sayılı Yasa'nın 2/B maddesi uyarınca orman sınırları dışına çıkarıldığı, ve sırasıyla ..., ..., ... ve arkadaşlarının fiili kullanımında bulunduğu şerhi yazılarak bahçe vasfıyla Hazine adına tespit edilmiştir. Davacı ..., adına kullanım şerhi verilen 112 ada 1 parsel sayılı taşınmazın yüzölçümünün eksik belirlendiği iddiasıyla dava açmıştır. Mahkemece yapılan yargılama sonunda davanın kısmen kabulüne, 112 ada 2 parsel sayılı taşınmazın 14.01.2013 tarihli ek fen bilirkişisi raporunda (A02) harfiyle gösterilen 48,97; aynı ada 14 parsel sayılı taşınmazın (A02) harfiyle gösterilen 29,57 metrekare yüzölçümündeki bölümlerinin 112 ada 1 parsel sayılı taşınmaza ilavesi suretiyle 112 ada 1 parsel sayılı taşınmazın 294,67 metrekare, 112 ada 2 parsel sayılı taşınmazın 105,89 metrekare, 112 ada 14 parsel sayılı taşınmazın ise 484,83 metrekare yüzölçümleriyle Hazine adına tapuya tesciline, beyanlar hanesindeki şerhlerin aynen korunmasına karar verilmiş; hüküm, davalı ... tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı bakiye temyiz karar harcının temyiz edenden alınmasına, 30.10.2014 gününde oybirliğiyle karar verildi.
