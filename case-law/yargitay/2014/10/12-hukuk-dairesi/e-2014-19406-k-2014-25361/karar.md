@@ -1,0 +1,12 @@
+12. Hukuk Dairesi 2014/19406 E. , 2014/25361 K.
+
+"İçtihat Metni"MAHKEMESİ : Develi İcra Hukuk Mahkemesi
+TARİHİ : 28/04/2014
+NUMARASI : 2014/2-2014/12
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki alacaklı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+Alacaklının bonoya dayalı olarak kambiyo senetlerine mahsus haciz yoluyla başlattığı takibe karşı borçlu, dayanak senedin 09.07.2013 tarihli kredi sözleşmesinin teminatı olarak verildiğini, senedin kambiyo vasfında olmadığını, alacaklı vekilinin takip yetkisinin bulunmadığını ileri sürerek takibin iptali istemi ile icra mahkemesine başvurduğu, mahkemece, takip konusu senedin kambiyo senedi niteliği taşımadığı yönündeki şikayetin reddine, takip konusu senedin teminat senedi olup olmadığına yönelik incelemenin ise yargılamayı gerektirdiği gerekçesi ile itirazın kısmen kabulüne karar verildiği görülmektedir.
+Takip dayanağı senedin teminat senedi olduğu iddiasının; hangi ilişkinin teminatı olduğu senet üzerine yazılmak suretiyle ya da yazılı bir belge ile ispatlanması gerekmektedir (HGK'nun 06.03.2013 tarih ve 2012/12-768 E., 2013/312 K. sayılı ve yine HGK'nun 20.06.2001 tarih ve 2001/12-496 sayılı kararları).
+Somut olayda, borçlunun itirazına dayanak gösterdiği ve alacaklı ile borçlu arasında imzalanan 09.07.2013 tarihli kredi sözleşmesinde takibe dayanak senede doğrudan bir atıfta bulunulmadığı gibi, alacağın varlığının şarta bağlandığına veya teminat senedi olarak verildiğine dair bir kaydın sözleşmede yer almadığı bu haliyle teminat itirazının İİK'nun 169/a. maddesinde belirtilen belgelerle ispat edilemediği anlaşılmaktadır..
+O halde, mahkemece, borçlunun iddiasını yazılı bir belge ile ispat edemediği ve alacaklı tarafından da takip dayanağı bononun teminat senedi olduğuna yönelik bir kabul beyanının bulunmadığı gözetilerek bu yöndeki itirazın da reddine karar verilmesi gerekirken yazılı gerekçe ile itirazın kabulü yönünde hüküm tesisi isabetsizdir.
+SONUÇ : Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 30.10.2014 gününde oybirliğiyle karar verildi.
