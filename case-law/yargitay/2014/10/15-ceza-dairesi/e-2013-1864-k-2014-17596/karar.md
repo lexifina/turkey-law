@@ -1,0 +1,10 @@
+15. Ceza Dairesi 2013/1864 E. , 2014/17596 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+Dolandırıcılık suçunun oluşabilmesi için; failin bir kimseyi, kandırabilecek nitelikte hileli davranışlarla hataya düşürüp,onun veya başkasının zararına, kendisine veya başkasına yarar sağlaması gerekmektedir. Hile nitelikli bir yalandır. Fail tarafından yapılan hileli davranış belli oranda ağır, yoğun ve ustaca olmalı, sergileniş açısından mağdurun inceleme olanağını ortadan kaldıracak nitelikte bir takım hareketler olmalıdır. Kullanılan hileli davranışlarla mağdur yanılgıya düşürülmeli ve bu yanıltma sonucu yalanlara inanan mağdur tarafından sanık veya bir başkasına haksız çıkar sağlanmalıdır. Hilenin kandırıcı nitelikte olup olmadığı olaysal olarak değerlendirilmeli, olayın özelliği, fiille olan ilişkisi, mağdurun durumu, kullanılmışsa gizlenen veya değiştirilen belgenin nitelikleri ayrı ayrı nazara alınmalıdır.
+Sanığın, ... İlinde faaliyet gösteren ... Tekstil isimli işyerinden katılan ...'in sahibi olduğu ... isimli işyeri adına 117 parça nevresim takımı siparişi verdiği, teslimat adresi olarak ta ... garajı yanındaki tanık ...'a ait iş yerinin adresini verdiği, gelen suça konu eşyaları da sahte olarak oluşturduğu kaşeyi kullanmak suretiyle aldığı, akabinde sanığın tekrar aynı şekilde 24 parça nevresim takımı siparişi verdiği ve söz konusu eşyaları almak için belirtilen adrese geldiğinde eşyaları alamadan kolluk güçlerince yakalandığı, bu şekilde sanığın hileli hareketlerle haksız menfaat temin ederek üzerine atılı dolandırıcılık suçunu işlediğinin iddia edildiği olayda, sanık savunması, katılan ile tanık ifadesi ve tüm dosya kapsamına göre suçun sanık tarafından işlendiği sabit olmakla bu gerekçelere dayanan mahkemenin kabulünde bir isabetsizlik bulunmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın temyiz itirazlarının reddiyle hükmün ONANMASINA, 30.10.2014 tarihinde oybirliğiyle karar verildi.
