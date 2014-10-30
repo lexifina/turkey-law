@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2013/29581 E. , 2014/21362 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm : TCK'nın 85/1, 62/1, 50/1-a, 52/4, 63, 53/6. maddeleri gereğince mahkumiyet
+
+Taksirle öldürme suçundan sanığın mahkûmiyetine ilişkin hüküm, sanık müdafii ve katılanlar vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafinin, kusura, katılanlar vekilinin ise ölenin asli kusurlu olmadığına ilişkin temyiz itirazlarının reddine, ancak;
+Sanık hakkında tayin edilen 1 yıl 8 ay hapis cezanın adli para cezasına çevrilmesi sırasında, adli para cezasına esas tam gün sayısının belirtilmemesi ve bir yılın 365 gün yerine 360 gün olarak hesap edilmesi nedeniyle hesap hatası yapılarak sonuçta 12.100 TL yerine 12.000 TL olarak eksik ceza tayini, sanık hakkında hükmedilen hapis cezasının 5237 sayılı TCK'nın 50/4-1a, 52/2. maddeleri uyarınca adli para cezasına çevrilmesi yerine, 50(1)-a maddesine göre çevrilmesi suretiyle CMK'nın 232/6. maddesine aykırı davranılması,
+Kanuna aykırı olup, sanık müdafinin ve katılanlar vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu sebeplerden dolayı 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince BOZULMASINA, bu hususların yeniden yargılama yapılmaksızın aynı Kanun'un 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, hüküm fıkrasının 3. bendinde yer alan "TCK.nun 50/1-a maddesi" ibaresinin "TCK'nın 50/4-1a, 52/2. maddesi" olarak değiştirilmesine ve "uyarınca" kelimesinden sonra gelmek üzere "TCK'nın 52/3 maddesi uyarınca 605 gün adli para cezasına çevrilmesine" ibaresinin eklenmesine,"12.000 TL" ibaresinin 12.100 TL" olarak değiştirilmesine ve diğer hususların aynen bırakılmasına karar verilmek suretiyle sair yönleri usul ve kanuna uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 30.10.2014 tarihinde oybirliğiyle karar verildi.
