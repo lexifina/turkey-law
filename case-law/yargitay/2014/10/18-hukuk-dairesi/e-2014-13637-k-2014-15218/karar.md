@@ -1,0 +1,11 @@
+(Kapatılan) 18. Hukuk Dairesi 2014/13637 E. , 2014/15218 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Dava dilekçesinde, Kamulaştırma Yasasının 4650 Sayılı Yasayla değişik hükümleri uyarınca, kamulaştırma bedelinin tespiti ve taşınmaz malın idare adına tescili istenilmiştir. Mahkemece davanın kabulüne karar verilmiş, hüküm taraf vekillerince temyiz edilmiştir.
+Y A R G I T A Y K A R A R I
+Dairenin 29.04.2014 tarihli geri çevirme kararı gerekleri tam olarak yerine getirilmemiştir.
+Bu nedenle;
+1-Somut emsal alınarak incelenen ... Mahallesi 536 ada 2 parsel sayılı taşınmazın değerlendirmeye esas alınan 17.10.2012 olan satış tarihi itibariyle imar düzenlemesi sonucu meydana gelen imar parseli olup olmadığının, imar parseli ise düzenleme ortaklık payının düşülüp düşülmediği, düşülmüş ise oranının belediye imar ve tapu müdürlüklerinden, sorulması istenmiş olup geri çevirme kararı sonrası dosyaya getirtilen belediye başkanlığının yazı cevabında somut emsal olarak alınan taşınmazın 17.10.2012 olan satış tarihi itibariyle durumunu açıkça belirtilmediği anlaşılmış olup, somut emsal alınarak incelenen ... Mahallesi 536 ada 2 parsel sayılı taşınmazın değerlendirmeye esas alınan 17.10.2012 olan satış tarihi itibariyle imar düzenlemesi sonucu meydana gelen imar parseli olup olmadığının, imar parseli ise düzenleme ortaklık payının düşülüp düşülmediği, düşülmüş ise oranının belediye imar ve tapu müdürlüklerinden,
+2-Dava konusu taşınmaz ile somut emsal olarak alınan taşınmazın bulunduğu cadde ve sokak itibariyle belediyece belirlenen 2013 yılındaki emlak vergisine esas asgari m² değerlerinin gönderilmesi istenilmiş ise de, dava konusu taşınmaz ve emsal taşınmazın beyanları esas alınarak m² değerleri gönderilmiş olup, dava konusu taşınmaz ve somut emsal alınarak incelenen ... Mahallesi 536 ada 2 parsel sayılı taşınmazın bulunduğu cadde ve sokak itibariyle belediyece belirlenen 2013 yılındaki emlak vergisine esas asgari m² değerlerinin belediye başkanlığından,
+Sorularak alınacak cevap yazılarının dosya içerisine konulmasından ve istenilen hususların yerine getirildiğinin bizzat mahkeme hakimince denetlenmesinden sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın mahkemesine yeniden GERİ ÇEVRİLMESİNE, 30.10.2014 gününde oybirliğiyle karar verildi.
