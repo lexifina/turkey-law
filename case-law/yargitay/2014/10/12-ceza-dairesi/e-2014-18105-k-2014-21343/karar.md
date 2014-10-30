@@ -1,0 +1,13 @@
+12. Ceza Dairesi 2014/18105 E. , 2014/21343 K.
+
+"İçtihat Metni"Mahkemesi :Sulh Ceza Mahkemesi
+Suç : Trafik güvenliğini tehlikeye sokma, Taksirle yaralama
+Hüküm : Sanık ... Hakkında TCK'nın 89/1, 62, 52, 52/4 maddeleri uyarınca mahkumiyet;
+Sanık ... hakkında 179/2-3, 62/1, 53/1, CMUK'nın 231/5-8 maddeleri uyarınca hükmün açıklanmasının geri bırakılması
+
+Taksirle yaralama suçundan sanık ...'ın mahkumiyetine ilişkin hüküm ve trafik güvenliğini tehlikeye sokma suçundan sanık ... hakkında kükmün açıklanmasının geri bırakılmasına ilişkin karar, katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+1-Sanık ... hakkında trafik güvenliğini tehlikeye sokma suçundan hükmün açıklanmasının geri bırakılmasına yönelik karara ilişkin katılan vekilinin temyiz itirazlarının incelenmesinde;
+Hükmün açıklanmasının geri bırakılması kararının 5271 sayılı CMK'nın 231/12. maddesi uyarınca itiraz kanun yoluna tabi bulunduğu, aynı Kanunun 264. maddesi uyarınca kabul edilebilir bir başvuruda mercide yanılmanın başvuranın hakkını ortadan kaldırmayacağı nazara alınarak, katılan vekilinin temyiz istemininin, itiraz mahiyetinde değerlendirilmesi suretiyle CMK'nın 264/2. maddesi uyarınca gereği merciince yapılmak üzere dosyanın incelenmeksizin mahkemesine iadesinin temini için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+2- Sanık ... hakkında taksirle yaralama suçundan kurulan hükme yönelik katılan vekilinin temyiz itirazlarının incelenmesine gelince;
+Anayasa Mahkemesinin 07.10.2009 gün ve 27369 sayılı Resmi Gazete'de yayınlanıp, yayımından itibaren bir yıl sonra 07.10.2010 tarihinde yürürlüğe giren, 23.07.2009 gün ve 2006/65 Esas, 2009/114 karar sayılı iptal hükmünün yürürlüğe girdiği tarihe kadar 5237 sayılı TCK'nın 50 ve 52. maddeleri ve 765 sayılı TCK hükümleri uyarınca doğrudan hükmedilip, başkaca hak mahrumiyeti içermeyen 2.000 TL'ye kadar (2.000 TL. dahil) adli
+para cezalarına ilişkin mahkumiyet hükümleri 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı Kanunun 305. maddesi gereğince kesin nitelikte olup, 07.10.2010 ila 6217 sayılı Kanunun yürürlüğe girdiği 14.04.2011 tarihine kadar ise mahkumiyet hükümlerinin hiçbir istisna öngörülmeksizin temyizinin mümkün olduğu, 14.04.2011 ve sonrasında ise, doğrudan hükmedilen 3.000 TL’ye kadar (3.000 TL. dahil) para cezalarının 5320 sayılı Kanunun Geçici 2. maddesi uyarınca kesin nitelikte olduğu, 06.05.2013 tarihinde verilen 1.500 TL'den ibaret mahkumiyet hükmüne karşı suç niteliğine ilişkin de herhangi bir temyiz istemi bulunmadığından, katılan vekilinin temyiz isteminin 1412 sayılı CMUK'un 317. maddesi uyarınca isteme uygun olarak REDDİNE, 30.10.2014 tarihinde oybirliğiyle karar verildi.
