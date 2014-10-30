@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2013/6182 E. , 2014/17770 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Ceza Mahkemesi
+SUÇ : Alacaklıyı zarara uğratmak için mevcudu eksiltmek
+HÜKÜM : Sanıkların beraatlerine
+
+Şikayet dilekçesinde, borçlu CK Denizcilik Nak. Ltd. Şti.'nin kayıtlı adresine hacze gidildiğinde, adreste sanıkların ortak ve yetkilisi oldukları ... İnşaat Ltd. Şti. ile ... İnşaat Ltd. Şti adlı iki şirketin faaliyet gösterdiği, CK Denizcilik şirketinin hakim ortaklarının şirket hisselerini kötüniyetle ve muvazaalı olarak mali gücü olmayan sanıklara devrettiği ve şirkete ait 1539 grostonluk kuru yük gemisinin alacaklıları zarara uğratmak kastıyla başka şirketlere devredildiğinin iddia edilmesi karşısında, iddialar araştırılarak, kuru yük gemisinin satışına ilişkin sözleşme ve şirketlere ait ticaret sicil kayıtları getirtilip, icra dosyasındaki takip tarihleri itibariyle ortakları ve yetkili temsilcileri belirlenip, şirketlerin faaliyet alanları ve adreslerinin tespitiyle, aralarında hukuki ve fiili bağ bulunup bulunmadığı, şirketler arasında alacaklıyı zarara sokmak kastıyla pay veya mal devri olup olmadığına ilişkin şirketlerin defter, belge ve banka hesapları üzerinde inceleme yaptırılarak, buna göre şikayetin süresinde olup olmadığının tespiti ile süresinde ise sonucuna göre hukuki durumun takdiri yerine eksik araştırma ile yazılı şekilde beraat kararı verilmesi,
+Yasaya aykırı, şikayetçi vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca istem gibi BOZULMASINA, 30.10.2014 gününde oybirliği ile karar verildi.
