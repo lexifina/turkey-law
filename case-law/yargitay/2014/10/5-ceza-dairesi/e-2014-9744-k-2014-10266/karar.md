@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2014/9744 E. , 2014/10266 K.
+
+"İçtihat Metni"Suç işlemek amacıyla kurulan örgüte üye olma suçundan sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; ... Ağır Ceza Mahkemesiyle ... 12. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine göre; ... Ağır Ceza Mahkemesinin yetkisizlik kararına yapılan itirazı inceleyen ... 1. Ağır Ceza Mahkemesinin itirazı yerinde bularak, kaldırılmasına karar verdiği, bu nedenle kararın kanun yararına bozma yoluyla kaldırılmadığı sürece kesin nitelikte olduğu, bu itibarla ortada çözümü gereken yetki uyuşmazlığının bulunmadığı anlaşıldığından, incelenmeyen dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 30/10/2014 tarihinde oybirliğiyle karar verildi.
