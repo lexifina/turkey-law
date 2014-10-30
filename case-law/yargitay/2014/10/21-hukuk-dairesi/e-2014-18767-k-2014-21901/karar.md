@@ -1,0 +1,20 @@
+21. Hukuk Dairesi 2014/18767 E. , 2014/21901 K.
+
+"İçtihat Metni"MAHKEMESİ :İş Mahkemesi
+
+Davacı, davalılardan işverene ait işyerinde geçen çalışmalarının tespitine karar verilmesini istemiştir.
+Mahkeme ilamında belirtildiği şekilde, isteğin kabulüne karar vermiştir.
+Hükmün davalılardan Kurum vekili tarafından temyiz edilmesi üzerine temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+K A R A R
+1-Dosyadaki yazılara, toplanan delillere, hükmün dayandığı gerektirici nedenlere göre davalı Kurumun aşağıdaki bendin kapsamı dışındaki diğer temyiz itirazlarının reddine,
+2-Dava, profesyonel futbolcu olan davacının 27.7.1972-31.7.1977 tarihleri arasında geçen ve Kuruma bildirilmeyen sigortalı çalışmalarının tespiti istemine ilişkindir.
+Mahkemece, davanın kabulü ile hükümde yazılı şekilde karar verilmişse de, varılan bu sonuca eksik araştırma ve inceleme ile gidilmiştir.
+Davanın yasal dayanağını oluşturan 506 sayılı Yasa'nın 79/10. ve 5510 sayılı Yasa'nın 86/9. maddeleri bu tip hizmet tespiti davaları için özel bir ispat yöntemi öngörmemiş ise de davanın niteliği kamu düzenini ilgilendirdiği ve bu nedenle özel bir duyarlılık ve özenle yürütülmesi gerektiği Yargıtay'ın ve giderek Dairemizin yerleşmiş içtihadı gereğidir.
+Öte yandan sigortalının mesleğine yönelik çalışma ve ispat koşulları ile hak ve yükümlülüklerini düzenleyen yasa ve diğer mevzuat hükümlerinin, çalışma olgusunun kanıtlanmasında gözönünde tutulması gerektiği de açıktır.
+Türkiye Futbol Federasyonu Yönetim Kurulu kararıyla kabul edilen Profesyonel Futbolcuların Statüsü ve Transferleri Talimatı ile profesyonel futbolcuların transferleri, çalışma şartları ve kulüpler ile profesyonel futbolcuların hak ve yükümlülükleri belirlenmektedir.
+Talimat, profesyonel futbolcuyu; bir kulüple yazılı sözleşme yapmış olan ve kendisine futbol faaliyetleri kapsamında yaptığı harcamalardan daha fazla miktarda ödeme yapılan kişi olarak tanımlamıştır. Bu tanımın dışında kalan tüm futbolcular amatör futbolcu kabul edilir ve profesyonel resmi lig ve kupa müsabakalarında oynayamazlar. Futbolcunun, bir kulüpte profesyonel veya amatör olarak oynayabilmesi için bağlı olduğu kulübü adına TFF nezdinde tescil edilmiş olması zorunludur. Profesyonel futbolcunun bir kulüp adına
+tescil edilebilmesi ve lisans verilebilmesi için kulübü ile sözleşme imzalaması ve tarafların bu sözleşmeyi TFF’ye tescil ettirmeleri zorunludur. Sözleşme, örneği TFF tarafından hazırlanan ve taraflarınca imzalanması ispat şekli açısından zorunlu olan tip profesyonel futbolcu sözleşmesi veya geçici transfer sözleşmesi olarak tanımlanmıştır. Aylık asgari ücret tutarının altında olmamak kaydıyla ücretin sözleşmede belirlenmesi de zorunludur.
+Somut olayda, davacı ile davalı ... tarafından 27.7.1972-30.6.1974 tarihleri arasında sözleşme imzalanmış ve bu sözleşme sonrasında yapılan noter onaylı ek sözleşme ile 30.6.1975 tarihine kadar uzatılmıştır.
+Mahkemece, davalı ... ile yapılan yazılı sözleşmeye göre 27.7.1972-30.6.1975 tarihleri arasına ilişkin kurulan hüküm yerinde ise de, yazılı sözleşmenin olmadığı dönemler yönünden sırf tanık beyanlarına göre yazılı şekilde karar verilmiş olması usul ve yasaya aykırı olup bozma nedenidir.
+Ne var ki, bu yanlışlığın giderilmesi yeniden yargılama yapmayı gerektirmediğinden hüküm bozulmamalı, HMK'nın geçici 3. maddesi delaletiyle HUMK'nun 438/7. maddesi gereğince düzeltilerek onanmalıdır.
+SONUÇ: Yukarıda açıklanan nedenlerle hüküm fıkrasının (1.) bendi tamamen silinerek “ Davanın Kısmen Kabulü ile, davacının 27.7.1972-30.6.1975 tarihleri arasnda davalı işyerinde asgari ücretle çalıştığının tespitine “, (5.) bend olarak da “ Karar tarihinde yürürlükte bulunan AAÜT uyarınca hesaplanan 1.200,00 TL vekalet ücretinin davacıdan alınarak davalılara verilmesine” rakam ve sözcüklerinin yazılmasına ve hükmün bu düzeltilmiş şekli ile ONANMASINA, 30/10/2014 gününde oybirliğiyle ile karar verildi.
