@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2014/8683 E. , 2014/11998 K.
+
+"İçtihat Metni"
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca duruşmalı olarak incelenmesi istenilmekle; duruşma için belli edilen gün ve saatte temyiz eden ... vs. vekili Avukat ... geldi. Aleyhine temyiz istenilen taraftan gelen olmadı. Gelenin yüzüne karşı duruşmaya başlandı. Sözlü açıklamaları dinlendikten sonra duruşmanın bittiği bildirildi. Süresi içinde inceleme raporu ve dosyadaki belgeler okundu. GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sonucu .... Köyü çalışma alanında bulunan 127 ada 26 parsel sayılı 25.198,75 metrekare yüzölçümündeki taşınmaz tapu kaydı, miras yoluyla gelen hak, taksim, tapu dışı satın alma ve kazandırıcı zamanaşımı zilyetliği nedeniyle davalı ... adına tespit ve tescil edilmiştir. Davacı ..., aynı tapu kaydı ve miras yoluyla gelen hakka dayanarak tapu iptal ve tescil istemiyle dava açmıştır. Yargılama sırasında ... ve paydaşları, davacı ile aynı nedenlere dayanarak davaya katılmışlardır. Mahkemece yapılan yargılama sonunda; davanın reddine karar verilmiş; hüküm, davacı ... ve katılan davacılar ... ve paydaşları vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı bakiye temyiz karar harcının temyiz edenlerden alınmasına, 30.10.2014 gününde oybirliği ile karar verildi.
