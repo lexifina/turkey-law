@@ -1,0 +1,10 @@
+11. Ceza Dairesi 2013/2162 E. , 2014/17837 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Vergi Usul Kanununa muhalefet
+HÜKÜM : 213 sayılı Yasanın 359/a-2, TCK'nun 43/1, 62, 58/6, 53/1. maddelerine göre 1 yıl 15 gün hapis cezası, mükerrirlere özgü infaz rejiminin uygulanması, denetimli serbestlik tedbirinin uygulanması, hak yoksunluğu, hükmün açıklanasının geri bırakılmasına yer olmadığına
+
+Yapılan duruşmaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma ve kovuşturma neticelerine uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre sanık müdafiinin yerinde görülmeyen sair temyiz itirazlarının reddine; ancak:
+1- Sanığa 2007-2008 takvim yıllarına ait defter ve belgelerini ibraz etmesi konusundaki ilk tebligatın 18.08.2009 tarihinde yapıldığı, istenen defter ve belgelerin ibraz edilmemesi üzerine 20.10.2008 tarihinde ikinci kez tebligat yapıldığı, buna göre suçun ilk tebligatın yapıldığı tarihten itibaren 15 günlük sürenin sonu olan 03.09.2008 tarihinde işlenmiş sayılacağı ve ikinci tebliğin yeni bir suç oluşturmayacağı cihetle; zincirleme suç hükümlerinin uygulanma koşullarının gerçekleşmediği gözetilmeden, zincirleme suç hükümlerinin uygulanması suretiyle fazla ceza tayini yasaya aykırı,
+2- Sanık hakkında tekerrüre esas alınan 3167 sayılı Kanunun 16/1. maddesi uyarınca verilen mahkumiyetine ilişkin eyleminin 31.01.2012 tarih ve 28193 sayılı Resmi Gazete'de yayımlanarak 03.02.2012 tarihinde yürürlüğe giren 6273 sayılı Çek Kanununda değişiklik yapılmasına dair Kanun gereğince suç olmaktan çıkartılıp idari yaptırıma dönüştürülmesi karşısında tekerrür hükümleri yönünden sanığın hukuki durumunun yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMK’nun 321. maddesi uyarınca istem gibi BOZULMASINA, 30.10.2014 gününde oybirliğiyle karar verildi.
