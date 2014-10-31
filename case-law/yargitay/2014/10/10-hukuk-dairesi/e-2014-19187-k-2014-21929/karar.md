@@ -1,0 +1,13 @@
+10. Hukuk Dairesi 2014/19187 E. , 2014/21929 K.
+
+"İçtihat Metni"Mahkemesi : Manisa 3. İş Mahkemesi
+Tarihi : 24.06.2014
+No : 2013/235-2014/345
+
+Davacı, 01/10/2010-30/04/2013 tarihleri arasındaki yaşlılık aylıklarının hak edildiği tarihten itibaren yasal faiziyle birlikte tahsilini talep etmiştir.
+Mahkemece, ilamında belirtildiği şekilde davanın kabulüne karar verilmiştir.
+Hükmün, davalı Kurum vekili tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi tarafından düzenlenen raporla dosyadaki kâğıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+Somut olay, incelendiğinde; davacının 24.07.2008 tarihinde tahsis talebinde bulunduğu, 28.09.2009 tarihinde 01.08.1995-31.12.1997 tarihleri arasında isteğe bağlı Bağ-Kur'lu sayılması, borçlandırma işleminin iptali ve 01.08.1995-31.12.1997 tarihleri arasında 506 sayılı Yasa kapsamında sigortalı olduğunun tespiti için, ayrı bir dava açtığı ve mahkemece verilen kabul kararının 19/02/2013 tarihinde 21. Hukuk Dairesi tarafından vekalet ücreti yönünden düzelterek onama yapılmak suretiyle kesinleştiği, davalı Kurum tarafından davacının 24.07.2008 tarihli tahsis talebine, 04/04/2013 tarihinde tahsis talebi itibariyle şartlar oluşmadığından talebin reddine karar verildiği, davacının 10/04/2013 tarihinde tahsis talebi üzerine 01/05/2013 tarihi itibariyle yaşlılık aylığı bağlandığı, uyuşmazlığın 24/07/2008-10/04/2013 tarihleri arasında tahsis talebi bulunmayan davacıya şartların oluştuğu 01/11/2010 tarihinden itibaren yaşlılık aylığı bağlanıp bağlanamayacağına ilişkin olduğu anlaşılmıştır.
+Davanın yasal dayanağı 1479 sayılı Kanun’un 35 ve 37. maddeleridir. Buna göre, davacının yaşlılık aylığından faydalanabilmesi için, yazılı talepte bulunması ve talepte bulunduğu tarih itibarîyle prim ve her türlü borçlarını ödemiş olması gerekir. Bu şartların gerçekleşmesi hâlinde ise, aylığın yazılı istek tarihini takip eden aybaşından itibaren başlayacağı 37. maddenin açık hükmüdür. Somut olayda, her ne kadar davacı 01.10.2010 tarihinde yaşlılık aylığı şartlarını taşıyor ise de; bu tarih öncesindeki ilk tahsis talep tarihinin 24.07.2008 olması ve makul sürenin de aşılmış olması dikkate alındığında davacının bu tarihten sonraki 10.04.2013 tarihli tahsis talebi gereğince yaşlılık aylığı bağlanması hususunun yerinde olduğu gözetilmeksizin, yazılı şekilde hüküm kurulması, usul ve yasaya aykırı olup, bozma nedenidir.
+O hâlde, davalı vekilinin bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ:Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA, 31.10.2014 gününde oybirliğiyle karar verildi.
