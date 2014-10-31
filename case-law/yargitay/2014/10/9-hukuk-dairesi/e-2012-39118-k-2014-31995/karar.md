@@ -1,0 +1,20 @@
+9. Hukuk Dairesi 2012/39118 E. , 2014/31995 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ (İŞ)
+DAVA : Davacı, ücret, fazla mesai ücreti, hafta tatili ücreti ile ulusal bayram ve genel tatil ücreti alacaklarının ödetilmesine karar verilmesini istemiştir.
+Yerel mahkeme, isteği kısmen hüküm altına almıştır.
+Hüküm süresi içinde davalı avukatı tarafından temyiz edilmiş olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten sonra dosya incelendi, gereği konuşulup düşünüldü:
+Y A R G I T A Y K A R A R I
+A) Davacı İsteminin Özeti
+Davacı ücretlerinin ödenmemesi nedeniyle iş akdini haklı nedenle feshettiğini ileri sürerek; fazla mesai ücreti, genel tatil ücreti, hafta tatili ücreti ve ödenmeyen ücret alacaklarının faizleriyle birlikte davalıdan tahsilini talep ve dava etmiştir.
+B) Davalı Cevabının Özeti:
+Davalı vekili; davanın reddini savunmuştur
+C) Yerel Mahkeme Kararının Özeti:
+Mahkemece, toplanan kanıtlar ve bilirkişi raporuna dayanılarak davanın kısmen kabulüne karar verilmiştir.
+D) Temyiz:
+Kararı, davalı vekili temyiz etmiştir.
+E) Gerekçe:
+1-Dosyadaki yazılara, toplanan delillere kararın dayandığı kanuni gerektirici sebeplere göre, davalının aşağıdaki bendin kapsamı dışında kalan temyiz itirazları yerinde değildir
+2-Somut olayda, davanın reddedilen kısmı üzerinden davalı vekili lehine vekalet ücretine hükmedilmesi gerektiğinin düşünülmemesi hatalı olup, bozma sebebi ise de bu yanlışlığın giderilmesi yeniden yargılamayı gerektirmediğinden, hükmün HMK nun geçici 3/2 maddesi yollaması ile HUMK 438/7 maddesi uyarınca düzeltilerek onanmasına karar verilmiştir.
+F) Sonuç
+Hüküm fıkrasına “Karar tarihinde yürürlükte bulunan AAÜT’nin 12/2 maddesi uyarınca reddedilen kısım üzerinden hesaplanan 225.75 TL vekalet ücretinin davacıdan alınarak DAVALIYA VERİLMESİNE ” paragrafının eklenmesine hükmün bu şekilde DÜZELTİLEREK ONANMASINA, aşağıda yazılı temyiz giderinin davalıya yükletilmesine, 31/10/2014 tarihinde oybirliğiyle karar verildi.
