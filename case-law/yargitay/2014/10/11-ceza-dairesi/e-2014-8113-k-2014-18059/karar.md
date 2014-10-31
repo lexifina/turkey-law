@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2014/8113 E. , 2014/18059 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Mühür bozma
+HÜKÜM : Mahkumiyet
+
+1-Sanığın 28.01.2010 tarihinde yapılan kontrollerde 18.01.2010 tarihli mührü bozarak faaliyete devam ettiğinin iddia ve kabul edildiği olayda; hükme esas alınan 18.01.2010 tarihli mühürleme tutanağının aslı veya onaylı sureti ilgili kurumdan getirtilip dosya içerisine konularak mühürleme işleminin yöntemine uygun yapılıp yapılmadığı saptandıktan sonra sanığın hukuki durumunun belirlenmesi gerekirken eksik soruşturma ile hüküm kurulması,
+2-UYAP sistemi üzerinden yapılan sorgulamada, sanık hakkında mühür bozma suçunu işlediği iddiasıyla Büyükçekmece 4. Asliye Ceza Mahkemesinin 2011/1165 esas 2012/781 karar sayılı dosyasında yargılama yapılıp hüküm kurulduğu anlaşılmakla, gerçeğin kuşkuya yer vermeyecek şekilde belirlenmesi, mükerrer yargılama yapılmaması ve zincirleme suç hükümlerinin değerlendirilmesi açısından; sanık hakkında yukarıda belirtilen dava dosyası ve aynı işyeri ile ilgili olarak mühür bozma suçundan açılmış başka davalar bulunup bulunmadığı araştırılıp varsa bu dosyalar da duruşmaya getirtilip incelenerek davaların aynı işyerine ilişkin olduğunun tespiti halinde mümkünse birleştirilmesi, aksi halde bu davayı ilgilendiren kısımlarının onaylı örnekleri dosya içerisine konulup, hukuki kesintiyi oluşturan iddianamelerin düzenlendiği ve suçun işlendiği tarihler saptanarak, sanığın eylemlerinin ayrı suçları oluşturup oluşturmadığı ya da zincirleme suç niteliğinde olup olmadığının belirlenmesi ve sonucuna göre hukuki durumunun takdir ve tayini gerektiğinin gözetilmemesi,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 31.10.2014 gününde oybirliğiyle karar verildi.
