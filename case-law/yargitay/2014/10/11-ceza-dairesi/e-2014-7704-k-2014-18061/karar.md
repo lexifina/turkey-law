@@ -1,0 +1,11 @@
+11. Ceza Dairesi 2014/7704 E. , 2014/18061 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Mühür bozma
+HÜKÜM : TCK'nun 203/1, 62, 52/2, 52/4. maddeleri uyarınca 3.000 TL APC'na, hükmedilen cezanın birbirini takip eden aylarda 20 eşit taksitte tahsiline dair.
+
+Sanık hakkında mühür bozma ve elektrik hırsızlığı suçundan verilen 14.10.2010 tarihli hükmün sanık tarafından temyiz edildiği, ancak aynı ilamda elektrik hırsızlığı suçundan kurulan hükmün Yargıtay Cumhuriyet Başsavcılığının 25.07.2012 tarihli yazısı ile 6352 sayılı Yasanın geçici 2/1-2. maddeleri uyarınca yeniden değerlendirilmesi için iadesi üzerine mühür bozma suçundan yeniden hüküm kurulmadığı cihetle; sanığın 14.10.2010 tarihli ilk hükme yönelik yaptığı temyize hasren dosya incelenip gereği görüşüldü:
+Başbakanlık Özelleştirme İdaresi Başkanlığınca Dairemize gönderilen 12/11/2013 tarihli yazı içeriğine göre; ... Elektrik Dağıtım A.Ş.'nin hisseleri 31.08.2010 tarihinde özelleştirildiğinin anlaşılması karşısında, tebliğnamedeki bozma düşüncesine iştirak edilmemiştir.
+Yapılan duruşmaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma neticelerine uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre sanığın yerinde görülmeyen sair temyiz itirazlarının reddine; ancak:
+Ayrıntıları Yargıtay Ceza Genel Kurulu'nun 03.02.2009 gün ve 2008/250-13 sayılı kararında açıklandığı üzere, hükmün açıklanmasının geri bırakılmasına ilişkin 5271 sayılı CMK'nun 231/6-c. madde ve bendinde işaret olunan, zarar kavramının kanaat verici basit bir araştırma ile belirlenebilir, ölçülebilir maddi zararlara ilişkin olduğu, zarar koşulunun ancak zarar suçlarında dikkate alınması gereken bir unsur olduğu, mühür bozma suçunda somut bir zarardan söz edilemeyeceği dikkate alındığında; sanık hakkında yasanın aradığı objektif ve subjektif şartlar karar yerinde tartışılmadan yazılı şekilde "zarar gidermediğinden" sanık hakkında 5271 sayılı CMK.nun 231. maddesinde düzenlenen hükmün açıklanmasının geri bırakılmasına yer olmadığına hükmedilmesi,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, 31.10.2014 gününde oybirliğiyle karar verildi.
