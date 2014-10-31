@@ -1,0 +1,9 @@
+14. Ceza Dairesi 2013/1061 E. , 2014/11962 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Kişiyi hürriyetinden yoksun kılma, kasten yaralama
+HÜKÜM : Mahkûmiyet
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle dosya incelendi;
+Yargıtay Ceza Genel Kurulunun 07.11.2006 gün ve 2006/213-229 sayılı Kararında ayrıntısı açıklandığı üzere CMK.nın 34/2, 231/2 ve 232/6. maddeleri gereğince kararda başvurulacak kanun yolu, süresi, mercii ve başvuru şeklinin açıkça gösterilmesi gerektiği, aksi halde aynı Kanunun 40. maddesi uyarınca eski hale getirme nedenlerinin oluşacağı, ceza davalarında temyiz harcı alınmasına ilişkin kanuni düzenlemenin Anayasa Mahkemesince iptal edilmesi karşısında, temyiz yolunun “40,00 TL temyiz harcı yatırmak şartıyla” açık olduğu yazılması nedeniyle aynı Kanunun 40 ve devamı maddelerine göre temyiz süresinin geçirilmesinde sanığın kusurunun bulunmadığı ve eski hale getirme nedeninin oluştuğu, bu nedenle hükmün kesinleşmediği anlaşıldığından, sanığın 17.06.2010 tarihli dilekçesinin eski hale getirme yoluyla süresinde yapılmış temyiz başvurusu olarak kabulüne; sanık ... hakkında, kasten yaralama suçundan dolayı CMK.nın 231/5. maddesi uyarınca verilen hükmün açıklanmasının geri bırakılmasına dair kararın, 5271 sayılı CMK.nın 231/12. maddesine göre itirazı kâbil nitelikte olduğu, dolayısıyla merciince bu hususta karar verilmesi mümkün görüldüğünden, incelemenin tüm sanıkların kişiyi hürriyetin yoksun kılma ve sanıklar ... ve ...’nin kasten yaralama suçlarından kurulan hükümlere yönelik temyiz istemleriyle sınırlı olarak yapılmasına karar verildikten sonra gereği düşünüldü:
+Delillerle iddia ve savunma, duruşma göz önünde tutularak tahlil ve takdir edilmiş sübutu kabul olunan fiillerin unsurlarına uygun şekilde tavsif ve tatbikatı yapılmış bulunduğundan, sanıkların yerinde görülmeyen temyiz itirazlarının reddiyle hükümlerin ONANMASINA, 31.10.2014 tarihinde oybirliğiyle karar verildi.
