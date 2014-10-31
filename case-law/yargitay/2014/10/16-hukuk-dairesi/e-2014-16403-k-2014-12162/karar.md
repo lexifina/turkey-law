@@ -1,0 +1,9 @@
+16. Hukuk Dairesi 2014/16403 E. , 2014/12162 K.
+
+"İçtihat Metni"MAHKEMESİ : BİNGÖL 3. ASLİYE HUKUK MAHKEMESİ
+TARİHİ : 08/10/2013
+NUMARASI : 2013/431-2013/525
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Davacılar, .....Köyü çalışma alanında bulunan ve kadastro sırasında tespit harici bırakılan ancak 04.7.2013 tarihinde idari yoldan Hazine adına tescil edilen 1851 parsel sayılı taşınmaza yönelik imar-ihya ve kazandırıcı zamanaşımı zilyetliğine dayanarak tapu kaydının iptali ve adlarına tescili istemiyle dava açmışlardır. Mahkemece yapılan yargılama sonunda mahkemenin görevsizliğine karar verilmiş; hüküm, davacı M.. G.. ve arkadaşları tarafından temyiz edilmiştir.
+Mahkemece, davacıların davasının toplulaştırma işleminden önceki zilyetlik nedenine dayalı tapu iptal ve tescil talebine yönelik olduğu, idari yargıda toplulaştırma işleminin iptali sağlanmadan bu davanın açılmayacağı belirtilmek suretiyle davanın görev nedeniyle usulden reddine karar verilmiş ise de, varılan sonuç dosya kapsamına uygun düşmemektedir. Davacılar imar-ihya ve kazandırıcı zamanaşımı zilyetliğine dayanarak tapu iptal ve tescil istemiyle dava açmışlardır. Dava konusu 1851 parsel sayılı taşınmaza ait olan tapu kaydı toplulaştırma işlemi sonucu değil, kadastro sırasında tescil harici bırakılan taşınmazın idari yoldan tescili suretiyle oluşmuştur. Hal böyle olunca; işin esasına girilerek bir karar verilmesi gerekirken, hukuki nitelendirmede hataya düşülerek mahkemenin görevsizliğine karar verilmesi isabetsiz olup, davacı M.. G.. ve arkadaşlarının temyiz itirazları açıklanan nedenlerle yerinde görüldüğünden kabulü ile hükmün BOZULMASINA, peşin yatırılan temyiz karar harcının talep halinde temyiz edenlere iadesine, 31.10.2014 gününde oybirliği ile karar verildi.
