@@ -1,0 +1,10 @@
+16. Hukuk Dairesi 2014/13863 E. , 2014/12128 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kullanım kadastrosu sırasında ... Köyü çalışma alanında bulunan 2771 parsel sayılı 11776,79 metrekare yüzölçümündeki taşınmaz, kadastro tutanağının beyanlar hanesine, 6831 sayılı Yasa'nın 2/B maddesi uyarınca orman sınırları dışına çıkarıldığı ve 1965 tarihinden itibaren ...'in fiili kullanımında bulunduğu şerhi yazılarak tarla vasfıyla Hazine adına tespit edilmiştir. Davacı ..., taşınmazın bir bölümünün kendi fiili kullanımında olduğu iddiasına dayanarak dava açmıştır. Mahkemece yapılan yargılama sonunda davanın kabulüne, çekişmeli 2771 parsel sayılı taşınmazın "Tarla" niteliği ile "T.C.Maliye Hazinesi" adına tapuya tesciline; tutanağın beyanlar hanesinde bulunan "iş bu taşınmaz 1965 yılından beri 1944 Doğumlu ... Oğlu, ...'in kullanımındadır." şeklindeki beyanın kaldırılarak tapu kaydının beyanlar hanesine, "Bu taşınmaz 6831 sayılı Yasa'nın 2/B maddesi uyarınca orman sınırları dışına çıkarılmıştır. Taşınmazın 18.10.2012 havale tarihli fen bilirkişisi Ali Ekinci ve Mustafa Raşit Güley'in raporunda (A) harfi ve sarı renk ile gösterilen 6500,16 m2 yüzölçümündeki bölümü Mehmet oğlu, 1933 doğumlu [TCKN] T.C. Kimlik nolu davacı ...'ın kullanımındadır; taşınmazın (B) harfi ile mavi renk ile gösterilen 5276,63 m2 yüzölçümündeki bölümü 1965 yılından beri Hasan oğlu, 1944 doğumlu [TCKN] T.C. Kimlik nolu davalı ...'in fiili kullanımındadır” şerhinin yazılmasına karar verilmiş; hüküm, davalı Hazine vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına,
+31.10.2014 gününde oybirliği ile karar verildi.
