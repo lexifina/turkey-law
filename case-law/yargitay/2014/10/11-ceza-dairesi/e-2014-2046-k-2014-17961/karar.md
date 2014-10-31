@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2014/2046 E. , 2014/17961 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Mühür bozma
+HÜKÜM : TCK'nun 203/1, 43/2, 62/1, 52/1- 4. maddeleri uyarınca 5.740 TL adli para cezası, aylık olmak üzere 24 eşit taksitte tahsili,
+
+1- 2009-2012 yılları arasında sanığın işyeri için birden çok kez mühürleme ve mühür bozma tutanağı düzenlendiğinin anlaşıldığı olayda; incelemeye konu dosya ile birleşen dava dosyalarının iritibatlı olmadığı, ancak yapılan UYAP sorgulamasında dairemizin 24.03.2014 tarih, 2013/18985 E-2014/5530 K. sayılı, İstanbul 8. Asliye Ceza Mahkemesinin 2012/431 E- 2012/916 K. ve dairemizin 2014/3089 E. sayılı, İstanbul 12. Asliye Ceza Mahkemesinin 2011/527 E- 2013/341 K. sayılı, İstanbul 52. Asliye Ceza Mahkemesinin 2012/432 E. sayılı, İstanbul 14. Asliye Ceza Mahkemesinin 2012/1272 E. sayılı, İstanbul 21. Asliye Ceza Mahkemesinin 2014/157 E. sayılı dosyalarının kaydedilen suç tarihlerine göre inceleme konusu dosya ile birleşme ihtimalinin bulunduğu cihetle; her iddianameye kadar olan eylemlerin zincirleme biçimde işlenmiş bir mühür bozma suçunu, iddianameden sonraki eylemlerin ise ayrı suçu oluşturacağı gözetilerek sanık hakkında devam eden ve sonuçlanmış bu dava dosyaları getirtilip incelenerek, aynı yer ile ilgili olan dosyaların mümkünse birleştirilmesi değilse gerekli belgelerin onaylı örneklerinin dosya içerisine alınmasından sonra hukuki durumunun değerlendirilmesi gerekirken eksik soruşturma ile yazılı şekilde karar verilmesi,
+2- Kabul ve uygulamaya göre de; sanık hakkında belirlenen adli para cezasının 3.740 Lira yerine 5.740 Lira olarak belirlenerek fazla ceza tayini,
+Yasaya aykırı, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, 31.10.2014 gününde oybirliği ile karar verildi.
