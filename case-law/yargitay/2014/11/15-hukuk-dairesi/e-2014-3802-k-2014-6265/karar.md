@@ -1,0 +1,5 @@
+15. Hukuk Dairesi 2014/3802 E. , 2014/6265 K.
+
+"İçtihat Metni"Davacı ... Tekstil Tur. İnş. San. ve Tic. (... Otelcilik Tur. Teks. San. ve Tic. A.Ş.) ile davalılar 1-... Cam Paz.Ltd.Şti. 2-... Birleşen 2008/501 E. sayılı davada davacılar 1-... Cam Paz.Ltd.Şti. 2-... ile davacı ... Tekstil Tur. İnş. San. ve Tic. (... Otelcilik Tur. Teks. San. ve Tic.A.Ş.) arasındaki davadan dolayı ... 5. Asliye Ticaret Mahkemesince verilen 26.02.2013 gün ve 2012/90-2013/69 sayılı hükmü bozan Dairemizin 13.02.2014 gün ve 2013/3500-2014/924 sayılı ilamı aleyhinde taraf vekillerince karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçelerinin süresi içinde verildiği anlaşılmış olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+Yargıtay ilâmında belirtilen gerektirici nedenler karşısında tarafların HUMK’nın 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteklerinin REDDİNE ve HUMK’nın 442. maddesi hükmünce 226,00 TL para cezasının karar düzeltme isteyen davacıya, 226,00 TL para cezasının karar düzeltme isteyen davalıya yükletilmesine, 03.11.2014 gününde oybirliğiyle karar verildi.
