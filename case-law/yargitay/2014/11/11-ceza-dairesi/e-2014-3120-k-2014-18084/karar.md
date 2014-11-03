@@ -1,0 +1,13 @@
+11. Ceza Dairesi 2014/3120 E. , 2014/18084 K.
+
+"İçtihat Metni"Tebliğname No : 11 - 2013/271149
+MAHKEMESİ : Antalya 9. Asliye Ceza Mahkemesi
+TARİHİ : 13/03/2013
+NUMARASI : 2012/757 (E) ve 2013/147 (K)
+SUÇ : Mühür bozma
+
+Başbakanlık Özelleştirme İdaresi Başkanlığının Dairemize gönderdiği 12/11/2013 tarihli yazısından A.Elektrik Dağıtım A.Ş.nin suç tarihinden sonra 28.05.2013 tarihinde özelleştirildiğinin anlaşılması karşısında, tebliğnamedeki bozma düşüncesine iştirak edilmemiştir.
+Yapılan duruşmaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma neticelerine uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre sanığın yerinde görülmeyen sair temyiz itirazlarının reddine, ancak;
+1- Sanığın kiracı olarak ikamet ettiği evde bulunan elektrik sayacının teminatsız kullanım nedeniyle 04.03.2011 tarihinde mühürlenmesine rağmen 26.04.2011 tarihinde mührü bozarak elektrik kullanmaya devam ettiğinin iddia ve kabul edilmesi, yapılan UYAP araştırmasında sanığın bu davaya konu 14.06.2012 tarihli iddianame düzenlenmeden önce 24.12.2011, 02.01.2012, 07.04.2012 ve 09.06.2012 tarihlerinde işlediği mühür bozma suçundan Antalya 8. Asliye Ceza Mahkemesinin 2013/579 Esas sayılı dosyasında yargılamasının halen devam ettiği anlaşılmakla, zincirleme suç hükümlerinin uygulanıp uygulanmayacağının tespiti bakımından; yukarıda belirtilen dava dosyası getirtilip incelenerek, mümkün ise birleştirilmesi, değil ise incelenen dosyanın iddianame tarihleri ile iddianameye konu tutanak tarihleri tespit edilip, aynı suç işleme kararıyla işlenen mühür bozma eylemleri nedeniyle birden fazla açılan davalarda hukuki kesintiyi oluşturan iddianamelerin düzenlenme tarihi itibariyle kapsadığı eylemler belirlenerek teselsül hükümlerinin uygulanması gerekeceğinden, suç tarihleri de nazara alınarak zincirleme suç hükümlerinin uygulanıp uygulanmayacağının karar yerinde tartışılması ve sonucuna göre sanığın hukuki durumunun takdir ve tayini gerektiği gözetilmeden yargılamaya devamla yazılı şekilde karar verilmesi,
+2- 5237 sayılı TCK'nun 53/3. maddesi uyarınca, aynı maddenin 1. fıkrasının (c) bendinde yer alan kendi alt soyu üzerindeki hak yoksunluğunun şartla tahliye tarihine kadar, 1. fıkrada yazılı diğer hak yoksunluklarının ise hapis cezasının infazı tamamlanıncaya kadar uygulanabileceğinin gözetilmemesi,
+Yasaya aykırı, sanığın temyiz itirazları bu nedenle yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı, 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 03.11.2014 gününde oybirliğiyle karar verildi.
