@@ -1,0 +1,5 @@
+17. Hukuk Dairesi 2014/14472 E. , 2014/14910 K.
+
+"İçtihat Metni" Davacı ... ile davalılar ... ve ... arasındaki dava hakkında ... Asliye 2. Hukuk Mahkemesinden verilen 18/12/2012 gün ve 2012/659 E. ve 2012/708 K. sayılı hükmün Dairenin 25/03//2014 gün ve 2014/1279 Esas ve 2014/4298 Karar sayılı ilamı ile bozulmasına karar verilmişti. Süresi içinde davalılar vekillerince kararın düzeltilmesi istenilmekle, dosya incelendi, gereği düşünüldü:
+- K A R A R -
+Dosya içeriğine, Yargıtay ilamında benimsenen gerektirici sebeplere göre 6100 Sayılı HMK.nin geçici 3.maddesinin 2.fıkrası delaletiyle 1086 Sayılı HUMK.nin 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteğinin REDDİNE, aynı Yasanın 442. maddesi uyarınca 228,00 TL para cezasının davalı ...'dan alınarak Hazineye gelir kaydettirilmesine, aynı Yasanın 442. maddesi uyarınca 228,00 TL para cezasının davalı ...'den alınarak Hazineye gelir kaydettirilmesine ve aşağıda dökümü yazılı 52,40 TL tashihi karar peşin harcın karar düzeltme isteyen davalılara geri verilmesine 3.11.2014 tarihinde oybirliğiyle karar verildi.
