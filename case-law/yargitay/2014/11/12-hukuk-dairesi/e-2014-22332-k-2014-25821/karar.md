@@ -1,0 +1,11 @@
+12. Hukuk Dairesi 2014/22332 E. , 2014/25821 K.
+
+"İçtihat Metni"MAHKEMESİ : İstanbul 6. İcra Hukuk Mahkemesi
+TARİHİ : 28/03/2014
+NUMARASI : 2014/246-2014/316
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının onanmasını mutazammın 24.06.2014 tarih ve 2014/13781-18383 Karar sayılı daire ilamının müddeti içinde tashihen tetkiki borçlu tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Borçlunun ölümü üzerine, borçlu mirasçıları aleyhine 02.02.2012 tarihinde genel haciz yoluyla ilamsız icra takibine başlanmış, borçlu mirasçı Ş.. K.. tarafından mirasın reddedildiği belirtilerek şikayet yoluna başvurulmuş, mahkemece mirasın reddinin icra takibinden önce olduğu, bu sebeple 7 günlük itiraz süresi içerisinde ileri sürülmesi gerektiği, itiraz olarak ileri sürülmesi gereken hususun şikayet yoluyla ileri sürülemeyeceği belirtilerek istemin reddine karar verilmiş, temyiz başvurusu üzerine karar Dairemizin 24.06.2014 tarih, 2014/13781 E-18383 Karar sayılı ilamı ile onanmıştır.
+Hakkında icra takibi yapılan borçlular, mirası reddettiklerini bildirerek aleyhlerine yapılan takibin iptalini icra mahkemesinden isteyebilirler. Mirasçı sıfatı ile hakkında takip yapılan borçlunun bu başvurusu, İİK'nun 16.madde kapsamında şikayet olarak kabul edilmelidir. Bu konudaki şikayet ise taraf ehliyetine ilişkin olup kamu düzeni ile ilgili olduğundan, İİK'nun 16/2.maddesi uyarınca süreye de tabi değildir.
+Somut olayda, mahkemece işin esasına girilerek istemin incelenmesi ve sonucuna göre karar verilmesi gerekirken, istemin itiraz süresi içerisinde ileri sürülmediğinden bahisle reddine karar verilmesi isabetsizdir. Mahkeme kararının bu nedenle bozulması gerekirken onandığı anlaşılmakla borçlu vekilinin karar düzeltme isteminin kabulü ile Dairemizin onama kararının kaldırılmasına karar verilmesi gerekmiştir.
+SONUÇ : Borçlunun karar düzeltme isteminin kabulü ile Dairemizin 24.06.2014 tarihli, 2014/13781 E-18383 Karar sayılı onama ilamının kaldırılmasına, mahkeme kararının yukarıda yazılı nedenlerle İİK 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), 03/11/2014 gününde oybirliğiyle karar verildi.
