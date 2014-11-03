@@ -1,0 +1,11 @@
+1. Ceza Dairesi 2014/3187 E. , 2014/4827 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Kasten öldürmeye teşebbüs, tehdit
+HÜKÜM : ...'ın tehdit suçundan; Beraatine.
+... hakkında;
+TCK'nun 81/1, 35/2, 29, 53/1,2,3, 54.maddeleri uyarınca; 9 yıl hapis cezası ile cezalandırılmasına.
+
+TÜRK MİLLETİ ADINA
+
+Toplanan deliller, karar yerinde incelenip, sanık ...'in kasten öldürmeye teşebbüs suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suç niteliği tayin, tahrike ve takdire ilişen cezayı azaltıcı sebeplerin nitelik ve derecesi takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, sanık ... hakkında tehdit suçundan elde edilen delillerin hükümlülüğe yeter nitelik ve derecede bulunmadığı gerekçeleri gösterilerek mahkemece kabul ve takdir kılınmış, incelenen dosyaya göre verilen hükümlerde düzeltme nedeni dışında isabetsizlik görülmemiş olduğundan katılan sanık ... müdafıinin yasal savunmaya, suç vasfına lehe hükümlerin uygulanması gerektiğine, sanık ... yönünden sübuta yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle, T.C. Anayasası’nın 90.maddesi son fıkrası ve Avrupa İnsan Hakları Sözleşmesinin 6/3-c maddesi uyarınca, 5271 sayılı CMK’nun 150, 234 ve 239. maddeleri ile 5320 sayılı Kanunun 13.maddesine dayanılarak hazırlanan Ceza Muhakemesi Kanunu Gereğince Müdafii ve Vekillerin Görevlendirilmeleri ile Yapılacak Ödemelerin Usul ve Esaslarına İlişkin Yönetmeliğin 8.maddesi gereğince, sanık için baro tarafından görevlendirilen zorunlu müdafii ücretlerinin sanıktan alınmasına hükmedilemeyeceği, bu ücretlerin Adalet Bakanlığı bütçesinde bu amaçla ayrılan ödenekten karşılanacağı gözetilmeksizin, yazılı şekilde zorunlu müdafii ücretinin sanıktan tahsiline karar verilmesi yasaya aykırı ise de, bu husus yeniden yargılamayı gerektirmediğinden, hüküm fıkrasındaki yargılama giderleri ile ilgili bölümdeki sanığa soruşturma ve kovuşturma aşamasında atanan zorunlu müdafii ücretinden ibaret 732 TL lik kısmın çıkarılmasına, yargılama gideri toplamının “7,00 TL” olarak değiştirilmesine karar verilmek suretiyle CMUK.nun 322. maddesinin verdiği yetkiye dayanılarak DÜZELTİLEN, hükümlerin tebliğnamedeki düşünce gibi ONANMASINA, 03/11/2014 günü oybirliği ile karar verildi.
