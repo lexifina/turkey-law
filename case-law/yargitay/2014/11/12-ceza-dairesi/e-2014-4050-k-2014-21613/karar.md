@@ -1,0 +1,12 @@
+12. Ceza Dairesi 2014/4050 E. , 2014/21613 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Dava : Koruma tedbirleri nedeniyle tazminat
+Hüküm : Davanın kısmen kabulü ile 840,02 TL maddi ve ceza dava dosyasına ilişkin 1.200 TL vekalet ücreti ile 2.000 TL manevi tazminatın davalı Hazineden alınarak davacıya verilmesi
+Temyiz edenler : Davalı vekili ve davacı vekili
+
+Davacının tazminat talebinin kısmen kabulüne ilişkin hüküm, davalı vekili ve davacı vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+''26/11/2012'' olan dava tarihinin gerekçeli karar başlığına ''21/12/2012'' olarak yazılmış olması, mahallinde düzeltilmesi mümkün yazım yanlışlığı olarak kabul edilmiştir.
+Yapılan incelemeye, toplanıp karar yerinde gösterilen delillere, incelenen dosya kapsamına göre, davacı vekilinin tüm, davalı vekilinin sair temyiz itirazlarının reddine, ancak;
+29/05/1957 tarih ve 4-16 sayılı Yargıtay İçtihadı Birleştirme Kararında da belirtildiği üzere, vekalet ücreti, yargılama giderleri kapsamında olup, bu hakkın asıl davadan bağımsız olarak dava konusu yapılamayacağı ancak ait olduğu davada hüküm altına alınması gereken ve ilgili davada temyizen incelenebilecek haklardan olduğundan, ceza davasında ödenmeyen vekalet ücretinin, maddi tazminat kapsamında ayrıca dava konusu edilemeyeceğinin belirtilmiş olması karşısında, tazminat talebinin dayanağı olan ceza dava dosyasında, beraatine hükmedilen davacının kendisini vekil ile temsil ettirmiş olması nedeniyle, ''1.200'' TL vekalet ücretinin maddi tazminat kapsamında hüküm altına alınması suretiyle, davacı yararına fazla maddi tazminata hükmedilmesi,
+İsabetsiz olup, hükmün bu nedenle 5320 sayılı Kanunun 8/1. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince BOZULMASINA; ancak, yeniden yargılamayı gerektirmeyen bu hususta aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden; hüküm fıkrasının birinci bendinden ceza dava dosyasına ilişkin vekalet ücretine dair ''1.200 TL Adana 1. Asliye Ceza Mahkemesinde takip edilen dava için verilmesi gerekirken mahkemece verilmeyen avukatlık ücreti olmak üzere toplam 2040.02 TL maddi ve'' ibareleri ile hükmün 3. bendinin hüküm fıkrasından tamamen çıkartılması, davacı lehine hükmolunan maddi tazminat miktarının ''840,02'' TL'ye indirilmesi suretiyle, sair yönleri usul ve kanuna uygun olan hükmün isteme uygun olarak DÜZELTİLEREK ONANMASINA, 03.11.2014 tarihinde oybirliğiyle karar verildi.
