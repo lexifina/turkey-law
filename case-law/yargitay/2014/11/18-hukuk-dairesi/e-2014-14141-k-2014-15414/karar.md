@@ -1,0 +1,17 @@
+18. Hukuk Dairesi 2014/14141 E. , 2014/15414 K.
+
+"İçtihat Metni"MAHKEMESİ : Kayseri 2. Asliye Hukuk Mahkemesi
+TARİHİ : 17/05/2013
+NUMARASI : 2012/383-2013/205
+
+Dava dilekçesinde, kamulaştırmasız el atma nedenine dayalı olarak taşınmaz bedelinin faiz ve masraflarla birlikte davalı taraftan tahsili istenilmiştir. Mahkemece davanın davalı S.. M.. yönünden husumetten reddine, diğer davalılar yönünden kabulüne karar verilmiş, hüküm davalı Kayseri Büyükşehir Belediye Başkanlığı vekili tarafından temyiz edilmiştir.
+
+Y A R G I T A Y K A R A R I
+
+Temyiz isteminin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+Dosyadaki yazılara, kararın dayandığı kanıtlarla yasal gerektirici nedenlere ve özellikle kanıtların takdirinde bir isabetsizlik görülmemesine göre sair temyiz itirazları yerinde değildir.
+Ancak;
+1-Dosyadaki bilgi ve belgeler ile raporların incelenmesinden; fen bilirkişisinin 06.02.2013 havale tarihli krokili raporundan, dava konusu taşınmazın A1, A2, B,C, harfleriyle gösterilen toplam 1271,48 m²'lik kısmına asfalt ve stabilize yol yapılarak fiilen el atıldığı anlaşıldığına göre, P harfiyle gösterilen kısmına ise fiili el atma bulunmayıp, idare tarafından 1/1000 ölçekli imar uygulama planına göre kamu hizmetinin kısıtlanmasının söz konusu olduğu ve buranın imar planında park olarak ayrıldığından, davalılardan Kayseri Büyükşehir Belediye Başkanlığı’nın fiilen el attığı kısımla proje bütünlüğünden de söz edilemeyeceğinden, davacının mülkiyet hakkına getirilen kısıtlamanın dava konusu taşınmazın genel ve düzenleyici bir işlem olan imar planıyla kamu hizmetine özgülenmesinden ve bu planda öngörülen kamulaştırma işlemlerinin zamanında yapılmamasından kaynaklandığının kabulü ile idari işlem ve eylemden doğan zarara ilişkin davanın Uyuşmazlık Mahkemesi kararı ve 11.06.2013 tarihinde yürürlüğe giren 6487 sayılı Yasa ile 2942 sayılı Kamulaştırma Kanunu'nun değiştirilen Geçici 6. maddesinin 10. fıkrasında "Uygulama imar planlarında umumi hizmetlere ve resmi kurumlara ayrılmak suretiyle veya ilgili kanunların uygulamasıyla tasarrufu kısıtlanan taşınmazlar hakkında, 03.05.1985 tarihli ve 3194 sayılı İmar Kanunu'nda öngörülen idari başvuru ve işlemler tamamlandıktan sonra idari yargıda dava açılabilir. Bu madde hükümleri karara bağlanmamış veya kararı kesinleşmemiş tüm davalara uygulanır." hükmü uyarınca idari yargıda açılması gerektiğinden 6100 sayılı Hukuk Muhakemeleri Kanununun 114/1-b ve 115/2. maddeleri uyarınca krokide P harfiyle gösterilen kısmına yönelik davanın tefriki ile usulden reddine karar verilmesi gerektiğinin düşünülmemesi,
+2-01.06.2013 tarihinde yürürlüğe giren 6487 sayılı Yasa ile 2942 sayılı Kamulaştırma Kanununun değiştirilen Geçici 6. maddesinin 7 ve 13. fıkralarında getirilen “Bu madde kapsamında açılan davalarda mahkeme ve icra harçları ile her türlü vekalet ücretleri bedel tespiti davalarında öngörülen şekilde maktu olarak belirlenir.” ve “…bu fıkra kapsamında kalan taşınmazlar hakkında açılan ve kesinleşmeyen davalarda da uygulanır.” düzenlemeleri karşısında davacı lehine maktu vekalet ücreti yerine nispi vekalet ücreti takdir edilmesi ve maktu harç yerine nisbi harç alınmasına hükmedilmesi,
+Doğru görülmemiştir.
+Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA, temyiz peşin harcının istek halinde temyiz edene iadesine, 03.11.2014 gününde oybirliğiyle karar verildi.
