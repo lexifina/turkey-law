@@ -1,0 +1,5 @@
+15. Hukuk Dairesi 2014/3826 E. , 2014/6266 K.
+
+"İçtihat Metni"Davacı ... Sondaj ve Jeolojik Araştırma Merkezi ile davalı ... İnş. Taah. ve Tic. Ltd. Şti. ve birleşen 2011/455 Esas sayılı davada davacı ... İnş. Taah. ve Tic. Ltd. Şti. ile davalı ... Sondaj ve Jeolojik Araştırma Merkezi arasındaki davadan dolayı ... 13. Asliye Ticaret Mahkemesince verilen 06.03.2013 gün ve 2011/380-2013/80 sayılı hükmü onayan Dairemizin 09.04.2014 gün ve 2013/3393-2014/2462 sayılı ilamı aleyhinde davalı-birleşen dosya davacısı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilâmında benimsenen gerektirici sebeplere göre HUMK’nın 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteğinin REDDİNE ve HUMK’nın 442. maddesi hükmünce 226,00 TL para cezasının karar düzeltme isteyen davalı-birleşen dosya davacısına yükletilmesine, 03.11.2014 gününde oybirliğiyle karar verildi.
