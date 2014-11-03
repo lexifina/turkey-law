@@ -1,0 +1,21 @@
+(Kapatılan) 18. Hukuk Dairesi 2014/6389 E. , 2014/15337 K.
+
+"İçtihat Metni"
+Davacı ... Genel Müdürlüğü ile davalılar ... vd. aralarındaki kamulaştırma bedelinin tespiti ve taşınmaz malın idare adına tescili davasına dair...Asliye Hukuk Mahkemesinden verilen 28.12.2012 günlü ve 2010/407-2012/1526 sayılı hükmün düzeltilerek onanması hakkında Dairece verilen 18.11.2013 günlü ve 2013/9781-15656 sayılı ilama karşı davalılar vekili tarafından karar düzeltme isteminde bulunulmuştur.
+Bu isteğin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+Davalılar vekilinin karar düzeltme istemi üzerine dosya ve eklerinin yeniden incelenmesi sonucunda, mahkeme kararının sadece kamulaştırma bedelinin davalılara hisseleri oranında ödenmesine karar verilmemiş olmasının yanlışlığı nedeniyle düzeltildiği, aşağıda açıklanan nedenle (kamulaştırma bedelinin tespiti için açılan davanın dört ay içinde sonuçlandırılmaması halinde, tespit edilen bedele bu sürenin bitiminden itibaren faiz uygulanması yönünde getirilen yasal düzenlemeye göre) de düzeltme yapılması gerektiği anlaşılmakla davalılar vekilinin karar düzeltme isteminin bu nedenle kabulüne; Dairemizin 18.11.2013 gün ve 2013/9781 Esas 2013/15656 Karar sayılı düzelterek onama kararının kaldırılmasına karar verilip dosyadaki tüm bilgi ve belgelerin incelenmesi sonucunda;
+Dosyadaki yazılara, kararın dayandığı kanıtlarla yasal gerektirici nedenlere ve özellikle kanıtların takdirinde bir isabetsizlik görülmemesine göre sair temyiz itirazları yerinde değildir.
+Ancak;
+1-Dava konusu taşınmazın tespit edilen kamulaştırma bedelinin davalılara hisseleri oranında ödenmesine karar verilmesi gerektiğinin düşünülmemesi,
+2-Anayasa Mahkemesi 1. Bölümünün 19.12.2013 tarih ve 2013/817 sayılı kararında, kamulaştırma bedelinin tespiti için açılan davada uzun süren bir yargılama sonunda, dava tarihi itibarıyla belirlenen bedele hükmedilmesinin Anayasa'nın 35. maddesinde güvence altına alınan mülkiyet hakkının ihlal edildiği kabul edilerek mal sahibine tazminat ödenmesi gerektiği belirtilmiştir.
+Yasa koyucu da, bu hak ihlalini dikkate alarak, 6459 sayılı Kanunun 6. maddesiyle 2942 sayılı Kanunun 10. maddesine eklenen fıkrada (yürürlük tarihi 30.04.2013) kamulaştırma bedelinin tescili için açılan davanın dört ay içinde sonuçlandırılmaması halinde, tespit edilen bedele bu sürenin bitiminden itibaren faiz uygulanmasına ilişkin düzenleme getirmiştir.
+Her ne kadar, getirilen bu faiz hükmü maddi hukuka ilişkin olup, aynı yasanın 29. maddesi gereğince yayımı tarihinden sonra açılacak davalara uygulanması gerekir ise de; 30.04.2013 tarihinden sonra açılacak davalar için yapılan bu düzenleme ile Anayasa Mahkemesi'nin makul süreyi aşan yargılamanın hak ihlali
+./..
+
+2014/6389-15337 -2-
+
+oluşturduğuna ilişkin kararı birlikte değerlendirildiğinde, 30.04.2013 tarihinden önce açılmış ve henüz kesinleşmemiş kamulaştırma bedelinin tespiti ve tescili davalarında öngörülen dört aylık yargılama süresinin makul süre kabul edilerek, hakkaniyet gereğince taşınmaz malikinin zararının giderilmesi amacıyla dava tarihinden itibaren dört aylık sürenin bittiği tarihten karar tarihine kadar (27. madde gereğince acele el koyma dosyasında tespit edilip ödenen bedelin hükmedilen kamulaştırma bedelinden mahsubuyla kalan miktar için) faiz uygulanması gerektiğinin dikkate alınmaması,
+Doğru değil ise de, bu hususların düzeltilmesi yeniden yargılama yapılmasını gerektirmediğinden, gerekçeli kararın hüküm fıkrasının (1) numaralı bendinin ikinci paragrafının sonunda yer alan "davalılara ödenmesine" ibaresinin metinden çıkartılarak yerine "davalılara hisseleri oranında ödenmesine" ibaresinin eklenmesi ve yine gerekçeli kararın hüküm fıkrasının (1) numaralı bendinin altıncı satırında yer alan "112.827,51 TL'nin" ibaresinden sonra gelmek üzere "06.09.2010 tarihinden karar tarihi olan 28.12.2012 tarihine kadar işleyecek yasal faizi ile birlikte" ibaresinin eklenmesi suretiyle, 6100 sayılı HMK.ya 6217 sayılı Kanunla eklenen Geçici 3. madde gözetilerek HUMK.nun 438. maddesi uyarınca hükmün düzeltilmesine ve düzeltilmiş bu şekli ile ONANMASINA, karar düzeltme harcı ile temyiz onama harcının istek halinde düzeltme isteyene iadesine, 03.11.2014 gününde oybirliğiyle karar verildi.
