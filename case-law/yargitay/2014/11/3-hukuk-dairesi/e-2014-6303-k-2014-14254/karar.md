@@ -1,0 +1,11 @@
+3. Hukuk Dairesi 2014/6303 E. , 2014/14254 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+Taraflar arasında görülen alacak davasının yapılan muhakemesi sonunda mahalli mahkemece verilen hüküm bir kısım davalılar vekili tarafından temyiz edilmiştir.
+Y A R G I T A Y K A R A R I
+Tebligat Kanununun 35. maddesi ile Tebligat Kanununun Uygulanmasına Dair Yönetmeliğin 57. maddesine göre; Kendisine veya adresine kanunun gösterdiği usullere göre tebliğ yapılmış olan kimse, adresini değiştirirse, yenisini hemen tebliği yaptırmış olan kaza merciine bildirmeye mecburdur. Bu takdirde bundan sonraki tebliğler bildirilen yeni adrese yapılır. Adresini değiştiren kimse yenisini bildirmediği ve adres kayıt sisteminde yerleşim yeri adresi de tespit edilemediği takdirde, tebliğ olunacak evrakın bir nüshası eski adrese ait binanın kapısına asılır ve asılma tarihi tebliğ tarihi sayılır.
+Somut olayda ise; ilamın tebliği için davalılar ..., ..., ..., ..., ... ve ...'a çıkartılan tebligatlar, adreslerinden ayrıldıkları ve yeni adreslerinin tesbit edilemediği belirtilerek bila tebliğ iade edilmiş, bunun üzerine davalıların adres kayıt sisteminde yerleşim yerinin bulunup bulunmadığı araştırılmadan, eski adreslerine Tebligat Kanununun 35. maddesi gereğince tebligat yapılmıştır.
+Bundan ayrı, ilamın tebliği için davalılar ..., ..., ... ve ...'a çıkartılan tebligatlar, ölü oldukları belirtilerek bila tebliğ iade edilmiş, ancak davalıların ölü olup olmadıkları ve yasal mirasçılarının bulunup bulunmadığı tespit edilmeden, davalılara Tebligat Kanununun 35. maddesi gereğince tebligat yapılmıştır.
+Bu nedenle,
+1- Davalılar ..., ..., ..., ..., ... ve ...'ın adres kayıt sisteminde yerleşim yerinin bulunup bulunmadığı araştırılarak, yeni adresinin tesbit edilmesi halinde ilamın usulünce tebliğ edilerek temyiz süresinin beklenilmesi,
+2- Ölü oldukları bildirilen davalılar ..., ..., ... ve ...'ın ölü olup olmadıklarının tespit edilmesi, ölü olduğu belirlenen davalılara ait veraset ilamlarının temin edilmesi ve yasal mirasçılarına ilamın usulünce tebliğ edilerek temyiz süresinin beklenilmesi ve ondan sonra gönderilmesi için dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 03.11.2014 gününde oybirliğiyle karar verildi.
