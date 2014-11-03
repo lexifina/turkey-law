@@ -1,0 +1,9 @@
+1. Ceza Dairesi 2014/1935 E. , 2014/4830 K.
+
+"İçtihat Metni"MAHKEMESİ :Çocuk Ağır Ceza Mahkemesi
+SUÇ : Kasten yaralama
+HÜKÜM : 5237 sayılı TCK.nun 86/1, 86/3-e, 87/1-d, 29, 31/3, 62, 51. maddeleri uyarınca 2 yıl 6 ay hapis cezası ile cezalandırılmasına, cezanın ertelenmesine.
+
+TÜRK MİLLETİ ADINA
+Toplanan deliller karar yerinde incelenip, sanık ...'ın mağdur ...'u kasten yaralama suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suç niteliği tayin, takdire ve tahrike ilişen cezayı azaltıcı sebeplerin niteliği ve derecesi takdir kılınmış, savunmaları inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre verilen hükümde düzeltme sebebi dışında bir isabetsizlik görülmemiş olduğundan, sanık müdafiinin sübuta yönelen ve yerinde görülmeyen temyiz itirazlarının reddine; ancak, uygulama sırasında 5237 sayılı TCK’nun 61. maddesindeki sıraya uyulmayarak yaş küçüklüğüne ilişkin indirimin haksız tahrike ilişkin indirimden önce uygulanması ve sonuç cezanın hesap hatası sonucu 1 yıl 18 ay yerine, 2 yıl 6 ay hapis cezasına hükmedilmesi suretiyle sanık hakkında fazla ceza tayini yasaya aykırı ise de, bu husus yeniden yargılamayı gerektirmediğinden, CMUK.nun 322. maddesinin verdiği yetkiye dayanılarak,
+Temel cezanın TCK'nın 86/1. maddesi uyarınca 2 yıl hapis cezası olarak tayin edilip, 86/3-e maddesi gereğince bu miktardan 1/2 oranında artırım yapılarak 3 yıl, 87/1-d maddesi gereğince bir kat artırım yapılarak 6 yıl, haksız tahrik nedeniyle 1/4 indirim yapılarak 4 yıl 6 ay, yaş küçüklüğü nedeniyle 31/3 maddesi gereğince 1/3 oranında indirim yapılarak 2 yıl 12 ay, 62. maddesi gereğince 1/6 oranında indirim yapılarak sonuç cezanın "1 yıl 18 ay hapis cezasına" indirilmesi suretiyle DÜZELTİLEN hükmün tebliğnamedeki düşünce gibi ONANMASINA, 03/11/2014 gününde oybirliği ile karar verildi.
