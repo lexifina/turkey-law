@@ -1,0 +1,12 @@
+12. Ceza Dairesi 2014/4921 E. , 2014/21637 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suçlar : Sanık ... hakkında: Özel hayatın gizliliğini ihlal
+Sanık ... hakkında: Suç eşyasının satın alınması veya kabul edilmesi
+Sanık ... hakkında: Güveni kötüye kullanma
+Hükümler : Beraat
+
+Özel hayatın gizliliğini ihlal suçundan sanık ...'nun, suç eşyasının satın alınması veya kabul edilmesi suçundan sanık ...'ın ve güveni kötüye kullanma suçundan sanık ...'un beraatlerine ilişkin hükümler, katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Temyiz dilekçesinin içeriğine göre, katılan vekili tarafından, sanık ...'nun özel hayatın gizliliğini ihlal suçundan beraatine ilişkin hükümle birlikte sanık ...'ın suç eşyasının satın alınması veya kabul edilmesi ve sanık ...'un güveni kötüye kullanma suçlarından beraatlerine ilişkin hükümlerin de temyiz edildiği belirlenerek yapılan incelemede:
+Sanık ...'nun özel hayatın gizliliğini ihlal suçundan dolayı TCK'nın 134/1, 134/2, sanık ...'ın suç eşyasının satın alınması veya kabul edilmesi suçundan dolayı TCK'nın 165/1 ve sanık ...'un güveni kötüye kullanma suçundan dolayı TCK'nın 155/1. maddeleri gereğince cezalandırılmalarının talep edildiği 05.04.2012 tarihli iddianamede; bilgisayar tamir işiyle uğraşan sanık ...'ın, tamir etmesi için kendisine bırakılan bilgisayarı, sahibine iade etmeyip, sahibi dışında bir başka kişiye verdiğinin iddia edilmiş olması karşısında, iddianamedeki anlatımın içeriğinden sanık ... hakkında TCK'nın 155/2. maddesinde tanımlanan güveni kötüye kullanma suçundan dava açıldığı anlaşılmakla,
+Katılan vekili tarafından temyiz incelemesine konu edilen eylemlere ilişkin iddianamedeki sevk ve anlatıma, 2797 sayılı Yargıtay Kanununun 6110 sayılı Kanunun 8. maddesi ile değişik 14. maddesindeki; “Ceza dairelerinde: a) Daireler arasındaki işbölümünün belirlenmesinde dava açılan belgedeki nitelendirme esas alınır. Açıklama ile sevk maddelerinin uyumsuz olduğu durumlarda, açıklamaya itibar edilir. b) Çeşitli suçlara ait davalarda, suçların en ağırını incelemeye yetkili olan daire görevlidir.” hükmüne göre, Yargıtay Kanununun 14. maddesi uyarınca hazırlanan 24.01.2014 gün ve 2014/1 sayılı Yargıtay Büyük Genel Kurul kararı gereğince temyize konu hükümlerin incelenmesi Yargıtay 15. Ceza Dairesine ait bulunduğundan, Dairemizin GÖREVSİZLİĞİNE, dosyanın ilgili Daireye GÖNDERİLMESİNE, 03.11.2014 tarihinde oybirliğiyle karar verildi.
