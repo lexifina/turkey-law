@@ -1,0 +1,7 @@
+15. Hukuk Dairesi 2013/6952 E. , 2014/6223 K.
+
+"İçtihat Metni"Davacı ... Elektronik Yangın Sist. Müh. İth. İhr. San. ve Tic. Ltd. Şti. ile davalı .... arasındaki davadan dolayı ... 15. Asliye Ticaret Mahkemesince verilen 10.10.2013 tarih ve 2013/84-93 sayılı hüküm taraf vekillerince temyiz edilmiş davacı vekili tarafından duruşma istenmiş olmakla duruşma için tayin edilen günde davacı vekili Avukat ... ile davalı vekili Avukat ... geldi. Hazır bulunan taraflar avukatları dinlendikten sonra vaktin darlığından ötürü işin incelenerek karara bağlanması başka güne bırakılmıştı. Bu kere dosyadaki kağıtlar okunduktan sonra işin gereği konuşulup düşünüldü:
+- K A R A R -
+Mahalli mahkemesince verilen hükmün temyizen incelenmesi taraf vekillerince temyiz edildiğinden bahisle dosya, temyiz incelemesi yapılmak üzere Dairemize gönderilmişse de;
+Davalı iş sahibi .... vekilince sunulan katılma yoluyla temyiz dilekçesinin davacı yüklenici ... Elektronik Yangın Sistemleri Mühendislik İthalat İhracat Sanayi ve Ticaret Ltd. Şti.'ne tebliğine ilişkin tebliğ mazbatası dosya içerisinde bulunmadığından, tebliğ edilmişse tebliğ mazbatasının; tebliğ edilmemişse, tebliğ edilip tebliğ mazbatası ve sunulacak olursa katılma yoluyla temyiz dilekçesine karşı cevap dilekçesinin dosyasına eklendikten sonra dosyanın temyiz incelemesi yapılmak üzere Dairemize gönderilmesi amacıyla mahalline geri çevrilmesine karar verilmesi gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle dosyanın mahalline GERİ ÇEVRİLMESİNE, 03.11.2014 gününde oybirliğiyle karar verildi.
