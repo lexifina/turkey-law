@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2014/5764 E. , 2014/21683 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Dava : 466 sayılı Kanun gereğince tazminat
+Hüküm : Davanın reddi
+
+Davacıların tazminat talebinin reddine ilişkin hüküm, davacılar vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Tazminat davasının dayanağını oluşturan Eyüp 1. Asliye Ceza Mahkemesinin 05.03.2007 tarih, 2003/737 Esas, 2007/283 Karar sayılı davacılar (sanıklar) hakkındaki mahkumiyet hükmünün temyizi üzerine, Yargıtay 7. Ceza Dairesinin 13.09.2012 tarih, 2008/4814 Esas, 2012/22897 Karar sayılı ilamı ile sanıklar (davacılar) hakkındaki kamu davasının zamanaşımı nedeniyle düşürülmesine karar verilmiş olmasının yanında haksız el koyma işleminin gerçekleştiği, tarihte yürürlükte bulunan 466 sayılı Kanun Dışı Yakalanan veya Tutuklanan Kimselere Tazminat Verilmesi Hakkında Kanunun 1. maddesinin 6. fıkrasında hangi hallerde tazminat istenebileceğinin tahdidi şekilde sıralandığı ve anılan Kanunun 1. maddesi kapsamında haksız el koyma nedeniyle tazminat isteme konusunda düzenleme bulunmadığı, 466 sayılı Kanunun 1. maddesi hükmü nedeniyle haksız el koyma nedeniyle tazminat istenemeyeceği gerekçesi yerine elkoyma işleminin yapıldığı tarihte yürürlükte olmayan 5271 sayılı CMK'nın 144/1-c maddesi gereğince değerlendirme yapılarak davanın reddine karar verilmiş olması gerekçesi itibariyle yanlış, sonucu itibariyle doğru kabul edilmiş, davanın tümüyle reddedilmiş olması karşısında davalı hazine lehine her davacı aleyhine ayrı maktu vekalet ücretine hükmedilmesi gerekirken bir kez maktu vekalet ücretine hükmedilmesi temyiz edenin sıfatına göre bozma nedeni yapılmamıştır.
+Yapılan incelemeye, toplanan ve karar yerinde açıklanan delillere, mahkemenin kovuşturma sonucunda oluşan inanç ve takdirine, gösterilen gerekçeye ve uygulamaya göre davacılar vekilinin temyiz itirazlarının reddiyle hükmün, isteme uygun olarak, ONANMASINA, 03.11.2014 tarihinde oy birliğiyle karar verildi.
