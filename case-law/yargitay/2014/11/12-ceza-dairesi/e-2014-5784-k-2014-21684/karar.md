@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2014/5784 E. , 2014/21684 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Dava : Koruma tedbirleri nedeniyle tazminat
+Hüküm : 363,75 TL maddi, 900 TL manevi tazminatın davalıdan alınarak davacıya verilmesine
+
+Davacı vekilinin 10.02.2011 tarihli dilekçesi ile müvekkilinin bir suç soruşturması nedeniyle tutuklandığını, yapılan yargılama sonunda üzerine atılı suçtan beraatine hükmedildiğini belirterek CMK’nın 141. ve devamı maddeleri gereğince maddi ve manevi tazminat istemine ilişkin açılan davanın kısmen kabulüne ilişkin hüküm, davalı vekili ve davacı vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Davacının tazminat talebinin kısmen kabulüne dair hükmün davacı vekili tarafından süresinde temyiz edildiği ve davacı vekilinin taleplerinin reddedilen kısmı nazara alındığında davalı Hazine vekilinin buna bağlı olarak hükmü temyiz etme hakkının bulunduğu ve bu kapsamda hükmün davalı Hazine vekili yönünden de temyizi kabil olduğu belirlenerek yapılan incelemede;
+Tazminat davasının dayanağını oluşturan Adana 6. Ağır Ceza Mahkemesinin 2008/104 Esas – 2010/61 Karar sayılı ceza dava dosyasının incelenmesinde; sanığın (davacının) uyuşturucu veya uyarıcı madde ticareti yapma veya sağlama ve suç işlemek amacıyla kurulan örgüte üye olma suçlarından tutuklu kaldığı ve yargılama sonunda 23.02.2010 tarihinde beraatine hükmedildiği, kararın 28.04.2010 tarihinde kesinleştiği, tazminat davasının 10.02.2011 tarihinde, CMK’nın 142/1. maddesinde öngörülen süre içinde yetkili ve görevli mahkemeye açıldığı, kanunda öngörülen yasal şartların oluştuğu anlaşılmakla,
+Yapılan incelemeye, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre davacı vekilinin bir nedene dayanmayan temyiz itirazları ile davalı vekilinin tazminat miktarına ve vekalet ücretine ilişkin temyiz itirazlarının reddiyle hükmün, isteme uygun olarak ONANMASINA, 03.11.2014 tarihinde oybirliğiyle karar verildi.
