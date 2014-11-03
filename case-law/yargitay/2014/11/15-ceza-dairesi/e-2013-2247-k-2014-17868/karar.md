@@ -1,0 +1,10 @@
+15. Ceza Dairesi 2013/2247 E. , 2014/17868 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hizmet nedeniyle güveni kötüye kullanma, görevi kötüye kullanma
+HÜKÜM : Beraat
+
+Dosya incelenerek gereği düşünüldü;
+Güveni kötüye kullanma suçunun oluşabilmesi için; failin bir malın zilyedi olması, malın iade edilmek veya belirli bir şekilde kullanmak üzere faile rızayla tevdi ve teslim edilmesi, failin kendisine verilen malı, veriliş gayesinin dışında, zilyedi olduğu malda malikmiş gibi satması, rehnetmesi, tüketmesi, değiştirmesi veya bozması ve benzeri şekillerde tasarrufta bulunması ya da devir olgusunu inkâr etmesi şeklinde, kendisine veya başkasına yarar sağlaması gerekmektedir.
+Belediye fen işleri müdürü olan sanık ...’ün, kendi denetim ve sorumluluğu altında bulunan açık yüzme havuzunda herhangi bir denetleme yapmayarak işçi olarak çalışan sanık ...’nın havuza gelen vatandaşlardan makbuzsuz para almasına sebebiyet verdiği, bu şekilde sanıklardan ...’in güveni kötüye kullanma; ...’in ise görevi kötüye kullanma suçunu işlediklerinin iddia edildiği olayda; sanıkların aşamalardaki tüm savunmalarında üzerlerine atılı suçlamaları kabul etmemeleri, fen işleri müdürlüğünün para tahsilâtı görevinin bulunmaması, aynı şekilde işçi olan ...’in de para tahsil etme yetkisine sahip olmaması yanı sıra sanığın Bilecik Gençlik ve Spor Kulübü derneği üyesi olarak topladığı bağışları dernek kasasına makbuz karşılığında yatırması, yine sürekliliği bulunmayan yüzme havuzunun kurumlar vergisine tabi olmaması nedeniyle toplanan paraların havuzun bakım ve onarımı için kullanılmasında bir sakıncanın bulunmaması hususları birlikte değerlendirildiğinde, yüzme havuzunun işletilmesinde usul ve yasaya uygun faaliyetlerin yürütülmesi nedeniyle, sanıklar hakkında yasal unsurları oluşmayan atılı suçlardan verilen beraat kararlarında bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, katılanlar vekillerinin temyiz itirazlarının reddiyle hükümlerin ONANMASINA, 03.11.2014 tarihinde oybirliğiyle karar verildi.
