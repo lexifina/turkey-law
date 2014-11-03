@@ -1,0 +1,5 @@
+15. Hukuk Dairesi 2014/3830 E. , 2014/6267 K.
+
+"İçtihat Metni"Davacı ... mirasçıları 1-Y... 2-... ile davalı ..., birleşen 2011/18 Esas sayılı davada davacı ... mirasçıları 1-... 2-... ile davalı ... İletişim Sis. Saatçilik İnş. Taah. ... San. ve Tic. Ltd.Şti. arasındaki davadan dolayı ... 4. Asliye Ticaret Mahkemesince verilen 17.04.2011 gün ve 2010/364-2012/184 sayılı hükmü onayan Dairemizin 13.01.2014 gün ve 2013/124-2014/226 sayılı ilamı aleyhinde davacı ... mirasçıları vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+Yargıtay ilâmında belirtilen gerektirici nedenler karşısında HUMK’nın 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteğinin REDDİNE ve HUMK’nın 442. maddesi hükmünce 226,00 TL para cezasının karar düzeltme isteyen davacı ... mirasçılarına yükletilmesine, 03.11.2014 gününde oybirliğiyle karar verildi.
