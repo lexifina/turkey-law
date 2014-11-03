@@ -1,0 +1,11 @@
+11. Hukuk Dairesi 2014/9710 E. , 2014/16589 K.
+
+"İçtihat Metni"MAHKEMESİ :TİCARET MAHKEMESİ
+
+Taraflar arasında görülen davada.... Asliye Ticaret Mahkemesi’nce bozmaya uyularak verilen 03/04/2014 tarih ve 2013/197-2014/111 sayılı kararın Yargıtayca incelenmesi davacı vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, müvekkilinin...'dan .... taşınmak üzere .... isimli gemiye yüklenen buğday yükünün alıcısı olduğunu, müvekkilinin yükünün taşınması için gemiyi .... isimli başka bir firmanın kiraladığını, navlun ücretinin Transgrain tarafından gemi ilgililerine peşin olarak ödendiğini, tahliye limanına giden geminin aleyhine uygulanan seferden men kararları nedeni ile İstanbul Boğazı'nda durdurulduğunu, yükün bozulma ihtimaline karşı İstanbul 1. Denizcilik İhtisas Mahkemesi'ne müracaat ederek yükün başka bir gemiye aktarılması için tedbir kararı alındığını, müvekkilinin uğramış olduğu zararların TTK'nın 1235/7. maddesi uyarınca kanuni rehin hakkı verdiğini ileri sürerek, müvekkilinin ... gemisinde yüklü 24.999.120 m/t dökme öğütmelik buğday yükünün alıcısı olduğunun tespitine karar verilmesini talep ve dava etmiştir.
+Davalı davaya cevap vermemiştir.
+Mahkemece, iddia, savunma ve uyulan bozma ilamına göre, dosyanın 05/12/2013 tarihinde işlemden kaldırıldığı ve HMK'nın 150/4-5. maddeleri gereğince taraflarca usulüne uygun olarak 3 aylık yasal süre içerisinde yenilenmediği gerekçesiyle HMK'nın 150/5 maddesi gereğince davanın açılmamış sayılmasına karar verilmiştir.
+Kararı davacı vekili temyiz etmiştir.
+Dosyadaki yazılara, mahkemece uyulan bozma kararı gereğince hüküm verilmiş olmasına ve delillerin takdirinde bir isabetsizlik bulunmamasına göre, davacı vekilinin bütün temyiz itirazları yerinde değildir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacı vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, temyiz harcı peşin alındığından başkaca harç alınmasına mahal olmadığına, 03/11/2014 tarihinde oybirliğiyle karar verildi.
