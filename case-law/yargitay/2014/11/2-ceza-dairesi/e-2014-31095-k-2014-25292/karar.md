@@ -1,0 +1,10 @@
+2. Ceza Dairesi 2014/31095 E. , 2014/25292 K.
+
+"İçtihat Metni" Görevli memura hakaret ve tehdit suçlarından sanık ... hakkında ...Asliye Ceza Mahkemesinin 23.11.2007 tarih ve 2006/91 E, 2007/554 sayılı kararının, sanık müdafii tarafından temyizi üzerine, dairemizce yapılan temyiz incelemesi sonunda; 04.03.2013 gün, 2011/25590 E, 2013/4166 K. sayılı ilam ile sanık hakkında görevli memura hakaret ve tehdit suçlarından kurulan hükmün onanmasına karar verilip, Yargıtay Cumhuriyet Başsavcılığının, sanık hakkındaki onama hükmünün kaldırılarak, hükmün düzeltilerek onanmasına yönelik 30.09.2014 gün, 2014/277034 sayılı itirazı üzerine, dosya dairemize gönderilmekle, Ceza Muhakemesi Kanunu'nun 308. maddesinin, 6352 sayılı Yasa'nın 99. maddesi ile eklenen 3. fıkrası uyarınca yapılan incelemede;
+GEREĞİ DÜŞÜNÜLDÜ;
+Sanık ... hakkında görevli memura hakaret ve tehdit suçlarından kurulan hükmün onanmasına ilişkin dairemiz ilamının kaldırılarak, hükmün düzeltilerek onanması yönündeki Yargıtay Cumhuriyet Başsavcılığı itirazının KABULÜNE,
+Dairemizin 04.03.2013 gün, 2011/25590 E, 2013/4166 K. sayılı onama ilamının KALDIRILMASINA karar verilerek yapılan incelemede;
+Dosya incelenerek gereği düşünüldü;
+Dosya içeriğine göre diğer temyiz itirazları yerinde görülmemiştir. Ancak;
+Sanık ... hakkında mükerrirlik uygulamasına esas alınan...Asliye Ceza Mahkemesinin 04.11.2003 gün, 2003/345-1512 sayılı ilamının aynı dosyadaki diğer sanık ...’a ait olduğu ve bu nedenle de sanık ... hakkında mükerrirlik uygulamasının yapılamayacağının gözetilmemesi,
+Bozmayı gerektirmiş sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 1412 sayılı CYUY'nın 321. maddesi gereğince BOZULMASINA, ancak bu aykırılığın aynı Yasa'nın 322. maddesine göre düzeltilmesi mümkün olduğundan, hüküm fıkrasından 5237 sayılı TCK'nın 58. maddesinin uygulanmasına ilişkin bölüm çıkartılmasına karar verilmek suretiyle diğer yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 03/11/2014 gününde oybirliğiyle karar verildi.
