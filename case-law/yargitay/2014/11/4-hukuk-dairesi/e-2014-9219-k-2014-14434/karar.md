@@ -1,0 +1,12 @@
+4. Hukuk Dairesi 2014/9219 E. , 2014/14434 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... tarafından, davalı ... aleyhine .../01/2014 gününde verilen dilekçe ile tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; mahkemenin görevsizliğine dair verilen .../04/2014 günlü kararın Yargıtay’ca incelenmesi davacı tarafından istenilmekle dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+...-Dava, haksız eylem nedeniyle uğranılan maddi zararın ödetilmesi istemine ilişkindir. Mahkemece, Yargıtay ilgili Hukuk Dairesinin görevli olduğundan bahisle görevsizlik kararı verilmiş; hüküm, davacı tarafından temyiz edilmiştir.
+Davacının temyiz harç ve masraflarını karşılayamayacak derecede yoksul olmadığı anlaşıldığından, temyiz dilekçesiyle bulunmuş olduğu adli yardım isteminin, 6100 sayılı HMK'nun 336/.... maddesi gereğince reddine karar verilerek temyiz incelemesine geçilmiştir.
+...-İlk bentte açıklanan nedenle, davacının temyiz harç ve masraflarıyla ilgili adli yardım talebi reddedildiğine göre;
+Hukuk Usulü Muhakemeleri Kanunu’nun değişik 434. Maddesinin üçüncü fıkrası hükmüne göre temyiz dilekçesi verilirken gerekli harç ve giderlerin tamamı ödenir. Bunların eksik ödenmiş olduğu sonradan anlaşılırsa, kararı veren hakim veya mahkeme başkanı tarafından verilecek yedi günlük kesin süre içinde tamamlanması aksi halde temyizden vazgeçilmiş sayılacağı hususu temyiz edene yazılı olarak bildirilir. Verilen kesin süre içinde harç ve giderler tamamlanmadığı takdirde mahkeme kararının temyiz edilmemiş sayılmasına karar verilir. 25/01/1985 günlü, Esas: 1984/... ve Karar: 1985/... sayılı Yargıtay İçtihadı Birleştirme Kararına göre, harca tabi olmasına rağmen mahkeme kalemince harç hesap edilip ilgilisinden istenilmeden ve dolayısıyla harç alınmadan temyiz defterine kaydedilen temyiz dilekçeleri hakkında da sözü edilen fıkrada öngörülen eksik harç ödenmesi halinde yapılacak işlemle ilgili kuralın kıyasen uygulanması ve bu durumda dilekçenin temyiz defterine kaydedildiği tarihte temyizin yapılmış sayılması gerekir.
+SONUÇ: Davacının temyiz harç ve masraflarıyla ilgili Adli Yardım talebinin ilk bentte açıklanan nedenle reddine; dosyanın (...) nolu bentte gösterilen nedenle ve bildirilen şekilde işlem yapılmak üzere GERİ ÇEVRİLMESİNE ve bu işlem yapıldıktan sonra davacı tarafın temyiz isteminin incelenmesine 30/.../2014 gününde oybirliğiyle karar verildi.
