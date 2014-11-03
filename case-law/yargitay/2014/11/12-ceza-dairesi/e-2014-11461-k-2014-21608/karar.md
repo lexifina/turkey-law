@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2014/11461 E. , 2014/21608 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Dava : Koruma tedbirleri nedeniyle tazminat
+Hüküm : Davanın kısmen kabulü ile 16.507,93 TL maddi, 25.000 TL manevi tazminatın davalı Hazineden alınarak davacıya verilmesi
+
+Davacının tazminat talebinin kısmen kabulüne ilişkin hüküm, davalı vekili ve davacı vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Yapılan incelemeye, toplanıp karar yerinde gösterilen delillere, incelenen dosya kapsamına göre, davacı vekili ve davalı vekilinin sair temyiz itirazlarının reddine, ancak;
+1-5271 sayılı Ceza Muhakmesi Kanunu'nun 63/1 ve devamı maddelerinde bilirkişinin atanması ve görevleri kapsamında, çözümü uzmanlığı ve özel veya teknik bilgiyi gerektirmeyen, davacının tutuklu kaldığı sürenin, mahkeme heyeti tarafından belirlenmesi gerektiği gözetilmeden, maddi tazminat miktarının tayin ve tespitine esas alınan bilirkişi raporunda, davacı lehine hükmedilecek maddi tazminatın, davacının gözaltına alındığı 15.01.2009 tarihi ile tahliye olduğu 10.05.2011 tarihleri arasında tutuklu kalınan 845 gün yerine, 862 gün üzerinden hesaplandığının dikkate alınmaması suretiyle, davacı yararına fazla maddi tazminata hükmedilmesi,
+2-Kendisini vekil ile temsil ettiren davacı lehine, hükmedilen maddi ve manevi tazminat miktarlarının toplamı üzerinden yürürlükte bulunan Avukatlık Asgari Ücret Tarifesinin üçüncü kısmında yer verilen oranlar üzerinden, nispi vekalet ücretine hükmedilmesi gerektiği gözetilmeden, karar tarihindeki maktu vekalet ücretine hükmedilmesi,
+İsabetsiz olup, hükmün bu nedenlerle 5320 sayılı Kanunun 8/1. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince BOZULMASINA; ancak, yeniden yargılamayı gerektirmeyen bu hususlarda aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden; hüküm fıkrasının birinci bendindeki davacı lehine hükmolunan maddi tazminat miktarının ''16.152,22'' TL'ye indirilmesi ve hükmün vekalet ücretine ilişkin üçüncü bendinde yer alan ''2.640'' ibaresi hüküm fıkrasından çıkartılarak yerine, "4.776,74 TL nispi'' ibaresinin yazılması suretiyle, sair yönleri usul ve kanuna uygun olan hükmün DÜZELTİLEREK ONANMASINA, 03.11.2014 tarihinde oybirliğiyle karar verildi.
