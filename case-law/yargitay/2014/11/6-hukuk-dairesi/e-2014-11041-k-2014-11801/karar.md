@@ -1,0 +1,8 @@
+(Kapatılan) 6. Hukuk Dairesi 2014/11041 E. , 2014/11801 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+DAVA TÜRÜ : Tahliye
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı tahliye davasına dair karar, davalı tarafından süresi içinde temyiz edilmiş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Dava temerrüt nedeniyle tahliye ve alacak istemine ilişkindir.Mahkemece davanın kabulüne karar verilmiş, hüküm davalı vekili tarafından temyiz edilmiştir.
+Dosya kapsamına toplanan delilere hükmün dayadığı gerekçelere ve temerrüt olgusu gerçekleştiğine göre davalı vekilinin hükmün esasına ilişkin temyiz itirazları yerinde değildir. Ancak; Avukatlık Kanununun 164.maddesine göre “avukatlık ücreti, avukatın hukuki yardımının karşılığı olan meblağı ve değeri ifade eder” vekalet ücreti davada kendisini vekil ile temsil ettiren taraf yararına hükmedilir.Somut olayda davacı kendisini vekil ile temsil ettirmediğinden davacı lehine vekalet ücretine hükmedilmemesi gerekirken davacı lehine vekalet ücretin hükmedilmesi doğru değilse de bu yanlışlığın düzeltilmesi için hükmün bozularak yeniden yargılama yapılmasında usul ekonomisi açısından yarar görülmediğinden hükmün 3.maddesinde yazılı “Davacı vekili için takdir edilen 2.206 TL vekalet ücretinin davalıdan alınarak davacıya verilmesine” ibaresinin çıkarılarak hükmün 6100 Sayılı HMK.ya 6217 Sayılı Kanunla eklenen geçici 3.madde hükmü gözetilerek HUMK.nın 438/7. maddesi gereğince değiştirilerek ve düzeltilerek ONANMASINA ve aşağıda yazılı temyiz giderinin temyiz edenden alınmasına 03.11.2014 tarihinde oybirliğiyle karar verildi.
