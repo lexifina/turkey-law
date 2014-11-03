@@ -1,0 +1,13 @@
+12. Ceza Dairesi 2014/347 E. , 2014/21665 K.
+
+"İçtihat Metni"Tebliğname no : 12 - 2013/66548
+Mahkemesi : Konya 3. Ağır Ceza Mahkemesi
+Tarihi : 21/11/2012
+Numarası : 2011/401 - 2012/458
+Suç : Taksirle öldürme
+
+Taksirle öldürme suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii ve katılanlar tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, incelenen dosya kapsamına göre; sanık müdafinin, sanığın kusurunun bulunmadığına ve eksik incelemeye, katılanların ise sair temyiz itirazlarının reddine, ancak;
+1- Taksirli suçlar açısından temel cezanın belirlenmesinde TCK'nın 61/1 ve 22/4. madde ve fıkralarında yer alan ölçütlerden olan failin kusuru, meydana gelen zararın ağırlığı, suçun işleniş biçimi ile suçun işlendiği yer ve zaman nazara alınmak suretiyle TCK'nın 3/1. maddesi uyarınca işlenen fiilin ağırlığıyla orantılı olacak şekilde maddede öngörülen cezanın alt ve üst sınırlar arasında hakkaniyete uygun bir cezaya hükmolunması gerekirken, Bir kişinin ölümüne, üç kişinin kemik kırığı ve hayati tehlike geçirecek şekilde, bir kişinin ise kemik kırığı oluşacak şekilde yaralanmasına tali kusurlu olarak neden olan sanık hakkında zararın ağırlığı nazara alınarak temel cezanın asgari hadden daha fazla uzaklaşılarak belirlenmesi gerektiğinin gözetilmemesi,
+2- 5237 sayılı TCK'nın 50. maddesinin sanık hakkında uygulanıp uygulanmamasına karar verilirken, sanığın kişiliği, sosyal ve ekonomik durumu, suçun işlenmesindeki özellikler nazara alınarak, dosyaya yansıyan bilgi ve kanıtlar isabetle değerlendirilip, denetime olanak verecek ve somut gerekçeler de gösterilmek suretiyle takdir hakkının kullanılmasının gerektiği, aynı Kanunun 50/4. maddesi gereğince bilinçli taksir hali dışında, taksirli suçlardan dolayı hükmolunan hapis cezası uzun süreli de olsa diğer koşulların varlığı hâlinde adlî para cezasına çevrilebileceği gözetilmeksizin, meydana gelen olayda tali kusurlu olan, adli sicil kaydı bulunmayan, ikrarı nazara alınarak takdiri indirim nedeniyle cezasından indirim yapılan ve olay sonrası yaralılara müdahale eden sanık hakkında, "suçun işlenmesindeki özellikler, sanığın kişiliği ve sair halleri ” şeklindeki dosya kapsamına uygun düşmeyen, soyut ve yasal olmayan gerekçelerle hükmolunan hapis cezasının adli para cezasına çevrilmemesine karar verilmesi,
+Kanuna aykırı olup, sanık müdafiinin ve katılanların temyiz itirazları bu itibarla yerinde görüldüğünden hükmün bu sebeblerden dolayı 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince isteme aykırı olarak BOZULMASINA, 03/11/2014 tarihinde oybirliğiyle karar verildi.
