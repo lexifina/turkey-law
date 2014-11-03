@@ -1,0 +1,10 @@
+17. Hukuk Dairesi 2013/12201 E. , 2014/14922 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+.
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı mahkemenin görevsizliği nedeniyle davanın reddine dair verilen hükmün süresi içinde davacılar vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+-K A R A R-
+Davacılar vekili, müvekkillerinin desteği ... ’nin sevk ve idaresindeki aracın, davalı idarenin bakım ve onarımından sorumlu olduğu yolda işaretleme yapılmadan kum yığınıyla kapatılmasından dolayı meydana gelen 18/11/2012 tarihli kazada yaşamını yitirdiğini, davalı kurumun olayda kusurlu olduğunu ileri sürerek, fazlaya ilişkin hakları saklı kalmak kaydı ile şimdilik 15.000,00 TL destekten yoksun kalma tazminatının, toplam 120.000,00 TL manevi tazminatın kaza tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan tahsilini talep ve dava etmiştir.
+Davalı vekili, davanın reddine karar verilmesini talep etmiştir.
+Mahkemece, idare aleyhine açılan hizmet kusurundan kaynaklanan davaların idari yargı yerinde ikame edilmesi gerektiği gerekçesiyle görevsizlik nedeniyle davanın reddine karar verilmiş; hüküm, davacılar vekili tarafından temyiz edilmiştir.
+Dosya içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde, dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına ve özellikle, idarenin görevinde olan kamu hizmetini yürüttüğü esnada kişilere verdiği zararın ödetilmesine yönelik bulunan uyuşmazlık konusu davanın, olayda kamu hizmetinin usulüne ve hukuka uygun olarak yürütülüp yürütülmediğinin, hizmet kusuru veya idarenin sorumluluğunu gerektiren bir husus olup olmadığının belirlenmesinin idare hukuku kuralları esas alınarak 2577 sayılı İYUK 2/1-b maddesinde sayılan tam yargı davasında çözülmesinde idari yargı yerlerinin görevli bulunmasına göre, davacılar vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddiyle usul ve yasaya uygun bulunan hükmün ONANMASINA ve adli yardım talepli olduğu için davacılardan harç alınmasına yer olmadığına 3.11.2014 gününde oybirliğiyle karar verildi.
