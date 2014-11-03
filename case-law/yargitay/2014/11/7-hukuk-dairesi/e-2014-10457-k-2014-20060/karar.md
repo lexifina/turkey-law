@@ -1,0 +1,20 @@
+7. Hukuk Dairesi 2014/10457 E. , 2014/20060 K.
+
+"İçtihat Metni"Mahkemesi : Espiye Asliye Hukuk Mahkemesi
+(İş Mahkemesi Sıfatıyla)
+Tarihi : 20/03/2014
+Numarası : 2012/265-2014/74
+
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davalı vekili tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+1-Dosyadaki yazılara, hükmün Dairemizce de benimsenmiş bulunan yasal ve hukuksal gerekçeleriyle dayandığı maddi delillere ve özellikle bu delillerin takdirinde bir isabetsizlik görülmemesine göre davalının aşağıdaki bendin kapsamı dışında kalan temyiz itirazlarının reddine,
+2-Davacı vekili, davacının 15.07.2008-03.08.2012 tarihleri arasında çalıştığını, iş sözleşmesinin kaza yapması nedeniyle haksız feshedildiğini iddia ederek kıdem ve ihbar tazminatı ile fazla çalışma, ulusal bayram genel tatil, yıllık izin ve asgari geçim indirimi alacaklarının tahsilini talep etmiştir.
+Davalı davacının ağır kusuru ile kazaya sebebiyet verdiğini, kendisinin ve araçtakilerin yaralanmasına sebebiyet verdiğini, sözleşmeyi haklı feshettiklerini savunarak davanın reddine karar verilmesini istemiştir.
+Mahkemece davacının fesih nedeni olan trafik kazasında kasten ve savsama ile hareket etmediği, yağış sebebiyle yolda biriken suyun kazanın meydana gelmesinde rol oynadığı, davacının da araç içerisinde bulunması dikkate alınarak İş Kanununun 25/ı bendindeki şartların oluşmadığı kanaatiyle davanın kısmen kabulüne karar verilmiştir.
+İş sözleşmesinin, işçinin kendi isteği ile veya işini savsaması sonucu işin güvenliğini tehlikeye düşürmesi nedeniyle ve haklı olarak işverence feshedilip feshedilmediği noktasında taraflar arasında uyuşmazlık bulunmaktadır.
+
+4857 sayılı İş Kanununun 25'inci maddesinin (II) numaralı bendinin (ı) alt bendinde, işçinin isteği ile ya da işini ihmal etmesi sonucu işyerindeki işin güvenliğini tehlikeye düşürmesi hali işverenin haklı fesih nedenleri arasında gösterilmiştir.
+İş güvenliği hükümleri, işçi sağlığı ve güvenliğini korumaya yönelik titizlikle uyulması gereken kurallardır. Bu konuda işverenin alması gereken tedbirlerin yanında işçinin de yükümlülükleri vardır. İşçinin kasıtlı bir davranışı ya da görevini savsaması sonucu işin güvenliği yönünden bir tehlike meydana gelmesi durumunda, işveren açısından derhal “haklı nedenle fesih hakkı” ortaya çıkar.
+İşçinin bu konuda uyarılması veya hatırlatmada bulunulmasına gerek olmadığı gibi, belli bir zararın oluşması da gerekmez. Aynı bentte belirtilen işçinin otuz günlük ücretinin tutarıyla karşılanamayacak bir zarar vermesi, işin güvenliğini tehlikeye düşürmekten bağımsız bir fesih nedenidir.
+Güvenlik hizmeti veren bekçinin uyuması veya görev yerini terk etmesi, yanıcı ve patlayıcı maddelerin bulunduğu yerde yasaklanmış olmasına rağmen sigara içilmesi, basınçla veya yüksek ısıyla çalışabilir bir cihazın kontrolü ile görevlendirilen işçinin görevini savsaması gibi durumlar, işin güvenliğini tehlikeye düşüren davranışlara örnek olarak verilebilir.
+Somut olayda, davacı şirket aracı ile misafirleri getirirken yağmurlu havada biriken suya hızlı girmesi nedeniyle tek taraflı kaza yapmak suretiyle şirket aracını devirmiş ve araç içindekiler de yaralanmıştır. Mahkeme davacının trafik kazasında kasten ve savsama ile hareket etmediği, yağış sebebiyle yolda biriken suyun kazanın meydana gelmesinde rol oynadığı, davacının da araç içerisinde bulunması dikkate alınarak İş Kanununun 25/ı bendindeki şartların oluşmadığı kanaatiyle kıdem ve ihbar tazminatını kabul etmiş ise de, davacının kaza yapan aracın içinde bulunması kendisine atfedilecek kusur açısından bir zorunluluk olup, hava ve yol durumuna uygun hızlarda araç kullanmayarak tek taraflı kaza yaparak aracı da devirmek suretiyle işin güvenliğini tehlikeye attığı ve iş sözleşmesinin haklı olarak feshedildiği dikkate alınmaksızın kıdem ve ihbar tazminatının kabulü hatalı olup bozma nedenidir.
+SONUÇ: Temyiz olunan kararın, yukarıda yazılı nedenle BOZULMASINA, peşin alınan temyiz harcının istek halinde davalıya iadesine, 03.11.2014 gününde oybirliğiyle karar verildi.
