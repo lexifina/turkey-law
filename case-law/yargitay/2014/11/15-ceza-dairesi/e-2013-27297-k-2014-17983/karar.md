@@ -1,0 +1,11 @@
+15. Ceza Dairesi 2013/27297 E. , 2014/17983 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Kamu malına zarar verme, hakaret, hayasızca hareketlerde bulunma
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+Mala zarar verme suçu başkasının mülkiyetinde bulunan taşınır veya taşınmaz malın kısmen veya tamamen yıkılması, tahrip edilmesi, yok edilmesi, bozulması kullanılamaz hâle getirilmesi veya kirletilmesiyle oluşur. Bu bakımdan,söz konusu suç,seçimlik hareketli bir suçtur. Yıkma,yalnızca taşınmazlar için söz konusudur. Taşınmazın önceki kullanış biçimine uygun olarak bir daha kullanılamaz duruma getirilmesini ifade eder. Yok etme, suça konu şeyin maddî varlığını ortadan kaldırmaktır. Bozma,suça konu şeyin, amacına uygun olarak kullanılması olanağını ortadan kaldırmaktır. Kirletme, başkasının binasının duvarına yazı yazmak, resim yapmak, afiş ve ilân yapıştırmak şeklinde gerçekleştirilmektedir.
+Sanığın, hakkında başka bir suçtan işlem yapıldığı sırada nezarethaneye girmeye itiraz ettiği, görevli polis memurları müştekilere sinkaflı hakaretlerde bulunduğu, şahsın uyarıldığı bunun üzerine kendisine zarar vererek kafasını elini kolunu sağa sola vurduğu, sanığın daha sonradan kelepçe takılarak nezarethaneye atıldığı, nezarethaneye atıldığı esnada, sanık aynı şekilde görevli polis memurları müştekilere hakarette bulunurken pantolununu ve kilotunu çıkartarak cinsel organını güvenlik kameralarına gösterdiği, devamında da ayakları ile nezarethanenin kapısını tekmeleyerek kapı kilidine zarar verdiği, sanığın bu şekilde üzerine atılı suçları işlediğinin iddia edildiği olayda, sanık, katılan ve tanık beyanları ilen tüm dosya kapsamına göre atılı suçların sanık tarafından işlendiği anlaşılmakla hakkında verilen mahkumiyet kararlarında bir isabetsizlik görülmemiştir.
+5237 sayılı TCK'nın 53.maddesi uyarınca sanığın belli hakları kullanmaktan yoksun bırakılmasının, kasten işlenen suçtan dolayı, hapis cezası ile cezalandırılmanın kanuni sonucu olması nedeniyle, bu hususun infaz aşamasında gözetilmesi mümkün olması karşısında bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın temyiz itirazlarının reddiyle hükümlerin ONANMASINA, 04.11.2014 tarihinde oybirliğiyle karar verildi.
