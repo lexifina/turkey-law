@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2014/5263 E. , 2014/21720 K.
+
+"İçtihat Metni"Mahkemesi :Ağır ceza Mahkemesi
+Dava : Koruma tedbirleri nedeniyle tazminat
+Hüküm : 1.825,90 TL maddi ve 3.000 TL manevi tazminatın davalıdan alınarak davacıya verilmesi
+
+Davacı vekilinin 16.04.2013 tarihli dilekçesi ile müvekkili davacının bir suç soruşturması nedeniyle tutuklu kaldığını, yapılan yargılama sonunda üzerine atılı suçtan beraatine hükmedildiğini belirterek CMK’nın 141. ve devamı maddeleri gereğince maddi ve manevi tazminat istemine ilişkin açılan davanın mahkemece kısmen kabulüne ilişkin hüküm, davalı vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Tazminat davasının dayanağı olan Mersin 9. Asliye Ceza Mahkemesinin, 2009/900 Esas - 2013/92 Karar sayılı ceza dava dosyasının incelenmesinde; sanığın (davacının) tefecilik ve kişiyi hürriyetinden yoksun bırakma suçlarından, 03.09.2009 – 07.12.2009 tarihleri arasında tutuklu kaldığı, yapılan yargılama sonunda beraatine hükmedildiği, hükmün temyiz edilmeksizin 22.02.2013 tarihinde kesinleştiği, tazminat davasının 16.04.2013 tarihinde, CMK’nın 142/1. maddesinde öngörülen süre içinde yetkili ve görevli mahkemeye açıldığı, kanunda öngörülen yasal şartların oluştuğu anlaşılmış; davacı tarafından tutuklama tarihinden itibaren faiz talep edilmesi karşısında kabul edilen maddi ve manevi tazminat miktarına tahliye tarihinden itibaren yasal faize hükmedilmesi; temyiz edenin sıfatına göre bozma nedeni yapılmamıştır,
+Yapılan incelemeye, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, davalı vekilinin temyiz itirazlarının reddiyle, eleştirilen husus dışında sair yönleri usul ve kanuna uygun bulunan hükmün isteme uygun olarak ONANMASINA, 04.11.2014 tarihinde oy birliğiyle karar verildi.
