@@ -1,0 +1,10 @@
+17. Hukuk Dairesi 2013/10403 E. , 2014/15011 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tasarrufun iptali davasının yapılan yargılaması sonunda verilen hükmün duruşmalı olarak temyizen tetkiki davalı ... vekilince istenmiş olmakla duruşma için tayin edilen 4.11.2014 Salı günü davacı vekili Av. ... ile davalı ... vekili Av. ... geldiler. Diğer davalılar tarafından gelen olmadı. Temyiz dilekçesinin süresi içinde verildiği anlaşıldıktan ve hazır bulunan taraf vekilleri dinlendikten sonra dosya incelendi, gereği düşünüldü:
+-K A R A R-
+Davacı vekili, davalı ...'in müvekkiline olan borcu nedeniyle hakkında yaptıkları icra takibi sırasında borcuna yetecek haczi kabil malının bulunmadığını, ancak alacaklılardan mal kaçırmak amacı ile kendisine ait ve temyize konu edilen 4984 ada 4 sayılı parsel üzerindeki 25 nolu bağımsız bölümü davalı ...'e sattığını, onunda diğer davalı ...'ya sattığını, öne sürerek yapılan tasarrufların iptalini talep etmiş, yargılama sırasında taşınmazı ...'den satın alıp diğer davalı ...'ya sattığı anlaşılan ... davaya dahil edilmiştir.
+Davalı ... cevap vermemiş, diğer davalılar davanın reddini savunmuşlardır.
+Mahkemece dava konusu taşınmaza... 2. İcra müdürlüğünün 2011/4955-takip sayılı dosyasında kesinleşen takip miktarı ile sınırlı olmak üzere davacı yana müracaat hakkı tanınmasına karar verilmiş; hüküm, davalı ... vekili tarafından temyiz edilmiştir.
+Dosya içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp değerlendirilmesinde usul ve yasaya aykıırı bir yön bulunmamasına, dosya kapsamından davalı ...'un borçlunun mali durumu ile alacaklıları ızrar kastını bilen veya bilmesi gereken kişilerden olduğunun anlaşılmasına ve kararda yazılı diğer gerekçelere göre davalı ... vekilinin temyiz itirazlarının reddi ile usul ve yasaya uygun hükmün ONANMASINA ve 1.100,00 TL vekalet ücretinin davalı ...'dan alınarak duruşmada vekille temsil olunan davacıya verilmesine, aşağıda dökümü yazılı 3.140,17 TL kalan onama harcının temyiz eden davalı ...'dan alınmasına 4.11.2014 gününde oybirliğiyle karar verildi.
