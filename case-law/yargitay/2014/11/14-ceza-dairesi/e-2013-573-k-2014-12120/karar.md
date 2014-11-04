@@ -1,0 +1,11 @@
+14. Ceza Dairesi 2013/573 E. , 2014/12120 K.
+
+"İçtihat Metni"Tebliğname No : 14 - 2012/155530
+MAHKEMESİ : Ankara 3. Ağır Ceza Mahkemesi
+TARİHİ : 09.03.2012
+NUMARASI : 2009/414 Esas, 2012/111 Karar
+SUÇ : Kişiyi hürriyetinden yoksun kılma, hakaret, tehdit, yaralama
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Sanık Murat'ın aralarında yapılan ticaret sonucu katılana 9000 TL bedelli senet ve bir miktar para verdiği, senet bedelini ödediği ancak senedi geri almadığı, aralarındaki ticari ilişkinin sonlanması neticesinde sanık ile katılanın dosyada ifadeleri mevcut tanıklar huzurunda hesaplaşarak katılanın sanığa 15.000 TL tutarında borcu kaldığı konusunda uzlaştıkları, katılanın bunun üzerine sanığa 30.08.2008 vade tarihli 15.000 TL bedelli senet ile sanığın kendisine ödemiş olduğu 9000 TL'lik senede karşılık olduğu şerhinin düşüldüğü 29.05.2008 tarihli 9000 TL'lik senedi verdiği, 15.000 TL'lik senedin üzerinde yazılı telefon numarasından ve adresten katılana ulaşamayan sanığın yaptığı araştırma sonucu tespit ettiği katılanın evinin önüne olay tarihi olan 02.06.2008 günü arkadaşları olan diğer sanıklar ile birlikte gittiği, cep telefonu numarasını apartman görevlisinden öğrendiği, katılanı telefon ile arayıp kimliğini gizleyerek yanlarına çağırdığı ve gelmesi üzerine silah kullanmaksızın darp ederek yanında bulunan diğer sanıklarla birlikte sanıklardan Nazım'ın Abidinpaşa Semtinde bulunan evine götürdükleri, sanıkların burada zorla tuttukları katılandan borcunu ödemesini isteyerek kayden tanık Ayten'e ait olup malikinin katılan olduğu... plakalı aracın devrinin sanık Murat'a verilmesi konusunda anlaştıkları, katılanı notere götürdükleri ve aracın devrinin sanık Murat'a verilmesini sağladıktan sonra katılanı bıraktıkları olayda, sanıkların eylemlerinin bütün halinde cebirle kişiyi hürriyetinden yoksun kılma suçunu oluşturduğu gözetilmeksizin ayrıca kasten yaralama ve tehdit suçlarından hüküm kurulması,
+Kanuna aykırı, sanıklar müdafii ve katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükümlerin 5320 sayılı Kanunun 8/1. maddesi gözetilerek 1412 sayılı CMUK.nın 321. maddesi uyarınca BOZULMASINA, 04.11.2014 tarihinde oybirliğiyle karar verildi.
