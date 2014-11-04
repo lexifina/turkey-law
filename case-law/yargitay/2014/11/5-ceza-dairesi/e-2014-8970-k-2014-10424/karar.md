@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2014/8970 E. , 2014/10424 K.
+
+"İçtihat Metni"
+
+Dolandırıcılık suçundan sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; ... 3. Ağır Ceza Mahkemesiyle ... 1. Ağır Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine ve iddianamede olayın anlatılış biçimine göre her iki mahkemenin dava dosyaları arasında sanıkları ve suçları yönünden şahsi, hukuki ve fiili irtibat bulunduğu anlaşılmakla, davaların birlikte yürütülmesinde yarar görüldüğünden, ... 1. Ağır Ceza Mahkemesinin 2014/15 Esas sayılı dava dosyası ile ... 3. Ağır Ceza Mahkemesinin 2014/4 Esas sayılı dava dosyalarının BİRLEŞTİRİLMESİNE, ... 3. Ağır Ceza Mahkemesinin kararındaki gerekçeye göre .... 1. Ağır Ceza Mahkemesinin 05/06/2014 tarih ve 2014/15 Esas, 2014/132 Karar sayılı birleştirme kararının KALDIRILMASINA, yargılamanın ... 1. Ağır Ceza Mahkemesi dosyası üzerinden yürütülmesine, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 14/10/2014 tarihinde oybirliğiyle karar verildi.
