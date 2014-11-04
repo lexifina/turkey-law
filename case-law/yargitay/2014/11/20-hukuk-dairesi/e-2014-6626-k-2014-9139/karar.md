@@ -1,0 +1,14 @@
+20. Hukuk Dairesi 2014/6626 E. , 2014/9139 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki davanın yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davalı ... tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+
+K A R A R
+
+3402 sayılı Kadastro Kanununun (5831 sayılı Kanunun 9. maddesi ile eklenen) geçici 8. maddesi gereğince yapılan kadastro sırasında Babaköy Köyü 292 ada 1 parsel sayılı 4311.92 m2 yüzölçümündeki taşınmaz, fındık bahçesi niteliği ile belgesizden kazandırıcı zamanaşımı zilyetliği nedeniyle davalı adına tesbit edilmiştir.
+Davacı Hazine, çekişmeli taşınmazın öncesi orman iken, 23.11.1991 tarihinde kesinleşen orman kadastrosunda orman sınırları dışında bırakıldığını, ancak, taşınmazın tahdit dışında bırakılma tarihi ile kadastro tesbit tarihi arasında 20 yıllık kazandırıcı zamanaşımı süresi dolmadığını ileri sürerek, davalı adına yapılan tesbitin iptali ile taşınmazın Hazine adına tescili istemiyle dava açmıştır.
+Mahkemece, davanın kabulü ile, çekişmeli 292 ada 1 parsel sayılı taşınmazın tesbitteki vasfıyla Hazine adına tapuya kayıt ve tesciline karar verilmiş, hüküm davalı tarafından temyiz edilmiştir.
+Dava, kadastro tesbitine itiraza ilişkindir.
+Çekişmeli taşınmazın bulunduğu yerde 1957 tarihinde 766 sayılı Kanun uyarınca yapılan kadastro çalışmalarında dava konusu taşınmaz ormanlık alan olarak tesbit harici bırakılmış, tesbit tarihinden önce 22.05.1991 tarihinde ilânı yapılarak kesinleşen orman kadastrosu ve 3302 sayılı Kanunun 2/B madde uygulama çalışmalarında da çekişmeli taşınmaz, orman sınırları dışında bırakılmıştır. Ayrıca, çekişmeli taşınmazın bulunduğu yerde; 2859 sayılı Kanun ve 590 sayılı KHK. gereği yapılan yenileme çalışmaları 21.02.2005 tarihinde kesinleşmiştir.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye, uzman orman bilirkişi tarafından orman kadastrosu, eski tarihli hava fotoğrafları ve memleket haritasına dayalı olarak yöntemine uygun biçimde yapılan inceleme ve araştırmada çekişmeli taşınmazın 1991 tarihinde yapılan ve 22.5.1991 tarihinde ilân edilerek 23.11.1991 tarihinde kesinleşen orman kadastrosunda orman sınırı dışında bırakılmışsa da, hava fotoğrafı ve memleket haritasına göre orman sayılan yerlerden olduğu, tahdit dışı bırakıldığı tarihten, tesbitin yapıldığı 18.7.2011 tarihine kadar 20 yıllık kazandırıcı zilyetlik süresinin dolmadığı belirlenerek yazılı biçimde hüküm kurulmasında bir isabetsizlik bulunmadığına göre, yerinde görülmeyen temyiz itirazlarının reddi ile usûl ve kanuna uygun olan hükmün ONANMASINA, 19.01.2011 tarihinde yürürlüğe giren 6099 sayılı Kanunun 16. maddesi ile 3402 sayılı Kanuna eklenen 36/A maddesi gereğince davalıdan onama harcı alınmasına yer olmadığına ve yatırdığı temyiz harcının istek halinde iadesine 04/11/2014 gününde oy birliği ile karar verildi.
