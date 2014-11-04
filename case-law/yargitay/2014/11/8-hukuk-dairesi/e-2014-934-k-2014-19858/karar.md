@@ -1,0 +1,7 @@
+8. Hukuk Dairesi 2014/934 E. , 2014/19858 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+DAVA TÜRÜ : Şikayet
+
+Adalet Bakanlığı Bilgi İşlem Dairesi Başkanlığı'nın 30/12/2013 tarih ve 9919 sayılı yazılan ile; dosyadaki tüm belgelerin taranarak sisteme aktarılması, dosyanın elektronik ortamda ...'a gönderilmesinin sağlanması, dosyada fiziki imkansızlık nedeniyle taranamamış belge varsa dosyanın fiziki olarak gitmesi seçeneğinin seçilerek temyiz formunun buna göre doldurularak, dosyanın fiziki olarak gönderilmesi gerektiği belirtilmiştir.
+Elektronik olarak Dairemize gönderilen dava dosyasının UYAP ortamında incelenmesinde; şikayete konu ... 10. İcra Müdürlüğü'nün 2012/3088 Esas sayılı takip dosyasının taranarak elektronik ortama aktarılmadığı görülmüştür. Temyize konu olan dava dosyası ile şikayete konu icra dosyasının temyiz incelemesinin sağlıklı yapılabilmesi amacıyla UYAP ekranından dosyanın fiziki gönderilmesi seçeneği seçilerek dosyanın fiziki olarak gönderilmesi için dosyanın Yerel Mahkemesi’ne GERİ ÇEVRİLMESİNE 04.11.2014 gününde oybirliğiyle karar verildi.
