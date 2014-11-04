@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2014/16774 E. , 2014/21792 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç :Taksirle öldürme
+Hüküm :Beraat
+
+Taksirle öldürme suçundan sanığın beraatine ilişkin hüküm, mahalli Cumhuriyet savcısı ve vekalet ücreti ile sınırlı olarak sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanığın idaresindeki araç ile saat 21:30 sıralarında tek yönlü çift şeritli, aydınlatmanın olmadığı, meskun mahal dışı yolda, sol şeritte seyretmekte iken şerit çizgisi üzerinde, arkası dönük ön ilerisine yürümekte olduğunu gördüğü yaya ...’e çarpması sonucu ölümüne neden olduğu olayda; oluşa dair savunması tanık beyanı ile teyit edilen sanığın uygun hızda seyretmesi, bu hususu gösterir şekilde çarpmadan sonra 25 metre ilerde aracını durdurmuş bulunması nazara alındığında, olayın gerçekleşmemesi bakımından alabileceği bir tedbir ve dolayısıyla atfı kabil kusur bulunmadığı anlaşılmakla; sanık hakkında beraat kararı verilmesinde bir isabetsizlik görülmediğinden, tebliğnamedeki bozma isteyen görüşe iştirak edilmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, mahalli Cumhuriyet savcısının, kusura, eksik soruşturmaya ve sair nedenlere ilişkin temyiz itirazlarının reddine, ancak;
+1136 sayılı Avukatlık Kanunu'nun 168. ve hüküm tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesinin 13/5. maddesi uyarınca, atılı suçtan beraat eden ve kendisini vekille temsil ettiren sanık lehine maktu vekalet ücretine hükmedilmesi gerektiğinin gözetilmemesi,
+Kanuna aykırı olup, hükmün bu nedenle 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK’un 321. maddesi gereğince BOZULMASINA; ancak, yeniden yargılamayı gerektirmeyen bu hususta aynı Kanunun 322. maddesi uyarınca karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden; hükme "Sanık, kendisini vekil ile temsil ettirdiğinden, hüküm tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi hükümlerine göre belirlenen 1.200 TL vekalet ücretinin hazineden alınarak sanığa ödenmesine" ilişkin bendin eklenmesi suretiyle, sair yönleri usul ve kanuna uygun bulunan beraate ilişkin hükmün DÜZELTİLEREK ONANMASINA, 04/11/2014 tarihinde oybirliğiyle karar verildi.
