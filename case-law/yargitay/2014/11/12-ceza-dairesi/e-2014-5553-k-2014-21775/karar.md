@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2014/5553 E. , 2014/21775 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Dava : Koruma tedbirleri nedeniyle tazminat
+Hüküm : 6.000 TL manevi tazminatın gözaltı tarihinden itibaren işleyecek yasal faiziyle birlikte davalıdan alınarak davacıya verilmesi
+
+Davacının tazminat talebinin kısmen kabulüne ilişkin hüküm, davalı vekili tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Tazminat davasının dayanağını oluşturan Adan 6. Ağır Ceza Mahkemesinin 2010/196-2010/435 Esas, Karar sayılı ceza dava dosyasının incelenmesinden; sanığın (davacının) terör örgütüne üye olma suçundan beraatine hükmedildiği, hükmün temyiz edilmeksizin 10.03.2011 tarihinde kesinleştiği, davanın işlem tarihi itibariyle yürürlükte bulunan CMK'nın 142/1. maddesinde öngörülen süre içinde yetkili ve görevli mahkemeye açıldığı, dava için kanunda öngörülen yasal şartların oluştuğu anlaşılmış; Dairemizce benimsenen görüşe göre, tutuklandığı tarihte öğrenci olan davacının maddi kaybı ile ilgili itibar edilecek belge ibraz edilmesi halinde, bu husus nazara alınarak maddi zararının belirlenmesi, herhangi bir belge ibraz edememesi halinde ise tazminat istemine konu işlem tarihindeki yaş durumu dikkate alınarak belirlenen yaş grubu için net asgari ücret üzerinden hesaplanacak miktarın maddi tazminat olarak verilmesi gerektiği gözetilmeksizin, maddi tazminata ilişkin talebin reddine karar verilmesi, temyiz edenin sıfatına göre bozma nedeni yapılmamıştır.
+Yapılan incelemeye, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, davalı vekilinin, eksik incelemeye ve tazminat miktarına ilişkin temyiz itirazlarının reddiyle, eleştirilen husus dışında sair yönleri usul ve kanuna uygun bulunan hükmün isteme uygun olarak ONANMASINA, 04.11.2014 tarihinde oybirliği ile karar verildi.
