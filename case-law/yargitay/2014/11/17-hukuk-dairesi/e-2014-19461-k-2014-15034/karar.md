@@ -1,0 +1,11 @@
+17. Hukuk Dairesi 2014/19461 E. , 2014/15034 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki tahkim davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın reddine dair verilen hükmün süresi içinde davacı tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+-K A R A R-
+Davacı davalı şirkete kasko sigortalı araçta meydana gelen hasar bedelinin belirlenmesi için eksper olarak görevlendirildiği halde davalı tarafından ekspertiz ücretinin ödenmediğini belirterek 1.071,14 TL'nın davalıdan tahsilini talep etmiştir.
+Sigorta tahkim komisyonu tarafından 400 TL'nın davalıdan tahsiline kesin olarak karar verilmiş; karar, davacı tarafından temyiz edilmiştir.
+5684 sayılı Sigortacılık Kanunu’nun 30. maddesinin 12. fıkrasına göre, “Beş bin Türk Lirası ve daha üzerindeki uyuşmazlıklar hakkında verilen hakem kararlarına karşı kararın Komisyonca ilgiliye bildiriminden itibaren on gün içinde bir defaya mahsus olmak üzere Komisyon nezdinde itiraz edilebilir. (Ek cümleler: 03.04.2013 - 6456 s.K./45.mad) İtiraz talebinde bulunmak için bu Madde uyarınca belirlenen başvuru ücretinin Komisyona yatırılması şarttır. İtiraz üzerine hakem kararının icrası durur. İtiraz talebi münhasıran bu talepleri incelemek üzere Komisyon tarafından teşkil edilen hakem heyetlerince incelenir. İtiraz talebi hakkında işin heyete intikalinden itibaren iki ay içinde karar verilir. Beşbin Türk Lirası ve daha üzerindeki uyuşmazlıklar hakkında verilen hakem kararları bu Madde uyarınca süresinde itiraz başvurusunda bulunulmaması hâlinde kesinleşir. Bu uyuşmazlıklar hakkında bu Madde uyarınca yapılan itiraz üzerine verilen karar kesindir. Kırk bin Türk Lirasının üzerindeki uyuşmazlıklar hakkında itiraz üzerine verilen kararlar için temyize gidilebilir” hükmü gereğince verilen karar miktar yönünden kesindir.
+Kesin olan kararların temyiz istemleri hakkında mahkemece bir karar verilebileceği gibi, 01.06.1990 gün 3/4 sayılı İçtihadı Birleştirme Kararı uyarınca Yargıtay’ca da temyiz isteminin reddine karar verilebilir.
+SONUÇ : Yukarıda açıklanan nedenlerle, davacının hakem heyeti kararına ilişkin temyiz dilekçesinin REDDİNE, peşin alınan harcın istek halinde temyiz eden davacıya geri verilmesine 4.11.2014 gününde oybirliğiyle karar verildi.
