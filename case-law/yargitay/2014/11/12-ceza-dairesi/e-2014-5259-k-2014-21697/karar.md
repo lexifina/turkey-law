@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2014/5259 E. , 2014/21697 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Dava : Koruma tedbirleri nedeniyle tazminat
+Hüküm : 2.006 TL maddi ve 5.300 TL manevi tazminatın davalıdan alınarak davacıya verilmesi
+
+Davacı vekilinin 24.01.2013 tarihli dilekçesi ile müvekkili davacının bir suç soruşturması nedeniyle tutuklu kaldığını, yapılan yargılama sonunda üzerine atılı suçtan beraatine hükmedildiğini belirterek CMK’nın 141. ve devamı maddeleri gereğince maddi ve manevi tazminat istemine ilişkin açılan davanın mahkemece kısmen kabulüne ilişkin hüküm, davalı vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Tazminat davasının dayanağı olan Ağrı Ağır Ceza Mahkemesinin, 2006/140 Esas - 2008/28 Karar sayılı ceza dava dosyasının incelenmesinde; sanığın (davacının) kasten öldürme suçundan, 14.04.2006 – 21.09.2006 tarihleri arasında tutuklu kaldığı, yapılan yargılama sonunda beraatine hükmedildiği, hükmün temyiz incelemesi sonucu onanmak suretiyle 17.10.2012 tarihinde kesinleştiği, tazminat davasının 24.01.2013 tarihinde, CMK’nın 142/1. maddesinde öngörülen süre içinde yetkili ve görevli mahkemeye açıldığı, kanunda öngörülen yasal şartların oluştuğu anlaşılmakla,
+Yapılan incelemeye, toplanan ve karar yerinde açıklanan delillere, mahkemenin kovuşturma sonucunda oluşan inanç ve takdirine, gösterilen gerekçeye ve uygulamaya göre, davalı vekilinin sair temyiz itirazlarının reddine, ancak;
+Dava dilekçesinde 2.000 TL maddi tazminat talep edilmesi karşısında, HMK‘nın 26. maddesinde düzenlenen “taleple bağlılık” kuralı uyarınca talep edilen miktarı geçmeyecek şekilde maddi tazminata hükmedilmesi gerekirken, yazılı şekilde talepten fazla olarak 2.006 TL maddi tazminata hükmedilmiş olması,
+Kanuna aykırı olup, hükmün bu nedenle 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA; ancak, yeniden yargılamayı gerektirmeyen bu konuda, aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden; hükmün 1. bendinde yer alan “2.006,00 TL” ibaresinin “2.000 TL” olarak değiştirilmesi suretiyle, sair yönleri usul ve kanuna uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 04.11.2014 tarihinde oybirliğiyle karar verildi.
