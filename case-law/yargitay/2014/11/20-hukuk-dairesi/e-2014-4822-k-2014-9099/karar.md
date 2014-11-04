@@ -1,0 +1,19 @@
+20. Hukuk Dairesi 2014/4822 E. , 2014/9099 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki davanın yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı Orman Yönetimi ve davalı ... tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+
+K A R A R
+
+Davacı Orman Yönetimi, tapuda davalı adına tarla niteliğiyle kayıtlı Kızılpınar Beldesi 2688 parsel sayılı 110390,00 m² yüzölçümündeki taşınmaz ile mera niteliğiyle kayıtlı 2689 parsel sayılı 238352,00 m² yüzölçümündeki taşınmazın orman sayılan yerlerden olduğu iddiasıyla orman niteliğiyle Hazine adına tescilini talep etmiştir.
+Davalı Belediye, davanın reddini istemiştir.
+Mahkemece; davanın kısmen kabulüne, kısmen reddine, 2688 parsel sayılı taşınmazın 12/07/2012 tarihli rapor ve krokide (A) harfiyle işaretli 49387,32 m²'lik bölümünün tapusunun iptaliyle tarla olarak 2/B niteliğiyle Hazine adına tapuya kayıt ve tesciline, (B) harfiyle işaretli 61796,01 m² bölüme yönelik davanın reddine, 2689 parsel sayılı taşınmazın (C1) işaretli 73005,36 m² ve (C2) işaretli 38802,89 m²'lik bölümünün tapu kaydının iptaliyle orman niteliğiyle Hazine adına tesciline, (D) harfiyle işaretli 90677,62 m²'lik bölümünün tapu kaydının iptaliyle tarla olarak 2/B niteliğiyle Hazine adına tapuya kayıt ve tesciline karar verilmiş, hüküm davacı Orman Yönetimi tarafından çekişmeli taşınmazların tamamının orman olduğu, davalı Belediye Başkanlığı ise eksik inceleme yapıldığı gerekçesiyle temyiz etmiştir.
+Dava, tapu iptali ve tescil istemine ilişkindir.
+Çekişmeli taşınmazın bulunduğu yerde 13.04.1999 tarihinde askı ilânı yapılarak kesinleşen orman kadastrosu ve 2/B uygulaması bulunmaktadır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye, uzman orman bilirki tarafından kesinleşmiş orman tahdit haritasına dayalı olarak yöntemine uygun biçimde yapılan uygulama ve araştırmada çekişmeli 2688 sayılı parselin (A) harfiyle işaretli bölümünün 2/B niteliğiyle orman sınırları dışına çıkarılan alanda, (B) harfiyle işaretli bölümünün ise orman sayılmayan alanda; 2689 sayılı parselin (C1) ve (C2) işaretli bölümlerinin orman sayılan alanda (D) harfiyle işaretli bölümün ise 2/B niteliğiyle orman sınırları dışına çıkarılan alanda kaldığı belirlenmiştir.
+Çekişmeli 2688 parselin (B) harfiyle işaretli bölümünün orman sayılmayan 2689 sayılı parselin (C1 ve C2) işaretli bölümlerinin orman tahdidi içinde orman sayılan yerlerden olduğu belirlenmiş olması nedeniyle bu bölümlere yönelik yapılan temyiz itirazlarının reddi ile hüküm onanması uygun görülmüştür.
+Dava konusu 2688 sayılı parselin (A), 2689 sayılı parselin ise (D) harfiyle işaretli bölümünün nitelik yitirdiği için orman sınırları dışına çıkarılan ve kesinleşmiş 2/B sahasında kaldığı belirlendiğinden bu bölüme yönelik davanın reddine karar verilmesi gerekirken HMK 26. maddesine belirtilen taleple bağlılık ilkesine aykırı olarak talepten farklı olarak 2/B niteliğiyle Hazine adına tescillerine karar verilmesi usûl ve kanuna aykırıdır.
+SONUÇ: 1- Yukarıda açıklanan nedenlerle; davacı Orman Yönetiminin 2688 sayılı parselin (B) harfiyle işaretli, davalı Belediye Başkanlığının 2688 sayılı parselin (C1 ve C2) işaretli bölümlerine yönelik temyiz itirazlarının reddi ile bu bölümlere yönelik hükmün ONANMASINA, aşağıda yazılı onama harcının Orman Yönetimine yükletilmesine,
+2- Davacı Orman Yönetimi 2688 sayılı parselin (A), 2989 sayılı parselin ise (D) harfiyle işaretli bölümüne yönelik temyiz itirazlarının REDDİNE,
+3- Davalı Belediye Başkanlığının 2688 sayılı parselin (A), 2989 sayılı parselin ise (D) harfiyle işaretli bölümüne yönelik temyiz itirazlarının kabulü ile bu bölümlere yönelik hükmün BOZULMASINA, temyiz harcının istek halinde iadesine 04/11/2014 günü oy birliği ile karar verildi.
