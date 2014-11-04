@@ -1,0 +1,11 @@
+11. Ceza Dairesi 2013/14590 E. , 2014/18294 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Özel belgede sahtecilik
+HÜKÜM : Mahkumiyet
+
+1-Sanık ...'ın, hakkında "özel belgede sahtecilik" suçundan kurulan mahkumiyet hükmüne yönelen temyiz itirazlarının incelenmesinde;
+Sanık ...'ın yokluğunda verilip 03.03.2011 tarihinde usulüne uygun olarak tebliğ edilen hükmü, karar tarihinde yürürlükte bulunan 1412 sayılı CMUK'nun 310. maddesinde belirlenen bir haftalık yasal süre geçtikten sonra 16.03.2011 havale tarihli dilekçeyle temyiz ettiği anlaşıldığından, vaki temyiz isteminin 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK'nun 317. maddesi gereğince istem gibi REDDİNE,
+2- Sanıklar ... ve ...'ın, haklarında "özel belgede sahtecilik" suçundan kurulan mahkumiyet hükümlerine yönelen temyiz itirazlarının incelenmesine gelince;
+Ayrıntıları Yargıtay Ceza Genel Kurulunun 24.03.1998 gün, 50/105, 01.06.1999 gün, 137/146, 10.10.2000 gün, 175/193, 23.10.2001 gün, 226/227 ve 30.05.2006 gün 173/145 sayılı kararlarında ve benzer nitelikteki içtihatlarında açıklandığı üzere; 5271 sayılı CMK’nun 225. (1412 sayılı CMUK’nun 257 ve 150) maddesi uyarınca hükmün konusu, duruşmanın neticesine göre iddianamede gösterilen fiilden ibaret olup, bir olayın açıklanması sırasında başka bir fiilden bahsedilmesi o konuda da dava açıldığı anlamına gelmeyeceği, Aydın Cumhuriyet Başsavcılığının 02.08.2010 tarihli iddianamesinde; sahte muvafakat belgesi düzenlenip bankaya verildiği iddia olunarak “özel belgede sahtecilik suçundan” dava açıldığı, bu belge esas alınarak kredi verilmiş olmasının ise dava konusu yapılmadığı cihetle, mahkemenin kabul ve uygulamasında bir isabetsizlik görülmediğinden tebliğnamedeki bozma düşüncesine iştirak olunmamıştır.
+Toplanan deliller karar yerinde incelenip, sanıkların suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde vasfı tayin, cezayı artırıcı ve azaltıcı sebeplerin bulunmadığı takdir kılınmış savunmaları inandırıcı gerekçelerle reddedilmiş ve incelenen dosyaya göre verilen hükümde bir isabetsizlik görülmemiş olduğundan sanıklar ... ve ...'ın yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA, 04.11.2014 gününde oybirliği ile karar verildi.
