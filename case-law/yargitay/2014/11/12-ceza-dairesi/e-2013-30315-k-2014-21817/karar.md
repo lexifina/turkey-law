@@ -1,0 +1,12 @@
+12. Ceza Dairesi 2013/30315 E. , 2014/21817 K.
+
+"İçtihat Metni"Tebliğname no : 12 - 2013/389092
+Mahkemesi : Ankara 13. Asliye Ceza Mahkemesi
+Tarihi : 21/09/2010
+Numarası :2010/249 - 2010/577
+Suç :Taksirle öldürme
+
+Taksirle öldürme suçundan sanığın mahkûmiyetine ilişkin hüküm, sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafiinin, sair temyiz itirazlarının reddine, ancak;
+Türkiye Cumhuriyeti Anayasasının 141 ve 5271 sayılı Ceza Muhakemesi Kanununun 34. maddeleri uyarınca bütün mahkeme kararlarının, karşı oy da dahil olmak üzere gerekçeli olarak yazılması zorunludur. Gerekçe, hükmün dayanaklarının, akla, hukuka ve dosya içeriğine uygun açıklanmasıdır. Ceza Muhakemesi Kanununun 230. maddesinde ise hükmün gerekçesinde, suç oluşturduğu kabul edilen eylemin gösterilmesi, bunun nitelindirilmesinin yapılması, Ceza Kanununda öngörülen sıra ve esaslara göre cezanın ve ayrıca cezaya mahkumiyet yerine veya yanı sıra uygulanacak güvenlik tedbirlerinin belirlenmesi, cezanın ertelenmesine, hapis cezasının adli para cezasına veya tedbirlerden birine çevrilmesine ya da ek güvenlik tedibirlerinin uygulanmasına veya bu hususa ilişkin istemlerin kabul veya reddine dair dayanakların gösterilmesinin zorunlu olduğu belirtilmiştir. Yasal, yeterli ve geçerli bir gerekçeye dayanılmadan karar verilmesi, yasa koyucunun amacına uygun düşmeyeceği gibi, uygulamada da keyfiliğe yol açacaktır. Bu itibarla keyfiliği önlemek, tarafları tatmin etmek, sağlıklı bir denetime olanak sağlamak bakımından, hükmün gerekçeli olmasında zorunluluk bulunmaktadır. Hükmün gerekçeyi ihtiva etmemesi ise 1412 sayılı Kanunun 308/7 ve 5271 sayılı CMK'nın 289/1-g bendi uyarınca hukuka kesin aykırılık halini oluşturacaktır. Bu ilkelere uyulmadan, olayın oluş şekli ile sanığın suç oluşturduğu kabul edilen eylemi gösterilmemek, savunmaya göre eylemin nitelendirilmesinin yapılmaması ve hükmün dayanaklarının açıkça gösterilmemesi suretiyle yasal gerekçeden yoksun hüküm kurulması,
+Kanuna aykırı olup, sanık müdafiinin temyiz itirazları bu nedenle yerinde görüldüğünden, 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince, hükmün isteme aykırı olarak BOZULMASINA, 04/11/2014 tarihinde oybirliğiyle karar verildi.
