@@ -1,0 +1,6 @@
+10. Hukuk Dairesi 2014/15181 E. , 2014/22819 K.
+
+"İçtihat Metni"
+... ile ...-... adına Av. ..., ...- Tasfiye Halinde ... ... ... ... ... San. ve Tic. Ltd. Şti. Tasfiye Memuru: ... aralarındaki dava hakkında, ... .... İş Mahkemesi tarafından verilen ........2013 günlü ve 2010/663-2013/945 sayılı hükmün temyizen incelenmesi, davalı Kurum vekili tarafından istenilmesi üzerine, dosya incelendi gereği konuşulup düşünüldü.
+7201 sayılı Tebligat Kanununun ... inci maddesine göre, tüzel kişilere tebligat yetkili temsilcilerine yapılır.
+Davalılardan Tasfiye Halinde .... ... ... ... ... San. ve Tic.Ltd.Şti.ne tasfiye memuru olarak atanan ...'in vefat ettiği, gıyabi hükmün ise şirket ortağı ...'e tebliğ edildiği anlaşılmakla; Ticaret Sicil Memurluğundan şirkete tasfiye memuru atanıp atanmadığı sorulmalı, atanmış ise, tasfiye memuruna, atanmamış ise; gerçek şahıs tasfiye memurunun atanması sağlanarak atanacak tasfiye memuruna, gıyabi hükmün usulüne uygun olarak tebliğ edilip, temyiz süresi geçtikten ve gerektiğinde, 6100 sayılı Hukuk Muhakemeleri Kanununun geçici .... maddesi gereği, Hukuk Usulü Muhakemeleri Kanununun 432. maddesindeki prosedür işletildikten sonra gönderilmek üzere, dosyanın mahalline GERİ ÇEVRİLMESİNE, temyiz itirazlarının bu noksanlıklar giderilip dosya geldikten sonra incelenmesine 04.....2014 gününde oybirliğiyle karar verildi.
