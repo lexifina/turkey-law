@@ -1,0 +1,12 @@
+12. Hukuk Dairesi 2014/24377 E. , 2014/26144 K.
+
+"İçtihat Metni"MAHKEMESİ : Ankara 14. İcra Hukuk Mahkemesi
+TARİHİ : 20/02/2014
+NUMARASI : 2013/890-2014/154
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının onanmasını mutazammın 05/06/2014 tarih, 2014/13162-16326 sayılı daire ilamının müddeti içinde tashihen tetkiki alacaklı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+Sair karar düzeltme nedenleri yerinde değil ise de;
+Alacaklı tarafından borçlu aleyhine kambiyo senetlerine mahsus haciz yoluyla başlatılan takipte borçlu vekili, icra mahkemesine başvurarak iflasın ertelenmesi davasında verilen tedbir ara kararı nedeniyle takibin iptalini ve hacizlerin kaldırılmasını talep etmiş, mahkemece şikayetin kabulü ile takibin iptaline ve hacizlerin kaldırılmasına karar verilmiştir.
+Ankara 12.Asliye Ticaret Mahkemesi'nin 2012/155 Esas sayılı dosyası ile görülen iflasın ertelenmesi davasında verilen 23.07.2012 tarihli tedbir kararının (2) numaralı bendinde; “Rehnin paraya çevrilmesi yoluyla başlatılan takipler ile İİK.'nun 206/1. sırasında belirlenen takiplerin dışında kalan ilamlı ve ilamsız takipler ile 6183 sayılı yasaya göre yapılanlar da dahil olmak üzere tüm takiplerin, bulundukları durum itibariyle her türlü muhafaza altına almayı da kapsamak üzere ihtiyati tedbir yoluyla durdurulmasına " karar verildiği, takibin ise tedbir kararından sonra 13.09.2012 tarihinde başlatıldığı anlaşılmıştır.
+Anılan mahkemece ihtiyati tedbir kararı verildikten sonra alacaklı tarafından borçlu aleyhine icra takibi başlatılmış ise de, ihtiyati tedbir kararında, tüm icra takiplerinin durdurulmasına karar verildiğinden, mahkemece, alacaklı tarafından başlatılan icra takibinin durdurulmasına karar verilmesi gerekirken takibin iptali yönünde hüküm tesisi isabetsiz olup, kararın Dairemizce bozulması gerekirken onandığı anlaşılmakla karar düzeltme isteminin kısmen kabulü gerekmiştir.
+SONUÇ : Alacaklının karar düzeltme isteminin kısmen kabulü ile Dairemizin 05.06.2014 tarih ve 2014/13162 E., 2014/16326 K. sayılı onama ilâmının kaldırılmasına, mahkeme kararının yukarıda yazılı nedenlerle İİK. 366 ve HUMK.’nun 428. maddeleri uyarınca (BOZULMASINA), 04.11.2014 gününde oybirliğiyle karar verildi.
