@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2014/5270 E. , 2014/21700 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Dava : Koruma tedbirleri nedeniyle tazminat
+Hüküm : 10.176 TL maddi ve 20.000 TL manevi tazminatın davalıdan alınarak davacıya verilmesi
+
+Davacı vekilinin 24.04.2012 tarihli dilekçesi ile müvekkili davacının bir suç soruşturması nedeniyle tutuklu kaldığını, yapılan yargılama sonunda üzerine atılı suçtan beraatine hükmedildiğini belirterek CMK’nın 141. ve devamı maddeleri gereğince maddi ve manevi tazminat istemine ilişkin açılan davanın mahkemece kısmen kabulüne ilişkin hüküm, davalı vekili ve davacı vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Tazminat davasının dayanağı olan Aydın 1. Ağır Ceza Mahkemesinin, 2007/277 Esas - 2008/64 Karar sayılı ceza dava dosyasının incelenmesinde; sanığın (davacının) kasten öldürme suçundan, 27.09.2005 – 30.11.2007 tarihleri arasında tutuklu kaldığı, yapılan yargılama sonunda beraatine hükmedildiği, hükmün temyiz incelemesi sonucu onanmak suretiyle 22.02.2012 tarihinde kesinleştiği, tazminat davasının 24.04.2012 tarihinde, CMK’nın 142/1. maddesinde öngörülen süre içinde yetkili ve görevli mahkemeye açıldığı, kanunda öngörülen yasal şartların oluştuğu anlaşılmakla,
+Yapılan incelemeye, toplanan ve karar yerinde açıklanan delillere, mahkemenin kovuşturma sonucunda oluşan inanç ve takdirine, gösterilen gerekçeye ve uygulamaya göre, davalı vekilinin tüm, davacı vekilinin sair temyiz itirazlarının reddine, ancak;
+Davacı yararına hükmedilen toplam tazminat miktarına göre karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi uyarınca nisbi vekalet ücreti yerine maktu vekalet ücretine hükmedilmesi,
+Kanuna aykırı olup, hükmün bu nedenle 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA; ancak, yeniden yargılamayı gerektirmeyen bu konuda, aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden; hükmün 5. fıkrasında yer alan “2.640,00 TL” ibaresinin hükümden çıkartılarak yerine “3.569,36 TL nisbi” ibaresinin eklenmesi suretiyle, sair yönleri usul ve kanuna uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 04.11.2014 tarihinde oybirliğiyle karar verildi.
