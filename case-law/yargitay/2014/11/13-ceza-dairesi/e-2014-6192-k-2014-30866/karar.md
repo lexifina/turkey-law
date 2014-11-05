@@ -1,0 +1,12 @@
+13. Ceza Dairesi 2014/6192 E. , 2014/30866 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Karşılıksız yararlanma ve mühür bozma
+HÜKÜM : Ceza tayinine yer olmadığına, beraat
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+A- Mühür bozma suçu bakımından yapılan incelemede;
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre katılan vekilinin temyiz itirazları yerinde görülmemiş olduğundan reddiyle usul ve kanuna uygun bulunan hükmün tebliğnameye uygun olarak ONANMASINA,
+B- Hırsızlık suçu bakımından yapılan incelemede;
+05.07.2012 tarihine kadar işlenen suçlar yönünden ise 6352 sayılı Yasanın Geçici 2. maddesinin 2. fıkrasındaki; abonelik esasına göre yararlanılabilen elektrik enerjisinin, suyun ve doğal gazın sahibinin rızası olmaksızın ve tüketim miktarının belirlenmesini engelleyecek şekilde tüketilmesi dolayısıyla bu Kanunun yürürlüğe girdiği tarih itibarıyla hakkında hırsızlık suçundan dolayı kovuşturma yapılan veya kesinleşmiş olup olmadığına bakılmaksızın hakkında hüküm verilen kişinin, bu Kanun yürürlüğe girdiği tarihten itibaren altı ay içinde, zararı tamamen tazmin etmesi hâlinde, hakkında cezaya hükmolunmaz, verilen ceza tüm sonuçlarıyla ortadan kalkar. Hükmü uyarınca zararın tazmin edilmiş olması halinde ilgili hakkında ceza verilmesine yer olmadığına karar verilmesi gerektiği ancak geçici bir dönemi kapsayan bu düzenleme nedeniyle verilen kararların ise 6352 sayılı Yasanın 84. maddesi ile 5237 sayılı TCK' nın 168. maddesine eklenen 5. fıkrasında öngörülen etkin pişmanlık hükmünden ikiden fazla yararlanamayacağına ilişkin sayı kısıtlaması kapsamında değerlendirilmesinin mümkün olmadığı gözetilmeden, 6352 sayılı Yasanın Geçici 2/2 ve 5271 sayılı CMK' nın 223/4 maddesi uyarınca sanık hakkında verilen ceza verilmesine yer olmadığına ilişkin kararın adli sicile kaydedilmesine karar verilmesi,
+Bozmayı gerektirmiş, katılan vekilinin temyiz itirazı bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 1412 sayılı CMUK’un 321. maddesi gereğince tebliğnameye aykırı olarak BOZULMASINA, ancak bu aykırılığın aynı Kanunun 322. maddesine göre düzeltilmesi mümkün olduğundan hüküm fıkrasından "Karar kesinleştiğinde bir örneğinin Adli Sicil İstatislik Genel Müdürlüğüne gönderilmesine" dair bölümün çıkartılmasına karar verilmesi suretiyle diğer yönleri usul ve yasaya uygun olan hükmün DÜZELTİLEREK ONANMASINA, 05.11.2014 gününde oy birliğiyle karar verildi.
