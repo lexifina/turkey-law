@@ -1,0 +1,11 @@
+11. Hukuk Dairesi 2014/10032 E. , 2014/16880 K.
+
+"İçtihat Metni"MAHKEMESİ :FİKRİ VE SINAÎ HAKLAR HUKUK MAHKEMESİ
+
+Taraflar arasında görülen davada.... Fikri ve Sınaî Haklar Hukuk Mahkemesi’nce verilen 12/03/2014 tarih ve 2013/228-2014/65 sayılı kararın Yargıtayca incelenmesi davacı vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, müvekkilinin “...” ibareli marka tescil başvurusunun Markalar Dairesi tarafından dava dışı şirketlere ait “...” ibare ve biçimli markalar mesnet alınarak 556 sayılı KHK'nın 7/b maddesi uyarınca reddedildiğini, ret kararının kaldırılması amacıyla itirazda bulunduklarını, ancak itirazın TPE YİDK'nın kararıyla reddedildiğini, kararın haksız ve hukuka aykırı olduğunu, zira başvuru konusu işaretle redde mesnet alınan markalar arasında ayırt edilemeyecek derecede benzerlik bulunmadığını, davacının başvurusunun TPE tarafından yayımlanan tebliğ hükümlerine uygun olarak gerçekleştirildiğini ileri sürerek, başvurunun reddine dair YİDK kararının iptaline karar verilmesini talep ve dava etmiştir.
+Davalı vekili, kurum işlem ve kararlarının hukuka uygun olduğunu savunarak, davanın reddini istemiştir.
+Mahkemece, iddia, savunma ve dosya kapsamına göre, TPE'nin yayımladığı tebliğ hükümlerinin kararname hükmünün önüne geçmesinin mümkün olmadığı, davacı başvurusunun reddine dair YİDK kararının hukuka uygun olduğu gerekçesiyle; davanın reddine karar verilmiştir.
+Kararı davacı vekili temyiz etmiştir.
+Dava dosyası içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre, davacı vekilinin tüm temyiz itirazları yerinde değildir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacı vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, temyiz harcı peşin alındığından başkaca harç alınmasına mahal olmadığına, 05/11/2014 tarihinde oybirliğiyle karar verildi.
