@@ -1,0 +1,5 @@
+15. Hukuk Dairesi 2014/3727 E. , 2014/6314 K.
+
+"İçtihat Metni"Davacı ... Görütü Reklam ve Filmcilik Hiz. Prod. Tic. ve San. Ltd. Şti. İle davalı ... Filmcilik ve Yapımcılık A.Ş. arasındaki davadan dolayı ... 11. Asliye Ticaret Mahkemesince verilen 18.12.2012 gün ve 2011/285-2012/289 sayılı hükmü onayan Dairemizin 18.03.2014 gün ve 2013/2988-2014/1858 sayılı ilamı aleyhinde davalı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+Davada 13.040,00 TL'nin tahsili talep edilmiş, 10.620,00 TL'ye hükmedilmiştir. 14.7.2004 gün ve 5219 Sayılı Yasa'nın 2 A-e maddesiyle değiştirilen HUMK'nın 440. maddesi uyarınca 01.01.2014 tarihinden itibaren miktar ve değeri 11.530,00 TL'den az olan davalara ait hükümlerin onanması veya bozulmasına ilişkin Yargıtay Kararlarına karşı “karar düzeltme” yoluna başvurulamayacağından karar düzeltme dilekçesinin REDDİNE, istek halinde karar düzeltme peşin harcının karar düzeltme isteyen davalıya geri verilmesine, 05.11.2014 gününde oybirliğiyle karar verildi.
