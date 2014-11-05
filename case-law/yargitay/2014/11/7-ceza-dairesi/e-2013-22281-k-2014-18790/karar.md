@@ -1,0 +1,9 @@
+7. Ceza Dairesi 2013/22281 E. , 2014/18790 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 4733 sayılı kanuna muhalefet
+HÜKÜM : Sanığın hükümlülüğüne, müsadereye
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+7201 sayılı Yasa'nın 35/1.maddesinde "Kendisine veya adresine kanunun gösterdiği usullere göre tebliğ yapılmış olan kimse, adresini değiştirirse, yenisini hemen tebliği yaptırmış olan kaza merciine bildirmeye mecburdur. Bu takdirde bundan sonraki tebliğler bildirilen yeni adrese yapılır." hükmü öngörülmüş olup, sanık ...'ın yokluğunda verilen karar 7201 sayılı Yasa'nın 35. maddesine göre tebliğ edilmiş ise de, bu adresin daha önce usulüne uygun olarak tebligat yapılmış olan bir adres olmadığı,
+Tebligat Kanunu'nun 10. maddesine eklenen ikinci fıkra ile, gerçek kişilere yapılacak tebligatla ilgili olarak iki aşamalı bir yol benimsendiği, buna göre; mahkemeye bildirilen adresin aynı zamanda adres kayıt sistemindeki adres olup olmadığına bakılmaksızın, ilk defa yapılacak tebligatın muhatabın bilinen adresine, normal tebligat olarak çıkarılması, bila tebliğ iade edilmesi halinde, bu defa muhatabın adres kayıt sistemindeki adresine Tebligat Kanunu'nun 21/2. maddesine göre tebliğ edilmesi gerektiği, bu nedenle gıyabi kararın sanık ...'in mahkemeye bildirdiği adres kayıt sistemindeki adresine doğrudan Tebligat Kanunu'nun 21/2 maddesine göre tebliğ edilmesinin usulsüz olduğu anlaşıldığından, kararın sanıklar ... ve ...'e 6099 sayılı Yasa ile değişik 7201 sayılı Yasa hükümlerine göre usulüne uygun olarak tebliği ile temyiz edilmesi halinde temyiz dilekçesi eklendikten ve bu temyize ilişkin ek tebliğname de düzenlendikten sonra iadesi için dosyanın mahalline gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 05/11/2014 gününde oybirliğiyle karar verildi.
