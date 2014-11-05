@@ -1,0 +1,11 @@
+11. Ceza Dairesi 2013/4411 E. , 2014/18344 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik, dolandırıcılık
+HÜKÜM : Sanıkların her iki suçtanda ayrı ayrı mahkumiyetlerine
+
+I - Sanık ... müdafii ve sanık ...'un, “resmi belgede sahtecilik” suçundan kurulan hükümlere yönelik temyiz itirazlarının incelenmesinde;
+Mahkemenin takdiri uygulamasına göre 765 sayılı TCK ile yapılan uygulamanın açıkça sanıkların lehine olduğu anlaşıldığından, lehe yasanın tespiti hususunda denetime imkan verecek şekilde ayrıntılı değerlendirme yapılmaması sonuca etkili görülmediğinden bozma nedeni yapılmamıştır.
+Toplanan deliller karar yerinde incelenip, sanıkların suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde vasfı tayin cezayı azaltıcı sebebin nitelik ve derecesi takdir kılınmış, savunmaları inandırıcı gerekçelerle reddedilmiş 5271 sayılı CMK'nun 231/5. maddesinin uygulanmama gerekçesi gösterilmiş ve incelenen dosyaya göre verilen hükümlerde eleştiri dışında bir isabetsizlik görülmemiş olduğundan sanık ... müdafii ve sanık ...'un yerinde görülmeyen temyiz itirazlarının reddiyle hükümlerin istem gibi ONANMASINA,
+II- Sanık ... müdafii ve sanık ...'un, “dolandırıcılık” suçundan kurulan hükümlere yönelik temyiz itirazlarına gelince;
+5237 sayılı Türk Ceza Kanununun 7 ve 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükmü karşısında; sanıklara yüklenen “ dolandırıcılık ” suçunun yasada gerektirdiği cezasının türü ve üst sınırı itibariyle tabi olduğu, suç tarihinde yürürlükte bulunan ve lehe olan 765 sayılı TCK’nun 102/4 ve 104/2. maddelerinde öngörülen dava zamanaşımının, 20.05.2005 suç tarihinden, temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış ve sanık ... müdafii ve sanık ...'un temyiz itirazları bu itibarla yerinde görülmüş olduğundan, sair yönleri incelenmeyen hükümlerin 5320 sayılı Yasanın 8/l.maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nun 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılamayı gerektirmediğinden aynı Yasanın 322. maddesinde öngörülen yetkiye dayanılarak sanıklar hakkındaki kamu davalarının gerçekleşen zamanaşımı nedeniyle 765 sayılı TCK'nun 102/4, 104/2 ve 5271 sayılı CMK'nun 223/8. maddeleri uyarınca DÜŞÜRÜLMESİNE, 05.11.2014 gününde oybirliği ile karar verildi.
