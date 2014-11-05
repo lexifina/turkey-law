@@ -1,0 +1,5 @@
+15. Hukuk Dairesi 2014/3568 E. , 2014/6293 K.
+
+"İçtihat Metni"Davacı ... Bilgisayar Dan. San. A.Ş. ile davalı TRT Genel Müdürlüğü arasındaki davadan dolayı ... 4. Asliye Ticaret Mahkemesince verilen 02.10.2012 gün ve 2010/132-2012/444 sayılı hükmü düzelterek onayan Dairemizin 23.01.2014 gün ve 2013/134-2014/527 sayılı ilamı aleyhinde taraf vekillerince karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçelerinin süresi içinde verildiği anlaşılmış olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+Yargıtay ilâmında belirtilen gerektirici nedenler karşısında ve özellikle Dairemizin 23.01.2014 tarihli 2013/134 Esas, 2014/527 Karar sayılı ilâmının sonuç kısmında "02.10.2012" olarak gösterilen dava tarihinin maddi hataya dayalı olup, dava tarihinin "01.03.2010" olduğunun kabulü gerektiğinin anlaşılmasına göre HUMK’nın 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteğinin REDDİNE ve HUMK’nın 442. maddesi hükmünce 226,00 TL para cezasının karar düzeltme isteyen davacıya, 226,00 TL para cezasının karar düzeltme isteyen davalıya yükletilmesine, 05.11.2014 gününde oybirliğiyle karar verildi.
