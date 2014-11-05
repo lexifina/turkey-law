@@ -1,0 +1,15 @@
+13. Ceza Dairesi 2014/29689 E. , 2014/30862 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Mühür bozma
+HÜKÜM : Beraat
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+A-Mühür bozma suçu bakımından yapılan incelemede;
+6352 sayılı Kanunun 2. maddesinin 2. fıkrası uyarınca dosyanın iadesinin sadece elektrik enerjisi hakkında hırsızlık suçundan kurulan hükümle ilgili olup, mühür bozma suçundan kurulan ilk hüküm ve bu hükme karşı yapılan temyiz başvuruları geçerli olduğundan, katılan vekilinin mühür bozma suçundan kurulan 02/12/2011 tarih, 2011/352 esas ve 2011/290 karar sayılı hükme yönelik temyiz talebinin incelemesinde,
+CMK'nın 260/1. maddesine göre katılan sıfatını alabilecek surette suçtan zarar görmüş bulunanlar için kanun yolunun açık olduğu, müşteki kurum vekilinin de sanığın elektrik enerjisi hakkında hırsızlık suçu ile birlikte diğer ilgili maddeleri uyarınca cezalandırılmasına yönelik davaya katılma talebinde bulunduğu ve mahkemece katılma talebinin kabulüne karar verildiği anlaşılmakla; tebliğnamedeki red isteyen düşünce benimsenmemiştir.
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre katılan vekilinin temyiz itirazları yerinde görülmemiş olduğundan reddiyle usul ve kanuna uygun bulunan hükmün tebliğnameye aykırı olarak ONANMASINA,
+B-Elektrik enerjisi hakkında hırsızlık suçu bakımından yapılan incelemede;
+1-02.07.2012 tarihinde kabul edilip 28344 sayılı Resmi Gazetede yayımlanan ve 05.07.2012 tarihinde yürürlüğe giren 6352 sayılı “Yargı Hizmetlerinin Etkinleştirilmesi Amacıyla Bazı Kanunlarda Değişiklik Yapılması ve Basın Yoluyla İşlenen Suçlara İlişkin Dava ve Cezaların Ertelenmesi Hakkındaki” Kanun’un geçici 2. maddesinin 1. ve 2. fıkrası hükümleri birlikte ele alınıp değerlendirildiğinde yapılan değişiklikle amaçlananın bu kapsam dâhilindeki suçlar bakımından kurum zararının ödenmesi halinde, olayın sanık ya da sanıkları hakkında ceza verilmesine yer olmadığı kararı verilerek işin esasına girilmesinin Önlenmesi olduğu gözetilerek, sanığa “bilirkişi tarafından hesaplanan normal tarifeye göre yasal vergiler dahil cezasız kaçak kullanım bedeli olan 9.690,50 TL'yi ödeyerek şikayetçi kurumun zararını gidermesi halinde 6352 sayılı Yasanın Geçici 2/2 maddesi gereğince hakkında ceza verilmesine yer olmadığına karar verileceğine” dair bildirimde bulunularak sonucuna göre hukuki durumunun belirlenmesi gerektiği gözetilmeden yazılı şekilde karar verilmesi,
+2-10.09.2008 tarihli kaçak elektrik tespit tutanağına göre tarımsal sulama tesisindeki sayacın S2 fazına ait akım trafosu ucu devre dışı bırakılarak eksik değer kaydetmesini sağlamak suretiyle kaçak elektrik kullanıldığının tespit edilmesi karşısında; sanığın atılı suçu işlediği gözetilmeden yazılı şekilde hüküm kurulması,
+Bozmayı gerektirmiş, katılan vekilinin temyiz itirazı bu bakımdan yerinde görülmüş olduğundan, hükmün açıklanan nedenle tebliğnameye aykırı olarak BOZULMASINA, 05.11.2014 gününde oy birliğiyle karar verildi.
