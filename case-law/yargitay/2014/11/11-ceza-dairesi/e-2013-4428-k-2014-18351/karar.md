@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2013/4428 E. , 2014/18351 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik, dolandırıcılık
+HÜKÜM : Beraat
+
+6110 sayılı Yasanın 8. maddesiyle değişik 2797 sayılı Yargıtay Kanununun 14. maddesinde yer alan “ceza daireleri arasındaki işbölümünün belirlenmesinde dava açılan belgedeki nitelendirme esas alınır. Açıklama ile sevk maddelerinin uyumsuz olduğu durumlarda, açıklamaya itibar edilir. Çeşitli suçlara ait davalarda, suçların en ağırını incelemeye yetkili olan daire görevlidir.” hükmü ile Ceza Daireleri Başkanlar Kurulu'nun yerleşik kararlarında da belirtildiği üzere görevli dairelerin tayininde iddianamedeki açıklama esas alınmalıdır.
+Buna göre, 10.10.2008 günlü iddianame ile katılanın,... Ltd. Şti. yetkilisince keşide edilmiş olan çeki ciro yoluyla devralıp kendi cirosunu da yaptıktan sonra kaybettiği çeki ele geçiren sanığın, çeki ciroladıktan sonra suça konu çeke dayalı olarak ...10. İcra Müdürlüğünün 2005/5405 esas nolu dosyası üzerinden katılan aleyhine icra takibi başlattığı, çekin icra takibine konu edilerek kullanıldığı 08.06.2005 tarihinin suç tarihi olarak kabulünde zorunluluk bulunduğu cihetle, suç tarihinde yürürlükte olan 5237 sayılı TCK'nun 204/1 ve 158/1-d, f maddelerinde öngörülen "kamu kurumunu vasıta kılarak ve bankanın araç olarak kullanılması suretiyle dolandırıcılık" suçu tavsif edilerek dava açılmıştır.
+Bu itibarla iddianamedeki anlatıma, tavsifin ağırlığına, temyizin kapsamına ve Yargıtay Kanununun 14. maddesine göre temyiz inceleme görevinin Yüksek 15. Ceza Dairesine ait olduğu anlaşıldığından Dairemizin GÖREVSİZLİĞİNE, daha önce görevsizlik kararı veren Yüksek 15. Ceza Dairesi ile Dairemizin arasında doğan görev uyuşmazlığının giderilmesi için dosyanın, Ceza Daireleri Başkanlar Kuruluna gönderilmesine, 05.11.2014 gününde oybirliğiyle karar verildi.
