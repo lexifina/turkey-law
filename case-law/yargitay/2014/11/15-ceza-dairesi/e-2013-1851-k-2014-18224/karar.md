@@ -1,0 +1,18 @@
+15. Ceza Dairesi 2013/1851 E. , 2014/18224 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hizmet nedeniyle güveni kötüye kullanma, suç eşyasının satın alınması
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+Güveni kötüye kullanma suçunun oluşabilmesi için; failin bir malın zilyedi olması,malın iade edilmek veya belirli bir şekilde kullanmak üzere faile rızayla tevdi ve teslim edilmesi, failin kendisine verilen malı, veriliş gayesinin dışında, zilyedi olduğu malda malikmiş gibi satması, rehnetmesi tüketmesi, değiştirmesi veya bozması ve benzeri şekillerde tasarrufta bulunması ya da devir olgusunu inkar etmesi şeklinde, kendisine veya başkasına yarar sağlaması gerekmektedir.
+Suçun, meslek ve sanat, ticaret veya hizmet ilişkisinin ya da hangi nedenden doğmuş olursa olsun, başkasının mallarını idare etmek yetkisinin gereği olarak tevdi ve teslim edilmiş eşya hakkında işlenmesi hâlinde, nitelikli hali oluşmaktadır.
+Katılan ...'un bir markanın bayii olarak beyaz eşya ticareti yaptığı, sanık ...'in bu işyerinde şoför olarak çalıştığı, sanığın katılana ait araçtan başka araca beyaz eşya aktardığını gören vatandaşların ihbarı üzerine, katılanın depoda sayım yapması sonucunda altı parça beyaz eşyanın eksik olduğunu tespit ederek sanık ...'i çağırdığı, sanığın, sözkonusu beyaz eşyalardan iki tanesini iş yerinden çıkararak sanık ...'e 1.500 TL karşılığında sattığını itiraf ettiği olayda;
+1-Sanık ... hakkında hizmet nedeniyle güveni kötüye kullanma suçundan kurulan hükme yönelik incelemede;
+Sanığın eyleminin hizmet nedeniyle güveni kötüye kullanma suçunu oluşturduğu yönündeki kabulde bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre; diğer temyiz itirazlarının reddine, ancak;
+Sanık hakkında temel ceza tayini sırasında hürriyeti bağlayıcı ceza alt sınırdan belirlendiği halde yeterli ve yasal gerekçe gösterilmeksizin, aynı gerekçeyle adli para cezası tam gün sayısının asgari hadden uzaklaşılmak suretiyle tespit edilerek sanığa fazla ceza tayini,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu nedenlerle yerinde görülmüş olduğundan, hükmün 5320 sayılı Kanunun 8.maddesi uyarınca uygulanması gereken CMUK'nın 321.maddesi gereğince BOZULMASINA; ancak, yeniden duruşma yapılmasını gerektirmeyen bu hususun aynı Kanunun 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan; hüküm fıkrasından adli para cezasına ilişkin sırasıyla “100 gün” ve “2000 TL” adli para cezası terimlerinin tamamen çıkartılarak yerine sırasıyla “5 gün”, “100 TL” adli para cezası ibaresinin eklenmesi suretiyle sair yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA,
+2- Sanık ... hakkında suç eşyasının satın alınması suçundan kurulan hükme yönelik incelemede;
+Sanığın aşamalarda üzerine atılı suçu işlemediğini belirtmesi, suça konu malların ele geçirilememesi karşısında, maddi gerçeğin hiçbir kuşkuya yer bırakmayacak şekilde ortaya çıkartılması açısından, katılanın işyerine ait araçtan alarak başka bir araca yükleme yapıldığını gören tanık ... 'ün sanıkla yüzleştirilerek sözkonusu yükleme sırasında malları teslim alan şahsın sanık ... olup olmadığı sorularak elde edilecek sonuca göre sanığın hukuki durumunun takdir ve tayini gerektiği gözetilmeden, eksik inceleme ile yazılı şekilde mahkumiyetine karar verilmesi,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, 05.11.2014 tarihinde oybirliğiyle karar verildi.
