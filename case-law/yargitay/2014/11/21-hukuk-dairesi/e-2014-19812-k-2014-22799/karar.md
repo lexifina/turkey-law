@@ -1,0 +1,20 @@
+21. Hukuk Dairesi 2014/19812 E. , 2014/22799 K.
+
+"İçtihat Metni"MAHKEMESİ : Adana 1. İş Mahkemesi
+TARİHİ : 27/06/2013
+NUMARASI : 2011/562-2013/406
+
+Davacı, vergi kaydına istinaden Bağ-Kur zorunlu sigortalılığının 13/09/1990 tarihinde başlatılması gerektiğinin tespitine, 6111 sayılı Yasa'dan yararlandırılmasına karar verilmesini istemiştir.
+Mahkeme, ilamında belirtildiği şekilde, isteğin kısmen kabulüne karar vermiştir.
+Hükmün, davalı vekili tarafından temyiz edilmesi üzerine temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tesbit edildi.
+
+K A R A R
+
+1-Dosyadaki yazılara, toplanan delillere, hükmün dayandığı gerektirici nedenlere göre davalı Kurumun aşağıdaki bendin kapsamı dışındaki diğer temyiz itirazlarının reddine,
+2-Dava, davacının 1479 sayılı Yasa'ya tabi sigortalılık başlangıcının 13.9.1990 tarihi olduğunun tespiti ve 6111 sayılı Yasa'nın getirdiği ödeme kolaylığından yararlanması gerektiğinin tespiti istemine ilişkindir.
+Mahkemece, davanın kısmen kabulü ile, davacının 13.9.1990-29.11.1991, 4.2.1992- 30.9.2008 tarihleri arasında 1479 sayılı Yasa kapsamında Bağ-Kur sigortalısı olduğunun tespiti ile 6111 sayılı Yasa'nın getirdiği ödeme kolaylığından yararlanması gerektiğinin tespitine karar verilmiştir.
+Davanın yasal dayanağını oluşturan, 1479 sayılı Yasa'ya 4956 sayılı Yasa ile eklenen Geçici 18. maddesinde “Bu Kanuna göre sigortalılık niteliği taşıdıkları halde 04.10.2000 tarihine kadar kayıt ve tescilini yaptırmamış olan sigortalıların sigortalılık hak ve mükellefiyetleri 04.10.2000 tarihinden itibaren başlayacağı ancak bu Kanuna göre zorunlu, sigortalı olarak tescil edilmiş olanların sigortalılıklarının, bu kanunun yürürlük tarihinden itibaren altı ay içinde kuruma yazılı olarak başvurmaları ve 20.4.1982-4.10.2000 tarihleri arasındaki vergi kayıtlarını belgelemek ve belgelenen bu sürelere ilişkin olarak prim borçlarının tamamını tebliğ tarihinden itibaren 1 yıl içinde ödemek kaydıyla bu sürelerin sigortalılık süresi olarak değerlendirileceği bildirilmiştir. Aynı şekilde 8.5.2008 tarihli 5754 sayılı Kanunun 68. maddesi ile değişik 5510 sayılı Kanunun Geçici 8. maddesinde, "Bu Kanunun 4 üncü maddesinin birinci fıkrasının (b) bendinin (4) numaralı alt bendi hariç diğer alt bentlerine göre sigortalılık niteliği taşıdıkları halde bu Kanunun yürürlük tarihine kadar kayıt ve tescillerini yaptırmayanların sigortalılık hak ve yükümlülüğünün bu Kanunun yürürlük tarihinden itibaren başlayacağı; ancak, bu Kanunun 4 üncü maddesinin birinci fıkrasının (b) bendinin (1) ve (3) numaralı alt bentlerine göre sigortalı sayılanlardan bu Kanunun yürürlük tarihinden itibaren sigortalılıkları başlatılanların, bu Kanunun yürürlük
+tarihi ile 4/10/2000 tarihi arasında geçen vergi mükellefiyet süreleri bulunmak kaydıyla, sigortalının bu Kanunun yürürlük tarihinden itibaren 6 ay içinde talepte bulunmak ve kendisine tebliğ edilen borçlanma tutarının tamamını tebliğ tarihinden itibaren 6 ay içinde ödemesi halinde, bu sürelerin sigortalılık süresi olarak değerlendirileceği bildirilmiştir.
+Somut olayda, davacının 13.9.1990-29.11.1991, 4.2.1992-devam şeklinde ticari taksi işinden ötürü vergi kaydının olması nedeni ile 1479 sayılı Yasa'nın 24. maddesi ve 5510 sayılı Yasa'nın 4/1-b bendi kapsamında sigortalı sayılması gerekir ise de davacının zorunlu sigortalılık koşullarına sahip olduğu dönemde ve 1479 sayılı Kanunun Geçici 18. maddesinde ve 5510 sayılı Kanunun Geçici 8. maddesinde belirtilen sürede zorunlu Bağ-Kur sigortalısı olarak tescili yönünde herhangi bir talebi bulunmadığı anlaşılmakla davanın reddine karar verilmesi gerekirken mahkemece bu maddi ve hukuki olgular gözetilmeksizin davanın kabulüne karar verilmiş olması usul ve yasaya aykırı olup bozma nedenidir.
+O halde, davalı Kurumun bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ: Hükmün yukarıda açıklanan nedenlerle BOZULMASINA, 06/11/2014 gününde oybirliğiyle karar verildi.
