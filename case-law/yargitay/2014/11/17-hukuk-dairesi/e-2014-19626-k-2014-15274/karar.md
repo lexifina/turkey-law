@@ -1,0 +1,5 @@
+17. Hukuk Dairesi 2014/19626 E. , 2014/15274 K.
+
+"İçtihat Metni"Davacı... Sigorta A.Ş. ile davalı... Tur. İnş. İth. Nak. San. ve Tic. Ltd. Şti arasındaki dava hakkında, ... Asliye 2. Hukuk Mahkemesi’nden verilen 26.09.2013 gün ve 2009/457 Esas, 2013/553 Karar sayılı hükmün, Dairemizin 03.02.2014 tarih, 2013/20575 esas, 2014/920 karar sayılı ilamı ile onanmasına karar verilmişti. Süresi içinde davalı ... Tur. İnş. İth. Nak. San. ve Tic. Ltd. Şti. vekili tarafından kararın düzeltilmesi istenilmiş olmakla, dosya incelendi, gereği düşünüldü:
+-K A R A R-
+Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilâmında benimsenen gerektirici sebeplere göre, 6100 sayılı HMK’nin geçici 3. maddesinin 2. fıkrası delaletiyle 1086 sayılı HUMK’nin 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteğinin REDDİNE, aynı Yasanın 442. maddesi uyarınca 228,00 TL para cezasının davalıdan alınarak Hazineye gelir kaydettirilmesine ve aşağıda dökümü yazılı 52,40 TL peşin harcın karar düzeltme harcına mahsubuna 6.11.2014 tarihinde oybirliğiyle karar verildi.
