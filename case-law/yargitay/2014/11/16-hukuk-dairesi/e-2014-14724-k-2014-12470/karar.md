@@ -1,0 +1,8 @@
+16. Hukuk Dairesi 2014/14724 E. , 2014/12470 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ : TAPU İPTALİ VE TESCİL
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sonucu .... Köyü çalışma alanında bulunan 130 ada 14 parsel sayılı 32.524,25 metrekare yüzölçümündeki taşınmaz devletin hüküm ve tasarrufu altında bulunan yerlerden olması nedeniyle beyanlar hanesine üzerindeki ağaçların davalılar ... ve ...’e ait olduğu yazılarak davalı Hazine adına tespit ve tescil edilmiştir. Davacılar ... ve müşterekleri, miras yoluyla gelen hakka ve tapu kaydına dayanarak tapu iptal ve tescil istemiyle dava açmışlardır. Mahkemece yapılan yargılama sonunda davanın kısmen kabulü ile çekişmeli 130 ada 14 parsel sayılı taşınmazın 10.04.2013 tarihli fen bilirkişi raporunda (H) ve (M) harfleri ile gösterilen 57,25 ve 7.917,17 metrekare yüzölçümlü kısımların ifrazı ile ayrı parsel numarası verilerek isim ve payları belirtilmek suretiyle ... mirasçıları adına tesciline karar verilmiş; hüküm, davacılar vekili, davalı Hazine vekili ile davalılar .... ve ... tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, aşağıda yazılı bakiye temyiz karar harcının temyiz edenlerden ayrı ayrı alınmasına, 06.11.2014 gününde oybirliği ile karar verildi.
