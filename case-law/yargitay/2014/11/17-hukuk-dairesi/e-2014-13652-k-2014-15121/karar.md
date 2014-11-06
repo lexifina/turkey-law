@@ -1,0 +1,12 @@
+17. Hukuk Dairesi 2014/13652 E. , 2014/15121 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasında görülen davada... 51. Asliye Ticaret Mahkemesi ile... 23. Asliye Hukuk Mahkemelerince ayrı ayrı görevsizlik kararı verilmesi nedeni ile yargı yerinin belirlenmesi için gönderilen dosya içindeki tüm belgeler incelendi, gereği düşünüldü:
+K A R A R -
+Dava, gemi adamı olarak davalı şirkette çalışan davalının işçi alacaklarının tahsili için başlattığı takip nedeniyle borçlu olunmadığının tespiti ile gemi üzerine konulan haczin kaldırılması istemine ilişkindir.
+... 51. Asliye Ticaret Mahkemesince; davalının yabancı bayraklı gemide 3. makinist olduğundan Deniz İş Kanununun uygulanamayacağı gerekçesiyle görevsizlik kararı verilmiştir.
+... 23. Asliye Hukuk Mahkemesi ise; uyuşmazlığın gemi adamı alacağından kaynaklandığı gerekçesiyle görevsizlik yönünde hüküm kurmuştur.
+854 sayılı Deniz İş Kanunu’nun 1. maddesine göre “Bu kanun denizlerde, göllerde ve akarsularda Türk Bayrağını taşıyan ve yüz ve daha yukarı grostonalitonluk gemilerde bir hizmet akti ile çalışan gemiadamları ve bunların işverenleri hakkında uygulanır” denilerek, Deniz İş Kanunu’nun kapsamı belirlenmiştir. Gemiler aracılığı ile yapılan deniz taşıma işleri ayrı bir yasaya tabi olduğundan 4857 sayılı İş Kanunu’nun kapsamı dışında bırakılmıştır. Gemi yabancı ülke bayrağı taşıyor veya gemi Türk bayraklı olsa bile yüz grostonlitonluk değil ise, bu gemide çalışanlar hakkında Deniz İş Kanunu uygulanmayacaktır. İş ilişkisine dayalı bir uyuşmazlıkta işçi deniz taşıma işinde çalışır, ancak çalıştığı gemi Deniz İş Kanunu kapsamında kalmaz ise uyuşmazlığın Borçlar Kanunu hükümlerine göre genel mahkemede çözümleneceği açıktır.
+Somut olayda; davacı gemide gemi adamı olarak çalışan davalının ödenmeyen ücretinin tahsili için icra takini başlattığı,davacının ise davalıya borçlu olmadığının tespiti için iş bu davayı açtığı, dosya kapsamından geminin yabancı bayrak taşıdığı, bu nedenle Deniz İş Kanunu hükümlerinin uygulanamayacağı, davacının talebi hakkında uyuşmazlığın genel hükümlere göre çözümleneceği anlaşıldığından buna göre uyuşmazlığın Asliye Hukuk Mahkemesinde görülüp, sonuçlandırılması gerekmektedir.
+SONUÇ: Yukarıda açıklanan nedenlerle; 6100 Sayılı HMK.’nın 21. ve 22. maddeleri gereğince... 23.Asliye Hukuk Mahkemesi'nin YARGI YERİ OLARAK BELİRLENMESİNE, 06.11.2014 gününde oybirliğiyle karar verildi.
