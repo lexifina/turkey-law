@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2013/26392 E. , 2014/22090 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm : Sanık ... hakkında; 85/2, 62, 53/6, 63. maddeleri gereğince mahkumiyet Sanık ... hakkında; 85/2, 62. maddeleri gereğince mahkumiyet
+
+Taksirle öldürme suçundan sanıkların mahkumiyetlerine ilişkin hükümler, sanıklar müdafileri tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanık ...'in sahibi ve işleticisi olduğu akaryakıt istasyonu önündeki orta refüj aralığını karayollarından izin almaksızın ve defalarca kaldırılmasına rağmen stabilize malzeme ve özel çelik kafes sistemleri kullanmak suretiyle refüj aralığında mevcut hendeği kapatarak bu istasyona orta refüj üzerinden giriş ve çıkışı sağladıkları, sanık ...'nin idaresindeki kamyon ile petrol istasyonundan çıkarak orta refüj aralığından karşı yöne geçmek amacıyla dönüş yapmak istediği sırada katılan ...'ın idaresindeki otomobille seyri sırasında orta refüj aralığında bekleyen ve orta refüj aralığına sığmayan, arka kısmının sol şeridi tamamen sağ şeridi ise kısmen kapatan kamyonun sol yan arka kısmına çarparak kendisinin ve yanındaki bir kişinin yaralanması, iki kişinin de ölmesi şeklindeki olayda mahkemenin kabulünde dolayısıyla kamyon sürücüsü ve akaryakıt istasyonu yetkilisi sanığın meydana gelen sonuçtan sorumlu tutulmasında bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık ... müdafiinin bir nedene dayanmayan, sanık ... müdafiinin eksik incelemeye, bilirkişi raporlarının çelişkili olduğuna, karayolları hakkında dava açılması gerektiğine ilişkin temyiz itirazlarının reddiyle, hükmün istem gibi ONANMASINA, 06/11/2014 tarihinde oybirliğiyle karar verildi.
