@@ -1,0 +1,6 @@
+10. Hukuk Dairesi 2014/17361 E. , 2014/22964 K.
+
+"İçtihat Metni"
+... Başkanlığı adına Av. ... ... ... ile ...-... İnş. San. A.Ş. adına Av. ... ... ...-... ... İnş. Tic. Ltd. Şti. adına Av. ... ... ...-... ... ... ... İnş. Nak. San. ve Tic. A.Ş. arasındaki dava hakkında ... .... İş Mahkemesinden verilen ........2013 günlü ve 2006/127-2013/1184 sayılı hükmün, davacı Kurum vekili, davalılar ... İnş. San. A.Ş., ... Yapı İnş. Tic. Ltd. Şti. vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+
+Davalı ... ... ... ... İnş. Nak. San. ve Tic. A.Ş.'nin 28.01.2005 tarihinde münfesih olduğu, ... .... Asliye Ticaret Mahkemesinin 01.05.2008 tarih 2007/138 E., 2008/201 K. sayılı kararıyla şirketin ihyasına karar verildiği, giyabi hükmün tasfiye memuruna tebliğ edilmediği anlaşılmış olmakla, Mahkamece, ihyasına karar verilen davalı ... ... Hazır ... İnş. Nak. San. ve Tic. A.Ş. tasfiye memurlarına, gıyabi hükmün yöntemince tebliğ edilerek, temyiz süresi geçtikten ve gerektiğinde 6100 sayılı Hukuk Muhakemeleri Kanununun geçici .... maddesindeki düzenleme gereği, Hukuk Usulü Muhakemleri Kanununun 432. maddesindeki prosedür işletildikten sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, temyiz itirazlarının bu noksanlıklar giderilip dosya geldikten sonra incelenmesine, 06.....2014 gününde oybirliğiyle karar verildi.
