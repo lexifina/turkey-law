@@ -1,0 +1,5 @@
+15. Hukuk Dairesi 2014/3061 E. , 2014/6341 K.
+
+"İçtihat Metni"Davacı ... İşletmeleri Genel Müdürlüğü (Eski Ünvanı ... Holding A.Ş.) ile davalılar 1-...2-M....3-...4-... 5-H. ... 6-... mirasçıları a-... b-... c-... ... 7-... 8-... müdahil ... A.Ş. Genel Müdürlüğü arasındaki davadan dolayı ... 16. Asliye Ticaret Mahkemesince verilen 18.09.2012 gün ve 2011/66-2012/193 sayılı hükmü onayan Dairemizin 10.07.2013 gün ve 2013/1396-4518 sayılı ilamı aleyhinde davacı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilâmında benimsenen gerektirici sebeplere göre HUMK’nın 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteğinin REDDİNE ve HUMK’nın 442. maddesi hükmünce 226,00 TL para cezasının karar düzeltme isteyen davacıya yükletilmesine, 06.11.2014 gününde oybirliğiyle karar verildi.
