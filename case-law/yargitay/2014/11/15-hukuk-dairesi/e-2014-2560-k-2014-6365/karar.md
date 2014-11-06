@@ -1,0 +1,7 @@
+15. Hukuk Dairesi 2014/2560 E. , 2014/6365 K.
+
+"İçtihat Metni"Mahkemesi :Ticaret Mahkemesi
+
+Yukarıda tarih ve numarası yazılı bozmaya uyularak verilen hüküm taraf vekillerince temyiz edilmiş, davalı-k.davacı vekili tarafından duruşma istenmiş olmakla duruşma için tayin edilen günde davacı-k.davalı vekili Avukat ... geldi. Davalı-k.davacı vekili gelmedi. Temyiz dilekçelerinin süresi içinde verildiği anlaşıldıktan ve hazır bulunan davacı-k.davalı avukatı dinlendikten sonra vaktin darlığından ötürü işin incelenerek karara bağlanması başka güne bırakılmıştı. Bu kere dosyadaki kağıtlar okunduktan sonra işin gereği konuşulup düşünüldü:
+- K A R A R -
+Dosyadaki yazılara ve mahkemece uyulan bozma kararı gereğince inceleme yapılarak hüküm verilmiş olmasına, delillerin takdirinde bir isabetsizlik bulunmamasına ve bozmanın şümulü dışında kalarak kesinleşen cihetlere ait temyiz itirazlarının incelenmesinin artık mümkün olmamasına göre tarafların yerinde bulunmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 1.100,00 TL duruşma vekâlet ücretinin davacı-karşı davalıdan alınarak Yargıtay'daki duruşmada vekille temsil olunan davalı-karşı davacıya verilmesine, Yargıtay duruşmasında vekille temsil edilmediğinden davacı-karşı davalı yüklenici yararına vekâlet ücreti takdirine yer olmadığına, aşağıda yazılı bakiye 7.512,40 TL temyiz ilam harcının temyiz eden davalı-k.davacıdan alınmasına, karara karşı tebliğ tarihinden itibaren 15 gün içinde karar düzeltme isteminde bulunulabileceğine 06.11.2014 gününde oybirliğiyle karar verildi.
