@@ -1,0 +1,11 @@
+11. Hukuk Dairesi 2014/12095 E. , 2014/16974 K.
+
+"İçtihat Metni"MAHKEMESİ : İSTANBUL ANADOLU 1. FİKRÎ VE SINAÎ HAKLAR HUKUK MAHKEMESİ
+
+Taraflar arasında görülen davada.... Fikrî ve Sınaî Haklar Hukuk Mahkemesi’nce verilen 27/03/2013 gün ve 2012/242-2013/87 sayılı kararı onayan Daire’nin 03/04/2014 gün ve 2013/16118-2014/6559 sayılı kararı aleyhinde davacılar vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği görüşülüp düşünüldü:
+Davacılar vekili, müvekkillerinin yurt dışında dava konusu edilen markalar ilk defa ihdas ve öncelikli olarak kullanıp tanıttığını, davalının “e-type by korle” ibaresini yurt dışında tescilli olduğunu bildiği halde bilerek kötü niyetli olarak TPE nezdinde kendi adına tescil ettirdiğini ileri sürerek, davalı markasının hükümsüzlüğüne karar verilmesini talep ve dava etmiştir.
+Davalı vekili, kesin hüküm nedeni ile davanın reddinin gerektiğini savunmuştur.
+Mahkemece, tarafları ve dava sebebi aynı olan Ankara 1. Fikri Sınai Haklar Hukuk Mahkemesi'nin 2007/182 Esas 2009/234 Karar sayılı ilamı 08/03/2010 tarihinde kesinleştiğinden davanın usulden reddine dair verilen kararın davacılar vekili tarafından temyiz edilmesi üzerine karar Dairemizin 03.04.2014 günlü ilamıyla onanmıştır.
+Davacılar vekili bu kez karar düzeltme isteminde bulunmuştur.
+Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre, davacılar vekilinin HUMK’nın 440. maddesinde sayılan hallerden hiçbirisini ihtiva etmeyen karar düzeltme isteğinin reddi gerekir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacılar vekilinin karar düzeltme isteğinin HUMK’nın 442. maddesi gereğince REDDİNE, alınması gereken 52,40 TL karar düzeltme harcı peşin ödenmiş olduğundan yeniden alınmasına yer olmadığına, 3506 sayılı Yasa ile değiştirilen HUMK'nın 442/3. maddesi hükmü uyarınca, takdiren 228,00 TL para cezasının karar düzeltilmesini isteyen davacılardan alınarak Hazine’ye gelir kaydedilmesine, 06/11/2014 tarihinde oybirliğiyle karar verildi.
