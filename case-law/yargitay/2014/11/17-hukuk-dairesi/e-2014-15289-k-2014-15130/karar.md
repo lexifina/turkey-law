@@ -1,0 +1,12 @@
+17. Hukuk Dairesi 2014/15289 E. , 2014/15130 K.
+
+"İçtihat Metni"MAHKEMESİ :İş Mahkemesi
+
+Taraflar arasındaki tazminat hukukuna ilişkin davada ... 14. Asliye Hukuk ve ... 19.İş Mahkemelerince ayrı ayrı görevsizlik kararı verilmesi nedeni ile yargı yerinin belirlenmesi için gönderilen dosya içindeki tüm belgeler incelendi, gereği düşünüldü:
+- K A R A R –
+Dava, davacının trafik kazası sonucu yaptığı sağlık harcamalarının tazmini istemine ilişkindir.
+Asliye Hukuk Mahkemesince, Sosyal Sigortalar ve Genel Sağlık Sigortası Kanununda tanımlanan şekilde sigortalı olan davacının yaptığı sağlık harcamalarını kurumdan talep ettiği, bu durumda uyuşmazlığın anılan yasadan kaynaklandığı, anılan yasadan çıkan uyuşmazlıkların aynı yasanın 101. maddesi gereğince İş Mahkemelerinde çözümlenmesi gerektiği gerekçesiyle, görevsizlik kararı verilmiştir.
+İş Mahkemesi ise, uyuşmazlığın Sosyal Sigortalar ve Genel Sağlık Sigortası Kanunundan değil, 2918 sayılı Trafik Yasasından kaynaklandığı gerekçesiyle görevsizlik yönünde hüküm kurmuştur.
+Somut olayda, davacının ,davasında, 6111 sayılı yasanın 59. maddesi ile yapılan değişiklik sonucu 2918 sayılı Trafik Yasasının 98. maddesi ne dayandığı ,söz konusu maddede ise aynen " Sağlık hizmet bedellerinin ödenmesi : Trafik kazaları sebebiyle üniversitelere bağlı hastaneler ve diğer bütün resmi ve özel sağlık kurum ve kuruluşlarının sundukları sağlık hizmet bedelleri, kazazedenin sosyal güvencesi olup olmadığına bakılmaksızın Sosyal Güvenlik Kurumu tarafından karşılanır" şeklinde olduğu anlaşılmıştır.
+Dosya kapsamından,davacı trafik kazası geçirmesi üzerine, özel sağlık kuruluşunda tedavi gördüğü,. Trafik kazası sonucu tedavi nedeniyle yaptığı sağlık harcamalarını 2918 sayılı Trafik Yasasının 98. maddesine istinaden, Sosyal SigortalarKurumundan talep ettiği anlaşılmıştır. Bu durumda davacı, her ne kadar, 6111 sayılı yasanın 59. maddesi ile yapılan değişiklik sonucu 2918 sayılı trafik Yasasının 98. maddesine dayanmış isede, uyuşmazlık 2918 sayılı Trafik Yasasından değil, Trafik kazası sebebiyle Sosyal Güvenlik Kurumu tarafından karşılanması gereken sağlık hizmet bedellerinin tahsiline ilişkin olduğu anlaşılmakla uyuşmazlığın ... 19. İş Mahkemesinde görülüp sonuçlandırılması gerekmektedir.
+SONUÇ:Yukarıda açıklanan nedenlerle 6100 sayılı HMK.nun 21. Ve 22. Maddeleri gereğince ... 19.İş Mahkemesinin YARGI YERİ OLARAK BELİRLENMESİNE 06.11.2014 tarihinde oybirliğiyle karar verildi.
