@@ -1,0 +1,6 @@
+10. Hukuk Dairesi 2014/19546 E. , 2014/22911 K.
+
+"İçtihat Metni"
+... adına Av. ... ile ... Başkanlığı adına Av. ... aralarındaki dava hakkında ... .... İş Mahkemesinden verilen ........2013 günlü ve 2013/404-2013/767 sayılı hükmün, davacı avukatı tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Yaşlılık aylığının iptaline ilişkin kurum işleminin iptali, aylığın yeniden bağlanması ve ödenmeyen aylıkların ödenmesi istemine ilişkin olan davada;
+Davacıya ait ... sicil dosyasında yer alan ...’na ait 26.02.1998 gün 330058 varide numarasıyla intikal ettiği anlaşılan ve içeriğinde 08.02.1989-30.05.1997 arası oda kaydı ile bağımsız çalışmaya ilişkin diğer meslek kuruluş kayıtları(vergi-sicil) bulunan belgenin; davalı Kuruma, sigortalı ... tarafından doğrudan veya ... Şoförler ve Otomobilciler Odası tarafından düzenlenerek,sigortalıya elden verilmeksizin, doğrudan kuruma ibraz edilip edilmediği,26.02.1998 gün ve 33058 no’lu evrak varide numarası ile gelen evrak kayıt bilgilerinden yararlanılarak davalı kurumdan sorulması ve konuya ilişkin ilgili kayıt ve belgelerin davalı Kurumdan celbi ile eklendikten sonra dosyanın incelenmek üzere gönderilmesi için mahalline GERİ ÇEVRİLMESİNE, 06.....2014 günü oybirliği ile karar verildi.
