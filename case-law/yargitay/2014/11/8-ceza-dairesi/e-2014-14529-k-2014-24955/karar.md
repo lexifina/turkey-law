@@ -1,0 +1,21 @@
+8. Ceza Dairesi 2014/14529 E. , 2014/24955 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 6136 sayılı Yasaya aykırılık ve görevi yaptırmamak için direnme ve hakaret
+HÜKÜM : Sanık ... hakkında 6136 sayılı Yasaya aykırılık ve görevi yaptırmamak için direnme ve hakaret suçlarından hükümlülük ve müsadere,
+Sanık ... hakkında hakaret suçundan hükümlülük,
+
+Gereği görüşülüp düşünüldü:
+1- Sanık ... hakkında hakaret ve görevi yaptırmamak için direnme suçlarından kurulan hükümlere yönelik temyiz itirazlarının incelenmesinde;
+Sanık yargılama sürecindeki tutum ve davranışlarını gözeterek edindiği kanaate göre dosya içeriğine uygun şekilde, takdirde zaafiyete düşmeden hükmün açıklanmasının geri bırakılmasına yer olmadığına karar veren mahkemenin takdirinde bir isa- betsizlik görülmediğinden tebliğnamedeki bozma düşüncesine iştirak edilmemiş ve birden fazla kamu görevlisine karşı görevi yaptırmamak için direnme suçundan hükmolunan cezanın TCK.nun 43/2. maddesinde düzenlenen zincirleme suç hükümlerine göre arttırılması gerektiğinin gözetilmemesi aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin soruşturma sonucunda oluşan inanç ve takdirine, suçun oluşumuna ve niteliğine uygun kabul ve uygulamasına, hukuka uygun, yasal ve yeterli olarak açıklanan gerekçeye göre sanık müdafiinin, suçun sabit olmadığına ve lehe hükümlerin uygulanmadığına yönelik temyiz itirazları yerinde görülmediğinden reddiyle hükümlerin oybirliğiyle (ONANMASINA),
+2- Sanık ... hakkında 6136 sayılı Yasaya aykırılık suçundan kurulan hükme yönelik temyize gelince;
+Sanığın yargılama sürecindeki tutum ve davranışlarını gözeterek edindiği
+kanaate göre dosya içeriğine uygun şekilde, takdirde zaafiyete düşmeden hükmün açıklanmasının geri bırakılmasına yer olmadığına karar veren mahkemenin takdirinde bir isabetsizlik görülmediğinden tebliğnamedeki bozma düşüncesine iştirak edilmemiştir.
+Yapılan duruşmaya, toplanıp karar yerinde gösterilen kanıtlara, mahkemenin yargılama sonuçlarına uygun olarak oluşan kanaat ve takdirine göre yerinde görülmeyen sair itirazların reddine, ancak:
+Suç tarihi itibariyle 5252 sayılı Yasanın 4, 5/2. maddelerine göre; hapis cezası yanında tayin olunan temel adli para cezasının 450 TL olduğu gözetilmeden suç tarihinden sonra 08.02.2008 günü yürürlüğe giren 5728 sayılı Yasa ile değişik 6136 sayılı Kanunun 13/3. madde ve fıkrasına göre fazla ceza tayini,
+Yasaya aykırı ise de, yeniden yargılama yapılmasını gerektirmeyen bu hususun, 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nun 322. maddesi gereğince düzeltilmesi mümkün bulunduğundan, hükümde yer alan ''30 gün'' ibaresi yerine, ''450 TL'' ye indirilmesi ve gün karşılığı para cezasının 600 TL adli para cezasına çevrilmesiyle ilgili fıkranın çıkarılması suretiyle hükmün oybir- liğiyle (DÜZELTİLEREK ONANMASINA),
+3- Sanık ... hakkında hakeret suçundan kurulan hükme yönelik temyiz itirazlarının incelenmesinde;
+Yerinde görülmeyen sair itirazlarının reddine, ancak:
+Sanığın adli sicil kaydında yer alan sabıkasının silinme koşullarının oluştuğu anlaşılmakla, 5271 sayılı CMK.nun 231. maddesinin 6. fıkrasının (a) bendinde; sanığın daha önce kasıtlı bir suçtan mahkum olmamış bulunması koşulu, (b) bendinde; mah- kemece, sanığın kişilik özellikleri ile duruşmadaki tutum ve davranışları gözönünde bulundurularak yeniden suç işleyemeyeceği hususunda kanaate varılması ve (c) bendinde; suçun işlenmesiyle mağdurun veya kamunun uğradığı zararın aynen iadesi, suçtan önceki hale getirme veya tazmin suretiyle tamamen giderilmesi hükmü getirilmiş olmakla, atılı suç yönünden karşılanması gereken bir zarar bulunmaması sebebiyle suç tarihi itibariyle sabıkasız bulunduğu anlaşılan sanığın kişiliği ile duruşmadaki tutum ve davranışları irde- lenmeden, yasal ve yetersiz gerekçeyle "zararın giderilmediği ve sanığın sabıkalı oluşu" şeklinde yetersiz gerekçe ile hükmün açıklanmasının geri bırakılmasına yer olmadığına karar verilmesi,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş oldu- ğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi gereğince (BOZULMASINA), 06.11.2014 gününde oybirliğiyle karar verildi.
