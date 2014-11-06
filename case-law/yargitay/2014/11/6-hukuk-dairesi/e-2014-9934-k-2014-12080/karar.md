@@ -1,0 +1,11 @@
+6. Hukuk Dairesi 2014/9934 E. , 2014/12080 K.
+
+"İçtihat Metni"MAHKEMESİ : İstanbul 19. İcra Hukuk Mahkemesi
+TARİHİ : 11/03/2014
+NUMARASI : 2013/777-2014/192
+
+İcra mahkemesince verilmiş bulunan yukarıda tarih ve numarası yazılı karar, davacı ve davalı tarafından süresi içinde temyiz edilmiş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Davacı alacaklı tarafından davalı borçlu hakkında kira alacağının tahsili amacıyla tahliye istekli olarak başlatılmış olan icra takibine davalı borçlunun itirazı üzerine davacı alacaklı İcra Mahkemesine başvurarak itirazın kaldırılmasını ve inkar tazminatına hükmedilmesini istemiştir. Mahkemece itirazın kaldırılması isteminin kabulüne, tazminat talebinin reddine karar verilmesi üzerine karar davacı ve davalı tarafından temyiz edilmiştir.
+Takipte dayanılan ve karara esas alınan 09.11.2012 başlangıç tarihli ve üç yıl süreli kira sözleşmesi konusunda taraflar arasında bir uyuşmazlık bulunmamaktadır. Davacı tarafından İstanbul 12. İcra Müdürlüğünün 2012/11801 esas sayılı dosyası ile 20.06.2012 tarihinde, davalı şirket aleyhine başlatılan icra takibinde toplam 19.624,83-TL asıl, 2.732,43-TL faiz alacağının tahsili talep edilmiş olup bu istek üzerine düzenlenen 13 örnek ödeme emri kiracı şirkete tebliğ edilememiştir. İ.İ.K’nun 269.maddesinde ödeme emrinin tebliğinden sonra borçlunun itiraz sebeplerini icra dairesine bildirip yasal ödeme süreleri geçtikten sonra alacaklının merciden itirazın kaldırılması ve tahliye isteyebileceği öngörülmüştür. Ödeme emri tebliğ edilmediğinden henüz itiraz hakkı doğmamış olup anılan maddedeki süreler işlemez. Borçlunun haricen icra takibini öğrenip, icra dairesine itiraz etmesi yasanın emredici hükümleri karşısında sonuca etkili değildir. Bu durumda mahkemece, bu nedenle istemin reddine karar verilmesi gerekirken yazılı şekilde karar verilmesi doğru değildir.
+Karar bu nedenle bozulmalıdır.
+SONUÇ: Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulü ile 6100 sayılı HMK.ya 6217 Sayılı Kanunla eklenen geçici 3.madde hükmü gözetilerek HUMK.nın 428 ve İİK.nın 366.maddesi uyarınca kararın BOZULMASINA, bozma nedenine göre davacıların temyiz itirazlarının bu aşamada incelenmesine yer olmadığına, istek halinde peşin alınan temyiz harcının temyiz edene iadesine, 06/11/2014 tarihinde oybirliğiyle karar verildi.
