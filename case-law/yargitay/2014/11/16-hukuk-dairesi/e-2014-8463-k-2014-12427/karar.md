@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2014/8463 E. , 2014/12427 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+DAVA TÜRÜ : KADASTRO
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca duruşmalı olarak incelenmesi istenilmekle; duruşma için belli edilen gün ve saatte temyiz eden ... vekili Avukat .... geldi. Aleyhine temyiz istenilen taraftan gelen olmadı. Gelen tarafın yüzüne karşı duruşmaya başlandı. Sözlü açıklamaları dinlendikten sonra duruşmanın bittiği bildirildi. Süresi içinde inceleme raporu ve dosyadaki belgeler okundu. GEREĞİ GÖRÜŞÜLDÜ:
+7201 sayılı Tebligat Kanunu’nun 29/2. maddesi ile aynı kanunun uygulamasına ilişkin Tebligat Yönetmeliğinin 49/1- b maddesi gereğince; ilanen tebliğ olunacak evrak ile ilan suretinin bir ay süreyle tebliği çıkaran mercide herkesin kolayca görebileceği bir yere asılması zorunludur. Dairemizin geri çevirme kararı uyarınca düzenlenmiş tarihsiz, mahkeme hakimi ve katibi tarafından imzalanmış tutanaktan, anılan maddeler gereğince mahkeme ilanının yapılmadığı ve ilgili askı tutanağının da düzenlenmediği anlaşılmaktadır. Bu durumda ilanen yapılan tebligat geçersiz olacaktır. Bu nedenlerle; anılan yasa ve yönetmelik hükümleri uyarınca ilanen tebligatı yapılan evrak ve ilan örneğinin mahkemede yöntemince bir ay süreyle ilan edilmesi ile bu şekilde ilanen tebliğat sürecinin tamamlanması, bu konuda düzenlenecek tutanağın dosya içine konulması; bundan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 06.11.2014 gününde oybirliğiyle karar verildi.
