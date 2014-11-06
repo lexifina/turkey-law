@@ -1,0 +1,13 @@
+12. Ceza Dairesi 2014/17445 E. , 2014/22084 K.
+
+"İçtihat Metni"Tebliğname no : 12 - 2014/67859
+Mahkemesi : Erciş 1. Asliye Ceza Mahkemesi
+Tarihi : 17/12/2013
+Numarası : 2012/345 – 2013/124
+Suç : Taksirle öldürme
+
+Taksirle öldürme suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın sair temyiz itirazlarının reddine, ancak;
+19.09.2005 günü saat 11.25 sıralarında geçirdiği araç dışı trafik kazası nedeniyle yaralanan ve saat 12.45 de hastaneye götürülen, burada da hayati tehlikesi yoktur denilerek 5 saat müşahade altında tutulup, tedavisi yapılarak evine gönderilen, ancak aynı gün tekrar rahatsızlanması nedeniyle aynı hastaneye götürülen 1920 doğumlu Hakkı Meydan'ın yapılan müdahalelere rağmen saat 17.45 te kurtarılamayarak ölmesi şeklindeki olayda, bozmadan sonra alınan Adli Tıp Kurumu 1. İhtisas Kurulunun 13.03.2013 tarihli raporuna göre dosyada mevcut grafilerde bilateral multipl kot kırığı, sağ klavikula kırığı, sol pnömothoraks cilt altı amfizemi, sağ ramus pubis superior ve inferior kırığı olduğu dikkate alındığında kırıkların tespit edilememesinin eksiklik olduğu, ancak kişide tespit edilen travmatik değişimlerin ağırlıkları ve kişinin yaşı da dikkate alındığında zamanında tespit edilerek uygun tedavisinin başlanması durumunda da kişinin kurtarılmasının kesin olmadığının belirtilmesi karşısında, sanığın eylemi ile netice arasında illiyet bağının kesin bir şekilde kurulamadığı, bu nedenle sanığın taksirle öldürme suçundan sorumlu tutulamayacağı, ancak bahsedilen raporlar ve tüm dosya kapsamından sanığın üzerine düşen görevleri yerine getirmediği ve eyleminin TCK'nın 257/2. maddesindeki görevi ihmal suçunu oluşturduğu gözetilmeksizin, yazılı şekilde taksirle öldürme suçundan mahkumiyetine karar verilmesi,
+Kabul ve uygulamaya görede; TCK'nın 52/4. maddesi gereğince, taksitlerden birinin ödenmemesi halinde, geri kalan kısmın tamamının tahsil edileceği ihtarından sonra, aynı madde gereğince “ödenmeyen adli para cezasının hapse çevrileceğinin” ihtar edilmesi yerine infaz aşamasında nazara alınması gereken 5275 sayılı Kanunun 106/3. maddesi gereğince ihtarına karar verilmesi,
+Kanuna aykırı olup, sanık müdafiinin temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu sebepten dolayı 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince isteme aykırı olarak BOZULMASINA, 06/11/2014 tarihinde oybirliğiyle karar verildi.
