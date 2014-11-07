@@ -1,0 +1,12 @@
+17. Hukuk Dairesi 2014/12955 E. , 2014/15412 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tazminat davasında ...52. Asliye Ticaret Mahkemesi ve ... 5. Asliye Hukuk Mahkemelerince ayrı ayrı görevsizlik kararı verilmesi nedeni ile yargı yerinin belirlenmesi için gönderilen dosya içindeki tüm belgeler incelendi, gereği düşünüldü:
+-K A R A R-
+Dava, davalının işlettiği gemide 2. kaptan olan davacının ödenmeyen ücret alacağı ile erken fesih nedeniyle bakiye ücret alacağının davalıdan tahsili istemine ilişkindir.
+... 51. Asliye Ticaret Mahkemesince; davalı geminin yabancı gemi olup Deniz İş Kanununun uygulanamayacağı gerekçesiyle görevsizlik kararı verilmiştir.
+...25. Asliye Hukuk Mahkemesi ise; davacı ile davalı arasındaki uyuşmazlıkta TTK hükümleri uygulanacağı gerekçesiyle görevsizlik yönünde hüküm kurmuştur.
+854 sayılı Deniz İş Kanunu’nun 1. maddesine göre “Bu kanun denizlerde, göllerde ve akarsularda Türk Bayrağını taşıyan ve yüz ve daha yukarı grostonalitonluk gemilerde bir hizmet akti ile çalışan gemiadamları ve bunların işverenleri hakkında uygulanır” denilerek, Deniz İş Kanunu’nun kapsamı belirlenmiştir. Gemiler aracılığı ile yapılan deniz taşıma işleri ayrı bir yasaya tabi olduğundan 4857 sayılı İş Kanunu’nun kapsamı dışında bırakılmıştır. Gemi yabancı ülke bayrağı taşıyor veya gemi Türk bayraklı olsa bile yüz grostonlitonluk değil ise, bu gemide çalışanlar hakkında Deniz İş Kanunu uygulanmayacaktır. İş ilişkisine dayalı bir uyuşmazlıkta işçi deniz taşıma işinde çalışır, ancak çalıştığı gemi Deniz İş Kanunu kapsamında kalmaz ise uyuşmazlığın Borçlar Kanunu hükümlerine göre genel mahkemede çözümleneceği açıktır. Ancak gemi ticaret gemisi ise deniz ticareti hükümlerine tabi olması nedeni ile özel ihtisas mahkemesi görevli olabilir.
+Somut olayda; davacının davalının işlettiği gemide 2. kaptan olarak çalıştığı, çalıştığı geminin yabancı bayrak taşıdığı, geminin ticaret gemisi olduğu, yabancı bayrak taşıması nedeni ile deniz taşıma işinde çalışan davacının Deniz İş Kanunu hükümlerinden yararlanmadığı, hakkında genel hükümlere göre yürütülecek yargılamanın, geminin ticaret gemisi olması karşısında özel ihtisas mahkemesinde görülmesi gerektiği anlaşıldığından, buna göre uyuşmazlığın...52. Asliye Ticaret Mahkemesinde görülüp, sonuçlandırılması gerekmektedir.
+SONUÇ: Yukarıda açıklanan nedenlerle; HMK.’nun 21. ve 22. maddeleri gereğince ...52. Asliye Ticaret Mahkemesinin YARGI YERİ OLARAK BELİRLENMESİNE, 07.11.2014 gününde oybirliğiyle karar verildi.
