@@ -1,0 +1,8 @@
+8. Hukuk Dairesi 2013/24056 E. , 2014/20523 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+DAVA TÜRÜ : Tespit
+
+Adalet Bakanlığı Bilgi İşlem Dairesi Başkanlığı'nın 30.12.2013 tarih ve 9919 sayılı yazıları ile; dosyadaki tüm belgelerin taranarak sisteme aktarılması, dosyanın elektronik ortamda ...'a gönderilmesinin sağlanması, dosyada fiziki imkansızlık nedeniyle taranamamış belge varsa dosyanın fiziki olarak gitmesi seçeneğinin seçilerek temyiz formunun buna göre doldurularak, dosyanın fiziki olarak gönderilmesi gerektiği belirtilmiştir.
+Elektronik olarak Dairemiz'e gönderilen dava dosyasının UYAP ortamında incelenmesinde; gerekçeli kararın temyiz eden davacılar vekiline tebliğine ilişkin tebligat parçasının taranarak elektronik ortama aktarılmadığı görülmüştür. Bu nedenle temyiz isteminin süresinde olup olmadığı belirlenememektir. Hüküm, adı geçene tebliğ edilmiş ise tebligat parçasının bulunduğu yerden alınarak dosya arasına konulması ve kayıtlara dayanılarak tebliğ tarihinin açıklanması, karar hiç ya da usulüne uygun olarak tebliğe çıkarılmamış ise bu durumun tutanak ile belirlenmesi,
+Ayrıca dosyanın niteliği itibariyle sağlıklı bir temyiz incelemesi yapılabilmesi amacıyla UYAP ekranından dosyanın fiziki gönderilmesi seçeneği seçilerek temyize konu ... 3. Sulh Hukuk Mahkemesi'nin 2012/714 Esas-2013/863 Karar sayılı dava dosyası ve mahkemenin gerekçeli kararında bahsedilen ... 12. Sulh Hukuk Mahkemesi'nin 2012/187 Esas sayılı dava dosyası ile ... 1. Aile Mahkemesi'nin 2010/1139 Esas-2011/270 Karar sayılı dava dosyasının bulundukları yerden getirtilerek fiziki olarak gönderilmesi için dosyanın Yerel Mahkemesi'ne GERİ ÇEVRİLMESİNE, 07.11.2014 tarihinde oybirliğiyle karar verildi.
