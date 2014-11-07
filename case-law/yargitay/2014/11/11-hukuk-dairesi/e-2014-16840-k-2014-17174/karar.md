@@ -1,0 +1,10 @@
+11. Hukuk Dairesi 2014/16840 E. , 2014/17174 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :TİCARET MAHKEMESİ
+TUR NAK. SAN. A.Ş.
+
+Taraflar arasındaki dava, ticari satımdan kaynaklı alacak istemine ilişkindir.
+Uyuşmazlığın niteliğine ve tarafların sıfatına göre, dosyanın temyiz incelemesi, Yargıtay 19. Hukuk Dairesinin görevine girmektedir.
+SONUÇ: Yukarıdaki açıklanan nedenlerle, dosyanın görevli Yargıtay 19. Hukuk Dairesi Başkanlığı’na GÖNDERİLMESİNE, 07.11.2014 tarihinde oybirliğiyle karar verildi.
