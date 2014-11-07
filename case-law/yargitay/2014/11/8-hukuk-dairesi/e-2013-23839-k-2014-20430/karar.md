@@ -1,0 +1,8 @@
+8. Hukuk Dairesi 2013/23839 E. , 2014/20430 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+DAVA TÜRÜ : Muhdesat aidiyetinin tespiti
+
+Dava dosyası, inceleme için ...'a elektronik ortamda gönderilmiştir.
+Ulusal Yargı Ağı Bilişim Sistemi (UYAP) Kullanılarak ...'a elektronik ortamda gönderilen dosyaların, elektronik ortamda incelenebilmesi için, fiziki dosyadaki tüm evrakların "taranma" suretiyle elektronik ortama aktarılmış olması zorunludur. ( HMK md. 445). Hiç kaydedilmemiş veya sisteme kaydedildiği halde taranmamış, eksik yada hatalı taranmış veya usulüne uygun tarandığı halde doğru isimlendirilmemiş evrak barındıran dosyaların temyiz ve karar düzeltme incelemelerinin elektronik ortamda incelenebilmesi mümkün değildir. Açıklanan sebeple fiziki imkansızlık sebebiyle taranamayan belge varsa veya temyiz incelemesinin duruşmalı yapılması talep edilmiş ise dosyanın elektronik ortamda değil, fiziki olarak gönderilmesi, fiziki olarak gönderilen dosyaların da ayrıca elektronik ortamda gönderilmemesi gerekir.
+Dairemiz'e elektronik ortamda gönderilen ve sisteme kaydedilen dosyanın elektronik ortamda incelenmesinde; hükmün taraflara tebliğine ilişkin evraklar ile yargılama aşamasında yapılan diğer tebligatlara ilişkin tebliğ evrakları elektronik ortamda görüntülenememiştir. Bu halde dosyasının ...'ca elektronik ortamda inceleme imkanı bulunmamaktadır. Yukarıda belirtilen evraklarla beraber dosyanın bu halde incelemesi için fiziki olarak gönderilmesi; fiziki olarak gönderme halinde de; ayrıca elektronik ortamda gönderilmemesi için elektronik ortamda gönderilen dosyanın aynı ortamda Mahalli Mahkemesi'ne İADESİNE, 07.11.2014 tarihinde oybirliğiyle karar verildi.
