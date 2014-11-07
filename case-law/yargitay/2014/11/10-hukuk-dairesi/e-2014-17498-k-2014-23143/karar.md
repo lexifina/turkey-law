@@ -1,0 +1,12 @@
+10. Hukuk Dairesi 2014/17498 E. , 2014/23143 K.
+
+"İçtihat Metni"
+Mahkemesi :İş Mahkemesi
+Dava, hizmet tespiti istemine ilişkindir.
+Mahkemece, ilamında belirtildiği şekilde davanın kabulüne karar verilmiştir.
+Hükmün, davalılar vekillerince tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi ... tarafından düzenlenen raporla dosyadaki kâğıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+...-Dosyadaki yazılara, toplanan delillere ve hükmün dayandığı gerektirici sebeplere göre sair temyiz itirazlarının reddi gerekir.
+...-Dava, 506 sayılı Kanunun 79/.... maddesi uyarınca açılmış hizmet tespiti davasıdır. Bu tür sigortalı hizmetlerin tespitine ilişkin davalar, kamu düzenine ilişkindir. Bu nedenle özel bir duyarlılıkla ve özenle yürütülmeleri zorunludur. Bu çerçevede hak kayıplarının ve gerçeğe aykırı sigortalılık süresi edinme durumlarının önlenmesi, temel insan haklarından olan sosyal güvenlik hakkının korunabilmesi için, bu tür davalarda tarafların gösterdiği kanıtlarla yetinilmeyerek, gerekli araştırmaların re'sen yapılması ve kanıtların toplanması gerektiği göz önünde bulundurulmalıdır.
+Eldeki dosyada, davacının talebi, davalı işyerinde 01.01.1988-01.....1993 tarihleri arasında geçen çalışmalarının tespiti ile sigorta başlangıç tarihinin 01.01.1988 olarak tespiti istemine ilişkindir. Mahkemece talep konusu dönemdeki çalışmaların gerçek bir çalışma olması nedeniyle davanın kabulüne verilmiştir. Ancak davacının hizmet cetveline göre talep konusu dönem içerisinde yer alan 01.....1989-31.....1989 tarihleri arasında geçen dava dışı işyerinden 30 gün bildirim olması nedeniyle bu sürenin dışlanarak 01.01.1988-01.....1993 tarihleri arasında hizmet akdiyle çalıştığına karar verilmesi gerekirken mahkemece eksik inceleme ve yanılgılı değerlendirme sonucu, istemin aynen hüküm altına alınması, usul ve yasaya aykırı olup bozma nedenidir.
+Ne var ki, bu yanlışlığın giderilmesi, yeniden yargılamayı gerektirmediğinden, hüküm bozulmamalı, 01.....2011 tarihinde yürürlüğe giren 6100 sayılı Hukuk Usulü Muhakemeleri Kanunu’nun geçici .... maddesi yollaması ile 1086 sayılı Hukuk Usulü Muhakemeleri Kanununun 438. maddesi gereğince düzeltilerek onanmalıdır.
+SONUÇ: Hükmün ... nolu bendinin sonuna ‘01.....1989-31.....1989 tarihleri arasında dava dışı işyerinden yapılan bildirimlerin dışlanmasına’ sözcüklerinin yazılmasına ve hükmün bu şekliyle DÜZELTİLEREK ONANMASINA, 07.....2014 gününde oybirliğiyle karar verildi.
