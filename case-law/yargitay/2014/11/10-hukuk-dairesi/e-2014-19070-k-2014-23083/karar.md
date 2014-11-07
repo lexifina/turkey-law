@@ -1,0 +1,13 @@
+10. Hukuk Dairesi 2014/19070 E. , 2014/23083 K.
+
+"İçtihat Metni"Mahkemesi :İş Mahkemesi
+Davacı, ... ... sigortasına girdiği tarih Türkiye’de sigorta başlangıcı olarak esas alınarak yaşlılık aylığı bağlanması gerektiğinin tespitine karar verilmesini istemiştir.
+Mahkeme, ilamında belirtilen gerekçe ile davanın kısmen kabulüne karar vermiştir.
+Hükmün, tarafların avukatlarınca temyiz edilmesi üzerine, temyiz isteklerinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kâğıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+...-6100 sayılı Hukuk Muhakemesi Kanununun Geçici .... maddesinin (...). fıkra hükmü; “Bölge adliye mahkemelerinin, 26/.../2004 tarihli ve 5235 sayılı Adli Yargı İlk Derece Mahkemeleri ile Bölge Adliye Mahkemelerinin Kuruluş, Görev ve Yetkileri Hakkında Kanunun Geçici ... nci maddesi uyarınca Resmî Gazete’de ilan edilecek göreve başlama tarihine kadar, 1086 sayılı Kanunun temyize ilişkin yürürlükteki hükümlerinin uygulanmasına devam olunur.” şeklindedir.
+1086 sayılı HUMK’nın 434. maddesi gereğince, temyiz isteği, dilekçenin temyiz defterine kaydettirildiği tarihte yapılmış sayılır ve temyiz dilekçesi verilirken gerekli harç ve giderlerin tamamı ödenir. Temyiz harç ve giderlerinin ödenmemiş veya eksik ödenmiş olduğunun sonradan anlaşılması durumunda, karar veren hakim tarafından yedi günlük kesin süre tanınarak, bu süre içerisinde ödenmesi veya eksikliğin tamamlanması, aksi halde temyizden vazgeçmiş sayılacağı temyiz edene yöntemince ve yazılı olarak bildirilir. Ancak, temyiz harcının mahkeme kalemince hesaplanıp temyiz edenden istendiği halde süresinde ödenmediği belgelendirilmiş ise temyiz isteğinin reddi gerekir.
+Temyiz harcının ödenmesi için çıkarılan muhtıra 23.07.2014 tarihinde davacıya tebliğ edilmiş olup, harç yasada belirtilen yedi günlük süre geçtikten sonra 01.08.2014 tarihinde ödendiğinden, davacı vekilinin temyiz dilekçesinin reddine;
+...- Davalı Kurum vekilinin temyiz itirazlarının incelenmesine gelince;
+Kısmen reddine karar verilen davada Kurum lehine 1500,00 TL maktu vekalet ücreti yerine, eksik vekalet ücretine hükmedilmiş olması, usul ve yasaya aykırı olup, bozma nedenidir.
+Ne var ki; bu aykırılığın giderilmesi yeniden yargılama yapılmasını gerektirmediğinden hüküm bozulmamalı, 6100 sayılı HMK’nın geçici .... maddesindeki atıf gözetilerek, Hukuk Usulü Muhakemeleri Kanununun 438. maddesi gereğince düzeltilerek onanmalıdır.
+S O N U Ç : Hüküm fıkrasının Kurum lehine vekalet ücretine ilişkin yedinci bendinde yazılı “750,00 TL” rakamları silinerek yerine “1500,00 TL” rakamlarının yazılmasına ve hükmün bu şekilde DÜZELTİLEREK ONANMASINA, 07.....2014 gününde oybirliği ile karar verildi.
