@@ -1,0 +1,16 @@
+10. Hukuk Dairesi 2014/18146 E. , 2014/23109 K.
+
+"İçtihat Metni"
+Mahkemesi :İş Mahkemesi
+
+Dava, rücuen tazminat istemine ilişkindir.
+Mahkemece, ilamında belirtilen şekilde davanın kabulüne karar verilmiştir.
+Hükmün, davalı vekili tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi Dr. ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+...-Dosyadaki yazılara, toplanan delillere ve hükmün dayandığı gerektirici sebeplere göre; davalı, aşağıdaki bendin kapsamı dışındaki sair temyiz itirazlarının reddi gerekir.
+...-Davanın yasal dayanağını oluşturan 506 sayılı Yasanın 26.maddesindeki halefiyet ilkesi uyarınca, Kurumun rücu alacağı; hak sahiplerinin tazmin sorumlularından isteyebileceği maddi zarar (Tavan) miktarı ile sınırlı iken, Anayasa Mahkemesi’nin, ....03.2007 gün ve 26649 sayılı Resmi Gazetede yayınlanan 23.....2006 gün ve E:2003/..., K:2006/106 sayılı kararı ile 26.maddedeki “…sigortalı veya hak sahibi kimselerin işverenden isteyebilecekleri miktarla sınırlı olmak üzere…” bölümünün Anayasaya aykırılık nedeniyle iptali sonrasında, Kurumun rücu hakkının, yasadan doğan kendine özgü ve sigortalı, ya da, hak sahiplerinin hakkından bağımsız basit rücu hakkına dönüşmüş olması karşısında; iş kazası sonucu ölen sigortalının hak sahiplerine bağlanan ilk peşin sermaye değerli gelirin (toplam=81.137,71 TL) açıklanan ilkeler doğrultusunda, %60 kusur karşılığı 48.682,62 TL olmakla birlikte, talep gözetilerek ....188,51 TL ilk peşin değerli gelir tutarına hükmedilmesi gerekirken; yanılgılı değerlendirme sonucu eksik rücu alacağına hükmedilmesi, usul ve yasaya aykırı olup, bozma nedenidir.
+Ne var ki, belirtilen aykırılığın giderilmesi yeniden yargılamayı gerektirmediğinden karar bozulmamalı, ; 01.....2011 tarihinde yürürlüğe giren 6100 sayılı Hukuk Usulü Muhakemeleri Kanununun Geçici ... üncü maddesi yollamasıyla 1086 sayılı Hukuk Usulü Muhakemeleri Kanununun 438 inci maddesi gereğince düzeltilerek onanmalıdır.
+S O N U Ç : ...-Hükmün ... no’lu bendinde yer alan "Davanın kısmen kabulü" ibaresinin silinerek yerine "Davanın kabulü" ibaresinin yazılmasına “....822,52” rakamlarının silinerek, yerine, “....307,73 ” rakamlarının yazılmasına; "....703,30" rakamlarının silinerek yerine " ....188,51" rakamlarının yazılmasına, "fazlaya ilişkin talebin reddine" ibaresinin silinerek hüküm fıkrasından çıkartılmasına,
+...-Hükmün harca ilişkin ... no’lu bendinde yer alan “....217,46” rakamlarının silinerek, yerine, “....318,70” rakamlarının yazılmasına;
+...- Hükmün yargılama giderine ilişkin .... bendinde yer alan "davanın kabul ve red oranı dikkate alınmak suretiyle ....193,72 TL'nin" ibaresinin silinerek hüküm fıkrasından çıkartılmasına,
+...-Hükmün davacı lehine vekalet ücreti hükmedilmesine ilişkin ... no'lu bendinde yer alan "....138,70" rakamlarının silinerek yerine "....316,84"rakamlarının yazılmasına,
+...-Hükmün davalı lehine vekalet ücreti hükmedilmesine ilişkin ... no’lu bendinin tamamen silinerek hüküm fıkrasından çıkartılmasına ve kararın bu şekliyle DÜZELTİLEREK ONANMASINA, aşağıda yazılı temyiz harcının davalıdan alınmasına, 07.....2014 gününde oybirliği ile karar verildi.
