@@ -1,0 +1,13 @@
+10. Hukuk Dairesi 2014/23082 E. , 2014/23183 K.
+
+"İçtihat Metni"
+Mahkemesi :İş Mahkemesi
+
+Dava, hizmet tespiti ile sigorta primine esas kazanç (ücret) tutarının belirlenmesi istemine ilişkindir.
+Mahkemece, ilamında belirtildiği şekilde davanın kısmen kabulüne karar verilmiştir.
+Hükmün, davalılardan Kurum vekili tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+...-) Dosyadaki yazılara, toplanan delillere ve hükmün dayandığı gerektirici sebeplere göre, davalı Kurum vekilinin sair temyiz itirazlarının reddi gerekir.
+...-) Kuruma bildirilmesi gereken sigortalılık sürelerinin maddi hataya bağlı olarak fazla belirtilmesi,
+...-) Karar tarihinde yürürlükte bulunan Hukuk Usulü Muhakemeleri Kanunu'nun 388. ve 389. maddeleri (6100 sayılı Hukuk Muhakemeleri Kanunu'nun 297. maddesi) uyarınca, kararın anılan maddelerde tanımlanan unsurları taşıması ve “iki tarafa tahmil ve bahşedilen hakların şüphe ve tereddüdü mucip olmayacak surette gayet sarih ve açık yazılması gereklidir (taraflara yüklenen borç ve tanınan hakların, sıra numarası altında; açık, şüphe ve tereddüt uyandırmayacak şekilde gösterilmesi gereklidir)” yönündeki hükümlerinin, kararın yazımında dikkate alınmayarak, hükmün infazında tereddüt yaratacak şekilde, davacı lehine takdir edilen yargılama giderinin, davalılardan alınarak davacıya verilmesi gerekirken, yazılı şekilde karar verilmiş olması, usul ve yasaya aykırı olup, bozma nedenidir.
+Ne var ki, bu aykırılıkların giderilmesi yeniden yargılamayı gerektirmediğinden hüküm bozulmamalı, 01.....2011 tarihinde yürürlüğe giren 6100 sayılı Hukuk Muhakemeleri Kanunu’nun geçici .... maddesi yollaması ile 1086 sayılı Hukuk Usulü Muhakemeleri Kanununun 438. maddesi gereğince düzeltilerek onanmalıdır.
+SONUÇ: Hüküm fıkrasının tespite ilişkin bendinin tamamen silinerek, yerine “Davanın kısmen kabulü ile, davacının, davalı işverene ait 1002777.34 sicil sayılı işyerinde 01.09.1993-06.....1998 ve 01.02.1999-25.07.2008 tarihleri arasında hizmet akdine dayalı olarak asgari ücretle kesintisiz çalıştığının tespitine, fazlaya ilişkin talebinin reddine, tespit edilen dönem içinde Kuruma bildirimi yapılan sürelerin dışlanmasına" cümlesinin yazılmasına, hükmün yargılama giderine ilişkin ... nolu bendinde geçen "davalıdan'' sözcüğünün silinerek, yerine, “davalılardan müştereken ve müteselsilen” sözcüklerinin yazılmasına ve hükmün bu şekliyle DÜZELTİLEREK ONANMASINA, 07.....2014 gününde oybirliğiyle karar verildi.
