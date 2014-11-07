@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2014/19952 E. , 2014/18633 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Dolandırıcılık, resmi belgede sahtecilik
+HÜKÜM : Resmi belgede sahtecilik suçundan: Mahkumiyet, hükmün açıklanmasının geri bırakılması
+
+Sanık hakkında, resmi belgede sahtecilik ve dolandırıcılık suçlarından kamu davası açılmış, yapılan yargılama sonucunda; sanığın yüklenen suçlardan mahkumiyetine ve resmi belgede sahtecilik suçundan hükmün açıklanmasının geri bırakılmasına karar verildiği; ayrıntısı Ceza Daireleri Başkanlar Kurulu'nun 14.05.2013 tarih ve 20-26 E, K sayılı ve bu konudaki benzer kararlarında belirtildiği üzere; CMK'nun 231. maddesi uyarınca hükmün açıklanmasının geri bırakılmasına karar verilen resmi belgede sahtecilik suçunun, CMK'nun 231/12. maddesi uyarınca itiraza tabi olup ...Ağır Ceza Mahkemesinin 25.06.2012 gün ve 2012/723 D.iş sayılı kararı ile sanığın itirazının kesin olarak karara bağlanması nedeniyle temyizinin mümkün olmadığı, sadece dolandırıcılık suçundan verilen kararın temyize tabi olduğu anlaşılmakla; iddianamedeki sevk ve tavsife, temyizin kapsamına, Yargıtay Kanununun 14. maddesine göre temyiz inceleme görevi Yargıtay Yüksek 15. Ceza Dairesine ait olduğundan Dairemizin GÖREVSİZLİĞİNE, Dairemiz ile 15. Ceza Dairesi arasında doğan görev uyuşmazlığının giderilmesi için dosyanın Ceza Daireleri Başkanlar Kuruluna gönderilmesine, 07.11.2014 gününde oybirliğiyle karar verildi.
