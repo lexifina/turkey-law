@@ -1,0 +1,13 @@
+17. Hukuk Dairesi 2014/12797 E. , 2014/15386 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Gaipliğe karar verilmesi ve gaibin malvarlığının hazineye intikali istemine ilişkin davada ...1. Asliye Hukuk Mahkemesi ve ... 1. Sulh Hukuk Mahkemelerince ayrı ayrı görevsizlik kararı verilmesi nedeni ile yargı yerinin belirlenmesi için gönderilen dosya içindeki tüm belgeler incelendi, gereği düşünüldü:
+-K A R A R-
+Dava, kendisinden uzun süredir haber alınamayan kişinin gaipliğine karar verilmesi ve gaibin malvarlığının hazine adına intikaline karar verilmesi istemine ilişkindir.
+Asliye Hukuk Mahkemesince, 6100 sayılı HMK'nın 382/II-a-4. maddesi uyarınca talebin çekişmesiz yargı işlerinden olduğu gerekçesiyle görevsizlik kararı verilmiştir.
+Sulh Hukuk Mahkemesi ise, gaiplik ile birlikte talep edilen malvarlığının hazineye irad kaydedilmesine ilişkin davanın malvarlığı haklarına ilişkin dava olduğu gerekçesi ile görevsizlik kararı verilmiştir.
+Kanunda çekişmesiz yargı işlerinin neler olduğu, 6100 sayılı Hukuk Muhakemeleri Kanununun 382/I maddesine göre; "Çekişmesiz yargı, hukukun, mahkemelerce aşağıdaki üç ölçütten birine veya birkaçına göre bu yargıya giren işlere uygulanmasıdır..." hükmü ile "ilgililer arasında uyuşmazlık olmayan haller, ilgililerin ileri sürebileceği herhangi bir hakkın bulunmadığı haller ve hakimin re’sen harekete geçtiği haller ... " olmak üzere bu üç ölçütle çekişmesiz yargının genel çerçevesi belirlenerek mümkün olduğunca çekişmesiz yargı işleri sayılarak belirtilmiştir. Ancak bu sayma sınırlı olmadığından yasa maddesinde sayılmayan fakat çekişmesiz yargı ölçütlerini taşıyan diğer işlerin de çekişmesiz yargı işi olarak kabulü gerekir. Yani, 382. maddede sayılmamakla beraber çekişmesiz yargının ölçütlerinden birini veya
+birkaçını taşıyan bir iş de çekişmesiz yargı işi olarak değerlendirilmelidir.
+Somut olayda talep, 4721 sayılı Türk Medeni Kanunu'nun (TMK) 588. maddesinden kaynaklanan gaiplik ve malvarlığının intikali istemine ilişkindir. TMK'nın 588. maddesinden kaynaklanan davaların taşınmazın aynına (mal varlığına) yönelik olduğu gözetildiğinde, olayda 6100 sayılı Hukuk Muhakemeleri Kanunu'nun(HMK) 382. ve 383. maddelerinin uygulama yeri bulunmadığı, bu hali ile uyuşmazlığın HMK'nın 2. maddesi kapsamında kaldığı ve görevli mahkemenin Asliye Hukuk Mahkemesi olduğu anlaşıldığından uyuşmazlığın... 1. Asliye Hukuk Mahkemesinde görülerek sonuçlandırılması gerekmektedir.
+SONUÇ: Yukarıda açıklanan nedenlerle; 6100 Sayılı HMK.'nın 21. ve 22. maddeleri gereğince ... 1. Asliye Hukuk Mahkemesinin YARGI YERİ OLARAK BELİRLENMESİNE, 07.11.2014 gününde oybirliğiyle karar verildi.
