@@ -1,0 +1,10 @@
+21. Hukuk Dairesi 2014/15016 E. , 2014/23273 K.
+
+"İçtihat Metni"
+Davacı ... Vek.Av.... ile davalılar 1- Sosyal Güvenlik Kurumu Vek.Av...., 2- ... (İşler Ticaret) Vek.Av.... aralarındaki tespit davası hakkında Bakırköy 4. İş Mahkemesince verilen 04/12/2013 gün ve 455-643 Sayılı kararın Onanmasına ilişkin Dairemizin 08/04/2014 gün ve 2677-7200 Sayılı ilamına karşı davalardan Kurum vekili tarafından süresi içinde maddi hatanın düzeltilmesi yoluna başvurulmuş olmakla dosya incelendi. Gereği konuşulup düşünüldü.
+K A R A R
+İstek, nitelikçe maddi hatanın düzeltilmesi istemine ilişkindir.
+İş mahkemelerinden verilen kararlar ve buna bağlı Yargıtay ilamına karşı karar düzeltme yolu bulunmamaktadır. Ne var ki, Yargıtay onama ve bozma kararlarında maddi yanılgı bulunması halinde usuli kazanılmış haktan söz edilemeyeceği, giderek maddi yanılgının düzeltilmesi gerektiği Yargıtay'ın oturmuş ve yerleşmiş içtihatlarındandır.
+Her ne kadar yapılan incelemede temyiz incelemesinin temyiz eden davalılar yönünden yapıldığı ancak, Dairemizin 08/04/2014 gün ve 2014/2677 Esas, 2014/7200 Karar sayılı onama ilamında maddi hata (yazım hatası) sonucu davacı vekili temyiz etmediği halde temyiz etmiş gibi yazıldığı ve temyiz harcı yükletildiği anlaşılmış ve bu açık maddi hatanın düzeltilmesi gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle;
+Dairemizin 08/04/2014 gün ve 2014/2677 Esas, 2014/7200 Karar sayılı onama ilamında yer alan “Hükmün, davacı ve davalılardan ... vekilleri tarafından temyiz edilmesi üzerine” sözcüklerinin silinerek, yerine, “Hükmün davalılar vekilleri tarafından temyiz edilmesi üzerine” sözcüklerinin yazılmasına; ayrıca “davacı ve davalılardan ... vekillerinin yerinde bulunmayan bütün temyiz itirazlarının reddiyle” sözcüklerinin silinerek, yerine, “davalılar vekillerinin yerinde bulunmayan bütün temyiz itirazlarının reddiyle” sözcüklerinin yazılmasına, davacının temyizi olmadığından yapılan harç yükletilmesinin iptaline ve Dairemizin kararının bu şekilde düzeltilmesine, 10/11/2014 gününde oybirliğiyle karar verildi.
