@@ -1,0 +1,25 @@
+15. Ceza Dairesi 2013/2524 E. , 2014/18414 K.
+
+"İçtihat Metni"Tebliğname No : 11 - 2011/66310
+MAHKEMESİ : Kütahya 1. Ağır Ceza Mahkemesi
+TARİHİ : 04/11/2010
+NUMARASI : 2010/168 (E) ve 2010/278 (K)
+SUÇ : Nitelikli dolandırıcılık, resmi belgede sahtecilik
+
+Dosya incelenerek gereği düşünüldü;
+Dolandırıcılık suçunun oluşabilmesi için;
+Failin bir kimseyi, kandırabilecek nitelikte hileli davranışlarla hataya düşürüp, onun veya başkasının zararına, kendisine veya başkasına yarar sağlaması gerekmektedir. Hile nitelikli bir yalandır. Fail tarafından yapılan hileli davranış belli oranda ağır, yoğun ve ustaca olmalı, sergileniş açısından mağdurun inceleme olanağını ortadan kaldıracak nitelikte bir takım hareketler olmalıdır. Kullanılan hileli davranışlarla mağdur yanılgıya düşürülmeli ve bu yanıltma sonucu yalanlara inanan mağdur tarafından sanık veya bir başkasına haksız çıkar sağlanmalıdır. Hilenin kandırıcı nitelikte olup olmadığı olaysal olarak değerlendirilmeli, olayın özelliği, fiille olan ilişkisi, mağdurun durumu, kullanılmışsa gizlenen veya değiştirilen belgenin nitelikleri ayrı ayrı nazara alınmalıdır.
+Ticarî faaliyeti meslek olarak icra eden kişilerin, güvenilirliğini sağlamak amacıyla, bu suçun, tacir (kişisel olarak ticaretle uğraşan kimseler) veya şirket yöneticisi olan yada şirket adına hareket eden kişilerin ticarî faaliyetleri sırasında işlenmesi, TCK'nın 158/1-h bendinde nitelikli hâl kabul edilmiştir. Bu kavramlar Türk Ticaret Kanunu’nun ilgili hükümlerine göre belirlenecektir.
+Türk Ticaret Kanunu’nun 14. maddesinde, Tacir;
+"(1) Kişisel durumları ya da yaptığı işlerin niteliği nedeniyle yahut meslek ve görevleri dolayısıyla, kanundan veya bir yargı kararından doğan bir yasağa aykırı bir şekilde ya da başka bir kişinin veya resmî bir makamın iznine gerek olmasına rağmen izin veya onay almadan bir ticari işletmeyi işleten kişi de tacir sayılır. “denilmektedir.
+Ticaret şirketleri, aynı yasanın madde 124’de;
+(1) Ticaret şirketleri; kollektif, komandit, anonim, limited ve kooperatif şirketlerden ibarettir.
+(2) Bu Kanunda, kollektif ile komandit şirket şahıs; anonim, limited ve sermayesi paylara bölünmüş komandit şirket sermaye şirketi sayılır” şeklinde tanımlanmıştır.
+Kooperatif yöneticilerinin, kooperatifin faaliyeti kapsamında, dolandırıcılık suçunu işlemeleri de nitelikli hâl, kabul edilmiştir. Üye sayısı dolmasına rağmen, üyeliğe kabulün devamından bahsederek üye kayıt edilmiş gibi kişinin parasının alınması bu suç tipine örnek gösterilebilir. Kooperatif yöneticilerinin kimler olduğu 1163 sayılı Kooperatifler Kanunu’nun 55. ve devamı maddelerinde tanımlanmıştır. Madde 55 - Yönetim Kurulu, kanun ve ana sözleşme hükümleri içinde kooperatifin faaliyetini yöneten ve onu temsil eden icra organıdır. Yönetim Kurulu en az üç üyeden kurulur. Bunların ve yedeklerinin kooperatif ortağı olmaları şarttır. Yönetim Kurulu üyeliğine seçilen tüzel kişiler, temsilcilerinin isimlerini kooperatife bildirir.
+Bu suçun oluşabilmesi için, Tacir veya şirket yöneticisi olan ya da şirket adına hareket eden kişilerin dolandırıcılık suçunu ticari faaliyetleri sırasında işlemiş olmaları gerekir. Keza, kooperatif yöneticilerinin bu nitelikli halden cezalandırılabilmeleri için suçun kooperatifin faaliyeti kapsamında, işlenmesi gereklidir. Bu suçun faili tacir veya şirket yöneticisi yada şirket adına hareket eden kişi yada kooperatif yöneticisi olabilir.
+Sanığın Y. Isı Tic. Ltd.Şti.’nin yetkili ve sorumlusu olduğu, katılan Osman ‘dan aldığı malzemeler karşılığında Y. Isı Tic. Ltd. Şirketini lehtar gösterme suretiyle keşidecisi mağdur Ö. K. olan 27/10/2009 ve 27/11/2009 ödeme tarihli 750,00 TL bedelli iki adet sahte senet düzenleyerek ciro etmek suretiyle katılana verdiği, senetlerin ödenmemesi üzerine katılan tarafından protesto çekildiği, sanık ve mağdur hakkında icrada takibe konulduğu iddia edilen olayda;
+1-Y. Isı Tic. Ltd. Şirketi ile ilgili Ticaret Sicil Memurluğu’ndan ilgili evraklar getirtilerek sanığın şirketin yetkili ve sorumlusu olup olmadığı tespit edilip, Türk Ticaret Kanunu’nun 14. maddesinde tanımlandığı şekilde tacir taşıyıp taşımadığı tartışılmadan eksik inceleme ile yazılı şekilde hüküm kurulması,
+2-Ceza Genel Kurulu'nun 08/06/2010 tarihli ve 2010/11-98, 143 sayılı kararında da belirtildiği gibi, 5237 sayılı TCK'nın 43/1. maddesinde bulunan, “değişik zamanlarda” ifadesi nedeniyle zincirleme suç hükümlerinin uygulanabilmesi için, suçların mutlaka değişik zamanlarda işlenmesi gerekli olup somut olayda, sanığın suça konu senetleri aynı andaciro ederek katılana vermesi karşısında tek suç oluşacağı gözetilmeden yazılı şekilde fazla ceza tayini,
+Kabule göre de;
+3-Sanık hakkında nitelikli dolandırıcılık suçundan temel ceza tayini sırasında hürriyeti bağlayıcı cezanın alt sınırdan belirlendiği halde adli para cezasının alt sınırdan uzaklaşılarak tespit edilmesi,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, 10/11/2014 tarihinde oybirliği ile karar verildi.
