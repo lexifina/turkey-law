@@ -1,0 +1,10 @@
+23. Hukuk Dairesi 2014/8949 E. , 2014/7125 K.
+
+"İçtihat Metni"MAHKEMESİ : Antalya 2. İcra Hukuk Mahkemesi
+TARİHİ : 11/11/2013
+NUMARASI : 2013/679-2013/1141
+
+-KARAR-
+
+Dairemizin 26.05.2014 tarihli geri çevirme kararı kısmen yerine getirilmemiş olup, geri çevirme kararının 2 nolu bendiyle, şikayetçi vekilinin süre tutum dilekçesinin şikayet olunanlar vekillerine tebliğ edildiği halde, anılan şikayetçi vekili tarafından verilen 06.01.2014 tarihli gerekçeli temyiz dilekçesinin şikayet olunanlar vekillerine tebliğ edildiğine ilişkin belgelere dosyada rastlanılamadığı, şikayet olunanlar vekillerine şikayetçinin gerekçeli temyiz dilekçesi tebliğ edilmiş ise tebliğ belgelerinin dosyaya konulması, tebliğ belgeleri yok ise gerektiğinde tebliğ tarihinin saptanması için mahkeme ve posta idaresi kayıtları üzerinde gerekli inceleme yapılarak tebliğ tarihinin bildirilmesi, henüz tebliğ yapılmamış ise gerekli tebligatlar yapılarak temyize cevap süresinin beklenmesi için geri çevrilmesine karar verildiği halde, dosyanın bu bent yönünden geri çevirme gereği yerine getirilmeden Dairemize gönderildiği anlaşıldığından, 26.05.2014 tarihli geri çevirme kararının 2 nolu bendi doğrultusunda gerekli işlemlerin yapılması için dosyanın yerel mahkemesine ikinci kez geri çevrilmesi gerekmiştir. Avrupa İnsan Hakları Sözleşmesi’nin “adil yargılanma hakkı”na ilişkin 6. maddesinde öngörülen “davanın makul süre içinde görülmesi” kavramının zorunlu içeriğinden birisi de dosyaların temyiz incelemesi için süresinde ve eksiksiz biçimde Yargıtay’a gönderilmesidir. Bu nedenle hem iç hukuk açısından hem de Türkiye’nin tarafı olduğu uluslararası sözleşmeler bakımından uyuşmazlığın kesin hükümle sonuçlanmasına kadar geçen tüm süreçlerin titizlikle ve hızlı bir şekilde gerçekleştirilmesi bu işle görevli olanların sorumluluğu altındadır. Bu kez geri çevirme kararının aynen yerine getirilmesinde daha dikkatli ve özenli davranılmalıdır. Aksi durum yargılamanın uzamasına ve sorumluluk doğmasına neden olacaktır.
+SONUÇ: Yukarıda açıklanan nedenlerle, dosyanın yerel mahkemesine İKİNCİ KEZ GERİ ÇEVRİLMESİNE, 10.11.2014 tarihinde oybirliğiyle karar verildi.
