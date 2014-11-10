@@ -1,0 +1,5 @@
+17. Hukuk Dairesi 2014/16061 E. , 2014/15527 K.
+
+"İçtihat Metni" Davacılar ... vd. ile davalılar ... vd. arasındaki dava hakkında ... 1.Asliye Hukuk Mahkemesinden verilen 23.11.2012 gün ve 2005/240 Esas ve 2012/381 Karar sayılı hüküm Dairemizin 07.4.2014 gün ve 2013/5196-2014/5200 E/K. sayılı kararı ile onanmasına karar verilmişti. Süresi içinde davalı ... vekili tarafından kararın düzeltilmesi istenilmiş olmakla, dosya incelendi, gereği düşünüldü;
+-K A R A R-
+Dosya içeriğine, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre, 6100 Sayılı HMK.nun geçici 3. maddesinin 2. fıkrası delaletiyle, 1086 Sayılı HUMK.nun 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan davalı Hazine vekilinin karar düzeltme isteminin REDDİNE, aynı Yasanın 442. maddesi uyarınca 228,00 TL para cezasının davalı ...'ndan alınarak Hazineye gelir kaydettirilmesine, 492 Sayılı Harçlar Yasası'nın 13/J maddesi uyarınca davalı ...'ndan harç alınmamasına 10.11.2014 tarihinde oybirliğiyle karar verildi.
