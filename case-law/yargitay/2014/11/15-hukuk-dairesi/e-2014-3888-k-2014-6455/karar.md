@@ -1,0 +1,5 @@
+15. Hukuk Dairesi 2014/3888 E. , 2014/6455 K.
+
+"İçtihat Metni"Davacı ... Tekstil İth. İhr. San. ve Tic. Ltd.Şti. ile davalı İçişleri Bakanlığı ..., Birleşen 2006/235 Esas sayılı davada davacı ... Tekstil İth. İhr. San. ve Tic. Ltd.Şti. ile davalı İçişleri Bakanlığı ... arasındaki davadan dolayı ... 10. Asliye Ticaret Mahkemesince verilen 06.03.2012 gün ve 2011/418-2012/143 sayılı hükmü onayan Dairemizin 25.12.2013 gün ve 2012/6561-2013/7049 sayılı ilamı aleyhinde davacı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış, eksiklik nedeniyle mahalline iade edilen dosya ikmâl edilerek gelmiş olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilâmında benimsenen gerektirici sebeplere göre HUMK’nın 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteğinin REDDİNE ve HUMK’nın 442. maddesi hükmünce 226,00 TL para cezasının karar düzeltme isteyen davacıya yükletilmesine, 10.11.2014 gününde oybirliğiyle karar verildi.
