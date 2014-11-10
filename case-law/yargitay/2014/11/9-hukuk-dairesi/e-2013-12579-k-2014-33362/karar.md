@@ -1,0 +1,10 @@
+9. Hukuk Dairesi 2013/12579 E. , 2014/33362 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :İŞ MAHKEMESİ
+
+Y A R G I T A Y K A R A R I
+
+E-imzalı olarak imzalandığından bahisle gerekçeli karar fiziken imzalanmamış bir şekilde dosya temyiz incelemesine gönderilmiş ise de UYAP ortamından yapılan incelemede sadece yerel Mahkeme Hâkimi Sayın...’ın (34323) e-imza damgasının yer aldığı, kararın ilgili zabıt kâtibi Sayın ... (44847) tarafından e-imza ile imzalanmadığı, evrakın bu şekilde gönderildiği anlaşılmakla, gerekçeli kararın hükme katılan Hâkim ve kâtip tarafından imzalı bir suretinin gönderilmesi için dosyanın mahalline geri çevrilmesi gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenle, dosyanın mahalline GERİ ÇEVRİLMESİNE, 10.11.2014 gününde oybirliği ile karar verildi.
