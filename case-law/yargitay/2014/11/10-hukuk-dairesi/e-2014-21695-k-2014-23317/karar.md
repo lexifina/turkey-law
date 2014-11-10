@@ -1,0 +1,8 @@
+10. Hukuk Dairesi 2014/21695 E. , 2014/23317 K.
+
+"İçtihat Metni"
+... adına Av. ... ile ...-... Başkanlığı adına Av. ... ... ve ...-... ... Fabrikaları A.Ş. adına Av. ... arasındaki dava hakkında, ... .... İş Mahkemesi tarafından verilen ....07.2012 günlü ve 2011/630-2012/477 sayılı hükme yönelik tarafların vekillerinin temyiz talepleri hakkında Dairemizin ....05.2013 tarih ve 18694/10087 sayılı ilamı ile anılan mahkeme hükmünün düzeltilerek onanmasına karar verilmişti. Davalı Kurum vekili tarafından kararın düzeltilmesi istenilmiş olmakla dosya incelendi gereği konuşulup düşünüldü.
+
+Davalı Kurum vekilinin talebi üzerine yapılan inceleme sonucunda, davacı yönünden gerçekleşen itibari hizmet süresinin sigortalılık süresine eklenmesi gerektiğinin anlaşılması karşısında, Dairemizin ....05.2013 tarih ve 2012/18694 Esas 2013/10087 Karar sayılı ilamında yazım hatası sonucu, belirlenen itibari hizmet süresinin sigorta primi ödenmiş günlerine eklenmesine dair Düzeltilerek Onama kararı verildiği anlaşılmakla, maddi hataya dayalı bu yanlışlığın 6100 sayılı Hukuk Muhakemeleri Kanununun 304. maddesi uyarınca her zaman düzeltilmesinin mümkün bulunmasına göre, davalı Kurum vekilinin talebinin kabulü gerekir.
+
+SONUÇ: Dairemizin ....05.2013 tarih ve 2012/18694 Esas 2013/10087 sayılı ilamında hüküm kısmında geçen; “…bu sürenin sigorta primi ödenmiş günlerine itibari hizmet süresi olarak eklenmesi gerektiğinin tespitine, ... “ sözcüklerinin silinerek yerine “bu sürenin sigortalılık süresine itibari hizmet süresi olarak eklenmesi gerektiğinin tespitine,” sözcüklerinin yazılmasına ve anılan Dairemiz ilamındaki maddi hatanın Hukuk Muhakemeleri Kanununun 304. maddesi uyarınca DÜZELTİLMESİNE, ........2014 gününde oybirliğiyle karar verildi.
