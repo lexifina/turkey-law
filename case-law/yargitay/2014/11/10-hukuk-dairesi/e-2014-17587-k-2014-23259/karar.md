@@ -1,0 +1,14 @@
+10. Hukuk Dairesi 2014/17587 E. , 2014/23259 K.
+
+"İçtihat Metni"Mahkemesi : Simav Asliye Hukuk (İş) Mahkemesi
+Tarihi : 04.02.2014
+No : 2012/145-2014/74
+
+Dava, hizmet tespiti istemine ilişkindir.
+Mahkeme, ilâmında belirtildiği üzere davanın kabulüne karar vermiştir.
+Hükmün, davalılar Kurum vekili ve M.. A.. ile Altınbaşlar Plastik Mad. Ahşap Doğ. San. Tic. Ltd. Şti. tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi .. tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+Bu tür sigortalı hizmetlerin tespitine ilişkin davalar, kamu düzenine ilişkindir. Bu nedenle özel bir duyarlılıkla ve özenle yürütülmesi zorunludur. Bu çerçevede hak kayıplarının ve gerçeğe aykırı sigortalılık süresi edinme durumlarının önlenmesi, temel insan haklarından olan sosyal güvenlik hakkının korunabilmesi için, bu tür davalarda tarafların gösterdiği kanıtlarla yetinilmeyerek, gerekli araştırmaların re'sen yapılması ve kanıtların toplanması gerektiği göz önünde bulundurulmalıdır.
+506 sayılı Kanunun 3/II-B maddesinde, özel kanunda tarifi ve nitelikleri belirtilen çıraklar hakkında, çıraklık devresi sayılan süre içinde analık, malûllük, yaşlılık ve ölüm sigortaları ile bu kanunun 35 inci maddesi hükümlerinin uygulanmayacağı belirtilmiştir. Bu kapsamda; sigortalı ile işveren arasındaki hukuki ilişkinin niteliği ve sigortalının çırak olup olmadığı belirlenirken çalışma ilişkisi irdelenmeli, çıraklık sözleşmesinde akdi ilişkinin üstün niteliğinin çalışma yerine sigortalıya bir meslek ve sanatın öğretilmesi olduğu hususu gözetilmeli, sigortalının iş yerinde üretimle ilgili çalışmalara eylemli olarak katılması ve meslek ve sanat eğitiminin ikinci plânda tutulması, bir başka anlatımla sigortalının emeğiyle iş yeri ve işverene katkıda bulunması durumlarında çıraklık ilişkisinin söz konusu olamayacağı benimsenmelidir.
+Bu açıklamalar ışığı altında inceleme konusu dava değerlendirildiğinde; davacıya ait işe giriş bildirgesinde işverenin Simav Ticaret Meslek Lisesi, işe giriş tarihinin ise 14.09.1998 olduğu, davacının 3308 sayılı Kanuna göre düzenlenen ve davacının Simav Ticaret Meslek Lisesinde 1998-1999 yıllarında staj yapan öğrenci statüsünde yer aldığına ilişkin listelerin varlığı karşısında yazılı delillere itibar edilerek davanın reddine karar verilmesi gerekirken mahkemece yanılgılı değerlendirme sonucu yazılı şekilde hüküm kurulması, usul ve yasaya aykırı olup, bozma nedenidir.
+O hâlde, davalı Kurum vekili ve diğer davalıların bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ: Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA, temyiz harcının istek halinde davalılardan M.. A.. ve A.. Plastik Mad. Ahşap Doğ. San. Tic. Ltd. Şti.'ye iadesine, 10.11.2014 gününde oybirliğiyle karar verildi.
