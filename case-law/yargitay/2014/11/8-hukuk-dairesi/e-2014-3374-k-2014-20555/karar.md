@@ -1,0 +1,11 @@
+8. Hukuk Dairesi 2014/3374 E. , 2014/20555 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+DAVA TÜRÜ : Mülkiyet (Tespit istemli)
+
+... ile ... ve müşterekleri aralarındaki mülkiyet (tespit istemli) davasının kabulüne dair .... Asliye Hukuk Mahkemesi'nden verilen 19.07.2013 gün ve 389/339 sayılı hükmün ...'ca incelenmesi davacı vekili ve davalı ... vekili taraflarından süresinde istenilmiş olmakla; dosya incelendi, gereği düşünüldü:
+
+K A R A R
+
+Hüküm Asliye Hukuk Mahkemesi'nce verilmiştir. 6100 sayılı HMK'nun Geçici 3.maddesi yollamasıyla 1086 sayılı HUMK'nun 5236 sayılı Kanun'la değişik 432. maddesi hükmüne göre temyiz süresi onbeş gündür. Aynı Kanunun 434. maddesinin 2. fıkrası hükmüne göre, temyiz isteği harca tabi ise harcın yatırıldığı tarihte yapılmış sayılır. Somut olayda, hüküm 7201 sayılı Tebligat Kanunu'na uygun bir biçimde 05.09.2013 tarihinde davalı ...'e tebliğ edilmiştir. Davalı ... tarafından posta yolu ile gönderilen temyiz dilekçesi 24/09/2013 tarihinde hakimlikçe havale edilmiş, temyiz harçları ise 25.09.2013 tarihinde tahsil edilmiştir. Hükmün tebliğ tarihi ile harçların alındığı tarihe kadar 15 günlük temyiz süresi geçmiş bulunmaktadır. Süresinden sonra yapılan temyiz istemi geçersizdir. Bu bakımdan davalı ...'in temyiz isteminin süresinde olmadığı belirlenmiştir.
+Davacı vekili, hükmü tebliğden sonraki on beş gün içinde temyiz etmeyip, karşı tarafın temyiz dilekçesine verdiği cevapla birlikte (katılma yoluyla) temyiz etmiştir. Ancak; katılma yoluyla temyiz hakkı, asıl temyiz talebine sıkı sıkıya bağlı bir hak olup, diğer tarafın asıl temyiz dilekçesinin normal temyiz süresi içerisinde ve kendisi yönünden temyizi kabil bir karara karşı verilmiş olması koşulu ile sınırlandırılmıştır. Karşı tarafın temyiz itirazı yukarıda belirtildiği üzere süresinde olmadığı saptanmıştır. Bu nedenle; davalı ...'in temyiz isteği temyiz süresinin geçirilmiş olması nedeniyle vekilinin katılma yoluyla temyiz isteminin de açıklanan sebeplerle REDDİNE, taraflarca HUMK'nun 388/4. (HMK m.297/ç) ve HUMK'nun 440/I maddeleri gereğince ... Daire ilamının tebliğinden itibaren ilama karşı 15 gün içinde karar düzeltme isteğinde bulunulabileceğine, 89,00 TL peşin harcın istek halinde temyiz eden davalı ...'e iadesine, 10.11.2014 tarihinde oybirliğiyle karar verildi.
