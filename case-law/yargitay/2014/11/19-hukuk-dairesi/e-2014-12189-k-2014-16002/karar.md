@@ -1,0 +1,10 @@
+19. Hukuk Dairesi 2014/12189 E. , 2014/16002 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki karşılıklı itirazın iptali davasının bozma kararına uyularak yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı esas davanın kabulüne, karşı davanın reddine yönelik olarak verilen hükmün süresi içinde davalı-karşı davacı vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Davacı/karşı davalı vekili, müvekkilinin 28.01.2009 tarihli sözleşme ile davalıya ....ranül extruderi makinasını satıp, makineyi davalıya teslim ettiğini, davalının fatura bedelini ödememesi üzerine müvekkilinin alacağının tahsili amacıyla yapılan icra takibinin davalının haksız itirazı ile durduğunu belirterek, davalının itirazının iptali ile takibin devamına ve %40'dan az olmamak üzere icra inkar tazminatına karar verilmesini talep ve dava etmiştir.
+Davalı/karşı davacı vekili, satışa konu makinenin ayıplı olduğunu, bu durumu sözlü uyarı ile davacıya bildirdiklerini, ancak davacının ayıbı gideremediğini ve haksız olarak icra takibi başlattığını, sözkonusu makineyi davadan sonra 30.12.2009 tarihinde tamir için davacı şirkete gönderdiklerini, BK'nun 202. ve MK'nun 2. maddesine göre davacının haksız olduğunu belirterek, davanın reddini savunmuş, karşı davasında ise; satış sözleşmesine konu makinenin ayıplı olması nedeniyle sözleşmenin feshi ile şimdilik 10.000 TL'nin davacı/karşı davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
+Mahkemece, satım konusu makine bedelinin davacıya ödendiğini veya ayıplı olması nedeniyle iade olunduğunun kanıtlanamadığı gerekçesiyle asıl davanın kabulüne, karşı davanın reddine karar verilmiş, hüküm davalı -karşı davacı vekilince temyiz edilmiştir.
+Dosyadaki yazılara, kararın dayandığı delillerle gerektirici sebeplere, delillerin taktirinde bir isabetsizlik bulunmamasına göre, davalı/karşı davacı ...... vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle, usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenden alınmasına, 10.11.2014 gününde oybirliğiyle karar verildi.
