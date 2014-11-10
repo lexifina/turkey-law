@@ -1,0 +1,6 @@
+15. Hukuk Dairesi 2014/6226 E. , 2014/6394 K.
+
+"İçtihat Metni"Davacı-k.davalı ... ile davalı-k.davacılar ... vs. arasındaki davadan dolayı ...(...) 1. Asliye Hukuk Hakimliğince verilen 20.09.2012 gün ve 2009/763-2012/786 sayılı hükmün Yargıtayca incelenmesi davacı-k.davalı vekili tarafından istenilmekle dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+Yapılan incelemede;
+Davacı k. davalı ... tarafından hem asıl dava dosyasında verilen red kararının hem de karşı davada verilen kabul kararının temyiz edilmiş olmasına karşılık sadece asıl davada verilen red kararı yönünden maktu temyiz karar harcı ve temyiz yoluna başvurma harcının alındığı buna karşılık karşı davada verilen kabul kararının temyizine ilişkin olarak alınması gerekli 128,08 TL nispi temyiz karar harcı ile 123,60 TL temyiz yoluna başvuru harcı olmak üzere toplam 251,68 TL temyiz harcının alınmadığı anlaşıldığından 6100 sayılı HMK'nın geçici 3. maddesi yollamasıyla 1086 sayılı HUMK'nın 434/III. maddesinde gösterilen prosedürün uygulanması suretiyle 251,68 TL noksan temyiz harcının tamamlanması, bu eksiklikler giderildikten sonra temyiz incelemesi yapılması için dosyanın mahalline GERİ ÇEVRİLMESİNE, 10.11.2014 gününde oybirliğiyle karar verildi.
