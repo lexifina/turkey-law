@@ -1,0 +1,11 @@
+17. Hukuk Dairesi 2014/14429 E. , 2014/15565 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın reddine dair verilen hükmün süresi içinde davalılar ... ve ... vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+-K A R A R-
+Davacı vekili, müvekkillerinden ...’un maliki ve sürücüsü olduğu araca, davalılardan ...’un maliki, ...A.Ş.’nin zorunlu mali mesuliyet sigorta sözleşmesi ile sigortalısı, ...’in sevk ve idaresindeki aracın çarpması sonucu, müvekkillerinden ... ve ...’un yaralandığını belirtip, şimdilik 36.200,00 TL maddi tazminatın (davalı ... Şirketi poliçe limitiyle sınırlı olmak üzere) davalı ... şirketi bakımından dava tarihinden, diğer davalılar yönünden ise 03.01.1013 kaza tarihinden, davacılardan ... için 140.000,00 TL, ... için 5.000,00 TL, ... için ise 5.000,00 TL olmak üzere toplam 150.000,00 TL manevi tazminatın araç maliki ve sürücüsü olan davalılardan 03.01.2013 kaza tarihinden işleyecek yasal faiziyle birlikte müştereken ve müteselsilen tahsiline karar verilmesini istemiştir.
+Davalılardan ... ve ... vekili, kusura ve tazminat istemine itiraz ederek davanın reddini savunmuştur.
+Davalı ...Ş. vekili sorumluluklarının poliçe limiti, sigortalılarının kusuru ve gerçek zararla sınırlı olduğunu belirtip, tedavi giderlerinin poliçe teminatı kapsamında bulunmadığını bildirerek davanın reddine karar verilmesini istemiştir.
+Mahkemece tüm dosya kapsamına göre zorunlu mesuliyet sigortalarının 6102 sayılı Türk Ticaret Kanunu’nun 1483. ve devamı maddelerinde düzenlendiği ve davanın bu yönüyle ticari dava niteliğinde olduğu belirtilip, görevli mahkemenin Asliye Ticaret Mahkemesi olduğu bildirilerek mahkemenin görevsizliğine karar verilmiş hüküm davalılar ... ve ... vekili tarafından temyiz edilmiştir.
+Dosya içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde, dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre davalılar ... ve ... vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddiyle usul ve yasaya uygun bulunan hükmün ONANMASINA ve aşağıda dökümü yazılı 25,20 TL peşin harcın onama harcına mahsubuna 10.11.2014 gününde oybirliğiyle karar verildi.
