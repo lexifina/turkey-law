@@ -1,0 +1,14 @@
+23. Hukuk Dairesi 2014/4410 E. , 2014/7083 K.
+
+"İçtihat Metni"MAHKEMESİ : Şereflikoçhisar İcra Hukuk Mahkemesi
+TARİHİ : 27/06/2013
+NUMARASI : 2013/11-2013/20
+
+Taraflar arasında görülen sıra cetveline şikayetin sonucunda verilen hükmün onanmasına ilişkin Dairemizin 18.02.2014 gün ve 2013/8400 Esas, 2013/1162 Karar sayılı ilamının karar düzeltme yoluyla incelenmesi şikayet olunan tarafından istenilmekle, dosya incelendi, gereği görüşüldü.
+- KARAR -
+Şikayetçi, şikayet olunanın haczi düşmüş olduğu halde yalnızca satış avansını yatırmış olması nedeniyle haczi ayakta sayılarak 11.09.2012 tarihli sıra cetvelinde birinci sıraya alınmasının yasaya aykırı olduğunu ileri sürerek, satış bedelinin kendisinin alacaklı olduğu icra dosyasına aktarılmasını talep etmiştir.
+Şikayet olunan, satışa konu taşınmazın haciz tarihinden itibaren İİK'nın 106 ve 110. maddelerinde öngörülen iki yıllık süresi içerisinde satış avansını yatırdığını, haczinin ayakta kalabilmesi için başka bir işlem yapılmasının gerekmediğini savunarak, şikayetin reddini istemiştir.
+Mahkemece, şikayet olunanın alacaklı olduğu takip dosyasında borçlunun taşınmazına 08.04.2008 tarihinde haciz konulduğu, 16.03.2010 tarihinde de satış avansı yatırılarak satış talebinde bulunduğu ve haczinin ayakta olduğu gerekçesiyle şikayetin reddine dair kararın şikayetçi tarafından temyizi üzerine Dairemizin 22.03.2013 tarih ve 1220 E, 1789 K sayılı ilamıyla, şikayet olunanın İİK'nın 106 ve 110. maddelerince yasal süresi içinde satış talebinde bulunup 60,00 TL satış avansı yatırdığı, icra müdürünün kıymet takdiri yapılmadığından satış talebini reddettiği, red kararı aleyhine şikayet yoluna gidilmediğinden kesinleştiği, bu durumda geçerli bir satış talebinden bahsedilemeyeceğinden haczinin düşmüş olduğu gözardı edilerek şikayetin reddine karar verilmesinin doğru olmadığı gerekçesiyle bozulmuş, mahkemece uyulan bozma ilamı ve dosya kapsamına göre, şikayet olunan yasal süre içerisinde satış talep edip avans yatırmış ise de, icra müdürünün satış talebinin reddine ilişkin kararına karşı yasal sürede şikayet yoluna başvurulmadığından geçerli bir satış talebi olmadığı ve haczinin düştüğü gerekçesiyle, şikayetin kabulüne dair verilen karar şikayet olunanın temyiz istemi üzerine Dairemizin 18.02.2014 gün ve 2013/8400 Esas, 2013/1162 Karar sayılı ilamıyla onanmıştır.
+Bu kez, şikayet olunan karar düzeltme isteminde bulunmuştur.
+Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre, HUMK'nın 440. maddesinde sayılan hallerden hiçbirisine uymayan karar düzeltme isteminin reddi gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, şikayet olunanin karar düzeltme isteminin REDDİNE, alınması gereken karar düzeltme harcının peşin yatırıldığından yeniden harç alınmasına yer olmadığına ve takdiren 226,00 TL para cezasının karar düzeltme isteyenden alınarak Hazine'ye gelir kaydedilmesine, 10.11.2014 tarihinde oybirliğiyle karar verildi.
