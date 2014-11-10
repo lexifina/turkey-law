@@ -1,0 +1,5 @@
+15. Hukuk Dairesi 2014/6036 E. , 2014/6432 K.
+
+"İçtihat Metni"Davacı ... Mim. Ltd.Şti. ile davalı ... arasındaki davadan dolayı ... 11. Asliye Hukuk Hakimliğince verilen 13.06.2013 gün ve 2012/936-2013/340 sayılı hükmü onayan Dairemizin 08.07.2014 gün ve 2013/5616-2014/4818 sayılı ilamı aleyhinde davalı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+Davada 9.494,04 TL yönünden itirazın iptâli, takibin devamı ve %40 icra inkâr tazminatı talep edilmiş, 6.251,84 TL yönünden itirazın iptâli ile takibin devamına, icra inkâr tazminatının ise reddine karar verilmiştir. 14.7.2004 gün ve 5219 Sayılı Yasa'nın 2 A-e maddesiyle değiştirilen HUMK'nın 440. maddesi uyarınca 01.01.2014 tarihinden itibaren miktar ve değeri 11.530,00 TL'den az olan davalara ait hükümlerin onanması veya bozulmasına ilişkin Yargıtay Kararlarına karşı “karar düzeltme” yoluna başvurulamayacağından karar düzeltme dilekçesinin REDDİNE, ödediği karar düzeltme peşin harcının istek halinde karar düzeltme isteyen davalıya geri verilmesine, 10.11.2014 gününde oybirliğiyle karar verildi.
