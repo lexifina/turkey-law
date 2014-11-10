@@ -1,0 +1,15 @@
+{
+  "court": "Yargıtay",
+  "chamber": "7. Hukuk Dairesi",
+  "chamber_as_listed": "7. Hukuk Dairesi",
+  "esas_no": "2014/14318",
+  "karar_no": "2014/20532",
+  "decision_date": "2014-11-10",
+  "source_system": "Yargıtay Karar Arama",
+  "source_url": "https://karararama.yargitay.gov.tr/getDokuman?id=313578600",
+  "source_id": "313578600",
+  "source_sha256": "d6f303b79724206bb50aed8d2e86ebb1a00725a9cc10fbe1d476441aacd1cded",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row yargitay:313578600)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published by the Yargıtay (names replaced by \"...\")"
+}
