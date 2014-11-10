@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2014/5891 E. , 2014/22353 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Dava : Koruma tedbirleri nedeniyle tazminat
+Hüküm : 362,60 TL maddi tazminat, beraat ettiği dosyada ödenen vekalet ücreti olan 1.250 TL ve 500 TL manevi tazminatın davalıdan alınarak davacıya verilmesi
+
+Davacı vekilinin 09.03.2009 tarihli dilekçesi ile müvekkili davacının bir suç soruşturması nedeniyle tutuklandığını, yapılan yargılama sonunda üzerine atılı suçtan beraatine hükmedildiğini belirterek CMK’nın 141. ve devamı maddeleri gereğince maddi ve manevi tazminat istemine ilişkin açılan davanın kısmen kabulüne ilişkin hüküm, davalı vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Bozmaya uyularak yapılan incelemeye, toplanan ve karar yerinde açıklanan delillere, mahkemenin kovuşturma sonucunda oluşan inanç ve takdirine, gösterilen gerekçeye ve uygulamaya göre, davalı vekilinin sair temyiz itirazlarının reddine, ancak;
+1- 29/05/1957 tarih ve 4-16 sayılı Yargıtay İçtihadı Birleştirme Kararında belirtildiği üzere, ait olduğu davada hüküm altına alınması gereken vekalet ücreti, yargılama giderleri kapsamında olup bu hak asıl davadan bağımsız olarak dava konusu yapılamayacağından ceza davasında ödenmeyen vekalet ücretinin, tazminat kapsamına dahil edilemeyeceği gözetilmeden, davacı lehine beraat kararının verildiği tarihte geçerli Avukatlık Asgari Ücret tarifesi gereğince, hükmedilmesi gereken 1.250 TL tutarındaki vekalet ücretinin tazminat hesabına dahil edilmesi,
+2-Davacı tarafından açıkça yasal faiz talep edilmemesine karşılık, kabul edilen maddi ve manevi tazminat miktarları için tutuklama tarihinden itibaren yasal faize hükmedilmesi,
+Kanuna aykırı olup, hükmün bu nedenlerle 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca, BOZULMASINA, ancak, yeniden yargılamayı gerektirmeyen bu konularda, aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden; hükmün (1) numaralı bendindeki ''ile yargılandığı dosya ile ilgili 1.250 TL vekalet ücretinin'' ve yine aynı bentteki ''tutuklanma tarihi olan 24.10.2008 tarihinden itibaren yasal faizi ile birlikte'' ibarelerinin çıkartılması suretiyle, sair yönleri usul ve kanuna uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 10.11.2014 tarihinde oybirliğiyle karar verildi.
