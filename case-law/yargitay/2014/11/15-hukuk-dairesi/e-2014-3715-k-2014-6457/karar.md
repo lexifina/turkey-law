@@ -1,0 +1,5 @@
+15. Hukuk Dairesi 2014/3715 E. , 2014/6457 K.
+
+"İçtihat Metni"Davacı ... Müh. Elek. İnş. Taah. Tic. San. Ltd.Şti. ile davalı ... Elektrik Dağıtım A.Ş, birleşen 2009/411 Esas sayılı davada davacı ...ile davalı ... Müh. Elek. İnş. Taah. Tic. San. Ltd.Şti., birleşen 2009/412 Esas sayılı davada davacı ...ile davalı ... Müh. Elek. İnş. Taah. Tic. San. Ltd.Şti. arasındaki davadan dolayı ... 8. Asliye Ticaret Mahkemesince verilen 12.09.2012 gün ve 2008/601-2012/378 sayılı hükmü bozan Dairemizin 25.12.2013 gün ve 2013/342-2013/7046 sayılı ilamı aleyhinde davalı-birleşen dosya davacısı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+Yargıtay ilâmında belirtilen gerektirici nedenler karşısında HUMK’nın 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteğinin REDDİNE ve HUMK’nın 442. maddesi hükmünce 226,00 TL para cezasının karar düzeltme isteyen davalı-birleşen dosya davacısına yükletilmesine, 10.11.2014 gününde oybirliğiyle karar verildi.
