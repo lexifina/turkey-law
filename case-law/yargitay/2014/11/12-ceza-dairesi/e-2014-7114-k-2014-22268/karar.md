@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2014/7114 E. , 2014/22268 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suçlar : Özel hayatın gizliliğini ihlal, kişisel verilerin kaydedilmesi
+Karar : 6352 sayılı Kanun'un Geçici 1/1-b maddesi gereğince kovuşturmanın ertelenmesi
+
+Sanıklar hakkında özel hayatın gizliliğini ihlal ve kişisel verilerin kaydedilmesi suçlarından verilen kovuşturmanın ertelenmesi kararı, mahalli Cumhuriyet savcısı, sanık ... müdafii ve katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanıklar hakkında özel hayatın gizliliğini ihlal ve kişisel verilerin kaydedilmesi suçlarından verilen kovuşturmanın ertelenmesi kararının, mahalli Cumhuriyet savcısı ve katılan vekili tarafından temyiz edilmesi üzerine, mahkemece kararın temyize değil, itiraza tabi olduğu nazara alınarak, mahalli Cumhuriyet savcısı ile katılan vekilinin temyiz ve sanık ... müdafiinin itiraz istemlerinin değerlendirilmesi için CMK'nın 264/2. maddesi uyarınca dosyanın merciine gönderildiği, mercii İstanbul Anadolu 9. Ağır Ceza Mahkemesinin 23.07.2013 tarih, 2013/1094 değişik iş sayılı kararıyla kararın temyize tabi olduğunun belirtilmesinin ardından dosyanın Dairemize gönderildiği belirlenerek yapılan incelemede:
+6352 sayılı Kanun'un Geçici 1/1-b maddesi gereğince verilen kararın, itiraz kanun yoluna tabi olup, CMK'nın 223/1. maddesinde sayılan ve duruşmayı sona erdiren hüküm niteliğindeki kararlardan olmaması nedeniyle temyizinin mümkün bulunmamasından dolayı mahalli Cumhuriyet savcısı ile katılan vekilinin temyiz istemlerinin CMK'nın 264/2. maddesi uyarınca itiraz mahiyetinde değerlendirilmesi ve sanık ... müdafiinin itiraz istemi hakkında karar verilmesi amacıyla gereği merciince yapılmak üzere dosyanın incelenmeksizin mahkemesine iadesinin temini için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 10.11.2014 tarihinde oybirliğiyle karar verildi.
