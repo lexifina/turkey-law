@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2014/17445 E. , 2014/18946 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : Mahkumiyet
+
+Suç tarihinden önce başka bir kasıtlı suçtan hükümlülüğü bulunması nedeniyle CMK'nun 231. maddesinin uygulanma olanağı bulunmayan sanık hakkında yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma neticelerine uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre sanık müdafiinin yerinde görülmeyen sair temyiz itirazlarının reddine; ancak:
+5237 sayılı TCK'nun 43. maddesine göre "Bir suç işleme kararının icrası kapsamında, değişik zamanlarda bir kişiye karşı aynı suçun birden fazla işlenmesi durumunda ya da aynı suçun birden fazla kişiye karşı tek bir fiille işlenmesi" durumunda zincirleme suç hükümlerinin uygulanması mümkün olup; aynı anda işlenen eylemlerde zincirleme suça ilişkin hükümlerin uygulanma olanağı bulunmadığı cihetle, suça konu belgelerin farklı zamanlarda düzenlendiklerine ilişkin kesin delil bulunmadığından, tek bir resmi belgede sahtecilik suçundan hüküm kurulması gerektiği gözetilmeden, yazılı şekilde, sahtecilik suçunun zincirleme şekilde işlendiğinin kabulü ile temel cezanın TCK'nun 43. maddesi uyarınca artırılması suretiyle fazla ceza tayini,
+Yasaya aykırı görülmekle hükmün bu sebepten 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, ancak yeniden duruşma yapılmasını gerektirmeyen yukarıda yazılı hususların 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, sanık hakkında kurulan hüküm fıkrasından 5237 sayılı TCK'nun 43. maddesinin uygulanmasına ilişkin bölüm tamamen çıkartılıp sonuç cezanın 1 yıl 8 ay hapis olarak belirlenmesi suretiyle sair yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 11.11.2014 gününde oybirliği ile karar verildi.
