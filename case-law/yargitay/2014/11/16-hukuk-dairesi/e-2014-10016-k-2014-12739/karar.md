@@ -1,0 +1,9 @@
+16. Hukuk Dairesi 2014/10016 E. , 2014/12739 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+DAVA TÜRÜ : KULLANIM KADASTROSU
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca duruşmalı olarak incelenmesi istenilmekle; duruşma için belli edilen gün ve saatte temyiz eden ... vs. vekili Avukat ... ile aleyhine temyiz istenilen Hazine vekili Avukat..., Orman Genel Müdürlüğü vekili Avukat ..... ve .... vekili Avukat ... geldiler. Gelenlerin yüzlerine karşı duruşmaya başlandı. Tarafların sözlü açıklamaları dinlendikten sonra duruşmanın bittiği bildirildi. Süresi içinde inceleme raporu ve dosyadaki belgeler okundu. GEREĞİ GÖRÜŞÜLDÜ:
+Kullanım kadastrosu sırasında .../.... Mahallesi çalışma alanında bulunan 9000 ada 1 parsel sayılı 11.715,33 metrekare yüzölçümündeki taşınmaz, kadastro tutanağının beyanlar hanesine, 6831 sayılı Yasa'nın 2/B maddesi uyarınca orman sınırları dışına çıkarıldığı ve 1997 tarihinden itibaren bahçe ve üzerindeki kargir binanın ...'un fiili kullanımında bulunduğu, şerhi yazılarak bahçe vasfıyla Hazine adına tespit edilmiştir. Davacı ... ve müşterekleri, taşınmazın müşterek murisleri....'dan intikal ettiği ve tüm mirasçılarının hak sahibi olduğu iddiasına dayanarak dava açmışlardır. Mahkemece yapılan yargılama sonunda davanın reddine, çekişmeli taşınmazın tespit gibi tesciline karar verilmiş; hüküm, davacı ... ve müşterekleri vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, Yargıtay duruşması için belirlenen 1100.00 TL vekalet ücretinin davacıdan alınarak, duruşmada kendilerini vekil ile temsil ettiren aleyhine temyiz olunan taraflara verilmesine,
+temyiz karar harcı peşin yatırıldığından harç alınmasına yer olmadığına, 11.11.2014 gününde oybirliği ile karar verildi.
