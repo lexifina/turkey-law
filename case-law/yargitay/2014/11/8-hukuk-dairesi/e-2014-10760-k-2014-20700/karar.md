@@ -1,0 +1,9 @@
+8. Hukuk Dairesi 2014/10760 E. , 2014/20700 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+DAVA TÜRÜ : Muhtesatın tespiti
+
+Davacı-birleşen dosya davalısı ..., davalı birleşen dosya davacısı ... ile davalı ... aralarındaki muhtesat tespiti davasının kabulüne dair ... 1. Asliye Hukuk Mahkemesi'nden verilen 08.01.2014 gün ve 167/7 sayılı hükmün duruşma yapılması suretiyle ...'ca incelenmesi davalı vekili tarafından istenilmiştir. Dosya incelenerek işin duruşmaya tabi olduğu anlaşılmış ve duruşma için 11.11.2014 Salı günü tayin edilerek taraflara çağrı kağıdı gönderilmişti. Duruşma günü temyiz eden ... vekili Avukat ... ve karşı taraftan ... vekili Avukat ... geldi, ... geldiler. Duruşmaya başlanarak temyiz isteğinin süresi içinde olduğu anlaşıldıktan ve hazır bulunanların sözlü açıklaması dinlendikten sonra duruşmaya son verilerek; dosya incelendi, gereği düşünüldü:
+K A R A R
+
+Dosya muhtevasına, dava evrakı ile yargılama tutanakları münderecatına, mevcut deliller Mahkemece takdir edilerek karar verildiğine ve takdirde bir isabetsizlik bulunmadığına göre yerinde olmayan temyiz itirazlarının reddi ile Usul ve Kanuna uygun olan hükmün ONANMASINA, ... duruşmasının yapıldığı tarihte yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi hükümleri uyarınca 1.100,00 TL Avukatlık Ücreti'nin davalı ...'dan alınarak ... duruşmasında avukat marifetiyle temsil olunan davacı-birleşen dosya davalısı ...'a verilmesine, taraflarca HUMK'nun 388/4. (HMK m.297/ç) ve HUMK'nun 440/I maddeleri gereğince ... Daire ilamının tebliğinden itibaren ilama karşı 15 gün içinde karar düzeltme isteğinde bulunulabileceğine ve aşağıda dökümü yazılı 2.277,50 TL peşin harcın onama harcına mahsubu ile kalan 7.030,54 TL'nin temyiz eden davalı ...'dan alınmasına, 11.11.2014 tarihinde oybirliğiyle karar verildi.
