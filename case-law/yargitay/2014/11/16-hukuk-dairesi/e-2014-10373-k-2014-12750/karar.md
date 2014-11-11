@@ -1,0 +1,8 @@
+16. Hukuk Dairesi 2014/10373 E. , 2014/12750 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+DAVA TÜRÜ : UYGULAMA KADASTROSU
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca duruşmalı olarak incelenmesi istenilmekle; duruşma için belli edilen gün ve saatte temyiz eden ... vekili Avukat ... ... geldi. Aleyhine temyiz istenilen taraftan gelen olmadı. Gelenin yüzüne karşı duruşmaya başlandı. Sözlü açıklamaları dinlendikten sonra duruşmanın bittiği bildirildi. Süresi içinde inceleme raporu ve dosyadaki belgeler okundu. GEREĞİ GÖRÜŞÜLDÜ:
+Uygulama kadastrosu sırasında ... Köyü çalışma alanında bulunan ve tapuda ..., ... adına kayıtlı bulunan eski 936 parsel sayılı 99303 metrekare yüzölçümündeki taşınmaz, 185 ada 9 parsel numarasıyla ve 100133.68 metrekare yüzölçümlü olarak; ..., ..., ... adına tapuda kayıtlı bulunan eski 756 parsel sayılı 37.740 metrekare yüzölçümündeki taşınmaz, 185 ada 7 parsel numarasıyla ve 40.485.29 metrekare yüzölçümlü olarak tespit edilmiştir. Davacılar, uygulama kadastrosu sırasında kendilerine ait taşınmazın sınırının yanlış belirlendiği ve yanlışlığın davalılara ait 185 ada 7 parsel sayılı taşınmazdan kaynaklandığı iddiasına dayanarak dava açmışlardır. Mahkemece yapılan yargılama sonunda davanın reddine, çekişmeli taşınmazların uygulama tespiti gibi tapuya tesciline karar verilmiş; hüküm, davacılar vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı bakiye temyiz karar harcının temyiz edenlerden alınmasına, 11.11.2014 gününde oybirliği ile karar verildi.
