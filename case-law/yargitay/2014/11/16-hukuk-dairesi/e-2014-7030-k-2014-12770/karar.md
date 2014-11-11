@@ -1,0 +1,8 @@
+16. Hukuk Dairesi 2014/7030 E. , 2014/12770 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+DAVA TÜRÜ : UYGULAMA KADASTROSU
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Uygulama kadastrosu sonucu ... Köyü çalışma alanında bulunan ve tapuda davalı ... adına kayıtlı bulunan eski 499 parsel sayılı 1.510,00 metrekare yüzölçümündeki taşınmaz 6224 ada 17 parsel numarasıyla ve 1.615,49 metrekare yüzölçümlü olarak; davalı ... adına kayıtlı bulunan eski 511 parsel sayılı 1.930,00 metrekare yüzölçümündeki taşınmaz 6224 ada 14 parsel numarasıyla ve 2.026,66 metrekare yüzölçümlü olarak; davacı adına tapuda kayıtlı bulunan eski 514 parsel sayılı 44.300,00 metrekare yüzölçümündeki taşınmaz 6224 ada 13 parsel numarasıyla ve 43.894,88 metrekare yüzölçümlü olarak tespit edilmiştir. Davacı ... Genel Müdürlüğü, uygulama kadastrosu sırasında kendilerine ait taşınmazın yüzölçümünün eksildiği ve eksikliğin davalılara ait taşınmazlardan kaynaklandığı iddiasına dayanarak dava açmıştır. Mahkemece yapılan yargılama sonunda davanın reddine, çekişmeli taşınmazların tespit gibi tescillerine karar verilmiş; hüküm, davacı ... Genel Müdürlüğü vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, temyiz karar harcı peşin yatırıldığından harç alınmasına yer olmadığına, 11.11.2014 gününde oybirliği ile karar verildi.
