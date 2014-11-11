@@ -1,0 +1,5 @@
+15. Hukuk Dairesi 2014/2604 E. , 2014/6481 K.
+
+"İçtihat Metni"Davacı ... Ağaç San. ve Tic. A.Ş (Temsilcisi ...) ile davalılar ... Temsilcileri ... vs. arasındaki davadan dolayı ... Ticaret Mahkemesince verilen 17.04.2012 tarih ve 2003/450-2012/181 sayılı hüküm taraf vekillerince temyiz edilmiş, davacı vekili tarafından duruşma istenmiş olmakla duruşma için tayin edilen günde davacı vekili Avukat ... ile davalı vekili Avukat ... geldi. Hazır bulunan taraflar avukatları dinlendikten sonra eksiklik nedeniyle mahalline iade edilen dosya gelmiş olmakla dosyadaki kağıtlar okunduktan sonra işin gereği konuşulup düşünüldü:
+- K A R A R -
+15.03.2011 tarihli dilekçe ile davalı iş sahibi kooperatif yerinde müdahale talebinde bulunan ve bu talebi konusunda olumlu-olumsuz karar verilmeyen ...'e mahkeme kararı ile davacı vekilinin temyiz dilekçesi tebliğ edilip yasal temyiz süresinin geçmesi beklendikten ve temyizi halinde gerekli işlemler tamamlandıktan sonra Dairemize gönderilmesi için dosyanın yeniden mahalline GERİ ÇEVRİLMESİNE, 11.11.2014 gününde oybirliğiyle karar verildi.
