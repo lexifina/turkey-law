@@ -1,0 +1,12 @@
+12. Hukuk Dairesi 2014/19588 E. , 2014/26709 K.
+
+"İçtihat Metni"MAHKEMESİ : İstanbul 8. İcra Hukuk Mahkemesi
+TARİHİ : 17/12/2013
+NUMARASI : 2013/607-2013/672
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki borçlu tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Genel haciz yolu ile yapılan ilamsız icra takibinde, borçlu vekili icra mahkemesine başvurusunda; ödeme emri tebliğ işleminin usulsüz olduğundan Tebligat Kanun'un 21. maddesine göre ödeme emri gönderilmesine dair memur işleminin iptaline karar verilmesini istemiştir. Mahkemece borçlunun istemi tebligatın usulüne uygun olarak yapıldığından bahisle reddedilmiştir.
+7201 Sayılı Kanun'un 32. maddesi gereğince tebliğ, usulüne aykırı yapılmış olsa bile, muhatabı tebliğ işleminden haberdar olmuş ise geçerli sayılır. Muhatabın beyan ettiği tarih, tebliğ tarihi olarak kabul edilir. Görüldüğü üzere, usulsüz yapılan tebliğ, mutlaka batıl olmayıp, muhatap tarafından öğrenildiği tarihte geçerli olacaktır (HGK'nun 05.06.1991 tarih, 1991/12-258 E. - 1991/344 K.). Öte yandan, usulsüz tebliğe ilişkin şikayetin, İİK'nun 16/1. maddesi uyarınca borçlunun tebligatın usulsüzlüğünden haberdar olduğu tarihten itibaren 7 günlük süre içerisinde icra mahkemesine bildirilmesi gerekir.
+Somut olayda, borçlu, icra dosyasına sunduğu 06/09/2013 tarihli borca itiraz dilekçesinde, ödeme emri ve icra takibinden 03/09/2013 tarihinde haricen bilgi sahibi olduğunu beyan etmiş olup, bildirilen bu öğrenme tarihine göre icra mahkemesine 13/09/2013 tarihinde yaptığı başvurusu yukarıda açıklanan yasa hükmünde öngörülen 7 günlük şikayet süresinin geçmesinden sonradır.
+Bu durumda, mahkemece, şikayetin 7 günlük süreden sonra yapılması nedeniyle istemin süre aşımından reddine karar verilmesi gerekirken, yazılı gerekçe ile reddi doğru değil ise de, sonuçta istem reddedildiğinden sonucu doğru mahkeme kararının onanması gerekmiştir.
+SONUÇ: Borçlunun temyiz itirazlarının reddi ile sonucu doğru mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366. ve HUMK'nun 438. maddeleri uyarınca (ONANMASINA), alınması gereken 25,20 TL temyiz harcından, evvelce alınan harç varsa mahsubu ile eksik harcın temyiz edenden tahsiline, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 11/11/2014 gününde oybirliğiyle karar verildi.
