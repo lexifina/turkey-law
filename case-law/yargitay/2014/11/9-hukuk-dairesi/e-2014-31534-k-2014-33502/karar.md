@@ -1,0 +1,13 @@
+9. Hukuk Dairesi 2014/31534 E. , 2014/33502 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :İŞ MAHKEMESİ
+
+DAVA : Davacı, 2014/31535 Esas sayılı dosya ... ... Bölge Müdürlüğünün 01/01/2012 tarihli ve B.13.4.BÖM.1.11.00.00/858/5667 sayılı tespitine itirazına karar verilmesini istemiştir.
+Yerel mahkeme, isteğin reddine karar vermiştir.
+Hüküm süresi içinde davacı avukatı tarafından temyiz edilmiş olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten sonra dosya incelendi, gereği konuşulup düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+Dosyadaki yazılara, kararın dayandığı delillerle kanuni gerektirici sebeplere göre, yerinde bulunmayan ve sebepleri bildirilmeyen bozma isteğinin reddiyle usul ve kanuna uygun olan hükmün ONANMASINA, 11.11.2014 gününde oybirliği ile karar verildi.
