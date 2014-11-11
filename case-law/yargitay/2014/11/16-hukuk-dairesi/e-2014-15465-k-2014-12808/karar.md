@@ -1,0 +1,9 @@
+16. Hukuk Dairesi 2014/15465 E. , 2014/12808 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+DAVA TÜRÜ : KULLANIM KADASTROSU
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+
+Kullanım kadastrosu sırasında ... Köyü çalışma alanında bulunan 208 ada 4 parsel sayılı 2.473,88 metrekare yüzölçümündeki taşınmaz, kadastro tutanağının beyanlar hanesine, 6831 sayılı Yasa'nın 2/B maddesi uyarınca orman sınırları dışına çıkarıldığı ve 1981 yılından itibaren ...'ın fiili kullanımında bulunduğu şerhi yazılarak tarla vasfıyla Hazine adına tespit edilmiştir. Davacı ..., taşınmazın kendi fiili kullanımında bulunduğunu ileri sürerek dava açmıştır. Yargılama sırasında ... mirasçıları ... ve arkadaşları davaya dahil edilmiştir. Mahkemece yapılan yargılama sonunda davanın kabulüne, çekişmeli taşınmaz hakkında tescil hükmü kurulmaksızın taşınmazın, tapu kaydının beyanlar hanesine, taşınmazın 6831 sayılı Yasa'nın 2/B maddesi uyarınca orman sınırları dışına çıkarıldığı ve ...'ın fiili kullanımında bulunduğu şerhinin yazılmasına karar verilmiş; hüküm, davalı Hazine vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, mahkemece hükmüne uyulan bozma kararında açıklandığı gibi işlem yapılıp sonucuna göre hüküm verilmiş olmasına, delillerin takdirinde bir isabetsizlik bulunmamasına göre davalı Hazine vekilinin sair temyiz itirazları yerinde değildir. Ancak çekişmeli taşınmaz hakkında tescil hükmünün kurulmaması isabetsiz olup, temyiz itirazları bu nedenlerle yerinde ise de bu husus yeniden yargılama yapılmasını gerektirmediğinden kararın hüküm fıkrasının 1. bendinin sonuna “taşınmazın kadastro tespiti gibi aynı nitelik ve yüzölçümüyle Hazine adına tapuya kayıt ve tesciline” sözcüklerinin yazılmasına ve hükmün DÜZELTİLEN bu şekli ile ONANMASINA, 11.11.2014 gününde oybirliğiyle karar verildi.
