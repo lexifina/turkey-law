@@ -1,0 +1,6 @@
+16. Hukuk Dairesi 2014/17656 E. , 2014/12843 K.
+
+"İçtihat Metni"MAHKEMESİ :SULH HUKUK MAHKEMESİ
+DAVA TÜRÜ : KULLANIM KADASTROSU
+
+Dava, 2/B (orman rejimi dışına çıkarma) uygulaması işlemine ilişkin olduğundan Yargıtay Büyük Genel Kurulu'nun 24.01.2014 gün ve 1 sayılı Kararı ile kabul edilen Hukuk Dairelerine ilişkin iş bölümü uyarınca temyiz incelemesi Yargıtay 20. Hukuk Dairesine ait bulunmaktadır. Bu nedenlerle dosyanın görevli Yargıtay 20. Hukuk Dairesi Başkanlığına GÖNDERİLMESİNE, 11.11.2014 gününde oybirliğiyle karar verildi.
