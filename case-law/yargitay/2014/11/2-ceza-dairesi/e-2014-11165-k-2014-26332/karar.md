@@ -1,0 +1,8 @@
+2. Ceza Dairesi 2014/11165 E. , 2014/26332 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Karşılıksız yararlanma
+HÜKÜM : Düşme
+
+Dosya incelenerek gereği düşünüldü:
+Şikayetçi kurum vekilinin, usulüne uygun tebligata rağmen duruşmaya gelmediği ve CMK’nın 237 ve 238. maddeleri gereğince şikayetçi kurum adına davaya katılmadığı, bu nedenle temyize hakkı olmadığı anlaşılmakla; temyiz isteminin Ceza Muhakemesi Usulü Kanunu'nun 317. maddesi gereğince istem gibi REDDİNE, 11/11/2014 tarihinde oybirliğiyle karar verildi.
