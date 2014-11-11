@@ -1,0 +1,22 @@
+5. Ceza Dairesi 2013/7368 E. , 2014/10713 K.
+
+"İçtihat Metni"Tebliğname No : 4 - 2011/153542
+MAHKEMESİ : Gölhisar Asliye Ceza Mahkemesi
+TARİHİ : 24/11/2010
+NUMARASI : 2010/97 Esas, 2010/142 Karar
+SUÇ : Görevi yaptırmamak için direnme, hakaret
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Hakaret suçundan kurulan hükme yönelik temyiz itirazlarının incelenmesinde;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya içeriğine göre yerinde görülmeyen sair temyiz itirazlarının reddine,
+Ancak;
+Yargıtay Ceza Genel Kurulunun Dairemizce de benimsenen 18/06/2013 gün ve 2013/8-54 E., 2013/307 K. sayılı kararında belirtildiği üzere CMUK'nın 326/son maddesi uyarınca aleyhe değiştirmeme ilkesi kapsamında değerlendirilemeyeceği de nazara alınarak, mükerrir olan sanık hakkında TCK'nın 58/6. maddesi uyarınca cezanın mükerrirlere özgü infaz rejimine göre çektirilmesine karar verildiği halde aynı Yasanın 58/7. maddesi gereğince ayrıca cezanın infazından sonra denetimli serbestlik tedbirinin uygulanacağının kararda gösterilmemesi,
+Kanuna aykırı, sanık ve müdafiinin temyiz itirazları bu itibarla yerinde görüldüğünden hükmün 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK'nın 321. maddesi uyarınca BOZULMASINA, ancak bu cihetin yeniden duruşma yapılmaksızın aynı Kanunun 322. maddesine göre düzeltilmesi mümkün bulunduğundan hüküm fıkrasının 3. bendine "aynı Kanunun 58/7. maddesi uyarınca cezaların infazından sonra denetimli serbestlik tedbirinin uygulanmasına" ibaresinin eklenmesi suretiyle sair yönleri usul ve yasaya uygun olan hükmün DÜZELTİLEREK ONANMASINA,
+Direnme suçundan kurulan hükme yönelik temyiz itirazlarının incelenmesinde ise;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya içeriğine göre yerinde görülmeyen sair temyiz itirazlarının reddine,
+Ancak;
+Sanığın olay tarihinde Cumhuriyet Savcısının talimatıyla gözlem altına alındıktan sonra devriye aracı içerisinde katılan Jandarma görevlilerine tehdit içerikli sözler söylediği anlaşılan olayda, olayın gelişimi, meydana geldiği yer ve koşullara göre görevi yaptırmamak için direnme suçunun nasıl oluştuğu, sanığın gözlem altına alınmasından sonra görevlilerin gözetiminde olmasına göre hangi görevin yapılmasını nasıl engellediği, eylemin TCK'nın 106/1 ve 43/2. maddelerindeki zincirleme biçimde tehdit suçunu oluşturup oluşturmadığı tartışılıp gerekli görüldüğü takdirde ek savunma hakkı tanınarak sonucuna göre hukuki durumunun tayin ve takdiri gerekirken oluşa uygun düşmeyen yetersiz gerekçelerle yazılı şekilde mahkumiyet hükmü kurulması,
+Kabule göre de;
+TCK'nın 61. maddesi uyarınca temel ceza belirlenirken söz konusu maddenin 1. fıkrasında yedi bend halinde sayılan hususlar, aynı Kanunun 3/1. maddesindeki "suç işleyen kişi hakkında işlenen fiilin ağırlığıyla orantılı ceza ve güvenlik tedbirine hükmolunur." şeklindeki yasal düzenlemeler, dosyaya yansıyan bilgi ve kanıtlar hep birlikte ve isabetli bir şekilde değerlendirilip, suç kastındaki yoğunluk, suç konusunun önem ve değeri, meydana gelen zararın ağırlığı gözetilerek ilgili kanun maddesindeki cezanın alt ve üst sınırları arasında takdir hakkının kullanılması gerekirken, hakaret suçundan kurulan hükümde temel ceza alt sınırdan belirlendiği halde benzer gerekçelerle direnme suçundan kurulan hükümde temel cezanın bu kez alt sınırın iki katı olacak şekilde tayini suretiyle orantılılık ilkesine aykırı davranılarak çelişkiye yol açılması,
+Yargıtay Ceza Genel Kurulunun Dairemizce de benimsenen 18/06/2013 gün ve 2013/8-54 E., 2013/307 K. sayılı kararında belirtildiği üzere CMUK'nın 326/son maddesi uyarınca aleyhe değiştirmeme ilkesi kapsamında değerlendirilemeyeceği de nazara alınarak, mükerrir olan sanık hakkında TCK'nın 58/6. maddesi uyarınca cezanın mükerrirlere özgü infaz rejimine göre çektirilmesine karar verildiği halde aynı Yasanın 58/7. maddesi gereğince ayrıca cezanın infazından sonra denetimli serbestlik tedbirinin uygulanacağının kararda gösterilmemesi,
+Kanuna aykırı, sanık ve müdafiinin temyiz itirazları bu itibarla yerinde görüldüğünden hükmün 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK'nın 321 ve 326/son maddeleri uyarınca BOZULMASINA, 11/11/2014 tarihinde oybirliğiyle karar verildi.
