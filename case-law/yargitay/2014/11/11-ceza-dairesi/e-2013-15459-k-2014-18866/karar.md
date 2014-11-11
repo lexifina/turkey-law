@@ -1,0 +1,12 @@
+11. Ceza Dairesi 2013/15459 E. , 2014/18866 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Mühür bozma
+HÜKÜM : TCK'nun 203, 62, 52/2-4. maddelerince 3.000,00 TL adli para cezasına, hükmün açıklanmasının geri bırakılmasının uygulanmamasına ilişkin.
+
+1- Mühür bozma suçundan verilen 14.01.2013 tarihli ikinci hükme yönelik olarak Cumhuriyet savcısının temyiz itirazlarının incelenmesinde:
+Sanık hakkında mühür bozma suçundan verilen 31.03.2010 tarih 2010/26 Esas ve 2010/76 Karar sayılı ilk hükmünün sanık tarafından yasal sürede temyiz edildiği ancak aynı ilamda elektrik hırsızlığı suçundan kurulan hükmün Yargıtay Cumhuriyet Başsavcılığının 26.07.2012 tarihli yazısı ile 6352 sayılı Yasanın geçici 2/1-2. maddeleri uyarınca yeniden değerlendirilmesi için iadesi üzerine iade kapsamında bulunmayan mühür bozma suçundan yeniden kurulan hüküm hukuken geçersiz olduğundan Cumhuriyet savcısının 14.01.2013 tarih 2012/289 Esas ve 2013/5 Karar sayılı hükme yönelik vaki temyiz istemlerinin 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 317. maddesi uyarınca REDDİNE,
+2- Mühür bozma suçundan kurulan 31.03.2010 tarihli ilk hükme yönelik sanığın temyiz itirazlarının incelenmesinde;
+Yapılan duruşmaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma neticelerine uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre sanığın yerinde görülmeyen sair temyiz itirazlarının reddine; ancak:
+Ayrıntıları Yargıtay Ceza Genel Kurulu'nun 03.02.2009 gün ve 2008/250-13 sayılı kararında açıklandığı üzere, hükmün açıklanmasının geri bırakılmasına ilişkin 5271 sayılı CMK'nun 231/6-c. madde ve bendinde işaret olunan, zarar kavramının kanaat verici basit bir araştırma ile belirlenebilir, ölçülebilir maddi zararlara ilişkin olduğu, zarar koşulunun ancak zarar suçlarında dikkate alınması gereken bir unsur olduğu, mühür bozma suçunda somut bir zarardan söz edilemeyeceği dikkate alındığında; sanık hakkında yasanın aradığı objektif ve sübjektif şartlar karar yerinde tartışılmadan yazılı şekilde “zararı karşılamadığından,, sanık hakkında 5271 sayılı CMK'nun 231. maddesinde düzenlenen hükmün açıklanmasının geri bırakılmasına yer olmadığına hükmedilmesi,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 11.11.2014 gününde oybirliği ile karar verildi.
