@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2013/26452 E. , 2014/22392 K.
+
+"İçtihat Metni"Tebliğname no : 12 - 2013/338410
+Mahkemesi : Taşova Asliye Ceza Mahkemesi
+Tarihi : 29/05/2012
+Numarası : 2010/83 - 2012/62
+Suç : Taksirle öldürme
+
+Taksirle öldürme suçundan sanığın beraatine ilişkin hüküm, katılanlar vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Taşova Gökdere mevkiinde Y.. Barajı HES tesisleri inşaatında su iletim kanalı için palyelik kazı çalışması yapılması işinin asıl yüklenicisinin A.. İn.. ve San.A.Ş olduğu, adı geçen şirketin üstlendiği bu işin hafriyat döküm işinin ehil şirket olan Ö.. Hafriyat şahıs şirketine sözleşme ile devredildiği, alt yüklenicinin işçisi olan ölenin olay günü gece geç saatlerde alt yükleniciye ait kamyona yüklenen hafriyatı döküm noktasına dökmek için geri geri yanaşıp damperini kaldırdığı esnada, zeminin yumuşak olması ve döküm yapılacak alana fazla yanaşması nedeniyle uçuruma devrildiği, bunun sonucu ölüm hadisesinin meydana geldiği olayda; dosya kapsamında bulunan, taraflar arasında yapılan sözleşmeyle iş güvenliği ve işçi sağlığı ile ilgili yükümlülükler alt yükleniciye devredilmiş ise de; asıl işverenin işi ehil ve yeterli donanıma sahip yükleniciye devir etme yükümlülüğünün bulunduğu, aksi halde alt yüklenici emrinde çalışanların da asıl işverenin işçisi gibi değerlendirilmesinin gerektiği; somut olay bakımından alt yüklenicinin iş güvenliği ve işçi sağlığı bakımandan yeterli önlemleri almadığı gibi, bu sorumlulukların fiili olarak asıl işveren tarafından yürütüldüğü, dosya kapsamında bulunan oluşa uygun ve denetime açık olarak düzenlenmiş bulunan 2 ayrı üçlü bilirkişi raporunda da asıl işveren olan A.. İnş. ve San. A.Ş'nin Y..barajı inşaatında iş güvenliği izleme sorumlusu olarak görev yapan sanığa kusur izafe edilmiş olmasına rağmen dosya kapsamına uygun düşmeyen yazılı gerekçelerle sanığın kusursuz olduğundan bahisle mahkumiyeti yerine beraatine karar verilmesi,
+Kanuna aykırı olup, katılanlar vekilinin temyiz itirazları bu nedenle yerinde görüldüğünden, 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince, beraate ilişkin hükmün isteme uygun olarak BOZULMASINA, 11.11.2014 tarihinde oybirliğiyle karar verildi.
