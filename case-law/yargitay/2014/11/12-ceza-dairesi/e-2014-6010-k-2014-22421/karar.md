@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2014/6010 E. , 2014/22421 K.
+
+"İçtihat Metni"Mahkemesi :Sulh Ceza Mahkemesi
+Suç : Trafik güvenliğini tehlikeye sokma
+Hüküm : CMK'nın 223/2-e maddesi gereğince beraat
+
+Trafik güvenliğini tehlikeye sokma suçundan sanığın beraatine ilişkin hüküm, mahalli Cumhuriyet savcısı tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Meskun mahalde, saat 18.30 sıralarında, sanığın sevk ve idaresindeki motorsiklet ile kavşak içerisinde seyir halinde iken gidiş istikametine göre sol tarafta bulunan sokaktan kavşak içerisine kontrolsüz giren ve asli kusurlu olduğu tespit edilen ...'ın yönetimindeki araçla çarpışması şeklinde gerçekleşen olayda; sanığın olaydan kırkiki dakika sonra yapılan adli muayenesinde, seksen beş promil alkollü olduğu, sanığın, belirtilen alkol derecesinin güvenli sürüş yeteneğini kaybettireceğine dair bir bulgu ya da sanığın dışa yansıyan davranışları ile ilgili bir tespitin bulunmadığı; Adli Tıp Kurumu uygulamalarına göre, 100 ve üzeri promil alkollü araç kulanılmasında güvenli sürüş yeteneğinin bozulacağı ve Dairemizin yerleşik içtihatlarında da bu şekilde kabul edildiği, belirtilen nedenlerle sanığın bizzat muayenesi yapılmayıp, dosya üzerinde yapılan inceleme sonucu ve somut verilere dayanmadan hazırlanan Kocaeli Adli Tıp Şube Müdürlüğü raporunun hükme esas alınabilecek yeterlilikte olmadığı anlaşıldığından, tebliğnamenin bozma içerikli görüşüne iştirak edilmemiştir.
+Yapılan yargılama sonunda, yüklenen suçun sanık tarafından işlenmediğinin sabit olduğu, gerekçeleri gösterilerek mahkemece kabul ve takdir kılınmış olduğundan, mahalli Cumhuriyet savcısının, sanık hakkında mahkumiyet hükmü kurulması gerektiğine ilişkin temyiz itirazlarının reddiyle, hükmün isteme aykırı olarak ONANMASINA, 11.11.2014 tarihinde oybirliğiyle karar verildi.
