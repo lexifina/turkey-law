@@ -1,0 +1,8 @@
+16. Hukuk Dairesi 2014/17387 E. , 2014/12829 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+DAVA TÜRÜ : KULLANIM KADASTROSU
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kullanım kadastrosu sırasında ... Köyü çalışma alanında bulunan 150 ada 15 parsel sayılı 17.717,52 metrekare yüzölçümündeki taşınmaz, kadastro tutanağının beyanlar hanesine, 6831 sayılı Yasa'nın 2/B maddesi uyarınca orman sınırları dışına çıkarıldığı ve ... ve ...’in fiili kullanımında bulunduğu şerhi yazılarak tarla vasfıyla Hazine adına tespit edilmiştir. Davacı İsa oğlu ... taşınmazın kök muris ... oğlu ...’ten intikal ettiği ve tüm mirasçıların hak sahibi olduğu, iddiasına dayanarak dava açmıştır. Yargılama sırasında Hazine ile kök muris ... mirasçıları ... ve ... davaya dahil edilmiştir. Mahkemece yapılan yargılama sonunda davanın kabulüne, çekişmeli taşınmazın tarla vasfıyla Hazine adına tapuya tesciline, tapu kaydının beyanlar hanesine, taşınmazın 6831 sayılı Yasa'nın 2/B maddesi uyarınca orman sınırlan dışına çıkarıldığı ve ... mirasçıları ..., ... ... oğlu ..., ... ve ...'nın fiili kullanımında bulunduğu şerhinin yazılmasına karar verilmiş; hüküm, davalı Hazine vekili taralından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, 11.11.2014 gününde oybirliği ile karar verildi.
