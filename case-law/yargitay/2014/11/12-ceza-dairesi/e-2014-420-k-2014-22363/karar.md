@@ -1,0 +1,12 @@
+12. Ceza Dairesi 2014/420 E. , 2014/22363 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Suç :Taksirle öldürme
+Hüküm :TCK'nın 85/2, 62, 50, 52, 52, 63. maddeleri gereğince mahkumiyet
+
+Taksirle öldürme suçundan sanığın mahkûmiyetine ilişkin hüküm, sanık müdafileri ve katılanlar vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafilerinin ve katılanlar vekilinin, sair temyiz itirazlarının reddine, ancak;
+1-Yargıtay Ceza Genel Kurulu'nun 07/07/2009 tarih 2009/9-62-191 sayılı kararında da vurgulandığı üzere, taksirli suçlar açısından temel cezanın belirlenmesinde TCK'nın 61/1. maddesinin (f-g) bentlerinde yer alan "failin kastının yoğunluğu, güttüğü amaç ve saik" gerekçelerine dayanılamayacağının gözetilmemesi,
+2-Hükmün esasını teşkil eden kısa kararda ve gerekçeli kararın hüküm kısmında, sanığa hükmedilen uzun süreli hapis cezasının adli para cezasına çevrilmesine karar verilirken, tayin olunan gün para cezasının adli para cezasına çevrilmesi sırasında bir gün karşılığı miktarın belirlenmesi ve taksitlendirme sırasında uygulanan kanun maddelerinin eksik gösterilmesi ile sanık hakkında belirlenen tam gün sayısının gösterilmemesi suretiyle TCK'nın 52/3. ve CMK'nın 232/6. maddelerine aykırı hareket edilmesi,
+Kanuna aykırı olup, hükmün bu nedenlerle 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA; ancak, yeniden yargılamayı gerektirmeyen bu hususlarda, aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden; sanık hakkında temel cezanın tayini sırasında gösterilen diğer gerekçeler yasal ve yeterli olduğundan, hüküm fıkrasının (1.) bendindeki “sanığın suç kastı ve saiki,” ibarelerinin gerekçeden çıkarılması, (3.) bendindeki “TCK 50 ve 52. maddeleri gereğince günlüğü takdiren 20 TL ile çarpılmak suretiyle para cezasına çevrilerek sanığın 18.200,00” ibarelerinin “TCK'nın 50/4-1-a ve 52/2. maddeleri gereğince,
+günlüğü takdiren 20 TL’den para cezasına çevrilerek sanığın 910 tam gün karşılığı 18.200” olarak ve (4.) bentteki “52” ibaresinin “52/4” şeklinde değiştirilmeleri suretiyle, sair yönleri usul ve kanuna uygun bulunan hükmün isteme uygun olarak DÜZELTİLEREK ONANMASINA, 11/11/2014 tarihinde oybirliğiyle karar verildi.
