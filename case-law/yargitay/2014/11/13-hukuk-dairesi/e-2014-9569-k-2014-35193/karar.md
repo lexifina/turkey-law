@@ -1,0 +1,17 @@
+13. Hukuk Dairesi 2014/9569 E. , 2014/35193 K.
+
+"İçtihat Metni"MAHKEMESİ : Batman 1. Asliye Hukuk Mahkemesi
+TARİHİ : 06/06/2012
+NUMARASI : 2011/255-2012/453
+
+Taraflar arasındaki kurum işleminin iptali davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kısmen kabulüne kısmen reddine yönelik olarak verilen hükmün süresi içinde taraflar avukatınca temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+
+KARAR
+
+Davacı, eczacı olduğunu, imzalanan 2009 yılı protokolü gereğince ilaç temin ettiğini, yapılan denetim sonucunda sözleşmenin 6.3.7 maddesine aykırı davranıldığı gerekçesi ile protokolün 3 ay süre ile feshedildiğini ve cezai işlem uygulandığını fakat yapılan tüm işlemlerin hukuka aykırı olduğunu ileri sürerek haksız feshin ve cezai işlemin iptaline karar verilmesini talep etmiştir.
+Davalı davanın reddini dilemiştir.
+Mahkemece, davanın kısmen kabulü ile 250,00 TL cezai şart ve 3 ay sözleşme feshine ilişkin kısmının ve 36.799,95 TL'lik cezai şartın 24.849,25 TL lik kısmının iptaline karar verilmiş, hüküm, davacı ve davalı tarafından temyiz edilmiştir.
+1-Davacıya ait eczanede yapılan denetim sonucunda reçete karşılığı bulunmayan ve kime ait olduğu İspatlanamayan kupürler ve kupürü kesik ilaçlar bulunması sebebiyle 2009 protokolünün 6.3.7 ve 6.3.2 maddeleri uyarınca sözleşmesinin fesh ile tarafına cezai şart uygulandığını ileri sürerek fesih ve cezai şartın iptali istemi ile eldeki davayı açmış, mahkemece davanın kısmen kabulüne karar verilmiştir. 1.02.2012 tarihli S.. K.. Protokolünün, davaya konu eylemlerle ilgili 2009 protokolünün 6.3.7 maddelerinin protokolün yürürlüğe girdiği 01.02.2012 tarihinden itibaren yürürlükten kaldırıldığı sabit olmakla beraber 6.12 maddesinde "Bu protokolün yürürlük tarihinden Önce herhangi bir nedenle Kurumca veya Kuruma devredilen kurumlarca
+Sözleşmesi feshedilen eczacının yazılı talebi halinde; Kurumca tespit edilen ve sözleşmesinin feshedilmesine neden olan fiil/fiiler için bu protokolün (5) ve (6) numaralı maddelerinde yer alan hükümler uygulanır. Bu protokolün yürürlük tarihinden önce (5.3) numaralı maddede sayılan fiillerden dolayı sözleşmesi feshedilen eczanelerin yazılı talebi üzerine,bu protokoldeki cezai şart ve fesih hükümleri uygulanır. Yine 2012 S.G.K protokolüne eklenen ek Protokolün 7.maddesi uyarınca; "01.02.2012 tarihinde imzalanan protokolden önceki protokollerde sözleşmenin feshi ve cezai şartı gerektiren maddelerden bu protokolde kaldırılmış olanlar nedeniyle sözleşme feshi ve/veya cezai şart uygulanmış olan işlemler, konusu kalmadığından durdurulur ve işlem yapılmaz" hükmünün düzenlendiği yazılıdır. Hal böyle olunca 2012 protokolünde yazılı müracaat şartı arandığına göre davacı eczacının davalı kuruma müracaat edip etmediği araştırılmalı, yapılan araştırma sonucunda kuruma müracaat etmediğinin anlaşılması halinde davacıya kuruma müracaat etmesi için süre tanınmalı ve diğer 2012 S.G.K Protokolüne eklenen ek protokol 7.maddesi de mahkemece birlikte değerlendirilip sonucuna uygun karar verilmesi gerektiği halde bu husus gözden kaçırılarak yazılı şekilde karar verilmesi, usul ve yasaya aykırı olup bozma nedenidir.
+2-Bozma nedenine göre davalının temyiz itirazlarının incelenmesine gerek görülmemiştir.
+SONUÇ: Birinci bentde açıklanan nedenlerle temyiz olunan kararın davacı yararına BOZULMASINA, ikinci bentde açıklanan nedenle davalının temyiz itirazlarının incelenmesine yer olmadığına, peşin alınan 25,20 TL harcın istek halinde davacıya iadesine, 11.11.2014 gününde oybirliğiyle karar verildi.
