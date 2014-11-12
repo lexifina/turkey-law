@@ -1,0 +1,10 @@
+22. Hukuk Dairesi 2014/30515 E. , 2014/31170 K.
+
+"İçtihat Metni"MAHKEMESİ : İzmir 2. İş Mahkemesi
+TARİHİ : 28/05/2014
+NUMARASI : 2013/355-2014/253
+
+Y A R G I T A Y K A R A R I
+
+Miktar ve değeri temyiz kesinlik sınırını aşmayan taşınır mal ve alacak davalarına ilişkin nihai kararlar 6100 sayılı Hukuk Muhakemeleri Kanunu'nun geçici 3. maddesi uyarınca uygulanmasına devam olunan mülga 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu'nun 427. maddesi uyarınca temyiz edilemez. Kesinlik sınırı kamu düzeni ile ilgilidir.
+Dosya içeriğine göre hüküm altına alınan ve temyize konu edilen miktar karar tarihi itibari ile 1.890,00 TL kesinlik sınırı kapsamında kaldığından davalı vekilinin temyiz isteminin 6100 sayılı Kanun'un geçici 3. maddesi uyarınca uygulanmasına devam olunan mülga 1086 sayılı Kanun'un 427, 432. maddeleri uyarınca REDDİNE, nisbi temyiz harcının istek halinde ilgiliye iadesine, 12.11.2014 günü oybirliğiyle karar verildi.
