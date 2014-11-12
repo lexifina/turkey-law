@@ -1,0 +1,7 @@
+5. Ceza Dairesi 2014/9778 E. , 2014/10809 K.
+
+"İçtihat Metni"
+
+Adalet Bakanlığı Ceza İşleri Genel Müdürlüğünün 75723908- 106-02-0503-2014-2343/39168 sayılı yazısıyla;
+Türk vatandaşı ...'nın ... ülkesinde Uyuşturucu Kanununa muhalefet suçunu işlediği, buna istinaden ... adli makamlarınca anılan ülkeye iadesi amacıyla uluslararası seviyede arandığı ve yurt dışına uyuşturucu madde ihraç edilmiş olması ihtimalinin bildirilmesi üzerine başlatılan soruşturmada Ceza Muhakemesi Kanununun 14/3. maddesi gereğince yetkili yargı yerinin tayini talebinde bulunulması üzerine dosya Yargıtay C.Başsavcılığının 18/10/2014 gün ve 2014/301870 sayılı yazısı ekinde Dairemize gönderilmekle incelenerek gereği düşünüldü:
+... ve ... Cumhuriyet Başsavcılıklarının yetkisizlik kararları ve soruşturma evrakı içeriğine göre; şüpheliye isnat edilen uyuşturucu madde ihraç etmek suçunun niteliği itibariyle ancak Türkiye sınırları içerisinde işlenebileceği ve dolayısıyla yabancı ülkede işlenen bir suçtan bahsedilemeyeceği, CMK'nın 14/3. maddesi kapsamında Dairemizce yargı yerinin belirlenmesine konu olabilecek bir durumun söz konusu olmadığı, inceleme konusu dosyada, CMK'nın 161/7. maddesi kapsamında değerlendirilmesi gereken savcılıklar arası yetki uyuşmazlığı bulunduğu ve bu uyuşmazlığı çözmeye yetkili merciin, sonraki yetkisizlik kararını veren İpsala C.Başsavcılığına en yakın yer Ağır Ceza Mahkemesi olduğu anlaşılmakla, incelenmeyen dosyanın mahalline gönderilmek üzere Yargıtay C.Başsavcılığına TEVDİİNE, 12/11/2014 tarihinde oybirliğiyle karar verildi.
