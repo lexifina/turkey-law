@@ -1,0 +1,8 @@
+19. Hukuk Dairesi 2014/6894 E. , 2014/16095 K.
+
+"İçtihat Metni"
+Davacı-karşı davalı ........vek.Av.... ile davalılar-karşı davacılar 1)..... vek.Av...., birleşen dosya davacısı ......A....vek.Av.... ile birleşen dosya davalıları 1) ..i. vek.Av.... aralarındaki asıl dava olan menfi tespit davası ile alacak davası olarak açılan karşı davanın ve birleşen menfi tespit davası hakkında ... 16. Asliye Ticaret Mahkemesi' nden 30.12.2013 gün ve 2013/193-2013/399 E.K. sayılı hükmün yapılan yargılaması sonunda ilamda yazılı nedenlerden asıl ve birleşen menfi tespit davalarının reddi ile karşı dava olarak açılan alacak davasının kısmen kabulü ile kısmen reddine yönelik olarak verilen hükmün davacı-karşı davalı vekilince duruşmalı olarak temyiz edilmesi üzerine ilgililere çağrı kağıdı gönderilmişti. Belli günde davacı-karşı davalı vekili Av. ... ile davalı-karşı davacı Av. ...' ın gelmiş olmalarıyla duruşmaya başlanarak hazır bulunan davacı ve davalı vekillerinin sözlü açıklamaları dinlenildikten ve temyiz dilekçesinin süresinde olduğu anlaşıldıktan sonra dosya incelendi, gereği konuşulup düşünüldü.
+
+-KARAR-
+
+492 Sayılı Harçlar Kanununda değişiklik yapan ve 06.06.2008 tarihinde yürürlüğe giren 5766 sayılı Kanunun 11. maddesinin d. Bendi uyarınca Yargıtay temyiz başvurularında birleşen davada ve karşı davada ayrı ayrı 123,60 TL temyiz başvuru harcı alınması gerektiğinden ve bu harç ödenmedikçe müteakip işlem olan temyiz incelemesine başlanamayacağından HUMK’ un 434/3. maddesi gereği işlem yapılmak üzere dosyanın yerel mahkemesine GERİ ÇEVRİLMESİNE, 12.11.2014 gününde oybirliğiyle karar verildi.
