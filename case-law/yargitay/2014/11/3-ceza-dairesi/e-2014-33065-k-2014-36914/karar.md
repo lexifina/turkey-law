@@ -1,0 +1,11 @@
+3. Ceza Dairesi 2014/33065 E. , 2014/36914 K.
+
+"İçtihat Metni"Tebliğname No : KYB - 2014/251084
+MAHKEMESİ :Malatya(Kapatılan) 2. Sulh Ceza Mahkemesi
+TARİH VE NO : 20/03/2014-2013/500(E),2014/275(K)
+
+Kasten yaralama suçundan sanık M.. Ç..’nın, 5237 sayılı Türk Ceza Kanunu’nun 86/2, 86/3-a ve 62/1. maddeleri uyarınca iki kez 5 ay hapis cezası ile cezalandırılmasına, sanığın Malatya 2. Sulh Ceza Mahkemesinin 2007/438 esas, 2007/603 sayılı ilamıyla mükerrir olduğundan cezasının aynı Kanun’un 58/6. maddesi uyarınca mükerrirlere özgü infaz rejimine göre çektirilmesine dair Malatya 2. Sulh Ceza Mahkemesinin 20/03/2014 tarihli ve 2013/500 esas, 2014/275 sayılı kararına karşı Adalet Bakanlığı'nın 23.06.2014 tarih ve 2014/12855 – 42856 sayılı yazısıyla kanun yararına bozma isteminde bulunulduğundan bu işe ait dava dosyası Yargıtay Cumhuriyet Başsavcılığı'nın 14.07.2014 tarih ve 2014/251084 sayılı tebliğnamesi ile Dairemize gönderilmekle incelendi.
+Mezkur ihbarnamede;
+Dosya kapsamına göre, Yargıtay 3. Ceza Dairesinin 12/02/2014 tarihli ve 2014/3958 esas, 2014/4736 sayılı ilamında da belirtildiği üzere, sanığın daha önceki hükümlülüğü kamuya yararlı bir işte çalıştırılma seçenek yaptırımı olduğu halde tekerrür hükümlerinin uygulanamayacağı gözetilmeden, sanık hakkında hükmolunan cezasının mükerrirlere özgü infaz rejimine göre çektirilmesine karar verilmesinde; isabet görülmediğinden bahisle, 5271 sayılı CMK'nin 309. maddesi gereğince anılan kararın bozulması lüzumunun ihbar olunduğu anlaşıldı.
+Gereği görüşülüp düşünüldü:
+Adalet Bakanlığı'nın kanun yararına bozma isteyen yazısına dayanan tebliğnamede ileri sürülen düşünce yerinde görüldüğünden; Malatya 2. Sulh Ceza Mahkemesinin 20/03/2014 tarihli ve 2013/500 esas, 2014/275 sayılı kararının 5271 sayılı CMK'nin 309/4. maddesi (d) bendi gereğince kanun yararına BOZULMASINA, hüküm fıkrasından, "TCK'nin 58/6. maddesi gereğince hakkında mükerrirlere özgü infaz rejimi uygulanmasına, cezanın infazından sonra denetimli serbestlik tedbiri uygulanmasına" ilişkin parağrafının çıkarılmasına, infazın bu şekilde yapılmasına, hükmün diğer bölümlerinin aynen korunmasına, dosyanın mahalline gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 12.11.2014 gününde oybirliğiyle karar verildi.
