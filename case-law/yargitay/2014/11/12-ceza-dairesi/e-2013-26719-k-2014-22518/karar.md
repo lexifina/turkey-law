@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2013/26719 E. , 2014/22518 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : 2863 sayılı Kanuna aykırılık
+Hüküm : Beraat
+
+2863 sayılı Kanuna aykırılık suçundan sanığın beraatine ilişkin hüküm, katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Suç tarihinde saat 18.30 sıralarında, ... Mahallesi, ... Caddesi üzerinde seyir halinde olan araçta eski eser kaçakçılığı yapıldığının ihbarı üzerine kolluk görevlileri tarafından bildirilen aracın durdurulduğu, aracı kullanan kişinin sanık ..., yanındaki koltukta ise hakkında hükmün açıklanmasının geri bırakılmasına karar verilen ...'in bulunduğu, araçta yapılan aramada sağ ön kapı iç cebinde görünür vaziyette, şeffaf kilitli bir poşet içerisinde 42 adet tarihi eser olabileceği değerlendirilen sikkeler ele geçirildiği, dosya kapsamında mevcut tarafsız arkeolog bilirkişi heyetinden alınan raporda, eserlerin tümünün 23.madde kapsamında korunması gerekli kültür varlığı niteliğine haiz olduğunun belirtildiği, sanık olan ... alınan savunmasında, bulunan tarihi eserlerle ilgisinin bulunmadığını, olay günü ...'i havalimanına götürdüğünü, beyan ettiği, ... ise alınan savunmalarında, sanık ...'ın beyanlarını doğruladığı, dosya kapsamı itibariyle, suça konu kültür varlıkları ile sanık ...'ın herhangi bir ilgisinin bulunduğuna ilişkin, mahkumiyeti için yeterli, her türlü şüpheden uzak, kesin bir delilin bulunmadığı anlaşılmakla;
+Yapılan yargılama sonunda, yüklenen suçun sanık tarafından işlendiğinin sabit olmadığı, gerekçeleri gösterilerek mahkemece kabul ve takdir kılınmış olduğundan, katılan vekilinin, verilen kararın usul ve yasaya aykırı olduğuna ilişkin temyiz itirazlarının reddiyle, beraata ilişkin hükmün isteme uygun olarak ONANMASINA, 12/11/2014 tarihinde oybirliğiyle karar verildi.
