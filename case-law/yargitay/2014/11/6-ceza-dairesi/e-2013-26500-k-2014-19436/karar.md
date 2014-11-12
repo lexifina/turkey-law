@@ -1,0 +1,13 @@
+6. Ceza Dairesi 2013/26500 E. , 2014/19436 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle; Yargıtay Cumhuriyet Başsavcılığının 10/07/2013 günlü kenar yazısı ile Dairemize gönderilmekle, başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya görüşüldü:
+5252 sayılı Yasanın 9/3. maddesi uyarınca önceki ve sonraki Yasaların ilgili bütün hükümlerinin somut olaya uygulanarak ortaya çıkan sonuçların birbirleriyle karşılaştırılması neticesinde, 5327 sayılı Yasa ile yapılan uygulamanın sanık yararına olduğu yerinde yapılan denetimde anlaşıldığından, her iki Yasaya göre denetime olanak sağlayacak şekilde uygulanan Yasa maddeleriyle, verilmesi gereken cezalar ayrı ayrı tespit edilip sonuç cezalar karşılaştırılarak hüküm kurulması gerektiğinin gözetilmemesi, sonuca etkili görülmediğinden; hırsızlık suçundan özgürlüğü bağlayıcı ceza ile hükümlülüğüne karar verilen sanığın 5237 sayılı TCK'nın 53/1. maddesinde yazılı haklardan aynı maddenin 2. ve 3. fıkralarında gösterilen sürelerde yoksun bırakılmasına karar verilmemiş ise de, hükümlülüğünün yasal sonucu olarak infaz aşamasında dikkate alınması olanaklı kabul edildiğinden, bozma nedeni yapılmamıştır.
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve Hakimin takdirine göre; suçun sanık tarafından işlendiğini kabulde usul ve yasaya aykırılık bulunmadığı anlaşıldığından, diğer temyiz itirazları yerinde görülmemiştir.
+Ancak;
+5237 sayılı TCK’nın 7/3. maddesi uyarınca 01.06.2005 tarihinden önce işlenen suçlar nedeniyle aynı Yasanın 58/6-7-8. maddesinde düzenlenen mükerrirlere özgü infaz hükümlerinin uygulanamayacağının gözetilmemesi,
+Kabule ve uygulamaya göre de; Denetim süresinin belirlenmesinin infaza yönelik bir işlem olduğu gözetilerek, 5237 sayılı Yasanın 58/6-7 maddesi gereğince mükerrer olan sanık hakkında cezanın infazından sonra denetimli serbestlik tedbiri uygulanmasına karar verilmesiyle yetinilmesi yerine, 5275 sayılı Yasanın 108/4. maddesine dayanılarak denetimli serbestlik süresinin de belirlenmesi,
+Bozmayı gerektirmiş, sanık ... savunmanının temyiz itirazı ve tebliğnamedeki düşünce bu itibarla yerinde görülmüş olduğundan, hükmün açıklanan nedenlerle tebliğnameye uygun olarak BOZULMASINA, bozma nedeni yeniden yargılama yapılmasını gerektirmediğinden, 5320 sayılı Yasanın 8/1. maddesi aracılığıyla CMUK’nın 322. maddesinin verdiği yetkiye dayanılarak hüküm fıkrasından, “5237 sayılı TCK’nın 58. maddesinin” uygulanmasına ilişkin bölümün çıkarılması suretiyle, eleştiri dışında diğer yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 12.11.2014 tarihinde oybirliğiyle karar verildi.
