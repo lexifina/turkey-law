@@ -1,0 +1,6 @@
+15. Hukuk Dairesi 2014/4645 E. , 2014/6505 K.
+
+"İçtihat Metni"Davacı ... ile davalı ... arasındaki davadan dolayı ... Asliye Hukuk Hakimliğince verilen 27.12.2013 gün ve 2013/232-2013/907 sayılı hükmün Yargıtayca incelenmesi davacı vekili tarafından istenilmekle dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+Davada; 04.06.2012 tarihli sözleşmeye dayanılarak talepte bulunulmuş olup bu sözleşmede 391 ada 17 parsel sayılı taşınmazın tefriki ile oluşan 274 parsel üzerine bina yapımı ve karşılığında dava dışı 198 parselin 6000 m2'sinin davacıya verileceği, 273 parsel üzerinde bulunan ve davacı tarafından önceden verilen vekâletnameye dayanılarak yapılmış olan inşaatın kat irtifakının kurulması ile tek numaralı dairelerin davacıya verileceği kararlaştırılmıştır. Davacının öncelikli talebi de kat irtifakı gereği kendisine verilmeyen dairelerin tapu iptâl ve tescillerinin kendisi adına yapılmasıdır. Taraflar arasında kat karşılığı inşaat sözleşmesi ilişkisi bulunmaktadır. Bu nedenle ihtilafın çözümünde görevli daire Yargıtay Yüksek 23. Hukuk Dairesi'ne aittir.
+SONUÇ: Yukarıda açıklanan nedenlerle dosyanın görevli Yargıtay Yüksek 23. Hukuk Dairesi Başkanlığı'na GÖNDERİLMESİNE, 12.11.2014 gününde oybirliğiyle karar verildi.
