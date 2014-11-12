@@ -1,0 +1,10 @@
+4. Hukuk Dairesi 2014/13804 E. , 2014/15065 K.
+
+"İçtihat Metni"MAHKEMESİ : Kemalpaşa 1. Asliye Hukuk Mahkemesi
+TARİHİ : 10/04/2013
+NUMARASI : 2012/164-2013/113
+
+Davacı S.. T.. vekili Avukat M.. Y.. tarafından, davalılar İ.. İ.. vd aleyhine 21/05/2012 gününde verilen dilekçe ile haksız eylem nedeniyle maddi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kabulüne dair verilen 10/04/2013 günlü kararın Yargıtay’ca incelenmesi davalı İ.. İ.. vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dava, haksız eylem nedeniyle maddi tazminat istemine ilişkindir. Mahkemece, davanın kabulüne karar verilmiş; hüküm, davalılardan İ.. İ.. vekili tarafından temyiz edilmiştir.
+Davalı İl Özel İdaresi bir kamu kurumu olup; kural olarak, işlem ve eylemleri kamusal nitelik taşır. Somut olayda, davalı idarenin İzmir K... Yukarı Kızılca Damla Sulama Tesisi kapsamında yapılan PVC boru döşeme işi esnasında, davacının müştereken maliki bulunduğu taşınmazına giden yeraltı elektrik hattına zarar verdiği ileri sürülmüştür. Görevin hiç veya gereği gibi yerine getirilmemesi hizmet kusuru niteliğindedir. İdare’nin hizmet kusurundan doğan zararlardan dolayı; İdari Yargılama Usulü Yasası’nın 2/1-b maddesi gereğince İdare’ye karşı idari yargı yerinde tam yargı davası açılması gerekir. Görev sorunu, açıkça veya hiç ileri sürülmese de kendiliğinden (re’sen) dikkate alınır. Mahkemece, HMK'nın 114/1-b maddesi uyarınca davalı il özel idaresi yönünden yargı yolu bakımından görevsizlik kararı verilmesi yerine işin esasının çözümlenmesi usul ve yasaya mutlak aykırılık oluşturmaktadır. Karar, açıklanan nedenle yerinde görülmemiş ve bozmayı gerektirmiştir.
+SONUÇ: Temyiz edilen kararın, yukarıda gösterilen nedenle BOZULMASINA; bozma nedenine göre öteki temyiz itirazlarının incelenmesine yer olmadığına ve peşin alınan harcın istek halinde geri verilmesine 12/11/2014 gününde oybirliğiyle karar verildi.
