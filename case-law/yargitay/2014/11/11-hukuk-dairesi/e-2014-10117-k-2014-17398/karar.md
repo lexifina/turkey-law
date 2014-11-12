@@ -1,0 +1,12 @@
+11. Hukuk Dairesi 2014/10117 E. , 2014/17398 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen davada .... Asliye Hukuk Mahkemesi’nce bozmaya uyularak verilen 25/02/2014 tarih ve 2014/46-2014/59 sayılı kararın Yargıtayca incelenmesi davalı banka vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, uzun süreden beri davalı bankanın müşterisi olan müvekkilinin işlemlerini çalışanı diğer davalının yaptığını, kendisinin yüksek faizli 1 ay vadeli hesap açılması teklifini kabul ettiğini, hesabındaki paranın 26.7.2007-25.08.2007 dönemi için aylık %19 faiz oranıyla vadeli mevduata bağlandığını, daha sonra bu çalışanın müşteri hesaplarında yolsuzluk yaptığını duyduğunu, başvuruya rağmen hesaptaki parasının tahsil edilmiş olduğunun söylendiğini, davalı çalışanın zimmetine geçirdiğini, durumu ceza yargılamasında kabullendiğini ileri sürerek, 33.000 TL'nin 30.07.2007 tarihinden itibaren işleyecek mevduat faiziyle davalılardan müteselsilen tahsiline karar verilmesini talep ve dava etmiştir.
+Davalı... Bank A.Ş. vekili, davacı beyanlarının çelişkili olduğunu, tüm işlemlerinin imzası karşılığı yapıldığını, hesaplarındaki parayı çektiğini savunarak, davanın reddini istemiştir.
+Diğer davalı, davaya yanıt vermemiştir.
+Mahkemece Dairemiz bozma ilamına uyularak, tüm dosya kapsamına göre; davalı banka çalışanı diğer davalı ...'in davacıya ait hesaptan usulsüz imzalarla para çektiği, davalı bankanın çalışanı üzerinde denetim ve gözetim sorumluluğunu yerine getirmeyerek davacı zararından sorumlu olduğu gerekçesiyle davanın kabulü ile 33.000,00 TL'nin 30/07/2007 tarihinden itibaren işleyecek en yüksek banka mevduat faizi ile birlikte davalılardan müştereken ve müteselsilen tahsiline karar verilmiştir.
+Kararı, davalı banka vekili temyiz etmiştir.
+Dosyadaki yazılara, mahkemece uyulan bozma kararı gereğince hüküm verilmiş olmasına ve delillerin takdirinde bir isabetsizlik bulunmamasına göre, davalı banka vekilinin bütün temyiz itirazları yerinde değildir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davalı vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı bakiye 1.691,00 TL temyiz ilam harcının temyiz eden davalı bankadan alınmasına, 12.11.2014 tarihinde oybirliğiyle karar verildi.
