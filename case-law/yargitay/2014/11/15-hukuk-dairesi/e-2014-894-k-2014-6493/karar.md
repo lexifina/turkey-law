@@ -1,0 +1,7 @@
+15. Hukuk Dairesi 2014/894 E. , 2014/6493 K.
+
+"İçtihat Metni"Davacı ... ile davalı ... arasındaki davadan dolayı ... 1. Asliye Hukuk Hakimliğince verilen 22.11.2013 gün ve 2013/295-537 sayılı hükmün Yargıtayca incelenmesi davacı vekili tarafından istenilmekle dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+14.7.2004 gün ve 5219 sayılı Yasanın 2 A maddesinin c fıkrası ile HUMK'nın 427. maddesinde öngörülen kesinlik sınırı 01.01.2013 tarihinden itibaren 1.822,00 TL'ye çıkarılmıştır.
+... 1. Asliye Hukuk Mahkemesi'nin kararı 22.11.2013 tarihlidir. Davada fazlaya ilişkin haklar saklı tutulmak sureti ile 950,00 TL'nin tahsili talep edilmiş, kısmi davada verilen hükmün kesin olup olmadığının değerlendirmesinin alacağın tamamının belirlenmesi ile mümkün olup mahkemece alacak miktarı bilirkişi incelemesi ile kalıp sökülmesi için 350,00 TL beton işçiliği için 1.100,00 TL olmak üzere toplam 1.450,00 TL olarak belirlenmiş ve davanın reddine hükmedilmiş olduğundan karar kesin niteliktedir. Kesin olan kararların temyiz istemleri hakkında mahkemece bir karar verilebileceği gibi, 01.06.1990 gün ve ¾ sayılı İçtihadı Birleştirme Kararı uyarınca Yargıtayca’da temyiz isteminin reddine karar verilebilir. Bu nedenle temyiz isteminin reddi gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle davalının temyiz isteminin, mahkeme hükmünün kesin olması yönünden REDDİNE, karar düzeltme yolu kapalı olmak üzere 12.11.2014 gününde oybirliğiyle karar verildi.
