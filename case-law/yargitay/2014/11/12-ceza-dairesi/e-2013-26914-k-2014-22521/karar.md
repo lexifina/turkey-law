@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2013/26914 E. , 2014/22521 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : 2863 sayılı Kanuna aykırılık
+Hüküm : CMK'nın 223/2-b maddesi gereğince mahkumiyet
+
+2863 sayılı Kanuna aykırılık suçundan sanığın beraatine ilişkin hüküm, katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+25/10/2007 olan suç tarihinin gerekçeli karar başlığında Aralık-2007 olarak gösterilmesi, mahallinde düzeltilebilir yazım yanlışlığı olarak değerlendirilmiştir.
+Yapılan yargılama sonunda, Anıtlar Yüksek Kurulu'nun 12/04/1975 gün 8308 sayılı kararı ile korunması gerekli kültür varlığı olarak tescil edilen, Taşınmaz Kültür ve Tabiat Varlıklarını Koruma Yüksek Kurulu'nun 08/03/1984 gün 35 sayılı kararı ile tescilinin devamına karar verilen, aynı Kurul'un 07/03/1987 gün 3492 sayılı kararı ile kentsel ve 3. derece arkeolojik sit alanı olarak tescil edilen sınırlar dahilinde kalmakta olan Muğla ili, Bodrum ilçesi, Çarşı mahallesi, 197 ada 3 parselde bulunan yapının, Kurul'dan izin alınmaksızın, zemin katındaki iç duvarların bir kısmının kaldırıldığı, iç merdivenin yıkılıp doğudaki avludan üste giriş merdiveni yapıldığı ve üst kata ilave kat inşa edildiğinin tespit edilmesi üzerine sanık hakkında açılan kamu davası ile ilgili olarak, dosya kapsamında mevcut inşaat mühendisi, arkeolog ve harita mühendisi tarafından ortak olarak düzenlenen 20/07/2012 tarihli ek rapordan anlaşılacağı üzere, suça konu uygulamaların, tescilli taşınmazın sanık tarafından kullanılan kısmında yapılmadığının anlaşılması karşısında; yüklenen suçun sanık tarafından işlenmediğinin sabit olduğu, gerekçeleri gösterilerek mahkemece kabul ve takdir kılınmış olduğundan, katılan vekilinin, beraat kararının usul ve yasaya aykırı olduğuna ilişkin temyiz itirazlarının reddiyle, beraata ilişkin hükmün isteme uygun olarak ONANMASINA, 12/11/2014 tarihinde oybirliğiyle karar verildi.
