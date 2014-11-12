@@ -1,0 +1,6 @@
+4. Hukuk Dairesi 2014/14615 E. , 2014/15091 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Davacı ... tarafından, davalılar ... vd. aleyhine 25/04/2013 gününde verilen dilekçe ile manevi tazminat istenmesi üzerine ve birleşen ... Sulh Hukuk Mahkemesi'nin 2010/191 Esas ve 2011/399 Karar sayılı dava dosyasında davalı-birleşen dosyada davacılar ... vd. tarafından davacı-birleşen dosyada davalı ... aleyhine 07/05/2010 gününde verilen dilekçe ile manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonucunda; birleşen davanın reddine, asıl davanın ise kısmen kabulüne dair verilen 10/10/2011 günlü kararın Yargıtay’ca incelenmesi davalı-karşı davacılar ... ve ... vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre yerinde bulunmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA ve aşağıda yazılı onama harcının davalı-karşı davacılara yükletilmesine, peşin alınan harcın bundan mahsubuna 12/11/2014 gününde oybirliğiyle karar verildi.
