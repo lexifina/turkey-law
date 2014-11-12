@@ -1,0 +1,5 @@
+15. Hukuk Dairesi 2014/3298 E. , 2014/6524 K.
+
+"İçtihat Metni"Davacı ... ile davalı ... Özel Sağlık Hizmetleri Tic. İşl. Tic. İnş. ve Turz. Ltd.Şti. Birleşen 2011/1909 esas sayılı davada; davacı ... ile davalı ... Özel Sağlık Hizmetleri Tic. İşl. Tic. İnş. ve Turz. Ltd.Şti. arasındaki davadan dolayı ... 2. Asliye Ticaret Mahkemesince verilen 21.06.2012 gün ve 2010/704-2012/355 sayılı hükmü onayan Dairemizin 19.02.2014 gün ve 2013/6905-2014/1116 sayılı ilamı aleyhinde davalı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilâmında benimsenen gerektirici sebeplere göre HUMK’nın 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteğinin REDDİNE ve HUMK’nın 442. maddesi hükmünce 226,00 TL para cezasının karar düzeltme isteyen davalıya yükletilmesine, 12.11.2014 gününde oybirliğiyle karar verildi.
