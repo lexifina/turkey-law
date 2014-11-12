@@ -1,0 +1,13 @@
+13. Hukuk Dairesi 2014/36073 E. , 2014/35368 K.
+
+"İçtihat Metni"MAHKEMESİ :Tüketici Mahkemesi
+
+Taraflar arasındaki alacak davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kabulüne yönelik olarak verilen hükmün süresi içinde davalı avukatınca temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+KARAR
+Davacı, davalı bankadan konut kredisi sözleşmesi ile kredi çektiğini ve sonrasında da bu krediyi yapılandırdığını bu işlemler için davalı banka tarafından kendisinden kesinti yapıldığını, bu kesintinin haksız olduğunu ileri sürerek şimdilik 2.996.10.TL' nın, yargılama sırasında 12.06.2014 tarihinde talebini artırarak toplam 3.596.10.TL' nın tahsil tarihinden itibaren işleyecek yasal faizi ile birlikte tahsiline karar verilmesini istemiştir.
+Davalı, davanın reddini dilemiştir.
+Mahkemece, davanın kabulü ile 3.596.00.TL' nın, dava tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan tahsiline karar verilmiş; hüküm davalı tarafından temyiz edilmiştir.
+1-Dosyadaki yazılara, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere ve özellikle delillerin takdirinde bir isabetsizlik bulunmamasına göre davalının aşağıdaki bendin kapsamı dışında kalan sair temyiz itirazlarının reddi gerekir.
+2-Davacı, dava tarihinden önce davalıyı temerrüde düşürmemiştir. Borçlar Kanununun 101. md. (6098 sayılı TBK.'nin 117. md. Gereğince muaccel bir borcun borçlusu ancak alacaklının ihtarı ile temerrüde düşer.) Bu durumda davalının 2.996.10.TL yönünden dava tarihi olan 21.05.2013 tarihinden, 600.00.TL yönünden ıslah tarihi olan 12.06.2014 tarihinden itibaren temerrüde düştüğünün kabulü gerekeceğinden, mahkemece dava tarihinden itibaren faize hükmedilmesi usul ve yasaya aykırı olup bozmayı gerektirir. Ne var ki, bu yanlışlığın giderilmesi yeniden yargılama yapılmasını gerektirmediğinden kararın düzeltilerek onanması HMK.'nun 438/7. maddesi hükmü gereğidir.
+2014/36073-2014/35368
+SONUÇ: Yukarıda 1.bentte açıklanan nedenlerle davalının sair temyiz itirazlarının reddine, 2.bent gereğince mahkeme kararının hüküm bölümünün 1. bendindeki cümlenin çıkarılarak yerine “Davanın kabulü ile 3.596.10.TL' nın, 2.996.10.TL' sına dava tarihi olan 21.05.2013 tarihinden, 600.00.TL' sına ıslah tarihi olan 12.06.2014 tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan alınarak davacıya verilmesine” cümlesinin yazılmasına, kararın değiştirilmiş ve düzeltilmiş bu şekliyle ONANMASINA, peşin alınan 25,20 TL harcın istek halinde iadesine, HUMK’nun 440/III-2 maddesi uyarınca karar düzeltme yolu kapalı olmak üzere, 12.11.2014 gününde oybirliğiyle karar verildi.
