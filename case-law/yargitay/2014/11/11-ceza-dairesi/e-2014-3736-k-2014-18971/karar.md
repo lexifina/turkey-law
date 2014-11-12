@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2014/3736 E. , 2014/18971 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Mühür bozma
+HÜKÜM : Beraat
+
+Elde edilen delillerin hükümlülüğe yeter nitelik ve derecede bulunmadığı gerekçeleri gösterilerek mahkemece kabul ve takdir kılınmış olduğundan katılan vekilinin; yerinde görülmeyen temyiz itirazlarınn reddiyle hükmün istem gibi ONANMASINA, 12.11.2014 gününde oybirliği ile karar verildi.
