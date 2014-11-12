@@ -1,0 +1,6 @@
+4. Hukuk Dairesi 2014/14945 E. , 2014/15069 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacılar ... vdl vekili Avukat ... tarafından, davalı ... aleyhine 15/09/2004 gününde verilen dava ve 31/05/2005-17/09/2008 gününde verilen birleşen dava dilekçeleri ile maddi ve manevi tazminat istenmesi üzerine yapılan yargılama sonunda; Mahkemece davanın ve birleşen davaların kısmen kabulüne dair verilen 21/05/2013 günlü kararın Yargıtay’da duruşmalı olarak incelenmesi davacılar vekili tarafından istenilmekle, daha önceden belirlenen 10/06/2014 duruşma günü için yapılan tebligat üzerine taraflardan kimsenin gelmediği görüldü. Davacılar vekili Avukat ...'ın mazeret dilekçesi gönderdiği görüldü, mazeret yerinde görülmedi, açık duruşmaya devam olundu. Dosyanın görüşülmesine geçildi. Tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği düşünüldü.
+Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre yerinde bulunmayan bütün temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA ve aşağıda yazılı onama harcının temyiz edene yükletilmesine 12/11/2014 gününde oybirliğiyle karar verildi.
