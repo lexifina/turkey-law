@@ -1,0 +1,12 @@
+13. Ceza Dairesi 2013/28807 E. , 2014/31629 K.
+
+"İçtihat Metni"Tebliğname No : 2 - 2013/150018
+MAHKEMESİ : Gaziosmanpaşa 2. Asliye Ceza Mahkemesi
+TARİHİ : 06/02/2013
+NUMARASI : 2012/67 (E) ve 2013/130 (K)
+SUÇ : Karşılıksız yararlanma
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+02.07.2012 tarihinde kabul edilip 28344 sayılı Resmi Gazetede yayımlanan ve 05.07.2012 tarihinde yürürlüğe giren 6352 sayılı Yargı Hizmetlerinin Etkinleştirilmesi Amacıyla Bazı Kanunlarda Değişiklik Yapılması ve Basın Yoluyla İşlenen Suçlara İlişkin Dava ve Cezaların Ertelenmesi Hakkındaki Kanun’un geçici 2.maddesinin 1. ve 2. fıkrası hükümleri birlikte ele alınıp değerlendirildiğinde "yapılan değişiklikle amaçlananın bu kapsam dâhilindeki suçlar bakımından kurum zararının ödenmesi halinde, olayın sanık ya da sanıkları hakkında ceza verilmesine yer olmadığı kararı verilerek işin esasına girilmesinin önlenmesi" olduğu, bu nedenle anılan Kanun’un geçici 2.maddesi gereğince öncelikle sanığa "6352 sayılı Yasanın geçici 2.maddesinin 2.fıkrası uyarınca makul bir süre içinde zararı tamamen tazmin etmesi halinde hakkında cezaya hükmolunmayacağı” hususunda bildirimde bulunulması ve bu bildirimin usulüne uygun bir şekilde sanığa tebliğ edilmesi, mahkemece verilecek süre içinde ödemeye yanaşmaması halinde, sanığın suç işlemek kastı ile hareket edip etmediğinin belirlenmesi ve bunun için de, hangi tarihten itibaren sayacı kullandığının, kurulu güç ile abone olmadan taktırdığı sayacın gösterdiği tüketim miktarı arasında orantısızlık bulunup bulunmadığının saptanması gerekir.
+Sanığın suça konu adresten taşındığını savunması karşısında; kolluk araştırması da yaptırılarak hangi tarihten beri kurumda kaydı bulunmayan sayacı kullandığının kesin olarak saptanması, gerektiğinde keşif yapılarak kurulu gücün tespit edilmesi, keşif yapılamıyorsa kayıtlı olmayan sayacın kullanıldığı süreye ve meskendeki sanığın saydığı kurulu güce göre kaçak elektrik tespit tutanağında belirtilen endeks değerinin uyumlu olup olmadığı konusunda bilirkişiden ek rapor alınması, sonucuna göre sanığın karşılıksız yararlanma kastı ile hareket edip etmediğinin değerlendirilmesi gerekirken, eksik araştırmaya ve yetersiz bilirkişi raporuna dayanılarak yazılı şekilde karar verilmesi,
+Bozmayı gerektirmiş, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan,hükmün açıklanan sebeplerden dolayı isteme uygun olarak BOZULMASINA, 12.11.2014 tarihinde oybirliğiyle karar verildi.
