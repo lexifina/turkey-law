@@ -1,0 +1,8 @@
+16. Hukuk Dairesi 2014/6321 E. , 2014/12863 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ : TESCİL
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Davacı ... ve arkadaşları ... Köyü çalışma alanında bulunan ve tespit harici bırakılan taşınmaz hakkında imar-ihyaya ve kazandırıcı zamanaşımı zilyetliğine dayanarak tescil istemiyle dava açmıştır. Yargılama sırasında ... ve arkadaşları miras yoluyla gelen hakka, imar-ihyaya ve kazandırıcı zamanaşımı zilyetliğine dayanarak davaya katılmıştır. Mahkemece usule yönelik bozma ilamına uyularak yapılan yargılama sonunda; davacı ...'in davasının feragat nedeniyle reddine, davanın kabulüne, fen bilirkiş...'ın 02.08.2010 havale tarihli raporunda (A) harfi ile gösterilen 14.410 m² ve (B) harfi ile gösterilen 3.092 m² yüzölçümündeki taşınmazların ... Sulh Hukuk Mahkemesi'nin 2013/421 - 558 Esas-Karar sayılı veraset ilamında gösterilen ... mirasçıları adına elbirliği mülkiyeti olarak tapuya tesciline karar verilmiş; hüküm, davalılar Hazine, ... ve ... Büyükşehir Belediye Başkanlığı vekilleri tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, Hazine harçtan muaf, olduğundan ve ... Büyükşehir Belediye Başkanlığı da temyiz karar harcını peşin yatırdığından harç alınmasına yer olmadığına, aşağıda yazılı bakiye temyiz karar harcının ... Belediye Başkanlığından alınmasına, 12.11.2014 gününde oybirliğiyle karar verildi.
