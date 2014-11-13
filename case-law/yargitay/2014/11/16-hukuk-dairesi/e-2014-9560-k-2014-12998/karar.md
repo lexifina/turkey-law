@@ -1,0 +1,8 @@
+16. Hukuk Dairesi 2014/9560 E. , 2014/12998 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ : TAPU İPTALİ VE TESCİL
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sonucunda .... Köyü çalışma alanında bulunan 112 ada 3 ve 15 parsel sayılı 8.542,67 ve 2.723,39 metrekare yüzölçümündeki taşınmazlar, miras yoluyla gelen hak, paylaşma ve kazandırıcı zamanaşımı zilyetliği nedeniyle davalı ... adına tespit ve tescil edilmiştir. Davacı ... ve arkadaşları, miras yoluyla gelen hak, paylaşma ve kazandırıcı zamanaşımı zilyetliğine dayanarak çekişmeli taşınmazların bir bölümünün tapu kayıtlarının iptali ile adlarına kayıtlı 112 ada 4 ve 111 ada 17 parsel sayılı taşınmazlara eklenmesi istemiyle dava açmışlardır. Mahkemece yapılan yargılama sonunda davanın kabulüne, 112 ada 3 parsel sayılı taşınmazın fen bilirkişi raporunda (A) harfi ile gösterilen 256,37 metrekare yüzölüçümündeki bölümünün tapu kaydının iptali ile 112 ada 4 parsel sayılı taşınmaza eklenmesine, 112 ada 15 parsel sayılı taşınmazın fen bilirkişi raporunda (B) harfi ile gösterilen 552,17 metrekare yüzölüçümündeki bölümünün tapu kaydının iptali ile 111 ada 17 parsel sayılı taşınmaza eklenmesine karar verilmiş; hüküm, davalı ... vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı bakiye nispi temyiz karar harcının temyiz edenden alınmasına, 13.11.2014 gününde oybirliği ile karar verildi.
