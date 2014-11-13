@@ -1,0 +1,8 @@
+16. Hukuk Dairesi 2014/19324 E. , 2014/12969 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+DAVA TÜRÜ : KADASTRO
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında .... Köyü çalışma alanında bulunan 102 ada 48 parsel sayılı 30.985,25 metrekare yüzölçümündeki taşınmaz, kazandırıcı zamanaşımı zilyetliği ve satın alma nedeni ile davalı ..., 102 ada 50, 51, 52 ve 53 parsel sayılı 3.367.89, 3.384.66, 24.822,66 ve 24.744,78 metrekare yüzölçümündeki taşınmazlar aynı nedenle davalı ... adına tespit edilmiştir. Davacı Hazine, taşınmazların toprak tevzi komisyonunca miktar fazlası olarak Hazineye verildiği ve 1936 yılından bu yana Hazinenin mülkiyetinde olduğu iddiası ile, davacılar ... ve ... ise, taşınmazların miras bırakan babalarından intikal ettiği ve kendilerinin de payı bulunduğu iddiası ile dava açmışlardır. Mahkemece yapılan yargılama sonunda Hazine davasının reddine, davacılar Kerem ve ...’ın davasının kabulüne, çekişmeli taşınmazların kadastro tespitlerinin iptali ile eşit paylarla davacılar ve davalılar adına tapuya kayıt ve tesciline karar verilmiş; hüküm, davacı Hazine vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, 13.11.2014 gününde oybirliği ile karar verildi.
