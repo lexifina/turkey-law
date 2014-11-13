@@ -1,0 +1,14 @@
+15. Ceza Dairesi 2013/5777 E. , 2014/18801 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Nitelikli dolandırıcılık
+HÜKÜM : Beraat
+
+Dosya incelenerek gereği düşünüldü;
+Dolandırıcılık suçunun oluşabilmesi için;
+Failin bir kimseyi, kandırabilecek nitelikte hileli davranışlarla hataya düşürüp, onun veya başkasının zararına, kendisine veya başkasına yarar sağlaması gerekmektedir. Hile nitelikli bir yalandır. Fail tarafından yapılan hileli davranış belli oranda ağır, yoğun ve ustaca olmalı, sergileniş açısından mağdurun inceleme olanağını ortadan kaldıracak nitelikte bir takım hareketler olmalıdır. Kullanılan hileli davranışlarla mağdur yanılgıya düşürülmeli ve bu yanıltma sonucu yalanlara inanan mağdur tarafından sanık veya bir başkasına haksız çıkar sağlanmalıdır. Hilenin kandırıcı nitelikte olup olmadığı olaysal olarak değerlendirilmeli, olayın özelliği, fiille olan ilişkisi, mağdurun durumu, kullanılmışsa gizlenen veya değiştirilen belgenin nitelikleri ayrı ayrı nazara alınmalıdır.
+TCK'nın 158/1-e bendinde belirtilen, kamu kurum ve kuruluşlarının zararına olarak dolandırıcılık suçunun işlenmesi, nitelikli hal kabul edilmiştir. Hangi kurum ve kuruluşların, kamusal nitelik taşıdığı, o kurumun kadro bakımından bağlı olduğu durumu düzenleyen mevzuata göre belirlenir. Bu nitelikli halin oluşması için,eylemin kamu kurum ve kuruluşlarının mal varlığına zarar vermek amacıyla işlenmesi gerekir.
+Zarar vermek, kamu kurum ve kuruluşlarından hakkı olmayan bir parayı almak yada bir borcu geri vermemek şeklinde olabilir. Bu suçun zarar göreni kamu kurum ve kuruluşunun tüzel kişiliğidir. Kamu kurum ve kuruluşlarının zarar görmesi söz konusu değilse bu suç oluşmayacaktır. Dolandırıcılık suçunun kamu yararına çalışan hayır kurumlarının zararına işlenmesi madde kapsamında değildir.
+Muğla-Merkez-... köyünde çiftçilik yapan sanığın; 2007 ve 2008 tarımsal faaliyet yılları için DGD, MGD, Kuraklık, Yün Bitkileri Desteklemelerine ilişkin müracaat dosyalarında, 05/06/2007 ve 10/08/2008 tarihlerinde muvafakatname-2 başlıklı katılan kuruma verilen belgelere, kayden 28/01/2007 tarihinde vefat etmiş olan babası Durmuş'a ait taşınmazlar için ona atfen imza atıp sonrasında 28/03/2008-23/02/2009 tarihleri arasında haksız yararlar sağlaması eyleminin "nitelikli dolandırıcılık" suçunu oluşturduğu iddia edilen somut olayda;
+Sanığın, beyana esas taşınmazları ilgili tarımsal faaliyet dönümlerinde gerçekten ekip-biçtiğini, hakkı olmayan bir kazanç sağlama gibi bir davranış içinde olmadığını bu nedenlerle atılı suçtan beraatine karar verilmesi gerektiğini takdir eden mahkemenin kabul ve uygulamasında bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, katılan vekilinin yerinde görülmeyen temyiz itirazlarının reddiyle, hükmün ONANMASINA, 13/11/2014 tarihinde oybirliğiyle karar verildi.
