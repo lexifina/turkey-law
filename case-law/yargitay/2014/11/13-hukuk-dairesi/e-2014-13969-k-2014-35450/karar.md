@@ -1,0 +1,9 @@
+13. Hukuk Dairesi 2014/13969 E. , 2014/35450 K.
+
+"İçtihat Metni".....at ... ile ... vekili avukat ... aralarındaki dava hakkında .... 12. Asliye Hukuk Mahkemesinden verilen 17.09.2013 gün ve 2012/958 2013/406 sayılı hükmün davacı avukatınca temyiz edilmesi üzerine dosya incelendi, gereği konuşuldu.
+
+K A R A R
+Adalet Bakanlığı Bilgi İşlem Dairesi Başkanlığının 30/12/2013 tarih ve 9919 sayılı yazıları ile;dosyadaki tüm belgelerin taranarak sisteme aktarılması,dosyanın elektronik ortamda Yargıtay'a gönderilmesinin sağlanması, fiziki dosyanın ise gönderilmemesi gerektiği belirtilmiştir.
+Elektronik olarak dairemize gönderilen temyize konu edilen dava dosyasının ..... ortamında incelenmesinde; gerekçeli kararın temyiz eden davalıya tebliğine ilişkin tebliğ mazbatasının elektronik ortama aktarılmadığı anlaşılmıştır. Tebliğ mazbatasının elektronik ortama aktarılması, yok ise kayıtlara dayanılarak tebliğ gününün açıklanması, tebliğ edilmemiş ise Tebligat Yasası hükümlerine uygun olarak tebliğin yapılması ve temyiz süresi geçirildikten sonra dosyanın iadesi gerekmektedir.
+Sağlıklı bir temyiz incelemesi yapılabilmesi dosyada bulunan tüm dilekçe ve evrakların mahkemece .....'a taranması ve ..... ekranına aktarılması suretiyle mümkündür. Temyize konu dosyada bulunan evrakların elektronik ortamda bulunmaması ve evrakın türüne uygun taranmaması halinde temyiz incelemesinin yapılması olanaklı değildir. Bu bağlamda, mahkemece elektronik ortama aktarılan dava dosyasının kontrolünün yapılarak .....'taki evrak kayıt ekranları kullanılarak dosyada bulunan evrakların türüne uygun olarak (örneğin dava dilekçesinin dava dilekçesi,cevap dilekçesinin cevap dilekçesi,delil listesinin delil listesi olarak) kaydedilmesi ve tekrar temyiz incelemesi için dairemize gönderilmesi bakımından dosyanın mahalline geri çevrilmesi gerekmiştir.
+SONUÇ:Yukarıda açıklanan nedenle, dosyanın mahalline GERİ ÇEVRİLMESİNE, 11.11.2014 gününde oybirliğiyle karar verildi.
