@@ -1,0 +1,7 @@
+13. Hukuk Dairesi 2014/9831 E. , 2014/35793 K.
+
+"İçtihat Metni"
+1-..., 2-... vekili avukat ... Bölükbaş ile 1-Avicanne ...ti vekili avukat ..... 2-Kemal ......, 3... vekili avukat ..., 4-... vekili avukat ... aralarındaki dava hakkında İstanbul Anadolu 15. Asliye Hukuk Mahkemesinden verilen 10.10.2013 gün ve 379-503 sayılı hükmün taraflar avukatınca duruşmalı olarak temyiz edilmesi üzerine ilgililere çağrı kağıdı gönderilmişti. Belli günde davacı asil ... ile davalı ....a.... davalı .... Kemal Özay vekili avukat ..., davalı .... D... ... ve davalı ... vekili avukat ...'ın gelmiş olmalarıyla duruşmaya başlanılmış ve hazır bulunan avukatların sözlü açıklamaları dinlenildikten sonra karar için başka güne bırakılmıştı. Bu kez temyiz dilekçesinin süresinde olduğu saptanarak dosya incelendi, gereği konuşuldu.
+K A R A R
+1-Davalı ..., temyize cevap dilekçesinde kararı temyiz etmiş fakat harç alınmamıştır. 26.1.1985 günlü, 1984/5 esas ve 1985/1 karar sayılı Yargıtay İ.B.K. uyarınca temyiz harcının mahkeme kalemince hesaplanıp temyiz edenden istendiği halde süresinde ödenmediği belgelendirilmemiş olduğundan HUMK.nun 434/3 maddesi uyarınca işlem yapılmak üzere dosyanın mahkemesine geri çevrilmesi gerekir.
+2-Davalının temyiz dilekçesinin temyiz defterine hangi tarihte kaydedildiğinin kayıtlara dayanılarak araştırıp bildirilmesi ve 1. bentte açıklanan usul hükmü uyarınca işlem yapılmak üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, 13.11.2014 gününde oybirliğiyle karar verildi.
