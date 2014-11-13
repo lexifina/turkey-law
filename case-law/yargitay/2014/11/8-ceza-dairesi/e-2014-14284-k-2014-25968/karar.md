@@ -1,0 +1,8 @@
+8. Ceza Dairesi 2014/14284 E. , 2014/25968 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Karşılıksız yararlanma ve mühür bozma
+HÜKÜM : Karşılıksız yararlanma suçundan ceza verilmesine yer olmadığına; mühür bozma suçundan beraat
+
+Gereği görüşülüp düşünüldü:
+Mahkemece kanıtlar değerlendirilip gerektirici nedenleri açıklanmak suretiyle karşılıksız yararlanma suçundan verilen ceza verilmesine yer olmadığına ve mühür bozma suçundan beraate ilişkin kararlar usul ve yasaya uygun bulunduğundan katılan vekilinin yerinde görülmeyen temyiz itirazlarının reddiyle hükümlerin (ONANM SINA), 13.11.2014 gününde oybirliğiyle karar verildi.
