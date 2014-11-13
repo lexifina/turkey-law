@@ -1,0 +1,26 @@
+21. Hukuk Dairesi 2014/19397 E. , 2014/23794 K.
+
+"İçtihat Metni"MAHKEMESİ : Karaman İş Mahkemesi
+TARİHİ : 24/12/2013
+NUMARASI : 2010/75-2013/256
+
+Davacı, iş kazası sonucu maluliyetinden doğan maddi ve manevi tazminatın ödetilmesine karar verilmesini istemiştir.
+Mahkeme ilamında belirtildiği şekilde, isteğin kısmen kabulüne karar vermiştir.
+Hükmün davalı vekili tarafından temyiz edilmesi üzerine temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tesbit edildi.
+
+K A R A R
+
+Dava, sigortalının 27.05.2007 tarihinde geçirdiği iş kazası nedeniyle uğradığı maddi ve manevi zararlarını giderilmesi istemine ilişkindir.
+Mahkemece, 46.860,33 TL maddi, 35.000 TL manevi tazminatın kaza tarihinden itibaren işleyecek yasal faiziyle birlikte davalıdan alınarak davacıya verilmesine karar verilmiştir.
+Yargıtay Hukuk Genel Kurulunun 12.06.2013 gün, 2013/8-1013 esas, 2013/816 karar sayılı ilamında da belirtildiği üzere;
+Usul hukuku alanında geçerli temel ilke, yargılamaya ilişkin kanun hükümlerinin derhal yürürlüğe girmesidir. Bu ilkenin benimsenmesinin nedeni ise, bu kanun hükümlerinin kamu düzeni ile yakından ilgili olduğu, daima eskisinden daha iyi ve amaca en uygun olduğu fikri ile kanun koyucunun, fertlere ait olan hakların yeni usul hükümleri ile daha önce yürürlükte olan kanundan daha iyi ve daha adil bir şekilde korunacağına ilişkin inancıdır.
+Usul kurallarının zaman bakımından uygulanmasında derhal uygulanırlık kuralı ile birlikte dikkate alınması gereken bir husus da, yeni usul kuralı yürürlüğe girdiğinde, ilgili “usul işleminin tamamlanıp tamamlanmadığı”dır.
+Hemen belirtilmelidir ki, dava; dava dilekçesinin mahkemeye verilmesiyle başlayan ve bir kararla (veya hükümle) sonuçlanıncaya kadar devam eden çeşitli usul işlemlerinden ve aşamalarından oluşmaktadır. Yargılama sırasındaki her usul işlemi, ayrı ayrı ele alınıp değerlendirmeye tabi tutulmalıdır.
+Eğer bir usul işlemi, yargılama sırasında yapılmaya başlanıp, tamamlandıktan sonra, yeni bir usul kuralı yürürlüğe girerse, söz konusu işlem geçerliliğini korur. Başka bir deyişle, tamamlanmış usul işlemleri, yeni yürürlüğe giren usul hükmünden (veya kanunundan) etkilenmez. Buna karşın, bir usul işlemine başlanmamış veya başlanmış olup da henüz tamamlanmamış ise, yeni usul hükmü (veya kanunu) hemen yürürlüğe gireceğinden etkilenir. Çünkü, usule ilişkin kanunlar -tersine bir kural benimsenmediği takdirde-genel olarak hemen etkili olup, uygulanırlar (Üstündağ, Saim:Medeni Yarğılama Hukuku, Cilt:I-II, 6.Bası, İstanbul 1997, sahife:73-78; Pekcanıtez, Hakan/Atalay, Oğuz/Özekes, Muhammet:Hukuk Muhakemeleri Kanunu Hükümlerine Göre Medeni Usul Hukuku, 11.Bası, Ankara 2011, sahife:61-66;YİBK.'nun 8.7.1942 gün ve E:13, K:19;Hukuk Genel Kurulu'nun 23.9.1964 gün ve E:7/1139, K:575; 09.3.1988 gün ve E:860, K:232; 23.11.1988 gün ve E:1988/1-825, K:1988/964; 22.02.2012 gün ve E:2011/2-723, K:2012/87 sayılı ilamları).
+Bu genel açıklamalardan sonra, zaman bakımından 6100 sayılı Hukuk Muhakemeleri Kanunu (HMK)'nun ilgili hükmüne de değinmek gerekir:
+HMK'nun “Zaman bakımından uygulanma” başlığını taşıyan 448.maddesi; “(1) Bu Kanun hükümleri, tamamlanmış işlemleri etkilememek kaydıyla derhâl uygulanır.” hükmünü içermektedir. Bu madde hükmüne göre, usul hükümleri kanunda aksine bir düzenleme getirilmediği takdirde tamamlanmış usul işlemlerine bir etkisi olmayacak, önceki kanuna göre yapılmış ve tamamlanmış olan işlemler geçerliğini koruyacaktır. Buna karşın, tamamlanmamış usul işlemleri yeni kanun hükümlerine göre yapılacaktır (Pekcanıtez/Atalay/Özekes:a.g.e., s.62).
+Bu açıklamalar doğrultusunda, dava dilekçesinin mahkemeye verilmesi ve gerekli harçların yatırılması ile tamamlanan dava açılması işleminde, diğer bir ifade ile davanın açıldığı 12.11.2009 tarihinde yürürlükte bulunan mülga 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu (HUMK) hükümlerinin uygulanması gerekmektedir. Buna göre, 6100 sayılı HMK ile hukukumuza giren belirsiz alacak davasına ilişkin hükümlerin, somut uyuşmazlıkta uygulanma imkânı bulunmamaktadır. (Yargıtay HGK 2013/10-436E-2013/1743K) Kaldı ki zaten davacı vekili 06.11.2012 tarihinde harçlandırdığı ıslah dilekçesi ile 3.000 TL olan maddi tazminat talebini 25.978,83 TL olarak artırmıştır; ikinci bir dilekçe ile talebini davanın belirsiz alacak davası olduğunu ileri sürerek artıramayacağından bu talebe değer verilmek suretiyle maddi tazminat tutarının belirlenmesi usul ve yasaya aykırı olup bozma nedenidir.
+Öte yandan, dava dilekçesi ile talep edilen tazminatlar için olay tarihinden itibaren faiz talep edilmiş ise de ıslah dilekçesiyle talep edilen tutarlar için ayrıca faiz talep edilmemiştir.
+Taleple bağlı olarak karar verilmesi gerektiği HUMK’nun 74 ve HMK ’nun 26. maddelerinin emredici kuralıdır. Hal böyle olunca, ıslah ile artırılan tutar yönünden faize hükmedilmemesi gerekirken, taleple bağlılık ilkesine aykırı biçimde hükmedilen maddi tazminat tutarının tamamına olay tarihinden itibaren faize hükmedilmesi usul ve yasaya aykırı olup bozma nedenidir.
+O halde, davalının bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ: Hükmün yukarıda açıklanan nedenlerle BOZULMASINA, temyiz harcının istek halinde davalıya iadesine, 13/11/2014 gününde oybirliğiyle karar verildi.
