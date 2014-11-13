@@ -1,0 +1,12 @@
+12. Hukuk Dairesi 2014/20294 E. , 2014/27194 K.
+
+"İçtihat Metni"MAHKEMESİ : İstanbul 4. İcra Hukuk Mahkemesi
+TARİHİ : 27/03/2014
+NUMARASI : 2014/124-2014/233
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki şikayetçi tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+Alacaklı T.. T.. tarafından borçlular ....... İnşaat Turizm ve Tic. Ltd. Şti ve Türkecan Miras hakkında yapılan genel haciz yolu ile ilamsız takipte, şikayetçi üçüncü kişi .......Akaryakıt Tem.Hiz.Taş.....A.Ş'nin taşınmazı üzerine konulan haczin kaldırılması istemi ile icra mahkemesine başvurduğu, mahkemece şikayetin reddine karar verildiği görülmektedir.
+Hukuk Genel Kurulu 'nun 07.04.2004 tarih ve 2004/12-210 E. 2004/208 K. sayılı kararında da açıklandığı üzere, taşınmazın borçlunun borcu nedeniyle haczedilebilmesi için, haciz tarihinde borçlunun adına kayıtlı olması zorunludur. Bir başka deyişle; haciz tarihinde takipte taraf (borçlu) olmayan 3.kişi adına kayıtlı olan taşınmazın borçlunun borcu için haczi mümkün bulunmamaktadır. Bu durumda, taşınmazı üçüncü kişinin satın almasından sonra, taşınmaz borçlunun borcu nedeniyle yenileme haczi şeklinde de olsa haczedilemez.
+Somut olayda borçlu ...... İnşaat Turizm ve Tic. Ltd. Şti adına kayıtlı taşınmaza 07.08.2012 tarihinde haciz konulduğu, taşınmazın 24.12.2012 tarihinde şikayetçi tarafından hacizli olarak satın alındığı, borçlu vekilinin başvurusu üzerine icra müdürlüğünce 17.01.2013 tarihinde haczin kaldırıldığı, alacaklı vekilinin talebi ile 17.12.2013 tarihinde tekrar haciz konulduğu, şikayetçinin sözkonusu haczin kaldırılmasını talep ettiği anlaşılmıştır.
+O halde mahkemece, şikayet konusu haciz tarihi itibariyle taşınmazın borçlu adına kayıtlı olmadığı, takipte taraf olmayan şikayetçiye ait taşınmazın borçlunun borcu için haczine yasal olanak bulunmadığı gözetilerek şikayetin kabulüne karar verilmesi gerekir iken yazılı şekilde reddi yönünde hüküm tesisi isabetsizdir.
+SONUÇ :Şikayetçinin temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK'nun 428. maddeleri uyarınca (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 13.11.2014 gününde oybirliğiyle karar verildi.
