@@ -1,0 +1,9 @@
+16. Hukuk Dairesi 2014/14408 E. , 2014/13098 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+DAVA TÜRÜ : KULLANIM KADASTROSU
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kullanım kadastrosu sırasında ... Beldesi Merkez Mahallesi çalışma alanında bulunan temyize konu, 206 ada 8 parsel sayılı 15.819,62 metrekare yüzölçümündeki taşınmaz, kadastro tutanağının beyanlar hanesine, 6831 sayılı Yasa'nın 2/B maddesi uyarınca orman sınırları dışına çıkarıldığı, 2010 yılından beri 13/28 payının ..., 3/28’er payının ..., ..., ..., ... ve ... ... kullanımında bulunduğu, parsel üzerindeki fındık ağaçlarının adı geçenlere, iki katlı kargir ev, ahır, samanlık ve ambarın ise ...’a ait olduğu şerhi yazılarak tarla vasfıyla Hazine adına tespit edilmiştir. Davacı ..., çekişmeli taşınmaz ve üzerindeki bütün muhdesatların müşterek murisler....'dan intikal ettiği ve terekenin usulünce taksim edilmediği iddiasıyla dava açmıştır. Mahkemece yapılan yargılama sonunda davanın kısmen kabulüne, çekişmeli 206 ada 8 parsel sayılı taşınmazın tespit gibi Hazine adına tapuya tesciline, beyanlar hanesine 6831 sayılı Yasa'nın 2/B maddesi uyarınca orman sınırları dışına çıkarıldığı, 2010 yılından beri 13/28 payının ..., 3/28’er payının ..., ..., ..., ... ve .... .... kullanımında bulunduğu, parsel üzerindeki fındık ağaçları, iki katlı kargir ev, ahır ve ambarın adı geçenlere ait olduğu şerhinin verilmesine karar verilmiş; hüküm, davalı ... vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, temyiz karar harcı peşin yatırıldığından harç alınmasına yer olmadığına,
+13.11.2014 gününde oybirliği ile karar verildi.
