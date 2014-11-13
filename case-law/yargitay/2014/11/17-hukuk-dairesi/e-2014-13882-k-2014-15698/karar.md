@@ -1,0 +1,5 @@
+17. Hukuk Dairesi 2014/13882 E. , 2014/15698 K.
+
+"İçtihat Metni"Davacı... Ltd. Şti. ile davalılar ... ve ... arasındaki dava hakkında... Asliye Ticaret Mahkemesinden verilen 12/04/2012 gün ve 2008/322 E. ve 2012/177 K. sayılı hükmün Dairenin 28/05/2013 gün ve 2012/8158 Esas ve 2013/7899 Karar sayılı ilamı ile bozulmasına karar verilmişti. Süresi içinde davacı vekili tarafından kararın düzeltilmesi istenilmesi üzerine istemin kabulüne ve yerel mahkeme kararının onanmasına karar verildi, davalı ... vekili tarafından bu karara karşı karar düzeltme isteğinde bulunulmakla dosya incelendi gereği düşünüldü:
+- K A R A R -
+Dosya içeriğine, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre 6100 Sayılı HMK.nin geçici 3.maddesinin 2.fıkrası delaletiyle 1086 Sayılı HUMK.nin 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteğinin REDDİNE, aynı Yasanın 442. maddesi uyarınca 228,00 TL para cezasının davalı ...'den alınarak Hazineye gelir kaydettirilmesine ve aşağıda dökümü yazılı 52,40 TL peşin harcın karar düzeltme harcına mahsubuna 13.11.2014 tarihinde oybirliğiyle karar verildi.
