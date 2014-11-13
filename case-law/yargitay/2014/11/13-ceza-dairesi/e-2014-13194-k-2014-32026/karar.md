@@ -1,0 +1,9 @@
+13. Ceza Dairesi 2014/13194 E. , 2014/32026 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Sanığın hırsızlık suçu bakımından 10 ay 25 gün hapis cezasının CMK.'nın 231. maddesi gereğince hükmün açıklanmasının geri bırakılmasına, 5 yıl süre ile denetime tâbi tutulmasına dair Bodrum 4. Asliye Ceza Mahkemesinin 01.04.2008 tarihli ve 2007/550-2008/243 sayılı kararının kesinleşmesine müteakip, denetim süresinde suç işlediğinden bahisle İzmir 13. Sulh Ceza Mahkemesinin ihbarı üzerine, sanık hakkında 5237 sayılı TCK'nın 142/1-b,143,35,62,50/1-a maddeleri gereğince de 6.500TL adli para cezasına hükmedildiği anlaşılmakla, kurulan yeni hükümde 5271 sayılı Ceza Muhakemesi Kanunu'nun 231/11. fıkrasında yer alan "Denetim süresi içinde kasten yeni bir suç islemesi veya denetimli serbestlik tedbirine ilişkin yükümlülüklere aykırı davranması halinde, mahkeme hükmü açıklar. Ancak mahkeme, kendisine yüklenen yükümlülükleri yerine getiremeyen sanığın durumunu değerlendirerek; cezanın yarısına kadar belirleyeceği bir kısmının infaz edilmemesine ya da şartlarının varlığı halinde hükümdeki hapis cezasının ertelenmesine veya seçenek yaptırımlara çevrilmesine karar vererek yeni bir mahkûmiyet hükmü kurabilir." şeklindeki düzenlemeye aykırı olarak hükmü değiştirmek suretiyle yazılı şekilde uygulama yapılması, aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre sanığın temyiz itirazı yerinde görülmemiş olduğundan reddiyle, eleştiri dışında diğer yönleri usul ve kanuna uygun bulunan hükmün tebliğnameye uygun olarak ONANMASINA, 13.11.2014 tarihinde oy birliğiyle karar verildi.
