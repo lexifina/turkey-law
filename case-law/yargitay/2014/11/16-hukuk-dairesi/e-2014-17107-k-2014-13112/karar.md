@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2014/17107 E. , 2014/13112 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ : TAPU İPTALİ VE TESCİL
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Dairemizin önceki günlü geri çevirme kararı gereği gibi yerine getirilmemiştir, Tapu Müdürlüğüne yazı yazılarak 1092 parsel sayılı taşınmaza ait kadastro tutanak örneğinin, kadastro çalışması yapılmamış ve tapu kaydı idari yoldan oluşmuş ise tescile esas tüm belgelerin getirtilip dosyasına konulması, (önceki günlü geri çevirme kararında davacı Hazinenin tutunduğu tapu kaydı olan 1092 parselin ... Tapu Müdürlüğü'nün 29.04.2014 tarihli yazısında kadastro sonucu oluştuğu belirtildiğinden anılan taşınmazın kadastro tutanak örneğinin getirtilmesi için Dairemizce geri çevrilmesi üzerine, Mahkemece Kadastro Müdürlüğünden ilgili tutanak istenmiş, Kadastro Müdürlüğü 13.08.2014 tarihli cevabi yazısıyla kadastro tutanaklarının Tapu Müdürlüğüne devredildiğini bu sebeple tutanağın gönderilemediği bildirilmiştir. Mahkemece Tapu Müdürlüğünden taşınmazın tutanak örneği sorulmaksızın dosya Dairemize gönderilmiştir.) gelen cevapların ilgili hakim tarafından titizlikle incelenerek yeniden geri çevirmeye sebebiyet verilmeksizin temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 13.11.2014 gününde oybirliği ile karar verildi.
