@@ -1,0 +1,8 @@
+16. Hukuk Dairesi 2014/19141 E. , 2014/12966 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+DAVA TÜRÜ : KADASTRO
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında ... Köyü çalışma alanında bulunan 118 ada 18 ve 19 parsel sayılı 23.586,84 ve 7.190,75 metrekare yüzölçümündeki taşınmazlar, bağış ve kazandırıcı zamanaşımı zilyetliği nedeni ile sırasıyla davalılar ... ve ... adına tespit edilmiştir. Davacı Hazine, 4753 sayılı Yasa ile oluşan tapu kaydına ve taşınmazların 1936 yılından beri Hazinenin hüküm ve tasarrufunda olduğu iddiasına dayanarak dava açmıştır. Yargılama sırasında .... ve ..., 18 parsel sayılı taşınmazda pay sahibi oldukları iddiası ile davaya katılmışlardır. Mahkemece yapılan yargılama sonunda davacı Hazinenin davasının reddine, dava konusu 118 ada 19 parsel sayılı taşınmazın tespit gibi tesciline, katılanlar ... ve ...’nın davasının kabulüne, 118 ada 18 parsel sayılı taşınmazın kadastro tespitinin iptali ile eşit paylarla katılanlar ve davalı ... adına tapuya kayıt ve tesciline karar verilmiş; hüküm, davacı Hazine temsilcisi tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, 13.11.2014 gününde oybirliği ile karar verildi.
