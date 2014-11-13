@@ -1,0 +1,13 @@
+6. Hukuk Dairesi 2014/11253 E. , 2014/12440 K.
+
+"İçtihat Metni"MAHKEMESİ : Antalya 2. Sulh Hukuk Mahkemesi
+TARİHİ : 27/05/2014
+NUMARASI : 2013/855-2014/737
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı kira bedelinin tespiti davasına dair karar, davalı tarafından süresi içinde temyiz edilmiş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Dava kira parasının tespiti istemine ilişkindir mahkemece davanın kısmen kabulüne karar verilmesi üzerine hüküm davalı vekili tarafından temyiz edilmiştir.
+Davacı vekili dava dilekçesinde; davalının müvekkillerine ait taşınmazda 01/06/2008 başlangıç tarihli kira sözleşmesine göre kiracı olduğunu, 01/06/2013 tarihinde başlayan bir yıllık kira dönemi için net 113.529,16 TL brüt 141.911,45 TL kira bedeli ödediğini, bu kira bedelinin emsallerin çok altında kaldığını belirterek 01/06/2013-01/06/2014 dönemi için yıllık kira bedelinin brüt 175.625,00 TL olarak tespitine karar verilmesini talep etmiş, yargılama sırasında bilirkişi raporundan sonra sunduğu 23/12/2013 tarihli ıslah dilekçesi ile 01/06/2013 tarihinde başlayan bir yıllık yeni dönem kira bedelinin brüt 185.000 TL olarak tespitine karar verilmesini talep etmiştir. Davalı vekili ise kira bedelinde artışların düzenli olarak yapıldığını, talep edilen artışın fahiş ve hakkaniyete aykırı olduğunu belirterek davanın reddine karar verilmesini savunmuştur. Mahkemece yapılan yargılama sonucunda davanın kısmen kabulüne, 01/06/2013 tarihinden itibaren yıllık kira parasının brüt 181.440,00 TL olarak tespitine karar verilmesi üzerine hüküm davalı vekili tarafından temyiz edilmiştir.
+Kira parasının tespiti davaları hukuksal niteliği itibariyle tespit davası olup ıslahı mümkün değildir. Mahkemece ıslahla talep edilen miktar dikkate alınmaksızın hüküm kurulması gerekirken yazılı şekilde karar verilmiş olması doğru değildir.
+Hükmün bu nedenle bozulması gerekmiştir.
+Kabule göre de kira parasının tespitine ilişkin davada davacı lehine vekalet ücreti hesaplanırken ödenen kira parası ile mahkemece tespit olunan kira parası arasındaki yıllık fark üzerinden (Avukatlık Asgari Ücret Tarifesinin 9.maddesi gereğince) vekalet ücreti hesaplanması gerekir. Mahkemece hükmolunan 181.440,00 TL üzerinden davacı yararına hesaplanan 16.086,40 TL vekalet ücretine hükmedilmiş olması da doğru değildir.
+SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarının kabulü ile 6100 sayılı HMK.ya 6217 Sayılı Kanunla eklenen geçici 3.madde hükmü gözetilerek HUMK.nın 428.maddesi uyarınca hükmün BOZULMASINA, istek halinde peşin alınan temyiz harcının temyiz edene iadesine, 13.11.2014 tarihinde oybirliğiyle karar verildi.
