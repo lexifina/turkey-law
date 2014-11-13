@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2014/15168 E. , 2014/13104 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ : TAPU İPTALİ VE TESCİL
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Dairemizin 08.05.2014 tarih ve 2014/5066 Esas, 2014/5734 Karar sayılı geri çevirme kararında çekişme konusu 127 ada 51 parsel sayılı taşınmazın kadastro sonucu oluşan tapu kaydı ya da taşınmaz davalı ise düzenlenecek dosya inceleme tutanağının, hüküm verilmiş ve temyiz incelemesi için dosya Yargıtay'a gönderilmiş ise onaylı karar örneğinin dosya içerisine konulması istendiği halde Tapu Müdürlüğünce çekişme konusu taşınmazın davalı olduğu ve tapu kaydı oluşmadığının bildirilmesine rağmen mahkemece taşınmazın dava konusu yapıldığı dosya araştırılıp geri çevirme kararının gerekleri tam olarak yerine getirilmemiştir. Dava konusu 127 ada 51 parsel sayılı taşınmazın dava dosyasının karara çıkıp çıkmadığı araştırılarak kesinleşmiş ise mahkeme kararının kesinleşme şerhini içerir şekilde onaylı örneğinin ve varsa Yargıtay ilamının, derdest olması halinde dava dosyasının aslının getirtilerek dosya içine konulması, geri çevirme kararı gereğinin eksiksiz yerine getirilip getirilmediğinin mahkeme hakimi tarafından tekrar geri çevirmeye neden olmayacak şekilde kontrol edilmesi, bundan sonra inceleme yapılmak üzere gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 13.11.2014 gününde oybirliğiyle karar verildi.
