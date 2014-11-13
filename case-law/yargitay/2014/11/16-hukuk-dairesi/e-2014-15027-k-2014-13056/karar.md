@@ -1,0 +1,9 @@
+16. Hukuk Dairesi 2014/15027 E. , 2014/13056 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ : TESCİL
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Yargıtay bozma ilamında özetle; "bozma ilamına uyulmakla taraflar arasında usuli kazanılmış hak oluşacağı, bozma ilamında işaret olunduğu üzere davacı dayanağı olan tapu kaydının tesisinden itibaren tüm tedavülleri ile birlikte getirtilerek yöntemince uygulanması, tapu kaydının kapsamını belirtir, keşfi takibe imkan verir kroki hazırlattırılması" gereğine değinilmiştir. Mahkemece bozma ilamına uyularak yapılan yargılama sonunda davanın kabulüne fen bilirkişi raporunda sarı renk ile taralı 189,70 metrekarelik bölümün 101 ada 5 ve 103 ada 1 parsel sayılı taşınmazlara ilavesine bu taşınmazların tapu kayıtlarının iptal edilerek tek bir parsel numarası verilmek suretiyle toplam 1.987,18 metrekare olarak davacılar adına eşit paylarla tesciline, Hazine ve Köy Muhtarlığı yasal hasım konumunda olduğundan yapılan yargılama giderlerinin davacılar üzerinde bırakılmasına karar verilmiş; hüküm, davalı Hazine ve ... Köyü Tüzel Kişiliği temsilcisi ile yargılama giderleri ve vekalet ücretine yönelik olarak davacılar vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, mahkemece hükmüne uyulan bozma kararında açıklandığı gibi işlem yapılıp sonucuna göre hüküm verilmiş olmasına, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde bulunmayan temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, Hazine harçtan muaf olduğundan, Yunus Köyü Tüzel Kişiliği temyiz karar harcını peşin yatırıldığından harç alınmasına yer olmadığına, aşağıda yazılı bakiye temyiz karar harcının temyiz eden davacılardan alınmasına,
+13.11.2014 gününde oybirliği ile karar verildi.
