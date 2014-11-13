@@ -1,0 +1,5 @@
+15. Hukuk Dairesi 2014/724 E. , 2014/6553 K.
+
+"İçtihat Metni"Davacı ... Koop. ile davalılar ... vs. arasındaki davadan dolayı ... 7. Asliye Ticaret Mahkemesince verilen 11.04.2013 gün ve 2012/118-2013/117 sayılı hükmün Yargıtayca incelenmesi davacı ile davalı ... vekillerince istenilmekle dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+Mahkeme kararı ve davacı vekilinin temyiz dilekçesi tebliğe çıkartılıp tebliğ yapılan Avukat ...'nın davalı ... İnşaat... Ltd. Şti. vekili olduğuna dair vekâletname ya da yetki belgesi bulunmadığından adı geçen avukata vekâletname ya da yetki belgesinin meşruhatlı davetiye ile süre verilerek ibraz ettirilmesi, verilen süre içinde sunulmaması halinde mahkeme kararı ve davacı vekilinin temyiz dilekçesinin dosyada vekâletnamesi bulunan Avukat ...'ya usulüne uygun olarak tebliğ edilip temyiz süresi beklendikten ve temyiz halinde gerekli işlemler tamamlandıktan sonra Dairemize gönderilmesi için dosyanın mahalline GERİ ÇEVRİLMESİNE, 13.11.2014 gününde oybirliğiyle karar verildi.
