@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2013/22524 E. , 2014/22680 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : 2863 sayılı Kanuna aykırılık
+Hüküm : 5271 sayılı CMK'nın 223/2-c maddesi uyarınca Beraat
+
+2863 sayılı Kanuna aykırılık suçundan sanığın beraatine ilişkin hüküm, katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanığın, İzmir (1) numaralı Kültür ve Tabiat Varlıklarını Koruma Kurulu'nun 05/07/1996 tarih ve 6121 sayılı kararı ile tescilli 1.derece arkeolojik sit alanı içerisindeki taşınmazına, etrafını bahçe duvarı şeklinde beton perde ve direkli tel ile çevirmek suretiyle, fiziki ve inşai müdahalede bulunduğu iddia edilmiş ise de, gerek sanığın aşamalarda verdiği benzer ifadelerinde, kolluk görevlilerince düzenlenen tutanak ile uygulamaların fiziki ve inşai nitelikte müdahale olduğunu öğrenmesi üzerine anılan müdahaleleri kaldırdığını beyan etmesi, gerekse Urla Belediyesi'nde görevli, inşaat mühendisi, arkeolog, yüksek mimar ve zabıta memuru imzalı 25.06.2009 tarihli tutanak ile dava konusu imalatların, zemine müdahale edilmeden yıkıldığının tespit edilmesi ve olay yerinde yapılan keşiften sonra inşaat bilirkişisi tarafından düzenlenen 22/05/2012 tarihli raporda, tutanağa konu imalatların kaldırılması nedeniyle taşınmaz üzerinde herhangi bir müdahale tespit edilmediğinin belirtilmesi karşısında, suç kastı bulunmayan sanık hakkında mahkemece atılı suçtan beraatine karar verilmesinde isabetsizlik görülmediğinden; bozma içeren tebliğname görüşüne iştirak edilmemiştir.
+Yapılan yargılama sonunda sanığa yüklenen suçun unsurlarının oluşmadığı, gerekçeleri gösterilerek mahkemece kabul ve takdir kılınmış olduğundan, katılan vekilinin, sanığın yeterli araştırma ile taşınmazın sit alanı içerisinde yer aldığını öğrenebileceğine ve iyi niyetli olmadığına ilişkin temyiz itirazlarının reddiyle, beraate ilişkin hükmün isteme aykırı olarak ONANMASINA, 13/11/2014 tarihinde oybirliğiyle karar verildi.
