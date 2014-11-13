@@ -1,0 +1,10 @@
+4. Hukuk Dairesi 2014/10638 E. , 2014/15180 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki itirazın iptali davasından dolayı yerel mahkemece verilen gün ve sayısı yukarıda yazılı kararın; Dairemizin .../03/2014 gün ve 2013/6663-2014/3987 sayılı ilamıyla bozulmasına karar verilmiştir. Süresi içinde davalı vekili tarafından kararın düzeltilmesi istenilmiş olmakla HUMK’nun 440-442. maddeleri uyarınca tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+...-Temyiz ilamında bildirilen gerektirici nedenler karşısında Hukuk Usulü Muhakemeleri Kanunu’nun değişik 440. maddesinde sayılan nedenlerden hiç birine uygun olmayan davalının aşağıdaki bendin kapsamı dışında kalan karar düzeltme istekleri reddedilmelidir.
+...-Davalının diğer karar düzeltme istemine gelince; İcra takibine konu edilen alacağın temeli haksız fiile dayalı olup uyuşmazlığın çözümü yargılamayı gerektirdiğinden tazminat tutarı belirgin (likid-liquid) değildir. Şu durumda olayda uygulama yeri bulunmayan İcra ve İflas Yasası'nın 67/II. maddesi gereğince davalının icra inkar tazminatı ile sorumlu tutulmasına yasal olanak bulunmamaktadır.
+Mahkemece açıklanan yön gözetilmeyerek davalının icra inkar tazminatı ile sorumlu tutulmuş olması usul ve yasaya uygun düşmediğinden kararın bozulması gerekir. Kararın açıklanan nedenle de temyiz incelemesi sırasında davalı yararına bozulması gerekir ise de, bozma kapsamı dışında bırakıldığından, davalının karar düzeltme isteminin HUMK.440-442 maddeleri uyarınca kabulü ile; bozma kararına bu bendin de (...) sıra numarası altında eklenmesi gerekmiştir.
+SONUÇ : Davalı karar düzeltme isteminin yukarıda gösterilen nedenlerle kabulü ile; bozma ilamına (...) sıra numarası altında gösterilen bölümün (...) numaralı bent olarak eklenmesine; davalının diğer karar düzeltme istemlerinin (...) numaralı bentte gösterilen nedenlerle reddine ve peşin alınan harcın istek halinde geri verilmesine .../.../2014 gününde oybirliğiyle karar verildi.
