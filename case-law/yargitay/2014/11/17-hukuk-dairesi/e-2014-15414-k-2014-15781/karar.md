@@ -1,0 +1,13 @@
+17. Hukuk Dairesi 2014/15414 E. , 2014/15781 K.
+
+"İçtihat Metni"MAHKEMESİ :Tüketici Mahkemesi
+
+Taraflar arasındaki davada ... 8.Asliye Hukuk Mahkemesi ile ... 1.Tüketici Mahkemelerince ayrı ayrı görevsizlik kararı verilmesi nedeniyle yargı yerinin belirlenmesi için gönderilen dosya içindeki tüm belgeler incelendi, gereği düşünüldü:
+-K A R A R-
+Dava, taraflar arasında düzenlenen eser sözleşmesinden kaynaklanan yükümlülüğün ayıplı yerine getirilmesi nedeniyle maddi ve manevi tazminat istemine ilişkindir.
+Asliye Hukuk Mahkemesince, uyuşmazlığın 4077 Sayılı Yasa kapsamında kaldığı gerekçesiyle görevsizlik kararı verilmiştir.
+Tüketici Mahkemesi ise, dava konusu ürünlerin montaj ve işçilik içerdiği bu haliyle uyuşmazlığın eser sözleşmesinden kaynaklandığını belirterek görevsizlik yönünde hüküm kurmuştur.
+4822 sayılı yasa ile değişik 4077 sayılı Tüketicinin Korunması Hakkında Kanunun Amaç başlıklı 1. maddesinde yasanın amacı açıklandıktan sonra kapsam başlıklı 2. maddesinde “Bu kanun, birinci maddesinde belirtilen amaçlarla mal ve hizmet piyasalarında tüketicinin taraflardan birini oluşturduğu her türlü tüketici işlemini kapsar” hükmüne yer verilmiştir. Yasanın 3. maddesinde mal; alışverişe konu olan taşınır eşyayı, konut ve tatil amaçlı taşınmaz malları ve elektronik ortamda kullanılmak üzere hazırlanan yazılım, ses, görüntü ve benzeri gayri maddi malları, hizmet; bir ücret veya menfaat karşılığında yapılan mal sağlama dışındaki her türlü faaliyeti ifade eder. Satıcı; kamu tüzel kişileri de dahil olmak üzere ticari veya mesleki faaliyetleri kapsamında tüketiciye mal sunan gerçek veya tüzel kişileri kapsar. Tüketici ise bir mal veya hizmeti ticari veya mesleki olmayan amaçlarla edinen kullanan veya yararlanan gerçek yada tüzel kişiyi ifade eder şeklinde tanımlanmıştır.
+Bir hukuki işlemin 4077 sayılı yasa kapsamında kaldığının kabul edilmesi için yasanın amacı içerisinde yukarıda tanımları verilen taraflar arasında mal ve hizmet satışına ilişkin bir hukuki işlemin olması gerekir.
+Somut olayda davacı, davalının kurmuş olduğu olduğu alarm ve gaz dedektör sisteminin meydana gelen gaz kaçağına rağmen çalışmamaması sonucu hayati tehlike geçirdiğini ileri sürerek maddi ve manevi tazminat isteminde bulunmuş olup,taraflar arasında 4077 Sayılı Yasa kapsamında herhangi bir satış yahut hizmet ilişkisi de bulunmadığı gibi uyuşmazlık eser sözleşmesinden kaynaklanmaktadır. Bu nedenle uyuşmazlığın genel hükümlere göre Asliye Hukuk Mahkemesinde görülüp sonuçlandırılması gerekmektedir.
+SONUÇ: Yukarıda açıklanan nedenlerle 6100 sayılı HMK.nun 21. Ve 22. Maddeleri gereğince ... 8. Asliye Hukuk Mahkemesinin YARGI YERİ OLARAK BELİRLENMESİNE 13.11.2014 tarihinde oybirliğiyle karar verildi.
