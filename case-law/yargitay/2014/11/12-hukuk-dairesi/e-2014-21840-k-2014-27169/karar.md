@@ -1,0 +1,17 @@
+12. Hukuk Dairesi 2014/21840 E. , 2014/27169 K.
+
+"İçtihat Metni"MAHKEMESİ : Ankara 10. İcra Hukuk Mahkemesi
+TARİHİ : 20/06/2013
+NUMARASI : 2013/722-2013/653
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının onanmasını mutazammın 29/01/2014 tarih, 2014/1379 Esas - 2014/2403 Karar sayılı daire ilamının müddeti içinde tashihen tetkiki alacaklı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Sair karar düzeltme istemleri yerinde değil ise de;
+Alacaklı tarafından başlatılan kambiyo senetlerine mahsus haciz yolu ile takipte borçlunun icra mahkemesine başvurarak hakkında iflas erteleme davası sırasında verilmiş ihtiyati tedbir kararı olduğundan bahisle takibin iptalini talep ettiği, mahkemece istemin kabulü ile takibin iptaline ve alacaklı aleyhine yargılama gideri ile vekalet ücretine hükmedildiği, söz konusu kararın alacaklı tarafından temyizi üzerine Dairemizce 29.01.2014 tarihinde onandığı görülmektedir.
+HMK'nun 326.maddesi gereğince, kanunda yazılı haller dışında, yargılama giderlerinin, aleyhine hüküm verilen taraftan alınmasına karar verilir.
+Davada iki taraftan her biri kısmen haklı çıkarsa, mahkeme, yargılama giderlerini tarafların haklılık oranına göre paylaştırır.
+Aleyhine hüküm verilenler birden fazla ise mahkeme yargılama giderlerini, bunlar arasında paylaştırabileceği gibi, müteselsilen sorumlu tutulmalarına da karar verebilir.
+Maddenin birinci fıkrası, hukuki korunma isteğinde haklı çıkmanın doğal bir sonucudur. Kural olarak, haksız dava açan veya haksız olarak aleyhine dava açılmasına sebebiyet veren kişi bütün yargılama giderlerinden sorumlu olacaktır. Ancak, kusuru olmaksızın aleyhine dava açılan ve yine aleyhine hüküm verilen tarafın yargılama giderlerinden sorumlu tutulması doğru değildir.
+Davada haklı çıkan tarafın davasını vekille takip etmesi durumunda, lehine hükmedilen tutar olan vekalet ücreti de, bir tür yargılama gideridir ve sorumlusu yine HMK.nun 326.maddesine ve yukarıda açıklanan kurala göre belirlenecektir.
+Somut olayda, her ne kadar takip, alacaklı tarafından tedbir kararından sonra başlatılmış ve icra dosyasında tedbir kararından sonra da icra işlemleri yapılmış ise de; tedbir kararının alacaklıya tebliğ edildiği veya takipten önce tedbir kararının varlığından haberdar olduğu iddia edilmediği gibi, bu hususta belge ve delil de sunulmamıştır. Bu durumda, icra işlemlerinin tedbir kararı içeriğine aykırılığı sonucunun oluşmasında alacaklıya atfedilebilecek bir kusur bulunmamaktadır.
+O halde mahkemece, haksız olarak aleyhine şikayet yoluna başvurulmasına sebebiyet vermeyen alacaklı aleyhine vekalet ücreti ve yargılama giderine hükmedilmesi isabetsiz olup, kararın bu nedenle bozulması gerekir ise de, söz konusu yanlışlığın giderilmesi yeniden yargılama yapılmasını gerektirmediğinden kararın düzeltilerek onanmasına karar verilmiştir.
+SONUÇ: Alacaklının karar düzeltme isteminin kısmen kabulü ile Dairemizin 29/01/2014 tarih, 2014/1379 Esas-2014/2403 Karar sayılı onama ilamının kaldırılmasına, Ankara 10. İcra Hukuk Mahkemesi'nin 20/06/2013 tarih ve 2013/722 E.-2013/653 K. sayılı kararının hüküm bölümünün yargılama giderine ilişkin “4” nolu bendi ile vekalet ücretine ilişkin “6” nolu bendinin tamamının karar metninden çıkartılmasına, kararın düzeltilmiş bu şekliyle İİK'nun 366. ve HUMK’nun 438. maddeleri uyarınca (ONANMASINA), 13/11/2014 gününde oybirliğiyle karar verildi.
