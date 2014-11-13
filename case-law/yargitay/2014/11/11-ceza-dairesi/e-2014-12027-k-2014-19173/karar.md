@@ -1,0 +1,10 @@
+11. Ceza Dairesi 2014/12027 E. , 2014/19173 K.
+
+"İçtihat Metni"Tebliğname No : 11 - 2014/146696
+MAHKEMESİ : Gaziantep 8. Asliye Ceza Mahkemesi
+TARİHİ : 29/03/2012
+NUMARASI : 2011/277 (E) ve 2012/354 (K)
+SUÇ : Resmi belgede sahtecilik
+
+Z.. A.. adına tamamen sahte düzenlenmiş suça konu çeki temin eden sanıkların aldıkları mal karşılığında katılan şirkete vermek suretiyle resmi belgede sahtecilik suçunu işledikleri iddiasıyla açılan kamu davasında, sanık T.. D..'nın, çeki babası M.. D..'nın getirip kendisine verdiğini savunması, sanık M.. D..'nın ise, mahalle kahvehanesine devamlı gelip giden açık kimlik ve adres bilgilerini bilmediği "S.M." lakaplı kişiden alacaklı olması nedeniyle söz konusu çeki aldığını beyan etmesi, ancak sanık M.. D..'nın soruşturmadan haberdar olduğu tarihten yargılamanın sona erdiği tarihe kadar geçen yaklaşık bir yıllık sürede araç sattığını, borç para verdiğini belirttiği 'S.M.'un açık kimlik bilgilerini ve adresini öğrenip bildirmemesi, çekte Mesut isimli kişi adına herhangi bir kayıt yada cironun bulunmaması karşısında, maddi gerçeğin kuşkuya yer bırakmayacak şekilde belirlenebilmesi bakımından, sanık M.. D..'dan çekin konu edildiği araç alım satımına dair fatura ve belge olup olmadığının sorularak var ise getirtilip incelenmesi, savunmasında bahsi geçen "S. M." lakaplı kişinin açık kimlik ve adres bilgilerine ilişkin ayrıntılı beyanının alınması, böyle bir kişinin bulunduğunun tespiti halinde tanık olarak dinlenilmesi, çekin ön kısmındaki imza ve yazıların bu kişinin eli ürünü olup olmadığı husunda imza ve yazı incelemesi yaptırılması, aksi takdirde sahte çek verilmesi nedeniyle menfaat temin eden kişilerin sanıklar olduğu dikkate alınarak sanıkların hukuki durumlarının takdir ve tayini gerektiği gözetilmeden eksik inceleme ile yazılı şekilde beraat kararı verilmesi,
+Yasaya aykırı, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi gereğince istem gibi BOZULMASINA, 13.11.2014 gününde oybirliğiyle karar verildi.
