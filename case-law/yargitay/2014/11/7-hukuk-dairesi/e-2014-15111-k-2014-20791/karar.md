@@ -1,0 +1,21 @@
+7. Hukuk Dairesi 2014/15111 E. , 2014/20791 K.
+
+"İçtihat Metni"Mahkemesi : Adana 4. İş Mahkemesi
+Tarihi : 05/06/2014
+Numarası : 2013/344-2014/401
+
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davalı vekili tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Davacı vekili, açmış oldukları işe iade davası lehlerine sonuçlanmasına karşın davacının işe başlatılmadığını belirterek işe başlatmama tazminatının hüküm altına alınmasını talep etmiştir.
+Davalı vekili davanın reddini savunmuştur.
+Mahkemece toplanan delillere ve bilirkişi raporuna göre davanın kısmen kabulüne karar verilmiştir.
+İşin esasının incelenmesine geçilmeden önce, davaya konu kısa karar ile gerekçeli karar arasında çelişki bulunup bulunmadığı hususu öncelikle irdelenmelidir.
+Hemen belirtmek gerekir ki; mahkemece davada verilen davanın kabulüne ilişkin kısa karar, bir davayı sona erdiren temyizi mümkün olan (nihai) son kararlardandır. Bu kararla mahkeme davadan elini çeker ve davayı sona erdirmiş olur.
+Bu aşamada yapılması zorunlu iş, gerekçeli kararı kısa karar doğrultusunda ve kanuni gerekçeleriyle birlikte mahkemenin yazmasından ibarettir. Artık bu karardan dönme mümkün olmadığı gibi, kararın asli unsurlarından olan gerekçenin de hüküm fıkrasına uygun biçimde kararda yer alması gerekir. (Yargıtay İçtihadı Birleştirme Büyük Genel Kurulunun 1991/7 Esas ve 1992/4 Karar sayılı ve 10.04.1992 günlü kararı)
+Esasen ilamın tefhim edilen karara uygun yazılması ve gerekçe taşıması kamu düzeni ile doğrudan ilgili temel kurallardan olup, bu kurala kanun koyucu 6100 sayılı Hukuk Muhakemeleri Kanununun 294. ve 298. maddeleriyle varlık kazandırmıştır.
+Gerçektende 6100 sayılı Kanunun 294. ve 298. maddeleri kamu düzeni amacıyla konulmuş, emredici hükümlerdendir. Bu maddeler hükmünce kararların alenen tefhim edilmesi gerekir. Yine Anayasamızın “Duruşmaların açık ve kararların gerekçeli olması” başlıklı 141. maddesinin 3. fıkrasında; “Bütün mahkemelerin her türlü kararları gerekçeli olarak yazılır.” hükmüne yer verilmiştir.
+Mahkeme kararlarında nelerin yazılacağı 1086 sayılı Hukuk Usulü Muhakemeleri Kanununun 388. maddesinde belirtilmiştir. Buna göre, hüküm sonucu kısmında gerekçeye ait herhangi bir söz tekrar edilmeksizin isteklerin her biri hakkında verilen hükümle taraflara yüklenen borç ve tanınan hakların mümkünse sıra numarası altında birer birer açık şüphe ve tereddüt uyandırmayacak şekilde gösterilmesi gerekir.
+Aynı kural 6100 sayılı Kanunun 294. maddesinde de tekrarlanmış; 6100 sayılı Kanunun 297. maddesinde ise “kararın tefhimi hüküm sonucunun duruşma tutanağına geçilerek okunması suretiyle olur.” 6100 sayılı Kanunun 298/2 maddesinde de “gerekçeli karar, tefhim edilen hüküm sonucuna aykırı olamaz.” hükmüne yer verilmiştir.
+Bu biçim yargıda açıklık ve netlik prensibinin gereğidir. Aksi hal, yeni tereddüt ve ihtilaflar yaratır. Hatta giderek denebilir ki, dava içinden davalar doğar ve hükmün hedefine ulaşması engellenir. Kamu düzeni ve barışı oluşturulamaz.
+Davanın reddine veya kabulüne dair karar tefhim edildikten sonra bundan dönülerek yeni ve bundan farklı bir hüküm kurulamayacağı gibi, gerekçeli kararın kısa karara uygun yazılması ve kısa kararla çelişik olmaması da gerekir. Aksinin kabulü mahkemelere güveni sarsacağı gibi Anayasa ve yasalarda yer alan açık kurallara aykırılık oluşturur.
+Somut olayda, mahkemece kısa kararda "...Davalının 7. İcra Müdürlüğünün 2013/2719 esas sayılı dosyasına yaptığı itirazın kısmen iptali ile takibin 7.769,38 TL üzerinden devamına fazla kısmın ve icra inkar tazminatına ilişkin talebin reddine,..." şeklinde karar verilmişken gerekçeli kararın hüküm fıkrasında, "...Davalının 7. Icra Müdürlüğünün 2013/2719 Esas sayılı dosyasına yaptığı itirazın kısmen iptali ile takibin 3.172,62 TL üzerinden devamına fazla kısmın ve icra inkar tazminatına ilişkin talebin reddine,..." şeklinde karar verilerek kısa karar ile gerekçeli kararın hüküm fıkrası arasında çelişki yaratılmış olup bu durum bozma nedenidir.
+SONUÇ: Temyiz olunan kararın yukarıda yazılı nedenlerle BOZULMASINA, bozma nedenine göre davalının diğer temyiz itirazlarının incelenmesine şimdilik yer olmadığına, peşin alınan temyiz harcının istek halinde davalıya iadesine, 13.11.2014 tarihinde oybirliğiyle karar verildi.
