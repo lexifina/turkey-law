@@ -1,0 +1,11 @@
+11. Hukuk Dairesi 2014/12939 E. , 2014/17550 K.
+
+"İçtihat Metni"MAHKEMESİ :TİCARET MAHKEMESİ
+
+Taraflar arasında görülen davada.... Asliye Ticaret Mahkemesi’nce verilen 12/09/2013 gün ve 2013/246-2013/355 sayılı kararı onayan Daire’nin 14.04.2014 gün ve 2014/4389-2014/7325 sayılı kararı aleyhinde davacı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği görüşülüp düşünüldü:
+Davacı vekili, davacı kurum tarafından münfesih ... işçilerinden .... 12.08.1994 tarihinde geçirdiği iş kazası sonucu vefatı nedeniyle .... İş Mahkemesi'nde açılan 2003/796 Esas sayılı davada verilen kararın kesinleştiğini, davacı kurumun bakiye alacağının da .... İş Mahkemesi'nde açılan davada talep edildiğini, ancak davalı şirketin münfesih olması nedeniyle yeniden ihyası yönünde dava açılması için davacı kuruma yetki verildiğini ileri sürerek münfesih ...'nin tüzel kişiliğinin yeniden ihyasına ve tasfiye memuru tayinine karar verilmesini talep ve dava etmiştir.
+Davalılar ve temsilcileri, yargılamaya katılmamışlar, davaya cevaplarını bildirmemişlerdir.
+Mahkemece bozmaya uyularak yapılan yargılama sonucu, davalı şirketin münfesih olduğuna dair sicile şerh düşüldüğü, ancak şirkete tasfiye memuru atanmadığı, ticaret sicilindeki kaydının da silinmediği, şirket tüzel kişiliğinin ticaret sicilinden terkin edilmedikçe devam ettiği, şirket ortaklarının davada taraf ehliyetinin bulunmadığı gerekçesi ile davanın reddine dair verilen kararın davacı vekili tarafından temyiz edilmesi üzerine karar Dairemizin 14.04.2014 günlü ilamıyla onanmıştır.
+Davacı vekili bu kez karar düzeltme isteminde bulunmuştur.
+Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre, davacı vekilinin HUMK’nın 440. maddesinde sayılan hallerden hiçbirisini ihtiva etmeyen karar düzeltme isteğinin reddi gerekir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacı vekilinin karar düzeltme isteğinin HUMK’nın 442. maddesi gereğince REDDİNE, karar düzeltme isteyen davacı harç ve cezadan muaf olduğundan harç ve ceza alınmasına mahal olmadığına, 13/11/2014 tarihinde oybirliğiyle karar verildi.
