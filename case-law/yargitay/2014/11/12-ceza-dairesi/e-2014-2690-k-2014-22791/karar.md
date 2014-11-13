@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2014/2690 E. , 2014/22791 K.
+
+"İçtihat Metni"Mahkemesi :Sulh Ceza Mahkemesi
+Suç : Trafik güvenliğini tehlikeye sokma
+Hüküm : TCK'nın 179/3-2, 62, 52/2-4; CMK'nın 231/11. maddeleri gereğince mahkumiyet
+
+Trafik güvenliğini tehlikeye sokma suçundan sanığın mahkumiyetine ilişkin hüküm, sanık ve mahalli Cumhuriyet savcısı tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Trafik güvenliğini tehlikeye sokma suçundan sanık hakkında yapılan yargılama sonucunda, 5237 sayılı Türk Ceza Kanunu'nun 179/3-2, 62 maddeleri gereğince 25 gün hapis, 5271 sayılı Ceza Muhakemesi Kanunu'nun 231/5. maddesi gereğince sanık hakkındaki hükmün açıklanmasının geri bırakılmasına, aynı maddenin 8. fıkrası uyarınca 5 yıllık denetim süresine tâbi tutulmasına dair Osmancık Sulh Ceza Mahkemesi'nin 19.06.2012 tarihli ve 2012/122-2012/216 sayılı kararını müteakip sanığın deneme süresi içerisinde 03.10.2012 tarihinde görevi yaptırmamak için direnme suçunu işlemesi üzerine Osmancık Asliye Ceza Mahkemesi’nin bu suçlardan sanığın mahkûmiyetine karar verdiği ve hükmün 27.02.2013 tarihinde kesinleştiği ve ihbar üzerine dosyanın yeniden ele alınarak önceki hükmün 5271 sayılı Ceza Muhakemesi Kanunu'nun 231/11. maddesi gereğince açıklanmasına 25 gün hapis cezasının Türk Ceza Kanunu'nun 50/1-a, 52/2 ve 52/4. maddeleri gereğince günlüğü 20 TL'den 500 TL adli para cezasına ve taksitlendirilmeye dair aynı mahkemenin 07/05/2013 tarih ve 2013/122 - 2013/205 sayılı kararını kapsayan dosya incelendi;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın, sair temyiz itirazlarının reddi ile usul ve kanuna uygun bulunan hükmün ONANMASINA, 13.11.2014 tarihinde oybirliğiyle karar verildi.
