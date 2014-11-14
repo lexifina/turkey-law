@@ -1,0 +1,6 @@
+8. Hukuk Dairesi 2014/2163 E. , 2014/20835 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+DAVA TÜRÜ : Tapu iptali ve tescil olmadığı takdirde tenkis
+
+Davacılar vekili dava dilekçesinde, davalı ... ile tarafların ortak mirasbırakanı ...arasında yapılan 20.03.2007 tarihli bağış senedinin iptaline taşınmazın hisseleri oranında davacılar adına kayıt ve tesciline olmadığı takdirde mahfuz hisselerine tecavüz edilmiş olması nedeniyle saklı payın tenkisine karar verilmesini istediğini, öncelikle 20.03.2007 tarihli bağış senedinin geçerli olup olmadığı, yada iptalini gerektiren sebeplerin bulunup bulunmadığı konusunun değerlendirilmesinin zorunlu olduğu anlaşıldığına, bağış senedinin iptali halinde tapu iptali ve tescil ile tenkis isteklerinin temyiz incelenmesinin yapılması esas olduğuna daha önce 1. Hukuk Dairesi' ile 14. Hukuk Dairesi görevsizlik kararı verildiğine esasen görevli Daire'nin 13. Hukuk Dairesi olduğuna ancak UYAP'ın 3. Daire olması nedeniyle kabul etmediği belirlendiğine göre Daireler arasındaki olumsuz görev uyuşmazlığının Yüksek Hukuk Daireleri Başkanlar Kurulunca Çözümlenmesi dosyanın Yüksek ... 1. Başkanlığı'na GÖNDERİLMESİNE, 14.11.2014 tarihinde oybirliğiyle karar verildi.
