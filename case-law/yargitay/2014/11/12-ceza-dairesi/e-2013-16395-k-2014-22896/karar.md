@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2013/16395 E. , 2014/22896 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : 2863 sayılı Kanuna aykırılık
+Hüküm : 2863 sayılı Kanunun 65/b, TCK'nın 62, 53, 52/2, 53, 51/1-3. maddeleri gereğince mahkumiyet
+
+2863 sayılı Kanuna aykırılık suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanığın, İzmir ili, Selçuk ilçesi, ... mevkiinde, tapuda ... (eski ...) nolu parselde kayıtlı taşınmazında ...'nün bulunduğu ve bu arazinin İzmir II Numaralı Kültür ve Tabiat Varlıklarını Koruma Kurulu'nın 06/02/2002 tarih ve 1041 sayılı kararı ile 1.derece arkeolojik sit alanı olarak tescil edildiği, sanığın izinsiz olarak ... nolu parselin doğu cephesine duvar örmek için kazı yaptığının dosya kapsamında mevcut bilirkişi raporları ile sabit olduğu anlaşılmakla;
+Bozmaya uyularak yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafiinin, zamanaşımı nedeniyle düşme kararı verilmesi gerektiğine ilişkin sair temyiz itirazlarının reddine, ancak;
+TCK'nın 53/1-c maddesinde belirtilen güvenlik tedbirinin, aynı maddenin 3. fıkrası uyarınca cezası ertelenen sanık hakkında sadece kendi alt soyu üzerindeki yetkileri bakımından uygulanamayacağı gözetilmeksizin, bu hak yoksunluğunun tamamen uygulama dışı bırakılması,
+Kanuna aykırı olup, hükmün bu nedenle 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA; ancak, yeniden yargılamayı gerektirmeyen bu hususta, aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden; TCK'nın 53/1-c maddesinin uygulanmasına ilişkin (a) bendinin hükümden çıkartılarak yerine, “Sanığın cezası ertelendiğinden, 5237 sayılı TCK'nın 53/3 maddesi uyarınca, aynı Kanunun 53/1-c maddesinde belirtilen kişisel hak yoksunluğunun, sadece kendi alt soyu üzerindeki yetkileri bakımından uygulanmasına yer olmadığına” cümlesinin eklenmesi suretiyle, sair yönleri usul ve kanuna uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 14/11/2014 tarihinde oybirliğiyle karar verildi.
