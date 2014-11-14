@@ -1,0 +1,6 @@
+8. Hukuk Dairesi 2013/23803 E. , 2014/20875 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+DAVA TÜRÜ : Tapu iptali ve tescil
+
+Mahkemece; davacı ...'nin dayandığı 02.12.1957 tarihli ve cilt 53, sıra 99 numaralı tapu kaydının dava konusu 394 parsel sayılı taşınmazı sınırları İtibariyle kapsadığı gerekçesiyle "davanın kısmen kabulüne,...dava konusu 394 parsel sayılı taşınmazın kamulaştırma Öncesi mülkiyetinin davacı ...'ye ait olduğunun tespitine, 395 parsel sayılı taşınmaz açısından davanın reddine..." şeklinde hüküm kurulduğuna, hüküm kabul edilen kısım yönünden temyiz edildiğine, davada zilyetliğe değil mülkiyet hakkına dayanıldığına göre; ... Başkanlar Kurulu'nun 27.12.2013 tarih 38 sayılı Kararı ile hazırlanıp, ... Büyük Genel Kurulu'nun 24.01.2014 tarih 1 nolu Kararı ile kabul edilen ve 29.01.2014 tarih 28897 sayılı Resmi Gazete’de yayımlanarak yürürlüğe giren Hukuk Daireleri’ne İlişkin iş bölümü uyarınca, hükme yöneltilen temyiz itirazlarının incelenmesi ... (1.) Hukuk Dairesine ait olması icap eder. Ne var ki; anılan Dairece uyuşmazlık hakkında görevsizlik kararı verilmek suretiyle dava dosyası Dairemize gönderilmiş bulunduğundan, hükme yöneltilen temyiz itirazlarını inceleyecek Dairenin Hukuk Başkanlar Kurulu’nca belirlenmek üzere dosyanın ... Birinci Başkanlığı’na GÖNDERİLMESİNE, 14.11.2014 tarihinde oybirliğiyle karar verildi.
