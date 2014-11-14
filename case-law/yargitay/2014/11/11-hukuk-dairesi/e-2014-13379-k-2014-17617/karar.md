@@ -1,0 +1,11 @@
+11. Hukuk Dairesi 2014/13379 E. , 2014/17617 K.
+
+"İçtihat Metni"MAHKEMESİ : İSTANBUL 4.FİKRÎ VE SINAÎ HAKLAR HUKUK MAHKEMESİ
+
+Taraflar arasında görülen davada....Fikrî ve Sınaî Haklar Hukuk Mahkemesi’nce verilen 27/09/2013 gün ve 2013/141-2013/161 sayılı kararı onayan Daire’nin 14.04.2014 gün ve 2014/249-2014/7355 sayılı kararı aleyhinde davalı ... Ltd. Şti. vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği görüşülüp düşünüldü:
+Davacı vekili, müvekkilinin dünyaca tanınmış firma olup çok sayıda tescilli markasının bulunduğunu, bu amaçla “Yaşam İçin Teknoloji” ibaresinin de müvekkili adına tescil edildiğini, davalıların ise ... internet sitesinin içerik ve yer sağlayıcısı olduklarını, müvekkili tarafından çekilen ihtara rağmen söz konusu internet sitesinin halen faal olduğunu ileri sürerek, davalıların marka hakkına tecavüz teşkil eden eylemlerinin önlenmesine, 1.000 TL manevi tazminatın davalılardan tahsiline ve hükmün ilanına karar verilmesini talep ve dava etmiştir.
+Davalı ... Ltd. Şti. vekili, davanın reddini savunmuş, diğer davalı davaya cevap vermemiş ve duruşmalara katılmamıştır.
+Mahkemece, davanın kabulüne dair verilen karar, davalı ... Ltd. Şti. vekilinin temyiz istemi üzerine Dairemizin 14.04.2014 tarihli kararı ile onamıştır.
+Davalı ... Ltd. Şti. vekili, karar düzeltme isteminde bulunmuştur.
+Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre, davalı ... Ltd. Şti. vekilinin HUMK’nın 440. maddesinde sayılan hallerden hiçbirisini ihtiva etmeyen karar düzeltme isteğinin reddi gerekir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davalı ... Ltd. Şti. vekilinin karar düzeltme isteğinin HUMK’nın 442. maddesi gereğince REDDİNE, alınması gereken 52,40 TL karar düzeltme harcı peşin ödenmiş olduğundan yeniden alınmasına yer olmadığına, 3506 sayılı Yasa ile değiştirilen HUMK'nın 442/3. maddesi hükmü uyarınca, takdiren 228,00 TL para cezasının karar düzeltilmesini isteyen davalı ... Ltd. Şti'den alınarak Hazine’ye gelir kaydedilmesine, 14.11.2014 tarihinde oybirliğiyle karar verildi.
