@@ -1,0 +1,5 @@
+15. Hukuk Dairesi 2014/4092 E. , 2014/6586 K.
+
+"İçtihat Metni"Davacı ... ile davalılar 1-... Mim. İnş. Dek. Elk. San. Tic. Ltd. Şti. 2-... Yapı Gereçleri San. Tic. A.Ş. arasındaki davadan dolayı ... 3. Asliye Ticaret Mahkemesince verilen 26.09.2013 gün ve 2013/292-2013/661 sayılı hükmü bozan Dairemizin 17.03.2014 gün ve 2014/818-2014/1809 sayılı ilamı aleyhinde davalı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+Davada 10.849,34 TL maddi tazminat ve 3.000,00 TL manevi tazminatın tahsili talep edilmiş, mahkemece maddi tazminat isteminin kabulüne, manevi tazminat isteminin reddine karar verilmiştir. 14.07.2004 gün ve 5219 sayılı Yasa'nın 2 A-e maddesiyle değiştirilen HUMK'nın 440. maddesi uyarınca 01.01.2014 tarihinden itibaren miktar ve değeri 11.530,00 TL'den az olan davalara ait hükümlerin onanması veya bozulmasına ilişkin Yargıtay Kararlarına karşı “karar düzeltme” yoluna başvurulamayacağından karar düzeltme dilekçesinin REDDİNE, istek halinde karar düzeltme peşin harcının karar düzeltme isteyen davalıya geri verilmesine, 14.11.2014 gününde oybirliğiyle karar verildi.
