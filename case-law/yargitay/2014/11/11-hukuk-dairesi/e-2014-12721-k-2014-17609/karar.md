@@ -1,0 +1,11 @@
+11. Hukuk Dairesi 2014/12721 E. , 2014/17609 K.
+
+"İçtihat Metni"MAHKEMESİ :TİCARET MAHKEMESİ
+
+Taraflar arasında görülen davada .... Asliye Ticaret Mahkemesi’nce verilen 10/07/2013 gün ve 2011/40-2013/144 sayılı kararı bozan Daire’nin 24/03/2014 gün ve 2014/1092-2014/5725 sayılı kararı aleyhinde davalı vekili ve fer’i müdahil ... vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği görüşülüp düşünüldü:
+Davacı, ... Bank A.Ş'ye para yatırdığını, mevduatının paravan olarak kurulan off shore bankasına aktarıldığını, ...Bank yöneticilerinin ceza mahkemesinde yargılanarak bankayı vasıta kılarak dolandırıcılık suçundan ceza aldığını, bu paraların hiç bir zaman Kıbrıs'a gönderilmediğini, daha önce ... Security Off Shore Bank Ltd. aleyhine açtığı davanın kabul edildiğini, aynı davada davalı banka hakkında açılan davanın zamansız açıldığı gerekçesiyle reddedildiğini, tahsil için başlattığı icra takibi sonucu off shore bankası hakkında aciz belgesi düzenlendiğini ileri sürerek 17.290,00 TL'nin 13.01.2000 tarihinden itibaren işleyecek reeskont faizi ile birlikte tahsilini talep ve dava etmiştir.
+Davalı vekili, davanın reddini savunmuştur.
+Mahkemece davanın kısmen kabulüne karar verilmiş, davalı vekili ve fer’i müdahil vekili tarafından temyiz edilen karar, Dairemizin 24.03.2014 günlü kararında yazılı gerekçelerle bozulmuştur.
+Davalı vekili ve fer’i müdahil ... vekili bu kez karar düzeltme isteminde bulunmuşlardır.
+Yargıtay ilamında benimsenen gerektirici sebeplere göre, davalı vekili ve fer’i müdahil ... vekilinin HUMK’nın 440. maddesinde sayılan hallerden hiçbirini ihtiva etmeyen karar düzeltme isteğinin reddi gerekir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davalı vekili ve fer’i müdahil ... vekilinin karar düzeltme isteğinin HUMK’nın 442. maddesi gereğince REDDİNE, fer'i müdahil ... harç ve cezadan muaf olduğundan harç ve ceza alınmasına yer olmadığına, ödediği karar düzeltme harcının isteği halinde karar düzeltme isteyen davalıya iadesine, 14/11/2014 tarihinde oybirliğiyle karar verildi.
