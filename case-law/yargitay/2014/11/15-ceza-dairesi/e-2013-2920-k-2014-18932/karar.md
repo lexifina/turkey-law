@@ -1,0 +1,10 @@
+15. Ceza Dairesi 2013/2920 E. , 2014/18932 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hizmet nedeniyle güveni kötüye kullanma
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+Bozma üzerine yapılan uyarlama yargılamasına, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, hükümlünün yerinde görülmeyen temyiz itirazlarının reddine, ancak;
+Yargıtay Ceza Genel Kurulunun 2006/10-11 esas. 2006/12 karar sayılı ilamında da açıklandığı üzere; esasen sadece hükmün kesinleşmesinden önceki yargılama giderlerinden sorumlu bulunan ve CMK'nın 325/3 maddesinde öngörülen “hakkaniyet” ölçütünün bir gereği olarak, sınırlı ve zorunlu bir yargılama faaliyeti olan mahkumiyet hükmünde değişiklik yargılaması sırasında yapılan yargılama giderlerinin yargılamaya neden olmayan hükümlüye yüklenemeyeceği ve bu yargılama nedeniyle katılan lehine vekalet ücretine hükmolunamayacağı, ancak yeni hükmün kesinleşmesi üzerine önceki kararın infaza esas alınacak hüküm bölümü ortadan kalkıp geçerliliği sona ereceği için, önceki hükümdeki yargılama giderleri ile vekalet ücretinin infazda doğabilecek kuşku ve duraksamaları gidermek üzere uyarlama kararında da aynen gösterilmesi gerektiği gözetilmeden yazılı şekilde karar verilmesi,
+Bozmayı gerektirmiş, hükümlünün temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, ancak bu durum aynı kanunun 322. maddesi gereğince yeniden yargılamayı gerektirmediğinden hüküm yargılama giderine ilişkin (2) numaralı fıkrasının tamamen çıkartılarak yerine “25.12.2013 tarihli hükümle alınmasına karar verilen 5,75 TL yargılama giderinin hükümlüden tahsiline, katılan kendisini vekille temsil ettirdiğinden 300 TL vekalet ücretinin hükümlüden alınarak katılana verilmesine” paragrafının eklenmesi suretiyle diğer yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 17.11.2014 tarihinde oybirliğiyle karar verildi.
