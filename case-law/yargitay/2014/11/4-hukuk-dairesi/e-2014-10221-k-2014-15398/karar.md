@@ -1,0 +1,11 @@
+4. Hukuk Dairesi 2014/10221 E. , 2014/15398 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalı ... aleyhine 30/07/2013 gününde verilen dilekçe ile manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne dair verilen 08/04/2014 günlü kararın Yargıtay’ca incelenmesi davacı ve davalı vekili tarafından süresi içinde istenilmekle temyiz dilekçelerinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+...-Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre davalının tüm, davacının aşağıdaki bendin kapsamı dışında kalan temyiz itirazları reddedilmelidir.
+...-Davacının diğer temyizine gelince; dava, haksız fiilden kaynaklanan manevi tazminat istemine ilişkindir. Mahkemece istemin bir bölümü kabul edilmiş; karar, taraflarca temyiz edilmiştir.
+Karar gününde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi'nin .../.... maddesi uyarınca manevi tazminat isteğinin bir bölümünün reddedildiği durumlarda, karşı taraf yararına Tarife'nin üçüncü kısmına göre takdir olunacak ücret, davacı yararına takdir olunan ücreti geçemez.
+Yerel mahkemece, açıklanan bu düzenlemeye aykırı olarak davalı yararına fazla vekalet ücreti takdir edilmiş olması usul ve yasaya uygun düşmediğinden kararın bozulması gerekirse de belirlenen bu yanılgının giderilmesi yeniden yargılamayı gerektirmediğinden Hukuk Usulü Muhakemeleri Yasası'nın 438/son maddesi gereğince kararın düzeltilerek onanması uygun görülmüştür.
+SONUÇ: Temyiz olunan kararın yukarıda (...) sayılı bentte gösterilen nedenle hüküm fıkrasının .... bendinin silinerek yerine “Avukatlık Asgari Ücret Tarifesi'nin .../.... maddesi uyarınca reddedilen manevi tazminat tutarı üzerinden hesap ve takdir olunan 500,00 TL vekalet ücretinin davacıdan alınarak davalıya verilmesine” sözcük dizisinin yazılmasına; davalının tüm, davacının öteki temyiz itirazlarının ilk bentteki nedenle reddiyle kararın düzeltilmiş bu biçiminin ONANMASINA ve aşağıda yazılı onama harcının davalıya yükletilmesine ve davacıdan peşin alınan harcın istek halinde geri verilmesine .../.../2014 gününde oybirliğiyle karar verildi.
