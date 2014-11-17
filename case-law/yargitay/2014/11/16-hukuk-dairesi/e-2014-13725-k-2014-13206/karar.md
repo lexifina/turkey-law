@@ -1,0 +1,8 @@
+16. Hukuk Dairesi 2014/13725 E. , 2014/13206 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ : TAPU İPTALİ VE TESCİL
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı; inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ.
+1998 yılında kesinleşen kadastro sonucu, .... Köyü çalışma alanında bulunan 101 ada 6 parsel sayılı 8.613,75 metrekare yüzölçümündeki taşınmaz; beyanlar hanesine 6831 sayılı Yasa'nın 2/B maddesi uyarınca Hazine adına orman sınırları dışına çıkarıldığı, taşınmazın ... Köyü Tüzel Kişiliği’nin kullanımında olduğu şerhi verilerek tarla vasfıyla Hazine adına tespit ve tescil edilmiş; bu taşınmazın ifrazı sonucunda dava konusu 134 ada 8 parsel sayılı 8.306,51 parsel sayılı taşınmaz oluşmuş ve kök tapu kaydındaki şerhler korunarak fındıklık niteliğiyle Hazine adına tapuya tescil edilmiştir. Davacı ..., çekişmeli taşınmazın 30 yıldır kendi fiili kullanımında olduğu iddiasına dayanarak 22.10.2013 tarihinde dava açmıştır. Mahkemece yapılan yargılama sonunda hak düşürücü süre nedeniyle davanın reddine karar verilmiş; hüküm, davacı ... tarafından temyiz edilmiştir.
+Dosya içeriğine, toplanan delillere, kararda yazılı gerektirici nedenlere ve kadastro tespitinin kesinleştiği tarih ile dava tarihi arasında 3402 sayılı Kadastro Kanununun 12/3. maddesinde yazılı 10 yıllık hak düşürücü süre geçmiş bulunduğuna göre, yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, temyiz karar harcı peşin yatırıldığından harç alınmasına yer olmadığına, 17.11.2014 gününde oybirliğiyle karar verildi.
