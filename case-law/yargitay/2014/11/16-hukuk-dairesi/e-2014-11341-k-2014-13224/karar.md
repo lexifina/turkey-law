@@ -1,0 +1,10 @@
+16. Hukuk Dairesi 2014/11341 E. , 2014/13224 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+DAVA TÜRÜ : KADASTRO
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Dairemizce dosya bir çok kez eksiklik için Mahkemesine geri çevrildiği halde istenilen hususların yerine getirilmediği geri çevirme gereği yanlış anlaşılarak eski kayıtlar üzerinde inceleme yapıldığı anlaşıldığından,
+1- Dosyaya ibraz edilen 22.11.2000 tarihli raporun eki haritada gösterilen Mart 333 tarih ve 86, 87 ve 88 sıra numaralı tapu kayıtlarının kapsamında kalan ... Köyünün 1 ila 28, 61 ila 70, 80 ila 93 sayılı parselleri ile ... Köyünün 84 ila 96; 100 ila 138; 156 ila 197; 561 ila 564; 15 ila 25, 43 ila 83; 102 ila 105; 139 ila 144 sayılı parsellerine ait kadastro tutanağı örneklerinin (Kadastro Müdürlüğünden), varsa tespitlerine esas alınan tapu kayıtlarının (Tapu Müdürlüğünden) ve vergi kayıtlarının (Özel İdare Müdürlüğünden),
+2- ... Köyünün 1 ila 28, 61 ila 70, 80 ila 93 sayılı parselleri ile ... Köyünün 84 ila 96; 100 ila 138; 156 ila 197; 561 ila 564; 15 ila 25, 43 ila 83; 102 ila 105; 139 ila 144 sayılı parsellerinden kadastro tespitleri kesinleşenlerin kadastro sonucu oluşan tapu kayıtları ile varsa kesinleşmelerine esas alınan mahkeme kararları ile Yargıtay denetiminden geçenlerin Yargıtay ilamlarının onaylı örneklerinin,
+3- ... köyünün 81 ve 83 sayılı parselinin hükmen kesinleşerek tapuya tescil edildikleri anlaşılmakla 81 ve 83 sayılı parsellerin kesinleşmelerine esas Kadastro Mahkemesi dava dosyalarının getirtilerek dosyaya konulması, geri çevirme kararının bir daha geri çevirmeye neden olmayacak şekilde eksiksiz ve tam olarak yerine getirildiğinin yetkili hakim tarafından denetlenmesi, yargılamanın uzamasına sebebiyet verecek davranışlardan kaçınılması, bundan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 17.11.2014 gününde oybirliğiyle karar verildi.
