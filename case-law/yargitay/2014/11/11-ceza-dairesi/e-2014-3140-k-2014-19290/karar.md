@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2014/3140 E. , 2014/19290 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Mühür bozma
+HÜKÜM : Mahkumiyet
+
+Katılan kurum vekilinin, sanık hakkındaki hükmün onanması istemini içerir 31.01.2013 havale tarihli temyize karşı cevap dilekçesinin temyiz dilekçesi mahiyetinde olmadığı anlaşılmakla, sanığın temyiz istemine hasren yapılan incelemede gereği görüşüldü:
+Sanığın, mesul müdürlüğünü yaptığı işyerinin ruhsatsız olduğu gerekçesiyle katılan kurum tarafından 19.01.2011 ve 12.02.2011 tarihlerinde mühürlenmesine rağmen 22.01.2011 ve 13.02.2011 tarihli fek tutanakları içeriğine göre mührü bozarak işletmeye devam ettiğinin iddia ve kabul edilmesi, 22.01.2011 ve 13.02.2011 tarihli tutanakları sanığın mesul müdür olarak imzalaması, sanığın kollukta verdiği ifadesinde ve mahkemedeki savunmasında Astorya isimli restoranın hem barmeni hemde sorumlu müdürü olduğunu, işyerinin mühürlendiğini bildiğini ancak ruhsat başvurusu yapılması nedeniyle zabıtalardan haricen başvuru yapıldıktan sonra işyerini açabileceğini öğrenmesi üzerine kapıyı açıp servise başladığını savunması karşısında; mahkemenin atılı suçun sübuta erdiğine dair kabulünde isabetsizlik görülmediğinden, tebliğnamedeki eksik araştırma yapıldığına dair bozma düşüncesine iştirak edilmemiştir.
+Toplanan deliller karar yerinde incelenip sanığa yüklenen suçun sübutu kabul, soruşturma ve kovuşturma sonuçlarına uygun şekilde vasfı tayin, cezayı artırıcı sebebin nitelik ve derecesi ile cezayı azaltıcı sebeplerin bulunmadığı takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, hükmün açıklanmasının geri bırakılmasına karar verilmeme gerekçesi gösterilmiş ve incelenen dosyaya göre verilen hükümde bir isabetsizlik görülmemiş olduğundan sanığın yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA, 17.11.2014 gününde oybirliğiyle karar verildi.
