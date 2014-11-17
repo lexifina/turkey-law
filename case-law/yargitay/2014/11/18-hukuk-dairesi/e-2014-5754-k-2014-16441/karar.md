@@ -1,0 +1,12 @@
+(Kapatılan) 18. Hukuk Dairesi 2014/5754 E. , 2014/16441 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Dava dilekçesinde, itirazın iptali istenilmiştir. Mahkemece davanın reddine karar verilmiş, hüküm davacı vekili tarafından temyiz edilmiştir.
+
+Y A R G I T A Y K A R A R I
+
+Temyiz isteminin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup, gereği düşünüldü.
+Temyize konu miktar karar tarihi itibarıyla ....890,00 TL.sını geçmemektedir.
+HUMK.nun 5219 sayılı Yasa ile değişik 427. maddesinin ikinci fıkrası uyarınca miktar veya değeri ....890,00 TL.yi geçmeyen kararlar kesin olduğundan miktar yönünden temyiz dilekçesinin REDDİNE, ........2014 gününde oybirliğiyle karar verildi.
