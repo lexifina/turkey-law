@@ -1,0 +1,9 @@
+7. Ceza Dairesi 2013/12729 E. , 2014/19452 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 1163 sayılı Yasa'ya aykırılık
+HÜKÜM : Sanıklar ... ve ...'ın beraatlerine, sanıkların hükümlülüklerine, ertelemeye
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+...Konut Yapı Kooperatifinin yönetim kurulu ... üyeleri olan sanıkların, genel kurul kararı olmaksızın yönetim kurulu kararı ile 26.07. 1999 ile 12.04.2003 tarihleri arasında, kooperatife ait 19 adet taşınmazın satışını yaptıkları ve 1163 sayılı Yasa'nın
+56/ son maddesinde, yönetim kurulu üyelerine genel kurulca belirlenen aylık ücret, huzur hakkı, risturn ve yolluklardan başkaca ödeme yapılamayacağının belirtilmesine karşın, Kooperatifin yönetim kurulu ... üyeleri olan sanıklara yönetim kurulu kararı ile, 2003 yılında toplam 50.788.000.000 TL usulsüz ödeme yapıldığı iddiası ile , her ne kadar sanıklar hakkında 1163 sayılı Yasa'nın Ek 2/1.maddesine aykırılık suçundan dava açılmış ise de, iddianamedeki anlatıma ve davaya dayanak teşkil eden Sanayi ve Ticaret Bakanlığı denetim elemanları tarafından düzenlenen 29.03.2004 gün ve 4 sayılı soruşturma raporu kapsamına göre, suçun sübutu halinde eylemin 5237 sayılı Türk Ceza Kanun'unun 247. maddesinde belirtilen zimmet suçunu oluşturabileceği cihetle, iddianamedeki nitelendirmeye, hükmün konusuna, 2797 sayılı Yargıtay Kanun'unun 6110 sayılı Kanun'la değişik 14. maddesi ve Yargıtay Büyük Genel Kurulu'nun iş bölümüne ilişkin 24.01.2014 ve 2014/1 sayılı kararına göre, inceleme görevi Yargıtay Yüksek 5.Ceza Dairesine ait bulunduğundan, Dairemizin GÖREVSİZLİĞİNE, dosyanın anılan Daireye gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 17.11.2014 günü oybirliğiyle karar verildi.
