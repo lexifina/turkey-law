@@ -1,0 +1,9 @@
+1. Ceza Dairesi 2014/4787 E. , 2014/5241 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Tasarlayarak babasını öldürmek
+HÜKÜM : 1- Sanık ... için; TCK.nun 82/1-a-d, 29, 62, 53, 63 maddeleri uyarınca; 18 yıl 4 ay hapis cezası ile cezalandırılmasına
+2- Sanık ... Yavuz için; TCK.nun 82/1-a, 62, 53, 63, CMUK. 326/son maddeleri uyarınca; 20 yıl hapis cezası ile cezalandırılmasına
+
+Sanık ... müdafiinin yasal süresindeki temyiz isteminden sonra, sanığın cezaevinden gönderdiği 13.01.2014 tarihli dilekçesi ile verilen kararın onaylanmasını istediği anlaşılmakla, Dairemizce de benimsenen Yargıtay Ceza Genel Kurulu'nun 05.02.2008 gün ve 2008/1-9/15 sayılı kararı uyarınca, cezanın onaylanması isteği temyiz isteminden vazgeçme niteliği taşıdığından, sanık müdafiinin temyiz talebinin vazgeçme nedeniyle CMUK.nun 317. maddesi gereğince reddine karar verilmiş, hükmolunan ceza miktarına göre temyiz incelemesi sanık ... yönünden resen yapılmıştır.
+Toplanan deliller karar yerinde incelenip, sanık ...'ın, babası ...'i tasarlayarak öldürme, sanık ...’in ...'i tasarlayarak öldürme suçlarının sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suçların niteliği tayin, takdire ve sanık ... yönünden tahrike ilişen cezayı azaltıcı sebeplerin nitelik ve derecesi takdir kılınmış, savunmaları inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre bozma üzerine verilen hükümlerde bir isabetsizlik görülmemiş olduğundan, sanık ... müdafiinin eksik incelemeye, sübuta, fazla ceza verildiğine, katılan vekilinin kararın usul ve yasalara aykırı olduğuna yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle, re’sen de temyize tabi bulunan hükümlerin tebliğnamedeki düşünce gibi ONANMASINA, ceza miktarına ve tutuklulukta geçen süreye göre sanık ...'ın tahliye isteminin reddine, 17/11/014 gününde oybirliği ile karar verildi.
