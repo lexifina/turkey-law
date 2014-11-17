@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2014/5923 E. , 2014/22984 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Dava : Koruma tedbirleri nedeniyle tazminat
+Hüküm : Davanın reddi
+
+Davacı vekilinin 10.07.2013 tarihli dilekçesi ile müvekkili davacının bir suç soruşturması nedeniyle tutuklu kaldığını, yapılan yargılama sonunda üzerine atılı suçtan beraatine hükmedildiğini belirterek CMK’nın 141. ve devamı maddeleri gereğince maddi ve manevi tazminat istemine ilişkin açılan davanın reddine ilişkin hüküm, davacı vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+5271 sayılı CMK 142/1. maddesine göre koruma tedbirleri nedeniyle tazminat istemlerinin kararın kesinleştiğinin ilgilisine tebliğinden üç ay ve her halde kararın kesinleşme tarihini izleyen bir yıl içinde dava konusu edilebileceği, dava dosyası incelendiğinde beraat hükmünün kesinleştiğinin davacıya tebliğ edildiğine ilişkin belgeye dosya içerisinde rastlanılmadığı ancak tazminat davasına dayanak teşkil eden beraat hükmünün 11.01.2011 tarihinde kesinleştiğinin, davanın ise 10.07.2013 tarihinde açıldığının anlaşılması karşısında süresinde açılmayan davanın reddine karar verilmesinde isabetsizlik görülmemekle,
+Yapılan incelemeye, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, davacı vekilinin, sair temyiz itirazlarının reddine, ancak;
+Davanın tamamen reddedilmiş olması karşısında, hüküm fıkrasında yargılama giderlerinin davacı üzerinde bırakılmasına karar verilmesinden sonra, bu kez de davalı hazine üzerinde bırakılması suretiyle karışıklığa sebep olunması,
+Bozmayı gerektirmiş olup, hükmün bu nedenle 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA; ancak, yeniden yargılamayı gerektirmeyen bu konuda, aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden; hükmün 3. fıkrasındaki ''yargılama giderlerinin hazine üzerinde bırakılmasına'' ibarelerinin çıkartılması suretiyle, sair yönleri usul ve kanuna uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 17.11.2014 tarihinde oybirliğiyle karar verildi.
