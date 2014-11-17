@@ -1,0 +1,15 @@
+19. Hukuk Dairesi 2014/14036 E. , 2014/16322 K.
+
+"İçtihat Metni"
+MAHKEMESİ : İstanbul 15. Asliye Ticaret Mahkemesi
+TARİHİ : 26/03/2013
+NUMARASI : 2010/681-2013/46
+
+Taraflar arasındaki alacak davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın reddine yönelik olarak verilen hükmün süresi içinde davacı vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+-K A R A R-
+Davacı vekili, müvekkili ile davalı şirket arasında 14/05/2007 tarihli Akaryakıt İstasyonu Bayilik Sözleşmesi imzalandığını, sözleşmenin 4. maddesi gereğince bayinin Turkuaz tarafından üretilen ve dağıtılan beyaz ürün cinsi akaryakıt için her yıl en az 750 m3/yıl ile 10 Ton/yıl madeni yağ ve müstahzarlarını satmayı kabul ve taahhüt ettiğini, davalı şirketin sözleşmenin imza tarihinden bu yana tonaj taahhüdünü yerine getirmediği gibi mal bedellerini de ödemediğini belirterek fazlaya dair hakları saklı kalmak kaydıyla şimdilik 10.000,00 TL ceza-i şart alacağının işleyecek reeskont faizi ile birlikte davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
+Davalıya duruşma gününü bildirir açıklamalı dava dilekçesi usulüne uygun olarak tebliğ edilmiş, ancak davalı duruşmalara katılmadığı gibi herhangi bir yanıt da vermemiştir.
+Mahkemece toplanan deliller ve dosya kapsamına göre; davacı vekili her ne kadar davalının tonaj taahhüdünü yerine getirmediğinden bahisle ceza-i şart talebinde bulunmuş ise de; bilirkişi incelemesine sunulan belgelerin bilgisayar çıktıları olup, ticari defterler ve dayanak belgeleri sunulmadığı için davacının iddialarının ispatlanamadığı gerekçesiyle davanın reddine karar verilmiş, hüküm davacı vekili tarafından temyiz edilmiştir.
+Taraflar arasında bayilik sözleşmesi bulunduğu ve bayilik sözleşmesinin 4'üncü maddesinde davalı bayiinin asgari alım taahhüdünde bulunduğu tartışmasızdır. Öte yandan davalı yanca bayilik sözleşmesinin 08/09/2010 keşide tarihli ihtarname ile feshedildiği anlaşılmaktadır.
+Bu durumda öncelikle davalının bayilik sözleşmesini fesihte haklı olup olmadığı tespit edilip daha sonra 6100 sayılı HMK.'nın 199. maddesi ve 6102 sayılı TTK.'nın 199. maddesi kapsamında delil olarak kabul edilen davacının onaylanmış bilgisayar kayıtları üzerinde inceleme yapılması gereklidir. Diğer yandan davalının sözleşmenin kurulduğu 2007 tarihinden sonraki dönemde asgari alım taahhüdünü yıllar içinde yerine getirmediği belirlenir ise akdin feshi tarihinden önceki dönemde davacının ihtirazi kayıt koymadan mal vermeye devam ettiği ve böylece asgari alım taahhüdünün yerine getirilmediği yıl için taleplerinden vazgeçmiş sayılacağı gözetilip açıklanan tüm bu hususlar birlikte değerlendirilerek konusunda uzman bilirkişi kurulundan rapor alınarak bir karar verilmesi gerekirken eksik inceleme ile yazılı şekilde karar verilmesi doğru görülmemiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA, peşin harcın istek halinde iadesine, 17.11.2014 gününde oybirliğiyle karar verildi.
