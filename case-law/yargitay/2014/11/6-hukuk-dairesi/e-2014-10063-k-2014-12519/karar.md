@@ -1,0 +1,7 @@
+(Kapatılan) 6. Hukuk Dairesi 2014/10063 E. , 2014/12519 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+DAVA TÜRÜ : Kiracılığın tespiti ve tazminat
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı kiracılığın tespiti ve tazminat davasına dair karar, davalı tarafından süresi içinde temyiz edilmiş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Dairemizin 26/05/2014 tarihli geri çevirme kararında, dava konusu kiralananın 2886 sayılı Yasa gereğince ihale ile kiraya verilip verilmediğinin ilgili kurumdan sorularak, ihale ile kiraya verilmiş ise ihale evraklarının temini ile evraka eklenmesi ve dosyanın ondan sonra gönderilmesi için mahalline geri çevrilmesine karar verilmiş, davalı tarafından dava konusu taşınmazın kiralanmasına ilişkin sunulan belgeler gönderilmiştir. Davalı tarafından sunulan belgeler içerisinde dava konusu taşınmazın ihale ile kiraya verildiğine ilişkin bir belgeye rastlanmamış ancak ibraz edilen 29/12/2005 tarihli yazıda, ...'le 2886 Sayılı Devlet İhale Kanunun 5l/g maddesi gereği Pazarlık Usulü ile 30/12/2005 günü saat 14.00'da İlçe Milli Eğitim Müdürlüğü Şube Müdürü odasında ihale yapılmasına olur verildiği görülmüştür. Belirtilen ihalenin yapılıp yapılmadığı sorularak, dava konusu taşınmazın ...'e kiralanmasına ilişkin varsa tüm ihale evraklarının onaylı suretlerinin ilgili yerden temini ile evraka eklenmesi ondan sonra gönderilmesi için dosyanın yerel mahkemesine GERİ ÇEVRİLMESİNE,17/11/2014 tarihinde oybirliğiyle karar verildi.
