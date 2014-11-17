@@ -1,0 +1,5 @@
+15. Hukuk Dairesi 2014/3437 E. , 2014/6639 K.
+
+"İçtihat Metni"Davacı birleşen dosya davalısı ... İnş. Mim. Taah. Tic. Ltd. Şti. ile davalı birleşen dosya davacısı ... arasındaki davadan dolayı ... 4. Asliye Hukuk Hakimliğince verilen 09.03.2010 gün ve 2006/161-2010/54 sayılı hükmü onayan Dairemizin 26.10.2011 gün ve 2010/4115-2011/6228 sayılı ilamı aleyhinde davalı birleşen dosya davacısı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilâmında benimsenen gerektirici sebeplere göre HUMK’nın 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteğinin REDDİNE ve HUMK’nın 442. maddesi hükmünce 226,00 TL para cezasının karar düzeltme isteyen davalı birleşen dosya davacısına yükletilmesine, 5502 sayılı Sosyal Güvenlik Kurumu Kanunu’nun 36. maddesi gereğince Sosyal Güvenlik Kurumu Başkanlığı harçtan muaf olduğundan davalı birleşen dosya davacısı kurumdan harç alınmasına yer olmadığına, 17.11.2014 gününde oybirliğiyle karar verildi.
