@@ -1,0 +1,12 @@
+(Kapatılan) 18. Hukuk Dairesi 2014/14517 E. , 2014/16281 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Dava dilekçesinde, Kamulaştırma Yasasının 4650 Sayılı Yasayla değişik hükümleri uyarınca, kamulaştırma bedelinin tespiti ve taşınmaz malın idare adına tescili istenilmiştir. Mahkemece davanın kabulüne karar verilmiş, hüküm davacı vekili tarafından temyiz edilmiştir.
+
+Y A R G I T A Y K A R A R I
+
+Temyiz isteminin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+Dosyadaki yazılara, kararın dayandığı kanıtlarla yasal gerektirici nedenlere ve özellikle kanıtların takdirinde bir isabetsizlik görülmemesine göre sair temyiz itirazları yerinde değildir.
+Ancak;
+Acele el koyma bedeli olarak tespit edilen miktarın .... kararla hükmedilen kamulaştırma bedelinden mahsubu ile kalan miktara işletilecek faizin dava tarihinden itibaren dört aylık sürenin bittiği tarihi takip eden tarihten itibaren birinci karar tarihine kadar, bozma sonrası .... kararla artan miktara da .... karar tarihine kadar yasal faize hükmedilmesi gerekirken, hükmedilen toplam miktardan acele el koyma bedelinin mahsubuyla kalan miktara dava tarihinden itibaren ... aylık sürenin dolduğu tarihi takip eden tarihten bitiş tarihi belirtilmeksizin faize hükmedilmesi doğru değil ise de, bu yanılgının düzeltilmesi yeniden yargılama yapılmasını gerektirmediğinden; gerekçeli kararın hüküm fıkrasının .... bendinin sonunda yer alan "davalıya ödenecek 46.070,50 TLye 07.09.2011 tarihinden itibaren yasal faiz uygulanmasına" ifadesinin metinden çıkartılarak yerine ".... kararla hükmedilen ....524,... TL kamulaştırma bedelinden Kamulaştırma Yasasının .... maddesi gereğince acele el koyma dosyasında tespit edilen ve bankaya bloke edilen ....325,79TL nin mahsubu ile bakiye ....198,45 TL sına dava tarihinden itibaren ... aylık sürenin dolduğu tarihi takip eden 07.09.2011 tarihinden itibaren .... karar tarihi olan ....06.2012 tarihine kadar, bozmadan sonra .... kararla artan 43.872 TL.sına 07.09.2011 tarihinden itibaren .... karar tarihi olan ....01.2014 tarihine kadar yasal faiz işletilmesine" ifadesinin yazılması suretiyle 6100 sayılı HMK.ya 6217 sayılı Kanunla eklenen Geçici .... madde gözetilerek HUMK.nun 438. maddesi uyarınca hükmün düzeltilmesine ve düzeltilmiş bu şekli ile ONANMASINA, temyiz peşin harcının istek halinde temyiz edene iadesine, ........2014 gününde oybirliğiyle karar verildi.
