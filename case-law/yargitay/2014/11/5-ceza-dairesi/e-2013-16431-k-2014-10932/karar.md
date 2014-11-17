@@ -1,0 +1,13 @@
+5. Ceza Dairesi 2013/16431 E. , 2014/10932 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Zimmet, 1163 sayılı Yasaya muhalefet
+HÜKÜM : Beraet, zamanaşımı nedeniyle ortadan kaldırma
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Başvurusunun kapsamına göre, O yer C.Savcısının temyiz itirazlarının 1163 sayılı Yasaya muhalefet suçundan ..., ..., ..., ..., ... ve ...haklarında zamanaşımı nedeniyle kamu davalarının ortadan kaldırılmasına, 29/06/2004 tarihinde yeni yönetime devredilmeyen 92,01 TL'nin ve kooperatif ortağı ... ... tarafından emanet makbuzlarıyla yatırılan 13.994,55 TL'nin 31/01/2004 tarihinde hesaplara geç intikal ettirilmesi, aynı şekilde tahsil edilen 250 Doların ise hesaplara hiç intikal ettirilmemesi şeklindeki eylemleri nedeniyle ..., kooperatife ait ... ... ile Bereket pide lahmacun salonunun kiraya verilmesi sırasında alınan depozito paralarının kooperatif hesaplarına geçmemesi eylemiyle ilgili olarak ... hakkında zimmet suçundan kurulan beraet hükümlerine yönelik olduğu, ... ... şirketinden alınan inşaat malzemelerinin kooperatif işlerinde kullanılmaması suretiyle zimmete geçirildiği iddiasıyla ilgili temyizinin bulunmadığı anlaşılmakla tebliğnamedeki 2 nolu bozma isteyen düşünceye iştirak edilmemiştir.
+1163 sayılı Yasaya muhalefet suçundan ..., ..., ..., ..., ... ve ... haklarındaki kamu davalarının zamaşımı nedeniyle ortadan kaldırılmasına ilişkin hükümler ile zimmet suçundan sanıklar ... ve ... haklarında kurulan beraet hükümlerine yönelik temyiz incelemesinde;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya içeriğine yerinde görülmeyen sair temyiz itirazlarının reddine,
+Ancak;
+..., ..., ..., ..., ... ve ... haklarındaki 1163 sayılı Yasaya muhalefet suçuna ilişkin kamu davalarının zamanaşımı nedeniyle 5271 sayılı CMK'nın 223/8. maddesi uyarınca düşmesi yerine ortadan kaldırılmasına karar verilmesi,
+Kanuna aykırı ve O yer Cumhuriyet Savcısının temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükümlerin 5320 sayılı Kanunun 8/1. maddesi de gözetilerek CMUK'nın 321. maddesi uyarınca BOZULMASINA, ancak bu cihet yeniden yargılamayı gerektirmediğinden aynı Kanunun 322. maddesinin verdiği yetkiye dayanılarak hükümde yer alan "ortadan kaldırılmasına" ibaresinin "CMK'nın 223/8. maddesi uyarınca düşmesine" şeklinde değiştirilmesi suretiyle sair yönleri usul ve yasaya uygun olan hükümlerin DÜZELTİLEREK, zimmet suçundan sanıklar ... ve ... haklarında kurulan beraet hükümlerinin ise doğrudan ONANMASINA, 17/11/2014 tarihinde oybirliğiyle karar verildi.
