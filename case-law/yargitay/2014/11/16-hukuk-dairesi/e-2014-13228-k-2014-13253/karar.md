@@ -1,0 +1,8 @@
+16. Hukuk Dairesi 2014/13228 E. , 2014/13253 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ : TAPU İPTALİ VE TESCİL, TAZMİNAT
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sonucu ... Köyü çalışma alanında bulunan 2961 parsel sayılı 2.488,21 metrekare yüzölçümündeki taşınmaz 6831 sayılı Orman Kanunu'nun 3302 sayılı Kanunla değişik 2/B maddesi gereğince orman sınırları dışına çıkarılması nedeniyle Hazine adına tespit ve tescil edilmiştir. Tapudan satış ile .... oğlu ... adına tescil edilmiştir. Davacı ..., satış senedi ile satın almaya dayanarak tapudan yapılan tescilin muvazaa nedeniyle iptal ve tescil olmadığı takdirde sebepsiz zenginleşme nedeniyle dava tarihinden itibaren işleyecek yasal faiziyle birlikte fazlaya ilişkin hakları saklı kalmak üzere şimdilik 10.000.00 TL tazminatın .... mirasçılarından tahsili istemiyle dava açmıştır. Mahkemece yapılan yargılama sonunda davacının tapu iptal ve tescil davasının reddine, alacak davasının kısmen kabulü ile 6.890.90 TL'nin dava tarihinden itibaren işleyecek yasal faiziyle birlikte davalılardan müştereken ve müteselsilen tahsili ile davacıya verilmesine karar verilmiş; hüküm davacı vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı bakiye temyiz karar harcının temyiz edenden alınmasına, 17.11.2014 gününde oybirliğiyle karar verildi.
