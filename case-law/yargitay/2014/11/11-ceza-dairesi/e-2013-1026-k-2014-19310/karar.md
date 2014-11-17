@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2013/1026 E. , 2014/19310 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Vergi Usul Kanununa muhalefet
+HÜKÜM : Mahkumiyet
+
+Karar başlığında yanlış gösterilen suç tarihlerinin 31.12.2004- 22.12.2005 olarak mahallinde düzeltilmesi mümkün görülmüştür.
+5271 sayılı CMK'nun 225. maddesi uyarınca hükmün konusu, duruşmanın neticesine göre iddianamede gösterilen fiilden ibaret olup, kamu davasının kaçakçılık suçu ve mütalaaya uygun olarak 2004, 2005 takvim yıllarında “muhteviyatı itibariyle yanıltıcı fatura düzenlemek” suçlarından açıldığı, her bir yılın birbirinden bağımsız ayrı suçları oluşturduğu gözetilmeden yazılı şekilde eylemin tek suç oluşturacağının kabulü, ayrıca aynı takvim yılı içerisinde birden çok sahte fatura düzenlendiğinin anlaşılması karşısında; ayrıntıları Yargıtay Ceza Genel Kurulu’nun 05.03.2002 gün ve 28/179 sayılı kararında açıklandığı üzere faturaların adet ve tutarları, zarar miktarı, kastın yoğunluğu ve suçun işlenmesindeki özellikler dikkate alınıp temel cezanın alt sınırdan uzaklaşılarak tayin edilmesi, zincirleme suç hükümlerinin uygulanması gerektiğinin gözetilmemesi ve tekerrüre esas sabıkası nedeniyle 5237 sayılı TCK'nun 58. maddesi gereğince mükerrirlere özgü infaz rejiminin uygulanmaması isabetsizlikleri aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+Toplanan deliller karar yerinde incelenip yüklenen suçun sübutu kabul, soruşturma ve kovuşturma sonuçlarına uygun şekilde vasfı tayin, cezayı azaltıcı sebebin nitelik ve derecesi takdir kılınmış, savunmaları inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre verilen hükümde eleştiriler dışında bir isabetsizlik görülmemiş olduğundan sanık müdafiinin yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA, 17.11.2014 gününde oybirliği ile karar verildi.
