@@ -1,0 +1,8 @@
+1. Ceza Dairesi 2014/3539 E. , 2014/5286 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Kasten öldürmeye kalkışmak
+HÜKÜM : Üç sanık hakkında ayrı ayrı- TCK'nun 37/1, 81/1, 35/2, 29, 62, 53/1 maddeleri uyarınca; 7 sene 6 ay hapis cezası ile cezalandırılmasına.
+
+1) Sanıklar ... ve ... hakkında kasten insan öldürmeye teşebbüs suçlarından kurulan 19/03/2013 tarihli hükümler, 26/03/2013 tarihli dilekçe ile sanık ... müdafii; 20/03/2013 tarihli dilekçe ile sanık ... müdafıileri tarafından yasal süresi içerisinde temyiz edilmiş ise de, sanıklar ... ve ... tarafından verilen ve hükümlerin onanmasını istedikleri 22/08/2013 tarihli dilekçeler, Dairemizce de benimsenen Yargıtay Ceza Genel Kurulunun 05.02.2008 tarih ve 2008/1-9/15 sayılı kararı uyarınca, temyizden vazgeçme olarak kabul edilmiş, re'sen de temyize tabi bulunmayan sanıklar ... ve ...'in mağdur ...'ı öldürmeye teşebbüs suçundan kurulan hükümlere yönelik temyiz taleplerinin, feragat nedeniyle CMK.nun 317. maddesi gereğince reddine karar verilmiştir.
+2) Toplanan deliller karar yerinde incelenip, sanık ...'in mağdur ...'ı öldürmeye teşebbüs suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suç niteliği tayin, tahrike ve takdire ilişen cezayı azaltıcı sebeplerin derecesi ve niteliği takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre verilen hükümde isabetsizlik görülmemiş olduğundan, sanık ... müdafiinin sübuta vesaireye yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle, hükmün tebliğnamedeki düşünce gibi (ONANMASINA), 17/11/2014 gününde oybirliği ile karar verildi.
