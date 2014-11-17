@@ -1,0 +1,8 @@
+16. Hukuk Dairesi 2014/11175 E. , 2014/13170 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ : KULLANIM KADASTROSU
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kullanım kadastrosu sonucunda ..... Mahallesi çalışma alanında bulunan 1874 ada 71 ve 72 parsel sayılı 41.446,33 ve 9.414,7 metrekare yüzölçümündeki taşınmazlar, kadastro tutanağının beyanlar hanesine, 6831 sayılı Yasa'nın 2/B maddesi uyarınca orman sınırları dışına çıkarıldığı şerhi yazılarak ham toprak vasfıyla Hazine adına tespit ve tescil edilmiştir. Davacı, çekişmeli taşınmazlardan 1874 ada 71 parsel sayılı taşınmazın tamamı, 1874 ada 72 parsel sayılı taşınmazın ise; 40000 metrekare yüzölçümündeki bölümünün kendi fiili kullanımında olduğunu ileri sürerek dava açmıştır. Mahkemece yapılan yargılama sonunda davanın kabulüne, çekişmeli 1874 ada 71 parsel sayılı taşınmazın tapu kaydının beyanlar hanesine "...'in işgalindedir" şerhinin yazılmasına, 1874 ada 72 parsel sayılı taşınmazın tapu kaydın beyanlar hanesinde "25.11.2013 tarihli fen bilirkişi raporu ve eki haritada gösterilen 40.000,00 metrekare yüzölçümündeki bölümün ...'in işgalindedir" şerhinin yazılmasına karar verilmiş; hüküm, davalı Hazine vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, 17.11.2014 gününde oybirliği ile karar verildi.
