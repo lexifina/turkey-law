@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2014/16230 E. , 2014/18881 K.
+
+"İçtihat Metni"Tebliğname No : KYB - 2014/226841
+
+Mala zarar verme suçundan sanık B.. E..'ın, 5237 sayılı Türk Ceza Kanunu'nun 151/1. maddesi gereğince 4 ay hapis cezası ile cezalandırılmasına dair İzmir (kapatılan) 22. Asliye Ceza Mahkemesinin 11/05/2010 tarihli ve 2009/109 esas, 2010/517 sayılı karar aleyhine Yüksek Adalet Bakanlığınca verilen 04/06/2014 tarih ve 2014/11339/38789 sayılı kanun yararına bozma talebine dayanılarak dava dosyası Yargıtay Cumhuriyet Başsavcılığının 20/06/2014 tarih ve 2014/226841 sayılı tebliğnamesiyle dairemize gönderilmekle okundu.
+Kanun yararına bozma isteyen tebliğnamede;
+Dosya kapsamına göre, müştekiye ait otomobilin kapısını zorlayarak açıp içeri giren, direksiyon muhafaza kutusunu kırarak çalıştırmak isterken yakalanan sanığın hırsızlık kastının suça konu otomobilin mülkiyetine yönelik olduğu; bu esnada, bizatihi hırsızlık konusu olan otomobile zarar verilmesine yönelik eylemin ayrıca cezalandırılmayacağı gözetilmeden, sanığın mala zarar verme suçundan açılan davadan beraati yerine, hatalı değerlendirme sonucu yazılı şekilde mahkumiyetine karar verilmesinde isabet görülmediğinden 5271 sayılı CMK'nın 309. maddesi uyarınca anılan kararın bozulması lüzumu kanun yararına bozma talebine dayanılarak ihbar olunmuştur.
+GEREĞİ DÜŞÜNÜLDÜ:
+Kanun yararına bozma talebine dayanılarak düzenlenen tebliğnamedeki bozma isteği incelenen dosya kapsamına nazaran yerinde görüldüğünden İzmir 22. Asliye Ceza Mahkemesinin 11.05.2010 tarih ve 2009/109 esas 2010/517 sayılı kararının CMK'nın 309. maddesinin 4. fıkrasının (d) bendi uyarınca BOZULMASINA, bozma nedenine göre, sanık Berat Aktaş'ın mala zarar verme suçundan CMK'nın 223/2-b maddesi gereğince BERAATİNE, ve hükmolunan cezanın çektirilmemesine, 17.11.2014 tarihinde oy birliğiyle karar verildi.
