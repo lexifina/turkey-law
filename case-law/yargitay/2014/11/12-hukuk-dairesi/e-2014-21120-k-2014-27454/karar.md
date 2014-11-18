@@ -1,0 +1,15 @@
+12. Hukuk Dairesi 2014/21120 E. , 2014/27454 K.
+
+"İçtihat Metni"MAHKEMESİ : Kayseri 1. İcra Hukuk Mahkemesi
+TARİHİ : 27/05/2014
+NUMARASI : 2014/363-2014/399
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki borçlu tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+Alacaklı tarafından, çeke dayalı olarak Kayseri İcra Müdürlüğü’nde kambiyo senetlerine mahsus haciz yolu ile icra takibine başlandığı, örnek 10 numaralı ödeme emrinin tebliği üzerine borçlunun yasal sürede icra mahkemesine yaptığı başvuruda, İnegöl İcra Dairesinin yetkili olduğunu ileri sürerek, yetkiye itiraz ettiği mahkemece yetki itirazının reddine karar verildiği anlaşılmıştır.
+İİK. nun 50/1.maddesine göre, para ve teminat borçlarına ilişkin icra takiplerinde yetkili icra dairesi, HMK. nun 447/2. maddesi atfıyla HMK. nun yetkiye dair hükümleri kıyas yoluyla uygulanmak suretiyle belirlenir. Ayrıca, takip dayanağı akdin yapıldığı icra dairesi de yetkilidir.
+Buna göre, çeke dayalı takip, genel yetkili yer olan borçlunun yerleşim yerindeki icra dairesinde (HMK. 6.md.), muhatap bankanın bulunduğu yer, ödeme yeri sayıldığından buradaki icra dairesinde (HMK. 10.md.) ve ayrıca İİK. nun 50/1.maddesi uyarınca çekin keşide edildiği yerdeki icra dairesinde yapılabilir.
+Hukuk Genel Kurulu’nun, 15.01.2014 tarih ve 2013/12-476 esas 2014/5 karar sayılı kararında, ihtiyati haciz kararının verildiği mahkemenin bulunduğu yer icra dairesinde takip yapılabileceğine ilişkin İİK.nun 50. maddesi yollaması ile kıyasen uygulanması gereken 1086 sayılı HUMK’nun 12.maddesinin, 6100 Sayılı HMK’da karşılığı bir düzenleme bulunmadığı ve bu nedenle, ihtiyati haciz kararının uygulanmasından sonra bu kararı veren mahkemenin bulunduğu yer icra dairesinin, sırf o yer mahkemesinde ihtiyati haciz kararı verilmesi nedeniyle yetkili hale gelmeyeceğinin kabul edilmesi üzerine, Dairemizce, anılan karar doğrultusunda içtihat değişikliğine gidilerek, ihtiyati haciz kararını veren mahkemenin bulunduğu yerin, icra takibi için yetkili hale gelmeyeceği sonucuna varılmıştır.
+Somut olayda, takip dayanağı çeklerde keşide yerinin, muhatap bankanın bulunduğu yerin ve borçlunun yerleşim yerinin İnegöl olduğu görülmektedir.
+Bu durumda alacaklının icra takibini başlattığı Kayseri, çeklerin keşide yeri, muhatap bankanın bulunduğu yer ya da borçlunun yerleşim yeri olmadığına göre yetkisizdir.
+O halde mahkemece borçlunun yetki itirazının kabulü karar verilmesi gerekirken ihtiyati haciz kararını veren mahkemenin bulunduğu yer icra dairesinin yetkili olduğu gerekçesiyle reddi yönünde hüküm tesisi isabetsizdir.
+SONUÇ :Borçlunun temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK'nun 428. maddeleri uyarınca (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 18.11.2014 gününde oybirliğiyle karar verildi.
