@@ -1,0 +1,8 @@
+1. Ceza Dairesi 2014/4440 E. , 2014/5339 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Kasten yaralama sonucu ölüme neden olma
+HÜKÜM : Maktul ...'ı ölüme sebebiyet verecek şekilde kasten yaralama suçundan TCK.nun 86/3 madde fıkrası delaleti ile TCK.nun 87/4, 62/1. maddeleri uyarınca neticeten sanığın 11 yıl 8 ay hapis cezası ile cezalandırılmasına.
+
+1- Oluşa, dosya kapsamına ve gösterilen gerekçeye göre; sanık ...'ın maktul ...'a yönelik eyleminin mahkemece TCK'nın 87/4 maddesi kapsamında kasten yaralama sonucu ölüme neden olma suçu olarak nitelendirilmesinde ve sanık hakkında TCK'nın 29/1 maddesi gereğince haksız tahrik hükümlerinin uygulanmamasında isabetsizlik görülmediğinden, tebliğnamedeki bozma öneren düşünce benimsenmemiştir.
+2- Toplanan deliller karar yerinde incelenip, sanık ...'ın, maktul ...'a yönelik kasten yaralama sonucu ölüme neden olma suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suç niteliği tayin, takdire ilişen cezayı azaltıcı sebebin niteliği takdir kılınmış, savunması inandırıcı gerekçelerle değerlendirilmiş, incelenen dosyaya göre verilen hükümde isabetsizlik görülmemiş olduğundan, sanık müdafıinin cezanın alt sınırdan belirlenmesi, haksız tahrik hükümlerinin uygulanması gerektiğine, vesaireye, katılanlar ... ve Işık vekilinin suçun niteliğine, katılanlar Melahat, Canan, Rabia Nurel ve Merve'nin bir sebebe dayanmayan ve yerinde görülmeyen temyiz itirazlarının reddiyle, hükmün, tebliğnamedeki düşünceye aykırı olarak (ONANMASINA), ceza miktarı ve tutuklulukta kalınan süre nazara alınarak sanık müdafıinin tahliye talebinin reddine, 18/11/2014 gününde oybirliği ile karar verildi.
