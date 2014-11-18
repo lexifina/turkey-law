@@ -1,0 +1,8 @@
+16. Hukuk Dairesi 2014/10634 E. , 2014/13377 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+DAVA TÜRÜ : KADASTRO
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında .... Köyü çalışma alanında bulunan 112 ada 4 ve 28 parsel sayılı 195.768,02 ve 20.692,78 metrekare yüzölçümündeki taşınmazlar, ... Asliye Hukuk Mahkemesinde dava konusu olduklarından söz edilerek malik haneleri açık bırakılmak suretiyle tespit edilmiştir. Davacı ... tarafından davalılar ... ve ... Köyü tüzelkişiliği aleyhine Asliye Hukuk Mahkemesinde açılan tescil davası, davaya konu olan parseller hakkında tutanak düzenlenmiş olması nedeniyle Kadastro Mahkemesine aktarılmıştır. Yargılama sırasında ..., çekişmeli taşınmazların zilyet ve tasarrufunda olduğu iddiasına dayanarak davaya katılmıştır. Kadastro Mahkemesinde, çekişmeli parsel tutanakları ile aktarılan dava dosyası birleştirilerek yapılan yargılama sonunda; davacı Hazinenin açtığı davanın kabulüne, müdahil davacının davasının reddine ve çekişmeli taşınmazların tarla vasfıyla ... adına tescillerine karar verilmiş; hüküm, müdahil davacı ... vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı bakiye temyiz karar harcının temyiz edenlerden alınmasına, 18.11.2014 gününde oybirliği ile karar verildi.
