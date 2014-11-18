@@ -1,0 +1,8 @@
+1. Ceza Dairesi 2014/4388 E. , 2014/5293 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Kasten öldürmeye teşebbüs
+HÜKÜM : TCK.nun 81, 35, 29, 62, 53/1, 58, 63 ve 54.maddeleri uyarınca 5 yıl hapis cezası.
+
+1- Oluşa ve dosya kapsamına göre; sanığın mağdurun boyun, göğüs ve batın bölgelerine bıçakla birer kez vurarak, boyun bölgesinde 10-12 cm. trajeli darbe sonucu, ekstemal juguler vende, sol karotis irnternada, sol submandibular bez ve konstrüktif farenga superior kasında kesiye, yaşamsal tehlikeye neden olacak şekilde yaralayarak öldürmeye teşebbüs ettiği olayda; 5237 sayılı Yasanın 9 ila 15 yıl arasında hapis cezası öngören 35. maddesinin uygulanması sırasında zarar ve iki adet büyük damar yaralanmasının oluşturduğu tehlikenin ağırlığı dikkate alınarak alt ve üst sınırlar arasında makul bir ceza tayini yerine 10 yıl hapis cezası verilerek eksik ceza tayini aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+2- Toplanan deliller karar yerinde incelenip, sanık ...'in kasten öldürmeye teşebbüs suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suç niteliği tayin, haksız tahrike ve takdire ilişen cezayı azaltıcı sebeplerin derecesi ve niteliği takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre bozmaya uyularak verilen hükümde eleştiri nedeni dışında isabetsizlik görülmemiş olduğundan, sanık ve müdafiinin meşru savunmaya, suç vasfına, haksız tahrikin derecesine vesaireye yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle, hükmün tebliğnamedeki düşünce gibi (ONANMASINA), 18/11/2014 gününde oybirliği ile karar verildi.
