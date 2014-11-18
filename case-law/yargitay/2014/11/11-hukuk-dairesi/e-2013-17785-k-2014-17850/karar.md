@@ -1,0 +1,11 @@
+11. Hukuk Dairesi 2013/17785 E. , 2014/17850 K.
+
+"İçtihat Metni"MAHKEMESİ :TİCARET MAHKEMESİ
+
+Taraflar arasında görülen davada .... Asliye Ticaret Mahkemesi’nce verilen 19/09/2013 tarih ve 2012/467-2013/463 sayılı kararın duruşmalı olarak incelenmesi davalı vekili ile fer'i müdahil vekili tarafından istenmiş olup, duruşma için belirlenen 18/11/2014 günü hazır bulunan davacı vekili Av. ... ile davalı... Bank A.Ş. vekili Av. ... ve TMSF vekili Av. ... dinlenildikten sonra duruşmalı işlerin yoğunluğu ve süre darlığından ötürü işin incelenerek karara bağlanması ileriye bırakıldı. Tetkik Hakimi ... tarafından düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, müvekkilinin davalıya devir edilen ... Bank A.Ş. nezdinde hesap açtığını, banka çalışanlarının yanlış ve kasıtlı yönlendirmeleri ile parasının off-shore bankasına gönderildiğini, ... bankayı vasıta kılmak suretiyle dolandırıcılık suçundan cezalandırıldığını, parasının istenmesine rağmen tahsil edilmediğini ileri sürerek, 59.000.00 TL'nin 20.12.1999 tarihinden itibaren avans faiziyle birlikte tahsilini talep ve dava etmiştir.
+Davalı vekili, davanın reddini istemiştir.
+Mahkemece, iddia, savunma, toplanan kanıtlar ve benimsenen bilirkişi raporuna göre, davanın kabulüne, 59.000.00 TL'nin 20.12.1999 tarihinden itibaren avans faiziyle davalıdan tahsiline karar verilmiştir.
+Kararı, davalı vekili ile fer'i müdahil vekili temyiz etmiştir.
+Dava dosyası içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre, davalı vekili ile fer'i müdahil vekilinin tüm temyiz itirazları yerinde değildir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davalı vekili ile fer'i müdahil vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, takdir olunan 1.100 TL duruşma vekalet ücretinin davalıdan alınarak davacıya verilmesine, temyiz eden davalı ve fer'i müdahil harçtan muaf olduğundan harç alınmasına mahal olmadığına, 18/11/2014 tarihinde oybirliğiyle karar verildi.
