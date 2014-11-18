@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2014/6115 E. , 2014/23031 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Dava : Koruma tedbirleri nedeniyle tazminat
+Hüküm : Görevsizlik
+
+Davacı vekilinin tazminat talebi ile ilgili mahkemenin görevsizliğine ilişkin hüküm, davacı vekili tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü;
+Davacı vekilinin 19.07.2010 tarihli dilekçesi ile davacı hakkında değişik mahkemelerce verilen kesinleşmiş hapis cezalarının toplanması ve sırada bekleyen hapis cezalarının infazı sırasında 17.10.2006 tarihinde şartla tahliye olması gerekirken yanlış hesaplama sonucu 14.05.2010 tarihinde, Ordu Ağır Ceza Mahkemesinin 2010/489 değişik iş sayılı kararıyla tahliye edildiğini, bu suretle davacının 3 yıl 6 ay 27 gün boyunca cezaevinde haksız yere tutulduğunu iddia ederek 50.000 TL maddi ve 100.000 TL manevi tazminatın, şartla tahliye edilmesi gereken 17.10.2006 tarihinden itibaren işleyecek yasal faiziyle birlikte tazminini talep ettiğinin anlaşılması karşısında; tazminat istemine ilişkin 5271 sayılı CMK'nın 141. maddesinde ''suç soruşturması ve kovuşturması sırasında'' gerçekleşen koruma tedbirlerindeki hukuka aykırılıklar yönünden bu kanun hükümlerine göre tazminat istenebileceği ve madde metninde bu aykırılıkların tahdidi şekilde sıralandığı, infaz aşamasında meydana gelen hukuka aykırılıkların madde kapsamında bulunmadığı, bu yöndeki hukuka aykırılıkların idari yargı görev alanında kaldığı ve bu mahkemeler önünde tazminat isteminde bulunulabileceği gözetilerek, görevsizlik kararı verilmesinde isabetsizlik görülmemekle;
+Bozmaya uyularak yapılan incelemeye, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, davacı vekilinin temyiz itirazlarının reddiyle, hükmün isteme uygun olarak ONANMASINA 18.11.2014 tarihinde oy birliğiyle karar verildi.
