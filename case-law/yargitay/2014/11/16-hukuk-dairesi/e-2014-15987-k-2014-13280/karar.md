@@ -1,0 +1,8 @@
+16. Hukuk Dairesi 2014/15987 E. , 2014/13280 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ : TAPU İPTALİ VE TESCİL
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sonucu .... İlçesi .... Köyü çalışma alanında bulunan 154 ada 78 parsel sayılı 3.861,39 metrekare yüzölçümündeki taşınmaz, irsen intikal ve kazandırıcı zamanaşımı zilyetliğine dayanılarak davalılar.... ve ... adına tespit ve tescil edilmiştir. Davacılar ... ve arkadaşları, miras bırakanları ...ile davalıların miras bırakanı ... 'un kardeş olduklarını, ortak miras bırakanları ....ava dışı 154 ada 79 parsel sayılı taşınmazın miras bırakanları ...adına, çekişmeli taşınmazın ise davalılar adına tespit ve tescil edildiğini, iki taşınmazın yüzölçümlerinin eşit olması gerekirken davalıların taşınmazının yüzölçümünün daha fazla tespit ve tescil edildiğini öne sürerek çekişmeli taşınmazın 682 metrekare yüzölçümündeki bölümünün tapu kaydının iptali ile adlarına tapuya tescili için dava açmışlardır. Mahkemece yapılan yargılama sonunda davanın reddine karar verilmiş; hüküm, davacılar ... ve arkadaşlarının vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, temyiz karar harcı peşin yatırıldığından harç alınmasına yer olmadığına, 18.11.2014 gününde oybirliği ile karar verildi.
