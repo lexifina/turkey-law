@@ -1,0 +1,13 @@
+10. Hukuk Dairesi 2014/11931 E. , 2014/24224 K.
+
+"İçtihat Metni"
+... adına Av. ... ile ... arasındaki dava hakkında ... .... İş Mahkemesinden verilen ........2011 günlü ve 2009/916 E. - 2011/880 K sayılı hükmün, davacı Kurum vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+
+Usulüne uygun olarak bir tebligat yapıldıktan sonra adresini değiştiren kimse yenisini bildirmediği ve adres kayıt sisteminde yerleşim yeri adresi de tespit edilemediği takdirde Tebligat Kanununun 35. maddesine göre tebligat yapılabilir.
+
+....01.2011 tarihinde yürürlüğe giren 6099 sayılı Kanunun .... maddesi ile değişik 7201 sayılı Tebligat Kanunu’nun .../.... maddesine göre “Bilinen en son adresin tebligata elverişli olmadığının anlaşılması veya tebligat yapılamaması hâlinde, muhatabın adres kayıt sisteminde bulunan yerleşim yeri adresi, bilinen en son adresi olarak kabul edilir ve tebligat buraya yapılır.”; Yine, 6099 sayılı Kanunun .... maddesi ile 7201 sayılı Kanunun .... maddesine eklenen ikinci fıkrasına göre, “Gösterilen adres muhatabın adres kayıt sistemindeki adresi olup, muhatap o adreste hiç oturmamış veya o adresten sürekli olarak ayrılmış olsa dahi, tebliğ memuru tebliğ olunacak evrakı, o yerin muhtar veya ihtiyar heyeti azasından birine veyahut zabıta amir veya memurlarına imza karşılığında teslim eder ve tesellüm edenin adresini ihtiva eden ihbarnameyi gösterilen adresteki binanın kapısına yapıştırır. İhbarnamenin kapıya yapıştırıldığı tarih, tebliğ tarihi sayılır."
+
+Tüm bu düzenlemeler gözetildiğinde, artık, adres kayıt sisteminde yazılı adresi bulunanlara, 7201 sayılı Kanunun 35. maddesine göre tebligat yapılamayacak; bilinen en son adresin tebligata elverişli olmadığının anlaşılması veya tebligat yapılamaması hâlinde, adres kayıt sisteminde yazılı adresine, .... maddenin ikinci fıkrasına göre tebliğ yapılması gerekecektir.
+
+Dairemizin 26.02.2013 tarihli geri çevirme kararının gereği, mahkemece yerine getirilmeden, sadece davalı ...'e, Uyap kayıtlarında görülen Tebligat Kanunun 35. maddesine göre tebliğ edilen gıyabi hükmün tebliğine dair tebligat parçası dosyaya eklenmek suretiyle dosyanın geri gönderildiği anlaşılmaktadır.
+Mahkemece, gecikmeye ve yeni bir geri çevirmeye mahal verilmeksizin, gıyabi hükmün, davalı ...'e, 6099 sayılı Kanun ile değişik 7201 sayılı Tebligat Kanunu hükümlerine göre usulünce tebliğ edilmesi, temyiz süresi geçtikten ve 01.....2011 tarihinde yürürlüğe giren 6100 sayılı Hukuk Muhakemeleri Kanunu'nun geçici .... maddesi yollamasıyla gerektiğinde Hukuk Usulü Muhakemeleri Kanunu'nun 432. maddesindeki prosedür işletildikten sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, ........2014 gününde oybirliğiyle karar verildi.
