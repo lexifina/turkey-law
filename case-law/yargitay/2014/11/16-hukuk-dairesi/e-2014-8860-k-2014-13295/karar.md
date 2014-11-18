@@ -1,0 +1,10 @@
+16. Hukuk Dairesi 2014/8860 E. , 2014/13295 K.
+
+"İçtihat Metni"MAHKEMESİ : ANAMUR ASLİYE HUKUK MAHKEMESİ
+TARİHİ : 13/11/2012
+NUMARASI : 2012/487-2012/465
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Yargıtay bozma ilamında özetle; "çekişmeli taşınmazın bitişiğinde Aksaz Deresi bulunduğundan DSİ Şube Müdürlüğünden ıslah çalışması yapılıp yapılmadığının sorulması, komşu parsel tutanakları ile varsa dayanağı kayıt ve belgelerin getirtilmesi, çifte tapuya sebebiyet verilmemesi için tapuda kayıtlı olup olmadığının sorulması, zilyetliğin başlangıç ve sürdürülüş şeklinde hakkında hava fotoğrafları ve topoğrafik haritalardan yararlanılması" gereğine değinilmiştir. Mahkemece bozma ilamına uyularak yapılan yargılama sonunda davanın reddine, hükme esas alınan fen bilirkişi raporunda kırmızı renk ile boyalı 2.846,604 metrekare yüzölçümündeki taşınmazın Hazine adına tapuya tesciline karar verilmiş; hüküm, davacılar A.. D.. ve arkadaşlarının vekili tarafından temyiz edilmiştir.
+Dava, kadastro sırasında tespit harici bırakılan ve hakkında tutanak düzenlenmeyen taşınmaz bölümüne ilişkin olarak açılmışsa da çekişmeli taşınmaz hakkında hüküm gününden sonra kadastro tutanağının düzenlendiği ve davalı olduğundan malik hanesinin Kadastro Mahkemesince belirlenmesi için tutanağın Kadastro Mahkemesine gönderildiği anlaşılmaktadır. 3402 sayılı Kadastro Kanunu'nun 26. maddesi uyarınca, Kadastro Mahkemesinin görevi tutanağın düzenlenmesi ile başlar. Mahkemelerin görevi kamu düzenine ilişkin olup, re'sen gözetilmesi gerekir. Hal böyle olunca; mahkemece dosyanın Kadastro Mahkemesine aktarılması ve ihtilafın Kadastro Mahkemesince çözümlenmesi gerekir. Davacı A.. D.. ve arkadaşları vekilinin temyiz itirazları açıklanan nedenle yerinde görüldüğünden kabulü ile hükmün BOZULMASINA, peşin yatırılan temyiz karar harcının talep halinde temyiz edenlere iadesine,
+18.11.2014 gününde oybirliğiyle karar verildi.
