@@ -1,0 +1,18 @@
+1. Hukuk Dairesi 2014/3293 E. , 2014/17791 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+DAVACILAR : ... V.D.
+DAVA TÜRÜ : TAPU İPTALİ, TESCİL VE TENKİS
+
+Taraflar arasında görülen tapu iptali, tescil ve tenkis davası sonunda, yerel mahkemece davanın, kabulüne ilişkin olarak verilen karar davalı vekili tarafından yasal süre içerisinde duruşma istekli temyiz edilmiş olmakla, duruşma günü olarak saptanan 18.11.2014 Salı günü saat 9.27 de daireye gelmeleri için taraf vekillerine tebligat yapıldığı halde gelmedikleri anlaşıldı, incelemenin dosya üzerinde yapılmasına, süresinde verildiği ve kayıt olunduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra Tetkik Hakimi ...'ın raporu okundu, düşüncesi alındı. Dosya incelendi, gereği görüşülüp düşünüldü:
+
+-KARAR-
+
+Dava, muris muvazaası hukuksal nedenine dayalı tapu iptali ve tescil ile trafik kaydının iptal ve tescili olmazsa tenkis isteğine ilişkindir.
+Mahkemece, tapu ve trafik sicil kayıtlarının iptali ile miras payları oranında davacılar adına tesciline karar verilmiştir.
+1) Dosya içeriği ve toplanan deliller ile çekişme konusu 108 ada 12 parsel sayılı taşınmaz davacıların mirasbırakanı ... adına kayıtlı iken 24.6.2009 tarihli akitle; dava konusu... plakalı traktörün ise yine mirasbırakan adına kayıtlı iken 20.5.2009 tarihli Araç Satış Sözleşmesi ile davalı torunu ...'e satış suretiyle temlik edildiği saptanmış olup, çekişme konusu taşınmazın mirasbırakan tarafından davalıya yapılan temlikinin mirasçılardan mal kaçırma amaçlı ve muvazaalı olduğu belirlenmek ve bu olgu benimsenmek suretiyle davanın kabulüne karar verilmiş olmasında bir isabetsizlik yoktur.Davalının bu yöne ilişkin temyiz itirazları yerinde değildir. Reddi ile hükmün bu yönden ONANMASINA.
+2) Davalının traktörle ilgili temyizine gelince;
+Gerçekten de, 01.04.1974 tarihli, ½ sayılı İçtihadı Birleştirme Kararı, bizzat mirasbırakanın üzerinde tapuda kayıtlı olan taşınmazların mirasbırakan ya da vekili (temsilcisi) tarafından aslında bağış olduğu halde satış biçiminde temlik edilmesi durumunda uygulama olanağı bulur. Olay bu açıdan değerlendirildiğinde, dava konusu ... plakalı traktörle ilgili temlikin anılan İçtihadı Birleştirme Kararı kapsamında mütalaa edilmesine olanak yoktur. Bir başka deyişle muris muvazaası hukuksal nedenine dayalı trafik sicil kaydının iptali ve tescil isteğinde bulunulması mümkün değildir.
+Ancak; Türk Borçlar Kanununun 19. maddesi hükmünde genel muvazaa düzenlenmiş olup, “…..tarafların yanlışlıkla veya gerçek amaçlarını gizlemek için kullandıkları sözcüklere bakılmaksızın, gerçek ve ortak iradelerinin esas alınması gerektiği” öngörmüştür. Sözleşmenin bu biçimde yapıldığı iddiası her türlü delille kanıtlanma olanağına sahiptir. Özellikle, resmi sicillere bağlı tutulan malların muvazaalı devrinde Türk Borçlar Kanunu'nun 19. maddesinin uygulanabileceği ve muvazaa iddiasının araştırılacağı yasal ve yargısal uygulama gereğidir. Nitekim, Yargıtay Hukuk Genel Kurulunun 12.05.2009 günlü ve 1999/4-286 esas, 1999/293 karar sayılı kararında da aynı görüş benimsenmiştir.
+Hâl böyle olunca; mirasbırakanın 20.05.2009 tarihli satış senedi ile davalı ...’ya temlik ettiği traktör bakımından Türk Borçlar Kanununun 19. maddesi kapsamında değerlendirme yapılıp sonucuna göre karar verilmesi gerekirken yanılgılı değerlendirme ile yazılı olduğu üzere hüküm tesisi isabetsizdir.
+Davalının, bu yöne ilişkin temyiz itirazları yerindedir. Kabulü ile hükmün açıklanan nedenlerle (6100 sayılı Yasanın geçici 3.maddesi yollaması ile) 1086 sayılı HUMK'un 428.maddesi gereğince BOZULMASINA, alınan peşin harcın temyiz edene geri verilmesine, 18.11.2014 tarihinde oybirliğiyle karar verildi.
