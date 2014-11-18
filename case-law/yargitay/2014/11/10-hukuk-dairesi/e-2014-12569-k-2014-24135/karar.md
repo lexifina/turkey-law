@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2014/12569 E. , 2014/24135 K.
+
+"İçtihat Metni"
+... adına Av. ... ile ...-... Başkanlığı adına Av. ... ...-... adına Av. ... ... aralarındaki dava hakkında, ... .... İş Mahkemesi tarafından verilen ....04.2014 günlü ve 2011/987-2014/453 sayılı hükmün temyizen incelenmesi davalılar vekilleri tarafından istenilmesi üzerine, dosya incelendi gereği konuşulup düşünüldü.
+Hizmet ve prime esas ücretin tespiti istemli davada; hizmet cetvelinde 01.01.1997-05.....1997 tarihleri arasında .../01 İl-Şube kodu ile yer alan ... sicil numaralı işyeri ile ....09.2001-01.....2001 tarihleri arasında .../01 İl-Şube kodu ile yer alan ... sicil numaralı işyerlerinden davacı adına hizmet bildiriminde bulunulduğu anlaşılmakla; numarası yazılı işyerlerine ait dosyalar ve yazılı dönemlere ilişkin bordroların davalı Kurumdan celbedilerek eklendikten sonra gönderilmek üzere, dosyanın mahalline GERİ ÇEVRİLMESİNE, temyiz itirazlarının bu noksanlıklar giderilip dosya geldikten sonra incelenmesine ....04.2014 gününde oybirliğiyle karar verildi.
