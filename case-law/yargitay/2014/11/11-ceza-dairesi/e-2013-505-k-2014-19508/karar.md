@@ -1,0 +1,10 @@
+11. Ceza Dairesi 2013/505 E. , 2014/19508 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Ceza Mahkemesi
+SUÇ : Resmi belgenin düzenlenmesinde yalan beyan
+HÜKÜM : Mahkumiyet
+
+02.09.2007 tarihli yakalama ve olay tutanağı ile tüm dosya içeriğine göre; sanığın, görevli polis memurlarına ismini... olarak beyan etmesi sonucunda dosya içerisinde bulunan Mersin Devlet Hastanesi tarafından düzenlenen genel adli muayene raporunun... adına tanzim edilmiş olduğunun görülmesi ve sanığın savunmasında bu belge düzenlendikten sonra gerçek kimlik bilgilerini görevli polis memurlarına söylediğini belirtmesi karşısında; 5271 sayılı CMK'nun 217. maddesi uyarınca duruşmadan edindiği kanaate göre değerlendirerek sanığa yüklenen suçun sabit olduğunu kabul eden mahkemenin takdirinde bir isabetsizlik görülmediğinden tebliğnamede yer alan bu yöndeki bozma düşüncesine iştirak olunmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma neticelerine uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre Cumhuriyet savcısının yerinde görülmeyen sair temyiz itirazlarının reddine; ancak:
+Tekerrür uygulamasına esas alınan ve dosya arasında örneği bulunan Mersin 2. Ağır Ceza Mahkemesinin 2006/353 esas, 2007/93 karar sayılı 03.05.2007 kesinleşme tarihli mahkumiyet kararının incelenmesinde, sanığın 15-18 yaş grubu içerisinde iken yüklenen suçu işlediğinin anlaşılması karşısında, 5237 sayılı TCK.nun 58/5. maddesine göre fiili işlediği sırada onsekiz yaşını doldurmamış olan kişilerin işlediği suçlar dolayısıyla tekerrür hükümlerinin uygulanamayacağının gözetilmemesi,
+Yasaya aykırı ise de; yeniden yargılama yapılmasını gerektirmeyen bu hususun 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı Yasanın 322. maddesi gereğince düzeltilmesi mümkün bulunduğundan; hüküm fıkrasından 5237 sayılı Yasanın 58. maddesinin uygulanmasına ilişkin bölümün çıkartılması suretiyle sair yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 18.11.2014 gününde oybirliği ile karar verildi.
