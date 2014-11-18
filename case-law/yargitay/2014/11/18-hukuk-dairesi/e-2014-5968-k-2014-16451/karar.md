@@ -1,0 +1,19 @@
+18. Hukuk Dairesi 2014/5968 E. , 2014/16451 K.
+
+"İçtihat Metni"MAHKEMESİ : Kayseri 3. Asliye Hukuk Mahkemesi
+TARİHİ : 04/02/2014
+NUMARASI : 2013/592-2014/47
+
+Dava dilekçesinde, dava konusu taşınmazın tapu iptali ve davacı adına tescili istenilmiştir. Mahkemece davanın reddine karar verilmiş, hükmün temyiz incelemesinin duruşmalı olarak yapılması davacı vekili tarafından yasal süresi içinde verilen temyiz dilekçesi ile istenilmekle taraflara yapılan tebligat üzerine duruşma için tayin olunan günde temyiz eden davacı vekili Av. S.. A.. geldi. Aleyhine temyiz olunan davalı adına gelen olmadı. Gelen vekilin sözlü açıklamaları dinlendikten sonra dosyadaki bütün kağıtlar okunarak, tetkik hakiminin açıklamaları dinlenip, gereği düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+Dava dilekçesinde, dava konusu taşınmaz hakkında açılan kamulaştırmasız el atma nedeniyle tazminat davasında verilen kararın sahte olduğunu, kısa karar ile gerekçeli karar arasında çelişki olduğunu belirterek önceki kararın sahtecilik nedeniyle yok hükmünde olduğuna ve taşınmazın tapu kaydının iptal edilerek davacı adına tesciline karar verilmesi talep edilmiştir.
+Mahkemece aynı konuda daha önce açılıp kesinleşen dosyalar göz önüne alınarak davanın dinlenebilir olmadığı belirtilerek duruşma açılmadan davanın reddine karar verilmiştir.
+6100 sayılı Hukuk Muhakemeleri Kanunu'nun 317. maddesinde; davalıya tebligat yapılması gerektiği, 320/1. maddesinde ise; “Mahkeme, mümkün olan hallerde tarafları duruşmaya davet etmeden dosya üzerinden karar verir.” hükmü öngörülmüştür. Mahkemece, bu madde hükmü gözetilerek, dosya üzerinden karar verilmişse de, varılan sonucun maddenin yanlış yorumlanmasından kaynaklandığı anlaşılmıştır.
+Öncelikle belirtmek gerekir ki; anılan maddeye göre, duruşma yapmadan karar verilebilmesi için, hukuken bunun mümkün olması gerekir. Başka bir anlatımla, ancak hukukun cevaz verdiği hallerde duruşma açmadan dosya üzerinden karar verilebilir (Örneğin ihtiyati tedbir ve ihtiyati haciz kararları gibi) veya kanunun duruşma açılmadan dosya üzerinden karar verilmesinde hakime takdir hakkı tanındığı hallerde dosya üzerinden karar verilebilir (Örneğin İİK.nun 17-18. maddelerinde öngörülen şikayet davası gibi). Kanunun açıkça duruşma açılarak yargılama yapılmasını emrettiği hallerde dosya üzerinden karar verilemez.
+Bilindiği üzere HMK.nun hukuki dinlenme hakkı başlıklı 27. maddesi uyarınca davanın tarafları, kendi hakları ile bağlantılı olarak hukuki dinlenilme hakkına sahip olup, bu hak yargılama ile ilgili bilgi sahibi olunmasını da içerir.
+Hukuki dinlenme hakkının gereği olarak, taraflar duruşmaya çağrılmadan hüküm verilememesi, Anayasanın 36. maddesi ile düzenlenen iddia ve savunma hakkının kullanılmasına olanak tanınması ilkesinin doğal bir sonucudur. Aynı zamanda Avrupa İnsan Hakları Sözleşmesinin 6. maddesinde düzenlenen adil yargılama hakkının da en önemli unsurudur.
+Gerçekten savunma hakkını güvence altına alan T.C.Anayasası’nın 36. maddesi ile 6100 sayılı HMK.nun 27. maddesinde açıkça belirtildiği üzere, mahkemece davalı taraf, dinlenmek ve savunması alınmak üzere kanuni şekillere uygun olarak davet edilmedikçe hüküm verilmesi mümkün bulunmamaktadır.
+Bu nedenlerle, duruşma açılmak suretiyle inceleme yapılması gerekirken, dosya üzerinden inceleme yapılarak yazılı şekilde karar verilmesi doğru görülmemiştir.
+Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile şimdilik diğer yönleri incelenmeksizin hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA, Yargıtay duruşmasında vekille temsil edilen davacı yararına takdir edilen 1.100,00 TL vekalet ücretinin davalıdan alınarak davacı tarafa verilmesine, temyiz peşin harcının istek halinde temyiz edene iadesine, 18.11.2014 gününde oybirliğiyle karar verildi.
