@@ -1,0 +1,7 @@
+(Kapatılan) 6. Hukuk Dairesi 2014/4126 E. , 2014/12609 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+DAVA TÜRÜ : Çek iptali, istirdat, maddi ve manevi tazminat, itirazın iptali
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı çek iptali, istirdat, maddi ve manevi tazminat, itirazın iptali davasına dair kararın temyiz incelemesi duruşmalı olarak davalı-birleşen dosyaların davacısı ve davacı-karşı davalı tarafından süresi içinde istenilmekle gün tayin edilerek taraflara gönderilen davetiyelerin tebliğ edilmesi üzerine belli günde davalı ... vekili Av. ... ve davalı-karşı davacı .... Gay. Yat. San. Tic. A.Ş vekili Av. Sümeyye Akburak geldiler. Davacı-karşı davalı taraftan gelen olmadı. Hazır bulunanların sözlü beyanları dinlendikten sonra dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Dosya kapsamına, toplanan delillere, mevcut deliller mahkemece takdir edilerek karar verilmiş olmasına ve takdirde de bir isabetsizlik bulunmamasına göre yerinde görülmeyen temyiz itirazlarının reddi ile usul ve kanuna uygun olan hükmün ONANMASINA,Yargıtay duruşması için kendisini vekille temsil ettiren davalı ... ve davalı-karşı davacı ... Gay. Yat. San. Tic. A.Ş yararına takdir olunan 1.100'er TL vekalet ücretinin davacıdan alınarak davalı ... ve davalı ... Gay. Yat. San. Tic. A.Ş'ye verilmesine ve aşağıda yazılı temyiz giderinin temyiz eden davalı-k.davacı ve davacı-k.davalıdan alınmasına 18.11.2014 tarihinde oybirliğiyle karar verildi.
