@@ -1,0 +1,10 @@
+22. Hukuk Dairesi 2014/30783 E. , 2014/32525 K.
+
+"İçtihat Metni"ESAS NO : 2014/30783
+KARAR NO : 2014/32525
+
+Davacı avukatınca kararın maddi hataya dayandığı gerekçesiyle ortadan kaldırılması istenilmiş olmakla dosya incelendi, gereği konuşulup düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+Dosya içeriğine göre, Dairemizce temyiz incelemesi sonucunda verilen kararda maddi hata saptanamadığı gibi, maddi hataya dayandığı ileri sürülen hususun hukuki takdire ilişkin olduğu ve 5521 sayılı İş Mahkemeleri Kanunu’nun 8. maddesi gereğince İş Mahkemelerinin kararları ile ilgili Yargıtay kararlarına karşı karar düzeltme istenemeyeceği de dikkate alınarak davacı vekilinin dilekçesinin REDDİNE, 19.11.2014 gününde oybirliği ile karar verildi.
