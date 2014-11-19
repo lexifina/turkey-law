@@ -1,0 +1,12 @@
+15. Ceza Dairesi 2013/28824 E. , 2014/19197 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Dikili ağaç, fidan veya bağ çubuğuna zarar verme
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+Mala zarar verme suçu başkasının mülkiyetinde bulunan taşınır veya taşınmaz malın kısmen veya tamamen yıkılması, tahrip edilmesi, yok edilmesi, bozulması kullanılamaz hâle getirilmesi veya kirletilmesiyle oluşur. Bu bakımdan, söz konusu suç, seçimlik hareketli bir suçtur. Yıkma, yalnızca taşınmazlar için söz konusudur. Taşınmazın önceki kullanış biçimine uygun olarak bir daha kullanılamaz duruma getirilmesini ifade eder. Yok etme, suça konu şeyin maddî varlığını ortadan kaldırmaktır. Bozma, suça konu şeyin, amacına uygun olarak kullanılması olanağını ortadan kaldırmaktır. Kirletme, başkasının binasının duvarına yazı yazmak, resim yapmak, afiş ve ilân yapıştırmak şeklinde gerçekleştirilmektedir.
+Somut olayda; sanığın, iş makinasıyla evinde hafriyat işi yaptırırken bitişikte bulunan ağabeyi ...'e ait evin bahçesinde bulunan erik ağacını kökünden söktürdüğü, böylelikle üzerine atılı mala zarar verme suçunu işlediğine yönelik kabulde bir isabetsizlik görülmemiştir.
+1- Sanıkla katılanın kardeş olup ayrı konutta oturdukları dikkate alınarak, 5237 sayılı TCK'nın 167/2 maddesi gereğince, sanığın cezasından indirim yapılması gerektiği gözetilmeden yazılı şekilde hüküm kurmak suretiyle fazla ceza tayini,
+2- Kısa süreli hapis cezası ertelenen sanık hakkında 5237 sayılı TCK'nın 53/4. maddesi hükmüne aykırı olarak aynı maddenin 1., 2. ve 3. fıkralarının uygulanması,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz itirazları bu nedenlerle yerinde görülmüş olduğundan, hükmün 5320 sayılı Kanun'un 8. maddesi uyarınca uygulanması gereken CMUK'nın 321.maddesi gereğince BOZULMASINA; fakat, bu aykırılıkların yeniden duruşma yapılmaksızın aynı Kanun'un 322.maddesi uyarınca düzeltilmesi mümkün bulunduğundan; mahkeme tarafından TCK'nın 62. maddesinin uygulamasından sonra gelmek üzere, hüküm fıkrasına, “sanığın cezasından 5237 sayılı TCK'nın 167/2. maddesi gereğince 1/2 oranında indirim yapmak suretiyle 5 ay hapis cezasıyla cezalandırılmasına” ibaresinin eklenmesi; hüküm fıkralarından 5237 sayılı TCK'nın 53. maddesinin uygulanmasına ilişkin bölümün tamamen çıkartılmak suretiyle sair yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 19.11.2014 tarihinde oybirliğiyle karar verildi.
