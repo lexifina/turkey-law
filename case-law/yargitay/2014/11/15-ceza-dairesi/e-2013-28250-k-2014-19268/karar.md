@@ -1,0 +1,12 @@
+15. Ceza Dairesi 2013/28250 E. , 2014/19268 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Kamu malına zarar verme
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+Mala zarar verme suçu başkasının mülkiyetinde bulunan taşınır veya taşınmaz malın kısmen veya tamamen yıkılması, tahrip edilmesi, yok edilmesi, bozulması kullanılamaz hâle getirilmesi veya kirletilmesiyle oluşur. Bu bakımdan, söz konusu suç, seçimlik hareketli bir suçtur. Yıkma, yalnızca taşınmazlar için söz konusudur. Taşınmazın önceki kullanış biçimine uygun olarak bir daha kullanılamaz duruma getirilmesini ifade eder. Yok etme, suça konu şeyin maddî varlığını ortadan kaldırmaktır. Bozma, suça konu şeyin, amacına uygun olarak kullanılması olanağını ortadan kaldırmaktır. Kirletme, başkasının binasının duvarına yazı yazmak, resim yapmak, afiş ve ilân yapıştırmak şeklinde gerçekleştirilmektedir.
+Sanığın, alkollü bir şekilde Trabzon İl Emniyet Müdürlüğü binasının yanından geçtiği sırada binanın girişinde bulunan nöbetçi kulübesinin camına yumruk vurarak kırdığının iddia edildiği olayda, görgü tespit tutanağı, sanık ve tanık beyanları ile tüm dosya kapsamına göre eylemin kamu malına zarar verme suçunu oluşturduğuna yönelik mahkemenin kabulünde bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın yerinde görülmeyen temyiz itirazlarının reddine, ancak;
+5275 sayılı Kanunun 108. maddesi gereğince mükerrirlere ilişkin infazın yalnızca hapis cezalarında uygulanabileceği gözetilmeksizin sanık hakkında adli para cezasına hükmedilmesine rağmen cezanın mükerrirlere özgü infaz rejimine göre çektirilmesine karar verilmesi,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, ancak yeniden duruşma yapılmasını gerektirmeyen bu hususun aynı kanunun 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, hüküm fıkrasından "sanık hakkında, 5237 sayılı TCK'nın 58/6. maddesi uyarınca mükerrirlere özgü infaz rejiminin ve cezasının infazından sonra denetimli serbestlik tedbirinin uygulanmasına" ilişkin bölümün çıkarılması suretiyle, hükmün DÜZELTİLEREK ONANMASINA, 19/11/2014 tarihinde oybirliğiyle karar verildi.
