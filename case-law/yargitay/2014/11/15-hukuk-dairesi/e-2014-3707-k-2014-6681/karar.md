@@ -1,0 +1,5 @@
+15. Hukuk Dairesi 2014/3707 E. , 2014/6681 K.
+
+"İçtihat Metni"Davacı ... ile davalılar 1-... Orman Ürn. Nak. Gıda İnş. Taah. San. ve Tic. Ltd. Şti. 2-... arasındaki davadan dolayı ... 7. Asliye Ticaret Mahkemesince verilen 27.12.2012 gün ve 2009/563-2012/502 sayılı hükmü onayan Dairemizin 11.03.2014 gün ve 2013/2655-2014/1702 sayılı ilamı aleyhinde davalı ... Orman Ürn. Nak. Gıda İnş. Taah. San. ve Tic. Ltd. Şti. vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilâmında benimsenen gerektirici sebeplere göre HUMK’nın 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteğinin REDDİNE ve HUMK’nın 442. maddesi hükmünce 226,00 TL para cezasının karar düzeltme isteyen davalı ... Orman Ürn. Nak. Gıda İnş. Taah. San. ve Tic. Ltd. Şti.'ye yükletilmesine, 19.11.2014 gününde oybirliğiyle karar verildi.
