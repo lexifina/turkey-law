@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2014/11858 E. , 2014/19604 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Mühür bozma
+HÜKÜM : Mahkumiyet
+
+Başbakanlık Özelleştirme İdaresi Başkanlığının Dairemize gönderilen 12.11.2013 tarih ve 29415146-2525 sayılı cevabi yazısından, katılan ... Elektrik Dağıtım A.Ş'nin özelleştirmesinin suç tarihinden sonra 30.10.2009'da yapıldığı anlaşıldığından tebliğnamedeki bozma düşüncesine iştirak edilmemiştir.
+Toplanan deliller karar yerinde incelenip, sanığın suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde vasfı tayin, cezayı artırıcı ve azaltıcı bir sebebin bulunmadığı takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş ve incelenen dosyaya göre verilen hükümde bir isabetsizlik görülmemiş olduğundan sanığın yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA, 19.11.2014 gününde oybirliğiyle karar verildi.
