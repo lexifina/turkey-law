@@ -1,0 +1,9 @@
+11. Hukuk Dairesi 2014/11174 E. , 2014/18003 K.
+
+"İçtihat Metni"MAHKEMESİ : KARACABEY 1. ASLİYE HUKUK MAHKEMESİ
+TARİHİ : 28/03/2013
+NUMARASI : 2010/854-2013/120
+
+Dava, genel kurul kararının iptali istemi niteliğindedir. Mahkemece yukarda tarih ve numarası verilen karar ile davanın kabulüne karar verilmiş, kararın davalı vekili tarafından temyiz edilmesi üzerine Dairemizin 04.03.2014 tarih ve 14731-4069 sayılı kararı ile yerel mahkeme kararının onanmasına karar verilmiş, sözü geçen ilam aleyhine davalı vekili tarafından süresinde karar düzeltme isteminde bulunulmuş ise de, bu aşamada davacı vekili Av. Ö. G..'in tarihsiz dilekçesiyle davadan feragat ettiğini bildirdiği gözlenmiş olmakla, dosya re’sen ele alındı, gereği görüşülüp düşünüldü.
+Uyuşmazlık, tarafların üzerinde serbestçe tasarruf edebilecekleri nitelikte olup davadan feragat hüküm kesinleşinceye değin yapılabilir ve karşı tarafın kabulüne bağlı olmadığı gibi yapıldığı anda kesin hükmün sonuçlarını doğurur. Davacı vekilinin davadan feragate ilişkin beyanının, vekaletnamesinde HMK’nın 74. maddesine uygun şekilde bu konuda özel bir yetkisi bulunduğu da gözetildiğinde, HMK’nın 307 vd. maddeleri uyarınca sonuç doğurucu nitelikte olduğu anlaşılmış, Yargıtay İBK’nın 11.04.1940 gün ve 70 sayılı ve HGK’nın 21.11.1981 gün ve 1981/2-551 sayılı kararları uyarınca, davadan feragate ilişkin bir hüküm verilmesini teminen yerel mahkeme kararının bozulmasına, bozma sebep ve biçimine göre davalı vekilinin karar düzeltme isteminin bu aşamada incelenmesine yer olmadığına karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle yerel mahkeme kararının BOZULMASINA, davalı vekilinin karar düzeltme isteminin bu aşamada incelenmesine yer olmadığına, ödediği karar düzeltme harcının isteği halinde karar düzeltme isteyen davalıya iadesine, 19.11.2014 tarihinde oybirliğiyle karar verildi.
