@@ -1,0 +1,11 @@
+4. Hukuk Dairesi 2014/762 E. , 2014/15555 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... tarafından, davalı ... aleyhine 27/09/2011 gününde verilen dilekçe ile haksız eylem nedeniyle maddi ve manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın reddine dair verilen .../07/2013 günlü kararın Yargıtay’ca incelenmesi davacı tarafından istenilmekle dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Tebligat Kanunu'nun .... maddesine .../01/2011 tarihinde yürürlüğe giren 6099 sayılı yasa ile eklenen .... fıkraya göre; bilinen en son adresin tebligata elverişli olmadığının anlaşılması veya tebligat yapılamaması hâlinde, muhatabın adres kayıt sisteminde bulunan yerleşim yeri adresi, bilinen en son adresi olarak kabul edilir ve tebligat buraya yapılır. Yine Tebligat Kanunu'nun aynı yasa ile değişik 35/.... maddesine göre; adresini değiştiren kimse yenisini bildirmediği "ve" adres kayıt sisteminde yerleşim yeri adresi de tespit edilemediği takdirde bu maddeye göre tebligat yapılır.
+Dava dosyasında bulunan bilgi ve belgelerin incelenmesinde, davalıya gerekçeli kararın tebliğ edildiği ve mernis adresi olarak kayıtlı ''... ..... Sok. No: ...-... İç kapı No:... .../...'' adresinde, davalının ekonomik ve sosyal durum araştırmasına ilişkin yapılan araştırmada adreste boş inşaat ile karşılaşıldığının tespit edildiği, gerekçeli kararın ise bu adreste Tebligat Kanunu'nun .... maddesi hükümlerine göre tebliğ edildiği anlaşılmaktadır.
+Ayrıca, UYAP'ta yapılan sorgulamada davalının başka bir adresinin de mernis adresi olarak kayıtlı olduğu anlaşılmaktadır.
+Davalı adına gerekçeli karar tebliğinin, yapıldığı adresinin mernis adresi olduğundan bahisle Tebligat Kanunu'nun .... maddesi hükümlerine göre yapıldığı fakat yukarıda da açıklandığı üzere bu adresin boş inşaat olarak tespit ediliği anlaşıldığından davalı adına yapılan gerekçeli karar tebliği usulüne uygun değildir.
+Bu nedenle, davalının tebliğe esas adres kayıt sistemindeki adresi yeniden araştırılarak, gerekçeli kararın ve davacı yanın temyiz başvuru dilekçesinin bu adrese usulünce tebliğinin ve temyiz süresi beklendikten sonra gönderilmesinin sağlanması için dosyanın mahal mahkemesine GERİ ÇEVRİLMESİNE .../.../2014 gününde oybirliğiyle karar verildi.
