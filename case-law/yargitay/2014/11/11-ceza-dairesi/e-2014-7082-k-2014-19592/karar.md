@@ -1,0 +1,10 @@
+11. Ceza Dairesi 2014/7082 E. , 2014/19592 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Mühür bozma
+HÜKÜM : Mahkumiyet
+
+Sanık hakkında “mühür bozma ve elektrik enerjisi hakkında hırsızlık” suçlarından 06.04.2011 günlü “mahkumiyet ve beraat” hükümleri verildiği, Yargıtay Cumhuriyet Başsavcılığı tarafından elektrik enerjisi hakkında hırsızlık suçu yönünden 6352 sayılı Yasa gereğince değerlendirme yapılması için dosyanın mahalline iadesi sonrasında, mahkemece mühür bozma suçu nedeniyle yeniden verilen 29.01.2013 günlü mahkumiyet hükmünün yok hükmünde bulunduğu belirlenmekle, sanığın mühür bozma suçundan verilen 06.04.2011 günlü hükme yönelik temyiz istemine hasren yapılan incelemede gereği görüşüldü;
+Özelleştirme İdaresi Başkanlığının 12.11.2013 tarih ve 2525 sayılı Dairemize hitaben gönderilen cevabi yazısında belirtildiği üzere ... Elektrik Dağıtım A.Ş.’nin 30.09.2013 tarihinde hisselerinin özel şirkete devredildiği, mühürlemenin yapıldığı 23.03.2010 tarihinde ilgili kurumun özelleşmediği anlaşılmakla tebliğnamedeki bu yönden bozma isteyen görüşe iştirak olunmamıştır.
+Tekerrüre esas sabıkası bulunan sanık hakkında TCK'nun 58/3. maddesindeki tekerrür halinde, sonraki suça ilişkin kanun maddesinde "seçimlik olarak hapis cezası ile adli para cezası öngörülmüşse, hapis cezasına hükmolunur" ifadesi karşısında sanığa hapis cezası verilip anılan Yasanın 58/6-7. maddesi uyarınca cezanın mükerrirlere özgü infaz rejimine göre çektirilmesine ve infazından sonra hakkında denetimli serbestlik tedbirinin uygulanmasına karar verilmesi gerektiğinin gözetilmemesi aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+Toplanan deliller karar yerinde incelenip, sanığın suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde vasfı tayin, cezayı azaltıcı sebebin nitelik ve derecesi takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş ve incelenen dosyaya göre verilen hükümde, eleştiri dışında, bir isabetsizlik görülmemiş olduğundan sanığın yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA, 19.11.2014 gününde oybirliği ile karar verildi.
