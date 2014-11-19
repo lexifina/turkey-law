@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2014/3391 E. , 2014/23224 K.
+
+"İçtihat Metni"Mahkemesi :Sulh Ceza Mahkemesi
+Suç :Trafik güvenliğini tehlikeye sokma
+Hüküm :TCK'nın 179/3-2, 62, 50/1-3, 52/2-4. maddeleri gereğince mahkûmiyet
+
+Trafik güvenliğini tehlikeye sokma suçundan sanığın mahkûmiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Kasıtlı suçlar açısından temel cezanın belirlenmesinde TCK’nın 61/1. maddesinde yer alan ölçütlerden olan failin kastı, suçun işleniş biçimi ile meydana gelen tehlikenin ağırlığı nazara alınmak suretiyle TCK’nın 3/1. maddesi uyarınca işlenen fiilin ağırlığıyla orantılı olacak şekilde maddede öngörülen alt ve üst sınırlar arasında hakkaniyete uygun bir cezaya hükmolunması gerekirken, sanığın 240 promil alkollü olarak araç kullanmak suretiyle tehlikeye neden olduğu teknik verilere dayalı olarak mahkemece de kabul edildiği somut olayda; kastın yoğunluğu, alkol derecesi ve tehlikenin ağırlığı gözetilerek, alt sınır aşılarak hak ve nasafete uygun bir ceza yerine alt sınırdan ceza tayini, aleyhe temyiz olmadığından bozma konusu yapılmamış; gerekçeli karar başlığında, CMK’nın 232/2-c maddesi uyarınca suçun işlendiği zaman diliminin gösterilmemesi; mahallinde tamamlanabilir yazım eksikliği olarak kabul edilmiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın sair temyiz itirazlarının reddine, ancak;
+Sanık hakkında tayin olunan adli para cezasının taksitlendirilmesinde taksit aralığının gösterilmemesi suretiyle TCK'nın 52/4. maddesine aykırı hareket edilmesi,
+Kanuna aykırı olup, hükmün bu nedenle 5320 sayılı Kanun'un 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA; ancak, yeniden yargılamayı gerektirmeyen bu hususta, aynı Kanun'un 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden; hüküm fıkrasının 8. paragrafında yer alan “5 eşit” ibaresinin "birer aylık aralar ile 5 eşit aylık” ibarelerinin eklenmesi suretiyle, eleştirilen husus dışında sair yönleri usul ve kanuna uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 19.11.2014 tarihinde oybirliğiyle karar verildi.
