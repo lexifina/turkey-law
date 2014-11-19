@@ -1,0 +1,8 @@
+12. Ceza Dairesi 2013/26607 E. , 2014/23246 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : 2863 sayılı Kanuna aykırılık
+Hüküm : Beraat
+
+2863 sayılı Kanuna aykırılık suçundan sanığın beraatine ilişkin hüküm, katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Yapılan yargılama sonunda, İzmir 1 Numaralı Kültür ve Tabiat Varlıklarını Koruma Bölge Kurulu'nun 09/09/1993 gün 4685 sayılı kararı ile kentsel ve arkeolojik sit alanı olarak tescil edilen sınırlar dahilinde bulunup, İzmir 2 Numaralı Kültür ve Tabiat Varlıklarını Koruma Bölge Kurulu'nun 13/01/2010 gün 5410 sayılı kararı ile korunması gerekli kültür varlığı olarak tescil edilen İzmir ili, Foça ilçesi, mahallesi, .... mevki, 81 ada 23 parsel sayılı taşınmaz üzerinde bulunan yapının, suç tarihinde sökülüp, zeminine beton atıldığından bahisle açılan kamu davası ile ilgili olarak, dosya kapsamında mevcut inşaat mühendisi, tarafsız arkeolog ve fen bilirkişiler tarafından ortak olarak düzenlenen rapordan anlaşılacağı üzere, bahse konu uygulamaların, taşınmaza ilişkin İzmir 2 Numaralı Kültür ve Tabiat Varlıklarını Koruma Bölge Kurulu'nun 21/12/2010 gün 6391 sayılı kararı ile onaylanan proje ve eklerine uygun olduğunun anlaşılması karşısında, atılı suçun yasal unsurlarının oluşmayıp, kanunda suç olarak tanımlanmamış olduğu, gerekçeleri gösterilerek mahkemece kabul ve takdir kılınmış olduğundan, katılan vekilinin, eksik incelemeye ve sanığın mahkumiyetine karar verilmesi gerektiğine ilişkin temyiz itirazlarının reddiyle, beraata ilişkin hükmün isteme uygun olarak ONANMASINA, 19/11/2014 tarihinde oybirliğiyle karar verildi.
