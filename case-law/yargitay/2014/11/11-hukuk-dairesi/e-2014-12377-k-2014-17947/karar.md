@@ -1,0 +1,11 @@
+11. Hukuk Dairesi 2014/12377 E. , 2014/17947 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen davada ... Asliye Hukuk Mahkemesi’nce bozmaya uyularak verilen 06/03/2014 tarih ve 2014/26-2014/59 sayılı kararın Yargıtayca incelenmesi davalı ... vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, davalı nezdinde bitkisel ürün sigorta poliçesi kapsamında sigortalı bulunan meyve bahçesinde 13.04.2010 tarihinde meydana gelen don olayı sebebiyle zarar meydana geldiğini, belirterek şimdilik 8.000,00 TL hasar bedelinin hasar tarihinden itibaren işleyecek yasal faiziyle birlikte davalıdan tahsiline karar verilmesini dava ve talep etmiştir.
+Davalı vekili, hasarın çiçeklenme döneminde meydana gelmesi sebebiyle teminat kapsamı dışında bulunduğunu belirterek davanın reddini istemiştir.
+Mahkemece Dairemiz bozma ilamına uyularak; davalılardan .. yönünden hasarın teminat kapsamında kaldığı, tazminatın hasat tarihinden önce ödenmeyeceği, son hasat tarihine 30 gün eklenmek suretiyle temerrüt tarihinin belirlendiği, davalı ...Ş. yönünden davadan feragat edildiği, gerekçesiyle, davanın kısmen kabulü ile 17.968.00 TLnin davalı ...'den tahsiline, kabul edilen değerin 8.000,00TLlik kısmına 16.09.2010 tarihinden itibaren, bakiye 9.968,00TLlik kısmına ise ıslah tarihi olan 8/3/2012 tarihinden itibaren ticari faiz uygulanmasına, davalı ...... yönünden davanın feragat nedeniyle reddine karar verilmiştir.
+Kararı, davalı ... vekili temyiz etmiştir.
+Dosyadaki yazılara, mahkemece uyulan bozma kararı gereğince hüküm verilmiş olmasına ve delillerin takdirinde bir isabetsizlik bulunmamasına göre, davalı ... vekilinin bütün temyiz itirazları yerinde değildir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davalı ... vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı bakiye 1.002,00 TL temyiz ilam harcının temyiz eden davalı TARSİM'den alınmasına, 19.11.2014 tarihinde oybirliğiyle karar verildi.
