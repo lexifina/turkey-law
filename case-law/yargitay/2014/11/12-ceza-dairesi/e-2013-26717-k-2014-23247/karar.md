@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2013/26717 E. , 2014/23247 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : 2863 sayılı Kanuna aykırılık
+Hüküm : CMK'nın 223/2-c maddesi gereğince beraat
+
+2863 sayılı Kanuna aykırılık suçundan sanığın beraatine ilişkin hüküm, katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Taşınmaz Kültür ve Tabiat Varlıklarını Koruma Kurulu'nun 03/07/1987 gün, 3492 sayılı kararı ile kentsel ve III. derece arkeolojik sit olarak tescil edilen sınırlar dahilinde yer alıp, aynı Kurul'un 07/03/1986 gün, 2031 sayılı kararı ile korunması gerekli kültür varlığı olarak tescilli Bodrum ilçesi, .... mahallesi, ... pafta, ... ada ... parselde bulunan yapının basit onarım kapsamı dışına çıkılarak, orta kısmındaki iki mekan arasındaki ahşap yüklüğün kaldırıldığı, balkon korkuluğu şeklinde yeni bir yer oluşturulduğu, dış kapıdan girince soldaki merdivenin kaldırılarak, yapının batı duvarına bitişik merdiven inşa edildiği, pencerelerin iç kısımlarındaki kepenklerin kaldırıldığı, ayrıca tescilli yapının kuzey kısmına tek katlı bir eklenti mekan inşa edildiğinden bahisle açılan kamu davası ile ilgili olarak, suça konu uygulamaların büyük kısmının sonradan kaldırılıp, taşınmazın son halinin Muğla Kültür ve Tabiat Varlıklarını Koruma Kurulu'nun 29/01/2011 gün 6891 sayılı kararı ile onaylanan projesine uygun olduğu ve dosya kapsamı itibariyle yapılan uygulamalar nedeniyle, tescilli kültür varlığına geri dönüşümü mümkün olmayacak derece zarar verilmediği anlaşılmakla;
+Yapılan yargılama sonunda, yüklenen suç açısından, sanığın kastının bulunmadığı, gerekçeleri gösterilerek mahkemece kabul ve takdir kılınmış olduğundan, katılan vekilinin, eksik incelemeye ve sanığın mahkumiyetine karar verilmesi gerektiğine ilişkin temyiz itirazlarının reddiyle, beraata ilişkin hükmün isteme uygun olarak ONANMASINA, 19/11/2014 tarihinde oybirliğiyle karar verildi.
