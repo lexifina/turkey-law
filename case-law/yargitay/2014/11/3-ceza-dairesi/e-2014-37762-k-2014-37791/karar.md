@@ -1,0 +1,11 @@
+3. Ceza Dairesi 2014/37762 E. , 2014/37791 K.
+
+"İçtihat Metni"Mahalli mahkemece verilen hüküm temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü;
+Yargıtay Cumhuriyet Başsavcılığının 8 - 2014/296490 sayı ve 10/09/2014 tarihli eksiklik düzeltme konulu talebi ile ilgili olarak; "6136 sayılı yasaya aykırlık suçundan sanık ... hakkındaki ... Asliye Ceza Mahkemesinin 2007/590 esas (Bozma üzerine 2013/98) ve 2008/179 karar sayılı dava dosyası ekte gönderilmiştir. Sanık hakkında 6136 sayılı yasaya aykırlık suçundan mahalli mahkemesince 25.04.2008 tarihli mahkumiyet hükmü kurulduğu, temyiz üzerine Başsavcılığımızca bu suça ilişkin tebliğnamede görüş belirtildiği halde, Yüksek Dairece 05/12/2012 tarihli kararında 6136 sayılı yasaya aykırlık suçundan bir karar verilmediği anlaşıldığından bu hususta karar verilmek üzere dosya ilişikte gönderilmiştir." denilerek belirtilen eksikliğin düzeltilmesi talebinde bulunulduğu anlaşılmakla;
+Gereği Görüşülüp Düşünüldü;
+Dairemizin 05/12/2012 gün 2010/3778 Esas - 2012/41697 Karar sayılı ilamında 3.fıkra eklenerek;
+Sanık hakkında 6136 sayılı Yasaya aykırılık suçundan verilen mahkumiyet hükmünün incelenmesinde;
+Yerinde görülmeyen diğer itirazların reddine, ancak;
+Sanık hakkındaki hapis cezaları ertelenmiştir. Adli sicil kaydına göre sabıkasız olduğu anlaşılan sanık hakkında mahkemece 6136 sayılı Yasaya aykırılık suçundan dolayı oluşan zarar kavramı yönünden herhangi bir değerlendirme de yapılmamıştır. Suça konu silahın müsaderesine karar verildiği, zarar yönünden yaralama olayının mağdurlarının bu suçla bir ilgilerinin bulunmadığı açıktır. Sanık hakkında 5271 sayılı CMK'nin 231/6 maddesinin uygulanıp uygulanmayacağının gerekçeli bir şekilde irdelenerek öncelikle bu hususta bir karar verilmesi gerekirken, somut bir gerekçe de gösterilmeden "koşulları oluşmadığından" denilmek suretiyle hükmün açıklanmasının geri bırakılmasına yer olmadığına karar verilmesi,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten 5320 sayılı Yasanın 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK'un 321. maddesi uyarınca istem gibi BOZULMASINA," şeklinde DÜZELTİLMESİNE, dosyanın Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 19.11.2014 gününde oybirliğiyle karar verildi.
