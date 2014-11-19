@@ -1,0 +1,19 @@
+10. Hukuk Dairesi 2014/18968 E. , 2014/24276 K.
+
+"İçtihat Metni"Mahkemesi :Bursa 5. İş Mahkemesi
+Tarihi :09.05.2013
+No :2009/1127-2013/264
+
+Dava, rucüan tazminat istemine ilişkindir.
+Mahkemece, ilamında belirtildiği şekilde davanın kısmen kabulüne karar verilmiştir.
+Hükmün, davacı Kurum vekili tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi .. tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+5510 sayılı Yasanın 01.10.2008 tarihinde yürürlüğe giren 21. maddesindeki, “iş kazası ve meslek hastalığı, işverenin kastı veya sigortalıların sağlığını koruma ve iş güvenliği mevzuatına aykırı bir hareketi sonucu meydana gelmişse, Kurumca sigortalıya veya hak sahiplerine bu Kanun gereğince yapılan veya ileride yapılması gereken ödemeler ile bağlanan gelirin başladığı tarihteki ilk peşin sermaye değeri toplamı, sigortalı veya hak sahiplerinin işverenden isteyebilecekleri tutarlarla sınırlı olmak üzere, Kurumca işverene ödettirilir.” düzenlemesi getirilmiş ise de, söz konusu düzenlemenin anılan kanunda, yürürlüğü öncesinde gerçekleşen olaylardan kaynaklanan rücuan tazminat davalarında uygulanmasına olanak veren bir düzenleme bulunmadığı ve genel olarak Kanunların geriye yürümemesi (geçmişe etkili olmaması) kuralı gereğince, davanın yasal dayanağı 506 sayılı Kanunun 26. maddesidir.
+Dosyada alınan kusur raporlarında, davalı işverenin %70 kusurlu bulunduğu belirtilmiştir. Mahkemece, bu oran esas alınarak hüküm kurulmuştur. Hükme esas bilirkişi raporunda kusur verilmeyen gerçek kişiler aleyhine ise ceza davasının açıldığı anlaşılmaktadır.
+6098 sayılı Türk Borçlar Kanunu 74. (818 sayılı Borçlar Kanunu 53.) maddesi hükmü gereğince, hukuk hakimi kesinleşen ceza mahkemesi kararındaki maddi olgu ile bağlıdır. Ceza mahkemesi kendine has usuli olanakları nedeniyle hükme esas aldığı maddi olayların varlığını saptamada daha geniş yetkilere sahiptir. Bu nedenle, hukuk hakiminin, ceza hakiminin fiilin hukuka aykırılığını ve illiyet bağı saptayan
+maddi vakıa konusundaki kabulü ve ceza mahkemesinin kabul ettiği olayın gerçekleşme şekli diğer bir deyişle maddi vakıanın kabulü konusunda kesinleşmiş olan bir mahkumiyet veya maddi vakıa tespiti yapan beraat hükmüyle bağlı olacağı hem ilmi (Prof Dr. Kemal Gözler, “Res Judicata’nın Türkçesi Üzerine”, Ankara Üniversitesi Hukuk Fakültesi Dergisi, Cilt 56, Sayı 2, 2007, s.45-61 ) hem de kökleşmiş kazai içtihatlarla benimsenmiş bulunmaktadır.
+Diğer taraftan, ceza davasında kusurlu bulunarak mahkum olanlara, zararlandırıcı sigorta olayının meydana gelmesinde az da olsa bir miktar kusur verilmesi zorunludur.
+Bu nedenle, ceza dosyası da celbedilerek, kusur tespitine yönelik tüm bu olgular da irdelenerek, olay tarihinde yürürlükte bulunan 506 sayılı Yasanın 26. maddesine de uygun, soyut ifadelere dayanmayan, iş güvenliği mevzuatına göre hangi önlemlerin alınması gerekeceği, bu önlemlerin işverence alınıp alınmadığı ve alınmış önlemlere sigortalı işçinin uyup uymadığı ve dayanağı mevzuat hükümleri ayrıntılarıyla irdelenerek, iş kazasının olduğu meslek kolu ile iş ve işçi güvenliği konusunda uzman bilirkişi kurulundan alınacak kusur raporu ile sonuca gidilerek karar verilmesi gerekirken, yazılı şekilde yanlış değerlendirme ile hüküm kurulması isabetsizdir.
+Mahkemece, açıklanan maddi ve hukuki ilkeler gözetilerek, bir karar verilmesi gerekirken, eksik araştırma ve inceleme ile yazılı şekilde karar verilmiş olması, usul ve yasaya aykırı olup, bozma nedenidir.
+Kuşkusuz, davalı T.. A.. vekilinin hükmü temyiz etmemesi sebebiyle davacı Kurum lehine oluşabilecek usuli kazanılmış hak durumu korunmalıdır.
+O hâlde, davacı Kurum vekilinin bu yönleri amaçlayan temyiz itirazları kabul edilerek hüküm bozulmalıdır.
+SONUÇ : Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA, 19.11.2014 gününde oybirliği ile karar verildi.
