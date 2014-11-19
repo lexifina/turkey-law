@@ -1,0 +1,12 @@
+15. Ceza Dairesi 2013/2781 E. , 2014/19245 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Ceza Mahkemesi
+SUÇ : Bedelsiz senedi kullanma
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+Bedelsiz senedi kullanma suçunun oluşabilmesi için; sanığın elinde borçlusunca bedelinin tamamı yada kısmen ödenmiş bir senet olmalı ve bunu kısmen veya tamamen ödenmemiş gibi tahsile sokması veya bir başkasına devretmesi gerekmektedir. Borcun bir bölümü ödenmiş ve geri kalan miktar için elinde tuttuğu senedi, tümü veya kalandan fazla miktarı için kullanan sanığın fiili de bedelsiz senedi kullanma suçunu oluşturacaktır.
+Katılan ... Mutafçılar'ın 2008 yılı içerisinde sanık ...'ya ait ... Mobilya isimli işyerinden bir adet kanepe satın alarak karşılığında 1.600 TL'lik senet imzaladığı ve senede konu borcunu taksitler halinde tamamen ödemesine rağmen, sanığın senedi iade etmeyerek aldığı kredi için ... Bankası Edirne Şubesi'ne teminat olarak verdiği, banka şubesince 20/10/2009 tarihinde bu senetle ilgili olarak sanık ve katılan hakkında Edirne 2.İcra Müdürlüğü'nde 2009/9955 sayılı icra takibinin yapılması nedeniyle katılanın bu senet için ikinci kez ödeme yapmak zorunda kaldığı, olayda sanığın eyleminin bedelsiz senedi kullanma suçunu oluşturduğu yönündeki kabulde bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, diğer temyiz itirazlarının reddine, ancak;
+Sanık hakkında temel ceza tayini sırasında hürriyeti bağlayıcı ceza alt sınırdan belirlendiği halde yeterli ve yasal gerekçe gösterilmeksizin, aynı gerekçeyle adli para cezası tam gün sayısının asgari hadden uzaklaşılmak suretiyle tespit edilerek sanığa fazla ceza tayini,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu nedenlerle yerinde görülmüş olduğundan, hükmün 5320 sayılı Kanunun 8.maddesi uyarınca uygulanması gereken CMUK'nın 321.maddesi gereğince BOZULMASINA; ancak, yeniden duruşma yapılmasını gerektirmeyen bu hususun aynı kanunun 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan; hüküm fıkrasından adli para cezasına ilişkin sırasıyla “180 gün”, “150 gün” ve “3000 TL” adli para cezası terimlerinin tamamen çıkartılarak yerine sırasıyla “5 gün”, “4 gün” ve “80 TL” adli para cezası ibaresinin eklenmesi suretiyle sair yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 19.11.2014 tarihinde oybirliğiyle karar verildi.
