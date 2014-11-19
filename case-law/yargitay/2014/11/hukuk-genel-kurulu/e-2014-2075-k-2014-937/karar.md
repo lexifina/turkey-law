@@ -1,0 +1,7 @@
+Hukuk Genel Kurulu 2014/2075 E. , 2014/937 K.
+
+"İçtihat Metni"MAHKEMESİ : Ankara 3.Fikri ve Sınaî Haklar Hukuk Mahkemesi
+TARİH :20.12.2011
+NUMARASI :2011./76/2011/250
+Taraflar arasındaki “asıl davada TPE YİDK kararının iptali ile davacı tarafın marka başvurusunun tescili, karşı davada 2001/16511 nolu marka başvurusunun tescil edildiği sınıflar yönünden hükümsüzlüğü ve sicilden terkini” istemine ilişkin davadan dolayı, bozma üzerine direnme yoluyla; Ankara 3. FSHH Mahkemesi’nce verilen 20.12.2011 gün ve 2011/76 E., 2011/250 K. sayılı kararın bozulmasını kapsayan ve Yargıtay Hukuk Genel Kurulu'ndan çıkan 05.02.2014 gün ve 2013/11-308 E. 2014/61 K. sayılı ilamın, karar düzeltilmesi yoluyla incelenmesi davacı-karşı davalı vekili tarafından verilen dilekçe ile istenilmiş olmakla; Hukuk Genel Kurulu'nca dilekçe, düzeltilmesi istenen ilam ve dosyadaki ilgili bütün kağıtlar okunduktan sonra gereği görüşüldü:
+Temyiz ilamında yer alan açıklamalara göre 6217 sayılı Kanunun 30.maddesi ile 6100 sayılı Hukuk Muhakemeleri Kanunu’na eklenen “Geçici madde 3” atfıyla uygulanmakta olan 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu’nun 440.maddesinde sayılan sebeplerden hiçbirisine uygun olmayan karar düzeltme isteğinin REDDİNE, aynı Kanunun 442/3. ve 4421 sayılı Kanunun 4/b-1.maddeleri gereğince takdiren 226,00 TL para cezasının karar düzeltme isteyenden alınarak Hazineye gelir kaydedilmesine, 492 sayılı Harçlar Kanunu uyarınca 52,40 TL. karar düzeltme harcı peşin alındığından başkaca harç alınmasına mahal olmadığına, 19.11.2014 gününde oybirliği ile karar verildi.
