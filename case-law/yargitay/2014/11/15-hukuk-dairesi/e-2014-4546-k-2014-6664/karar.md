@@ -1,0 +1,5 @@
+15. Hukuk Dairesi 2014/4546 E. , 2014/6664 K.
+
+"İçtihat Metni"Davacı ... Dek. İnş. San. Dış Tic. Ltd.Şti. ile davalı ... İnş. Boya İzolasyon ve Dekorasyon San. Dış Tic. Ltd.Şti. Birleşen 2010/634 Esas sayılı davada; davacı ... İnş. Boya İzolasyon ve Dekorasyon San. Dış Tic. Ltd.Şti. davalı ... Dek. İnş. San. Dış Tic. Ltd.Şti. arasındaki davadan dolayı ... 3. Asliye Ticaret Mahkemesince verilen 22.12.2011 gün ve 2009/1026-2011/730 sayılı hükmü düzelterek onayan Dairemizin 24.02.2014 gün ve 2014/343-1199 sayılı ilamı aleyhinde davalı birleşen dosya davacısı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+Yargıtay ilâmında belirtilen gerektirici nedenler karşısında HUMK’nın 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteğinin REDDİNE ve HUMK’nın 442. maddesi hükmünce 226,00 TL para cezasının karar düzeltme isteyen davalı birleşen dosya davacısına yükletilmesine, 19.11.2014 gününde oybirliğiyle karar verildi.
