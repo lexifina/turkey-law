@@ -1,0 +1,7 @@
+1. Ceza Dairesi 2013/2043 E. , 2014/5419 K.
+
+"İçtihat Metni"MAHKEMESİ :Çocuk Ağır Ceza Mahkemesi
+SUÇ : Kasten yaralama, 6136 sayılı Kanuna aykırılık, görevi yaptırmamak için direnme
+HÜKÜM : TCK.nun 165/1-4, 43/1, 31/3, 62, 265/1-4, 43/1, 31/3, 62, 265/5, 86/1-3-c, 87/3, 31/3, 62, 6136 sayılı Yasanın 13/1, TCK.nun 31/3, 62, 52, 52/4, 54/1. maddeleri uyarınca; 1 yıl 10 ay 15 gün hapis, 1 yıl 10 ay 15 gün hapis, 1 yıl 11 ay 10 gün hapis, 1 yıl 20 gün hapis, 660 TL adli para cezası
+
+Katılan ...'nın yokluğunda hüküm kurulduğu, katılanın CMK'nun 260. maddesi uyarınca hükmü temyiz etme hakkı bulunduğu, gerekçeli kararın katılana, 7201 sayılı tebliğat kanununu 21. maddesine göre yapılmasına rağmen,tebliğat evrakının haber verilenin kim olduğunun denetime açık şekilde tebliğat parçasına yazılmadığından tebliğatın usulüne uygun yapılmadığı anlaşılmakla, katılan CMUK.nun 310. maddesi uyarınca "hükmün tefhim ya da tebliğinden itibaren yedi gün içinde hükmü veren mahkemeye ya da en yakın mahkemmeye bir dilekçe verilmesi veya zabıt katibine bir beyanda bulunulması suretiyle temyiz isteminde bulunabileceğini" gösteren meşruhatlı bildirimde bulunularak, tebligatın usulün uygun şekilde yapılıp, tebliğ evrakı ile verilirse temyiz dilekçesinin ve buna uygun olarak düzenlenecek ek tebliğname ile birlikte incelenmek üzere Dairemize gönderilmesi için dosyanın incelenmeksizin Yargıtay Cumhuriyet Başsavcılığına (TEVDİİNE), 19/11/2014 gününde oybirliği ile karar verildi.
