@@ -1,0 +1,5 @@
+15. Hukuk Dairesi 2014/3656 E. , 2014/6725 K.
+
+"İçtihat Metni"Davacı ... Isıtma Soğutma Yapı Malz. İnş. Tic. Ltd.Şti. ile davalı ... Tur. Sağ. Hiz. ve İnş. Tic. A.Ş. , Birleşen 2011/131 Esas sayılı davada davacı ... Tur. Sağ. Hiz. ve İnş. Tic. A.Ş. ile davalı ... Isıtma Soğutma Yapı Malz. İnş. Tic. Ltd.Şti. arasındaki davadan dolayı ... 5. Asliye Ticaret Mahkemesince verilen 07.11.2013 gün ve 2013/316-403 sayılı hükmü onayan Dairemizin 27.03.2014 gün ve 2014/938-2137 sayılı ilamı aleyhinde davalı-birleşen dosya davacısı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilâmında benimsenen gerektirici sebeplere göre HUMK’nın 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteğinin REDDİNE ve HUMK’nın 442. maddesi hükmünce 226,00 TL para cezasının karar düzeltme isteyen davalı-birleşen dosya davacısına yükletilmesine, 20.11.2014 gününde oybirliğiyle karar verildi.
