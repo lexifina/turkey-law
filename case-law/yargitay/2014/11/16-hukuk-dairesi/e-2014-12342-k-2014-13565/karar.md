@@ -1,0 +1,8 @@
+16. Hukuk Dairesi 2014/12342 E. , 2014/13565 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+DAVA TÜRÜ : KULLANIM KADASTROSU
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kullanım kadastrosu sırasında ... Köyü çalışma alanında bulunan 1806 parsel sayılı 3.332,71 metrekare yüzölçümündeki taşınmaz, kadastro tutanağının beyanlar hanesine, 6831 sayılı Yasa'nın 2/B maddesi uyarınca orman sınırları dışına çıkarıldığı ve 2007 yılından ber... Çelik Enerji Tersane ve Ulaşım Sanayi A.Ş'nin fiili kullanımında bulunduğu şerhi yazılarak tarla vasfıyla Hazine adına tespit edilmiştir. Davacı ..., taşınmazın kendi fiili kullanımında bulunduğu iddiasına dayanarak dava açmıştır. Mahkemece yapılan yargılama sonunda davanın kabulüne, çekişmeli 1806 parsel sayılı taşınmazın önceki tespitinin iptali ile, Hazine adına tespiti ile tapuya tesciline, tutanağın beyanlar hanesinde bulunan kullanıcı şerhinin kaldırılarak tapu kaydının beyanlar hanesine, "bu taşınmaz 6831 sayılı Kanun'un 2/B maddesi uyarınca orman sınırları dışına çıkarılmıştır. İş bu taşınmaz 2007 yılından beri... ...'ın kullanımındadır" şerhinin yazılmasına karar verilmiş; hüküm, davalı ... Çelik Enerji Tersane ve Ulaşım Sanayi A.Ş vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, temyiz karar harcı peşin yatırıldığından harç alınmasına yer olmadığına, 20.11.2014 gününde oybirliği ile karar verildi.
