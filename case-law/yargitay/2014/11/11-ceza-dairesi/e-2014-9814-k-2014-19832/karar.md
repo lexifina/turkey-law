@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2014/9814 E. , 2014/19832 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : Mahkumiyet
+
+UYAP sistemi üzerinden yapılan araştırmada, Dairemizin 23.10.2013 tarih ve 2013/4557-15137 Esas ve Karar sayılı dosyası ile temyiz incelemesi yapılıp sahtecilik suçlarından verilen hükümlerin düzeltilerek onanmasına karar verilen aynı mahkemenin 2011/88 Esas, 2012/60 Karar sayılı dosyasında, sanık hakkında suça konu Tekfenbank ... Şubesine ait 3893492 seri nolu, 10.07.2004 keşide tarihli, hamiline yazılı 5.750.000.000 TL bedelli, keşidecisi ... Ltd. Şti. olan çek ile ilgili olarak açılmış bir dava ve verilmiş bir karar bulunmadığının tespit edilmesi karşısında, tebliğnamedeki bu hususa yönelik bozma düşüncesine iştirak edilmemiştir.
+Toplanan deliller karar yerinde incelenip, sanığa yüklenen suçun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde vasfı tayin, cezayı azaltıcı sebebin nitelik ve derecesi takdir kılınmış, 01.06.2005 tarihinde yürürlüğe giren 5237 sayılı Türk Ceza Kanununun 7 ve 5349 sayılı Kanunla değişik 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri uyarınca mahkemece 765 ve 5237 sayılı Yasa hükümleri olaya uygulanarak ortaya çıkan sonuçların denetime imkan verecek şekilde gösterilip birbiriyle karşılaştırılması suretiyle lehe Yasa belirlenerek sonucuna göre karar verilmiş, hükmün açıklanmasının geri bırakılmama nedenleri gösterilmiş ve incelenen dosyaya göre verilen hükümde bir isabetsizlik görülmemiş olduğundan, sanığın yerinde görülmeyen temyiz itirazlarının reddiyle hükmün isteme aykırı olarak ONANMASINA, 20.11.2014 gününde oybirliğiyle karar verildi.
