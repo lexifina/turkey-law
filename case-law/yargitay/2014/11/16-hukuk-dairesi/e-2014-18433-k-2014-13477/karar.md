@@ -1,0 +1,8 @@
+16. Hukuk Dairesi 2014/18433 E. , 2014/13477 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+DAVA TÜRÜ : KULLANIM KADASTROSU
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kullanım kadastrosu sırasında .... Köyü çalışma alanında bulunan temyize konu 106 ada 3 parsel sayılı 8414,73 metrekare yüzölçümündeki taşınmaz beyanlar hanesine 6831 sayılı Yasa'nın 2/B maddesi uyarınca Hazine adına orman sınırları dışına çıkarıldığı ve üzerindeki 2 adet 1 katlı kargir binanın 20 yılından beri ..., ... ve ...’ın kullanımında olduğu şerhi verilerek bahçe niteliği ile Hazine adına tespit edilmiştir. Davacı Orman Genel Müdürlüğü, taşınmaz içinde bulunan binanın bir kısmının orman sınırları içerisinde kaldığını belirterek, orman sınırları içerisinde kalan bölümün beyanlar hanesine yazılması istemi ile dava açmıştır. Mahkemece yapılan yargılama sonunda davanın kabulüne, çekişmeli taşınmazın tespit gibi Hazine adına tapuya tesciline, beyanlar hanesine “taşınmaz üzerindeki binanın 24.10.2011 tarihli bilirkişi raporunda (D) harfi ile gösterilen 50,84 m2'lik kısmının orman sınırları içerisinde kaldığının” yazılmasına karar verilmiş; hüküm, davacı Orman İdaresi vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, temyiz karar harcı peşin yatırıldığından harç alınmasına yer olmadığına, 20.11.2014 gününde oybirliği ile karar verildi.
