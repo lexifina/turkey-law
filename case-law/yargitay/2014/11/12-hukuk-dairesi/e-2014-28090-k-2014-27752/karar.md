@@ -1,0 +1,13 @@
+12. Hukuk Dairesi 2014/28090 E. , 2014/27752 K.
+
+"İçtihat Metni"MAHKEMESİ : Ezine İcra Hukuk Mahkemesi
+TARİHİ : 04/06/2014
+NUMARASI : 2013/68-2014/16
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki borçlu tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+Sair temyiz itirazları yerinde değil ise de;
+Alacaklı tarafından başlatılan takipte, borçlunun, yapılan ihalenin feshi istemi ile icra mahkemesine başvurduğu, mahkemece, ihalenin usul ve yasaya uygun yapıldığı gerekçesiyle şikayetin reddine karar verildiği anlaşılmaktadır.
+Satış kararı tarihi itibariyle uygulanması gereken İİK'nun 129. maddesinde, arttırma bedelinin, malın tahmin edilen kıymetinin yüzde ellisini bulması ve satış isteyenin alacağına rüçhanı olan diğer alacaklar o malla temin edilmişse bu suretle rüçhanı olan alacakların mecmuundan fazla olması ve bundan başka paraya çevirme ve paraların paylaştırılması masraflarını aşması gerektiği düzenlemesi yer almaktadır. Bu durumda satış bedelinin, tüm icra masraflarını değil, paraya çevirme ve paylaştırma giderlerini geçmesi gerektiğinin hüküm altına alındığı görülmekte, satış talebinden ihale tarihine kadarki paraya çevirme ve paylaştırma giderlerinin hesaplamada dikkate alınması gerekmektedir. Satışı istenen taşınmazın kıymetinin takdiri hakkındaki İİK’nun 128.maddesi paraya çevirme başlığını taşıyan III. bölümde bulunmaktadır. Bu nedenle taşınmazın kıymetinin belirlenmesi için yapılan keşif ve bilirkişi masraflarının da tıpkı ilan giderleri gibi paraya çevirme masrafı olarak kabulü gerekir.
+Somut olayda, ihale konusu taşınmazın ikinci ihale günü satıldığı ve 251.000,00 TL olan satış bedelinin, 500.000,00 TL tahmini değerin yüzde ellisi olan 250.000,00 TL'ye, gazete ilanı için sarf edilen gider olan 2.900,00 TL'nin ve 1.060,00 TL kıymet taktiri giderinin eklenmesi halinde oluşan miktarı dahi karşılamadığı anlaşılmaktadır. Kaldı ki, bu miktara tebligat giderlerinin de ilavesi gerekir.
+O halde, mahkemece, İİK'nun 129. maddesi koşulları oluşmadığından ve bu husus re’sen gözetilerek ihalenin feshine karar verilmesi gerekirken, yazılı şekilde şikâyetin reddi yönünde hüküm tesisi isabetsizdir.
+SONUÇ :Borçlunun temyiz itirazlarının kısmen kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK'nun 428. maddeleri uyarınca (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 20.11.2014 gününde oybirliğiyle karar verildi.
