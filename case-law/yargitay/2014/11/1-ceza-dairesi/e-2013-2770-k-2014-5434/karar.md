@@ -1,0 +1,9 @@
+1. Ceza Dairesi 2013/2770 E. , 2014/5434 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Kasten öldürmeye teşebbüs
+HÜKÜM : Mağdur ...'ı kasten öldürmeye kalkışma suçundan TCK'nun 81/1, 35/2, 29, 62, 53/1-3, 63, 54. maddeleri uyarınca 5 yıl hapis cezası.
+
+1- Oluşa ve dosya içeriğine göre;
+Mağdur ...'nin ara sıra sanık ...’nin çalıştığı kahvehaneye geldiği, olaydan bir süre önce mağdurun kahvehaneye gelerek sanıktan sigara almasını istediği, sanığın sigara almaması üzerine, işyeri kapandıktan sonra, mağdurun sanığın çalıştığı işyerinin camlarını kırdığı, camın kırılması nedeniyle sanık ile mağdurun telefonla konuştuğu, mağdurun, "niçin arkamdan konuşuyorsun", diyerek sanığa küfür ettiği, olay günü kahvehanenin önünde sanığın eşi ile mağdurun bu nedenle tartıştığı, tartışmayı duyan sanığın kahvehaneden bıçak alarak çıktığı, bu kez mağdur ile sanığın tartışmaya başladığı, mağdurun sanığa küfür edip, göğüsüne tekme attığı, sanığın da elindeki bıçakla mağduru hayati tehlikeye neden olacak şekilde yaraladığı olayda; Sanık hakkında TCK’nın 29. maddesinin uygulanması sırasında, haksız tahrik nedeniyle makul düzeyde bir indirim yapılması yerine, yazılı şekilde 1/2 oranında indirim yapılarak eksik ceza tayini, aleyhe temyiz bulunmadığından bozma nedeni yapılmamıştır.
+2- Toplanan deliller karar yerinde incelenip, sanık ...’nin, mağdur ...’yi öldürmeye teşebbüsünün sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suç vasfı tayin edilmiş, kusurluluğu etkileyen nedenlerden haksız tahrikin derecesi ile takdiri indirim sebebi takdir kılınmış, savunması inandırıcı gerekçelerle değerlendirilerek reddedilmiş, incelenen dosyaya göre verilen hükümde eleştiri nedeni dışında isabetsizlik görülmemiş olduğundan, sanık müdafiinin haksız tahrikin derecesine yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle, hükmün tebliğnamedeki düşünce gibi ONANMASINA, 20/11/2014 gününde oybirliği ile karar verildi.
