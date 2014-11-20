@@ -1,0 +1,16 @@
+12. Ceza Dairesi 2013/27239 E. , 2014/23352 K.
+
+"İçtihat Metni"Tebliğname no : 7 - 2013/313029
+Mahkemesi : Beykoz 2. Asliye Ceza Mahkemesi
+Karar tarihi : 23/02/2012
+Numarası : 2010/406 - 2012/138
+Suç : 2863 sayılı Kanuna aykırılık
+
+2863 sayılı Kanuna aykırılık suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+08/10/2013 tarih ve 6498 sayılı Kanun ile değişik 2863 sayılı Kanunun 7. maddesine göre, tek yapı ölçeğindeki kültür ve tabiat varlıkları ile korunma alanlarına ilişkin tescil kararlarının, 7201 sayılı Tebligat Kanunu uyarınca maliklere tebliğ edileceği; sit alanlarının, tabiat varlıklarının ve tek yapı ölçeğinde tescil edilen taşınmazlar da dâhil olmak üzere malikleri idarece tespit edilemeyen taşınmazlara ilişkin tescil kararlarının da Resmî Gazete’de yayımlanmakla birlikte, Bakanlığın internet sayfasında bir ay süreyle duyurulacağı;
+Belirtilen değişiklik öncesinde yapılan tescil işlemleri bakımından ise, tek yapı ölçeğindeki kültür ve tabiat varlıkları ile korunma alanlarına ilişkin olarak, taşınmaza ait tapu kaydının beyanlar hanesinde tescil şerhi bulunup bulunmadığına; sit alanları, tabiat varlıkları ve tek yapı ölçeğinde tescil edilen taşınmazlar da dâhil olmak üzere malikleri idarece tespit edilemeyen taşınmazlara ilişkin olarak, tescil kararının mahallinde mutad vasıtalarla ilan edilip edilmediğine bakılması gerektiği;
+Bu kapsamda somut olay değerlendirildiğinde; sanığın, İstanbul III Numaralı Kültür ve Tabiat Varlıklarını Koruma Kurulu'nun 15/11/1995 tarih ve 7755 sayılı kararı ile tescilli 1. derece doğal sit alanı içerisindeki Maliye Hazinesi'ne ait taşınmazın etrafına izin almaksızın betonarme direkler aracılığıyla tel çit çekip, mevcut bahçe duvarında onarım yaptığı, sit kararının mahallinde mutad vasıtalarla ilan edilip edilmediği araştırılmamış ise de, hazineye ait taşınmaz üzerinde ve dolayısıyla hukuka aykırı zeminde gerçekleştirilen eylem bakımından anılan hususun önem arz etmediği, sanık yönünden atılı suçun unsurlarının oluştuğu anlaşılmakla;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafiinin, sair temyiz itirazlarının reddine, ancak;
+1- TCK'nın 53/1-c maddesinde belirtilen güvenlik tedbirinin, aynı maddenin 3. fıkrası uyarınca cezası ertelenen hükümlü hakkında sadece kendi alt soyu üzerindeki yetkileri bakımından uygulanamayacağı gözetilmeksizin, anılan hak yoksunluğunun tamamen uygulama dışı bırakılması kanuna aykırı;
+2- Beykoz ilçesinin bağlı bulunduğu İstanbul Büyükşehir Belediye Başkanlığı bünyesinde suç tarihi itibariyle faaliyette olan koruma uygulama ve denetim bürosu bulunması karşısında, hükümden sonra, 11/10/2013 günlü Resmi Gazete'de yayınlanarak yürürlüğe giren 6498 sayılı Kanun ile 2863 sayılı Kanun'da, 65/1. ve 65/4. maddelerinin uygulanmasına ilişkin olarak getirilen değişiklikler yönünden sanığın hukuki durumunun yeniden tayin ve takdirinde zorunluluk bulunması,
+Bozmayı gerektirmiş olup, sanık müdafinin temyiz itirazları bu nedenlerle yerinde görüldüğünden, 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince, hükmün isteme aykırı olarak BOZULMASINA, 20/11/2014 tarihinde oybirliğiyle karar verildi.
