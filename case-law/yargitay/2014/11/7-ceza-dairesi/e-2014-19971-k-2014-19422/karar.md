@@ -1,0 +1,8 @@
+7. Ceza Dairesi 2014/19971 E. , 2014/19422 K.
+
+"İçtihat Metni"Tebliğname No : K.Y.B - 2014/174013
+
+5549 sayılı Suç Gelirlerinin Aklanmasının Önlenmesi Hakkında Kanun'un 3. maddesine aykırılıktan N.. Y.. hakkında Maliye Bakanlığı Mali Suçları Araştırma Kurulu Başkanlığının 21/07/2011 tarihli ve 301 sayılı kararı ile uygulanan 2.311,00 Türk lirası idari para cezasına yönelik başvurunun reddine dair Milas 2. Sulh Ceza Mahkemesi'nin 13/01/2012 tarihli ve 2011/342 değişik iş sayılı kararına karşı yapılan itirazın kabulü ile idari para cezasının iptaline ilişkin Milas 2. Asliye Ceza Mahkemesi'nin 23/02/2012 tarihli ve 2012/55 değişik iş sayılı kararı aleyhine Yüksek Adalet Bakanlığı'ndan verilen 28/04/2014 gün ve 28775 sayılı kanun yararına bozma istemini içeren dava dosyası Yargıtay Cumhuriyet Başsavcılığının 20.05.2014 gün ve KYB. 2014/17013 sayılı ihbarnamesi ile daireye verilmekle okundu.
+Mezkür ihbarnamede;
+5326 sayılı Kabahatler Kanunu’nun 6217 sayılı Kanun'la değişik 28/10. maddesi uyarınca, üçbin Türk lirası dahil idari para cezalarına karşı başvuru üzerine verilen kararın kesin nitelikte olması karşısında, itirazın bu yönden reddi yerine yazılı şekilde kabulüne karar verilmesinde isabet görülmemiş ve 5271 sayılı Ceza Muhakemesi Kanununun 309. maddesi uyarınca anılan kararın bozulması lüzumu kanun yararına bozmaya atfen ihbar olunmuş bulunmakla Türk Milleti adına gereği görüşülüp düşünüldü;
+Yargıtay Cumhuriyet Başsavcılığı'nın kanun yararına bozma istemine dayanan ihbarname içeriği yerinde görüldüğünden Milas 2. Asliye Ceza Mahkemesi'nin 23.02.2012 gün ve 2012/55 değişik iş sayılı kararının CMK'nun 309.maddesi uyarınca aleyhe tesir etmemek üzere BOZULMASINA, 20.11.2014 günü oybirliğiyle karar verildi.
