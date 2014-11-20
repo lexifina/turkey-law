@@ -1,0 +1,11 @@
+7. Ceza Dairesi 2014/17224 E. , 2014/20130 K.
+
+"İçtihat Metni"Tebliğname No : 7 - 2014/176056
+MAHKEMESİ : Çukurca Asliye Ceza Mahkemesi
+TARİHİ : 08/05/2012
+NUMARASI : 2011/40 (E) ve 2012/26 (K)
+SUÇ : 5607 sayılı kanuna muhalefet
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+02.06.2011 tarihinde sanık E.. I..' ın sürücüsü olduğu KC plaka sayılı çekici ve bu çekiciye bağlı AY plaka sayılı dorse içerisinde 18.630 Kg çay, 03.06.2011 tarihinde sanık S.. A..' ın sürücüsü olduğu FA plaka sayılı çekici ve bu çekiciye bağlı LK plaka sayılı dorse içerisinde 22.300 Kg çay, 05.06.2011 tarihinde sanık H.. Ç..' in sürücüsü olduğu SF plaka sayılı çekici ve bu çekiciye bağlı FA plaka sayılı dorse içerisinde 18.050 Kg çay, 07.06.2011 tarihinde sanık B.. G..' in sürücüsü olduğu BDH plaka sayılı çekici ve bu çekiciye bağlı BDL plaka sayılı dorse içerisinde 20.200 Kg çay, 08.06.2011 tarihinde sanık M.. N..' nin sürücüsü olduğu HL plaka sayılı çekici ve bu çekiciye bağlı HK plaka sayılı dorse içerisinde 20.400 Kg çay, 09.06.2011 tarihinde de sanık A.. T..' m sürücüsü olduğu VU plaka sayılı çekici ve bu çekiciye bağlı VS plaka sayılı dorse içerisinde 13.431 Kg çay ele geçirildiği, şoför sanıklar ve araçlarda taşınan dava konusu çayların sahibi olduğu iddia olunan F.. İ.. hakkında temyize konu Çukurca Asliye Ceza Mahkemesinin 2011/40 E. sayılı dosyasında yargılama yapılırken, sanıklar B.. G.., A.. T.., E.. I..ve M.. N.. hakkındaki davaların, mal sahibi hakkındaki davadan tefrik edildiği anlaşılmakla, sanıklar B.. G.., A.. T.., E..I.. ve M.. N.. hakkındaki davalar sonuçlanıp kesinleşmiş ise dosyalarının celp edilerek bu dosya içerisine konulması, kesinleşmemiş ise inceleme konumuz olan işbu dava ile birleştirilip, dosyadaki diğer delillerle birlikte değerlendirilmesi suretiyle sanıkların hukuki durumlarının tayin ve takdirinin gerektiği gözetilmeden yazılı şekilde hüküm tesisi,
+Yasaya aykırı olup, müdahil idare vekilinin ve sanık F.. İ..'ın temyiz itirazları bu itibarla yerinde görüldüğünden hükmün, 5320 sayılı yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK.nun 321.maddesi uyarınca BOZULMASINA, 20.11.2014 günü oybirliğiyle karar verildi.
