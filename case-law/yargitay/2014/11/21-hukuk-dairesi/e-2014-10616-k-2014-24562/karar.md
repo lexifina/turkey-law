@@ -1,0 +1,21 @@
+(Kapatılan)21. Hukuk Dairesi 2014/10616 E. , 2014/24562 K.
+
+"İçtihat Metni"MAHKEMESİ :İş Mahkemesi
+
+Davacı, iş kazası sonucu maluliyetinden doğan maddi ve manevi tazminatın ödetilmesine karar verilmesini istemiştir.
+Mahkeme ilamında belirtildiği şekilde, isteğin kısmen kabulüne karar vermiştir.
+Hükmün, davacı vekili tarafından duruşmalı olarak temyiz edilmesi üzerine temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan ve temyiz konusu hükme ilişkin dava, Hukuk Usulü Muhakemeleri Kanununun 438. maddesinde sayılı ve sınırlı olarak gösterilen hallerden hiçbirine uymadığından Yargıtay incelemesinin duruşmalı olarak yapılmasına ilişkin isteğin reddine karar verildikten sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+
+K A R A R
+1-Dosyadaki yazılara, kararın dayandığı delillerle, kanuni gerektirici sebeplere, temyiz kapsam ve nedenlerine göre davacı vekilinin aşağıdaki bendin kapsamı dışındaki sair temyiz itirazlarının reddine,
+2-Dava, zararlandırıcı sigorta olayı sonucu sürekli iş göremezliğe uğrayan sigortalının maddi ve manevi zararlarının giderilmesi istemine ilişkindir.
+Mahkemece; maddi tazminat talebinin reddine, 10.000,00 TL manevi tazminatın 26/11/2004 tarihinden itibaren işleyecek yasal faizi ile davalıdan tahsili ile davacıya ödenmesine karar verilmiştir.
+6100 sayılı HMK'nın 326.maddesine göre Kanunda yazılı hâller dışında, yargılama giderlerinin, aleyhine hüküm verilen taraftan alınmasına karar verilir. Davada iki taraftan her biri kısmen haklı çıkarsa, mahkeme, yargılama giderlerini tarafların haklılık oranına göre paylaştırır. Aleyhine hüküm verilenler birden fazla ise Mahkeme yargılama giderlerini, bunlar arasında paylaştırabileceği gibi, müteselsilen sorumlu tutulmalarına da karar verebilir. Ancak iki tarafın kısmen haklı çıkması halinde yargılama giderlerinin paylaştırılacağına ilişkin HMK’nun 326/1-2 maddesindeki düzenleme yargılama harçları için uygulanmaz, davanın reddi hariç harçlar daima davalıya yüklenir.
+Yine, Karar tarihinde yürürlükte bulunan 2013 yılı AAÜT’nin 10. Maddesinde, manevi tazminat davalarında avukatlık ücretinin, hüküm altına alınan miktar üzerinden nispi olarak hesaplanacağı, davanın kısmen reddi durumunda, karşı taraf vekili yararına nispi vekalet ücretinin, davacı vekili lehine belirlenen ücreti geçemeyeceği, manevi tazminat davasının, maddi tazminat veya parayla değerlendirilmesi mümkün diğer taleplerle birlikte açılması durumunda ise; manevi tazminat açısından vekalet ücretinin ayrı bir kalem olarak hükmedilmesi gerektiği düzenlenmiştir.
+Somut olayda yukarıda yapılan açıklamalara aykırı olarak, yerel mahkemece reddedilen maddi ve manevi tazminat taleplerinin toplamı üzerinden hesaplama yapılarak davalı lehine fazla vekalet ücretine hükmedilmesi, dava kısmen kabul edilmiş olmasına rağmen karar ve ilam harcının davacıya yüklenmesi usul ve yasaya aykırı olup bozma nedenidir.
+Ne var ki, bu yanlışlıkların giderilmesi yeniden yargılama yapılmasını gerektirmediğinden HMK'nun 370/2. maddesi uyarınca hüküm bozulmamalı düzeltilerek onanmalıdır.
+SONUÇ: Yukarıda açıklanan nedenlerle;
+A-Hüküm fıkrasının yargılama harçlarına ilişkin 3. bendinin tamamen silinerek yerine,
+“3-Alınması gereken 683,10 TL karar ve ilam harcının davacı tarafından peşin yatırılan 688,50 TL harçtan düşümüyle kalan 5,40 TL‘nin istek halinde davacıya iadesine, 683,10 TL nisbi harç ile 14,00 TL başvuru harcı toplamı 697,10 TL nin davalıdan alınarak davacıya verilmesine“
+B-Hüküm fıkrasının vekalet ücretine ilişkin 5. bendinin tamamen silinerek yerine,
+“5-Davalının kendisini vekille temsil ettirmiş olması nedeniyle, reddedilen maddi tazmninat talebi açısından karar tarihinde yürürlükte bulunan 2013 yılı AAÜT’nin 12/2. maddesi uyarınca hesaplanan 440,00 TL ücreti vekaletin, manevi tazminat talebinin reddedilen kısmı açısından ise 2013 yılı AAÜT’nin 10/2. Maddesi gereğince davalı vekili lehine hükmedilecek vekalet ücreti davacı vekili lehine belirlenen ücreti geçemeyeğinden 1.200,00 TL red vekalet ücretinin davacıdan alınarak davalıya verilmesine,“ rakam ve sözcüklerinin yazılmasına ve hükmün bu düzeltilmiş şekli ile ONANMASINA, fazla alınan temyiz harcının temyiz edene iadesine, 20/11/2014 gününde oybirliği ile karar verildi.
