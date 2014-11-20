@@ -1,0 +1,9 @@
+8. Ceza Dairesi 2014/19772 E. , 2014/27199 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Karşılıksız yararlanma
+HÜKÜM : Ceza verilmesine yer olmadığına
+
+Gereği görüşülüp düşünüldü:
+
+Mahkemece dosyada mevcut kanıtlar değerlendirilip gerektirici nedenleri açıklanmak suretiyle karşılıksız yararlanma suçundan ceza verilmesine yer olmadığına ilişkin karar usul ve yasaya uygun bulunduğundan katılan vekilinin, bir sebebe dayanmayan temyiz itirazı yerinde görülmediğinden reddiyle hükmün (ONANMASINA), 20.11.2014 gününde oybirliğiyle karar verildi.
