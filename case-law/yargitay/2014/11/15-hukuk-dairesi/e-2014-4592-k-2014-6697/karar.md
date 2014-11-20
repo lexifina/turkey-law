@@ -1,0 +1,5 @@
+15. Hukuk Dairesi 2014/4592 E. , 2014/6697 K.
+
+"İçtihat Metni"Davacı ... Tesisler Tek Bak. San. ve Tic. Ltd.Şti. ile davalılar 1-... Market İnş. Tur. İml. San. Tic. A.Ş 2-... Turizm Otelcilik A.Ş arasındaki davadan dolayı ... 2. Asliye Ticaret Mahkemesince verilen 12.12.2012 gün ve 2010/178-2012/516 sayılı hükmü bozan Dairemizin 20.03.2014 gün ve 2013/2715-2014/1982 sayılı ilamı aleyhinde davalı ... Turizm Otelcilik A.Ş vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+Yargıtay ilâmında belirtilen gerektirici nedenler karşısında davalı ... Turizm Otelcilik A.Ş'nin HUMK’nın 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteğinin REDDİNE ve HUMK’nın 442. maddesi hükmünce 226,00 TL para cezasının karar düzeltme isteyen davalı ... Turizm Otelcilik A.Ş'ye yükletilmesine, 20.11.2014 gününde oybirliğiyle karar verildi.
