@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2014/18446 E. , 2014/13490 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+DAVA TÜRÜ : KULLANIM KADASTROSU
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Çekişmeli 1549 ada 7 ve 8 parsel sayılı taşınmazlara ait tutanak asılları dosya içerisinde bulunmamaktadır. Kadastro davalarında tutanak aslının dosyada bulunması zorunludur. Bu nedenle tutanak asıllarının ve başka dosyada davalı ise dava dosyalarının, tutanaklar kesinleşmiş ise kadastro sonucu oluşan sicil örneklerinin getirtilerek dosya içine konulması, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 20.11.2014 gününde oybirliğiyle karar verildi.
