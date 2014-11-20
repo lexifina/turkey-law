@@ -1,0 +1,17 @@
+18. Hukuk Dairesi 2014/18848 E. , 2014/16630 K.
+
+"İçtihat Metni"MAHKEMESİ : Edremit 2. Asliye Hukuk Mahkemesi
+TARİHİ : 25/04/2013
+NUMARASI : 2012/83-2013/316
+
+Dava dilekçesinde, kamulaştırmasız el atma nedenine dayalı olarak taşınmaz bedeli ile ecrimisilin tahsili istenilmiştir. Mahkemece davanın kısmen kabulüne karar verilmiş, hüküm davalı vekili tarafından temyiz edilmiştir.
+
+Y A R G I T A Y K A R A R I
+
+Temyiz isteminin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+Mahkemece bilirkişi incelemesi yaptırılmışsa da alınan rapor hüküm kurmaya elverişli değildir.
+Şöyle ki;
+Mahkemece, dava konusu taşınmazın arsa niteliğinde olduğu kabul edildiğinden, kamulaştırmasız el atmaya dayalı tazminat davalarında uygulanan Kamulaştırma Kanununun kıymet takdiri esaslarını gösteren 11.maddesinin 3.fıkrasının özellikle arsalara ilişkin (g) bendi uyarınca kamulaştırma gününden önce özel amacı olmayan emsal satışlara göre satış değerinin tesbiti ve bedelin tesbitinde etkisi olan diğer unsurlar da dikkate alınarak 4.fıkra gereğince her unsurun gerekçeleri ve değere katkı oranları ayrı ayrı belirlenip dayanakları gösterilmek suretiyle değerlendirilerek kamulaştırma bedelinin tespiti gerekmektedir.
+Emsalin kamulaştırılan taşınmazla aynı ve taşınmaza yakın mesafede bulunması, aynı nitelik ve özellikleri taşıması, benzer yüzölçümde olması veya kamulaştırmaya yakın günlerde satılması zorunlu değildir. Aynı özellik ve nitelikleri taşıyan başka yerlerde bulunan ve kamulaştırma gününden önce satılmış olan taşınmazlar da emsal alınabilir. Bu emsalin satış fiyatına Türkiye İstatistik Kurumu üretici fiyat endeksi uygulanmak suretiyle değerlendirme tarihinde oluşan fiyatları bulunduktan sonra dava konusu taşınmazla karşılaştırılıp incelenerek aradaki farklılıklar belirtilip üstün ve eksik yönleri açıklanmalı, bu nitelik ve farklılıkların taşınmazın değerine olan etkilerinin ne olduğu belirtilmeli ve bu suretle yapılacak karşılaştırma ile dava konusu taşınmazın değeri belirlenmelidir.
+Mahkemece tarafların vereceği yahut re'sen belirlenecek emsalin tapu kayıtları getirtildikten ve bunun imar parseli olup olmadığı da sorulup tespitinden sonra, incelenen emsal imar parseli olup da dava konusu taşınmazın bu nitelikte olmaması halinde, dava konusu taşınmazın yapılacak karşılaştırmadan sonra bulunacak değerinden İmar Kanunu'nun 18.maddesinin 2.fıkrası gözetilerek, düzenleme ortaklık payına tekabül edecek oranda indirim yapılması gerektiği de dikkate alınarak, ayrıca 2942 sayılı Yasanın 4650 sayılı Yasa ile değişik 11.maddesinin 1.fıkrasının (d) bendi gereği emlak vergi değerlerinin de dava konusu taşınmazın emsalle karşılaştırmasında gözönünde tutulması ve buna göre dava konusu taşınmaz ile emsalin 2012 yılı itibariyle emlak vergisine esas tutulan asgari m² değerlerinin ilgili belediye başkanlığından getirtilip karşılaştırılarak değerlendiğirmeye esas alınan oranlar fahiş ölçüde farklı olduğunda bu farklılık ve çelişkinin giderilmiş olması gerekirken, belirtilen şekilde yöntemine uyulmadan genel değerlendirmelerle, soyut olarak bedel tespit eden bilirkişi raporuna dayanılarak karar verilmesi doğru görülmemiştir.
+Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA, 20.11.2014 gününde oybirliğiyle karar verildi.
