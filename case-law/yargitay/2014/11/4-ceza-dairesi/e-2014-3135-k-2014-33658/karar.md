@@ -1,0 +1,16 @@
+4. Ceza Dairesi 2014/3135 E. , 2014/33658 K.
+
+"İçtihat Metni"Tebliğname No : 4 - 2013/8521
+MAHKEMESİ : Alanya(Kapatılan) 4. Sulh Ceza Mahkemesi
+TARİHİ : 15/10/2012
+NUMARASI : 2012/214 (E) ve 2012/925 (K)
+SUÇ : Hakaret
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar belgeler,gerekçe içeriğine göre yapılan incelemede başkaca nedenler yerinde görülmemiştir.
+Ancak;
+1-Katılanın, başhekim olarak görevli sanık hakkında adli ve idari soruşturma yapılması talebiyle, BİMER'e yaptığı başvurunun, Alanya Kaymakamlığına bildirilmesi; Kaymakamlık makamınca verilen işleme konulmama kararı ile araştırma raporunun kanuni şikayet süresi içinde Cumhuriyet Savcılığına tebliğinden sonra, 2011/11831-3 numaralı soruşturmanın başlaması ve katılanın da 15/10/2012 tarihli beyanında da şikayetinin devam ettiğini bildirmesi karşısında, şikayetin süresi içerisinde yapıldığı gözetilmeden, CMK'nın 158. maddesinin 1,2,4 ve 8. fıkralarında yer alan ''Suça ilişkin ihbar veya şikâyet, Cumhuriyet Başsavcılığına veya kolluk makamlarına yapılabilir. Valilik veya kaymakamlığa ya da mahkemeye yapılan ihbar veya şikâyet, ilgili Cumhuriyet Başsavcılığına gönderilir. Bir kamu görevinin yürütülmesiyle bağlantılı olarak işlendiği iddia edilen bir suç nedeniyle, ilgili kurum ve kuruluş idaresine yapılan ihbar veya şikâyet, gecikmeksizin ilgili Cumhuriyet Başsavcılığına gönderilir...Yürütülen soruşturma sonucunda kovuşturma evresine geçildikten sonra suçun şikâyete bağlı olduğunun anlaşılması halinde; mağdur açıkça şikâyetten vazgeçmediği takdirde, yargılamaya devam olunur.'' şeklindeki hükümlere aykırı olarak, kamu davasının düşmesine karar verilmesi,
+2-Hakaret fiillerinin cezalandırılmasıyla korunan hukuki değer, kişilerin onur, şeref ve saygınlığı olup, bu suçun oluşabilmesi için, davranışın kişiyi küçük düşürmeye yönelik olarak gerçekleşmesi gerekmektedir. Bir hareketin tahkir edici olup olmadığı bazı durumlarda nispi olup, zamana, yere ve duruma göre değişebilmektedir. Kamu görevlileri veya sivil vatandaşa yönelik her türlü ağır eleştiri veya rahatsız edici sözlerin hakaret suçu bağlamında değerlendirilmemesi, sözlerin açıkça, onur, şeref, ve saygınlığı rencide edebilecek nitelikte somut bir fiil veya olgu isnadını veya sövmek fiilini oluşturması gerekmektedir.
+Yargılamaya konu somut olayda; sanığın sağlık memuru olan katılana yönelik ''sana mı sorduk lan'' biçimindeki ifadeler bir bütün olarak değerlendirildiğinde, sanığın katılana yönelttiği sözlerin, katılanın onur, şeref ve saygınlığını rencide edici boyutta olmayıp, rahatsız edici, kaba ve nezaket dışı davranış niteliğinde olduğu ve hakaret suçunun unsurlarının oluşmadığı gözetilmeden, yasal olmayan ve yerinde görülmeyen gerekçeyle beraat yerine kamu davasının düşmesine hükmolunması,
+Kanuna aykırı, katılan K.. K.. vekili ve O Yer Cumhuriyet Savcısının temyiz nedenleri ile tebliğnamedeki düşünce yerinde görüldüğünden HÜKMÜN BOZULMASINA, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın esas/hüküm mahkemesine gönderilmesine, 20/11/2014 tarihinde oybirliğiyle karar verildi.
