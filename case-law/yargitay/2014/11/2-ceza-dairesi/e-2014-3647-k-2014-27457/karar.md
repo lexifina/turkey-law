@@ -1,0 +1,16 @@
+2. Ceza Dairesi 2014/3647 E. , 2014/27457 K.
+
+"İçtihat Metni"Tebliğname No : 2 - 2013/206962
+MAHKEMESİ : Güroymak Asliye Ceza Mahkemesi
+TARİHİ : 18/03/2013
+NUMARASI : 2012/329 (E) ve 2013/102 (K)
+SUÇ : Karşılıksız yararlanma, mühür bozma
+
+Dosya incelenerek gereği düşünüldü;
+Dosya içeriğine göre diğer temyiz itirazları yerinde görülmemiştir. Ancak;
+1- Sanığın kaçak kullanım bedelini ödediğini iddia etmesi karşısında bu hususun araştırılması zorunluluğu,
+Kabule göre de; 02.07.2012 tarihinde kabul edilip 28344 sayılı Resmi Gazete'de yayımlanan ve 05.07.2012 tarihinde yürürlüğe giren 6352 sayılı “Yargı Hizmetlerinin Etkinleştirilmesi Amacıyla Bazı Kanunlarda Değişiklik Yapılması ve Basın Yoluyla İşlenen Suçlara İlişkin Dava ve Cezaların Ertelenmesi Hakkındaki” Kanun'un geçici 2. maddesinin 1. ve 2. fıkrası hükümleri birlikte ele alınıp değerlendirildiğinde, "yapılan değişiklikle amaçlananın bu kapsam dâhilindeki suçlar bakımından kurum zararının ödenmesi halinde, olayın sanık ya da sanıkları hakkında ceza verilmesine yer olmadığı karar verilerek işin esasına girilmesinin önlenmesi" olduğu değerlendirilip, kaçak kullanım bedeli tarafsız bir bilirkişiye cezasız ve vergisiz olarak hesaplattırıldıktan sonra, anılan Kanunun geçici 2. maddesi gereğince; sanığa, “şikâyetçi kurumun bilirkişi tarafından tespit edilecek zararını gidermesi halinde hakkında ceza verilmesine yer olmadığı kararı verileceği” hususunda bildirimde bulunulduktan sonra yasal sürenin geçmesi nedeni ile sanığa makul bir süre de tanınıp bu süre beklenilerek, sonucuna göre sanığın hukuki durumunun takdir ve tayininin gerekli olduğu gözetilmeden, tarafsız bilirkişiye katılan kurumun zararı tespit ettirilmeden, yasal süre geçirilip yazılı şekilde karar verilmesi,
+2- Sanayi ve Ticaret Bakanlığı mührü ile mühürlü bulunan sayaca müdahale suretiyle kaçak elektrik kullanması şeklindeki eylemin 5237 sayılı TCK'nın 203. maddesinde düzenlenen mühür bozma suçunu oluşturması için ayrıca sayacın katılan kurum tarafından mühürlenmesi gerekmesi, katılan kurumun gönderdiği mühürleme tutanağındaki sayaç numarası ile kaçak tespit tutanağındaki sayaç numarasının farklı olması karşısında, davaya konu sayacın mühürlendiğine ilişkin deliller ortaya konulmadan, sanık hakkında mühür bozma suçundan yazılı şekilde mahkumiyet hükmü kurulması,
+3- Yargıtay Ceza Genel Kurulu’nun 03.02.2009 tarih ve 2008/11-250, 2009/13 sayılı kararında da belirtildiği üzere hükmün açıklanmasının geri bırakılmasına karar verilebilmesi için objektif koşullardan birisi de suçun işlenmesiyle mağdurun veya kamunun uğradığı zararın aynen iade, suçtan önceki hale getirme veya tamamen giderilmesi olduğu ancak herhangi bir zararın doğmadığı veya zarar doğurmaya elverişli bulunmayan suçlar yönünden bu koşulun aranmayacağı gözetilmeden, mühür bozma suçunun işlenmesiyle doğmuş maddi bir zarar da bulunmadığı halde, sanık hakkında hükmün açıklanmasının geri bırakılmasına yer olmadığına karar verilmesi,
+4- Dosyadaki tutanakların, evrakların ve belgelerin onaysız fotokopi olması,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı BOZULMASINA, 20/11/2014 tarihinde oybirliğiyle karar verildi.
