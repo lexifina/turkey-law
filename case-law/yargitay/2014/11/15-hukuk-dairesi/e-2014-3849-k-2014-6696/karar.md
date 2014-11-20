@@ -1,0 +1,5 @@
+15. Hukuk Dairesi 2014/3849 E. , 2014/6696 K.
+
+"İçtihat Metni"Davacılar 1-... Tekstil Etiket Turz. San. Dış Tic. A.Ş. 2-... Moda Tas. A.Ş. ile davalı 1-... 2-... Yazılım ve Donanım Hiz. Ltd. Şti. arasındaki davadan dolayı ... 43. Asliye Ticaret Mahkemesince verilen 10.06.2013 gün ve 2011/71-2013/144 sayılı hükmü onayan Dairemizin 06.02.2014 gün ve 2013/5942-2014/772 sayılı ilamı aleyhinde davacılar ve davalı ... Yazılım ve Donanım Hiz. Ltd. Şti. vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçelerinin süresi içinde verildiği anlaşılmış olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilâmında benimsenen gerektirici sebeplere göre davalı şirket ile davacı şirketlerin HUMK’nın 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteğinin REDDİNE ve HUMK’nın 442. maddesi hükmünce 226,00 TL para cezasının karar düzeltme isteyen davacılara, 226,00 TL para cezasının karar düzeltme isteyen davalı ... Yazılım ve Donanım Hiz. Ltd. Şti.'ye yükletilmesine, 20.11.2014 gününde oybirliğiyle karar verildi.
