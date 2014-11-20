@@ -1,0 +1,8 @@
+16. Hukuk Dairesi 2014/12657 E. , 2014/13579 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+DAVA TÜRÜ : KULLANIM KADASTROSU
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kullanım kadastrosu sırasında ... Mahallesi çalışma alanında bulunan 1274 ada 12 parsel sayılı 206,45 metrekare yüzölçümünde, bahçe vasıflı taşınmaz beyanlar hanesine "6831 sayılı Yasa'nın 2/B maddesi uyarınca Hazine adına orman sınırları dışına çıkarılmıştır. İş bu taşınmaz bahçe 5 yıldan beri ...'ın kullanımındadır. İş bu taşınmaz üzerindeki 2 katlı kargir bina ...'ın kullanımındadır." şerhi verilerek Hazine adına tespit edilmiştir. Davacı ..., taşınmazın beyanlar hanesinde baba isiminin gösterilmediğini iddia ederek dava açmıştır. Mahkemece verilen önceki tarihli hüküm Yargıtay'ca usule ilişkin nedenlerle bozulmuş; mahkemece bozma ilamına uyularak yapılan yargılama sonunda davanın kabulüne, çekişmeli 1274 ada 12 parselin 2/B vasfıyla Hazine adına tapuya tesciline, tapu kaydının beyanlar hanesine "iş bu taşınmaz bahçe 5 yıldan beri .. Oğlu ...'ın kullanımındadır" ve "iş bu taşınmaz üzerindeki 2 katlı kargir bina ... oğlu ...'ın kullanımındadır" şerhlerinin yazılmasına, ... hakkında açılan davanın husumet nedeniyle reddine karar verilmiş; hüküm, davalı Hazine vekili tarafından temyiz edilmiştir.
+Dosya içeriğine ve mahkemece uyulan bozma kararı gereğince hüküm verilmiş olmasına göre yerinde görülmeyen bütün temyiz itirazlarının reddi ile usul ve yasaya uygun bulunan hükmün ONANMASINA, Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, 20.11.2014 gününde oybirliği ile karar verildi.
