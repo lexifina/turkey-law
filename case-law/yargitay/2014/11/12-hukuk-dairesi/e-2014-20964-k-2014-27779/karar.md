@@ -1,0 +1,13 @@
+12. Hukuk Dairesi 2014/20964 E. , 2014/27779 K.
+
+"İçtihat Metni"MAHKEMESİ : Antalya 3. İcra Hukuk Mahkemesi
+TARİHİ : 25/03/2014
+NUMARASI : 2013/369-2014/376
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki borçlu tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+Alacaklı tarafından ipoteğin paraya çevrilmesi yoluyla başlatılan takibe karşı borçlunun, başvuru dilekçesinde belirttiği nedenlerle icra emrinin iptali istemi ile icra mahkemesine başvurduğu, mahkemece itirazın reddine karar verildiği anlaşılmaktadır.
+Teminat (limit) ipotekleri bakımından düzenleme getiren İİK'nın 150/ı maddesinde; "Borçlu cari hesap veya kısa, orta, uzun vadeli kredi şeklinde işleyen nakdi veya gayrinakdi bir krediyi kullandıran tarafın ibraz etttiği ipotek akit tablosu kayıtsız ve şartsız bir para borcu ikrarını ihtiva etmese dahi, krediyi kullandıran taraf, krediyi kullanan tarafa ait cari hesabın kesilmesine veya kısa, orta, uzun vadeli kredi hesabının muaccel kılınmasına ilişkin hesap özetinin veya gayrinakdi kredinin ödenmiş olması nedeniyle tazmin talebinin veya borcun ödenmesine ilişkin ihtarın noter aracılığıyla krediyi kullanan tarafa kredi sözleşmesinde yazılı ya da ipotek akit tablosunda belirtilen adrese gönderilmek suretiyle tebliğ edildiğini veya 68/b maddesi gereğince tebliğ edilmiş sayıldığını gösteren noterden tasdikli bir sureti icra müdürüne ibraz ederse, icra müdürü 149. madde uyarınca işlem yapar....” hükmü yer almaktadır.
+Somut olayda, alacaklının takibe konu ettiği alacak, çek bedelinden kaynaklanan alacak olup, İİK'nın 150/ı maddesinde belirtilen borçlu cari hesap veya kısa, orta, uzun vadeli kredi şeklinde işleyen nakdi veya gayrinakdi kredi niteliği taşımamaktadır. Bu durumda, alacaklı bankanın İİK'nın 150/ı maddesine dayalı takip yapması mümkün değildir.
+Öte yandan, takibe konu edilen ipotek akit tablosunun, kesin borç ipoteği değil, teminat (limit) ipoteği şeklinde düzenlenmiş olması nedeniyle alacaklı, İİK'nın 149. maddesi gereğince de takip başlatamaz ve borçluya icra emri gönderilemez.
+O halde, mahkemece, şikayetin kabulüne karar verilmesi gerekirken yazılı gerekçe ile reddi yönünde hüküm tesisi isabetsizdir.
+SONUÇ : Borçlunun temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 20.11.2014 gününde oybirliğiyle karar verildi.
