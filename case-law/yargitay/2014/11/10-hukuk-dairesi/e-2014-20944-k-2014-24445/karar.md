@@ -1,0 +1,14 @@
+10. Hukuk Dairesi 2014/20944 E. , 2014/24445 K.
+
+"İçtihat Metni"Mahkemesi : Bodrum 1. Asliye Hukuk (İş) Mahkemesi
+Tarihi : 27.05.2014
+No : 2013/175-2014/364
+
+Dava, hizmet tespiti istemine ilişkindir.
+Mahkemece, davanın reddine karar verilmiştir.
+Hükmün, davacı avukatı tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve düzenlenen raporla dosyadaki kâğıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+Davalıların murisine ait işyerinde ve evinde 1996 yılından 2009 yılı Ocak ayına kadar olan dönemde hizmet akdine tabi olarak geçen ve davalı Kuruma bildirilmeyen çalışma sürelerinin tespitine ilişkin davanın yasal dayanağı 506 sayılı Kanunun 79/10. ve 5510 sayılı Kanunun 86/9. maddesi olup anayasal haklar arasında yer alan sosyal güvenliğin yaşama geçirilmesindeki etkisi gözetildiğinde, sigortalı konumunda geçen çalışma sürelerinin saptanmasına ilişkin bu tür davalar kamu düzeni ile ilgili olduğundan özel bir duyarlılıkla ve özenle yürütülmeleri zorunludur. Bu bağlamda, hak kayıplarının ve gerçeğe aykırı sigortalılık süresi edinme durumlarının önlenmesi, temel insan haklarından olan sosyal güvenlik hakkının korunabilmesi için, tarafların gösterdiği kanıtlarla yetinilmeyip gerek görüldüğünde kendiliğinden araştırma yapılarak delil toplanabileceği açıktır.
+İnceleme konusu davada bozma ilamına uyularak yapılan yargılamada istem reddedilmiş ise de, dosyada yer alan bilgi ve belgeler karar vermeye elverişli görünmemektedir. Bu bakımdan; dava konusu 27112 0101 0049796 048 02 94 sicil numaralı harita kadastro mühendisliği işyerine ait uyuşmazlık konusu tarihleri içerir dönem bordroları ve denetime ilişkin belgeler Kurumdan istenilmeli anılan bordrolarda bildirimleri yapılan sigortalıların hizmet cetvelleri getirtilerek tanık sıfatıyla bilgi ve görgüsüne başvurulmalı, bordrolar düzenlenmediği veya tüm aramalara karşın sigortalılara ulaşılamadığı takdirde aynı çevrede faaliyet yürüten işverenler ve çalışanlar yöntemince saptanarak tanık sıfatıyla dinlenilmeli, işyerinin ve davacının çalışmasının tam gün üzerinden gerçekleşip gerçekleşmediği, davacının çalışmasının evde mi yoksa işyerinde mi gerçekleştiği hususu ortaya konulmalı, belirlendiği takdirde tanık anlatımları arasındaki çelişkiler giderilmeli, çalışma kesintili gerçekleşmiş ise hak düşürücü süre yönünden irdeleme yapılmalı, toplanan tüm kanıtlar değerlendirildikten sonra elde edilecek sonuca göre hüküm kurulmalıdır.
+Bu maddi ve hukuki olgular göz önünde bulundurulmaksızın, mahkemece eksik inceleme ve araştırma sonucu yazılı şekilde karar verilmesi, usul ve yasaya aykırı olup bozma nedenidir.
+O halde, davacı vekilinin bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ: Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA, temyiz harcının istek halinde davacıya iadesine, 20.11.2014 gününde oybirliğiyle karar verildi.
