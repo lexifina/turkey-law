@@ -1,0 +1,13 @@
+15. Ceza Dairesi 2013/28524 E. , 2014/19387 K.
+
+"İçtihat Metni"Tebliğname No : 15 - 2012/160672
+MAHKEMESİ : Ilgın Asliye Ceza Mahkemesi
+TARİHİ : 20/03/2012
+NUMARASI : 2011/131 (E) ve 2012/50 (K)
+SUÇ : Nitelikli (yakarak) mala zarar verme
+
+Dosya incelenerek gereği düşünüldü;
+Mala zarar verme suçu başkasının mülkiyetinde bulunan taşınır veya taşınmaz malın kısmen veya tamamen yıkılması, tahrip edilmesi, yok edilmesi, bozulması kullanılamaz hâle getirilmesi veya kirletilmesiyle oluşur. Bu bakımdan, söz konusu suç, seçimlik hareketli bir suçtur. Yıkma, yalnızca taşınmazlar için söz konusudur. Taşınmazın önceki kullanış biçimine uygun olarak bir daha kullanılamaz duruma getirilmesini ifade eder. Yok etme, suça konu şeyin maddî varlığını ortadan kaldırmaktır. Bozma, suça konu şeyin, amacına uygun olarak kullanılması olanağını ortadan kaldırmaktır. Kirletme, başkasının binasının duvarına yazı yazmak, resim yapmak, afiş ve ilân yapıştırmak şeklinde gerçekleştirilmektedir.
+12.04.2011 tarihi saat: 03.31'de A. Petrol'den pet şişeye 4 litre kadar benzin aldığı tespit olunan sanığın; tescil sahibi S. A. olan ve fakat katılanın zilyedliğinde olduğu belirtilen ... plakalı park halindeki araca saat: 04.05'te benzin döküp ateşleyerek aynı tarihli tutanakta tespit olunduğu üzere sol arka tekerleği ve yakın çevresinin yanmasına neden olması eyleminin "nitelikli (yakarak) mala zarar verme" eylemini oluşturduğu iddia edilen somut olayda;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma ve kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın yerinde görülmeyen sair temyiz itirazlarının reddine, ancak; 28/06/2014 tarih ve 29044 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 6545 sayılı Kanun'un 65.maddesiyle 5237 sayılı TCK'nın 152/2-son maddesinde yapılan değişikliğe göre, mala zarar verme suçunun yakarak, yakıcı veya patlayıcı madde kullanılarak işlenmiş olması halinde arttırım miktarının öngörüldüğü bölümde yer alan, "verilecek ceza iki katına kadar artırılır" cümlesindeki "iki katına" ibaresinin çıkartılarak yerine "bir katına" ibaresinin eklenmiş olması karşısında ve mahkumiyet kararındaki arttırım oranı da dikkate alınarak, söz konusu yasa değişikliğine göre sanığın hukuki durumunun yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Kanunun 8/1.maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, 20/11/2014 tarihinde oybirliğiyle karar verildi.
