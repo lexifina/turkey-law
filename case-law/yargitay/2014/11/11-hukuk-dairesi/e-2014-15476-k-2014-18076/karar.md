@@ -1,0 +1,7 @@
+11. Hukuk Dairesi 2014/15476 E. , 2014/18076 K.
+
+"İçtihat Metni"MAHKEMESİ : İSTANBUL ANADOLU 1. FİKRÎ VE SINAÎ HAKLAR HUKUK MAHKEMESİ
+
+Asıl dava faydalı modele ve endüstriyel tasarıma tecavüz nedeniyle madde ve manevi tazminat istemine, birleşen dava ise endüstriyel tasarım ve faydalı model belgelerinin hükümsüzlüğü ile sicilden terkini istemlerine ilişkin olup mahkemece verilen yukarıda tarih ve numarası yazılı olup asıl davanın kısmen kabulüne, birleşen davanın ise reddine dair kararın Yargıtayca incelenmesi asıl davada davalı, birleşen davada davacı vekili tarafından istenilmekle dosya Dairemize intikal etmiş olup mümeyyiz taraf vekilinin 17/10/2014 tarihinde mahkemece tutulan tutanaktaki beyanıyla aynen tekrarladığı 17/10/2014 tarihli dilekçesiyle temyiz isteminden feragat ettiğini bildirdiği gözlenmiş olmakla dosya re'sen ele alındı, içindeki kağıtlar okundu, gereği görüşülüp düşünüldü:
+Feragat, HMK'nın 307. maddesi uyarınca istemde bulunanın talep sonucundan vazgeçmesidir. Mümeyyiz taraf vekilinin 17/10/2014 tarihli dilekçesi ve aynı tarihli imzalı beyanı temyiz talebinden vazgeçme mahiyetinde ve HMK'nın 74. maddesi de gözetildiğinde sonuç doğurucu niteliktedir. Bu itibarla, davalı-davacı vekilinin temyiz isteminin feragat nedeniyle reddine karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, asıl davada davalı-birleşen davada davacı vekilinin temyiz isteminin feragat nedeniyle REDDİNE, istek halinde aşağıda yazılı 812,10 TL harcın temyiz edene iadesine, 20/11/2014 tarihinde oybirliğiyle karar verildi.
