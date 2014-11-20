@@ -1,0 +1,5 @@
+15. Hukuk Dairesi 2014/549 E. , 2014/6688 K.
+
+"İçtihat Metni"Davacı ... Alüminyum San.ve Tic.A.Ş. ile davalılar ... Ltd. vs. arasındaki davadan dolayı ... 19. Asliye Ticaret Mahkemesince verilen 02.10.2013 tarih ve 2011/56-2013/242 sayılı hükmün duruşmalı olarak temyizen tetkiki davalı ... Ltd. vekili tarafından istenmiş olmakla duruşma için tayin edilen günde davacı vekili Avukat ... ile davalılar vekili Avukat ... geldi. Hazır bulunan taraflar avukatları dinlendikten sonra vaktin darlığından ötürü işin incelenerek karara bağlanması başka güne bırakılmıştı. Bu kere dosyadaki kağıtlar okunduktan sonra işin gereği konuşulup düşünüldü:
+- K A R A R -
+Birleşen dava dosyasında 16.09.2008 tarihli celsede davacı vekilinin 2 klasör halinde delillerini ibraz ettiği belirtildiğinden, davacı vekilinin 16.09.2008 tarihli cevaba cevap dilekçesine ekli delil listesinde yazılı delilleri içerdiği anlaşılan klasörlerin dava dosyasına eklenerek birlikte gönderilmesi için dosyanın mahalline GERİ ÇEVRİLMESİNE, 20.11.2014 gününde oybirliğiyle karar verildi.
