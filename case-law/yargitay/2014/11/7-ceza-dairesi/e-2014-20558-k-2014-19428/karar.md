@@ -1,0 +1,9 @@
+7. Ceza Dairesi 2014/20558 E. , 2014/19428 K.
+
+"İçtihat Metni"Tebliğname No : K.Y.B. - 2014/202161
+
+Cumhuriyet Gazetesinin 08/10/2013 tarihli nüshasında "Devlet Dökülüyor" ve "İşte Halkın Paraları" başlıklı yazı nedeniyle ilgilisi G.. B.. vekilinin vaki cevap ve düzeltme isteminin reddine dair, Ankara 12. Sulh Ceza Mahkemesinin 14/11/2013 tarihli ve 2013/1044 değişik iş sayılı kararma karşı yapılan itirazın keza reddine ilişkin, Ankara 25. Asliye Ceza Mahkemesinin 19/12/2013 tarihli ve 2013/502 değişik iş sayılı kararı aleyhine Yüksek Adalet Bakanlığından verilen 21.05.2014 gün ve 34976 sayılı kanun yararına bozma istemini içeren dava dosyası Yargıtay Cumhuriyet Başsavcılığının 10.06.2014 gün ve KYB. 2014-202161 sayılı ihbarnamesi ile daireye verilmekle okundu.
+Mezkür ihbarnamede;
+Dosya kapsamına göre; mahkemesince, düzeltme ve cevap hakkı ile ilgili olarak gerekli olan denetimin ve incelemenin yapılmasını temin anlamında mahkemeye sunulması gerekli olan 08/10/2013 tarihli gazete aslını sunmadığından bahisle talebin reddine, keza itirazın da reddine karar verilmiş ise de, 08/10/2013 tarihli gazete aslının temini hususunda tekzip talebinde bulunan tarafa süre verilebileceği gibi, mahkemece de bu eksikliğin giderilebileceği ve sonucunda esas hakkında bir karar verilebileceği gözetilmeden, itirazın bu yönden kabulü yerine yazılı şekilde reddine karar verilmesinde isabet görülmemiş ve 5271 sayılı Ceza Muhakemesi Kanununun 309. maddesi uyarınca anılan kararın bozulması lüzumu kanun yararına bozmaya atfen ihbar olunmuş bulunmakla Türk Milleti adına gereği görüşülüp düşünüldü;
+Yargıtay Cumhuriyet Başsavcılığının kanun yararına bozma istemine dayanan ihbarname içeriği yerinde görüldüğünden, Ankara 25.Asliye Ceza Mahkemesi'nin 19.12.2013 gün ve 2013/502 değişik iş sayılı kararının CMK.nun 309.maddesi uyarınca BOZULMASINA, müteakip işlemlerin mahallinde mahkemesince yapılmasına, 20.11.2014 günü oybirliğiyle karar verildi.
+A.
