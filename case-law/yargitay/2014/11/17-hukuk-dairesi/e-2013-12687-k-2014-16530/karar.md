@@ -1,0 +1,10 @@
+17. Hukuk Dairesi 2013/12687 E. , 2014/16530 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın kısmen kabul kısmen reddine dair verilen hükmün süresi içinde davalı ...Ş. vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+-K A R A R-
+Davacılar vekili, davalıya zorunlu mali sorumluluk sigorta poliçesi ile sigortalı motosikletle davacıların desteği idaresindeki motosikletin karıştığı kazada müvekkillerinin desteği ... in vefat ettiğini belirterek destekten yoksun kalma nedeni ile fazlaya dair haklarını saklı tutarak baba İbrahim için 11.000,00.-TL, anne ... için 13.500,00.-TL, cenaze ve defin gideri için 500,00.-TL olmak üzere toplam 25.000,00.-TL maddi tazminatın temerrüt tarihinden itibaren işleyecek yasal faizi ile tahsilini talep etmiş, talebini ıslah dilekçesi ile arttırmıştır.
+Davalı ...Ş. vekili, kusur oranında, gerçek zarardan, poliçe limiti ile sorumlu olduklarını, davacılara yapılan ödeme ile sorumluluklarının kalmadığını belirterek davanın reddini savunmuştur.
+Mahkemece, iddia, savunma, toplanan kanıtlara ve benimsenen bilirkişi raporuna göre; davalıya sigortalı araç sürücüsünün % 100 kusurlu olduğu kabul edilerek davanın kısmen kabul kısmen reddi ile anne ve baba için toplam 109.091,31.-TL maddi tazminatın 28.02.2011 tarihinden itibaren işleyecek yasal faizi ile tahsiline karar verilmiş; hüküm, davalı ...Ş. vekili tarafından temyiz edilmiştir.
+Dosya içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp değerlendirilmesinde, özellikle oluşa uygun olarak düzenlenen uzman bilirkişi raporunda belirtilen maddi tazminata ilişkin hesaplamanın hükme esas alınmasında bir usulsüzlük bulunmamasına göre, davalı... Sigorta A.Ş. vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddiyle usul ve yasaya uygun bulunan hükmün ONANMASINA ve aşağıda dökümü yazılı 5.612,02 TL kalan onama harcının temyiz eden davalıdan alınmasına 20.11.2014 gününde oybirliğiyle karar verildi.
