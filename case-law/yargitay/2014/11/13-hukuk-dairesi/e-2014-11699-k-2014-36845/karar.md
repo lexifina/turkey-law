@@ -1,0 +1,11 @@
+13. Hukuk Dairesi 2014/11699 E. , 2014/36845 K.
+
+"İçtihat Metni"
+
+... ... vekili avukat ... aralarındaki dava hakkında Gazipaşa Asliye Hukuk Mahkemesinden verilen 07/06/2013 gün ve 2013/71-360 sayılı hükmün davacı tarafından temyiz edilmesi üzerine dosya incelendi gereği konuşuldu.
+
+KARAR
+
+07.06.2013 günlü ilam temyiz eden tarafa 03.10.2013 tarihinde tebliğ edilmiş ve temyiz dilekçesi 21.10.2013 tarihinde verilmiştir.
+3156 sayılı Yasanın 20.madesiyle değiştirilen HUMK.nun 432/1 maddesi uyarınca yasanın yürürlüğe girdiği 6.4.1985 tarihinden itibaren verilen kararlarda temyiz süresi 15.gündür. Yargıtay İçtihadı Birleştirme Büyük Genel Kurulunun 1.6.1990 gün ve esas 1989/3. karar 1990/4 sayılı İçtihadı Birleştirme Kararı uyarınca temyiz süresi geçtikten sonra verilen temyiz dilekçesinin reddine karar verilmesi gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenle temyiz dilekçesinin REDDİNE, peşin alınan 24,30 TL. Temyiz harcının istek halinde iadesine, 20.11.2014 gününde oybirliğiyle karar verildi.
