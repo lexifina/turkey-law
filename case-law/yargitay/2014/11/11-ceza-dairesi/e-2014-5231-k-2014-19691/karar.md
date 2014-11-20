@@ -1,0 +1,10 @@
+11. Ceza Dairesi 2014/5231 E. , 2014/19691 K.
+
+"İçtihat Metni"Tebliğname No : 11 - 2013/39978
+MAHKEMESİ : Sivas 1. Asliye Ceza Mahkemesi
+TARİHİ : 27/12/2012
+NUMARASI : 2010/790 (E) ve 2012/729 (K)
+SUÇ : Mühür bozma
+
+Dosya arasında bulunan 25.05.2010 gün ve 587 seri numaralı kaçak/usulsüz elektrik tespit tutanağında söz konusu tutanağın 2. tutanak olduğu, 1. tutanağın ise 16.03.2010 tarihli olduğunun belirtilmesi, mahkumiyete esas alınan tutanağın ise yukarıda bahsi geçen 587 numaralı tutanakla yapılan tespit sonrasında yeniden mühürlemeye ilişkin aynı günlü tutanak olduğunun anlaşılması karşısında, 5237 sayılı TCK'nun 203/1. maddesinde düzenlenen mühür bozma suçunun gerçekleşmesi için önceden yapılmış usulüne uygun mühürleme bulunması gerektiği cihetle, gerçeğin kuşkuya yer bırakmayacak şekilde belirlenmesi, suç unsurlarının, zincirleme suç ve mükerrer dava olup olmadığının tespiti bakımından; suça konu sayacın 25.05.2010 tarihinden önce 587 seri numaralı kaçak/usulsüz elektrik tespit tutanağında belirtilen 16.03.2010 veya başka tarihlerde mühürlenip mühürlenmediğinin katılan kurumdan sorulması, varsa mühürleme ve kaçak/usulsüz elektrik tespit tutanaklarının tamamının asıl veya onaylı suretlerinin dosya arasına intikallerinin sağlanması, sanık hakkında aynı aboneliğine ilişkin olarak açılmış başka davalar bulunup bulunmadığı da araştırılarak mümkünse davaların birleştirilmesi, aksi halde davayı ilgilendiren delillerin onaylı suretlerinin dosya arasına alınması, suça konu tutanakları düzenleyen görevlilerin tanık sıfatıyla ayrıntılı beyanlarına başvurulduktan sonra toplanan tüm deliller birlikte değerlendirilmek suretiyle sanığın hukuki durumunun belirlenmesi gerekirken eksik incelemeyle yazılı şekilde hüküm kurulması,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca istem gibi BOZULMASINA, 20.11.2014 gününde oybirliği ile karar verildi.
