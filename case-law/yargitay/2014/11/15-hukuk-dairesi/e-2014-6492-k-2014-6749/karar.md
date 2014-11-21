@@ -1,0 +1,6 @@
+15. Hukuk Dairesi 2014/6492 E. , 2014/6749 K.
+
+"İçtihat Metni"Davacı ... Sistemleri ve Dış Tic. Koll. Şti. ile davalı ... Denizcilik San. ve Tic. Ltd. Şti. arasındaki davadan dolayı ... 5. Asliye Ticaret Mahkemesince verilen 17.04.2014 gün ve 2012/806-2014/122 sayılı hükmün Yargıtayca incelenmesi davalı vekili tarafından istenilmekle dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+Taraflar arasındaki uyuşmazlık, ticari satım akdinden kaynaklanmış olup satılan makinenin kaldırılması için teslim edilen kaldırma aparatının iade edilmediğinden bahisle açılan itirazın iptâli davasında dosyanın temyiz incelemesini yapma görevi Yüksek 19. Hukuk Dairesi'ne aittir. Mahkemenin hukuki nitelemesi de satım akdî biçimindedir. Eser sözleşmesi bulunmadığından dosyanın temyiz incelemesini yapmakla görevli 19. Hukuk Dairesine gönderilmesi gerekmiş ise de anılan Dairece de görevsizlik kararı verilmiş olduğundan görev uyuşmazlığının sonuçlandırılması için dosyanın Hukuk Daireleri Başkanlar Kurulu'na gönderilmesi uygun bulunmuştur.
+SONUÇ: Yukarıda açıklanan nedenlerle dosyanın görevli Yargıtay Yüksek Hukuk Daireleri Başkanlar Kurulu'na GÖNDERİLMESİNE, 21.11.2014 gününde oybirliğiyle karar verildi.
