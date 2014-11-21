@@ -1,0 +1,9 @@
+11. Hukuk Dairesi 2013/16389 E. , 2014/18153 K.
+
+"İçtihat Metni"MAHKEMESİ : İSTANBUL ANADOLU 4. ASLİYE TİCARET MAHKEMESİ
+TARİHİ : 08/07/2013
+NUMARASI : 2011/835-2013/405
+
+Taraflar arasında görülen şirket ortaklığının tasfiyesine ilişkin protokole dayalı alacak istemli davada İstanbul Anadolu 4. Asliye Ticaret Mahkemesi’nce verilen yukarıda tarih ve numarası yazılı davanın kabulüne dair kararın Yargıtayca incelenmesi davalılar vekili tarafından istenilmiş olmakla dava dosyası Dairemize gönderilmiş olup, bu aşamada davacılar vekili Av. T.. Ö..'un 31.10.2014 tarihli dilekçesiyle davadan feragat ettiğini bildirdiğinden dava dosyası re’sen ele alındı, gereği görüşülüp düşünüldü:
+Uyuşmazlık, tarafların üzerinde serbestçe tasarruf edebilecekleri nitelikte olup davadan feragat hüküm kesinleşinceye değin yapılabilir ve karşı tarafın kabulüne bağlı olmadığı gibi yapıldığı anda kesin hükmün sonuçlarını doğurur. Davacılar vekilinin davadan feragate ilişkin beyanının, usulen tevsik olunmak ve vekaletnamesinde HMK’nın 74. maddesinde belirtildiği biçimde feragat için özel yetkisi bulunmakla, HMK’nın 307 vd. maddeleri uyarınca sonuç doğurucu nitelikte olduğu anlaşılmış, Yargıtay İBK’nın 11.04.1940 gün ve 70 sayılı ve HGK’nın 21.11.1981 gün ve 1981/2-551 sayılı kararları uyarınca, öncelikle, davacılar vekilinin davadan feragatine ilişkin bir hüküm verilmesini teminen yerel mahkeme kararının bozulmasına karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle davacılar vekilinin feragatine yönelik bir karar verilmek üzere yerel mahkeme kararının BOZULMASINA, bozma sebep ve şekline göre davalılar vekilinin temyizden feragat dilekçesi hakkında karar verilmesine şimdilik yer olmadığına, ödedikleri temyiz peşin harcın istekleri halinde temyiz eden davacılara iadesine, 21.11.2014 tarihinde oybirliğiyle karar verildi.
