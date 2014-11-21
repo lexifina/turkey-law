@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2012/29455 E. , 2014/19881 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : Mahkumiyet
+
+Toplanan deliller karar yerinde incelenip yüklenen suçun sübutu kabul, soruşturma ve kovuşturma sonuçlarına uygun şekilde vasfı tayin, cezayı azaltıcı sebebin derecesi takdir kılınmış, savunma inandırıcı gerekçelerle reddedilmiş, 5271 sayılı CMK'nun 231. maddesinin uygulanmama gerekçesi gösterilmiş ve incelenen dosyaya göre hükümde bir isabetsizlik görülmemiş olduğundan, sanığın yerinde görülmeyen temyiz itirazlarının reddiyle hükmün istem gibi ONANMASINA, 21.11.2014 gününde oybirliğiyle karar verildi.
