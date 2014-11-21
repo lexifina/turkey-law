@@ -1,0 +1,15 @@
+{
+  "court": "Yargıtay",
+  "chamber": "Büyük Genel Kurulu",
+  "chamber_as_listed": "Büyük Genel Kurulu",
+  "esas_no": "2014/5",
+  "karar_no": "2014/18",
+  "decision_date": "2014-11-21",
+  "source_system": "Yargıtay Karar Arama",
+  "source_url": "https://karararama.yargitay.gov.tr/getDokuman?id=435861500",
+  "source_id": "435861500",
+  "source_sha256": "cb03d13f3353e557a4e7e40d2be02d87733c51722224cac969cbed402bce5f48",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row yargitay:435861500)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published by the Yargıtay (names replaced by \"...\")"
+}
