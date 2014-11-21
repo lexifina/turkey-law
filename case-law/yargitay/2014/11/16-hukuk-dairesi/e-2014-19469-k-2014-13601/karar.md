@@ -1,0 +1,8 @@
+16. Hukuk Dairesi 2014/19469 E. , 2014/13601 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ : KULLANIM KADASTROSU
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kullanım kadastrosu sırasında Aşağı ... Mahallesi çalışma alanında bulunan 851 ada 5 parsel sayılı 151.35 metrekare yüzölçümündeki taşınmaz, kadastro tutanağının beyanlar hanesine, 6831 sayılı Yasa'nın 2/B maddesi uyarınca orman sınırları dışına çıkarıldığı şerhi verilerek bahçe vasfıyla davalı Hazine adına tespit ve tescil edilmiştir. Davacı ... çekişmeli taşınmazın kendi kullanımında olduğu iddiasına dayanarak ve taşınmazın yüzölçümünün 400 metrekare olarak düzeltilmesi istemi ile dava açmıştır. Mahkemece yapılan yargılama sonunda davanın kısmen kabulüne, çekişmeli 851 ada 5 parsel sayılı taşınmazın uzman bilirkişi tarafından düzenlenen 8.7.2013 tarihli haritada (A) harfi ile gösterilen 99 metrekare yüzölçümündeki kısmının davacı ...'nin kullanımında olduğunun beyanlar hanesine şerh verilmesine, (B) ve (C) harfleri ile gösterilen kısımların 2/B maddesi uygulaması dışında ve 6686 parsel sayılı taşınmaz içinde kaldığı anlaşılmakla bu kısımlara ilişkin taleplerinin reddine karar verilmiş; hüküm, davacı ... tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı bakiye temyiz karar harcının temyiz edenden alınmasına, 21.11.2014 gününde oybirliği ile karar verildi.
