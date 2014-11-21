@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2014/3932 E. , 2014/23485 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Trafik güvenliğini taksirle tehlikeye sokma
+Hüküm : Beraat
+
+Trafik güvenliğini taksirle tehlikeye sokma suçundan sanığın beraatine ilişkin hüküm, katılan vekili tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü:
+TCK'nın 180. maddesinde “Deniz, hava veya demiryolu ulaşımında, kişilerin hayatı, sağlığı veya malvarlığı bakımından bir tehlikeye taksirle neden olma” halinin suç olarak tanımlanmış olup, suç, deniz, hava veya demiryolu ulaşımını tehlikeye taksirle neden olunması suretiyle işlenmektedir. Kişilerin taksirli davranışlarının; ulaşımda başkalarının hayat, sağlık veya malvarlığını tehlikeye düşürmesinin önlenilmesi amaçlanmıştır. Deniz, hava veya demiryolu ulaşımını tehlikeye düşürecek taksirli davranışlar, bu ulaşım araçlarını sevk ve idare edenlerce işlenebileceği gibi başkalarınca da işlenebilir. Mağdur, tehlikeye maruz kalan kişiler ve toplumdur. Suçun somut tehlikeyi içermesi nedeniyle, failin taksirli eylemi nedeniyle kişilerin hayat, sağlık veya malvarlığına yönelik tehlikenin olayda gerçekleşmiş olduğunun saptanması gerekir.
+Bu açıklamalar ışığında somut olay değerlendirildiğinde; ... A,Ş'de uçak bakım teknisyeni olarak çalışan sanığın, uçağın yanında bulunan ve bagaj taşımak için kullanılan çeki traktörünün boşalması üzerine, görevi olmadığı halde traktörü yerine götürmek üzere binip, ileri vites yerine yanlışlıkla geri vitese takarak henüz harekete geçmemiş olan uçağa çarpması şeklinde gerçekleşen olayda; uçak içindeki yolcuların can ve mal güvenliğine yönelik tehlike oluşmadığı anlaşılmakla, sanık hakkında beraat kararı verilmesinde isabetsizlik görülmemiş, tebliğnamede bozma öneren görüşe iştirak edilmemiştir.
+Yapılan yargılama sonunda,, yüklenen suçun kanuni unsurlarının oluşmadığı, gerekçeleri gösterilerek mahkemece kabul ve takdir kılınmış olduğundan, katılan vekilinin, suçun oluştuğuna ilişkin temyiz itirazlarının reddiyle, beraata ilişkin hükmün isteme aykırı olarak ONANMASINA, 21.11.2014 tarihinde oybirliği ile karar verildi.
