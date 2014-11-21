@@ -1,0 +1,14 @@
+12. Ceza Dairesi 2014/9146 E. , 2014/23522 K.
+
+"İçtihat Metni"Tebliğname no : 12 - 2013/390719
+Mahkemesi : Denizli 5. Asliye Ceza Mahkemesi
+Tarihi : 25/10/2013
+Numarası : 2013/175-2013/289
+Suç : Verileri hukuka aykırı olarak verme veya ele geçirme
+
+Verileri hukuka aykırı olarak verme veya ele geçirme suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanığın, denetim süresi içerisinde kasten yeni bir suçun işlemesi nedeniyle, sanık hakkında daha önce verilen hükmün açıklanması ile yetinilmesi gerekirken, sanık hakkında TCK’nın 62 ve 50/1-a maddesinin uygulanması, aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+Oluşa ve dosya kapsamına göre; katılan H..aba ve çocukları, telefon numarası, aile bağları gibi şahsi bilgilerinin bu sitede yayınlandığı ve katılanın tanımadığı kişiler tarafından birçok defalar telefon ile cinsel nitelikli sözler ile tacizde bulunulması şeklinde gerçekleşen olayda;
+Sanık A..hakkında, temyiz dışı diğer sanık ile birlikte verileri hukuka aykırı olarak verme veya ele geçirme suçunu işlediği iddiasıyla açılan davada; sahte profilin, sanık A..’nin katılanla evli olduğu dönemde birliktelik yaşadığı temyiz dışı diğer sanık H...’ın yaşadığı evde bulunan ve H.. adına kayıtlı telefon ve internet hattının bağlı olduğu bilgisayardan oluşturulduğunun tespit edildiği, bu bilgisayarda aynı zamanda her iki sanığa ait görüntülerin bulunduğu, sanık H.. A..ın kaldığı evin kira ve tüm masraflarının sanık A..tarafından karşılandığı, evin bir anahtarının da sanık A..'de olduğu ve diğer sanık ile sık sık bu evde bir araya gelerek birlikte yaşadıklarının, sanıkların her ikisinin de kabulünde olup, eylemin evde bulunan bilgisayardan gerçekleştirildiğinin tespit edildiği olayda; sanık hakkında, verileri hukuka aykırı olarak verme veya ele geçirme suçundan mahkumiyet kararı verilmesinde bir isabetsizlik görülmemiş, ancak;
+Hükmün açıklanmasından önce 02.07.2012 tarihinde kabul edilip, 28344 sayılı Resmi Gazete'de yayımlanarak ve 05.07.2012 tarihinde yürürlüğe giren 6352 sayılı Yargı Hizmetlerinin Etkinleştirilmesi Amacıyla Bazı Kanunlarda Değişiklik Yapılması ve Basın Yoluyla İşlenen Suçlara İlişkin Dava ve Cezaların Ertelenmesi Hakkında Kanunun Geçici 1. maddesi ile, "31/12/2011 tarihine kadar, basın ve yayın yoluyla ya da sair düşünce ve kanaat açıklama yöntemleriyle işlenmiş olup; temel şekli itibarıyla adlî para cezasını ya da üst sınırı beş yıldan fazla olmayan hapis cezasını gerektiren suçlar bakımından "kovuşturmanın ertelenmesi" kurumunun düzenlenmesi karşısında, TCK'nın 7/2 maddesi de gözetilerek, sanığın hukuki durumunun değerlendirilmesi zorunluluğuna uyulmaması,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu nedenle yerinde görüldüğünden, 5320 sayılı Kanun'un 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca, hükmün BOZULMASINA, 21/11/2014 tarihinde oybirliğiyle karar verildi.
