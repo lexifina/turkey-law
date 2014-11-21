@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2013/15623 E. , 2014/23534 K.
+
+"İçtihat Metni"Tebliğname no : 7 - 2011/311717
+Mahkemesi : Yeşilhisar Asliye Ceza Mahkemesi
+Karar Tarihi : 26/04/2011
+Numarası : 2010/138-2011/115
+Suç : 2863 sayılı Kanuna aykırılık
+
+2863 sayılı Kanuna aykırılık suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+21/09/2010 tarihli tutanak ile, Kayseri Kültür ve Tabiat Varlıklarını Koruma Kurulu'nun 26/05/1993 tarih ve 1493 sayılı kararı ile 1. derece doğal sit olarak tescilli S. S.. sınırları içerisinde bulunan .. nolu mera vasıflı parselin etrafını 1 metre yüksekliğinde tel örgü ile çevirerek hayvan barınağı (sundurma) olarak kullandığı iddiasıyla sanık hakkında 2863 ile 2873 sayılı Kanunlara aykırılık ve hakkı olmayan yere tecavüz suçlarından 24/09/2010 tarihli iddianame ile dava açıldığı ve Yeşilyurt Asliye Ceza Mahkemesinin 2010/138 sayılı esasına kaydedildiği, bu dosyada yapılan 17/01/2011 tarihli keşif sonrası düzenlenen bilirkişi raporunda, beton direklerin kaldırılarak meraya tecavüzün sonlandırıldığı, sundurmanın 3 yıllık olduğu, beton yemliğin (yalağın) ise 2010 yılı Eylül ayının ilk haftasında yapılmış olduğunun tespit edildiği; sanık hakkında 25/11/2010 tarihli suç tutanağına istinaden 02/02/2011 tarihli iddianame ile de sanık hakkında .. ve .. nolu parsellerin etrafına betonarme yemlik (yalak) yapmak suretiyle fiziki ve inşai müdahalede bulunduğu iddiasıyla dava açıldığı ve Yeşilyurt Asliye Ceza Mahkemesinin 2010/22 sayılı esasına kaydedildiği ve her iki dava dosyasının birleştirilmesine karar verildiği, 02/02/2011 tarihli iddianamenin konusunu oluşturan betonarme yemliğin, 24/09/2010 tarihli iddianame düzenlenmeden önce yapıldığının dosya kapsamında mevcut bilirkişi raporu ile sabit olduğu ancak müdahalenin tutanağa bağlanmadığı anlaşılmakla TCK 43. maddede açıklanan zincirleme suçun unsurlarının oluşmadığı gözetilmeksizin sanık hakkında fazla ceza tayini,
+Kanuna aykırı olup, sanığın temyiz itirazları bu nedenle yerinde görüldüğünden, 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince, hükmün isteme uygun olarak BOZULMASINA, 21/11/2014 tarihinde oybirliğiyle karar verildi.
