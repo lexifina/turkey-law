@@ -1,0 +1,9 @@
+22. Hukuk Dairesi 2014/32739 E. , 2014/33067 K.
+
+"İçtihat Metni"MAHKEMESİ : Ankara 17. İş Mahkemesi
+TARİHİ : 18/09/2014
+NUMARASI : 2013/505-2014/604
+
+Y A R G I T A Y K A R A R I
+
+Dosya içeriğine göre kararı temyiz eden davacının, peşin ödemesi gereken temyiz yoluna başvuru harcını yatırdığı ancak temyiz karar harcını ödemediği anlaşılmaktadır. Bu durumda, peşin alınması gereken temyiz karar harcının kanunda öngörülen yedi günlük kesin süre içinde ödenmesi, aksi halde temyiz başvurusundan vazgeçilmiş sayılacağı konusunda 6100 sayılı Hukuk Muhakemeleri Kanunu'nun geçici 3. maddesi uyarınca uygulanmasına devam olunan mülga1086 sayılı Hukuk Usulü Muhakemeleri Kanunu'nun 434. maddesi uyarınca davacı tarafa muhtıra çıkartılarak kanuni süre beklendikten sonra gönderilmesi için dosyanın mahkemesine GERİ ÇEVRİLMESİNE 24.11.2014 tarihinde oybirliği ile karar verildi
