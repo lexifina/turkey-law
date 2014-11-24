@@ -1,0 +1,10 @@
+(Kapatılan) 18. Hukuk Dairesi 2014/9459 E. , 2014/16765 K.
+
+"İçtihat Metni"Davacı ... ile davalı ... aralarındaki eğitim ve öğretim giderinden kaynaklanan borcun 24.162,70 TL'sinden borçlu olmadığının tespiti davasına dair Ankara 21.Asliye Hukuk Mahkemesinden verilen 26.06.2013 günlü ve 2013/87-2013/300 sayılı hükmün bozulması hakkında Dairece verilen 04.03.2014 günlü ve 2014/1828-3918 sayılı ilama karşı davacı vekili tarafından karar düzeltme isteminde bulunulmuştur.
+Bu isteğin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+Davacı vekilinin karar düzeltme istemi üzerine dosya ve eklerinin yeniden incelenmesi sonucunda, mahkeme kararının aşağıda belirtilen yasal düzenleme uyarınca da bozulması gerektiği anlaşılmakla davacı vekilinin karar düzeltme isteminin kabulü ile Dairemizin 04.03.2014 gün ve 2014/1828 Esas-2014/3918 Karar sayılı ilamının sonundaki "doğru görülmemiştir" ibaresinden sonra gelmek üzere ayrı bir paragraf olarak;
+"Ayrıca;
+Dava, 926 sayılı Türk Silahlı Kuvvetleri Personel Kanunu'ndan kaynaklanan borcun bir bölümünden borçlu olmadığının tespitine ilişkin olup, taraflar arasındaki uyuşmazlığa davacıdan alınacak tazminatın tespitine dair esasları düzenlemesi nedeniyle uygulanması gereken, 17.12.2005 tarihinde yürürlüğe giren Türk Silahlı Kuvvetleri Personelinin Öğrenim, Eğitim ve Yetiştirme Masraflarının Tespitine Dair Yönetmeliğin 5. maddesinin (a) bendinde; 09.11.2013 günlü Resmi Gazete'de yayımlanarak yürürlüğe girmiş bulunan Türk Silahlı Kuvvetleri Personelinin Öğrenim, Eğitim ve Yetiştirme Masraflarının Tespitine Dair Yönetmelikte Değişiklik Yapılmasına Dair Yönetmelik'in 1. maddesi ile yapılan düzenleme çerçevesinde değerlendirilip oluşacak sonuç doğrultusunda bir karar verilmek üzere mahkeme hükmünün bozulması gerekmiştir." kısmının eklenmesi suretiyle ilave bozma yapılmasına, davacı vekilinin sair karar düzeltme istemlerinin reddine, karar düzeltme harcının istek halinde düzeltme isteyene iadesine, 24.10.2014 gününde oybirliğiyle karar verildi.
