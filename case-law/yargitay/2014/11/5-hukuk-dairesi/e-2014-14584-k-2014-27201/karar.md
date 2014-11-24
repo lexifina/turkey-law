@@ -1,0 +1,19 @@
+5. Hukuk Dairesi 2014/14584 E. , 2014/27201 K.
+
+"İçtihat Metni"MAHKEMESİ : Midyat 2. Asliye Hukuk Mahkemesi
+TARİHİ : 13/02/2014
+NUMARASI : 2013/78-2014/32
+
+Taraflar arasındaki kamulaştırmasız el atılan taşınmaz bedelinin tahsili davasından dolayı yapılan yargılama sonunda: Davanın kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca incelenmesi, taraf vekillerince verilen dilekçeler ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+- K A R A R –
+Dava, kamulaştırmasız el atılan taşınmaz bedelinin tahsili istemine ilişkindir.
+Mahkemece davanın kabulüne karar verilmiş; hüküm, taraf vekillerince temyiz edilmiştir.
+Bilirkişi incelemesi yaptırılmıştır. Alınan rapor hüküm kurmaya elverişli değildir. Şöyle ki;
+1-Kamulaştırmasız el atma davalarına Kamulaştırma Kanununun değer biçmeye ilişkin hükümleri kıyasen uygulanır. Kamulaştırma Kanununun 11/1-g maddesi uyarınca, arsalara değerlendirme gününden önceki özel amacı olmayan satışlara göre bedel biçilmesi gerekir. Bu itibarla, emsal satışların değerlendirme tarihlerindeki karşılıklarının fiyat artış endekslerinin uygulanması suretiyle tespiti, bundan sonra emsal ile dava konusu taşınmazın eksik ve üstün yönlerinin neler olduğu ve oranları açıklanmak suretiyle dava konusu taşınmaza değer biçilmesi gerekir.
+Belediye Başkanlığından gelen yazı cevabına göre dava konusu taşınmazın emlak vergi değerinin 7,13-TL, değerlendirmeye esas alınan emsal taşınmazın emlak vergi değerinin ise 41,60-TL olduğu belirtilmesine karşın,hükme esas alınan bilirkişi raporunda , dava konusu taşınmazın emsal taşınmazdan daha değerli olduğu belirtilerek, dava konusu taşınmaza fazla değer biçildiğinden bu rapora göre hüküm kurulması mümkün değildir.
+Bu nedenle, taraflara dava konusu taşınmaza yakın bölgeden, benzer yüzölçümlü ve yakın tarihli satışları bildirmeleri için imkan tanınması, lüzumu halinde resen emsal celbi yoluna gidilmesi ve emsal kabul edilecek taşınmazlarla, dava konusu taşınmazın Arsa Metrekare Rayiç Bedeli Takdir Komisyonunca belirlenen emlak vergisine esas olan m2 değerlerinin de ilgili Belediye Başkanlığı Emlak Vergi Dairesinden istenip, birbirlerine üstünlük oranları yönünden de inceleme yapılarak bu emsallere göre değer biçilmesi için yeniden oluşturulacak bilirkişi kurulu ile keşif yapılarak sonucuna göre hüküm kurulması gerektiğinin düşünülmemesi,
+2-Dava konusu taşınmazın, davalı K.. M..nce daha önce kamulaştırıldığı iddia edilmiş, taşınmaza ilişkin kamulaştırma planını gösterir kroki ve istimlak haritasının idareden temin edilerek, zemine uygulanmak suretiyle mahallinde yeniden oluşturulacak bilirkişi kurulu eşliğinde keşif yapılarak, idarece daha önce taşınmazın kamulaştırılan kısmı ile iş bu davaya konu edilen bölümün aynı yer olup olmadığı araştırılıp, aynı yer olduğunun anlaşılması halinde usulüne uygun bir kamulaştırma işlemi yapılıp yapılmadığı araştırılıp, sonucuna göre karar verilmesi gerekirken, eksik inceleme ile hüküm kurulması,
+3-Fen Bilirkişi raporu, dosyaya sunulan imar paftası ve krokilerden, dava konusu taşınmazlara imar planına uygun olarak el atılması nedeniyle fiilen imar uygulamasına başlanıldığından, proje bütünlüğü açısından fiili el atmanın gerçekleştiğinin kabul edilmesi gerekir. Bu nedenle imar planında yol ve kanal olan taşınmazın tamamının bedeline hükmedilmesi gerekirken, sadece el atılan kısımların bedeline hükmedilmesi,
+4-Davalı K.. M.. harçtan muaf olduğu halde, aleyhine harca hükmedilmesi,
+Doğru görülmemiştir.
+Taraf vekillerinin temyiz itirazları yerinde olduğundan hükmün açıklanan nedenlerle H.U.M.K.nun 428. maddesi gereğince BOZULMASINA, davacıdan peşin alınan temyiz harcının istenildiğinde iadesine ve temyize başvurma harcının Hazineye irad kaydedilmesine, 24.11.2014 tarihinde oybirliği ile karar verildi.
