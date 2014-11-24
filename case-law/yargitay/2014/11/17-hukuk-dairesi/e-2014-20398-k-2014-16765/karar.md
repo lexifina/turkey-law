@@ -1,0 +1,9 @@
+17. Hukuk Dairesi 2014/20398 E. , 2014/16765 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın reddine dair verilen hükmün, süresi içinde davacı ... şirketi vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+-K A R A R-
+Davacı vekili, müvekkili nezdinde zorunlu mali sorumluluk sigortalı olan ve davalıların işleteni ve sürücüsü oldukları aracın alkollü olarak kullanılması sırasında kırmızı ışık ihlali nedeniyle meydana gelen kazada zarar gören karşı araç malikine hasar tazminatı ödendiğini, kazanın sigorta teminatı kapsamı dışında kalması nedeniyle ödenen tazminatın rücuen tahsili için davalılar hakkında 8.496 TL asıl alacak 290,49 TL işlemiş faiz olmak üzere toplam 8.786,49 TL üzerinden başlatılan icra takibine davalıların itiraz ettiklerini belirterek, itirazın iptali ile takibin devamına ve icra inkar tazminatının davalılardan tahsiline karar verilmesini talep etmiştir.Davalılar vekili, kazanın münhasıran alkolün etkisiyle meydana gelmediğini, sürücünün alkol oranının yasal sınırların altında olduğunu, kusur oranını kabul etmediklerini öne sürerek, davanın reddini savunmuştur.
+Mahkemece, kazanın münhasıran alkolün etkisiyle meydana gelmediği gerekçesiyle davanın reddine karar verilmiş; hüküm, davacı ... şirketi vekili tarafından temyiz edilmiştir.
+Dosya içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde, dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre davacı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddiyle usul ve yasaya uygun bulunan hükmün ONANMASINA, aşağıda dökümü yazılı 25,20 TL peşin harcın onama harcına mahsubuna, 24.11.2014 günü oybirliğiyle karar verildi.
