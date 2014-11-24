@@ -1,0 +1,6 @@
+21. Hukuk Dairesi 2014/22523 E. , 2014/24897 K.
+
+"İçtihat Metni"MAHKEMESİ :İş Mahkemesi
+KARAR
+Dosya kapsamından, Dairemizin 23.09.2014 tarihli geri çevirme kararında “gerekçeli kararın davalı ...'nin mernis sisteminde kayıtlı adresine Tebligat Kanunu'nun 21. maddesine göre yöntemince tebliğ edilmesi” hususunun da eksiklik olarak belirtildiği, Mahkemenin bu geri çevirme kararı sonrasında dosyaya bir sureti eklediği “Mahkeme adres araştırma formu” adlı belgede davalı ...'nin mernis sisteminde kayıtlı adresinin bulunmadığı gerekçesi ile geri çevirme kararı gereğini yapmadan dosyayı yeniden Dairemize gönderdiği, oysa ki gerek 21.02.2011 tarihli duruşma zaptına gecen ifadelerden gerekse dosyada davalı ... ait olan nüfus kayıt belgesinden bu davalının mernis adresinin “726 Sk.Yenikent Mah.No:18 K:3 Osmangazi” adresinin olduğu anlaşılmaktadır. Hal böyle olunca 23.09.2014 tarihli geri çevirme kararının eksik olarak yerine getirildiği açıktır.
+Bunun yanında dosyada 21.07.2010 tarihli iş kazası iddiasına ilişkin SGK Rehberlik ve Teftiş Kurulunca yapılan iş kazası tahkikat raporunun da bulunmadığı anlaşılmakla belirtilen bu iki husustaki eksikliklerin giderilmesi için dosyanın mahalline yeniden geri çevrilmesine 24.11.2014 gününde oy birliğiyle karar verildi.
