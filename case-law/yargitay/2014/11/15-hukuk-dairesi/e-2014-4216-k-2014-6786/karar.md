@@ -1,0 +1,5 @@
+15. Hukuk Dairesi 2014/4216 E. , 2014/6786 K.
+
+"İçtihat Metni"Davacı ... (...) Harita İnş. Tic. ve San. Ltd. Şti. ile davalı ... Nak. İnş. Turizm Tarım Ürn. Paz. San. ve Tic. Ltd. Şti. arasındaki davadan dolayı ... 1. Asliye Ticaret Mahkemesince verilen 06.11.2012 gün ve 2007/167-2012/485 sayılı hükmü onayan Dairemizin 28.04.2014 gün ve 2013/3473-2014/2911 sayılı ilamı aleyhinde davalı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+Davada 31.480,00 TL'nin tahsili talep edilmiş, 9.860,00 TL'ye hükmedilmiştir. 14.7.2004 gün ve 5219 sayılı Yasa'nın 2 A-e maddesiyle değiştirilen HUMK'nın 440. maddesi uyarınca 01.01.2014 tarihinden itibaren miktar ve değeri 11.530,00 TL'den az olan davalara ait hükümlerin onanması veya bozulmasına ilişkin Yargıtay Kararlarına karşı “karar düzeltme” yoluna başvurulamayacağından karar düzeltme dilekçesinin REDDİNE, istek halinde karar düzeltme peşin harcının karar düzeltme isteyen davalıya geri verilmesine, 24.11.2014 gününde oybirliğiyle karar verildi.
