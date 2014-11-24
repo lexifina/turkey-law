@@ -1,0 +1,13 @@
+2. Ceza Dairesi 2014/10963 E. , 2014/27752 K.
+
+"İçtihat Metni"Tebliğname No : 2 - 2013/240418
+MAHKEMESİ : İstanbul 43. Asliye Ceza Mahkemesi
+TARİHİ : 25/04/2013
+NUMARASI : 2011/840 (E) ve 2013/216 (K)
+SUÇ : Karşılıksız yararlanma
+
+Dosya incelenerek gereği düşünüldü;
+Dosya içeriğine göre diğer temyiz itirazları yerinde görülmemiştir. Ancak;
+1)05.07.2012 tarihinde 28344 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 6352 sayılı Yargı Hizmetlerinin Etkinleştirilmesi Amacıyla Bazı Kanunlarda Değişiklik Yapılması Ve Basın Yoluyla İşlenen Suçlara İlişkin Dava ve Cezaların Ertelenmesi Hakkında Kanunun Geçici 2. maddesinin 1. ve 2. fıkrası hükümleri birlikte ele alınıp değerlendirildiğinde, “yapılan değişiklikle amaçlananın bu kapsam dahilindeki suçlar bakımından, kurum zararının ödenmesi halinde, suçun sanık veya sanıkları hakkında ceza verilmesine yer olmadığı kararı verilerek işin esasına girilmesinin önlenmesi” olduğu değerlendirilip, yargılama sırasında, sanığın kullandığı kaçak elektriğin normal tarifeye göre değeri hesaplanarak gerçek kurum zararının belirlenmemiş olması da dikkate alınarak, katılan kurumun zararının bilirkişi marifetiyle kesin olarak tespiti ile sanığa "belirlenecek makul süre içerisinde, gerçek kurum zararını giderdiği takdirde, hakkında ceza verilmesine yer olmadığı kararı verileceği hususuna" dair bildirimde bulunularak, sonucuna göre sanığın hukuki durumunun takdir ve tayininin gerekli olduğunun gözetilmemesi,
+2)14.09.2011 tarihli suç tutanağına göre “idareye kayıtsız sayaçtan elektrik kullanıldığının” belirtildiğinin anlaşılması karşısında, kuruma kaydı bulunmayan sayacın kullanıcı tarafından istenildiği zaman değiştirilmesinin mümkün olduğu dikkate alınarak, karşılıksız yararlanma kastının bulunup bulunmadığının tespiti yönünden, öncelikle sayacın hangi tarihte takıldığı vetutanağa konu yerde ne zamandan beri faaliyette bulunduğu araştırılıp sayaca herhangi bir müdahalenin bulunup bulunmadığı da belirlendikten sonra, kurulu güç ile sayaçta belirlenen endeks karşılaştırılıp tüketim miktarının orantılı olup olmadığı belirlenerek, tutanak tarihinden önceki son endeks okuma veya kontrol tarihi de araştırılmak suretiyle kaçak kullanım süresi tespit edilerek, bu konuda uzman bilirkişiden rapor alındıktan sonra karşılıksız yararlanma kastının bulunup bulunmadığının ve sanığın hukuki durumunun buna göre değerlendilimesi gerektiğinin gözetilmeyerek bilirkişinin 2 gün üzerinden yaptığı hesaplamaya dayalı olarak eksik inceleme ile yazılı şekilde karar verilmesi,
+Bozmayı gerektirmiş, katılan vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu sebeplerden dolayı istem gibi BOZULMASINA, 24.11.2014 tarihinde oybirliğiyle karar verildi.
