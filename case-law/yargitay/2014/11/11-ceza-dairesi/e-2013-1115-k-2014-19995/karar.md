@@ -1,0 +1,10 @@
+11. Ceza Dairesi 2013/1115 E. , 2014/19995 K.
+
+"İçtihat Metni"Tebliğname No : 11 - 2011/12004
+MAHKEMESİ : Kahramanmaraş 3. Asliye Ceza Mahkemesi
+TARİHİ : 19/03/2010
+NUMARASI : 2009/479 (E) ve 2010/274 (K)
+SUÇ : Resmi belgede sahtecilik
+
+Mağdura ait dükkana gelen sanığın şirketi için 3.861 TL'lik alışveriş yapıp ödemeyi 4.600 TL bedelli suça konu çek ile yapmak istediği, mağdurun çeke güvenerek 142 TL değerindeki telefonu sanığa teslim ettiği, diğer malzemeleri çeki kontrol ettikten sonra vereceğini söyleyip teslim etmediği, çeki kontrol ettiğinde çalıntı olduğunu öğrenmesi üzerine sanığı arayıp bildirdiği, sanığın, suça konu çeki B. A.'dan alacağına karşılık aldığını, çalıntı olduğunu bilmediğini savunduğu, B. A.'nın da suça konu çeki A. Ş.'den aldığını ve borcuna karşılık olarak sanığa verdiğini beyan ettiği olayda sanık Fatih hakkında mağdura karşı eylemi nedeniyle dolandırıcılık, Barbaros Azkara hakkında ise dolandırıcılık ve resmi belgede sahtecilik suçlarından Kahramanmaraş Cumhuriyet Başsavcılığının 28.12.2006 tarih 2006/4373 Esas sayılı iddianamesiyle açılan ve Kahramanmaraş 2. Ağır Ceza Mahkemesi'nin 2007/13 Esasına kayıt edilip görülen davanın yargılaması neticesinde, resmi belgede sahtecilik suçundan Barbaros Azkara'nın mahkumiyetine karar verildiği, UYAP üzerinden yapılan sorgulamada anılan kararın 15. Ceza Dairesinin 18.09.2013 tarih ve 2013/13583 Karar sayılı ilamı ile eksik inceleme nedeniyle bozulmasına karar verildiği anlaşılmakla; akıbetinin araştırılarak derdest olduğunun anlaşılması halinde, bu dosya ile birleştirilmesi, mümkün değil ise anılan bozma kararı doğrultusunda toplanan ve bu davayı ilgilendiren delillerin onaylı örnekleri dava dosyasına aktarılıp toplanan tüm delillerin birlikte değerlendirilerek sonucuna göre sanığın hukuki durumunun takdir ve tayininde zorunluluk bulunması
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 24.11.2014 gününde oybirliği ile karar verildi.
