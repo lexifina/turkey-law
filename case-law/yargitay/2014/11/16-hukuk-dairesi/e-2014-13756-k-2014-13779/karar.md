@@ -1,0 +1,8 @@
+16. Hukuk Dairesi 2014/13756 E. , 2014/13779 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ : TAPU İPTALİ VE TESCİL
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sonucu ... Köyü çalışma alanında bulunan 179 ada 453 parsel sayılı 1.724.178.38 metrekare yüzölçümündeki taşınmaz devletin hüküm ve tasarrufu altında bulunan yerlerden olması nedeniyle ham toprak vasfıyla ... adına tespit ve tescil edilmiştir. Davacı ... taşınmazın bir bölümü için miras yoluyla gelen hakka ve kazandırıcı zamanaşımı zilyetliğine dayanarak tapu iptal ve tescil istemiyle dava açmıştır. Mahkemece yapılan yargılama sonunda davanın kabulü ile çekişmeli 179 ada 453 parsel sayılı taşınmazın fen bilirkişi raporunda (A), (B), (C), (D), (E), (F), (G), (H), (I), (J), (K), (L), (M) harfleri ile gösterilen ve 2.677.69, 956.78, 1.258.07, 2.692.96, 4.296.42, 3.447.28, 785.87, 2.493.33, 21.246.69, 470.36, 312.34, 1.905.39, 4.841.99 metrekare yüzölçümündeki yerlerin davalı ... adına olan tapu kaydının iptali ile davacı ... adına tapuya tesciline karar verilmiş; hüküm, davalı ... vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, ... harçtan muaf olduğundan harç alınmasına yer olmadığına, 24.11.2014 gününde oybirliği ile karar verildi.
