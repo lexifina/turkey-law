@@ -1,0 +1,11 @@
+11. Ceza Dairesi 2013/3335 E. , 2014/19994 K.
+
+"İçtihat Metni"Tebliğname No : 11 - 2010/306190
+MAHKEMESİ : Nevşehir 1. Asliye Ceza Mahkemesi
+TARİHİ : 08/04/2010
+NUMARASI : 2009/348 (E) ve 2010/167 (K)
+SUÇ : 213 sayılı Yasaya aykırılık
+
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma sonuçlarına uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre katılan vekilinin yerinde görülmeyen sair temyiz itirazlarının reddine, ancak;
+Sanık hakkında, hükmün açıklanmasının geri bırakılmasına yer olmadığına karar verilirken, 5271 sayılı CMK’nun 231. maddesinde sayılan nesnel (objektif) ve öznel koşulların değerlendirilip buna ilişkin gerekçelerin gösterilmesi gerektiği, sanığın adli sicil kaydına göre sabıkasız olduğu, dolayısıyla hükmün açıklanmasının geri bırakılmasına karar verilmesi için aranan 5271 sayılı CMK’nun 231/6-a maddesinde gösterilen, “kasıtlı suçtan mahkum olmama” nesnel (objektif) koşulunun bulunduğu, aynı Yasanın 231/6-c maddesinde gösterilen ve hükmün açıklanmasının geri bırakılmasına ilişkin nesnel (objektif) koşullardan bir diğeri olan suçun işlenmesi ile mağdurun veya kamunun uğradığı zararın aynen iade, suçtan önceki hale getirme veya tazmin suretiyle tamamen giderilmesinde esas alınacak zararın, kanaat gerici basit bir araştırmayla belirlenecek maddi zarar olduğu, manevi zararın bu kapsama dahil edilmemesi gerektiği, somut olayda sanığa yüklenen suçtan dolayı doğrudan herhangi bir zarar doğmadığı ve olumlu kişilik özellikleri nedeniyle takdiri indirim hükümlerinin uygulandığı ve cezasının ertelendiği de gözetilerek, sanık hakkında 5271 sayılı CMK’nun 231. maddesinin 6. fıkrasının (b) bendinde belirtilen, “sanığın kişilik özellikleri ile duruşmadaki tutum ve davranışları” göz önünde bulundurularak sonucuna göre sanığın hukuki durumunun belirlenmesi gerekirken, katılan kurumun zararı giderilmediği biçimindeki yasal ve yeterli olmayan gerekçe ile sanık hakkında hükmün açıklanmasının geri bırakılmasına yer olmadığına karar verilmesi,
+Yasaya aykırı, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 24.11.2014 gününde oybirliği ile karar verildi.
