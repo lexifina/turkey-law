@@ -1,0 +1,10 @@
+13. Hukuk Dairesi 2014/41273 E. , 2014/37116 K.
+
+"İçtihat Metni"
+... vekili avukat ... ile Vakıflar Bankası vekili avukat ... Karaarslan Ezer aralarındaki alacak davası hakkında ... 1.Asliye Hukuk Mahkemesinden (Tüketici Mahkemesi sıfatıyla) verilen 04/09/2014 gün ve 2014/328-668 sayılı hükmün davalı avukatı tarafından temyiz edilmesi üzerine dosya incelendi gereği konuşuldu.
+
+KARAR
+Davacı, davalı bankadan konut kredisi kullandığını, dosya masrafı adı altında alınan 1.000,00 TL nin yargılama sırasındada talep ettiği miktarı arttırarak 1.695,00 TL nin davalıdan tahsilini istemiştir. Mahkemece davanın kabulüne 1.695,00 TL nin dava tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan tahsiline karar verilmiş olup; hüküm, davalı tarafından temyiz edilmiştir.
+
+14.7.2004 günlü ve 5219 sayılı yasa ile HUMK.nun 427/2 maddesindeki temyiz ile ilgili parasal sınır 1.000.000.000 TL, 5236 sayılı yasanın 19. maddesi uyarınca 1.1.2014 tarihinden itibaren 1.890,00 TL.ye çıkarılmıştır. Anılan yasada derdest davalar yönünden ne şekilde uygulanacağı yönünde açık bir uygulama hükmü bulunmamakta ise de Yargıtay Hukuk Genel Kurulunun 23.2.2005 gün ve esas 2005/13-32, karar 2005/85 sayılı kararı uyarınca yerel mahkemelerce kurulan hükümlerin temyizinin ve temyiz incelemesi sonucunda Yargıtay daireleri ya da Hukuk Genel Kurulunca verilen kararlara karşı karar düzeltme yoluna gidilmesi durumunda temyiz ya da karar düzeltme istemi hangi karara yönelik ise, o karar tarihinde yürürlükte bulunan kanun hükmünün esas alınacağı belirtilmiştir. Davalı tarafından temyiz edilen bölüm 1,695,00 TL olup karar tarihi itibariyle 1.890,00 TL.yi geçmediğinden HUMK.nun 5219 sayılı yasa ile değiştirilen 427.maddesinin 2.fıkrası gereğince davalının temyiz hakkı bulunmamaktadır. O nedenle miktar itibariyle kesin olan hükme ilişkin temyiz dilekçesinin reddine karar verilmesi gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenle temyiz dilekçesinin REDDİNE, peşin alınan harcın istek halinde iadesine, 24.11.2014 gününde oybirliğiyle karar verildi.
