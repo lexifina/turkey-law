@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2014/19011 E. , 2014/19915 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : Sanıklar ..., ..., ... : Beraat
+
+Katılan kurum vekilinin 27.06.2013 havale tarihli dilekçesi ile sanıklar ..., ... ve ... hakkındaki beraat kararını temyiz ettiği, vefat eden sanık ... hakkındaki kamu davasının düşürülmesine dair hükme yönelik bir temyiz itirazının bulunmadığı anlaşılmakla, sanıklar ..., ... ve ... hakkındaki karara hasren yapılan incelemede gereği görüşüldü:
+5237 sayılı Türk Ceza Kanununun 7 ve 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükmü karşısında; sanıklara yüklenen “memur olmayan kimsenin resmi belgede sahteciliği” suçunun yasada gerektirdiği cezasının üst sınırı itibariyle tabi olduğu, suç tarihinden sonra yürürlüğe giren ve lehe olan 5237 sayılı TCK'nun 66/1-e maddesinde öngörülen asli dava zamanaşımının, aynı Kanunun 67/2-a maddesi uyarınca kesici son işlem olan sanık ...'ın sorgusunun yapıldığı 02.05.2006 tarihinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış, katılan idare vekilinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan, sair yönleri incelenmeyen hükmün bu sebepten dolayı 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılama yapılmasını gerektirmeyen bu hususta aynı Kanunun 322. maddesinde öngörülen yetkiye dayanılarak karar verilmesi mümkün olduğundan, sanıklar hakkındaki kamu davasının gerçekleşen zamanaşımı nedeniyle 5237 sayılı TCK'nun 66/1-e ve 67/2-a maddeleri uyarınca istem gibi DÜŞÜRÜLMESİNE, 24.11.2014 gününde oybirliğiyle karar verildi.
