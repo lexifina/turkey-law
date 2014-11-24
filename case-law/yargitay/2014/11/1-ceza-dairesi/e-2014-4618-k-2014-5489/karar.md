@@ -1,0 +1,7 @@
+1. Ceza Dairesi 2014/4618 E. , 2014/5489 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Kasten öldürme
+HÜKÜM : Beraat, müsadere
+
+Toplanan deliller karar yerinde incelenip, sanık ...'ın, maktul ...'i kasten öldürme eyleminin sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde yapılan soruşturmada sanığın eylemini meşru savunma şartları altında gerçekleştirdiği anlaşılmış, incelenen dosyaya göre bozmaya uyularak verilen hükümde düzeltme nedeni dışında isabetsizlik görülmemiş olduğundan, katılan vekilinin bir sebebe dayanmayan ve yerinde görülmeyen temyiz itirazlannın reddiyle, meşru savunma halinde suç işlediği kabul edilen sanık hakkında TCK'nun 25/1 maddesi gereğince ceza verilmesine yer olmadığına ve CMK'nun 223/2-d maddesi gereğince beraatine karar verilmesi gerekirken sadece beraat kararı verilmesi yasaya aykırı ise de bu aykırılık yeniden yargılamayı gerektirmediğinden CMUK'nun 322. maddesinin verdiği yetkiye dayanılarak hüküm fıkrasındaki “TCK'nun 25/1 maddesi delaletiyle 5271 sayılı CMK'nun 223/2-(d) maddesi gereğince sanık hakkında müsnet suçtan açılan kamu davasından sanığın beraatine” ibaresinin “TCK'nun 25/1 maddesi uyarınca ceza verilmesine yer olmadığına ve CMK'nun 223/2-d maddesi gereğince sanığın beraatine” olarak değiştirilmesine karar verilmek suretiyle DÜZELTİLEN, hükmün tebliğnamedeki düşünce gibi (ONANMASINA), 24/11/2014 gününde oybirliği ile karar verildi.
