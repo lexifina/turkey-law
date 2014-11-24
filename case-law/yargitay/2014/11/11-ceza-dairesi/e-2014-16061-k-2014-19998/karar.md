@@ -1,0 +1,12 @@
+11. Ceza Dairesi 2014/16061 E. , 2014/19998 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Sahte fatura kullanmak, defter ve belgeleri ibraz etmemek
+HÜKÜM : 213 sayılı Kanun'un 359/b-1. maddesi ve 5237 sayılı TCK.nun 43, 62, 51 ve 53. maddeleri gereğince sanığın 18 ay 22 hapis cezası ile cezalandırılması, hak yoksunluğu, ceza erteli.
+
+Sanık hakkında “2009 yılında defter ve belgeleri ibraz etmemek” suçundan zamanaşımı süresince dava açılması mümkün görülmüştür
+I-Katılan vekilinin, "2006 yılında sahte fatura kullanmak" suçundan kurulan hükme yönelik temyiz itirazlarının incelenmesinde;
+Sanık hakkında 2006 yılında sahte fatura kullanmak suçundan açılan kamu davası hakkında karar verilmemişse de mahallinde her zaman bir karar verilmesi mümkün olup temyiz davasına konu olabilecek bir hüküm bulunmadığından, katılan vekilinin vaki temyiz isteminin 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 317. maddesi uyarınca REDDİNE,
+II-Sanığın, "2005 yılında sahte fatura kullanmak" suçundan kurulan hükme yönelik temyiz itirazlarına gelince;
+Sanığın 2005 yılında kullandığı ve sahte olduğu iddia olunan faturaları düzenleyen şirketler hakkındaki vergi inceleme raporu ve ekleri dosyaya getirtilip, bu firmalar hakkında sahte fatura düzenlemek suçundan dava açılıp açılmadığı, açılmışsa akıbetleri araştırılıp, dava dosyaları celp edilip incelenerek özetlerinin duruşma tutanağına geçirilmesi, bu davayı ilgilendiren ve sahteliği belirleyen delillerin onaylı örneklerinin dava dosyasına intikal ettirilmesi, faturaların gerçek alım satım karşılığı olup olmadığının tespiti bakımından, mal ve para akışını gösteren sevk ve taşıma irsaliyeleri, teslim tesellüm belgeleri, bedellerinin ödendiğine ilişkin ticari teamüle uygun kanıtlama yeteneği olan geçerli ödeme belgeleri ve satıcının kasasına ya da banka hesabına girip girmediğinin tespiti ile, faturaları düzenleyen mükelleflerin yeterli üretimi, mal girişi ya da stoğu olup olmadığı da araştırılarak, toplanan tüm delillerle birlikte defter ve belgeler üzerinde bilirkişi incelemesi yaptırılarak, sonucuna göre sanığın hukuki durumunun belirlenmesi gerektiği gözetilmeden, eksik inceleme sonucu yazılı şekilde hüküm kurulması,
+Yasaya aykırı, katılan vekili ve sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, 24.11.2014 gününde oybirliğiyle karar verildi.
