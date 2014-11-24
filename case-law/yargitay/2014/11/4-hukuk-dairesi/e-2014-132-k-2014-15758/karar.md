@@ -1,0 +1,10 @@
+4. Hukuk Dairesi 2014/132 E. , 2014/15758 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacılar ... vdl vekili Avukat ... tarafından, davalı ... aleyhine 29/04/2009 gününde verilen dilekçe ile manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; asıl ve birleşen davaların reddine dair verilen 31/.../2013 günlü kararın Yargıtay’ca incelenmesi davacılar vekili ve davalı vekili tarafından süresi içinde istenilmekle temyiz dilekçelerinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+...-Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre davacıların tüm, davalının ise aşağıdaki bendin kapsamı dışında kalan temyiz itirazları reddedilmelidir.
+...-Davalının diğer temyiz itirazlarına gelince; dava, haksız eylem nedeniyle manevi tazminat istemlerine ilişkindir. Mahkemece, davanın reddine karar verilmiş; hüküm, davacılar ve davalı tarafından temyiz olunmuştur.
+Asıl ve birleştirilen davalar yönünden ayrı ayrı ve maktu alt sınır gözetilerek avukatlık ücreti takdir edilmesi gerekir.(Avukatlık Asgari Ücret Tarifesi m. ... ve m..../...). Karar, bu nedenlerle yerinde görülmemiştir. Ancak, yanılgının giderilmesi yeniden yargılama yapılmasını da gerektirmediğinden; hükmün, HUMK'nun 438. maddesi uyarınca düzeltilerek onanması gerekmiştir.
+SONUÇ: Temyiz olunan kararın, yukarıda (...) sayılı bentte gösterilen nedenlerle hüküm bölümünün .... bendinin çıkartılarak yerine : "Asıl ve birleştirilen davalar yönünden ayrı ayrı takdir edilen ....320,00 TL maktu avukatlık ücretlerinin her bir davacıdan alınarak davalıya verilmesine" biçimindeki sözcük dizisinin yazılmasına; davacıların tüm, davalıların öteki temyiz itirazlarının ise (...) sayılı bentte açıklanan nedenlerle reddine ve kararın düzeltilmiş bu biçiminin ONANMASINA ve aşağıda yazılı onama harcının temyiz eden davacılara yükletilmesine, davalıdan peşin alınan harcın istek halinde geri verilmesine 24/.../2014 gününde oybirliğiyle karar verildi.
