@@ -1,0 +1,10 @@
+7. Ceza Dairesi 2013/23324 E. , 2014/19614 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5607 sayılı Yasa'ya aykırılık
+HÜKÜM : Hükümlülük, erteleme ve müsadere
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Suç tarihi ve ele geçen eşyanın niteliğine göre, sanığın 5752 sayılı Yasa ile değişik 4733 sayılı Yasa'nın 8/4.maddesi uyarınca cezalandırılması gerektiği gözetilmeksizin yazılı şekilde hüküm tesisi ile Kaçakçılık suçunda kamu zararının, eşyanın ithalinde öngörülen gümrük vergileri ve diğer eş etkili vergiler ile mali yükler toplam tutarının olduğu, buna göre dava konusu eşyanın miktarının 55 karton olması nedeniyle, benzer dosyalardan bilindiği üzere kamu zararının gümrük idaresinin bildirdiği 310 TL'den çok fazla olmasının gerekmesi, aleyhte temyiz olmadığından bozma nedeni yapılmadan yapılan temyiz incelemesinde;
+Cezası ertelenen sanık hakkında denetim süresi belirlenmesine, sanığın denetim süresi içinde kasıtlı bir suç işlemesi halinde ertelenen hapis cezasının kısmen veya tamamen infaz kuruntunda çektirileceğine, denetim süresini iyi halli olarak geçirdiği takdirde ertelenmiş bulunan hapis cezasının infaz edilmiş sayılacağına karar verilirken uygulanan kanun ve maddelerinin gösterilmemesi suretiyle CMUK.nun 232/6.maddesine muhalefet edilmesi,
+Yasaya aykırı, sanığın temyiz itirazları bu nedenle yerinde görüldüğünden ve bu husus yeniden yargılamayı gerektirmediğinden, 5320 sayılı Yasa'nın 8/1.maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK.nun 322.maddesi uyarınca, hükmün 7. bendinde denetim süresinin belirlenmesine ilişkin cümlenin başına "TCK'nın 51/3. maddesi gereğince" ibaresinin, 8.bendinin başına "TCK'nın 51/7.maddesi gereğince" ve 9.bendinin başına ise "TCK'nın 51/8.maddesi gereğince" ibarelerinin eklenmesi, sair kısımların ise aynen bırakılması suretiyle hükmün DÜZELTİLEREK ONANMASINA, 24.11.2014 günü oybirliği ile karar verildi.
