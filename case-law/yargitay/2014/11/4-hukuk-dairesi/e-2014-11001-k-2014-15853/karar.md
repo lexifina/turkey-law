@@ -1,0 +1,12 @@
+4. Hukuk Dairesi 2014/11001 E. , 2014/15853 K.
+
+"İçtihat Metni"MAHKEMESİ : Mersin 3. Asliye Hukuk Mahkemesi
+TARİHİ : 22/03/2013
+NUMARASI : 2003/1400-2013/145
+
+Davacılar H.. E.. vdl. vekili Avukat M.. E.. K.. tarafından, davalı Z.. U.. aleyhine 31/12/2003 gününde verilen dilekçe ile maddi ve manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne dair verilen 22/03/2013 günlü kararın Yargıtay’ca incelenmesi davalı vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dava, kamu görevlilerinin yetkilerini kullanırken, kusurları sonucu kişilere zarar vermelerinden kaynaklanan ve zarar görenlerin kamu görevlileri aleyhine açtıkları maddi ve manevi tazminat davasıdır. Mahkemece, işin esası incelenerek davanın kısmen kabulüne karar verilmiş; hüküm, davalı tarafından temyiz edilmiştir.
+Kamu görevlilerinin yetkilerini kullanırken veya görevlerini yaparken kişilere zarar vermesi, ilgili kamu kurumunun hizmet kusurunu oluşturur. Bu durumda sorumlu, kamu görevlisinin emrinde çalışmakta olduğu kamu kurumu olup dava o kurum aleyhine açılmalıdır. (T.C. Anayasası 40/III, 129/V, 657 Sy. K.13, HGK 2011/4-592 E., 2012/25 K.) Bu konuda yasal düzenlemeler emredici hükümler içermektedir. Diğer yandan Sorumluluk Hukukunun temel ilkeleri açısından bakıldığında da bu şekilde düzenlemenin mevzuatta yer almış olması zarar görenin zararının karşılanması yönünde önemli bir teminattır.
+Davaya konu edilen olayda, S.S.K. Hastanesinde doktor olan davalının, hatalı teşhis ve tedavide bulunarak davacılar desteğinin hayatını kaybetmesine neden olduğu ileri sürülmüştür. Kamu görevlilerinin görevleri kapsamında yetkisini kullanırken kusurlu eylemleri nedeniyle oluşan zarardan doğan tazminat davaları, kendilerine rücu edilmek kaydıyla ve yasada gösterilen koşullara uygun olarak, idare aleyhine açılabileceğine göre, somut olayda karşı yana husumet tevcih edilmesi doğru değildir.
+Şu halde, davanın husumet (taraf sıfatı) yokluğu nedeniyle reddine karar verilmesi gerekirken, işin esası incelenerek hüküm kurulması usul ve yasaya uygun düşmediğinden kararın bozulması gerekmiştir.
+SONUÇ: Temyiz olunan kararın yukarıda gösterilen nedenle BOZULMASINA; bozma nedenine göre davalının diğer temyiz itirazlarının şimdilik incelenmesine yer olmadığına ve peşin alınan harcın istek halinde geri verilmesine 24/11/2014 gününde oybirliğiyle karar verildi.
