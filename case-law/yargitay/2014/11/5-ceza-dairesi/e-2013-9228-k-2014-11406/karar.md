@@ -1,0 +1,13 @@
+5. Ceza Dairesi 2013/9228 E. , 2014/11406 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Görevi yaptırmamak için direnme
+HÜKÜM : Mahkumiyet
+
+İlk derece mahkemesince verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Tebliğnamede ismine yer verilen ... hakkındaki hükmün temyiz edilmediği gözetilerek yapılan incelemede,
+Birden fazla kamu görevlisine görevlerini yaptırmamak için direnen sanık hakkında TCK'nın 43. maddesinin uygulanmaması aleyhe temyiz olmadığından bozma nedeni sayılmamış, yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya içeriğine göre sair temyiz itirazları da yerinde görülmemiştir.
+Ancak;
+5275 sayılı Ceza ve Güvenlik Tedbirlerinin İnfazı Hakkında Kanunun 108. maddesinin (4), (5) ve (6). fıkralarında yer alan "Hakim mükerrir hakkında cezanın infazının tamamlanmasından sonra başlamak ve bir yıldan az olmamak üzere denetim süresi belirler. Tekerrür dolayısıyla belirlenen denetim süresinde, koşullu salıvermeye ilişkin hükümler uygulanır. Hakim, mükerrir hakkında denetim süresinin uzatılmasına karar verilebilir" şeklindeki düzenlemeler uyarınca denetim süresini belirleme ve gerektiğinde uzatma görevini hükmü veren mahkemeye değil, hükümlünün infaz aşamasındaki davranışlarını da değerlendirerek koşullu salıverme ile ilgili kararı verecek olan mahkemeye ait olduğu bu itibarla hükümlülük kararında mükerrir olan sanık hakkında 5237 sayılı TCK'nın 58/7. maddesi gereğince mükerrirlere özgü infaz rejiminin ve cezanın infazından sonra denetimli serbestlik tedbirinin uygulanmasına karar verilmesiyle yetinilmesi gerekirken, infazı kısıtlama sonucunu doğuracak şekilde denetimli serbestlik tedbirinin süresinin de belirlenmesi,
+CMK'nın 324/4. maddesine 6352 sayılı Kanunun 100. maddesi ile eklenen cümlede öngörülen miktarın altında olan yargılama giderinin Devlet Hazinesine yükletilmesine karar verilmesi gerektiğinin gözetilmemesi,
+Kanuna aykırı, sanığın temyiz itirazları bu itibarla yerinde görüldüğünden hükmün 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK'nın 321. maddesi uyarınca BOZULMASINA, ancak bu hususlar yeniden yargılamayı gerektirmediğinden, aynı Kanunun 322. maddesi uyarınca hüküm fıkrasında yer alan mükerrirlere özgü infaz rejimine ilişkin bölümdeki "1 yıl süre ile" ibaresinin çıkartılması ve yargılama giderine ilişkin bölümün "yargılama gideri olan 20 TL'nin CMK'nın 324/4. maddesine 6352 sayılı Kanunun 100. maddesi ile eklenen cümlede öngörülen miktarın altında olması nedeniyle Devlet Hazinesine yüklenmesine" şeklinde değiştirilmesi suretiyle diğer yönleri usul ve kanuna uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 24/11/2014 tarihinde oybirliğiyle karar verildi.
