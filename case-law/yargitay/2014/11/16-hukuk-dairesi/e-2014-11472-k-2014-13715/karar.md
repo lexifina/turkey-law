@@ -1,0 +1,8 @@
+16. Hukuk Dairesi 2014/11472 E. , 2014/13715 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ : KULLANIM KADASTROSU
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kullanım kadastrosu sonucunda ... Köyü çalışma alanında bulunan 105 ada 350 parsel sayılı 9.121,41 metrekare yüzölçümündeki taşınmaz, kadastro tutanağının beyanlar hanesine, 6831 sayılı Yasa'nın 2/B maddesi uyarınca orman sınırları dışına çıkarıldığı şerhi yazılarak ham toprak vasfıyla Hazine adına tescil edilmiştir. Davacı ..., taşınmazın kendi fiili kullanımında bulunduğu iddiasına dayanarak dava açmıştır. Mahkemece yapılan yargılama sonunda davanın reddine karar verilmiş; hüküm, davacı ... vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, mahkemece hükmüne uyulan bozma kararında açıklandığı gibi işlem yapılıp sonucuna göre hüküm verilmiş olmasına, delillerin takdirinde bir isabetsizlik bulunmamasına göre sair temyiz itirazları yerinde değildir. Ancak taşınmazın tapu kaydının beyanlar hanesindeki şerhe yönelik olan davanın reddi halinde maktu vekalet ücretine hükmedilmesi gerekirken, yazılı olduğu şekilde hüküm kurulması isabetsiz ise de, bu hususun düzeltilmesi yeniden yargılama yapılmasını gerektirmediğinden, hüküm fıkrasının 4. bendinin ikinci satırında yer alan "2.736,42 TL" sayısının hükümden çıkarılarak yerine "1.320,00 TL" sayısının yazılmasına ve hükmün DÜZELTİLMİŞ bu şekli ile ONANMASINA, karar düzeltilerek onandığından peşin yatırılan nispi temyiz karar harcının talep halinde davacıya iadesine, 24.11.2014 gününde oybirliğiyle karar verildi.
