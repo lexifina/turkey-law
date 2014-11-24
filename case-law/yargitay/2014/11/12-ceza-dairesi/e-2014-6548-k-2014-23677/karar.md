@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2014/6548 E. , 2014/23677 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Dava : Koruma tedbirleri nedeniyle tazminat
+Hüküm : 2.000 TL maddi, 3.500 TL manevi tazminatın davalıdan alınarak davacıya verilmesi
+
+Davacının tazminat talebinin kısmen kabulüne ilişkin hüküm, davalı vekili ve davacı vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Tazminat davasının dayanağını oluşturan İzmir 2. Ağır Ceza Mahkemesinin 2012/327 Esas – 2012/423 Karar sayılı ceza dava dosyasının incelenmesinde; sanığın (davacının) uyuşturucu veya uyarıcı madde imal ve ticareti suçundan tutuklu kaldığı ve yargılama sonunda 24.12.2012 tarihinde beraatine hükmedildiği, kararın 08.03.2013 tarihinde kesinleştiği, tazminat davasının 12.03.2013 tarihinde, CMK’nın 142/1. maddesinde öngörülen süre içinde yetkili ve görevli mahkemeye açıldığı, kanunda öngörülen yasal şartların oluştuğu anlaşılmış, davacı vekili, 17.06.2013 tarihinde yüzüne karşı verilen mahkeme hükmünü süresinde temyiz etmemekle birlikte, davalı tarafın temyiz dilekçesinin kendisine tebliğinden itibaren süresi içinde verdiği cevap dilekçesinde hükme ilişkin itirazlarını bildirerek, Hukuk Usulü Muhakemeleri Kanunu hükümlerine uygun olarak katılma yoluyla temyiz isteğinde bulunduğunun anlaşılması karşısında;tebliğnamedeki davacının temyiz isteminin reddini isteyen görüşe iştirak edilmemiştir.
+Yapılan incelemeye, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre,davalı vekilinin,davanın reddedilmesi gerektiğine, tazminat miktarına ve vekalet ücretine; davacı vekilinin tazminat,miktarına ilişkin temyiz itirazlarının reddiyle, hükmün kısmen isteme uygun olarak ONANMASINA, 24.11.2014 tarihinde oybirliğiyle karar verildi.
