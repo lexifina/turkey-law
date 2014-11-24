@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2014/1993 E. , 2014/23566 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : 2863 sayılı Kanuna aykırılık
+Hüküm : Her iki sanık hakkında; 2863 sayılı Kanunun 74/1, TCK'nın 53/1, 54/1, 63. maddeleri uyarınca mahkumiyet
+
+2863 sayılı Kanuna aykırılık suçundan sanıkların mahkumiyetlerine ilişkin hükümler, sanıklar tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Selçuk İlçe Jandarma Komutanlığı görevlilerince, olay günü gece 01:30 sıralarında, Kültür ve Tabiat Varlıklarını Koruma Yüksek Kurulu'nun 11.12.1976 tarih, A-262 sayılı kararıyla 1. derece arkeolojik sit alanı ilan edilen Selçuk ilçesi, ..., ..., .... mevkiinde yapılan devriye görevi sırasında, sanıklar ... ve ...'in suç aletleriyle birlikte izinsiz kazı yaparlarken yakalandıkları, kolluk görevlilerince yapılan olay yeri incelemesinde, sanıkların 3x4 metre genişliğinde kazı yaptıklarının tespit edildiği, sanıklar hakkında soruşturmaya başlandığı ve 2863 sayılı Kanuna aykırılık suçundan davanın açıldığı, her ne kadar sanıklar verdikleri ifadelerde, olay yerinde tesadüfen bulunduklarını ve üzerlerine atılı suçlamayı kabul etmediklerini beyan etmişler ise de; gerek suçun işlendiği zaman dilimi ve yeri, gerek sanıkların dedektör, kazma, kürek gibi suç aletleriyle yakalanmış olmaları ve gerekse kazı yerinin yeni kazılmış olduğunun tespit edildiği hususları gözetildiğinde; sanıkların ifadelerinin, hayatın normal akışı karşısında inandırıcı olmadığı, sanıkların 1. derece arkeolojik sit alanı içerisinde bulunan yerde kültür varlığı bulabilmek amacıyla kazı yaptıkları ve eylemlerinin sabit olduğu anlaşılmakla;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanıkların, bir sebebe dayanmayan temyiz itirazlarının reddiyle, hükümlerin isteme uygun olarak ONANMASINA, 24.11.2014 tarihinde oybirliğiyle karar verildi.
