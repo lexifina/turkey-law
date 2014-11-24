@@ -1,0 +1,8 @@
+16. Hukuk Dairesi 2014/10472 E. , 2014/13817 K.
+
+"İçtihat Metni"MAHKEMESİ : KADASTRO MAHKEMESİ
+DAVA TÜRÜ : KADASTRO
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında .../... Köyü çalışma alanında bulunan 191 ada 49 parsel sayılı 745,26 metrekare yüzölçümündeki taşınmaz, Asliye Hukuk Mahkemesinde davalı olmasına karşın irsen intikal ve kazandırıcı zamanaşımı zilyetliği nedeniyle davalılar... ve müşterekleri adına tespit edilmiştir..... tarafından,... aleyhine Asliye Hukuk Mahkemesinde açılan men'i müdahale davası taşınmaz hakkında kadastro tespit tutanağı düzenlendiğinden bahisle görevsizlik kararı ile Kadastro Mahkemesine gönderilmiştir. ... tarafından ...ve müşterekleri aleyhine Kadastro Mahkemesine tespite itiraz davası açılmıştır. Mahkemece dava dosyaları birleştirilerek yapılan yargılama sonunda; men'i müdahale davasının kabulüne, davalı .... mirasçılarının dava konusu taşınmaza müdahalelerinin men'ine, tespite itiraz davasının ise reddine, çekişmeli 191 ada 49 parsel sayılı taşınmazın tamamı 12 pay kabul edilip, 8 payının... oğlu .... 1 payını... kızı ...., 1 payının ... kızı ..., 1 payının ... kızı ..., 1 payının Mustafa oğlu ... adına tesciline karar verilmiş; hüküm, davacılar vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, temyiz karar harcı peşin yatırıldığından harç alınmasına yer olmadığına, 24.11.2014 gününde oybirliği ile karar verildi.
