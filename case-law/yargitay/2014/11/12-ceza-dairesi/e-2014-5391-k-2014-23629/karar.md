@@ -1,0 +1,12 @@
+12. Ceza Dairesi 2014/5391 E. , 2014/23629 K.
+
+"İçtihat Metni"Tebliğname No : 12 - 2013/359009
+Mahkemesi : Çiftlik Sulh Ceza Mahkemesi
+Karar Tarihi : 14/03/2013
+Numarası : 2012/234 - 2013/98
+Suç : Trafik güvenliğini tehlikeye sokma
+
+Trafik güvenliğini tehlikeye sokma suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, incelenen dosya kapsamına göre; sanığın sair temyiz itirazlarının reddine, ancak;
+Gece saatlerinde, sanığın sevk ve idaresindeki traktör ile seyir halinde iken, traktöre bağlı olan römorkun sağ ön tekerinin patlaması üzerine, sanığın traktör ve römorku yolun sağ şeridine park ettiği, bu sırada sevk ve idaresindeki plakasız ve tescilsiz motorsiklet ile arkadan aynı istikamette seyir halinde olan mağdur M.. Ç..'in römorku fark edemeyerek, römorka arkadan çarpması neticesinde yaralandığı olayda, sanığın eyleminin TCK'nın 179/2. maddesinde düzenlenen trafik güvenliğini tehlikeye sokma suçunu oluşturmayacağı, zira TCK'nın 179. maddesinde düzenlenen trafik güvenliğini tehlikeye sokma suçunun, bu maddenin 2. fıkrasında ''kara, deniz, hava ve demiryolu ulaşım araçlarını kişilerin hayat, sağlık ve malvarlığı açısından tehlikeli olabilecek şekilde sevk ve idare etmek...'' şeklinde tanımlandığı, aynı Kanunun 180. maddesinde düzenlenen, trafik güvenliğini taksirle tehlikeye sokma suçunda ise karayolu ulaşım araçlarına yer verilmediği, dolayısıyla TCK'nın 179. maddesinde düzenlenen trafik güvenliğini tehlikeye sokma suçunun ancak kasten işlenebileceği ve bu suçun oluşabilmesi için aracın kasıt ya da olası kasıtla kişilerin hayat, sağlık ve malvarlığı açısından tehlike yaratacak bir şekilde sevk ve idare edilmesi gerektiği, karayolu ulaşım araçları yönünden suçun taksirle işlenen biçimine TCK'da yer verilmediği, koşulları bulunduğu takdirde eylemin 2918 sayılı Kanun kapsamında değerlendirilebileceği, bu nedenle sanık hakkında unsurları oluşmayan trafik güvenliğini tehlikeye sokma suçundan beraat kararı verilmesi gerektiği gözetilmeden, yasal ve yerinde olmayan gerekçelerle sanığın mahkumiyetine karar verilmesi,
+Kanuna aykırı olup, sanığın temyiz itirazları bu nedenle yerinde görüldüğünden, 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince hükmün isteme aykırı olarak BOZULMASINA, 24/11/2014 tarihinde oybirliğiyle karar verildi.
