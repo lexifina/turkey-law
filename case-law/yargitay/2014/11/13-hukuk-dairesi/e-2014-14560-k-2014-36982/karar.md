@@ -1,0 +1,18 @@
+13. Hukuk Dairesi 2014/14560 E. , 2014/36982 K.
+
+"İçtihat Metni"MAHKEMESİ : Amasra Asliye Hukuk Mahkemesi
+TARİHİ : 18/12/2013
+NUMARASI : 2012/261-2013/252
+
+Taraflar arasındaki alacak davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kısmen kabul kısmen reddine yönelik olarak verilen hükmün süresi içinde taraflar avukatınca temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+
+K A R A R
+
+Davacılar, avukat olduklarını, davalıların vermiş oldukları vekaletnameler uyarınca Bartın 2.Asliye Hukuk Mahkemesinin 2004/291 E. 2009/94 K. sayılı dosyası ile tazminat davası açıp sonuçlandıklarını, bu ilamı Zonguldak 3.İcra Müdürlüğünün 2010/251 sayılı takip dosyası ile takibe koyduklarını, her iki iş için taraflar arasında yazılı ücret sözleşmesi bulunmadığını, icra takibi esnasında Bartın 2. Noterliğinin 21/07/2011 tarih ve 3986 sayılı azilname ile müvekkillerinin haksız yere azil edildiğini, emeklerinin karşılığını alamadıklarını ileri sürerek, vekil edenlere ödenmesi gereken vekillik ücretinin tespiti ile 21/07/2011 tarihinden itibaren işleyecek yasal faizi ile birlikte davalılardan tahsiline karar verilmesini talep ve dava etmiştir.
+Davalılar, davanın yetkili mahkemede açılmadığından öncelikle dilekçenin yetki yönünden reddine, olmadığı takdirde, davacıların vekalet alacakları yönünden alacakları bulunmadığından davanın esastan reddine karar verilmesini talep etmiştir.
+Mahkeme, davanın kısmen kabulü ve kısmen reddi ile; toplam 10.242,90 tl alacağın davalılardan müştereken ve müteselsilen alınarak davacı tarafa verilmesine, fazlaya ilişkin istemin reddine karar verilmiş;hüküm, taraflarca temyiz edilmiştir.
+1-Dosyadaki yazılara, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere ve özellikle delillerin taktirinde bir isabetsizlik bulunmamasına göre davalıların tüm, davacıların aşağıdaki bendin kapsamı dışında kalan temyiz itirazlarının reddi gerekir.
+2.Davacılar bu davasında, davalıların kendilerinin haksız olarak azlettiğini ileri sürerek, Bartın 2.Asliye Hukuk Mahkemesinin 2004/291 E. 2009/94 K. sayılı dosyası ve Zonguldak 3.İcra Müdürlüğünün 2010/251 sayılı takip dosyası nedeniyle , akdi ve karşı yan vekalet ücreti alacağının tahsili istemi ile eldeki davayı açmıştır. Mahkemece davalının, davacıyı haksız olarak azil ettiği kabul edilmiş, ancak karşı yan vekalet ücretini talep edemeyeceğini belirterek akdi vekalet ücretine hükmetmiştir.
+Haksız olarak azledilen avukat, takip ettiği her dava için avukatlık ücretinin tamamına hak kazanır. (Avukatlık Kanunu 174/2 maddesi) Avukatın bu ücret alacağı kapsamında, müvekkili ile arasında yapılan ücret sözleşmesi gereğince hesaplanan vekalet ücreti ile yasanın 164/son maddesi gereğince aksine sözleşme yapılmadığı için avukata ait olacağı açıklanan ve hasma tahmil edilmesi gereken ücretin bulunduğunda da duraksama olmamalıdır.
+Davacı avukatların icra dosyasının takibi sırasında haksız olarak azledilmesi nedeniyle akdi ve karşı yan vekalet ücretinin istenmesi için tahsil edilme şartı aranmayacağı gözönünde bulundurularak , dava ve icra dosyasındaki akdi ve karşı yan vekalet ücreti talebi gözetilerek, azil tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesine göre vekalet ücretine hak kazandığı kabul edilerek , sonucuna uygun bir karar verilmelidir. Mahkemece, yanlış değerlendirme ile yazılı şekilde karar verilmesi usul ve yasaya aykırı olup, bozmayı gerektirir.
+SONUÇ:Yukarıda 1. bentte açıklanan nedenlerle davalıların tüm, davacıların diğer temyiz itirazlarının reddine, 2.bent gereğince hükmün davacılar yararına BOZULMASINA, peşin alınan harcın istek halinde davacılara iadesine, aşağıda dökümü yazılı 524,70 TL. kalan harcın davalılardan alınmasına, 24.11.2014 gününde oybirliğiyle karar verildi.
