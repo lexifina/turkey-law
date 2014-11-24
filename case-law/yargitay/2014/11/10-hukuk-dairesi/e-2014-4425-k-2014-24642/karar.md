@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2014/4425 E. , 2014/24642 K.
+
+"İçtihat Metni".... İnşaat Taah. Eğitim Öğretim Turizm Ltd. Şti. adına Av.... ... ... ile ... ... Kurumu Başkanlığı adına Av.... ... arasındaki dava hakkında ... .... İş Mahkemesinden verilen 12.12.2013 günlü ve 2012/1348E.-2013/1201K. Sayılı hükmün, temyizen incelenmesi davacı şirket ve davalı Kurum avukatları tarafından istenilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+
+Dosya arasından, davacı şirketin davaya konu Kurum işlemine karşı önce İdare mahkemesine dava açtığı anlaşılmakla, ... .... İdare Mahkmesinin 2012/1493E.; 2012/2602 K. Sayılı doyasının onaylı bir suretinin dosya arasna celbi ile 09/10/2012 tarihli görevsizlik kararının davacıya hangi tarihte tebliğ edildiğinin sorulduktan sonra mahkemeden alınan cevabi yazının ve dosyanın okunaklı bir örneğinin işbu dosyaya ekledikten sonra gönderilmek üzere, dosyanın mahalline GERİ ÇEVRİLMESİNE, bu eksiklik giderilip dosya geldikten sonra temyiz itirazlarının incelenmesine 24.11.2014 gününde oybirliğiyle karar verildi.
