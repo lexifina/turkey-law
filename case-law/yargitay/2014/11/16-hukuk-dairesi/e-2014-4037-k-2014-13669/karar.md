@@ -1,0 +1,8 @@
+16. Hukuk Dairesi 2014/4037 E. , 2014/13669 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ : KADASTRO
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Yargıtay bozma ilamında özetle; "paftasında yol olarak gösterilen ve krokide (A) harfiyle belirlenen yerin terekenin paylaşımı, satış, bağış veya miras payının devri sonucu davacıya düşüp düşmediğinin belirlenmesi, dava konusu yer, satış, bağış, paylaşım ya da miras payının devri yoluyla davacıya kalmamış olup tereke malı olduğunun belirlenmesi halinde davacının tek başına üçüncü kişilere karşı terekeye dahil bir taşınmaz için aktif dava ehliyeti bulunmadığından davanın reddine karar verilmesi, dava konusu yerin davacı ile kardeşleri ... ve ....’e düştüğünün ve terekeden çıktığının kabulü halinde ise sadece .... payı yönünden davanın kabulüne karar verilmesi" gereğine değinilmiştir. Mahkemece bozma ilamına uyularak yapılan yargılama sonunda davanın kabulüne, fen bilirkişi raporunda (A) harfi ile gösterilen bölümün payları oranında davacı ... ile birleşen dosya davacıları ..., ... ve ... adlarına tesciline karar verilmiş; hüküm, davalı Hazine vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, mahkemece hükmüne uyulan bozma kararında açıklandığı gibi işlem yapılıp sonucuna göre hüküm verilmiş olmasına, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde bulunmayan temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, 24.11.2014 gününde oybirliği ile karar verildi.
