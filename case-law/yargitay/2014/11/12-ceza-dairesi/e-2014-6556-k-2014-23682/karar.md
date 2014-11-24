@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2014/6556 E. , 2014/23682 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Dava : Koruma tedbirleri nedeniyle tazminat
+Hüküm : 20.907,34 TL maddi, 25.000 TL manevi tazminatın davalıdan alınarak davacıya verilmesi
+
+Davacı vekilinin 23.12.2011 tarihli dilekçesi ile müvekkilinin bir suç soruşturması nedeniyle tutuklandığını, yapılan yargılama sonunda üzerine atılı suçtan beraatine hükmedildiğini belirterek CMK’nın 141. ve devamı maddeleri gereğince maddi ve manevi tazminat istemine ilişkin açılan davanın mahkemece kısmen kabulüne ilişkin hüküm, davalı vekili ve davacı vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Yapılan incelemeye, toplanan ve karar yerinde açıklanan delillere, mahkemenin kovuşturma sonucunda oluşan inanç ve takdirine, gösterilen gerekçeye ve uygulamaya göre, davacı vekilinin tüm; davalı vekilinin sair temyiz itirazlarının reddine, ancak;
+1- Davacının tutuklu kaldığı dönemde geçerli olan net asgari ücret esas alınıp 17.733 TL’nin maddi tazminat olarak ödenmesine karar verilmesi gerekirken, hükme esas alınan bilirkişi raporunda brüt asgari ücret üzerinden eksik yasal kesinti yapılması suretiyle belirlenen 20.907,34 TL'nin maddi zarar olarak ödenmesine karar verilmesi,
+2- Yasal faizin tahliye tarihinden itibaren talep edilmesine rağmen, kabul edilen maddi ve manevi tazminat miktarlarına tutuklama tarihinden itibaren yasal faize hükmedilmesi,
+Kanuna aykırı olup, hükmün bu nedenlerle 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA; ancak, yeniden yargılamayı gerektirmeyen bu konularda, aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden; maddi tazminat miktarının 17.733 TL'ye indirilmesi, hükmün (1) ve (2) numaralı bentlerindeki ''haksız işlem tarihi olan 22.11.2008'' ibarelerinin çıkartılarak yerlerine ''tahliye tarihi olan 09.06.2011'' ibarelerinin yazılması, hükmün 3 numaralı bendindeki nisbi vekalet ücreti miktarının 4.950,63 TL'ye yükseltilmesi suretiyle, sair yönleri usul ve kanuna uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 24.11.2014 tarihinde oybirliğiyle karar verildi.
