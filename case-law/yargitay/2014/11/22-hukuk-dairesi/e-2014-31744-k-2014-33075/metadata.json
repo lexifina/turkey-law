@@ -1,0 +1,15 @@
+{
+  "court": "Yargıtay",
+  "chamber": "22. Hukuk Dairesi",
+  "chamber_as_listed": "22. Hukuk Dairesi",
+  "esas_no": "2014/31744",
+  "karar_no": "2014/33075",
+  "decision_date": "2014-11-24",
+  "source_system": "Yargıtay Karar Arama",
+  "source_url": "https://karararama.yargitay.gov.tr/getDokuman?id=114794400",
+  "source_id": "114794400",
+  "source_sha256": "8941871d175bb13cbf4d2ddc0a3ff2f3b939de062cb16cb7f732dda649b0ca08",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row yargitay:114794400)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published by the Yargıtay (names replaced by \"...\")"
+}
