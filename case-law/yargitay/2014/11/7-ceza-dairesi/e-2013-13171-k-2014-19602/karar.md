@@ -1,0 +1,9 @@
+7. Ceza Dairesi 2013/13171 E. , 2014/19602 K.
+
+"İçtihat Metni"MAHKEMESİ :Fikri ve Sınaî Haklar Ceza Mahkemesi
+SUÇ : 5846 sayılı Yasa'ya aykırılık
+HÜKÜM : Hükümlülük, müsadere ve iade
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Yasal olmayan yoldan çoğaltılarak elde edildiği anlaşılan ve iadesine karar verilen adli emanetin 2011/589 sırasında kayıtlı 418 adet oyun ve film CD/DVD'sinin 5728 sayılı Kanun'un 138.maddesiyle değişik 71.maddesinin 1.fıkrasının 1.bendi hükmü karşısında miktar ve değer itibariyle kişisel kullanım amacı dışında kaldığından ve anılan hüküm uyarınca, bulundurulması suç oluşturacağından söz konusu ürünlerin müsaderesi yerine iadesine karar verilmesi,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görüldüğünden, 5320 sayılı Yasa'nın 8/1.maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK.nun 321.maddesi uyarınca hükmün BOZULMASINA, ancak bu husus yeniden yargılamayı gerektirmediğinden CMUK.nun 322.maddesi uyarınca, hükmün müsadereye ilişkin 9.bendinin “yasal olmayan yoldan çoğaltılarak elde edildiği anlaşılan ve iadesine karar verilen adli emanetin 2011/589 sırasında kayıtlı 418 adet oyun ve film CD/DVD'sinin 5728 sayılı Kanun'un 138.maddesiyle değişik 71.maddesinin 1.fıkrasının 1.bendi hükmü karşısında miktar ve değer itibariyle kişisel kullanım amacı dışında kaldığından ve anılan hüküm uyarınca, bulundurulması suç oluşturacağından söz konusu ürünlerin ve adli emanette kayıtlı diğer CD'lerin 5846 sayılı Yasa'nın 71/1.maddesi gözetilerek, 5237 sayılı TCK.nun 54/4.maddesi uyarınca müsaderesine” şeklinde değiştirilmesi ve sair yönlerin aynen bırakılması suretiyle hükmün DÜZELTİLEREK ONANMASINA, 24/11/2014 günü oybirliğiyle karar verildi.
