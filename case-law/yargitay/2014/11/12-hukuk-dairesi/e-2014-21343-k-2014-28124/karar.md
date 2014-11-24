@@ -1,0 +1,12 @@
+12. Hukuk Dairesi 2014/21343 E. , 2014/28124 K.
+
+"İçtihat Metni"MAHKEMESİ : Ankara 4. İcra Hukuk Mahkemesi
+TARİHİ : 27/05/2014
+NUMARASI : 2013/1187-2014/716
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki alacaklı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakim tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Sair temyiz itirazları yerinde değil ise de;
+Alacaklı hamil tarafından keşideci ve avalist hakkında kambiyo senetlerine mahsus haciz yolu ile yapılan takipte avalist icra mahkemesine başvurarak imzaya itiraz etmiş, mahkemece itirazın kabulü ile takibin durdurulmasına ve alacaklı aleyhine tazminata ve para cezasına hükmedilmiştir.
+İİK'nun 170/4. maddesinde; itirazın kabulüne karar verilmesi halinde, senedi takibe koymada kötü niyeti veya ağır kusuru bulunduğu takdirde alacaklının takip konusu alacağın %20’sinden aşağı olmamak üzere tazminatla sorumlu tutulacağı hükmü yer almaktadır.
+Somut olayda, takip dayanağı bono lehtarın beyaz cirosu ile icra takibini yapan alacaklıya intikal etmiş olup, son hamil olan alacaklının, arada başka bir ciro bulunması nedeniyle avalist borçlu ile doğrudan ilişki içinde bulunmadığının kabulü zorunludur. Bu durumda alacaklının, bonoyu takibe koymada, ne surette kötü niyetli veya ağır kusurlu olduğu kanıtlanmadan para cezası ve tazminat ile sorumlu tutulması isabetsiz olup, hükmün bu nedenle bozulması gerekir ise de, anılan yanlışlığın giderilmesi yeniden yargılama yapılmasını zorunlu kılmadığından kararın düzeltilerek onanması gerekmiştir.
+SONUÇ : Alacaklının temyiz itirazlarının kısmen kabulü ile Ankara 4. İcra Hukuk Mahkemesi'nin 27/05/2014 tarih ve 2013/1187 Esas, 2014/716 Karar sayılı kararının hüküm bölümünün tazminat ve para cezası ile ilgili 3. ve 4. fıkralarında yer alan "Asıl alacağın % 20'si olan 9.200 TL. tazminatın davalıdan alınarak davacıya verilmesine" ve "Davalı alacaklının takip konusu alacağın %10'u olan 4.600 TL para cezası ile cezalandırılmasına" şeklindeki cümlelerin silinerek karar metninden çıkartılmasına, kararın düzeltilmiş bu şekliyle İİK'nun 366. ve HUMK'nun 438. maddeleri uyarınca (ONANMASINA), mahkeme kararı düzeltilerek onandığından harç alınmasına yer olmadığına, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 24/11/2014 gününde oybirliğiyle karar verildi.
