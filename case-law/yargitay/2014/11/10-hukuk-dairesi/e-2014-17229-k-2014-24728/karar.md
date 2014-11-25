@@ -1,0 +1,12 @@
+10. Hukuk Dairesi 2014/17229 E. , 2014/24728 K.
+
+"İçtihat Metni"
+Mahkemesi :Asliye Hukuk(İş) Mahkemesi
+
+Dava, iş kazası sonucu vefat eden sigortalının hak sahiplerine bağlanan gelirlerle, yapılan diğer ödemelerin 506 sayılı Kanunun 26. maddesince tazmini istemine ilişkindir.
+Mahkemece, ilamında belirtildiği şekilde, davanın kısmen kabulüne, kısmen reddine karar verilmiştir.
+Hükmün, davacı Kurum ve davalılardan ... Gen. Müd. ve .... Tic. A.Ş. avukatları tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Te...k Hakimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+506 sayılı Yasanın 26. maddesindeki halefiyet ilkesi uyarınca, Kurumun rücu alacağı; hak sahiplerinin tazmin sorumlularından isteyebileceği maddi zarar (Tavan) miktarı ile sınırlı iken, Anayasa Mahkemesi’nin, ....03.2007 gün ve 26649 sayılı Resmi Gazetede yayınlanan 23.....2006 gün ve E:2003/..., K:2006/106 sayılı kararı ile 26. maddedeki “…sigortalı veya hak sahibi kimselerin işverenden isteyebilecekleri miktarla sınırlı olmak üzere…” bölümünün Anayasaya aykırılık nedeniyle iptali sonrasında, Kurumun rücu hakkının, yasadan doğan kendine özgü ve sigortalı ya da hak sahiplerinin hakkından bağımsız basit rücu hakkına dönüşmüş olması karşısında, Kurum alacağının belirlenmesinde dikkate alınması gereken gelirin ilk peşin sermaye değeri (51.235,01 TL) yerine, onay tarihi itibariyle gelirin peşin sermaye değerinin esas alınması, usul ve yasaya aykırı olup bozma sebebidir.
+Ne var ki; bu aykırılığın giderilmesi yeniden yargılamayı gerektirmediğinden, karar bozulmamalı, 6100 sayılı Hukuk Muhakemeleri Kanununun geçici .... maddesi gereğince, Hukuk Usulü Muhakemeleri Kanunu’nun 438’inci maddesi kapsamında düzeltilerek onanmalıdır.
+
+SONUÇ : Hüküm fıkrasının .... bendinde yer alan "43.830,31 TL"'nin yanına "(temyiz eden davalılar yönünden 40.500,09 TL le sınırlı olmak üzere); hüküm fıkrasının harca dair ....bendinde yer alan "....003,99TL" nin yanına, "(temyiz eden davalılar yönünden ....776,54 TL ile sınırlı olmak üzere)"; vekalet ücretine dair .... bendinde yer alan"....134,05 TL"nin yanına "(temyiz eden davalılar yönünden ....771.08 TL ile sınırlı olmak üzere)" sözcüklerinin yazılmasına, hükmün bu şekliyle DÜZELTİLEREK ONANMASINA, aşağıda yazılı temyiz harcının davalılardan ... Gen. Müd. ve .... Tic. A.Ş.'den alınmasına, 25.....2014 günü oybirliğiyle karar verildi.
