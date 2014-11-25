@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2014/5968 E. , 2014/23712 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Dava : Koruma tedbirleri nedeniyle tazminat
+Hüküm : 3.750 TL maddi ve 5.000 TL manevi tazminatın tutuklama tarihinden itibaren işleyecek yasal faiziyle birlikte davalıdan alınarak davacıya verilmesi
+
+Davacının tazminat talebinin kısmen kabulüne ilişkin hüküm, davalı vekili tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Tazminat davasının dayanağını oluşturan Hatay 2. Ağır Ceza Mahkemesinin 2010/35-2011/344 Esas, Karar sayılı ceza dava dosyasının incelenmesinden; sanığın (davacının) kasten öldürme suçundan beraatine hükmedildiği, hükmün Yargıtay 1. Ceza Dairesi tarafından onanarak 24.03.2010 tarihinde kesinleştiği, davanın işlem tarihi itibariyle yürürlükte bulunan CMK'nın 142/1. maddesinde öngörülen süre içinde yetkili ve görevli mahkemeye açıldığı, dava için kanunda öngörülen yasal şartların oluştuğu anlaşılmış; davacı vekilinin, ... Noterliği tarafından düzenlenmiş 4913 yevmiye numaralı 23.06.2009 tarihli genel vekaletnameye istinaden, haksız tutuklama nedenine dayalı olarak, davacı adına tazminat talebinde bulunduğu, vekaletnamede davacı vekilinin davacı adına dava açma hak ve yetkisi bulunduğu ve dava tarihinden sonra vekilin davacı tarafından azledildiğine dair azilnamenin dosyaya sunulmamış olması nedeniyle, davacı ile vekili arasında vekalet ilişkisinin devam etmekte olduğunun kabul edilmesi gerekmekle; tebliğnamede bozma öneren görüşe iştirak edilmemiştir.
+Yapılan incelemeye, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, davalı vekilinin, eksik incelemeye, tazminat miktarına ilişkin temyiz itirazlarının reddiyle, hükmün isteme aykırı olarak ONANMASINA, 25.11.2014 tarihinde oybirliği ile karar verildi.
