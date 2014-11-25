@@ -1,0 +1,11 @@
+11. Hukuk Dairesi 2014/13219 E. , 2014/18323 K.
+
+"İçtihat Metni"MAHKEMESİ :TİCARET MAHKEMESİ
+
+Taraflar arasında görülen davada.... Asliye Ticaret Mahkemesi’nce verilen 16/09/2013 gün ve 2011/302-2013/235 sayılı kararı bozan Daire’nin 08.07.2014 gün ve 2014/1079-2014/12964 sayılı kararı aleyhinde davalı şirket vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği görüşülüp düşünüldü:
+Davacı vekili, müvekkilinden "yatırılan paranın istendiği her an geri verileceği ve karşılığında yüksek oranlarda faiz verileceği" garantileri ile 14.005,15 Euro'nun ( 46.950 DEM) davalı şirket tarafından alındığını, davalılarca yürütülen para toplama faaliyetinin resmi kurum ve bilirkişi raporları ile mevzuata aykırı olduğunun tespit edildiğini, mevduat toplama faaliyetinin sadece bankalar ile özel finans kurumları tarafından yürütülebileceğini ileri sürerek, müvekkili ile davalılar arasında mevzuata aykırı olarak kurulan ilişkinin hükümsüzlüğüne, müvekkilden alınan paranın en yüksek faizi ile birlikte davalılardan tahsiline karar verilmesini talep ve dava etmiştir.
+Davalılar vekilleri ayrı ayrı davanın reddini istemiştir.
+Mahkemece, davanın reddine ilişkin verilen karar davacı vekilinin temyizi üzerine Dairemizce bozulmuştur.
+Bu kez, davalı şirket vekili karar düzeltme isteminde bulunmuştur.
+Yargıtay ilamında benimsenen gerektirici sebeplere göre, davalı şirket vekilinin HUMK’nın 440. maddesinde sayılan hallerden hiçbirini ihtiva etmeyen karar düzeltme isteğinin reddi gerekir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davalı şirket vekilinin karar düzeltme isteğinin HUMK’nın 442. maddesi gereğince REDDİNE, alınması gereken 52,40 TL karar düzeltme harcı peşin ödenmiş olduğundan yeniden alınmasına yer olmadığına, 3506 sayılı Yasa ile değiştirilen HUMK'nın 442/3. maddesi hükmü uyarınca, takdiren 228,00 TL para cezasının karar düzeltilmesini isteyen davalı şirketten alınarak Hazine’ye gelir kaydedilmesine, 25.11.2014 tarihinde oybirliğiyle karar verildi.
