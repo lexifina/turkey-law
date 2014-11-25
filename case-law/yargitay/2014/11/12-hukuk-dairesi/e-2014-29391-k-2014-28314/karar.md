@@ -1,0 +1,10 @@
+12. Hukuk Dairesi 2014/29391 E. , 2014/28314 K.
+
+"İçtihat Metni"MAHKEMESİ : Antalya 2. İcra Hukuk Mahkemesi
+TARİHİ : 26/02/2014
+NUMARASI : 2013/1027-2014/240
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının onanmasını mutazammın 27.06.2014 tarih, 16461/18901 sayılı daire ilamının müddeti içinde tashihen tetkiki davalı davalı .....Kırtasiye Paz. San. Tic. Ltd. Şti. tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+Şikayetçinin konkordato süresi verilmesi talebinin, Antalya 2. İcra Hukuk Mahkemesi'nin 26.02.2014 tarih ve 2013/1027 E - 2014/240 K. sayılı kararı ile reddedildiği, kısa kararda vekalet ücreti ile ilgili hüküm kurulmadığı, vekalet ücretine hükmedilmediğinin .... Kırtasiye Paz. San. Tic. Ltd. Şti. tarafından gerekçeli kararın tebliğ tarihi olan 21.05.2014 tarihinde öğrenildiği, vekalet ücretine yönelik ......Kırtasiye Paz. San. Tic. Ltd. Şti.'nin süresinde temyizi olduğu halde temyiz edenin sadece şikayetçi A.. K.. olduğu kabul edilerek kararın onanmasına karar verildiği, vekalet ücreti ile ilgili ..... Kırtasiye Paz. San. Tic. Ltd. Şti. tarafından süresinde yapılan temyiz isteminin sehven incelenmediği anlaşılmakla, Dairemizin 27.06.2014 tarih ve 2014/16461 E.-18901 K. sayılı ilamının ..... Kırtasiye Paz. San. Tic. Ltd. Şti. yönünden kaldırılmasına oybirliği ile karar verildikten sonra, vekalet ücreti hükmedilmemesine yönelik temyiz itirazlarının incelenmesine geçildi:
+İİK.nun 4949 Sayılı Kanunla değiştirilen 363/1.maddesinin son cümlesindeki kesinlik sınırının aynı kanunun ek 1.maddesinin 1.fıkrası uyarınca 01.01.2014 tarihinden itibaren artırılan miktarı dikkate alındığında temyiz konusu değerin 5.440,00 TL.yi geçmediği anlaşıldığından mahkeme kararının temyiz kabiliyeti yoktur.
+..... Kırtasiye Paz. San. Tic. Ltd. Şti.'nin temyiz dilekçesinin (REDDİNE), ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 25.11.2014 gününde oybirliğiyle karar verildi.
