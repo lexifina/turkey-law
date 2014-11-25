@@ -1,0 +1,10 @@
+6. Ceza Dairesi 2012/13467 E. , 2014/20841 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle; Yargıtay Cumhuriyet Başsavcılığının 21.11.2011 ve 18.05.2012 tarihli tebliğnameleri ile Dairemize gönderilmekle, başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya görüşüldü:
+Türkiye Cumhuriyeti Anayasasının 40/2, 5271 sayılı CMK’nın 34/2, 231/2 ve 232/6.maddelerine göre; mahkeme kararlarında ilgili kişilerin hangi kanun yolları ve mercilere başvuracağını, süreleri ve şeklinin kuşkuya yer vermeyecek şekilde açıkça gösterilmesi gerekir. Sanığın yokluğunda verilen kararda, temyiz süresinin başlangıcı konusunda 'tefhim veya tebliğden itibaren' denilmek suretiyle yanıltıcı ifade kullanıldığının anlaşılması karşısında; sanığın haberdar olmadığı 18.09.2007 günlü hükme karşı 22.12.2008 tarihli temyiz isteminin süresinde olduğunun kabulü ile mahkemenin 29.12.2008 tarihli temyiz talebinin reddine dair kararın kaldırılması ile yapılan incelemede;
+Sanığın eylemine uyan 765 sayılı TCK’nın 493/1. maddesinde belirtilen hırsızlık suçunun gerektirdiği cezanın türü ve üst sınırına göre; aynı Yasanın 102/3, 104/2. maddeleri ile 01.06.2005 tarihinde yürürlüğe giren 5237 sayılı TCK’nın aynı suça uyan 142/1-b, 66/1-e, 67/4. maddelerinin ayrı ayrı ve bir bütün olarak uygulanması sonucu, anılan Yasanın 7/2, 5252 sayılı Yasanın 9/3. maddeleri ışığında, zamanaşımı bakımından 5237 sayılı Yasa hükümlerinin sanık yararına olması ve aynı yasanın TCK.nın 66/1-e, 67/4. maddelerinde öngörülen 12 yıllık kesintili zamanaşımının suç tarihi olan Nisan 2001 tarihinden inceleme tarihine kadar geçmiş bulunması,
+Bozmayı gerektirmiş, sanık ...’nun temyiz itirazı bu bakımdan yerinde görülmüş olduğundan, hükmün açıklanan nedenle isteme aykırı olarak BOZULMASINA, bozma nedeni yeniden yargılama yapılmasını gerektirmediğinden, 5320 sayılı Yasanın 8/1. maddesi yollamasıyla 1412 sayılı CMUK’nın 322. maddesinin verdiği yetkiye dayanılarak, sanık hakkında açılan kamu davasının zamanaşımı nedeniyle DÜŞMESİNE, 25.11.2014 tarihinde oybirliğiyle karar verildi.
