@@ -1,0 +1,13 @@
+15. Ceza Dairesi 2013/30465 E. , 2014/19592 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Kamu malına zarar verme
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+Mala zarar verme suçu başkasının mülkiyetinde bulunan taşınır veya taşınmaz malın kısmen veya tamamen yıkılması, tahrip edilmesi, yok edilmesi, bozulması kullanılamaz hâle getirilmesi veya kirletilmesiyle oluşur. Bu bakımdan,söz konusu suç, seçimlik hareketli bir suçtur. Yıkma yalnızca taşınmazlar için söz konusudur. Taşınmazın önceki kullanış biçimine uygun olarak bir daha kullanılamaz duruma getirilmesini ifade eder. Yok etme suça konu şeyin maddî varlığını ortadan kaldırmaktır. Bozma suça konu şeyin amacına uygun olarak kullanılması olanağını ortadan kaldırmaktır. Kirletme başkasının binasının duvarına yazı yazmak, resim yapmak, afiş ve ilân yapıştırmak şeklinde gerçekleştirilmektedir.
+Sanığın, alkollü olduğu halde Dikili İlçesi Şehit Sami Akbulut cad. Telekom binası önünde bulunan telefon ankasörlerinin camlarını eliyle vurmak suretiyle kırdığı olayda, eyleminin kamu malına zarar verme suçunu oluşturduğuna yönelik kabulde bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre; sanığın yerinde görülmeyen sair temyiz itirazlarının reddine, ancak;
+Deneme süresi içinde kasıtlı suç işleyen sanık hakkında, 5271 sayılı CMK'nın 231/11. maddesine aykırı olarak erteleme hükümlerinin uygulanmasına karar verilmesi, aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+5237 sayılı TCK'nın 51/7. maddesi uyarınca hükümlünün denetim süresi içinde kasıtlı bir suç işlemesi halinde; ertelenen cezanın kısmen veya tamamen infaz kurumunda çektirilmesine, infaz aşamasında ve denetim süresi içinde işlenen kasıtlı suça ilişkin hüküm kesinleştikten sonra karar verilmesi gerektiği gözetilmeden, hükümle birlikte kasıtlı bir suçun işlenmesi halinde ertelenen cezanın tamamen infaz kurumunda çektirilmesine karar verilmesi,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, ancak yeniden duruşma yapılmasını gerektirmeyen bu hususun aynı kanunun 322.maddesi uyarınca düzeltilmesi mümkün bulunduğundan, hüküm fıkrasından "sanığın denetim süresi içerisinde kasıtlı bir suç işlemesi halinde ertelenen cezanın tamamen infazına" ilişkin bölümün çıkarılması suretiyle,sair yönleri usul ve yasaya uygun olan hükmün hükmün DÜZELTİLEREK ONANMASINA, 25.11.2014 tarihinde oy birliğiyle karar verildi.
