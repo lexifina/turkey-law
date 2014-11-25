@@ -1,0 +1,14 @@
+12. Hukuk Dairesi 2014/21265 E. , 2014/28310 K.
+
+"İçtihat Metni"MAHKEMESİ : İstanbul 12. İcra Hukuk Mahkemesi
+TARİHİ : 25/03/2014
+NUMARASI : 2013/805-2014/245
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki borçlu tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Alacaklı tarafından çeke dayalı olarak başlatılan kambiyo senetlerine mahsus haciz yoluyla icra takibinde borçlu keşideci , icra mahkemesine yaptığı başvurusunda,sair itiraz ve şikayetleri ile birlikte Alanya icra dairelerinin yetkili olduğunu ileri sürerek yetkiye itiraz etmiştir.
+Dairemiz; ihtiyati haciz kararını veren Mahkemenin bulunduğu yerin yargı çevresindeki İcra Dairesinde takip yapılmasında yasaya aykırı bir yön bulunmadığı görüşünde iken, HGK'nun 15.01.2014 tarih ve 2013/12-476 Esas 2014/5 Karar sayılı kararı doğrultusunda içtihat değişikliğine gidilerek İİK’nun 261. maddesinin ihtiyati haciz kararının infaz edilmesi gereken yeri belirlediği, icra takibi yönünden icra dairesinin yetkisinin anılan maddede belirlenmediği, yetki konusunda İİK’nun 50. maddesi atfı ile HMK’nın genel yetki kurallarının uygulanması gerektiği yönündeki görüş benimsenmiştir.
+HMK.nun 7/1.maddesinin birinci cümlesine göre, borçlu birden fazla ise bunlardan birinin yerleşim yeri icra müdürlüğünde takip yapılabilir. Bu durumda, diğer borçlular yetki itirazında bulunamazlar. Ancak, anılan hüküm, borçlulardan birinin onun için genel yetkili yerleşim yeri icra dairesinde takip yapılması ve onun hakkındaki yetkinin kesinleşmiş olması hali içindir.
+Öte yandan çeke dayalı takip, borçlunun ikametgahının bulunduğu yerdeki genel yetkili icra dairesinde (HMK. 6.md.) ve muhatap bankanın bulunduğu yer, ödeme yeri sayıldığından buradaki icra dairesinde (HMK. 10.md.) ve ayrıca İİK.nun 50/1.maddesi uyarınca çekin keşide edildiği yerdeki icra dairesinde yapılabilir.
+Somut olayda; diğer takip borçlularının adreslerine itiraz tarihinde henüz ödeme emrinin tebliğ edilmediği görülmektedir. Bu halde borçlu E.. Y.. hakkında yetkiye itiraz edildiğinden HMK.nun 7/1.maddesinin uygulanması mümkün değildir.
+O halde mahkemece itiraz eden borçlunun adresinin, çekin keşide yerinin ve muhatap bankanın bulunduğu yerin Alanya olduğu anlaşıldığından, yetkiye itirazın kabulüne karar verilmesi gerekirken yazılı gerekçe ile hüküm tesisi isabetsizdir.
+SONUÇ : Borçlunun temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), bozma nedenine göre sair temyiz itirazlarının incelenmesine yer olmadığına, peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 25.11.2014 gününde oybirliğiyle karar verildi.
