@@ -1,0 +1,5 @@
+17. Hukuk Dairesi 2014/16346 E. , 2014/16795 K.
+
+"İçtihat Metni"Davacılar ... ve ... ile davalılar... A.Ş.,... A.Ş. ve ... A.ş. aralarındaki dava hakkında... (... ) 45.Asliye Ticaret Mahkemesinden verilen 5.11.2013 gün ve 2011/144-2013/283 sayılı hükmün Dairemizin 27.03.2014 gün ve 2014/4052-2014/4438 sayılı kararı ile onanmasına karar verilmişti. Süresi içinde davacılar vekili tarafından kararın düzeltilmesi istenilmiş olmakla, dosya incelendi, gereği düşünüldü:
+- K A R A R -
+Dosya içeriğine, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre 6100 Sayılı HMK.nin geçici 3.maddesinin 2.fıkrası delaletiyle 1086 Sayılı HUMK.nin 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteğinin REDDİNE, aynı Yasanın 442. maddesi uyarınca 228,00 TL para cezasının davacılardan alınarak Hazineye gelir kaydettirilmesine ve aşağıda dökümü yazılı 52,40 TL peşin harcın karar düzeltme harcına mahsubuna 25.11.2014 tarihinde oybirliğiyle karar verildi.
