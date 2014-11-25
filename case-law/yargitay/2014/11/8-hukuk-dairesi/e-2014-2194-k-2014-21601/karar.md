@@ -1,0 +1,15 @@
+8. Hukuk Dairesi 2014/2194 E. , 2014/21601 K.
+
+"İçtihat Metni"MAHKEMESİ : Gaziantep 5. Asliye Hukuk Mahkemesi
+TARİHİ : 06/11/2013
+NUMARASI : 2012/206-2013/611
+
+A.. Ş.. ve müşterekleri ile T.. Sigorta ve R... Şirketler Birliği aralarındaki mirasın hükmen reddi davasının kabulüne dair Gaziantep 5. Asliye Hukuk Mahkemesi'nden verilen 06.11.2013 gün ve 206/611 sayılı hükmün Yargıtay'ca incelenmesi davalı vekili tarafından süresinde istenilmiş olmakla; dosya incelendi, gereği düşünüldü:
+
+K A R A R
+
+Davacılar vekili, vekil edenlerinin miras bırakanı Mustafa Acar'ın terekesinin borca batık olduğunu açıklayarak mirasın hükmen reddine karar verilmesini istemiştir.
+Davalı vekili davanın reddi gerektiğini savunmuşlardır.
+Mahkemece, terekenin borca batık olduğu gerekçesiyle davanın kabulüne karar verilmiştir. Hüküm davalı vekili tarafından yasal süresi içerisinde temyiz edilmiştir.
+Toplanan deliller ve tüm dosya kapsamından, mirasbırakanın 10.08.2007 tarihinde öldüğü anlaşılmıştır. Mahkemece miras bırakanın ölümü tarihi itibarıyla borç miktarı ile mirasın açıldığı tarih itibarıyla malvarlığı değerleri tespit edilmemiştir. Bu anlamda, miras bırakanın borcundan dolayı yapılan icra takiplerine ilişkin dosya bulunup bulunmadığı, bankalarda mevduat hak ve alacağı olup olmadığı, mirasçılar tarafından veraset ve intikal beyannamesi verilip verilmediği, miras bırakan adına kayıtlı araç ya da taşınmaz kaydı (Tapu Kadastro Genel Müdürlüğü'nden) bulunup bulunmadığı gibi hususlar ilgili yerlerden sorulmamış, terekenin aktifi ve pasifi yeterince araştırılmamış, davacının mirası kabul anlamına gelen davranışının bulunup bulunmadığı sorgulanmamıştır. Bu haliyle yapılan araştırma ve inceleme hüküm kurmaya yeterli değildir. Öyleyse mahkemece yapılacak iş; mirasbırakanın ölüm tarihi itibarıyla borç miktarını tespit etmek, aynı tarih itibarıyla taşınır ve taşınmaz malvarlığını, varsa hak ve alacaklarını, tarafların bu hususta gösterecekleri delilleri toplamak suretiyle saptamak, mirasbırakanın borcundan dolayı mirasçılar aleyhinde yürütülen takiplere ilişkin varsa icra dosyalarını getirtmek, davacıların mirası kabul anlamına gelen davranışları bulunup bulunmadığını tespit etmek, mirasın hükmen reddine engel teşkil eden Türk Medeni Kanunu'nun 610/2. maddesinde sözü edilen tereke mallarını kendisine mal edinme durumunun gerçekleşip gerçekleşmediğini incelenmek ve tüm deliller birlikte değerlendirilerek hasıl olacak sonucuna göre karar vermektir. Mahkemece tüm bu hususlar gözetilmeden eksik inceleme ile hüküm kurulması doğru değildir.
+Davalı vekilinin temyiz itirazları bu nedenlerle yerinde olduğundan kabulleriyle hükmün 6100 sayılı HMK’nun Geçici 3. maddesi yollamasıyla 1086 sayılı HUMK'nun 428. maddesi uyarınca BOZULMASINA, taraflarca HUMK'nun 388/4. (HMK m.297/ç) ve HUMK'nun 440/I maddeleri gereğince Yargıtay Daire ilamının tebliğinden itibaren ilama karşı 15 gün içinde karar düzeltme isteğinde bulunulabileceğine ve 24,30 TL peşin harcın istek halinde temyiz eden davacıya iadesine, 25.11.2014 tarihinde oybirliğiyle karar verildi.
