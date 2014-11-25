@@ -1,0 +1,14 @@
+7. Ceza Dairesi 2014/21343 E. , 2014/19849 K.
+
+"İçtihat Metni"Tebliğname No : 4 - 2009/296210
+MAHKEMESİ : Denizli 6. Asliye Ceza Mahkemesi
+TARİHİ : 28/05/2009
+NUMARASI : 2008/479 (E) ve 2009/260 (K)
+SUÇ : 6183 sayılı Yasaya aykırılık, muhafaza görevini kötüye kullanma
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Sanığın 6183 sayılı Yasa'nın 110/1 ve TCK'nun 289/1. maddelerine muhalefet suçlarını işlediği iddiası ile açılan davanın yargılaması sonucunda, atılı eylemin bütünü ile 6183 sayılı Yasa'ya muhalefet suçunu oluşturduğu kabul edilerek, TCK'nun 289/1. maddesine muhalefet suçundan hüküm kurulmasına yer olmadığına ve sanığın 6183 sayılı Yasa'ya muhalefet suçundan cezalandırılmasına karar verilmiş ise de,
+6183 sayılı Yasa'ya muhalefet suçu yönünden; amme alacağının tahsiline engel olanlar başlığını taşıyan anılan yasanın 110. maddesinde "amme alacağının tahsili için hakkında takip muamelelerine başlanan borçlu kısmen veya tamamen tahsile engel olmak veya tahsili zorlaştırmak maksadıyla mallarından bir kısmını veya tamamını mülkünden çıkararak, telef ederek yahut değerden düşürerek gerçek surette gizleyerek, kaçırarak muvazaa yolu ile başkasının uhdesine geçirerek veya aslı olmayan borçlar ikrar ederek, yahut alındılar vererek gerçeğe aykırı surette varlığını yok eder veya azaltır ve geri kalan mallar borcu karşılamaya yetmezse" sanığın cezalandırılacağının öngörüldüğü, somut olayda sanığın kendisinde bulunan haczedilir araçları 15 günlük süre içerisinde teslim etmemesinin yasada tarifi yapılan eylemlere uymadığı;
+Muhafaza görevini kötüye kullanma suçu yönünden ise; failinin, kendisine yed-i emin olarak teslim edilen hacizli malları saklayarak koruma ve yetkili merci tarafından istenildiğinde kendisine teslim edilen yerde iade etmekle yükümlü olduğu, somut olayda yed-i emin olarak teslim edilen araçların tebligata rağmen vergi dairesine götürmemesinin teslim amacı dışında tasarrufta bulunma sayılamayacağı, hacze konu 5 adet aracın trafik kayıtlarına yakalamalı haciz şerhleri konulması üzerine yakalanarak vergi dairesine teslim edildiği, sanığın hacizli araçları vergi dairesi tarafından belirlenen günde vergi dairesine götürmemesi biçimindeki eyleminin, teslim amacı dışında bir tasarruf olarak değerlendirilemeyeceği;
+Bu nedenlerle, yüklenen her iki suçun da yasal unsurlarının oluşmadığı gözetilmeden, sanığın her iki suçtan beraati yerine, delillerin takdirinde yanılgıya düşülmek suretiyle yazılı şekilde hükümler kurulması,
+Yasaya aykırı, sanık ile katılan vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden, hükümlerin 5320 sayılı Yasa'nın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 25/11/2014 gününde oybirliğiyle karar verildi.
