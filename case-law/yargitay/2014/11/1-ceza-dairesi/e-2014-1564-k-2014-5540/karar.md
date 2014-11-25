@@ -1,0 +1,7 @@
+1. Ceza Dairesi 2014/1564 E. , 2014/5540 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Kasten öldürme
+HÜKÜM : TCK' nun 81/1, 53/1, 63. maddeleri uyarınca müebbet hapis cezası ile cezalandırılmasına.
+
+Toplanan deliller karar yerinde incelenip, sanık ...’nun maktül ...’ı kasten öldürme suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suç niteliği tayin, cezayı azaltıcı bir sebep bulunmadığı takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre verilen hükümde düzeltme nedeni dışında isabetsizlik görülmemiş olduğundan sanık ve müdafiinin bir sebebe dayanmayan ve yerinde görülmeyen temyiz itirazlarının reddiyle, Türkiye Cumhuriyeti Anayasası’nın 90.maddesi son fıkrası ve Avrupa İnsan Hakları Sözleşmesinin 6/3-c maddesi uyarınca, 5271 sayılı CMK’nun 150, 234 ve 239. maddeleri gereğince, sanık ve katılanlar için baro tarafından görevlendirilen zorunlu müdafii ücretlerinin sanıktan yargılama gideri olarak tahsiline karar verilmesi yasaya aykırı ise de, bu husus yeniden yargılamayı gerektirmediğinden, hüküm fıkrasında yargılama giderlerinin dökümünün yapıldığı bölümde yer alan “Soruşturma aşaması avukatlık tayin ücret gideri 172.TL Kovuşturma aşaması avukatlık tayin ücret gideri 533.TL” ibaresinin hüküm fıkrasından çıkarılmasına, yargılama gideri olarak tayin olunan “1186,7.TL” yerine “481,7.TL”olarak yazılmasına karar verilmek suretiyle DÜZELTİLEN, re'sen de temyize tabi bulunan hükmün tebliğnamedeki düşünce gibi ONANMASINA, 25/11/2014 gününde oybirliği ile karar verildi.
