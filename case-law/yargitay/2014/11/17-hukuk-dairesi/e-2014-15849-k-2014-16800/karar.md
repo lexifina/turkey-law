@@ -1,0 +1,5 @@
+17. Hukuk Dairesi 2014/15849 E. , 2014/16800 K.
+
+"İçtihat Metni"Davacılar ..., ..., ..., ... ile davalılar ..., ..., ... mirasçıları ... ve ... arasındaki dava hakkında ... Asliye Hukuk Mahkemesince verilen 23.11.2011 tarih ve 2005/38-2011/184 sayılı hüküm Dairemizin 12.11.2013 gün ve 2012/6774-2013/15550 sayılı kararı ile düzeltilerek onanmasına karar verilmişti. Süresi içinde davalı ... mirasçıları vekili tarafından kararın düzeltilmesi istenilmiş olmakla, dosya incelendi, gereği düşünüldü:
+- K A R A R -
+Dosya içeriğine, Yargıtay ilamında benimsenen gerektirici sebeplere göre 6100 Sayılı HMK.nin geçici 3.maddesinin 2.fıkrası delaletiyle 1086 Sayılı HUMK.nin 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteğinin REDDİNE, aynı Yasanın 442. maddesi uyarınca 228,00 TL para cezasının davalı ... mirasçılarından alınarak Hazineye gelir kaydettirilmesine ve aşağıda dökümü yazılı 52,40 TL peşin harcın karar düzeltme harcına mahsubuna 25.11.2014 tarihinde oybirliğiyle karar verildi.
