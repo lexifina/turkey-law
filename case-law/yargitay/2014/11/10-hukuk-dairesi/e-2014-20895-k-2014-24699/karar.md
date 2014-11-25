@@ -1,0 +1,11 @@
+10. Hukuk Dairesi 2014/20895 E. , 2014/24699 K.
+
+"İçtihat Metni"Mahkemesi :İş Mahkemesi
+
+Dava, rücuan tazminat istemine ilişkindir.
+Mahkemece, bozmaya uyularak ilamında belirtildiği şekilde ... Sigorta A.Ş. hakkındaki davanın reddine, diğer davalı hakkındaki davanın kabulüne karar verilmiştir.
+Hükmün, davacı ... Başkanlığı avukatı tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+Yargılama giderlerinden sayılan ve Hukuk Muhakemeleri Kanununun 323, Avukatlık Kanununun 169 ve Avukatlık Ücret Tarifesinin ...’inci maddelerinde düzenlenen, ancak müstakil bir varlığı olmayan ve ait olduğu davanın konusunu teşkil eden hak ve alacağa sıkı sıkıya bağlı bulunan avukatlık ücretinin, haksız çıkan tarafa yükletilmesi gerekir. Zira haksız davranışta bulunan bir kimsenin bu haksız davranışının bütün sonuçlarından sorumlu tutulması hukukun genel kurallarındandır. Hukuk Muhakemeleri Kanununun yargılama giderlerinin haksız çıkan tarafa yükletilmesine ilişkin 326. maddesi bu ilkeye dayanmaktadır.
+Davalı ... şirketinin poliçe limiti dahilinde sorumlu olmak üzere aleyhine açılan davada, sigorta şirketi tarafından hak sahiplerine poliçe limitinin tamamı kadar ödeme yapılmış olması nedeniyle davanın reddine karar verilmiştir. Mahkemece; yapılan ödemeden Kurumun dava sırasında haberdar olduğu, bu nedenle sigorta şirketi hakkında dava açılmasında kusuru bulunmadığı gözetilmeksizin, davacı Kurum aleyhine vekalet ücreti yükletilmesi, usul ve yasaya aykırı olup, bozma nedenidir.
+Ne var ki; bu hususun düzeltilmesi yeniden yargılama yapılmasını gerektirmediğinden hüküm bozulmamalı, 6217 sayılı Kanunun 30’uncu maddesi ile 6100 sayılı Hukuk Muhakemeleri Kanununa eklenen geçici ...’üncü madde atfıyla uygulanmakta olan 1086 sayılı Hukuk Usulü Muhakemeleri Kanununun 438’inci maddesi gereğince düzeltilerek onanmalıdır.
+SONUÇ: Hüküm fıkrasının davalı ...Ş. lehine vekalet ücreti takdirine ilişkin ... numaralı bendinin silinerek hüküm fıkrasından çıkarılmasına ve kararın bu şekliyle DÜZELTİLEREK ONANMASINA, 25.....2014 gününde oybirliğiyle karar verildi.
