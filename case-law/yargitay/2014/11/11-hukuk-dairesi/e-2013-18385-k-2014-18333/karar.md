@@ -1,0 +1,10 @@
+11. Hukuk Dairesi 2013/18385 E. , 2014/18333 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen davada .... Asliye Hukuk Mahkemesi’nce verilen 03/10/2013 tarih ve 2013/133-2013/545 sayılı kararın duruşmalı olarak incelenmesi davalılar vekili tarafından istenmiş olup, duruşma için belirlenen 25.11.2014 günü başkaca gelen olmadığı yoklama ile anlaşılıp hazır bulunan davacı vekili Av. .... dinlenildikten sonra duruşmalı işlerin yoğunluğu ve süre darlığından ötürü işin incelenerek karara bağlanması ileriye bırakıldı. Tetkik Hakimi ... tarafından düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, müvekkilinin davalılar aleyhine Almanya Kassel Eyalet Mahkemesi'ne açtığı alacak davasının kabul edilerek kesinleştiğini, tenfiz koşullarının gerçekleştiğini ileri sürerek, anılan mahkeme kararı ile yargılama masraf tespit kararının tenfizine karar verilmesini talep ve dava etmiştir.
+Davalılar vekili, tenfiz koşullarının bulunmadığını savunarak davanın reddini istemiştir.
+Mahkemece, iddia, savunma, toplanan kanıtlar ve tüm dosya kapsamına göre, tenfiz koşullarının oluştuğu, Türkiye ile Almanya arasında kararların tenfizine ilişkin fiili uygulamanın bulunduğu gerekçesiyle davanın kabulüne karar verilmiştir.
+Dava dosyası içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre, davalılar vekilinin tüm temyiz itirazları yerinde değildir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davalılar vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, takdir olunan 1.100,00 TL duruşma vekalet ücretinin davalılardan alınıp davacıya verilmesine, aşağıda yazılı bakiye 0,90 TL temyiz ilam harcının temyiz eden davalılardan alınmasına, 25.11.2014 tarihinde oybirliğiyle karar verildi.
