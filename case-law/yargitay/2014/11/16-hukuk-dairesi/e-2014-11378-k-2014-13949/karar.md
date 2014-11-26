@@ -1,0 +1,9 @@
+16. Hukuk Dairesi 2014/11378 E. , 2014/13949 K.
+
+"İçtihat Metni"MAHKEMESİ : ŞIRNAK ASLİYE HUKUK MAHKEMESİ
+TARİHİ : 11/03/2014
+NUMARASI : 2012/56-2014/109
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sonucunda ... Mahallesi çalışma alanında bulunan 546 ada 24 parsel sayılı 78.005,49 metrekare yüzölçümündeki taşınmaz ham toprak niteliği ile davalı Hazine adına tespit ve tescil edilmiştir. Davacılar A.. S.. ve arkadaşları adlarına tespit ve tescil edilen 546 ada 4 parsel sayılı taşınmazın bir bölümünün davalı taşınmaz içinde bırakıldığını öne sürerek kazandırıcı zamanaşımı zilyetliğine nedeniyle bu bölümün adlarına tescili istemiyle açmışlardır. Mahkemece yapılan yargılama sonunda davanın kabulüne; çekişmeli taşınmazın fen bilirkişileri B...Y.. ve M. S... Büyüknane tarafından düzenlenen rapor ve haritada (A) harfi ile gösterilen 8.475,54 metrekare yüzölçümündeki bölümünün davacılar adına tapuya tesciline karar verilmiş; hüküm, davalı Hazine vekili tarafından temyiz edilmiştir.
+Taşınmaz başında yapılan keşif sonucunda zirai ve orman bilirkişileri tarafından verilen raporlarda çekişmeli (A) bölümü üzerinde tarımsal faaliyet olmadığı, ham toprak niteliğinde bulunduğu, yer yer kayalık ve taşların olduğu, ancak imar-ihya çalışmaları sonucunda tarım yapılabileceği bildirildiği, hal böyle olunca davacılar lehine 3402 sayılı Kadastro Kanunu'nun 14. maddesinde öngörülen zilyetlikle taşınmaz edinme koşullarının oluşmadığının anlaşılmasına göre davanın reddine karar vermek gerekirken, delillerin takdirinde yanılgıya düşülerek yazılı şekilde hüküm kurulması isabetsiz olup, davalı Hazine vekilinin temyiz itirazları açıklanan nedenlerle yerinde bulunduğundan kabulüyle hükmün BOZULMASINA, 26.11.2014 gününde oybirliğiyle karar verildi.
