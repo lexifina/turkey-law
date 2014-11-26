@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2014/2995 E. , 2014/23931 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : 2863 sayılı Kanuna aykırılık
+Hüküm : CMK'nın 231/11. maddesi uyarınca açıklanan; 2863 sayılı Kanun'un 74/1, 5237 sayılı TCK'nın 62, 53/1. maddeleri gereğince mahkumiyet
+
+2863 sayılı Kanuna aykırılık suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Suç tarihinde sanığın kültür varlığı bulmak amacıyla izinsiz kazı yapma eyleminden, Yenişehir Asliye Ceza Mahkemesi'nin 26/05/2010 tarih, 2008/23 -2010/132 sayılı ilamı ile hakkında 2863 sayılı Kanun'un 74/1, 5237 sayılı TCK'nın 62, 53/1, 5271 sayılı CMK'nın 231/5. maddeleri gereğince hükmün açıklanmasının geri bırakılmasına karar verildiği, bu kararın 06/07/2010 tarihinde kesinleştiği ve kesinleşme tarihinden itibaren 5 yıllık denetim süresinin başladığı, daha sonra sanığın, 30/06/2011 tarihinde kasten yaralama ve tehdit suçunu işlediği sabit görülerek hakkında Bursa 6. Asliye Ceza Mahkemesi'nin 26/12/2012 tarih, 2011/1359-2012/1565 sayılı ilamıyla mahkumiyet kararı verildiği ve anılan kararın 01/02/2013 tarihinde kesinleşmesini müteakip, Yenişehir Asliye Ceza Mahkemesi tarafından denetim süresi içinde kasıtlı suç işleyen sanık hakkındaki 06/07/2010 kesinleşme tarihli hükmün açıklanmasının geri bırakılması kararının değerlendirilmesi için yapılan 13/02/2013 tarihli ihbar üzerine, Yenişehir Asliye Ceza Mahkemesince, dosya yeniden ele alınıp, 26/02/2013 tarihli tensip zaptı ile duruşma açılarak, 17/04/2013 tarihinde sanık hakkındaki hükmün açıklanmasına karar verildiği görülmekle;
+Sanık hakkındaki açıklanan hükmün, temyiz incelemesinin yapılabilmesi için, Yenişehir Asliye Ceza Mahkemesi'nin 2008/23 esas sayılı dosyanın veya onaylı bir örneğinin mahallince getirtilip, iadesinin temini için dosyanın Yargıtay Cumhuriyet Başsavcılığı'na TEVDİİNE, 26/11/2014 tarihinde oybirliğiyle karar verildi.
