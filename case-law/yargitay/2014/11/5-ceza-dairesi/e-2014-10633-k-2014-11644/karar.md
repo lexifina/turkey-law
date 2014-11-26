@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2014/10633 E. , 2014/11644 K.
+
+"İçtihat Metni"
+
+Hırsızlık suçundan sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; ... Asliye Ceza Mahkemesiyle ... 2. Asliye Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine göre ... 2. Asliye Ceza Mahkemesinin 2006/461 Esas sayılı dosyasının, bu mahkeme ile ... 4. Ağır Ceza Mahkemesi arasındaki olumsuz görev uyuşmazlığının çözümüne ilişkin Dairemizin 20/02/2014 günlü kararından sonra, 2014/197 Esasa kaydedilerek, 30/09/2014 tarihinde karara bağlandığı anlaşılmakla, bu aşamada davaların birlikte yürütülmesinde yarar görülmediğinden, ... Asliye Ceza Mahkemesinin 2012/182 Esas sayılı dava dosyası ile ... 2. Asliye Ceza Mahkemesinin 2006/461 Esas (2014/197 Esas) sayılı dava dosyalarının BİRLEŞTİRİLMESİNE YER OLMADIĞINA, davaların ayrı ayrı yürütülmesine, ... Asliye Ceza Mahkemesinin 21/03/2013 gün ve 2012/182 Esas sayılı BİRLEŞTİRME KARARININ KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 26/11/2014 tarihinde oybirliğiyle karar verildi.
