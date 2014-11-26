@@ -1,0 +1,17 @@
+19. Hukuk Dairesi 2014/12464 E. , 2014/17009 K.
+
+"İçtihat Metni"MAHKEMESİ : İstanbul Anadolu 7. Asliye Ticaret Mahkemesi
+TARİHİ : 27/02/2014
+NUMARASI : 2013/8-2014/65
+
+Taraflar arasındaki alacak davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın reddine yönelik olarak verilen hükmün süresi içinde davacı vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Davacı vekili, müvekkili tarafından davalıya 5 adet kargo irsaliye fişi karşılığında irsaliyelerdeki malları satarak teslim ettiğini, davalı tarafın söz konusu malların bedelini ödemediğini ileri sürerek fazlaya ilişkin hakları saklı kalmak üzere 16.000,00-TL ‘nin temerrüt tarihinden itibaren işleyecek ticari faizi ile birlikte davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
+Davalı vekili, yanlar arasında herhangi bir ticari ilişkinin bulunmadığını, müvekkilinin davacıdan herhangi bir mal almadığını belirterek davanın reddine karar verilmesini istemiştir.
+Mahkemece yapılan yargılama ve toplanan deliller doğrultusunda, davalı yanca akdi ilişkinin inkar edildiği, davalının ticari defterlerinde yanlar arasındaki ticari ilişkiye dair bir kaydın bulunmadığı, tek başına kargo fişinin akdi ilişkinin ve alacağının varlığına yeterli olmadığı, davacının kargo fişindeki yazılı malları davalıya teslim edildiğini ispat edemediği, davalı tarafa yemin teklifinde bulunmadığı gerekçesiyle davanın reddine karar verilmiş, hüküm davacı vekilince temyiz edilmiştir.
+1-Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre davacı vekilinin aşağıdaki bendin kapsamı dışında kalan sair temyiz itirazlarının reddi gerekmiştir.
+2-Davacı, davalıya satıp, kargo vasıtası ile gönderdiği malların bedellerinin ödenmediği gerekçesiyle alacağın tahsilini istemiştir.
+Davalı, satım konusu malları teslim almadığını davacı yanca alacağına dayanak olarak sunulan kargo belgelerindeki imzanın kendisine veya çalışanlarına ait olmadığını savunmuştur.
+Davacı, satım akdi uyarınca BK 182(TBK 207.md) satım konusu malların teslimini yazılı belge ile kanıtlamak zorundadır. Dosyaya delil olarak sunulan mal teslimi ile ilgili 01.11.2004, 22.10.2004, 14.10.2004 ve 09.10.2004 tarihli 4 adet kargo teslim belgesinde gönderilen malın cinsi ve miktarının belirtildiği, teslim alan kısmında ise kaşe ve imzanın bulunduğu görülmüştür. Mahkemece imza incelemesi için kargo şirketinden teslim belgelerinin asılları istenmiş, kargo şirketi tarafından mahkemeye gönderilen 17.11.2006 tarihli yazıda belge asıllarının gönderildiği ve belge altına “ekindeki belgeler kasaya alındı 17.11.2006” şeklinde şerh düşüldüğü görülmüştür.
+Her ne kadar bu teslim fişleri altındaki teslim alan bölümlerinde bulunan imzaların sahiplerinin isim ve soy ismi yazılı değilse de mahkemece davacıya bu konuda açıklama yaptırılarak, davacının yapacağı açıklama doğrultusunda imzaların davalıya ya da davalının çalışanına ait olup olmadığı araştırılıp, gerektiğinde belge asılları üzerinde imza incelemesi yaptırıldıktan sonra, tüm deliller birlikte değerlendirilerek varılacak uygun sonuç dairesinde bir karar verilmesi gerekirken, eksik inceleme ile yazılı şekilde hüküm kurulması doğru görülmemiştir.
+SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle davacı vekilinin sair temyiz itirazlarının reddine (2) nolu bentte açıklanan nedenlerle hükmün davacı yararına BOZULMASINA, peşin harcın istek halinde iadesine, 26.11.2014 gününde oybirliğiyle karar verildi.
