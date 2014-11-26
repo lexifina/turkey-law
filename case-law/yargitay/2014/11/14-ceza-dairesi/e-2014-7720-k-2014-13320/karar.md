@@ -1,0 +1,6 @@
+14. Ceza Dairesi 2014/7720 E. , 2014/13320 K.
+
+"İçtihat Metni"
+
+Sanıklar ..., ....., ..., ... ve ... haklarında kişiyi hürriyetinden yoksun kılma suçundan yapılan yargılama sonunda; atılı suçtan mahkûmiyetlerine dair Adana 12. Asliye Ceza Mahkemesinden verilen 12.04.2011 gün ve 2009/5 Esas, 2011/272 Karar sayılı hükümlerin sanıklar ..., ...,...., .... ve .... müdafii tarafından temyiz edilmesi üzerine, Dairemizin 11.06.2014 gün ve 2012/10766 Esas, 2014/7928 Karar sayılı ilamı ile verilen bozma yönündeki kararına karşı, Yargıtay Cumhuriyet Başsavcılığının 08.07.2014 gün ve 8-2011/218981 sayılı itiraznamesi ile 6352 sayılı Kanunun 99. maddesi ile eklenen 5271 sayılı CMK.nın 308. maddesinin 2 ve 3. fıkraları gereğince itiraz etmesi üzerine dosya Daireye gönderilmekle incelenerek gereği düşünüldü:
+Dairemizin 11.06.2014 gün ve 2012/10766 Esas, 2014/7928 Karar sayılı bozma kararı usul ve kanuna uygun olup, Yargıtay Cumhuriyet Başsavcılığı tarafından ileri sürülen itiraz nedenleri yerinde görülmediğinden, CMK.nın 308/2 ve 3. maddesi uyarınca itirazın Yargıtay Ceza Genel Kurulunca incelenmesi için dosyanın Yargıtay 1. Başkanlığına gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 26.11.2014 tarihinde oybirliğiyle karar verildi.
