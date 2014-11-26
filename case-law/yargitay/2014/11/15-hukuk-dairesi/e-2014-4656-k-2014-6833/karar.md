@@ -1,0 +1,5 @@
+15. Hukuk Dairesi 2014/4656 E. , 2014/6833 K.
+
+"İçtihat Metni"Davacılar .. İnş. Müh. Ltd. Şti-Birim Harita Proje İnş. Tic. Ltd. Şti-... Harita İmar Tic. Ltd. Şti. ... Ortakları 1-Birim Harita Proje İnş. Tic. Ltd. Şti.(...) ... Proje İnş. Taah. Ltd. Şti. 2-... İnş. Müh.Ltd. Şti. 3-... Harita İmar Tic. Ltd. Şti. Davalı ...Ş. arasındaki davadan dolayı ... 10. Asliye Ticaret Mahkemesince verilen 24.04.2013 gün ve 2012/640-2013/195 sayılı hükmü onayan Dairemizin 05.05.2014 gün ve 2014/255-3101 sayılı ilamı aleyhinde davalı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilâmında benimsenen gerektirici sebeplere göre HUMK’nın 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteğinin REDDİNE ve HUMK’nın 442. maddesi hükmünce 226,00 TL para cezasının karar düzeltme isteyen davalıya yükletilmesine, 26.11.2014 gününde oybirliğiyle karar verildi.
