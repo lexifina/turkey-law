@@ -1,0 +1,7 @@
+13. Hukuk Dairesi 2014/40270 E. , 2014/37416 K.
+
+"İçtihat Metni"...ekili avukat ... aralarındaki dava hakkında ... 2.Asliye Hukuk Mahkemesinden verilen 21/11/2013 tarih ve 2013/19-389 sayılı hükmün Dairenin 13.05.2014 tarih ve 2013/23523-2014/15315 sayılı ilamıyla dilekçenin reddine karar verilmişti. Süresi içinde ihtiyati tedbir isteyen avukatınca kararın düzeltilmesi istenilmiş olmakla dosya incelendi, gereği konuşuldu.
+KARAR
+
+Davacı, alacak istemine ilişkin ihtiyati tedbir isteminde bulunmuş, mahkemece ihtiyati tedbir talebinin reddine karar verilmiş, kararın davacı tarafından temyizi üzerine,Dairemizin 13.05.2014 tarih ve 2013/23523 esas 2014/15315 karar sayılı kararı ile, temyiz dilekçesinin reddine karar verilmiş; bu kez davacı karar düzeltme isteminde bulunmuştur. 6100 Sayılı HMK.nun 394/5.maddesine göre; ihtiyati tedbir kararı ile ilgili İtiraz hakkında verilen karara karşı, kanun yoluna başvurulabilir. Bu başvuru öncelikle incelenir ve kesin olarak karara bağlanır. Buna göre, ihtiyati tedbir veya ihtiyati haciz isteği hakkında mahkemece verilen kararların onanmasına / bozulmasına dair Yargıtay kararlarına karşı davacının karar düzeltme hakkı bulunmamaktadır. O nedenle kesin olan karara ilişkin karar düzeltme dilekçesinin reddine karar verilmesi gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenle karar düzeltme dilekçesinin REDDİNE, 26.11.2014 gününde oybirliğiyle karar verildi.
