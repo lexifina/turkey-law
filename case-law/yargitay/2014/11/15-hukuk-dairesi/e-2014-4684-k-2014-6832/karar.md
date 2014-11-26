@@ -1,0 +1,5 @@
+15. Hukuk Dairesi 2014/4684 E. , 2014/6832 K.
+
+"İçtihat Metni"Davacı ... İnş. Taah. Mad. Nak. Turz. İth. İhr. San. ve Tic. Ltd.Şti. ile davalı ... arasındaki davadan dolayı ... 25. Asliye Hukuk Hakimliğince verilen 13.03.2013 gün ve 2012/210-2013/165 sayılı hükmü onayan Dairemizin 22.05.2014 gün ve 2013/3888-2014/3493 sayılı ilamı aleyhinde davalı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilâmında benimsenen gerektirici sebeplere göre HUMK’nın 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteğinin REDDİNE ve HUMK’nın 442. maddesi hükmünce 226,00 TL para cezasının karar düzeltme isteyen davalıya yükletilmesine, 11.07.1972 gün ve 1636 sayılı Kanun'un 1. maddesi uyarınca Türkiye Kızılay Derneği’nden harç alınmasına yer olmadığına, 26.11.2014 gününde oybirliğiyle karar verildi.
