@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2014/10452 E. , 2014/11637 K.
+
+"İçtihat Metni"Resmi belgenin düzenlenmesinde yalan beyan ve muhafaza görevinin kötüye kullanılması suçlarından sanık ...'ın yapılan yargılanması sırasında; ... Sulh Ceza Mahkemesiyle ... 1. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine, CMK'nın 225/1. maddesi hükmüne ve ... 1. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... Sulh Ceza Mahkemesinin 12/05/2014 gün ve 2014/1 E. 2014/56 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 26/11/2014 tarihinde oybirliğiyle karar verildi.
