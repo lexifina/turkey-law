@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2014/17869 E. , 2014/23915 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : 2863 sayılı Kanuna aykırılık
+Hüküm : Sanıklar ..., ..., ..., ... ve ... hakkında; 765 sayılı TCK'nın 102/4, 104/2. maddeleri gereğince zamanaşımı nedeniyle düşme
+Sanık ... hakkında; CMK'nın 223/7. maddesi gereğince mükerrer açılan davanın reddi
+
+2863 sayılı Kanuna aykırılık suçundan sanıklar ..., ..., ..., ... ve ... hakkında açılan kamu davalarının zamanaşımı nedeniyle düşürülmesine, sanık ... hakkında ise mükerrer açılan davanın reddine ilişkin hüküm katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanıklar ..., ..., ..., ... ve ... ait, 1. derece doğal sit, 3. derece arkeolojik sit alanı olarak tescil edilen sınırlar dahilinde yer alan, Marmaris ilçesi, ... mahallesinde bulunan arazilerin, denize cephe olan kısımlarına çakıl dolgu ve taş duvar yapıldığından bahisle açılan kamu davaları ile ilgili olarak, dosya kapsamında mevcut inşaat mühendisi bilirkişi raporu dikkate alındığında; suça konu uygulamaların yaklaşık 25-30 yıl önce yapıldığı ve bu tarih esas alındığında, tespit edilen suç tarihi ile karar tarihi arasında, lehe olan 765 sayılı TCK'nın 102/4, 104/2 maddelerinde öngörülen 7 yıl 6 aylık olağanüstü zamanaşımı süresinin dolduğu, sanık ... tarafından işletilmekte olan restoranın önüne yapılan iskele hakkında ise, Marmaris 2. Asliye Ceza Mahkemesi'nin 2012/99 esas sayılı dosyasına konu olan iddianame incelendiğinde, aynı eylem sebebiyle, sanık hakkında açılmış bir kamu davasının bulunduğu anlaşılmakla;
+Yapılan yargılama sonunda, sanıklar ..., ..., ..., ... ve ... hakkında açılan kamu davalarının, zamanaşımının dolduğu gerekçe gösterilerek düşmesine, sanık ... hakkında ise aynı eylem sebebiyle açılmış bir kamu davası bulunduğundan, mükerrer açılan kamu davasının reddine karar verilmesinde herhangi bir isabetsizlik bulunmadığından; katılan vekilinin, hükmün usul ve yasaya aykırı olduğuna ilişkin
+temyiz itirazlarının reddiyle, sanıklar ..., ..., ..., ... ve ... hakkındaki kamu davasının düşürülmesine; sanık ... hakkındaki mükerrer açılan kamu davalarının reddine ilişkin hükümlerin isteme uygun olarak ONANMASINA, 26/11/2014 tarihinde oybirliğiyle karar verildi.
