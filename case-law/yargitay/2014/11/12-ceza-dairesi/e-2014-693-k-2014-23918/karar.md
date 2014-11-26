@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2014/693 E. , 2014/23918 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : 2863 sayılı Kanuna aykırılık
+Hüküm : Sanıklar hakkında 2863 sayılı Kanun'un 74/1-2.cümle, 5237 sayılı TCK'nın 62. maddeleri gereğince mahkumiyet
+
+2863 sayılı Kanuna aykırılık suçundan sanıkların mahkumiyetlerine ilişkin hükümler, sanıklar tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Kasten işlemiş oldukları suçtan hapis cezasına mahkum olan sanıklar hakkında TCK'nın 53/1. maddesinde belirtilen hak yoksunluklarına hükmedilmemiş ise de, bu husus infaz aşamasında değerlendirilebileceğinden, bozma nedeni yapılmamıştır.
+Başka bir suçtan ötürü yürütülmekte olan soruşturma sırasında, hakkında verilen hüküm temyize gelmeyen ...'ın, Buldan ilçesi, ... kasabası, ... mevkinde sanıklar ile ... ve ... isimli şahıslarla 4 aydır altın bulmak amacıyla kazı yaptıklarına ilişkin beyanda bulunması üzerine, bahse konu yere gidildiğinde, jeneratör, hilti ve balyoz gibi kazı eyleminde kullanılan çeşitli alet edevatlarla zeminde 4.30 metre derinliğinde, 1,5 metre genişliğinde bir çukur kazılmış olduğunun görüldüğü, sanıkların alınan savunmalarında, atılı suçu işlediklerini kabul etmemelerine karşın, dosya kapsamı itibariyle sanıklarla arasında herhangi bir husumet bulunmayan ...'ın, atılı eylemi sanıklarla birlikte işlediğini beyan etmesi, sanık ...'ın soruşturma safhasında Güney Cumhuriyet Başsavcılığı'nda alınan ifadesinde, kazı eylemine iştirak ettiğini kabul etmesi, kazı yapılan yerin gerek sanık ...'un evine yakınlığı, gerekse sanığın evinde geçici süre ikamet eden kişiler tarafından yapılmış olması hususu dikkate alındığında, sanıkların savunmalarına itibar edilemeyeceği anlaşılmakla;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre sanık ...'ın, mahkumiyeti için yeterli delil bulunmadığına; sanık ...'un ise, eksik incelemeye ve lehe olan hükümlerin uygulanmadığına ilişkin temyiz itirazlarının reddiyle, hükmün isteme uygun olarak ONANMASINA, 26/11/2014 tarihinde oybirliğiyle karar verildi.
