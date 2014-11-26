@@ -1,0 +1,10 @@
+12. Hukuk Dairesi 2014/31615 E. , 2014/28433 K.
+
+"İçtihat Metni"MAHKEMESİ : Zonguldak İcra Hukuk Mahkemesi
+TARİHİ : 03/07/2014
+NUMARASI : 2014/152-2014/192
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki borçlu tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Alacaklı tarafından genel haciz yoluyla başlatılan takibe karşı borçlu kooperatifin ödeme emrinin usulüne uygun tebliğ edilmediğini belirterek tebliğ tarihinin düzeltilmesi istemi ile icra mahkemesine başvurduğu, mahkemece, şikayetin reddine karar verildiği, iş bu kararın borçlu vekilince temyiz edilmesi üzerine şikayete konu değerin kesinlik sınırını geçmediğinden temyiz talebinin reddedildiği, bu defa borçlu vekilinin temyiz talebinin reddine ilişkin ek kararı temyiz ettiği, Dairemizce, uyuşmazlık konusu değerin kesinlik sınırını geçmediği gerekçesi ile temyiz dilekçesinin reddine karar verildiği, dosyanın ek kararın temyizi konusunda değerlendirme yapılmak üzere yeniden gönderildiği anlaşılmaktadır.
+İİK.nun 4949 Sayılı Kanunla değiştirilen 363/1.maddesinin son cümlesindeki kesinlik sınırının aynı kanunun ek 1.maddesinin 1.fıkrası uyarınca 01.01.2014 tarihinden itibaren artırılan miktarı dikkate alındığında uyuşmazlık konusu değerin 5.440,00 TL.yi geçmediği görülmektedir.
+Bu durumda, mahkemece, temyiz talebinin reddine dair verilen karar doğru olup, onanması gerekirken maddi hataya dayalı olarak temyiz dilekçesinin reddine karar verildiği anlaşılmakla, Dairemizin 27/10/2014 tarih ve 2014/23575 E.-24949 K. sayılı kararının kaldırılmasına, ilk karar İİK'nun 363. maddesi gereğince temyizi kabil olmayan bir karardır. Bu nedenle temyiz isteğinin reddine ilişkin son karar İİK'nun 365 ve HUMK'nun 432. maddeleri gereği yasaya uygun bulunmakla (ONANMASINA), harç alınmasına mahal olmadığına, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 26/11/2014 gününde oybirliğiyle karar verildi.
