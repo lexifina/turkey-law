@@ -1,0 +1,10 @@
+6. Ceza Dairesi 2012/10455 E. , 2014/20729 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Yağma
+HÜKÜM : Mahkumiyet
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya görüşüldü:
+Olaydan sonra başka bir suç nedeni ile yakalanan sanığın 3.5.2004 tarihli “... yakalandı” başlıklı gazete haberinde yayınlanan fotoğraflarını görüp sanığı tanıyan mağdur ...'ın diğer yakınan ...'ı arayarak gazetede gördüğü kişinin kendilerini gasp eden kişi olduğunu bildirmesi üzerine, yakınan ... aynı gazeteyi alıp baktığında sanığı tanıdığı ve emniyete başvurarak kendilerini yağmalayan şahsın gazetede gördüğü sanık ... olduğunu belirttiği, kollukta benzer dört kişi ile birlikte gösterilen fotoğraflar içerisinden sanığı kesin ve net olarak teşhis ettiği, kovuşturma aşamasında sanığın mahkemece çektirilen fotoğrafları mağdur ...'a talimat yolu ile gösterildiğinde, mağdurun bu teşhisini sürdürdüğü, sanık savunmanının tarafların yüzleştirilmesine ilişkin talebi üzerine mahkemeye davet edilen mağdur ...'in bizzat katıldığı 2.4.2007 günlü oturumda aradan 3 yıl gibi bir zaman geçmesi nedeniyle sanığı fotoğraftan veya canlı olarak teşhis edemeyeceğini belirttiği, tüm bu hususlar birlikte değerlendirildiğinde sanığa yüklenen suçun sübut bulduğu anlaşıldığından, tebliğnamedeki bozma düşüncesi benimsenmemiştir.
+Sanığın eylemi gece vakti, silahla ve işyerinde işlediğinin anlaşılması karşısında, sanık hakkında 5237 sayılı TCK'nın 149/1-a, d bendinin yanı sıra aynı maddenin (h) bendinin de uygulanması gerektiğinin gözetilmemesi, karşı temyiz olmadığından bozma nedeni yapılmamıştır.
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan elverişli kanıtlara, gerekçeye ve Hakimler Kurulunun takdirine göre, sanık ... savunmanının temyiz itirazı yerinde görülmemiş olduğundan reddiyle, eleştiri dışında usul ve kanuna uygun bulunan hükmün tebliğnameye aykırı olarak ONANMASINA, 27.11.2014 tarihinde oybirliğiyle karar verildi.
