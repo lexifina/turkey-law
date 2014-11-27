@@ -1,0 +1,17 @@
+6. Ceza Dairesi 2012/3433 E. , 2014/20733 K.
+
+"İçtihat Metni"Tebliğname No : 6 - 2009/198772
+MAHKEMESİ : Antalya 2. Ağır Ceza Mahkemesi
+TARİHİ : 05/02/2009
+NUMARASI : 2008/208 (E) ve 2009/57 (K)
+SUÇ : Yağma
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya görüşüldü:
+
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve Hakimler Kurulunun takdirine göre; suçun sanıklar tarafından işlendiğini kabulde usul ve yasaya aykırılık bulunmadığı anlaşıldığından, diğer temyiz itirazları yerinde görülmemiştir.
+
+Ancak;
+
+Oluş ve kabule göre; olay öncesinde katılana ait şirkette bir süre çalışan sanık G.. K..'ın, katılandan haksız menfaat temin etmeye karar verip bu fikrini diğer sanıklar ile paylaşması üzerine yaptıkları plan doğrultusunda, sanık Adnan'ın birkaç kez katılanı arayıp kendisi ile görüşmek istediğini beyan ettiği, ısrarı üzerine kendisini arayan kişinin kimliğini tespit amacı ile bu buluşmayı kabul eden katılanın bir kahvehanede kendisini Kemal olarak tanıtan sanık Adnan’la buluştuğu, bu sırada sanık Sıddık’ın da kahvehanede gözcülük görevi yaptığı ve birkaç kez sanık Adnan’ın yanına gelerek kulağına eğilip katılanı tedirgin etmek kastı ile anlamadığı bir dilde bir şeyler fısıldadığı, sanık Adnan’ın katılana “bana görev verildi, sana ders vermem gerekiyor, ama seni araştırdım, sen söylendiği gibi biri değilsin, iyi bir insansın, ancak araştırırken 3500 YTL masraf yaptım, masrafı karşılarsan bu konuyu kapatacağım, birbirimizi bir daha görmeyeceğiz, ben Siirtliyim ve aşiret çocuğuyum, gözümü kırpmadan sana ve ailene zarar verebilirim, evini iş yerini biliyorum, Siirt’ten 8-10 kişi geldik, bunların masraflarının karşılanması lazım bu parayı onun için istiyorum, ayrıca sana zarar verirsem yaşı küçük birisi bu suçu üstlenecek bana bir şey olmaz" şeklinde tehditlerde bulunduğu, katılanın kimseye para vermeyeceğini belirtmesi üzerine bu kez sanıklar Sabri ve Adnan’a ait telefonlar ile katılanın cep telefonunua “sanma seni unuttuk, biz bu işi bitirmeden gitmeyiz, sen kendini, aileni 3000 YTL için riske soktun, sen beni yakalatsan daha kötü olacak, sana iyilik yaramaz, sen en kısa zamanda göreceksin son defa masrafı ver sen yoluna ben yoluma, sen beni yakalatsan bile seni de kendimi de yakarım, sen beni eroinde silahta kullanamazsın, yasa dışı işte kullanamazsın, masrafımı ver sen yoluna ben yoluma, Yahya bey her halde sen bu işle pek ilgilenmiyorsun, sana iyilik yaramadı, bizden bu kadar, seninle mutlaka karşılaşılır, düşün karar ver" şeklinde mesajlar çektikleri, katılanın Emniyet görevlileri ile iş birliği yaparak parayı elden teslim edeceğini beyan etmesi üzerine, polisin belirlenen randevu yerinde tertibat aldığı ancak; sanık Adnan’ın bu sırada katılanı arayarak parayı hakkındaki beraat kararı temyize gelmeyen S.. T.. adına bankaya yatırılmasını istediği, katılanın ise parayı yatırmadığı olayda; eylemin yağmaya teşebbüs aşamasında kaldığı ve gönüllü vazgeçmenin koşulları oluşmadığı halde kanıtların değerlendirilmesinde ve takdirinde yanılgıya düşülerek yazılı şekilde karar verilmesi,
+
+Bozmayı gerektirmiş, sanıklar savunmanlarının temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün açıklanan nedenle tebliğnameye aykırı olarak BOZULMASINA, 5320 sayılı Yasanın 8/1. maddesi yollamasıyla 1412 sayılı CMUK’nın 326/son maddesi uyarınca hükmolunan cezanın süresi bakımından kazanılmış hakkın korunmasına, 27.11.2014 tarihinde oybirliğiyle karar verildi.
