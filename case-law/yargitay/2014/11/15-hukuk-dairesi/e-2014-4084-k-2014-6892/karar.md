@@ -1,0 +1,5 @@
+15. Hukuk Dairesi 2014/4084 E. , 2014/6892 K.
+
+"İçtihat Metni"Davacı ... (... ...-... ... Girişimi) ile davalı ... Vinç Arıtma Tesisleri İnş. ve Elektronik Day. ... San. Tic. Ltd. Şti. ve ihbar olunan ... Mekanik San. ve Tic. Ltd. Şti. arasındaki davadan dolayı ... 3. Asliye Ticaret Mahkemesince verilen 28.02.2012 gün ve 2007/295-2012/206 sayılı hükmü onayan Dairemizin 19.02.2014 gün ve 2013/585-2014/1142 sayılı ilamı aleyhinde davalı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilâmında benimsenen gerektirici sebeplere göre HUMK’nın 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteğinin REDDİNE ve HUMK’nın 442. maddesi hükmünce 226,00 TL para cezasının karar düzeltme isteyen davalıya yükletilmesine, 27.11.2014 gününde oybirliğiyle karar verildi.
