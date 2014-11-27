@@ -1,0 +1,28 @@
+21. Hukuk Dairesi 2014/22521 E. , 2014/25466 K.
+
+"İçtihat Metni"MAHKEMESİ : Bursa 6. İş Mahkemesi
+TARİHİ : 16/07/2014
+NUMARASI : 2012/104-2014/546
+
+Davacı, iş kazası sonucu maluliyetinden doğan maddi ve manevi tazminatın ödetilmesine karar verilmesini istemiştir.
+Mahkeme ilamında belirtildiği şekilde, isteğin kısmen kabulüne karar vermiştir.
+Hükmün davalı vekili tarafından temyiz edilmesi üzerine temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tesbit edildi.
+
+K A R A R
+
+1-Dosyadaki yazılara, toplanan delillere, hükmün dayandığı gerektirici nedenlere göre; davalının aşağıdaki bendin kapsamı dışında kalan sair temyiz itirazlarının reddine,
+2- Dava, zararlandırıcı sigorta olayı sonucu sürekli iş göremezliğe uğrayan sigortalının maddi ve manevi zararlarının giderilmesi istemine ilişkindir.
+Mahkemece, maddi tazminat isteminin reddine, manevi tazminatın isteminin ise kısmen kabulüne karar verilmiştir.
+Dosya kapsamından davacının iş kazası sonucu %0 oranında sürekli iş göremezliğinin bulunduğu ve davacı sigortalının %30, davalının %70 oranında kusurlu oldukları anlaşılmaktadır.
+Uyuşmazlık, iş kazası sonucu oluşan manevi zararın HMK'nın 107.maddesine göre dava yoluyla tespitinin mümkün olup olmadığı ve usulüne uygun olarak açılmış manevi tazminat davası bulunup bulunmadığı noktasında toplanmaktadır.
+6100 sayılı HMK'nın "Belirsiz Alacak ve Tespit Davası" başlıklı 107.maddesine göre
+"Davanın açıldığı tarihte alacağın miktarını yahut değerini tam ve kesin olarak belirleyebilmesinin kendisinden beklenemeyeceği veya bunun imkânsız olduğu hâllerde, alacaklı, hukuki ilişkiyi ve asgari bir miktar ya da değeri belirtmek suretiyle belirsiz alacak davası açabilir.
+Karşı tarafın verdiği bilgi veya tahkikat sonucu alacağın miktarı veya değerinin tam ve kesin olarak belirlenebilmesinin mümkün olduğu anda davacı, iddianın genişletilmesi yasağına tabi olmaksızın davanın başında belirtmiş olduğu talebini artırabilir.Ayrıca, kısmi eda davasının açılabildiği hâllerde, tespit davası da açılabilir ve bu durumda hukuki yararın var olduğu kabul edilir."
+Manevi zararın tespiti istemine ilişkin olarak;
+Yargıtay Hukuk Genel Kurulu'nun 01.03.2006 tarih ve 2006/2-14 E, 2006/26 K. sayılı kararında ifade edildiği üzere manevi tazminat, zarar görenin kişilik değerlerinde bedensel bütünlüğünün iradesi dışında ihlali hallerinde meydana gelen eksilmenin (manevi zararın) giderilmesi, tazmin ve telafi edilmesidir. Zarar görene tanınmış olan manevi tazminat hakkı kişinin sosyal, fiziksel ve duygusal kişilik değerlerinin saldırıya uğraması durumunda öngörülen bir tazminat türüdür. Amacı ise kişinin, hukuka aykırı olan eylemden dolayı bozulan manevi dengesinin eski haline dönüşmesi, kişinin duygusal olarak tatmin edilmesi, zarar vereni bir daha böyle bir eylemde bulunmaktan alıkoyması gibi olguları karşıladığı bir gerçektir. Manevi tazminat, kişinin çekmiş olduğu fiziksel ve manevi acıları dindirmeyi, hafifletmeyi amaçlar. Bu tazminat bizzat yaşanan acı ve elemin karşılığıdır. Bu tazminat türü, kişinin haksız eylem sonucu duyduğu acı ve elemin giderilmesini amaçladığı için, zarar gören kişi, öngördüğü miktarı belirleyerek istemde bulunabilir. Manevi zarar, haksız eylemin sonucunda, uğranılan kişilik değerlerindeki azalmanın karşılığı olduğu ve zarar gören tarafından da takdir ve tayin edilebilir bulunduğu için birden fazla bölümler halinde istenemez. Bu tazminat bizzat yaşananın acı ve elemin karşılığı olduğu için, haksız eylemin meydana geldiği anda gerçekleşir. Acı ve elemin bölünerek bir kısmının açılacak kısmi dava ile, kalanının açılacak başka bir davada talep edilmesi, manevi tazminatın özüne ve işlevine aykırı düşer. Ödemenin uzaması, para değerindeki düşüşler, enflasyon nedeniyle alım gücünün azalması gibi nedenlerle hükmedilecek miktarın faizi ile birlikte tahsili zararı karşılamaktan uzak olması, manevi tazminatın bölünerek istenmesini haklı göstermez. İş kazasında zarar gören davacı, davanın açıldığı tarihte manevi tazminat alacağının miktarını kendisi belirlediğinden, davanın açıldığı tarihte alacağın miktarını yahut değerini tam ve kesin olarak belirleyebilmesinin kendisinden beklenemeyeceği veya bunun imkânsız olduğu söylenemez. O halde manevi tazminat istemi manevi tazminatın bölünemezliği kuralına aykırı bir biçimde kısmi veya belirsiz alacak davası olarak açılamaz ve manevi zararın HMK'nın 107.maddesine göre dava yoluyla tespiti de istenemez.
+Somut olayda, davacı vekilinin yargılamanın 11. celsesinde, davayı açarken dava değerini 20.000,00 TL olarak gösterdikleri, bu değerin 5.000,00 TL’sinin maddi tazminata, kalan 15.000,00 TL’sinin ise manevi tazminata ilişkin olduğunu belirttiği, bu haliyle usulüne uygun olarak açılmış bir manevi tazminat davası da bulunmadığı anlaşılmıştır.
+Yapılacak iş; manevi tazminat isteminin 6100 sayılı HMK'nun 107. maddesinde düzenlenen belirsiz alacak davasına konu olamayacağı gibi, yargılama aşamasında da başvuru harcı yatırılarak usulüne uygun açılmış bir ek dava olmadığı da dikkate alınarak davacı tarafın manevi tazminat istemi hakkında dava açma hakkı saklı kalmak üzere karar verilmesine yer olmadığına karar verilmesi gerekirken, yazılı şekilde istemin kısmen kabulüne karar verilmesi usul ve yasaya aykırı olup bozma nedenidir.
+Mahkemece bu maddi ve hukuki olgular nazara alınmaksızın yazılı şekilde karar verilmesi usul ve yasaya aykırı olup bozma nedenidir.
+O halde davalının bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ:Hükmün yukarıda açıklanan nedenlerle BOZULMASINA, temyiz harcının istek halinde temyiz edene iadesine
+27/11/2014 gününde oybirliğiyle karar verildi.
