@@ -1,0 +1,10 @@
+17. Hukuk Dairesi 2014/18031 E. , 2014/17071 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın kabulüne dair verilen hükmün süresi içinde davalı ...Ş. vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+-K A R A R-
+Davacı vekili, davacının eşi ...idaresindeki davalıya zorunlu mali sorumluluk sigorta poliçesi ile sigortalı araçta yolcu olarak bulunan müvekkilinin meydana gelen tek taraflı kazada yaralandığını ve bu kazada kızı...'nin ise vefat ettiğini belirterek fazlaya dair hakları saklı kalmak kaydıyla destekten yoksun kalma nedeniyle 1.000,00.-TL, geçici ve sürekli çalışma gücü kaybı nedeni ile 2.000,00.-TL olmak üzere toplam 3.000,00.-TL maddi tazminatın olay tarihinden itibaren işleyecek yasal faizi ile tahsilini talep etmiş, talebini ıslah dilekçesiyle arttırmıştır.
+Davalı ...Ş. vekili, kusur oranında, gerçek zarardan, poliçe limiti ile sınırlı sorumlu olduklarını belirterek davanın reddini savunmuştur.
+Mahkemece, iddia, savunma, toplanan kanıtlara ve benimsenen bilirkişi raporuna göre; davalıya trafik sigortalı araç sürücüsünün % 100 kusurlu olduğu ve davacının % 100 sürekli çalışma gücü kaybı bulunduğu kabul edilerek davanın kabulü ile destekten yoksun kalma nedeniyle 68.160,29.-TL, çalışma gücü kaybı için 200.000,00.-TL olmak üzere toplam 268.160,29.-TL maddi tazminatın dava tarihinden itibaren işleyecek yasal faizi ile tahsiline karar verilmiş; hüküm, davalı ...Ş. vekili tarafından temyiz edilmiştir.
+Dosya içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp değerlendirilmesinde, özellikle oluşa uygun olarak düzenlenen uzman bilirkişi raporunda belirtilen maddi tazminata ilişkin hesaplamanın hükme esas alınmasında bir usulsüzlük bulunmamasına göre, davalı ...Ş. vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddiyle usul ve yasaya uygun bulunan hükmün ONANMASINA ve aşağıda dökümü yazılı 13.749,63 TL kalan onama harcının temyiz eden davalıdan alınmasına 27.11.2014 gününde oybirliğiyle karar verildi.
