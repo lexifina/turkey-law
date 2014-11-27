@@ -1,0 +1,7 @@
+10. Hukuk Dairesi 2014/17373 E. , 2014/24936 K.
+
+"İçtihat Metni"
+... Başkanlığı adına Av. ... ile ...ney İnş. Tesisat Tekstil Tic. Ltd. Şti. adına tasfiye memur ... ... arasındaki dava hakkında ... .... İş Mahkemesinden verilen 01.02.2012 günlü ve 2002/648 E. 2012/... K. sayılı hükmün, davacı kurum avukatı tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+İlanen tebliğde, ilan metninin mahkeme ilan tahtasına asılması yoluyla da ilan edilmesi 7201 sayılı Yasa'nın 29. maddesi gereğidir.
+Somut olayda; Mahkemece, davalı şirketin tasfiye memuru ... ...'e gıyabi hükmün ilanen tebliğ edildiği, ancak ilan metninin mahkeme ilan tahtasına asıldığına ilişkin divan tutanağının olmadığı dolayısıyla ilanen tebliğin 7201 sayılı Kanunun 29. maddesine uygun yapılmadığı anlaşılmıştır.
+Gecikmeye ve yeni bir geri çevirmeye mahal verilmeksizin, Mahkemece, 7201 sayılı Yasa'nın 29. maddesi gereği, ilan metninin mahkeme ilan tahtasına asılarak divan tutanağının tutulup dosyasına konulması ve temyiz süresi geçtikten ve gerektiğinde (6100 sayılı Hukuk Muhakemeleri Kanununun Geçici .... maddesinde yer alan 1086 sayılı Yasanın temyize ilişkin hükümlerinin uygulanması gerektiğine ilişkin düzenleme gereğince) Hukuk Usulü Muhakemeleri Kanunu'nun 432. maddesindeki prosedür işletildikten sonra gönderilmek dosyanın mahalline GERİ ÇEVRİLMESİNE, 27.....2014 gününde oybirliğiyle karar verildi.
