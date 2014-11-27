@@ -1,0 +1,5 @@
+17. Hukuk Dairesi 2014/20187 E. , 2014/16996 K.
+
+"İçtihat Metni"Davacı 3.kişi ... Ltd.Şti. ile davalı alacaklı...Ltd.Şti. aralarındaki dava hakkında ...15. İcra Hukuk Mahkemesinden verilen 25.9.2012 gün ve 2011/717-2012/1195 sayılı hükmün Dairenin 6.5.2014 gün ve 2013/999-2014/7087 sayılı kararı ile bozulmasına karar verilmiş olup, süresi içinde davacı 3.kişi vekili tarafından kararın düzeltilmesi istenilmekle, dosya incelendi, gereği düşünüldü:
+- K A R A R -
+Dosya içeriğine, Yargıtay ilamında benimsenen gerektirici sebeplere davacı 3.kişi ortağı ile borçlu şirket müdürü arasında akrabalık ilişkisi bulunmamakla birlikte bu şirketler arasında alacaklıdan mal kaçırmaya yönelik muvazaalı ilişki olduğunun tespit edilmesine göre 6100 Sayılı HMK.nin geçici 3.maddesinin 2.fıkrası delaletiyle 1086 Sayılı HUMK.nin 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteğinin REDDİNE, aynı Yasanın 442. maddesi uyarınca 228,00 TL para cezasının davacı 3.kişiden alınarak Hazineye gelir kaydettirilmesine ve aşağıda dökümü yazılı 52,40 TL peşin harcın karar düzeltme harcına mahsubuna 27.11.2014 tarihinde oybirliğiyle karar verildi.
