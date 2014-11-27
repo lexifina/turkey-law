@@ -1,0 +1,5 @@
+15. Hukuk Dairesi 2014/3716 E. , 2014/6890 K.
+
+"İçtihat Metni"Davacı ... San. A.Ş. İle davalılar 1-T.C. Başbakanlık ... Başkanlığı 2-Tasfiye Halinde T. Emlak Bankası A.Ş. arasındaki davadan dolayı ... 13. Asliye Ticaret Mahkemesince verilen 25.05.2011 gün ve 2004/616-2011/381 sayılı hükmü bozan Dairemizin 06.03.2014 gün ve 2013/5646-2014/1612 sayılı ilamı aleyhinde davalı Tasfiye Halinde T.Emlak Bankası A.Ş. Vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+Yargıtay ilâmında belirtilen gerektirici nedenler karşısında HUMK’nın 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteğinin REDDİNE ve HUMK’nın 442. maddesi hükmünce 226,00 TL para cezasının karar düzeltme isteyen davalı Tasfiye Halinde T.Emlak Bankası A.Ş.'ye yükletilmesine, 4684 sayılı Kanunun geçici 4. hükmü gereğince davalı Tasfiye Halinde T. Emlak Bankası A.Ş. harçtan muaf olduğundan harç alınmasına yer olmadığına, 27.11.2014 gününde oybirliğiyle karar verildi.
