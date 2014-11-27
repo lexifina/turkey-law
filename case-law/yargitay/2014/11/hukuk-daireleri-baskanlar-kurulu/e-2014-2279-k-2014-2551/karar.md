@@ -1,0 +1,8 @@
+Hukuk Daireleri Başkanlar Kurulu 2014/2279 E. , 2014/2551 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Tarih ve numarası yukarıda yazılı hükmün incelenmesi sırasında Özel Daireler arasında meydana gelen görev uyuşmazlığının giderilmesi istenilmekle, 2797 sayılı Yasa uyarınca toplanan Başkanlar Kurulu'nca dairelerin görevsizlik kararlarıyla dava dosyası incelenerek gereği görüşüldü:
+Dava, kadasatro öncesi tapu kaydına dayalı iptal tescil isteminden kaynaklanmaktadır.
+Uyuşmazlığın niteliği itibariyle hükmün temyiz inceleme görevi Yargıtay 16.Hukuk Dairesine aittir.
+SONUÇ: Dosyanın 16 .Hukuk Dairesine gönderilmesine, 27.11.2014 gününde oybirliğiyle karar verildi.
