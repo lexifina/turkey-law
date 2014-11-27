@@ -1,0 +1,8 @@
+16. Hukuk Dairesi 2014/14255 E. , 2014/14064 K.
+
+"İçtihat Metni"MAHKEMESİ :SULH HUKUK MAHKEMESİ
+DAVA TÜRÜ : KULLANIM KADASTROSU
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+1996 yılında kesinleşen kullanım kadastrosu sonucunda, ...köy Köyü çalışma alanında bulunan, 1028 parsel sayılı 4.775,79 metrekare yüzölçümündeki taşınmaz, kadastro tutanağının beyanlar hanesine 6831 sayılı Yasa'nın 2/B maddesi uyarınca orman sınırları dışına çıkarıldığı ve ... kızı . ..’ın fiili kullanımında bulunduğu şerhi yazılarak Hazine adına tespit ve tescil edildikten sonra, 2009 yılında yapılan güncelleme işlemleri sonucunda 1310 ila 1313 parsellere ifraz edilerek dava konusu 1312 parsel sayılı taşınmazın beyanlar hanesine 6831 sayılı Yasa'nın 2/B maddesi uyarınca orman sınırları dışına çıkarıldığı ve ...’in fiili kullanımında bulunduğu şerhi yazılarak Hazine adına tescil edilmiştir. Davacı ... çekişme konusu taşınmazın kendi kullanımında olduğu iddiasıyla dava açmıştır. Mahkemece usule ilişkin bozma ilamına uyularak yapılan yargılama sonunda davanın kabulüne çekişme konusu 1312 parsel sayılı taşınmazın davacı ...’ın fiili kullanımında bulunduğunun beyanlar hanesine şerh verilmesine karar verilmiş; hüküm, davalı Hazine vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, 27.11.2014 gününde oybirliğiyle karar verildi.
