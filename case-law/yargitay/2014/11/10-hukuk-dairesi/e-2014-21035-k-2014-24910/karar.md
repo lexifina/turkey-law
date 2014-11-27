@@ -1,0 +1,14 @@
+10. Hukuk Dairesi 2014/21035 E. , 2014/24910 K.
+
+"İçtihat Metni"Mahkemesi : Salihli 1. Asliye Hukuk (İş) Mahkemesi
+Tarihi : 10.04.2013
+No : 2009/768-2013/250
+
+Dava, itirazın iptali, takibin devamı ve icra inkar tazminatı istemine ilişkindir.
+Mahkemece, ilamında belirtildiği şekilde davanın kabulüne karar verilmiştir.
+Hükmün, davacı vekili tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ..tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+Sahte bildirimler nedeniyle sigortalıya yapılan 86.340,74 TL asıl ile 30.921,67 TL işlemiş faiz olmak üzere toplam 117.262,48 TL’nin tahsili amacıyla 2008 yılında yapılan icra takibinde itirazın iptali,takibin devamı ve %40 icra inkar tazminatı istemine ilişkin olan davada; icra inkar tazminatı %20 oran üzerinden belirlenmek suretiyle davanın kabulüne karar verilmiştir.
+2004 sayılı İcra ve İflas Kanununun 67. maddesinin ikinci fıkrasında, borçlunun itirazının haksızlığına karar verilirse alacaklı yararına ve istem üzerine tarafların durumuna, davanın ve hüküm altına alınan şeyin tahammülüne göre, hüküm altına alınan tutarın yüzde kırkından aşağı olmamak üzere uygun bir tazminata karar verileceği yönünde düzenleme öngörülmüştür. 05.07.2012 tarihinde yürürlüğe giren 02.07.2012 tarih, 6352 sayılı Kanunun 11. maddesiyle, bu fıkrada yer alan “yüzde kırkından” ibaresi “yüzde yirmisinden” şeklinde değiştirilmiştir. 6352 sayılı Kanunun 38. maddesi ile İcra ve İflas Kanununa eklenen geçici 10. maddesinde; “Bu Kanunun ilgili hükümlerinin yürürlüğe girdiği tarihten önce başlatılan takip işlemleri hakkında değişiklikten önceki hükümlerin uygulanmasına devam edilir.” hükmü öngörülmüş olup, Geçici 10. maddesindeki “takip işlemleri” ibaresinin takip talebi olarak anlaşılması gerektiği gözetilerek, 6352 sayılı Kanunun yürürlüğe girdiği 05.07.2012 tarihinden önce yapılmış olan icra takipleri üzerine açılan itirazın iptali davalarında icra inkar tazminatının asgari yüzde kırk, 6352 sayılı Kanunun yürürlüğe girdiği 05.07.2012 tarihinden sonra yapılan icra takipleri üzerine açılan itirazın iptali davalarında icra inkar tazminatının asgari yüzde yirmi olarak uygulanması gerekmektedir.
+Dava konusu somut olayda, davacının başlattığı icra takibi 2008 yılı içerisinde olup, 6352 sayılı Kanunun 38. maddesi ile İcra ve İflas Kanununa eklenen geçici 10. maddesi uyarınca davacı lehine yüzde kırk icra inkar tazminatına hükmedilmesi gerekirken yüzde yirmi oranında icra inkar tazminatına hükmedilmiş olması usul ve yasaya aykırı olup bozma nedenidir.
+O hâlde, davacı Kurum vekilinin bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ : Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA, 27.11.2014 gününde oybirliğiyle karar verildi.
