@@ -1,0 +1,12 @@
+17. Hukuk Dairesi 2014/16768 E. , 2014/16980 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasında görülen tazminat davasında ...1. Asliye Hukuk ve ... 4. Asliye Ticaret Mahkemelerince ayrı ayrı görevsizlik kararı verilmesi nedeni ile yargı yerinin belirlenmesi için gönderilen dosya içindeki tüm belgeler incelendi, gereği düşünüldü:
+-K A R A R-
+Dava, trafik kazasından kaynaklanan destekden yoksun kalma tazminatı istemine ilişkindir.
+Asliye Hukuk Mahkemesi'nce, davalı ... şirketi yönünden poliçeye dayalı tazminat istemine ilişkin dava bulunduğu ve uyuşmazlığın ticari dava niteliğinde olduğu gerekçesiyle görevsizlik kararı verilmiştir.
+Asliye Ticaret Mahkemesi ise, davanın açıldığı tarih itibariyle Asliye Hukuk ve Asliye Ticaret Mahkemeleri arasındaki görev ilişkisinin iş bölümü olduğu ve iş bölümü itirazında bulunulmadığı gerekçesiyle görevsizlik yönünde hüküm kurmuştur.
+Müstakil ticaret mahkemesi bulunan yerlerdeki Ticaret Mahkemesi ile Asliye Hukuk Mahkemesi arasındaki ilişki (görev değil) işbölümüne ilişkindir. İş bölümü itirazı yalnız ilk itiraz olarak ileri sürülebilir (TTK. 5. md., HMK. 116). İşbölümü itirazının uygun bulunması halinde mahkemece dava dosyasının ilgili mahkemeye gönderilmesine karar verilir. Gönderme kararı nihai bir karardır. Mahkeme bu karar ile davadan elini çeker. Gönderme kararı usulüne uygun şekilde verilmesi halinde (ilk itiraz olarak ileri sürülmesi ve mahkemece uygun görülmesi) gönderilen mahkemeyi bağlar ve gönderilen mahkeme bu davaya bakmak zorundadır.
+Somut uyuşmazlıkta, davanın açıldığı...1. Asliye Hukuk Mahkemesi, davalının işbölümü itirazı olmadığı halde davacı vekilinin, davanın asliye ticaret mahkemesinde açılması gerektiğini bildirir dilekçesini de gerekçe göstererek işbölümü nedeniyle dosyanın asliye ticaret mahkemesine gönderilmesine karar vermiş olup Asliye Hukuk ve Asliye Ticaret Mahkemesi arasında iş bölümü ilişkisi bulunduğuna göre, her iki mahkemece verilen kararların gönderme kararı niteliğinde olduğu, Asliye Hukuk Mahkemesince işbölümü itirazında bulunulmadan kendiliğinden gönderme kararı verilmesinin kanunun amir hükümlerine aykırı olduğu, iki mahkemenin de davaya bakmaktan el çektikleri, bu durumun işin görülmesini sürüncemede bıraktığı anlaşılmakla, uyuşmazlığın davanın ilk açıldığı ... 1. Asliye Hukuk Mahkemesinde görülüp sonuçlandırılması gerekmektedir.
+SONUÇ:Yukarıda açıklanan nedenlerle;6100 Sayılı HMK.’nun 21. ve 22. maddeleri gereğince... 1.Asliye Hukuk Mahkemesinin YARGI YERİ OLARAK BELİRLENMESİNE, 27.11.2014 gününde oybirliğiyle karar verildi.
