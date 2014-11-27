@@ -1,0 +1,20 @@
+1. Hukuk Dairesi 2014/8484 E. , 2014/18474 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ : ELATMANIN ÖNLENMESİ-YIKIM
+
+Taraflar arasında görülen elatmanın önlenmesi, yıkım davası sonunda, yerel mahkemece davanın, kabulüne ilişkin olarak verilen karar davalı vekili tarafından yasal süre içerisinde temyiz edilmiş olmakla dosya incelendi, Tetkik Hakimi ...'un raporu okundu, açıklamaları dinlendi, gereği görüşülüp düşünüldü;
+
+-KARAR-
+
+Dava, el atmanın önlenmesi ve yıkım isteklerine ilişkindir.
+Davacı; kayden maliki olduğu 1303 ada 756 parsel sayılı taşınmazına, komşu 755 parsel maliki davalının taşınmazının bir kısmına ihata duvarı yapmak suretiyle müdahale ettiğini ileri sürerek eldeki davayı açmış;davalı ise,maliki olduğu 755 parsel sayılı taşınmaz üzerinde inşaat yapabilmek için Belediyeden 09.08.1978 tarihinde imar çapı aldığını, daha sonrada ruhsat alarak inşaata başladığını, inşaatı bitirip 1987 yılında ise yapı kullanma izin belgesi aldığını, anılan taşınmazın imar parseli olduğunu, 30 yıldan fazla zamandır mevcut haliyle taşınmazı kullandığını, işgalinin söz konusu olmadığını belirterek temliken tescil taleplerinin kabulü ile davanın reddini savunmuştur.
+Mahkemece; davanın kabulü ile davalının el atmasının önlenmesine ve muhtesatın yıkımına,muhtesat bedeli 3.704,43.-TL'nin karar kesinleştiğinde davalıya ödenmesine karar verilmiş, verilen karar davalı vekilince temyiz edilmiştir.
+Dosya içeriğinden toplanan delillerden; davacının kayden maliki olduğu çekişme konusu 756 parsel sayılı taşınmazını 24.03.2010 tarihinde satın alma suretiyle edindiği, eldeki davanın 23.07.2010 tarihinde açıldığı, davacının dava konusu taşınmazını yargılama sırasında 28.07.2010 tarihinde dava dışı ...'a devrettiği, ... tarafından da dava dışı ...'e aktarıldığı, komşu 755 parsel sayılı taşınmazın da halen davalı adına kayıtlı olduğu anlaşılmaktadır.
+Hemen belirtilmelidir ki, sıfat tarafların davanın konusu olan hak ile bağlantısını ifade etmekte olup, bu husus kamu düzeniyle ilgilidir.
+Bilindiği üzere; dava açıldıktan sonrada sınırlayıcı bir neden bulunmadığı takdirde dava konusu malın veya hakkın üçüncü kişilere devredilebilmesi tasarruf serbestisi kuralının bir gereği, hak sahibi veya malik olmanın da doğal bir sonucudur. Usul Hukukumuzda da ayrık durumlar dışında dava konusu mal veya hakkın davanın devamı sırasında devredilebileceği kabul edilmiş, 1086 sayılı HUMK.'nun l86. ve 6100 sayılı Yasanın 125. maddesinde dava konusunun taraflarca üçüncü kişiye devir ve temliki halinde yapılacak usulü işlemler
+düzenlenmiştir. Bu hükme göre iki taraftan biri dava konusunu (müddeabihi) bir başkasına temlik ettiği takdirde diğer taraf seçim hakkını kullanmakta dilerse temlik eden ile olan davasını takipten vazgeçerek davayı devralan kişiye yöneltmekte, dilerse davasına temlik eden kişi hakkında tazminat davası olarak devam edebilmektedir.
+Özellikle; 6100 sayılı Hukuk Muhakemeleri Yasasının 125.maddesi, dava konusunun davacı tarafından üçüncü kişiye devredilmesi halinde devralan kişinin davacı sıfatı ve buna bağlı olarak dava takip yetkisi kazanacağı ve davanın yeni davacı ile süreceği esasını getirmiştir.
+Ne var ki; somut olayda davacı adına kayıtlı 755 parsel sayılı taşınmazın yargılama sırasında el değiştirmiş,yeni malikin davaya katılmadığı görülmüştür.Mahkemece yapılacak işin 6100 sayılı HMK'nun 125. (1086 sayılı HUMK.'nun 186.) maddesinin öngördüğü usuli işlemlerin uygulanmasının gerekeceğinde kuşku yoktur.
+Öyle ise;davacının yargılama sırasında taşınmazını 3.kişiye devretmesi karşısında HMK'nın 125. maddesi uyarınca yukarıda değinilen usulü eksikliklerin giderilmesi, ondan sonra işin esası hakkında bir karar verilmesi gerekirken, yanılgılı değerlendirme ile yazılı olduğu üzere hüküm kurulması doğru değildir.
+Davalının bu yöne değinen temyiz itirazları yerindedir.Kabulü ile hükmün açıklanan nedenlerden ötürü (6100 sayılı Yasanın geçici 3.maddesi yollaması ile) 1086 sayılı HUMK'un 428.maddesi gereğince BOZULMASINA, bozma nedenine göre diğer hususların incelenmesine şimdilik yer olmadığına, alınan peşin harcın temyiz edene geri verilmesine, 27.11.2014 tarihinde oybirliğiyle karar verildi.
