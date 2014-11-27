@@ -1,0 +1,14 @@
+19. Hukuk Dairesi 2014/1130 E. , 2014/17062 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki itirazın iptali davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın reddine yönelik olarak verilen hükmün davacı vekilince duruşmalı, davalı vekilince de duruşmasız olarak temyiz edilmesi üzerine ilgililere çağrı kağıdı gönderilmişti. Belli günde davalı vekili Av...gelmiş, davacı Isbaş ... Belediyesi ......tarafından kimse gelmemiş olduğundan onun yokluğunda duruşmaya başlanarak hazır bulunan avukatın sözlü açıklaması dinlenildikten ve temyiz dilekçesinin süresinde olduğu anlaşıldıktan sonra dosya incelendi, gereği konuşulup düşünüldü.
+
+-K A R A R-
+Davacı vekili, taraflar arasındaki anlaşma gereği müvekkilinin davalıya faturalarla "tüf" satıp teslim ettiğini, keşide edilen ihtarnameye rağmen borcun ödenmediğini, alacağın tahsili için girişilen icra takibine itiraz edildiğini belirterek itirazın iptaline, takibin devamına, %40 icra inkar tazminatına karar verilmesini talep ve dava etmiştir.
+Davalı vekili, davalının davacıdan "tüf" aldığını, davacının da davalıdan "çimento" satın aldığını, müvekkilinin alım satım ilişkisinde borçlu değil, alacaklı olduğunu bildirerek davanın reddi ile tazminata karar verilmesini istemiştir.
+Mahkemece, iddia, savunma, icra dosyası, davalı ile dava dışı şirket arasında düzenlenen 25.03.2008 tarihli protokol ile dava dışı şirketin davacının davalı yana olan borcunu davacı yanında borcu üstlenip, borçtan davacı ile müteselsilen sorumlu olması, protokolün davacının davalıya olan sorumluluğunu sonlandırmaması, taraf defterlerinin incelenmesi ile düzenlenen ek bilirkişi raporu, toplanan delillere göre davalının davacıya borcu bulunmadığı gerekçeleriyle davanın reddine karar verilmiş, hüküm taraf vekillerince temyiz edilmiştir.
+1-Davalı vekili katılma yoluyla temyiz dilekçesinde hükme ilişkin itirazlarını da ileri sürmüş ise de söz konusu dilekçe temyiz defterine kaydedilmemiş olduğu gibi, harcının da yatırılmadığı anlaşıldığından davalı vekilinin temyiz isteminin bu nedenle reddi gerekmektedir.
+2-Davacı vekilinin temyiz itirazlarının incelenmesine gelince;
+Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre davacı vekilinin temyiz itirazlarının reddi gerekmiştir.
+SONUÇ : Yukarıda (1) nolu bentte açıklanan nedenlerle davalı vekilinin temyiz isteminin reddine, (2) nolu bentte açıklanan nedenlerle davacı vekilinin temyiz itirazlarının reddiyle usul ve kanuna uygun bulunun hükmün ONANMASINA, vekili Yargıtay duruşmasında hazır bulunan davalı yararına takdir edilen 1.100.00.-TL. duruşma vekalet ücretinin davacıdan alınarak davalıya ödenmesine, aşağıda yazılı onama harcının temyiz edenden alınmasına, 27.11.2014 gününde oybirliğiyle karar verildi.
