@@ -1,0 +1,6 @@
+10. Hukuk Dairesi 2014/14380 E. , 2014/24929 K.
+
+"İçtihat Metni"
+... Başkanlığı adına Av. ... ... ile ...- ... adına Av. ... ...- İl Özel İdaresi Müdürlüğü adına Av. ... ...- ... ... aralarındaki dava hakkında ... .... İş Mahkemesinden verilen 31.05.2012 günlü ve 2008/187 E. 2012/396 K. sayılı hükmün, davacı ... Başkanlığı ve davalılardan ... avukatları tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+İlk geri çevirme kararımızda, gıyabi hükmün davalı ... ...un adres kayıt sisteminde yazılı .../ ... Federasyonu yurt dışı adresine usulune uyğun tebliğin yapılması istenmiş ancak yurt dışı adresine yapılan tebliğatın bila tebliğ iade olunduğu anlaşılmıştır.
+Şu halde mahkemece, adres araştırılması yapılarak, davalı ... ... ait adresin bulunamaması ve davalının adresinin meçhul olması halinde ilanen tebliğin yapılarak takiben, temyiz süresi geçtikten ve 01.....2011 tarihinde yürürlüğe giren 6100 sayılı Hukuk Muhakemeleri Kanunu'nun geçici .... maddesi yollamasıyla gerektiğinde Hukuk Usulü Muhakemeleri Kanunu'nun 432. maddesindeki prosedür işletildikten sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, 27.....2014 gününde oybirliğiyle karar verildi.
