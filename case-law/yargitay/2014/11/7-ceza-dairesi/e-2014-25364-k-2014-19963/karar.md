@@ -1,0 +1,8 @@
+7. Ceza Dairesi 2014/25364 E. , 2014/19963 K.
+
+"İçtihat Metni"Tebliğname No : K.Y.B. - 2014/282245
+
+2918 sayılı Karayolları Trafik Kanunu'nun 51/2-a.maddesine aykırılıktan Burhan Baykaya hakkında Malatya Trafik Tescil Denetleme Şube Müdürlüğünün 26/07/2013 tarihli ve GG 199828 sayılı trafik ceza tutanağı ile uygulanan 166,00 Türk lirası İdari para cezasına yönelik başvurunun reddine dair Malatya 2. Sulh Ceza Mahkemesinin 12/12/2013 tarihli ve 2013/964 değişik iş sayılı kararı aleyhine Yüksek Adalet Bakanlığından verilen 09/07/2014 gün ve 47511 sayılı kanun yararına bozma istemini içeren dava dosyası Yargıtay Cumhuriyet Başsavcılığının 04/09/2014 gün ve KYB. 2014-282245 sayılı ihbarnamesi ile daireye verilmekle okundu.
+Mezkür ihbarnamede;
+Dosya kapsamına göre, muteriz tarafından kullanılan 44 KA 967 plaka sayılı aracın ruhsat kaydında otomobil olarak tescilinin yapıldığı ve Malatya İl Emniyet Müdürlüğünün 25/09/2013 tarihli cevabi yazısında cezai işlemin uygulandığı yerde otomobiller için hız sınırının 70 km olduğunun belirtilmiş olması karşısında, 64 km hızla seyreden muteriz tarafından kullanılan aracın hız sınırı ihlali yapmadığı gözetilmeden itirazın kabulü yerine yazılı şekilde reddine verilmesinde isabet görülmemiş ve 5271 sayılı Ceza Muhakemesi Kanununun 309. maddesi uyarınca anılan kararın bozulması lüzumu kanun yararına bozmaya atfen ihbar olunmuş bulunmakla Türk Milleti adına gereği görüşülüp düşünüldü;
+Yargıtay Cumhuriyet Başsavcılığının kanun yararına bozma istemine dayanan ihbarname içeriği yerinde görüldüğünden Malatya 2. Sulh Ceza Mahkemesi'nin 12.12.2013 gün ve 2013/964 değişik iş sayılı kararının CMK.nun 309.maddesi uyarınca BOZULMASINA, idari para cezasının kaldırılmasına, 27/11/2014 günü oybirliğiyle karar verildi.
