@@ -1,0 +1,8 @@
+16. Hukuk Dairesi 2014/14539 E. , 2014/14100 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+DAVA TÜRÜ : KULLANIM KADASTROSU
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kullanım kadastrosu sırasında, .... Beldesi çalışma alanında bulunan, temyize konu 4920, 4923 parsel sayılı 4.668,13 ve 1.676,18 metrekare yüzölçümündeki taşınmazlar, kadastro tutanağının beyanlar hanesine, 6831 sayılı Yasa'nın 2/B maddesi uyarınca orman sınırları dışına çıkarıldığı ve sırasıyla ... ve ...’ın fiili kullanımında bulunduğu şerhi yazılarak Hazine adına tespit edilmiştir. Davacı ..., taşınmazların kendi kullanımında olduğu iddiasıyla dava açmıştır. Mahkemece yapılan yargılama sonunda davanın kabulüne, çekişme konusu 4920 ve 4923 parsel sayılı taşınmazların beyanlar hanesine 6831 sayılı Yasa'nın 2/B maddesi uyarınca orman sınırları dışına çıkarıldığı ve davacı ...’in fiili kullanımında bulunduğu şerhi verilerek tarla niteliğinde Hazine adına tapuya tesciline karar verilmiş; hüküm, davalılar ..., ... ve Hazine vekilleri tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, Hazine harçtan muaf olduğundan, davalılar da temyiz karar harcını peşin yatırdıklarından harç alınmasına yer olmadığına, 27.11.2014 gününde oybirliği ile karar verildi.
