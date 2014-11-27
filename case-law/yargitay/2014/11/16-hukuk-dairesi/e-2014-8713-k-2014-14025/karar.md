@@ -1,0 +1,8 @@
+16. Hukuk Dairesi 2014/8713 E. , 2014/14025 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ : TAPU İPTALİ VE TESCİL
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Yargıtay bozma ilamında özetle; "eksik inceleme ile karar verilemeyeceği, davalıların tanıklarının dinlenmesi ve dayanakları olan satış ve taksim senetlerinin usulünce mahalline uygulanması, çekişmeli taşınmazların öncesinin ne ve kime ait olduğunun, kimler tarafından ne şekilde kullanıldığının, taksim, bağış, satış gibi devredici işlemlere konu olup olmadığının, zilyetliğin ve kullanma hakkının kimde bulunduğunun belirlenmesi, beyanları arasında aykırılık çıktığı takdirde çelişkinin giderilmesine çalışılması" gereğine değinilmiştir. Mahkemece bozma ilamına uyularak yapılan yargılama sonunda 361 ada 105 ve 392 ada 207 sayılı parsellerin tamamı davalı ... adına olan tapu kayıtlarının 162.540/604.800 payının iptali ile 81270 payının davacı ... oğlu ..., 81270 payının ise ve davacı ... kızı ... adına tesciline karar verilmiş; hüküm, davalılardan ... ve arkadaşları vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, mahkemece hükmüne uyulan bozma kararında açıklandığı gibi işlem yapılıp sonucuna göre hüküm verilmiş olmasına, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde bulunmayan temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı bakiye nispi temyiz karar harcının temyiz edenlerden alınmasına, 27.11.2014 gününde oybirliği ile karar verildi.
