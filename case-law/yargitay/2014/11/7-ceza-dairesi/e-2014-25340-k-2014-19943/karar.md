@@ -1,0 +1,8 @@
+7. Ceza Dairesi 2014/25340 E. , 2014/19943 K.
+
+"İçtihat Metni"Tebliğname No : K.Y.B.- 2014/300623
+
+4733 sayılı Tütün ve Alkol Piyasası Düzenleme Kurumu Teşkilat ve Görevleri Hakkında Kanun’a aykırı davranmak suçundan sanık A.. E..’in, anılan Kanun’un 8/o maddesi gereğince 593,00 Türk lirası idari para cezası ile cezalandırılmasına dair Siverek 1. Asliye Ceza Mahkemesinin 24/12/2013 tarihli ve 2012/83 esas, 2013/485 sayılı kararına karşı yapılan itirazın kabulü ile anılan mahkeme kararının kaldırılmasına ilişkin Siverek Ağır Ceza Mahkemesinin 13/03/2014 tarihli ve 2014/62 değişik iş sayılı kararı aleyhine Yüksek Adalet Bakanlığından verilen 30.06.2014 gün ve 44430 sayılı kanun yararına bozma istemini içeren dava dosyası Yargıtay Cumhuriyet Başsavcılığının 14.07.2014 gün ve KYB. 2014-251136 sayılı ihbarnamesi ile daireye verilmekle okundu.
+Mezkür ihbarnamede;
+Dosya kapsamına göre, 5326 sayılı Kabahatler Kanunu’nun 24. maddesindeki “Kovuşturma konusu fiilin kabahat oluşturduğunun anlaşılması halinde mahkeme tarafından idari yaptırım kararı verilir.” şeklindeki düzenleme dikkate alındığında itirazın reddi yerine yazılı şekilde kabulüne karar verilmesinde isabet görülmemiş ve 5271 sayılı Ceza Muhakemesi Kanununun 309. maddesi uyarınca anılan kararın bozulması lüzumu kanun yararına bozmaya atfen ihbar olunmuş bulunmakla Türk Milleti adına gereği görüşülüp düşünüldü;
+Yargıtay Cumhuriyet Başsavcılığının kanun yararına bozma istemine dayanan ihbarname içeriği yerinde görüldüğünden Siverek Ağır Ceza Mahkemesi'nin 13.03.2014 tarih ve 2014/62 D.iş sayılı kararının 5271 sayılı CMUK'nun 309.maddesi uyarınca aleyhe tesir etmemek üzere BOZULMASINA, 27/11/2014 tarihinde oybirliğiyle karar verildi.
