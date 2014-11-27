@@ -1,0 +1,15 @@
+{
+  "court": "Yargıtay",
+  "chamber": "10. Hukuk Dairesi",
+  "chamber_as_listed": "10. Hukuk Dairesi",
+  "esas_no": "2014/21531",
+  "karar_no": "2014/24877",
+  "decision_date": "2014-11-27",
+  "source_system": "Yargıtay Karar Arama",
+  "source_url": "https://karararama.yargitay.gov.tr/getDokuman?id=353202800",
+  "source_id": "353202800",
+  "source_sha256": "67655a3931bbc7e1935eb16c8b95323cbc6bdeaec4af77a5bad6d3a904c98263",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row yargitay:353202800)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published by the Yargıtay (names replaced by \"...\")"
+}
