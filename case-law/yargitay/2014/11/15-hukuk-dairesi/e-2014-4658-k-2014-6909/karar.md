@@ -1,0 +1,5 @@
+15. Hukuk Dairesi 2014/4658 E. , 2014/6909 K.
+
+"İçtihat Metni"Davacılar 1-... 2-... 3-... 4-... 5-... 6-... ile davalı ... Koop. arasındaki davadan dolayı ... 1. Asliye Hukuk Hakimliğince verilen 23.11.2011 gün ve 2011/315-2011/523 sayılı hükmü onayan Dairemizin 28.05.2012 gün ve 2012/1226-2012/3919 sayılı ilamı aleyhinde davalı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+Dairemizin 28.05.2012 gün 2012/1226 Esas, 2012/3919 Karar sayılı onama ilâmının tebliğ edildiği Av. ... ile bu onama kararına karşı karar düzelme isteminde bulunan Av. ...'a davalı ...'nin vermiş olduğu vekâletnamelerin temin edilip dosya içerisine konulmasından, temin edilmezse sözü edilen Dairemizin onama ilâmının davalı vekili Avukat ...'e tebliğ edilerek karar düzeltme dilekçesi sunulması halinde gerekli işlemlerin ikmâl edilmesinden sonra gönderilmesi için dosyanın mahalline GERİ ÇEVRİLMESİNE, 27.11.2014 gününde oybirliğiyle karar verildi
