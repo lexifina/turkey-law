@@ -1,0 +1,6 @@
+(Kapatılan) 18. Hukuk Dairesi 2014/19810 E. , 2014/17031 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Dava, kamulaştırmadan kaynaklanan tespit ve tescil istemine ilişkin olup, dava konusu taşınmazın bulunduğu yer itibari ile Yargıtay Büyük Genel Kurulu'nun 24.01.2014 tarih ve 1 sayılı kararı uyarınca Yargıtay 5. Hukuk Dairesinin görevi alanında bulunmaktadır.
+Davanın bu niteliğine göre, inceleme görevi Yargıtay 5.Hukuk Dairesinindir. Bu itibarla dosyanın gerekli inceleme yapılmak üzere Yüksek 5.Hukuk Dairesine gönderilmesine, 27.11.2014 gününde oybirliğiyle karar verildi.
