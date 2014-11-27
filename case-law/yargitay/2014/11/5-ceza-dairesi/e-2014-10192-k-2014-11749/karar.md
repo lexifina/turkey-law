@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2014/10192 E. , 2014/11749 K.
+
+"İçtihat Metni"Resmi belgede sahtecilik ve bilişim sistemleri banka veya kredi kurumlarının araç olarak kullanılması suçlarından sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; ... 1. Ağır Ceza Mahkemesiyle ... Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve ... 1. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... Ağır Ceza Mahkemesinin 04/02/2014 gün ve 2014/39 E. 2014/42 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 27/11/2014 tarihinde oybirliğiyle karar verildi.
