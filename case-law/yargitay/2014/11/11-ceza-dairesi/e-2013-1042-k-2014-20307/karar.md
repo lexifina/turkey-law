@@ -1,0 +1,15 @@
+11. Ceza Dairesi 2013/1042 E. , 2014/20307 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : 5237 sayılı TCK.nun 204/1, 62, 51, 53. maddeleri gereğince erteli 1 yıl 8 ay hapis cezası
+
+I. Sanık hakkında kurulan hükme karşı temyiz itirazlarının incelenmesinde;
+Sanığın yokluğunda verilip 11/10/2010 tarihinde usulüne uygun olarak tebliğ edilen hükmü yasal süresi geçtikten sonra 25/10/2010 tarihli dilekçeyle temyiz ettiği anlaşıldığından vaki temyiz isteminin 5320 sayılı Kanun'un 8. maddesi uyarınca uygulanması gerekli 1412 sayılı CMUK. nun 317. maddesi uyarınca istem gibi REDDİNE,
+II. Katılan vekilinin sanık hakkında kurulan hükme yönelik temyiz itirazlarının incelenmesinde;
+Yapılan duruşmaya, toplanıp karar yerinde gösterilen delillere, mahkemenin tahkikat neticelerine uygun olarak tecelli eden kanaat ve takdirine, tetkik olunan dosya içeriğine göre katılan vekilinin yerinde görülmeyen sair temyiz itirazlarının reddine; ancak:
+1- Yargıtay Ceza Genel Kurulu ile Dairemizin yerleşmiş kararlarında açıklandığı üzere, yasa metninin tekrarı gerekçe olmadığı gibi yasalarda yer alan hükümler uygulanırken gösterilen gerekçelerde çelişkiye, zafiyete düşülmemesi gerekir. Sanık hakkında hükmolunan cezanın ertelemesine ilişkin TCK.nun 51. maddesinin uygulama gerekçesinde, “Sanığın daha önceden üç aydan fazla mahkumiyetine ilişkin kasıtlı bir suç işlememesi, suç işledikten sonra yargılama sürecinde gösterdiği pişmanlık dolayısıyla yeniden suç işlemeyeceği konusunda mahkemeye olumlu kanaat geldiği”nden bahisle hapis cezasının ertelendiği belirtilmesine rağmen, CMK.nun 231. maddesi ile ilgili değerlendirme yapılırken, “mahkemece tespit edilen kişilik özellikleri, duruşmadaki tutum ve davranışları gözönünde bulundurularak hükmün açıklanmasının geri bırakılması durumunda yeniden suç işlemekten çekineceği kanısına ulaşılmadığından” bahisle hükmün açıklanmasının geri bırakılmasına yer olmadığına karar verilmek suretiyle gerekçede çelişkiye düşülmesi,
+2- Kabule göre de;
+a) 5237 sayılı TCK'nun 51/7. maddesinde "hükümlünün deneme süresi içinde kasıtlı bir suç işlemesi veya kendisine yüklenen yükümlülüklere hakimin uyarısına rağmen uymamakta ısrar etmesi halinde ertelenen cezanın kısmen veya tamamen infaz kurumunda çektirilmesine karar verileceğinin'' belirtilmesi karşısında: mahkemece "sanığın denetim süresi içerisinde kasıtlı bir suç işlemesi halinde ertelenen cezanın aynen çektirilmesine" karar verilerek infazı kısıtlayacak şekilde hüküm tesisi,
+b) Uzun süreli hapis cezası ertelenen sanık hakkında TCK’nun 53. maddesinin 1. fıkrasının c bendinde yer alan hak yoksunluklarının kendi alt soyu dışında kalan kişiler yönünden hükmedilmesi gerektiğinin gözetilmemesi,
+Yasaya aykırı, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 27.11.2014 gününde oybirliği ile karar verildi.
