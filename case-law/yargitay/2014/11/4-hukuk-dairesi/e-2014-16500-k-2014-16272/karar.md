@@ -1,0 +1,9 @@
+4. Hukuk Dairesi 2014/16500 E. , 2014/16272 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalılar ... vdl. aleyhine 06/02/2013 gününde verilen dilekçe ile tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın reddine dair verilen 27/11/2012 günlü kararın Yargıtay’ca incelenmesi davacı vekili tarafından istenilmekle dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Tebligat Kanunu'nun 10. maddesine, 19/01/2011 tarihinde yürürlüğe giren 6099 sayılı Yasa ile eklenen 2. fıkraya göre; bilinen en son adresin tebligata elverişli olmadığının anlaşılması veya tebligat yapılamaması hâlinde, muhatabın adres kayıt sisteminde bulunan yerleşim yeri adresi, bilinen en son adresi olarak kabul edilir ve tebligat buraya yapılır. Yine Tebligat Kanunu'nun aynı yasa ile değişik 35/2. maddesine göre; adresini değiştiren kimse yenisini bildirmediği "ve" adres kayıt sisteminde yerleşim yeri adresi de tespit edilemediği takdirde bu maddeye göre tebligat yapılır.
+Davalılardan ... ve ... adına çıkarılan gerekçeli karar ile davacı tarafın temyiz başvuru dilekçesi tebliğlerinin adres yetersizliği nedeni ile iade edilmesi üzerine mahkemece doğrudan Tebligat Kanunu'nun 35. maddesine göre davalılar adına tebliğlerin yapıldığı anlaşılmaktadır.
+Şu durumda, yukarıda belirtilen düzenlemeler uyarınca, adı geçen davalılar ... ve ...'ın kayıtlı mernis adresine gerekçeli kararın ve davacı tarafın temyiz başvuru dilekçesinin usulünce tebliğ edilip, temyiz süresi beklendikten sonra gönderilmesi için dosyanın mahal mahkemesine geri çevrilmesi gerekmektedir.
+SONUÇ: Yukarıda açıklandığı şekilde işlem yapılıp, eksiklikler tamamlandıktan sonra temyiz incelemesi yapılmak üzere Yargıtay’a yeniden gönderilmesi için, dosyanın yerel mahkemesine GERİ ÇEVRİLMESİNE 12/11/2014 gününde oybirliğiyle karar verildi.
