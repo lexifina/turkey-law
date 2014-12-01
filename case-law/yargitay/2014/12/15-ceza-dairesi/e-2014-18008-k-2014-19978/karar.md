@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2014/18008 E. , 2014/19978 K.
+
+"İçtihat Metni"Tebliğname No : KYB - 2014/262596
+
+Mala zarar vermek suçundan sanık M.. M..'nun 5237 sayılı Türk Ceza Kanunu'nun 151/1, 29, 52/2. maddeleri gereğince 600 Türk lirası adlî para cezası ile cezalandırılmasına dair Pendik 2. Asliye Ceza Mahkemesinin 05/04/2007 tarihli ve 2006/275 esas, 2007/161 sayılı kararını müteakip, hükümlünün yaptığı memnu hakların iade edilmesi talebinin reddine dair aynı Mahkemenin 24/02/2014 tarihli ve 2006/275 esas, 2007/161 sayılı karar aleyhine Yüksek Adalet Bakanlığınca verilen 30.06.2014 gün ve 2014/13427/44762 sayılı kanun yararına bozma talebine dayanılarak dava dosyası Yargıtay Cumhuriyet Başsavcılığının 18.07.2014 gün ve 2014/262596 sayılı tebliğnamesiyle dairemize gönderilmekle okundu.
+Kanun yararına bozma isteyen tebliğnamede;
+Dosya kapsamına göre, hükümlünün yaptığı memnu hakların iade edilmesi talebi üzerine, hükümlünün yasaklanmış haklarının bulunmadığından bahisle talebin reddine karar verilmiş ise de, söz konusu adlî sicil kaydının, 5352 sayılı Adlî Sicil Kanunu’nun 14 ve geçici 2. maddeleri uyarınca arşive alındığı, aynı Kanun’un 6290 sayılı Kanun ile değişik 12. maddesi gereğince mevcut adlî sicil arşiv kaydının yasaklanmış hak kavramına dahil olduğu gözetilmeden yazılı şekilde karar verilmesinde isabet görülmediğinden 5271 sayılı CMK'nın 309. maddesi uyarınca anılan kararın bozulması lüzumu kanun yararına bozma talebine dayanılarak ihbar olunmuştur.
+GEREĞİ DÜŞÜNÜLDÜ:
+Kanun yararına bozmaya atfen düzenlenen ihbarnamedeki düşünce yerinde görüldüğünden Pendik 2. Asliye Ceza Mahkemesi'nin 24/02/2014 tarih ve 2006/275 esas, 2007/161 sayılı kararının 5271 sayılı CMK'nın 309. maddesi gereğince, BOZULMASINA, bozma nedenine göre müteakip işlemlerin mahallinde mahkemesince yerine getirilmesine 01/12/2014 tarihinde oy birliğiyle karar verildi.
