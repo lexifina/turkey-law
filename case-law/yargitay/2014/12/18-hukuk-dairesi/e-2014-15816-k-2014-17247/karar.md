@@ -1,0 +1,18 @@
+18. Hukuk Dairesi 2014/15816 E. , 2014/17247 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Dava dilekçesinde, Kamulaştırma Yasasının 4650 Sayılı Yasayla değişik hükümleri uyarınca, kamulaştırma bedelinin tespiti ve taşınmaz malın idare adına tescili istenilmiştir. Mahkemece davanın kabulüne karar verilmiş, hüküm taraf vekillerince temyiz edilmiştir.
+
+Y A R G I T A Y K A R A R I
+
+Temyiz istemlerinin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+Mahkemece bozma ilamına uyulmuş ise de gereği tam olarak yerine getirilmemiştir.
+Şöyle ki;
+1-Yargıtay’ın yerleşmiş uygulamalarına göre özel ve dikkate alınması gereken haklı bir neden bulunmadıkça tarım arazilerinin olduğu gibi kullanılması halinde getireceği net gelir üzerinden bilimsel yöntemle yapılacak değerlendirmede münavebeye alınacak ürünler için dekar başına elde edilecek ortalama verime, üretim giderine ve toptan satış fiyatına ilişkin olarak ciddi istatistiki bilgilere dayalı olduğu bilinen o yerdeki ...müdürlüğü verilerinin esas alınması gerekmektedir.
+Geri çevirme kararı üzerine dosyaya getirtilen 21.07.2014 tarihli gıda, tarım ve hayvancılık ilçe müdürlüğü yazısına göre 2008 yılı veri cetveline göre zeytinin dekara verimi 800 kg iken 750 kg; satış fiyatı 1.50 TL iken 2.50 TL; üretim gideri 630.20 TL iken 520 TL alınmak suretiyle hesaplama yapılmış olması,
+2-İdarece depo edilen ve davalı adına bankaya yatırılan bedel ile bozmadan sonra saptanıp hüküm altına alınan bedel arasındaki farkın (idarece fazladan yatırılmış olan paranın) davalı tarafça bankadan çekilmesine kadar varsa işlemiş mevduat faizi ile birlikte davacı idareye ödenmesine karar verilmesi gerekirken sadece fazla ödenen 134.611,38TL'nin davacıya iadesine karar verilmesi,
+3-Dairenin bozma kararından önce hükme esas alınan 27.04.2009 havale tarihli bilirkişi kurulu raporunda dava konusu taşınmazın tespit edilen m² değerine objektif değer artışı uygulanmamış, bozma ilamında bu hususta herhangi bir bozma nedeni belirtilmemiştir. Mahkemece bozmaya uyulduğuna göre bozma gerekleri yerine getirilmeli, bu bağlamda bozma kapsamı dışına çıkılmamalı ve bozmaya konu edilmeyerek davacı yararına oluşan usuli kazanılmış haklar gözönünde bulundurulmalıdır. Bu nedenle bozma sonrası hükme esas alınan 27.02.2013 tarihli raporda %85 oranında objektif artış uygulanmak suretiyle bulunan m² değeri üzerinden kamulaştırma bedelinin hesaplanması,
+4-13.07.2010 tarihinde yürürlüğe giren 6001 sayılı ... Teşkilat ve Görevleri Hakkındaki Kanun’un 22.maddesinin (1) nolu bendi “Genel Müdürlük, görev alanına giren her türlü karayolunun yapımı, geliştirilmesi, çevresinin korunması ve düzenlenmesi ve/veya tesislerin yapımı için gerekli taşınmazları kamulaştırma yetkisine sahiptir” hükmünü ve aynı Kanun'un Geçici 1. maddesinin (5) nolu bendi ise “Genel Müdürlüğün mülkiyetinde iken 5018 sayılı Kanunun Geçici 12 nci maddesi gereğince ...ye devredilen taşınmazlardan satışı yapılmamış, başka kurum ve kuruluşlara tahsis edilmemiş ve devredilmemiş olanların mülkiyeti, bu Kanunun yayımı tarihinden itibaren üç ay içinde Genel Müdürlüğe devredilir” hükmünü içermekte olup bu yasal düzenlemeye göre kamulaştırılan taşınmazın davacı ... adına tesciline karar verilmesi gerektiğinin düşünülmemiş olması,
+Doğru görülmemiştir.
+Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA, temyiz peşin harcının istek halinde temyiz edenlerden davalı tarafa iadesine, 01.12.2014 gününde oybirliğiyle karar verildi.
