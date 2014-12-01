@@ -1,0 +1,16 @@
+6. Hukuk Dairesi 2014/12382 E. , 2014/13235 K.
+
+"İçtihat Metni"
+MAHKEMESİ : Ankara 8. Sulh Hukuk Mahkemesi
+TARİHİ : 09/06/2014
+NUMARASI : 2014/565-2014/787
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı tahliye davasına dair karar, davacı tarafından süresi içinde temyiz edilmiş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Dava, konut nedeniyle kiraya verilen yerin tahliyesi ihtiyacı istemine ilişkindir. Mahkemece, dosya üzerinden inceleme yapılarak, dava konusuz kaldığından esas hakkında karar verilmesine yer olmadığına karar verilmiş, karar davacı tarafından temyiz edilmiştir.
+6100 sayılı HMK.nun 320/1 maddesinde: "Mahkeme, mümkün olan hallerde tarafları duruşmaya davet etmeden dosya üzerinden karar verir." hükmü öngörülmüştür. HMK.nun 320/1 maddesinde düzenlenen, mahkeme, mümkün olan hallerde tarafları duruşmaya davet etmeden dosya üzerinden karar verir hükmü yorumlanırken öncelikle belirtmek gerekir ki anılan maddeye göre duruşma yapmadan karar verilebilmesi için hukuken bunun mümkün olması gerekir. Başka bir anlatımla ancak hukukun cevaz verdiği “ihtiyati tedbir, ihtiyati haciz vb gibi” veya İİK.nun 17-18 maddelerinde öngörülen şikayet davalarında olduğu gibi Kanunun duruşma açılmadan dosya üzerinden karar verilmesinde hakime takdir hakkı tanıdığı hallerde dosya üzerinden karar verilebilir. Kanunun açıkça duruşma açılarak yargılama yapılmasını emrettiği durumlarda dosya üzerinden karar verilemez.
+Bilindiği üzere HMK.nun hukuki dinlenilme başlıklı 27.maddesi uyarınca davanın tarafları, kendi haklarıyla bağlantılı olarak hukuki dinlenilme hakkına sahip olup, bu hak yargılama ile ilgili bilgi sahibi olunmasını da içerir. Bu kapsamda kural olarak, duruşma yapılması zorunlu olan çekişmeli yargıda Hakim, Kanunun gösterdiği istisnalar dışında tarafları dinlemeden veya iddia ve savunmalarını bildirmeleri için Kanuna uygun biçimde davet etmeden hükmünü veremez.
+Hukuki dinlenme hakkının gereği olarak, taraflar duruşmaya çağrılmadan hüküm verilememesi, Anayasa'nın 36. maddesiyle düzenlenen iddia ve savunma hakkının kullanılmasına olanak tanınması ilkesinin, doğal bir sonucudur. Aynı zamanda Avrupa İnsan Hakları Sözleşmesinin 6. maddesinde düzenlenen adil yargılanma hakkının da en önemli unsurudur. Gerçekten savunma hakkını güvence altına alan T.C. Anayasası'nın 36. maddesi ile 6100 sayılı HMK.nun 27. maddesinde açıkça belirtildiği üzere, mahkemece davalı taraf, dinlenmek ve savunması alınmak üzere kanuni şekillere uygun olarak davet edilmediği için hüküm verilmesi mümkün bulunmamaktadır.
+
+Yukarıda açıklanan kanun hükümleri ve yasa koyucunun takip ettiği amaç gözetildiğinde yargılamanın duruşma açılmak suretiyle yapılması gerekirken dava açıldıktan sonra tahliye edilen taşınmaz hakkında açılan davada tarafların haklılık durumuna göre yargılama giderleri ve vekalet ücreti takdiri gerekeceği gözetilmeden evrak üzerinden karar verilmesi usul ve yasaya aykırıdır.
+Hüküm bu nedenle bozulmalıdır.
+SONUÇ:Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulü ile 6100 sayılı HMK.ya 6217 Sayılı Kanunla eklenen geçici 3.madde hükmü gözetilerek HUMK.nın 428.maddesi uyarınca hükmün BOZULMASINA, istek halinde peşin alınan temyiz harcının temyiz edene iadesine, 01.12.2014 tarihinde oybirliğiyle karar verildi.
