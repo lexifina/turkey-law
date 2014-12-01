@@ -1,0 +1,33 @@
+22. Hukuk Dairesi 2013/25089 E. , 2014/33860 K.
+
+"İçtihat Metni"MAHKEMESİ : Kayseri 1. İş Mahkemesi
+TARİHİ : 13/06/2013
+NUMARASI : 2012/101-2013/455
+
+Hüküm süresi içinde taraflar avukatlarınca temyiz edilmiş olmakla, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten sonra dosya incelendi, gereği konuşulup düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+Davacı İsteminin Özeti:
+Davacı vekili, müvekkilinin iş sözleşmesinin haksız şekilde işverence feshedildiğini ileri sürerek, kıdem tazminatı, ihbar tazminatı, ücret, fazla mesai, hafta tatili, yıllık izin ve genel tatil ücreti alacaklarının tahsiline karar verilmesini talep etmiştir.
+Davalı Cevabının Özeti:
+Davalı vekili, davanın reddine karar verilmesini talep etmiştir.
+Mahkeme Kararının Özeti:
+Mahkemece, toplanan deliller ve bilirkişi raporuna dayanılarak davanın kısmen kabulüne karar verilmiştir.
+Temyiz:
+Kararı taraflar temyiz etmiştir.
+Gerekçe:
+1-Dosyadaki yazılara, kararın dayandığı delillerle kanuni gerektirici sebeplere göre tarafların aşağıdaki bentlerin kapsamı dışında kalan temyiz itirazları yerinde değildir.
+2-Taraflar arasında işçiye ödenen aylık ücretin miktarı konusunda uyuşmazlık bulunmaktadır.
+4857 sayılı İş Kanunu’nun 32. maddesinin ilk fıkrasında, genel anlamda ücret, bir kimseye bir iş karşılığında işveren veya üçüncü kişiler tarafından sağlanan ve para ile ödenen tutar olarak Tanımlanmıştır.
+İş sözleşmesinin tarafları, asgarî ücretin altında kalmamak kaydıyla sözleşme özgürlüğü çerçevesinde ücretin miktarını serbestçe kararlaştırabilirler. İş sözleşmesinde ücretin miktarının açıkça belirtilmemiş olması, taraflar arasında iş sözleşmesinin bulunmadığı anlamına gelmez. Böyle bir durumda dahi ücret, 6098 sayılı Türk Borçlar Kanunu’nun 401. maddesine göre tespit olunmalıdır. İş sözleşmesinde ücretin kararlaştırılmadığı hallerde ücretin miktarı, asgari ücretten az olmamak üzere emsal ücret göz önünde tutularak belirlenir.
+4857 sayılı Kanun’un 8. maddesinde, işçi ile işveren arasında yazılı iş sözleşmesi yapılmayan hallerde en geç iki ay içinde işçiye çalışma şartlarını, temel ücret ve varsa eklerini, ücret ödeme zamanını belirten bir belgenin verilmesi zorunlu tutulmuştur. Aynı Kanun’un 37. maddesinde, işçi ücretlerinin işyerinde ödenmesi ya da banka hesabına yatırılması hallerinde, ücret hesap pusulası türünde bir belgenin işçiye verilmesinin zorunlu olduğu hükme bağlanmıştır. Usulünce düzenlenmiş olan bu tür belgeler, işçinin ücreti noktasında işverenden sadır olan yazılı delil niteliğindedir. Kişi kendi muvazaasına dayanamayacağından, belgenin muvazaalı biçimde işçinin isteği üzerine verildiği iddiası işverence ileri sürülemez. Ancak böyle bir husus ileri sürülsün ya da sürülmesin, muvazaa olgusu mahkemece resen araştırılmalıdır.
+Çalışma hayatında daha az vergi ya da sigorta pirimi ödenmesi amacıyla zaman zaman, iş sözleşmesi veya ücret bordrolarında gösterilen ücretlerin gerçeği yansıtmadığı görülmektedir. Bu durumda gerçek ücretin tespiti önem kazanır. İşçinin kıdemi, meslek unvanı, fiilen yaptığı iş, işyerinin özellikleri ve emsal işçilere ödenen ücretler gibi hususlar dikkate alındığında imzalı bordrolarda yer alan ücretin gerçeği yansıtmadığı şüphesi ortaya çıktığında, bu konuda tanık beyanları gözetilmeli ve işçinin meslekte geçirdiği süre, işyerinde çalıştığı tarihler, meslek unvanı ve fiilen yaptığı iş bildirilerek, ilgili işçi ve işveren kuruluşlarından emsal ücretin ne olabileceği araştırılmalı ve tüm deliller birlikte değerlendirilerek bir sonuca gidilmelidir.
+Somut olayda, mahkemece, davacının ücretinin net 950,00 TL olduğu kabul edilerek işçilik alacakları hüküm altına alınmış ise de, karar, dosya içeriğine uygun düşmemektedir. Davacı, ücretinin net 966,00 TL olduğunu iddia etmiş, davalı ise asgari ücret olduğunu savunmuştur. Emsal ücretin sorulduğu Kayseri Ticaret Odası ise asgari ücret olarak bildirmiştir. Şu halde, davacının iddia ettiği ücretin kanıtlanmadığı nazara alındığında, davacının asgari ücret ile çalıştığı kabul edilerek alacakların hüküm altına alınması gerekirken, yazılı şekilde hüküm tesisi isabetsizdir.
+3-İbra sözleşmesi, İsviçre Borçlar Kanunu'nun 115. maddesinde düzenlendiği halde, dava tarihinde yürürlükte olan mülga 818 sayılı Borçlar Kanunu'nda bu yönde bir düzenlemeye yer verilmemiştir. Türk Hukukunda ibra sözleşmesi 01.07.2012 tarihinde yürürlüğe giren 6098 sayılı Türk Borçlar Kanunu'nda düzenlenmiş olup, 6098 saylı Kanun'un 132. maddesi “Borcu doğuran işlem kanunen veya taraflarca belli bir şekle bağlı tutulmuş olsa bile borç, tarafların şekle bağlı olmaksızın yapacakları ibra sözleşmesiyle tamamen veya kısmen ortadan kaldırılabilir” hükmünü getirmiştir.
+İbra sözleşmesi çalışma ilişkilerinde “ibraname” adıyla yaygın bir uygulama alanı bulmaktadır. İbra sözleşmelerinin geçerliliği sorunu, İş hukukunda “işçi yararına yorum” ilkesi çerçevesinde değerlendirilmiş ve ağırlıklı olarak Yargıtay kararları ışığında bir gelişim izlemiştir.
+İş ilişkisi devam ederken düzenlenen ibra sözleşmeleri geçersizdir. İşçi bu dönemde tamamen işverene bağımlı durumdadır ve iş güvencesi hükümlerine rağmen iş ilişkisinin devamını sağlamak veya bir kısım işçilik alacaklarına bir an önce kavuşabilmek için iradesi dışında ibra sözleşmesi imzalamaya yönelmesi mümkün olup, Dairemizin uygulaması bu yöndedir.
+İbranamenin tarih içermemesi ve içeriğinden de fesih tarihinden sonra düzenlendiğinin açıkça anlaşılamaması durumunda ibranameye değer verilemez. Miktar içermeyen ibra sözleşmelerinde ise, geçerlilik sorunu titizlikle ele alınmalıdır. İrade fesadı denetimi yapılmalı ve somut olayın özelliklerine göre ibranamenin geçerliliği konusunda çözümler aranmalıdır.
+Somut olayda, fazla mesai, hafta tatili ve genel tatil alacakları yönünden, mahkemece, dosyada bulunan ibranameye değer verilerek, davacının ilk dönem çalışmasının dışlandığı bilirkişi ek raporuna itibarla hüküm kurulmuş ise de, karar bu yönü itibariyle de dosya içeriğine uygun düşmemektedir. Davacı tarafından imzalanan ibraname miktar içermediği gibi, düzenleme tarihi de ibraname de yer almamaktadır. Bu itibarla, davacı tarafından düzenlenen ibranameye değer verilemeyeceği tartışmasızdır. Şu halde, mahkemece yapılacak iş, dava dilekçesine karşı zamanaşımı definin ileri sürülmediği, ancak ıslah dilekçesine karşı zamanaşımı definin ileri sürüldüğü gözetilerek, davacının tüm çalışma dönemi yönünden belirlenecek fazla mesai, hafta tatili ve genel tatil alacaklarının hüküm altına alınmasından ibaret iken, eksik inceleme ile yazılı şekilde hüküm tesisi hatalı olup bozmayı gerektirmiştir.
+Sonuç:
+Temyiz olunan kararın, yukarıda yazılı sebeplerle BOZULMASINA, peşin alınan temyiz harcının istek halinde ilgiliye iadesine 01.12.2014 tarihinde oybirliğiyle karar verildi.
