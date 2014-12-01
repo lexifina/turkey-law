@@ -1,0 +1,15 @@
+18. Hukuk Dairesi 2014/15227 E. , 2014/17277 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Dava dilekçesinde, davalı derneğin şube genel kurul toplantısı için üye görevlendirilmesi istenilmiştir. Mahkemece davanın kabulüne karar verilmiş, hüküm davalı tarafından temyiz edilmiştir.
+
+Y A R G I T A Y K A R A R I
+
+Temyiz isteminin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+Davacı vekili dava dilekçesinde; davalı ... Derneği .. Şubesi'nin olağanüstü genel kurul toplantısı için 1/5 üye sayısının yazılı başvurusu olmasına rağmen yönetim kurulunca çağrı yapılmadığını ileri sürerek şube genel kurulunu olağanüstü toplantıya çağrı için üye görevlendirilmesini istemiş, mahkemece davanın kabulüne karar verilmiştir.
+4721 sayılı Türk Medeni Kanunu, davada taraf olma ehliyetini, medeni haklardan yararlanma ehliyetinin bir parçası saymış, 8, 28, 47 ve 48. maddeleriyle bu yönde hükümler getirerek medeni haklardan yararlanma ehliyeti bulunan her gerçek ve tüzel kişinin davada taraf olma ehliyetini taşıdığını belirtmiştir.
+5253 sayılı Dernekler Kanununun 2/h maddesi hükmünde de dernek şubeleri, dernek faaliyetlerinin yürütülebilmesi için bir derneğe bağlı olarak açılan, tüzel kişiliği olmayan ve bünyesinde organları bulunan alt birim olarak tanımlanmıştır. Bu olgu gözetildiğinde, kanun ile derneklere şube açma imkanının tanınması ve dernek şubelerinin organlarının bulunması, şubelerin tüzel kişiliği bulunduğu sonucunu doğurmamaktadır. Diğer taraftan davalı dernek tüzüğünün 1. maddesinde şubenin tüzel kişiliğinin bulunmadığı açıkça belirtilmiştir.
+Somut olaya gelince; davalı dernek şubesinin üyelerinin 1/5 inin yazılı başvurusu üzerine olağanüstü şube genel kurul toplantısının yapılması için üye görevlendirilmesi istemi ile açılan davada dava dilekçesinde davalı olarak dernek şubesi gösterilmiş ve dava dilekçesi davalı dernek şubesine tebliğ edilerek yargılama yapılmış ve hüküm verilmiştir. Az yukarıda açıklanan hukuksal olgular ve şubenin tüzel kişiliğinin ve dolayısıyla davada taraf ehliyetinin bulunmadığı gözetildiğinde davada taraf teşkili sağlanmadan yargılama yapılıp hüküm verildiği anlaşılmaktadır.
+Hal böyle olunca, dava dilekçesinde dernek şubesinin hasım gösterilmesinin temsilcide yanılma olduğu kabul edilerek, dava dilekçesi ve duruşma gününün tüzel kişiliği bulunan dernek adına ve genel merkez adresine tebliğe çıkarılması, dernek yetkilileri veya vekilleri duruşmaya geldikleri takdirde davaya karşı diyeceklerinin ve delillerinin ibraz etme olanağı tanındıktan sonra sonucuna göre bir karar verilmesi gerekirken yazılı şekilde karar verilmesi doğru görülmemiştir.Bu itibarla, yukarıda açıklanan nedenler göz önünde tutulmaksızın yazılı şekilde hüküm tesisi yerinde bulunmadığından hükmün bozulması gerekmiştir.
+SONUÇ: Davalının temyiz itirazları yerinde olduğundan kabulüne, yukarıda yazılı nedenlerden dolayı 6217 sayılı Kanunla 6100 sayılı Hukuk Muhakemeleri Kanununa eklenen Geçici 3. maddesindeki atıf nedeniyle 1086 sayılı Hukuk Usulü Muhakemeleri Kanununun 428. maddesi gereğince hükmün BOZULMASINA, 01.12.2014 gününde oybirliğiyle karar verildi.
