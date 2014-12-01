@@ -1,0 +1,4 @@
+10. Hukuk Dairesi 2014/6189 E. , 2014/25319 K.
+
+"İçtihat Metni"... adına Av.... ile ... adına Av. ... arasındaki dava hakkında İzmir 9. İş Mahkemesinden verilen 24.02.2014 günlü ve 2013/510 E.-2014/97 K. sayılı hükmün, temyizen incelenmesi davacı avukatı ve davalı Kurum avukatı tarafından istenilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Dosya arasından, davacıya, ...ı 3/149071 tahsisi numaralı dosyadan aylık bağlandığının belirtilmesi karşısında,öncelikle,davacının babasına ait olduğu belirtilen tahsis dosyasının ve kendine ait 5434 sayılı Kanun kapsamındaki şahsi sicil dosyasının davalı kurumdan sorulmak suretiyle temini ve işbu dosyaya ekledikten sonra gönderilmek üzere, dosyanın mahalline GERİ ÇEVRİLMESİNE, bu eksiklik giderilip dosya geldikten sonra temyiz itirazlarının incelenmesine 01.12.2014 gününde oybirliğiyle karar verildi.
