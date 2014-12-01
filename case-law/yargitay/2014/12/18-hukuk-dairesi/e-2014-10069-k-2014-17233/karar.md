@@ -1,0 +1,15 @@
+(Kapatılan) 18. Hukuk Dairesi 2014/10069 E. , 2014/17233 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Dava dilekçesinde, kamulaştırmasız el atma nedenine dayalı olarak taşınmaz bedelinin faiz ve masraflarla birlikte davalı taraftan tahsili istenilmiştir. Mahkemece davanın hukuken el atılan kısımlar yönünden yargı yolu yokluğundan reddine, fiilen el atılan kısımlar yönünden kabulüne karar verilmiş, hüküm davacılar vekili tarafından temyiz edilmiştir.
+
+Y A R G I T A Y K A R A R I
+
+1-Dava konusu Yıldızevler Mahallesi 2694 ada 8 parsel ve 2686 ada 15 parsel sayılı taşınmazlara hangi tarihte (gün, ay, yıl olarak) el atıldığının taraflardan,
+2-El atma tarihi tespit edildikten sonra, el atma tarihinin 09.10.1956-04.11.1983 tarihleri arasında olduğunun belirlenmesi halinde o tarih itibariyle, 04.11.1983 tarihinden sonra el atıldığının anlaşılması halinde ise, dava tarihi itibariyle imar planı içinde olup olmadığının, imar planı içinde ise ilk olarak imara alınış tarihi, ölçeği ve türü (...-uygulama), belediye veya mücavir alan sınırları içinde olmakla beraber tüm belediye ve altyapı hizmetlerinden (yol, su, elektrik, çöp toplama, kanalizasyon, aydınlatma vd. gibi) yararlanıp yararlanmadığı, özellikle etrafının meskûn olup olmadığı, taşınmaz belediye ... imar planı içinde ise Yargıtay İçtihadı Birleştirme Büyük Genel Kurulu'nun 17.04.1998 gün ve 1996/3-1998/1 sayılı kararı uyarınca (... imar planı içinde bulunan ancak, belediye hizmetlerinden yararlanmayan ve meskûn yerler arasında yer almayan bir taşınmazın arsa olarak değerlendirilebilmesi için) bu plan içine alındığı tarih ve plandaki konumu, hangi amaçla plan kapsamına alındığı, yerleşim merkezlerine uzaklığı, sınırları ve mücavir alan içinde yer aldığı belediyenin nüfus ve yapılaşma yoğunluğu, genişleme hızı, taşınmazın altyapı hizmetlerine yakınlığı, ulaşım olanakları, kullanma biçimi itibariyle iskan amacına yönelik yapılaşma imkanları, bu verilere göre taşınmazın ... planının hazırlanma amacı olan uygulama imar planı kapsamına alınmasının yakın bir olasılık olması vs. hususlarının belediye başkanlığından,
+3-Dava konusu taşınmazın ilk oluşumundan itibaren tüm tedavülleriyle birlikte tapu kaydının ilgili tapu müdürlüğünden,
+4-Bilirkişi kurulunca somut emsal olarak incelenen Kavakyazısı Mahallesi 3196 ada 5 parsel sayılı taşınmazın 28.12.2007 tarihli satışına esas (alıcısını, satıcısını ve satış bedelini gösterir) resmi satış akit tablosu ile tapu kaydının tapu müdürlüğünden,
+5-Dava konusu taşınmazın ve somut emsal olarak incelenen Kavakyazısı Mahallesi 3196 ada 5 parsel sayılı taşınmazın değerlendirme tarihi olan 2011 yılındaki emlak vergisine esas asgari m² değerinin (belediyenin cadde, sokak itibariyle belirlediği m² değeri) belediye başkanlığından,
+6-Tapu kaydında şerhi bulunan Kayseri Bölge İdare Mahkemesi’nin 2001/1076 Esas-2003/1341 Karar sayılı ilamının belgelerinin ilgili tapu müdürlüğünden,
+Sorularak alınacak cevap yazılarının ve belgelerinin dosya içerisine konulmasından sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 01.12.2014 gününde oybirliğiyle karar verildi.
