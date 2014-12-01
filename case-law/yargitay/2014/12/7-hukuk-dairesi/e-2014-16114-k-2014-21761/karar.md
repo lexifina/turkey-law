@@ -1,0 +1,18 @@
+7. Hukuk Dairesi 2014/16114 E. , 2014/21761 K.
+
+"İçtihat Metni"Mahkemesi : Konya 2. İş Mahkemesi
+Tarihi : 26/05/2014
+Numarası : 2014/112-2014/238
+
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davalı vekili tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+1-Dosyadaki yazılara, hükmün Dairemizce de benimsenmiş bulunan yasal ve hukuksal gerekçeleriyle dayandığı maddi delillere ve özellikle bu delillerin takdirinde bir isabetsizlik görülmemesine göre, davalının aşağıdaki bendin kapsamı dışındaki temyiz itirazlarının reddine.
+2-Davacı, davalı Köy Hizmetleri Genel Müdürlüğünde kadroya geçmeden önceki dönem mevsimlik işçi olarak çalıştığı hizmetlerinin kıdemine sayılmadığını, 2011-2013 yıllarını kapsayacak 3. Dönem TİS’in geçici 4. maddesi gereği önceki işyerlerinde geçen çalışmaların da davalı işyerinde geçmiş gibi kabul edileceğine dair düzenleme gereği derece ve kademesinin tespiti ile yeni derece ve kademesi dikkate alınarak ilk kadroya geçişlerinden itibaren TİS’den kaynaklanan ücret farkı, yıpranma primi, ilave tediye farkı ve ikramiye farkı alacaklarının ödetilmesini istemiştir.
+Davalı, davacıya sözkonusu hakların 2011-2013 yıllarını kapsayan TİS ile tanındığını, bu nedenle taleplerin geçmişe yönelik olarak talebini yerinde olmadığını, derece ve kademe tespitinde hata olmadığını, gerekli ödemelerin TİS’lere göre zaten yapıldığını savunarak, davanın reddini talep etmiştir.
+Mahkemece, davacının bilirkişi tarafından hesaplanan mevsimlik işçi olarak çalıştığı dönem yönünden hak ettiği derece ve kademenin tespitine, yeni derece ve kademeye göre 5 yıllık zamanaşımı süresi dikkate alınarak alması gereken ücret farklarının davacıya ödenmesine karar verilmiştir.
+Taraflar arasında davacının derece kademe tespitinin doğru olup olmadığı konusunda uyuşmazlık bulunmaktadır.
+
+Somut olayda, hükme esas alınan bilirkişi raporunda, davacının davalı işyerinde mevsimlik işçi olarak 6 yıl 283 gün çalışmasının bulunduğunu, bu çalışmaya karşılık olarak her iki yılda bir derece ve her yıl bir kademe alacağını, davacının eklenmesi gereken derece ve kademesinin 3/7 olduğunu, mevcut derecesinin 6/14 olması karşısında 01.03.2012 tarihi itibariyle olması gereken derece ve kademesinin 10/21 olarak tespiti gerektiği belirtilerek zamanaşımı savunmasına göre dava tarihinden geriye doğru 5 yıl için alacak hesabı yapılmıştır. Ancak bu hesaplama tarzı hatalıdır.
+Yasal olarak davacının tam bir yıl çalışmasının karşılığı 1 kademedir. Davacının mevsimlik işçilikte geçen çalışma süresine göre eklenen derece ve kademe doğru ise de; davacının pozisyonunun düz işçi olması nedeniyle TİS hükümleri gereği pozisyonun derecesinin üst sınırı 01.03.2012 tarihine kadar 8 derece olarak belirlenmiştir. Bilirkişi tarafından alacakların hesabı nedeniyle yapılan uygulamada, davacının 01.03.2009 tarihinde 9 derece ve 01.03.2011 tarihinde de 10 derece de olduğunu kabulle hesaplama yapmış olması ve bu hatalı raporun hükme esas alınması isabetsizdir.
+3-Davacının yasal ilave tediye alacağının 4857 sayılı Yasada düzenlenen ücret alacaklarından olmadığı, bu nedenle en yüksek banka mevduat faizine değil, davacının talebi ile bağlı kalınarak yasal faiz oranını geçmemek üzere en yüksek mevduat faizi ile tahsiline karar verilmesi gerektiği göz ardı edilerek, yazılı şekilde karar verilmesi hatalı olup bozma nedenidir.
+O halde davalı vekilinin bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve karar bozulmalıdır.
+SONUÇ: Temyiz olunan kararın, yukarıda yazılı nedenlerle BOZULMASINA, peşin alınan temyiz harcının istek halinde davalıya iadesine, 01.12.2014 tarihinde oybirliğiyle karar verildi.
