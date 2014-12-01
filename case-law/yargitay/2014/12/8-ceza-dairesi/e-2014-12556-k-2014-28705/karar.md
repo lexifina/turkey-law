@@ -1,0 +1,8 @@
+8. Ceza Dairesi 2014/12556 E. , 2014/28705 K.
+
+"İçtihat Metni"Asliye Ceza Mahkemesi
+SUÇ : Karşılıksız yararlanma
+
+Gereği görüşülüp düşünüldü:
+
+Mahkemece kanıtlar değerlendirilip gerektirici nedenleri açıklanmak sure- tiyle verilen beraat kararı usul ve yasaya uygun bulunduğundan katılan vekilinin, yerinde görülmeyen temyiz itirazlarının reddiyle hükmün (ONANMASINA), 01.12.2014 günün- de oybirliğiyle karar verildi.
