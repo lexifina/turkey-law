@@ -1,0 +1,11 @@
+12. Hukuk Dairesi 2014/21834 E. , 2014/28883 K.
+
+"İçtihat Metni"MAHKEMESİ : Ankara 15. İcra Hukuk Mahkemesi
+TARİHİ : 26/06/2014
+NUMARASI : 2014/310-2014/618
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki alacaklı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Sair temyiz itirazları yerinde değil ise de;
+İİK'nun 170/3. maddesine göre, icra mahkemesi 68/a maddesinin dördüncü fıkrasına göre yapacağı inceleme sonunda, inkar edilen imzanın borçluya ait olmadığına kanaat getirirse itirazın kabulüne karar verir. Aynı maddenin 4. fıkrasında ise icra mahkemesi itirazın kabulüne karar vermesi halinde, senedi takibe koymada kötüniyeti veya ağır kusuru bulunduğu takdirde alacaklıyı senede dayanan takip konusu alacağın %20'sinden aşağı olmamak üzere tazminata mahkum eder.
+Somut olayda, mahkemece hükme esas alınan 02.6.2014 havale tarihli bilirkişi heyeti raporunda, borçlu Y. S. ... Ltd. Şti.'ne atfen atılı bulunan imzanın İ.. E.. ve M.E. elinden çıktığı beyanının mümkün görülmediği bildirilmiştir. Söz konusu imzanın borçluya ait olmadığı bilirkişi raporu ile kesin olarak belirlenemediği için, alacaklı aleyhine icra inkar tazminatına hükmedilmesi isabetsiz olup hükmün bu nedenle bozulması gerekir ise de anılan yanlışlığın giderilmesi yeniden yargılama yapılmasını zorunlu kılmadığından kararın düzeltilerek onanması yoluna gidilmiştir.
+SONUÇ : Alacaklının temyiz itirazlarının kısmen kabulü ile Ankara 15. İcra Hukuk Mahkemesi'nin 26.6.2014 tarih ve 2014/310 Esas, 2014/618 Karar sayılı kararının hüküm bölümünün (1.) maddesinin tazminatla ilgili (3). cümlesi olan "asıl alacak üzerinden % 20 tazminatın davalıdan alınarak davacıya verilmesine" kısmının karar metninden çıkartılmasına, kararın düzeltilmiş bu şekliyle İİK'nun 366. ve HUMK’nun 438. maddeleri uyarınca (ONANMASINA), mahkeme kararı düzeltilerek onandığından harç alınmasına yer olmadığına, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 01/12/2014 gününde oybirliğiyle karar verildi.
