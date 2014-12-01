@@ -1,0 +1,14 @@
+23. Hukuk Dairesi 2014/5794 E. , 2014/7705 K.
+
+"İçtihat Metni"MAHKEMESİ : Bakırköy 3. Asliye Hukuk Mahkemesi
+TARİHİ : 04/04/2013
+NUMARASI : 2011/312-2013/110
+
+Taraflar arasında görülen tapu iptali ve tescil mümkün olmazsa tazminat davası sonucunda verilen hükmün bozulmasına ilişkin Dairemizin 19.02.2014 gün ve 2013/7092 Esas, 2014/1182 Karar sayılı ilamının karar düzeltme yoluyla incelenmesi davalı vekilince istenilmekle, dosya incelendi, gereği görüşüldü.
+- KARAR -
+Davacı vekili, müvekkilleri ile davalı yüklenici arasında imzalanan 20.03.2009 tarihli arsa payı karşılığı inşaat sözleşmesinde, arsa sahibi müvekkillerine 3 ve 4 nolu daireler ile 21.000,00 TL para verileceğinin kararlaştırıldığını, sözleşmedeki paylaşım oranının %40 arsa sahipleri ve %60 yüklenici şeklinde olduğunu, davalı yüklenicinin fazladan 1 bağımsız bölüm daha inşa ettiğini, bu bağımsız bölümden müvekkillerinin payına düşen bedeli yapılan ihtara rağmen ödemediğini ileri sürerek, fazladan yapılan bağımsız bölümün sözleşmedeki hisseleri oranında müvekkilleri adına tescilini, bunun mümkün olmaması halinde bedelinin tahsilini talep ve dava etmiştir.
+Davalı vekili, sözleşmede, inşa edilecek 6 katlı binadan 2 adet dairenin davacılara, kalan diğer dairelerin müvekkili yükleniciye ait olacağının kararlaştırıldığını, buna rağmen fazladan inşa edilen dairenin %40 hissesinin talep edilmesinin haksız olduğunu, davacılar dairelerini teslim alırken bu konuda bir ihtirazi kayıt ileri sürmediklerini, buna rağmen müvekkilinin söz konusu daire için davacılara 23.03.2009 tarihinde 21.000,00 TL ödeme yaptığını, davacıların isteminin kabul görmesi halinde bu ödemenin takas ve mahsup edilmesi gerektiğini savunarak, davanın reddini istemiştir.
+Mahkemece, taraflar arasında imzalanan arsa payı karşılığı inşaat sözleşmesinde arsa sahibi davacılara 2 adet daire verileceğinin kararlaştırıldığı, fakat ileri sürüldüğü gibi ayrıca 21.000,00 TL daha verileceğine ilişkin bir hüküm bulunmadığı, sözleşmede belirtilmeyen bir ödemenin davalı tarafından yapıldığının düşünülemeyeceği, davanın ispat edilemediği gerekçesiyle, davanın reddine dair verilen karar davacılar vekilinin temyiz istemi üzerine Dairemizin 19.02.2014 gün ve 2013/7092 Esas, 2014/1182 Karar sayılı ilamıyla bozulmuştur.
+Bu kez, davalı vekili karar düzeltme isteminde bulunmuştur.
+Yargıtay ilamında belirtilen gerektirici sebeplere göre, HUMK'nın 440. maddesinde sayılan hallerden hiçbirisine uymayan karar düzeltme isteminin reddi gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, davalı vekilinin karar düzeltme isteminin REDDİNE, alınması gereken karar düzeltme harcı peşin yatırıldığından yeniden harç alınmasına yer olmadığına ve takdiren 226,00 TL para cezasının karar düzeltme isteyenden alınarak Hazine'ye gelir kaydedilmesine, 01.12.2014 tarihinde oybirliğiyle karar verildi.
