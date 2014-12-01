@@ -1,0 +1,12 @@
+15. Ceza Dairesi 2013/4022 E. , 2014/20076 K.
+
+"İçtihat Metni"Tebliğname No : 11 - 2011/59775
+MAHKEMESİ : İzmir 14. Asliye Ceza Mahkemesi
+TARİHİ : 21/09/2010
+NUMARASI : 2009/1201 (E) ve 2010/680 (K)
+SUÇ : Dolandırıcılık
+
+Dosya incelenerek gereği düşünüldü;
+Dolandırıcılık suçunun oluşabilmesi için; failin bir kimseyi, kandırabilecek nitelikte hileli davranışlarla hataya düşürüp, onun veya başkasının zararına, kendisine veya başkasına yarar sağlaması gerekmektedir. Hile nitelikli bir yalandır. Fail tarafından yapılan hileli davranış belli oranda ağır, yoğun ve ustaca olmalı, sergileniş açısından mağdurun inceleme olanağını ortadan kaldıracak nitelikte bir takım hareketler olmalıdır. Kullanılan hileli davranışlarla mağdur yanılgıya düşürülmeli ve bu yanıltma sonucu yalanlara inanan mağdur tarafından sanık veya bir başkasına haksız çıkar sağlanmalıdır. Hilenin kandırıcı nitelikte olup olmadığı olaysal olarak değerlendirilmeli, olayın özelliği, fiille olan ilişkisi, mağdurun durumu, kullanılmışsa gizlenen veya değiştirilen belgenin nitelikleri ayrı ayrı nazara alınmalıdır.
+Sanık Ö.. A..'ın, T. E..'e ait nüfus cüzdanı ve sürücü belgesi fotokopilerini kullanarak kiralamış olduğu .. plaka sayılı Opel Astra marka otoyu 12.07.2009 tarihinde şikâyetçi N.. E..'a 16.000 TL’ye satmak üzere aralarında anlaşarak, T.E.. ismiyle sahte oto satış mukavelesi düzenleyip, sahte kimlik fotokopisini sözleşmeye eklediğinin iddia ve kabul olunması karşısında; sanığın, Nüfus Müdürlüğü'nün maddi varlığı olan sahte nüfus cüzdanı fotokopisini kullanması şeklindeki eyleminin, 5237 sayılı TCK’nın 158/1-d. maddesinde düzenlenen “Kamu kurum ve kuruluşlarının, kamu meslek kuruluşlarının, siyasî parti, vakıf veya dernek tüzel kişiliklerinin araç olarak kullanılması suretiyle” nitelikli dolandırıcılık suçunu oluşturup oluşturmayacağına ilişkin delillerin takdiri ile tartışmasının üst dereceli ağır ceza mahkemesine ait olduğu gözetilerek görevsizlik kararı verilmesi gerekirken, yargılamaya devamla yazılı şekilde hüküm kurulması,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün bu nedenlerle, 5320 sayılı Kanun'un 8/1. maddesine istinaden uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, aynı kanunun 326. maddesi gereğince sonuç ceza miktarı yönünden sanığın kazanılmış haklarının gözetilmesine, 01.12.2014 tarihinde oybirliğiyle karar verildi.
