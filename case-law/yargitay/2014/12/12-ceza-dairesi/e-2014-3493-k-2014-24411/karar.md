@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2014/3493 E. , 2014/24411 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : 2863 sayılı Kanuna aykırılık
+Hüküm : Her iki sanık hakkında 5271 sayılı CMK'nın 223/2-e maddesi uyarınca beraat
+
+2863 sayılı Kanuna aykırılık suçundan sanıkların beraatlerine ilişkin hükümler, katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Suç tarihinde, Milas Müze Müdürlüğüne, Milas ilçesi, Şevketiye mahallesi, ... mevkiinde bulunan tarlada kaçak kazı çukuru bulunduğunun ihbarı üzerine başlatılan soruşturma kapsamında, bahse konu tarlanın ....'e ait olup, aralarında mevcut kira sözleşmesine istinaden sanıkların kullanımında olduğu, tarlada 2 metre uzunluğunda, 10 cm derinliğinde kazı çukuru ve içerisinde kırık vaziyette pişmiş topraktan yapılma su künklerinin mevcut olduğu hususlarının belirlendiği, sanıkların kendi içerisinde ve birbiri ile uyumlu savunmalarında, suça konu tarlayı 2011 yılında kiraladıklarını, Haziran ayında hasat yaptıktan sonra bir daha tarlaya uğramadıklarını, açılan kazı çukurundan bilgilerinin olmadığını beyan ettikleri, tüm dosya kapsamı itibarıyla suça konu yerde izinsiz olarak gerçekleştirilen kazının sanıklar tarafından yapıldığına dair mahkumiyetlerine yeterli kesin ve inandırıcı delillerin mevcut olmadığı, mahkemece sanıkların beraatlerine karar verilmesinde bir isabetsizlik bulunmadığı anlaşılmakla;
+Yapılan yargılama sonunda, yüklenen suçun sanıklar tarafından işlendiğinin sabit olmadığı, sanıkların üzerine atılı suçu işlediklerine dair mahkumiyetlerine yeterli, kesin ve inandırıcı delil elde edilemediği, gerekçeleri gösterilerek mahkemece kabul ve takdir kılınmış olduğundan, katılan vekilinin eksik inceleme ile beraat kararı verildiğine ilişkin temyiz itirazlarının reddiyle, sanıkların beraatlerine ilişkin hükümlerin isteme uygun olarak ONANMASINA, 02/12/2014 tarihinde oybirliğiyle karar verildi.
