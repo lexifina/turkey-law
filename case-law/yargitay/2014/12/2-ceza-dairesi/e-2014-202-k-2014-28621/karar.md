@@ -1,0 +1,9 @@
+2. Ceza Dairesi 2014/202 E. , 2014/28621 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+Tebligat Kanunu'nun 35. maddesinde, kendisine veya adresine kanunun gösterdiği usullere göre tebliğ yapılan kimseye, adresini değiştirdiği takdirde yeni adresini hemen tebliğ yaptıran kaza merciine bildirme yükümlülüğü getirilmiş, bundan sonraki tebliğlerin bildirilen yeni adrese yapılacağı öngörülmüştür. Tebligat Kanunu'nun 35/2. maddesine göre tebliğin usulüne uygun olarak yapılabilmesi için, daha önce aynı adrese Kanunun gösterdiği usullere uygun bir tebligat yapılmış olması ve muhatabın adres kayıt sisteminde yerleşim yeri adresinin de tespit edilememesi gerekmektedir. Aksi halde 35. maddeye göre tebligat yapılması mümkün değildir.
+Somut olayda, katılanın yokluğunda verilen mahkumiyet hükmünün katılanın 03/05/2011 tarihli oturumda bildirilmesi nedeniyle bilinen son adresi olan adresine tebliğe çıkartıldığı, ancak tanınmadığı gerekçesiyle iade edilmesi üzerine, katılanın adres kayıt sistemindeki adresi tespit edilerek, Tebligat Kanunu'nun 23/8. maddesi uyarınca buna ilişkin kaydın tebligat evrakı üzerine yazılmasından sonra, aynı Kanun'un 21/2 maddesine göre tebliği gerekirken, daha önce usulüne uygun yapılmış herhangi bir tebligat bulunmadığı halde, aynı adrese Tebligat Kanunu'nun 35. maddesine göre yapılan tebligat işleminin geçersiz olduğu anlaşılmakla; gerekçeli kararın katılanın adres kayıt sisteminde yerleşim yeri adresine (mernis adresine) usulüne uygun olarak tebliği ile tebligat evrakı ile birlikte verilmesi halinde temyiz dilekçesi de eklenerek incelenmek üzere Dairemize gönderilmesi için dosyanın incelenmeksizin mahalline iade edilmek üzere Yargıtay Cumhuriyet Başsavcılığına GÖNDERİLMESİNE, 02/12/2014 tarihinde oybirliğiyle karar verildi.
