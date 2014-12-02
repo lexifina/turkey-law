@@ -1,0 +1,7 @@
+21. Hukuk Dairesi 2014/19333 E. , 2014/25958 K.
+
+"İçtihat Metni"MAHKEMESİ :İş Mahkemesi
+
+K A R A R
+
+Davacının 5510 sayılı Yasanın Geçici 17.maddesi dikkate alınmazsa hangi tarihlerde ... Bağ-Kur sigortalısı olduğu, geçici 17.maddeye göre hangi döneme ilişkin prim borçları nedeniyle sigortalılığının durdurulduğu ilgili Kurumdan sorulduktan sonra alınacak yazı cevabı eklendikten sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, 02/12/2014 gününde oybirliğiyle karar verildi.
