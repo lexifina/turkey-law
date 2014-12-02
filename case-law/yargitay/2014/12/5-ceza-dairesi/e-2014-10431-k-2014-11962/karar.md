@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2014/10431 E. , 2014/11962 K.
+
+"İçtihat Metni"
+
+Devletin güvenliğine veya iç veya dış siyasal yararlarına ilişkin belge veya vesikaları temin etme, devletin güvenliği veya iç veya dış siyasal yararları bakımından niteliği itibariyle gizli kalması gereken bilgileri basın ve yayın yoluyla ifşa etme ve MİT'in görev ve faaliyetlerine ilişkin belge ve bilginin istihsal ve basın yoluyla ifşa edilmesi suretiyle 2937 sayılı Kanuna muhalefet etme suçlarından sanıklar ... ve ...'ın yapılan yargılanmaları sırasında; İstanbul Anadolu 10. Ağır Ceza Mahkemesi ile Ankara 12. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay Cumhuriyet Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Ankara 12. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen İstanbul Anadolu 10. Ağır Ceza Mahkemesinin 21/05/2014 gün ve 2014/238 Esas, 2014/157 Karar sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 02/12/2014 tarihinde oybirliğiyle karar verildi
