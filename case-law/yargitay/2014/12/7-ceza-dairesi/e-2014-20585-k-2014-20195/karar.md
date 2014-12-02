@@ -1,0 +1,8 @@
+7. Ceza Dairesi 2014/20585 E. , 2014/20195 K.
+
+"İçtihat Metni"Tebliğname No : K.Y.B. - 2014/223922
+
+Işıklı trafik işaretlerinden kırmızı olanına uymamak eyleminden Mikail Acar hakkında, 2918 sayılı Karayolları Trafik Kanunu'nun 47/1-b maddesi gereğince 140,00 Türk lirası idari para cezası uygulanmasına dair İzmir Trafik denetleme Şube Müdürlüğünün 06/07/2011 tarihli ve 533142 sayılı ceza tutanağına yönelik itirazın reddine ilişkin İzmir 2. Sulh Ceza Mahkemesinin 30/11/2011 tarihli ve 2011/455 değişik iş sayılı kararı aleyhine Yüksek Adalet Bakanlığından verilen 06/06/2014 gün ve 39209 sayılı kanun yararına bozma istemini içeren dava dosyası Yargıtay Cumhuriyet Başsavcılığının 17/06/2014 gün ve KYB. 2014-223922 sayılı ihbarnamesi ile daireye verilmekle okundu.
+Mezkür ihbarnamede;
+Dosya kapsamına göre, İzmir Trafik Denetleme Şube Müdürlüğünün 06/07/2011 tarihli ve 533142 sayılı ceza tutanağında aracın rengi hususunda karışıklığa sebebiyet verildiği ve yapılan değişiklik hususunda bir açıklamanın yer almadığı hususları nazara alınmadan yazılı şekilde karar verilmeside İsabet görülmemiş ve 5271 sayılı Ceza Muhakemesi Kanununun 309. maddesi uyarınca anılan kararın bozulması lüzumu kanun yararına bozmaya atfen ihbar olunmuş bulunmakla Türk Milleti adına gereği görüşülüp düşünüldü;
+Yargıtay Cumhuriyet Başsavcılığının kanun yararına bozma istemine dayanan ihbarname içeriği yerinde görüldüğünden İzmir 2. Sulh Ceza Mahkemesi 30.11.2011 tarihli ve 2011/455 Değişik iş sayılı kararının CMK.nın 309/4 maddesi uyarınca BOZULMASINA, ilgiliye verilen idari para cezasının kaldırılmasına, 02/12/2014 günü oybirliğiyle karar verildi.
