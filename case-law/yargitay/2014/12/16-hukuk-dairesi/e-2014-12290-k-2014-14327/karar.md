@@ -1,0 +1,9 @@
+16. Hukuk Dairesi 2014/12290 E. , 2014/14327 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :KADASTRO MAHKEMESİ
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Yargıtay bozma ilamında özetle; "hükme dayanak yapılan, keşifte dinlenen bilirkişi ve tanık sözleri ile tutanak bilirkişilerinin beyanların çeliştiği, kadastro tespitinde saptanan hukuksal olgu ile keşifte saptanan hukuksal olgu birbirine aykırı düştüğü, davalı bağışa dayandığı halde mahkemece bu konuda bir araştırma yapılmadığı belirtilerek tespit tutanağı bilirkişileri hazır olduğu halde taşınmaz başında yeniden keşif yapılarak, hükme dayanak yapılan keşifte dinlenen bilirkişi ve tanıkların sözleri ile tespit tutanağı bilirkişilerinin beyanları arasındaki aykırılığın giderilmesi, tarafların ortak miras bırakanı ... ... varsa mirasçılık belgesinin, yoksa mirasçılarını gösterir nüfus aile kayıt tablosunun getirtilerek dosya arasına konulması, bundan sonra toplanan ve toplanacak tüm deliller birlikte değerlendirilerek sonucuna uygun bir karar verilmesi'’ gereğine değinilmiştir. Mahkemece bozma ilamına uyularak yapılan yargılama sonunda davanın kabulüne çekişmeli taşınmazın eşit hisselerle davacı ve davalı adına tesciline karar verilmiş; hüküm, davalı tarafından temyiz, edilmiştir.
+Dosya içeriğine, mahkemece hükmüne uyulan bozma kararında açıklandığı gibi işlem yapılıp sonucuna göre hüküm verilmiş olmasına, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde bulunmayan temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı bakiye nispi temyiz karar harcının temyiz edenden alınmasına,
+02.....2014 gününde oybirliği ile karar verildi.
