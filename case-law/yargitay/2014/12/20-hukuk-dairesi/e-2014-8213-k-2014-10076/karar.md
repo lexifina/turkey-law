@@ -1,0 +1,10 @@
+20. Hukuk Dairesi 2014/8213 E. , 2014/10076 K.
+
+"İçtihat Metni"MAHKEMESİ :İş Mahkemesi
+Taraflar arasında görülen dava sırasında davalı vekili tarafından reddi hâkim yoluna başvurulmuştur.
+Ret talebini inceleyen merci tarafından verilen kararın Yargıtayca incelenmesi davalı vekili tarafından istenilmiş olmakla, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya içindeki tüm belgeler incelendi, gereği düşünüldü:
+
+K A R A R
+Taraflar arasında görülen dava sırasında davalı vekili tarafından 27.06.2014 havale tarihli dilekçe ile özetle; "...Tensip tutanağı ile davanın bilirkişiye gönderilmesi, delillerinin toplanmak ve tanıklarının dinlenmek suretiyle ... dışında bir bilirkişiden rapor alınmasına ilişkin taleplerinin reddedildiğinden hâkimin tarafsızlığından şüphe duyulduğu...” gerekçesiyle reddi hâkim yoluna başvurulmuştur.
+Reddedilen Hâkim ... (36886)'in, talebin reddinin gerektiği yönündeki görüşü üzerine, dosyayı inceleyen merci tarafından reddi hâkim talebinin reddine ilişkin verilen karar, davalı vekili Av. Dr. ... Başkan tarafından temyiz edilmiştir.
+İncelenen dosya kapsamına göre, merci tarafından reddi hâkim talebinin reddine karar verilmesinde bir isabetsizlik yoktur. Ancak; H.M.K.'nun 36. maddesine göre, taraflardan birisi veya onun adına takip yetkisi bulunan yetkili vekili tarafından, vekâletnamesinde özel yetkisi var ise (H.M.K. m.74) reddi hâkim yoluna başvurulabileceği, davalı vekilinin ise vekil olarak atandığına ilişkin ... 33. Noterliğince düzenlenen 05.07.2013 tarihli 04348 yevmiye numaralı vekâletnamede reddi hâkim yoluna başvurulabilmesi için özel yetkisinin bulunmadığı halde, merci tarafından, reddi hâkim talebinin esası incelenmeksizin bu usûlü eksiklikten talebin reddedilmesi gerekirken, yazılı şekilde talebin esası hakkında değerlendirme yapılarak hüküm kurulması doğru değil ise de, sonucu itibariyle doğru olan merci kararının ONANMASINA, aşağıda yazılı onama harcının temyiz edene yükletilmesine 02/12/2014 gününde oy birliği ile karar verildi.
