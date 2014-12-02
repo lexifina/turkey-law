@@ -1,0 +1,7 @@
+11. Hukuk Dairesi 2014/13517 E. , 2014/18817 K.
+
+"İçtihat Metni"MAHKEMESİ : ... ASLİYE TİCARET MAHKEMESİ
+
+Taraflar arasında görülen davada ...Asliye Ticaret Mahkemesi’nce verilen 10/07/2013 gün ve 2011/490-2013/146 sayılı kararı onayan Daire’nin 07.04.2014 gün ve 2013/18069-2014/6804 sayılı kararı aleyhinde vekili tarafından karar düzeltilmesi isteğinde bulunulmuş olmakla, tüm belgeler okunup, incelendikten sonra gereği görüşülüp düşünüldü:
+Fer'i müdahil sıfatıyla karar düzeltme isteminde bulunan TMSF, mülga HUMK'nın 57 ve yürürlükteki HMK'nın 66 ve devamı maddeleri uyarınca yanında katıldığı tarafla birlikte hareket etmek zorunda olup, mahkemece fer'i müdahil aleyhine de bir hüküm kurulmadığından fer'i müdahilin tek başına karar düzeltme hakkı bulunmayıp karar düzeltme dilekçesinin bu nedenle reddi gerektiği gibi, Hukuk Usulü Muhakemeleri Kanunu’nun 5219 sayılı Kanun ile değişik 440/III-1. maddesi uyarınca 01.01.2014 tarihinden itibaren karar düzeltme sınırı 11.540 TL’ye yükseltilmiş olup, somut olayda ise dava değerinin 3.400.00 TL olmasına ve Dairemizin 07.04.2014 tarihli kararına yönelik karar düzeltme isteminde bulunulmasına göre, bu miktarın yukarıda anılan Kanun hükmü uyarınca karar düzeltme sınırının altında kaldığı anlaşıldığından bu yönden de karar düzeltme dilekçesinin reddi gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle fer'i müdahil vekilinin karar düzeltme dilekçesinin REDDİNE, 02.12.2014 tarihinde oybirliğiyle karar verildi.
