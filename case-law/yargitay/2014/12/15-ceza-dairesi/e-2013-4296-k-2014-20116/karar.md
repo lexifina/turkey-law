@@ -1,0 +1,12 @@
+15. Ceza Dairesi 2013/4296 E. , 2014/20116 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hizmet nedeniyle güveni kötüye kullanma
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+Güveni kötüye kullanma suçunun oluşabilmesi için; failin bir malın zilyedi olması,malın iade edilmek veya belirli bir şekilde kullanmak üzere faile rızayla tevdi ve teslim edilmesi, failin kendisine verilen malı, veriliş gayesinin dışında, zilyedi olduğu malda malikmiş gibi satması, rehnetmesi tüketmesi, değiştirmesi veya bozması ve benzeri şekillerde tasarrufta bulunması ya da devir olgusunu inkar etmesi şeklinde, kendisine veya başkasına yarar sağlaması gerekmektedir.
+Somut olayda; sanıkların mobilya tamir işi ile uğraştıkları, olay tarihinde katılanın tamir edilmek üzere sanıklara 4 adet tekli koltuk ile bir adet sehpayı verdiği, sanık ...'ın bu eşyaları tamir için tanık ....'e teslim ettiği, ...'in bu mobilyaları yıpranmış ve eskimiş olması nedeni ile tamir yapılamayacak kadar kötü durumda olduğunu sanık ...'a söylediği, bunun üzerine ....'ın ...'e mobilyaları kırıp atmasını söylediği, bu şekilde sanıkların mesleklerinin gereği olarak kendilerine teslim edilen mobilyaları teslim amacı dışında tasarrufta bulunarak müsnet güveni kötüye kullanma suçunu işledikleri, oluş ve dosya kapsamından anlaşılmakla mahkemenin sübutu kabulünde bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre sanıkların yerinde görülmeyen sair temyiz itirazlarının reddine, ancak;
+Hapis cezası alt sınırdan tayin edildiği halde adli para cezası belirlenirken yeterli ve yasal gerekçe gösterilmeksizin, aynı gerekçeyle tam gün sayısının asgari hadden uzaklaşılması suretiyle belirlenerek sanığa fazla ceza tayini,
+Bozmayı gerektirmiş, sanıkların temyiz itirazları bu nedenlerle yerinde görülmüş olduğundan, hükmün 5320 sayılı yasanın 8.maddesi uyarınca uygulanması gereken CMUK'nın 321.maddesi gereğince BOZULMASINA; fakat, bu aykırılığın yeniden duruşma yapılmaksızın aynı Kanun'un 322.maddesi uyarınca düzeltilmesi mümkün bulunduğundan; hüküm fıkrasından, adli para cezasının uygulanmasına ilişkin olarak sırasıyla "90gün", “75gün” ve “1500TL” terimlerinin tamamen çıkartılarak yerine, sırasıyla "5gün", “4gün” ve “80TL" adli para cezası ile cezalandırılmasına ibaresinin eklenmesi suretiyle hükmün DÜZELTİLEREK ONANMASINA, 02/12/2014 tarihinde oybirliği ile karar verildi.
