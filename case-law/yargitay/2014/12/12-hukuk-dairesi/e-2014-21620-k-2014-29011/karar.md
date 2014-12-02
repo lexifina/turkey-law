@@ -1,0 +1,10 @@
+12. Hukuk Dairesi 2014/21620 E. , 2014/29011 K.
+
+"İçtihat Metni"MAHKEMESİ : Ankara 10. İcra Hukuk Mahkemesi
+TARİHİ : 26/02/2014
+NUMARASI : 2014/68-2014/170
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki alacaklı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Mahkeme kararının Dairemizin 2012/26818 esas, 2013/2727 karar sayılı, 29.01.2013 tarihli ilamı ile “öncelikle borçluların yetki itirazlarının incelenerek oluşacak sonuca göre bir karar verilmesi gerekirken, ihtiyati haciz kararı gerekçe gösterilmek suretiyle yetki itirazının reddi ile işin esasının incelenmesi isabetsiz” olduğu nedeniyle bozulduğu, alacaklının karar düzeltme isteminin Dairemizin 2013/18666 esas, 2013/29222 karar sayılı 19.09.2013 tarihli ilamı ile kabul edilerek, uyuşmazlığın çözümü yargılamayı gerektirdiği nedeniyle davanın reddine karar verilmesi gerektiği gerekçesi ile önceki bozma ilamının kaldırıldığı mahkeme kararının değişik gerekçe ile bozulduğu anlaşılmıştır.
+Bu durumda mahkemece hükmüne uyulan Dairemizin 2013/18666 E., 2013/29222 K. sayılı 19.09.2013 tarihli bozma ilamı doğrultusunda itirazın kaldırılması isteminin reddi gerekirken, karar düzeltme neticesinde kaldırılan Dairemizin 2012/26818 E., 2013/2727 K. sayılı, 29.01.2013 tarihli bozma ilamındaki gerekçelerle ve icra dairesinin yetkili olmadığı gerekçesiyle istemin reddi isabetsiz ise de sonuçta itirazın kaldırılması istemi reddedildiğinden sonucu doğru mahkeme kararının onanması gerekmiştir.
+SONUÇ : Alacaklının temyiz itirazlarının reddi ile sonucu doğru mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366. ve HUMK'nun 438. maddeleri uyarınca (ONANMASINA), alınması gereken 25,20 TL temyiz harcından, evvelce alınan harç varsa mahsubu ile eksik harcın temyiz edenden tahsiline, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 02.12.2014 gününde oybirliğiyle karar verildi.
