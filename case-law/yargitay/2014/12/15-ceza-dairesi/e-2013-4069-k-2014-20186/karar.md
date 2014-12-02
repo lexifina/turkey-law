@@ -1,0 +1,13 @@
+15. Ceza Dairesi 2013/4069 E. , 2014/20186 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hizmet nedeniyle güveni kötüye kullanma
+HÜKÜM : Mahkûmiyet
+
+Dosya incelenerek gereği düşünüldü;
+Güveni kötüye kullanma suçunun oluşabilmesi için; failin bir malın zilyedi olması, malın iade edilmek veya belirli bir şekilde kullanmak üzere faile rızayla tevdi ve teslim edilmesi, failin kendisine verilen malı, veriliş gayesinin dışında, zilyedi olduğu malda malikmiş gibi satması, rehnetmesi tüketmesi, değiştirmesi veya bozması ve benzeri şekillerde tasarrufta bulunması ya da devir olgusunu inkar etmesi şeklinde, kendisine veya başkasına yarar sağlaması gerekmektedir.
+Suçun, meslek ve sanat, ticaret veya hizmet ilişkisinin ya da hangi nedenden doğmuş olursa olsun, başkasının mallarını idare etmek yetkisinin gereği olarak tevdi ve teslim edilmiş eşya hakkında işlenmesi hâlinde, nitelikli hali oluşmaktadır.
+Somut olayda; sanığın, katılan şirketten finansal kiralama sözleşmesi ile kiraladığı kamyonun aylık taksitlerini ödememesi üzerine, borçlarını tebliğinden itibaren 60 gün içerisinde ödemesi, ödemediği takdirde finansal kiralama sözleşmesinin feshedileceği, sürenin sona ermesinden itibaren 5 gün içerisinde finansal kiralamaya konu malın şirket adresine teslim edilmesi hususlarında gönderilen ihtarnamenin usulüne uygun bir şekilde tebliğ edilmesine rağmen, kamyonu katılan şirkete teslim etmediği anlaşılmakla; eylemin hizmet nedeniyle güveni kötüye kullanma suçunu oluşturduğuna yönelik kabulde bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın yerinde görülmeyen diğer temyiz itirazlarının reddine, ancak;
+Sanık hakkında hükmolunan hapis cezasının adli para cezasına çevrilmesi sırasında uygulama maddesi olarak TCK'nın 50/1-a maddesinin gösterilmemesi suretiyle CMK'nın 232/6. maddesine muhalefet edilmesi,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi gereğince BOZULMASINA, ancak yeniden duruşma yapılmasını gerektirmeyen bu hususun aynı kanunun 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, hüküm fıkrasının 4. bendinde hapis cezasının adli para cezasına çevrilmesine ilişkin kısımda “5237 sayılı TCK'nın” ibaresinden sonra gelmek üzere “50/1-a” ibaresi eklenmek suretiyle, diğer yönleri usul ve yasaya uygun olan hükmün DÜZELTİLEREK ONANMASINA, 02/12/2014 tarihinde oy birliğiyle karar verildi.
