@@ -1,0 +1,10 @@
+3. Ceza Dairesi 2014/22530 E. , 2014/39606 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Ceza Mahkemesi
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü;
+Yerinde görülmeyen diğer itirazların reddine, ancak;
+Sanık ...'nin tekerrüre esas alınan ... Asliye Ceza Mahkemesi'nin 2009/145 Esas, 2010/386 Karar sayılı ilamıyla 5237 sayılı TCK'nin 151/1, 62 maddelerine istinaden hükmedilen doğrudan 2.000 TL adli para cezasının 1412 sayılı CMUK'un 305/1. maddesi gereğince kesin nitelikte olduğu ve aynı maddenin son fıkrası uyarınca tekerrüre esas alınamayacağı gözetilmeksizin, sanık mükerrir kabul edilerek hakkında 5237 sayılı TCK'nin 58. maddesi hükmünün tatbik edilmesi,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten 5320 sayılı Kanun'un 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK'un 321. maddesi uyarınca isteme uygun BOZULMASINA, ancak bu husus yeniden yargılamayı gerektirmediğinden 1412 sayılı CMUK’un 322. maddesi gereğince, hüküm fıkrasının tekerrür hükümlerinin uygulanmasına ilişkin kısmının karar metninden çıkarılarak yerine "Sanığın adli sicil kaydında bulunan ... Asliye Ceza Mahkemesinin 2008/258 Esas, 2009/679 Karar sayılı ilamında bulunan 5237 sayılı TCK'nin 86/1, 3.e, ve 35/2 maddeleri uyarınca hükmolunan ertelenmiş 4 ay 15 hapis cezası nedeniyle mükerrir olduğu anlaşıldığından sanık hakkında hükmolunan cezanın 5237 sayılı TCK'nin 58/6. maddesi uyarınca mükerrirlere özgü infaz rejimine göre çektirilmesine, mükerrir olan sanık hakkında cezanın infazından sonra denetimli serbestlik tedbiri uygulanmasına, tekerrüre esas alınan ceza yönünden kazanılmış hak nedeniyle 5275 sayılı Kanunun 108/2. maddesi yönünden ... Asliye Ceza Mahkemesi' nin 2009/145 Esas, 2010/386 Karar sayılı ilamıyla 5237 sayılı TCK'nin 151/1, 62 maddelerine istinaden hükmedilen doğrudan 2.000 TL adli para cezasının dikkate alınmasına" ibaresinin eklenmesi suretiyle hükmün DÜZELTİLEREK ONANMASINA, 02/12/2014 gününde oy birliğiyle karar verildi.
