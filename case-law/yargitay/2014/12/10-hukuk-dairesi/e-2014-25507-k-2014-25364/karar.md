@@ -1,0 +1,8 @@
+10. Hukuk Dairesi 2014/25507 E. , 2014/25364 K.
+
+"İçtihat Metni"
+
+Y A R G I T A Y İ L A M I
+
+SGK Başkanlığı adına Av. ... Mahkemesinden verilen 01.09.2014 günlü ve 2014/493-2014/623 sayılı hükmün, davacı ve davalılardan...avukatı tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Mahkemece davacı SGK Başkanlığı lehine davalı ... aleyhine verilen 01.09.2014 tarihli hükmü davalı .... vekilinin 22.09.2014 tarihinde yasal sürede temyiz ettiği temyiz harcı ödendiğine dair dosyada belge bulunmadığı anlaşılmaktadır. Bu durumda Mahkemce 25.01.1985 günlü 1984/5-1985/1 sayılı Yargıtay İçtihadı Birleştirme Büyük Genel Kurulu Kararı uyarınca “Temyiz isteği dilekçenin temyiz defterine kaydedildiği tarihte yapılmış sayılır. Ancak temyiz harcının mahkeme kalemince hesaplanıp temyiz edenden istendiği hâlde, süresinde ödenmediği belgelendirilmiş ise, temyiz isteğinin reddi gerekir.Şayet temyiz harcı hesap edilip kalemce istenmemişse, 01.10.2011 tarihinde yürürlüğe giren 6100 sayılı Hukuk Usulü Muhakemeleri Kanunu’nun geçici 3. maddesi uyarınca 1086 sayılı Hukuk Usulü Muhakemeleri Kanununun 434/3. maddesi uyarınca eksik harcın ödenmesi işlemi tamamlattırılır ve verilen sürede harç ödenmezse temyiz isteği red edilir. Red hâlinde ise, Hukuk Usulü Muhakemeleri Kanununun 432. maddesindeki prosedürün işletilmesi gerekir.” denildiğinden, Mahkemece belirtilen Yargıtay İçtihadı Birleştirme Büyük Genel Kurulu kararı da gözönünde tutularak gerekli işlem tamamlandıktan sonra Yargıtay’a gönderilmesi için dosyanın mahallîne GERİ ÇEVRİLMESİNE, 02.12.2014 gününde oybirliğiyle karar verildi.
