@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2014/6014 E. , 2014/24366 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Dava : Koruma tedbirleri nedeniyle tazminat
+Hüküm : 2.306,04 TL maddi ve 3.500 TL manevi tazminatın tutuklama tarihinden itibaren işleyecek yasal faiziyle birlikte davalıdan alınarak davacıya verilmesi
+
+Davacının tazminat talebinin kısmen kabulüne ilişkin hüküm, davacı vekili ve davalı vekili tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Tazminat davasının dayanağını oluşturan İzmir 11. Ağır Ceza Mahkemesinin 2006/67-2007/210 Esas, Karar sayılı ceza dava dosyasının incelenmesinden; sanığın (davacının) dolandırıcılık suçundan beraatine hükmedildiği, hükmün Yargıtay 15. Ceza Dairesince katılan vekilinin temyiz isteminin reddedilmesi suretiyle 14.11.2012 tarihinde kesinleştiği, davanın işlem tarihi itibariyle yürürlükte bulunan CMK'nın 142/1. maddesinde öngörülen süre içinde yetkili ve görevli mahkemeye açıldığı, dava için kanunda öngörülen yasal şartların oluştuğu anlaşılmakla;
+Yapılan incelemeye, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, davacı vekilinin tüm, davalı vekilinin sair temyiz itirazlarının reddine, ancak;
+29.05.1957 tarih ve 4-16 sayılı Yargıtay İçtihadı Birleştirme Kararında belirtildiği üzere, ait olduğu davada hüküm altına alınması gereken vekalet ücreti, yargılama giderleri kapsamında olup bu hak asıl davadan bağımsız olarak dava konusu yapılamayacağından ceza davasında ödenmeyen vekalet ücretinin, maddi tazminat kapsamına dahil edilemeyeceği gözetilmeden, davacı lehine beraat kararının verildiği tarihte geçerli Avukatlık Asgari Ücret tarifesi gereğince, hesabedilen vekalet ücretinin de maddi tazminat hesabına dahil edilmesi suretiyle fazla tayini,
+Kanuna aykırı olup, hükmün bu nedenle 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA; ancak, yeniden yargılamayı gerektirmeyen bu hususta, aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden; hükümdeki maddi tazminat miktarının 1.306,04 TL'ye düşürülmesi suretiyle, hükmün DÜZELTİLEREK ONANMASINA, 02.12.2014 tarihinde oybirliği ile karar verildi.
