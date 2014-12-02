@@ -1,0 +1,14 @@
+15. Ceza Dairesi 2013/4185 E. , 2014/20203 K.
+
+"İçtihat Metni"Tebliğname No : 11 - 2011/83904
+MAHKEMESİ : Silopi 2. Asliye Ceza Mahkemesi
+TARİHİ : 12/07/2010
+NUMARASI : 2009/818 (E) ve 2010/682 (K)
+SUÇ : Hizmet nedeniyle güveni kötüye kullanma
+
+Dosya incelenerek gereği düşünüldü;
+Güveni kötüye kullanma suçunun oluşabilmesi için; failin bir malın zilyedi olması, malın iade edilmek veya belirli bir şekilde kullanmak üzere faile rızayla tevdi ve teslim edilmesi, failin kendisine verilen malı, veriliş gayesinin dışında, zilyedi olduğu malda malikmiş gibi satması, rehnetmesi tüketmesi, değiştirmesi veya bozması ve benzeri şekillerde tasarrufta bulunması ya da devir olgusunu inkar etmesi şeklinde, kendisine veya başkasına yarar sağlaması gerekmektedir.
+Katılan şirketin nakliyesini üstlendiği, dolum tesislerinden LPG yakıtı yükleyen ve tartım yapıldıktan sonra aracı mühürlenen sanığın araçla Irak ülkesine yükü götürüp tesliminden sonra dönüşünde Habur Gümrük Müdürlüğü'ne geldiğinde, gümrük memurları tarafından yapılan tartımda 225 kg LPG yükünün eksik olduğunun tespit edildiği, sanığın bu miktar LPG yükünü satarak sarf ettiği iddia edilen olayda; sanığın savunmalarında, farkın kantarlar arası ayar farklılığından kaynaklanmış olabileceğini beyan etmesi karşısında, gerçeğin kuşkuya yer vermeyecek şekilde tespiti bakımından; sanığın sattığı kabul edilen 225 kg LPG yükünü aracından nasıl boşalttığı belirlenerek, mühürlerde oynama yapılıp yapılmadığının, katılan firma yetkilisinin olaya ilişkin ayrıntılı beyanına başvurulup, yüklemeden sonra teslim noktasına kadar sanığın müdahalede bulunup bulunamayacağının sorulması, ilgili belgeler de temin edilerek Irak'a gönderilen yükün suç sonrası alıcıya teslim edilip edilmediği, edildi ise hangi miktarda teslim edildiği, teslim edilen kısmın kaçak olayı tespit tutanağında belirtilen miktar ile örtüşüp örtüşmediğinin sorulması, varsa buna ilişkin belgelerin dosya içerisine konulması, katılan şirketten aynı gün yüklenen diğer araçlarında tespit edilerek bu araçların Habur Gümrük Kapısından çıkış yaptıklarının belirlenmesi halinde Habur Gümrük Kapısında alınan kantar tartım sonuçları da soruşturulup araçların tümünde yük eksikliği olup olmadığının sorulmasından sonra, toplanan tüm deliller birlikte değerlendirilerek sonucuna göre sanığın hukuki durumunun takdir ve tayini gerekirken, eksik inceleme sonucu yazılı şekilde hüküm kurulması,
+Kabule göre de;
+Sanık hakkında belirlenen temel gün adli para cezasının, para cezasına çevrilmesi sırasında uygulanan yasa maddesinin gösterilmemesi suretiyle, CMK'nın 232/6. maddesine aykırılık oluşturulması,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün bu nedenlerle, 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, 02.12.2014 tarihinde oybirliğiyle karar verildi.
