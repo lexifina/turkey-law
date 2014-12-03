@@ -1,0 +1,6 @@
+4. Hukuk Dairesi 2014/1660 E. , 2014/16475 K.
+
+"İçtihat Metni"MAHKEMESİ : Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalı ... aleyhine 26/09/2012 gününde verilen dilekçe ile yaralama ve hakaret eylemlerine dayalı manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın reddine dair verilen 26/09/2013 günlü kararın Yargıtay’ca incelenmesi davacı vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dosya kapsamından davacıya 2330 sayılı Yasa uyarınca ödemede bulunulduğu anlaşılmaktadır. 2330 sayılı Yasa’nın 6. maddesi gereğince, bu yasa gereğince ödenen nakdi tazminatın zarar görenin maddi ve manevi zararına karşı ödendiği açıklandığına göre, davacıya ödenen bu bedelin içinde manevi tazminat da bulunmaktadır. Manevi tazminatın bölünmezliği ilkesi gereğince 2330 sayılı Yasa uyarınca tazminat alanlar yönünden ayrıca manevi tazminat verilmesi doğru değildir. Şu durumda, davacının manevi zararının oluşmadığı şeklindeki ret gerekçesi doğru değil ise de, yukarıda açıklanan gerekçe ile usul ve yasaya uygun olan hükmün ONANMASINA 03/12/2014 gününde oybirliğiyle karar verildi.
