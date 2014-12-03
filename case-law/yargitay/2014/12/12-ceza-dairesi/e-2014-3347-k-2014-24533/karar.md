@@ -1,0 +1,12 @@
+12. Ceza Dairesi 2014/3347 E. , 2014/24533 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm : TCK'nın 85/1, 62, 50/4, 50/1-a, 52/2-son maddeleri gereğince mahkumiyet
+
+Taksirle öldürme suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+CMK’nın 232/2-c maddesi gereğince suçun işlendiği zaman diliminin gerekçeli karar başlığında yazılmaması mahallinde tamamlanması mümkün yazım eksikliği olarak kabul edilmiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafiinin, kusura, ceza miktarına, kaza ile ölüm arasında illiyet bağı bulunmadığına, hükmün açıklanmasının geri bırakılmasına karar verilmesi gerektiğine ilişkin sair temyiz itirazlarının reddine, ancak;
+1-Sanık hakkında hükmedilen 2 yıl 1 ay hapis cezasının adli para cezasına çevrilmesi esnasında adli para cezasının belirlenmesine esas tam gün sayısının gösterilmemesi suretiyle CMK'nın 232/6. maddesine ve TCK'nın 52/3. maddesine aykırı davranılması,
+2- Adli para cezasının taksitlendirilmesi sırasında uygulanan kanun maddesinin TCK'nın 52/4. yerine 52/son maddesi olarak gösterilmesi,
+Kanuna aykırı olup, hükmün bu nedenlerle 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK’un 321. maddesi uyarınca BOZULMASINA; ancak, yeniden yargılamayı gerektirmeyen bu hususlarda, aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden; hüküm fıkrasının 3. bendi çıkarılıp yerine, “Sanığa verilen 2 yıl 1 ay hapis cezasının sanığın kişiliği, sosyal ve ekonomik durumu ve suçun işlenmesindeki özellikler nazara alınarak TCK'nın 50/4 maddesi delaletiyle TCK'nın 50/1-a maddesi gereğince, adli para cezasına çevrilmesine; TCK'nın 52/3 maddesi gereğince, adli para cezasının belirlenmesine esas tam gün sayısının 760 tam gün olarak belirlenmesine; TCK'nın 52/2. maddesi gereğince, sanığın ekonomik ve diğer şahsi halleri göz önünde bulundurularak bir gün karşılığı adli para cezasının takdiren 30 TL olarak hesabıyla 22.800 TL adli para cezası ile cezalandırılmasına,” ilişkin bendin eklenmesi ve 5. bentte yer alan "52/son" ibaresinin "52/4" olarak değiştirilmesi suretiyle, sair yönleri usul ve kanuna uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 03/12/2014 tarihinde oybirliğiyle karar verildi.
