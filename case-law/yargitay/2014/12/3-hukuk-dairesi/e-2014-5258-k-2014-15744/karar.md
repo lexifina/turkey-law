@@ -1,0 +1,13 @@
+3. Hukuk Dairesi 2014/5258 E. , 2014/15744 K.
+
+"İçtihat Metni"MAHKEMESİ :TİCARET MAHKEMESİ
+
+Taraflar arasında görülen menfi tespit davasının yapılan muhakemesi sonunda mahalli mahkemece verilen hüküm davacı tarafından temyiz edilmiştir. Dosyanın temyiz incelemesi yapılması için elektronik ortamdan Dairemize gönderilmesi üzerine dosya incelendi, gereği konuşuldu.
+
+Y A R G I T A Y K A R A R I
+
+Adalet Bakanlığı ...'nın 30.12.2013 tarih 9919 sayılı, Yargıtay Birinci Başkanlığının 14.01.2014 gün, 80803665/2013/51/674 sayılı yazıları ile temyiz incelemesi için dosyaların fiziki olarak gönderilmeyeceği dosyadaki tüm belgelerin yerel mahkemece taranarak sisteme aktarılacağı ve bu şekilde dosyanın elektronik ortamda Yargıtay'a gönderileceği, temyiz incelemesinin de elektronik ortamda yapılması gerektiği bildirilmiştir.
+Elektronik ortamdan Dairemize gönderilen temyize konu edilen yukarıda esas nosu yazılı dava dosyasının UYAP ortamında yapılan temyiz incelemesinde;
+Dava dosyası içeriğinde yer alan tüm bilgi ve belgelerin usulüne uygun olarak elektronik ortama aktarılmadığı anlaşılmıştır.
+Sağlıklı bir temyiz incelemesi yapılabilmesi dosyada bulunan tüm belgelerin mahkemece UYAP'ta taranması ve UYAP ekranına aktarılması suretiyle mümkündür. Temyize konu dosyada bulunan bir kısım evrakın elektronik ortamda bulunmaması ve türüne uygun, okunaklı şekilde taranmaması halinde temyiz incelemesinin yapılması olanaklı değildir.
+Dosya içerisindeki delil dilekçesi, dava ve cevap dilekçesine ekli bir takım belgelerin (sanayi sicil belgesi, dava konusu faturalar vb) usulüne uygun açık ve okunaklı bir biçimde taranmadığı, dosya içerisinde abonelik dosyasına rastlanılamadığı, ayrıca taranmış olan diğer evraklarında dizi pusulası yapılmadan ve türlerine göre isimlendirilmeden gönderildiği anlaşılmıştır.Bu itibarla, mahkemece dava dosyasının yapılacak dizi pusulasına göre eksiksiz ve okunaklı bir şekilde taranması ve UYAP ortamında dosya içerisine ayrı bir klasör halinde (mahkemece elektronik ortama aktarılan dosyanın kontrolünün yapılarak UYAP'taki evrak kayıt ekranları kullanılarak evrakın türüne uygun olarak -örneğin dava dilekçesinin dava dilekçesi,cevap dilekçesinin cevap dilekçesi, delil listesinin delil listesi, temyiz dilekçesinin temyiz dilekçesi olarak kaydedilerek) aktarılarak eksikliklerin tamamlanması, fiziki imkansızlık sebebiyle bunun mümkün olmaması halinde ise elektronik ortamda değil, yukarıda anılan abonelik dosyasının da dosya içerisine konularak, fiziki olarak gönderilmesi için dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 03.12.2014 gününde oybirliğiyle karar verildi.
