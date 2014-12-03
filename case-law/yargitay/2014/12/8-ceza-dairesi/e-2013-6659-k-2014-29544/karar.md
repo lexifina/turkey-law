@@ -1,0 +1,10 @@
+8. Ceza Dairesi 2013/6659 E. , 2014/29544 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Dolandırıcılık ve resmi belgede sahtecilik
+HÜKÜM : - Sanıklar hakkında katılan ...Ş'ye yönelik resmi belgede sahtecilik ve dolandırıcılık suçlarından beraatlerine,
+- Sanık ... hakkında ... Bank'a karşı dolandırıcılık ve resmi belgede sahtecilik suçlarından hükümlülük,
+
+Gereği görüşülüp düşünüldü:
+
+Sanıklarda ele geçirilen ... adına düzenlenmiş ... seri numaralı nüfus cüzdanı ile ... adına düzenlenmiş ...seri numaralı sürücü belgesi üzerindeki resimlerin aynı kişiye ait olduğunun belirlenmesine, nüfus cüzdanı üzerinde yapılan inceleme sonucu düzenlenen ekspertiz raporundaki “inceleme konusu "..." seri numaralı nüfus cüzdanının iki kat lamine ile kaplı olduğu görülmüş, belge lamineleri açılarak yapılan detaylı incelemede fotoğraf altındaki belge sathının yıpranmış durumda olduğu ve üzerinde kir lekelerinin bulunduğu müşahede edilmiştir. Bu itibarla, inceleme konusu belgede halen mevcut fotoğrafın bulunduğu yere sonradan tatbik edildiği sonucuna varılmıştır.” şeklindeki tespit karşısında”; söz konusu nüfus cüzdanı ve sürücü belgesinin fotokopisi ile sanıkların temin edilecek fotoğrafları da eklenerek, ilgili nüfus müdürlüğü ve emniyet müdürlüğünden, belgelerin kendileri tarafından düzenlenip düzenlenmediği, ... ve ... adına düzenlenmiş sürücü belgesi ile nüfus cüzdanı olup olmadıgı denetime imkan verecek şekilde bu kurumlardaki fotoğraflı belgelerin onaylı fotokopileri getirtilerek varsa bu belgelerdeki fotoğrafların adı geçenlere ait olup olmadığı, yargılanan sanık ile dosyada kimlik bilgileri bulunan ...'in aynı kişi olup olmadığı usulünce araştırılarak, ... adında başka bir gerçek kişi ile ... adında gerçek bir kişinin tespit edilmesi halinde gerekçeli kararın adı geçenlere tebliğ edildikten sonra, belgesi ile verilmesi halinde temyiz dilekçesinin dosya içine konularak ek tebliğnamede düzenlendikten sonra iadesi kaydıyla dosyanın incelenmeksizin mahalline gönderilmek üzere Yargıtay C.Başsavcılığına (TEVDİİNE), 03.12.2014 gününde oybirliğiyle karar verildi.
