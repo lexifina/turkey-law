@@ -1,0 +1,16 @@
+15. Ceza Dairesi 2014/20296 E. , 2014/20244 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Dolandırıcılık, özel belgede sahtecilik
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+Dolandırıcılık suçunun oluşabilmesi için; failin bir kimseyi,kandırabilecek nitelikte hileli davranışlarla hataya düşürüp,onun veya başkasının zararına, kendisine veya başkasına yarar sağlaması gerekmektedir. Hile nitelikli bir yalandır. Fail tarafından yapılan hileli davranış belli oranda ağır, yoğun ve ustaca olmalı,sergileniş açısından mağdurun inceleme olanağını ortadan kaldıracak nitelikte bir takım hareketler olmalıdır. Kullanılan hileli davranışlarla mağdur yanılgıya düşürülmeli ve bu yanıltma sonucu yalanlara inanan mağdur tarafından sanık veya bir başkasına haksız çıkar sağlanmalıdır. Hilenin kandırıcı nitelikte olup olmadığı olaysal olarak değerlendirilmeli, olayın özelliği, fiille olan ilişkisi, mağdurun durumu, kullanılmışsa gizlenen veya değiştirilen belgenin nitelikleri ayrı ayrı nazara alınmalıdır.
+Sanığın, şikayetçinin işlettiği lokantasına telefon ederek yemek siparişi verdiği, bedelinin 18,5 TL tuttuğu 100 TL üstü getirmesini istedigi, sanığın, garson olan tanık ...'in binanin merdivenlerine gelince önüne çıkarak siparipleri 12 nolu odaya götür deyip paranın üzerini aldığı, itimat etmesi için de sahte vergi kimliği ve değesiz telsiz ile çalıntı ve sahte oldugu tesbit edilen 1000 TL lik çek verdigi ve oradan kayboldugu somut olayda;
+1-Sanık hakkında özel belgede sahtecilik suçundan kurulan hükme yönelik olarak yapılan temyiz incelemesinde;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın yerinde görülmeyen temyiz itirazının reddiyle hükmün ONANMASINA,
+2-Sanık hakkında dolandırıcılık suçundan kurulan hükme yönelik olarak yapılan temyiz incelemesinde;
+Oluşa, dosya kapsamına, sanık savunması, şikayetçi ve tanık beyanlarına göre; sanığın hileli hareketlerle menfaat temin etmek suretiyle 5237 sayılı TCK'nın 157/1. maddesinde tarif edilen dolandırıcılık suçunu işlediğine yönelik kabulde bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın yerinde görülmeyen diğer temyiz itirazının reddine, ancak;
+Sanık hakkında dolandırıcılık suçundan kurulan hükümde temel ceza tayini sırasında hürriyeti bağlayıcı cezanın alt sınırdan belirlendiği halde adli para cezasının alt sınırdan uzaklaşılarak tespit edilmesi,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görüldüğünden hükmün 5320 sayılı Kanun'un 8/1.maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nın 321. maddesi uyarınca BOZULMASINA, ancak bu aykırılık aynı Kanunun 322. maddesi gereğince yeniden yargılamayı gerektirmediğinden hüküm fıkrasında yer alan; adli para cezasına ilişkin sırasıyla "10 gün" ve "200 TL" adli para cezası terimlerinin tamamen çıkartılarak yerine, sırasıyla "5 gün" ve "100 TL" adli para cezası ibaresinin eklenmesi suretiyle sair yönleri usul ve yasaya uygun bulunan hükümlerin DÜZELTİLEREK ONANMASINA, 03.12.2014 tarihinde oybirliği ile karar verildi.
