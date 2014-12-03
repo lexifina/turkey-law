@@ -1,0 +1,9 @@
+11. Hukuk Dairesi 2014/10107 E. , 2014/18886 K.
+
+"İçtihat Metni"MAHKEMESİ :TİCARET MAHKEMESİ
+
+Taraflar arasındaki davadan dolayı ... Asliye Ticaret Mahkemesi’nce verilen 28/01/2014 gün ve 2012/349-2014/57 sayılı hükmün Yargıtayca incelenmesi davacı vekili tarafından istenilmekle tüm belgeler elektronik ortamda okundu gereği konuşulup düşünüldü:
+Dava dosyası temyiz incelemesi için elektronik ortamda gönderilmiştir.
+Ulusal Yargı Ağı Bilişim Sistemi (UYAP) kullanılarak Yargıtay'a elektronik ortamda gönderilen dosyaların elektronik ortamda incelenebilmesi için dosyadaki tüm evrakların “taranma” suretiyle okunaklı biçimde elektronik ortama aktarılmış olması zorunludur. (HUMK.md.445) Hiç kaydedilmemiş veya sisteme kaydedildiği halde taranmamış, eksik ya da hatalı taranmış veya usulüne uygun tarandığı halde doğru isimlendirilmemiş evrak barındıran dosyaların elektronik ortamda incelenebilmesi mümkün değildir. Açıklanan sebeple, fiziki imkansızlık sebebiyle taranmayan belge var ise, dosyanın elektronik ortamda değil, fiziki olarak gönderilmesi (duruşmalı dosyaların her halükarda elektronik değil, fiziki olarak gönderilmesi) gerekmektedir.
+Temyize konu, dairemize elektronik ortamda gönderilen ve sisteme kaydedilen dosyanın yapılan ön incelemesinde yukarıdaki esaslara uyulmadığı; gerekçeli kararın taraflara usulüne uygun tebliğ edildiğini gösterir tebligat evrakları mevcut olmadığı gibi taranan belgelerden bir kısmının okumaya elverişli olmadığı görülmüştür. Bu halde dosyanın elektronik ortamda incelenebilmesi mümkün değildir. Temyiz denetiminin sağlıklı bir şekilde yapılabilmesi için dosyanın fiziken incelenmesi gerektiğinden dava dosyasının tümünün fiziken gönderilmesi için dosyanın mahalline geri çevrilmesine karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle eksik hususun tamamlanması için dosyanın mahal mahkemesine GERİ ÇEVRİLMESİNE, 03/12/2014 tarihinde oybirliğiyle karar verildi.
