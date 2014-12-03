@@ -1,0 +1,30 @@
+Hukuk Genel Kurulu 2014/678 E. , 2014/989 K.
+
+"İçtihat Metni"MAHKEMESİ : Yargıtay 6. Hukuk Dairesi (İlk Derece)
+TARİHİ : 21/01/2014
+NUMARASI : 2013/1-2014/1
+
+Taraflar arasındaki "tazminat" davasının yapılan incelemesi sonucunda ilk derece mahkemesi sıfatıyla Yargıtay 6. Hukuk Dairesince;
+“Davacılar Marmaris 3. Asliye Hukuk Mahkemesine verdikleri dilekçelerinde; Kiraya veren davalı Mevlüt Gezer'in evinde kiracı olarak oturmakta iken, kiraya veren M. G.in kira bedellerinin ödenmediği iddiasıyla aleyhlerine Marmaris 1. İcra Müdürlüğü'nün 2010/4595 esas sayılı dosyasında 30 gün ihtarlı takip yapması üzerine itiraz ettiklerini, itiraz üzerine kiraya veren davalı M. G.'in, Marmaris Sulh Hukuk Mahkemesi'nin 2010/685 esas sayılı dosyasında aleyhlerine itirazın iptali ve tahliye davası açtığını, davaya bakan diğer davalı Hakim G.. D..'in 17.05.2011 günü ödeme emrinin tebliğinden itibaren 30 gün geçmeden dava açıldığı halde davayı kabul ederek itirazın iptali ve tahliyeye karar verdiğini, kararın temyizen incelemesi sırasında hatalı kararı alan davalı kiraya veren Mevlüt Gezer'in kararı icraya vermesi sonucu icra yoluyla tahliye edildiklerini, çocuklarıyla birlikte sokakta kaldıklarını, davalı hakimin kararının Yargıtay 6. Hukuk Dairesi'nin 26.12.2011 tarihli ilamıyla bozulduğunu, davalı hakimin hatalı karar vermesi, diğer davalının da hatalı kararı icra ettirmesi nedeniyle kendilerinin ve çocuklarının maddi ve manevi zarara uğradıklarının fazlaya ilişkin hakları saklı kalmak üzere 21.950 TL maddi 15.000 TL'den 30.000 TL manevi tazminatın dava tarihinden itibaren işleyecek en yüksek mevduat faiziyle birlikte davalılardan tahsilini talep etmişlerdir.
+Marmaris 3. Asliye Hukuk Mahkemesi davalı G.. D.. hakkında açılan davayı, sıfatından dolayı tefrik ederek, 05.07.2012 tarih ve 2012/361 Esas ve 2012/382 karar sayılı kararı ile davalı G.. D..'in hakim olması, sorumluluğuna ilişkin tazminat davalarının 6100 sayılı HMK.nın 47. maddesi Yargıtay ilgili dairesinde görüleceği gerekçesiyle davalı Gültekin Demir aleyhine açılan dava nedeniyle mahkemenin görevsizliğine dosyanın Yargıtay 4. Hukuk Dairesine gönderilmesine karar verilmiştir.
+Dosya kendisine gönderilen Yargıtay 4. Hukuk Dairesi dava konusunun, kira borcu nedeniyle yapılan icra takibi nedeniyle itirazın iptali ve tahliye davasından kaynaklanması nedeniyle 09.06.2013 günlü görevsizlik kararı vererek dosyayı dairemize göndermiştir.
+Dava dosyasının dairemize gelmesi üzerine öninceleme kapsamında dava dilekçesi ve görevsizlik kararları davalıya meşruhatlı davetiye ile tebliğ edilerek iki haftalık kesin süre içinde cevap ve delillerini bildirmesi istenmiş, davalı tebligata rağmen davaya cevap vermediği gibi delilde bildirmemiştir.
+Davalının iki haftalık süre içinde cevap vermemesi üzerine, taraflar öninceleme duruşmasına davet edilmiştir. Davalı öninceleme duruşmasına gelmemiş, davacılardan G.. E.. ise, mazeret dilekçesi göndermiş ve dava dilekçesindeki talepleri doğrultusunda istem yapılmasını istemiştir. Öninceleme duruşmasına gelen davacı C.. E.., tahliye edeceğini bildirmesine rağmen sürelere uyulmadan karar verildiğini, ailece sokağa atıldıklarını, mağdur olduklarını, davalarının kabul edilmesini istemiştir.
+Dava; Hâkimin hukuki sorumluluğuna ilişkin maddi ve manevi tazminat istemine ilişkindir. Dava tarihinde yürürlükte bulunan 6100 sayılı HMK.nın 46/1 maddesinde "Hakimlerin yargılama faaliyetlerinden dolayı... devlet aleyhine tazminat davası açılabilir." 2802 sayılı Hâkimler ve Savcılar Kanunun 93/A-a maddesinde "Hakim ve Savcıların bir soruşturma, kovuşturma veya davayla ilgili olarak yaptıkları işlem, yürüttükleri faaliyet veya verdikleri her türlü kararlar nedeniyle ancak devlet aleyhine tazminat davası açılabilir" hükümlerine yer verilmiştir.
+Olayımızda; Davacıların yasa hükümleri uyarınca hâkimin hukuki sorumluluğuna ilişkin tazminat davasını ancak devlet aleyhine açmaları gerekirken kararı veren davalı hâkim aleyhine açmış oldukları, hâkim aleyhine doğrudan dava açılamayacağından davanın pasif husumet yokluğu nedeniyle davanın reddine karar verilmesi gerekmiştir.
+HÜKÜM: Yukarıda açıklanan sebeplerle
+1-Pasif husumet yokluğu nedeniyle davanın reddine,
+2-Peşin alınan 771,50 TL harcın 25.20 TL red harcın mahsubuyla fazla alınan 746.30 TL harcın talep halinde davacılara iadesine,
+3-Dava husumetten yokluğu nedeniyle reddedildiğinden disiplin para cezası verilmesine yer olmadığına,
+4-Davacılar tarafından yapılan yargılama giderlerinin üzerinde bırakılmasına,
+5-Gerekçeli kararın gider avansından karşılanmak suretiyle taraflara tebliğine,
+6-Karar kesinleştiğinde gider avansından artan miktarın talep halinde davacılara iadesine…”
+Dair oybirliği ile verilen 21.01.2014 gün ve 2013/1 -2014/1sayılı kararın davacılar vekili tarafından temyiz edilmesi üzerine, kararın süresinde temyiz edildiğinin anlaşılmasından ve dosyadaki tüm kağıtların okunmasından sonra gereği düşünüldü:
+
+HUKUK GENEL KURULU KARARI
+
+Davacılar, kiracı olarak bulundukları evden Sulh Hukuk Hakimi olan davalı tarafından tahliye edildiklerini, tahliye kararının yanlış olduğunu, nitekim 6. H.D’ce tahliyeye ilişkin kararın bozulduğunu, tahliye kararı ile ailece sokakta kaldıklarını belirterek 21.959 TL maddi, 30.000 TL manevi tazminat isteminde bulunmuşlardır.
+Davalı tarafa dava dilekçesi tebliği edilmiş ise de cevap vermemiştir.
+Dairece yukarıda başlık bölümüne alınan gerekçe ile davanın reddine karar verilmiştir. Hüküm davacılar tarafından temyiz edilmiştir.
+Dosyadaki tutanak ve kanıtlara, bilgi ve belgelere, daire kararında açıklanan gerektirici nedenlere ve özellikle delillerin değerlendirilmesinde bir isabetsizlik bulunmamasına göre, usul ve yasaya uygun olduğu tespit edilen Yargıtay 6. Hukuk Dairesinin ilk derece mahkemesi sıfatıyla verdiği kararın onanması gerekir.
+SONUÇ: Davacılar vekilinin temyiz itirazlarının reddi ile 6.Hukuk Dairesinin ilk derece mahkemesi sıfatıyla verdiği kararın yukarıda açıklanan nedenlerle ONANMASINA, gerekli temyiz ilamı harcı peşin alındığından başka harç alınmasına mahal olmadığına, 03.12.2014 gününde oybirliği ile karar verildi.
