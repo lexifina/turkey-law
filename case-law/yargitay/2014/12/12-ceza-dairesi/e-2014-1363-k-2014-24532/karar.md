@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2014/1363 E. , 2014/24532 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm : TCK'nın 85/1, 62, 50/1-a, 52/4. maddeleri gereğince mahkumiyet
+
+Taksirle öldürme suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafiinin, sair temyiz itirazlarının reddine, ancak;
+Sanık hakkında hükmedilen uzun süreli hapis cezasının adli para cezasına çevrilmesinin yasal dayanağı olan TCK'nın 50/4. ve 52/2. maddelerinin hükümde gösterilmemesi suretiyle CMK'nın 232/6. maddesine aykırı davranılması,
+Kanuna aykırı olup, hükmün bu nedenle 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA; ancak, yeniden yargılamayı gerektirmeyen bu hususta, aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden; hükmün adli para cezasına çevirmeye ilişkin (3) nolu bendinin hükümden çıkartılarak yerine, “Sanığa verilen hürriyeti bağlayıcı cezanın TCK’nın 50/4 maddesi delaletiyle 50/1-a maddesi gereğince adli para cezasına çevrilmesine; TCK'nın 52/3. maddesi gereğince adli para cezasının belirlenmesine esas tam gün sayısının 910 tam gün olarak belirlenmesine; TCK'nın 52/2. maddesi gereğince bir gün karşılığı adli para cezasının takdiren 20-TL olarak hesabıyla 18.200 TL adli para cezası ile cezalandırılmasına” bendi yazılmak suretiyle, sair yönleri usul ve kanuna uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 03/12/2014 tarihinde oybirliğiyle karar verildi.
