@@ -1,0 +1,6 @@
+16. Hukuk Dairesi 2014/14616 E. , 2014/14533 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında ... Köyü çalışma alanında bulunan 183 parsel sayılı 89.800 metrekare yüzölçümündeki taşınmaz, tapu kaydı ve kazandırıcı zamanaşımı zilyetliği nedeniyle ... oğlu ... İşlek adına tespit ve tescil edilmiştir. Davacı Hazine temsilcisi, 08.....1989 tarihli dava dilekçesi ile Kadastro Mahkemesinde ...'a husumet yönelterek, tespitin iptali ve Hazine adına tescili istemiyle dava açmıştır. Mahkemece yapılan yargılama sonunda davanın husumet nedeniyle reddine, çekişmeli taşınmaz daha önce tapuya tescil edildiğinden tescili konusunda karar verilmesine mahal olmadığına karar verilmiş; hüküm, davacı Hazine vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, 04.....2014 gününde oybirliğiyle karar verildi.
