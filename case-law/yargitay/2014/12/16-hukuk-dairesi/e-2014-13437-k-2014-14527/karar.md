@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2014/13437 E. , 2014/14527 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca duruşmalı olarak incelenmesi süresinde istenmiştir. Yargıtay duruşması için gerekli tebligat giderlerinin ödenmemesi nedeniyle duruşma isteminin reddine, incelemenin evrak üzerinde yapılmasına karar verildi. İnceleme raporu ve dosyadaki belgeler okundu. GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında ... Köyü çalışma alanında bulunan 3854 parsel sayılı 7000 metrekare yüzölçümündeki taşınmaz, komisyon tutanağı ile 2921 parsel sayılı taşınmazdan ifraz edilerek ve kazandırıcı zamanaşımı zilyetliği nedeniyle ... oğlu ... ... adına tespit edilmiştir. Davacı Hazine vekili, yasal süresi içinde ikinci kadastro niteliğindeki tespit geçersiz olduğu gibi davalı adına edinme koşullarının da oluşmadığı iddialarına dayanarak dava açmıştır. Mahkemece yapılan yargılama sonunda davanın kabulüne ve çekişmeli parselin çayır niteliği ile Hazine adına tesciline karar verilmiş; hüküm, davalı ... vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, temyiz karar harcı peşin yatırıldığından harç alınmasına yer olmadığına,
+04.....2014 gününde oybirliği ile karar verildi.
