@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2014/14567 E. , 2014/14591 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+DAVA TÜRÜ : KADASTRO
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında ... Köyü çalışma alanında bulunan dava ve temyize konu 131 ada ..., 132 ada ..., 49, 50 ve 58, 135 ada ... parsel sayılı sırasıyla 958.51, ....578.02, 181.67, ....376.28, ....130.84 ve ....327.41 metrekare yüzölçümündeki taşınmazlar kazandırıcı zamanaşımı zilyetliği nedeniyle davalı ... adına tespit edilmiştir. Davacı ... çekişmeli taşınmazların müşterek muristen intikal ettiği ve mirasçılar arasında terekenin taksim edilmediği iddiasına dayanarak dava açmıştır. Mahkemece yapılan yargılama sonunda davanın kabulüne, çekişmeli taşınmazların ayrı ayrı 23520 pay kabul edilerek 3360 payın davacı ... adına, geriye kalan 20160 payın davalı ... adına tapuya tesciline, 132 ada 58 parsel sayılı taşınmaz üzerinde bulunan evin davalı ...'e ait olduğu beyanlar hanesinde gösterilmesine karar verilmiş; hüküm, davalı ... tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı bakiye nispi temyiz karar harcının temyiz eden davalıdan alınmasına, 04.....2014 gününde oybirliği ile karar verildi.
