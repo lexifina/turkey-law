@@ -1,0 +1,8 @@
+7. Ceza Dairesi 2014/21190 E. , 2014/20953 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 1163 sayılı Yasaya Muhalefet
+HÜKÜM : Kamu davasının zamanaşımı nedeniyle ortadan kaldırılmasına dair
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Dairemizin 31.05.2010 gün ve 2008/1533 Esas-2010/7934 Karar sayılı ilamı ile, sanık ...'un yokluğunda verilen kararda, temyiz süresinin ne zaman başlayacağı ve temyiz merciinin gösterilmemiş bulunduğu ve gerekçeli kararın tebligatında anılan meşruhatların bulunmadığı anlaşıldığı cihetle, hükmü temyiz etmeyen sanık ...'a karara karşı başvurulabilecek kanun yolu, süresi, mercii ve şekilleri gösterilmek suretiyle yerel mahkemesince meşruhatlı davetiye tebliğ edilmesi için tevdii kararı verildiği halde mahallinde Dairemiz kararının gereğinin yerine getirilmediğinin ve 1163 sayılı Yasa’nın ek 1. maddesi uyarınca, suçtan doğrudan zarar gören ve yargılamaya katılma hakkı bulunan kurum olan ... Bakanlığı (... Bakanlığı) duruşmadan haberdar edilmeden yargılama sonlandırılarak adı geçen kuruma da kararın tebliğ edilmediğinin anlaşılması karşısında, 26.04.2007 tarihli gıyabi kararın sanık ...' a ve ... Bakanlığı... Bakanlığı’na karara karşı başvurulabilecek kanun yolu, süresi, mercii ve şekilleri de gösterilmek suretiyle meşruhatlı davetiye ile Tebligat Kanununa uygun olarak tebliğ olunup, hükmü temyiz etmeleri halinde temyiz dilekçesi eklendikten ve bu temyizlere ilişkin ek tebliğname de düzenlendikten sonra Dairemize iadesi için dosyanın mahalline gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 04.12.2014 günü oybirliği il; karar verildi.
