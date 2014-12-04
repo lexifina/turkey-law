@@ -1,0 +1,13 @@
+12. Ceza Dairesi 2014/12354 E. , 2014/24767 K.
+
+"İçtihat Metni"Mahkemesi :Sulh Ceza Mahkemesi
+Suç : Trafik güvenliğini tehlikeye sokma
+Hüküm : TCK'nın 179/2-3, 62/1, 50/1-a, 52/4, 50/6. maddeleri gereğince mahkumiyet
+
+Trafik güvenliğini tehlikeye sokma suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanık hakkında tayin edilen hapis cezasının, adli para cezasına çevrilmesi karşısında, tebliğnamedeki bozma düşüncesine iştirak edilmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, incelenen dosya kapsamına göre, sanığın, yakalandığı sırada aracının park halinde bulunduğuna ve gerçeğe aykırı tutanak tutulduğuna ilişkin sair temyiz itirazlarının reddine, ancak;
+1-Sanık hakkında hükmedilen adli para cezasının bir gün karşılığının belirlenmesi sırasında uygulanan kanun maddesinin gösterilmemesi suretiyle, CMK'nın 232/6 maddesine aykırı davranılması,
+2-TCK'nın 50/6. maddesinde bulunan "yaptırımın" ibaresinin 01.03.2008 tarihli Resmi Gazete'de yayımlanan 26.02.2008 tarih 5739 sayılı Kanun'un 4. maddesi ile "tedbirin" olarak değiştirilmesi ile sözü edilen maddenin birinci fıkrasının "a" bendi uyarınca hapis cezasının paraya çevrilmesi seçenek yaptırım, diğer bentlerde düzenlenen hususların ise seçenek tedbir niteliğinde olduğu, TCK'nın 50/6. maddesinde hüküm kesinleştikten sonra Cumhuriyet Başsavcılığınca yapılan tebligata rağmen otuz gün içinde seçenek tedbirin gereklerinin yerine getirilmesine başlanmaması veya başlanıp da devam edilmemesinin sonuçlarının düzenlendiği, somut durumda ise sanık hakkında bir tedbir niteliğini haiz olmayan, hapis cezasının adli para cezasına çevrilmesine karar verildiği, kaldı ki bu durumun hükmün tesisi aşamasında değil, hükmün kesinleşmesinden sonra infaz aşamasında nazara alınacağı hususu gözetilmeksizin infazı kısıtlar biçimde anılan kanun maddesini ve 5275 sayılı Kanun'un 106/3. maddesini uygulamak sureti ile hüküm tesisi,
+Kanuna aykırı olup, hükmün bu nedenlerle 5320 sayılı Kanun'un 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA; ancak, yeniden yargılamayı gerektirmeyen bu hususlarda, aynı Kanun'un 322. maddesi gereğince karar
+verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden; hüküm fıkrasının 6. bendinde yer alan "50/1-a," ibaresinden sonra gelmek üzere "52/2." ibarelerinin yazılması, hükmün TCK'nın 50/6 maddesinin uygulanmasına ilişkin 8. bendinin hükümden tamamen çıkartılması suretiyle, sair yönleri usul ve kanuna uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 04.12.2014 tarihinde oybirliğiyle karar verildi.
