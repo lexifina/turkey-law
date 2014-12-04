@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2014/10614 E. , 2014/12238 K.
+
+"İçtihat Metni"
+Görevi kötüye kullanma suçundan sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; ... Sulh Ceza Mahkemesiyle ... Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, ... Ağır Ceza Mahkemesinin 21/03/2014 tarih ve 2014/92-2014/89 sayılı görevsizlik kararına yapılan itirazı inceleyen Antalya 6. Ağır Ceza Mahkemesi itirazı yerinde bularak 16/04/2014 gün ve 2014/264 Değişik İş sayılı karar ile ... Ağır Ceza Mahkemesinin görevsizlik kararının kaldırılmasına karar verdiği, bu kararın kanun yararına bozma yoluyla kaldırılmadığı sürece kesin nitelikte olduğu, bu itibarla ortada çözümü gereken görev uyuşmazlığının bulunmadığı anlaşıldığından, incelenmeyen dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 04/12/2014 tarihinde oybirliğiyle karar verildi.
