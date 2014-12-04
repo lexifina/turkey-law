@@ -1,0 +1,8 @@
+19. Hukuk Dairesi 2014/12991 E. , 2014/17416 K.
+
+"İçtihat Metni"
+Davacı ....Oto. San. Tic. A.Ş. vek.Av. ... ile ... vek. Av. ... arasında görülen dava hakkında .... Asliye Hukuk Mahkemesi'nden verilen 26.03.2013 gün ve 2012/441 E. 2013/142 K. sayılı hükmün bozulmasına ilişkin Dairemizin 04.03.2014 gün ve 2013/6848 E. 2014/4247 K. sayılı ilamına karşı davacı vekili tarafından süresi içinde karar düzeltme yoluna başvurulmuş olmakla dosya incelendi, gereği konuşulup düşünüldü.
+
+- K A R A R -
+
+Yargıtay ilamında belirtilen gerektirici sebeplere göre, Hukuk Usulü Muhakemeleri Kanununun 440.maddesinde sayılan hallerden hiçbirisine uymayan davacı vekilinin karar düzeltme isteminin REDDİNE, takdiren 228.00.-TL.para cezasının karar düzeltme isteyenden alınarak hazineye gelir kaydedilmesine, 04.12.2014 gününde oybirliğiyle karar verildi.
