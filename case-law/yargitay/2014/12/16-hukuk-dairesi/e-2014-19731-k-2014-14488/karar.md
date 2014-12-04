@@ -1,0 +1,6 @@
+16. Hukuk Dairesi 2014/19731 E. , 2014/14488 K.
+
+"İçtihat Metni"MAHKEMESİ :SULH HUKUK MAHKEMESİ
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro Müdürlüğünce 3402 sayılı Kadastro Kanunu'nun 41. maddesi uyarınca re'sen yapılan düzeltme işlemi sırasında ... Mahallesi çalışma alanında bulunan ve tapuda davacı ... adına kayıtlı olan 174 ada 43 ve 44 parsel sayılı 322 ve 320 metrekare yüzölçümündeki taşınmazlar, 316,... ve 311,61 metrekare yüzölçümlü olarak belirlenerek tapu kaydında düzeltme yapılmasına karar verilmiştir. Davacı ..., düzeltme işlemi sırasında kendisine ait taşınmazların yüzölçümlerinin eksildiği ve eksikliğin komşu 174 ada 34, 42 ve 45 parsel sayılı taşınmazlardan kaynaklandığı iddiasına dayanarak dava açmıştır. Mahkemece yapılan yargılama sonunda davanın reddine karar verilmiş; hüküm, davacı tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı bakiye temyiz karar harcının temyiz edenden alınmasına, 04.....2014 gününde oybirliği ile karar verildi.
