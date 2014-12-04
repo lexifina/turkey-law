@@ -1,0 +1,14 @@
+(Kapatılan) 18. Hukuk Dairesi 2014/8386 E. , 2014/17508 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Dava dilekçesinde, Kamulaştırma Yasasının 4650 Sayılı Yasayla değişik hükümleri uyarınca, kamulaştırma bedelinin tespiti ve taşınmaz malın idare adına tescili istenilmiştir. Mahkemece davanın kabulüne karar verilmiş, hüküm davacı vekili tarafından temyiz edilmiştir.
+
+Y A R G I T A Y K A R A R I
+
+1-Somut emsal alınarak incelenen 2.Sultaniye Mahallesi 7110 ada 4 parsel sayılı taşınmazın ilk tesisinden itibaren tedavüllü tapu kaydının tapu müdürlüğünden,
+2-Dava konusu, İmariye Mahallesi 1646 ada 8 parsel, 1647 ada 95 parsel sayılı taşınmazların, 02.11.2012 olan değerlendirme ve somut emsal alınarak incelenen 2.Sultaniye Mahallesi 7110 ada 4 parsel sayılı taşınmazın değerlendirmeye esas alınan satış tarihi itibariyle imar düzenlemesi sonucu meydana gelen imar parselleri olup olmadıklarının, imar parseli iseler düzenleme ortaklık payının düşülüp düşülmediğinin, düşülmüş ise oranının belediye imar ve tapu müdürlüklerinden,
+3-Dava konusu taşınmazlara emsal alınarak incelenen 2.Sultaniye Mahallesi 7110 ada 4 parsel sayılı taşınmazın 16.05.2003 tarihli satışına ilişkin (alıcısını, satıcısını ve satış bedelini) gösteren tapu kaydı ve resmi satış akit tablosunun onaylı örneğinin ve tapu kayıt örneklerinin tapu müdürlüğünden,
+4-Dava konusu 1646 ada 8 parsel, 1647 ada 95 parsel ile somut emsal alınarak incelenen 2.Sultaniye Mahallesi 7110 ada 4 parsel sayılı taşınmazların bulundukları cadde veya sokak itibariyle belediyece belirlenen 2012 yılı emlak vergisine esas asgari m² değerlerinin belediye başkanlığından,
+5-Değerlendirme tarihi olan 02.11.2012 tarihi itibariyle dava konusu taşınmazların imar planı içinde olup olmadığının, imar planı içinde ise ilk olarak imara alınış tarihi, ölçeği ve türü (...-uygulama), bu tarih itibariyle belediye veya mücavir alan sınırları içinde olup olmadığının, taşınmazlar belediye ... imar planı içinde ise Yargıtay İçtihadı Birleştirme Büyük Genel Kurulunun 17.04.1998 gün ve 1996/3-1998/1 sayılı kararı uyarınca (... imar planı içinde bulunan ancak, belediye hizmetlerinden yararlanmayan ve meskûn yerler arasında yer almayan bir taşınmazın arsa olarak değerlendirilebilmesi için) bu plan içine alındığı tarih ve plandaki konumu, hangi amaçla plan kapsamına alındığı, belediye ve diğer altyapı hizmetlerinden (yol, su, elektrik, çöp toplama, kanalizasyon, aydınlatma gibi) yararlanma durumunun, etrafının meskûn bulunup bulunmadığının, yerleşim merkezine uzaklığının, beldenin gelişme yönünde olup olmadığının ilgili belediye başkanlığından,
+Sorularak alınacak cevap yazıları ile belgelerin dosyaya konulmasından sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 04.12.2014 gününde oybirliğiyle karar verildi.
