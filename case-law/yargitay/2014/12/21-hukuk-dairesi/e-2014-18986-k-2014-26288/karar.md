@@ -1,0 +1,23 @@
+21. Hukuk Dairesi 2014/18986 E. , 2014/26288 K.
+
+"İçtihat Metni"MAHKEMESİ : Kütahya İş Mahkemesi
+TARİHİ : 09/05/2013
+NUMARASI : 2011/90-2013/172
+
+Davacı, davalılardan işverene ait işyerinde geçen çalışmalarının tespitine karar verilmesini istemiştir.
+Mahkeme, ilamında belirtildiği şekilde, isteğin kabulüne karar vermiştir.
+Hükmün, davalılar vekilleri tarafından temyiz edilmesi üzerine temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+
+K A R A R
+
+1-Dosyadaki yazılara, toplanan delillere, hükmün dayandığı gerektirici nedenlere göre davalı Kurum'un ve davalı işverenin aşağıdaki bendin kapsamı dışında kalan temyiz itirazlarının reddine,
+2-Dava, davacının 1.3.2006 tarihinden itibaren davalı şirketlerde gece bekçisi olarak geçen ve Kuruma bildirilmeyen sigortalı çalışmalarının tespiti istemine ilişkindir.
+Mahkemece, davanın kabulü ile hükümde yazılı şekilde karar verilmiş ise de bu sonuca eksik araştırma ve inceleme ile gidilmiştir.
+Dosyadaki kayıt ve belgelerden; davacının 1994 yılından itibaren 506 sayılı yasa kapsamında emekli olduğu ve SGDP'ne tabi çalıştığı, davalı işverenlerden K. Su A.T.S. Ltd. Şti unvanlı ... s.s. numaralı işyerinden 2008-2011 yılları arasında kısmi bildirim yapıldığı, S. Madeni Yağlar A. T. S. Ltd. Şti tarafından davacı adına hizmet bildirimi yapılmadığı, davacı ile K. Su A.T.S. Ltd. Şti arasında 29.7.2008 tarihli iş sözleşmesinin bulunduğu, K. Su A.T.S. Ltd. Şti tarafından sunulan ücret bordrolarının ve puantaj kayıtlarının bir kısmının imzalı olduğu, Kütahya İl Özel İdaresi tarafından kaynak suyun 13.5.2008-13.5.2013 tarihleri arasında kiraya verildiğine dair sözleşme bulunduğu, bu sezleşme içeriğinde 8.12.2004 tarihinden itibaren sözleşmenin tarafının S. Madeni Yağlar A. T. S. Ltd. Şti olduğu görülmüştür.
+Davanın yasal dayanağını oluşturan 506 sayılı Yasa'nın 79/10. ve 5510 sayılı Yasa'nın 86/9. maddeleri bu tip hizmet tespiti davaları için özel bir ispat yöntemi öngörmemiş ise de, davanın niteliği kamu düzenini ilgilendirdiği ve bu nedenle özel bir duyarlılık ve özenle yürütülmesi gerektiği Yargıtay'ın ve giderek Dairemizin yerleşmiş içtihadı gereğidir.
+Somut olayda, imzalı ücret bordrolarının varlığına rağmen imzalı ücret bordrolarına göre eksik bildirilen aylara ait çalışmaların da tamamlandığı anlaşılmıştır.
+Gerçekten, davacının, işyerindeki bir kısım çalışmaları aylık bordrolara dayanılarak Kuruma kısmi olarak bildirilmiş ve bildirime uygun olarak da primleri ödenmiştir. İmzalı bordrolar davacı çalışmalarının işyerinde otuz günün altında geçtiğinin karinesidir. Karinenin tersinin ise, eşdeğerdeki belgelerle kanıtlanması gerektiği söz götürmez. Başka bir anlatımla, yazılı belgelerin varlığı halinde tanık sözlerine itibar edilemez. Dairemizin, giderek Yargıtay'ın oturmuş ve yerleşmiş görüşleri de bu doğrultudadır. Davalı işveren tarafından ibraz edilen ücret bordrolarına göre, davacının çalışmaları eksik bildirildiği halde Mahkemece bu bordrolardaki imzaların davacının eli ürünü olup olmadığı sorulmadan ve gerekirse imza incelemesi yaptırılmadan bu dönemler yönünden 30 güne tamamlayacak şekilde çalışmaya hükmedilmesi hatalı olmuştur.
+Yapılacak iş; imzalı ücret bordrosu olan dönemlerde imzalı ücret bordrosu kadar, imzalı ücret bordrosu olmayan veya olup da itiraz edilen imzaların davacıya ait olmadığı anlaşılan dönemlerde, ihtilaflı döneme ilişkin dönem bordrolarından, ihtilaflı dönemin tamamında kayıtlı ve tarafsız tanıklar saptanarak bunların bilgilerine başvurmak, bordrolarda adı geçen kişilerin adreslerinin tespit edilememesi veya beyanları ile yetinilmediği takdirde, Sosyal Güvenlik Kurumu, zabıta, maliye, meslek odası aracılığı ve muhtarlık marifetiyle işyerine o tarihte komşu olan diğer işyerlerinde uyuşmazlık konusu dönemde çalıştığı tespit edilen kayıtlı komşu işyeri çalışanları; yoksa işyeri sahipleri araştırılıp tespit edilerek çalışmanın niteliği ile gerçek bir çalışma olup olmadığı yönünde yöntemince beyanlarını almak ve gerçek çalışma olgusunu somut ve inandırıcı bilgilere dayalı şekilde ortaya koyduktan sonra sonucuna göre karar vermekten ibarettir.
+Mahkemece, bu maddi ve hukuki olgular gözönünde tutulmaksızın eksik inceleme ve araştırma ile yazılı şekilde hüküm kurulması usul ve yasaya aykırı olup bozma nedenidir.
+O halde, davalıların bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ: Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA, temyiz harcının istek halinde temyiz eden davalılardan Kütahya Su Ltd.Şti.'ne iadesine, 04/12/2014 gününde oybirliğiyle karar verildi.
