@@ -1,0 +1,8 @@
+8. Ceza Dairesi 2014/10688 E. , 2014/29658 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Karşılıksız yararlanma
+HÜKÜM : Beraat
+
+Gereği görüşülüp düşünüldü:
+Mahkemece kanıtlar değerlendirilip gerektirici nedenleri açıklanmak suretiyle verilen beraat kararı usul ve yasaya uygun bulunduğundan katılan vekilinin, sanığın suç kastı olduğuna yönelik yerinde görülmeyen temyiz itirazlarının reddiyle hükmün (ONANMASINA), 04.12.2014 gününde oybirliğiyle karar verildi.
