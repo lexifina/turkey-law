@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2014/19353 E. , 2014/14487 K.
+
+"İçtihat Metni"MAHKEMESİ :SULH HUKUK MAHKEMESİ
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+...- Çekişmeli ... parsel sayılı taşınmazın tespit dayanağı olan Temmuz 1929 tarih ve ... sıra ile Ocak 1945 tarih ve ... sıra numaralı tapu kayıtlarının ilk tesislerinden itibaren tüm tedavülleri ve varsa ifraz haritaları ile birlikte getirtilerek, bu kayıtların kadastro çalışmaları sırasında başka taşınmazlara revizyon görüp görmediği sorularak varsa revizyon gördüğü taşınmazların tutanak suretleri ile kadastro sonucu oluşan tapu kayıtlarının,
+...- Çekişmeli ... parsel sayılı taşınmazın tespit dayanağı olan Temmuz 1929 tarih ve ... sıra numaralı tapu kaydının ilk tesislerinden itibaren tüm tedavülleri ve varsa ifraz haritaları ile birlikte getirtilerek, bu kayıtların kadastro çalışmaları sırasında başka taşınmazlara revizyon görüp görmediği sorularak varsa revizyon gördüğü taşınmazların tutanak suretleri ile kadastro sonucu oluşan tapu kayıtlarının,
+...- Çekişmeli taşınmazlara komşu ... parsel sayılı taşınmazın kadastro tutanak örneği ile varsa kadastro tespitinin dayanağını oluşturan kayıtların kadastro sonucu oluşan tapu kayıtlarının getirtilerek dosya içine konulması, ondan soma temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 04.....2014 gününde oybirliği ile karar verildi.
