@@ -1,0 +1,10 @@
+4. Hukuk Dairesi 2014/1278 E. , 2014/16647 K.
+
+"İçtihat Metni"MAHKEMESİ : Asliye Hukuk Mahkemesi
+
+Davacı ... vekili ... tarafından, davalılar ... vd aleyhine 17/01/2013 gününde verilen dilekçe ile manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın reddine dair verilen 17/09/2013 günlü kararın Yargıtay’ca incelenmesi davacı vekili ile davalılar vekili Avukat ... tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+1-Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre davacının tüm, davalıların aşağıdaki bendin kapsamı dışında kalan temyiz itirazları reddedilmelidir.
+2-Davalıların diğer temyiz itirazına gelince;
+Dava, basın yoluyla kişilik haklarına saldırı nedeniyle manevi tazminat istemine ilişkindir. Mahkemece, istem reddedilmiş; karar, davacı ve davalılar tarafından temyiz edilmiştir.
+Hüküm tarihinde geçerli olan Avukatlık Asgari Ücret Tarifesi'nin 10/3. maddesinde; manevi tazminat davalarında, davanın reddi durumunda, karşı taraf vekili yararına Tarifenin ikinci kısmının ikinci bölümüne göre avukatlık ücretine hükmolunur. Mahkemece, bu düzenleme göz ardı edilerek davalılar yararına daha az miktarda avukatlık ücretine hükmedilmiş olması doğru görülmemiştir. Ne var ki; bu yanılgının giderilmesi yeniden yargılamayı gerektirmediğinden mahkeme kararının HUMK'un 438. maddesi uyarınca düzeltilerek onanması uygun görülmüştür.
+SONUÇ: Temyiz edilen kararın yukarıda (2) numaralı bentte açıklanan nedenle, hüküm fıkrasının 2. bendinde yer alan "...600,00 TL..." ifadesinin silinerek yerine "…1.320,00 TL..." ifadesinin yazılmasına, davacının tüm, davalıların diğer temyiz itirazlarının (1) numaralı bentte gösterilen nedenlerle reddi ile kararın düzeltilmiş bu biçimi ile ONANMASINA ve davalıdan peşin alınan harcın istek halinde geri verilmesine 04/12/2014 gününde oybirliğiyle karar verildi.
