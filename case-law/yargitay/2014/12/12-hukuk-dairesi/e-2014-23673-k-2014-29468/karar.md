@@ -1,0 +1,11 @@
+12. Hukuk Dairesi 2014/23673 E. , 2014/29468 K.
+
+"İçtihat Metni"MAHKEMESİ : Bursa 5. İcra Hukuk Mahkemesi
+TARİHİ : 17/06/2014
+NUMARASI : 2014/194-2014/461
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki alacaklı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+Alacaklının genel haciz yolu ile başlattığı takibe yönelik itirazın kaldırılması isteminin mahkemece dayanak belgenin İİK nun 68. maddesinde yazılı kayıtsız şartsız borç ikrarını içeren belgelerden olmadığı ve borcun kabul edilmediği gerekçeleri ile reddedildiği anlaşılmıştır.
+634 Sayılı Kanun'un 37/son maddesine göre; kesinleşen işletme projeleri ile kat malikleri kurulunun işletme giderleri ile ilgili kararları, İİK.nun 68. maddesinde yazılan belgelerden sayılır. Anılan madde hükmüne göre işletme giderleriyle ilgili kat malikleri kurulu kararının takip konusu yapılabilmesi için ilgilisine tebliğine de gerek bulunmamaktadır. Kat malikleri kurulu kararları, sulh hukuk mahkemesince iptal edilmediği sürece yukarıda açıklanan geçerliliğini ve etkinliğini korur. Anılan kararların geçerli olup olmadığı ise, yine genel mahkemece yapılacak yargılamada tartışılması gereken hususlar olup; dar yetkili icra mahkemesinde bu konuda inceleme yapılamaz.
+Alacaklı taraf dayanak olarak 27.01.2013 tarihli kat malikleri kurulu kararını ibraz etmiş olup, sözü edilen bu kurul kararı mahkemece iptal edilmediği sürece geçerliliğini koruyacağından mahkemece, alacaklının takibe konu ettiği alacağın mahiyeti ve hangi ayları kapsadığı hususları alacaklıya açıklattırılarak, kat malikleri kurul kararına göre alacaklının davalı borçludan talep edebileceği alacak miktarı belirlenip oluşacak sonuca göre bir karar verilmesi gerekirken, eksik inceleme ve yanılgılı değerlendirme ile istemin reddi yönünde hüküm tesisi isabetsizdir.
+SONUÇ : Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 04.12.2014 gününde oybirliğiyle karar verildi.
