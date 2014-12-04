@@ -1,0 +1,21 @@
+21. Hukuk Dairesi 2014/6708 E. , 2014/26191 K.
+
+"İçtihat Metni"MAHKEMESİ : Ankara 8. İş Mahkemesi
+TARİHİ : 21/01/2014
+NUMARASI : 2013/452-2014/24
+
+Davacı, 01/02/2013 tarihinden itibaren yaşlılık aylığı almaya hak kazandığının tespiti ile her bir aylık ödeme döneminden başlayacak faiziyle tahsiline karar verilmesini istemiştir.
+Mahkeme ilamında belirtildiği şekilde, isteğin kabulüne karar vermiştir.
+Hükmün davalı vekili tarafından temyiz edilmesi üzerine temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+
+K A R A R
+
+1-Dosyadaki yazılara, toplanan delillere, hükmün dayandığı gerektirici nedenlere göre davalı Kurum vekilinin aşağıdaki bendin kapsamı dışında kalan temyiz itirazlarının reddine,
+2-Dava, davacının Alman Rant Sigorta sistemine girdiği tarih olan 01/08/1979 tarihinin Türkiye hizmet başlangıcı olarak kabul edilerek tahsis tarihini takip eden ay başı olan 01/02/2013 tarihinden itibaren yaşlılık aylığının faiziyle birlikte ödenmesi gerektiğinin tespiti istemine ilişkindir.
+Mahkemece, davanın kabulü ile davacının tahsis talebinde bulunduğu 28.01.2013 tarihini takip eden ay başından itibaren yaşlılık aylığı almaya hak kazandığının tespitine ve yaşlılık aylıklarının her bir aylığı hak ettiği tarihten itibaren yasal faizi ile birlikte ödenmesi gerektiğinin tespitine karar verilmiştir.
+Dosyadaki kayıt ve belgelerden; davacının 01/08/1979 tarihinde Alman Rant sigorta sistemine giriş yaptığı ve bu tarihinin sigorta başlangıç tarihi olarak kabul edilmesinin doğru olduğu, davacının Türkiye'de 19/03/2012-02/04/2012 ve 10/11/2012-14/01/2013 tarihleri arasında 80 gün 5510 sayılı yasanın 4/1-a maddesi kapsamında çalışmasının bulunduğu, davacının 12/12/2012 tarihinde başvuru yaparak Almanya'da geçen çalışma sürelerinden 30/09/1978-30/03/1991 tarihleri arasındaki 3720 günlük süreyi 3201 sayılı yasa kapsamında borçlanarak bedelini Kuruma ödediği, davacının borçlanmasının 5510 sayılı yasanın 4/1-a maddesi kapsamında sigortalılık olarak kabul edildiği, davacının 28/01/2013 tarihinde tahsis talebinde bulunduğu, Kurum tarafından davacıya verilen cevapta yurtdışı borçlanmasına göre işe giriş tarihinin 19/11/2001 olarak tespit edildiğinin ve yaşlılık aylığı şartlarının oluşmadığının bildirildiği anlaşılmaktadır.
+Kısmi yaşlılık aylığı bağlanması için gerekli şartlar 506 sayılı Kanun'un geçici 81. maddesinin (C) fıkrasının (a) bendinde; 23.5.2002 tarihinde 15 yıllık sigortalılık süresini kadın ise 50, erkek ise 55 yaşını doldurmuş ve 3600 gün malûllük, yaşlılık ve ölüm sigortaları primi ödemiş bulunanlara istekleri halinde yaşlılık aylığı bağlanacağı şeklinde düzenlenmiş, (b) bendinde ise 23.5.2002 tarihinde (a) bendinde öngörülen şartları yerine getiremeyenlere bu şartları belirli tarih aralıklarında yerine getirdiklerinde yaşlılık aylığı bağlanmasına imkan sağlanmıştır.
+Somut olayda, davacı 15 yıl ve 3600 prim gün sayısı şartlarını 23/05/2002 tarihinden önce yerine getirmiş olup bu tarihte 50 yaşını tamamlamadığı için (b) bendindeki şartlara bakmak gerekecektir. Geçici 81. maddenin (C) fıkrasının (b) bendinin (bc) alt bendinde “23/05/2002 tarihinde (a) bendinde öngörülen şartları yerine getiremeyenlerden bu şartları; 24/05/2008 ile 23/05/2011 tarihleri arasında yerine getirenler kadın ise 56 yaşını doldurmuş olmaları şartı ile yaşlılık aylığından yararlanabilirler.” düzenlemesi yer almaktadır. Davacı 50 yaşını doldurmuş olma şartını 03/06/2008 tarihinde yerine getirdiğinden 506 sayılı Kanunun Geçici 81. maddesinin (C) fıkrasının (b) bendinin (bc) alt bendine göre davacının tahsis talep tarihinde 56 yaşını doldurmuş olması gerekmektedir. Ancak tahsis talep tarihi olan 28/01/2013 tarihinde davacının yaşının 54 yıl 7 ay 25 gün olduğu anlaşılmaktadır.
+Bu nedenle, 28/01/2013 tarihinde davacının 54 yaşında olmasına rağmen yaşlılık aylığına hak kazandığının tespitine karar verilmiş olması usul ve yasaya aykırı olup bozma sebebidir.
+O halde, davalı Kurumun bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ: Hükmün yukarıda açıklanan nedenlerle BOZULMASINA, 04/12/2014 gününde oybirliğiyle karar verildi.
