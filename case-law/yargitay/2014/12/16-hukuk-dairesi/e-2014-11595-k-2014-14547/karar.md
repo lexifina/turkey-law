@@ -1,0 +1,4 @@
+16. Hukuk Dairesi 2014/11595 E. , 2014/14547 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+Dava, tapu iptal ve tescil davası olarak açılmış ise de, yargılama aşamasında davacı vekili tapu iptal ve tescil talebinden vazgeçtiklerini ve çekişmeli taşınmaz üzerinde yapılması planlanan binanın yüksekliği hususunu içeren sulhname uyarınca karar verilmesini talep etmiş olup, mahkemece de davacı ve davalı arasındaki imzalanan sulhname uyarınca karar verilmiştir. Bu haliyle davanın komşuluk hukukundan kaynaklandığı anlaşılmakla; Yargıtay Büyük Genel Kurulu'nun ....01.2014 tarih 2014/... sayılı iş bölümü kararı uyarınca, hükme yöneltilen temyiz itirazlarının incelenmesi görevi Yargıtay .... Hukuk Dairesine ait bulunmaktadır. Bu nedenlerle dosyanın Yargıtay Yüksek .... Hukuk Dairesi Başkanlığına GÖNDERİLMESİNE, 04.....2014 gününde oybirliğiyle karar verildi.
