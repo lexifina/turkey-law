@@ -1,0 +1,6 @@
+10. Hukuk Dairesi 2014/737 E. , 2014/25786 K.
+
+"İçtihat Metni"Sosyal Güvenlik Kurumu Başkanlığı adına Av. ... ile 1-... 2-... aralarındaki dava hakkında Bakırköy 17. İş Mahkemesi'nden verilen 19.09.2013 günlü ve 2013/44-2013/58 sayılı hükmün, davalılardan ... tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+
+Mahkemece davalı ...'ya eksik temyiz harç ve giderlerini 7 günlük kesin süre içerisinde yatırması, aksi halde temyizden vazgeçmiş sayılacağına ilişkin muhtıra 12.12.2013 tarihinde usulüne uygun olarak tebliğ edilmiştir. Davalı 27.12.2013 tarihinde mahkemeye gönderdiği dilekçesinde; gerekli masrafı yatıramayacağını, geliri olmadığını belirtmiştir. Verilen süre içerisinde harç ve giderler tamamlanmadığı takdirde mahkeme kararının temyiz edilmemiş sayılmasına karar verilir. Bu kararın da temyiz edilmesi halinde Hukuk Usulü Muhakemeleri Kanununun 432. maddenin son fıkrası uygulanır. Temyiz giderlerinin davalı taralından yatırılmadığı anlaşıldığından kararın temyiz edilmemiş sayılmasına karar vermek gerekmiştir.
+SONUÇ: Yukarıda gösterilen sebeplerle Hukuk Usulü Muhakemeleri Kanununun 434/3.ve aynı Yasanın 432/son maddesi gereğince kararın temyiz edilmemiş sayılmasına 05.12.2014 gününde oybirliğiyle karar verildi.
