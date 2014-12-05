@@ -1,0 +1,13 @@
+10. Hukuk Dairesi 2014/1872 E. , 2014/25775 K.
+
+"İçtihat Metni"
+Sosyal Güvenlik Kurumu adına Av. ... ile 1-... adına Av. ... 2-... aralarındaki dava hakkında Gebze 3. İş Mahkemesi'nden verilen 31.10.2013 günlü ve 2013/276-2013/531 sayılı hükmün temyizen incelenmesi davalılardan Ak Sigorta A.Ş. vekili tarafından istenilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+
+Bazı maddeleri dışında 19.01.2011 tarihinde yürürlüğe giren 6099 Sayılı Kanunun 3. maddesi ile değişik 7201 Sayılı Tebligat Kanunu’nun 10/2. maddesine göre “Bilinen en son adresin tebligata elverişli olmadığının anlaşılması veya tebligat yapılamaması hâlinde, muhatabın adres kayıt sisteminde bulunan yerleşim yeri adresi, bilinen en son adresi olarak kabul edilir ve tebligat buraya yapılır.”; Yine, 6099 sayılı Kanunun 5. maddesi ile 7201 sayılı Kanunun 21. maddesine eklenen ikinci fıkrasına göre, “Gösterilen adres muhatabın adres kayıt sistemindeki adresi olup, muhatap o adreste hiç oturmamış veya o adresten sürekli olarak ayrılmış olsa dahi, tebliğ memuru tebliğ olunacak evrakı, o yerin muhtar veya ihtiyar heyeti azasından birine veyahut zabıta amir veya memurlarına imza karşılığında teslim eder ve tesellüm edenin adresini ihtiva eden ihbarnameyi gösterilen adresteki binanın kapısına yapıştırır. İhbarnamenin kapıya yapıştırıldığı tarih, tebliğ tarihi sayılır.”; Yine, 6099 sayılı Kanunun 9. maddesi ile değişik 7201 sayılı Kanunun 35. maddesinin ikinci fıkrasına göre, “Adresini değiştiren kimse yenisini bildirmediği ve adres kayıt sisteminde yerleşim yeri adresi de tespit edilemediği takdirde, tebliğ olunacak evrakın bir nüshası eski adrese ait binanın kapısına asılır ve asılma tarihi tebliğ tarihi sayılır.” düzenlemelerine yer verilmiştir.
+
+Tüm bu düzenlemeler gözetildiğinde, artık, adres kayıt sisteminde yazılı adresi bulunanlara, 7201 sayılı Kanunun 35. maddesine göre tebligat yapılamayacak olup; bilinen en son adresin tebligata elverişli olmadığının anlaşılması veya tebligat yapılamaması hâlinde, adres kayıt sisteminde yazılı adresine, 21. maddenin ikinci fıkrasına göre tebliğ yapılması gerekecektir.
+
+Somut olaya ilişkin olarak, gıyabi hükmün davalı ...'ya Kanunun 35. maddesine göre tebliği usulsüz olup; anılan şahsa gıyabi hükmün
+./..
+-2-
+yapılacak araştırma ile adres kayıt sisteminde yazılı adresine usulünce tebliğ edilerek; temyiz süresi geçtikten ve gerektiğinde Hukuk Muhakemeleri Kanununun geçici 3.maddesi gereği, Hukuk Usulü Muhakemeleri Kanununun 432. maddesindeki prosedür işletildikten sonra; gönderilmek üzere, dosyanın mahalline GERİ ÇEVRİLMESİNE, temyiz itirazlarının bu noksanlıklar giderilip dosya geldikten sonra incelenmesine, 05.12.2014 gününde oybirliğiyle karar verildi.
