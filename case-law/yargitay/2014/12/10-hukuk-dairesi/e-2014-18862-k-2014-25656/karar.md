@@ -1,0 +1,15 @@
+10. Hukuk Dairesi 2014/18862 E. , 2014/25656 K.
+
+"İçtihat Metni"Mahkemesi :Kocaeli 1. İş Mahkemesi
+Tarihi :26.06.2014
+No :2013/352-2014/423
+
+Dava, sigortalılık başlangıç tarihinin 28/11/1989 tarihi olarak tespiti istemine ilişkindir.
+Mahkemece, ilamında belirtildiği üzere davanın kabulüne karar verilmiştir.
+Hükmün, davalı Kurum vekili tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+01.10.2008 tarihinde yürürlüğe giren 5510 sayılı Kanunun geçici 7/1. maddesi hükmünde “Bu Kanunun yürürlük tarihine kadar 17/7/1964 tarihli ve 506 sayılı, 2/9/1971 tarihli ve 1479 sayılı, 17/10/1983 tarihli ve 2925 sayılı, bu Kanunla mülga 17/10/1983 tarihli ve 2926 sayılı, 8/6/1949 tarihli ve 5434 sayılı kanunlar ile 17/7/1964 tarihli ve 506 sayılı Kanunun geçici 20 nci maddesine göre sandıklara tâbi sigortalılık başlangıçları ile hizmet süreleri, fiilî hizmet süresi zammı, itibarî hizmet süreleri, borçlandırılan ve ihya edilen süreler ve sigortalılık süreleri tabi oldukları Kanun hükümlerine göre değerlendirilirler” düzenlemesinin yer alması ve genel olarak Kanunların geriye yürümemesi (geçmişe etkili olmaması) kuralı karşısında davanın yasal dayanağının 506 sayılı Kanun, giderek 79. ve 108.maddeler olduğu kabul edilmelidir.
+Bu yönde Kuruma bildirilmeyen çalışma süresinin ve sigorta başlangıç tarihinin tespitine karar verilebilmesi için davanın çalışılan yılın sonundan başlayarak 5 yıllık hak düşürücü süre içinde açılması gerekir. Yönetmelikle tespit edilen belgeler kapsamında işe giriş bildirgesinin verilmesi durumunda, bildirgede öngörülen işe başlama tarihinden sonrası için hak düşürücü süreden bahsedilemez. Ne var ki, işe giriş bildirgesinin de yine yasada öngörülen hak düşürücü süre dahilinde Kuruma verilmesi gerekir. Zira hak düşürücü sürenin geçirilmesi hakkın özünü ortadan kaldırdığından,bu sürenin geçirilmesinden sonra işe giriş bildirgesinin Kuruma verilmesi ya da primlerin ödenmesinin hak düşürücü süreyi yeniden canlandırması mümkün değildir.
+Somut olayda, davacının sigortalılığına dair ilk bildirimi, Kuruma hak düşürücü süre içinde intikal eden 01/06/1997 tarihli işe giriş bildirgesi ile yapılmış, ancak davaya konu 28/11/1989 tarihine dair çalışmanın kayden saptanamadığı, zira bu tarihli bir işe giriş bildirgesinin veya bu tarihi kapsayan bir bilginin bulunmadığı anlaşılmaktadır. Kaldı ki, davacının hizmet cetveline göre, davalı iş yerinde çalışmasının 01/06/1997 tarihinde başlayıp 25/02/2007 tarihinde sona erdiği, dava açılış tarihine göre yukarıda sözü edilen hak düşürücü sürenin geçtiği de açıktır.
+Mahkemece, açıklanan maddi ve hukuki esaslar gözetilmeksizin, davanın reddi yerine yazılı şekilde hüküm tesisi, usul ve yasaya aykırı olup, bozma nedenidir.
+O halde, davalı Kurum vekilinin bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ:Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA, 05/12/2014 gününde oybirliğiyle karar verildi.
