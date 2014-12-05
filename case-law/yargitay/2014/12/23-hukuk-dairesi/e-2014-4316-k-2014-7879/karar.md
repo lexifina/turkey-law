@@ -1,0 +1,14 @@
+23. Hukuk Dairesi 2014/4316 E. , 2014/7879 K.
+
+"İçtihat Metni"MAHKEMESİ : İstanbul Anadolu 8. Asliye Hukuk Mahkemesi
+TARİHİ : 18/06/2013
+NUMARASI : 2011/170-2013/242
+
+Taraflar arasında görülen alacak davası sonucunda verilen hükmün bozulmasına ilişkin Dairemizin 05.02.2014 gün ve 2013/8101 Esas, 2014/763 Karar sayılı ilamının karar düzeltme yoluyla incelenmesi davalı vekili tarafından istenilmekle, dosya incelendi, gereği görüşüldü:
+- KARAR -
+Davacı vekili, taraflar arasındaki arsa payı karşılığı inşaat sözleşmesi gereğince inşaatın 30.12.2009 tarihinde iskanı alınmış şekilde tesliminin kararlaştırıldığını ancak davalı yüklenicinin iskan iznini almadığını ileri sürerek, sözleşmenin 6/2. maddesinde öngörülen 100.000 USD cezai şart karşılığında ıslah yapılarak toplam 155.400.00 TL'nin temerrüt tarihi olan 30.12.2009 tarihinden itibariyle işleyecek avans faizi ile birlikte davalıdan tahsilini talep ve dava etmiştir.
+Davalı vekili, müvekkilinin inşaatı süresinden önce tamamlayıp tam ve eksiksiz olarak teslim ettiğini, iskan izninin gecikmesinin müvekkilinden kaynaklanmadığını, Ataşehir Belediyesinden kaynaklandığını, ayrıca davacıların teslim sırasında cezai şart haklarını mahfuz tutmaksızın ihtirazı kayıt beyan etmeden inşaatı teslim almaları sebebiyle ifaya ekli cezai şartın istenemeyeceğini savunarak, davanın reddini istemiştir.
+Mahkemece, iddia, savunma . bilirkişi raporu ve dosya kapsamına göre, davacılara ait bağımsız bölümlerin sözleşmede belirlenen teslim tarihi olan 30.12.2009 tarihinden önce davacılara fiilen teslim edildiği ancak sözleşmenin (6.1) maddesi uyarınca teslim olgusunun iskan ruhsatı alınma koşuluna bağlı tutulduğundan ve delil sözleşmesi niteliğindeki bu hüküm gereğince de teslimin başka bir delille kanıtlanması mümkün olmadığından, davacıların sözleşmenin (6.2) maddesinde öngörülen ifaya ekli cezai şarta hak kazandıkları, sözleşmenin (6.3) maddesindeki (işin gecikmeli olarak teslimi halinde cezai şart talebi için ayrıca ihtirazi kayda gerek bulunmadığı) şeklindeki düzenleme nedeniyle teslim sırasında davacıların ihtirazi kayıt ileri sürmeleri zorunluluğu bulunmadığı gerekçesiyle davanın kabulüne dair verilen kararın davalı vekili tarafından temyiz edilmesi üzerine Dairemizin 05.02.2014 gün, 2013/8101 esas ve 2014/763 Karar sayılı ilamı ile bozulmuştur.
+Bu kez davalı vekili karar düzeltme talebinde bulunmuştur.
+Yargıtay ilamında belirtilen gerektirici sebeplere göre, HUMK'nun 440.maddesinde sayılan hallerden hiçbirisine uymayan karar düzeltme isteminin reddi gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, davalı vekilinin karar düzeltme isteminin REDDİNE, alınması gereken harç peşin olarak yatırıldığından yeniden harç alınmasına yer olmadığına, takdiren 226,00 TL para cezasının karar düzeltme isteyenden alınarak Hazine'ye gelir kaydedilmesine, 05.12.2014 tarihinde oybirliğiyle karar verildi.
