@@ -1,0 +1,4 @@
+16. Hukuk Dairesi 2014/10439 E. , 2014/14720 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+Dava, her ne kadar kadastro öncesi nedene dayanılarak açılmış ise de, mahkemece davacılar ile davalının 04.07.2013 tarihli duruşmadaki açıklamaları karşısında satın alma iddiasına kadastrodan sonraki tarihe ilişkin bulunduğu kabul edilerek davanın reddine karar verilmiştir. Mahkemenin nitelemesine göre dava, kadastro sonrası harici satın alma iddiasına dayalı olmakla temyiz inceleme görevi Yargıtay .... Hukuk Dairesine ait bulunmaktadır. Ancak, .... Hukuk Dairesi'nin de ....05.2014 tarih, 2014/10994-10229 sayılı kararı ile dosya Dairemize gönderildiğinden görevli Dairenin belirlenmesi için dosyanın Yargıtay Hukuk Daireleri Başkanlar Kuruluna GÖNDERİLMESİNE, 08.....2014 gününde oybirliğiyle karar verildi.
