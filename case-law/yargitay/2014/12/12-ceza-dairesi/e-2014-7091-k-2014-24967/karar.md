@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2014/7091 E. , 2014/24967 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Dava : Koruma tedbirleri nedeniyle tazminat
+Hüküm : 2.541 TL maddi, 5.000 TL manevi tazminatın davalıdan alınarak davacıya verilmesi
+
+Davacının tazminat talebinin kısmen kabulüne ilişkin hüküm, davalı vekili ve davacı vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Tazminat davasının dayanağını oluşturan Tarsus Ağır Ceza Mahkemesinin 2007/329 Esas – 2008/337 Karar sayılı ceza dava dosyasının incelenmesinde; sanığın (davacının) kasten öldürmeye teşebbüs suçundan tutuklu kaldığı ve yargılama sonunda 21.10.2008 tarihinde beraatine hükmedildiği, kararın 08.05.2013 tarihinde kesinleştiği, tazminat davasının 29.08.2013 tarihinde, CMK’nın 142/1. maddesinde öngörülen süre içinde yetkili ve görevli mahkemeye açıldığı, kanunda öngörülen yasal şartların oluştuğu anlaşılmakla;
+Yapılan incelemeye, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, davacı vekilinin tüm; davalı vekilinin sair temyiz itirazlarının reddine, ancak;
+29/05/1957 tarih ve 4-16 sayılı Yargıtay İçtihadı Birleştirme Kararında belirtildiği üzere, ait olduğu davada hüküm altına alınması gereken vekalet ücreti, yargılama giderleri kapsamında olup bu hak asıl davadan bağımsız olarak dava konusu yapılamayacağı ve ceza davasında ödenmeyen vekalet ücretinin, maddi tazminat kapsamına dahil edilemeyeceği gözetilmeden, davacı lehine beraat kararının verildiği tarihte geçerli Avukatlık Asgari Ücret tarifesine göre belirlenen 1.000 TL vekalet ücretinin de maddi tazminat hesabına dahil edilmesi suretiyle maddi tazminatın fazla tayini,
+Kanuna aykırı olup, hükmün bu nedenle 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA; ancak, yeniden yargılamayı gerektirmeyen bu hususta aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden; maddi tazminat miktarının 1.541 TL'ye, toplam tazminat miktarının ise 6.541 TL'ye indirilmesi suretiyle, sair yönleri usul ve kanuna uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 08.12.2014 tarihinde oy birliğiyle karar verildi.
