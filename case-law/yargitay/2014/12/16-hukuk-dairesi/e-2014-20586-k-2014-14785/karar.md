@@ -1,0 +1,5 @@
+16. Hukuk Dairesi 2014/20586 E. , 2014/14785 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Çekişmeli taşınmazın komşuları olan 2126 ada ..., ..., ..., ... ve ..., 2127 ada ..., ..., ..., ..., ..., ... ve ..., 2129 ada ... ve ..., 2130 ada ... ve ..., 2125 ada ..., ... ve ..., 2123 ada ..., ... ve ..., 2131 ada ... ve ..., 2128 ada ... parsel sayılı taşınmazların kadastro tutanaklarının tasdikli suretleri ile dayanağını oluşturan kayıt ve belgelerin tesisinden itibaren tüm tedavüllerinin, kadastro tespitleri kesinleşmiş ise kadastro sonucu oluşan tapu kayıtlarının, davalı iseler bu hususta düzenlenecek dosya inceleme tutanaklarının hükmen kesinleşenlere ait mahkeme kararları ile Yargıtay ilamlarının onaylı örneklerinin getirtilerek dosyaya konulması, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 08.....2014 gününde oybirliğiyle karar verildi.
