@@ -1,0 +1,7 @@
+(Kapatılan) 18. Hukuk Dairesi 2014/16469 E. , 2014/17689 K.
+
+"İçtihat Metni"Davacı ... ile davalı ... aralarındaki kamulaştırmasız el atma nedenine dayalı olarak taşınmaz bedelinin tahsili davasına dair Adana 8. Asliye Hukuk Mahkemesinden verilen 26.12.2012 günlü ve 2012/105-2012/346 sayılı hükmün bozulması hakkında Dairece verilen 03.06.2013 günlü ve 2013/7009-2013/9492 sayılı ilama karşı davacı vekili tarafından karar düzeltme isteminde bulunulmuştur.
+
+Y A R G I T A Y K A R A R I
+
+Dairenin geri çevirme kararı sonrası belediye başkanlığından getirtilen cevap yazısında; somut emsal olarak incelenen 5087 ada 1 parsel sayılı taşınmazın 2012 yılındaki emlak vergisine esas m² değerinin 171,76 TL, dava konusu taşınmazın ise 120,23 TL olarak bildirildiği, hükme esas alınan raporda bu değerin dava konusu taşınmaz için farklı cephelerde 343,52 TL ve 194,66 TL, emsal yönünden 171,76 TL olarak alınıp değerlendirildiği gözetildiğinde, geri çevirme sonrası dava konusu taşınmazın 2012 yılındaki emlak vergisine esas m² değeri konusunda tereddüt oluştuğundan bu husus belirtilmek suretiyle dava konusu taşınmazın değerlendirme yılı olan 2012 yılı itibariyle emlak vergisine esas m² değerinin (belediyenin cadde ve sokak itibariyle belirlediği m² değeri) belediye başkanlığından yeniden sorularak alınacak cevap yazılarının dosyaya konulmasından sonra inceleme yapılmak üzere iadesi için dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 08.12.2014 gününde oybirliğiyle karar verildi.
