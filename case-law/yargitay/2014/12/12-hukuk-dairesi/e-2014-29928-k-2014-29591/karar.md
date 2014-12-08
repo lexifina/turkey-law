@@ -1,0 +1,12 @@
+12. Hukuk Dairesi 2014/29928 E. , 2014/29591 K.
+
+"İçtihat Metni"MAHKEMESİ : Mut İcra Hukuk Mahkemesi
+TARİHİ : 03/06/2014
+NUMARASI : 2013/56-2014/21
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki şikayetçi tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+HMK'nun 20. maddesinde; görevsizlik veya yetkisizlik kararı verilmesi halinde, bu karar verildiği anda kesin ise bu tarihten, süresi içinde kanun yoluna başvurulmayarak kesinleşmiş ise kararın kesinleştiği tarihten; kanun yoluna başvurulmuşsa bu başvurunun reddi kararının tebliğ tarihinden itibaren iki hafta içinde taraflardan birinin kararı veren mahkemeye başvurarak, dava dosyasının görevli ya da yetkili mahkemeye gönderilmesini talep etmesi gerektiği, aksi takdirde, bu mahkemece davanın açılmamış sayılmasına karar verileceği hükme bağlanmıştır.
+İİK'nun 134/4. maddesine göre, ihalenin feshine ilişkin şikayet, görevsiz veya yetkisiz icra mahkemesine yapılırsa, mahkemece evrak üzerinde inceleme ile başvuru tarihinden itibaren en geç on gün içinde görevsizlik veya yetkisizlik kararı verilir. Bu kararlar kesindir.
+Somut olayda; Mersin 3. İcra Hukuk Mahkemesi'nce ihalenin feshi istemine dair şikayet hakkında 13.12.2012 tarihinde, yetkili mahkemenin Mut İcra Hukuk Mahkemesi olduğundan bahisle yetkisizlik kararı verildiği, İİK’nun 134/4. maddesi hükmüne göre verildiği anda kesin olan bu karara ilişkin olarak yetkili mahkemeye gönderme talebinde bulunma süresinin kararın verildiği 13.12.2012 tarihinden itibaren başlayacağı, şikayetçi vekilinin, yetkisizlik kararı tarihinden itibaren yasada öngörülen iki haftalık yasal süre dolduktan sonra 29.11.2013 tarihinde gönderme talebinde bulunduğu görülmüştür.
+O halde, mahkemece; kamu düzeni ile ilgili olan HMK'nun 20. maddesi uyarınca re’sen davanın açılmamış sayılmasına karar verilmesi gerekirken, yazılı şekilde işin esasının incelenerek istemin reddi yönünde hüküm tesisi isabetsizdir.
+SONUÇ : Mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca re'sen (BOZULMASINA), bozma nedenine göre temyiz itirazlarının incelenmesine yer olmadığına, peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 08.12.2014 gününde oybirliğiyle karar verildi.
