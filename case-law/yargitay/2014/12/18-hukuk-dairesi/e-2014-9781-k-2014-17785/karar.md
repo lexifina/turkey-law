@@ -1,0 +1,12 @@
+(Kapatılan) 18. Hukuk Dairesi 2014/9781 E. , 2014/17785 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+.
+Dava dilekçesinde, bodrum katın ortak yer olduğunun tesbiti ile karşı davada müdahalenin men'i ve tahliye istenilmiştir. Mahkemece asıl davanın kabulüne, karşı davanın ise reddine karar verilmiş, hüküm davalı vekili tarafından temyiz edilmiştir.
+Y A R G I T A Y K A R A R I
+1-Tarafların beyanına başvurulmak suretiyle dava konusu sitenin birden fazla parsel üzerinde kurulu olup olmadığı, kurulu ise diğer parsellerin ada ve parsel numaraları tarafların açıklamalarına başvurulmak suretiyle düzenlenecek tutanakla tespit edilerek sitenin üzerinde kurulduğu parsel ya da parsellerde kat mülkiyeti veya kat irtifakı kurulup kurulmadığı, birden fazla parselde kurulu ise 5711 sayılı Yasa ile değişik 634 sayılı Kat Mülkiyeti Yasası hükümlerine göre toplu yapı yönetimine geçilip geçilmediği, geçilmiş ise tarihi, 5711 sayılı Yasa ile değişik Kat Mülkiyeti Yasası'nın 66 ve 67. maddeleri gereğince toplu yapıyı oluşturan imar parselleri ve ortak yerlerin tapuda birbirleriyle bağlantıları sağlanmak suretiyle irtibatlandırılıp irtibatlandırılmadığı sorularak, ilk tesisten itibaren tüm tedavülleriyle birlikte tapu kayıtlarının ve toplu yapı yönetim planı örneğinin, toplu yapı kurulmamış ise ilgili ada ve parsellere ait yönetim planı örneklerinin ilgili tapu müdürlüğünden,
+2-Davaya konu taşınmazda kat mülkiyeti kurulmasına esas mimari proje ve bu projede sonradan değişiklik yapılmış ise buna ilişkin tadilat projeleri -onay tarihlerini gösterir şekilde- ile tadilat projelerinin onay tarihindeki tüm kat maliklerinin ya da kat irtifakı sahiplerinin rızasına ilişkin belge ve bilgilerin belediye başkanlığı ve tapu müdürlüğünden,
+3-Varsa tadilat projelerinin onay tarihindeki tüm bağımsız bölüm ve tapu maliklerini gösteren tapu kayıtlarının tapu müdürlüğünden,
+4-Dava açmak üzere avukata vekalet veren yöneticinin dava tarihi itibariyle dava konusu anataşınmazda kat maliki olup olmadığının ilgili tapu müdürlüğünden,
+5-Davacı site yönetimi adına dava açan yöneticiye bu davayı açması için kat malikleri kurulunca verilmiş yetki kararının olup olmadığının sorulması ile varsa bu kararın bulunduğu kat malikleri kurulu karar defterinin veya kararın onaylı örneğinin ilgili yönetimden,
+Getirtilerek dosyaya konulmasından sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 08.12.2014 gününde oybirliğiyle karar verildi.
