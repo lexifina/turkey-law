@@ -1,0 +1,10 @@
+11. Ceza Dairesi 2014/19514 E. , 2014/21092 K.
+
+"İçtihat Metni"Tebliğname No : 2 - 2013/60892
+MAHKEMESİ : Mazıdağı Asliye Ceza Mahkemesi
+TARİHİ : 15/07/2010
+NUMARASI : 2010/23 (E) ve 2010/151 (K)
+SUÇ : Mühür bozma
+
+TCK'nun 203. maddesi, esasta bir şeyin saklanmasını veya varlığının olduğu gibi muhafazasını sağlamak üzere, kanunun veya yetkili makamların emrine uyularak konulmuş mührün kaldırılmasını cezalandırmaktadır. Burada mühürleme işleminin amacı Devlet yönetiminin bir şeyi koruma altına alma ve başkalarının tasarrufunu önleme iradesinin konulan mühürle açıklanması olup, bu iradeyi etkisiz duruma getirerek onu ihlal eden herhangi bir eylem gerçekleştiği takdirde suç işlenmiş olacaktır. Bu nedenle, yasaya uygun biçimde konulan bir mührün varlığı, mühür bozma suçunun ön koşuludur. Elektrik sayaçlarında bulunan ve bakanlık mührü olarak adlandırılan mühürlerin sayaçlar imal edilirken yapılması ve bu mühürlerin sayaçlara takılması işlemiyle elektrik dağıtım şirketlerinin bir ilgisinin bulunmaması, 09.10.2009 tarihli kaçak/usulsüz elektrik tespit tutanağında, tutanağın 09.10.2009 tarih ve 18188 sayılı sayaç raporuna göre düzenlendiğinin belirtilmesi, 09.10.2009 tarihli, sayacın kontrolü konulu, 18188 sayılı belgede, bakanlık mühürlerinin bozuk olduğu, sayacın numaratörü ile oynama görüldüğü hususunun belirtilmesi karşısında, suç tarihinden önce elektrik dağıtım şirketi tarafından sanığın kaçak elektrik kullanımının engellenmesine yönelik bir mühürleme işlemi yapılıp yapılmadığı kurumdan sorularak, yapılmış ise buna ilişkin tutanağın dosya içine konulması ve savunması da değerlendirilerek sonucuna göre sanığın hukuki durumunun takdir ve tayini gerekirken eksik araştırma ile yetinilerek yazılı şekilde hüküm kurulması,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nun 321. maddesi uyarınca BOZULMASINA, 08.12.2014 gününde oybirliğiyle karar verildi.
