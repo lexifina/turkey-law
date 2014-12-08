@@ -1,0 +1,9 @@
+7. Ceza Dairesi 2013/14298 E. , 2014/21038 K.
+
+"İçtihat Metni"MAHKEMESİ :Fikri ve Sınaî Haklar Ceza Mahkemesi
+SUÇ : 5846 sayılı Yasaya aykırılık
+HÜKÜM : Hükümlülük, müsadere
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+5275 sayılı Kanunun "Mükerrirlere Özgü İnfaz Rejimi ve Denetimli Serbestlik Tedbiri" başlıklı 108.maddesinin 2.fıkrasında "tekerrür nedeniyle koşullu salıverme süresine eklenecek miktar, tekerrüre esas alınan cezanın en ağırından fazla olamaz" hükmüne yer verilmiş olup, bu hüküm nedeniyle sanığın birden fazla tekerrüre esas alınabilecek sabıkasının bulunması halinde bunlardan en ağırının esas alınması gerektiği, bu bağlamda sanığın adli sicil kaydında yer alan ...1.Asliye Ceza Mahkemesinin 02.03.2007 karar tarihli 2003/506-294 sayılı ilamın tekerrüre esas alınması gerektiğinin gözetilmemesi,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görüldüğünden ve bu husus yeniden yargılamayı gerektirmediğinden 5320 sayılı Yasanın 8/1.maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 322.maddesi uyarınca, sanığın adli sicil kaydına esas ...1.Asliye Ceza Mahkemesinin 02.03.2007 karar tarihli 2003/506-294 sayılı ilamının tekerrüre esas alınmasına, ancak karşı temyiz bulunmaması nedeniyle 1412 Sayılı CMUK.nun 326/son maddesi uyarınca sanığın kazanılmış hakkı korunarak, 5275 Sayılı Kanunun 108/2. maddesi gereğince mükerrir olan sanık hakkında koşullu salıverme süresine eklenecek miktarın, " ... 3 nolu Fikrî ve Sınai Haklar Ceza Mahkemesi’nin 04/06/2007 tarih ve 2004/614 esas, 2007/546 karar sayılı” ilamı esas alınarak belirlenmesine ve diğer kısımların aynen bırakılmasına karar verilmek suretiyle hükmün DÜZELTİLEREK ONANMASINA, 08.12.2014 günü oybirliğiyle karar verildi.
