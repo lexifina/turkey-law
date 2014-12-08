@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2014/11757 E. , 2014/14751 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ : TAPU İPTALİ VE TESCİL
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sonucu ... Köyü çalışma alanında bulunan 130 ada ... parsel sayılı ....144,63 metrekare yüzölçümündeki taşınmaz, satın alma ve kazandırıcı zamanaşımı zilyetliği nedeniyle davalı ... adına tespit ve tescil edilmiştir. Davacı ..., yol olarak kullanılan taşınmaz bölümünün davalıya ait taşınmaz içerisinde tespit gördüğü iddiasına dayanarak bu bölümün tapu kaydının iptali ile yol olarak terkini istemiyle dava açmıştır. Mahkemece yapılan yargılama sonunda davanın reddine karar verilmiş; hüküm, süresi içerisinde davacı ... tarafından temyiz edilmiş, ancak daha sonra temyizden feragat ettiğine ilişkin dilekçe sunması üzerinde mahkemece feragat nedeniyle temyiz talebinin reddine dair ek karar verilmiş, davacı ... tarafından ek karar temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı bakiye temyiz karar harcının temyiz eden davacıdan alınmasına, 08.....2014 gününde oybirliği ile karar verildi.
