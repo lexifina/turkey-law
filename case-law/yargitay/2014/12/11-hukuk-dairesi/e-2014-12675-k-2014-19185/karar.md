@@ -1,0 +1,11 @@
+11. Hukuk Dairesi 2014/12675 E. , 2014/19185 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen davada .... Asliye Hukuk Mahkemesi’nce verilen 08/05/2014 tarih ve 2013/354-2014/248 sayılı kararın Yargıtayca incelenmesi davalı vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, davalı şirketin 29. ve 30. sınıf malları içeren 2000/1481 sayılı ' ...'' ibareli markasının bisküvi ürünleri dışında ciddi bir şekilde kullanılmadığını ileri sürerek, 556 sayılı KHK’nın 14. ve 42/1-c maddeleri uyarınca hükümsüzlüğünü talep ve dava etmiştir.
+Davalı vekili, davanın reddini istemiştir.
+Mahkemece, iddia, savunma ve tüm dosya kapsamına göre, davalı tarafın 2005 ile 2007 yılları arasında '' ...''markasını bisküvi emtiasında kullandığı, ancak bunun dışında kalan emtialar açısından davalı şirketin '' ...'' markasını kullandığı yönünde başka delil bulunmadığı gerekçesiyle, davanın kabulüne, 2000 01481 tescil nolu '' ...'' markasının bisküvi emtiası dışında kalan diğer mal ve hizmetler yönünden 556 sayılı KHK'nın 14 ve 42/1/c maddeleri gereğince kullanmama nedeniyle hükümsüzlüğüne, hükmün ilanına karar verilmiştir.
+Kararı, davalı vekili temyiz etmiştir.
+Dava dosyası içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına ve Anayasa Mahkemesi'nin 09.04.2014 tarih 147/75 sayılı kararı ile 556 sayılı KHK'nın 42/1-c bendinin iptaline karar verildiğinden mahkemenin hükümsüzlüğe ilişkin kararının aynı KHK'nın 14. maddesi uyarınca uyuşmazlık konusu markanın iptali ve sicilden terkinine şekilde anlaşılacak olmasına göre, davalı vekilinin tüm temyiz itirazları yerinde değildir.
+SONUÇ: Yukarıda açıklanan nedenlerle, davalı vekilinin temyiz itirazlarının reddiyle hükmün ONANMASINA, temyiz harcı peşin alındığından başkaca harç alınmasına mahal olmadığına, 08.12.2014 tarihinde oybirliğiyle karar verildi.
