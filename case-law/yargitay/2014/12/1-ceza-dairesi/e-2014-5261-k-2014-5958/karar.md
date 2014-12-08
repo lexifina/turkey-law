@@ -1,0 +1,11 @@
+1. Ceza Dairesi 2014/5261 E. , 2014/5958 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Kasten yaralama
+HÜKÜM : Kasten yaralama suçundan:5237 sayılı TCK'nun 86/1, 86/3.e, 87/1.d-son, 29, 62/1, 53, 54, 63.maddeleri uyarınca; 2 yıl 1 ay hapis cezası ile cezalandırılmasına.
+
+TÜRK MİLLETİ ADINA
+
+1) Sanığın, mağdurun karın bölgesine bıçakla bir kez vurarak, karaciğer yaralanması nedeniyle yaşamsal tehlike geçirecek şekilde mağduru yaraladığı olayda, 5237 sayılı TCK.nun 86/1.maddesi uyarınca belirlenen temel cezanın 61.madde hükmü gözetilerek alt sınırdan uzaklaşılarak tayini gerektiğinin düşünülmemesi, aleyhe temyiz bulunmadığından bozma nedeni yapılmamıştır.
+2) Toplanan deliller karar yerinde incelenip, sanık ...'un, mağdur...'yi kasten yaralama suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suç niteliği tayin, tahrike ve takdire ilişen cezayı azaltıcı sebeplerin derecesi ve niteliği takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre bozmaya uyularak verilen hükümde eleştiri ve düzeltme nedenleri dışında isabetsizlik görülmemiş olduğundan, sanık müdafiinin meşru savunmaya yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle, Türkiye Cumhuriyeti Anayasası’nın 90. maddesi delaleti ile ülkemizin de taraf olduğu Avrupa İnsan Hakları Sözleşmesi'nin 6/3-c maddesi uyarınca, ayrıca Avrupa İnsan Hakları Mahkemesinin, Sözleşmenin anılan maddesinde yer alan ücretsiz müdafii yardımından yararlanma koşullarından "Adaletin selametinin gerektirmesi" kıstası ile ilgili yerleşmiş içtihatları da dikkate alınarak; sanığın, CMK’nun 150/2 maddesi uyarınca kendisine atanan müdafii yardımından ücretsiz olarak faydalanma hakkı bulunduğu halde, müdafii ücretinin yargılama giderleri arasında gösterilmesi hukuka aykırı ise de bu husus yeniden yargılama yapılmasını gerektirmediğinden, CMUK'nun 322. maddesindeki yetkiye dayanılarak;
+Hüküm fıkrasının mahsus bölümünde yer alan, sanık Yusuf için soruşturma sırasında 260 TL tayin edilen müdafii ücretinin yargılama giderlerinden çıkartılmasına, sonuç olarak "358,10 TL" olarak belirlenen yargılama giderlerinin "98,10 TL" olarak değiştirilmesine karar verilmek suretiyle DÜZELTİLEN hükmün, tebliğnamedeki düşünce gibi (ONANMASINA), 08/12/2014 gününde oybirliği ile karar verildi.
