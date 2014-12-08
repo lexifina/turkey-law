@@ -1,0 +1,11 @@
+15. Ceza Dairesi 2013/4616 E. , 2014/20631 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hizmet nedeniyle güveni kötüye kullanma
+HÜKÜM : Mahkûmiyet
+
+Dosya incelenerek gereği düşünüldü;
+Güveni kötüye kullanma suçunun oluşabilmesi için; failin bir malın zilyedi olması, malın iade edilmek veya belirli bir şekilde kullanmak üzere faile rızayla tevdi ve teslim edilmesi, failin kendisine verilen malı, veriliş gayesinin dışında, zilyedi olduğu malda malikmiş gibi satması, rehin etmesi, tüketmesi, değiştirmesi veya bozması ve benzeri şekillerde tasarrufta bulunması ya da devir olgusunu inkar etmesi şeklinde, kendisine veya başkasına yarar sağlaması gerekmektedir.
+Suçun, meslek ve sanat, ticaret veya hizmet ilişkisinin ya da hangi nedenden doğmuş olursa olsun, başkasının mallarını idare etmek yetkisinin gereği olarak tevdi ve teslim edilmiş eşya hakkında işlenmesi hâlinde, nitelikli hali oluşmaktadır.
+Sanığın katılan şirket ile ... Noterliği tarafından düzenlenen 04/06/2007 tarih ve 10977 yevmiye numaralı finansal kiralama sözleşmesi ile 1 adet balya makinesi,1 adet saman makinesi, 1 adet havalı mibzer,1 adet hububat mibzeri, 1 adet frezalı ara çapa,1 adet slaj makinesi,1 adet dört tekerlekli SM römorku,1 adet pulluk,1 adet su tankı,1 adet dolap,1 adet çapa ve bir adet pamuk mibzerini kiraladığı ancak finansal kiralama sözleşmesine konu kira bedelini zamanında ödememesi nedeni ile katılan şirket tarafından sanığa... Noterliği tarafından düzenlemiş 22/08/2008 tarih ve ...yevmiye nolu ihtarnamenin gönderildiği ve Finansal Kiralama sözleşmesinin ihtarnameye uyulmaması nedeni ile sona erdirildiği ancak sanığın Finansal Kiralama sözleşmesi hükümleri gereğince katılan şirket tarafından kendisine teslim edilen suça konu malları başkasına satıp katılan şirkete teslim etmediği anlaşılmakla hizmet nedeniyle güveni kötüye kullanma suçunun oluştuğuna dair mahkemenin kabulünde bir isabetsizlik görülmemiştir,
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın yerinde görülmeyen temyiz itirazlarının reddiyle, hükmün ONANMASINA, 08/12/2014 tarihinde oybirliğiyle karar verildi.
