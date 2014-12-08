@@ -1,0 +1,12 @@
+11. Ceza Dairesi 2013/1618 E. , 2014/21047 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye...Ceza...Mahkemesi
+SUÇ : Resmi...belgede...sahtecilik, suç...eşyasının...satın...alınması...veya...kabul...edilmesi
+HÜKÜM : Sanığın...her...iki...suçtan...beraatine
+
+I) “Resmi...belgede...sahtecilik” suçundan...kurulan...hükme...yönelik...katılan...vekilinin...ve...şikayetçinin...temyiz...itirazlarının...incelenmesinde;
+Sahtecilik...suçlarında...mağdurun, suçun...maddi...unsurunun...hedef...aldığı...kişi...olup, suça...konu...araç...plakasının...gerçeğe...aykırı...oluşturulması...nedeniyle...yüklenen “resmi...belgede...sahtecilik” suçundan...şikayetçiler ... A.Ş. ile ...'ın...doğrudan...zarar...görmediği...ve...kamu...davasına...katılma...haklarının...bulunmadığı, şikayetçi ... A.Ş...açısından...usulsüz...verilmesinden...dolayı...hukuken...geçersiz...olan...katılma...kararının...hükmü...temyiz...etme...yetkisi...vermeyeceği...cihetle...şikayetçi ... A.Ş. vekili...ile...şikayetçi ...'ın...vaki...temyiz...isteminin...5320...sayılı...Kanunun...8/1. maddesi...gereğince...uygulanması...gereken...1412...sayılı...CMUK'nun...317. maddesi...uyarınca...REDDİNE,
+II) “Suç...eşyasının...satın...alınması...veya...kabul...edilmesi” suçundan...verilen...karara...karşı katılan...vekilinin...ve...şikayetçinin...temyiz...itirazlarına...gelince;
+Şikayetçi ...'ın...24.09.2007...tarihli...talimat...mahkemesindeki...celsede katılma...talebinde...bulunmasına...rağmen...bu...hususta...bir...karar...verilmeksizin...dosya...neticelendirilmiş...ise...de, katılma...talebinin, CMK'nun...237...ve...devamı...maddelerine...uygun...olması...nedeniyle, aynı...Yasa...ve...maddesinin...2. fıkrasına...istinaden...kabulüyle...yapılan...incelemede;
+5271...sayılı...CMK'nun...217. maddesi...uyarınca...duruşmadan...edindiği...kanaate...göre...delilleri...değerlendirip...suçun...sübutu...yönünden...vicdani...kanıya...ulaşamayan...mahkemenin...takdir...ve...kabulünde...bir...isabetsizlik...görülmediğinden...tebliğnamedeki...bozma...düşüncesine...iştirak...edilmemiştir.
+Elde...edilen...delillerin...hükümlülüğe...yeter...nitelik...ve...derecede...bulunmadığı...dosya...içeriğine...uygun...şekilde...gerekçeleri...gösterilerek...mahkemece...kabul...ve...takdir...kılınmış...olduğundan...katılan ... A.Ş. vekili...ile...şikayetçi ...'ın...yerinde...görülmeyen...temyiz...itirazlarının...reddiyle...hükmün...ONANMASINA, 08.12.2014...gününde...oybirliği...ile...karar...verildi.
