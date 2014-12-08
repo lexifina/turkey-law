@@ -1,0 +1,11 @@
+15. Hukuk Dairesi 2014/1429 E. , 2014/7118 K.
+
+"İçtihat Metni"
+Davacı ..... Paz.ve Tic.A.Ş. ile davalı ... Denetim Elemanları San. ve Tic. Ltd. Şti. arasındaki davadan dolayı ... Asliye Ticaret Mahkemesince verilen 12.11.2013 gün ve 2012/356-2013/327 sayılı hükmün Yargıtayca incelenmesi davacı vekili tarafından istenilmekle dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+
+- K A R A R -
+
+Mahalli mahkemesince verilen kararın temyiz edildiğinden bahisle dosya Dairemize gönderilmişse de, temyiz incelemesinin yapılabilmesi için;
+1-Heyetçe incelenmesi gerekli görüldüğünden .... Sulh Hukuk Mahkemesi'nin 2011/239 D. iş sayılı dosyasının mahallinden temin edilerek dosyasına eklenmesi,
+2-Asıl ve birleşen ...6. Asliye Ticaret Mahkemesi'nin 2012/101 Esas sayılı dosyasında davacı ... ... Pazarlama ve Tic.A.Ş. vekilince sunulan temyiz dilekçesi içeriğinden hem asıl, hem de birleşen dosyada verilen davanın reddine dair kararların temyiz edildiği anlaşılmaktadır. 492 sayılı Harçlar Kanunu'nun 6. maddesi uyarınca birleşen her bir dosya ve asıl dosyanın ayrı birer dosya olduğu, dosyaların birleştirilmiş olmasının temelde bu dosyaların bağımsız birer dosya olma özelliğini ortadan kaldırmayacağı gözetilerek, hangi dosyada verilen karar temyiz edilmişse, o dosyada alınması gereken temyiz harçlarının ayrı ayrı alınması gerekir.
+Buna göre, asıl ve birleşen dosyada verilen kararlar temyiz edildiğinden; temyiz eden tarafından asıl ve birleşen dava yönünden ayrı ayrı temyiz karar harcı ve ayrı ayrı temyiz başvuru harcı yatırılması gerekir. Anılan tarafça temyiz karar harçları tam olarak yatırılmışken, temyiz başvuru harcının tek yatırıldığı ve 492 sayılı Harçlar Kanunu'nun 32. maddesi uyarınca yatırılması gerekli harçlar yatırılmadan müteakip işlemler yapılamayıp, temyiz harçlarının eksik yatırılması durumunda da temyiz incelemesi yapılması mümkün olmadığından, eksik yatırılan 123,60 TL maktu temyiz başvuru harcının ikmalinin sağlanması amacıyla 6100 sayılı Hukuk Muhakemeleri Kanunu'nun geçici 3. maddesi yollamasıyla 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu'nun 434/III. maddesinde gösterilen prosedürün uygulanması suretiyle eksik harcın ikmali ile daha sonra temyiz incelemesi yapılmak üzere dosyanın Dairemize gönderilmesi için mahalline GERİ ÇEVRİLMESİNE, 08.12.2014 gününde oybirliğiyle karar verildi.
