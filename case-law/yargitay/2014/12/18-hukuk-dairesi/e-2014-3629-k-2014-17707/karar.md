@@ -1,0 +1,17 @@
+(Kapatılan) 18. Hukuk Dairesi 2014/3629 E. , 2014/17707 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Dava dilekçesinde, kamulaştırmasız el atma nedenine dayalı olarak taşınmaz bedelinin faiz ve masraflarla birlikte davalı taraftan tahsili istenilmiştir. Mahkemece davanın kabulüne karar verilmiş, hükmün davalı vekili tarafından temyiz edilmesi üzerine dosya elektronik ortamda Dairemize gönderilmiştir.
+
+Y A R G I T A Y K A R A R I
+
+Adalet Bakanlığı Bilgi İşlem Dairesi Başkanlığı'nın 30.12.2013 tarih 9919 ve Yargıtay 1. Başkanlığının 14.01.2014 tarih, 80803665/2013/51/674 sayılı yazıları ile temyiz incelemesi için dosyaların fiziki olarak değil, dosyadaki bütün belgelerin yerel mahkemece taranarak sisteme aktarılacağı ve bu şekilde dosyanın elektronik ortamda Yargıtay'a gönderileceği, temyiz incelemesinin de elektronik ortamda yapılması gerektiği bildirilmiştir.
+Elektronik ortamdan Dairemize gönderilen temyize konu yukarıda esas numarası yazılı dava dosyasının UYAP ortamında yapılan temyiz incelemesinde:
+1-Dava konusu taşınmazın kesinleşmiş 1/1000 ölçekli uygulama imar planı içinde bulunup bulunmadığı, kesinleşmiş imar planı içinde olmadığının anlaşılması halinde belediye veya mücavir alan sınırları içinde olmakla beraber belediye ve altyapı hizmetlerinden (yol, su, elektrik, çöp toplama, kanalizasyon, aydınlatma vd. gibi) yararlanıp yararlanmadığı, özellikle etrafının meskûn olup olmadığı, taşınmaz belediye ... imar planı içinde ise Yargıtay İçtihadı Birleştirme Büyük Genel Kurulu'nun 17.04.1998 gün ve 1996/3-1998/1 sayılı kararı uyarınca bu plan kapsamına alındığı tarih ve plandaki konumu, hangi amaçla plan kapsamına alındığı, yerleşim merkezlerine uzaklığı ve ulaşım olanakları, kullanma biçimi itibariyle iskan amacına yönelik yapılaşma hususlarının belediye başkanlığından sorulup alınacak cevap yazısının,
+2-Dava konusu taşınmazın ve somut emsal olarak incelenen Kesrik mahallesi 814 ada 3 parsel sayılı taşınmazın belediye başkanlığından sorulması gerekli, bağlı bulunduğu cadde veya sokak bazında 2013 yılı için belirlenen emlak vergisine esas asgari m² değerlerine,
+3-Dava konusu taşınmazın ve somut emsal olarak incelenen Kesrik mahallesi 814 ada 3 parsel sayılı taşınmazın tapu müdürlüğünden getirtilecek ilk tesisinden itibaren tedavüllü tapu kayıtlarına,
+4-Somut emsal olarak incelenen Kesrik mahallesi 814 ada 3 parsel sayılı taşınmazın tapu müdürlüğünden sorulacak 22.02.2011 tarihli satışına esas alıcısını, satıcısını ve satış bedelini gösterir resmi satış akit tablosuna,
+5-Somut emsalin belediye imar ve tapu müdürlüklerinden sorulacak 22.02.2011 satış tarihi itibariyle imar düzenlemesi sonucu meydana gelen imar parselleri olup olmadığı, imar parseli ise düzenleme ortaklık payının düşülüp düşülmediğinin, düşülmüş ise oranına,
+İlişkin alınacak cevap yazılarının dosya içerisinde yer almadığı gibi, hükme esas alınan bilirkişi raporunun, 27.12.2013 tarihli gerekçeli kararın ve temyiz başvuru dilekçesinin davacıya tebliğ edildiğine ilişkin evrakın da elektronik ortama aktarılmadığı anlaşılmaktadır.
+Sağlıklı bir temyiz incelemesinin yapılabilmesi dosyadaki bütün belgelerin mahkemece taranarak UYAP ekranına aktarılması suretiyle mümkündür. Temyize konu dosyada bulunan bir kısım evrakın dosyada, bir kısmının ise elektronik ortamda bulunmaması ve türüne uygun okunaklı şekilde taranmaması halinde temyiz incelemesinin sağlıklı bir şekilde yapılamayacağı anlaşıldığından dosyanın fiziki olarak gönderilmesinin istenmesi için yerel mahkemesine GERİ ÇEVRİLMESİNE, 08.12.2014 gününde oybirliğiyle karar verildi.
