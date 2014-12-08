@@ -1,0 +1,9 @@
+(Kapatılan) 18. Hukuk Dairesi 2014/9445 E. , 2014/17896 K.
+
+"İçtihat Metni"Davacı ... ile davalı Mehacir Şerife Nine kayyımı ... aralarındaki kamulaştırma bedelinin tespiti ve taşınmaz malın idare adına tescili davasına dair Manisa 1. Asliye Hukuk Mahkemesinden verilen 07.06.2013 günlü ve 2012/156-2013/288 sayılı hükmün bozulması hakkında Dairece verilen 17.03.2014 günlü ve 2014/2954-4907 sayılı ilama karşı taraf vekillerince karar düzeltme isteminde bulunulmuştur.
+Bu isteklerin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+1-Düzeltilmesi istenilen Yargıtay ilamında açıklanan gerekçelere göre davacı vekilinin düzeltme isteklerinde ileri sürülen nedenler HUMK'nun 440. maddesindeki yazılı hallerden hiç birisine uymadığından davacı tarafın karar düzeltme isteğinin REDDİNE, takdiren 228,00 TL para cezasının düzeltme isteyen davacı taraftan alınarak hazineye gelir kaydettirilmesine,
+2-Davalı vekilinin karar düzeltme istemine ilişkin dilekçesi ile tüm dosya içindekilerin yeniden incelenmesi sonucunda; mahkeme kararının aşağıda eklenen bentte açıklanan nedenle de bozulması gerektiği anlaşılmakla davalı vekilinin karar düzeltme isteminin bu nedenle kabulü ile Dairemizin 17.03.2014 gün ve 2014/2954-4907 Karar sayılı ilamının 3. bendinden sonra "Doğru görülmemiştir" sözcüklerinden önce gelmek üzere 4. bent olarak; "4-Davalı kayyımı davayı vekille takip ettiği halde lehine vekalet ücretine hükmedilmemesi," kısmının eklenmesine, ilamın devamındaki 4 numaralı bendin numarasının da 5 olarak düzeltilmesine mahkeme kararının yukarıda 4. bentte açıklanan nedenle de bozulması yönünde ilave bozma maddesi yazılmasına, peşin alınan karar düzeltme harcının istek halinde düzeltme isteyenlerden davacı tarafa iadesine, 08.12.2014 gününde oybirliğiyle karar verildi.
