@@ -1,0 +1,8 @@
+8. Ceza Dairesi 2014/26268 E. , 2014/30062 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Banka veya kredi kartlarının kötüye kullanılması
+HÜKÜM : Hükümlülük
+
+Gereği görüşülüp düşünüldü:
+Dairemizin 20.04.2014 gün ve 2013/12560 esas, 2014/10821 sayılı kararı ile katılan ...Bankası A.Ş.'nin yokluğunda verilen hükmün tebliğ edildiğine ilişkin herhangi bir belgeye rastlanmadığından, varsa dosyasına konulması, aksi halde gıyabi hükmün yöntemine uygun olarak tebliği sağlanarak tebellüğ belgesi ve temyiz edilmesi halinde dilekçesi de eklenip ek tebliğname düzenlendikten sonra iadesi, temyiz etmemesi halinde ise sanıklar müdafiilerinin temyizlerine hasren inceleme yapılmak üzere dosyanın geri gönderilmesi için Yargıtay C.Başsavcılığına tevdiine karar verilmesi üzerine gereği yerine getirilmeden, sehven katılan ...Ş.'ye yeniden gerekçeli karar tebliğ edilerek dosyanın gönderildiği; ayrıca resmi evrakta sahtecilik suçuna ilişkin olarak suçtan zarar görme ihtimali bulunan ...'e gerekçeli kararın tebliğ edildiğine ilişkin herhangi bir belgeye rastlanmadığından, varsa dosyasına konulması, aksi halde gıyabi hükmün CMK.nun 34/2. madde ve fıkrasında belirtilen başvurulabilecek kanun yolu, süresi, mercii ve şekli de belirtilmek suretiyle yöntemine uygun olarak katılan...Bankası A.Ş. vekili ile ...'e tebliği sağlanarak tebellüğ belgesi ve temyiz edilmesi halinde dilekçesi de eklenip ek tebliğname düzenlendikten sonra iadesi, temyiz edilmemesi halinde ise sanıklar müdafiilerinin temyizlerine hasren inceleme yapılmak üzere dosyanın geri gönderilmesi için Yargıtay C.Başsavcılığına (TEVDİİNE), 08.12.2014 gününde oybirliğiyle karar verildi.
