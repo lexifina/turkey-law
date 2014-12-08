@@ -1,0 +1,8 @@
+10. Hukuk Dairesi 2014/21566 E. , 2014/25978 K.
+
+"İçtihat Metni"
+... adına Av. ... ile 1-... adına Av. ... ve 2-... ... arasındaki dava hakkında, Kayseri 3. İş Mahkemesi tarafından verilen 15.11.2012 günlü ve 2012/363-2012/595 sayılı hükme yönelik davalıların vekillerinin temyiz talepleri hakkında Dairemizin 13.05.2013 tarih ve 2012/24819-2013/10101 sayılı ilamı ile anılan mahkeme hükmünün düzeltilerek onanmasına karar verilmişti. Davalı Kurum vekili tarafından kararın düzeltilmesi istenilmiş olmakla dosya incelendi gereği konuşulup düşünüldü.
+
+Davalı Kurum vekilinin talebi üzerine yapılan inceleme sonucunda, davacı yönünden gerçekleşen itibari hizmet süresinin sigortalılık süresine eklenmesi gerektiğinin anlaşılması karşısında, Dairemizin 13.05.2013 tarih ve 2012/24819 Esas 2013/10101 Karar sayılı ilamında yazım hatası sonucu, belirlenen itibari hizmet süresinin sigorta primi ödenmiş günlerine eklenmesine dair Düzeltilerek Onama kararı verildiği anlaşılmakla, maddi hataya dayalı bu yanlışlığın 6100 sayılı Hukuk Muhakemeleri Kanununun 304. maddesi uyarınca her zaman düzeltilmesinin mümkün bulunmasına göre, davalı Kurum vekilinin talebinin kabulü gerekir.
+
+SONUÇ: Dairemizin 13.05.2013 tarih ve 2012/24819 Esas 2013/10101 Karar sayılı ilamında hüküm kısmında geçen; “…bu sürenin sigorta primi ödenmiş günlerine itibari hizmet süresi olarak eklenmesi gerektiğinin tespitine, ... “ sözcüklerinin silinerek yerine “bu sürenin sigortalılık süresine itibari hizmet süresi olarak eklenmesi gerektiğinin tespitine,” sözcüklerinin yazılmasına ve anılan Dairemiz ilamındaki maddi hatanın Hukuk Muhakemeleri Kanununun 304. maddesi uyarınca DÜZELTİLMESİNE, 08.12.2014 gününde oybirliğiyle karar verildi.
