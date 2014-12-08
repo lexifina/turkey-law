@@ -1,0 +1,6 @@
+16. Hukuk Dairesi 2014/11047 E. , 2014/14634 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sonucu .... Mahallesi çalışma alanında bulunan 727 ada ... parsel sayılı ....007,61 metrekare yüzölçümündeki taşınmaz irsen intikal, taksim, hibe ve kazandırıcı zamanaşımı zilyetliği nedeniyle davalı ... adına tespit ve tescil edilmiştir. Davacılar ... ve ..., çekişmeli taşınmazların ortak murislerden taksimen düştüğünü ancak kendi adlarına tespit ve tescil edilen taşınmazlarla, davalı adına tespit ve tescil edilen taşınmazın yüzölçümlerinin eşit olmadığını ileri sürerek dava açmışlardır. Mahkemece yapılan yargılama sonunda davanın reddine karar verilmiş; hüküm, davacılar ... ve ... vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, temyiz karar harcı peşin yatırıldığından harç alınmasına yer olmadığına, 08.....2014 gününde oybirliğiyle karar verildi.
