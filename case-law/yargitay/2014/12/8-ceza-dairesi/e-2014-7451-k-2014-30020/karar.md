@@ -1,0 +1,10 @@
+8. Ceza Dairesi 2014/7451 E. , 2014/30020 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hakkı olmayan yere tecavüz
+HÜKÜM : CMK.nun 223/8 madde ve fıkrası uyarınca açılan kamu davasının düşürülmesi
+
+Gereği görüşülüp düşünüldü:
+Yapılan duruşmaya, toplanıp karar yerinde gösterilen kanıtlara, mahkemenin yargılama sonuçlarına uygun olarak oluşan kanaat ve takdirine göre, katılan hazine vekilinin suçun sabit olduğuna yönelik yerinde görülmeyen temyiz itirazlarının reddine, ancak;
+Sanıkların eylemi 3621 sayılı Kıyı Kanunu'nun 15/1. madde ve fıkrası kapsamında olup idari yaptırımı gerektirdiği, ancak 5326 sayılı Kabahatler Kanunu'nun 20/2...c maddesi uyarınca soruşturma zamanaşımı süresinin 3 yıl olduğu, kabahat tarihinden karar tarihine kadar bu sürenin gerçekleştiği gözetilerek anılan maddenin 1. fıkrası uyarınca sanıklar hakkında idari para cezası verilmesine yer olmadığına karar verilmesi gerekirken, yazılı şekilde hüküm kurulması,
+Yasaya aykırı ise de, yeniden yargılama yapılmasını gerektirmeyen bu hususun, 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nun 322. maddesi gereğince düzeltilmesi mümkün bulunduğundan, hüküm fıkrasından "aynı yasanın 5. maddesi yollamasıyla CMK.nun 223/8. maddesi uyarınca, kamu davasının düşürülmesine" ibaresi çıkartılarak yerine "gerçekleşen zamanaşımı nedeniyle 5326 sayılı Yasanın 20/1. maddesi uyarınca sanıklar hakkında idari para cezası verilmesine yer olmadığına" yazılmak suretiyle hükümlerin (DÜZELTİLEREK ONANMASINA), 08.12.2014 gününde oybirliğiyle karar verildi.
