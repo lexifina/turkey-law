@@ -1,0 +1,6 @@
+16. Hukuk Dairesi 2014/8524 E. , 2014/14847 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+...- Dosyada, kararın çekişmeli 114 ada 297 parsel sayılı taşınmazın tespit maliki ... Köyü Tüzel Kişiliği adına tebliğine ilişkin bir belge veya bilgi bulunmamaktadır. Karar, adı geçene tebliğ edilmişse buna ilişkin tebliğ belgesinin dosyaya eklenmesi veya kayıtlara dayanılarak tebliğ gününün açıklanması; tebliğ edilmemişse aleyhindeki kararın, davalı ... Köyü Tüzel Kişiliği adına 7201 sayılı Tebligat Kanunu ile Tebligat Kanununun Uygulanmasına Dair Yönetmelik hükümlerine uygun şekilde tebliğ edilerek temyiz süresinin beklenmesi,
+...- Dava konusu taşınmazların bulunduğu bölgede yetkili idari merciler tarafından 4753 ve 5618 sayılı Yasalar uyarınca mera tahsisi yapılıp yapılmadığının İl Özel İdare Müdürlüğü ve İl Tarım Müdürlüğünden sorulması, 4753/5618 sayılı Yasalar uyarınca mera tahsisi yapılmış ise ve bu yönetimsel işlemler kesinleşmiş ise mera tahsis haritası ve eki belgelerin getirtilerek dosyaya konulması, bundan sonra inceleme yapılmak üzere gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 09.....2014 gününde oybirliğiyle karar verildi.
