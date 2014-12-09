@@ -1,0 +1,6 @@
+14. Hukuk Dairesi 2014/10667 E. , 2014/14083 K.
+
+"İçtihat Metni"
+Davacı vekili tarafından, davalılar aleyhine 09.08.2010 gününde verilen dilekçe ile tapu iptali ve tescil istenmesi üzerine Yargıtay 1. Hukuk Dairesinin bozma ilamına uyularak yapılan muhakeme sonunda; davanın kabulüne dair verilen 13.02.2014 günlü hükmün Yargıtayca, duruşmalı olarak incelenmesi davacı vekili ile duruşmasız olarak davalı vekilleri tarafından ayrı ayrı istenilmekle, tayin olunan 09.12.2014 günü için yapılan tebligat üzerine duruşmasız temyiz eden davalı vekili ile karşı taraftan davacı vekili Av. ... geldi. Açık duruşmaya başlandı. Süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra gelenlerin sözlü açıklamaları dinlendi duruşmanın bittiği bildirildi. İş karara bırakıldı. Bilahare dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+K A R A R
+Mahkemece, Yargıtay 1. Hukuk Dairesinin bozma ilamı doğrultusunda araştırma ve inceleme yapılarak verilmiş olan karar usul ve yasaya uygun bulunduğundan yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA, 1.100.00 TL Yargıtay duruşma vekalet ücretinin davacıdan alınarak davalı Hazine'ye verilmesine aşağıda yazılı onama harcının temyiz edene yükletilmesine 09.12.2014 tarihinde oybirliği ile karar verildi.
