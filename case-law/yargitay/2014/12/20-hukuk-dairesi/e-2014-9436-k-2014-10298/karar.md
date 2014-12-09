@@ -1,0 +1,11 @@
+20. Hukuk Dairesi 2014/9436 E. , 2014/10298 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+Taraflar arasındaki davanın yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı ... Yönetimi ve davalı Hazine vekili tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+Kadastro sırasında ... İli, ... İlçesi, ... Köyü 249 ada 135, 150, 151, 152, 154 ve 155 parsel sayılı taşınmazlar, 2/B madde uygulaması ile orman sınırları dışına çıkartılan yer ve tarla niteliğiyle Hazine adına tesbit edilmiştir.
+Davacı ... Yönetimi orman iddiası ile dava açmış, yargılama sırasında 152 sayılı parsel hakkındaki dava tefrik edilmiştir.
+Mahkemece, davanın kısmen kabulüne, dava konusu 135 parsel sayılı taşınmazın tespit gibi tesciline; 150, 151, 154 ve 155 sayılı parsellerin orman niteliğiyle Hazine adına tapuya tesciline karar verilmiş, hüküm davacı ... Yönetimi tarafından 135 parsele; davalı Hazine tarafından 150, 151, 154 ve 155 sayılı parsellere yönelik temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya göre dava, kadastro tesbitine ve 2/B madde uygulamasına itiraza ilişkindir.
+Çekişmeli taşınmazların bulunduğu yerde 3402 sayılı Kanunun 5304 sayılı Kanun ile değişik 4. maddesi hükmüne göre orman sınırlandırması ve 2/B madde uygulaması yapılmış, çekişmeli parseller 2/B niteliği ile orman sınırları dışına çıkarılmıştır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye ve uzman orman bilirkişi tarafından hazırlanan rapor ve ek raporlara göre çekişmeli taşınmazlardan 135 sayılı parselin sürülü tarla niteliğinde ve tarım arazileri ile bütünlük halinde olduğu, doğal yollardan orman niteliğini kaybettiği ve 2/B niteliğini kazandığı, kendi haline bırakılma durumunda tekrar orman niteliğini kazanmayacağı; 150, 151, 154 ve 155 sayılı parsellerin ise üzerinde ardıç ağaçları bulunan, orman bütünlüğü içindeki yerlerden olduğu ve orman niteliğini kaybetmedikleri saptanarak yazılı biçimde hüküm kurulmasında isabetsizlik bulunmadığına göre, hükme yöneltilen tüm temyiz itirazlarının reddi ile usûl ve kanuna uygun olan hükmün ONANMASINA, aşağıda yazılı onama harcının Orman Yönetimine yükletilmesine, Hazineden harç alınmasına yer olmadığına 09/12/2014 günü oy birliğiyle karar verildi.
