@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2014/6637 E. , 2014/25159 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Dava : Koruma tedbirleri nedeniyle tazminat
+Hüküm : 1.000 TL manevi tazminatın davalıdan alınarak davacıya verilmesi
+
+Davacı vekilinin 12.06.2013 tarihli dilekçesi ile müvekkili davacının bir suç soruşturması nedeniyle gözaltına alındığını, yapılan soruşturma sonunda üzerine atılı suçla ilgili olarak hakkında ek kovuşturmaya yer olmadığına dair karar verildiğini belirterek CMK’nın 141. ve devamı maddeleri gereğince manevi tazminat istemine ilişkin açılan davanın mahkemece kısmen kabulüne ilişkin hüküm, davalı vekili ve davacı vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Tazminat davasının dayanağı olan İzmir Cumhuriyet Başsavcılığının, 2008/82788 Soruşturma sayılı ceza dosyasının incelenmesinde; İstanbul Barosuna kayıtlı olarak avukatlık yapan şüphelinin (davacının) hırsızlık suçundan, 21.09.2012 tarihinde gözaltına alındığı ve aynı gün serbest bırakıldığı, yapılan soruşturma sonunda hakkında ek kovuşturmaya yer olmadığına dair karar verildiği, kararın itiraz edilmeksizin kesinleştiği, tazminat davasının 12.06.2013 tarihinde, CMK’nın 142/1. maddesinde öngörülen süre içinde yetkili ve görevli mahkemeye açıldığı, kanunda öngörülen yasal şartların oluştuğu anlaşılmakla,
+Yapılan incelemeye, toplanan ve karar yerinde açıklanan delillere, mahkemenin kovuşturma sonucunda oluşan inanç ve takdirine, gösterilen gerekçeye ve uygulamaya göre, davacı vekilinin tüm, davalı vekilinin sair temyiz itirazlarının reddine, ancak;
+Davacı yararına karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi uyarınca 2.640 TL maktu vekalet ücreti yerine 3.000 TL maktu vekalet ücretine hükmedilmesi,
+Kanuna aykırı olup, hükmün bu nedenle 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA, ancak, yeniden yargılamayı gerektirmeyen bu konuda, aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden, hükmün 2. fıkrasında vekalet ücretine ilişkin kısımda yer alan “3000 TL” ibaresinin hükümden çıkartılarak yerine “2.640 TL maktu” ibaresinin eklenmesi suretiyle sair yönleri usul ve kanuna uygun bulunan hükmün isteme uygun olarak DÜZELTİLEREK ONANMASINA, 09.12.2014 tarihinde oybirliğiyle karar verildi.
