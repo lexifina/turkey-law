@@ -1,0 +1,11 @@
+11. Hukuk Dairesi 2014/13986 E. , 2014/19322 K.
+
+"İçtihat Metni"MAHKEMESİ :FİKRİ VE SINAÎ HAKLAR HUKUK MAHKEMESİ
+
+Taraflar arasında görülen davada ... 1. Fikri ve Sınaî Haklar Hukuk Mahkemesi’nce verilen 27/05/2014 tarih ve 2013/235-2014/112 sayılı kararın Yargıtayca incelenmesi davalı vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi Dr. ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, davalının 2003/15475 ve 2003/15477 sayılı ''...'' ibareli markalarını tescilli olduğu boru hattı ile taşıma hizmetleri, su temin hizmetleri ve elektrik dağıtım hizmetleri alanında kullanmadığını belirtilen hizmetler yönünden markaların kısmen hükümsüzlüğüne karar verilmesini talep ve dava etmiştir.
+Davalı vekili, markaların kullanıldığını belirterek davanın reddini istemiştir.
+Mahkemece yapılan yargılama sonunda iddia, savunma, bilirkişi raporu ve tüm dosya kapsamına göre, dava konusu markaların su temin hizmetleri, boru hattıyla taşıma hizmetleri ve elektrik dağıtım hizmetlerinde 556 sayılı KHK'nın 14. maddesine uygun bir kullanımına rastlanmadığı, davalı tarafın bu yönde bir delil sunmadığı gerekçesiyle davanın kabulüne karar verilmiştir.
+Kararı, davalı vekili temyiz etmiştir.
+Dava dosyası içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına ve her ne kadar Anayasa Mahkemesi'nin 09.04.2014 tarih 2013/147E- 2014/75K sayılı kararıyla 556 sayılı KHK'nın 42/1-c bendi iptal edilmiş ise de, aynı KHK'nın 14. maddesi uyarınca markanın kullanılmaması nedeniyle kısmen iptaline ve sicilden terkinine karar verilmesinde bir isabetsizlik bulunmamasına göre, davalı vekilinin tüm temyiz itirazları yerinde değildir.
+SONUÇ: Yukarıda açıklanan nedenlerle davalı vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, temyiz harcı peşin alındığından başkaca harç alınmasına mahal olmadığına, 09/12/2014 tarihinde oybirliğiyle karar verildi.
