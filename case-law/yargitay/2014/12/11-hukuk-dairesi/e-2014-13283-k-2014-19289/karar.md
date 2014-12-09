@@ -1,0 +1,12 @@
+11. Hukuk Dairesi 2014/13283 E. , 2014/19289 K.
+
+"İçtihat Metni"MAHKEMESİ :FİKRİ VE SINAÎ HAKLAR HUKUK MAHKEMESİ
+
+Taraflar arasında görülen davada ... 2. Fikri ve Sınaî Haklar Hukuk Mahkemesi’nce verilen 04/06/2014 tarih ve 2013/301-2014/165 sayılı kararın Yargıtayca incelenmesi davacı vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava konusu meblağ 19.292 TL'nin altında bulunduğundan 6100 sayılı Kanun'un geçici 3/2. maddesi delaletiyle uygulanması gereken HUMK'nın 3156 sayılı Kanun'la değişik 438. maddesi gereğince duruşma isteğinin reddiyle incelemenin dosya üzerinde yapılmasına karar verildikten sonra dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, davalının 2010/81216 kod sayılı 3. sınıf ürünler içeren "..." marka başvurusunun, müvekkilinin ... ve 2003/19163 sayılı "..." ibareli tanınmış markaları ile iltibas oluşturduğunu, müvekkilinin davalının marka başvurusuna karşı yaptığı itirazların TPE YİDK kararıyla nihai olarak reddedildiğini ileri sürerek, TPE YİDK kararının iptaline, markanın 3. sınıf ürünler yönünden kısmen hükümsüzlüğüne karar verilmesi talep ve dava etmiştir.
+Davalı TPE vekili, YİDK kararının hukuka uygun olduğunu savunarak, davanın reddini istemiştir.
+Davalı ... Yüzey Tasarımları San. ve Tic. A.Ş. vekili, markalar arasında benzerlik bulunmadığını savunarak, davanın reddini istemiştir.
+Mahkemece, iddia, savunma ve dosya kapsamına göre, davalının "..." ibare ve biçimli başvurusu ile davacı markası arasında biçim, renk, grafik unsurlar, düzenleme ve tertip tarzı itibariyle görsel, sescil ve anlamsal olarak ortalama tüketicileri iltibasa düşürecek derecede bir benzerlik bulunmadığı gerekçesiyle, davanın reddine karar verilmiştir.
+Kararı, davacı vekili temyiz etmiştir.
+Dava dosyası içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre, davacı vekilinin tüm temyiz itirazları yerinde değildir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacı vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, temyiz harcı peşin alındığından başkaca harç alınmasına mahal olmadığına, 09/12/2014 tarihinde oybirliğiyle karar verildi.
