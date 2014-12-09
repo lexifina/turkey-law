@@ -1,0 +1,6 @@
+16. Hukuk Dairesi 2014/7528 E. , 2014/14881 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+...- Çekişmeli 149 ada ... parsel sayılı taşınmaza komşu 148 ada ..., ..., ..., ..., ..., ... ve ..., 147 ada ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ... ve ... parsel sayılı taşınmazların kadastro tutanak örneklerinin, varsa tespit dayanağı belgelerinin (tüm tesis ve tedavülleri ile birlikte), tutanaklar kesinleşmiş ise kadastro sonucu oluşan tapu kayıtlarının onaylı örneklerinin,
+...- Çekişmeli taşınmaza revizyon gören ve davacı tarafın dayandığı 28.02.1941 tarih ve 34 sayılı tapu kaydının tesisinden itibaren tüm tedavüllerini gösterir şekilde ayrıntılı kayıtlar (eksiksiz ve tedavülleri birbiriyle bağlantılı olacak ve bilgisayar ya da daktilo ile yazılı şekilde ) ile varsa kroki ve haritalarının Mahalli Tapu Müdürlüğünden (eski yazı tapu kayıtlarının Tapu Kadastro Genel Müdürlüğü Arşiv Dairesi Başkanlığından) getirtilerek dosyaya konulması, bundan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 09.....2014 gününde oybirliğiyle karar verildi.
