@@ -1,0 +1,5 @@
+16. Hukuk Dairesi 2014/15827 E. , 2014/14906 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+06.06.2008 gün ve 26898 sayılı Resmi Gazete'de yayımlanarak aynı tarihte yürürlüğe giren 5766 sayılı Kanun’un .... maddesi ile 492 sayılı Harçlar Kanunu'nda değişiklik yapılmıştır. Buna göre 06.06.2008 tarihinden itibaren Yargıtay’a yapılacak temyiz başvurularından ayrıca başvuru harcı alınacaktır. Yapılan incelemede dosyada, hükmü temyiz eden davalı ...'un temyiz başvuru harcı yatırdığına dair belge bulunmamaktadır. Temyiz başvuru harcı yatırılmışsa buna ilişkin belgenin dosya içine konulması, yatırılmamışsa bu eksiklikliğin giderilmesi ve gerektiğinde Hukuk Usulü Muhakemeleri Kanunu'nun 434/.... maddesi gereğince işlem yapılması, bundan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 09.....2014 gününde oybirliğiyle karar verildi.
