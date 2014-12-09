@@ -1,0 +1,6 @@
+16. Hukuk Dairesi 2014/15270 E. , 2014/14870 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sonucu ... Köyü çalışma alanında bulunan temyize konu 122 ada 76 ve 120 ada ... parsel sayılı sırasıyla ....121.86 ve ....117,94 m2 yüzölçümündeki taşınmazlar malikinin kim olduğunun belirlenemediği belirtilerek zeytinlik niteliğiyle davalı Hazine adına tespit ve tescil edilmiştir. Davacı ... ve arkadaşları, miras yoluyla gelen hakka ve kazandırıcı zamanaşımı zilyetliğine dayanarak dava açmıştır. Mahkemece yapılan yargılama sonunda davanın kısmen kabulüne, temyize konu çekişmeli 120 ada ... ve 122 ada 76 parsel sayılı taşınmazların muris ...’nın veraset ilamındaki payları oranında davacılar adına tapuya tesciline karar verilmiş; hüküm, davalı Hazine vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, 09.....2014 gününde oybirliği ile karar verildi.
