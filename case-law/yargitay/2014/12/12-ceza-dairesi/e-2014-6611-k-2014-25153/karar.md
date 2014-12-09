@@ -1,0 +1,12 @@
+12. Ceza Dairesi 2014/6611 E. , 2014/25153 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Dava : Koruma tedbirleri nedeniyle tazminat
+Hüküm : Davanın reddi
+
+Davacı vekilinin 22.04.2013 tarihli dilekçesi ile müvekkili davacının bir suç soruşturması nedeniyle gözaltına alındığını, belirterek CMK’nın 141. ve devamı maddeleri gereğince maddi ve manevi tazminat istemine ilişkin açılan davanın mahkemece reddine ilişkin hüküm, davalı vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Tazminat davasının, dayanağını teşkil eden beraat hükmünün verilmesinden itibaren kısa bir süre geçtikten sonra açıldığı, davacı ile avukatı arasındaki vekalet ilişkisi gösteren vekaletnamenin genel bir vekaletname olduğu ve davacı ile vekili arasındaki vekalet ilişkisinin devam ettiğinin anlaşılması karşısında, yargılamaya devamla esas hakkında bir hüküm kurulması gerekirken, davacının muvafakatinin bulunmadığı gerekçesiyle davanın reddine karar verilmesi; temyiz edenin sıfatına göre bozma nedeni yapılmamıştır.
+Yapılan incelemeye, toplanan ve karar yerinde açıklanan delillere, incelenen dosya kapsamına göre, davalı vekilinin sair temyiz itirazlarının reddine, ancak;
+Hüküm fıkrasında uygulama maddesi gösterilmeyerek CMK’nın 232/6. maddesine aykırı davranılması, davanın tümüyle reddedilmesi karşısında, davalı hazine yararına Avukatlık Asgari Ücret Tarifesine göre maktu vekalet ücretine hükmedilmesi gerekirken bu konuda hüküm kurulmaması ve davanın tümüyle reddedilmesi karşısında, davalının yargılama giderlerinden sorumlu tutulmayacağının gözetilmemesi,
+Kanuna aykırı olup, hükmün bu nedenle 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA; ancak, yeniden yargılamayı gerektirmeyen bu hususta, aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden; hükmün 1. fıkrasında yer alan “reddine” ibaresinden önce gelmek üzere “5271 sayılı CMK’nın 223/7. maddesi gereğince” ibarelerinin, hükmün 2. fıkrasının hükümden bütünüyle
+çıkartılarak yerine 2. fıkra olarak “Yapılan yargılama giderlerinin davacıdan alınarak hazineye gelir kaydına.” ibarelerinin ve 3. fıkra olarak “Avukatlık Asgari Ücreti Tarifesine göre karar tarihinde geçerli olan 2.640 TL vekalet ücretinin davacıdan alınarak davalı hazineye verilmesine" ibarelerinin eklenmesi suretiyle, sair yönleri usul ve kanuna uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 09.12.2014 tarihinde oybirliğiyle karar verildi.
