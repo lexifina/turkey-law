@@ -1,0 +1,9 @@
+2. Ceza Dairesi 2014/33347 E. , 2014/29524 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Suç eşyasının satın alınması veya kabul edilmesi
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+Suç eşyasının satın alınması veya kabul edilmesi suçu için 5237 sayılı TCK’nın 165/1. maddesinin suç tarihinde yürürlükte bulunan şekli ile "altı aydan üç yıla kadar hapis ve bin güne kadar adli para cezası" yaptırımlarının birlikte öngörüldüğü, yasada hapisle birlikte öngörülen adli para cezasının gün sayısının alt sınırının gösterilmediği hallerde aynı Yasanın 52/1. maddesi gereğince alt sınırın beş gün olduğu; somut olayda "suçun işleniş biçimi, sanığın şahsi, sosyal ve ekonomik durumu" dikkate alınarak asgari hadden uzaklaşmayı gerektirecek yasal bir sebep görülemediği belirtilerek hapis cezası yasa maddesinde gösterilen alt sınırdan belirlendiği halde, aynı gerekçeyle adli para cezasının, gün sayısının 5 gün yerine, 50 gün olarak belirlenmesi suretiyle TCK’nın 165/1 ve 52/1. maddelerine aykırı davranılması sonucu, fazla adli para cezasına hükmedilmesi,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 1412 Sayılı CMK’nın 321. maddesi gereğince BOZULMASINA, ancak bu aykırılığın aynı kanunun 322. maddesine göre düzeltilmesi mümkün olduğundan, sanık hakkında kurulan hükümde “TCK'nın 165/1. maddesi uyarınca hükmolunan temel adli para cezasının 5 gün olarak belirlenerek sanığın 5 gün adli para cezası ile cezalandırılmasına, TCK'nın 52/2. maddesi uyarınca mahkemenin takdiri gözetilerek bir gün karşılığı 20 TL kabul edilerek sonuç adli para cezasının 100 TL olarak belirlenmesine” karar verilmek suretiyle diğer yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 09/12/2014 tarihinde oybirliğiyle karar verildi.
