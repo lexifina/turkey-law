@@ -1,0 +1,6 @@
+16. Hukuk Dairesi 2014/15819 E. , 2014/14900 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+3402 sayılı Kanun'un Geçici .... maddesi uyarınca yapılan kadastro çalışmaları sırasında ... Köyü çalışma alanında bulunan 107 ada 32 parsel sayılı ....573,74 metrekare yüzölçümündeki taşınmaz tutanağın beyanlar hanesinde taşınmaz üzerindeki evin ...'a ait olduğu belirtilmek suretiyle Hazine adına tespit edilmiştir. Davacı ..., kazandırıcı zamanaşımı zilyetliğine dayanarak dava açmıştır. Mahkemece yapılan yargılama sonunda davanın kabulüne, çekişmeli 107 ada 32 parsel sayılı taşınmazın davacı ... adına tesciline karar verilmiş; hüküm, davalı Hazine vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, 09.....2014 gününde oybirliği ile karar verildi.
