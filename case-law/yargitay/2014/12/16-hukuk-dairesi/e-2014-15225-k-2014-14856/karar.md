@@ -1,0 +1,5 @@
+16. Hukuk Dairesi 2014/15225 E. , 2014/14856 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Dosya içerisinde, kendisine gerekçeli karar tebliğ edilen ve hükmü de davacı ... vekili olarak temyiz eden Av. ...'a dava açılışında davacı tarafından verilmiş bir vekaletname bulunmadığı gibi, davacının vekalet verdiği Av. ... tarafından adı geçen avukata verilmiş bir yetki belgesine de dosyada rastlanmamıştır. Bu halde öncelikle hükmün tebliğ tarihinden önce Av.... ... ... lehine önce düzenlenmiş ve harçlandırılmış vekalet veya yetki belgesi olup olmadığının araştırılması, bulunamadığı takdirde kararın vekaleti ve dosya kapsamında yetki belgesi bulunan Av. ... veya Av. ... ... adına 7201 sayılı Tebligat Kanunu ile Tebligat Kanununun Uygulanmasına Dair Yönetmelik hükümlerine uygun şekilde tebliğ edilerek temyiz süresinin beklenmesi, bundan sonra temyiz incelemesi yapılmak üzere dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 09.....2014 gününde oybirliğiyle karar verildi.
