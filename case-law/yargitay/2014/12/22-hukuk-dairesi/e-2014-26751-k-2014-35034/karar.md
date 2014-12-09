@@ -1,0 +1,6 @@
+22. Hukuk Dairesi 2014/26751 E. , 2014/35034 K.
+
+"İçtihat Metni"Davacı ... adına Avukat ... ile davalılar ... Taşımacılık ve Lojistik A. Ş. ve ... Taşımacılık ve Denizcilik San. Tic. Ltd. Şti. adlarına Avukat ... aralarındaki dava hakkında ... . İş Mahkemesinden verilen 24.06.2014 tarihli ve 2014/274 esas, 2014/408 karar sayılı hüküm, duruşmalı olarak davacı avukatınca temyiz edilmesi üzerine dosya incelenerek işin duruşmaya tabi olduğu anlaşılmış ve duruşma için 09.12.2014 Salı günü tayin edilerek taraflara çağrı kağıdı gönderilmişti. Duruşma günü davacı adına Avukat ... ile karşı taraf adına Avukat ... geldiler. Duruşmaya başlanarak hazır bulunan avukatların sözlü açıklamaları dinlendikten sonra duruşmaya son verilerek Tetkik Hakimi ... tarafından düzenlenen rapor sunuldu, dosya incelendi, gereği konuşulup düşünüldü:
+Y A R G I T A Y K A R A R I
+Gıyabi hükmün davalılardan ... Taşımacılık ve Denizcilik San. Tic. Ltd. Şti.ne tebliğ edilemediği (bila tebliğ iade edildiği) anlaşıldığından, gerekçeli kararın yöntemince anılan davalıya tebliğ edilerek temyiz süresi beklendikten sonra gönderilmek üzere dosyanın mahkemesine geri çevrilmesi gerekir.
+SONUÇ: Yukarıda açıklanan nedenlerle dava dosyasının mahkemesine GERİ ÇEVRİLMESİNE, temyiz itirazlarının bu noksanlık giderilip dosya geldikten sonra incelenmesine, 09.12.2014 günüde oybirliğiyle karar verildi.
