@@ -1,0 +1,12 @@
+12. Ceza Dairesi 2014/6842 E. , 2014/25032 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Dava : Koruma tedbirleri nedeniyle tazminat
+Hüküm : 1.977,889 TL maddi ve 6.000 TL manevi tazminatın gözaltı tarihinden itibaren işleyecek yasal faiziyle birlikte davalıdan alınarak davacıya verilmesi
+
+Davacının tazminat talebinin kısmen kabulüne ilişkin hüküm, davalı vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Tazminat davasının dayanağını oluşturan Trabzon 1. Ağır Ceza Mahkemesinin 2007/35-2011/151 Esas, Karar sayılı ceza dava dosyasının incelenmesinden; sanığın (davacının) insan ticareti suçundan beraatine hükmedildiği, hükmün Yargıtay 9. Ceza Dairesince onanarak 14.01.2013 tarihinde kesinleştiği, davanın haksız işlem tarihi itibariyle yürürlükte bulunan CMK'nın 142/1. maddesinde öngörülen süre içinde yetkili ve görevli mahkemeye açıldığı, dava için kanunda öngörülen yasal şartların oluştuğu anlaşılmış, davacı vekilinin, Trabzon 4. Noterliğinin 21.12.2006 tarih, 22535 yevmiye numaralı genel vekaletnameye istinaden, tazminat talebinin dayanağı olan, haksız tutuklama nedenine dayalı olarak davacı adına koruma tedbirleri nedeniyle tazminat talebinde bulunduğu ve ilgili vekaletnamenin davacı vekiline, davacı adına dava açma hak ve yetkisini içerdiğinin anlaşılması ile birlikte beraat kararının kesinleşmesinden sonra veya öncesinde vekilin davacı tarafından azledildiğine ilişkin azilnamenin de bulunmadığının anlaşılması karşısında, tebliğnamedeki 1 numaralı bozma düşüncesine iştirak edilmemiştir.
+Yapılan incelemeye, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, davalı vekilinin yerinde görülmeyen sair temyiz itirazlarının reddine, ancak;
+Dava dilekçesinde tarih belirtilmeden faiz talep edilmesi karşısında, dava tarihi yerine, gözaltı tarihinden itibaren yasal faize hükmedilmesi,
+Kanuna aykırı olup, hükmün bu nedenle 5320 sayılı Kanunun 8/1. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA, ancak bu hususun yeniden yargılama yapılmaksızın aynı Kanunun 322. maddesine göre düzeltilmesi mümkün bulunduğundan, hüküm fıkrasının hükmolunan maddi ve manevi tazminat miktarına
+ilişkin bölümlerde yasal faize ilişkin kısımda yer alan ''gözaltı tarihi olan 19.12.2006'' ibaresi yerine, ''dava tarihi olan 27.03.2013'' ibaresinin yazılması suretiyle, sair yönleri usul ve kanuna uygun olan hükmün DÜZELTİLEREK ONANMASINA, 09.12.2014 tarihinde oybirliği ile karar verildi.
