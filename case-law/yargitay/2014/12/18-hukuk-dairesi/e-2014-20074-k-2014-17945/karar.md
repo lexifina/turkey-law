@@ -1,0 +1,14 @@
+18. Hukuk Dairesi 2014/20074 E. , 2014/17945 K.
+
+"İçtihat Metni"MAHKEMESİ : Asliye Hukuk Mahkemesi
+
+Dava dilekçesinde, Kamulaştırma Yasasının 4650 Sayılı Yasayla değişik hükümleri uyarınca, kamulaştırma bedelinin tespiti ve taşınmaz malın idare adına tescili istenilmiştir. Mahkemece davanın kabulüne karar verilmiş, hükmün temyiz incelemesi taraf vekillerince, incelemenin duruşmalı olarak yapılması ise davalı vekili tarafından yasal süresi içinde verilen temyiz dilekçesi ile istenilmekle taraflara yapılan tebligat üzerine duruşma için tayin olunan günde temyiz edenlerden davalı vekili Av... ve davacı vekili Av. ...geldiler. Gelen vekillerin sözlü açıklamaları dinlendikten sonra dosya eksiklik nedeniyle mahkemesine geri çevrilmiş, bu kez iade edilmekle dosyadaki bütün kağıtlar okunarak, tetkik hakiminin açıklamaları dinlenip, gereği düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+Dosyadaki yazılara, kararın dayandığı kanıtlarla yasal gerektirici nedenlere ve özellikle kanıtların takdirinde bir isabetsizlik görülmemesine göre sair temyiz itirazları yerinde değildir.
+Ancak;
+1-Yargıtay uygulamalarına göre, dikkate alınması gereken özel bir neden veya yanlış bulunmadığı takdirde ciddi istatistiki bilgilere dayandığı bilinen gıda tarım ve hayvancılık ilçe müdürlüğü verilerinin (dekar başına verim, üretim gideri ve toptan satış fiyatı) değerlendirmeye esas alınması gerekir. Şu kadar ki, üretim giderlerinin içerisine tarla kirası, genel idari giderler ve döner sermaye faizi gibi giderler dahil edilmemelidir.
+Bu itibarla; dosyada mevcut 2013 yılı Orhangazi Gıda, Tarım ve Hayvancılık İlçe Müdürlüğü verilerine göre, münavebeye alınan ürünlerden buğday, taze fasulye, domates, biber ve kavun-karpuzun üretim giderlerinin sırasıyla 235,70 TL, 711,30 TL, 1.337,40 TL, 1.718,20 TL ve 757,40 TL olduğu belirtildiği halde buna tarla kirası, döner sermaye faizi ve genel idari giderler gibi unsurlar eklenmek suretiyle bedel tespit edilmesi,
+2-Dava konusu taşınmazın Bursa-Yalova-İstanbul yoluna ve Orhangazi, İznik, Gemlik İlçe merkezlerine yakın olması, sanayi yapıları vs. yapılabilme imkanı, bölgede ihracat yapan firmaların soğuk hava depoları ile imalathanelerin bulunması gibi hususların tarım arazisi niteliğindeki taşınmazın değerinde en fazla %30 oranında objektif değer artışına neden olabileceği düşünülmeden, bu oranı %40 olarak uygulayan bilirkişi raporuna göre karar verilmesi,
+Doğru görülmemiştir.Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA, Yargıtay duruşmasında vekille temsil edilen davalı ve davacı yararına takdir edilen 1.100,00 TL vekalet ücretinin davalıdan alınarak davacı tarafa, davacıdan alınarak davalı tarafa verilmesine, temyiz peşin harcının istek halinde temyiz edenlerden davalı tarafa iadesine, 09.12.2014 gününde oybirliğiyle karar verildi.
