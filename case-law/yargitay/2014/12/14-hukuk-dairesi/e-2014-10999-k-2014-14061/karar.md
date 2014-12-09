@@ -1,0 +1,6 @@
+14. Hukuk Dairesi 2014/10999 E. , 2014/14061 K.
+
+"İçtihat Metni"
+Davacı vekili tarafından, davalılar aleyhine 17.07.2009 gününde verilen dilekçe ile tapu iptali ve tescil ikinci kademede tazminat istenmesi üzerine yapılan muhakeme sonunda; davanın davalı ... yönünden pasif husumet yokluğu nedeniyle reddine, diğer davalı ... yönünden tazminat isteminin kısmen kabulüne dair verilen 19.11.2013 günlü hükmün Yargıtayca, duruşmalı olarak incelenmesi davacı ... vekili tarafından istenilmekle, tayin olunan 09.12.2014 günü için yapılan tebligat üzerine temyiz eden davacı ... vekili ile karşı taraftan davalılar vekili Av. ... geldiler. Açık duruşmaya başlandı. Süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra gelen tarafların sözlü açıklamaları dinlendi. Duruşmanın bittiği bildirildi. İş karara bırakıldı. Bilahare dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+_K A R A R_
+Yapılan yargılamaya, toplanan delillere ve dosya içeriğine göre, mahkeme kararı ve dayandığı gerekçeler usul ve yasaya uygun bulunduğundan yerinde olmayan temyiz itirazlarının reddiyle hükmün ONANMASINA, 1.100 TL Yargıtay duruşma vekalet ücretinin davacıdan alınarak davalılara verilmesine, aşağıda yazılı onama harcının temyiz edene yükletilmesine, 09.12.2014 tarihinde oybirliği ile karar verildi.
