@@ -1,0 +1,16 @@
+22. Hukuk Dairesi 2014/32670 E. , 2014/34971 K.
+
+"İçtihat Metni"
+Y A R G I T A Y İ L A M I
+
+MAHKEMESİ : Ankara 15. İş Mahkemesi
+TARİHİ : 18/09/2014
+NUMARASI : 2013/433-2014/686
+
+DAVA : Davacı, kıdem, ihbar tazminatı ile yıllık izin ücreti alacaklarının ödetilmesine karar verilmesini istemiştir.
+Mahkeme, isteği kısmen hüküm altına almıştır.
+Hüküm süresi içinde davalılar avukatları tarafından temyiz edilmiş olmakla, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten sonra dosya incelendi, gereği konuşulup düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+Dosyadaki yazılara, kararın dayandığı delillerle kanuni gerektirici sebeplere ve özellikle delillerin takdirinde bir isabetsizlik görülmemesine göre, yerinde bulunmayan bütün temyiz itirazlarının reddi ile usul ve kanuna uygun olan hükmün ONANMASINA, 09.12.2014 gününde oybirliği ile karar verildi.
