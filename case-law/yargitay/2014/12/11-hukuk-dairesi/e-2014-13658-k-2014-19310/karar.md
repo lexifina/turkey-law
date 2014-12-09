@@ -1,0 +1,11 @@
+11. Hukuk Dairesi 2014/13658 E. , 2014/19310 K.
+
+"İçtihat Metni"MAHKEMESİ :TİCARET MAHKEMESİ
+
+Taraflar arasında görülen davada ... (Kapatılan) 35. Asliye Ticaret Mahkemesi’nce verilen 08/05/2013 gün ve 2013/3-2013/127 sayılı kararı bozan Daire’nin 17/03/2014 gün ve 2013/17282-2014/5056 sayılı kararı aleyhinde davalı vekili ile davalılardan fer'i müdahil TMSF vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği görüşülüp düşünüldü:
+Davacı vekili, müvekkillerinin ...’ta açılmış mevduat hesaplarının davalı banka çalışanlarının yönlendirmesi, doğru bilgi vermemesi ve yüksek faiz vaadleri ile kandırılarak ...hesaplarına aktarıldığını, aslında paranın davalı banka tarafından kullanıldığını, bu durumun ceza yargılaması ile de açıklığa kavuştuğunu, davalı bankanın güven ve vekalet ilişkisini kötüye kullanarak müvekkillerinin parasını hileli davranışlarla iradeleri sakatlanarak güvencesiz hesaplara geçirdiğini, dolayısı ile oluşan zarardan davalı bankanın sorumlu olduğunu ileri sürerek, 15.404,00 TL'nin 13.12.1999 tarihinden itibaren avans faizi ile birlikte davalıdan tahsilini talep ve dava etmiştir.
+Davalı vekili, davanın reddini istemiştir.
+Mahkemece, davanın kabulüne dair verilen karar davalı vekili ile feri müdahil TMSF vekilinin temyizi üzerine Dairemizce onanmıştır.
+Bu kez davalı vekili ile davalılardan fer'i müdahil TMSF vekili karar düzeltme isteminde bulunmuştur.
+Yargıtay ilamında benimsenen gerektirici sebeplere göre, davalı vekili ile davalılardan fer'i müdahil vekilinin HUMK’nın 440. maddesinde sayılan hallerden hiçbirini ihtiva etmeyen karar düzeltme isteğinin reddi gerekir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davalı vekili ile davalılardan fer'i müdahil vekilinin karar düzeltme isteğinin HUMK’nın 442. maddesi gereğince REDDİNE, ödediği karar düzeltme harcının isteği halinde karar düzeltme isteyen davalıya iadesine, karar düzeltme isteyen fer'i müdahil TMSF harç ve cezadan muaf olduğundan harç ve ceza alınmasına mahal olmadığına, 09/12/2014 tarihinde oybirliğiyle karar verildi.
