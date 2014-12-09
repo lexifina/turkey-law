@@ -1,0 +1,6 @@
+14. Hukuk Dairesi 2014/10159 E. , 2014/14069 K.
+
+"İçtihat Metni"
+Davacı vekili tarafından, davalı aleyhine 31.05.2010 gününde verilen dilekçe ile ipotek bedelinin uyarlanması ve tahsili, birleştirilen davada ise davacı ... vekili tarafından 21.09.2012 günlü dilekçe ile davalılar ve ... aleyhine ipoteğin fekki istenmesi üzerine yapılan muhakeme sonunda; asıl davanın kısmen kabulüne, birleştirilen davanın kabulüne dair verilen 21.11.2013 günlü hükmün Yargıtayca, duruşmalı olarak incelenmesi asıl dava davacıs vekili ile duruşmasız temyizi davalı-davacı ... vekili ve asli müdahil vekili tarafından istenilmekle, tayin olunan 09.12.2014 günü için yapılan tebligat üzerine temyiz eden asıl davacı vekili gelmedi. Karşı taraf davalı-davacı ... vekili Av. ... geldi. Açık duruşmaya başlandı. Süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra gelen tarafın sözlü beyanı dinlendi. Duruşmanın bittiği bildirildi. İş karara bırakıldı. Bilahare dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+K A R A R
+Yapılan yargılamaya, toplanan delillere ve dosya içeriğine göre, mahkeme kararı ve dayandığı gerekçeler usul ve yasaya uygun bulunduğundan yerinde olmayan temyiz itirazlarının reddiyle hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edene yükletilmesine, 09.12.2014 tarihinde oybirliği ile karar verildi.
