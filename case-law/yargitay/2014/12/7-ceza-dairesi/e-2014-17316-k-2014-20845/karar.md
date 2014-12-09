@@ -1,0 +1,8 @@
+7. Ceza Dairesi 2014/17316 E. , 2014/20845 K.
+
+"İçtihat Metni"Tebliğname No : K.Y.B. - 2014/172749
+
+Azami yüklü ağırlığın aşılması eyleminden kabahatli S.. U.. hakkında, 2918 sayılı Karayolları Trafik Kanunu'nun 65/1-b maddesi uyarınca 2.558,00 Türk lirası idari para cezası uygulanmasına dair Ulaştırma, Denizcilik ve Haberleşme Bakanlığı VI.Bölge Müdürlüğünün 11/09/2013 tarihli ve GM-137278 sayılı idari para cezası karar tutanağına karşı yapılan başvurunun reddine ilişkin Antalya 6.Sulh Ceza Mahkemesinin 20/12/2013 tarihli ve 2013/1323 değişik sayılı kararı aleyhine Yüksek Adalet Bakanlığından verilen 28/04/2014 gün ve 28761 sayılı kanun yararına bozma istemini içeren dava dosyası Yargıtay Cumhuriyet Başsavcılığının 12/05/2014 gün ve KYB. 2014-17249 sayılı ihbarnamesi ile daireye verilmekle okundu.
+Mezkür ihbarnamede;
+Dosya kapsımana göre, muteriz vekilinin dosyaya sunduğu bilgi ve belgelerden anlalışalacağı uzere suça konu 07 GZ 144 plaka sayılı aracın azami yüklü gerçek ağırlığının 25.000 kg olması ve ceza tutanaığının düzenlendiği tarihte de 20.700 kg azami yüklü ağırlığa sahip olması karşısında, başvurunun kabulü yerine yazılı şekilde reddine karar verilmesinde isabet görülmemiş ve 5271 sayılı Ceza Muhakemesi Kanununun 309. maddesi uyarınca anılan kararın bozulması lüzumu kanun yararına bozmaya atfen ihbar olunmuş bulunmakla Türk Milleti adına gereği görüşülüp düşünüldü;
+Yargıtay Cumhuriyet Başsavcılığının kanun yararına bozma istemine dayanan ihbarname içeriği yerinde görüldüğünden Antalya, 6. Sulh Ceza Mahkemesi'nin 20.12.2013 gün ve 2013/1323 Değişik iş sayılı kararının CMK'nun 309/4-d maddesi uyarınca BOZULMASINA, cezanın kaldırılmasına, 09/12/2014 gününde oybirliğiyle karar verildi.
