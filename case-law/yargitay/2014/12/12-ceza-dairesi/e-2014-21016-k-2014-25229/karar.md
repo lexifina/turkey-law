@@ -1,0 +1,4 @@
+12. Ceza Dairesi 2014/21016 E. , 2014/25229 K.
+
+"İçtihat Metni"Dairemizce verilen 09.07.2014 gün ve 2013/23236 Esas, 2014/16921 sayılı Karara Yargıtay Cumhuriyet Başsavcılığınca itiraz edilmekle,
+02.07.2012 gün ve 6352 sayılı Kanun'un 99. maddesi ile 5271 sayılı CMK'nın 308. maddesine eklenen (2) ve (3). fıkra hükümleri uyarınca itiraz konusu değerlendirilip, sanık müdafiinin 18.12.2012 tarihli 12. celsede, hükmün açıklanmasının geri bırakılmasını kabul etmediğine ilişkin açık beyanı karşısında, Dairemizce verilen hükmün sonuç itibariyle doğru oldğu, önceki kararda değişiklik yapılmasını gerektiren herhangi bir nedenin bulunmadığı, konunun Yargıtay Ceza Genel Kurulunca sonuca bağlanmasının daha uygun olacağı anlaşıldığından, dosyanın Yargıtay Ceza Genel Kuruluna gönderilmesi için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 10.12.2014 tarihinde yapılan müzakerede oybirliğiyle karar verildi.
