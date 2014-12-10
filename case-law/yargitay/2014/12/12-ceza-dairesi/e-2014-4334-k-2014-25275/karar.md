@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2014/4334 E. , 2014/25275 K.
+
+"İçtihat Metni"Mahkemesi :Sulh Ceza Mahkemesi
+Suç :Trafik güvenliğini tehlikeye sokma
+Hüküm :TCK'nın 179/3-2, 62, 53/1-3, 58/6-7-8. maddeleri gereğince mahkûmiyet
+
+Trafik güvenliğini tehlikeye sokma suçundan sanığın mahkûmiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Gerekçeli karar başlığında, CMK’nın 232/2-c maddesi uyarınca suçun işlendiği zaman diliminin gösterilmemesi mahallinde tamamlanabilir eksiklik olarak kabul edilmiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın, sair temyiz itirazlarının reddine, ancak;
+TCK'nın 6. maddesi uyarınca; itiyadi suçlu deyiminin, kasıtlı bir suçun temel şeklini ya da daha ağır veya daha az cezayı gerektiren nitelikli şekillerini bir yıl içinde ve farklı zamanlarda ikiden fazla işleyen kişiyi; suçu meslek edinen kişinin, kısmen de olsa geçimini suçtan elde ettiği kazançla sağlamaya alışmış kişiyi; örgüt mensubu suçlunun da, bir suç örgütünü kuran, yöneten, örgüte katılan veya örgüt adına diğerleriyle birlikte veya tek başına suç işleyen kişiyi ifade etmesi karşısında, sanık hakkında TCK'nın 58/8. maddesinin uygulanma şartlarının gerçekleşmediği, mükerrir olan sanık hakkında hükmolunun cezanın TCK'nın 58/6. maddesi gereğince, mükerrirlere özgü infaz rejimine göre çektirilmesine ve TCK'nın 58/7. maddesine göre, kararda hükümlü hakkında mükerrirlere özgü infaz rejiminin ve cezanın infazından sonra denetimli serbestlik tedbirinin uygulanacağının belirtilmesiyle yetinilmesi gerekirken, ayrıca uygulanma şartları oluşmayan TCK'nın 58/8. maddesine de yer verilmesi,
+Kanuna aykırı olup, hükmün bu nedenlerle 5320 sayılı Kanun'un 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA; ancak, yeniden yargılamayı gerektirmeyen bu hususlarda, aynı Kanun'un 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden hüküm fıkrasının 8. paragrafında yer alan “58/6-7-8” ibaresinin “58/6-7” olarak değiştirilmesi suretiyle, sair yönleri usul ve kanuna uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 10.12.2014 tarihinde oybirliğiyle karar verildi.
