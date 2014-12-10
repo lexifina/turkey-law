@@ -1,0 +1,16 @@
+15. Ceza Dairesi 2014/17655 E. , 2014/20936 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Yaralama, mala zarar verme
+HÜKÜM : Beraat, mahkumiyet, hükmün açıklanmasının geri bırakılması
+
+Dosya incelenerek gereği düşünüldü;
+1-Sanık ... hakkında yaralama ve mala zarar suçlarından kurulan beraat hükmüne yönelik sanık müdafinin vekalet ücretiyle sınırlı temyiz isteminin incelenmesinde;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, yerinde görülmeyen temyiz itirazlarının reddine, ancak;
+1136 sayılı Avukatlık Kanunu'nun 168. maddesi ile hüküm tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi'nin 13/5. maddesi gereğince, beraat eden ve kendisini vekille temsil ettiren sanık lehine maktu avukatlık ücretine hükmedilmesi gerektiğinin gözetilmemesi,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz itirazları yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Kanun’un 8/1. maddesine istinaden uygulanması gereken 1412 sayılı CMUK’nın 321. maddesi uyarınca BOZULMASINA, ancak yeniden duruşma yapılması gerektirmeyen bu hususun aynı kanunun 322. maddesi gereğince düzeltilmesi mümkün bulunduğundan, hüküm fıkrasına "Sanığın kendisini vekil ile temsil ettirdiği anlaşıldığından, hüküm tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi hükümlerine göre belirlenen 1.200 TL vekâlet ücretinin hazineden alınarak sanığa verilmesi" fıkrasının eklenmesi suretiyle hükmün DÜZELTİLEREK ONANMASINA,
+2-Sanıklar ... ve ... hakkında yaralama suçundan kurulan hükmün açıklanmasının geri baırakılmasına dair karara yönelik sanık müdafinin temyiz isteminin incelenmesinde;
+5271 sayılı CMK'nın 231. maddesine göre verilen ve davayı sonuçlandırıcı nitelikte olmayan "hükmün açıklanmasını geri bırakılmasına" ilişkin karara karşı aynı kanunun 231/12. maddesine göre itiraz yolu açık olup temyiz olanağı bulunmadığından 5271 sayılı CMK'nın 264. maddesi uyarınca kabul edilebilir bir başvuruda kanun yolunda merciin belirlenmesinde yanılma, başvuran sanığın haklarını ortadan kaldırmayacağından temyiz dilekçesinin itiraz
+dilekçesi olarak kabulü ile görevli ve yetkili ilk derece mahkemesince itiraz konusunda inceleme yapılması için, dosyanın incelenmeksizin iade edilmek üzere Yargıtay Cumhuriyet Başsavcılığı'na GÖNDERİLMESİNE,
+3-Sanık ... hakkında yaralama ve mala zarar verme suçlarından kurulan mahkumiyet, sanık ... hakkında mala zarar verme suçundan kurulan mahkumiyet hükmüne yönelik sanıklar müdafinin temyiz isteminin incelenmesinde;
+Hükmolunan cezanın miktar ve türüne göre karar tarihi itibariyle; 5320 sayılı Ceza Muhakemesi Kanunu'nun Yürürlük ve Uygulama Şekli Hakkındaki Kanuna, 6217 sayılı Yargı Hizmetlerinin Hızlandırılması Amacıyla Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanun'un 26. maddesiyle eklenen geçici 2. maddesi uyarınca, doğrudan verilen 3.000 TL ve altında kalan adli para cezalarının temyizinin mümkün olmaması karşısında, sanıklar müdafinin temyiz isteminin 5320 sayılı Kanun'un 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK'nın 317. maddesi gereğince REDDİNE, 10.12.2014 tarihinde oybirliği ile karar verildi.
