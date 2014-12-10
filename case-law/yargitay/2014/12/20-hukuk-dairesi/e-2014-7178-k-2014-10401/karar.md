@@ -1,0 +1,5 @@
+20. Hukuk Dairesi 2014/7178 E. , 2014/10401 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+Dosya kapsamına, sav ve savunmaya, mahkemece saptanan hukukî niteliğe göre uyuşmazlık, kişiler ile Hazine, köy tüzel kişiliği ve başka kişi arasında kadastro tesbitine itirazdan kaynaklı olup, çekişmeli 184 ada 9 parsel hali arazi niteliği ile Hazine, 184 ada 7 parsel çeşme ve arsası niteliği ile köy tüzel kişiliği, 184 ada 8 parsel ise tarla niteliği ile davalı gerçek kişi adına tesbit gördüğü, Orman Yönetiminin davada taraf olmadığı, orman iddiası bulunmadığı gibi, taşınmazın sınırında orman olmadığından, orman araştırmasını gerektirir bir durum yoktur. 2797 sayılı Yargıtay Kanununun 14. maddesi ve Yargıtay Büyük Genel Kurulunun 21.01.2014 gün ve 2014/1 sayılı kararı uyarınca temyiz incelemesi Yargıtay 16. Hukuk Dairesine ait olup, Dairemizin görevi dışındadır.
+SONUÇ: Yukarıda açıklanan nedenlerle; dosyanın görevli Yargıtay 16. Hukuk Dairesi Başkanlığına gönderilmesine 10/12/2014 gününde oy birliği ile karar verildi.
