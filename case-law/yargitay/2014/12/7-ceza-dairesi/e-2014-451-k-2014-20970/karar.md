@@ -1,0 +1,15 @@
+7. Ceza Dairesi 2014/451 E. , 2014/20970 K.
+
+"İçtihat Metni"Tebliğname No : 7 - 2013/339521
+MAHKEMESİ : Cizre 1. Asliye Ceza Mahkemesi
+TARİHİ : 05/07/2011
+NUMARASI : 2010/2 (E) ve 2011/459 (K)
+SUÇ : 4733 Sayılı Yasaya Muhalefet
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Sanığın suç tarihinde düzenlenen adli sicil kaydına göre 3167 sayılı yasaya muhalefet suçundan verilmiş mahkumiyetlerinin, 20.12.2009 tarihli Resmi Gazetede yayımlanarak yürürlüğe giren 5941 sayılı Çek Kanunu ile 3167 sayılı yasa yürürlükten kaldırılarak yeni düzenlemeler getirildiği ve suç olmaktan çıkartıldığı anlaşılmakla, ayrıntıları Yargıtay Ceza Genel Kurulu'nun 03.02.2009 gün ve 2008-250 Esas, 2009/13 Karar sayılı ilamında açıklandığı üzere adli sicilden silinme koşulları oluşan mahkumiyetin hükmün açıklanmasının geri bırakılması uygulamasında yasal engel oluşturmayacağı gözetilerek, sanık hakkında “tekerüre esas sabıkası bulunduğu ve şartları oluşmadığı” şeklindeki yetersiz ve yasal olmayan gerekçe ile hükmün açıklanmasının geri bırakılmasına yer olmadığına karar verilmiş ise de; kamu zararı giderilmediğinin anlaşılması karşısında anılan husus bozma nedeni yapılmamıştır.
+Sair itirazlar yerinde değil ise de;
+1-Suç tarihi ve ele geçen eşyanın niteliğine göre, sanığın ele geçen sigaralar yönünden 5752 sayılı Yasa ile değişik 4733 sayılı Yasa'nın 8/4.fıkrası gereğince, ele geçen diğer eşyalar yönünden 5607 sayılı Yasanın 3/5.maddeleri gereğince ayrı ayrı cezalandırılmasına karar verilmesi gerektiği düşünülmeden, 5607 sayılı Yasaya muhalefetten yazılı şekilde hüküm kurulması,
+2- 3167 sayılı yasa yürürlükten kaldırılarak yeni düzenlemeler getirildiği ve suç olmaktan çıkarıldığından sanık hakkında tekerrür hükümlerinin uygulanamayacağının gözetilmemesi,
+3- Mahkemece sanık hakkında tayin edilen hapis cezasına ilişkin ertelememe gerekçesi olarak "sanığın tekerrüre esas sabıkanın bulunduğu ve şartları oluşmadığından cezanın ertelenmesine yer olmadığına" karar verilmiş ise de, sanığın suç tarihinde düzenlenen adli sicil kaydına göre 3167 sayılı yasaya muhalefet suçundan verilmiş mahkumiyetlerinin, 20.12.2009 tarihli Resmi Gazetede yayımlanarak yürürlüğe giren 5941 sayılı Çek Kanunu ile 3167 sayılı yasa yürürlükten kaldırılarak yeni düzenlemeler getirildiği ve suç olmaktan çıkartıldığı, anlaşılmakla, ayrıntıları Yargıtay Ceza Genel Kurulu'nun 03.02.2009 gün ve 2008-250 Esas -2009/13 Karar sayılı İlamında açıklandığı üzere adli sicilden silinme koşulları oluşan ilamların erteleme müessesine engel teşkil etmediği gözetilmeden, adli sicil kaydının varlığının esas alması ve başka bir gerekçe de gösterilmeden hapis cezasının yasal olmayan gerekçe ile ertelenmesine yer olmadığına karar verilmesi,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı yasanın 8/1.maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321.maddesi uyarınca BOZULMASINA, sanığın cezada kazanılmış hakkının saklı tutulmasına, 10.12.2014 günü oybirliğıyle karar verildi.
