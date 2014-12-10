@@ -1,0 +1,10 @@
+3. Ceza Dairesi 2014/22637 E. , 2014/41170 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Ceza Mahkemesi
+HÜKÜM : Mahkumiyetine dair
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü;
+Yerinde görülmeyen diğer temyiz itirazlarının reddine, ancak;
+Sanık hakkında tekerrüre esas alınan ...Sulh Ceza Mahkemesinin 22/04/2009 tarih ve 2008/559 Esas, 2009/334 Karar sayılı ilamı ile verilen mahkumiyet hükmünün 5320 Sayılı Yasanın 8/1. maddesi uyarınca halen yürürlükte bulunan CMUK'un 305/2. maddesi uyarınca kesin nitelikte olup mükerrirliğe esas alınamayacağı, ancak sanığın adli sicil kaydında bulunan ... Asliye Ceza Mahkemesinin 24/12/2009 tarih ve 2009/783 Esas, 2009/939 Karar sayılı ilamı ile verilen erteli hapis cezasına ilişkin mahkumiyet hükmünün tekerrüre esas alınması gerektiğinin gözetilmemesi,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten 5320 sayılı Yasanın 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK'un 321. maddesi uyarınca istem gibi BOZULMASINA, ancak bu husus yeniden yargılamayı gerektirmediğinden CMUK’un 322. maddesi gereğince, hüküm fıkrasının tekerrür uygulanmasına ilişkin kısmının çıkartılarak yerine ".... Asliye Ceza Mahkemesinin 24/12/2009 tarih ve 2009/783 Esas, 2009/939 Karar sayılı ilamı ile verilen erteli hapis cezasına ilişkin mahkumiyet hükmünün tekerrüre esas alınmasına, sanık hakkında 5237 sayılı TCK'nin 58/6.maddesi uyarınca mükerrirlere özgü infaz rejimi ve cezanın infazından sonra denetimli serbestlik tedbiri uygulanmasına, 1412 sayılı CMUK'un 326/son maddesi uyarınca aleyhe değiştirmeme ilkesi gözetilerek 5275 sayılı Yasanın 108/2. maddesi gereğince mükerrir olan sanık hakkında koşullu salıverme süresine eklenecek miktarın, ...Sulh Ceza Mahkemesinin 22/04/2009 tarih ve 2008/559 Esas, 2009/334 Karar sayılı ilamı esas alınarak belirlenmesine" cümlesinin eklenmesi ve diğer kısımların aynen bırakılması suretiyle hükmün DÜZELTİLEREK ONANMASINA, 10.12.2014 gününde oybirliğiyle karar verildi.
