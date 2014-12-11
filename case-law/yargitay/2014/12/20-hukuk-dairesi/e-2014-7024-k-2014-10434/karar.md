@@ -1,0 +1,11 @@
+20. Hukuk Dairesi 2014/7024 E. , 2014/10434 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+Taraflar arasındaki davanın yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı Hazine tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+Kadastro sırasında ... Köyü 101 ada 5, 9, 13, 16, 22 ve 24 parsel sayılı taşınmazlar sırası ile 4289.98 m2, 1877.25 m2, 5375.24 m2, 716.97 m2, 4320.82 m2 ve 3868.31 m2 yüzölçümleri ve tarla niteliği ile kazandırıcı zamanaşımı zilyetliği nedeniyle davalı adına tespit edilmiştir.
+Davacı Hazine, taşınmazların firari ve mütegayyip kişilerden kaldığını ve bu nitelikteki taşınmazların 3402 sayılı Kanunun 18. maddesine göre Devletin mülk ve tasarrufunda bulunması gerektiğini ileri sürerek, tespitin iptali ile taşınmazların Hazine adına tescili istemiyle dava açmıştır.
+Mahkemece, açılan davanın reddi ile dava konusu taşınmazların kadastro tutanağında belirtildiği gibi tapuya tesciline karar verilmiş, hüküm davacı Hazine tarafından temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya göre dava, kadastro tespitine itiraza ilişkindir.
+Çekişmeli taşınmazların bulunduğu yerde, arazi kadastrosu 3402 sayılı Kanunun 5304 sayılı Kanun ile değişik 4. maddesi hükmüne göre yapılmış ve 17/01/2008 - 18/02/2008 tarihleri arasında ilân edilmiştir.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye, uzman orman bilirkişi tarafından eski tarihli hava fotoğrafları ve memleket haritasına dayalı olarak yöntemine uygun biçimde yapılan inceleme ve araştırmada, çekişmeli taşınmazların orman sayılmayan yerlerden olduğu, davacı Hazine adına oluşturulan toprak tevzii tapuları kapsamında kalmadığı ve adına tescil kararı verilen davalı yararına 3402 sayılı Kanunun 14. maddesinde yazılı kazandırıcı zamanaşımı zilyetliği yoluyla taşınmaz edinme koşullarının oluştuğu belirlenerek yazılı biçimde hüküm kurulmasında bir isabetsizlik bulunmadığına göre, yerinde görülmeyen temyiz itirazlarının reddi ile usûl ve kanuna uygun olan hükmün ONANMASINA, Harçlar Kanununun değişik 13/j maddesi gereğince harç alınmasına yer olmadığına 11/12/2014 gününde oy birliği ile karar verildi.
