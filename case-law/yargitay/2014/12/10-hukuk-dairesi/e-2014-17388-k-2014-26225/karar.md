@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2014/17388 E. , 2014/26225 K.
+
+"İçtihat Metni"
+Sosyal Güvenlik Kurumu Başkanlığı adına Av. ... .... ... arasındaki dava hakkında Siirt 1. Asliye Hukuk (İş) Mahkemesi'nden verilen 28.02.2013 günlü ve 2013/46 E. 2013/81 K. sayılı hükmün, davalı vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+İlk geri çevirme kararımızda okunaklı ilk peşin sermaye değeri tablosu istememize rağmen kurumca tüm gelirin peşin sermaye değer tablosunun gönderildiği ve sigortalının vefat ettiğinin kalemle şerh düşüldüğü görülmekle, gecikmeye ve yeni bir geri çevirmeye mahal verilmeksizin, okunaklı ilk peşin sermaye değeri tablosu kurumdan celb edilip, sigortalının vefat edip etmediği belirlenerek, vefat etmiş ise fiili ödeme miktarı da kurumdan sorulup yazı cevapları kontrol edildikten sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, temyiz itirazlarının bu noksanlık giderilip dosya geldikten sonra incelenmesine, 11.12.2014 gününde oybirliğiyle karar verildi.
