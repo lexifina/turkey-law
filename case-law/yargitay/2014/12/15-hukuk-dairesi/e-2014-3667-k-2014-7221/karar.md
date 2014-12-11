@@ -1,0 +1,13 @@
+15. Hukuk Dairesi 2014/3667 E. , 2014/7221 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Hukuk Hakimliği
+
+Yukarıda tarih ve numarası yazılı hükmün temyizen tetkiki davacı ile davalılar ..., Sosyal Güvenlik Kurumu Başkanlığı vekillerince istenmiş ve temyiz dilekçelerinin süresi içinde verildiği anlaşılmış olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+
+- K A R A R -
+
+Dava, eser sözleşmesinden kaynaklanan, ilgili yönetmelikte belirtilen yer dışına döküm yapıldığı gerekçesiyle haksız kesilen ceza bedelinin tahsili istemine ilişkin olup, davalı taraf davanın reddini savunmuş, mahkemece davanın davalı ... yönünden kabulüne, diğer davalılar yönünden reddine dair verilen karar davacı ile davalılardan SGK ve belediye vekillerince süresinde temyiz edilmiştir.
+1-Dosyadaki yazılara, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere ve özellikle delillerin takdirinde bir isabetsizlik bulunmamasına göre, davalı ... ile SGK'nın tüm, davacının ise aşağıdaki bendin kapsamı dışında kalan sair temyiz itirazları yerinde görülmemiş, reddi gerekmiştir.
+2-Karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi'nin 3/2 maddesinde “Müteselsil sorumluluk da dahil olmak üzere, birden fazla davalı aleyhine açılan davanın reddinde, ret sebebi ortak olan davalılar vekili lehine tek, ret sebebi ayrı olan davalılar vekili lehine ise her ret sebebi için ayrı ayrı avukatlık ücretine hükmolunur.” hükmüne yer verilmiştir.
+Hal böyle olunca, mahkemece haklarındaki dava reddolunan davalı SGK ile DSİ yönünden bu davalılar yararına tek vekâlet ücretine hükmedilmesi gerekirken, ayrı ayrı vekâlet ücretine hükmedilmesi doğru değildir. Kararın bu nedenle bozulması gerekirse de, bu yanlışlığın giderilmesi yeniden yargılama yapılmasını gerektirmediğinden, 6100 sayılı HMK'nın geçici 3. maddesi yollaması ile 1086 sayılı HUMK'nın 438/VII. maddesi gereğince kararın düzeltilerek onanması uygun bulunmuştur.
+SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle davalı ... ile SGK'nın tüm, davacı vekilinin ise sair temyiz itirazlarının reddine, 2. bent uyarınca kabulüyle kararın hüküm fıkrasının 5 numaralı bendinin dördüncü satırındaki "ayrı ayrı" kelimelerinin karar metninden çıkartılmak suretiyle hükmün değiştirilmiş bu şekliyle DÜZELTİLEREK ONANMASINA, aşağıda yazılı bakiye 16.071,00 TL temyiz ilam harcının temyiz eden davalı ...'ndan alınmasına, ödediği temyiz peşin harcının istek halinde temyiz eden davacıya geri verilmesine, 5502 sayılı Sosyal Güvenlik Kurumu Kanunu’nun 36. maddesi gereğince Sosyal Güvenlik Kurumu Başkanlığı harçtan muaf olduğundan davalı Kurum'dan harç alınmasına yer olmadığına, karara karşı tebliğ tarihinden itibaren 15 gün içinde karar düzeltme isteminde bulunulabileceğine 11.12.2014 gününde oybirliğiyle karar verildi.
