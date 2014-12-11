@@ -1,0 +1,11 @@
+11. Hukuk Dairesi 2014/17493 E. , 2014/19479 K.
+
+"İçtihat Metni"MAHKEMESİ :TİCARET MAHKEMESİ
+
+Taraflar arasında görülen davada İstanbul (Kapatılan) ... Asliye Ticaret Mahkemesi’nce verilen 18/07/2013 tarih ve 2013/194-2013/277 sayılı kararın Yargıtayca incelenmesi davalı vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, davalının TSE belgelerinin kullanılması için sözleşmeler imzaladığını, davalının sahip olduğu TSE belgeleri nedeniyle düzenlenen faturaları teslim aldığını ancak ödemediğini, başlatılan takibe de haksız olarak itiraz ettiğini ileri sürerek, itirazın iptalini, takibin devamını, davalı aleyhine %40 oranında icra inkar tazminatına hükmedilmesini talep ve dava etmiştir.
+Davalı vekili, müvekkili hakkında davacı tarafından başka icra dairelerinde de takipler yapıldığını, mükerrer dosya bulunabileceği düşüncesiyle takip dosyasına itiraz edildiğini savunarak, davanın reddini ve davacı aleyhine %40 oranında tazminata hükmedilmesini istemiştir.
+Mahkemece, taraflar arasında imzalanan 8 adet tip sözleşme çerçevesinde TSE belgelerinin davalıya verildiği, davalının fatura kapsamına itiraz etmediği, birim fiyatları için belirlenen 15 gün ve fatura için belirlenen 1 ay içinde itirazlarını sunmadığı, davacı alacağının ispatlandığı gerekçesiyle, davanın kabulüne, davaya konu icra takibine davalının itirazının iptaline, takip tarihine göre % 40 icra inkar tazminatının davalıdan tahsiline karar verilmiştir.
+Kararı, davalı vekili temyiz etmiştir.
+Dava dosyası içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre, davalı vekilinin tüm temyiz itirazları yerinde değildir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davalı vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı bakiye 756,95 TL temyiz ilam harcının temyiz eden davalıdan alınmasına, 11/12/2014 tarihinde oybirliğiyle karar verildi.
