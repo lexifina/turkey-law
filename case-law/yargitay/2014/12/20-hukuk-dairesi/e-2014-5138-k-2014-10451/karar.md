@@ -1,0 +1,10 @@
+20. Hukuk Dairesi 2014/5138 E. , 2014/10451 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+Taraflar arasındaki davadan dolayı yerel mahkemece verilen hüküm, davalılar Hazine ve Orman Yönetimi ile davacılardan ... tarafından temyiz edilmekle, dosya incelendi gereği düşünüldü:
+K A R A R
+Temyiz incelemesi yapılabilmesi için;
+1) Dava konusu taşınmazlara komşu, ... Köyü 108 ada 2, 102 ada 2, 3, 4 ve 5, 103 ada 7 nolu parsellere ilişkin kesinleşme şerhli kadastro tutanak örnekleri ile dayanak tapu ve vergi kayıtlarının, davalı iseler; dava dosyaları aslının, kadastroca oluşturulan tapu kayıtlarının, hükmen tescilli ise tescil dosyaları aslının bulunduğu yerden getirtilerek dosya arasına konulması,
+2) Dosyanın hükme esas alınan raporu düzenleyen fen ve orman bilirkişilerine verilerek, memleket haritaları ve hava fotoğrafları ölçeğinin, kadastro paftası ölçeğine, yine kadastro paftası ölçeğinin de memleket haritaları ve hava fotoğrafları ölçeğine bilgisayar ortamında (Net-Cad veya benzeri programlar kullanılarak) çevrildikten sonra ( 1/5000, 1/10.000 ve 1/25.000 ölçekli olarak), davacı ... adına tescile karar verilen 103 ada (1C) ile gösterilen 2699,77 m2'lik taşınmazın her iki harita komşu ve yakın komşu parselleri de gösterecek şekilde birbiri üzerine aplike edilmek suretiyle, çekişmeli taşınmazların konumunu, kullanılıp kullanılmadığı, hangi tarihte kullanılmaya başlandığı, üzerindeki bitki örtüsü, üzerindeki ağaçların cinsi, yaşı, dağılımı konusunda açıklamalı ve çevre parsellerle birlikte haritalar üzerinde gösterecekleri müşterek imzalı açıklamalı ek rapor kendilerinden alınarak,
+bu dosya içine konulması, ayrıca, dava dosyasının 6100 sayılı Kanunun geçici 3. maddesi atfıyla H.U.M.K.'nun 433/3. maddesi ve Hukuk Muhakemeleri Kanunu Yönetmeliğine uygun olarak tarih ve işlem sırasına göre düzenlenip, dizi pusulasına bağlandıktan sonra gönderilmesi gerekmektedir.
+SONUÇ: Değinilen eksiklikler giderilmek üzere, dosyanın yerel mahkemeye gönderilmesine 11/12/2014 günü oy birliği ile karar verildi.
