@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2014/134 E. , 2014/25344 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm : TCK’nın 85/1, 62, 51/1-3-6-7-8, 63. maddeleri uyarınca mahkumiyet,erteleme
+
+Taksirle öldürme suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii ve katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanığın idaresindeki araç ile gündüz vakti, meskun mahalde, alt geçiş çıkışında, seyrine göre yolun sağından, orta refüj üzerinden kaplamaya giren yayaya çarpması şeklinde gerçekleşen olayda; soruşturma aşamasında alınan bilirkişi raporu ve kovuşturma aşamasında alınan Adli Tıp Kurumu raporunun dosya ile uyumlu olduğu, sanığın kazanın meydana gelmesinde tali kusurlu olarak kabulünde isabetsizlik bulunmadığı gibi kusurun belirlenmesi hakimin takdirinde olup ve keşif yapılarak rapor alınmasının dosyaya bir yenilik katmayacağından, TCK'nın 53/6. maddesinin uygulanmasının da mahkemenin takdirinde olması nedeni ile tebliğnamede bu hususlarda bozma öneren görüşlere iştirak edilmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, incelenen dosya kapsamına göre, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine göre, sanık müdafiinin, eksik incelemeye; katılan vekilinin ceza miktarına ilişkin sair temyiz itirazlarının reddine, ancak;
+Yargıtay Ceza Genel Kurulu'nun 07/07/2009 tarih 2009/9-62-191 sayılı kararında da vurgulandığı üzere, taksirli suçlar açısından temel cezanın belirlenmesinde TCK'nın 61/1. maddesinin (f) bendinde yer alan "kastın ağırlığı" gerekçesine dayanılamayacağının gözetilmemesi,
+Kanuna aykırı olup, hükmün bu nedenle 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince BOZULMASINA; ancak, yeniden yargılamayı gerektirmeyen bu hususta aynı Kanunun 322. maddesi uyarınca karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden; sanığa verilen temel cezanın belirlenmesinde gösterilen diğer gerekçeler yasal ve yeterli olduğundan hükmün ilk fıkrasından “kastın yoğunluğu, suç sebepleri ve saikleri” ibarelerinin çıkartılması suretiyle, sair yönleri usul ve kanuna uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 11.12.2014 tarihinde oybirliği ile karar verildi.
