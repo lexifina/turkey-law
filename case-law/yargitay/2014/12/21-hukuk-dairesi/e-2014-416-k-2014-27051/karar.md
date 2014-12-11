@@ -1,0 +1,24 @@
+21. Hukuk Dairesi 2014/416 E. , 2014/27051 K.
+
+"İçtihat Metni"MAHKEMESİ : Sakarya İş Mahkemesi
+TARİHİ : 29/08/2013
+NUMARASI : 2011/390-2013/694
+
+Davacı, davalılardan işverene ait işyerinde geçen çalışmalarının tespitine karar verilmesini istemiştir.
+Mahkeme ilamında belirtildiği şekilde, isteğin kabulüne karar vermiştir.
+Hükmün davalılar vekilleri tarafından temyiz edilmesi üzerine temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+
+K A R A R
+
+Dava, davacının 10.08.2008-15.09.2009 tarihleri arasında, davalı işverenin Ukrayna ülkesindeki işyerinde geçen ve Kuruma bildirilmeyen sigortalı çalışmalarının tespiti istemine ilişkindir.
+Mahkemece, davanın kabulüne karar verilmiştir.
+Davanın yasal dayanağı 5510 sayılı Kanunun geçici 7/1’inci maddesi uyarınca uygulama alanı bulan mülga 506 sayılı Kanunun 7 ve 79’uncu maddeleri ve 5510 sayılı yasanın 10.maddesidir.
+Bu tür sigortalı hizmetlerin saptanmasına ilişkin davaların, kamu düzeniyle ilgili olduğu ve bu nedenle de özel bir duyarlılıkla ve özenle yürütülmesinin zorunlu ve gerekli bulunduğu açıktır.
+Kural olarak sigortalılar, Türkiye’de yaşadıkları ve hizmet akdine göre çalıştıkları takdirde sosyal sigorta haklarından yararlanırlar. Bu kural, Kanunların mülkiliği ilkesinin doğal sonucudur. Ayrıca, Türkiye’yle yabancı bir ülke arasında sosyal güvenlik sözleşmesi akdedilmişse istisnaen mülkilik ilkesine değer verilmeyebilir. Ayrıca, 506 sayılı Kanunun 2 ve 3’üncü maddelerine göre sigortalı olmayanlar kapsamında olmak üzere, Türkiye ile sosyal güvenlik sözleşmesi olmayan bir ülkede hizmet akdiyle çalışan Türk vatandaşları da anılan Kanunun 86. maddesi gereği işverenleriyle yapılacak “İş kazalarıyla meslek hastalıkları”, “Hastalık”, “Analık”, “Malullük, yaşlılık ve Ölüm” sigortalarından birine, birkaçına veya hepsine toplu olarak tabi tutulmaları mümkündür. Başka bir anlatımla 506 sayılı Yasa'nın ülke dışında meydana gelen sigorta olaylarında uygulanabilmesi Sosyal Güvenlik Kurumuna yükümlülükler getiren sosyal güvenlik sözleşmesi veya kısa vadeli sigorta kollarını da kapsayan topluluk sigortaları bulunması halinde mümkün olabilir.
+Öte yandan, 5510 sayılı Kanunun 5’inci maddesinin g bendinde; “Ülkemiz ile sosyal güvenlik sözleşmesi olmayan ülkelerde iş üstlenen işverenlerce yurt dışındaki işyerlerinde çalıştırılmak üzere götürülen Türk işçilerinin 4 üncü maddenin birinci fıkrasının (a) bendi kapsamında sigortalı sayılacağı, bunlar hakkında kısa vadeli sigorta kolları ile genel sağlık sigortası hükümlerinin uygulanacağı, bu sigortalıların uzun vadeli sigorta kollarına tabi olmak istemeleri halinde, 50 nci maddenin ikinci fıkrasındaki Türkiye'de yasal olarak ikamet etme şartı ile aynı fıkranın (a) bendinde belirtilen şartlar aranmaksızın haklarında isteğe bağlı sigorta hükümlerinin uygulanacağı, bu kapsamda, isteğe bağlı sigorta hükümlerinden yararlananlardan ayrıca genel sağlık sigortası priminin alınmayacağı, bu bent kapsamında yurt dışındaki işyerlerinde çalışan sigortalıların, bu sürede ödedikleri isteğe bağlı sigorta primlerinin 4 üncü maddenin birinci fıkrasının (a) bendi kapsamında sigortalılıktan sayılacağı” belirtilmiştir.
+Dosyadaki kayıt ve belgelerden; davacı adına davalı işveren tarafından işe giriş bildirgesinin verilmediği ve davalı işveren tarafından Kuruma bildirilen herhangi bir çalışma bulunmadığı, 04.01.2008-30.10.2008 tarihleri arasında dava dışı işyerince hizmet bildiriminde bulunulduğu, davacının 11.08.2008 tariihinde yurt dışına çıkış 17.09.2009 tarihinde yurda giriş kayıtlarının olduğu anlaşılmaktadır.
+Somut olayda; davalı işyerine ait işyeri dosyasının dönem bordroları getirtilmeden ve bordro tanıkları dinlenmeden, uyuşmazlık dönemi içerisinde başka işyerinden bildirilmiş çalışması bulunduğundan davalı işyerinde tam olarak ne zaman işe başladığının tespit edilmeden eksik incelemey dayalı olarak karar verilmesi hatalı olmuştur.
+Yapılacak iş;davalı işyerine ait işyeri dosyasının dönem bordroları getirtmek, bordro tanıkları dinlenmek, uyuşmazlık dönemi içerisinde başka işyerinden bildirilmiş çalışması bulunduğundan davalı işyerinde tam olarak ne zaman işe başladığını tespit etmek, bu hususu tanıklara açıklattırmak ve davanın nitelikçe kamu düzenini ilgilendirdiği de nazara alınıp araştırma genişletilerek tüm deliller birlikte değerlendirilip sonucuna göre karar vermekten ibarettir.
+Mahkemece, bu maddi ve hukuki olgular göz önünde tutulmaksızın yazılı şekilde hüküm kurulması usul ve yasaya aykırı olup bozma nedenidir.
+O halde, davalıların bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ: Hükmün yukarıda açıklanan nedenlerle BOZULMASINA, temyiz harcının istek halinde temyiz eden davalılardan A.. Ş...'ne iadesine, 11/12/2014 gününde oybirliğiyle karar verildi.
