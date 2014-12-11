@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2014/10862 E. , 2014/12571 K.
+
+"İçtihat Metni"
+Kasten yaralama suçundan sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; ... Asliye Ceza Mahkemesiyle ... Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, ... Asliye Ceza Mahkemesinin 21/11/2013 tarih ve 2006/722 E. 2013/469 K. sayılı görevsizlik kararına yapılan itirazı inceleyen ... Ağır Ceza Mahkemesi itirazı yerinde bularak 07/04/2014 gün ve 2014/451 Değişik İş sayılı karar ile ... Asliye Ceza Mahkemesinin görevsizlik kararının kaldırılmasına karar verdiği, bu kararın kanun yararına bozma yoluyla kaldırılmadığı sürece kesin nitelikte olduğu, bu itibarla ortada çözümü gereken görev uyuşmazlığının bulunmadığı anlaşıldığından, incelenmeyen dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 11/12/2014 tarihinde oybirliğiyle karar verildi.
