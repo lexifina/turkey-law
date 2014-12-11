@@ -1,0 +1,20 @@
+5. Hukuk Dairesi 2014/20854 E. , 2014/29623 K.
+
+"İçtihat Metni"MAHKEMESİ : Yalova 1. Asliye Hukuk Mahkemesi
+TARİHİ : 11/12/2013
+NUMARASI : 2013/207-2013/562
+
+Taraflar arasındaki 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın yol olarak tapudan terkini davasının kabulüne dair verilen yukarıda tarih ve numaraları yazılı hükmün Yargıtayca incelenmesi taraf vekillerince verilen dilekçelerle istenilmiş, davalı vekili de temyiz dilekçesinde duruşma isteminde bulunmuş olmakla, duruşma için belirlenen 26.06.2014 günü temyiz eden taraf vekillerinin yüzlerine karşı duruşmaya başlanarak, tarafların sözlü açıklamaları dinlendikten ve Dairemizin geri çevirme kararı üzerine gelen dosyadaki kağıtlar okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü.
+
+- K A R A R -
+Dava, 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın yol olarak tapudan terkini istemine ilişkindir.
+Mahkemece davanın kabulüne karar verilmiş; hüküm, taraf vekillerince temyiz edilmiştir.
+Kamulaştırma Kanunu 10. maddesi 8. paragrafında hakime kamulaştırma bedelini tespit etme yetkisi verilmiş ise de yapılan incelemede bu tespitin Kamulaştırma Kanunu 10 ve 11. maddelerine uygun ve yeterli olmadığı anlaşılmıştır. Şöyle ki;
+1)Dosyadaki bilgi ve belgelere göre;dava konusu taşınmaz arsa niteliğindedir.
+2942 sayılı Kamulaştırma Kanununun 11.maddesi uyarınca arsaların değerinin kamulaştırma gününden önceki özel amacı olmayan emsal satışlara göre hesaplanması zorunludur. Mahkemece resen yapılan değerlendirmede, aynı kamulaştırma kapsamında başka taşınmaz için açılan davada tespit edilen kamulaştırma bedeli esas alınarak değer biçilmiştir.
+Kamulaştırma sonucu mahkeme kararı ile hesaplanan bedeller emsal alınamaz.
+Bu durumda taraflara, dava konusu taşınmaza yakın bölgelerden ve yakın zaman içinde satışı yapılan benzer yüzölçümlü satışları bildirmeleri için imkan tanınması, lüzumu halinde resen emsal celbi yoluna gidilmesi, dava konusu taşınmazın, değerlendirme tarihi itibariyle, emsal alınacak taşınmazların ise satış tarihi itibariyle
+imar ya da kadastro parselleri olup olmadığının ilgili Belediye Başkanlığı ve Tapu Sicil Müdürlüğünden sorulması, ayrıca dava konusu taşınmazın; imar planındaki konumu, emsallere olan uzaklığını da gösterir krokisi ve dava konusu taşınmaz ile emsal taşınmazların resen belirlenen vergi değerleri ve emsal taşınmazların satış akit tablosu getirtilerek, dava konusu taşınmazın değerlendirmeye esas alınacak emsallere göre ayrı ayrı üstün ve eksik yönleri ve oranları açıklanmak suretiyle yapılacak kamulaştırma sonucu değerinin belirlenmesi bakımından, yeniden oluşturulacak bilirkişi kurulu marifetiyle mahallinde keşif yapılarak, alınacak rapor sonucuna göre hüküm kurulması gerektiğinin düşünülmemesi,
+2942 sayılı Kamulaştırma Kanununun 10. maddesine 6459 sayılı Yasanın 6. maddesi ile eklenen hüküm uyarınca, dava dört ay içerisinde sonuçlandırılamadığından, Anayasa Mahkemesi’nin 19.12.2013 tarih ve 2013/817 başvuru numaralı 1. bölüm kararı da göz önüne alınarak, dava tarihinden sonra açılan acele el koyma dosyasında bloke edilen kamulaştırma bedeline 01.12.2012 ve 10.08.2012 tarihinden, karar tarihine kadar geçen süre için yasal faiz yürütülmesi gerekirken bu usule uyulmadan 01.01.2013 tarihinden itibaren faiz yürütülmesine karar verilmesi,
+Doğru görülmemiştir.
+Taraf vekillerinin temyiz itirazları yerinde olduğundan, hükmün açıklanan nedenle HUMK’nun 428.maddesi gereğince BOZULMASINA, taraflardan peşin alınan temyiz harçlarının istenildiğinde ödeyenlere iadesine ve temyize başvurma harçlarının Hazineye irad kaydedilmesine, taraflara karşılıklı olarak Avukatlık Asgari Ücret Tarifesi gereğince 1.100,00-TL vekalet ücretinin davalıdan alınarak davacıya, 1.100,00-TL vekalet ücretinin de davacıdan alınarak davalıya verilmesine, 11.12.2014 gününde oybirliğiyle karar verildi.
