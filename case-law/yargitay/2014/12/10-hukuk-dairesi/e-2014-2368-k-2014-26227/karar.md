@@ -1,0 +1,15 @@
+10. Hukuk Dairesi 2014/2368 E. , 2014/26227 K.
+
+"İçtihat Metni"Mahkemesi :Zonguldak 3. İş Mahkemesi
+Tarihi :05.12.2013
+No :2009/538-2013/628
+
+Dava, rücuen tazminat istemine ilişkindir.
+Mahkemece, ilamında belirtilen gerekçelerle davanın reddine karar verilmiştir.
+Hükmün, davacı Kurum vekili tarafından temyiz edilmesi üzerine temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+Davacı, meslek hastalığı sonucu sigortalının sürekli işgöremezlik durumuna girmesi nedeniyle Kurumca yapılan sosyal sigorta yardımlarının 506 sayılı Kanun 26. madde uyarınca davalı işverenden rücuan tahsilini istemiş, Mahkemece, hükme esas alınan kusur raporunda %100 kaçınılmazlık kabul edilerek sigortalı K. G..'in meslek hastalığına yakalanmasında davalı işverenin kusurunun olmadığı gerekçesiyle davanın reddine karar verilmiştir.
+Somut olayda; hak sahipliği dosyasında, sigortalının sürekli iş göremezlik oranının belirlenmesinde, Yüksek Sağlık Kurulu'nun 15.07.2008 tarihli raporunda % 19,2 oranında, Adli Tıp Kurumu 3. İhtisas Kurulundan alınan 21.06.2010 tarihli raporda % 13,1 oranında çelişki nedeniyle Adli Tıp Kurumu Başkanlığı Genel Kurulundan 6.10.2011 tarihinde alınan raporda ise sigortalının %13,1 oranında sürekli iş göremez halde olduğunun tespit edildiği anlaşılmıştır.
+Hükme esas alınan rapor Dairemizin ve Yargıtay’ın kabul ettiği, uygulamada 32 yıl formülü olarak adlandırılan esaslara aykırı düşmektedir. Kusur incelemesi yapılırken, meslek hastalığının bu özelliği dikkate alınarak ve öteden beri uygulanan şekliyle yeraltı maden işyerlerinde çalışan sigortalılar bakımından 32 yıl formülü esas alınmak suretiyle belirleme yapılmaktadır. Hükme esas alınan rapor, uygulamada 32 yıl formülü olarak adlandırılan esaslara aykırı düşmektedir. Bilindiği üzere, sigortalının işyerlerinde 32 yıldan daha kısa bîr süre çalışması halinde, kaçınılmaz maluliyet oranı; çalışılan yıl sayısı: 32, yıl ortalaması ile çarpılarak kaçınılmaz maluliyet oranı belirlenmelidir. Sigortalının 18 yaşından sonra çalışmaya başlaması halinde ise; 32 yıldan, geç başladığı her 3 yıl için 1 yıl indirilerek kaçınılmaz maluliyet belirlenmeli, artık yaşlar için orantılama yoluyla indirime gidilmelidir. Kusur raporu bu hususları nazara almadığından yetersiz görülmüştür. Şu halde Mahkemece, sigortalının yaptığı işlerin niteliği, yeraltı geçen çalışma süresi, sigortalının işten ayrıldığı tarihteki sürekli iş göremezlik oranı bu verilere göre belirlenip, ODTÜ'den oluşturulacak bilirkişi kurulundan yeniden kusur raporu alınarak sonucuna göre karar verilmesi gerekir.
+Mahkemenin, yukarıda açıklanan maddi ve hukuki esaslar doğrultusunda yargılama yaparak elde edilecek sonuca göre karar vermesi gerekirken, eksik inceleme ve yanılgı sonucu yazılı şekilde hüküm kurması, usul ve yasaya aykırı olup, bozma nedenidir.
+O hâlde, davacı Kurum vekilinin bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ: Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA, 11.12.2014 gününde oybirliğiyle karar verildi.
