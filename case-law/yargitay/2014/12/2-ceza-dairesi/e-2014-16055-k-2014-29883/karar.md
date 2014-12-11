@@ -1,0 +1,11 @@
+2. Ceza Dairesi 2014/16055 E. , 2014/29883 K.
+
+"İçtihat Metni"Tebliğname No : 2 - 2013/251670
+MAHKEMESİ : Manisa 3. Asliye Ceza Mahkemesi
+TARİHİ : 09/04/2013
+NUMARASI : 2012/795 (E) ve 2013/224 (K)
+SUÇ : Karşılıksız yararlanma
+
+Dosya incelenerek gereği düşünüldü;
+Oluşa, dosya içeriğine, sanık savunmasına ve 08/04/2008 tarihli kaçak, usulsüz elektrik tespit tutanağına göre sanığın suç tarihinde ticarethanede yapılan kontrolde direkt bağlı olarak sayaçsız kaçak elektrik kullandığının tespit edildiği olayda öncelikle katılan kurumun gerçek zararının bilirkişiye hesap ettirildikten sonra, bilirkişi tarafından hesaplanacak kaçak kullanım bedelini ödemesi hususunda sanığa ihtar yapılıp makul bir süre verilerek sonucuna göre hakkında 6352 sayılı Yasa'nın geçici 2. maddesi gereğince ceza verilmesine yer olmadığına karar verilip verilmeyeceğinin değerlendirilmesi gerekirken, katılan kurumun belirlediği zarar üzerinden ihtarat yapılarak eksik araştırma ve hatalı değerlendirme sonucu ile yazılı şekilde beraatine karar verilmesi,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün bu sebepten dolayı istem gibi BOZULMASINA, 11.12.2014 gününde oybirliğiyle karar verildi.
