@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2014/10882 E. , 2014/12581 K.
+
+"İçtihat Metni"Sesli, yazılı veya görüntülü bir ileti ile hakaret suçundan sanık ...'in yapılan yargılanması sırasında; ... Sulh Ceza Mahkemesiyle ... Sulh Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve ... Sulh Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... Sulh Ceza Mahkemesinin 28/11/2013 gün ve 2013/1550 E. 2013/1608 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın 6545 sayılı Yasa hükümlerine göre işlem yapılmak üzere mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 11/12/2014 tarihinde oybirliğiyle karar verildi.
