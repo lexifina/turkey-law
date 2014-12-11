@@ -1,0 +1,11 @@
+11. Hukuk Dairesi 2014/13674 E. , 2014/19543 K.
+
+"İçtihat Metni"MAHKEMESİ :TİCARET MAHKEMESİ
+
+Taraflar arasında görülen davada ... Asliye Ticaret Mahkemesi’nce verilen 27/04/2012 gün ve 2012/115-2012/179 sayılı kararı bozan Daire’nin 06.05.2014 gün ve 2013/14681-2014/8581 sayılı kararı aleyhinde davacı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği görüşülüp düşünüldü:
+Davacı vekili, davalı firmanın 2002/00861 sayılı faydalı model tesciline dayanarak yaptığı şikayet sonucu müvekkilinin işyerinde arama ve el koyma işlemi yapıldığını, müvekkilinin açtığı hükümsüzlük davasının 551 sayılı KHK'nın 158/2. maddesi uyarınca TPE'ye bildirilmesine rağmen, müvekkili hakkında iki kez daha şikayette bulunarak, arama ve el koyma işlemi yaptırdığını, davalının kötü niyetli olduğunu ileri sürerek, fazlaya ilişkin haklarını saklı tutarak şimdilik 1.000,00 TL maddi, 25.000,00 TL manevi tazminatın davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
+Davalı vekili, müvekkilinin tasarım belgesini geri çektiğini, davanın konusuz kaldığını, tazminatı gerektirir bir durum olmadığını savunarak, davanın reddini istemiştir.
+Mahkemece, davanın kısmen kabulüne dair verilen karar, davalı vekilinin temyiz istemi üzerine Dairemizce bozulmuştur.
+Bu kez davacı vekili karar düzeltme isteminde bulunmuştur.
+Yargıtay ilamında benimsenen gerektirici sebeplere göre, davacı vekilinin HUMK’nın 440. maddesinde sayılan hallerden hiçbirini ihtiva etmeyen karar düzeltme isteğinin reddi gerekir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacı vekilinin karar düzeltme isteğinin HUMK’nın 442. maddesi gereğince REDDİNE, alınması gereken 52,40 TL karar düzeltme harcı peşin ödenmiş olduğundan yeniden alınmasına yer olmadığına, 3506 sayılı Yasa ile değiştirilen HUMK'nın 442/3. maddesi hükmü uyarınca, takdiren 228,00 TL para cezasının karar düzeltilmesini isteyen davacıdan alınarak Hazine’ye gelir kaydedilmesine, 11.12.2014 tarihinde oybirliğiyle karar verildi.
