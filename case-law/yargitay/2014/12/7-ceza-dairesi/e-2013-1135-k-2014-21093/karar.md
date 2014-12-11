@@ -1,0 +1,10 @@
+7. Ceza Dairesi 2013/1135 E. , 2014/21093 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5846 sayılı yasaya muhalefet
+HÜKÜM : Hükümlülük
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Hükümde yasa yolu gösterilirken, sanığın yüzüne karşı verilen kararda 7 günlük temyiz süresinin tefhim tarihinden itibaren başlayacağının belirtilmesi gerekirken, yanıltıcı şekilde "tebliğ tarihinden" denilmek suretiyle sanığın yasa yolunda yanıltıldığı ve gerekçeli kararın sanığa tebliğ edildiğine ilişkin tebligat parçasının da dosyada yer almadığı anlaşıldığından, sanığın vekilinin mahkemenin hükmün açıklanmasına ilişkin olarak 13.12.2010 tarihli kararına yönelik temyiz isteminin süresinde olduğu kabul edilerek, mahkemenin temyiz isteminin reddine yönelik 21.12.2010 tarih 2009/812 Esas ve 2010/212 Karar Sayılı Ek karar kaldırılarak yapılan incelemede;
+5271 sayılı CMK'nun 231/11 madde ve fıkrasında "Denetim siıresi içinde kasten yeni bir suç işlemesi veya denetimli serbestlik tedbirine ilişkin yükümlülüklere aykırı davranması halinde, mahkeme hükmü açıklar. Ancak mahkeme, kendisine yüklenen yükümlülükleri yerine getiremeyen sanığın durumunu değerlendirerek; cezanın yarısına kadar belirleyeceği bir kısmının infaz edilmemesine ya da koşullarının varlığı halinde hükümdeki hapis cezasının ertelenmesine veya seçenek yaptırımlara çevrilmesine karar vererek yeni bir mahkumiyet hükmü kurabilir." hükmü düzenlenmiş olup, buna göre sanığın deneme süresi içinde yeniden suç işlemesi durumunda açıklanması geri bırakılan hükmün açıklanmasına karar verilmekle yetinilmesi gerektiği halde yazılı şekilde sanık hakkında hükmedilen hapis cezasının kamu yararlı işte çalışma tedbirine çevrilmesine karar verilmesi aleyhe temyiz bulunmadığından bozma nedeni yapılmamıştır.
+Yapılan duruşmaya, toplanan ve karar yerinde açıklanan delillere, gösterilen gerekçeye ve takdire göre sanık müdafınin yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA, 11.12.2014 gününde oybirliğiyle karar verildi.
