@@ -1,0 +1,5 @@
+16. Hukuk Dairesi 2014/4144 E. , 2014/15034 K.
+
+"İçtihat Metni"MAHKEMESİ :SULH HUKUK MAHKEMESİ
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi süresinde duruşmalı olarak istenmiştir. Yargıtay duruşması için gerekli tebligat giderlerinin ödenmemesi nedeniyle duruşma isteminin reddine, incelemenin evrak üzerinde yapılmasına karar verildi. İnceleme raporu ve dosyadaki belgeler okundu. GEREĞİ GÖRÜŞÜLDÜ:
+Çekişmeli taşınmaza komşu olan 112 ada 52, 53, 54, 55, 56, 57, 58, 59, 77, 95, 96, 125, 127, 128 ve 129 parsel sayılı taşınmazların kadastro tespitlerinin kesinleşip kesinleşmediğini gösterecek şekilde kadastro tutanaklarının onaylı örneklerinin, varsa tespitlerinin dayanakları olan kayıtların, tespitlerinin kesinleşmiş olmaları halinde sicil kayıtlarının onaylı örneğinin, hükmen kesinleşmiş olmaları halinde ilgili mahkeme ve Yargıtay ilamlarının onaylı örneklerinin getirtilerek dosyasına konulması ve bundan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, ........2014 gününde oybirliğiyle karar verildi.
