@@ -1,0 +1,14 @@
+18. Hukuk Dairesi 2014/11928 E. , 2014/18022 K.
+
+"İçtihat Metni"MAHKEMESİ : Asliye Hukuk Mahkemesi
+
+Dava dilekçesinde, Kamulaştırma Yasasının 4650 Sayılı Yasayla değişik hükümleri uyarınca, kamulaştırma bedelinin tespiti ve taşınmaz malın idare adına tescili istenilmiştir. Mahkemece davanın kabulüne karar verilmiş, hüküm taraf vekillerince temyiz edilmiştir.
+
+Y A R G I T A Y K A R A R I
+
+Temyiz istemlerinin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+Yerleşik Yargıtay içtihatlarına göre, bir yılda çift ürün alınabilen yörelerde dahi bu ürünlerin hazırlık ve yetişme süreleri dikkate alındığında bir yılı aşan süre gerektiği de gözönünde bulundurularak, genellikle iki yılda üç ürün esası uygulanmak suretiyle değerlendirme yapılması gerekmektedir. Bu yön dikkate alınmadan hükme esas alınan 19.12.2013 havale tarihli bilirkişi raporunda, birinci yıl buğdayın yanında ikinci ürün olarak mısır, ikinci yıl domates, üçüncü yıl hıyar yanında ikinci ürün olarak marulun değerlendirmeye alınması ve böylece 7 yılda 4 ürün münavebeye alındığı belirtilmiş ise de; hesaplamada marulun net geliri "0,00" alınmak suretiyle hesaplamaya alınmadığı anlaşıldığından bu husus bozma nedeni yapılmamış olup; dosyadaki yazılara, kararın dayandığı kanıtlarla yasal gerektirici nedenlere ve özellikle kanıtların takdirinde bir isabetsizlik görülmemesine göre sair temyiz itirazları yerinde değildir.
+Ancak;
+1-Yargıtay'ın yerleşmiş uygulamalarına göre, iklim koşulları, arazinin toprak ve topoğrafik yapısı ile bölgesindeki konumu (büyük yerleşim yerlerine uzaklığı vb) gözetildiğinde, dava konusu taşınmazın bulunduğu yerle benzer nitelikte olan ülkemizin değişik yörelerindeki sulu tarım arazilerinin değerlendirilmesinde, (değeri önemli biçimde etkileyen, kanıtlanmış farklı ve özel bir etkenin bulunması durumu dışında) kapitalizasyon faizi oranı %5 olarak alınmaktadır. Hal böyle iken hükme esas alınan ek bilirkişi kurulu raporunda taşınmazın değeri belirlenirken kapitalizasyon faizi oranının %5 yerine %4 alınması,
+2-İdarece davalılar adına bankaya yatırılan bedel ile bilirkişi raporunda tespit edilip hükme esas alınan bedel arasındaki farkın (idarece fazladan yatırılmış olan paranın) davalı tarafça bankadan çekilmesine kadar varsa işlemiş olan mevduat faizi ile birlikte davacı idareye ödenmesine karar verilmesi gerekirken, fazla yatan bedelin yasal faiziyle birlikte davacı idareye ödenmesine karar verilmesi,
+Doğru görülmemiştir.Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA, temyiz peşin harcının istek halinde temyiz edenlerden davalı tarafa iadesine, 11.12.2014 gününde oybirliğiyle karar verildi.
