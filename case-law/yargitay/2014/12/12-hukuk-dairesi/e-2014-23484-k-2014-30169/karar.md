@@ -1,0 +1,9 @@
+12. Hukuk Dairesi 2014/23484 E. , 2014/30169 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki borçlu tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Borçlu vekilinin icra mahkemesine başvurusunda müvekkiline yapılan ödeme emri tebliğ işleminin usulsüz olduğunu ileri sürerek, usulsüz tebligatın iptali ile takibin bu aşamaya kadar olan işlemlerin iptalini talep ettiği, mahkemece, tebligatın borçlunun oğluna usulüne uygun olarak yapıldığı gerekçesiyle şikayetin reddine karar verildiği anlaşılmıştır.
+Tebligat Kanunu'nun 16. maddesine göre; kendisine tebliğ yapılacak şahıs adresinde bulunmazsa; muhatabın bulunmadığı tebligat evrakına şerh edilerek tebliğ kendisi ile beraber aynı konutta oturan kişilere veya hizmetçilerinden birine yapılır.
+Somut olayda ödeme emri, borçlunun ev adresinde, borçlunun adreste bulunup bulunmadığı araştırılmadan 12/05/2014 tarihinde doğrudan "adreste beraber ikamet eden yakını Üveys Altınkaya'ya" şerhiyle tebliğ edilmiş olup; dolayısıyla Tebligat Kanunu'nun 16. maddesine aykırı olarak yapılan tebligatın usulsüz olduğu anlaşılmaktadır. Mahkemece şikayetin kabulü ile ödeme emri tebliğ tarihinin tebligata öğrenme tarihi olarak düzeltilmesi gerekirken reddi yönünde hüküm tesisi isabetsizdir.
+SONUÇ : Borçlunun temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 11.12.2014 gününde oybirliğiyle karar verildi.
