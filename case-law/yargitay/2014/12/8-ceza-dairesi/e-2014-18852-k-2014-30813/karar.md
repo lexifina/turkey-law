@@ -1,0 +1,9 @@
+8. Ceza Dairesi 2014/18852 E. , 2014/30813 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Karşılıksız yararlanma
+HÜKÜM : Beraat
+
+Gereği görüşülüp düşünüldü:
+
+Mahkemece kanıtlar değerlendirilip gerektirici nedenleri açıklanmak sure- tiyle verilen beraat kararı usul ve yasaya uygun bulunduğundan katılan vekilinin, vekalet ücretine hükmedilmesi gerektiğine yönelik yerinde görülmeyen temyiz itirazlarının red- diyle hükmün (ONANMASINA), 11.12.2014 gününde oybirliğiyle karar verildi.
