@@ -1,0 +1,5 @@
+16. Hukuk Dairesi 2014/12252 E. , 2014/15045 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Tarafların dayanağı olan ... yanı mevkii 1289 yoklama tarih 152, Kaldırımözünde mevkii 1289 yoklama tarih 153, ... mevkii 1289 yoklama tarih 154, ... mevkii 1289 yoklama tarih 156, Eylül 1307 tarih ..., ..., ..., 26, 27, 28, 29, 30, 31, 32, 33, 34, 35 ve 36 sıra numaralı tapu kayıtlarının tesisinden itibaren tüm tedavülleri ile birlikte okunaklı örneklerinin getirtilerek dosyasına konulması, bu tapu kayıtlarının kadastro sırasında revizyon görüp görmediğinin mercilerinden sorularak varsa revizyon gördüğü taşınmazlara ait kesinleşme durumunu gösterir şekilde onaylı kadastro tutanak örneklerinin ve tutanakları kesinleşmiş ise kadastro sonucu oluşan tapu kayıtlarının getirtilerek dosyasına konulması, bundan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, ........2014 gününde oybirliğiyle karar verildi.
