@@ -1,0 +1,6 @@
+16. Hukuk Dairesi 2014/11826 E. , 2014/15084 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Davacı ... ve arkadaşları, .. Kasabası ... Mahallesi çalışma alanında bulunan ve kadastro sırasında tespit harici bırakılan taşınmazın bir bölümü hakkında miras yoluyla gelen hak ve kazandırıcı zamanaşımı zilyetliğine dayanarak tescil istemiyle dava açmışlardır. Mahkemece, usule ilişkin bozma ilamına uyularak yapılan yargılama sonunda davanın kabulüne, ....04.2011 havale tarihli fen bilirkişisi raporunda gösterilen ....891,... metrekare yüzölçümündeki bölümün payları belirtilmek suretiyle davacılar ... ve müşterekleri adına tapuya tesciline karar verilmiş; hüküm, davalı Hazine vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, mahkemece uyulan bozma ilamı uyarınca hüküm verilmiş olmasına, delillerin takdirinde bir isabetsizlik bulunmamasına ve bozmanın kapsamı dışında kalarak kesinleşen yönlere ait temyiz itirazlarının incelenmesi mümkün olmadığına göre, temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, ........2014 gününde oybirliği ile karar verildi.
