@@ -1,0 +1,8 @@
+9. Hukuk Dairesi 2014/29038 E. , 2014/38138 K.
+
+"İçtihat Metni"MAHKEMESİ :İŞ MAHKEMESİ
+
+Yerel mahkemenin yukarıda tarih, esas ve karar numarası belirtilen kararın temyiz incelemesi sonunda Dairenin 06/02/2014 günlü ve 2013/17140 Esas 2014/3616 Karar sayılı ilamıyla ONANMASINA karar verilmiştir.
+Davalı avukatınca kararın düzeltilmesi istenilmiş olmakla dosya incelendi, gereği konuşulup düşünüldü:
+Y A R G I T A Y K A R A R I
+5521 Sayılı İş Mahkemeleri Kanununun 8.maddesi hükmünce iş mahkemelerinin kararlarına ilişkin Yargıtay kararlarına karşı karar düzeltme istenemeyeceği cihetle Davalı vekilinin dilekçesinin REDDİNE, 12.12.2014 gününde oybirliği ile karar verildi.
