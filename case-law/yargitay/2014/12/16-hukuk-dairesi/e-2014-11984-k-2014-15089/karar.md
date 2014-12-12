@@ -1,0 +1,6 @@
+16. Hukuk Dairesi 2014/11984 E. , 2014/15089 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında, ... Mahallesi çalışma alanında bulunan, 164 ada 53 parsel sayılı ....757,32 metrekare yüzölçümündeki taşınmaz kazandırıcı zamanaşımı zilyetliği nedeniyle ölü olduğu beyanlar hanesinde belirtilerek davalılar murisi ... ... adına tespit edilmiştir. Davacı ..., irsen intikal ve tapu kaydına dayanarak muris babası ... ... mirasçıları adına tescil istemiyle dava açmıştır. Mahkemece yapılan yargılama sonunda davanın reddine, çekişme konusu 164 ada 53 parsel sayılı taşınmazın tespit gibi tapuya tesciline karar verilmiş; hüküm, davacı ... tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, temyiz karar harcı peşin yatırıldığından harç alınmasına yer olmadığına, ........2014 gününde oybirliği ile karar verildi.
