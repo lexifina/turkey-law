@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2014/11440 E. , 2014/15078 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ : TAPU İPTALİ VE TESCİL
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sonucu ... Köyü çalışma alanında bulunan, 101 ada 85, 103 ada ..., ..., ..., 105 ada 29, 117 ada 29 ve 126 ada 27 parsel sayılı ....373,43; ....723,...; ....437,79; ....105,34; ....666,99; 336,38 ve ....004,... metrekare yüzölçümündeki taşınmazlar ile 117 ada ... parsel sayılı ....919,... metrekare yüzölçümündeki taşınmazın .../... payı kazandırıcı zamanaşımı zilyetliği nedeniyle davalı ... adına tespit ve tescil edilmiştir. Davacı ... çekişme konusu taşınmazlar hakkında kazandırıcı zamanaşımı zilyetliğine dayanarak tapu iptali tescil istemiyle dava açmıştır. Mahkemece yapılan yargılama sonunda davanın kabulüne, çekişmeli taşınmazların .../... payının davalı ... adına olan tapu kayıtlarının iptaliyle davacı ... adına tapuya tesciline karar verilmiş; hüküm, davalı ... vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı bakiye nispi temyiz karar harcının temyiz edenden alınmasına, ........2014 gününde oybirliği ile karar verildi.
