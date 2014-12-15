@@ -1,0 +1,10 @@
+4. Hukuk Dairesi 2014/2410 E. , 2014/17170 K.
+
+"İçtihat Metni"MAHKEMESİ : Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalı ... aleyhine 02/06/2006 gününde verilen dilekçe ile manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; asıl ve birleşen davanın kısmen kabulüne dair verilen 24/10/2013 günlü kararın Yargıtay’ca incelenmesi davacı vekili ve davalı vekili tarafından süresi içinde istenilmekle temyiz dilekçelerinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+1-Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre davalının tüm, davacının ise aşağıdaki bendin kapsamı dışında kalan temyiz itirazları reddedilmelidir.
+2-Davacının diğer temyiz itirazlarına gelince;
+Dava, haksız eylem nedeniyle manevi tazminat istemlerine ilişkindir. Mahkemece, asıl ve birleşen davaların kısmen kabulüne karar verilmiş; hüküm, davacı ve davalı tarafından temyiz olunmuştur.
+Asıl davada faiz isteminde bulunulmuş; mahkemece, bu konuda bir gerekçe gösterilmeksizin ret kararı verilmiştir. Dava haksız eylemden kaynaklanmakta olup; talep halinde faize de hükmedilmesi gerekir. Karar, bu bakımdan yerinde görülmemiştir. Ancak, yanılgının giderilmesi yeniden yargılama yapılmasını da gerektirmediğinden; hükmün, düzeltilerek onanması gerekmiştir.
+SONUÇ: Temyiz olunan kararın, yukarıda (2) sayılı bentte gösterilen nedenle hüküm bölümünün asıl davaya ilişkin kısmına: "dava tarihi olan 02/06/2006 gününden itibaren yürütülecek yasal faiziyle birlikte" biçimindeki sözcük dizisinin yazılmasına; davalının tüm, davacının öteki temyiz itirazlarının ise (1) sayılı bentte açıklanan nedenlerle reddine ve kararın düzeltilmiş bu biçiminin ONANMASINA ve aşağıda yazılı onama harcının davalıya yükletilmesine, peşin alınan harcın bundan mahsubuna, davacıdan peşin alınan harcın istek halinde geri verilmesine 15/12/2014 gününde oybirliğiyle karar verildi.
