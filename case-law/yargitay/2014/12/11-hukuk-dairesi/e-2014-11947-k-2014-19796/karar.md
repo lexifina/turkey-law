@@ -1,0 +1,7 @@
+11. Hukuk Dairesi 2014/11947 E. , 2014/19796 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasındaki davadan dolayı...Asliye Hukuk Mahkemesi’nce verilen 17/01/2014 gün ve 2012/296-2014/21 sayılı hükmün Yargıtayca incelenmesi davacı vekili tarafından istenilmekle dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+Dosyanın Dairemizce yapılan incelemesinde, davalıların kendilerini vekil ile temsil ettirdiği, gerekçeli kararın davalıların vekili olan Av. ...'a tebliğe çıkartıldığı ancak vekilin adresten taşındığından bahisle tebligatın iade edildiği, akabinde gerekçeli kararın ve davacının temyiz dilekçesinin davalı asillere tebliğ edildiği anlaşılmakta ise de; vekil ile takip edilen davalarda tebligatın vekile yapılması gerekmektedir. Davalı vekilinin vekillikten çekildiği yada azledildiğine dair bir belgeye dosya içinde rastlanılmamış olup, barodan son adresinin araştırılması ile usulüne uygun tebligatın sağlanması bu durum karşısında davalılar vekili Av. ...'a gerekçeli kararın ve davacının temyiz dilekçesinin tebliğinin sağlanması ve temyiz süresinin beklenilmesinden sonra, dosyanın her halükarda davacı vekilinin temyiz itirazları ile birlikte temyiz incelemesi yapılmak üzere Dairemize gönderilmesi için mahalline geri çevrilmesine karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan eksikliğin giderilmesi için, dosyanın mahalline GERİ ÇEVRİLMESİNE, 15.12.2014 tarihinde oybirliğiyle karar verildi.
