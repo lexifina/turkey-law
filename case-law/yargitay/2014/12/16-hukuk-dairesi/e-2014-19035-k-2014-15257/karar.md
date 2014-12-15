@@ -1,0 +1,10 @@
+16. Hukuk Dairesi 2014/19035 E. , 2014/15257 K.
+
+"İçtihat Metni"MAHKEMESİ : TÜRKELİ ASLİYE HUKUK MAHKEMESİ
+TARİHİ : 22/10/2013
+NUMARASI : 2011/142-2013/210
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sonucu ... Mahallesi çalışma alanında bulunan 117 ada 15 parsel sayılı 1.046.03 metrekare yüzölçümündeki taşınmaz kazandırıcı zamanaşımı zilyetliği nedeniyle ölü olduğu beyanlar hanesinde şerh verilerek Ş.. Ç.. adına tespit ve tescil edilmiştir. Davacı R.. Ç.., irsen ve taksimen intikal ile kazandırıcı zamanaşımı zilyetliğine dayanarak tapu iptal ve tescil istemiyle dava açmıştır. Mahkemece yapılan yargılama sonunda davanın HMK'nın 150.maddesince açılmamış sayılmasına karar verilmiş; hüküm, davacı R.. Ç.. tarafından temyiz edilmiştir.
+Mahkemece, dosyanın işlemden kaldırıldığı 19.07.2013 tarihinden itibaren 3 ay geçmesine rağmen taraflarca yenilenmemesi sebebi ile HMK'nın 150. maddesi gereğince davanın açılmamış sayılmasına karar verilmiş ise de; mahkemenin kabulü dosya kapsamına uygun düşmemektedir. Zira 10.05.2013 tarihli celsede davacı taraf davasını takip etmemesi nedeniyle dosyanın işlemden kaldırılmasına karar verilmiş, işlemden kaldırılan dosya davacı tarafından 14.05.2013 tarihinde yenilenmiştir. Mahkemece, yenileme ile 19.07.2013 tarihine duruşma günü verilmiş, duruşma gününün davacı tarafa bildirilmesine karar verildiği halde 19.07.2013 tarihli duruşma davetiyesi davacı R.. Ç..'e tebliğe çıkartılmamıştır. Hal böyle olunca; duruşmadan haberdar olmayan davacının 19.07.2013 tarihli duruşmaya gelmediğinden bahisle dosyanın işlemden kaldırılmasına ve bu tarihten itibaren de 3 ay içerisinde yenilenmediği gerekçesiyle davanın açılmamış sayılmasına karar verilmesi isabetsiz, temyiz itirazları bu nedenle kabulü ile hükmün BOZULMASINA, peşin yatırılan temyiz karar harcının talep halinde temyiz edene iadesine,
+15.12.2014 gününde oybirliğiyle karar verildi.
