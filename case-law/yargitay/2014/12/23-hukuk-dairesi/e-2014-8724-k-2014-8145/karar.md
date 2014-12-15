@@ -1,0 +1,18 @@
+23. Hukuk Dairesi 2014/8724 E. , 2014/8145 K.
+
+"İçtihat Metni"MAHKEMESİ : Emirdağ Asliye Hukuk Mahkemesi
+TARİHİ : 16/05/2013
+NUMARASI : 2011/499-2013/258
+
+Taraflar arasındaki kooperatif üyeliğinden ihraç kararının iptali davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kabulüne yönelik olarak verilen hükmün süresi içinde davalı vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+-K A R A R-
+Davacı, üyesi olduğu davalı birlikten, 08.06.2011 tarihli yönetim kurulu kararıyla ihraç edildiğini, kararın anasözleşmedeki toplantı nisabı sağlanmadan ve haksız şekilde ve seçim sonuçlarını etkileme amacıyla alındığını ileri sürerek, ihraç kararının yoklukla malul olduğunun tespiti, olmadığı takdirde iptaline karar verilmesini, talep ve dava etmiştir.
+Davalı vekili, davanın reddini istemiştir.
+Mahkemece, iddia, savunma, toplanan kanıtlar ve tüm dosya kapsamına göre, davacının ihracına gerekçe yapılan "birlik aleyhinde faaliyette bulunma" eyleminin sabit olmadığı, ihraç nedeninin bulunmadığı, birlik başkanı ve yöneticileri hakkında zimmet ve görevi kötüye kullanma suçlarından dolayı açılan davanın derdest olduğu, davacıyla birlikte ihraç edilen 27 üyenin de, olağanüstü genel kurulun yapılması için imza toplayan kişiler olduğu gerekçesiyle, 08.06.2011 tarih ve 222 sayılı ihraç kararının iptaline karar verilmiştir.
+Kararı, davalı vekili temyiz etmiştir.
+Dava, birlik üyeliğinden yönetim kurulu kararıyla ihraç kararının iptali istemine ilişkindir.
+Birlik Tip Anasözleşmesi' nin "Üyelikten Çıkarma" kenar başlıklı 10. maddesinde:"Ana sözleşmede gösterilmeyen nedenlerle üyeler üyelikten çıkarılamaz. Üyelikten çıkarılma, birlik yönetim kurulu geçici ihraç kararı şeklinde olur. Bu karar, yapılacak ilk genel kurulda kesin karara bağlanır.Üyeler, çıkarılma kararına tebliğ tarihinden itibaren 3 ay içerisinde, birliğin bulunduğu adli mercilerde iptal davası açabilirler. 3 ay içerisinde mahkemeye başvurmak üzere itiraz edilmeyen çıkarılma kararı kesinleşir.Haklarında çıkarılma kararı kesinleşmeyen üyelerin hak ve yükümlülükleri çıkarılma kararları kesinleşinceye kadar devam eder.Çıkarılma kararı gerekçeler ile birlikte tutanağa ve karar defterine geçirileceği gibi üyelik defterine de yazılır.” düzenlemesine, Islah Amaçlı Hayvan Yetiştirici Birliklerinin Kurulması ve Hizmetleri Hakkında Yönetmelik' in 38. maddesinde de benzer düzenlemeye yer verilmiştir.
+Buna göre; bir üye hakkında yönetim kurulunca verilen ihraç kararının, geçici ihraç niteliğinde olduğu ve genel kurul gündemine alınarak onaylanması halinde kesinleşeceği, genel kurul kararı ilgilisine tebliğ edilmeden üç aylık dava açma süresinin başlamayacağı, davanın süresinde açılması halinde davanın esasına girilmesi, ihraç kararı genel kurul gündemine alınarak onaylanmadığı takdirde ise, ihraç kararının kesinleşmeyeceği ve üyeliğin
+askıda kalıp devam edeceği, bu halde de yönetim kurulunun ihraç kararına karşı dava açılamayacağı gerekçesiyle, davanın reddine karar verilmesi gerekir.
+Somut olayda, 08.06.2011 tarih ve 222 sayılı yönetim kurulu kararı ile davacının ihracına karar verilmiş, bu karar genel kurulca onaylanmadığından ihraç kararı kesinleşmemiştir ve davacının üyelik hak ve yükümlülükleri devam etmektedir. Bu durumda, yönetim kurulu ihraç kararına karşı açılan davanın erken bir dava olduğu hususu gözardı edilerek, yazılı şekilde hüküm kurulmasında isabet görülmemiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, davalı vekilinin temyiz itirazlarının kabulü ile hükmün, davalı yararına BOZULMASINA, peşin alınan harcın istek halinde iadesine, kararın tebliğinden itibaren 15 gün içerisinde karar düzeltme yolu açık olmak üzere, 15.12.2014 tarihinde oybirliğiyle karar verildi.
