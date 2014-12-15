@@ -1,0 +1,14 @@
+8. Ceza Dairesi 2014/9894 E. , 2014/31458 K.
+
+"İçtihat Metni"Tebliğname No : 2 - 2013/284533
+MAHKEMESİ : Bakırköy 12. Asliye Ceza Mahkemesi
+TARİHİ : 05/06/2013
+NUMARASI : 2012/607 (E) ve 2013/270 (K)
+SUÇ : Karşılıksız yararlanma
+
+Gereği görüşülüp düşünüldü:
+
+Mahkemenin 05.06.2013 tarihli kararından sonra sanık müdafiinin talebi üzerine sanık lehine vekalet ücretine hükmolunmasına ilişkin 01.07.2013 tarihli ek karar hukuki değerden yoksun kabul edilerek yapılan incelemede,
+02.07.2012 tarihinde kabul edilip 28344 sayılı Resmi Gazete'de yayımlanan ve 05.07.2012 tarihinde yürürlüğe giren 6352 sayılı Yargı Hizmetlerinin Etkinleştirilmesi Amacıyla Bazı Kanunlarda Değişiklik Yapılması ve Basın Yoluyla İşlenen Suçlara İlişkin Dava ve Cezaların Ertelenmesi Hakkındaki Kanun’un geçici 2. maddesinin 1. ve 2. fıkrası hükümleri birlikte ele alınıp değerlendirildiğinde "yapılan değişiklikle amaçlananın bu kapsam dahilindeki suçlar bakımından kurum zararının ödenmesi halinde, olayın sanık ya da sanıkları hakkında ceza verilmesine yer olmadığı kararı verilerek işin esasına girilmesinin önlenmesi" olduğu, bu nedenle bilirkişiye tutanak tarihindeki normal tarifeye göre hesaplanan, vergisiz ve cezasız miktarın tespit ettirilmesinden sonra, katılan kurumdan belirlenen gerçek zarar miktarının giderilip giderilmediği sorularak, giderilmediğinin tespiti halinde sanığa makul bir süre verilerek söz konusu miktarı tamamen tazmin etmesi halinde hakkında karşılıksız yararlanma suçundan cezaya hükmolunmayacağı hususunda usulüne uygun bildirimde bulunarak, ödenmesi halinde sanık hakkında ceza verilmesine yer olmadığına, ödenmemesi halinde ise bilirkişi raporunda dönemsel tüketim miktarı olarak belirtilen 10931 kwh değerindeki endeksin kayıtlı sayacın toplam tüketim miktarı olduğunun anlaşılması karşısında, tutanak öncesi ve sonrasına ait tüketimle kurulu gücün birbiriyle uyumlu olup olmadığı, sayaca bir müdahalede bulunulup bulunulmadığı, kaçak tüketim olup olmadığı hususlarında yeniden bilirkişi raporu alınarak, suça konu gizli hattın nasıl çekildiği hususunda tutanak tanıkları da dinlenerek, gerektiğinde yeniden keşif yapılarak sonucuna göre sanığın hukuki durumunun değerlendirilmesi gerekirken eksik inceleme ile yetersiz bilirkişi raporuna dayanılarak yazılı şekilde karar verilmesi,
+2- Kabul ve uygulamaya göre de; kendisini vekil ile temsil ettiren ve beraat eden sanık yararına, hazine aleyhine karar tarihinde yürürlükte olan Avukatlık Asgari Ücret Tarifesinin 13/son madde ve fıkrası uyarınca maktu vekalet ücretine hükmolunması gerektiğinin gözetilmemesi,
+Yasaya aykırı, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK.nun 321. maddesi uyarınca (BOZULMASINA), 15.12.2014 gününde oybirliğiyle karar verildi.
