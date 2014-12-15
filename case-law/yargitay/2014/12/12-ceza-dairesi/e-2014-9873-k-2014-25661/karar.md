@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2014/9873 E. , 2014/25661 K.
+
+"İçtihat Metni"Mahkemesi :Sulh Ceza Mahkemesi
+Suç : Trafik güvenliğini tehlikeye sokma
+Hüküm : TCK'nın 179/2-3, 62, 52/2. maddeleri gereğince mahkumiyet
+
+Trafik güvenliğini tehlikeye sokma suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Kasıtlı suçlar açısından temel cezanın belirlenmesinde TCK’nın 61/1. madde ve fıkralarında yer alan ölçütlerden olan failin kastı, suçun işleniş biçimi ile meydana gelen tehlikenin ağırlığı nazara alınmak suretiyle TCK’nın 3/1. maddesi uyarınca işlenen fiilin ağırlığıyla orantılı olacak şekilde maddede öngörülen alt ve üst sınırlar arasında hakkaniyete uygun bir cezaya hükmolunması gerekirken, 182 promil alkollü olarak tek taraflı trafik kazasına neden olan sanığın kastının yoğunluğu, almış olduğu alkolün derecesi ve meydana gelen tehlikenin ağırlığı gözetilerek, alt sınırdan uzaklaşılarak hak ve nasafete uygun bir ceza yerine alt sınırdan ceza tayini aleyhe temyiz bulunmadığından bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre; sanığın cezaya ilişkin temyiz itirazlarının reddine, ancak;
+Daha önce hapis cezasına ilişkin kaydı bulunmayan sanık hakkında tayin edilen 25 gün hapis cezasının adli para cezasına çevrilmesi sırasında, uygulama maddesinin gösterilmemesi sureti ile CMK'nın 232/6 maddesine aykırı davranılması,
+Kanuna aykırı olup, hükmün bu nedenlerle 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA, ancak, yeniden yargılama gerektirmeyen bu hususlarda aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, “Sanığa verilen kısa süreli hapis cezasının TCK'nın 50/3. maddesine uyarınca aynı Kanunun 50/1-a maddesi gereğince 25 tam gün adli para cezasına çevrilmesine TCK'nın 52/2. maddesine göre bir gün karşılığının 20 TL'den hesaplanmasıyla sanığın neticeten 500 TL adli para cezası ile cezalandırılmasına” ibaresinin eklenmesi suretiyle sair yönleri usul ve kanuna uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 15/12/2014 tarihinde oybirliyle karar verildi.
