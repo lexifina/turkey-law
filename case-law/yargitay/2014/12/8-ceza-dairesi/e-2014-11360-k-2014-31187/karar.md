@@ -1,0 +1,9 @@
+8. Ceza Dairesi 2014/11360 E. , 2014/31187 K.
+
+"İçtihat Metni"MAHKEMESİ : 1. Asliye Ceza Mahkemesi
+SUÇ : 6136 sayılı Yasaya aykırılık ve genel güvenliği tehlikeye sokacak şekilde kasten silahla ateş etme
+
+Gereği görüşülüp düşünüldü:
+
+Sanıklar...’nun meskende bulundurma ruhsatlı tabancaları ile ateş ederek 6136 sayılı Yasaya aykırılık ve genel güvenliği kasten tehlikeye sokmak, sanıklar ...daoğlu’nun taşıma ruhsatlı tabancaları ile ateş ederek genel güvenliği kasten tehlikeye sokmak suçlarını işledikleri iddiasıyla açılan kamu davası üzerine yapılan yargılama neticesinde, 10.06.2008 tarihinde CMK.nun 231/5 ve devamı maddeleri uyarınca hükmün açıklanmasının geri bırakılmasına, denetim süresi içerisinde yeniden suç işlenmemesi halinde suça konu ruhsatlı tabancalar ve eklerinin sanıklara iadesine karar verileceğine hükmonulması ve bu kararların kesinleşmesinin ardından, sanıkların denetim süresi içerisinde yeniden suç işlememeleri nedeniyle açıklanması geri bırakılan hükümler ortadan kaldırılarak davaların düşürülmesine karar verildiği halde, sanıklar hakkında kesin hükümle sonuçlanmış bir mahkumiyet kararının bulunmadığı, hükmün açıklanmasının geri bırakılmasına dair kararın açıklanmasının gerektiği hallerde sanıkların beraatine karar verilmesi olasılığının da bulunduğu ve zamanaşımı nedeniyle davanın düşürülmesi halinde ruhsatlı tabancaların müsadere edilemeyeceği cihetle, tabancaların Ateşli Silahlar ve Bıçaklar ile Diğer Aletler Hakkındaki Yönetmelik hükümleri uyarınca işlem yapılmak üzere idareye teslimlerine hükmolunması gerekirken yazılı şekilde tabanca ve eklerinin sanıklara iadesine ilişkin talebinin reddine karar verilmesi,
+Yasaya aykırı, sanıklar müdafıinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi gereğince (BOZULMASINA), 15.12.2014 gününde oybirliğiyle karar verildi.
