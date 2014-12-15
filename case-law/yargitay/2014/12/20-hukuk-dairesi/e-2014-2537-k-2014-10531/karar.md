@@ -1,0 +1,14 @@
+20. Hukuk Dairesi 2014/2537 E. , 2014/10531 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+Taraflar arasındaki davadan dolayı yerel mahkemece verilen hüküm davalılar Hazine vekili ile ... ve ... vekili tarafından temyiz edilmekle, dosya incelendi gereği düşünüldü:
+K A R A R
+Temyiz incelemesi yapılabilmesi için;
+1) Asıl dosyaya ait dava dilekçesinin dosyada bulunmadığı anlaşılmakta olup, dava dilekçesi aslı veya onaylı örneğinin mahkemeden ve taraflardan araştırılarak dosya içine konulması,
+2) Mahkeme hükmünün davalı...'a tebliğine dair belgenin dosyada bulunmadığı gözlenmiştir.
+Hüküm tebliğ olunmuş ise, tebliğ belgesi; tebliğe çıkarılmış ve parçası bulunamıyor ise, tebliğ tarihi PTT Müdürlüğünden sorularak, alınacak cevap veya mahkemedeki kayıt ve belgeler incelenerek tebliğ tarihi saptanıp, bu konuda düzenlenecek belgenin dosyaya eklenmesi; ancak, tebligat yapılmamış ise, Tebligat Kanunu hükümlerine göre usulünce yapılıp; gerekli temyiz süresinin beklenmesi,
+3) Mahkeme hükmünün davalı ... isimli bir kişiye tebliğ edildiği ve...'nun ise öldüğü anlaşılmakta olup, öncelikle ...'na ait son nüfus kaydı dosya içine alınarak,... ile ...'ın aynı kişi olup olmadıkları nüfus kayıtlarından ve gerektiğinde de kolluk marifeti ile araştırılarak; her iki kişinin aynı kişi olduğunun tespiti durumunda kendisine, hayatta değil ise o takdirde mirasçılarına, aynı kişi değil iseler, her iki davalıya da ayrı ayrı, hayatta hayatta değil iseler mirasçılarına gerekçeli karar tebliğinin, Tebligat Kanunu hükümlerine göre usulünce yapılıp; gerekli temyiz süresinin beklenmesi,
+4) Davalı ... adına vekil tarafından temyiz dilekçesi verildiği ancak ...'un öldüğü anlaşılmakta olup, ...'a ait son nüfus kaydı dosya içine alınarak, mirasçılarınca Av. ... 'e usulüne uygun vekâletname verilip verilmediğinin vekilden sorulmak sureti ile araştırılması, var ise eksik vekâletnamenin dosya içine konulması, vekâlet bulunmadığı takdirde ise ... mirasçılarının tespiti ile gerekçeli karar tebliğinin, Tebligat Kanunu hükümlerine göre usulünce yapılıp; gerekli temyiz süresinin beklenmesi,
+5) Dosya içerisinde ... oğlu ...'ın cezaevinde olduğuna dair not bulunduğu anlaşılmış olup, mahkemece ...'ın hükümlü olup olmadığı hükümlü ise bu takdirde, kendisine vasi tayin edilip edilmediği araştırılarak vasi tayin edilmiş ise Tebligat Kanunu'nun 19. ve Tebligat Yönetmeliği'nin 28. maddelerine göre gerekçeli kararın tebliği ile gerekli temyiz süresinin beklenmesi,
+Ayrıca, dava dosyasının 6100 sayılı Kanunun geçici 3. maddesi atfıyla ...M.K.'nun 433/3. maddesi ve Hukuk Muhakemeleri Kanunu Yönetmeliğine uygun olarak tarih ve işlem sırasına göre düzenlenip, dizi pusulasına bağlandıktan sonra gönderilmesi gerekmektedir.
+SONUÇ: Değinilen eksiklikler giderilmek üzere, dosyanın yerel mahkemeye gönderilmesine 15/12/2014 günü oy birliği ile karar verildi.
