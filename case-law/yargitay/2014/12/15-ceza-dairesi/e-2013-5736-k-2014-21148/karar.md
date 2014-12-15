@@ -1,0 +1,15 @@
+15. Ceza Dairesi 2013/5736 E. , 2014/21148 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hizmet nedeniyle güveni kötüye kullanma
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+Güveni kötüye kullanma suçunun oluşabilmesi için; failin bir malın zilyedi olması, malın iade edilmek veya belirli bir şekilde kullanmak üzere faile rızayla tevdi ve teslim edilmesi, failin kendisine verilen malı, veriliş gayesinin dışında, zilyedi olduğu malda malikmiş gibi satması, rehnetmesi tüketmesi, değiştirmesi veya bozması ve benzeri şekillerde tasarrufta bulunması ya da devir olgusunu inkar etmesi şeklinde, kendisine veya başkasına yarar sağlaması gerekmektedir.
+Suçun, meslek ve sanat, ticaret veya hizmet ilişkisinin ya da hangi nedenden doğmuş olursa olsun, başkasının mallarını idare etmek yetkisinin gereği olarak tevdi ve teslim edilmiş eşya hakkında işlenmesi hâlinde, nitelikli hali oluşmaktadır.
+... oto isimli iş yerinde işçi olarak çalışan sanığın, adı geçen iş yerine şikayetçi tarafından tamir edilmesi amacıyla teslim edilen hasarlı aracın, ön tarafındaki plakasını kimliği tespit edilemeyen bir başka kişiye vermek suretiyle hizmet nedeniyle güveni kötüye kullanma suçunu işlediğinin iddia edildiği olayda;
+Oluşa, sanığın savunmalarına, şikayetçinin aşamalardaki beyanlarına ve tüm dosya kapsamına göre; sanığın, bu şekilde gerçekleştirdiği sabit görülen eyleminin hizmet nedeniyle güveni kötüye kullanma suçunu oluşturduğuna yönelik kabulde bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın yerinde görülmeyen sair temyiz itirazlarının reddine,ancak;
+Hapis cezası alt sınırdan tayin edildiği halde adli para cezası belirlenirken yeterli ve yasal gerekçe gösterilmeksizin, aynı gerekçeyle tam gün sayısının asgari hadden uzaklaşılması suretiyle belirlenerek sanığa fazla ceza tayini,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu nedenlerle yerinde görülmüş olduğundan, hükmün 5320 sayılı Kanunun 8.maddesi uyarınca uygulanması gereken CMUK'nın 321.maddesi gereğince BOZULMASINA; ancak, bu aykırılığın yeniden duruşma yapılmaksızın aynı Kanun'un 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan; hükümde yer alan "5237 sayılı TCK'nın 155/2,62/1, 52/2 maddeleri gereğince sonuç olarak verilen 5 gün adli para cezası karşılığı aynı kanunun 52. maddesi gereğince günlüğü 20.00 TL'den olmak üzere 100 TL adli para cezası ile cezalandırılmasına ifadelerinin yerine "5237 sayılı TCK'nın 155/2 maddesi gereğince 5 gün adli para cezası ile cezalandırılmasına, aynı kanunun 62/1 maddesi gereğince 1/6 oranında indirim yapılarak 4 gün adli para cezası ile cezalandırılmasına, aynı Kanunun 52/2 maddeleri gereğince verilen 4 gün adli para cezası karşılığı günlüğü 20
+TL'den olmak üzere sonuç olarak 80 TL adli para cezası ile cezalandırılmasına" ifadelerinin yazılması suretiyle hükmün DÜZELTİLEREK ONANMASINA, 15.12.2014 tarihinde oybirliğiyle karar verildi.
