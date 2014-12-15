@@ -1,0 +1,14 @@
+10. Hukuk Dairesi 2014/25802 E. , 2014/26713 K.
+
+"İçtihat Metni"Mahkemesi : İstanbul 22. İş Mahkemesi
+Tarihi : 01.10.2013
+No : 2013/374-2013/150
+
+Dava, hizmet tespiti istemine ilişkindir.
+Mahkemece, ilamında belirtildiği şekilde davanın kısmen kabulüne karar verilmiştir.
+Hükmün, davalı Kurum avukatı tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+01.05.1998-25.09.1998 döneminde davalı işyerinden adına tam bildirim ve prim ödemeleri gerçekleştirilen davacının, 06.09.1994-01.09.1998 tarihleri arasında hizmet akdine dayalı olarak, aralıksız geçmesine karşın, Kuruma bildirilmeyen çalışma sürelerinin tespiti istemli olarak, 08.12.2010 tarihinde açtığı işbu davada; Mahkeme, davacının, davalı işyerinde 06.09.1994-01.05.1998 döneminde çalıştığının tespitine karar vererek istemi kısmen hüküm altına almıştır.
+Davanın yasal dayanağı olan 506 sayılı Kanunun “Prim Belgeleri” başlığını taşıyan 79. maddesinin onuncu fıkrasında, yönetmelikle belirlenen belgeleri işveren tarafından verilmeyen veya çalıştıkları, Kurumca saptanamayan sigortalıların, çalıştıklarını, hizmetlerinin geçtiği yılın sonundan başlayarak (5) yıl içerisinde mahkemeye başvurarak alacakları ilâm ile kanıtlayabildikleri takdirde, bunların mahkeme kararında belirtilen aylık kazanç toplamları ile prim ödeme gün sayılarının göz önünde bulundurulacağı açıklanmış olup, anlaşılacağı üzere, çalışmanın tespiti istemiyle hak arama yönünden getirilen süre, doğrudan doğruya hakkın özünü etkileyen hak düşürücü niteliktedir ve dolması ile hakkın özü bir daha canlanmamak üzere ortadan kalkmaktadır. Fıkrada öngörülen hak düşürücü süre uygulamasında, hizmetin ara vermeksizin kesintisiz gerçekleştiği durumlarda, çalışmanın sona erdiği (işten çıkış yapıldığı) yılın sonuna karşılık gelen 31 Aralık gününden başlayarak (5) yıllık sürenin hesaplanması gerekmektedir.
+Yukarıdaki yasal düzenleme ve açıklamalar ışığında yapılan değerlendirmede, 31.12.1998 tarihinden itibaren (5) yıl içerisinde açılmayan işbu davada; mahkemece, tespit kararı verilen 06.09.1994-01.05.1998 dönemine ilişkin, davacının hizmetlerini bildirir işe giriş bildirgesi, ya da, dönem bordrosu gibi yönetmelikte belirtilen belgelerden herhangi birinin davalı Kuruma verilmediğinin ve davacının çalışmalarının Kurum tarafından tespit de edilmediğinin anlaşılması karşısında, anılan döneme ilişkin istemin hak düşürücü süreye uğradığının gözetilmemesi, usul ve yasaya aykırı olup, bozma nedenidir.
+O hâlde, davalı Kurum vekilinin bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+S O N U Ç : Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA, 15.12.2014 gününde oybirliğiyle karar verildi.
