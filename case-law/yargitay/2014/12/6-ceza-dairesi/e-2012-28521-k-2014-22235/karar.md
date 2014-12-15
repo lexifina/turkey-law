@@ -1,0 +1,15 @@
+6. Ceza Dairesi 2012/28521 E. , 2014/22235 K.
+
+"İçtihat Metni"MAHKEMESİ :Çocuk Mahkemesi
+SUÇ : Hırsızlık, Konut dokunulmazlığını ihlal etme, Mala zarar verme
+HÜKÜM : Mahkumiyet
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya görüşüldü:
+
+I-Sanık hakkında konut dokunulmazlığının ihlali ve mala zarar verme suçlarından kurulan hükümlerin incelenmesinde;
+
+Hükmolunan cezaların türü ve miktarına göre, 1412 sayılı CMUK’nın 5219 sayılı Yasa ile değişik 305/1.maddesi gereğince hükümlerin temyizi olanaklı bulunmadığından, 5320 sayılı Yasanın 8/1. maddesi yollamasıyla 1412 sayılı CMUK’nın 317. maddesi uyarınca sanık ... savunmanının temyiz isteminin tebliğnameye uygun olarak REDDİNE,
+
+II-Sanık hakkında hırsızlık suçundan kurulan hükmün incelenmesinde;
+
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve Hakimin takdirine göre, sanık ... savunmanının temyiz itirazı yerinde görülmemiş olduğundan reddiyle, usul ve yasaya uygun bulunan hükmün tebliğnameye uygun olarak ONANMASINA, 15.12.2014 tarihinde oybirliğiyle karar verildi.
