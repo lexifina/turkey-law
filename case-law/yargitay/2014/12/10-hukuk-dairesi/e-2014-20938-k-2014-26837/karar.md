@@ -1,0 +1,16 @@
+10. Hukuk Dairesi 2014/20938 E. , 2014/26837 K.
+
+"İçtihat Metni"Mahkemesi :Terme 1. Asliye Hukuk(İş) Mahkemesi
+Tarihi :27.05.2014
+No :2012/741-2014/93
+
+Dava, hizmet tespiti istemine ilişkindir.
+Mahkeme, ilâmda belirtildiği şekilde davanın kısmen kabulüne karar vermiştir.
+Hükmün, davacı ve davalılardan Kurum vekilleri tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi tarafından düzenlenen raporla dosyadaki kâğıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+5510 sayılı Sosyal Sigortalar ve Genel Sağlık Sigortası Kanununun Geçici 7. maddesi uyarınca davanın yasal dayanağı 506 sayılı Kanunun 79/10. maddesidir. 506 sayılı Kanunun 79. maddesine 25.08.1999 tarih, 4447 sayılı Yasayla eklenen “Ay içinde bazı işgünlerinde çalıştırılmadığı ve ücret ödenmediği beyan edilen sigortalıların otuz günden az çalıştıklarını açıklayan bilgi ve belgelerin işverence prim bildirgelerine eklenmesi şarttır.” aynı şekilde 5510 sayılı Yasanın 86 maddesinde "Ay içinde bazı işgünlerinde çalıştırılmadığı ve ücret ödenmediği beyan edilen sigortalıların, otuz günden az çalıştıklarını ispatlayan belgelerin işverence ilgili aya ait aylık prim ve hizmet belgesine eklenmesi şarttır " şeklinde düzenleme mevcuttur.
+Dosya arasındaki bilgi ve belgelerden davaya konu edilen dönemlerde işyerinin faal olduğu, davacıya ilişkin itilaf konusu dönemde 2009/5, 2010/1,2,3,5,10 2012/5,8 aylarda 30 günden az, 2010/6,7,8,9 aylarda hiç bildirim yapılmadığı anlaşılmaktadır. Davacı ile birlikte çalıştıkları belirlenen tanıklarca, dava konusu dönemlerde kısa süreli işten çıkarılmalar dışında davalı işverene ait işyerinde birlikte çalışan kişilerce davacının sürekli çalıştığı hususu ifade edilmiştir. Mahkemece, eksik bildirilen günlere ilişkin davalı Kurumdan araştırma yapılmadığı, eksik inceleme sonucunda karar verildiği anlaşılmaktadır.
+5510 sayılı Yasanın 86 ve 506 sayılı Yasanın değişik 79. maddesi hükmüne göre de ay içerisinde bazı iş günlerinde çalıştırılmadığı beyan edilen sigortalıların 30 günden az çalıştıklarını belgeleyen bilgilerin prim bildirgelerine eklenmesi suretiyle kanıtlanmadıkları taktirde işçinin ayın tamamında kesintisiz olarak çalıştırıldığının kabulü gerekir. Dosyadaki bilgi ve belgelerle tanık anlatımları birlikte değerlendirildiğinde, davalıya ait işyerinin dava konusu dönemlerde faal durumda olduğu, davacının, tespite konu dönem dahilinde olmak üzere, işe giriş ve çıkış tarihleri arasındaki çalışmalarının tam ve devamlılık arzettiği anlaşılmaktadır. Bu durumda, Mahkemece yapılacak iş, tespite konu dönem dahilinde olmak üzere işe giriş ve çıkış tarihleri arasındaki kısmi bildirimlerin davalı işveren tarafından davalı Kuruma belgeleri ile bildirilip bildirilmediğinin tespit edilerek, ilgili düzenlemeler dikkate alınarak sonucuna göre karar verilmesi gerekirken, eksik inceleme sonucu karar verilmiştir.
+Açıklanan maddi ve hukuki olgular gözetilmeksizin yazılı şekilde karar verilmesi, usul ve yasaya aykırı olup bozma nedenidir.
+O hâlde, davacı ve davalılardan Kurum vekillerinin bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ: Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA, temyiz harıcın istek halinde davacıya iadesine, 15.12.2014 gününde oybirliğiyle karar verildi.
+.
