@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2014/7119 E. , 2014/25618 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Dava : Koruma tedbirleri nedeniyle tazminat
+Hüküm : Maddi tazminat talebinin reddi, 1.500 TL manevi tazminatın davalıdan alınarak davacıya verilmesi
+
+Davacı vekilinin müvekkili davacının bir suç soruşturması nedeniyle tutuklu kaldığını, yapılan yargılama sonunda üzerine atılı suçtan beraatine hükmedildiğini belirterek CMK’nın 141. ve devamı maddeleri gereğince maddi ve manevi tazminat istemine ilişkin açılan davanın mahkemece maddi tazminat talebinin reddine, manevi tazminat talebinin kısmen kabulüne ilişkin hüküm, davacı vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Tazminat davasının dayanağını oluşturan Alanya 1. Ağır Ceza Mahkemesinin 2011/196 Esas – 2012/71 Karar sayılı ceza dava dosyasının incelenmesinde; sanığın (davacının) yağmaya teşebbüs suçundan tutuklu kaldığı ve yargılama sonunda 11.04.2012 tarihinde beraatine hükmedildiği, kararın 19.04.2012 tarihinde kesinleştiği, tazminat davasının 25.06.2012 tarihinde, CMK’nın 142/1. maddesinde öngörülen süre içinde yetkili ve görevli mahkemeye açıldığı, kanunda öngörülen yasal şartların oluştuğu anlaşılmış; 25.06.2012 olan dava tarihinin, gerekçeli karar başlığında 13.07.2013 olarak yazılması; mahallinde düzeltilebilir yazım yanlışlığı kabul edilmiştir.
+Yapılan incelemeye, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, davacı vekilinin, maddi tazminat talebinin reddine karar verilmesinin hukuka aykırı olduğuna ve manevi tazminat miktarına ilişkin temyiz itirazlarının reddiyle, eleştirilen husus dışında sair yönleri usul ve kanuna uygun bulunan hükmün isteme uygun olarak ONANMASINA, 15.12.2014 tarihinde oybirliğiyle karar verildi.
