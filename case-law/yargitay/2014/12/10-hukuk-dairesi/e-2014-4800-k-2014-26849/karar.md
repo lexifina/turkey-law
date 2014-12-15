@@ -1,0 +1,4 @@
+10. Hukuk Dairesi 2014/4800 E. , 2014/26849 K.
+
+"İçtihat Metni"... adına Av. ... ile SGK Başkanlığı adına Av. ... aralarındaki dava hakkında Balıkesir 1. İş Mahkemesi sıfatıyla verilen 05.02.2014 günlü ve 2013/507-2014/83 sayılı hükmün, temyizen incelenmesi davalı Kurum avukatı tarafından istenilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Davacıya ait davalı Kurum nezdindeki yurtdışı borçlanma sicil dosyalarının eksiksiz birer suretlerinin (özellikle, Türkiye'de sigortalılık tescil kaydının bulunup bulunmadığı, 3201 sayılı Yasa kapsamındaki borçlanma başvuru belgeleri, borçlanma talep dilekçesi, Almanya'da geçen yurtdışı sürelerini gösterir... formüleri) v.s tüm kayıt ve belgeleri içerecek şekilde) celbi ile eklendikten sonra dosyanın incelenmek üzere gönderilmesi için mahalline GERİ ÇEVRİLMESİNE, 15.12.2014 günü oybirliği ile karar verildi.
