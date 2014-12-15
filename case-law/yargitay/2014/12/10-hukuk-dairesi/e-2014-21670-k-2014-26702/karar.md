@@ -1,0 +1,23 @@
+10. Hukuk Dairesi 2014/21670 E. , 2014/26702 K.
+
+"İçtihat Metni"Mahkemesi :İş Mahkemesi
+
+Dava, hizmet tespiti istemine ilişkindir.
+Mahkemece, ilamında belirtildiği şekilde davanın reddine dair karar verilmiştir.
+Hükmün, davacı avukatı tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kâğıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+Medeni usul hukukunda hukuki yarar, mahkemeden hukuksal korunma istemi ile bir davanın açılabilmesi için davacının bu davayı açmakta veya mahkemeden hukuksal korunma istemekte bir çıkarının bulunmasıdır.
+Davacının dava açmakta hukuk kuralları tarafından haklı bulunan bir yararı olmalı, hakkını elde edebilmesi için mahkeme kararına ihtiyacı bulunmalı ve davacı mahkemeyi gereksiz yere uğraştırmamalıdır (Arslan, Ramazan; aktaran: Hanağası, Emel: Davada Menfaat, Ankara 2009, önsöz VII).
+Hukuk Genel Kurulu’nun 24.06.1992 gün ve 1992/1-347 E., 1992/396 K. ve 30.05.2001 gün ve 2001/14-443 E., 2001/458 K. sayılı kararlarında da belirtildiği üzere buna hukuki korunma (himaye) ihtiyacı da denir (Rechts-schutzbedürfnis). Mahkemelerden hukuki himaye istenmesinde, himayeye değer bir yarar olmalıdır.
+Mülga 1086 sayılı Hukuk Muhakemeleri Usulü Kanunu’nun yürürlükte olduğu dönem içinde öğreti ve yargısal kararlar, dava açarken hukuki yararın bulunması gereğini, "dava şartı" olarak kabul etmiştir. Bu şart, "dava konusuna ilişkin genel dava şartlarından biri" olup, davanın esası hakkında inceleme yapılabilmesi ve esas hakkında hüküm verilebilmesi için varlığı gerekli olduğundan "olumlu dava şartları" arasında sayılmaktadır.
+Nitekim, aynı görüş, Hukuk Genel Kurulu'nun 24.11.1982 gün ve 1982/7-1874 E.-914 K.; 5.6.1996 gün ve 1996/18-337 E.-542 K.; 10.11.1999 gün ve 1999/1-937 E.-946 K. ve 25.05.2011 gün ve 2011/11-186 E. 2011/352 K. sayılı kararlarında da, benimsenmiştir.
+Hukuk Muhakemeleri Kanunu’nda öğreti ve yargısal kararların bu uygulaması aynen benimsenerek, davacının, dava açmakta hukuki yararının bulunması “Dava Şartları” başlıklı 114. maddesinin 1. fıkrasının (h) bendinde açıkça dava şartları arasında sayılmıştır. Bir davada, hukuki yarar ilkesinin dava şartı olarak gözetilmesinin, yargılamanın amacına
+./..
+
+-2-
+
+ve usul ekonomisi ilkesine uygun olarak yargılama yapılmasına yarar sağlayacağı, her türlü duraksamadan uzaktır.
+Bu ilkeden hareketle, dava şartı olarak hukuki yararın varlığının, mahkemece, taraflarca dava dosyasına sunulmuş deliller, olay veya olgular çerçevesinde, kural olarak davanın açıldığı tarihe göre, kendiliğinden ve yargılamanın her aşamasında gözetilmesi gerekir.
+Dava açmaktaki hukuki yarar; hukuk düzenince kabul edilmiş meşru bir yarar olmalı, bu yarar, dava açan hak sahibi ile ilgili olmalı ve dava açıldığı sırada halen mevcut bulunmalıdır. Ayrıca, açılacak davanın, ortaya çıkacak tehlikeyi bertaraf edecek nitelikte olması gerekir. Bir kimsenin hakkına ulaşmak için mahkeme kararının, o an için gerekli olması durumunda hukuki yararın olduğundan sözedilebilir. Bir mahkeme kararına ihtiyaç yoksa, hukuki yarardan söz edilemez (Pekcanıtez, H./Atalay, O./Özekes, M.: Medeni Usul Hukuku, Ankara 2011, s.297).
+Davacı, davalı şirkete ait işyerinde 23.03.1998-30.11.2012 tarihleri arasında çalıştığını ve sosyal güvenlik destek primine tabi olacak şekilde hizmet süresinin tespitini talep etmiş olup; Mahkemece, bu sürelerin tespitinde hukuki yarar bulunmadığı gibi davacının bu sürelerde çalıştığı hususunun da ispatlanamadığı gerekçeleriyle davanın reddine dair hüküm tesis edilmiştir.
+Davanın yasal dayanağı, 5510 sayılı Kanun’un 86. maddesi ve mülga 506 sayılı Kanunun 79’ncu maddesi olup; anılan kanunlar gereğince sigortalı olmak hak ve yükümünden kaçınılamaz ve vazgeçilemez. Sigortalı Kanunun öngördüğü belli bir sosyal güvenlik kuruluşu sigortalısı olması, kamu düzenine ilişkin, kişiye bağlı, vazgeçilmez ve kaçınılmaz hak ve yükümlülük doğuran bir hukuksal statü yaratır.
+Yukarıda açıklanan esaslar doğrultusunda, somut olayda; davacı tarafça, 1998-2012 döneminin uyuşmazlık konusu yapıldığı anlaşılmakla; davacının hizmet tespiti talebinde bulunmasında, yaşlılık aylığı bağlama oranı ve prim gün sayısında değişiklik olması, işçi alacakları haklarının doğması gibi, çeşitli sonuçlar oluşması karşısında, hukuki yararının bulunduğu, ancak, sonuca etkisi bulunmamasına göre yerinde görülmeyen bütün temyiz itirazlarının reddiyle sonucu itibariyle dairemizcede benimsenmiş bulunan yasal ve hukuksal gerekçeleriyle dayanağı maddi delillere göre usûl ve kanuna uygun olan hükmün ONANMASINA, 15.12.2014 tarihinde oybirliğiyle karar verildi.
