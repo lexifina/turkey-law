@@ -1,0 +1,12 @@
+12. Hukuk Dairesi 2014/23159 E. , 2014/30294 K.
+
+"İçtihat Metni"MAHKEMESİ : Antalya 1. İcra Hukuk Mahkemesi
+TARİHİ : 17/06/2014
+NUMARASI : 2013/1218-2014/627
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki alacaklı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+Alacaklı tarafından, borçlu aleyhine bir adet bonoya dayalı olarak kambiyo senetlerine özgü haciz yoluyla icra takibine başlandığı, borçlu keşideci tarafından, imza atılı bir kağıda ekleme yapılmak suretiyle sahte bir bono meydana getirildiği, ticari bir ilişkinin mevcut olmadığı ileri sürülerek icra mahkemesinde borca itiraz edildiği, mahkemece istemin kabulüne ve takibin iptaline karar verildiği anlaşılmaktadır.
+İcra mahkemesi dar yetkili mahkeme olup, borca itiraz halinde ancak İİK'nun 169/a maddesi uyarınca inceleme yapabilir. Yine İİK'nun 170/a maddesi uyarınca; "İcra mahkemesi müddetinde yapılan şikayet veya itiraz dolayısıyle, usulü dairesinde kendisine intikal eden işlerde takibin müstenidi olan kambiyo senedinin bu vasfı haiz olmadığı veya alacaklının kambiyo hukuku mucibince takip hakkına sahip bulunmadığı hususlarını re’sen nazara alarak bu fasla göre yapılan takibi iptal edebilir."
+Somut olayda borçlu tarafından bonodaki imzaya itiraz edilmemiştir. Ayrıca TTK'nun 776. maddesi uyarınca bonodaki unsurlar da tamdır. Borçlunun imza atılı bir kağıdın ekleme yapılmak suretiyle bonoya dönüştürüldüğü ve bonodaki alacağa dayanak oluşturan bir ticari ilişkinin mevcut olmadığına dair iddiaları ancak genel mahkemelerde açılacak bir menfi tespit davasında incelenebilir. Bu iddialar dar yetkili icra mahkemesinde değerlendirilemez.
+O halde mahkemece, yukarıda belirtilen nedenlerle istemin reddine karar verilmesi gerekirken, bilirkişi incelemesi yaptırılmak suretiyle işin esasına girilerek istemin kabulü ve takibin iptali yönünde hüküm tesisi isabetsizdir.
+SONUÇ : Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 15.12.2014 gününde oybirliğiyle karar verildi.
