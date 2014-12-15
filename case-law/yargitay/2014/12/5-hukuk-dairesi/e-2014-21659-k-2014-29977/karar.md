@@ -1,0 +1,9 @@
+5. Hukuk Dairesi 2014/21659 E. , 2014/29977 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+Taraflar arasındaki 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun .... maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davacı idare adına tescili davasının kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca ONANMASI hakkında Daireden çıkan kararı kapsayan 08.05.2014 gün ve 2014/459 Esas - 2014/12940 Karar sayılı ilama karşı davalılar vekilince verilen dilekçe ile karar düzeltilmesi istenilmiş olmakla dosyadaki belgeler okunup gereği görüşülüp düşünüldü:
+- K A R A R -
+Dava, 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun .... maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davacı idare adına tescili istemine ilişkindir.
+Mahkemece bilirkişi incelemesi yaptırılmıştır. Arsa niteliğindeki taşınmaza emsal karşılaştırması yapılarak değer biçilmesinde ve tespit edilen bedelin bloke ettirilerek hükmün kesinleşmesi beklenmeden davalı tarafa ödenmesine karar verilmesinde bir isabetsizlik görülmemiştir. Ancak;
+Faize ilişkin, infazda teredüt yaratacak şekilde hüküm kurulması doğru değildir. Hükmün bu nedenle düzeltilerek onanması gerekirken düzeltme yapılmadan onandığı bu defa yapılan incelemede anlaşıldığından, davalı vekilinin karar düzeltme isteminin kabulüne, Dairemizin 08.05.2014 gün ve 2014/459-12940 sayılı onama ilamının kaldırılmasına, yerel mahkeme kararının hüküm fıkrasının .... bendindeki (dava tarihine) kelimelerinin çıkartılmasına yerine ( Karar tarihine) kelimelerinin yazılmasına,
+Hükmün böylece DÜZELTİLEREK ONANMASINA, davalıdan peşin alınan karar düzeltme harcı ile davacıdan peşin alınan temyiz harcının istenildiğinde iadesine taraflardan peşin alınan temyize başvurma harçlarının Hazineye irad kaydedilmesine, ........2014 gününde oybirliğiyle karar verildi.
