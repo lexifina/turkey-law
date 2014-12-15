@@ -1,0 +1,8 @@
+14. Hukuk Dairesi 2014/10121 E. , 2014/14342 K.
+
+"İçtihat Metni"
+
+Davacı vekili tarafından, davalı aleyhine 05.04.2012 gününde verilen dilekçe ile önalım hakkına dayalı tapu iptali ve tescil istenmesi üzerine yapılan duruşma sonunda; davanın reddine dair verilen 17.04.2014 günlü hükmün Yargıtayca incelenmesi davacı ... vekili tarafından istenilmekle süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+
+_K A R A R_
+Yapılan yargılamaya, toplanan delillere ve dosya içeriğine göre, mahkeme kararı ve dayandığı gerekçeler usul ve yasaya uygun bulunduğundan yerinde olmayan temyiz itirazlarının reddiyle hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edene yükletilmesine, 15.12.2014 tarihinde oybirliği ile karar verildi.
