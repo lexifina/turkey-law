@@ -1,0 +1,5 @@
+17. Hukuk Dairesi 2014/20233 E. , 2014/18442 K.
+
+"İçtihat Metni" Davacı 3.kişi ...ile davalı alacaklı ...Ltd. Şti ve borçlu ... Ltd. Şti arasındaki dava hakkında ... Mahkemesinden verilen 04.12.2012 gün ve 2011/527 Esas ve 2012/609 Karar sayılı hüküm, Dairemizin 26.06.2014 gün ve 2013/960 Esas-2014/9989 sayılı kararı ile onanmış, süresi içinde davacı 3.kişi vekili tarafından kararın düzeltilmesi istenilmiş olmakla, dosya incelendi, gereği düşünüldü:
+- K A R A R -
+Dosya içeriğine, mahkeme kararında belirtilip ... ilamında benimsenen gerektirici sebeplere ve davalı alacaklı vekili tarafından feragatten önce vekaletname ve cevap dilekçesi sunulmuş bulunmasına göre 6100 sayılı Hukuk Muhakemeleri Kanunu(HMK'nin)nun geçici 3.maddesi 2.fıkrası delaletiyle 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu(HUMK’nın)nun 440.maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteğinin REDDİNE, aynı Yasanın 442. maddesi uyarınca 228,00 TL para cezasının davacı 3.kişiden alınarak Hazineye gelir kaydettirilmesine ve aşağıda dökümü yazılı 52,40 TL peşin harcın karar düzeltme harcına mahsubuna 15.12.2014 tarihinde oybirliğiyle karar verildi.
