@@ -1,0 +1,15 @@
+10. Hukuk Dairesi 2014/21739 E. , 2014/26705 K.
+
+"İçtihat Metni"Mahkemesi : Bakırköy 32. İş Mahkemesi
+Tarihi : 07.07.2014
+No : 2013/306-2014/247
+
+Dava, hizmet tespiti istemine ilişkindir.
+Mahkemece, ilamında belirtildiği şekilde davanın reddine karar verilmiştir.
+Hükmün, davacı tarafından temyiz edilmesi üzerine temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+Davalı işverene ait işyerinde, Haziran 1998-Temmuz 2011 tarihleri arasında hizmet akdine tabi olarak geçen ve davalı Kuruma bildirilmeyen çalışma sürelerinin tespitine ilişkin davanın yasal dayanağı 5510 sayılı Kanunun 86. maddesi olup, anayasal haklar arasında yer alan sosyal güvenliğin yaşama geçirilmesindeki etkisi gözetildiğinde, sigortalı konumunda geçen çalışma sürelerinin saptanmasına ilişkin bu tür davalar kamu düzeni ile ilgili olduğundan özel bir duyarlılıkla ve özenle yürütülmeleri zorunludur. Bu bağlamda, hak kayıplarının ve gerçeğe aykırı sigortalılık süresi edinme durumlarının önlenmesi, temel insan haklarından olan sosyal güvenlik hakkının korunabilmesi için, tarafların gösterdiği kanıtlarla yetinilmeyip, gerek görüldüğünde, kendiliğinden araştırma yapılarak delil toplanabileceği açıktır.
+İnceleme konusu davada; mahkeme, ispatlanamadığı gerekçesiyle davanın reddine karar vermiş ise de, dosyada yer alan bilgi ve belgeler karar vermeye elverişli görünmemektedir. Bu bakımdan; davacının kullandığı araçlarla ilgili olarak, dava konusu dönemde düzenlenmiş trafik ceza kayıtları ilgili idari birimden celp edilmeli, davacı dışında işyerinde çalışan bir başka şöfor olup olmadığı araştırılmalı, davacının ehliyetinin bulunup bulunmadığı araştırılmalı, Haziran 1998-17.02.2000 tarihlerinde aynı çevrede faaliyet yürüten ve davacının çalışmasını bilebilecek durumda olan başka işverenler ve çalışanlar yöntemince saptanarak tanık sıfatıyla dinlenilmeli,
+işçilik alacaklarına ilişkin dava dosyasının varlığı araştırılarak celbedilmeli ve işçilik hakları davasında dinlenen tanıkların anlatımları ile bu dosyada bilgi ve görgüsüne başvurulan tanıkların, anlatımları karşılaştırılmalı, varsa çelişki giderilmeli, davacı isticvap edilerek hangi tarihler arasında çalıştığı tam olarak açıklattırılmalı, davacının kayıtlarda görünmeyen çalışmalarının hangi nedenlerle kayıtlara geçmediği, ya da, bildirim dışı kaldığı hususu, çalışmanın varlığı ve kesintili olup olmadığı yöntemince araştırılmalı, toplanan tüm kanıtlar birlikte değerlendirildikten sonra elde edilecek sonuca göre bir karar verilmelidir.
+Mahkemece, bu maddi ve hukuki olgular göz önünde tutulmaksızın, eksik inceleme sonucu, yazılı şekilde hüküm kurulmuş olması, usul ve yasaya aykırı olup, bozma nedenidir.
+O hâlde, davacının bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ : Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA, temyiz harcının istek halinde davacıya iadesine, 15.12.2014 gününde oybirliğiyle karar verildi.
