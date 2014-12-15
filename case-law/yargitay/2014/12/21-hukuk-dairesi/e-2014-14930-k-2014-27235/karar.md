@@ -1,0 +1,20 @@
+21. Hukuk Dairesi 2014/14930 E. , 2014/27235 K.
+
+"İçtihat Metni"MAHKEMESİ : Zonguldak 1. İş Mahkemesi
+TARİHİ : 29/04/2014
+NUMARASI : 2009/1067-2014/282
+
+Davacı, iş kazası sonucu malüliyetinden doğan maddi ve manevi tazminatın ödetilmesine karar verilmesini istemiştir.
+Mahkeme ilamında belirtildiği şekilde, isteğin kısmen kabulüne karar vermiştir.
+Hükmün davacı ile davalılardan R.. D.. vekillerince temyiz edilmesi üzerine temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tesbit edildi.
+
+K A R A R
+
+1-Dosyadaki yazılara, toplanan delillere, kararın dayandığı gerektirici sebeplere ve tarafların temyizinin kapsamına göre davacı vekilinin tüm, davalı R.. D.. vekilinin ise aşağıdaki bendin kapsamı dışında kalan sair temyiz itirazlarının reddine.
+2-Dava, 08.12.2006 tarihindeki iş kazası sonucu yaralanan sigortalının maddi zararının giderilmesi istemine ilişkindir. Yargılama sırasında davacı vekili 15.04.2013 tarihli ıslah dilekçesi ile maddi tazminat miktarını artırırken ayrıca dava dilekçesinde yer almayan manevi tazminat isteminde da bulunmuştur.
+Mahkemece, 500,00TL maddi, 5.000,00TL manevi tazminatın davalılardan tahsiline karar verilmiştir.
+H.M.K.’nın 176. ve devam maddelerinde düzenlenmiş olan ıslah müessesesi, mahkemeye yöneltilmesi gereken tek taraflı ve açık bir irade beyanı ile tarafların dilekçelerinde belirttikleri vakıaları, dava konusunu veya istem sonucunun değiştirebilmesi imkanını sağlamaktadır. Usule ilişkin işlemlerin tamamen ya da kısmen ıslahı mümkündür. Ancak, her iki durumda da usulüne uygun açılmış bir davanın bulunması şarttır. Başka bir anlatımla ıslah, açılmış bir davada taraflarca yapılmış usule ilişkin işlemlere yönelik olarak yapılmalıdır. Bu bağlamda, yargılaması devam eden bir dava içinde ıslah ile ikinci bir davanın açılması olanağı bulunmamaktadır. Davacı isterse dava dilekçesini tamamen ıslah ederek dava konusunu değiştirebilirse de, yeni dava konusu önceki dava konusunun yerine geçer ve yine tek bir dava söz konusu olur. Öte yandan harca tabi olan davalarda her dava açılırken davalıdan başvurma harcı ile nispi harca tabi davalarda nispi karar ve ilam harcının dörtte biri peşin olarak alınır. Gerekli harçlar alındıktan sonra dava dilekçesi esas defterine kaydedilir ve dava, dava dilekçesinin esas defterine kayıt edildiği tarihte açılmış sayılır. Islah dilekçesinin nispi harç ve başvuru harcı yatırılarak mahkemeye verilmesi halinde artık bu dilekçenin ıslah değil ek dava dilekçesi olarak kabulü gerekir.
+Dosya kapsamından, davacı tarafından 15.04.2013 tarihli ıslah ile maddi tazminat miktarı artırılırken aynı zamanda yeni bir talep olarak manevi tazminat da istendiği anlaşılmaktadır. Yukarıda da belirtildiği üzere ıslah ile ikinci bir davanın açılması usulen mümkün değildir. Fakat davacının ıslah dilekçesi ile usulünce açılan davasına konu etmediği yeni bir talebi olur ve nispi oranda alınan ıslah harcı yanında dava açılış zamanında ödenen başvuru harcını da ayrıca yatırırsa bu kez ıslah dilekçesinin mevcut hali ile birleştirme istemli ek dava dilekçesi olarak kabulü gerekir. Somut olayda ise 15.04.2013 tarihli dilekçenin(ıslah dilekçesi) Mahkemeye sunulması sırasında yalnızca ıslah harcı ödenip ayrıca ödenmiş başvuru harcının bulunmadığı açık olup bu dilekçenin birleştirme istemli ek dava olarak nitelendirilme imkanı bulunmamaktadır. Hal böyle olunca Mahkemece, davacının ıslah dilekçesi ile talep ettiği manevi tazminat istemine ilişkin olarak usulünce açılmış bir dava olmadığından isteminin reddine karar verilmesi gerekirken yazılı şekilde bu istemin kısmen kabulüne karar verilmesi doğru olmamıştır.
+O halde, davalı R.. D.. vekilinin bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ: Hükmün yukarıda açıklanan nedenlerle BOZULMASINA, temyiz harcının istek halinde temyiz edenlerden davalı R.. D..'a iadesine
+15.12.2014 gününde oy birliğiyle karar verildi.
