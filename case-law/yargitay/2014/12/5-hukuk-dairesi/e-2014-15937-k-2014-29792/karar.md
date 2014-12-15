@@ -1,0 +1,9 @@
+5. Hukuk Dairesi 2014/15937 E. , 2014/29792 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+Taraflar arasındaki imar uygulaması sırasında bedele dönüştürülen davacı payına takdir edilen karşılığın arttırılması davasından dolayı yapılan yargılama sonunda: Davanın kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca incelenmesi, davalı idare vekilince verilen dilekçe ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+- K A R A R -
+Dava, imar uygulaması sırasında bedele dönüştürülen davacı payına takdir edilen karşılığın arttırılması istemine ilişkindir.
+Mahkemece davanın kabulüne karar verilmiş; hüküm, davalı idare vekilince temyiz edilmiştir.
+Bilirkişi incelemesi yaptırılmıştır. 6487 sayılı Yasanın .... maddesi ile değişik 2942 sayılı Kamulaştırma Kanununun geçici .... maddesi uyarınca, dava konusu taşınmazın ipotek veya uygulama tarihindeki niteliği esas alınmak suretiyle bedele dönüştürülen davacılar payının o tarihteki karşılığı tespit edildikten sonra, bu bedele 3095 sayılı Kanunda belirtilen kanuni faiz oranı uygulanmak suretiyle dava tarihine güncellenerek, bedel farkının tahsiline karar verilmesinde bir isabetsizlik görülmemiştir.
+Davalı idare vekilinin temyiz itirazları yerinde olmadığından usul ve yasaya uygun hükmün ONANMASINA, peşin alınan temyiz ve temyize başvurma harçlarının Hazineye irad kaydedilmesine, ........2014 gününde oybirliğiyle karar verildi.
