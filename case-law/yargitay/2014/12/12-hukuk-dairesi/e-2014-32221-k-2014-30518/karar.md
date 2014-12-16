@@ -1,0 +1,13 @@
+12. Hukuk Dairesi 2014/32221 E. , 2014/30518 K.
+
+"İçtihat Metni"MAHKEMESİ : Mersin 2. İcra Hukuk Mahkemesi
+TARİHİ : 17/10/2014
+NUMARASI : 2014/312-2014/426
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki borçlu tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+Sair temyiz itirazları yerinde değil ise de;
+Borçlu, satış ilanının usulsüz olarak tebliğ edildiğini belirterek araç ihalesinin feshi istemiyle mahkemeye başvurmuş, mahkemece istemin süre aşımından reddine ve %10 para cezasına hükmedilmiştir.
+İİK’nun 114/2. maddesi gereğince, menkul malların ihalesinde satış ilanının taraflara tebliği zorunlu değildir. Somut olayda, icra müdürlüğünce düzenlenen 24.06.2014 tarihli satış kararında; "yeteri kadar satış ilanının hazırlanarak ilgililere bilgi amaçlı tebliğine" karar verildiği, daha sonra borçluya doğrudan mernis adresinde TK'nun 21/2. maddesine göre satış ilanı tebligatı yapıldığı anlaşılmıştır.
+Taşınır ihalesinde satış ilanı tebligatı zorunlu olmayıp bu durum 24.06.2014 tarihli kararda belirtilmiştir. O halde borçlu satış ilanının usulsüz olduğu iddiasıyla ihalenin feshi isteminde bulunamaz. İhale tarihi 22.07.2014 olup, başvuru ise 01.08.2014'te yapılmıştır. İİK'nun 134/2. maddesi gereğince ihalenin feshinin, ihale tarihinden itibaren 7 gün içinde istenmesi zorunludur.
+İİK'nun 134. maddesinin ikinci fıkrasının son cümlesine göre işin esasına girilmeden ihalenin feshi talebinin reddi halinde davacının para cezasına hükmedilemeyeceği öngörülmektedir. Bu durumda borçlunun ihalenin feshi istemi, süre aşımı nedeniyle ve işin esasına girilmeden reddedileceğinden, aleyhine ihale bedelinin %10’u oranında para cezasına hükmedilmesi isabetsiz olup, mahkeme kararının bu nedenle bozulması gerekmekle beraber; anılan yanlışlığın giderilmesi yeniden yargılama yapılmasını zorunlu kılmadığından kararın düzeltilerek onanması yoluna gidilmiştir.
+SONUÇ : Borçlunun temyiz itirazlarının kısmen kabulü ile Mersin 2. İcra Hukuk Mahkemesi’nin 17.10.2014 tarih ve 2014/312-426 sayılı kararının hüküm bölümünün 2. bendinde yer alan para cezasına dair kısmın karar metninden çıkartılmasına, kararın düzeltilmiş şekliyle İİK 366. ve HUMK’nun 438. maddeleri uyarınca (ONANMASINA), mahkeme kararı düzeltilerek onandığından harç alınmasına yer olmadığına, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 16.12.2014 gününde oybirliğiyle karar verildi.
