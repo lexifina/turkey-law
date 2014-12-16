@@ -1,0 +1,13 @@
+17. Hukuk Dairesi 2014/18624 E. , 2014/18697 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Ticaret...Mahkemesi
+
+Rucuen...alacak...istemine...ilişkin...davada............. Asliye...Hukuk...Mahkemesi...ve............. Asliye...Ticaret...Mahkemelerince...ayrı...ayrı...görevsizlik...kararı...verilmesi...nedeni...ile...yargı...yerinin...belirlenmesi...için...gönderilen...dosya...içindeki...tüm...belgeler...incelendi, gereği...düşünüldü:
+Dava, rücuen...alacak...istemine...ilişkindir.
+Asliye...Hukuk...Mahkemesince, davanın...müflis...şirketin...iflas...masasına...karşı...kayıt...kabul...davası...olduğu...ve...ticaret...mahkemesinin...görevli...olduğu...gerekçesiyle...görevsizlik...kararı...verilmiştir.
+Asliye...Ticaret...Mahkemesi...ise, alacağın...İİK...235. Maddesine...dayalı...kayıt...kabul...sistemine...konu...olabilecek...müflis...borçlarından...olmadığı, iflastan...sonra...doğan...masa...alacağı...olduğu...ve...genel...görevli...asliye...hukuk...mahkemesinin...görevli...olduğundan bahisle...görevsizlik...yönünde...hüküm...kurmuştur.
+İİK.’nun...235. Maddesi ile; "sıra...cetveline...itiraz...edenler, cetvelin...ilanından...itibaren...onbeş gün...içinde, iflasa...karar...verilen...yerdeki...ticaret...mahkemesinde...dava...açmaya...mecburdurlar.---Bu...davaya...bakan...mahkeme...davacının...isteği...halinde...ikinci...alacaklılar...toplantısına...katılıp...katılmaması...ve...ne...nispette...katılması...gerektiği...konusunda...297. Maddesinin...son...fıkrasına...kıyasen...onbeş...gün...içinde...karar...verir.“ şeklinde...düzenleme...getirilmiştir.
+Dosya...kapsamından, davalı...şirket...hakkında...iflasın 18...12...2012...tarihinde...açıldığı, henüz...iflas...masası...oluşturulmadığı...ancak...bu...konudaki...çalışmaların............. ......müdürlüğünün...2013...... sayılı...dosyasında...devam...ettiği...anlaşılmaktadır...Davacı, dava...dışı...gerçek...kişiye.........takibi...ile...ödenen...işçi...alacağının, davalı...işveren...şirketten...rücuen...tahsilini...talep etmektedir. Davacının...talep...ettiği...alacağın,
+iflasın...açılmasından...sonra...doğan...bir...alacak...olduğu...kuşkusuzdur. Bu...hali...ile...sözkonusu...alacak, bir...iflas...alacağı...değil, masa...alacağıdır. Bu...halde, iflas...alacakları...hakkında...uygulanan...İİK...235...vs...maddelerin, masa...alacakları...hakkında...uygulanamayacağı...açık...olduğuna...göre, uyuşmazlığın...genel...mahkeme...olarak...asliye...hukuk...mahkemesinde...görülüp, sonuçlandırılması...gerekmektedir.
+SONUÇ: Yukarıda...açıklanan...nedenlerle; 6100...Sayılı...HMK.’nun...21. ve...22. maddeleri...gereğince............. Asliye...Hukuk...Mahkemesinin...YARGI...YERİ...OLARAK...BELİRLENMESİNE, 16...12...2014...gününde...oybirliğiyle...karar...verildi.
