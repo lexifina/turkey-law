@@ -1,0 +1,5 @@
+8. Ceza Dairesi 2014/33352 E. , 2014/31603 K.
+
+"İçtihat Metni" Genel güvenliği tehlikeye sokacak şekilde kasten silahla ateş etme suçundan sanık ... hakkında 30.04.2009 tarihli verilen hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanmasına ve 5237 sayılı TCK.nun 170/1...c madde ve fıkrası uyarınca hükümlülüğüne ve müsadereye dair; (...) 51. Asliye Ceza Mahkemesinin 22.10.2013 gün, 2013/2 esas, 2013/715 karar sayılı hükmün süresi içinde Yargıtay'ca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı C.Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+Gereği görüşülüp düşünüldü:
+Yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin soruşturma sonucunda oluşan inanç ve takdirine, suçların oluşumuna ve niteliğine uygun kabul ve uygulamasına, hukuka uygun, yasal ve yeterli olarak açıklanan gerekçeye göre sanığın, suçun oluşmadığına ve erteleme hükümlerinin uygulanmadığına yönelik yerinde görülmeyen temyiz itirazlarının reddiyle hükmün (ONANMASINA), 16.12.2014 gününde oybirliğiyle karar verildi.
