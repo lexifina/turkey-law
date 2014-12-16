@@ -1,0 +1,6 @@
+4. Hukuk Dairesi 2014/5926 E. , 2014/17301 K.
+
+"İçtihat Metni"MAHKEMESİ : Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalılar ... vd aleyhine 21/12/2010 gününde verilen dilekçe ile menkullerin mülkiyetinin tespiti istenmesi üzerine yapılan yargılama sonunda; Mahkemece davanın reddine dair verilen 03/10/2013 günlü kararın Yargıtay’da duruşmalı olarak incelenmesi davacı vekili tarafından süresi içinde istenilmekle, daha önceden belirlenen 16/12/2014 duruşma günü için yapılan tebligat üzerine temyiz eden davacı asil ... geldi, karşı taraftan davalılar adına gelen olmadı. Açık duruşmaya başlandı. Süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten ve hazır bulunanın sözlü açıklaması dinlendikten sonra tarafa duruşmanın bittiği bildirildi. Dosyanın görüşülmesine geçildi. Tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği düşünüldü.
+Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik görülmemesine, özellikle diğer hissedarlar ... ve ...'nın davada taraf olarak gösterilmemiş olmasına göre yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve yasaya uygun olan kararın ONANMASINA ve aşağıda yazılı onama harcının temyiz edene yükletilmesine 16/12/2014 gününde oybirliğiyle karar verildi.
