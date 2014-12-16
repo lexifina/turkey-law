@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2014/15071 E. , 2014/15377 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında, ... Köyü çalışma alanında bulunan, 101 ada 29 ve 109 ada 27 parsel sayılı 10181930.33 ve 158010.99 m2 metrekare yüzölçümündeki taşınmazlar kamu orta malı niteliğinde mera vasfıyla sınırlandırılmıştır. Davacı ... irsen intikal ve kazandırıcı zamanaşımı zilyetliğine dayanarak murisi ... ... terekesi adına dava açmıştır. ... ...'ın diğer mirasçıları yargılama sırasında davaya dahil edilmiştir. Mahkemece yapılan yargılama sonunda davanın kısmen kabulüne, 101 ada 29 parsel sayılı taşınmazın hükme esas alınan raporda (N) harfi ile gösterilen 5680.65, 109 ada 27 parsel sayılı taşınmazın (D) harfi ile gösterilen 13022,74 ve (F) harfi ile gösterilen 2063,42 metrekare yüzölçümündeki bölümlerin ... ... mirasçıları adına tapuya tesciline karar verilmiş; hüküm, davalı Hazine vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına,
+........2014 gününde oybirliği ile karar verildi.
