@@ -1,0 +1,6 @@
+14. Hukuk Dairesi 2014/11392 E. , 2014/14422 K.
+
+"İçtihat Metni"
+Davacı vekili tarafından, davalılar aleyhine 07.01.2009 gününde verilen dilekçe ile tapu iptali ve tescil istenmesi üzerine bozmaya uyularak yapılan muhakeme sonunda; davanın kabulüne dair verilen 19.03.2014 günlü hükmün Yargıtayca, duruşmalı olarak incelenmesi davalı ... vekili tarafından istenilmekle, tayin olunan 16.12.2014 günü için yapılan tebligat üzerine temyiz eden davalı vekili Av. ... ile karşı taraftan davacı vekili Av. ... geldiler. Açık duruşmaya başlandı. Süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra gelenlerin sözlü açıklamaları dinlendi. Duruşmanın bittiği bildirildi. İş karara bırakıldı. Bilahare dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+_K A R A R_
+Yapılan yargılamaya, toplanan delillere ve dosya içeriğine göre, mahkeme kararı ve dayandığı gerekçeler usul ve yasaya uygun bulunduğundan yerinde olmayan temyiz itirazlarının reddiyle hükmün ONANMASINA, 1.100 TL Yargıtay duruşma vekalet ücretinin davalı ...'dan alınarak davacıya verilmesine, aşağıda yazılı onama harcının temyiz edene yükletilmesine, işbu kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere, 16.12.2014 tarihinde oybirliği ile karar verildi.
