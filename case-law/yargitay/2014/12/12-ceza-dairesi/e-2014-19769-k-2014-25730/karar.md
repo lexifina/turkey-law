@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2014/19769 E. , 2014/25730 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Suç :Taksirle öldürme
+Hüküm :TCK'nın 85/2, 62, 53/6, 63. maddeleri gereğince mahkumiyet, sürücü belgesinin geri alınması.
+
+Taksirle öldürme suçundan sanığın mahkûmiyetine ilişkin hüküm, sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre sanık müdafiinin fazla ceza verildiğine ilişkin yerinde görülmeyen sair temyiz itirazlarının reddine, ancak;
+5320 sayılı Kanunun 5560 sayılı kanunla değişik 13. maddesinin "Ceza Muhakemesi Kanunu gereğince soruşturma ve kovuşturma makamlarının istemi üzerine baro tarafından görevlendirilen müdafii ve vekile, avukatlık ücret tarifesinden ayrı olarak, Türkiye Barolar Birliğinin görüşü de alınarak Adalet ve Maliye Bakanlıkları tarafından birlikte tespit edilecek ücret, Adalet Bakanlığı bütçesinde bu amaçla yer alan ödenekten ödenir. Bu ücret, yargılama giderlerinden sayılır" yönündeki açık hükmü karşısında mağdur ... vekilinin CMK'nın 239. maddesi uyarınca baro tarafından atanmış olması nedeniyle, bu miktarın sanıktan yargılama gideri olarak tahsili gerektiğinin gözetilmeyerek, mağdur lehine vekalet ücretine hükmedilmesi,
+Kanuna aykırı olup, hükmün bu nedenlerle 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılamayı gerektirmeyen bu konularda, aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden hüküm fıkrasının vekalet ücretine ilişkin bendinin hükümden çıkarılması, hükmün yargılama giderleri konulu paragrafına, “1.156 TL" ibaresinden sonra gelmek üzere “ ve zorunlu müdafii ücreti 533 TL olmak üzere toplam 1.689 TL” ibarelerinin eklenmesi suretiyle sair yönleri usul ve kanuna uygun bulunan hükmün isteme uygun olarak DÜZELTİLEREK ONANMASINA, 16/12/2014 tarihinde oybirliğiyle karar verildi.
