@@ -1,0 +1,6 @@
+16. Hukuk Dairesi 2014/12196 E. , 2014/15343 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sonucu ... Köyü çalışma alanında bulunan 130 ada ... ve ... parsel sayılı sırasıyla ....189,50 ve ....109,... metrekare yüzölçümündeki taşınmazlar, vergi kaydı ve kazandırıcı zamanaşımı zilyetliği nedeniyle sırasıyla ... ve ... ve müşterekleri adına tespit ve tescil edilmiştir. Davacı ..., kendisine ait taşınmazın dava konusu taşınmazlar lehine daraldığı iddiasına dayanarak tapu iptal ve tescil istemiyle dava açmıştır. Mahkemece yapılan yargılama sonunda davanın reddine karar verilmiş; hüküm, davacı vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, temyiz karar harcı peşin yatırıldığından harç alınmasına yer olmadığına, ........2014 gününde oybirliğiyle karar verildi.
