@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2014/15924 E. , 2014/15320 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ : TAPU İPTALİ VE TESCİL
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Yargıtay bozma ilamında özetle; “dava tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi hükümleri uyarınca davalı ... yararına vekalet ücreti konusunda olumlu veya olumsuz bir karar verilmesi gerekirken bu konuda herhangi bir karar verilmemiş olmasının usul ve kanuna aykırı olduğuna" değinilmiştir. Mahkemece bozma ilamına uyularak yapılan yargılama sonunda davanın açılmamış sayılmasına, Yargıtay bozma ilamı doğrultusunda davanın açılış tarihi olan 09.04.1990 tarihinde yürürlükte bulunan ...Ü.T'ye göre hesap edilen 0,... TL vekalet ücretinin davacıdan alınarak davalı Hazineye ödenmesine karar verilmiş; hüküm, davalı ... vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, mahkemece hükmüne uyulan bozma kararında açıklandığı gibi işlem yapılıp sonucuna ve bozma ilamına uyularak oluşan kazanılmış hakkın ihlali mümkün bulunmadığına göre hüküm verilmiş olmasına, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde bulunmayan temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, ... harçtan muaf olduğundan harç alınmasına yer olmadığına, ........2014 gününde oybirliği ile karar verildi.
