@@ -1,0 +1,15 @@
+12. Ceza Dairesi 2014/19059 E. , 2014/25760 K.
+
+"İçtihat Metni"Tebliğname no : 12 - 2014/117446
+Mahkemesi : Bursa 4. Ağır Ceza Mahkemesi
+Tarihi : 12/11/2013
+Numarası : 2012/234 - 2013/308
+Dava : 466 sayılı Kanun gereğince tazminat
+
+Davacı vekilinin 30.10.2008 tarihli dilekçesi ile müvekkili davacının bir suç soruşturması nedeniyle tutuklu kaldığını, yapılan yargılama sonunda üzerine atılı suçtan beraatine hükmedildiğini belirterek 466 sayılı Kanun gereğince maddi ve manevi tazminat istemine ilişkin açılan davanın mahkemece kısmen kabulüne ilişkin hüküm, davalı vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Tazminat davasının dayanağını oluşturan Van 3. Ağır Ceza Mahkemesinin, 2000/96 Esas - 2007/190 Karar sayılı ceza dava dosyasının incelenmesinde; sanığın (davacının) terör örgütünün sair efradı olma suçundan, 02.03.2000 – 18.01.2001 tarihleri arasında tutuklu kaldığı ve yapılan yargılama sonunda beraatine hükmedildiği, hükmün temyiz edilmeksizin 22.06.2007 tarihinde kesinleştiği, tazminat davasının 30.10.2008 tarihinde işlem tarihi itibariyle yürürlükte bulunan 466 sayılı Kanun gereğince öngörülen süre içinde yetkili ve görevli mahkemeye açıldığı, dava için kanunda öngörülen yasal şartların oluştuğu anlaşılmakla;
+Bozma ilamına uyularak yapılan yargılamaya, toplanan ve karar yerinde açıklanan delillere, mahkemenin kovuşturma sonucunda oluşan inanç ve takdirine, gösterilen gerekçeye ve uygulamaya göre, davalı vekilinin sair temyiz itirazlarının reddine, ancak;
+1- Manevi tazminat miktarı belirlenirken objektif bir kriter olmamakla birlikte, hükmedilecek manevi tazminatın davacının sosyal ve ekonomik durumu, üzerine atılı suçun niteliği, gözaltına alınmasına neden olan olayın cereyan tarzı, tutuklu kaldığı süre, gözaltına alındığı 02.03.2000 tarihinden itibaren faize hükmedilmesi suretiyle tazminat davasının kesinleştiği tarihe kadar davacının elde edeceği parasal değer ve benzeri hususlar da gözetilmek suretiyle, hakkaniyet ölçüsünü aşmayacak bir şekilde, hak ve nasafet kurallarına uygun makul bir miktar olarak tayin ve tespiti gerekirken, 322 gün süreyle tutuklanan davacı için hükmedilen manevi tazminat miktarının bu ölçülere uymayıp fazla tayini,
+2- 30.10.2008 olan dava tarihinin, gerekçeli karar başlığına 14.05.2012 Olarak yazılması,
+3- Dairemizce yapılan temyiz incelemeleri sırasında aynı konu ve haksız tutuklama nedenine dayalı olarak birden fazla davanın açıldığının tespit edildiğinin anlaşılması karşısında; hazine zararına yol açan mükerrer davalara ilişkin ödemelerin önlenmesinin temini ve kamu kaynaklarının etkili, verimli ve hukuka uygun kullanılması bakımından, aynı konu ve haksız tutuklama nedenine dayalı açılmış dava olup olmadığının ilgili birimlerden sorulup, Ulusal Yargı Ağı Sistemi üzerinden de araştırılarak tespit edilmesi gerektiğinin gözetilmemesi,
+Kanuna aykırı olup, davalı vekilinin temyiz itirazları bu nedenlerle yerinde görüldüğünden, 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK’un 321. maddesi gereğince, hükmün isteme uygun olarak BOZULMASINA, 16.12.2014 tarihinde oy birliğiyle karar verildi.
