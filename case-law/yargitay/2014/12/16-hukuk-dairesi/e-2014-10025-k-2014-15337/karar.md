@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2014/10025 E. , 2014/15337 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+...- Çekişmeli eski 344 ada ..., yeni 869 ada ... parsel sayılı taşınmaz hakkında 5831 sayılı Yasa çalışmaları kapsamında ne gibi bir işlem yapıldığının, bu taşınmaz hakkında güncelleme tutanağı veya güncelleme listesi düzenlenip düzenlenmediğinin, taşınmazın 3402 sayılı Kadastro Yasası'na 5831 sayılı Yasa'nın .... maddesi ile getirilen Ek .... madde kapsamında değerlendirilip değerlendirilmediğinin Kadastro Müdürlüğünden sorularak varsa tutanak örneği, güncelleme listesi ve askı ilan tutanağı ile düzenlendiği belirtilen düzeltim cetvelinin onaylı örneğinin getirtilerek dosyasına konulması,
+...- Dava konusu 869 ada ... parsel sayılı taşınmazın evveliyatı olan, 344 ada ... parsel sayılı taşınmaza ait kadastro tutanak örneği ile kadastro sonucu oluşan tapu kaydının,
+...- Dosya arasında bulunan çekişmeli 869 ada ... parsel sayılı taşınmaza ait tapu kaydında taşınmazın ....09.2003 tarihinde satış ile Hazine adına tescil edildiği, takyidatlı tapu kaydında ise aynı tarihte yapılan devir işlemi ile Hazine adına tescil edildiği anlaşıldığından, dava konusu taşınmazın tescili ile ilgili tüm evrakın getirtilerek dosya içine konulması, bundan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, ........2014 gününde oybirliğiyle karar verildi.
