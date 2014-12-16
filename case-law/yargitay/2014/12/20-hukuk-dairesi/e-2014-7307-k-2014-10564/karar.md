@@ -1,0 +1,5 @@
+20. Hukuk Dairesi 2014/7307 E. , 2014/10564 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+Dosya kapsamına, sav ve savunmaya, mahkemece saptanan hukukî niteliğe göre; dava tescil davası olarak açılmış olup, yargılama sırasında kadastro çalışmalarının başlaması ve taşınmazlar hakkında kadastro tutanağı düzenlenmesi nedeniyle kadastro mahkemesine aktarılmıştır. ... Asliye Hukuk Mahkemesinde yapılan yargılama sırasında uzman bilirkişi tarafından orman sayılmayan yerlerden oldukları belirlenerek davanın kabulüne karar verilmiş, Yargıtay 8. Hukuk Dairesinin 2005/7167-6851 sayılı kararıyla Hazine ve Karayolları Genel Müdürlüğünün sair temyiz itirazları reddedilerek " ören yeri sahası içinde kalıp kalmadığının araştırılması" noktasından hüküm bozulmuştur. 2797 sayılı Yargıtay Kanununun 14. maddesi ve Yargıtay Büyük Genel Kurulunun 21.01.2014 gün ve 2014/1 sayılı kararı uyarınca temyiz incelemesi Yargıtay 16. Hukuk Dairesine ait olup, Dairemizin görevi dışındadır.
+SONUÇ: Yukarıda açıklanan nedenlerle; dosyanın görevli Yargıtay 16. Hukuk Dairesi Başkanlığına gönderilmesine 16/12/2014 gününde oy birliği ile karar verildi.
