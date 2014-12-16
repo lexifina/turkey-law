@@ -1,0 +1,13 @@
+22. Hukuk Dairesi 2014/33855 E. , 2014/35719 K.
+
+"İçtihat Metni"MAHKEMESİ : Ankara 1. İş Mahkemesi
+TARİHİ : 23/09/2014
+NUMARASI : 2014/349-2014/1013
+
+Y A R G I T A Y K A R A R I
+
+1-Dosya içerisindeki belgelerden, davacının sendika üyelik kaydı ile toplu iş sözleşmesinden yararlanma talebinin alt işverene 16.05.2013 tarihinde tebliğ edildiği anlaşılmakta ise de; bu belge ekinde Yüksek Hakem Kurulunun 19.04.2013 tarih 2013/31 esas, 2013/33 sayılı kararı ile 01.01.2013- 31.12.2014 yürürlük tarihli Toplu İş Sözleşmesinin bir örneğinin de dava dışı alt işverene tebliğ edildiğini gösterir belge bulunmamaktadır.
+Uyuşmazlık konusu toplu iş sözleşmesinin geçici 2. maddesi “Toplu iş sözleşmesinin yürürlüğe girdiği tarih ile iş yerine tebliğ edildiği aya kadar geçen süre için ödenecek farkların tutarı iş bu kararın iş yerine tebliğ tarihinden itibaren iki ay içinde iki eşit taksitte ödenir ” yönünde düzenleme içermektedir. Bu durumda Yüksek Hakem Kurulunun 19.04.2013 tarih 2013/31 esas, 2013/33 sayılı kararı ile 01.01.2013-31.12.2014 yürürlük tarihli toplu iş sözleşmesinin, dava dışı alt işveren olan M.Tıbbi Tek. Mak. ve Sağ. Malz. San. ve Tic. Ltd. Şti. tebliğ edildiği tarihi gösterir evrakın denetlenmesi gerekmektedir.
+2-Ayrıca, mahkeme seri nitelikte görülerek karara bağlanan ve temyiz incelemesi yönünden Dairemize gönderilmiş bulunan seri dosya davacılarından bir kısmının hastanenin çeşitli acil servislerinde görev yaptıkları görülmektedir.
+Davacı tarafça dosya içerisine ibraz edilen ilgili Yüksek Hakem Kurulu kararı örneğinin incelenmesinde, toplu iş sözleşmesinin 30. maddesinin Bulaşıcı Hastalık ve Risk Primi başlığını taşıdığı ve “Röntgen mahalli olarak tecrit edilen yerlerle, radyum, fizyoterapi, radyoterapi, teknik hizmetler, ameliyathane, doğumhane, laboratuar, şoför, santral, bulaşıcı hastalıklar ve servislerinde çalışanlara fiilen çalışılan günler için 2,00-(iki)TL/Gün bulaşıcı hastalıklar ve risk pirimi verilir." yönünde düzenleme içerdiği anlaşılmaktadır. Dosya içerisine ibraz edilen bu belge örneğinde; 30. madde de yer alan santral kelimesinden sonra el yazısı ile madde metnine acil servis eklemesi yapıldığı ancak eklemeye ilişkin imza ve paraf bulunmadığı tespit edilmiştir. Toplu iş sözleşmesinin ilgili maddesinde, acil servis ibaresinin bulunup bulunmadığı hususun denetlenmesi açısından Yüksek Hakem Kurulunun 19.04.2013 tarih 2013/31 esas, 2013/33 sayılı kararının bir örneğinin de ilgili kuruldan temin edilerek dosyalara eklenmesi gerekmektedir.
+Yukarıda belirlenen eksikliklere ilişkin belgelerin eklenerek gönderilmesi için dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 16.12.2014 gününde oybirliği ile karar verildi.
