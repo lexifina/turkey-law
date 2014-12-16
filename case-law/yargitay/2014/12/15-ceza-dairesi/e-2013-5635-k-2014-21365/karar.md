@@ -1,0 +1,13 @@
+15. Ceza Dairesi 2013/5635 E. , 2014/21365 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hizmet nedeniyle güveni kötüye kullanma
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+Güveni kötüye kullanma suçunun oluşabilmesi için; failin bir malın zilyedi olması, malın iade edilmek veya belirli bir şekilde kullanmak üzere faile rızayla tevdi ve teslim edilmesi, failin kendisine verilen malı, veriliş gayesinin dışında, zilyedi olduğu malda malikmiş gibi satması, rehnetmesi tüketmesi, değiştirmesi veya bozması ve benzeri şekillerde tasarrufta bulunması ya da devir olgusunu inkar etmesi şeklinde, kendisine veya başkasına yarar sağlaması gerekmektedir.
+Suçun, meslek ve sanat, ticaret veya hizmet ilişkisinin ya da hangi nedenden doğmuş olursa olsun, başkasının mallarını idare etmek yetkisinin gereği olarak tevdi ve teslim edilmiş eşya hakkında işlenmesi hâlinde, nitelikli hali oluşmaktadır.
+Somut olayda; Türkiye Jokey Kulubü'nün ...nolu Karaman ganyan bayisi olan sanığın, 29/05/2009 tarihinde imzalanan bayilik sözleşmesi hükümleri uyarınca Türkiye Jokey Kulubü adına yaptığı satışlardan elde ettiği 15.096,71 TL hasılatın bayilik teminatı ile prim alacakları mahsup edildikten sonra kalan 13.622,71 TL'sini 18/03/2010 tarihine kadar kulüp veznesine yatırması gerekirken, ... Noterliği'nin 26/04/2010 tarih ve 11676 yevmiye numaralı ihtarnamesine rağmen yatırmayarak mal edindiği anlaşılmakla; eylemin hizmet nedeniyle güveni kötüye kullanma suçunu oluşturduğuna yönelik kabulde bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, yerinde görülmeyen diğer temyiz itirazlarının reddine, ancak;
+Hapis cezasının alt sınırdan tayin edilmesine rağmen, adli para cezasının belirlenmesi sırasında, yeterli ve yasal gerekçe gösterilmeksizin, aynı gerekçeye dayanarak tam gün sayısının asgari hadden uzaklaşılması suretiyle sanık hakkında fazla ceza tayini,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün bu sebepten dolayı 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, ancak yeniden duruşma yapılmasını gerektirmeyen bu hususun aynı kanunun 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, hüküm fıkrasından adli para cezasına ilişkin sırasıyla "30 gün", “25 gün” ve “500 TL" adli para cezası terimlerinin tamamen çıkarılarak, yerlerine sırasıyla "5 gün", “4 gün” ve "80 TL" adli para cezası ibarelerinin eklenmesi suretiyle, diğer yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 16/12/2014 tarihinde oy birliğiyle karar verildi.
