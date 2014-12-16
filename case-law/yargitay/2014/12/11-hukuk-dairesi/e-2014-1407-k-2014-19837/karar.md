@@ -1,0 +1,7 @@
+11. Hukuk Dairesi 2014/1407 E. , 2014/19837 K.
+
+"İçtihat Metni"MAHKEMESİ :TİCARET MAHKEMESİ
+
+Taraflar arasındaki davadan dolayı ..... Asliye Ticaret Mahkemesi’nce verilen 27/06/2013 gün ve 2005/397-2013/161 sayılı hükmün Yargıtayca incelenmesi davalılar-karşı davacılar vekili ve davalı ....... vekili tarafından istenilmekle dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+Davacı ile bir kısım davalılar vekillerinin temyizi üzerine, dava dosyası temyiz itirazlarının incelenmesi için Dairemize gönderilmiş ise de aleyhine hüküm kurulan ve kendisini vekille temsil ettiren davalı-karşı davacı ...'ın karar tarihinden sonra, gerekçeli kararın tebliğinden önce ölmüş olduğu vekili tarafından bildirilmiştir. Ölüm, vekalet ilişkisini sona erdiren nedenlerdendir. Esasen, temyiz dilekçesinde de vekil, davalı-karşı davacı ... mirasçılarından vekalet almadığını, temyiz dilekçesini bu davalı dışındaki müvekkilleri adına yaptığını açıklamıştır. Temyiz itirazlarının incelenebilmesi için aleyhine hüküm kurulan davalı-karşı davacı ... mirasçılarına da gerekçeli karar tebliği gerekmektedir. Bu durum karşısında, davalı-karşı davacı ... mirasçılarının tespiti ile gerekçeli kararın usulüne uygun şekilde tebliğ edilmesi, yasal temyiz süresinin beklenilmesi ve sonrasında dosyanın gönderilmesi için mahalline geri çevrilmesine karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle dosyanın GERİ ÇEVRİLMESİNE, 16.12.2014 tarihinde oybirliğiyle karar verildi.
