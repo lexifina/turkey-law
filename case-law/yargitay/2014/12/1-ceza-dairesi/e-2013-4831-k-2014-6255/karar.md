@@ -1,0 +1,14 @@
+1. Ceza Dairesi 2013/4831 E. , 2014/6255 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Kasten öldürmeye teşebbüs etmek
+HÜKÜM : TCK.nun 81, 35, 29, 31/3, 62, 54, 63 maddeleri uyarınca; 3 yıl 4 ay hapis cezası ile cezalandırılmasına
+
+TÜRK MİLLETİ ADINA
+
+1-a)Sanık ... hakkında mağdurlar ... ve ...'ı kasten yaralama suçları yönünden; 5271 sayılı CMK'nın 231/5-6 maddesi gereğince verilen hükmün açıklanmasının geri bırakılmasına ilişkin hükümlerin, 5271 sayılı CMK'nın 231/12. maddesi gereğince itiraz yoluna tabi olup, temyiz kabiliyeti bulunmadığından, söz konusu hükümlerin itiraz merciince incelenmesi mümkün görülmüştür.
+b) O1uşa ve dosya kapsamına göre; sanık ...'in olay tarihinde bıçak ile mağdur ...ın batın bölgesine vurarak bağırsakta yaralanmaya ve yaşamını tehlikeye sokan duruma neden olarak öldürmeye teşebbüs ettiği olayda; 9 yıldan 15 yıla kadar hapis cezası öngören TCK'nun 35. maddesinin uygulanması sırasında, meydana gelen zarar ve tehlikenin ağırlığı birlikte dikkate alınarak alt ve üst sınırlar arasında makul bir ceza yerine, yazılı biçimde 9 yıl hapis cezasına hükmolunmak suretiyle eksik ceza tayini, aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+2-)Temyiz edenin sıfatı ve dilekçesinin içeriği dikkate alınarak, sanık ... hakkında mağdur ...ı kasten öldürmeye teşebbüs suçundan kurulan hüküm ile sınırlı olarak yapılan incelemede;
+Toplanan deliller karar yerinde incelenip, sanık ...'in mağdur ...ı kasten öldürmeye teşebbüs suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suç niteliği tayin, taktire ve tahrike ilişen cezayı azaltıcı sebeplerin nitelik ve derecesi takdir kılınmış, savunması inandırıcı gerekçelerle değerlendirilmiş, incelenen dosyaya
+göre verilen hükümde eleştiri ve düzeltme nedenleri dışında isabetsizlik görülmemiş olduğundan, sanık ... müdafiinin meşru savunmaya, suçun niteliğine yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle,
+Türkiye Cumhuriyeti Anayasası'nın 90. maddesi delaleti ile Ülkemizin de taraf olduğu Avrupa İnsan Hakları Sözleşmesi'nin 6/3-c maddesi gereğince, ayrıca Avrupa İnsan Hakları Mahkemesinin, Sözleşmenin anılan maddesinde yer alan ücretsiz müdafii yardımından yararlanma koşullarından “adaletin selametinin gerektirmesi” kıstası ile ilgili yerleşmiş içtihatları da dikkate alınarak; sanığın 5271 sayılı CMK'nun 150/2-3 maddesi gereğince kendisine atanan müdafii yardımından ücretsiz olarak faydalanma hakkı bulunduğu halde, müdafii ücretinin yargılama giderleri arasında gösterilmesi hukuka aykırı ise de, bu husus yeniden yargılama yapılmasını gerektirmediğinden, 1412 sayılı CMUK'nun 322. maddesinin verdiği yetkiye dayanılarak, hüküm fıkrasında yargılama giderlerinden müdafii ücretinin çıkartılmasına, yargılama giderleri toplamının 900 TL olarak değiştirilmesine karar verilmek suretiyle DÜZELTİLEN hükmün, tebliğnamedeki düşünceye uygun olarak ONANMASINA, 16/12/2014 gününde oybirliği ile karar verildi.
