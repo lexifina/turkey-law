@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2014/24849 E. , 2014/26976 K.
+
+"İçtihat Metni"... ile 1-Sosyal Güvenlik Kurumu Başkanlığı adına Av. ..., 2-Cömertler Matbaası Ambalaj Sanayi ve Ticaret Limited Şirketi adına Av. ... arasındaki dava hakkında İstanbul 16. İş Mahkemesinden verilen 18.07.2013 günlü ve 2012/220 Esas, 2013/339 Karar sayılı hükmün, davalılardan Kurum vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+
+Davalılardan Cömertler Matbaası Ambalaj Sanayi ve Ticaret Limited Şirket vekiline gerekçeli kararın tebliğ edilmediği anlaşılmakla davalı şirket vekiline gerekçeli kararın usulünce tebliğ edilerek, temyiz süresi geçtikten ve gerektiğinde 6100 sayılı Hukuk Muhakemeleri Kanununun geçici 3. maddesindeki düzenleme gereği, Hukuk Usulü Muhakemeleri Kanununun 432. maddesindeki prosedür işletildikten sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, temyiz itirazlarının bu noksanlıklar giderilip dosya geldikten sonra incelenmesine, 16.12.2014 gününde oybirliğiyle karar verildi.
