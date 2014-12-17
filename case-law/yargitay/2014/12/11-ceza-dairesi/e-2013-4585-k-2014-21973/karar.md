@@ -1,0 +1,12 @@
+11. Ceza Dairesi 2013/4585 E. , 2014/21973 K.
+
+"İçtihat Metni"Tebliğname No : 11 - 2011/93168
+MAHKEMESİ : Eskişehir 3. Asliye Ceza Mahkemesi
+TARİHİ : 25/11/2010
+NUMARASI : 2009/1100 (E) ve 2010/796 (K)
+SUÇ : Defter ve belgeleri ibraz etmemek
+
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma neticelerine uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre sanığın yerinde görülmeyen sair temyiz itirazlarının reddine; ancak:
+1- 5271 sayılı CMK'nun 5728 sayılı Yasa ile değişik 231/5. maddesi uyarınca 2 yıl veya daha az süreli hapis ve adli para cezasına ilişkin mahkumiyet hükmünün açıklanmasının geri bırakılmasına karar verilebilmesi için, sanığın daha önce kasıtlı bir suçtan mahkum olmamış bulunması, mahkemece sanığın kişilik özellikleri ile duruşmadaki tutum ve davranışları gözününde bulundurularak yeniden suç işlemeyeceği hususunda kanaate varılması ve suçun işlenmesiyle mağdurun veya kamunun uğradığı zararın aynen iade, suçtan önceki hale getirme veya tazmin suretiyle tamamen giderilmesi gerekmektedir. İncelenen dosyada sanığa yüklenen "defter ve belgeleri ibraz etmemek" suçu neticesinde meydana gelen somut bir zarar bulunmadığı gibi sanığın adli sicil kaydında yer alan 3167 sayılı Kanunun 16/1-3. maddesi uyarınca verilen mahkumiyetlerine ilişkin eylemlerinin, 31.01.2012 tarih ve 28193 sayılı Resmi Gazetede yayımlanarak 03.02.2012 tarihinde yürürlüğe giren 6273 sayılı Çek Kanununda Değişiklik Yapılmasına Dair Kanun gereğince idari yaptırıma dönüştüğü cihetle, sanık hakkında hükümden önce 08.02.2008 günlü 26781 sayılı Resmi Gazete'de yayımlanarak aynı gün yürürlüğe giren 5728 sayılı Yasanın 562. maddesiyle değişik 5271 sayılı CMK'nun 231 ve TCK'nun 7/2. maddeleri gereğince "hükmün açıklanmasının geri bırakılması" kararı verilip verilmeyeceğinin karar yerinde tartışılmaması,
+2- Suç tarihinden önce 03/07/2009 tarih ve 27277 sayılı Resmi Gazete’de yayımlanarak yürürlüğe giren 5904 sayılı Kanunun 23. maddesiyle 213 sayılı VUK'nun 359. maddesinin (a) fıkrasında değişiklik yapılarak temel cezanın alt sınırının 18 aya yükseltildiği gözetilmeden yazılı şekilde eksik ceza tayini,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün bu sebeplerden dolayı 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, sonuç ceza itibariyle kazanılmış hakkın saklı tutulmasına, 17.12.2014 gününde oybirliği ile karar verildi.
