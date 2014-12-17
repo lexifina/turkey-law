@@ -1,0 +1,13 @@
+11. Ceza Dairesi 2012/23329 E. , 2014/21908 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik, dolandırıcılık
+HÜKÜM : Sanıkların ..., Sinem Yarangümeli Küçük, ...'in her iki suçtan beraatlerine, ...'ın her iki suçtan mahkumiyetlerine ve hükmün açıklanmasının geri bırakılmasına.
+
+I-Sanık ... hakkında resmi belgede sahtecilik ve dolandırıcılık suçlarından verilen hükümlere karşı müdafiinin temyiz itirazlarının incelenmesinde;
+Hükmün açıklanmasının geri bırakılmasına ilişkin kararların 5560 sayılı Yasa ile değişik 5271 sayılı CMK’nun 231/12. maddesi uyarınca temyizi mümkün olmayıp, itiraz yasa yoluna tabi olduğu cihetle, sanık müdafiinin vaki temyiz isteminin 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 317. maddesi uyarınca REDDİNE, itiraz merciince de bu hususta bir karar verildiği görülmekle, dava dosyasının hu yönüyle incelenmeksizin mahalline iadesi için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+II- Katılanlar vekillerinin sanık ... hakkında resmi belgede sahtecilik suçundan verilen beraat kararına karşı temyiz itirazlarının incelenmesinde;
+Elde edilen delillerin hükümlülüğe yeter nitelik ve derecede bulunmadığı gerekçeleri gösterilerek mahkemece kabul ve takdir kılınmış olduğundan katılanlar vekillerinin yerinde görülmeyen temyiz itirazlarının reddiyle beraat hükmünün istem gibi ONANMASINA,
+III- Katılanlar vekillerinin sanık ..., ... ve ... hakkında, Cumhuriyet savcısının sanık ... ve ... hakkında "dolandırıcılık" suçundan verilen beraat kararlarına karşı temyiz itirazlarının incelenmesine gelince;
+5237 sayılı Türk Ceza Kanununun 7 ve 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükmü karşısında; sanıklara yüklenen "dolandırıcılık” suçunun yasada gerektirdiği cezasının türü ve üst sınırı itibariyle tabi olduğu, suç tarihinde yürürlükte bulunan ve lehe olan 765 sayılı TCK'nun 102/4 ve 104/2 maddelerinde öngörülen dava zamanaşımının, yüklenen suç tarihinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış, Cumhuriyet savcısı ve katılanlar vekillerinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan sair yönleri incelenmeyen hükümlerin 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun
+321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılama yapılmasını gerektirmeyen bu hususta aynı Kanunun 322. maddesinde öngörülen yetkiye dayanılarak karar verilmesi mümkün olduğundan, sanıklar hakkında dolandırıcılık suçundan açılan kamu davasının gerçekleşen zamanaşımı nedeniyle 765 sayılı TCK'nun 102/4, 104/2 ve 5271 sayılı CMK’nun 223/8. maddeleri uyarınca DÜŞÜRÜLMESİNE, 17.12.2014 gününde oybirliğiyle karar verildi.
