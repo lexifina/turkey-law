@@ -1,0 +1,5 @@
+17. Hukuk Dairesi 2014/19379 E. , 2014/18863 K.
+
+"İçtihat Metni"Davacılar ..., ..., ..., ... ile Davalılar ... Sigorta A.Ş., ...,... Sigorta A.Ş., ..., ... A.Ş., ... aralarındaki dava hakkında ... 2.Asliye Hukuk Mahkemesinden verilen 18.9.2012 gün ve 2009/137 2012/280 sayılı hükmün Dairenin 5.5.2014 gün ve 2013/7153-2014/6970 sayılı kararı ile bozulmasına karar verilmişti. Süresi içinde davalı ... A.Ş ile davalı ... vekilleri tarafından kararın düzeltilmesi istenilmiş olmakla, dosya incelendi, gereği düşünüldü:
+- K A R A R -
+Dosya içeriğine, Yargıtay ilamında benimsenen gerektirici sebeplere göre 6100 Sayılı HMK.nin geçici 3.maddesinin 2.fıkrası delaletiyle 1086 Sayılı HUMK.nin 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteğinin REDDİNE, aynı Yasanın 442. maddesi uyarınca 228,00'er TL para cezasının davalılar ...A.Ş ve ...'den alınarak Hazineye gelir kaydettirilmesine ve aşağıda dökümü yazılı 52,40 TL tashihi karar peşin harcın karar düzeltme isteyen davalılar ...A.Ş ve ...'e geri verilmesine 17.12.2014 tarihinde oybirliğiyle karar verildi.
