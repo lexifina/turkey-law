@@ -1,0 +1,10 @@
+15. Ceza Dairesi 2013/5560 E. , 2014/21442 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hizmet nedeniyle güveni kötüye kullanma
+HÜKÜM : Beraat
+
+Dosya incelenerek gereği düşünüldü;
+Güveni kötüye kullanma suçunun oluşabilmesi için; failin bir malın zilyedi olması, malın iade edilmek veya belirli bir şekilde kullanmak üzere faile rızayla tevdi ve teslim edilmesi, failin kendisine verilen malı, veriliş gayesinin dışında, zilyedi olduğu malda malikmiş gibi satması, rehnetmesi tüketmesi, değiştirmesi veya bozması ve benzeri şekillerde tasarrufta bulunması ya da devir olgusunu inkar etmesi şeklinde, kendisine veya başkasına yarar sağlaması gerekmektedir.
+Katılanın, sanığa ait iş yerinden 2006 yılında bir adet balans makinesi satın aldığı, makinenin yaklaşık iki yıl sonra bozulması üzerine, katılanın sanığı arayarak tamir etmesini talep ettiği, tarafların 200 TL karşılığında anlaşmaları üzerine, katılanın makineyi ve 200 TL ücreti sanığa gönderdiği, sanığın bir süre sonra makineyi katılana gönderdiği, katılanın makinedeki arızanın giderilmediğini farkederek, aynı gün tekrar makineyi sanığa gönderdiği, sanığın arızayı ... isimli şahsın tamir edebileceğini söyleyerek, makineyi adı geçen şahsa gönderdiği, katılanın tamir ücreti olarak 350 TL'yi ... isimli şahıs adına havale ettiği, makinenin katılana tesliminde arızasının giderilmediğinin belirlendiği, bu suretle sanığın hizmet nedeniyle güveni kötüye kullanma suçunu işlediğinin iddia edildiği olayda; sanığın suç kastı ile hareket etmediği, daha önceden ticari ilişkisi bulunan katılanın arızalanan makinesinin tamiri hususunda anlaştıkları ancak tamiri gerçekleştiremediği, tamiri gerçekleştirecek başka bir şahsı tavsiye ettiği, sanık ve katılan arasındaki ilişkinin hukuki ihtilaf mahiyetinde olduğu anlaşılmakla bu gerekçelere dayanan beraat hükmünde isabetsizlik bulunmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, katılanın temyiz itirazlarının reddiyle hükmün ONANMASINA, 17/12/2014 tarihinde oybirliğiyle karar verildi.
