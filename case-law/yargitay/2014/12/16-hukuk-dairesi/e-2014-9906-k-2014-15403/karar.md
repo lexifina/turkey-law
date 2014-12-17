@@ -1,0 +1,6 @@
+16. Hukuk Dairesi 2014/9906 E. , 2014/15403 K.
+
+"İçtihat Metni"MAHKEMESİ :SULH HUKUK MAHKEMESİ
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro Müdürlüğünce ... ... talebi üzerine 3402 sayılı Kadastro Kanunu'nun 41. maddesi uyarınca yapılan düzeltme işlemi sırasında Yeniköy Köyü çalışma alanında bulunan ve tapuda ... ... ve ... ... adlarına kayıtlı olan 1106 parsel sayılı 816 metrekare yüzölçümündeki taşınmaz, 964,... metrekare yüzölçümlü olarak belirlenerek tapu kaydında düzeltme yapılmasına karar verilmiştir. Davacı Orman İdaresi vekili, düzeltme işlemi sırasında 1106 parsel sayılı taşınmaza ait sınırın yanlış belirlendiği ve ormanın yüzölçümünün eksildiği iddiasına dayanarak dava açmıştır. Mahkemece yapılan yargılama sonunda davanın reddine karar verilmiş; hüküm, davacı Orman İdaresi vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, temyiz karar harcı peşin yatırıldığından harç alınmasına yer olmadığına, ........2014 gününde oybirliğiyle karar verildi.
