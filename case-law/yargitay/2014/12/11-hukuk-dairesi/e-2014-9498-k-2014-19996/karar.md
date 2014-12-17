@@ -1,0 +1,8 @@
+11. Hukuk Dairesi 2014/9498 E. , 2014/19996 K.
+
+"İçtihat Metni"
+MAHKEMESİ :TİCARET MAHKEMESİ
+
+Asıl ve birleşen davalar, kambiyo senedine dayalı menfi tespit istemine ilişkindir.
+Uyuşmazlığın niteliğine ve tarafların sıfatına göre, dosyanın temyiz incelemesi, Yargıtay 19. Hukuk Dairesinin görevine girmektedir.
+SONUÇ: Yukarıdaki açıklanan nedenlerle, dosyanın görevli Yargıtay 19. Hukuk Dairesi Başkanlığı’na GÖNDERİLMESİNE, 17.12.2014 tarihinde oybirliğiyle karar verildi.
