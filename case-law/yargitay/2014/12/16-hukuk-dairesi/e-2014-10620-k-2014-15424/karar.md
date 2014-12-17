@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2014/10620 E. , 2014/15424 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+DAVA TÜRÜ : KADASTRO
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında ... Köyü çalışma alanında bulunan 331 ada 72 parsel sayılı 607,62 metrekare yüzölçümündeki taşınmaz, irsen intikal ve kazandırıcı zamanaşımı zilyetliği nedeniyle ... adına tespit edilmiştir. Davacı Hazine, dava konusu taşınmazın devletin hüküm ve tassarrufu altındaki yerlerden olduğu iddiasına dayanarak dava açmıştır. Mahkemece, verilen önceki tarihli hüküm, Dairemizin ........2012 tarih ve 2012/6792-2012/7848 sayılı kararı ile "kısa karar ile gerekçeli karar arasında çelişki bulunmasının usulsüzlüğüne" değinilerek bozulmuştur. Mahkemece bozma ilamına uyularak yapılan yargılama sonunda davanın kabulüne ve çekişmeli taşınmazın 331 ada 72 parsel sayılı taşınmazın ham toprak ve taşlık vasfı ile Hazine adına tesciline karar verilmiş; hüküm, davalı ... vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, temyiz karar harcı peşin yatırıldığından harç alınmasına yer olmadığına, ........2014 gününde oybirliğiyle karar verildi.
