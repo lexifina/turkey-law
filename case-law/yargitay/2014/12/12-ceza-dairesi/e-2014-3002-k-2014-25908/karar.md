@@ -1,0 +1,8 @@
+12. Ceza Dairesi 2014/3002 E. , 2014/25908 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : 2863 sayılı Kanuna aykırılık
+Hüküm : Beraat
+
+2863 sayılı Kanuna aykırılık suçundan sanığın beraatine ilişkin hüküm, katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Yapılan yargılama sonunda, Gayrimenkul Eski Eserler ve Anıtlar Yüksek Kurulu'nun 11/07/1980 gün, 2362 sayılı kararı ile tescil edilen, Bolvadin Kentsel Sit ve Koruma Amaçlı İmar Planı sınırları içerisinde, aynı zamanda Eskişehir Kültür ve Tabiat Varlıklarını Koruma Kurulu'nun 22/03/2002 gün, 1837 sayılı kararı ile tescilli sivil mimarlık örneği yapının karşısında yer alan, Afyonkarahisar ili, ... ilçesi, ... mahallesi, ... ada ... parsel sayılı taşınmaza çelik konstrüksiyondan bir yapı inşa edilmekte olduğunun tespiti üzerine açılan kamu davası ile ilgili olarak, sanıklar, bahse konu yerin niteliğini bilip bilmediklerine ilişkin dosya kapsamı itibariyle herhangi bir beyanda bulunmamış iseler de, suça konu uygulamaların sonradan, sanıklar tarafından kaldırılmış olması ve görevlendirilen tarafsız arkeolog bilirkişi tarafından düzenlenen rapora göre, araziye herhangi bir şekilde müdahalede bulunulmadığının belirlenmiş olması karşısında, yüklenen fiilin kanunda suç olarak tanımlanmamış olduğu ve meydana gelen olayda sanıkların kastlarının bulunmadığı, gerekçeleri gösterilerek mahkemece kabul ve takdir kılınmış olduğundan, katılan vekilinin, sanıkların mahkumiyetlerine karar verilmesi gerektiğine ilişkin temyiz itirazlarının reddiyle, beraata ilişkin hükmün isteme uygun olarak ONANMASINA, 17/12/2014 tarihinde oybirliğiyle karar verildi.
