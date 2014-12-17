@@ -1,0 +1,8 @@
+8. Hukuk Dairesi 2014/26265 E. , 2014/22465 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+DAVA TÜRÜ : Tapu iptali ve tescil
+
+K ... A R A R
+
+Davada, dava konusu taşınmazların 1940'lı yılların başında davacı tarafından haricen satın alındığı ve o tarihten beri davacı tarafından kullanıldığı iddiasıyla tapu iptali ve tescil istendiğine, dava konusu taşınmazların kadastro tespitleri 1955 ve 1956 yıllarında yapıldığına, dolayısıyla davada kadastro öncesi nedenlere dayalı olarak istekte bulunulduğuna göre; Yargıtay Başkanlar Kurulu'nun 24.01.2014 tarih 1 nolu Kararı ile kabul edilen ve 29.01.2014 tarih 28897 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren Hukuk Daireleri'ne ilişkin iş bölümü uyarınca, hükme yöneltilen temyiz itirazlarının incelenmesi görevinin Yargıtay (16.) Hukuk Dairesi'ne ait olması icap eder. Ne var ki; Yargıtay (1.) Hukuk Dairesi 17.11.2014 tarih, 2014/20081 Esas, 2014/17678 Karar kararında, mahkeme kararındaki nitelendirmeye göre davanın harici satışatn kaynaklanan şahsi hakka dayalı tapu iptali ve tescil istemine ilişkin olduğunu açıklayarak, dosyanın Yargıtay 14. Hukuk Dairesi'ne gönderilmesine karar vermiştir. Yargıtay (14.) Hukuk Dairesi 28.11.2014 tarih, 2014/15711 Esas-2014/13567 Karar sayılı kararında, davanın haricen satın almaya ve zilyetliğe dayalı tapu iptali ve tescil istemine ilişkin olduğunu açıklayarak dosyanın Dairemize gönderilmesine karar vermiştir. Bu durumda dosyada üç ayrı hukuk dairesince verilmiş görevsizlik kararı mevcuttur. Görevli Dairenin belirlenmesi için Hukuk Başkanlar Kurulu'na gönderilmek üzere, Yargıtay Birinci Başkanlığa GÖNDERİLMESİNE, 17.12.2014 tarihinde oybirliğiyle karar verildi.
