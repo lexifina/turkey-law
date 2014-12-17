@@ -1,0 +1,12 @@
+3. Ceza Dairesi 2014/41436 E. , 2014/42193 K.
+
+"İçtihat Metni"Tebliğname No : KYB - 2014/364476
+MAHKEMESİ :Cide Asliye Ceza Mahkemesi
+TARİH VE NO :16/04/2013-2012/68-2013/79K
+SUÇ: Kasten yaralama
+
+Kasten yaralama suçundan sanık Y.. Ç..’nun, 5237 sayılı Türk Ceza Kanunu'nun 86/1, 87/1-c-son, 87/3 ve 62. maddeleri gereğince 2 yıl 13 ay 15 gün hapis cezaları ile cezalandırılmasına dair Cide Asliye Ceza Mahkemesinin 16/04/2013 tarihli ve 2012/68 esas, 2013/79 sayılı kararına karşı Adalet Bakanlığı'nın 27.10.2014 tarih ve 2014/18373 – 63493 sayılı yazısıyla kanun yararına bozma isteminde bulunulduğundan bu işe ait dava dosyası Yargıtay Cumhuriyet Başsavcılığı'nın 10.11.2014 tarih ve 2014/364476 sayılı tebliğnamesi ile Dairemize gönderilmekle incelendi.
+Mezkur ihbarnamede;
+Yargıtay 3. Ceza Dairesinin 10/02/2012 tarihli ve 2009/5021 esas, 2012/4422 sayılı sayılı ilamında da belirtildiği üzere. 5237 sayılı Türk Ceza Kanunu'nun 87/3. maddesindeki atıf 86. maddeye yönelik olduğundan, mağdurda yüzde sabit ize ve kemik kırığına neden olan yaralanmadan dolayı sanığın sadece en ağır cezayı gerektiren 87/1-c-son maddesiyle sorumlu tutulabileceği, belirlenen bu cezanın ayrıca 87/3. maddesi uyarınca arttırılamayacağı gözetilmeden fazla cezaya hükmolunmasında; isabet görülmediğinden bahisle, 5271 sayılı CMK'nin 309.maddesi gereğince anılan kararın bozulması lüzumunun ihbar olunduğu anlaşıldı.
+Gereği görüşülüp düşünüldü:
+Adalet Bakanlığı'nın kanun yararına bozma isteyen yazısına dayanan tebliğnamede ileri sürülen düşünce yerinde görüldüğünden; Cide Asliye Ceza Mahkemesinin 16/04/2013 tarihli ve 2012/68 esas, 2013/79 sayılı kararının 5271 sayılı CMK'nin 309/4. maddesinin ( d ) bendi gereğince kanun yararına BOZULMASINA; sanık hakkında 5237 sayılı TCK'nin 86/1. maddesi gereğince 1 yıl hapis cezasıyla cezalandırılmasına, sanığın eylemi sonucunda mağdurun yüzünde sabit iz oluştuğundan cezasında TCK'nin 87/1-c maddesi gereğince 1 kat artırım yapılarak 2 yıl hapis cezasıyla cezalandırılmasına, ancak TCK 87/1-son maddesi uyarınca verilecek ceza 3 yıldan az olamayacağından sanığın 3 yıl hapis cezasıyla cezalandırılmasına, sanığın cezasında 5237 sayılı TCK'nin 62/1. maddesi gereğince takdiren 1/6 oranında indirim yapılarak 2 yıl 6 ay hapis cezasıyla cezalandırılmasına, infazın bu miktar üzerinden yapılmasına, hükmün diğer kısımlarının aynen bırakılmasına, dosyanın mahalline gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE; 17.12.2014 gününde oybirliğiyle karar verildi.
