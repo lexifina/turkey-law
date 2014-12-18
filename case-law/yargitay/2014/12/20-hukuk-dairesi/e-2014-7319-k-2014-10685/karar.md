@@ -1,0 +1,9 @@
+20. Hukuk Dairesi 2014/7319 E. , 2014/10685 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+Taraflar arasındaki davadan dolayı yerel mahkemece verilen hüküm temyiz edilmekle, dosya incelendi gereği düşünüldü:
+K A R A R
+Temyiz incelemesi yapılabilmesi için;
+Dava dosyasının, hükme esas alınan raporu düzenleyen fen ve orman bilirkişilerine verilerek, keşif sırasında uygulandığı bildirilen orijinal-renkli (renkli fotokopi) 1960 - 1993 tarihli memleket haritalarında davalı taşınmazın konumu gösterilirken taşınmazın iki memeleket haritasında birbirine uyumlu yerlerde gösterilmediği ve hava fotoğrafı üzerinde ayrıca gösterim yapılmadığı anlaşıldığından, fen ve orman bilirkişilerden yeniden alınacak rapor ile 1953 ve 1990 tarihli memleket haritaları ve yapımlarına esas hava fotoğrafları ölçeğinin kadastro paftası ölçeğine; yine, kadastro paftası ölçeği de memleket hartaları hava fotoğrafları ölçeğine bilgisayar ortamında (Net-Cad veya benzeri programlar kullanılarak) çevrildikten sonra, her iki harita komşu ve yakın komşu parselleri de gösterecek şekilde birbiri üzerine aplike edilmek suretiyle, çekişmeli taşınmazın konumunu çevre parsellerle birlikte haritalar üzerinde gösterecekleri, bilirkişilerin raporlarında memleket haritası ile hava fotoğrafları arasında taşınmazın niteliği husunda farklılık varsa bu farklılığın nedenini ve taşınmazda bulunan bitki örtüsünü açıklayacakları ayrıntılı müşterek imzalı rapor alınarak dosya içine konulması,
+Ayrıca, dava dosyasının 6100 sayılı Kanunun geçici 3. maddesi atfıyla H.U.M.K.'nun 433/3. maddesi ve Hukuk Muhakemeleri Kanunu Yönetmeliğine uygun olarak tarih ve işlem sırasına göre düzenlenip, dizi pusulasına bağlandıktan sonra gönderilmesi gerekmektedir.
+SONUÇ: Değinilen eksiklikler giderilmek üzere, dosyanın yerel mahkemeye gönderilmesine 18/12/2014 günü oy birliği ile karar verildi.
