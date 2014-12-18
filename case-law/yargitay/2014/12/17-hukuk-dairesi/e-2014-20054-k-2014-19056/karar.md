@@ -1,0 +1,17 @@
+17. Hukuk Dairesi 2014/20054 E. , 2014/19056 K.
+
+"İçtihat Metni"MAHKEMESİ : Ankara 24. Asliye Hukuk Mahkemesi
+TARİHİ : 30/06/2014
+NUMARASI : 2014/367-2014/383
+
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın yargı yolu bakımından görevsizliğine dair verilen hükmün süresi içinde davacı vekili tarafından temyiz edilmesi üzerine dosya incelendi gereği düşünüldü:
+-K A R A R-
+Davacı vekili, müvekkiline kasko sigortalı aracın, davalının yol bakım çalışması nedeniyle gerekli işaretlemeleri yapmamasından dolayı kaza yaparak hasarlandığını, davalının kusurlu olduğunu açıklayıp fazlaya dair haklarını saklı tutarak sigortalıya ödenen 39.000,00 TL'nin tahsiline karar verilmesini talep etmiştir.
+Mahkemece, davalının hizmet kusuruna dayalı talep hakkında idari yargı yolunun görevli olduğu gerekçesi ile yargı yolu bakımından görevsizliğe karar verilmiş; hüküm, davacı vekilince temyiz edilmiştir.
+Dava, davalı idare aleyhinde yol bakım çalışması nedeniyle gerekli işaretlemeleri yapmaması sebebine (hizmet kusuruna) dayanılarak açılan rücuen tazminat istemine ilişkindir.
+Yargı yolu kavramı, bir hukuk sisteminde, herhangi bir davanın o hukuk sistemine dahil yargı haklarından hangisinde bakılacağını ifade eder. Uyuşmazlığın hangi yargı kolunda bakılacağı hususu, davanın genel şartlarından olup mahkemece resen dikkate alınması gerekir.
+Bir kamu hizmeti görmekle yükümlü davalı idareye 2918 sayılı KTK'nun 7/a maddesinde; karayollarında mal ve can güvenliği yönünden gerekli işaretlemeleri yaparak önlemleri almak ve aldırma görevleri verilmiş bulunmaktadır. Bu görevin 2918 sayılı yasada verilmiş olması bunun ihlali nedeniyle oluşacak zarardan dolayı idarenin Özel Hukuk hükümlerine tabi olacağı sonucunu doğurmuz. Hizmet kusurundan kaynaklanan zararlar yönünden idare aleyhine tam yargı davasının idari yargı yerinde açılması gereklidir. Esasen 2918 Sayılı Yasanın hukuki sorumluluğa ilişkin 85. v.d. maddelerinde araç işletenin sorumluluğu bu yasa kapsamı dışında tutulmuştur.
+Dosya kapsamına göre, aynı konuda Antalya 1. İdare mahkemesinde görülen dava hakkında da 08.10.2013 gün, 2012/1427 E-2013/1390 K sayılı kararı ile adli yargı yolunun görevli olduğu gerekçesi ile davanın görev yönünden reddine karar verildiği anlaşılmaktadır.
+Uyuşmazlık Mahkemesi Kanunu'nun 19. maddesinde “Adli, idari, askeri yargı mercilerinden birisinin kesin veya kesinleşmiş görevsizlik kararı üzerine kendisine gelen bir davayı incelemeye başlayan veya incelemekte olan bir yargı mercii davada görevsizlik kararı veren merciin görevli olduğu kanısına varırsa, gerekçeli bir karar ile görevli merciin belirtilmesi için Uyuşmazlık Mahkemesine başvurur ve elindeki işin incelenmesini Uyuşmazlık Mahkemesinin karar vermesine değin erteler. Yargı merciince, önceki görevsizlik kararına ilişkin dava dosyası da temin edilerek, gerekçeli başvuru kararı ile birlikte dava dosyaları Uyuşmazlık Mahkemesine gönderilir.” düzenlemesi yer almaktadır.
+Bu durumda mahkemece, idari yargının görevli olduğu nazara alınarak Uyuşmazlık Mahkemesi Kanunu'nun 19. maddesi gereğince işlem yapılması gerekirken yazılı olduğu gibi hüküm kurulması doğru görülmemiştir.
+SONUÇ: yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA, peşin alınan harcın istek halinde temyiz eden davacıya geri verilmesine 18.12.2014 gününde oybirliğiyle karar verildi.
