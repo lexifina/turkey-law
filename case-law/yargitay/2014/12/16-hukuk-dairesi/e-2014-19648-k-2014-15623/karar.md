@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2014/19648 E. , 2014/15623 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+DAVA TÜRÜ : KULLANIM KADASTROSU
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Yargıtay bozma ilamında özetle; "26.04.2012 tarihinde yürürlüğe giren 6292 sayılı Kanunun .... maddesinin .... bendi, uyarınca, .../B alanlarında ... tarafından kişiler aleyhine açılan davaların durdurulmasının zorunlu olduğu belirtilerek, işin esası hakkında hüküm tesisinin isabetsizliğine" değinilmiştir. Mahkemece bozma ilamına uyularak yapılan yargılama sonunda ...'nin davasının durdurulmasına, çekişmeli 3138 parsel sayılı taşınmazın mülkiyetine yönelik bir dava olmadığından, çekişmeli taşınmazın tespit gibi ... adına tapuya tescili için kadastro tutanağının Tapu Müdürlüğüne gönderilmesine; tapu kaydına, taşınmazın kadastro tutanağının beyanlar hanesinde yer alan kullanıcı şerhine yönelik olarak ... tarafından açılmış bir dava bulunduğu ve bu davanın 6292 sayılı Yasa'nın .... maddesi uyarınca durdurulduğu şerhinin yazılmasına karar verilmiş; hüküm, davacı ... vekili tarafından temyiz edilmiştir.
+Dosya içeriğine ve mahkemece uyulan bozma kararı gereğince hüküm verilmiş olmasına göre yerinde görülmeyen bütün temyiz itirazlarının reddi ile usul ve yasaya uygun bulunan hükmün ONANMASINA, ... harçtan muaf olduğundan harç alınmasına yer olmadığına, ........2014 gününde oybirliği ile karar verildi.
