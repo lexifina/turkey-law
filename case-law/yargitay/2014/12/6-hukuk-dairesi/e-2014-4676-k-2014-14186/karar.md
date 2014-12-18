@@ -1,0 +1,10 @@
+6. Hukuk Dairesi 2014/4676 E. , 2014/14186 K.
+
+"İçtihat Metni"MAHKEMESİ : Bafra 3. Asliye Hukuk Mahkemesi
+TARİHİ : 25/11/2013
+NUMARASI : 2012/150-2013/469
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı itirazın iptali davasına dair karar, davalı ve davacı tarafından süresi içinde temyiz edilmiş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Dava, kiracı tarafından, kiralayanın yükümlülüklerini yerine getirmemesi nedeni ile peşin ödenen kira parasının iadesi için başlatılan icra takibine itirazın iptali istemine ilişkindir. Mahkemece, davanın kabulüne karar verilmiş, hüküm davalı vekili ve katılma yoluyla davacı vekili tarafından temyiz edilmiştir.
+01.10.2011 tarihinde yürürlüğe giren 6100 Sayılı HMK'nun 4/1-a maddesine göre “Kiralanan taşınmazların, 09.06.1932 tarihli ve 2004 sayılı İcra ve İflas Kanununa göre ilamsız icra yoluyla tahliyesine ilişkin hükümler ayrık olmak üzere, kira ilişkisinden doğan alacak davaları da dâhil olmak üzere tüm uyuşmazlıkları konu alan davalar ile bu davalara karşı açılan davalarda” Sulh Hukuk Mahkemesi görevlidir. Mahkemelerin görevi kamu düzenine ilişkin kurallardan olup, yargılamanın her aşamasında istek üzerine, ya da re'sen gözetilmesi gerekir. Taraflar arasındaki dava 6100 Sayılı HMK'nun yürürlük tarihi olan 01.10.2011 tarihinde sonra 24.07.2012 tarihinde açıldığına göre mahkemece taraflar arasındaki uyuşmazlığın kira sözleşmesinden kaynaklanması ve 6100 Sayılı HMK'nun göreve ilişkin hükümleri nazara alınarak Sulh Hukuk Mahkemesi görevli olduğundan mahkemenin görevsizliğine karar verilmesi gerekirken, davanın esası hakkında karar verilmesi doğru değildir.
+SONUÇ: Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulü ile 6100 sayılı HMK.ya 6217 Sayılı Kanunla eklenen geçici 3.madde hükmü gözetilerek HUMK.nın 428.maddesi uyarınca hükmün BOZULMASINA, bozma sebebine göre taraf vekillerinin sair temyiz itirazlarının şimdilik incelenmesine yer olmadığına, istek halinde peşin alınan temyiz harcının temyiz edenlere iadesine, 18.11.2014 tarihinde oybirliğiyle karar verildi.
