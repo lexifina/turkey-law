@@ -1,0 +1,6 @@
+16. Hukuk Dairesi 2014/11654 E. , 2014/15553 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında ... Köyü çalışma alanında bulunan 1601, 1603 ve 1604 parsel sayılı taşınmazlar davalılar adına tespit edilmiştir. Davacı Hazine, tapu kaydına dayanarak dava açmıştır. Mahkemece yapılan yargılama sonunda ... İlçesinde 2012 yılında meydana gelen sel nedeniyle dosyaya ait evrakların selde zayi olduğu, çekişmeli taşınmazlara ait kadastro tutanak asıllarının ve örneğinin bulunmadığı, tutanakların ihya edilmediği anlaşılmakla dosyanın ... Kadastro Müdürlüğüne iadesine karar verilmiş; hüküm, davacı Hazine vekili ve davalı ... tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, Hazine harçtan muaf olduğundan, davalı da temyiz karar harcını peşin yatırdığından harç alınmasına yer olmadığına, ........2014 gününde oybirliğiyle karar verildi.
