@@ -1,0 +1,9 @@
+16. Hukuk Dairesi 2014/11732 E. , 2014/15568 K.
+
+"İçtihat Metni"MAHKEMESİ : AYVACIK ASLİYE HUKUK MAHKEMESİ
+TARİHİ : 12/03/2014
+NUMARASI : 2013/172-2014/102
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Davacı, ... Köyü çalışma alanında bulunan ve kadastro sırasında tespit harici bırakılan taşınmazın bir bölümü hakkında kazandırıcı zamanaşımı zilyetliğine dayanarak tescil istemiyle dava açmıştır. Mahkemece yapılan yargılama sonunda davanın reddine karar verilmiş; hüküm, davacı A.. A.. tarafından temyiz edilmiştir.
+Mahkemece tespit öncesi nedene dayandığının kabulü halinde davanın tespit dışı bırakılma tarihinden itibaren makul sürede açılmadığı, tespitten sonra ise dava tarihine kadar 20 yıllık zilyetlik süresi dolmadığı gerekçesi ile davanın reddine karar verilmiştir. Dava, kadastro çalışmaları sırasında tescil harici bırakılan taşınmazın tesciline ilişkindir. Davacı kadastro tespiti öncesinden beri sürdürdüğü zilyetlik nedenine dayanarak adına tescil talebinde bulunabilir. 3402 sayılı Yasa'nın 12/3. maddesinde yalnızca hakkında tutanak düzenlenen taşınmazlarla ilgili olarak 10 yıllık hak düşürücü süre belirlenmiş olup, gerek 3402 sayılı yasada, gerekse de 4721 sayılı Yasa'nın tescil hükümlerini düzenleyen maddelerinde, hakkında tutanak düzenlenmeyen ya da tespit harici bırakılan yerler hakkında kadastro öncesi nedenlere dayanılarak dava açılmasını engelleyen ya da hak düşürücü süre belirleyen yasal düzenleme yoktur. Hal böyle olunca; yasal dayanağı bulunmadığı halde makul süre içinde açılmadığı gerekçesiyle davanın reddine karar verilmesi isabetsiz olup, davacı A.. A..'nın temyiz itirazları açıklanan nedenlerle yerinde bulunduğundan kabulüyle hükmün BOZULMASINA, peşin yatırılan temyiz karar harcının talep halinde temyiz edene iadesine, 18.12.2014 gününde oybirliğiyle karar verildi.
