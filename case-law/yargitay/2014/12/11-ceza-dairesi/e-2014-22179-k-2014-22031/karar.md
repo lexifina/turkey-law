@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2014/22179 E. , 2014/22031 K.
+
+"İçtihat Metni"Tebliğname No : KD - 2010/342097
+
+Resmi belgede sahtecilik suçundan sanıklar H.. Ç.. ve O.. C..'in TCK'nun 204/1, 62, 53. maddeleri uyarınca 1 yıl 8 ay hapis cezalarıyla mahkumiyetlerine dair Bakırköy 25. Asliye Ceza Mahkemesinden verilen 14.05.2010 gün ve 2007/2078 Esas, 2010/316 Karar sayılı hükmün temyiz İncelemesi sonucunda sanık P. P.. yönünden reddine, her iki sanık yönünden düzeltilerek onanmasına ilişkin Dairemizin 27.11.2014 gün ve 2013/208-20311 E.K. sayılı kararına karşı Yargıtay Cumhuriyet Başsavcılığınca 10.12.2014 gün ve 2010/342097 sayılı yazı ile 6352 sayılı Yasa ile değişik 5271 sayılı CMK'nun 308. maddesi uyarınca sanık H.. Ç.. yönünden itiraz edilmekle Dairemize gönderilen dosya incelendi: itiraz nedenlerinin yerinde olduğu anlaşılmakla, itirazın kabulüne, Dairemizin 27.11.2014 gün ve 2013/208-20311 sayılı “düzelterek onama” kararının sanık H.. Ç.. yönünden kaldırılmasına karar verilip gereği görüşüldü:
+UYAP sisteminden alınan güncellenmiş nüfus kayıt örneğinden sanık H.. Ç..'in hükümden sonra 18.07.2014 tarihinde vefat ettiği anlaşıldığından, kamu davasının 5237 sayılı TCK.nun 64. maddesi uyarınca düşürülmesinde zorunluluk bulunması, bozmayı gerektirmiş,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nun 321. maddesi uyarınca BOZULMASINA, 18.12.2014 gününde oybirliği ile karar verildi.
