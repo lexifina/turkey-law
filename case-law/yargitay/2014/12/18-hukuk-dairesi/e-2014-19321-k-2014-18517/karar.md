@@ -1,0 +1,12 @@
+(Kapatılan) 18. Hukuk Dairesi 2014/19321 E. , 2014/18517 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Dava dilekçesinde, kamulaştırmasız el atma nedenine dayalı olarak taşınmaz bedelinin faiz ve masraflarla birlikte davalı taraftan tahsili istenilmiştir. Mahkemece davanın kabulüne karar verilmiş, hüküm davalı vekili tarafından temyiz edilmiştir.
+
+Y A R G I T A Y K A R A R I
+Geri çevirme kararının tam olarak yerine getirilmediği anlaşılmıştır.
+Şöyleki;
+1-Geri çevirme kararı üzerine dosyaya getirtilen Bornova Tapu Müdürlüğü'nün 01/10/2014 tarihli yazısında dava konusu Ergene Mahallesi 238 ada 78/A parsel (Osmangazi Mahallesi) sayılı taşınmaza ait imar evrakı ve taşınmaza ait tüm ... ve gitti kayıtları ile birlikte Bayraklı Tapu Müdürlüğü'ne devredildiğinden taşınmazın son güncel durumunun bu müdürlükten istenilmesi hususu bildirildiği, mahkemece ilgili tapu müdürlüğünden geri çevirme kararına ilişkin hususların sorularak ilgi belge ve bilgilerin getirtilmediği anlaşılmış olup, dava konusu taşınmazın 16.02.2012 olan değerlendirme tarihi itibariyle imar düzenlemesi sonucu oluşmuş imar parseli olup olmadığı, imar parseli ise, düzenleme ortaklık payının düşülüp düşülmediği, düşülmüş ise oranının ilgili tapu müdürlüğünden,
+2-Geri çevirme kararı üzerine dosyaya getirtilen Bayraklı Belediye Başkanlığı'nın 22/10/2014 tarihli yazısında dava konusu Osmangazi Mahallesi 238 ada 78/A parsel sayılı taşınmazın kamulaştırma sonucu ifrazen oluştuğu belirtilmiş ise de, dava konusu Ergene Mahallesi 238 ada 78/A parsel (Osmangazi Mahallesi) sayılı (1826,00 m² alanlı) taşınmazın 16.02.2012 olan değerlendirme tarihi itibariyle imar düzenlemesi sonucu oluşmuş imar parseli olup olmadığı, imar parseli ise, düzenleme ortaklık payının düşülüp düşülmediği, düşülmüş ise ne oranda düşüldüğüne ilişkin bilgi verilmediği anlaşılmıştır. Buna göre; dava konusu Ergene Mahallesi 238 ada 78/A parsel (Osmangazi Mahallesi) sayılı (1826,00 m² alanlı) taşınmazın 16.02.2012 olan değerlendirme tarihi itibariyle imar düzenlemesi sonucu oluşmuş imar parseli olup olmadığı, imar parseli ise, düzenleme ortaklık payının düşülüp düşülmediği, düşülmüş ise ne oranda düşüldüğüne ilişkin bilgi ve belgelerin ilgili belediye başkanlığından,
+Getirtilerek dosyaya konulmasından sonra temyiz incelemesi yapılmak üzere iadesi için dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 18.12.2014 gününde oybirliğiyle karar verildi.
