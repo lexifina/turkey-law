@@ -1,0 +1,10 @@
+21. Hukuk Dairesi 2014/19896 E. , 2014/27682 K.
+
+"İçtihat Metni"
+Davacı, ... vekili Avukat ... ile davalı, ... Kurumu vekili Avukat ... aralarındaki Tespit davası hakkında ... 3. İş Mahkemesince verilen 16/12/2013 gün ve 89/484 sayılı kararın Bozulmasına ilişkin Dairemizin 26/06/2014 gün ve 6327/15042 sayılı ilamına karşı davacı tarafından süresi içinde maddi hatanı düzeltilmeesi yoluna başvurulmuş olmakla dosya incelendi, gereği konuşulup düşünüldü:
+
+K A R A R
+İş Mahkemeleri Kanununun 8/3. maddesi gereğince İş Mahkemelerinden verilen kararlara ve buna bağlı Yargıtay ilamına karşı karar düzeltme yolu kapalıdır. Ancak; Yargıtay onama ya da bozma kararlarında açıkça maddi hatanın bulunduğu hallerde, dosyanın yeniden incelenmesi mümkündür. Zira maddi yanılgıya dayalı olarak verilmiş onama yada bozma kararları ile hatalı biçimde hak sahibi olmak, evrensel hukukun temel ilkelerine ters düştüğünden karşı taraf yararına sonuç doğurmamalıdır. Dairemizin giderek Yargıtay’ın yerleşmiş görüşleri de bu doğrultudadır.
+Gerçekten, Dairemizin 26.06.2014 tarihli kararında; davacının hizmet tespiti talebinin kabul edilmesinin doğru olduğu ancak yaşlılık aylığı şartları oluşmadığı için yaşlılık aylığı talebinin kabul edilmesinin hatalı olduğu belirtilmiş ise de davacının askerlik hizmetini borçlandığı dikkate alındığında aylığa hak kazanması nedeniyle yaşlılık aylığı talebinin reddine karar verilmesi gerektiğinin belirtilmiş olması maddi yanılgı sonucu olduğu açıktır. .
+Hal böyle olunca, davacı vekilinin maddi hata talebi kabul edilmeli Dairemizin 26.06.2014 günlü bozma kararının kaldırılması gerekir.
+SONUÇ : Yukarıda açıklanan nedenlerle, maddi hata talebinin kabulüyle Dairemizin 26.06.2014 tarihli 2014/6327 Esas, 2014/15042 Karar sayılı kararının kaldırılmasına, dosyadaki yazılara, hükmün Dairemizce de benimsenmiş bulunan yasal ve hukuksal gerekçeleriyle, dayanağı maddi deliller ile bu delillerin takdirinde bir isabetsizlik görülmemesine göre davalı vekilinin yerinde bulunmayan bütün temyiz itirazlarının reddiyle usul ve kanuna uygun olan 16.12.2013 tarihli kararın ONANMASINA, 18/12/2014 gününde oybirliğiyle karar verildi.
