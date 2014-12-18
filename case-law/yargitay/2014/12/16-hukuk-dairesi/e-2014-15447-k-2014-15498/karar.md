@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2014/15447 E. , 2014/15498 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Uygulama kadastrosu sırasında ... Köyü çalışma alanında bulunan ve tapuda davacı ... adına kayıtlı bulunan eski 675 parsel sayılı 3400 metrekare yüzölçümündeki taşınmaz, 153 ada ... parsel numarasıyla ve 2356,... metrekare yüzölçümlü olarak tespit edilmiştir. Davacı ..., uygulama kadastrosu sırasında kendisine ait taşınmazın yüzölçümünün eksildiği iddiasına dayanarak dava açmıştır. Mahkemece yapılan yargılama sonunda; davanın kabulüne, ....04.2014 tarihli bilirkişi raporunda (A) harfi ile gösterilen bölümün 153 ada ... parsel sayalı taşınmaza eklenmek suretiyle tapuya tescilini, Kadastro Müdürlüğü aleyhine açılan davanın husumet yokluğu nedeniyle reddine karar verilmiş; hüküm, davacı vekili ile davalı Hazine vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, Hazine harçtan muaf olduğundan, davacı taraf da temyiz karar harcını peşin yatırdığından harç alınmasına yer olmadığına,
+........2014 gününde oybirliği ile karar verildi.
