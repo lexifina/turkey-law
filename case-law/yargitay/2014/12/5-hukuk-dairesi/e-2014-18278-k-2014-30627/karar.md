@@ -1,0 +1,13 @@
+5. Hukuk Dairesi 2014/18278 E. , 2014/30627 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+Taraflar arasındaki 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun ....maddesi uyarınca kamulaştırma konusu irtifak hakkı bedelinin tesbiti ve bu hakkın davacı adına tescili davasından dolayı yapılan yargılama sonunda: Davanın kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca incelenmesi, davacı idare vekilince verilen dilekçe ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü.
+- K A R A R -
+Dava, 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun ....maddesi uyarınca kamulaştırma konusu irtifak hakkı bedelinin tesbiti ve bu hakkın davacı adına tescili istemine ilişkindir.
+Mahkemece, davanın kabulüne karar verilmiş; hüküm, davacı idare vekilince temyiz edilmiştir.
+Mahkeme, tapuda kayıtlı olmayan dava konusu taşınmazın 3402 sayılı Kadastro Kanununun ....maddesinde sayılan kamu mallarından olmadığını tespit etmiş, taşınmazı zilyetlikle iktisap ididiasında bulunan davalının zilyetliğine mahkemece gazete ile yapılan ilan tarihinden itibaren 30 gün içinde ... veya üçüncü bir kimse tarafından itiraz edilmemiştir.
+Çay bahçesi niteliğindeki taşınmaza net geliri esas alınarak bilimsel yolla değer biçilmesinde taşınmazın niteliği, tamamının yüzölçümü, geometrik durumu ve enerji nakil hattı güzergahı dikkate alınarak değer düşüklüğü oranı belirtilmek suretiyle irtifak hakkı karşılığının tespit edilmesinde ve tespit edilen bedelin bloke ettirilerek davalıya ödenmesine karar verilmesinde bir isabetsizlik görülmemiştir. Ancak;
+Dava konusu taşınmaz üzerinde tesis edilen irtifak hakkının tescilinin ... adına yapılması gerekirken, yazılı şekilde hüküm kurulması,
+Doğru değilse de; bu yanılgının giderilmesi yeniden yargılama yapılmasını gerektirmediğinden,
+Gerekçeli kararın hüküm fıkrasının .... bendinde yeralan (bölümüne 4628 sayılı elektrik piyasası kanununun .../c maddesine göre irtifak hakkının ... adına tesciline, kullanma hakkının davacıya ait olduğunun) ibaresinin çıkartılmasına yerine (bölümüne ilişkin irtifak hakkının ... adına tesciline) ibaresinin yazılmasına,
+Hükmün böylece DÜZELTİLEREK ONANMASINA, peşin alınan temyiz harcının istenildiğinde iadesine ve temyize başvurma harcının Hazineye irad kaydedilmesine, ........2014 gününde oybirliğiyle karar verildi.
