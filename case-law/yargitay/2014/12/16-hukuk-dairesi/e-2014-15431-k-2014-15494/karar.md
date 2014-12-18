@@ -1,0 +1,6 @@
+16. Hukuk Dairesi 2014/15431 E. , 2014/15494 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Yargıtay bozma ilamında özetle; "çekişmeli 131 ada 73 parsel sayılı taşınmazın fen bilirkişi raporunda (A) ve (C) harfleri ile çekişmeli 131 ada 76 parsel sayılı taşınmazın aynı raporda (E) harfi ile gösterilen bölümleri için keşif yapılarak gerçek hak sahiplerinin belirlenmesi" gereğine değinilmiştir. Mahkemece bozma ilamına uyularak yapılan yargılama sonunda davanın kabulü ile çekişmeli 131 ada 73 parsel sayılı taşınmazın tamamının ... adına, çekişmeli 131 ada 76 parsel sayılı taşınmazın fen bilirkişi raporunda (E) harfi ile gösterilen bölümün ... ... adına, kalan bölümün Hazine adına tapuya tesciline karar verilmiş; hüküm, davalı Hazine vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, mahkemece hükmüne uyulan bozma kararında açıklandığı gibi işlem yapılıp sonucuna göre hüküm verilmiş olmasına, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde bulunmayan temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, ........2014 gününde oybirliği ile karar verildi.
