@@ -1,0 +1,6 @@
+5. Hukuk Dairesi 2014/23221 E. , 2014/30550 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+Taraflar arasındaki asıl davanın, kamulaştırmasız el atılan 1424, 1425, 1433 parsel sayılı taşınmazların bedelinin tahsili, birleşen dava ise, kamulaştırılan 1424 parsel sayılı taşınmaz ile ilgili olarak 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun .... maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davacı idare adına tescili davasının kısmen kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca DÜZELTİLEREK ONANMASI hakkında Daireden çıkan kararı kapsayan 27.05.2014 gün ve 2013/28883 Esas - 2014/14930 Karar sayılı ilama karşı davacı ... vd.vekilince verilen dilekçe ile karar düzeltilmesi istenilmiş olmakla, dosyadaki belgeler okunup gereği konuşulup düşünüldü:
+-K A R A R-
+Dosyada bulunan kanıt ve belgelere, Yargıtay kararında yazılı gerekçelere göre karar düzeltme isteği HUMK'nun 440. maddesinde yazılı nedenlerden hiçbirisine uymadığından REDDİNE, peşin alındığından harç alınmasına yer olmadığına, H.U.M.K’nun 442.maddesi göz önünde bulundurularak takdiren 228,00-TL. para cezasının karar düzeltme isteyen davacı ... vd.den alınarak ... Hazinesine gelir kaydedilmesine, ........2014 gününde oybirliğiyle karar verildi.
