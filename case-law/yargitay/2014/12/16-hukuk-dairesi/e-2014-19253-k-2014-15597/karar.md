@@ -1,0 +1,6 @@
+16. Hukuk Dairesi 2014/19253 E. , 2014/15597 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ : KULLANIM KADASTROSU
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Mahkeme kararının davacı ... ile davalı ...'a tebliğine ilişkin tebliğ belgesinde, muhatabın adreste bulunmama nedeni açıklanmadığı gibi, adreste bulunmama halinde tebliğ memurunun tebliğ olunacak kararı o yerin azası ... ... teslim ettiği ve ... nolu haber kağıdının muhatabın kapısına yapıştırıldığı anlaşılmakta ise de, kapıya yapıştırılan evrakta tebligatı alanın adresinin yazılı olduğunun belirtilmediği gibi, keyfiyetin tebliğ olunacak şahsa haber verilmesi için mümkün olan en yakın komşularından birine, varsa yönetici veya kapıcıya bildirildiğine ilişkin bir ibareye rastlanılmadığı, dolayısıyla 7201 sayılı Tebligat Kanunu’nun .... maddesi uyarınca hükmün tebliğinin usulsüz olduğu anlaşıldığından gerekçeli kararın davacı ... ile davalı ... ... 7201 sayılı Tebligat Kanunu ile Tebligat Kanununun Uygulanmasına Dair Yönetmelik hükümlerine uygun şekilde tebliğ edilerek temyiz süresinin beklenilmesi, bundan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, ........2014 gününde oybirliğiyle karar verildi.
