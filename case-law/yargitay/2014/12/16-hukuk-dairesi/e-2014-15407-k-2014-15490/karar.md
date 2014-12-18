@@ -1,0 +1,6 @@
+16. Hukuk Dairesi 2014/15407 E. , 2014/15490 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında ... Köyü çalışma alanında bulunan 205 ada ... parsel sayılı ....940,61 metrekare yüzölçümündeki taşınmaz davalılar ... ve ..., 205 ada ... parsel sayılı ....086,97 metrekare yüzölçümündeki taşınmaz ise davalılar ... ... ve ... adlarına kazandırıcı zamanaşımı zilyetliği nedeniyle tespit edilmiştir. Davacılar ... ve ..., irsen intikal ve kazandırıcı zamanaşımı zilyetliğine dayanarak dava açmışlardır. Mahkemece yapılan yargılama sonunda davanın reddine, çekişmeli taşınmazların tespit gibi tesciline karar verilmiş; hüküm, davacılar tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı fazla yatırılan bakiye nispi temyiz karar harcının talep halinde temyiz edenlere iadesine, ........2014 gününde oybirliği ile karar verildi.
