@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2014/2610 E. , 2014/27428 K.
+
+"İçtihat Metni"... adına Av. ... ile 1- ... adına Av. ... Arslan 2) ... aralarındaki dava hakkında Kayseri 2. İş Mahkemesinden verilen 22.10.2013 günlü ve 2011/524-2013/674 sayılı hükmün, davacı Kurum ve davalılardan ... avukatı tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+
+7201 sayılı Kanunun 11’inci maddesi uyarınca vekil vasıtasıyla takip edilen işlerde tebligat vekile yapılır. Anılan madde gereğince gıyabi hükmün vekili yerine davalı ... AŞ'ye tebliği usulsüz olduğundan; gıyabi hükmün davalı ... AŞ vekiline yöntemince tebliğ edilerek, temyiz süresi geçtikten ve gerektiğinde 6100 sayılı Hukuk Muhakemeleri Kanununun geçici 3. maddesindeki düzenleme de gözetilerek, Hukuk Usulü Muhakemeleri Kanununun 432. maddesindeki prosedür işletildikten sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, temyiz itirazlarının bu noksanlık giderilip dosya geldikten sonra incelenmesine, 19.12.2014 gününde oybirliğiyle karar verildi.
