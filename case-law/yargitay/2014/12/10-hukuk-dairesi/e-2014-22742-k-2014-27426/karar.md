@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2014/22742 E. , 2014/27426 K.
+
+"İçtihat Metni"SGK Başkanlığı adına Av. ... ile 1) ... Limited Şirketi adına Av. ... 2) ... aralarındaki dava hakkında Ankara 18. İş Mahkemesi tarafından verilen 10.07.2014 günlü ve 2007/620-2014/548 Karar sayılı hükmün, davacı Kurum vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+
+Davalı ...'a tebligat memuru tarafından belirlenip sevk suretiyle “...D/3 Eryaman" adresinde dava dilekçesi ve duruşma günü tebliğ edilmesine rağmen, gıyabi kararın, sevk öncesi adrese çıkarılıp iadesi üzerine de anılan adreste Tebligat Kanunu’nun 35. maddesine göre karar tebliğ edilmesi isabetsiz bulunmuştur....., aleyhine hüküm kurulan davalı ...'a yöntemince tebliğ edilerek, temyiz süresi geçtikten ve gerektiğinde 6100 sayılı Hukuk Muhakemeleri Kanununun geçici 3. maddesi uyarınca 1086 sayılı Hukuk Usulü Muhakemeleri Kanununun 432. maddesindeki prosedür işletildikten sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, ileri sürülen temyiz itirazlarının bu noksanlık giderilip dosya geldikten sonra incelenmesine 19.12.2014 gününde oybirliğiyle karar verildi.
