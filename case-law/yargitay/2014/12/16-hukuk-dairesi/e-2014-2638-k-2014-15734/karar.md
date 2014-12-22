@@ -1,0 +1,6 @@
+16. Hukuk Dairesi 2014/2638 E. , 2014/15734 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında ... Köyü çalışma alanında bulunan 110 ada ..., 156 ada ... parsel sayılı ....844,94 ve 28.375,41 metrekare yüzölçümündeki taşınmazlardan 110 ada ... parsel sayılı taşınmaz satış senedi ve kazandırıcı zamanaşımı zilyetliği, 156 ada ... parsel sayılı taşınmaz ise tapu kaydı nedeniyle ... adına tespit edilmiştir. Davacı ... ve arkadaşları, çekişmeli taşınmazın müşterek muristen intikal ettiği ve mirasçılar arasında terekenin taksim edilmediği iddiasına dayanarak dava açmışlardır. Mahkemece yapılan yargılama sonunda davanın reddine ve çekişmeli 110 ada ..., 156 ada ... parsel sayılı taşınmazların davalı ... adına tesciline karar verilmiş; hüküm, davacılar vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı bakiye temyiz karar harcının temyiz edenlerden alınmasına, ........2014 gününde oybirliğiyle karar verildi.
