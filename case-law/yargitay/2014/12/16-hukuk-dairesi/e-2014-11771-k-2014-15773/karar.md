@@ -1,0 +1,6 @@
+16. Hukuk Dairesi 2014/11771 E. , 2014/15773 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında ... Köyü çalışma alanında bulunan 104 ada 53 ve 54 parsel sayılı 32.644,70 ve ....273,42 metrekare yüzölçümündeki taşınmazlar tapu kaydı ve kazandırıcı zamanaşımı zilyetliği nedeniyle tapu maliki ... .... mirasçıları olan davalılar ... ve müşterekleri adına tespit edilmiştir. Davacı ..., irsen intikal, bağış ve kazandırıcı zamanaşımı zilyetliğine dayanarak dava açmıştır. Mahkemece yapılan yargılama sonunda davanın kabulüne, çekişmeli 104 ada 53 ve 54 parsel sayılı taşınmazların tespitlerinin iptali ile, davacı ... adına tesciline karar verilmiş; hüküm, davalılardan ... tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı bakiye nispi temyiz karar harcının temyiz edenlerden alınmasına, ........2014 gününde oybirliğiyle karar verildi.
