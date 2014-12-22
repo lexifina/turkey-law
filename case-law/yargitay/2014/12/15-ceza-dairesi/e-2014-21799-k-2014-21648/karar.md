@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2014/21799 E. , 2014/21648 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+Sanık hakkında, haklarında daha önce resmi belgede sahtecilik ve nitelikli dolandırıcılık suçlarından kurulan hükümler kesinleşin sanıklar ..., , ... ile birlikte fikir ve irade birliği içinde hareket ederek üzüm hasat döneminde katılanlara giderek üzümlerini satın almak istediklerini söyledikleri, buna göre katılan ...'e 14/08/2005 tarihli, ...'e 15/08/2005 tarihli sahte düzenlenmiş çekleri vererek ürünlerini aldıkları, olayda, mahkemece 27/11/2011 tarihli kararda tüm sanıkların nitelikli dolandırıcılık ve sanık ... dışındaki sanıkların yine resmi belgede sahtecilik suçlarından mahkumiyetlerine karar verilmiş olup, Dairemizin 20/11/2013 tarih ve 2012/15816 esas, 2013/17947 sayılı kararıyla dolandırıcılık ve diğer sanıklar haklarında resmi belgede sahtecilik suçundan kurulan hükümlerin onanmasına sanık ... hakkında sahtecilik suçundan verilen beraat kararının 'baştan beri diğer sanıklarla fikir ve irade birliği içinde hareket ederek katılanlara sahte çek düzenleyip verilmesi eylemine iştirak ettiği gözetilmeden mahkumiyeti yerine yazılı şekilde beraatine karar verilmesi 'gerekçesiyle bozulmasına karar verilmiş, olup mahkemece bozmaya uyularak sanığın resmi belgede sahtecilik suçundan mahkumiyetine dair mahkemenin kabulünde bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafiinin yerinde görülmeyen temyiz itirazlarının reddiyle, sanık hakkında, resmi belgede sahtecilik suçundan kurulan mahkumiyet hükmünün ONANMASINA, 22/12/2014 tarihinde oy birliğiyle karar verildi.
