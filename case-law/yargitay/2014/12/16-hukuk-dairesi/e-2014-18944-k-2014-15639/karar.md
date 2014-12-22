@@ -1,0 +1,4 @@
+16. Hukuk Dairesi 2014/18944 E. , 2014/15639 K.
+
+"İçtihat Metni"MAHKEMESİ : ÇORLU İCRA MAHKEMESİ
+Temyiz istemi, İİK'nın 89/.... maddesi uyarınca talep edilen tazminata ilişkin olup, Yargıtay Başkanlar Kurulu'nun ....01.2014 gün ve ... sayılı kararı gereğince 2004 sayılı İcra ve İflas Yasasında öngörülen suçlara ilişkin olarak aynı Yasa'nın 364. maddesi gereğince icra mahkemelerince verilen cezalara ilişkin hükümlerin temyiz incelemelerinde Dairemiz görevli olup, İİK'nın 89/.... maddesi uyarınca tazminat istemi ile ilgili verilen kararın temyiz incelemesi görevi 2797 sayılı Yargıtay Kanunu'nun .... maddesi uyarınca Yargıtay .... Hukuk Dairesine aittir. Bu nedenle dosyanın Yargıtay Yüksek .... Hukuk Dairesi Başkanlığına gönderilmek üzere Yargıtay C. Başsavcılığına TEVDİİNE, ........2014 gününde oybirliğiyle karar verildi.
