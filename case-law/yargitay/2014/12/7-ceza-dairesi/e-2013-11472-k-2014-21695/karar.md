@@ -1,0 +1,9 @@
+7. Ceza Dairesi 2013/11472 E. , 2014/21695 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5846 sayılı yasaya muhalefet
+HÜKÜM : Hükümlülük, müsadere
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Hükümden önce 01/03/2008 gün ve 26803 sayılı Resmi Gazetede yayımlanarak aynı gün yürürlüğe giren 5739 sayılı Yasanın 5.maddesi ile yapılan değişiklikle, 5237 sayılı TCK.nun 50/6. madde ve fıkrasında yer alan "yaptırım" ibaresinin "tedbir" olarak değiştirilip, 5275 sayılı Yasanın 106. maddesinin 4.ve 9.fıkralarının yeniden düzenlenip, 10.fıkrasının da yürürlükten kaldırılması karşısında, hükümde infaz yetkisini kısıtlayacak şekilde Ödenmeyen adli para cezasının hapse çevrileceğinin belirtilmesine karar verilmesi ve hapisten çevrilen adli para cezası ile doğrudan hükmolunan adli para cezasının infaz rejimleri arasında bir fark kalmadığının gözetilmemesi,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görüldüğünden ve bu husus yeniden yargılamayı gerektirmediğinden 5320 sayılı yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 322. maddesi uyarınca, sanık hakkındaki (1) numaralı hükmün fıkrasının yedinci paragrafında bulunan “Hüküm kesinleştikten sonra Cumhuriyet Savcılığınca yapılan tebligata rağmen otuz gün içinde seçenek tedbir olan adli para cezasının gereklerinin yerine getirilmesine başlanmaması ve başlanıp devam edilmemesi halinde, kısa süreli hapis cezasının tamamen veya cismen infazına karar verileceği ve bu kararın derhal infaz edileceği hususunda sanığa ihtarat yapılmasına (yapılamadı)”İfadelerinin hükümden çıkartılmasına ve hükmün diğer yönlerinin aynen bırakılması suretiyle DÜZELTİLEREK ONANMASINA, 22.12.2014 gününde oybirliğiyle karar verildi.
