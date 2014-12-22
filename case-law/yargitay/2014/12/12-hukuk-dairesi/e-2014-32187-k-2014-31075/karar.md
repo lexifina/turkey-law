@@ -1,0 +1,12 @@
+12. Hukuk Dairesi 2014/32187 E. , 2014/31075 K.
+
+"İçtihat Metni"MAHKEMESİ : Edirne İcra Hukuk Mahkemesi
+TARİHİ : 27/03/2014
+NUMARASI : 2013/465-2014/138
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının onanmasını mutazammın 11.09.2014 tarih, 17870/20951 sayılı daire ilamının müddeti içinde tashihen tetkiki borçlu tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+İİK'nun 128/a-2. fıkrasında; "Kesinleşen kıymet takdirinin yapıldığı tarihten itibaren iki yıl geçmedikçe yeniden kıymet takdiri istenemez. Ancak, doğal afetler ve imar durumundaki çok önemli değişiklikler meydana getiren benzer hallerde yeniden kıymet takdiri istenebilir" hükmüne yer verilmiştir.
+İİK.nun 128/a maddesinin 2.fıkrası gereğince kesinleşen kıymet takdiri için iki yıl geçmedikçe yeniden kıymet takdiri istenemez. Hukuk Genel Kurulu'nun 26.2.1992 günlü ve 1992/70-130 sayılı kararı ile benimsenen, 4. Hukuk Dairesinin 01.07.1991 günlü ve 6836/6553 sayılı kararı ile "satışın kıymet takdirinin esas alındığı tarihten iki sene sonra yapılmasının başlı başına ihalenin feshi sebebi sayılacağı" kabul edilmiştir. Yine Hukuk Genel Kurulu'nun aynı kararında İİK.nun 128/a maddesinde öngörülen iki yıllık sürenin başlangıcının bilahare kesinleşmesi kaydı ile kıymet takdirinin fiilen yapıldığı tarih (keşif tarihi) olduğu açıkça vurgulanmıştır.
+Ayrıca yukarıda anılan husus kamu düzeni ile ilgili olup, ihalenin feshi isteminde taraflarca ileri sürülmese dahi mahkemece resen nazara alınması gerekmektedir.
+Somut olayda, satışa konu taşınmazın takdire esas kıymet taktiri keşifinin 20.12.2011 tarihinde yapıldığı anlaşılmıştır. Bu açıklamaya göre kıymet taktirinin yapılığı 20.12.2011 tarihi ile satışın yapıldığı 23.12.2013 tarihi arasındaki iki yıllık süre geçmiş olduğundan ve mahkemece kamu düzeni ile ilgili bu hususun res’en dikkate alınarak şikayetin kabulü ile ihalenin feshine karar verilmesi gerekirken yazılı şekilde şikayetin reddi yönünde hüküm tesisi isabetsizdir.
+SONUÇ :Borçlunun karar düzeltme isteminin yukarıda yazılan nedenlerle kabulü ile Dairemizin 11.09.2014 tarih ve 2014/17870 E.-20951 K. sayılı onama kararının kaldırılmasına, mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK'nun 428. maddeleri uyarınca (BOZULMASINA), 22.12.2014 gününde oybirliğiyle karar verildi.
