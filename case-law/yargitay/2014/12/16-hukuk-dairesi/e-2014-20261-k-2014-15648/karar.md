@@ -1,0 +1,8 @@
+16. Hukuk Dairesi 2014/20261 E. , 2014/15648 K.
+
+"İçtihat Metni"MAHKEMESİ : İZMİR 3. İCRA MAHKEMESİ
+TARİHİ : 03/12/2013
+NUMARASI : 2012/1261-2013/1066
+
+Ticareti terk hükümlerine muhalefet etmek suçundan sanık H.. D..'in beraatine karar verilmiş, hüküm yasal süresi içerisinde müşteki vekili tarafından temyiz edildiğinden, Yargıtay C.Başsavcılığının bozma istemli tebliğnamesiyle dosya Daireye gönderilmiş olmakla, inceleme raporu ve dosyadaki belgeler okunarak GEREĞİ GÖRÜŞÜLDÜ:
+Dosya içindeki şikayetin dayanağı olan İzmir 21. İcra Müdürlüğünün 2007/29759 sayılı takip dosyası içerisindeki 7 Temmuz 2004 tarihli hisse devir senedine göre aynı zamanda şirket ortağı olduğu anlaşılan şirket yetkilisinin şirketi temsil yetkisinin süresi tamamlanması halinde yerine yeni atama yapılıncaya kadar şirketin zorunlu işlerini yapmak zorundadır. Nitekim ticaretin terk edilmesi halinde İcra ve İflas Kanunu'nun 44. maddesindeki yükümlülüğün de bu kapsamda olduğu değerlendirilmelidir. Sanığın 23.12.2009 tarihli celsede alınan savunmasında borçlu şirketin ticari faaliyetini devam ettirdiğini bildirdiği 5848 Sok. No:5/B Karabağlar/İzmir adresinde savunmasından kısa süre sonra 15.2.2010 tarihinde yapılan zabıta araştırmasında; adresin boş olduğunun, çevrede yapılan araştırmada tanıyan ve bilenin olmadığının tespit edilmesi karşısında, sanığın yetkilisi olduğu borçlu şirketin ticareti terk ettiğinin kabulünün gerekmesi nedeniyle mahkumiyeti yerine beraatine karar verilmesi isabetsiz olup, temyiz itirazları bu itibarla yerinde bulunduğundan kısmen isteme uygun olarak hükmün BOZULMASINA, 22.12.2014 gününde oybirliğiyle karar verildi.
