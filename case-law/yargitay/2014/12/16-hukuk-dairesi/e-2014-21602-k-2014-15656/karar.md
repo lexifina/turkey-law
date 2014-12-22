@@ -1,0 +1,5 @@
+16. Hukuk Dairesi 2014/21602 E. , 2014/15656 K.
+
+"İçtihat Metni"MAHKEMESİ : ... .... İCRA MAHKEMESİ
+Ticareti terk hükümlerine muhalefet etmek suçundan suçundan sanık ...'in İİK'nın 337/a maddesi gereğince ... ay hapis cezası ile cezalandırılmasına karar verilmiş, hüküm yasal süresi içerisinde sanık vekili tarafından temyiz edildiğinden, Yargıtay C.Başsavcılığının bozma istemli tebliğnamesiyle dosya Daireye gönderilmiş olmakla, inceleme raporu ve dosyadaki belgeler okunarak GEREĞİ GÖRÜŞÜLDÜ:
+Şikayete dayanak teşkil eden ... .... İcra Müdürlüğünün 2007/3300 Esas sayılı takip dosyasında ödeme emrinin borçlu ... Yapı Malz. Paz. İnş. Turz. San. ve Tic. Ltd. Şirketine tebliğine dair tebligat parçasına icra takip dosyasının aslı içerisinde rastlanmamıştır. Ödeme emrinin tebliğine ilişkin tebligat parçası araştırılarak, bulunması halinde tebligat parçasının, bulunamadığı takdirde ... araştırılarak tebliğine ilişkin tutanağın temin edilerek temyiz incelemesine esas olmak üzere Dairemize gönderilmesinin sağlanması için dosyanın Yargıtay C.Başsavcılığına TEVDİİNE, ........2014 gününde oybirliğiyle karar verildi.
