@@ -1,0 +1,12 @@
+5. Ceza Dairesi 2013/7151 E. , 2014/13014 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : İhaleye fesat karıştırma
+HÜKÜM : Beraet
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya içeriğine göre yerinde görülmeyen sair temyiz itirazlarının reddine,
+Ancak;
+Avukatlık Asgari Ücret Tarifesinin 13/5. maddesinde yer alan “Beraat eden ve kendisini vekil ile temsil ettiren sanıklar yararına ... aleyhine maktu avukatlık ücretine hükmedilir.” biçimindeki düzenleme ile Dairemizce de benimsenen Yargıtay Ceza Genel Kurulunun 16/10/1978-2/324-350 sayılı Kararında belirtilen; Avukatlık Asgari Ücret Tarifesi, vekalet ücretinin tayininde esas ilke olarak sanıkların adedi ya da sanığın birden çok suç işlemiş olmasını değil, usulünce açılan ve avukat tarafından takip edilen davaların adedini esas almakta ve taraflara yükletilecek avukatlık parasının her dava için ayrı ayrı tayinini öngördüğü, buna göre, ayrı ayrı dava açılmadıkça ücreti vekaletin ayrı ayrı tayin ve takdirinin mümkün bulunmadığı hususları nazara alındığında ..., ... ve ...'ın kendilerini tek bir ortak vekille, diğer sanıklar ... ve ...'ın ise başka bir ortak vekille temsil ettirdikleri gözetilip her bir vekil bakımından ayrı ayrı vekalet ücretine hükmedilmesi gerektiğinin düşünülmemesi,
+Kanuna aykırı, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükümlerin 5320 sayılı Kanunun 8/1. maddesi de gözetilerek CMUK'nın 321. maddesi uyarınca BOZULMASINA, ancak bu cihet yeniden yargılamayı gerektirmediğinden aynı Kanunun 322. maddesinin verdiği yetkiye dayanılarak hükümde yer alan vekalet ücretine ilişkin bölümün "Sanıklar ..., ... ve ... kendilerini tek vekille temsil ettirdiklerinden karar tarihinde yürürlükte olan Avukatlık Asgari Ücret Tarifesi gereğince 2.400 TL vekalet ücretinin
+...'den alınarak bu sanıklara verilmesine, aynı şekilde diğer sanıklar ... ve ... kendilerini tek vekille temsil ettirdiklerinden karar tarihinde yürürlükte olan Avukatlık Asgari Ücret Tarifesi gereğince 2.400 TL vekalet ücretinin ...'den alınarak bu sanıklara verilmesine" şeklinde değiştirilmesi suretiyle sair yönleri usul ve yasaya uygun olan hükümlerin DÜZELTİLEREK ONANMASINA, 22/12/2014 tarihinde oybirliğiyle karar verildi.
