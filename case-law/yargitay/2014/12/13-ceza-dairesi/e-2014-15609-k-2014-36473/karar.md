@@ -1,0 +1,13 @@
+13. Ceza Dairesi 2014/15609 E. , 2014/36473 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Sanığın mağdura ait cep telefonunu sattığı hakkında suç eşyası satın alma suçundan verilen mahkumiyet hükmünün açıklanması geri bırakılan diğer sanık ...'den aldığı parayı kazanç müsaderesine konu edilmek üzere soruşturma makamlarına teslim etmediği de gözetilerek, koşulları bulunmadığı hâlde sanık hakkında hırsızlık suçundan kurulan hükümde etkin pişmanlık hükümlerinin uygulanmasına karar verilmesi suretiyle eksik ceza tayini karşı temyiz bulunmadığından bozma nedeni yapılmamıştır.
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hâkimin takdirine göre; suçun sanık tarafından işlendiğini kabulde ve nitelendirmede usul ve yasaya aykırılık bulunmadığı anlaşılmış, diğer temyiz itirazları da yerinde görülmemiştir.
+Ancak;
+1-5275 sayılı Ceza ve Güvenlik Tedbirlerinin İnfazı Hakkında Kanunun 108. maddesi uyarınca denetim süresini belirleme ve gerektiğinde uzatma görevi, hükmü veren mahkemeye değil, hükümlünün infaz aşamasındaki davranışlarını da değerlendirerek koşullu salıverme ile ilgili kararı verecek olan mahkemeye ait olduğu düşünülmeden sanık hakkında 5237 sayılı TCK’nın 58/7 maddesi gereğince “cezanın infazından sonra denetimli serbestlik tedbirinin uygulanmasına” karar verilmesiyle yetinilmesi gerekirken, denetimli serbestlik tedbirinin süresinin de belirlenmesi,
+2-6352 sayılı Yasanın 100. maddesi ile CMK'nın 324. maddesinin dördüncü fıkrasına eklenen cümle gereğince, sanığa yüklenen yargılama giderinin 6183 sayılı Amme Alacaklarının Tahsil Usulü Hakkında Kanunun 106. maddesindeki terkin edilmesi gereken tutardan az olması sebebiyle sanığa yüklenemeyeceğinin gözetilmemesi,
+Bozmayı gerektirmiş, sanık ...'in temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün açıklanan nedenle tebliğnameye uygun olarak BOZULMASINA, bozma nedeni yeniden yargılama yapılmasını gerektirmediğinden, 5320 sayılı Yasanın 8/1. maddesi yollamasıyla 1412 sayılı CMUK'nun 322. maddesinin verdiği yetkiye dayanılarak, hüküm fıkrasından sanık hakkında TCK'nın 58. maddenin uygulanmasına ilişkin bölümde yer alan ''ayrıca 5275 sayılı Yasa'nın 108/4. maddesi de dikkate alınarak mükerrir hakkında'' ve ''1 yıl süre ile'' ibareleri ile sanığa yargılama gideri yüklenmesine ilişkin kısmın çıkarılması suretiyle, eleştiri dışında diğer yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 22.12.2014 tarihinde oybirliğiyle karar verildi.
