@@ -1,0 +1,8 @@
+3. Ceza Dairesi 2014/23709 E. , 2014/42549 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+HÜKÜM : Sanığın mahkumiyetine dair.
+
+Mahalli mahkemece bozma üzerine verilen hüküm temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü;
+Bozma ilamında "... Asliye Ceza Mahkemesi'nin 2006/204 Esas ve 2008/159 K. sayılı dosyasında beraat eden sanıkların kararının kesinleşmesi üzerine sanık hakkında dava açıldığı ve bu dosyanın getirtildiği yazılmış ise de hazırlık soruşturması evrakları, doktor raporu ve diğer delillerin bulunduğu bu dosyanın, denetime elverişli biçimde dosya içinde bulundurulmadan karar verilmesi" bozma nedenlerinden biri olarak kabul edilmiş ve mahkeme tarafından bozmaya uyulduğu belirtilerek "...Asliye Ceza Mahkemesinin 2006/204 Esas sayılı dosyası getirttirildi, dosyanın incelenmesinde suçun kasten yaralamaya azmettirme, suç tarihinin 31.10.2005 müştekisinin ... sanıklarının ... ... olduğu ve dosyanın 25.03.2008 de sanıkların beraati ile sonuçlanmış olduğu görüldü, kesinleşmiş karar örneği kesinleşme örneği ile beraber sistemden indirilip dosyaya konuldu" şeklinde ifade edilmiş ise de dosyada ... Asliye Ceza Mahkemesinin 2006/204 Esas sayılı dosyasının yer almadığı sadece kesinleşmiş karar örneği ve suç ihbarı yazısının bulunduğu anlaşılmakla mahkemece, hazırlık soruşturması evrakları, doktor raporu ve diğer delillerin bulunduğu ... Asliye Ceza Mahkemesi'nin 2006/204 Esas ve 2008/159 K. sayılı dosyasının, denetime elverişli biçimde dosya arasına konularak gönderilmesinin sağlanması için dosyanın Yargıtay Başsavcılığına TEVDİİNE, 22.12.2014 gününde oybirliğiyle karar verildi.
