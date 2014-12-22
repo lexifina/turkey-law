@@ -1,0 +1,12 @@
+4. Hukuk Dairesi 2014/14090 E. , 2014/17528 K.
+
+"İçtihat Metni"MAHKEMESİ : Erzincan 2. Asliye Hukuk Mahkemesi
+TARİHİ : 13/05/2014
+NUMARASI : 2014/10-2014/369
+
+Davacı N.. S.. vekili Avukat S. Ö. K. tarafından, davalı A.. İ.. aleyhine 07/01/2014 gününde verilen dilekçe ile manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; mahkemenin görevsizliğine dair verilen 13/05/2014 günlü kararın Yargıtay’ca incelenmesi davacı vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dava, haksız eylem nedeniyle uğranılan manevi zararın ödetilmesi istemine ilişkindir. Mahkemece, Aile Mahkemesi'nin görevli olduğundan bahisle görevsizlik kararı verilmiş; hüküm, davacı tarafından temyiz edilmiştir.
+Davacı, davalı ile gayri resmi evlendiğini ve birlikte yaşamaya başladıklarını, davalının resmi nikah yapma vaadinde bulunmasına rağmen bundan kaçındığını ve kendisini kirletip kapı dışarı bıraktığını, birlikte yaşanılan süreçte davalının hakaret ve şiddet içerikli eylemlerine maruz kaldığını belirterek, manevi tazminat isteminde bulunmuştur.
+"Aile Mahkemeleri'nin Kuruluş, Görev ve Yargılama Usullerine Dair 4787 sayılı Kanunun" 4. maddesinde; “Aile mahkemeleri, aşağıdaki dava ve işleri görürler: 1-22/11/2001 tarihli ve 4721 sayılı Türk Medeni Kanunun'un Üçüncü Kısım hariç olmak üzere İkinci Kitabı ile 03/12/2001 tarihli ve 4722 sayılı Türk Medeni Kanunun'un Yürürlüğü ve Uygulama Şekli Hakkında Kanuna göre aile hukukundan doğan dava ve işler. 2- 20/05/1982 tarihli ve 2675 sayılı Milletlerarası Özel Hukuk ve Usul Hukuku Hakkında Kanuna göre aile hukukuna ilişkin yabancı mahkeme kararlarının tanıma ve tenfizi. 3- Kanunlarla verilen diğer görevler.” şeklinde Aile Mahkemelerinin bakacağı işler açıkça ve sınırlı sayıda belirlenmiştir.
+Dava dilekçesi içeriğinden, davacının isteminin Borçlar Kanunu'nda düzenlenen haksız fiilden kaynaklandığı, aile hukukuyla bir ilgisinin bulunmadığı anlaşılmaktadır. Şu halde, davanın genel görevli Asliye Hukuk Mahkemesinde çözümlenmesi gerekir. Mahkemece, işin esasına girilerek varılacak sonuca göre bir karar verilmesi gerekirken, yanılgılı değerlendirmeyle yazılı şekilde görevsizlik kararı verilmesi usul ve yasaya uygun düşmediğinden kararın bozulması gerekmiştir.
+SONUÇ: Temyiz olunan kararın yukarıda gösterilen nedenle BOZULMASINA ve peşin alınan harcın istek halinde geri verilmesine 22/12/2014 gününde oybirliğiyle karar verildi.
