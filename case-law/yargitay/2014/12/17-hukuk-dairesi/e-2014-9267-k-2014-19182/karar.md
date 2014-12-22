@@ -1,0 +1,5 @@
+17. Hukuk Dairesi 2014/9267 E. , 2014/19182 K.
+
+"İçtihat Metni"Davacı ... ile davalılar .... ve ... A.Ş arasındaki dava hakkında ... 3.Asliye Hukuk Mahkemesinden verilen 28.02.2012 gün ve 2005/278 Esas ve 2012/112 Karar sayılı hükmün Dairenin 06.11.2013 gün ve 2012/15418 Esas ve 2013/15170 Karar sayılı ilamı ile bozulmasına karar verilmiş olup, süresi içinde davalılar .... vekili ile ... A.Ş vekili tarafından kararın düzeltilmesi istenilmekle, dosya incelendi, gereği düşünüldü:
+- K A R A R -
+Dosya içeriğine, ... ilamında belirtilen gerektirici sebeplere göre 6100 sayılı HMK.nun geçici 3. maddesinin 2. fıkrası delaletiyle 1086 sayılı HUMK.nun 440. maddesinde sayılan hallerden hiç birisine uymayan karar düzeltme isteğinin REDDİNE, aynı Yasanın 442. maddesi uyarınca 228,00 TL para cezasının davalı ....'den alınarak Hazineye gelir kaydettirilmesine, aynı Yasanın 442. maddesi uyarınca 228,00 TL para cezasının davalı ... A.Ş.'den alınarak Hazineye gelir kaydettirilmesine ve aşağıda dökümü yazılı 52,40 TL tashihi karar peşin harcın karar düzeltme isteyen davalılar ... ve... A.Ş'ne geri verilmesine 22.12.2014 tarihinde oybirliğiyle karar verildi.
