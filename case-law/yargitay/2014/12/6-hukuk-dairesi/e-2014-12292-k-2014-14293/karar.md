@@ -1,0 +1,13 @@
+6. Hukuk Dairesi 2014/12292 E. , 2014/14293 K.
+
+"İçtihat Metni"MAHKEMESİ : Gerede Sulh Hukuk Mahkemesi
+TARİHİ : 17/04/2013
+NUMARASI : 2012/1547-2013/205
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı tahliye davasına dair karar, davalı tarafından süresi içinde temyiz edilmiş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Dava, akde aykırılık sebebiyle kiralananın tahliyesi istemine ilişkindir. Mahkemece davanın kabulüne karar verilmiş, hüküm davalı vekili tarafından temyiz edilmiştir.
+Davacı vekili, dava dilekçesinde; 15/06/2008 tarihli işletme sözleşmesi ile davalı şirkete kiralanan tesisin, işletme sözleşmesine aykırı olarak kapatılarak faaliyetlerinin durdurulduğunun tespit edildiğini, kiralananın sözleşmeye uygun olarak kullanılmadığı belirterek davalının tahliyesine karar verilmesini talep etmiştir. Davalı vekili, davanın reddini savunmuştur.
+Türk Borçlar Kanununun 316.maddesi hükmü uyarınca kiracı kiralananı sözleşmeye uygun olarak özenle kullanmak ve kiralananın bulunduğu taşınmazda oturan kişiler ile komşulara gerekli saygıyı göstermekle yükümlüdür. Kiracının bu yükümlülüğe aykırı davranması durumunda sözleşmeye aykırılık nedeniyle tahliyesine karar verilebilmesi için kiraya verenin konut ve çatılı işyeri kirasında kiracıya en az otuz gün süre vererek aykırılığın giderilmesini, aksi takdirde sözleşmeyi feshedeceğini yazılı olarak bildirmesi ve tanınan bu süre içerisinde de akde aykırılığın giderilmemiş olması gerekir. Diğer kira ilişkilerinde ise, kiraya veren, kiracıya önceden bir ihtarda bulunmaksızın, yazılı bir bildirimle sözleşmeyi hemen feshedebilir. Konut ve çatılı işyeri kirasında, kiracının kiralanana kasten ağır bir zarar vermesi, kiracıya verilecek sürenin yararsız olacağının anlaşılması veya kiracının bu yükümlülüğe aykırı davranışının kiraya veren veya aynı taşınmazda oturan kişiler ile komşular bakımından çekilmez olması durumlarında kiraya veren, yazılı bir bildirimle sözleşmeyi hemen feshedebilir.
+Olayımıza gelince; Dava konusu yerin çatılı işyeri olduğu anlaşılmaktadır. Davacı tarafından davalıya süreli ihtar gönderilmemiştir. Bu durumda akde aykırılık nedeniyle tahliye davası açma şartları gerçekleşmediğinden davanın reddine karar verilmesi gerekirken yazılı gerekçe ile tahliyeye karar verilmesi doğru değildir.
+Hüküm bu nedenle bozulmalıdır.
+SONUÇ:Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulü ile 6100 sayılı HMK.ya 6217 Sayılı Kanunla eklenen geçici 3.madde hükmü gözetilerek HUMK.nın 428.maddesi uyarınca hükmün BOZULMASINA, istek halinde peşin alınan temyiz harcının temyiz edene iadesine, 22.12.2014 tarihinde oybirliğiyle karar verildi.
