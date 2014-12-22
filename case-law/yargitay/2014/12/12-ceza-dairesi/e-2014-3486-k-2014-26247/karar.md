@@ -1,0 +1,12 @@
+12. Ceza Dairesi 2014/3486 E. , 2014/26247 K.
+
+"İçtihat Metni"T.C.Tebliğname No : 12 - 2013/188978
+Mahkemesi : İstanbul Anadolu 27. Asliye Ceza Mahkemesi
+Tarihi : 26.02.2013
+Numarası : 2012/839-2013/120
+Suç : Kişisel verilerin kaydedilmesi
+
+Kişisel verilerin kaydedilmesi suçundan sanıkların beraatlerine ilişkin hüküm, katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, katılan vekilinin sair temyiz itirazlarının reddine, ancak;
+Dosya içeriği, sanıkların ikrar içeren anlatımları, el koyma tutanağı, adli bilişim büro amirliği inceleme raporu ve fotoğraflara göre; sanıkların oturdukları apartman dairesinin giriş kapısı gözetleme deliğine, dış koridoru ve katılanın karşı dairesinin giriş kapısını görecek şekilde kamera taktırarak, ses ve görüntü kaydı yaptıkları olayda; sanıklar her ne kadar güvenlik amacıyla kamera taktırdıklarını savunmuş iseler de, kameranın, daire içinden yerleştirildiği ve dışarıdan farkedilemediği, katılanın evine girip çıkanları görüntüleyebildiği ve karşı daire kapısının açılmasıyla evin içini de görüntüleyebileceği, çekilen ses ve görüntülerin evin içindeki kayıt cihazı yardımı ile kayıt altına alındığı ve aynı anda da televizyon ile seyredildiği nazara alındığında ve güvenlik kamerasının karşı dairenin giriş kapısını ve kapı açıldığında içerisini görecek şekilde değil sanıkların kendi dairesinin kapı önünü görecek şekilde konumlandırılması gerektiği gözetildiğinde, savunmalara itibar edilemeyeceği, katılanın, gün içerisinde kiminle, nasıl, ne zaman görüştüğü, ne yaptığı, evine kimlerin gelip gittiği gibi hususları tespit etmek amacıyla, sürekli takip, denetim ve gözetim almak suretiyle gerçekleştirdikleri eylemin, özel yaşam alanına girdiğinde şüphe bulunmayan faaliyet kapsamında olduğu ve TCK'nın 134/1. maddesinin 1. ve 2. cümlelerine uyan özel hayatın gizliliğini ihlal suçunu oluşturduğu gözetilmeden mahkumiyetleri yerine, suçun nitelendirilmesinde yanılgıya da düşülerek dosya kapsamıyla uyuşmayan yazılı düşüncelerle beraat kararı verilmesi,
+Kanuna aykırı olup, katılan vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu sebepten dolayı 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince isteme uygun olarak BOZULMASINA, 22.12.2014 tarihinde oybirliğiyle karar verildi.
