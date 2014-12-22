@@ -1,0 +1,8 @@
+16. Hukuk Dairesi 2014/17690 E. , 2014/15638 K.
+
+"İçtihat Metni"MAHKEMESİ : KARŞIYAKA .... İCRA MAHKEMESİ
+Alacaklısını zarara sokmak kastiyle mevcudunu eksiltmek suçundan sanık ... ve ...'nun beraatlerine, sanık ...'nun İİK'nın 331/..., TCK'nın 62/... maddeleri gereğince ... ay hapis ve 200 gün adli para cezası ile cezalandırılmasına karar verilmiş , hüküm sanık ... vekili ve müşteki vekili tarafından temyiz edildiğinden, Yargıtay C.Başsavcılığının onama-bozma istemli tebliğnamesiyle dosya Daireye gönderilmiş olmakla, inceleme raporu ve dosyadaki belgeler okunarak GEREĞİ GÖRÜŞÜLDÜ:
+Mahkemece işten el çekildikten sonra dosyanın yeniden ele alınıp ek karar ile TCK'nın 52/...-... maddeleri uygulanmış ise de, verilen ek kararın yok hükmünde olduğu kabul edilerek yapılan incelemede;
+...) Mahkemece ........2013 tarihli duruşmada müşteki vekilinin yüzüne karşı verilen karar temyiz süresi geçtikten sonra 03.03.2014 havale tarihli dilekçeyle temyiz edilmesi nedeniyle müşteki vekilinin temyiz isteminin REDDİNE,
+...) Sanık ... hakkında kurulan hüküm yönünden yapılan temyiz incelemesinde;
+Dosya içeriğine, toplanan delillere, kararda yazılı gerektirici nedenlere, yapılan yargılama ve uygulamada isabetsizlik bulunmadığına göre yerinde görülmeyen sair temyiz itirazlarının reddine ancak; sanık hakkında hapis cezası takdiren asgari hadden tayin olunduğu halde adli para cezasına esas alınan tam gün sayısının alt sınırdan uzaklaşılarak ceza tayinininde çelişkiye düşülmesi isabetsiz olup, temyiz itirazları bu itibarla yerinde bulunduğundan kabulü ile hükmün istem gibi BOZULMASINA, ........2014 gününde oybirliğiyle karar verildi.
