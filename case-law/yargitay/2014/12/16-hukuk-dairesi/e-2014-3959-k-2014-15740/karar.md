@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2014/3959 E. , 2014/15740 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ : TAPU İPTALİ VE TESCİL
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sonucu ... Köyü çalışma alanında bulunan 106 ada 396 parsel sayılı 281.505.02 metrekare yüzölçümündeki taşınmaz ham toprak niteliği nedeniyle Hazine adına tespit ve tescil edilmiştir. Davacı ..., satın alma ve kazandırıcı zamanaşımı zilyetliğine dayanarak tapu iptal ve tescil istemiyle dava açmıştır. Mahkemece yapılan yargılama sonunda davanın kısmen kabulü ile çekişmeli 106 ada 396 parsel sayılı taşınmazın fen bilirkişi raporunda (A) ve (B) harfleri ile gösterilen bölümlerinin tapusunun iptali ile davacı ... mirasçıları adlarına ... Sulh Hukuk Mahkemesinin ........2012 tarih, 2012/92-2012/80 sayılı veraset ilamındaki payları oranında tesciline karar verilmiş; hüküm, davalı Hazine temsilcisi tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, ........2014 gününde oybirliği ile karar verildi.
