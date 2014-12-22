@@ -1,0 +1,10 @@
+15. Ceza Dairesi 2013/6381 E. , 2014/21728 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hizmet nedeniyle güveni kötüye kullanma
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+Güveni kötüye kullanma suçunun oluşabilmesi için; failin bir malın zilyedi olması, malın iade edilmek veya belirli bir şekilde kullanmak üzere faile rızayla tevdi ve teslim edilmesi, failin kendisine verilen malı, veriliş gayesinin dışında, zilyedi olduğu malda malikmiş gibi satması, rehnetmesi tüketmesi,değiştirmesi veya bozması ve benzeri şekillerde tasarrufta bulunması ya da devir olgusunu inkar etmesi şeklinde, kendisine veya başkasına yarar sağlaması gerekmektedir.
+Sanıkla katılan şirket arasında, 21/03/2008 tarihinde Finansal Kiralama Sözleşmesi akdedildiği, bu sözleşme gereği, katılan şirketin, kiracı sanığa sözleşmede belirtilen malları teslim ettiği, daha sonra sanığın, sözleşme gereği ödenmesi gereken kira borçları vadesinde ve eksiksiz olarak ödenmeyince kendisine ve kefillerine 30/04/2009 tarihli ihtarname gönderildiği, ihtarnamenin 05/05/2009 tarihinde tebliğ edildiği, buna göre, birikmiş tüm borçların temerrüt faiziyle birlikte ödenmesi, aksi takdirde 3226 Sayılı Finansal Kiralama Kanunu'nun 25. ve sözleşmenin ilgili maddeleri gereğince finansal kiralamaya konu malların ihtarnamenin tebliğinden müteakip 60 günlük yasal sürenin sonundan itibaren 3 gün içerisinde katılan şirkete teslim etmesi istendiği, ancak sanığın sürenin sonunda ihtarnameye konu borçlarını ödemediği gibi finansal kiralamaya konu malları da iade etmeyerek hizmet nedeniyle güveni kötüye kullanma suçunu işlediğinin iddia edildiği olayda, sanık ve katılan beyanları, sözleşme, ihtarname ile tüm dosya kapsamına göre, suçun sanık tarafından işlendiği sabit olmakla bu gerekçelere dayanan mahkemenin kabulünde bir isabetsizlik bulunmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın temyiz itirazlarının reddiyle hükmün ONANMASINA, 22/12/2014 tarihinde oybirliğiyle karar verildi.
