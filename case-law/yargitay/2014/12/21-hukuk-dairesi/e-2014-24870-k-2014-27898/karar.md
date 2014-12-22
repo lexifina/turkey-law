@@ -1,0 +1,24 @@
+21. Hukuk Dairesi 2014/24870 E. , 2014/27898 K.
+
+"İçtihat Metni"MAHKEMESİ :İş Mahkemesi
+
+Davacı, yurtdışında Türk vatandaşı olarak geçen sürelerin 3201 sayılı Yasa kapsamında borçlanabileceğinin tespitine karar verilmesini istemiştir.
+Mahkeme, ilamında belirtildiği şekilde, isteğin kabulüne karar vermiştir.
+Hükmün, davalı vekili tarafından temyiz edilmesi üzerine temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tesbit edildi.
+
+K A R A R
+
+1-Dosyadaki yazılara, toplanan delillere, hükmün dayandığı gerektirici nedenlere göre davalı Kurumun aşağıdaki bendin kapsamı dışındaki diğer temyiz itirazlarının reddine,
+2-Dava, davacının Türk vatandaşlığında geçen borçlanmaya esas sürelerinden dilediği kadarını borçlanmaya hakkı olduğunun tespiti istemine ilişkindir.
+Mahkemece, davanın kabulüne ve 1.500,00 TL avukatlık ücretinin davalı Kurumdan alınarak davacıya ödenmesine karar verilmiştir.
+Avukatlık Asgari Ücret Tarifesinin 6.maddesine göre "Anlaşmazlık, davanın konusuz kalması, feragat, kabul ve sulh nedenleriyle; delillerin toplanmasına ilişkin ara kararı gereğinin yerine getirilmesinden önce giderilirse, Tarife hükümleriyle belirlenen ücretlerin yarısına, karar gereğinin yerine getirilmesinden sonra giderilirse tamamına hükmolunur."
+Tarifenin 6.maddesinde ifadesini bulan "delillerin toplanmasına ilişkin ara kararı gereğinin yerine getirilmesi" kavramının 01.11.2011 tarihinde yürürlüğe giren 6100 sayılı HMK'nın basit yargılama usulünü düzenleyen 316-322.maddeleri çerçevesinde nasıl anlaşılması gerektiğinin açıklanması gerekmektedir.
+HMK'nın 318.maddesine göre "Taraflar dilekçeleri ile birlikte, tüm delillerini açıkça ve hangi vakıanın delili olduğunu da belirterek bildirmek; ellerinde bulunan delillerini dilekçelerine eklemek ve başka yerlerden getirilecek belge ve dosyalar için de bunların bulunabilmesini sağlayan bilgilere dilekçelerinde yer vermek zorundadır."
+HMK'nın "Ön İnceleme ve Tahkikat" başlıklı 320.maddesine göre mahkeme, mümkün olan hâllerde tarafları duruşmaya davet etmeden dosya üzerinden karar verebilir ise de daha önce karar verilemeyen hâllerde mahkeme, ilk duruşmada dava şartları ve ilk itirazlarla hak düşürücü süre ve zamanaşımı hakkında tarafları dinler; daha sonra tarafların iddia ve savunmaları çerçevesinde, anlaştıkları ve anlaşamadıkları hususları tek tek tespit eder. Uyuşmazlık konularının tespitinden sonra hâkim, tarafları sulhe teşvik eder.
+Tarafların sulh olup olmadıkları, sulh olmadıkları takdirde anlaşamadıkları hususların nelerden ibaret olduğu tutanağa yazılır; tutanağın altı hazır bulunan taraflarca imzalanır. Tahkikat bu tutanak esas alınmak suretiyle yürütülür.
+Tahkikat, iki tarafın esas dava hakkında göstereceği bütün iddia ve savunmaların birlikte incelendiği, tarafların gösterdikleri delillerin ileride hükme esas alınmak üzere ispat hukuku kurallarına göre değerlendirildiği aşamadır. Ön inceleme aşamasında veya öncesinde HMK'nın 318.maddesine uygun bir biçimde taraflarca deliller sunulmuş olsa dahi tahkikat aşamasına geçilmediği müddetçe delillerin ispat hukuku kuralları çerçevesinde değerlendirilmesine de geçilmez. Bu nedenledir ki tahkikat aşamasına geçilmeyen hallerde delillerin sunulmuş olması Tarifenin 6.maddesinde ifadesine göre delillerin toplanmasına ilişkin ara kararı gereğinin yerine getirilmesi olarak nitelendirilemez. Tahkikat aşamasına geçilmesi halinde ise delillerin Yasa'nın 318.maddesine uygun bir biçimde ön inceleme aşamasında veya öncesinde yada tahkikat aşamasında sunulması halinde Tarife ile belirlenen ücretin tamamına hükmedilmesi gerekir.
+Yukarıda yer alan hukuki açıklamalar ışığında, mahkemece ön inceleme aşamasında karar verilmesi halinde Tarife ile belirlenen avukatlık ücretinin yarısına, tahkikat aşamasında karar verilmiş ise delillerin tahkikat aşamasında veya daha önce sunulmuş olması koşuluyla Tarife ile belirlenen avukatlık ücretinin tamamına, tahkikat aşamasında karar verilmiş ve deliller de sunulmamış ise yine Tarife ile belirlenen avukatlık ücretinin yarısına hükmedilmesi gerekir.
+Somut olayda, hükmün ön inceleme aşamasında verilmesi nedeniyle Tarife ile belirlenen avukatlık ücretinin yarısına hükmedilmesi gerekirken yazılı biçimde avukatlık ücretinin tamamına hükmedilmesi usul ve yasaya aykırı olup bozma nedenidir.
+Ne var ki, bu yanlışlığın giderilmesi yeniden yargılama yapılmasını gerektirmediğinden HUMK'un 438/7.maddesi uyarınca hüküm bozulmamalı düzeltilerek onanmalıdır.
+SONUÇ: Yukarıda açıklanan nedenlerle hüküm fıkrasının (6.) bendinin tümüyle silinerek yerine,
+"6-Karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi gereğince 750,00 TL avukatlık ücretinin davalı Kurumdan alınarak davacıya ödenmesine," rakam ve sözcüklerinin yazılmasına ve hükmün bu düzeltilmiş şekli ile ONANMASINA, 22/12/2014 gününde oybirliğiyle ile karar verildi.
