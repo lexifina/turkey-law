@@ -1,0 +1,6 @@
+16. Hukuk Dairesi 2014/11942 E. , 2014/15783 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Davacı ..., ... Köyü çalışma alanında bulunan ve kadastro sırasında yol olarak tespit harici bırakılan taşınmaz hakkında irsen intikal ve kazandırıcı zamanaşımı zilyetliğine dayanarak miras bırakanı ... ... mirasçıları adına tescil istemiyle dava açmıştır. Mahkemece yapılan yargılama sonunda davanın kabulüne, fen bilirkişileri ... ... ve ... ... ....05.2009 tarihli raporunda (A) harfi ile belirtilen 432,212 metrekarelik çekişmeli taşınmazın, 139 adaya son parsel numarası verilmek sureti ile muris İsmail Kalaycı'nın mirasçıları adına veraseten iştirak hükümlerine göre tarla vasfı ile tesciline karar verilmiş; hüküm, davalı Hazine vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, ........2014 gününde oybirliğiyle karar verildi.
