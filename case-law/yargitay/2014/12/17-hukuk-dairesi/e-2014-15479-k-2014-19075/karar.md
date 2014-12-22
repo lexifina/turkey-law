@@ -1,0 +1,11 @@
+17. Hukuk Dairesi 2014/15479 E. , 2014/19075 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tasarrufun iptali davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın kabulüne dair verilen hükmün süresi içinde davalılar vekili tarafından temyiz edilmesi üzerine dosya incelendi gereği düşünüldü:
+-K A R A R-
+
+Hükmüne uyulan bozma ilamında borçlunun aciz halinin belirlenmesi için gereken araştırmaların yapılarak sonucuna göre bir karar verilmesi gereğine değinilmiştir.
+Mahkemece bozmaya uyularak yapılan yargılama sonunda taşınmazın satış bedeli ile gerçek değerleri arasında fahiş fark bulunduğu gerekçesi ve satışların kardeşler arasında yapıldığı gerekçesi ile davanın kabulüne karar verilmiş hüküm davalılar vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, bozmaya uygun karar verilmiş olmasına kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına, borçlunun aciz halinin dosya kapsamı ile sabit olmasına, yapılan tasarruflarda edimler arasında aşırı fark bulunmasına, İİK'nin 278/2 maddesinde edimler arasındaki aşırı farkın bağışlama hükmünde sayılıp yapılan tasarrufun iptale tabi olduğunun öngörülmesine, 3. kişi tarafından taşınmazın tasarruf tarihindeki bilirkişilerce belirlenen gerçek değerinin ödendiğinin yasal ve inandırıcı delillerle kanıtlanamamasına, edimler arasında fahiş farkın bulunduğu hallerde 3. kişinin iyi niyet iddiasının dinlenemeyeceğine, davalı ...’in borçlu ...’nın kardeşi olmasına İİK'nin 278/III-1 maddesinde bu derece akrabalar arasında yapılan tasarrufların bağışlama hükmünde sayıldığının ve iptale tabi olduğunun öngörülmesine buna ilaveten davalı ...’in, ağabeyi olan borçlu ...’nın alacaklılarından mal kaçırmak ya da alacaklılarını ızrar kastı ile hareket ettiğini bilebilecek kişilerden olması nedeniyle de tasarrufun iptali gerekeceğine (İİK. 280/I-II) ve kararda yazılı diğer gerekçelere göre davalılar vekilinin temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA,aşağıda dökümü yazılı 1.484,99 TL kalan onama harcının temyiz eden davalılardan alınmasına 22/12/2014 tarihinde karar düzeltme yolu açık olmak üzere oybirliğiyle karar verildi.
