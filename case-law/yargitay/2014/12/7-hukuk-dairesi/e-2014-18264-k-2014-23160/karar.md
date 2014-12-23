@@ -1,0 +1,7 @@
+(Kapatılan) 7. Hukuk Dairesi 2014/18264 E. , 2014/23160 K.
+
+"İçtihat Metni"
+Mahkemesi :İş Mahkemesi
+
+Taraflar arasındaki dava sonucunda verilen hükmün, Yargıtayca duruşmalı olarak incelenmesi süresi içinde davalılar Trend Konfeksiyon San. ve Tic.Ltd.Şti., ...Konfeksiyon ...Yapı Malz.San. ve Tic.Ltd.Şti. vekili tarafından istenilmekle, duruşma için tebliğ edilen 23.12.2014 günü belirlenen saatte temyiz eden davalılar......Konfeksiyon ....ve Tic.Ltd.Şti. vekili Av. ... ile karşı taraftan davacı ... vekili Av.... geldiler. Gelenlerin huzuru ile duruşmaya başlandı. Duruşmada hazır bulunan tarafların sözlü açıklamaları dinlendi. Duruşmanın bittiği bildirildi. Dosyadaki belgeler incelendi. Gereği görüşüldü:
+Dosyadaki yazılara, kararın bozmaya uygun olmasına, delillerin takdirinde bir isabetsizlik bulunmamasına göre davalılar Trend Konfeksiyon San. ve Tic.Ltd.Şti., ...Konfeksiyo.... vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddiyle usul ve kanuna uygun olan hükmün ONANMASINA, Yargıtay duruşmasında kendisini vekille temsil ettiren davacı yararına takdir olunan 1.100,00 TL avukatlık ücretinin davalılar Trend Konfeksiyon San. ve Tic.Ltd.Şti., ...Konfeksiyon Gıda Mad.Tic.Ltd.Şti. ve RBK Tekstil Yapı Malz.San. ve Tic.Ltd.Şti.'den müştereken ve müteselsilen alınarak davacıya verilmesine, aşağıda yazılı temyiz harcının temyiz eden davalılar ....e Tic.Ltd.Şti., ...Konfeksiyon G.....ne yükletilmesine, 23.12.2014 gününde oybirliğiyle karar verildi.
