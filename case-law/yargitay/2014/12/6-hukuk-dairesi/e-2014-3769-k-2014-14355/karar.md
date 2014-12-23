@@ -1,0 +1,12 @@
+6. Hukuk Dairesi 2014/3769 E. , 2014/14355 K.
+
+"İçtihat Metni"MAHKEMESİ : İstanbul Anadolu 9. Asliye Hukuk Mahkemesi
+TARİHİ : 28/11/2013
+NUMARASI : 2013/249-2013/486
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı tazminat davasına dair karar, davalılar tarafından süresi içinde temyiz edilmiş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Dava kiralanan taşınmazdaki mutfak dolabının davacıların üzerine düşmesi nedeniyle maddi ve manevi tazminat istemine ilişkindir. Mahkemece uyuşmazlığın kira sözleşmesinden kaynaklandığından bahisle görevsizlik kararı verilmiştir.
+Davacılar vekili dava dilekçesinde; davacılardan K.. D..’nun davaya konu taşınmazda 25.11.2011 tarihli sözleşme ile kiracı olduğunu, davacılar G.. ve M.. M..’nın ise K..’in çocukları olduğunu, 23.04.2013 günü mutfakta yemek yedikleri sırada mutfak dolabının ocakta kaynamakta olan çaydanlığın üzerine düşerek davacıların yaralanmasına neden olduğunu, binanın bakım eksikliklerinden doğan zarardan davalı kiralayan ve diğer davalı bina sahibinin sorumlu olduklarını belirterek şimdilik 1.060 TL maddi, 35.000 TL manevi tazminatın davalılardan tahsilini istemiştir. Mahkemece ihtilafın kira ilişkisinden kaynaklandığı ve görevli mahkemenin sulh hukuk mahkemesi olduğu gerekçesi ile görevsizlik kararı verilmiştir.
+6100 sayılı HMK’nun 2.maddesi hükmüne göre dava konusunun değer ve miktarına bakılmaksızın malvarlığı haklarına ilişkin davalarla, şahıs varlığına ilişkin davalarda görevli mahkeme, aksine bir düzenleme bulunmadıkça asliye hukuk mahkemesidir. Somut olayda uyuşmazlık tümü ile davacıların uğradıkları cismani zararın tazminine yöneliktir. Öte yandan davacı ile sözleşme ilişkisi bulunmayan davalı E.. Ç.. hakkında bina malikinin sorumluluğuna dayanılarak dava açılmıştır. Uyuşmazlığın açıklanan bu niteliğine göre davanın çözüm yeri asliye hukuk mahkemesi olup mahkemece uyuşmazlığın esasının incelenerek sonucu dairesinde bir karar verilmesi gerekirken hatalı değerlendirme ile yazılı şekilde görevsizlik kararı verilmesi usul ve yasaya aykırıdır.
+Hüküm bu nedenle bozulmalıdır.
+SONUÇ:Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulü ile 6100 sayılı HMK.ya 6217 Sayılı Kanunla eklenen geçici 3.madde hükmü gözetilerek HUMK.nın 428.maddesi uyarınca hükmün BOZULMASINA, istek halinde peşin alınan temyiz harcının temyiz edenlere iadesine, 23.12.2014 tarihinde oybirliğiyle karar verildi.
