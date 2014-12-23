@@ -1,0 +1,10 @@
+15. Ceza Dairesi 2014/22509 E. , 2014/21951 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Kamu kurum ve kuruluşlarındaki eşya hakkında hırsızlık, kamu malına zarar verme
+HÜKÜM : Beraat,mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+Mala zarar verme suçu başkasının mülkiyetinde bulunan taşınır veya taşınmaz malın kısmen veya tamamen yıkılması, tahrip edilmesi, yok edilmesi, bozulması kullanılamaz hâle getirilmesi veya kirletilmesiyle oluşur. Bu bakımdan söz konusu suç, seçimlik hareketli bir suçtur. Yıkma yalnızca taşınmazlar için söz konusudur. Taşınmazın önceki kullanış biçimine uygun olarak bir daha kullanılamaz duruma getirilmesini ifade eder. Yok etme suça konu şeyin maddî varlığını ortadan kaldırmaktır. Bozma suça konu şeyin amacına uygun olarak kullanılması olanağını ortadan kaldırmaktır. Kirletme başkasının binasının duvarına yazı yazmak, resim yapmak, afiş ve ilân yapıştırmak şeklinde gerçekleştirilmektedir.
+Sanıklar ... ve ...'un, fikir ve eylem birliği içinde hareket ederek katılan ... A.Ş'ye ait olup ... köyünden ... köyüne giden köy yolu üzerinde bulunan telefon direklerinden 2 tanesini bulundukları yerden kesip devirerek, diğer direkleri ise devirmeden üzerlerinde bulunan 1.200 metre uzunluğundaki bakır telleri keserek çaldıkları iddaisıyla yapılan yargılama sonucunda; sanık ...'in suçlamayı kabul etmediği, ev ve eklentilerinde yapılan aramada herhangi bir delil elde edilemediği, ele geçirilen telefon teli kalıntılarının sanık ...’a ait ahırda ele geçirildiği anlaşılmakla; sanık ... hakkında verilen beraat kararı ile sanık ... hakkında kamu kurum ve kuruluşlarındaki eşya hakkında hırsızlık ve kamu malına zarar verme suçlarından kurulan mahkumiyet hükümlerinde bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, katılan vekili ve sanık ... müdafiinin yerinde görülmeyen temyiz itirazlarının reddiyle, hükümlerin ONANMASINA, 23/12/2014 tarihinde oy birliğiyle karar verildi.
