@@ -1,0 +1,8 @@
+9. Hukuk Dairesi 2014/32766 E. , 2014/39592 K.
+
+"İçtihat Metni"MAHKEMESİ :İŞ MAHKEMESİ
+
+DAVA Davacı karşı davalının munzam zarar tazminatı, ücret, ücret farkı, kıdem tazminatının ödetilmesini, davalı karşı davacı haksız kazançtan doğan alacaklarının ödetilmesi davasının bozmaya uyularak yapılan yargılaması sonunda; ilamda yazılı nedenlerle asıl davanın kısmen gerçekleşen miktarın faiziyle birlikte davalıdan alınarak davacıya verilmesine, karşı davanın reddine ilişkin hükmün süresi içinde temyizen incelenmesi taraflar avukatlarınca istenilmesi ve davacı karşı davalı avukatınca duruşma talep edilmesi üzerine dosya incelenerek işin duruşmaya tabi olduğu anlaşılmış ve duruşma için 23.12.2014 Salı günü tayin edilerek taraflara çağrı kağıdı gönderilmişti. Duruşma günü davalı karşı davacı adına Avukat ... ile karşı taraf adına Avukat ... geldiler. Duruşmaya başlanarak hazır bulunan avukatların sözlü açıklamaları dinlendikten sonra duruşmaya son verilerek Tetkik Hakimi ... tarafından düzenlenen rapor sunuldu, dosya incelendi, gereği konuşulup düşünüldü:
+Y A R G I T A Y K A R A R I
+Dava tarihinin 15.02.2010 yerine karar başlığında 15.07.2014 olarak yazılması mahallinde düzeltilebilecek maddi hata niteliğinde olduğundan bozma sebebi yapılmamıştır.
+Dosyadaki yazılara, mahkemece uyulan bozma kararı gereğince hüküm verilmiş olmasına göre, iki tarafın yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun olan hükmün ONANMASINA, davacıdan fazla alınan 1.811.05 TL'nin ilgiliye iadesine davalı, karşı davacı yararına takdir edilen 1.100.00 TL duruşma avukatlık parasının karşı tarafa yükletilmesine, aşağıda yazılı temyiz giderinin temyiz edenlerden davalı karşı davacıya yükletilmesine, 23.12.2014 gününde oybirliği ile karar verildi.
