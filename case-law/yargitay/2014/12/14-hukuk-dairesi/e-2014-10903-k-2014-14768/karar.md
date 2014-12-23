@@ -1,0 +1,6 @@
+14. Hukuk Dairesi 2014/10903 E. , 2014/14768 K.
+
+"İçtihat Metni"
+Davacı vekili tarafından, davalı aleyhine 22.05.2007 gününde verilen dilekçe ile kişisel hakka dayalı tapu iptali ve tescil ikinci kademede ıslah ile tazminat istenmesi üzerine yapılan muhakeme sonunda; davanın reddine dair verilen 08.11.2013 günlü hükmün Yargıtayca, duruşmalı olarak incelenmesi davacı ... vekili tarafından istenilmekle, tayin olunan 16.12.2014 günü için yapılan tebligat üzerine temyiz eden davacı vekili Av. ... ile karşı taraf davalı üniversite vekili geldi. Başka gelen olmadı. Açık duruşmaya başlandı. Süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra gelen tarafların sözlü beyanları dinlendi duruşmanın bittiği bildirildi. İş karara bırakıldı. Bilahare dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+K A R A R
+Mahkemece, Dairemizin bozma ilamı doğrultusunda araştırma ve inceleme yapılarak verilmiş olan karar usul ve yasaya uygun bulunduğundan yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA, 1.100 TL Yargıtay duruşma vekalet ücretinin davacıdan alınarak davalı ... Rektörlüğüne verilmesine, davacı tüketici harçtan muaf olduğundan harç alınmasına yer olmadığına, işbu kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere, 23.12.2014 tarihinde oybirliği ile karar verildi.
