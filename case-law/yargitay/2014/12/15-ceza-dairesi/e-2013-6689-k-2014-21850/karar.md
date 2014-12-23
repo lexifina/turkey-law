@@ -1,0 +1,10 @@
+15. Ceza Dairesi 2013/6689 E. , 2014/21850 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Nitelikli dolandırıcılık
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+Dolandırıcılık suçunun oluşabilmesi için; failin bir kimseyi, kandırabilecek nitelikte hileli davranışlarla hataya düşürüp, onun veya başkasının zararına, kendisine veya başkasına yarar sağlaması gerekmektedir. Hile nitelikli bir yalandır. Fail tarafından yapılan hileli davranış belli oranda ağır, yoğun ve ustaca olmalı, sergileniş açısından mağdurun inceleme olanağını ortadan kaldıracak nitelikte bir takım hareketler olmalıdır. Kullanılan hileli davranışlarla mağdur yanılgıya düşürülmeli ve bu yanıltma sonucu yalanlara inanan mağdur tarafından sanık veya bir başkasına haksız çıkar sağlanmalıdır. Hilenin kandırıcı nitelikte olup olmadığı olaysal olarak değerlendirilmeli, olayın özelliği, fiille olan ilişkisi, mağdurun durumu, kullanılmışsa gizlenen veya değiştirilen belgenin nitelikleri ayrı ayrı nazara alınmalıdır.
+Somut olayda; sanığın 2009 yılı Haziran ayı içerisinde şikayetçiler ile farklı zamanlarda ve yerlerde arasında geçen konuşmalar sırasında kendisinin belediyede çalıştığını, belediyedeki müdürler ile arasının iyi olduğunu söyleyerek katılan ...'ın özürlü oğlunun özürlüler okuluna kaydında ve yatalak babasının tedavisinde yardımcı olmak bahanesiyle 46 TL parasını, şikayetçi ...'un yatalak annesinin tedavisinde yardımcı olmak bahanesiyle 23 TL parasını, şikayetçi ...'nun hasta ve yatalak anne ve babasının tedavisinde yardımcı olmak bahanesiyle 23 TL parasını aldığı, ancak belediye nezdinde herhangi bir başvuruda dahi bulunmadığı, böylece sanığın her üç şahsı dolandırdığı, oluş ve dosya kapsamından anlaşılmakla, mahkemenin sübut ve uygulamasında bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafinin temyiz itirazlarının reddiyle hükmün ONANMASINA, 23/12/2014 tarihinde oybirliği ile karar verildi.
