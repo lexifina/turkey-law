@@ -1,0 +1,7 @@
+(Kapatılan) 7. Hukuk Dairesi 2014/17399 E. , 2014/23151 K.
+
+"İçtihat Metni"
+Mahkemesi :İş Mahkemesi
+
+Taraflar arasındaki dava sonucunda verilen hükmün süresi içinde taraflarca temyiz edilip incelemenin Yargıtayca duruşmalı olarak yapılması davacı ... vekili Av.Bircan Avcı Yılmazer tarafından istenilmekle, duruşma için tebliğ edilen 23.12.2014 günü belirlenen saatte temyiz eden davacı ... vekili Av.Bircan Avcı Yılmazer ve davalı ... Belediyesi Başkanlığı vekili Av.... geldiler. Gelenlerin huzuru ile duruşmaya başlandı. Duruşmada hazır bulunan tarafların sözlü açıklamaları dinlendi. Duruşmanın bittiği bildirildi. Dosyadaki belgeler incelendi. Gereği görüşüldü:
+Dosyadaki yazılara, hükmün Dairemizce de benimsenmiş bulunan yasal ve hukuksal gerekçeleriyle dayandığı maddi delillere ve özellikle bu delillerin takdirinde bir isabetsizlik görülmemesine göre taraf vekillerinin yerinde bulunmayan tüm temyiz itirazlarının reddiyle usul ve kanuna uygun olan hükmün ONANMASINA, Yargıtay duruşmasında kendisini vekille temsil ettiren davalı yararına takdir olunan 1.100,00 TL avukatlık ücretinin davacıdan alınarak davalıya verilmesine, davacı yararına takdir olunan 1.100,00 TL avukatlık ücretinin davalıdan alınarak davacıya verilmesine, davacıdan temyiz harcı peşin alındığından yeniden alınmasına yer olmadığına, aşağıda yazılı temyiz harcının davalıya yükletilmesine, 23.12.2014 gününde oybirliğiyle karar verildi.
