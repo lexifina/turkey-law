@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2014/11273 E. , 2014/13161 K.
+
+"İçtihat Metni"
+Dolandırıcılık, resmi belgede sahtecilik ve ticari sır, bankacılık sırrı veya müşteri sırrı niteliğindeki bilgi ve belgeleri açıklamak suçlarından sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; ... Ağır Ceza Mahkemesiyle ... Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay Cumhuriyet Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine, HSYK'nın 24/03/2005 tarih ve 188 sayılı Kararı ve ... Ağır Ceza Mahkemesinin kararındaki gerekçeye göre, yerinde görülmeyen ... Ağır Ceza Mahkemesinin 18/12/2013 gün ve 2012/132 E. 2013/334 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 23/12/2014 tarihinde oybirliğiyle karar verildi.
