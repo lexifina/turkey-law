@@ -1,0 +1,24 @@
+3. Hukuk Dairesi 2014/20279 E. , 2014/17042 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen alacak davasının yapılan muhakemesi sonunda mahalli mahkemece verilen hüküm taraflarca temyiz edilmiştir.
+
+Y A R G I T A Y K A R A R I
+
+Temyiz isteminin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+Davacı vekili dilekçesinde; 24.12.2003 tarihinde .... çıkan yangın neticesinde müvekkiline ait işyerindeki tüm eşyaların yok olduğunu; işyerinin yanarak hasar gördüğünü belirterek, şimdilik 9.000TL'nin olay tarihinden itibaren işleyecek reeskont faiziyle birlikte davalıdan tahsilini talep etmiştir.
+Davalı vekili cevabında, davanın reddini dilemiştir.
+Mahkemece, davanın kabulü ile, 9.000 TL tazminatın olay tarihinden itibaren yasal faizi ile birlikte davalıdan tahsiline karar verilmiş,hüküm taraf vekilleri tarafından temyiz edilmiştir.
+Davalı tarafın temyizi yönünden;
+Dosya kapsamından, davalı İl Özel İdarenin mülkiyeti de olan .... binasında davacının davalıdan kiraladığı işyerinde, çarşıda kiracı bulunan diğer davalı İbrahim Karateke'nin dükkanında çalışan işçisi davalı ....'ın elektriklerin kesilmesi nedeniyle çalıştırdığı küçük Jeneratörden sızan benzinin alev alması sonucu yangının meydana geldiği, işhanında kiracı bulunan diğer esnafın dükkan önüne yanıcı(plastik) madde koymaları sonucu yangının hızla büyüyerek bütün binanın yanmasına sebebiyet verdikleri anlaşılmaktadır.
+Davacının ve diğer dükkan sahiplerinin müşteki olduğu ... 10.Ağır Ceza Mahkemesinin 2009/152 E.sayılı dosyasında alınan bilirkişi raporunda davalı İl Özel İdarenin %20, BEDAŞ'ın %20, Belediyenin %20, yangının çıkaran ....ve....nin %10'ar dava dışı esnafın %20 kusurlu oldukları açıklanmış olmasına rağmen, hükme esas alınan bilirkişi raporunda davalı İl Özel İdarenin %40, dükkanında yangın çıkan esnaf ve işçisinin müteselsilen % 50 ve dava dışı belediyenin % 10 kusurlu oldukları belirtilmiştir.
+Olayın akabinde düzenlenmiş bulunan Kıymet Takdir Komisyon raporunda, davacının zararının 9000 TL olduğu belirtilmiş, mahkemece hüküm kurulurken, zarar tutarı konusunda bir inceleme yapılmaksızın, bu komisyon raporu esas alınmıştır.
+Davada, davalı idarenin yapı maliki ve işletenin sorumluluğu kapsamında yangın nedeniyle uğranılan zararın tazmini talep edilmektedir.
+Davalı idarenin malik ve işletmeci olduğu taşınmazda günün teknolojisine uygun olarak merkezi jeneratör yedekleme sistemi ve yangın çıkması halinde devreye giren otomatik yangın kesici tertibatın bulunmaması nedeniyle genelde yanıcı maddelerin satıldığı dükkanların elektriklerin sık sık kesilmesi sırasında iç mekanda benzinle çalışan küçük jeneratör kullanılması ile 66-67 nolu dükkanda kiracı olan İbrahim Karateke'nin işçisi Metin Bostan'ın benzinle çalışan jeneratörü çalıştırmak istediği anda sızan benzinin alev alarak yanması sonucu oluşan zarardan 6098 sayılı TBK'nun 69.(818 sayılı BK'nun 58.) maddesi gereğince kusursuz sorumluluğu bulunmaktadır.
+Ayrıca, 6098 sayılı TBK.nun 61. ve 62. (BK.nun 50. ve 51.) maddelerine göre bina maliki ve yöneticisi olan davalı idarenin müteselsil sorumluluk ilkesi gereği ileride diğer sorumlulara rücu etmek kaydıyla zararın tamamından sorumlu olması gerekir.
+Ancak, yangının meydana gelmesinde davacının da aralarında bulunduğu esnafın kusuru da bulunduğu anlaşıldığına göre davalı idarenin müteselsilen sorumlu olduğu miktardan esnafın kusurlu olduğu oranda indirim yapılması gerekir.
+Bu durumda, mahkemece; konusunda uzman bilirkişi kurulundan, emsal dosyalardaki kusur oranları ve Ağır Ceza Mahkemesindeki kusur oranları dikkate alınarak davacının da arasında bulunduğu esnafın kusur oranı ve davalı idare ile birlikte diğer sorumluların kusur oranı tespit edildikten sonra, zarar bedelinin tamamından çarşı esnafının kusur oranında indirim yapılarak, geri kalan miktara karar verilmesi gerekirken, yazılı şekilde hüküm kurulması doğru görülmemiştir.
+Davacı tarafın temyizi yönünden;
+Davacı tarafından dava dilekçesinde hükmedilecek tazminatın olay tarihinden itibaren avans faizi ile birlikte tahsilinin istendiği, 3095 sayılı Yasa’nın 2/3. maddesi uyarınca, gerçek veya tüzel kişi tacirler arasında, haksız eylem dahil her türlü nedenden kaynaklanan alacaklarda, istek halinde T.C.Merkez Bankası’nın kısa vadeli kredilere uyguladığı avans faizi oranında temerrüt faizine hükmedilmesi gerektiği, somut olayda davacı ve davalı İl Özel İdaresinin tacir olup-olmadığı yönünde bir değerlendirme yapılmaksızın belirlenen tazminatın yasal faizi ile tahsiline karar verilmesi usul ve yasaya aykırı olup bozmayı gerektirmiştir.
+Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA ve peşin alınan temyiz harcının istek halinde temyiz edene iadesine, 23.12.2014 tarihinde oybirliğiyle karar verildi.
