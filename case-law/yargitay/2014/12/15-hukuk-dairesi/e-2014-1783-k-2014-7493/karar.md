@@ -1,0 +1,12 @@
+15. Hukuk Dairesi 2014/1783 E. , 2014/7493 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Hukuk Hakimliği
+
+Yukarıda tarih ve numarası yazılı hükmün temyizen tetkiki davalı tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+
+- K A R A R -
+
+Dava, iş bedelinden kaynaklanan alacağın davacı tarafça davalıdan tahsili talebine ilişkin olup, mahkemece davanın kabulüne dair verilen karar davalı tarafından temyiz edilmiştir.
+1-Dosyadaki yazılara, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere ve özellikle delillerin takdirinde bir isabetsizlik bulunmamasına göre davalının aşağıdaki bendin kapsamı dışında kalan sair temyiz itirazları yerinde görülmemiş, reddi gerekmiştir.
+2-Davacı takip talebinde 79.543,80 TL asıl alacak ve 15.553,92 TL işlemiş faiz üzerine icra takibi yapmış, davalının icra takibine itirazı üzerine davacı tarafça itirazın iptâli davası açılırken dava dilekçesinde harca esas değerini 79.543,80 TL üzerinden göstermiş ve harcı da bu miktar üzerinden yatırmıştır. Davacı tarafça dava açılırken işlemiş faiz miktarına ilişkin harç yatırmadığından mahkemece sadece asıl alacak üzerinden ve takip tarihinden itibaren asıl alacağa yasal faiz işletilerek karar verilmesi gerekirken talebi aşacak şekilde ve harcı da yatırılmadan takibin toplam alacak üzerinden devamına karar verilmesi usul ve yasaya aykırı olup kararın bozulması gerekir ise de bu yanlışlığın giderilmesi yeniden yargılama yapılmasını gerektirmediğinden, kararın 6100 sayılı HMK'nın geçici 3. maddesi yollaması ile HUMK’nın 438/VII. maddesi gereği düzeltilerek onanması gerekmiştir.
+SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle davalının sair temyiz itirazlarının reddine, 2. bent uyarınca açıklanan nedenlerle mahkeme kararının hüküm fıkrasının 1 nolu bendinin karar metninden çıkartılarak, yerine “ Davanın kabulü ile davalı tarafından Fethiye 1. İcra Müdürlüğü'nün 2012/4008 Esas sayılı icra takip dosyasında yapılan itirazın asıl alacak miktarı olan 79.543,80 TL üzerinden iptâli ile takibin bu miktar üzerinden ve asıl alacağa takip tarihinden itibaren değişen oranlarda yıllık %9 oranını geçmemek üzere faiz işletilerek devamına" ibaresinin yazılmasına, kararın değiştirilmiş bu hali ile DÜZELTİLEREK ONANMASINA, ödediği temyiz peşin harcının istek halinde temyiz eden davalıya geri verilmesine, karara karşı tebliğ tarihinden itibaren 15 gün içinde karar düzeltme isteminde bulunulabileceğine 23.12.2014 gününde oybirliğiyle karar verildi.
