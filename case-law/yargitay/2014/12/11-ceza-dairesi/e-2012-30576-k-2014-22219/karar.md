@@ -1,0 +1,11 @@
+11. Ceza Dairesi 2012/30576 E. , 2014/22219 K.
+
+"İçtihat Metni"Tebliğname No : 11 - 2010/298066
+MAHKEMESİ : Akhisar Ağır Ceza Mahkemesi
+TARİHİ : 11/05/2010
+NUMARASI : 2009/156 (E) ve 2010/102 (K)
+SUÇ : Resmi belgede sahtecilik
+
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma neticelerine uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre sanıklar müdafiilerinin yerinde görülmeyen sair temyiz itirazlarının reddine; ancak:
+Elektrik Üretim Anonim Şirketi(EÜAŞ) adı altında teşkil olunan İktisadi Devlet Teşekülüne bağlı ortaklık olarak faaliyet gösteren Soma Elektrik Üretim ve Tic. A.Ş. Genel Müdürlüğü bünyesinde güvenlik amiri olarak görev yapan sanık H.. E..'ın azmettirmesiyle aynı kurum bünyesinde kantarcı olarak görev yapan ve görevi gereği kantar fişi düzenlemeye yetkili olan sanık İ.. A..'ın, S. B...'a ait olup Y.. K..'in şoförlüğünü yaptığı ... plakalı kamyon yerine dolu bir kül kamyonunu kantara çıkarmak suretiyle 14.05.2008 tarih ve 8..4 nolu bir adet kantar fişi düzenlediğinin iddia olunması, sanıkların S.S. ... Nakliyeciler ve Motorlu Taşıyıcılar Kooperatifi üyesi S. B..'a ait ... plaka sayılı kamyonda şoför olarak çalışan Y.. K..'in, kömür dolu kamyon ile şirket kantarına girdiği sonrasında çocuğunun lösemi hastası olması ve İzmir'e hastaneye götürülmesi gerektiğinin bildirilmesi üzerine Y.. K..'in getirilen kömür miktarının tespiti için kömürü boşalttıktan sonra boş kamyonla tekrar kantara girmesi gerektiğini unuttuğunu savunmaları, savunmasının dinlenen tanıklar tarafından da doğrulanması ve sanıkların tanık Yaşar'ın mağdur olmaması için zaten gerçek olan bir durumun düzeltilmesi için başka bir kamyonu dolu olarak kantara çıkarıp . .. plaka sayılı kamyonun plakasını yazıp daha sonra plakası belirtilen kamyonu bu kez boş olarak tartarak kömür getirilmiş gibi kantar fişi düzenlemeleri karşısında, gerçek bir durumun belgelenmesi amacıyla sahtecilik yapıldığı gözetilerek sanıklar hakkında 5237 sayılı TCK’nun 211. maddesi hükmünün uygulanması gerektiğinin düşünülmemesi,
+Yasaya aykırı, sanıklar müdafiilerinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nun 321. maddesi uyarınca istem gibi BOZULMASINA, 23.12.2014 gününde oybirliği ile karar verildi.
