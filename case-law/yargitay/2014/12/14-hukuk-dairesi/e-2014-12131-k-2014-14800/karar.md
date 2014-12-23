@@ -1,0 +1,20 @@
+14. Hukuk Dairesi 2014/12131 E. , 2014/14800 K.
+
+"İçtihat Metni"MAHKEMESİ : Ankara 22. Asliye Hukuk Mahkemesi
+TARİHİ : 12/06/2014
+NUMARASI : 2012/101-2014/302
+
+Davacı vekili tarafından, davalı aleyhine 22.02.2012 gününde verilen dilekçe ile önalım nedeniyle tapu iptali ve tescil istenmesi üzerine yapılan muhakeme sonunda; davanın kabulüne dair verilen 12.06.2014 günlü hükmün Yargıtayca, duruşmalı olarak incelenmesi davalı vekili tarafından istenilmekle, tayin olunan 23.12.2014 günü için yapılan tebligat üzerine temyiz eden davalı vekili Av. ..ve karşı taraftan davacı vekili Av. .. geldiler. Açık duruşmaya başlandı. Süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra gelenlerin sözlü açıklamaları dinlendi. Duruşmanın bittiği bildirildi. İş karara bırakıldı. Bilahare dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+
+KA R A R
+Davacı, paydaşı olduğu .. parsel sayılı taşınmazın dava dışı paydaşlarının paylarını toplam 578.000 TL bedelle davalıya satış yoluyla devrettiklerini, bildirim yapılmadığını, önalım hakkına engel olmak için satış bedelinin yüksek gösterildiğini, gerçek değerin belediye rayiç değeri olduğunu ileri sürerek, önalım nedeniyle payın adına tescilini istemiştir.
+Davalı, bedelde muvazaa bulunmadığını belirterek davanın reddini savunmuştur.
+Mahkemece, davanın kabulüne karar verilmiştir.
+Hükmü, davalı vekili temyiz etmiştir.
+1-Yapılan yargılamaya, toplanan deliller ve tüm dosya içeriğine göre davalı vekilinin aşağıdaki bendin kapsamı dışındaki temyiz itirazları yerinde görülmemiş, reddi gerekmiştir.
+2-Dava, önalım hakkı nedeniyle tapu iptali ve tescil istemine ilişkindir.
+Önalım hakkı paylı mülkiyet hükümlerine tabi taşınmazlarda payın üçüncü kişiye satılması halinde, diğer paydaşlara o payı öncelikle satın alma yetkisi veren bir haktır. Bu hak paylı mülkiyet ilişkisi kurulduğu anda doğar ve payın üçüncü kişiye satılması ile kullanılabilir hale gelir.
+Önalım hakkının kullanılmasıyla bu hakkı kullanan paydaş ile alıcı arasında kapsam ve şartları satıcı ile davalı arasında yapılan sözleşmenin aynı olan bir satım ilişkisi kurulmuş olur. Önalım bedeli tapuda gösterilen satış bedeli ile davalı tarafından ödenen harç ve masrafların toplamından ibarettir.
+Somut uyuşmazlıkta, davacı, çekişme konusu payların gerçek değerinin belediye rayiç değeri, replik dilekçesinde de bu değerin toplam 51.670 TL olduğunu, ancak önalım hakkının kullanılmasını önlemek amacıyla tapuda bedelin daha yüksek gösterildiğini bedelde muvazaa yapıldığını iddia etmiştir. Davacı, önalım bedelinin tapuda gösterilen değerden az olduğunu ileri sürerek bedelde muvazaa iddiasında bulunması halinde bu iddiasını kanıtlamalıdır. Bedelde muvazaa iddiasını kanıtlayamaması halinde iddia edilen bedel ile tapuda gösterilen bedel arasındaki fark üzerinden davada kendisini vekille temsil ettiren davalı lehine vekalet ücretine hükmedilmesi gerekir. Halbuki bedelde muvazaa iddiasının kanıtlanamadığı gerekçesiyle tapuda gösterilen satış bedeli ve tapu harç ve masrafları toplamı olarak kabul edilen 578.802,15 TL üzerinden önalım hakkının tanınmasına karar verildiği görülmüştür.
+Bu durumda mahkemece iddia olunan bedel ile mahkemenin kabul ettiği önalım bedeli arasındaki fark üzerinden davada kendisini vekille temsil ettiren davalı yararına vekalet ücreti takdiri ile yargılama giderinin bu orana göre paylaştırılması gerekirken yazılı gerekçeyle satış bedelinin tamamı üzerinden davacı yararına vekalet ücreti takdiri, davalı yararına vekalet ücreti takdir edilmemesi ve yargılama giderlerinin tümünün davalıdan tahsiline karar verilmesi doğru görülmemiş, belirtilen nedenlerle hükmün bozulması gerekmiştir.
+SONUÇ: Yukarıda (1.) bentte açıklanan nedenlerle davalı vekilinin diğer temyiz itirazlarının reddine; (2.) bentte açıklanan nedenlerle davalı vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA, 1.100TL Yargıtay duruşma vekalet ücretinin davacıdan alınarak davalıya verilmesine, peşin yatırılan harcın istek halinde yatırana iadesine, işbu kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere, 23.12.2014 tarihinde oybirliği ile karar verildi.
