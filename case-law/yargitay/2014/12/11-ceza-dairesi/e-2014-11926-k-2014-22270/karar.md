@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2014/11926 E. , 2014/22270 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : Beraat
+
+Katılanın 07.05.2012 tarihli celsede, suça konu çekin üzerindeki tanzim tarihinden 4 ay önce kendisine verildiğini beyan etmesi, sanık ...'ın da 12.07.2012 tarihli celsede, çekin katılan tarafından üzerindeki tanzim tarihinden yaklaşık 4-5 ay kadar öncesinde bankadan sorularak teyit edildiğini savunması ve suça konu çekin tanzim tarihinin 30.02.2004 olması karşısında; suç tarihinin en aleyhe Kasım 2003 olduğu kabul edilerek yapılan incelemede;
+5237 sayılı Türk Ceza Kanununun 7 ve 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükmü karşısında; sanıklara yüklenen "resmi belgede sahtecilik" suçunun 01.06.2005 tarihinde yürürlüğe giren ve lehe olan 5237 sayılı TCK'nun 204/1. maddesinde öngörülen cezasının miktarı ve üst sınırı itibariyle tabi olduğu aynı Kanunun 66/1-e maddesinde öngörülen asli dava zamanaşımının, yüklenen suç tarihinden iddianamenin tanzim edildiği 17.01.2012 tarihine kadar gerçekleştiği anlaşılmış ve katılan vekili ile sanık ... müdafiinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan sair yönleri incelenmeyen hükümlerin 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılama yapılmasını gerektirmediğinden aynı Yasanın 322. maddesinde öngörülen yetkiye dayanılarak sanıklar hakkında açılan kamu davasının gerçekleşen zamanaşımı nedeniyle 5237 sayılı TCK'nun 66/1-e ve 5271 sayılı CMK'nun 223/8. maddeleri uyarınca DÜŞÜRÜLMESİNE, 24.12.2014 gününde oybirliği ile karar verildi.
