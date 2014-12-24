@@ -1,0 +1,15 @@
+8. Ceza Dairesi 2014/27839 E. , 2014/32331 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Kişiyi hürriyetinden yoksun kılma, tehdit, işkence ve kasten yaralama
+HÜKÜM : Beraat
+
+Gereği görüşülüp düşünüldü:
+
+I- 5271 sayılı CMK.nun 231/12. maddesi uyarınca hükmün açıklanmasının geri bırakılmasına ilişkin kararlar itiraza tabi olup temyiz yasa yoluna başvurulması olanaklı bulunmadığından sanıklar ..., ve ... hakkında kurulan hükümlere yönelik katılanlar vekilinin temyiz isteminin 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nun 317. maddesi gereğince oybirliğiyle (REDDİNE),
+II- Sanıklar ... ve ... haklarında katılanlar , ...'a yönelik işkence, kişiyi hürriyetinden yoksun kılma ve tehdit; katılan ...' a yönelik yaralama ve ...'a yönelik işkence; sanıklar ..., ve ... hakkında katılan ...'a yönelik yaralama ve ...'a yönelik işkence suçlarından kurulan hükümlere yönelik katılanlar vekilinin temyiz itirazlarının incelenmesinde;
+Sanıkların tüm aşamalarda ısrarla atılı suçları inkar ettikleri, atılı suçları işlediğine dair mahkumiyetlerine yeter her tür şüpheden uzak, kesin ve inandırıcı somut deliller elde edilmediğinden, mahkemece dosyada mevcut kanıtlar değerlendirilip gerektirici nedenleri açıklanmak suretiyle verilen beraat kararları usul ve yasaya uygun bulunduğundan, katılanlar vekilinin, sübuta, eksik incelemeye yönelik yerinde görülmeyen temyiz itirazlarının reddiyle hükümlerin oybirliğiyle (ONANMASINA),
+III- Sanıklar ..., hakkında katılanlar ... ve ...'a yönelik hürriyeti tahdit ve tehdit suçlarından kurulan hükümlere yönelik Cumhuriyet Savcısı ve katılanlar vekilinin temyiz itirazlarına gelince;
+Suç tarihinde şikayetçi ..., eşi ... ve çocukları ... ve ... ile birlikte saat 23:00 sularında iş yerini kapatarak ticari taksi ile Tarlabaşından Dolapdere istikametine giderken yolda belediyeye ait bir çöp kamyonunun trafiği engeller bir şekilde durduğunu görmesi üzerine, ...'ın kamyon sürücüsünü yolu açması için uyardığı, yolun açılmaması üzerine içinde polis memuru bulunan aracı görmesi üzerine polis memurlarından kendilerine yardımcı olunarak yolun açılmasını istediği, polis memurunun görevimizi bize mi öğretiyorsun diyerek ...'a jop ile kafa kısmına gelecek şekilde vurduğu, araç içerisinde bulunan eşi ve çocuklarının polis memuruna vurmaması konusunda ikaz etmeleri üzerine bu kez iki polis memurunun olaya müdahele ettikleri, daha sonra ... ve ...'ın ellerini kelepçelemek suretiyle polis minibüsüne bindirerek olay yerinden uzaklaştırıp yaklaşık 20...25 dk dolaştırdıkları ve sizi öldürür çöplüğe atarız şeklinde söz söyledikten sonra yasal işlem yapmadan serbest bırakmaları eylemlerinin bir bütün halinde iki kez kişiyi hürriyetinden yoksun kılma suçlarını oluşturduğu gözetilmeden yazılı şekilde hüküm kurulması,
+
+Yasaya aykırı, Cumhuriyet Savcısı ve katılanlar vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi gereğince (BOZULMASINA), 24.12.2014 gününde oybirliğiyle karar verildi.
