@@ -1,0 +1,8 @@
+12. Ceza Dairesi 2014/1896 E. , 2014/26504 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm : Beraat
+
+Taksirle öldürme suçundan sanığın beraatine ilişkin hüküm, katılan tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Yapılan yargılama sonunda yüklenen suç açısından failin taksirinin bulunmadığı gerekçeleri gösterilerek mahkemece kabul ve takdir kılınmış olduğundan katılanın bir nedene dayanmayan temyiz itirazlarının reddiyle beraate ilişkin hükmün isteme uygun olarak ONANMASINA, 24.12.2014 tarihinde oybirliğiyle karar verildi.
