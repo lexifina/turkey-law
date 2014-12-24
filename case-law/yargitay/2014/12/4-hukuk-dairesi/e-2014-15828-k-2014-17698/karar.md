@@ -1,0 +1,7 @@
+4. Hukuk Dairesi 2014/15828 E. , 2014/17698 K.
+
+"İçtihat Metni"MAHKEMESİ : Asliye Hukuk Mahkemesi
+
+Davacı ... tarafından, davalı ... vdl aleyhine 22/10/2010 gününde verilen dilekçe ile manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davalılar ... ve ... yönünden davanın reddine, ... yönünden ise kısmen kabulüne dair verilen 25/03/2014 günlü kararın Yargıtay’ca incelenmesi davacı tarafından istenilmekle dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dairemizin 17/09/2014 gün ve 2014/10890 Esas, 2014/11856 Karar sayılı kararı ile; kararı katılma yolu ile temyiz eden davalılar vekiline, temyiz harç ve giderlerinin ikmal ettirilmesi için dosyanın mahalline geri çevrilmesine karar verilmiş, mahkemece temyiz harç ve masraflarının tamamlanması hakkındaki muhtıranın davalılar vekiline tebliğ edilmesinesine rağmen, süresinde temyiz harç ve masrafları ikmal edilmediğinden 05/11/2014 tarihli ek karar ile, davalılar vekilinin temyiz talebinden vazgeçmiş sayılmasına karar verilmiştir. Ne var ki, bu ek kararın davalılar vekiline tebliğine ilişkin dosyada bilgi ve belgeye rastlanmamıştır. Ek kararın davalılar vekiline tebliğ edilmişse buna ilişkin belgelerin eklenmesi, tebliğ edilmemişse tebliğ edilerek yasal süre geçtikten sonra dosyanın temyiz incelemesi için gönderilmek üzere mahkemesine yeniden geri çevrilmesi gerekmiştir.
+SONUÇ: Dosyanın gösterilen nedenle ve yukarıda bildirilen şekilde işlem yapılmak üzere mahkemesine GERİ ÇEVRİLMESİNE 24/12/2014 gününde oybirliğiyle karar verildi.
