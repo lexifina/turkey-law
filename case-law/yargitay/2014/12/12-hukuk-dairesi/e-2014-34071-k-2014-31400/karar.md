@@ -1,0 +1,11 @@
+12. Hukuk Dairesi 2014/34071 E. , 2014/31400 K.
+
+"İçtihat Metni"MAHKEMESİ : Taşova İcra Hukuk Mahkemesi
+TARİHİ : 06/01/2014
+NUMARASI : 2013/19-2014/1
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının temyizine ilişkin dilekçenin reddini mutazammın 16/05/2014 tarih, 2014/13573-14704 sayılı daire ilamının tashihen tetkiki davacı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+Alacaklı tarafından genel haciz yoluyla başlatılan takibe karşı borçlunun takip dayanağı belgelerin ödeme emrine eklenmediğini ileri sürerek ödeme emrinin iptali istemi ile icra mahkemesine başvurduğu, mahkemece şikayetin reddine karar verildiği, iş bu karara karşı borçlu vekili tarafından sunulan temyiz dilekçesinin, uyuşmazlık konusunun miktar itibariyle temyiz kabiliyeti bulunmadığı gerekçesiyle Dairemizin 16/05/2014 tarih ve 2014/13573 E.-14704 K. sayılı ilamı ile reddedildiği, Dairemizin bu kararına karşı karar düzeltme isteminin ise, mahkemece süre aşımı nedeniyle reddedildiği anlaşılmaktadır.
+İİK.nun geçici 7.maddesi gereğince halen yürürlükte olan 5311 sayılı Kanunla yapılan değişiklikten önceki İİK.nun 365.maddesinde icra mahkemesinin hangi hallerde temyiz talebini reddedebileceği düzenlenmiş olup, karar düzeltme taleplerinin icra mahkemesince reddi hususunda bir hüküm getirilmemiştir. Buna göre, karar düzeltme isteminin süresinde ya da yerinde olup olmadığını inceleme görevi doğrudan Yargıtay'a ait olup, icra mahkemesinin karar düzeltme talebini değerlendirme yetkisi bulunmadığından Taşova İcra Mahkemesinin 13/10/2014 tarih ve 2013/19 E.- 2014/1 K. sayılı ek kararının oybirliğiyle kaldırılmasına karar verildikten sonra, borçlunun Dairemizin 16/05/2014 tarih ve 2014/13573 E.-14704 K. sayılı ilamına yönelik karar düzeltme isteminin incelenmesine geçildi;
+Yargıtay ilamı, kararın düzeltilmesini isteyene 20/06/2014 tarihinde tebliğ edildiği halde karar düzeltme dilekçesi belirli süre geçirildikten sonra, 07/07/2014 tarihinde verilip kaydettirilmiştir.
+Karar düzeltme dilekçesinin süre aşımı bakımından (REDDİNE), 24.12.2014 gününde oybirliğiyle karar verildi.
