@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2014/1030 E. , 2014/26559 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : 2863 sayılı Kanuna aykırılık
+Hüküm : Sanıklar hakkında 2863 sayılı Kanun'un 74/1-1. cümle, 5237 sayılı TCK'nın 62, 53/1-3, 51/1-3, 63. maddeleri gereğince mahkumiyet
+
+2863 sayılı Kanuna aykırılık suçundan sanıkların mahkumiyetlerine ilişkin hükümler, sanıklar müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Acıpayam Cumhuriyet Başsavcılığı tarafından, 14/05/2012 tarihli yetkisizlik kararı ile gönderilen 2012/786 numaralı soruşturma dosyası kapsamındaki belgeler incelendiğinde, suça konu ...'nde 01/04/2012 tarihinde kültür varlığı bulmak amacıyla iş makinesi vasıtasıyla kazı yaptıkları sırada yakalanan ..., ... ve ...'in eylemlerine, ... ve ...'ın iştirak ettiğine ilişkin deliller bulunduğunun anlaşılmasına karşın, bu kişiler hakkında belirtilen eylemle ilgili olarak ayrıca işlem yapılıp yapılmadığı, dosya kapsamından anlaşılamamakla birlikte, dava zamanaşımı süresi içerisinde bu durumun dikkate alınıp, işlem yapılabileceği değerlendirilmiştir.
+Tescilli tümülüse verilen zarar dikkate alındığında sanıklara tayin edilen hapis cezasının ertelenmemesi gerektiğinin gözetilmemesi temyiz edenlerin sıfatlarına göre bozma nedeni yapılmamıştır.
+Suç tarihinde, Yeşilova İlçe Jandarma Komutanlığı'na yapılan ihbarda, ... Köyü'ndeki ... 'nde kaçak kazı yapıldığının ihbar edilmesi üzerine, bahse konu yere gidildiğinde, sanıklar ile birlikte aynı suçtan haklarında hükmün açıklanmasının geri bırakılmasına karar verilen ..., ... ve ...'ün, kazma ve küreklinde yer alıp, sanıklar tarafından olay yerinde 5x2 metre genişliğinde, 1.30 metre derinliğinde çukur kazıldığı, bu şekilde atılı suçu işlediklerinin tüm dosya kapsamı ile sabit olduğu, anlaşılmakla;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre sanıklar müdafinin, sanıkların beraatlerine ya da hükmün açıklanmasının geri bırakılmasına karar verilmesi gerektiğine, verilen hükmün yasaya aykırı olduğuna ilişkin temyiz itirazlarının reddiyle, hükmün isteme uygun olarak ONANMASINA, 24/12/2014 tarihinde oybirliğiyle karar verildi.
