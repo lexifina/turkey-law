@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2014/1824 E. , 2014/26503 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm : TCK'nın 85/2, 62, 63. maddeleri gereğince mahkûmiyet
+
+Taksirle öldürme suçundan sanığın mahkûmiyetine ilişkin hüküm, sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Olay günü gece saat 01:45 sularında karlı havada, aydınlatmanın olmadığı meskun mahal dışında, bölünmüş, tek yönlü, 14 metre genişliğindeki yüzeyi karlı, asfalt kaplama, eğimsiz düz yolda sevk ve idaresindeki yolcu otobüsüyle seyir halinde bulunan sanığın, olay mahalline geldiğinde, yolun karlı olması sebebiyle direksiyon hakimiyetini kaybederek aracı, seyrine göre yolun sağ tarafına devirmesi şeklinde gelişen olayda; takoğraf çıktısına göre saatteki hızı 120 km/s. civarında bulunan sanığın, karlı havada hızını yol, araç ve trafik durumuna uydurmadığı anlaşıldığından, olayda bilinçli taksirle hareket ettiğinin kabulü ile bilinçli taksir hükümlerinin uygulanması gerektiğinin gözetilmemesi ve tam kusurlu olarak meydana getirdiği kaza sonucu bir kişinin ölümüne, şikayetçi olanlanlardan 6'sı nitelikli şekilde olmak üzere 9 kişinin; şikayetçi olmadıklarını ifade eden 29 kişinin yaralanmasına sebebiyet veren sanık hakkında, TCK'nın 3/1. maddesinde düzenlenen orantılılık ilkesi gözetilerek adalet ve hakkaniyet kuralları uyarınca asgari hadden daha fazla uzaklaşmak suretiyle ceza tayini gerekirken, yazılı şekilde hüküm kurulmak suretiyle az cezaya hükmedilmesi aleyhe temyiz bulunmadığından bozma konusu yapılmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafiinin bir nedene dayanmayan temyiz itirazlarının reddiyle, hükmün isteme uygun olarak ONANMASINA, 24.12.2014 tarihinde oybirliğiyle karar verildi.
