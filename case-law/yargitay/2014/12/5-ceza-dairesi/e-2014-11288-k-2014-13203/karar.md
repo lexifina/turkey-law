@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2014/11288 E. , 2014/13203 K.
+
+"İçtihat Metni"
+Kullanmak için uyuşturucu veya uyarıcı madde satın alma, kabul etmek veya bulundurmak suçundan sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; ... Ağır Ceza Mahkemesiyle ... Sulh Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, her iki dosyada sanıkların üzerine atılı suçların niteliğine ve dosyanın onaylı örneğinin getirtilmesi olanağına göre davaların birlikte yürütülmesinde yarar görülmediğinden ... Ağır Ceza Mahkemesinin 2014/43 Esas sayılı dava dosyası ile ... Sulh Ceza Mahkemesinin 2014/302 Esas sayılı dava dosyalarının BİRLEŞTİRİLMESİNE YER OLMADIĞINA, davaların ayrı ayrı yürütülmesine, ... Sulh Ceza Mahkemesinin 2014/302 Esas 2014/181 Karar sayılı BİRLEŞTİRME KARARININ KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 24/12/2014 tarihinde oybirliğiyle karar verildi.
