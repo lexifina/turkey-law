@@ -1,0 +1,10 @@
+4. Hukuk Dairesi 2014/1639 E. , 2014/17665 K.
+
+"İçtihat Metni"MAHKEMESİ : Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalılar ... vd aleyhine 16/07/2012 gününde verilen dilekçe ile manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne dair verilen 14/05/2013 günlü kararın Yargıtay’ca incelenmesi taraflarca süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+1-Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre davalıların tüm, davacının aşağıdaki bendin kapsamı dışında kalan temyiz itirazları reddedilmelidir.
+2-Davacının diğer temyiz itirazlarına gelince;
+Dava, hakaret ve yaralama eylemlerine dayalı manevi tazminat istemine ilişkindir. Mahkemece davanın kısmen kabulüne karar verilmiş; hüküm, taraflarca temyiz edilmiştir.
+Dosya kapsamından reddedilen miktar üzerinden davalılar yararına vekalet ücretine hükmedilirken hüküm tarihinde geçerli Avukatlık Asgari Ücret Tarifesi'nin 12/2. maddesinin dikkate alanmadığı ve davalılar yararına fazla miktarda vekalet ücretine hükmedildiği anlaşılmaktadır. Kararın bu nedenle bozulması gerekirse de, anılan yanılgı yeniden yargılama yapılmasını gerektirmediğinden HUMK 438/son maddesi uyarınca hükmün düzeltilerek onanması gerekmiştir.
+SONUÇ: Temyiz edilen kararın yukarıda (2) sayılı bentte gösterilen nedenle, hüküm fıkrasının 5 sayılı bendinde yer alan "1.320,00" sayısının silinerek "440,00" sayısının yazılmasına, davalıların tüm, davacının diğer temyiz itirazlarının ilk bentteki nedenlerle reddi ile kararın düzeltilen bu biçimi ile ONANMASINA ve aşağıda yazılı onama harcının davalılara yükletilmesine peşin alınan harcın bundan mahsubuna, davacıdan peşin alınan harcın istek halinde geri verilmesine 24/12/2014 gününde oybirliğiyle karar verildi.
