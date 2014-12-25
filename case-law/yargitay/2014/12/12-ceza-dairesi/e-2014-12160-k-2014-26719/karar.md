@@ -1,0 +1,12 @@
+12. Ceza Dairesi 2014/12160 E. , 2014/26719 K.
+
+"İçtihat Metni"Mahkemesi :Sulh Ceza Mahkemesi
+Suç : Trafik güvenliğini tehlikeye sokma
+Hüküm : TCK' nın 179/3 delaletiyle 179/2, 62, 50/1-a, 52/2-4.maddeleri gereğince mahkumiyet
+
+Trafik güvenliğini tehlikeye sokma suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Kasıtlı suçlar açısından temel cezanın belirlenmesinde TCK’nın 61/1. madde ve fıkralarında yer alan ölçütlerden olan failin kastı, suçun işleniş biçimi ile meydana gelen tehlikenin ağırlığı nazara alınmak suretiyle TCK’nın 3/1. maddesi uyarınca işlenen fiilin ağırlığıyla orantılı olacak şekilde maddede öngörülen alt ve üst sınırlar arasında hakkaniyete uygun bir cezaya hükmolunması gerekirken, sanığın 220 promil alkollü olarak kullandığı aracı ile aydınlatma direğine çarpmak suretiyle somut bir tehlikeye neden olduğu teknik verilere dayalı olarak mahkemece de kabul edildiği somut olayda, sanığın kastının yoğunluğu, almış olduğu alkolün derecesi gözetilerek, alt sınır aşılarak hak ve nasafete uygun bir ceza yerine alt sınırdan ceza tayini aleyhe temyiz bulunmadığından bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafiinin bir nedene dayanmayan temyiz itirazlarının reddine, ancak;
+1- Sanık hakkında tayin edilen kısa süreli hapis cezasının adli para cezasına çevrilmesi sırasında uygulama maddesinin TCK’nın 50/1-a-3. maddesi yerine 50/1-a olarak eksik gösterilmesi suretiyle CMK’nın 232/6. maddesine aykırı davranılması,
+2-Hükmolunan adli para cezasının bir gün karşılığı belirlenirken uygulanan kanun maddesinin 52/2 yerine 52/1 maddesi olarak gösterilmesi,
+Kanuna aykırı olup, hükmün bu nedenlerle 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılamayı gerektirmeyen bu konularda, aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden hüküm fıkrasının 3. bendinde yer alan “TCK’nın 50/1-a maddesi” ibaresinin yerine “5237 sayılı TCK'nın 50/3. maddesi atfıyla aynı Kanunun 50/1-a maddesi” yazılmak suretiyle, yine hüküm fıkrasının 4. bendinde yer alan "52. maddesi" ibaresinin "52/2. maddesi" olarak değiştirilmesi suretiyle sair yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 25/12/2014 tarihinde oybirliğiyle karar verildi.
