@@ -1,0 +1,6 @@
+16. Hukuk Dairesi 2014/15918 E. , 2014/16153 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sonucu ... Köyü çalışma alanında bulunan, 107 ada 61 ve 112 ada ... parsel sayılı 651,... ve ....000,00 metrekare yüzölçümündeki taşınmazlar, tapu kaydı, harici taksim, satış ve kazandırıcı zamanaşımı zilyetliği nedeniyle davalılar ... ve müşterekleri adına tespit ve tescil edilmiştir. Davacılar ... ve arkadaşları, çekişme konusu taşınmazların müşterek muris İbrahim adına tapuda kayıtlı bulunduğu ve terekenin usulünce taksim edilmediği iddiasına dayanarak miras payı oranında tapu iptali ve tescil istemiyle dava açmışlardır. Mahkemece yapılan yargılama sonunda davanın reddine karar verilmiş; hüküm, davacı ... ve arkadaşları vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, temyiz karar harcı peşin yatırıldığından harç alınmasına yer olmadığına, ........2014 gününde oybirliğiyle karar verildi.
