@@ -1,0 +1,13 @@
+17. Hukuk Dairesi 2014/23560 E. , 2014/19524 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki itirazın iptali davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın kısmen kabulüne dair verilen hükmün süresi içinde taraf vekilleri tarafından temyiz edilmesi üzerine dosya incelendi gereği düşünüldü:
+-K A R A R-
+Davacı vekili, müvekkiline ait aracın, davalının idaresindeki büyükbaş hayvanlara çarparak hasara uğradığını, alacağın tahsili amacı ile başlatılan takibe davalının itiraz ettiğini ileri sürerek, itirazın iptali ile takibin devamına, %40 ... inkar tazminatına karar verilmesini talep etmiştir.
+Davalı vekili, müvekkilinin kusuru olmadığını ileri sürerek davanın reddini savunmuştur.
+Mahkemece, toplanan delillere, benimsenen bilirkişi raporuna göre, davanın kısmen kabulü ile itirazın 4.035,18 TL'ye yönelik iptaline, asıl alacağın %40'ı olan 807,00 TL ... inkar tazminatının tahsiline karar verilmiş; hüküm, davacı vekili ve davalı vekili tarafından temyiz edilmiştir.
+1-Dosya içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre, davacı vekilinin tüm, davalı vekilinin aşağıdaki bendin kapsamı dışında kalan sair temyiz itirazlarının reddi gerekmiştir.
+2-Dava, trafik kazası nedenine dayalı alacağın tahsili için başlatılan ... takibine itirazın iptali istemine ilişkindir. Davalının sorumlu tutulacağı alacak miktarı likit (belirli, muaccel) olmayıp, alacak miktarının tespiti yargılama yapılmasını gerektirdiğinden davalı aleyhine ... inkar tazminatına hükmedilmemesi gerekirken yazılı olduğu şekilde karar verilmesi doğru değil, bozma nedeni ise de bu yanılgının giderilmesi yargılamanın tekrarını gerektirir nitelikte görülmediğinden hükmün 6100 sayılı HMK'nun geçici 3/2 maddesi delaletiyle 1086 sayılı HUMK'nun 438/7 maddesi uyarınca hükmün düzeltilerek onanmasına karar vermek gerekmiştir.
+SONUÇ: Yukarıda 1 nolu bentte açıklanan nedenlerle davacı vekilinin tüm, davalı vekilinin sair temyiz itirazlarının reddine, 2 nolu bentte açıklanan nedenlerle davalı vekilinin temyiz itirazlarının kabulü ile hüküm fıkrasının 1. bendinde yazılı "asıl alacağın %40'ı olan 807,00 TL ... inkar tazminatının davalıdan alınarak davacıya verilmesine” cümlesinin hüküm fıkrasından çıkartılmasına, yerine "Alacak likit olmayıp yargılamayı gerektirdiğinden davacının ... inkar tazminatı talebinin reddine" cümlesinin yazılmasına ve hükmün bu şekli ile DÜZELTİLEREK ONANMASINA, aşağıda dökümü yazılı 44,75 TL fazla alınan peşin harcın eden davacıya geri verilmesine, peşin alınan harcın istek halinde temyiz eden davalıya geri verilmesine, 25.12.2014 gününde oybirliğiyle karar verildi.
