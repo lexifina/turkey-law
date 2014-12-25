@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2013/24085 E. , 2014/26614 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm : Sanık ... hakkında; TCK'nın 85/2, 62/1, 53/6. maddeleri gereğince mahkumiyet
+Sanık ... hakkında; TCK'nın 85/2, 62/1, 50, 52/4. maddeleri gereğince mahkumiyet
+
+Taksirle öldürme suçundan sanıkların mahkumiyetlerine ilişkin hükümler, sanıklar müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanık ...'in sahibi ve yetkilisi olduğu, sanık ...'ün ise formeni olduğu şirketin, Beyhan beldesinin kanalizasyon yapım ve temizlik işini üstlendiği, ölenler ... ve ...'in şirkette çalıştıkları, olay tarihinde ölen ...'nin kapağı kottan 65 cm aşağıda olan kanalizasyon çukurunu temizlemek üzere girdiğinde, metan gazı ve oksijensizlik nedeni ile bayılarak düştüğü, peşinden onu kurtarmak üzere çukura giren ...'ın da bayılarak, 10 cm'si balçık 53 cm'si pis su ile dolu 405 cm derinliğindeki çukurda boğularak öldüğü ve ölenlerin herhangi koruyucu malzeme olmaksızın çalıştıkları anlaşılmakla, bu hususta yeniden bilirkişi raporunun alınmasının sanıkların kusur durumunu etkilemeyeceği, sanık ... ile tanık ... ölen ...'ın tapograf olduğunu beyan etmişler ise de, tanık ...'in 19.09.2011 günlü ifadelerinde, 4 ay önce ölenler ile birlikte kanalizasyon yapım ve temizlik işinde çalışmak üzere geldiklerini, ...'ın ...'ün olmadığı zamanlarda formenlik yaptığını, yapılması gereken işleri yaptığını veya yaptırdığını beyan etmesi karşısında, ölen ...'ın şirket çalışanı olduğu anlaşılmakla ölenin iş tanımının araştırılmaması nedeniyle bozma öneren tebliğname görüşüne iştirak edilmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanıklar müdafiinin, ölenlerin kendi insiyatifleri ile kanalizasyon çukuruna girdiklerine, yeniden bilirkişi incelemesi yapılması gerektiğine, olay ile illiyet bağı bulunmadığına, ölen ...'ın işinin kanalizasyon temizliği olmadığına ilişkin temyiz itirazının reddiyle, hükmün isteme aykırı olarak ONANMASINA, 25/12/2014 tarihinde oybirliğiyle karar verildi.
