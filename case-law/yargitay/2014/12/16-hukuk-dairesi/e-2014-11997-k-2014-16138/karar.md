@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2014/11997 E. , 2014/16138 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında ... Köyü çalışma alanında bulunan, 124 ada 138 parsel sayılı ....527,41 metrekare yüzölçümündeki taşınmaz, devletin hüküm ve tasarrufu altındaki, yerlerden olması nedeniyle ve ham toprak niteliğinde Hazine adına tespit edilmiştir. Davacı .... ..., irsen intikal, taksim ve kazandırıcı zamanaşımı zilyetliğine dayanarak dava açmıştır. Mahkemece yapılan yargılama sonunda davanın reddine, çekişme konusu 124 ada 138 parsel sayılı taşınmazın tespit gibi Hazine adına tapuya tesciline karar verilmiş; hüküm, yargılama sırasında ölen davacı ... ... mirasçısı ... tarafından temyiz edilmiş, mahkemece temyiz talebinin süresi geçtikten sonra yapıldığı gerekçesiyle temyiz talebinin reddine karar verilmiş; hüküm, ... tarafından temyiz edilmiştir.
+Hükmü temyiz eden tarafa ilamın tebliğ edildiği gün ile temyiz dilekçesinin mahkemeye veriliş günü arasında yasada öngörülen temyiz süresi geçmiştir. Mahkemece bu yön saptanmak suretiyle verilen kararda bir isabetsizlik bulunmamaktadır. Bu nedenlerle yerinde olmayan temyiz itirazlarının reddi ile temyiz isteminin reddine ilişkin hükmün ONANMASINA, temyiz karar harcı peşin yatırıldığından harç alınmasına yer olmadığına,
+........2014 gününde oybirliği ile karar verildi.
