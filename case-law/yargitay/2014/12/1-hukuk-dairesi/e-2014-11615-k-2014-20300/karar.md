@@ -1,0 +1,12 @@
+1. Hukuk Dairesi 2014/11615 E. , 2014/20300 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasındaki davadan dolayı ... 1. Asliye Hukuk Hakimliğinden verilen 18.03.2010 gün ve 2009/229 esas 2010/78 karar sayılı hükmün bozulmasına ilişkin olan 17.12.2013 gün ve 2939-18196 sayılı kararın düzeltilmesi süresinde davacılar vekili tarafından istenilmiş olmakla, dosya incelendi gereği görüşülüp düşünüldü:
+-KARAR-
+Dava, tavzih isteğine ilişkindir.
+Mahkemece, tavzih talebinin reddine ilişkin verilen karar Dairece tavzih isteğinin kabulüne karar verilmesi gerektiğine değinilerek bozulmuştur.
+Bilindiği ve; 6100 sayılı Hukuk Muhakemeleri Kanunu'nun (HMK) 305. maddesinde düzenlendiği üzere, hüküm yeterince açık değilse veya icrasında tereddüt uyandırıyor yahut birbirine aykırı fıkralar içeriyor ise, taraflarca hükmün icrasına kadar açıklanması veya tereddüt ya da aykırılığın giderilmesi istenebilir. Ancak tavzih yolu ile hükmün değiştirilmesi veya hükme ilâve yapılması olanaksızdır.
+Somut olayda; mirasbırakan ...'ın 277 ada 18 sayılı parseldeki 30153/32453 payını oğulları olan davalı ... ve ...'e satış suretiyle temlik ettiği, murisin çocuklarından ...tarafından muvazaa hukuksal nedenine dayalı olarak açılan dava sonucunda davanın kabulüne ilişkin kararın kesinleşmesi üzerine kararın 14.02.2012 tarihinde infaz edilerek davalı ... adına olan 21668/32453 payın 1/4'ünün tapusu iptal edilerek davacı ... mirasçıları adına tescil edilmesi gerekirken tamamının Fatmana mirasçıları adına tescil edildiği kayden sabittir.
+Hüküm infaz edildiğine göre; burda yapılacak iş ayrı bir dava açarak fazladan tescil edilen payın iptalini istemek olacaktır.
+Bu durumda tavzih isteğinin reddine ilişkin kararda bir isabetszilik yoktur. Anılan bu husus karar düzeltme isteği üzerine bu defa yapılan inceleme sonucu anlaşıldığından, davacılar vekilinin karar düzeltme isteğinin ( 6100 sayılı Yasanın geçici 3.maddesi yollamasıyla) HUMK'un 440. maddesi gereğince kabulü ile Dairenin 17.12.2013 tarihli, 2013/2939 Esas, 2013/18196 karar sayılı bozma kararının ortadan kaldırılmasına, yukarıda açıklanan nedenlerle tavzih talebinin reddi kararında bir isabetsizlik bulunmadığından yerel mahkemenin 18.03.2010 tarihli, 2009/229 Esas, 2010/78 karar sayılı kararının ONANMASINA, aşağıda yazılı 6.55.-TL. bakiye onama harcının temyiz eden davalılardan alınmasına, 25.12.2014 tarihinde oybirliğiyle karar verildi.
