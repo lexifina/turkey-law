@@ -1,0 +1,10 @@
+16. Hukuk Dairesi 2014/9170 E. , 2014/16169 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :KADASTRO MAHKEMESİ
+DAVA TÜRÜ : KULLANIM KADASTROSU
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında 2936 parsel sayılı ....399,... metrekare yüzölçümündeki taşınmaz beyanlar hanesine 6831 sayılı Yasa'nın .../B maddesi uyarınca Hazine adına orman sınırları dışına çıkarıldığı şerhi verilerek çalılık niteliği ile davalı Hazine adına tespit edilmiştir. Davacı ... taşınmazın kendi kullanımında olduğunun beyanlar hanesine yazılması istemiyle dava açmıştır. Mahkemece yapılan yargılama sonunda davanın reddine; çekişmeli taşınmazın tespit gibi tapuya tesciline karar verilmiş; hüküm, davacı vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, temyiz karar harcı peşin yatırıldığından harç alınmasına yer olmadığına, ........2014 gününde oybirliği ile karar verildi.
