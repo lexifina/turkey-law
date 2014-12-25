@@ -1,0 +1,16 @@
+12. Ceza Dairesi 2014/11964 E. , 2014/26723 K.
+
+"İçtihat Metni"Mahkemesi :Sulh Ceza Mahkemesi
+Suç : Trafik güvenliğini tehlikeye sokma, Suç üstlenme
+Hüküm : Sanık ... hakkında-TCK'nın 179/3 delaletiyle 179/2, 62, 50/1-a, 52/2. maddeleri gereğince mahkumiyet
+Sanık ... hakkında-TCK'nın 270/1, 62, 50/1-a, 52/2. maddeleri gereğince mahkumiyet
+
+Trafik güvenliğini tehlikeye sokma suçundan sanıkların mahkumiyetlerine ilişkin hükümler, sanık ... müdafii ve sanık ... tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+1-Sanık ... trafik güvenliğini tehlikeye sokma suçundan mahkumiyetine ilişkin hükme yönelik temyiz isteminin incelemesinde;
+Kasıtlı suçlar açısından temel cezanın belirlenmesinde TCK’nın 61/1. madde ve fıkralarında yer alan ölçütlerden olan failin kastı, suçun işleniş biçimi ile meydana gelen tehlikenin ağırlığı nazara alınmak suretiyle TCK’nın 3/1. maddesi uyarınca işlenen fiilin ağırlığıyla orantılı olacak şekilde maddede öngörülen alt ve üst sınırlar arasında hakkaniyete uygun bir cezaya hükmolunması gerekirken, sanığın 198 promil alkollü olarak kullandığı aracı ile trafik kazasına sebebiyet vermek suretiyle somut bir tehlikeye neden olduğu teknik verilere dayalı olarak mahkemece de kabul edildiği somut olayda, sanığın kastının yoğunluğu, almış olduğu alkolün derecesi ve meydana gelen tehlikenin ağırlığı gözetilerek, alt sınır aşılarak hak ve nasafete uygun bir ceza yerine alt sınırdan ceza tayini aleyhe temyiz bulunmadığından bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, incelenen dosya kapsamına göre, sanık ... Coşkun müdafiinin sanığın beraatine karar verilmesi gerektiğine ilişkin temyiz itirazlarının reddiyle, hükmün isteme uygun olarak ONANMASINA,
+2-Sanık ...'ın suç üstlenme suçundan mahkumiyetine ilişkin hükme yönelik temyiz isteminin incelemesine gelince;
+Adli sicil kaydına göre, sanığın 5237 sayılı Kanunun 106/1. maddesi uyarınca 1 ay hapis cezasına ilişkin 04.04.2011 tarihinde kesinleşen, 20.11.2011 tarihinde infaz edilen Ortaca Sulh Ceza Mahkemesinin 2008/414 esas, 2010/207 karar sayılı ilamının tekerrüre esas olduğu gözetilmeden, sanık hakkında tekerrür hükümlerinin uygulanmaması aleyhe temyiz bulunmadığından bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, incelenen dosya kapsamına göre, sanık ...'ın atılı suçu işlemediğine ilişkin itirazlarının reddine, ancak;
+Sanık hakkında hükmolunan 1 ay hapis cezasından TCK'nın 62. maddesi uyarınca 1/6 oranında indirim yapılması sırasında 25 gün hapis cezası yerine 25 gün adli para cezasına hükmedilmesi,
+Kanuna aykırı olup, hükmün bu nedenle 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK’un 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılamayı gerektirmeyen bu konuda, aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden hüküm fıkrasının 2. bendindeki "25 GÜN ADLİ PARA CEZASI" ibaresinin hüküm fıkrasından çıkarılarak yerine "25 GÜN HAPİS CEZASI" ibaresinin yazılması suretiyle, sair yönleri usul ve kanuna uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 25/12/2014 tarihinde oybirliğiyle karar verildi.
