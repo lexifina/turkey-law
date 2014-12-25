@@ -1,0 +1,6 @@
+4. Hukuk Dairesi 2014/12428 E. , 2014/17820 K.
+
+"İçtihat Metni"MAHKEMESİ : Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki haczin uygulanmaması nedeniyle maddi tazminat davasından dolayı yerel mahkemece verilen gün ve sayısı yukarıda yazılı kararın; Dairemizin 05/06/2014 gün ve 2013/12574-2014/9375 sayılı ilamıyla düzeltilerek onanmasına karar verilmiştir. Süresi içinde davalı vekili tarafından kararın düzeltilmesi istenilmiş olmakla HUMK’nun 440-442. maddeleri uyarınca tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Temyiz ilamında bildirilen gerektirici nedenler karşısında, özellikle taraflar arasında görülen ... Asliye Hukuk Mahkemesi'nin 19/02/2010 tarih, 2009/238 Esas, 2010/50 sayılı kararında; davacının dava açmakta hukuki yararı bulunmadığı gerekçesiyle davanın reddine karar verilmesine göre, Hukuk Usulü Muhakemeleri Kanunu'nun değişik 440. maddesinde sayılan nedenlerden hiç birine uygun olmayan karar düzeltme isteğinin REDDİNE ve aynı kanunun 442/3. ve 4421 sayılı Kanun'un 2. ve 4/b-1. maddeleri gereğince takdiren 228,00 TL para cezasının karar düzeltme isteyenden alınarak hazineye gelir kaydedilmesine 25/12/2014 gününde oybirliğiyle karar verildi.
