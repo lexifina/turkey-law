@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2014/1486 E. , 2014/26664 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm : TCK'nın 85/2, 62, 50/1-a, 52/2-4. maddeleri gereğince mahkumiyet
+
+Taksirle öldürme suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın sair temyiz itirazlarının reddine, ancak;
+1-Sanık hakkında hükmedilen 1 yıl 11 ay 10 gün hapis cezasının adli para cezasına çevrilmesine karar verilmesi sırasında tam gün sayısının belirtilmemesi ve TCK'nın 50/4-1a, 52/2. maddeleri uyarınca adli para cezasına çevrilmesi yerine, TCK'nın 50/1-a, 52 maddesine göre çevrilmesi suretiyle CMK'nın 232/6. ve TCK'nın 52/3 maddelerine aykırı davranılması,
+2- Sanık hakkında hükmedilen adli para cezasının taksitlendirilmesi sırasında TCK'nın 52/4. maddesi gereğince, taksitlerden birinin ödenmemesi halinde, geri kalan kısmın tamamının tahsil edileceği ve ödenmeyen adli para cezasının hapse çevrileceğinin ihtar edilmesi yerine, TCK'nın 50/6. maddesinin tedbirlerle sınırlı olduğu gözetilmeksizin TCK'nın 50/6 maddesi gereğince ihtarına karar verilmesi,
+Kanuna aykırı olup, hükmün bu nedenlerle 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA; ancak, yeniden yargılamayı gerektirmeyen bu hususta, aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden; hükmün 5 nolu bendindeki, “TCK'nın 50/1-a, 52 maddesi uyarınca” ibaresinin çıkarılarak "TCK'nın 50/4-1a, 52/2. maddesi gereğince 705 gün ADLİ PARA CEZASINA ÇEVRİLMESİNE" ibaresinin ilave edilmesi, hükmün 6 nolu bendindeki TCK'nın 50/6 maddesine ilişkin kısmın hükümden çıkarılması, hükmün 7. bendindeki “tahsil edileceğinin” ibaresinden sonra gelmek üzere “ve ödenmeyen adli para cezalarının hapse çevrileceğinin sanığa ihtarına (ihtar edilemedi) ” cümlesinin eklenmesi suretiyle sair yönleri usul ve kanuna uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 25.12.2014 tarihinde oybirliğiyle karar verildi.
