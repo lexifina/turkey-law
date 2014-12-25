@@ -1,0 +1,16 @@
+10. Hukuk Dairesi 2014/22284 E. , 2014/28255 K.
+
+"İçtihat Metni"Mahkemesi : Silifke 1. Asliye Hukuk (İş) Mahkemesi
+Tarihi : 03.03.2014
+No : 2013/262-2014/135
+
+Dava, hizmet tespiti istemine ilişkindir.
+Mahkemece, davanın kısmen kabulüne karar verilmiştir.
+Hükmün, davacı vekili ve davalı Kurum vekili tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+Dava, davacının davalıya ait işyerinde 20.06.2009-01.05.2012 tarihleri arasında sigortalı gösterilmeyen çalışma sürelerinin tespitine ilişkindir. Mahkemece, davanın kısmen kabulüne karar verilmiştir.
+1-Dosyadaki yazılara, toplanan delillere ve hükmün dayandığı gerektirici sebeplere göre, davalı Kurum vekilinin, temyiz itirazlarının reddi gerekir.
+2-Davanın yasal dayanağı 5510 sayılı Kanunun geçici 7/1' inci maddesi uyarınca uygulama alanı bulan mülga 506 sayılı Kanunun 79’uncu maddesidir. Hizmet tespitine ilişkin davaların kamu düzenine ilişkin niteliği, vazgeçilemez ve devredilemez insan haklarından olan sosyal güvenlik hakkının yaşama geçirilmesine olanak sağlayan özelliği de gözetilerek, hak kaybı ve yersiz sigortalılık süresi edinmeyi önlemek açısından, gerektiğinde re'sen kanıt toplanmak suretiyle, imzalı ücret tediye bordrolarının mevcut olup olmadığı ve bunların hukuksal geçerliliğe sahip belgeler olarak düzenlenip düzenlenmediğinin araştırılmalı, yazılı belge ibraz olunmayan çalışma süreleri yönünden çalışması kayıtlara yansımış başkaca işyeri çalışanlarının tanıklıklarına başvurulması ve dinlenen tanıkların aynı dönemde birlikte çalışmaya ilişkin iddialarının da kayıtlarla doğrulanması gerekleri gözetilmeli, kayıtlarda gözükmeyen çalışmaların neden kayıtlara geçmediği yöntemince araştırılmalı, tanık anlatımlarının değerlendirilmesinde; işyerinin kapasitesi ve niteliği nazara alınmalıdır. Böylece, bu konuda yeterli ve gerekli tüm soruşturma yapılarak uyuşmazlık konusu dönemin, hiçbir kuşku ve duraksamaya yer bırakmayacak biçimde çözümlenip; delillerin hep birlikte değerlendirilip, takdir edilerek, varılacak sonuç uyarınca bir karar verilmesi gerekir.
+O halde, Mahkemece, yapılacak iş; davalı işyerinin kapsamı, davalı işyerinde hangi işlerde çalıştığı, bu çalışmalarının ne kadar süreyle yapılabileceği, buna göre çalışmasının tam zamanlı çalışmayı gerektirip gerektirmediği, çalışmanın varlığı ve süresi yöntemince araştırılmalı, işverene ait işyerinde işe başladığı tarih açık ve net biçimde saptanmalı, uyuşmazlık konusu husus, hiçbir kuşku ve duraksamaya yer bırakmayacak biçimde çözümlenip; deliller hep birlikte değerlendirilip takdir edilerek, varılacak sonuç uyarınca bir karar verilmelidir.
+Mahkemenin, yukarıda açıklanan esaslar doğrultusunda araştırma yaparak elde edilecek sonuca göre karar vermesi gerekirken, eksik inceleme ve araştırma sonucunda, yazılı şekilde hüküm kurması, usul ve yasaya aykırı olup, bozma nedenidir.
+O hâlde, davacı vekilinin bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ : Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA, temyiz harcının istek halinde davacıya iadesine, 25.12.2014 gününde oybirliğiyle karar verildi.
