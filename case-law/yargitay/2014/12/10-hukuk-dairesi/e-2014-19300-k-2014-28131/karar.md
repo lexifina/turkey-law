@@ -1,0 +1,10 @@
+10. Hukuk Dairesi 2014/19300 E. , 2014/28131 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Hukuk (İş) Mahkemesi
+
+Dava, hizmet tespiti istemine ilişkindir.
+Mahkemece, ilamında belirtildiği şekilde davanın kısmen kabulüne karar verilmiştir.
+Hükmün, taraf vekilleri tarafından temyiz edilmesi üzerine, temyiz isteklerinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+Karar tarihinde yürürlükte bulunan Hukuk Usulü Muhakemeleri Kanunu'nun 388. ve 389. maddeleri (6100 sayılı Hukuk Muhakemeleri Kanunu'nun 297. maddesi) uyarınca, kararın anılan maddelerde tanımlanan unsurları taşıması ve “iki tarafa tahmil ve bahşedilen hakların şüphe ve tereddüdü mucip olmayacak surette gayet sarih ve açık yazılması gereklidir (taraflara yüklenen borç ve tanınan hakların, sıra numarası altında; açık, şüphe ve tereddüt uyandırmayacak şekilde gösterilmesi gereklidir)” yönündeki hükümlerinin, kararın yazımında dikkate alınmayarak, hükmün infazında tereddüt yaratacak şekilde, davacının tespitine karar verilen çalışmalarının başlangıç ve bitiş tarihlerinin infaza elverişli şekilde açıklanmaması, usul ve yasaya aykırı olup, bozma nedenidir.
+Ne var ki, bu aykırılığın giderilmesi yeniden yargılamayı gerektirmediğinden, hüküm bozulmamalı, 01.10.2011 tarihinde yürürlüğe giren 6100 sayılı Hukuk Muhakemeleri Kanunu’nun geçici 3. maddesi yollaması ile 1086 sayılı Hukuk Usulü Muhakemeleri Kanununun 438. maddesi gereğince düzeltilerek onanmalıdır.
+SONUÇ: Hüküm fıkrasının tespite ilişkin bendinin tamamen silinerek, yerine “Davanın kısmen kabulü ile, davacının davalı işveren adına kayıtlı 1025845.33 nolu işyerinde 01.04.2000-30.09.2008 tarihleri arasında Nisan-Eylül arasındaki 6 aylık dönemlerde asgari ücretle çalıştığının tespitine, tespit edilen dönemler içinde davalı işyerinden Kuruma bildirimi yapılan sürelerin dışlanmasına"” cümlesinin yazılmasına ve hükmün bu şekliyle DÜZELTİLEREK ONANMASINA, 25.12.2014 gününde oybirliğiyle karar verildi.
