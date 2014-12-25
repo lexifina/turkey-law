@@ -1,0 +1,31 @@
+22. Hukuk Dairesi 2014/34369 E. , 2014/37021 K.
+
+"İçtihat Metni"MAHKEMESİ : Bakırköy 9. İş Mahkemesi
+TARİHİ : 02/05/2013
+NUMARASI : 2011/618-2013/365
+
+DAVA : Davacı ile davalı arasındaki dava hakkında Bakırköy 9. İş Mahkemesinden verilen 02.05.2013 tarihli ve 2011/618 esas, 2013/365 sayılı karar Dairemizin 08.10.2013 tarihli, 2013/21883 esas, 2013/21189 karar sayılı ilamıyla ONANMASINA ve 07.03.2014 tarihli, 2014/3780 esas, 2014/5161 karar sayılı ilamıyla da dairemizce temyiz incelemesi sonucunda verilen kararda maddi hata saptanamadığı, maddi hataya dayandığı ileri sürülen hususun hukuki takdire ilişkin olduğu gerekçesiyle davacı vekilinin dilekçesinin REDDİNE karar verilmiştir. Davacı avukatınca kararın maddi hataya dayandığı gerekçesiyle ortadan kaldırılmasının istenmesi üzerine yapılan incelemede davalı işveren tarafından aynı işletmesel karar ile iş sözleşmesi feshedilen diğer işçilerin açtığı işe iade isteğinin reddine ilişkin emsal nitelikteki kararların Dairemiz tarafından temyiz veya maddi hata yönünden incelemesi yapılan dosyaların feshin geçerli sebebe dayanmadığı, davacıya başka bir görev teklif edilmediğinden fesin son çare ilkesine uyulmadığı gerekçesiyle davanın kabulü yönünde bozulduğu anlaşıldığından, Dairemizin anılan kararının maddi hataya dayandığı sonucuna varılmakla ortadan kaldırılmasına karar verildi. Dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten sonra dosya incelendi, gereği konuşulup düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+Davacı işçi, iş sözleşmesinin geçerli sebep olmadan işverence feshedildiğini ileri sürerek feshin geçersizliğine ve işe iadesine karar verilmesini, boşta geçen süre ücret ve diğer haklar ile işe başlatılmama halinde ödenmesi gereken tazminatın belirlenmesini istemiştir.
+Davalı vekili, davacının iş sözleşmesinin alınan işletmesel karar doğrultusunda feshedildiğini belirterek davanın reddine karar verilmesi gerektiğini savunmuştur.
+Mahkemece, davalının işletmesel karar sonucu istihdam fazlası işçilerin bir kısmını başka bir birimlerde görevlendirerek işletmesel kararı tutarlı bir şekilde uyguladığı, fesihten sonra davacının yapabileceği işlem için aynı nitelikte bir işçi istihdam edilmediği, feshin son çare ilkesine uyularak geçerli bir sebebe dayandığı gerekçesi ile davanın reddine karar verilmiştir.
+Karar davacı vekili tarafından temyiz edilmiştir.
+Taraflar arasında iş sözleşmesinin feshinin geçerli sebebe dayanıp dayanmadığı uyuşmazlık konusu olup, normatif dayanak 4857 sayılı İş Kanunu’nun 18 ve devamı maddeleridir.
+4857 sayılı İş Kanunu’nun 18. maddesine göre otuz veya daha fazla işçi çalıştıran işyerlerinde en az altı aylık kıdemi olan işçinin belirsiz süreli iş sözleşmesini fesheden işveren, işçinin yeterliliğinden veya davranışlarından ya da işletmenin, işyerinin veya işin gereklerinden kaynaklanan geçerli bir sebebe dayanmak zorundadır.
+İşletmenin, işyerinin veya işin gereklerinden kaynaklanan sebepler; sürüm ve satış olanaklarının azalması, talep ve sipariş azalması, enerji sıkıntısı, ülkede yaşanan ekonomik kriz, piyasada genel durgunluk, dış pazar kaybı, ham madde sıkıntısı gibi işin sürdürülmesini olanaksız hale getiren işyeri dışından kaynaklanan sebeplerle yeni çalışma yöntemlerinin uygulanması, işyerinin daraltılması, yeni teknolojinin uygulanması, işyerinin bazı bölümlerinin kapatılması ve bazı iş türlerinin kaldırılması gibi işyeri içi sebeplerdir.
+İşletmenin, işyerinin ve işin gereklerinden kaynaklanan sebeplerle sözleşmeyi feshetmek isteyen işverenin fesihten önce fazla çalışmaları kaldırmak, işçinin rızası ile çalışma süresini kısaltmak ve bunun için mümkün olduğu ölçüde esnek çalışma şekillerini geliştirmek, işi zamana yaymak, işçileri başka işlerde çalıştırmak, işçiyi yeniden eğiterek sorunu aşmak gibi varsa fesihten kaçınma olanaklarını kullanması, kısaca feshe son çare olarak Bakması gerekir.
+4857 sayılı Kanun’un 20. maddesinin ikinci fıkrasına göre feshin geçerli nedene dayandığını ispat yükümlülüğü işverene aittir. İşçi, feshin başka bir sebebe dayandığını iddia ettiği takdirde, bu iddiasını ispatla yükümlüdür.
+Dosya içeriğine göre, davalı işveren tarafından alınan işletmesel karar sonucunda oluşan işgücü fazlalığı sebebiyle geçerli sebeple iş sözleşmesinin feshedildiği gerekçesi ile davanın reddine karar verilmiş ise de, davacının çalıştığı işyerine fesihten sonra seksenbir yeni personel alındığı halde şoför operatör olan davacının yeni işe alınan bu işçilerin yapacağı işlerden birini yapıp yapmayacağı konusunda işverence bir değerlendirme yapılmadan diğer bir anlatımla feshin son çare ilkesine uyulmadan yapılan feshin geçersiz olduğu anlaşılmıştır.
+Dosyada mevcut delillere göre davalı işverenin işçi çıkarmada keyfi davrandığı, feshin geçerli sebebe dayanmadığı anlaşıldığından davanın kabulüne karar verilmesi gerekirken yazılı gerekçe ile reddi hatalı olmuştur.
+Belirtilen nedenlerle, 4857 sayılı Kanun'un 20. maddesinin 3. Fıkrası uyarınca, hükmün bozulmak suretiyle ortadan kaldırılması ve aşağıdaki gibi karar verilmesi gerekmiştir.
+HÜKÜM: Yukarıda belirtilen sebeplerle;
+1-Mahkemenin yukarıda tarih ve sayısı belirtilen kararının BOZULARAK ORTADAN KALDIRILMASINA,
+2-İşverence yapılan FESHİN GEÇERSİZLİĞİNE ve davacının İŞE İADESİNE,
+3-Davacının yasal sürede işe başvurmasına rağmen, işverenin süresi içinde işe başlatmaması halinde ödenmesi gereken tazminat miktarının fesih nedeni ve kıdemi dikkate alınarak dört aylık ücreti olarak belirlenmesine,
+4-Davacının işe iade için işverene süresi içinde başvurması halinde hak kazanılacak olan ve kararın kesinleşmesine kadar doğmuş bulunan en çok dört aylık ücret ve diğer haklarının davacıya ödenmesi gerektiğinin belirlenmesine, davacının işe başlatılması halinde varsa ödenen ihbar ve kıdem tazminatının bu alacaktan mahsubuna,
+5-Harç peşin alındığından yeniden alınmasına yer olmadığına,
+6-Davacı vekille temsil edildiğinden, karar tarihinde yürürlükte olan tarifeye göre 1.500,00 TL vekâlet ücretinin davalıdan alınıp davacıya verilmesine,
+7-Davacı tarafından yapılan 563,45 TL yargılama giderinin davalıdan alınıp davacıya verilmesine, davalının yaptığı yargılama giderinin üzerinde bırakılmasına,
+8-Peşin alınan temyiz harcının istek halinde ilgiliye iadesine, kesin olarak 25.12.2014 tarihinde oybirliği ile karar verildi.
