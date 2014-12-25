@@ -1,0 +1,16 @@
+23. Hukuk Dairesi 2014/3455 E. , 2014/8488 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Taraflar arasındaki sıra cetvelindeki sıraya şikayetin yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı şikayetin reddine yönelik olarak verilen hükmün süresi içinde şikayetçi vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+
+-K A R A R-
+
+Şikayetçi vekili, şikayet dışı borçlunun menkul mallarının satışından sonra düzenlenen sıra cetvelinde, şikayet olunanın alacağına birinci sırada yer verildiğini, oysa şikayet olunanın haczin konulduğu 02.02.2013 tarihinden itibaren altı ay içinde satış talep ederek satış avansını ödemememesi nedeniyle İİK m. 106 ve 110 hükmü uyarınca haczinin kalktığını ileri sürerek, 04.10.2013 tarhli sıra cetvelinin iptaline, haciz kalktığı için kendisine pay ayrılan şikayet olunan alacaklısı olduğu icra dosyasının sıradan çıkartılmasına ve satış bedelinin müvekkilinin takip dosyasına gönderilmesine karar verilmesini talep etmiştir.
+Şikayet olunan vekili, şikayetin reddini istemiştir.
+Mahkemece, iddia, savunma ve tüm dosya kapsamına göre; sıra cetveli yapılan ... 1.İcra Müdürlüğü'nün 2013/627 E. sayılı dosyasında 15.04.2013 tarihinde yasal altı aylık süre içinde satış istenilip satış avansının yatırıldığı, sıra cetvelinin usul ve yasaya uygun olduğu gerekçesiyle, şikayetin reddine karar verilmiştir.
+Kararı, şikayetçi vekili temyiz etmiştir.
+Şikayet, sıra cetvelinde sıraya ilişkindir.
+İİK'nın 6352 sayılı Kanun ile değişik 106. maddesi, "Alacaklı haczolunan mal taşınır ise hacizden itibaren altı ay, taşınmaz ise hacizden itibaren bir yıl içinde satılmasını isteyebilir." hükmünü; İİK'nın 110. maddesi, " Bir malın satılması kanuni müddet içinde istenmez veya icra müdürü tarafından verilecek karar gereği gerekli gider onbeş gün içinde depo edilmezse veya talep geri alınıp da kanuni müddet içinde yenilenmezse o mal üzerindeki haciz kalkar. " hükmünü içermektedir. Haciz düşse dahi icra takibi ayakta kalmaya devam eder.
+Somut olayda, şikayet olunanın alacaklı olduğu ... 1. İcra Müdürlüğü'nün 2013/627 Esas sayılı takip dosyasında 15.01.2013 tarihinde kambiyo senetlerine mahsus haciz yoluyla takibe başlandığı, ödeme emrinin 22.01.2013 tarihinde borçluya tebliğ edildiği, şikayet olunan tarafından 02.02.2013 tarihinde bedeli paylaşımı konu menkullere haciz konulduğu, altı aylık sürede satış istenip masraf yatılmadığı, satış talebinin 14.08.2013 tarihinde yapılıp avansın 18.09.2013 tarihinde yatırıldığı, buna göre haczinin düştüğü anlaşıldığından mahkemece şikayetin kabulüne karar verilmesi gerekirken, 15.04.2013 tarihli 56,85 TL. bedelli makbuzda, "Haciz, Teslim ve Satış Harcı" yazmakta ise de, makbuzun dayanağı bir satış talebi olmadığı ve makbuzun alacaklı vekilinin yeni haciz talebine yönelik olduğu gözardı edilerek, dosyada satış süresinde yapılmış bir satış talebinin bulunmadığı ve satış avansı yatırılmadığı halde aksinin kabulü ile şikayetin reddine karar verilmesi doğru olmamıştır.
+SONUÇ: Yukarıda açıklanan nedenlerle, şikayetçi vekilinin temyiz itirazlarının kabulü ile hükmün, şikayet olunan yararına BOZULMASINA, peşin harcın istek halinde iadesine, kararın tebliğinden itibaren 10 gün içerisinde karar düzeltme düzeltme yolu açık olmak üzere, 25.12.2014 tarihinde oybirliğiyle karar verildi.
