@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2014/9164 E. , 2014/16167 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kullanım kadastrosu sonucunda 101 ada 1485 parsel sayılı 36.683,85 metrekare yüzölçümündeki taşınmaz, beyanlar hanesine 6831 sayılı Yasa'nın .../B maddesi uyarınca Hazine adına orman sınırları dışına çıkarıldığı, ... oğlu ...'in kullanımında olduğu şerhi verilerek tarla niteliği ile Hazine adına tespit edilmiştir. Davacı Hazine taşınmazın hiç kimsenin fiili kullanımında olmayan boş yer olduğunu öne sürerek beyanlar hanesindeki kullanım şerhinin iptali istemiyle dava açmıştır. Mahkemece yapılan yargılama sonunda davanın 6292 sayılı Yasa'nın .... bendi gereğince durdurulmasına, çekişmeli taşınmaz hakkında hak sahipleri veya ilgililer tarafından bu kanunda belirtilen süreler içinde gerekli başvuruların yapılmaması veya başvuru yapılmasına rağmen yükümlülüklerin yerine getirilmemesi halinde davaya devam olunarak genel hükümlere göre karar verilmesine karar verilmiş; hüküm, davacı Hazine vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına,
+........2014 gününde oybirliği ile karar verildi.
