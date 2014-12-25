@@ -1,0 +1,8 @@
+12. Ceza Dairesi 2014/12307 E. , 2014/26653 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Trafik güvenliğini tehliye sokma
+Hüküm : CMK'nın 231/11. maddesine göre açıklanan; TCK'nın 179/2-3, 62, 53/1. maddeleri gereğince mahkumiyet
+
+Trafik güvenliğini tehlikeye sokma suçundan sanık hakkında yapılan yargılama sonucunda, Türk Ceza Kanunu'nun 179. maddesinin 3. fıkrası yollaması ile 2. fıkrası gereğince 3 ay hapis cezası ile cezalandırılmasına, 5271 sayılı Ceza Muhakemesi Kanunu'nun 231/5. maddesi gereğince sanık hakkındaki hükmün açıklanmasının geri bırakılmasına, aynı maddenin 8. fıkrası uyarınca 5 yıllık denetim süresine tâbi tutulmasına dair Ankara 21.Asliye Ceza Mahkemesinin 08/06/2011 tarihli ve 2011/191 E. 2011/341 K. sayılı, itiraz edilmeksizin 07/07/2011 tarihinde kesinleşen kararını müteakip sanığın, deneme süresi içerisinde 06/05/2012 tarihinde işlediği trafik güvenliğini tehlikeye sokma suçu nedeniyle, Ankara 5. Sulh Ceza Mahkemesinin 08/05/2013 tarihli ve 2012/664 E - 2013/1033 K sayılı temyiz edilmeksizin 23/05/2013 tarihinde kesinleşen 2.000 TL adli para cezasına hükmedilip durumun mahkemeye ihbarı üzerine, hükmün 5271 sayılı Ceza Muhakemesi Kanunu'nun 231/11. maddesi gereğince açıklanmasına dair Ankara 21. Asliye Ceza Mahkemesinin 30/12/2013 tarihli 2011/191 E. 2011/341 K. sayılı kararını kapsayan dosya incelendi;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın, bir nedene dayanmayan temyiz itirazlarının reddiyle, hükmün isteme uygun olarak ONANMASINA, 25.12.2014 tarihinde oybirliğiyle karar verildi.
