@@ -1,0 +1,11 @@
+10. Ceza Dairesi 2014/11156 E. , 2014/13920 K.
+
+"İçtihat Metni"
+Mahkeme : ERCİŞ Ağır Ceza Mahkemesi
+Suç : Uyuşturucu madde ticareti yapma
+Hükümler : Mahkûmiyet
+
+Dosya incelendi.
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ:
+Mahkemenin suç niteliğinin takdir ve tayininde bir isabetsizlik görülmediğinden tebliğnamedeki bozma düşüncesine iştirak edilmemiştir.
+Yargılama sürecindeki işlemlerin kanuna uygun olarak yapıldığı, aşamalarda ileri sürülen iddia ve savunmaların toplanan tüm delillerle birlikte gerekçeli kararda gösterilip tartışıldığı, vicdanî kanının dosya içindeki belge ve bilgilerle uyumlu olarak kesin verilere dayandırıldığı, eylemin sanıklar tarafından gerçekleştirildiğinin saptandığı, eyleme uyan suç tipi ile yaptırımların doğru biçimde belirlendiği anlaşıldığından; sanıklar ve müdafilerinin yerinde görülmeyen temyiz itirazlarının reddiyle, hükümlerin ONANMASINA, 26.12.2014 tarihinde oybirliğiyle karar verildi.
