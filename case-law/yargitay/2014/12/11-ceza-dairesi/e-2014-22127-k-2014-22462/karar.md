@@ -1,0 +1,4 @@
+11. Ceza Dairesi 2014/22127 E. , 2014/22462 K.
+
+"İçtihat Metni"Resmi belgede sahtecilik suçundan sanık ... ve arkadaşları hakkında yapılan yargılama sonunda, ... Asliye Ceza Mahkemesi ile ... Ağır Ceza Mahkemesi arasındaki olumsuz görev uyuşmazlığının giderilmesi, yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay Cumhuriyet Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği görüşüldü:
+2297 sayılı Yargıtay Yasası'nın 6545 sayılı Yasa ile değişik 14. maddesi ile Yargıtay Büyük Genel Kurulu'nun 17.07.2014 gün ve 2014/2 sayılı İşbölümüne ilişkin kararına göre,...Asliye Ceza Mahkemesi ile ... Ağır Ceza Mahkemesi arasında doğan olumsuz görev uyuşmazlığını inceleme görevi Yüksek 5. Ceza Dairesine ait olduğundan Dairemizin GÖREVSİZLİĞİNE, dosyanın görevli Daireye gönderilmesine, 26.12.2014 gününde oybirliğiyle karar verildi.
