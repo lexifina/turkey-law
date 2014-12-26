@@ -1,0 +1,17 @@
+14. Hukuk Dairesi 2014/11811 E. , 2014/14888 K.
+
+"İçtihat Metni"
+
+Davacı vekili tarafından, davalı aleyhine 20.04.2012 gününde verilen dilekçe ile önalım nedeniyle tapu iptali ve tescil istenmesi üzerine yapılan muhakeme sonunda; davanın kabulüne dair verilen 03.04.2014 günlü hükmün Yargıtayca, duruşmalı olarak incelenmesi davalı vekili tarafından istenilmekle, tayin olunan 23.12.2014 günü için yapılan tebligat üzerine temyiz eden davalı vekili Av. ... ile karşı taraftan davacı vekili Av. ... geldi. Açık duruşmaya başlandı. Süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra gelenlerin sözlü açıklamaları dinlendi duruşmanın bittiği bildirildi. İş karara bırakıldı. Bilahare dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+KA R A R
+Davacı, paydaşı olduğu 1 parsel sayılı taşınmazda dava dışı önceki paydaşın payını 01.03.2012 günü satış yoluyla davalıya devrettiğini, önalım hakkına engel olmak için bedelin yüksek gösterildiğini ileri sürerek, önalım nedeniyle payın adına tescilini istemiştir.
+Davalı, bedelde muvazaa bulunmadığını, davanın haksız kazanç sağlamak için açıldığını belirterek davanın reddini savunmuştur.
+Mahkemece, davanın kabulüne karar verilmiştir.
+Hükmü, davalı vekili temyiz etmiştir.
+1-Yapılan yargılamaya, toplanan deliller ve tüm dosya içeriğine göre davalı vekilinin aşağıdaki bendin dışındaki temyiz itirazları yerinde görülmemiş, reddi gerekmiştir.
+2-Dava, önalım hakkı nedeniyle dayalı tapu iptali ve tescil istemine ilişkindir.
+Önalım hakkı paylı mülkiyet hükümlerine tabi taşınmazlarda payın üçüncü kişiye satılması halinde, diğer paydaşlara o payı öncelikle satın alma yetkisi veren bir haktır. Bu hak paylı mülkiyet ilişkisi kurulduğu anda doğar ve payın üçüncü kişiye satılması ile kullanılabilir hale gelir.
+
+Önalım hakkının kullanılmasıyla bu hakkı kullanan paydaş ile alıcı arasında kapsam ve şartları satıcı ile davalı arasında yapılan sözleşmenin aynı olan bir satım ilişkisi kurulmuş olur. Önalım bedeli tapuda gösterilen satış bedeli ile davalı tarafından ödenen harç ve masrafların toplamından ibarettir.
+Somut uyuşmazlıkta, 1 parsel sayılı taşınmazda çekişme konusu 18671/426800 pay dava dışı paydaş tarafından 01.03.2012 tarihinde 670.000 TL bedelle davalıya satış yoluyla devredilmiştir. Davalı satış bedeli dışında 11.055 TL harç ve 162,50 TL döner sermaye bedeli ödemiştir. Toplam önalım bedeli 681.217,50 TL olup, davacı 692.587,50 TL depo etmiştir. Ancak, mahkemece davalıya 670.000 TL bedelin ödenmesine karar verilmiştir. Bu nedenle, davalıya depo edilen bedelden 681.217,50 TL bedelin ödenmesine karar verilmesi gerekirken 670.000 TL bedelin ödenmesine karar verilmesi doğru görülmemiş ise de bu husus kararın bozulmasını ve yeniden yargılama yapılmasını gerektirmediğinden HUMK’nın 438/7 maddesi gereğince hüküm sonucunun aşağıdaki şekilde düzeltilerek onanmasına karar vermek gerekmiştir.
+SONUÇ: Yukarıda (1.) bentte açıklanan nedenlerle davalı vekilinin diğer temyiz itirazlarının reddine; (2.) bentte açıklanan nedenlerle davalı vekilinin temyiz itirazlarının kabulü ile hüküm fıkrasının ikinci bendinin birinci satırında yer alan “670.000” rakamının hükümden çıkarılarak yerine “681.217,50” rakamının yazılmasına, hükmün DÜZELTİLMİŞ ve değiştirilmiş bu şekli ile ONANMASINA, 1.100 TL Yargıtay duruşma vekalet ücretinin davacıdan alınarak davalıya verilmesine, peşin yatırılan harcın istek halinde yatırana iadesine, işbu kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere, 26.12.2014 tarihinde oybirliği ile karar verildi.
