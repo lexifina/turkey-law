@@ -1,0 +1,4 @@
+16. Hukuk Dairesi 2014/12469 E. , 2014/16363 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+Davaya konu taşınmazın kadastro tespiti 26.07.1956 tarihinde yapılmış olup, davacı taraf kadastro tespit tarihinden sonra düzenlenen 28.01.1980 tarihli harici senede dayanmaktadır. Dava, kadastro tespiti sonrası nedenden kaynaklanan tapu iptal ve tescil isteğine ilişkindir. Davanın açıklanan bu niteliğine göre temyiz inceleme görevi, Yargıtay Büyük Genel Kurulu'nun ....07.2014 gün ve ... sayılı iş bölümü kararı uyarınca Yargıtay .... Hukuk Dairesine ait bulunmaktadır. Ancak, .... Hukuk Dairesi Başkanlığı tarafından dosyanın ....06.2014 tarih, 2014/13697-13506 sayılı kararı ile Dairemize gönderildiği anlaşılmakla, görevli Dairenin belirlenmesi için dosyanın Yargıtay Hukuk Daireleri Başkanlar Kuruluna GÖNDERİLMESİNE, 29.....2014 gününde oybirliğiyle karar verildi.
