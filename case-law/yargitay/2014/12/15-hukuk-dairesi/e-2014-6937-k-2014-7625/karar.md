@@ -1,0 +1,10 @@
+15. Hukuk Dairesi 2014/6937 E. , 2014/7625 K.
+
+"İçtihat Metni"
+Davacı-birleşen davalar davalısı ... Otomativ San. ve Tic. A.Ş. ile davalı-birleşen davalar davacısı Fosfor İletişim Tanıtım Ltd.Şti. arasındaki davadan dolayı .... Asliye Ticaret Mahkemesince verilen 07.04.2014 tarih ve 2010/582-2014/116 sayılı hüküm taraf vekillerince temyiz edilmiş, davalı-birleşen davalar davacısı vekili tarafından duruşma istenmiş olmakla duruşma için tayin edilen günde davacı-birleşen davalar davalısı vekili Avukat Sinem Karataş ile davalı-birleşen davalar davacısı vekili Avukat ... geldi. Hazır bulunan taraflar avukatları dinlendikten sonra vaktin darlığından ötürü işin incelenerek karara bağlanması başka güne bırakılmıştı. Bu kere dosyadaki kağıtlar okunduktan sonra işin gereği konuşulup düşünüldü:
+
+- K A R A R -
+
+Mahalli mahkemesince verilen karar temyiz edildiğinden dosya Dairemize gönderilmiş olmakla, yapılan inceleme sonucu;
+Davacı-birleşen davalar davalısı vekilince sunulan temyiz dilekçesi içeriğinden, hem asıl davada hem de birleşen davalarda verilen kararının temyiz edildiği anlaşılmaktadır. Asıl ve birleşen davalar birbirinden bağımsız davalar olup, her bir kararın temyiz incelemesinin yapılabilmesi için ayrı ayrı temyiz harçlarının yatırılması zorunludur. Uyuşmazlığın tek dosya üzerinden çözüme kavuşturulması da, bu davaların bağımsız niteliklerinin ortadan kalkmasına neden olmaz. Buna karşılık, asıl ve birleşen davalarda ayrı ayrı verilen kararları temyiz eden davacı-birleşen davalar davalısından 22.05.2014 tarihli makbuz ile tek temyiz yoluna başvuru harcı alınmıştır. Birleşen her dosya için alınması gerekli 123,60 TL maktu temyiz başvuru harcı alınmamıştır. Bu nedenle, 6100 sayılı HMK’nın geçici 3. maddesi yollamasıyla 1086 sayılı HUMK’nın 434/III. maddesinde gösterilen prosedürün uygulanması suretiyle davacı-birleşen davalar davalısı tarafından eksik yatırılan toplam (123,60 TL x 5) 618,00 TL harcın ikmâlinin sağlanması, ondan sonra dosyanın Dairemize gönderilmesi için mahalline geri çevrilmesi gerekmiştir.
+SONUÇ:Yukarıda açıklanan nedenlerle dosyanın mahalline GERİ ÇEVRİLMESİNE 29.12.2014 gününde oybirliğiyle karar verildi.
