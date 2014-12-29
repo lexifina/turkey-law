@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2014/10899 E. , 2014/16276 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Uygulama kadastrosu sırasında ... Köyü çalışma alanında bulunan ve tapuda Hazine adına kayıtlı bulunan eski 311 ada 34 parsel sayılı ....779,92 metrekare yüzölçümündeki taşınmaz, 311 ada 34 parsel numarasıyla ve ....451,65 metrekare yüzölçümlü olarak, eski 311 ada ... parsel sayılı ....175,98 metrekare yüzölçümündeki taşınmaz, 311 ada ... parsel numarasıyla ve ....983.32 metrekare yüzölçümlü olarak tespit edilmiştir. Davacı Hazine, uygulama kadastrosu sırasında kendisine ait taşınmazın yüzölçümünün eksildiği ve eksikliğin davalıya ait 311 ada ... parsel sayılı taşınmazdan kaynaklandığı iddiasına dayanarak dava açmıştır. Mahkemece yapılan yargılama sonunda davanın 30 günlük askı ilan süresi içerisinde açılmadığından görev yönünden reddine, mahkemenin görevsizliğine, görevli ve yetkili mahkemenin ... Asliye Hukuk Mahkemesi olduğuna, karar verilmiş; hüküm, davacı vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına,
+29.....2014 gününde oybirliği ile karar verildi.
