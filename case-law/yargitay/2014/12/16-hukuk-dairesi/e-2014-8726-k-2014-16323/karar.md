@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2014/8726 E. , 2014/16323 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ : TAPU İPTALİ VE TESCİL
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sonucu ... Köyü çalışma alanında bulunan 101 ada 162 parsel sayılı ....233 metrekare yüzölçümündeki taşınmaz, satın alma ve kazandırıcı zamanaşımı zilyetliği nedeniyle .... ... adına tespit ve tescil edilmiştir. Davacı ..., miras yoluyla gelen hakka dayanarak miras payına yönelik olarak tapu iptal ve tescil istemiyle dava açmış, yargılama sırasında ........2012 tarihli dilekçesiyle davasını ıslah ederek çekişmeli taşınmazın muris .... mirasçıları adına tescilini talep etmiştir. Mahkemece yapılan yargılama sonunda davanın kabulüne, çekişmeli 101 ada 162 parsel sayılı taşınmazın tapu kaydının iptali ile muris ... ... mirasçıları adına payları oranında tapuya tesciline karar verilmiş; hüküm, davalı ... ... mirasçıları ... ve paydaşları vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı bakiye temyiz karar harcının temyiz edenlerden alınmasına, 29.....2014 gününde oybirliğiyle karar verildi.
