@@ -1,0 +1,9 @@
+16. Hukuk Dairesi 2014/15845 E. , 2014/16475 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :KADASTRO MAHKEMESİ
+DAVA TÜRÜ : UYGULAMA KADASTROSU
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Uygulama kadastrosu sırasında Beyağıl Köyü çalışma alanında bulunan ve tapuda davalı ... adına kayıtlı bulunan eski 381 parsel sayılı 1663 metrekare yüzölçümündeki taşınmaz, 190 ada ... parsel numarasıyla ve ....014,... metrekare yüzölçümlü olarak; davacı ... adına tapuda kayıtlı bulunan eski 375 parsel sayılı 11309 metrekare yüzölçümündeki taşınmaz, 190 ada ... parsel numarasıyla ve ....705,... metrekare yüzölçümlü olarak tespit edilmiştir. Davacı ..., uygulama kadastrosu sırasında kendisine ait taşınmaz içerisinde bulunan 250 metrekare yüzölçümündeki fiili yolun davalıya ait 190 ada ... parsel sayılı taşınmazda gösterildiği iddiası ve bu bölümün kendi taşınmazına eklenmesi istemiyle dava açmıştır. Mahkemece yapılan yargılama sonunda davanın kısmen kabulüne, dava konusu 190 ada ... ve ... parsel sayılı taşınmazların uygulama tespitlerinin iptali ile 190 ada ... parsel sayılı taşınmazın zeminindeki yolun bu parsele eklenmek suretiyle ....846,81 metrekare, 190 ada ... parsel sayılı taşınmazın ise ....872,55 metrekare yüzölçümüyle tapuya kayıt ve tesciline karar verilmiş; hüküm, davalı ... tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, temyiz karar harcı peşin yatırıldığından harç alınmasına yer olmadığına, 30.....2014 gününde oybirliği ile karar verildi.
