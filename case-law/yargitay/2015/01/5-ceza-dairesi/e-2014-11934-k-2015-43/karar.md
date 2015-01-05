@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2014/11934 E. , 2015/43 K.
+
+"İçtihat Metni"Tebliğname No : 5 - 2014/234626
+
+Tehlikeli maddeleri izinsiz olarak bulundurma veya el değiştirme, silahlı terör örgütüne üye olma, kanuna aykırı toplantı ve yürüyüşlere silahsız katılarak ihtara rağmen dağılmama ve görevi yaptırmamak için direnme suçlarından sanıklar Bahattin Akkolu ve V.. S..'ın yapılan yargılanmaları sırasında; Şırnak Ağır Ceza Mahkemesiyle Cizre Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine, kabul edilen iddianame tarihine ve Cizre Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Şırnak Ağır Ceza Mahkemesinin 09/04/2014 gün ve 2014/170 E. 2014/180 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, tutuklanma tarihi, sevk maddeleri ve CMK'nın 102/2. maddesindeki sürenin aşılmamış olması nazara alındığında sanık V.. S..'ın tutukluluk incelemesinin mahallinde değerlendirilmesine, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 05/01/2015 tarihinde oybirliğiyle karar verildi.
