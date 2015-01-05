@@ -1,0 +1,10 @@
+11. Ceza Dairesi 2013/2192 E. , 2015/56 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : Mahkumiyet
+
+Hükümde gösterilmemiş ise de, kasıtlı suçtan hapis cezasına mahkûmiyetin kanuni sonucu olan 5237 sayılı TCK'nun 53/1. fıkrasında yazılı hak yoksunluklarının infaz aşamasında gözetilmesi mümkün görülmüştür.
+Yapılan duruşmaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma neticelerine uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre sanık müdafiinin yerinde görülmeyen sair temyiz itirazlarının reddine; ancak:
+Ayrıntısı Yargıtay Ceza Genel Kurulunun 23.02.2010 gün ve 6-230/32 Esas-Karar sayılı kararında da belirtildiği üzere, 5237 sayılı TCK’nun 51/3. maddesindeki deneme süresinin kazanılmış hakka konu olamayacağı cihetle, cezası ertelenen sanık hakkındaki deneme süresinin alt sınırının mahkum olunan ceza süresinden az olamayacağının gözetilmemesi,
+Yasaya aykırı ise de; yeniden duruşma yapılmasını gerektirmeyen bu hususun 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nun 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, hüküm fıkrasının 5237 sayılı TCK’nun 51/3. maddesinin uygulanmasına ilişkin bölümde yer alan “1 yıl” ibaresi çıkartılıp yerine “1 yıl 8 ay” denilmek suretiyle sair yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 05.01.2015 gününde oybirliği ile karar verildi.
