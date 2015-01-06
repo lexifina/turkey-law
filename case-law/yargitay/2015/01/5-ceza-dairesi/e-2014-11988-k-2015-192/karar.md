@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2014/11988 E. , 2015/192 K.
+
+"İçtihat Metni"Tebliğname No : 5 - 2014/233622 TUTUKLU
+
+Silahlı terör örgütü faaliyeti çerçevesinde tasarlayarak öldürme, kasten öldürmeye teşebbüs, silahlı terör örgütüne üye olma ve devletin birliğini ve ülke bütünlüğünü bozma suçlarından sanık V.. C..'ın yapılan yargılanması sırasında; Yüksekova Ağır Ceza Mahkemesiyle Hakkari 1. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Yüksekova Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Hakkari 1. Ağır Ceza Mahkemesinin 22/04/2014 gün ve 2014/139 E. 2014/273 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, tutuklanma tarihi, sevk maddeleri ve CMK'nın 102/2. maddesindeki sürenin aşılmamış olması nazara alındığında sanığın tutukluluk halinin devamına, bu konuda yapılan itirazın ise mahallinde mahkemesince değerlendirilmesine, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 06/01/2015 tarihinde oybirliğiyle karar verildi.
