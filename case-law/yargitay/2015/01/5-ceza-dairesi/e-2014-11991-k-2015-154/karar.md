@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2014/11991 E. , 2015/154 K.
+
+"İçtihat Metni"Tebliğname No : 5 - 2014/229058
+
+5411 sayılı Kanuna muhalefet suçundan sanık Ö.. Ö.. ve suç ortaklarının yapılan yargılanmaları sırasında; Balıkesir 1. Ağır Ceza Mahkemesiyle Balıkesir 2. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü;
+Dairemizin 16/11/2009 gün 2009/10510 E. 2009/12495 K. sayılı ilamı ile Balıkesir 1. Ağır Ceza Mahkemesinin 12/01/2009 gün ve 2004/98 E. 2009/1 K. sayılı görevsizlik kararının kaldırılmasına karar verildiği, söz konusu dosyanın mahkemece yeniden görüşülmek üzere dairemize gönderildiği anlaşılmışsa da halen geçerliliğini sürdüren 10/06/1942 gün ve 26-16 sayılı Yargıtay İçtihadı Birleştirme Kurulu Kararı ile dairemizce de benimsenen Yargıtay Ceza Genel Kurulunun 23/05/2000 gün ve 111-117; 27/12/2011 gün ve 2010/1-158 E. 2011/296 K. sayılı Kararlarında vurgulandığı gibi merci tayini kararları kesin olup tekrar değerlendirme konusu yapılamayacağından istemin reddine, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 06/01/2015 tarihinde oybirliğiyle karar verildi.
