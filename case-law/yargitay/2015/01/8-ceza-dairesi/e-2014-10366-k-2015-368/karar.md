@@ -1,0 +1,16 @@
+8. Ceza Dairesi 2014/10366 E. , 2015/368 K.
+
+"İçtihat Metni"
+6136 sayılı Yasaya aykırılık suçundan sanık ... hakkında 11.05.2010 tarihli verilen hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırı- larak hükmün açıklanmasına ve 6136 sayılı Yasanın 13/1. madde ve fıkrası uyarınca hükümlülüğüne dair; ... Asliye Ceza Mahkemesinin 03.06.2013 gün, 2009/1098 esas, 2010/242 ek karar sayılı hükmün süresi içinde Yargıtay'ca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı C.Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+
+Gereği görüşülüp düşünüldü:
+
+1- CMK.nun 231/11. maddesine göre hükmün açıklanmasına yönelik kararda; hükmün açıklanmasının geri bırakılmasına ilişkin ilk hükmün ortadan kalkması nedeniyle Türkiye Cumhuriyeti Anayasa'sının 141/3, CMK.nun 34 ve 230. maddeleri uyarınca yeni hükmün gerekçesinde, iddia ve savunmada ileri sürülen görüşlerin yazılması, kanıtların tartışılarak değerlendirilmesi, hükme esas alınan ve reddedilen kanıtlar ile mahkemece ulaşılan kanaatin, sanığın suç oluşturduğu veya oluşturmadığı sabit görülen fiilin belirtilmesi ve bu fiilin nitelendirilmesinin yapılması suretiyle infazı kabil bir hüküm kurulması gerekirken, gerekçesiz olarak ve hükmün açıklanması geri bırakılan karara atıf yapılmak suretiyle hüküm kurulması,
+
+2- Kabul ve uygulamaya göre de;
+
+a) Dosyada mevcut ekspertiz ve ... Kurumu raporlarına göre; suça konu silahın gaz ayırıcı parçasının ortasında boşluk bulunan dairesel yapıda olduğu, ses ve gaz fişeklerini istimal edebildiği gibi aynı ölçüleri haiz el yapımı özel nitelikte fişekleri de atabileceğinin tespit edilmesi ve silahla birlikte ele geçen fişeklerin ses fişeği olduğunun anlaşılması karşısında; davaya konu gaz tabancasının marka, model ve üretim yılı tespit edilerek... ve ... Bakanlığından marka, model ve üretim yılı itibariyle bu silahın mevcut haliyle üretilmesine izin verilip verilmediği sorulup, bu silahların üretim şeması getirtilip, üretim şemasının temin edilememesi halinde suça konu silahın gaz ayırıcı parçasının fotoğrafları, faturası ve dosyadaki ... Raporu ve ... Raporu eklenip üretici firmadan gaz ayırıcı parçanın mevcut şekli ile imal edilip edilmediği, izne uygun imalattan sonra gaz ayırıcı parça üzerinde mermi çekirdeği geçişine imkan verecek şekilde tadilat yapılıp yapılmadığı sorulup dosya kül halinde yeniden ... Kurumu'na gönderilerek silahın üretim izni verilen orjinal haline uygun şekilde bilye geçişine imkan verecek nitelikte gaz ayırıcı parçasının tadil edilip edil- mediğine dair alınacak bir rapor ile 6136 sayılı Yasa kapsamında kalıp kalmadığı hususu kesin olarak saptandıktan sonra sonucuna göre sanığın hukuki durumunun tayin ve takdiri gerektiği gözetilmeden, eksik araştırma ile yazılı biçimde hüküm kurulması,
+
+b) Sanık hakkında 6136 sayılı yasanın 13.maddesinin 1.fıkrası uyarınca dava açıldığı ve mahkumiyet kararı verildiği halde, hüküm fıkrasında "ızrar" suçu yazıl- mak suretiyle çelişkiye neden olunması,
+
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca uygu- lanması gereken 1412 sayılı CMUK.nun 321. maddesi gereğince (BOZULMASINA), 07.01.2015 gününde oybirliğiyle karar verildi.
