@@ -1,0 +1,15 @@
+8. Ceza Dairesi 2014/8220 E. , 2015/401 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Ceza Mahkemesi
+SUÇ : 6136 sayılı Yasaya aykırılık
+HÜKÜM : Hükümlülük ve müsadere
+
+Gereği görüşülüp düşünüldü:
+
+1- Sanığın, silahı bulup eve getirdiğini beyan etmesi karşısında eyleminin 6136 sayılı Yasanın 13/1. maddesinde düzenlenen yasak nitelikte silah taşıma suçunu oluşturup oluşturmayacağına ilişkin delilleri takdir, tartışma ve davaya bakma görevinin, anılan maddedeki hapis cezasının üst sınırına göre 5235 sayılı Yasanın 11. maddesi uyarınca asliye ceza mahkemesine ait bulunduğu gözetilerek görevsizlik kararı verilmesi gerekirken, yargılamaya devamla yazılı biçimde hüküm kurulmuş ise de; 28.06.2014 tarihli Resmi Gazete'de yayımlanan 6545 sayılı Kanunun 84. maddesi ile 5320 sayılı Ka- nuna eklenen geçici 6. madde ile sulh ceza mahkemelerinin kaldırıldığı gözetilerek asliye ceza mahkemesince değerlendirme yapılmasında zorunluluk bulunması,
+2- Kabul ve uygulamaya göre de;
+a- Sanığın evinde eşi tarafından teslim edilen tabancanın ekspertiz raporuna göre imal niteliklerini koruduğu, mevcut haliyle ses-gaz fişeği atan tabancalarda kullanılmak üzere imal edilmiş mermi çekirdeği unsuru ihtiva etmeyen ses-gaz fişeği iken sonradan uç kısımlarına kurşun parçası ya da saçma tanesi yerleştirilmek suretiyle özel nitelikteki bir ateşli silah fişeği durumuna dönüştürülmüş fişekleri de atabileceğinin belirtilmesi, ancak tabancayla birlikte ele geçirilen merminin ses fişeği olması karşısında; davaya konu gaz tabancasının marka, model ve üretim yılı tespit edilerek... ve ... Bakanlığından marka, model ve üretim yılı itibariyle bu silahın mevcut haliyle üretilmesine izin verilip verilmediği sorulup, bu silahların üretim şeması getirtilip, üretim şemasının temin edilememesi halinde suça konu silahın gaz ayırıcı parçasının fotoğrafları, varsa faturası ve dosyadaki polis kriminal raporu eklenip üretici firmadan gaz ayırıcı parçanın mevcut şekli ile imal edilip edilmediği, izne uygun imalattan sonra gaz ayırıcı parça üzerinde mermi çekirdeği geçişine imkan verecek şekilde tadilat yapılıp yapılmadığı sorulup dosya kül halinde ... Kurumu'na gönderilerek silahın üretim izni verilen orjinal haline uygun şekilde bilye geçişine imkan verecek nitelikte gaz ayırıcı parçasının tadil edilip edilmediğine dair alınacak bir rapor ile 6136 sayılı Yasa kapsamında kalıp kalmadığı hususu kesin olarak saptandıktan sonra sonucuna göre sanığın hukuki durumunun tayin ve takdiri gerektiği gözetilmeden, eksik araştırma ile yazılı biçimde hüküm kurulması,
+
+b- 6136 sayılı Yasanın 13/3. madde ve fıkrası uyarınca hüküm kurulurken alt sınırdan ceza tayin edildiği belirtildiği halde, hapis cezası yanında verilen adli para cezasına esas alınan birim gün sayısının 25 gün yerine, 30 gün olarak belirlenmesi suretiyle fazla ceza tayini,
+
+Yasaya aykırı, C.Savcısı ile sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi gereğince (BOZULMASINA), 07.01.2015 günü oybirliğiyle karar verildi.
