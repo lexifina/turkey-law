@@ -1,0 +1,5 @@
+11. Ceza Dairesi 2014/21755 E. , 2015/167 K.
+
+"İçtihat Metni"
+Resmi belgede sahtecilik suçundan sanık ... hakkında yapılan yargılama sonucunda; sanığın “resmi belgede sahtecilik” suçundan mahkumiyetine ilişkin... Asliye Ceza Mahkemesinin 06/04/2010 gün ve 2010/26 Esas, 2010/31 Karar sayılı hükmün sanık tarafından temyizi üzerine verilen Dairemizin 07/11/2014 gün ve 2012/30232 Esas, 2014/18679 Karar sayılı kararına karşı Yargıtay Cumhuriyet Başsavcılığının 27.11.2014 tarihli vaki itirazı üzerine dosya Dairemize gönderilmekle incelenerek gereği görüşüldü:
+Dosya içeriği ve Dairemizin kararındaki gerekçeye göre Yargıtay Cumhuriyet Başsavcılığının itirazı yerinde görülmediğinden KARARIN DÜZELTİLMESİNE YER OLMADIĞINA, 6352 sayılı Yasa ile değişik 5271 sayılı CMK'nun 308/3. maddesi uyarınca itiraz konusunda karar verilmek üzere dosyanın YARGITAY CEZA GENEL KURULUNA gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 07.01.2015 gününde oyçokluğuyla karar verildi.07.11.2014 tarihli karara karşı bildirmiş olduğum gerekçelerle itirazın kabul edilmesi gerektiği düşüncesiyle çoğunluk görüşüne katılmıyorum.
