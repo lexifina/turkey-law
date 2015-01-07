@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2014/12142 E. , 2015/336 K.
+
+"İçtihat Metni"Tebliğname No : 5 - 2014/204423
+
+Nitelikli dolandırıcılık ve sahtecilik suçlarından sanık H.. K..'nin yapılan yargılanması sırasında; Kütahya 1. Ağır Ceza Mahkemesiyle Uşak 1. Ağır Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine ve iddianamelerde olayların anlatılış biçimine göre her iki mahkemenin dava dosyaları arasında şahsi, hukuki ve fiili irtibat bulunmadığı, davaların birlikte yürütülmesinde yarar bulunmadığı, ayrı ayrı görülmelerinin mümkün olduğu anlaşılmakla, Kütahya 1. Ağır Ceza Mahkemesinin 2009/270 Esas sayılı dava dosyası ile Uşak 1. Ağır Ceza Mahkemesinin 2010/75 Esas sayılı dava dosyalarının BİRLEŞTİRİLMESİNE YER OLMADIĞINA, Kütahya 1. Ağır Ceza Mahkemesinin 05/11/2013 gün 2009/270 Esas sayılı BİRLEŞTİRME KARARININ KALDIRILMASINA, davaların ayrı ayrı yürütülmesine, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 07/01/2015 tarihinde oybirliğiyle karar verildi.
