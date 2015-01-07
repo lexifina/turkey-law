@@ -1,0 +1,7 @@
+5. Ceza Dairesi 2014/11707 E. , 2015/274 K.
+
+"İçtihat Metni"Tebliğname No : 5 - 2014/185831
+
+3568 sayılı Kanuna aykırılık suçundan sanıklar Y.. K.. ve S.. K..'nun yapılan yargılanmaları sırasında; İzmir 2. Ağır Ceza Mahkemesiyle İzmir 8. Sulh Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İzmir 2. Ağır Ceza Mahkemesinin, İzmir 8. Sulh Ceza Mahkemesinin birleştirme kararı üzerine verdiği 24/02/2014 gün ve 2014/87 Esas sayılı görevsizlik kararının mahiyeti itibariyle birleştirmeye yer olmadığına dair karar niteliğinde olduğu gözetilerek yapılan incelemede;
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine göre her iki mahkemenin dava dosyaları arasında sanıkları ve suçları yönünden şahsi, hukuki ve filili irtibat bulunmadığı anlaşılmakla, davaların birlikte yürütülmesinde yarar görülmediğinden, İzmir 2. Ağır Ceza Mahkemesinin 2013/100 Esas sayılı dava dosyası ile İzmir 8. Sulh Ceza Mahkemesinin 2013/612 Esas sayılı dava doslarınının BİRLEŞTİRİLMESİNE YER OLMADIĞINA, davaların ayrı ayrı yürütülmesine, İzmir 8. Sulh Ceza Mahkemesinin 26/12/2013 gün ve 2013/612 Esas, 2013/1256 Karar sayılı BİRLEŞTİRME KARARININ KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 07/01/2015 tarihinde oybirliğiyle karar verildi.
