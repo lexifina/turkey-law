@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2014/18591 E. , 2015/220 K.
+
+"İçtihat Metni"MAHKEMESİ : Ağır Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : Zamanaşımı nedeniyle düşme
+
+"...”nin müdürü olan sanık... ile bu şirketin ... müşaviri olan sanık ...'ın fikir ve eylem birliği içerisinde hareketle 27.04.2004 günlü gümrük giriş beyannamesinin sahte olarak düzenlenmesini sağladıklarının iddia ve kabul edildiği olayda, 04.11.1999 gün ve 23866 sayılı Resmi Gazete'de yayımlanıp 04.02.2000 tarihinden geçerli olan ve suç tarihinde yürürlükte bulunan 4458 sayılı Gümrük Kanunu'nun geçici 6. madde 6. fıkra hükmüne göre "... müşavirleri ve ... müşavir yardımcıları, görevleri sırasında veya görevleri sebebiyle işledikleri suçlardan dolayı fiillerinin niteliğine göre Türk Ceza Kanunu'nun devlet memurlarına ait hükümleri uyarınca cezalandırılır" hükmü karşısında; ... müşaviri olan sanık ...'ın görevi gereği imzaladığı belgeler nedeniyle üzerine atılı suçun sübutu halinde suç tarihinde yürürlükte bulunan 765 sayılı TCK'nun 339/1. (5237 sayılı TCK'nun 204/2.) maddesinde yaptırıma bağlanan memurun resmi belgede sahteciliği suçunu oluşturacağı, memur olmayan sanık ...'in de bu eyleme iştirak ettiğinin kabulü gerekeceği ve bu suç bakımından zamanaşımının gerçekleşmediği gözetilmeden yargılamaya devamla davanın esası hakkında bir karar verilmesi gerekirken suç vasfında yanılgıya düşülerek davanın zamanaşımı nedeniyle düşürülmesine karar verilmesi,
+Yasaya aykırı, katılan vekilinin temyiz itirazları bu nedenle yerinde görüldüğünden hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 08.01.2015 gününde oybirliği ile karar verildi.
