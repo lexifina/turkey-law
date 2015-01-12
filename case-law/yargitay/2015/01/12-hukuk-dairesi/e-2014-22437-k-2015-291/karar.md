@@ -1,0 +1,11 @@
+12. Hukuk Dairesi 2014/22437 E. , 2015/291 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki borçlu tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi.... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+Alacaklı tarafından kambiyo senetlerine mahsus haciz yolu ile başlatılan icra takibinde, borçlu icra mahkemesine başvurusunda.... ili, ... ilçesi,... Mahallesi,... Ada..Parselde bulunan .. ve .. numaralı bağımsız bölümler üzerinde meskeniyet şikayetinde bulunarak adı geçen taşınmazlardaki hacizlerin kaldırılmasını talep etmiş, mahkemece, şikayet, keşif avansının süresinde yatırılmaması nedeniyle reddedilmiştir.
+İİK’nun 82/12. maddesi gereğince, borçlunun “haline münasip” evi haczedilemez. Borçlunun birden çok taşınmazı olması halinde ise bunlardan yalnızca biri hakkında meskeniyet şikâyetinde bulunulabilir.
+Somut olayda; borçlu tarafından, şikayete konu takip dosyasında haczedilen .... ili, ... ilçesi, .... Mahallesi,...Ada,.. Parselde bulunan taşınmaz üzerinde de .... İcra Hukuk Mahkemesi'nin 2011/340-849 sayılı dosyası ile meskeniyet şikayetinde bulunulduğu görülmektedir.
+Bu durumda, borçlu tercih hakkını daha önceden aynı takip dosyasında meskeniyet iddia ettiği... parsel sayılı taşınmaz yönünden kullanmış olup, işbu şikayete konu...Ada...Parselde bulunan.. ve ... numaralı bağımsız bölümlere ilişkin meskeniyet iddiasının dinlenme olanağı bulunmamaktadır.
+O halde mahkemece açıklanan nedenle şikayetin reddi gerekirken, bu hususun gözardı edilerek farklı gerekçe ile hüküm tesisi isabetsiz ise de, sonuçta istem reddedildiğinden sonucu doğru mahkeme kararının onanması gerekmiştir.
+SONUÇ: Borçlunun temyiz itirazlarının reddi ile sonucu doğru mahkeme kararının yukarıda yazılı nedenlerle İİK.'nun 366. ve HUMK. 438. maddeleri uyarınca (ONANMASINA), alınması gereken 27,70 TL temyiz harcından, evvelce alınan harç varsa mahsubu ile eksik harcın temyiz edenden tahsiline, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 12.01.2015 gününde oybirliğiyle karar verildi.
