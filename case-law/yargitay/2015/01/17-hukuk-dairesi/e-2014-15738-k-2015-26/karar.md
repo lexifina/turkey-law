@@ -1,0 +1,5 @@
+17. Hukuk Dairesi 2014/15738 E. , 2015/26 K.
+
+"İçtihat Metni"Davacı ... ile davalılar ...., ... arasındaki dava hakkında ...Asliye Ticaret Mahkemesinden verilen 18.7.2013 gün ve 2013/22-197 E/K. Karar sayılı hüküm Dairemizin 08.4.2014 gün ve 2013/18476-2014/5389 E/K. sayılı kararı ile onanmasına karar verilmişti. Süresi içinde davalı sigorta şirketi vekili ile davacı vekili tarafından kararın düzeltilmesi istenilmiş olmakla, dosya incelendi, gereği düşünüldü;
+- K A R A R -
+Dosya içeriğine, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre, 6100 Sayılı HMK.nun geçici 3. maddesinin 2. fıkrası delaletiyle, 1086 Sayılı HUMK.nun 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan taraf vekillerinin karar düzeltme isteminin REDDİNE, aynı Yasanın 442. maddesi uyarınca 251,00 TL para cezasının davacıdan, 251,00 TL para cezasının davalı ...'den alınarak Hazineye gelir kaydettirilmesine ve aşağıda dökümleri yazılı 5,20'er TL red harçlarının da davacı ve davalı ...'den alınmasına 12.1.2015 tarihinde oybirliğiyle karar verildi.
