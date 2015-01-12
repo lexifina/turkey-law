@@ -1,0 +1,10 @@
+12. Hukuk Dairesi 2014/23502 E. , 2015/146 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki alacaklı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi.... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+Alacaklı tarafından borçlu aleyhine 2 adet bonoya dayalı olarak kambiyo senetlerine mahsus haciz yoluyla takip başlatıldığı, örnek 10 ödeme emrinin tebliğinden sonra borçlunun icra mahkemesine yaptığı başvuruda imza itirazında bulunduğu ve mahkemece itirazın kabulüne karar verildiği anlaşılmaktadır.
+İİK.nun 168/5. maddesi hükmüne göre, borçlunun, borçlu olmadığını veya borcun itfa edildiğini, mehil verildiğini, alacağın zamanaşımına uğradığını, imzaya itirazını ve takibin müstenidi olan senedin kambiyo senedi vasfına haiz olmadığına yönelik şikayetini yasal 5 günlük süre içerisinde icra mahkemesine yapması zorunludur.
+Somut olayda, borçluya gönderilen örnek 10 numaralı ödeme emri, 17.04.2013 tarihinde bizzat borçlu imzasına tebliğ edilmiştir. Yasal 5 günlük itiraz süresinin son günü 22.04.2013 pazartesi günü iken borçlu, ödeme emri tebliğ işleminin usulsüz olduğunu ileri sürmeksizin başvuru dilekçesini, 24.04.2013 tarihinde icra mahkemesine vermiştir. Bu suretle borçlunun icra mahkemesine başvurusu yukarıda açıklanan madde hükümlerine göre yasal süresinde değildir.
+Bu durumda mahkemece, imza itirazının süre aşımı nedeniyle reddine karar verilmesi gerekirken, işin esasının incelenerek yazılı şekilde hüküm tesisi isabetsizdir.
+SONUÇ :Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK'nun 428. maddeleri uyarınca (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 12.01.2015 gününde oybirliğiyle karar verildi.
