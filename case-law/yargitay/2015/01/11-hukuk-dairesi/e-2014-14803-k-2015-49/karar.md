@@ -1,0 +1,13 @@
+11. Hukuk Dairesi 2014/14803 E. , 2015/49 K.
+
+"İçtihat Metni"MAHKEMESİ : TÜKETİCİ MAHKEMESİ
+
+Taraflar arasında görülen davada..... Tüketici Mahkemesi’nce verilen 20/12/2013 tarih ve 2009/906-2013/2269 sayılı kararın Yargıtayca incelenmesi davacı vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi..... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, müvekkili banka tarafından davalı......'a kullandırılan kredinin vadesinde ödenmediğini, diğer davalının müşterek borçlu ve müteselsil kefil olduğunu ileri sürerek, dava tarihi itibariyle 67.577,46 TL'ye ulaşan alacağın davalılardan tahsilini talep ve dava etmiştir.
+Davalılar vekilleri, ayrı ayrı davanın reddini istemişlerdir.
+Mahkemece, iddia, savunma, bilirkişi raporu ve dosya kapsamına göre, davalıların asıl borçlu ve müşterek borçlu-müteselsil kefil olarak gözüktükleri sözleşmedeki kredinin bu davalılarca alınıp kullanılmadığının anlaşıldığı gerekçesiyle, davanın reddine karar verilmiştir.
+Kararı, davacı vekili temyiz etmiştir.
+1- Dava; 20.10.1998 tarihli "Kredili Mevduat Hesap Sözleşmesi" uyarınca kullandırıldığı iddia edilen krediden kaynaklı alacak istemine ilişkindir.
+Mahkemelerin görevi, ancak kanunla düzenlenmekte olup göreve ilişkin kurallar, kamu düzenindendir (HMK md. 1) Dava tarihinde yürürlükte bulunan 4077 sayılı Yasa'nın 3/1-e bendinde tüketici; bir mal veya hizmeti ticari veya mesleki olmayan amaçlarla edinen, kullanan veya yararlanan gerçek ya da tüzel kişiyi ifade eder denilmektedir. Aynı Yasa'nın 23. maddesinde ise bu Kanun'un uygulanmasıyla ilgili olarak çıkacak her türlü ihtilaflara tüketici mahkemelerinde bakılacağı belirtilmiştir. Somut olayda; davalılara kullandırıldığı iddia edilen kredinin niteliği itibariyle ticari kredi sayılacağı, davalıların da bu sözleşme uyarınca tüketici konumunda bulunmadıkları anlaşılmakta olup, bu nedenle uyuşmazlığın genel hükümler çerçevesinde ve genel mahkemelerce çözümlenmesi gerektiği gözetilmeksizin işin esasının incelenerek yazılı şekilde karar verilmesi doğru olmamış, bozmayı gerektirmiştir.
+2-Bozma sebep ve şekline göre davacı vekilinin temyiz itirazlarının şimdilik incelenmesine gerek görülmemiştir.
+SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle, kararın BOZULMASINA, (2) nolu bentte açıklanan nedenlerle, davacı vekilinin temyiz itirazlarının şimdilik incelenmesine yer olmadığına, ödediği temyiz peşin harcın isteği halinde temyiz edene iadesine, 12.01.2015 tarihinde oybirliğiyle karar verildi.
