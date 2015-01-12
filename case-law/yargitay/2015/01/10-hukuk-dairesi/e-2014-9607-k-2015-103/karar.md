@@ -1,0 +1,4 @@
+10. Hukuk Dairesi 2014/9607 E. , 2015/103 K.
+
+"İçtihat Metni"... ile ... adına Av. ... arasındaki dava hakkında . İş Mahkemesi'nden verilen 20.03.2014 günlü ve 2014/6 E.; 2014/88 K. sayılı hükmün, davalı Kurum avukatı tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+1-Dava dosyasından, davacı adına düzenlenen 18 adet ödeme emrinin bulunduğu görülmekle; davalı Kurumca davacı adına düzenlenen bu ödeme emirlerinden hangilerinin iptal edilip, hangilerinin geçerli sayıldığı ve hangi dönem borçlarından dolayı davacının sorumlu tutularak ne kadar ödeme yapıldığı ve davacının borcunun kalıp kalmadığı hususunda alınacak cevabi yazının iş bu dosyaya eklendikten sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, bu eksiklik giderilip dosya geldikten sonra temyiz itirazlarının incelenmesine 12.01.2015 gününde oybirliğiyle karar verildi.
