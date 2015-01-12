@@ -1,0 +1,7 @@
+12. Hukuk Dairesi 2014/33469 E. , 2015/179 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının bozulmasını mutazammın 19.06.2014 tarih ve 2014/14137-17968 Karar sayılı daire ilamının müddeti içinde tashihen tetkiki davacılar tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Dairemizin bozma ilamında, itfa iddiasının İİK'nun 169/a-1. maddesinde belirtilen belgelerle kanıtlanmadığı belirtilmiş ise de, borçlunun icra mahkemesine başvurusunun takibin kesinleşmesinden sonraki döneme ilişkin itfa şikayeti olması karşısında yasal dayanağın İİK'nun 71. maddesi olduğu, ancak sunulan belgenin bu maddede yazılı nitelikte olmadığının anlaşılmış olması nedeniyle, anılan madde yerine aynı Kanun'un 169/a-1. maddesinin yazılmış olmasının sonuca etkisi bulunmamaktadır.
+Düzeltilmesi istenen Yargıtay ilamıyla bunda atıf yapılan mahkeme kararında yazılı gerekçeler ve dosyada mevcut belgeler karşısında karar düzeltme isteği yerinde görülmediği gibi HUMK. nun 440. maddesinde yazılı dört halden hiç birine de uymadığından İİK.nun 366. ve HUMK.nun 442. maddeleri uyarınca (REDDİNE), takdiren 250,00 TL para cezası karar düzeltme isteyenden alınmasına, 57,60 TL karar düzeltme harcından, evvelce alınan harç varsa mahsubu ile eksik harcın karar düzeltme isteyenden tahsiline, 12.01.2015 gününde oybirliğiyle karar verildi.
