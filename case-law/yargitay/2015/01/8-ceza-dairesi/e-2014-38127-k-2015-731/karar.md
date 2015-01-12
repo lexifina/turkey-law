@@ -1,0 +1,13 @@
+8. Ceza Dairesi 2014/38127 E. , 2015/731 K.
+
+"İçtihat Metni"
+Silâh ruhsatı iptal edilen ...’e ait silâhın müsaderesinin 02.09.2014 tarihli ve 2014/5150 esas, 2014/2524 sayılı iddianame ile ... Cumhuriyet Başsavcılığınca istenmesi üzerine yapılan yargılama sonunda; müsadere konusunda görevli mahkemenin sulh ceza hâkimliği olduğundan bahisle iddianamenin iadesine dair... Asliye Ceza Mahkemesinin 09.09.2014 tarihli ve 2014/868 sayılı kararına karşı yapılan itirazın kabulüne dair ... Ağır Ceza Mahkemesinin 18.09.2014 tarihli ve 2014/953 değişik iş sayılı kararını kapsayan dosyasıyla ilgili olarak;
+Dosya kapsamına göre, müsadereye konu silahın ... adına bulundurma ruhsatı bulunduğu, ruhsat süresi geçtikten sonra vefat eden ruhsat sahibi mirasçılarına tebligat yapılarak ruhsatın yeniletmesi için süre verildiği, ancak mirasçıların ruhsat yenileme işlemi yapmadıkları gibi, üçüncü kişilere devrinin sağlanması için verilen 6 ay sürede de silahı devretmemeleri nedeniyle silahın müsade resinin talep olunduğu olayda, 5271 sayılı Ceza Muhakemesi Kanunu'nun 259. maddesinde yer alan "Suç konusu olmayıp sadece müsadereye tabi bulunan eşyanın müsaderesine sulh ceza hakimi tarafından duruşma yapılmaksızın karar verilir" hükmü uyarınca, suç teşkil etmeyen ve sahibi hakkında bir dava açılmayıp sadece müsaderesi gereken silahla ilgili olarak sulh ceza hakimliği tarafından duruşma açılmaksızın müsadere kararı verilmesi gerektiği gözetilmeden, itirazın reddi yerine yazılı şekilde kabulüne karar verilmesinde isabet görülmediğinden bahisle 5271 sayılı CMK.nun 309. maddesi uyarınca anılan kararın bozulması lüzumu ... Bakanlığı Ceza İşleri Genel Müdürlüğünün 02.12.2014 gün ve 72448 sayılı kanun yararına bozma istemine atfen Yargıtay C.Başsavcılığının 12.12.2014 gün ve KYB/2014401069 sayılı ihbar namesi ile dairemize tevdii kılınmakla incelendi.
+
+TÜRK MİLLETİ ADINA
+
+Gereği görüşülüp düşünüldü:
+
+CMK.nun 259. maddesinde suç konusu olmayıp sadece müsadereye tabi bulunan eşyanın müsaderesine sulh ceza hakimi tarafından duruşma yapılmaksızın karar verileceği dikkate alınarak itirazın reddine karar verilmesi gerektiği gözetilmeden, yazılı şekilde itirazın kabulüne karar verilmesi,
+
+Yasaya aykırı ve Adalet Bakanlığı'nın Kanun Yararına Bozma istemine dayalı Yargıtay Cumhuriyet Başsavcılığının ihbarname içeriği bu itibarla yerinde görüldüğünden ... Ağır Ceza Mahkemesinin 18.09.2014 gün, 2014/953 değişik iş no'lu kararının CMK.nun 309. maddesi gereğince (BOZULMASINA), müteakip işlem lerin mahallinde yapılmasına, dosyanın ... Bakanlığına gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına tevdiine, 12.01.2015 gününde oybirliğiyle karar verildi.
