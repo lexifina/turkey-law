@@ -1,0 +1,12 @@
+12. Ceza Dairesi 2014/6572 E. , 2015/96 K.
+
+"İçtihat Metni"Mahkemesi :Sulh Ceza Mahkemesi
+Suç : Taksirle yaralama, trafik güvenliğini tehlikeye sokma
+Hüküm : 1. Taksirle yaralama suçundan; Düşme
+2. Trafik güvenliğini tehlikeye sokma suçundan; Karar
+verilmesine yer olmadığına
+
+Taksirle yaralama suçundan kamu davasının düşmesine, trafik güvenliğini tehlikeye sokma suçundan ise karar verilmesine yer olmadığına ilişkin hükümler, mahalli Cumhuriyet savcısı tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, mahalli Cumhuriyet savcısının sair temyiz itirazlarının reddine, ancak;
+Gece saatlerinde, meskun mahalde bulunan çift yönlü yolda, sanığın idaresindeki otomobille seyri sırasında, kavşak bulunmayan olay mahallinde karşı yönden gelerek U dönüşü yapan sürücü ...'ın idaresindeki otomobile kendi şeridinde çarpması sonucu, ...'ın idaresindeki araçta bulunan ...'ın basit tıbbi müdahale ile giderilebilir şekilde yaralandığı, sanığın aracını yol kenarına park ederek olay yerinden uzaklaştığı, kolluk görevlilerince alınan beyanında sanığın alkollü olduğunu belirten ...'ın 30.10.2013 tarihli duruşmadaki beyanında, sanığın olay yerinden kaçtığından alkollü olabileceğini polise söylediğini belirttiği, araç kullandığı sırada alkollü olmadığını beyan eden sanığın alkollü araç kullandığına ilişkin tespitin yapılamamış olması da birlikte değerlendirildiğinde, trafik güvenliğini tehlikeye sokma suçunu işlediği sabit olmayan sanık hakkında bu suçtan beraati yerine yazılı şekilde karar verilmesine yer olmadığına karar verilmesi,
+Kanuna aykırı olup, mahalli Cumhuriyet savcısının temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün bu sebepten dolayı 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince isteme uygun olarak BOZULMASINA, bu hususta yeniden yargılama yapılmaksızın aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, trafik güvenliğini tehlikeye sokma suçuna ilişkin hükmün 1. bendinin çıkartılarak yerine “Sanığın yüklenen suçu işlediği sabit olmadığından üzerine atılı trafik güvenliğini tehlikeye sokma suçundan CMK'nın 223/2-e maddesi gereğince BERAATİNE ” cümlesi eklenerek trafik güvenliğini tehlikeye sokma suçuna ilişkin hükmün DÜZELTİLEREK, taksirle yaralama suçuna ilişkin düşme hükmünün ise DOĞRUDAN, ONANMASINA, 12/01/2015 tarihinde oybirliğiyle karar verildi.
