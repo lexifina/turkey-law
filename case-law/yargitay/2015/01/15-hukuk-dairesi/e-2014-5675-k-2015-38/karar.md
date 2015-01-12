@@ -1,0 +1,10 @@
+15. Hukuk Dairesi 2014/5675 E. , 2015/38 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Hukuk Hakimliği
+
+Yukarıda tarih ve numarası yazılı hükmün duruşmalı olarak temyizen tetkiki davalı vekili tarafından istenmiş olmakla duruşma için tayin edilen günde davacı vekili gelmedi. Davalı vekili ... geldi. Temyiz dilekçesinin süresi içinde verildiği anlaşıldıktan ve hazır bulunan davalı avukatı dinlendikten sonra eksiklik nedeniyle mahalline iade edilen dosya ikmâl edilerek gelmiş olmakla dosyadaki kağıtlar okundu işin gereği konuşulup düşünüldü:
+
+Dava, eser sözleşmesinden kaynaklanmış olup, el konulan malzeme bedeli ile sözleşme dışı imalât bedelinin tahsili istemine ilişkindir. Mahkemece davanın kabulüne dair verilen karar davalı vekilince temyiz edilmiştir.
+Dava dilekçesinde sözleşme dışı yaptırılan ada içi yolların 10 cm'lik kilit parke, beton bordür ve yağmur oluğu döşenmesi işleri bedeli ile davacı şirkete ait olup, şantiyede bulunan ve davalı tarafça el konulan ... Sulh Hukuk Mahkemesi'nin 2009/160 D. iş sayılı delil tespit dosyasındaki malzeme bedellerinin de tahsili talep edilmiş, hangi alacak için ne miktarda istemde bulunulduğu belirtilmeksizin toplam 200.000,00 TL'nin tahsili istenmiştir.
+Dava dilekçesinde birden fazla alacak kalemiyle ilgili talepte bulunulduğuna göre mahkemece öncelikle davacı yana her bir alacak kalemi için ne miktarda istemde bulunduğu açıklattırıldıktan sonra işin esası incelenerek davanın sonuçlandırılması gerekirken bu husus üzerinde durulmadan karara bağlanması doğru olmamış, bozulması uygun bulunmuştur.
+SONUÇ: Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulü ile hükmün davalı yararına BOZULMASINA, bozma sebebine göre diğer temyiz itirazlarının incelenmesine şimdilik yer olmadığına, 1.100,00 TL duruşma vekâlet ücretinin davacıdan alınarak Yargıtay'daki duruşmada vekille temsil olunan davalıya verilmesine, ödediği temyiz peşin harcının istek halinde temyiz eden davalıya geri verilmesine, karara karşı tebliğ tarihinden itibaren 15 gün içinde karar düzeltme isteminde bulunulabileceğine 12.01.2015 gününde oybirliğiyle karar verildi.
