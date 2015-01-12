@@ -1,0 +1,11 @@
+11. Hukuk Dairesi 2014/14010 E. , 2015/107 K.
+
+"İçtihat Metni"MAHKEMESİ : FİKRÎ VE SINAÎ HAKLAR HUKUK MAHKEMESİ
+
+Taraflar arasında görülen davada....... Fikrî ve Sınaî Haklar Hukuk Mahkemesi’nce bozmaya uyularak verilen 03/07/2014 tarih ve 2014/17-2014/178 sayılı kararın Yargıtayca incelenmesi davacı vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi .... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, davalının müvekkili ile arasında bir sözleşme veya müvekkilinin izni bulunmaksızın TSE marka ve logosunu kullanarak marka hakkına tecavüz ettiğini ileri sürerek, davalının marka tecavüzünün önlenmesine, davalının imal ettiği, piyasaya sürdüğü ve halen stoklarında mevcut olan ürün, ambalaj, broşür ve bunların imalatına yarayan araç ve makinelere el konulmasına ve imhasına, hükmün ilanına, şimdilik 8.260,00 TL maddi, 41.300,00 TL manevi tazminatın tecavüz fiilinin gerçekleştiği tarihten itibaren kamu alacaklarına uygulanan oranda faizi ile birlikte davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
+Davalı vekili, davanın reddini istemiştir.
+Mahkemece, bozmaya uyularak, davalının davacı kurum adına tescilli "... garanti markasını izin almadan kullanmak suretiyle markaya tecavüzde bulunduğu gerekçesiyle, davanın kısmen kabulüne, marka hakkına tecavüzün önlenmesine, davalının imal ettiği, piyasaya sürdüğü ve halen stoklarında mevcut haksız markayı içerir her türlü ürün, ambalaj ve broşürlere el konulmasına, hükmün ilanına, 8.260,00 TL maddi ve 5.000,00 TL manevi tazminatın faiziyle birlikte davalıdan tahsiline, fazlaya ilişkin istemin reddine karar verilmiştir.
+Kararı, davacı vekili temyiz etmiştir.
+Dosyadaki yazılara, mahkemece uyulan bozma kararı gereğince hüküm verilmiş olmasına ve delillerin takdirinde bir isabetsizlik bulunmamasına göre, davacı vekilinin bütün temyiz itirazları yerinde değildir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacı vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, istek halinde aşağıda yazılı 198,80 TL harcın temyiz edene iadesine, 12/01/2015 tarihinde oybirliğiyle karar verildi.
