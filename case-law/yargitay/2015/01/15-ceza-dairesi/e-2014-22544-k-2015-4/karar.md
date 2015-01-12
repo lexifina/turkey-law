@@ -1,0 +1,8 @@
+15. Ceza Dairesi 2014/22544 E. , 2015/4 K.
+
+"İçtihat Metni"
+Hizmet nedeniyle güveni kötüye kullanma suçundan sanık ...’un, 5237 sayılı Türk Ceza Kanunu’nun 155/2, 62/1 ve 52. maddeleri uyarınca 10 ay hapis ve 10.000 Türk lirası adli para cezası ile cezalandırılmasına dair ... Asliye Ceza Mahkemesinin 29/01/2009 tarihli ve 2008/96 esas, 2009/34 sayılı karar aleyhine Yüksek... Bakanlığınca verilen 28/10/2014 gün ve 2014/18724/63947 sayılı kanun yararına bozma talebine dayanılarak dava dosyası Yargıtay Cumhuriyet Başsavcılığının 10/11/2014 gün ve 2014/364515 sayılı tebliğnamesiyle dairemize gönderilmekle okundu.
+Kanun yararına bozma isteyen tebliğnamede;
+Mahkemece sanık hakkında üzerine atılı müsnet suçtan dolayı hükmedilen hapis cezasının alt sınırdan tayin edilmesine rağmen adli para cezasının gerekçe gösterilmeden alt sınırın üzerinde tayin edilmek suretiyle fazla ceza tayininde isabet görülmediğinden 5271 Sayılı CMK'nın 309. maddesi uyarınca anılan kararın bozulması lüzumu kanun yararına bozma talebine dayanılarak ihbar olunmuştur.
+GEREĞİ DÜŞÜNÜLDÜ:
+Kanun yararına bozma istemine atfen düzenlenen ihbarname içeriği bu itibarla yerinde görüldüğünden, Kemalpaşa Asliye Ceza Mahkemesinin 29/01/2009 gün ve 2008/96 esas, 2009/34 sayılı kararın CMK’nın 309. maddesinin 4. fıkrasının (d) bendi uyarınca BOZULMASINA, bozma nedenine göre sanık hakkında kurulan hükümde önceki uygulamanın çıkartılarak yerine, TCK'nın 155/2 maddesine göre 1 yıl hapis 5 gün adli para cezası, 62. madde ile 1/6 oranında indirimle 10 ay 4 gün ve 52/2 madde ile 4 günün bir günü 20 TL hesabıyla paraya çevrilerek 80.TL adli para cezası olarak eklenmesine, infazın buna göre yapılmasına, hükümdeki diğer hususların aynen bırakılmasına, 12.01.2015 tarihinde oy birliğiyle karar verildi.
