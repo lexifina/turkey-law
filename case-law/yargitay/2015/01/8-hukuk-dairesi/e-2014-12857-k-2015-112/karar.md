@@ -1,0 +1,17 @@
+8. Hukuk Dairesi 2014/12857 E. , 2015/112 K.
+
+"İçtihat Metni"İcra Hukuk Mahkemesi
+DAVA TÜRÜ : Takibin taliki veya iptali
+
+Yukarıda tarih ve numarası yazılı Mahkeme kararının onanmasına dair 14.04.2014 tarih, 2014/5231 Esas, 2014/6975 Karar sayılı Daire ilâmının müddeti içinde tashihen tetkiki davacı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden Daireye gönderilmiş olmakla okundu ve gereği görüşülüp düşünüldü:
+
+K A R A R
+
+Borçlu vekili, müvekkili aleyhine ilama dayalı olarak başlatılan takibe karşı İcra Mahkemesi'ne yaptığı başvurusunda; ilama aykırı olarak fazla faiz talep edildiğini iddia ederek, icra emrinin iptalini talep etmiş, Mahkemece, TCMB tarafından belirlenen ve yayınlanan avans faiz oranlarına göre asıl alacak yönünden hesaplama yapılarak fazla talep edilen işlemiş faiz kısmı iptal edilerek, icra emrinin düzeltilmesine karar verilmiş, borçlu vekili tarafından hüküm temyiz edilmiştir.
+Ticaret Mahkemesi 21.11.2013 tarih 2012/458 Esas-2013/560 Karar sayılı ilamı ile 6.000,00 TL alacağın 01.11.1999 tarihinden itibaren işleyecek avans faizi ile birlikte davalılardan müşterek ve müteselsilen tahsiline karar verilmiştir.
+İlamın hüküm kısmının aynen infazı zorunlu olup, dar yetkili İcra Mahkemesi yorum yoluyla hükmü değiştiremez. (HGK.nun 08.10.1997 tarih ve 1997/12-517 Esas, 1997/776 Karar) Takip konusu ilamda açıkça "avans faizin" uygulanmasına karar verilmiştir.
+3095 sayılı Yasa'nın 2. maddesi aynen “Bir miktar paranın ödenmesinde temerrütte düşen borçlu, sözleşme ile aksi kararlaştırılmadıkça, geçmiş günler için 1'inci maddede belirlenen orana göre temerrüt faizi ödemeye mecburdur. ...ı'nın önceki yılın 31 Aralık günü kısa vadeli avanslar için uyguladığı faiz oranı, yukarıda açıklanan miktardan fazla ise, arada sözleşme olmasa bile ticari işlerde temerrüt faizi bu oran üzerinden istenebilir. Söz konusu avans faiz oranı, 30 Haziran günü önceki yılın 31 Aralık günü uygulanan avans faiz oranından beş puan veya daha çok farklı ise yılın ikinci yarısında bu oran geçerli olur...” şeklinde düzenlenmiştir.
+Bu düzenlemeye göre takip konusu alacağa 3095 sayılı Yasa'nın 2. maddesinde öngörülen avans faiz oranlarının uygulanması gerekir.
+
+O halde Mahkemece, anılan Yasa maddesi doğrultusunda; avans faiz oranının, 30 Haziran günü önceki yılın 31 Aralık günü uygulanan avans faiz oranından beş puan veya daha çok farklı olması halinde; yılın ikinci yarısında bu oranın geçerli olduğu kuralı çerçevesinde faizin hesaplanması için gerektiğinde bilirkişiden raporu alınarak sonuca gidilmesi gerekirken, ... tarafından belirlenen ve yayınlanan avans faiz oranlarına göre yapılan ve denetime elverişli olmayan hesaplama ile sonuca gidilip yazılı şekilde hüküm tesisi isabetsiz olup, kararın bu nedenle bozulması gerekirken onandığı anlaşılmakla, borçlu vekilinin karar düzeltme isteminin kabulüne karar verilmiştir.
+SONUÇ: Borçlu vekilinin karar düzeltme isteminin kabulü ile Dairemiz'in 14.04.2014 tarih ve 2014/5231 Esas 2014/6975 Karar sayılı onama ilamının kaldırılmasına, mahkeme kararının yukarıda açıklanan nedenle İİK'nun 366 ve 6100 sayılı HMK'nun Geçici 3. maddesi yollamasıyla 1086 sayılı HUMK'nun 428. maddesi gereğince BOZULMASINA, taraflarca HUMK'nun 388/4. (HMK m.297/ç) ve İİK'nun 366/3. maddeleri gereğince Yargıtay Daire ilamının tebliğinden itibaren ilama karşı 10 gün içinde karar düzeltme isteğinde bulunulabileceğine, 12.01.2015 tarihinde oybirliğiyle karar verildi.
