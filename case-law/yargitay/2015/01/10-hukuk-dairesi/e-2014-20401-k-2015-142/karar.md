@@ -1,0 +1,12 @@
+10. Hukuk Dairesi 2014/20401 E. , 2015/142 K.
+
+"İçtihat Metni"Mahkemesi :İş Mahkemesi
+
+Dava, hizmet tespiti istemine ilişkindir.
+Mahkeme, bozma ilamına uyduktan sonra yaptığı yargılama sonucu davanın reddine karar vermiştir.
+Hükmün, davacı avukatı tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+Dosyadaki yazılara, kararın bozmaya uygun olmasına, delillerin taktirinde bir isabetsizlik bulunmamasına ve özellikle; bozulan hükmü davacının temyiz etmemesi nedeniyle 03.01.2001 – 31.12.2001 tarihleri arasında kalan dönemde davalılar lehine oluşan usulü kazanılmış hak gözetilerek ve 10.09.2000 tarihi öncesine ilişkin istemin 31.12.2006 tarihine kadar hakdüşürücü süreye uğradığının belirgin olmasına göre davanın reddine karar verilmesi gerekirken, yazılı gerekçeyle davanın reddine karar verilmiş olması, usul ve yasaya aykırı olup bozma nedenidir.
+Ne var ki, bu aykırılığın düzeltilmesi yeniden yargılama yapılmasını gerektirmediğinden hüküm bozulmamalı, 6217 sayılı Kanunun 30’uncu maddesi ile 6100 sayılı Hukuk Muhakemeleri Kanununa eklenen geçici 3’üncü madde atfıyla uygulanmakta olan 1086 sayılı Hukuk Usulü Muhakemeleri Kanununun 438’inci maddesi gereğince düzeltilerek onanmalıdır.
+SONUÇ: Hüküm gerekçesindeki, "Mahkememizce bozma ilamına uyulmasına karar verilerek eksiklikler giderilmiş, ayrıntısı dosyada mevcut 20.10.2007 tarihli bilirkişi ...'in raporunda olduğu şekilde davacının söz konusu çalışma dönemi ile ilgili hak düşürücü süre yönünden 31.12.2005 tarihine kadar davayı açması gerekirken 10.07.2007 tarihinde davayı açarak hak düşürücü süreyi geçtiği gibi çalıştığı süreleri ispatlamaya yönelik olarak sunduğu deliller, tanık beyanları ve tarihi bulunmayan teşekkür belgesi davasını ispatta yeterli kabul edilmemiş ve" ibaresi
+
+silinerek yerine "bozulan hükmü davacının temyiz etmemesi nedeniyle 03.01.2001 – 31.12.2001 tarihleri arasında kalan dönemde davalılar lehine oluşan usulü kazanılmış hak gözetilerek ve 10.09.2000 tarihi öncesine ilişkin istemin 31.12.2006 tarihine kadar hakdüşürücü süreye uğradığının belirgin olmasına göre" ibaresi yazılmasına ve kararın bu şekliyle DÜZELTİLEREK ONANMASINA, aşağıda yazılı temyiz harcının davacıdan alınmasına, 13.01.2015 gününde oybirliğiyle karar verildi.
