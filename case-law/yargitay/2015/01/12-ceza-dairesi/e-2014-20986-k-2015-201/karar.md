@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2014/20986 E. , 2015/201 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : 2863 sayılı Kanuna muhalefet
+Hüküm : 2863 sayılı Kanunun 67/1, TCK'nın 62, 53/1. maddeleri gereğince mahkumiyet
+
+2863 sayılı Kanuna aykırılık suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Başka bir suçun soruşturulması sırasında sanığın işyerinde yapılan aramada 1 adet Roma dönemine ait 2863 sayılı Kanun kapsamında tescil ve tasnife tabi müzede korunması gerekli olan testicik ele geçirildiği olayda; sanığın savunmasında suç konusu tarihi eser niteliğindeki testinin kendisine ait olmadığı, kim tarafından iş yerine getirilmiş olduğunu da bilmediğini beyan ettiği, ancak tutanak mümzii tanıkların beyanları ile sanığın testinin bulunduğu dolabın temizliğini yaptığını ve testinin varlığından haberi olduğunu bildirmesi hususu dikkate alındığında,
+2863 sayılı Kanunun 4. maddesinde düzenlenen bildirim yükümlüğünün, taşınır ve taşınmaz kültür ve tabiat varlıklarını bulanlar, malik oldukları veya kullandıkları arazinin içinde kültür ve tabiat varlığı bulunduğunu bilenler veya yeni haberdar olan malik ve zilyetler için öngörülmekte olduğu, somut durumda ise sanığın suça konu eseri işyerinde, dolap içerisinde, temellük etmek gayesiyle alarak suç tarihine kadar bulundurduğu, bu itibarla, 2863 sayılı Kanunun 4. maddesi kapsamında bir bulmadan söz edilemeyeceği gibi, sanığın söz konusu eserlerin ticaretini yaptığına dair delilin de mevcut olmadığı, sanığın sübuta eren eyleminin 2863 sayılı Kanunun 70. maddesine temas eden, izinsiz olarak kültür varlığı bulundurma suçunu oluşturduğu nazara alınmaksızın, anılan Kanunun 67/2 maddesi uyarınca ceza tesis edilmesi
+Kanuna aykırı olup, sanığın temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu sebeplerden dolayı 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince isteme uygun olarak BOZULMASINA, sonuç ceza olarak kazanılmış hakkının gözetilmesine 13.01.2015 tarihinde oybirliğiyle karar verildi.
