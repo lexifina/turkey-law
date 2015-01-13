@@ -1,0 +1,12 @@
+23. Hukuk Dairesi 2014/4983 E. , 2015/130 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki kooperatif yönetim kurulu üyeliğinden ihraç kararının iptali davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın reddine yönelik olarak verilen hükmün süresi içinde davacı vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+-K A R A R-
+Davacı vekili, müvekkilinin davalı kooperatifin yönetim kurulu üyesi iken kooperatif yönetim kurulu kararı ile bu üyeliğinin sona erdirildiğini, kararın hukuka aykırı olduğunu ileri sürerek, yönetim kurulu üyeliğinin sona erdirilmesine ilişkin kararın iptaline karar verilmesini talep ve dava etmiştir.
+Davalı vekili, davacının yönetim kurulu üyelik şartını yitirdiğini, bu nedenle anasözleşmesinin 43/6 maddesi gereğince, bu üyeliğinin sona erdirildiğini, kararın hukuka uygun olduğunu savunarak, davanın reddine karar verilmesini istemiştir.
+Mahkemece, iddia, savunma, benimsenen bilirkişi raporu ve dosya kapsamına göre; Kooperatifin anasözleşmesinin 43/6 maddesinde, kooperatif aracılığıyla ve yönetim kurulu üyesinin kefaletiyle çekilen kredinin, asıl borçlu tarafından ödenmemesi nedeniyle borcun kooperatif takibine düşmesinden itibaren kefil olan yönetim kurulu üyesinin borcu 30 gün içinde ödememesi halinde yönetim kurulu üyeliğinin sona ereceğinin belirtildiği, davacının da yönetim kurulu üyesi iken 2 kooperatif üyesine müteselsilen ve müştereken kefil olduğu, asıl borçluların kredi borcunu bankaya ödememesi üzerine banka tarafından kredi alacağının 18.02.2012 ve 02.05.2012 tarihlerinde kooperatif hesabından çekilerek, kooperatifin takip hesabına aktarıldığı ve takip hesabına düşen borçların kefil olan davacı tarafından 30 gün içinde ödenmemesi üzerine yönetim kurulunun 03.08.2012 tarihli kararı ile davacının yönetim kurulu üyeliğinin sona erdirildiği, kararın kooperatif anasözleşmesine uygun olduğu gerekçesiyle, davanın reddine karar verilmiştir.
+Kararı davacı vekili temyiz etmiştir.
+Dosyadaki yazılara, kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davacı vekilinin temyiz itirazları yerinde görülmemiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, davacı vekilinin tüm temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenden alınmasına, kararın tebliğinden itibaren 15 gün içerisinde karar düzeltme yolu açık olmak üzere, 13.01.2015 tarihinde oybirliğiyle karar verildi.
