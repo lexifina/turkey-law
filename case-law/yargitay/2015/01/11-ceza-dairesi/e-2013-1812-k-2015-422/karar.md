@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2013/1812 E. , 2015/422 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgeyi bozmak, yok etmek veya gizlemek
+HÜKÜM : Mahkumiyet
+
+Tanık ...'ın, ...'ın yaralanmasına ilişkin... Müdürlüğü tarafından gönderilen belgeleri teslim almış ise bunları... Komutanlığı idari işler kısmında çalışan...'ya vermiş olması gerektiği yönündeki ifadesi ve ...'ın, ...'ı aracı ile ...Hastanesine götürdüğü ve burada hastane polisleri tarafından yaralının ifadesinin alındığı ve adli raporun mühürlü zarf içinde ...'a teslim edildiği, zarfın ... Komutanlığında sanık ...'a verildiği şeklindeki beyanları ile sanığın,... Komutanlığından gönderilen belgelerin zimmetle kendisine teslim edilmediğini ve sivil kişilerce kendisine getirilen herhangi bir evrakın olmadığını savunması karşısında; gerçeğin kuşkuya yer bırakmayacak şekilde tespiti bakımından; ... Amirliğinin 05.07.2007 tarihli yazısı ekindeki zimmet defterinin 464 sayısındaki imzanın kendisine ait olup olmadığı hususunda tanık ...'ın beyanının alınması, gerektiğinde ...'nın ifadesine başvurulması, ... Hastanesi'ne ait evraklar yönünden sanığın görevli olduğu ...Komutanlığına bağlı ... Karakolu'nun zimmet defterinin gelen evrak kayıtları incelenip, tanık ... ile sanık arasında herhangi bir husumet bulunup bulunmadığı da araştırıldıktan sonra sonucuna göre sanığın hukuki durumunun tayin ve tespiti gerekirken eksik araştırma ile yazılı şekilde mahkumiyetine karar verilmesi,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, 13.01.2015 gününde oybirliği ile karar verildi.
