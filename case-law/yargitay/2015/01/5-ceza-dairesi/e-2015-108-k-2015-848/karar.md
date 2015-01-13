@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2015/108 E. , 2015/848 K.
+
+"İçtihat Metni"Tebliğname No : 5 - 2014/243938
+
+Çıkar amaçlı suç örgütü kurmak ve yönetmek, örgüt faaliyeti çevçevesinde akaryakıt kaçakçılığı suçlarından sanık A.. İ.. ve suç ortaklarının yapılan yargılanmaları sırasında; Kocaeli 1. Asliye Ceza Mahkemesiyle Yalova 1. Asliye Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine ve iddianamede olayın anlatılış biçimine göre her iki mahkemenin dava dosyaları arasında sanıkları ve suçları yönünden şahsi, hukuki ve fiili irtibat bulunduğu anlaşılmakla, davaların birlikte yürütülmesinde yarar görüldüğünden, Kocaeli 1. Asliye Ceza Mahkemesi' nin 2013/14 Esas sayılı dava dosyası ile Yalova 1. Asliye Ceza Mahkemesi'nin 2013/352 Esas sayılı dava dosyalarının BİRLEŞTİRİLMESİNE, davanın Yalova 1. Asliye Ceza Mahkemesi'nin 2013/352 Esas sayılı dosyası üzerinden yürütülmesine, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 13/01/2015 tarihinde oybirliğiyle karar verildi.
