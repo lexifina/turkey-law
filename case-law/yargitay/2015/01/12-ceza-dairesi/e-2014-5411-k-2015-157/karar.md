@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2014/5411 E. , 2015/157 K.
+
+"İçtihat Metni"Mahkemesi :Sulh Ceza Mahkemesi
+Suç : Trafik güvenliğini tehlikeye sokma
+Hüküm : TCK'nın 179/3-2, 50/1-a,3, 52/2-4. maddelerince mahkûmiyet
+
+Trafik güvenliğini tehlikeye sokma suçundan sanığın mahkumiyetine ilişkin hüküm, mahalli Cumhuriyet savcısı tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+15.01.2013 olan suç tarihinin gerekçeli karar başlığında 15.01.2012 olarak yazılmış olması mahallinde düzeltilmesi mümkün yazım yanlışlığı kabul edilmiştir.
+TCK'nın 58/6. maddesinde tekerrür halinde hükmolunan cezanın mükerrirlere özgü infaz rejimine göre çektirileceği ve ayrıca mükerrir hakkında cezanın infazından sonra denetimli serbestlik tedbirinin uygulanacağının öngörüldüğü, mükerrirlere özgü infaz rejimi ve denetimli serbestlik tedbirlerinin yer aldığı 5275 sayılı Ceza ve Güvenlik Tedbirlerinin İnfazı Hakkında Kanunun 108. maddesinde ise, yalnızca mükerrirler hakkında tayin olunan özgürlüğü bağlayıcı ceza olan hapis cezalarının ne şekilde infaz edileceği belirtilmiş olup, bu maddede adli para cezasının infazı konusunda her hangi bir düzenlemenin bulunmadığı, 5275 sayılı Kanunun 106. maddesinde adli para cezasının infazı düzenlenmiş olup, bu maddede mükerrirler hakkında hükmolunan adli para cezasının infazına ilişkin bir düzenlemeye yer verilmediği, bu durumda, 5237 sayılı TCK'nın 58, 5275 sayılı Kanunun 106 ve 108. maddeleri birlikte değerlendirildiğinde, sanık hakkında hükmedilen kısa süreli hapis cezasının, adli para cezasına çevrilmesi karşısında, TCK'nın 58. maddesi gereğince tekerrür hükümleri uygulanamayacağından tebliğnamedeki bozma düşüncesine iştirak edilmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, mahalli Cumhuriyet savcısının tekerrür hükümlerinin uygulanması gerektiğine ilişkin temyiz itirazlarının reddiyle hükmün isteme aykırı olarak ONANMASINA, 13/01/2015 tarihinde oybirliğiyle karar verildi.
