@@ -1,0 +1,5 @@
+17. Hukuk Dairesi 2014/22448 E. , 2015/191 K.
+
+"İçtihat Metni"Davacı ... ile davalılar...., ..., ..., ... aralarındaki dava hakkında ...Asliye Hukuk Mahkemesinden verilen 11.10.2012 gün ve 2010/64 Esas ve 2012/329 Karar sayılı hüküm Dairemizin 15.4.2014 gün, 2013/4598 Esas ve 2014/5871 sayılı Kararı ile bozulmasına karar verilmişti. Süresi içinde davacı ...vekili ile davalılar ..., ..., ... vekili tarafından kararın düzeltilmesi istenilmiş olmakla, dosya incelendi, gereği düşünüldü:
+- K A R A R -
+Dosya içeriğine, Yargıtay ilamında belirtilen gerektirici sebeplere göre, 6100 sayılı HMK'nın geçici 3/2 maddesi delaletiyle 1086 sayılı HUMK'nın 440. maddesinde sayılan hallerden hiçbirisine uymayan karar düzeltme isteminin REDDİNE, aynı Yasanın 442. maddesi uyarınca 251,00 TL para cezasının davacıdan ve 251,00 TL para cezasının da davalılar ..., ..., ...'den alınarak Hazineye gelir kaydettirilmesine ve aşağıda dökümü yazılı 5,20 TL kalan red harçlarının karar düzeltme isteyen davacı ve davalılar ..., ..., ...'den alınmasına 13.1.2015 tarihinde oybirliğiyle karar verildi.
