@@ -1,0 +1,13 @@
+4. Hukuk Dairesi 2014/1691 E. , 2015/103 K.
+
+"İçtihat Metni"MAHKEMESİ : İstanbul 6. Asliye Hukuk Mahkemesi
+TARİHİ : 19/11/2013
+NUMARASI : 2012/656-2013/473
+
+Davacı T.. O.. vekili Avukat Mehmet tarafından, davalı M.. E.. aleyhine 06/11/2012 gününde verilen dilekçe ile kişilik haklarının ihlali nedeniyle manevi tazminat ve fotoğrafların internet sitesinden kaldırılmasının istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne dair verilen 22/10/2013 günlü kararın Yargıtay’ca incelenmesi davacı vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+1-Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre davacının aşağıdaki bendin kapsamı dışındaki temyiz itirazları reddedilmelidir.
+2-Davacı diğer temyiz itirazlarına gelince;
+Dava, manevi tazminat ve internet sitesinden fotograf kaldırma istemine ilişkindir. Mahkemece davanın kısmen kabulüne karar verilmiş, hüküm, davacı tarafından temyiz edilmiştir.
+Davacı, davalının sahibi olduğu internet sitesinde yayınladığı yazılar, fotoğraflar ve bir gazeteye verdiği röportajdaki beyanları nedeniyle kişilik haklarının zarar gördüğünü belirterek manevi tazminat ve internet sitesindeki fotoğafların kaldırılmasını istemiştir.
+Mahkemece, internet sitesindeki fotoğrafların siteden kaldırılmasına diğer istemlerin reddine karar verilmiş ancak kendisini vekille temsil ettiren davacı lehine vekalet ücretine karar verilmemiştir. Karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi'nin 10/2 maddesi gereğince davacı lehine vekalet ücretine karar verilmemesi doğru değilse de, belirlenen bu yanılgının giderilmesi yeniden yargılamayı gerektirmediğinden 6100 sayılı HMK'nun geçici 3. maddesi uyarınca temyiz hükümleri bakımından halen yürürlükte bulunan 1086 sayılı HUMK.'nun 438.maddesi uyarınca karar düzeltilerek onanmalıdır.
+SONUÇ :Temyiz olunan kararın, yukarıda (2) nolu bentte gösterilen nedenle hüküm fıkrasınına 5 maddesine “...davalıya verilmesine” kelimesinde sonra gelmek üzere “davacı kendisini vekille temsil ettirdiğinden karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi'nin 10/2 maddesi gereğince 1.320,00 TL vekalet ücretinin davalıdan alınarak davacıya verilmesine,” söz dizisinin yazılmasına, davacının diğer temyiz itirazlarının ise ilk bentte gösterilen nedenle reddi ile kararın düzeltilmiş bu şeklinin ONANMASINA ve peşin alınan harcın istek halinde geri verilmesine 13/01/2015 gününde oybirliğiyle karar verildi.
