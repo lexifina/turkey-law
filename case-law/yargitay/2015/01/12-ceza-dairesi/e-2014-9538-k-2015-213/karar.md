@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2014/9538 E. , 2015/213 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : 2863 sayılı Kanuna aykırılık
+Hüküm : 5271 sayılı CMK'nın 223/2-e maddesi uyarınca beraat
+
+2863 sayılı Kanuna aykırılık suçundan sanıkların beraatlerine ilişkin hüküm, katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Suç tarihinde, ... İlçesi, ... Kasabası, ... Yaylası Mevkiinde izinsiz kazı yapıldığının ihbarı üzerine, olay yerinde inceleme yapan jandarma görevlilerinin ihbara konu mevkiide kimsenin bulunmadığını, sanıklara ait ağıl içerisinde 3x3 metre ebatlarında kazı çukuru mevcut olduğunu belirledikleri, sanıkların aşamalarda alınan kendi içerisinde ve birbiri ile uyumlu anlatımlarında, suç tarihinden önce hayvanlarını yaylada bulunan ağıldan alarak köyde bulunan ağıla indirdiklerini, kazıyı kimin yaptığını bilmediklerini, üzerlerine atılı suçu işlemediklerini beyan ettikleri, kolluk kuvvetleri tarafından düzenlenen tutanakta da sanıkların suç tarihinden 10 gün önce ağılı terk ettiklerinin tespit edildiği, tüm dosya kapsamı itibarıyla suça konu yerde izinsiz olarak gerçekleştirilen kazının sanıklar tarafından yapıldığına dair mahkumiyetlerine yeterli kesin ve inandırıcı delil mevcut olmadığı, mahkemece sanıkların beraatlerine karar verilmesinde bir isabetsizlik bulunmadığı anlaşılmakla,
+Yapılan yargılama sonunda, yüklenen suçun sanıklar tarafından işlendiğinin sabit olmadığı, sanıkların üzerine atılı suçu işlediklerine dair mahkumiyetlerine yeterli, kesin ve inandırıcı delil elde edilemediği gerekçeleri gösterilerek mahkemece kabul ve takdir kılınmış olduğundan, katılan vekilinin eksik inceleme ile beraat kararı verildiğine ilişkin temyiz itirazlarının reddiyle, beraate ilişkin hükmün isteme uygun olarak ONANMASINA, 13/01/2015 tarihinde oybirliğiyle karar verildi.
