@@ -1,0 +1,16 @@
+14. Hukuk Dairesi 2014/14390 E. , 2015/236 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki mera komisyon kararının iptali davasından dolayı mahal mahkemesinden verilen yukarıda gün ve sayısı yazılı hükmün; Dairemizin 17.04.2014 günlü ve 2014/1088 Esas, 2014/5144 Karar sayılı ilamı ile bozulmasına karar verilmişti. Süresi içinde davalı vekili tarafından kararın düzeltilmesi istenilmiş olmakla, dosya içerisindeki bütün evrak incelenerek gereği düşünüldü:
+K A R A R
+Dava, mera komisyon kararının iptali istemine ilişkindir.
+Davacılar, kendilerine ait taşınmazların mera kapsamında bırakıldığını ileri sürerek mera komisyon kararının iptalini istemişlerdir.
+Davalı, davanın reddini savunmuştur.
+Mahkemece, davacılar ... ve ... yönünden davanın açılmamış sayılmasına, diğer davacıların davalarının ve birleştirilen davanın ispatlanamadığı gerekçesiyle reddine karar verilmiştir.
+Bir kısım davacılar tarafından temyizi üzerine karar Dairemizin 17.04.2014 günlü, 2014/1088 Esas, 2014/5144 Karar sayılı ilamı ile “...davacılar aleyhine herhangi bir mera tahsisi bulunmayıp dava açmakta hukuki yararları olmadığından davanın açıklanan bu gerekçe ile reddi gerekirken yazılı gerekçe ile kabulü doğru görülmemiştir” gerekçesiyle bozulmuştur.
+Davalı vekili, kararın düzeltilmesini istemiştir.
+4342 sayılı Mera Kanununun 13/5. maddesi hükmü uyarınca, komisyon kararlarına karşı 30 günlük askı ilan süresi ve tebligatı gerektiren hallerde tebliğden itibaren 30 günlük süre içinde asliye hukuk mahkemesine, kadastro yapılan yerlerde ise kadastro mahkemesine dava açılabilir. Aynı yasanın 21/2. maddesinde ise tahsis kararlarında belirtilen haklara tahsislerin kesinleştiği tarihten itibaren 5 yıl geçtikten sonra tespitlerden önceki hukuki sebeplere dayanılarak itiraz edilemeyeceği ve bunlara karşı dava açılamayacağı hüküm altına alınmıştır.
+-2-
+...13.02.2008 tarihli yazısından dava konusu taşınmazın bulunduğu ... İlçesi sınırları içinde bulunan yaylaların tespit ve tahdit işlemlerinin devam ettiği bildirilmiştir. İptali istenen 16.03.2007 tarih ve 2007/10 sayılı mera komisyon kararı mera tahsisine ilişkin olmayıp, yayla tahdidine ilişkin olup, dava tarihinde iptali istenebilecek mera tahsis komisyon kararı da yoktur. Dava konusu taşınmazın bulunduğu yerde tamamlanmış bir komisyon çalışması bulunmamaktadır. Başka bir deyişle, davacılar aleyhine herhangi bir mera tahsisi bulunmayıp, dava açmakta hukuki yararları olmadığından davanın açıklanan bu gerekçe ile reddi gerekirken yazılı gerekçe ile reddi doğru değil ise de hüküm sonucu esas bakımından usul ve kanuna uygun olduğundan HUMK’nın 438/son maddesi gereğince hükmün gerekçesinin değiştirilerek onanmasına karar vermek gerekirken maddi hata sonucu yazılı gerekçeyle bozulduğu bu defa yapılan inceleme sonucu anlaşıldığından davalı vekilinin karar düzeltme isteminin kabulü ile hükmün gerekçesinin değiştirilerek onanmasına karar vermek karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle davalı vekilinin karar düzeltme isteminin kabulü ile bozmaya ilişkin Dairemizin 17.04.2014 günlü 2014/1088 Esas, 2014/5144 Karar sayılı ilamının KALDIRILMASINA, açıklanan nedenlerle hükmün gerekçesinin yukarıdaki şekilde DEĞİŞTİRİLEREK DÜZELTİLMİŞ bu gerekçe ile ONANMASINA, peşin yatırılan harcın istek halinde yatırana iadesine, 13.01.2015 tarihinde oybirliği ile karar verildi.
