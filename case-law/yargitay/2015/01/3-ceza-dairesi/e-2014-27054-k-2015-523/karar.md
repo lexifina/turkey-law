@@ -1,0 +1,9 @@
+3. Ceza Dairesi 2014/27054 E. , 2015/523 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Ceza Mahkemesi
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü;
+Sanık hakkında tekerrür hükümlerinin tatbikine karar verilirken, sanığın adli sicil kaydında bulunan Siirt Ağır Ceza Mahkemesinin 21.05.2007 tarihinde kesinleşmiş 211-191 sayılı ilamı ile verilen 15 yıl hapis cezasına ilişkin mahkumiyet hükmü yerine, kesin nitelikte olması nedeniyle 1412 sayılı CMUK'un 305/son maddesi uyarınca tekerrüre esas alınamayacağı gözetilmeksizin Siirt 1.Asliye Ceza Mahkemesinin 17.05.2007 tarih ve 2003/636 esas-2007/474 karar sayılı ilamı ile verilen 343.00 TL adli para cezasına ilişkin ilamın tekerrüre esas alınması,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Kanunun 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK’un 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılamayı gerektirmediğinden 1412 sayılı CMUK'un 322. maddesi gereğince, hüküm fıkrasının sanık hakkında tekerrür hükümlerinin uygulanmasına ilişkin bendinin hüküm fıkrasından çıkarılarak yerine "Siirt Ağır Ceza Mahkemesinin 21.05.2007 tarihinde kesinleşmiş 211-191 sayılı ilamı ile verilen 15 yıl hapis cezasına ilişkin mahkûmiyet hükmünden dolayı sanığın cezasının 5237 sayılı TCK'nin 58/6. maddesi uyarınca mükerrirlere özgü infaz rejimine göre çektirilmesine, cezanın infazından sonra sanık hakkında denetimlik serbestlik tedbiri uygulanmasına, tekerrüre esas alınan ceza açısından kazanılmış hak nedeniyle 5275 sayılı Kanunun 108/2. maddesi gereği Siirt 1.Asliye Ceza Mahkemesinin 17.05.2007 tarih ve 2003/636 esas-2007/474 karar sayılı ilamı ile tayin edilen cezanın dikkate alınmasına" ibaresinin eklenmesi suretiyle, hükmün DÜZELTİLEREK ONANMASINA, 13.01.2015 gününde oybirliğiyle karar verildi.
