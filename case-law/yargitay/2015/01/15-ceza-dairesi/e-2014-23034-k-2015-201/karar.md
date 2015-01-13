@@ -1,0 +1,10 @@
+15. Ceza Dairesi 2014/23034 E. , 2015/201 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+Dolandırıcılık suçunun oluşabilmesi için; failin bir kimseyi, kandırabilecek nitelikte hileli davranışlarla hataya düşürüp,onun veya başkasının zararına, kendisine veya başkasına yarar sağlaması gerekmektedir. Hile nitelikli bir yalandır. Fail tarafından yapılan hileli davranış belli oranda ağır, yoğun ve ustaca olmalı,sergileniş açısından mağdurun inceleme olanağını ortadan kaldıracak nitelikte bir takım hareketler olmalıdır. Kullanılan hileli davranışlarla mağdur yanılgıya düşürülmeli ve bu yanıltma sonucu yalanlara inanan mağdur tarafından sanık veya bir başkasına haksız çıkar sağlanmalıdır. Hilenin kandırıcı nitelikte olup olmadığı olaysal olarak değerlendirilmeli, olayın özelliği, fiille olan ilişkisi, mağdurun durumu, kullanılmışsa gizlenen veya değiştirilen belgenin nitelikleri ayrı ayrı nazara alınmalıdır.
+Somut olayda; sanık ...'in belediyede çalışan tanık ....'in adını kullanarak ve bu şahıs ismiyle müşteki olan esnafı telefonla arayıp çeşitli mal ve eşya siparişleri verdiği, onlara gelen kişiye yardımcı olunması hususunda yazılı ve imzalı notlar gönderdiği, bu eşya bedellerini mesai bitiminde veya bir gün sonrasında ödeyeceğini söylediği ancak mallar alındıktan sonra ortadan kaybolduğu, müşteki Hilmi'ye yönelik eylemi diğer sanık ... ile birlikte gerçekleştirdiği, sanıkların bu şekilde üzerlerine atılı suçu işlediklerinin iddia edildiği olayda, sanık, tanık ve katılan beyanları ile tüm dosya kapsamına göre atılı suçun sanıklar tarafından işlendiği anlaşılmakla, haklarında verilen mahkumiyet kararlarında bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık ... ve sanıklar müdafisinin temyiz itirazlarının reddiyle hükümlerin ONANMASINA, 13.01.2015 tarihinde oybirliğiyle karar verildi.
