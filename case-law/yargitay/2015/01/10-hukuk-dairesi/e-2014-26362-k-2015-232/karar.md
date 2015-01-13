@@ -1,0 +1,14 @@
+10. Hukuk Dairesi 2014/26362 E. , 2015/232 K.
+
+"İçtihat Metni"Mahkemesi :İş Mahkemesi
+
+Dava, rücuan tazminat istemine ilişkindir.
+Mahkemece, bozmaya uyularak ilamında belirtildiği şekilde davanın kısmen kabulüne karar verilmiştir.
+Hükmün, davacı Kurum ve davalılardan ... avukatları tarafından temyiz edilmesi üzerine, temyiz isteklerinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+1-Dosyadaki yazılara, toplanan delillere ve hükmün dayandığı gerektirici sebeplere göre, davalı ... avukatının tüm, davacı kurum avukatının aşağıdaki bent kapsamı dışında kalan temyiz itirazlarının reddi gerekir.
+2- Davanın yasal dayanağını oluşturan 506 sayılı Kanunun 26.maddesindeki halefiyet ilkesi uyarınca, Kurumun rücu alacağının; hak sahiplerinin tazmin sorumlularından isteyebileceği maddi zarar (Tavan) miktarı ile sınırlı iken, Anayasa Mahkemesi’nin, 21.03.2007 gün ve 26649 sayılı Resmi Gazetede yayınlanan 23.11.2006 gün ve E:2003/10, K:2006/106 sayılı kararı ile 26.maddedeki “…sigortalı veya hak sahibi kimselerin işverenden isteyebilecekleri miktarla sınırlı olmak üzere…” bölümünün Anayasaya aykırılık nedeniyle iptali sonrasında, Kurumun rücu hakkının, yasadan doğan kendine özgü ve sigortalı ya da hak sahiplerinin hakkından bağımsız basit rücu hakkına dönüşmüştür.
+Açıldığı tarihteki mevzuat hükümlerine uygun olan davanın, yasal dayanağını oluşturan düzenlemenin, yargılama sürecindeki yasa değişikliğiyle ortadan kalkması nedeniyle davacı Kurumun, ilk peşin sermaye değerli gelirin benimsenmesi nedeniyle davada haksız çıkan taraf olarak nitelenip vekalet ücretiyle sorumluluğuna hükmedilmiş olması,
+Teselsüle dayanılarak açılan eldeki davada, vekalet ücreti ve yargılama giderlerinin davalılardan müteselsilen tahsiline karar verilmesi gereğinin gözetilmemiş olması, usul ve yasaya aykırı olup, bozma nedenidir.
+
+Ne var ki; bu aykırılıkların giderilmesi yeniden yargılama yapılmasını gerektirmediğinden hüküm bozulmamalı, 6100 sayılı Hukuk Muhakemeleri Kanununun geçici 3. maddesi gereği, Hukuk Usulü Muhakemeleri Kanununun 438. maddesi gereğince, temyiz edenin sıfatına göre, düzeltilerek onanmalıdır.
+S O N U Ç : Hüküm fıkrasının 3. bendinin tamamen silinerek yerine, “Davacı kurum kendisini vekille temsil ettirdiğinden 1.500,00TL vekalet ücretinin davalılardan müteselsilen alınarak davacıya verilmesine, cenaze masrafı nedeniyle reddolunan miktar üzerinden hesaplanan 42,00TL vekalet ücretinin davacı kurumdan alınarak davalılara verilmesine” cümlesinin yazılmasına, 4. bendinde yazılı bulunan “davalılardan” sözcüğünden sonra gelmek üzere “müteselsilen” sözcüğünün yazılmasına ve hükmün bu şekilde DÜZELTİLEREK ONANMASINA, aşağıda yazılı temyiz harcının davalı ...'tan alınmasına, 13.01.2015 gününde oybirliğiyle karar verildi.
