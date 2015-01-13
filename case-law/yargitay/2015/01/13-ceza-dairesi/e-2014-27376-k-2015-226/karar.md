@@ -1,0 +1,8 @@
+13. Ceza Dairesi 2014/27376 E. , 2015/226 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık, işyeri dokunulmazlığını ihlal, mala zarar verme
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Sanık hakkında hırsızlık, konut dokunulmazlığının ihlali ve mala zarar verme suçlarından . Asliye Ceza Mahkemesince verilen 18/12/2008 tarih ve 2002/558 E. 2008/806 K. sayılı kararının 11.02.2009 tarihinde kesinleşmesini müteakip sanığın 29.04.2013 günlü dilekçeyle, suç tarihinde askerde olduğunu iddia ederek yargılamanın yenilenmesi talebinde bulunduğu, Mahkemenin 08.05.2013 günlü ek kararıyla, yeniden yargılamayı gerektirir belge sunulmadığından bahisle talebin reddine karar verildiği, anılan karara vaki itiraz üzerineAğır Ceza Mahkemesinin 24.05.2013 gün, 2013/632 D. iş sayılı kararıyla, 08.05.2013 tarihli ek kararın temyizin reddi kararı olduğu kabul edilerek, süresi içinde temyiz talebinde bulunulmadığından itirazın reddine karar verildiği; Asliye Ceza Mahkemesince verilen 08.05.2013 günlü ek karar yargılanmanın yenilenmesi talebine ilişkin olup mezkur karara ilişkin itiraz üzerine yapılan incelemede yargılamanın yenilenmesi koşullarının gerçekleşip gerçekleşmediğinin değerlendirilmesi gerektiği, Ağır Ceza Mahkemesinin 24.05.2013 tarihli kararının kesin olduğu, bu nedenle temyiz incelemesi yapılamayacağı; ancak Ağır Ceza Mahkemesinin anılan kararına karşı yazılı emir yoluna başvurulabileceği değerlendirilerek dosyanın incelenmeksizin mahalline gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına İADESİNE, 13.01.2015 tarihinde oybirliği ile karar verildi.
