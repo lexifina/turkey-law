@@ -1,0 +1,11 @@
+15. Ceza Dairesi 2013/6890 E. , 2015/245 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hizmet nedeni ile güveni kötüye kullanma
+HÜKÜM : Beraat
+
+Dosya incelenerek gereği düşünüldü;
+Güveni kötüye kullanma suçunun oluşabilmesi için; failin bir malın zilyedi olması, malın iade edilmek veya belirli bir şekilde kullanmak üzere faile rızayla tevdi ve teslim edilmesi, failin kendisine verilen malı, veriliş gayesinin dışında, zilyedi olduğu malda malikmiş gibi satması, rehnetmesi tüketmesi, değiştirmesi veya bozması ve benzeri şekillerde tasarrufta bulunması ya da devir olgusunu inkar etmesi şeklinde, kendisine veya başkasına yarar sağlaması gerekmektedir.
+Katılanların sahip oldukları ...Kiralama AŞ den finansal kiralama sözleşmesi ile 28/07/2008 tarihinde bir adet paletli iş makinası kiraladıkları, akabinde iş yerlerini üçüncü kişilere 2010 senesinde devrettikleri, iş yerini devrederken gayrıresmi ortakları olduklarını söyledikleri sanıklara finansal kiralama sözleşmesine konu paletli iş makinasını finansal kira bedellerini İş Finansal kiralama AŞ ye ödemeleri karşlığında sözlü olarak devrettikleri, devirden sonra sanıkların finansal kiralama şirketine kira bedellerini ödemediklerini öğrenmeleri üzerine makineyi geri istedikleri, sanıkların ise makineyi katılanlara iade etmedikleri bu yolla hizmet nedeni ile güveni kötüye kullanma suçunu işledikleri iddia olunan somut olayda; katılanlardan ...ın paletli iş makıinasını bularak ... Finansal Kiralama AŞ.'ye teslim ettiklerini beyan etmesi karşısında; gerçeğin kuşkuya yer bırakmayacak şekilde tespiti bakımından katılanların dinlenerek makinenın nerede, kimden ele geçirildiğinin sorulması ile makinenin bulunduğu şahsın açık
+kimlik ve adres bilgilerinin tespiti ile bu kişinin temin edilerek konu ile ilgili beyanının alınması, bu makineyi kimden, ne şekilde teslim aldığının sorulmasının ardından sanıkların hukuki durumlarının tayin ve takdiri gerekirken eksik inceleme ve araştırma ile yazılı şekilde sanıkların beraatlerine hükmedilmesi,
+Bozmayı gerektirmiş, o yer Cumhuriyet savcısının temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, 13/01/2015 tarihinde oybirliği ile karar verildi.
