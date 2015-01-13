@@ -1,0 +1,5 @@
+17. Hukuk Dairesi 2014/20271 E. , 2015/187 K.
+
+"İçtihat Metni" Davacı Maliye Bakanlığı ile davalılar ... ile ... aralarındaki dava hakkında ... Asliye Hukuk Mahkemesinden verilen 13.3.2012 gün ve 2011/375 Esas ve 2012/104 Karar sayılı hüküm Dairemizin 26.6.2014 gün, 2013/3036 Esas ve 2014/9964 sayılı Kararı ile düzeltilerek onanmasına karar verilmişti. Süresi içinde davalı ... mirasçıları ..., ..., ..., ..., ..., ... vekili tarafından kararın düzeltilmesi istenilmiş olmakla, dosya incelendi, gereği düşünüldü:
+- K A R A R -
+Dosya içeriğine, Yargıtay ilamında benimsenen gerektirici sebeplere göre 6100 Sayılı HMK.nin geçici 3.maddesinin 2.fıkrası delaletiyle 1086 Sayılı HUMK.nin 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteğinin REDDİNE, aynı Yasanın 442. maddesi uyarınca 251,00 TL para cezasının davalı ... mirasçıları ..., ..., ..., ..., ..., ...'ndan alınarak ...ye gelir kaydettirilmesine ve aşağıda dökümü yazılı 5,20 TL kalan red harcının karar düzeltme isteyen davalı ... mirasçıları ..., ..., ..., ..., ..., ...'ndan alınmasına 13.01.2015 tarihinde oybirliğiyle karar verildi.
