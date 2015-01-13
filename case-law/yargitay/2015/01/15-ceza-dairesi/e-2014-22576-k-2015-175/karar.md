@@ -1,0 +1,7 @@
+15. Ceza Dairesi 2014/22576 E. , 2015/175 K.
+
+"İçtihat Metni"
+Güveni kötüye kullanma suçundan sanık ...'ın, 5237 sayılı Türk Ceza Kanunu'nun 155/2,62/1,50,52/2. maddeleri gereğince 27.500 TL ve 6000 TL adli para cezası ile cezalandırılmasına dair.... Ağır Ceza Mahkemesi'nin 17.03.2010 tarihli ve 2009/173 esas, 2010/96 sayılı karar aleyh ve lehlerine vaki temyiz istemi üzerine bozma talebine dayanılarak dava dosyası Yargıtay Cumhuriyet Başsavcılığının 1 2010/210619 sayılı tebliğnamesi ile dairemize gönderilmiş, Dairemizin 25.03.2014 gün ve 2012/13378 Esas 2014/5540 sayılı kararıyla hükmün Düzeltilerek Onamasına karar verilmiştir.
+6352 sayılı Yargı Hizmetlerinin Etkinleştirilmesi Amacıyla Bazı Kanunlarda Değişiklik Yapılmasına ve Basın Yoluyla İşlenen Suçlara İlişkin Dava ve Cezaların Ertelenmesi Hakkında Kanunun yürürlüğe girmesi üzerine anılan Kanunun 99. maddesiyle değişik 5271 sayılı CMK’nın 308.maddesi uyarınca Yargıtay Cumhuriyet Başsavcılığından yapılan itiraz üzerine Dosya incelenerek gereği düşünüldü,
+Yargıtay Cumhuriyet Başsavcılığının itiraz dilekçesinde ileri sürülen düşünce yerinde görülmediğinden REDDİNE,
+Dairemizin 25.03.2014 gün ve 2012/13378 esas 2014/5540 sayılı kararının KALDIRILMASINA YER OLMADIĞINA, itirazın incelenmesi için dosyanın Yargıtay Ceza Genel Kurul Başkanlığına sunulmak üzere Yargıtay C. Başsavcılığına GÖNDERİLMESİNE, 13/01/2015 tarihinde oybirliğiyle karar verildi.
