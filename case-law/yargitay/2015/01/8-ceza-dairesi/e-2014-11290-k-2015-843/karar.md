@@ -1,0 +1,13 @@
+8. Ceza Dairesi 2014/11290 E. , 2015/843 K.
+
+"İçtihat Metni"MAHKEMESİ : Sulh Ceza Mahkemesi
+SUÇ : 6136 sayılı Yasaya aykırılık
+HÜKÜM : Hükümlülük ve müsadere
+
+Gereği görüşülüp düşünüldü:
+
+1- Sanığın, suça konu tabanca ve mermileri satın aldığı aracın torpido gözünde bularak eve getirmiş olduğunu beyan etmesi karşısında, eyleminin 6136 sayılı Yasanın 13/1. maddesinde düzenlenen yasak nitelikte silah taşıma suçunu oluşturup oluşturmayacağına ilişkin delilleri takdir, tartışma ve davaya bakma görevinin, anılan maddedeki hapis cezasının üst sınırına göre 5235 sayılı Yasanın 11. maddesi uyarınca asliye ceza mahkemesine ait bulunduğu gözetilerek görevsizlik kararı verilmesi gerekirken, yargılamaya devamla yazılı biçimde hüküm kurulmuş ise de; 28.06.2014 tarihli Resmi Gazete'de yayımlanan 6545 sayılı Kanunun 84. maddesi ile 5320 sayılı Kanuna eklenen geçici 6. madde ile sulh ceza mahkemelerinin kaldırıldığı gözetilerek asliye ceza mahkemesince değerlendirme yapılmasında zorunluluk bulunması,
+
+2- Kabul ve uygulamaya göre de; Dosyada mevcut ekspertiz raporu içeriğinde, silahın namlusu içerisindeki gaz kanalı parçasının ortasındaki boşluktan uygun çapta özel şekil ve nitelikte saçma, kurşun, metal küre vb. bir cisim geçebileceğinin belirtilmesi, birlikte özel nitelikte ateşli silah mermisi ele geçmemesi karşısında; suça konu ses ve gaz tabancasının marka, model ve üretim yılı tespit olunup ... Bakanlığından marka, model ve üretim yılı itibariyle bu silahın mevcut haliyle üretilmesine izin verilip verilmediği sorulup, üretim şeması getirtilip, ayrıca suça konu silahın gaz ayırıcı parçasını gösteren fotoğrafları ve dosyadaki bilirkişi raporu eklenip üretici firmadan mevcut şekli ile imal edilip edilmediği, üretim iznine uygun imalattan sonra üzerinde mermi çekirdeği geçişine imkan verecek şekilde gaz ayırıcı parçası üzerine tadilat yapılıp yapılmadığı, sorulup dosya kül halinde ... Kurumu'na gönderilerek silahın üretim izni verilen orijinal haline uygun şekilde bilye geçişine imkan verecek nitelikte tadil edilip edilmediği hususları sorularak alınacak bir rapor ile tabancanın 6136 sayılı Yasa kapsamında kalıp kalmadığı hususu kesin olarak saptandıktan sonra sonucuna göre sanığın hukuki durumunun tayin ve takdiri gerektiği gözetilmeden, eksik araştırma ile yazılı biçimde hüküm kurulması,
+
+Yasaya aykırı, sanık ve sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken CMUK.nun 321. maddesi gereğince (BOZULMASINA), 13.01.2015 gününde oybirliğiyle karar verildi.
