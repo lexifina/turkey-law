@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2014/7014 E. , 2015/244 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Dava : Koruma tedbirleri nedeniyle tazminat
+Hüküm : Davanın reddi
+
+Davacı vekilinin 12.02.2013 tarihli dilekçesi ile müvekkili davacının bir suç soruşturması nedeniyle tutuklu kaldığını, yapılan yargılama sonunda üzerine atılı suçtan beraatine hükmedildiğini belirterek CMK’nın 141. ve devamı maddeleri gereğince maddi ve manevi tazminat istemine ilişkin açılan davanın mahkemece reddine ilişkin hüküm, davalı vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Tazminat davasının dayanağı olan ... Ağır Ceza Mahkemesinin, 2013/31 Esas – 2013/206 Karar sayılı ceza dava dosyasının temyiz incelemesi için Yargıtay’da bulunması nedeniyle derdest bulunduğunun anlaşılması karşısında davacının maddi ve manevi tazminata ilişkin açılan davasının 5271 sayılı CMK'nın 223/7 maddesi gereğince reddine karar verilmesinde isabetsizlik görülmemiştir.
+Yapılan incelemeye, toplanan ve karar yerinde açıklanan delillere, mahkemenin kovuşturma sonucunda oluşan inanç ve takdirine, gösterilen gerekçeye ve uygulamaya göre, davalı vekilinin sair temyiz itirazlarının reddine, ancak;
+Hüküm fıkrasında uygulama maddesi gösterilmeyerek CMK’nın 232/6. maddesine aykırı davranılması ve davanın tümüyle reddedilmesi karşısında, davalı hazine yararına Avukatlık Asgari Ücret Tarifesine göre maktu vekalet ücretine hükmedilmesi gerekirken bu konuda hüküm kurulmaması,
+Kanuna aykırı olup, davalı vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu nedenle 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılamayı gerektirmeyen bu konuda, aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden hükmün 1. bendinde yer alan “reddine” ibaresinden önce gelmek üzere “5271 sayılı CMK’nın 223/7. maddesi gereğince” ibaresinin ve hükme 3. bent olarak “Avukatlık Asgari Ücreti Tarifesine göre karar tarihinde geçerli olan 2.640 TL vekalet ücretinin davacıdan alınarak davalı hazineye verilmesine" ibaresinin eklenmesi suretiyle sair yönleri usul ve yasaya uygun bulunan hükmün isteme uygun olarak DÜZELTİLEREK ONANMASINA, 13.01.2015 tarihinde oybirliğiyle karar verildi.
