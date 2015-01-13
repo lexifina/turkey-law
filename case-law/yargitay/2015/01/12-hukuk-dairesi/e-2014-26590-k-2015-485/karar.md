@@ -1,0 +1,12 @@
+12. Hukuk Dairesi 2014/26590 E. , 2015/485 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki borçlu tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi.... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+1) Kıymet takdirine yönelik temyiz isteminin incelenmesinde,
+İcra mahkemesi kararlarından hangilerinin temyiz olunabileceği özel hükümlerle ve genel olarak da İİK.nun 363. maddesinde birer birer açıklanıp gösterilmiştir. Bunların dışında kalan mahkeme kararları kesindir. Yargıtay’ca incelenmesi istenen kıymet takdirine ilişkin karar bu maddelerle tespit edilen kararlar arasına girmeyip kesin nitelikte bulunduğundan anılan karar yönünden temyiz dilekçesinin REDDİNE;
+2) Meskeniyet şikayetine yönelik temyiz itirazlarına gelince;
+İİK.nun 82. maddesinin 1.fıkrasının 12. bendinde yer alan borçlunun haline münasip evinin haczedilemeyeceğine ilişkin şikayet, İİK.nun 16/1. maddesi uyarınca 7 günlük süreye tâbidir. Şikayet konusu haciz işlemi, şikayette bulunana tebliğ edilmiş ise süre, tebliğ tarihinden, eğer haciz işlemi tebliğ edilmemişse haciz işleminin öğrenilmesinden itibaren başlar.
+Somut olayda, alacaklı tarafın şikayet konusu taşınmaza ilişkin 10.09.2012 tarihli haciz istemi, 21.01.2013 tarihinde tapuya işlenmiş olup, hacze ilişkin olarak borçluya tebliğ edilmiş 103 davetiyesi bulunmadığı gibi, borçlunun, icra dosyasında haczi öğrendiğini gösteren bir işlem de yapmadığı görülmektedir. Borçlunun haczi öğrendiği yönünde bir beyanını içermeyen 10.09.2012 tarihli ödeme taahhüdü ile hacizden haberdar olduğunun kabulü mümkün değildir.
+O halde mahkemece, borçlunun, haczi, kıymet takdirinin tebliğ edildiği 09.04.2014 tarihi itibariyle öğrendiği, bu haliyle meskeniyet şikayetinin süresinde olduğu kabul edilip işin esasının incelenerek oluşacak sonuca göre karar verilmesi gerekirken yazılı şekilde hüküm tesisi isabetsizdir.
+SONUÇ :Borçlunun temyiz itirazlarının kısmen kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK'nun 428. maddeleri uyarınca (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 13.01.2015 gününde oybirliğiyle karar verildi.
