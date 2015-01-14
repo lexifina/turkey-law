@@ -1,0 +1,10 @@
+11. Ceza Dairesi 2013/5236 E. , 2015/529 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Defter ve belgeleri ibraz etmemek
+HÜKÜM : Mahkumiyet
+
+1-Yasal defter ve belgelerin ibrazına dair tebligatın 06.07.2009 tarihinde sanığın işyerinde yapıldığı, sanığın ise savunmasında rahatsızlığı nedeniyle işyerinin geçici kapalı kaldığını, bu nedenle belgeleri ibraz edemediğini savunması karşısında, suç tarihi itibariyle işyerinin faal olup olmadığı araştırılıp, hesapların dairede incelenmesine imkan veren 213 sayılı Yasanın 139/2. maddesindeki istisnalardan birinin varlığının önceden belirlenip belirlenmediği vergi dairesinden sorularak sonucuna göre hukuki durumunun değerlendirilmesi gerektiği gözetilmeden yazılı gerekçe ve eksik soruşturma sonucu hüküm tesisi,
+2-Kabule göre de; vergi inceleme raporlarında somut bir zarara yer verilmediği, vergi ve cezaların eylemden doğan zarar niteliğinde bulunmadığı, şu halde sanık hakkında "defter ve belgeleri gizleme" eylemi nedeniyle, CMK'nun 231. maddesinde düzenlenen hükmün açıklanmasının geri bırakılması müessesesinin uygulanmasına engel oluşturabilecek somut bir zarar bulunmadığı gözetilmeden bu gerekçe ile sanık hakkında CMK.nun 231. maddesinin uygulanmaması yasaya aykırı,
+Sanığın adli sicil kaydı incelendiğinde, 3167 sayılı Kanun uyarınca verilen mahkumiyetlerine ilişkin eyleminin 31.01.2012 tarih ve 28193 sayılı Resmi Gazete'de yayımlanarak 03.02.2012 tarihinde yürürlüğe giren 6273 sayılı Çek Kanununda Değişiklik Yapılmasına Dair Kanun gereğince idari yaptırıma dönüştüğünden CMK’nun 231. maddesinin uygulanmasına engel olmaktan çıktığı cihetle; hükmün açıklanmasının geri bırakılmasına karar verilip verilmeyeceğinin takdir ve yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı, 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 14.01.2015 gününde oybirliğiyle karar verildi.
