@@ -1,0 +1,14 @@
+20. Hukuk Dairesi 2014/10699 E. , 2015/4 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+Taraflar arasındaki davadan dolayı yerel mahkemece verilen hüküm davacı Hazine vekili tarafından temyiz edilmekle, dosya incelendi gereği düşünüldü:
+K A R A R
+Temyiz incelemesi yapılabilmesi için;
+1) Dava konusu taşınmaza komşu ... Köyü 216 ada 8, 26, 28, 35, 37, 57 ve 240 ada 4 parsel sayılı taşınmazların kadastro tutanak ve eklerinin suretlerinin, davalı ise dava dosyalarının, kesinleşmiş ise tapu kayıtlarının, tapu kaydı mahkeme kararı sonucu oluşmuş ise ilgili dava dosyası asıllarının,
+2) Çekişmeli taşınmazın bulunduğu yörede 1942 yılında yapılıp kesinleşen orman tahdidine ilişkin işe başlama, çalışma, işi bitirme ve sonuçlarının askı ilan tutanakları ile taşınmazın bulunduğu yeri orman tahdit sınır noktalarıyla birlikte gösterir onaylı orman tahdit harita örneğinin dosyaya getirtilmesi,
+3) 2 nolu bendde belirtilen eksiklik giderildikten sonra dava dosyasının, hükme esas alınan raporu düzenleyen fen ve orman bilirkişilerine verilerek;
+a) Keşif sırasında uygulandığı bildirilen orijinal-renkli (renkli fotokopi) memleket haritası, kesinleşen orman kadastrosu, varsa aplikasyon ve 2/B madde uygulama haritalarının ölçekleri kadastro paftası ölçeğine, yine kadastro paftası ölçeği de bu haritaların ölçeğine bilgisayar ortamında (Net-Cad veya benzeri programlar kullanılarak) çevrildikten sonra, bu haritalar birbiri üzerine aplike edilerek düzenlenecek bu haritalarda komşu ve yakın komşu parsellerin birlikte gösterilmesi,
+b) Yine, değişik açı ve uzaklıklarda olan, en az 4 ya da 5 orman tahdit sınır (OTS) noktası görülecek biçimde, dava konusu taşınmaz ile komşu taşınmazların, memleket haritası, kadastro paftası, orman kadastro haritası ile aplikasyon ve 2/B madde uygulama haritasına göre konumu ve orman kadastro haritasındaki sınır noktaları ile varsa aplikasyon haritasındaki sınır noktaları bu haritalar ile paftaların tümü üzerinde ayrı renkli kalemlerle çizilip gösterilecek şekilde kendilerinden müşterek imzalı, açıklayıcı krokili rapor alınıp dava dosyası içine konulması,
+4) Hükme esas alınan ziraat bilirkişisi raporunun incelenmesinden dava konusu taşınmazın farklı boy ve çaplarda kızılçam ağaçları ile kaplı olduğunun bildirilmesine rağmen ağaçlarının yaşlarının belirtilmediği anlaşıldığından üzerindeki ağaçların cinsi, yaşı, arazi üzerindeki dağılımı, kapalılık oluşturup oluşturmadığı hususunda ziraat bilirkişisinden ek rapor alınması,
+Ayrıca, dava dosyasının 6100 sayılı Kanunun geçici 3. maddesi atfıyla H.U.M.K.'nun 433/3. maddesi ve Hukuk Muhakemeleri Kanunu Yönetmeliğine uygun olarak tarih ve işlem sırasına göre düzenlenip, dizi pusulasına bağlandıktan sonra gönderilmesi gerekmektedir.
+SONUÇ: Değinilen eksiklikler giderilmek üzere, dosyanın yerel mahkemeye gönderilmesine 14/01/2015 günü oy birliği ile karar verildi.
