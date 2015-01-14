@@ -1,0 +1,12 @@
+4. Hukuk Dairesi 2014/1631 E. , 2015/136 K.
+
+"İçtihat Metni"MAHKEMESİ : Alanya 1. Asliye Hukuk Mahkemesi
+TARİHİ : 05/03/2013
+NUMARASI : 2001/283-2013/155
+
+Davacı T.. M.. vekili Avukat Saliha tarafından, davalı A.. H.. aleyhine 13/04/2001 gününde verilen dilekçe ile maddi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne dair verilen 05/03/2013 günlü kararın Yargıtay’ca incelenmesi davalı tarafından istenilmekle dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+1-)Dava, haksız eyleme dayalı maddi tazminat istemine ilişkindir. Mahkemece, davanın kısmen kabulüne karar verilmiş; hüküm, davalı tarafından temyiz edilmiştir.
+Davalının temyiz dilekçesiyle yaptığı adli yardım talebi 6100 sayılı HMK 334. maddesi uyarınca değerlendirilerek; davanın niteliği, değeri ve özellikle adına kayıtlı taşınmazları, emekli aylığı gözönüne alındığında, davacının yargılama giderlerini karşılayamayacak derecede yoksul olmadığı anlaşılmıştır. Bu nedenle, temyiz harç ve masrafları için istenen Adli Yardım talebinin reddine karar verilmiştir.
+2-) İlk bentte açıklanan nedenlerle, davalının temyiz harç ve masrafları ile ilgili adli yardım talebi reddedildiğine göre;
+Hukuk Usulü Muhakemeleri Kanunu’nun değişik 434. maddesinin üçüncü fıkrası hükmüne göre temyiz dilekçesi verilirken gerekli harç ve giderlerin tamamı ödenir. Bunların eksik ödenmiş olduğu sonradan anlaşılırsa, kararı veren hakim veya mahkeme başkanı tarafından verilecek yedi günlük kesin süre içinde tamamlanması aksi halde temyizden vazgeçilmiş sayılacağı hususu temyiz edene yazılı olarak bildirilir. Verilen kesin süre içinde harç ve giderler tamamlanmadığı takdirde mahkeme kararının temyiz edilmemiş sayılmasına karar verilir. 25/01/1985 günlü, Esas: 1984/5 ve Karar: 1985/1 sayılı Yargıtay İçtihadı Birleştirme Kararına göre, harca tabi olmasına rağmen mahkeme kalemince harç hesap edilip ilgilisinden istenilmeden ve dolayısıyla harç alınmadan temyiz defterine kaydedilen temyiz dilekçeleri hakkında da sözü edilen fıkrada öngörülen eksik harç ödenmesi halinde yapılacak işlemle ilgili kuralın kıyasen uygulanması ve bu durumda dilekçenin temyiz defterine kaydedildiği tarihte temyizin yapılmış sayılması gerekir.
+SONUÇ: Davalının temyiz harç ve masrafları ile ilgili Adli Yardım talebinin ilk bentte açıklanan nedenle reddine; dosyanın (2) nolu bentte gösterilen nedenle ve bildirilen şekilde işlem yapılmak üzere GERİ ÇEVRİLMESİNE 14/01/2015 gününde oybirliğiyle karar verildi.
