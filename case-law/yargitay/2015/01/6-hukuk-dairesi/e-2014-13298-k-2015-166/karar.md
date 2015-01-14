@@ -1,0 +1,11 @@
+6. Hukuk Dairesi 2014/13298 E. , 2015/166 K.
+
+"İçtihat Metni"MAHKEMESİ : İstanbul 4. Sulh Hukuk Mahkemesi
+TARİHİ : 22/04/2014
+NUMARASI : 2013/198-2014/476
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı tahliye davasına dair karar, davalı tarafından süresi içinde temyiz edilmiş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Uyuşmazlık, yeniden inşa nedeniyle kiralananın tahliyesi istemine ilişkindir. Mahkemece davanın kabulüne karar verilmesi üzerine hüküm davalı tarafından temyiz edilmiştir.
+Davada dayanılan ve hükme esas alınan 01/08/2007 başlangıç tarihli ve bir yıl süreli kira sözleşmesi konusunda taraflar arasında uyuşmazlık bulunmamaktadır. Davacı kiralananın yeniden inşası nedenine dayanarak 6098 Sayılı Türk Borçlar Kanunu'nun 350 / 2 maddesi (mülga 6570 Sayılı Gayrimenkul Kiraları Hakkında Kanun'un 7/ç maddesi) uyarınca dava açmış, davalı davanın reddini savunmuştur.
+Davacı süresinde açtığı dava ile yeniden inşaat nedeniyle kiralananın boşaltılmasını talep etmiştir. Yeniden inşaat nedeniyle kiralananın boşaltılabilmesi için tasdikli projenin ibraz olunması ve bunun mukabilinde projenin mahallinde uygulanması gerekir. Öte yandan dava konusu yere yapılacak binanın ön projesinin,(mimari ve statik projenin) üzerindeki bina yıkılmadığı için onanmaması halinde mahkemece yeniden inşaat nedeniyle açılan tahliye davasında ön proje ile yetinilmesi gerekir. Davacı tarafından dosyaya ibraz edilen ve bilirkişi tarafından dava konusu işyerinin de içinde bulunduğu bina için hazırlanmış olduğu ifade edilen Restorasyon projesinin herhangi bir onayı bulunmamaktadır. Tasdikli proje alınmadan tasdiksiz Restorasyon projesine dayanılarak tahliye kararı verilemez. Bu durumda mahkemece gerekirse Kültür Bakanlığından ön rapor alınarak projenin tasdikinden sonra tahliye hususu değerlendirilerek sonucuna göre karar verilmesi gerekirken eksik inceleme ile davanın kabulüne karar verilmesi doğru olmadığından hükmün bozulması gerekmiştir.
+SONUÇ:Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulü ile 6100 sayılı HMK.ya 6217 Sayılı Kanunla eklenen geçici 3.madde hükmü gözetilerek HUMK.nın 428.maddesi uyarınca hükmün BOZULMASINA, istek halinde peşin alınan temyiz harcının temyiz edene iadesine, 14/01/2015 tarihinde oybirliğiyle karar verildi.
