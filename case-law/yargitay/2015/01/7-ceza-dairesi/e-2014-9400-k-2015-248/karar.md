@@ -1,0 +1,12 @@
+7. Ceza Dairesi 2014/9400 E. , 2015/248 K.
+
+"İçtihat Metni"MAHKEMESİ : Asliye Ceza Mahkemesi
+SUÇ : 4733 sayılı Yasaya aykırılık
+HÜKÜM : Hükümlülük, erteleme
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+1-Sanığın denetim süresi içinde kasıtlı bir suç işlemesi halinde ertelenen hapis cezasının kısmen veya tamamen infaz kurumunda çektirileceğinin ihtarına karar verilirken uygulanan kanun ve maddesinin gösterilmemesi suretiyle CMK'nın 232/6. maddesine muhalefet edilmesi,
+2- TCK 51/8 maddesi gereğince denetim süresinin iyi halli olarak geçirilmesi halinde cezaların infaz edilmiş sayılacağının ihtaratının yapılmaması,
+3- Sanık hakkında erteli 1 yıl 8 ay hapis cezası verildiği halde 5237 sayılı TCK.nun 53/1.maddesi uyarınca hapis cezasına mahkumiyetin kanuni sonucu olarak belli hakları kullanmaktan yoksun bırakmaya karar verilirken, TCK'nın 53/3 fıkrasına aykırı olarak kendi altsoyu dışındaki kişiler açısından TCK'nın 53/1-c bendinde belirtilen hak yoksunluğunun uygulanmaması,
+4- Atılı suçun niteliğine göre, suçtan zarar görmediği halde davaya katılmasına karar verilen gümrük idaresi lehine vekalet ücretine hükmedilmesi,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görüldüğünden ve bu hususlar yeniden yargılamayı gerektirmediğinden 5320 sayılı yasanın 8/1.maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK.nun 322.maddesi uyarınca, hükmün 8. fıkrasında yer alan "ihtarına" kelimesinden önce gelmek üzere "TCK'nın 51/7. maddesi gereğince" ibaresi ile bu fıkradan sonra gelmek üzere “TCK 51/8 maddesi gereğince denetim süresinin iyi halli geçirilmesi halinde cezanın infaz edilmiş sayılacağının ihtarına” ibaresinin eklenmesi, hükümden TCK 53. maddenin uygulamasının çıkarılarak yerine “ sanıkların TCK.nun 53/1. maddesinin a - b - d - e bentlerinde belirtilen haklardan TCK.nun 53/2. maddesi gereğince hapis cezasının infazı tamamlanıncaya kadar yoksun bırakılmasına, 5237 sayılı TCK.nun 53/1-c bendinde belirtilen hak yoksunluğunun aynı yasanın 53/3. maddesi gereğince kendi altsoyu yönünden uygulanmamasına, altsoyu haricindeki kişiler yönünden ise 53/1-c bendinde belirtilen hak yoksunluğunun hapis cezasının infazı tamamlanıncaya kadar uygulanmasına" ibaresinin eklenmesi, katılanlardan... lehine vekalet verilmesine ilişkin kısmın hüküm fıkrasından çıkarılması ve diğer kısımlarının aynen bırakılmama suretiyle hükmün DÜZELTİLEREK ONANMASINA, 14.01.2015 tarihinde oybirliğiyle karar verildi.
