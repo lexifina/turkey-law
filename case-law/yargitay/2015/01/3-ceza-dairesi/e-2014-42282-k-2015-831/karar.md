@@ -1,0 +1,9 @@
+3. Ceza Dairesi 2014/42282 E. , 2015/831 K.
+
+"İçtihat Metni"Tebliğname No : 2014/393944- Kanun Yararına Bozma
+
+Kasten yaralama suçundan sanık İ.. A..'ın 5237 sayılı Türk Ceza Kanunu'nun 86/2 ve 52/2. maddeleri uyarınca 2.000 Türk Lirası adli para cezaları ile cezalandırılmasına dair Gebze 5. Asliye Ceza Mahkemesinin 21/12/2011 tarihli ve 2011/517 esas, 2011/951 sayılı kararına karşı Adalet Bakanlığı'nın 02.12.2014 tarih ve 2014/21648 – 72332 sayılı yazısıyla kanun yararına bozma isteminde bulunulduğundan bu işe ait dava dosyası Yargıtay Cumhuriyet Başsavcılığı'nın 10.12.2014 tarih ve 2014/393944 sayılı tebliğnamesi ile Dairemize gönderilmekle incelendi.
+Mezkur ihbarnamede;
+Dosya kapsamına göre, kasten yaralama suçunun mağduru Metin Gül'ün 20/07/2011 tarihli duruşmasında alınan beyanında sanık İsmail hakkındaki şikayetinden vazgeçmesi sebebiyle, sanığın mağdura yönelik basit yaralama biçimindeki eylemi nedeniyle düşme kararı verilmesi gerekirken yazılı şekilde ceza tayin olunmasında; isabet görülmediğinden bahisle, 5271 sayılı CMK'nin 309.maddesi gereğince anılan kararın bozulması lüzumunun ihbar olunduğu anlaşıldı.
+Gereği görüşülüp düşünüldü:
+Adalet Bakanlığı'nın kanun yararına bozma isteyen yazısına dayanan tebliğnamede ileri sürülen düşünce yerinde görüldüğünden; Gebze 5. Asliye Ceza Mahkemesinin 21/12/2011 tarihli ve 2011/517 esas, 2011/951 sayılı kararının 5271 sayılı CMK'nin 309/4. maddesi (d) bendi gereğince kanun yararına BOZULMASINA, sanık hakkında yaralama suçundan açılan kamu davasının 5237 sayılı Türk Ceza Kanununun 73/4. maddesi delaletiyle 5271 sayılı CMK'nin 223/8. maddesi gereğince mağdur Metin Gül'ün şikayeti söz konusu olmadığından DÜŞÜRÜLMESİNE, dosyanın mahalline gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 14.01.2015 gününde oybirliğiyle karar verildi
