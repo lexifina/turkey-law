@@ -1,0 +1,7 @@
+15. Ceza Dairesi 2014/23338 E. , 2015/331 K.
+
+"İçtihat Metni"
+Kamu malına zarar verme suçundan sanık ...'ın, 5237 sayılı Türk Ceza Kanunu'nun 152/1-a, 39, 50/1-a ve 52/2. maddeleri gereğince neticeten 3.000 Türk lirası adli para cezası ile cezalandırılmasına dair .... Asliye Ceza Mahkemesi'nin 15/02/2012 tarihli ve 2011/182 esas, 2012/29 sayılı karara yönelik sanık ... tarafından yapılan aleyhine kurulan hükme ilişkin temyiz istemi üzerine bozma talebine dayanılarak dava dosyası Yargıtay Cumhuriyet Başsavcılığının 11/10/2013 gün ve 2012/117531 sayılı tebliğnamesiyle dairemize gönderilmiş, Dairemizin 12/11/2014 gün ve 2013/27898 Esas 2014/18663 sayılı kararıyla hükmün onamasına karar verilmiştir.
+6352 sayılı Yargı Hizmetlerinin Etkinleştirilmesi Amacıyla Bazı Kanunlarda Değişiklik Yapılmasına ve Basın Yoluyla İşlenen Suçlara İlişkin Dava ve Cezaların Ertelenmesi Hakkında Kanunun yürürlüğe girmesi üzerine anılan kanunun 99. maddesiyle değişik 5271 sayılı CMK'nın 308. maddesi uyarınca Yargıtay Cumhuriyet Başsavcılığından yapılan itiraz üzerine Dosya incelenerek gereği düşünüldü.
+Yargıtay Cumhuriyet Başsavcılığının itiraz dilekçesinde ileri sürülen düşünce yerinde görülmediğinden REDDİNE
+Dairemizin 12/11/2014 gün ve 2013/27898 Esas 2014/18663 kararının KALDIRILMASINA YER OLMADIĞINA, itirazın incelenmesi için dosyanın Yargıtay Ceza Genel Kurul Başkanlığına sunulmak üzere Yargıtay C. Başsavcılığına GÖNDERİLMESİNE, 14.01.2015 tarihinde oybirliğiyle karar verildi.
