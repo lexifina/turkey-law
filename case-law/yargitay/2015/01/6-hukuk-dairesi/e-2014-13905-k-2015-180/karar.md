@@ -1,0 +1,8 @@
+6. Hukuk Dairesi 2014/13905 E. , 2015/180 K.
+
+"İçtihat Metni"MAHKEMESİ : Araç İcra Hukuk Mahkemesi
+TARİHİ : 24/09/2014
+NUMARASI : 2013/8-2014/5
+
+İcra mahkemesince verilmiş bulunan yukarıda tarih ve numarası yazılı karar, davalı tarafından süresi içinde temyiz edilmiş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Tarafların karşılıklı iddia ve savunmalarına, dayandıkları belgelere, temyiz olunan kararda yazılı gerekçelere göre yerinde bulunmayan temyiz itirazlarının reddiyle usul ve kanuna uygun kararın ONANMASINA ve aşağıda yazılı temyiz giderinin temyiz edene iadesine 14.01.2015 tarihinde oybirliğiyle karar verildi.
