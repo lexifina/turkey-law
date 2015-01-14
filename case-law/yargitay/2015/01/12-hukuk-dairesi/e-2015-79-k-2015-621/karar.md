@@ -1,0 +1,11 @@
+12. Hukuk Dairesi 2015/79 E. , 2015/621 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki alacaklı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Alacaklı tarafından, bonoya dayalı olarak... İcra Müdürlüğü’nde kambiyo senetlerine mahsus haciz yolu ile icra takibine başlandığı, örnek 10 numaralı ödeme emrinin tebliği üzerine borçlunun yasal sürede icra mahkemesine yaptığı başvuruda, ikamet yerinin... ili ... ilçesi olup, takibin yetkisiz icra dairesinde başlatılmış olduğunu ileri sürerek yetkiye itiraz ettiği, mahkemece yetki itirazının kabulüne karar verildiği anlaşılmıştır.
+İİK'nun 50/1. maddesine göre, para ve teminat borçlarına ilişkin icra takiplerinde yetkili icra dairesi, HMK'nun 447/2. maddesi atfıyla aynı Kanun'un yetkiye dair hükümleri kıyas yoluyla uygulanmak suretiyle belirlenir. Ayrıca, takibe esas olan akdin yapıldığı icra dairesi de takibe yetkilidir.
+Buna göre, bonoya dayalı takip, genel yetkili yer olan borçlunun yerleşim yerindeki icra dairesinde (HMK. 6.md.), bonoda öngörülen ödeme yerinde (6102 Sayılı TTK'nun 777/3. maddesine göre ödeme yeri gösterilmeyen bonoda, ödeme yeri olarak düzenleme yeri kabul edilir) (HMK. 10. md.) ve ayrıca İİK'nun 50/1. maddesi uyarınca bononun düzenlendiği yerdeki icra dairesinde yapılabilir.
+Somut olayda, takip dayanağı bononun düzenlenme yerinin İstanbul olduğu görüldüğünden.... İcra Dairelerinde takip yapılmasında usul ve yasaya aykırı bir yön bulunmamaktadır.
+O halde mahkemece, borçlunun yetki itirazının reddi ile diğer itiraz nedenleri incelenerek oluşacak sonuca göre karar verilmesi gerekirken yazılı gerekçe ile yetki itirazının kabulü yönünde hüküm tesisi isabetsizdir.
+SONUÇ : Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366. ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 14/01/2015 gününde oybirliğiyle karar verildi.
