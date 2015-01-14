@@ -1,0 +1,12 @@
+11. Hukuk Dairesi 2014/18944 E. , 2015/268 K.
+
+"İçtihat Metni"MAHKEMESİ : FİKRÎ VE SINAÎ HAKLAR HUKUK MAHKEMESİ
+
+Taraflar arasında görülen davada.....Fikrî ve Sınaî Haklar Hukuk Mahkemesi’nce verilen 27/02/2014 tarih ve 2013/43-2014/25 sayılı kararın Yargıtayca incelenmesi davacı vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi..... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, davalının davacıya ait...markasını izinsiz kullandığını ileri sürerek 556 sayılı KHK'nın 66/c ve ...yönergesi gereğince 6.700,00 TL + KDV maddi, 33.500,00 TL manevi tazminatın tahsilini ve hükmün ilanına karar verilmesini talep ve dava etmiştir.
+Davalı davaya cevap vermemiştir.
+Mahkemece, iddia, savunma, benimsenen bilirkişi raporu ve tüm dosya kapsamına göre; davalının davacıya ait...ibareli garanti markasını izinsiz kullandığı gerekçesiyle davanın kabulü ile 556 sayılı KHK'nın 66/c ve...yönergesi gereğince hesaplanan 6700,00 TL +KDV maddi ve takdiren 5000 TL manevi tazminatın faiziyle tahsiline karar verilmiştir.
+Kararı, davacı vekili temyiz etmiştir.
+1-Dava dosyası içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre davacı vekilinin aşağıdaki bent kapsamı dışında kalan sair temyiz itirazlarının reddi gerekmiştir.
+2-Ancak mahkemece, kabul edilen maddi tazminat bakımından davacı lehine, karar tarihinde yürürlükte bulunan....'nin 12. maddesi gereğince maktu vekalet ücretine hükmetmek gerekirken, maktunun altında kalan, nispi vekalet ücretine hükmedilmesi doğru olmamış kararın bu nedenle davacı yararına bozulmasına karar vermek gerekmişse de yapılan yanlışlığın düzeltilmesi yeniden yargılamayı gerektirmediğinden kararın HUMK'nın 438/7. madde hükmü uyarınca düzeltilerek onanmasına karar vermek gerekmiştir.
+SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle davacı vekilinin sair temyiz itirazlarının REDDİNE, (2) nolu bentte açıklanan nedenlerle davacı vekilinin temyiz itirazlarının kabulü ile hüküm fıkrasının 3 nolu bendinde yer alan “804 TL” ibaresinin çıkarılarak yerine “2.200,00 TL ibaresinin eklenmesine, hükmün DÜZELTİLMİŞ BU HALİYLE ONANMASINA, ödediği temyiz peşin harcın isteği halinde temyiz edene iadesine, 14/01/2015 tarihinde oybirliğiyle karar verildi.
