@@ -1,0 +1,13 @@
+4. Hukuk Dairesi 2014/5297 E. , 2015/169 K.
+
+"İçtihat Metni"MAHKEMESİ : Ünye 1. Asliye Hukuk Mahkemesi
+TARİHİ : 15/11/2012
+NUMARASI : 2007/214-2012/572
+
+Davacı S.. K.. vekili Avukat Ahmet tarafından, davalı Y.. K.. aleyhine 25/05/2007 gününde verilen dilekçe ile haksız eylem nedeniyle maddi ve manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne dair verilen 15/11/2012 günlü kararın Yargıtay’ca incelenmesi davalı vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+1-Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre davalının aşağıdaki bendin kapsamı dışında kalan temyiz itirazları reddedilmelidir.
+2-Davalının diğer temyiz itirazlarına gelince;
+Dava, haksız eylem nedeniyle uğranılan maddi ve manevi zararın giderilmesi istemine ilişkindir. Mahkemece, istemin kısmen kabulüne karar verilmiş; karar davalı tarafından temyiz olunmuştur.
+Hukuk Muhakemeleri Yasası'nın 326. maddesi gereğince davanın kısmen kabulü halinde yargılama giderleri kabul ve reddedilen miktarlara göre taraflara yükletilir. Aynı Yasa'nın 323. maddesine göre vekâlet ücreti de yargılama giderlerine dahildir. Davacının manevi tazminat isteminin bir bölümü reddedildiğine göre, reddedilen manevi tazminat miktarı üzerinden kendisini avukat aracılığı ile temsil ettiren davalı yararına, Avukatlık Yasası ve karar gününde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi hükümleri uyarınca vekâlet ücreti takdir edilmesi gerekir.
+Yerel mahkemece açıklanan yön gözetilerek, bir bölümü reddedilen manevi tazminat istemi nedeni ile davalı yararına vekâlet ücreti takdir edilmemiş olması usul ve yasaya uygun düşmediğinden kararın bozulması gerekirse de belirlenen bu yanılgının giderilmesi yeniden yargılamayı gerektirmediğinden HUMK'nun 438/son maddesi gereğince kararın düzeltilerek onanması uygun görülmüştür.
+SONUÇ: Temyiz edilen kararın yukarıda (2) numaralı bentte açıklanan nedenle hüküm bölümüne 7. Fıkra olarak "Avukatlık Asgari Ücret Tarifesi'nin 10/1-4 maddesi uyarınca kendisini vekille temsil ettiren davalı yararına reddedilen manevi tazminat istemi yönünden takdir edilen 1.200,00-TL vekalet ücretinin davacıdan alınarak davalıya verilmesine" cümlesinin yazılmasına, davalının diğer temyiz itirazlarının ilk bentte açıklanan nedenlerle reddi ile kararın düzeltilmiş bu biçimi ile ONANMASINA ve peşin alınan harcın istek halinde geri verilmesine 14/01/2015 gününde oybirliğiyle karar verildi.
