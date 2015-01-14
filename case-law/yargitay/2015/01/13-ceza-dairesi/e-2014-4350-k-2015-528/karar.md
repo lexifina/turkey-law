@@ -1,0 +1,11 @@
+13. Ceza Dairesi 2014/4350 E. , 2015/528 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Karşılıksız yararlanma
+HÜKÜM : Beraat
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+
+1- Sanık hakkında 05.11.2009 tarihli kaçak tespit tutanağının düzenlendiği bildirilmiş olmasına rağmen dosya içerisinde kaçak tespit tutanağı bulunmadığı anlaşılmakla, kaçak tespit tutanağının getirtilerek sonucuna göre karar verilmesi,
+2- Sanık hakkında kuruma abone olmadan sayaçtan geçirmek suretiyle elektrik kullandığına dair kaçak elektrik tespit tutanağının düzenlenmesi karşısında; sanığın meskeninde kullanılan elektrik sayacının tüketimi eksik gösterip göstermediği veya sayaca tüketim miktarının belirlenmesini engelleyecek şekilde müdahale edilip edilmediğinin tespit edilebilmesi için kuruma kaydı bulunmayan sayacın kullanıcı tarafından istenildiği zaman değiştirilmesinin mümkün olduğu da dikkate alınarak; sanığın hangi tarihten itibaren kurumda kaydı bulunmayan sayacı kullandığının kesin olarak saptanması, sanık suça konu yerde halen oturmak ise keşif yapılıp kurulu güç belirlenmek suretiyle; oturmuyor ise tespit tutanağında belirtilen devreden geçen akım miktarına göre yine tespit tutanağında belirtilen endeks değerinin uyumlu olup olmadığı ve usulsüz kullanım bedeli konusunda teknik bilirkişiden rapor alınıp, sanığın ödediği anlaşılan 5.605 TL bedelin bilirkişi tarafından belirlenen zarar miktarına karşılık gelmesi halinde “Ceza Verilmesine Yer Olmadığına” kararı verilmesi; aksi takdirde “bilirkişinin belirlediği miktardan peşin ödenen bedel mahsup edildikten sonra bâkiye zararın, duruşmada bizzat sanığa açıklanmak , duruşmaya gelmemesi halinde ise gönderilecek “ihtarname” ye yazılmak suretiyle geriye kalan kurum zararını tazmin etmesi durumunda 6352 sayılı Yasının Geçici 2/2 maddesi gereğince hakkında ceza verilmesine yer olmadığına karar verileceğine” dair bildirimde bulunularak sonucuna göre karar verilmesi gerekirken eksik araştırma ile yazılı şekilde karar verilmesi,
+Bozmayı gerektirmiş, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı tebliğnameye uygun olarak BOZULMASINA, 14.01.2015 gününde oy birliğiyle karar verildi.
