@@ -1,0 +1,5 @@
+16. Hukuk Dairesi 2014/6263 E. , 2015/2 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Mahkemenin 18.10.2006 tarihli ve 1972/20 Esas-2006/1 Karar sayılı kararının, Yargıtay...Dairesinin 22.5.2008 tarihli ve 2007/3847 Esas- 2008/2239 Karar sayılı kararı ile onanmasına ilişkin ilama karşı müdahil davacılar ... ve bir kısım mirasçıları vekili, temyiz incelemesinin duruşmalı yapılmasını istedikleri halde evrak üzerinden yapıldığını ve temyiz sebeplerinin değerlendirilmediğini ileri sürerek karar düzeltme isteminde, davacı-karşı davalı ... ve 7 müştereği vekili Av. ... ise, mahkeme kararını 21.03.2007 havale tarihli dilekçeleri ile süresinde ve masrafını da yatırmak suretiyle duruşma istemli olarak temyiz ettikleri halde, temyiz istemleri hakkında Dairece bir karar verilmediği itirazında bulunmuşlardır. ...Dairesince karar düzeltme incelemesi yapıldığı sırada eksiklikleri yönünden geri çevrilen dosya, sehven Dairemize gönderilmiş olup, yukarıda açıklanan istemler yönünden, gereğinin takdir ve ifası için, dosyanın Yargıtay Yüksek ...Dairesi Başkanlığına GÖNDERİLMESİNE, 14.01.2015 gününde oybirliğiyle karar verildi.
