@@ -1,0 +1,15 @@
+18. Hukuk Dairesi 2014/21519 E. , 2015/386 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Dava dilekçesinde, kamulaştırmasız el atma nedenine dayalı olarak müdahalenin önlenmesi ve ecrimisil tazminatının faiz ve masraflarla birlikte davalı taraftan tahsili istenilmiştir. Mahkemece davanın kabulüne karar verilmiş, hüküm davalı vekili tarafından temyiz edilmiştir.
+
+Y A R G I T A Y K A R A R I
+
+Temyiz isteminin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+Dosyadaki yazılara, kararın dayandığı kanıtlarla yasal gerektirici nedenlere ve özellikle kanıtların takdirinde bir isabetsizlik görülmemesine göre sair temyiz itirazları yerinde değildir.
+Ancak;
+11.06.2013 tarihinde yürürlüğe giren 6487 sayılı Yasa ile 2942 sayılı Kamulaştırma Kanunu'nun değiştirilen Geçici 6. maddesinin 7 ve 13. fıkralarında “Bu madde kapsamında açılan davalarda mahkeme ve icra harçları ile her türlü vekalet ücretleri bedel tespiti davalarında öngörülen şekilde maktu olarak belirlenir” ve “Bu fıkra hükmü, bu fıkra kapsamında kalan taşınmazlar hakkında açılan ve kesinleşmeyen davalarda da uygulanır.” hükmü getirildiğinden kamulaştırmasız el atmadan kaynaklanan el atmanın önlenmesi ve kal talebi yönünden maktu vekalet ücreti ile maktu karar ve ilam harcı, ecrimisil bedeli yönünden ise nisbi vekalet ücreti ile nisbi karar ve ilam harcına hükmedilmesi gerektiğinden, mahkemece dava konusu taşınmazın değeri üzerinde nisbi karar ve ilam harcına hükmedilmesi,yine elatmanın önlenmesi talebi yönünden yatırılan harç dikkate alınarak vekalet ücretine hükmedilmiş olması,
+Doğru değil ise de, bu yanılgının düzeltilmesi yeniden yargılama yapılmasını gerektirmediğinden, gerekçeli kararın hüküm fıkrasının 2 numaralı bendinin ikinci paragrafında harca ilşkin kısmın hükümden çıkartılarak, yerine "Alınması gerekli 437,84TL (kamulaştırmasız el atma sebebiyle el atmanın önlenmesi ve kal talebi yönünden 24,30 TL maktu, ecrimisil bedeli yönünden 413,54 TL nisbi) karar ve ilam
+harcının yatırılan 304,80 TL harçtan mahsubu ile bakiye 108,74 TL nin davalıdan
+alınarak hazineye irat kaydına," ibaresinin yazılması, gerekçeli kararın hüküm fıkrasının 2 numaralı bendinin dördüncü ve beşinci paragrafında vekalet ücretine ilişkin hükmün tamamen hükümden çıkarılarak yerine "kamulaştırmasız el atma sebebiyle el atmanın önlenmesi ve kal talebi yönünden Avukatlık Asgari Ücret Tarifesi uyarınca 1.500,00 TL maktu, ecrimisil bedeli yönünden kabul edilen kısım üzerinden hesaplanan 726,00 TL nispi vekalet ücretinin davalıdan alınarak davacıya verilmesine, ecrimisil bedeli yönünden rededilen kısım üzerinden Avukatlık Asgari Ücret Tarifesi 12. maddesinin (2) numaralı hükmü gereğince 1.146,00 TL maktu vekalet ücretinin davacıdan alınarak davalıya verilmesine," ibaresinin yazılması suretiyle 6100 sayılı HMK.ya 6217 sayılı Kanunla eklenen Geçici 3. madde gözetilerek HUMK.nun 438. maddesi uyarınca hükmün düzeltilmesine ve düzeltilmiş bu şekli ile ONANMASINA, temyiz peşin harcının istek halinde temyiz edene iadesine, 15.01.2015 gününde oybirliğiyle karar verildi.
