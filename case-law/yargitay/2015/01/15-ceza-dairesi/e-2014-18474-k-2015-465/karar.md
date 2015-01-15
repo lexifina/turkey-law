@@ -1,0 +1,15 @@
+15. Ceza Dairesi 2014/18474 E. , 2015/465 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+Güveni kötüye kullanma suçunun oluşabilmesi için; failin bir malın zilyedi olması, malın iade edilmek veya belirli bir şekilde kullanmak üzere faile rızayla tevdi ve teslim edilmesi, failin kendisine verilen malı, veriliş gayesinin dışında, zilyedi olduğu malda malikmiş gibi satması, rehnetmesi, tüketmesi, değiştirmesi veya bozması ve benzeri şekillerde tasarrufta bulunması ya da devir olgusunu inkar etmesi şeklinde, kendisine veya başkasına yarar sağlaması gerekmektedir.
+Zilyedinin rızası olmadan başkasına ait taşınır bir malı, kendisine veya başkasına bir yarar sağlamak maksadıyla bulunduğu yerden almak, hırsızlık suçunun temel şeklidir. Taşınır malın alınmasının suç oluşturabilmesi için, zilyedinin rızasının bulunmaması gerekir.
+Sanığın, mağduru, elinde cep telefonu ile görmesi üzerine yanına yaklaşarak, "benim bir yerde alacağım var, onu alıp gelirsen sana 20 TL veririm" diyerek eline bir not kağıdı verdiği ve "ancak sen gelinceye kadar telefonun bende kalsın" deyip cep telefonunu alarak ortadan kaybolduğu şeklinde gerçekleşen eyleminin bir bütün olarak dolandırıcılık suçunu oluşturduğu ve haksız menfaatin hileli hareketlerle elde edildiğinin anlaşılması karşısında, sanığın eyleminin dolandırıcılık suçunu oluşturduğu gözetilmeden, suç vasfında hataya düşülerek yazılı şekilde hırsızlık suçundan hüküm kurulması,
+Kabule göre de;
+Yargıtay Ceza Genel Kurulu'nun 27/10/2009 tarih ve 2009/6-132 Esas ve 2009/251 karar sayılı kararında da vurgulandığı üzere; 5237 sayılı Kanun'un 168. maddesinde yer alan “etkin pişmanlık” hükmünün uygulanabilmesi için, sanığın bizzat pişmanlık göstererek mağdurun uğradığı zararı aynen geri verme veya tazmin suretiyle tamamen gidermesi gerektiği, 765 sayılı Kanun'un 523. maddesi, “iade ve tazmin esasına” dayalı bir düzenleme iken, 5237 sayılı Kanun'un
+
+168. maddesi tazminden çok “pişmanlık” esasına dayanmakta olup, pişmanlık sonucu olan iade ve tazminin önem taşıması nedeniyle iade ve tazminin cebri icra yoluyla gerçekleştirilmesi, zararın failin rızası hilafına veya ondan habersiz olarak üçüncü kişilerce giderilmesi gibi hallerde sanığın etkin pişmanlığından söz edilemeyeceği, somut olayda, sanığın, suça konu cep telefonu ile yakalanması üzerine cep telefonunun polis tarafından sanıkta ele geçirildiği ve el konularak ertesi gün telefonun mağdurlara teslim edildiği anlaşılmakla etkin pişmanlık koşullarının oluşmadığı dikkate alınarak, TCK'nın 168. maddesi gereğince indirim yapılmak suretiyle eksik ceza tayin edilmesi,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün bu sebepten 5320 sayılı Kanun'un 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, aynı Kanunun 326/son maddesi uyarınca ceza miktarı yönünden kazanılmış hakkın gözetilmesine, 15.01.2015 tarihinde oy birliğiyle karar verildi.
