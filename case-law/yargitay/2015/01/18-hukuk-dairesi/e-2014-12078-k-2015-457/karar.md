@@ -1,0 +1,13 @@
+18. Hukuk Dairesi 2014/12078 E. , 2015/457 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Dava dilekçesinde, nüfus kaydında sağ görünen kişinin ölümünün tespiti istenilmiştir. Mahkemece davanın reddine karar verilmiş, hüküm davacı tarafından temyiz edilmiştir.
+
+Y A R G I T A Y K A R A R I
+
+Temyiz isteminin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+Davada, davacının amcası ...'nin nüfus kaydında evli olmadığı halde... ile evli göründüğü, 1902 doğumlu ... 'nin ölümünün tespiti ile nüfus kayıtlarından terkini istenilmiş; mahkemece, 5490 sayılı Nüfus Hizmetleri Kanunu'nun 38.maddesi uyarınca nüfus kayıtlarına hatalı veya eksik olarak tescil edilen veya hiç yazılmayan bilgilerin maddi hata kapsamında değerlendirilerek nüfus müdürlüğünce düzeltileceği ve idari işlem niteliğinde olduğu gerekçesi ile davanın reddine karar verilmiştir.
+5490 sayılı Nüfus Hizmetleri Yasası'nın 36.maddesinde, ilgililerin nüfus kayıtlarına ilişkin düzeltme ve tespit davası açmak hak ve yetkisine sahip oldukları; 38.maddesinde ise nüfus kayıtlarındaki maddi hataların ancak dayanak belgesinde bulunduğu halde kütüklere hatalı veya eksik olarak tescil edilen, hiç yazılmayan veya mükerrer kayıtlarla ilgili olanların nüfus idaresince düzeltilmesinin veya tamamlanmasının mümkün olduğu; 35.maddesinde de, kesinleşmiş mahkeme hükmü olmadıkça nüfus kütüklerinin hiçbir kaydının düzeltilemeyeceği kayıtların anlamı ile taşıdığı bilgileri değiştirecek şerhlerin konulamayacağı hükme bağlanmıştır. Somut olayda davacının çocuksuz ölen murisi amcası, ...'nin nüfus kaydında eşi olarak görünen Emine'nin ölüm tarihinin işlenmesi ve nüfustan terkini suretiyle nüfus kaydının düzeltilmesini istediği, çoğun içinde azın da bulunacağı ilkesi uyarınca, düzeltme davası içinde tespit isteminin de var olduğu kabul edilerek buna göre karar verilmesi gerekirken yerinde bulunmayan gerekçe ile davanın reddi doğru görülmemiştir.
+Nüfus kayıt düzeltme davaları diğer kayıt düzeltme davaları gibi kamu düzeni ile yakından ilgili bulunduğundan, hakim doğru sicili oluşturmak zorundadır. Açıklanan bu durum karşısında; mahkemece, öncelikle davacıların aktif husumet ehliyeti ve hukuki yararları tespit edilip varsa veraset belgeleri de dosyaya konularak, hukukları etkilenecek olan mirascılar davaya dahil edildikten sonra işin esası hakkında gösterilen kanıtlar toplanıp oluşacak sonuç doğrultusunda bir karar verilmesi gerekir.
+Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA, temyiz peşin harcının istek halinde temyiz edene iadesine, 15.01.2015 gününde oybirliğiyle karar verildi.
