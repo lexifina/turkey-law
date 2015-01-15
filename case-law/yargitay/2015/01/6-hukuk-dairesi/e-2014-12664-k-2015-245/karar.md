@@ -1,0 +1,10 @@
+6. Hukuk Dairesi 2014/12664 E. , 2015/245 K.
+
+"İçtihat Metni"MAHKEMESİ : Mudanya İcra Hukuk Mahkemesi
+TARİHİ : 19/09/2014
+NUMARASI : 2014/85-2014/99
+
+İcra mahkemesince verilmiş bulunan yukarıda tarih ve numarası yazılı karar, davacı tarafından süresi içinde temyiz edilmiş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Davacı alacaklı tarafından, davalı borçlu aleyhine kira alacağının tahsili amacıyla ve tahliye istemli olarak başlatılan icra takibine, davalı borçlunun itirazının bulunmaması üzerine davacı, İcra Mahkemesi'nden tahliye isteminde bulunmuştur. Mahkemece, ödeme emri tebligatının davalıya usulüne uygun tebliğ edilmediğinden bahisle, istemin reddine karar verilmiş, karar davacı alacaklı vekili tarafından temyiz edilmiştir.
+Borçluya gönderilen ihtarlı ödeme emri, 13.05.2014 tarihinde Tebligat Yasasının 21.maddesine göre tebliğ edilmiştir. Dava dilekçesi ekli ve duruşma gün ve saatini bildiren davetiye ise 05.08.2014 tarihinde davalıya tebliğ edilmiştir. Davalı borçlunun ödeme emrinin tebliğindeki usulsüzlüğü bu tarihte öğrendiğinin kabulü gerekir. Ne var ki davalı borçlu bu tarih itibariyle, tebligatın usulsüzlüğünü İcra Mahkemesi'nde şikayet yolu ile ileri sürüp, tebliğ tarihini düzelttirmediği gibi, süresinde de itirazda bulunmadığından 22.07.2010 tarihinde yapılan tebligat kesinleşmiştir. İcra Mahkemesi ödeme emrinin tebliğindeki usulsüzlüğü kendiliğinden nazara alamaz. Yargıtay HGK. 30.05.2005 gün ve 2005/6-190-220 ve 28.09.2005 tarih 2005/6-518-518 Sayılı kararları da bu doğrultudadır. Bu durumda mahkemece işin esasının incelenerek neticesine göre bir karar verilmesi gerekirken, yazılı gerekçe ile davanın reddi doğru olmadığından kararın bozulması gerekmiştir.
+SONUÇ:Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulü ile 6100 sayılı HMK.ya 6217 Sayılı Kanunla eklenen geçici 3.madde hükmü gözetilerek HUMK.nın 428 ve İİK.nın 366.maddesi uyarınca kararın BOZULMASINA, istek halinde peşin alınan temyiz harcının temyiz edene iadesine, 15.01.2015 tarihinde oybirliğiyle karar verildi.
