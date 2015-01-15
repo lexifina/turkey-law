@@ -1,0 +1,13 @@
+23. Hukuk Dairesi 2014/3581 E. , 2015/181 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Taraflar arasındaki sıra cetveline şikayetin yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı şikayetin reddine yönelik olarak verilen hükmün süresi içinde şikayetçi vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+-K A R A R-
+Şikayetçi vekili, şikayet dışı borçlunun ... nezdindeki hesabında mevcut paranın şikayet olunan bankaya ödenmesine, müvekkiline ödeme yapılmamasına dair sıra cetveli düzenlendiğini, müvekkili lehine ... Aile Mahkemesi'nce borçlu aleyhine verilen ihtiyati tedbirin, ihtiyati haciz niteliğinde olduğunu, ihtiyati haciz alacaklısı olan müvekkilinin, kesin haczi olan banka ile iştirak kuralları gereği parayı paylaşması gerektiğini ileri sürerek, sıra cetvelinin iptaline karar verilmesini talep etmiştir.
+Şikayet olunan vekili, sıra cetvelinin, hacizlerin kesinleşme tarihleri dikkate alınarak yapıldığını, şikayetçi tarafından konulan ihtiyati haczin henüz kesinleşmemiş olduğunu, müvekkilinin haczinin ise kesin olduğunu, borçlunun hesabında bulunan bakiye tutar üzerinde şikayetçi ihtiyati haczinin devam ettiğini savunarak, şikayetin reddini istemiştir.
+Mahkemece, iddia, savunma ve dosya kapsamına göre; şikayet olunan alacaklı bankanın kredi borçlusu olan şikayet dışı ...'ye ait ... Şubesi nezdindeki mevduatına şikayet olunan banka tarafından kesin haciz konulduğu, şikayetçi lehine ise 20.08.2010 tarihli ihtiyati tedbir mahiyetinde ihtiyati haciz konulduğu, Aile Mahkemesi'nce verilen bu ihtiyati tedbir mahiyetindeki ihtiyati haczin kesinleşmediği, ayrıca İİK kapsamında ihtiyati tedbirin ihtiyati hacze iştirak edeceğine dair bir hüküm de bulunmadığı gerekçesiyle, şikayetin reddine karar verilmiştir.
+Karar, şikayetçi vekili tarafından temyiz edilmiştir.
+11.11.2013 olan şikayet tarihinin, gerekçeli karar başlığında 18.11.2013 olarak yazılmış olması, HMK'nın 304. maddesi uyarınca, tarafların başvurusu üzerine veya re'sen düzeltilmesi mümkün maddi hata olarak kabul edilmiştir.
+Dosyadaki yazılara, kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, şikayetçi vekilinin temyiz itirazları yerinde görülmemiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, şikayetçi vekilinin tüm temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan İcra Mahkemesi kararının İİK’nun 366. maddesi uyarınca ONANMASINA, aşağıda yazılı onama harcının temyiz edenden alınmasına, kararın tebliğinden itibaren 10 gün içerisinde karar düzeltme yolu açık olmak üzere, 15.01.2015 tarihinde oybirliğiyle karar verildi.
