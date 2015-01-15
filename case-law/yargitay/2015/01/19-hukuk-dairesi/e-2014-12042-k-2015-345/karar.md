@@ -1,0 +1,17 @@
+19. Hukuk Dairesi 2014/12042 E. , 2015/345 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki itirazın iptali davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın reddine yönelik olarak verilen hükmün süresi içinde davacı vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+
+- K A R A R -
+Davacı vekili, müvekkili ile davalı ... A.Ş. arasında düzenlenen 03.07.2006 tarihli finansal kiralama sözleşmesini diğer davalıların müşterek borçlu- müteselsil kefil sıfatıyla imzaladıklarını, sözleşmeye konu araçlarla ilgili olarak müvekkilince 14.06.2011 tarihinde vergi dairesine ödeme yapıldığını, sözleşmenin 4.1 maddesinin c fıkrası uyarınca yapılan bu ödemeler yönünden müvekkilinin kiracıya rücu hakkı bulunduğunu, davalılara çekilen ihtara rağmen sonuç alamadıklarını, alacağın tahsili için başlatılan icra takibinin davalıların haksız itirazı sonucu durduğunu belirterek, itirazın iptaline karar verilmesini talep ve dava etmiştir.
+Davalılar vekili, davanın reddini istemiştir.
+Mahkemece, toplanan delillere göre, davalı yanca sözleşmeden kaynaklanan borçların davacıya ödendiği, davacı tarafından da finansal kiralamaya konu araçların mülkiyetinin davalıya devredildiği, sözleşmenin 13.2 maddesi uyarınca mülkiyetin devriyle sözleşmenin sona erdiği gerekçeleriyle davanın reddine karar verilmiş, hüküm davacı vekilince temyiz edilmiştir.
+Davacı tarafından ödenen ve davaya konu edilen trafik cezaları, finansal kiralama konusu araçların davacı tarafından davalı kiracıya devredilmesinden önceki 2009 yılı 10. ve 2010 yılı 4. dönemlerine ait olduğu dosya içeriğinden anlaşılmaktadır. Taraflar arasındaki sözleşmenin 4/1-c maddesi ''İş bu sözleşmenin herhangi bir aşamasında ve hangi sebep, suret veya gerekçe ile olursa olsun, ödenmesi icap eden her tür vergi, harç, resim, katılma payı, fon, prim, aidat, muayene, tespit, nakliye, ihbar, tazminat, trafik cezası vs. ile diğer her tür ödemeler ile madde 2.2'de belirtilen ve kiralayanın, kiralananın satın alımı için yapacağı ve harcama limitini aşan maliyet farkını, yukarıda belirtilen ödemelere ait faiz, temerrüt faizi, ceza, tazminat ilama bağlanmış veya icra yoluyla takip edilen veya tahkim sonucu kesinleşen her türlü borç, faiz ve masrafları ile birlikte tamamen ödemeyi kabul ve taahhüt eder...
+Yukarıda belirtilen ve benzeri işlemler ve/veya ödemeler ve bunlara ilişkin her türlü belgeler ve dayanaklar bütünü ile kiracının sorumluluğu altında olup, kiracının beyanları, işlemleri, tasarrufları, davranışları, icraatı ile ilgili olarak kiralayanın herhangi bir borç, mükellefiyet ve sorumluluğu bulunmayacaktır.
+Kiracı bu madde ile öngörülen yükümlülüklerine aykırı davranışları sonucunda kiralayanın maruz kalacağı her türlü ödeme, ceza, tazminat, zarar ve ziyanı temerrüt faizi ile birlikte tazmin ve icabında kiralayanın ibrasını temin etmek mükellefiyeti altındadır.
+
+Şu kadar ki; kiralayan tamamen kendi tercihine bağlı olarak, sözkonusu ödemeleri yapmak ve bu ödemelerin kiracıya rücu etmek hakkına sahiptir'' şeklindedir.
+Bu durumda mahkemece, anılan madde hükümleri ile araçların devrine ilişkin sözleşme içeriği birlikte değerlendirilerek varılacak uygun sonuç dairesinde bir karar verilmesi gerekirken, eksik inceleme ve yanılgılı değerlendirme sonucu yazılı şekilde hüküm kurulması doğru değildir.
+SONUÇ : Yukarıda açıklanan nedenlerle hükmün BOZULMASINA, peşin harcın istek halinde iadesine, 15.01.2015 gününde oybirliğiyle karar verildi.
