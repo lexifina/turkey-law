@@ -1,0 +1,13 @@
+7. Ceza Dairesi 2014/9385 E. , 2015/430 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 4926 sayılı kanuna muhalefet
+HÜKÜM : Sanığın hükümlülüğüne, müsadereye
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+1-Sanığa 12/10/2005 tarihinde ön ödeme önerisinde bulunulmuş olup 4926 sayılı yasanın 34.maddesinde öngörülen 30 günlük ödeme süresi beklenilmeden 19/10/2005 tarihinde dava açılması ile bağımsız bilirkişinin belirlediği cif değer üzerinden gümrük idaresine hesaplanan gümrüklenmiş değer üzerinden ödeme önerisi tebliğ edilip sonucuna göre hüküm kurulması gerektiğinin gözetilmemesi,
+2-4926 sayılı Kaçakçılıkla Mücadele Kanununda atılı eylemin müeyyidesi adli para cezasını, 5607 sayılı Kaçakçılıkla Mücadele Kanununda ise hürriyeti bağlayıcı cezanın yanında adli para cezasını da içermekte olduğu; kısa süreli hürriyeti bağlayıcı cezanın 5237 sayılı TCK'nun 50.maddesi gereğince adli para cezasına veya diğer seçenek yaptırımlara çevrilmesi halinde verilen sonuç ceza itibariyle 5607 sayılı yasanın sanık lehine olabileceği gözetilerek;
+Olaya suç tarihinde yürürlükte bulunan 4926 Sayılı Kaçakçılıkla Mücadele Kanunu ile suç tarihinden sonra 31/03/2007 tarihinde yürürlüğe giren 5607 Sayılı Kaçakçılıkla Mücadele Kanununun ilgili bütün hükümleri uygulanarak elde edilecek sonuçların birbiriyle karşılaştırılması ve karar yerinde tartışılması suretiyle lehe olan yasanın belirlenmesi ve sonucuna göre hüküm kurulması gerekirken, denetime olanak verecek şekilde bu husus tartışılmadan yazılı şekilde hüküm tesisi,
+Kabule göre de,
+3-CMK’nın 231. maddesinde düzenlenen hükmün açıklanmasının geriye bırakılmasına müessesine engel hali bulunmayan sanığa,bağımsız bilirkişi tarafından belirlenen cif değer üzerinden hesaplanan ... varakasında eşyanın ithalinde öngörülen... ve diğer eş etkili vergiler ile mali yükler toplamı olan 994,24TL’nin kamu zararı olduğunun bildirilmesi ve sonucuna göre, gerektiğinde Ceza Muhakemesi Kanunu'nun 231/9. madde fıkrası da gözetilerek bir karar verilmesi gerekirken,... zarar olarak bildirdiği 1370,22 TL’nin kamu zararı olduğunun bildirilerek ödenmediğinden bahisle ve başka bir gerekçede gösterilmeden hükmün açıklanmasının geri bırakılmasına yer olmadığına karar verilmesi,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün 5320 sayılı yasanın 8/1.maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321.maddesi uyarınca BOZULMASINA, 15/01/2015 günü oybirliğiyle karar verildi.
