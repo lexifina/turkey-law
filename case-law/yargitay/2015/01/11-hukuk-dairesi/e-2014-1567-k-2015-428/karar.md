@@ -1,0 +1,11 @@
+11. Hukuk Dairesi 2014/1567 E. , 2015/428 K.
+
+"İçtihat Metni"MAHKEMESİ : ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen davada.... Asliye Hukuk Mahkemesi’nce verilen 06/06/2013 tarih ve 2013/240-2013/487 sayılı kararın duruşmalı olarak incelenmesi davalı vekili tarafından istenmiş olup, bazı noksanlıkların ikmali için dosya mahalline gönderilmişti. Bu noksanlıkların giderilerek dosyanın gönderildiği anlaşılmakla, duruşma için belirlenen 13/01/2015 günü hazır bulunan davacı vekili Av..... ..... ile davalı vekili Av..... dinlenildikten sonra duruşmalı işlerin yoğunluğu ve süre darlığından ötürü işin incelenerek karara bağlanması ileriye bırakıldı. Tetkik Hakimi...tarafından düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, davalı şirket tarafından müvekkilinden para tahsil edildiğini, müvekkilinin bu nedenle davalı aleyhine..... Eyalet (Asliye Hukuk) Mahkemesi 1. Hukuk Dairesi'nde dava açtığını, yargılama sonunda 20.451.... ana paranın 03.08.2004 tarihinden itibaren % 4 faizi ile birlikte yine 2.370.72.... yargılama masrafının da 16.02.2010 tarihinden itibaren işleyecek % 5 faizi ile birlikte davalıdan alınarak iştirak taahhütlerinin iadesi karşılığında müvekkiline ödenmesine karar verdiğini, davalı vekiline tebligat yapıldığını ve kararın 21.12.2011 tarihinde kesinleştiğini ileri sürerek, anılan karar ve ek kararın tenfizini talep ve dava etmiştir.
+Davalı vekili, davanın reddini savunmuştur.
+Mahkemece, toplanan kanıtlara dayanılarak, davaya konu ilamın tenfiz koşullarının oluştuğu gerekçesiyle davanın kabulüne karar verilmiştir.
+Kararı, davalı vekili temyiz etmiştir.
+Dava dosyası içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre, davalı vekilinin tüm temyiz itirazları yerinde değildir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davalı vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, takdir olunan 1.100 TL duruşma vekalet ücretinin davalıdan alınarak davacıya verilmesine, aşağıda yazılı bakiye 03,40 TL temyiz ilam harcının temyiz edenden alınmasına, 15/01/2015 tarihinde oybirliğiyle karar verildi.
