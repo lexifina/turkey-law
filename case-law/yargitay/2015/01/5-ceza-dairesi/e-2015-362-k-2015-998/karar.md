@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2015/362 E. , 2015/998 K.
+
+"İçtihat Metni"Uyuşturucu veya uyarıcı madde ticareti yapma veya sağlama suçundan sanık T.. E.. ve suç ortaklarının yapılan yargılanmaları sırasında; Cizre Ağır Ceza Mahkemesiyle Şırnak Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Cizre Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Şırnak Ağır Ceza Mahkemesinin 04/04/2014 gün ve 2014/268 E. 2014/93 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 15/01/2015 tarihinde oybirliğiyle karar verildi.
