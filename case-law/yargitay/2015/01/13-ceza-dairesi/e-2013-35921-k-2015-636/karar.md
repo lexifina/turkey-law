@@ -1,0 +1,11 @@
+13. Ceza Dairesi 2013/35921 E. , 2015/636 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Karşılıksız yararlanma
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Sanık hakkında yargılamaya konu 10.06.2008 tarihli ve 9222 seri numaralı kaçak/usulsüz elektrik tespit tutanağına konu eylemle ilgili olarak yine Cumhuriyet Başsavcılığı’nca kamu davasının açılmış ve aynı Mahkeme’nin 29.01.2013 tarih ve 2012/697 esas, 2013/42 sayılı kararına konu bir başka davanın daha bulunduğunun anlaşılması karşısında, mükerrer cezalandırmaya sebebiyet vermemek için söz konusu dosyadaki dava ile bu davanın birleştirilmesi gerektiğinin gözetilmemesi,
+Kabule göre de;
+02.07.2012 tarihinde kabul edilerek, 28344 sayılı Resmi Gazetede yayımlanan ve 05.07.2012 tarihinde yürürlüğe giren 6352 sayılı Yargı Hizmetlerinin Etkinleştirilmesi Amacıyla Bazı Kanunlarda Değişiklik Yapılması Ve Basın Yoluyla İşlenen Suçlara İlişkin Dava Ve Cezaların Ertelenmesi Hakkında Kanunun Geçici 2. maddesinin l. fıkrası uyarınca aynı maddenin 2. fıkrası gereğince, şikayetçi kurumun zararını tazmin etmesi halinde sanık hakkında ceza verilmesine yer olmadığına karar verilmesi gerektiği gözetilerek, sanığın kurumun zararını giderip gidermediği sorularak, gidermediğinin tespiti halinde, sanık hakkında meskeninde şebekeye kanca atmak suretiyle elektrik kullandığına dair kaçak elektrik tespit tutanağının düzenlenmesi karşısında; sanığın tutanağa konu meskeni hangi tarihler aralığında kullandığının adli kolluk, sanığı tanıyan komşu beyanları, mahalle muhtarlığı belgesi, varsa kira sözleşmesi ve benzeri bilgi ve belgelerle kesin olarak tespit edildikten sonra, kurulu güç belirlenip, kullanım süresi içerisinde normal kullanıma göre tüketebileceği ortalama elektrik miktarı belirlendikten sonra, bilirkişi tarafından tespit edilecek normal tarifeye göre vergiler dahil, cezasız kaçak kullanım bedeline ilişkin zararı gidermesi halinde 6352 sayılı Yasa’nın Geçici 2/2 maddesi gereğince hakkında ceza verilmesine yer olmadığına karar verileceğine” dair bildirimde bulunularak sonucuna göre karar verilmesi gerektiğinin düşünülmemesi,
+Bozmayı gerektirmiş, sanık ...’ın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı tebliğnameye uygun olarak BOZULMASINA, 15.01.2015 gününde oy birliğiyle karar verildi.
