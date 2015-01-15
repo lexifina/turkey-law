@@ -1,0 +1,11 @@
+6. Ceza Dairesi 2013/709 E. , 2015/169 K.
+
+"İçtihat Metni"MAHKEMESİ : Ağır Ceza Mahkemesi
+SUÇLAR : Yağma, Kişiyi hürriyetinden yoksun bırakma
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya görüşüldü:
+5252 sayılı Yasanın 9/3. maddesi uyarınca, sanıklar yararına olan hükmün, 765 sayılı ve 5237 sayılı Yasaların ilgili bütün hükümlerinin olaya uygulanarak ortaya çıkan sonuçların birbiriyle karşılaştırılması suretiyle bulunacağı ve her iki Yasaya göre, uygulanan yasa maddeleriyle, verilmesi gereken cezalar denetime olanak sağlayacak şekilde ayrı ayrı saptanıp, sonuç cezalar karşılaştırılarak, sanıklar yararına olan yasanın belirlenip hüküm kurulması gerektiği gözetilmeden, eksik ve denetime olanak vermeyecek biçimde uygulama yapılması, yapılan uygulama açıkça sanıklar lehine olduğundan bozma nedeni yapılmamış,
+Dosya içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve Hakimler Kurulunun takdirine göre; suçların sanıklar tarafından işlendiğini kabulde ve nitelendirmede usul ve yasaya aykırılık bulunmadığından, diğer temyiz itirazları yerinde görülmemiştir.
+Ancak;
+Mahkemece 5271 sayılı Yasa'nın 150/3. maddesi uyarınca sanıklara savunmasını yapmak üzere zorunlu savunman görevlendirilmesi nedeniyle atanan savunmana ödenen avukatlık ücretinin, sanıklara yargılama gideri olarak yükletilmesine karar verilmesinin, Avrupa İnsan Hakları Sözleşmesi'nin 6/3-c maddesindeki düzenlemeye açıkça aykırı olduğunun gözetilmemesi,
+Bozmayı gerektirmiş, sanıklar ... ve... savunmanlarının temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün açıklanan nedenle isteme aykırı olarak BOZULMASINA, bozma nedeni yeniden yargılama yapılmasını gerektirmediğinden, 5320 sayılı Yasanın 8/1. maddesi aracılığıyla CMUK’nın 322. maddesinin verdiği yetkiye dayanılarak, hüküm fıkrasından yargılama giderlerine ilişkin kısım çıkartılıp yerine "Sebebiyet verdikleri 497 TL yargılama giderinin sanıklardan alınarak hazineye gelir kaydına" cümlesinin yazılması suretiyle, diğer yönleriyle usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 15.01.2015 tarihinde oybirliğiyle karar verildi.
