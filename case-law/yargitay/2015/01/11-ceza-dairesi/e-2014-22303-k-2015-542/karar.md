@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2014/22303 E. , 2015/542 K.
+
+"İçtihat Metni"
+... Bakanlığı Ceza İşleri Genel Müdürlüğünün 02.12.2014 gün ve 2014-21659/72343 sayılı kanun yararına bozma istemine atfen Yargıtay Cumhuriyet Başsavcılığınca düzenlenen 11.12.2014 gün ve KYB. 2014/395157 sayılı ihbarnamesi ile;
+Borçlunun ödeme şartını ihlâli suçundan sanıklar... ve ... hakkında yapılan yargılama sonucunda beraatlerine dair... İcra Ceza Mahkemesinin 25/12/2013 tarihli ve 2013/1079 Esas, 2013/1053 sayılı kararına itirazın kabulüne ve söz konusu kararın kaldırılmasına ilişkin ... İcra Ceza Mahkemesinin 09/01/2014 tarihli ve 2014/1 değişik iş sayılı kararını kapsayan dosyanın incelenmesinde;
+... İcra Ceza Mahkemesinin kararı müteakip verilen kararların yok hükmünde olduğu değerlendirilerek yapılan incelemede;
+... İcra Ceza Mahkemesince verilmiş bulunan karara karşı yapılan itirazın kabul edilmiş olması karşısında, 5271 sayılı Ceza Muhakemesi Kanunu'nun 271/2. maddesi hükmü gereğince, itirazın konusu hakkında da bir karar verilmesi gerektiği gözetilmeksizin, yazılı şekilde karar verilmesinde isabet görülmediğinden bahisle 5271 sayılı Ceza Muhakemesi Kanunu’nun 309. maddesi uyarınca, anılan kararın bozulması istenilmiş olmakla, Dairemize gönderilen dosya incelenerek gereği görüşüldü:
+İncelenen dosya içeriğine göre, kanun yararına bozma istemine atfen düzenlenen ihbarnamedeki düşünce yerinde görüldüğünden ... İcra Ceza Mahkemesinin 09.01.2014 tarih, 2014/1 Değişik İş sayılı kararının 5271 sayılı CMK’nun 309. maddesi uyarınca BOZULMASINA, müteakip işlemlerin mahallinde takdir ve ifasına, dosyanın Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 15.01.2015 gününde oybirliğiyle karar verildi.
