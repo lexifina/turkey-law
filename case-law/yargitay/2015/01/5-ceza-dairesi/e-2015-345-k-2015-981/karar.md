@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2015/345 E. , 2015/981 K.
+
+"İçtihat Metni"Mala zarar verme, kasten yaralama suçlarından sanık A.. G..'nun yapılan yargılanması sırasında; ..... Ağır Ceza Mahkemesiyle .... Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve ... Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... Asliye Ceza Mahkemesinin 06/02/2014 gün ve 2014/23 E. 2014/18 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 15 /01 /2015 tarihinde oybirliğiyle karar verildi.
