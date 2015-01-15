@@ -1,0 +1,14 @@
+8. Hukuk Dairesi 2013/18812 E. , 2015/677 K.
+
+"İçtihat Metni"İcra Hukuk Mahkemesi
+DAVA TÜRÜ : Şikayet
+
+Yukarıda tarih ve numarası yazılı Mahkeme kararının müddeti içinde temyizen tetkiki davacı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden Daire'ye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+K A R A R
+
+Davacı üçüncü kişi...i vekili İcra Mahkemesine başvurusunda; 07.12.2012 tarihinde haczedilen haciz tutanağının 1. ve 2. sırasında belirtilen makineleri kiraladıklarını, yürüttükleri faaliyette kamu yararı olduğunu ve bu makineler olmadan faaliyetlerine devam edemeyeceklerini, öte yandan haciz tutanağında 3. sırada belirtilen makineyi ise satın aldıklarını ve borçlularla ilgisinin bulunmadığını açıklayarak, haczedilmezlik iddiasında bulunmuştur.
+Mahkemece; haczedilmezlik şikayeti bakımından kanunda öngörülen 7 günlük süre geçirildikten sonra başvuruda bulunulduğu gerekçesiyle, şikayetin süre yönünden reddine karar verilmiştir. Hüküm, davacı üçüncü kişi şirket vekili tarafından temyiz edilmiştir.
+Olayları açıklamak taraflara, hukuki nitelendirme ise Hakime aittir (HMK.m.33). Üçüncü kişi vekilinin başvurusunun, dava dilekçesindeki açıklamalara göre, 07.12.2012 tarihinde haczedilen ve haciz tutanağının 1. ve 2. sırasında belirtilen makineler yönünden haczedilmezlik şikayeti olarak kabulünde bir isabetsizlik bulunmamaktadır. Ancak, üçüncü kişi vekilince şikayet başvurusu süresi içerisinde 11.12.2012 tarihinde eldeki başvurunun . İcra Mahkemesi kanalıyla (2012/98 muhabere no) yapıldığı ve aynı tarihte harcın yatırıldığı sabittir. Bu kapsamda, yazılı gerekçeyle başvurunun süre yönünden reddine karar verilmesi isabetsiz olmuştur.
+Üçüncü kişi vekilinin, haciz tutanağının 3. sırasında belirtilen makineye ilişkin başvurusunun ise, istihkak davası (iddiası) olarak kabulü gerekir.
+Hal böyle olunca, Mahkemece, haciz tutanağının 3. sırasında belirtilen makineye ilişkin başvurunun istihkak davası olarak kabul edilerek, eldeki davadan tefrik edilmesi, Mahkeme'nin ayrı bir esasına kaydının yapılarak, alınması gerekli peşin nispi başvuru harcının ikmal ettirilmesi ve taraf teşkilinin sağlanmasından sonra, tarafların toplanan ve toplanacak tüm delileri iddia ve savunmalar kapsamında birlikte değerlendirilerek hasıl olacak sonuca göre karar verilmesi gerekmektedir.
+Davacı üçüncü kişi vekilinin temyiz itirazlarının açıklanan nedenlerle yerinde görüldüğünden kabulüyle, hükmün BOZULMASINA, taraflarca HUMK'nun 388/4. (HMK m.297/ç) ve İİK'nun 366/3. maddeleri gereğince Yargıtay Daire ilamının tebliğinden itibaren ilama karşı 10 gün içinde karar düzeltme isteğinde bulunulabileceğine, 24,30 TL peşin harcın istek halinde temyiz edene iadesine, 15.01.2015 tarihinde oybirliğiyle karar verildi.
