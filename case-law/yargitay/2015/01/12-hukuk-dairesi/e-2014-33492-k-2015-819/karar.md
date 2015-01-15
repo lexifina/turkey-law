@@ -1,0 +1,10 @@
+12. Hukuk Dairesi 2014/33492 E. , 2015/819 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki alacaklı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi..... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Alacaklı tarafından borçlular aleyhine genel haciz yoluyla başlatılan takipte borçluların, kredi sözleşmesinin asıl borçlusunun sözleşme tarihinde henüz reşit olmadığını, kredi sözleşmesinin geçersiz olduğunu ileri sürerek takibin iptalini talep ettikleri; icra mahkemesince, takibin iptaline karar verildiği görülmüştür.
+İİK'nun 62/1. maddesinde; "İtiraz etmek istiyen borçlu, itirazını, ödeme emrinin tebliği tarihinden itibaren yedi gün içinde dilekçe ile veya sözlü olarak icra dairesine bildirmeye mecburdur. İtiraz, takibi yapan icra dairesinden başka bir icra dairesine yapıldığı takdirde bu daire gereken masrafı itirazla birlikte alarak itirazı derhal yetkili icra dairesine gönderir; alınmayan masraftan memur şahsen sorumlu olur" hükmüne yer verilmiştir.
+Somut olayda; borçluların, kredi sözleşmesinin geçersiz olduğuna ilişkin iddiaları borca itiraz niteliğinde olup, genel haciz yolu ile takipte bu itirazın İİK'nun 62/1. maddesi uyarınca ödeme emrinin tebliğ tarihinden itibaren yedi gün içinde icra müdürlüğüne yapılması gerekir. Dolayısıyla icra müdürlüğü yerine icra mahkemesine yapılan itiraz fuzuli olup, hukuki sonuç doğurmaz.
+O halde mahkemece; takibin şekli itibariyle istemin reddine karar verilmesi gerekirken yanılgılı değerlendirme ile takibin iptali yönünde hüküm tesisi isabetsizdir
+SONUÇ : Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 15.01.2015 gününde oybirliğiyle karar verildi.
