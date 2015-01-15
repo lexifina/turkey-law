@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2015/339 E. , 2015/1000 K.
+
+"İçtihat Metni"Dolandırıcılık suçundan sanık N.. E..'in yapılan yargılanması sırasında; Kocaeli 2. Ağır Ceza Mahkemesiyle Kocaeli 4. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Kocaeli 4. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Kocaeli 2. Ağır Ceza Mahkemesinin 02/06/2014 gün ve 2014/215 E. 2014/191 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 15/01/2015 tarihinde oybirliğiyle karar verildi.
