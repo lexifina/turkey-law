@@ -1,0 +1,12 @@
+11. Ceza Dairesi 2013/4888 E. , 2015/561 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Vergi Usul Kanununa muhalefet
+HÜKÜM : Mahkumiyet
+
+"Defter ve belgeleri ibraz etmemek" suçunun varlığı noter tasdik kayıtları veya sair suretlerle sabit ve saklama mecburiyeti bulunan defter ve belgelerin vergi incelemesine yetkili kimselere ibraz edilmemesi ile oluştuğu, ibraz için verilen sürenin bitimini izleyen tarihin suç tarihi olduğu cihetle; sanığa 16.03.2009 tarihinde tebligat yapıldığı ve ibraz için 15 gün süre verildiği gözetildiğinde, suç tarihinin 01.04.2009 olduğu nazara alınarak gerekçeli karar başlığına “2009” olarak yanlış yazılan suç tarihinin 01.04.2009 olarak mahallinde düzeltilmesi mümkün görülmüştür.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma neticelerine uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre sanığın yerinde görülmeyen sair temyiz itirazlarının reddine; ancak
+1- Belirlenen suç tarihine göre, suç tarihinden önce 08.02.2008 tarihinde 5728 sayılı Kanunun 276. maddesiyle yapılan değişiklik ile 213 sayılı Yasanın 359/a-2. maddesinin hapis cezasının alt sınırının 6 aydan 1 yıla çıkartılması karşısında, sanığın eylemine uyan 213 sayılı Yasanın 359/a-2. maddesi gereğince 1 yıl hapis cezasına hükmedilmesi gerektiği gözetilmeden, suç tarihinden sonra 213 sayılı VUK'nun 5728 sayılı Yasa ile değişik 359. maddesinin (a) fıkrasındaki cezanın alt sınırının "bir yıldan”, "on sekiz ay'a yükseltilmesine ilişkin, 03/07/2009 tarih ve 27277 sayılı Resmi Gazete’de yayımlanan 16/06/2009 tarih ve 5904 sayılı Kanunun 23. maddesi nazara alınarak fazla ceza tayin edilmesi
+2- Hüküm tarihinde yürürlükte bulunan ve 08.02.2008 günlü 26781 sayılı Resmi Gazete’de yayımlanarak aynı gün yürürlüğe giren 5728 sayılı Yasanın 562. maddesiyle değişik 5271 sayılı CMK'nun 231. maddesi gereğince “hükmün açıklanmasının geri bırakılması”na karar verilip verilmeyeceğinin karar yerinde tartışılmaması,
+3- Uygulamaya göre; ertelenen hapis cezası kısa süreli olmadığı halde, kasten işlenen bir suçtan dolayı hapis cezasına mahkumiyetin kanuni sonucu olarak uygulanması gereken 5237 sayılı TCK'nun 53. maddesinde yazılı hak yoksunluklarının kararda gösterilmemesi
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı, 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nun 321. maddesi uyarınca BOZULMASINA, 15.01.2015 gününde oybirliğiyle karar verildi.
