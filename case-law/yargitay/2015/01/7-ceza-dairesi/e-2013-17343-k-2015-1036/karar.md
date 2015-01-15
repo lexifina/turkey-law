@@ -1,0 +1,19 @@
+7. Ceza Dairesi 2013/17343 E. , 2015/1036 K.
+
+"İçtihat Metni"Tebliğname No : 7 - 2012/120552
+MAHKEMESİ : Erzincan 1. Asliye Ceza Mahkemesi
+TARİHİ : 28/02/2012
+NUMARASI : 2011/417 (E) ve 2012/146 (K)
+SUÇ : 4733 sayılı kanuna muhalefet
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Gümrük İdaresi vekilinin temyiz talebi yönünden yapılan incelemede,
+Açılan davanın niteliğine göre Gümrük İdaresinin suçtan doğrudan zarar görmediği cihetle davaya katılma hakkı bulunmayan Gümrük İdaresinin müdahilliğine karar verilmesi hükmü temyiz hakkı vermediğinden katılan vekilinin temyiz isteğinin 5320 sayılı yasanın 8/1.maddesi yollamasıyla 1412 sayılı CMUK.nun 317.maddesi uyarınca REDDİNE,
+Sanık Z.. T..’un temyiz talebi yönünden yapılan incelemede;
+CMK’nın 231.maddesinde düzenlenen hükmün açıklanmasının geriye bırakılmasına müessesine engel hali bulunmayan sanığın, talimat mahkemesi savunmalarında, hükmün açıklanmasının geriye bırakılması müessesinden yararlanmak istediğini beyan etmesi ile talimat evrakının ekinde kemt varakasının olmaması karşısında, eşyanın ithalinde öngörülen gümrük vergileri ve diğer eş etkili vergiler ile mali yükler toplamı belirlenip, bu tutarın kamu zararı olduğunun sanığa bildirilmesi ve sonucuna göre, gerektiğinde Ceza Muhakemesi Kanunu'nun 231/9.madde fıkrası da gözetilerek bir karar verilmesi gerekirken, kamu zararının sanık tarafından giderilmediğinden bahisle ve başka bir gerekçede gösterilmeden hükmün açıklanmasının geri bırakılmasına yer olmadığına karar verilmesi,
+Yasaya aykırı, sanığın temyiz itirazları bu nedenle yerinde görüldüğünden hükmün 5320 sayılı yasanın 8/1.maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321.maddesi uyarınca BOZULMASINA,
+Sanık N.. A..'ın temyizine gelince;
+İncelemeye konu bu dosyaya ilişkin suç tarihinin 16/09/2011, iddianame düzenleme tarihinin ise 20/10/2011 olduğu,daha önce incelemesi yapılarak düzelterek onanmasına karar verilen Dairemizin 2013/17062 Esas numarasında kayıtlı Erzurum 1.Asliye Ceza Mahkemesinin 2011/417-2012/433 karar sayılı dosyasına ilişkin suç tarihinin 24/08/2011, iddianame düzenleme tarihinin ise 11/10/2011 olduğu, anılan her iki dosyada da sanığın ticari miktarda kaçak sigara bulundurduğundan bahisle kamu davası açılıp mahkumiyetine karar verildiği dikkate alınarak, düzelterek onama kararı verilen Erzurum 1.Asliye Ceza Mahkemesinin 2011/417-2012/433 karar sayılı dosyası getirtilerek sanığın bu eylemleri bir suç işleme kararı icrası kapsamında işleyip işlemediği ve hakkında 5237 sayılı TCK'nun 43.maddesi uyarınca zincirleme suç hükümlerinin uygulanıp uygulanamayacağı hususu tartışıldıktan sonra bir karar verilmesi gerekmesi,
+Kabule göre de,
+CMK.nun 231.maddesinde düzenlenen hükmün açıklanmasının geriye bırakılmasına müessesine engel hali bulunmayan sanığın, talimat mahkemesi savunmasında, hükmün açıklanmasının geriye bırakılması müessesinden yararlanmak istediğini beyan etmesi ile talimat evrakının ekinde kemt varakasının olmaması karşısında, eşyanın ithalinde öngörülen gümrük vergileri ve diğer eş etkili vergiler ile mali yükler toplamı belirlenip, bu tutarın kamu zararı olduğunun sanığa bildirilmesi ve sonucuna göre, gerektiğinde Ceza Muhakemesi Kanunu'nun 231/9.madde fıkrası da gözetilerek bir karar verilmesi gerekirken, kamu zararının sanık tarafından giderilmediğinden bahisle ve başka bir gerekçede gösterilmeden hükmün açıklanmasının geri bırakılmasına yer olmadığına karar verilmesi,
+Yasaya aykırı, sanığın temyiz itirazları bu nedenle yerinde görüldüğünden hükmün 5320 sayılı yasanın 8/1.maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK.nun 321.maddesi uyarınca BOZULMASINA, sanık hakkında CMUK.nun 326/son fıkrasının gözetilmesine, 15.01.2015 günü oybirliğiyle karar verildi.
