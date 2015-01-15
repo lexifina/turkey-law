@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2015/361 E. , 2015/997 K.
+
+"İçtihat Metni"İdari para cezasına itiraz üzerine yapılan yargılama sırasında; Kadirli (Kapatılan) 2. Sulh Ceza Mahkemesiyle, Adana 4. Sulh Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, idari para cezasına konu olayın niteliğine ve Kadirli (Kapatılan) 2. Sulh Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Adana 4. Sulh Ceza Mahkemesinin 27/03/2014 gün ve 2014/600 Değişik İş sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın 6545 sayılı Yasa hükümlerine göre işlem yapılmak üzere mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 15/01/2015 tarihinde oybirliğiyle karar verildi.
