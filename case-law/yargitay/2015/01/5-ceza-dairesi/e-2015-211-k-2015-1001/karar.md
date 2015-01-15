@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2015/211 E. , 2015/1001 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık suçundan sanık O.. D..'in yapılan yargılanması sırasında; Ankara 11. Ağır Ceza Mahkemesiyle Aydın 1. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Ankara 11. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Aydın 1. Ağır Ceza Mahkemesinin 27/03/2014 gün ve 2014/49 E. 2014/68 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 15/01/2015 tarihinde oybirliğiyle karar verildi.
