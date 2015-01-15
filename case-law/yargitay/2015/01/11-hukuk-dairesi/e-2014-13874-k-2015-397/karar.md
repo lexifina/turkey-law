@@ -1,0 +1,7 @@
+11. Hukuk Dairesi 2014/13874 E. , 2015/397 K.
+
+"İçtihat Metni"MAHKEMESİ : ASLİYE TİCARET MAHKEMESİ
+
+Taraflar arasında görülen davada..... Asliye Ticaret Mahkemesi’nce verilen 19/11/2013 gün ve 2012/331-2013/558 sayılı kararı temyiz istemin reddine dair Daire’nin 04/06/2014 gün ve 2014/3533-2014/10500 sayılı kararı aleyhinde davalı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş olmakla, tüm belgeler okunup, incelendikten sonra gereği görüşülüp düşünüldü:
+Hukuk Usulü Muhakemeleri Kanunu'nun 5219 sayılı Kanun ile değişik 440/III-1. maddesi uyarınca 01.01.2014 tarihinden sonra karar düzeltme sınırı 11.540 TL'sine yükseltilmiştir. Davacı vekili, ek garanti süresi sözleşmeleri için davalıya ödediği 9.239 TL'nin faizi ile tahsiline davalı tarafından yapılan icra takibine konu 5.760.49 TL borcunun olmadığının tesbitine, borcun ödenmesi halinde istirdatına karar verilmesini istemiş, mahkemece davanın kısmen kabulü ile 9.239 TL'nin faizi ile davalıdan tahsiline, davacının aşan isteminin dava şartı yokluğundan reddine karar verilmiştir. Karar düzeltme istemine konu miktar 11.540 TL'nin altında olup, davalı vekilinin karar düzeltme dilekçesinin bu nedenle miktar yönünden reddi gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, davalı vekilinin karar düzeltme dilekçesinin miktar yönünden REDDİNE, ödediği karar düzeltme harcın isteği halinde karar düzeltme isteyene iadesine, 15/01/2015 tarihinde oybirliğiyle karar verildi.
