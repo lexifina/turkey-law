@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2014/4075 E. , 2015/492 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : 2863 sayılı Kanuna aykırılık
+Hüküm : 5271 sayılı CMK'nın 231/11 maddesi uyarınca hükmün açıklanması ile 2863 sayılı Kanunun 74/2, TCK'nın 62, 50, 52. maddeleri uyarınca mahkumiyet
+
+2863 sayılı Kanuna aykırılık suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafi tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+2863 sayılı Kanuna aykırılık suçundan, ... Asliye Ceza Mahkemesi'nin 10.06.2010 tarih 2009 /46 esas 2010/ 58 sayılı kararı ile sanık hakkında 5271 sayılı Ceza Muhakemesi Kanunu'nun 231/5. maddesi gereğince hükmün açıklanmasının geri bırakılmasına ve aynı maddenin 8. fıkrası uyarınca 5 yıllık denetim süresine tâbi tutulmasına karar verildiği, kararın itiraz edilmeden 12.07.2010 tarihinde kesinleştiği,... Asliye Ceza Mahkemesinin 05.04.2012 tarih 2011/33 esas, 2012/27 sayılı kararı ile sanık hakkında, dikkat veya özen yükümlülüğüne aykırı davranma sonucu kaçmaya neden olma suçu nedeniyle 5 ay hapis cezası ile cezalandırıldığı ve hükmün 19.06.2012 tarihinde kesinleştiği, ihbar üzerine dosya yeniden ele alınarak, ... Asliye Ceza Mahkemesi'nin 11.04.2013 tarihli ve 2009/46 esas, 2010/58 sayılı kararı ile 5271 sayılı Ceza Muhakemesi Kanunu'nun 231/11. maddesi gereğince hükmün açıklanmasına karar verildiği anlaşılmış olup, CMK'nın 231. maddesinin 11. fıkrasında, denetim süresi içerisinde kasten yeni bir suçun işlenmesi halinde mahkemece hükmün açıklanacağının belirtildiği,somut durumda, hükmün açıklanmasına dayanak alınan kararda, sanığın taksirli suç nedeniyle cezalandırıldığı gözetilmeksizin, yazılı şekilde hüküm tesisi,
+Kanuna aykırı olup, sanık müdafinin temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu sebepten dolayı 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince isteme uygun olarak BOZULMASINA, 15/01/2015 tarihinde oybirliğiyle karar verildi.
