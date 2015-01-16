@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2014/25755 E. , 2015/584 K.
+
+"İçtihat Metni".. adına Av. ... ile.... aralarındaki dava hakkında İş Mahkemesinden verilen 16.10.2014 günlü ve 2012/1101 Esas, 2014/564 Karar sayılı hükmün, davalılar vekilleri tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+
+Gecikmeye ve yeni bir geri çevirmeye mahal verilmeksizin, ...’nün davacıya hitaben yazdığı ve üzerinde 11.02.2013 tarihinin yer aldığı belgede, davalı işyerinde Kurum denetmenlerince yapılan denetim sonucu davacının 25.06.2009, 18.09.2009, 25.11.2009, 23.05.2010 tarihlerinde ve 19.04.2011-19.04.2012 tarihleri arasında davalı işyerinde çalıştığının tespit edildiği anlaşılmış olup bu tespitin neye dayanılarak yapıldığının anlaşılması bakımından ilgili kurumdan denetim raporunun aslının getirtilerek dosyaya eklendikten sonra, gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, davalılar vekillerinin temyiz itirazlarının bu noksanlık giderilip dosya geldikten sonra incelenmesine, 16.01.2015 gününde oybirliğiyle karar verildi.
