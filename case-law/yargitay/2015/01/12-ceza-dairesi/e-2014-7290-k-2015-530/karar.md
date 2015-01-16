@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2014/7290 E. , 2015/530 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : 2863 sayılı Kanuna aykırılık
+Hüküm : 2863 sayılı Kanunun 67/2, 75, TCK'nın 62, 52/2, 51/1-3, 53/1. maddeleri gereğince mahkumiyet
+
+2863 sayılı Kanuna aykırılık suçundan sanığın mahkumiyetine ilişkin hüküm, sanık ve müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+...2. Sulh Ceza Mahkemesi'nin 12/02/2013 tarih ve 2013/44 Değişik İş sayılı önleme araması kararının icrası kapsamında, olay günü saat 15:55 sıralarında, ...Parkı civarında seyir eden ... plaka sayılı aracın durdurulduğu, aracın arka koltuğunda 2 adet koli ve 1 poşet içerisinde dava konusu eserlerin ele geçirildiği, dosya kapsamında mevcut bağımsız bilirkişiler tarafından tanzim edilen raporda, 2 adet bronz iğne, 1 adet bronz ok ucu ve 1 adet kemik objenin 2863 sayılı Kültür ve Tabiat Varlıklarını Koruma Kanunu kapsamında bulunduklarının tespit edildiği, sanığın savunmasında, İran asıllı bir şahsın olay günü manav dükkanına gelerek süs eşyaları satmak istediğini, kendisinin de eşine hediye etmek amacıyla ve süs eşyası oldukları inancıyla satın aldığını beyan ettiği, tanık ...'ın da ifadesinde, İran'da yapılan süs eşyaları ile Türkiye'ye geldiğini, bu eşyaları burada satmak istediğini, sanığa 60 TL karşılığında sattığını beyan ettiği, sanığın dava konusu kültür varlıklarını ticari amaç gütmeksizin satın aldığının anlaşılması karşısında, eyleminin, anılan Kanunun 70. maddesinde açıklanan “kültür varlığı bulundurma” suçunu oluşturduğu gözetilmeksizin, aynı Kanunun 67/2 maddesi uyarınca hüküm tesis edilmesi,
+Kanuna aykırı olup, sanık ve müdafinin temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu sebepten dolayı 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince isteme uygun olarak BOZULMASINA, 16/01/2015 tarihinde oybirliğiyle karar verildi.
