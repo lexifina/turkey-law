@@ -1,0 +1,14 @@
+10. Hukuk Dairesi 2014/23928 E. , 2015/614 K.
+
+"İçtihat Metni"Mahkemesi :İş Mahkemesi
+
+Dava, hizmet tespiti istemine ilişkindir.
+Mahkemece, ilamında belirtildiği şekilde davanın kısmen kabulüne kısmen reddine karar verilmiştir.
+Hükmün, davalı Kurum vekili tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+Davanın yasal dayanağı 506 sayılı Yasanın 79/10. maddesi olup bu tür sigortalı hizmetlerin tespitine ilişkin davaların, kamu düzeniyle ilgili olduğu ve bu nedenle de özel bir duyarlılıkla ve özenle yürütülmesinin zorunlu ve gerekli bulunduğu açıktır. Bu çerçevede, hak kayıplarının ve gerçeğe aykırı sigortalılık süresi edinme durumlarının önlenmesi, temel insan haklarından olan sosyal güvenlik hakkının korunabilmesi için, bu tür davalarda tarafların gösterdiği kanıtlarla yetinilmeyip, gerek görüldüğünde resen araştırma yapılarak kanıt toplanabileceği de göz önünde bulundurulmalıdır.
+Eldeki dosyada davacı, davalıya ait kanal inşaatı işi işyerinde 09.06.1969-31.12.1977 tarihleri arasındaki çalışmalarının tespitini istemiştir. Mahkemece davanın kısmen kabulüne karar verilmiş ise de, dosyada yer alan bilgi ve belgeler karar vermeye elverişli görünmemektedir. Dava da kanal inşaatının nerede, nasıl, ne zaman başladığı, kanal inşaatında yılın her döneminde çalışılıp çalışılmadığı araştırılmalı, davacıya ait 09.06.1969 tarihli işe giriş bildirgesinin kanal inşaatı işyerine ait olup olmadığı araştırılmalı, dinlenenler dışında bordro tanıkları dinlenilmeli varsa tanık beyanları arasındaki çelişkiler giderilmeye çalışılmalı, davacının talep konusu dönemde hangi işi ne kadar süreyle yaptığı aynı yörede komşu veya benzeri işleri yapan başka işverenler ve bu işverenlerin çalıştırdığı bordrolara geçmiş kişiler saptanarak bilgi ve görgülerine başvurulmalı; bunun dışında sigortalının kayıtlarda gözükmeyen çalışmalarının hangi nedenlerle kayıtlara geçmediği ya da bildirim dışı kaldığı hususu gereğince araştırılmalı, tespiti istenen dönemde davalı işyerinde Kurum müfettişlerince inceleme yapılıp yapılmadığı sorulmalı, inceleme yapılmışsa belgeler getirtilmeli, yargılama sürecinde dinlenen
+
+tanık anlatımlarının değerlendirilmesinde, iş yerinin kapsamı, kapasitesi ve niteliği nazara alınmalı, böylelikle çalışmanın gerçek ve fiili bir çalışma olup olmadığı araştırılarak elde edilen sonuca göre bir karar verilmelidir.
+Mahkemece bu maddi ve hukuki olgular göz önünde tutulmaksızın eksik inceleme sonucu, yazılı şekilde hüküm kurulmuş olması, usul ve yasaya aykırı olup bozma nedenidir.
+O hâlde, davalı Kurum vekilinin bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ: Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA, 16.01.2015 gününde oybirliğiyle karar verildi.
