@@ -1,0 +1,15 @@
+10. Hukuk Dairesi 2014/24875 E. , 2015/624 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Hukuk (İş) Mahkemesi
+
+Dava, hizmet tespiti istemine ilişkindir.
+Mahkemece, ilamında belirtilen gerekçelerle davanın reddine karar verilmiştir.
+Hükmün, davacı vekili tarafından temyiz edilmesi üzerine temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+1-) Dosyadaki yazılara, toplanan delillere ve hükmün dayandığı gerektirici sebeplere göre davacı vekilinin sair temyiz itirazlarının reddi gerekir.
+2-) Davalı işverene ait işyerinde 02.08.2010- 28.08.2010 tarihleri arasında hizmet akdine tabi olarak geçen ve davalı Kuruma bildirilmeyen çalışma sürelerinin tespitine ilişkin davanın yasal dayanağı 5510 sayılı Kanunun 86/9. maddesi olup anayasal haklar arasında yer alan sosyal güvenliğin yaşama geçirilmesindeki etkisi gözetildiğinde, sigortalı konumunda geçen çalışma sürelerinin saptanmasına ilişkin bu tür davalar kamu düzeni ile ilgili olduğundan özel bir duyarlılıkla ve özenle yürütülmeleri zorunludur. Bu bağlamda, hak kayıplarının ve gerçeğe aykırı sigortalılık süresi edinme durumlarının önlenmesi, temel insan haklarından olan sosyal güvenlik hakkının korunabilmesi için, tarafların gösterdiği kanıtlarla yetinilmeyip gerek görüldüğünde kendiliğinden araştırma yapılarak delil toplanabileceği açıktır.
+Eldeki dosyada davada reddedilmiş ise de, dosyada yer alan bilgi ve belgeler karar vermeye elverişli görünmemektedir. Bu bakımdan; dosyaya sunulan davalı işyerinden düzenlenmiş davacıya ait Eylül 2010 bordrosunda 534,84 TL net ödenen miktarın görünmesi, davacının.... mevcut hesabına 08.09.2010 tarihinde 599.12 TL ‘maaş ....’ açıklamasının bulunması böylece davacıya davalı ... tarafından farklı iki tutar şeklinde ödemenin olması karşında davacının davalı işyerinden bildirim yapılan süreler olan 27.08.2010-27.09.2010 dışında da çalışmış olabileceğinin hayatın olağan akışına daha uygun düşeceği göz
+
+önüne alınarak, davacının 02.08.2010-28.08.2010 arası hizmetlerinin tespitini talep etmesi, talep edilen sürenin bildirim yapılan sürenin öncesi olması karşında davacıya yapılan her iki ödemenin davacının çalıştığını iddia ettiği 2010 yılı Ağustos ve Eylül aylarına ilişkin maaş ödemesi mi yoksa tek bir aya ilişkin maaş ödemesi mi olduğu araştırılmalı, bu ödemelerin davacının çalışma iddiasını teyit eder nitelikte olup olmadığı belirlenmeli, toplanan tüm kanıtlar değerlendirildikten sonra elde edilecek sonuca göre hüküm kurulmalıdır.
+Bu maddi ve hukuki olgular göz önünde bulundurulmaksızın, mahkemece eksik inceleme ve araştırma sonucu yazılı şekilde karar verilmesi, usul ve yasaya aykırı olup bozma nedenidir.
+O hâlde, davacı vekilinin bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+S O N U Ç : Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA, temyiz harcının istek halinde davacıya iadesine, 16.01.2015 gününde oybirliğiyle karar verildi.
