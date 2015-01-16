@@ -1,0 +1,13 @@
+11. Hukuk Dairesi 2014/17970 E. , 2015/464 K.
+
+"İçtihat Metni"MAHKEMESİ : ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen davada..... Asliye Hukuk Mahkemesi’nce verilen 15/09/2014 tarih ve 2011/437-2014/358 sayılı kararın Yargıtayca incelenmesi davalı tasfiye memuru.... tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi.... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, müvekkilinin ihyası istenen şirkette çalıştığını iş mahkemesinde hizmet tespiti davası açtığını, mahkemece şirketin sicilden terkin edilmesi nedeniyle ihya için süre verildiğini ileri sürerek, şirketin ihyasını talep ve dava etmiştir.
+Davalılar, davanın reddini istemiştir.
+Mahkemece, iddia, savunma ve dosya kapsamına göre, şirketin ihyası şartları oluştuğu gerekçesiyle, davanın kabulüne karar verilmiştir.
+Kararı, davalı tasfiye memuru.... temyiz etmiştir.
+1-Dava dosyası içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre, davalı tasfiye memuru....'in aşağıdaki bentlerin kapsamı dışında kalan sair temyiz itirazlarının reddine karar vermek gerekmiştir.
+2- Dava, şirketin ihyası istemine ilişkin olduğundan bu davada husumetin ihyası istenilen şirketin tasfiye memuru ile .....Müdürlüğü'ne yöneltilmesi gerekli ve yeterli olup, ayrıca şirkete ve....'na yöneltilmesi gerekmez. Husumete ilişkin hususun resen nazara alınması gerektiğinden, mahkemece davalı şirket ve Ticaret Odası yönünden davanın husumetten reddine karar vermek gerekirken, yazılı şekilde hüküm tesisi doğru olmamıştır.
+3-Öte yandan, 6102 sayılı Türk Ticaret Kanunu'nun 547/2'nci maddesi gereğince mahkemece, ihya (yeniden tescil) isteminin kabulüne karar verilmesi halinde, ek tasfiye işlemlerini yapması için son tasfiye memuru yahut memurlarının yahut da yeni bir veya birkaç kişinin tasfiye memuru olarak atanıp, keyfiyetin tescil ve ilanına karar verilmesi gerekirken, bu hususlarda karar verilmeksizin kanunun emredici hükümlerine aykırı olarak sadece, şirketin ihyasına karar verilmesiyle yetinilmesi doğru olmamış, kararın bozulması gerekmiştir.
+SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle davalı tasfiye memuru....'in sair temyiz itirazlarının REDDİNE, (2) ve (3) numaralı bentlerde açıklanan nedenlerle davalı tasfiye memuru....'in temyiz itirazının kabulü ile hükmün BOZULMASINA, ödediği temyiz peşin harcın isteği halinde temyiz edene iadesine, 16/01/2015 tarihinde oybirliğiyle karar verildi.
