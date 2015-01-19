@@ -1,0 +1,7 @@
+1. Ceza Dairesi 2013/5213 E. , 2015/28 K.
+
+"İçtihat Metni"Ağır Ceza Mahkemesi
+SUÇ : Kasten yaralama sonucu ölüme neden olma
+
+1) Sanıklar ..... .... ve .... müdafiilerinin tayin olunan cezaların miktarları itibariyle yerinde görülmeyen duruşmalı inceleme taleplerinin CMUK'nun 318, maddesi uyarınca reddine karar verilmiştir.
+2) Toplanan deliller karar yerinde incelenip, sanıklar ...., .... ...., .... ...., ...., .... .... ve .... maktül ......’e yönelik kasten yaralama sonucu ölüme neden olma suçlarının sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suçların vasfı tayin, takdiri indirim sebebi ile sanıklar ..... ve ... .... hakkında kusurluluğu etkileyen nedenlerden haksız tahrikin nitelik ve derecesi takdir kılınmış, savunmaları inandırıcı gerekçelerle değerlendirilmiş, incelenen dosyaya göre verilen hükümlerde bir isabetsizlik görülmemiş olduğundan sanık ... .... müdafii ile katılan ..... vekilinin bir nedene dayanmayan, sanık ...... müdafıinin suç niteliğine, sanık ... .... müdafıinin sübuta, sanık .... müdafıinin eksik incelemeye, sübuta, suç niteliğine, sanık hakkında haksız tahrik hükümlerinin uygulanması gerektiğine, sanık ... ..... müdafıinin sübuta, suç niteliğine, sanık .... müdafıinin suç niteliğine, katılan .... vekilinin eksik incelemeye, suç niteliğine yönelen ve yerinde görülmeyen sair temyiz itirazlarının reddiyle, hükümlerin tebliğnamedeki düşünce gibi (ONANMASINA), 19/01/2015 gününde oybirliği ile karar verildi.
