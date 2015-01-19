@@ -1,0 +1,10 @@
+20. Hukuk Dairesi 2014/7277 E. , 2015/52 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki kadastro tespitine itiraz davasından dolayı yerel mahkemece verilen yukarıda gün ve sayısı yazılı hükmün; Dairemizin 17/12/2013 gün ve 2013/8975 - 2013/11769 sayılı ilâmıyla bozulmasına karar verilmiş, süresi içinde müdahil ... vekili tarafından kararın düzeltilmesi istenilmiş olmakla, dosya içindeki tüm belgeler incelenip gereği düşünüldü:
+
+K A R A R
+
+Dairemiz kararı, karar düzeltme dilekçesinde değinilen hususlara cevap teşkil edecek nitelikte olduğu gibi, usûl ve kanuna da uygundur.
+SONUÇ: Yukarıda açıklanan nedenlerle ve 6100 sayılı Kanunun geçici 3. maddesi atfıyla H.U.M.K.'nun 440. maddesinde yazılı hallerden hiçbirine uymayan karar düzeltme isteğinin REDDİNE, aynı Kanunun 442. maddesi uyarınca takdiren 248.00.- TL. para cezası ile Harçlar Kanunu uyarınca 57.60.- TL. ret harcının düzeltme isteyenden alınmasına 19/01/2015 gününde oy birliği ile karar verildi.
