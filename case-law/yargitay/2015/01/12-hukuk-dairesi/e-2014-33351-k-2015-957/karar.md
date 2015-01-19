@@ -1,0 +1,11 @@
+12. Hukuk Dairesi 2014/33351 E. , 2015/957 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki alacaklı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+Alacaklı tarafından borçlu aleyhine hizmet akdinden kaynaklanan alacak için genel haciz yoluyla icra takibi yapıldığı, borçlunun, takipten önce faiz işletilemeyeceğini ve işin ticari nitelikte olmaması sebebiyle alacağa ticari faiz uygulanamayacağını ileri sürerek faize itiraz ettiği, itiraz üzerine takibin itiraz edilen kısım yönüyle durduğu, alacaklı tarafından faize itirazın kaldırılması talebiyle icra mahkemesine başvurulduğu anlaşılmaktadır.
+İcra takip dosyasının incelenmesinde, alacaklının fazlaya ilişkin dava ve talep hakkı saklı kalmak üzere borçlunun itirazı doğrultusunda takip öncesi ve takip sonrası yasal faiz işletilmesini ve takibin bu hali ile devamını talep ettiği görülmektedir.
+Mahkemece alacaklının yukarıda açıklanan beyanına istinaden ticari faiz uygulanmamasına ve bilirkişi raporu doğrultusunda yasal faiz uygulanmasına, ticari faiz uygulanamayacağına ilişkin itirazın kaldırılması talebinin reddine karar verilmiştir.
+Alacaklının fazlaya ilişkin dava ve talep hakkı saklı kalmak üzere borçlu vekilinin itirazı doğrultusunda takip öncesi ve takip sonrası yasal faiz işletilmesine ilişkin beyanı, faiz alacağının yasal faizle sınırlandırıldığı anlamına gelmez. Alacaklının beyanı, fazlaya ilişkin dava ve talep hakkı saklı kalmak üzere, icra takibinin kabul edilen kısmı yönüyle devamını sağlamaya yönelik bir taleptir.
+O halde mahkemece, takibe konu alacağa takip öncesi ve sonrası uygulanacak faizin türü yönünden inceleme yapılarak sonucuna göre karar verilmesi gerekirken, yazılı gerekçe ile yasal faiz uygulanması yönünde hüküm tesisi isabetsizdir.
+SONUÇ : Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK'nun 428. maddeleri uyarınca (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 19.01.2015 gününde oybirliğiyle karar verildi.
