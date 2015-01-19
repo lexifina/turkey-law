@@ -1,0 +1,13 @@
+12. Ceza Dairesi 2014/19907 E. , 2015/679 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Dava : 466 sayılı Kanun gereğince tazminat
+Hüküm : Davanın kısmen kabulü ile 3.437, TL maddi, 7.000 TL manevi tazminatın davalı Hazineden alınarak davacıya verilmesine
+
+Davacının tazminat talebinin kısmen kabulüne ilişkin hüküm, davalı vekili ve davacı vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Davanın niteliğine göre, davacı vekilinin duruşmalı inceleme talebinin 5320 sayılı Kanunun 8/1. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 318. (CMK'nın 299/1.) maddesi gereğince reddine,
+Bozma ilamına uyularak yapılan incelemeye, toplanıp karar yerinde gösterilen delillere, incelenen dosya kapsamına göre, davalı vekili ve davacı vekilinin sair temyiz itirazlarının reddine, ancak;
+1-Maddi tazminat miktarının tayin ve tespitine esas alınan bilirkişi raporunda, hükmedilecek maddi tazminatın, davacının tutuklu kaldığı döneme ilişkin net asgari ücret yerine, brüt asgari ücret üzerinden belirlendiği dikkate alınmaksızın, davacı lehine fazla maddi tazminata hükmedilmesi,
+2-Kendisini vekil ile temsil ettiren davacı lehine hükmedilen maddi ve manevi tazminat miktarlarının toplamı üzerinden tek vekalet ücretine hükmedilmesi gerekirken, hükmedilen maddi ve manevi tazminatlar için ayrı ayrı maktu vekalet ücretine hükmedilmesi,
+3--Ayrıntıları Yargıtay Ceza Genel Kurulunun 13.03.2007 gün ve 2-63 sayılı kararında açıklandığı üzere; ancak davanın tamamen reddi halinde davalı hazine lehine vekalet ücretine hükmolunabileceği, davanın kısmen kabul edilmiş olması karşısında ise, kendisini vekil ile temsil ettiren davalı idare lehine vekalet ücretine hükmedilemeyeceğinin gözetilmemesi,
+İsabetsiz olup, davalı ve davacı vekillerinin temyiz itirazları bu nedenle yerinde görüldüğünden hükmün 5320 sayılı Kanunun 8/1. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321.maddesi gereğince BOZULMASINA, ancak yeniden yargılamayı gerektirmeyen bu hususların aynı Kanunun 322. maddesine göre düzeltilmesi mümkün bulunduğundan, hüküm fıkrasının birinci bendinde davacı lehine hükmolunan maddi tazminat miktarının ''2.451,05'' TL'ye indirilmesi ve aynı bendin diğer kısımlarının (2, 3 ve 4. fıkralarının) hüküm fıkrasından tamamen çıkartılması ve hükmün 2. bendinin 3. fıkrası hükümden çıkartılarak yerine ''Karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesine göre, kendisini vekil ile temsil ettiren davacı lehine 3.000 TL maktu vekalet ücretinin davalı Hazineden alınarak davacıya verilmesine'' ibaresinin yazılması suretiyle, sair yönleri usul ve kanuna uygun olan hükmün isteme uygun olarak DÜZELTİLEREK ONANMASINA, 19.01.2015 tarihinde oybirliğiyle karar verildi.
