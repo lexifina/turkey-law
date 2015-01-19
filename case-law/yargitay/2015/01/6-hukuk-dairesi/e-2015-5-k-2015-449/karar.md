@@ -1,0 +1,11 @@
+6. Hukuk Dairesi 2015/5 E. , 2015/449 K.
+
+"İçtihat Metni"MAHKEMESİ : Rize İcra Hukuk Mahkemesi
+TARİHİ : 20/10/2014
+NUMARASI : 2014/193-2014/215
+
+İcra mahkemesince verilmiş bulunan yukarıda tarih ve numarası yazılı karar, davalı tarafından süresi içinde temyiz edilmiş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Davacı alacaklı tarafından, davalı borçlu hakkında kira alacağının tahsili amacıyla tahliye istekli olarak başlatılan icra takibi nedeniyle düzenlenen ödeme emrine davalı borçlunun yasal süresinde itiraz etmesi üzerine, davacı alacaklı icra mahkemesine başvurarak itirazın kaldırılması, icra inkar tazminatı ve tahliye isteminde bulunmuştur. Mahkemece itirazın kaldırılması, icra tazminatı ile tahliye istemlerinin kabulüne karar verilmiş, karar davalı tarafından temyiz edilmiştir.
+1-Dosya kapsamına, tarafların iddia ve savunmalarına, toplanan delillere, mevcut deliller mahkemece takdir edilerek karar verilmiş olmasına göre davalının alacak istemine ilişkin temyiz itirazları yerinde değildir.
+2-Davalının tahliyeye yönelik temyiz itirazlarına gelince; alacaklı vekili tarafından kiracı borçlunun kira borcunu ödemediğinden bahisle, icra takibi başlatıldığı, davalıya gönderilen örnek 13 nolu ihtarlı ödeme emrinin davalı borçluya 16.12.2013 tarihinde tebliğ edildiği ve bu ödeme emri ile borçluya 30 günlük süre verildiği anlaşılmıştır. İİK.nun 269/1 maddesi göndermesi ile Borçlar Kanunu’nun 260.maddesi gereğince 30 günlük ödeme süresinin dolması beklenmeden alacaklı icra mahkemesinden tahliye isteminde bulunamaz. Alacaklı vekili tarafından 30 günlük ödeme süresi dolmadan 20.12.2013 tarihinde icra mahkemesinden tahliye isteminde bulunulmuştur. Bu nedenle tahliye isteminin reddine karar verilmesi gerekirken yazılı şekilde tahliyeye karar verilmesi doğru olmadığından, kararın tahliye yönünden bozulması gerekmiştir.
+SONUÇ; Yukarıda 1 nolu bentte açıklanan nedenlerle kararın alacağa yönelik kısmının ONANMASINA, 2 nolu bentte yazılı nedenle davalı vekilinin tahliyeye ilişkin temyiz itirazlarının kabulü ile kararın tahliyeye hasren BOZULMASINA ve onanan kısım için aşağıda yazılı temyiz harcının temyiz eden davalıdan alınmasına, 19/01/2015 tarihinde oybirliğiyle karar verildi.
