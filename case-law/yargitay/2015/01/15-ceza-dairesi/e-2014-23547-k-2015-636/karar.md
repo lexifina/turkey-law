@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2014/23547 E. , 2015/636 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+HÜKÜM : Emanette kayıtlı olan senet aslının dosyada delil olarak saklanmasına
+
+Dosya incelenerek gereği düşünüldü;
+5271 sayılı CMK'nın 223. maddesinde hangi kararların hüküm niteliğinde olduğu ve hangi şartların gerçekleşmesi halinde verileceği açıkça anlatılmış ve hüküm niteliğinde olan bu kararlar sınırlı olarak sayılmıştır. anılan maddeye göre, ''Beraat, ceza verilmesine yer olmadığı, mahkumiyet, güvenlik tedbirine hükmedilmesi, davanın reddi ve düşmesi kararlarının hüküm olduğunun belirtildiği, ayrıca anılan maddenin 10. fıkrasına göre; adli yargı dışında kalan bir yargı merciine yönelik verilen görevsizlik kararı ile soruşturma veya kovuşturmanın bir şarta bağlı tutulduğu hallerde, şartın gerçekleşmesini beklemek amacıyla verilen durma kararlarının da hüküm niteliğinde olduğu kabul edilmiştir. 5320 sayılı Kanunun 8/1. maddesi gereğince halen yürürlükte bulunan 1412 sayılı CMUK'nın 305/1. maddesinde; Ceza Mahkemeleri tarafından verilen ve hüküm niteliğinde olan kararların temyiz olunabileceğinin düzenlendiği, 5271 sayılı CMK'nın 267. maddesine göre de; hakim kararları ile Kanunun gösterdiği hallerde mahkeme kararlarına karşı itiraz yolunun mümkün olması karşısında;
+... Asliye Ceza Mahkemesi tarafından verilen ve temyiz talebine konu edilen 08.05.2013 tarihli Ek Kararın hüküm niteliğinde bulunmadığı, itiraz yolunun açık olup temyiz olanağı bulunmadığı; ve ayrıca 5271 sayılı CMK'nın 264. maddesi uyarınca kabul edilebilir bir başvuruda kanun yolunda merciin belirlenmesinde yanılma, başvuran kişinin haklarını ortadan kaldırmayacağından temyiz dilekçesinin itiraz dilekçesi olarak kabulü ile görevli ve yetkili ilk derece mahkemesince itiraz konusunda inceleme yapılması için dosyanın incelenmeksizin MAHALLİNE İADESİNE, 19.01.2015 tarihinde oy birliğiyle karar verildi.
