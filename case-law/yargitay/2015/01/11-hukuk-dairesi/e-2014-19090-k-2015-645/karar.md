@@ -1,0 +1,11 @@
+11. Hukuk Dairesi 2014/19090 E. , 2015/645 K.
+
+"İçtihat Metni"MAHKEMESİ :TİCARET MAHKEMESİ
+
+.... Asliye Ticaret Mahkemesi’nce verilen 24/06/2014 tarih ve 2014/73-2014/73 D.İş sayılı kararın Yargıtayca incelenmesi ihtiyati hacze itiraz eden (borçlu) vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, Tetkik Hakimi.... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+İhtiyati hacze itiraz eden (borçlu) vekili, müvekkili aleyhine ihtiyati haciz kararı verildiğini, ancak müvekkilinin ihtiyati hacze dayanak kredi sözleşmesinde imzasının bulunmadığını, müvekkilinin imzaladığı çerçeve kredi sözleşmesinde ise sorumluluk miktarına ilişkin ilk maddesinde müvekkilinin el yazısının yer almadığını, müteselsil kefil sıfatına ilişkin bir ibareye de yer verilmediğini, bu itibarla çerçeve sözleşmenin müvekkilini bağlamayacağını ileri sürerek ihtiyati haciz kararına itiraz etmiştir.
+İhtiyati haciz talep eden vekili, itiraz cevabında, kredi çerçeve sözleşmesinde sorumluluk miktarının yer aldığı gibi muterizin müteselsil kefaleti kabul ettiğini beyan ederek itirazın reddini istemiştir.
+Mahkemece, iddia, savunma, bilirkişi raporu ve tüm dosya kapsamına göre, asli borçlu şirket borcundan dolayı muteriz kefil ...'in 24.06.2014 itibariyle 987.266,85 TL tutardan dolayı bankaya karşı kefalet sorumluluğunun bulunduğu, yaklaşık ispat şartının gerçekleştiği, muterizin itirazının yerinde olmadığı gerekçesiyle itirazın reddine karar verilmiştir.
+Kararı, ihtiyati hacze itiraz eden (borçlu) vekili temyiz etmiştir.
+Dava dosyası içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre, ihtiyati hacze itiraz eden (borçlu) vekilinin tüm temyiz itirazları yerinde değildir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, ihtiyati hacze itiraz eden (borçlu) vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı bakiye 2,50 TL temyiz ilam harcının temyiz edenden alınmasına, 19.01.2015 tarihinde oybirliğiyle karar verildi.
