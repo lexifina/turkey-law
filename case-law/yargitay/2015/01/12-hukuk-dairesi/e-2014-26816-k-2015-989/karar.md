@@ -1,0 +1,6 @@
+12. Hukuk Dairesi 2014/26816 E. , 2015/989 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki davalı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi.... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Mahkemece yaptırılan inceleme sonucunda bilirkişi İrfan Bayar tarafından düzenlenen 02.05.2013 tarihli 200.000 TL'lik ve 10.06.2013 tarihli 250.000 TL'lik senetlerdeki imzaların tartışmaya yer bırakmayacak şekilde borçlunun elinden çıkmadığının belirlendiğinin anlaşılmasına, tarafların karşılıklı iddia ve savunmalarına, dayandıkları belgelere, temyiz olunan kararda yazılı gerekçelere göre yerinde bulunmayan temyiz itirazlarının reddiyle usul ve kanuna uygun mahkeme kararının İİK. 366. ve HUMK. 438. maddeleri uyarınca (ONANMASINA), alınması gereken 27,70 TL temyiz harcından, evvelce alınan harç varsa mahsubu ile eksik harcın temyiz edenden tahsiline, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 19.01.2015 gününde oybirliğiyle karar verildi.
