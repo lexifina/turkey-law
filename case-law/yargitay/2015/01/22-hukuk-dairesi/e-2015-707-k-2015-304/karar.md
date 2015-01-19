@@ -1,0 +1,7 @@
+22. Hukuk Dairesi 2015/707 E. , 2015/304 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Yargıtay Büyük Genel Kurulunun dairelerin iş bölümüne ilişkin 24.01.2014 tarihli ve 2014/1 sayılı kararı, 29 Ocak 2014 tarih 28897 sayılı Resmi Gazete'de yayımlanarak 01.02.2014 tarihinde yürürlüğe girmiştir.
+Taraflar arasındaki uyuşmazlığın niteliğine ve Yargıtay Büyük Genel Kurulunun anılan kararına göre haksız eylemden kaynaklanan davalar sonucu verilen hüküm ve kararların temyiz incelemesi Yargıtay 4. Hukuk Dairesinin görev alanı içerisine girmektedir.
+SONUÇ: Taraflar arasındaki uyuşmazlığın niteliğine ve Yargıtay Büyük Genel Kurulunun anılan kararına göre, dosyanın Yargıtay 4. Hukuk Dairesine GÖNDERİLMESİNE, 19.01.2015 tarihinde oybirliği ile karar verildi.
