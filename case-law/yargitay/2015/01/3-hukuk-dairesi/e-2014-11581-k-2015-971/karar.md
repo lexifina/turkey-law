@@ -1,0 +1,14 @@
+3. Hukuk Dairesi 2014/11581 E. , 2015/971 K.
+
+"İçtihat Metni"MAHKEMESİ : KARAKOÇAN ASLİYE HUKUK(TÜKETİCİ) MAHKEMESİ
+TARİHİ : 12/12/2012
+NUMARASI : 2012/1137-2012/770
+
+Taraflar arasında görülen Tüketici Sorunları Hakem Heyeti Kararına İtiraz davasının yapılan yargılaması sonunda yerel mahkemece verilen hüküm davacı vekili tarafından temyiz edilmiştir.
+Temyiz isteminin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+Davalı elektrik faturaları yoluyla dağıtım şirketi tarafından kendisinden tahsil edilen, kayıp-kaçak bedelinin iadesi için TSH Heyetine başvurmuş, hakem heyetide tüketicinin talebini kabul ederek 151,00 TL'nin iadesine karar vermiş, davacıda bu kararın iptali için Tüketici Mahkemesine başvurmuş, mahkemece davanın reddine karar verilmiş, hüküm davacı tarafından temyiz edilmesi üzerine, esas kararın kesin olarak verildiği gerekçesiyle temyiz inceleme isteğinin reddine karar verilmiş, davacıda süresinde ek kararı temyiz etmiştir.Hemen belirtmek gerekir ki; kayıp-kaçak ve diğer bedellerin başvuru tarihinden sonraki faturaların düzenleme biçimine de etkisi olacağı, bir başka deyişle kararın ileriye yönelik ve art etkisinin uygulaması bulunduğu, bu yöndeki talebin de devamlılık arz eden bir isteme ilişkin olduğu, uyuşmazlığı tek abone yargı yoluna taşımış olmasına rağmen ortada bütün aboneleri ilgilendiren bir uyuşmazlığına bulunduğu, Dairecede benimsenen Hukuk Genel Kurulu’nun aynı doğrultudaki uygulaması da gözetildiğinde yerel mahkemece verilen kararın kesin olduğundan söz etmek mümkün değildir. Hâl böyle olunca mahkemece temyiz isteminin yazılı gerekçeyle reddine karar verilmesi isabetsiz olup, davacı tarafın bu yöne ilişen temyiz itirazının kabulü ile temyiz isteminin reddine ilişkin mahkemece verilen ek kararın KALDIRILMASINA,
+Temyiz isteminin esastan incelenmesi sonunda;
+Özellikle Hukuk Genel Kurulunun, kayıp-kaçak bedelinin abonelerden alınamayacağı yönündeki kararına ve Dairenin kayıp-kaçak bedeli ve dava konusu edilen diğer bedellerinde abonelerden alınamayacağı yönünde istikrar kazanmış uygulamasına, dosyadaki yazılara, kararın dayandığı delillerle kanunî gerektirici sebeplere ve delillerin takdirinde bir isabetsizlik görülmemesine göre, davacının yerinde bulunmayan bütün temyiz itirazlarının reddi ile usul ve kanuna uygun olan hükmün ONANMASINA, 2,50 TL bakiye temyiz harcının temyiz edene yükletilmesine, 19.01.2015 günü oybirliğiyle karar verildi.
