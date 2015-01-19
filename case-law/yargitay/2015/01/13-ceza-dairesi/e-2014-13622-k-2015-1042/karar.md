@@ -1,0 +1,12 @@
+13. Ceza Dairesi 2014/13622 E. , 2015/1042 K.
+
+"İçtihat Metni"MAHKEMESİ :Çocuk Mahkemesi
+SUÇ : Hırsızlık, işyeri dokunulmazlığını bozma
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+I-Sanık hakkında işyeri dokunulmazlığını ihlal etme suçundan kurulan hükmün temyiz incelemesinde;
+Hükmolunan cezaların miktar ve türüne göre; 6217 sayılı Kanunun 26. maddesiyle 5320 sayılı yasaya eklenen geçici 2. madde gereğince hüküm tarihine göre temyizi olanaklı olmadığından sanık ...'in temyiz itirazı 5320 sayılı Yasanın 8/1. maddesi yollamasıyla 1412 sayılı CMUK'un 317. maddesi gereğince tebliğnameye uygun olarak REDDİNE,
+II-Sanık hakkında hırsızlık suçundan kurulan hükmün temyiz incelemesine gelince;
+Dosya kapsamına göre, hükmün açıklanmasının geri bırakılmasına karar verilmesinden sonra, deneme süresi içerisinde sanığın kullanmak için uyuşturucu ve uyarıcı madde bulundurmak suçunu işlediğinden bahisle hükmün açıklanmasına karar verilmiş ise de, sanığın deneme süresi içerisinde işlemiş olduğu uyuşturucu madde bulundurmak suçundan dolayı yapılan yargılaması sonucunda, İzmir 11. Sulh Ceza Mahkemesi'nin 2010/1448-2011/1228 sayılı karar ile sanık hakkında TCK'nın 191/2. maddesi uyarınca tedavi ve denetimli serbestlik tedbiri uygulanmasına karar verildiği, bir başka olay sebebiyle Yargıtay 1. Ceza Dairesinin 27/02/2007 tarihli ve 2007/834 esas, 2007/806 karar sayılı ilamında da belirtildiği üzere TCK'nın 191. maddesinin 2 ve 5. fıkraları gereğince hüküm verilmesinin geri bırakılmasına hükmedilmesi ve kişinin tedavi ve denetimli serbestlik sürecini iyi halli geçirmesi durumunda, hakkındaki kamu davasının düşmesine karar verilmesi zorunluluğu dolayısıyla ortada bir ceza mahkûmiyeti bulunmadığı, anılan maddenin 2. fıkrası son cümlesine göre de, tedavi ve denetimli serbestlik kararının durma kararı niteliğinde olduğu nazara alındığında, hükmün açıklanmasının geri bırakılmasına dair kararın açıklanmasının dayanağının henüz bulunmadığı, ancak sanığın tedavi ve denetimli serbestlik tedbirinin gereklerine uymadığı takdirde, anılan maddenin 5. fıkrası uyarınca davaya devam edilerek hüküm verileceği cihetle, bu aşamada hükmün açıklanması şartlarının oluşmadığı gözetilmeden yazılı şekilde karar verilmesi,
+Bozmayı gerektirmiş, sanık ...'in temyiz itirazı bu itibarla yerinde görülmüş olduğundan, hükmün açıklanan nedenle tebliğnameye aykırı olarak BOZULMASINA, 19.01.2015 gününde oybirliğiyle karar verildi.
