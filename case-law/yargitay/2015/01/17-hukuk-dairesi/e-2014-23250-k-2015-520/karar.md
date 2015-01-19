@@ -1,0 +1,12 @@
+17. Hukuk Dairesi 2014/23250 E. , 2015/520 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki davada olumsuz yetki uyuşmazlığının giderilmesi için gönderilen dosya içindeki tüm belgeler incelendi, gereği düşünüldü:
+
+-K A R A R-
+
+... İş Mahkemesince davanın açılış tarihi itibariyle davaya bakma yetkisinin işin yapıldığı yer olan ... iline bağlı ... ilçesi Asliye Hukuk (İş Mahkemesi sıfatıyla) ya da şirket merkezinin bulunduğu yerin yargı bölgesi kapsamında olduğu ... İş Mahkemeleri olması gerektiği gerekçesiyle mahkemenin yetkisizliğine karar verildiği ... Asliye Hukuk Mahkemesinin (İş mahkemesi sıfatıyla)ise davanın işçi ile işveren ilişkisinden kaynaklanan alacak davası olduğu ve davaya bakmakla yetkili mahkemenin işin yapıldığı yer olan ... iline bağlı ... ilçesi Asliye Hukuk (İş) Mahkemeleri ya da şirket merkezinin bulunduğu yerin yargı bölgesi kapsamında olduğu ... İş Mahkemeleri olması gerektiği, davalının yetki itirazında bulunarak dosyanın yetkili ... Asliye Hukuk (İş) Mahkemesine gönderilmesini talep etmesine rağmen dosyanın yetkisizlikle ... Asliye Hukuk Mahkemesine gönderildiği davalının tercih hakkına uyulmadığı, davalı yanın tercihi doğrultusunda davaya bakmaya ... Asliye Hukuk (İş) Mahkemesinin bakmaya yetkili olduğu gerekçesiyle yetkisizlik kararı verilerek ortaya çıkan olumsuz yetki uyuşmazlığının çözümü için dosyanın Yargıtay ...Dairesi'ne gönderilmesine karar verilmiştir.
+HMK.’nın 22/II. maddesinde “İki mahkemenin aynı dava hakkında göreve veya yetkiye ilişkin olarak verdikleri kararlar kanun yoluna başvurulmaksızın kesinleştiği takdirde, görevli veya yetkili mahkeme, ilgisine göre bölge adliye mahkemesince veya Yargıtayca belirlenir.” hükmüne yer verilmiştir.
+Somut olayda,mahkemeler arasında karşılık olarak verilmiş bir yetkisizlik kararı bulunmamakta olup,mahkemece ... Asliye Hukuk Mahkemesi'nin yetkili olduğundan bahisle ortaya çıkan yetki uyuşmazlığının çözümü için dosyanın Dairemize gönderilmesine karar verilmiştir.Oysa olumsuz yetki uyuşmazlığından bahsedilebilmesi için kararda yetkili olduğu belirtilen ... Asliye Hukuk Mahkemenin(İş Mahkemesi Sıfatıyla) de karşı yetkisizlik kararı vermesi ve bu kararın kesinleşmesi gerektiğinden dosya hakkında karar verilmesine yer olmadığından dosyanın mahalline iadesine karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle; dosyanın mahalline İADESİNE 19.01.2015 gününde oybirliğiyle karar verildi.
