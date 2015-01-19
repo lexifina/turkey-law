@@ -1,0 +1,13 @@
+20. Hukuk Dairesi 2014/1478 E. , 2015/85 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki davadan dolayı yerel mahkemece verilen hüküm davalı Hazine ile dahili davalılar ..., ..., ... ve ... tarafından temyiz edilmekle, dosya incelendi gereği düşünüldü:
+K A R A R
+Temyiz incelemesi yapılabilmesi için;
+1) Dayanak 1289 tarih 1 sıra numaralı tapu kaydının, ilk tesisinden itibaren tüm gittileriyle birlikte tapu müdürlüğünden getirtilmesi; yine, bu tapu kaydının kadastro sırasında revizyon görüp görmediği sorularak, revizyon gördüğü parseller var ise, bunlara ilişkin tutanak örnekleri ile davalı olanlara ait dava dosyaları asıllarının, kesinleşenlere ait tapu kayıt örneklerinin; revizyon görmemiş ise nedeninin sorularak alınacak cevabî yazının dosya içine konulması,
+2) Dava dosyasının, hükme esas alınan raporları düzenleyen fen ve orman bilirkişilerine verilerek orijinal-renkli (renkli fotokopi) en eski tarihli hava fotoğrafıa (1/5000 ve 1/25000 ölçekli olarak ayrı ayrı) ölçeğini kadastro paftası ölçeğine, yine kadastro paftası ölçeğinin de hava fotoğrafı ölçeğine bilgisayar ortamında (Net-Cad veya benzeri programlar kullanılarak) çevrildikten sonra, her iki harita komşu ve yakın komşu parselleri de gösterecek şekilde birbiri üzerine aplike edilmek suretiyle, çekişmeli taşınmazların konumunu çevre parsellerle birlikte en eski tarihli hava fotoğrafı üzerinde gösterecekleri ve çekişmeli taşınmaz ve çevresinin hava fotoğraflarında ne olduğu ve bitki örtüsünün ne olarak göründüğünün açıklanması suretiyle düzenlenecek müşterek imzalı rapor kendilerinden alınarak dosya içine konulması,
+3) Çekişmeli taşınmaza komşu 134 ada 2 parselin kadastro tutanak suret ve eklerinin, varsa dayanak tapu ve vergi kayıt örneklerinin tüm tedavülleriyle birlikte, davalı iseler dava dosyalarının, kesinleşenlere ait kadastroca oluşan tapu kayıt örneklerinin getirtilerek dosya arasına alınması,
+4) Davalılar ... ve ...'a yapılan gerekçeli karar tebliğine ilişkin belgelerde, davalıların cezaevinde oldukları anlaşılmış olup, davalılara vasi tayin edilip edilmediği araştırılarak vasi tayin edilmiş ise, Tebligat Kanunu'nun 19. ve Tebligat Yönetmeliği'nin 28. maddelerine göre gerekçeli kararın vasiye tebliği ile gerekli temyiz süresinin beklenmesi,
+Ayrıca, dava dosyasının 6100 sayılı Kanunun geçici 3. maddesi atfıyla ...M.K.'nun 433/3. maddesi ve Hukuk Muhakemeleri Kanunu Yönetmeliğine uygun olarak tarih ve işlem sırasına göre düzenlenip, dizi pusulasına bağlandıktan sonra gönderilmesi gerekmektedir.
+SONUÇ: Değinilen eksiklikler giderilmek üzere, dosyanın yerel mahkemeye gönderilmesine 19/01/2015 günü oy birliği ile karar verildi.
