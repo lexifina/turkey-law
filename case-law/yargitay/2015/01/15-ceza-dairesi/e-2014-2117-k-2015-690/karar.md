@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2014/2117 E. , 2015/690 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Suç eşyasını satın alınması veya kabul edilmesi
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+Gerçek kimliği tespit edilemeyen, ancak .... ismini kullanan bir kişinin.. sahte plakalarını takarak araçla nakil amaçlı yük almak üzere şikâyetçi . Nakliyat firmasına gidip, ... adına düzenlenmiş sahte ehliyeti kullanarak, sahte araç plakalarına istinaden nakliye sözleşmesi yaptığı, daha sonra aracıyla şikâyetçi ...'nın işyerine giderek 2550 koli makarnayı... Gümrük İdaresi’ne teslim etmek üzere aracına yüklemesine rağmen gümrük idaresine götürmeyerek sanık ...'ın deposuna boşalttığı, ihraç kayıtlı olan makarnaları ambalaj farklarından dolayı elden çıkartamadıkları, temyiz dışı ...n’in şikâyetçi firmalarla irtibata geçerek malların yerini göstereceğini belirtmesi nedeniyle şikayetçi...ile 8.000,00 TL karşılığında anlaştıkları, sonrasında da malların yerini şikayetçiye gösterdikleri sırada sanık Fesih ile birlikte yakalandıkları, bu şekilde .... kimliğini kullanan kişiyle birlikte dolandırıcılık suçunu işlediklerinin iddia olunması nedeniyle, sanıkların eyleminin TCK’nın 158/1-d. maddesinde yer alan kamu kurumu niteliğindeki Trafik ve Tescil Müdürlüğü’nün aracı kılınması suretiyle dolandırıcılık suçunu oluşturup oluşturmayacağına ilişkin delilleri takdir ve değerlendirmek görevinin üst dereceli ağır ceza mahkemesine ait olduğu gözetilerek görevsizlik kararı verilmesi gerekirken, yargılamaya devamla yazılı şekilde hüküm kurulması,
+Bozmayı gerektirmiş, sanıkların temyiz itirazları bu itibarla yerinde görülmüş olduğundan, sair yönleri incelenmeyen hükümlerin bu nedenlerle, 5320 sayılı Kanun’un 8/1. maddesine istinaden uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, sanık hakkında aynı kanunun 326/son maddesi uyarınca kazanılmış hakların gözetilmesine, 19.01.2015 tarihinde oybirliğiyle karar verildi.
