@@ -1,0 +1,10 @@
+3. Ceza Dairesi 2014/24571 E. , 2015/1295 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Ceza Mahkemesi
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü;
+Yerinde görülmeyen diğer itirazların reddine, ancak;
+Sanık hakkında 5237 sayılı TCK’nin 62 maddesi gereğince 1/6 oranında indirim yapılırken hesap hatası sonucu "3 ay 10 gün" hapis cezası yerine "3 ay 15 gün" hapis cezası bulunarak fazla ceza tayini,
+Bozmayı gerektirmiş, o yer Cumhuriyet savcısının temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten 5320 sayılı Yasanın 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK'un 321. maddesi uyarınca istem gibi BOZULMASINA, ancak bu husus yeniden yargılamayı gerektirmediğinden CMUK'un 322. maddesi gereğince, TCK'nin 62.maddesine ilişkin kısmında "3 ay 15 gün hapis cezası" yerine "3 ay 10 gün hapis cezası" şeklinde değiştirilerek, diğer yönlerin aynen bırakılmak suretiyle hükmün DÜZELTİLEREK ONANMASINA, 19.01.2015 gününde oybirliğiyle karar verildi.
