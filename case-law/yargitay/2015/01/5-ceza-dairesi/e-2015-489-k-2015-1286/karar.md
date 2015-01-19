@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2015/489 E. , 2015/1286 K.
+
+"İçtihat Metni"Tebliğname No : 5 - 2014/371034
+
+Uyuşturucu veya uyarıcı madde ithal etme suçundan sanık Ş.. P.. ve suç ortaklarının yapılan yargılanması sırasında; Bakırköy 14. Ağır Ceza Mahkemesiyle Mersin 3. Ağır Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine göre her iki mahkemenin dava dosyaları arasında sanıkları ve suçları yönünden şahsi, hukuki ve fiili irtibat bulunduğu anlaşılmakla, davaların birlikte yürütülmesinde yarar görüldüğünden Bakırköy 14. Ağır Ceza Mahkemesinin 2014/427 Esas sayılı dava dosyası ile Mersin 3. Ağır Ceza Mahkemesinin 2012/344 Esas sayılı dava dosyalarının BİRLEŞTİRİLMESİNE, davanın Bakırköy 14. Ağır Ceza Mahkemesi dosyası üzerinden yürütülmesine, tutukluluğun devamına ilişkin karara vaki 13/11/2014 tarihli itiraz hususunun mahallinde karara bağlanmasına, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 19/01/2015 tarihinde oybirliğiyle karar verildi.
