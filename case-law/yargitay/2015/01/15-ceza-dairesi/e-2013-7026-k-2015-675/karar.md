@@ -1,0 +1,17 @@
+15. Ceza Dairesi 2013/7026 E. , 2015/675 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Dolandırıcılık (Değişen suç vasfı nedeniyle güveni kötüye kullanma)
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+Dolandırıcılık suçunun oluşabilmesi için; failin bir kimseyi, kandırabilecek nitelikte hileli davranışlarla hataya düşürüp, onun veya başkasının zararına, kendisine veya başkasına yarar sağlaması gerekmektedir.
+Hile nitelikli bir yalandır. Fail tarafından yapılan hileli davranış belli oranda ağır, yoğun ve ustaca olmalı, sergileniş açısından mağdurun inceleme olanağını ortadan kaldıracak nitelikte bir takım hareketler olmalıdır. Kullanılan hileli davranışlarla mağdur yanılgıya düşürülmeli ve bu yanıltma sonucu yalanlara inanan mağdur tarafından sanık veya bir başkasına haksız çıkar sağlanmalıdır.
+Hilenin kandırıcı nitelikte olup olmadığı olaysal olarak değerlendirilmeli, olayın özelliği, fiille olan ilişkisi, mağdurun durumu, kullanılmışsa gizlenen veya değiştirilen belgenin nitelikleri ayrı ayrı nazara alınmalıdır.
+Güveni kötüye kullanma suçunun oluşabilmesi için; failin bir malın zilyedi olması, malın iade edilmek veya belirli bir şekilde kullanmak üzere faile rızayla tevdi ve teslim edilmesi, failin kendisine verilen malı, veriliş gayesinin dışında, zilyedi olduğu malda malikmiş gibi satması, rehin etmesi, tüketmesi, değiştirmesi veya bozması ve benzeri şekillerde tasarrufta bulunması ya da devir olgusunu inkar etmesi şeklinde, kendisine veya başkasına yarar sağlaması gerekmektedir.
+Suçun, meslek ve sanat, ticaret veya hizmet ilişkisinin ya da hangi nedenden doğmuş olursa olsun, başkasının mallarını idare etmek yetkisinin gereği olarak tevdi ve teslim edilmiş eşya hakkında işlenmesi hâlinde, nitelikli hali oluşmaktadır.
+Katılanların çalıştıkları kurum ile aralarındaki iş sözleşmesi nedeniyle ortaya çıkan uyuşmazlıkta haklarını aramak konusunda araştırma yaptıkları sırada aynı kurumda çalışan sanığın bu konuyu
+
+duyarak katılanların yanlarına gelip tanıdığı iki ayrı avukatın adlarından bahsederek daha önce bu davalara baktıklarını ve kazandıklarını söylediği, bir süre sonra bu avukatlara vekaletname verilmesi halinde işlerini takip edebileceklerini söyleyip katılanlardan... Noterliği’nde avukatlar adına vekaletname çıkarttığı, ayrıca her bir katılandan avukatlara avans olarak verilmek üzere 100 TL para aldığının iddia ve kabul edildiği olayda;
+Sanığın avukatlara verilmek üzere vekaletname ve para aldığını, ancak bu paraları avukatlara vermesi için akrabası ...i’ye verdiğini, onun vekalet ve evrakları avukatlara teslim etmediğini bunu çok sonra öğrendiğini savunması, tanık avukatların dava açılması hususunda kendilerine vekaletname verilmediği gibi sanık ve katılanlarla ile görüşmediklerini beyan etmeleri, tanık ...i’nin sanığın kendisine vekaletname ve para vermediğini ifade etmesi karşısında, sanığın avukatların bir bilgisi bulunmamasına rağmen hileli hareketlerle katılanları kandırıp menfaat temin ettiği eyleminin TCK’nın 157/1 maddesinde düzenlenen “basit dolandırıcılık” suçunu oluşturduğu gözetilmeden, yazılı şekilde güveni kötüye kullanma suçundan hüküm kurulması,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nın 321. maddesi uyarınca BOZULMASINA, 19/01/2015 tarihinde oybirliği ile karar verildi.
