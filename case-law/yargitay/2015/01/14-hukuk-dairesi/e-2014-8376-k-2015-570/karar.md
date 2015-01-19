@@ -1,0 +1,19 @@
+14. Hukuk Dairesi 2014/8376 E. , 2015/570 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı tarafından, davalılar aleyhine 21.07.2008 gününde verilen dilekçe ile tapu iptali ve tescil istenmesi üzerine yapılan duruşma sonunda; davanın kısmen kabulüne dair verilen 03.07.2012 günlü hükmün Yargıtayca incelenmesi davalı ... vekili ve davacı vekili tarafından istenilmekle süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+K A R A R
+Dava, ölünceye kadar bakıp gözetme sözleşmesine dayalı tapu iptali ve tescil istemine ilişkindir.
+Davalılar, davanın reddini savunmuşlardır.
+Mahkemece dava, zamanaşımının gerçekleşmiş olduğu gerekçesiyle reddedilmiştir.
+Hükmü, davacı vekili ve davalı ... vekili temyiz etmiştir.
+Ölünceye kadar bakım sözleşmeleri taraflara hak ve borçlar yükleyen sözleşmelerden olup, bakım borcuna karşılık bir taşınmazın devri kararlaştırıldığında, bakım alacaklısının ölümünden sonra onun mirasçıları mülkiyeti geçirme borcu ile yükümlüdürler. Bu yükümlülüklerini yerine getirmemeleri halinde, sözleşmeye dayanılarak tapu iptali ve tescil istemi ile dava açılabilir.
+Kaynağını Borçlar Kanununun 511. ve devamı maddelerinden alan ölünceye kadar bakım sözleşmeleri, anılan kanunun 512. ve Türk Medeni Kanununun 545. maddesi gereğince resmi şekilde düzenlenmelidir. Resmi şekilde düzenlenmeyen ölünceye kadar bakım sözleşmelerine değer verilerek tapu iptali ve tescil hükmü kurulması mümkün değildir. (Yargıtay Hukuk Genel Kurulunun 06.02.2008 tarihli ve 2008/14-70 2008/104 sayılı Kararı)
+Bakım borçlusunun bakıp gözetme yükümlülüğü aksi kararlaştırılmadığı sürece, bakım alacaklısını ailesi içerisine alıp ikametgâh temini, besleme-giydirme, hastalığında tedavi, manevi yönden de her türlü yardım ve desteği sağlama gibi ödevleri kapsar. Bu görevlerin yerine getirilmesi halinde ölünceye kadar bakım sözleşmeleri taraflarına kişisel hak sağladığı için tapu iptali ve tescil davasını bakım borçlusu ya da onun külli halefleri bakım alacaklısının mirasçılarına karşı açabilirler.
+
+Açılan davada bakım alacaklısı mirasçılarının, bakım borçlusunun edimini yerine getirmediği savunması, sözleşmenin bakım borcu yerine getirilmediği iddiasıyla feshini isteme hakkı bakım alacaklısının sağlığında kullanması gereken bir hak olduğundan dinlenmez.
+Görülmekte olan davada, bir kısım davalılar vekili esasa cevap süresi geçtikten sonra zamanaşımı def'inde bulunmuşsada davacı buna savunmanın genişletilmesi itirazı ile karşı koymadığından mahkemece bir kısım davalılar tarafından ileri sürülen zamanaşımı def’inin değerlendirilmesi gerekir.
+Ölünceye kadar bakım sözleşmelerinde yasa özel bir zamanaşımı süresi öngörmemiştir. Burada uygulanacak zamanaşımı Borçlar Kanununun 125. maddesi hükmü gereğince 10 yıllık zamanaşımıdır. Kuşkusuz bu süre sözleşmenin yapıldığı tarihten değil alacağın muaccel olduğu yani bakım alacaklısının öldüğü tarihten başlar.
+Somut olayda; davacı ile bakım alacaklısı ... arasında 26.07.1995 tarihinde...ğinde 22586 yevmiye numarası ile ölünceye kadar bakma sözleşmesi düzenlenmiş, bakım alacaklısı ... 22.04.2004 tarihinde vefat etmiş, dava ise 21.07.2008 tarihinde açılmıştır. Zamanaşımı süresi bakım alacaklısının vefat ettiği tarihte başlayacağından, dolayısıyla henüz on yıllık zamanaşımı süresi geçmiş değildir. Bu itibarla mahkemece işin esasına girilerek bir karar verilmesi gerekirken zamanaşımı süresinin dolduğu gerekçesiyle davanın reddine karar verilmesi doğru görülmemiş, bu sebeple hükmün bozulması gerekmiştir.
+SONUÇ: Temyiz olunan kararın yukarıda açıklanan nedenlerle BOZULMASINA, peşin yatırılan harcın istek halinde yatırana iadesine, kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere, 19.01.2015 tarihinde oybirliği ile karar verildi.
