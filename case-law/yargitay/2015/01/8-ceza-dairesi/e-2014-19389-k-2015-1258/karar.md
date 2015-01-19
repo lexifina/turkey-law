@@ -1,0 +1,10 @@
+8. Ceza Dairesi 2014/19389 E. , 2015/1258 K.
+
+"İçtihat Metni"
+6136 sayılı Yasaya aykırılık suçundan sanık... hakkında 16.12.2008 tarihli verilen hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanmasına ve 6136 sayılı Yasanın 13/1. madde ve fıkrası uyarınca hü- kümlülüğüne, ertelemeye ve müsadereye dair;... Asliye Ceza Mahkemesinin 04.07.2013 gün, 2012/991 esas, 2013/426 karar sayılı hükmün süresi içinde Yargıtay'ca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava evrakı C.Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+
+Gereği görüşülüp düşünüldü:
+Yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin soruşturma sonucunda oluşan inanç ve takdirine, suçun oluşumuna ve niteliğine uygun kabul ve uygulamasına, hukuka uygun, yasal ve yeterli olarak açıklanan gerekçeye göre sanık müdafiinin, yerinde görülmeyen temyiz itirazlarının reddine, ancak:
+1- Denetim süresi içinde kasten yeni bir suç işleyen sanık hakkında açıklanan hükümde, CMK.nun 231/11. madde ve fıkrasına aykırı olarak hapis cezasının ertelenmesine karar verilmesi,
+2- Sanık hakkında suçun işleniş biçimi, suçun işlenmesinde kullanılan araçlar, suçun işlendiği zaman ve yer, suç konusunun önem ve değeri, meydana gelen zarar ve tehlikenin ağırlığı, failin güttüğü amaç ve saiki gerekçe gösterilerek alt sınırdan ceza tayin edildiğinin belirtilmesine karşın, hürriyeti bağlayıcı ceza yanında tayin olunan adli para cezasına esas alınan birim gün sayısının farklı bir gerekçe gösterilmeksizin alt sınırın üstünde belirlenmesi suretiyle çelişkiye neden olunması,
+Yasaya aykırı, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nun 321. ve 326/son madde ve fıkraları gereğince ceza miktarı bakımından kazanılmış hakları saklı kalmak üzere (BOZULMASINA), 19.01.2015 gününde oybirliğiyle karar verildi.
