@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2014/21981 E. , 2015/714 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hizmet nedeniyle güveni kötüye kullanma
+HÜKÜM : Erteli hüküm aynen infazı
+
+Dosya incelenerek gereği düşünüldü;
+Sanık hakkında.... (Kapatılan ... Asliye Ceza Mahkemesi'nin 25.01.2012 tarih ve 2011/74-2012/30 E-K sayılı ilamıyla erteli hapis cezası verildiği, hükmün 23.03.2012 günü kesinleşmesinden sonra sanığın deneme süresi içerisinde kalan 13.08.2012 tarihinde ikinci kez suç işlediği, bu nedenle .. Asliye Ceza Mahkemesi’nin 16.01.2014 tarih ve 2013/77-2014/14 sayılı hükmüyle hapis cezasıyla cezalandırılmasına karar verildiği, bu kararın 05.05.2014 tarihinde kesinleşmesi ve dosyasına ihbarda bulunulması üzerine, ... Asliye Ceza Mahkemesi’nin 26.05.2014 tarihli ek kararıyla anılan kararında yer alan erteli hapis cezasının aynen çektirilmesine karar verildiği, sanığın ek karara yapmış olduğu itirazın ... Ağır Ceza Mahkemesi'nin 18.07.2014 tarih ve 2014/901 değişik iş sayılı kararıyla değerlendirilip reddine karar verilmesi ve ret kararının sanığa tebliğ edilmesi üzerine sanığın yapmış olduğu 17.07.2014 tarihli temyiz talebi nedeniyle mahkemesince verilen 10.09.2014 tarih ve sonraki kararlarının hukuki değerden yoksun oldukları belirlenerek yapılan incelemede;
+5237 sayılı TCK'nın 51/7. maddesi gereğince erteli hapis cezasının infaz kurumunda çektirilmesine dair kararların, 5275 sayılı Ceza ve Güvenlik Tedbirlerinin İnfazı Hakkında Kanun’un 98. ve 101. maddeleri uyarınca itiraza tabi olması ve sanığın itirazının.... Ağır Ceza Mahkemesi'nin 18.07.2014 tarih ve 2014/901 değişik iş sayılı kararıyla değerlendirilip reddine karar verilmesi ile yapılacak bir işlem bulunmaması nedeniyle sanığın temyiz inceleme isteğinin 5320 sayılı Kanun’un 8/1. maddesine istinaden uygulanması gereken 1412 sayılı CMUK'nın 317. maddesi gereğince REDDİNE, 19.01.2015 tarihinde oybirliğiyle karar verildi.
