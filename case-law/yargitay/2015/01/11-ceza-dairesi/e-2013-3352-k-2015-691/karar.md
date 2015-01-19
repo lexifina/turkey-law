@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2013/3352 E. , 2015/691 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Vergi Usul Kanununa muhalefet
+HÜKÜM : Beraat
+... yetkilisi olan sanığın, sahte fatura düzenlediği tespit olunan ...den temin ettiği sahte faturaları kullandığı iddiasından ibaret olayda; bu faturaları düzenleyen mükellefler hakkında 2008 takvim yılında sahte fatura düzenlemek suçundan dava açılıp açılmadığı araştırılarak, açıldığının anlaşılması halinde dosyaları ile adı geçen mükellefler hakkında düzenlendiği belirtilen ...Tekniği Raporlarının getirtilerek incelenmesi, bu davayı ilgilendiren delillerin onaylı örneklerinin dosyaya intikalinin sağlanması, gerekirse faturalar konusu mal ve hizmetlerin, faturaları düzenleyen mükelleflerden alınıp alınmadığının tespiti yönünden mal ve para akışını gösteren sevk ve taşıma irsaliyeleri, teslim tesellüm belgeleri ile kasa mevcuduyla uyumlu ödeme belgelerinin ve banka hesaplarının incelenmesinden sonra tüm deliller birlikte değerlendirilerek, sonucuna göre sanığın hukuki durumunun takdir ve tayini gerekirken, eksik soruşturmayla yazılı şekilde beraat kararı verilmesi,
+Yasaya aykırı, katılan idare vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden hükmün bu sebepten dolayı 5320 sayılı Kanunun 8/1 maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca istem gibi BOZULMASINA, 19.01.2015 gününde oybirliğiyle karar verildi.
