@@ -1,0 +1,14 @@
+17. Hukuk Dairesi 2014/18878 E. , 2015/708 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki davada ... Asliye Hukuk Mahkemesi ve ... Asliye Ticaret Mahkemelerince ayrı ayrı görevsizlik kararı verilmesi nedeni ile yargı yerinin belirlenmesi için gönderilen dosya içindeki tüm belgeler incelendi, gereği düşünüldü:
+
+- K A R A R -
+
+Dava, istirdat istemine ilişkindir.
+Asliye Ticaret Mahkemesince, davanın ticari dava olmadığı, genel hükümlere göre çözümlenmesi gereken istirdat davası olduğu belirtilerek görevsizlik yönünde hüküm kurulmuştur.
+Asliye Hukuk Mahkemesi ise; davanın mutlak ticari dava olduğu gerekçesiyle görevsizlik kararı vermiştir.
+6102 Sayılı Türk Ticaret Kanunu'nun 4/1. maddesinde her iki tarafın da ticari işletmesiyle ilgili hususlardan doğan hukuk davaları ve çekişmesiz yargı işlerinin ticari dava ve ticari dava ve ticari nitelikte çekişmesiz yargı işi sayılacağı hüküm altına alınmıştır. Buna göre bir uyuşmazlığın ticari nitelikte olabilmesi için, her iki tarafın da ticari işletmesini ilgilendirmesi yahut aynı maddenin alt bentlerinde düzenlenen istisnalardan birine dahil olması gerekmektedir.
+Somut olayda dosya kapsamına göre, davacı şirketin sermayesini halka arz etmesi kapsamında davalı gerçek kişinin davacı şirketten hamiline yazılı hisse senetleri satın aldığı, hisse senetleri bedelini geri istediği ancak bir sonuç alamaması üzerine Stuttgart Eyalet Mahkmesinde dava açtığı, bu mahkemenin 29.03.2006 tarihli kararı ile davalının hisse senetlerinin Euro bazında karşılığı olan 73.856,00 Euronun faiziyle birlikte davalıya ödenmesine karar verildiği anlaşılmaktadır. Akabinde davalı tarafından iş bu yabancı mahkeme ilamının tenfizi için başvurulması üzerine ... Asliye Hukuk Mahkemesinin 03.05.2011 tarih 2011/7150-208 sayılı kararı ile ilamın tenfizine karar verilmiş ve tenfiz kararı Yargıtay denetiminden geçerek kesinleşmiştir. Davacı şirket, bu karar doğrultusunda davalının hesabına 30.11.2012 tarihinde, 93.944,83 Euro ödenmesi gerekirken sehven 100.975,52 Euro ödeme yaptıklarını iddia ederek, sehven fazladan ödediklerini iddia ettikleri 7.000,00 Euronun davalıdan geri tahsiline ve davalıda bulunan hisse senetlerinin bedelsiz olarak kendilerine iadesine karar verilmesini talep etmektedir. Dava dilekçesinde sehven fazla ödenen bedel ile birlikte davalıda bulunduğu anlaşılan hisse senetlerinin iadesi de talep edilmiş olup hisse senetleri 6102 sayılı TTK nin 486-490. maddelerinde düzenlendiğinden uyuşmazlık bu hali ile mutlak ticari dava niteliğindedir. Bu nedenle uyuşmazlığın Asliye Ticaret Mahkemesinde görülüp sonuçlandırılması gerekmektedir.
+SONUÇ: Yukarıda açıklanan nedenlerle; 6100 Sayılı HMK.’nın 21. ve 22. maddeleri gereğince ... Asliye Ticaret Mahkemesi'nin YARGI YERİ OLARAK BELİRLENMESİNE, 20.01.2015 gününde oybirliğiyle karar verildi.
