@@ -1,0 +1,12 @@
+12. Hukuk Dairesi 2014/28243 E. , 2015/1158 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki borçlu tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi...... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+Alacaklının borçlu aleyhine 13.01.2000 tarihli avukatlık ücret sözleşmesine dayalı ilamsız takip başlattığı, borçlunun takibin kesinleşmesinden sonraki dönemde takip konusu alacağa ilişkin 5 yıllık zamanaşımı süresinin dolduğunu iddia ederek takibin iptalini talep ettiği, mahkemece, süresinde zamanaşımı itirazında bulunulmadığından takibin kesinleştiği gerekçesiyle istemin reddine karar verildiği anlaşılmaktadır.
+6098 sayılı Türk Borçlar Kanunu'nun 147/5. maddesi (818 sayılı BK.nun 126/4. maddesi) uyarınca kira alacaklarında zamanaşımı süresi 5 yıldır. Zamanaşımı alacağın muaccel olduğu tarihte işlemeye başlar (TBK 149.md.-BK 128.md.)
+İİK.nun 71/2. maddesinde; borçlu takibin kesinleşmesinden sonraki devrede borcun zamanaşımına uğradığını ileri sürecek olursa, 33/a maddesi hükmünün kıyasen uygulanacağı, İİK.nun 33/a-1 maddesinde de zamanaşımı gerçekleşmişse icranın geri bırakılacağı hususu düzenlenmiştir.
+Görüldüğü üzere borçlunun İİK.nun 71. maddesine dayanan isteminin incelenebilmesi, bu istemin belli bir süre içinde ileri sürülmesi koşuluna bağlı değildir (HGK.nun 04.11.1998 tarıh ve 1998/12-763 esas - 1998/797 kararı).
+Somut olayda, alacaklı ile borçlu arasında yapılan 13.01.2000 tarihli avukatlık ücret sözleşmesinden kaynaklanan vekalet ücreti alacağının tahsili amacıyla 31.03.2006 tarihinde takip başlatıldığı, örnek 7 ödeme emrinin 18.04.2006 tarihinde borçluya tebliğ edildiği görülmüştür.
+O halde borçlunun talebi takibin kesinleşmesinden sonraki zamanaşımına ilişkin olduğundan mahkemece, TBK.nun 147/5. (818 sayılı BK.nun 126/4.) maddesi gereğince beş yıllık zamanaşımı süresinin dolup dolmadığının incelenerek oluşacak sonuca göre karar verilmesi gerekirken, yazılı şekilde hüküm tesisi isabetsizdir.
+SONUÇ :Borçlunun temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK'nun 428. maddeleri uyarınca (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 20.01.2015 gününde oybirliğiyle karar verildi.Başkan
