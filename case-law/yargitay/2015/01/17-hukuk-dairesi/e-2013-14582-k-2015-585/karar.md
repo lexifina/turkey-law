@@ -1,0 +1,17 @@
+17. Hukuk Dairesi 2013/14582 E. , 2015/585 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın kabulüne dair verilen hükmün süresi içinde davalı ...A.Ş. vekili ve davalılar ... ve ... vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+
+-K A R A R-
+
+Davacı vekili; davalı ...'un sürücüsü, davalı ...'ın maliki olduğu ve davalı sigorta şirketine zorunlu mali mesuliyet sigortalı olan aracın davacıya çarpması sonucunda davacının yaralandığını ileri sürerek, fazlaya dair haklar saklı kalmak kaydıyla 100 TL maddi tazminatın, 20.000 TL manevi tazminatın 14/02/2011 tarihinden itibaren avans faizi ile birlikte davalılardan tahsilini, manevi tazminat yönünden sigorta şirketinin ayrı tutulmasını talep etmiştir.
+Davalılar, vekilleri aracılığı ile davanın reddini savunmuştur.
+Mahkemece, iddia, savunma, toplanan delillere ve benimsenen bilirkişi raporuna göre; 50 TL geçici işgörmezlik tazminatı ile 19.039,67 TL maluliyet zararının sigorta şirketi için dava tarihinden diğer davalılar için 14/02/2011 olay tarihinden itibaren yasal faizi ile birlikte davalılardan müştereken ve müteselsilen tahsiline ve 4.000 TL manevi tazminatın 14/02/2011 olay tarihinden itibaren uygulanacak yasal faizi ile birlikte davalılar ... ve ...'tan tahsiline karar verilmiş; hüküm, davalı ...A.Ş. vekili ve davalılar ... ve ... vekili tarafından temyiz edilmiştir.
+1-Dosya içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre, davalı ...A.Ş. vekili ve davalılar ... ve ... vekilinin aşağıdaki bent kapsamı dışında kalan sair temyiz itirazlarının reddine karar vermek gerekmiştir.
+2- Dava, davacıların murisinin ölümü nedeni ile Borçlar Kanunu'nun 45. maddesi (6098 sayılı BK m. 53) gereğince destekten yoksun kalma tazminatı istemine ilişkindir.
+Mahkemece destekten yoksun kalma zararının belirlenmesi için bilirkişi heyet raporu 23.01.2013 tarihli raporda ... yaşam tablosu esas alınarak hesaplama yapılmış olup bu rapor hükme esas alınmıştır.
+Yargıtay yerleşik uygulamalarına göre desteğin ve destek ihtiyacı olanların muhtemel yaşam süreleri belirlenirken ... yaşam tablosu esas alınmalıdır. Ayrıca, destekten yoksun kalma tazminatı hesaplanırken rapor tanzim tarihine kadar gerçekleşen zararın bilinen veriler nazara alınarak ve iskontoya tabi tutulmadan somut olarak, rapor tanzim tarihinden sonraki zarar da bilinen son gelir nazara alınıp 1/Kn katsayısına göre her yıl %10 oranında artırılmak ve iskonto edilmek suretiyle hesaplanmalıdır (YHGK., 28.06.1995 tarih, 1994/9-628 Esas, 1995/694 Karar).
+Bu bakımdan dosya kapsamında 07.01.2013 tarihli rapor açıklanan hesaplama tarzına uygun olmasına karşın mahkemece belirtilen yönteme uygun olarak yapılmayan hesaplamayı içerir bilirkişi raporunun hükme esas alınması ve yazılı şekilde hüküm kurulması doğru görülmemiştir.
+SONUÇ: Yukarıda 1 numaralı bentte açıklanan nedenlerle davalı ...A.Ş. vekili ve davalılar ... ve ... vekilinin sair temyiz itirazlarının reddine, 2 numaralı bentte açıklanan nedenlerle davalı ...A.Ş. vekili ve davalılar ... ve ... vekili temyiz itirazlarının kabulü ile hükmün BOZULMASINA, peşin alınan harcın istek halinde temyiz eden davalılara geri verilmesine 20.01.2015 gününde oybirliğiyle karar verildi.
