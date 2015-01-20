@@ -1,0 +1,11 @@
+10. Hukuk Dairesi 2014/24326 E. , 2015/821 K.
+
+"İçtihat Metni"Mahkemesi :İş Mahkemesi
+
+Dava, rücuan tazminat istemine ilişkindir.
+Mahkemece bozmaya uyularak davanın kısmen kabulüne karar verilmiştir.
+Hükmün, davacı Kurum vekili ve davalı ... tarafından temyiz edilmesi üzerine, temyiz isteklerinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi tarafından düzenlenen raporla dosyadaki kâğıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+Dava, trafik kazası sonucu yaralanan sigortalı için yapılan tedavi gideri ve geçici iş göremezlik ödemelerinin davalılardan teselsülen tahsili istemine ilişkin olup, bozma sonrası yapılan yargılama sonunda davanın kısmen kabulüne karar verilmiştir.
+Karar tarihinde yürürlükte bulunan ...'nin 12. maddesinde; " (1) Tarifenin ikinci kısmının ikinci bölümünde gösterilen hukuki yardımların konusu para veya para ile değerlendirilebiliyor ise avukatlık ücreti, davanın görüldüğü mahkeme için Tarifenin İkinci Kısmında belirtilen maktu ücretlerin altında kalmamak kaydıyla (yedinci maddenin ikinci fıkrası, dokuzuncu maddenin birinci fıkrasının son cümlesi ile onuncu maddenin son fıkrası hükümleri saklı kalmak kaydıyla) Tarifenin üçüncü kısmına göre belirlenir.(2) Ancak hükmedilen ücret kabul veya reddedilen miktarı geçemez." düzenlemesi öngörüldüğünden davacı yararına maktu vekalet ücretinin altında vekalet ücreti takdiri, usul ve yasaya aykırı olup bozmayı gerektirir.
+Ne var ki; bu aykırılığın giderilmesi yeniden yargılamayı gerektirmediğinden, karar bozulmamalı, 6100 sayılı Hukuk Muhakemesi Kanunu'nun geçici 3. maddesi yollamasıyla mülga 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu’nun 438. maddesi uyarınca düzeltilerek onanmalıdır.
+SONUÇ:Hüküm fıkrasının 3. bendinin silinerek yerine ''Davacı kendisini vekille temsil ettirdiğinden karar tarihinde yürürlükte bulunan ...'e göre hesaplanan 1.500 TL vekalet ücretinin davalılardan müştereken ve müteselsilen alınarak davacıya verilmesine, davalı ... kendisini vekille temsil ettirdiğinden 500 TL vekalet ücretinin davacıdan alınarak davalıya verilmesine'' yazılmasına ve kararın bu şekilde DÜZELTİLEREK ONANMASINA, aşağıda yazılı temyiz harcının davalı ...'dan alınmasına, 13.01.2015 gününde oybirliğiyle karar verildi.
