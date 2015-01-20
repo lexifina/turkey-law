@@ -1,0 +1,12 @@
+8. Hukuk Dairesi 2014/26041 E. , 2015/1081 K.
+
+"İçtihat Metni"İcra Hukuk Mahkemesi
+DAVA TÜRÜ : İcranın geri bırakılması
+
+Yukarıda tarih ve numarası yazılı Mahkeme kararının müddeti içinde temyizen tetkiki davalı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden Daire'ye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+
+KARAR
+
+1581 sayılı Kanun'un 12. maddesinde “Kooperatiflerin kredi ile ilgili alacak senetleriyle kayıtları ve her türlü taahhütname ve sözleşmeler ortağın oturduğu veya kooperatifin bulunduğu köy veya mahalle ihtiyar heyetleri tarafından parasız olarak tasdik olunur. Bu suretle tasdik olunan senetler ve belgeler İİK’nun 38. maddesinde yazılı belgeler hükmündedir” düzenlemesi mevcuttur. İİK’nun 38. maddesi ise “Mahkeme huzurunda yapılan sulhler, kabuller ve para borcu ikrarını havi resen tanzim edilen noter senetleri ve temyiz kefalet numuneleri ile icra dairesindeki kefaletler, ilamların icrası hakkındaki hükümlere tabidir. Bu maddedeki icra kefaletleri müteselsil kefalet hükmündedir.” düzenlemesini içerdiğinden, takip dayanağı 1581 sayılı Tarım Kredi Kooperatifi borç senedi ilam niteliğindedir.
+Somut olayda, 2595 sayılı Tarım Kredi Kooperatifi müşterek ve müteselsil borç senedi ilamlı icra yolu takibe konulmuş olup, borçlu tarafından 04.08.2003 tarihinde 4876 sayılı Yasa'ya göre borcun yapılandırılması için başvurulduğundan BK'nun 133. madesi (6098 sayılı Borçlar Kanunu'nun 154) gereğince zamanaşımı süresi kesilmiştir. Takibin kesinleşmesinden önceki dönemde işleyecek zamanaşımı süresi İİK'nun 39. maddesine göre 10 yıl olup, bu süre 04.08.2003 tarihinden itibaren takip tarihine kadar olan sürede dolmadığından, Mahkemece ilamın zamanaşımına uğradığı yönündeki itirazın reddine karar verilerek, diğer şikayet nedenlerinin esasının incelenmesi gerekirken somut olaya uygun düşmeyen gerekçelerle takibin zamanaşımı nedeni ile icrasının geri bırakılmasına karar verilmesi isabetsizdir.
+SONUÇ: Alacaklı vekilinin temyiz itirazlarının kabulü ile Mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve 6100 sayılı HMK'nun Geçici 3. maddesi yollamasıyla 1086 sayılı HUMK'nun 428. maddeleri uyarınca BOZULMASINA, taraflarca HUMK'nun 388/4. (HMK m.297/ç) ve İİK'nun 366/3. maddeleri gereğince Yargıtay Daire ilamının tebliğinden itibaren ilama karşı 10 gün içinde karar düzeltme isteğinde bulunulabileceğine 20.01.2015 tarihinde oybirliğiyle karar verilmiştir.
