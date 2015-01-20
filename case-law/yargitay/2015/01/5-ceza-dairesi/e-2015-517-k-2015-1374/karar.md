@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2015/517 E. , 2015/1374 K.
+
+"İçtihat Metni"Tebliğname No : 5 - 2014/260463
+
+Mala zarar verme, konut dokunulmazlığının ihlali, nitelikli hırsızlık ve resmi belgede sahtecilik suçlarından sanık E.. S.. ve suç ortaklarının yapılan yargılanmaları sırasında; Silivri 1. Asliye Ceza Mahkemesiyle İstanbul 53. Asliye Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine, her iki mahkemenin dava dosyaları arasında sanıkları ve suçları yönünden şahsi, hukuki ve fiili irtibat bulunduğu anlaşılmakla davaların birlikte yürütülmesinde yarar görüldüğünden, Silivri 1. Asliye Ceza Mahkemesinin 2009/867 Esas sayılı dava dosyası ile İstanbul 53. Asliye Ceza Mahkemesinin 2009/601 Esas sayılı dava dosyalarının BİRLEŞTİRİLMESİNE, davanın İstanbul 53. Asliye Ceza Mahkemesi dosyası üzerinden yürütülmesine, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 20/01/2015 tarihinde oybirliğiyle karar verildi.
