@@ -1,0 +1,11 @@
+12. Hukuk Dairesi 2014/27339 E. , 2015/1272 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki borçlu tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakim.... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Sair temyiz itirazları yerinde değil ise de;
+Kambiyo senetlerine mahsus haciz yoluyla yapılan takipte borçlunun, sair itirazı yanında takip talebinde istenilen faizin, oranı ile başlangıç tarihinin gösterilmediğini ileri sürerek icra mahkemesine başvurduğu, mahkemece davanın takip edilmemesi sebebiyle açılmamış sayılmasına karar verildiği görülmektedir.
+İİK'nun 18/son maddesinde; "İcra mahkemesi aksine hüküm bulunmayan hallerde şikayet konusu işlemi yapan icra dairesinin açıklama yapmasına ve duruşma yapılmasına gerek olup olmadığını takdir eder; duruşma yapılmasını uygun gördüğü takdirde ilgilileri en kısa zamanda duruşmaya çağırır ve gelmeseler bile gereken kararı verir..." hükmüne yer verilmiştir.
+Somut olayda borçlunun, istenilen faizin oranı ile başlangıç tarihinin takip talebinde gösterilmediği yönündeki başvurusu, İİK'nun 58. maddesi kapsamında şikayet niteliğinde olup, şikayetçi borçlu vekilinin geçerli bir mazeret bildirmemiş ve duruşmaya gelmemiş olması, HMK'nun 150/1. maddesine göre dosyanın işlemden kaldırılmasını ve daha sonra da aynı maddenin 5. fıkrası uyarınca davanın açılmamış sayılmasına karar verilmesini gerektirmez.
+O halde mahkemece, faiz oranı ile başlangıç tarihinin takip talebinde gösterilmediği yönündeki istemin, şikayet niteliğinde olduğu gözetilerek, İİK'nun 18/3.maddesi uyarınca, taraflar gelmeseler bile inceleme yapılıp bu yöndeki şikayetin sonuçlandırılması gerekirken, olayda uygulama yeri olmayan gerekçe ile HMK'nun 150/5. maddesine göre istemin tümü yönünden davanın açılmamış sayılmasına karar verilmesi isabetsizdir.
+SONUÇ : Borçlunun temyiz itirazlarının kısmen kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 20.01.2015 gününde oybirliğiyle karar verildi.
