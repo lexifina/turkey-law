@@ -1,0 +1,16 @@
+8. Ceza Dairesi 2014/26487 E. , 2015/1266 K.
+
+"İçtihat Metni"MAHKEMESİ : Asliye Ceza Mahkemesi
+SUÇ : Karşılıksız yararlanma ve mühür bozma
+HÜKÜM : Hükümlülük
+
+Gereği görüşülüp düşünüldü:
+
+Yargıtay Cumhuriyet Başsavcılığı'nın 6352 sayılı Yasanın geçici 2/2. maddesi uyarınca verilen iade kararı, sadece su hırsızlığı suçundan kurulan hükümle ilgili olup, daha önce mühür bozma suçundan kurulan hüküm ile bu hükme karşı yapılan temyiz başvurusu geçerli olduğundan, sanık müdafiinin 06.10.2009 tarihli mühür bozma ve 09.05.2013 tarihli karşılıksız yararlanma suçlarından kurulan hükümlere yönelik temyiz itirazlarının incelenmesinde;
+I- Sanık hakkında mühür bozma suçundan kurulan hükme yönelik temyiz incelemesinde;
+06.10.2009 tarihinde mühür bozma suçundan doğrudan tayin olunan adli para cezasının miktarına göre hükmün, 5219 sayılı Yasayla değişik CMUK.nun 305. maddesi uyarınca kesin nitelikte olup temyizi olanaklı olmadığından, sanık müdafiinin temyiz isteminin CMUK.nun 317. maddesi gereğince oybirliğiyle (REDDİNE),
+II- Sanık hakkında 14.03.2005 tarihli eylemi nedeniyle karşılıksız yarar- lanma suçundan kurulan hükme ilişkin temyiz incelemesinde;
+5237 sayılı Türk Ceza Kanununun 7, 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri karşısında; sanığa yüklenen suçun yasa maddesinde öngörülen cezalarının türü ve üst sınırı itibariyle tabi olduğu suç tarihinde yürürlükte bulunan ve lehe olan 765 sayılı TCK.nun 102/4 ve 104/2 madde- lerinde belirlenen 7 yıl 6 aylık dava zamanaşımının suç tarihinden hüküm tarihine kadar gerçekleştiği gözetilmeden kamu davasının düşürülmesi yerine yargılamaya devamla yazılı şekilde mahkûmiyet kararı verilmesi,Yasaya aykırı, sanık müdafinin temyiz itirazları bu nedenle yerinde görülmekle sair yönler incelenmeyen hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca (BOZULMASINA), ancak; yeniden yargılama yapılmasını gerektirmeyen bu hususta anılan yasanın 322. mad- desinin verdiği yetkiye dayanılarak karar verilmesi mümkün olduğundan sanık hakkında açılan bu kamu davasının gerçekleşen dava zamanaşımı nedeniyle 765 sayılı TCK.nun 102/4, 104/2 ve CMK.nun 223. maddeleri gözetilerek oybirliğiyle (DÜŞÜRÜLMESİNE),
+III- Sanık hakkında 17.06.2005 ve 31.01.2006 tarihli eylemleri nedeniyle karşılıksız yararlanma suçundan kurulan hükümlere ilişkin temyiz incelemesine gelince;
+Katılan kurumun 17.06.2005 tarihli eylemle ilgili olarak 370,20 TL ve yine 31.01.2006 tarihli eylemle ilgili olarak da 399,78 TL tutarında kaçak tüketim bedeli talebinde bulunduğu ve sanık tarafından yapılan ödemeler ile kurumun zararının tazmin edildiği gözetilerek, 6352 sayılı Yargı Hizmetlerinin Etkinleştirilmesi Amacıyla Bazı Kanunlarda Değişiklik Yapılması ve... İşlenen Suçlara İlişkin Dava ve Cezaların Ertelenmesi Hakkında Kanunun Geçici 2. maddesinin l. fıkrası uyarınca aynı maddenin 2. fıkrası gereğince, ceza verilmesine yer olmadığına karar verilmesi gerektiği gözetilmeden, yazılı şekilde mahkûmiyet kararı verilmesi,
+Yasaya aykırı, sanık müdafiinin temyiz itirazları bu itibarla yerinde görül- müş olduğundan hükümlerin bu sebepden dolayı 5320 sayılı Yasanın 8/1. maddesi uyarın- ca uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi gereğince (BOZULMASI- NA), 20.01.2015 gününde oybirliğiyle karar verildi.
