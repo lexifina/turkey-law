@@ -1,0 +1,6 @@
+8. Hukuk Dairesi 2014/25438 E. , 2015/1044 K.
+
+"İçtihat Metni"Asliye Hukuk Mahkemesi
+DAVA TÜRÜ : Mirasçılık belgesinin iptali
+
+Noterliği'nde düzenlenen 09.02.1993 tarih ve 0293 yevmiye nolu miras sözleşmesine konu 228 parsel sayılı taşınmaza ait tapu kaydının ilk tesis tarihinden itibaren tüm geldi ve gittileriyle birlikte onaylı ve okunaklı suretlerinin Tapu Müdürlüğü'nden getirtilerek dosyasına eklenmesi ve ondan sonra gönderilmesi için Dairenin 18.09.2014 tarih, 2013/23312 Esas, 2014/16432 Karar sayılı geri çevirme yazısıyla istenildiği halde Tapu Müdürlüğü'nden gelen tapu kaydının 228 parsel sayılı taşınmazla bir bağlantısı kurulamamıştır. Bu nedenle Akçadağ Noterliği'nde düzenlenen 09.02.1993 tarih ve 0293 yevmiye nolu miras sözleşmesine konu 228 parsel sayılı taşınmaza ait tapu kaydının ilk tesis tarihinden itibaren tüm geldi ve gittileriyle birlikte onaylı ve okunaklı suretinin yerel Tapu Müdürlüğü'nden istenmesi, yerel Tapu Müdürlüğü'nde ilk tapusuna ulaşılmadığı takdirde kadastro beyannamesinin onaylı fotokopisi eklenmek suretiyle Tapu Kadastro Genel Müdürlüğü Arşiv Dairesi Başkanlığı'ndan istenmesi, yeni bir yazışmaya neden olunmaması için gelen kayıtların mahkeme hakiminin denetiminden geçtikten sonra temyiz incelemesi yapılmak üzere dosyanın geri çevrilmesi için Yerel Mahkeme'ye İADESİNE, 20.01.2015 tarihinde oybirliğiyle karar verildi.
