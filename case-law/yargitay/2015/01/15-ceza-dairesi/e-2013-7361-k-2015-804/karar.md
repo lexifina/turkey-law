@@ -1,0 +1,17 @@
+15. Ceza Dairesi 2013/7361 E. , 2015/804 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Dolandırıcılık, özel belgede sahtecilik
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+Dolandırıcılık suçunun oluşabilmesi için; failin bir kimseyi, kandırabilecek nitelikte hileli davranışlarla hataya düşürüp, onun veya başkasının zararına, kendisine veya başkasına yarar sağlaması gerekmektedir. Hile nitelikli bir yalandır. Fail tarafından yapılan hileli davranış belli oranda ağır, yoğun ve ustaca olmalı, sergileniş açısından mağdurun inceleme olanağını ortadan kaldıracak nitelikte bir takım hareketler olmalıdır. Kullanılan hileli davranışlarla mağdur yanılgıya düşürülmeli ve bu yanıltma sonucu yalanlara inanan mağdur tarafından sanık veya bir başkasına haksız çıkar sağlanmalıdır. Hilenin kandırıcı nitelikte olup olmadığı olaysal olarak değerlendirilmeli, olayın özelliği, fiille olan ilişkisi, mağdurun durumu, kullanılmışsa gizlenen veya değiştirilen belgenin nitelikleri ayrı ayrı nazara alınmalıdır.
+Sanığın, katılan ...'a ait kayıp ya da çalıntı olan nüfus cüzdanının fotokopisini bulduğu, kendi resmini üzerine koyarak tekrar fotokopi çektirdiği, bu fotokopiyi ile katılanın kimlik bilgilerini kullanarak, abonelik sözleşmesini düzenleterek Türk ...’dan sabit telefon hattı çıkarttığı, sonrasında bu hattı kullanmasına rağmen karşılığını ödemediği, sanığın bu şekilde üzerine atılı suçları işlediğinin iddia edildiği olayda,
+1-Sanık hakkında özel belgede sahtecilik suçundan verilen mahkumiyet kararına yönelik temyiz incelemesinde,
+Sanık ve katılan beyanları ile tüm dosya kapsamına göre atılı suçun sanık tarafından işlendiği anlaşılmakla hakkında verilen mahkumiyet kararında bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafinin temyiz itirazlarının reddiyle hükmün ONANMASINA,
+2-Sanık hakkında dolandırıcılık suçundan verilen mahkumiyet kararına yönelik temyiz incelemesinde,
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre sanık müdafinin yerinde görülmeyen sair temyiz itirazlarının reddine, ancak;
+a-Sanığın, abonelik sözleşmesi düzenlenmesi aşamasında katılanın kimlik bilgileri bulunan sahte nüfus cüzdanı fotokopisini kullanması karşısında, eyleminin TCK’nın 158/1-d. maddesinde tanımlanan “Kamu kurum ve kuruluşlarının, kamu meslek kuruluşlarının, siyasî parti, vakıf veya dernek tüzel kişiliklerinin araç olarak kullanılması suretiyle dolandırıcılık” suçunu oluşturacağı gözetilmeden aynı kanunun 157/1 maddesinde düzenlenen basit dolandırıcılık suçundan hüküm kurulması,
+b- Hapis cezası alt sınırdan tayin edildiği halde adli para cezası belirlenirken yeterli ve yasal gerekçe gösterilmeksizin, aynı gerekçeyle tam gün sayısının asgari hadden uzaklaşılması suretiyle belirlenerek sanığa fazla ceza tayini,
+Bozmayı gerektirmiş, sanık müdafisinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün bu nedenlerle, 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, aynı Kanun'un 326/son maddesi uyarınca sonuç ceza miktarı yönünden sanığın kazanılmış haklarının saklı tutulmasına, 20.01.2015 tarihinde oybirliğiyle karar verildi.
