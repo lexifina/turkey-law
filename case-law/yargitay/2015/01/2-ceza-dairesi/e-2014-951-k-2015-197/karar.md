@@ -1,0 +1,9 @@
+2. Ceza Dairesi 2014/951 E. , 2015/197 K.
+
+"İçtihat Metni"MAHKEMESİ : Asliye Ceza Mahkemesi
+SUÇ : Mühür bozma
+
+Dosya incelenerek gereği düşünüldü;
+Dosya içeriğine göre diğer temyiz itirazları yerinde görülmemiştir. Ancak;
+Mühür bozma suçunun oluşması için öncelikle sayacın tutanak tarihinden önce katılan kurum tarafından usulüne uygun olarak mühürlenmiş olması ve kaçak elektrik kullanılması suretiyle de mührün konuluş amacına aykırı davranılmış olması gerekir. Katılan kurumun 17/01/2008 tarihli yazısında suça konu sayacın suç tarihinden önce 04/05/2006 tarihinde mühürlendiğini belirterek mühürleme tutanağı yerine bilgisayar çıktısından ibaret, tutanak niteliği olmayan evrakı gönderdiği anlaşılmakla, öncelikle sayacın kontrol için söküldüğü suç tarihinden önce katılan kurum tarafından mühürlenip mühürlenmediği sorulup, varsa buna dair mühürleme tutanağının denetime olanak verecek şekilde aslı veya onaylı örneği getirtilerek; mühürlendiğinin tespiti halinde kaçak kullanım bulunup bulunmadığının belirlenmesi için, tutanak öncesi ve sonrası en az birer yıllık tüketimler karşılaştırılarak her iki dönem tüketimleri arasında bariz fark bulunup bulunmadığının ve tüketimlerin elektrikle çalışan tüm aletlerden oluşan kurulu güçle uyumlu olup olmadığının tespiti ile mümkün olduğu gözetilerek, mahallinde elektrikçi bilirkişi aracılığıyla keşif yapılarak, sanığın tüketimlerin kurulu güce uygun olup olmadığı ve tutanak öncesi ile sonrası tüketimler arasında bariz fark bulunup bulunmadığı ve kaçak kullanım olup olmadığı hususlarında elektrikçi bilirkişiden rapor alınarak sonucuna göre sanığın hukuki durumunun değerlendirilmesi gerekirken eksik incelemeye ve araştırmaya dayanarak yazılı şekilde karar verilmesi,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün 1412 sayılı CMUK'nın 321. maddesi uyarınca bu sebepten dolayı BOZULMASINA, 20/01/2015 gününde oybirliğiyle karar verildi.
