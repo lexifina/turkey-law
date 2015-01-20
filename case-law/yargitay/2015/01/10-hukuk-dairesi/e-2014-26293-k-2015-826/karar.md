@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2014/26293 E. , 2015/826 K.
+
+"İçtihat Metni"... adına Av. ... ile 1-.... adına Av. .... 2-... ile 3-... adlarına Av. .. 4-... 5-.... 6-... adlarına Av. ..; İhbar Olunan:.. adına Av. .... aralarındaki dava hakkında İş Mahkemesi'nce verilen 21.02.2013 günlü ve 2010/36 Esas ve 2013/124 Karar sayılı hükmün, temyizen incelenmesi davacı Kurum vekili tarafından istenilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+
+19.02.2014 tarihli geri çevirme kararı tam olarak yerine getirilmemiştir. Başka bir geri çevirme kararına meydan vermeksizin, davalı limited şirketin avukatı olduğunu söyleyen Av. ..'dan vekaletname celbedilerek, hak sahiplerine bağlanan gelirin ilk peşin değerleri ve iş kazası nedeniyle sigorta müfettişi veya iş müfettişi tarafından düzenlenen rapor varsa Kurumdan celbedildikten sonra gönderilmek üzerine dosyanın mahalline GERİ ÇEVRİLMESİNE, bu eksiklik giderilip dosya geldikten sonra temyiz itirazlarının incelenmesine, 20.01.2015 gününde oybirliğiyle karar verildi.
