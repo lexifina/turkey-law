@@ -1,0 +1,13 @@
+8. Hukuk Dairesi 2014/26040 E. , 2015/1133 K.
+
+"İçtihat Metni"İcra Hukuk Mahkemesi
+DAVA TÜRÜ : Şikayet
+
+Yukarıda tarih ve numarası yazılı Mahkeme kararının müddeti içinde temyizen tetkiki davacı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden Daire'ye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+
+K A R A R
+
+Şikayet eden borçlu Belediye vekili İcra Mahkemesi'ne başvurusunda; kamulaştırmasız elatmadan kaynaklanan ilama dayalı başlatılan takipte, müvekkili İdare'nin hak ve alacaklarına haciz konulduğunu, 5999 SK'nun Geçici 6.maddesi ve 6111 SK'nun Geçiçi 2.maddesi gereğince kamulaştırmasız el atma nedeniyle hüküm altına alınan tazminatın tahsili için idarelerin mal, hak ve alacaklarının haczedilemeyeceğini açıklayarak dosyadaki tüm hacizlerin kaldırılmasını talep etmiştir.
+Mahkemece; yargılama aşamasında dosya borcunun infaz edildiği ve davaya konu hacizlerin fekkedildiği gerekçesiyle şikayetin konusu kalmadığından esas hakkında hüküm kurulmasına yer olmadığına karar verilmesi üzerine hüküm; şikayetçi borçlu vekili tarafından temyiz edilmiştir.
+Şikayete konu icra takip dosyasına, haciz konulan banka hesabından şikayet tarihinden sonra para gönderildiği, alacaklılara ödendiği ve alacaklı vekilinin hacizlerin kaldırılması talebi üzerine İcra Müdürlüğü'nce ilgili bankaya haczin kaldırılmasına dair yazı yazıldığı anlaşılmaktadır. Haciz nedeniyle hesaptan gelen paranın ödenmesi haczedilmezlik şikayetinin esasının incelenmesine engel değildir. Bu nedenle şikayet nedenleri incelenerek sonucuna göre bir karar verilmesi gerekirken yazılı şekilde hüküm kurulması isabetsizdir.
+SONUÇ: Borçlu vekilinin temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366. ve 6100 sayılı HMK'nun Geçici 3. maddesi yollamasıyla 1086 sayılı HUMK'nun 428. maddeleri uyarınca BOZULMASINA, taraflarca HUMK'nun 388/4. (HMK m.297/ç) ve İİK'nun 366/3. maddeleri gereğince Yargıtay Daire ilamının tebliğinden itibaren ilama karşı 10 gün içinde karar düzeltme isteğinde bulunulabileceğine, 20.01.2015 tarihinde oybirliğiyle karar verildi.
