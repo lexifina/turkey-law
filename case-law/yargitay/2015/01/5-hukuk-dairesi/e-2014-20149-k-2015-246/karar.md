@@ -1,0 +1,15 @@
+5. Hukuk Dairesi 2014/20149 E. , 2015/246 K.
+
+"İçtihat Metni"MAHKEMESİ : Edirne 2. Asliye Hukuk Mahkemesi
+TARİHİ : 07/02/2014
+NUMARASI : 2013/139-2014/53
+
+Taraflar arasındaki 4650 sayılı Yasa ile değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davacı idare adına tescili davasının kabulüne dair verilen yukarıda tarih ve numaraları yazılı hükmün duruşmalı olarak Yargıtay’ca incelenmesi taraf vekillerince verilen dilekçeler ile istenilmiş olmakla, duruşma için belirlenen 20.01.2015 günü temyiz eden davacı idare vekilinin yüzüne karşı; usulüne göre çağrı kağıdı gönderilmesine rağmen gelmediğinden temyiz eden davalı vekilinin yokluğunda duruşmaya başlanarak davacı idare vekilinin sözlü açıklamaları dinlendikten ve dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü.
+- K A R A R -
+Mahkemece bozma ilamına uyulmuşsa da gerekleri tam olarak yerine getirilmemiştir.Şöyle ki;
+1- Arsa niteliğindeki taşınmaza değer biçilirken Kamulaştırma Kanununun 11/1-g kamulaştırma gününden önceki özel amacı olmayan, dava konusu taşınmaza yakın yerlerden, yakın tarihli ve benzer yüzölçümlü satışlar emsal alınıp, üstünlük oranlaması da yapılarak hesaplaması zorunlu olduğu halde, raporu hükme esas bilirkişi kurulunca emsal kabul edilen taşınmazlardan 1915 ada, 6 parsele ilişkin satış çok eski tarihli olduğu gibi, diğer emsaller de kamulaştırma sonucu oluşan bedeller olduğundan alınan rapor geçersizdir.
+Bu nedenle, taraflara dava konusu taşınmaza yakın bölgeden, benzer yüzölçümlü ve yakın tarihli satışları bildirmeleri için imkan tanınması, lüzumu halinde resen emsal celbi yoluna gidilmesi ve yeniden oluşturulacak bilirkişi kurulu ile keşif yapılarak rapor alınması ve değerlendirme tarihi olan 2010 yılında dava konusu taşınmaz ile bilirkişi kurulunca emsal kabul edilecek taşınmazların, satışına ilişkin belgeler ilgili Tapu Sicil Müdürlüğünden, Arsa Metrekare Rayiç Bedeli Takdir Komisyonu tarafından belirlenen emlak vergisine esas olan m2 değerleri de ilgili Belediye Başkanlığı Emlak Vergi Dairesinden istenip, dava konusu taşınmazın emsal taşınmazlara göre üstünlük oranı yönünden bilirkişi kurulu raporu da denetlenerek, sonucuna göre hüküm kurulması gerekirken, geçersiz bilirkişi raporu esas alınarak karar verilmesi,
+2- Kamulaştırma bedeline uygulanacak faizin başlangıç tarihinin dava tarihinden 4 ay sonrası olan 18.01.2011 günü olması gerekirken daha sonraki bir tarihten faiz işletilmeye başlanılması,
+3- Mahkemece verilen hüküm bozma ile ortadan kalktığından tescil yönünden yeniden hüküm kurulması gerektiğinin düşünülmemesi,
+Doğru görülmemiştir.
+Taraf vekillerinin temyiz itirazları yerinde olduğundan, hükmün belirtilen nedenlerle karar düzeltme yolu açık olmak üzere BOZULMASINA, taraflardan peşin alınan temyiz harçlarının istenildiğinde iadesine ve temyize başvurma harçlarının Hazineye irad kaydedilmesine, temyiz eden davacı idare yararına yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi uyarınca takdir olunan 1.100,00-TL. vekalet ücretinin karşı tarafa yükletilmesine, 20.01.2015 gününde oybirliğiyle karar verildi.
