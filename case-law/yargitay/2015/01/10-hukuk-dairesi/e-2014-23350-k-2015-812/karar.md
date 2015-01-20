@@ -1,0 +1,7 @@
+10. Hukuk Dairesi 2014/23350 E. , 2015/812 K.
+
+"İçtihat Metni"Mahkemesi : İş Mahkemesi
+Dava, rücuan tazminat istemine ilişkindir.
+Mahkemece, bozma üzerine konusuz kalan dava hakkında karar verilmesine yer olmadığına karar verilmiştir.
+Hükmün, davacı Kurum, davalılardan....'ın avukatları tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik tarafından düzenlenen raporla dosyadaki kâğıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+Dosyadaki yazılara, kararın bozmaya uygun bulunmasına dayandığı delillerle kanunî gerektirici sebeplere ve özellikle, İİK,nun 40/2.maddesinde; "Bir ilam hükmü icra edildikten sonra bölge adliye mahkemesince kaldırılır veya yeniden esas hakkında karar verilir ya da Yargıtayca bozulup da aleyhine icra takibi yapılmış olan kimsenin hiç veya o kadar borcu olmadığı kesin bir ilamla tahakkuk ederse, ayrıca hükme hacet kalmaksızın icra tamamen veya kısmen eski hâline iade olunur" hükmü gereğince, bozulan ilama dayalı olarak yapılan icra takibi kapsamında vekalet ücreti ve yargılama giderine ilişkin olarak yapılan ödemelerin infaz sırasında gözetilmesinin mümkün bulunmasına göre yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun olan hükmün ONANMASINA, aşağıda yazılı temyiz harcının davalılardan .... ve ...'dan alınmasına, 13.01.2015 gününde oybirliğiyle karar verildi.
