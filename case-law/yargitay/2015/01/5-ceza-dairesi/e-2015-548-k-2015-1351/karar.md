@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2015/548 E. , 2015/1351 K.
+
+"İçtihat Metni"Tebliğname No : 5 - 2014/258941
+
+Uyuşturucu veya uyarıcı madde ticareti yapma veya sağlama suçundan sanık Ö.. A..'ın yapılan yargılanması sırasında; İstanbul(kapatılan) 22. (TMK'nın 10. maddesi ile görevli) Ağır Ceza Mahkemesiyle İstanbul Anadolu Çocuk Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve İstanbul(kapatılan) 22. (TMK'nın 10. maddesi ile görevli) Ağır Ceza Mahkemesi kararındaki gerekçe ile 06/03/2014 tarihli 6526 sayılı Yasanın 1. maddesi hükmüne göre Terörle Mücadele Kanununun 10. maddesi uyarınca görevlendirilen Ağır Ceza Mahkemelerinin kaldırılmış olması karşısında, yerinde görülmeyen İstanbul Anadolu Çocuk Ağır Ceza Mahkemesinin 29/05/2014 gün ve 2013/326 E. 2014/167 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 20/01/2015 tarihinde oybirliğiyle karar verildi.
