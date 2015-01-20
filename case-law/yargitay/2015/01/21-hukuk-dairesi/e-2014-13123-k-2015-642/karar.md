@@ -1,0 +1,16 @@
+21. Hukuk Dairesi 2014/13123 E. , 2015/642 K.
+
+"İçtihat Metni"MAHKEMESİ :İş Mahkemesi
+
+Davacı, iş kazası sonucu maluliyetinden doğan maddi ve manevi tazminatın ödetilmesi davasının yapılan yargılaması sonunda; bozmaya uyarak ilamda yazılı nedenlerle 376.763,30-TL maddi tazminatın yasal faiziyle birlikte davalıdan alınarak davacıya verilmesine ilişkin hükmün süresi içinde temyizen incelenmesi taraf vekillerince istenilmesi ve davalı vekilince de duruşma talep edilmesi üzerine dosya incelenerek işin duruşmaya tabi olduğu anlaşılmış ve duruşma için 20/01/2015 Salı günü tayin edilerek taraflara çağrı kağıdı gönderilmişti. Duruşma günü davalı vekili Avukat ... ile karşı taraf vekili ... geldiler. Duruşmaya başlanarak hazır bulunan Avukatların sözlü açıklamaları dinlendikten sonra duruşmaya son verilerek aynı gün Tetkik Hakimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okundu, işin gereği konuşulup düşünüldü, ve aşağıdaki karar tespit edildi.
+
+K A R A R
+
+1-Dosyadaki yazılara, hükmün uyulan önceki Yargıtay bozma ilamına uygun biçimde verilmiş olmasına, bozma ile kesinleşen ve karşı taraf yararına kazanılmış hak durumunu oluşturan yönlerin yeniden incelenmesine hukukça ve yasaca cevaz bulunmamasına göre, davalının tüm, davacının aşağıdaki bendin kapsamı dışındaki diğer temyiz itirazlarının reddine,
+2-Dava 16.06.2007 tarihinde meydana gelen iş kazası sonucu yardıma muhtaç % 100 oranında sürekli iş göremezliğe uğrayan sigortalının ek dava ile bakiye maddi tazminat istemine ilişkindir.
+Mahkemece, bakıcı giderinden takdiri indirim yapılması gerektiğine ilişkin Dairemiz bozma ilamına uyularak yapılan yargılama sonunda, bakıcı giderinden % 50 oranında takdiri indirim uygulanmak suretiyle maddi tazminat isteminin kısmen kabulüne karar verilmiş ve bu karar süresinde davacı ve davalı taraf vekillerince temyiz olunmuştur.
+Mahkemenin maddi tazminatın belirlenmesine dair kararı isabetlidir. Ancak, maddi tazminat isteminin kısmen reddi bakım giderine uygulanan takdiri indirimden kaynaklandığı ve davacının dava açarken bu hususu bilebilmesi mümkün bulunmadığı halde, maddi tazminatın kısmen reddi nedeniyle, reddolunan bölüm üzerinden davalı yararına avukatlık ücreti takdir edilmesi usul ve yasaya aykırı olup bozma nedenidir
+Ne var ki, bu yanlışlığın giderilmesi yeniden yargılama yapılmasını gerektirmediğinden HUMK’nun 438/7. maddesi uyarınca hüküm bozulmamalı düzeltilerek onanmalıdır.
+SONUÇ: Yukarıda açıklanan nedenlerle hüküm fıkrasının 6. bendinde yazılı bulunan “Hüküm tarihinde yürürlükte bulunan Av. As. Üc. Tarifesinin 12. Maddesi uyarınca reddedilen maddi tazminat miktarı üzerinden hesaplanan 10.253,49-TL vekalet ücretinin davacıdan tahsili ile davalıya verilmesine” rakam ve sözcüklerinin silinmesine, yerlerine “Maddi tazminat isteminin kısmen reddi, bakım giderine uygulanan takdiri indirimden kaynaklanmasına ve davacının dava açarken bu hususu bilebilmesinin mümkün bulunmamasına göre, maddi tazminatın kısmen reddi nedeniyle davalı yararına avukatlık ücreti verilmesine yer olmadığına,” rakam ve sözcüklerinin yazılmasına ve hükmün bu düzeltilmiş şekli ile ONANMASINA, davacı yararına takdir edilen 1.100,00-TL duruşma Avukatlık parasının karşı tarafa yükletilmesine, aşağıda yazılı temyiz harcının temyiz eden taraflardan davalıya yükletilmesine, 20/012015 gününde oybirliği ile karar verildi.
+
+.
