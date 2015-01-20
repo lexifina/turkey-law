@@ -1,0 +1,11 @@
+6. Ceza Dairesi 2012/23061 E. , 2015/433 K.
+
+"İçtihat Metni"MAHKEMESİ : Çocuk Ağır Ceza Mahkemesi
+SUÇ : Yağma
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya görüşüldü:
+5237 sayılı TCK'nın 150.maddesinin 2.fıkrasındaki “malın değerinin azlığı” kavramının, 765 sayılı TCK.nın 522.maddesindeki “hafif” veya “pek hafif” ölçütleriyle her iki maddenin de cezadan indirim olanağı sağlaması dışında benzerliği bulunmadığı, “değerin azlığının” 5237 sayılı Yasaya özgü ayrı ve yeni bir kavram olduğu, Yasa koyucunun amacı ile suçun işleniş biçimi, olayın özelliği ve sanığın özgülenen kastı da gözetilmek suretiyle, daha çoğunu alma olanağı varken yalnızca gereksinimi kadar ve değer olarak da gerçekten az olan şeylerin alınması durumunda, yasal ve yeterli gerekçeleri de açıklanarak uygulanabileceği gözetilmeden, 150.maddenin 2.fıkrasına sevk amacının dışında yorumlar getirilerek cezadan indirim yapılması, karşı temyiz bulunmadığından bozma nedeni yapılmamış,
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve Hakimler Kurulunun takdirine göre; suçun sanıklar tarafından işlendiğini kabulde usul ve yasaya aykırılık bulunmadığı anlaşıldığından, diğer temyiz itirazları yerinde görülmemiştir.
+Ancak;
+Mahkemece 5271 sayılı Yasa’nın 150/3. maddesi uyarınca, sanığın savunmasını yapmak üzere zorunlu savunmanın görevlendirilmesi nedeniyle, savunmana ödenen avukatlık ücretinin, Avrupa İnsan Hakları Sözleşmesi’nin 6/3-c maddesindeki düzenlemeye açıkça aykırı olarak, sanıklara yargılama gideri olarak yükletilmesine karar verilmesi,
+Bozmayı gerektirmiş, o yer Cumhuriyet Savcısının sanıklar lehine temyiz itirazı bu itibarla yerinde görülmüş olduğundan, hükmün açıklanan nedenle isteme uygun olarak BOZULMASINA, bozma nedeni yeniden yargılama yapılmasını gerektirmediğinden, 5320 sayılı Yasanın 8/1. maddesi aracılığıyla CMUK’nın 322. maddesinin verdiği yetkiye dayanılarak, hüküm fıkrasından "savunman ücretinin sanıklardan alınarak hazineye gelir kaydına" ilişkin bölümün çıkarılması suretiyle, eleştiri dışında diğer yönleri usul ve Yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 20.01.2015 tarihinde oybirliğiyle karar verildi.
