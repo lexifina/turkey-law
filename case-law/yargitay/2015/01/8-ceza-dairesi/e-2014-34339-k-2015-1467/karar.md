@@ -1,0 +1,10 @@
+8. Ceza Dairesi 2014/34339 E. , 2015/1467 K.
+
+"İçtihat Metni"
+6136 sayılı Yasaya aykırılık suçundan sanık ... hakkında 14.10.2010 tarihli verilen hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldı- rılarak hükmün açıklanmasına ve 6136 sayılı Yasanın 15/1. madde ve fıkrası uyarınca hükümlülüğüne dair; ... Sulh Ceza Mahkemesinin 19.11.2013 gün, 2013/564 esas, 2013/808 karar sayılı hükmün süresi içinde Yargıtay'ca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı C.Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+
+Gereği görüşülüp düşünüldü:
+Denetim süresi içinde kasten yeni bir suç işleyen sanık hakkında açıklanan hükümde, CMK.nun 231/11. madde ve fıkrasına aykırı olarak, hapis cezasının adli para cezasına çevrilmesine karar verilmesi aleyhe temyiz olmadığından bozma nedeni yapıl- mamıştır.
+Yapılan duruşmaya, toplanıp karar yerinde gösterilen kanıtlara, mahkeme- nin yargılama sonuçlarına uygun olarak oluşan kanaat ve takdirine göre sanığın yerinde görülmeyen sair temyiz itirazlarının reddine, ancak:
+Sanık hakkında suç tarihi itibariyle hükmolunan temel adli para cezasının, 5252 sayılı Yasanın 5/2. madde ve fıkrası uyarınca 450 Lira olması gerektiği gözetilmeden, sanığın aleyhine olacak şekilde suç tarihinden sonra yürürlüğe giren 5728 sayılı Yasa ile değişik 15/1. maddesi uyarınca fazla adli para cezası tayini,
+Yasaya aykırı ise de, yeniden yargılama yapılmasını gerektirmeyen bu hususların, 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nun 322. maddesi gereğince düzeltilmesi mümkün bulunduğundan, sanık hakkın- da kurulan hükümde hapis cezası yanında tayin olunan adli para cezasına esas alınan ''25 tam gün sayılı ile'' ibaresi çıkarılarak ''450 TL'', TCK.nun 62. maddesinin uygulanması sonucu belirlenen ''20 tam gün sayısı ile '' ibaresi yerine ''375 TL'' yazılması ve TCK.nun 52/2. maddesinin uygulanmasına ilişkin kısmın çıkarılması suretiyle sair yönleri usul ve yasaya uygun olan hükmün (DÜZELTİLEREK ONANMASINA), 21.01.2015 gününde oybirliğiyle karar verildi.
