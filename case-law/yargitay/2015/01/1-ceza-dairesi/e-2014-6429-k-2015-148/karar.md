@@ -1,0 +1,7 @@
+1. Ceza Dairesi 2014/6429 E. , 2015/148 K.
+
+"İçtihat Metni"Ağır Ceza Mahkemesi
+SUÇ : Kasten öldürmeye teşebbüs
+
+1) Sanığın mağdur......., sol omuz başı ve sırtta kurşun yarası olacak şekilde bir mermi çekirdeği isabetiyle tabanca ile yaraladığı, yumuşak doku seyirli yaralanması nedeniyle mağdurun hayati tehlike geçirmediği ancak, kişi üzerindeki etkisinin basit tıbbi müdahale ile giderilebilecek ölçüde hafif nitelikte olmadığının belirlendiği anlaşılmakla, teşebbüs nedeniyle 9 yıldan 15 yıla kadar hapis cezası öngören 5237 sayılı TCK’nun 35.maddesi uyarınca yapılan uygulama sırasında, zarar ve tehlikenin ağırlığı birlikte değerlendirilerek makul ceza belirlenmesi yerine oluşa uygun olmayacak şekilde alt sınırdan cezaya hükmedilmesi, aleyhe temyiz bulunmaması ve CMUK’nun 326/son maddesinin uygulanması nedeniyle bozma sebebi yapılmamıştır.
+2) Toplanan deliller karar yerinde incelenip, sanık ....... mağdur ........ kasten öldürmeye teşebbüs suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suç niteliği tayin, tahrike ve takdire ilişen cezayı azaltıcı sebeplerin nitelik ve derecesi takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre bozma üzerine verilen hükümde eleştiri nedeni dışında isabetsizlik görülmemiş olduğundan sanık müdafiinin TCK’nun 50, 51 ve CMK’nun 231. maddelerinin uygulanması gerektiğine vesaireye yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle hükmün tebliğnamedeki düşünce gibi (ONANMASINA), 21/01/2015 gününde oybirliği ile karar verildi.
