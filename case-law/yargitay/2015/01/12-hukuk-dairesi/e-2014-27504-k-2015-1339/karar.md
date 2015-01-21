@@ -1,0 +1,11 @@
+12. Hukuk Dairesi 2014/27504 E. , 2015/1339 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki borçlu tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi.... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Alacaklı tarafından borçlu aleyhine başlatılan genel haciz yolu ile takipte borçlunun emekli maaşına konulan haczin kaldırılması istemi ile icra mahkemesine başvurduğu, mahkemece, şikayetin reddine karar verildiği anlaşılmaktadır.
+5510 sayılı Kanun'un 106. maddesi gereğince halen yürürlükte olan 506 Sayılı Kanunun geçici 20. maddesi kapsamında kurulan sandıklar, 09.03.1983 gün ve 1983/1-1 sayılı İçtihadı Birleştirme Kararında da açıkça belirtildiği gibi,....,...ve .... gibi sosyal güvenlik kuruluşlarındandır.
+Geçici 20. madde kapsamındaki sandıklar; bağlı bulundukları kuruluşların personeli ile ilgili olarak, 506 Sayılı Kanun'un sistematiği içinde.... Kurumu'nun yüklendiği görevleri ve sağladıkları hakları yerine getirmek üzere kuruldukları için, sosyal güvenlik hukukunun temel ilkelerinin bu sandıklar için de geçerli olduğunun kabulü gerekir. Bu nedenle 506 Sayılı Kanunun geçici 20. maddesi kapsamında kurulan sandıklarca bağlanan aylıkların 5510 sayılı Yasanın 93/1. maddesi uyarınca haczi mümkün değildir. Ancak Geçici 20. madde kapsamında kurulmayan sandıklardan alınan maaşların ise haczi mümkündür.
+Somut olayda, borçlunun.... Memur ve Hizmetlileri.... ve ... aldığı emekli maaşına haciz uygulandığı görülmektedir.
+O halde, mahkemece, borçlunun maaş aldığı vakıf sandığının statüsü incelenerek, Yargıtay denetimine elverişli bilgi ve belge toplanarak, yukarıda yapılan açıklamalar doğrultusunda haczedilmezlik şikayeti hakkında bir karar verilmesi gerekirken, eksik inceleme ve yazılı gerekçe ile istemin reddi isabetsizdir.
+SONUÇ : Borçlunun temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366. ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 21/01/2015 gününde oybirliğiyle karar verildi.
