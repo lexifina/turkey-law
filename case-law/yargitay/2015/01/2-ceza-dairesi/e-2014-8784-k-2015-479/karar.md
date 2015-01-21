@@ -1,0 +1,9 @@
+2. Ceza Dairesi 2014/8784 E. , 2015/479 K.
+
+"İçtihat Metni"MAHKEMESİ : Asliye Ceza Mahkemesi
+SUÇ : Karşılıksız yararlanma, mühür bozma
+
+Dosya incelenerek gereği düşünüldü;
+Diğer temyiz itirazları yerinde görülmemiştir. Ancak;
+1- 02/07/2012 tarihinde kabul edilerek, 28344 sayılı Resmi Gazetede yayımlanan ve 05/07/2012 tarihinde yürürlüğe giren 6352 sayılı Yargı Hizmetlerinin Etkinleştirilmesi Amacıyla Bazı Kanunlarda Değişiklik Yapılması ve Basın Yoluyla İşlenen Suçlara İlişkin Dava ve Cezaların Ertelenmesi Hakkında Kanun'un geçici 2. maddesinin 1. fıkrası uyarınca aynı maddenin 2. fıkrası gereğince, karşılıksız yararlanma suçu yönünden şikayetçi kurumun zararını tazmin etmesi halinde sanık hakkında ceza verilmesine yer olmadığına karar verilmesi gerektiği gözetilerek, sanığın kurum zararını giderip gidermediği yeniden sorularak, gidermediğinin tespiti halinde, kaçak kullanılan su miktarı vergi ve ceza hesaba katılmadan bilirkişiye hesaplattırılarak, sanığa, "şikayetçi kurumun (bilirkişi tarafından hesaplanan) zararını gidermesi halinde 6352 sayılı Kanun'un geçici 2/2. maddesi gereğince hakkında ceza verilmesine yer olmadığına karar verileceğine" dair bildirimde bulunularak sonucuna göre hukuki durumunun belirlenmesi gerektiği gözetilmeden, yazılı şekilde karar verilmesi,
+2- Kaçak su tespit tutanağına konu su sayacının suç tarihinden önce mühürlenip mühürlenmediği katılan kurumdan sorulup, varsa mühürleme tutanağı getirtilip, denetime olanak sağlayacak şekilde dosyaya konularak sonucuna göre sanığın hukuki durumunun değerlendirilmesi gerekirken eksik araştırma ve inceleme sonucu sanığın mühür bozma suçundan mahkumiyetine karar verilmesi Bozmayı gerektirmiş, temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı istem gibi BOZULMASINA, 21/01/2015 gününde oybirliğiyle karar verildi.
