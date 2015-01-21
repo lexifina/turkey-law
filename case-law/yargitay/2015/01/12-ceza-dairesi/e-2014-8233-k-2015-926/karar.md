@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2014/8233 E. , 2015/926 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : 2863 sayılı Kanuna aykırılık
+Hüküm : 2863 sayılı Kanun'un 74/2, 5237 sayılı TCK'nın 62, 50/1-a, 52/2-4. maddeleri gereğince mahkumiyet
+
+2863 sayılı Kanuna aykırılık suçundan sanıkların mahkumiyetlerine ilişkin hüküm, sanıklar tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Suç tarihinde, sanıkların, haklarında hükmün açıklanmasının geri bırakılmasına karar verilen ... ve ...'le fikir ve eylem birliği içerisinde hareket ederek, 2863 sayılı Kanun'un 6. maddesi kapsamında korunması gerekli taşınmaz kültür varlığı niteliğine haiz olmayan, ... kasabası, .... mahallesi, ... mevkiinde bulunan arazide, 1 m2 ölçülerinde, 15-20 cm derinliğinde bir çukur kazdıklarının anlaşılması karşısında, atılı eylemin 2863 sayılı Kanun'ın 74/1-2. cümlesinde düzenlenen suça teşebbüs aşamasında kaldığı gözetilmeksizin, araştırma suçunu oluşturduğundan bahisle yazılı şekilde hüküm kurulup, eksik ceza tayini, aleyhe temyiz bulunmadığından, bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre sanıkların, beraatlerine karar verilmesi gerektiğine ilişkin temyiz itirazlarının reddine, ancak;
+Sanıklar hakkında tayin edilen adli para cezasına ilişkin olarak TCK'nın 52/4. maddesi gereğince ödenmeyen adli para cezasının hapse çevrileceğinin ihtar edilmesi ile yetinilmesi yerine, infaz aşamasında nazara alınması gereken 5275 sayılı Kanunun 106/3. maddesi gereğince ihtarına karar verilmesi,
+Kanuna aykırı olup, hükmün bu nedenle 5320 sayılı Kanun'un 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK' un 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılamayı gerektirmeyen bu konuda aynı Kanun'un 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden, sanıklar hakkında kurulan hükmün 9. paragrafındaki, “5275 sayılı Ceza ve Güvenlik Tedbirlerinin İnfazı Hakkında Kanun'un 106/3. maddesi ve” ibaresinin çıkarılması suretiyle sair yönleri usul ve kanuna uygun olan hükmün DÜZELTİLEREK ONANMASINA, 21/01/2015 tarihinde oybirliğiyle karar verildi.
