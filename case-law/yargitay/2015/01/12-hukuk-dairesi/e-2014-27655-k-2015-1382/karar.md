@@ -1,0 +1,11 @@
+12. Hukuk Dairesi 2014/27655 E. , 2015/1382 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki alacaklı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi.... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+Alacaklı tarafından borçlu aleyhine genel haciz yolu ile ilamsız takip başlatıldığı, borçlunun icra mahkemesine başvurusunda, ödeme emrinin usulsüz tebliğ edildiğini ileri sürerek ödeme emri tebliğ tarihinin düzeltilmesini talep ettiği, mahkemece davanın kabulüne karar verildiği görülmüştür.
+6100 sayılı HMK.'nun 297.maddesinin 2. fıkrasında; hükmün sonuç kısmında, gerekçeye ait herhangi bir söz tekrar edilmeksizin, taleplerden her biri hakkında verilen hükümle, taraflara yüklenen borç ve tanınan hakların, sıra numarası altında; açık, şüphe ve tereddüt uyandırmayacak şekilde gösterilmesinin zorunlu olduğu ifade edilmiştir .
+Borçlunun icra mahkemesine başvurusu, ödeme emri tebliğ işleminin usulsüzlüğüne ilişkin şikayet olup tebliğ işleminin usulune uygun olması halinde şikayetin reddine,usulsüz olduğunun belirlenmesi halinde ise 7201 sayılı Tebligat Kanunu'nun 32. maddesi uyarınca tebliğ tarihinin düzeltilmesine karar verilmesi gerekmektedir.
+Somut olayda, borçlunun tebligat usulsüzlüğü şikayeti üzerine mahkemece "davanın kabulüne”şeklinde karar verilmiş olup, hüküm kısmının şüphe ve tereddüde yer vermeyecek biçimde açık olmadığı ve dolayısıyla kararın infaz kabiliyetinin bulunmadığı anlaşılmaktadır.
+Mahkemece, yukarıda açıklanan yasa hükmü uyarınca hüküm altına alınan hususlar şüphe ve tereddüte yer vermeyecek şekilde açık olarak belirtilmek suretiyle hüküm kurulması gerekirken "davanın kabulüne" şeklinde karar vermekle yetinilmesi isabetsiz olup kararın belirtilen nedenle bozulması gerekmiştir.
+SONUÇ :Mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK'nun 428. maddeleri uyarınca re'sen (BOZULMASINA), bozma nedenine göre alacaklının temyiz itirazlarının bu aşamada incelenmesine yer olmadığına, peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 21.01.2015 gününde oybirliğiyle karar verildi.
