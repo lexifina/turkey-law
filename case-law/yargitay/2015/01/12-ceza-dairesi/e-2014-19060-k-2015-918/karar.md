@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2014/19060 E. , 2015/918 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm : Sanık ... hakkında TCK'nın 85/1, 62/1, 51/1-3. maddeleri gereğince mahkumiyet
+Sanık ... hakkında 85/1, 62/1, 50/4, 50/1-a,52/2-4. maddeleri gereğince mahkumiyet
+
+Taksirle öldürme suçundan sanıkların mahkumiyetlerine ilişkin hükümler, katılan vekili ve sanıklar müdafileri tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanıklar ... ve ... arasında akdedilen 24/05/2006 tarihli sözleşme ile ...'na ait olan inşaatın ince ve kalın sıva işini üstlenen ...'nın işçisi olan ...'nın olay günü belirtilen inşaatın dış cephe sıvasını yaparken, asma iskeleden düşerek ölmesi ile sonuçlanan olayda, sanık ...'nın alt işveren olarak, iskeleyi güvenli bir şekilde kurması, iskelede çalışacak olan ölene baret ve emniyet kemeri vererek, bunları kullanmasını sağlaması, öleni işin riskleri konusunda bilgilendirmesi gerekirken, iş güvenliğini tamamen ölenin insiyatifine bıraktığı, sanık ...'nun ise asıl işveren olarak, yapılan işe ilişkin iş güvenlik önlemlerinin alınmasını denetlemediği gibi, kendi yerine, yapılan işi denetlemekle görevli, konusunda uzman bir şantiye şefi de görevlendirmeyip, bu şekilde üzerine düşen denetim yükümlüğünü ihmal ettiği, bu kapsamda sanıkların meydana gelen olayda kusurlarının bulunduğunun tüm dosya kapsamı ile sabit olduğu, anlaşılmakla,
+Bozma ilamına uyularak yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre katılan vekilinin, sanıklar hakkında daha fazla ceza tayin edilmesi gerektiğine, sanık ... müdafinin, sanığın eylemi ile ölüm arasında illiyet bağının bulunmadığına, bu nedenle beraatine karar verilmesi gerektiğine, sanık .... müdafinin, sanığın sadece çalışacak kişileri temin ettiğine ve kusur isnat edilebilecek olsa dahi bu kusurun tali nitelikte olduğuna ilişkin temyiz itirazlarının reddiyle, sanıkların mahkumiyetlerine ilişkin hükümlerin isteme uygun olarak ONANMASINA, 21/01/2015 tarihinde oybirliğiyle karar verildi.
