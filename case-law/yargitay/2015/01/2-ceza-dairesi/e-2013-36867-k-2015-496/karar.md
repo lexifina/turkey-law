@@ -1,0 +1,10 @@
+2. Ceza Dairesi 2013/36867 E. , 2015/496 K.
+
+"İçtihat Metni"MAHKEMESİ : Asliye Ceza Mahkemesi
+SUÇ : Mühür bozma
+
+Dosya incelenerek gereği düşünüldü:
+6352 sayılı Kanun'un geçici 2. maddesinin l. fıkrası uyarınca aynı maddenin 2. fıkrasına göre işlem yapılması için 21.07.2012 tarihinde dosyanın dairemizce mahkemesine iade edilmesi işleminin, elektrik enerjisi hakkında hırsızlık suçundan kurulan hükümle ilgili olup daha önce mühür bozma suçundan kurulan hüküm ile bu hükme karşı yapılan temyiz başvuruları geçerli olduğundan ve iade edilen elektrik enerjisi hakkında hırsızlık suçunun mahkemesince tefrik edilerek ayrı esasa kaydedildiği, elektrik enrejisi hakkında hırsızlık suçundan verilen karar temyiz edilmeden kesinleştiğinin anlaşılması karşısında sanığın mühür bozma suçundan 17.06.2008 tarihinde verilen kararlara yönelik temyizi üzerine yapılan incelemede;
+Dosya içeriğine göre, sair temyiz itirazları yerinde görülmemiştir. Ancak
+Yargıtay Ceza Genel Kurulu’nun 03.02.2009 tarih ve 2008/11-250 esas- 2009/13 karar sayılı kararında da kabul edildiği gibi, hükmün açıklanmasının geri bırakılmasına karar verilmesinde dikkate alınacak zararda, mahkemece kanaat verici basit bir araştırma ile belirlenecek maddi zararların esas alınması, manevi zararların bu kapsama dahil edilmemesi gerektiği, atılı mühür bozma suçundan doğan herhangi bir maddi zararın gerçekleşmediği gibi katılanın da tazminat talebinde bulunmadığı gözetilerek, sabıkasız olan sanık hakkında CMK'nın 231. maddesinin 6. fıkrasının (b) bendinde belirtilen “sanığın kişilik özellikleri ile duruşmadaki tutum ve davranışları göz önünde bulundurularak yeniden suç işlemeyeceği hususunda kanaate varılması” koşulunun oluşup oluşmadığı değerlendirilerek sonucuna göre hukuki durumunun belirlenmesi gerekirken, “zararın giderilmemesi” biçimindeki yasal olmayan gerekçeyle sanık hakkında mühür bozma suçundan kurulan hükmün açıklanmasının geri bırakılmasına yer olmadığına karar verilmesi,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı BOZULMASINA, 21.01.2015 gününde oybirliğiyle karar verildi.
