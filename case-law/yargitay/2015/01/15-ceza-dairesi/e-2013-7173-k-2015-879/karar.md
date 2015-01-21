@@ -1,0 +1,14 @@
+15. Ceza Dairesi 2013/7173 E. , 2015/879 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Nitelikli dolandırıcılık
+HÜKÜM : Beraat
+
+Dosya incelenerek gereği düşünüldü;
+Dolandırıcılık suçunun oluşabilmesi için;
+Failin bir kimseyi, kandırabilecek nitelikte hileli davranışlarla hataya düşürüp, onun veya başkasının zararına, kendisine veya başkasına yarar sağlaması gerekmektedir. Hile nitelikli bir yalandır. Fail tarafından yapılan hileli davranış belli oranda ağır, yoğun ve ustaca olmalı, sergileniş açısından mağdurun inceleme olanağını ortadan kaldıracak nitelikte bir takım hareketler olmalıdır. Kullanılan hileli davranışlarla mağdur yanılgıya düşürülmeli ve bu yanıltma sonucu yalanlara inanan mağdur tarafından sanık veya bir başkasına haksız çıkar sağlanmalıdır. Hilenin kandırıcı nitelikte olup olmadığı olaysal olarak değerlendirilmeli, olayın özelliği, fiille olan ilişkisi, mağdurun durumu, kullanılmışsa gizlenen veya değiştirilen belgenin nitelikleri ayrı ayrı nazara alınmalıdır.
+TCK'nın 158/1-e bendinde belirtilen, kamu kurum ve kuruluşlarının zararına olarak dolandırıcılık suçunun işlenmesi,nitelikli hal kabul edilmiştir. Hangi kurum ve kuruluşların, kamusal nitelik taşıdığı, o kurumun kadro bakımından bağlı olduğu durumu düzenleyen mevzuata göre belirlenir. Bu nitelikli halin oluşması için,eylemin kamu kurum ve kuruluşlarının mal varlığına zarar vermek amacıyla işlenmesi gerekir.
+Zarar vermek, kamu kurum ve kuruluşlarından hakkı olmayan bir parayı almak yada bir borcu geri vermemek şeklinde olabilir. Bu suçun zarar göreni kamu kurum ve kuruluşunun tüzel kişiliğidir. Kamu kurum ve kuruluşlarının zarar görmesi söz konusu değilse bu suç oluşmayacaktır.
+Dolandırıcılık suçunun Kamu yararına çalışan hayır kurumlarının zararına işlenmesi madde kapsamında değildir.
+Sanık ,,, 'nın babası ....'nın 22.02.2003 tarihinde ölmüş olmasına rağmen ... İl Müdürlüğü'ne yapmış olduğu DGD başvuruları sırasında, ölü babasının imzasını taşıyan 20.06.2003 tarihli muvafakatnameyi başvuru evrakları arasında verdiği, sanığın o tarihte ölü olan babasının imzasını taklit etmek suretiyle kendisine 2003-2007 tarihleri arasında DGD verilmesini sağladığı somut olayda; sanığın DGD başvuru formunda bildirmiş olduğu taşınmazların kendisine ve annesine veraset yoluyla intikal ettiği ve bunları bizzat kullandığı, ekip biçtiği, dolayısıyla haksız bir kazanç elde etmediği ve atılı dolandırıcılık suçunun yasal unsurlarının oluşmadığı gerekçesiyle verilen beraat kararında bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, katılan vekilinin yerinde görülmeyen temyiz itirazlarının reddiyle hükmün, ONANMASINA, 21.01.2015 tarihinde oybirliğiyle karar verildi.
