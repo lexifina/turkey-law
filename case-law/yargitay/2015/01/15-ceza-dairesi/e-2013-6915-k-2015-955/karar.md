@@ -1,0 +1,14 @@
+15. Ceza Dairesi 2013/6915 E. , 2015/955 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+Dolandırıcılık suçunun oluşabilmesi için; failin bir kimseyi, kandırabilecek nitelikte hileli davranışlarla hataya düşürüp, onun veya başkasının zararına, kendisine veya başkasına yarar sağlaması gerekmektedir. Hile nitelikli bir yalandır. Fail tarafından yapılan hileli davranış belli oranda ağır, yoğun ve ustaca olmalı, sergileniş açısından mağdurun inceleme olanağını ortadan kaldıracak nitelikte bir takım hareketler olmalıdır. Kullanılan hileli davranışlarla mağdur yanılgıya düşürülmeli ve bu yanıltma sonucu yalanlara inanan mağdur tarafından sanık veya bir başkasına haksız çıkar sağlanmalıdır. Hilenin kandırıcı nitelikte olup olmadığı olaysal olarak değerlendirilmeli, olayın özelliği, mağdurun durumu, fiille olan ilişkisi, kullanılan hilenin şekli, kullanılmışsa gizlenen veya değiştirilen belgenin nitelikleri ayrı ayrı nazara alınmalıdır.
+Sanığın ticari ilişki sebebi ile kendisine 6000 TL borçlu olduğu katılana, akrabasına ait olduğunu söylediği ...plakalı aracı 15.500TL'ye verip borcunun düşülmesinden sonra kalan kısım olan 9500 TL'yi almayı teklif edip katılanın da alacağını alabilmek için kabul etmesi üzerine, 9500 TL'yi alıp aracı teslim ettikten sonra, katılana, ihtiyacı olduğu aracı iki günlüğüne kendisine kiraya vermesini söyleyip, katılandan aracı aldıktan sonra kendisinden bir daha haber alınamadığı olayda;
+Sanığın başkasına ait aracı her hangi bir belge düzenlemeden katılana sattığını belirtip, sonrada kendisine kiralamasını söyleyerek teslim alıp ortadan kaybolması karşısında, eyleminin dolandırıcılık suçunu oluşturduğu yönündeki kabulde bir isabetsizlik görülmemiştir.
+
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, diğer temyiz itirazlarının reddine, ancak;
+Sanık hakkında temel ceza tayini sırasında hürriyeti bağlayıcı ceza alt sınırdan belirlendiği halde yeterli ve yasal gerekçe gösterilmeksizin, aynı gerekçeyle adli para cezası tam gün sayısının asgari hadden uzaklaşılmak suretiyle tespit edilerek fazla ceza tayini,
+Bozmayı gerektirmiş, sanğın temyiz itirazları bu nedenlerle yerinde görülmüş olduğundan, hükmün 5320 sayılı Kanunun 8/1. maddesi uyarınca uygulanması gereken CMUK'nın 321. maddesi gereğince BOZULMASINA; ancak, yeniden duruşma yapılmasını gerektirmeyen bu hususun aynı kanunun 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan; hüküm fıkrasından adli para cezasına ilişkin sırasıyla “300 gün” ve “6000 TL” adli para cezası terimlerinin tamamen çıkartılarak yerine sırasıyla“ 5 gün” ve “ 100 TL” adli para cezası ibaresinin eklenmesi suretiyle sair yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 21.01.2015 tarihinde oybirliğiyle karar verildi.
