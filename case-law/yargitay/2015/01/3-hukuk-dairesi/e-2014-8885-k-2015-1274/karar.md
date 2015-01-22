@@ -1,0 +1,20 @@
+3. Hukuk Dairesi 2014/8885 E. , 2015/1274 K.
+
+"İçtihat Metni"MAHKEMESİ : HARRAN ASLİYE HUKUK MAHKEMESİ
+TARİHİ : 15/01/2014
+NUMARASI : 2013/26-2014/8
+
+Taraflar arasında görülen menfi tespit davasının yapılan yargılaması sonunda yerel mahkemece verilen hüküm davalı vekili tarafından temyiz edilmiştir.
+
+Y A R G I T A Y K A R A R I
+
+Temyiz isteminin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+Davacı vekili, davalı tarafından müvekkilinin abonesiz kaçak elektrik kullandığı belirtilerek tutanak düzenlendiğini, bu tutanağa dayanılarak kaçak elektrik bedeli tahakkuk ettirdiğini öne sürerek, müvekkilinin davalıya 33.040,00 TL borçlu olmadığının tespitine karar verilmesini talep ve dava etmiştir.
+Davalı vekili, davanın reddini savunmuştur.
+Mahkemece, iddia, savunma ve benimsenen bilirkişi raporuna göre, davanın kısmen kabulü ile davacının davalıya 33.040,00 TL borçlu olmadığının, 384,81 TL borçlu olduğunun tespitine karar verilmiştir.
+Kararı, davalı vekili temyiz etmiştir.
+4628 sayılı Elektrik Piyasası Kanuna dayanılarak hazırlanan ve 25 Eylül 2002 günlü Resmi Gazetede yayınlanarak 01.03.2003 tarihinde yürürlüğe giren Elektrik Piyasası Müşteri Hizmetleri Yönetmeliğinin 13.maddesi hükmünde, gerçek veya tüzel kişiler tarafından, dağıtım sistemine ya da tesisata müdahale ederek, hiç ölçülmeden mevzuata aykırı bir şekilde elektrik enerjisi tüketmesi, kaçak elektrik enerjisi tüketimi olarak kabul edilmiş, 15. madde hükmünde de, kaçak ve usulsüz elektrik enerjisi kullanımına ilişkin tespit, süre, tüketim miktarı hesaplama, tahakkuk, ödeme yöntemleri ile diğer usul ve esasların dağıtım lisansı sahibi tüzel kişiler tarafından belirlenerek Kuruma sunulacağı ve kurul onayı ile uygulamaya konulacağı açıklanmıştır.
+Elektrik Piyasası Müşteri Hizmetleri Yönetmeliği’nin uygulanmasına ilişkin usul ve esasları düzenlemek üzere Enerji Piyasası Düzenleme Kurumu tarafından, 1 Ocak 2006 tarihinden itibaren geçerli olmak üzere, dağıtım lisansı sahibi tüzel kişiler tarafından uygulanacak “Kaçak ve Usulsüz Elektrik Enerjisi Kullanılması Durumunda Yapılacak İşlemlere İlişkin Usul ve Esaslar” hakkında 622 sayılı karar alınmıştır.
+Somut olayda, davalı çalışanları tarafından düzenlenen kaçak elektrik tespit tutanağında, davacı tarafından abonesiz ve sayaçsız kaçak elektrik kullandığı açıklanmış, bu tutanağa istinaden davalı tarafından kaçak elektrik tahakkuku yapılmıştır. Mahkemece bilirkişi incelemesi yaptırılmış, bilirkişi tarafından düzenlenen raporda, parsel büyüklüğü, kaçak tespit yapılan tarihlerde ekili bitkinin türü ve bitki için gerekli sezon sulama süresi, tespit edilen kurulu dalgıç pompa gücü gibi zirai veriler dikkate alınarak kaçak elektrik bedeli hesaplanmıştır. Mahkemece alınan bu hesaplama şekli benimsenerek yazılı şekilde karar verilmiştir. Tutanak tarihinde davacının tarımsal sulama amaçlı kaçak elektrik kullandığı sabit olduğundan, Elektrik Piyasası Müşteri Hizmetleri Yönetmeliği hükümlerine göre kaçak elektrik bedeli hesabı yapılması gerektiği, sulama sezonuna göre belirlenen çalışma saatleri esas alınarak hesaplanma yapılamayacağı kuşkusuzdur. Yetersiz bilirkişi raporuna dayanılarak karar verilemez.
+Hal böyle olunca, mahkemece öncelikle dosyanın önceki bilirkişiler dışında oluşturulacak üç kişilik uzman bilirkişi kuruluna verilmesi, bilirkişi heyetinden davalı kurumun davacı taraftan isteyebileceği bedelin Elektrik Piyasası Müşteri Hizmetleri Yönetmeliği ve 622 sayılı kurul kararı hükümlerine göre hesaplanması konusunda denetime elverişli bir rapor alınarak sonucuna göre karar verilmesi gerekirken, yetersiz bilirkişi raporu benimsenerek hüküm kurulması yasaya aykırı olup bozmayı gerektirmiştir.
+Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA ve peşin alınan temyiz harcının istek halinde temyiz edene iadesine, 22.01.2015 tarihinde oybirliğiyle karar verildi.
