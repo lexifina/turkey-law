@@ -1,0 +1,13 @@
+8. Ceza Dairesi 2014/12159 E. , 2015/1630 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 6136 sayılı Yasaya aykırılık
+HÜKÜM : Hükümlülük ve müsadere
+
+Gereği görüşülüp düşünüldü:
+
+Dosyada mevcut ekspertiz raporuna göre; suça konu gaz tabancalarının namlusu bilinen ateşli silah fişeklerini istimal etmeye elverişli olmasa da, namlusunda ses fişeklerinin ön kısmına bilye, saçma tanesi, kurşun küre yerleştirilerek oluşturulmuş özel şekil ve nitelikteki ateşli silah fişeklerini atabilecek boşluk bulunduğu, söz konusu tabanca ile ön kısmına saçma tanesi yerleştirilerek oluşturulmuş özel nitelikli ateşli silah fişekleri kullanılarak yapılan tatbiki deneme mukayese atışlarında tabancanın bu fişekleri patlattığı, bahse konu özel nitelikteki fişeklerin ön kısmındaki saçma tanelerinin namluyu terk ettikleri, namluyu terk eden saçma tanelerinin özellikle yakın mesafeden etkili olabilecek nitelikte oldukları, namlusunda tadilat yapıldığını gösterir bir emarenin mevcut olmadığının tespit edildiğinin belirtilmesi karşısında; sanıkta ele geçirilen 8 adet gaz tabancasının marka, model ve üretim yılı tespit edilerek... ve ... Bakanlığından marka, model ve üretim yılı itibariyle bu silahın mevcut haliyle üretilmesine izin verilip verilmediği sorulup, bu silahların üretim şeması getirtilip, üretim şemasının temin edilememesi halinde suça konu silahın gaz ayırıcı parçasının fotoğrafları, varsa faturası ve dosyadaki polis kriminal raporu eklenip üretici firmadan gaz ayırıcı parçanın mevcut şekli ile imal edilip edilmediği, izne uygun imalattan sonra gaz ayırıcı parça üzerinde mermi çekirdeği geçişine imkan verecek şekilde tadilat yapılıp yapılmadığı sorulup dosya kül halinde...Kurumu'na gönderilerek silahın üretim izni verilen orjinal haline uygun şekilde bilye geçişine imkan verecek nitelikte gaz ayırıcı parçasının tadil edilip edilmediğine dair alınacak bir rapor ile 6136 sayılı Yasa kapsamında kalıp kalmadığı hususu saptandıktan sonra silah sayısı ve buna bağlı olarak sayısal vehamet bulunup bulunmadığı değerlendirilerek sonucuna göre sanığın hukuki durumunun tayin ve takdiri gerektiği gözetilmeden, eksik araştırma ile yazılı biçimde hüküm kurulması,
+
+Kabule göre de, sanıkta 8 adet kurusıkı gaz tabancası ve 2 adet tabanca olmak üzere veya 90 adet silah ele geçirildiği halde 8 adetinin müsaderesine karar verilip iki tabancanın akıbeti hakkında karar verilmemesi,
+
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken CMUK.nun 321. maddesi uyarınca (BOZULMASINA), 22.01.2015 gününde oybirliğiyle karar verildi.
