@@ -1,0 +1,10 @@
+7. Ceza Dairesi 2014/6300 E. , 2015/951 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5607 Sayılı Yasaya Muhalefet
+HÜKÜM : Hükümlülük, erteleme, müsadere
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Sanık... hakkında TCK'nın 53.maddesinin uygulanmasına ilişkin bir karar verilmemiş ise de, kasten işlenen suçtan dolayı hapis cezasına mahkumiyetin kanuni sonucu olarak bu durumun infaz aşamasında dikkate alınmasının mümkün bulunduğu gözetilerek yapılan incelemede;
+5607 Sayılı Yasaya muhalefet suçundan doğan ve kamu zararı olarak kabul edilen "eşyanın ithalinde öngörülen gümrük vergileri ve diğer eş etkili vergiler ile mali yükler" toplam tutarının sanık tarafından giderilmediği cihetle, 5271 sayılı CMK’nın 231.maddesinin uygulanma imkanı bulunmadığından, tayin edilen ceza bakımından sanığın adli sicil kaydında görünen ve engel oluşturmayan hükmün açıklanmasının geri bırakılmasına ilişkin kaydın esas alınması suretiyle CMK’nın 231.maddesinin uygulanmasına yer olmadığına karar verilmesi bozma sebebi yapılmamıştır.
+5237 Sayılı TCK’nun 51/7.maddesi gereğince sanığın denetim süresi içinde kasıtlı bir suç işlemesi halinde; ertelenen cezanın kısmen veya tamamen infaz kurumunda çektirilmesine karar verilmesi gerektiği halde infazı kısıtlayacak şekilde sanığın denetim süresi içerisinde kasıtlı bir suç işlemesi halinde ertelenen hapis cezasının tamamının bir infaz kurumunda çektirilmesine karar verilmesi,Yasaya aykırı, sanık... ile katılan vekilinin temyiz itirazları bu nedenle yerinde görüldüğünden ve bu husus yeniden yargılamayı gerektirmediğinden, 5320 sayılı yasanın 8/1.maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK.nun 322.maddesi uyarınca, sanığın denetim süresi içerisinde kasıtlı bir suç işlemesi halinde ertelenen cezanın kısmen veya tamamen infaz kurumunda çektirilmesine karar verilmek suretiyle hükmün DÜZELTİLEREK ONANMASINA, 22.01.2015 günü oybirliğiyle karar verildi.
