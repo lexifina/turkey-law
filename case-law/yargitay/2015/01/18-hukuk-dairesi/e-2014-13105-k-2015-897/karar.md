@@ -1,0 +1,16 @@
+18. Hukuk Dairesi 2014/13105 E. , 2015/897 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Dava dilekçesinde, ... İli ... İlçesi ... Köyü 133 parsel sayılı taşınmazın Kamulaştırma Yasasının 4650 Sayılı Yasayla değişik hükümleri uyarınca, kamulaştırma bedelinin tespiti ve idare adına tescili istenilmiştir. Mahkemece davanın kabulüne karar verilmiş, hüküm taraf vekillerince temyiz edilmiştir.
+Y A R G I T A Y K A R A R I
+
+Temyiz istemlerinin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+1-4650 sayılı Yasa ile 2942 sayılı Kamulaştırma Yasasının 11. maddesinin 1. fıkrasının (f) bendi uyarınca bilirkişi kurulu, arazi niteliğindeki taşınmazın kamulaştırma tarihindeki mevki ve şartlarına göre ve olduğu gibi kullanılması halinde getireceği net gelirini esas tutarak bedelin tespitinde etkili olacak bütün nitelik ve unsurları ve her unsurun ayrı ayrı değerini belirtmek suretiyle ve ilgililerin de beyanını dikkate alarak gerekçeli bir değerlendirme raporuna dayalı olarak taşınmaz malın değerini tespit etmelidir.
+Yargıtayın yerleşmiş uygulamalarında ise, özel ve dikkate alınması gereken haklı bir neden bulunmadıkça tarım arazilerinin olduğu gibi kullanılması halinde getireceği net gelir üzerinden bilimsel yöntemle yapılacak değerlendirmede münavebeye alınacak ürünler için aynı Yasanın 15. maddesinin son fıkrası hükmü uyarınca, kamulaştırma belgelerinin mahkemeye verildiği gün itibarıyla dekar başına elde edilecek verimine, üretim giderine ve toptan satış fiyatına ilişkin olarak ciddi istatistiki bilgilere dayalı olduğu bilinen o yerdeki gıda, tarım ve hayvancılık müdürlüğü verilerinin esas alınması aranmaktadır.
+Bu itibarla; münavebeye alınan buğday, pamuk ve mısırın değerlendirme tarihi olan 2013 yılı itibarıyla dekara asgari ve azami üretim miktarını, verimini, kg başına toptan satış fiyatı ve ayrıntılı üretim giderlerini gösteren veri listesinin gıda, tarım ve hayvancılık ilçe müdürlüğünden getirtilip bu verilere uygun olarak değerlendirme yapılması gerekirken, bilirkişi raporunda 2012 yılı verileri uygulanıp dava tarihine endeksleme yapılarak değerin belirlenmesi,
+2-Dava konusu taşınmazın 9256,65 m²'si kamulaştırıldığı halde hüküm fıkrasına 2368,95 m² yazılması,
+3-Dava konusu taşınmaz üzerinde bulunan ağaçların 2013 yılı itibarıyla yaş ve cinslerine göre rayiç değerlerini gösterir listenin gıda, tarım ve hayvancılık ilçe müdürlüğünden getirtilip bilirkişi raporunun denetlenmemesi,
+4-Dava konusu taşınmaz için tespit edilen kamulaştırma bedeline 08.10.2013 tarihine kadar hesaplattırılan faize hükmedilmiş ise de tespit edilip davalılar adına bankaya yatırtılan kamulaştırma bedelinin hükümle birlikte davalılara ödenmesine karar verildiğinden 08.10.2013 tarihinden 31.12.2013 tarihine kadar tespit edilen kamulaştırma bedeline faiz uygulanması gerekirken infazda tereddüt yaratacak şekilde bedelin bankadan çekilmesine kadar varsa işlemiş faizinin davalılara payları oranında ödenmesine karar verilmesi,
+Doğru görülmemiştir.
+Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA, temyiz peşin harcının istek halinde temyiz edenlerden davalı tarafa iadesine, 22.01.2015 gününde oybirliğiyle karar verildi.
