@@ -1,0 +1,12 @@
+12. Ceza Dairesi 2014/12727 E. , 2015/972 K.
+
+"İçtihat Metni"Mahkemesi :Sulh Ceza Mahkemesi
+Suç : Trafik güvenliğini tehlikeye sokma
+Hüküm : TCK'nın 179/3, 62, 51/1-3, 53/6. maddeleri gereğince mahkumiyet
+
+Trafik güvenliğini tehlikeye sokma suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın bir nedene dayanmayan temyiz itirazlarının reddine, ancak;
+1-Sanık hakkında trafik güvenliğini tehlikeye sokma suçundan hüküm kurulduğu sırada yasal dayanak olan TCK'nın 179/3. maddesi delaletiyle 179/2. maddesinin belirtilmesi gerekirken sadece 179/3. maddesinin belirtilmesi ve TCK'nın 51/7 maddesi uyarınca denetim süresi içinde sanığın kasıtlı bir suç işlemesi halinde cezanın kısmen veya tamamen infazına karar verilirken uygulama maddesinin gösterilmemesi, suretiyle CMK'nın 232/6. maddesine aykırı davranılması,
+2-Cezası ertelenen sanık hakkında 5237 sayılı TCK'nın 51/8. maddesi uyarınca denetim süresini iyi halli olarak geçirdiği taktirde cezanın infaz edilmiş sayılacağının kararda belirtilmemesi,
+3- TCK'nın 53/6. maddesi uyarınca, sürücü belgesinin geri alınmasına yalnızca taksirle işlenen suçlarda karar verilebileceği gözetilmeden, kasıtlı suçtan mahkumiyetine karar verilen sanık hakkında sürücü belgesinin TCK'nın 53/6. maddesi ile geçici olarak geri alınmasına karar verilmesi,
+Kanuna aykırı olup, hükmün bu nedenle 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK’un 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılamayı gerektirmeyen bu konularda, aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden hüküm fıkrasının 1. bendinde yer alan ''179/3 maddesi'' ibaresinin çıkarılarak yerine ''179/3. maddesi delaletiyle 179/2. maddesi gereğince'' ibaresinin eklenmesi, 6. bendin başına "TCK 51/7.maddesi gereğince" ibaresinin eklenmesi, aynı bendin sonuna “TCK'nın 51/8. maddesi gereğince sanık denetim süresini iyi halli olarak geçirdiği taktirde cezanın infaz edilmiş sayılmasına” ibaresinin eklenmesine ve sürücü belgesinin geri alınmasına ilişkin 9. bendin hükümden çıkarılması suretiyle, sair yönleri usul ve kanuna uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 22/01/2015 tarihinde oybirliğiyle karar verildi.
