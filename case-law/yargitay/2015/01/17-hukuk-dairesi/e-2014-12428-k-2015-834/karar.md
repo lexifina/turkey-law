@@ -1,0 +1,20 @@
+17. Hukuk Dairesi 2014/12428 E. , 2015/834 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın kısmen kabulüne dair verilen hükmün süresi içinde davacı vekili tarafından temyiz edilmesi üzerine dosya incelendi gereği düşünüldü:
+
+-K A R A R-
+
+Davacı vekili, davalıların işleteni, sürücüsü ve zorunlu mali sorumluluk sigortacısı olduğu aracın sebep olduğu kazada müvekkiline ait aracın hasarlandığını delil tespiti dosyasına göre araç hasraı ve değer kaybının 25.805,00 TL olarak tespit edildiğini belirterek 25.805,00 TL'nin tahsiline karar verilmesini talep etmiştir.
+Davalı sigorta şirketi vekili, davanın reddini savunmuştur.
+Mahkemece, iddia, savunma ve toplanan kanıtlara göre davanın kısmen kabulü ile 3.265,50 TL'nin tahsiline karar verilmiş, hüküm davacı vekili tarafından temyiz edilmiştir.
+Dava, trafik kazası nedeni ile maddi tazminat istemine ilişkindir.
+10.04.1992 gün 7/4 sayılı İçtihadı Birleştirme Kararı hakimin tefhim etmiş olduğu kısa kararla gerekçeli kararın uyum içinde olmasını öngörmektedir. Kısa kararda hükmedilen bir yükümlülüğünün gerekçeli kararda hüküm altına alınmamış olmasının çelişki teşkil etmediğini söylemek mümkün değildir. Yargı erkinin görev ve yetkisi Anayasa ile yasaları amaçlarına uygun olarak yorumlayıp uygulamak keza İBK'nın bağlayıcılığını gözetmekten ibarettir. Kısa kararla gerekçeli karar arasındaki çelişkiye cevaz verilmemesinin amacı, kamunun mahkemelere olan güveninin sarsılmamasına yöneliktir.
+Tefhim edilen hüküm başka gerekçeli karardaki hüküm başka ise bu durumun mahkemelere olan güveni sarsacağı tartışmasızdır. öyle ki İBK ile bu konuya çok büyük bir önem verilmiş, çelişkinin varlığı tespit edildiği takdirde başka bir incelemeye gerek görülmeksizin ve tarafların bu konuyu temyiz sebebi yapıp yapmadıklarına bakılmaksızın kararın salt bu nedenle bozulması gerektiğine işaret edilmiştir.
+Diğer taraftan 1086 sayılı HUMK.’nun 381.- 389. maddelerinde (6100 sayılı HMK m. 294 - 297), hükmün tefhimi, nasıl tesis edileceği ve sonrasında kararın nasıl yazılacağı etraflıca düzenlenmiştir. HUMK’nun 388. maddesinde (HMK m. 297/II); hüküm sonucu kısmında, gerekçeye ait herhangi bir söz tekrar edilmeksizin, istek sonuçlarından her biri hakkında verilen hükümle taraflara yüklenen borç ve tanınan hakların, mümkünse sıra numarası altında birer birer, açık, şüphe ve tereddüt uyandırmayacak şekilde gösterilmesinin zorunlu olduğu açıklanmıştır. Başka bir anlatımla, tesis edilen hüküm, infazı kabil ve uygulanabilir olmalıdır.
+Bu hükümler yargıda açıklık ve netlik prensibinin gereği ve kamu düzeni ile ilgili olup, yasanın aradığı anlamda oluşturulacak kısa ve gerekçeli kararların hüküm fıkralarının açık, anlaşılır, çelişkisiz, uygulanabilir olmasının gerekliliği kadar, kararın gerekçesinin de, sonucu ile tam bir uyum içinde, ifadeleri özenle seçilmiş ve kuşkuya yer vermeyecek açıklıkta olması zorunludur.
+Yargıtay'ın hukuka uygunluk denetimini yapabilmesi için de ortada usulüne uygun şekilde oluşturulmuş bir hükmün bulunması gerektiği açıktır.
+Somut uyuşmazlıkta, yerel mahkemenin yargılamayı sonuçlandırdığı 08.05.2013 tarihli kısa kararda "485,00 TL'nin tahsiline" denildiği halde gerekçeli kararda “3.265,50 TL'nin tahsiline” şekilde yazıldığı görülmektedir. Bu durum HMK'nin 294/3.maddesine aykırılık teşkil ettiğinden 10.4.1992 gün ve 1991/7 Esas-1992/4 Karar Sayılı Yargıtay İçtihadı Birleştirme Büyük Genel Kurulu Kararı uyarınca kısa karar ile gerekçeli karar arasındaki çelişkinin giderildiği bir hüküm kurulmak üzere kararın bozulmasına karar vermek gerekmiştir.
+Bozma neden ve şekline göre davacı vekilinin diğer temyiz itirazlarının şimdilik incelenmesine gerek görülmemiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle hükmün BOZULMASINA, bozma nedenine göre bu aşamada davacı vekilinin diğer temyiz itirazlarının şimdilik incelenmesine yer olmadığına, peşin alınan harcın istek halinde temyiz eden davacıya geri verilmesine 22.01.2015 gününde oybirliğiyle karar verildi.
