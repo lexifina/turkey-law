@@ -1,0 +1,12 @@
+12. Ceza Dairesi 2014/8165 E. , 2015/998 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle yaralama
+Hüküm : TCK'nın 89/4, 62/1, 51/1-3. maddeleri gereğince mahkumiyet
+
+Taksirle yaralama suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Taksirli suçlar açısından temel cezanın belirlenmesinde TCK'nın 61/1 ve 22/4. madde ve fıkralarında yer alan ölçütlerden olan failin kusuru, meydana gelen zararın ağırlığı, suçun işleniş biçimi ile suçun işlendiği yer ve zaman nazara alınmak suretiyle TCK'nın 3/1. maddesi uyarınca işlenen fiilin ağırlığıyla orantılı olacak şekilde maddede öngörülen alt ve üst sınırlar arasında hakkaniyete uygun bir cezaya hükmolunması gerekirken, mahkemenin kabulü ve oluşa göre sanığın asli kusurlu oluşu ve iki katılanın nitelikli şekilde yaralanmasının niteliği gözetilerek, alt sınırdan uzaklaşılarak hak ve nasafete uygun bir ceza tayini yerine, asgari hadden ceza tayin edilmesi, aleyhe temyiz bulunmadığından bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre; sanığın, bir nedene dayanmayan temyiz itirazlarının reddine, ancak;
+1- Yargıtay Ceza Genel Kurulu'nun 07/07/2009 tarih 2009/9-62-191 sayılı kararında da vurgulandığı üzere, taksirli suçlar açısından TCK'nın 61/1. maddesinin (f) bendinde yer alan "failin kasta dayalı kurunun ağırlığı" gerekçesine dayanılamayacağının gözetilmemesi,
+2- Güvenlik tedbiri olması nedeniyle kazanılmış hak oluşturmayacağından, 5 ay hapis cezasına mahkum edilen ve bu cezası ertelenen sanık hakkında 5237 sayılı TCK'nın 51/3. maddesi uyarınca en az 1 yıl olacak şekilde bir denetim süresi belirlenmesi gerektiğinin gözetilmemesi,
+Kanuna aykırı olup, hükmün bu nedenle 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince BOZULMASINA, ancak yeniden yargılamayı gerektirmeyen bu hususta, aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden; sanığa verilen temel cezanın belirlenmesinde gösterilen diğer gerekçeler yeterli görülmekle, hükmün 1. bendinde “kastın yoğunluğu" ibaresinin çıkartılması ve 6. bentteki "5(AY)" ibaresinin "1 yıl" şeklinde değiştirilmesi suretiyle diğer yönleri usul ve kanuna uygun bulunan hükmün isteme uygun olarak DÜZELTİLEREK ONANMASINA, 22/01/2015 tarihinde oybirliğiyle karar verildi.
