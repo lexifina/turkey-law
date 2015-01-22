@@ -1,0 +1,14 @@
+17. Hukuk Dairesi 2014/17416 E. , 2015/727 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tasarrufun iptali davasının yapılan yargılaması sonunda verilen hükmün duruşmalı olarak temyizen tetkiki davacı vekilince istenmiş olmakla duruşma için tayin edilen 01.07.2014 Salı günü davacı vekili Av. ... ile davalılar ..., ..., ... ve ... vekili Av. ... geldiler. Diğer davalılar tarafından gelen olmadı. Temyiz dilekçesinin süresi içinde verildiği anlaşıldıktan ve hazır bulunan taraf vekilleri dinlendikten sonra eksiklik nedeniyle iade edilen dosya ikmal edildikten sonra tekrar gelmekle dosya incelendi, gereği düşünüldü.
+-K A R A R-
+
+Davacı vekili davalı ...'ın müvekkiline olan borcu nedeniyle yaptıkları icra takibi sırasında borcuna yetecek kadar haczi kabil malının bulunmadığını ancak alacaklılardan mal kaçırmak amacı ile kendisine ait taşınmazları diğer davalılara sattığını öne sürerek yapılan tasarrufların iptalini talep etmiştir.
+Davalılar ..., ... ve ... davanın reddini savunmuşlar, diğer davalılar cevap vermemiştir.
+Mahkemece davalılar ... ve ... hakkındaki davanın açılmamış sayılmasına, diğer davalılar hakkındaki davanın ise reddine karar verilmiş; hüküm, davacı vekili tarafından temyiz edilmiştir.
+1-Dosya içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına ve kararda yazılı diğer gerekçelere göre davacı vekilinin senet iptaline ilişkin dava dosyasının iş bu dosyadan tefrikine ilişkin temyiz itirazları yerinde değildir.
+2-Dava, İİK.nun 277 ve devamı maddelerine dayalı tasarrufun iptali istemine ilişkindir. Tasarrufun iptali davalarında kural olarak, tasarrufun iptal edilebilmesi için borcun doğum tarihinin iptali istenilen tasarruf tarihinden önce olması gerekir.
+Somut olayda davacı alacaklı ... icra müdürlüğünün 2009/2328 sayılı dosyası ile icra takibine girişmiş olup takibin dayanağı 20.12.2007 tanzim tarihli bonodur. Davaya konu edilen taşınmazlar ise borçlu davalı tarafından diğer davalılara 2008 yılında satılmıştır. Bu durum da tasarruf tarihi borcun doğum tarihinden sonra olduğundan davanın esasına girilerek tarafların delillerinin toplanması ve hasıl olacak sonuca göre bir karar verilmesi gerekirken yanlış değerlendirme sonucu yazılı olduğu üzere karar verilmiş olması doğru bulunmamıştır.
+SONUÇ: Yukarda (1) nolu bentte açıklanan nedenlerle davacı vekilinin diğer temyiz itirazlarının reddine, (2) nolu bentte açıklanan nedenlerle davacı vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA, 1.100,00 TL vekalet ücretinin davalılardan alınarak duruşmada vekille temsil olunan davacıya verilmesine, peşin alınan harcın istek halinde temyiz eden davacıya geri verilmesine 22.01.2015 gününde oybirliğiyle karar verildi.
