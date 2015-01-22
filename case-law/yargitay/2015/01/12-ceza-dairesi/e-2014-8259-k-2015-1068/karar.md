@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2014/8259 E. , 2015/1068 K.
+
+"İçtihat Metni"Mahkemesi :Sulh Ceza Mahkemesi
+Suç : Taksirle yaralama
+Hüküm : Beraat
+
+Taksirle yaralama suçundan sanıkların beraatlerine ilişkin hükümler, katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+... Belediyesi Park ve Bahçeler Müdürlüğü'nden sahil yolu yürüyüş ve gezinti alanının “beton baskı işininin” ihale ile ... Mühendislik firmasına verildiği, sanık ...'ın bu firmada şantiye şefi olarak, sanık ...'nun da Belediye park ve bahçeler müdür yardımcısı olarak görev yaptıkları; olay tarihinde mağdurun özürlü aracı ile ... İlçesi ...Yolu yaya kaldırımı üzerinde seyir halinde olduğu sırada, belediyece yaptırılan beton baskı kaplama işi sahasında yolda açılan aydınlatma direği çukuruna özürlü aracının düşmesi sonucu her iki femurda kırık olacak şekilde yaralandığı olayda; 14.05.2012 tarihli kolluk ifadesinde ...Mühendislik firmasında şantiye şefi olduğunu beyan eden, ancak 05.02.2013 havale tarihli itiraz dilekçesinde olay tarihinde bu firmada çalışmadığını, ... Kaymakamlığı Köylere Hizmet Götürme Birliği'nde tam zamanlı inşaat teknikeri olarak çalıştığını ifade eden sanık ...'ın sorumluluk ve statüsünün belirlenip buna göre hukuki durumunun değerlendirilmesi, söz konusu alanın aynı zamanda yaya trafiğine açık olduğu da gözetilerek inşaatı denetleme görevi bulunan sanık ...'nun ve varsa yapı alanında gerekli uyarı işaret ve levhalarının bulundurulmasını sağlamayan ve güvenlik önlemlerini almayan başkaca görevlilerinde bulunup bulunmadığı saptanıp, buna göre tüm sanıkların hukuki durumlarının takdir ve tayini gerekirken yazılı şekilde beraatlerine karar verilmesi;
+Kanuna aykırı olup, katılan vekilinin temyiz itirazları bu nedenle yerinde görüldüğünden 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca hükmün isteme uygun olarak BOZULMASINA, 22.01.2015 tarihinde oybirliğiyle karar verildi.
