@@ -1,0 +1,12 @@
+3. Ceza Dairesi 2014/42279 E. , 2015/2260 K.
+
+"İçtihat Metni"
+Kasten yaralama suçundan sanık ...'ün, 5237 sayılı Türk Ceza Kanununun 86/1, 3-e, 87/2-b-son, 62/1 ve 53. maddeleri uyarınca 6 yıl 8 ay hapis cezası ile cezalandırılmasına dair Yenişehir Asliye Ceza Mahkemesinin 21/12/2012 tarihli ve 2008/239 esas, 2012/278 sayılı kararının kesinleşmesini müteakip, sanık vekili tarafından yapılan yargılamanın yenilenmesi talebinin reddine ilişkin aynı Mahkemenin 11/07/2014 tarihli ve aynı sayılı ek kararına yönelik itirazın reddine dair mercii İnegöl Ağır Ceza Mahkemesinin 19/08/2014 tarihli ve 2014/330 değişik iş sayılı kararına karşı Adalet Bakanlığı'nın 24.11.2014 tarih ve 2014/20764 – 70520 sayılı yazısıyla kanun yararına bozma isteminde bulunulduğundan bu işe ait dava dosyası Yargıtay Cumhuriyet Başsavcılığı'nın 08.12.2014 tarih ve 2014/391936 sayılı tebliğnamesi ile Dairemize gönderilmekle incelendi.
+Mezkur ihbarnamede;
+Dosya kapsamına göre, 5271 sayılı Ceza Muhakemesi Kanunu’nun 23/3 maddesindeki "yargılamanın yenilenmesi halinde önceki yargılamada görev yapan hakim aynı işte görev alamaz" şeklindeki düzenleme ile aynı Kanun'un 318/1. maddesindeki "Yargılamanın yenilenmesi istemi, hükmü veren mahkemeye sunulur. Bu mahkeme, istemin kabule değer olup olmadığına karar verir.” şeklindeki düzenlemeler karşısında, ilk karara katılan hakimin olayla ilgili kanaatinin oluştuğu, görüşünün ilk hükümle belirginleştiği, yeniden yargılama aşamasında ya da bu aşamaya götürecek talebin kabule değer olup olmadığına dair verilecek kararda önceki kanaat ve görüşünün etkisi altında kalabileceği, bu nedenle adil yargılama hakkının bir uzantısı olarak olaya tamamen yabancı, farklı bir hakimin yargılamanın yenilenmesi talebini incelemesi gerektiği hususu gözetilmeden, itirazın bu yönden kabulü yerine yazılı şekilde reddine karar verilmesinde; isabet görülmediğinden bahisle, 5271 sayılı CMK'nin 309.maddesi gereğince anılan kararın bozulması lüzumunun ihbar olunduğu anlaşıldı.
+Gereği görüşülüp düşünüldü:
+Adalet Bakanlığı'nın kanun yararına bozma isteyen yazısına dayanan tebliğnamede ileri sürülen düşünce yerinde görüldüğünden; İnegöl Ağır Ceza Mahkemesinin 19/08/2014 tarihli ve 2014/330 değişik iş sayılı kararının 5271 sayılı CMK'nin 309/4. maddesi gereğince kanun yararına BOZULMASINA,
+
+müteakip işlemlerin mahallinde yerine getirilmesine, dosyanın mahalline gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 22.01.2015 gününde oybirliğiyle karar verildi.
+
+.
