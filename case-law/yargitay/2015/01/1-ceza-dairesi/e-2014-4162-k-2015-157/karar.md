@@ -1,0 +1,7 @@
+1. Ceza Dairesi 2014/4162 E. , 2015/157 K.
+
+"İçtihat Metni"Ağır Ceza Mahkemesi
+SUÇ : Kasten öldürme, 6136 Sayılı Yasaya Aykırılık
+
+Katılanlar ........ ve ........ vekilinin temyiz isteminin sanık...... hakkında maktül ...... kasten öldürme suçundan verilen mahkumiyet hükmü ile sanık ..... hakkında maktül....... kasten öldürme, sanık Kaya hakkında maktül ...... kasten öldürmeye yardımdan verilen beraat hükümlerine yönelik olduğunun kabulü ile yapılan incelemede;
+Toplanan deliller karar yerinde incelenip, sanık ...... maktül...... kasten öldürme suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suç niteliği tayin, takdire ilişen cezayı azaltıcı sebebin niteliği takdir kılınmış, savunması inandırıcı gerekçelerle değerlendirilerek reddedilmiş, sanık ....... hakkında maktül...... kasten öldürme suçu ile sanık ........ hakkında maktül .......kasten öldürmeye yardımdan elde edilen delillerin hükümlülüklerine yeter nitelik ve derecede bulunmadığı, gerekçeleri gösterilerek mahkemece kabul ve takdir kılınmış, incelenen dosyaya göre verilen hükümlerde isabetsizlik görülmemiş olduğundan, sanık ........ müdafıilerinin yasal savunmaya, haksız tahrikin varlığına, lehe hükümlerin uygulanması gerektiğine vesaireye yönelen, katılanlar vekilinin bir sebebe dayanmayan ve yerinde görülmeyen temyiz itirazlarının reddiyle hükümlerin tebliğnamedeki düşünce gibi ONANMASINA, 22/01/2015 gününde oybirliği ile karar verildi.
