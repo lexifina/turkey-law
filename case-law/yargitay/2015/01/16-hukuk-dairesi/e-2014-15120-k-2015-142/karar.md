@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2014/15120 E. , 2015/142 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Yargıtay bozma ilamında özetle; "çekişme konusu taşınmaz başında yerel bilirkişiler, tespit bilirkişileri ve taraf tanıklarının katılımıyla yeniden keşif yapılarak, taşınmazın davacıların kök murisi ...’dan mı, yoksa ...’ın akrabası ...’den mi intikal ettiğinin tereddüte yer vermeyecek şekilde tespit edilmesi, yapılacak araştırmada taşınmazın öncesinin bir bütün olduğu söylenen taşınmazlarla ilgili davanın sonucunun gözetilerek bir karar verilmesi" gereğine değinilmiştir. Mahkemece bozma ilamına uyularak yapılan yargılama sonunda davanın reddine, çekişme konusu 145 ada 5 parsel sayılı taşınmazın tespit gibi davalı ... adına tapuya tesciline karar verilmiş; hüküm, yargılma sırasında ölen davacı ... mirasçıları vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, mahkemece hükmüne uyulan bozma kararında açıklandığı gibi işlem yapılıp sonucuna göre hüküm verilmiş olmasına, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde bulunmayan temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı bakiye temyiz karar harcının temyiz edenlerden alınmasına, 22.01.2015 gününde oybirliği ile karar verildi.
