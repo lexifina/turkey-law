@@ -1,0 +1,11 @@
+1. Ceza Dairesi 2013/5633 E. , 2015/171 K.
+
+"İçtihat Metni"Ağır Ceza Mahkemesi
+SUÇ : Kasten öldürmeye teşebbüs, silahlı tehdit, 6136 sayılı Yasaya muhalefet.
+
+1-) Sanık ........ hakkında silahlı tehdit suçundan 5271 sayılı CMK’nun 231/5. maddesi uyarınca verilen hükmün açıklanmasının geri bırakılmasına ilişkin hüküm, aynı kanunun 231/12. maddesi uyarınca itiraz yoluna tabi olup, temyiz kabiliyeti bulunmadığından, mahallince değerlendirilmek üzere temyiz incelemesi dışı bırakılmıştır.
+2-) Oluşa ve dosya içeriğine göre; sanık ......., eşi ile mağdur arasında sadakat ilkesi ile uyumlu bulunmayan yakınlık bulunduğunu öğrenmesi üzerine, olay günü tabancasını mağdura doğrultarak ölümle tehdit ettiği, mağdurun kaçmaya başladığı, sanığın ise tabanca ile mağdurun arkasından ateş ederek toraks bölgesinden ve kalçasından birer isabetle vurduğu, hemotoraks meydana getirerek yaşamsal tehlike geçirecek şekilde yaraladığı olayda,
+a-) Mağdurdan kaynaklanan haksız hareketlerin ulaştığı boyut dikkate alınarak, cezanın dörtte birinden dörtte üçüne kadarının indirilmesini öngören 5237 sayılı TCK.nun 29. maddesinin uygulanması sırasında asgari oranda indirim yapılması yerine, yazılı şekilde 1/2 oranında indirim yapılarak eksik ceza tayini,
+b-) 9-15 yıl arasında hapis cezası öngören 5237 sayılı TCK.nun 35. maddesinin uygulanması sırasında meydana gelen zarar ve tehlikenin ağırlığı birlikte dikkate alınarak makul bir ceza yerine 9 yıl hapis cezası tayin edilmesi suretiyle eksik ceza verilmesi,
+Aleyhe temyiz bulunmadığından bozma nedeni yapılmamıştır.
+3) Toplanan deliller karar yerinde incelenip, sanık ...... mağdur ....... kasten öldürmeye teşebbüs ve 6136 sayılı Yasaya aykırılık suçlarının sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suçların niteliği tayin, eleştiri nedeni saklı kalmak üzere tahrike ve takdire ilişen cezayı azaltıcı sebeplerin nitelik ve derecesi takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre verilen hükümlerde eleştiri nedenleri dışında isabetsizlik görülmemiş olduğundan, sanık ve müdafiinin usule, eksik inceleme, sübuta, suç niteliğine yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle, hükümlerin tebliğnamedeki düşünce gibi ONANMASINA, 22/01/2015 gününde oybirliği ile karar verildi.
