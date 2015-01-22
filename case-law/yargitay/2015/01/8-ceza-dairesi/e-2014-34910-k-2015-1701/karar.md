@@ -1,0 +1,22 @@
+8. Ceza Dairesi 2014/34910 E. , 2015/1701 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : İşkence
+HÜKÜM : 765 sayılı TCK.nun 102/3 ve 104/2. madde ve fıkraları uyarınca açılan kamu davasının ortadan kaldırılması
+
+Gereği görüşülüp düşünüldü:
+
+Dava zamanaşımı, olay tarihinden itibaren yasa tarafından belirlenen sürelerin geçmesi halinde Devletin yargılama hakkından vazgeçmesidir. Fiil hukuka aykırı ve suç teşkil etse bile fail cezalandırılmamakta, davanın düşürülmesine karar veril- mektedir.
+
+T.C. Anayasa'sının 38. maddesinin 1. fıkrasında, ''kimse, işlendiği zaman yürürlükte bulunan kanunun suç saymadığı bir fiilden dolayı cezalandırılamaz; kimseye suç işlediği zaman kanunda o suç için konulmuş olan cezadan daha ağır bir ceza verilemez'' denildikten sonra 2. fıkrada, ''suç ve ceza zamanaşımı ile ceza mahkumiyetinin sonuçları konusunda da yukarıdaki fıkra uygulanır'' denmekle, suç tarihinden sonra yürürlüğe giren ve zamanaşımı süresi yönünden aleyhe sonuç doğuran yasanın uygu- lanamayacağı kabul edilmiştir.
+Dava zamanaşımı, sonuçları itibariyle maddi ceza hukukuna ilişkin olup Anayasa'nın 38, TCK.nun 2 ve 7. maddeleri uyarınca, suç tarihinden sonra lehe yapılan yasal değişiklikten sanık yararlanacak, aleyhe olan değişiklikler ise uygulanmayacaktır. Diğer bir anlatımla, suç tarihinden sonra yürürlüğe giren yasayla zamanaşımı süresi sanık aleyhine yeniden düzenlenmişse aleyhe sonuç doğuran yeni yasa değil, suç tarihinde yürürlükte bulunan ve lehe olan yasa tatbik olunacaktır. Yargıtay'ın süreklilik gösteren uygulamaları bu doğrultudadır.
+Somut olayda; sanıklara yüklenen suç olay tarihinde yürürlükte bulunan 765 sayılı TCK.nun 243. maddesinde düzenlenmiş olup, zamanaşımına ilişkin bir hüküm içermemektedir. Dava zamanaşımı, yasanın 102 ve devamı maddelerinde düzenlenmiştir. 01.06.2005 tarihinde yürürlüğe giren 5237 sayılı TCK.nun 94. maddesinde, yasanın kabul edildiği ilk şeklinde zamanaşımına ilişkin bir hüküm bulunmadığı halde, 11.04.2013 gün, 6459 sayılı Yasanın 9. maddesi ile 94. maddeye eklenen 6. fıkrada ''Bu suçtan dolayı zamanaşımı işlemez'' hükmü kabul edilmiştir. Dava zamanaşımının uygulanmayacağını kabul etmesi nedeniyle aleyhe olan bu hüküm, yürürlüğe girdiği tarihten sonra işlenen suçlarda uygulanacak, geçmişe etkili olmayacaktır.
+Bu itibarla incelenen dosyada, suçun işlendiği iddia olunan 12.09.1980 tarihinde yürürlükte bulunan 765 sayılı TCK.nun, 4449 sayılı Yasa ile değişiklik yapılmadan önce 243. maddesinde suçun yaptırımı ''5 seneye kadar hapis ve ömür boyu veya süreli memuriyetten yoksun kılma'' cezası iken, olaydan sonra 26.08.1999 tarih ve 4449 sayılı Yasanın 1. maddesi ile yapılan değişiklik sonucu hapis cezasının (5252 sayılı Yasanın 6. maddesi ile ağır hapis cezası hapis cezasına dönüştürülmüştür.) yukarı sınırı 8 yıl olarak kabul edilmiştir.
+
+01.06.2005 günü yürürlüğe giren 5237 sayılı TCK.nun 94. maddesinde ise, 3 yıldan 12 yıla kadar hapis cezası öngörülmüştür.
+
+Yasal değişiklikler gözetildiğinde, hükmolunacak cezaların yukarı sınır- ları ve zamanaşımı süresi itibariyle en lehe olan hüküm; suç tarihinde yürürlükte bulunan ve en fazla 5 yıl hapis cezasını öngören 765 sayılı TCK.nun 243/1. maddesi olup, aynı Yasanın 102/4 maddesinde öngörülen asli 5 yıllık, hukuki kesinti halinde 104/2 maddesi uyarınca 7 yıl 6 aylık kesintili (uzamış, olağanüstü) dava zamanaşımına tabidir.
+
+Açıklanan nedenlerle yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin soruşturma sonu- cunda oluşan inanç ve takdirine, suçun oluşumuna ve niteliğine uygun kabul ve uygulamasına, hukuka uygun, yasal ve yeterli olarak açıklanan gerekçeye göre, şikayetçi mirasçıları vekilinin, suçun sabit olduğuna ve düşme kararının usül ve yasaya aykırı olduğuna yönelik temyiz itirazlarının reddine, ancak:
+Hüküm tarihinde yürürlükte bulunan CMK.nun 223. maddesi gereğince sanık hakkında açılan kamu davasının zamanaşımı nedeniyle düşmesine karar verilmesi gerektiği gözetilmeden, ortadan kaldırma kararı verilmesi,
+Yasaya aykırı ise de, yeniden yargılama yapılmasını gerektirmeyen bu hususun, 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nun 322. maddesi gereğince düzeltilmesi mümkün bulunduğundan, hükümlerden ''ortadan kaldırılmasına'' ibaresinin çıkarılıp yerine ''CMK.nun 223/8. maddesi gereğince düşürülmesine'' yazılmak suretiyle sair yönleri usul ve yasaya uygun olan hükümlerin (DÜZELTİLEREK ONANMASINA), 22.01.2015 gününde oybirliğiyle karar verildi.
