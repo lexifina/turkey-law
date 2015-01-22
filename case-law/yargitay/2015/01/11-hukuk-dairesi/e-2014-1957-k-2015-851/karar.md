@@ -1,0 +1,9 @@
+11. Hukuk Dairesi 2014/1957 E. , 2015/851 K.
+
+"İçtihat Metni"MAHKEMESİ :TİCARET MAHKEMESİ
+
+Taraflar arasındaki davadan dolayı... Asliye Ticaret Mahkemesi’nce verilen 09/09/2013 gün ve 2011/326-2013/203 sayılı hükmün duruşmalı olarak Yargıtayca incelenmesi taraf vekilleri tarafından istenilmekle dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+Mahkemece davanın kısmen kabulüne dair verilen karar, davalı ... vekili tarafından temyiz edilmiş ise de, davalı vekili tarafından temyiz harcının yatırıldığına ilişkin bir makbuza rastlanmamıştır.
+Dava konusu uyuşmazlık 5411 sayılı Bankalar Kanunu'nun geçici 13. maddesinde sayılan davalardan değildir. Aynı gerekçeyle 492 sayılı Harçlar Kanunu'nun 123. maddesinde 5766 sayılı Kanun ile yapılan değişiklik de somut uyuşmazlığa uygulanamaz. Ayrıca hüküm tarihi itibariyle yürürlükte bulunan 5230 Sayıl....’nin .....’ne Devri ve Bazı Kanunlarda Değişiklik Yapılmasına İlişkin Kanun’un 11. maddesi uyarınca 4603 Sayılı Kanun’a tabi bankalarca yeniden yapılandırma sürecinde açılmış veya açılacak davalarda yargı harcından muafiyet getirilmiş olup, 4603 sayılı Kanun kapsamındaki bankalardan olan ......’nın anılan yasa maddesi uyarınca mahkemeler nezdinde aleyhine açılmış veya açılacak davalarda yargı harçlarından muafiyeti bulunmamaktadır.
+Bu durum karşısında, davalı Banka'nın kararı temyiz ederken harç yatırmaması doğru bulunmamış, süresinde temyiz dilekçesi temyiz defterine kaydedilmiş olduğundan davalı Banka tarafından temyiz harcı yatırılmış ise buna ilişkin makbuzun dosyaya eklenmesi, aksi halde HUMK 434/son maddesi gereğinin yerine getirilmesi için dosyanın mahalline geri çevrilmesine karar verilmiştir
+SONUÇ:Yukarıda açıklanan nedenlerle eksik hususun ikmali için dosyanın mahal mahkemesine GERİ ÇEVRİLMESİNE, 22.01.2015 tarihinde oybirliğiyle karar verildi.
