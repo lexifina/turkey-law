@@ -1,0 +1,10 @@
+12. Hukuk Dairesi 2014/27182 E. , 2015/1591 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki borçlu tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Genel haciz yolu ile yapılan ilamsız icra takibinde, borçlu, icra mahkemesine başvurusunda; takip talebi ve ödeme emri içeriğinde borcun sebebinin gösterilmediğini, dolayısıyla bu durumun İİK'nun 58. ve 60. maddelerine aykırı olduğunu ileri sürerek ödeme emrinin iptaline karar verilmesini talep etmiş, mahkemece; icra müdürlüğüne yapılan itiraz ile takibin durdurulduğu, borçlunun icra mahkemesinde itiraz nedenlerini tekrarlaması ve ödeme emrinin iptalini talep etmesinde hukuki menfaati bulunmadığından bahisle şikayetin reddine karar verildiği görülmüştür.
+Takip talebi ve ödeme emri içeriğinde borcun sebebinin gösterilmediğine yönelik İİK'nun 58. ve 60. maddelerine dayalı başvuru, İİK.nun 16.maddesi kapsamında şikayet olup, bu konuda icra mahkemesine başvuruda bulunulmasında yasaya aykırı bir durum söz konusu değildir.
+Borçlunun ilamsız icra takibinde yasal süre içinde icra dairesinde borca itiraz etmiş olması, icra mahkemesinden şikayet yoluyla ödeme emrinin iptalini istemesine engel teşkil etmez. Zira, hakkında yeniden ödeme emri tebliği gerekeceğinden borçlunun yukarıda özetlenen talepte bulunmasında hukuki yararı vardır.
+O halde mahkemece şikayetin esasının incelenerek oluşacak sonuca göre karar verilmesi gerekirken yazılı gerekçe ile istemin reddi yönünde hüküm tesisi isabetsizdir.
+SONUÇ : Borçlunun temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 22.01.2015 gününde oybirliğiyle karar verildi.
