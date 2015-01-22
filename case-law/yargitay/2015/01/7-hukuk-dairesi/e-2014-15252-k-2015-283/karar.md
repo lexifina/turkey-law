@@ -1,0 +1,8 @@
+7. Hukuk Dairesi 2014/15252 E. , 2015/283 K.
+
+"İçtihat Metni"Mahkemesi : Hatay İş Mahkemesi(Müstemir Yetkili)
+Tarihi : 16/04/2014
+Numarası : 2012/120-2014/177
+
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davalı vekili tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Dosyadaki yazılara, hükmün Dairemizce de benimsenmiş bulunan yasal ve hukuksal gerekçeleriyle dayandığı maddi delillere ve özellikle bu delillerin takdirinde bir isabetsizlik görülmemesine göre davalı vekilinin yerinde bulunmayan tüm temyiz itirazlarının reddiyle usul ve kanuna uygun olan hükmün ONANMASINA, aşağıda yazılı temyiz harcının davalıya yükletilmesine, 22.01.2015 gününde oybirliğiyle karar verildi.
