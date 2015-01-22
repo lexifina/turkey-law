@@ -1,0 +1,18 @@
+10. Hukuk Dairesi 2014/21599 E. , 2015/969 K.
+
+"İçtihat Metni"Mahkemesi :İş Mahkemesi
+
+Dava, ... giriş tarihinin Türkiye’de sigorta başlangıç tarihi olduğunun tespiti istemine ilişkindir.
+Mahkemece, ilamında belirtildiği şekilde davanın kabulüne karar verilmiştir.
+Hükmün, davalı Kurum vekili tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi tarafından düzenlenen raporla dosyadaki kâğıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+1- Dosyadaki yazılara, toplanan delillere ve hükmün dayandığı gerektirici sebeplere göre, davalı Kurum vekilinin sair temyiz itirazlarının reddi gerekir.
+2- Uyuşmazlık tarihi itibarıyla yürürlükte bulunan 17.04.2008 tarihli 5754 sayılı Yasanın 79’uncu maddesiyle değişik 3201 sayılı Yasının 3’üncü maddesi “Bu Kanunun 1 inci maddesinde belirtilenler ile yurt dışında çalışmakta iken veya yurda kesin dönüş yaptıktan sonra ölenlerin Türk vatandaşı olan hak sahipleri sigortalının Türkiye’de hiçbir sosyal güvenlik kuruluşuna tabi çalışması yoksa ..., Türkiye’de çalışması varsa en son tabi olduğu sosyal güvenlik kuruluşuna müracaat etmek suretiyle bu Kanunla getirilen haklardan yararlanırlar.
+Sosyal güvenlik sözleşmeleri uygulanmak suretiyle kendilerine veya hak sahiplerine kısmi aylık bağlanmış olanların borçlanma işlemleri aylık aldıkları sosyal güvenlik kuruluşunca yapılır.”hükmünü içerirken;
+Yine aynı Yasayla 3201 sayılı Yasanın 5’inci maddesine 4’üncü fıkra hükmü olarak eklenen ek fıkra ile de; “Yurtdışı hizmet borçlanmasına ait süreler 5510 sayılı Sosyal Sigortalar ve Genel Sağlık Sigortası Kanununa göre hangi sigortalılık haline göre geçmiş sayılacağının belirlenmesinde; Türkiye’de sigortalılıkları varsa borçlanma talep tarihindeki en son sigortalılık haline göre, sigortalılıkları yoksa aynı Kanunun 4 üncü maddesinin birinci fıkrasının (b) bendi kapsamında geçmiş sigortalılık süresi olarak kabul edilir.” hükmü getirilmiştir.
+Anılan 5754 sayılı Yasa ile, 3201 sayılı Yasada yapılan değişiklikler ve getirilen ek düzenlemelere birlikte bakıldığında; başvurulacak kuruluşların belirlenmesinde, eski 3’üncü maddede öngörülen değişik hallerden tümüyle vazgeçilmiş ve sadece; Türkiye’de sigortalılıkları varsa borçlanma talep tarihindeki en
+
+son sigortalılık haline göre, sigortalılıkları yoksa aynı Kanunun 4’üncü maddesinin birinci fıkrasının (b) bendi kapsamında geçmiş sigortalılık süresi olarak değerlendirileceği öngörülmüştür. Yasanın bu açık hükmü karşısında, artık borçlanılan sürelerin, mülga diğer sosyal güvenlik kanunları kapsamında bir sigortalılık süresi olarak değerlendirilmesi imkanı ortadan kalkmıştır. Yani, Türkiye’de hiçbir sosyal güvenlik kuruluşuna tabi çalışması bulunmayan kişilerin, 3201 sayılı Yasaya dayalı borçlanma sürelerinin 5510 sayılı Yasanın 4/1-b kapsamında sigortalılık süresi olarak değerlendirilmesi yasal bir zorunluluk haline gelmiştir.
+Anılan açıklamalar karşısında, davacının, yurtdışı borçlanması öncesi Türkiye'de sigortalılık tescilinin bulunup bulunmadığı araştırılarak, ... giriş tarihinin, Türkiye’de 5510 sayılı Yasanın 4/1-(a,b,c) maddesinde öngörülen hangi sigortalılığa giriş niteliğinde olduğuğ tespit edilip, varılacak sonuca göre hüküm kurulması gereklidir.
+Mahkemece, bu maddi ve hukuki olgular dikkate alınarak, yeniden yapılacak inceleme ve değerlendirme sonucuna göre karar verilmesi gerekirken, eksik inceleme ve araştırmayla yazılı şekilde hüküm kurulması usul ve yasaya aykırı olup bozma nedenidir.
+O hâlde, davalı Kurum vekilinin bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ: Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA, 22.01.2015 gününde oybirliğiyle karar verildi.
