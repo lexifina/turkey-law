@@ -1,0 +1,9 @@
+8. Ceza Dairesi 2014/27317 E. , 2015/1635 K.
+
+"İçtihat Metni"
+6136 sayılı Yasaya aykırılık suçundan sanık ... hakkında 01.10.2009 tarihli verilen hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanmasına ve 6136 sayılı Yasanın 13/1. madde ve fıkrası uyarınca hükümlülüğüne dair;... Asliye Ceza Mahkemesinin 08.05.2014 gün, 2013/604 esas, 2014/275 karar sayılı hükmün süresi içinde Yargıtay'ca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı C.Başsavcılığından tebliğname ile daireye gönderilkle incelendi:
+
+Gereği görüşülüp düşünüldü:
+Bozmaya uyularak; yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin soruşturma sonucunda oluşan inanç ve takdirine, suçun oluşumuna ve niteliğine uygun kabul ve uygulamasına, hukuka uygun, yasal ve yeterli olarak açıklanan gerekçeye göre sanığın, asgari hadden uzaklaşılarak ceza tayin edildiğine dair temyiz itirazlarının reddine, ancak:
+5237 sayılı TCK.nun da içtima hükümlerinin düzenlenmemiş olduğu ve her iki adli para cezalarının infazlarının farklı olması nedeni ile sanık hakkında adli para cezası ile hürriyeti bağlayıcı cezadan çevrilme adli para cezasının içtima ettirilemeyeceği gözetilmeden yazılı şekilde karar verilmesi,
+Yasaya aykırı ise de, yeniden yargılama yapılmasını gerektirmeyen bu hususun 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nun 322. maddesi gereğince düzeltilmesi mümkün bulunduğundan, hükümden "ve sanığın neticeten 7750 tl adli para cezası ile cezalandırılmasına," kısmı çıkartılarak "450 TL adli para cezası ve hürriyeti bağlayıcı cezadan çevrilme 7300 TL adli para cezasının ayrı ayrı infazına" yazılmak suretiyle hükmün (DÜZELTİLEREK ONANMASINA), 22.01.2015 gününde oybirliğiyle karar verildi.
