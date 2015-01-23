@@ -1,0 +1,11 @@
+11. Hukuk Dairesi 2014/15830 E. , 2015/924 K.
+
+"İçtihat Metni"MAHKEMESİ :TİCARET MAHKEMESİ
+
+Taraflar arasında görülen davada.... Asliye Ticaret Mahkemesi’nce bozmaya uyularak verilen 08/05/2014 tarih ve 2014/96-2014/141 sayılı kararın Yargıtayca incelenmesi davacı vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, müvekkilinin taşımasını üstlendiği... emtiasının ...’den ..’ya taşınması sırasında taşımayı yapan dava dışı ......isimli kişi tarafından alıcısına teslim edilmeyerek çalındığını, hasar bedelinin müvekkili tarafından emtia sahibine ödendiğini, davalının taşınan emtianın mali sorumluluk sigortacısı olduğunu, talep edilmesine rağmen hasar bedelinin davalı tarafından ödenmediğini, alacağın tahsili için başlatılan takibe davalının haksız ve kötüniyetli olarak itiraz ettiğini ileri sürerek, davalının itirazının iptalini ve icra inkar tazminatının davalıdan tahsilini talep ve dava etmiştir.
+Davalı vekili, emtianın taşınmasını üstlenen kişi tarafından davacıya sunulan ehliyet ve araç ruhsatının sahte olduğunu, poliçe özel şartlarına göre bu durumun teminat dışı hallerden olduğunu savunarak, davanın reddini istemiştir.
+Mahkemece, davanın kısmen kabulüne dair verilen karar, davalı vekilinin temyiz istemi üzerine Dairemizce, meydana gelen rizikonun taraflar arasındaki sigorta sözleşmesinde yazılı özel şarta göre teminat dışı olduğu gözetilerek davanın reddine karar verilmesi gerekirken eksik incelemeye dayalı olarak yazılı şekilde hüküm tesisinin doğru olmadığı gerekçesiyle bozulmuş, bozmaya uyan mahkemece de davanın reddine karar verilmiştir.
+Kararı, davacı vekili temyiz etmiştir.
+Dosyadaki yazılara, mahkemece uyulan bozma kararı gereğince hüküm verilmiş olmasına göre, davacı vekilinin bütün temyiz itirazları yerinde değildir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacı vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı bakiye 2,50 TL temyiz ilam harcının temyiz edenden alınmasına, 23/01/2015 tarihinde oybirliğiyle karar verildi.
