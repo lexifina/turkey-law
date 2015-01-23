@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2014/19486 E. , 2015/1072 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm : TCK'nın 85/2, 62/1, 53/6, 63. maddeleri gereğince mahkumiyet
+
+Taksirle öldürme suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii tarafından temyiz edilmekle, duruşmalı olarak yapılan inceleme sonucu dosya incelenerek gereği düşünüldü:
+Oluşa ve dosya içeriğine göre; gündüz saatlerinde, sanığın idaresindeki çekici ve demir yüklü yarı römorklu tır ile çift yönlü, 7 metre genişliğindeki, meskun mahal dışı karayolunda seyir halinde iken, olay mahalline geldiğinde, sağ tekerlerinin gidiş yönüne göre sağdan kaplama dışına, toprak zemine doğru çıkması akabinde kaplamaya dönmek isterken, aracındaki demir yükünün de iyi sabitlenmemesi nedeniyle düşmeye başlaması ile direksiyon hakimiyetini kaybederek, sola doğru savrulduğu ve yolun sol şeridini kapattığı sırada, karşı yönden gelmekte olan ölen sürücü ...'ın idaresindeki minibüsün ön kısmının tırın sağ yan kısmına çarpması sonucu, minibüste bulunan 10 kişinin öldüğü, 5 kişinin yaralandığı olayda, kaza tespit tutanağı ve Adli Tıp Kurumu raporuna göre, sanığın hatalı doğrultu değiştirme manevrası yapması nedeni ile asli kusurlu olduğu belirlenerek yapılan incelemede;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafiinin, sanığın karşı yönden gelen tıra çarpmamak için sağa manevra yapması nedeniyle yol dışına çıkarak, tekrar yola yöneldiği sırada kaza yapmış olması nedeni ile karşı yönden gelen tır sürücüsünün kusurunun araştırılmadığına, ölen minibüs sürücünün olay yerine gelmeden önce aracının hızını azaltmaması nedeni ile asli kusurlu, Karayolları Genel Müdürlüğü'nün yolun bakımını yapmaması nedeni ile kusurlu olduğuna, hükme esas alınan Adli Tıp Kurumu raporunun oluşa uygun bulunmadığına ve eksik incelemeye ilişkin temyiz itirazlarının reddiyle, hükmün isteme uygun olarak ONANMASINA, 23/01/2015 tarihinde oybirliğiyle karar verildi.
+TEFHİM ŞERHİ:
+23/01/2015 tarihinde verilen iş bu karar Yargıtay Cumhuriyet Savcısı .... huzurunda, duruşmada sanık ...'nın savunmasını yapmış bulunan Av. ...'nin gelmiş olduğu anlaşılmakla 23/01/2015 tarihinde usulen ve açık olarak tefhim olundu.
