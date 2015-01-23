@@ -1,0 +1,9 @@
+7. Ceza Dairesi 2014/11083 E. , 2015/1377 K.
+
+"İçtihat Metni"Asliye Ceza Mahkemesi
+SUÇ : 5015 sayılı kanuna muhalefet
+HÜKÜM : Beraat ve iade
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Sanıklardan...'a ait kamyonda ele geçirilen ürünün, TÜBİTAK-MAM analiz raporuna göre mineral yağ esaslı olduğunun tespit edildiği, suç ve karar tarihinde yürürlükte bulunan 5015 sayılı Yasanın kaçak petrol başlıklı 2. maddesinin 21. Fıkrasının c alt bendi hükmüne göre; Kurumdan izin alınmadan; akaryakıt haricinde kalan solvent, madeni ve baz yağ, asfalt, solvent nafta ve benzeri petrol ürünlerinden elde edilen akaryakıt ya da akaryakıta dönüştürmek maksadıyla kullanılan veya bulundurulan akaryakıt haricinde kalan ..., madeni yağ ve baz yağ,.. ve benzeri petrol ürünlerinin kaçak petrol kapsamı içinde sayıldığı, keza bu hükmü yürürlükten kaldıran 6455 sayılı Kanunun 54. maddesiyle düzenlenen 5607 sayılı Kaçakçılıkla Mücadele Kanunu'nun 3.maddesinin 12. fıkrasında söz konusu ürünlerin akaryakıt olarak kullanılmak üzere satımı, ticari amaçla alım fiillerinin suç olarak kabul edildiği de dikkate alınarak, sanıklardan ....'a ait işyerinde ele geçen yağın miktarı ve bu işyerinden sanıklardan ....'a ait ... plakalı aracın deposuna piyasada ... yağ adı verilen madeni yağın aktarımı yapıldığına ilişkin suçüstü hali ile dosya kapsamına göre işyerinde bu tür madeni madeni yağların satıldığının anlaşılması karşısında, 5237 sayılı TCK.nun 7. maddesi gözetilerek, sanıkların 5015 sayılı yasanın ek 5/1 maddesi uyarınca mahkumiyetine karar verilmesi yerine yazılı şekilde beraat kararı verilmesi,
+Yasaya aykırı, katılan vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün 5320 sayılı Yasanın 8/1.maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK.nun 321.maddesi uyarınca BOZULMASINA, 23.01.2015 günü oybirliğiyle karar verildi.
