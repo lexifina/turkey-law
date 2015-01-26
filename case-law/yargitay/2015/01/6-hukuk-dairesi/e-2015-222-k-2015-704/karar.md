@@ -1,0 +1,11 @@
+6. Hukuk Dairesi 2015/222 E. , 2015/704 K.
+
+"İçtihat Metni"MAHKEMESİ : İstanbul 4. İcra Hukuk Mahkemesi
+TARİHİ : 16/10/2014
+NUMARASI : 2014/672-2014/858
+
+İcra mahkemesince verilmiş bulunan yukarıda tarih ve numarası yazılı karar, davalı tarafından süresi içinde temyiz edilmiş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Dava, kiralananın tahliyesi istemine ilişkindir. Mahkemece davanın kabulüne karar verilmiş, karar davalı vekili tarafından temyiz edilmiştir.
+Davalı tüzel kişiliğe haiz ticari şirket olup Tebligat Yasasının 12 ve 13, Tebligat Tüzüğünün 17 ve 18.maddeleri tüzel kişilere yapılacak tebligat usulünü düzenlemiştir. Anılan madde hükümlerine göre tebligatın tüzel kişinin yetkili temsilcisine yapılması, yetkili temsilcinin herhangi bir sebeple orada bulunmaması veya evrakı bizzat alamayacak bir halde olması durumunda tebliğin tüzel kişinin memur ve müstahdemlerinden birine yapılması gerekir. Tebligat yetkili temsilci yerine kanunda belirtilen sıralı kişilere yapılmışsa, bunun nedenlerinin tebligat mazbatasına açıkça yazılması gerekir
+Somut olayda dava dilekçesi ekli duruşma gününü bildirir davetiye, iş yerinde işçisi imzasına tebliğ edilmiştir. Davalı şirketin yetkili temsilcisi araştırılmadan ve işyerinde bulunup bulunmadığı belirtilmeden doğrudan çalışana yapılan tebligat, yukarıda açıklanan yasal düzenlemeler gereğince usulsüz olup söz konusu tebligata dayanılarak taraf teşkili sağlandığından söz edilemez. 6100 sayılı Hukuk Muhakemeleri Kanununun 27.maddesi hükmüne göre hakim davanın taraflarını dinlemeden, onları iddia ve savunmalarını bildirmeleri için usulüne uygun olarak davet etmeden hüküm veremez. Mahkemece dava dilekçesi ve duruşma gününün davalı şirkete usulüne uygun şekilde tebliğ edilerek taraf teşkili sağlandıktan sonra işin esası hakkında karar verilmesi gerekirken bu husus göz ardı edilerek karar verilmesi doğru değildir.
+SONUÇ:Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulü ile 6100 sayılı HMK.ya 6217 Sayılı Kanunla eklenen geçici 3.madde hükmü gözetilerek HUMK.nın 428 ve İİK.nın 366.maddesi uyarınca kararın BOZULMASINA, bozma nedenine göre sair hususların incelenmesine yer olmadığına, istek halinde peşin alınan temyiz harcının temyiz edene iadesine, 26.01.2015 tarihinde oybirliğiyle karar verildi.
