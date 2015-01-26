@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2015/872 E. , 2015/1616 K.
+
+"İçtihat Metni"Tebliğname No : 5 - 2014/281630
+
+Nitelikli dolandırıcılık ve resmi belgede sahtecilik suçlarından sanık İ.. E.. ve suç ortaklarının yapılan yargılanmaları sırasında; İstanbul 12. Ağır Ceza Mahkemesiyle İstanbul 19. Ağır Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine ve iddianamede olayın anlatılış biçimine göre her iki mahkemenin dava dosyaları arasında sanıkları ve suçları yönünden şahsi, hukuki ve fiili irtibat bulunmadığı anlaşılmakla, davaların birlikte yürütülmesinde yarar görülmediğinden, İstanbul 12. Ağır Ceza Mahkemesinin 2013/193 Esas sayılı dava dosyası ile İstanbul 19. Ağır Ceza Mahkemesinin 2012/231 Esas sayılı dava dosyalarının BİRLEŞTİRİLMESİNE YER OLMADIĞINA, davaların ayrı ayrı yürütülmesine, İstanbul 12. Ağır Ceza Mahkemesinin 06/03/2014 gün ve 2013/193 Esas sayılı BİRLEŞTİRME KARARININ KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 26/01/2015 tarihinde oybirliğiyle karar verildi.
