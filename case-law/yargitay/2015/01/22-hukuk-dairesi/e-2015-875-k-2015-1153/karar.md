@@ -1,0 +1,22 @@
+22. Hukuk Dairesi 2015/875 E. , 2015/1153 K.
+
+"İçtihat Metni"MAHKEMESİ :İş Mahkemesi
+
+DAVA : Davacı, kıdem, ihbar tazminatı, yıllık izin, ulusal bayram ve genel tatil ile fazla mesai ücreti alacaklarının ödetilmesine karar verilmesini istemiştir.
+Mahkeme, isteği kısmen hüküm altına almıştır.
+Hüküm süresi içinde davalı ... ve ... tarafından temyiz edilmiş olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten sonra dosya incelendi, gereği konuşulup düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+Davacı vekili, müvekkilinin iş sözleşmesinin haklı bir sebep olmaksızın işveren tarafından feshedildiğini ileri sürerek, davalıdan kıdem, ihbar tazminatı, fazla mesai ile yıllık izin, ulusal bayram ve genel tatil ücreti alacağının ödetilmesini istemiştir.
+Davalılar, davanın reddini istemiştir.
+Mahkemece, bilirkişi raporu doğrultusunda davanın kısmen kabulüne karar verilmiştir.
+Karar, davalı ... ve ... tarafından temyiz edilmiştir.
+1-Dosyadaki yazılara toplanan delillerle kararın dayandığı kanuni gerektirici sebeplere göre, davalı ... ve ... aşağıdaki bendin kapsamı dışında kalan temyiz itirazları yerinde görülmemiştir.
+2-Taraflar arasında hükmedilen alacaklardan alt işverenin ne miktarda sorumlu olduğu hususu tartışmalıdır.
+4857 sayılı İş Kanunu'nun 120. maddesi uyarınca yürürlüğü devam eden mülga 1475 sayılı İş Kanunu'nun 14/2. maddesi hükmü, 4857 sayılı Kanun’un 6. maddesinde belirtilen işyeri devrini de içine alan geniş bir düzenleme olarak değerlendirilebilir. Gerçekten maddede işyerlerini devir veya intikalinden söz edildikten sonra “…yahut herhangi bir suretle bir işverenden başka bir işverene geçmesi veya başka bir yere nakli…” denilmek suretiyle uygulama alanı 4857 sayılı Kanun’un 6. maddesine göre daha geniş biçimde çizilmiştir. O halde kıdem tazminatı açısından asıl işveren alt işveren ilişkisinin sona ermesinin ardından işyerinden ayrılan alt işveren ile daha sonra aynı işi alan alt işveren arasında hukuki veya fiili bir bağlantı olsun ya da olmasın kıdem tazminatı açısından önceki işverenin devir tarihindeki ücret ve kendi dönemi ile sınırlı sorumluluğu, son alt işverenin ise tüm dönemden sorumluluğu kabul edilmelidir.
+Sonuç olarak, tarafların fesih konusunda irade açıklamaları veya fesih işlemi yerine geçecek işlemleri olmadığı sürece, işçinin asıl işverenden alınan iş kapsamında ve değişen alt işverenlere ait işyerinde ara vermeden çalışması halinde işyeri devri kurallarına göre çözüme gidilmesi yerinde olur. Bu durumda değişen alt işverenler işçinin iş sözleşmesini ve doğmuş bulunan işçilik haklarını devralmış sayılır. İş sözleşmesinin tarafı olan işçi veya alt işveren tarafından bir fesih bildirimi yapılmadığı sürece iş sözleşmeleri değişen alt işverenle devam edeceğinden, işyerinde çalışması devam eden işçinin feshe bağlı haklar olan ihbar ve kıdem tazminatı ile izin ücreti talep koşulları gerçekleşmiş sayılmaz. Asıl işveren tüm hizmet süresine göre kıdem tazminatı ile yıllık izin alacağından; devreden alt işveren ise kendi çalıştırdığı dönem ve ücret seviyesine göre belirlenecek kıdem tazminatından sorumlu olup, feshe bağlı yıllık izin alacağından sorumlu değildir.
+Dosyadaki bilgi ve belgelerden davacının 20.04.2007 - 01.02.2009 tarihleri arasında davalı ... ne, 02.02.2009 - 13.01.2010 tarihleri arasında ...ne ve 14.01.2010 - 07.12.2010 tarihleri arasında ... firmasına bağlı olarak ... pistinde temizlik elemanı olarak çalıştığı anlaşılmaktadır.
+Somut olayda, davacı işçi değişen alt işverenler nezdinde çalışmış en son ... şirketi nezdinde çalışırken iş sözleşmesi haklı ve geçerli bir sebebe dayanmadan feshetmiştir. Söz konusu şirket haricindeki davalılar son alt işveren olmadığından, kıdem tazminatından sadece kendi dönemi için sorumlu olup, ihbar tazminatı ve yıllık izin alacağından ise sorumlu tutulamayacağı halde, mahkemece, davalı alt işveren alacaklarının tamamından davalı müştereken ve müteselsilen sorumlu tutulmuştur.
+Mahkemece, davalı son alt işveren haricindeki alt işverenlerin kıdem tazminatından sorumlu olduğu miktar belirlenerek, bu miktar yönünden sorumluluğu cihetine gidilmeli; ihbar tazminatı ve yıllık izin alacağına ilişkin olarak ise yalnızca son alt işveren sorumlu olmakla diğer işverenler yönünden bu alacaklar için davanın reddine reddine karar verilmelidir.
+SONUÇ: Temyiz olunan kararın yukarıda yazılı sebeplerden BOZULMASINA, peşin alınan temyiz harcının isteği halinde ilgilisine iadesine, 26.01.2015 gününde oybirliğiyle karar verildi.
