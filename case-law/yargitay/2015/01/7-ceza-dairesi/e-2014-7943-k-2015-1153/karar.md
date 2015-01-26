@@ -1,0 +1,9 @@
+7. Ceza Dairesi 2014/7943 E. , 2015/1153 K.
+
+"İçtihat Metni"MAHKEMESİ : Asliye Ceza Mahkemesi
+SUÇ : 5607 sayılı yasaya muhalefet
+HÜKÜM : Beraat, iade
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Sanık ...’ın dava konusu oto yedek parçalarını Diyarbakır ilinde faaliyet gösteren ... Araç Kiralama... ve ...’nden hurda olarak satın aldığını savunup eşyaya ilişkin 13/03/2011 tarihli sevk irsaliyesini ibraz etmesi ve anılan şirketin yetkililerinin adreslerinin dosya kapsamında tespit edilmesine rağmen dinlenmediklerinin anlaşılması karşısında; gerçeğin kuşkuya yer bırakmayacak şekilde belirlenmesi açısından sevk irsaliyesini düzenleyen anılan şirketin yetkililerinin dosya kapsamında belirlenen adreslerinden ve bulunamamaları halinde yeni adreslerinin ticaret sicili, vergi dairesi gibi kurumlardan araştırılarak bulunduğunda yetkilileri dinlenmesi ile suça konu oto yedek parçalarını sattıklarını kabul etmeleri halinde anılan firmanın defter ve belgeleri üzerinde inceleme yapılmasından sonra gerekirse dava konusu eşyaya dayanak olduğu öne sürülerek ibraz edilen sevk irsaliyesinin ithaline kadar zincirleme menşei araştırması tamamlanıp, ithale ilişkin ilgili gümrük idarelerinden ...giriş beyannameleri tüm ekleriyle birlikte getirtilerek, temin edilecek tüm belgeler ve dava konusu oto yedek parçaları ile birlikte konusunda uzman bilirkişiye tevdi edilip miktar, cins ve sair özellikleri itibariyle ayniyet tespiti yapılmasının ardından sonucuna göre bir karar verilmesi gerekirken yazılı şekilde eksik inceleme ile hüküm tesisi,
+Yasaya aykırı olup, katılan vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün 5320 sayılı yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 26/01/2015 günü oybirliğiyle karar verildi.
