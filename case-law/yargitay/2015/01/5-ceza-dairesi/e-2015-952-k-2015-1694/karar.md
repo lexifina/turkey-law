@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2015/952 E. , 2015/1694 K.
+
+"İçtihat Metni"Tebliğname No : 5 - 2014/285865
+
+Dolandırıcılık suçundan sanık F.. A..'ın yapılan yargılanması sırasında; Fatsa 1. Asliye Ceza Mahkemesiyle Ünye Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Fatsa 1. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Ünye Ağır Ceza Mahkemesinin 17/04/2014 gün ve 2014/157 E. 2014/189 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 26/01/2015 tarihinde oybirliğiyle karar verildi.
