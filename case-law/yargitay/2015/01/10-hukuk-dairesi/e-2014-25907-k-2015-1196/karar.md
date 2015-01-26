@@ -1,0 +1,8 @@
+10. Hukuk Dairesi 2014/25907 E. , 2015/1196 K.
+
+"İçtihat Metni"... adına Av. ... ile 1-.... 2.... arasındaki dava hakkında ... İş Mahkemesinin 26.12.2013 günlü ve 2011/730-2013/908 sayılı red kararının, Dairemizin 09.06.2014 tarih ve 2014/4321-2014/14044 sayılı ilamı ile bozulmasına karar verilmiştir.
+Davalı ... tarafından, kararın düzeltilmesi istemiyle başvurulması üzerine, ... İş Mahkemesinin 20.10.2014 tarih ve 2011/730 E. 2014/547 K. sayılı kararı verilen talebin reddine ilişkin karar temyiz edilmiş olmakla, dosya incelendi, gereği konuşulup düşünüldü.
+Hukuk Usulü Muhakemeleri Kanunu’nun 440 ve devam eden maddelerinde yer alan düzenlemeler itibariyle karar düzeltme (Tashihi Karar) istemi Yargıtay’ın (temyiz incelemesi sonucunda vermiş olduğu bazı) kararlarına karşı tanınmış bir kanun yolu olup, karar düzeltme talebi, bu kararı vermiş olan Yargıtay Dairesinde incelenip karara bağlanması gerekirken, yerel mahkemenin Yargıtay’ın yerine geçerek karar düzeltme isteminin reddine karar vermiş olması, usul ve yasaya aykırıdır.
+Açıklanan nedenlerle mahkemenin 20.10.2014 tarihli red kararlarının bozularak ortadan kaldırılmasına ve işin esastan incelenmesinde;
+... vekili karar düzeltme talep etmiş ise de, Dairemizin kararında maddi hata bulunmamaktadır. ... vekilinin karar düzeltme istemine ilişkin olarak yapılan incelemede 5521 sayılı İş Mahkemeleri Kanunu’nun 8. maddesinin son fıkrası hükmüne göre İş Mahkemelerinden verilen kararlara karşı karar düzeltme yoluna başvurulamaz. Bu bakımdan davalı ... vekilinin karar düzeltme başvurusunun reddi gerekir.
+SONUÇ : Yukarıda açıklanan nedenle karar düzeltme isteminin REDDİNE, 26.01.2015 gününde oybirliğiyle karar verildi.
