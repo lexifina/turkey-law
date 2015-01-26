@@ -1,0 +1,12 @@
+5. Hukuk Dairesi 2014/24061 E. , 2015/708 K.
+
+"İçtihat Metni"MAHKEMESİ : Pervari Asliye Hukuk Mahkemesi
+TARİHİ : 03/06/2014
+NUMARASI : 2011/838-2014/337
+
+Taraflar arasındaki zemini Hazineye ait olan taşınmaz üzerinde bulunan muhtesat bedelinin tahsili davasından dolayı yapılan yargılama sonunda: Davanın kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca incelenmesi, davalı idare vekilince verilen dilekçe ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+- K A R A R -
+Dava, zemini Hazineye ait olan taşınmaz üzerinde bulunan muhtesat bedelinin tahsili istemine ilişkindir.
+Mahkemece davanın kabulüne karar verilmiş; hüküm, davalı idare vekilince temyiz edilmiştir.
+Fıstık bahçesi niteliğindeki taşınmaza net fıstıklık geliri esas alınarak değer biçilip, zemine ekilebilecek münavebe ürünlerinin net gelirine göre tespit edilen değer düşülerek muhtesat bedelinin tespit edilmesinde bir isabetsizlik görülmemiştir.
+Davalı idare vekilinin temyiz itirazları yerinde olmadığından usul ve yasaya uygun hükmün ONANMASINA, peşin alınan temyiz ve temyize başvurma harçlarının Hazineye irad kaydedilmesine, 26.01.2015 gününde oybirliğiyle karar verildi.
