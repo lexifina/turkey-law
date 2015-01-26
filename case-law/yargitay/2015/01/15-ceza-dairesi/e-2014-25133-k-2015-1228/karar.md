@@ -1,0 +1,11 @@
+15. Ceza Dairesi 2014/25133 E. , 2015/1228 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hizmet nedeniyle güveni kötüye kullanma
+HÜKÜM : Beraat
+
+Dosya incelenerek gereği düşünüldü;
+Güveni kötüye kullanma suçunun oluşabilmesi için; failin bir malın zilyedi olması, malın iade edilmek veya belirli bir şekilde kullanmak üzere faile rızayla tevdi ve teslim edilmesi, failin kendisine verilen malı, veriliş gayesinin dışında, zilyedi olduğu malda malikmiş gibi satması, rehnetmesi, tüketmesi, değiştirmesi veya bozması ve benzeri şekillerde tasarrufta bulunması ya da devir olgusunu inkar etmesi şeklinde, kendisine veya başkasına yarar sağlaması gerekmektedir.
+Suçun, meslek ve sanat, ticaret veya hizmet ilişkisinin ya da hangi nedenden doğmuş olursa olsun, başkasının mallarını idare etmek yetkisinin gereği olarak tevdi ve teslim edilmiş eşya hakkında işlenmesi hâlinde, nitelikli hali oluşmaktadır.
+L.L. Lider Lastik Sanayi Ticaret Limited Şirketi'nin yetkilisi olan sanıklar ... ve ..'in, katılan ... Kiralama A.Ş. ile imzaladıkları 19.06.2008 tarihli finansal kiralama sözleşmesiyle soğutma ve filtre makinesi gibi bir kısım taşınır malları kiraladıkları, taksitleri ödemede temerrüde düşmeleri nedeniyle katılan şirketin talebi üzerinde ....Asliye Ticaret Mahkemesi'nce kiralanan malları hakkında ihtiyati tedbir kararı verildiği, bu kararın infazı için 04.06.2009 tarihinde şirket adresine gidildiğinde kiralanan malların yerinde olmadığı, sanıkların bu şekilde hizmet nedeniyle güveni kötüye kullanma suçunu işledikleri iddia olunan somut olayda ;.... İcra Müdürlüğü'nün 2009/2313 sayılı icra takip dosyasında, sanıkların bir başka şirkete olan borçlarından dolayı şirkette haciz yapıldığı, şirket çalışanının söz konusu malların finansal kiralama sözleşmesiyle kiralandığını beyan etmesine rağmen malların haczedilerek kaldırıldığı, sanıkların bu nedenle kiraladıkları makineleri iade edemedikleri anlaşıldığından, suç işleme kastıyla hareket etmeyen sanıklar hakkında verilen beraat kararında bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, katılan vekilinin yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA, 26.01.2015 tarihinde oybirliğiyle karar verildi.
