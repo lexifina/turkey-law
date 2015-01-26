@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2015/1074 E. , 2015/1704 K.
+
+"İçtihat Metni"Tebliğname No : 5 - 2014/281309
+
+Kasten öldürme suçundan sanık A.. A.. ve suç ortaklarının yapılan yargılanmaları sırasında; İzmir 6. Ağır Ceza Mahkemesiyle İzmir 11. Ağır Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine göre her iki mahkemenin dava dosyaları arasında sanıkları ve suçları yönünden şahsi, hukuki ve fiili irtibat bulunduğu anlaşılmakla, davaların birlikte yürütülmesinde yarar görüldüğünden, İzmir 6. Ağır Ceza Mahkemesinin 2014/151 Esas sayılı dava dosyası ile İzmir 11. Ağır Ceza Mahkemesinin 2014/188 Esas sayılı dava dosyalarının BİRLEŞTİRİLMESİNE, İzmir 6. Ağır Ceza Mahkemesi Kararındaki gerekçeye göre İzmir 11. Ağır Ceza Mahkemesinin 05/05/2014 tarih ve 2014/188 E, 2014/105 K. Sayılı birleştirme kararının kaldırılmasına, yargılamanın İzmir 11. Ağır Ceza Mahkemesi dosyası üzerinden yürütülmesine, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 26/01/2015 tarihinde oybirliğiyle karar verildi.
