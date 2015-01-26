@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2014/2344 E. , 2015/1124 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm : TCK'nın 85/1, 62/1, 50/4, 50/1-a, 52/4, 53/6. maddeleri gereğince mahkumiyet
+
+Taksirle öldürme suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii ve katılanlar vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Bozma ilamına uyularak yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafiinin eksik incelemeye dayalı olarak karar verildiğine, kusur durumuna, katılanlar vekilinin ceza miktarına, hükmedilen hapis cezasının adli para cezasına çevrilmiş olmasına ilişkin sair temyiz itirazlarının reddine, ancak;
+Hükmün esasını teşkil eden kısa kararda ve gerekçeli kararın hüküm fıkrasında, sanık hakkında belirlenen tam gün sayısı ile bir gün karşılığı olarak takdir edilen miktarın çarpılması işlemi sırasında, uygulanan kanun ve maddesinin gösterilmemesi suretiyle CMK'nın 232/6 ve adli para cezasının belirlenmesine esas tam gün sayısının gösterilmemesi suretiyle TCK'nın 52/3. maddelerine aykırı hareket edilmesi,
+Kanuna aykırı olup, sanık müdafii ve katılanlar vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu nedenlerle 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince BOZULMASINA; ancak, yeniden yargılama gerektirmeyen bu hususlarda aynı Kanun'un 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden; hükmün 4. paragrafındaki “TCK'NIN 50/4 maddesi delaletiyle TCK.nun 50/1.a maddesi” ibaresinin, “TCK'nın 50/4. maddesi atfıyla aynı Kanun'un 50/1-a ve 52/2. maddeleri” şeklinde değiştirilmesi, aynı paragrafta yer alan, “24.300 TL” ibaresinden önce, hükme, “1215 gün karşılığı” ibaresinin ilave edilmesi suretiyle, sair yönleri usul ve kanuna uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 26.01.2015 tarihinde oybirliğiyle karar verildi.
