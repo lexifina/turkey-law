@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2014/2198 E. , 2015/1180 K.
+
+"İçtihat Metni"Mahkemesi :Sulh Ceza Mahkemesi
+Suç : Taksirle yaralama
+Hüküm : TCK'nın 89/1, 89/3-b, 62, 51/1-3. maddeleri gereğince
+mahkumiyet – erteleme
+
+Taksirle yaralama suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanığın, ... Kadın Doğum ve Çocuk Hastalıkları Hastanesinde uzman doktor olarak görev yaptığı, katılanın ise doğum yapmak üzere hastaneye müracaat ettiği ve sanık tarafından gerekli kontrol ve muayenesinin yapılmasına mütakip katılanın sezeryan ile doğuma alındığı, katılanın doğuştan tek böbrekli olması ve böbreğininde normalde olması gereken yerden farklı bir yerde olması nedeniyle sezeryan sırasında sanığın böbreğin rahime yapışık bir kist olduğunu, batın içi açıldığından hastanın ikinci kez ameliyat olmaması için kist olduğunu düşündüğü kitleyi ameliyat sırasında keserek aldığı, operasyondan sonrasında kesilen kısmın böbrek olduğununun fark edildiği olay nedeni ile düzenlenen Adli Tıp Kurumu 3. İhtisas Dairesi'nin 30.01.2012 tarihli raporunda; “mevcut tıbbi belgelere göre sezeryan amacı ile girilen ameliyatta, ameliyat sırasında tespit edilen başka bir anormalliğin değerlendirilmesi yapılmadan, ne olduğu bilinmeden cerrahi olarak tedavi yoluna girildiği, acil olmayan cerrahi müdahaleler öncesinde, hastanın muayene, laboratuvar ve görüntüleme yöntemleri ile değerlendirilmesi, ön veya kesin tanısı konulması sonra cerrahi müdahale yapılması gerektiğinden hekimin uygulamasının tıp kurallarına uygun olmadığı” gerekçesi ile sanığa kusur izafe edildiği anlaşılmakla;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafinin sanığın kusurunun bulunmadığına, eksik incelemeye, seçenek yaptırım ve hükmün açıklanmasının geri bırakılması hükümlerinin uygulanması gerektiğine ilişkin temyiz itirazlarının reddiyle, hükmün isteme uygun olarak ONANMASINA, 26/01/2015 tarihinde oybirliğiyle karar verildi.
