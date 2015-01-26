@@ -1,0 +1,7 @@
+1. Ceza Dairesi 2013/6142 E. , 2015/185 K.
+
+"İçtihat Metni"Ağır Ceza Mahkemesi
+SUÇ : Kasten öldürmeye teşebbüs
+
+1- Sanık ...’in, bıçakla mağdur ...’e vurarak sağ omuz, göğüs ve batın bölgesinden toplam dört bıçak darbesiyle diafragmada, dalakta yaralanmaya, yaşamsal tehlike geçirmesine ve dalağın alınması nedeniyle duyulardan veya organlardan birinin işlevinin yitirilmesine neden olacak şekilde yaraladığı olayda; teşebbüs nedeniyle 9 yıldan 15 yıla kadar hapis cezası öngören TCK.nun 35. maddesi ile uygulama yapıldığı sıarada meydana gelen zarar ve tehlikenin ağırlığı birlikte değerlendirilerek üst sınıra yakın bir ceza yerine 12 yıl hapis cezasına hükmedilmesi suretiyle eksik ceza tayini aleyhe temyiz bulunmadığından bozma nedeni yapılmamıştır.
+2- Toplanan deliller karar yerinde incelenip, sanık ...’in kasten öldürmeye teşebbüs suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suç niteliği tayin, cezayı azaltıcı tahrik ve takdiri indirim sebebinin nitelik ve derecesi takdir kılınmış, savunmaları inandırıcı gerekçelerle değerlendirilip kısmen reddedilmiş, incelenen dosyaya göre verilen hükümde eleştiri nedeni dışında isabetsizlik görülmediğinden, sanık müdafiinin eksik incelemeye, suç vasfına vesaireye yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle, sanık hakkında kurulan hükmün tebliğnamedeki düşünce gibi ONANMASINA, 26/01/2015 gününde oybirliğiyle karar verildi.
