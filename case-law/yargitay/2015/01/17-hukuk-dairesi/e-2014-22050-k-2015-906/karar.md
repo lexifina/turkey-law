@@ -1,0 +1,5 @@
+17. Hukuk Dairesi 2014/22050 E. , 2015/906 K.
+
+"İçtihat Metni"Davacı ...AŞ ile davalılar ..., ..., ..., ... ve ... arasındaki dava hakkında ... Hukuk Mahkemesinden verilen 10/10/2012 gün ve 2011/497 E. ve 2012/320 K. sayılı hükmün Dairenin 01/07/2104 gün ve 2012/15039 Esas ve 2014/10401 Karar sayılı ilamı ile bozulmasına karar verilmişti. Süresi içinde davacı vekili ve davalı ... vekili tarafından kararın düzeltilmesi istenilmekle, dosya incelendi, gereği düşünüldü:
+- K A R A R -
+Dosya içeriğine, Yargıtay ilamında benimsenen gerektirici sebeplere göre 6100 sayılı HMK.nin geçici 3.maddesi 2.fıkrası delaletiyle 1086 sayılı HUMK.nin 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteğinin REDDİNE, aynı Yasanın 442. maddesi uyarınca 251,00 TL para cezasının davalı ...'dan 251,00 TL para cezasının da davacıdan alınarak Hazineye gelir kaydettirilmesine aşağıda dökümü yazılı 5,20 TL kalan red harcının karar düzeltme isteyen davacıdan 5,20 TL kalan red harcının da karar düzeltme isteyen davalı ...'dan alınmasına 26.01.2015 tarihinde oybirliğiyle karar verildi.
