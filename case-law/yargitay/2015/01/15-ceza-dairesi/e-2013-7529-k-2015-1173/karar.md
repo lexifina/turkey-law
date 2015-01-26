@@ -1,0 +1,11 @@
+15. Ceza Dairesi 2013/7529 E. , 2015/1173 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+HÜKÜM : Beraat
+
+Dosya incelenerek gereği düşünüldü;
+Dolandırıcılık suçunun oluşabilmesi için; failin bir kimseyi, kandırabilecek nitelikte hileli davranışlarla hataya düşürüp,onun veya başkasının zararına, kendisine veya başkasına yarar sağlaması gerekmektedir. Hile nitelikli bir yalandır. Fail tarafından yapılan hileli davranış belli oranda ağır, yoğun ve ustaca olmalı,sergileniş açısından mağdurun inceleme olanağını ortadan kaldıracak nitelikte bir takım hareketler olmalıdır. Kullanılan hileli davranışlarla mağdur yanılgıya düşürülmeli ve bu yanıltma sonucu yalanlara inanan mağdur tarafından sanık veya bir başkasına haksız çıkar sağlanmalıdır. Hilenin kandırıcı nitelikte olup olmadığı olaysal olarak değerlendirilmeli, olayın özelliği, fiille olan ilişkisi, mağdurun durumu, kullanılmışsa gizlenen veya değiştirilen belgenin nitelikleri ayrı ayrı nazara alınmalıdır.
+Sanığın, kooperatif üyeliğini müştekiye devretmiş olmasına rağmen, söz konusu üyeliğin çekilişte kendi üzerine tapulanmasından yararlanarak hisseyi üçüncü kişilere satarak dolandırıcılık suçunu işlediğinin iddia edildiği olayda,
+Yargıtay Ceza Genel Kurulu’nun 19.11.2002 tarih ve 272-402 E. K. sayılı kararında da açıklandığı üzere, 1412 sayılı CMUK'nın 223/son maddesi ile aynı mahiyette hüküm içeren 5271 sayılı CMK'nın 193/2. maddesine göre; mahkemeye gelmemiş sanık hakkında duruşma yapılamayacağına ilişkin temel kuralın istisnasının, dosya kapsamına göre ilk bakışta eylemin suç oluşturmayacağının anlaşılması halinde verilen beraat kararı ile sınırlı olduğu, buna göre; sanığın sorgusu yapılmadan mevcut kanıtlar tartışılarak ve delil takdirine girmek suretiyle beraat kararı verilmesinin mümkün bulunmadığı gözetilmeden, sorgusu yapılmayan sanık hakkında yargılamaya devamla yazılı şekilde hüküm kurulması,
+Bozmayı gerektirmiş, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, sair yönleri incelenmeyen hükmün bu nedenlerle, 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, 26/01/2015 tarihinde oybirliğiyle karar verildi.
