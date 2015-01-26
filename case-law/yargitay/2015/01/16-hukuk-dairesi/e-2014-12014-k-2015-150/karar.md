@@ -1,0 +1,5 @@
+16. Hukuk Dairesi 2014/12014 E. , 2015/150 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Dava, genel mahkemeden aktarılan dava niteliğinde olup; çekişmeli taşınmazların sınırlarında devlet ormanı bulunduğu, ayrıca, hükmüne uyulan Yargıtay ... Dairesi’nin 2003/7261 Esas, 2003/8352 Karar sayılı bozma ilamında da orman yönünden araştırma yapılması gereğine değinildiği ve mahkemece de bu yönde araştırma ve inceleme yapılarak karar verildiği anlaşılmaktadır. Davanın açıklanan bu niteliğine göre 3402 sayılı Yasa'nın 30/2. maddesi uyarınca re'sen malik araştırma yapılması zorunlu olup; 6831 sayılı Yasa'nın 1. maddesi uyarınca orman sayılıp sayılmadığı yönünden inceleme yapılması gerektiğinden Yargıtay Büyük Genel Kurulu'nun 24.01.2014 gün ve 2014/1 sayılı kararı ile kabul edilen Hukuk Dairelerine ilişkin iş bölümü uyarınca temyiz incelemesi Yargıtay ...Dairesi’ne ait bulunmaktadır. Bu nedenle dosyanın Yargıtay ... Dairesi Başkanlığına GÖNDERİLMESİNE, 29.01.2015 gününde oybirliğiyle karar verildi.
