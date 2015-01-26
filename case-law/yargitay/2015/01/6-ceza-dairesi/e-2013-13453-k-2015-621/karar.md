@@ -1,0 +1,7 @@
+6. Ceza Dairesi 2013/13453 E. , 2015/621 K.
+
+"İçtihat Metni"MAHKEMESİ : Ağır Ceza Mahkemesi
+SUÇ :Suç işlemek amacıyla örgüt kurmak, suç örgütüne üye olmak, Suç örgütünün ismini kullanarak tehditte bulunmak, Suç örgütüne yarar sağlamak maksadıyla yağma yapmak, Nitelikli yağma ve bu suça iştirak, Tefecilik, Silah ile tehdit, Kişiyi hürriyetinden yoksun kılmak, Konut dokunulmazlığını ihlal etmek, 6136 sayılı Yasa'ya aykırılık, Mala zarar vermek, Genel güvenliği kasten tehlikeye sokmak, Suç delillerini yok etmek ve gizlemek veya değiştirmek, Evrakta sahtecilik, Kamu araçlarını suçta kullanmak
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya görüşüldü:
+Müştekiler.,...,...,,...,,..'un kendilerine yönelik eylemleri nedeniyle bir kısım sanıklardan şikayetçi oldukları ve kovuşturma aşamasında talimat yoluyla veya mahkemesince alınan beyanlarında şikayetçi olduklarını beyan edip davaya katılma talebinde bulundukları, adı geçen müştekilere gerekçeli kararın tebliğine ilişkin tebligat belgelerinin dosyada bulunmadığı anlaşıldığından, 5271 sayılı CMK'nın 260/1. maddesi uyarınca öncelikle tebligatlar yapılmışsa, tebligat belgelerinin ve temyiz dilekçesi sundukları takdirde dilekçelerinin dosyaya eklenmesinden ve temyiz dilekçesi sunmaları halinde bu konuda ek tebliğname düzenlendikten sonra incelenmek üzere gönderilmesi için dosyanın Cumhuriyet Başsavcılığının İADESİNE, 26.01.2015 tarihinde oybirliğiyle karar verildi.
