@@ -1,0 +1,6 @@
+1. Ceza Dairesi 2014/4212 E. , 2015/203 K.
+
+"İçtihat Metni"Ağır Ceza Mahkemesi
+SUÇ : Kasten öldürme
+
+Toplanan deliller karar yerinde incelenip, sanık........ kasten öldürme suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suç niteliği tayin, tahrike ve takdire ilişen cezayı azaltıcı sebeplerin niteliği takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, sanık ....... hakkında kasten öldürme suçundan elde edilen delillerin hükümlülüğe yeter nitelik ve derecede bulunmadığı gerekçeleri gösterilerek mahkemece kabul ve takdir kılınmış, incelenen dosyaya göre verilen hükümlerde isabetsizlik görülmemiş olduğundan, sanık ......... müdafiinin temyiz dilekçesinde ve duruşmalı incelemedeki sübuta, eksik incelemeye, katılan........ vekilinin sübuta, vasfa, haksız tahrik bulunmadığına yönelen ve yerinde görülmeyen sair temyiz itirazlarının reddiyle, kısmen re'sen de temyize tabi hükümlerin tebliğnamedeki düşünce gibi ONANMASINA, 26/01/2015 günü oybirliği ile karar verildi. 26/01/2015 gününde verilen işbu karar Yargıtay Cumhuriyet Savcısı ......nın huzurunda ve duruşmada savunmasını yapmış bulunan sanık ...... müdafii Avukat ........nun yokluğunda 29/01/2015 gününde usulen ve açık olarak anlatıldı.
