@@ -1,0 +1,4 @@
+10. Hukuk Dairesi 2014/4047 E. , 2015/1257 K.
+
+"İçtihat Metni"... adına Av. ... ile 1-... adına Av. ... 2... adına Av. .. arasındaki dava hakkında . İş Mahkemesi'nden verilen 31.12.2013 günlü ve 2010/309E.-2013/1386K. sayılı hükmün, temyizen incelenmesi davacı avukatı tarafından istenilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Dosyadan, davacılar murisinin ölümüne neden olduğu iddia edilen olayın iş kazası olduğunun Kurumca kabul edildiğinin anlaşılması karşısında davacıya ve murisin diğer hak sahiplerine ölüm geliri bağlanıp bağlanmadığı hususunun Kurum'dan sorulması ile alınacak cevabi yazının dosya arasına celpedilerek, iş bu dosyaya eklendikten sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, temyiz itirazlarının bu noksanlık giderilip dosya geldikten sonra incelenmesine, 26.01.2015 gününde oybirliğiyle karar verildi.
