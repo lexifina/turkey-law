@@ -1,0 +1,5 @@
+17. Hukuk Dairesi 2015/703 E. , 2015/1012 K.
+
+"İçtihat Metni"Davacı ... ile davalılar ... ve ... Şti. arasındaki dava hakkında ...Asliye Hukuk Mahkemesinden verilen 24.05.2013 gün ve 2013/211 Esas ve 2013/167 Karar sayılı ve ...Asliye Ticaret Mahkemesinden verilen 02.01.2014 gün, 2013/889 Esas, 2014/1 Karar sayılı karşılıklı verilmiş görevsizlik kararları üzerine Dairenin 03.06.2014 gün ve 2014/3299 Esas ve 2014/8966 Karar sayılı ilamı ile ... Asliye Ticaret Mahkemesinin yargı yeri olarak belirlenmesine karar verilmişti. Süresi içinde davalılar vekili tarafından kararın düzeltilmesi istenilmekle, dosya incelendi, gereği düşünüldü:
+- K A R A R -
+6100 sayılı HMK.nin geçici 3/2. maddesi delaletiyle 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu'nun 1711 sayılı yasa ile değişik 440/III-3. maddesi gereğince merci tayinine ilişkin Yargıtay kararlarına karşı karar düzeltmesi yoluna başvurulamayacağından; davalılar vekilinin karar düzeltme isteminin (dilekçesinin) REDDİNE, tashihi karar red harcının karar düzeltme isteyen davalılara geri verilmesine 26.1.2015 tarihinde oybirliğiyle karar verildi.
