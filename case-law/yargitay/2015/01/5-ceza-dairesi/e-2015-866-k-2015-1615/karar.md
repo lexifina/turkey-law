@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2015/866 E. , 2015/1615 K.
+
+"İçtihat Metni"Tebliğname No : 5 - 2014/399732
+
+Uyuşturucu veya uyarıcı madde ticareti yapma veya sağlama, suç işlemek amacıyla örgüt kurma suçlarından sanık A.. S.. ve suç ortaklarının yapılan yargılanmaları sırasında; Bakırköy 10. Ağır Ceza Mahkemesiyle Kırıkkale Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Kırıkkale Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Bakırköy 10. Ağır Ceza Mahkemesinin 01/07/2014 gün ve 2014/219 E. 2014/248 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, tutuklu sanık A.. S.. müdafii Av. M.. E..'in 19/12/2014, 22/12/2014 tarihli ve tutuklu sanık A.. P..'ın 11/12/2014 tarihli tutukluluğun devamına ilişkin vaki itirazları ile sanık M.. Ö..'in tahliye talebinin mahallinde değerlendirilmesine, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 26/01/2015 tarihinde oybirliğiyle karar verildi.
