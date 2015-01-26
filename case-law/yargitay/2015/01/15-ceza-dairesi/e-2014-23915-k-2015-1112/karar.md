@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2014/23915 E. , 2015/1112 K.
+
+"İçtihat Metni"
+Güveni kötüye kullanma suçundan sanık...'ün, 5237 sayılı Türk Ceza Kanunu’nun 155/2, 62, 52. maddeleri uyarınca 1 yıl 8 ay hapis ve 2,000,00 Türk lirası adli para cezası ile cezalandırılmasına, 5271 sayılı Ceza Muhakemesi Kanunu’nun 231/5. maddesi gereğince hükmün açıklanmasının geri bırakılmasına dair ..Asliye Ceza Mahkemesinin 29/05/2014 tarihli ve 2014/45 esas, 2014/99 sayılı kararma yönelik itirazın kabulüne ilişkin ... Ağır Ceza Mahkemesinin 18/07/2014 tarihli ve 2014/769 değişik iş sayılı karar aleyhine Yüksek...Bakanlığınca verilen 21.11.2014 gün ve 2014/20603/70136 sayılı kanun yararına bozma talebine dayanılarak dava dosyası Yargıtay Cumhuriyet Başsavcılığının 02.12.2014 gün ve 2014/387078 sayılı tebliğnamesiyle dairemize gönderilmekle okundu.
+Kanun yararına bozma isteyen tebliğnamede;
+Dosya kapsamına göre; Her ne kadar ...Ağır Ceza Mahkemesince sanığın hükmün açıklanmasının geri bırakılmasını isteyip istemediğinin sorulmadığı gerekçesiyle itirazın kabulüne karar verilmiş ise de;
+Sanığın 29/05/2014 tarihli 1. celsede açıkça hakkında hükmün açıklanmasının geri bırakılmasına karar verilmesini talep etmiş olması karşısında, itirazın bu yönden reddine karar verilmesi gerekirken, yazılı şekilde itirazın kabulüne karar verilmesinde isabet görülmediğinden, 5271 sayılı CMK'nın 309. maddesi uyarınca anılan kararın bozulması lüzumu kanun yararına bozma talebine dayanılarak ihbar olunmuştur.
+GEREĞİ DÜŞÜNÜLDÜ:
+Kanun yararına bozmaya atfen düzenlenen ihbarnamedeki düşünce yerinde görüldüğünden; .. Ağır Ceza Mahkemesi'nin 18/07/2014 tarih ve 2014/769 D. İş sayılı kararının 5271 sayılı CMK'nın 309. maddesi gereğince BOZULMASINA, bozma nedenine göre müteakip işlemlerin mahallinde mahkemesince yerine getirilmesine, 26/01/2015 tarihinde oy birliğiyle karar verildi.
