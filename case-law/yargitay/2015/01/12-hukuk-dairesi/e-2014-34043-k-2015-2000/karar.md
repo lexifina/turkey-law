@@ -1,0 +1,11 @@
+12. Hukuk Dairesi 2014/34043 E. , 2015/2000 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki borçlu tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+Sair temyiz itirazları yerinde değil ise de;
+Borçlunun, taşınmaz ihalesinin, ilanın düşük tirajlı gazetede yapılması, satış ilanının ilgiliere usulüne uygun olarak tebliğ edilmediği, ihale bedelinin satış masraflarını karşılamadığı ve ihale tutanağının yasal şartları taşınmadığı gerekçesiyle usulsüz olduğunu belirterek fesh istemi ile icra mahkemesine başvurduğu, mahkemece, şikayetin reddine karar verildiği anlaşılmaktadır.
+İİK'nun 134/8. maddesinde; "İhalenin feshini şikayet yolu ile talep eden ilgili, vaki yolsuzluk neticesinde kendi menfaatlerinin muhtel olduğunu ispata mecburdur" düzenlemesi yer almaktadır.
+Somut olayda, ihale konusu taşınmazın 310.000 TL muhammen bedel ile satışa çıkarıldığı ve 351.300 TL üzerinden ihale edildiği görülmektedir. Dolayısıyla zarar unsuru gerçekleşmemiş olup, şikayetçi, İİK.nun 134/8. maddesi kapsamında kendi menfaatinin muhtel olduğunu ispatlayamadığındanihalenin feshini istemekte hukuki yararı bulunmamaktadır.
+Bu durumda, mahkemece ihalenin feshi isteminin, İİK.nun 134/8.maddesi gereğince zarar unsurunun bulunmaması nedeniyle esasa girilmeden reddine karar verilmesi ve para cezasına hükmedilmemesi gerekirken, istemin yazılı gerekçe ile reddi ve ayrıca para cezasına hükmolunması doğru değildir.
+SONUÇ : Borçlunun temyiz itirazlarının kısmen kabulü ile .....İcra Mahkemesinin 20.06.2014 tarih ve 2014/209 E-2014/487 K. sayılı kararının hüküm bölümünün para cezasına ilişkin ikinci bendinin karar metninden çıkarılmasına, kararın düzeltilmiş bu şekliyle İİK. 366. ve HUMK. 438. maddeleri uyarınca (ONANMASINA), alınması gereken 27,70 TL temyiz harcından, evvelce alınan harç varsa mahsubu ile eksik harcın temyiz edenden tahsiline, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 27.01.2015 gününde oybirliğiyle karar verildi.
