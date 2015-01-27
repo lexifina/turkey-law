@@ -1,0 +1,16 @@
+7. Ceza Dairesi 2014/13538 E. , 2015/1336 K.
+
+"İçtihat Metni"Asliye Ceza Mahkemesi
+SUÇ : 4733 sayılı kanuna muhalefet
+HÜKÜM : Hükümlülük, erteleme, müsadere
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Sanığın sabıkasında kayıtlı kararların hükmün açıklanmasının geri bırakılmasına ilişkin olduğu gözetilmeksizin, bu kararlara dayanılmak suretiyle sanık hakkında hükmün açıklanmasının geri bırakılmasına yer olmadığına karar verilmesi yasaya aykırı ise de, suçun işlenmesiyle kamunun uğradığı zararın giderilmemiş olması, CMK'nun 231.maddesi uyarınca hükmün açıklanmasının geri bırakılmasına objektif koşullar yönünden engel teşkil ettiğinden, bu husus bozma nedeni yapılmamıştır.
+Sair temyiz itirazları yerinde değil ise de,
+1-5237 Sayılı TCK'nun 51/7. maddesi gereğince sanığın denetim süresi içinde kasıtlı bir suç işlemesi halinde; ertelenen cezanın kısmen veya tamamen infaz kurumunda çektirilmesine karar verilmesi gerektiği halde, infazı kısıtlayacak şekilde sanığın denetim süresi içerisinde kasıtlı bir suç işlemesi halinde ertelenen cezanın tamamen infaz kurumunda çektirilmesine karar verilmesi, yine denetim süresi içerisinde sanığa herhangi bir yükümlülük yüklenmediği halde, kendisine yüklenen yükümlülüklere uymamakta ısrar etmesi halinde de benzer şekilde uygulama yapılacağı yönünde hüküm oluşturuluması,
+2-Kısa süreli olmayan hapis cezası ertelenen sanık yönünden, takdir hakkının TCK'nun 53. maddesinin 1. fıkrasının (e) bendinin uygulanmaması yönünde kullanılmasında bir isabetsizlik görülmemiş ise de, anılan maddenin 3. fıkrasında öngörülen koşullara uygun olarak, sanık hakkında 1. fıkranın (c) bendinin de uygulanması gerektiği hususunun gözetilmemesi,
+3-Atılı suçun niteliğine göre, suçtan zarar görmediği halde davaya katılmasına karar verilen gümrük idaresi lehine vekalet ücreti hükmedilmesi,
+Yasaya aykırı, sanığın temyiz itirazları bu nedenlerle yerinde görüldüğünden ve bu hususlar yeniden yargılamayı gerektirmediğinden, 5320 sayılı Yasa'nın 8/1.maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 322.maddesi uyarınca;
+1-Sanık hakkında TCK'nun 51/7. maddesinin uygulanmasına ilişkin fıkranın (kararda madde ve fıkrası numarası 51/2 olarak yazılmıştır) hükümden çıkartılması, bunun yerine "TCK'nun 51/7. maddesi uyarınca, sanığın denetim süresi içinde kasıtlı bir suç işlemesi halinde ertelenen cezanın kısmen veya tamamen infaz kurumunda çektirilmesine," ibaresinin yazılması,
+2-Sanık hakkında TCK'nun 53. maddesinin uygulanmasına ilişkin fıkranın hükümden çıkartılması, bunun yerine "Sanığın, TCK'nun 53. maddesinin 1. fıkrasının (a), (b) ve (d) bentlerinde yazılı haklardan 2. fıkra gereğince cezanın infazı tamamlanıncaya kadar yoksun bırakılmasına, 3. fıkra uyarınca sanığın kendi alt soyu yönünden 1. fıkranın (c) bendinin uygulanmasına yasal imkan bulunmadığına, kendi alt soyu dışındakiler yönünden ise 1. fıkranın (c) bendinde yazılı haklardan cezanın infazı tamamlanıncaya kadar yoksun bırakılmasına," ibaresinin yazılması,
+3-Gümrük idaresi lehine vekalet ücreti hükmedilmesine ilişkin fıkranın çıkartılması, diğer kısımlarının aynen bırakılması suretiyle hükmün DÜZELTİLEREK ONANMASINA, 27/01/2015 gününde oybirliğiyle karar verildi.
