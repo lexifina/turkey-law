@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2014/5981 E. , 2015/227 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında ... Köyü çalışma alanında bulunan 101 ada 2 parsel sayılı 182.185,58 metrekare yüzölçümündeki taşınmaz, Sulh Hukuk Mahkemesinde dava konusu olduğundan söz edilerek malikhanesi açık bırakılmak suretiyle tespit edilmiştir. Davacı ..., davalılar ... ve arkadaşları aleyhine Sulh Hukuk Mahkemesinde açılmış olan men'i müdahele davası, davaya konu olan parsel hakkında tutanak düzenlenmiş olması nedeniyle Kadastro Mahkemesine aktarılmıştır. Kadastro Mahkemesinde, çekişmeli parsel tutanağı ile aktarılan dava dosyaları birleştirilerek yapılan yargılama sonunda davanın kabulüne, davalılar ... ve arkadaşlarının çekişmeli taşınmaza yaptıkları müdahelenin men'ine, 101 ada 2 parsel sayılı taşınmazın mera vasfıyla sınırlandırılmasına ve özel siciline yazılmasına karar verilmiş; hüküm, davalı ... ve arkadaşlarının vekili tarafından temyiz edilmiştir
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı bakiye temyiz karar harcının temyiz eden davalılardan alınmasına, 27.01.2015 gününde oybirliği ile karar verildi.
