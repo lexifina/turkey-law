@@ -1,0 +1,8 @@
+16. Hukuk Dairesi 2014/12521 E. , 2015/267 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kullanım kadastrosu sırasında ... Mahallesi çalışma alanında bulunan 725 ada 183 parsel sayılı 834,79 metrekare yüzölçümündeki taşınmaz, kadastro tutanağının beyanlar hanesine, 6831 sayılı Yasa'nın 2/B maddesi uyarınca orman sınırları dışına çıkarıldığı ve ...'in fiili kullanımında bulunduğu şerhi yazılarak arsa vasfıyla ... adına tespit edilmiştir. Davacı ... vekili, kullanıcı şerhinin imar planına aykırı olarak verildiği iddiasına dayanarak dava açmıştır. Mahkemece yapılan yargılama sonunda fen bilirkişi raporunda (A) harfi ile gösterilen kısmı bakımından davanın kabulüne, (B) harfi ile gösterilen kısmı bakımından davanın reddine, çekişmeli taşınmazın arsa vasfıyla ... adına tapuya tesciline, tapu kaydının beyanlar hanesine, taşınmazın 6831 sayılı Yasa'nın 2/B maddesi uyarınca orman sınırları dışına çıkarıldığı ve fen bilirkişi raporunda (B) ile gösterilen 732,23 m2'lik kısmının ...'in mirasçıları ... ve arkadaşlarının fiili kullanımında bulunduğu şerhinin yazılmasına karar verilmiş; hüküm, davacı ... vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, ... harçtan muaf olduğundan harç alınmasına yer olmadığına,
+27.01.2015 gününde oybirliği ile karar verildi.
