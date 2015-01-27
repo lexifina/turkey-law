@@ -1,0 +1,37 @@
+9. Hukuk Dairesi 2014/34834 E. , 2015/2334 K.
+
+"İçtihat Metni"MAHKEMESİ :İŞ MAHKEMESİ
+Yerel mahkemece, davanın kabulüne karar verilmiştir.
+Hüküm süresi içinde taraflar avukatlarınca temyiz edilmiş olmakla, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten sonra dosya incelendi, gereği konuşulup düşünüldü:
+
+A) Davacı İsteminin Özeti:
+Davacı, iş akdinin 04/06/2014 günü ikale sözleşmesi yoluyla davalı tarafından sona erdirildiğini, düzenlenen ikale sözleşmesinin hukuka aykırı olarak düzenlendiğini, işten ayrılma iradesinin bulunmadığını, toplantı yapılacağı düşüncesi ile hazırlıksız bir şekilde ikale sözleşmesini imzalamaya zorlanarak imzalatıldığını, kıdem ve ihbar tazminatlarını almasını gerektirecek herhangi bir ekonomik ihtiyacı bulunmadığını, yapılan feshin geçersiz olduğunu ileri sürerek işe iadesine karar verilmesini istemiştir.
+B) Davalı Cevabının Özeti:
+Davalı, davacı işçi ile 04/06/2013 tarihli " Sözleşmenin Sona Ermesi Hakkındaki Sözleşme" ile iş akdinin sona erdirildiğini, bahse konu ikale sözleşmesinin davacı tarafa baskı altında imzalatılmadığını, davacıya sözleşme ile ilgili bilgilendirme yapıldığını, emin olup olmadığı hususların irdelendiğini, davacının üniversite mezunu olduğunu, yıllarca iş hayatının içerisinde yer almış, deneyimli, master ve yurt dışında doktora yapmış bir kişi olduğunu, böylesine yüksek eğitim düzeyinde olan bir kişiye baskı uygulanamayacağını, savunarak davanın reddini istemiştir.
+C) Yerel Mahkeme Kararının Özeti:
+Mahkemece, bilirkişi raporunda ikale sözleşmesinin geçerli olmadığının tespit edildiği, bu nedenle yapılan feshin geçerli olmadığı gerekçesiyle davanın kabulüne karar verilmiştir.
+D) Temyiz:
+Kararı taraflar temyiz etmiştir.
+E) Gerekçe:
+1- Dosyadaki yazılara , toplanan delillerle kararın dayandığı kanuni gerektirici sebeplere göre davacının tüm, davalının aşağıdaki bendin kapsamı dışında kalan temyiz itirazlarının yerinde olmaması nedeni ile reddine,
+2-Taraflar arasındaki iş ilişkisinin “bozma sözleşmesi” yoluyla sona erip ermediği hususu uyuşmazlık konusudur.
+Bozma sözleşmesi (ikale) yasalarımızda düzenlenmiş değildir. Sözleşme özgürlüğünün bir sonucu olarak daha önce kabul edilen bir hukuki ilişkinin, sözleşmenin taraflarınca sona erdirilmesi mümkündür. Sözleşmenin, doğal yollar dışında tarafların ortak iradesiyle sona erdirilmesi yönündeki işlem ikale olarak adlandırılır.
+İş Kanununda bu fesih türü yer almasa da, taraflardan birinin karşı tarafa ilettiği iş sözleşmesinin karşılıklı feshine dair sözleşme yapılmasını içeren bir açıklama (icap), ardından diğer tarafın da bunu kabulü ile bozma sözleşmesi (ikale) kurulmuş olur.
+Bozma sözleşmesinde icapta, iş ilişkisi karşı tarafın uygun irade beyanı ile anlaşmak suretiyle sona erdirmeye yönelmiştir. Bu sebeple, ikale sözleşmesi akdetmeye yönelik icap, fesih olarak değerlendirilip, feshe tahvil edilemez.
+Bu anlamda bozma sözleşmesinin şekli, yapılması, kapsam ve geçerliliği Borçlar Kanunu hükümlerine göre saptanacaktır. Buna karşılık iş sözleşmesinin bozma sözleşmesi yoluyla sona erdirilmesi, iş hukukunu yakından ilgilendirdiği için ikalenin yorumunda iş sözleşmesinin yorumunda olduğu gibi, genel hükümlerin yanı sıra iş hukukundaki “işçi yararına yorum” ilkesi de göz önünde bulundurulacaktır.
+Borçlar Kanunun 23-31 maddeleri arasında düzenlenmiş olan irade fesadı hallerinin, bozma sözleşmeleri yönünden titizlikle ele alınması gerekir. Bir işçinin bozma sözleşmesi yapma konusundaki icap veya kabulde bulunmasının ardından işveren feshi haline özgü iş güvencesi hükümlerinden yararlanmak istemesi ve yasa gereği en çok bir ay içinde işe iade davası açmış olması hayatın olağan akışına uygun düşmez.
+İş ilişkisi taraflardan her birinin bozucu yenilik doğuran bir beyanla sona erdirmeleri mümkün olduğu halde, bu yola gitmeyerek karşılıklı anlaşma yoluyla sona erdirmelerinin nedenleri üzerinde de durmak gerekir. Her şeyden önce bozma sözleşmesi yapma konusunda icapta bulunanın makul bir yararının olması gerekir. İş ilişkisinin bozma anlaşması yoluyla sona erdirildiğine dair örnekler 1475 sayılı İş Kanunu ve öncesinde hemen hemen uygulamaya hiç yansımadığı halde, iş güvencesi hükümlerinin yürürlüğe girmesinin ardından özellikle 4857 sayılı İş Kanunu sonrasında giderek yaygın bir hal almıştır. Bu noktada, işveren feshinin karşılıklı anlaşma yoluyla fesih gibi gösterilmesi suretiyle iş güvencesi hükümlerinin bertaraf edilmesi şüphesi ortaya çıkmaktadır. Bu itibarla irade fesadı denetimi dışında, tarafların bozma sözleşmesi yapması konusunda makul yararının olup olmadığının da irdelenmesi gerekir. Makul yarar ölçütü, bozma sözleşmesi yapma konusundaki icabın işçiden gelmesi ile işverenden gelmesi ve somut olayın özellikleri dikkate alınarak ele alınmalıdır. Dairemizin 2008 yılı kararları bu yöndedir (Yargıtay 9.HD. 21.4.2008 gün 2007/31287 E, 2008/9600 K).
+Bozma sözleşmesi yoluyla iş sözleşmesi sona eren işçi, iş güvencesinden yoksun kaldığı gibi, kural olarak feshe bağlı haklar olan ihbar ve kıdem tazminatlarına da hak kazanamayacaktır. Yine 4447 sayılı Yasa kapsamında işsizlik sigortasından da yararlanamayacaktır. Bütün bu hususlar, iş hukukunda hâkim olan ibranamenin dar yorumu ilkesi gibi, hatta daha da ötesinde, ikale sözleşmesinin geçerliliği noktasında işçi lehine değerlendirmenin gerekliliğini ortaya koymaktadır.
+Tarafların bozma sözleşmesinde ihbar ve kıdem tazminatı ile iş güvencesi tazminatı hatta boşta geçen süreye ait ücret ve diğer haklardan bazılarını ya da tamamını kararlaştırmaları da mümkündür. Bozma sözleşmesinin geçerliliği konusunda bütün bu hususlar dikkate alınarak değerlendirmeye gidilmelidir.
+Bozma sözleşmesinde kıdem tazminatının ödenmesi kararlaştırıldığı takdirde, kıdem tazminatı 1475 sayılı Yasanın 14 üncü maddesine göre hesaplanmalı ve anılan maddedeki kıdem tazminatı tavanı gözetilmelidir. Belirtmek gerekir ki, sözü edilen Yasada düzenlenen kıdem tazminatı tavanı mutlak emredici niteliktedir.
+Somut olayda, mahkemece , feshin geçersiz olduğu nedeniyle davanın kabulüne karar verilmişse de, davacı ile davalı işveren arasında imzalanan 04.06.2013 tarihli ikale sözleşmesi ile işçiye kıdem ve ihbar tazminatları ile birlikte 4 aylık ücreti tutarında menfaat sağlanması karşılığında iş akdinin sona erdirilmesinin kararlaştırıldığı, ilke kararında belirtildiği gibi işçiye ekstra menfaat sağlandığı, hatta bordrolar ve banka hesap özeti bilgilerine göre , aynı gün davacının hesabına yatırılarak ödendiği, tanık beyanları ile sunulan e-posta çıktılarının davacının iradesinin fesada uğratıldığı iddiasını ispata yeterli olmadığı görüldüğünden davanın kabulü yerinde olmamıştır.
+Bu delil durumuna göre, iş sözleşmesinin taraflar arasında ikale yolu ile sona erdirildiği anlaşıldığından davanın reddi yerine yazılı şekilde kabulü hatalıdır.
+4857 sayılı İş Yasasının 20/3 maddesi uyarınca Dairemizce aşağıdaki şekilde karar verilmiştir.
+HÜKÜM : Yukarda açıklanan gerekçe ile;
+1.Mahkemenin kararının BOZULARAK ORTADAN KALDIRILMASINA,
+2. Davanın REDDİNE,
+3. Harç peşin alındığından yeniden alınmasına yer olmadığına,
+4.Davacının yaptığı yargılama giderinin üzerinde bırakılmasına, davalının yaptığı 1081.00 TL yargılama giderinin davacıdan tahsili ile davalıya ödenmesine,
+5.Karar tarihinde yürürlükte bulunan tarifeye göre 1500.00- TL ücreti vekaletin davacıdan alınarak davalıya verilmesine,
+6. Peşin alınan temyiz harcının isteği halinde davalıya iadesine,
+Kesin olarak 27.01.2015 tarihinde oybirliği ile karar verildi.
