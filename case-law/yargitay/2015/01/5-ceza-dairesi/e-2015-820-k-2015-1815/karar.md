@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2015/820 E. , 2015/1815 K.
+
+"İçtihat Metni"Tebliğname No : 5 - 2014/302680
+
+Uyuşturucu veya uyarıcı madde ticareti yapma veya sağlama suçundan sanık S.. Ç..'in yapılan yargılanması sırasında; Mersin 4. Ağır Ceza Mahkemesiyle Mersin 5. Ağır Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine ve iddianamede olayın anlatılış biçimine göre her iki mahkemenin dava dosyaları arasında failleri ve suçları yönünden şahsi, hukuki ve fiili irtibat bulunduğu anlaşılmakla, davaların birlikte yürütülmesinde yarar görüldüğünden Mersin 4. Ağır Ceza Mahkemesinin 2014/236 Esas sayılı dosyası ile Mersin 5. Ağır Ceza Mahkemesinin 2014/287 Esas sayılı dosyasının BİRLEŞTİRİLMESİNE, iddianame tarihi ve Mersin 4. Ağır Ceza Mahkemesinin gerekçesine göre Mersin 5. Ağır Ceza Mahkemesinin 14/07/2014 tarih ve 2014/287 E. 2014/208 K. sayılı birleştirme kararının KALDIRILMASINA, yargılamanın Mersin 5. Ağır Ceza Mahkemesi dosyası üzerinden yürütülmesine, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 27/01/2015 tarihinde oybirliğiyle karar verildi.
