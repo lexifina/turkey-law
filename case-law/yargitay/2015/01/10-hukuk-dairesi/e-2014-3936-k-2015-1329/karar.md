@@ -1,0 +1,8 @@
+10. Hukuk Dairesi 2014/3936 E. , 2015/1329 K.
+
+"İçtihat Metni"Mahkemesi : Asliye Hukuk(İş) Mahkemesi
+
+Dava, rücuan tazminat istemine ilişkindir.
+Mahkeme, ilamında belirtildiği şekilde davanın kabulüne karar vermiştir.
+Hükmün, davacı Kurum avukatı ve davalı ... tarafından temyiz edilmesi üzerine, temyiz isteklerinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+Dosyadaki yazılara, kararın dayandığı delillerle kanunî gerektirici sebeplere ve özellikle; her ne kadar hukuki nitelendirmede hataya düşülürek, davanın yasal dayanağının 1479 sayılı Yasanın 63. maddeleri olduğu kabul edilmiş ise de; olay tarihi itibariyle yürürlükte olan yasal mevzuatın 5510 sayılı Sosyal Sigortalar ve Genel Sağlık Sigortası Kanunu olup, anılan Yasanın 39. maddesinin, “Üçüncü bir kişinin kastı nedeniyle malûl veya vazife malûlü olan sigortalıya veya ölümü halinde hak sahiplerine, bu Kanun uyarınca bağlanacak aylığın başladığı tarihteki ilk peşin sermaye değerinin yarısı için Kurumca zarara sebep olan üçüncü kişilere rücû edilir.” hükmünü getirmesi, dolayısıyla, sigortalıya veya hak sahiplerine bağlanan aylıkların ilk peşin değerinin yarısından sorumlu tutulmasının mümkün olması, buna göre dosya kapsamında bulunan peşin değer tablosunda, yıllık tutarın yarım değer olarak hesaplandığının belirtilmesi karşısında, bu durumun sonuca etkili olmamasına göre, yerinde görülmeyen bütün temyiz itirazlarının reddiyle, usul ve kanuna uygun olan hükmün ONANMASINA, aşağıda yazılı temyiz harcının davalıdan alınmasına, 27.01.2015 gününde oy birliğiyle karar verildi.
