@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2015/522 E. , 2015/1761 K.
+
+"İçtihat Metni"Tebliğname No : 5 - 2014/260881
+
+Hırsızlık, mala zarar verme, konut dokunulmazlığını bozma suçlarından sanık T.. Y.. ve suç ortaklarının yapılan yargılanmaları sırasında; Bakırköy 12. Asliye Ceza Mahkemesiyle Bakırköy 30. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay Cumhuriyet Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine göre, Bakırköy 12. Asliye Ceza Mahkemesinin 30/09/2013 gün ve 2013/326 E. 2013/532 K. sayılı görevsizlik kararına karşı yapılan itirazlar ile ilgili olarak CMK'nın 5/2 ve 268/3-c maddelerine göre itiraz merciince itirazın usulünce incelenip bir karar verilerek görevsizlik kararının kesinleştirilmesi gerektiği gibi aynı Ağır Ceza Mahkemesi yargı çevresinde bulunan Bakırköy 12. Asliye Ceza Mahkemesi ile Bakırköy 30. Asliye Ceza Mahkemesi arasında meydana gelecek olumsuz görev uyuşmazlığının çözüm yerinin CMK'nın 4/2. maddesi uyarınca ortak yüksek görevli Ağır Ceza Mahkemesi olduğu anlaşılmakla gereği yapılmak üzere dosyanın mahalline gönderilmesi için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 27/01/2015 tarihinde oybirliğiyle karar verildi.
