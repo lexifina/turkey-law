@@ -1,0 +1,9 @@
+1. Ceza Dairesi 2013/6137 E. , 2015/299 K.
+
+"İçtihat Metni"Ağır Ceza Mahkemesi
+SUÇ : Kasten öldürmeye teşebbüs, konut dokunulmazlığını ihlal
+
+1- ) Geceleyin konut dokunulmazlığını ihlal suçundan sanık ..... hakkında verilen "hükmün açıklanmasının geri bırakılması"na dair karar, 5271 sayılı CMK.nun 231/12.maddesi uyarınca itiraz yoluna tabi olup, temyizi olanaklı olmadığından bu hususta mahallince değerlendirme yapılması mümkün görülmüş ve inceleme dışı bırakılmıştır.
+2- ) Toplanan deliller karar yerinde incelenip, sanık ..... mağdur .... öldürmeye teşebbüsünün sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suç niteliği tayin, kusurluluğu etkileyen nedenlerden haksız tahrikin nitelik ve derecesi ile takdiri indirim sebebi takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre verilen hükümde isabetsizlik görülmemiş olduğundan, sanık müdafiinin sübuta, suçun niteliğine ilişen, katılan ... vekilinin haksız tahrik indirimi uygulanmasına yönelen ve yerinde görülmeyen temyiz itirazlarının reddine,
+Ancak; Oluşa ve dosya kapsamına göre; Sanık .... bıçakla mağdur ..... bir kez batın sağ üst taraftan batına nafiz olacak, kolon perforasyonuna ve hayati tehlike geçirmesine neden olacak şekilde yaraladığı, mağdur ... olay yerinden kaçması ve tanıkların sanık .... tutarak eylemine devam etmesine engel oldukları olayda; meydana gelen zarar ve tehlikenin ağırlığı birlikte dikkate alınarak, 9 yıldan 15 yıla kadar hapis cezası öngören 5237 sayılı TCK.nun 35. maddesi uyarınca yapılan uygulama sırasında, makul bir ceza tayini yerine 9 yıl hapis cezasına hükmolunarak eksik ceza tayini,
+Bozmayı gerektirmiş olup, sanık müdafii ve katılan vekilinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan, hükmün tebliğnamedeki düşünce gibi (BOZULMASINA), 28/01/2015 gününde oybirliği ile karar verildi.
