@@ -1,0 +1,11 @@
+2. Ceza Dairesi 2014/34134 E. , 2015/1152 K.
+
+"İçtihat Metni"Tebliğname No : 2 - 2014/144696
+MAHKEMESİ : Erzurum 2. Asliye Ceza Mahkemesi
+TARİHİ : 14/02/2014
+NUMARASI : 2014/19 (E) ve 2014/99 (K)
+SUÇ : Hırsızlık
+
+Dosya incelenerek gereği düşünüldü:
+Hükümlü hakkında 14.06.2007 tarihli ve 2007/393 E., 2007/233 K. sayılı karar ile hırsızlık suçundan 6000 TL adli para cezasına hükmolunduğu, hükmün temyiz edilmeden 25.06.2007 tarihinde kesinleştiği, hükmün infazı sırasında Cumhuriyet Savcısının 25.02.2008 tarihli yazısında 5728 sayılı Yasa'nın geçici 1.maddesi gereğince 5728 sayılı Yasa'nın 562. maddesi ile değiştirilen 5271 sayılı CMK’nın 231.maddesi uyarınca kesinleşmiş hükümde değişiklik (uyarlama) yargılaması yapılıp hükmün açıklanmasının geri bırakılması konusunda bir karar verilmesinin talep edildiği, bunun üzerine mahkemece dosya üzerinden yapılan inceleme ile R.. K.. hakkında hükmün açıklanmasının geri bırakılmasına ve hükümlünün beş yıl süreyle denetim süresine tâbi tutulmasına karar verildiği, bu kararın itiraz edilmeden 14.04.2008 tarihinde kesinleştiği, hükümlünün denetim süresi içinde 21.09.2008 tarihinde kasten yeni bir suç işlemesi ve bu suça ilişkin mahkumiyetin kesinleşmesinden sonra yapılan ihbar üzerine mahkemece dosyanın yeniden ele alındığı, açıklanması geri bırakılan hükmün açıklandığı anlaşılmakla;
+14.06.2007 tarihli ve 2007/393 E., 2007/233 K. sayılı hükmün kesinleşmesinden sonra verilen kararların infaza ilişkin olması nedeniyle temyizi olanaklı bulunmayıp, 5275 sayılı Ceza Ve Güvenlik Tedbirlerinin İnfazı Hakkında Kanunun 98. maddesi uyarınca mahkumiyet hükmünün yorumunda veya çektirilecek cezanın hesabında duraksama olması nedeniyle verilen kararlar, aynı Kanun'un 101/3. maddesi gereğince itiraz yasa yoluna tabi olduğundan ve 5271 sayılı CMK'nın 264. maddesi uyarınca kabul edilebilir bir başvuruda kanun yolunda ya da merciin belirlenmesinde yanılma, başvuranın haklarını ortadan kaldırmayacağından, hükümlünün başvurusunun İTİRAZ olarak kabulü ile görevli ve yetkili ilk derece mahkemesince itiraz konusunda inceleme yapılması için, dosyanın incelenmeksizin iade edilmek üzere Yargıtay Cumhuriyet Başsavcılığına GÖNDERİLMESİNE, 28.01.2015 tarihinde oybirliğiyle karar verildi.
