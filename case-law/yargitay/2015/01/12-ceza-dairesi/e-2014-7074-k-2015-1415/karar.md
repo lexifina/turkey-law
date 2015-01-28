@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2014/7074 E. , 2015/1415 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : 2863 sayılı Kanuna aykırılık
+Hüküm : 2863 sayılı Kanun'un 74/2, 5237 sayılı TCK'nın 62, 50, 52/4, 54. maddeleri gereğince mahkumiyet
+
+2863 sayılı Kanuna aykırılık suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Suç tarihinde sanığın, haklarında hükmün açıklanmasının geri bırakılmasına karar verilen ... ve ... isimli şahıslarla birlikte, fikir ve eylem birliği içerisinde hareket ederek, korunması gerekli taşınmaz kültür varlığı niteliğine haiz olmayan, ...ili, Merkez, ... kasabası, ... dağı mevkiinde, kültür varlığı bulmak amacıyla kazma, kürek vasıtasıyla 3x2 metre genişliğinde, 1 metre derinliğinde çukur kazdıklarının anlaşılması karşısında, atılı eylemin 2863 sayılı Kanunun 74/1-2.cümlesinde düzenlenen suçu oluşturacağı gözetilmeksizin, araştırma suçunu oluşturduğundan bahisle yazılı şekilde hüküm kurulmuş ise de, aleyhe temyiz bulunmadığından, belirtilen husus bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre sanığın, verilen kararın usul ve yasaya aykırı olduğuna, beraat etmesi gerektiğine ilişkin temyiz itirazlarının reddine, ancak;
+Sanık hakkında tayin edilen adli para cezasının bir gün karşılığının belirlenmesi sırasında uygulanan kanun maddesinin gösterilmemesi suretiyle CMK'nın 232/6. maddesine aykırı davranılması,
+Kanuna aykırı olup, hükmün bu nedenle 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılamayı gerektirmeyen bu konuda, aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden, sanık hakkında kurulan hükmün dördüncü paragrafındaki, “günlüğü”, ibaresinden önce gelmek üzere “TCK'nın 52/2 maddesi gereğince” ibaresi eklenmek, hükümdeki usul ve kanuna uygun bulunan sair hususların aynen bırakılmasına karar verilmek suretiyle, hükmün DÜZELTİLEREK ONANMASINA, 28/01/2015 tarihinde oybirliğiyle karar verildi.
