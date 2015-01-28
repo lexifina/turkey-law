@@ -1,0 +1,12 @@
+4. Hukuk Dairesi 2014/10684 E. , 2015/1065 K.
+
+"İçtihat Metni"MAHKEMESİ : Tokat 1. Asliye Hukuk Mahkemesi
+TARİHİ : 20/03/2014
+NUMARASI : 2013/146-2014/185
+
+Davacı D.. Ö.. vekili Avukat Mehmet tarafından, davalı D.. M.. aleyhine 06/05/2013 gününde verilen dilekçe ile tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kabülune dair verilen 20/03/2014 günlü kararın Yargıtay’ca incelenmesi davalı vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dava, kamulaştırma bedeli üzerine konan haczin uygulanmaması nedeniyle maddi tazminat istemine ilişkindir. Mahkemece, davanın kabulüne karar verilmiş; hüküm, davalı D.. M.. tarafından temyiz edilmiştir.
+Dava konusu olayda, davacı tarafından yapılan takip nedeniyle dava dışı borçlunun haczedilen taşınmazının, davalı tarafından kamulaştırıldığı, bedel tespiti ve tescil davasının açıldığı, davalıya borçlunun hak ve alacaklarının haczedildiği yazısının gönderilmesine rağmen, davalının mahkemece tespit edilen bedeli üzerinde haciz bulunduğu bildirilmeden borçlu adına bankada açılan hesaba yatırıldığı, bankaya bilgi verilmeden yatırılan paranın hesaba haciz koyduran başka bir icra dosyası alacaklısına ödendiği, davalının kusuru nedeniyle alacağın tahsil edilemediği, bundan dolayı davalının sorumluluğunun bulunduğu ileri sürülmüştür.
+Davalı D.. M.. bir kamu tüzel kişisidir. Anılan tüzel kişiliğin eylem ve işlemleri kamusal nitelikte olup kamu hizmeti kavramı çerçevesindedir. İstemin ileri sürülüş ve olayın gerçekleşme biçimine göre davanın anılan davalıya yöneltilmesinin nedeni de davalı idarenin hizmet kusurundan doğan zararın ödetilmesi istemidir. 2577 sayılı İdari Yargılama Usulü Yasası’nın 2/1-b maddesi gereğince bu tür istemlerin tam yargı davası olarak idari yargı yerinde açılacak davada ileri sürülmesi gerekir.
+Mahkemece, davalı idare yönünden uyuşmazlığın çözümünde idari yargı yerinin görevli olduğu benimsenerek yargı yolu bakımından mahkemenin görevsizliği nedeni ile dava dilekçesinin reddine karar verilmesi gerekirken, işin esasının incelenmiş olması usul ve yasaya uygun düşmediğinden kararın bozulması gerekmiştir.
+SONUÇ :Temyiz olunan kararın yukarıda açıklanan nedenlerle BOZULMASINA, bozma nedenine göre öteki temyiz itirazlarının şimdilik incelenmesine yer olmadığına 28/01/2015 gününde oybirliğiyle karar verildi.
