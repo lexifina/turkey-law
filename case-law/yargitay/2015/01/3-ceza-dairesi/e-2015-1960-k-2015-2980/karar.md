@@ -1,0 +1,12 @@
+3. Ceza Dairesi 2015/1960 E. , 2015/2980 K.
+
+"İçtihat Metni"
+Kasten yaralama suçundan sanık ...’ün, 5237 sayılı Türk Ceza Kanunu'nun 86/2, 86/3-e, 31/3, 62/1 ve 52. maddeleri gereğince 2,000,00 Türk Lirası adli para cezası ile cezalandırılmasına dair Milas 2. Asliye Ceza Mahkemesinin 29/04/2014 tarihli ve 2014/128 esas, 2014/210 sayılı kararına karşı Adalet Bakanlığı'nın 02.12.2014 tarih ve 2014/21709 – 72395 sayılı yazısıyla kanun yararına bozma isteminde bulunulduğundan bu işe ait dava dosyası Yargıtay Cumhuriyet Başsavcılığı'nın 19.12.2014 tarih ve 2014/401510 sayılı tebliğnamesi ile Dairemize gönderilmekle incelendi.
+Mezkur ihbarnamede;
+Sanığın kasten yaralama olarak tespit edilen eyleminden dolayı 5237 sayılı Türk Ceza Kanunu’nun 86/2. maddesinde öngörülen seçimlik cezalardan para cezası seçilmek suretiyle 120 gün adli para cezası üzerinden hesaplama yapılarak sanığın 2.000,00 Türk Lirası adli para cezası ile cezalandırılması şeklinde hüküm kurulmuş ise de; kararın gerekçe bölümünde asgari hadden uzaklaşıldığına ilişkin bir ibare bulunmadığı gibi, hüküm kısmında da cezanın teşdiden uygulandığına dair bir ifade bulunmaması karşısında, suç tarihi dikkate alındığında 5560 sayılı Çeşitli Kanunlarda Değişiklik Yapılmasına Dair Kanun’un yürürlüğe girmesinden önceki haliyle para cezasının seçimi durumunda 5237 sayılı Kanun'un 52/2. maddesi uyarınca temel ceza olarak tespit edilecek 5 tam gün sayısı üzerinden öncelikle aynı Kanun’un 61/8. maddesi gereğince indirim ve artırımların yapılması ve belirlenen sonuç gün ile kişinin bir gün karşılığı ödeyebileceği miktarın çarpılması suretiyle hesaplanacak adli para cezasına hükmedilmesi gerektiği gözetilmeden, yazılı şekilde fazla ceza tayin olunmasında; isabet görülmediğinden bahisle, 5271 sayılı CMK'nin 309.maddesi gereğince anılan kararın bozulması lüzumunun ihbar olunduğu anlaşıldı.
+Gereği görüşülüp düşünüldü:
+5275 sayılı Ceza ve Güvenlik Tedbirlerinin İnfazı Hakkında Kanununun 106/4.maddesi uyarınca çocuklar hakkında hükmedilen adli para cezasının ödenmemesi halinde, bu cezanın hapse çevrilemeyeceği gözetilmeden yazılı şekilde karar verilmesi, hususunun da, kanun yararına bozma sebebi yapılıp yapılmayacağının takdiri için dosyanın Adalet Bakanlığı'na gönderilmek üzere
+
+Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, takdir hakkı kullanıldıktan sonra diğer kanun yararına bozma istemlerinin incelenmesine; 28.01.2015 gününde oybirliğiyle karar verildi.
+
+.
