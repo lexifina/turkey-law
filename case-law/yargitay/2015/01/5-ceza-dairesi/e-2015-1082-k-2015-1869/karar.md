@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2015/1082 E. , 2015/1869 K.
+
+"İçtihat Metni"Tebliğname No : 5 - 2014/400941
+
+Gümrük vergilerinden muaf olarak ithal edilen eşyayı amacı dışında başka kullanıma tahsis etmek suçundan sanık M.. C.. ve suç ortaklarının yapılan yargılanmaları sırasında; İzmir 1. Asliye Ceza Mahkemesiyle Aliağa Asliye Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine, her iki mahkemenin dava dosyaları arasında sanıklar ve suçlar yönünden şahsi, hukuki ve fiili irtibat bulunduğu anlaşılmakla, davaların birlikte yürütülmesinde yarar görüldüğünden, İzmir 1. Asliye Ceza Mahkemesinin 2013/128 Esas sayılı dava dosyası ile Aliağa Asliye Ceza Mahkemesinin 2013/83 Esas sayılı dava dosyalarının BİRLEŞTİRİLMESİNE, İzmir 1. Asliye Ceza Mahkemesinin 25/07/2014 gün ve 2013/128 E. 2014/1022 K. sayılı birleştirme kararının KALDIRILMASINA, davanın İzmir 1. Asliye Ceza Mahkemesi dosyası üzerinden yürütülmesine, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 28/01/2015 tarihinde oybirliğiyle karar verildi.
