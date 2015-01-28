@@ -1,0 +1,12 @@
+15. Ceza Dairesi 2013/31385 E. , 2015/1419 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Mala zarar verme
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+Cezada artırım yapılırken 5237 sayılı TCK'nın 152/2-a maddesi yerine, aynı Kanun'un 152/1 maddesinin yazılması mahallinde düzeltilebilir hata olarak görülmüştür.
+Mala zarar verme suçu başkasının mülkiyetinde bulunan taşınır veya taşınmaz malın kısmen veya tamamen yıkılması, tahrip edilmesi, yok edilmesi, bozulması kullanılamaz hâle getirilmesi veya kirletilmesiyle oluşur. Bu bakımdan,söz konusu suç,seçimlik hareketli bir suçtur. Yıkma yalnızca taşınmazlar için söz konusudur. Taşınmazın önceki kullanış biçimine uygun olarak bir daha kullanılamaz duruma getirilmesini ifade eder. Yok etme, suça konu şeyin maddî varlığını ortadan kaldırmaktır. Bozma, suça konu şeyin, amacına uygun olarak kullanılması olanağını ortadan kaldırmaktır. Kirletme, başkasının binasının duvarına yazı yazmak, resim yapmak, afiş ve ilân yapıştırmak şeklinde gerçekleştirilmektedir.
+Sanığın oğlu Serkan'ın, şikayetçiye satmış olduğu motorsikletin parasını şikayetçinin ödemediği, sanığın şikayetçinin evine giderek, evin önünde belli bir süre bekledikten sonra görüşeceği kimseyi bulamaması nedeniyle şikayetçinin evinin önünde park halinde bulunan motorsikletin yanına sünger ve çalı çırpıları koymak suretiyle ateşe verdiği, bu eylemiyle mala zarar verme suçunu işlediğinin iddia edildiği olayda;
+28/06/2014 tarih ve 29044 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 6545 sayılı Kanun'un 65. maddesiyle 04/02/1983 tarih ve 5237 sayılı TCK'nın 152/2-son maddesinde yapılan değişikliğe göre, mala zarar verme suçunun yakarak, yakıcı veya patlayıcı madde kullanılarak işlenmiş olması halinde arttırım miktarının öngörüldüğü bölümde yer alan, “verilecek ceza iki katına kadar artırılır” cümlesindeki “iki katına” ibaresinin çıkartılarak yerine “bir katına” ibaresinin eklenmiş olması karşısında ve mahkumiyet kararındaki arttırım oranı da dikkate alınarak, söz konusu yasa değişikliğine göre sanığın hukuki durumunun yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan diğer yönleri incelenmeyen hükmün bu sebepten dolayı 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, aynı Kanun'un 326/son maddesi uyarınca sonuç ceza miktarı yönünden sanığın kazanılmış haklarının saklı tutulmasına, 28.01.2015 tarihinde oybirliğiyle karar verildi.
