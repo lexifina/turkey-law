@@ -1,0 +1,12 @@
+7. Ceza Dairesi 2014/9327 E. , 2015/1551 K.
+
+"İçtihat Metni"Asliye Ceza Mahkemesi
+SUÇ : 5607 Sayılı Yasaya Muhalefet
+HÜKÜM : Hükümlülük, erteleme, müsadere
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Sanığın sabıkasında bulunan hükmün açıklanmasının geri bırakılması kararının davayı sona erdiren nihai hüküm niteliğinde bir karar olmadığı cihetle sanık hakkında hükmün açıklanmasının geri bırakılmasına yer olmadığına dair karar verilirken yasal olmayan gerekçe gösterilmiş ise de, olay nedeniyle ortaya çıkan kamu zararı giderilmediğinden bu husus bozma nedeni yapılmamıştır.
+1- Sanığın kişiliği ve sosyal durumu göz önünde bulundurularak denetim süresi içinde yükümlülük belirlenmemesine ve uzman kişi görevlendinlmemesine karar verilirken uygulanan kanun ve maddelerinin gösterilmemesi suretiyle CMK'nın 232/6.maddesine muhalefet edilmesi,
+2- 5237 Sayılı TCK.nun 51/7.maddesi gereğince sanığın denetim süresi içinde kasıtlı bir suç işlemesi halinde; ertelenen cezanın kısmen veya tamemen infaz kurumunda çektirilmesine karar verilmesi gerektiği halde infazı kısıtlayacak şekilde sanığın denetim süresi içerisinde kasıtlı bir suç işlemesi halinde ertelenen cezanın tamamen infaz kurumunda çektirilmesine karar verilmesi,
+3- TCK 51/8.maddesi gereğince denetim süresinin iyi halli olarak geçirilmesi halinde cezaların infaz edilmiş sayılacağının ihtaratının yapılmaması,
+Yasaya aykırı, katılan vekilinin temyiz itirazları bu nedenle yerinde görüldüğünden ve bu husus yeniden yargılamayı gerektirmediğinden, 5320 sayılı yasanın 8/1.maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK.nun 322.maddesi uyarınca, hükmün 8. fıkranın 2.bendinde “belirlenmesine” ibaresinden sonra gelmek üzere “TCK 51/5-6 maddesi gereğince” ibaresinin eklenmesi, TCK 51/7.maddesinin uygulanmasına ilişkin bendin "Sanığın denetim süresi içinde kasıtlı bir suç işlemesi halinde; ertelenen cezanın kısmen veya tamamen infaz kurumunda çektirilmesine karar verilmesi" şeklinde değiştirilmesi, bu bentten sonra gelmek üzere "TCK 51/8.maddesi gereğince denetim süresinin iyi halli geçirilmesi halinde cezaların infaz edilmiş sayılacağının ihtarına" ibaresinin eklenmesi ve diğer kısımların aynen bırakılması suretiyle hükmün DÜZELTİLEREK ONANMASINA, 28.01.2015 tarihinde oybirliğiyle karar verildi.
