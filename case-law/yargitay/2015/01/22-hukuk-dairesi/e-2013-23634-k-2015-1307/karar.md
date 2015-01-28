@@ -1,0 +1,24 @@
+22. Hukuk Dairesi 2013/23634 E. , 2015/1307 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+DAVA : Davacı, kıdem, ihbar tazminatı, hafta tatili, yıllık izin, kötüniyet tazminatı, fazla çalışma ücreti alacaklarının ödetilmesine karar verilmesini istemiştir.
+Mahkeme, isteği kısmen hüküm altına almıştır.
+Hüküm süresi içinde davalı ... avukatı tarafından temyiz edilmiş olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten sonra dosya incelendi, gereği konuşulup düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+Davacı vekili, iş sözleşmesinin işverence haksız olarak feshedildiğini, alacak ve tazminatlarının ödenmediğini ileri sürerek, kıdem tazminatı, ihbar tazminatı, ulusal bayram genel tatil ücreti, hafta tatili ücreti, yıllık izin ücreti, kötüniyet tazminatı ve fazla çalışma ücreti alacaklarının faizleriyle birlikte davalılardan tahsilini istemiştir.
+Davalı ... vekili, zamanaşımı def'inde bulunarak, davanın husumet ve esastan reddini talep etmiştir.
+Davalı ... vekili, zamanaşımı def'inde bulunarak, davanın reddini savunmuştur.
+Mahkemece, iş sözleşmesinin işverence haksız olarak feshedildiği, davacının kıdem ve ihbar tazminatına hak kazandığı, yıllık izin ücreti alacağı olduğu, fazla çalışma yaptığı, ulusal bayram genel tatil ve hafta tatillerinde çalıştığı, kötüniyet tazminatının şartlarının oluşmadığı gerekçesiyle bilirkişi raporu doğrultusunda davanın kısmen kabulüne karar verilmiştir.
+Karar, süresi içinde davalı ... vekilince temyiz edilmiştir.
+1-Dosyadaki yazılara toplanan delillerle kararın dayandığı kanuni gerektirici sebeplere göre, davalı ... Başkanlığının aşağıdaki bentlerin kapsamı dışında kalan temyiz itirazları yerinde değildir.
+Taraflar arasında işçilik alacaklarının ıslah dilekçesi ile talep edilen kısmının zamanaşımına uğrayıp uğramadığı, hafta tatili ücreti ve ulusal bayram genel tatil ücreti alacaklarından takdiri indirim yapılması gerekip gerekmediği ve bu alacaklarla birlikte fazla çalışma ücreti alacağında talep aşımı yapılıp yapılmadığı konularında uyuşmazlık bulunmaktadır.
+2-Uygulamada, fazlaya ilişkin hakların saklı tutulması, dava açma tekniği bakımından, tümü ihlal ya da inkar olunan hakkın ancak bir bölümünün dava edilmesi, diğer bölümüne ait dava ve talep hakkının bazı nedenlerle geleceğe bırakılması anlamına gelir.
+Yargıtay Hukuk Genel Kurulu benimsenmiş ilkeye göre, kısmi davada fazlaya ilişkin hakların saklı tutulmuş olması, saklı tutulan kesim için zamanaşımını kesmez, zamanaşımı, alacağın yalnız kısmi dava konusu yapılan miktar için kesilir. 4857 sayılı Kanun'un 32/8. maddesinde işçi ücretinin beş yıllık özel bir zamanaşımı süresine tabi olduğu belirtilmiştir. İşverence işçiye fazladan ödenen ücret ve ücret eklerinin geri alınmasında da uyuşmazlığın temelinde sözleşme ilişkisi olmakla zamanaşımı süresi 5 yıl olarak uygulanmalıdır. Kısmi bir dava açılması halinde alacağın yalnız o kısım için zamanaşımı kesilir. Dava dışı kalan bölümü hakkında, zamanaşımı işlemeye devam eder.
+Somut olayda, davacının taleplerini bilirkişi raporu doğrultusunda artırarak ıslah ettiği, davalının ıslah dilekçesine karşı süresi içinde zamanaşımı def'inde bulunduğu, hükme esas alman bilirkişi raporunda zamanaşımının dava tarihine göre dikkate alındığı, ıslah tarihine göre zamanaşımı değerlendirmesi yapılmadığı anlaşılmış olup, davalının ıslah dilekçesine karşı yaptığı zamanaşımı def'i dikkate alınarak alacakların yeniden hesaplanması ve sonucuna göre karar verilmesi gerekirken eksik inceleme ile yazılı şekilde hüküm kurulması hatalıdır.
+3-Ulusal bayram genel tatil çalışmaları ile hafta tatili çalışmalarının uzun bir süre için hesaplanması ve miktarın yüksek çıkması halinde Dairemizce son yıllarda takdiri indirim yapılması gerektiği istikrarlı uygulama halini almıştır. Ancak, hafta tatili çalışmasının taktiri delil niteliğindeki tanık anlatımları yerine, yazılı belgelere ve işveren kayıtlarına dayanması durumunda böyle bir indirime gidilmemektedir.
+Somut olayda, hafta tatili ücreti ve ulusal bayram genel tatil ücreti, üç yılı aşkın uzun bir süre için tanık beyanlarına göre belirlenmiştir. Miktarlarda az değildir. Hal böyle olunca, bu alacaklardan %30'dan az olmamak üzere takdiri indirim yapılarak bulunacak sonuca göre karar verilmesi gerekirken hatalı değerlendirme ile yazılı şekilde karar verilmesi yanlış olmuştur.
+4-Öte yandan, davacı 5.310,73 TL fazla mesai ücreti, 1.716,17 TL hafta tatili ücreti ve 372,47 TL ulusal bayram genel tatil ücreti alacağı talep etmesine rağmen, mahkemece 5.359,06 TL brüt fazla mesai ücreti, 2.347,17 TL brüt hafta tatili ücreti ve 491,84 TL brüt ulusal bayram genel tatil ücreti alacağına hükmedilerek taleplerin aşılması usul ve yasaya aykırı olup bozmayı gerektirir.
+SONUÇ: Temyiz olunan kararın yukarıda yazılı sebeblerden BOZULMASINA, peşin alınan temyiz harcının istek halinde ilgiliye iadesine, 28.01.2015 gününde oybirliğiyle karar verildi.
