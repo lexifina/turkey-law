@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2015/1083 E. , 2015/1875 K.
+
+"İçtihat Metni"Tebliğname No : 5 - 2014/421424
+
+Nitelikli dolandırıcılık ve özel belgede sahtecilik suçlarından sanıklar M.. K.. ve A.. K..'un yapılan yargılanmaları sırasında; Antalya 4. Ağır Ceza Mahkemesiyle Antalya 2. Ağır Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine ve iddianamede olayın anlatılış biçimine göre her iki mahkemenin dava dosyaları arasında sanıkları ve suçları yönünden şahsi, hukuki ve fiili irtibat bulunmadığı anlaşılmakla, davaların birlikte yürütülmesinde yarar görülmediğinden, Antalya 4. Ağır Ceza Mahkemesinin 2012/410 Esas sayılı dava dosyası ile Antalya 2. Ağır Ceza Mahkemesinin 2014/455 Esas sayılı dava dosyalarının BİRLEŞTİRİLMESİNE YER OLMADIĞINA, davaların ayrı ayrı yürütülmesine, Antalya 4. Ağır Ceza Mahkemesinin 04/12/2014 gün 2012/410 Esas sayılı BİRLEŞTİRME KARARININ KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 28/01/2015 tarihinde oybirliğiyle karar verildi.
