@@ -1,0 +1,19 @@
+15. Ceza Dairesi 2013/31070 E. , 2015/1540 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Mala zarar verme, hakaret
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+Mala zarar verme suçu başkasının mülkiyetinde bulunan taşınır veya taşınmaz malın kısmen veya tamamen yıkılması, tahrip edilmesi, yok edilmesi, bozulması kullanılamaz hâle getirilmesi veya kirletilmesiyle oluşur. Bu bakımdan, söz konusu suç, seçimlik hareketli bir suçtur. Yıkma, yalnızca taşınmazlar için söz konusudur. Taşınmazın önceki kullanış biçimine uygun olarak bir daha kullanılamaz duruma getirilmesini ifade eder. Yok, etme, suça konu şeyin maddî varlığını ortadan kaldırmaktır. Bozma, suça konu şeyin, amacına uygun olarak kullanılması olanağını ortadan kaldırmaktır. Kirletme, başkasının binasının duvarına yazı yazmak, resim yapmak, afiş ve ilân yapıştırmak şeklinde gerçekleştirilmektedir.
+Hakaret suçunun oluşabilmesi için, bir kimseye onur, şeref ve saygınlığını incitecek ölçüde, somut bir fiil veya olgu isnat etmek yada yakıştırmalarda bulunmak yada sövmek gerekmektedir. Kişiye isnat edilen somut fiil veya olgunun gerçek olup olmamasının bir önemi yoktur. İsnadın ispatı konusu ayrıdır. Somut bir fiil ve olgu isnat etmek; mağdurun onur şeref ve saygınlığını incitecek nitelikte olacaktır. Mağdura yüklenen fiil ve olgunun belirli olması şarttır.
+Fiilin somut sayılabilmesi için, şahsa, şekle, konuya, yere ve zamana ilişkin unsurlar gösterilmiş olmalıdır. Bu unsurların tamamının birlikte söylenmesi şart değildir. Sözlerin isnat edilen fiilî belirleyecek açıklıkta olması yeterlidir. Çoğu zaman isnat edilen fiil ve olgunun, hangi zaman ve yerde meydana geldiğinin belirtilmesi, onur ve saygınlığı incitecek niteliği tespit için yeterli olmaktadır. Tarafların sosyal durumları, sözlerin söylendiği yer ve söyleniş şekli, söylenmeden önceki olaylar nazara alınarak suç vasfı tayin olunmalıdır.
+Hakaretin kişiyi küçük düşürmeye yönelik olması gerekir. Kişiye onu toplum nazarında küçük düşürmek amaçlı belli bir siyasi kanaatin isnat edilmesi hâlinde de suç oluşacaktır. Bir kişiye yönelik sözlerin veya yapılan davranışın o kişiyi küçük düşürücü nitelikte olup olmadığını tayin ederken, topluma hâkim olan anlayışlar, örf ve adetler göz önünde bulundurulmalıdır.
+
+Suçun alenen işlenmesi, nitelikli hâl kabul edilmiştir. Aleniyet, belirsiz sayıda kişilerin hakaret oluşturan sözü duymalarına olanak sağlamak suretiyle suçun işlenmesini ifade eder. Failin, hakaret oluşturan sözün duyulması olanağını yaratmış olması yeterlidir. Söylenen sözün fiilen duyulmuş olup olmaması önemli değildir.
+Sanığın, katılanın enginar ektiği bahçeye küçük baş hayvanlarını soktuğu, hayvanların, ekilen enginarlara zarar verdiği bu durumu gören katılanın, sanığı uyarması üzerine sanığın, katılana “senin ananı avradını sinkaf ederim” diyerek küfür etmek suretiyle, mala zarar verme ve hakaret suçlarını işlediğinin iddia edildiği olayda;
+1-Mala zarar verme suçundan kurulan hükmün temyiz incelenmesinde;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre; sanığın yerinde görülmeyen temyiz itirazlarının reddiyle, hükmün ONANMASINA,
+2-Hakaret suçundan kurulan hükmün incelenmesinde;
+Katılanın beyanları dışında sanığın, hakaret etmediğine dair aşamalardaki değişmeyen savunmasının aksini ispatlar her türlü şüpheden uzak, kesin ve inandırıcı delil elde edilemediği gözetilmeden beraati yerine yazılı şekilde mahkumiyetine hükmedilmesi,
+Bozmayı gerektirmiş olup sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün bu nedenle, 5320 sayılı Kanunun 8/1.maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321.maddesi uyarınca BOZULMASINA, 29.01.2015 tarihinde oy birliğiyle karar verildi.
