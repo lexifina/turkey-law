@@ -1,0 +1,11 @@
+2. Ceza Dairesi 2013/37084 E. , 2015/1282 K.
+
+"İçtihat Metni"MAHKEMESİ : Asliye Ceza Mahkemesi
+SUÇ : Karşılıksız yararlanma, mühür bozma
+
+Dosya incelenerek gereği düşünüldü;
+Suç tarihinden sonra yürürlüğe giren 6352 sayılı Kanun'un geçici 2. maddesinin 2. fıkrası uyarınca Dairemizin 31.07.2012 tarihli iade kararı sadece elektrik enerjisi hırsızlığı suçundan kurulan hükümle ilgili olup, daha önce mühür bozma suçundan kurulan hüküm ile bu hükme karşı yapılan temyiz başvurusu geçerli olduğundan, sanığın mühür bozma suçundan kurulan 01.10.2009 tarihli hükme yönelik temyizi üzerine yapılan incelemede;
+Avukatlık Asgari Ücret Tarifesinin 13/1. maddesi uyarınca, kamu davasına katılma üzerine, mahkumiyete karar verilmiş ise vekili bulunan katılan lehine, vekil duruşmalara katılmamış olsa dahi, tarifenin ikinci kısım ikinci bölümünde belirlenen avukatlık ücretinin sanığa yükletilmesi gerektiği gözetilmeyerek, dilekçe yazım ücretine hükmedilmiş olması aleyhe temyiz olmadığından bozma nedeni yapılmamış, dosya içeriğine göre diğer temyiz itirazları yerinde görülmemiştir. Ancak;
+Yargıtay Ceza Genel Kurulu'nun 03.02.2009 tarih ve 2008/11-250, 2009/13 sayılı kararında da belirtildiği üzere hükmün açıklanmasının geri bırakılmasına karar verilmesinin objektif koşullarından birisi de suçun işlenmesiyle mağdurun veya kamunun uğradığı zararın aynen iade, suçtan önceki hale getirme veya tamamen giderilmesi olduğu ancak herhangi bir zararın doğmadığı veya zarar doğurmaya elverişli bulunmayan suçlar yönünden bu koşulun aranmayacağı ve mühür bozma suçunun zarar doğurmaya elverişli suçlardan olmadığı gözetilmeden, suç tarihi itibari ile kasıtlı bir suçtan engel sabıkası bulunmayan sanığın “kişilik özellikleri ile duruşmadaki tutum ve
+davranışları göz önünde bulundurulup yeniden suç işleyip işlemeyeceği hususundaki kanaat” ile hükmün açıklanmasının geri bırakılıp bırakılmayacağı hususunun değerlendirilmesi gerekirken “zararın giderilmediği” şeklindeki yasal ve yeterli olmayan gerekçe ile mühür bozma suçundan 5271 sayılı CMK'nın 231. maddesinde düzenlenen hükmün açıklanmasının geri bırakılmasının uygulanmasına yer olmadığına karar verilmesi,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu bakımdan yerinde görülmüş olduğundan, hükmün açıklanan nedenlerle isteme aykırı olarak BOZULMASINA, 29.01.2015 tarihinde oybirliğiyle karar verildi.
