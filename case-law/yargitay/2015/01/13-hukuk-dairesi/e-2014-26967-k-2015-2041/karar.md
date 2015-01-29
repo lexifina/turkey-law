@@ -1,0 +1,14 @@
+13. Hukuk Dairesi 2014/26967 E. , 2015/2041 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki alacak davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın reddine yönelik olarak verilen hükmün süresi içinde taraflar avukatınca temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+
+KARAR
+Davacı, ... eczanesinin sahibi ve mesul müdürü olduğunu, davalı ile arasındaki sözleşme uyarınca davalı kuruma tabi hastalara hizmet verdiğini, davalı yanın 25/06/2013 tarihli yazıları ile 3.718,83TL reçete bedeli tahsil işlemi ve 18.594,15TL cezai şart uygulanacağının belirtildiğini, işlemin haksız olduğunu ileri sürerek, haksızlığının tespiti ile önlenmesine, kurum işleminin iptaline karar verilmesini istemiştir.
+Davalı, davanın reddini dilemiştir.
+Mahkemece, 6100 Sayılı HMK'nun 114/1-ç ve 115/2 maddesi uyarınca mahkemenin yetkili olmasına ilişkin dava şartı noksanlığı nedeniyle talebin usulden reddine, karar kesinleştikten sonra iki haftalık yasal süre içerisinde başvurulduğunda dosyanın görevli .... Nöbetçi Asliye Hukuk Mahkemesine gönderilmesine, karar verilmiş; hüküm, taraflarca temyiz edilmiştir.
+1-Dosyadaki yazılara kararın dayandığı delillerle yasaya uygun gerektirici nedenlere ve özellikle delillerin takdirinde bir isabetsizlik bulunmamasına göre temyiz eden davalının tüm temyiz itirazlarının reddi gerekir.
+2-HMK'nun 6. maddesi gereğince bir davada genel yetkili mahkeme, davalının ikametgahının bulunduğu yer mahkemesidir. Aynı kanunun 10. maddesinde sözleşmeden doğan davalar için, sözleşmenin ifa edildiği yer mahkemesinin de yetkili olduğu belirtilmiştir ki bu da özel yetkiye ilişkin bir düzenlemedir. Öte yandan yine aynı kanunun 17. maddesinde tarafların yetki sözleşmesi yapmak suretiyle yetkili olmayan bir mahkemenin yetkisini kabul edebilecekleri de belirtilmiştir. Tarafların sözleşmede yetkili mahkemeyi kararlaştırılmış olmaları, HMK'nun 6. maddesi uyarınca genel yetkili olan ve 10. maddedeki kural gereğince özel yetkili bulunan mahkemeleri yetkilerini kaldırmaz. Dolayısıyla dava, davacının seçimine göre, hem genel ve hem de özel yetkili mahkemede, ya da yetki sözleşmesi ile yetkili kılınan mahkemede açılabilir. (HGK. 05.11.2003, 2003/13-640-627 sayılı kararı)
+Dava konusu olayda, genel yetkili mahkeme, davalının ikametgahı olan ... Asliye Hukuk Mahkemesi de, HMK'nun 6. maddesi gereğince yetkili olup, işin esasının incelenmesi gerekirken, yazılı şekilde yetkisizlik kararı verilmiş olması, usul ve yasaya aykırı olup, bozmayı gerektirir.
+SONUÇ: Yukarıda açıklanan (1) nolu bent gereğince davalının tüm temyiz itirazlarının reddine, (2) nolu bent gereğince temyiz edilen hükmün, temyiz eden davacı yararına BOZULMASINA, peşin alınan harcın istek halinde iadesine, HUMK’nun 440/III-2 maddesi uyarınca karar düzeltme yolu kapalı olmak üzere, 29/01/2015 gününde oybirliğiyle karar verildi.
