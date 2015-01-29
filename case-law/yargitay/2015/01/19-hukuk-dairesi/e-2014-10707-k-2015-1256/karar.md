@@ -1,0 +1,13 @@
+19. Hukuk Dairesi 2014/10707 E. , 2015/1256 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki alacak davasının bozma ilamına uyularak yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kısmen kabulüne, kısmen reddine yönelik olarak verilen hükmün taraflar vekillerince duruşmalı olarak temyiz edilmesi üzerine ilgililere çağrı kağıdı gönderilmişti. Belli günde davacı vek.Av.... ile davalı vek. Av. ...'ın gelmiş olmalarıyla duruşmaya başlanarak hazır bulunan avukatların sözlü açıklamaları dinlenildikten ve temyiz dilekçesinin süresinde olduğu anlaşıldıktan sonra dosya incelendi, gereği konuşulup düşünüldü.
+-KARAR-
+Davacı vekili, bayilik sözleşmesine göre davalının asgari ürün alım taahhüdünü yerine getirmediğini, bu nedenle 23.07.1998-23.07.2005 tarihleri arasında eksik satılan beyaz ürünlere ilişkin cezai şart alacağı olan 300.930 USD ile 163.282 TL'nin davalıdan tahsiline karar verilmesini talep etmiştir.
+Davalı vekili, asgari alım taahhüdünün yetkili kişi tarafından imzalanmadığı gibi tahrifat yapıldığını, 8 yıldır alınan ürün miktarına itiraz etmeyen davacının sözleşmenin sona ermesine çok az süre kala yeni sözleşme yapmaya müvekkilini zorlamak amacıyla bu davayı açtığını belirterek, davanın reddedilmesini savunmuştur.
+Mahkemece, Dairemizin bozma ilamına uyulmasına karar verilerek yapılan yargılama sonucunda, 23.07.1998 tarihli akaryakıt bayilik sözleşmesinin 02.07.1998 tarihli vekaletnamede verilen yetki çerçevesinde vekil ... tarafından imzalandığının davalının kabulünde olduğu, asgari alım taahhütnamesindeki imzanın da vekil ...a ait olduğunun grafolog bilirkişi raporuyla anlaşıldığı, dolayısıyla davacının cezai şart talep edebileceği, ancak sözleşmede öngörülen cezai şart miktarının davalının ekonomik mahvına neden olacak nitelikte bulunması nedeniyle indirim yapılması gerektiği belirtilerek davanın kısmen kabulüne karar verilmiş, hükmü taraflar vekilleri temyiz etmiştir.
+Dosyadaki yazılara, mahkemece uyalan bozma kararı doğrultusunda inceleme yapılıp hüküm verilmiş olmasına, delillerin takdirinde bir isabetsizlik bulunmamasına, bozmanın kapsamı dışında kesinleşmiş olan yönlere ilişkin temyiz itirazları incelenemeyeceğine göre, taraflar vekillerinin yerinde olmayan bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, vekilleri Yargıtay duruşmasında hazır bulunan taraflar yararına takdir edilen 1.100'er TL duruşma vekalet ücretinin bir diğerinden alınarak yek diğerine verilmesine, aşağıda yazılı onama harçlarının temyiz edenlerden alınmasına, 29.01.2015gününde oybirliğiyle karar verildi.
+
+.
