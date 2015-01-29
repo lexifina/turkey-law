@@ -1,0 +1,7 @@
+1. Ceza Dairesi 2013/6026 E. , 2015/327 K.
+
+"İçtihat Metni"Ağır Ceza Mahkemesi
+SUÇ : Kasten yaralama
+
+Toplanan deliller karar yerinde incelenip, sanık ...'in mağdur ....'a karşı kasten yaralama suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suç vasfı tayin, kusurluluğu etkileyen nedenlerden haksız tahrikin nitelik ve derecesi ile takdiri indirim sebebinin niteliği takdir kılınmış, savunması inandırıcı gerekçelerle değerlendirilerek reddedilmiş, incelenen dosyaya göre verilen hükümde bir isabetsizlik görülmemiş olduğundan, sanık müdafiinin usule, eksik incelemeye ve haksız tahrikin derecesine, katılan vekilinin eksik incelemeye, suçun vasfına yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle,
+Türkiye Cumhuriyeti Anayasası'nın 90. maddesinin son fıkrası ve Avrupa İnsan Hakları Sözleşmesinin 6/3-c maddesi uyarınca, 5271 sayılı CMK’nun 150, 234 ve 239. maddeleri gereğince, sanık ve mağdur için baro tarafından görevlendirilen zorunlu müdafii ücretlerinin sanıktan tahsiline karar verilmesi yasaya aykın ise de, bu husus yeniden yargılamayı gerektirmediğinden, CMUK’nun 322. maddesinin verdiği yetkiye dayanılarak; hüküm fıkrasında yargılama giderlerinin düzenlendiği bölümde yer alan toplam "1.364,00 TL" müdafii ücretlerinin hüküm fıkrasından çıkartılarak, sanığa yüklenen yargılama giderinin "1.676,00 TL" yerine “312,00 TL" olarak değiştirilmesine karar verilmek suretiyle DÜZELTİLEN, hükmün tebliğnamedeki düşünce gibi ONANMASINA, 29/01/2015 gününde oybirliği ile karar verildi.
