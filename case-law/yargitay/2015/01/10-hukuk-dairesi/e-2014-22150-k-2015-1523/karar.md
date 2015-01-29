@@ -1,0 +1,21 @@
+10. Hukuk Dairesi 2014/22150 E. , 2015/1523 K.
+
+"İçtihat Metni"Mahkemesi :İş Mahkemesi
+
+Dava, ...'na giriş tarihinin Türkiye'de sigorta başlangıç tarihi olduğunun tespiti istemine ilişkindir.
+Mahkemece, hükümde belirtilen gerekçelerle, davanın kabulüne karar verilmiştir.
+Hükmün, davalı kurum vekili tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi tarafından düzenlenen raporla dosyadaki kâğıtlar okunduktan sonra, işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+1-) Dava dosyası içerisinde tercümesi de bulunan 12.11.2013 tarihli ... mercii yazısı ve ekindeki belgede; davacının, ... primlerini iade alarak, yurt dışı çalışmalarını tasfiye ettiği belirtilmektedir.
+Prim iadesi suretiyle tasfiye edilen yurt dışı hizmetlerindeki anılan tasfiye edilme hali, söz konusu yurt dışı sürelerinin, 3201 sayılı Kanun uyarınca borçlandırılarak, sigortalının sosyal güvenliği bakımından değerlendirilmesinde, aksine bir düzenleme bulunmadığından engel değildir. Ancak tasfiye edilen yurt dışı hizmetlerin, sigortalılık başlangıcında esas alınabilmesi mümkün de bulunmamaktadır. Zira, .... arasındaki Sosyal Güvenlik Sözleşmesinin, konuya ilişkin 29’uncu maddesinin 4’üncü bent hükmü, bir kimsenin Türk sigortasına girmeden önce, ...'na girmiş bulunması halinde, ...'na giriş tarihinin, Türk sigortasına giriş tarihi olarak kabul edileceğini belirtmekle birlikte, anılan hükmün uygulanabilirliği, her iki ülke mevzuatına göre dikkate alınabilecek bir sigortalılık süresinin bulunması halinde mümkündür.
+Sigortalı hizmetlerin tasfiye edilmesi halinde, tasfiyeye uğramış hizmetlerin sosyal sigorta hukuku açısından geçerliliğini yitirmiş sayılması ve artık her iki ülke mevzuatına göre nazara alınabilecek bir sigortalılık süresi kalmayacağından, ... arasında aktedilen Sosyal Güvenlik Sözleşmesinin, konuya ilişkin 29’uncu maddesinin 4’üncü bent hükmü uyarınca, rant sigortasına giriş tarihinin, Türkiye’de sigorta başlangıcı olarak sayılması mümkün olmayacaktır. (Hukuk Genel Kurulu'nun 13.02.2002 gün, 2002/10-21-70 sayılı kararı)
+Kuşkusuz, bu halde sigorta başlangıcı, 3201 sayılı Kanunun 5’inci madde hükmü çerçevesinde belirlenmesi gerekecektir. Ancak 11.09.2014 tarihli Mükerrer
+
+Resmi Gazete'de yayımlanarak yürürlüğe giren 6552 sayılı Kanunun ile 3201 sayılı Kanunda yapılan değişikliklerin ardından davalı Kurum tarafından çıkarılan 29.09.2014 tarih 2014/27 sayılı Genelge'de Almanya'dan prim iadesi alınan sürelerdeki çalışmaya başlanılan tarihin de ülkemizde sigorta başlangıcı olarak kabul edileceği belirtilmiş olduğundan; davacıya anılan Genelge kapsamında Kuruma başvurması için süre verilerek, uyuşmazlığın devam edip etmediği belirlenerek sonucuna göre bir karar verilmelidir.
+2-)Yargılama giderleri, 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 323. maddesinde sayılarak, ğ. bendinde vekâlet ücretine de yer verilmiştir.
+29.05.1957 gün ve 4/16 sayılı İçtihadı Birleştirme Kararında da belirtildiği üzere, karşı tarafa yüklenmesi gereken ve yargılama giderlerinden olan vekâlet ücretine, diğer yargılama giderlerinde olduğu gibi mahkemece kendiliğinden hükmedilmesi gerekir.
+Hukuk Muhakemeleri Kanunu'nun 326. maddesine göre, Kanunda yazılı hâller dışında, yargılama giderlerinin, aleyhine hüküm verilen taraftan alınmasına karar verilir.
+Davada iki taraftan her biri kısmen haklı çıkarsa, mahkeme, yargılama giderlerini tarafların haklılık oranına göre paylaştırır.
+Eldeki davada; dava dilekçesinde 20.02.1979 tarihinin sigorta başlangıcı olarak kabul edilmesine karar verilmesi talep edildiği nazara alındığında, mahkemece davacının 18 yaşını ikmal ettiği 15.12.1979 tarihinin kabul edilmesi kısmen kabul niteliğinde olduğundan, avukatla temsil edilen Kurum lehine, karar tarihi itibariyle yürürlükte olan tarife uyarınca vekâlet ücretine ve yargılama giderlerine karar verilmesi gerekirken, hatalı değerlendirme sonucu, yazılı şekilde hüküm kurulması, usûl ve yasaya aykırı olup bozma nedenidir.
+Mahkemece bu maddi ve hukuki olgular göz ardı edilerek eksik araştırma ve inceleme sonucu yazılı şekilde karar tesisi usûl ve yasaya aykırı olup bozma nedenidir.
+O hâlde, davalı Kurum vekilinin bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+S O N U Ç : Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA, 29.01.2015 gününde oybirliğiyle karar verildi.
