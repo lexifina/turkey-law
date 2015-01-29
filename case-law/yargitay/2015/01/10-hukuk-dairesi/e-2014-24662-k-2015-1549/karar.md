@@ -1,0 +1,8 @@
+10. Hukuk Dairesi 2014/24662 E. , 2015/1549 K.
+
+"İçtihat Metni"Mahkemesi : İş Mahkemesi
+
+Dava, emekli aylığının tespiti ile fark aylıkların yasal faiziyle birlikte ödenmesi istemine ilişkindir.
+Mahkemece, görevsizlik kararı verilmiştir.
+Hükmün davacı avukatı tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi tarafından düzenlenen raporla dosyadaki kâğıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+Dosyadaki yazılara, kararın dayandığı delillerle kanuni gerektirici sebeplere ve özellikle, 506 sayılı Kanunun “Yardımlaşma sandıkları” başlığını taşıyan 128. maddesinde, sigortalı çalıştırılan her türlü işlerde ve iş yerlerinde, herhangi ad altında kurulmuş veya kurulacak olan borç verme, emekli ve yardım sandıkları ve benzerlerinin, faaliyetlerine ve kuruluş amaçlarına göre ilgililere menfaatler sağlamaya devam edebileceği, bu sandıklara paraca yardımda bulunmak veya bunların yüklerini paylaşmak hallerinin, bu kanun gereğince işverene düşen ödevlerin yerine getirilmesine engel olamayacağı belirtilmiş olup davalı Vakfın, anılan Kanunun “Bankalar, sigorta şirketleri, ticaret ve sanayi odaları ve borsalar” başlıklı Geçici 20. maddesi değil, söz konusu 128. maddesi kapsamında yer aldığının ve bu tür sandıkların taraf olduğu uyuşmazlıkların sınırlı yetki ile donatılmış iş mahkemeleri yerine genel görevli mahkemelerde çözümlenmesi gerektiğinin belirgin bulunmasına göre yerinde görülmeyen temyiz itirazlarının reddi ile usul ve kanuna uygun olan hükmün ONANMASINA, aşağıda yazılı temyiz harcının davacıdan alınmasına, 29.01.2015 gününde oybirliğiyle karar verildi.
