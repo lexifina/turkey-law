@@ -1,0 +1,9 @@
+12. Hukuk Dairesi 2014/26918 E. , 2015/2228 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki alacaklı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi .... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+.... Asliye Hukuk Mahkemesi'nin 2013/473 Esas sayılı tasarrufun iptali dosyasının yargılaması sırasında, 25.11.2013 tarihli tensip kararı ile; " Elden çıkarılan taşınmaz yerine kaim olan 45.000,00 TL. miktar üzerinden %15 nakit veya kesin banka teminat mektubu mukabilinde davalıla.... ve ...’ın taşınır taşınmaz malları ile üçüncü şahıslardaki hak ve alacaklarının ihtiyaten haczine” karar verilmiştir. Mahkemenin İİK. nun 281/2.maddesine dayalı olarak verdiği bu ihtiyati haciz kararı, ihtiyati tedbir mahiyetinde olup, şikayet ihtiyati tedbir kararının uygulanmasına yöneliktir.
+6100 Sayılı Hukuk Muhakemeleri Kanunu’nun 394. maddesine göre ihtiyati tedbirin infazına ilişkin şikayeti inceleme yetkisi, kararı veren mahkemeye aittir. İhtiyati tedbir kararının icra müdürlüğünce uygulanmış olması bu durumu etkilemez. Zira icra müdürü, anılan konuda ihtiyati tedbir infaz memurluğu görevini yapmaktadır.
+O halde, mahkemece; re'sen görevsizlik kararı verilmesi gerekirken işin esası incelenerek yazılı şekilde hüküm tesisi isabetsizdir.
+SONUÇ :Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK'nun 428. maddeleri uyarınca (BOZULMASINA), bozma nedenine göre alacaklının sair temyiz itirazlarının incelenmesine yer olmadığına, peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 29.01.2015 gününde oybirliğiyle karar verildi.
