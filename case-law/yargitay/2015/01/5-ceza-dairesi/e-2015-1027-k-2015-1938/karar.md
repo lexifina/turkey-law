@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2015/1027 E. , 2015/1938 K.
+
+"İçtihat Metni"Tebliğname No : 5 - 2014/277751
+
+Dolandırıcılık, birden fazla kişi ile birlikte tehdit, alkol veya uyuşturucu maddenin etkisi altındayken araç kullanmak suretiyle trafik güvenliğini tehlikeye sokma suçlarından sanıklar V.. Z.. ve E.. K..'ın yapılan yargılanmaları sırasında; Uşak 2. Asliye Ceza Mahkemesiyle Uşak 2. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, Uşak 2. Asliye Ceza Mahkemesinin 18/03/2014 tarih ve 2014/161 - 2014/184 sayılı görevsizlik kararına yapılan itirazı inceleyen Uşak 2. Ağır Ceza Mahkemesi itirazı yerinde bularak 17/06/2014 gün ve 2014/380 D.İş değişik sayılı Karar ile Uşak 2. Asliye Ceza Mahkemesinin görevsizlik kararının kaldırılmasına karar verdiği, bu kararın kanun yararına bozma yoluyla kaldırılmadığı sürece kesin nitelikte olduğu, bu itibarla ortada çözümü gereken görev uyuşmazlığının bulunmadığı anlaşıldığından, incelenmeyen dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 29/01/2015 tarihinde oybirliğiyle karar verildi.
