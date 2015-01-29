@@ -1,0 +1,8 @@
+9. Hukuk Dairesi 2013/8242 E. , 2015/2818 K.
+
+"İçtihat Metni"MAHKEMESİ : BURSA 1. İŞ MAHKEMESİ
+DAVA : Davacı, ücret, yol ücreti ile asgari geçim indirimi alacaklarının ödetilmesine karar verilmesini istemiştir.
+Yerel mahkeme, isteği hüküm altına almıştır.
+Hüküm süresi içinde davalı avukatı tarafından temyiz edilmiş olmakla, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten sonra dosya incelendi, gereği konuşulup düşünüldü:
+
+Dosyadaki yazılara, kararın dayandığı delillerle kanuni gerektirici sebeplere ve özellikle delillerin takdirinde bir isabetsizlik görülmemesine göre, yerinde bulunmayan bütün temyiz itirazlarının reddi ile usul ve kanuna uygun olan hükmün ONANMASINA, aşağıda yazılı temyiz giderinin temyiz edene yükletilmesine, 29.01.2015 gününde oybirliği ile karar verildi.
