@@ -1,0 +1,15 @@
+{
+  "court": "Yargıtay",
+  "chamber": "Hukuk Daireleri Başkanlar Kurulu",
+  "chamber_as_listed": "Hukuk Daireleri Başkanlar Kurulu",
+  "esas_no": "2014/2885",
+  "karar_no": "2015/166",
+  "decision_date": "2015-01-29",
+  "source_system": "Yargıtay Karar Arama",
+  "source_url": "https://karararama.yargitay.gov.tr/getDokuman?id=159454800",
+  "source_id": "159454800",
+  "source_sha256": "4b28b517b6085ec54c7b12cf0232aa02661440d6ab147203f9a23f90edc943fa",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row yargitay:159454800)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published by the Yargıtay (names replaced by \"...\")"
+}
