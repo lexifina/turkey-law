@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2014/7750 E. , 2015/1532 K.
+
+"İçtihat Metni"Mahkemesi :Sulh Ceza Mahkemesi
+Suç : Taksirle Yaralama
+Hüküm : TCK'nın 89/1, 89/2-b, 62, 52. maddeleri gereğince mahkumiyet
+
+Taksirle yaralama suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+.... Limited Şirketinin, 1 Şubat 2011- 30 Aralık 2011 tarihleri arasında geçerli olmak üzere, ....Belediyesi ile 123 park ve yeşil alanın bakım, temizlik ve sulama işini taşeron olarak üstlendiği, sanık ...'ın müdür olarak, temyize gelmeyen diğer sanık ...'nun ise satın alma ve personel müdürü olarak çalıştığı şirkette, işçi olarak çalışan katılanın olay günü park içerisinde düşerek 3. derece kemik kırığı olacak şekilde yaralandığı olayla, ilgili olarak hükmün gerekçesinde mahkemece "olayın katılanın parktaki ağaçları budadığı sırada iş kazasının meydana geldiği ve sanıkların kusurlu olduğu" kabul edilmiş ise de, katılanın mahkemedeki beyanında “bahçedeki temizlik işlerini yapıyordum, bir kısım çam ağaçlarını budadım, daha sonra budamış olduğum bu ağaçların biraz yukarısında bulunan yürüyüş yolundaki bira şişelerini temizlemek istedim, buraya doğru yöneldiğim sırada bilmediğim bir şeye ayağımın dolandığını fark ettim ve daha sonra hızlı bir şekilde aşağı doğru koşmaya başladım, bu sırada orada bulunan bordür taşlarına çarptım, istinat duvarından aşağı düştüm” şeklindeki anlatımı karşısında mağdurun kendi kusuru ile yaralandığı anlaşılmakla, olay nedeniyle kimseye kusur izafe edilemeyeceği dikkate alınarak sanığın beraati yerine mahkumiyetine karar verilmesi,
+Kanuna aykırı olup, sanık müdafiinin temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu sebeplerden dolayı 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince isteme aykırı olarak BOZULMASINA, 29/01/2015 tarihinde oybirliğiyle karar verildi.
