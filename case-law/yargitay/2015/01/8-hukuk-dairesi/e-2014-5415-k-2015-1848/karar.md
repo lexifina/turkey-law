@@ -1,0 +1,6 @@
+8. Hukuk Dairesi 2014/5415 E. , 2015/1848 K.
+
+"İçtihat Metni"Asliye Hukuk Mahkemesi
+DAVA TÜRÜ : Tapu iptali ve tescil
+
+Dosya içeriğinin incelenmesinde, her ne kadar Seyhan Tapu Müdürlüğü'nün 16.04.2012 havale tarihli cevabi yazısında, dava konusu ...sayılı taşınmazın evveliyatının 124 parsel olduğunun belirtildiği ve 124 parsel sayılı taşınmaza ilişkin tapulama tutanağının gönderildiği görülmüş ise de, söz konusu parsel sayılı taşınmaza ilişkin tapulama tutanağının malik hanesinde, eldeki davada davaya konu 639 parsel sayılı taşınmaza ait tapuda hisse sahibi olan Bedriye gösterilmediği gibi 124 parsel sayılı taşınmazın ne şekilde 639 parsel sayılı taşınmaza tedavül gördüğü de anlaşılamamıştır. Hal böyle olunca, dava konusu olan ... sayılı taşınmazın tescil tarihi de yazılı bulunan tapu kaydının ilk oluşumundan itibaren varsa tüm devir ve intikallerini de gösteren tedavül kayıtlarıyla birlikte atlanmaksızın Tapu Müdürlüğü'nden ve ayrıca bu parsele ait kadastro tutanağının tüm sayfalarının onaylı ve okunaklı suret ya da fotokopisinin ve varsa dayanağı tapu ve vergi kayıtlarının tüm tedavülleriyle birlikte bulunduğu yerden getirtilerek dosya arasına konulması, ondan sonra temyiz incelemesi yapılmak üzere Dairemize gönderilmesi için dava dosyanın Yerel Mahkemeye GERİ ÇEVRİLMESİNE, 29.01.2015 tarihinde oybirliğiyle karar verildi.
