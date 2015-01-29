@@ -1,0 +1,7 @@
+15. Ceza Dairesi 2015/34 E. , 2015/1621 K.
+
+"İçtihat Metni"
+Güveni kötüye kullanma suçundan sanık..in, beraatine dair . 2. Sulh Ceza Mahkemesi'nin 13.03.2013 tarihli ve 2012/758 esas, 2013/388 sayılı karar aleyhine vaki temyiz istemi üzerine bozma talebine dayanılarak dava dosyası Yargıtay Cumhuriyet Başsavcılığının 04.11.2014 gün ve 2013/155259 sayılı tebliğnamesiyle dairemize gönderilmiş, Dairemizin 16.12.2014 gün ve 2014/21690-21265 esas-karar sayılı kararıyla hükmün bozulmasına karar verilmiştir.
+6352 sayılı Yargı Hizmetlerinin Etkinleştirilmesi Amacıyla Bazı Kanunlarda Değişiklik Yapılmasına ve Basın Yoluyla İşlenen Suçlara İlişkin Dava ve Cezaların Ertelenmesi Hakkında Kanunun yürürlüğe girmesi üzerine anılan kanunun 99.maddesiyle değişik 5271 sayılı CMK'nın 308.maddesi uyarınca Yargıtay Cumhuriyet Başsavcılığından yapılan itiraz üzerine dosya incelenerek gereği düşünüldü;
+28.06.2014 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 6545 sayılı Kanunun geçici 6.maddesi uyarınca sulh ceza mahkemeleri kaldırılmış olup, yargılama faaliyeti bulunmayan sulh ceza mahkemesinin dosyayı yeniden ele alıp görevsizlik kararı vermesi kanunen mümkün olmadığından Yargıtay Cumhuriyet Başsavcılığının itiraz dilekçesinde ileri sürülen düşünce yerinde görülmediğinden REDDİNE,
+Dairemizin 16.12.2014 gün ve 2014/21690-21265 esas-karar sayılı kararının KALDIRILMASINA YER OLMADIĞINA, itirazın incelenmesi için dosyanın Yargıtay Ceza Genel Kurulu Başkanlığı'na GÖNDERİLMESİNE, 29.01.2015 tarihinde oybirliğiyle karar verildi.
