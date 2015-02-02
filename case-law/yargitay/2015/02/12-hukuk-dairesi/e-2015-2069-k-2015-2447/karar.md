@@ -1,0 +1,8 @@
+12. Hukuk Dairesi 2015/2069 E. , 2015/2447 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki davalı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+Mahkemece, tazminat talebinin kabulüne karar verilmiş, karar davalı vekilince temyiz edilmiş, temyiz harç ve masrafları yönünden adli yardım talebinde bulunulmuştur. Davalıların bu başvurusu, Yargıtay Yüksek 11. Hukuk Dairesi'nin 08/09/2014 tarih ve 2014/6099E.- 13373 K. sayılı kararı ile davalı tarafça sunulan adli yardım talebine ilişkin dilekçenin ekinde, sadece davalının sahibi olduğu taşınmaz hakkında açılan ecri misil ve tahliye davasına ilişkin dava dilekçesi ile duruşma tutanağının ibraz edildiği, bu belgelerin adli yardım talebini haklı göstermeye yeterli olmadığı gerekçesiyle reddedilmiştir. Bu karara karşı davalı tarafından süresinde itiraz edilmesi üzerine HMK'nun 337/2. maddesi uyarınca itirazı inceleme görevi Dairemize ait olmakla dosya Dairemize gönderilmiştir.
+Davalının iddia ve savunmalarına, dayandığı belgelere, itiraz olunan kararda yazılı gerekçelere göre yerinde bulunmayan itiraz sebeplerinin reddine karar vermek gerekmiştir.
+SONUÇ: Davalının itirazının yukarıda açıklanan nedenlerle (REDDİNE), ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 02/02/2015 gününde oybirliğiyle kesin olarak karar verildi
