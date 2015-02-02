@@ -1,0 +1,7 @@
+1. Ceza Dairesi 2014/6055 E. , 2015/339 K.
+
+"İçtihat Metni"Ağır Ceza Mahkemesi
+SUÇ : Çocuğu öldürme, babasını öldürme.
+
+Toplanan deliller karar yerinde incelenip, sanık .. ...'ın babasını kasten öldürme, çocuğu kasten öldürme suçlarının sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suçlarının niteliği tayin, cezayı azaltıcı bir sebep bulunmadığı takdir kılınmış, savunmaları inandırıcı gerekçelerle değerlendirilip reddedilmiş, incelenen dosyaya göre verilen hükümlerde düzeltme nedeni dışında isabetsizlik görülmediğinden, sanık müdafiinin bir sebebe dayanmayan ve yerinde görülmeyen temyiz itirazlarının reddiyle, maktül ..'dan müdahiller ..i ve..'nin davada kendilerini baro tarafından atanan müdafii ile temsil ettirdikleri, vekaletnameli vekil ile temsil ettirmedikleri halde, lehlerine vekalet ücretine hükmedilmesi yasaya aykırı ise de, bu husus yeniden yargılamayı gerektirmediğinden, hüküm fıkrasındaki "katılan .. kendisini vekille temsil ettirdiğinden 2640.TL vekalet ücretinin sanık..'den alınarak katılana verilmesine" ve "katılan..kendisini vekil ile temsil ettirdiğinden 2640.TL vekalet ücretinin sanık ..'den alınarak katılana verilmesine"
+.ibarelerinin hüküm fıkrasından çıkartılmasına karar verilmek suretiyle CMUK'nun 322. maddesinin verdiği yetkiye dayanılarak DÜZELTİLEN, ceza miktarı itibariyle re'sen de temyize tabi bulunan hükümlerin tebliğnamedeki düşünce gibi (ONANMASINA), 02/02/2015 gününde oybirliğiyle karar verildi.
