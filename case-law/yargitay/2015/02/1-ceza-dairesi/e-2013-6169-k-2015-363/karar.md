@@ -1,0 +1,11 @@
+1. Ceza Dairesi 2013/6169 E. , 2015/363 K.
+
+"İçtihat Metni" Ağır Ceza Mahkemesi
+SUÇ : Kasten yaralama
+
+Toplanan deliller karar yerinde incelenip, sanık ..'nun mağdur ..r'a yönelik eyleminin sübutu kabul, kusurluluğu etkileyen sebeplerden haksız tahrikin nitelik ve derecesi ile takdiri indirim sebebi takdir kılınmış, savunması inandırıcı gerekçelerle değerlendirilmiş, incelenen dosyaya göre verilen hükümde bozma nedenleri dışında bir isabetsizlik görülmemiş olduğundan, sanık müdafiinin eksik incelemeye, meşru savunmaya, haksız tahrikin derecesine yönelen ve yerinde görülmeyen sair temyiz itirazlarının reddine,
+Ancak;
+Oluşa ve dosya içeriğine göre, sanık .'nun, mağdur .. tarafından basit şekilde darp edilmesinin hiddeti ile iki tanesi toraksa nafiz olup hemopnömotoraksa ve hayati tehlike geçirmesine neden olacak şekilde toplam üç bıçak darbesi ile mağduru yaraladığı, olay yerine gelen emniyet güçlerinin olaya müdahale etmesi üzerine eylemini tamamlayamadığı olayda;
+1) Kullanılan aletin niteliği, darbenin sayısı ve şiddeti ile meydana gelen yaralanmaya göre, engel sebep nedeniyle eylemini tamamlayamayan sanığın eylemi ile ortaya çıkan kastının öldürmeye yönelik olduğu ve bu nedenle kasten öldürme suçuna teşebbüsten cezalandırılmasına karar verilmesi gerektiği gözetilmeden, suçun nitelendirilmesinde yanılgıya düşülerek yazılı şekilde kasten yaralama suçundan hüküm kurulması,
+) Türkiye Cumhuriyeti Anayasası'nın 90. maddesinin son fıkrası ve Avrupa İnsan Hakları Sözleşmesinin 6/3-c maddesi gereğince, 5271 sayılı CMK’nın 150, 234 ve 239. maddeleri ile 5320 sayılı Kanunun 13. maddesine dayanılarak hazırlanan Ceza Muhakemesi Kanunu gereğince Müdafii ve Vekillerin Görevlendirilmeleri ile Yapılacak Ödemelerin Usul ve Esaslarına İlişkin Yönetmeliğin 8. maddesi gereğince sanık için baro tarafından görevlendirilen zorunlu müdafii ücretinin sanıktan alınmasına hükmedilemeyeceği gözetilmeksizin, yazılı biçimde zorunlu müdafii ücretinin sanıktan tahsiline karar verilmesi,
+Bozmayı gerektirmiş olup, sanık müdafiinin temyiz itirazları bu nedenle yerinde görüldüğünden, hükmün CMUK'nun 326/son maddesi gözetilmek kaydıyla tebliğnamedeki düşünceye aykırı olarak (BOZULMASINA), 02/02/2015 gününde oybirliği ile karar verildi.
