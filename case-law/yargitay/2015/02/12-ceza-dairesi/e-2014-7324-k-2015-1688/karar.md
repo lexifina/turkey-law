@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2014/7324 E. , 2015/1688 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : 2863 sayılı Kanuna aykırılık
+Hüküm : 2863 sayılı Kanunun 74/1-2.cümle, TCK'nın 62, 53/1, 54. maddeleri uyarınca mahkumiyet.
+
+2863 sayılı Kanuna aykırılık suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+.... İl Merkez Jandarma Komutanlığı'na yapılan izinsiz kazı faaliyeti ihbarı üzerine, olay yeri olan .... ili, merkez .... köyüne giden kolluk görevlilerince,.... mevkiinde, sanık ... ile mahkumiyetlerine karar verilip haklarında hükmün açıklanmasının geri bırakılmasına karar verilen ve kararları temyiz incelemesine gelmeyen sanıklar ... ve ...'ın kazma, kürek ve arama dedektörüyle, izinsiz kazı yaptıkları esnada yakalandıkları, olay yerinde yapılan incelemede sanıkların 1 metre derinliğinde ve 1,5 metre genişliğinde kazı yaptıklarının tespit edildiği, bunun üzerine sanıklar hakkında soruşturmaya başlandığı ve 2863 sayılı Kanuna aykırılık suçundan davanın açıldığı, sanıklar verdikleri ifadelerde, olay yerinde kazı yapmaya karar verdiklerini ve kazı yaptıkları esnada kolluk görevlilerince yakalandıklarını beyan ettikleri, tüm dosya kapsamından mahkumiyet hükmü temyiz incelemesine gelen sanık ...'in, haklarındaki kararlar temyiz incelemesine gelmeyen sanıklar ile fikir ve eylem birliği içerisinde, sit alanı veya 2863 sayılı Kanunun 6. maddesi kapsamında korunması gerekli yerlerden olmayan bölgede, kültür varlığı bulmak amacıyla izinsiz kazı yaptığı ve eyleminin sabit olduğu anlaşılmakla,
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın, verilen kararın usul ve kanuna aykırı olduğuna ilişkin temyiz itirazlarının reddiyle, hükmün isteme uygun olarak ONANMASINA, 02.02.2015 tarihinde oybirliğiyle karar verildi.
