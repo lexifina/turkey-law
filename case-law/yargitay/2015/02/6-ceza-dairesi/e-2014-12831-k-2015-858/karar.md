@@ -1,0 +1,7 @@
+6. Ceza Dairesi 2014/12831 E. , 2015/858 K.
+
+"İçtihat Metni"MAHKEMESİ : Ağır Ceza Mahkemesi
+SUÇ : Yağma
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya görüşüldü:
+Ağır Ceza Mahkemesince 27.05.2013 tarih 2012/227 Esas 2013/200 sayılı karar ile sanık O.. Ç..'ın TCK'nın 86/2, 62, 52/2. maddeleri gereğince 2000 TL adli para cezası ile, TCK'nın 150. maddesi yollamasıyla TCK'nın 106/2-a-c, 62. maddeleri gereğince 2 yıl 1 ay hapis cezası ile cezalandırılmasına karar verildiği, kararın sanık ve savunmanı tarafından süresinde temyiz edildiği, Mahkemece 11.09.2011 tarih ve 2012/227 Esas 2013/200 sayılı Karar ile sanık ...'ın kasten yaralama suçuna yönelik temyiz isteminin kararın kesin nitelikte olduğundan bahisle reddine karar verildiği ve kararın sanığın adres kayıt sistemindeki adresine teblğ edildiğinin anlaşılması karşısında; Tebligat Yasasının 11.maddesi gereğince, vekille takip edilen işlerde, tebligat vekile yapılacağından,....Ağır Ceza Mahkemesinin 11.09.2011 tarih ve 2012/227 Esas 2013/200 sayılı temyiz isteminin reddine dair kararın dosya arasında vekillikten çekildiğine dair bir kayıt bulunmayan Avukat ...'e yöntemince tebliği ile buna ilişkin belge ve sunarsa dilekçesi de eklendikten ve ek tebliğname düzenlendikten sonra incelenmek üzere Dairemize iadesi için dosyanın Yargıtay Cumhuriyet Başsavcılığına GÖNDERİLMESİNE, 02.02.2015 gününde oybirliğiyle karar verildi.
