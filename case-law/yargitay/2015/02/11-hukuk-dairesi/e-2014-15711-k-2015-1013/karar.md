@@ -1,0 +1,11 @@
+11. Hukuk Dairesi 2014/15711 E. , 2015/1013 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen davada Asliye Hukuk Mahkemesi’nce bozmaya uyularak verilen 16/06/2014 tarih ve 2014/2-2014/238 sayılı kararın Yargıtayca incelenmesi davacı tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, 32.000 TL bedelli bir senetten dolayı davalı aleyhine icra takibi yaptıklarını, davalının icra hukuk mahkemesi nezdinde yaptığı itiraz üzerine mahkemenin senette tahrifat yapıldığı gerekçesiyle davanın kısmen kabulüne karar verdiğini, ancak Adli Tıp Kurumu Genel Kurulu'ndan rapor alınmadan verilen hükmün doğru olmadığını ileri sürerek, Adli Tıp Kurumu Genel Kurulu'ndan alınacak raporla birlikte alacağın tespitini talep ve dava etmiştir.
+Davalı vekili, senetteki imza inkarı ve tahrifat iddiasının araştırıldığı icra hukuk mahkemesi dosyasının temyiz edilmeksizin kesinleştiğini, anılan dosyada müvekkili lehine kötüniyet tazminatına hükmedildiğini, bu tazminatın tahsili için başlatılan takibe davacının işbu davayı gerekçe göstererek itiraz ettiğini, bu sebeple davanın sadece takibi geciktirmek amacı taşıdığını, davacı hakkında sahte senet düzenleme suçundan cezalandırılması talebi ile açılan kamu davasının devam ettiğini savunarak, davanın reddini istemiştir.
+Mahkemece, uyulan bozma ilamı ve tüm dosya kapsamına göre, dava konusu alacağa dayanak senet üzerinde davacı tarafından tahrifat yapıldığının ve davacının ceza mahkemesinde evrakta sahtecilik suçundan ceza aldığının anlaşıldığı gerekçesiyle, davanın reddine karar verilmiştir.
+Kararı, davacı temyiz etmiştir.
+Dosyadaki yazılara, mahkemece uyulan bozma kararı gereğince hüküm verilmiş olmasına ve delillerin takdirinde bir isabetsizlik bulunmamasına göre, davacının bütün temyiz itirazları yerinde değildir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacının bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı bakiye 2,50 TL temyiz ilam harcının temyiz edenden alınmasına, 02.02.2015 tarihinde oybirliğiyle karar verildi.
