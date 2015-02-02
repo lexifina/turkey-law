@@ -1,0 +1,7 @@
+18. Hukuk Dairesi 2014/22339 E. , 2015/1223 K.
+
+"İçtihat Metni"Davacılar ... vd. ile davalılar ... vd. aralarındaki .... İlçesi, .... Mahallesi,... ada ... parsel sayılı taşınmazın kamulaştırmasız el atma nedenine dayalı olarak bedelinin ve ecrimisilin tahsili davasına dair Antalya 7. Asliye Hukuk Mahkemesinden verilen 28.12.2012 günlü ve 2012/503-2012/677 sayılı hükmün bozulması hakkında Dairece verilen 28.05.2013 günlü ve 2013/5170-9196 sayılı ilama karşı davacılar vekili tarafından karar düzeltme isteminde bulunulmuştur.
+
+Y A R G I T A Y K A R A R I
+
+... Mali Hizmetler Müdürlüğü'nün 06.08.2014 tarihli yazısında, dava konusu 269 ada 577 parsel sayılı taşınmazın 2012 yılı emlak vergisine esas m² değerinin 503,82 TL olduğu belirtildiği halde, aynı belediyenin 28.08.2012 tarihli yazısında dava konusu taşınmazın 2012 yılındaki emlak vergisine esas m² değerinin 2.885,53 TL olduğunun bildirildiği anlaşılmaktadır. Bu durum dikkate alınarak aynı parselle ilgili 2012 yılı emlak vergisine esas asgari m² değerine ilişkin çelişkinin neden kaynaklandığı ilgili belediye başkanlığından sorularak dava konusu 269 ada 577 parsel sayılı taşınmazın 2012 yılı emlak vergisine esas asgari m² değerinin (belediyenin cadde, sokak itibariyle belirlediği m² değeri) belediye başkanlığından getirtilip dosyaya konulmasından ve geri çevirme gereğinin yerine getirilip getirilmediğinin mahkeme hakimince bizzat denetlenmesinden sonra inceleme yapılmak üzere iadesi için dosyanın mahkemesine yeniden GERİ ÇEVRİLMESİNE, 02.02.2015 gününde oybirliğiyle karar verildi.
