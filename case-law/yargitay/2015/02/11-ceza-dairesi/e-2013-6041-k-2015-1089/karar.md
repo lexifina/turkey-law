@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2013/6041 E. , 2015/1089 K.
+
+"İçtihat Metni"MAHKEMESİ Asliye Ceza Mahkemesi
+SUÇ : Sahte fatura kullanmak
+
+Sanığın kullandığı ve sahte olduğu iddia olunan faturaları düzenleyen şirketler hakkındaki vergi inceleme raporları ve ekleri dosyaya getirtilip, bu firmalar hakkında sahte fatura düzenlemek suçundan dava açılıp açılmadığı açılmışsa akıbetleri araştırılıp, dava dosyaları celp edilip incelenerek özetlerinin duruşma tutanağına geçirilmesi, bu davayı ilgilendiren ve sahteliği belirleyen delillerin onaylı örneklerinin dava dosyasına intikal ettirilmesi, faturaların gerçek alım satım karşılığı olup olmadığının tespiti bakımından, mal ve para akışını gösteren sevk ve taşıma irsaliyeleri, teslim tesellüm belgeleri, bedellerinin ödendiğine ilişkin ticari teamüle uygun kanıtlama yeteneği olan geçerli ödeme belgeleri ve satıcının kasasına ya da banka hesabına girip girmediğinin tespiti ile, faturaları düzenleyen mükelleflerin yeterli üretimi, mal girişi ya da stoğu olup olmadığı da araştırılarak, toplanan tüm delillerle birlikte defter ve belgeler üzerinde bilirkişi incelemesi yaptırılarak, sonucuna göre sanığın hukuki durumunun belirlenmesi gerektiği gözetilmeden, eksik inceleme sonucu yazılı şekilde hüküm kurulması,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, 02.02.2015 gününde oybirliğiyle karar verildi.
