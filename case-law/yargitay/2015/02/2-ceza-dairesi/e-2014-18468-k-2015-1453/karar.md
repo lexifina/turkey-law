@@ -1,0 +1,14 @@
+2. Ceza Dairesi 2014/18468 E. , 2015/1453 K.
+
+"İçtihat Metni"Tebliğname No : 2 - 2013/316370
+MAHKEMESİ : Kızıltepe 2. Asliye Ceza Mahkemesi
+TARİHİ : 08/03/2013
+NUMARASI : 2012/894 (E) ve 2013/157 (K)
+SUÇ : Karşılıksız yararlanma, mühür bozma
+
+1-Sanık hakkında karşılıksız yararlanma suçundan kurulan 08.03.2013 tarihli hükmün incelenmesinde;
+02.07.2012 tarihinde kabul edilip 28344 sayılı Resmi Gazete'de yayımlanan ve 05.07.2012 tarihinde yürürlüğe giren 6352 sayılı Kanun'un geçici 2. maddesinin 1. ve 2. fıkrası hükümleri birlikte ele alınıp değerlendirildiğinde, "yapılan değişiklikle amaçlananın bu kapsam dâhilindeki suçlar bakımından kurum zararının ödenmesi halinde, olayın sanık ya da sanıkları hakkında ceza verilmesine yer olmadığı karar verilerek işin esasına girilmesinin önlenmesi" olduğu değerlendirilip, 06.11.2009 tarihli bilirkişi raporunda katılan kurumun vergisiz ve cezasız zararının 10451,20 TL olarak tespit edildiği dikkate alınarak, sanığa "bilirkişinin hesapladığı kurum zararını gidermesi durumunda 6352 sayılı Kanun'un geçici 2. maddesi gereğince hakkında ceza verilmesine yer olmadığına karar verileceğine" ilişkin bildirimde bulunulduktan sonra yasal sürenin geçmesi nedeni ile sanığa makul bir süre de tanınıp bu süre beklenilerek, sonucuna göre sanığın hukuki durumunun takdir ve tayininin gerekli olduğu gözetilmeden yazılı şekilde karar verilmesi,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan, diğer yönleri incelenmeyen hükmün bu sebepten dolayı istem gibi BOZULMASINA,
+2- Sanık hakkında mühür bozma suçundan kurulan 29.01.2010 tarihli hükmün incelenmesinde;
+Sanık hakkında hükmün açıklanmasının geri bırakılmasına karar verilmesinin objektif koşullarından birisi de, suçun işlenmesi ile mağdurun veya kamunun uğradığı zararın aynen iade, suçtan önceki hale getirme veya tamamen giderilmesi olduğu ancak herhangi bir zararın doğmadığı veya zarar doğurmaya elverişli bulunmayan suçlar yönünden bu koşulun aranmayacağı, mühür bozma suçundan da zarar doğurmaya elverişli suçlardan olmadığı nazara alınarak, kasıtlı bir suçtan mahkumiyeti bulunmayan sanık hakkında 5271 sayılı CMK'nın 231. maddesinin 6. fıkrasının (b) bendinde belirtilen “sanığın kişilik özellikleri ile duruşmadaki tutum ve davranışları göz önünde bulundurularak yeniden suç işlemeyeceği hususunda kanaate varılması” koşulunun oluşup oluşmadığı gözetilerek ve hükmün açıklanmasının geri bırakılmasını kabul edip etmediği sanıktan sorularak sonucuna göre sanığın hukuki durumunun değerlendirilmesi gerekirken “sanık kaçak elektrik bedelini ödemediğinden” biçimindeki yasal olmayan gerekçeyle hükmün açıklanmasının geri bırakılmasına yer olmadığına karar verilmesi,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün bu sebepten dolayı istem gibi BOZULMASINA, 02/02/2015 gününde oybirliğiyle karar verildi.
