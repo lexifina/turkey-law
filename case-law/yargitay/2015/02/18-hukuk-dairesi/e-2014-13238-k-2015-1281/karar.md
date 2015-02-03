@@ -1,0 +1,11 @@
+18. Hukuk Dairesi 2014/13238 E. , 2015/1281 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Davacı, 13.10.2013 tarihli genel kurul kararının iptalini istemiş, mahkemece davanın reddine karar verilmiş, hüküm davacı vekili tarafından temyiz edilmiştir.
+Y A R G I T A Y K A R A R I
+Temyiz isteminin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+Dosya içerisindeki bilgi ve belgelerin ve iptali istenen 13.10.2013 tarihli kat malikleri kurulu kararının incelenmesinde, 13.10.2013 tarihli toplantıda ısınma sisteminin doğalgaza ve merkezi ısınma sistemine dönüştürülmesine karar verildiği anlaşılmaktadır.
+634 sayılı Kat Mülkiyeti Kanunu'nun 33. maddesinde “Kat malikleri kurulunca verilen kararlar aleyhine, kurul toplantısına katılan ancak 32 nci madde hükmü gereğince aykırı oy kullanan her kat maliki karar tarihinden başlayarak bir ay içinde, toplantıya katılmayan her kat maliki kararı öğrenmesinden başlayarak bir ay içinde ve her halde karar tarihinden başlayarak altı ay içinde anagayrimenkulün bulunduğu yerdeki sulh mahkemesine iptal davası açabilir; kat malikleri kurulu kararlarının yok veya mutlak butlanla hükümsüz sayıldığı durumlarda süre koşulu aranmaz”, aynı Yasanın 42/4. maddesinde ise, “Kat maliklerinden birinin isteği üzerine ısı yalıtımı, ısıtma sisteminin yakıt dönüşümü ve ısıtma sisteminin merkezi sistemden ferdi sisteme veya ferdi sistemden merkezi sisteme dönüştürülmesi, kat maliklerinin sayı ve arsa payı çoğunluğu ile verecekleri karar üzerine yapılır.” hükümleri düzenlenmiştir.
+Yukarıda söz edilen ve iptali istenen karar, Kat Mülkiyeti Kanunu'nun 42.maddesi kapsamında ısıtma sisteminin dönüşümüne ilişkin bir karar olup sayı ve arsa payı çoğunluğu gerektirdiğinden süre koşulu aranmayıp, belirtilen madde kapsamında tarafların tüm delilleri toplanarak sonucuna göre karar verilmesi gerekirken yazılı gerekçe ile davanın reddine karar verilmesi doğru görülmemiştir.
+Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA, temyiz peşin harcının istek halinde temyiz edene iadesine, 03.02.2015 gününde oybirliğiyle karar verildi.
