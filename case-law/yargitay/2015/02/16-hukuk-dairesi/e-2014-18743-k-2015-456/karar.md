@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2014/18743 E. , 2015/456 K.
+
+"İçtihat Metni"MAHKEMESİ :SULH HUKUK MAHKEMESİ
+DAVA TÜRÜ : 3402 SY'NIN 41.MD.Sİ UYARINCA YAPILAN DÜZELTME İŞLEMİNİN KALDIRILMASI
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Dairemizin önceki günlü geri çevirme kararı gerekleri tam olarak yerine getirilmeden dosya temyiz incelemesi için gönderilmiştir. Davacı şirkete düzeltme kararının tebliğ edildiğine dair belgeye dosyada rastlanmadığı gibi getirtilen belgelerden "tebligat parçasının ön yüzü" bulunmayıp sekreter ....'in imzasına 23.08.2012 tarihinde tebliğ edildiğini gösteren arka yüzünün bulunması nedeniyle tebligatın kime, ne şekilde yapıldığı ve hangi hususun tebliğ edildiği denetlenememiştir. Bu halde davaya konu edilen Kadastro Müdürlüğünün 15.08.2012 tarih 2012/10 sayılı kararının davacı şirkete tebliğ edildiğine dair belge ile arka yüzü bilgilerine göre 23.08.2012 tarihinde tebliğ edildiği belirtilen tebliğ belgesinin her iki tarafını da gösterir okunaklı ve denetime elverişli onaylı örneklerinin Kadastro Müdürlüğünden getirtilerek dosyaya konulması, geri çevirme gereğinin eksiksiz olarak yerine getirildiğinin yetkili hakim tarafından denetlenmesi, yargılamanın uzamasına neden olacak bu gibi davranışlardan uzak durulması, ondan sonra inceleme yapılmak üzere gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 03.02.2015 gününde oybirliğiyle karar verildi.
