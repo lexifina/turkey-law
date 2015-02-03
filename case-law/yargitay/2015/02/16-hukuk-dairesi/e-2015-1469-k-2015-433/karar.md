@@ -1,0 +1,8 @@
+16. Hukuk Dairesi 2015/1469 E. , 2015/433 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ : KULLANIM KADASTROSU
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı; inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ.
+Kullanım kadastrosu sırasında .... Köyü çalışma alanında bulunan 107 ada 2 parsel sayılı 10.151,12 metrekare yüzölçümündeki taşınmaz, 6831 sayılı Yasa'nın 2/B maddesi uyarınca orman sınırları dışına çıkarıldığı ve kadastro tutanağının beyanlar hanesine ...'nın fiili kullanımında bulunduğu şerhi yazılarak tarla vasfıyla .... adına tespit edilmiş, 12.10.2000 tarihinde kesinleşmekle .... adına tescil edilmiştir. Davacı ..., taşınmazın kendi fiili kullanımında bulunduğu iddiasına dayanarak 06.08.2012 tarihinde dava açmıştır. Mahkemece yapılan yargılama sonunda davanın hak düşürücü süre nedeniyle reddine karar verilmiş; hüküm, davacı ... vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, toplanan delillere, kararda yazılı gerektirici nedenlere ve kadastro tespitinin kesinleştiği tarih ile dava tarihi arasında 3402 sayılı Kadastro Kanunu'nun 12/3. maddesinde yazılı 10 yıllık hak düşürücü süre geçmiş bulunduğuna ve davacı tarafça, tapu kaydında lehine şerh yazılı olan davalıdan, kadastrodan sonra temlik alındığı iddiasında bulunulmadığına göre, yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı bakiye temyiz karar harcının temyiz eden davacıdan alınmasına, 03.02.2015 gününde oybirliğiyle karar verildi.
