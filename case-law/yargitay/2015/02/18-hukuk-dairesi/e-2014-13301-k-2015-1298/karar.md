@@ -1,0 +1,11 @@
+18. Hukuk Dairesi 2014/13301 E. , 2015/1298 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Dava dilekçesinde, Kamulaştırma Yasasının 4650 Sayılı Yasayla değişik hükümleri uyarınca, .... İli ... İlçesi ... Mahallesi ... ada .. parsel sayılı taşınmazın kamulaştırma bedelinin tespiti ve idare adına tescili istenilmiştir. Mahkemece davanın kabulüne karar verilmiş, hüküm davalılar tarafından temyiz edilmiştir.
+Y A R G I T A Y K A R A R I
+1-Dava konusu taşınmaza emsal olarak incelenen ... Mahallesi... Mevkii .... ada ... parsel sayılı taşınmazın 29.11.1999 tarihi, ... Mahallesi .... Mevkii .... ada ... parsel sayılı taşınmazın 25.03.1999 tarihi, ... Mahallesi .... Mevkii .... ada .... parsel sayılı taşınmazın 21.06.2001 tarihi itibariyle imar uygulaması sonucu oluşmuş imar parselleri olup olmadıkları ve imar uygulaması görmüşlerse düzenleme ortaklık payı düşülüp düşülmediği, düşülmüşse ne oranda düşüldüğüne ilişkin belgelerin belediye imar müdürlüğünden,
+2-Dava konusu taşınmaza emsal olarak incelenen ... Mahallesi... Mevkii .... ada.... parsel, ... Mahallesi .... Mevkii .... ada ... parsel, .... Mahallesi .... Mevkii ... ada ... parsel sayılı taşınmazların değerlendirme tarihi olan 2012 yılındaki emlak vergisine esas asgari m² değerlerinin (belediyenin cadde, sokak itibariyle belirlediği m² değeri) belediye başkanlığından,
+3-Dava konusu taşınmaza emsal olarak incelenen ... Mahallesi... Mevkii .... ada ... parsel sayılı taşınmazın 29.11.1999 tarihli, ... Mahallesi .... Mevkii .... ada... parsel sayılı taşınmazın 25.03.1999 tarihli, ... Mahallesi .... Mevkii .... ada ... parsel sayılı taşınmazın 21.06.2001 tarihli satışlarına ilişkin (alıcı, satıcı ve satış bedelini gösteren) tapu kayıtları ile resmi satış akit tablolarının onaylı birer örneklerinin tapu müdürlüğünden,
+4-Dava konusu taşınmaza emsal olarak incelenen ... Mahallesi... Mevkii .... ada ... parsel, ... Mahallesi .... Mevkii ... ada ... parsel, ... Mahallesi .... Mevkii .... ada ... parsel sayılı taşınmazların ilk tesislerinden itibaren tedavüllü tapu kayıtlarının tapu müdürlüğünden,
+Sorularak alınacak cevap yazılarının dosyaya konulmasından sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 03.02.2015 gününde oybirliğiyle karar verildi.
