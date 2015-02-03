@@ -1,0 +1,12 @@
+12. Ceza Dairesi 2014/8682 E. , 2015/1809 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle yaralama
+Hüküm : TCK'nın 89/4, 22/3, 62/1, 53/6 maddeleri gereğince mahkûmiyet,sürücü belgesinin geri alınması
+
+Taksirle yaralama suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, incelenen dosya kapsamına göre, sanığın bilinçli taksir hükümlerinin uygulanmaması gerektiğine ilişkin temyiz itirazlarının reddine, ancak;
+Olay tarihinde idaresindeki araç ile geldiği ışık kontrollü kavşakta kırmızı ışıkta geçmek suretiyle kazaya sebebiyet veren sanığın eylemi sonucu katılan ... ve ...'ın basit tıbbi müdahale ile giderilecek, ...'ın hayati tehlike geçirecek, şikayetçi olmayan ...'nun ise hayat fonksiyonlarını 2. derece etkiyecek kemik kırığı oluşacak şekilde yaralandıkları, 19.12.2006 günlü ve 5560 sayılı Kanun ile değişik 5237 sayılı TCK'nın 89/5. maddesi hükmü nedeniyle, aynı Kanunun 89/1. maddesi kapsamında kalacak şekilde yaralanmalar dışındaki nitelikli yaralanma hallerinde mağdurun şikayetinin bulunmamasının, bilinçli taksir halinde geçerli olmadığı hususları dikkate alınıp, her ne kadar ... şikayetçi olmasa da; yaralanmasının TCK'nın 89/2-b kapsamında kalması ve şikayetçi ...'ın şikayetinin devam etmesi itibarıyla bilinçli taksirle nitelikli derecede iki kişiyi yaralama eylemi sübuta eren sanık hakkında temel cezanın TCK'nın 89/4. maddesi gereğince tayin olunup, aynı Kanun'un 22/3. maddesi gereğince artırım yapılmasında bir isabetsizlik bulunmamakta ise de katılanlardan ... ve ...'ın hükümden sonra 06/09/2013 tarihli dilekçe ile zararlarının giderildiğini belirtmeleri karşısında sanık hakkında adalet ve hakkaniyete uygun düşmeyecek biçimde 2 yıl temel hapis cezası belirlenmesi suretiyle fazla ceza verilmesi,
+Kabule görede;
+Sanığa hükmolunan 2 yıl 8 ay hapis cezasının, TCK’nın 62/1. maddesi gereğince 1/6 oranında indirilmesi sonucu, sanık hakkında, 2 yıl 2 ay 20 gün hapis cezası tayin edilmesi gerekirken, 1 yıl 14 ay 20 gün hapis cezasına hükmedilerek, sanık hakkında eksik ceza tayini,
+Kanuna aykırı olup, sanığın temyiz itirazları bu nedenle yerinde görülmüş olduğundan, hükmün 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince isteme uygun olarak BOZULMASINA, 03.02.2015 tarihinde oybirliğiyle karar verildi.
