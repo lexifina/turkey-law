@@ -1,0 +1,11 @@
+16. Hukuk Dairesi 2014/9441 E. , 2015/477 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+DAVA TÜRÜ : KADASTRO
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+1- Dosyada, dava konusu 450 ada 23, 24, 25, 26, 27, 29, 30, 31 ve 32 parsel sayılı taşınmazlara ait kadastro tutanak aslı bulunmamaktadır. Kadastro davalarında, tutanak aslının dosyada bulunması zorunludur. Bu nedenle, çekişmeli taşınmazlara ait tutanak aslının, “davalı” oldukları belirtilmek suretiyle bulunduğu yerden getirtilerek dosya içine konulması; aynı parseller hakkında Kadastro Mahkemesinde başka bir dava olup olmadığı araştırılarak, var ise dava dosyasının,
+2- Kadastro Mahkemesinin 2009/79 ve 2009/137 Esas sayılı dava dosyaları ile, temyize konu dava dosyası ile birleştiği belirtilen 2009/229, 280, 297, 284, 283, 274, 281, 282, 269 ve 270 Esas sayılı dava dosyalarının,
+3- Çekişmeli taşınmazların doğu ve güneyden komşusu olup ... Köyü çalışma alanındaki komşu taşınmazları gösterir kadastro paftası getirtilerek; çekişmeli taşınmazlara komşu parsellerin ada ve parsel numaraları getirtilecek paftadan tespit edilip, birleşik krokiye işlenerek kadastro tespit tutanaklarının kesinleşme durumlarını gösterir şekilde onaylı tutanak örnekleri ile varsa dayanak belgelerin, tutanakları kesinleşmiş ise kadastro sonucu oluşan tapu kayıtlarının, hükmen kesinleşenler varsa mahkeme ilamlarının onaylı örneklerinin,
+4- Çekişmeli 450 ada 32 ve 38 parsellere güneyden komşu parsellerin ada ve parsel numaraları tespit edilip, kadastro tespit tutanaklarının kesinleşme durumlarını gösterir şekilde onaylı tutanak örnekleri ile varsa dayanak belgelerin, tutanakları kesinleşmiş ise kadastro sonucu oluşan tapu kayıtlarının, hükmen kesinleşenler varsa mahkeme ilamlarının onaylı örneklerinin,
+5- Çekişmeli taşınmazların bulunduğu yörede yapılan ıslah çalışmalarının başlangıç ve bitiş tarihlerinin ilgili .... Müdürlüğünden sorularak, alınacak cevabi yazının dosyaya konulması, bundan sonra sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 03.02.2015 gününde oybirliğiyle karar verildi.
