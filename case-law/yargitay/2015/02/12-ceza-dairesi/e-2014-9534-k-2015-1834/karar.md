@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2014/9534 E. , 2015/1834 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Dava : Koruma tedbirleri nedeniyle tazminat
+Hüküm : 1.115,86 TL maddi ve 2.500 TL manevi tazminatın davalıdan alınarak davacıya verilmesine
+
+Davacı vekilinin 15.02.2012 tarihli dilekçesi ile müvekkili davacının bir suç soruşturması nedeniyle tutuklu kaldığını, yapılan yargılama sonunda üzerine atılı suçtan beraatine hükmedildiğini belirterek CMK’nın 141. ve devamı maddeleri gereğince maddi ve manevi tazminat istemine ilişkin açılan da...ın mahkemece kısmen kabulüne ilişkin hüküm, davalı vekili ve davacı vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Tazminat davasının dayanağı olan ... 4. Ağır Ceza Mahkemesinin, 2010/335 Esas - 2011/261 Karar sayılı ceza dava dosyasının incelenmesinde; sanığın (davacının) terör örgütüne yardım etme suçundan, 28.01.2010 – 30.01.2010 tarihleri arasında gözaltında, 06.02.2010 – 24.03.2010 tarihleri arasında tutuklu kaldığı, yapılan yargılama sonunda beraatine hükmedildiği, hükmün temyiz edilmeksizin 26.09.2011 tarihinde kesinleştiği, tazminat davasının 15.02.2012 tarihinde, CMK’nın 142/1. maddesinde öngörülen süre içinde yetkili ve görevli mahkemeye açıldığı, kanunda öngörülen yasal şartların oluştuğu anlaşılmış, tazminat talebinin dayanağını teşkil eden ... 4. Ağır Ceza Mahkemesinin, 2010/335 Esas - 2011/261 Karar sayılı beraat hükmünün ve kesinleşme şerhinin bir suretinin dosyada bulunması ve davacının infaz durumunun ilgili birimden sorularak öğrenilmesi nedeniyle tebliğnamede yer alan bozma düşüncesine iştirak edilmemiştir.
+Yapılan yargılamaya toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, davalı vekilinin ve davacı vekilinin temyiz itirazlarının reddiyle hükmün, isteme aykırı olarak ONANMASINA, 03.02.2015 tarihinde oy birliğiyle karar verildi.
