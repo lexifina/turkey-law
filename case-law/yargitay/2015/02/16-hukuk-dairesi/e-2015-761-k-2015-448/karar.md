@@ -1,0 +1,12 @@
+16. Hukuk Dairesi 2015/761 E. , 2015/448 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+DAVA TÜRÜ : KADASTRO
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi süresinde duruşmalı olarak istenmiştir. Yargıtay duruşması için gerekli tebligat giderlerinin ödenmemesi nedeniyle duruşma isteminin reddine, incelemenin evrak üzerinde yapılmasına karar verildi. İnceleme raporu ve dosyadaki belgeler okundu. GEREĞİ GÖRÜŞÜLDÜ:
+Dairemizin önceki günlü geri çevirme kararı gerekleri tam olarak yerine getirilmeden dosya temyiz incelemesi için gönderilmiştir.
+1- Nüfus Müdürlüğü tarafından kök muris ...'in verasete esas açık nüfus kayıtlarının bulunamadığı bildirilmesine rağmen bu kez de hükmün dayanağı gerekçede murisin çocukları olduğu bildirilen “....., ..., ..., ..., ...., ... ve ......”'a ait verasete esas açık nüfus kayıtlarının bulunup bulunmadığı araştırılmamış, adı geçenlerden bulunabilenlerin açık kimlik bilgileri yazılarak gerek muris ...'in çocukları olarak bildirilen kişilere ait kayıtlar, gerekse bu kayıtlardan yola çıkılarak muris ...'in verasete esas açık nüfus kaydının olup olmadığı açıkça belirlenmemiştir. Buna göre mahkeme gerekçesinde muris ...'in çocukları olarak belirtilen “....., ..., ..., ..., ...., ... ve .....”'a ait verasete esas açık nüfus kayıtlarının Nüfus Müdürlüğü'nden getirtilmesi,
+2- Katılan ...'nın dayanağı Asliye Hukuk Mahkemesi'nin 1997/421-927 Esas-Karar sayılı kesinleşmiş ilamının nüfus kayıtlarına işlenip işlenmediğinin Nüfus Müdürlüğünden sorulması,
+3- Sulh Hukuk Mahkemesi'ne ait 2000/810-2002/951 Esas-Karar sayılı veraset ilamında ... oğlu ...'nın 1946 yılında ölümü ile geriye 1974 yılında ölen oğlu ...'ın kaldığı belirtilmesine rağmen dosya içinde bulunan bir nüfus kaydında 1974 yılında vefat eden ....'ın baba adının ... olarak belirtildiği anlaşılmakla çelişkinin giderilmesi için; miras bırakan ...'a ait verasete esas açık nüfus kayıtların Nüfus Müdürlüğü'nden getirtilerek ...'un ... veya ... isminde bir evladı olup olmadığının belirlenmesi,
+4- Bir kısım davalıların dayanağı olan 21.04.1941 tarih 7 sayılı tapu kaydının oluştuğu günden itibaren tüm tedavüllerinin getirtilmesi istenilmesine rağmen kaydın geldisi olan ... ... tarih C:... sıra ... sayılı kayıt örneği ...ndan getirtilmemiştir. Bu halde anılan kaydın geldisinin ....'ndan getirtilerek dosyaya konulması, bundan sonra inceleme yapılmak üzere gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 03.02.2015 gününde oybirliğiyle karar verldi.
+##
