@@ -1,0 +1,8 @@
+4. Hukuk Dairesi 2014/15423 E. , 2015/1318 K.
+
+"İçtihat Metni"MAHKEMESİ : İstanbul 10. Asliye Hukuk Mahkemesi
+TARİHİ : 03/04/2014
+NUMARASI : 2013/472-2014/119
+
+Davacı T.. M.. vekili Avukat Gülendam tarafından, davalılar A.. E.. vdl aleyhine 21/01/2000 gününde verilen dilekçe ile maddi tazminat istenmesi üzerine yapılan yargılama sonunda; Mahkemece davanın kısmen kabulüne dair verilen 03/04/2014 günlü kararın Yargıtay’da duruşmalı olarak incelenmesi davalılardan A.. E.., S.. Ö.., M.. E.., B.. K.., duruşmasız olarak incelenmesi de davalı F.. U.. tarafından süresi içinde istenilmekle, daha önceden belirlenen 03/02/2015 duruşma günü için yapılan tebligat üzerine temyiz eden davalı asiller A.. E.., S.. Ö.. ve M.. E.. ile karşı taraftan davacı kurum vekili Avukat Melisa geldiler. Diğer davalı adına gelen olmadı. Açık duruşmaya başlandı. Süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten ve hazır bulunanların sözlü açıklamaları dinlendikten sonra taraflara duruşmanın bittiği bildirildi. Dosyanın görüşülmesine geçildi. Tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği düşünüldü.
+Dosyadaki yazılara, mahkemece uyulan bozma kararı gereğince hüküm verilmiş olmasına ve bozmanın kapsamı dışında kalarak kesinleşmiş olan yönlere ilişkin temyiz itirazlarının incelenmesi olanağı bulunmamasına göre yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA ve davacı yararına takdir olunan 1.100,00 TL duruşma avukatlık ücreti ile aşağıda yazılı onama harcının temyiz eden davalılara sorumlulukları oranında yükletilmesine, peşin alınan harcın bundan mahsubuna 03/02/2015 gününde oybirliğiyle karar verildi.
