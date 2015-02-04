@@ -1,0 +1,14 @@
+15. Ceza Dairesi 2015/314 E. , 2015/2131 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+Dolandırıcılık suçunun oluşabilmesi için; failin bir kimseyi, kandırabilecek nitelikte hileli davranışlarla hataya düşürüp, onun veya başkasının zararına, kendisine veya başkasına yarar sağlaması gerekmektedir.
+Hile nitelikli bir yalandır.Fail tarafından yapılan hileli davranış belli oranda ağır, yoğun ve ustaca olmalı, sergileniş açısından mağdurun inceleme olanağını ortadan kaldıracak nitelikte bir takım hareketler olmalıdır. Kullanılan hileli davranışlarla mağdur yanılgıya düşürülmeli ve bu yanıltma sonucu yalanlara inanan mağdur tarafından sanık veya bir başkasına haksız çıkar sağlanmalıdır.
+Hilenin kandırıcı nitelikte olup olmadığı olaysal olarak değerlendirilmeli, olayın özelliği, fiille olan ilişkisi, mağdurun durumu, kullanılmışsa gizlenen veya değiştirilen belgenin nitelikleri ayrı ayrı nazara alınmalıdır.
+Güveni kötüye kullanma suçunun oluşabilmesi için ise; failin bir malın zilyedi olması, malın iade edilmek veya belirli bir şekilde kullanmak üzere faile rızayla tevdi ve teslim edilmesi, failin kendisine verilen malı, veriliş gayesinin dışında, zilyedi olduğu malda malikmiş gibi satması, rehnetmesi tüketmesi, değiştirmesi veya bozması ve benzeri şekillerde tasarrufta bulunması ya da devir olgusunu inkar etmesi şeklinde, kendisine veya başkasına yarar sağlaması gerekmektedir.
+Somut olayda; sanığın, 2002 yılında katılan şirkette bilgi işlemci olarak çalışmaya başladığı, 2004 yılından itibaren şirketin bilgisayar donanım, bakım, onarım ve sarf malzemelerini kontrol etmek ve şirket adına satın alması için, suç tarihinde samimi ikrarına göre ekonomik sıkıntıları sebebiyle nisan bilgisayar isimli şirketten kendisine satın aldığı bilgisayar malzemelerini katılan şirkete fatura ettirdiği, bu meyanda şikayet dilekçesine ekli 05.05.2006 tarih E 351..., 03.07.2006 tarih E 354..., 24.05.2006 tarih E 352..., 04.07.2006 tarih E 355..., 05.07.2006 tarih E 355... seri numaralı faturaları kestirdiği, aynı şekilde ...Bilgisayar isimli yerden kendisine aldığı bilgisayar malzemelerini de katılan şirkete fatura ettirdiği şeklinde gelişen eylemin hizmet nedeniyle güveni kötüye kullanma suçunu oluşturduğuna yönelik kabulde bir isabetsizlik görülmemiştir.
+5237 sayılı TCK'nın 53. maddesi uygulanmamış ise de, sanığın belli hakları kullanmaktan yoksun bırakılmasının, kasten işlenen suçtan dolayı hapis cezası ile cezalandırılmasının kanuni sonucu olması nedeniyle, infaz aşamasında gözetilmesi mümkün görülmüştür.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA, 04.02.2015 tarihinde oybirliğiyle karar verildi.
