@@ -1,0 +1,10 @@
+15. Ceza Dairesi 2013/7821 E. , 2015/2662 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+HÜKÜM : Beraat
+
+Dosya incelenerek gereği düşünüldü;
+Dolandırıcılık suçunun oluşabilmesi için; failin bir kimseyi, kandırabilecek nitelikte hileli davranışlarla hataya düşürüp,onun veya başkasının zararına, kendisine veya başkasına yarar sağlaması gerekmektedir. Hile nitelikli bir yalandır. Fail tarafından yapılan hileli davranış belli oranda ağır, yoğun ve ustaca olmalı,sergileniş açısından mağdurun inceleme olanağını ortadan kaldıracak nitelikte bir takım hareketler olmalıdır. Kullanılan hileli davranışlarla mağdur yanılgıya düşürülmeli ve bu yanıltma sonucu yalanlara inanan mağdur tarafından sanık veya bir başkasına haksız çıkar sağlanmalıdır. Hilenin kandırıcı nitelikte olup olmadığı olaysal olarak değerlendirilmeli, olayın özelliği, fiille olan ilişkisi, mağdurun durumu, kullanılmışsa gizlenen veya değiştirilen belgenin nitelikleri ayrı ayrı nazara alınmalıdır.
+Şikayetçinin kiralık ev aradığı, sanığın kiralık evi olduğunu söyleyerek şikayetçiye daireyi gösterdiği ve dairenin içerisinde tadilat olduğunu, 20 gün sonra daireye taşınabileceğini söylediği, şikayetçiden iki aylık kira bedeli olarak 460TL parayı aldığı, şikayetçinin 20 gün sonra kiraladığı daireye geldiğinde dairede başkalarının oturduğunu gördüğü, dairenin sanığa ait olmadığını öğrendiği, sanığın bu eylemiyle dolandırıcılık suçunu işlediğinin iddia edildiği olayda, suça konu evin sanığın annesine ait olduğu, sanığın evi katılana kiraya verip, iki aylık kira parasını aldığı, birkaç gün sonra kiralanan evin sanığın annesi tarafından başkasına kiraya verildiği, bu haliyle atılı suçun yasal unsurlarının oluştuğu gözetilmeden sanığın mahkumiyeti yerine yazılı şekilde beraatine karar verilmesi,
+Bozmayı gerektirmiş, katılanın temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün bu nedenlerle, 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, 04.02.2015 tarihinde oybirliğiyle karar verildi.
