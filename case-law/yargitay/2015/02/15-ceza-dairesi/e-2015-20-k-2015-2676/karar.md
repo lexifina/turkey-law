@@ -1,0 +1,13 @@
+15. Ceza Dairesi 2015/20 E. , 2015/2676 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+Güveni kötüye kullanma suçunun oluşabilmesi için; failin bir malın zilyedi olması,malın iade edilmek veya belirli bir şekilde kullanmak üzere faile rızayla tevdi ve teslim edilmesi,failin kendisine verilen malı, veriliş gayesinin dışında, zilyedi olduğu malda malikmiş gibi satması, rehnetmesi tüketmesi,değiştirmesi veya bozması ve benzeri şekillerde tasarrufta bulunması ya da devir olgusunu inkar etmesi şeklinde, kendisine veya başkasına yarar sağlaması gerekmektedir.
+Hırsızlık suçunda ise; menkul bir malın, sahibinin rızası dışında alınması, mal üzerinde mağdurun zilyetliğine son verilmesi, mağdurun suç konusu eşya üzerindeki zilyetlikten doğan tasarruf haklarını kullanmasının olanaksız hale gelmesi söz konusudur.
+Sanığın, mağdurdan arkadaşı ile görüşmek amacıyla telefonunu isteyip yanından uzaklaştığı ve telefonunu iade etmediği, bu suretle sanığın hırsızlık suçunu işlediğinin iddia edildiği olayda; mağdurun geçici de olsa zilyetliği devir iradesinin olmadığı, fiili hakimiyetin kaybı sonucu oluşan zilyetlik ile de hırsızlık suçunun oluşacağına yönelik ve Yargıtay bozma ilamına dayanan kabulde bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın yerinde görülmeyen diğer temyiz itirazının reddine, ancak;
+Sanık hakkında kurulan 19/09/2007 tarih ve 2007/87 esas, 2007/994 karar sayılı ilk hükme yönelik aleyhe temyiz bulunmadığı halde 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 326/son maddesine aykırı davranılıp ceza miktarı itibari ile kazanılmış hakkı gözetilmeyerek yazılı şekilde fazla cezaya hükmolunması,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu nedenle yerinde görülmüş olduğundan, hükmün 5320 sayılı Kanun'un 8. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi gereğince BOZULMASINA, ancak; bu aykırılığın yeniden duruşma yapılmaksızın aynı Kanun'un 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, hükme son fıkra olarak “Ceza miktarı itibariyle kazanılmış hak gözetilerek, sanığın 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 326/son maddesi uyarınca infazın 3600 TL ve 600 TL adli para cezası üzerinden yapılmasına” ibaresi eklenilmesi suretiyle sair yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 04/02/2015 tarihinde oybirliğiyle karar verildi.
