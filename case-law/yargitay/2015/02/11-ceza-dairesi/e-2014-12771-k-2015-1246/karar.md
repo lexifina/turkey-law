@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2014/12771 E. , 2015/1246 K.
+
+"İçtihat Metni"MAHKEMESİ : Asliye Ceza Mahkemesi
+SUÇ : Mühür bozma
+HÜKÜM : Beraat
+
+Sanık hakkında mühür bozma ve elektrik hırsızlığı suçundan verilen 07.10.2010 tarihli hükmün katılan vekili tarafından temyiz edildiği, ancak aynı ilamda elektrik hırsızlığı suçundan kurulan hükmün Yargıtay Cumhuriyet Başsavcılığının 13.07.2012 tarihli yazısı ile 6352 sayılı Yasanın geçici 2/1-2. maddeleri uyarınca yeniden değerlendirilmesi için iadesi üzerine mühür bozma suçundan yeniden hüküm kurulmadığı cihetle; katılan vekilinin 07.10.2010 tarihli ilk hükme yönelik yaptığı temyize hasren dosya incelenip gereği görüşüldü:
+Elde edilen delillerin hükümlülüğe yeter nitelik ve derecede bulunmadığı dosya içeriğine uygun şekilde gerekçeleri gösterilerek mahkemece kabul ve takdir kılınmış olduğundan katılan vekilinin temyiz itirazlarının reddiyle hükmün istem gibi ONANMASINA, 04.02.2015 gününde oybirliği ile karar verildi.
