@@ -1,0 +1,9 @@
+2. Ceza Dairesi 2014/38474 E. , 2015/1729 K.
+
+"İçtihat Metni"Tebliğname No : KYB - 2014/394786
+
+Bilişim sistemlerinin kullanılması suretiyle hırsızlık suçundan F.. M.. şüpheliler hakkında yapılan soruşturma evresi sonucunda Manisa Cumhuriyet Başsavcılığınca verilen 09/07/2014 tarihli ve 2014/1499 soruşturma, 2014/5645 sayılı kovuşturmaya yer olmadığına dair karara yönelik müşteki vekili tarafından yapılan itirazın reddine ilişkin mercii Manisa Sulh Ceza Hakimliğinin 13/08/2014 tarihli ve 2014/242 değişik iş sayılı karar aleyhine Yüksek Adalet Bakanlığınca verilen 28/11/2014 gün ve 2014/21300-71598 sayılı kanun yararına bozma talebine dayanılarak dava dosyası Yargıtay Cumhuriyet Başsavcılığının 11/12/2014 gün ve 2014/394786 sayılı tebliğnamesiyle dairemize gönderilmekle okundu.
+Kanun yararına bozma isteyen tebliğnamede;
+Manisa Sulh Ceza Hakimliğince 15 günlük itiraz süresi geçtikten sonra itiraz edildiğinden bahisle talebin süre yönünden reddine karar verilmiş ise de, kovuşturmaya yer olmadığına dair kararın müşteki vekiline 18/07/2014 tarihinde tebliğ edildiği ve 15 günlük itiraz süresinin son gününün 02/08/2014 cumartesi gününe denk geldiği ve tatil gününü takip eden 04/08/2014 tarihinde itiraz edildiği anlaşılmakla, itirazın esastan incelenerek bir karar verilmesi yerine, süre yönünden reddine karar verilmesinde isabet görülmediğinden 5271 sayılı CMK'nın 309. maddesi uyarınca anılan kararın bozulması lüzumu kanun yararına bozma talebine dayanılarak ihbar olunmuştur.
+GEREĞİ DÜŞÜNÜLDÜ:
+Kanun yararına bozma istemi yerinde görüldüğünden (MANİSA) Sulh Ceza Hakimliği'nden kesin olarak verilen, 13.08.2014 gün ve 2014/242 D.İş sayılı kararın, 5271 sayılı Ceza Muhakemesi Kanunu'nun 309.maddesinin 4.fıkrasının (a) bendi uyarınca BOZULMASINA, sonraki işlemlerin merciince yerine getirilmesine, 04.02.2015 tarihinde oybirliğiyle karar verildi.
