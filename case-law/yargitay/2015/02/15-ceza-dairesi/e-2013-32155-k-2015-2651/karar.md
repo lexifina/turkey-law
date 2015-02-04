@@ -1,0 +1,11 @@
+15. Ceza Dairesi 2013/32155 E. , 2015/2651 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Kamu malına zarar verme, nitelikli hırsızlık, işyeri dokunulmazlığını ihlal etme
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+Sanığın eylemini 5237 sayılı TCK'nın 116/2 maddesi kapsamında kabul edildiği halde, kanun maddesi olarak 116/2. yazılması gerekirken 116/1. yazılması, uygulamanın doğru olması nedeniyle bozma sebebi yapılmamıştır.
+Mala zarar verme suçu başkasının mülkiyetinde bulunan taşınır veya taşınmaz malın kısmen veya tamamen yıkılması, tahrip edilmesi, yok edilmesi, bozulması kullanılamaz hâle getirilmesi veya kirletilmesiyle oluşur. Bu bakımdan, söz konusu suç,seçimlik hareketli bir suçtur. Yıkma yalnızca taşınmazlar için söz konusudur. Taşınmazın önceki kullanış biçimine uygun olarak bir daha kullanılamaz duruma getirilmesini ifade eder. Yok etme, suça konu şeyin maddî varlığını ortadan kaldırmaktır. Bozma, suça konu şeyin, amacına uygun olarak kullanılması olanağını ortadan kaldırmaktır. Kirletme, başkasının binasının duvarına yazı yazmak, resim yapmak, afiş ve ilân yapıştırmak şeklinde gerçekleştirilmektedir.
+Sanığın 18.03.2009 tarihinde geceden sayılan vakitte şikayetçinin işletmeciliğini yaptığı okul kantinine okula ait pencere camının menteşesini kırarak girdikten sonra bir miktar yiyecek maddesi, 75 TL kadar bozuk para ve yazar kasayı çaldığı, 08.04.2009 tarihinde ise aynı yere bu sefer pencere camını taşla kırarak girip bir miktar yiyecek maddesi, 30-40 TL kadar bozuk para ve yazar kasayı çaldığı, bu eylemleriyle zincirleme olarak geceleyin hırsızlık, işyeri dokunulmazlığını ihlal etme ve kamu malına zarar verme suçlarını işlediğinin iddia edildiği olayda; sanık savunması, şikayetçi ve tanıklar beyanı, olay yeri inceleme raporu, görgü ve tespit tutanağı, fotoğraf teşhis tutanağı, parmak izi inceleme tutanağı ile tüm dosya kapsamına göre, atılı suçların sanık tarafından işlendiğinin sabit olduğu gerekçesine dayanan mahkemenin kabulünde bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre; sanığın yerinde görülmeyen temyiz itirazlarının reddiyle, hükmün ONANMASINA, 04.02.2015 tarihinde oy birliğiyle karar verildi.
