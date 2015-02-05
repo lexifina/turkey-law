@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2014/5056 E. , 2015/2024 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : 2863 sayılı Kanuna aykırılık
+Hüküm : 5271 sayılı CMK'nın 223/2-e maddesi uyarınca Beraat
+
+2863 sayılı Kanuna aykırılık suçundan sanığın beraatine ilişkin hüküm ile el koyma kararının kaldırılmasına ilişkin 11/06/2013 tarihli ek karar katılan vekili; temyiz isteminin reddine dair 23/05/2013 tarihli ek karar malen sorumlu ... tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Davadan haberdar olan malen sorumlu ...'in, yargılama sürecinde usulüne uygun şekilde katılma talebinde bulunmaması ve dolayısıyla katılan sıfatını haiz olmaması karşısında, mahkemece verilen temyiz isteminin reddine dair 23/05/2013 tarihli ek kararın ve .... Sulh Ceza Mahkemesi'nin 12/06/2007 tarih ve 2007/407 değişik iş sayılı el koyma kararı uyarınca 06 T 7443 plakalı aracın trafik kaydına konulan “satılamaz – devredilemez” şerhi ile bahse konu aracın malen sorumlu ...'e yediemin olarak teslimine ilişkin 02/09/2008 tarihli ek kararın kaldırılmasına dair 11/06/2013 tarihli ek kararın kanuna uygun olduğu anlaşıldığından ve;
+Bozma ilamına uyularak yapılan yargılama sonunda, yüklenen suçun sanık tarafından işlendiğinin sabit olmadığı, sanığın aksi ispatlanamayan savunmaları gözetildiğinde, suça iştirak iradesinin ortaya konulamadığı, mahkumiyetine yeterli kanıt elde edilemediği, gerekçeleri gösterilerek mahkemece kabul ve takdir kılınmış olduğundan, katılan vekilinin, beraat hükmü ile 11/06/2013 tarihli ek kararın kanuna aykırı olduğuna; malen sorumlunun, 23/05/2013 tarihli ek kararın yerinde olmadığına ilişkin temyiz itirazlarının reddiyle, beraate ilişkin hükmün ve 23/05/2013, 11/06/2013 tarihli ek kararların isteme uygun olarak ONANMASINA, 05/02/2015 tarihinde oybirliğiyle karar verildi.
