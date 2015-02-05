@@ -1,0 +1,13 @@
+13. Hukuk Dairesi 2014/27984 E. , 2015/2741 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi (Tüketici Mahkemesi Sıfatıyla)
+
+Taraflar arasındaki alacak davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kabulüne yönelik olarak verilen hükmün süresi içinde davacı avukatınca temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+
+KARAR
+Davacı, 23.1.2010 tarihli devremülk sözleşmesi ile alınan taşınmazın sözleşmede kararlaştırılan tarihte teslim edilmediğini, ihtarın sonuçsuz kaldığını ileri sürerek sözleşme çerçevesinde ödediği 53.000,00 TL nin ödeme tarihinden itibaren faizi ile birlikte davalıdan tahsiline karar verilmesini istemiştir.
+Davalı, davanın reddini dilemiştir.
+Mahkemece davanın kabulüne, sözleşmenin feshi ile 53.000,00 TL nin dava tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan tahsiline karar verilmiş, hüküm davacı tarafça temyiz edilmiştir.
+1-Dosyadaki yazılara, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere ve özellikle delillerin takdirinde bir isabetsizlik bulunmamasına göre davacının aşağıdaki bendin kapsamı dışında kalan diğer temyiz itirazlarının reddi gerekir.
+2-Dava, devremülk sözleşmesinin feshi ile sözleşme bedelinin iadesi istemine ilişkindir. Davacı .... Noterliğinin 3.12.2012 tarih, 36809 yevmiye nolu ihtarı ile davalıya ifa edilmeyen sözleşmeleri iptal ettiğini, ödenen 53.000,00 TL satış bedelinin ihtarın tebliğinden itibaren 7 gün içerisinde belirttiği hesaba iadesini istediğini bildirmiş, işbu ihtar 7.12.2012 tarihinde tebliğ olunmuştur. Bu halde davalının 14.12.2012 tarihinde temerrüde düştüğü gözetilmeksizin, faize yazılı şekilde dava tarihinden hükmedilmesi usul ve yasaya aykırı olup kararın bozulmasını gerektirir. Ne var ki bu yanlışlığın giderilmesi yeniden yargılama yapılmasını gerektirmediğinden usulün 438/7.maddesi uyarınca hükmün düzeltilerek onanması gerekmiştir.
+SONUÇ:Yukarıda birinci bentte açıklanan nedenlerle davacının ikinci bent kapsamı dışında kalan sair temyiz itirazlarının reddine, ikinci bentte açıklanan nedenlerle temyiz olunan hükmün 1. bendinin kaldırılarak yerine “Davanın kabulü ile taraflar arasında akdedilen 23/01/2010 tarih 116,117,118,119,125 numaralı devremülk satış sözleşmelerinin fes'i ile toplam : 53.000,00 TL.nin temerrüt tarihi olan 14.12.2012 tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan alınarak davacıya verilmesine” yazılmak suretiyle düzeltilmesine ve düzeltilmiş bu haliyle ONANMASINA, peşin alınan harcın istek halinde iadesine, HUMK’nun 440/1 maddesi uyarınca tebliğden itibaren 15 gün içerisinde karar düzeltme yolu açık olmak üzere, 5.2.2015 gününde oybirliğiyle karar verildi.
