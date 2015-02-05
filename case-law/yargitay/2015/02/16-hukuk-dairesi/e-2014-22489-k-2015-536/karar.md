@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2014/22489 E. , 2015/536 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ : TAPU İPTALİ VE TESCİL
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Dairemizin 19.06.2014 ve 13.11.2014 tarihli geri çevirme kararları ile çekişmeli taşınmaza komşu 816, 818 parsel sayılı taşınmazların kesinleşme durumlarını gösterir şekilde kadastro tutanakları ile dayanak belgelerinin onaylı örneklerinin getirtilerek dosyasına konulması istenildiği halde 816 ve 818 parsel sayılı taşınmazların dayanaklarının getirtilmediği anlaşılmaktadır. Bu nedenle 816 parsel sayılı taşınmazın kadastro tutanağının ön yüzünde yazılı bulunan tespite esas 06.12.1956 tarih 16-19 nolu, 06.11.1964 tarih 19-20 nolu, 818 parsel sayılı taşınmazın kadastro tutanağının ön yüzünde yazılı bulunan T.Evvel 1935 tarih 14-15 nolu tapu kayıtlarının tüm tedavülleri ile ve komşu 1539 parsel sayılı taşınmazın tesciline esas mahkeme kararı, fen bilirkişi raporu ile varsa Yargıtay ilamının getirtilerek dosyasına konulması, geri çevirme gereğinin yerine getirildiğinin yetkili hakim tarafından denetlenerek geri çevirme kararının tam olarak yerine getirilmemesinde ihmali ya da kusuru bulunanlar hakkında yasal sorumluluğun doğacağı hususunun göz önünde bulundurulması, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 05.02.2015 gününde oybirliğiyle karar verildi.
