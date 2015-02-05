@@ -1,0 +1,7 @@
+1. Ceza Dairesi 2014/2878 E. , 2015/454 K.
+
+"İçtihat Metni"Ağır Ceza Mahkemesi
+SUÇ : Kasten öldürmeye kalkışmak
+
+1-Oluşa ve dosya içeriğindeki delillere göre;sanığın, kimliği tesbit edilemeyen kişiler ile birlikte hareket ederek bıçakla gerçekleştirdiği eylemleri sonucunda, mağdurun sırt, göğüs, uyluk ve lomber bölgelerinden aldığı toplam 12 isabet nedeniyle, pnömotaraksa, diafragma ve mide yaralanmasına neden olacak ve yaşamsal tehlike geçirecek şekilde yaralandığı olayda; meydana gelen zarar ve tehlikenin ağırlığı birlikte dikkate alınarak, 9 yıldan 15 yıla kadar hapis cezası öngören 5237 sayılı TCK.nun 35. maddesi uyarınca yapılan uygulama sırasında, üst sınıra yakın bir ceza tayini yerine 9 yıl hapis cezasına hükmolunarak eksik ceza tayini, aleyhe temyiz bulunmadığı için bozma sebebi sayılmamıştır.
+2-Toplanan deliller karar yerinde incelenip, sanık ....'nin mağdu..'ı kasten öldürmeye teşebbüsünün sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suç vasfı tayin, takdiri indirim sebebinin niteliği takdir kılınmış, savunması inandırıcı gerekçelerle değerlendirilerek reddedilmiş, incelenen dosyaya göre bozma üzerine verilen hükümde eleştiri nedeni dışında isabetsizlik görülmemiş olduğundan, sanık müdafiinin sübuta vesaireye yönelen ve yerinde görülmeyen temyiz itirazlarının reddi ile hükmün tebliğnamedeki düşünce gibi ONANMASINA, 05/02/2015 gününde oybirliği ile karar verildi.
