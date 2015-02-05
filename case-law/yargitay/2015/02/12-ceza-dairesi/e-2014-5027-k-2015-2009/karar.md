@@ -1,0 +1,12 @@
+12. Ceza Dairesi 2014/5027 E. , 2015/2009 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : 2863 sayılı Kanuna aykırılık
+Hüküm : 2863 sayılı Kanunun 65/b, 5237 sayılı TCK'nın 62/1, 52/2, 51, 53/1 maddeleri uyarınca mahkumiyet, erteleme
+
+2863 sayılı Kanuna aykırılık suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+08/10/2013 tarih ve 6498 sayılı Kanun ile değişik 2863 sayılı Kanunun 7. maddesine göre, tek yapı ölçeğindeki kültür ve tabiat varlıkları ile korunma alanlarına ilişkin tescil kararlarının, 7201 sayılı Tebligat Kanunu uyarınca maliklere tebliğ edileceği; sit alanlarının, tabiat varlıklarının ve tek yapı ölçeğinde tescil edilen taşınmazlar da dâhil olmak üzere malikleri idarece tespit edilemeyen taşınmazlara ilişkin tescil kararlarının da Resmî Gazete’de yayımlanmakla birlikte, Bakanlığın internet sayfasında bir ay süreyle duyurulacağı;
+Belirtilen değişiklik öncesinde yapılan tescil işlemleri bakımından ise, tek yapı ölçeğindeki kültür ve tabiat varlıkları ile korunma alanlarına ilişkin olarak, taşınmaza ait tapu kaydının beyanlar hanesinde tescil şerhi bulunup bulunmadığına; sit alanları, tabiat varlıkları ve tek yapı ölçeğinde tescil edilen taşınmazlar da dâhil olmak üzere malikleri idarece tespit edilemeyen taşınmazlara ilişkin olarak, tescil kararının mahallinde mutat vasıtalarla ilan edilip edilmediğine bakılması gerektiği;
+Bu kapsamda somut olay değerlendirildiğinde; sanığın, ....II Numaralı Kültür ve Tabiat Varlıklarını Koruma Kurulu'nun 14/12/1994 tarih ve 4448 sayılı kararı ile tescilli 1. derece doğal sit alanı içerisinde yer alan taşınmazın etrafına çit yapmak, taş duvar örmek, zemine beton dökmek suretiyle alana izinsiz inşai ve fiziki müdahalede bulunduğu, aşamalardaki savunmalarında bölgenin niteliğini bildiğini söyleyen sanık yönünden atılı suçun unsurlarının oluştuğu, suç tarihi itibariyle Söke Belediyesi bünyesinde faaliyette olan Koruma Uygulama ve Denetim Bürosu bulunmadığı anlaşılmakla;
+
+Bozma ilamına uyularak yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafinin, sanığın suç oluşturan bir eylemi bulunmadığına, lehe hükümlerin uygulanmadığına ilişkin temyiz itirazlarının reddiyle, hükmün isteme uygun olarak ONANMASINA, 05/02/2015 tarihinde oybirliğiyle karar verildi.
