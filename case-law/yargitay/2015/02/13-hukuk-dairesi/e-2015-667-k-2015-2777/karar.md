@@ -1,0 +1,9 @@
+13. Hukuk Dairesi 2015/667 E. , 2015/2777 K.
+
+"İçtihat Metni"... vekili avukat ... ile ... vekili avukat ... aralarındaki dava hakkında .... Asliye Hukuk Mahkemesinden (Tüketici Mahkemesi sıfatıyla) verilen 16/04/2014 gün ve 2014/80-2014/122 sayılı hükmün davalı avukatı tarafından temyiz edilmesi üzerine dosya incelendi gereği konuşuldu.
+KARAR
+Davacı, Tüketici Sorunları Hakem Heyeti Başkanlığı'nın, 24/01/2014 tarih ve 39 sayılı kararının iptaline karar verilmesini istemiştir.
+Mahkemece, davanın reddine karar verilmiş; hüküm, davalı tarafından temyiz edilmiştir.
+4822 sayılı Tüketicinin Korunması Hakkında Kanun'un 22/5. maddesi gereğince 2014 yılı için değeri 1.272.19 TL nin altında kalan uyuşmazlıklarda Tüketici Sorunları Hakem Heyetleri'ne başvuru zorunludur. Bu uyuşmazlıklarda heyetin verecekleri kararlar tarafları bağlar. Taraflar bu kararlara karşı 15 gün içinde Tüketici Mahkemesi'ne itiraz edebilirler. Tüketici Sorunları Hakem Heyeti kararına karşı yapılan itiraz üzerine Tüketici Mahkemesi'nin vereceği karar kesindir. 2014 yılı için değeri 1.272.19 TL ve üstündeki uyuşmazlıklarda Tüketici Sorunları Hakem Heyetlerinin verecekleri kararlar Tüketici Mahkemeleri'nde delil olarak ileri sürülebilir hükmünü getirmiştir.
+Davacı eldeki davayı Tüketici Hakem Heyetinin Kararı'nın iptali istemiyle açmıştır. Uyuşmazlık konusu dava değeri 1.000,00 TL olup yukarıda açıklanan parasal sınırın altında kaldığından 4822 sayılı Tüketicinin Korunması Hakkında Kanunun 22/5. maddesi gereğince davalının temyiz hakkı bulunmamaktadır. O nedenle miktar itibariyle kesin olan karara ilişkin temyiz dilekçesinin reddine karar verilmesi gerekmiştir.
+SONUÇ:Yukarıda açıklanan nedenle temyiz dilekçesinin REDDİNE, peşin alınan 25,20 TL harcın istek halinde iadesine, 05.02.2015 gününde oybirliğiyle karar verildi.
