@@ -1,0 +1,8 @@
+16. Hukuk Dairesi 2014/8936 E. , 2015/651 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+DAVA TÜRÜ : KULLANIM KADASTROSU
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kullanım kadastrosu sırasında ... Köyü çalışma alanında bulunan 163 ada 1 ve 165 ada 8 parsel sayılı 14.832,06 ve 3.559,57 metrekare yüzölçümündeki taşınmazlar beyanlar hanesine 6831 sayılı Yasa'nın 2/B maddesi uyarınca Hazine adına orman sınırları dışına çıkarıldığı ve 163 ada 1 sayılı parselin ve üzerindeki fındık ağaçlarının ... kullanımında olduğu, 165 ada 8 sayılı parselin tarla olarak 1985 yılından beri ... ve ...’in müşterek kullanımında olduğu, taşınmaz üzerindeki betonarme 1 katlı ev ve samanlığın 1986 yılında ..., 2 katlı betonarme evin 1999 yılında ... tarafından yaptırıldığı şerhi verilerek tarla niteliği ile Hazine adına tespit edilmiştir. Davacı ..., taşınmazların tamamının kendi kullanımında olduğu iddiası ve adına zilyetlik şerhi verilmesi istemi ile dava açmıştır. Mahkemece yapılan yargılama sonunda davanın reddine, dava konusu taşınmazların beyanlar hanesi aynen korunarak tespit gibi tesciline karar verilmiş; hüküm, davacı tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı bakiye temyiz karar harcının temyiz edenden alınmasına, 05.02.2015 gnünde oybirilğiyle karar verildi.
