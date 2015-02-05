@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2014/9347 E. , 2015/2080 K.
+
+"İçtihat Metni"Mahkemesi :Sulh Ceza Mahkemesi
+Suç : Taksirle yaralama
+Hüküm : Beraat
+
+Taksirle yaralama suçundan sanıkların beraatlerine ilişkin hükümler, katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, katılan vekilinin sair temyiz itirazlarının reddine, ancak;
+Olay tarihinde, 2005 doğumlu mağdur çocuğun inşaat halindeki boş binanın zemininde biriken sulara düşerek hayati tehlike geçirecek ve iyileşme olanağı bulamayacak şekilde yaralandığı, olay yeri inceleme tutanağına göre binanın kaba inşaat halinde olduğu, giriş katı ile beraber 6 katlı olduğu, inşaatın devam etmediği, binanın etrafında tel örgü ya da duvar bulunmadığı, bodrum katın pencere camlarının daha önce kırılmış olduğu, bodrum kat içinin derinliği 58 cm olup suyla dolmuş olduğunun tespit edildiği, bina maliki sanık ve inşaatı yapan müteahhit tarafından kaba inşaat halinde yarım kalan ve atıl durumda olan binada gerekli güvenlik önlemlerinin alınmamış olduğu, 24/10/2012 tarihinde ilçede meydana gelen sel felaketi nedeniyle ... adliyesindeki dosyaların zayi olması nedeniyle tamamı suret olan soruşturma evrakları arasında soruşturma aşamasında alınan bilirkişi raporu bulunmamakta ise de düzenlenen iddianamede meydana gelen olayda sanıkların kusurlu olduklarına ilişkin rapordan söz edildiği ve yukarıda anlatılan oluş karşısında sanıkların kusurlu olduklarının kabulü ile sanıkların mahkumiyetlerine karar verilmesi yerine yazılı şekilde beraatlerine hükmedilmesi,
+Kanuna aykırı olup, katılan vekilinin temyiz itirazları bu nedenle yerinde görüldüğünden, hükmün bu sebepten dolayı 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince isteme uygun olarak BOZULMASINA, 05.02.2015 tarihinde oybirliği ile karar verildi.
