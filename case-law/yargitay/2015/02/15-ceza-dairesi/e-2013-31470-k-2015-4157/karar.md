@@ -1,0 +1,13 @@
+15. Ceza Dairesi 2013/31470 E. , 2015/4157 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Mala zarar verme
+HÜKÜM : Beraat, mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+1- Sanıklar ... ve ... hakkında mala zarar verme suçundan kurulan mahkumiyet hükümlerine yönelik temyiz itirazlarının incelemesinde;
+Hükmolunan cezaların miktar ve türüne göre karar tarihi itibariyle; 5320 sayılı Ceza Muhakemesi Kanununun Yürürlük ve Uygulama Şekli Hakkındaki Kanuna, 6217 sayılı Yargı Hizmetlerinin Hızlandırılması Amacıyla Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanunun 26. maddesiyle eklenen geçici 2. maddesi uyarınca, doğrudan verilen 3.000 TL ve altında kalan adli para cezalarının temyizinin mümkün olmaması karşısında, sanıkların temyiz isteminin 5320 sayılı Kanunun 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK'nın 317.maddesi gereğince REDDİNE,
+2- Sanıklar ... ve ... hakkında mala zarar verme suçundan kurulan beraat hükümlerine yönelik temyiz itirazlarının incelemesinde;
+Mala zarar verme suçu başkasının mülkiyetinde bulunan taşınır veya taşınmaz malın kısmen veya tamamen yıkılması, tahrip edilmesi, yok edilmesi, bozulması kullanılamaz hâle getirilmesi veya kirletilmesiyle oluşur. Bu bakımdan, söz konusu suç, seçimlik hareketli bir suçtur. Yıkma, yalnızca taşınmazlar için söz konusudur. Taşınmazın önceki kullanış biçimine uygun olarak bir daha kullanılamaz duruma getirilmesini ifade eder. Yok etme, suça konu şeyin maddî varlığını ortadan kaldırmaktır. Bozma, suça konu şeyin, amacına uygun olarak kullanılması olanağını ortadan kaldırmaktır. Kirletme, başkasının binasının duvarına yazı yazmak, resim yapmak, afiş ve ilân yapıştırmak şeklinde gerçekleştirilmektedir.
+Katılan ...'un, Konya İl İdare Kurulu il Encümenliği'nin 14.07.2009 tarih ve 181 sayılı kararına istinaden Hadim İlçesi Beyerli Köyü Çakıllı Mevkinde bulunan kaynak suyunu bahçesinde kullanmak için su borusu ve hortum tesisatı yaptırdığı, sanıkların da ilk olarak 2010 yılının mayıs ayı içinde tam olarak tespit edilemeyen bir günde ve daha sonra 27.06.2010 tarihinde olmak üzere iki defa suça konu hortum ve su borularını kepçe olarak tabir edilen iş makinesiyle tahrip ederek kullanılamaz hale getirdikleri, bu şekilde sanıkların üzerlerine atılı mala zarar verme suçunu işlediklerinin iddia edildiği olayda, sanıkların yüklenen suçu işlediklerinin sabit olmadığı gerekçesine dayanan mahkemenin kabulünde bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, o yer Cumhuriyet savcısının temyiz itirazlarının reddiyle hükmün ONANMASINA, 05.02.2015 tarihinde oy birliğiyle karar verildi.
