@@ -1,0 +1,12 @@
+20. Hukuk Dairesi 2014/4684 E. , 2015/553 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki davanın yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı ... vekili tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+Dava konusu ... ili, ... ilçesi, ... Merkez mahallesi, 3156 parsel sayılı taşınmaz, 1996 yılında kadastro müdürlüğünce hazırlanan ifraz beyannamesinde teknik hata sonucu 1088 numaralı ... parselinden ifraz edilmiş gibi gösterilerek, idari yoldan tapu kaydı oluşturulup, beyanlar hanesine "2/B madde şerhide" verilerek, Hazine adına tescil edilmiştir.
+Davacı vekili, 3156 parsel sayılı taşınmazın keşfen belirlenecek ve fiilen müvekkili tarafından kullanılan 350,00 m²’lik bölümünün müvekkili tarafından önceki zilyet...’dan 1994 yılında harici yolla satın alındığını ve eklemeli zilyetliğin 100 yıla yaklaştığını ileri sürerek 3156 sayılı parselin 350,00 m²’lik bölümünün tapu kaydının iptal edilerek müvekkili adına tapuya tescili istemiyle dava açmıştır.
+Mahkemece, çekişmeli taşınmazın 1088 sayılı parselden ifrazen oluşmadığı, sehven 2/B şerhinin konulduğu, çekişmeli taşınmazın öncesinin ... olduğu, kazandırıcı zamanaşamı suretiyle tescile konu olamayacağı gerekçesiyle davanın reddine karar verilmiş, hüküm davacı vekili tarafından temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya göre dava, tapu iptal ve tescil istemine ilişkindir.
+Çekişmeli taşınmazın bulunduğu yörede dava tarihinden önce 1943 yılında yapılıp kesinleşen ... kadastrosu, daha sonra 1990 yılında yapılıp kesinleşen aplikasyon ve 2/B madde uygulaması bulunmaktadır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye, toplanan delillere ve bilirkişi raporlarına göre dava konusu taşınmazın tarımsal amaçla kullanılmadığı, üzerinde yer yer ... bitki kök ve gövde kalıntıları bulunduğu ve zilyetlik yoluyla kazanılabilecek yerlerden olmadığı anlaşıldığına göre, yerinde görülmeyen temyiz itirazlarının reddi ile usûl ve kanuna uygun olan hükmün ONANMASINA, taraflarca 6100 sayılı HMK'nın geçici 3. maddesi atfıyla HUMK'nın 388/4. (HMK m.297/ç) ve HUMK'nın 440/I maddeleri gereğince Yargıtay Daire ilâmının tebliğinden itibaren ilâma karşı 15 gün içinde karar düzeltme isteğinde bulunulabileceğine, aşağıda yazılı onama harcının temyiz eden yükletilmesine 06/02/2015 gününde oy birliği ile karar verildi.
