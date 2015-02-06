@@ -1,0 +1,11 @@
+11. Hukuk Dairesi 2015/579 E. , 2015/1372 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen davada . Asliye Hukuk Mahkemesi’nce verilen 07/01/2014 tarih ve 2010/662-2014/4 sayılı kararın Yargıtayca incelenmesi davalı vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, müvekkilinin davalı bankanın ... şubesinde 50.000 TL'lik hesabının olduğunu, banka işlemlerinde müvekkilinin yardım aldığı bankanın güvenlik görevlisi Atakan adlı kişinin müvekkilinin rızası dışında adına olan kredi kartından 9500 TL kullandığını, internet ve telefon bankacılığı hesabından para transferleri yapıldığını, hiç bir şekilde bankanın müvekkiline bildirimde bulunmadığını ileri sürerek, 10.000 TL alacağın dava tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan tahsiline karar verilmesini talep ve dava etmiş, yargılama sırasında verdiği ıslah dilekçesi ile toplam talebini 25.333 TL'ye yükseltmiştir.
+Davalı vekili, davanın reddini savunmuştur.
+Mahkemece, iddia, savunma ve benimsenen bilirkişi raporu kapsamından, davalı bankanın davacının uğradığı zararı hem bankacılık hem de çalışanının fiilinden doğan sorumluluğu kapsamında tazminle yükümlü olduğu, bilirkişi heyet raporu ile de hesap edilen miktar kadarıyla sorumlu olduğu gerekçesiyle, davanın kabulü ile 25.333,07 TL maddi tazminatın dava tarihi olan 13/10/2010 tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan alınarak davacıya verilmesine, fazlaya ilişkin hakların saklı tutulmasına ilişkin talebin reddine karar verilmiştir.
+Kararı, davalı vekili temyiz etmiştir.
+Dava dosyası içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre, davalı vekilinin tüm temyiz itirazları yerinde değildir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davalı vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı bakiye 1.272,65 TL temyiz ilam harcının temyiz edenden alınmasına, 06/02/2015 tarihinde oybirliğiyle karar verildi.
