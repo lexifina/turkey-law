@@ -1,0 +1,19 @@
+18. Hukuk Dairesi 2014/12759 E. , 2015/1618 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Dava dilekçesinde, eğitim ve öğretim giderlerinden kaynaklanan 36.362,10 TL alacağın sarf tarihlerinden itibaren işleyecek yasal faiz ve masraflarla birlikte davalı taraftan tahsili istenilmiştir. Mahkemece davanın kısmen kabulüne karar verilmiş, hüküm davacı vekili tarafından temyiz edilmiştir.
+
+Y A R G I T A Y K A R A R I
+
+Temyiz isteminin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+Davacı vekili dava dilekçesinde; davalılardan ...'nun .... Lisesi öğrencisi iken 17.06.2003 tarihinde başarısızlık nedeniyle okulla ilişiğinin kesildiğini, davalıya eğitimi boyunca yapılan 44.862,11 TL masrafın 8.500,00 TL'sinin ödendiğini, kalan kısmının ödenmediğini belirterek, 36.362,10 TL'nin sarf tarihinden itibaren işleyecek faiziyle beraber davalılardan müştereken ve müteselsilen tahsilini istemiş; alınan bilirkişi raporunda davalıların borcu 12.07.2012 günlü Resmi Gazete'de yayımlanarak yürürlüğe girmiş bulunan 6353 sayılı Bazı Kanun ve Kanun Hükmünde Kararnamelerde Değişiklik Yapılmasına Dair Kanun'un Geçici 1. maddesinin 2. fıkrası" uyarınca belirlenmiş ve mahkemece bu rapor doğrultusunda davanın kısmen kabulüne karar verilmiştir.
+Dosyadaki yazılara, kararın dayandığı kanıtlarla yasal gerektirici nedenlere ve özellikle kanıtların takdirinde bir isabetsizlik görülmemesine göre sair temyiz itirazları yerinde değildir.
+Ancak;
+1-Dosya içerisinde bulunan yüklenme senedinde yükümlü ...'na yapılan masrafların sarf tarihlerinden itibaren işleyecek faiziyle birlikte davacı idareye ödeneceği taahhüt edilmiş, davacı tarafça da yükümlüye yapılan masrafların sarf tarihinden itibaren faiziyle birlikte tahsili istenilmiştir. Sarf tarihinden maksat, ilgili kurum tarafından yükümlüye yapılan her bir kalem masrafın yapıldığı tarihtir. Şayet, sarf tarihlerinin tespiti mümkün değilse faizin başlangıç tarihi olarak Yargıtay uygulamalarına göre eğitim ve öğretim dönemi sonu ya da masrafın yapıldığı yılı takip eden yıl başı olarak kabul edilmelidir.
+Somut olayda askeri lise dönemi maliyet çizelgesinde yükümlüye yapılan masraflar eğitim ve öğretim sonu itibariyle belirlendiğine göre, askeri lise dönemi masraflarının faizinin eğitim ve öğretim döneminin sonu olan 01.09.2000 tarihinden itibaren başlatılarak hesaplanması gerekirken mahkemece, daha sonraki tarihleri faiz başlangıcına esas alan bilirkişi raporuna göre hüküm kurulmuş olması,
+
+2-Davalı tarafça yapılan toplam 8.500,00 TL ödemenin 818 sayılı Borçlar Kanunu’nun 84. maddesi (6098 sayılı Türk Borçlar Kanunu'nun 100. maddesi) hükmü uyarınca öncelikle asıl borcun ödeme tarihlerine kadar işlemiş faizinden, kalan miktarın ise asıl alacaktan düşülmesi suretiyle davalıların kalan borçlarının tespiti gerekirken yapılan ödemelerin önce asıl alacaktan düşülmesi suretiyle hesaplama yapan bilirkişi raporu doğrultusunda hüküm kurulması,
+3-Davalıların borcu yargılama sırasında yürürlüğe giren Yasa hükümlerine göre yeniden belirlendiğine göre; taraflar yararına hükmedilecek vekalet ücreti ile yargılama giderlerinin dava tarihindeki haklılık miktarlarına göre belirlenmesi gerekir. Bu sebeple; mahkemece, yargılama sırasında yürürlüğe giren 6353 sayılı Bazı Kanun ve Kanun Hükmünde Kararnamelerde Değişiklik Yapılmasına Dair Kanun yürürlüğe girmemiş olsaydı davaya konu asıl alacağın red ve kabul edilecek miktarları bilirkişiye hesap ettirilip bu miktarlar üzerinden davada kendisini vekille temsil ettiren taraflar yararına vekalet ücretine ve yargılama giderlerine hükmedilmesi gerektiğinin düşünülmemesi,
+Doğru görülmemiştir.
+Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA, 09.02.2015 gününde oybirliğiyle karar verildi.
