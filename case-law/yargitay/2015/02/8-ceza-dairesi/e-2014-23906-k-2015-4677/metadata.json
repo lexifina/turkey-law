@@ -1,0 +1,15 @@
+{
+  "court": "Yargıtay",
+  "chamber": "8. Ceza Dairesi",
+  "chamber_as_listed": "8. Ceza Dairesi",
+  "esas_no": "2014/23906",
+  "karar_no": "2015/4677",
+  "decision_date": "2015-02-09",
+  "source_system": "Yargıtay Karar Arama",
+  "source_url": "https://karararama.yargitay.gov.tr/getDokuman?id=161287300",
+  "source_id": "161287300",
+  "source_sha256": "f3054a0676adb6e082b20df6149e7a290140752d3fd3bffb72deb92258794423",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row yargitay:161287300)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published by the Yargıtay (names replaced by \"...\")"
+}
