@@ -1,0 +1,13 @@
+15. Ceza Dairesi 2013/32392 E. , 2015/10673 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Mala zarar verme, hakaret
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+1-Sanıklar ... ve ... hakkında hakaret suçundan verilen mahkumiyet hükmüne yönelik temyiz itirazlarının incelenmesinde ;
+Hükmolunan cezanın miktar ve türüne göre karar tarihi itibariyle; 5320 sayılı Ceza Muhakemesi Kanunun Yürürlük ve Uygulama Şekli Hakkındaki Kanuna, 6217 sayılı Yargı Hizmetlerinin Hızlandırılması Amacıyla Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanunun 26. maddesiyle eklenen geçici 2. maddesi uyarınca, doğrudan verilen 3.000 TL ve altında kalan adli para cezalarının temyizinin mümkün olmaması karşısında, sanıkların temyiz isteminin 5320 sayılı Kanun'un 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK'nın 317. maddesi gereğince REDDİNE,
+2-Sanık ... hakkında mala zarar verme suçundan verilen mahkumiyet hükmüne yönelik temyiz itirazlarının incelenmesinde ;
+Mala zarar verme suçu, başkasının mülkiyetinde bulunan taşınır veya taşınmaz malın kısmen veya tamamen yıkılması, tahrip edilmesi, yok edilmesi, bozulması kullanılamaz hâle getirilmesi veya kirletilmesiyle oluşur. Bu bakımdan, söz konusu suç, seçimlik hareketli bir suçtur. Yıkma,yalnızca taşınmazlar için söz konusudur. Taşınmazın önceki kullanılış biçimine uygun olarak bir daha kullanılamaz duruma getirilmesini ifade eder. Yok etme, suça konu şeyin maddî varlığını ortadan kaldırmaktır. Bozma,suça konu şeyin, amacına uygun olarak kullanılması olanağını ortadan kaldırmaktır. Kirletme, başkasının binasının duvarına yazı yazmak, resim yapmak, afiş ve ilân yapıştırmak şeklinde gerçekleştirilmektedir.
+Sanık ...'ın, aralarında husumet bulunan katılanlara ait mısır ekili tarladan traktörle kasıtlı olarak geçerek zarar verdiği iddia edilen somut olayda ; 21.05.2010 tarihli olay yeri görgü ve tespit tutanağında bahse konu tarlada traktör ile geçilmesi haricinde başkaca bir zarar ve ziyanın olmadığı, zarar ve ziyan tespitinin ilgili birimlerce yapılmasının uygun olacağının belirtilmesi ve sanığın mala zarar verme suçunu tarladan traktörle geçmek suretiyle işlediğinin kabulü karşısında, zararın ve mala zarar verme suçunun ne şekilde oluştuğu denetime imkan verecek şekilde karar yerinde tartışılmadan yazılı şekilde hüküm kurulması,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, 09.02.2015 tarihinde oybirliğiyle karar verildi.
