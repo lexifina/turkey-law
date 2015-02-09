@@ -1,0 +1,8 @@
+1. Ceza Dairesi 2014/4660 E. , 2015/472 K.
+
+"İçtihat Metni" Ağır Ceza Mahkemesi
+SUÇ : Kasten öldürme, bu suça iştirak etmek, öldürmeye azmettirme, yağma, yağmaya azmettirme
+
+Toplanan deliller karar yerinde incelenip, sanık ..'ın kasten öldürme suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suç niteliği tayin, takdire ve tahrike ilişen cezayı azaltıcı sebeplerinin nitelik ve derecesi takdir kılınmış, savunması inandırıcı gerekçeler ile değerlendirilmiş, sanık. hakkında nitelikli yağma, sanıklar Kurban .. ve .. hakkında kasten öldürme, nitelikli yağma, sanık .. hakkında kasten öldürmeye azmettirme, nitelikli yağmaya azmettirme suçlarından elde edilen delillerin hükümlülüklerine yeter nitelik ve derecede bulunmadığı gerekçeleri gösterilerek mahkemece kabul ve takdir kılınmış, incelenen dosyaya göre bozmaya uyularak verilen hükümlerde isabetsizlik görülmemiş olduğundan, sanık .. ve müdafıinin duruşmalı incelemede ve temyiz dilekçesinde eksik incelemeye, sübuta, suç niteliğine, vesaireye, katılan vekilinin sübuta, sanıkların cezalandırılması gerektiğine, haksız tahrikin bulunmadığına,
+vesaireye yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle kısmen re’sen de temyize tabi bulunan hükümlerin tebliğnamedeki düşünce gibi (ONANMASINA), verilen ceza miktarı ve tutuklulukta geçirdiği süre dikkate alındığında sanık.'ın tahliye talebinin reddine, 09/02/2015 gününde oybirliği ile karar verildi.
+05/02/2015 gününde verilen işbu karar Yargıtay Cumhuriyet Savcıs...'nın huzurunda ve duruşmada savunmasını yapmış bulunan sanık... müdafii Avukat .. ..'ın yokluğunda 12/02/2015 gününde usulen ve açık olarak anlatıldı.
