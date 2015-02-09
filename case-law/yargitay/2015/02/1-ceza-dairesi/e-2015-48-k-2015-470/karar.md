@@ -1,0 +1,5 @@
+1. Ceza Dairesi 2015/48 E. , 2015/470 K.
+
+"İçtihat Metni"Ağır Ceza Mahkemesi
+
+Toplanan deliller karar yerinde incelenip, sanık M.. H..’ün kasten öldürmeye teşebbüs suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suç niteliği tayin, cezayı azaltıcı tahrik ve takdiri indirim sebebinin nitelik ve derecesi takdir kılınmış, savunmaları inandırıcı gerekçelerle değerlendirilip kısmen reddedilmiş, incelenen dosyaya göre bozma üzerine verilen hükümde düzeltme nedeni dışında isabetsizlik görülmediğinden, sanık müdafiinin suç vasfına vesaireye yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle, sanığın ceza miktarı yönünden kazanılmış hakkı nedeniyle uygulama yapıldığı sırada uygulama maddesinin gösterilmemesi yasaya aykırı ise de, bu husus yeniden yargılamayı gerektirmediğinden, hüküm fıkrasında kazanılmış hak nedeniyle uygulamanın yapıldığı bölümdeki “anlaşılmakla” ibaresinden sonra gelmek üzere “CMUK nun 326/son maddesi uyarınca” ibaresinin eklenmesine karar verilmek suretiyle DÜZELTİLEN, hükmün tebliğnamedeki düşünce gibi ONANMASINA, 09/02/2015 gününde oybirliği ile karar verildi.
