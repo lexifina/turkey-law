@@ -1,0 +1,8 @@
+1. Ceza Dairesi 2014/6466 E. , 2015/499 K.
+
+"İçtihat Metni"Ağır Ceza Mahkemesi
+SUÇ : Taksirle ölüme neden olma
+
+Toplanan deliller karar yerinde incelenip, sanık .. hakkında maktül ..'a yönelik "taksirle ölüme neden olma" suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suç niteliği tayin, takdire ilişkin cezayı azaltıcı sebebin niteliği takdir kılınmış, savunması inandırıcı gerekçelerle değerlendirilmiş, incelenen dosyaya göre verilen hükümde düzeltme nedeni dışında bir isabetsizlik görülmemiş olduğundan sanık müdafiinin sübuta, sanığın maktülün ölümünde kusurunun bulunmadığına, katılan vekilinin suç niteliğine yönelen ve yerinde görülmeyen sair temyiz itirazlarının reddiyle,
+Türkiye Cumhuriyeti Anayasası'nın 90. maddesinin son fıkrası ve Avrupa İnsan Hakları Sözleşmesinin 6/3-c maddesi gereğince, 5271 sayılı CMK'nun 150, 234 ve 239. maddeleri ile 5320 sayılı Kanunun 13. maddesine dayanılarak hazırlanan Ceza Muhakemesi Kanunu gereğince Müdafii ve Vekillerin Görevlendirilmeleri ile Yapılacak Ödemelerin Usul ve Esaslarına İlişkin Yönetmeliğin 8. maddesi gereğince sanık için baro tarafından görevlendirilen zorunlu müdafii ücretinin sanıktan alınmasına hükmedilemeyeceği gözetilmeksizin, yazılı biçimde zorunlu müdafii ücretinin sanıktan tahsiline karar verilmesi, kanuna aykırı ise de bu husus yeniden yargılama yapılmasını gerektirmediğinden CMUK’nun 322. maddesindeki yetkiye dayanılarak;
+Yargılama giderlerinin yer aldığı hüküm fıkrasından zorunlu müdafii ücretinin çıkartılarak, “995 TL” olan yargılama giderleri toplamının “337 TL” olarak değiştirilmesine karar verilmek suretiyle DÜZELTİLEN, hükmün kısmen tebliğnamedeki düşünce gibi (ONANMASINA), 09/02/2015 gününde oybirliği ile karar verildi.
