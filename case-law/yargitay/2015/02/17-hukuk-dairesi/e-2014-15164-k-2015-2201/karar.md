@@ -1,0 +1,5 @@
+17. Hukuk Dairesi 2014/15164 E. , 2015/2201 K.
+
+"İçtihat Metni"Davacı ... ile davalılar ..., ..., ..., ..., ..., ... aralarındaki dava hakkında ... Asliye Ticaret Mahkemesinden verilen 18.10.2012 gün ve 2011/233 Esas ve 2012/257 Karar sayılı hüküm Dairemizin 4.3.2014 gün, 2013/2503 Esas ve 2014/2967 sayılı Kararı ile dava konusu ... Ada ... parsel ... nolu bağımsız bölüm yönünden onanmasına, ... ada ... parsel ... nolu bağımsız bölüm yönünden bozulmasına karar verilmişti. Süresi içinde davacı vekili tarafından kararın düzeltilmesi istenilmiş olmakla, dosya incelendi, gereği düşünüldü:
+
+Davacı ... ile davalı borçlular ..., ... arasında imzalanan 2.9.2005, 18.4.2006, 2.9.2005, 22.11.2007 tarihli kredi sözleşmelerinin örnekleri ile anılan kredi borçlarının ödenip ödenmediği, ödenmiş ise son ödeme tarihleri, ödenmemiş ise bakiye borç miktarının davacı bankadan sorularak ilgili belgelerin istenmesi dosyaya eklendikten sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine GERİ ÇEVRİLMESİNE 9.2.2015 tarihinde oybirliğiyle karar verildi.
