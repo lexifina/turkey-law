@@ -1,0 +1,16 @@
+18. Hukuk Dairesi 2014/21560 E. , 2015/1721 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Dava dilekçesinde, .... İli ... İlçesi .... Köyü eski 156 yeni 493 parsel sayılı taşınmazın kamulaştırmasız el atma nedenine dayalı olarak bedelinin ve toprak bedelinin faiz ve masraflarla birlikte davalı taraftan tahsili istenilmiştir. Mahkemece davanın kabulüne karar verilmiş, hüküm davalı vekili tarafından temyiz edilmiştir.
+
+Y A R G I T A Y K A R A R I
+
+Temyiz isteminin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+Davacılar vekili dava dilekçesinde, dava konusu ... köyü 156 numaralı parselin tapu kaydında ... payı yönünden açılan tapu iptali ve tescili davasından önce 05/06/1991 tarihinde tedbir konulduğu daha sonra tebdire rağmen davalı idare tarafından kamulaştırılarak tapu kayıt maliki görünen ... tebligat yapılıp paranın ödendiğini, kendilerine kamulaştırma tebligatı yapılmadan taşınmaza fiilen el atılıp, toprak alındığını belirterek fazlaya ilişkin haklarını saklı tutarak kamulaştırmasız el atma nedeniyle 24.000 TL tazminat ile 1000 TL taşınmazdan alınan toprak bedelinin dava tarihinden itibaren faizi ile birlikte davalıdan tahsilini istemiş, mahkemece davanın kabulüne karar verilmiştir.
+1-Dosya içindeki bilgi ve belgelerin incelenmesinden; dava konusu taşınmazda... 220/1440 pay sahibi iken, davacılar tarafından 11/06/1991 tarihinde açılan tapu iptali ve tescil sonunda adı geçenin 220/1440 olan payı iptal edilerek taşınmazın 55/576 payının ..., 11/768 er payının ise davacılar adlarına tesciline karar verildiği ve bu kararın 07.03.1997 tarihinde kesinleşerek 25.03.1997 tarihinde tapuda infaz edildiği, dava konusu taşınmaz hakkında kamulaştırma kararı alınarak kamulaştırma bedelinin tapudaki şerhe rağmen de olsa o tarihte tapuda kayıtlı maliklere ödendiği, 10/09/1996 tarihinde ... ve diğer hissedarlar tarafından açılan bedel arttırım davasının kabulüne ilişkin kararın da 04.06.1999 tarihinde Yargıtayca onandığı, arttırılan kamulaştırma bedelinin ...'a ödenmiş olmakla tapu kaydına idare tarafından 14.09.1995 tarihinde Kamulaştırma Kanunu'nun 7. maddesine ve 22/08/1996 tarihinde de aynı Kanunun
+
+31/b bendine göre kamulaştırma şerhi konulmuş olduğu anlaşıldığından, kamulaştırmasız el atmadan söz edilemez. Davacıların önceki tapu kayıt malikleri aleyhine rücu davası açma hakkı bulunmaktadır. Bu durumda davanın reddine karar verilmesi gerekirken kabulü,
+2-10.12.2003 tarih ve 5018 sayılı Yasaya 5436 sayılı Yasa ile eklenen (1) sayılı cetvelin 41.sırasında ... genel bütçe kapsamındaki kamu idareleri arasında gösterilmiş olup, bu yasal düzenleme 5436 sayılı Yasanın 18.maddesinin (f) bendi uyarınca 01.01.2006 tarihinde yürürlüğe girmiş bulunmaktadır. Buna göre, genel bütçe kapsamında kalan ...nün 492 sayılı Harçlar Yasasının 13/J maddesi hükmüne göre (1) sayılı tarifedeki yargı harçlarından müstesna tutulduğu gözetilmeden karar harcının alınması,
+Doğru görülmemiştir.
+Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA, 09.02.2015 gününde oybirliğiyle karar verildi.
