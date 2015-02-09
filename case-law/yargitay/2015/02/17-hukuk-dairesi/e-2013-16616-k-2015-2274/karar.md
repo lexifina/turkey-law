@@ -1,0 +1,15 @@
+17. Hukuk Dairesi 2013/16616 E. , 2015/2274 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın kısmen kabulüne dair verilen hükmün süresi içinde davalı ... vekili tarafından temyiz edilmesi üzerine dosya incelendi gereği düşünüldü:
+
+Davacı vekili, davalıların işleteni ve sürücüsü olduğu aracın davacının kullandığı motosiklete çarparak ağır derecede yaralanmasına sebebiyet verdiğini ileri sürerek, 75.000,00 TL manevi tazminatın kaza tarihinden itibaren işleyecek faiziyle davalılardan tahsiline karar verilmesini talep etmiştir.
+Davalılar, davanın reddini savunmuştur.
+Mahkemece toplanan delillere göre, davanın 30.000,00 TL manevi tazminat yönünden kısmen kabulüne karar verilmiş, hüküm davalı ... vekili tarafından temyiz edilmiştir.
+Dava, trafik kazasından kaynaklanan manevi tazminat istemine ilişkindir.
+1-) Dava dosyası içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre, davalı vekilinin aşağıdaki bendin kapsamı dışında kalan sair temyiz itirazlarının reddi gerekmiştir.
+2-) Davalı vekilinin diğer temyiz itirazlarının incelenmesinde;
+BK.'nın 47. maddesi hükmüne göre (6098 sayılı BK. md. 56), hakimin özel halleri göz önünde tutarak manevi zarar adı ile hak sahibine verilmesine karar vereceği bir para tutarı adalete uygun olmalıdır. Manevi tazminat, zarara uğrayanda, manevi huzuru gerçekleştirecek ve tazminata benzer bir fonksiyonu da olan özgün bir nitelik taşır. Manevi tazminat bir ceza olmadığı gibi, mamelek hukukuna ilişkin zararın karşılanmasını da amaç edinmemiştir. Zarar görenin zenginleşmemesi, zarar sorumlusunun da fakirleşmemesi gerekmektedir. Takdir edilecek miktar, mevcut halde elde edilmek istenen tatmin duygusunun etkisine ulaşmak için gerekli olan kadar olmalıdır. 22.6.1976 günlü ve 7/7 sayılı İçtihadı Birleştirme Kararı’nın gerekçesinde de takdir edilecek manevi tazminatın tutarını etkileyecek özel hal ve şartlar da açıkça gösterilmiştir. Bunlar her olaya göre değişebileceğinden, hakim bu konuda takdir hakkını kullanırken ona etkili olan nedenleri de karar yerinde objektif ölçülere göre isabetli bir biçimde göstermelidir.
+O halde, meydana gelen trafik kazası sebebiyle duyulan acı ve elemin kısmen de olsa giderilmesi amacıyla tarafların sosyal ve ekonomik durumları ile birlikte olayın meydana geliş şekli, davalıların sorumluluğun niteliği, kusur oranları da gözönünde tutularak, olay tarihindeki paranın alım gücüne uygun düşen miktarda, hak ve nesafet kuralları çerçevesinde biraz daha düşük manevi tazminata hükmedilmesi gerekirken, zenginleşme sonucunu doğuracak şekilde yüksek miktarda manevi tazminata hükmedilmesi doğru görülmemiştir.
+SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle, davalı vekilinin yerinde görülmeyen sair temyiz itirazlarının REDDİNE, (2) nolu bentte açıklanan nedenlerle, diğer temyiz itirazlarının kabulü ile hükmün BOZULMASINA, peşin alınan harcın istek halinde temyiz eden davalı ...'e geri verilmesine 09.02.2015 gününde oybirliğiyle karar verildi.
