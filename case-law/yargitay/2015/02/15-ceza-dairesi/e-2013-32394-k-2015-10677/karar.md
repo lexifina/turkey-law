@@ -1,0 +1,10 @@
+15. Ceza Dairesi 2013/32394 E. , 2015/10677 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Mala zarar verme
+HÜKÜM : Beraat
+
+Dosya incelenerek gereği düşünüldü;
+Mala zarar verme suçu, başkasının mülkiyetinde bulunan taşınır veya taşınmaz malın kısmen veya tamamen yıkılması, tahrip edilmesi, yok edilmesi, bozulması kullanılamaz hâle getirilmesi veya kirletilmesiyle oluşur. Bu bakımdan, söz konusu suç, seçimlik hareketli bir suçtur. Yıkma,yalnızca taşınmazlar için söz konusudur. Taşınmazın önceki kullanılış biçimine uygun olarak bir daha kullanılamaz duruma getirilmesini ifade eder. Yok etme, suça konu şeyin maddî varlığını ortadan kaldırmaktır. Bozma,suça konu şeyin, amacına uygun olarak kullanılması olanağını ortadan kaldırmaktır. Kirletme, başkasının binasının duvarına yazı yazmak, resim yapmak, afiş ve ilân yapıştırmak şeklinde gerçekleştirilmektedir.
+Temyiz kapsamında olmayan diğer sanık ... ile katılanlar arasında önceye dayalı husumet bulunduğu, olay günü sanık ... ile arkadaşları olan diğer sanıklar ... ve ...in katılanlara ait lokantada çorba içmek istedikleri sırada tartışma yaşandığı, katılanların jandarmaya haber vermesi üzerine sanıkların olay yerinden gittikleri, jandarma mensuplarınca lokanta içerisinde ifadeler alınırken sanıkların birlikte taş atarak lokantanın camını kırdıkları ve kaçtıkları iddia olunan somut olayda; temyiz kapsamında olmayan diğer sanık ... hakkında mala zarar verme suçundan mahkumiyet kararı verildiği, diğer sanıkların savunması, katılanlar ve tanık anlatımları ile kolluk tutanağına göre, sanıklar ... ve ...'in mala zarar verme suçunu işlediklerine dair savunmalarının aksine her türlü şüpheden uzak, kesin ve inandırıcı deliller elde edilemediğinden verilen beraat kararında bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, o yer Cumhuriyet savcısının yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA, 09.02.2015 tarihinde oybirliğiyle karar verildi.
