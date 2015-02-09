@@ -1,0 +1,4 @@
+17. Hukuk Dairesi 2013/15650 E. , 2015/2245 K.
+
+"İçtihat Metni"Davacı ... ile davalılar ..., ... ve ... arasındaki dava hakkında ... Asliye Hukuk Mahkemesinden verilen 18.10.2011 gün ve 2010/283 Esas ve 2011/258 Karar sayılı hükmün Dairenin 18.03.2013 gün ve 2012/4483 Esas ve 2013/3642 Karar sayılı ilamı ile bozulmasına karar verilmiş olup, süresi içinde davacı vekili tarafından kararın düzeltilmesi istenilmekle, dosya incelendi, gereği düşünüldü:
+Dosya içeriğine, Yargıtay ilamında belirtilen gerektirici sebeplere göre 6100 sayılı HMK.nun geçici 3. maddesinin 2. fıkrası delaletiyle 1086 sayılı HUMK.nun 440. maddesinde sayılan hallerden hiç birisine uymayan karar düzeltme isteğinin REDDİNE, aynı Yasanın 442. maddesi uyarınca 251,00 TL para cezasının davacıdan alınarak Hazineye gelir kaydettirilmesine ve aşağıda dökümü yazılı 7,75 TL kalan red harcının karar düzeltme isteyen davacıdan alınmasına 09.02.2015 tarihinde oybirliğiyle karar verildi.
