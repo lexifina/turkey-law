@@ -1,0 +1,12 @@
+18. Hukuk Dairesi 2014/13917 E. , 2015/1662 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Dava dilekçesinde, ... İli ... İlçesi ... Mahallesi 1317 parsel sayılı taşınmazın kamulaştırmasız el atma nedenine dayalı olarak bedelinin faiz ve masraflarla birlikte davalı taraftan tahsili istenilmiştir. Mahkemece davanın reddine karar verilmiş, hüküm davacı vekili tarafından temyiz edilmiştir.
+
+Y A R G I T A Y K A R A R I
+
+Temyiz isteminin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+Davacı vekili dava dilekçesinde; davacının maliki olduğu ... İli ...İlçesi ... Köyü 1317 parsel sayılı taşınmaza davalı idare tarafından kamulaştırmadan yol yapılmak suretiyle el atıldığını belirterek, dava konusu taşınmazın dava tarihindeki değerinin yasal faizi ile birlikte davalı idareden tahsili ile bu tazminat için fazlaya ilişkin hakları saklı tutularak 5.000,00.TL ve ecrimisil bedeli olarak da şimdilik 1.000,00.TL ödenmesini talep etmiş, mahkemece davanın reddine karar verilmiştir.
+Dosya içerisindeki bilgi ve belgelerin incelenmesinden; dava konusu taşınmazın 4628 m²'sinin yol inşaat ve emniyet sahası tesis etmek amacıyla 04.04.1973 tarihinde kamulaştırıldığı, kamulaştırma bedelinin davacı adına bankaya bloke edildiği, kamulaştırma evrakının malike tebliği için notere verildiği ve tebligatın 18.01.1974 tarihinde bekçi ... yapıldığı, kamulaştırma tarihinde taşınmazın maliki olan davacı yerine bekçiye yapılan bu tebligatın usule uygun sayılamayacağı gibi, kamulaştırma bedelinin davacıya ödendiğine dair herhangi bir bilgi ve belge de bulunmadığı anlaşılmakta olup, davacının kamulaştırmayı daha önceki bir tarihte öğrendiği hususunun ispatlanamadığı da gözönünde bulundurulduğunda mahkemece, davanın Kamulaştırma Yasasının 14. maddesine göre 30 günlük hak düşürücü süre içinde açıldığının kabulü ile davaya kamulaştırma bedelinin artırılması davası olarak bakılıp 2942 sayılı Yasa çerçevesinde tarafların tüm delilleri toplanarak oluşacak sonuç doğrultusunda bir karar verilmesi gerekirken yazılı gerekçe ile davanın reddi doğru görülmemiştir.
+Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA, temyiz peşin harcının istek halinde temyiz edene iadesine, 09.02.2015 gününde oybirliğiyle karar verildi.
