@@ -1,0 +1,7 @@
+1. Ceza Dairesi 2014/5906 E. , 2015/501 K.
+
+"İçtihat Metni" Ağır Ceza Mahkemesi
+SUÇ : Kasten yaralama sonucu ölüme neden olma
+
+Toplanan deliller karar yerinde incelenip, sanık .a'nın maktül .'e yönelik "kasten yaralama sonucu ölüme neden olma" suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suç vasfı tayin, kusurluluğu etkileyen sebeplerden haksız tahrikin nitelik ve derecesi ile takdiri indirim sebebi takdir kılınmış, savunması inandırıcı gerekçelerle değerlendirilmiş, incelenen dosyaya göre bozma üzerine verilen hükümde düzeltme nedeni dışında bir isabetsizlik görülmemiş olduğundan, sanık müdafiinin eksik incelemeye, sübuta, katılan vekilinin suç vasfına yönelen ve yerinde görülmeyen sair temyiz itirazlarının reddiyle,
+Sanık hakkında 5237 sayılı TCK'nın 29. maddesi ile tayin olunan 7 yıl 6 ay hapis cezası üzerinden aynı kanunun 62. maddesi ile yapılan 1/6 oranında indirim ile sonuç cezanın 6 yıl 3 ay hapis yerine yazılı şekilde hatalı hesaplama yapılması suretiyle 5 yıl 15 ay hapis olarak belirlenmesi kanuna aykırı ise de bu husus yeniden yargılama yapılmasını gerektirmediğinden, CMUK'nun 322. maddesinin tanıdığı yetkiye dayanılarak hüküm fıkrasının mahsus bölümünde yer alan "5 yıl 15 ay" ibaresinin "6 yıl 3 ay" ibaresi ile değiştirilmesine karar verilmesi suretiyle DÜZELTİLEN hükmün kısmen tebliğnamedeki düşünce gibi (ONANMASINA), 09/02/2015 gününde oybirliği ile karar verildi.
