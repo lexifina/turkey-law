@@ -1,0 +1,8 @@
+10. Ceza Dairesi 2014/3690 E. , 2015/1911 K.
+
+"İçtihat Metni"Mahkeme : Ağır Ceza Mahkemesi
+Suç : Uyuşturucu madde ticareti yapma
+Hükümler : Mahkûmiyet
+
+İncelenen dosya içeriğine göre; hakkındaki mahkûmiyet kararı Dairemizin 12.05.2014 tarih, 2013/14224 esas ve 2014/3700 karar sayılı ilamıyla onanarak kesinleşen diğer sanık ...'te ele geçirilen suç konusu uyuşturucu maddenin bulunduğu poşetler üzerinden elde edilen parmak izlerinin AFİS veri tabanına kaydedilmesinden sonra yapılan inceleme sonucu,....Emniyet Müdürlüğü Olay Yeri İnceleme ve Kimlik Tespit Şube Müdürlüğünce düzenlenen 23.09.2011 tarihli ekspertiz raporunda, söz konusu parmak izlerinden 1 adet parmak izinin 29.11.2005 tarihinde kimlik tetkiki amacıyla parmak izleri alınan ve EGM'nin .... genel sayım numarasında kaydı olan, kendi beyanına göre ... oğlu 01.01.1988 doğumlu ...'ın sağ el işaret parmak izi ile aynı olduğunun belirtilmesi nedeniyle hakkında dava açılan sanığın, üzerine atılı suçu kabul etmediği ve bu rapora dayanılarak mahkûmiyet hükmü kurulduğu anlaşıldığından; sanığın parmak izi örnekleri alınıp, uyuşturucu maddenin bulunduğu poşetler üzerinden elde edilen izler ile karşılaştırması yapılarak, naylon poşetler üzerinden elde edilen parmak izlerinin sanığa ait olup olmadığı konusunda Adli Tıp Kurumu Fizik İhtisas Dairesi'nden rapor alınması ve sonucuna göre sanığın hukuki durumunun belirlenmesi gerekirken, AFİS veri tabanında kayıtlı parmak izi örnekleriyle yapılan kıyaslama sonucu kolluk görevlilerince düzenlenen rapora dayanılarak, eksik araştırma ile hüküm kurulması,
+Yasaya aykırı, sanığın temyiz itirazları bu nedenle yerinde olduğundan, diğer yönleri incelenmeksizin hükmün BOZULMASINA, 09.02.2015 tarihinde oybirliğiyle karar verildi.
