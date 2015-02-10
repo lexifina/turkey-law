@@ -1,0 +1,15 @@
+{
+  "court": "Yargıtay",
+  "chamber": "11. Ceza Dairesi",
+  "chamber_as_listed": "11. Ceza Dairesi",
+  "esas_no": "2013/11354",
+  "karar_no": "2015/3763",
+  "decision_date": "2015-02-10",
+  "source_system": "Yargıtay Karar Arama",
+  "source_url": "https://karararama.yargitay.gov.tr/getDokuman?id=459047400",
+  "source_id": "459047400",
+  "source_sha256": "4a3970efd0001ec184c3637d7c561d104db04a5392371a79af6c3f89eee6d640",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row yargitay:459047400)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published by the Yargıtay (names replaced by \"...\")"
+}
