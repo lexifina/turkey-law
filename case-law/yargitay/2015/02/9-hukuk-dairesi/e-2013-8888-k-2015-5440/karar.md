@@ -1,0 +1,23 @@
+9. Hukuk Dairesi 2013/8888 E. , 2015/5440 K.
+
+"İçtihat Metni"MAHKEMESİ : İŞ MAHKEMESİ
+DAVA :Davacı, kıdem tazminatı ihbar tazminatı, fazla mesai, yıllık izin, hafta tatili, genel tatil ücret alacaklarının ödetilmesine karar verilmesini istemiştir.
+Yerel mahkemece, davanın reddine karar verilmiştir.
+Hüküm süresi içinde davacı avukatı tarafından temyiz edilmiş olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten sonra dosya incelendi, gereği konuşulup düşünüldü:
+
+A) Davacı isteminin özeti:
+Davacı vekili, davacının, kıdem tazminatını alarak iş aktini sonlandırmak istediğini davalıya bildirmesi üzerine davalının iş aktini feshettiğini ileri sürerek kıdem tazminatı, ihbar tazminatı, yıllık izin ücreti, fazla mesai ücreti, hafta tatili ücreti ve genel tatil ücreti alacaklarını istemiştir.
+B)Davalı cevabının özeti:
+Davalı vekili, iddia ve taleplerin yersiz olduğunu savunarak davanın reddini istemiştir.
+C)Yerel Mahkeme kararının özeti:
+Mahkemece, toplanan delillere ve bilirkişi raporuna göre, sübut bulmadığı gerekçesi ile davanın reddine karar verilmiştir.
+D)Temyiz:
+Karar süresi içinde davacı vekili tarafından temyiz edilmiştir.
+E)Gerekçe:
+1- Dosyadaki yazılara, toplanan delillerle kararın dayandığı kanuni gerektirici sebeplere göre davacının aşağıdaki bentlerin kapsamı dışında kalan temyiz itirazları yerinde değildir.
+2- Taraflar arasındaki uyuşmazlık iş aktini sonlandıran davacının yaş hariç emeklilik şartlarını yerine getirmesi nedeni ile kıdem tazminatı hakkının doğup doğmadığı hususundadır.
+4857 sayılı İş Kanunu'nun 120. maddesi yollamasıyla, halen yürürlükte olan 1475 sayılı Kanunun 14. maddesinin birinci fıkrasının dördüncü bendinde, işçinin bağlı bulunduğu kurum veya sandıktan yaşlılık, emeklilik veya malullük aylığı yahut toptan ödeme almak amacıyla ayrılması halinde, kıdem tazminatına hak kazanılabileceği hükme bağlanmıştır. O halde anılan hüküm uyarınca, fesih bildiriminde bulunulabilmesi için işçinin bağlı bulunduğu kurum veya sandıktan yaşlılık, emeklilik, malullük ya da toptan ödemeye hak kazanmış olması şarttır. Bundan başka işçinin bağlı bulunduğu kurum ya da sandığa bahsi geçen işlemler için başvurması ve bu yöndeki yazıyı işverene bildirmesi gerekir. Böylece işçinin yaşlılık, emeklilik, mamullük ve toptan ödeme yönlerinden bağlı bulunduğu mevzuata göre hak kazanıp kazanmadığı denetlenmiş olur. Öte yandan işçinin, sosyal güvenlik anlamında bu hakkı kazanmasının ardından, ilgili kurum ya da sandığa başvurmaksızın kıdem tazminatı talebiyle işyerinden ayrılması ve bu yolla hakkın kötüye kullanılmasının önüne geçilmiş olur. İşçi tarafından bağlı bulunduğu kurum ya da sandıktan tahsise ya da tahsis yapılabileceğine dair yazının işverene bildirildiği anda işverenin kıdem tazminatı ödeme yükümü doğar. Faiz başlangıcında da bu tarih esas alınmalıdır.
+4447 sayılı Kanun'un 45. maddesi ile 1475 sayılı Kanun'un 14. maddesinin birinci fıkrasına (5) numaralı bent eklenmiştir. Anılan hükme göre, işçinin emeklilik konusunda yaş hariç diğer kriterleri yerine getirmesi halinde kendi isteği ile işten ayrılması imkânı tanınmıştır. Başka bir anlatımla, sigortalılık süresini ve pirim ödeme gün sayısını tamamlayan işçi, yaş koşulu sebebiyle emeklilik hakkını kazanamamış olsa da, anılan bent gerekçe gösterilmek suretiyle işyerinden ayrılabilecek ve kıdem tazminatına hak kazanabilecektir. Ancak, işçinin işyerinden ayrılmasının yaş hariç emekliliğe dair diğer kriterleri tamamlaması üzerine çalışmasını sonlandırması şeklinde gelişmesi ve bu durumu işverene bildirmesi gerekir.
+Somut olayda davacı 1475 sayılı Kanun'un 14. maddesinin birinci fıkrası (5) numaralı bendi uyarınca yaş hariç emeklilik koşulları olan onbeş yıl sigortalılık ve 3600 gün prim günü şartlarını sağladığını belirterek kıdem tazminatının ödenmesini istemiştir. Davacı daha sonra başka bir işverene ait işyerinde çalışmak üzere işe başlamıştır. Davacının işyerinden ayrıldıktan sonra başka bir firmada çalışması hakkın kötü niyetli kullanılması olarak değerlendirilmesi mümkün olmayıp Dairemizin yerleşik uygulaması da bu yöndedir. Davacı kanunun kendisine verdiği hakkı kullanmıştır. Kanunda tanınan bu hakkın amacı, işyerinde çalışarak yıpranan ve bu arada sigortalılık yılı ile prim ödeme süresine ait yükümlülükleri tamamlayan işçinin, emeklilik için bir yaşı beklemesine gerek olmadan iş sözleşmesini aktif sonlandırabilmesine imkân tanımaktır. Açıklanan nedenlerle Kıdem tazminatı talebinin kabulü yerine reddi hatalıdır.
+F) SONUÇ:
+Temyiz olunan kararın yukarda yazılı sebeplerden BOZULMASINA, peşin alınan temyiz harcının istek halinde ilgiliye iadesine, 10/02/2015 günü oybirliğiyle karar verildi.
