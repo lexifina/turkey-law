@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2014/25971 E. , 2015/1891 K.
+
+"İçtihat Metni"..... adına Av. ..... ile 1-..... Başkanlığı adına Av. ..... 2-.... adına Av. .... aralarında görülen dava hakkında İş Mahkemesi tarafından verilen 16.09.2014 günlü ve 2013/569 E. 2014/395 K. sayılı hükmün temyizen incelenmesi davalılar avukatları tarafından istenilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+Yeni bir incelemeye ve temyiz incelemesinin geciktirilmesine mahal bırakılmaksızın;
+İlgisi nedeniyle, davalı kurum avukatının cevap dilekçesinde bahsi geçen.... Başkanlığı 29.11.2008 tarihli olduğu bildirilen, dava konusu olay hakkında kurumca düzenlenen müfettiş raporu, İş Mahkemesinin 2009/695 Esas sayılı dosyasının onaylı örneği, Sulh Ceza Mahkemesinin 2009/493 Esas sayılı dosyası ile Sulh Hukuk Mahkemesinin 2008/275 değişik iş sayılı dosyası eksiksiz celp edilip iş bu dosyaya eklendikten sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, bu eksiklik giderilip dosya geldikten sonra temyiz itirazının incelenmesine, 10.02.2015 gününde oybirliğiyle karar verildi.
