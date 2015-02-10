@@ -1,0 +1,5 @@
+17. Hukuk Dairesi 2014/16275 E. , 2015/2407 K.
+
+"İçtihat Metni" Davacı 3.kişiler ... ve altı arkadaşı ile davalı alacaklı ... ve borçlu ... arasındaki dava hakkında ...İcra Mahkemesinden verilen 10.07.2012 gün ve 2010/1440 Esas ve 2012/585 Karar sayılı hüküm, Dairemizin 11.04.2013 gün ve 2012/1114 Esas-2013/5266 sayılı kararı ile Onanmış, süresi içinde davalı alacaklı şirket vekili tarafından kararın düzeltilmesi istenilmiş olmakla, dosya incelendi, gereği düşünüldü:
+
+Dosya içeriğine, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre 6100 Sayılı HMK.nin geçici 3.maddesinin 2.fıkrası delaletiyle 1086 Sayılı HUMK.nin 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteğinin REDDİNE, aynı Yasanın 442. maddesi uyarınca 251,00 TL para cezasının davalı alacaklı şirketden alınarak Hazineye gelir kaydettirilmesine ve aşağıda dökümü yazılı 7,15 TL kalan red harcının karar düzeltme isteyen davalı alacaklı şirketden alınmasına 10.02.2015 tarihinde oybirliğiyle karar verildi.
