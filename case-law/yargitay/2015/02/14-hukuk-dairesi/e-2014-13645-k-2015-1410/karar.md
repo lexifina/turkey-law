@@ -1,0 +1,6 @@
+14. Hukuk Dairesi 2014/13645 E. , 2015/1410 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+Davacı vekili tarafından, davalı aleyhine 06.03.2012 gününde verilen dilekçe ile tapu iptali ve tescil istenmesi üzerine yapılan muhakeme sonunda; bozma ilamına uyularak davanın reddine dair verilen 11.07.2014 günlü hükmün Yargıtayca, duruşmalı olarak incelenmesi davacı vekili tarafından istenilmekle, tayin olunan 10.02.2015 günü için yapılan tebligat üzerine temyiz eden davacı vekili Av. ... ile karşı taraftan davalı vekili Av. ... geldiler. Açık duruşmaya başlandı. Süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra gelenlerin sözlü açıklamaları dinlendi. Duruşmanın bittiği bildirildi. İş karara bırakıldı. Bilahare dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+K A R A R
+Mahkemece uyulan Dairemizin bozma ilamı doğrultusunda hüküm kurulmuş olmasına göre yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA, 1.100 TL Yargıtay duruşma vekalet ücretinin davacıdan alınarak davalıya verilmesine, aşağıda yazılı onama harcının temyiz edene yükletilmesine, kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere, 10.02.2015 tarihinde oybirliği ile karar verildi.
