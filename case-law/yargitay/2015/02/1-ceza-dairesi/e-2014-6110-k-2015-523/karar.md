@@ -1,0 +1,6 @@
+1. Ceza Dairesi 2014/6110 E. , 2015/523 K.
+
+"İçtihat Metni"Ağır Ceza Mahkemesi
+SUÇ : Kasten öldürmeye teşebbüs
+
+Toplanan deliller karar yerinde incelenip, sanık....’in mağdur..’ı öldürme suçuna teşebbüsünün sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suç vasfı tayin, kusurluluğu etkileyen sebeplerden haksız tahrikin nitelik ve derecesi ile takdiri indirim sebebi takdir kılınmış, savunması inandırıcı gerekçelerle değerlendirilerek reddedilmiş, incelenen dosyaya göre bozma üzerine verilen hükümde düzeltme dışında isabetsizlik görülmemiş olduğundan, sanık müdafiinin vasfa yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle, sanık hakkında suça teşebbüs nedeniyle uygulama yapılırken uygulanan yasa maddesinin sehven gösterilmemiş olması yasaya aykırı ise de; hangi yasa maddesinin uygulandığı dosya kapsamından açıkça anlaşıldığından; CMUK'nun 322. Maddesindeki yetkiye istinaden hüküm fıkrasının 2. paragraftaki "sanığın eylemi teşebbüs aşamasında kaldığından" ibaresinden sonra gelmek üzere "TCK'nın 35. maddesi uyarınca" ibaresinin eklenmesine karar verilmek suretiyle DÜZELTİLEN hükmün kısmen tebliğnamedeki düşünce gibi (ONANMASINA), 10/02/2015 gününde oybirliği ile karar verildi.
