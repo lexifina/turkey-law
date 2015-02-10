@@ -1,0 +1,5 @@
+17. Hukuk Dairesi 2014/24217 E. , 2015/2414 K.
+
+"İçtihat Metni"Davacı 3.kişi ... ile davalı alacaklı ... ve borçlu ... arasındaki dava hakkında ...İcra Mahkemesinden verilen 27.03.2012 gün ve 2011/975 Esas ve 2012/230 Karar sayılı hüküm, Dairemizin 10.07.2014 gün ve 2014/7427 Esas-2013/11050 sayılı kararı ile Bozulmuş,süresi içinde davacı 3.kişi vekili tarafından kararın düzeltilmesi istenilmiş olmakla, dosya incelendi, gereği düşünüldü:
+
+Dosya içeriğine, Yargıtay ilamında benimsenen gerektirici sebeplere göre 6100 sayılı Hukuk Muhakemeleri Kanunu (HMK'nin)nun geçici 3.maddesi 2.fıkrası delaletiyle 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu (HUMK’nın)nun 440.maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteğinin REDDİNE, aynı Yasanın 442. maddesi uyarınca 251,00 TL para cezasının davacı 3.kişiden alınarak Hazineye gelir kaydettirilmesine ve aşağıda dökümü yazılı 5,20 TL kalan red harcının karar düzeltme isteyen davacı 3.kişiden alınmasına 10.02.2015 tarihinde oybirliğiyle karar verildi.
