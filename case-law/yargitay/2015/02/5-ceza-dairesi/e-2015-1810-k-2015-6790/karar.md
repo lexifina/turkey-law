@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2015/1810 E. , 2015/6790 K.
+
+"İçtihat Metni"Tebliğname No : 5 - 2014/306694
+
+İdari para cezasına itiraz üzerine yapılan yargılama sırasında; Iğdır Ağır Ceza Mahkemesiyle Aksaray 3. Sulh Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, idari para cezasına konu olayın niteliğine ve Iğdır Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Aksaray 3. Sulh Ceza Mahkemesinin 27/05/2014 gün ve 2014/335 Değişik İş sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 10/02/2015 tarihinde oybirliğiyle karar verildi.
