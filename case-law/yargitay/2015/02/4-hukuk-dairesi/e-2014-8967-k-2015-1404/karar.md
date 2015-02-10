@@ -1,0 +1,10 @@
+4. Hukuk Dairesi 2014/8967 E. , 2015/1404 K.
+
+"İçtihat Metni"MAHKEMESİ : Ankara 11. Asliye Hukuk Mahkemesi
+TARİHİ : 07/02/2013
+NUMARASI : 2012/558-2013/65
+
+Davacı E. Sendikası vekili Avukat Tansu tarafından, davalı E. B. Sen aleyhine 17/10/2012 gününde verilen dilekçe ile manevi tazminat istenmesi üzerine yapılan yargılama sonunda; Mahkemece davanın reddine dair verilen 07/02/2013 günlü kararın Yargıtay’da duruşmalı olarak incelenmesi davacı vekili tarafından süresi içinde istenilmekle, daha önceden belirlenen 10/02/2015 duruşma günü için yapılan tebligat üzerine temyiz eden davacı vekili Avukat Tansu ile karşı taraftan davalı vekili Avukat İsmail geldiler. Açık duruşmaya başlandı. Süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten ve hazır bulunanların sözlü açıklamaları dinlendikten sonra taraflara duruşmanın bittiği bildirildi. Dosyanın görüşülmesine geçildi. Tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği düşünüldü.
+Dava, kişilik haklarının ihlaline dayalı manevi tazminat istemine ilişkindir. Mahkemece, davanın reddine karar verilmiş; hüküm, davacı tarafından temyiz edilmiştir.
+Dosya kapsamından ve özellikle dava dilekçesinden 16/06/2012 tarihinde davalı sendikanın Denizli şubesi tarafından yapılan basın açıklamasının dava konusu edildiği, açıklamanın davalı sendika temsilcileri tarafından değil, Denizli Şube Müdürü tarafından yapıldığı anlaşılmaktadır. Davalı sendika tarafından bu tür bir açıklama yapılması hususunda alınmış bir karar veya verilmiş bir talimat da bulunmamaktadır. Şu durumda, davaya konu basın açıklaması nedeniyle davalının sorumlu tutulamayacağı ve taraf sıfatı bulunmadığından davanın usulden reddine karar verilmesi gerekirken işin esasının incelenmesi doğru görülmemiş ve bozmayı gerektirmiştir.
+SONUÇ : Temyiz edilen kararın yukarıda açıklanan nedenlerle BOZULMASINA, bozma nedenine göre diğer temyiz itirazlarının incelenmesine yer olmadığına ve davacı yararına takdir olunan 1.100,00 TL duruşma avukatlık ücretinin davalıya yükletilmesine, davacıdan peşin alınan harcın istek halinde geri verilmesine 10/02/2015 gününde oybirliğiyle karar verildi.
