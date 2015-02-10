@@ -1,0 +1,12 @@
+15. Ceza Dairesi 2013/7887 E. , 2015/11235 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Güveni kötüye kullanma
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+Güveni kötüye kullanma suçunun oluşabilmesi için; failin bir malın zilyedi olması, malın iade edilmek veya belirli bir şekilde kullanmak üzere faile rızayla tevdi ve teslim edilmesi, failin kendisine verilen malı, veriliş gayesinin dışında, zilyedi olduğu malda malikmiş gibi satması, rehnetmesi tüketmesi, değiştirmesi veya bozması ve benzeri şekillerde tasarrufta bulunması ya da devir olgusunu inkar etmesi şeklinde, kendisine veya başkasına yarar sağlaması gerekmektedir.
+Somut olayda; sanığın katılanların oturduğu... Caddesi No:21 ... adresinde bulunan ... Apartmanı'nın 12/05/2008 ile 31/12/2009 tarihleri arasında yöneticiliğini yaptığı, apartman sakinlerinden tahsil ettiği aidat gelirlerinin 3710,30 TL apartman giderlerinin ise 3021,82 TL olduğu, apartmanın gelirleri ve giderleri farkı olan 688,48TL paranın sanığın zimmetinde kaldığı bilirkişi incelemesi sonucu düzenlenen raporlarda belirtildiği, sanığın zimmetinde kalan parayı ödemediği bu suretle üzerine atılı güveni kötüye kullanmak suçunu işlediği anlaşılmakla mahkemenin kabulünde bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafinin yerinde görülmeyen diğer temyiz itirazlarının reddine, ancak;
+Hapis cezası alt sınırdan tayin olunduğu halde ayrıca yasal ve yeterli gerekçe gösterilmeden aynı gerekçeyle adli para cezasına esas alınması gereken tam gün sayısının alt sınırdan uzaklaşılarak tayini suretiyle çelişkiye düşülmesi,
+Bozmayı gerektirmiş, sanık müdafinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, ancak yeniden duruşma yapılmasını gerektirmeyen bu hususların aynı kanunun 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, hüküm fıkrasından adli para cezasının belirlenmesine ilişkin bölümdeki “120 gün”, “100 gün” ve “2.000,00 TL" ibarelerinin yerine sırasıyla "5 gün", “4 gün” ve "80,00 TL" ibarelerinin eklenmesi suretiyle sair yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 10.02.2015 tarihinde oybirliğiyle karar verildi.
