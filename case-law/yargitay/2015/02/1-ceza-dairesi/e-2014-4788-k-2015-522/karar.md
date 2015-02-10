@@ -1,0 +1,9 @@
+1. Ceza Dairesi 2014/4788 E. , 2015/522 K.
+
+"İçtihat Metni"Ağır Ceza Mahkemesi
+SUÇ : Kasten öldürmeyee teşebbüs
+
+Toplanan deliller karar yerinde incelenip, sanık ....'ün mağdur.’i kasten öldürme suçuna teşebbüsünün subutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suç vasfı tayin, kusurluluğu etkileyen nedenlerden takdiri indirim sebebi takdir kılınmış, savunması inandırıcı gerekçelerle değerlendirilerek reddedilmiş, incelenen dosyaya göre bozma üzerine verilen hükümde düzeltme nedeni dışında isabetsizlik görülmemiş olduğundan, sanık müdafiinin vasfa yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle,
+Türkiye Cumhuriyeti Anayasası'nın 90. maddesi son fıkrası ve Avrupa İnsan Hakları Sözleşmesinin 6/3-c maddesi uyarınca, 5271 sayılı CMK'nun 150, 234 ve 239. maddeleri ile 5320 sayılı Yasanın 13. maddesine dayanılarak hazırlanan Ceza Muhakemesi Kanunu Gereğince Müdafii ve Vekillerin Görevlendirilmeleri ile Yapılacak Ödemelerin Usul ve Esaslarına İlişkin Yönetmeliğin 8. maddesi gereğince, sanık ve mağdur için baro tarafından görevlendirilen zorunlu müdafii ücretinin sanıktan alınmasına hükmedilemeyeceği, bu ücretlerin Adalet Bakanlığı bütçesinde bu amaçla ayrılan ödenekten karşılanacağı gözetilmeksizin, yazılı şekilde zorunlu müdafii ücretinin sanıktan tahsiline karar verilmesi,
+Yasaya aykırı ise de, bu husus yeniden yargılamayı gerektirmediğinden, CMUK'nun 322. maddesindeki yetkiye dayanılarak, hüküm fıkrasının yagılama
+giderine mahsus bölümünde yer alan ve sanıktan tahsiline karar verilen “452,00 TL” müdafii ücretinden ibaret yargılama giderinin hükümden çıkartılarak, toplam ”566,50 TL" olarak tesbit olunan miktarın "114,50 TL" olarak değiştirilmesine karar verilmek suretiyle DÜZELTİLEN hükmün tebliğnamedeki düşünce gibi (ONANMAS1NA) 10/02/2015 oybirliği ile karar verildi.
