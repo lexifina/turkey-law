@@ -1,0 +1,12 @@
+11. Hukuk Dairesi 2014/3271 E. , 2015/1617 K.
+
+"İçtihat Metni"ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen davada ... Asliye Hukuk Mahkemesi’nce verilen 27/08/2013 tarih ve 2013/246-2013/342 sayılı kararın duruşmalı olarak incelenmesi davacı vekili tarafından istenmiş olup, duruşma için belirlenen 10/02/2015 günü hazır bulunan davacı vekili Av. ... ile davalı vekili Av. ... dinlenildikten sonra duruşmalı işlerin yoğunluğu ve süre darlığından ötürü işin incelenerek karara bağlanması ileriye bırakıldı. Tetkik Hakimi Erhan Köse tarafından düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, müvekkilinin davalı bankada hesabı bulunduğunu, 11.04.2012 tarihinde bilgi ve rızaları olmadan Birol Taş'a 15.000 TL ödeme yapıldığını, yine aynı tarihte 35.000 TL Yaman Yay isimli kişiye EFT edildiğini, talimatlar üzerindeki imzaların sahte olduğunu, yapılan işlemlere onay vermediklerini ileri sürerek, 50.000 TL'nin tahsilini talep ve dava etmiştir.
+Davalı vekili, yapılan işlemlerin davacı şirket yetkilisinin talimatı ile yapıldığını, olayda kusurları bulunmadığını savunarak, davanın reddini istemiştir.
+Mahkemece, iddia, savunma ve dosya kapsamına göre, davalının sunduğu delillere göre talimatı veren kişinin şirket yetkilisi olduğu, bu durumun aksinin davacı tarafından ispatlanamadığı gerekçesiyle, davanın reddine karar verilmiştir.
+Kararı, davacı vekili temyiz etmiştir.
+Davacı taraf, bankada bulunan hesaplarından 11.04.2012 tarihinde bilgi ve talimatları olmadan, sahte imza ile düzenlenmiş talimatlarla ödeme yapıldığını ileri sürerek işbu davayı açtığı halde, mahkemece davacı vekilinin sahtelik iddiası üzerinde durulmadan, talimatlarda bulunan imzaların davacı şirket yetkilisinin eli ürünü olup olmadığı incelenmeden karar verilmesi doğru olmamıştır.
+Bu itibarla, mahkemece talimatlarda geçen imzaların davacı şirket yetkilisinin eli ürünü olup olmadığı incelenerek, tarafların sahtecilik iddiasına ilişkin delilleri toplanarak bir karar verilmesi gerekirken, eksik inceleme ile yazılı şekilde hüküm tesisi doğru olmamış, kararın bu nedenle bozulması gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazının kabulü ile hükmün davacı yararına BOZULMASINA, takdir olunan 1.100 TL duruşma vekalet ücretinin davalıdan alınarak davacıya verilmesine, ödediği temyiz peşin harcın isteği halinde temyiz edene iadesine, 10/02/2015 tarihinde oybirliğiyle karar verildi.
