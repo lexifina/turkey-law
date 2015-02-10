@@ -1,0 +1,7 @@
+14. Hukuk Dairesi 2014/15058 E. , 2015/1411 K.
+
+"İçtihat Metni"MAHKEMESİ :Tüketici Mahkemesi
+
+Davacı vekili tarafından, davalılar aleyhine 17.06.2004 gününde verilen dilekçe ile birleştirilen davada davalı ... aleyhine 22.06.2004 gününde verilen dilekçe ile yükleniciden temlik alınan hakka dayalı tapu iptali ve tescil istenmesi üzerine bozma ilamına uyularak yapılan muhakeme sonunda; davanın reddine dair verilen 27.03.2014 günlü hükmün Yargıtayca, duruşmalı olarak incelenmesi davacı vekili tarafından istenilmekle, tayin olunan 10.02.2015 günü için yapılan tebligat üzerine temyiz eden davacı vekili Av. ... ile karşı taraftan davalı ... vekili Av. ... geldiler. Başka gelen olmadı. Açık duruşmaya başlandı. Süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra gelenlerin sözlü açıklamaları dinlendi. Duruşmanın bittiği bildirildi. İş karara bırakıldı. Bilahare dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+_K A R A R_
+Mahkemece, Dairemizin bozma ilamı doğrultusunda araştırma ve inceleme yapılarak verilmiş olan karar usul ve yasaya uygun bulunduğundan yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA, 1100,00 TL Yargıtay duruşma vekalet ücretinin davacıdan alınarak davalı S.S. Sümeyra Konut Yapı Kooperatifine verilmesine, davacı tüketici harçtan muaf olduğundan harç alınmasına yer olmadığına, kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere, 10.02.2015 tarihinde oybirliği ile karar verildi.
