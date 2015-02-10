@@ -1,0 +1,10 @@
+22. Hukuk Dairesi 2015/2433 E. , 2015/4276 K.
+
+"İçtihat Metni"
+Davacı ... adına Avukat ... ile davalı .... A.Ş. adına Avukat ... aralarındaki dava hakkında... Mahkemesinden verilen 14.04.2014 tarihli ve ... sayılı kararı Dairenin 22.09.2014 tarihli ve... karar sayılı ilamıyla ONANMASINA karar verilmiştir. Davalı avukatınca kararın maddi hataya dayandığı gerekçesiyle ortadan kaldırılması istenilmiş olmakla dosya incelendi, gereği konuşulup düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+Dosya içeriğine göre, Dairemizce temyiz incelemesi sonucunda verilen kararda maddi hata saptanamadığı gibi, maddi hataya dayandığı ileri sürülen hususun hukuki takdire ilişkin olduğu ve 5521 sayılı İş Mahkemeleri Kanunu’nun 8. maddesi gereğince İş Mahkemelerinin kararları ile ilgili Yargıtay kararlarına karşı karar düzeltme istenemeyeceği de dikkate alınarak davalı vekilinin dilekçesinin REDDİNE, 10.02.2015 gününde oybirliği ile karar verildi.
+
+.
