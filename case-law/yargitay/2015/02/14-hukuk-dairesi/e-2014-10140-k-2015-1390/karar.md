@@ -1,0 +1,23 @@
+14. Hukuk Dairesi 2014/10140 E. , 2015/1390 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+Davacı vekili tarafından, davalı aleyhine 15.06.2012 gününde verilen dilekçe ile tapu tahsis belgesine dayalı tapu iptali ve tescil istenmesi üzerine yapılan duruşma sonunda; mahkemenin görevsizliğine dair verilen 17.04.2014 günlü hükmün Yargıtayca incelenmesi davacı vekili tarafından istenilmekle süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+K A R A R
+Dava, tapu tahsis belgesine dayalı tapu iptali ve tescil isteğine ilişkindir.
+Davalı, davanın reddini savunmuştur.
+Mahkemece, Uyuşmazlık Mahkemesinin 21.05.2012 tarihli 2012/12 Esas 2012/106 sayılı kararı doğrultusunda ihtilafın idari yargıda çözümlenmesi gerektiği gerekçesiyle mahkemenin görevsizliğine karar verilmiştir.
+Hükmü, davacı vekili temyiz etmiştir.
+Yargıtay Hukuk Genel Kurulunun 04.12.1996 tarihli ve 1996/14-763-864 sayılı kararında da belirtildiği gibi, tapu tahsis belgesi bir mülkiyet belgesi olmayıp yalnızca fiili kullanmayı belirleyen ve ilgilisine kişisel hak sağlayan bir zilyetlik belgesidir. Tapu tahsis belgesinin varlığı tahsis edilen yerin adına tahsis yapılan kişi veya mirasçıları adına tescili için yeterli değildir. Tahsis kapsamındaki yerin hak sahibi adına tescil edilebilmesi için;
+-Hukuki yönden geçerliliğini koruyan bir tapu tahsis belgesinin bulunması,
+-Tahsise konu yerde 3194 sayılı Yasanın 18. Maddesi uyarınca imar planı veya 3290 sayılı yasa ile değişik 2981 sayılı yasa uyarınca ıslah-imar planlarının yapılmış olması,
+-İlgilisine, tapu tahsis belgesi gereğince bir başka yerden tahsis yapılmamış olması,
+-Tahsise konu yerin kamu hizmetine ayrılmamış ve imar planına göre konut alanında kalmış olması,
+-Tahsise konu yer ile tescili istenilen taşınmazın aynı yer olup olmadığı ve taşınmazın niteliklerinin belirlenmesi amacıyla mahallinde uzman bilirkişiler aracılığı ile keşif yapılması,
+-Tahsise konu arsa bedelinin ödenmiş olması, ödenmemiş ise taşınmazın dava tarihindeki rayiç değerinin uzman bilirkişiler aracılığı ile saptanarak hükümden önce mahkeme veznesine veya belirlenecek tevdi mahalline depo edilmiş olması.
+-İmar parsellerinin oluşturulması sırasında, şuyulandırmaya tabi tutulan parselden 3290 sayılı yasa ile değişik 2981 sayılı yasanın 18/b-c maddesi uyarınca düzenleme ortaklık payı kesilip kesilmediğinin, kesilmiş ise uygulanan oranın saptanması gerekir,
+-Mahkemece, yukarıda belirtilen koşullar doğrultusunda yapılacak inceleme sonucunda, tescil isteğinin kabulü için yasal koşulların oluştuğu kabul edildiği takdirde, 3290 sayılı yasa ile değişik 2981 sayılı yasanın 10/C-2 maddesi gereğince tahsise konu yerde uygulanan düzenleme ortaklık payının (DOP) davacıyı da bağlayıcı nitelikte olduğu dikkate alınarak tahsis miktarından bu oranda yapılacak indirimden sonra kalan miktarın tesciline karar verilmelidir.
+Bütün bunların yanında 2577 sayılı İdari Yargılama Usulü Kanununun “idari dava türleri ve idari yargı yetkisinin sınırı” başlıklı 2. maddesinde idari dava türleri ve idari yargı yetkisi açıkça düzenlenmiştir. Bu düzenlemeye göre idari işlemler hakkında yetki, şekil, sebep, konu ve maksat yönlerinden biri ile hukuka aykırı olduklarından dolayı iptalleri için açılan iptal davaları, idari eylem ve işlemlerden dolayı açılan tam yargı davaları ve idari sözleşmelerden dolayı taraflar arasında çıkan anlaşmazlıklara ilişkin davalar olarak gösterilmiştir.
+Yargı yetkisinin ise idari eylem ve işlemlerin hukuka uygunluğunun denetimi ile sınırlı olduğu belirtilmiş yürütme görevinin kanunlarda gösterilen şekil ve esaslara uygun olarak yerine getirilmesini kısıtlayarak, idari eylem ve işlem niteliğinde veya idarenin takdir yetkisini kaldıracak biçimde karar vereceğine ilişkin bir düzenleme getirilmemiştir.
+Bu ilkeler ışığında somut olaya bakıldığında; davacı, tapu tahsis belgesine dayanarak tapu iptali ve tescile karar verilmesini istemiş olup, yukarıda açıklandığı gibi idari bir işlem ve kararın iptali istenmediğinden uyuşmazlığın adli yargıda çözümlenmesi gerekir.
+Mahkemece, taraf delilleri değerlendirilerek davanın esası hakkında Dairemizin yukarıda açıklanan ilkeleri doğrultusunda bir karar verilmesi gerekirken idari yargının görevli olduğundan bahisle görevsizlik kararı verilmesi doğru görülmemiş, bu nedenle kararın bozulması gerekmiştir.
+SONUÇ: Temyiz itirazlarının yukarıda açıklanan nedenlerle kabulü ile kararın BOZULMASINA, peşin yatırılan temyiz harcının istek halinde yatırana iadesine, kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere, 10.02.2015 tarihinde oy birliği ile karar verildi.
