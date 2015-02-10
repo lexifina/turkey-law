@@ -1,0 +1,11 @@
+11. Hukuk Dairesi 2014/3479 E. , 2015/1618 K.
+
+"İçtihat Metni"MAHKEMESİ :TİCARET MAHKEMESİ
+
+Taraflar arasında görülen davada (Kapatılan) Asliye Ticaret Mahkemesi’nce verilen 26/12/2013 tarih ve 2013/379-2013/127 sayılı kararın duruşmalı olarak incelenmesi davalı vekili tarafından istenmiş olup, duruşma için belirlenen 10/02/2015 günü hazır bulunan davacı asıl ... ile davalı vekili Av. .... dinlenildikten sonra duruşmalı işlerin yoğunluğu ve süre darlığından ötürü işin incelenerek karara bağlanması ileriye bırakıldı. Tetkik Hakimi tarafından düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, müvekkilinin .... firmasındaki 25 payını 250.000 TL karşılığında 21.12.2011 tarihinde davalıya devrettiğini, aynı gün yapılan protokolle 150.000 TL'nin peşin kalanın ise 4 taksitte ödenmesine karar verildiğini, bu kapsamda peşin olarak 30.000 TL, ayrıca davacının eşine 100.000 TL ödeme yapıldığını, bakiye 120.000 TL'nin ödenmediğini, yapılan takibe haksız olarak itiraz edildiğini ileri sürerek, itirazın iptalini, icra inkar tazminatının tahsilini talep ve dava etmiştir.
+Davalı vekili, hisse devir bedelini ödediklerini, 150.000 TL'nin peşin olarak verildiğini, kalan kısmında davacıya ödendiğini, 25.04.2012 tarihli belge ile ibra edildiklerini, noter devir senedinde hisse bedelinin nakden alındığının belirtildiğini ileri sürerek, davanın reddini istemiştir.
+Mahkemece, iddia, savunma ve dosya kapsamına göre, 25.04.2012 tarihli ibranamenin dava konusu 21.12.2011 tarihli hisse devrine ilişkin olmadığı, hisse devir bedelinin tamamının ödenmediği gerekçesiyle, davanın kabulüne, itirazın iptaline, icra inkar tazminatının tahsiline karar verilmiştir.
+Kararı, davalı vekili temyiz etmiştir.
+Dava dosyası içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre, davalı vekilinin tüm temyiz itirazları yerinde değildir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davalı vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı bakiye 6.597,00 TL temyiz ilam harcının temyiz edenden alınmasına, 10/02/2015 tarihinde oybirliğiyle karar verildi.
