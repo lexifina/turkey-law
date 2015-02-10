@@ -1,0 +1,16 @@
+17. Hukuk Dairesi 2015/1248 E. , 2015/2404 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın reddine dair verilen hükmün süresi içinde davacı vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+
+Davacı vekili; davacının 24/09/2010 tarihinde plakasını alamadığı bir aracın çarpması sonucu yaralandığını ve sakat kaldığını beyan ederek davacı lehine 10.000,00 TL maddi tazminata hükmedilmesine karar verilmesini talep etmiştir.
+Davalı vekili; ... Hesabı davanın yetkisiz mahkemede açıldığını savunmuştur.
+Mahkemece, iddia, savunma ve toplanan delillere göre; davanın reddine karar verilmiş; hüküm, davacı vekili tarafından temyiz edilmiştir.
+Dava, trafik kazasından kaynaklanan sürekli iş göremezlik tazminatı istemine ilişkindir.
+6100 sayılı HMK.'nin genel yetkiyi düzenleyen 6. maddesinin 1.fıkrasına göre; "Genel yetkili mahkeme, davalı gerçek veya tüzel kişinin davanın açıldığı tarihteki yerleşim yeri mahkemesidir." Yine aynı Yasa'nın 16.maddesinde ise, "Haksız fiilden doğan davalarda, haksız fiilin işlendiği veya zararın meydana geldiği yahut gelme ihtimalinin bulunduğu yer ya da zarar görenin yerleşim yeri mahkemesi de yetkilidir." hükmü yer almaktadır.
+Diğer taraftan 2918 Sayılı Karayolları Trafik Kanunu'nun 110. maddesi ile ZMSS Genel Şartlarının C.7.maddesinde ise "Motorlu araç kazalarından dolayı hukuki sorumluluğa ilişkin davalar, sigortacının merkez veya şubesinin veya sigorta sözleşmesini yapan acentenin bulunduğu yer mahkemelerinden birinde açılabileceği gibi, kazanın vuku bulduğu yer mahkemesinde de açılabilir." ifadesine yer verilmiştir.
+Bir davada, birden fazla genel ve özel yetkili mahkeme varsa, davacı bu mahkemelerden birinde dava açmak hususunda bir seçimlik hakka sahiptir. Davacı, davasını bu genel ve özel yetkili mahkemelerden hiçbirinde açmaz ve yetkisiz bir mahkemede açarsa, o zaman seçme hakkı davalıya geçer.
+So... olayda, dava, kazanın meydana geldiği ...'ta açılmıştır.
+Davacı vekilinin davayı, haksız fiilin işlendiği ...'ta açtığı gözetilerek yetki itirazının reddi ile işin esasına girilmesi gerekirken yazılı şekilde karar verilmesi doğru görülmemiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, davacı vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA, peşin alınan harcın istek halinde temyiz eden davacıya geri verilmesine 10.02.2015 gününde oybirliğiyle karar verildi.
