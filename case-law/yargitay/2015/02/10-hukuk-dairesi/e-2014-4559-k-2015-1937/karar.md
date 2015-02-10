@@ -1,0 +1,4 @@
+10. Hukuk Dairesi 2014/4559 E. , 2015/1937 K.
+
+"İçtihat Metni"... Başkanlığı adına Av. ... ile 1-.... adına Av...... 2-.... arasındaki dava hakkında İş Mahkemesinden verilen 31.10.2013 günlü ve 2013/181-2013/324 sayılı hükmün, davalılardan .... avukatı tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+"Daha önce tebligat yapılmamış olsa bile, tüzel kişiler bakımından resmi kayıtlardaki adresleri esas alınır ve bu madde hükümleri uygulanır." düzenlemesi öngörüldüğünden, davalılardan ...'ye gerekçeli kararın ticaret sicilnde kayıtlı bulunan adresine yöntemince tebliği sağlandıktan sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, bu eksiklik giderilip dosya geldikten sonra temyiz itirazlarının incelenmesine, 10.02.2015 gününde oybirliğiyle karar verildi.
