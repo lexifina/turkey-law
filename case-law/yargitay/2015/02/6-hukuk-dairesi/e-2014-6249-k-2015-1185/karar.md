@@ -1,0 +1,12 @@
+6. Hukuk Dairesi 2014/6249 E. , 2015/1185 K.
+
+"İçtihat Metni"MAHKEMESİ : KDZ.Ereğli 2. Asliye Hukuk Mahkemesi
+TARİHİ : 12/09/2013
+NUMARASI : 2013/117-2013/268
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı tazminat davasına dair karar, davacı tarafından süresi içinde temyiz edilmiş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Dava, satış sözleşmesinden kaynaklanan tazminatın tahsili istemine ilişkindir. Mahkemece görevsizlik kararı verilmesi üzerine hüküm davacı vekili tarafından temyiz edilmiştir.
+01/10/2011 tarihinde yürürlüğe giren 6100 sayılı HMK'nun 2.maddesine göre "dava konusunun değer ve miktarına bakılmaksızın malvarlığı haklarına ilişkin davalarda görevli mahkeme aksine bir düzenleme bulunmadıkça Asliye Hukuk Mahkemesidir. 6100 Sayılı HMK.nun 4/1-a maddesine göre ise “Kiralanan taşınmazların, 09.06.1932 tarihli ve 2004 sayılı İcra ve İflas Kanununa göre ilamsız icra yoluyla tahliyesine ilişkin hükümler ayrık olmak üzere, kira ilişkisinden doğan alacak davaları da dâhil olmak üzere tüm uyuşmazlıkları konu alan davalar ile bu davalara karşı açılan davalarda” Sulh Hukuk Mahkemesi görevlidir. Mahkemelerin görevi kamu düzenine ilişkin kurallardan olup, yargılamanın her aşamasında istek üzerine, ya da re'sen gözetilmesi gerekir.
+Somut olayda, davacı vekili, davacı ile davalının aralarında imzaladıkları sözleşme gereğince D -2 Blok 20 nolu dairenin satışı konusunda anlaştıklarını, davalının 01.01.2007 yılında teslim etmesi gereken daireyi 16.06.2009 tarihinde teslim ettiğini, taşınmazın sözleşmeye aykırı davranarak geç teslim edilmesinden dolayı davacının zarara uğradığını, toplam 9.959,00 TL gecikme tazminatını (kira kaybını) 16/06/2009 tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan tahsiline karar verilmesini talep etmiştir. Davaya dayanak oluşturan sözleşme satış sözleşmesi olup taraflar arasında kira ilişkisi bulunmamaktadır. Dosyada taraflar arasında kira ilişkisi değil alım-satım ilişkisi söz konusu olduğundan mahkemece işin esası hakkında bir karar verilmesi gerekirken yazılı şekilde görevsizlik kararı verilmesi doğru değildir.
+Hüküm bu nedenle bozulmalıdır.
+SONUÇ:Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarının kabulü ile 6100 sayılı HMK.ya 6217 Sayılı Kanunla eklenen geçici 3.madde hükmü gözetilerek HUMK.nın 428.maddesi uyarınca hükmün BOZULMASINA, istek halinde peşin alınan temyiz harcının temyiz edene iadesine, 11.02.2015 tarihinde oybirliğiyle karar verildi.
