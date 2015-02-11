@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2014/18984 E. , 2015/2477 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm : TCK'nın 85/2, 62, 53/6, 63. maddeleri gereğince mahkumiyet
+
+Taksirle öldürme suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii ile katılanlar tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Bozma ilamına uyularak yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafiinin eksik incelemeye, kusura, alt sınırdan ceza tayini gerektiğine, katılanların ceza miktarına ilişkin temyiz itirazlarının reddine ancak,
+Yargıtay Ceza Genel Kurulu'nun 23.11.2010 tarih ve 7/191-227 sayılı kararında “Hükmün aleyhe bozulması halinde davaya yeniden bakacak mahkemece, sanıktan bozmaya karşı diyeceğinin sorulması 5320 sayılı Kanunun 8. maddesi uyarınca halen yürürlükte bulunan 1412 Sayılı CMUK 'nın 326 ve 5271 sayılı TCK 'nın 307/2. maddeleri uyarınca zorunludur. Savunma hakkının sınırlandırılamayacağı ilkesine dayanan bu zorunluluk uyarınca, sanığa, bozmada belirtilen ve aleyhinde sonuç doğuracak olan hususlarda beyanda bulunma, kendisini savunma ve bu konudaki kanıtlarını sunma olanağı tanınmalıdır.” hususlarına yer verilmiş olup; somut olayda davaya yeniden bakan mahkemece bozma üzerine yapılan yargılamada, ilk hükümle mahkumiyet kararı verilen sanık hakkında, Dairemiz'in 2012/18297 E, 2013/12209 K sayılı ve 02/05/2013 tarihli bozma kararı sanık aleyhine olmasına rağmen, sanığın duruşmaya katılımı sağlanıp bozmaya karşı diyeceklerinin sorulmaması suretiyle, savunma hakkının kısıtlanması sonucunu doğuracak şekilde 1412 CMUK nın 326 ve 5271 sayılı CMK 'nın 307. maddelerinin ihlal edilmiş bulunması;
+19.12.2013 tarihli duruşma tutanağının birinci sayfasının üye hakim tarafından imzalanmaması suretiyle CMK' nın 232/4. maddesine muhalefet edilmesi,
+Kanuna aykırı olup, sanık müdafii ile katılanların temyiz itirazları bu itibarla yerinde görüldüğünden hükmün bu sebeplerden dolayı 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince isteme aykırı olarak BOZULMASINA, 11/02/2015 tarihinde oybirliğiyle karar verildi.
