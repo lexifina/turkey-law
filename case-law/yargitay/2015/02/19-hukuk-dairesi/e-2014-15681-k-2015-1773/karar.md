@@ -1,0 +1,6 @@
+19. Hukuk Dairesi 2014/15681 E. , 2015/1773 K.
+
+"İçtihat Metni"Davacı ... vek.Av.... ile davalı ... ... Makina Kalıp San ve Tic.Ltd.Şti.vek.Av.... .... aralarındaki itirazın iptali davası hakkında ....(Kapatılan) 3. Asliye Ticaret Mahkemesinden verilen 11/06/2014 gün ve 2012/273-2014/153 E.K. sayılı hükmün taraf vekilleri tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşuldu.
+- K A R A R -
+
+Mahkemece davasının kısmen kabulüne karar verilen hükmü temyiz eden davalı vekilinin mahkemece kararda belirtilen 541.01 TL./4=135.25 TL.nin temyiz harcı olarak yatırılması gerektiği, davalı vekili tarafından 51.45 TL.nisbi temyiz harcı yatırdığı, temyiz yoluna başvurmada, nisbi harca bağlı kararlarda (nisbi harcı taşıyan hükümlerin temyizinde) mahkemece alınmasına karar verilen nisbi karar ve ilam harcının ¼’ünün peşin alınması ve kararda gösterilen 541.01 TL. / 4 = 135.25 TL. nisbi temyiz harcı yatırılması gerekirken, 51.45 TL.nisbi temyiz harcı yatırılması nedeniyle eksik harcın tamamlanması için muhtıra çıkarılarak HUMK.nun 434/3.maddesi uyarınca işlem yapıldıktan sonra sonucuna göre gönderilmesi için dosyanın yerel mahkemesine GERİ ÇEVRİLMESİNE, 11.02.2015 gününde oybirliğiyle karar verildi.
