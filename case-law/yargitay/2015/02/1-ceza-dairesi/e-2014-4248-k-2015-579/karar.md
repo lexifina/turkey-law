@@ -1,0 +1,7 @@
+1. Ceza Dairesi 2014/4248 E. , 2015/579 K.
+
+"İçtihat Metni"Ağır Ceza Mahkemesi
+SUÇ : Kasten öldürmeye teşebbüs
+
+1) Sanığın mağdur ..'yı, sol kulak arkada, sağ omuz arkada, sağ omuz dış tarafta, sağ boyun arkada, sol omuz arkada, sağ memede, sağ ve sol meme arasında olacak şekilde toplam 11 yerinden bıçak ile yaraladığı, sağ tarafta hemopnömotoraksa neden olan yaralanması nedeniyle mağdurun hayati tehlike geçirdiği anlaşılmakla, teşebbüs nedeniyle 13 yıldan 20 yıla kadar hapis cezası öngören 5237 sayılı TCK.nun 35.maddesi uyarınca yapılan uygulama sırasında, zarar ve tehlikenin ağırlığı birlikte değerlendirilerek üst sınıra yaklaşılarak ceza verilmesi yerine 15 yıl hapis cezası verilerek eksik ceza tayini, aleyhe temyiz bulunmadığından bozma nedeni yapılmamıştır.
+2) Toplanan deliller karar yerinde incelenip, sanık İftade'nin eşi olan mağdur ..'yı kasten öldürmeye teşebbüs suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suç niteliği tayin, takdire ilişen cezayı azaltıcı sebebinin niteliği takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre bozma üzerine verilen hükümde eleştiri nedeni dışında isabetsizlik görülmemiş olduğundan sanık müdafiinin delillerin takdirinde hata yapıldığına, vasfa, tahrikin varlığına, ceza ehliyetinin bulunmadığına vesaireye yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle hükmün tebliğnamedeki düşünce gibi (ONANMASINA), 11/02/2015 gününde oybirliği ile karar verildi.
