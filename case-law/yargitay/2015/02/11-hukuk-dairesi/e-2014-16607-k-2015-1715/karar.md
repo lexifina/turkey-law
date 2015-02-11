@@ -1,0 +1,7 @@
+11. Hukuk Dairesi 2014/16607 E. , 2015/1715 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasındaki davadan dolayı Asliye Hukuk Mahkemesi’nce verilen 20/05/2014 gün ve 2013/353-2014/236 sayılı hükmün Yargıtayca incelenmesi davalı vekili tarafından istenilmekle dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+Dava, davacının emekli maaşına konulan blokenin kaldırılması istemine ilişkin olup mahkemece davanın kabulüne karar verilmiş, karar davalı .... vekilince temyiz edilmiştir. Ancak mahkemece davalı harçtan muaf olduğu gerekçesiyle temyiz harcı yatırılmaksızın dosya temyiz incelemesi yapılmak üzere Dairemize gönderilmiştir. Hüküm tarihi itibariyle yürürlükte bulunan 4603 sayılı Kanun'a tabi bankalarca yeniden yapılandırma sürecinde açılmış veya açılacak davalarda yargı harcından muafiyet getirilmiş olup, 4603 sayılı Kanun kapsamındaki bankalardan olan .... 'nin anılan Yasa maddesi uyarınca mahkemeler nezdinde açtıkları veya açılacak davalarda harçtan muafiyeti bulunup, aleyhine açılmış veya açılacak davalarda yargı harçlarından muaf bulunmamasına göre, davalı banka vekili tarafından yapılan temyiz isteminin süresinde temyiz defterinde kaydedilmesi karşısında, davalı vekiline HUMK'nın 434/3. maddesi uyarınca 7 günlük süre verilerek, gerekli temyiz harcının yatırılmasının sağlanması için dosyanın mahalline geri çevrilmesine karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, dosyanın mahal mahkemesine GERİ ÇEVRİLMESİNE, 15.02.2015 tarihinde oybirliğiyle karar verildi.
