@@ -1,0 +1,4 @@
+10. Hukuk Dairesi 2014/20914 E. , 2015/2087 K.
+
+"İçtihat Metni"... adına Av. ... ile .... Başkanlığı adına Av. ... arasındaki dava hakkında İş Mahkemesinden verilen 30.06.2014 günlü ve 2013/727 Esas ve 2014/414 Karar sayılı hükmün davalı Kurum vekili tarafından temyiz edilmesi üzerine doysa incelendi, gereği konuşulup düşünüldü,
+Davacının, 5510 sayılı Kanunun 4/1-a maddesi kapsamında yurtiçi sigortalılığının iptal edilip edilmediği dosya kapsamından anlaşılmadığından, davacının 5510 sayılı Kanunun 4/1-a maddesi kapsamında sigortalılığının iptal edilip edilmediği davalı Kurumdan sorulup, davacının yurtiçi sigortalılığına ilişkin tüm bilgi ve belgelerin celbeldip, dosya içerisine alındıktan sonra, gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, davalı vekilinin temyiz itirazlarının bu noksanlık giderilip dosya geldikten sonra incelenmesine, 12.02.2015 gününde oybirliğiyle karar verildi.
