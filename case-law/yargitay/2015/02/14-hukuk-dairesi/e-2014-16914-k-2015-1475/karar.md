@@ -1,0 +1,14 @@
+14. Hukuk Dairesi 2014/16914 E. , 2015/1475 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı vekili tarafından, davalı aleyhine 02.07.2010 gününde verilen dilekçe ile tapu iptali ve tescil istenmesi üzerine yapılan duruşma sonunda; davanın reddine dair verilen 08.10.2013 günlü hükmün Yargıtayca incelenmesi davacı vekili tarafından istenilmekle süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+K A R A R
+Dava, satış vaadi sözleşmesine dayalı tapu iptali ve tescil istemine ilişkindir.
+Davacı, davalı adına tapu tahsis belgeli 2240 ada 15 parsel sayılı taşınmazın 1/2 payının davalı tarafından 29.03.2009 tarihli satış vaadi sözleşmesi ile dava dışı ....'na satışının vaat edildiğini, onun da 18.03.1991 tarihli satış vaadi sözleşmesi ile dava dışı ....'ya satış vaadinde bulunduğunu, ....'nun da 25.07.1991 tarihli satış vaadi sözleşmesi ile taşınmazın 1/2 payını kendisine satmayı vaat ettiğini belirterek imar uygulaması sonucu davalı adına kayıtlı bulunan 4445 ada 16 ve 20 parsel sayılı taşınmazların 1/2'şer payının iptali ile adına tescilini istemiştir.
+Davalı vekili, davanın reddini savunmuştur.
+Mahkemece, davanın reddine karar verilmiştir.
+Hükmü, davacı vekili temyiz etmiştir.
+Kaynağını Borçlar Kanununun 22. maddesinden alan taşınmaz satış vaadi sözleşmeleri, Borçlar Kanununun 213. maddesi ile Türk Medeni Kanununun 706. ve Noterlik Kanununun 89. maddesi hükümleri uyarınca noter önünde re’sen düzenlenmesi gereken, bir başka anlatımla geçerliliği resmi şekil şartına bağlı kılınan, tam iki tarafa borç yükleyen ve kişisel hak sağlayan sözleşme türüdür. Vaat alacaklısı, taşınmaz satış vaadi sözleşmesi ile mülkiyet devir borcu yüklenen satıcıdan edim yerine getirilmediğinde Türk Medeni Kanununun 716. maddesi uyarınca açacağı tapu iptali ve tescil davasında borcun hükmen yerine getirilmesini isteyebilir.
+Somut olayda, dava konusu 2240 ada 15 parsel sayılı taşınmazın imar uygulaması sonucu ifrazından 4445 ada 16 ve 20 parsel sayılı taşınmazların oluştuğu, bu taşınmazların Hazine adına olan tapu kayıtlarının iptali ile hükmen davalı adına tescil edildiği anlaşılmıştır. Davacı, dava konusu taşınmazı geçerli bir temlik sözleşmesi niteliğindeki 25.07.1991 tarihli satış vaadi sözleşmesi ile kendisine satışını vaat eden dava dışı ....'dan temlik almıştır. Bu durumda mahkemece davalı adına tapuda kayıtlı 4445 ada 16 ve 20 parsel sayılı taşınmazların 1/2'şer payının iptali ile davacı adına tesciline karar verilmesi gerekirken yazılı şekilde hüküm kurulması doğru görülmemiştir.
+SONUÇ: Temyiz olunan kararın yukarıda açıklanan nedenlerle BOZULMASINA, peşin yatırılan harcın istek halinde iadesine, kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere, 12.02.2015 arihinde oybirliğiyle karar verildi.
