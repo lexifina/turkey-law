@@ -1,0 +1,8 @@
+16. Hukuk Dairesi 2015/1793 E. , 2015/988 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ : TAPU İPTALİ VE TESCİL
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı; inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ.
+Kadastro sonucu ... Köyü çalışma alanında bulunan 2762 parsel sayılı 38.650,00 metrekare yüzölçümündeki taşınmaz, kazandırıcı zamanaşımı zilyetliği nedeniyle ... adına tespit edilmiş, ancak ..., .... İdaresi ve ... tarafından tespite karşı açılan tespite itiraz davası sonucu ..... Kadastro Mahkemesi'nin 19.08.1960 gün 1958/2246 Esas, 1960/575 Karar sayılı kararı ile "Ölü .... ve .... mirasçıları" adına tesciline karar verilmiş, verilen karar 26.10.1960 tarihinde kesinleşmiştir. Davacılar ... ve müşterekleri, miras yoluyla gelen hakka ve kazandırıcı zamanaşımı zilyetliğine dayanarak tapu iptal ve tescil istemiyle 8.2.2010 tarihinde dava açmışlardır. Mahkemece yapılan yargılama sonunda; davanın reddine karar verilmiş; hüküm, davanın esası yönünden davacı ... ve müşterekleri vekili tarafından, vekalet ücreti yönünden ise davalı ... vekili tarafından tarafından temyiz edilmiştir.
+Dosya içeriğine, toplanan delillere, kararda yazılı gerektirici nedenlere ve kadastro tespitinin kesinleştiği tarih ile dava tarihi arasında 3402 sayılı Kadastro Kanunu'nun 12/3. maddesinde yazılı 10 yıllık hak düşürücü süre geçmiş bulunduğuna göre, yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı bakiye temyiz karar harcının temyiz edenlerden alınmasına, 12.02.2015 gününde oybirliğiyle karar verildi.
