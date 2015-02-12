@@ -1,0 +1,16 @@
+21. Hukuk Dairesi 2014/15843 E. , 2015/2367 K.
+
+"İçtihat Metni"MAHKEMESİ :İş Mahkemesi
+
+K A R A R
+
+01.10.2011 tarihinde yürürlüğe giren 6100 sayılı HMK’nın 321.maddesinin 2.fıkrasına göre; kararın tefhimi için hükme ilişkin tüm hususların gerekçesi ile birlikte açıklanamadığı ve bu nedenle zorunlu olarak hüküm özetinin tefhim edildiği hallerde, gerekçeli kararın en geç bir ay içinde yazılarak tebliğe çıkartılması gerekir. Bu hüküm doğrultusunda, hükme ilişkin tüm hususların gerekçesi ile birlikte tefhim edilmediği hallerde gerekçeli kararın taraflara tebliği zorunludur (Anayasa Mahkemesi Başkanlığı’nın (İkinci Bölüm) 20.03.2014 gün ve 2012/1034 Başvuru sayılı kararı da aynı yöndedir).
+Mahkemece, taraflara tefhim edilen kısa kararda (hüküm özeti) hükmün tüm unsurları yer almakla birlikte kararın gerekçesinin tefhim edilememesi halinde temyiz süresi gerekçeli kararın tebliğinden itibaren başlar. Ancak, hüküm tüm unsurları ve gerekçesi ile birlikte tefhim edilmiş ise artık hükmün HMK’nın 321/2 maddesine göre usulüne uygun ve eksiksiz bir biçimde tefhim edildiği kabul edilir ve temyiz süresi tefhim tarihinden itibaren başlar. 5521 sayılı Kanun‘un 8.maddesinde yer alan ve temyiz süresinin başlangıcına esas alınan tefhim kavramının "hükme ilişkin tüm hususların gerekçesi ile birlikte açıklandığı hal" olarak anlaşılması zorunludur.
+Tarafların, gerekçeli karar tebliğ edilmeden önce, temyiz süre tutum dilekçesi veya gerekçeli temyiz dilekçesi sunmak suretiyle kararı temyiz ettikleri hallerde dahi, kararın gerekçesini dikkate alarak yeni temyiz gerekçelerine dayanmaları mümkün olduğundan, bu gibi hallerde bile gerekçeli kararın taraflara tebliği gerekir.
+Davanın tümden kabulü yada reddi söz konusu olsa bile tarafların kararın gerekçesini temyiz etmekte hukuki yararları bulunabileceğinden, bu gibi durumlarda bile gerekçeli kararın yöntemince taraflara tebliği zorunludur.
+Ayrıca, davalılar vekilinin 14/02/2014 tarihinde temyiz başvuru harcı, tehiri icra karar harcı ve nisbi temyiz harcının 1.067,00 TL’lik kısmını yatırarak hükmü temyiz ettiğinin anlaşılmasına rağmen, karar ve ilam harcının 1/4'ü tutarında alınması gerekli nispi temyiz karar harcının eksik olarak yatırıldığı, dosya içinde yapılan inceleme ve sistem üzerinden yapılan araştırmada nisbi temyiz harcının eksik yatırıldığına dair temyiz edene gerekli harç ve giderlerin yatırılması için mahkemece çıkarılmış bir muhtıranın da bulunamadığı anlaşılmaktadır.
+
+Yukarıda yer alan açıklamalar doğrultusunda;
+1.Mahkemece, varsa davalılar vekilinin temyiz talebine ilişkin eksik yatırılmış temyiz harçlarına dair makbuzun dosyaya eklenmek suretiyle, eksik harcın yatırılmamış olması durumunda ise 6100 sayılı HMK.nun 344, 346 ve 366. maddeleri ile, Hukuk ve Ticaret mahkemeleri Yazı İşleri Yönetmeliğinin 53. maddesi gereğince işlem yapılıp temyiz süresi dolduktan sonra gönderilmesi,
+2.Eksik nispi temyiz karar harcının süresinde yatırılması halinde temyiz eden davalılar vekili tarafından sunulan temyiz dilekçesinin, HUMK'nun 433. maddesi gereğince davacılar vekiline yöntemince tebliğ edilerek, tebligat parçası eklendikten sonra gönderilmesi,
+Dosyanın mahalline GERİ ÇEVRİLMESİNE, 12/02/2015 gününde oybirliğiyle karar verildi.
