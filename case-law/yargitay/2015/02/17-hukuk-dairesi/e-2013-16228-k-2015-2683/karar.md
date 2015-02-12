@@ -1,0 +1,13 @@
+17. Hukuk Dairesi 2013/16228 E. , 2015/2683 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın kabulüne dair verilen hükmün süresi içinde davalı vekili ve davacılar vekili tarafından temyiz edilmesi üzerine dosya incelendi gereği düşünüldü:
+Davacılar vekili, müvekkillerinin desteğinin davalıya zorunlu mali sorumluluk sigortalı aracın sürücüsü iken gerçekleşen kazada öldüğünü açıklayıp ıslah ile artırılan toplam 150.000,00 TL'nin temerrüt tarihinden itibaren avans faizi ile tahsiline karar verilmesini talep etmiştir.
+Davalı vekili, davanın reddini savunmuştur.
+Mahkemece, toplanan deliller ve benimsenen bilirkişi raporuna göre, davanın kabulü ile ... için 7.645,44 TL, ... için 10.764,39 TL, ... için 27.614,82 TL, ... için 103.975,35 TL'nin dava tarihinden itibaren yasal faiz ile tahsiline karar verilmiş; hüküm, davalı vekili ve davacılar vekili tarafından temyiz edilmiştir.
+1-Dosya içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre, davalı vekilinin tüm, davacılar vekilinin aşağıdaki bendin kapsamı dışında kalan sair temyiz itirazlarının reddi gerekmiştir.
+2-Dava, trafik kazasından kaynaklanan maddi tazminat istemine ilişkindir.
+Davalı sigorta şirketi kazaya neden olan aracın trafik sigortacısıdır. 2918 sayılı KTK.nun 99/1. maddeleri ile Zorunlu Mali Sorumluluk Sigorta Poliçesi Genel Şartları`nın B.2. maddesi uyarınca rizikonun, bilgi ve belgeleri ile birlikte sigortacıya ihbar edildiği tarihten itibaren 8 iş
+günü içinde sigortanın tazminatı ödeme yükümlülüğü bulunmakta, bu sürenin sonunda ödememe halinde temerrüt gerçekleşmektedir. Somut uyuşmazlıkta, davalı sigorta şirketine başvuruda bulunulduğu anlaşıldığından davalı sigorta şirketine başvurunun tebliğine ilişkin belgenin istenip, ibraz edildiğinde tespit edilecek tarihe 8 iş günü eklenmek suretiyle bulunacak tarihten itibaren davalı sigorta şirketinin faizden sorumlu tutulması, başvuru yoksa en erken dava tarihinde temerrüde düşürüldüğünün kabulü ile, dava tarihinden itibaren faizden sorumluluğuna hükmedilmesi gerekirken, yazılı şekilde eksik inceleme ile karar verilmesi doğru görülmemiştir.
+SONUÇ : Yukarıda (1) nolu bentte açıklanan nedenlerle, davalı vekilinin tüm, davacılar vekilinin sair temyiz itirazının reddine, (2) nolu bentte açıklanan nedenlerle davacılar vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA, aşağıda dökümü yazılı 7.684,85 TL kalan harcın temyiz eden davalıdan alınmasına, peşin alınan harcın istek halinde temyiz eden davacılara geri verilmesine 12.02.2015 gününde oybirliğiyle karar verildi.
