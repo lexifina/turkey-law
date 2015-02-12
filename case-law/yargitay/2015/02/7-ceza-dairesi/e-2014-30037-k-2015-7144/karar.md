@@ -1,0 +1,8 @@
+7. Ceza Dairesi 2014/30037 E. , 2015/7144 K.
+
+"İçtihat Metni"MAHKEMESİ : Asliye Ceza Mahkemesi
+SUÇ : 5015 sayılı Yasa'ya aykırılık
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Sanık... hakkında verilen hükmün açıklanmasının geri bırakılması kararına yönelik olarak yapılan itiraz üzerine merciince itirazın reddedildiği, ...Ağır Ceza Mahkemesinin 22.10.2012 tarih 2012/1568 D.iş sayılı kararına yönelik bir temyiz de olmadığı anlaşılmakla...Piyasası Düzenleme Kurumu vekilinin sanık ... hakkında kurulan hükme yönelik temyiz isteminin incelenmesinde;
+Kaçağa konu eşyanın, gümrük kapısından veya sınırdan yurda sokulmak istenirken ya da hemen sonrasında veya bu eylemlerin kesintiye uğramadan devamı sırasında yakalanması halinde, eyleminin 5607 sayılı Kaçakçılıkla Mücadele Kanunu kapsamında kalacağı ve buna göre suç tarihinde gözetleme timi tarafından 6-7 nolu hudut kazıkları arasında (64460 - 07700) bölgesindeki araçta 575 litre kaçak akaryakıt ele geçirilmesi karşısında, kaçakçılık suçunun kesintisiz devamı sırasında dava konusu eşyanın yakalandığı ve sanığa atılı eylemin bir bütün halinde 5607 sayılı Kaçakçılıkla Mücadele Kanunu'nun 3/1-2. cümle maddesi kapsamında kalabileceği cihetle, davaya katılma hakkının Gümrük İdaresi'ne ait olacağı, dolayısıyla suçtan doğrudan zarar görmeyen ...Piyasası Düzenleme Kurumunun davaya katılma ve hükmü temyize yetkisi olmadığından Enerji Piyasası Düzenleme Kurumu vekilinin temyiz isteğinin 5320 sayılı Yasa'nın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 317. maddesi uyarınca REDDİNE, 12.02.2015 tarihinde oybirliğiyle karar verildi.
