@@ -1,0 +1,4 @@
+17. Hukuk Dairesi 2014/16396 E. , 2015/2650 K.
+
+"İçtihat Metni"Davacı .... ile davalılar ..., ... ve ... arasındaki dava hakkında ... Asliye Hukuk Mahkemesinden verilen 08.05.2012 gün ve 2008/194 - 2012/323 sayılı hüküm dairemizin 07.04.2014 gün ve 2012/15629 – 2014/5145 sayılı kararı ile bozulmasına karar verilmiş olup, süresi içinde davalı ... vekili tarafından kararın düzeltilmesi istenilmiş olmakla dosya incelendi, gereği düşünüldü:
+Dosya içeriğine, Yargıtay ilamında benimsenen gerektirici sebeplere göre 6100 sayılı HMK.nun geçici 3. maddesinin 2. fıkrası delaletiyle 1086 sayılı HUMK.nun 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteğinin REDDİNE, aynı Yasanın 442. maddesi uyarınca 251,00 TL para cezasının davalı ... 'den alınarak Hazineye gelir kaydettirilmesine ve aşağıda dökümü yazılı 5,20 TL kalan red harcının karar düzeltme isteyen davalı ...'den alınmasına 12.02.2015 tarihinde oybirliğiyle karar verildi.
