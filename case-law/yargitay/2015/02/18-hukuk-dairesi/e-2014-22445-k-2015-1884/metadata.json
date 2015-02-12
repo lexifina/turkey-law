@@ -1,0 +1,15 @@
+{
+  "court": "Yargıtay",
+  "chamber": "18. Hukuk Dairesi",
+  "chamber_as_listed": "18. Hukuk Dairesi",
+  "esas_no": "2014/22445",
+  "karar_no": "2015/1884",
+  "decision_date": "2015-02-12",
+  "source_system": "Yargıtay Karar Arama",
+  "source_url": "https://karararama.yargitay.gov.tr/getDokuman?id=187037200",
+  "source_id": "187037200",
+  "source_sha256": "13a6787e4ae2fd961ea9bd0cb4bcfc02190a4ec9077e2641b9427b59593ead3a",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row yargitay:187037200)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published by the Yargıtay (names replaced by \"...\")"
+}
