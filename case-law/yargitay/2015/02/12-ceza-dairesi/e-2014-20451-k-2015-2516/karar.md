@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2014/20451 E. , 2015/2516 K.
+
+"İçtihat Metni"Mahkemesi :Sulh Ceza Mahkemesi
+Suç : Taksirle Yaralama
+Hüküm : Düşme
+
+Taksirle yaralama suçundan sanıklar hakkında açılan davaların düşürülmesine ilişkin hükümler, katılanlar vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+24.07.2008 günü ....Belediyesi tarafından yapılan sünnet programında katılan...'in sanık doktor ... başkanlığındaki ekip tarafından sünnetinin yapıldığı, 4 gün sonra yapılan kontrolde bir olumsuzluk olmaması nedeniyle katılanın pansumanının dışarıda yapılabileceğinin bildirilmesi üzerine 8. gün katılanın götürüldüğü sağlık ocağında pensinin uç tarafında oluşan morluk nedeniyle hastaneye sevkinin sağlandığı ve ... ve ... hastanelerinde muayene ve tedavi edilen katılanın sünnet işlemine bağlı olarak gelişen nekroz sonucu penisinin ucunun düşmesi sonucu yaralanması ile sonuçlanan olayda;
+Katılanlar tarafından sanıklar ve sanıkların bağlı bulunduğu...Hizmetleri Ltd Şti aleyhine ...1.Asliye Hukuk Mahkemesinin 2009/150 Esas (....Asliye Hukuk Mahkemesi 2013/44 esas) sayılı dosyası ile tazminat davası açılmış olmakla; TCK'nın 73 maddesine göre şikayet süresi için öngörülen 6 aylık sürenin fiili ve faili öğrenme tarihinden itibaren başlayacağı, sünnet işlemi 24/07/2008 günü yapılmış ise de, işlem sonucu meydana gelen zararın ne zaman öğrenildiğinin net olarak saptanmasından sonra şikayetin süresinde olup olmadığının belirlenmesi gerektiği, bu kapsamda sanıklar aleyhine açılmış tazminat dava dosyası getirtilerek dava dilekçesi içeriğinden katılanların şikayetçi olup olmadıklarının tespitinden sonra sanıkların hukuki durumunun tayin ve takdiri gerekirken, eksik inceleme ile yazılı şekilde karar verilmesi,
+Kanuna aykırı olup, katılanlar vekilinin itirazları bu nedenle yerinde görüldüğünden, 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK’un 321. maddesi uyarınca, hükmün isteme uygun olarak BOZULMASINA, 12/02/2015 tarihinde oybirliğiyle karar verildi.
