@@ -1,0 +1,4 @@
+10. Hukuk Dairesi 2014/27174 E. , 2015/2213 K.
+
+"İçtihat Metni"..... adına Av. ..... 1-... adına Av. ..... 2-..... aralarındaki dava hakkında . İş Mahkemesi'nden verilen 21.10.2014 günlü ve 2011/935-2014/833 sayılı hükmün, davalı Kurum avukatı tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Gıyabi hükmün davalı ......'ye tebliğinde yalnızca gazete ilanıyla yetinilmiş olup, ayrıca mahkeme ilan tahtasına asılması yoluyla da ilan edilmesi 7201 sayılı Yasa'nın 29. maddesi gereğidir. Noksan kalan bu askı ilanının yapılması, bunu gösterir tutanak düzenlenmesi, Tebligat Kanunu'nun Uygulanmasına Dair Yönetmelik'in 49 vd. maddelerinde öngörülen süreler geçtikten sonra dosyanın Yargıtay incelemesine gönderilmesi için mahalline GERİ ÇEVRİLMESİNE, 13.02.2015 gününde oybirliğiyle karar verildi.
