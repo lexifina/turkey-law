@@ -1,0 +1,6 @@
+10. Hukuk Dairesi 2014/27172 E. , 2015/2194 K.
+
+"İçtihat Metni"..... adına Av. .... ile 1-.... adına Av. ..... 2- ... adına Av. .... aralarındaki dava hakkında Asliye (İş) Mahkemesinden verilen 16.10.2014 günlü ve 2011/230-2014/1027 sayılı hükmün, temyizen incelenmesi davalı Kurum vekili tarafından istenilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+1) Gıyabi hükmün, aleyhine hüküm kurulan davalı .... adına Av. .....'a tebliğ edildiği ancak anılan avukata vekaletname veya yetki belgesi aslı ya da onaylı örneğinin dosya içerisinde bulunmadığı anlaşılmaktadır.
+Hal böyle olunca, öncelikle anılan avukattan kesin süre içeren muhtıra ile vekaletname/yetki belgesi ibrazı istenmeli, vekaletname/yetki belgesi ibrazı halinde aynen; ibraz edilmemesi halinde ise, gıyabî hükmün, davalı .....'a yöntemince tebliğ edilerek, temyiz süresi geçtikten ve gerektiğinde 01.10.2011 tarihinde yürürlüğe giren 6100 sayılı Hukuk Muhakemeleri Kanunu’nun geçici 3. maddesi yollaması ile 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu'nun 432. maddesindeki prosedür işletildikten sonra gönderilmek üzere,
+2) Gelir bağlama kararı davalı Kurumdan celbedilerek eklendikten sonra gönderilmek üzere, dosyanın mahalline GERİ ÇEVRİLMESİNE, 13.02.2014 gününde oybirliğiyle karar verildi.
