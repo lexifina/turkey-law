@@ -1,0 +1,7 @@
+1. Ceza Dairesi 2014/6301 E. , 2015/655 K.
+
+"İçtihat Metni" Ağır Ceza Mahkemesi
+SUÇ : Kasten öldürmeye teşebbüs
+
+1-Dosya kapsamına göre; sanığın mağdura tabanca ile birden fazla ateş ederek umblikus 5 cm distalde mermi giriş deliği, skrotum altta solda 2 adet mermi giriş ve çıkış deliği, penis ucunda kurşun sıyrığı oluşturup hayati tehlike yaratmayacak şekilde yaraladığı olayda; suça teşebbüs hükümlerini düzenleyen 9-15 yıl arasında hapis cezası öngören TCK’nun 35.maddesinin uygulanması sırasında meydana gelen zarar ve tehlikenin ağırlığı dikkate alınarak alt ve üst sınırlar arasında makul bir ceza tayini yerine hiç isabet bulunmayan olaylarda uygulama olanağı bulunan 9 yıl hapis cezası tayin edilerek sanığa eksik ceza tayini aleyhe temyiz bulunmadığından bozma nedeni yapılmamıştır.
+2-Toplanan deliller karar yerinde incelenip, sanık Nail’in katılan Hakan’a yönelik kasten öldürmeye teşebbüs suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suç niteliği tayin, takdire ilişen cezayı azaltıcı sebebin niteliği ve derecesi takdir kılınmış, savunmaları inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre bozmaya uyularak verilen hükümde eleştiri nedeni dışında bir isabetsizlik görülmemiş olduğundan, sanık müdafıinin bir nedene dayanmayan ve yerinde görülmeyen sair temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün tebliğnamedeki düşünceye uygun olarak (ONANMASINA), 13/02/2015 tarihinde oybirliği ile karar verildi.
