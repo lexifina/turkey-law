@@ -1,0 +1,12 @@
+23. Hukuk Dairesi 2014/7487 E. , 2015/875 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki yargılamanın yenilenmesi davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı talebin reddine yönelik olarak verilen hükmün davacı-karşı davalı vekilince duruşmalı olarak temyiz edilmesi üzerine ilgililere çağrı kağıdı gönderilmişti. Belli günde davacı-karşı davalı vekili avukat ... ile davalı-karşı davacı vekili avukat ... gelmiş olduğundan duruşmaya başlanarak hazır bulunan avukatların sözlü açıklamaları dinlenildikten ve temyiz dilekçesinin süresinde olduğu anlaşıldıktan sonra dosya incelendi, gereği konuşulup düşünüldü.
+- KARAR -
+Davacı vekili, taraflar arasında arsa payı karşılığı inşaat sözleşmesi bulunduğunu, sözleşmenin mahkeme kararıyla geriye etkili feshedildiğini ve davalı yüklenici lehine hesaplanan imalat bedelinin davacı arsa sahibinden tahsiline karar verildiğini, kararın kesinleştiğini, ancak daha sonra alınan teknik raporlarda, imalatın sağlam olmadığının tespit edildiği ve ... nca yıkım kararı alındığını ileri sürerek, yargılamanın yenilenmesi ile kesinleşen ilamda imalat bedelinin tahsiline yönelik kararın iptalini talep ve dava etmiştir.
+Mahkemece, yapılan inşaatın sağlam olmadığının, fesih ve imalat bedelinin tahsiline ilişkin kesinleşen davada da ileri sürülebileceği halde, bu hususun ileri sürülmediği,eldeki davaya dayanak olarak sunulan teknik raporun, davacının talebi ile alındığı ve HMK'nın 375. maddesindeki yargılamanın yenilenmesi sebeplerinin bulunmadığı gerekçesiyle, davanın reddine karar verilmiştir.
+Karar, davacı-karşı davalı vekili tarafından temyiz edilmiştir.
+Dosyadaki yazılara, kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına ve özellikle, davadaki talebin 1086 sayılı HUMK'nın 445. maddesinde tahdidi olarak sayılan nedenlerden hiçbirisine uymaması nedeniyle davacı vekilinin temyiz itirazları yerinde görülmemiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, davacı-karşı davalı vekilinin tüm temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenden alınmasına, 1.100,00 TL duruşma vekalet ücretinin davacıdan alınarak, Yargıtay duruşmasında vekille temsil olunan davalıya verilmesine, kararın tebliğinden itibaren 15 gün içerisinde karar düzeltme yolu açık olmak üzere, 13.02.2015 tarihinde oybirliğiyle karar verildi.
