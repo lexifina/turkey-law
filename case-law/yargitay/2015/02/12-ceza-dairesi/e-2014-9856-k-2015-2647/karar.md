@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2014/9856 E. , 2015/2647 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm : TCK'nın 85/2, 62/1, 50/4, 52/(2)-4, 53/6, 63 maddeleri
+gereğince mahkumiyet
+
+Taksirle öldürme suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafinin kusura ilişkin sair temyiz itirazlarının reddine, ancak;
+Sanık hakkında hükmolunan hapis cezasının adli para cezasına çevrilmesi sırasında adli para cezasının belirlenmesine esas tam gün sayısının gösterilmemesi, hapis cezasının adli para cezasına çevrilmesine yasal dayanak oluşturan TCK'nın 50/4-1.a maddesinin eksik gösterilmesi, keza adli para cezasının gün karşılığının belirlenmesine yasal dayanak oluşturan TCK'nın 52/2. maddesinin gösterilmemesi suretiyle CMK'nın 232/6. maddesine ve TCK'nın 50/1-a, 52/2-3 maddelerine aykırı davranılması,
+Kanuna aykırı olup, hükmün bu nedenle 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA; ancak, yeniden yargılamayı gerektirmeyen bu hususta, aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden; hükmün 3. bendinin hükümden çıkartılarak yerine “Sanığa verilen hapis cezasının, kişiliğine, sosyal ve ekonomik durumuna, yargılama sürecinde duyduğu pişmanlığa ve suçun işlenmesindeki özelliklere göre TCK'nın 50/4-1.a maddesi uyarınca adli para cezasına çevrilmesine, TCK'nın 52/3. maddesi uyarınca adli para cezasının belirlenmesine esas tam gün sayısının 1215 tam gün olarak belirlenmesine; sanığın, maddi ve şahsi diğer halleri, paranın satın alma gücünde meydana gelen azalma dikkate alınarak TCK'nın 52/2 maddesi uyarınca bir gün karşılığı adli para cezasının takdiren 25-TL olarak hesabıyla 30.375-TL adli para cezası ile cezalandırılmasına” ibaresinin yazılması suretiyle, sair yönleri usul ve kanuna uygun bulunan hükmün isteme uygun olarak DÜZELTİLEREK ONANMASINA, 16.02.2015 tarihinde oybirliğiyle karar verildi.
