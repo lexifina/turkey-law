@@ -1,0 +1,14 @@
+12. Ceza Dairesi 2014/13258 E. , 2015/2693 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Dava : Koruma Tedbirleri Nedeniyle Tazminat
+Hüküm : 1.004,64 TL maddi, 585 TL manevi tazminatın
+davalıdan alınarak davacıya verilmesine
+
+Davacının tazminat talebinin kısmen kabulüne ilişkin hüküm, davalı vekili, davacı vekili ve mahalli Cumhuriyet Savcısı tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Yapılan incelemeye, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre mahalli Cumhuriyet Savcısı, davalı vekili ve davacı vekilinin yerinde görülmeyen sair temyiz itirazlarının reddine, ancak;
+1- Tazminat davasının dayanağı olan ceza dosyasında davacının fiilen tutuklu kaldığı 38 gün için geçerli olan net asgari ücret üzerinden hesaplanacak 979,146 TL’nin maddi tazminat olarak ödenmesine karar verilmesi gerekirken, tutukluluk süresinin mahkemece belirleneceği dikkate alınmadan, tutukluluk süresini 39 gün olarak belirleyen bilirkişi raporunun hükme esas alınması suretiyle 1.004,64 TL'nin maddi tazminat olarak ödenmesine karar verilmesi,
+2- Manevi tazminat miktarı belirlenirken objektif bir kriter olmamakla birlikte, hükmedilecek manevi tazminatın davacının sosyal ve ekonomik durumu, üzerine atılı suçun niteliği, tutuklanmasına neden olan olayın cereyan tarzı, tutuklu kaldığı süre, tazminat davasının kesinleştiği tarihe kadar davacının elde edeceği parasal değer ve benzeri hususlar da gözetilmek suretiyle, hakkaniyet ölçüsünü aşmayacak bir şekilde, hak ve nasafet kurallarına uygun makul bir miktar olarak tayin ve tespiti gerekirken, davacının tutuklu kaldığı süre dikkate alındığında hükmedilen manevi tazminat miktarının bu ölçülere uymayıp eksik tayini,
+3- Yasal faizin tutuklama tarihinden itibaren talep edilmiş olmasına rağmen kabul edilen maddi ve manevi tazminat miktarlarına dava tarihinden itibaren yasal faize hükmedilmesi,
+4-Dairemizce yapılan temyiz incelemeleri sırasında aynı konu ve haksız tutuklama nedenine dayalı olarak birden fazla davanın açıldığının tespit edildiğinin anlaşılması karşısında; hazine zararına yol açan mükerrer davalara ilişkin ödemelerin önlenmesinin temini ve kamu kaynaklarının etkili, verimli ve hukuka uygun kullanılması bakımından, aynı konu ve haksız tutuklama nedenine dayalı açılmış dava olup olmadığının ilgili birimlerden sorulup, Ulusal Yargı Ağı Sistemi (UYAP) üzerinden de araştırılarak tespit edilmesi gerektiğinin gözetilmemesi,
+Kanuna aykırı olup, mahalli Cumhuriyet Savcısı, davacı vekili ve davalı vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden hükmün bu sebeplerden dolayı 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'nın 321. maddesi gereğince isteme uygun olarak BOZULMASINA, 16.02.2015 tarihinde oybirliğiyle karar verildi.
