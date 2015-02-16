@@ -1,0 +1,7 @@
+5. Ceza Dairesi 2015/1878 E. , 2015/7024 K.
+
+"İçtihat Metni"Tebliğname No : 5 - 2014/302902
+
+Nitelikli hırsızlık ve konut dokunulmazlığının ihlali suçlarından sanık A.. K.. ve suç ortaklarının yapılan yargılanmaları sırasında; Gaziantep 7. Asliye Ceza Mahkemesiyle Nizip 1. Asliye Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+Gaziantep 7. Asliye Ceza Mahkemesinin tefrikten sonraki 04/06/2014 gün ve 2014/304 E. 2014/282 K. sayılı yetkisizlik kararının birleştirme uyuşmazlığı niteliğinde olduğu gözetilerek;
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine ve iddianamede olayın anlatılış biçimine göre her iki mahkemenin dava dosyaları arasında sanıkları ve suçları yönünden şahsi, hukuki ve fiili irtibat bulunduğu anlaşılmakla, davaların birlikte yürütülmesinde yarar görüldüğünden Nizip 1. Asliye Ceza Mahkemesinin 2009/411 Esas sayılı dava dosyası ile Gaziantep 7. Asliye Ceza Mahkemesinin 2009/742 ve 2014/304 Esas sayılı dava dosyalarının BİRLEŞTİRİLMESİNE, Nizip 1. Asliye Ceza Mahkemesinin 28/02/2014 gün ve 2009/411 E. 2014/273 K. sayılı birleştirme kararının kaldırılmasına, yargılamanın Nizip 1. Asliye Ceza Mahkemesi dosyası üzerinden yürütülmesine, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 16/02/2015 tarihinde oybirliğiyle karar verildi.
