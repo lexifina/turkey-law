@@ -1,0 +1,13 @@
+15. Ceza Dairesi 2013/7612 E. , 2015/20482 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+HÜKÜM : Beraat
+
+Dosya incelenerek gereği düşünüldü;
+Dolandırıcılık suçunun oluşabilmesi için; failin bir kimseyi, kandırabilecek nitelikte hileli davranışlarla hataya düşürüp, onun veya başkasının zararına, kendisine veya başkasına yarar sağlaması gerekmektedir.
+Hile nitelikli bir yalandır. Fail tarafından yapılan hileli davranış belli oranda ağır, yoğun ve ustaca olmalı, sergileniş açısından mağ...n inceleme olanağını ortadan kaldıracak nitelikte bir takım hareketler olmalıdır. Kullanılan hileli davranışlarla mağdur yanılgıya düşürülmeli ve bu yanıltma sonucu yalanlara inanan mağdur tarafından sanık veya bir başkasına haksız çıkar sağlanmalıdır.
+Hilenin kandırıcı nitelikte olup olmadığı olaysal olarak değerlendirilmeli,olayın özelliği, fiille olan ilişkisi, mağ...n ...mu, kullanılmışsa gizlenen veya değiştirilen belgenin nitelikleri ayrı ayrı nazara alınmalıdır.
+Katılanın internette iş ilanı görmesi nedeniyle, ... Psikolojik Danışma Merkezi sahibi olduğunu belirten sanığa müracaatta bulunduğunu, sanığın kendisini görüşmeye çağırması üzerine sağlık raporu, sabıka kaydı, üniversite bitirme belgesi, fotoğraf gibi belgeleri de temin ederek sanığa verdiği, sanığın işe alma vaadiyle katılandan almış olduğu belgeyi aynı işi yapan bir başka şirkete para karşılığı vermek suretiyle, başkasının zararına kendi adına haksız kazanç sağladığı iddia olunan olayda; gerçeğin kuşkuya yer bırakmayacak şekilde tespiti bakımından, sanığın, katılana ait diploma ve sair belgelerini katılanın rızası dışında verdiği ve orada sigorta bildirimi ve kaydı yapılmak sureti ile çalışmış gösterildiği iddia edilen ... Sağlık Hizmetleri Ltd. Şti. yetkilisi olan ve soruşturma aşamasında şüpheli sıfatı ile savunması alınan ...mru'nun beyan içeriği ve ....Başsavcılığının 23/03/2010 tarihli cevabi müzekkere içeriğine göre; katılanın iddialarına ilişkin olarak ...Başsavcılığı
+tarafından yürütülen 2008/12015 sayılı soruşturma dosyasının akıbeti araştırılarak, sonucuna göre dava açılmışsa ilgili mahkemeden dava dosyası, dava açılmamışsa ilgili soruşturma evrakları getirtilerek incelenip, ... Sağlık Hizmetleri Ltd. Şti.'nin yetkilisi olduğu anlaşılan ...'nun olaya ilişkin olarak tanık sıfatı ile dinlenilerek, sonucuna göre sanığın hukuki ...munun takdir ve tayini gerektiği gözetilmeden eksik inceleme ile yazılı şekilde hüküm kurulması,
+Bozmayı gerektirmiş, katılan vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden hükmün 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi gereğince BOZULMASINA, 16.02.2015 tarihinde oybirliğiyle karar verildi.
