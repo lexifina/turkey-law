@@ -1,0 +1,13 @@
+5. Hukuk Dairesi 2014/25734 E. , 2015/2495 K.
+
+"İçtihat Metni"MAHKEMESİ : Cizre Asliye Hukuk Mahkemesi
+TARİHİ : 10/03/2014
+NUMARASI : 2013/149-2014/193
+
+Taraflar arasındaki 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 19.maddesi uyarınca kamulaştırma bedelinin mahkemece tesbiti ve taşınmazların davacı idare adına tescili davasından dolayı yapılan yargılama sonunda: Davanın kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca incelenmesi, davacı idare vekilince verilen dilekçe ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+- K A R A R -
+Dava, 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 19.maddesi uyarınca kamulaştırma bedelinin mahkemece tesbiti ve taşınmazların davacı idare adına tescili istemine ilişkindir.
+Davacı idare, tapuda kayıtlı olmayan dava konusu taşınmazın 3402 sayılı Kadastro Kanununun 16.maddesinde sayılan kamu mallarından olmadığını tespit etmiş, taşınmazları zilyetlikle iktisap iddiasında bulunan davalının zilyetliğine mahkemece gazete ile yapılan ilan tarihinden itibaren 30 gün içinde Hazine veya üçüncü bir kimse tarafından itiraz edilmemiştir.
+Mahkemece bilirkişi incelemeleri yaptırılmıştır. Alınan rapor yasa hükümlerine uygundur.
+Taşınmazın tarım arazisi niteliğinde kabulü ile olduğu gibi kullanılması halinde getireceği net geliri üzerinden bilimsel yolla değerinin tesbit edilmesinde; üzerinde bulunan ağaçlara yaş, cins ve verim durumlarına göre değer biçilmesinde ve tespit edilen bedelin bloke ettirilerek hükmün kesinleşmesi beklenmeden 2942 sayılı Kamulaştırma Kanununun 19/6. maddesi uyarınca zilyede ödenmesine, kamulaştırma bedelinin davalıya ödenmesi için ilgili bankaya, göl alanı olarak tescil ve terkin için de Tapu Sicil Müdürlüğü’ne müzekkere yazılmasına karar verilmesinde bir isabetsizlik görülmemiştir.
+Davacı idare vekilinin temyiz itirazları yerinde olmadığından usul ve yasaya uygun hükmün ONANMASINA, peşin alınan temyiz ve temyize başvurma harçlarının Hazineye irad kaydedilmesine, 16.02.2015 gününde oybirliğiyle karar verildi.
