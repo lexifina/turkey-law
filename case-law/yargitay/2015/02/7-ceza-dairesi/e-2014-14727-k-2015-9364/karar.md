@@ -1,0 +1,15 @@
+7. Ceza Dairesi 2014/14727 E. , 2015/9364 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 4733 sayılı Yasa'ya aykırılık
+HÜKÜM : Hükümlülük, erteleme ve müsadere
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Sair temyiz itirazları yerinde görülmemiş ise de;
+1- 5237 sayılı TCK.nun 51/7.maddesi gereğince sanığın denetim süresi içinde kasıtlı bir suç işlemesi halinde; ertelenen cezanın kısmen veya tamamen infaz kurumunda çektirilmesine karar verilmesi gerektiği halde infazı kısıtlayacak şekilde sanığın denetim süresi içerisinde kasıtlı bir suç işlemesi halinde ertelenen cezanın tamamen infaz kurumunda çektirilmesine karar verilmesi,
+2- Kısa süreli olmayan hapis cezası ertelenen sanık hakkında TCK.nun 53/3. fıkrası gereğince kendi altsoyu dışındaki kişiler yönünden TCK.nun 53/1-c bendindeki hak yoksunluklarının uygulanmasına karar verilmesi gerektiği gözetilmeden yazılı şekilde hüküm kurulması,
+3- Suçtan doğrudan doğruya zarar görmeyen ve katılma hakkı bulunmayan Gümrük İdaresi'nin davaya katılan olarak kabul edilip lehine vekalet ücreti hükmedilmesi,
+4- Dava konusu eşyanın müsaderesi ile yetinilmesi gerekirken söz konusu eşyanın 4733 sayılı Yasa'nın 8/4.maddesi uyarınca imha suretiyle tasfiyesine hükmedilmesi,
+Yasaya aykırı sanığın temyiz itirazları bu itibarla yerinde görüldüğünden ve bu husus yeniden yargılamayı gerektirmediğinden, 5320 sayılı Yasa'nın 8/1.maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK.nun 322. maddesi uyarınca, hükmün ertelemeye ilişkin bölümünden “5237 sayılı TCK’nun 51/2 maddesi uyarınca sanığın denetim süresi içinde kasıtlı bir suç işlemesi veya kendisine yüklenen yükümlülüklere uymamakta ısrar etmesinde ertelenen cezanın tamamen infaz kurumunda çektirilmesine,” fıkrasının çıkarılarak yerine "5237 sayılı TCK’nun 51/7. maddesi uyarınca sanığın denetim süresi içinde kasıtlı bir suç işlemesi halinde cezanın kısmen veya tamamen kurumunda çektirilmesine" cümlesinin eklenmesi,
+Hüküm fıkrasının 5237 sayılı TCK.nun 53. maddesinin uygulanmasına ilişkin bölümünün çıkarılarak yerine "Sanığın TCK.nun 53/1. maddesinin a- b-d bentlerinde belirtilen haklardan TCK.nun 53/2. maddesi gereğince hapis cezasının infazı tamamlanıncaya kadar yoksun bırakılmasına, 5237 sayılı TCK.nun 53/1-c bendinde belirtilen hak yoksunluklarının aynı yasanın 53/3.maddesi gereğince kendi altsoyları yönünden uygulanmamasına, altsoyları haricindeki kişiler yönünden ise 53/1-c bendinde belirtilen hak yoksunluklarının hapis cezasının infazı tamamlanıncaya kadar uygulanmasına, TCK.nun 53/1-e bendinin ise uygulanmasına yer olmadığına," ibaresinin yazılması,
+Hüküm fıkrasından Gümrük İdaresi lehine hükmedilen vekalet ücretini düzenleyen fıkra ile müsadere fıkrasından "...ve 4733 sayılı Yasa'nın 8/4.maddesi gereğince imha suretiyle tasfiyesine" ibaresinin çıkarılması ve diğer yönlerinin aynen bırakılması suretiyle hükmün DÜZELTİLEREK ONANMASINA, 16.02.2015 günü oybirliğiyle karar verildi.
