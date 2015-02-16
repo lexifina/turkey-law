@@ -1,0 +1,18 @@
+5. Hukuk Dairesi 2014/28072 E. , 2015/2275 K.
+
+"İçtihat Metni"MAHKEMESİ : Sorgun 1. Asliye Hukuk Mahkemesi
+TARİHİ : 09/05/2013
+NUMARASI : 2012/546-2013/318
+
+Taraflar arasındaki 4650 sayılı Yasa ile değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesi uyarınca kamulaştırma bedelinin tespiti ile kamulaştırılan taşınmazın davacı idare adına tescili davasının kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca DÜZELTİLEREK ONANMASI hakkında Daireden çıkan kararı kapsayan 25.02.2014 gün ve 2013/22348 Esas - 2014/4753 Karar sayılı ilama karşı davalı vekilince verilen dilekçe ile karar düzeltilmesi istenilmiş olmakla dosyadaki belgeler okunup gereği görüşülüp düşünüldü:
+Dava, 4650 sayılı Yasa ile değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesi uyarınca kamulaştırma bedelinin tespiti ile kamulaştırılan taşınmazın davacı idare adına tescili istemine ilişkin olup, mahkemece davanın kabulüne dair verilen karar Dairemizce düzeltilerek onanmış, bu karara karşı davalı vekilince karar düzeltme isteğinde bulunulmuştur.
+Dosyada bulunan kanıt ve belgelerden dava konusu taşınmazın arsa vasfında olduğu anlaşılmış olup, hükmün bu gerekçe ile bozulması gerekirken, Dairemizce düzeltilerek onandığı anlaşıldığından;
+Davalı vekilinin karar düzeltme talebinin kabulüne, Dairemizin 25.02.2014 gün ve 2013/22348 - 2014/4753 sayılı düzeltilerek onama ilamının kaldırılmasına karar verildikten sonra yapılan incelemede;
+Dava, 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesi uyarınca kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davacı idare adına tescili istemine ilişkindir.
+Mahkemece, davanın kabulüne karar verilmiş; hüküm, davalı vekilince temyiz edilmiştir.
+Bilirkişi incelemesi yaptırılmıştır.Alınan raporlar geçersizdir. Şöyle ki;
+1)Dosyada bulunan kanıt ve belgeler dikkate alındığında, dava konusu taşınmaz arsa vasfındadır.
+Bu itibarla, taraflara dava konusu taşınmaza yakın bölgelerden ve yakın zaman içinde satışı yapılan benzer yüzölçümlü satışları bildirmeleri için imkan tanınması, lüzumu halinde re'sen emsal celbi yoluna gidilmesi, dava konusu taşınmazın, değerlendirme tarihi itibariyle, emsal alınacak taşınmazın ise satış tarihi itibariyle imar ya da kadastro parselleri olup olmadığı ilgili Belediye Başkanlığı ve Tapu Sicil Müdürlüğünden sorulması, ayrıca dava konusu taşınmazın; imar planındaki konumu, emsallere olan uzaklığını da gösterir krokisi ve dava konusu taşınmaz ile emsal taşınmazların re'sen belirlenin vergi değerleri ve emsal taşınmazların satış akit tablosu getirtilerek, dava konusu taşınmazın değerlendirmeye esas alınacak emsallere göre ayrı ayrı üstün ve eksik yönleri ve oranları açıklanmak suretiyle yapılacak karşılaştırma sonucu değerinin belirlenmesi bakımından, yeniden oluşturulacak bilirkişi kurulu marifetiyle mahallinde keşif yapılarak alınacak rapor sonucuna göre hüküm kurulması gerekirken, taşınmazı tarım arazisi olarak kabul ederek değer belirleyen rapora göre hüküm kurulması,
+2)2942 sayılı Kamulaştırma Kanununun 10. maddesine 6459 sayılı Yasa'nın 6. maddesi ile eklenen hüküm uyarınca, dava dört ay içerisinde sonuçlandırılamadığından, acele el koyma kararından sonra davalı adına bankaya bloke edilen miktarın tespit edilen kamulaştırma bedelinden mahsubundan sonra kalan fark bedele 07.04.2013 tarihinden itibaren faiz yürütülmemiş olması,
+Doğru görülmemiştir.
+Davalı vekilinin temyiz itirazları yerinde olduğundan hükmün açıklanan nedenlerle H.U.M.K.nun 428. maddesi gereğince BOZULMASINA, karar düzeltme harcının istenildiğinde davalıya iadesine, davacı idareden peşin alınan temyiz harcının istenildiğinde iadesine ve temyize başvurma harcının Hazineye irad kaydedilmesine, 16.02.2015 gününde oybirliğiyle karar verildi.
