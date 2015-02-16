@@ -1,0 +1,11 @@
+11. Ceza Dairesi 2013/3649 E. , 2015/16170 K.
+
+"İçtihat Metni"Tebliğname No : 11 - 2011/86824
+MAHKEMESİ : Bursa 15. Asliye Ceza Mahkemesi
+TARİHİ : 09/12/2009
+NUMARASI : 2009/377 (E) ve 2009/1426 (K)
+SUÇ : Resmi belgede sahtecilik
+
+1 - Ayrıntıları Ceza Genel Kurulunun 14.10.2003 gün ve 232-250 sayılı, 09.10.2012 gün 2011/8-335 Esas 2012/1804 sayılı kararlarında da açıklandığı üzere sahtecilik suçlarında, belgenin nesnel olarak aldatıcılık yeteneğinin bulunması ve aldatma keyfiyetinin belgeden objektif olarak anlaşılması gerektiği, muhatabın hatasından, dikkatsizlik veya özensizliğinden kaynaklanan fiili iğfalin, aldatma yeteneğinin varlığını göstermeyeceği cihetle; gerekçeli kararda ekspertiz raporunda yeşil kartların sahte olduğunun tespit edildiği yazılmasına rağmen, dosya içerisinde bulunan 25.02.2009 tarihli Bursa Kriminal Ekspertiz Laboratuarı raporunda belgelerin sahte olup olmadığı konusunda bir değerlendirmede bulunulmadığı da gözönüne alınarak, belgelerde sahtecilik suçlarında aldatma yeteneğinin bulunup bulunmadığının takdiri hakime ait olduğu cihetle, suça konu yeşil kartların celp edilip incelenmek suretiyle özelliklerinin duruşma tutanağına yazılması ve denetime olanak verecek şekilde dosya içine konulması gerektiği gözetilmeden, eksik inceleme sonucu yazılı şekilde hüküm kurulması,
+2 – Kabule göre; 5237 sayılı TCK'nun 43. maddesi uyarınca, aynı anda işlenen eylemlerde zincirleme suça ilişkin hükümlerin uygulanma olanağı bulunmadığından, suça konu belgelerin aynı anda ele geçirilmesi ve farklı tarihlerde düzenlendiğine dair kesin delil bulunmaması karşısında, TCK'nun 43/1. maddesi uyarınca fiilin aynı anda işlendiğinin kabul edilmesi gerekliliği nedeniyle zincirleme suç hükümlerinin uygulanamayacağı, eylemin kül halinde 5237 sayılı Yasanın 204/1. maddesinde öngörülen resmi belgede sahtecilik suçunu oluşturacağı gözetilmeden, yazılı şekilde, sanığın, suçu zincirleme şekilde işlendiğinin kabulü ile temel cezanın TCK.nun 43. maddesi uyarınca arttırılması suretiyle fazla ceza tayini,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, 16.02.2015 gününde oybirliği ile karar verildi.
