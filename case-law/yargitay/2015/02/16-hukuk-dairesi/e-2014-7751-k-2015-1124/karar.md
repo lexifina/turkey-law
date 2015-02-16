@@ -1,0 +1,8 @@
+16. Hukuk Dairesi 2014/7751 E. , 2015/1124 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ : TAPU İPTALİ VE TESCİL
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Yargıtay bozma ilamında özetle; "zilyetliğin yerel bilirkişi ve tanık dahil her türlü delille kanıtlanması mümkün olduğu açıklandıktan sonra davetiye ile gelmeyen mahalli bilirkişi ve tanıkların kolluk gücü aracılığı (HMK. m.245, HUMK m.253) ile getirtilip zilyetliğin başlangıç ve süresinin taşınmazın öncesinin kime ait olduğunun, kimler tarafından ne şekilde kullanıldığının, uyuşmazlık konusu olan bu yerin, halen kimler tarafından zilyet ve tasarruf edildiğinin kendilerine sorularak açıklığa kavuşturulması, beyanlar arasında çelişki bulunduğu takdirde 261/1. maddesi gereğince çelişkinin giderilmesi, ondan sonra toplanacak tüm deliller birlikte değerlendirilerek sonucuna göre bir karar verilmesi" gereğine değinilmiştir. Mahkemece bozma ilamına uyularak yapılan yargılama sonunda davanın reddine karar verilmiş; hüküm, davacı vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, mahkemece hükmüne uyulan bozma kararında açıklandığı gibi işlem yapılıp sonucuna göre hüküm verilmiş olmasına, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde bulunmayan temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı bakiye temyiz karar harcının temyiz edenden alınmasına, 16.02.2015 gününde oybirliğiyle karar verildi.
