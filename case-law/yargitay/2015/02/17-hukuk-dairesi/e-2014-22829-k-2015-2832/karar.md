@@ -1,0 +1,4 @@
+17. Hukuk Dairesi 2014/22829 E. , 2015/2832 K.
+
+"İçtihat Metni"Davacı ... ile davalılar ... ve ... arasındaki dava hakkında ... .Asliye Hukuk Mahkemesinden verilen 14.11.2013 gün ve 2012/39 Esas ve 2013/645 Karar sayılı hükmün Dairenin 30.04.2014 gün ve 2014/7628 Esas ve 2014/6658 Karar sayılı ilamı ile bozulmasına karar verilmiş olup, süresi içinde davacı vekili tarafından kararın düzeltilmesi istenilmekle, dosya incelendi, gereği düşünüldü:
+Dava konusu davalıların maliki ve sigortacısı olduğu ... plakalı aracın 19.10.2011 tarihinde satışı yapılırken veya daha sonra eski (08.09.2011–08.09.2011 geçerlilik süreli) zorunlu mali mesuliyet sigorta poliçesinin ... ve ilgili yerlerden zeyilname ile iptal edilip edilmediği araştırılarak tespiti ile buna ilişkin cevabi yazılar ile varsa iptal zeyilnamesinin dosyaya konulması, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 16.02.2015 gününde oybirliğiyle karar verildi.
