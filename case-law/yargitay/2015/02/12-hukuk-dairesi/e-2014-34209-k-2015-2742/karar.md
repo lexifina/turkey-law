@@ -1,0 +1,7 @@
+12. Hukuk Dairesi 2014/34209 E. , 2015/2742 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki davalı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+Uyuşmazlık konusu ihaleye ilişkin satış kararı tarihinin 05.01.2013’den sonra 26.11.2013 olduğu anlaşıldığından; satış kararı tarihi itibariyle yürürlükte bulunan 6352 Sayılı Yasa ile değişik İİK'nun 114. maddesinin 3. fıkrasının son cümlesi gereğince satış ilanının elektronik ortamda yapılması ve satış kararının verildiği tarih itibariyle uygulanması gereken İİK'nun 129. maddesine göre, artırma bedelinin taşınmaz için tahmin edilmiş olan kıymetin en az %50’sini bulması ve bundan başka paraya çevirme ve paylaştırma masraflarını aşması zorunlu olduğundan aksi ihalenin feshi nedeni olmakla;
+Tarafların karşılıklı iddia ve savunmalarına, dayandıkları belgelere, temyiz olunan kararda yazılı gerekçelere göre yerinde bulunmayan temyiz itirazlarının reddiyle usul ve kanuna uygun mahkeme kararının İİK. 366. ve HUMK. 438. maddeleri uyarınca (ONANMASINA), alınması gereken 27,70 TL temyiz harcından, evvelce alınan harç varsa mahsubu ile eksik harcın temyiz edenden tahsiline, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 16.02.2015 gününde oybirliğiyle karar verildi.
