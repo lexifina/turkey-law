@@ -1,0 +1,12 @@
+18. Hukuk Dairesi 2014/22624 E. , 2015/2182 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Dava dilekçesinde, kamulaştırmasız el atma nedenine dayalı olarak dava konusu ... İlçesi ... Mahallesi 5511 ada 28 parsel sayılı taşınmazın bedelinin faiz ve masraflarla birlikte davalı taraftan tahsili istenilmiştir. Mahkemece davanın İl Özel İdaresi yönünden reddine, İl Milli Eğitim Müdürlüğü yönünden ise kabulüne karar verilmiş, hüküm davalı İl Milli Eğitim Müdürlüğü vekili tarafından temyiz edilmiştir.
+Y A R G I T A Y K A R A R I
+Temyiz isteminin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+Mahkemece yapılan araştırma ve inceleme ile alınan bilirkişi raporu hüküm kurmaya yeterli değildir.
+Şöyle ki;
+2942 sayılı Kamulaştırma Yasası'nın 4650 sayılı Yasayla değişik 11. maddesinin birinci fıkrasının (g) bendi gereğince arsalarda kamulaştırma gününden önceki özel amacı olmayan emsal satışlara göre değer tespiti gerekir. Dosyadaki bilgi ve belgelerden; bilirkişi kurulunca somut emsal olarak incelenen... Mahallesi 5521 ada 12 parsel sayılı taşınmazın bedelinin serbest satış sonucu belirlenmediği, Antalya 4. Asliye Hukuk Mahkemesi'nin 2012/238 Esas sayılı dosyasında 5521 ada 12 parsel hakkında kamulaştırmasız el atma nedeniyle tazminat davası açıldığı, yargılama sonucunda taşınmazın dava tarihi olan 24.04.2012 itibariyle metrekaresinin 1.520,00 TL/ m² olarak tespit edildiği, tespit edilen bedelin eldeki dosyanın dava tarihine endekslenerek dava konusu taşınmazın m² fiyatın bulunduğu anlaşılmaktadır. Bu nitelikteki taşınmazın bedeli yasanın öngördüğü “emsal satış” fiyatı anlamında kabul edilemez.
+Buna göre; mahkemece, dava konusu taşınmazın arsa niteliğinde olduğu kabul edildiğinden, Kamulaştırma Kanunu'nun kıymet takdiri esaslarını gösteren 11. maddesinin arsalara ilişkin (g) bendi uyarınca kamulaştırma gününden önce özel amacı olmayan emsal satışlara göre satış değerinin tespiti ve bu tespitte etkisi olan diğer unsurlar da dikkate alınarak (ı) bendi gereğince her unsurun gerekçeleri ve değere katkı oranları ayrı ayrı belirlenip dayanakları gösterilmek suretiyle değerlendirilerek kamulaştırma bedelinin tespiti gerektiğinin düşünülmemiş olması doğru görülmemiştir.
+Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA, 16.02.2015 gününde oybirliğiyle karar verildi.
