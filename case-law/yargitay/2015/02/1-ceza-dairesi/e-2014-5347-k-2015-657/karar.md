@@ -1,0 +1,6 @@
+1. Ceza Dairesi 2014/5347 E. , 2015/657 K.
+
+"İçtihat Metni"Ağır Ceza Mahkemesi
+SUÇ : Kasten öldürme
+
+Hükümlü ... ... hakkında yağma amacıyla tasarlayarak öldürme suçundan TCK.nun 82/1-a, h, 62. maddeleri uyarınca müebbet hapis cezasına, hükümlüler ..... ve . .. hakkında ise yağma amacıyla tasarlayarak öldürme suçundan TCK nun 82/1-a,h, 31/3, 62. maddeleri uyarınca 15 yıl hapis cezasına hükmedildiği; ceza miktarı itibariyle her üç hükümlü hakkında mahkemece kurulan hükümler re'sen temyize tabi bulunduğu halde tebliğnamede sadece hükümlü .... .. hakkında kurulan hüküm ile ilgili müdafiinin temyiz istemi nedeniyle görüş bulunduğu, diğer hükümlüler hakkında kurulan ve re’sen temyize tabi bulunan hükümlerle ilgili görüş bulunmadığı anlaşılmakla; Yargıtay Ceza Genel Kurulu'nun 06/03/2007 gün ve 31/56 sayılı kararı uyarınca Yargıtay Cumhuriyet Başsavcılığınca düzenlenen tebliğnamede görüş bildirilmeyen bir hükümle ilgili olarak özel Dairece temyiz incelemesi yapılıp karar verilemeyeceğinden hükümlüler ...... ve...... hakkında yağma amacıyla tasarlayarak öldürme suçundan kurulan hükümler ile ilgili olarak ek tebliğname düzenlenmek üzere dosyanın Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 16/02/2015 gününde oybirliğiyle karar verildi.
