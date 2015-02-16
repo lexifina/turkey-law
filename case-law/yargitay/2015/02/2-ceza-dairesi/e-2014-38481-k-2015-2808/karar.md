@@ -1,0 +1,10 @@
+2. Ceza Dairesi 2014/38481 E. , 2015/2808 K.
+
+"İçtihat Metni"Tebliğname No : 2 - 2013/365884
+MAHKEMESİ : Aralık Asliye Ceza Mahkemesi
+TARİHİ : 24/01/2013
+NUMARASI : 2012/482 (E) ve 2013/60 (K)
+SUÇ : Karşılıksız yararlanma
+
+Dosya incelenerek gereği düşünüldü:
+Sanık hakkında elektrik hırsızlığı suçundan 24/03/2010 tarihinde mahkumiyet kararı verildiği, katılan vekilinin yokluğunda verilip 19/04/2010 tarihinde usulüne uygun olarak tebliğ edilen bu hükmü 1412 sayılı CMUK'nın 310. maddesinde belirtilen yasal bir haftalık süreden sonra 27/04/2010 tarihinde temyiz ettiği; Avukat D.B in sanık H.. M..'e soruşturma aşamasında 5271 sayılı CMK'nın suç tarihinde yürürlükte olan 150/3. maddesi uyarınca zorunlu müdafii olarak atandığı ve görevinin bu aşamada sona erdiği, sanığın savunmasını bizzat yaptığı ve müdafii görevlendirilmesine ilişkin talebinin bulunmadığı, sanıkla vekalet ilişkisi bulunmayan Avukat D.B'in hükmü temyiz yetkisi bulunmadığı, sanığın da bu hükme yönelik temyiz isteminin bulunmadığı, bu nedenle 24/03/2010 tarihli hükmün kesinleştiği, dosya katılan vekili ve Avukat Dilek Beder tarafından verilen temyiz dilekçeleri üzerine Yargıtay Cumhuriyet Başsavcılığınca 27/07/2012 tarihinde yeniden değerlendirme yapılması için mahalline iade olunduktan sonra yapılan yargılamanın uyarlama yargılaması niteliğinde olduğu, hükmün kesinleşmesinden sonra yürürlüğe giren lehe yasa değerlendirilmesinin, 5275 sayılı Ceza ve Güvenlik Tedbirlerinin İnfazı Hakkında Kanun'un 98 ila 101. maddelerine göre yapılması gerektiği, uyarlama yargılaması sonucunda verilen kararlara karşı başvurulabilecek yasa yolunun ise 5275 sayılı Kanun'un 101/3 fıkrası uyarınca itiraz yasa yolu olduğu, bu kararların temyizi mümkün olmadığından, 5271 sayılı CMK'nın 264. maddesine göre de, kanun yolunun ve merciinin belirlenmesinde yanılma, başvuranın hakkını ortadan kaldırmayacağından, sanığın temyiz dilekçesi itiraz niteliğinde kabul edilerek itirazın mahallinde itiraz merci tarafından incelenmesi için dosyanın incelenmeksizin mahalline İADESİNE, 16/02/2015 gününde oybirliğiyle karar verildi.
