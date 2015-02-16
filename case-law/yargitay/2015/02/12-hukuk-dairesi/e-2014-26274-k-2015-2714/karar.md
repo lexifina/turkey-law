@@ -1,0 +1,11 @@
+12. Hukuk Dairesi 2014/26274 E. , 2015/2714 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki alacaklı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Alacaklı tarafından borçlu aleyhine çeke dayalı olarak kambiyo senetlerine mahsus haciz yoluyla takip başlatıldığı, örnek 10 ödeme emrinin tebliği üzerine borçlunun yasal 5 günlük süre içerisinde icra mahkemesine başvurarak borca itirazda bulunduğu anlaşılmaktadır.
+İİK'nun 169/a-1.maddesi gereğince borcun bulunmadığı veya itfa yahut imhal edildiği resmi veya imzası ikrar edilmiş bir belge ile kanıtlanmalıdır.
+Somut olayda, borca itiraz tarihinden sonra, alacaklı vekili 22.03.2013 tarihinde takip dosyasına sunduğu dilekçesinde, “...çek bedelinin kooperatif tarafından diğer borçluya takipten önce ödendiğinin müvekkilce takipten sonra anlaşılması nedeni ile...” şeklindeki beyanı ile ödeme iddiasını kabul ettiğine göre, sair temyiz itirazları yerinde değil ise de;
+Borca itiraz hakkında İİK'nun 169/a maddesinin uygulanması gerekmekte olup, anılan maddenin 5. fıkrasında “İtirazın kabulü kararı ile takip durur” hükmüne yer verilmiştir.
+Mahkemece, borçlunun borca itirazı kabul edildiğine göre , İİK'nun 169/a-5. maddesi uyarınca takibin durdurulmasına karar verilmesi gerekirken; takibin iptali yönünde hüküm tesisi isabetsiz olup, hükmün bu nedenle bozulması gerekir ise de, anılan yanlışlığın giderilmesi yeniden yargılama yapılmasını zorunlu kılmadığından, kararın düzeltilerek onanması gerekmiştir.
+SONUÇ: Alacaklının temyiz itirazlarının kısmen kabulü ile İcra Hukuk Mahkemesi'nin 26.06.2014 tarih ve 2013/153 E., 2014/284 K. sayılı kararının hüküm bölümünün 1. paragrafında yer alan, "...iptaline" sözcüğünün karar metninden çıkarılmasına, yerine "...durdurulmasına" sözcüğünün yazılmasına,kararın düzeltilmiş bu şekliyle İİK'nun 366. ve HUMK’nun 438. maddeleri uyarınca (ONANMASINA), mahkeme kararı düzeltilerek onandığından harç alınmasına yer olmadığına, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 16/02/2015 gününde oybirliğiyle karar verildi.
