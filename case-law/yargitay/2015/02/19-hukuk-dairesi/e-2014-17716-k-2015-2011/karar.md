@@ -1,0 +1,13 @@
+19. Hukuk Dairesi 2014/17716 E. , 2015/2011 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki menfi tespit davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kabulüne yönelik olarak verilen hükmün süresi içinde davalı vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+
+-KARAR-
+Davacı vekili, davalı bankanın müvekkili hakkında kambiyo senetlerine özgü icra takibi başlattığını, ancak takibe konu senette müvekkiline atfen atılan imzanın müvekkiline ait olmadığını belirterek müvekkilinin davalı bankaya borçlu olmadığının tespitine karar verilmesini talep ve dava etmiştir.
+Davalı vekili, müvekkili tarafından dava dışı bir şirkete kullandırılan kredinin teminatını ve tahsilini teşkil etmek üzere dava konusu senedin alındığını, müvekkilinin iyiniyetli hamil olduğunu savunarak davanın reddini istemiştir.
+Mahkemece toplanan delillere göre; dava konusu senetteki davacıya atfen atılan imzanın davacı eli ürünü olmadığının tespit edildiği, bu hususun herkese karşı ileri sürülebilen mutlak bir defi olduğu, davacının söz konusu senet nedeniyle davalıya karşı herhangi bir sorumluluğunun olmadığı gerekçesiyle davanın kabulüne karar verilmiş, hüküm davalı vekili tarafından temyiz edilmiştir.
+1- Dosyadaki yazılara, kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davalı vekilinin yerinde görülmeyen temyiz itirazlarının reddi gerekmiştir.
+2-4603 Sayılı Kanunda ... Bankası A.Ş., .... Bankası A.Ş., Tasfiye Halinde ... Bankası A.Ş. aleyhine açılan davalar bakımından harç muafiyeti getirildiğine ilişkin bir düzenleme bulunmadığı, 4603 Sayılı Kanunun 4684 Sayılı Kanunla değişik geçici 4. maddesinin 2. fıkrasında getirilen harç muafiyeti adı geçen bankalarca kredi alacaklarının tahsili amacı ile yeniden yapılandırma süreci içerisinde açılmış ve açılacak dava veya takiplerle ilgili olup, somut olayda davalı durumundaki ... Bankası A.Ş.'nin sözü geçen yasa hükmündeki muafiyetten yararlanamayacağı, 492 Sayılı Yasanın 123. maddesinde öngörülen harç muafiyetinin de dava konusu işlem ve davalı yönünden uygulanabilirliğinin bulunmadığı gözetilerek, davalı aleyhine hüküm altına alınan tutar üzerinden nisbi karar ve ilam harcına hükmedilmesi gerekirken, davalı bankanın hazine ortaklı kuruluş olduğundan bahisle harç alınmasına yer olmadığına karar verilmesi isabetsiz olup, bozmayı gerektirmiştir.
+SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle davalı vekilinin temyiz itirazlarının reddine, (2) nolu bentte belirtilen nedenlerle hükmün BOZULMASINA, peşin harcın istek halinde iadesine, 16.02.2015 gününde oybirliğiyle karar verildi.
