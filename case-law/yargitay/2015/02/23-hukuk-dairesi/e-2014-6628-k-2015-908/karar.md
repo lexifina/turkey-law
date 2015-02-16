@@ -1,0 +1,18 @@
+23. Hukuk Dairesi 2014/6628 E. , 2015/908 K.
+
+"İçtihat Metni"....
+
+Taraflar arasındaki sıra cetveline şikayetin bozma kararına uyularak yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı şikayetin yönelik olarak verilen hükmün süresi içinde şikayetçi vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Şikayetçi vekili, müvekkilinin dava dışı borçlu hakkında icra takipleri yaptığını, borçluya ait menkul mallar üzerine ihtiyati haciz konulduğunu, .... 19. İcra Müdürlüğü'nün 2011/15250 Esas sayılı dosyasında düzenlenen sıra cetvelinde, satış bedelinin şikayet olunanlar arasında garameten paylaştırıldığını, müvekkilinin hacizlerinin şikayet olunanların hacizlerinden daha önce kesinleştiğini ileri sürerek, sıra cetvelinin iptalini talep ve şikayet etmiştir.
+Şikayet olunanlar vekili, ilk kesin haczin müvekkillerine ait dosyalardan konulduğunu, şikayetçinin takiplerinin İİK'nın 100. maddesinde sayılan belgelerden birine dayalı olmadığını, sıra cetvelinin doğru olduğunu savunarak, şikayetin reddini istemiştir.
+Mahkemece, şikayetin kabulüne dair verilen karar, şikayet olunanlar vekilinin temyizi üzerine Dairemizin 12.09.2013 tarih ve 3623 E,5354 K. sayılı ilamıyla, sıra cetveli düzenlenirken, bedeli paylaşıma konu mallar üzerine konulan ilk kesin haciz veya ilk önce kesinleşen ihtiyati hacizler ile bunlara iştirak edebilecek diğer hacizlerin belirlenmesi gerektiği, kesin hacizlerin infaz tarihleri itibariyle dikkate alındığı, İİK'nın 264. maddesinde ihtiyati hacizlerin ne şekilde kesinleşeceğinin açıklandığı, hükme esas alınan bilirkişi raporunda, kambiyo senetlerine mahsus haciz yoluyla takiplerde ihtiyati haczin 10 günlük ödeme süresinin dolması ile kesin hacze dönüşeceği ilkesinin gözardı edilerek bu sürenin şikayet için belirlenen 5 gün olarak dikkate alınmasının doğru olmadığı belirtilerek, bozulmuştur.
+Mahkemece, bozma ilamına uyularak yapılan yargılama sonucunda,şikayetçi tarafça borçlu aleyhine yürütülen kambiyo senedine özgü ilamsız icra takiplerinde ödeme emrinin borçluya 28.11.2011 ve 29.11.2011 tarihlerinde tebliğ edildiği, İİK'nın 264/5 maddesine göre, borçlunun ödeme emrini tebliğ aldıktan sonra 5 günlük itiraz süresi içerisinde borca ve sair itiraz etmemesi ile takiplerin kesinleştiği, ancak, İİK'nın 264. maddesinde belirtildiği üzere, kambiyo senetlerine mahsus haciz yoluyla takiplerde ihtiyati haczin 10 günlük ödeme süresinin dolması ile kesin hacze dönüştüğü, Bursa 19.İcra Müdürlüğü'nün 2011/15250 Esas
+.../...
+S.2.
+
+sayılı dosyasında hazırlanan 10.12.2012 tarihli sıra cetvelinin derece kararı itibari ile doğru olduğu gerekçesiyle, şikayetin redddine karar verilmiştir.
+Kararı, şikayetçi vekili temyiz etmiştir.
+Gerekçeli karar başlığında .....dışındaki diğer şikayet olunanların yazılmamış olması HMK'nın 297/1-b maddesine aykırı olmuş ise de bu husus HMK'nın 304. maddesi uyarınca tarafların başvurusu üzerine veya re'sen her zaman düzeltilmesi mümkün maddi hata niteliğinde olduğundan bozma nedeni yapılmamıştır.
+Dosyadaki yazılara, İcra Mahkemesince uyulan bozma ilamı doğrultusunda inceleme yapılıp karar verilmiş olmasına, bozmanın kapsamı dışında kesinleşmiş olan yönlere ilişkin temyiz itirazları incelenemeyeceğine göre, şikayetçi vekilinin tüm temyiz itirazları yerinde değildir.
+SONUÇ: Yukarıda açıklanan nedenlerle, şikayetçi vekilinin tüm temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenden alınmasına, kararın tebliğinden itibaren 10 gün içerisinde karar düzeltme yolu açık olmak üzere, 16.02.2015 tarihinde oybirliğiyle karar verildi.
