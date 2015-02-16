@@ -1,0 +1,8 @@
+13. Hukuk Dairesi 2015/4369 E. , 2015/4470 K.
+
+"İçtihat Metni"... vekili avukat ... ile ... aralarındaki dava hakkında ... Asliye Hukuk Mahkemesinden (Tüketici Mahkemesi sıfatıyla) verilen 25.12.2012 gün ve 2012/434-661 sayılı hükmün davacı avukatı tarafından temyiz edilmesi üzerine dosya incelendi gereği konuşuldu.
+
+KARAR
+
+Dava, 4822 Sayılı Kanunla değişik 4077 sayılı yasanın 22. maddesi gereğince Tüketici Sorunları Hakem Heyeti tarafından verilen kararın iptali isteğine ilişkindir. Anılan yasanın 22. maddesinin 5. fıkrasında; “Değeri beş yüz milyon liranın altında bulunan uyuşmazlıklarda Tüketici sorunları Hakem Heyeti kararlarına karşı yapılan itiraz üzerine Tüketici Mahkemeleri tarafından verilen kararların kesin olduğu“ belirtilmiştir. Yasada öngörülen parasal sınır 1.1.2012 tarihinden itibaren 1.161,67 TL'ye çıkarılmıştır. Karar tarihi itibariyle, iptal istemine konu 7.5.2012 tarihli tüketici hakem heyeti kararının dava değerleri 250 TL olup, parasal sınır olan 1.161,67 TL’yi aşmadığına göre Tüketici Mahkemesi sıfatıyla verilen karar kesin nitelikte olup; davacının temyiz hakkı bulunmamaktadır. Bu nedenle temyiz dilekçesinin reddine karar verilmesi gerekmiştir.
+SONUÇ:Yukarıda açıklanan nedenlerle davacının temyiz dilekçesinin REDDİNE, peşin alınan harcın istek halinde iadesine, 16.2.2015 gününde oybirliğiyle karar verildi.
