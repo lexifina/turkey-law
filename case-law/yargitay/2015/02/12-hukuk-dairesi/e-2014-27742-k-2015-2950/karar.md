@@ -1,0 +1,11 @@
+12. Hukuk Dairesi 2014/27742 E. , 2015/2950 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki şikayetçi tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+Şikayetçi icra mahkemesine başvurusunda; İcra Müdürlüğü'nün 2011/5956 sayılı takip dosyasında 30.09.2013 tarihli müdürlük kararıyla, sıra cetveli yapılmasına yer olmadığına karar verildiğini, usul ve yasalara aykırı olarak verilen bu kararın iptali gerektiğini ileri sürmüş, mahkemece istemin reddine karar verildiği anlaşılmıştır.
+Somut olayda .... İcra Müdürlüğü'nün 2011/5956 sayılı takip dosyasında taşınmazın 21.08.2013 tarihli ihale ile üçüncü kişiye satıldığı, taşınmazın tapu kaydında şikayetçi banka lehine 06.05.2010 tarihli ipotek tesisi edildiği, .... İcra Müdürlüğü'nün 2013/884 sayılı dosyasından takibe geçildiği ve İİK'nun 150/C maddesine göre tapu kaydına şerh konulduğu ve başka hacizlerin bulunduğu görülmüştür.
+İİK.nun 140. maddesi gereğince, “satış tutarı bütün alacaklıların alacağını tamamen ödemeye yetmezse icra dairesi alacaklıların bir sıra cetvelini yapar.” Sıra cetvelini düzenleme yetkisi ilk haczi koyan icra dairesine aittir. Haczin talimatla uygulanması halinde sıra cetvelinin esas icra dairesince düzenlenmesi gerekir.
+İİK.nun 100. maddesi gereğince, borçluya ait paranın veya satılan malın tutarı vezneye girinceye kadar birden fazla alacaklı tarafından haciz konulması halinde anılan madde hükmü gereği icra müdürlüğünce derece kararı yapılması gerekir. Derece kararının yapılması için mutlaka satış sonucu para elde edilmesi zorunlu değildir.
+O halde, mahkemece, şikayetin kabulü ile sıra cetveli yapılması gerektiğine karar verilmesi gerekirken yazılı şekilde hüküm tesisi isabetsizdir.
+SONUÇ : Şikayetçinin temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 17.02.2015 gününde oybirliğiyle karar verildi.
