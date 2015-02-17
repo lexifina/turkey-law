@@ -1,0 +1,14 @@
+8. Hukuk Dairesi 2014/25081 E. , 2015/4282 K.
+
+"İçtihat Metni"MAHKEMESİ : İcra Hukuk Mahkemesi
+DAVA TÜRÜ : Takibin taliki veya iptali
+
+Yukarıda tarih ve numarası yazılı Mahkeme kararının müddeti içinde temyizen tetkiki davalılar tarafından istenmesi üzerine bu işle ilgili dosya mahallinden Daire'ye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+
+KARAR
+
+Alacaklı tarafından borçlu aleyhine başlatılan ilamlı takipte borçlu vekili itfa nedeniyle takibin iptalini talep etmiş, Mahkemece yapılan keşif ve bilirkişi incelemeleri sonucunda takibe konu baz istasyonunun kaldırıldığı gerekçesiyle icranın geri bırakılmasına karar verilmesi üzerine; hüküm süresi içinde alacaklı vekili tarafından temyiz edilmiştir.
+Takip dayanağı .. Asliye Hukuk Mahkemesi'nin 2012/68 Esas-285 Karar sayılı ilamıyla ''baz istasyonlarının para ile ölçülebilen bir zararı kanıtlanamamış ise de, baz istasyonunun zarar verme ihtimali ile birlikte davacıların evine olan mesafesi, kansere yol açtığına ilişkin toplumdaki genel kanı ve psikolojik ortamın davacılarda tedirginlik ve ümitsizlik yarattığı, yaşam hakkı Anayasa'nın güvencesi altında bulunduğundan bahisle önceki kararda direnilerek, 11 ada 69 parsel nolu taşınmaz üzerindeki davalı şirkete ait baz istasyonunun kaldırılmasına karar verildiği, kararın temyiz edilmeden 31.10.2012 tarihinde kesinleştiği, 11.06.2013 havale tarihli bilirkişi raporunda dava konusu baz istasyonu antenlerinin ve kablolorının söküldüğü, kule altında bulunan sistem odası içindeki baz istasyonu ile ilgili diğer elektronik ekipmanın sökülmüş olduğu, kule üzerinde radyolink antenlerinin bulunduğu, radyolinkin iki sistem arasında optik görüş olması ve antenler yönlü olması nedeniyle direkt iki nokta arasında görüş sağlandığı, bu antenlerin noktadan noktaya yayın yaptığı, çevresinde yayın yapmadığı belirtilmiştir.
+Takip konusu kararda baz istasyonunun kaldırılma gerekçesi, varlığının kişiler üzerindeki psikolojik etkisi olup, radyolink antenlerinin bulunması mevcut haliyle kişiler üzerinde aynı psikolojik etkiyi yapacağından hükmün infaz edilmediğinin kabulü ile talebin reddine karar verilmesi gerekirken aksi düşüncelerle icranın geri bırakılması yönünde hüküm tesisi isabetsizdir.
+
+SONUÇ: Alacaklı vekilinin temyiz itirazlarının kabulü ile Mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve 6100 sayılı HMK'nun Geçici 3. maddesi yollamasıyla 1086 sayılı HUMK'nun 428. maddeleri uyarınca BOZULMASINA, taraflarca HUMK'nun 388/4. (HMK m.297/ç) ve İİK'nun 366/3. maddeleri gereğince Yargıtay Daire ilamının tebliğinden itibaren ilama karşı 10 gün içinde karar düzeltme isteğinde bulunulabileceğine, 17.02.2015 tarihinde oybirliğiyle karar verildi
