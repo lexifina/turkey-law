@@ -1,0 +1,7 @@
+1. Ceza Dairesi 2014/5266 E. , 2015/740 K.
+
+"İçtihat Metni"Ağır Ceza Mahkemesi
+SUÇ : Kasten öldürmeye teşebbüs
+
+1-Dosya içeriğine göre; Sanığın, av tüfeği ile yaklaşık 6-7 metre mesafeden, mağdurun batın bölgesine bir el ateş ettiği, mide, karaciğer, safra kesesi, ince ve kalın barsaklarda harabiyete neden olan yaralanma nedeniyle mağdurun yaşamsal tehlike geçirdiği, ayrıca yaşam fonksiyonlarını orta (3.) derecede etkileyecek nitelikte sol radius açık kırığının da meydana geldiği olayda,; 13 yıldan 20 yıla kadar hapis cezası öngören TCK'nın 82/1-e maddesi uyarınca meydana gelen zarar ve tehlikenin ağırlığına göre, üst sınıra yakın bir ceza verilmesi yerine, bozma ilamını etkisiz kılacak şekilde alt sınıra yakın 14 yıl ceza verilerek eksik ceza tayini, aleyhe temyiz bulunmadığından bozma nedeni yapılmamıştır.
+2-Toplanan deliller karar yerinde incelenip, sanığın çocuğa karşı kasten öldürmeye teşebbüs suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suç niteliği tayin, cezayı azaltıcı haksız tahrik ve takdiri indirim sebebinin nitelik ve derecesi takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre verilen hükümde eleştiri sebebi dışında isabetsizlik görülmemiş olduğundan, sanık müdafiinin, yasal savunmaya, suç niteliğine, haksız tahrikin derecesine, eksik incelemeye yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle, hükmün tebliğnamedeki düşünce gibi ONANMASINA, 17/02/2015 gününde, oybirliği ile karar verildi.
