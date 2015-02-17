@@ -1,0 +1,7 @@
+9. Hukuk Dairesi 2015/3698 E. , 2015/7106 K.
+
+"İçtihat Metni"İŞ MAHKEMESİ
+
+Taraflar vekillerinin temyizinden sonra davacı asil 03.02.2015 havale tarihli dilekçe ile davadan feragat ettiğinden feragat konusunda bir karar verilmek üzere hükmün BOZULMASINA karar vermek gerekmiştir.
+SONUÇ:
+Temyiz edilen kararın yukarıda gösterilen sebeple BOZULMASINA, nisbi temyiz harcının istek halinde temyiz edenlere iadesine 17.02.2015 tarihinde oybirliğiyle karar verildi.
