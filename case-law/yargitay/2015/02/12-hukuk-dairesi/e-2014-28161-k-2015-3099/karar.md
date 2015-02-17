@@ -1,0 +1,11 @@
+12. Hukuk Dairesi 2014/28161 E. , 2015/3099 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki alacaklı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Kambiyo senetlerine mahsus haciz yoluyla takipte alacaklı, borçluya ait özel hastane açma ruhsatına haciz konulmasını talep etmiş olup, üçüncü kişi ... icra mahkemesine başvurarak kendisi takipte taraf olmadığı halde 103 davetiyesi gönderildiğini, bu ruhsatın ekonomik değer taşımadığını belirterek haczin kaldırılmasını talep etmiş, mahkemece istemin kabulü ile ruhsatın ekonomik değer taşımadığı gerekçesiyle haczin kaldırılmasına karar verilmiştir.
+Özel hastane açma ruhsatı üzerine konulan haciz işlemi, Asliye Hukuk Mahkemesi'nin 31.12.2013 tarih ve 2012/118 E.-2013/809 K. sayılı tasarrufun iptaline dair ilamına dayanmakta olup, sözkonusu kararla, dava dışı borçlu şirket..... ile ... arasındaki 04.11.2011 tarihli özel hastane açma ruhsatının devrine dair işlem iptal edilmiş ve İİK'nun 283. maddesi gereğince davacıya (...'a) cebri icra yetkisi tanınmıştır.
+Somut olayda alacaklı ...'ın, bu karara ve yetkiye dayanarak icra müdürlüğüne başvurduğu, icra müdürlüğünce ilgili karar gereğince 23.01.2014 tarihinde .... İl Sağlık Müdürlüğü'ne müzekkere yazılarak ruhsat üzerine haciz konulduğu görülmektedir.
+İşlemin dayanağı Asliye Hukuk Mahkemesi'nin 31.12.2013 tarih ve 2012/118 E, 2013/809 K. sayılı kararı olduğundan, haciz işlemi icra mahkemesince tartışma konusu yapılarak ilam hükmünü ortadan kaldıracak şekilde karar verilemez.
+O halde mahkemece yukarıda yazılı nedenlerle istemin reddi gerekirken yazılı gerekçeyle kabulü yönünde hüküm tesisi isabetsizdir.
+SONUÇ : Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366. ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 17/02/2015 gününde oybirliğiyle karar verildi.
