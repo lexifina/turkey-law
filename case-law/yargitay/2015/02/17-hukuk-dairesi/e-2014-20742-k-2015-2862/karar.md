@@ -1,0 +1,5 @@
+17. Hukuk Dairesi 2014/20742 E. , 2015/2862 K.
+
+"İçtihat Metni"Davacı .... ile davalılar .... iflas idaresi Memurları ..., ..., ...,... aralarındaki dava hakkında ... Asliye Hukuk Mahkemesinden verilen (Ticaret Mahkemesi Sıfatıyla) 2.10.2012 gün ve 2011/443 Esas 2012/521 sayılı hüküm Dairemizin 30.4.2014 gün, 2013/20226 Esas ve 2014/6598 sayılı Kararı ile bozulmasına karar verilmişti. Süresi içinde davacı .... vekili ile davalı ... vekili tarafından kararın düzeltilmesi istenilmiş olmakla, dosya incelendi, gereği düşünüldü:
+
+Dosyadaki yazılara, Yargıtay ilamında benimsenen gerektirici sebeplere göre 6100 sayılı HMK'nın geçici 3/2.maddesi delaletiyle 1086 sayılı HUMK'nın 440.maddesinde sayılan hallerden hiçbirisine uymayan karar düzeltme isteminin REDDİNE, aynı Yasanın 442. maddesi uyarınca 251,00 TL para cezasının davacıdan, 251,00 TL para cezasının davalıdan alınarak Hazineye gelir kaydettirilmesine ve aşağıda dökümü yazılı 5,20 TL kalan red harcının karar düzeltme isteyen davacıdan ve 5,20 TL kalan red harcının davalı ....'den alınmasına 17.2.2015 tarihinde oybirliğiyle karar verildi.
