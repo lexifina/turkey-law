@@ -1,0 +1,5 @@
+17. Hukuk Dairesi 2014/23034 E. , 2015/2866 K.
+
+"İçtihat Metni"Davacı ....ile davalılar ..., ..., ..., ....,..., ..., ..., ..., ... Adına ... İflas Müdürlüğü aralarındaki dava hakkında ... Asliye Ticaret Mahkemesinden verilen 10.5.2012 gün ve 2011/75 Esas 2012/93 sayılı hüküm Dairemizin 8/5/2014 gün, 2014/2103 Esas ve 2014/7239 sayılı Kararı ile düzeltilerek onanmasına karar verilmişti. Süresi içinde davacı ...vekili tarafından kararın düzeltilmesi istenilmiş olmakla, dosya incelendi, gereği düşünüldü:
+
+Dosyadaki yazılara, Yargıtay ilamında benimsenen gerektirici sebeplere göre 6100 sayılı HMK'nın geçici 3/2 maddesi delaletiyle 1086 sayılı HUMK'nın 440. maddesinde sayılan hallerden hiçbirisine uymayan karar düzeltme isteminin REDDİNE, aynı Yasanın 442. maddesi uyarınca 251,00 TL para cezasının davacıdan alınarak Hazineye gelir kaydettirilmesine ve aşağıda dökümü yazılı 5,20 TL kalan red harcının karar düzeltme isteyen davacıdan alınmasına 17.02.2015 tarihinde oybirliğiyle karar verildi.
