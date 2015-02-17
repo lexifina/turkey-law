@@ -1,0 +1,7 @@
+14. Hukuk Dairesi 2014/14008 E. , 2015/1627 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı vekili tarafından, davalı aleyhine 18.03.2014 gününde verilen dilekçe ile Küçükçekmece 3. Asliye Hukuk Mahkemesinin 04.04.2012 günlü ve 2012/126 Esas, 2012/182 Karar sayılı davasının yargılamasının yenilenmesi istenmesi üzerine yapılan muhakeme sonunda; davanın reddine dair verilen 07.07.2014 günlü hükmün Yargıtayca, duruşmalı olarak incelenmesi davacı vekili tarafından istenilmekle, tayin olunan 17.02.2015 günü için yapılan tebligat üzerine temyiz eden davacı vekili Av. ... ile karşı taraftan davalı vekili Av.... geldi. Açık duruşmaya başlandı. Süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra gelenlerin sözlü açıklamaları dinlendi duruşmanın bittiği bildirildi. İş karara bırakıldı. Bilahare dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+K A R A R
+Yapılan yargılamaya, toplanan delillere ve dosya içeriğine göre, mahkeme kararı ve dayandığı gerekçeler usul ve yasaya uygun bulunduğundan yerinde olmayan temyiz itirazlarının reddiyle hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edene yükletilmesine, 1100 TL Yargıtay duruşma vekalet ücretinin davacı taraftan alınıp davalı tarafa verilmesine, kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere, 17.02.2015 tarihinde oybirliği ile karar verildi.
