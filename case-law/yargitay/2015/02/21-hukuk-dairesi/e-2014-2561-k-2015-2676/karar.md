@@ -1,0 +1,25 @@
+21. Hukuk Dairesi 2014/2561 E. , 2015/2676 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk İş Mahkemesi
+
+Davacı, 21/10/1993-04/05/2010 tarihleri arasında geçen süre için büyüme-gelişme oranlarının da emekli aylığına yansıtılmasına, maaş farklarının fazlaya ilişkin hakları saklı kalmak koşuluyla 1.000.00 TL'nin tahsiline karar verilmesini istemiştir.
+Mahkeme ilamında belirtildiği şekilde, isteğin kabulüne karar vermiştir.
+Hükmün davalı vekili tarafından temyiz edilmesi üzerine temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tesbit edildi.
+
+K A R A R
+
+Dava, 01.10.1993 tarihinden itibaren yaşlılık aylığı almakta olan davacının yaşlılık aylığının 506 sayılı yasanın geçici 82. maddesine göre hesaplanarak düzeltilmesi ve tashih tarihinden dava tarihine kadar ödenmeyen maaş farkının tespiti istemine ilişkindir.
+Mahkemece, davanın kabulü ile 22.271,52 TL'nin davalıdan alınarak davacıya verilmesine karar verilmiştir.
+Dosyadaki kayıt ve belgelerden; davacıya 01/10/1993 tarihinden itibaren geçerli olmak üzere 7101 gün üzerinden 5050 gösterge ve %61,2 aylık bağlama oranı nazara alınarak aylık bağlandığı anlaşılmaktadır.
+506 sayılı yasanın 08/09/1999 tarihinde yürürlüğe giren 4447 sayılı yasa ile eklenen geçici 82. maddesinde; “Bu Kanunun yürürlüğe girdiği tarihten önce sigortalı bulunanlara bağlanacak aylıklar, aşağıdaki (a) ve (b) bentlerine göre hesaplanacak aylıkların toplamından oluşur.
+a)Sigortalının bu Kanunun yürürlüğe girdiği tarihe kadar prim ödeme sürelerine ait aylığı aşağıdaki şekilde belirlenir.
+Sigortalının aylık talep tarihine kadarki toplam prim ödeme gün sayısı üzerinden, bu Kanunun yürürlük tarihi itibariyle ve bu Kanunun yürürlüğe girdiği tarihten önceki hükümlere göre hesaplanacak aylığının sigortalının bu Kanunun yürürlüğe girdiği tarihe kadarki prim ödeme gün sayısı ile orantılı bölümü, bu Kanunun yürürlük tarihinden itibaren aylık başlangıç tarihine kadar geçen takvim yılları için, her yılın Aralık ayına göre ... tarafından açıklanan en son temel yıllı kentsel yerler tüketici fiyatları indeksindeki artış oranı ve gayrisafi yurt içi hasıla sabit fiyatlarla gelişme hızı kadar ayrı ayrı artırılarak hesaplanır.
+Hesaplanan yaşlılık aylığı, aylık bağlanması için yazılı başvurunun yapıldığı yılın Ocak ayı ile aylığın başladığı takvim yılının başlangıç tarihi arasında geçen her ay için ... tarafından açıklanan en son temel yıllı kentsel yerler tüketici fiyatları indeksindeki artış oranları kadar artırılır.
+b) Sigortalının bu Kanunun yürürlüğe girdiği tarihten sonraki prim ödeme sürelerine ait aylığı ise, sigortalının aylık talep tarihine kadar toplam prim ödeme gün sayısı üzerinden bu Kanunun 61 inci maddesi hükümlerine göre hesaplanacak aylığının, bu Kanunun yürürlük tarihinden sonraki prim ödeme gün sayısına orantılı bölümü kadardır.
+Sigortalıya yukarıdaki (a) ve (b) bentlerine göre bağlanacak aylıkların toplamı, sigortalının aylık talep tarihindeki toplam prim ödeme gün sayısı üzerinden, bu Kanunun yürürlük tarihi itibariyle, bu Kanunun yürürlük tarihinden önceki hükümlere göre hesaplanan aylığının, bu Kanunun yürürlük tarihi ile aylık başlangıç tarihi arasında geçen takvim yılları için her yılın Aralık ayına göre ... tarafından açıklanan en son temel yıllı kentsel yerler tüketici fiyatları indeksindeki artış oranına ve bu Kanunun 61 inci maddesinin son fıkrasına göre artırılmış değerinin altında olamaz.” hükmü yer almaktadır.
+Aynı yasanın 4447 sayılı yasa ile eklenen ek 38. maddesinde de “Bu Kanuna göre bağlanan gelir ve aylıklar ile geçici 76 ncı maddeye göre yapılan telafi edici ödemeler, her ay ödeme tarihlerinde bir önceki aya göre ... tarafından açıklanan en son temel yıllı kentsel yerler tüketici fiyatları indeksi artış oranı kadar artırılarak belirlenir.” hükmü bulunmaktadır.
+Diğer taraftan, Anayasa Mahkemesinin 05/02/2009 tarih 2005/30 Esas ve 2009/18 karar sayılı kararında; “Yasa koyucu, sigortalıların ödeyecekleri primlerin ve bağlanacak aylıklarının hesabında esas alınan kurallar konusunda Anayasa'da belirtilen ilkelere ve sosyal sigorta gereklerine uygun olarak adil ölçüler içerisinde düzenlemeler yapmak yetkisine sahiptir. Öte yandan, farklı tarihlerde emekli olan sigortalıların, emekli aylığı bağlama tarihlerinde yürürlükte bulunan farklı kurallara tabi olmaları nedeniyle, aralarında eşitlik karşılaştırması yapılamaz.” denilmektedir.
+Buna göre; 01/01/2000 tarihinden önceki dönemler için tespit edilen prime esas kazançlara TÜİK tarafından her yılın Aralık ayına göre açıklanan gayrisafi yurtiçi hasıla sabit fiyatlarla gelişme hızı (GH) ile her yıl bir önceki yılın tüketici fiyat endeksi (TÜFE)'nin uygulanamayacağı açıktır.
+Bu maddi ve hukuki olgular göz önünde bulundurulduğunda; davanın reddi gerekirken mahkemece davanın kabulüne karar verilmesi; usul ve yasaya aykırı olup, bozma nedenidir.
+O halde, davalı Kurum vekilinin bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ: Hükmün yukarıda açıklanan nedenlerle BOZULMASINA 17.02.2015 gününde oybirliğiyle karar verildi.
