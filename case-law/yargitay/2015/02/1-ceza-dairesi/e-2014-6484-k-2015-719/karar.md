@@ -1,0 +1,7 @@
+1. Ceza Dairesi 2014/6484 E. , 2015/719 K.
+
+"İçtihat Metni" Ağır ceza Mahkemesi
+SUÇ : Kasten yaralama
+
+Toplanan deliller karar yerinde incelenip, sanık....’ın mağdur.. ..ı'yı kasten yaralama suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suç vasfı tayin, takdiri indirim sebebinin niteliği takdir kılınmış, savunmaları inandırıcı gerekçelerle değerlendirilerek reddedilmiş, incelenen dosyaya göre bozma üzerine verilen hükümde düzeltme nedeni dışında bir isabetsizlik görülmemiş olduğundan, sanık müdafiinin sanık hakkında lehe olan yasal hükümlerin uygulanması gerektiğine vesaireye yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle,
+Türkiye Cumhuriyet Anayasasının 90. maddesi son fıkrası ve Avrupa İnsan Hakları Sözleşmesinin 6/3-c maddesi uyarınca, 5271 sayılı CMK’nun 150, 234 ve 239. maddeleri gereğince, sanık için baro tarafından görevlendirilen zorunlu müdafii ücretlerinin sanıklardan tahsiline karar verilmesi yasaya aykırı ise de, bu husus yeniden yargılamayı gerektirmediğinden, CMUK’nun 322. maddesinin verdiği yetkiye dayanılarak; hüküm fıkrasının yargılama giderlerinin düzenlendiği bölümde dökümü gösterilen sanık.. için "442,66.TL" müdafii ücretinin hüküm fıkrasından çıkartılarak, sanığa yüklenen yargılama giderinin "523,19.TL" yerine "80,53.TL" olarak, değiştirilmesine karar verilmek suretiyle DÜZELTİLEN hükmün tebliğnamedeki düşünce gibi ONANMASINA, 17/02/2015 gününde oybirliği ile karar verildi.
