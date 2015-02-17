@@ -1,0 +1,8 @@
+16. Hukuk Dairesi 2015/1269 E. , 2015/1218 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+DAVA TÜRÜ : KADASTRO
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Dairemizin 25.11.2014 tarihli geri çevirme kararının gerekleri tam olarak yerine getirilmemiştir. Bu nedenle;
+Dava konusu 119 ada 36 parsel sayılı taşınmaza komşu 119 ada 6 parsel sayılı taşınmazın dayanağı ... mevkii, 1983 tarih ve 28 tahrir sayılı, 119 ada 7 parsel sayılı taşınmazın dayanağı ... mevkii, 1983 tarih ve 18 tahrir sayılı, 119 ada 20 parsel sayılı taşınmazın dayanağı ... mevkii, 1983 tarih ve 37 tahrir sayılı, 119 ada 25 parsel sayılı taşınmazın dayanağı ... mevkii, 1983 tarih ve 13 tahrir sayılı, 119 ada 12 parsel sayılı taşınmazın dayanağı ... mevkii, 1937 tarih ve 492 tahrir sayılı, 119 ada 16 parsel sayılı taşınmazın dayanağı ... mevkii, 1937 tarih ve 493, 494, 495, 496 ve 503 tahrir sayılı, 119 ada 10 parsel sayılı taşınmazın dayanağı ... mevkii, 491 tahrir sayılı ve ... mevkii 1983 tarih ve 5 tahrir sayılı vergi kayıtlarının İlçe Özel İdare Müdürlüğünden veya İl Özel İdare Müdürlüğünden getirtilmesi, çekişmeli taşınmazın doğusunda bulunan 120 ada 1 parsel sayılı taşınmaza ait kadastro tutanak örneği ile varsa tespit dayanağı belgelerin tüm tesis ve tedavüllerinin getirtilerek dosyasına konulması, geri çevirme kararında sözü edilen eksikliklerin titizlikle takip edilerek tam olarak yerine getirilmesi, belirtilen işlemler tamamlandıktan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 17.02.2015 gününde oybirliğiyle karar verildi.
