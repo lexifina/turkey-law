@@ -1,0 +1,14 @@
+13. Hukuk Dairesi 2015/5289 E. , 2015/4691 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi (Tüketici Mahkemesi Sıfatıyla)
+
+Taraflar arasındaki tüketicinin açtığı tüketici kredisinden kaynaklanan alacak davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın reddine yönelik olarak verilen hükmün süresi içinde davacı avukatınca temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+
+KARAR
+Davacı, davalı banka şubesinden çeşitli tarihlerde ve birden çok ihtiyaç kredisi kullandığını, kredi tahsis ücreti adı altında kesinti yapıldığını, yapılan kesintilerin zorunlu olup olmadığının bilirkişi raporundan sonra belli olacağını, alacak miktarının belli olmasından sonra ıslah talebinde bulunacağını ileri sürerek, talep ile alacak miktarını ıslah ile artırma hakkı saklı kalmak kaydıyla, kredi için haksız ve yersiz alındığını iddia ettiği kesintilerin, kredinin alındığı tarihten itibaren işleyecek en yüksek mevduat faizi ile birlikte davalıdan tahsiline karar verilmesini istemiştir.
+Davalı, davanın reddini dilemiştir.
+Mahkemece, davanın reddine karar verilmiş, hüküm davacı vekili tarafından temyiz edilmiştir.
+1-Dava, davacının davalı bankadan kullandığı ticari krediler nedeniyle alınan masrafların iadesine ilişkin olup,ticari dava niteliğindenir.6102 Sayılı Türk Ticaret Kanununun 5/3. Maddesine göre de; Asliye Ticaret Mahkemesi ile Asliye Hukuk Mahkemesi ve diğer hukuk mahkemeleri arasındaki ilişki görev ilişkisi olup, bu durumda göreve ilişkin usul hükümleri uygulanır. Görevle ilgili düzenlemeler kamu düzenine ilişkin olup taraflar ileri sürmese dahi yargılamanın her aşamasında re'sen gözetilir. Görevle ilgili hususlarda kazanılmış hak söz konusu olmaz. Taraflar arasındaki uyuşmazlık ticari krediye ilişkin olup Tüketicinin Korunması Hakkındaki Kanun kapsamında kalmadığına göre davaya bakmaya genel mahkeme görevlidir. O halde mahkemece görevsizlik kararı verilmesi gerekirken işin esası incelenerek yazılı şekilde karar vermiş olması usul ve yasaya aykırı olup, bozma nedenidir. Anılan yasa hükümleri gereği,ticari krediden kaynaklanan masrafların iadesine ilişkin açılan davaya bakma görevi Asliye Ticaret Mahkemesine aittir. Hal böyle olunca, ...ta müstakil Asliye Ticaret Mahkemesi bulunmadığından mahkemece, ara kararı ile uyuşmazlığa Asliye Ticaret Mahkemesi sıfatı ile bakılmasına karar verilerek uyuşmazlığın çözülmesi gerekirken, Tüketici Mahkemesi sıfatıyla karar verilmesi usul ve yasaya aykırıdır. Bozmayı gerektirir.
+2-Bozma nedenine göre davacı tarafın temyiz itirazlarının incelenmesine bu aşamada gerek görülmemiştir.
+SONUÇ:Yukarıda birinci bentte açıklanan nedenlerle hükmün BOZULMASINA, ikinci bentte açıklanan nedenlerle davacının temyiz itirazlarının incelenmesine yer olmadığına,
+17.2.2015 gününde oybirliğiyle karar verildi.
