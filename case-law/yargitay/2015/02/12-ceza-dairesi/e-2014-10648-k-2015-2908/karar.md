@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2014/10648 E. , 2015/2908 K.
+
+"İçtihat Metni"Mahkemesi :Ağır ceza Mahkemesi
+Dava : Koruma tedbirleri nedeniyle tazminat
+Hüküm : 2.149,96 TL maddi ve 4.000 TL manevi tazminatın davalıdan alınarak davacıya verilmesine
+
+Davacı vekilinin 18.03.2013 tarihli dilekçesi ile müvekkili davacının bir suç soruşturması nedeniyle tutuklu kaldığını, yapılan yargılama sonunda üzerine atılı suçtan beraatine hükmedildiğini belirterek CMK’nın 141. ve devamı maddeleri gereğince maddi ve manevi tazminat istemine ilişkin açılan davanın mahkemece kısmen kabulüne ilişkin hüküm, davalı vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Tazminat davasının dayanağı olan ...9. Asliye Ceza Mahkemesinin 2009/900 Esas - 2013/92 Karar sayılı ceza dava dosyasının incelenmesinde; sanığın (davacının) tefecilik yapma ve yaralama suçundan, tutuklu kaldığı, beraatine hükmedildiği, hükmün temyiz edilmeksizin 22.02.2013 tarihinde kesinleştiği, tazminat davasının 18.03.2013 tarihinde, CMK’nın 142/1. maddesinde öngörülen süre içinde yetkili ve görevli mahkemeye açıldığı, kanunda öngörülen yasal şartların oluştuğu anlaşılmakla,
+Yapılan incelemeye, toplanan ve karar yerinde açıklanan delillere, mahkemenin kovuşturma sonucunda oluşan inanç ve takdirine, gösterilen gerekçeye ve uygulamaya göre, davalı vekilinin sair temyiz itirazlarının reddine, ancak;
+Tazminat davasına dayanak olan ceza dosyasında davacının 03.09.2009 – 07.12.2009 tarihleri arasında 95 gün süreyle tutuklu kaldığı, mahkemece asgari ücret üzerinden yapılan hesaplamada tutukluluk süresinin 118 gün olarak belirlenmesi suretiyle tutuklulukta geçirilen süreden dolayı toplam maddi tazminat miktarının 1.712,30 TL yerine 2.149,96 TL olarak fazla şekilde tayini,
+Kanuna aykırı olup, davalı vekilinin temyiz itirazı bu itibarla yerinde görüldüğünden, hükmün bu nedenle 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca, BOZULMASINA, ancak yeniden yargılamayı gerektirmeyen bu konuda, aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden hükmün 1. bendinde yer alan maddi tazminat miktarının 1.712,30 TL’ye indirilmesi suretiyle sair yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 17.02.2015 tarihinde oybirliğiyle karar verildi.
