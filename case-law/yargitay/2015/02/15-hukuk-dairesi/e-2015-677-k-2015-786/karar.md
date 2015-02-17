@@ -1,0 +1,8 @@
+15. Hukuk Dairesi 2015/677 E. , 2015/786 K.
+
+"İçtihat Metni"Davacı ...... ile davalı ............. feri müdahil .......... arasındaki davadan dolayı ......Asliye Ticaret Mahkemesince verilen 20.11.2012 gün ve 2012/57-98 sayılı hükmü bozan Dairemizin 03.03.2014 gün ve 2014/322-1412 sayılı ilamı aleyhinde davalı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+
+- K A R A R -
+
+Mahkeme kararının davalı tarafından temyiz edilmesi üzerine Dairemizin 03.03.2014 günlü ilâmı ile kararın bozulmasına karar verilmiş, davalı vekilince bozma ilâmına karşın karar düzeltme yoluna başvurulmuş ise de, davacı vekili Avukat ... bozma ilâmından sonra mahkemeye verdiği 05.01.2015 tarihli dilekçesiyle davadan feragat ettiğini bildirmiştir. Adı geçen avukatın ....... Noterliğince düzenlenen 10.12.2012 gün ve ............ yevmiye nolu vekâletnamesinde davadan feragate yetkisi olduğu anlaşıldığından ve feragat 6100 sayılı HMK'nın 311. maddesi uyarınca kesin hükmün sonuçlarını doğuracağından feragat hakkında karar verilmek üzere davalı vekilinin karar düzeltme isteminin kabulüyle mahkeme kararının bozulması gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle Dairemizin 03.03.2014 gün ve 2014/322 Esas, 2014/1412 Karar sayılı ilâmının kaldırılmasına ve kararın davacı vekilinin feragat istemi hakkında karar verilmesi için BOZULMASINA, ödediği karar düzeltme harcının istek halinde karar düzeltme isteyen davalıya geri verilmesine, karara karşı tebliğ tarihinden itibaren 15 gün içinde karar düzeltme isteminde bulunulabileceğine 17.02.2015 gününde oybirliğiyle karar verildi.
