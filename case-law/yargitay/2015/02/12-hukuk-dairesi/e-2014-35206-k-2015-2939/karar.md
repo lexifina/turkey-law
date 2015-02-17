@@ -1,0 +1,10 @@
+12. Hukuk Dairesi 2014/35206 E. , 2015/2939 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki borçlu tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+Alacaklı tarafından başlatılan kambiyo senetlerine mahsus haciz yoluyla takipte, borçlu emekli maaşına konulan haczin kaldırılmasını talep etmiş olup mahkemece borçlunun emekli maaşının haczine muvafakat verdiği belirtilerek talebin reddine karar verilmiştir.
+İcra mahkemesince verilen kararlar, kural olarak maddi anlamda kesin hüküm teşkil etmemekle birlikte, aynı takip dosyası nedeniyle, aynı taraflar arasında ve aynı konuda daha önce verilen icra mahkemesi kararları, kesinleşmek koşuluyla sonraki şikayet yönünden kesin hüküm teşkil ederler.
+Somut olayda, borçlunun, daha önce de emekli maaşına konulan haczin kaldırılması için icra mahkemesine başvurduğu ve İcra Hukuk Mahkemesi'nin 09.04.2009 tarih ve 2008/84 E.- 2009/464 K.sayılı kararı ile “davacının davasının kısmen kabul, kısmen reddi ile, davacının maaşına konulan haczin 1/4'ü üzerindeki haciz baki kalmak üzere fazlasına ilişkin haczin kaldırılmasına” karar verildiği, kararın yasal süresinde temyiz edilmediğinden 21.04.2009 tarihinde kesinleştiği, görülmüştür.
+O halde mahkemece, daha önce verilen kararın kesin hüküm oluşturduğu da gözetilerek şikayetin reddine karar verilmesi gerekirken yazılı şekilde hüküm tesisi isabetsiz ise de, sonuçta istem reddedildiğinden sonucu itibariyle doğru olan kararın onanmasına karar vermek gerekmiştir.
+SONUÇ :Borçlunun temyiz itirazlarının reddi ile sonucu doğru mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK'nun 438. maddeleri uyarınca (ONANMASINA), alınması gereken 27,70 TL temyiz harcından, evvelce alınan harç varsa mahsubu ile eksik harcın temyiz edenden tahsiline, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 17.02.2015 gününde oybirliğiyle karar verildi.
