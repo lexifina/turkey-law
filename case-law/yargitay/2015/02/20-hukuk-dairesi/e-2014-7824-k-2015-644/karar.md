@@ -1,0 +1,15 @@
+20. Hukuk Dairesi 2014/7824 E. , 2015/644 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki davanın yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı Hazine tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+
+K A R A R
+
+Kadastro sırasında ... Köyü 128 ada 35 parsel sayılı 2896,57 m2 yüzölçümündeki taşınmaz, tarla niteliği ile belgesizden kazandırıcı zamanaşımı zilyetliği nedeniyle davalı ... adına tesbit edilmiştir.
+Davacı Hazine, taşınmazın devletin hüküm ve tasarrufu altındaki yerlerden olup, Hazineye ait olduğu iddiasıyla dava açmıştır.
+Mahkemece davanın reddine ve dava konusu parselin tesbit gibi davalı ... adına tapuya tesciline karar verilmiş, davacı Hazine tarafından temyiz edilmesi üzerine hüküm, Yargıtay 20. Hukuk Dairesinin 2010/8021 Esas ve 2010/10919 Karar sayılı kararıyla bozulmuştur.
+Hükmüne uyulan bozma kararında özetle; ''Mahkemece, davacı tarafa verilen süreye rağmen, taraf teşkili sağlanmadığı gerekçesiyle davanın reddi yolunda hüküm kurulmuş ise de, bu husus usûl ve kanuna aykırıdır. Arazi kadastrosu sırasında dava konusu parsel ölü ... oğlu ... adına tespit edilmiş, daha sonra nüfus müdürlüğünde yapılan araştırmada ise, baba adının ... olduğu saptanmıştır. Dava konusu taşınmazın tespitinde bilirkişilik yapan İdris Budulğan, ..., ... ve ...’dan ve davalı taşınmaza komşu 33 parsel maliki ..., 34 parsel maliki ..., 36 parsel maliki Budak’tan zabıta aracılığıyla sorularak taşınmazın gerçek malikinin kim olduğu saptanarak re'sen davaya dahil edilmeli, yapılan araştırma sonucu ... oğlu ... olduğu saptanır ise 3402 sayılı Kanunun 29. maddesi gereğince re'sen mirasçıları davaya dahil edilerek taraf teşkili sağlanmalı, ondan sonra işin esasına girilerek sonucuna göre bir karar verilmelidir.'' hükmüne değinilmiştir. Mahkemece, bozma kararına uyduktan sonra taraf teşkili sağlanmış ve davanın reddi ile ... oğlu ... adına yapılan tespitin iptaliyle ... oğlu ... adına tespit ve tapuya tesciline karar verilmiş, hüküm davacı Hazine vekili tarafından süresinde temyiz edilmiştir.
+Dava, kadastro tespitine itiraza ilişkindir.
+Yörede 2006 yılında yapılan ve kesinleşen arazi kadastrosu çalışmaları bulunmaktadır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye, uzman orman bilirkişi tarafından eski tarihli hava fotoğrafları ve memleket haritasına dayalı olarak yöntemine uygun biçimde yapılan inceleme ve araştırmada çekişmeli taşınmazın orman sayılmayan yerlerden olduğu anlaşıldığına ve adına tescil kararı verilen kişi yararına 3402 sayılı Kanunun 14. maddesinde yazılı kazandırıcı zamanaşımı zilyetliği yoluyla taşınmaz edinme koşullarının oluştuğu belirlenerek yazılı biçimde hüküm kurulmasında bir isabetsizlik bulunmadığına göre, yerinde görülmeyen temyiz itirazlarının reddi ile usûl ve kanuna uygun olan hükmün ONANMASINA, Harçlar Kanununun değişik 13/j maddesi gereğince harç alınmasına yer olmadığına 17/02/2015 gününde oy birliği ile karar verildi.
