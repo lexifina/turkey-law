@@ -1,0 +1,16 @@
+13. Hukuk Dairesi 2014/30518 E. , 2015/4566 K.
+
+"İçtihat Metni"MAHKEMESİ :Tüketici Mahkemesi
+
+Taraflar arasındaki alacak davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kısmen kabulüne kısmen reddine yönelik olarak verilen hükmün süresi içinde taraflar avukatınca temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+
+KARAR
+
+Davacı, ... İli, ... İlçesi, ..., 44784 Ada, 1 parselde kayıtlı bulunan taşınmazda davalı ... tarafından inşaa edilen B blok 41 numaralı bağımsız bölümü 74.700,00 TL bedelle satın aldığını, satış bedelinin 39.700,00 TL'lik kısmını peşin, 35.000,00 TL'lik kısmını ise diğer davalı ...’den bağlı kredi kullanarak ödediğini, satın aldığı bağımsız bölümün sözleşmede kararlaştırılan tarihte teslim edilmediğini, ayrıca sözleşmeye uygun şekilde imalat ve inşaat yapılmadığını ileri sürerek, fazlaya ilişkin hakları saklı kalmak kaydıyla, ıslah dilekçesiyle birlikte eksik ve ayıplı işler nedeniyle 12.324,00 TL'nin, kira kaybı nedeniyle 9.548,0 TL'nin avans faizi ile birlikte davalılardan müteselsilen tahsiline karar verilmesini istemiştir.
+Davalılar, davanın reddini dilemişlerdir.
+Mahkemece, bilirkişi raporu hükme esas alınarak, 12.324,00 TL eksik imalattan kaynaklanan alacağın 2.000,00 TL'sine dava tarihinden, 10.324,00 TL'sine ıslah tarihi olan 25.2.2013 tarihinden itibaren avans faizi işletilerek (davalı Bankanın sorumluluğu kredi miktarı ile sınırlı tutularak) davalılardan müştereken ve müteselsilen tahsiline, ayrıca 9.548,00 TL kira kaybı bedelinin davalılardan ....'den avans faiziyle birlikte tahsiline karar verilmiş, hüküm, davacı ve davalılar tarafından temyiz edilmiştir.
+2014/30518-2015/4566
+1-Dava, taşınmaz satış sözleşmesinden kaynaklanan eksik ve ayıplı işler nedeniyle imalat bedeli ve dairenin kararlaştırılan sürede teslim edilememesi nedeniyle tazminat istemine ilişkindir.
+Mahkemece, hükme esas alınan bilirkişi raporunda, davacının satın aldığı B Bloktaki inşaat seviyesinin %70,70 oranında tamamlandığı tespit edilerek eksik iş bedeli hesaplanmıştır. Davalılar tarafından ibraz edilen bir başka dava dosyasında alınan 28.11.2011 tarihli bilirkişi raporunda ise, B Bloktaki tamamlanma oranının daire bazında %75, blok bazında %65 olduğunun mütalaa edildiği anlaşılmaktadır. Bu durumda dava konusu dairenin bulunduğu B Bloktaki tamamlanma oranı konusunda birbiriyle çelişen farklı bilirkişi raporları mevcut olduğundan, eldeki dosyada alınan ve itiraz edilen bilirkişi raporuna dayanılarak hüküm tesis edilemez. O halde mahkemece, konusunda uzman yeni bir bilirkişi kurulu oluşturulmak suretiyle mahallinde keşif yapılmalı, B bloğun inşaat seviyesi taraf, mahkeme ve Yargıtay denetimine elverişli olacak ve bilirkişi raporları arasındaki çelişki giderilecek şekilde tespit edilmeli ve hasıl olacak sonuca göre bir karar verilmelidir. Açıklanan hususlar göz ardı edilerek, eksik inceleme ile yazılı şekilde hüküm kurulmuş olması, usul ve yasaya aykırı olup, bozmayı gerektirir.
+2-Bozma nedenine göre tarafların diğer temyiz itirazlarının incelenmesine bu aşamada gerek görülmemiştir.
+SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle hükmün temyiz BOZULMASINA, 2.bent gereğince tarafların diğer temyiz itirazlarının incelenmesine yer olmadığına, peşin alınan harcın istek halinde iadesine, 17.02.2015 gününde oybirliğiyle karar verildi.
