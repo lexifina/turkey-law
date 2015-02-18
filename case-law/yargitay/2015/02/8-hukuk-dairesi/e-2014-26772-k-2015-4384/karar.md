@@ -1,0 +1,9 @@
+8. Hukuk Dairesi 2014/26772 E. , 2015/4384 K.
+
+"İçtihat Metni"MAHKEMESİ : Asliye Hukuk Mahkemesi
+DAVA TÜRÜ : Tapu iptali ve tescil
+
+KARAR
+
+Dairenin 30.10.2014 tarih ve 2013/24007 Esas, 2014/19536 Karar sayılı geri çevirme yazısında; dava konusu 101 ada 283 parsel sayılı taşınmazın 14.05.2002 tarihli tapu kaydının ilk oluşturulduğu günden itibaren tüm tedavül kayıtları ile birlikte okunaklı ve onaylı suretlerinin, 3402 sayılı Yasa'nın Ek 4 maddesi gereğince yapılan kullanım kadastrosu çalışması sonucu oluşan belgeler, kadastro tutanağı düzenlenmiş ise tutanak aslı, düzenlenmemiş ise tesciline esas oluşturan belgelerin ilgili merciilerden getirilmesi istenildiği halde, sadece 31.12.2001 tarihinde yapılan ifrazdan sonraki işlemlere ilişkin kayıtlarının gönderildiği, Mahkemece, Dairenin geri çevirme yazısındaki istek denetlenmeden dosyanın temyiz incelemesi için Daireye iade edildiği saptanmıştır.
+Hal böyle olunca, dava dosyasının aynı nedenle iki sefer geri çevrilmesine karşılık son geri çevirme yazısı gereğinin Mahkeme Hakimince denetlenmeden ve istek yerine getirilmeden iade edildiği göz önünde bulundurularak, dördüncü yazışmaya neden olunmadan geri çevirme yazısının gereğinin Mahkeme Hakimince denetlendikten sonra, yukarıda belirtilen 101 ada 283 parsel sayılı taşınmazın ifraz nedeni ile oluşturulan 31.12.2001 tarihli tapu kaydının ilk oluşturulduğu günden itibaren tüm tedavül kayıtları ile birlikte okunaklı ve onaylı suretlerinin, 3402 sayılı Yasa'nın Ek 4 maddesi gereğince yapılan kullanım kadastrosu çalışması sonucu oluşan belgeler, kadastro tutanağı düzenlenmiş ise tutanak aslı, düzenlenmemiş ise tesciline esas oluşturan belgelerin ilgili merciilerden getirtilerek dosya arasına konulması, ondan sonra gönderilmesi için dosyanın Yerel Mahkemesi'ne GERİ ÇEVRİLMESİNE, 18.02.2015 gününde oybirliğiyle karar
