@@ -1,0 +1,13 @@
+11. Hukuk Dairesi 2014/17808 E. , 2015/2142 K.
+
+"İçtihat Metni"ASLİYE TİCARET MAHKEMESİ
+
+Taraflar arasında görülen davada ... Asliye Ticaret Mahkemesi’nce verilen 04/06/2014 tarih ve 2013/273-2014/148 sayılı kararın Yargıtayca incelenmesi davalı vekili ve fer'i müdahil TMSF vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, müvekkilinin .... Marmaris Şubesi'ne 21.11.1999 tarihinde vadeli olarak 3.500 TL, yatırdığını, ... çalışanlarının müvekkilinin iradesini sakatlamak suretiyle imzalattıkları havale talimatı ile mevduatı off shore hesabına aktardıklarını, bankalara olan güven kötüye kullanılmak suretiyle toplanan paraların geri dönüşü olmayacak şekilde tüketildiğini, müvekkilinin parasını geri alamadığını, bankaya TMSF tarafından el konulmasından sonra en son ...'ye satıldığını ileri sürerek, 3.500 TL'nin bankaya yatırıldığı tarihinden itibaren avans faiziyle birlikte davalıdan tahsilini talep ve dava etmiştir.
+Davalı vekili, husumet, hak düşürücü süre, zamanaşımı ve esas yönünden davanın reddini savunmuştur.
+Fer'i Müdahiller vekilleri; davanın reddini savunmuşlardır.
+Mahkemece, iddia, savunma ve tüm dosya kapsamına göre, kesinleşen ceza mahkemesi kararına göre ... aracılığıyla off shore hesabı açtıranların banka vasıta kılınmak suretiyle dolandırıldıkları, bu şekilde toplanan paraların grup şirketlerine ucuz kredi olarak aktarıldığı gerekçesiyle, davanın kabulüne, 3.500,00 TL'nin 21/11/1999 tarihinden 3095 sayılı Yasa'nın 2/2.maddesi uyarınca değişen oranlarda avans faiziyle davalıdan tahsiline karar verilmiştir.
+Karar, davalı vekili ve fer'i müdahil TMSF vekili tarafından temyiz edilmiştir.
+Dava dosyası içerisindeki bilgi ve belgelere, mahkemenin ek kararının gerekçesinde dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına ve davalının sorumluluğunun 818 sayılı BK'nın 41., 55. ve 6762 sayılı TTK'nın 336. maddelerinden kaynaklanmasına, zamanaşımı süresinin davacının parasını
+Off- Shore bankasından tahsil etme olanağının kalmadığının anlaşıldığı andan itibaren başlayacak olmasına göre, davalı vekili ve fer'i müdahil TMSF vekilinin tüm temyiz itirazlarının reddine karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, davalı vekili ve fer'i müdahil TMSF vekilinin temyiz itirazlarının reddi ile yerel mahkeme kararının ONANMASINA, ödediği temyiz peşin harcın isteği halinde temyiz eden davalı ....'ne iadesine, 18/02/2015 tarihinde oybirliğiyle karar verildi.
