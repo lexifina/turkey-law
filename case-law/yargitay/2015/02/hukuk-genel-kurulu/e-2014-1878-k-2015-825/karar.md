@@ -1,0 +1,6 @@
+Hukuk Genel Kurulu 2014/1878 E. , 2015/825 K.
+
+"İçtihat Metni" MAHKEMESİ : Samsun 2. Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki "sözleşmenin iptali" davasından dolayı, bozma üzerine direnme yoluyla; Samsun 2.Asliye Hukuk Mahkemesinden verilen 28.02.2013 gün ve 2013/31 E. 2013/137 K.sayılı kararın bozulmasını kapsayan ve Yargıtay Hukuk Genel Kurulundan çıkan 07.05.2014 gün, 2013/13-1089 E., 2014/621 K. sayılı ilamın, karar düzeltilmesi yoluyla incelenmesi davalı vekili tarafından verilen dilekçe ile istenilmiş olmakla; Hukuk Genel Kurulunca dilekçe, düzeltilmesi istenen ilam ve dosyadaki ilgili bütün kağıtlar okunduktan sonra gereği görüşüldü:
+Temyiz ilamında yer alan açıklamalara göre, 6217 sayılı Kanun'un 30.maddesi ile 6100 sayılı Hukuk Muhakemeleri Kanunu’na eklenen “Geçici madde 3” atfıyla uygulanmakta olan 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu’nun 440.maddesinde sayılan sebeplerden hiçbirisine uygun olmayan karar düzeltme isteğinin REDDİNE, aynı Kanunun 442/3. ve 4421 sayılı Kanun'un 4/b-1 maddeleri gereğince takdiren 248 TL para cezasının karar düzeltme isteyenden alınarak Hazineye gelir kaydedilmesine; Harçlar Kanunu uyarınca 57,60 TL harcın karar düzeltme talep edenden alınmasına,18.02.2015 gününde oybirliği ile karar verildi.
