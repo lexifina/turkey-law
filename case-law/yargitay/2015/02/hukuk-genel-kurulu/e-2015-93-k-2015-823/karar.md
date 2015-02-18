@@ -1,0 +1,6 @@
+Hukuk Genel Kurulu 2015/93 E. , 2015/823 K.
+
+"İçtihat Metni"MAHKEMESİ :İstanbul Anadolu 3. İcra Hukuk Mahkemesi
+
+Taraflar arasındaki "itirazın kaldırılması ve tahliye" davasından dolayı, bozma üzerine direnme yoluyla; Pendik 1. İcra Hukuk Mahkemesinden verilen 02.05.2012 gün ve 2012/145 E. 2012/480 K. sayılı kararın bozulmasını kapsayan ve Yargıtay Hukuk Genel Kurulundan çıkan 03.04.2013 gün ve 2012/6-1401 E. 2013/425 K. sayılı ilamın, karar düzeltilmesi yoluyla incelenmesi davalı vekili tarafından verilen dilekçe ile istenilmiş olmakla; Hukuk Genel Kurulunca dilekçe, düzeltilmesi istenen ilam ve dosyadaki ilgili bütün kağıtlar okunduktan sonra gereği görüşüldü:
+Temyiz ilamında yer alan açıklamalara göre 6217 sayılı Kanun’un 30. maddesi ile 6100 sayılı Hukuk Muhakemeleri Kanunu'na eklenen “Geçici Madde 3” atfıyla uygulanmakta olan 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu'nun 440. maddesinde sayılan sebeplerden hiçbirisine uygun olmayan karar düzeltme isteğinin REDDİNE, aynı Kanun'un 442/3. ve 4421 sayılı Kanun'un 4/b-1 maddeleri gereğince takdiren 248 TL para cezasının karar düzeltme isteyenden alınarak Hazineye gelir kaydedilmesine; Harçlar Kanun’u uyarınca 57,60 TL karar düzeltme harcından peşin alınanın mahsubu ile eksik 7,15 TL'nin karar düzeltme talep edenden alınmasına, 18.02.2015 gününde oybirliği ile karar verildi.
