@@ -1,0 +1,6 @@
+11. Hukuk Dairesi 2014/16674 E. , 2015/2175 K.
+
+"İçtihat Metni"MAHKEMESİ :TİCARET MAHKEMESİ
+
+Dava, İstanbul Boğazında akaryakıt yüklü tankerin batması sonucu çevreye verdiği zararların giderilmesi için yapılan çevre temizliğine nezaret, gözetim ve refakat hizmeti nedeniyle alacak istemine ilişkin olup, 04.10.2001 tarihli 2001/4610 esas sayılı Yargıtay 4. Hukuk Dairesi'nin ilamıyla davacının aktif dava ehliyetinin olduğu gerekçesiyle mahkemenin kararı bozulmuş, devamında yapılan yargılama sonucunda hüküm kurulmuş ve temyiz incelemesi için dosya Dairemize gönderilmekle beraber, Asliye Ticaret Mahkemesi'nce görülen davanın esasının ticaret Kanunu'nun Deniz Ticareti başlıklı beşinci kitabında düzenlenen bir husustan kaynaklanmadığı, aksine Çevre Kanunu ve ilgili diğer özel kanunlar kapsamında değerlendirilmesi gereken bir konu olduğu gerekçesiyle 2797 sayılı Yargıtay Kanunu'nun 14. maddesi uyarınca dosyanın temyiz inceleme görevi Dairemize ait olmayıp, Yargıtay 4. Hukuk Dairesi'ne ait bulunduğundan Dairemizin görevsizliğine karar vermek gerekmiştir.
+SONUÇ: Yukarıdaki açıklanan nedenlerle, Dairemizin görevsizliğine, dosyanın Yargıtay 4. Hukuk Dairesi Başkanlığı’na GÖNDERİLMESİNE, 18.02.2015 tarihinde oybirliğiyle karar verildi.
