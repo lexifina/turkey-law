@@ -1,0 +1,12 @@
+7. Ceza Dairesi 2013/21240 E. , 2015/9993 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 4733 sayılı yasaya muhalefet
+HÜKÜM : Hükümlülük, erteleme
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Sanık hakkında Dairemizde aynı gün incelemesi bulunan 2014/995 Esas sayılı dosyada, 07.02.2011 tarihinde kaçak sigara satmak suçundan 21.03.2011 tarihli iddianameyle açılan davada .... Asliye Ceza Mahkemesinin 2011/223 esas, 2011/682 karar sayılı ve 30.12.2011 günlü kararı ile mahkumiyet kararı verildiği görülmekle, sanığın anılan dosyadaki eylemi ile temyiz incelemesine konu ... Ceza Mahkemesinin 2011/183 esas sayılı dava dosyasındaki eyleminin suç ve iddianame tarihleri itibariyle aralarında hukuki kesinti bulunmadığı gözetilerek, her iki eylemin bir suç işleme kararının icrası kapsamında müteselsil suç olarak kabul edilmesi ve dosyaların birleştirilip sanık hakkında tek mahkumiyet hükmü kurulduktan sonra cezasının TCK.nun 43. maddesi gereğince arttırılması gerekirken yazılı şekilde hüküm kurulması,
+CMK.nun 231. maddesinde düzenlenen hükmün açıklanmasının geri bırakılması müessesesine engel hali bulunmayan sanığın, savunmalarında, hükmün açıklanmasının geri bırakılmasına karar verilmesini talep ettiği nazara alınarak, kamu zararından haberdar olmayan sanığa dava konusu sigaraların bilirkişi tarafından belirlenecek Cif değeri esas alınarak, gümrük idaresince hesaplanacak "eşyanın ithalinde öngörülen gümrük vergileri ve diğer eş etkili vergiler ile mali yükler toplam tutarı olan miktarın kamu zararı olduğunun bildirilmesi ve sonucuna göre, gerektiğinde Ceza Muhakemesi Kanunun 231/9 fıkrası da gözetilerek bir karar verilmesi gerekirken kamu zararının giderilmediği gerekçesi ile hükmün açıklanmasının geri bırakılmasına yer olmadığına karar verilmesi,
+Sanık hakkında erteli 1 yıl 8 ay hapis cezası tayin edildiği gözetilmeden 5237 sayılı TCK.nun 51/3. fıkrasına aykırı olarak denetim süresinin 1 yıl olarak belirlenmesi.
+Uzun süreli hapis cezası ertelenen sanık hakkında kazanılmış hak teşkil etmeyen ve güvenlik tedbiri niteliğinde olan TCK'nın 53. maddesinin uygulanması gerektiğinin gözetilmemesi,
+Yasaya aykırı, sanığın temyizi itirazları bu nedenlerle yerinde görüldüğünden hükmün 5320 sayılı Yasa'nın 8/1.maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321 maddesi uyarınca BOZULMASINA, sanığın cezada kazanılmış hakkının saklı tutulmasına 18.02.2015 günü oybirliğiyle karar verildi.
