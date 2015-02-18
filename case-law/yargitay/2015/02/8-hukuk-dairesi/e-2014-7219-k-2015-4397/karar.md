@@ -1,0 +1,12 @@
+8. Hukuk Dairesi 2014/7219 E. , 2015/4397 K.
+
+"İçtihat Metni"MAHKEMESİ : Asliye Hukuk Mahkemesi
+DAVA TÜRÜ : Tapu iptali ve tescil
+
+... ve müşterekleri ile Hazine ve dahili davalı ... aralarındaki ihtiyati tedbirin kaldırılmasına dair . Asliye Hukuk Mahkemesi'nden verilen 03.10.2008 gün ve 2008/114 sayılı hükmün Yargıtay'ca incelenmesi davacılar vekili tarafından süresinde istenilmiş olmakla; dosya incelendi, gereği düşünüldü:
+
+KARAR
+
+Taraflar arasında görülen tapu iptali ve tescil davasında, Mahkemenin 03.10.2013 tarihli dava konusu taşınmazlar üzerindeki ihtiyati tedbirin kaldırılmasına ilişkin ara kararı davacı vekili tarafından temyiz edilmiştir.
+Bilindiği üzere 6100 sayılı HMK.nun 394/1. maddesi hükmüne göre; "Karşı taraf dinlenmeden verilmiş olan ihtiyati tedbir kararlarına itiraz edilebilir.” Aynı maddenin 4. fıkrasına göre "İtiraz dilekçeyle yapılır, itiraz eden itiraz sebeblerini açıkça göstermek ve itirazının dayanağı olan tüm delilleri dilekçesine eklemek zorundadır. Mahkeme, ilgilileri dinlemek üzere davet eder; gelmedikleri taktirde dosya üzerinden inceleme yaparak kararını verir. İtiraz üzerine mahkeme, tedbir kararını değiştirebilir veya kaldırabilir” aynı maddenin 5. fıkrasında ise; "İtiraz hakkında verilen karara karşı kanun yoluna başvurulabilir. Bu başvuru öncelikle incelenir ve kesin olarak karara bağlanır...” denilmiştir. 6100 sayılı HMK'nun 341/1. fıkrasında, ilk dereceli mahkemelerden verilen ihtiyati tedbir taleplerinin reddi ve bu taleplerin kabulü halinde, itiraz üzerine verilecek kararlara karşı istinaf yoluna başvurulabileceği belirtilmiştir.
+İlk derece mahkemelerince verilen ihtiyati tedbir taleplerinin reddi veya bu taleplerin kabulü halinde, itiraz üzerine verilen kararların bölge adliye mahkemelerinin göreve başlama tarihine kadar istinaf yolu yerine temyiz yoluyla incelenip incelenemeyeceği konusunda, Yargıtay İçtihatları Birleştirme Hukuk Genel Kurulu'nca 21.02.2014 tarih 2013/1 Esas, 2014/1 Karar sayılı ilamıyla temyiz yolunun kapalı olduğuna karar verilmiştir. Bu nedenle davacı vekilinin temyiz dilekçesinin REDDİNE, taraflarca HUMK'nun 388/4. (HMK m.297/ç) ve HUMK'nun 440/I maddeleri gereğince Yargıtay Daire ilamının tebliğinden itibaren ilama karşı 15 gün içinde karar düzeltme isteğinde bulunulabileceğine ve 24,30 TL peşin harcın istek halinde temyiz eden davacılara iadesine 18.02.2015 tarihinde oybirliğiyle karar verildi.
