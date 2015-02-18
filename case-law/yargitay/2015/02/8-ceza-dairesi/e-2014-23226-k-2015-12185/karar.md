@@ -1,0 +1,12 @@
+8. Ceza Dairesi 2014/23226 E. , 2015/12185 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 6136 sayılı Yasaya aykırılık ve görevi yaptırmamak için direnme
+HÜKÜM : Hükümlülük ve müsadere
+
+Gereği görüşülüp düşünüldü:
+I- Görevi yaptırmamak için direnme suçundan kurulan hükmün temyiz incelemesinde;
+Yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin soruşturma sonucunda oluşan inanç ve takdirine, suçun oluşumuna ve niteliğine uygun kabul ve uygulamasına, hukuka uygun, yasal ve yeterli olarak açıklanan gerekçeye göre sanığın, hapis cezasının adli para cezasına çevrilmesi gerektiğine, ertelemeye ve hükmün açıklanmasının geri bırakılmasına yönelik temyiz itirazlarının reddiyle hükmün oybirliğiyle (ONANMASINA),
+II- 6136 sayılı Kanuna muhalefet suçundan kurulan hükmün temyiz incelemesine gelince;
+Dosyada mevcut ekspertiz raporu içeriğinde, suça konu tabancanın; namlusu içerisinde ateşli silah fişeklerinin istimalini engelleyen parçasının bulunmadığı ve mevcut haliyle 9 mm. çapında ses fişeklerinin yanı sıra yine bu fişeklerin uç kısmına uygun çapta kurşunmetal bilye veya benzeri cisimler takılarak tadil edilmiş yasak niteliği haiz fişekleri de atabildiğinin belirtilmesi ve olayda özel nitelikte fişek ele geçmemiş olması karşısında; dava konusu tabancanın marka, model ve üretim yılı tespit olunup Bilim, Sanayi ve Teknoloji Bakanlığından marka, model ve üretim yılı itibariyle bu silahların mevcut haliyle üretilmesine izin verilip verilmediği sorulup, bu silahın üretim şeması getirtilip, üretim şemasının temin edilememesi halinde ise suça konu silahın fotoğrafları, ekspertiz raporu eklenerek suça konu tabancanın gaz ayırıcı parçasında üretim sonrası tadilat yapılıp yapılmadığı sorulup dosya kül halinde Adli Tıp Kurumu'na gönderilerek silahın üretim izni verilen orijinal haline göre bilye geçişine imkan verecek şekilde gaz ayırıcı parçasının tadil edilip edilmediğine dair alınacak bir rapor ile 6136 sayılı Yasa kapsamında kalıp kalmadığı hususu kesin olarak saptanarak sonucuna göre sanığın hukuki durumunun tayin ve takdiri gerekirken, eksik araştırma ile yazılı biçimde hüküm kurulması,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş ol- duğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca uy- gulanması gereken 1412 sayılı CMUK.nun 321. maddesi gereğince (BOZULMASINA), 18.02.2015 gününde oybirliğiyle karar verildi.
