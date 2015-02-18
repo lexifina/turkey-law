@@ -1,0 +1,10 @@
+15. Ceza Dairesi 2014/483 E. , 2015/20932 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Mala zarar verme, yaralama
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+Mala zarar verme suçu başkasının mülkiyetinde bulunan taşınır veya taşınmaz malın kısmen veya tamamen yıkılması, tahrip edilmesi, yok edilmesi, bozulması kullanılamaz hâle getirilmesi veya kirletilmesiyle oluşur. Bu bakımdan, söz konusu suç, seçimlik hareketli bir suçtur. Yıkma, yalnızca taşınmazlar için söz konusudur. Taşınmazın önceki kullanış biçimine uygun olarak bir daha kullanılamaz duruma getirilmesini ifade eder. Yok etme, suça konu şeyin maddî varlığını ortadan kaldırmaktır. Bozma, suça konu şeyin, amacına uygun olarak kullanılması olanağını ortadan kaldırmaktır. Kirletme, başkasının binasının duvarına yazı yazmak, resim yapmak, afiş ve ilân yapıştırmak şeklinde gerçekleştirilmektedir.
+Katılanların araç ile seyir halinde iken aracın ön lastiğinin havasının inmesi üzerine aracı durdurarak indikleri, lastiği kontrol ettikleri sırada sanık ...'nın katılanların bulunduğu yere gelerek "siz burada ne yapıyosunuz köpeği mi çalacaksınız" dediği, katılanların lastiğin havasını kontrol ettiklerini cevaben söyledikleri, sanığın cep telefonu ile görüşme yaptığı, bir süre sonra elinde demir çubuk bulunan faili meçhul kişinin geldiği, sanık ve meçhul kişinin katılanlara demir çubuk ile vurmaları sonucu katılanların yaralandıkları, katılanların araca bindikleri, sonrasında sanığın yerden almış olduğu taş ile katılanlara ait aracın sol ön kapı camı ve kelebek camını kırdığı, sanığın bu şekilde üzerine atılı suçları işlediğinin iddia edildiği olayda, sanık ve katılan beyanları ile tüm dosya kapsamına göre atılı suçların sanık tarafından işlendiği anlaşılmakla hakkında verilen mahkumiyet kararlarında bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın temyiz itirazlarının reddiyle hükümlerin ONANMASINA, 18.02.2015 tarihinde oybirliğiyle karar verildi.
