@@ -1,0 +1,13 @@
+4. Hukuk Dairesi 2014/4782 E. , 2015/1643 K.
+
+"İçtihat Metni"MAHKEMESİ : Ankara 17. Asliye Hukuk Mahkemesi
+TARİHİ : 27/11/2013
+NUMARASI : 2012/227-2013/446
+
+Davacı H.. C.. vekili Avukat Gürkan tarafından, davalı G. İnş. Tes. Taah. San ve Tic. Ltd. Şti. aleyhine 24/04/2012 gününde verilen dilekçe ile itirazın iptali istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kabulüne dair verilen 27/11/2013 günlü kararın Yargıtay’ca incelenmesi davalı vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+1-Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre davalının aşağıdaki bendin kapsamı dışında kalan temyiz itirazları reddedilmelidir.
+2-Davalının diğer temyiz itirazına gelince;
+Dava, Avukatlık Kanunu'nun 165. maddesi gereğince ücret alacağının tahsili istemiyle başlatılan takibe davalı tarafından yapılan itirazın iptali istemine ilişkindir. Mahkemece, davanın kabulüne, alacağın %40’ını teşkil eden 1.288 TL icra inkar tazminatının davalıdan alınarak davacıya verilmesine karar verilmiş; hüküm, davalı tarafından temyiz edilmiştir.
+Dosya kapsamından; davacı avukat tarafından vekilliğini üstlendiği Ramazan adına Ankara 8. İş Mahkemesi'nin 2012/5-6 Esas ve Karar sayılı dava dosyasında davalı aleyhine açılan maddi ve manevi tazminat davasında davalı şirket ve müvekkil Ramazan haricen anlaşması sonucu sulh yoluyla yargılamanın sona erdirildiği ve tarafların birbirlerinden vekalet ücreti taleplerinin olmadığını bildirmesi üzerine mahkemece vekalet ücreti takdirine gerek olmadığına karar verildiği,eldeki dava dosyasında davacı avukatın ücret alacaklarının Avukatlık Kanunu'nun 164/4 ve son maddeleri ile Avukatlık Asgari Ücret Tarifesi'nin 6. maddesine göre bilirkişi tarafından hesaplandığı ve uyuşmazlığın çözümünün yargılamayı gerektirdiği anlaşılmaktadır. Bu nedenle, likit bir alacaktan söz edilemez.
+Şu durumda, icra inkar tazminatına hükmedilmiş olması doğru değildir. Ne var ki; belirlenen bu yanılgının giderilmesi yeniden yargılamayı gerektirmediğinden Hukuk Usulü Muhakemeleri Kanunu'nun 438/son maddesi gereğince kararın düzeltilerek onanması uygun görülmüştür.
+SONUÇ: Temyiz edilen kararın, yukarıda (2) numaralı bentte gösterilen nedenlerle hüküm fıkrasının icra inkar tazminatına ilişkin 4. bendinin hükümden çıkartılmasına, davalının diğer temyiz itirazlarının (1) numaralı bentte gösterilen nedenlerle reddiyle kararın düzeltilmiş bu biçiminin ONANMASINA ve peşin alınan harcın istek halinde geri verilmesine 18/02/2015 gününde oybirliğiyle karar verildi.
