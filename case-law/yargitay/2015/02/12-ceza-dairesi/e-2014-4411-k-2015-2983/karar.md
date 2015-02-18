@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2014/4411 E. , 2015/2983 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : 2863 Sayılı Kanuna Aykırılık
+Hükü : 2863 sayılı Kanunun 74/1; TCK'nın 62, 53/1-2-3, 58/6, 54/1, 63. maddeleri gereğince mahkumiyet
+
+2863 sayılı Kanuna aykırılık suçundan sanıkların mahkumiyetlerine ilişkin hüküm, sanıklar ve müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Bozma ilamına uyularak yapılan yargılamaya toplanıp karar yerinde gösterilen delillere mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine incelenen dosya kapsamına göre sanıklar ve müdafiinin, sair temyiz itirazlarının reddine; ancak;
+Sanıklar hakkında TCK'nın 58/6 maddesi uyarınca tekerrür hükümleri uygulandığı halde, mahkumiyet hükmünde açıkça hangi hükümlerin tekerrüre esas alındığı belirtilmeksizin, sanıkların tekerrüre esas mahkumiyeti bulunduğundan söz edilerek, haklarında, TCK'nın 58/6 maddelerinin uygulanmasına karar verilmesi,
+Kanuna aykırı olup, hükmün bu nedenle 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA; ancak, yeniden yargılamayı gerektirmeyen bu konuda, aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden, hüküm fıkrasının B) bendinin 4. paragrafının hükümden çıkarılarak yerine, “Sanık ...'ın adli sicil belgesindeki, ... 2. Asliye Ceza Mahkemesi'nin 21.02.2003 tarih, 340-39 E. K sayılı ilamının tekerrüre esas olduğu, sanık ...'in adli sicil belgesindeki,... Sulh Ceza Mahkemesi'nin 09.02.2004 tarih, 2003/23 E., 2004/8 K. sayılı ilamının tekerrüre esas olduğu anlaşılmakla, sanıklar hakkında TCK'nın 58/6-7 maddeleri gereğince cezasının mükerrirlere özgü infaz rejimine göre çektirilmesine ve cezalarının infazından sonra denetimli serbestlik tedbirinin uygulanmasına” cümlesinin eklenmesi suretiyle sair yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 18.02.2015 tarihinde oybirliğiyle karar verildi.
