@@ -1,0 +1,11 @@
+7. Ceza Dairesi 2013/17583 E. , 2015/10284 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 4733 sayılı Yasa'ya aykırılık
+HÜKÜM : Hükümlülük ve müsadere
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+1- Mahkemece teşdit ve temel cezanın belirlenmesindeki gerekçede, TCK'nın 61.maddesinde yer alan “suçun işleniş biçimi, fiilin özellikleri ve suç konusunun önem ve değeri” ifadeleri yazılmış olmakla beraber, somut olayla ilişkilendirilebilecek hususiyetin bulunmadığı, özellikle kaçak eşyanın miktarı itibarıyla suç konusunun önem ve değerine göre, cezaların şahsiliği ve uygulamada birliğin sağlanması bakımından, benzer olaylarla mukayese edildiğinde, daha çok miktarda sigara kaçakçılığı yapanlarla daha az miktarda kaçakçılık yapanlar arasında hakkaniyete uygun, adil bir ceza tayin edebilmek bakımından, 320 karton sigara kaçakçılığı yapan sanığın cezasının dosya içeriğine uygun düşmeyen gerekçeyle asgari hadden fazla uzaklaşılarak tayini,
+2- Sanık hakkında hükmolunan adli para cezasının taksitle tahsiline karar verilirken 5237 sayılı TCK.nun 52/4, 5275 sayılı yasanın 109 ve bu maddeye dayanılarak çıkarılan Ceza ve Güvenlik Tedbirlerinin İnfazı Hakkındaki Tüzüğün 51. maddelerine aykırı olarak sanığın aleyhine ve infaz yetkisini de kısıtlar şekilde adli para cezasının hükmün kesinleşme tarihinden itibaren taksitlendirilmesine karar verilmesi,
+3-Hükümden önce 01/03/2008 gün ve 26803 sayılı Resmi Gazete'de yayımlanarak aynı gün yürürlüğe giren 5739 sayılı Yasa'nın 5. maddesi ile yapılan değişiklikle, 5237 sayılı TCK.nun 50/6. madde ve fıkrasında yer alan "yaptırım" ibaresinin "tedbir" olarak değiştirilip, 5275 sayılı Yasa'nın 106. maddesinin 4. ve 9. fıkralarının yeniden düzenlenip, 10. fıkrasının da yürürlükten kaldırılması karşısında, hükümde infaz yetkisini kısıtlayacak şekilde "ödenmeyen adli para cezasının hapse çevrileceğinin sanığa ihtarına" karar verilmesi,
+Yasaya aykırı, sanığın temyiz itirazları bu nedenle yerinde görüldüğünden 5320 sayılı Yasa'nın 8/1.maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK.nun 321.maddesi uyarınca hükmün BOZULMASINA, 18.02.2015 tarihinde oybirliğiyle karar verildi.
