@@ -1,0 +1,7 @@
+11. Hukuk Dairesi 2014/16786 E. , 2015/2174 K.
+
+"İçtihat Metni"MAHKEMESİ :TİCARET MAHKEMESİ
+
+Taraflar arasındaki davadan dolayı (Kapatılan) Asliye Ticaret Mahkemesi’nce verilen 30/01/2014 gün ve 2011/398-2014/39 sayılı hükmün Yargıtayca incelenmesi taraf vekilleri tarafından istenilmekle dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+Dairemizce dosya üzerinde ve elektronik ortamda (UYAP) yapılan incelemede davalı ... vekili tarafından dosyaya sunulan 17.07.2014 havale tarihli temyiz dilekçesinin 2 sayfadan ibaret bulunduğu, ancak ilk sayfanın sonunda cümlenin yarım kaldığı ve 2. sayfadaki yazılarla bütünlük arz etmediği, bu nedenle temyiz dilekçesinin daha fazla sayfadan oluştuğu kanaati uyandırdığı, bu haliyle eksik incelemeye sebebiyet vereceği; ayrıca adı geçen davalının temyiz dilekçesinin davacıya tebligat çıkarıldığı ancak tebligat parçasının dönmediği, dosya içerisinde bulunmadığı, tebligat yapılmış ise dönen tebligat parçasının dosyaya eklenmesi ve gerektiği takdirde adı geçen davalının temyiz dilekçesinin davacıya tebligata çıkarılan örneği ile karşılaştırılarak aynı olduğunun teyit edilmesi ve temyiz dilekçesinin tamamının dosyaya eklenmesi, tüm bu eksiklerin giderilmesi her halükarda diğer temyiz istemlerinin incelenmesi için dosyanın Dairemize gönderilmek üzere mahalline geri çevrilmesine karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle dosyanın mahalline GERİ ÇEVRİLMESİNE, 18/02/2015 tarihinde oybirliğiyle karar verildi.
