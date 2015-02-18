@@ -1,0 +1,6 @@
+Hukuk Genel Kurulu 2015/164 E. , 2015/819 K.
+
+"İçtihat Metni"MAHKEMESİ : Manisa (Kapatılan) 2. İcra Hukuk Mahkemesi
+
+Taraflar arasındaki “itirazın iptali ve tahliye“ davasından dolayı, bozma üzerine direnme yoluyla; Manisa 2.İcra Hukuk Mahkemesinden verilen 14.05.2013 gün ve 2013/113 E-2013/141 K. sayılı kararın onanmasını kapsayan ve Yargıtay Hukuk Genel Kurulu'ndan çıkan 22.10.2014 gün ve 2013/6-1217 Esas -2014/813 Karar sayılı ilamın, karar düzeltme yoluyla incelenmesi davalı vekili tarafından verilen dilekçe ile istenilmiş olmakla; Hukuk Genel Kurulu'nca dilekçe, düzeltilmesi istenen ilam ve dosyadaki ilgili bütün kağıtlar okunduktan sonra gereği görüşüldü:
+Temyiz ilamında yer alan açıklamalara göre 6217 sayılı Kanunun 30.maddesi ile 6100 sayılı Hukuk Muhakemeleri Kanunu’na eklenen “Geçici madde 3” atfıyla uygulanmakta olan 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu’nun 440.maddesinde sayılan sebeplerden hiçbirisine uygun olmayan karar düzeltme isteğinin REDDİNE, aynı Kanunun 442/3. ve 4421 sayılı Kanunun 4/b-1.maddeleri gereğince takdiren 248,00 TL para cezasının karar düzeltme isteyenden alınarak Hazineye gelir kaydedilmesine; Harçlar Kanunu uyarınca eksik yatırılan 5,20 TL ilam harcının karar düzeltme talep edenden alınmasına, 18.02.2015 gününde oyçokluğu ile karar verildi.
