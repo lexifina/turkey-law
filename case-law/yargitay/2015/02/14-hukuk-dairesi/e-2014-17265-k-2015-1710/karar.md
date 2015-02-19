@@ -1,0 +1,6 @@
+14. Hukuk Dairesi 2014/17265 E. , 2015/1710 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+Davacı vekili tarafından, davalı aleyhine 04.01.2012 gününde verilen dilekçe ile önalım hakkı nedeniyle tapu iptali ve tescil istenmesi üzerine yapılan muhakeme sonunda; davanın kabulüne dair verilen 26.11.2013 günlü hükmün Yargıtayca, duruşmalı olarak incelenmesi davalı ... vekili tarafından istenilmekle, tayin olunan 04.11.2014 günü için yapılan tebligat üzerine temyiz eden davalı vekili Av. ... ile karşı taraf davacı vekili Av. ... geldiler. Açık duruşmaya başlandı. Süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra gelen tarafların sözlü beyanları dinlendi. Duruşmanın bittiği bildirildi. İş karara bırakıldı. Bilahare Dairemizin 04.11.2014 tarihli mahalline iade kararı sonrası dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+K A R A R
+Yapılan yargılamaya, toplanan delillere ve dosya içeriğine göre, mahkeme kararı ve dayandığı gerekçeler usul ve yasaya uygun bulunduğundan yerinde olmayan temyiz itirazlarının reddiyle hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edene yükletilmesine, 1.100 TL Yargıtay duruşma vekalet ücretinin davalıdan alınarak davacı tarafa verilmesine, kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere, 19.02.2015 tarihinde oybirliği ile karar verildi.
