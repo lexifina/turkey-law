@@ -1,0 +1,12 @@
+11. Hukuk Dairesi 2014/4301 E. , 2015/2226 K.
+
+"İçtihat Metni"MAHKEMESİ :TİCARET MAHKEMESİ
+
+Taraflar arasında görülen davada Asliye Ticaret Mahkemesi’nce verilen 16/12/2013 tarih ve 2013/307-2013/339 sayılı kararın duruşmalı olarak incelenmesi davalı vekili ve fer'i müdahil ... vekili tarafından istenmiş olup, duruşma için belirlenen 17/02/2015 günü başkaca gelen olmadığı yoklama ile anlaşılıp hazır bulunan davalı ... vekili Av. .... ve ... vekili Av. .... dinlenildikten sonra duruşmalı işlerin yoğunluğu ve süre darlığından ötürü işin incelenerek karara bağlanması ileriye bırakıldı. Tetkik Hakimi tarafından düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, müvekkilinin ... hesabında bulunan paranın banka çalışanlarının yönlendirmesi ile Off-Shore Ltd. Şti.ne gönderildiğini,esasında paranın yurt dışı edilmediğinin yargılamalar sonucu anlaşıldığını, davacının açıkça hataya düşürülüp yanıltıldığını ileri sürerek, şimdilik 21.246,20 TL alacağın temerrüt faizi ile davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
+Davalı vekili, davanın husumet, zamanaşımı ve esas yönünden reddini savunmuştur.
+Mahkemece, toplanan kanıtlar ve bilirkişi raporuna göre, ....'ye ..... tarafından gönderilen paraların aslında fiilen Kıbrıs’a aktarılmadığı, ...'nin hakim ortaklarına ait şirketlere kredi olarak verilmek üzere kullandırıldığı, dava konusu mevduattan en hafif kusurundan dahi sorumlu olan bankanın sorumlu olduğu, davacının zararının off shore bankasından tahsil etme olanağının kalmadığının anlaşıldığı andan itibaren zamanaşımı süresinin başlaması sebebiyle, zamanaşımı def‘inin reddine karar verilmesi gerektiği gerekçesiyle davanın kabulüne karar verilmiştir.
+Kararı, davalı vekili ile fer’i müdahil vekili temyiz etmiştir.
+Dava dosyası içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre, davalı vekili ve fer'i ... müdahil vekilinin tüm temyiz itirazları yerinde değildir.
+
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davalı vekili ve fer'i müdahil ... vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, davalı ve fer'i müdahil harçtan muaf olduğundan dolayı, harç alınmasına mahal olmadığına, 19/02/2015 tarihinde oybirliğiyle karar verildi.
