@@ -1,0 +1,9 @@
+14. Ceza Dairesi 2013/5171 E. , 2015/1231 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Kişiyi hürriyetinden yoksun kılma, kasten yaralama
+HÜKÜM : Mahkûmiyet
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle dosya incelendi;
+Sanık ... 11.01.2012 günü tebliğ edilen hükmün 1412 sayılı CMUK.nın 310. maddesinin birinci fıkrasında öngörülen ve tebliğden başlayan bir haftalık süreden sonra 20.01.2012 havale tarihli dilekçeyle temyiz edildiğinin anlaşılması karşısında, kanuni süresinden sonra gerçekleşen temyiz isteminin 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK.nın 317. maddesi uyarınca REDDİNE, yine Yargıtay Ceza Genel Kurulunun Dairemizce de benimsenen 21.06.2005 gün ve 61/82 sayılı Kararında vurgulandığı üzere, hükmün temyiz edilebilir olup olmadığını belirleme bakımından hüküm tarihindeki kanuni düzenlemenin dikkate alınması gerektiği, 14.04.2011 tarihinde yürürlüğe giren 6217 sayılı Kanunun 26. maddesiyle 5320 sayılı Kanuna eklenen geçici 2. madde ile hapis cezasından çevrilenler hariç sonuç olarak hükmedilen 3000 TL’ye kadar (dahil) para cezaları kesin nitelikte olup, verilen cezanın miktarı itibarıyla CMUK.nın 305/1. maddesi gereğince kesin olan hükmün temyizi mümkün bulunmadığından, sanık...'in kasten yaralama suçundan verilen hükme ilişkin temyiz isteminin 1412 sayılı CMUK.nın 317. maddesi uyarınca reddiyle, incelemenin sanıklar..., ..., ..., ... ve ... haklarında kişiyi hürriyetinden yoksun kılma suçundan kurulan hükümlerle sınırlı olarak yapılmasına karar verildikten sonra gereği düşünüldü:
+Delillerle iddia ve savunma, duruşma göz önünde tutularak tahlil ve takdir edilmiş sübutu kabul olunan fiillerin unsurlarına uygun şekilde tavsif ve tatbikatları yapılmış bulunduğundan, sanıkların yerinde görülmeyen temyiz itirazlarının reddiyle hükümlerin ONANMASINA, 19.02.2015 tarihinde oybirliğiyle karar verildi.
