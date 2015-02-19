@@ -1,0 +1,11 @@
+10. Hukuk Dairesi 2014/27698 E. , 2015/2636 K.
+
+"İçtihat Metni"Mahkemesi :İş Mahkemesi
+
+Dava, hizmet tespiti istemine ilişkindir.
+Mahkeme, bozmaya uyarak ilamında belirtildiği şekilde davanın kısmen kabulüne karar vermiştir.
+Hükmün, davalılar vekilleri tarafından temyiz edilmesi üzerine, temyiz isteklerinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+1-) Dosyadaki yazılara, toplanan delillere ve hükmün dayandığı gerektirici sebeplere göre, davalılar vekillerinin sair temyiz itirazlarının reddi gerekir.
+2-) Mahkemelerce verilen hükümlerin Hukuk Muhakemeleri Yasasının 294 ve 297. maddelerinde tanımlanan unsurları taşıması ve “…taleplerden her biri hakkında verilen hükümle, taraflara yüklenen borç ve tanınan hakların, sıra numarası altında; açık, şüphe ve tereddüt uyandırmayacak şekilde gösterilmesi…”yönündeki hükümlerinin kararın yazımında dikkate alınması gerekli olup, Mahkemece verilen hükümde Bilirkişi raporunun kararın eki sayılmasına dair ayrıca karar verilmesinin hükmün infazı sırasında bir faydası olmayacağı gibi tam aksine tereddüt oluşturacağının gözetilmemesi ve yine hükmün infazında tereddüt yaratacak şekilde, davacı lehine takdir edilen vekalet ücretinin, davalılardan alınarak davacıya verilmesi gerekirken, yazılı şekilde karar verilmiş olması, usul ve yasaya aykırı olup, bozma nedenidir.
+Ne var ki, bu aykırılıkların giderilmesi, yeniden yargılamayı gerektirmediğinden, hüküm bozulmamalı, 01.10.2011 tarihinde yürürlüğe giren 6100 sayılı Hukuk Muhakemeleri Kanunu’nun geçici 3. maddesi yollaması ile 1086 sayılı Hukuk Usulü Muhakemeleri Kanununun 438. maddesi gereğince düzeltilerek onanmalıdır.
+SONUÇ: Hükmün 2 nolu bendinde yer alan ''08.08.2012 havale tarihli teknik bilirkişi raporunun kararın eki sayılmasına'' cümlesinin silinerek hüküm fıkrasından çıkarılmasına, hükmün davacı lehine vekalet ücretine ilişkin 4 nolu bendinde geçen "davalıdan'' sözcüğünün silinerek, yerine, “davalılardan müştereken ve müteselsilen” sözcüklerinin yazılmasına ve kararın bu şekliyle DÜZELTİLEREK ONANMASINA, aşağıda yazılı temyiz harcının davalılardan .....'den alınmasına, 19.02.2015 günü oybirliğiyle karar verildi.
