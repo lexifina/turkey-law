@@ -1,0 +1,13 @@
+15. Ceza Dairesi 2015/1597 E. , 2015/20980 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Nitelikli dolandırıcılık
+HÜKÜM : Beraat
+
+Dosya incelenerek gereği düşünüldü;
+Dolandırıcılık suçunun oluşabilmesi için; failin bir kimseyi, kandırabilecek nitelikte hileli davranışlarla hataya düşürüp, onun veya başkasının zararına, kendisine veya başkasına yarar sağlaması gerekmektedir. Hile nitelikli bir yalandır. Fail tarafından yapılan hileli davranış belli oranda ağır, yoğun ve ustaca olmalı, sergileniş açısından mağdurun inceleme olanağını ortadan kaldıracak nitelikte bir takım hareketler olmalıdır. Kullanılan hileli davranışlarla mağdur yanılgıya düşürülmeli ve bu yanıltma sonucu yalanlara inanan mağdur tarafından sanık veya bir başkasına haksız çıkar sağlanmalıdır. Hilenin kandırıcı nitelikte olup olmadığı olaysal olarak değerlendirilmeli, olayın özelliği, fiille olan ilişkisi, mağdurun durumu, kullanılmışsa gizlenen veya değiştirilen belgenin nitelikleri ayrı ayrı nazara alınmalıdır.
+TCK'nın 158/1-e bendinde belirtilen, kamu kurum ve kuruluşlarının zararına olarak dolandırıcılık suçunun işlenmesi nitelikli hal kabul edilmiştir. Hangi kurum ve kuruluşların, kamusal nitelik taşıdığı, o kurumun kadro bakımından bağlı olduğu durumu düzenleyen mevzuata göre belirlenir. Bu nitelikli halin oluşması için, eylemin kamu kurum ve kuruluşlarının mal varlığına zarar vermek amacıyla işlenmesi gerekir.
+Zarar vermek, kamu kurum ve kuruluşlarından hakkı olmayan bir parayı almak ya da bir borcu geri vermemek şeklinde olabilir. Bu suçun zarar göreni kamu kurum ve kuruluşunun tüzel kişiliğidir. Kamu kurum ve kuruluşlarının zarar görmesi söz konusu değilse bu suç oluşmayacaktır.
+Dolandırıcılık suçunun kamu yararına çalışan hayır kurumlarının zararına işlenmesi madde kapsamında değildir.
+Sanığın 05.01.1995 tarihinde vefat eden eşi ...'nın maaşını almaktayken, 04.01.1996 tarihinde başkasıyla evlenmesine rağmen, bu evlenmeyi resmi kurumlara bildirmeyerek 17.04.2006 tarihine kadar eski eşinin maaşını almaya devam ettiği, böylece katılan kurumu 18.702,64 TL zarara uğratarak nitelikli dolandırıcılık suçunu işlediğinin iddia edildiği somut olayda; sanığın nüfus kaydı incelendiğinde evlendiğinin kolaylıkla anlaşılabilmesi karşısında unsurları itibariyle oluşmayan nitelikli dolandırıcılık suçundan verilen beraat kararında bir isabetsizlik görülmemiştir.
+Bozma üzerine, yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, katılan vekilinin temyiz itirazlarının reddiyle hükmün ONANMASINA, 19.02.2015 tarihinde oy birliğiyle karar verildi.
