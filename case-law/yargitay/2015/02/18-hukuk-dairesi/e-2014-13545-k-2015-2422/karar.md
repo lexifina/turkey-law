@@ -1,0 +1,11 @@
+18. Hukuk Dairesi 2014/13545 E. , 2015/2422 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Dava dilekçesinde, itirazın iptali ile takibin devamına %40'dan az olmamak üzere icra inkar tazminatının tahsili istenilmiştir. Mahkemece davanın kısmen kabulüne karar verilmiş, hüküm davalı vekili tarafından temyiz edilmiştir.
+
+Y A R G I T A Y K A R A R I
+
+Temyiz isteminin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup, gereği düşünüldü.
+Temyize konu edilen miktar karar tarihi itibarıyla 1.820,00 TL sını geçmemektedir.
+6100 sayılı Yasanın geçici 3. maddesi yollaması ile HUMK nun 5219 sayılı Yasa ile değişik 427. maddesinin ikinci fıkrası uyarınca miktar veya değeri 1.820,00TL yi geçmeyen kararlar kesin olduğundan miktar yönünden temyiz dilekçesinin REDDİNE, temyiz peşin harcının istek halinde temyiz edene iadesine, 19.02.2015 gününde oybirliğiyle karar verildi.
