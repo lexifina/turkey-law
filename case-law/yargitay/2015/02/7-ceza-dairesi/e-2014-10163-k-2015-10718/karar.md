@@ -1,0 +1,10 @@
+7. Ceza Dairesi 2014/10163 E. , 2015/10718 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5015 Sayılı Yasaya Muhalefet
+HÜKÜM : Hükümlülük, erteleme, müsadere
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+l- Sanık hakkında tayin edilen cezaya ilişkin olarak, kasten işlemiş olduğu bir suçtan mahkumiyeti bulunduğundan bahisle hakkında TCK.nun 62. maddesinin uygulanmamasına ve hükmün açıklanmasının geri bırakılmasına yer olmadığına karar verilmiş ise de, sanığın sabıkasına esas olan elektrik hırsızlığı suçunun 05.07.2012 tarihinde Resmi Gazete'de yayımlanarak yürürlüğe giren 6352 sayılı Kanunun 82. maddesi uyarınca yürürlükten kaldırılarak TCK'nın 163/3. maddesinde yeniden düzenlenmesi ve anılan Kanunun Geçici 2. maddesinin 2. fıkrasında; elektrik enerjisi hakkında hırsızlık suçundan mahkumiyeti bulunan kişinin anılan Kanunun yürürlüğe girdiği tarihten itibaren 6 ay içinde zararı tamamen tazmin etmesi halinde verilen cezanın tüm sonuçlarıyla ortadan kaldırılacağı hükme bağlanmış olması karşısında, sabıka kaydındaki elektrik hırsızlığına ilişkin ilamla ilgili olarak uyarlama yargılaması yapılıp yapılmadığı ve sanık tarafından ödeme yapılıp yapılmadığı belirlendikten sonra sonucuna göre sanık hakkında TCK.nun 62. maddesinin uygulanıp uygulanmayacağının ve hükmün açıklanmasının geri bırakılmasının yasal koşullarının oluşup oluşmadığının mahkemesince değerlendirilmesinde zorunluluk bulunması,
+2- Dava konusu nakil aracının bilinen değerine göre eşyanın gümrüklenmiş değeri göz önüne alındığında müsaderenin hakkaniyete uygun düşmeyeceği gözetilmeden nakil aracının iadesi yerine müsaderesine hükmolunması,
+Yasaya aykırı, sanığın ve müdahil vekilinin temyiz itirazları bu nedenle yerinde görüldüğünden, hükmün 5320 sayılı Yasa'nın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, 19.02.2015 günü oybirliğiyle karar verildi.
