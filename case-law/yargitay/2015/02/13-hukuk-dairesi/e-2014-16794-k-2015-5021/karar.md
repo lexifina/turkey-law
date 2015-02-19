@@ -1,0 +1,13 @@
+13. Hukuk Dairesi 2014/16794 E. , 2015/5021 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki alacak davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kabulüne yönelik olarak verilen hükmün süresi içinde davalı avukatınca temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+
+KARAR
+Davacı, davalıdan 25.000,00 TL bedelle 24.11.2011 tarihinde satın aldığı aracın %70 oranında hasarlı olduğunun kendisinden hile ile gizlendiğini ileri sürerek, satış değerinin dava tarihinden itibaren işleyecek yasal faizi ile birlikte tahsiline karar verilmesini istemiştir.
+Davalı, davanın reddini dilemiştir.
+Mahkemece, davanın kabulüne, 25.000,00 TL satış bedelinin dava tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan alınarak davacıya verilmesine, aracın davalıya iadesine karar verilmiş, hüküm, davalı tarafından temyiz edilmiştir.
+1-Dosyadaki yazılara, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere ve özellikle delillerin takdirinde bir isabetsizlik bulunmamasına göre davalının aşağıdaki bendin kapsamı dışında kalan diğer temyiz itirazlarının reddi gerekir.
+2-Dava, satın alınan aracın ayıplı olduğu iddiası ile açılan satış bedelinin iadesi istemine ilişkin olup, mahkemece satış bedeli olan 25.000,00 TL'nin dava tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan tahsiline karar verilmişse de, davacı, satın almış olduğu aracı iade etmeden ödediği satış bedeli için faiz talep edemeyeceğinden, mahkemece davacı alacağına, satışa konu aracın davalıya iade tarihinden itibaren faiz yürütülmesine karar verilmesi gerekirken, açıklanan bu husus göz ardı edilerek, alacağa dava tarihinden itibaren faiz yürütülmüş olması usul ve yasaya aykırı olup, bozmayı gerektirir. Ne var ki bu yanlışlığın giderilmesi yeniden yargılama yapılmasını gerektirmediğinden HUMK.’nun 438/7. maddesi gereğince hükmün düzeltilerek onanmasına karar verilmesi gerekmiştir.
+SONUÇ: 1. bent gereğince davalının diğer temyiz itirazlarının reddine, 2. bentte açıklanan nedenlerle temyiz edilen kararın ‘Hüküm’ başlıklı bölümünün 1. pragrafının 1. ve 2. satırlarında bulunan "25.000,00 TL nin dava tarihinden itibaren yasal faizi ile birlikte davalıdan alınarak davacıya verilmesine, Dava konusu olan ve davalı tarafından davacıya satılan ... (...) plakalı aracın davacı tarafından davalıya teslimine" sözlerinin karardan çıkarılarak yerine "Davanın kabulü ile satış bedeli olan 25.000,00 TL’nin aracın davalıya iade tarihinden itibaren yürütülecek yasal faizi ile birlikte davalıdan tahsili ile davacıya verilmesine" sözlerinin yazılmasına, kararın düzeltilmiş bu şekli ile ONANMASINA.peşin alınan harcın istek halinde iadesine, 19.2.2015 gününde oybirliğiyle karar verildi.
