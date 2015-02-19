@@ -1,0 +1,6 @@
+10. Hukuk Dairesi 2014/1631 E. , 2015/2517 K.
+
+"İçtihat Metni"..... adına Av. ..... ile .... Başkanlığı adına Av. .... arasındaki dava hakkında İş Mahkemesinden verilen 18.11.2013 günlü ve 2012/199-2013/648 karar sayılı hükmün, davacı avukatı tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+.... Sigortasına giriş tarihinin Türkiye’de sigorta başlangıç tarihi olduğunun ve yaşlılık aylığına hak kazandığının tespiti istemlerine ilişkin olan davada;
+Mahkemenin hüküm tarihi sonrası, 11.09.2014 günlü Resmi Gazetede yayımlanarak yürürlüğe giren 6552 sayılı Kanunla 3201 sayılı Kanunda yapılan değişiklikler üzerine davalı Kurumca çıkarılan 29.09.2014 gün ve 2014/27 sayılı Genelge uyarınca;
+Davacı sigortalının, anılan Genelgede öngörülen düzenlemeler çerçevesinde davalı Kurum’a başvurusunun olup olmadığı; başvurunun bulunması halinde, Kurumca herhangi bir işlem yapılıp yapılmadığı veya ne gibi işlemlerin yapıldığı, giderek sigorta başlangıcına ilişkin davacı istemi hakkında uyuşmazlığın devam ettirilip ettirilmediği hususunun, davalı Kurum’a sorularak alınacak cevap eklendikten sonra dosyanın incelenmek üzere gönderilmesi için mahalline GERİ ÇEVRİLMESİNE, 19.02.2015 gününde oybirliğiyle karar verildi.
