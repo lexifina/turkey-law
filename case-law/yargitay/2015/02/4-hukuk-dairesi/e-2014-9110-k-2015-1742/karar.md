@@ -1,0 +1,12 @@
+4. Hukuk Dairesi 2014/9110 E. , 2015/1742 K.
+
+"İçtihat Metni"MAHKEMESİ : Afşin 1. Asliye Hukuk Mahkemesi
+TARİHİ : 09/01/2014
+NUMARASI : 2013/916-2014/12
+
+Davacılar U.. A.. vd vekili Avukat İlhan tarafından, davalı E.Ü.A.Ş. Genel Müdürlüğü aleyhine 27/01/2012 gününde verilen dilekçe ile maddi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kabulüne dair verilen 09/01/2014 günlü kararın Yargıtay’ca incelenmesi davalı vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+1-Dosyadaki yazılara, kararın bozmaya uygun olmasına, delillerin değerlendirilmesinde bir isabetsizlik bulunmamasına göre aşağıdaki bendin kapsamı dışında kalan temyiz itirazları reddedilmelidir.
+2-Diğer temyiz itirazlarına gelince;
+Dava, haksız fiil nedeni ile uğranılan zararın ödetilmesi istemine ilişkindir. Mahkemece, dava kısmen kabul edilmiş; kararı davalı temyiz etmiştir.
+Mahkemece, davacının isteminin bir bölümünün kabulüne karar verildiği halde davanın kabulüne denilerek kabul ve reddedilen miktar üzerinden yargılama giderlerinin paylaştırılmaması ve davalı yararına vekalet ücreti takdir edilmemesi doğru olmamıştır. Ne var ki anılan yanılgı yeniden yargılama yapılmasını gerektirmediğinden hüküm fıkrasına davanın kabul ve ret edilen bölümü üzerinden yargılama giderlerinin paylaştırılması ve davalı yararına vekalet ücreti ödetilmesi cümleleri eklenerek HUMK nun 438/7. maddesi uyarınca kararın düzeltilerek onanması gerekmiştir.
+SONUÇ: Temyiz olunan kararın yukarıda (2) sayılı bentte gösterilen nedenle, hüküm fıkrasının 1 no lu bendinde yer alan “...Davanın...” kelimesinden sonra “...kısmen...” kelimesinin eklenmesine, 3 no lu bendinin sonunda yer alan “...davalıdan alınarak davacıya verilmesine...” tümcesinin silinmesine, yerine “...davanın kabul ve ret oranına göre 581,46 TL'sinin davalıdan alınarak davacıya verilmesine, bakiyesinin kendi üzerinde bırakılmasına...” cümlesinin eklenmesine, 4 no lu bendinin sonuna “...Davalı da kendisini vekil ile temsil ettirdiğinden Avukatlık Asgari Ücret Tarifesi'nin 12/1-2 maddesi uyarınca 1.154,73TL vekalet ücretinin davacıdan alınarak davalıya verilmesine...” cümlesinin eklenmesine, diğer temyiz itirazlarının ilk bentteki nedenlerle reddi ile kararın düzeltilen bu biçimi ile ONANMASINA ve peşin alınan harcın istek halinde geri verilmesine 19/02/2015 gününde oybirliğiyle karar verildi.
