@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2015/1988 E. , 2015/1364 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ : TESCİL
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Dairemizin 13.11.2014 tarih 2014/13918-13016 Esas-Karar sayılı geri çevirme kararı ile davacılar adına tesciline karar verilen ve fen bilirkişisi raporunda (B) harfiyle gösterilen bölümün 611 parsel sayılı taşınmaz kapsamında kalıp kalmadığının tespit ettirilerek 611 parsel sayılı taşınmazın tapu kaydının getirtilerek dosyasına konulması istenilmiştir. Mahkemece, eksikliklerin ikmal edildiği belirtilerek dosya temyiz incelemesi yapılmak üzere yeniden gönderilmiş ise de; geri çevirme gereklerinin yerine getirilmediği anlaşılmıştır. Bu nedenle, 11.03.2014 tarihli fen bilirkişisi raporunun eki kroki de eklenmek suretiyle Kadastro Müdürlüğüne müzekkere yazılarak raporda (B) harfiyle gösterilen ve davacı adına tesciline karar verilen bölümün 611 parsel sayılı taşınmaz içerisinde kalıp kalmadığının tespit ettirilmesi, 611 parsel sayılı taşınmazın haritasının getirtilmesi, bundan sonra Tapu Müdürlüğünden 611 parsel sayılı taşınmazın tapu kaydı ve tesisine esas tüm belgelerin getirtilerek dosyasına konulması, geri çevirme kararı gereklerinin tam olarak yerine getirilmesine gerekli özenin gösterilmesi, bundan sonra temyiz incelemesi yapılmak üzere gönderilmesi için, dosyanın yeniden Mahkemesine GERİ ÇEVRİLMESİNE, 19.02.2015 gününde oy birliği ile karar verildi.
