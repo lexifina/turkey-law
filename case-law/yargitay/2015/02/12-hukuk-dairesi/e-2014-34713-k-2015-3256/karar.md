@@ -1,0 +1,7 @@
+12. Hukuk Dairesi 2014/34713 E. , 2015/3256 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının bozulmasını mutazammın 23.09.2014 tarih, 18536/22196 sayılı daire ilamının müddeti içinde tashihen tetkiki alacaklı ... tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+....İcra Hukuk Mahkemesi'nin ihalenin feshi isteminin kabulü ile ihalenin feshine yönelik 15.04.2014 gün 2014/56 Esas ve 2014/293 Karar sayılı kararı, alacaklı tarafça temyiz edilmekle Dairemizin 2014/18536 Esas, 2014/22196 Karar sayılı ve 23.09.2014 tarihli ilamı ile onanmıştır. Alacaklı ... vekili 05.11.2014 tarihli dilekçesi ile karar düzeltme talebinde bulunmuş ise de; Avukat ...’ın ....Noterliği'nden düzenlenen ... yevmiye nolu ve 26.10.2011 tarihli tevkile ve temyiz talebinden feragat ve vazgeçmeye dair yetkiyi haiz vekaletnamesi ile 24.02.2014 tarihli yetki belgesini sunan ve bu belge gereğince yetkili olduğu anlaşılan alacaklı vekili Av....’ın tashihi karar talebinden feragat ettiğini beyan ettiği 09.02.2015 tarihli dilekçe içeriğinden anlaşılmakla karar düzeltme isteminin feragat nedeni ile reddine karar verilmesi gerekmiştir.
+SONUÇ : Alacaklının karar düzeltme isteminin feragat nedeni ile (REDDİNE) 19.02.2015 gününde oybirliğiyle karar verildi.
