@@ -1,0 +1,10 @@
+12. Hukuk Dairesi 2014/26214 E. , 2015/3199 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki borçlu tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+Alacaklı tarafından 6 adet bonoya dayalı olarak kambiyo senetlerine mahsus haciz yolu ile başlatılan takipte borçlunun, diğer itirazları ile birlikte, takibe konu senetlerin taraflar arasında düzenlenen finansal kiralama sözleşmesinin teminatı olarak verildiğini, söz konusu kira dönemlerine ait kira bedellerinin ödendiğini, alacaklının vadesi gelmemiş kira alacaklarını talep edemeyeceğini ileri sürerek borca itiraz ettiği, mahkemece faiz miktarına ilişkin olarak alınan bilirkişi raporu doğrultusunda istemin reddine karar verildiği görülmektedir.
+Somut olayda, takibin dayanağının 6 adet bono olduğu görülmekle birlikte, alacaklı tarafından ödeme emrinde alacak kalemlerinin “gecikmiş kira alacağı-vadesi gelecek kira alacağı-gecikmiş sigorta alacağı ve faizleri" şeklinde gösterildiği; senetlerin 03.09.2008 tarihli finansal kiralama sözleşmesi kapsamında verildiği hususunun da tarafların ve mahkemenin kabulünde olduğu anlaşılmaktadır.
+Alacaklı tarafından da kabul edilen finansal kiralamaya dair sözleşmelerdeki ibarelerden taraflara karşılıklı edim yüklendiği tartışmasız olup, bu durumda alacağın varlığı, miktarı ve tahsilinin gerekip gerekmediği yargılamayı gerektirmektedir.
+O halde mahkemece borçlunun itirazının kabulüne karar verilmesi gerekirken yanılgılı değerlendirme ile istemin reddi yönünde hüküm tesisi isabetsizdir.
+SONUÇ : Borçlunun temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 19.02.2015 gününde oybirliğiyle karar verildi.
