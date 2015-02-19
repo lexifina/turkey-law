@@ -1,0 +1,21 @@
+21. Hukuk Dairesi 2014/18976 E. , 2015/3014 K.
+
+"İçtihat Metni"MAHKEMESİ :İş Mahkemesi
+
+Davacı, iş kazası sonucu maluliyetinden doğan maddi ve manevi tazminatın ödetilmesine karar verilmesini istemiştir.
+Mahkeme ilamında belirtildiği şekilde, isteğin kısmen kabulüne karar vermiştir.
+Hükmün davalılardan .... vekili tarafından temyiz edilmesi üzerine temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+
+K A R A R
+
+1-Dosyadaki yazılara, kararın dayandığı delillerle, kanuni gerektirici sebeplere, temyiz edenin sıfatına, temyiz kapsam ve nedenlerine göre davalılar vekilinin aşağıdaki bendin kapsamı dışındaki sair temyiz itirazlarının reddine,
+2-Dava, zararlandırıcı sigorta olayı sonucu sürekli iş göremezliğe uğrayan sigortalının maddi ve manevi zararlarının giderilmesi istemine ilişkindir.
+Mahkemece, maddi tazminat isteminin kabulüne, manevi tazminat isteminin ise kısmen kabulüne karar verilmiştir.
+Tazminatın saptanmasında, zarar ve tazminata doğrudan etkili olan işçinin net geliri, bakiye ömrü, iş görebilirlik çağı, iş göremezlik oranı, kusur dağılımı, ... tarafından bağlanan gelirin ilk peşin sermaye değeri ve ödenen geçici iş göremezlik ödeneği gibi tüm verilerin hiçbir kuşku ve duraksamaya yer vermeyecek şekilde öncelikle belirlenmesi gerektiği tartışmasızdır. Öte yandan tazminat miktarının işçinin rapor tarihindeki bakiye ömrü esas alınarak aktif ve pasif dönemde elde edeceği kazançlar toplamından oluştuğu yönü ise söz götürmez. Başka bir anlatımla, işçinin günlük net geliri tespit edilerek bilinen dönemdeki kazancı mevcut veriler nazara alınarak iskontolama ve artırma işlemi yapılmadan hesaplanacağı, bilinmeyen dönemdeki kazancının ise; 60 yaşına kadar (aktif) dönemde, bilinen son kazancının yıllık olarak %10 arttırılıp %10 iskontoya tabi tutulması suretiyle, 60 yaşından sonrada bakiye ömrüne kadar (pasif) dönemde ise asgari geçim indirimi dikkate alınmaksızın hesaplanacak net asgari ücretle elde edeceği kazançların ortalama yöntemine başvurulmadan her yıl için ayrı ayrı hesaplanacağı Yargıtay'ın oturmuş ve yerleşmiş görüşlerindendir.
+Öteyandan, 6101 sayılı Türk Borçlar Kanununun Yürürlüğü ve Uygulama Şekli Hakkındaki Kanun 01.07.2012 tarihinde yürürlüğe girmiştir. Kanunun 2. maddesine göre “Türk Borçlar Kanununun kamu düzenine ve genel ahlaka ilişkin kuralları, gerçekleştirildikleri tarihe bakılmaksızın bütün fiil ve işlemlere uygulanır”. hükmüne yer verilmiştir. Dairemizin ve giderek Yargıtay'ın yerleşmiş görüşleri, Kurumca bağlanan gelirlerin peşin sermaye değerinin ve geçici işgöremezlik ödeneklerinin hesaplanan zarardan indirilmesi, Kurumun rücu hakkının korunması ve mükerrer ödemeyi önleme ilkesine dayandığından, kamu düzenine ilişkin olarak kabul edilmiştir. Kaldı ki, 6098 sayılı Kanunun 55. maddesi de emredici bir hükme yer verdiğinden gerçekleştiği tarihe bakılmaksızın tüm fiil ve işlemlere uygulanmalıdır.
+Somut olayda; maddi tazminat hesabında davacıya ... tarafından ödenen geçici iş göremezlik ödeneğinin rücu edilebilir kısmının hesaplanan maddi zarardan tenzili gerekirken, geçici iş göremezlik ödeneği tenzil edilmeden karşılanmayan zararın tespit edilmesi suretiyle yerleşik içtihatlara ve TBK.nın 55. maddesine aykırı olacak şekilde hüküm kurulması doğru olmamıştır.
+Yapılacak iş; uzman hesap bilirkişisinden yukarıda belirtilen prensiplere uygun şekilde hesap raporu aldırılması; bu rapora göre belirlenen toplam zarardan, davacı işçiye ... tarafından ödenen 7.043,04 TL geçici iş göremezlik ödeneğinin rücu edilebilir kısmının tenzili sonucu karşılanmayan zararın tespit edilmesi ile sonucuna göre karar verilmesinden ibarettir.
+Mahkemece, bu maddi ve hukuki olgular göz önünde tutulmaksızın hesaba ilişkin yetersiz bilirkişi raporu hükme dayanak alınmak suretiyle yazılı şekilde hüküm kurulması usul ve yasaya aykırı olup bozma nedenidir.
+O halde, davalılar vekilinin bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ: Hükmün yukarıda açıklanan nedenlerle BOZULMASINA, temyiz harcının istek halinde temyiz eden davalılardan .... 'ne iadesine
+19/02/2015 gününde oybirliğiyle karar verildi.
