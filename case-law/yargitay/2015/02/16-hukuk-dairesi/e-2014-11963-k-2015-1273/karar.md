@@ -1,0 +1,8 @@
+16. Hukuk Dairesi 2014/11963 E. , 2015/1273 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+DAVA TÜRÜ : KADASTRO
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Yargıtay bozma ilamında özetle; "uzman bilirkişi raporlarının hüküm için yeterli olmadığı, raporların ekindeki fotoğraflarda görülen taşınmazın niteliği ile rapor içeriklerinin çeliştiği açıklanarak mahkemece üç kişiden oluşacak ziraatçı bilirkişi kurulu da hazır olduğu halde mahallinde yeniden keşif yapılarak ziraatçı bilirkişi kurulundan çekişmeli taşınmazın tarım arazisi niteliğinde olup olmadığı, çekişmeli taşınmaz üzerindeki imar-ihyanın tamamlanarak taşınmazın tarım arazisine dönüşüp dönüşmediği hususlarında komşu parsellerle mukayeseli incelemeyi içerir ayrıntılı ve hüküm için yeterli rapor ile keşifte hazır olacak yerel bilirkişi ve tanıklardan, çekişmeli taşınmaz üzerinde sürdürülen zilyetliğin şekli ve süresi hususlarında olaylara dayalı bilgi alınması sonucuna göre bir karar verilmesi" gereğine değinilmiştir. Mahkemece bozma ilamına uyularak yapılan yargılama sonunda davanın reddine, çekişmeli taşınmazın tespit gibi tapuya tesciline karar verilmiş; hüküm, davacı ... vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, mahkemece hükmüne uyulan bozma kararında açıklandığı gibi işlem yapılıp sonucuna göre hüküm verilmiş olmasına, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde bulunmayan temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, ... harçtan muaf olduğundan harç alınmasına yer olmadığına, 19.02.2015 gününde oybirliği ile karar verildi.
