@@ -1,0 +1,10 @@
+12. Hukuk Dairesi 2014/29173 E. , 2015/3291 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki alacaklı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Sair temyiz itirazları yerinde değil ise de;
+Alacaklı tarafından genel haciz yoluyla başlatılan ilamsız takibe karşı borçlunun, borca ve ferilerine itiraz ettiği, alacaklının itirazın kaldırılması istemi ile icra mahkemesine başvurduğu, mahkemece istemin reddine karar verildiği ve alacaklı aleyhine tazminata hükmedildiği anlaşılmaktadır.
+İİK.nun 68/son maddesinin ilk cümlesinde; "İtirazın kaldırılması talebinin esasa ilişkin nedenlerle kabulü halinde borçlu, talebin aynı nedenlerle reddi halinde ise alacaklı, diğer tarafın talebi üzerine tazminata mahkum edilir" hükmü yer almaktadır.
+Somut olayda, mahkemece, takip dayanağı belgenin İİK'nun 68/1. maddesinde belirtilen belgelerden olmadığı gerekçesiyle davanın reddine karar verilmiş olup, borçlu yararına tazminata hükmedilebilmesi için, maddede öngörülen "talebin esasa ilişkin nedenlerle reddi" şeklindeki koşul oluşmadığından alacaklının tazminatla sorumlu tutulması isabetsiz olup, hükmün bu nedenle bozulması gerekir ise de, anılan yanlışlığın giderilmesi yeniden yargılama yapılmasını zorunlu kılmadığından kararın düzeltilerek onanması gerekmiştir.
+SONUÇ : Alacaklının temyiz itirazlarının kısmen kabulü ile İcra Hukuk Mahkemesi'nin 17.04.2014 tarih ve 2014/23 E. 2014/49 K.sayılı kararının hüküm bölümünün tazminatla ilgili (2) nolu bendinin karar metninden tamamen çıkarılmasına, kararın düzeltilmiş bu şekliyle İİK'nun 366. ve HUMK’nun 438. maddeleri uyarınca (ONANMASINA), mahkeme kararı düzeltilerek onandığından harç alınmasına yer olmadığına, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 19/02/2015 gününde oybirliğiyle karar verildi.
