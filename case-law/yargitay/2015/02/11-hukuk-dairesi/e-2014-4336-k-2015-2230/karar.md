@@ -1,0 +1,11 @@
+11. Hukuk Dairesi 2014/4336 E. , 2015/2230 K.
+
+"İçtihat Metni"ASLİYE TİCARET MAHKEMESİ
+
+Taraflar arasında görülen davada ... Asliye Ticaret Mahkemesi’nce verilen 21/11/2013 tarih ve 2012/126-2013/261 sayılı kararın duruşmalı olarak incelenmesi davalı vekili tarafından istenmiş olup, duruşma için belirlenen 17/02/2015 günü hazır bulunan davacı vekili Av. ... ile davalı vekili Av. H.. D.. dinlenildikten sonra duruşmalı işlerin yoğunluğu ve süre darlığından ötürü işin incelenerek karara bağlanması ileriye bırakıldı. Tetkik Hakimi Muktedir Lale tarafından düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, müvekkilinin de ortağı olduğu davalı şirketin 15.03.2012 tarihinde yapılan genel kurulunda yönetim ve denetim kurullarının ibra edilmesi, kar payının tamamen dağıtılmaması ve yönetim kurulu üyelerine TTK'nun 334 ve 335.maddeleri uyarınca izin verilmesine ilişkin alınan kararların yasa, anasözleşme ve iyiniyet kurallarına aykırı olduğunu ileri sürerek, anılan genel kurul kararlarının iptalini dava ve talep etmiştir.
+Davalı vekili, dava konusu genel kurulda alınan kararlarda hukuka aykırılığın sözkonusu olmadığını savunarak, davanın reddini istemiştir.
+Mahkemece, toplanan kanıtlar ve bilirkişi raporuna göre, 2011 yılı karının tamamının dağıtılmamasına ve kısmi olarak dağıtılmasına ilişkin alınan kararın ve uygulama şeklinin yasa, ana sözleşme ve iyi niyet kurallarına aykırı olduğu, dava konusu alınan diğer kararlarda ise yasa, ana sözleşme ve iyi niyet kurallarına aykırılık saptanmadığı gerekçesiyle davanın kısmen kabulüne karar verilmiştir.
+Kararı, davalı vekili temyiz etmiştir.
+Dava dosyası içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre, davalı vekilinin tüm temyiz itirazları yerinde değildir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davalı vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, takdir olunan 1.100 TL duruşma vekalet ücretinin davalıdan alınarak davacıya verilmesine, aşağıda yazılı bakiye 2,50 TL temyiz ilam harcının temyiz edenden alınmasına, 19/02/2015 tarihinde oybirliğiyle karar verildi.
