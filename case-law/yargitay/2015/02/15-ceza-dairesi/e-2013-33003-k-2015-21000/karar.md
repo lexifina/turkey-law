@@ -1,0 +1,12 @@
+15. Ceza Dairesi 2013/33003 E. , 2015/21000 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Mala zarar verme
+HÜKÜM : BEraat
+
+Dosya incelenerek gereği düşünüldü;
+Mala zarar verme suçu başkasının mülkiyetinde bulunan taşınır veya taşınmaz malın kısmen veya tamamen yıkılması, tahrip edilmesi, yok edilmesi, bozulması kullanılamaz hâle getirilmesi veya kirletilmesiyle oluşur. Bu bakımdan, söz konusu suç, seçimlik hareketli bir suçtur. Yıkma, yalnızca taşınmazlar için söz konusudur. Taşınmazın önceki kullanış biçimine uygun olarak bir daha kullanılamaz duruma getirilmesini ifade eder. Yok etme, suça konu şeyin maddî varlığını ortadan kaldırmaktır. Bozma, suça konu şeyin, amacına uygun olarak kullanılması olanağını ortadan kaldırmaktır. Kirletme, başkasının binasının duvarına yazı yazmak, resim yapmak, afiş ve ilân yapıştırmak şeklinde gerçekleştirilmektedir.
+Katılan ile sanığın komşu olup evlerinin bitişik olduğu, sanığın bahçesinde bulunan defne ağacının yapraklarının ve tohumlarının katılanın bahçesine düşmesi sonucu söz konusu bahçenin zarara uğradığı, bu şekilde sanığın üzerine atılı mala zarar verme suçunu işlediğinin iddia edildiği olayda, sanığın suç kastının bulunmadığı, durumun hukuki ihtilaf niteliği arzettiği, bu nedenle atılı suçun yasal unsurlarının oluşmadığı gerekçesine dayanan mahkemenin kabulünde bir isabetsizlik bulunmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, katılanın yerinde görülmeyen sair temyiz itirazlarının reddine, ancak;
+1136 sayılı Kanun'un 168. ve hüküm tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi'nin 13.maddesinin 5.fıkrası uyarınca beraat eden ve kendisini vekille temsil ettiren sanık lehine maktu avukatlık ücretinin hazineden alınmasına hükmedilmesi gerektiği halde yazılı şekilde katılandan alınmasına karar verilmesi,
+Bozmayı gerektirmiş, katılanın temyiz itirazları bu nedenlerle yerinde görülmüş olduğundan, hükmün 5320 sayılı Kanunun 8.maddesi uyarınca uygulanması gereken CMUK'nın 321.maddesi gereğince BOZULMASINA; fakat, bu aykırılığın yeniden duruşma yapılmaksızın aynı Kanun'un 322.maddesi uyarınca düzeltilmesi mümkün bulunduğundan; hüküm fıkrasının vekalet ücreti ile ilgi kısmında bulunan “katılandan“ ibaresinin çıkartılarak yerine “hazineden“ ibaresinin eklenmesi suretiyle sair yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 19.02.2015 tarihinde oy birliğiyle karar verildi.
