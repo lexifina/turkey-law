@@ -1,0 +1,12 @@
+13. Hukuk Dairesi 2014/5042 E. , 2015/4995 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki menfi tespit davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kısmen kabulüne kısmen reddine yönelik olarak verilen hükmün süresi içinde taraflar avukatınca temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+KARAR
+Davacı, davalının .... İcra Müdürlüğü'nün 2010/4509 Esas sayılı icra takip dosyası ile aleyhine haksız olarak başlattığı icra takibinin kesinleştiğini ileri sürerek, bu takip dosyasından dolayı borçlu olmadığının tespitine, hakkında yapılan takibin iptaline, davalının %40 tan aşağı olmamak üzere icra tazminatına mahkum edilmesine karar verilmesini istemiştir.
+Davalı, davanın reddini dilemiştir.
+Mahkemece, davacının açmış olduğu menfi tespit davasının kısmen kabulü ile 3.318,00TL'den dolayı borçlu olmadığının tespitine, fazlaya ilişkin talebinin reddine, takip Adana İcra Müdürlüğü'nde olup, yargı sınırı dışında olduğundan takibin iptaline ilişkin talebin reddine, karar verilmiş; hüküm, taraflarca temyiz edilmiştir.
+Davacı, davalının 10.750,00TL asıl alacağı takibe koyduğu icra takibinden dolayı borçlu olmadığının tespiti için eldeki davayı açmış ancak dava değerini 13.000TL olarak göstermiştir. Dosyaya kazandırılan 05.04.2013 tarihli bilirkişi raporunda da davacının uhdesinde davalıya ait toplam 13.000TL'nin bulunduğu, bu bedelden davacının lüzumlu olarak 3.318,00TL harcama yaptığı, geriye 9.682,00TL kaldığı belirtilmiş; mahkemece, bilirkişi raporu benimsenmek suretiyle hüküm tesis edilmiştir. Davacının talebi, icra takibinden dolayı menfi tespit olduğundan, davacı icra takibindeki asıl alacak bedeli ile bağlıdır. Hal böyle olunca, mahkemece bu durum gözetilmek suretiyle, sonucuna göre hüküm tesisi gerekirken, yanlış değerlendirmeyle, yazılı şekilde karar verilmesi usul ve yasaya aykırı olup, bozmayı gerektirir.
+2-Bozma nedenine göre, tarafların diğer temyiz itirazlarının incelenmesine gerek görülmemiştir.
+SONUÇ:Yukarıda 1. bentte açıklanan nedenle hükmün temyiz eden taraflar yararına BOZULMASINA, 2.bent gereğince tarafların diğer temyiz itirazlarının incelenmesine şimdilik yer olmadığına, peşin alınan 57,00 TL harcın davalıya, 24,30 TL harcın davacıya iadesine, HUMK’nun 440/1 maddesi uyarınca tebliğden itibaren 15 gün içerisinde karar düzeltme yolu açık olmak üzere, 19/02/2015 gününde oybirliğiyle karar verildi.
