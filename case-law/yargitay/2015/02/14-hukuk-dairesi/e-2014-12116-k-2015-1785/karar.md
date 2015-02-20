@@ -1,0 +1,15 @@
+14. Hukuk Dairesi 2014/12116 E. , 2015/1785 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Davacı vekili tarafından, davalılar aleyhine 30.01.2013 gününde verilen dilekçe ile ortaklığın giderilmesi istenmesi üzerine yapılan duruşma sonunda; davanın kabulüne dair verilen 05.06.014 günlü hükmün Yargıtayca incelenmesi bir kısım davalılar vekili tarafından istenilmekle süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya ve içerisindeki bütün evrak incelenerek gereği düşünüldü:
+
+K A R A R
+Dava, ortaklığın giderilmesi isteğine ilişkindir.
+Mahkemece, davanın kabulüne karar verilmiştir.
+Hükmü, davalı ... vekili temyiz etmiştir.
+Paydaşlığın (ortaklığın) giderilmesi davaları, paylı mülkiyet veya elbirliği mülkiyetine konu taşınır veya taşınmaz mallarda paydaşlar (ortaklar) arasında mevcut birlikte mülkiyet ilişkisini sona erdirip ferdi mülkiyete geçmeyi sağlayan, iki taraflı, tarafları için benzer sonuçlar doğuran davalardır.
+Paydaşlığın giderilmesi davasını paydaşlardan biri veya birkaçı diğer paydaşlara karşı açar. HMK'nın 27. maddesi uyarınca davada bütün paydaşların yer alması zorunludur. Paydaşlardan veya ortaklardan birinin ölümü halinde alınacak mirasçılık belgesine göre mirasçılarının davaya katılmaları sağlandıktan sonra işin esasının incelenmesi gerekir.
+Somut olayda; dava konusu edilen ve satışına karar verilen 8338 ada 4 parsel sayılı taşınmazın paylı maliklerinden ...’in 14.02.2013 tarihinde vefat ettiği ve geride mirasçı olarak Sulh Hukuk Mahkemesinin 19.02.2013 tarihli ve 2013/116-74 sayılı mirasçılık belgesine göre; ..., ... ve ...'i bıraktığı, bu mirasçıların davada davalı olarak gösterildikleri ancak mirasçılarından ...’in mirası reddettiğinin ileri sürüldüğü görülmektedir. Mirası reddeden mirasçı veya mirasçılar varsa, düzenlenecek mirasçılık belgesinde mirasçılık sıfatına sahip olan kişi veya kişiler ile miras paylarının gösterilmesi ve mirası ret durumuna işaret etmekle yetinilmemesi; mirası ret nedeniyle mirasçılık sıfatını kaybedenlerin ve bunların payının akıbetinin de (kime kalacağının) gösterilmesi gerekir.
+TMK'nın 611/1 maddesinde düzenlenen "yasal mirasçılardan biri mirası reddederse onun payı, miras açıldığı zaman kendisi sağ değilmiş gibi hak sahiplerine geçer" hükmü uyarınca, mirası reddedenlerin miras paylarının diğer mirasçılara intikal şekli kararda gösterilmelidir. Mahkemece nüfus kayıtları ve mirasçılardan ....'e ilişkin mirası ret kararı değerlendirilerek, mirası reddeden mirasçıların paylarının kime kalacağı hususunun açıkça gösterilmek suretiyle mirasçılık belgesi düzenlenmesi gerekir. Bu bakımdan "mirası reddin hukuki sonuçlarının" yansıtıldığı yeni bir veraset ilamı ibrazı için davacı vekiline yetki ve süre verilmesi, buna göre taraf teşkili sağlandıktan sonra esas hakkında bir karar verilmesi için hükmün bozulması gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle bir kısım davalılar vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA, peşin yatırılan harcın istek halinde yatırana iadesine, 20.02.2015 tarihinde oybirliği ile karar verildi.
