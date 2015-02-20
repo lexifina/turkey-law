@@ -1,0 +1,7 @@
+11. Hukuk Dairesi 2014/14128 E. , 2015/2312 K.
+
+"İçtihat Metni"MAHKEMESİ :FİKRİ VE SINAÎ HAKLAR HUKUK MAHKEMESİ
+
+Taraflar arasındaki davadan dolayı Fikri ve Sınaî Haklar Hukuk Mahkemesi’nce verilen 22/01/2014 gün ve 2012/80-2014/16 sayılı hükmün Yargıtayca incelenmesi davalı ... vekili tarafından istenilmekle dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+Mahkemece verilen karar davalı ... vekili tarafından temyiz edilmiş ise de yapılan ilk incelemesinde; davalı ...'e gerekçeli karar tebliğ evrakının usulüne uygun şekilde tebliğ edilmediği anlaşılmıştır. Adı geçen davalıya, kendi ülkesinde tebligat işlemi yapılmaya çalışılmış, evrakın bila tebliğ iade edilmesi üzerine bu kez ilanen tebligat yoluna gidilmiş ancak ilanen tebligat işlemi Türkiye'de yayın yapan bir gazete aracılığı ile gerçekleştirilmiştir. Buna karşın Tebligat Kanununun Uygulanmasına Dair Yönetmeliğin 50/2 maddesinde, ilanın yabancı ülke gazetesi aracılığı ile yapılması haline değinmiş olup, mahkemece gerekçeli karar evrakının, adı geçen davalının bulunduğu ülke gazetelerinden birinde ilanen yayınlanmasının ardından dosyanın temyiz incelemesi için gönderilmesi gerektiğinden anılan eksikliğin giderilmesini teminen dosyanın mahal mahkemesine geri çevrilmesine karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenle, dosyanın mahal mahkemesine GERİ ÇEVRİLMESİNE, 20.02.2015 tarihinde oybirliğiyle karar verildi.
