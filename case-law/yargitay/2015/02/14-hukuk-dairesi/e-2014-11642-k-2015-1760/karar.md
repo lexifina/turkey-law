@@ -1,0 +1,13 @@
+14. Hukuk Dairesi 2014/11642 E. , 2015/1760 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Davacı vekili tarafından, davalılar aleyhine 10.10.2012 gününde verilen dilekçe ile ortaklığın giderilmesi istenmesi üzerine yapılan duruşma sonunda; davanın kabulüne dair verilen 15.04.2014 günlü hükmün Yargıtayca incelenmesi davalı ... tarafından istenilmekle süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+K A R A R
+Dava, İİK'nın 121. maddesi uyarınca alınan yetki belgesine dayalı olarak açılan ortaklığın giderilmesi isteğine ilişkindir.
+Mahkemece, ortaklığın satış suretiyle giderilmesine karar verilmiştir.
+Hükmü, davalı ... temyiz etmiştir.
+1-Yapılan yargılamaya, toplanan delillere ve dosya kapsamına göre davalı ....'nun aşağıdaki bendin kapsamı dışında kalan temyiz itirazları yerinde görülmemiş, reddi gerekmiştir.
+2-Paydaşlığın (ortaklığın) giderilmesi davaları iki taraflı, taraflar için benzer sonuçlar doğuran davalar olup, sonuçta kazanan ve kaybeden taraftan söz edilemeyeceğinden yargılama giderleri ve vekalet ücretinin taraflara payları oranında yükletilmesi gerekir.
+Somut olaya gelince; mahkemece, davada yapılan yargılama gideri, harç ve vekalet ücretlerinin taraflardan payları oranında alınmasına karar verildiği halde satış bedelinden yargılama gideri, vekalet ücreti ve harç çıktıktan sonra arta kalan paranın tapudaki payları oranında paydaşlar arasında dağıtılmasına karar verilerek infazda tereddüt yaratacak şekilde çelişkili hüküm kurulması doğru görülmemiş ise de bu husus kararın bozulmasını ve yeniden yargılama yapılmasını gerektirmediğinden HUMK'nın 438/7. maddesi uyarınca hüküm sonucunun aşağıdaki şekilde düzeltilerek onanmasına karar vermek gerekmiştir.
+SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenle davalının diğer temyiz itirazlarının reddine, (2) numaralı bent uyarınca hükmün 3. fıkrasının hüküm sonucundan çıkartılarak yerine “satış bedelinin tapu kaydındaki ve Sulh Hukuk Mahkemesinin 2006/342-340 EK sayılı ve 2009/556-535 EK sayılı mirasçılık belgelerindeki payları oranında taraflara dağıtılmasına” cümlesinin yazılması, hükmün 4. fıkrasının hüküm sonucundan çıkartılarak yerine “Satış bedeli üzerinden binde 11,38 ilam harcından peşin ödenen harç düşülerek kalan harcın hisseleri oranında hissedarlardan alınarak, Hazineye gelir kaydına,” cümlesinin yazılması, suretiyle düzeltilmesine hükmün DEĞİŞTİRİLMİŞ ve DÜZELTİLMİŞ bu şekliyle ONANMASINA, peşin yatırılan harcın istek halinde yatırana iadesine, 20.02.2015 tarihinde oybirliği ile karar verildi.
