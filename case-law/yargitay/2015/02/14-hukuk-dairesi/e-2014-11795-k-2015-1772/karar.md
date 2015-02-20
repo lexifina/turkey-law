@@ -1,0 +1,19 @@
+14. Hukuk Dairesi 2014/11795 E. , 2015/1772 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacılar vekili tarafından, davalı aleyhine 11.09.2012 gününde verilen dilekçe ile önalım hakkına dayalı tapu iptali ve tescil istenmesi üzerine yapılan duruşma sonunda; davanın kabulüne dair verilen 25.03.2014 günlü hükmün Yargıtayca incelenmesi davalı vekili ve davacılar vekili tarafından istenilmekle süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+
+_K A R A R_
+Davacılar, paydaş oldukları 2 numaralı bağımsız bölümde dava dışı önceki paydaşın payını 03.05.2012 tarihinde davalıya satış yoluyla devrettiğini 24.07.2012 tarihli noter ihtarıyla öğrendiklerini, gerçek pay satış değerinin 35.000 TL olmasına rağmen önalım hakkına engel olmak için 90.000 TL olarak gösterildiğini ileri sürerek, davalı adına kayıtlı payın önalım nedeniyle adlarına tescilini istemişlerdir.
+Davalı, bedelde muvazaa bulunmadığını, tapu bedeli ile harç ve giderlerin depo edilmesi gerektiğini belirterek davanın reddini savunmuştur.
+Mahkemece, davanın kabulüne karar verilmiştir.
+Hükmü, davalı vekili ile davacılar vekili temyiz etmiştir.
+1-Yapılan yargılamaya, toplanan deliller ve dosya içeriğine göre, davacılar vekilinin tüm davalı vekilinin diğer temyiz itirazları yerinde görülmemiş, reddi gerekmiştir.
+2-Davalı vekilinin diğer temyiz itirazlarına gelince;
+Dava, önalım hakkı nedeniyle tapu iptali ve tescil isteğine ilişkindir.
+Önalım hakkı, paylı mülkiyet hükümlerine tabi taşınmazlarda bir paydaşın taşınmazdaki payını kısmen veya tamamen üçüncü kişiye satması halinde, diğer paydaşlara, satılan bu payı öncelikle satın alma yetkisi veren bir haktır. Bu hak, paylı mülkiyet ilişkisi kurulduğu anda doğar ve pay satışı yapılmasıyla kullanılabilir hale gelir.
+Davacı, önalım bedelinin tapuda gösterilen değerden az olduğunu ileri sürerek bedelde muvazaa iddiasında bulunması halinde bu iddiasını kanıtlamalıdır. Bedelde muvazaa iddiasını kanıtlayamaması halinde iddia edilen bedel ile tapuda gösterilen bedel arasındaki fark üzerinden davada kendisini vekille temsil ettiren davalı lehine vekalet ücretine hükmedilmesi gerekir.
+Somut uyuşmazlıkta, davalı vekili 11.10.2012 günlü cevap dilekçesi ile yargılama sırasında davanın reddini istemesi nedeni ile davada "davanın kabulü" olgusu gerçekleşmemiştir. Bu durumda tapuda müşterek mülkiyete konu taşınmazdan pay alan davalının, önalım hakkı davasının açılmasına sebebiyet verdiğinin kabulü gerekir. Bu nedenle mahkemece, davalı tarafın yargılama giderleri ile sorumlu tutulması doğru olmuştur.
+Ancak, davacılar dava konusu payın gerçekte 35.000 TL olduğunu önalım hakkına engel olmak için bedelin muvazaalı olarak 90.000 TL gösterildiğini iddia etmiştir. Davacı taraf bedelde muvazaa iddiasını kanıtlayamamış, tapuda gösterilen satış bedeli ve tapu harç ve masrafları toplamı 92.970 TL üzerinden önalım hakkının tanınmasına karar verilmiştir. Bu durumda iddia olunan bedel ile mahkemenin kabul ettiği önalım bedeli arasındaki fark üzerinden davada kendisini vekille temsil ettiren davalı yararına vekalet ücreti takdiri ile yargılama giderinin bu orana göre paylaştırılması gerekirken satış bedelinin tamamı üzerinden davacı yararına vekalet ücreti takdir olunarak yargılama giderlerinin tümünün davalıdan tahsiline karar verilmesi doğru görülmemiş, hükmün bu nedenle bozulması gerekmiştir.
+SONUÇ: Yukarıda (1.) bentte açıklanan nedenlerle davacılar vekilinin tüm davalı vekilinin diğer temyiz itirazlarının reddine; (2.) bentte açıklanan nedenlerle davalı vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA, peşin harcın istek halinde davalı tarafa iadesine, kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere, 20.02.2015 gününde oybirliği ile karar verildi.
