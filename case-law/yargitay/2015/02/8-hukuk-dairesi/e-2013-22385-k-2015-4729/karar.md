@@ -1,0 +1,20 @@
+8. Hukuk Dairesi 2013/22385 E. , 2015/4729 K.
+
+"İçtihat Metni"MAHKEMESİ : İcra Hukuk Mahkemesi
+DAVA TÜRÜ : İstihkak
+
+Yukarıda tarih ve numarası yazılı Mahkeme kararının müddeti içinde temyizen tetkiki temyiz eden tarafından istenmesi üzerine bu işle ilgili dosya mahallinden Daire'ye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+
+K A R A R
+
+Davacı alacaklı,. İcra Müdürlüğü'nün 2012/914 sayılı sayılı takip dosyasında 14.09.2012 tarihinde haczedilen menkullerin istihkak iddiasında bulunan davalı 3. kişiye ait olmadığını ileri sürerek İİK'nun 99. maddesine dayalı olarak 3. kişinin istihkak iddiasının reddi ile davanın kabulüne karar verilmesini istemiştir.
+Davalı 3. kişi vekili, istihkak idiasının alacaklıya bildirilmesinden itibaren alacaklı tarafından süresinde itirazda bulunulmadığını, borçlu adresinde haczedilen mahcuzların davalı 3. kişiye ait olup kullanım sözleşmesi gereğince borçluya teslim edildiğini belirterek davanın reddi gerektiğini savunmuştur.
+Mahkemece toplanan delillere göre: istihkak iddiasının reddine ilişkin olarak açılan davada alacaklının hukuki yararı bulunmadığı, davanın istihkak iddiasında bulunan 3. şahıs tarafından açılması kanun gereği olduğundan, davanın reddine, İcra Mahkemesi'nce takibin taliki veya devamına ilişkin bir karar verilmediğinden bu hususta re’sen karar verilmesi gerektiği gerekçesiyle de takibin ve istihkak iddiasına konu mallar üzerindeki hacizlerin devamına, istihkak iddiasında bulunan ... istihkak davası açmakta muhtariyetine karar verilmiş; hüküm, davalı 3. kişi tarafından temyiz edilmiştir.
+Dava, alacaklının İİK’nun 99. maddesine dayalı olarak açtığı 3. kişinin istihkak iddiasının reddi talebine ilişkindir.
+1-Dava konusu taşınır mallar 14.09.2012 tarihinde borçlu ... yetkilisi huzurunda haczedilmiş, borçlu Kooperatif yetkilisi tarafından haczedilen mallar hakkında 3.kişi lehine istihkak iddiasında bulunulmuş, 3. kişi vekili tarafından yazılı olarak da istihkak iddiasında bulunulması üzerine davacı alacaklı tarafından istihkak iddiasının reddi davası açılmıştır. İstihkak iddiası ile yasada öngörülen hak düşürücü dava süresi kesilmiştir. İstihkak iddiası üzerine İcra Müdürlüğü'nce İİK'nun 97/1 maddesindeki prosedürün işletilmesi gerekir. Prosedür işletilmemişse, dava açma süresi henüz başlamış olamayacağından 3. kişi davasını hacizli mal satılarak bedeli alacaklıya ödeninceye kadar
+
+.//..
+açabilir. Prosedür işletilmişse İcra Mahkemesi'nce verilecek kararın tefhimi veya tebliğinden itibaren 7 gün içinde istihkak davasını açabilir. (İİK.97/6) Ancak bu süre içerisinde davanın alacaklı tarafından açılmasını engelleyen yasal bir düzenleme bulunmadığından, alacaklı tarafından da bu dava açılabilir.
+Somut olayda davacı alacaklının istihkak davası açmakta hukuki yararının bulunduğunun kabulü gerekir. Mahkemece somut olayın özelliğine göre ispat külfetinin kime ait olduğu değerlendirilerek ve taraf delilleri toplandıktan sonra oluşacak sonuca göre karar verilmesi gerekirken yazılı şekilde hukuki yarar yokluğundan davanın reddine karar verilmesi doğru görülmemiştir.
+2- Öte yandan istihkak iddiası üzerine, İcra Müdürlüğü'nce İİK 97. maddesinde belirtilen prosedür uygulanıp dosya İcra Mahkemesi'ne gönderilmediğinden, alacaklının açtığı istihkak iddiasının reddi davasında sadece davanın reddine veya kabulüne karar verilmesiyle yetinilmesi gerekirken, re'sen takibin devamına yönelik karar verilmesi de doğru görülmemiştir.
+Yukarıda açıklanan nedenlerle davalı 3. kişinin temyiz itirazlarının kabulüyle hükmün İİK'nun 366. ve HUMK'nun 428. maddesi gereğince BOZULMASINA,taraflarca HUMK'nun 388/4. (HMK m.297/ç) ve İİK'nun 366/3. maddeleri gereğince Yargıtay Daire ilamının tebliğinden itibaren ilama karşı 10 gün içinde karar düzeltme isteğinde bulunulabileceğine ve 24,30 TL peşin harcın istek halinde temyiz edene iadesine, 20.02.2015 tarihinde oybirliğiyle karar verildi.
