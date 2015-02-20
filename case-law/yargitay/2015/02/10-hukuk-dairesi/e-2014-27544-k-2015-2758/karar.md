@@ -1,0 +1,11 @@
+10. Hukuk Dairesi 2014/27544 E. , 2015/2758 K.
+
+"İçtihat Metni"Mahkemesi :İş Mahkemesi
+
+Dava, 1479 sayılı Kanuna tabi sigortalılığın tespiti istemine ilişkindir.
+Mahkemece, bozma ilamına uyulduğu belirtilerek, ilâmında belirtildiği şekilde isteğin kısmen kabulüne karar vermiştir.
+Hükmün, davalı Kurum avukatı tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi Dr. ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+1) Hukuk Muhakemeleri Kanunu’nun 297. maddesinin (2). fıkrasında “hükmün sonuç kısmında, gerekçeye ait herhangi bir söz tekrar edilmeksizin, taleplerden her biri hakkında verilen hükümle, taraflara yüklenen borç ve tanınan hakların, mümkünse sıra numarası altında açık, şüphe ve tereddüt uyandırmayacak şekilde gösterilmesi gereklidir”, hükmü öngörülmüş olup, bu hükme aykırı olarak kabul edilen sürenin hüküm fıkrasında belirtilmemesi usul ve yasaya aykırıdır.
+2) Dairemizce de benimsenen Yargıtay Hukuk Genel Kurulunun 28.05.2008 tarihli 2008/10-370-410 E.K. sayılı ilamında ayrıntıları açıklandığı üzere, davanın kısmen kabulüne karar verildiğine göre, reddedilen kısım yönünden davada kendisini vekille temsil ettiren davalı Kurum yararına vekalet ücreti takdir edilmemesi isabetsizdir.
+Ne var ki; bu hususların düzeltilmesi yeniden yargılama yapılmasını gerektirmediğinden hüküm bozulmamalı, (6100 sayılı Hukuk Muhakemeleri Kanununun Geçici 3. maddesinde yer alan 1086 sayılı Yasanın temyize ilişkin hükümlerinin uygulanmasının gerektiğine ilişkin düzenleme gereğince) Hukuk Usulü Muhakemeleri Kanununun 438. maddesi gereğince düzeltilerek onanmalıdır.
+SONUÇ:1- Hüküm fıkrasının 1. bendinde yer alan "1479 sayılı Yasa kapsamında" ibaresinden sonra gelmek üzere "25.04.1988-29.08.2001" tarihleri arasında" sözcüklerinin eklenmesine, vekalet ücretine ilişkin 3. bendine “davanın kısmen reddi nedeniyle karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi uyarınca davalı Sosyal Güvenlik Kurumu yararına takdir olunan 1.500,00 TL maktu vekalet ücretinin davacıdan alınarak davalı Sosyal Güvenlik Kurumuna verilmesine” sözcüklerinin eklenmesine hükmün bu şekliyle DÜZELTİLEREK ONANMASINA, 20.02.2015 günü oybirliği ile karar verildi.
