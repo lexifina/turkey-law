@@ -1,0 +1,8 @@
+8. Ceza Dairesi 2014/21748 E. , 2015/12414 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Görevi kötüye kullanma, özel belgede sahtecilik, resmi belgede sahtecilik ve banka veya kredi kartlarının kötüye kullanılması
+HÜKÜM : Sanıklar hakkında güveni kötüye kullanma suçundan hükümlülük ve erteleme, özel belgede sahtecilik, resmi belgede sahtecilik ve banka veya kredi kartlarının kötüye kullanılması suçlarından beraat
+
+Gereği görüşülüp düşünüldü:
+TCK.nun 245/2 ve 245/3. maddelerinde tanımlanan suçlardan zarar görme olasılığı bulunan Asya Katılım Bankası A.Ş. ile HSBC Bank A.Ş'nin yokluğunda verilen hükmün tebliğ edildiğine ilişkin bir belgeye rastlanılmadığından, varsa dosyasına konulması, aksi halde gıyabi hükmün CMK.nun 34/2. madde ve fıkrasında belirtilen başvurulabilecek kanun yolu, süresi, mercii ve şekli de belirtilmek suretiyle yöntemine uygun olarak tebliğ edilerek alındı belgesiyle, temyiz edildiği takdirde temyiz dilekçesi de dosya içerisine konularak bankaların temyiz istemleri ve ayrıca katılanın temyizinin sanıklar hakkında özel belgede sahtecilik, resmi belgede sahtecilik ve banka veya kredi kartlarının kötüye kullanılması suçlarından kurulan beraat kararlarını da kapsadığı ancak tebliğnamenin bu hususlarda görüş içermediği anlaşılmakla; sanıklar hakkındaki beraat hükümlerine ilişkin olarak da ek tebliğname düzenlendikten bankaların temyiz istemleri bulunmadığı takdirde sadece katılanın istemine ilişkin tebliğname düzenlenerek incelenmek üzere dairemize geri gönderilmesi kaydıyla dosyanın mahalline gönderilmek üzere Yargıtay C.Başsavcılığına (TEVDİİNE), 23.02.2015 gününde oybirliğiyle karar verildi.
