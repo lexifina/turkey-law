@@ -1,0 +1,10 @@
+12. Hukuk Dairesi 2014/34909 E. , 2015/3470 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki şikayetçiler tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+Sair temyiz itirazları yerinde değil ise de;
+Alacaklı tarafından ipoteğin paraya çevrilmesi yoluyla başlatılan takipte, borçlu ve taşınmazı ipotekle yükümlü olarak alan 3. kişinin ihalenin feshi istemi ile icra mahkemesine başvurdukları, mahkemece şikayetin reddine ve şikayetçilerden ayrı ayrı para cezasının tahsiline karar verildiği anlaşılmaktadır.
+İİK.nun 134/2. maddesine göre; ihalenin feshi talebinin reddine karar verilmesi halinde icra mahkemesi, davacıyı feshi istenilen ihale bedelinin %10'u oranında para cezasına mahkûm eder.
+Somut olayda, mahkemece, ihalenin feshi istemleri işin esasına girilerek reddedilen şikayetçiler aleyhine "tek" para cezasına hükmedilmesi gerekirken, her bir şikayetçi aleyhine ayrı ayrı para cezasına hükmedilmesi isabetsiz olup, kararın bu nedenle bozulması gerekir ise de, anılan yanlışlığın giderilmesi yeniden yargılama yapılmasını zorunlu kılmadığından kararın düzeltilerek onanması gerekmiştir. .
+SONUÇ :Şikayetçilerin temyiz itirazlarının kısmen kabulü ile İskenderun İcra Hukuk Mahkemesi'nin 11.9.2014 tarih ve 2013/537 E. - 2014/549 K. sayılı kararının hüküm bölümünün 2. maddesinde yer alan “ihale bedelinin yüzde onu oranında para cezasının davacılardan ayrı ayrı tahsili ile hazineye irat kaydına” cümlesindeki "ayrı ayrı" sözcüklerinin silinerek karar metninden çıkartılmasına, kararın düzeltilmiş bu şekli ile İİK'nun 366 ve HUMK'nun 438. maddeleri uyarınca (ONANMASINA), mahkeme kararı düzeltilerek onandığından harç alınmasına yer olmadığına, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 23.02.2015 gününde oybirliğiyle karar verildi.
