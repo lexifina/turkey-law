@@ -1,0 +1,11 @@
+15. Ceza Dairesi 2014/1793 E. , 2015/21237 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Mala zarar verme
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+Mala zarar verme suçu başkasının mülkiyetinde bulunan taşınır veya taşınmaz malın kısmen veya tamamen yıkılması, tahrip edilmesi, yok edilmesi, bozulması kullanılamaz hâle getirilmesi veya kirletilmesiyle oluşur. Bu bakımdan, söz konusu suç, seçimlik hareketli bir suçtur. Yıkma, yalnızca taşınmazlar için söz konusudur. Taşınmazın önceki kullanış biçimine uygun olarak bir daha kullanılamaz duruma getirilmesini ifade eder. Yok etme, suça konu şeyin maddî varlığını ortadan kaldırmaktır. Bozma, suça konu şeyin, amacına uygun olarak kullanılması olanağını ortadan kaldırmaktır. Kirletme, başkasının binasının duvarına yazı yazmak, resim yapmak, afiş ve ilân yapıştırmak şeklinde gerçekleştirilmektedir.
+Şikâyetçilerden ...’un, sevk ve idaresindeki ... plaka sayılı araç ile Mersin’den Antalya istikametine doğru yük taşıdığı sırada ... isimli otobüs firmasına ait ... plaka sayılı otobüsün kendilerini sıkıştırdığından bahisle otobüste bulunan sanıklar ... ve ... ile şikâyetçilerin tartıştıkları, ancak tarafların birbirlerinden şikâyetçi olmadıkları, yollarına belli bir süre devam ettikten sonra sanıklar ..., ... ve Kurtuluş'un otogar civarında yollarını kestikten sonra araca taş ve sopa ile vurmaları sonucunda aracın camlarının kırıldığı ve kaportasının çöktüğü, kamyon şoförü olan ...’un tüm aşamalarda sanıklardan şikâyetçi olduğu anlaşıldığından, sanıkların eylemlerinin mala zarar verme suçunu oluşturduğuna dair mahkemenin kabulünde bir isabetsizlik görülmemiş olup, suça konu kamyonu kullanan ...’nün, aracın zilyedi
+olması nedeniyle suçtan zarar gören sıfatıyla şikâyet hakkına sahip olması ve açılan davanın bu şikâyetçiyi de kapsaması karşısında, bu yönlerden bozma talep eden tebliğnamedeki düşünceye iştirak edilmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanıkların temyiz itirazlarının reddiyle hükümlerin ONANMASINA, 23.02.2015 tarihinde oybirliğiyle karar verildi.
