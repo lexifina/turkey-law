@@ -1,0 +1,12 @@
+14. Hukuk Dairesi 2015/1665 E. , 2015/1828 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Davacılar tarafından, davalılar aleyhine 28.12.2009 gününde verilen dilekçe ile mirasçılık belgesinin iptali istenmesi üzerine yapılan duruşma sonunda; mahkemenin görevsizliğine dair verilen 08.10.2013 günlü hükmün Yargıtayca incelenmesi davacılar vekili tarafından istenilmekle süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+
+K A R A R
+Davacılar vekili, davacının murisinin ölümünden sonra davalılar tarafından ... Sulh Hukuk Mahkemesi'nin 2007/1043 Esas, 2008/1148 Kararı ile mirasçılarının tespit edildiğini ancak alınan mirasçılık belgesinde davacıların mirasçı olarak görünmediğini belirterek anılan mirasçılık belgesinin iptalini dava etmiştir.
+Mahkemece, davacının dava dilekçesinin görev nedeniyle reddine, yargılamanın yetkili ve görevli ... Asliye Hukuk Mahkemesinde görülmesine karar verilmiştir.
+Hüküm, davalılar vekili tarafından süresi içinde sulh hukuk mahkemesinin görevli olduğu gerekçesi ile temyiz edilmiştir.
+01.10.2011 tarihinde yürürlüğe giren 6100 sayılı Hukuk Muhakemeleri Kanununun Geçici 1. maddesi uyarınca, bu kanunun göreve ilişkin hükümleri kanunun yürürlüğe girmesinden önceki tarihte açılmış olan davalara uygulanmaz; Davanın açıldığı 28.12.2009 tarihinde yürürlükte olan 1086 sayılı Hukuk Usulü Muhakemeleri Kanununun göreve ilişkin hükümlerinin bu dava bakımından gözetilmesi gerekir. 1086 sayılı Kanunda sulh hukuk mahkemelerinin görevi 8. maddede sayılmıştır. Ayrıca, bazı dava ve işler içinde özel hüküm niteliğinde olmak üzere sulh hukuk mahkemesi görevli kılınmıştır. Mirasçılık belgesi verilmesi ile bu belgenin değiştirilmesi veya iptali davaları Hukuk Usulü Muhakemeleri Kanununun 8. maddesinde sayılan dava ve işlerdendir. O halde, 6100 sayılı Hukuk Muhakemeleri Kanununun yürürlüğe girmesinden önce açılan mirasçılık belgesinin iptali davalarında sulh hukuk mahkemeleri görevlidir. Mahkemece işin esasına girilerek bir karar verilmesi gerekirken görev yönünden davanın reddi doğru görülmemiş, bu sebeple kararın bozulması gerekmiştir.
+SONUÇ: Temyiz edilen kararın yukarıda açıklanan nedenle BOZULMASINA, bozma nedenine göre diğer temyiz itirazlarının şimdilik incelenmesine yer olmadığına, peşin yatırılan harcın istek halinde yatırana iadesine, 23.02.2015 gününde oybirliğiyle karar verildi.
