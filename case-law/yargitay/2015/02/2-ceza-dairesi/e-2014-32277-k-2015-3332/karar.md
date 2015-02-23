@@ -1,0 +1,10 @@
+2. Ceza Dairesi 2014/32277 E. , 2015/3332 K.
+
+"İçtihat Metni"Tebliğname No : 6 - 2013/396446
+MAHKEMESİ : Mersin 1. Çocuk Mahkemesi
+TARİHİ : 08/11/2013
+NUMARASI : 2013/566 (E) ve 2013/818 (K)
+SUÇ : Hırsızlık
+
+Dosya incelenerek gereği düşünüldü;
+Bozma üzerine yapılan duruşmaya, toplanan delillere, gerekçeye, hakimin kanaat ve takdirine göre temyiz itirazları yerinde olmadığından reddiyle hükmün istem gibi ONANMASINA, 23/02/2015 gününde oybirliğiyle karar verildi.
