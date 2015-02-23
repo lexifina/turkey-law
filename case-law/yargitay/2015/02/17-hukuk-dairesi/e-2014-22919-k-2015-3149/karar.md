@@ -1,0 +1,5 @@
+17. Hukuk Dairesi 2014/22919 E. , 2015/3149 K.
+
+"İçtihat Metni"Davacı ... (....), müdahil ..., davalılar ..., İsmail ..., ... ve ... arasındaki dava hakkında ... Asliye Hukuk Mahkemesinden verilen 26/07/2011 gün ve 2008/176 E. ve 2011/232 K. sayılı hükmün Dairenin 26/06/2014 gün ve 2014/6673 Esas ve 2014/9962 Karar sayılı ilamı ile bozulmasına karar verilmişti. Süresi içinde müdahil ... vekili tarafından kararın düzeltilmesi istenilmekle, dosya incelendi, gereği düşünüldü:
+
+Dosya içeriğine, Yargıtay ilamında benimsenen gerektirici sebeplere göre 6100 Sayılı HMK.nin geçici 3.maddesinin 2.fıkrası delaletiyle 1086 Sayılı HUMK.nin 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteğinin REDDİNE, aynı Yasanın 442. maddesi uyarınca 251,00 TL para cezasının müdahil ...'den alınarak Hazineye gelir kaydettirilmesine ve aşağıda dökümü yazılı 5,20 TL kalan red harcının karar düzeltme isteyen müdahil ...'den alınmasına 23.02.2015 tarihinde oybirliğiyle karar verildi.
