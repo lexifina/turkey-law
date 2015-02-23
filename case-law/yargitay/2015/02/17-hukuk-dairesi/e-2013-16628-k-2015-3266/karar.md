@@ -1,0 +1,10 @@
+17. Hukuk Dairesi 2013/16628 E. , 2015/3266 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın kısmen kabulüne dair verilen hükmün süresi içinde davalı ... vekili ve davalı ... vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+
+Davacı vekili, davalıların işleteni ve sürücüsü olduğu traktörün yanlış manevra yapması sonucu, motosikleti ile seyir halinde olan davacı ile çarpıştıklarını, davacıda kırıklı yaralanma meydana geldiğini, daimi işgöremezlik durumunun mevcut olduğunu, tedavi için yol masrafı yapmak zorunda kaldığını belirterek fazlaya ilişkin hakları saklı kalmak üzere 5.000,00 TL maddi tazminat ile 25.000,00 TL manevi tazminatın davalılardan müştereken ve müteselsilen tahsiline karar verilmesini talep etmiştir.
+Davalılar, kusur oranı ve talep edilen tazminat miktarına itiraz ederek davanın reddini savunmuştur.
+Mahkemece, toplanan deliller ve benimsenen bilirkişi raporuna göre; davanın kısmen kabulü ile 4.555,54 TL maddi tazminat ile 7.000,00 TL manevi tazminatın davalılardan müştereken ve müteselsilen tahsiline karar verilmiş; hüküm, davalı ... vekili ve davalı ... vekili tarafından temyiz edilmiştir.
+Dosya içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp değerlendirilmesinde ve özellikle, oluşa uygun olarak düzenlenen uzman bilirkişi raporunda belirtilen kusur oranının ve maddi tazminata ilişkin hesaplamanın hükme esas alınmasında bir usulsüzlük bulunmamasına ve manevi tazminatın takdirinde 818 sayılı Borçlar Kanunu'nun 47.maddesindeki özel haller dikkate alınarak hak ve nesafet kuralları çerçevesinde hüküm kurulmuş olmasına göre, davalı ... vekili ve davalı ... vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddiyle usul ve yasaya uygun bulunan hükmün ONANMASINA ve aşağıda dökümü yazılı 740,76 TL kalan onama harcının temyiz eden davalılardan alınmasına 23.02.2015 gününde oybirliğiyle karar verildi.
