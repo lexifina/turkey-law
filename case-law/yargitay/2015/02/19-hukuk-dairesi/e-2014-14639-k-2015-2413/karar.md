@@ -1,0 +1,7 @@
+19. Hukuk Dairesi 2014/14639 E. , 2015/2413 K.
+
+"İçtihat Metni" Asıl ve birleşen dava davacısı-birleşen dava davalısı .... Tic. ve San. A.Ş.(Yeni Ünvanı:.... Taahhüt ve San. A.Ş.) vek. Av. ... ve birleşen dava davalısı .. . Proje ve Mühendislik A.Ş. ile asıl dava davalısı-birleşen davalar davacısı .... İnşaat ve Tic. A.Ş. ve birleşen dava davalıları 1.... 2.... vek. Av.... arasındaki birleşen itirazın iptali ve alacak davaları hakkında ....Asliye Ticaret Mahkemesinden verilen 04/12/2013 tarihli ve 2007/32 E.- 2013/616 K. sayılı hükmün asıl ve birleşen dava davacısı-birleşen dava davalısı vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşuldu.
+
+- K A R A R -
+
+Birleşen 4 ATM'nin 2007/107 esas sayılı dosyasında davalı olarak görülen ... Proje ve Mühendislik A.Ş.'yi vekili olarak Av...temsil etmiş, ancak yargılama sırasında sunmuş olduğu 14/12/2012 tarihli dilekçe ile vekillikten çekilmiştir. Daha sonra Av.... tarafından 29/01/2013 tarihli vekaletname sunulmuş, ancak bu vekilin birleşen dava davalısı .... Proje ve Mühendislik A.Ş.'nin vekili olup olmadığı vekaletname içeriğinden anlaşılamamaktadır. Hüküm ise Av.... tarafından davacı(birleşen dosyalarda davalı) vekili sıfatıyla temyiz edilmiştir. Bu durumda birleşen dava davalısı ... Proje ve Mühendislik A.Ş. ünvan değiştirmiş ise yeni ünvanını gösterir sicil kaydı eklenerek veya kendisini temsile yetkili olarak tayin ettiği vekile ait usulüne uygun vekaletname eklenerek gönderilmesi için dosyanın yerel mahkemesine GERİ ÇEVRİLMESİNE, 23.02.2015 gününde oybirliğiyle karar verildi.
