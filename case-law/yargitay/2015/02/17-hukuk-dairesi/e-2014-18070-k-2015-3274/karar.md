@@ -1,0 +1,9 @@
+17. Hukuk Dairesi 2014/18070 E. , 2015/3274 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı verilen görevsizlik kararının süresi içinde davalı ... vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+Davacı vekili, davalıların işleteni, sürücüsü ve zorunlu trafik sigortacısı olduğu aracın, müvekkilinin sevk ve idaresindeki motosiklete çarparak müvekkilinin yaralanmasına neden olduğunu belirterek 20.316,00 TL maddi tazminat ile 10.000,00 TL manevi tazminatın davalılardan müştereken ve müteselsilen tahsiline karar verilmesini talep etmiştir.
+Mahkemece, davanın Türk Ticaret Kanunu'nda düzenlenen sigorta hukukundan kaynaklanması nedeniyle aynı yasanın 4. maddesi gereğince bu kanunda düzenlenen hususlardan doğan davaların ticari dava olduğu ve ticaret mahkemesinde görülmesi gerektiği gerekçesiyle görev yönünden dava dilekçesinin reddine karar verilmiş; hüküm, davalı ... vekili tarafından temyiz edilmiştir.
+Dosya içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde, dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına ve Türk Ticaret Kanunun 1483 ve devamı maddelerinde “zorunlu sorumluluk sigortalarının” düzenlendiği, Türk Ticaret Kanunun 4. maddesinde, bu kanundan doğan hukuk "davalarının" ticari dava sayıldığı, aynı kanunun 5. maddesinin 2. fıkrasında, bir yerde ticaret
+mahkemesi varsa asliye hukuk mahkemesinin vazifesi içinde bulunan ve bu kanunun 4. maddesi hükmünce ticari sayılan "davalara", ticaret mahkemesinde bakılacağı hususları düzenlenmiş olmasına göre davalı ... vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddiyle usul ve yasaya uygun bulunan hükmün ONANMASINA ve aşağıda dökümü yazılı 2,50 TL kalan onama harcının temyiz eden davalı ...'den alınmasına 23.02.2015 gününde oybirliğiyle karar verildi.
