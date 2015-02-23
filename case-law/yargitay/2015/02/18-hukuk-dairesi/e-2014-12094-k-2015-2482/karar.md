@@ -1,0 +1,11 @@
+18. Hukuk Dairesi 2014/12094 E. , 2015/2482 K.
+
+"İçtihat Metni"Davacı ... Bakanlığı ile davalılar ... vd. aralarındaki ... İlçesi, ... Mahallesi, 4669 ada 8 parsel sayılı taşınmazın kamulaştırma bedelinin tespiti ve idare adına tescili davasına dair Bursa 6. Asliye Hukuk Mahkemesinden verilen 31.07.2013 günlü ve 2011/453-2013/355 sayılı hükmün onanması hakkında Dairece verilen 01.04.2014 günlü ve 2014/628-5994 sayılı ilama karşı davacı vekili tarafından karar düzeltme isteminde bulunulmuştur.
+Bu isteğin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+Davacı vekilinin karar düzeltme istemi üzerine dosya ve eklerinin yeniden incelenmesi sonucunda, mahkemece kamulaştırma bedeline faize hükmedilirken faizin başlangıç ve bitiş tarihinin hükümde belirtilmemiş olması nedeniyle bu hususta hükmün düzeltilerek onanması gerektiği bu kez yapılan incelemeden anlaşıldığından, davacı vekilinin karar düzeltme isteminin bu nedenle kabulüne Dairemizin 01.04.2014 gün ve 2014/628 Esas- 2014/5994 Karar sayılı onama kararının kaldırılmasına karar verilip dosyadaki tüm bilgi ve belgelerin yeniden incelenmesi sonucunda;
+Dosyadaki yazılara, kararın dayandığı kanıtlarla yasal gerektirici nedenlere ve özellikle kanıtların takdirinde bir isabetsizlik görülmemesine göre sair temyiz itirazları yerinde değildir.
+Ancak;
+Mahkemece tespit edilen ve davalı adına yatırtılan kamulaştırma bedelinin hükümle birlikte davalıya ödenmesine karar verildiğine göre, dava tarihinden itibaren dört aylık sürenin dolduğu tarihi takip eden tarihten, karar tarihine kadar tespit edilen kamulaştırma bedeline faiz uygulanması gerekirken faizin başlangıç tarihinin ve hangi tarihe kadar uygulanacağının kararda gösterilmemesi doğru değil ise de, bu hususun düzeltilmesi yeniden yargılama yapılmasını gerektirmediğinden, gerekçeli kararın hüküm kısmının birinci bendinin 5. satırında yer alan "dört aylık süre sonrasında" ibaresinden sonra gelmek üzere "28.11.2011 tarihinden karar tarihi olan 31.07.2013 tarihine kadar" sözcüklerinin yazılması suretiyle 6100 sayılı HMK.ya 6217 sayılı Kanunla eklenen Geçici 3. madde gözetilerek HUMK.nun 438. maddesi uyarınca hükmün düzeltilmesine ve düzeltilmiş bu şekli ile ONANMASINA, 23.02.2015 gününde oybirliğiyle karar verildi.
