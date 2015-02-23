@@ -1,0 +1,8 @@
+6. Ceza Dairesi 2013/28946 E. , 2015/37346 K.
+
+"İçtihat Metni"MAHKEMESİ : Ağır Ceza Mahkemesi
+SUÇ : Şantaj
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya görüşüldü:
+
+İddianamedeki nitelendirmeye, sevk ve uygulama maddelerine, temyizin kapsamına, tebliğname tarihine ve Yargıtay Kanununun 14. maddesi ile Yargıtay Genel Kurulu kararına göre, işin incelenmesi Yüksek 4.Ceza Dairesinin görevine girdiğinden, Dairemizin GÖREVSİZLİĞİNE, dosyanın incelenmek üzere adı geçen Daireye GÖNDERİLMESİNE, 23/02/2015 tarihinde oybirliğiyle karar verildi.
