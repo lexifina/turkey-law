@@ -1,0 +1,16 @@
+5. Hukuk Dairesi 2014/26535 E. , 2015/3252 K.
+
+"İçtihat Metni"MAHKEMESİ : Oltu Asliye Hukuk Mahkemesi
+TARİHİ : 09/05/2014
+NUMARASI : 2013/644-2014/752
+
+Taraflar arasındaki 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davacı idare adına tescili davasından dolayı yapılan yargılama sonunda: Davanın kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün duruşmalı olarak Yargıtay'ca incelenmesi, taraf vekillerince verilen dilekçeler ile istenilmiş ise de dava değeri 19.290,00-TL'nin altında olduğundan duruşma isteminin reddi ile incelemenin evrak üzerinde yapılmasına karar verilerek, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+- K A R A R –
+Dava, 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davacı idare adına tescili istemine ilişkindir.
+Mahkemece davanın kabulüne karar verilmiş; hüküm, taraf vekillerince temyiz edilmiştir.
+Arazi niteliğindeki taşınmaza gelir metodu esas alınarak değer biçilmesinde yöntem olarak bir isabetsizlik görülmemiştir.
+Bu nedenle davacı idare vekilinin temyiz itirazları yerinde değildir.
+Davalı vekilinin temyizine gelince;
+Dava konusu taşınmazın köy yerleşim yerine yakın olması nedeni ile bilirkişi kurulu raporunda tespit edilen oranda objektif değer artışı uygulanması gerekirken , yerinde olmayan gerekçelerle resen yapılan değerlendirme sonucu aza hükmedilmesi,
+Doğru görülmemiştir.
+Davalı vekilinin temyiz itirazları yerinde olduğundan açıklanan nedenlerle H.U.M.K.nun 428. maddesi gereğince BOZULMASINA, davalıdan peşin alınan temyiz harcının istenildiğinde iadesine, davacıdan peşin alınan temyiz harcı ve tarafların temyize başvurma harçlarının Hazineye irad kaydedilmesine, 23.02.2015 gününde oybirliğiyle karar verildi.
