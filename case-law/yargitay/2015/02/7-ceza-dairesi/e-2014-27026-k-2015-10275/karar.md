@@ -1,0 +1,8 @@
+7. Ceza Dairesi 2014/27026 E. , 2015/10275 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 4733 sayılı yasaya muhalefet
+HÜKÜM : Hükümlülük, erteleme
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Sanığın kovuşturma evresinde bildirdiği adresine, yokluğunda verilen kararın, aynı konutta ikamet ettiği belirtilen babasına 03/04/2013 günü tebliğ edildiği, sanığın ek kararı temyiz dilekçesinde babası ile farklı ikametlerde oturduğunu beyan etmesi hususu nazara alınarak, sanık ile tebellüğ eden babası...'ın tebliğ tarihi olan 03/04/2013 günü itibariyle aynı adreste ikamet edip etmediğinin araştırılarak, aynı konutta ikamet etmediğinin anlaşılması halinde gerekçeli kararın Tebligat Kanununda yapılan değişiklikler de dikkate alınarak usulüne uygun şekilde sanığa tebliğ edilmesi için dairemizce verilen tevdii kararı üzerine, mahkemece yaptırılan 28.08.2014 günlü kolluk araştırmasında; sanık ve babasının evinin aynı avlu içinde fakat farklı bina numaraları olan farklı evlerde ikamet ettikleri tespit edilmekle, babası ile farklı konutta ikamet eden sanığa gerekçeli kararın tebliği gerekmesine rağmen tebliğ edildiğine dair belgenin dosyada bulunmadığı görülmekle, gerekçeli kararın Tebligat Kanununda yapılan değişiklikler de dikkate alınarak usulüne uygun şekilde sanığa tebliğ edilmesi ile kararın sanık tarafından temyiz edilmesi halinde de bu sanığın temyizi yönünden ek tebliğname düzenlenerek iade edilmek üzere dosyanın Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 23/02/2015 günü oybirliğiyle karar verildi.
