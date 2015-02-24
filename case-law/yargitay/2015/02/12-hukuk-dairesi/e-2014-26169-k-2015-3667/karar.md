@@ -1,0 +1,14 @@
+12. Hukuk Dairesi 2014/26169 E. , 2015/3667 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki alacaklı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+Borçlu vekilinin icra mahkemesine başvurusunda, ödeme emri tebliğ işlemlerinin usulsüz olduğunu ileri sürerek, tebliğ tarihinin öğrenme tarihi olarak düzeltilmesini istemiş, mahkemece, tebligatın usulsüz olduğundan bahisle şikayetin kabul edildiği anlaşılmıştır.
+İİK.nun 168/5. maddesi hükmü gereği borçlunun, borcu olmadığını veya borcun itfa edildiğini, sebepleri ile birlikte 5 gün içinde icra mahkemesine bildirmesi gerekir.
+Bu durumda mahkemece öncelikle borçluya yapılan ödeme emri tebliğ işleminin usulüne uygun olup olmadığı belirlenip, tebligatın usulsüz yapıldığının belirlenmesi halinde itirazın süresinde yapıldığı kabul edilerek işin esasının incelenmesi gerekir. Aksi halde istemin süre aşımından reddi gerekir.
+7201 Sayılı Kanunun 32. maddesi gereğince tebligatın usulsüz olması halinde muhatabı tebliğden haberdar olmuş ise muteber sayılır. Muhatabın beyan ettiği tarih tebliğ tarihi olarak kabul edilir.
+Hukuk Genel Kurulunun 5.6.1991 tarih ve 1991/12-258 esas ve 1991/344 karar sayılı ilamında da açıklandığı üzere; ".. usulsüz tebliğ işlemini öğrenen muhatabın bu tebliği öğrendiği tarihten itibaren yedi gün içinde şikayet yolu ile tebligatın usulsüzlüğünü İcra Mahkemesi önüne getirmesi gereklidir." Borçlunun bildirdiği öğrenme tarihi esas olup, bu tarihin aksi karşı tarafça ancak yazılı belge ile ispatlanabilir. Hukuk Genel Kurulunun 12.02.1969 tarih ve 1967/172-107 sayılı kararında da benimsendiği üzere beyan edilen öğrenme tarihinin aksi tanık beyanıyla ispat edilemez.
+Somut olayda mahkeme gerekçesinde belirtildiği üzere tebligat usulsüz ise de, alacaklının ibraz ettiği ..... noterliğinin 20.08.2013 tarih ve ... yevmiye nolu borçluya çekilen ihtarnamenin borçlu çarşıya gittiğinden ehil ve reşit işçisi .... imzasına 23.08.2013 tarihinde tebliğ edildiği, ihtarnamede, takip dosyası olan icra müdürlüğünün 2013/1553 esas sayılı dosyasındaki borcun ödenmesinin talep edildiği görülmektedir.
+Bu durumda mahkemece, dosyaya sunulmasına karşılık mahkemenin dikkate almadığı ihtarnamenin borçluya sorularak bu konudaki beyanı alındıktan sonra oluşacak sonuca göre karar verilmesi gerekirken yazılı şekilde eksik inceleme ile hüküm tesisi isabetsizdir.
+
+SONUÇ : Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 24.02.2015 gününde oybirliğiyle karar verildi.
