@@ -1,0 +1,8 @@
+1. Ceza Dairesi 2014/4223 E. , 2015/924 K.
+
+"İçtihat Metni" Ağır Ceza Mahkemesi
+SUÇ : Kasten öldürme, 6136 sayılı Yasaya aykırılık
+
+TÜRK MİLLETİ ADINA
+Toplanan deliller karar yerinde incelenip, sanık .. maktul .. kasten öldürme ve 6136 sayılı yasaya aykırılık suçlarının sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suçların niteliği tayin, cezayı azaltıcı bir sebep bulunmadığı takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre verilen hükümlerde düzeltme nedeni dışında isabetsizlik görülmemiş olduğundan, sanık müdafiinin eksik soruşturmaya, sübuta, TCK'nun 29 ve 62. maddelerinin uygulanması gerektiğine yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle,
+Türkiye Cumhuriyeti Anayasası'nın 90. maddesi delaleti ile Ülkemizin de taraf olduğu Avrupa İnsan Hakları Sözleşmesi'nin 6/3-c maddesi gereğince, ayrıca Avrupa İnsan Hakları Mahkemesinin, Sözleşmenin anılan maddesinde yer alan ücretsiz müdafii yardımından yararlanma koşullarından “adaletin selametinin gerektirmesi’1 kıstası ile ilgili yerleşmiş içtihatları da dikkate alınarak; sanığın 5271 sayılı CMK'nun 150/2-3 maddesi gereğince kendisine atanan müdafii yardımından ücretsiz olarak faydalanma hakkı bulunduğu halde, müdafii ücretinin yargılama giderleri arasında gösterilmesi hukuka aykırı ise de, bu husus yeniden yargılama yapılmasını gerektirmediğinden, 1412 sayılı CMUK’nun 322. maddesinin verdiği yetkiye dayanılarak, hüküm fıkrasında yargılama giderlerinden müdafii ücretinin çıkartılmasına ve yargılama giderleri toplamının 1922,21 TL olarak değiştirilmesine karar verilmek suretiyle DÜZELTİLEN kısmen resen de temyize tabi olan hükümlerin, tebliğnamedeki düşünceye uygun olarak (ONANMASINA), 24/02/2015 gününde oybirliği ile karar verildi.
