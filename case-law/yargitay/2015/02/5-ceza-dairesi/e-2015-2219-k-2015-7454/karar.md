@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2015/2219 E. , 2015/7454 K.
+
+"İçtihat Metni"
+4926 sayılı Kanuna aykırılık suçundan sanık A.. Ö..'ın yapılan yargılanması sırasında; Hatay 1. Asliye Ceza Mahkemesiyle Kocaeli 1. Ağır Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine ve UYAP sisteminden yapılan sorgulamaya göre Kocaeli 1. Ağır Ceza Mahkemesince birleştirme uyuşmazlığının çözümünden önce kamu davasının karara bağlandığı anlaşılmakla, bu aşamada davaların birlikte yürütülmesinde yarar görülmediğinden, Hatay 1. Asliye Ceza Mahkemesinin 2012/1020 Esas sayılı dava dosyası ile Kocaeli 1. Ağır Ceza Mahkemesinin 2010/469 Esas sayılı dava dosyalarının BİRLEŞTİRİLMESİNE YER OLMADIĞINA, davaların ayrı ayrı yürütülmesine, Hatay 1. Asliye Ceza Mahkemesinin 19/12/2013 gün ve 2012/1020 Esas, 2013/1407 Karar sayılı BİRLEŞTİRME KARARININ KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 24/02/2015 tarihinde oybirliğiyle karar verildi.
