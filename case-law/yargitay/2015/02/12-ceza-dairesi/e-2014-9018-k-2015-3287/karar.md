@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2014/9018 E. , 2015/3287 K.
+
+"İçtihat Metni"Mahkemesi :Sulh Ceza Mahkemesi
+Suç :Taksirle yaralama
+Hüküm :TCK'nın 89/1, 89/2-b,e 62, 53/6, 51/1-3. maddeleri gereğince mahkumiyet, sürücü belgesinin geri alınması, erteleme.
+
+Taksirle yaralama suçundan sanığın mahkûmiyetine ilişkin hüküm, sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanığın saat 18.10 sıralarında idaresindeki kapalı kasa kamyonet ile tek yönlü, 7 m genişliğindeki yolda sol şeritte seyretmekte iken, kontrolsüz kavşağa geldiğinde ön ilerisinde seyreden katılan idaresindeki motosiklete çarpması sonucu katılanın yaşamsal tehlike geçirip, hayat fonksiyonlarını 2. derecede etkileyen kemik kırıkları oluşacak şekilde yaralanmasına neden olduğu olayda, katılanın kask takmamasının kusur derecelendirmesinde bir etkisinin olmadığı gözetilmeyerek, tam kusurlu sanığın asli kusurlu olduğunun tespit ve kabul edilmesi aleyhe temyiz bulunmadığından bozma nedeni yapılmamış, ... Emniyet Müdürlüğü’nün 29.12.2011 tarihli yazısında kaza tespit tutanağının kaza görüntüleri incelendikten sonra tanzim edildiği aracı kullananın sanık ... olduğunun bildirilmesi, zabıt mümzilerinin bu yöndeki beyanları karşısında kazaya karışan aracı sanığın kullanıp kullanmadığı hususunda araştırma yapılmasını gerektirir mahiyette bir tereddüdün hasıl olmaması, bu yöndeki kabulde bir isabetsizlik bulunmaması karşısında tebliğnamedeki bozma isteyen görüşe iştirak edilmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafiinin kusura, ceza miktarına ve sanık hakkında hükmün açıklanmasının geri bırakılması kararı verilmesi gerektiğine ilişkin temyiz itirazlarının reddiyle, hükmün isteme aykırı olarak ONANMASINA, 24/02/2015 tarihinde oybirliğiyle karar verildi.
