@@ -1,0 +1,3 @@
+18. Hukuk Dairesi 2014/22806 E. , 2015/2694 K.
+
+"İçtihat Metni"Dava, vasi atanması istemine ilişkin olup karar sulh mahkemesince verilmiştir. Hukuk Usulü Muhakemeleri Kanununun 440/III-1 ve 2. maddeleri gereğince, aynı yasanın 8. maddesinde gösterilen davalara ait hükümlerin onanmasına veya bozulmasına ilişkin kararlara karşı karar düzeltme yoluna gidilemez. Dava, 440/III-2. maddede ayrık tutulan davalardan da değildir. Bu itibarla inceleme olanağı bulunmayan karar düzeltme dilekçesinin REDDİNE, takdiren 250,00 TL para cezası ile aşağıda yazılı bakiye karar düzeltme red harcının düzeltme isteyenden alınarak hazineye gelir kaydettirilmesine, 24.02.2015 gününde oybirliğiyle karar verildi.
