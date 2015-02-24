@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2014/10801 E. , 2015/3312 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle yaralama
+Hüküm : TCK'nın 89/4, 62/1, 50/1a, 52/2-4, 53/6. maddeleri gereğince mahkûmiyet, sürücü belgesinin geri alınması
+
+Taksirle yaralama suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Taksirli suçlar açısından temel cezanın belirlenmesinde TCK'nın 61/1 ve 22/4. madde ve fıkralarında yer alan ölçütlerden olan failin kusuru, meydana gelen zararın ağırlığı, suçun işleniş biçimi ile suçun işlendiği yer ve zaman nazara alınmak suretiyle TCK'nın 3/1. maddesi uyarınca işlenen fiilin ağırlığıyla orantılı olacak şekilde maddede öngörülen alt ve üst sınırlar arasında hakkaniyete uygun bir cezaya hükmolunması gerekirken, ışık kontrollü kavşakta tanık ifadelerine göre çok hızlı gelerek aracının ön kısımları ile, seyir istikametine göre sol taraftan kavşağa giren katılan-sanık ... idaresindeki otomobilin sağ yan kısımlarına çarparak savrulup sağ tarafta yaya kaldırımında beklemekte olan yayalara çarpması sonucu iki kişinin vücudunda ağır derecede kemik kırığı oluşacak bir kişinin yüzünde sabit iz kalacak, iki kişininin de niteliksiz şekilde yaralanmalarına sebep olan sanık hakkında alt sınırdan daha fazla uzaklaşılarak hak ve nasafete uygun bir ceza yerine, yazılı şekilde ceza tayini, aleyhe temyiz bulunmadığından bozma sebebi sayılmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafiinin bir nedene dayanmayan temyiz itirazlarının reddiyle eleştiri dışında sair yönleri usul ve kanuna uygun olan hükmün isteme uygun olarak ONANMASINA, 24.02.2015 tarihinde oybirliğiyle karar verildi.
