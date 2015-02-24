@@ -1,0 +1,7 @@
+14. Hukuk Dairesi 2014/14345 E. , 2015/1905 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı-davalı vekili tarafından, davalılar-davacı aleyhine 12.08.2009 gününde verilen dilekçe ile tapu iptali ve tescil; birleştirilen dava ile de elatmanın önlenmesi ve ecrimisil istenmesi üzerine bozmaya uyularak yapılan muhakeme sonunda; asıl davanın kabulüne birleştirilen davanın reddine dair verilen 30.05.2014 günlü hükmün Yargıtayca, duruşmalı olarak incelenmesi davalı-birleştirilen dava davacı ... ve davalı vekili tarafından istenilmekle, tayin olunan 24.02.2015 günü için yapılan tebligat üzerine temyiz eden davalılar vekili Av. ... ile karşı taraftan davacı ... vekili Av. ... geldiler. Açık duruşmaya başlandı. Süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra gelenlerin sözlü açıklamaları dinlendi. Duruşmanın bittiği bildirildi. İş karara bırakıldı. Bilahare dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+K A R A R
+Mahkemece, Dairemizin bozma ilamı doğrultusunda araştırma ve inceleme yapılarak verilmiş olan karar usul ve yasaya uygun bulunduğundan yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA, 1.100,00 TL Yargıtay duruşma vekalet ücretinin davalılardan alınarak kendisini vekil ile temsil ettiren davacıya verilmesine, aşağıda yazılı onama harcının temyiz eden taraflara yükletilmesine, kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere, 24.02.2015 tarihinde oybirliği ile karar verildi.
