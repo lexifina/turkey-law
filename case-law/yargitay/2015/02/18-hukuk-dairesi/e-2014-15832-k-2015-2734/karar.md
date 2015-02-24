@@ -1,0 +1,15 @@
+18. Hukuk Dairesi 2014/15832 E. , 2015/2734 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Dava dilekçesinde, dava konusu ... Mahallesi 113 parsel sayılı taşınmazın Kamulaştırma Yasasının 4650 Sayılı Yasayla değişik hükümleri uyarınca, kamulaştırma bedelinin tespiti ve idare adına tescili istenilmiştir. Mahkemece davanın kabulüne karar verilmiş, hükmün temyiz incelemesi taraf vekillerince, incelemenin duruşmalı olarak yapılması ise davalılar vekili tarafından yasal süresi içinde verilen temyiz dilekçesi ile istenilmekle taraflara yapılan tebligat üzerine duruşma için tayin olunan günde temyiz edenlerden davalılar vekili Av.... ve davacı vekili Av. ... geldiler. Gelen vekillerin sözlü açıklamaları dinlendikten sonra dosyadaki bütün kağıtlar okunarak, tetkik hakiminin açıklamaları dinlenip, gereği düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+1-Kamulaştırma (değerlendirme) tarihi olan 20.02.2013 gününden önce; dava konusu taşınmazın kesinleşmiş 1/1000 ölçekli uygulama imar planı içinde bulunup bulunmadığı, bu tarih itibariyle kesinleşmiş imar planı içinde olmadığının anlaşılması halinde, belediye veya mücavir alan sınırları içinde olmakla beraber, belediye ve altyapı hizmetlerinden (yol, su, elektrik, çöp toplama, kanalizasyon, aydınlatma vd. gibi) yararlanıp yararlanmadığı, özellikle etrafının meskûn olup olmadığı, taşınmaz belediye nazım imar planı içinde ise Yargıtay İçtihadı Birleştirme Büyük Genel Kurulunun 17.04.1998 gün ve 1996/3-1998/1 sayılı Kararı uyarınca bu plan kapsamına alındığı tarih ve plandaki konumu, hangi amaçla plan kapsamına alındığı, yerleşim merkezlerine uzaklığı, altyapı hizmetlerinden yararlanma ve ulaşım olanakları, kullanma biçimi itibariyle iskan amacına yönelik yapılaşma olasılıkları vs. hususlarının belediye başkanlığından,
+2-Bilirkişi kurulunca somut emsal olarak incelenen ... Mahallesi 8046 ada 1 parsel sayılı taşınmazın ve dava konusu taşınmazın değerlendirme tarihi olan 2013 yılındaki emlak vergisine esas asgari m² değerlerinin (belediyenin cadde, sokak itibariyle belirlediği m² değeri) belediye başkanlığından,
+
+3-Bilirkişi kurulunca somut emsal olarak incelenen ... Mahallesi 8046 ada 1 parsel sayılı taşınmazın değerlendirmeye esas alınan satış tarihi itibariyle imar düzenlemesi sonucu oluşmuş imar parseli olup olmadığı, imar parseli ise düzenleme ortaklık payının düşülüp düşülmediği düşülmüş ise oranının belediye başkanlığı imar ve tapu müdürlüklerinden,
+4-Bilirkişi kurulunca somut emsal olarak incelenen ... Mahallesi 8046 ada 1 parsel sayılı taşınmazın ilk tesisinden itibaren tedavüllü tapu kayıtlarının tapu müdürlüğünden,
+5-Dava konusu taşınmaza emsal alınan Kazımdirik Mahallesi 8046 ada 1 parsel sayılı taşınmazın değerlendirmeye esas alınan 26.01.2006 tarihli (alıcısını, satıcısını ve satış bedelini gösteren) tapu kaydı ile akit tablosu örneğinin tapu müdürlüğünden,
+Sorularak alınacak cevap yazılarının dosyaya konulmasından sonra temyiz incelemesi yapılmak üzere iadesi için dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 24.02.2015 gününde oybirliğiyle karar verildi.
