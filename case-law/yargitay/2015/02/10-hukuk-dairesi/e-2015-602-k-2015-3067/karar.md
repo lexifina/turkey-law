@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2015/602 E. , 2015/3067 K.
+
+"İçtihat Metni"... Başkanlığı adına Av. ... ile 1-.... Gen. Müd. adına Av...., 2-...., 3-... Gen. Müd. adına Av. ....., 4-....., 5-... Gen. Müd., 6-...., 7-..... arasındaki dava hakkında Asliye Hukuk(İş) Mahkemesinden verilen 23.05.2013 günlü ve 2002/5-2013/48 sayılı hükmün, davacı ve davalılardan ... Gen. Müd. avukatları tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+
+İş kazasında ölen sigortalı ....'in hak sahiplerine 26.5.1999 onay tarihli karar ile 26.12.1998 tarihinden itibaren gelir bağlanmış olup, hak sahiplerine aynı zamanda ölüm aylığı bağlanması nedeniyle gelirlerin yarıya indirildiği anlaşılmakta olup, yarı gelir miktarı üzerinden 26.12.1998 tarihi esas alınarak ilk peşin değer cetvelleri ile, yarıya indirme tarihi olan 15.1.1999 tarihine kadar ödenen fiili ödeme tutarları (her bir hak sahibi için ayrı ayrı) Kurumdan sorularak, cevabi yazılar dosya içine konulduktan sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, bu eksiklik giderilip dosya geldikten sonra temyiz itirazlarının incelenmesine, 24.2.2015 gününde oybirliğiyle karar verildi.
