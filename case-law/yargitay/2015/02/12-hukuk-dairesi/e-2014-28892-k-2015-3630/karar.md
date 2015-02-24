@@ -1,0 +1,9 @@
+12. Hukuk Dairesi 2014/28892 E. , 2015/3630 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki borçlu tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+Alacaklı tarafından borçlu aleyhine ecrimisil alacağına dayalı genel haciz yolu ile ilamsız takip başlatılmış, borçlu süresi içerisinde borca itiraz etmiştir. Alacaklı icra mahkemesinde itrazın kaldırılması talebinde bulunmuş, mahkemece takibe dayanak yapılan belge İİK'nun 68. maddesi kapsamında kabul edilerek, itirazın kaldırılmasına karar verilmiştir.
+İİK.nun 68/1. maddesi gereğince talebine itiraz edilen alacaklının takibi, imzası ikrar veya noterlikçe tastik edilen "borç ikrarını" içeren bir senede yahut resmi dairelerin veya yetkili makamların yetkileri dahilinde ve usulüne göre verdikleri bir makbuz veya belgeye müstenit ise, alacaklı itirazın kaldırılmasını isteyebilir.
+Somut olayda, takip dayanağı yapılan, alacaklı tarafından hazırlanan ecrimisil ihbarnameleri kayıtsız şartsız borç ikrarını içermediğinden ve borçlu tarafından borç kabul edilmediğinden, alacağın tahsil edilip edilmeyeceği yargılamayı gerektirmektedir. O halde mahkemece itirazın kaldırılması isteminin reddine karar verilmesi gerekirken, yazılı gerekçeyle kabulü yönünde hüküm tesisi isabetsizdir.
+SONUÇ : Borçlunun temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 24.02.2015 gününde oybirliğiyle karar verildi.
