@@ -1,0 +1,13 @@
+14. Hukuk Dairesi 2015/1671 E. , 2015/1887 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Davacı vekili tarafından, davalılar aleyhine 17.05.2012 gününde verilen dilekçe ile miras ortaklığına temsilci atanması istenmesi üzerine yapılan duruşma sonunda; davanın kabulüne dair verilen 03.04.2013 günlü hükmün Yargıtayca incelenmesi davalı ... tarafından istenilmekle süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+KARAR
+Dava, muris ...'in vefatı üzerine ... Asliye Hukuk Mahkemesi'nde görülmekte olana tapu iptali ve tescil davasının takibi için TMK’nın 640/3. maddesi uyarınca terekeye temsilci atanması istemine ilişkindir.
+Mahkemece, davanın kabulüne ve ...'nın terekeye temsilci atanmasına karar verilmiştir.
+Hüküm, davalılardan ... tarafından temsilcinin şahsına yönelik olarak temyiz edilmiştir.
+1-Yapılan yargılamaya, toplanan delillere ve dosya kapsamına göre davalının aşağıdaki bendin kapsamı dışındaki temyiz itirazları yerinde görülmemiş, reddi gerekmiştir.
+2-Davalı ...'in tereke temsilcisi ...'nın şahsına yönelik temyiz itirazının incelenmesine gelince;
+Miras ortaklığı temsilcisi (TMK m.640) özel kayyım niteliğindedir. Türk Medeni Kanununun 431. maddesi uyarınca vasi tayininde usul kayyım (mümessil) için de uygulanır. Türk Medeni Kanununun 422. maddesi gereğince vasinin sıfatına karşı yapılan itirazlar ve vasinin ileri sürdüğü kaçınma sebeplerini (özürleri) inceleme görevi ile ilgili yasal hükümlerin mümessile yapılan itirazın ya da kaçınma sebeplerinin incelenmesinde de gözetilmesi zorunludur. Vesayet makamının itirazı reddetmesi halinde itirazı denetim makamının incelemesi gerekir. Türk Medeni Kanununun 422. maddesi uyarınca tereke temsilcisinin ileri sürdüğü kaçınma sebeplerini inceleme görevi öncelikle vesayet makamı olan sulh mahkemesine, onun kabul etmemesi halinde denetim makamı olan asliye mahkemesine aittir (TMK m.640/3). Bu nedenlerle miras ortaklığı temsilcisinin şahsına yönelik itiraza ilişkin dilekçesinin görev yönünden reddiyle yukarıda değinilen yasa maddelerindeki emredici kurallar çerçevesinde değerlendirilip gereği yapılmak üzere dosyanın mahalline iadesine karar verilmesi gerekmiştir.
+SONUÇ: Yukarıda 1 numaralı bentte açıklanan nedenlerle davalının hükmün esasına ilişkin tüm temyiz itirazının reddi ile hükmün esasının ONANMASINA, aşağıda yazılı onama harcının temyiz edene yükletilmesine, ancak davalının tereke temsilcisinin şahsına yönelik temyiz itirazları yönünden dilekçenin görev yönünden reddi ile dosyanın MAHALLİNE İADESİNE, 24.02.2015 tarihinde oybirliği ile karar verildi.
