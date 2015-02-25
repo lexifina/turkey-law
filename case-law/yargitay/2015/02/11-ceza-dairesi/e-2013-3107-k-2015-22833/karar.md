@@ -1,0 +1,16 @@
+11. Ceza Dairesi 2013/3107 E. , 2015/22833 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik, başkalarına ait kimlik veya kimlik bilgilerini kullanmak
+HÜKÜM : Sanığın her iki suçtan ayrı ayrı mahkumiyetine
+
+I - Sanık hakkında “resmi belgede sahtecilik” suçundan kurulan hükme yönelik temyiz itirazlarının incelenmesinde;
+Mahkemece hükmün açıklanmasının geri bırakılmasının uygulanmama gerekçesinin CMK'nun 231/6-a maddesinde belirtilen objektif unsur olan “sanığın daha önce kasıtlı bir suçtan mahkum olmamış bulunması”'na değil, anılan maddenin b bendinde yer alan “mahkemece, sanığın kişilik özellikleri ile duruşmadaki tutum ve davranışları göz önünde bulundurularak yeniden suç işlemeyeceği hususunda kanaate varılmaması” şeklindeki subjektif kriter değerlendirilerek karar verilmesi karşısında tebliğnamedeki bu hususa yönelen düşünceye iştirak edilmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma neticelerine uygun şekilde oluşan inanç ve takdirine incelenen dosya içeriğine göre sanığın yerinde görülmeyen sair temyiz itirazlarının reddine; ancak:
+Sanık hakkında tekerrüre esas alınan 3167 sayılı Kanunun 16. maddesi uyarınca verilen mahkumiyetine ilişkin eyleminin 31.01.2012 tarih ve 28193 sayılı Resmi Gazete'de yayımlanarak 03.02.2012 tarihinde yürürlüğe giren 6273 sayılı Çek Kanununda Değişiklik Yapılmasına Dair Kanun ile suç olmaktan çıkarıldığı cihetle yazılı şekilde karar verilmesi,
+Bozmayı gerektirmiş; sanığın temyiz itirazları bu nedenle yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılama yapılmasını gerektirmeyen bu hususun aynı Yasanın 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, hüküm fıkrasından 5237 sayılı TCK'nun 58. maddesinin uygulanmasına ilişkin bölümün tamamen çıkartılmak suretiyle sair yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA,
+II - Sanık hakkında “başkalarına ait kimlik veya kimlik bilgilerini kullanmak” suçundan verilen karara karşı temyiz itirazlarına gelince;
+1 - TCK'nun 268. maddesindeki "başkasına ait kimlik veya kimlik bilgilerinin kullanılması" suçunun oluşabilmesi için, failin işlediği bir suç nedeniyle kendisi hakkında soruşturma ve kovuşturma yapılmasını engellemek amacıyla hareket etmesinin gerektiği, somut olayda; şüphe üzerine durdurulduğunda suça konu sahte nüfus cüzdanını ibraz ettiğinin anlaşılması karşısında; henüz herhangi bir suç isnadının bulunmaması nedeniyle, iftira suçunun unsurları itibariyle oluşmayacağı gözetilmeden sanığın beraati yerine, mahkumiyetine karar verilmesi,
+2 - Kabul ve uygulamaya göre de;
+Kasten işlenmiş suçtan dolayı hapis cezasına mahkumiyetin kanuni sonucu olan, kazanılmış hakka konu edilemeyen ve her bir suç için ayrıca hükmedilmesi gereken 5237 sayılı TCK’nun 53. maddesinin uygulanmaması,
+Yasaya aykırı, sanığın temyiz itirazları bu nedenle yerinde görülmüş olduğundan, hükmün bu sebeplerden dolayı 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca istem gibi BOZULMASINA, 25.02.2014 gününde oybirliğiyle karar verildi.
