@@ -1,0 +1,8 @@
+9. Hukuk Dairesi 2014/37435 E. , 2015/8085 K.
+
+"İçtihat Metni"MAHKEMESİ : ASLİYE HUKUK (İŞ) MAHKEMESİ
+DAVA : Davacı, kıdem tazminatı, izin ücreti alacaklarının ödetilmesine karar verilmesini istemiştir.
+Yerel mahkemece, davanın reddine karar verilmiştir.
+Hüküm süresi içinde davacılar avukatı tarafından temyiz edilmiş olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten sonra dosya incelendi, gereği konuşulup düşünüldü:
+
+Dosyadaki yazılara, kararın dayandığı delillerle kanuni gerektirici sebeplere ve özellikle delillerin takdirinde bir isabetsizlik görülmemesine göre, yerinde bulunmayan bütün temyiz itirazlarının reddi ile usul ve kanuna uygun olan hükmün ONANMASINA, aşağıda yazılı temyiz giderinin temyiz edene yükletilmesine, 25.02.2015 gününde oybirliği ile karar verildi.
