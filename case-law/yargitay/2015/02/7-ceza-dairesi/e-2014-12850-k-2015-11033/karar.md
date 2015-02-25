@@ -1,0 +1,14 @@
+7. Ceza Dairesi 2014/12850 E. , 2015/11033 K.
+
+"İçtihat Metni"MAHKEMESİ : Asliye Ceza Mahkemesi
+SUÇ : Petrol kaçakçılığı
+HÜKÜM : Hükümlülük, müsadere
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+I- Sanıklar, Üst Cumhuriyet Savcısı ve Katılan ... vekilinin mahkumiyet hükmüne yönelik temyiz itirazlarının incelenmesinde;
+Avukatlık Asgari Ücret Tarifesinin 13/1.maddesi uyarınca, kamu davasına katılma üzerine, mahkumiyete karar verilmiş ise vekili bulunan katılan lehine, tarifenin ikinci kısım ikinci bölümünde belirlenen maktu vekalet ücretine hükmedilmesi gerekirken dilekçe yazım ücretine hükmedilmesi,
+Yasaya aykırı sanıklar, Üst Cumhuriyet Savcısı ve katılan ... vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden ancak bu husus yeniden yargılanmayı gerektirmediğinden, 5320 sayılı Yasanın 8/1.maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK.nun 322. maddesi uyarınca, katılan lehine dilekçe yazım ücreti verilmesine ilişkin kısmın hükümden çıkarılması yerine katılan lehine karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi'nin 13. maddesi uyarınca 1100TL maktu vekalet ücretinin mahkum olan sanıktan alınarak katılana verilmesine" ifadesinin eklenmesi ve diğer kısımlarının aynen bırakılması suretiyle hükmün DÜZELTİLEREK ONANMASINA,
+II- Nakil vasıtasının müsaderesine yönelik temyiz itirazlarının incelenmesinde;
+El konulan nakil aracının kayden maliki olan ...'ın 19.10.2011 tarihli celsede, suça konu mazotlardan haberinin olmadığını, aracın iadesini talep ettiğini belirtmesi, sanıkların ise aracın ...'a ait olduğunu savundukları gözönüne alınarak, aracın iyiniyetli 3. kişiye ait olup olmadığının tespiti bakımından;
+Dava konusu nakil aracının suç tarihi ve öncesinde fiilen kim tarafından kullanıldığının kolluk marifetiyle araştırılması, aracın kayden maliki olan ...'ın sürücü belgesinin bulunup bulunmadığının tespit edilmesi, geçmişe yönelik olarak varsa bu aracın sürücü olarak sanıklar hakkında trafik kurallarına aykırılıktan verilmiş para cezası bulunup bulunmadığı, sanıklar ve aracın kayden maliki olan ...'ın celbedilerek konu hakkında bilgilerine başvurulması, araca el konulduktan itibaren neden 5 gün bekledikten sonra iade talebinde bulunduğu hususları araştırılıp birlikte değerlendirilerek aracın iyi niyetli üçüncü kişiye ait olup olmadığı belirlendikten sonra müsaderesine ya da iadesine karar verilmesi gerekirken eksik soruşturma ile yazılı şekilde hüküm kurulması,
+Yasaya aykırı, sanıklar Üst Cumhuriyet Savcısı ve katılan ... vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan 5320 sayılı yasanın 8/1.maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK.nun 321.maddesi uyarınca hükmün BOZULMASINA, 25.02.2015 günü oybirliği ile karar verildi.
