@@ -1,0 +1,13 @@
+12. Ceza Dairesi 2015/772 E. , 2015/3455 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle yaralama
+Hüküm : TCK'nın 89/1, 62, 52/2-4, 53/6. maddeleri gereğince mahkumiyet
+
+Taksirle yaralama suçundan sanığın mahkumiyetine ilişkin hüküm, sanık ve mahalli Cumhuriyet savcısı tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Ayrıntıları Yargıtay Ceza Genel Kurulu'nun 10/06/2014 gün ve 2013/834 Esas, 2014/321 sayılı kararında belirtildiği üzere, 6217 sayılı Kanun'un 26. maddesi ile 5320 sayılı Ceza Muhakemesi Kanunu'nun Yürürlük ve Uygulama Şekli Hakkında Kanun'a eklenen geçici 3. madde uyarınca mahalli Cumhuriyet savcılarının, duruşmalarına iştirak etmedikleri Asliye Ceza Mahkemesi kararlarına karşı, 5320 sayılı Kanun'un 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 310. maddesinin 3. fıkrası kıyasen uygulanmak suretiyle, tefhim tarihinden itibaren bir ay içinde temyiz kanun yoluna başvurabilecekleri, temyiz süresinin görüldü ile değil tefhimle başlayacağı, 21/05/2013 tarihinde verilen hükme karşı 26/06/2013 tarihinde yapılan temyiz isteminin süresinde olmadığı anlaşılmakla, mahalli Cumhuriyet savcısının temyiz isteminin 1412 sayılı CMUK'un 310 ve 317. maddeleri uyarınca isteme uygun olarak REDDİNE.
+Sanığın temyiz itirazlarının incelemesine gelince;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın olayda kusurlu olmadığına ilişkin temyiz itirazlarının reddine, ancak;
+1-TCK'nın 52/4. maddesi gereğince, taksitlerden birinin ödenmemesi halinde, geri kalan kısmın tamamının tahsil edileceği ve ödenmeyen adli para cezasının hapse çevrileceğinin bildirilmesinden sonra, infaz aşamasında dikkate alınması gereken 5275 sayılı Kanunun 106/3. maddesi uyarınca ödenmeyen adli para cezasının hapse çevrilmesine karar verilmesi,
+2-İşlenen suçun taksirli suç olduğu gözetilmeyerek ...Sulh Ceza Mahkemesinin 2009/88-779 sayılı hükmün açıklanmasının geri bırakılmasına ilişkin kararın takdir ve ifası için mahkemesine ihbarda bulunulmasına karar verilmesi,
+Kanuna aykırı olup, hükmün bu nedenle 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca isteme aykırı olarak BOZULMASINA; ancak, yeniden yargılamayı gerektirmeyen bu konuda, aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, maddenin verdiği yetkiye istinaden hükmün 8 ve 12. bendinin hükümden çıkartılması suretiyle sair yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 25/02/2015 tarihinde oybirliğiyle karar verildi.
