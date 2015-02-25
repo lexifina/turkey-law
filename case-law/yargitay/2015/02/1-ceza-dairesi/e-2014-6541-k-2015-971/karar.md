@@ -1,0 +1,6 @@
+1. Ceza Dairesi 2014/6541 E. , 2015/971 K.
+
+"İçtihat Metni" Ağır Ceza Mahkemesi
+SUÇ : Kasten öldürmeye teşebbüs
+
+Toplanan deliller karar yerinde incelenip, sanık ...’in mağdur ...'i kasten öldürmeye teşebbüs suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suç niteliği tayin, takdire ve tahrike ilişen cezayı azaltıcı sebeplerin nitelik ve derecesi takdir kılınmış, savunması inandırıcı gerekçelerle değerlendirilip kısmen reddedilmiş, incelenen dosyaya göre bozmaya uyularak verilen hükümde düzeltme nedeni dışında isabetsizlik görülmemiş olduğundan, sanık müdafiinin suç niteliğine, TCK'nun 51. maddesinin uygulanması gerektiğine yönelen ve yerinde görülmeyen sair temyiz itirazlarının reddiyle, sanığa verilen sonuç cezanın CMUK’nun 326/son maddesine aykırı olacak şekilde fazla verilmesi yasaya aykırı ise de bu husus yeniden yargılama yapmayı gerektirmediğinden, CMUK'nun 322. maddesinin tanıdığı yetkiye dayanılarak, "CMUK'nun 326/son maddesi uyarınca sanığın neticeten 1 yıl 3 ay hapis cezasıyla cezalandırılmasına" ibaresinin, "CMUK'nun 326/son maddesi uyarınca sanığın neticeten 1 yıl 15 gün hapis cezasıyla cezalandırılmasına" olarak değiştirilmesine karar verilmek suretiyle DÜZELTİLEN hükmün tebliğnamedeki düşünce gibi ONANMASINA, 25/02/2015 gününde oybirliği ile karar verildi.
