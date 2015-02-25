@@ -1,0 +1,11 @@
+6. Hukuk Dairesi 2014/3151 E. , 2015/1786 K.
+
+"İçtihat Metni"MAHKEMESİ : Dinar Asliye Hukuk Mahkemesi
+TARİHİ : 03/09/2013
+NUMARASI : 2010/365-2013/317
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı alacak davasına dair karar, davalılardan ... Yem ve Gıda Tarım Ürünleri Ltd.Şti. tarafından süresi içinde temyiz edilmiş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Dava, hor kullanma tazminatı istemine ilişkindir. Mahkemece davanın kısmen kabulüne karar verilmiş, hüküm davalı vekili tarafından temyiz edilmiştir.
+Davacı vekili, dava dilekçesinde; davalılardan ... Yem ve Gıda Tarım Ürünleri Ltd. Şti.'nin müvekkiline ait taşınmazda kiracı olduğunu, kiralanan tahliye edildikten sonra yaptırılan tespitte 91.939,30 TL hasar bedeli belirlendiğini belirterek oluşan zararın davalılar ... Yem ve Gıda Tarım Ürünleri Ltd.Şti.'nin ve S.. S..'dan müştereken ve müteselsilen tahsiline karar verilmesini talep etmiştir.
+6100 sayılı HMK’nun 297/2. maddesi gereğince; mahkemece verilen karar ile iki tarafa yüklenen borç ve tanınan haklar sıra numarası altında; açık, şüphe ve tereddüt uyandırmayacak şekilde gösterilmesi gerekir. Bu maddeye göre; hüküm fıkrasının açık olması, infazı sırasında tereddüt yaratmayacak şekilde taraflara yüklenen hak ve borçların belirtmesi gerekir. Somut olayda; davada birden fazla davalı bulunmasına rağmen, davanın kabulü ile, 91.939,30 TL'nin 27.05.2010 tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan alınarak davacıya verilmesine karar verilmiş, hangi davalı veya davalılar hakkında davanın kabulüne karar verildiği belirtilmeyerek infazda tereddüt oluşturacak şekilde karar verilmiştir. Bu nedenlerle Yargıtay denetimine elverişli olmayan bir şekilde karar verilmesi doğru olmadığından hükmün bozulması gerekmiştir.
+SONUÇ:Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulü ile 6100 sayılı HMK.ya 6217 Sayılı Kanunla eklenen geçici 3.madde hükmü gözetilerek HUMK.nın 428.maddesi uyarınca hükmün BOZULMASINA, bozma nedenine göre diğer temyiz itirazlarının şimdilik incelenmesine yer olmadığına, istek halinde peşin alınan temyiz harcının temyiz edene iadesine, 25/02/2015 tarihinde oybirliğiyle karar verildi.
