@@ -1,0 +1,8 @@
+1. Ceza Dairesi 2014/5423 E. , 2015/952 K.
+
+"İçtihat Metni"Ağır Ceza Mahkemesi
+SUÇ : Tasarlayarak canavarca hisle öldürme, Tasarlayarak canavarca hisle eşini öldürme
+
+Toplanan deliller karar yerinde incelenip, sanık ....’in maktüle .... ile maktül .....’e yönelik nitelikli kasten öldürme suçlarının sübutu kabul, düzelterek onama nedeni saklı kalmak kaydıyla oluşa ve soruşturma sonuçlarına uygun şekilde suçların niteliklerini tayin, haksız tahrik ve takdiri indirim sebebinin nitelik ve derecesi takdir kılınmış, savunması inandırıcı gerekçeler ile reddedilmiş, incelenen dosyaya göre verilen hükümlerde düzelterek onama nedeni dışında isabetsizlik görülmemiş olduğundan, sanık müdafiinin bir sebebe dayanmayan ve yerinde görülmeyen temyiz itirazlarının reddiyle,
+Sadece öldürme sonucunu sağlamaya yönelik çok sayıdaki yaranın canavarca his saiki ile öldürme suçunun unsurunu oluşturmayacağı gözetilmeksizin, sanığın maktüllere yönelik eylemlerinden dolayı TCK'nun 82/1-b maddesinin ayrıca uygulanması suretiyle hükümler kurulması yasaya aykırı ise de sonuca etkili görülmeyen bu hususlar yeniden yargılamayı gerektirmediğinden, CMUK'nun 322. maddesinin verdiği yetkiye dayanılarak hüküm fıkrasının 1 numaralı bendindeki
+“TCK'nun 82/l,a-b-d” ibaresinin “ TCK'nun 82/l,a-d” olarak; hüküm fıkrasının 2 numaralı bendindeki “TCK'nun 82/1-a-b” ibaresinin ise “TCK'nun 82/1-a” olarak değiştirilmesine karar verilmek suretiyle (DÜZELTİLEN), sair yönleri usul ve yasaya uygun, re'sen de temyize tabi olan hükümlerin tebliğnamedeki düşünce gibi (ONANMASINA), 25/02/2015 gününde oybirliği ile karar verildi.
