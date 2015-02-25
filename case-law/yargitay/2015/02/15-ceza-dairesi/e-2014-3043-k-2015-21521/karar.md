@@ -1,0 +1,11 @@
+15. Ceza Dairesi 2014/3043 E. , 2015/21521 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Mala zarar verme
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+Sanıklar hakkında gün adli para cezası miktarı ve taksitlendirme maddeleri olan 5327 sayılı TCK'nun 52/2 ve 52/4. maddeleri yazılmamış ise de bu husus mahallinde düzeltilebilir bir hata olarak görülmüştür.
+Mala zarar verme suçu başkasının mülkiyetinde bulunan taşınır veya taşınmaz malın kısmen veya tamamen yıkılması, tahrip edilmesi, yok edilmesi, bozulması kullanılamaz hâle getirilmesi veya kirletilmesiyle oluşur. Bu bakımdan, söz konusu suç,seçimlik hareketli bir suçtur. Yıkma yalnızca taşınmazlar için söz konusudur. Taşınmazın önceki kullanış biçimine uygun olarak bir daha kullanılamaz duruma getirilmesini ifade eder. Yok etme, suça konu şeyin maddî varlığını ortadan kaldırmaktır. Bozma, suça konu şeyin, amacına uygun olarak kullanılması olanağını ortadan kaldırmaktır. Kirletme, başkasının binasının duvarına yazı yazmak, resim yapmak, afiş ve ilân yapıştırmak şeklinde gerçekleştirilmektedir.
+10.12.2008 tarihinde sanık ...'in husumeti bulunduğu amcası olan diğer sanık ... ile olay günü tartışıp, ...'ın aracını salladığı, sonrasında kardeşi olan diğer sanık ...'ı telefonla arayarak yanına çağırdığı, sanıklar ..., ... ve ...'ın birbirlerine yönelik hakaretlerde bulundukları, tartışmanın etkisi ile sanıklar ... ve ...'in, ...'ın ikametinin kapısını tekmeleyerek kırdıkları, sonrasında sanık ...'ın diğer sanık ...'ın evinin camına taş atarak camı kırdığı, böylelikle sanıkların mala zarar verme suçunu işledikleri iddia edilen olayda, olay yeri tespit ve görgü tutanağı ile sanıklar ... ve ...'ın hazırlık aşamasındaki samimi ikrarlarından anlaşıldığı, tanık beyanları, sanık savunmaları, görgü ve tespit tutanağı ile tüm dosya kapsamına göre, atılı mala zarar verme suçunun sanıklar ... ve ... tarafından işlendiğinin sabit olduğu gerekçesine dayanan mahkemenin kabulünde bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre; sanıkların yerinde görülmeyen temyiz itirazlarının reddiyle, hükümlerin ONANMASINA, 25.02.2015 tarihinde oybirliğiyle karar verildi.
