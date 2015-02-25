@@ -1,0 +1,11 @@
+15. Ceza Dairesi 2014/1851 E. , 2015/21468 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Kamu malına zarar verme
+HÜKÜM : Mahkumiyet, müsadere
+
+Dosya incelenerek gereği düşünüldü;
+Mala zarar verme suçu başkasının mülkiyetinde bulunan taşınır veya taşınmaz malın kısmen veya tamamen yıkılması, tahrip edilmesi, yok edilmesi, bozulması kullanılamaz hâle getirilmesi veya kirletilmesiyle oluşur. Bu bakımdan söz konusu suç, seçimlik hareketli bir suçtur. Yıkma yalnızca taşınmazlar için söz konusudur. Taşınmazın önceki kullanış biçimine uygun olarak bir daha kullanılamaz duruma getirilmesini ifade eder. Yok etme suça konu şeyin maddî varlığını ortadan kaldırmaktır. Bozma suça konu şeyin amacına uygun olarak kullanılması olanağını ortadan kaldırmaktır. Kirletme başkasının binasının duvarına yazı yazmak, resim yapmak, afiş ve ilân yapıştırmak şeklinde gerçekleştirilmektedir.
+Somut olayda; başka bir suç nedeniyle ...Polis Merkezine alkollü olarak getirilen sanığın, karakolun güvenlik kamerasını kırdığı, kameraya ait kabloları söktüğü ve nezarethanedeki buzlu camı kırdığı anlaşılmakla; eylemin kamu malına zarar verme suçunu oluşturduğuna yönelik kabulde bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, yerinde görülmeyen temyiz itirazlarının reddine, ancak;
+Adli emanetin 2011/2920 sırasına kayıtlı kırık kameranın karakolun nezarethanesine ait olup, mala zarar verme suçu kapsamında zarar verilen kamera olduğu, dolayısıyla müsadereye konu edilemeyeceğinin gözetilmemesi,Bozmayı gerektirmiş, o yer Cumhuriyet savcısının temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün bu nedenle 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nın 321. maddesi uyarınca BOZULMASINA, ancak bu aykırılık aynı kanunun 322. maddesi gereğince yeniden yargılamayı gerektirmediğinden, kameranın müsaderesine ilişkin kısmın hüküm fıkrasından çıkarılarak yerine “kameranın sahibine iadesine” yazılması suretiyle, diğer yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 25/02/2015 tarihinde oy birliğiyle karar verildi.
