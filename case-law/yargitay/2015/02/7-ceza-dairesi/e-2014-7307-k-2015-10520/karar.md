@@ -1,0 +1,9 @@
+7. Ceza Dairesi 2014/7307 E. , 2015/10520 K.
+
+"İçtihat Metni"Asliye Ceza Mahkemesi
+SUÇ : 4733 sayılı yasaya muhalefet
+HÜKÜM : Hükümlülük, müsadere
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Miktar itibariyle kişisel kullanım sınırları içinde kaldığı anlaşılan dava konusu sigaraların 120 paket olmasına, dosya kapsamı ve sanığın aşamalardaki savunmalarında ele geçen sigarayı ticari amaç için değil, kişisel kullanım amacıyla satın aldığını beyan etmesine göre; sanığın savunmasının aksine ele geçen sigaraları ticari amaçla bulundurduğuna ilişkin cezalandırılmasına yeterli delil bulunmadığından beraati yerine mahkumiyetine karar verilmesi,
+Yasaya aykırı olup, sanığın temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün 5320 sayılı Yasa'nın 8/1.maddesi gereğince yürürlükte bulunan 1412 sayıl CMUK'nun 321.maddesi uyarınca BOZULMASINA, 25/02/2015 günü oybirliğiyle karar verildi.
