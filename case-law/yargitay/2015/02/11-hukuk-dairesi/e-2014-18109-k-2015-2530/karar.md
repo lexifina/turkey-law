@@ -1,0 +1,10 @@
+11. Hukuk Dairesi 2014/18109 E. , 2015/2530 K.
+
+"İçtihat Metni"MAHKEMESİ :TİCARET MAHKEMESİ
+
+Hasımsız olarak görülen davada Asliye Ticaret Mahkemesi’nce verilen 08/07/2013 tarih ve 2012/266-2013/90 sayılı kararın Yargıtayca incelenmesi davacı vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, müvekkiline tahsil amacıyla verilen ... ....'ne ait .... tarafından keşide olunan, ... hesap nolu, ... seri numaralı 25/11/2012 keşide tarihli 115.000,00 TL meblağlı çekin takas merkezinde kaybolduğunu ileri sürerek, söz konusu çekin iptaline karar verilmesini talep ve dava etmiştir.
+Mahkemece, iddia ve tüm dosya kapsamına göre; 06/03/2013 tarihli duruşma davacı tarafça takip edilmediğinden HMK Md.150/1 uyarınca dosyanın işlemden kaldırıldığı, davanın işlemden kaldırıldığı tarihten itibaren yasal 3 aylık süre içinde yenilenmemiş olduğu gerekçesiyle HMK 150/5 maddesi uyarınca davanın açılmamış sayılmasına karar verilmiştir.
+Kararı, davacı vekili temyiz etmiştir.
+Dava, çek iptali istemine ilişkin olup, mahkemece, yukarıda anılan gerekçe ile davanın açılmamış sayılmasına karar verilmiştir. Ancak, 6100 sayılı HMK'nın 150/1 maddesine göre, dosyanın işlemden kaldırılması için duruşma gün ve saatinin taraflara usulüne uygun şekilde tebliğ edilmiş olması gerekir. Somut olayda, duruşma gününün davacı vekiline tebliğine dair dosya içerisinde bir evrak bulunmamasına rağmen davanın takip edilmediğinden bahisle dava dosyasının işlemden kaldırılması doğru olmadığı gibi, bu işleme dayalı olarak HMK'nın 150/5. maddesi uyarınca davanın açılmamış sayılmasına karar verilmesi de doğru görülmemiş hükmün bu nedenle bozulması gerekmiştir.
+SONUÇ :Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarının kabulü ile kararın BOZULMASINA, ödediği temyiz peşin harcın isteği halinde temyiz edene iadesine, 25/02/2015 tarihinde oybirliğiyle karar verildi.
