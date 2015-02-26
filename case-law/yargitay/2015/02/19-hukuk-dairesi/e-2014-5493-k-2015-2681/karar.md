@@ -1,0 +1,7 @@
+19. Hukuk Dairesi 2014/5493 E. , 2015/2681 K.
+
+"İçtihat Metni"Asıl davada davacı... Kılavuzluk ve .... Hizmetleri Sanayi ve Ticaret AŞ.vek.Av.... ile davalılar 1-... Güç Sistemleri ve Dış Tic.Koll.Şti. 2-... Makina Dış ... .... Moritz Weinstabl ve Ortakları vek.Av.... aralarındaki tazminat davası ile yine birleşen davada davacı ... Makina Tic.Ltd.Şti.vek.Av.... ile birleşen davada davalı... Kılavuzluk ve ... Hiz.inş.San.ve Tic.AŞ.vek.Av.... aralarındaki itirazın iptali davası hakkında ... (Kapatılan) 28.Asliye Ticaret Mahkemesinden verilen 26.12.2013 gün ve 2011/351-2013/360 E-K. sayılı kararın kısmen kabul, kısmen ve birleşen davanın tefrikine yönelik olarak verilen hükmün asıl davanın davacı-birleşen davanın davalısı vekili tarafından duruşmalı olarak temyiz edilmesi üzerine ilgililere çağrı kağıdı gönderilmişti. Belli günde davacı-birleşen dosya davalısı vek.Av.... ile davalılar ve birleşen dosya davacı vek.Av....'in gelmiş olmalarıyla duruşmaya başlanarak hazır bulunan avukatların sözlü açıklamaları dinlenildikten ve temyiz dilekçesinin süresinde olduğu anlaşıldıktan sonra dosya incelendi, gereği konuşulup düşünüldü.
+
+-K A R A R-
+
+Heyetçe incelenmesine gerek görülen asıl dava ile birleştirilen .... 21.Asliye Ticaret Mahkemesi'nin 2012/69 Esas sayılı dava dosyasının aslının ya da onaylı bir suretinin eklendikten sonra yeniden gönderilmek üzere dosyanın yerel mahkemesine GERİ ÇEVRİLMESİNE, 26.02.2015 gününde oybirliğiyle karar verildi.
