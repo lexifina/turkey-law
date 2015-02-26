@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2015/1585 E. , 2015/7671 K.
+
+"İçtihat Metni"Tebliğname No : 5 - 2014/296450
+
+Hırsızlık suçundan sanık E.. S.. ve suç ortaklarının yapılan yargılanmaları sırasında; Büyükçekmece 6. Asliye Ceza Mahkemesiyle Beykoz 1. Asliye Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamelerde olayların anlatılış biçimine, dava dosyalarının geldikleri aşamaya ve dosyanın onaylı örneği getirtilip ayrı ayrı yargılama yaparak hüküm verme olanağının bulunmasına göre her iki mahkemenin dava dosyaları arasında sanıkları ve suçları yönünden şahsi, hukuki ve fiili irtibat bulunmakla birlikte, davaların birlikte yürütülmesinde zorunluluk görülmediğinden Beykoz 1. Asliye Ceza Mahkemesinin 2011/640 Esas sayılı dava dosyası ile Büyükçekmece 6. Asliye Ceza Mahkemesinin 2013/379 Esas sayılı dava dosyalarının BİRLEŞTİRİLMESİNE YER OLMADIĞINA, davaların ayrı ayrı yürütülmesine, Beykoz 1. Asliye Ceza Mahkemesinin 12/03/2014 gün ve 2011/640 E. 2014/161 K. sayılı BİRLEŞTİRME KARARININ KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 26/02/2015 tarihinde oybirliğiyle karar verildi.
