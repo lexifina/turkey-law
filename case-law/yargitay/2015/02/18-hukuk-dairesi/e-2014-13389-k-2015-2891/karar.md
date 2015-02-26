@@ -1,0 +1,12 @@
+18. Hukuk Dairesi 2014/13389 E. , 2015/2891 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Dava dilekçesinde, Kamulaştırma Yasasının 4650 Sayılı Yasayla değişik hükümleri uyarınca, ... İli ... İlçesi... Mahallesi 3596 ada 55 parsel sayılı taşınmazın kamulaştırma bedelinin tespiti ve idare adına tescili istenilmiştir. Mahkemece davanın kabulüne karar verilmiş, hüküm taraf vekillerince temyiz edilmiştir.
+
+Y A R G I T A Y K A R A R I
+
+1-Dava konusu taşınmaz (dava konusu taşınmazın .... Caddesine cephesi bulunup bulunmadığının belirlenerek bu caddeye ilişkin cephesinin) ile somut emsal alınarak incelenen ... Mahallesi 1024 ada 27 parsel sayılı taşınmazın bağlı bulunduğu cadde veya sokak bazında 2013 yılı için belirlenen emlak vergisine esas asgari m² değerinin (belediyenin cadde ve sokak itibariyle belirlediği m² değeri) belediye başkanlığından,
+2-Dava konusu taşınmaz ile somut emsal alınarak incelenen .... Mahallesi 1024 ada 27 parsel sayılı taşınmazın ilk tesis tarihinden itibaren tedavüllü tapu kayıt örneğinin tapu müdürlüğünden,
+3-Somut emsal alınarak incelenen .... Mahallesi 1024 ada 27 parsel sayılı taşınmazın 29.05.2000 tarihli satışına ilişkin alıcı, satıcı ve satış bedelini gösteren tapu kaydının ve satış akit tablosunun tapu müdürlüğünden,
+Getirtilerek dosyaya konulmasından sonra, temyiz incelemesi yapılmak üzere iadesi için dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 26.02.2015 gününde oybirliğiyle karar verildi.
