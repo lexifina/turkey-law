@@ -1,0 +1,22 @@
+18. Hukuk Dairesi 2014/14301 E. , 2015/2902 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Dava dilekçesinde, Kamulaştırma Yasasının 4650 Sayılı Yasayla değişik hükümleri uyarınca, ... İli Merkez İlçesi... Köyü 3033 parsel sayılı taşınmazın kamulaştırma bedelinin tespiti ve idare adına tescili istenilmiştir. Mahkemece davanın kabulüne karar verilmiş, hüküm davalılardan ... vekili ve davacı vekili tarafından temyiz edilmiştir.
+
+Y A R G I T A Y K A R A R I
+
+Temyiz istemlerinin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+Dosyadaki yazılara, kararın dayandığı kanıtlarla yasal gerektirici nedenlere ve özellikle kanıtların takdirinde bir isabetsizlik görülmemesine göre sair temyiz itirazları yerinde değildir.
+Ancak;
+1-2942 Sayılı Yasanın 11. maddesinin (d) bendi gereğince emlak vergi değerlerinin de dava konusu taşınmaz ile emsalin karşılaştırılmasında gözönünde tutulması gerekir.
+Bu itibarla dava konusu taşınmaz ile emsalin emlak vergisine esas tutulan asgari m² değerlerinin oranı ile bilirkişi raporunda değerlendirmeye esas alınan oran birbirinden fahiş ölçüde farklı olduğunda bu farklılık ve çelişki giderilmelidir.
+Dosyadaki kayıtlara göre 2013 yılında dava konusu 3033 parsel sayılı taşınmaz ile emsal alınan Uğur Mahallesi 107 ada 6 parsel sayılı taşınmazın emlak vergisine esas değerleri aynı olup 5,25 TL dir. Buna göre, dava konusu taşınmaz ile somut emsal olarak alınan taşınmazın emlak vergisine esas değerleri aynı olduğu halde, bilirkişi raporunda dava konusu taşınmazın emsalden iki kat değerli kabul edilerek bedel tespiti yapıldığı anlaşılmıştır. Mahkemece bilirkişi raporunda değerlendirmeye esas alınan oran birbirinden fahiş ölçüde farklı olduğunda, bu farklılık ve çelişkinin giderilmeden eksik inceleme ile hüküm kurulmuş olması,
+2-Dosya içerisindeki bilgi ve belgelerden dava konusu taşınmaza emsal alınan ... Mahallesi 107 ada 6 parsel sayılı taşınmazın imar parseli olduğu anlaşılmıştır. Buna göre mahkemece dava konusu 3033 parsel sayılı taşınmazın 28.01.2013 olan değerlendirme tarihi itibariyle imar düzenlemesi sonucu meydana gelen imar parseli olup olmadığının, imar parseli ise düzenleme ortaklık payının
+düşülüp düşülmediğinin, düşülmüş ise oranının belediye imar ve tapu müdürlüklerinden getirtilip bilirkişi raporu denetlenmeden eksik incelemeyle dava konusu taşınmazın kadastral parsel olarak değerlendirilerek % 40 oranında düzenleme ortaklık payına tekabül edecek şekilde indirim yapılarak değer belirleyen bilirkişi raporuna göre hüküm kurulması,
+Doğru görülmemiştir.
+Ayrıca;
+3-Anayasa Mahkemesi 1. Bölümünün 19.12.2013 tarih ve 2013/817 sayılı kararında, kamulaştırma bedelinin tespiti için açılan davada uzun süren bir yargılama sonunda, dava tarihi itibarıyla belirlenen bedele hükmedilmesinin Anayasa'nın 35. maddesinde güvence altına alınan mülkiyet hakkının ihlal edildiği kabul edilerek mal sahibine tazminat ödenmesi gerektiği belirtilmiştir.
+Yasa koyucu da, bu hak ihlalini dikkate alarak, 6459 sayılı Kanunun 6. maddesiyle 2942 sayılı Kanunun 10. maddesine eklenen fıkrada (yürürlük tarihi 30.04.2013) kamulaştırma bedelinin tescili için açılan davanın dört ay içinde sonuçlandırılmaması halinde, tespit edilen bedele bu sürenin bitiminden itibaren faiz uygulanmasına ilişkin düzenleme getirmiştir.
+Her ne kadar, getirilen bu faiz hükmü maddi hukuka ilişkin olup, aynı Yasanın 29. maddesi gereğince yayımı tarihinden sonra açılacak davalara uygulanması gerekir ise de; 30.04.2013 tarihinden sonra açılacak davalar için yapılan bu düzenleme ile Anayasa Mahkemesi'nin makul süreyi aşan yargılamanın hak ihlali oluşturduğuna ilişkin kararı birlikte değerlendirildiğinde, 30.04.2013 tarihinden önce açılmış ve henüz kesinleşmemiş kamulaştırma bedelinin tespiti ve tescili davalarında öngörülen dört aylık yargılama süresinin makul süre kabul edilerek, hakkaniyet gereğince taşınmaz malikinin zararının giderilmesi amacıyla ,dava tarihinden itibaren dört aylık sürenin bittiği tarihten, karar tarihine kadar tespit edilen kamulaştırma bedeline faiz uygulanması gerektiğinden de hükmün bozulması gerekmiştir.
+Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA, temyiz peşin harcının istek halinde temyiz edenlerden davalı ...'a iadesine, 26.02.2015 gününde oybirliğiyle karar verildi.
