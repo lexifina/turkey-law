@@ -1,0 +1,13 @@
+5. Hukuk Dairesi 2014/19456 E. , 2015/3712 K.
+
+"İçtihat Metni"MAHKEMESİ Hukuk Mahkemesi
+
+Taraflar arasındaki 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davacı idare adına tescili davasından dolayı yapılan yargılama sonunda: Davanın kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca incelenmesi, davacı idare ile davalı .... vd. vekillerince verilen dilekçeler ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü ise de dosyada davetiye gideri eksik olduğundan duruşma isteminin reddi ile incelemenin evrek üzerinden yapılmasına karar verilerek:
+- K A R A R –
+Dava, 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davacı idare adına tescili istemine ilişkindir.
+Mahkemece, davanın kabulüne karar verilmiş, hüküm davacı idare ve davalılardan....... vd. vekillerince temyiz edilmiştir.
+Arazi niteliğindeki taşınmaza gelir metodu esas alınarak değer biçilmesinde bir isabetsizlik görülmemiştir. Ancak;
+1-Dava konusu taşınmaz üzerinde bulunan fidanlar mahkeme gözlemi ve bilirkişi raporuna göre çekince topraktan çıkacak nitelikte olup, dolayısıyla toprakla bütünlük arz etmediğinden bu fidanlar için bedel takdir edilmemesi gerektiğinin düşünülmemesi,
+2- Dava konusu taşınmaz üzerinde inşa edilen yapının 6495 sayılı yasa uyarınca yapılan ilanın askıdan indiği 12.09.2013 tarihinden önce veya sonra yapılıp, yapılmadıklarının tespiti için 12.09.2013 tarihine ve öncesine ilişkin dava konusu taşınmazın bulunduğu yerin uydu görüntüleri ilgili kamu kuruluşlarından getirtilip, bu görüntülerin temin edilememesi halinde yapıların teknik analizleri yapılıp, gerektiğinde tanık anlatımları ile gün, ay ve yıl olarak hangi tarihte yapıldıklarının tespit edilmesi ve 12.09.2013 gününden önce yapıldıklarının belirlenmesi halinde mevcut yapının niteliği, kullanım şekli ve dosyaya yansıyan diğer özelliklerine göre yapı sınıfının 1/A ve eksik imalat oranı da % 65 alınarak bina bedeli yeniden belirlenip, Kamulaştırma Kanununun 25/2. maddesi uyarınca dava konusu taşınmazın üzerinde bulunan yapıların bedellerinin tahsiline karar verilmesi gerektiği gözetilmeden, eksik inceleme ile bina bedellerine hükmedilmemesi,
+Doğru görülmemiştir.
+Davacı idare ile davalılardan ...... vd. vekillerinin temyiz itirazları yerinde olduğundan hükmün açıklanan nedenlerle H.U.M.K.nun 428. maddesi gereğince BOZULMASINA, temyiz edenlerden peşin alınan temyiz harcının istenildiğinde iadesine ve temyize başvurma harcının Hazineye irad kaydedilmesine, 26.02.2015 gününde oybirliğiyle karar verildi.
