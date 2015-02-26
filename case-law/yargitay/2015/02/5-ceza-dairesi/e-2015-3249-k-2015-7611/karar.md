@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2015/3249 E. , 2015/7611 K.
+
+"İçtihat Metni"Tebliğname No : 5 - 2014/366064
+Uyuşturucu veya uyarıcı madde ticareti yapma veya sağlama suçundan sanıklar H.. K.. ve İ.. A..'ın yapılan yargılanmaları sırasında; Gaziantep 6. Ağır Ceza Mahkemesiyle Manavgat 2. Ağır Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine göre her iki mahkemenin dava dosyaları arasında sanıkları ve suçları yönünden şahsi, hukuki ve fiili irtibat bulunduğu anlaşılmakla, davaların birlikte yürütülmesinde yarar görüldüğünden, Gaziantep 6. Ağır Ceza Mahkemesinin 2014/359 Esas sayılı dava dosyası ile Manavgat 2. Ağır Ceza Mahkemesinin 2014/192 Esas sayılı dava dosyalarının BİRLEŞTİRİLMESİNE, davanın Gaziantep 6. Ağır Ceza Mahkemesi dosyası üzerinden yürütülmesine, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 26/02/2015 tarihinde oybirliğiyle karar verildi.
