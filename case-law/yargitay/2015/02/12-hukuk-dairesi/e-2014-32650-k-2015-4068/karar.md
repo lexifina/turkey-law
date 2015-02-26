@@ -1,0 +1,9 @@
+12. Hukuk Dairesi 2014/32650 E. , 2015/4068 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki borçlu tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Alacaklı tarafından bonoya dayalı olarak başlatılan kambiyo senetlerine mahsus haciz yolu ile takipte, borçlu, dayanak bononun teminat senedi olduğunu ve borcun kısmen ödendiğini iddia ederek takibin iptalini talep ettiği, mahkemece davanın reddine ve borçlu aleyhine %20 tazminata karar verildiği görülmüştür.
+Sair temyiz itirazları yerinde değil ise de;
+İİK.nun 169/a-6. maddesi uyarınca; takip geçici olarak durdurulmuş ise itirazın reddi halinde borçlu tazminata mahkum edilir. Mahkemece, takip muvakkaten durdurulmadığı halde alacaklı lehine icra inkar tazminatına hükmedilmesi isabetsiz olup kararın bu nedenle bozulması gerekir ise de, yapılan bu yanlışlığın giderilmesi yeniden yargılama yapılmasını zorunlu kılmadığından kararın düzeltilerek onanması gerekmiştir.
+SONUÇ : Borçlunun temyiz itirazlarının kısmen kabulü ile İcra Hukuk Mahkemesi'nin 15.07.2014 tarih ve 2014/319 E., 2014/543 K. sayılı kararının hüküm bölümünün (1) nolu bendinde yer alan "asıl alacağın %20'si oranında inkar tazminatının davacıdan alınarak davalıya verilmesine" ilişkin kısmın karar metninden tamamen çıkarılmasına, kararın düzeltilmiş bu şekliyle İİK'nun 366. ve HUMK’nun 438. maddeleri uyarınca (ONANMASINA), mahkeme kararı düzeltilerek onandığından harç alınmasına yer olmadığına, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 26/02/2015 gününde oybirliğiyle karar verildi.
