@@ -1,0 +1,7 @@
+5. Ceza Dairesi 2015/3337 E. , 2015/7626 K.
+
+"İçtihat Metni"
+Tebliğname No : 5 - 2014/352685
+
+Dolandırıcılık suçundan sanık V.. B.. ve suç ortaklarının yapılan yargılanmaları sırasında; İstanbul 13. Ağır Ceza Mahkemesiyle İstanbul 43. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve İstanbul 13. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen İstanbul 43. Asliye Ceza Mahkemesinin 21/07/2014 gün ve 2014/255 E. 2014/280 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 26/02/2015 tarihinde oybirliğiyle karar verildi.
