@@ -1,0 +1,10 @@
+1. Ceza Dairesi 2015/754 E. , 2015/1022 K.
+
+"İçtihat Metni"Ağır Ceza Mahkemesi
+SUÇ : Kasten öldürmeye teşebbüs
+
+TÜRK MİLLETİ ADINA
+1-Sanık müdafiinin bir haftalık yasal süreden sonra yaptığı duruşmalı inceleme isteminin CMUK.nun 318. maddesi uyarınca reddine karar verilmiştir.
+2-Toplanan deliller karar yerinde incelenip, sanık ..'in mağdur .. kasten öldürmeye teşebbüs suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suç vasfı tayin, takdire ilişen cezayı azaltıcı sebebin niteliği takdir kılınmış, savunması inandırıcı gerekçelerle değerlendirilerek reddedilmiş, incelenen dosyaya göre verilen hükümde düzeltme nedeni dışında isabetsizlik görülmemiş olduğundan, sanık ve müdafiilerinin eksik incelemeye, yasal savunmaya, suçun niteliğine vesaireye ilişen ve yerinde görülmeyen temyiz itirazlarının reddiyle,
+Türkiye Cumhuriyeti Anayasası’nın 90. maddesi son fıkrası ve Avrupa İnsan Hakları Sözleşmesinin 6/3-c maddesi uyarınca, 5271 sayılı CMK'nun 150, 234 ve 239. maddeleri ile 5320 sayılı Yasanın 13. maddesine dayanılarak hazırlanan Ceza Muhakemesi Kanunu Gereğince Müdafii ve Vekillerin Görevlendirilmeleri ile Yapılacak Ödemelerin Usul ve Esaslarına ilişkin Yönetmeliğin 8. maddesi gereğince, sanık için baro tarafından görevlendirilen zorunlu müdafii ve vekil ücretinin sanıktan alınmasına hükmedilemeyeceği, bu ücretlerin Adalet Bakanlığı bütçesinde bu amaçla ayrılan ödenekten karşılanacağı gözetilmeksizin, yazılı şekilde zorunlu müdafii ve vekil ücretlerinin sanıktan tahsiline karar verilmesi Yasaya aykırı ise de, bu husus yeniden yargılamayı gerektirmediğinden, CMUK’nun 322. maddesindeki yetkiye dayanılarak,
+Hüküm fıkrasının yargılama giderine mahsus bölümünde yer alan ve sanıktan tahsiline karar verilen toplam 1.627,00 TL müdafii ve vekil ücretinden ibaret yargılama giderinin hükümden çıkartılarak, toplam "1.682,20TL" olarak tesbit olunan miktarın "55,20TL" olarak değiştirilmesine karar verilmek suretiyle DÜZELTİLEN hükmün tebliğnamedeki düşünce gibi ONANMASINA, sanık hakkında hükmolunan ceza miktarı ve tutuklulukta geçirdiği süre nazara alınarak tahliye isteminin reddine, 26/02/2015 gününde oybirliği ile karar verildi.
