@@ -1,0 +1,13 @@
+10. Hukuk Dairesi 2015/984 E. , 2015/3093 K.
+
+"İçtihat Metni"Mahkemesi :İş Mahkemesi
+
+Dava, .... Sigorta Rejimine giriş tarihinin Türkiye'de sigorta başlangıcı olarak tespiti ve aksi Kurum işleminin iptali istemlerine ilişkindir.
+Mahkemece, ilâmında belirtildiği şekilde davanın kabulüne karar verilmiştir.
+Hükmün, davalı Kurum vekili tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi tarafından düzenlenen raporla dosyadaki kâğıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+Dava, Türkiye Cumhuriyeti ile ... arasındaki Sosyal Güvenlik Sözleşmesinin 29’uncu maddesi hükmü gereğince, ...’da çalışmaya başlanılan tarih nazara alınarak 18 yaşını ikmal ettiği 01.04.1981 tarihinin Türkiye’de sigorta başlangıcı olarak tespiti ile aksi Kurum işleminin iptali istemlerine ilişkin olup; Mahkemece, davanın kabulüne karar verilmiştir.
+Türkiye Cumhuriyeti ile ... arasında imzalanan Sosyal Güvenlik Sözleşmesinin, konuya ilişkin 29’uncu maddesi hükmü, Malûllük, Yaşlılık ve Ölüm sigortaları hakkındaki Türk mevzuatının uygulanmasında, sigortalı, Türkiye’de yaşlılık sigortasına tabi işe girmeden önce, ...’da bir yaşlılık sigortasına tabi olmuşsa, bahis konusu ... rejimine tabi olduğu ilk günün, Türk mevzuatına göre yaşlılık sigortasına tabi işe ilk defa girdiği gün olarak kabul edileceğini öngörmüştür. Ancak bunun için ... Sigorta Mercii'nden anılan sözleşmenin 29’uncu maddesine uygun şekilde yurtdışı çalışmalarını gösterir çalışma belgeleri getirtilerek sigortalının ... yaşlılık rejimine ilk tabi olunan tarih tereddüde mahal bırakmayacak şekilde belirlenmelidir.
+Somut olayda; her ne kadar ... Başkonsolosluğu Çalışma ve Sosyal Güvenlik Ataşeliği’nin hükme esas alınan yazısında, davacının ...’da çalıştığı işyerleri ve dönemleri gösterilmiş ise de; anılan belgenin, davacının Ataşeliğe ibraz ettiği belgelere istinaden düzenlendiği, ... Sigorta Merciine ait bulunmadığı ve ... yaşlılık sigorta rejimi bilgilerini içermediği anlaşılmaktadır. Bu durumda; yukarıdaki açıklamalar çerçevesinde, davacıya ait ... yaşlılık sigorta rejimine tabi sigortalılık sürelerini gösterir ... Sigorta Mercii hizmet cetvelleri gibi ilgili
+kayıt ve belgeler davalı Kurum’dan usulünce celbedilip, ... yaşlılık rejimine ilk tabi olunan tarih belirlenerek, sonucuna göre bir karar verilmesi gerekirken, eksik inceleme ve araştırmayla yazılı şekilde hüküm kurulması, usûl ve yasaya aykırı olup, bozma nedenidir.
+O hâlde, davalı Kurum vekilinin bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ : Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA, 26.02.2015 günü oybirliğiyle karar verildi.
