@@ -1,0 +1,13 @@
+12. Hukuk Dairesi 2015/740 E. , 2015/4159 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki şikayetçiler tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+1-Şikayetçilerden ...'in temyiz itirazlarının incelenmesinde;
+Tarafların karşılıklı iddia ve savunmalarına, dayandıkları belgelere, temyiz olunan kararda yazılı gerekçelere göre yerinde bulunmayan temyiz isteminin (REDDİNE),
+2-Şikayetçilerden ....'nin temyiz itirazlarının incelenmesinde;
+Sair temyiz itirazları yerinde değil ise de;
+İİK'nun 134/2. maddesinde; "İhalenin feshini, Borçlar Kanunu'nun 226. maddesinde yazılı sebepler de dahil olmak üzere yalnız satış isteyen alacaklı, borçlu, tapu sicilindeki ilgililer ve pey sürmek suretiyle ihaleye iştirak edenler, yurt içinde bir adres göstermek koşuluyla icra mahkemesinden şikayet yolu ile ihale tarihinden itibaren 7 gün içinde isteyebilirler" hükmüne yer verilmiştir.
+Somut olayda, şikayetçi...., takibin tarafı olmadığı gibi, tapu sicilindeki ilgili veya ihaleye pey süren kişi de değildir. O halde şikayetçi ... yönünden istemin aktif husumet yokluğundan reddi gerekirken yazılı gerekçe ile esastan reddi doğru değil ise de sonuçta istem reddedildiğinden bu husus bozma nedeni yapılmamıştır.
+Ancak istemin, İİK.nun 134/2. maddesi uyarınca şikayetçinin aktif husumet ehliyetinin bulunmaması nedeniyle reddi halinde işin esasına girilmemiş olacağından, aynı maddenin 2. fıkrası uyarınca şikayetçi aleyhine para cezasına hükmedilemeyeceğinden mahkemece şikayetçinin para cezasına mahkum edilmesi isabetsiz ise de; anılan yanlışlığın giderilmesi yeniden yargılama yapılmasını zorunlu kılmadığından mahkeme kararının düzeltilerek onanması gerekmiştir.
+SONUÇ : Şikayetçilerden ...'nin temyiz itirazlarının yukarıda (2) nolu bentte açıklanan nedenlerle kısmen kabulü ile İcra Hukuk Mahkemesi’nin 30.10.2014 tarih ve 2014/27 E., 2014/50 K. sayılı kararının hüküm bölümünün para cezası ile ilgili 2. maddesinin tümünün silinerek karar metninden çıkartılmasına, yerine "şikayetçilerden ...'in ihale bedelinin %10'u oranında para cezası ile cezalandırılmasına" ifadesinin yazılmasına, kararın düzeltilmiş bu şekliyle İİK'nun 366. ve HUMK’nun 438. maddeleri uyarınca (ONANMASINA), mahkeme kararı düzeltilerek onandığından harç alınmasına yer olmadığına, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 26/02/2015 gününde oybirliğiyle karar verildi.
