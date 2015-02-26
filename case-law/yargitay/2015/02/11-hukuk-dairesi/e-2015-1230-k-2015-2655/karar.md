@@ -1,0 +1,11 @@
+11. Hukuk Dairesi 2015/1230 E. , 2015/2655 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen davada Asliye Hukuk Mahkemesi’nce verilen 27/12/2013 tarih ve 2013/110-2013/1000 sayılı kararın Yargıtayca incelenmesi davalı vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, müvekkili nezdinde sigortalı olan iki adet trafonun davalı tarafından Türkmenistan'a nakliyesi sırasında hasarlandığını, sigortalının 88.058 TL tutarındaki zararının karşılandığını, davalının, aleyhine başlatılan takibe haksız olarak itiraz ettiğini ileri sürerek, itirazın iptalini, takibin devamını ve alacağın % 20'sinden az olmamak üzere icra inkar tazminatına hükmedilmesini talep ve dava etmiştir.
+Davalı vekili, nakliye sırasında bir kaza meydana gelmediğini, aracın dış etkene maruz kalmadığını, yükleme ve boşaltmanın gönderen şirkete ait olduğunu, hasarın neden kaynaklandığı konusunda bir belge bulunmadığını savunarak, davanın reddini istemiştir.
+Mahkemece, iddia, savunma, benimsenen bilirkişi raporu ve tüm dosya kapsamına göre, davalının, yükleme, boşaltma, istif ve aktarma dahil olmak üzere, yükü teslim aldığı andan teslim edeceği ana kadar doğacak tüm zararlardan sorumlu olduğu, zararın meydana gelmesinde sorumluluğunun bulunmadığını ispat külfetinin davalıya ait bulunduğu, savunmanın ispat edilmediği, alacağın yargılamayı gerektirdiği gerekçesiyle, davanın kabulüne, itirazın iptaline, icra inkar tazminatı talebinin reddine karar verilmiştir.
+Kararı, davalı vekili temyiz etmiştir.
+Dava dosyası içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre, davalı vekilinin tüm temyiz itirazları yerinde değildir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davalı vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı bakiye 4.511,25 TL temyiz ilam harcının temyiz edenden alınmasına, 26.02.2015 tarihinde oybirliğiyle karar verildi.
