@@ -1,0 +1,13 @@
+22. Hukuk Dairesi 2014/24954 E. , 2015/8335 K.
+
+"İçtihat Metni"
+MAHKEMESİ :İş Mahkemesi
+AVUKAT ...
+AVUKAT ...
+2-... ADINA VEKİLİ AVUKAT ...
+
+Y A R G I T A Y K A R A R I
+
+İncelenmesine gerek görülmesi sebebi ile davacının; çalıştığı döneme ilişkin ... Şubesindeki hesabına ait kayıtların eklenerek gönderilmesi için dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 26.02.2015 gününde oybirliğiyle karar verildi.
+
+...
