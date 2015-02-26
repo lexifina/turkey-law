@@ -1,0 +1,5 @@
+17. Hukuk Dairesi 2014/15522 E. , 2015/3372 K.
+
+"İçtihat Metni"Davacı ... ve .... (Davacı alacaklılar ...., ...., ....) ile davalılar ...., ..., ..., ...., ...., ...., ..., ..., ...., ... ve ... arasındaki dava hakkında ... Asliye Ticaret Mahkemesinden verilen 18.12.2012 gün ve 2012/325 - 2012/391 sayılı hüküm dairemizin 03.02.2014 gün ve 2013/7655 – 2014/905 sayılı kararı ile düzeltilerek onanmasına verilmiş olup, süresi içinde davacı .... ve ... vekili tarafından kararın düzeltilmesi istenilmiş olmakla dosya incelendi, gereği düşünüldü:
+
+Dosya içeriğine, Yargıtay ilamında benimsenen gerektirici sebeplere göre 6100 sayılı HMK.nun geçici 3. maddesinin 2. fıkrası delaletiyle 1086 sayılı HUMK.nun 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan düzeltme isteğinin REDDİNE, aynı Yasanın 442. maddesi uyarınca 251,00 TL para cezasının davacıdan alınarak ... gelir kaydettirilmesine ve aşağıda dökümü yazılı 5,20 TL kalan red harcının düzeltme isteyen davacıdan alınmasına 26.2.2015 tarihinde oybirliğiyle verildi.
