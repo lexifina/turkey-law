@@ -1,0 +1,15 @@
+7. Hukuk Dairesi 2015/3200 E. , 2015/2639 K.
+
+"İçtihat Metni"İş Mahkemesi
+Dava Türü : Alacak
+
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davalılar vekilince istenilmekle, temyiz isteklerinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+1-Dosyadaki yazılara, hükmün Dairemizce de benimsenmiş bulunan yasal ve hukuksal gerekçeleriyle dayandığı maddi delillere ve özellikle bu delillerin takdirinde bir isabetsizlik görülmemesine göre davalıların aşağıdaki bendin kapsamı dışında kalan temyiz itirazlarının reddine.
+2-Davacı, işverence haklı neden gösterilmeksizin iş akdine son verildiğini belirterek kıdem ve ihbar tazminatı ile fazla çalışma, yıllık izin ücreti ve maddi manevi tazminat alacaklarının davalıdan tahsiline karar verilmesini talep etmiştir.
+Davalılar ayrı ayrı cevap dilekçeleri ile, davanın reddine karar verilmesini istemiştir.
+Mahkemece davanın kısmen kabulüne karar verilmiştir.
+Taraflar arasında davacı işçinin fazla mesai yapıp yapmadığı, yaptı ise hesap yöntemi ve fazla mesai ücretinin mahsubu konusunda uyuşmazlık bulunmaktadır.
+Fazla çalışma yaptığını iddia eden işçi bu iddiasını ispatlamalıdır. İşçinin imzasını taşıyan bordroların sahteliği ortaya konmadıkça bu bordrolardaki fazla çalışma karşılığının ödendiği kabul edilir. İşyerine giriş çıkış kayıtları vb. belgeler fazla çalışmayı ispat vasıtasıdır. Yazılı belge bulunmaması halinde ise tanık anlatımlarına göre değerlendirme yapılması gerekir.
+İmzalı ücret bordrolarında fazla çalışma ücreti ödendiği anlaşılıyorsa, işçi tarafından gerçekte daha fazla çalışma yaptığının ileri sürülmesi mümkün değildir. Ancak, işçinin fazla çalışma alacağının daha fazla olduğu yönündeki ihtirazi kaydının bulunması halinde, bordroda görünenden daha fazla çalışmanın ispatı her türlü delille yapılabilir. Bordroların imzalı ve ihtirazi kayıtsız olması durumunda, işçinin bordroda belirtilenden daha fazla çalışmayı yazılı belge ile kanıtlaması gerekir. İşçiye bordro imzalatılmadığı halde, fazla çalışma ücreti tahakkuklarını da içeren her ay değişik miktarlarda ücret ödemelerinin banka kanalıyla yapılması durumunda, ihtirazi kayıt ileri sürülmemiş olması, ödenenin üzerinde fazla çalışma yapıldığının yazılı delille ispatlanması gerektiği sonucunu doğurmaktadır.
+Somut olayda dosya içerisinde mevcut bilirkişi raporunda belirtildiği üzere bazı yıllara ait bordroların çeşitli aylarında davacıya fazla mesai tahakkuku yapılıp ihtirazi kayıtsız ödendiği, bu aylarda daha fazla çalışma hususunun davacı tarafça yazılı belge ile kanıtlandığının söz konusu olmadığı, bu durumda tahakkuk bulunan ayların hesaplama da dışlanması, tahakkuk bulunmayan dönem için ise tanık beyanlarına göre fazla mesainin hesap edilmesi ve takdiri indirim yapıldıktan sonra 30.11.2011 ve 09.12.2011 tarihlerinde yapılan ödemelerin mahsup işleminin bu hesaplamalardan sonra yapılmasının düşünülmemesi bozmayı gerektirmiştir.
+SONUÇ:Temyiz olunan kararın, yukarıda yazılı nedenle BOZULMASINA, peşin alınan temyiz harcının istek halinde davalılara iadesine, 26.02.2015 gününde oybirliğiyle karar verildi.
