@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2015/2234 E. , 2015/7643 K.
+
+"İçtihat Metni"Uyuşturucu veya uyarıcı madde ticareti yapma veya sağlama suçundan sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; Mersin 5. Ağır Ceza Mahkemesiyle Mersin 3. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Mersin 3. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Mersin 5. Ağır Ceza Mahkemesinin 09/10/2014 gün ve 2014/139 E. 2014/278 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 26/02/2015 tarihinde oybirliğiyle karar verildi.
