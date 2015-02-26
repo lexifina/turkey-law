@@ -1,0 +1,18 @@
+20. Hukuk Dairesi 2014/10016 E. , 2015/995 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki davanın yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı ... tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+
+K A R A R
+
+Kadastro sırasında, ... Köyü 105 ada 1 parsel sayılı 288.835,76 m2 yüzölçümündeki taşınmaz, ... niteliği ile Hazine adına tespit ve tescil edilmiştir.
+Davacı ... 10.04.2009 tarihli dava dilekçesiyle, bu taşınmaz içinde zilyetliğinde bulunan 50 dönüm yüzölçümlü tarlasının kaldığını bu kısmın tapu kaydının iptali ile adına tescili istemiyle dava açmışlardır.
+Mahkemece, davanın ... kadastrosunun askı ilân süresinden sonra açılması nedeniyle hak düşürücü süreden reddine karar verilmiş, hüküm davacı ... tarafından temyiz edilmiştir.
+Dava, zilyetliğe dayalı ... kadastrosuna itiraz, tapu iptali ve tescil istemine ilişkindir.
+Çekişmeli taşınmazların bulunduğu yerde 5304 sayılı Kanun ile değişik 3402 sayılı Kanunun 4. maddesi hükmüne göre ... sınırlandırması yapılmıştır.
+Anayasa Mahkemesi tarafından 22.05.2013 gün ve 2012/108 Esas - 2013/64 Karar sayılı ilâm ile 31/08/1956 tarihli ve 6831 sayılı ... Kanununun, 5/11/2003 tarihli ve 4999 sayılı ... Kanununda Değişiklik Yapılmasına Dair Kanunun 6. maddesiyle değiştirilen 11. maddesinin birinci fıkrasının “Bu müddet içinde itiraz olmaz ise komisyon kararları kesinleşir. Bu süre hak düşürücü süredir.” biçimindeki üçüncü ve dördüncü cümlelerinin Anayasanın 13, 35 ve 36. maddelerine aykırı görülerek iptallerine karar verilmiştir. Karar 12.07.2013 tarihli Resmî Gazetede yayımlanmış, yayımdan itibaren 6 ay sonra yürürlüğe gireceği düzenlenmiş olup, 13.01.2014 günü itibariyle yürürlüğe girmiştir.
+Anayasa Mahkemesinin iptal kararından sonra 26.02.2014 tarihli 6527 sayılı “Bazı Kanunlarda Değişiklik Yapılması Hakkında Kanun” 01.03.2014 tarih ve 28928 sayılı Resmî Gazetede yayımlanarak aynı tarihte yürürlüğe girmiş ve 6527 sayılı Kanunla, 31/8/1956 tarihli ve 6831 sayılı ... Kanununun 11 inci maddesinin somut davayı ilgilendiren birinci fıkrası, “... kadastro komisyonlarınca alınan kararlara ilişkin düzenlenen tutanak ve haritalar askı suretiyle otuz gün süre ile ilân edilir. Bu ilân ilgililere şahsen yapılan tebliğ hükmündedir. Tutanak ve haritalara karşı itirazı olanlar; askı tarihinden itibaren otuz gün içinde kadastro mahkemelerinde, kadastro mahkemesi olmayan yerlerde kadastro davalarına bakmakla görevli mahkemelerde dava açabilirler. İlân süresi geçtikten sonra, dava açılmayan kararlara ilişkin düzenlenen tutanak ve haritalar kesinleşir. ... kadastro komisyonlarınca düzenlenen tutanak ve haritaların kesinleştiği tarihten itibaren on yıl geçtikten sonra, kadastrodan önceki hukukî sebeplere dayanarak Hazine hariç itiraz olunamaz ve dava açılamaz.” şeklinde değiştirilmiştir.
+Getirilen bu yeni düzenlemeye göre, tutanak ve haritaların kesinleştiği tarihten itibaren on yıllık süre içerisinde tapuya dayalı olsun veya olmasın kadastrodan önceki sebeplere dayalı olarak dava açılabilecektir.
+Eldeki dava 5304 sayılı Kanun ile değişik 3402 sayılı Kadastro Kanununun 4. maddesi uyarınca yapılan kadastro sonucu ... olarak tescil edilen taşınmaza karşı on yıllık süre içerisinde açılmış olup, bu nedenlerle tapu kaydı koşulu aranmaksızın işin esasının incelenip sonucuna göre bir karar verilmesinin temini için hükmün bozulmasına karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle; davacıların temyiz itirazlarının kabulü ile hükmün BOZULMASINA, bozma nedenine göre diğer hususların bu aşamada incelenmesine yer olmadığına, temyiz harcının istek halinde iadesine 26/02/2015 günü oy birliği ile karar verildi.
