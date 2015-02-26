@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2014/5631 E. , 2015/3527 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : 2863 sayılı Kanuna aykırılık
+Hüküm : 2863 sayılı Kanunun 74/1-1. cümle, 74/1-2. cümle, 5237 sayılı TCK'nın 62/1, 53/1, 63 maddeleri uyarınca mahkumiyet
+
+2863 sayılı Kanuna aykırılık suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanığın, hakkında aynı suçtan hükmün açıklanmasının geri bırakılması kararı verilen sanık ... ile fikir ve eylem birliği içerisinde hareket ederek, kültür varlıkları bulmak amacıyla, korunması gerekli niteliği haiz .... mevkiinde çapa ile toprağı eşelemek suretiyle arkeolojik bir varlık olan “kurşun kenet” bulduğu, bir bölgenin 2863 sayılı Kanunun 6. maddesi kapsamında değerlendirilebilmesi için tescilli olmasının zorunlu bulunmadığı, başka bir deyişle, korunması gerekli taşınmaz kültür ve tabiat varlığından söz edilebilmesinin tek şartının, alanın doğal ya da kültürel özellikleri nedeniyle özel bir statüye tabi tutulması gerekliliği olduğu, tescilin ise sözü edilen durumu açıklayıcı mahiyet taşıdığı, bu bakımdan kazı mahallinin resmen tescil edilerek koruma altına alınmamış olmasının, sanık hakkında 2863 sayılı Kanunun 74/1-2. cümlesindeki indirimin uygulanmasını gerektirmeyeceği gözetilmeksizin, “kazı yapılan sahanın sit alanı sınırları içerisinde kalmadığı” gerekçesiyle sanığa eksik ceza tayini, aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafinin, suçun işlendiği alanın sit alanı dışında kaldığına, eylemin izinsiz define arama suçunu oluşturduğuna, sanık hakkında lehe hükümlerin uygulanmadığına ilişkin temyiz itirazlarının reddiyle, hükmün isteme uygun olarak ONANMASINA, 26/02/2015 tarihinde oybirliğiyle karar verildi.
