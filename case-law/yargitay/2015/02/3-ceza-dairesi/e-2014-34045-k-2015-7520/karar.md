@@ -1,0 +1,7 @@
+3. Ceza Dairesi 2014/34045 E. , 2015/7520 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Ceza Mahkemesi
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü;
+Dava konusu hakaret, yaralama ve tehdit suçlarının iddianamede belirlenen yasal niteliğine, uygulanması öngörülen yasa maddeleri ile mahkemenin kabulü ve temyizin kapsamına göre; mahkemece kurulan hükme yönelik temyiz itirazlarının incelenmesi Yargıtay Yasasının 14. maddesi uyarınca Yüksek 4.Ceza Dairesine ait bulunduğundan, Dairemizin GÖREVSİZLİĞİNE ve dosyanın ilgili Daireye GÖNDERİLMESİNE, 26/02/2015 gününde oybirliğiyle karar verildi.
