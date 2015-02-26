@@ -1,0 +1,10 @@
+15. Ceza Dairesi 2014/2347 E. , 2015/21539 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Mala zarar verme
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+Mala zarar verme suçu başkasının mülkiyetinde bulunan taşınır veya taşınmaz malın kısmen veya tamamen yıkılması, tahrip edilmesi, yok edilmesi, bozulması kullanılamaz hâle getirilmesi veya kirletilmesiyle oluşur. Bu bakımdan, söz konusu suç, seçimlik hareketli bir suçtur. Yıkma, yalnızca taşınmazlar için söz konusudur. Taşınmazın önceki kullanış biçimine uygun olarak bir daha kullanılamaz duruma getirilmesini ifade eder. Yok, etme, suça konu şeyin maddî varlığını ortadan kaldırmaktır. Bozma, suça konu şeyin, amacına uygun olarak kullanılması olanağını ortadan kaldırmaktır. Kirletme, başkasının binasının duvarına yazı yazmak, resim yapmak, afiş ve ilân yapıştırmak şeklinde gerçekleştirilmektedir.
+Somut olayda; sanığın, kullandığı aracı ile müştekinin işlettiği ... mahallesindeki ...petrol istasyonuna gelip 30 TL'lik gaz satın alıp gittiği, saat:21.00 sıralarında yanında iki arkadaşı ile tekrar istasyona gelip istasyonda çalışan tanıklara gazın hemen bittiğini, gaz yerine hava mı basıyorsunuz diyerek çıkıştıktan sonra istasyondan ayrıldığı, suç tarihinde saat:00.10 sıralarında yanında açık kimlik ve adresleri belirlenemeyen azmettirdiği dört arkadaşı ile birlikte tekrar yüzleri atkı ve şapka ile kapatılmış olarak istasyona geldiği, sanığın arabada beklediği, diğer şahısların ellerinde bulunan sopa ve taşlar ile iki adet pompaya vurup kırdıktan sonra sanığın aracına binip kaçtıkları anlaşılmakla, eyleminin mala zarar verme suçunu oluşturduğuna dair mahkemenin kabulünde bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafiinin yerinde görülmeyen temyiz itirazlarının reddi ile hükmün ONANMASINA, 26.02.2015 tarihinde oy birliğiyle karar verildi.
