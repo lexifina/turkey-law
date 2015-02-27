@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2014/3409 E. , 2015/3381 K.
+
+"İçtihat Metni"..... adına Av. ..... 1) ... 2) ... aralarındaki dava hakkında İş Mahkemesi'nden verilen 25.10.2013 günlü ve 2013/89-2013/110 sayılı hükmün, davacı Kurum avukatı tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Eldeki davada evvelinden yapılan tebligatın usulüne uygun olmaması nedeniyle davalı ...'ne gıyabi hükmün Tebligat Kanununun 35. maddesi hükmüne göre tebliği yasal değildir.
+Bu nedenle, gıyabi hükmün anılan şirketin Ticaret sicilinde kayıtlı olduğu adresi, araştırılarak; bu adreste, bu mümkün olmazsa gazete ilanı yoluyla yöntemince tebliğ edilerek, yasal temyiz süresi geçtikten ve gerektiğinde 6100 sayılı Hukuk Muhakemeleri Kanununun Geçici 3.maddesi gereğince, 1086 sayılı Hukuk Usulü Muhakemeleri Kanununun 432. maddesindeki prosedür işletildikten sonra iade edilmek üzere GERİ ÇEVRİLMESİNE, temyiz itirazlarının bu noksanlık giderilip dosya geldikten sonra incelenmesine, 27.02.2015 gününde oybirliğiyle karar verildi.
