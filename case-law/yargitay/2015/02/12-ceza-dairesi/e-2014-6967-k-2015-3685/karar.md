@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2014/6967 E. , 2015/3685 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : 2863 sayılı Kanuna aykırılık
+Hüküm : Beraat
+
+2863 sayılı Kanuna aykırılık suçundan sanıkların beraatlerine ilişkin hüküm, katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Taşınmaz Kültür ve Tabiat Varlıkları Yüksek Kurulu'nun 26/10/1984 tarih ve 466 sayılı kararı ile 1. derece arkeolojik sit alanı olarak tescilli Asklepion bölgesinde sanıkların izinsiz çadır ve baraka kurarak satış yaptıkları iddiasıyla haklarında dava açıldığı, her ne kadar yargılama sonunda mahkemece, 2863 sayılı Kanunun 65. maddesinin, Anayasa Mahkemesi'nin Resmi Gazetenin 13/10/2012 tarih ve 28440 sayılı nüshasında yayınlanan 2011/18 Esas, 2012/53 Karar sayılı 11/04/2012 tarihli kararıyla iptal edildiği gerekçesi ile sanıkların beraatlerine karar verilmiş ise de, sanıkların üzerine atılı eylemin suç olmaktan çıkartılmadığı, 08/10/2013 tarihinde Resmi Gazetede yayımlanarak yürürlüğe giren 6498 sayılı Kanun ile değişik 2863 sayılı Kanunun 65. maddesinde eylemin yaptırım altına alındığı, sanık ...'un, idare mahkemesinin kararı doğrultusunda suça konu yeri tahliye ettiklerine yönelik savunmasının doğruluğunun araştırılması için, mahallinde keşif icra edilip, davaya konu çadır ve barakaların kaldırılıp kaldırılmadığı tespit edilerek sonucuna göre sanıkların hukuki durumlarının takdir ve tayin edilmesi gerektiği gözetilmeksizin, Anayasa Mahkemesi'nin anılan madde hükmünü iptal ettiği gerekçesi ile yazılı şekilde hüküm tesis edilmesi,
+Kanuna aykırı olup, katılan vekilinin temyiz itirazları bu nedenle yerinde görüldüğünden hükmün 5320 sayılı kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince isteme uygun olarak BOZULMASINA, 27/02/2015 tarihinde oybirliğiyle karar verildi.
