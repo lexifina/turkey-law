@@ -1,0 +1,10 @@
+8. Hukuk Dairesi 2015/2922 E. , 2015/5324 K.
+
+"İçtihat Metni"MAHKEMESİ :. İcra Hukuk Mahkemesi
+DAVA TÜRÜ : İstihkak
+
+KARAR
+
+Daire'nin 28.03.2014 tarih, 2013/13101 Esas ve 2014/5626 Karar ile 24.10.2014 tarih, 2014/14524 Esas ve 2014/19186 Karar sayılı geri çevirme kararlarında ".... Kabul ile sonuçlanan davada maktu temyiz karar harcının yatırılması ile yetinildiği anlaşıldığından, alacak miktarı ile hacizli malın değerinden hangisi az ise onun üzerinden hesaplanacak nispi temyiz karar harcının yedi günlük kesin sürede yatırılması konusunda davalı alacaklı adına muhtıra çıkartılması (HUMK’nun 434/2. maddesi, 10.05.1965 tarih, 1965/1 Esas, 1965/1 Karar sayılı Yargıtay İçtihadı Birleştirme Kurulu kararı, 25.01.1985 gün 5/1 sayılı Yargıtay İçtihadı Birleştirme Kurulu Kararı ve HUMK'nun 434/3. maddesi) aksi halde temyizden vazgeçilmiş sayılacağının ve mahkeme kararının temyiz edilmemiş sayılmasına karar verileceği konusunda uyarı yapılması" istenilmiştir.
+Mahkemece, davalı alacaklıya nispi temyiz karar harcını tamamlaması için muhtıra gönderilmiş, muhtıra 16.01.2015 tarihinde davalı alacaklıya tebliğ olmuştur. Dosyaya yansıyan bilgi ve belgelere göre, anılan şahıs tarafından temyiz karar harcı tamamlanmamıştır. Ne var ki, Mahkemece, 6100 sayılı HMK'nun Geçici 3. maddesi yollaması ile yürürlükte bulunan 1086 sayılı HUMK'nun 434/son fıkrası uyarınca davalı alacaklının Mahkeme kararını temyiz etmemiş sayılmasına karar verilerek, bu ek karar anılan ilgiliye tebliğ edilip, ek karara karşı temyiz süresi beklenilmeksizin dosya Daire'ye geri çevrilmiştir.
+Bu durumda, halen yürürlükte bulunan 1086 sayılı HUMK'nun 434/son fıkrası uyarınca, Mahkeme kararının temyiz edilmemiş sayılmasına dair ek karar verilerek, bu kararın alacaklıya 7201 sayılı Tebligat Kanunu'nun ilgili hükümleri uyarınca yöntemine uygun biçimde tebliğ edilmesi, temyiz süresinin beklenilmesi, ondan sonra temyiz incelemesi yapılmak üzere geri çevrilmesi için dosyanın Yerel Mahkemeye İADESİNE, 27.02.2015 tarihinde oybirliğiyle karar verildi.
