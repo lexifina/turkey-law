@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2014/8875 E. , 2015/3680 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : 2863 sayılı Kanuna aykırılık
+Hüküm : Beraat
+
+2863 sayılı Kanuna aykırılık suçundan sanıkların beraatlerine ilişkin hüküm, katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Olay tarihinde saat 17:00 sıralarında sanık ...'nın yanında iki erkek şahısla kaçak kazı yaptığının ihbar edilmesi üzerine, 2863 sayılı Kanun kapsamında kalmadığı tespit edilen ... Köyünde bulunan ... isimli şahsa ait evin bahçesinde, sanıkların kazı aletleri ile suçüstü yakalandıkları, bahçe içerisinde 2 metre uzunluğunda ve 1 metre derinliğinde kazılmış bir alanın bulunduğunun belirlendiği, sanıkların aşamalardaki savunmalarında, tanık ...'yı ziyarete gittiklerini, tanığın bahçede su sızıntısı olduğunu söylemesi üzerine ele geçirilen bir adet dedektörle su kaçağını tespit etmeye çalıştıklarını, kültür varlığı bulmak amacıyla kazı yapmadıklarını beyan ettikleri, tanık ...'in ise, ziyarete gelen sanık ...'nın yeğeni olduğunu, diğer sanıkları tanımadığını, sanık ...'nın evin önündeki çeşmeyi yapalım mı diye sorması üzerine, misafirliğe geldiniz, uğraşmayın dediğini, buna rağmen sanıkların çeşmeyi yapmaya çalıştıklarını, bu sırada jandarmanın geldiğini beyan ettiği, tüm dosya kapsamı bir bütün olarak değerlendirildiğinde, sanıkların kültür varlıkları bulmak amacıyla kazı yaptıklarının sabit olduğu, bu itibarla sanıkların mahkumiyetlerine karar verilmesi gerektiği gözetilmeksizin, savunmalarına itibar edilmek suretiyle yazılı şekilde hüküm tesis edilmesi,
+Kanuna aykırı olup, katılan vekilinin temyiz itirazları bu nedenle yerinde görüldüğünden hükmün 5320 sayılı kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince isteme aykırı olarak BOZULMASINA, 27/02/2015 tarihinde oybirliğiyle karar verildi.
