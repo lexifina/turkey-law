@@ -1,0 +1,10 @@
+10. Hukuk Dairesi 2014/25658 E. , 2015/3319 K.
+
+"İçtihat Metni"Mahkemesi : İş Mahkemesi
+
+Dava, sigorta başlangıcının tespiti istemine ilişkindir.
+Mahkemece, ilamda belirtildiği şekilde, davanın kabulüne karar verilmiştir.
+Hükmün, davalı Kurum vekili tarafından temyiz edilmesi üzerine, temyiz isteklerinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi tarafından düzenlenen raporla dosyadaki kâğıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+Eldeki dosyada, davacı 15.12.1989 tarihinin sigorta başlangıcı olarak tespiti istemine ilişkin açtığı davada, Mahkemece, davanın kabulüne dair karar verilmiştir. 6100 sayılı HMK nun “yargılama giderlerinin kapsamı” başlığını taşıyan 323. maddesinde yargılama giderlerinin hangi kalemleri kapsadığı tek tek sayılmış, “yargılama giderlerinden sorumluluk” başlığını taşıyan 326. maddede “kanunda yazılı hâller dışında, yargılama giderlerinin, aleyhine hüküm verilen taraftan alınmasına karar verileceği,” “yargılama giderlerine hükmedilmesi” başlığını taşıyan 332. maddesinde ise “yargılama giderlerine, mahkemece resen hükmedileceği, yargılama gideri, tutarı, hangi tarafa ve hangi oranda yükletildiği ve dökümün hüküm altında gösterileceği,” hüküm altına alınmıştır. Mahkeme kabulünde bir isabetsizlik bulunmamakta ise de, yukarıdaki açıklamalar gereğince kararın yargılama giderlerine ilişkin kısmı açık, şüphe ve tereddüt uyandırmayacak şekilde gösterilmemesi usul ve yasaya aykırı olup bozma nedenidir.
+Ne var ki, bu yanlışlığın giderilmesi, yeniden yargılamayı gerektirmediğinden, hüküm bozulmamalı, 01.10.2011 tarihinde yürürlüğe giren 6100 sayılı Hukuk Usulü Muhakemeleri Kanunu’nun geçici 3. maddesi yollaması ile 1086 sayılı Hukuk Usulü Muhakemeleri Kanununun 438. maddesi gereğince düzeltilerek onanmalıdır.
+SONUÇ: Hükmün 4. bendinin başına ‘davacı’ kelimesinin yazılmasına, bendin sonundaki ‘tahsiline’ kelimesinin çıkartılarak yerine ‘tahsil edilerek, davacıya verilmesine’ ibaresinin yazılmasına ve hükmün bu şekliyle DÜZELTİLEREK ONANMASINA, 27.02.2015 tarihinde oybirliğiyle karar verildi.
