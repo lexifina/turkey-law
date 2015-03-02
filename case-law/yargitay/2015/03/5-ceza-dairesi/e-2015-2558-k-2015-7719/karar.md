@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2015/2558 E. , 2015/7719 K.
+
+"İçtihat Metni"Kişiyi hürriyetinden yoksun kılma, hukuki alacağın tahsili amacıyla tehdit etmek suçlarından sanıklar ... ve suç ortaklarının yapılan yargılanmaları sırasında Diyarbakır 6. Ağır Ceza Mahkemesiyle Lice Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C. Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Lice Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Diyarbakır 6. Ağır Ceza Mahkemesinin 28/08/2014 gün ve 2014/288 E. 2014/146 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 02/03/2015 tarihinde oybirliğiyle karar verildi.
