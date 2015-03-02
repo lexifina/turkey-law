@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2014/10166 E. , 2015/3763 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle yaralama
+Hüküm : TCK'nın 89/4, 62, 51/1-3, 53/6, 53/1. maddeleri gereğince mahkumiyet
+
+Taksirle yaralama suçundan sanığın mahkumiyetine ilişkin hüküm, mahalli Cumhuriyet savcısı tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, mahalli Cumhuriyet savcısının sair temyiz itirazlarının reddine, ancak;
+1- Taksirle işlenen suçlarda TCK'nın 53/1. maddesinde öngörülen hak yoksunluklarına hükmedilmeyeceği gözetilmeden, önce anılan maddedeki hak yoksunluklarına hükmolunup, daha sonra, sanık hakkındaki kısa süreli hapis cezasının ertelendiğinden bahisle hak yoksunluklarının uygulanmadığı açıklanmak suretiyle hükmün karıştırılması,
+2- TCK'nın 51/7. maddesinde, denetim süresi içinde kasıtlı bir suç işleyen hükümlünün, ertelenen cezasının kısmen veya tamamen infaz kurumunda çektirilmesine karar verileceğinin düzenlendiği ve bu konuda karar verme yetkisinin ikinci suçtan dolayı hüküm veren mahkemede olduğu gözetilmeden, hükmolunan hapis cezası ertelenen sanık hakkında, denetim süresi içerisinde kasıtlı bir suç işlemesi halinde, ertelenen cezasının “tamamen infaz kurumunda çektirilmesine” şeklinde, infazı kısıtlar biçimde hüküm kurulması,
+Kanuna aykırı olup, mahalli Cumhuriyet savcısının temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu nedenlerle 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince BOZULMASINA; ancak, yeniden yargılama gerektirmeyen bu hususlarda aynı Kanun'un 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden; hükmün 3 ve 10 numaralı paragraflarının hüküm fıkrasından çıkarılması, hükmün 8 numaralı paragrafının, “TCK'nın 51. maddesinin 7. fıkrası gereğince, sanığın denetim süresi içerisinde kasten suç işlemesi durumunda ertelenen hapis cezasının kısmen ya da tamamen infaz edileceği hususunun sanığa bildirilmesine,” şeklinde değiştirilmesi suretiyle, sair yönleri usul ve kanuna uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 02.03.2015 tarihinde oybirliğiyle karar verildi.
