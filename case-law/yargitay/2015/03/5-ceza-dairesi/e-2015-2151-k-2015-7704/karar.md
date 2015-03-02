@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2015/2151 E. , 2015/7704 K.
+
+"İçtihat Metni"Resmi belgede sahtecilik suçundan sanık ...'ın yapılan yargılanması sırasında; Ankara 18. Asliye Ceza Mahkemesiyle İstanbul Anadolu 20. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Ankara 18. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen İstanbul Anadolu 20. Asliye Ceza Mahkemesinin 08/04/2014 gün ve 2013/576 E. 2014/181 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 02/03/2015 tarihinde oybirliğiyle karar verildi.
