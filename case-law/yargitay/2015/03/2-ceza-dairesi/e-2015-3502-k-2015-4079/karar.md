@@ -1,0 +1,8 @@
+2. Ceza Dairesi 2015/3502 E. , 2015/4079 K.
+
+"İçtihat Metni"MAHKEMESİ : Asliye Ceza Mahkemesi
+SUÇ : Karşılıksız yararlanma
+
+Dosya incelenerek gereği düşünüldü:
+02.07.2012 tarihinde kabul edilip 28344 sayılı Resmi Gazete'de yayımlanan ve 05.07.2012 tarihinde yürürlüğe giren 6352 sayılı Kanun'un geçici 2. maddesinin 1. ve 2. fıkrası hükümleri birlikte ele alınıp değerlendirildiğinde "yapılan değişiklikle amaçlananın bu kapsam dâhilindeki suçlar bakımından kurum zararının ödenmesi halinde, olayın sanık ya da sanıkları hakkında ceza verilmesine yer olmadığı karar verilerek işin esasına girilmesinin önlenmesi" olduğu değerlendirilip, bilirkişi raporunda katılan kurumun vergisiz ve cezasız zararının 858,85 TL olarak tespit edildiği dikkate alınarak, sanığa "bilirkişinin hesapladığı 858,85 TL tutarındaki kurum zararını gidermesi durumunda 6352 sayılı Kanunu'nun geçici 2. maddesi gereğince hakkında ceza verilmesine yer olmadığına karar verileceğine" ilişkin bildirimde bulunulduktan sonra yasal sürenin geçmesi nedeni ile sanığa makul bir süre tanınması, ayrıca sanığın kuruma olan borcunu taksitlendirdiğini beyan ederek dosyaya ödemeye ilişkin dekontlar ibraz ettiği ve ödenen miktarın kurumun bilirkişi raporunda belirtilen zararının üzerinde olduğu görülmekle, ibraz edilen dekontların dosyaya konu kaçak kullanım tutanağına ilişkin olup olmadığı araştırıldıktan sonra sonucuna göre sanığın hukuki durumunun takdir ve tayininin gerekli olduğunun gözetilmemesi,
+Bozmayı gerektirmiş sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan, diğer yönleri incelenmeyen hükmün bu sebepten dolayı istem gibi BOZULMASINA, 02/03/2015 gününde oybirliğiyle karar verildi.
