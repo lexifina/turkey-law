@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2015/2740 E. , 2015/7731 K.
+
+"İçtihat Metni"Haksız tutuklama nedeniyle tazminat talebi üzerine yapılan yargılama sırasında; Konya 3. Ağır Ceza Mahkemesiyle Zile Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine göre Konya 3. Ağır Ceza Mahkemesi tarafından Zile Ağır Ceza Mahkemesine yönelik yetkisizlik kararı verildiği, Zile Ağır Ceza Mahkemesince ise Antalya Ağır Ceza Mahkemesine yetkisizlik kararı verildiği ancak bu mahkemeye dosyanın gönderilmeden dairemize gönderildiği, bu aşamada ortada çözümü gereken bir uyuşmazlık olmadığı anlaşıldığından, incelenmeyen dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 02/03/2015 tarihinde oybirliğiyle karar verildi.
