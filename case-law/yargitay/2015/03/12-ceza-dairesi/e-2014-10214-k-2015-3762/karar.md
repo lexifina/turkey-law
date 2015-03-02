@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2014/10214 E. , 2015/3762 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle yaralama
+Hüküm : TCK'nın 89/4, 62, 50/1-a, 52/2-4, 53/6. maddeleri gereğince mahkumiyet
+
+Taksirle yaralama suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Oluşa ve dosya kapsamına göre, yönetimindeki kamyonetle tek yönlü caddeyi takiben geldiği kavşakta, refüj başında bulunan “Sola dönülmez” trafik levhasını dikkate almadan, sola dönüşle karşı yön taşıt trafiği için ayrılmış yol bölümüne geçerek, sağındaki caddeden yeşil ışıkta kavşak alanına giren mağdur kamyonet sürücüsünün seyir yönünü kapatıp, tam kusurlu olarak kazaya ve iki kişinin yaralanmasına neden olan sanığın eyleminde bilinçli taksirin koşullarının oluştuğu ve sanığa tayin olunan cezada TCK'nın 22/3. maddesi gereğince artırım yapılması gerektiği gözetilmeden, yazılı şekilde hüküm kurularak, sanık hakkında eksik ceza tayini, aleyhe temyiz bulunmadığından bozma sebebi sayılmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın mağdurların zararını giderdiğine ilişkin sair temyiz itirazlarının reddine, ancak;
+Sanığa hükmedilen adli para cezası taksitlendirildikten sonra, TCK'nın 52/4. maddesi gereğince, ödenmeyen adli para cezasının hapse çevrileceğinin kararda belirtilmemesi,
+Kanuna aykırı olup, sanığın temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu nedenle 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince BOZULMASINA; ancak, yeniden yargılama gerektirmeyen bu hususta aynı Kanun'un 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden; hükmün 4. paragrafındaki, “taksitlerden birinin zamanında ödenmemesi halinde geri kalan kısmının tamamının sanıktan tahsiline,” ibaresinin, “Taksitlerden birinin zamanında ödenmemesi halinde geri kalan kısmın tamamının tahsil edileceğinin ve ödenmeyen adli para cezasının hapse çevrileceğinin sanığa bildirilmesine,” şeklinde değiştirilmesi suretiyle, eleştirilen husus dışında, sair yönleri usul ve kanuna uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 02.03.2015 tarihinde oybirliğiyle karar verildi.
