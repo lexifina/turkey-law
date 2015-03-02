@@ -1,0 +1,5 @@
+17. Hukuk Dairesi 2015/3217 E. , 2015/3729 K.
+
+"İçtihat Metni"Davacı .... ile davalılar ..., ... ve .... arasındaki dava hakkında .... Asliye Ticaret Mahkemesinden verilen 17.12.2013 gün ve 2013/409 Esas ve 2013/527 Karar sayılı hükmün Dairenin 11.09.2014 gün ve 2014/11344 Esas ve 2014/11507 Karar sayılı ilamı ile onanmasına karar verilmişti. Süresi içinde davalı ... ve ... vekili tarafından kararın düzeltilmesi istenilmekle, dosya incelendi, gereği düşünüldü:
+- K A R A R -
+Dosya içeriğine, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre 6100 Sayılı HMK.nin geçici 3.maddesinin 2.fıkrası delaletiyle 1086 Sayılı HUMK.nin 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteğinin REDDİNE, aynı Yasanın 442. maddesi uyarınca 251,00 TL para cezasının davalılar ... ve ...'nden alınarak Hazineye gelir kaydettirilmesine ve aşağıda dökümü yazılı 5,20 TL kalan red harcının karar düzeltme isteyen davalılar ... ve ...'den alınmasına 2.3.2015 tarihinde oybirliğiyle karar verildi.
