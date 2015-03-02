@@ -1,0 +1,15 @@
+12. Ceza Dairesi 2014/10436 E. , 2015/3791 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suçlar : 1.Taksirle öldürme, 2. Trafik güvenliğini tehlikeye sokma
+Hüküm : 1. Taksirle öldürme suçundan; TCK'nın 85/1, 22/3, 62/1, 53/6, 63. maddeleri gereğince mahkumiyet
+2. Trafik güvenliğini tehlikeye sokma suçundan; TCK'nın 179/3 -2 , 62/1. 50/1-a, 52/2 ve CMK'nın 231. maddeleri gereğince hükmün açıklanmasının geri bırakılmasına
+
+Taksirle öldürme suçundan sanığın mahkumiyetine ilişkin hüküm ile trafik güvenliğini tehlikeye sokma suçundan hükmün açıklanmasının geri bırakılması kararı, sanık müdafii, katılanlar vekili ve mahalli Cumhuriyet savcısı tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+A) Trafik güvenliğini tehlikeye sokma suçuna ilişkin hükmün açıklanmasının geri bırakılması kararına yönelik temyiz itirazlarının incelenmesinde;
+Hükmün açıklanmasının geri bırakılması kararının 5271 sayılı CMK'nın 231/12. maddesi uyarınca itiraz kanun yoluna tabi bulunduğu, aynı Kanunun 264. maddesi uyarınca kabul edilebilir bir başvuruda mercide yanılmanın başvuranın hakkını ortadan kaldırmayacağı nazara alınarak, katılanlar vekilinin temyiz isteminin, itiraz mahiyetinde değerlendirilmesi suretiyle CMK'nın 264/2. maddesi uyarınca gereği merciince yapılmak üzere dosyanın incelenmeksizin mahkemesine iadesinin temini için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+B) Taksirle öldürme suçuna ilişkin mahkumiyet hükmüne yönelik temyiz itirazlarının incelenmesine gelince;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, incelenen dosya kapsamına göre; katılanlar vekilinin bir nedene dayanmayan, sanık müdafinin sanığın kusurunun bulunmadığına, bilinçli taksirin koşullarının oluşmadığına ve eksik incelemeye ilişkin, mahalli Cumhuriyet savcısının ise sair temyiz itirazlarının reddine, ancak;
+1. Taksirli suçlar açısından temel cezanın belirlenmesinde TCK'nın 61/1 ve 22/4. madde ve fıkralarında yer alan ölçütlerden olan failin kusuru, meydana gelen zararın ağırlığı, suçun işleniş biçimi ile suçun işlendiği yer ve zaman nazara alınmak suretiyle TCK'nın 3/1. maddesi uyarınca işlenen fiilin ağırlığıyla orantılı olacak şekilde maddede öngörülen cezanın alt ve üst sınırları arasında hakkaniyete uygun bir cezaya hükmolunması gerekirken, meydana gelen olayda, asli kusurlu olduğu tespit edilen sanık hakkındaki temel cezanın asgari hadden uzaklaşılarak belirlenmesi gerektiğinin gözetilmemesi,
+2. Yargıtay Ceza Genel Kurulu'nun 07/07/2009 tarih 2009/9-62-191 sayılı kararında da vurgulandığı üzere, taksirli suçlar açısından temel cezanın belirlenmesinde TCK'nın 61/1. maddesinin (f-g) bendlerinde yer alan "failin kastı, güttüğü amaç ve saiki” gerekçelerine dayanılamayacağının gözetilmemesi,
+Kanuna aykırı olup, katılanlar vekilin ve mahalli Cumhuriyet savcısının temyiz itirazları bu nedenle yerinde görüldüğünden, 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca, hükmün isteme uygun olarak BOZULMASINA, 02/03/2015 tarihinde oybirliğiyle karar verildi.
