@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2015/2165 E. , 2015/7715 K.
+
+"İçtihat Metni"Resmi belgede sahtecilik suçundan sanık ... ve suç ortaklarının yapılan yargılanması sırasında; Bakırköy 9. Ağır Ceza Mahkemesiyle Bakırköy 6. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine, CMK'nın 225/1. maddesi hükmüne ve Bakırköy 9. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ve Bakırköy 6. Asliye Ceza Mahkemesinin 27/03/2014 gün ve 2013/101 E. 2014/190 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 02/03/2015 tarihinde oybirliğiyle karar verildi.
