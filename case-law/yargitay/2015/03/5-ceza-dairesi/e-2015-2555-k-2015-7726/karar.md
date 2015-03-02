@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2015/2555 E. , 2015/7726 K.
+
+"İçtihat Metni"Kasten yaralama ve hakaret suçlarından sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; Silifke 1. Ağır Ceza Mahkemesiyle Mut Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Mut Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Silifke 1. Ağır Ceza Mahkemesinin 27/05/2014 gün ve 2014/108 E. 2014/157 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 02/03/2015 tarihinde oybirliğiyle karar verildi.
