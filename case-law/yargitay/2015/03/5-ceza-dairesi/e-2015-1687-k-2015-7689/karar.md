@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2015/1687 E. , 2015/7689 K.
+
+"İçtihat Metni"Dolandırıcılık suçundan sanıkların yapılan yargılanmaları sırasında; Küçükçekmece 12. Asliye Ceza Mahkemesiyle Bakırköy 8. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+Aynı Ağır Ceza Mahkemesi yargı çevresinde bulunan Küçükçekmece 12. Asliye Ceza Mahkemesiyle Bakırköy 8. Asliye Ceza Mahkemesi arasında meydana gelen yetki uyuşmazlığının çözüm yerinin CMK'nın 17. maddesi uyarınca ortak yüksek görevli Ağır Ceza Mahkemesi olduğundan Dairemizin GÖREVSİZLİĞİNE, gereği yapılmak üzere dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 02/03/2015 tarihinde oybirliğiyle karar verildi.
