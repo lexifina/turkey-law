@@ -1,0 +1,8 @@
+16. Hukuk Dairesi 2015/942 E. , 2015/1513 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Dairemizin 13.03.2014 tarihli geri çevirme kararının gereği tam olarak yerine getirilmemiştir. Geri çevirme kararından sonra Kadastro Müdürlüğünden gönderilen cevabi yazıda; 106 numaralı toprak tevzi parseline ait tablendikatif ve kroki örneğinin gönderildiği ancak diğer belgelerin ilgili kurumlardan istenebileceği belirtilmiştir. Bu nedenle;
+1- 4753 sayılı Yasa'ya göre oluşturulan 106 numaralı toprak tevzi parselinin dayanağı olan belirtmelik tutanağı ile belirtmelik tutanağında taşınmaza uygulanan tapu ve vergi kayıtları var ise bu kayıtların tesisinden itibaren tüm tedavüllerinin ilgili mercilerden, ayrıca bu kayıtların kadastro çalışmaları sırasında revizyon görüp görmediklerinin kadastro müdürlüğü ile tapu müdürlüğünden ayrı ayrı sorularak, alınacak cevabi yazının, varsa revizyon gördükleri parsellere ait kadastro tutanaklarının onaylı örneklerinin ve kesinleşmişseler tapu kayıtlarının onaylı örneklerinin,
+2- Çekişmeli 527 ada 14 parsel sayılı taşınmaza komşu 527 ada 12, 13, 15, 22, 19 ve 528 ada 2 parsel sayılı taşınmazların kadastro tespitine esas kayıtların tesislerinden itibaren tüm tedavüllerinin onaylı örneklerinin getirtilip dosyasına konulması, geri çevirme kararı gereğinin yerine getirildiğinin yetkili hakim tarafından denetlenmesi, yargılamanın uzamasına neden olabilecek bu gibi davranışların sorumluluğu gerektirdiğinin unutulmaması, bundan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 02.03.2015 gününde oybirliğiyle karar verildi.
