@@ -1,0 +1,7 @@
+2. Ceza Dairesi 2015/3062 E. , 2015/3991 K.
+
+"İçtihat Metni"MAHKEMESİ : Asliye Ceza Mahkemesi
+SUÇ : Karşılıksız yararlanma
+Dosya incelenerek gereği düşünüldü;
+Sanığın evinde yapılan kontrolde sözleşmesiz ve abonesiz sayaç takıp kaçak elektrik kullandığının iddia edildiği olayda, sanığın savunmasında, suçlamayı kabul etmediğini, binanın oturma ruhsatının olmadığını bu nedenle abonelik verilmediğini elektrik parasını her ay yöneticiye verdiklerini ifade etmesi karşısında, sayacın bulunduğu binanın hangi tarihte yapıldığı ile suç tarihi ve öncesinde neden abonelik yaptırılamadığı araştırılıp, sayacın hangi tarihte takılarak elektrik tüketilmeye başlandığı sanıktan sorularak, mahallinde bilirkişi bulundurulmak suretiyle keşif yapılıp, elektrik kullanılmaya başlandığı tarih ile suç tutanağının düzenlendiği 04.05.2012 tarihleri arasında kurulu güce göre kullanılması gereken elektrik miktarı ile sayaçtaki tüketim miktarı karşılaştırılarak, kaçak kullanım bulunup bulunmadığı ve karşılıksız yararlanma kastı ile davranılıp davranılmadığı araştırılıp sonucuna göre sanığın hukuki durumunun takdir ve tayini gerekirken, bu araştırmalar yapılmadan eksik kovuşturma ile yazılı şekilde karar verilmesi,
+Bozmayı gerektirmiş, katılan kurum vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı istem gibi BOZULMASINA, 02.03.2015 gününde oybirliğiyle karar verildi.
