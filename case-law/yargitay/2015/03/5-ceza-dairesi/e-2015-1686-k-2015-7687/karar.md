@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2015/1686 E. , 2015/7687 K.
+
+"İçtihat Metni"5607 sayılı Kanuna muhalefet suçuna ilişkin yürütülen soruşturma sırasında suçta kullanılan araç hakkında el koyma kararı verilmesi istemi üzerine yapılan yargılama sırasında; Sincan 2. Ağır Ceza Mahkemesiyle Kazan (Kapatılan) Sulh Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay Cumhuriyet Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, talebin niteliğine ve Sincan 2. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Kazan (Kapatılan) Sulh Ceza Mahkemesinin 05/06/2014 gün ve 2014/215 Değişik İş sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 02/03/2015 tarihinde oybirliğiyle karar verildi.
