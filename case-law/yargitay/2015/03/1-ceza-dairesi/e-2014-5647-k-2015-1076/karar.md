@@ -1,0 +1,10 @@
+1. Ceza Dairesi 2014/5647 E. , 2015/1076 K.
+
+"İçtihat Metni"MAHKEMESİ : Ağır Ceza Mahkemesi
+SUÇ : Eşini kasten öldürme
+
+TÜRK MİLLETİ ADINA
+Toplanan deliller karar yerinde incelenip, sanık ..'nun, eşi maktül ..'yi kasten öldürmek suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suç vasfı tayin edilmiş, haksız tahrike ve takdire ilişen cezayı azaltıcı sebeplerin derecesi ve niteliği takdir kılınmış, savunması inandırıcı gerekçelerle değerlendirilerek reddedilmiş, incelenen dosyaya göre verilen hükümde bozma nedeni dışında isabetsizlik görülmemiş olduğundan, sanık müdafiinin haksız tahrik indiriminde yetersiz olduğuna yönelen ve yerinde görülmeyen temyiz itirazlarının reddine,
+Ancak;
+Dosya içeriğine göre, sanığın komşuları .. ve .. ile oğlu olan ..'in sanığın psikolojik rahatsızlığının olduğunu belirtmesi, sanık müdafiinin ise aşamalarda sanığın Adli Tıp Kurumuna sevkini istemesi karşısında, varsa tedaviye ilişkin belgelerin sanıktan sorulup ilgili yerlerden getirtilmesinden sonra sanığın dava dosyası ile birlikte ... Adli Tıp Kurumu’na sevk edilerek, Gözlem İhtisas Dairesi'nde müşahade altına aldırılması, suçu işlediği tarihte ve halen akli durum ve cezai ehliyeti konusunda 5237 sayılı TCK.nun 32. maddesi kapsamında 4. İhtisas Kurulu'ndan rapor aldırılması, Gözlem İhtisas Dairesi’nin raporu ile 4. İhtisas Kurulu’nun raporları arasında çelişki çıkması halinde, sanığın Adli Tıp Genel Kurulu'na gönderilerek, muayenesi yapıldıktan sonra Adli Tıp Genel Kurulu'ndan rapor aldırılması, sonucuna göre sanığın kusurluluk durumunun değerlendirilmesinde zorunluluk bulunduğu gözetilmeden, müşahade altında tutulmaksızın ayakta yapılan muayene sonucu düzenlenen Samsun Ruh ve Sinir Hastalıkları Hastanesinin raporuna itibar edilerek hüküm kurulması,
+Bozmayı gerektirmiş olup, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmekle, sanık hakkında kurulan ve re'sen de temyize tabi olan hükmün tebliğnamedeki düşünce gibi BOZULMASINA, 02/03/2015 gününde oybirliği ile karar verildi.
