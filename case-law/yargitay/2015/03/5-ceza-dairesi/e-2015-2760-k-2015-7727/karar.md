@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2015/2760 E. , 2015/7727 K.
+
+"İçtihat Metni"Dolandırıcılık ve 5809 sayılı Kanuna muhalefet suçlarından sanık ...'nin yapılan yargılanması sırasında; Ankara 1. Ağır Ceza Mahkemesiyle Ankara 23. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Ankara 23. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Ankara 1. Ağır Ceza Mahkemesinin 01/10/2014 gün ve 2014/339 E. 2014/317 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 02/03/2015 tarihinde oybirliğiyle karar verildi.
