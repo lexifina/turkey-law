@@ -1,0 +1,13 @@
+12. Ceza Dairesi 2014/10050 E. , 2015/3748 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm : TCK'nın 85/1, 62/1, 50/(4)-1.a, 52/(2)-4, 63 maddeleri uyarınca mahkumiyet
+
+Taksirle öldürme suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii, katılanlar vekili ve üst cumhuriyet savcısı tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Gerekçeli karar başlığına katılan ... (...)'in mahallinde ilavesi mümkün görüldüğünden tebliğnamedeki bozma öneren (3) nolu görüşe iştirak edilmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, katılanlar vekilinin bir nedene dayanmayan, sanık müdafinin, eksik incelemeye, kusura, ceza miktarına, kusur oranında indirim yapılmadığına, erteleme kararı verilmediğine ilişkin, üst cumhuriyet savcısının, sair temyiz itirazlarının reddine, ancak;
+1-Sanık hakkında hükmolunan hapis cezasının adli para cezasına çevrilmesi sırasında adli para cezasının belirlenmesine esas tam gün sayısının, keza, süreli hapis cezasının adli para cezasına çevrilmesine yasal dayanak oluşturan TCK'nın 50/4. maddesi ile adli para cezasının gün karşılığının belirlenmesine yasal dayanak oluşturan TCK'nın 52/2. maddesinin gösterilmemesi suretiyle CMK'nın 232/6. maddesine ve TCK'nın 50/4, 52/2-3 maddelerine aykırı davranılması,
+2-Tayin edilen hapis cezasının, bir gün karşılığı takdir edilen 30-TL'den adli para cezasına çevrilmesi sırasında, hesap hatası yapılarak 27.300-TL adli para cezası yerine 27.000-TL adli para cezası belirlenmek suretiyle eksik ceza tayini,
+Kanuna aykırı olup, hükmün bu nedenlerle 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA; ancak, yeniden yargılamayı gerektirmeyen bu hususta, aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden; hükmün
+3. bendinin hükümden çıkartılarak yerine “Sanığa verilen hapis cezasının, kişiliği, atılı suçun niteliği, suçun işlenmesindeki özellikler dikkate alınarak TCK'nın 50/4-1.a maddesi uyarınca adli para cezasına çevrilmesine, TCK'nın 52/3. maddesi uyarınca adli para cezasının belirlenmesine esas tam gün sayısının 910 tam gün olarak belirlenmesine; TCK'nın 52/2 maddesi uyarınca bir gün karşılığı adli para cezasının takdiren 30-TL olarak hesabıyla 27.300-TL adli para cezası ile cezalandırılmasına” ibaresinin yazılması suretiyle, sair yönleri usul ve kanuna uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 02.03.2015 tarihinde oybirliğiyle karar verildi.
