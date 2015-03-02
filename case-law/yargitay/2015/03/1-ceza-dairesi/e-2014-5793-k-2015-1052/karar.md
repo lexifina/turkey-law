@@ -1,0 +1,8 @@
+1. Ceza Dairesi 2014/5793 E. , 2015/1052 K.
+
+"İçtihat Metni"MAHKEMESİ : Ağır Ceza Mahkemesi
+SUÇ : Kasten öldürmeye teşebbüs, kasten yaralama, olası kastla yaralama
+
+TÜRK MİLLETİ ADINA
+1- Sanık..., mağdur N..'i olası kastla silahla yaralama suçunda, Dairemizin ve Yargıtay Ceza Genel Kurulu'nun yerleşmiş uygulamalarına göre, TCK'nun 86/2 ve 86/3-e maddelerinin uygulanması ile belirlenecek ceza üzerinden, suçun olası kastla işlenmesi nedeniyle TCK’nun 21/2 maddesi uyarınca indirim yapılması gerektiği gözetilmeksizin, yazılı şekilde TCK'nun 86/2 maddesinden sonra 21/2. maddesi ile uygulama yapılması sonuç ceza değişmediğinden bozma nedeni yapılmamıştır.
+2- Toplanan deliller karar yerinde incelenip, sanık ...., mağdur ....kasten öldürmeye teşebbüs, mağdur....olası kastla silahla yaralama, sanık ... mağdur ....kasten yaralama suçlarının sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suçlarının niteliği tayin, sanık.... kasten öldürmeye teşebbüs, sanık .... kasten yaralama suçlarında cezayı azaltıcı tahrik ve takdiri indirim sebebinin nitelik ve derecesi, sanık ...., olası kastla silahla yaralama suçunda eczayı azaltıcı takdiri indirim sebebinin niteliği takdir kılınmış, savunmaları inandırıcı gerekçelerle değerlendirilip kısmen reddedilmiş, incelenen dosyaya göre bozma üzerine verilen hükümlerde isabetsizlik görülmediğinden, sanıklar... ve .... müdafiinin haksız tahrik nedeniyle yapılan indirimin az olduğuna, sanıklar hakkında verilen hapis cezalarının para yada tedbire çevrilmesi, ertelenmesi gerektiğine vesaireye yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle, sanıklar hakkında kurulan hükümlerin tebliğnamedeki düşünce gibi ONANMASINA, 02/03/2015 gününde oybirliğiyle karar verildi.
