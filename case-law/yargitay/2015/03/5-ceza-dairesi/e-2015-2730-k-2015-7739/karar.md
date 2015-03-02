@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2015/2730 E. , 2015/7739 K.
+
+"İçtihat Metni"Şantaj suçundan sanık ...'ın yapılan yargılanması sırasında; Iğdır Ağır Ceza Mahkemesiyle Iğdır 2. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Iğdır Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Iğdır 2. Asliye Ceza Mahkemesinin 25/04/2014 gün ve 2014/130 E. 2014/184 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 02/03/2015 tarihinde oy birliğiyle karar verildi.
