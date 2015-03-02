@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2014/7411 E. , 2015/1533 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında .... Köyü çalışma alanında bulunan temyize konu 256 ve 439 parsel sayılı 2.000 ve 19.300 metrekare yüzölçümündeki taşınmazlar; komşu taşınmazlara uygulanan vergi kayıtlarının miktar fazlası olduğundan ve kayıt miktar fazlasının zilyetlikle iktisabının mümkün bulunmadığından söz edilerek davalı Hazine adına tespit edilmiştir. İtirazı Kadastro Komisyonunda reddedilen davacı ..., vergi kaydı ve kazandırıcı zamanaşımı zilyetliğine dayanarak dava açmıştır. Mahkemece, Yargıtay'ın usule ilişkin bozma ilamına uyularak yapılan yargılama sonunda davanın kabulüne, çekişmeli 256 ve 439 parsel sayılı taşınmazların miras payları oranında .....mirasçıları adlarına tesciline karar verilmiş; hüküm, davalı Hazine temsilcisi tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, 02.03.2015 gününde oybirliğiyle karar verildi.
