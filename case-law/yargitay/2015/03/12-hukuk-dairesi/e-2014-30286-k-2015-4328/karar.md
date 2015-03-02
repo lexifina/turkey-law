@@ -1,0 +1,8 @@
+12. Hukuk Dairesi 2014/30286 E. , 2015/4328 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki alacaklı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Alacaklı tarafından borçlu aleyhine, kredi kartı borcuna ait kat ihtarnamesine dayalı ilamsız icra takibine başlandığı, süresinde itiraz edilmediğini belirten alacaklının haciz talebinde bulunduğu, icra müdürlüğünce ödeme emrinin usulsüz tebliğ edildiği, takibin kesinleşmediği belirtilerek haciz talebinin reddedildiği anlaşılmaktadır.
+İcra müdürünün ''ödeme emrinin borçluya usulüne uygun olarak tebliğ edilmemiş olduğunu” kendiliğinden gözeterek, alacaklının haciz talebini reddetme yetkisi bulunmamaktadır. Tebligat Kanunu'nun 21. maddesine göre borçluya yapılan tebligatın yasaya uygun olup olmadığının takdir ve tesbiti icra müdürüne değil; bu hususta şikayet vaki olduğu takdirde, tebligatın usulüne uygun olup olmadığı hakkında ve tebliğ tarihinin düzeltilmesi gerekip gerekmediği yönünde karar verme yetkisi icra mahkemesine aittir. Borçlunun usulsüz tebligat şikayeti bulunmadığına göre şikayetin kabulü gerekirken reddi yönünde hüküm tesisi isabetsizdir.
+SONUÇ : Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 02.03.2015 gününde oybirliğiyle karar verildi.
