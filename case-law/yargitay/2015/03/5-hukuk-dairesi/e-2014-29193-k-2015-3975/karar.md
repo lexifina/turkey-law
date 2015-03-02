@@ -1,0 +1,8 @@
+5. Hukuk Dairesi 2014/29193 E. , 2015/3975 K.
+
+"İçtihat Metni"MAHKEMESİ : Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki maliklerinin muvafakati ile bedelsiz yol olarak terk işleminin usulsüz olduğundan bahisle tapu kaydının iptali ile davacılar adına tescili davasının reddine dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca ONANMASI hakkında Daireden çıkan kararı kapsayan 18.09.2014 gün ve 2014/6602 Esas - 2014/21523 Karar sayılı ilama karşı davacılar vekilince verilen dilekçe ile karar düzeltilmesi istenilmiş olmakla dosyadaki belgeler okunup gereği görüşülüp düşünüldü:
+-K A R A R-
+Maliklerinin muvafakati ile bedelsiz yol olarak terk işleminin usulsüz olduğundan bahisle tapu kaydının iptali ile davacılar adına tescili istemine ilişkin davanın reddine dair mahkemece verilen karar, davacılar vekilinin temyizi üzerine Dairemizce onanmış, bu karara karşı davacılar vekilince karar düzeltme isteminde bulunulmuştur.
+Dairemizin 18.09.2014 gün ve 2014/6602-2014/21523 sayılı onama kararında dava her ne kadar kamulaştırmasız el atılan taşınmaz bedelinin tahsili istemine ilişkin olarak belirtilmiş ise de davacıların kamulaştırmasız el atılan kısmın tapu kaydının iptali ile davacılar adına tescilini talep ettikleri anlaşıldığından, davacılar vekilinin karar düzeltme isteminin kabulüne, Dairemizin 18.09.2014 gün ve 2014/6602-2014/21523 sayılı kararının ilk paragrafının çıkartılmasına, yerine (Dava, maliklerinin muvafakati ile bedelsiz yol olarak terk işleminin usulsüz olduğundan bahisle tapu kaydının iptali ile davacılar adına tescili istemine ilişkindir.) kelimelerinin yazılmasına, bu düzeltmenin Dairemizdeki karar aslına da İŞLENMESİNE, peşin alınan karar düzeltme harcının istenildiğinde iadesine, 02.03.2015 gününde oybirliğiyle karar verildi.
