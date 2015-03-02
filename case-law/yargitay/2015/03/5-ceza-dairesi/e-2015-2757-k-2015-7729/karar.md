@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2015/2757 E. , 2015/7729 K.
+
+"İçtihat Metni"Resmi belgede sahtecilik suçundan sanık ...'in yapılan yargılanması sırasında; Kayseri 5. Asliye Ceza Mahkemesiyle Niğde 3. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C. Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine, CMK'nın 18/2 maddesi hükmüne ve Kayseri 5. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Niğde 3. Asliye Ceza Mahkemesinin 26/03/2014 gün ve 2013/105 E. 2014/202 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 02/03/2015 tarihinde oybirliğiyle karar verildi.
