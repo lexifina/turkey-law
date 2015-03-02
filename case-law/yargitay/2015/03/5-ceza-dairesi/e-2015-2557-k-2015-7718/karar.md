@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2015/2557 E. , 2015/7718 K.
+
+"İçtihat Metni"Resmi belgede sahtecilik suçundan sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında Muğla 1. Ağır Ceza Mahkemesiyle Bodrum 3. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C. Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Muğla 1. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Bodrum 3. Asliye Ceza Mahkemesinin 14/03/2014 gün ve 2012/534 E. 2014/159 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 02/03/2015 tarihinde oybirliğiyle karar verildi.
