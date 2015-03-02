@@ -1,0 +1,7 @@
+13. Ceza Dairesi 2015/1875 E. , 2015/3320 K.
+
+"İçtihat Metni"Hırsızlık, işyeri dokunulmazlığını bozma ve mala zarar verme suçlarından sanık hakkında yapılan duruşma sonunda; anılan suçlardan sanık hakkında verilen mahkumiyet kararına ilişkin ... Asliye Ceza Mahkemesince verilen 10.04.2013 tarih 2013/25-71 sayılı hükmün sanık tarafından temyizi üzerine Dairemizin 23.12.2014 tarih ve 2014/15715-36738 sayılı ilamı ile sanık hakkında mala zarar verme suçundan kurulan hükmün temyizi olanaklı olmadığından reddine, hırsızlık suçundan kurulan hükmün onanmasına, işyeri dokunulmazlığını bozma suçundan kurulan hükmün ise bozulmasına karar verildiği, bu karara karşı, Yargıtay Cumhuriyet Başsavcılığı’nın 05.02.2015 tarih ve 6-2013/219884 sayılı yazısı ile özetle, sanığa atılı işyeri dokunulmazlığını bozma suçunun yasal unsurları oluştuğu halde suçun unsurlarının oluşmadığından bahisle verilen bozma kararının kaldırılarak hükmün onanmasına karar verilmesi yönünde itiraz talebinde bulunulması üzerine dosya Daireye gönderilmekle okunarak gereği görüşülüp düşünüldü:
+
+TÜRK MİLLETİ ADINA
+
+Dairemizin anılan kararında usul ve yasaya aykırı bir yön bulunmaması nedeniyle Yargıtay C.Başsavcılığının 05.02.2015 tarih ve 6-2013/219884 sayılı itiraz istemi yerinde görülmemiş olduğundan itirazın REDDİ ile 5271 sayılı CMK’nın 308/2.fıkrası uyarınca Dairemizin 23.12.2014 tarih ve 2014/15715-36738 sayılı kararı ile ilgili itirazı incelemek üzere dosyanın Yargıtay Ceza Genel Kuruluna GÖNDERİLMESİNE, 02.03.2015 tarihinde oy birliği ile karar verildi.
