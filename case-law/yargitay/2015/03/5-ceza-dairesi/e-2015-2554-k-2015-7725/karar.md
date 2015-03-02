@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2015/2554 E. , 2015/7725 K.
+
+"İçtihat Metni"Dolandırıcılık suçundan sanık ...'nun yapılan yargılanması sırasında; Bartın Ağır Ceza Mahkemesiyle Amasra Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Bartın Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Amasra Asliye Ceza Mahkemesinin 27/03/2014 gün ve 2013/59 E. 2014/33 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 02/03/2015 tarihinde oybirliğiyle karar verildi.
