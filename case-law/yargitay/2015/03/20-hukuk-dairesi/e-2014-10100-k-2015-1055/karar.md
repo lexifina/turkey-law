@@ -1,0 +1,11 @@
+20. Hukuk Dairesi 2014/10100 E. , 2015/1055 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Taraflar arasındaki davadan dolayı yerel mahkemece verilen hüküm Orman Yönetimi tarafından temyiz edilmekle, dosya incelendi gereği düşünüldü:
+
+K A R A R
+
+Dairenin 10.04.2014 tarihli geri çevirme kararlarında, çekişmeli taşınmaza komşu bulunan 1360, 1420, 1366, 1370, 1378 ve 1379 sayılı parsellere ait kesinleşme şerhi de bulunan tutanak örneklerinin, varsa tesbitte esas alınan tapu ve vergi kayıtlarının, tutanaklarının itirazlı olması, ya da tutanakları kesinleşmiş olup haklarında açılmış bir tapu iptali ve tescil davasının bulunması halinde ilgili dava dosyalarının dosyaya getirtilmesi sonrasında dava dosyasının, hükme esas alınan raporu düzenleyen fen ve orman bilirkişilerine verilerek 1990 - 2000'li yıllara ait orijinal-renkli (renkli fotokopi) memleket haritasının (1/5000, 1/10000 ve 1/25000 ölçekli olarak ayrı ayrı) ölçeğini kadastro paftası ölçeğine, yine kadastro paftası ölçeğinin de memleket haritası ölçeğine bilgisayar ortamında (Net-Cad veya benzeri programlar kullanılarak) çevrildikten sonra, her iki harita komşu ve yakın komşu parselleri de gösterecek şekilde birbiri üzerine aplike edilmek suretiyle, çekişmeli taşınmazın konumunu çevre parsellerle birlikte haritalar üzerinde gösterecekleri müşterek imzalı rapor kendilerinden alınarak dosya içine konulması istenildiği halde, mahkemece dosya dairemize fiziki olarak gönderilmediği, elektronik ortamda gönderilen dosyada bazı evraklar taranmamış, bazı evraklar ise tarandığı halde (özellikle bilirkişi raporları ve eki kroki ve haritalar) elektronik ortamda tam olarak okunamadığından bu hali ile iade gereklerinin yerine getirilip getirilmediği anlaşılamadığı gibi dosyanın temyiz incelemesinin elektronik ortamda yapılması mümkün olmayıp temyiz incelemesi yapılabilmesi için; dava dosyasının fizikî olarak gönderilmesi,
+Ayrıca, dava dosyasının 6100 sayılı Kanunun geçici 3. maddesi atfıyla H.U.M.K.'nun 433/3. maddesi ve Hukuk Muhakemeleri Kanunu Yönetmeliğine uygun olarak tarih ve işlem sırasına göre düzenlenip, dizi pusulasına bağlandıktan sonra gönderilmesi gerekmektedir.
+SONUÇ: Değinilen eksiklikler giderilmek üzere, dosyanın yerel mahkemeye gönderilmesine 02/03/2015 günü oy birliği ile karar verildi.
