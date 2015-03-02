@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2015/2254 E. , 2015/1558 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sonucu .... Köyü çalışma alanında bulunan 2384 ada 9 parsel sayılı 7.873.87 metrekare yüzölçümündeki taşınmaz 1986 yılında 2/B niteliğiyle orman sınırına çıkarılarak tutanağı 17.08.2000 tarihinde hükmen kesinleşen kök 2384 ada 5 parsel sayılı taşınmazın 2010 yılında kayden yapılan ifrazıyla Hazine adına tapuya kaydedilmiş olup; beyanlar hanesine 6831 sayılı Yasa'nın 2/B maddesi uyarınca Hazine adına orman sınırları dışına çıkarıldığı ve taşınmazın üzerindeki meyve ağaçlarının ...’e ait olduğu şerhi verilmiştir. Davacı ..., çekişmeli taşınmazın bir bölümünün kendi fiili kullanımında olduğunu ileri sürerek dava açmıştır. Mahkemece yapılan yargılama sonunda davanın reddine karar verilmiş; hüküm, davacı ... vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı bakiye temyiz karar harcının temyiz edenden alınmasına, 02.03.2015 gününde oybirliği ile karar verildi.
