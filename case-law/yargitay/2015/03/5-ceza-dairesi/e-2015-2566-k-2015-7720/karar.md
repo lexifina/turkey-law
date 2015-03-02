@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2015/2566 E. , 2015/7720 K.
+
+"İçtihat Metni"Bilişim sistemleri, banka veya kredi kurumlarının araç olarak kullanılması suretiyle dolandırıcılık suçundan sanık ...'ın yapılan yargılanması sırasında; Söke 1. Asliye Ceza Mahkemesiyle Uşak 1. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Söke 1. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Uşak 1. Ağır Ceza Mahkemesinin 29/05/2014 gün ve 2014/157 E. 2014/156 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 02/03/2015 tarihinde oybirliğiyle karar verildi.
