@@ -1,0 +1,16 @@
+(Kapatılan) 18. Hukuk Dairesi 2014/22041 E. , 2015/2971 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Dava dilekçesinde, ortaklığın giderilmesi istenilmiştir. Mahkemece davanın kabulüne karar verilmiş, hüküm bir kısım davalılar tarafından temyiz edilmiştir.
+
+Y A R G I T A Y K A R A R I
+
+Temyiz isteminin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+Davacılar vekili dava dilekçesinde ve aşamalarda özetle, İstanbul ili ... ilçesinde bulunan dava konusu ... ve ... numaralı parsellerdeki hissedarların binadaki bağımsız bölüm sayısından fazla olması nedeni ile her bir hissedara bağımsız bölüm düşmediğini, ortaklığın satış suretiyle giderilmesine karar verilmesini talep etmiş, mahkemece davanın kabulüne karar verilmiştir.
+Dosyadaki yazılara, kararın dayandığı kanıtlarla yasal gerektirici nedenlere ve özellikle kanıtların takdirinde bir isabetsizlik görülmemesine göre sair temyiz itirazları yerinde değildir.
+Ancak;
+Satış yoluyla ortaklığın giderilmesi istenilen taşınmaz üzerinde yapı ve eklentileri mülkiyet hakkı kapsamında olup, Türk Medeni Kanununun 684 ve 686. (Türk Kanuni Medeninin 619, 621) maddeleri uyarınca bütünleyici parçaları ve eklentileri sayıldığından, arzla birlikte satışına karar verilir ve bedeli tüm paydaşlara tapudaki payları oranında dağıtılır. Ancak ortak taşınmaz üzerindeki muhtesatın tüm paydaşlara değil de bir kısmına ait olduğuna ilişkin tapuda şerh varsa veya bu olguyu tüm paydaşlar oybirliği ile kabul etmekte ise arzın ve muhtesatın değerleri esas alınarak oran kurulması ve satış parasının bu orana göre dağıtılması gerekir. Oran kurulurken arzın ve üzerindeki muhtesatın dava tarihi itibariyle ayrı ayrı değeri saptanmalı, bu değerler toplanarak taşınmazın tüm değeri bulunmalı, bu toplam değer arzın ve muhtesatın değerine ayrı ayrı oranlanarak yüzde olarak ne kadarının arza ve ne kadarının muhtesata isabet ettiği belirlenmelidir. Böylece satış parasından muhtesata isabet eden kısım salt muhtesat sahibine ve arza isabet eden kısımda tapudaki payları oranında tüm paydaşlara verilmelidir.
+Somut olayda, dava konusu ... ve ... parseller üzerinde bulunan yapıdaki bazı dairelerin davalı ... , ..., ..., ..., ..., ..., ... ve ... tarafından yapıldığı ... 2.Asliye Hukuk Mahkemesinin 2004/149 Esas ve 2005/512 Karar sayılı kesinleşmiş kararı ile saptandığından -yukarıda açıklanan esaslar doğrultusunda- dava tarihi itibariyle ayrı ayrı değerleri saptanmalı, bu değerler toplanarak taşınmazın tüm değeri bulunmalı, bu toplam değer arzın ve muhtesatın değerine ayrı ayrı oranlanarak yüzde olarak ne kadarının arza ne kadarının muhtesata isabet ettiği belirlenmelidir. Böylece satış sonucunda elde edilecek bedelin bölüştürülmesinde bu oranlar esas alınarak yapılması gerekir.
+Mahkemece yukarıdaki açıklamalara uymayan bilirkişi raporu esas alınarak yetersiz araştırma ve eksik inceleme sonucu karar verilmesi doğru görülmemiştir.
+Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA, temyiz peşin harcının istek halinde temyiz edene iadesine, 02.03.2015 gününde oybirliğiyle karar verildi.
