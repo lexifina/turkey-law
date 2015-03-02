@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2015/768 E. , 2015/3737 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Özel hayatın gizliliğini ihlal
+Hüküm : TCK'nın 134/1-1.cümle, 134/1-2.cümle, 43/1-2, 62/1, 53/1-2-3, 54/1 maddeleri uyarınca mahkumiyet
+
+Özel hayatın gizliliğini ihlal suçundan sanığın mahkumiyetine ilişkin hüküm, sanık ve mağdur vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Dairemizin 24.11.2014 tarih ve 2014/7479 E. 2014/23590 K. sayılı kararı ile CMK'nın 234/2. maddesi uyarınca yaşı küçük mağdura vekil atanarak gerekçeli kararın vekile tebliği için dosyanın mahkemesine tevdiine karar verildiği, mağdura vekil atanarak, kararın atanan vekile tebliğ edildiği, mağdur vekilinin hükmü temyiz ettiği görülmekle, mağdurun 5271 sayılı CMK'nın 260. maddesi uyarınca katılan sıfatını alabilecek surette suçta zarar gören sıfatıyla temyiz hakkının bulunduğu kabul edilerek, suçtan doğrudan zarar gördüğü anlaşılan ve vekili aracılığıyla hükmü temyiz etmek suretiyle katılma iradesini ortaya koyan mağdurun CMK'nın 237/2. maddesi uyarınca davaya katılmasına karar verilerek yapılan incelemede:
+Sanığın ikrar içeren beyanı, tanık anlatımları, teknik bilirkişi raporu, cd izleme tutanağı ve tüm dosya kapsamından; sanığın, çalıştığı kafenin bayanlar tuvaletindeki kabinin üzerinde bulunan havalandırma boşluğuna, kabine girenleri görüntüleyebilecek biçimde ve video kaydı yapma özelliğini açarak yerleştirdiği dijital fotoğraf makinesi ile kafede müşteri olarak bulunan ve tuvalet ihtiyaçlarını gidermek için birbirlerinin peşi sıra kabine giren mağdur... ve yaşı küçük mağdur ...'nın, kabindeki görüntülerini çekerek kaydettiği anlaşılmakla,
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık ve katılan vekilinin, bir nedene dayanmayan temyiz itirazlarının reddiyle hükmün isteme uygun olarak ONANMASINA, 02.03.2015 tarihinde oybirliğiyle karar verildi.
