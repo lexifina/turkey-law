@@ -1,0 +1,10 @@
+16. Hukuk Dairesi 2014/2150 E. , 2015/1527 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Yargıtay 7. Hukuk Dairesi'nin önceki günlü geri çevirme kararı gerekleri tam olarak yerine getirilmemiştir. Bu nedenle;
+1- Davacı ...'ın miras bırakanı olan eşi ..... ve mirasçıları adına tespit edilen başkaca taşınmaz olup olmadığı Tapu Müdürlüğünden sorularak, varsa kadastro tespit tutanak örnekleri ile dayanak tapu kayıtlarının, kesinleşmiş ise kadastroca oluşan tapu kayıtlarının Tapu Müdürlüğünden, dava konusu ise dava dosyalarının ilgili mahkemesinden,
+2- Davacı ...'un miras bırakanı olan babası .... ve mirasçıları adına tespit edilen başkaca taşınmaz olup olmadığı Tapu Müdürlüğünden sorularak, varsa kadastro tespit tutanak örnekleri ile dayanak tapu kayıtlarının, kesinleşmiş ise kadastroca oluşan tapu kayıtlarının Tapu Müdürlüğünden, dava konusu ise dava dosyalarının ilgili mahkemesinden,
+3- Davacı ...'ın miras bırakanı olan babası Hasan Buran ve mirasçıları adına tespit edilen başkaca taşınmaz olup olmadığı Tapu Sicil Müdürlüğünden sorularak, varsa kadastro tespit tutanak örnekleri ile dayanak tapu kayıtlarının, kesinleşmiş ise kadastroca oluşan tapu kayıtlarının Tapu Müdürlüğünden, dava konusu ise dava dosyalarının ilgili mahkemesinden,
+4- Dava konusu 103 ada 122 parsel sayılı taşınmazın komşu taşınmazları olan 103 ada 90 ve 91 parsel sayılı taşınmazlara kadastro sırasında revizyon gören Nisan 1954 tarih, 770 ve 788 sıra numaralı tapu kayıtlarının tesisinden itibaren tüm tedavülleri ile birlikte mahalli Tapu Müdürlüğünden, ayrıca komşu 103 ada 88 parsel sayılı taşınmaza revizyon gören 163, 323 tahrir numaralı vergi kayıtlarının buluduğu yerden getirtilerek dosya içine konulması, ondan sonra temyiz incelemsi yapılmak üzere gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 02.03.2015 gününde oybirliğiyle karar verildi.
