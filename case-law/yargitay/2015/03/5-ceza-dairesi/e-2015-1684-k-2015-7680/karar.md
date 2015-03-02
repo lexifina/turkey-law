@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2015/1684 E. , 2015/7680 K.
+
+"İçtihat Metni"İhtiyati tedbir kararına uymama suçundan sanıkların yapılan yargılanmaları sırasında; Konya 4. Sulh Ceza Mahkemesiyle Konya 3. Asliye Hukuk Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Konya 3. Asliye Hukuk Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Konya 4. Sulh Ceza Mahkemesinin 26/11/2013 gün ve 2013/555 E. 2013/834 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 02/03/2015 tarihinde oybirliğiyle karar verildi.
