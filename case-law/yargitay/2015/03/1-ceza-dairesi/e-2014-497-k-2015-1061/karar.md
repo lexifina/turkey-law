@@ -1,0 +1,7 @@
+1. Ceza Dairesi 2014/497 E. , 2015/1061 K.
+
+"İçtihat Metni"Ağır Ceza Mahkemesi
+SUÇ : Kasten öldürmeye teşebbüs
+
+Oluşa ve dosya kapsamına göre, sanık ...'in, mağdur ...'in göğüs alt kısmından ikisi batına nafiz olmak üzere toplam dört bıçak darbesiyle safra kesesinin çıkarılmasına ve organ işlevinin yitirilmesine neden olacak şekilde yaşamsal tehlike geçirmesine sebebiyet verdiği olayda; 5237 sayılı TCK’nun 9 yıldan 15 yıla kadar hapis cezası öngören 35. maddesi ile yapılan uygulama sırasında, zarar ve tehlikenin ağırlığı birlikte değerlendirilerek üst sınıra yakın bir ceza tayini yerine, 9 yıl hapis cezası verilerek eksik ceza tayini, aleyhe temyiz bulunmadığından bozma nedeni yapılmamıştır.
+Toplanan deliller karar yerinde incelenip, sanık ...'ın mağdur ..'yi kasten öldürmeye teşebbüs suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suçunun niteliği tayin, kasten öldürme suçunda cezayı azaltıcı tahrik ve takdiri indirim sebebinin nitelik ve derecesi takdir kılınmış, savunmaları inandırıcı gerekçelerle değerlendirilip reddedilmiş, incelenen dosyaya göre verilen hükümde eleştiri sebebi dışında isabetsizlik görülmemiş olduğundan, sanık müdafiinin suçun unsurlarının oluşmadığına, suç vasfına ve haksız tahrik indiriminin derecesine yönelen temyiz itirazlarının reddiyle, hükmün tebliğnamedeki düşünce gibi (ONANMASINA), 02/03/2015 gününde oybirliği ile karar verildi.
