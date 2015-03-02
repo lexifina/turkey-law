@@ -1,0 +1,12 @@
+12. Ceza Dairesi 2014/10152 E. , 2015/3768 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm : TCK'nın 85/1, 62, 50/4, 52/2-4. maddeleri gereğince mahkumiyet
+
+Taksirle öldürme suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Gerekçeli karar başlığında, 18.07.2012 olan suçun işlendiği tarihin “28/07/2012” şeklinde gösterilmesi, mahallinde düzeltilmesi mümkün yazım yanlışlığı; suçun işlendiği zaman diliminin gösterilmemesi, mahallinde ilavesi mümkün noksanlık olarak kabul edilmiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafiinin kusur durumuna, hükmün açıklanmasının geri bırakılmamasına ilişkin sair temyiz itirazlarının reddine, ancak;
+1- Hükmün esasını teşkil eden kısa kararda ve gerekçeli kararın hüküm fıkrasında, sanık hakkında hükmedilen uzun süreli hapis cezasının adli para cezasına çevrilmesine karar verilirken, uygulanan kanun maddesinin, “TCK'nın 50/4. maddesi atfıyla aynı Kanun'un 50/1-a maddesi” yerine, sadece “TCK'nın 50/4. maddesi” olarak gösterilmesi suretiyle CMK'nın 232/6. maddesine aykırı hareket edilmesi,
+2- Sanığa hükmedilen adli para cezası taksitlendirildikten sonra, TCK'nın 52/4. maddesi gereğince, ödenmeyen adli para cezasının hapse çevrileceğinin kararda belirtilmemesi,
+Kanuna aykırı olup, sanık müdafiinin temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu nedenlerle 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince BOZULMASINA; ancak, yeniden yargılama gerektirmeyen bu hususlarda aynı Kanun'un 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden; hükmün 3. paragrafındaki “TCK 50/4 maddesi” ibaresinin, “TCK'nın 50/4. maddesi atfıyla aynı Kanun'un 50/1-a maddesi” şeklinde, hükmün 4. paragrafındaki, “taksitlerden birinin zamanında ödenmemesi halinde geri kalan kısmının tamamının sanıkdan tahsiline,” ibaresinin, “taksitlerden birinin zamanında ödenmemesi halinde geri kalan kısmın tamamının tahsil edileceğinin ve ödenmeyen adli para cezasının hapse çevrileceğinin sanığa bildirilmesine,” şeklinde değiştirilmesi suretiyle, eleştirilen hususlar dışında, sair yönleri usul ve kanuna uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 02.03.2015 tarihinde oybirliğiyle karar verildi.
