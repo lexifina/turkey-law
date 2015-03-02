@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2014/13345 E. , 2015/22981 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : Mahkumiyet
+
+Yapılan duruşmaya, toplanıp karar yerinde gösterilen delillere, mahkemenin tahkikat neticelerine uygun olarak tecelli eden kanaat ve takdirine, tetkik olunan dosya içeriğine göre sanık müdafiinin yerinde görülmeyen temyiz itirazlarının reddine; ancak:
+Suça konu sahte belgeleri farklı zamanlarda düzenlediği ve kullandığı tespit edilemeyen sanıkta nüfus cüzdanı ve sürücü belgesinin aynı anda yakalanmasından ibaret olayda: 5237 sayılı TCK'nun 43. maddesinin uygulanabilmesi için “bir suç işleme kararının icrası kapsamında, değişik zamanlarda bir kişiye karşı aynı suçun birden fazla işlenmesi” gerektiği, aksi halde suçun, aynı anda bir kişiye karşı birden fazla işlenmesi halinde zincirleme suçun gerçekleşmeyeceği gözetilmeden TCK'nun 43. maddesi uygulanmak suretiyle fazla ceza tayini,
+Yasaya aykırı, sanık müdafiinin temyiz itirazları bu nedenle yerinde görüldüğünden, hükümlerin bu sebepten dolayı, 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca istem gibi BOZULMASINA, ancak, sanığın tekerrüre esas, ertelemeye ve hükmün açıklanmasının geri bırakılmasına engel adli sicil kaydı bulunduğu cihetle, yeniden yargılama yapılmasını gerektirmeyen bu hususta aynı Kanunun 322. maddesinde öngörülen yetkiye dayanılarak karar verilmesi mümkün olduğundan, hüküm fıkrasından TCK.nun 43. maddesi ile ilgili uygulamaların karardan çıkartılmasına, TCK.nun 62/1. maddesinin uygulandığı bölümlerdeki “2 yıl 1 ay” ibaresi çıkartılarak yerlerine, “sonuç cezanın 1 yıl 8 ay hapis olarak belirlenmesine” ibaresinin eklenmesine, eleştirilen husus dışında sair yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 02.03.2015 gününde oybirliğiyle karar verildi.
