@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2015/2166 E. , 2015/7716 K.
+
+"İçtihat Metni"Suçtan kaynaklanan malvarlığı değerlerini aklama suçundan sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; İstanbul 18. Ağır Ceza Mahkemesi, Edirne 2. Ağır Ceza Mahkemesi ve Bakırköy 3. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Edirne 2. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Bakırköy 3. Ağır Ceza Mahkemesinin 02/06/2014 gün ve 2014/224 E. 2014/222 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 02/03/2015 tarihinde oybirliğiyle karar verildi.
