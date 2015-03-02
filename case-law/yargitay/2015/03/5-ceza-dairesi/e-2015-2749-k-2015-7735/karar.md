@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2015/2749 E. , 2015/7735 K.
+
+"İçtihat Metni"Kişiyi hürriyetinden yoksun kılma, nitelikli yağma ve 6136 sayılı yasaya muhalefet suçlarından sanıkların yapılan yargılanmaları sırasında; Bakırköy 16. Ağır Ceza Mahkemesiyle Van 2. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Van 2. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Bakırköy 16. Ağır Ceza Mahkemesinin 18/07/2014 gün ve 2014/258 E. 2014/253 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 02/03/2015 tarihinde oybirliğiyle karar verildi.
