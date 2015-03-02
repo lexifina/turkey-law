@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2015/2729 E. , 2015/7738 K.
+
+"İçtihat Metni"Dolandırıcılık suçundan sanıkların yapılan yargılanmaları sırasında; Denizli 2. Ağır Ceza Mahkemesiyle Denizli 5. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Denizli 5. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Denizli 2. Ağır Ceza Mahkemesinin 15/09/2014 gün ve 2014/227 E. 2014/237 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 02/03/2015 tarihinde oybirliğiyle karar verildi.
