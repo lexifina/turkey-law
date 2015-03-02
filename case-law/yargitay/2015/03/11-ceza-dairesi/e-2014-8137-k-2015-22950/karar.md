@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2014/8137 E. , 2015/22950 K.
+
+"İçtihat Metni"MAHKEMESİ : Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : Mahkumiyet
+
+Ayrıntıları Ceza Genel Kurulu'nun 04.12.2007 gün ve 2007/245-264 sayılı kararında açıklandığı üzere, 04.07.1996 tarih ve 22696 sayılı Resmi Gazete'de yayımlanan ve suç tarihinde yürürlükte bulunan "Yurtdışı Yükseköğretim Diplomaları Denklik Yönetmeliği"nin 5. maddesinin (a) bendi uyarınca, Diploma Denklik Komisyonu'nca denkliği istenen diplomalar yönünden yapılması gereken araştırmalar arasında, "belgelerin orijinal olup olmadığı, diplomayı veren üniversite veya yükseköğretim kurulunun ve eğitimin yapıldığı programın tanınmış ve itibarlı bir kurum ve program olup olmadığının" da sayılmış olması karşısında, denkliği talep edilen ... Milli Üniversitesinden alınmış gibi sunulan diplomayla ilgili yapılması zorunlu olan geçerliliği araştırılıp saptanmadıkça sonuç doğurmayacağı, nitekim ihbarcı Yüksek Öğretim Kurulu Başkanlığının Dışişleri Bakanlığı aracılığıyla yaptırdığı, araştırma sonunda Dışişleri Bakanlığından alınan 14.11.2011 gün ve 2011/3953174 sayılı yazısı ekindeki ... Cumhuriyeti Eğitim ve Bilim Bakanlığı' nın 15.08.2011 günlü yazısı ile suça konu diplomanın sahteliğinin belirlendiğinin anlaşılması karşısında, yüklenen sahtecilik suçunun unsurları itibariyle oluşmadığı gözetilerek beraatine hükmolunması gerekirken mahkumiyet kararı verilmesi,
+Yasaya aykırı, sanığın temyiz itirazları bu nedenle yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca istem gibi BOZULMASINA, 02.03.2015 gününde oybirliği ile karar verildi.
