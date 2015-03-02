@@ -1,0 +1,12 @@
+7. Ceza Dairesi 2014/1570 E. , 2015/11048 K.
+
+"İçtihat Metni"Asliye Ceza Mahkemesi
+SUÇ : 4733 Sayılı Yasaya Muhalefet
+HÜKÜM : Hükümlülük, erteleme, müsadere
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+1- Suç tarihi ve ele geçen eşyanın niteliği itibariyle, 5752 sayılı Yasa ile değişik 4733 sayılı Yasa'nın 8/4. Maddesi gereğince sanığın mahkumiyetine karar verilmesi yerine, aynı eylem nedeniyle bandrolsüz sigara satmaktan sanığın beraatine ve aynı zamanda kaçakçılık suçundan mahkumiyetine ilişkin yazılı şekilde hüküm tesisi,
+2- CMK.nun 231. Maddesinde düzenlenen hükmün açıklanmasının geri bırakılması müessesesine engel hali bulunmayan sanığın, savunmasında, hükmün açıklanmasının geri bırakılmasına karar verilmesini talep ettiği nazara alınarak, dava konusu sigaraların bilirkişi tarafından belirlenen Cif değeri esas alınarak Gümrük İdaresince hesaplanacak "eşyanın ithalinde öngörülen gümrük vergileri ve diğer eş etkili vergiler ile mali yükler toplam tutarı" olan miktarın kamu zararı olduğunun sanığa bildirilmesi ve sonucuna göre, gerektiğinde Ceza Muhakemesi Kanunun 231/9. fıkrası da gözetilerek bir karar verilmesi gerekirken, bilirkişi raporundan daha önce hazırlanmış olan kaçak eşyaya mahsus tespit varakasındaki eşyanın ithalinde öngörülen gümrük vergileri ve diğer eş etkili vergiler ile mali yükler toplam tutarı olan "6169, 63 TL" miktarın sanığa ihtarı ve ödemek istemediğini beyanı üzerine kamu zararının giderilmediği gerekçesi ile hükmün açıklanmasının geri bırakılmasına yer olmadığına karar verilmesi,
+3- 5237 sayılı Türk Ceza Kanununun 53/4. maddesinde yer alan "Kısa süreli hapis cezası ertelenmiş veya fiili işlediği sırada onsekiz yaşını doldurmamış olan kişiler hakkında birinci fıkra hükmü uygulanmaz" hükmüne aykırı olarak, kısa süreli hapis cezası ertelenen sanık hakkında aynı kanunun 53/1. maddesinde belirtilen hak yoksunluklarına hükmedilmesi,
+4- Atılı suçun niteliğine göre, suçtan zarar görmediği halde davaya katılmasına karar verilen Gümrük İdaresi lehine vekalet ücreti hükmedilmesi,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün 5320 sayılı Yasanın 8/1. Maddesi uyarınca yürürlükte bulunan 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, 1412 sayılı CMUK'nun 326/son maddesi uyarınca sanığın kazanılmış hakkının saklı tutulmasına, 02.03.2015 günü oybirliğiyle karar verildi.
