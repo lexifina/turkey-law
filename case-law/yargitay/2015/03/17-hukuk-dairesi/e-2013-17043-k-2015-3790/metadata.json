@@ -1,0 +1,15 @@
+{
+  "court": "Yargıtay",
+  "chamber": "17. Hukuk Dairesi",
+  "chamber_as_listed": "17. Hukuk Dairesi",
+  "esas_no": "2013/17043",
+  "karar_no": "2015/3790",
+  "decision_date": "2015-03-03",
+  "source_system": "Yargıtay Karar Arama",
+  "source_url": "https://karararama.yargitay.gov.tr/getDokuman?id=184757900",
+  "source_id": "184757900",
+  "source_sha256": "10b810818e8c8b323bdeaf20d685dd7b033cb8d3a4f51891a892d8bf7ba69a6a",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row yargitay:184757900)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published by the Yargıtay (names replaced by \"...\")"
+}
