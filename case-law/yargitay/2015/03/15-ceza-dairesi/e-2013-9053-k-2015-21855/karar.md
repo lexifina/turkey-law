@@ -1,0 +1,10 @@
+15. Ceza Dairesi 2013/9053 E. , 2015/21855 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Güveni kötüye kullanma
+HÜKÜM : Beraat
+
+Dosya incelenerek gereği düşünüldü;
+Güveni kötüye kullanma suçunun oluşabilmesi için; failin bir malın zilyedi olması, malın iade edilmek veya belirli bir şekilde kullanmak üzere faile rızayla tevdi ve teslim edilmesi, failin kendisine verilen malı, veriliş gayesinin dışında, zilyedi olduğu malda malikmiş gibi satması, rehnetmesi tüketmesi, değiştirmesi veya bozması ve benzeri şekillerde tasarrufta bulunması ya da devir olgusunu inkar etmesi şeklinde, kendisine veya başkasına yarar sağlaması gerekmektedir.
+Somut olayda; katılan şirket ile sanık ...'in temsilcisi olduğu... Gıda San. A.Ş. arasında noter vasıtasıyla motorlu Kara Nakil araçları kiralama sözleşmesi düzenlendiği, 6 adet araç ...'e teslim edildiği, ancak sanık tarafından sözleşme ile üstlendiği yükümlülüklerin yerine getirilmemiş olması sebebi ile sözleşme fesh edildiği, araçların ihtarın tebliğinden itibaren iki gün içerisinde katılan şirkete teslim edilmesi istendiği, noterden yapılan ihtarın 01/09/2009 tarihinde tebliğ edilmesine rağmen 19/12/2009 tarihinde araçların şirkete teslim edildiği, sanığın yasal süresi içerisinde araçları teslim etmeyerek güveni kötüye kullanmak suçunu işlediği iddia edilen olayda, sanığın savunmasında araçların tesliminde gecikme sebebi olarak araçlardan 3 adedinin farklı bayilerde olması, bir tanesinin ise teslim edildiği bayii sahibinin ölmüş olması nedeni ile olduğu yönünde ki beyanının doğruluğu sanığın ayrıntılı olarak yeniden dinlenmek suretiyle araştırılarak tespit edilen bayilerin yetkililerinin de dinlenmesi suretiyle varsa bayiler ile sanık arasındaki sözleşme ve belgelerde getirtilerek sonucuna göre sanığın hukuki durumunun tayin ve takdiri yerine yazılı şekilde eksik araştırma ile karar verilmesi,
+Bozmayı gerektirmiş, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Kanunun 8/1.maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nın 321. maddesi uyarınca BOZULMASINA, 03.03.2015 tarihinde oybirliğiyle karar verildi.
