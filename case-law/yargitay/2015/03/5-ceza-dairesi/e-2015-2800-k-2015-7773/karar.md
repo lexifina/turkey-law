@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2015/2800 E. , 2015/7773 K.
+
+"İçtihat Metni"Hizmet nedeniyle güveni kötüye kullanma suçundan sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; Kırıkkale 2. Asliye Ceza Mahkemesiyle Kırıkkale Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+Kırıkkale Ağır Ceza Mahkemesinin itiraz üzerine verdiği 17/09/2014 gün ve 2014/948 Değişik İş sayılı Kararın zımni görevsizlik kararı niteliğinde olduğu gözetilerek yapılan incelemede;
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Kırıkkale Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Kırıkkale 2. Asliye Ceza Mahkemesinin 17/07/2014 gün ve 2013/274 E. 2014/343 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 03/03/2015 tarihinde oybirliğiyle karar verildi.
