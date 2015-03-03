@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2015/2801 E. , 2015/7761 K.
+
+"İçtihat Metni"Mala zarar verme, nitelikli olarak konut dokunulmazlığını ihlal etme, silahla tehdit suçlarından sanık ...'ın yapılan yargılanması sırasında; Gaziosmanpaşa 7. Asliye Ceza Mahkemesiyle İstanbul 11. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve İstanbul 11. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Gaziosmanpaşa 7. Asliye Ceza Mahkemesinin 24/09/2013 gün ve 2011/386 E. 2013/164 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 03/03/2015 tarihinde oybirliğiyle karar verildi.
