@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2014/14413 E. , 2015/3939 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Dava : Koruma tedbirleri nedeniyle tazminat
+Hüküm : 10.000 TL manevi tazminatın davalıdan alınarak davacıya verilmesine
+
+Davacı vekilinin 14.11.2010 tarihli dilekçesi ile müvekkili davacının bir suç soruşturması nedeniyle tutuklu kaldığını, yapılan yargılama sonunda üzerine atılı suçtan beraatine hükmedildiğini belirterek CMK’nın 141. ve devamı maddeleri gereğince maddi ve manevi tazminat istemine ilişkin açılan davanın mahkemece manevi tazminat talebinin kısmen kabulüne ilişkin hüküm, davalı vekili ve davacı vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Tazminat davasının dayanağı olan ... Ağır Ceza Mahkemesinin, 2010/167 Esas - 2010/294 Karar sayılı ceza dava dosyasının incelenmesinde; sanığın (davacının) terör örgütüne yardım etme suçundan tutuklu kaldığı, yapılan yargılama sonunda beraatine hükmedildiği, hükmün temyiz edilmeksizin 29.09.2010 tarihinde kesinleştiği, tazminat davasının 14.11.2010 tarihinde, CMK’nın 142/1. maddesinde öngörülen süre içinde yetkili ve görevli mahkemeye açıldığı, kanunda öngörülen yasal şartların oluştuğu anlaşılmış, dairemizin 11.07.2013 gün ve 2013/12731 esas - 2013/18953 karar sayılı bozma ilamı öncesi, 25.01.2011 tarihli maddi tazminata ilişkin hükmün açıkça onanmadıkça kesinleşmiş sayılamayacağı gözetilmeden, bozma sonrası yapılan yargılama sonunda maddi tazminat konusunda karar verilmemiş ise de, bu hususta mahallinde her zaman karar verilmesi mümkün görülmüştür,
+Bozma ilamına uyularak yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, davalı vekilinin ve davacı vekilinin temyiz itirazlarının reddiyle hükmün, isteme uygun olarak ONANMASINA, 03.03.2015 tarihinde oy birliğiyle karar verildi.
