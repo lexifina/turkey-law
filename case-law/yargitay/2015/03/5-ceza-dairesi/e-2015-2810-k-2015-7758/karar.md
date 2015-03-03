@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2015/2810 E. , 2015/7758 K.
+
+"İçtihat Metni"Silahla basit tıbbi müdahale ile giderilemeyecek şekilde yaralama, silahla basit tıbbi müdahale ile giderilebilecek şekilde yaralama suçlarından sanık ...'un yapılan yargılanması sırasında; Antalya 1. Asliye Ceza Mahkemesiyle Antalya 5. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Antalya 1. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Antalya 5. Ağır Ceza Mahkemesinin 22/08/2014 gün ve 2014/16 E. 2014/13 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 03/03/2015 tarihinde oybirliğiyle karar verildi.
