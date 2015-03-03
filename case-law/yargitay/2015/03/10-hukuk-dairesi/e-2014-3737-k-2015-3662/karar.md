@@ -1,0 +1,20 @@
+10. Hukuk Dairesi 2014/3737 E. , 2015/3662 K.
+
+"İçtihat Metni"Mahkemesi : Asliye Hukuk (İş) Mahkemesi
+
+Dava, rücuen tazminat istemine ilişkindir.
+Mahkemece davanın kabulüne karar verilmiştir.
+Hükmün, davalı şirket vekili tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ...... tarafından düzenlenen raporla dosyadaki kâğıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+Davanın yasal dayanağını oluşturan 506 sayılı Kanun’un 26’ncı maddesinin birinci fıkrasında işverenin sorumluluğu, ikinci fıkrasında ise üçüncü kişilerin sorumluluğu düzenlenmiştir. Zararlandırıcı sigorta olayında; devlet adına sosyal güvenlik kanunlarını uygulanmakla görevli Sosyal Güvenlik Kurumu birinci kişi, risklerin gerçekleşmesi halinde sigortalının ya da hak sahiplerinin Kurumdan yardım görmesi için primleri ödeyen işveren ikinci kişi konumundadır. Bunun dışında kalanlar üçüncü kişi olarak tanımlanmaktadır.
+Borçlar Kanununun 332/1. maddesinde belirtilen işçi-işveren arasındaki akde aykırılık eylemleri ve bu çevrede maddenin 2. fıkrası gereğince işverenin akde aykırı davranışları (işçi sağlığı ve iş güvenliğinin gerektirdiği önlemlerin alınmaması vs.) sonucu, 26/1. maddeyle vaki ilişkilendirme, bir bakıma akde aykırı hareketten doğan tazminat davaları hakkındaki hükümlere tabii olmakla; zamanaşımının, işverenler açısından Borçlar Kanununun 125. maddesine göre belirlenmesi gerektiği gözetildiğinde on yıldır.
+Zamanaşımının başlangıcı konusuna gelince; 506 sayılı Kanunda zamanaşımının (özel olarak) düzenlenmediği düşünüldüğünde; genel hükümler çerçevesinde çözüm arama gereği vardır. Gerçekten de Borçlar Kanunun 128 maddesinde: “Zaman aşımı, alacağın muaccel olduğu zamanda başlar” denilmektedir. Kurum açısından alacak hakkı, bağladığı gelirin yetkili organ tarafından onaylandığı tarihte ödenebilir hale geleceğinden, muacceliyet’in onay tarihi olacağı açıktır. O halde, masraflar için sarf ve ödeme, gelirler için ilk peşin sermaye değerinin başlangıçtaki gelir bağlama onay tarihinde zararın öğrenmiş olacağının ve zamanaşımının bu tarihte başlayacağının kabulü gerekir.
+Hal böyle olunca, dava konusu edilen geçici iş göremezlik ödemeleri ve tedavi gideri yönünden sarf ve ödeme tarihlerinden itibaren dava tarihi olan 25.4.2012 tarihi itibariyle 10 yıllık zamanaşımı süresinin geçtiğinin gözetilmemesi usul ve yasaya aykırı olup bozmayı gerektirir.
+Ne var ki, bu aykırılığın giderilmesi yeniden yargılamayı gerektirmediğinden, karar bozulmamalı, 6100 sayılı Hukuk Muhakemesi Kanunu'nun geçici 3. maddesi yollamasıyla mülga 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu’nun 438. maddesi uyarınca düzeltilerek onanmalıdır.
+SONUÇ:Hüküm fıkrasının silinerek yerine
+''H Ü K Ü M: Yukarıda açıklanan sebeplere binaen;
+1-Davanın kısmen kabulü ile, 30.058,3 TL kurum zararının gelir bağlama kararının onay tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan alınarak davacıya verilmesine, geçici iş göremezlik ödemeleri ve tedavi giderinin zamanaşımı nedeniyle reddine
+2-Davacı kurumun harçtan muaf olması sebebi ile dava açılırken alınmayan ancak alınması gerekli 24,30.TL başvuru harcı ile dava sonunda alınması gerekli 2.053,28.TL peşin harçtan ibaret toplam 2.077,58.TL harcın davalıdan alınarak hazineye irat kaydına,
+3-Davacı taraf dava ve duruşmalarda kendisini bir vekil ile temsil ettirdiğinden A.A.Ü.T gereğince hesaplanan 3.606,99.TL vekalet ücretinin davalıdan alınarak davacıya verilmesine,
+4-Davacı tarafından yapılan toplam 370,50.TL yargılama giderinin 329,59 TL sinin davalıdan alınarak davacıya verilmesine,
+5-Davalı kendisini vekille temsil ettirdiğinden karar tarihinde yürürlükte bulunun AAÜT'e göre hesaplanan 447,6 TL vekalet ücretinin davacıdan alınarak davalıya verilmesine
+6-Davacı tarafından yatırılan gider avansından kullanılmayan kısmın karar kesinleştiğinde ve talep halinde davacıya iadesine'' yazılmasına ve kararın bu şekilde DÜZELTİLEREK ONANMASINA, aşağıda yazılı temyiz harcının davalıdan alınmasına, 03.03.2015 gününde oybirliğiyle karar verildi.
