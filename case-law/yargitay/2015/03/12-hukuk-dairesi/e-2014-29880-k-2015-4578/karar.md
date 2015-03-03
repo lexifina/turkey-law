@@ -1,0 +1,12 @@
+12. Hukuk Dairesi 2014/29880 E. , 2015/4578 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki borçlu tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+Alacaklı tarafından borçlu hakkında genel haciz yolu ile yapılan takipte borçlu icra mahkemesine başvurusunda; İİK'nun 65. maddesi hükümleri uyarınca gecikmiş itirazda bulunmuş ve takibin durdurulmasını istemiş, mahkemece tebligatın usulüne uygun olduğundan ve borca itirazında icra dairesine yapılacağından, davanın reddine karar verilmiş, hükmü borçlu taraf temyiz etmiştir.
+İİK'nun 65. maddesinde (Değişik: 18/2/1965 - 538/35 md.); "Borçlu kusuru olmaksızın bir mani sebebiyle müddeti içinde itiraz edememiş ise paraya çevirme muamelesi bitinceye kadar itiraz edebilir.
+Ancak borçlu, maniin kalktığı günden itibaren üç gün içinde, mazeretini gösterir delillerle birlikte itiraz ve sebeplerini ve müstenidatını bildirmeye..." hükmüne yer verilmiştir.
+Anılan hükmün uygulanabilmesi için borçluya tebligatın usulüne uygun olarak yapılmış olması, ancak muhatabın kendisinden kaynaklanmayan bir engel nedeniyle süresinde itiraz edememiş olması gerekir. Bir başka anlatımla gecikmiş itirazın ön koşulu usulüne uygun bir tebligatın varlığıdır.
+Somut olayda borçlunun itirazı, iş dolayısı ile ayın 2-3 haftasında ikametinin bulunduğu ilin dışında olduğunu, tebligatın şehir dışında iken yapıldığını belirterek gecikmiş itirazının kabulünü ve takibin durdurulmasını istemiştir.
+Borçlunun talebi kendisine gönderilen tebligatın usulsüzlüğü olmayıp, gecikmiş itiraz niteliğindedir. 6100 Sayılı HMK'nun 33.maddesi uyarınca hukuki tavsif hakime ait olduğundan, mahkemece borçlu tarafa gönderilen tebligatın usulüne uygun olduğunun anlaşılması halinde; borçlu tarafın itirazının İİK'nun 65. maddesi kapsamında değerlendirilerek sonuca gidilmesi gerekir iken, tebligatın usulüne uygun olduğundan bahisle itirazın reddi isabetsizdir.
+SONUÇ :Borçlunun temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK'nun 428. maddeleri uyarınca (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 03.03.2015 gününde oybirliğiyle karar verildi.
