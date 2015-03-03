@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2015/2820 E. , 2015/7756 K.
+
+"İçtihat Metni"Silahla hayati tehlike geçirecek şekilde kasten yaralama suçundan müşteki sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; Fatsa 1. Asliye Ceza Mahkemesiyle Ünye Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay Cumhuriyet Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+Ünye Ağır Ceza Mahkemesinin itiraz üzerine verdiği 03/09/2014 tarihli, 2014/664 Değişik İş sayılı kararın zımni görevsizlik kararı niteliğinde olduğu gözetilerek yapılan incelemede;
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Fatsa 1. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Ünye Ağır Ceza Mahkemesinin 03/09/2014 gün ve 2014/664 Değişik İş sayılı zımni GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 03/03/2014 tarihinde oybirliğiyle karar verildi.
