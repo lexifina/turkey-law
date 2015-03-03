@@ -1,0 +1,11 @@
+12. Hukuk Dairesi 2014/29573 E. , 2015/4486 K.
+
+"İçtihat Metni"İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki borçlu tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Alacaklı tarafından borçlu hakkında ... İcra Müdürlüğü'nün 2009/1959 E. sayılı dosyası ile ipoteğin paraya çevrilmesi yolu ile takip yapıldığı, borçlunun ise Korkuteli İcra Mahkemesi'ne başvurarak meskeniyet nedeniyle haczin kaldırılmasını istediği anlaşılmıştır.
+İİK'nun 4. maddesi gereğince takip hangi icra dairesinde başlamış ise bu takiple ilgili itiraz ve şikayetler takibin yapıldığı yer icra müdürlüğünün bağlı bulunduğu icra mahkemesinde çözümlenir. Bu husus, kamu düzenine ilişkin kesin yetki niteliğindedir. Yasadaki koşulların oluşması halinde, İİK'nun 79 ve 360. maddeleri, yetki ile ilgili istisnalardır.
+İİK.nun 79. maddesi gereğince; haczolunacak malların başka bir yerde bulunması halinde icra dairesi, malların bulunduğu yer icra dairesine talimat yazarak haczin yapılmasını ister. Bu halde, hacizle ilgili şikayetler, kendisine talimat yazılan icra dairesinin bağlı bulunduğu icra mahkemesince çözümlenir.
+İpoteğin paraya çevrilmesi yolu ile takipte haciz işlemi bulunmadığından İİK.nun 79. maddesinin uygulanma yeri yoktur. Bu durumda şikayeti inceleme yetkisi, İİK.nun 4. maddesi uyarınca asıl takibin yapıldığı İstanbul 10. İcra Müdürlüğü'nün bağlı olduğu icra mahkemesine ait olup, anılan yetki kamu düzenine ilişkin kesin yetki niteliğinde olduğundan mahkemece re'sen nazara alınmalıdır.
+O halde, mahkemece yetkisizlik kararı verilmesi gerekirken, işin esasının incelenerek yazılı şekilde hüküm tesisi isabetsizdir.
+SONUÇ : Mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca re'sen (BOZULMASINA), bozma nedenine göre borçlunun temyiz itirazlarının incelenmesine yer olmadığına, peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 03/03/2015 gününde oybirliğiyle karar verildi.
