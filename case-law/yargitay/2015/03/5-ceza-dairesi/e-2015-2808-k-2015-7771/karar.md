@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2015/2808 E. , 2015/7771 K.
+
+"İçtihat Metni"Soruşturma aşamasında 5651 sayılı Yasa uyarınca IP numarasına göre trafik bilgisinin tespiti talebi üzerine yapılan yargılama sırasında; İstanbul 2. Sulh Ceza Hakimliğiyle İstanbul 8. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, talebin niteliğine ve İstanbul 8. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen İstanbul 2. Sulh Ceza Hakimliğinin 01/09/2014 gün ve 2014/1322 Değişik İş sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 03/03/2015 tarihinde oybirliğiyle karar verildi.
