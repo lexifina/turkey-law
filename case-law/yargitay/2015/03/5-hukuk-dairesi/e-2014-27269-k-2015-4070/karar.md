@@ -1,0 +1,19 @@
+5. Hukuk Dairesi 2014/27269 E. , 2015/4070 K.
+
+"İçtihat Metni"MAHKEMESİ : Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki kamulaştırmasız el atılan taşınmaz bedelinin tahsili davasının husumetten reddine dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca ONANMASI hakkında Daireden çıkan kararı kapsayan 05.06.2014 gün ve 2014/3952 Esas - 2014/16148 Karar sayılı ilama karşı davacı vekilince verilen dilekçe ile karar düzeltilmesi istenilmiş olmakla dosyadaki belgeler okunup gereği görüşülüp düşünüldü:
+-K A R A R-
+Kamulaştırmasız el atılan taşınmaz bedelinin tahsili istemine ilişkin davada mahkemece davanın reddine dair verilen karar Dairemice onanmış, davacı vekilince karar düzeltme isteminde bulunulmuştur.
+Davacı vekilinin aşağıdaki bent kapsamı dışında kalan karar düzeltme istekleri yerinde değildir. Ancak;
+11.06.2013 tarihinde yürürlüğe giren 6487 sayılı Yasanın 21. maddesi ile 2942 sayılı Kamulaştırma Kanununun geçici 6. maddesinde yapılan değişiklik uyarınca görevsizlik kararı verildiği dikkate alınarak yargılama giderlerinin davacı üzerinde bırakılmasına ve Avukatlık Ücret Tarifesi'nin 7/3. bendi uyarınca vekalet ücretine hükmedilmemesi gerekirken davalılar lehine vekalet ücretine hükmedildiği anlaşıldığından, davacı vekilinin karar düzeltme isteminin kabulüne, Dairemizin 05.06.2014 tarih ve 2014/3952-16148 sayılı onama ilamının kaldırılmasına karar verildikten sonra işin esasının incelenmesinde;
+Dava kamulaştırmasız el atılan taşınmaz bedelinin tahsili istemine ilişkindir.
+Mahkemece, idari yargının görevinde olduğundan bahisle davanın görev nedeniyle usulden reddine, karar verilmiş; hüküm, davacı vekilince temyiz edilmiştir.
+Yapılan yargılama sırasında dava konusu taşınmazın imar planında yol olarak ayrıldığı ancak, davalı idarelerce fiilen el atılmadığı anlaşılmıştır.
+11.06.2013 tarihinde yürürlüğe giren 6487 sayılı Yasanın 21. maddesi ile Kamulaştırma Kanununun geçici 6. maddesinde yapılan değişiklik ile; “Uygulama imar planlarında umumi hizmetlere ve resmî kurumlara ayrılmak suretiyle veya ilgili kanunların uygulamasıyla tasarrufu kısıtlanan taşınmazlar hakkında, 3/5/1985 tarihli ve 3194 sayılı İmar Kanununda öngörülen idari başvuru ve işlemler tamamlandıktan sonra idari yargıda dava açılabilir. Bu madde hükümleri karara bağlanmamış veya kararı kesinleşmemiş tüm davalara uygulanır.” hükmü getirilmiştir.
+Öte yandan Anayasa Mahkemesi’nin 25.09.2013 gün 2013/93 Esas, 2013/101 Karar sayılı ilamında da; “Kamulaştırmasız el atmadan söz edilebilmesi için taşınmaz zilyetliğinin idareye geçmesi ve taşınmazın fiilen kamu hizmetine tahsis edilmiş olması gerektiği; imar kısıtlamalarında taşınmazın zilyetliğinin malikte kalmaya devam etmekte olup, yalnızca malikin tasarruf yetkisinin, ilgili mevzuattan kaynaklanan bazı kısıtlamalara maruz kaldığı, bu nedenle imar kısıtlamalarından kaynaklanan tazminat davalarının idari yargıda açılabileceği” kabul edilmiştir.
+Açıklanan nedenlerle, yargı yolu bakımından mahkemenin görevsizliği nedeniyle davanın usulden reddine karar verilmesinde bir isabetsizlik görülmemiştir. Ancak;
+11.06.2013 tarihinde yürürlüğe giren 6487 sayılı Yasanın 21. maddesi 2942 sayılı Kamulaştırma Kanununun geçici 6. maddesinde yapılan değişiklik uyarınca görevsizlik kararı verildiği dikkate alınarak yargılama giderlerinin davacı üzerinde bırakılmasına ve Avukatlık Asgari Ücret Tarifesi'nin 7/3. bendi uyarınca vekalet ücretine hükmedilmemesi gerekirken yazılı şekilde karar verilmesi,
+Doğru değilse de, bu yanılgının giderilmesi yeniden yargılama yapılmasını gerektirmediğinden;
+Gerekçeli kararın hüküm fıkrasının vekalet ücretine ilişkin 5. ve 6. bentlerin hükümden tamamen çıkartılmasına,
+Hükmün böylece DÜZELTİLEREK ONANMASINA, davacıdan peşin alınan karar düzeltme harcı ile temyiz harçlarının istenildiğinde iadesine ve temyize başvurma harcının Hazineye irad kaydedilmesine, 03.03.2015 gününde oybirliğiyle karar verildi.
