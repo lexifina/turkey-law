@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2015/2496 E. , 2015/1661 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ : KULLANIM KADASTROSU
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Dairemizin 21.11.2014 tarih ve 2014/10247-13613 sayılı geri çevirme kararının gerekleri tam olarak yerine getirilmemiştir. Geri çevirme kararında istenen kayıt ve belgeler sadece Tapu Müdürlüğünden sorulmuş ve cevaben ilgili kayıtların Kadastro Müdürlüğünden sorulması gerektiği belirtildiği halde gereği yerine getirilmemiştir. Bu nedenle; dava konusu 75 parsel sayılı taşınmazla ilgili olarak 3402 sayılı Yasa'ya 5831 sayılı Yasa'nın 8. maddesi ile eklenen Ek 4. maddesi uyarınca herhangi bir çalışma yapılıp yapılmadığı ve 2/B kapsamında kalıp kalmadığı tespit edilerek varsa bu kapsamdaki tutanak, tapu kaydı, güncelleme tutanakları, askı ilanları, güncelleme listeleri gibi tüm belgelerin onaylı örneklerinin Kadastro Müdürlüğünden de sorulmak suretiyle varsa getirtilip dosyaya konulması, yine güncelleme çalışması yapılmamış olması halinde de durumun yazı ile bildirilmesinin istenmesi, geri çevirme kararı gereğinin yerine getirilip getirilmediğinin bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliğin tamamlanıp, bundan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 03.03.2015 gününde oybirliğiyle karar verildi.
