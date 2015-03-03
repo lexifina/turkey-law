@@ -1,0 +1,10 @@
+11. Ceza Dairesi 2014/13797 E. , 2015/23004 K.
+
+"İçtihat Metni"MAHKEMESİ : Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : Mahkumiyet
+
+Adli emanetin 2008/3790 sırasında kayıtlı suçun konusunu oluşturan sahte nüfus cüzdanı üzerinde yapılan gözlemde, sahteciliğin ilk nazarda ve kolaylıkla fark edilemeyecek nitelikte olması nedeniyle iğfal kabiliyetinin haiz olduğu ve sanığın suçunu açıkça ikrar ettiğinin anlaşılması karşısında, tebliğnamedeki bu yöne ilişen bozma düşüncesine iştirak edilmemiştir.
+Yapılan duruşmaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma sonuçlarına uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre sanık müdafiinin yerinde görülmeyen sair temyiz itirazlarının reddine; ancak:
+Sanığın suç tarihi itibariyle adli sicil kaydının bulunmaması ve kişilik özellikleri ve duruşmadaki tutum ve davranışları irdelenerek yeniden suç işleyip işlemeyeceği hususunda ulaşılacak kanaate göre, hükmün açıklanmasının geri bırakılmasının gerekip gerekmediğine karar verilmesi gerekirken, CMK'nun 231/6. maddesindeki objektif ve subjektif koşullar değerlendirilmeksizin, yakalama kararı ile savunması alınan ve yokluğunda yargılama yapılan sanığın olumsuz kişilik özelliklerinin ve davranışlarının nasıl saptandığı açıklanmadan, hangi somut veri ve olgulara dayanıldığı gösterilmeden "...kişiliğine, sosyal ve ekonomik durumuna, yargılama sürecinde duyduğu pişmanlığa ve yargılama sürecinde gösterdiği pişmanlık dolayısı ile tekrar suç işlemeyeceği hususunda kanaat oluşmadığı, suçlunun kişiliği ile duruşmadaki tutum ve davranışları göz önünde bulundurularak yeniden suç işlemeyeceği hususunda kanaate varılamadığı.." şeklindeki soyut, yasal ve yeterli olmayan gerekçelerle TCK'nun 50, 51, CMK'nun 231/5. maddelerinin uygulanmasına yer olmadığına karar verilmesi,
+Yasaya aykırı ve sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 03.03.2015 gününde oybirliğiyle karar verildi.
