@@ -1,0 +1,12 @@
+3. Ceza Dairesi 2014/34062 E. , 2015/7823 K.
+
+"İçtihat Metni"Tebliğname No : 3 - 2014/130661
+MAHKEMESİ : Konya(Kapatılan) 6. Sulh Ceza Mahkemesi
+TARİHİ : 13/02/2014
+NUMARASI : 2013/1009 (E) ve 2014/92 (K)
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü;
+Yerinde görülmeyen diğer temyiz itirazlarının reddine, ancak;
+Sanık hakkında tekerrür hükümleri uygulanırken, 5275 sayılı Kanunun 108/2 ve 5237 sayılı TCK'nin 58/7. maddeleri dikkate alınarak, tekerrüre esas mahkûmiyetlerden en ağır cezayı içeren Konya 2. Sulh Ceza Mahkemesinin 05/01/2010 tarihinde kesinleşmiş, 10/12/2009 tarih ve 2009/459 esas 2009/1611 karar sayılı ilamı ile 5237 sayılı TCK'nin 86/2, 86/3-a, 29, 62, 58, 51/1, ve 51/3 maddeleri gereğince hükmolunan 2 ay 15 gün hapis cezasına ilişkin mahkûmiyet hükmünün tekerrüre esas alınması gerektiği gözetilmeden, Konya 5. Sulh Ceza Mahkemesinin 07/02/2013 tarihinde kesinleşmiş, 10/01/2013 tarih ve 2011/476 esas 2013/6 karar sayılı ilamı ile hükmolunan 500 TL adli para cezasının tekerrüre esas alınması,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten 5320 sayılı Kanunun 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK’un 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılamayı gerektirmediğinden 1412 sayılı CMUK'un 322. maddesi gereğince, hüküm fıkrasının sanık hakkında tekerrür hükümlerinin uygulanmasına ilişkin bendinin karar metninden çıkarılarak yerine "Sanığın Konya 2. Sulh Ceza Mahkemesinin 05/01/2010 tarihinde kesinleşmiş, 10/12/2009 tarih ve 2009/459 esas 2009/1611 karar sayılı ilamı ile 5237 sayılı TCK'nin 86/2, 86/3-a, 29, 62, 58, 51/1 ve 51/3 maddeleri gereğince hükmolunan 2 ay 15 gün hapis cezasına ilişkin tekerrüre esas sabıkası bulunduğundan, sanığın cezasının 5237 sayılı TCK'nin 58/6. maddesi uyarınca mükerrirlere özgü infaz rejimine göre çektirilmesine, cezanın infazından sonra sanık hakkında denetimlik serbestlik tedbiri uygulanmasına, tekerrüre esas alınan ceza açısından kazanılmış hak nedeniyle 5275 sayılı Kanunun 108/2. maddesi yönünden Konya 5. Sulh Ceza Mahkemesinin 07/02/2013 tarihinde kesinleşmiş, 10/01/2013 tarih ve 2011/476 esas 2013/6 karar sayılı ilamı ile hükmolunan 500 TL adli para cezasının cezasının dikkate alınmasına" ibaresinin eklenmesi suretiyle, hükmün DÜZELTİLEREK ONANMASINA, 03.03.2015 gününde oybirliğiyle karar verildi.
