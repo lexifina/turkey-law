@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2015/2805 E. , 2015/7757 K.
+
+"İçtihat Metni"Silahla yaralama, ruhsatsız ateşli silahlarla mermileri satın alma veya taşıma veya bulundurma, hakaret suçlarından sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; Pasinler Asliye Ceza Mahkemesiyle Erzurum 1. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Pasinler Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Erzurum 1. Ağır Ceza Mahkemesinin 02/09/2014 gün ve 2014/239 E. 2014/198 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 03/03/2015 tarihinde oybirliğiyle karar verildi.
