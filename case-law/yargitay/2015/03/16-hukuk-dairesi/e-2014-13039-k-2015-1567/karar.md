@@ -1,0 +1,8 @@
+16. Hukuk Dairesi 2014/13039 E. , 2015/1567 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+DAVA TÜRÜ : KADASTRO
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca duruşmalı olarak incelenmesi istenilmekle; duruşma için belli edilen gün ve saatte temyiz eden ... vekili Avukat ..... ve Avukat ....... ile aleyhine temyiz istenilen ..., ..., ... ve ..... geldiler. Gelenlerin yüzlerine karşı duruşmaya başlandı. Tarafların sözlü açıklamaları dinlendikten sonra duruşmanın bittiği bildirildi. Süresi içinde inceleme raporu ve dosyadaki belgeler okundu. GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında ..... Köyü çalışma alanında bulunan 117 ada 12, 177 ada 1, 196 ada 8, 17, 19 ve 20 parsel sayılı sırasıyla 8.124.71, 5.890.50, 2.415.38, 28.18, 1.354.20 ve 1.219.10 metrekare yüzölçümündeki taşınmazlar miras yoluyla gelen hak, paylaşma ve kazandırıcı zamanaşımı zilyetliğine dayanılarak davalılar adına tespit edilmiştir. Davacı ... miras yoluyla gelen hakka ve kazandırıcı zamanaşımı zilyetliğine dayanarak çekişmeli taşınmazların tespitinin iptali ile murisi .... mirasçıları adına tescili istemiyle dava açmıştır. Mahkemece yapılan yargılama sonunda davanın reddine, çekişmeli taşınmazların tespit gibi tapuya tesciline karar verilmiş; hüküm, davacı ... vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı bakiye temyiz karar harcının temyiz edenden alınmasına, 03.03.2015 gününde oybirliği ile karar verildi.
