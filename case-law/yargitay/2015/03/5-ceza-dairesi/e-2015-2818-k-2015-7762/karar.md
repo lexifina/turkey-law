@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2015/2818 E. , 2015/7762 K.
+
+"İçtihat Metni"Dolandırıcılık, alenen hakaret suçlarından sanık ...'in yapılan yargılanması sırasında; Bartın Asliye Ceza Mahkemesiyle Bartın Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Bartın Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Bartın Ağır Ceza Mahkemesinin 20/06/2014 gün ve 2014/100 E. 2014/122 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 03/03/2015 tarihinde oybirliğiyle karar verildi.
