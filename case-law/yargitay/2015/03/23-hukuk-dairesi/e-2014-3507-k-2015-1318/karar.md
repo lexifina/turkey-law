@@ -1,0 +1,9 @@
+23. Hukuk Dairesi 2014/3507 E. , 2015/1318 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki asıl ve birleşen tapu iptali ve tescil davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı asıl ve birleşen davaların reddine yönelik olarak verilen hükmün asıl ve birleşen davalarda davacı vekilince duruşmalı olarak temyiz edilmesi üzerine ilgililere çağrı kağıdı gönderilmişti. Belli günde asıl ve birleşen davalarda davacı vekilleri Av. ...ve Av. ... ile asıl ve birleşen davalarda davalılardan .... (Eski Unvanı: ...) Vek. Av. ... ile ... ve ... Şubesi vekili Av. ...'in gelmiş olmalarıyla duruşmaya başlanarak hazır bulunanların sözlü açıklamaları dinlenildikten ve temyiz dilekçesinin süresinde olduğu anlaşıldıktan sonra dosya incelendi, gereği konuşulup düşünüldü.
+- KARAR -
+1- Heyetçe incelenmesine gerek görülen ve gerekçeli kararın 6. sayfasında belirtilen, davacı ve ... Tarafından, ...aleyhine açılan ... Asliye Ticaret Mahkemesi'nin 2012/267 Esas sayılı dosyasının, aslı veya tamamının okunaklı, onaylı ve dizi pusulasına bağlanmış bir örneğinin ilgili mahkemesinden,
+2- Davacı kooperatifin kuruluş aşamasından itibaren tüm genel kurul tutanakları, genel kurullara katılan ortaklara ilişkin ortakları gösteren listeler, kuruluş aşamasından itibaren dönem dönem görev yapan tüm yönetim ve denetim kurulu üyeleri ile görev dönemlerinin, kooperatife ait genel kurul tutanaklarının ve ticaret sicilinde tescil ve ilanına ilişkin taleplerin kim tarafından yapıldığı ile dayanak belgelerinin okunaklı ve onaylı birer suretinin ilgili ticaret sicil müdürlüğünden, getirtilerek temyiz incelemesi yapılmak üzere Dairemize gönderilmesi için dosyanın yerel mahkemesine geri çevrilmesi gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle,dosyanın yerel mahkemesine GERİ ÇEVRİLMESİNE, 03.03.2015 tarihinde oybirliğiyle karar verildi.
