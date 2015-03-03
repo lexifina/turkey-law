@@ -1,0 +1,8 @@
+16. Hukuk Dairesi 2014/13040 E. , 2015/1568 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ : TAPU İPTALİ VE TESCİL
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca duruşmalı olarak incelenmesi istenilmekle; duruşma için belli edilen gün ve saatte temyiz eden ... vekili Avukat ..... geldi. Aleyhine temyiz istenilen taraftan gelen olmadı. Gelenin yüzüne karşı duruşmaya başlandı. Sözlü açıklamaları dinlendikten sonra duruşmanın bittiği bildirildi. Süresi içinde inceleme raporu ve dosyadaki belgeler okundu. GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sonucunda ........ Köyü çalışma alanında bulunan 29 parsel sayılı 15.184 metrekare yüzölçümündeki taşınmaz vergi kaydı, satın alma ve kazandırıcı zamanaşımı zilyetliği nedeniyle dava dışı ...... adına tespit ve 31.12.1974'de tescil edilmiş, 16.11.2009'da kayden davalı ...'e satılmıştır. Davacı ... 05.11.2009 tarihinde bağışlama ve kazandırıcı zamanaşımı zilyetliğine dayanarak taşınmazın bir bölümünün tapu kaydının iptali ve adına tescil istemiyle dava açmıştır. Mahkemece yapılan yargılama sonunda davanın 3402 sayılı Kadastro Kanunu’nun 12/3. maddesinde yazılı 10 yıllık hak düşürücü sürenin geçmiş olması nedeniyle reddine karar verilmiş; hüküm, davacı ... vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, toplanan delillere, kararda yazılı gerektirici nedenlere ve kadastro tespitinin kesinleştiği tarih ile dava tarihi arasında 3402 sayılı Kadastro Kanunu'nun 12/3. maddesinde yazılı 10 yıllık hak düşürücü süre geçmiş bulunduğuna göre, yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı bakiye temyiz karar harcının temyiz edenden alınmasına, 03.03.2015 gününde oybirliği ile karar verildi.
