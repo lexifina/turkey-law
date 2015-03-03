@@ -1,0 +1,9 @@
+12. Hukuk Dairesi 2014/29907 E. , 2015/4707 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki şikayetçi tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Tapu Kanunu'nun 26. maddesi ve TMK'nun 1009. maddesi uyarınca kişisel hak mahiyetinde olan satış vaadi sözleşmesine dayalı hak, tapu kaydına işlenmekle ayni etkinlik ve aleniyet kazanır. Tapu Kanunu'nun 26. maddesine göre bu hak 5 yıl süreyle 3.kişilere bu kapsamda şerh sonrası haciz koyan alacaklılara karşı ileri sürülebilir.
+Somut olayda; borçlu ...'in noterlikçe yapılan satış vaadi sözleşmesi ile ...'ye, şikayet konusu taşınmaz hisselerinin satışını vadettiği ve bu satış vaadi sözleşmesinin tapu kaydına 23.09.2013 tarihinde şerh verildiği, şikayetçi tarafından 06.02.2014 tarihinde ve 5 yıllık süre içerisinde tapu maliki takip borçlusu tarafından şikayetçiye devredildiği, 21.10.2013 tarihinde haciz konulduğu görülmüştür.
+Bu durumda, satış vaadi şerhinden sonra konulan haciz lehine şerh konulan kişiye karşı ileri sürülemeyeceğinden ve şerh sonrası 5 yıllık süre içerisinde tapuda taşınmazı devreden şikayetçinin haczin kaldırılması yönündeki şikayetin mahkemece kabulü ile icra müdürlüğünce tapu kaydına konulan haciz şerhinin kaldırılmasına karar verilmesi gerekirken, yazılı gerekçe ile şikayetin reddine karar verilmesi isabetsizdir.
+SONUÇ : Şikayetçinin temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 03.03.2015 gününde oybirliğiyle karar verildi.
