@@ -1,0 +1,8 @@
+12. Hukuk Dairesi 2015/2168 E. , 2015/4534 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının temyizine ilişkin dilekçenin reddini mutazammın 13/10/2014 tarih, 2014/23123 Esas - 2014/23343 Karar sayılı daire ilamının müddeti içinde tashihen tetkiki alacaklı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Borçlu vekili, müvekkilinin 3. kişinin borcu için sadece ipotek verdiğini, kredi sözleşmesine kefil olmadığını buna rağmen hakkında rehin açığı belgesi düzenlendiğini belirterek, rehin açığı belgesinin iptalini talep etmiş, mahkemece istemin kabulüne karar verilmiştir.
+İcra mahkemesi kararının, içerik itibariyle İİK.nun 363. maddesi gereğince temyizinin kabil olduğu, buna rağmen Dairemizce, mahkeme kararının kesin olduğundan bahisle, temyiz isteminin reddine ilişkin kararın maddi hataya dayalı olduğu anlaşılmakla, Dairemizin 13/10/2014 tarih ve 2014/23123-23343 E.K. sayılı ilamının kaldırılmasına oybirliği ile karar verilerek temyiz incelemesine geçildi.
+Tarafların karşılıklı iddia ve savunmalarına, dayandıkları belgelere, temyiz olunan kararda yazılı gerekçelere göre yerinde bulunmayan temyiz itirazlarının reddiyle usul ve kanuna uygun mahkeme kararının İİK. 366. ve HUMK. 438. maddeleri uyarınca (ONANMASINA), 25,20 TL onama harcı temyiz edenden alındığından başkaca harç alınmasına mahal olmadığına, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 03/03/2015 gününde oybirliğiyle karar verildi.
