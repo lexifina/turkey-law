@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2015/3133 E. , 2015/7890 K.
+
+"İçtihat Metni"Nitelikli hırsızlık suçundan sanıklar ... ve ...'ın yapılan yargılanmaları sırasında; Kınık Asliye Ceza Mahkemesiyle Bergama Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Kınık Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Bergama Ağır Ceza Mahkemesinin 01/10/2014 gün ve 2014/153 E. 2014/178 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 04/03/2015 tarihinde oybirliğiyle karar verildi.
