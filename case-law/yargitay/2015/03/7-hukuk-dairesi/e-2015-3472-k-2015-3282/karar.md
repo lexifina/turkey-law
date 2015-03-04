@@ -1,0 +1,24 @@
+7. Hukuk Dairesi 2015/3472 E. , 2015/3282 K.
+
+"İçtihat Metni"Mahkemesi : Diyarbakır 1. İş Mahkemesi
+Tarihi : 04/10/2013
+Numarası : 2012/893-2013/778
+
+Taraflar arasındaki alacak davasının yapılan yargılaması sonunda; hüküm taraflarca süresi içinde temyiz edilmiş, davacı vekili tarafından duruşma istenilmiş ise de; HUMK'nun 438.maddesi gereğince duruşma isteğinin miktardan reddine ve incelemenin evrak üzerinde yapılmasına karar verildikten sonra dosya incelendi, gereği görüşüldü;
+1.Dosyadaki yazılara, hükmün Dairemizce de benimsenmiş bulunan yasal ve hukuksal gerekçeleriyle dayandığı maddi delillere ve özellikle bu delillerin takdirinde bir isabetsizlik görülmemesine göre davalının tüm, davacının aşağıdaki bendin kapsamı dışında kalan temyiz itirazlarının reddine,
+2.Davacı vekili, davacının Ocak 2005-30/08/2012 tarihleri arasında çalıştığını, iş sözleşmesinin haksız feshedildiğini iddia ederek kıdem ve ihbar tazminatı ile fazla çalışma, ulusal bayram genel tatil ve yıllık izin alacaklarının tahsilini talep etmiştir.
+Davalı davanın reddine karar verilmesini istemiştir.
+Mahkemece davanın kısmen kabulüne karar verilmiştir.
+Taraflar arasında işçinin ödenmeyen işçilik hakları sebebiyle iş sözleşmesini haklı olarak feshedip feshetmediği uyuşmazlık konusudur.
+İşçinin emeğinin karşılığı olan ücret işçi için en önemli hak, işveren için en temel borçtur. 4857 sayılı İş Kanununun 32'nci maddesinin dördüncü fıkrasında, ücretin en geç ayda bir ödeneceği kurala bağlanmıştır. 5953 sayılı Basın İş Kanununun 14'üncü maddesinin aksine, 4857 sayılı Yasada ücretin peşin ödeneceği yönünde bir hüküm bulunmamaktadır. Buna göre, aksi bireysel ya da Toplu İş Sözleşmesinde kararlaştırılmadığı sürece işçinin ücreti bir ay çalışıldıktan sonra ödenmelidir.
+
+Ücreti ödenmeyen işçinin, bu ücretini işverenden dava ya da icra takibi gibi yasal yollardan talep etmesi mümkündür.
+1475 sayılı Yasa döneminde, toplu olarak hareket etmemek ve kanun dışı grev kapsamında sayılmamak kaydıyla 818 Sayılı Borçlar Kanununun 81'inci maddesi uyarınca ücreti ödeninceye kadar iş görme edimini ifa etmekten, yani çalışmaktan kaçınabileceği kabul edilmekteydi. 01.07.2012 tarihinde yürürlüğe giren 6098 sayılı Türk Borçlar Kanunu’nun 97'inci maddesinde de benzer bir düzenleme yer almaktadır. 4857 sayılı İş Kanununda ise ücret daha fazla güvence altına alınmış ve işçi ücretinin yirmi gün içinde ödenmemesi durumunda, işçinin iş görme edimini yerine getirmekten kaçınabileceği açıkça düzenlenmiş, toplu bir nitelik kazanması halinde dahi bunun kanun dışı grev sayılamayacağı kurala bağlanmıştır.
+Ücreti ödenmeyen işçinin alacağı konusunda takibe geçmesi ya da ücreti ödeninceye kadar iş görme edimini yerine getirmekten kaçınması, iş ilişkisinin devamında bazı sorunlara yol açabilir. Bu bakımdan, işverenle bir çekişme içine girmek istemeyen işçinin, haklı nedene dayanarak iş sözleşmesini feshetme hakkı da bulunmaktadır. Ücretin hiç ya da bir kısmının ödenmemiş olması bu konuda önemsizdir.
+Ücretin ödenmediğinden söz edebilmek için işçinin yasa ya da sözleşme ile belirlenen ücret ödenme döneminin gelmiş olması ve işçinin bu ücrete hak kazanması gerekir.
+4857 sayılı İş Kanununun 24'üncü maddesinin (II) numaralı bendinin (e) alt bendinde sözü edilen ücret, geniş anlamda ücret olarak değerlendirilmelidir. İkramiye, prim, yakacak yardımı, giyecek yardımı, fazla mesai, hafta tatili, genel tatil ücreti gibi alacakların ödenmemesi durumunda da işçinin haklı fesih imkânı bulunmaktadır.
+İşçinin ücretinin işverenin içine düştüğü ödeme güçlüğü nedeniyle ödenememiş olmasının sonuca bir etkisi yoktur. İşçinin, ücretinin bir kısmını Yasanın 33 üncü maddesinde öngörülen ücret garanti fonundan alabilecek olması da işçinin fesih hakkını ortadan kaldırmaz.
+Bireysel veya toplu iş sözleşmesinden kaynaklanan aynî yardımların yerine getirilmemesi de (erzak ve kömür yardımı gibi) bu madde kapsamında değerlendirilmeli ve işçinin “haklı fesih” hakkı bulunduğu kabul edilmelidir.
+İşçinin sigorta primlerinin hiç yatırılmaması veya eksik bildirilmesi, sosyal güvenlik hakkını ilgilendiren bir durum olsa da 4857 sayılı İş Kanunu döneminde de devam etmekte olup, sigorta primlerinin hiç yatırılmaması, eksik yatırılması veya düşük ücretten yatırılması hallerinde de işçinin haklı fesih imkânı vardır.
+Somut olayda, davacı 30/08/2012 tarihi itibariyle işyerine gelmeyerek iş akdini eylemli olarak feshetmiştir. Davacının fazla çalışma ve ulusal bayram genel tatil alacağının bulunduğu tespit olunmuştur. Bu durumda davacının haklı nedenle iş akdini eylemli olarak feshettiği kabul edilerek kıdem tazminatı talebinin kabulü gerekirken tümden reddine karar verilmesi hatalı olup bozmayı gerektirmiştir.
+SONUÇ: Temyiz olunan kararın, yukarıda yazılı nedenle BOZULMASINA, peşin alınan temyiz harcının istek halinde davacıya iadesine, aşağıda yazılı temyiz harcının davalıya yükletilmesine, 04/03/2015 gününde oybirliğiyle karar verildi.
