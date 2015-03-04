@@ -1,0 +1,9 @@
+8. Ceza Dairesi 2014/26276 E. , 2015/12988 K.
+
+"İçtihat Metni" Kişisel verileri hukuka aykırı olarak ele geçirme suçundan sanık ... hakkında 08.06.2010 tarihli verilen hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanmasına ve 5237 sayılı TCK.nun 136/1. madde ve fıkrası uyarınca hükümlülüğüne dair; Asliye Ceza Mahkemesinin 06.11.2012 gün, 2012/546 esas, 2012/594 karar sayılı hükmün süresi içinde Yargıtay'ca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı C.Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+
+Gereği görüşülüp düşünüldü:
+Yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin soruşturma sonucunda oluşan inanç ve takirine, suçun oluşumuna ve niteliğine uygun kabule, hukuka uygun, yasal ve yeterli olarak açıklanan gerekçeye göre sanığın, temyiz itirazlarının reddine, ancak;
+1- Şikayetçinin eski arkadaşı olan sanığın, şikayetçiye ait ve adreslerine girerek şifrelerini değiştirmek suretiyle bir ay boyunca kullanıp şikayetçinin kullanmasına engel olmak, tüm etkinliklerini ve resimlerini silmek, çeşitli resimler eklemekten ibaret eyleminin, TCK.nun 244/2. maddesinde düzenlenen suçu oluşturacağı gözetilmeden, yazılı şekilde karar verilmesi,
+2- Kabule göre de; denetim süresi içerisinde kasten yeni bir suç işlenmesi nedeniyle açıklanan hükümde, CMK.nun 231/11. maddesine aykırı olarak hapis cezasının adli para cezasına çevrilmesi,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nun 321 ve 326/son maddeleri uyarınca kazanılmış hak saklı kalmak kaydıyla (BOZULMASINA), 04.03.2015 gününde oybirliğiyle karar verildi.
