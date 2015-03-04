@@ -1,0 +1,11 @@
+7. Ceza Dairesi 2014/11421 E. , 2015/12051 K.
+
+"İçtihat Metni"Asliye Ceza Mahkemesi
+SUÇ : 5607 Sayılı Yasaya Muhalefet
+HÜKÜM : Hükümlülük, erteleme, müsadere
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Katılan Gümrük İdaresi vekili hakim tarafından görülerek 08.05.2012 günü havale edilen ve yetkili merciin olurunu içeren dilekçesi ile temyizden vazgeçtiğinden sanığın temyiz istemine yönelik yapılan incelemede;
+Sanığın işyerinde çok sayıda puro tütünü, sigara ve makaron tabir edilen boş filtreli sigara kağıdı ele geçirildiği halde, 30.05.2011 ve 28.12.2011 tarihlerinde düzenlenen iddianamelerde sadece 49 paket bandrolsüz sigara hakkında dava açılmıştır. Yabancı menşeili, yurda yasal olmayan yollardan giren ve ticari mahiyette olan makaronlar 5607 sayılı Yasanın 3/5.maddesi kapsamında değerlendirilmesi gerektiğinden makoron tabir edilen boş filtreli sigara kağıdı hakkında zamanaşımı süresi içinde dava açılması mümkün görülmüştür.
+Uyap kayıtlarında yapılan incelemeye göre, sanık hakkında 04.03.2011 suç tarihli benzer eylem nedeni ile Cumhuriyet Başsavcılığı tarafından 08.03.2011 tarihinde iddianame tanzim edildiği ve Asliye Ceza Mahkemesince yapılan yargılama sonucunda 09.06.2011 gün ve 2011/118-2011/226 sayılı kararla verilen mahkumiyet hükmünün sanık tarafından temyizi üzerine dairemizin 27.03.2014 gün ve 2013/19911 Esas- 2014/6172 Karar sayılı ilamı ile düzeltilerek onanmasına karar verildiği gözetilerek, sanığın eylemlerinin aynı suç işleme kararı icrası kapsamında kalıp kalmadığı ve TCK'nın 43/1.maddesinin uygulanıp uygulanmayacağının belirlenmesi bakımından, anılan dosyanın getirtilip incelenmesi ve ilgili belge örneklerinin dosya arasına konulmasından sonra tüm delillerin birlikte değerlendirilerek sonucuna göre hüküm kurulması gerektiğinin gözetilmesinin gerekmesi,
+Bozmayı icap ettirmiş , sanığın temyiz itirazları bu itibarla yerinde görüldüğünden, sair yönleri incelenmeyen hükmün 5320 sayılı Yasa'nın 8/1.maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321.maddesi uyarınca isteme aykırı olarak BOZULMASINA, 04.03.2015 gününde oybirliğiyle karar verildi.
