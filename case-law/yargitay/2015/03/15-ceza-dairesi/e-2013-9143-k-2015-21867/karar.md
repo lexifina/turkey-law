@@ -1,0 +1,12 @@
+15. Ceza Dairesi 2013/9143 E. , 2015/21867 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hizmet nedeniyle güveni kötüye kullanma
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+Güveni kötüye kullanma suçunun oluşabilmesi için; failin bir malın zilyedi olması,malın iade edilmek veya belirli bir şekilde kullanmak üzere faile rızayla tevdi ve teslim edilmesi,failin kendisine verilen malı,veriliş gayesinin dışında,zilyedi olduğu malda malikmiş gibi satması, rehnetmesi tüketmesi,değiştirmesi veya bozması ve benzeri şekillerde tasarrufta bulunması ya da devir olgusunu inkar etmesi şeklinde, kendisine veya başkasına yarar sağlaması gerekmektedir.
+Katılanın eşinin trafik kazasında hayatını kaybetmesi nedeniyle ... Sigorta şirketi tarafından katılan ve ailesine 30.000 TL vefat tazminatı ödenmesine karar verildiği, katılanın sigorta işlemlerini takip ve parayı tahsil etmesi için... Sigorta Aracılık Hizmetleri isimli şirkette çalışan sanığa 27/11/2008 tarihinde vekaletname verdiği, sanığın vekaletnameye istinaden, ... Sigorta şirketi tarafından yatırılan 30.000 TL paranın kendi hesabına ödenmesini sağladığı ve katılana 1.250 TL ile 2.350 TL olmak üzere iki defa ödeme yaptıktan sonra geri kalan parayı ödemediği, bu suretle sanığın hizmet nedeniyle güveni kötüye kullanma suçunu işlediğinin iddia edildiği olayda; sanık beyanı, katılan ve tanık ifadeleri, banka ve sigorta şirketi yazıları ile tüm dosya kapsamına göre, sanığın mahkumiyetine yönelik kabulde isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre sanığın yerinde görülmeyen sair temyiz itirazlarının reddine, ancak;
+Sanık hakkında 5237 sayılı TCK'nın 155/2 maddesi gereğince 2 yıl hapis cezası belirlendikten sonra, “sanığa verilen 2 ay hapis cezasının ertelenmesine” denilmek suretiyle maddi hata yapılması,
+Bozmayı gerektirmiş, sanık müdafilerinin temyiz itirazları bu nedenlerle yerinde görülmüş olduğundan, hükmün 5320 sayılı Kanun'un 8. maddesi uyarınca uygulanması gereken CMUK'nın 321.maddesi gereğince BOZULMASINA; fakat, bu aykırılığın yeniden duruşma yapılmaksızın aynı Kanun'un 322.maddesi uyarınca düzeltilmesi mümkün bulunduğundan; hükmün ilgili kısmına hükmün ilgili kısmından “2 ay” ibaresi çıkartılarak yerine “2 yıl” ibaresi eklenmek suretiyle hükmün DÜZELTİLEREK ONANMASINA, 04/03/2015 tarihinde oybirliğiyle karar verildi.
