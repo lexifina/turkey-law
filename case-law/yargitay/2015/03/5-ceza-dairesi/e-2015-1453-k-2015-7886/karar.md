@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2015/1453 E. , 2015/7886 K.
+
+"İçtihat Metni"Silahlı terör örgütü kurmak ve yönetmek, terör örgütünün propagandasını yapmak, 2911 sayılı Kanuna muhalefet suçlarından sanık ...'in yapılan yargılanması sırasında; İstanbul 10. Ağır Ceza Mahkemesiyle Kocaeli 2. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve İstanbul 10. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Kocaeli 2. Ağır Ceza Mahkemesinin 11/06/2014 gün ve 2014/104 E. 2014/207 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 04/03/2015 tarihinde oybirliğiyle karar verildi.
