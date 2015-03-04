@@ -1,0 +1,8 @@
+2. Ceza Dairesi 2015/3240 E. , 2015/4465 K.
+
+"İçtihat Metni"MAHKEMESİ : Asliye Ceza Mahkemesi
+SUÇ : Karşılıksız yararlanma
+
+Dosya incelenerek gereği düşünüldü;
+Sanıkların işyerinde kayıtsız sayaç ile elektrik kullandığına dair tutanak düzenlenmiş olması karşısında; kuruma kaydı bulunmayan sayacın kullanıcısı tarafından istenildiği zaman değiştirilmesinin mümkün olduğu da dikkate alınarak, sanıkların tüketim miktarının belirlenmesini engelleyecek şekilde sayaca müdahale edip etmediğinin tespiti açısından; sanıkların tutanağa konu işyerini ne zamandan beri işlettikleri konusunda kolluk araştırması yaptırılarak kaçak elektrik kullanım süresi tespit edildikten sonra, mahallinde bilirkişi marifetiyle keşif yapılarak, kurulu güç tespit edilip, abonesiz dönemde normal kullanıma göre tüketebileceği ortalama elektrik miktarı bilirkişiye hesaplattırılarak, kayıtsız sayaçtan geçirilen tüketim miktarıyla uyumlu olup olmadığına dair bilirkişiden rapor alınıp, sanıkların karşılıksız yararlanma kastıyla hareket edip etmediği belirlenerek, suçun sabit olduğunun tespiti halinde ise bilirkişi tarafından hesaplanacak kaçak kullanım bedelini ödemeleri halinde hakkında 6352 sayılı Kanun'un geçici 2. maddesinin 2. fıkrası uyarınca ceza verilmesine yer olmadığına karar verileceği ihtarında bulunulup, ödemeleri için makul bir süre de verilerek sonucuna göre, hukuki durumunun tayin ve tespiti gerekirken eksik araştırma ve inceleme sonucu, yazılı şekilde ayrı ayrı beraatlerine karar verilmesi,
+Bozmayı gerektirmiş, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı istem gibi BOZULMASINA, 04.03.2015 gününde oybirliğiyle karar verildi.
