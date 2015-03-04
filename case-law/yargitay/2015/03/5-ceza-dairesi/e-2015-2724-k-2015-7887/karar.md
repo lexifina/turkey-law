@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2015/2724 E. , 2015/7887 K.
+
+"İçtihat Metni"Suçu ve suçluyu övme suçundan sanık ...'nin yapılan yargılanması sırasında; Kars Ağır Ceza Mahkemesiyle Erzurum 2. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay Cumhuriyet Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Erzurum 2. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Kars Ağır Ceza Mahkemesinin 25/06/2014 gün ve 2014/339 E. 2014/292 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 04/03/2015 tarihinde oybirliğiyle karar verildi.
