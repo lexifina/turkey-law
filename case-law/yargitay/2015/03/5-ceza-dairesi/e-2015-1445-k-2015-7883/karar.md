@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2015/1445 E. , 2015/7883 K.
+
+"İçtihat Metni"Resmi belgede sahtecilik suçundan sanık ...'nın yapılan yargılanması sırasında; Şemdinli Asliye Ceza Mahkemesiyle Ümraniye 1. (İstanbul Anadolu 13.) Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Şemdinli Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Ümraniye 1. (İstanbul Anadolu 13.) Asliye Ceza Mahkemesinin 10/09/2012 gün ve 2012/1199 E. 2012/1305 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 04/03/2015 tarihinde oybirliğiyle karar verildi.
