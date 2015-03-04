@@ -1,0 +1,10 @@
+15. Ceza Dairesi 2014/3937 E. , 2015/21900 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Mala zarar verme, hakkı olmayan yere tecavüz
+HÜKÜM : Beraat
+
+Dosya incelenerek gereği düşünüldü;
+Mala zarar verme suçu başkasının mülkiyetinde bulunan taşınır veya taşınmaz malın kısmen veya tamamen yıkılması, tahrip edilmesi, yok edilmesi, bozulması kullanılamaz hâle getirilmesi veya kirletilmesiyle oluşur. Bu bakımdan, söz konusu suç, seçimlik hareketli bir suçtur. Yıkma, yalnızca taşınmazlar için söz konusudur. Taşınmazın önceki kullanış biçimine uygun olarak bir daha kullanılamaz duruma getirilmesini ifade eder. Yok etme, suça konu şeyin maddî varlığını ortadan kaldırmaktır. Bozma, suça konu şeyin, amacına uygun olarak kullanılması olanağını ortadan kaldırmaktır. Kirletme, başkasının binasının duvarına yazı yazmak, resim yapmak, afiş ve ilân yapıştırmak şeklinde gerçekleştirilmektedir.
+Sanığın, katılana ait arazi içerisindeki kayısı ve kavak ağaçalarını kesip yerine duvar örmek suretiye nitelikli mala zarar verme ve hakkı olmayan yere tecavüz suçlarını işlediği iddia edilen somut olayda; sanığın savunmasında ağaçların kendi arazisi içerisinde olduğunu, ayrıca duvarı da kendi arazisine su taşımak için üzerinden kanal geçirmek maksadıyla yaptığını bunun irtifak hakkı olduğunu savunduğu, ancak olay mahallinde yapılan keşif sonrası fen bilirkişilerince düzenlenen raporda kesilen ağaçların katılana ait arazide olduğunun belirtilmesi, ayrıca irtifak hakkının tesis edilmesi için 4721 sayılı TMK'nın 780. maddesine tapuda tescil işleminin yapılması gerektiği, bu konuda açılan dava ya da verilen bir karar bulunmadığı dikkate alındığında, sanığın atılı nitelikli mala zarar verme ve hakkı olmayan yere tecavüz suçlarını işlediği gözetilmeden bu suçlardan mahkumiyeti yerine yazılı şekilde beraatine karar verilmesi,
+Bozmayı gerektirmiş, katılan vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden hükmün 5320 sayılı Kanun'un 8/1.maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nın 321. maddesi uyarınca BOZULMASINA, 04/03/2015 tarihinde oy birliğiyle karar verildi.
