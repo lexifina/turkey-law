@@ -1,0 +1,11 @@
+11. Ceza Dairesi 2013/4043 E. , 2015/23086 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : Mahkumiyet
+
+I-Sanık müdafiinin, sanık hakkında ...ı ve ... adına sahte resmi belge düzenlemek suçundan kurulan mahkumiyet hükümlerine yönelik temyiz itirazlarının incelenmesinde;
+Toplanan deliller karar yerinde incelenip sanığa yüklenen suçların sübutu kabul, soruşturma ve kovuşturma sonuçlarına uygun şekilde vasıfları tayin, temel cezayı teşdit gerekçesi, başkaca cezayı artırıcı ve azaltıcı nedenlerin bulunmadığı takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş ve incelenen dosyaya göre verilen hükümde bir isabetsizlik görülmemiş olduğundan sanık müdafiinin yerinde görülmeyen temyiz itirazlarının reddiyle hükümlerin istem gibi ONANMASINA,
+II-Sanık müdafiinin, sanık hakkında ... adına sahte resmi belge düzenlemek suçundan kurulan mahkumiyet hükmüne yönelik temyiz itirazlarına gelince;
+Ayrıntıları Ceza Genel Kurulunun 14.10.2003 gün ve 232-250 sayılı, 09.10.2012 gün ve 2011/8-335 Esas 2012/1804 sayılı kararlarında da açıklandığı üzere, belgede nesnel olarak aldatıcılık yeteneğinin bulunması ve aldatma keyfiyetinin belgeden objektif olarak anlaşılması gerektiği, muhatabın hatasından, dikkatsizlik veya özensizliğinden kaynaklanan fiili iğfalin, aldatma yeteneğinin varlığını göstermeyeceği, belgede sahtecilik suçlarında aldatma yeteneğinin bulunup bulunmadığının takdiri hakime ait olduğu cihetle, ... adına düzenlenen suça konu belge asıllarının ele geçmediği olayda; belge asıllarının titizlikle tekrar araştırılıp, bulunduğu takdirde getirtilerek duruşmada incelenip özellikleri duruşma tutanağına yazıldıktan ve denetime olanak verecek şekilde dosyada bulundurulduktan sonra iğfal kabiliyeti bulunup bulunmadığının tespit edilerek sonucuna göre sanığın hukuki durumunun belirlenmesi gerekirken, dosyada fotokopileri mevcut olan belgelerin tanık anlatımına dayanılarak aldatıcılık özelliği taşıdığı kabul edildiğinden bahisle yetersiz gerekçe ile yazılı şekilde hüküm kurulması,
+Yasaya aykırı, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepden dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 04.03.2015 gününde oybirliğiyle karar verildi.
