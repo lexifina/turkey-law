@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2014/21006 E. , 2015/4014 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : 2863 sayılı Kanuna aykırılık
+Hüküm : Sanıklar ... ve ... hakkında 2863 sayılı Kanunun 74/2. cümle; 5237 sayılı TCK'nın 35/1, 62, 50/1-a, 52/2-4 maddeleri gereğince mahkumiyet
+
+Dairemizce verilen 09/09/2014 gün ve 2014/9701 -2014/17337 sayılı karara Yargıtay Cumhuriyet Başsavcılığınca, 01.03.2008 tarihinde yürürlüğe giren 5739 sayılı Yasanın 5. maddesi ile yapılan değişiklikle 5237 sayılı TCK.nun 50/6 madde ve fıkrasında yer alan "yaptırım" ibaresinin "tedbir" olarak değiştirilip, 5275 sayılı Yasanın 106. maddesinin 4. ve 9. fıkralarının yeniden düzenlenip, 10. fıkrasının da yürürlükten kaldırılması ve 28/06/2014 tarihinde yürürlüğe giren 6545 sayılı yasanın 81. maddesi ile değişik 106/3. maddesi uyarınca adli para cezalarının ödenmemesi halinde kamuya yararlı bir işte çalışma kararı verileceği de gözetilerek, hükümde infazda yetkisini kısıtlayacak şekilde hapisten çevrilen adli para cezasının ödenmemesi halinde kısa süreli hapis cezasının tamamen veya kısmen infaz edileceğinin sanığa ihtar edilmesinde isabetsiz olduğu gerekçesiyle itiraz edilmekle, 5271 sayılı CMK'nın 308. maddesine 02.07.2012 gün ve 6352 sayılı Kanunun 99. maddesine eklenen 3. fıkra uyarınca itiraz konusu değerlendirilerek yerinde olduğu anlaşıldığından,
+1-Yargıtay Cumhuriyet Başsavcılığı itirazının KABULÜNE,
+2-Sanıklar ... ve ... hakkında kurulan hükümlerle sınırlı olarak, dairemizin 09/09/2014 gün ve 2014/9701 -2014/17337 sayılı ONAMA kararının kaldırılmasına, ancak; bu hususun yeniden yargılama yapılmaksızın CMUK'un 322. maddesi uyarınca düzeltilmesi mümkün bulunduğunda yerel mahkeme hükmünden TCK'nın 50/6. maddesi gereğince uygulama yapılacağına dair ihtarı içeren 6. paragrafların çıkartılması suretiyle, hükmün DÜZELTİLEREK ONANMASINA, 04/03/2014 tarihinde oybirliğiyle karar verildi.
