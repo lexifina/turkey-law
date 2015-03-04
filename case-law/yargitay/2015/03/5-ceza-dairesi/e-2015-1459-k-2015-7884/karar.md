@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2015/1459 E. , 2015/7884 K.
+
+"İçtihat Metni"Hırsızlık ve mühür bozma suçlarından sanık ...'ın yapılan yargılanması sırasında; Kırıkkale Ağır Ceza Mahkemesiyle Kırıkkale 2. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Kırıkkale Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Kırıkkale 2. Asliye Ceza Mahkemesinin 03/06/2014 gün ve 2014/74 E. 2014/265 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 04/03/2015 tarihinde oybirliğiyle karar verildi.
