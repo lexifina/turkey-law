@@ -1,0 +1,11 @@
+13. Hukuk Dairesi 2014/22076 E. , 2015/6667 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki itirazın iptali davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı mahkemenin görevsizliğine yönelik olarak verilen hükmün süresi içinde davalı tarafından temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+KARAR
+Davacı, davalı şirketin serbest muhasebecisi olarak 2003 yılından itibaren hizmet verdiğini, 23.500,00TL muhasebecilik ücretinin ödenmediğini tahsili için başlattığı icra takibine de davalının haksız itiraz ettiğini ileri sürerek itirazın iptali ile %20 oranında icra inkar tazminatına karar verilmesini istemiştir.
+Davalıya, dava dilekçesi tebliğ edilmemiştir.
+Mahkemece, davacının alacak iddiasının dayanağının serbest mali müşaviri konumunda bulunduğu davalıca 2003 yılı Ocak ayı ile 2009 yılı Aralık arasındaki dönemde ödenmesi gereken muhasebe ücreti alacağının ödenmemesinden kaynaklı alacak iddiası için başlatılan icra takibine yapılan itirazın iptali davası olup taraflar arasındaki ilişkinin bir ticari ilişki olmadığı, davacının davalıya hizmet sözleşmesi ile bağlı olduğu bu nedenle görevli mahkemenin iş mahkemeleri olduğu nazara alınarak görevsizlik kararı verilmiş;hüküm davalı tarafından temyiz edilmiştir.
+Dava, muhasebecilik ücreti alacağının tahsili için yapılan icra takibine vaki itirazın iptali istemine ilişkindir. Davacı serbest mali müşavir olup 4857 Sayılı Yasa kapsamında değerlendirilmesi gereken bir hizmet akdi ilişkisi söz konusu değildir. Davadaki istem ve davacının sıfatı gözönüne alındığında davanın mutlak ticari dava olmadığı da belirgindir. O halde davanın görev ve çözüm yerinin somut olayda davanında mutlak ticari dava niteliğinde bulunmaması ve 4857 Sayılı yasa kapsamında değerlendirilmemesi nedeniyle de davanın görülmesi Asliye Hukuk Mahkemesine aittir. Mahkemece, değinilen bu yön gözetilerek Asliye Hukuk Mahkemesinin görevli olduğuna karar verilmesi gerekirken yazılı şekilde karar verilmiş olması usul ve yasaya aykırı olup bozmayı gerektirir.
+SONUÇ:Yukarıda açıklanan nedenlerle; temyiz olunan kararın davalı yararına BOZULMASINA, peşin alınan 24,30 TL harcın istek halinde iadesine, 04/03/2015 gününde oybirliğiyle karar verildi.
