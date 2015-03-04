@@ -1,0 +1,11 @@
+15. Ceza Dairesi 2013/9081 E. , 2015/21861 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hizmet nedeniyle güveni kötüye kullanma
+HÜKÜM : Beraat
+
+Dosya incelenerek gereği düşünüldü;
+Güveni kötüye kullanma suçunun oluşabilmesi için; failin bir malın zilyedi olması,malın iade edilmek veya belirli bir şekilde kullanmak üzere faile rızayla tevdi ve teslim edilmesi,failin kendisine verilen malı,veriliş gayesinin dışında, zilyedi olduğu malda malikmiş gibi satması, rehnetmesi tüketmesi, değiştirmesi veya bozması ve benzeri şekillerde tasarrufta bulunması ya da devir olgusunu inkar etmesi şeklinde, kendisine veya başkasına yarar sağlaması gerekmektedir.
+...Sanayi Anonim şirketinin ortakları olan sanıkların, .... Noterliğinin 31/08/2006 tarih ve ... sözleşme numaralı, 19/10/2006 tarih ve 19272 sözleşme numaralı, 18/04/2007 tarih ve 53199 sözleşme numaralı finansal kiralama sözleşmeleri ile katılan ....Finansal Kiralama şirketinden muhtelif makinaları kiraladıkları, ödemede gecikme olması nedeniyle her sözleşme için ayrı ayrı ....Noterliği tarafından düzenlenmiş ihtarnamelerin sanıklara 19/12/2008 tarihinde tebliğ edilmesine rağmen, sanıklar tarafından borcun ödenmediği ve makinaların teslim edilmediği, katılan şirketin talebi üzerine ... Asliye Ticaret Mahkemesi'nin... numaralı kararıyla makinalar hakkında ihtiyati tedbir kararı verildiği, bunun üzerine sanıkların şirketinde yapılan ihtiyati tedbir işlemiyle makinaların katılan şirkete teslim edildiği, bu suretle sanıkların hizmet nedeniyle güveni kötüye kullanma suçunu işlediklerinin iddia edildiği olayda;
+Sanıkların finansal kiralama sözleşmeleri ile katılan şirketten kiraladıkları makinalara ilişkin, ödemelerde gecikme olması üzerine ihtarname tebliğ edilmesine rağmen, yasal sürede borcu ödemedikleri ve makinaları teslim etmedikleri anlaşılmakla, 5237 sayılı TCK'nın 155/2 maddesi gereğince hizmet nedeniyle güveni kötüye kullanma suçundan cezalandırılmaları gerektiği gözetilmeksizin, yazılı gerekçeyle beraatlerine karar verilmesi,
+Bozmayı gerektirmiş, katılan vekinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nın 321. maddesi uyarınca BOZULMASINA, 04/03/2015 tarihinde oybirliğiyle karar verildi.
