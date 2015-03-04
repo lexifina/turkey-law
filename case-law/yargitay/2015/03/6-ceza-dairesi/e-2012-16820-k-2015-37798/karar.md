@@ -1,0 +1,8 @@
+6. Ceza Dairesi 2012/16820 E. , 2015/37798 K.
+
+"İçtihat Metni"MAHKEMESİ : Ağır Ceza Mahkemesi
+SUÇ : Yağma
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya görüşüldü:
+Sanıkların, yağma eylemini, silahla ve birden fazla kişi ile birlikte işlediklerinin anlaşılması karşısında; olayda birden fazla nitelikli halin gerçekleşmiş olması nedeniyle, 5237 sayılı TCK’nın 61.maddesi gereğince temel ceza belirlenirken alt sınırdan uzaklaşılarak ceza uygulaması yapılması gerektiğinin gözetilmemesi ile 5237 sayılı TCY.nın 150. maddesinin 2. fıkrasındaki “malın değerinin azlığı” kavramının, 765 sayılı TCK’nın 522. maddesindeki “hafif” ve “pek hafif” ölçütleriyle, her iki maddenin de cezadan indirim olanağı sağlaması dışında benzerliği bulunmadığı, “değer azlığının” 5237 sayılı Yasaya özgü ayrı ve yeni bir kavram olduğu, bunun, daha çoğunu alabilme olanağı varken, yalnızca gereksinmesi kadar değer olarak da az olan şeyi alma durumunda, olayın özelliği ve sanıkların özgülenen kastı da değerlendirilip, yasal ve yeterli gerekçeleri de açıklanarak uygulanabileceği gözetilmeden, sanıklar hakkında aynı Yasanın 150/2. maddesi uyarınca indirim yapılması karşı temyiz bulunmadığından bozma nedeni yapılmamıştır.
+Dosya ve duruşma tutanakları içeriğine, uyulan bozmaya, toplanıp karar yerinde incelenerek tartışılan elverişli kanıtlara, gerekçeye ve Hakimler Kurulu’nun takdirine göre sanıklar .... savunmanının temyiz itirazları yerinde görülmemiş olduğundan reddiyle, eleştiriler dışında, diğer yönleri usul ve kanuna uygun bulunan hükmün istem gibi ONANMASINA, 04.03.2015 tarihinde oybirliğiyle karar verildi.
