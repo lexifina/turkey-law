@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2015/2188 E. , 2015/7930 K.
+
+"İçtihat Metni"Tebliğname No : 5 - 2014/389072
+
+Kasten öldürme, kasten öldürmeye teşebbüs, kasten yaralama ve 6136 sayılı Kanuna aykırılık suçlarından sanık E. K. ve suç ortaklarının yapılan yargılanmaları sırasında; Gaziantep 5. Ağır Ceza Mahkemesiyle Gaziantep 3. Ağır Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine ve iddianamede olayın anlatılış biçimine göre her iki mahkemenin dava dosyaları arasında sanıkları ve suçları yönünden şahsi, hukuki ve fiili irtibat bulunmadığı anlaşılmakla, davaların birlikte yürütülmesinde yarar görülmediğinden, Gaziantep 5. Ağır Ceza Mahkemesinin 2014/370 Esas sayılı dava dosyası ile Gaziantep 3. Ağır Ceza Mahkemesinin 2014/385 Esas sayılı dava dosyalarının BİRLEŞTİRİLMESİNE YER OLMADIĞINA, davaların ayrı ayrı yürütülmesine, Gaziantep 3. Ağır Ceza Mahkemesinin 11/11/2014 gün ve 2014/385 E. 2014/413 K. sayılı BİRLEŞTİRME KARARININ KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 05/03/2015 tarihinde oybirliğiyle karar verildi.
