@@ -1,0 +1,15 @@
+14. Hukuk Dairesi 2014/10083 E. , 2015/2462 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı vekili tarafından, davalılar aleyhine 01.07.2008 gününde verilen dilekçe ile tapu iptali ve tescil olmazsa tazminat istenmesi üzerine yapılan duruşma sonunda; davanın kabulüne dair verilen 04.12.2012 günlü hükmün Yargıtayca incelenmesi davacı vekili ve davalı ... ve ... vekili tarafından istenilmekle süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+
+_K A R A R_
+
+Davacı, ...ye ait ... Köyü 1153 (181) no'lu kök parselin içinde bulunduğu alanda ... Belediyesi ile ... Büyükşehir Belediyesi tarafından yapılan imar düzenlemelerinin idari yargı yerinde iptal edildiğini ileri sürerek, kadastral parselin ihyası ile ... adına tescilini olmadığı takdirde tazminat istemiştir.
+Davalılar, davanın reddini savunmuşlardır.
+Mahkemece, ... hakkında karar verilmesine yer olmadığına, diğer davalılar yönünden eski hale ihya isteğinin kabulüne karar verilmiştir.
+Hükmü, davacı vekili, davalı ... vekili ile davalı ... Belediye Başkanlaığı vekili temyiz etmiştir.
+1-Yapılan yargılamaya, toplanan delillere ve tüm dosya içeriğine göre davacı vekilinin ve davalılar vekillerinin aşağıdaki bendin kapsamı dışında kalan temyiz itirazları yerinde görülmemiş, reddi gerekmiştir
+2-Dava, imar işleminin iptali sebebiyle kadastral mülkiyet durumunun ihyası isteğine ilişkin olup, taraflar arasında mülkiyet ihtilafı bulunmamaktadır. Davacının talebi kamusal tasarruftan kaynaklanan sicil kaydının düzeltilmesine ilişkin bulunduğundan hüküm altına alınması gerekli karar ilam harcı ile avukatlık ücretinin maktu olması gerekirken nispi olarak tayin edilmiş olması doğru olmadığı gibi, davada talep olmaksızın ... adına 5344 ada 1 parsel sayılı taşınmazdaki tapu kaydının iptaline karar verilmiş olması da doğru görülmemiş ise de bu husus kararın bozulmasını ve yeniden yargılama yapılmasını gerektirmediğinden HUMK'nın 438/7. maddesi uyarınca hüküm sonucunun aşağıdaki şekilde düzeltilerek onanmasına karar vermek gerekmiştir.
+SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle davacı ve davalılar vekillerinin diğer temyiz itirazlarının reddine, 2. bent uyarınca hükmün 3. Fıkrasının tamamının hüküm sonucundan çıkarılmasına, hükmün 4. fıkrasının hükümden çıkarılarak yerine “Alınması gereken 21,15 TL maktu karar ilam harcının davalı ... ile dahili davalı ...ndan alınarak ...ye irat kaydına,” cümlesinin yazılmasına, hükmün 5. fıkrasının hüküm sonucundan çıkarılarak yerine “Karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi gereğince hesaplanan 1.200 TL maktu vekalet ücretinin davalı ... ile davalı ...ndan alınarak davacıya verilmesine'' cümlesinin yazılmasına, hükmün HUMK'nın 438/7. maddesi gereğince DEĞİŞTİRİLMİŞ ve DÜZELTİLMİŞ bu şekliyle ONANMASINA, peşin harcın istek halinde yatıran tarafa iadesine, kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere, 05.03.2015 gününde oybirliği ile karar verildi.
