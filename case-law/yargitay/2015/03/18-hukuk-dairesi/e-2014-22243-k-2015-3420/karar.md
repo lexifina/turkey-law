@@ -1,0 +1,13 @@
+(Kapatılan) 18. Hukuk Dairesi 2014/22243 E. , 2015/3420 K.
+
+"İçtihat Metni" MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Dava dilekçesinde, arsa paylarının düzeltilmesi istenilmiştir. Mahkemece davanın reddine karar verilmiş, hüküm davacı vekili tarafından temyiz edilmiştir.
+
+Y A R G I T A Y K A R A R I
+
+Temyiz isteminin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+Davacı vekili dava dilekçesinde, arsa paylarının hatalı olarak hesaplandığını ileri sürerek malik olduğu 3 ve 4 numaralı bağımsız bölümlerin arsa paylarının düzeltilmesini talep etmiş, mahkemece davanın reddine karar verilmiş, hüküm davacı vekili tarafından temyiz edilmiştir.
+634 sayılı Kat Mülkiyeti Yasasının 3.maddesinde "kat mülkiyeti, bu mülkiyete konu olan anayapının bağımsız bölümlerinden her birine kat irtifakının kurulduğu tarihteki, doğrudan doğruya kat mülkiyetine geçilme halinde ise, bu tarihteki değeri ile oranlı olarak tahsis edilen arsa payının ortak mülkiyet esaslarına göre açıkça gösterilmesi suretiyle kurulur. Arsa paylarının bağımsız bölümlerin değeri ile oranlı olarak tahsis edilmediği hallerde, her kat maliki veya kat irtifakı sahibi, arsa payının düzenlenmesi için mahkemeye başvurabilir." hükmü yer almaktadır. Arsa payı düzenlemesinin yeniden yapılabilmesinin ilk şartı, arsa paylarının bağımsız bölümlerin değerleriyle oransız olarak belirlenmiş olmasıdır. Bu hususa dayalı istemlerde mahkeme tüm kanıtları değerlendirerek bağımsız bölümün değeri ile bölüme özgülenen arsa payını karşılaştırıp denklik sağlamaya çalışmalıdır. Söz konusu işlem yapılırken de bağımsız bölümlerin cinsi, bulunduğu kat, alanı, ısınma sistemi, aydınlanması, mimari kullanımı ve konumu, cephesi ve manzarası gibi hususlar değerlendirme için esas alınır. Değerlendirmeye esas alınacak tarihten sonraki imar durumu ile cins ve manzara değişiklikleri, bakım ve onarım çalışmaları nedenleriyle meydana gelen değer artış ve eksilmeleri dikkate alınmaz.
+Buna göre mahkemece, yukarıda açıklanan hususlar doğrultusunda arsa paylarının belirlenmesinde esas alınacak olan bağımsız bölümlerin değerlerini olumlu ya da olumsuz etkileyen tüm unsurların incelenip irdelenmesi için işin esasına girilip taraf delilleri toplanıp, keşif yapılarak oluşturulacak bilirkişi kurulundan rapor alınması ve sonucuna göre bir karar verilmesi gerekirken yerinde olmayan gerekçe ile davanın reddine karar verilmesi doğru görülmemiştir.
+Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA, temyiz peşin harcının istek halinde temyiz edene iadesine, 05.03.2015 gününde oybirliğiyle karar verildi.
