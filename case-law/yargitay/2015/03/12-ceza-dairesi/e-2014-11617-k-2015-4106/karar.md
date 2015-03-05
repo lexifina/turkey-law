@@ -1,0 +1,15 @@
+12. Ceza Dairesi 2014/11617 E. , 2015/4106 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç :Taksirle Öldürme
+Hüküm : Sanık ... hakkında; Beraat
+Sanık ... hakkında; TCK'nın 85/1, 62,50/1-a-4, 52/2-4. maddeleri gereğince mahkumiyet.
+
+Taksirle öldürme suçundan sanık ...'in beraatine, sanık ...'nün mahkumiyetine ilişkin hükümler, sanık ... müdafii ve katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanık ... hakkındaki hükme yönelik temyiz itirazlarının incelenmesinde;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafinin eksik incelemeye, kusura ilişkin sair temyiz itirazlarının reddine, ancak;
+TCK'nın 50/6. maddesinde bulunan “yaptırımın” ibaresinin 01/03/2008 tarihli Resmi Gazete'de yayımlanan 26/02/2008 tarih 5739 sayılı Kanunun 4. maddesi ile “tedbirin” olarak değiştirilmesi ile sözü edilen maddenin birinci fıkrasının “a” bendi uyarınca hapis cezasının paraya çevrilmesi seçenek yaptırım, diğer bentlerde düzenlenen hususların ise seçenek tedbir niteliğinde olduğu, TCK'nın 50/6. maddesinde hüküm kesinleştikten sonra Cumhuriyet savcılığınca yapılan tebligata rağmen otuz gün içinde seçenek tedbirin gereklerinin yerine getirilmesine başlanmaması veya başlanıp da devam edilmemesinin sonuçlarının düzenlediği, somut durumda ise sanık hakkında bir tedbir niteliğini haiz olmayan, uzun süreli hapis cezasının adli para cezasına çevrilmesine karar verildiği, kaldı ki bu durumun hükmün tesisi aşamasında değil, hükmün kesinleşmesinden sonra infaz aşamasında nazara alınacağı hususu gözetilmeksizin infazı kısıtlar biçimde karar tesis edilmesi,
+Kanuna aykırı olup, hükmün bu nedenle 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince BOZULMASINA, bu hususun yeniden yargılama yapılmaksızın aynı kanunun 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, Hükmün (2/8). paragrafının hükümden çıkarılması suretiyle hükmün DÜZELTİLEREK ONANMASINA,
+Sanık ... hakkındaki hükme yönelik temyiz itirazlarının incelenmesinde;
+Dosya içerisinde bulunan ve heyetimizce incelenen kaza anını gösteren kamera kayıtları ve tüm dosya kapsamı birlikte değerlendirildiğinde, sanığın meskun mahalde gündüz saatinde görüşün açık olduğu yolda, kendisine göre soldan yola girip yolun karşısına geçmeye çalışan motosikleti uygun mesafeden görmesine rağmen yoldaki varlığını belli etme amaçlı olarak gerekli tedbirleri almadığı gibi, her an durabilecek şekilde hızını da düşürmeyerek kazaya sebebiyet vermesi şeklinde gerçekleşen olayda, sanığın tali kusurlu olduğunun anlaşılmasına rağmen, dosya ve oluşa uygun olmayan gerekçelerle kusursuz olduğunun kabulü ile atılı suçtan mahkumiyeti yerine beraatine karar verilmesi,
+Kanuna aykırı olup, katılan vekilinin itirazları bu nedenle yerinde görüldüğünden, 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK’un 321. maddesi uyarınca, hükmün isteme aykırı olarak BOZULMASINA, 05.03.2015 tarihinde oybirliğiyle karar verildi.
