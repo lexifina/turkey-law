@@ -1,0 +1,11 @@
+13. Ceza Dairesi 2013/27803 E. , 2015/3705 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Karşılıksız yararlanma
+HÜKÜM : Mahkumyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+1- Yapılan UYAP sorgulamasında sanık hakkında ... Asliye Ceza Mahkemelerinde karşılıksız yararlanma suçundan açılmış kamu davalarının bulunduğunun anlaşılması karşısında; mükerrer cezalandırılmaya sebebiyet vermemek bakımından UYAP kayıtları üzerinden araştırma yapılmak ve güncel adli sicil kaydı dosya içerisine konulmak suretiyle, sanık hakkında aynı yere ilişkin "karşılıksız yararlanma" iddiasıyla açılan davalar tespit edilip, dosyalardaki ilgili belgelerin onaylı suretlerinin bu dosya içine alınarak suç ve iddianame tarihlerinin belirlenmesinden sonra zincirleme suç hükümlerinin uygulanıp uygulanmayacağının tartışılması, aynı yere ilişkin derdest kamu davası var ise birleştirme hususunun düşünülmesi ve sonucuna göre sanığın hukuki durumunun takdir ve tayini gerekirken eksik araştırma sonucu yazılı şekilde hüküm tesisi,
+Kabule göre;
+2- Sanık hakkında direkt bağlı olarak kaçak elektrik kullanıldığının yapılan keşif sırasında tespit edilmesi ve dosyadaki sanığın savunması karşısında; 02.07.2012 tarihinde kabul edilerek, 28344 sayılı Resmi Gazetede yayımlanan ve 05.07.2012 tarihinde yürürlüğe giren 6352 sayılı Yargı Hizmetlerinin Etkinleştirilmesi Amacıyla Bazı Kanunlarda Değişiklik Yapılması Ve Basın Yoluyla İşlenen Suçlara İlişkin Dava Ve Cezaların Ertelenmesi Hakkında Kanunun Geçici 2. maddesinin l. fıkrası uyarınca aynı maddenin 2. fıkrası gereğince, şikayetçi kurumun zararını tazmin etmesi halinde sanık hakkında ceza verilmesine yer olmadığına karar verilmesi gerektiği gözetilerek, sanığın kurumun zararını giderip gidermediği sorularak, gidermediğinin tespiti halinde, “bilirkişi tarafından tespit edilecek vergiler dahil cezasız kaçak kullanım bedeline ilişkin zarar miktarını gidermesi halinde 6352 sayılı Yasının Geçici 2/2 maddesi gereğince hakkında ceza verilmesine yer olmadığına karar verileceğine” dair bildirimde bulunularak sonucuna göre karar verilmesi gerektiğinin düşünülmemesi,
+Bozmayı gerektirmiş, sanık ...'ın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı tebliğnameye aykırı olarak BOZULMASINA, 05.03.2015 gününde oy birliğiyle karar verildi.
