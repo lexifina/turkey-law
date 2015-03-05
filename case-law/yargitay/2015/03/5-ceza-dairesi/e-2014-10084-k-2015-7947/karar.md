@@ -1,0 +1,12 @@
+5. Ceza Dairesi 2014/10084 E. , 2015/7947 K.
+
+"İçtihat Metni"Tebliğname No : 5 - 2013/194270
+MAHKEMESİ : Kocaeli 2. Ağır Ceza Mahkemesi
+TARİHİ : 21/03/2013
+NUMARASI : 2013/75 Esas, 2013/75 Karar
+SUÇ : İhaleye fesat karıştırma
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Sanık G.. Ö..'in 30/01/2007, 13/12/2006, 20/12/2006, 21/12/2006 tarihli telefon görüşme içeriklerine göre dosyası tefrik edilen sanıklardan M. E.'e ihaleler süresince bilgi akışı sağlayarak ihalelere fesat karıştırdığı iddiası ile hakkında açılan kamu davasında eyleminin görevi kötüye kullanma suçunu oluşturduğu kabul edilerek bu suçtan mahkumiyetine karar verilmiş ise de; Anayasa'nın 141, 5271 sayılı CMK'nın 34, 230 ve 289/1-g maddeleri uyarınca mahkeme kararlarının sanıkları, katılanı, C.Savcısını ve herkesi tatmin edecek, Yargıtay denetimine olanak verecek biçimde olması gerektiği nazara alınarak, Yargıtay'ın gerekçelerde tutarlılık denetimi yapması ve bu açılardan mantıksal ve hukuksal bütünlüğün sağlanması için kararın dayandığı tüm verilerin, bu veriler konusunda mahkemenin ulaştığı sonuçların, iddia, savunma ve tanık anlatımlarına ilişkin değerlendirmelerin açık olarak gerekçeye yansıtılması ilkelerine uyulmadan, sanığın eylemleriyle M. E. 'in eylemi arasında 5237 sayılı TCK'nın 37, 38, 39 ve 40. maddeleri yönünden bağlantı bulunup bulunmadığı da tartışılıp değerlendirilmeden CMK'nın 230/3 ve 232/6. maddelerine de aykırı olarak, sanık hakkında yazılı şekilde gerekçeden yoksun olarak hüküm kurulması,
+Sanık hakkında açılan kamu davasının tefrik edildiği Kocaeli 2. Ağır Ceza Mahkemesinin 2012/316 Esas sayılı dosyası ile iş bu dava arasında CMK'nın 8/1. maddesinde yer aldığı şekilde hukuki ve fiili irtibat bulunduğu anlaşılmakla bu davanın akıbeti araştırılarak, halen derdest ise birleştirilmesinden, kesinleşmiş ise aslı veya onaylı suretlerinin getirtilmesinden sonra sanığın hukuki durumunun tayin ve takdiri gerektiği gözetilmeden sanığa ait soruşturma ve kovuşturma evraklarının aslı veya onaylı suretlerinin de denetime imkan verecek şekilde dosya içerisine alınmadan yazılı şekilde mahkumiyet hükmü kurulması,
+Kanuna aykırı, sanık müdafii, O yer C.Savcısı ve katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, esası incelenmeyen hükmün 5320 sayılı Yasanın 8/1. maddesi de gözetilerek CMUK'nın 321. maddesi uyarınca BOZULMASINA, 05/03/2015 tarihinde oybirliğiyle karar verildi.
