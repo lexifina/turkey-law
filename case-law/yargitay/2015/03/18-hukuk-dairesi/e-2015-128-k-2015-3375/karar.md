@@ -1,0 +1,13 @@
+(Kapatılan) 18. Hukuk Dairesi 2015/128 E. , 2015/3375 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Dava dilekçesinde, Kamulaştırma Yasasının 4650 Sayılı Yasayla değişik hükümleri uyarınca, ... İli ... İlçesi ... Mahallesi ... parsel sayılı taşınmazın irtifak ve pilon yeri kamulaştırma bedelinin tespiti ve irtifak hakkının tesisi ile pilon yerinin idare adına tescili istenilmiştir. Mahkemece davanın kabulüne karar verilmiş, hüküm davacı vekili tarafından temyiz edilmiştir.
+
+Y A R G I T A Y K A R A R I
+
+Temyiz isteminin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+2942 Sayılı Kamulaştırma Kanununun 4650 sayılı Yasayla değişik 18. maddesinin üçüncü fıkrasında; “Mahkemece, taşınmaz mal hakkındaki mülkiyet ihtilafı ile ilgili davanın tüm taraflarına, 10. madde uyarınca tebligatların ve ilanların yapılması, taşınmazın kamulaştırma bedelinin yine bu maddedeki usule göre tespit edilmesi ve bu bedelin mülkiyet ihtilafıyla ilgili davanın sonucunda belli olacak hak sahibine ödenmek üzere idarece mahkemenin belirttiği bankaya 10. madde uyarınca ve üçer aylık vadeli hesaba yatırılmasından sonra, bu bedelin ileride belli olacak hak sahibine ödenmesine ve taşınmaz malın idare adına tesciline karar verilir ve bu karar tapu dairesine ve paranın yatırıldığı bankaya bildirilir.” düzenlemesi getirilmiştir. Buna göre taşınmazın mülkiyeti çekişmeli ise bu ihtilafta yer alan tüm taraflar kamulaştırma bedeli tespit ve tescil davasında davalı olarak yer almalıdır.
+Dosyadaki bilgi ve belgelerin incelenmesinde; dava konusu taşınmazın tapu kaydında ... Asliye Hukuk Mahkemesi'nin 1998/722 sayılı ihtiyati tedbir kararı şerhinin bulunduğu, Dairenin geri çevirme kararı sonrası dosyaya getirtilen tedbir kararına dayanak dosyanın incelenmesinden muris muvazaasına dayalı tapu iptal ve tescil davası olduğu, davalı ... aleyhine açılan davanın reddine karar verildiği ancak ilamda kesinleşme şerhinin bulunmadığı anlaşılmıştır.
+Mahkemece mülkiyet ihtilafına ilişkin bu davanın kesinleşip kesinleşmediği hususu araştırılarak, dava kesinleşmemiş ise, mülkiyet ihtilafına ilişkin dosyada yer alan tüm tarafların eldeki bu davaya davalı olarak dahil edilmeleri gerekirken bu şekilde bir araştırma yapılmadan eksik inceleme ile yazılı şekilde hüküm kurulması doğru görülmemiştir.
+Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile şimdilik diğer yönleri incelenmeksizin hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA, temyiz peşin harcının istek halinde temyiz edene iadesine, 05.03.2015 gününde oybirliğiyle karar verildi.
