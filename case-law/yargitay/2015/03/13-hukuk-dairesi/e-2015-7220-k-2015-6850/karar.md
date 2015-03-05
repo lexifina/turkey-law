@@ -1,0 +1,16 @@
+13. Hukuk Dairesi 2015/7220 E. , 2015/6850 K.
+
+"İçtihat Metni"MAHKEMESİ :Tüketici Mahkemesi
+
+Taraflar arasındaki alacak davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kabulüne yönelik olarak verilen hükmün süresi içinde davalı avukatınca temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+
+KARAR
+
+Davacı, davalı bankadan konut kredisi kullandığını, kendisinden haksız olarak dosya masrafı vs. adı altında toplam 5.432,32TL kesinti yapıldığını ileri sürerek, bu bedelin tahsiline karar verilmesini istemiş; 20.10.2014 tarihli duruşmada alınan beyanında ise, 500,00TL ekspertiz ücretinden vazgeçtiğini, bu şekilde davasını ıslah ettiğini belirtmiştir.
+Davalı, davanın reddini dilemiştir.
+Mahkemece, ıslah edilen davanın kabulü ile, 4.932,32 TL nin davalıdan alınarak davacıya verilmesine, karar verilmiş; hüküm, davalı tarafından temyiz edilmiştir.
+1-Yargıtay Hukuk Genel Kurulunun 2009/19-109 Esas ve 2009/123 Karar sayılı ilamında değinildiği üzere, 10.04.1992 tarih, 1991-7 Esas 1992-4 Karar Sayılı İçtihadı Birleştirme Kararı, hâkimin tefhim etmiş olduğu kısa kararla gerekçeli kararın uyum içinde olması gerektiğini öngörmektedir. Yargı erkinin görev ve yetkisi, Anayasa ile yasaları amaçlarına uygun olarak yorumlayıp uygulamak, keza İçtihadı Birleştirme Kararlarının bağlayıcılığını gözetmekten ibarettir. Kısa kararla gerekçeli karar arasındaki çelişkiye cevaz verilmemesinin amacı, kamunun mahkemelere olan güveninin sarsılmamasına yöneliktir. Tefhim edilen hüküm başka, gerekçeli karardaki hüküm başka ise bu durumun mahkemelere olan güveni sarsacağı tartışmasızdır.
+Öyle ki, İçtihadı Birleştirme Kararında bu konuya çok büyük bir önem verilmiş, çelişkinin varlığı tespit edildiği takdirde, başka hiçbir incelemeye gerek görülmeksizin ve tarafların bu konuyu temyiz sebebi yapıp yapmadıklarına bakılmaksızın kararın salt bu nedenle bozulması gerektiğine işaret edilmiştir. Ayrıca 1086 sayılı Hukuk Usulü Muhakemeleri Kanununun 381, 388 ve 389 maddelerinde hüküm fıkrasında nelerin yer alacağı açıklanmış; 388.maddesinin son fıkrası ile "Hüküm sonucu kısmında gerekçeye ait herhangi bir söz tekrar edilmeksizin, istek sonuçlarından her biri hakkında verilen hükümle taraflara yüklenen borç ve tanınan hakların, mümkünse sıra numarası altında birer birer açık, şüphe ve tereddüt uyandırmayacak şekilde gösterilmesi gereklidir" hükmü getirilmiştir.
+Somut uyuşmazlıkta, gerekçeli kararda davacıdan 3.430,00TL kredi dosya ücreti adı altında ve 1.187,07TL yapılandırma ücreti adı altında haksız kesinti yapıldığı belirtilmesine karşın, hükümde 4.932,32 TL nin davalıdan tahsiline karar verilmiş olduğu anlaşılmakla, açıklanan yasal düzenleme gözetilmeyerek kısa karar ile gerekçeli kararın hüküm fıkrası arasında çelişki oluşturulması, HUMK.' nun 388/son madde ve fıkrası gereğince hükmün bozulmasını gerektirmiştir.
+2-Bozma nedenine göre, davalının diğer temyiz itirazlarının incelenmesine gerek görülmemiştir.
+SONUÇ:Yukarıda 1. bentte açıklanan nedenle hükmün BOZULMASINA, 2.bent gereğince davalının diğer temyiz itirazlarının incelenmesine şimdilik yer olmadığına, peşin alınan harcın istek halinde iadesine, HUMK’nun 440/III-2 maddesi uyarınca karar düzeltme yolu kapalı olmak üzere, 05.03.2015 gününde oybirliğiyle karar verildi.
