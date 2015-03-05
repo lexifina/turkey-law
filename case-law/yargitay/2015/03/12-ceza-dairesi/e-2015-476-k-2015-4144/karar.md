@@ -1,0 +1,13 @@
+12. Ceza Dairesi 2015/476 E. , 2015/4144 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : 2863 sayılı Kanuna aykırılık
+Hüküm : 5271 sayılı CMK'nın 231/11 maddesi uyarınca hükmün açıklanması ile, 2863 sayılı Kanunun 67/1, 5237 sayılı TCK'nın 62/1, 50/1-a, 52/2-4 maddeleri uyarınca mahkumiyet
+
+2863 sayılı Kanuna aykırılık suçundan sanığın mahkumiyetine ilişkin hüküm, sanık ile şikayetçi vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Suçtan zarar gören ... adına hazine vekilinin temyiz istemi davaya katılma talebi olarak değerlendirilmiş olup, şikayetçi kurumun 5271 sayılı CMK'nın 237/2 maddesi uyarınca kamu davasına katılan olarak kabulüne karar verilmek suretiyle yapılan incelemede;
+Dosya içerisinde mevcut olup hükme esas alınan 16/06/2009 havale tarihli öğretim üyesi bilirkişi raporunda, suça konu 4 adet sikkenin 2863 sayılı Kanun kapsamında taşınır kültür varlığı olmakla birlikte, çok aşınmış ve silik olmaları nedeniyle etütlük mahiyette bulunduklarının belirtilmesi karşısında, herhangi bir çelişki içermeyen tarafsız bilirkişi raporuna itibarla hüküm tesisinde isabetsizlik görülmeyerek, tebliğnamedeki bozma görüşüne iştirak edilmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın, yasal haklarını yeterince kullanamadığına; katılan vekilinin, sanığın asgari hadden uzaklaşılarak cezalandırılması gerektiğine ilişkin sair temyiz itirazlarının reddine, ancak;
+1- 5271 sayılı CMK'nın 231/11 maddesine göre, hakkında hükmün açıklanmasının geri bırakılması kararı verilen sanığın, ancak denetimli serbestlik tedbiri olarak kendisine yüklenen yükümlülükleri yerine getirememesi halinde mahkemece durumu değerlendirilerek, cezanın kısmen infazı, ertelenmesi ya da seçenek yaptırımlara çevrilmesi yönünde karar verilmek suretiyle yeni bir mahkumiyet hükmü kurulabileceği gözetilmeksizin, denetim süresi içerisinde işlediği kasıtlı suç nedeniyle hakkındaki hüküm açıklanan sanığa verilen hapis cezasının adli para cezasına çevrilmesine hükmedilmesi,
+2- 2863 sayılı Kanunun 23. maddesi kapsamındaki taşınır kültür varlıklarının, aynı Kanunun 75. maddesi uyarınca Müze Müdürlüğü'ne teslimine hükmedilmesi gerektiği gözetilmeksizin, belirtilen hususta herhangi bir karar verilmemesi,
+Kanuna aykırı olup, katılan vekilinin temyiz itirazları bu nedenlerle yerinde görüldüğünden, 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince hükmün isteme uygun olarak BOZULMASINA, 05/03/2015 tarihinde oybirliğiyle karar verildi.
