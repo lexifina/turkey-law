@@ -1,0 +1,9 @@
+12. Hukuk Dairesi 2014/29455 E. , 2015/4760 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki alacaklı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi .... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Takip tarihi itibariyle uygulanması gereken 6102 Sayılı TTK'nun 783/3. maddesine göre; "Muhatap nezdinde karşılığı kısmen veya tamamen bulunmayan bir çek düzenleyen kişi, çekin karşılıksız kalan bedelinin %10'unu ödemekle yükümlü olduktan başka, hamilin bu yüzden uğradığı zararı da tazmin eder".
+Çeki keşide eden kimsenin, bu çekin karşılığı olan miktarı, ibraz süresi içerisinde muhatap banka nezdinde bulundurması zorunludur. Somut olayda takip dayanağı 25.02.2014 tarih 40.000 TL bedelli çekin, 25.02.2014 tarihinde muhatap bankaya ibrazında banka tarafından “Yozgat 1. Asliye Hukuk Mahkemesinin 2014/ 132 E. sayılı kararı gereği ödeme yapılmamıştır.” şerhi düşüldüğü görülmektedir. 3. kişi tarafından alınan ödeme yasağı kararı nedeniyle müşteki borçlu tarafından karşılığı bulundurulan çek bedelinin ödenmemesinden dolayı çek tazminatından sorumlu tutulması düşünülemez.
+O halde mahkemece, takipte talep edilen karşılıksız çek tazminatı yönünden takibin iptaline karar verilmesi doğru ise de; işlemiş faiz, komisyon, icra masrafları ve vekalet ücreti yönünden de takibin iptali yönünde hüküm tesisi isabetsizdir.
+SONUÇ : Alacaklının temyiz itirazlarının kısmen kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366. ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 05/03/2015 gününde oybirliğiyle karar verildi.
