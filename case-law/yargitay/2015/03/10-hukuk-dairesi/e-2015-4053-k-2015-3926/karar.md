@@ -1,0 +1,11 @@
+10. Hukuk Dairesi 2015/4053 E. , 2015/3926 K.
+
+"İçtihat Metni"Mahkemesi : Asliye Hukuk (İş) Mahkemesi
+Dava, hizmet tespiti istemine ilişkindir.
+
+Mahkemece, uyulan bozma ilamı sonrasında, davanın kısmen kabulüne karar verilmiştir.
+Hükmün, tüm taraflar avukatlarınca temyiz edilmesi üzerine, temyiz isteklerinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ...... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+1-) Dosyadaki yazılara, toplanan delillere ve hükmün dayandığı gerektirici sebeplere göre, davalı taraflar vekillerinin tüm, davacı vekilinin ise aşağıdaki bendin kapsamı dışında kalan temyiz itirazlarının reddi gerekir.
+2-) 01.01.1990 – 31.12.2001 tarihleri arasında davalı işverene ait işyerinde hizmet akdine tabi olarak geçen ve davalı Kuruma bildirilmeyen çalışma sürelerinin tespitine ilişkin davanın yasal dayanağı 506 sayılı Kanunun 79/10. maddesi olup 28.12.2013 günü Resmi Gazete’de yayımlanarak yürürlüğe giren Avukatlık Asgari Ücret Tarifesi’nin 3. maddesinde yer alan, müteselsil sorumluluk da dahil olmak üzere, birden fazla davalı aleyhine açılan davanın reddinde, ret sebebi ortak olan davalılar vekili lehine tek, ret sebebi ayrı olan davalılar vekili lehine ise her ret sebebi için ayrı ayrı avukatlık ücretine hükmolunacağı yönündeki düzenlemeye aykırılık oluşturacak şekilde mahkemece yanılgılı değerlendirme sonucu, kendileri yönünden davanın reddi sebebi ortak olan her bir davalı için ayrı avukatlık ücreti belirenmesi, usul ve yasaya aykırı olup bozma nedenidir.
+Ne var ki bu aykırılığın giderilmesi yeniden yargılama yapılmasını gerektirmediğinden hüküm bozulmamalı, 6100 sayılı Hukuk Muhakemeleri Kanununun geçici 3. maddesinin yollamasıyla 1086 sayılı Hukuk Usulü Muhakemeleri Kanununun 438. maddesi gereğince düzeltilerek onanmalıdır.
+S O N U Ç : Hükmün 5 numaralı bendinde yer alan “.... Başkanlığı” sözcüklerinin çıkartılarak yerine “taraflar” sözcüğünün, “SGK Başkanlığı’na” sözcüklerinin çıkartılarak yerine “taraflara” sözcüğünün yazılmasına, hükümden 6 numaralı bendin çıkartılmasına ve bu şekliyle hükmün DÜZELTİLEREK ONANMASINA, alınmayan temyiz harcının davacıdan tahsiline, aşağıda yazılı temyiz harcının davalılardan Orman Genel Müdürlüğü'nden alınmasına, 05.03.2015 gününde oybirliğiyle karar verildi.
