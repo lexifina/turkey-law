@@ -1,0 +1,14 @@
+11. Ceza Dairesi 2014/13695 E. , 2015/23133 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : Mahkumiyet
+
+Tekerrüre esas sabıkası bulunan sanık hakkında, 5237 TCK.'nın 58/7. maddesi gereğince mükerrirler hakkındaki infaz rejiminin ve cezanın infazından sonra denetimli serbestlik tedbirinin uygulanmasına karar verilmemesi isabetsizliği aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+Yapılan duruşmaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma ve kovuşturma neticelerine uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre sanık ve müdafiinin yerinde görülmeyen sair temyiz itirazlarının reddine; ancak:
+1- 31.10.2005 tarihinde ihbar üzerine yapılan aramasında sahte plaka ve tescil belgeleri oluşturulmuş çalıntı araç ile yakalandığı iddiası ile açılan davada, 31.10.2005 tarihli yakalama tutanağı incelendiğinde; sanığın üzerinden ... adına düzenlenmiş sahte sürücü belgesi ve 50,00 TL sahte para da ele geçirildiği, UYAP üzerinden yapılan araştırmada, bu eylemleri nedeniyle sanık hakkında ... Asliye Ceza Mahkemesince 2006/218 Esas, 2009/148 sayılı karar ile mahkumiyet hükmü verildiği, temyiz itirazları üzerine yapılan incelemede, dairemizce kararın onandığının anlaşıldığı, aynı anda ele geçen sahte belgelerin farklı tarihlerde düzenlendiğine dair delil bulunmaması durumunda eylemin tek suç olacağı cihetle, bahse konu dosya getirtilerek sanığın hukuki durumunun takdir ve tayini yerine eksik inceleme ile yazılı şekilde karar verilmesi isabetsizliği,
+Kabule göre de;
+2-5237 sayılı TCK'nun 43. maddesinde, "değişik zamanlarda" denilmesi karşısında; aynı anda işlenen eylemlerde zincirleme suça ilişkin hükümlerin uygulanma olanağı bulunmadığından, suça konu belgelerin aynı anda ele geçirilmesi ve farklı tarihlerde düzenlendiğine dair kesin delil bulunmayıp, TCK'nun 43/1. maddesi uyarınca fiilin aynı anda işlendiğinin kabul edilmesi gerekliliği nedeniyle zincirleme suç hükümlerinin uygulanamayacağı, eylemin kül halinde 5237 sayılı Yasanın 204/1. maddesinde öngörülen resmi belgede sahtecilik suçunu oluşturacağı ancak sanığın güttüğü amaç ve saik, suç konusunun önemi, kastın yoğunluğu ve sahte belge çeşitliliği dikkate alınarak temel cezanın alt sınırdan uzaklaşılarak belirlenmesi gerektiği gözetilmeden, yazılı şekilde, suçun zincirleme şekilde işlendiğinin kabulü ile temel cezanın TCK'nun 43. maddesi uyarınca artırılması suretiyle fazla ceza tayini,
+
+3- Suça konu belgelerin dosyada delil olarak saklanması ile yetinilmesi gerekirken yazılı şekilde müsaderesine hükmolunması,
+Yasaya aykırı, sanık ve müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nun 321. maddesi uyarınca istem gibi BOZULMASINA, sonuç ceza itibariyle kazanılmış hakların saklı tutulmasına, 05.03.2015 gününde oybirliği ile karar verildi.
