@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2014/13394 E. , 2015/4154 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm : TCK'nın 85/1, 62, 50, 52/2-4, 53/6.maddeleri gereğince mahkumiyet
+
+Taksirle öldürme suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii ve katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, katılan vekilinin ve sanık müdafiinin sair temyiz itirazlarının reddine, ancak;
+Sanık hakkında hükmedilen 1 yıl 8 ay hapis cezasının adli para cezasına çevrilmesi sırasında tam gün sayısının belirtilmemesi ve hükmedilen hapis cezasının TCK'nın 50/4-1a, 52/2. maddeleri uyarınca adli para cezasına çevrilmesi yerine, sadece TCK'nın 50, 52/2 maddesine göre çevrilmesi suretiyle 5271 sayılı CMK'nın 232/6. ve TCK'nın 52/3 maddelerine aykırı davranılması, sanık hakkında tayin edilen adli para cezasının ödenmemesi halinde cezanın hapse çevrileceğinin ihtarı yerine infazı kısıtlar biçimde “ hapse çevrilmesine” karar verilmesi,
+Kanuna aykırı olup, hükmün bu nedenlerle 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA; ancak, yeniden yargılamayı gerektirmeyen bu hususta, aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, maddenin verdiği yetkiye istinaden; hükmün 5.paragrafındaki, “5237 sayılı yasanın 50 ve 52. maddelerine göre” ibaresinin çıkarılarak "TCK'nın 50/4-1a, 52/2. maddeleri gereğince 605 gün ADLİ PARA CEZASINA ÇEVRİLMESİNE" ibaresinin ilave edilmesi, hükmün 6.bendindeki ''tahsil edilmesine ve ödenmeyen adli para cezasının hapse çevrilmesine'' ibaresinin çıkartılarak yerine “tahsil edileceği ve ödenmeyen adli para cezasının hapse çevrileceği ihtarına“ ibarelerinin ilave edilmesi suretiyle sair yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 05.03.2015 tarihinde oybirliği ile karar verildi.
