@@ -1,0 +1,5 @@
+16. Hukuk Dairesi 2014/8803 E. , 2015/1717 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Tavzihe konu karar, Dairemizin 18.4.2011 tarih ve 2011/3121-1908 Esas-Karar sayılı ilamı ile onanmış ise de; Yargıtay Büyük Genel Kurulu’nun 24.01.2014 gün ve 1 sayılı kararı ile kabul edilen Hukuk Dairelerine ilişkin iş bölümü kararı ile tenkis davaları sonucu verilen hüküm ve kararların temyiz inceleme görevi Yargıtay 1. Hukuk Dairesine ait bulunmaktadır. Öte yandan 6572 sayılı Kanununun 27. maddesi ile 2797 sayılı Yargıtay Kanununa eklenen geçici 14. maddesine göre Birinci Başkanlık Kurulunca yeniden belirlenen iş bölümüne göre dairesi değiştirilen dava dosyalarının mevcut halleriyle ilgili Daireye gönderileceği hükmü de dikkate alındığında Dairemizin tenkis davalarına bakma görevi bulunmamaktadır. Ne var ki, Yargıtay 1. Hukuk Dairesince de 25.2.2014 tarih 2014/3420-2014/4206 sayılı ilamı ile aidiyet kararı verilerek dosya Dairemize gönderilmiş olması nedeniyle temyiz incelemesinde görevli Dairenin belirlenmesi için dosyanın Yargıtay Hukuk Daireleri Başkanlar Kuruluna GÖNDERİLMESİNE, 5.3.2015 gününde oybirliği ile karar verildi.
