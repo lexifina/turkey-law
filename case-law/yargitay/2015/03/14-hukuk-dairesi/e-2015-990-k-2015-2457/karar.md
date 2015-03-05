@@ -1,0 +1,16 @@
+14. Hukuk Dairesi 2015/990 E. , 2015/2457 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Davacı vekili tarafından, davalılar aleyhine 06.06.2013 gününde verilen dilekçe ile ortaklığın giderilmesi istenmesi üzerine yapılan duruşma sonunda; davanın kabulüne dair verilen 09.06.2014 günlü hükmün Yargıtayca incelenmesi davalı ... Kayyımı tarafından istenilmekle süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+
+K A R A R
+
+Dava, ortaklığın giderilmesi isteğine ilişkindir.
+Mahkemece, ortaklığın satış suretiyle giderilmesine, taşınmaz üzerinde bulunan ağaçların davacıya ait olduğuna ilişkin iddiaya karşı tarafın itirazı gelmediği anlaşıldığından paylaştırılma esnasında ağaç bedellerinin davacı lehine verilmek suretiyle satış bedelinin tapu kaydına göre hak sahiplerine dağıtılmasına, karar verilmiştir.
+Hükmü, davalı ... kayyımı temyiz etmiştir.
+1-Dosya kapsamına, toplanan delillere, hükmün dayandığı gerekçelere göre davalı ... kayyımının aşağıdaki bendin kapsamı dışında kalan temyiz itirazları yerinde görülmemiş, reddi gerekmiştir.
+2-Mahkemece paydaşlığın (ortaklığın) satış suretiyle giderilmesine karar verilmesi halinde satışın nasıl yapılacağının ve satış bedelinin ne şekilde dağıtılacağının karar yerinde gösterilmesi gerekir. Satış bedelinin, satışına karar verilen taşınmaz paylı mülkiyet hükümlerine konu ise paydaşların tapudaki payları oranında, elbirliği halinde mülkiyet hükümlerine tabi olması halinde mirasçılık belgesindeki payları oranında hem paylı, hem de elbirliği mülkiyet halinin bir arada bulunması halinde ise tapudaki ve mirasçılık belgesindeki paylar nazara alınarak dağıtılmasına karar verilmesi gerekir.
+Paydaşlığın (ortaklığın) satış yoluyla giderilmesi halinde dava konusu taşınmaz üzerinde bina, ağaç v.s. gibi bütünleyici parçalar (muhdesat) varsa bunların arzla birlikte satılması gerekir. Ancak muhdesatın bir kısım paydaşlara (ortaklara) ait olduğu konusunda tapuda şerh varsa veya bu hususta bütün paydaşlar ittifak ediyorlarsa ve muhdesat arzın değerinde bir artış meydana getiriyorsa bu artışın belirlenmesi için dava tarihi itibariyle arzın ve muhdesatın değerleri ayrı ayrı tespit edilir. Belirlenen bu değerler toplanarak taşınmazın tüm değeri bulunur. Bulunan bu değerin ne kadarının arza ne kadarının muhdesata isabet ettiği yüzdelik (%...) oran kurulmak suretiyle belirlenir. Satış sonunda elde edilecek bedelin bölüştürülmesi de bu oranlar esas alınarak yapılır. Muhdesata isabet eden kısım muhdesat sahibi paydaşa, geri kalan bedel ise payları oranında paydaşlara (ortaklara) dağıtılır.
+Somut olaya gelince; yukarıdaki ilkelere uygun olarak satış bedelinin oran kurulmak suretiyle dağıtılmasına karar verilmesi gerekirken bu husus nazara alınmaksızın muhdesatın bedelinin muhdesat sahiplerine ödenmesine karar verilmesi doğru görülmemiş, bu sebeple kararın bozulması gerekmiştir.
+SONUÇ:Yukarıda (1) numaralı bentte açıklanan nedenlerle davalının diğer temyiz itirazlarının reddine, (2) numaralı bentte açıklanan nedenlerle davalının temyiz itirazının kabulü ile hükmün BOZULMASINA, peşin yatırılan harcın istek halinde yatırana iadesine, 05.03.2015 tarihinde oybirliği ile karar verildi.
