@@ -1,0 +1,11 @@
+11. Ceza Dairesi 2013/3731 E. , 2015/23130 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : Sanık ... için Mahkumiyet, sanıklar ... ve ... için mahkumiyet ve hükmün açıklanmasının geri bırakılması
+
+1-Müdafiinin sanıklar ... ve ... hakkında resmi belgede sahtecilik suçundan verilen hükmün açıklanmasının geri bırakılmasına ilişkin hükümlere yönelen temyiz isteminin incelenmesinde;
+Hükmün açıklanmasının geri bırakılmasına ilişkin kararların 5560 sayılı Yasa ile değişik 5271 sayılı CMK'nun 231/12. maddesi uyarınca temyizinin mümkün olmayıp, itiraza tabi olduğu anlaşılmakla, sanıklar müdafiinin vaki temyiz isteminin 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 317. maddesi uyarınca istem gibi REDDİNE, 5271 sayılı Ceza Muhakemesi Kanunu'nun 264/2. maddesi uyarınca başvurunun, itiraz dilekçesi olarak kabulü ile gereğinin mahallinde takdir ve ifasına,
+2-Sanık ...'un resmi belgede sahtecilik suçundan hakkında kurulan mahkumiyet hükmüne yönelen temyiz itirazlarının incelenmesine gelince;
+Yargıtay Ceza Genel Kurulunun 12.12.2006 gün ve 2006/11-301 esas, 2006/296 sayılı kararında da açıklandığı üzere “belli hakları kullanmaktan yoksun bırakılma” başlığı altında yeni sistemde güvenlik tedbiri olarak düzenlenmiş bulunan ve hapis cezası mahkumiyetinin yasal sonucu olan hak mahrumiyetlerinin kararda gösterilmemiş olsa bile kazanılmış hakka konu olamayacağından, 5237 sayılı TCK’nın 53. maddesinin infaz sırasında dikkate alınması mümkün görülmüş; mahkemece hükmün gerekçesinde sanık hakkında CMK'nın 231. maddesi uyarınca hükmün açıklanmasının geri bırakılmasına karar verileceği belirtildiği halde, hüküm fıkrasında uygulanmaması, ceza miktarı itibariyle CMK'nın 231. maddesinin uygulama olanağı bulunmadığından bozma nedeni yapılmamıştır.
+Toplanan deliller karar yerinde incelenip, sanığın suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde vasfı tayin, cezayı artırıcı ve azaltıcı sebeplerin nitelik ve dereceleri takdir kılınmış, hükmün açıklanmasının geri bırakılmama nedenleri gösterilmiş ve incelenen dosyaya göre verilen hükümde bir isabetsizlik görülmemiş olduğundan sanığın yerinde görülmeyen temyiz itirazlarının reddiyle hükmün istem gibi ONANMASINA, 05.03.2015 gününde oybirliğiyle karar verildi.
