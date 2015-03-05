@@ -1,0 +1,8 @@
+11. Hukuk Dairesi 2014/12698 E. , 2015/3005 K.
+
+"İçtihat Metni"MAHKEMESİ :TİCARET MAHKEMESİ
+
+Taraflar arasındaki davadan dolayı ... Asliye Ticaret Mahkemesi’nce verilen 12/12/2011 gün ve 2011/129-2011/133 sayılı hükmün Yargıtayca duruşmalı olarak incelenmesi davacı vekili tarafından istenilmekle dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+1- Birleşen davada davalılardan ... adına çıkarılan duruşma gününü bildirir çağrı tebligat belgesinin adı geçenin “adresten ayrılmıştır” meşruhatı ile geri çevrildiği anlaşılmakla; adı geçen davalının adresinin bildirilmesi ve yeni bir duruşma günü verilebilmesi için gerekli tebligat pulunun (63.00) TL temin edilerek gönderilmesi için dosyanın mahalline geri çevrilmesine karar verilmiştir.
+2- Duruşma istemli olarak asıl ve birleşen davada davacı Tasfiye Halinde ... vekili temyiz isteminde bulunduğu, ancak birleşen davada davalılardan ..., ... ve ...'e ilişkin tebligatların şimdiye kadar ilanen tebligat yolu ile yapıldığı anlaşılmaktadır. Bu durum karşısında ikinci kez duruşma gününü bildirir tebligatın da ilanen yapılması için asıl ve birleşen davada davacı vekili gerekli ilan ücret miktarı olan 700.00 TL nakten ödenmesi gerektiğinden, bizzat davacı vekili tarafından elden ödenmesi veya Onbirinci Hukuk Dairesi Yazı İşleri Müdürlüğü iş adresine ödenmek üzere posta havalesi ile Yargıtay Postanesi’ne gönderilmesi, şayet davacı mümeyyiz duruşma isteminden vazgeçiyor ise bu konudaki beyanlarının da alınarak gönderilmesi gerektiğinden, bu eksikliklerin giderilmesi için dosyanın yerel mahkemeye geri çevrilmesine karar vermek gerekmiştir.
+SONUÇ: Yukarıda (1) ve (2) nolu bentte açıklanan nedenlerden dolayı dosyanın mahalline GERİ ÇEVRİLMESİNE, 05.03.2015 tarihinde oybirliğiyle karar verildi.
