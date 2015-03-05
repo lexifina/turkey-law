@@ -1,0 +1,11 @@
+3. Hukuk Dairesi 2014/10689 E. , 2015/3610 K.
+
+"İçtihat Metni"MAHKEMESİ : ULUKIŞLA ASLİYE HUKUK MAHKEMESİ
+TARİHİ : 27/12/2013
+NUMARASI : 2013/114-2013/185
+
+Taraflar arasındaki alacak davasının mahkemece yapılan yargılaması sonucunda, davanın kabulüne yönelik olarak verilen hükmün, süresi içinde davalı tarafından temyiz edilmesi üzerine; temyiz dilekçesinin kabulüne karar verildikten sonra, dosya içerisindeki kağıtlar okunup gereği düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+Dosyadaki yazılara, kararın dayandığı delillerle kanuni gerektirici sebeplere ve özellikle delillerin takdirinde bir isabetsizlik görülmemesine göre, yerinde bulunmayan bütün temyiz itirazlarının reddi ile usul ve kanuna uygun olan hükmün ONANMASINA, 3.052.55 TL bakiye temyiz harcının temyiz edene yükletilmesine, 05.03.2015 günü oybirliğiyle karar verildi.
