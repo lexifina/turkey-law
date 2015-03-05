@@ -1,0 +1,10 @@
+1. Ceza Dairesi 2015/387 E. , 2015/1235 K.
+
+"İçtihat Metni"MAHKEMESİ : Ağır Ceza Mahkemesi
+SUÇ : Nitelikli şekilde kasten öldürme ve 6136 sayılı Kanuna aykırılık
+
+TÜRK MİLLETİ ADINA
+Hükümlü .. hakkında maktül ..'ya yönelik nitelikli şekilde kasten öldürme ve 6136 sayılı yasaya aykırılık suçlarından Erzurum l.Ağır Ceza Mahkemesinin 20,06.2005 tarih, 2004/286 Esas, 2005/208 Karar sayılı hükmünün sanık müdafii tarafından temyizi üzerine Dairemizce 21.11.2006 tarih, 2006/2474 Esas, 2006/5066 Karar sayılı ilam İle ONAMA kararı verildiği, Dairemizin kararına karşı CMUK'nun 322. maddesi uyarınca Yargıtay Cumhuriyet Başsavcılığının 11.01.2015 gün ve KD-2014/404037 sayılı yazısı ile mahkemece her suç yönünden de 5252 sayılı Yasanın 9. maddesi hükmüne uygun olarak ayrı ayrı karşılaştırma yapılarak, lehe yasanın belirlenmesi ve her iki suçtan tayin edilen sonuç cezaların 765 sayılı Yasanın 68 ila 77. maddelerindeki ilkelere göre içtimasına karar verilmesi zorunluluk bulunması gerekçesiyle itirazda bulunulduğu anlaşılmakla yapılan incelemede;
+765 sayılı TCK ile 5237 sayılı TCK hükümlerinin, her eyleme ayrı ayrı, denetime olanak verecek şekilde somut karşılaştırma yapılarak, lehe yasa hükmünün tespit edilmesi ve buna göre uygulama yapılması gerektiği anlaşıldığından Yargıtay Cumhuriyet Başsavcılığı itirazının KABULÜNE, Dairemizce hükümlü .. hakkında nitelikli şekilde kasten öldürme ve 6136 sayılı yasaya aykırılık suçlarından verilen 21.11.2006 tarih, 2006/2474 Esas, 2006/5066 Karar sayılı ONAMA KARARININ KALDIRILMASINA karar verildikten sonra gereği düşünüldü;
+Yargıtay Ceza Genel Kurulu'nun Dairemizce de benimsenen 17.04.2007 gün ve 2007/1-32-97 sayılı kararı uyarınca, 1 Haziran 2005 tarihinden önce işlenen suçlarda, her suç yönünden ayrı ayrı yapılan değerlendirme sonucu, her suçla ilgili lehe yasa ve buna göre her suçun sonuç cezası belirlendikten sonra, 765 sayılı TCK.nun 68-77 maddelerindeki ilkelere göre cezaların toplanmasına ilişkin karar verilmesi gerektiğinin düşünülmemesi,
+Bozmayı gerektirmekle, hükümlü hakkında kurulan hükümlerin BOZULMASINA, 05/03/2015 gününde oybirliği ile karar verildi.
