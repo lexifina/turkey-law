@@ -1,0 +1,11 @@
+12. Hukuk Dairesi 2015/1870 E. , 2015/4754 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki borçlu tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+Borçlu, düşmüş olan hacze dayalı olarak yapılan kıymet takdirinin geçersiz olduğunu, yeniden kıymet takdiri yapılmadan gerçekleştirilen ihalenin usulsüz olduğunu ileri sürerek ihalenin feshi istemiyle icra mahkemesine başvurduğu, mahkemece istemin reddine karar verildiği anlaşılmıştır.
+Borçlunun taşınmazı üzerine 21/06/2012 tarihinde haciz konulduğu, alacaklının talebi üzerine 16/01/2013 tarihinde haczin yenilendiği, ihaleye esas olan kıymet takdirinin 22/03/2013 tarihinde yapıldığı ve 10/07/2014 tarihinde ihalenin gerçekleştirildiği anlaşılmaktadır.
+16/01/2013 günlü haciz tarihi itibari ile yürürlükte bulunan 6352 Sayılı yasa ile değişik İİK'nun 106. maddesinde; “ Alacaklı, haczolunan mal taşınır ise hacizden itibaren altı ay, taşınmaz ise hacizden itibaren bir yıl içinde satılmasını isteyebilir. Aynı Kanunun 110.maddesinde ise; “Bir malın satılması kanuni müddet içinde istenmez veya talep geri alınıp da, bu müddet içinde yenilenmezse o mal üzerindeki haciz kalkar”hükmü yer almaktadır.
+Alacaklının 14.03.2014 tarihininde satış talebinde bulunduğu, bu durumda alacaklının satış talebinin 1 yıl geçtikten sonra olduğu anlaşılmaktadır. 16/01/2013 tarihinde konulan haciz İİK'nun 106 ve 110. maddesine göre kalkmış olduğunda, bu hacze dayalı olarak belirlenen kıymet takdiri herhangi bir hüküm ve sonuç doğurmaz. Bu husus mahkemece resen gözetilir.
+O halde mahkemece kalkmış hacze dayalı kıymet takdiri esas alınarak ihalenin yapılması usulsüz olup ihalenin feshi yerine şikayetin reddi yönünde hüküm tesisi doğru görülmemiştir.
+SONUÇ : Borçlunun temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 05.03.2015 gününde oybirliğiyle karar verildi.
