@@ -1,0 +1,7 @@
+19. Hukuk Dairesi 2014/14510 E. , 2015/3092 K.
+
+"İçtihat Metni"Davacı... Varlık Yönetimi A.Ş.vek.Av.... ile davalılar 1-... İnşaat Taahhüt ve Tic. Ltd. Şti 2-... 3-... 4-.... Yapı İnş Taah ve Tic. Ltd.Şti.vek.Av.... 5-.... Savunma San Güv. Sist ve Hiz Dış Tic. Bilgi Gı. San. ve Tic. A.Ş.aralarındaki itirazın iptali davası hakkında İstanbul 25. Asliye Ticaret Mahkemesi’nden verilen 17.03.2014 gün ve 2011/148-2014/89 E.K. sayılı hükmün davacı ve bir kısım davalılar vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşuldu.
+
+-KARAR-
+
+Davalı ..... Savunma San. Güv. Sist ve Hiz Dış Tic. Bilgi Gı. San ve Tic. A.Ş.’ye yargılama aşamasında, dava dilekçesinde belirtilen adresine çıkartılan tebligatın bilâ tebliğ dönmesi üzerine, ticaret sicilinden adres sorularak, bu adrese çıkartılan tebligatın da bilâ tebliğ dönmesi üzerine, ticaret sicilinden gelen adrese TK.’nun 35. maddesine göre tebligatlar yapılmıştır. Ticaret sicilinden gelen adres 2010 yılında dava dosyasına bildirilen adrestir. Gerekçeli karar ile davacı vekilinin temyiz dilekçesi de adı geçen davalının ticaret sicilinden gelen adresine TK’nun 35. maddesine göre tebliğ edilmiştir. Adı geçen davalının ticaret sicilinden güncel adresinin sorularak, bildirilen adrese TK. hükümlerine göre gerekçeli karar ile davacı vekili tarafından verilen temyiz dilekçesinin tebliğ edilmesinden ve beklenmesi gereken sürenin geçmesinden sonra gönderilmek üzere dosyanın yerel mahkemesine GERİ ÇEVRİLMESİNE, 05.03.2015 gününde oybirliğiyle karar verildi.
