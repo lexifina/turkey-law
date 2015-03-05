@@ -1,0 +1,10 @@
+17. Hukuk Dairesi 2013/14422 E. , 2015/3892 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın kısmen kabulüne dair verilen hükmün süresi içinde davalı ... Belediye Başkanlığı vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+-K A R A R-
+Davacı vekili, davalıların sürücüsü ve işleteni olan aracın davacıların yaya olan desteklerine çarparak ölümüne neden olduğunu, kazanın davalı tarafın kusurundan kaynaklandığını belirterek fazlaya ilişkin hakları saklı kalmak kaydı ile her bir davacı için 1000,00'er TL destekten yoksun kalma tazminatı ile davacı ... için 25.000,00 TL diğer üç davalı için ayrı ayrı 20.000,00'er TL manevi tazminatın kaza tarihinden itibaren işleyecek yasal faizi ile davalılardan müştereken ve müteselsilen tahsiline karar verilmesini talep etmiş iken; ıslah dilekçesi ile maddi tazminata ilişkin talebini yükseltmiştir.
+Davalılar vekili, davanın reddini savunmuştur.
+Mahkemece, toplanan delillere ve bilirkişi raporuna dayanılarak; davanın kısmen kabulü ile; ... için 85.641,78 TL, ... için 22.048,31 TL, ... için 22.048,31 TL, ... için 5.109,44 TL maddi tazminat ile davacı ... için 15.000,00 TL diğer üç davacı için ayrı 10.000,00'er TL manevi tazminatın kaza tarihinden itibaren işleyecek yasal faizi ile davalılardan müştereken ve müteselsilen tahsili ile davacıya verilmesine karar verilmiş; hüküm, davalı Belediye vekili tarafından temyiz edilmiştir.
+Mahkemece toplanıp değerlendirilen delillere, özellikle oluşa ve dosya içeriğine uygun olarak düzenlenen uzman bilirkişi raporunda belirtilen kusur oranının ve tazminata ilişkin hesaplamanın hükme esas alınmasında bir usulsüzlük bulunmamasına göre davalı ... Belediye Başkanlığı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA ve aşağıda dökümü yazılı 9.213,44 TL kalan onama harcının temyiz eden davalı .... Belediye Başkanlığından alınmasına 5.3.2014 gününde oybirliğiyle karar verildi.
