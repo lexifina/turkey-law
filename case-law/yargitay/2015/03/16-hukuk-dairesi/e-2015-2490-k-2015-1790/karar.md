@@ -1,0 +1,8 @@
+16. Hukuk Dairesi 2015/2490 E. , 2015/1790 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ : TAPU İPTALİ VE TESCİL
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Davacı, ..... Köyü çalışma alanında bulunan ve kadastro sırasında tespit harici bırakılan taşınmaz bölümü hakkında kazandırıcı zamanaşımı zilyetliğine dayanarak tescil istemiyle dava açmıştır. Mahkemece yapılan yargılama sonunda davanın kabulüne, dava konusu .... ilçesi ..... Köyü 290, 822 parsel sayılı taşınmazlar ve yol arasında kalan fen bilirkişisinin 07.05.2013 tarihli rapor ekindeki haritada gösterdiği 18.761 m2'lik taşınmazın davacı ..... adına tapuya tesciline karar verilmiş; hüküm, davalı Hazine vekili tarafından temyiz edilmiştir.
+Dava; TMK'nın 713/1, 3402 sayılı Kadastro Kanunu'nun 14 ve 17. maddelerine dayalı tescil isteğine ilişkindir. Kadastroca tescil harici bırakılan yerler için açılan tescil davalarında TMK’nın 713/4 ve 5. fıkraları gereğince keşif sonucu elde edilen bilirkişinin rapor ve krokisine göre gerekli ilanların yöntemine uygun bir biçimde yapılması, ilanın yapıldığı gazete ile ilan tutanaklarının dosya arasına konulması, yasal 3 aylık sürenin dolmasının beklenilmesi gerekir. Mahkemece belirtilen hususlar göz ardı edilerek yazılı olduğu şekilde hüküm kurulması isabetsiz olup, davalı Hazine vekilinin temyiz itirazları açıklanan nedenle yerinde bulunduğundan kabulüyle hükmün BOZULMASINA, bozma nedenine göre sair hususların şimdilik incelenmesine yer olmadığına, 05.03.2015 gününde oybirliğiyle karar verildi.
