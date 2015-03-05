@@ -1,0 +1,23 @@
+7. Hukuk Dairesi 2015/3313 E. , 2015/3602 K.
+
+"İçtihat Metni"Mahkemesi : Bursa 4. İş Mahkemesi
+Tarihi : 11/06/2013
+Numarası : 2012/285-2013/372
+
+5521 sayılı İş Mahkemeleri Kanunu'nun 8'inci maddesine göre iş mahkemesinden verilen kararlar tefhim ve tebliğ tarihinden itibaren 8 gün içinde temyiz olunabilir. 6100 sayılı HMK'nun geçici 3'üncü maddesinin 1'inci fıkrasında; “Bölge Adliye Mahkemelerinin, 26/9/2004 tarihli ve 5235 sayılı Adli Yargı İlk Derece Mahkemeleri ile Bölge Adliye Mahkemelerinin Kuruluş, Görev ve Yetkileri Hakkında Kanunun geçici 2'nci maddesi uyarınca Resmî Gazete’de ilan edilecek göreve başlama tarihine kadar, 1086 sayılı Kanunun temyize ilişkin yürürlükteki hükümlerinin uygulanmasına devam olunur.” 2'nci fıkrasında ise; "Bölge Adliye Mahkemelerinin göreve başlama tarihinden önce aleyhine temyiz yoluna başvurulmuş olan kararlar hakkında, kesinleşinceye kadar 1086 sayılı Kanunun 26/09/2004 tarihli ve 5236 sayılı Kanunla yapılan değişiklikten önceki 427 ilâ 454'üncü madde hükümlerinin uygulanmasına devam olunur." denmiştir.
+6100 sayılı HMK'nun hükmü düzenleyen 294'üncü maddesinde aynen;
+(1)Mahkeme, usule veya esasa ilişkin bir nihai kararla davayı sona erdirir. Yargılama sonunda uyuşmazlığın esası hakkında verilen nihai karar, hükümdür.
+(2)Hüküm, yargılamanın sona erdiği duruşmada verilir ve tefhim olunur.
+(3)Hükmün tefhimi, her hâlde hüküm sonucunun duruşma tutanağına geçirilerek okunması suretiyle olur.
+(4)Zorunlu nedenlerle sadece hüküm sonucunun tefhim edildiği hâllerde, gerekçeli kararın tefhim tarihinden başlayarak bir ay içinde yazılması gerekir.
+(5)Hükmün tefhimini, duruşmada bulunanlar ayakta dinler.
+(6)Hükme ilişkin hususlar, niteliğine aykırı düşmedikçe, usule ilişkin nihai kararlar hakkında da uygulanır." denmiştir.
+Aynı kanunun 321'inci maddesinde de;
+"(1)Tahkikatın tamamlanmasından sonra, mahkeme tarafların son beyanlarını alır ve yargılamanın sona erdiğini bildirerek kararını tefhim eder. Taraflara beyanda bulunabilmeleri için ayrıca süre verilmez.
+(2)Kararın tefhimi, mahkemece hükme ilişkin tüm hususların gerekçesi ile birlikte açıklanması ile gerçekleşir. Ancak zorunlu hâllerde, hâkim bu durumun sebebini de tutanağa geçirmek suretiyle, sadece hüküm özetini tutanağa yazdırarak kararı tefhim edebilir. Bu durumda gerekçeli kararın en geç bir ay içinde yazılarak tebliğe çıkartılması gerekir." şeklinde düzenleme yer almıştır.
+Yukarıda yazılı yasal düzenlemeler kapsamında, yerel mahkemece duruşmada tefhim edilen hüküm gerekçe taşımayıp sadece hüküm sonucunu yani kısa kararı içeriyorsa gerekçeli kararın her halükarda davanın taraflarına veya vekille temsil varsa vekillerine tebliğ edilmesi gerekmektedir. Bir başka anlatımla, sadece hüküm sonucunun yani kısa kararın tefhim edildiği durumlarda, taraflar ya da vekilleri duruşmada hazır olsalar dahi gerekçeli kararın taraflara veya vekille temsil halinde vekillerine tebliğ edilmesi gerekir.
+Somut olay açısından yapılan tespit ve değerlendirmede, gerekçeli kararın Davacıya tebliğ edilip edilmediği dosya kapsamından anlaşılamamaktadır.
+Bu nedenle;
+1-Davacı vekiline gerekçeli karar tebliğ edilmişse tebliğe ilişkin evrakın (tebligat parçasının) eklenmesi,
+2-Tebliğ edilmemişse gerekçeli kararın davacı vekiline tebliğ edilmesi,
+3-Davacı vekilinin hükmü temyiz etmesi halinde, temyiz dilekçesinin hukuki dinlenilme hakkının sağlanması açısından karşı tarafa tebliğ edilmesi ve bu şekilde temyiz ve tebliğe ilişkin usuli işlemler tamamlanarak tekrar Dairemize gönderilmesi için dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 05/03/2015 gününde oybirliğiyle karar verildi.
