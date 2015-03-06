@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2014/3862 E. , 2015/3982 K.
+
+"İçtihat Metni"
+... ile 1-... Gıda Kağıt Sağlık ve Temizlik Maddesi İmalat Paz.Ltd.Şti. 2) Sosyal Güvenlik Kurumu Başkanlığı adına Av. ... aralarındaki dava hakkında ... ... 7. İş Mahkemesinden verilen 05.12.2013 günlü ve 2010/225-2013/842 sayılı hükmün, davalı Kurum avukatı tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+7201 sayılı Kanunun 11’inci maddesi uyarınca vekil vasıtasıyla takip edilen işlerde tebligat vekile yapılır. Anılan madde gereğince gıyabi hükmün vekili yerine davacı asile tebliği usulsüz olduğundan; gıyabi hükmün davacı vekiline yöntemince tebliğ edilerek, temyiz süresi geçtikten ve gerektiğinde 6100 sayılı Hukuk Muhakemeleri Kanununun geçici 3. maddesindeki düzenleme de gözetilerek, Hukuk Usulü Muhakemeleri Kanununun 432. maddesindeki prosedür işletildikten sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, temyiz itirazlarının bu noksanlık giderilip dosya geldikten sonra incelenmesine, 06.03.2015 gününde oybirliğiyle karar verildi.
