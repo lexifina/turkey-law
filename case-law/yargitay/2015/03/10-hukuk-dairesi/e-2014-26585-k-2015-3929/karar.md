@@ -1,0 +1,12 @@
+10. Hukuk Dairesi 2014/26585 E. , 2015/3929 K.
+
+"İçtihat Metni"Mahkemesi : İş Mahkemesi
+Dava, aidiyet istemine ilişkindir.
+
+Mahkemece, davanın kabulüne karar verilmiştir.
+Hükmün, davalılar Kurum ve ....... A.Ş. avukatları ile ..... tarafından temyiz edilmesi üzerine, temyiz isteklerinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi Mustafa Başar Taşbaş tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+1)Dosyadaki yazılara, toplanan delillere ve hükmün dayandığı gerektirici sebeplere göre, davalı .......’nin aşağıdaki bendin dışında taraflar vekillerinin sair temyiz itirazlarının reddi gerekir.
+2)Kanunda yazılı hâller dışında, yargılama giderlerinin, aleyhine hüküm verilen taraftan alınmasına karar verilir (HMK m. 326/I). Davada iki taraftan her biri kısmen haklı çıkarsa, mahkeme, yargılama giderlerini tarafların haklılık oranına göre paylaştırır(HMK m. 326/2). Hukuk Muhakemeleri Kanununun 326. maddesinde tarafların kusuru değil, davada haklı çıkma oranları göz önünde tutulmuştur.
+Eldeki dosyada, davalı..... adına kayıtlı olan 1971-1974 tarihleri arasındaki çalışmaların davacıya ait olduğuna ilişkin mahkeme kabulünde bir isabetsizlik yoksa da, davalı .....’nin davanın açılmasına sebebiyet vermediğinden yargılama giderinden sorumlu tutularak hüküm kurulması, usul ve yasaya aykırı olup, bozma nedenidir.
+Ne var ki; bu hususun düzeltilmesi yeniden yargılama yapılmasını gerektirmediğinden hüküm bozulmamalı, 6217 sayılı Kanun’un 30’uncu maddesi ile 6100 sayılı Hukuk Muhakemeleri Kanunu’na eklenen geçici 3’üncü madde atfıyla uygulanmakta olan 1086 sayılı Hukuk Usulü Muhakemeleri Kanununun 438’inci maddesi gereğince düzeltilerek onanmalıdır.
+SONUÇ: Yukarıda açıklanan nedenlerle; hüküm fıkrasının 2. bendinde yer alan ‘diğer davalılardan müşterek ve müteselsilen’ sözcüklerinin çıkartılarak yerine davalı ‘davalı ....... A.Ş.’den’ sözcüklerinin yazılmasına, 3. bendinde yer alan diğer davalılardan müşterek ve müteselsilen’ sözcüklerinin çıkartılarak yerine ‘davalı ...... A.Ş.’den’ sözcüklerinin yazılmasına, 4. bendinde yer alan ‘giderinin’ sözcüğünden sonra ‘davalı...... hariç’ sözcüklerinin yazılmasına, 6. bendinde yer alan ‘ücretinin’ sözcüklerinden sonra ‘davalı..... hariç’ sözcüklerinin yazılmasına ve hükmün bu şekli ile DÜZELTİLEREK ONANMASINA, aşağıda yazılı temyiz harcının Kurum haricindeki diğer davalılardan alınmasına, 06.03.2015 günü oybirliğiyle karar verildi.
