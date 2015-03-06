@@ -1,0 +1,8 @@
+10. Hukuk Dairesi 2014/21376 E. , 2015/3999 K.
+
+"İçtihat Metni"Mahkemesi : İş Mahkemesi
+
+Dava, ... sigortasına giriş tarihinin Türkiye’de sigorta başlangıcı olarak tespiti istemine ilişkindir.
+Mahkemece, ilamında belirtildiği şekilde davanın kabulüne karar verilmiştir.
+Hükmün, davalı Kurum vekili tarafından temyiz edilmesi üzerine temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi ..... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+Dosyadaki yazılara, kararın dayandığı delillerle kanuni gerektirici sebeplere ve özellikle; yurtiçi sigortalılık kaydı bulunmadan, 08.03.2012 günlü borçlanma başvurusu ve 07.05.2012 tarihli kısmi ödemeyle...’da geçen 29.01.1995-31.12.2010 tarihleri arasındaki süreyi 5510 sayılı Yasanın 4/1-b maddesinde öngörülen sigortalılık niteliğinde borçlanan, daha sonra 02.09.2013-06.09.2013 tarihleri arasında 5510 sayılı Yasanın 4/1-a maddesi kapsamında çalıştıktan sonra, 26.11.2013 günlü borçlanma başvurusu ve 07.01.2014 tarihli kısmi ödeme ile ...’da geçen 27.02.1978-18.02.1989 tarihleri arasındaki süreyi 5510 sayılı Yasanın 4/1-a maddesinde öngörülen sigortalılık niteliğinde borçlanan davacının, Türkiye Cumhuriyeti ile .........arasında imzalanan Sosyal Güvenlik Sözleşmesinin konuya ilişkin 29’uncu maddesinin 4’üncü fıkrası hükmü uyarınca......sigortasına giriş olan 27.02.1978 tarihinin, Türkiye’de 5510 sayılı Yasanın 4/1-a maddesinde öngörülen sigortalılığa giriş niteliğinde olmasına göre, yerinde görülmeyen bütün temyiz itirazlarının reddiyle usûl ve kanuna uygun olan hükmün ONANMASINA, 06.03.2015 gününde oybirliğiyle karar verildi.
