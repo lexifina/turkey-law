@@ -1,0 +1,10 @@
+10. Hukuk Dairesi 2015/104 E. , 2015/4056 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Hukuk(İş) Mahkemesi
+
+Dava, sigortalılık başlangıcının tespiti istemine ilişkindir.
+Mahkemece, ilamında belirtilen gerekçelerle davanın kabulüne karar verilmiştir.
+Hükmün, davalı Kurum vekili tarafından temyiz edilmesi üzerine temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi ......... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+506 sayılı Kanunun 60/G maddesi; malüllük, yaşlılık ve ölüm sigortaları uygulanmasında 18 yaşından önce malüllük, yaşlılık ve ölüm sigortalarına tabi olanların sigortalılık sürelerinin 18 yaşını doldurdukları tarihte başlamış kabul edileceği ancak bu tarihten önceki sürelerin prim ödeme gün sayısına dahil edileceği hükmünü içermekte olup, aynı Kanunun Geçici 54.maddesi kapsamında 01.04.1981 tarihinden önce malullük,yaşlılık ve ölüm sigortalarına tescili bulunmayan ve 10.02.1972 doğumlu olan davacı sigortalının; sigortalılık başlangıcı olarak 18 yaşını ikmal ettiği 10.02.1990 tarihinin esas alınması gerektiğinin karar yerinde gösterilmemiş olması, usul ve yasaya aykırı olup, bozma nedenidir.
+Ne var ki, bu konuların düzeltilmesi yeniden yargılama yapılmasını gerektirmediğinden hüküm bozulmamalı, 01.10.2011 tarihinde yürürlüğe giren 6100 sayılı Hukuk Muhakemeleri Kanunu'nun geçici 3. maddesi yollamasıyla 1086 sayılı Hukuk Usulü Muhakemeleri Kanununun 438. maddesi gereğince düzeltilerek onanmalıdır.
+S O N U Ç :Hüküm fıkrasının sigortalılık süresine ilişkin birinci bendinde yazılı cümle sonunda yer alan “tespitine” sözcüğünden önce “ve 506 sayılı Yasanın 60/G maddesi gereğince, malüllük, yaşlılık ve ölüm sigortalarına esas olmak üzere sigortalılık başlangıcı olarak 18 yaşını ikmal ettiği 10.02.1990 tarihinin esas alınması ve tespitine karar verilen 1 günlük sürenin prim ödeme gün sayısına dahil edilmesi gerektiğinin” rakam ve sözcüklerinin yazılmasına ve hükmün bu şekliyle DÜZELTİLEREK ONANMASINA, 06.03.2014 gününde oybirliğiyle karar verildi.
