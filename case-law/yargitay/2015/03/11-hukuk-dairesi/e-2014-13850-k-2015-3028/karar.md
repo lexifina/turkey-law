@@ -1,0 +1,11 @@
+11. Hukuk Dairesi 2014/13850 E. , 2015/3028 K.
+
+"İçtihat Metni"ASLİYE TİCARET MAHKEMESİ
+
+Taraflar arasında görülen davada ... Asliye Ticaret Mahkemesi’nce verilen 06/09/2012 gün ve 2009/541-2012/408 sayılı kararı onayan Daire’nin 06/05/2014 gün ve 2013/1212/2014/8522 sayılı kararı aleyhinde davacılar vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği görüşülüp düşünüldü:
+Davacılar vekili, davalının müvekkili şirketin toplam 4.000.000 TL olan sermayesinin % 2'sine tekabül eden 80.000.00 TL'lik kısmına sahip olduğunu, taraflarca imzalanan 01.11.2006 günlü sözleşme gereği davalının hissesini bedelsiz olarak geri vermesi gerektiğini, sözleşme sona erdiği halde davalının hissesini devretmemesi, davalının taahhütlerini yerine getirmemesi sebebiyle müvekkili şirket hisselerine üçüncü kişilerce haciz konulduğunu ileri sürerek, davalının hissesinin 40.000,00 TL'lik bölümünün müvekkili ..., 40.000,00 TL'lik bölümünün ise müvekkili ... adına herhangi bir haciz veya kısıtlama olmaksızın hükmen devir ve tesciline, devrin mümkün olmaması halinde 80.000,00 TL'nin dava tarihinden itibaren işleyecek avans faizi ile davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
+Davalı vekili davanın reddini istemiştir.
+Mahkemece davanın reddine dair verilen kararın davacılar vekilince temyizi üzerine karar Dairemizin 2013/1212 E., 2014/8522 K. sayılı ilamıyla onanmıştır.
+Davacılar vekili karar düzeltme isteminde bulunmuştur.
+Yargıtay ilamında benimsenen gerektirici sebeplere göre, davacılar vekilinin HUMK’nın 440. maddesinde sayılan hallerden hiçbirini ihtiva etmeyen karar düzeltme isteğinin reddi gerekir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacılar vekilinin karar düzeltme isteğinin HUMK’nın 442. maddesi gereğince REDDİNE, aşağıda yazılı bakiye 05,20 TL karar düzeltme harcının ve 3506 sayılı Yasa ile değiştirilen HUMK'nın 442/3. maddesi hükmü uyarınca takdiren 251,00 TL para cezasının karar düzeltilmesini isteyen davacılardan alınarak hazineye gelir kaydedilmesine, 06/03/2015 tarihinde oybirliğiyle karar verildi.
