@@ -1,0 +1,11 @@
+11. Hukuk Dairesi 2014/17673 E. , 2015/3080 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen davada Asliye Hukuk Mahkemesi’nce verilen 10/07/2014 tarih ve 2009/71-2014/313 sayılı kararın Yargıtayca incelenmesi davalı ve dahili davalılar vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi .... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, ... numaralı otomat boy çift dikiş mekanizması başlıklı faydalı model belgesinin yenilik ve ayırt edicilik niteliği taşımadığını ileri sürerek, faydalı model belgesinin hükümsüzlüğüne karar verilmesini talep ve dava etmiş, 20.03.2009 tarihli dilekçeyle dava, davalı ... aleyhine açılmış ise de faydalı model belgesinin bu davalı haricinde ... ve .... adlarına da kayıtlı olduğunu belirterek bu kişilerin davaya dahil edilmesini istemiştir.
+Davalı ve dahili davalılar vekili, müvekkillerinin ciddi calışmalar sonucu dava konusu faydalı model belgesini tescil ettirdiklerini, gerek başvuruda gerek sonraki dönemde faydalı model belgesine itirazda bulunulmadığını savunarak, davanın reddini istemiştir.
+Mahkemece, iddia, savunma, benimsenen bilirkişi raporu ve dosya kapsamına göre, dava konusu .... numaralı otomat boy çift dikiş mekanizması başlıklı faydalı model belgesinin yenilik unsuru taşımadığı, tekniğin bilinen durumunu aşmadığı gerekçesiyle davanın kabulü ile faydalı model belgesinin hükümsüzlüğüne karar verilmiştir.
+Kararı, davalı ve dahili davalılar vekili temyiz etmiştir.
+Dava dosyası içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre, davalı ve dahili davalılar vekilinin tüm temyiz itirazları yerinde değildir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davalı ve dahili davalılar vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı bakiye 2,50 TL temyiz ilam harcının temyiz edenlerden alınmasına, 06/03/2015 tarihinde oybirliğiyle karar verildi.
