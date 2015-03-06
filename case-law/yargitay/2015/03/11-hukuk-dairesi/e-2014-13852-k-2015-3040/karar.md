@@ -1,0 +1,7 @@
+11. Hukuk Dairesi 2014/13852 E. , 2015/3040 K.
+
+"İçtihat Metni"ASLİYE TİCARET MAHKEMESİ
+
+Taraflar arasında görülen davada Asliye Ticaret Mahkemesi’nce verilen 11/07/2012 gün ve 2010/874-2012/855 sayılı kararı bozan Daire’nin 18/04/2014 gün ve 2013/836-2014/7686 sayılı kararı aleyhinde ..., ... ve ... vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve tüm belgeler okunup, incelendikten sonra gereği görüşülüp düşünüldü:
+Dava dışı ... hakkında açılmış bir davanın bulunmadığı, adı geçen şirketin görülmekte olan davaya müdahale talebinin de olmadığı, müdahale talebinde bulunanlar ... ile ...’in bu taleplerinin mahkemece reddedildiği ve onlar tarafından fer'i müdahale talebinin reddine dair kararın temyiz edilmediği, bu şekilde ... ile ... ve ...’in davada taraf sıfatlarının bulunmadığı, mahkemenin gerekçesinde yer alan "Dava dışı ... (...) ... Firması tarafından davacı şirketin ana faaliyet konusu itibarıyla compost numunesi üretiminin yapılması suretiyle haksız rekabetin gerçekleştiği de dosya kapsamından anlaşılmaktadır" şeklindeki ibarenin işbu davada taraf olmayanlar hakkında hukuki bir sonuç doğrurmasına olanak bulunmaması karşısında, adı geçenler vekili tarafından verilen karar düzeltme istemli dilekçenin reddine karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle ..., ... ve ... vekilinin karar düzeltme istemli dilekçesinin REDDİNE, ödedikleri karar düzeltme harcının istekleri halinde karar düzeltme isteyenlere iadesine, 06/03/2015 tarihinde oybirliğiyle karar verildi.
