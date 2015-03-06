@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2014/9802 E. , 2015/4232 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle Öldürme
+Hüküm : TCK' nın 85/1, 53/6. maddeleri uyarınca mahkumiyet
+
+Taksirle öldürme suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Ölü muayenesi ve otopsi sırasında hazır bulunarak kesin ölüm nedenini bildiren adli tıp uzmanı bilirkişi doktor ...’in yemininin yaptırılmaması, kesin ölüm nedenine ilişkin tereddüt ve aksi yönde iddia bulunmadığından, taksirli suçlar açısından temel cezanın belirlenmesinde TCK'nın 61/1 ve 22/4. madde ve fıkralarında yer alan ölçütlerden olan failin kusuru, meydana gelen zararın ağırlığı, suçun işleniş biçimi ile suçun işlendiği yer ve zaman nazara alınmak suretiyle TCK'nın 3/1. maddesi uyarınca işlenen fiilin ağırlığıyla orantılı olacak şekilde maddede öngörülen alt ve üst sınırlar arasında hakkaniyete uygun bir cezaya hükmolunması gerekirken, sanığın tam kusurlu olduğunun mahkemece de kabul edildiği somut olayda, sanığın taksirinin yoğunluğu ve meydana gelen ölüm sonucu gözetilerek, alt sınırdan daha fazla uzaklaşılması gerektiğinin gözetilmemesi ile sanığın 83 promil alkollü vaziyette, yağmurlu havada asfalt zeminin kaygan olduğu sırada, gece karanlığında dik eğimli virajlı yola, 50km/h hız tahditi olmasına rağmen 80km hızla girdiği gözönüne alınarak hakkında bilinçli taksir hükümlerinin uygulanması gerektiğinin gözetilmemesi ise, aleyhe temyiz bulunmadığından bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafiinin eksik inceleme ile hüküm kurulduğuna ve kusura ilişkin temyiz itirazlarının reddiyle, eleştirilen hususlar dışında sair yönleri usul ve kanuna uygun olan hükmün isteme uygun olarak ONANMASINA, 06.03.2015 tarihinde oybirliğiyle karar verildi.
