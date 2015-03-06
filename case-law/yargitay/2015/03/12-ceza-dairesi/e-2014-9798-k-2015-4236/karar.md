@@ -1,0 +1,12 @@
+12. Ceza Dairesi 2014/9798 E. , 2015/4236 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle Öldürme
+Hüküm : TCK' nın 85/1, 62/1, 53/1, 53/6. maddeleri uyarınca mahkumiyet
+
+Taksirle öldürme suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii ve katılanlar vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+5271 sayılı CMK'nın 226/2. maddesi uyarınca cezaya ek olarak güvenlik tedbirlerinin uygulanabileceği haller ilk defa duruşmada ortaya çıkarsa ek savunma hakkı verilmesi gerektiği, somut olayda ise sürücü belgesinin geri alınmasının yargılamanın başından beri verilen cezaya ek olarak uygulanabilir nitelikte olup ek savunma gerektirmediği anlaşılmakla, TCK.nun 53/6. maddesinin uygulanması konusunda sanığa ek savunma verilmemesi bozma nedeni yapılmamış, olay yeri sokağa kum yığınını döküp bırakanlar hakkında gereğinin takdir ve ifası mümkün görülmüştür.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafiinin eksik inceleme ile hüküm kurulduğuna, lehe hükümlerin uygulanmadığına, katılanlar vekilinin ise sanığa verilen cezanın az olduğuna ilişkin yerinde görülmeyen temyiz itirazlarının reddine, ancak;
+1-)5237 sayılı TCK'nın 53/1. maddesindeki hak yoksunluklarının taksirli suçlarda uygulama olanağı bulunmadığı gözetilmeden, anılan madde ile hak yoksunluğuna hükmedilmesi,
+2-)Kendilerini vekil ile temsil ettiren katılanlar lehine karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi uyarınca vekalet ücretine hükmedilmesi gerektiğinin gözetilmemesi,
+Kanuna aykırı olup, sanık müdafii ile katılanlar vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden, verilen hükmün bu sebeplerden dolayı 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince isteme uygun olarak BOZULMASINA, ancak yeniden yargılamayı gerektirmeyen bu konularda, aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye İstinaden hak yoksunluğuna ilişkin paragrafın hükümden çıkartılması ve yine hükme “Karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi uyarınca 1.320,00 TL maktu vekalet ücretinin sanıktan alınarak katılanlara ödenmesine” paragraflarının ilave edilmesi hükümdeki diğer hususların aynen bırakılması suretiyle, sair yönleri usul ve kanuna uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 06.03.2015 tarihinde oybirliğiyle karar verildi.
