@@ -1,0 +1,11 @@
+11. Hukuk Dairesi 2014/13677 E. , 2015/3030 K.
+
+"İçtihat Metni" ASLİYE TİCARET MAHKEMESİ
+
+Taraflar arasında görülen davada Asliye Ticaret Mahkemesi’nce verilen 12/07/2012 gün ve 2011/197-2012/389 sayılı kararı bozan Daire’nin 04/03/2014 gün ve 2012/14900-2014/4114 sayılı kararı aleyhinde davalı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği görüşülüp düşünüldü:
+Davacı vekili, taraflar arasında düzenlenen sözleşme gereği müvekkilinin davalıya ait fabrika binasının inşası nedeniyle davalıya kontrolörlük hizmeti verdiğini, ayrıca sözleşmede yer almadığı halde inşaatın kesin hesap raporlarının müvekkili tarafından hazırlandığını, bununla birlikte kesin kabul komisyonunda davalı adına bir mühendis görevlendirildiğini, bu kişiye ait iaşe ve konaklama giderlerinin davalı tarafından karşılanmadığını ileri sürerek, ıslah ile artırılmış olarak eksik ödenen kontrolörlük hizmet bedeli olarak 29.500,00 TL’nin ve kesin hesap raporu hazırlama bedeli olarak 58.080,00 TL’nin ve görevlendirilen mühendis için yapılan harcamalar nedeniyle 1.000,00 TL’nin temerrüt faizi ile birlikte davalıdan tahsilini talep ve dava etmiştir.
+Davalı vekili davanın reddini istemiştir.
+Mahkemece davanın kısmen kabulünedair verilen kararın taraf vekillerince temyizi üzerine karar Dairemizin 2012/14900 E,2014/4114 K sayılı ilamıyla ilamda yer alan gerekçelerle bozulmuştur.
+Davalı vekili karar düzeltme isteminde bulunmuştur.
+Yargıtay ilamında benimsenen gerektirici sebeplere göre, davalı vekilinin HUMK’nın 440. maddesinde sayılan hallerden hiçbirini ihtiva etmeyen karar düzeltme isteğinin reddi gerekir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davalı vekilinin karar düzeltme isteğinin humk’nın 442. maddesi gereğince reddine, aşağıda yazılı bakiye 05,20 TL karar düzeltme harcının ve 3506 sayılı Yasa ile değiştirilen HUMK'nın 442/3. maddesi hükmü uyarınca takdiren 251,00 TL para cezasının karar düzeltilmesini isteyenden alınarak hazineye gelir kaydedilmesine, 06/03/2015 tarihinde oybirliğiyle karar verildi.
