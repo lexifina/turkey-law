@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2014/3720 E. , 2015/3962 K.
+
+"İçtihat Metni"
+... (devredilen SSK) adına Av. ... ile 1) ... Plastik Sanayi ve Ticaret AŞ adına Av. ... 2- ... aralarındaki dava hakkında ... 12. İş Mahkemesi'nden verilen 20/11/2013 günlü ve 2010/258-2013/555 sayılı hükmün, taraf vekilleri tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Davalı işverene ait işyerinde tarihinde meydana gelen iş kazası sonucu, 22.06.2009 gelire girme tarihi itibarıyla % 24 oranında sürekli iş göremezlik durumuna giren sigortalının daha sonra sürekli iş göremezlik oranının 35,20 olarak belirlendiği anlaşıldığından, kontrol kaydı bulunup bulunmadığı, 35, 20 sürekli iş göremezlik oranının hangi tarih itibarıyla oluştuğu ve % 35,20-% 24 arası fark iş göremezlik oranı nedeniyle sigortalıya bağlanan ilk peşin sermaye değeri ile sosyal yardım zammının tereddüt arzetmeyecek şekilde Kurumdan sorularak, yazı cevabı eklendikten sonra gönderilmek üzere, dosyanın mahalline GERİ ÇEVRİLMESİNE, bu eksiklik giderilip dosya geldikten sonra temyiz itirazlarının incelenmesine, 06.03.2015 gününde oybirliğiyle karar verildi.
