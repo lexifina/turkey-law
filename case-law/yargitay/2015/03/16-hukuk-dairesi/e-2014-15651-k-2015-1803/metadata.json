@@ -1,0 +1,15 @@
+{
+  "court": "Yargıtay",
+  "chamber": "16. Hukuk Dairesi",
+  "chamber_as_listed": "16. Hukuk Dairesi",
+  "esas_no": "2014/15651",
+  "karar_no": "2015/1803",
+  "decision_date": "2015-03-09",
+  "source_system": "Yargıtay Karar Arama",
+  "source_url": "https://karararama.yargitay.gov.tr/getDokuman?id=187643000",
+  "source_id": "187643000",
+  "source_sha256": "915ada380f603349ef6a112dbda3f38bb4742f25655a7ef3c093b9c475caadfd",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row yargitay:187643000)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published by the Yargıtay (names replaced by \"...\")"
+}
