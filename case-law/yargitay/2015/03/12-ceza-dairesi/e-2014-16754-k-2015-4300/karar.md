@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2014/16754 E. , 2015/4300 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Dava : 466 sayılı Kanun gereğince tazminat
+Hüküm : Davanın reddi
+
+Davacı vekilinin, müvekkili davacının bir suç soruşturması nedeniyle tutuklu kaldığını, yapılan yargılama sonunda üzerine atılı suçla ilgili olarak hükmün açıklanmasının geri bırakılmasına kararı verildiğini belirterek 466 sayılı Kanun gereğince maddi ve manevi tazminat istemine ilişkin açılan davanın mahkemece reddine ilişkin hüküm, davacı vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Davacının... Asliye Ceza Mahkemesinin 2003/903 Esas – 2008/214 Karar sayılı ceza dava dosyasında 72 gün süreyle tutuklu kaldığı, yapılan yargılama sonunda 26.06.2008 tarihinde davacı hakkında suçu ve suçluyu övme suçundan 25 gün hapis cezasına hükmedildiği ve verilen bu ceza ile ilgili olarak CMK’nın 231/5. maddesi gereğince hükmün açıklanmasının geri bırakılmasına karar verildiği, bu aşamadaki hükmün davacı bakımından herhangi bir sonuç doğurmadığı, ancak davacı bakımından dayanak mahkeme hükmünde belirtilen 3 yıllık deneme süresi sonunda davanın düşmesi veya hükmün açıklanması halinde tazminat davasının şartlarının değerlendirilmesinin mümkün olduğu gözetilip davanın reddine karar verilmesi gerekirken yazılı şekilde, tutuklama işleminin yapıldığı tarihte yürürlükte olmayan 5271 sayılı CMK’nın 142/1. maddesine göre süresinde açılmadığı gerekçesiyle davanın reddine karar verilmesi gerekçesi itibariyle yanlış, sonucu itibariyle doğru kabul edilmiştir.
+Yapılan incelemeye, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre davacı vekilinin davanın reddine karar verilmesinin hukuka aykırı olduğuna ilişkin temyiz itirazlarının reddiyle hükmün, isteme aykırı olarak ONANMASINA, 09.03.2015 tarihinde oybirliğiyle karar verildi.
