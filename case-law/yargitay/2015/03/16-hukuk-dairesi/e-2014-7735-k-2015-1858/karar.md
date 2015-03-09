@@ -1,0 +1,6 @@
+16. Hukuk Dairesi 2014/7735 E. , 2015/1858 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Dairemizin önceki tarihli geri çevirme kararının gerekleri tam olarak yerine getirilmemiş, bir kısım komşu taşınmazların tutanak örnekleri ve dayanakları belgeler gönderilmemiştir. Bu sebeple, dava konusu ve davacı ......... Genel Müdürlüğüne ait taşınmazları dıştan çevreleyen komşu 101 ada 10, 11, 12, 13, 24, 25, 29, 247, 248, 249, 205, 254, 265 ve 134 ada 1, 2, 3 ve 4 parsel sayılı taşınmazlara ait kesinleşme durumlarını gösterir şekilde onaylı tutanak örnekleri ile varsa dayanak belgelerinin, tutanakları kesinleşmiş ise kadastro sonucu oluşan tapu kayıtlarının, hükmen kesinleşenler varsa mahkeme ilamlarının onaylı örneklerinin, davalı iseler düzenlenecek dosya inceleme tutanaklarının, temyiz incelemesi için Yargıtay'a gönderilmiş iseler onaylı karar örneklerinin getirtilerek dosyaya konulması, geri çevirme kararının tam olarak yerine getirilmemesinde ihmali ya da kusuru bulunanlar hakkında yasal sorumluluğun doğacağı hususunun göz önünde bulundurulması, bundan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 09.03.2015 gününde oybirliğiyle karar verildi.
