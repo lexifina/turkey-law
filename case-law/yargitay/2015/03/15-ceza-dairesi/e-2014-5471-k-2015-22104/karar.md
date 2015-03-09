@@ -1,0 +1,10 @@
+15. Ceza Dairesi 2014/5471 E. , 2015/22104 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Mala zarar verme
+HÜKÜM : Beraat
+
+Dosya incelenerek gereği düşünüldü;
+Mala zarar verme suçu, başkasının mülkiyetinde bulunan taşınır veya taşınmaz malın kısmen veya tamamen yıkılması, tahrip edilmesi, yok edilmesi, bozulması kullanılamaz hâle getirilmesi veya kirletilmesiyle oluşur. Bu bakımdan, söz konusu suç, seçimlik hareketli bir suçtur. Yıkma, yalnızca taşınmazlar için söz konusudur. Taşınmazın önceki kullanılış biçimine uygun olarak bir daha kullanılamaz duruma getirilmesini ifade eder. Yok etme, suça konu şeyin maddî varlığını ortadan kaldırmaktır. Bozma, suça konu şeyin, amacına uygun olarak kullanılması olanağını ortadan kaldırmaktır. Kirletme, başkasının binasının duvarına yazı yazmak, resim yapmak, afiş ve ilân yapıştırmak şeklinde gerçekleştirilmektedir.
+Karı koca olan sanıklar ... ve ...'in uzun süreden beri oturmakta oldukları evin, kredi borçlarını ödeyememeleri nedeniyle banka tarafından satışa çıkartılması üzerine katılan ... tarafından satın alındığı, sanıkların bu olaydan sonra katılana husumet beslemeye başladıkları ve evi tahliye ederken kasıtlı olarak evin camlarına, kapılarına, dolaplarına, panjurlarına zarar verdikleri ve bu şekilde mala zarar verme suçunu işledikleri iddia olunan somut olayda ; sanıkların savunması, bilirkişi raporu, içerisinde eve ait resimlerin bulunduğu CD, görgü ve tespit tutanağı, katılan ve tanık anlatımlarıyla tüm dosya kapsamına göre sanıkların yaklaşık 30 yıldır oturdukları evde, doğal yollardan oluşan deformasyon ve uzun süreli kullanımdan kaynaklanan hasarlar dışında sanıklar tarafından kasıtlı olarak zarar verildiğine dair her türlü şüpheden uzak, kesin ve inandırıcı deliller elde edilemediğinden verilen beraat kararında bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, katılanın yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA, 09.03.2015 tarihinde oybirliğiyle karar verildi.
