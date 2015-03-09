@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2014/10491 E. , 2015/4384 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm : TCK'nın 85/1, 62/1, 50/4,1-a, 52/4. maddeleri gereğince mahkumiyet
+
+Taksirle öldürme suçundan sanığın mahkumiyetine ilişkin hüküm, mahalli Cumhuriyet savcısı tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre; mahalli Cumhuriyet savcısının sair temyiz itirazlarının reddine, ancak;
+1.Sanık hakkında tayin edilen hapis cezasının adli para cezasına çevrilmesi sırasında, adli para cezasının belirlenmesine esas tam gün sayısının belirtilmemesi ve adli para cezasının gün karşılığının tayin edildiği sırada uygulama maddesinin gösterilmemesi suretiyle CMK'nın 232/6 ve TCK'nın 52/3. maddelerine aykırı davranılması,
+2. Sanığın gözaltında kaldığı sürenin TCK'nın 63. maddesi gereğince cezasından mahsup edilmesi gerektiğinin gözetilmemesi,
+Kanuna aykırı olup, hükmün bu nedenlerle 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK’un 321. maddesi gereğince BOZULMASINA, ancak yeniden yargılamayı gerektirmeyen bu hususlarda aynı Kanunun 322. maddesi uyarınca karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden; hükmün 4. bendi çıkartılarak yerine “Sanığa verilen 1 yıl 8 hapis cezasının sanığın sosyal ve ekonomik durumu ve suçun işlenmesindeki özellikler nazara alınarak TCK'nın 50/4. maddesi delaletiyle TCK'nın 50/1-a maddesi gereğince adli para cezasına çevrilmesine; TCK'nın 52/3. maddesi gereğince adli para cezasının belirlenmesine esas tam gün sayısının 605 tam gün olarak belirlenmesine; TCK'nın 52/2. maddesi gereğince sanığın ekonomik ve diğer şahsi halleri ve paranın alım gücü göz önünde bulundurularak bir gün karşılığı adli para cezasının takdiren 20 TL olarak hesabıyla 12100 TL adli para cezası ile cezalandırılmasına” yazılması ve hükmün 5. bendinden sonra gelmek üzere "sanığın göz altında kaldığı sürenin TCK'nın 63. maddesi gereğince cezasından mahsubuna" ibaresinin eklenmesi suretiyle, sair yönleri usul ve yasaya uygun bulunan hükmün isteme uygun olarak DÜZELTİLEREK ONANMASINA, 09/03/2015 tarihinde oybirliğiyle karar verildi.
