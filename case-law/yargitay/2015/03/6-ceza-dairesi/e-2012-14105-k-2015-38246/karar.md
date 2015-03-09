@@ -1,0 +1,12 @@
+6. Ceza Dairesi 2012/14105 E. , 2015/38246 K.
+
+"İçtihat Metni"MAHKEMESİ : Çocuk Ağır Ceza Mahkemesi
+SUÇ : Yağma
+
+Yerel Mahkemece verilen hüküm sanıklar savunmanı tarafından duruşmalı olarak da temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya görüşüldü:
+Hükmedilen cezaların süresine göre sanıklar savunmanının duruşmalı inceleme isteminin 5320 sayılı Yasanın 8/1. maddesi aracılığıyla 1412 sayılı CMUK.nın 318. maddesi gereğince REDDİNE,
+Dosya içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve Hakimler Kurulunun takdirine göre; suçun sanıklar tarafından işlendiğini kabulde ve nitelendirmede usul ve yasaya aykırılık bulunmadığından, diğer temyiz itirazları yerinde görülmemiştir.
+Ancak;
+1-) Mahkemece 5271 sayılı Yasası'nın 150/3. maddesi uyarınca, Baroya yazı yazılarak 12-15 ve 15-18 yaş grubunda bulunan sanıklara savunmalarını yapmak üzere zorunlu savunman görevlendirilmesi nedeniyle, savunmanlara ödenen avukatlık ücretinin sanıklara yargılama gideri olarak yükletilmesine karar verilmesi, Avrupa însan Hakları Sözleşmesinin 6/3-c maddesindeki düzenlemeye açıkça aykırı olduğundan,
+2- ) Sanık ...’ın yapılmasına sebebiyet verdiği yargılama masrafının 6183 sayılı Yasa'nın 106. maddesinde belirlenen 20 TL’den az olması nedeniyle 6352 sayılı Yasa'nın 100. maddesi ile değişik 5271 sayılı CMK’nın 324/4. maddesi gereğince Hâzineye yükletilmesine karar verilmesi zorunluluğu,
+Bozmayı gerektirmiş, sanıklar .... ve ..... savunmanının temyiz itirazı bu itibarla yerinde görülmüş olduğundan, hükmün açıklanan nedenlerle tebliğnameye aykırı olarak BOZULMASINA, bozma nedeni yeniden yargılama yapılmasını gerektirmediğinden, 5320 sayılı Yasanın 8/1. maddesi yollamasıyla 1412 sayılı CMUK'nın 322.maddesinin verdiği yetkiye dayanılarak, hüküm fıkrasının yargılama giderleri bölümünün çıkarılarak yerine, “Sanık ...'nun ypılmasına sebebiyet verdiği tebligat gideri olan 9,00 TL ile adli tıp gideri olan 30,00 TL olmak üzere toplam 39,00 TL yargılama giderinin sanık ....'dan tahsiline, sanık ...'ın yapılmasına sebebiyet verdiği 9,00 TL yargılama giderinin 6183 sayılı Kanunun 108/1. maddesinde belirlenen 20,00 TL.'den az olması nedeniyle 6352 sayılı Kanunun 100. maddesi ile 5271 sayılı CMK'nın 324/4. maddesi gereğince Devlet Hâzinesine yükletilmesine” cümlesi yazılmak suretiyle diğer yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 09.03.2015 tarihinde oybirliğiyle karar verildi.
