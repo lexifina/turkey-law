@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2014/19933 E. , 2015/23219 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik, dolandırıcılık
+HÜKÜM : Sanıkların beraatlerine
+
+Hükümden sonra vefat eden sanık ... ve ... ile katılan ...'nin ... isimli şirketinin ortağı oldukları, katılan ...'nin şirketteki hisselerini devretmek istediğini ortaklara bildirdiği, ...'in müşteki ...'tan hisseleri devralmasını istediği,...'ın da araştırdıktan sonra ...'ın hisseleri almaktan vazgeçtiğini ...'a bildirmesine rağmen, ...'ın katılana hisseleri devralacak kişi bulduğunu 60.000 TL ye anlaştıklarını söylediği, suç tarihinde sanıklar ..., ..., ... ile katılan ......'nin buluştukları ve katılanın devreden, ...'ın alıcı ... ve ...'ın şahit olarak imzaladıkları protokol düzenledikleri, suça konu senetlerin ... ve ... tarafından ciro edilerek ...'ye verildiği olayda, resmi belgede sahtecilik ve dolandırıcılık suçlarının işlendiğinin iddia olunması karşısında, sanıkların eylemlerinin 5237 sayılı TCK.nun 158/1-h maddesinde öngörülen "Tacir veya şirket yöneticisi olan ya da şirket adına hareket eden kişilerin ticari faaliyetleri sırasında dolandırıcılık" suçunu oluşturup oluşturmayacağına ilişkin delillerin takdirinin üst dereceli Ağır Ceza Mahkemesine ait olduğu gözetilerek görevsizlik kararı verilmesi gerekirken yargılamaya devamla yazılı şekilde hüküm kurulması,
+Bozmayı gerektirmiş, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün bu sebepten dolayı 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, 09.03.2015 tarihinde oybirliğiyle karar verildi.
