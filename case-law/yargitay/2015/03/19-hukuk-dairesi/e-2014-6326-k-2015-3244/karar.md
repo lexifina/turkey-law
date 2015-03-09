@@ -1,0 +1,10 @@
+19. Hukuk Dairesi 2014/6326 E. , 2015/3244 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki itirazın iptali davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın reddine yönelik olarak verilen hükmün davacı vekilince duruşmalı olarak temyiz edilmesi üzerine ilgililere çağrı kağıdı gönderilmişti. Belli günde davacı vek.Av.... ile davalı vek.Av....'nın gelmiş olmalarıyla duruşmaya başlanarak hazır bulunan avukatların sözlü açıklamaları dinlenildikten ve temyiz dilekçesinin süresinde olduğu anlaşıldıktan sonra dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Davacı vekili, davalı banka tarafından müvekkilinin hesabındaki 48.000,00 DM.nin talimatı olmadan üçüncü kişiye ödendiğini, girişilen icra takibine itirazın haksız olduğunu ileri sürerek itirazın iptali ile takibin devamına, % 40 icra inkar tazminatının davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
+Davalı vekili, 48.000,00 DM.nin davacı tarafından imzalanan 22.02.2001 tarihli talimata istinaden hesabın açılmasından iki gün sonra... ödendiğini, davanın zamanaşımı yönünden reddi gerektiğini belirterek davanın reddini istemiştir.
+Mahkemece yapılan yargılama, toplanan deliller, birbirini doğrulayan 11.06.2013 tarihli bilirkişi kurulu raporu ile 30.12.2013 tarihli Adli Tıp Kurumu raporuna göre, davalı bankaya verilen talimattaki imzanın davacının eli ürünü olduğu anlaşıldığından davanın reddine karar verilmiş, hüküm davacı vekilince temyiz edilmiştir.
+Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davacı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, vekili Yargıtay duruşmasında hazır bulunan davalı yararına takdir edilen 1.100,00 TL duruşma vekalet ücretinin davacıdan alınarak davalıya ödenmesine, aşağıda yazılı onama harcının temyiz edenden alınmasına, peşin harcın istek halinde iadesine, 09.03.2015 gününde oybirliğiyle karar verildi.
