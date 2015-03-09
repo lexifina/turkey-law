@@ -1,0 +1,10 @@
+9. Ceza Dairesi 2015/555 E. , 2015/4063 K.
+
+"İçtihat Metni"Mahkemesi : Ağır Ceza
+Suç : Uyuşturucu madde ticareti
+Hüküm : TCK'nın 188/3, 62, 52/2-4, 53, 63, 54. maddeleri uyarınca mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+Yapılan yargılama sonunda aşamalarda ileri sürülen iddia ve savunmaların toplanan tüm delillerle birlikte gerekçeli kararda tartışılıp sanıkların suçlarının sübutu kabul, olay niteliğine ve kovuşturma sonuçlarına uygun şekilde vasfı tayin edilmiş, cezaları azaltıcı sebebin niteliği takdir kılınmış, incelenen dosyaya göre verilen hükümlerde düzeltme nedeni dışında bir isabetsizlik görülmemiş olduğundan, sanıklar ve müdafilerinin yerinde görülmeyen diğer temyiz itirazlarının reddine, ancak;
+)... Müdürlüğü'nce suça konu uyuşturucu maddeden alınan numunenin de müsaderesine karar verilmesi gerektiğinin gözetilmemesi,
+Kanuna aykırı olup, hükümlerin bu nedenle BOZULMASINA, bu hususun yeniden yargılama yapılmaksızın CMUK'nın 322. maddesine göre düzeltilmesi mümkün bulunduğundan; hüküm fıkrasının müsadereye ilişkin bölümüne “bitki kırıntısının” ibaresinden sonra gelmek üzere “ve)... Müdürlüğü'nce alınan numunenin” ibaresinin eklenmesi suretiyle, diğer yönleri usul ve kanuna uygun olan hükümlerin DÜZELTİLEREK ONANMASINA, 09.03.2015 tarihinde oybirliğiyle karar verildi.
