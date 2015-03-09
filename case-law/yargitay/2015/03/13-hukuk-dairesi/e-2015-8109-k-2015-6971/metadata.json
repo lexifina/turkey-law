@@ -1,0 +1,15 @@
+{
+  "court": "Yargıtay",
+  "chamber": "13. Hukuk Dairesi",
+  "chamber_as_listed": "13. Hukuk Dairesi",
+  "esas_no": "2015/8109",
+  "karar_no": "2015/6971",
+  "decision_date": "2015-03-09",
+  "source_system": "Yargıtay Karar Arama",
+  "source_url": "https://karararama.yargitay.gov.tr/getDokuman?id=177708600",
+  "source_id": "177708600",
+  "source_sha256": "dac8262c7b1329757ef14c327249f8baf7d509cc550e718a6d029bf81a79c8ad",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row yargitay:177708600)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published by the Yargıtay (names replaced by \"...\")"
+}
