@@ -1,0 +1,9 @@
+16. Hukuk Dairesi 2014/4851 E. , 2015/1855 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+1- ..... Köyü çalışma alanında bulunan 7, 8, 9, 3, 27, 31, 34, 41, 90, 161, 162, 234, 235, 416, 417, 468, 469, 470, 471, 472, 492 ve 493 parsel sayılı taşınmazların kadastro tutanaklarının, kadastro sonucu oluşan tapu kayıtlarının ve hükmen kesinleşenler varsa ilgili mahkeme kararlarının, fen bilirkişi raporları ve yargıtay ilamlarının onaylı ve okunaklı suretlerinin,
+2- Çekişmeli taşınmazların komşuları 410, 423, 424, 754, 427, 428, 429, 431, 430, 440, 322, 324 ve 331 parsel sayılı taşınmazların kadastro tutanaklarının tasdikli suretleri ile dayanağını oluşturan kayıt ve belgelerin tesisinden itibaren tüm tedavüllerinin, kadastro tespitleri kesinleşmiş ise kadastro sonucu oluşan tapu kayıtlarının, davalı iseler bu hususta düzenlenecek dosya inceleme tutanağının, hükmen kesinleşenlere ait mahkeme kararları ile yargıtay ilamlarının onaylı örneklerinin,
+3- Çekişmeli 425, 437 ve 438 parsel sayılı taşınmazların tespitine esas 1.4.1957 tarih ve 31 sıra numaralı kayıt ile 01.09.1958 tarih 2 sıra numaralı tapu kayıtlarının tesisinden itibaren tüm tedavülleri gösterir bilgisayar ortamında hazırlanacak onaylı suretlerinin Tapu Müdürlüğünden getirtilerek dosyaya konulması,
+4- Kararın birleşen dosya davalıları ........, ......., ..... ve .......'a tebliğ edildiğine dair dosyada bilgi ve belge bulunmamaktadır. Kararın ve temyiz dilekçesinin adı geçenlere 7201 sayılı Tebligat Kanunu ve Tebligat Kanunu'nun Uygulanmasına Dair Yönetmelik hükümlerine uygun şekilde tebliğ edilerek temyiz süresinin beklenmesi ve temyiz süresi geçtikten sonra inceleme yapılmak üzere gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 09.03.2015 gününde oybirliğiyle karar verildi.
