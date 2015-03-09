@@ -1,0 +1,17 @@
+21. Hukuk Dairesi 2014/16130 E. , 2015/4529 K.
+
+"İçtihat Metni"MAHKEMESİ :İş Mahkemesi
+
+Davacılar murisinin iş kazası sonucu ölümünden doğan maddi ve manevi tazminatın ödetilmesine karar verilmesini istemiştir.
+Mahkeme bozmaya uyarak ilamında belirtildiği şekilde, isteğin kısmen kabulüne karar vermiştir.
+Hükmün davalılardan ... vekili tarafından temyiz edilmesi üzerine temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tesbit edildi.
+K A R A R
+1-Dosyadaki yazılara, toplanan delillere, hükmün dayandığı gerektirici nedenlere göre temyiz eden davalı vekilinin aşağıdaki bentlerin kapsamı dışındaki diğer temyiz itirazlarının reddine,
+2-Dava, 21.08.2008 tarihinde meydana gelen iş kazası sonucu vefat eden sigortalının hak sahiplerinin maddi ve manevi zararlarının karşılanması istemlerine ilişkindir.
+Mahkeme, davalı TCDD aleyhine açılan davaların reddine, davacı eş ve çocukların maddi tazminat istemlerinin kabulüne, tüm davacıların manevi tazminat istemlerinin ise kısmen kabulü ile hüküm altına alınan tazminatların davalı TCDD dışındaki davalılardan tahsiline karar verilmiştir.
+İş kazası sonucu sürekli iş göremezlik nedeniyle sigortalının maddi tazminatının hesaplanmasında, gerçek ücretin esas alınması koşuldur. Öte yandan, gerçek ücretin ise; işçinin kıdemi ve yaptığı işin özelliği ve niteliğine göre işçiye ödenmesi gereken ücret olduğu, işyeri veya sigorta kayıtlarına geçmiş ücret olmadığı Yargıtay’ın yerleşmiş görüşlerindendir.
+Somut olayda ise; davacılar yakını kazalının vasıflı bir işçi olduğu(elekrik ustası) tüm dosya kapsamından anlaşılmaktadır. Vasıflı bir işçinin asgari ücretle veya asgari ücretin biraz üzerindeki ücretle çalışmasının hayatın olağan akışına ve yaşam deneyimlerine uygun düşmeyeceği de açıktır. Bu nedenle Yerel Mahkemece, davacılar yakınının asgari ücretin üzerinde bir ücret ile çalışacağının kabulü ile olay tarihinde davacının emsali işçilerin ücretinin araştırılmasına gidilmesi isabetlidir. Ancak kazalının emsali bir işçinin olay tarihindeki ücretine ilişkin ilgili meslek odaları yerine ..., ..., ..., ... ve Hava Kuvvetleri Komutanlığı İkmal Bakım Merkezi gibi kazalının yaptığı iş ile ilgisi bulunmayan yerlerden gelen cevaplar esas alınarak asgari ücretin yaklaşık 3,2 katı civarında bir ücretle çalıştığının kabulü ile neticeye varılması doğru değildir.
+Mahkemece yukarıda açıklanan maddi ve hukuksal olgular dikkate alınmadan yazılı şekilde hüküm kurması usul ve yasaya aykırı olup, bozma nedenidir.
+Yapılacak iş, maddi tazminat davası bakımından kazalı işçinin, elektrik ustası olduğu ve bu nitelikteki bir işçinin asgari ücret ile çalışmayacağı kabul edilerek, Çevre ve Şehircilik Bakanlığı ve ilgili meslek kuruluşlarından(Elektrikciler Odası vs.) bilinen devrede kazalının alabileceği ücretleri sormak, yine benzer iş yerlerinde çalışan ve emsal işi yapanların ücretlerini daha detaylı araştırmak, böylelikle kazalı işçinin gerçek ücretini tereddütsüz olarak belirleyerek belirlenen bu gerçek ücrete göre davacıların maddi zararını yeniden hesaplatmak ve tüm delilleri bir arada değerlendirerek sonucuna varmaktan ibarettir.
+O halde, davalı vekilinin bu yönleri amaçlayan temyiz itirazları kabul olunmalı ve hüküm bozulmalıdır.
+SONUÇ: Hükmün yukarıda açıklanan nedenle BOZULMASINA, temyiz harcının istek halinde temyiz edene iadesine, 09.03.2015 gününde oy birliğiyle karar verildi.
