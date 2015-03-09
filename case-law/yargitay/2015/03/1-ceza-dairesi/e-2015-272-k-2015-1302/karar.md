@@ -1,0 +1,8 @@
+1. Ceza Dairesi 2015/272 E. , 2015/1302 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Kasten öldürmeye teşebbüs
+
+TÜRK MİLLETİ ADINA
+1)Oluşa ve dosya içeriğine göre; sanıklar .., .. ve ..'in ele geçirilemeyen tüfeklerle yapmış oldukları atışlar nedeniyle mağdur .. batın bölgesinden almış olduğu isabetle organlarından birsinin işlevinin sürekli olarak yitirilmesi niteliğinde olan sağ böbrek ve kalın bağırsak alınmasına, ince bağırsak ve ana toplar damar yaralanmasına ve hayati tehlike geçirmesine neden olacak şekilde yaralandığı olayda; sanıklar hakkında teşebbüs nedeniyle 9 yıldan 15 yıla kadar hapis cezası öngören 5237 sayılı TCK'nun 35. maddesi ile yapılan uygulamalar sırasında, meydana gelen zarar ve tehlikenin ağırlığı birlikte gözetilerek daha makul cezalar belirlenmesi yerine yazılı şekilde 12'şer yıl hapis cezasına hükmolunması suretiyle eksik ceza tayini aleyhe temyiz bulunmadığından bozma nedeni yapılmamıştır.
+2)Toplanan deliller karar yerinde incelenip, sanıklar .., .. ve .. mağdurlar .. ve .. yönelik kasten öldürme suçlarına teşebbüslerinin sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suçların niteliği tayin, takdire ilişkin cezayı azaltıcı sebebin niteliği takdir kılınmış, savunmaları inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre bozma üzerine verilen hükümlerde eleştiri nedeni dışında bir isabetsizlik görülmemiş olduğundan, sanık .. eksik incelemeye, sübuta, sanıklar .. ve .. ile müdafiilerinin sübuta yönelen ve yerinde görülmeyen sair temyiz itirazlarının reddiyle, hükümlerin tebliğnamedeki düşünce gibi (ONANMASINA), 09/03/2015 gününde oybirliği ile karar verildi.
