@@ -1,0 +1,8 @@
+16. Hukuk Dairesi 2014/11924 E. , 2015/1861 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+1- Davacı ...'ın hükmü katılma yoluyla temyiz ettiği anlaşılmakla 03.07.2013 tarihli dilekçesinin temyiz defterine kaydının yapılıp yapılmadığı, yine temyiz harcı alınıp alınmadığı araştırılarak temyiz harcı yatırılmamış ise Mahkemece hükmü temyiz eden davacıya 1086 sayılı HUMK’nun 434/3. fıkrası gereğince verilecek 7 günlük kesin süre içinde temyiz harcını yatırması aksi takdirde temyizden vazgeçmiş sayılacağı hususunun yazılı olarak bildirilmesi, verilen kesin süre içinde temyiz harcı ödenmediği takdirde kararın temyiz edilmemiş sayılmasına karar verilmesi, bu kararın da temyiz edilmesi halinde 432/son fıkrasının kıyasen uygulanması,
+2- Davacı dayanağı 15.07.1975 tarih ve 9 sıra numaralı zabıt kaydının önceki tarihli geri çevirme kararları istenildiği halde gönderilmeyen tüm geldi kayıtlarının, malik ve iktisap sebepleri gösterir şekilde tesisinden itibaren tüm tedavülleriyle, bilgisayar ortamında hazırlanacak onaylı suretlerinin,
+3- 120 ada 16 parsel sayılı taşınmazın kadastro tutanağının tastikli sureti ile varsa dayanağını oluşturan kayıtlar ile kadastro tespiti kesinleşmiş ise kadastro sonucu oluşan tapu kaydının, davalı ise bu hususla düzenlenecek dosya inceleme tutanağının, hükmen kesinleşmiş ise mahkeme ilamları ile Yargıtay ilamlarının onaylı suretlerinin getirtilerek dosya içine konulması, bundan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 09.03.2015 gününde oybirliğiyle karar verildi.
