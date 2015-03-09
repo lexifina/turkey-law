@@ -1,0 +1,9 @@
+23. Hukuk Dairesi 2014/10368 E. , 2015/1470 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi(Ticaret Mahkemesi Sıfatıyla)
+-KARAR-
+
+Yargıtay Birinci Başkanlık Kurulu'nun 19.01.2015 tarih ve 8 sayılı Kararı'nın dayanağı olan 2797 sayılı Yargıtay Yasası'nın 6545 sayılı Kanun'un 31. maddesi ile değişik 14/2-a bendinde, daireler arasındaki iş bölümünün belirlenmesinde mahkeme kararındaki nitelendirme de gözetilerek temyizin kapsamının esas alınacağı öngörülmüştür. Mahkemenin nitelendirmesi ve temyiz kapsamına göre asıl ve birleşen davalarda uyuşmazlık; 4631 sayılı Hayvan Islahı Kanunu'na dayalı olarak kurulan davalı birliğin asıl ve birleşen davalarda davacılar hakkında aldığı ihraç kararlarının iptali istemine ilişkindir. 4631 sayılı Hayvan Islahı Kanunu, 13.06.2010 tarih ve 27610 sayılı Resmi Gazete'de yayımlanan 11.06.2010 tarih ve 5996 sayılı ...'nun 47. maddesi ile yürürlükten kaldırılmıştır. Aynı Kanun'un 48/3. maddesinde ise, mevzuatta bu Kanun ile yürürlükten kaldırılan kanunlara yapılan atıfların, bu Kanun'un ilgili hükümlerine yapılmış sayılacağı belirtilmiştir. Anılan Kanun'da 1163 sayılı Kooperatifler Kanunu hükümlerinin uygulanacağına ilişkin herhangi bir hüküm bulunmamaktadır.
+Islah Amaçlı ... Kurulması ve Hizmetleri Hakkında Yönetmelik'in 71. maddesinde; "... hakkında, Kanun ve bu Yönetmelikte hüküm bulunmayan hallerde ve vergi mevzuatı açısından 24.04.1969 tarihli ve 1163 sayılı Kooperatifler Kanunu uygulanır." hükmü öngörülmüştür. Anılan yönetmelik hükmüne göre, Kanun ve yönetmelikte hüküm bulunmayan hallerde 1163 sayılı Kooperatifler Kanunu'nun uygulanması, dava konusu uyuşmazlığın Kooperatifler Kanunu'ndan kaynaklandığı anlamına gelmemekte olup, hükmün temyiz incelemesi Dairemizin görevi dışındadır.
+
+SONUÇ: Yukarıda açıklanan nedenlerle, dosyanın temyiz incelemesini yapmakla görevli Yüksek 4. Hukuk Dairesi Başkanlığına GÖNDERİLMESİNE, 09.03.2015 tarihinde oybirliğiyle karar verildi.
