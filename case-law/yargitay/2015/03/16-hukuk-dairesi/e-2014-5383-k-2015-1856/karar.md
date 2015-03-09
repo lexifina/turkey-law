@@ -1,0 +1,6 @@
+16. Hukuk Dairesi 2014/5383 E. , 2015/1856 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Önceki geri çevirme kararının gerekleri tam olarak yerine getirilmemiş, 20.04.1943 tarih ve 16 sıra numaralı tapu kayıtlarının geldi kayıtları getirtilmemiş, revizyon görüp görmediği tespit edilmemiştir. Bu sebeple çekişmeli 120 ada 16 parsel sayılı taşınmazın dayanağı olan 20.04.1943 tarih ve 16 sıra numaralı tapu kayıtlarının tesisinden itibaren tüm tedavüllerinin (iktisap sebeplerini gösterir şekilde) bilgisayar ortamında hazırlanacak suretlerinin, kadastro sırasında revizyon görmüş ise revizyon gördükleri taşınmazlara ait kadastro tespit tutanaklarının onaylı suretleri ve kesinleşmiş ise oluşan tapu kayıtları, tespitlerinin kesinleşmediği ve davalı olduğu belirlendiği takdirde dava dosyalarının; dosya içine konulması, geri çevirme gereğinin yerine getirildiğinin yetkili hakim tarafından denetlenmesi, yargılamanın uzamasına neden olabilecek bu gibi davranışların sorumluluğu gerektirdiğinin unutulmaması, bundan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 09.03.2015 gününde oybirliğiyle karar verildi.
