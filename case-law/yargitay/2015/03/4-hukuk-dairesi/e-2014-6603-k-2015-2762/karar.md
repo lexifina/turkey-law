@@ -1,0 +1,10 @@
+4. Hukuk Dairesi 2014/6603 E. , 2015/2762 K.
+
+"İçtihat Metni"MAHKEMESİ : Alanya 3. Asliye Hukuk Mahkemesi
+TARİHİ : 14/11/2013
+NUMARASI : 2008/169-2013/498
+
+Davacılar M.. S.. ve diğerleri vekili Avukat Şükrü tarafından, davalılar M.. D.. ve diğerleri aleyhine 07/04/2008 gününde verilen dilekçe ile tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın reddine dair verilen 14/11/2013 günlü kararın Yargıtay’ca incelenmesi davacılar vekili ve asıl dava davalıları vekili tarafından istenilmekle dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Mahkemece verilen karar taraflarca temyiz edilmiştir. Gerçekten davalılar vekili diğer tarafın temyizine cevap verirken hem onun temyiz itirazlarının reddine karar verilmesini istemiş, hem de kendileri yönünden kararın düzeltilerek onanmasını talep etmiştir. Ancak bu dilekçe hakim tarafından kaleme havale edildikten sonra temyiz peşin harcı alınmamıştır.
+Hukuk Usulü Muhakemeleri Kanunu’nun değişik 434. maddesinin üçüncü fıkrası hükmüne göre temyiz dilekçesi verilirken gerekli harç ve giderlerin tamamı ödenir. Bunların eksik ödenmiş olduğu sonradan anlaşılırsa, kararı veren hakim veya mahkeme başkanı tarafından verilecek yedi günlük kesin süre içinde tamamlanması aksi halde temyizden vazgeçilmiş sayılacağı hususu temyiz edene yazılı olarak bildirilir. Verilen kesin süre içinde harç ve giderler tamamlanmadığı takdirde mahkeme kararının temyiz edilmemiş sayılmasına karar verir. 25/01/1985 günlü, Esas: 1984/5 ve Karar: 1985/1 sayılı Yargıtay İçtihadı Birleştirme Kararına göre, harca tabi olmasına rağmen mahkeme kalemince harç hesap edilip ilgilisinden istenilmeden ve dolayısıyla harç alınmadan temyiz defterine kaydedilen temyiz dilekçeleri hakkında da sözü edilen fıkrada öngörülen eksik harç ödenmesi halinde yapılacak işlemle ilgili kuralın kıyasen uygulanması ve bu durumda temyiz isteğinin temyiz defterine kaydedildiği tarihte yapılmış sayılması gerekir.
+SONUÇ: Dosyanın gösterilen nedenle ve yukarıda bildirilen şekilde işlem yapılmak üzere GERİ ÇEVRİLMESİNE ve bu işlem yapıldıktan sonra diğer tarafın temyiz isteğinin incelenmesine 09/03/2015 gününde oybirliğiyle karar verildi.
