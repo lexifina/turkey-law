@@ -1,0 +1,9 @@
+8. Ceza Dairesi 2014/23658 E. , 2015/13206 K.
+
+"İçtihat Metni"Asliye Ceza Mahkemesi
+SUÇ : 6163 sayılı Yasaya aykırılık
+HÜKÜM : Hükümlülük ve müsadere
+
+Gereği görüşülüp düşünüldü:
+Ekspertiz raporuna göre davaya konu gaz tabancasının namlusu içinde dairesel yapıda ortasında boşluk bulunan gaz ayırıcı parçasının bulunduğu gaz ayırıcı parçasının ortasındaki boşluktan uygun bir çapta özel şekil ve nitelikte saçma, kurşun metal küre vb bir cismin geçebileceği belirtilmesi karşısında; davaya konu gaz taban- casının marka, model ve üretim yılı tespit olunup Bilim, Sanayi ve Teknoloji Bakanlığından marka, model ve üretim yılı itibariyle bu silahların mevcut haliyle üretilmesine izin verilip verilmediği sorulup, bu silahların üretim şeması getirtilip, üretim şemasının bulunmaması halinde emanetteki silahın gaz ayırıcı parçasını da gösterir fotoğraflar ve ekspertiz raporu da eklenerek üretici firmadan silahın orijinal üretiminden sonra gaz ayırıcı parça üzerinde bilye, mermi çekirdeği geçişine imkan verecek şekilde tadilat yapılıp yapılmadığı sorulup gelen cevabi yazı ile birlikte dosya kül halinde yeniden Adli Tıp Kurumu'na gönderilerek silahın üretim izni verilen orijinal hali değiştirilerek bilye geçişine imkan verecek nitelikte gaz ayırıcı parçasının tadil edilip edilmediğine dair alınacak bir rapor ile 6136 sayılı Yasa kapsamında kalıp kalmadığı hususu kesin olarak saptandıktan sonra sonucuna göre sanığın hukuki durumunun tayin ve takdiri gerektiği gözetilmeden, eksik araştırma ile yazılı biçimde hüküm kurulması,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebebten dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi gereğince (BOZULMASINA), 09.03.2015 gününde oybirliğiyle karar verildi.
