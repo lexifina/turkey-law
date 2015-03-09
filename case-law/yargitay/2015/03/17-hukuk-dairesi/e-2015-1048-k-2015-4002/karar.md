@@ -1,0 +1,15 @@
+17. Hukuk Dairesi 2015/1048 E. , 2015/4002 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki itirazın iptali davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı mahkemenin görevsizliğine dair verilen hükmün süresi içinde davacı vekili tarafından temyiz edilmesi üzerine dosya incelendi gereği düşünüldü:
+-K A R A R-
+Davacı vekili, davalıya ait olup müvekkili şirkete trafik (ZMSS) sigortalı aracın 3.kişi aracına çarparak hasara neden olduğunu, sigortalı araç sürücüsünün kimliğinin belirlenemediğini ve olay yerini terk ettiğini, hasar bedelinin davacı tarafından ödendiğini, alacağın rücuen tahsili için davalı aleyhine .... İcra Müdürlüğünün 2013/3526 sayılı dosyasından yapılan icra takibine itiraz nedeniyle takibin durduğunu ileri sürerek, 3.439,87 TL alacak üzerinden yapılan icra takibine haksız itirazın iptaline, takibin devamına ve icra inkar tazminatına karar verilmesini talep etmiştir.
+Davalı vekili, davanın usul, husumet ve esas yönünden reddini savunmuştur.
+Mahkemece, olayda Asliye Hukuk Mahkemesi görevli olduğundan mahkemenin görevsizliğine, karar kesinleştiğinde ve yasal süresinde müracaat halinde dosyanın görevli ... Nöbetçi Asliye Hukuk Mahkemesi'ne gönderilmesine karar verilmiş; hüküm, davacı vekili tarafından temyiz edilmiştir.
+Dava, trafik (ZMSS) sigortasından kaynaklanan rücuen tazminat istemine ilişkindir.
+Türk Ticaret Kanunun 4. maddesinde, bu kanundan doğan hukuk "davalarının" ticari dava sayıldığı, aynı kanunun 5. maddesinin 2.fıkrasında, bir yerde ticaret mahkemesi varsa asliye hukuk mahkemesinin vazifesi içinde bulunan ve bu kanunun 4. maddesi hükmünce ticari sayılan "davalara", ticaret mahkemesinde bakılacağı hususları düzenlenmiştir.
+Aynı Kanunun 3. maddesinde, ”Bu Kanunda düzenlenen hususlarla bir ticari işletmeyi ilgilendiren bütün işlem ve fiiller ticari işlerdendir” hükmüne yer verilmiş, 1483 ve devamı maddelerinde de “zorunlu sorumluluk sigortaları” düzenlenmiştir.
+Bir hukuki işlemin veya fiilin Türk Ticaret Kanun'u kapsamında kaldığının kabul edilmesi için yasanın amacı içerisinde yukarıda tanımları verilen bu kanunda düzenlenen hususlarla bir ticari işletmeyi ilgilendiren bir hukuki işlemin veya fiilin olması gerekir.
+Dava konusu olayda talebin trafik kazası nedeniyle zarar gören 3.kişiye davacı trafik sigortacısı tarafından ödenen tazminatın rücuen tahsili istemine ilişkin olduğu ve davanın Türk Ticaret Kanunun 1483 vd. maddelerinde sayılan hususlardan olduğu anlaşılmaktadır. Bu durumda, uyuşmazlık Asliye Ticaret Mahkemesinin görevine girdiğinden mahkemece davanın esasına girilerek tarafların delillerinin toplanması iddia ve savunmalarının değerlendirilerek sonucuna göre karar verilmesi gerekirken yazılı olduğu şekilde davanın görevsizlik nedeniyle reddine karar verilmesi doğru görülmemiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA, peşin alınan harcın istek halinde temyiz eden davacıya geri verilmesine 9.3.2015 gününde oybirliğiyle karar verildi.
