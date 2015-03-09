@@ -1,0 +1,12 @@
+13. Ceza Dairesi 2014/20684 E. , 2015/3930 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Sanığın hırsızlık suçu bakımından 6 ay 20 gün hapis cezasının CMK.'nın 231. maddesi gereğince hükmün açıklanmasının geri bırakılması kararının kesinleşmesine müteakip, denetim süresinde suç işlediğinden bahisle yapılan ihbarı üzerine, sanık hakkında 4.000 TL adli para cezasına hükmedildiği anlaşılmakla, kurulan yeni hükümde 5271 sayılı Ceza Muhakemesi Kanunu'nun 231/11. fıkrasında yer alan "Denetim süresi içinde kasten yeni bir suç islemesi veya denetimli serbestlik tedbirine ilişkin yükümlülüklere aykırı davranması halinde, mahkeme hükmü açıklar. Ancak mahkeme, kendisine yüklenen yükümlülükleri yerine getiremeyen sanığın durumunu değerlendirerek; cezanın yarısına kadar belirleyeceği bir kısmının infaz edilmemesine ya da şartlarının varlığı halinde hükümdeki hapis cezasının ertelenmesine veya seçenek yaptırımlara çevrilmesine karar vererek yeni bir mahkûmiyet hükmü kurabilir." şeklindeki düzenlemeye aykırı olarak hükmü değiştirmek suretiyle yazılı şekilde uygulama yapılması, aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre; suçun sanıklar tarafından işlendiğini kabulde ve nitelendirmede usul ve yasaya aykırılık bulunmadığı anlaşılmış, diğer temyiz itirazları da yerinde görülmemiştir.
+Ancak;
+Yasaya aykırı olarak katılma kararı verilmiş ise de, yakınan tarafa duruşma günü tebliğ edilmesine karşın, duruşmaya iştirak etmediği gibi katılma talebinde de bulunulmadığının anlaşılması karşısında, yakınan taraf vekili lehine vekalet ücreti tayin edilemeyeceğinin gözetilmemesi,
+Bozmayı gerektirmiş, sanık ... ve ...'un temyiz itirazı bu itibarla yerinde görülmüş olduğundan, hükmün açıklanan nedenle BOZULMASINA, bozma nedeni yeniden yargılama yapılmasını gerektirmediğinden, 5320 sayılı Yasanın 8/1. maddesi aracılığıyla 1412 sayılı CMUK'nun 322.maddesinin verdiği yetkiye dayanılarak, hüküm fıkrasından “yakınan taraf lehine vekalet ücreti taktirine” ilişkin bölümün çıkarılarak , diğer yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 09/03/2015 tarihinde oybirliği ile karar verildi.
