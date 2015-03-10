@@ -1,0 +1,9 @@
+7. Ceza Dairesi 2014/8186 E. , 2015/11660 K.
+
+"İçtihat Metni"Asliye Ceza Mahkemesi
+SUÇ : 4733 sayılı kanuna muhalefet
+HÜKÜM : Sanığın hükümlülüğüne, müsadereye
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Sanık hakkında tayin edilen cezaya ilişkin olarak, "tekerrüre esas cezasının bulunması sebebiyle cezanın ertelenmesine kanunen yer olmadığına" karar verilmiş ve hakkında TCK'nun 58 maddesi uygulanmışsa da, sanığın adli sicil kaydında gözüken ilamın 5237 sayılı TCK’nın 142/1-f fıkrasından mahkumiyetine ilişkin olması ve dosya içerisinde bulunan ilam suretinden suç türünün elektrik hırsızlığı olduğunun görülmesine göre, elektrik hırsızlığı suçunun 05.07.2012 tarihinde Resmi Gazete'de yayımlanarak yürürlüğe giren 6352 sayılı Kanunun 82.maddesi uyarınca yürürlükten kaldırılarak TCK'nın 163/3.maddesinde yeniden düzenlenmesi ve anılan Kanunun Geçici 2.maddesinin 2.fıkrasında; elektrik enerjisi hakkında hırsızlık suçundan mahkumiyeti bulunan kişinin anılan kanunun yürürlüğe girdiği tarihten itibaren 6 ay içinde zararı tamamen tazmin etmesi halinde verilen cezanın tüm sonuçlarıyla ortadan kaldırılacağı hükme bağlanmış olması karşısında, sabıka kaydındaki ilamla ilgili olarak uyarlama yargılaması yapılıp yapılmadığı ve sanık tarafından ödeme yapılıp yapılmadığı belirlendikten sonra ertelemenin ve TCK'nun 58 maddesinin uygulanmasının yasal koşullarının oluşup oluşmadığının mahkemesince değerlendirilmesinde zorunluluk bulunması,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün 5320 sayılı yasanın 8/1.maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK.nun 321.maddesi BOZULMASINA, 10.03.2015 günü oybirliğiyle karar verildi.
