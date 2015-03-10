@@ -1,0 +1,9 @@
+1. Ceza Dairesi 2014/6045 E. , 2015/1329 K.
+
+"İçtihat Metni"MAHKEMESİ : Ağır Ceza Mahkemesi
+SUÇ : Nitelikli insan öldürme, nitelikli yağma, yaralama
+
+TÜRK MİLLETİ ADINA
+Toplanan deliller karar yerinde incelenip, sanık .. maktül .. kasten öldürme ve silahla konutta yağma suçlarının sübutu kabul, oluşa ve soruşturma sonucuna uygun şekilde suçların vasfı tayin, cezayı azaltıcı bir sebep bulunmadığı takdir kılınmış savunması inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre verilen hükümlerde düzeltme nedeni dışında bir isabetsizlik görülmemiş olduğundan, sanık müdafiinin eksik incelemeye, meşru savunmaya, tahrike, takdire, yağma suçu yönünden sübuta yönelen ve yerinde görülmeyen sair temyiz itirazlarının reddiyle,
+Türkiye Cumhuriyeti Anayasası'nın 90. maddesinin son fıkrası ve Avrupa İnsan Hakları Sözleşmesinin 6/3-e maddesi gereğince, 5271 sayılı CMK’nun 150, 234 ve 239. maddeleri ile 5320 sayılı Kanunun 13. maddesine dayanılarak hazırlanan Ceza Muhakemesi Kanunu gereğince Müdafii ve Vekillerin Görevlendirilmeleri ile Yapılacak Ödemelerin Usul ve Esaslarına İlişkin Yönetmeliğin 8. maddesi gereğince sanık için baro tarafından görevlendirilen zorunlu müdafii ücretlerinin sanıktan alınmasına hükmedilemeyeceği gözetilmeksizin, yazılı biçimde zorunlu müdafii ücretlerinin sanıktan tahsiline karar verilmesi, kanuna aykırı ise de bu husus yeniden yargılama yapılmasını gerektirmediğinden. CMUK’nun 322. maddesindeki yetkiye dayanılarak,
+Yargılama giderlerinin yer aldığı hüküm fıkrasından zorunlu müdafii ücretlerinin çıkartılarak, sonuç olarak "19.721,10 TL” olarak belirlenen yargılama giderinin “18.627,10 TL” olarak değiştirilmesine karar verilmesi suretiyle DÜZELTİLEN, kısmen re’sen de temyize tabi bulunan hükümlerin tebliğnamedeki düşünce gibi (ONANMASINA) 10/03/2015 gününde oybirliği ile karar verildi.
