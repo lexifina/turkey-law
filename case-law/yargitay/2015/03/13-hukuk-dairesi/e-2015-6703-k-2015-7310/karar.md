@@ -1,0 +1,15 @@
+13. Hukuk Dairesi 2015/6703 E. , 2015/7310 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki alacak davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kısmen kabulüne kısmen reddine yönelik olarak verilen hükmün süresi içinde davacı ve davalı avukatınca temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+
+KARAR
+Davacı, davalı şirkete ait alışveriş merkezine alış veriş için gittiğini, aracını park yerine park ettiğini, alış veriş bittikten sonra aracının yanına geldiğinde aracın sol arka kapısının çizildiğini gördüğünü ileri sürerek fazlaya ilişkin hakları saklı kalmak üzere aracın onarım masrafları için 300 TL, araçta oluşan değer kaybı için 2.000 TL ve aracı kullanmaktan yoksun kalınan günler için 200 TL olmak üzere toplam 2.500 TL tazminatın davalıdan tahsilini istemiştir.
+Davalı, davanın reddini dilemiştir.
+Mahkemece, davanın kısmen kabulüne, 1.500,00 TL maddi tazminatın davalıdan alınarak davacıya verilmesine karar verilmiş, hüküm taraflarca temyiz edilmiştir.
+6502 Sayılı Tüketicinin Korunması Hakkında Kanunun 3. maddesine göre tüketici; ticari veya mesleki olmayan amaçlarla hareket eden gerçek veya tüzel kişiyi, tüketici işlemi;mal veya hizmet piyasalarında kamu tüzel kişileri de dâhil olmak üzere ticari veya mesleki amaçlarla hareket eden veya onun adına ya da hesabına hareket eden gerçek veya tüzel kişiler ile tüketiciler arasında kurulan, eser, taşıma, simsarlık, sigorta, vekâlet, bankacılık ve benzeri sözleşmeler de dâhil olmak üzere her türlü sözleşme ve hukuki işlemi ifade eder. 6502 sayılı yasanın 73. maddesi bu kanunun uygulanması ile ilgili her türlü ihtilafa tüketici mahkemelerinde bakılacağını öngörmüştür.
+Somut uyuşmazlıkta davacı ile davalı arasında alış veriş için gelinen alış veriş merkezinin otoparkına araç park edilmesine ilişkin sözleşme bulunduğu, taraflar arasındaki sözleşme ilişkisinin 6502 sayılı yasa kapsamında kaldığı anlaşılmaktadır.
+6502 sayılı yasanın 73. maddesi bu kanunun uygulanması ile ilgili her türlü ihtilafa tüketici mahkemelerinde bakılacağını öngörmüştür. Taraflar arasındaki uyuşmazlık Tüketicinin Korunması Hakkındaki Kanun kapsamında kaldığına göre davaya bakmaya Tüketici Mahkemesi görevlidir. Görevle ilgili düzenlemeler kamu düzenine ilişkin olup taraflar ileri sürmese dahi yargılamanın her aşamasında resen gözetilir. Görevle ilgili hususlarda kazanılmış hak söz konusu olmaz. Bu durumda mahkemece, uyuşmazlığın tüketici mahkemesi sıfatı ile görülmesi gerekirken genel mahkeme sıfatı ile görülüp sonuçlandırılması usul ve yasaya aykırıdır. Bozmayı gerektirir.
+2-Bozma nedenine göre tarafların diğer temyiz itirazlarının incelenmesine bu aşamada gerek görülmemiştir.
+SONUÇ: Yukarıda birince bentte açıklanan nedenlerle temyiz edilen hükmün BOZULMASINA, ikinci bentte açıklanan nedenlerle tarafların diğer temyiz itirazlarının incelenmesine yer olmadığına, Peşin alınan 27,70 TL harcın davacıdan, 26,00 TL'nin davalıdan istek halinde iadesine, HUMK’nun 440/III-2 maddesi uyarınca karar düzeltme yolu kapalı olmak üzere, 10.03.2015 gününde oybirliğiyle karar verildi.
