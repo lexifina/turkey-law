@@ -1,0 +1,8 @@
+1. Ceza Dairesi 2015/599 E. , 2015/1326 K.
+
+"İçtihat Metni"MAHKEMESİ : İzmir 11. Ağır Ceza Mahkemesi
+SUÇ : Kasten öldürmeye teşebbüs, hakaret
+
+TÜRK MİLLETİ ADINA
+1- Sanık .. ateşli silahla mağdur ..’e ateş ederek onu göğüs bölgesinde toraksa nafiz, akciğer yaralanması ve göğüs içi kanama nedeniyle yaşamsal tehlike geçirecek şekilde yaraladığı olayda, 9-15 yıl arasında hapis cezası öngören 5237 sayılı TCK.nun 35. maddesinin uygulanması sırasında meydana gelen zarar ve tehlikenin ağırlığı birlikte dikkate alınarak alt ve üst sınırlar arasında makul bir ceza ceza tayin edilmesi yerine, hiç isabet kaydedilmemiş gibi yazılı şekilde 9 yıl hapis cezası verilmesi suretiyle eksik ceza tayini, aleyhe temyiz bulunmadığından bozma nedeni yapılmamıştır.
+2- Toplanan deliller karar yerinde incelenip, sanık ..’in mağdur ..’ı kasten öldürmeye teşebbüs suçunun sübutu kabul, oluşa ve soruşturma sonucuna uygun şekilde suç vasfı tayin, takdiri indirim sebebinin niteliği takdir kılınmış, savunması inandırıcı gerekçelerle değerlendirilmiş, sanık ..'ın mağdur ..'e hakaret suçundan elde edilen delillerin, CMK'nun 223/2-e maddesi uyarınca mahkumiyete yeter nitelik ve derecede olmadığı kabul ve takdir kılınmış, incelenen dosyaya göre bozma üzerine verilen hükümlerde eleştiri dışında isabetsizlik görülmemiş olduğundan, Cumhuriyet savcısının hakaret suçunun sübut bulduğuna, katılan sanık müdafii .. müdafiinin suç vasfına, haksız tahrik hükümlerinin uygulanması gerektiğine, sanık ..'ın hakaret suçundan cezalandırılması gerektiğine vesaireye yönelen ve yerinde görülmeyen sair temyiz itirazlarının reddiyle, hükümlerin tebliğnamedeki düşünce gibi (ONANMASINA), 10/03/2015 gününde oybirliği ile karar verildi.
