@@ -1,0 +1,11 @@
+17. Hukuk Dairesi 2014/25014 E. , 2015/4058 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davalı ... yönünden davanın reddine, diğer davalılar yönünden kısmen kabulüne dair verilen hükmün süresi içinde davacı vekili, davalı sigorta şirketi vekili ve davalı ... vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+-K A R A R-
+Davacı vekili, ... ilçe jandarma personelini taşıyan askeri konvoyun ... ilçesinden ... ilçesine seyri sırasında, davalıların sürücüsü, işleteni ve zorunlu mali mesuliyet sigortacısı olduğu ... plakalı aracın, konvoydaki ... plakalı askeri araca arkadan çarpması sonucunda aracın hasara uğradığını belirtilerek, 7330,43 TL hazine zararının olay tarihinden itibaren işleycek yasal faizi ile birlikte davalılardan müştereken ve müteselsilen tahsilinekarar verilmesini talep ve dava etmiştir.
+Davalılar vekilleri, davanın zamanaşımına uğradığını ileri sürerek reddini savunmuşlardır.
+14.04.2010 gün, 2008/65, 2010/134 sayılı davanın zamanaşımı nedeniyle reddine dair önceki hükmün davacı vekili tarafından temyiz edilmesi üzerine Dairemizin 23.12.2010 gün 2010/7869 esas, 2010/11527 karar sayılı ilamı ile hükmün bozulmasına karar verilmiştir.
+Bozma ilamına uyulmasından sonra mahkemece, davalı ... yönünden davanın zamanaşımı nedeniyle reddine, davalılar ... ve sigorta şirketi yönünden davanın kısmen kabulü ile 5697,55 hasar tazminatının davalılar ... ve sigorta şirketinden kaza tarihinden itibaren işleyecek yasal faizi ile birlikte müştereken ve müteselsilen alınarak davacıya verilmesine karar verilmiş; hüküm, davacı vekili, davalı sigorta vekili ve davalı ... vekili tarafından temyiz edilmiştir.
+Dosyadaki yazılara, mahkemece uyulan bozma kararı gereğince hüküm verilmiş olmasına göre, davacı vekili ile davalılar ... ve davalı sigorta vekillerinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, 492 Sayılı Harçlar Yasası'nın 13/J maddesi uyarınca davacıdan harç alınmamasına, aşağıda dökümü yazılı 194,60 TL kalan onama harcının temyiz eden davalılar ... ve ...'dan alınmasına 10.03.2015 gününde oybirliğiyle karar verildi.
