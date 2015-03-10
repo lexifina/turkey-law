@@ -1,0 +1,24 @@
+21. Hukuk Dairesi 2014/3511 E. , 2015/4667 K.
+
+"İçtihat Metni"MAHKEMESİ :İş Mahkemesi
+
+Davacı, 01/05/1996 tarihinden itibaren 2926 sayılı Yasaya göre ... ... sigortalılığının ...'lı çalışmaları dışında tespitine karar verilmesini istemiştir.
+Mahkeme, ilamında belirtildiği şekilde, isteğin kısmen kabulüne karar vermiştir.
+Hükmün, taraf vekillerince temyiz edilmesi üzerine temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tesbit edildi.
+
+K A R A R
+
+1-Dosyadaki yazılara, toplanan delillere, hükmün dayandığı gerektirici nedenlere göre davacının tüm, davalı Kurumun ise aşağıdaki bendin kapsamı dışındaki diğer temyiz itirazlarının reddine,
+2-Dava, davacının 01.06.1996 tarihinden itibaren 506 sayılı Kanun kapsamındaki çalışmaları dışlanmak suretiyle ... ... sigortalısı olduğunun tespiti ve yaşlılık aylığı bağlanması istemine ilişkindir.
+Mahkemece, davanın kısmen kabulü ile, davacının 01.05.1996 tarihi itibariyle ... ... sigortalısı olduğunun ve bu sigortalılığının 31.12.1997 tarihinde sona erdiğinin tespitine, davacının 01.01.1998 tarihi ile kurumca tekrar ... ... sigortasına tescilinin yapıldığı 20.05.2011 tarihi arasındaki döneme ilişkin talebi ile yaşlılık aylığı talebinin reddine karar verilmiştir.
+Davanın yasal dayanağını oluşturan 2926 Sayılı Yasada, 506 Sayılı Yasanın 79. maddesindeki gibi, geçmiş ... ... hizmetlerinin tespitine ilişkin bir düzenleme mevcut değildir. Anılan yasanın 5. maddesinde, 7. maddede belirtilen süre içinde kayıt ve tescillerini yaptırmayan sigortalıların hak ve yükümlülüklerinin, kayıt ve tescil edildikleri tarihi takip eden aybaşından itibaren başlayacağı belirtilmiştir. Yasanın 10. maddesindeki kayıtlar Kurum tarafından yapılacak olan tescil işlemleri için uygulama alanı bulmaktadır.
+Yargıtay'ın ve giderek Dairemizin yerleşmiş kararları; Kurumun prim alacaklarını Bakanlar Kurulu kararı ile ürün bedellerinden tevkifat suretiyle tahsil etmesi halinde, ...’un prim ödenmesine rağmen, sigortalıyı re’sen kayıt ve tescil etmemesi, yasanın kendisine yüklediği re’sen tescil yükümlülüğüne aykırılık teşkil ettiğinden, prim tevkifatının yapıldığı tarihi izleyen aybaşından itibaren sigortalı olarak kabulü gerektiği yönündedir.
+İlk prim kesintisini izleyen yıllarda prim kesintisi veya ürün tesliminin gerçekleştiğinin belirlendiği durumlarda, bu yıllar için de tespit kararı verilmesi gerekmektedir.
+
+... ... sigortalılığının temel koşulu 2926 sayılı Yasanın 2/1 ve 3/b maddelerinde belirtildiği gibi, tarımsal faaliyette bulunmaktır. Prim tevkifatına dayalı tespit davasında, salt ziraat odası ve kooperatif kaydı gibi belgelerin bulunması, davanın kabulü için yeterli değildir. Tarımsal faaliyetin sürdüğünün, faaliyete ilişkin olarak hangi tarımsal ürünlerin üretildiği, nereye satıldığı veya teslim edildiği gibi hususlar da somutlaştırılarak belirlenmelidir. Prim tevkifatı ve ürün tesliminin, bir-iki yıl dışında süreklilik arzettiği hallerde de, tarımsal faaliyetin sürekli olduğu kabul edilebilir.
+Prim kesintisinin bulunmadığı yıllarda, tarımsal faaliyetin saptanması bakımından, ürünlerin ne şekilde değerlendirdiğini ortaya koymak, davacının tarımsal faaliyete elverişli taşınmazlarının bulunup bulunmadığını araştırmak, tarımsal faaliyetin taşınmazların kiralanması suretiyle yürütüldüğü iddia ediliyor ise, bu konuda taşınmazların kimden, hangi yıllar için kiralandığı, hangi tarımsal ürünlerin üretimi için faaliyette bulunulduğu, kiralayan kişinin ... ... sigortalılığının bulunup bulunmadığı, kiracının kiralama yoluyla tarımsal faaliyetini yürütmeye elverişli tarımsal alet edevatının bulunup bulunmadığı gibi ayrıntılı araştırma yapmak, gerektiğinde tarımsal faaliyetin yapıldığı iddia edilen dönemdeki muhtar ve azaların bilgilerine başvurmak, özetle, ... faaliyetinin devam edip etmediğini hiçbir kuşku ve duraksamaya yer vermeyecek şekilde ortaya koymak ve sonucuna göre hüküm kurmak gerekir.
+Somut olayda, davacının 01.06.1996 – 31.12.1996 tarihleri arasında 2926 sayılı Yasa kapsamında, 20.05.2011 tarihinden itibaren de 5510 sayılı Kanunun 4/1-a maddesi uyarınca ... ... sigortalısı olarak tescil kaydının bulunduğu,...’a sattığı sütlerden 30.04.1996, 31.05.1996, 31.07.1996 tarihlerinde prim kesintisinin yapıldığı, bu tarihten sonra prim kesintisi veya ürün tesliminin tespit edilemediği görülmüştür.
+Buna rağmen prim kesintisi ve ürün tesliminin olmadığı 1997 yılı içinde hüküm kurulması hatalı olmuştur.
+Yapılacak iş, davacıdan 1996 yılında yapılan kesintiler haricinde ürün teslimi veya prim kesintisi bulunmadığını göz önünde tutarak davanın reddine karar vermekten ibarettir.
+O halde, davalının bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ: Hükmün yukarıda açıklanan nedenlerle BOZULMASINA, aşağıda yazılı temyiz harcının temyiz edenlerden davacıya yükletilmesine, 10/03/2015 gününde oybirliğiyle karar verildi.
