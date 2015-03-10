@@ -1,0 +1,9 @@
+12. Hukuk Dairesi 2014/30677 E. , 2015/5471 K.
+
+"İçtihat Metni"İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki alacaklı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+İİK.nun 78/2. maddesi gereğince haciz istemek hakkı, ödeme emri tebliğ tarihinden itibaren bir sene geçmekle düşer. Aynı maddenin 4 ve 5. fıkraları gereğince haciz talebi kanuni müddet içinde yapılmaz veya geri alındıktan sonra bu müddet içinde yenilenmez ise dosya muameleden kaldırılır. Yeniden haciz istemek yenileme talebinin borçluya tebliğine bağlıdır. İlama dayalı olmayan takiplerde yenileme talebi üzerine, yeniden harç alınır.
+Somut olayda borçluya gönderilen ödeme emrinin 30.09.2010 tarihinde tebliğ edildiği ve yasal 1 yıllık süre içinde alacaklının 30.09.2010 tarihinde haciz talebinde bulunduğu görülmüştür. Bu nedenle alacaklının haciz isteme hakkı düşmemiş olup olayda İİK.nun 78/5. maddesi gereğince harç alınması ve borçluya yenileme emrinin tebliğe çıkarılması gerekmez. Haczin birden fazla yenilenmesi anılan kuralın uygulanmasını engellemez.
+O halde, mahkemece alacaklının yeniden haciz istemesi için yenileme harcı yatırması gerektiğine ilişkin icra müdürlüğü işleminin iptaline yönelik şikayetin kabulüne karar verilmesi gerekirken yazılı şekilde hüküm tesisi isabetsizdir.
+SONUÇ :Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK'nun 428. maddeleri uyarınca (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 10.03.2015 gününde oybirliğiyle karar verildi.
