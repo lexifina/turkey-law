@@ -1,0 +1,9 @@
+12. Hukuk Dairesi 2014/30692 E. , 2015/5454 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki alacaklı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+Alacaklı tarafından başlatılan kambiyo senetlerine mahsus haciz yolu ile takipte, borçlunun yasal süre içerisinde icra mahkemesine başvurusu, takibe konu senedin teminat senedi olduğuna ilişkin olup başvurunun bu haliyle İİK.'nun 169. maddesine dayalı borca itiraz niteliğinde olduğu anlaşılmaktadır.
+Borca itiraz hakkında uygulanması gereken İİK'nun 169/a maddesinin 5.fıkrasında, “İtirazın kabulü kararı ile takip durur” hükmüne yer verilmiştir.
+Bu durumda, mahkemece, borçlunun borca itirazı kısmen kabul edildiğine göre, İİK'nun 169/a-5. maddesi uyarınca takibin durdurulmasına karar verilmesi gerekirken; takibin iptaline hükmedilmesi isabetsiz olup, hükmün bu nedenle bozulması gerekir ise de, anılan yanlışlığın giderilmesi yeniden yargılama yapılmasını zorunlu kılmadığından kararın düzeltilerek onanması gerekmiştir.
+SONUÇ :Alacaklının temyiz itirazlarının kısmen kabulü ile .. Asliye Hukuk (İcra Hukuk) Mahkemesi'nin 02.10.2014 tarih ve 2014/23 E. - 2014/37 K. sayılı kararının hüküm bölümünün (1).maddesinde yer alan "takibin iptaline" sözcüklerinin silinerek karar metninden çıkartılmasına, yerine "takibin durdurulmasına" sözcüklerinin yazılmasına, kararın düzeltilmiş bu şekliyle İİK 366. ve HUMK’nun 438. maddeleri uyarınca (ONANMASINA), mahkeme kararı düzeltilerek onandığından harç alınmasına yer olmadığına, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 10.03.2015 gününde oybirliğiyle karar verildi.
