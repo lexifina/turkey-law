@@ -1,0 +1,13 @@
+12. Hukuk Dairesi 2014/30666 E. , 2015/5465 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki alacaklı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Sair temyiz itirazları yerinde değilse de;
+Alacaklı tarafından bonoya dayalı olarak kambiyo senetlerine mahsus haciz yoluyla icra takibine geçildiği, borçlunun icra mahkemesine yaptığı başvuruda, borca itiraz ettiği, mahkemece itirazın kısmen kabulüne karar verildiği görülmektedir.
+Borçlunun icra mahkemesi'ne başvurusu İİK'nun 169. maddesi uyarınca borca itiraz niteliğinde olup, borca itirazın İİK'nun 169/a maddesi uyarınca incelenmesi gerekmektedir. İİK'nun 169/a maddesi uyarınca borca itiraz halinde borcun olmadığının veya itfa veya imhal edildiğinin resmi veya imzası ikrar edilmiş bir belge ile ispat külfeti borçluya aittir.
+HGK'nun 14.3.2001 tarih 2001/12-233 ve 20.6.2001 tarih 2001/12-496 sayılı kararlarında da benimsendiği üzere dayanak belgenin hangi ilişkinin teminatı olduğu yazılı belge ile kanıtlanmalıdır. İİK'nun 169/a maddesi uyarınca, belgede, takip dayanağı senede açıkça atıf yapılması zorunlu olup, açıkça atıf yapıldığının kabulü için senedin, vade ve tanzim tarihleriyle miktarlarının belirtilmesi gereklidir.
+Somut olayda, borçlunun ödediğini iddia ettiği 23.03.2010 tarih 1.000 TL bedelli 85 nolu, 01.10.2009 tarih 2.000 TL bedelli 261 nolu, tarihsiz 2.000 TL bedelli 264 nolu makbuzlarda atıf olmadığı, alacaklının cevap dilekçesi ve yargılama aşamasındaki beyanlarında bono bedelinin tahsil edildiğine dair kabul beyanı da bulunmadığına göre, anılan belge İİK'nın 169/a-1 maddesinde belirtilen yazılı belgelerden kabul edilemez. Bu durumda borçlunun borcu olmadığını İİK'nın 169/a-1. maddesinde sayılan belgelerle kanıtlayamadığı anlaşılmaktadır.
+İİK.nun 169/a-5 maddesi gereğince itirazın kabulü ile takibin duracağı hükmü düzenlenmiştir.
+O halde mahkemece borca itirazın kısmen kabul edilerek 5.000 TL ve ferileri yönünden redddine bakiye borç ve ferileri yönünden kabulüne ve kabul edilen miktar yönünden takibin durdurulmasına karar verilmesi gerekirken, yazılı gerekçe ile hüküm tesisi isabetsizdir.
+SONUÇ : Alacaklının temyiz itirazlarının kısmen kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366. ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 10/03/2015 gününde oybirliğiyle karar verildi.
