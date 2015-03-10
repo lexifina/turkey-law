@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2015/3601 E. , 2015/8117 K.
+
+"İçtihat Metni"Tebliğname No : 5 - 2015/44855
+Nitelikli yağma, kişiyi hürriyetinden yoksun kılma, tehdit ve suç işlemek amacıyla örgüt kurma suçlarından sanık C.. S.. ve suç ortaklarının yapılan yargılanmaları sırasında; İstanbul 9. Ağır Ceza Mahkemesiyle Mardin 2. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Mardin 2. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen İstanbul 9. Ağır Ceza Mahkemesinin 17/09/2014 gün ve 2014/227 E. 2014/56 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, sanık Ş.. S..'ın tahliye talebinin mahallinde değerlendirilmesine, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 10/03/2015 tarihinde oybirliğiyle karar verildi.
