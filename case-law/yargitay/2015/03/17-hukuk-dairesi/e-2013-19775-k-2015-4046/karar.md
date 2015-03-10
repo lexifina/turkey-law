@@ -1,0 +1,11 @@
+17. Hukuk Dairesi 2013/19775 E. , 2015/4046 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki tasarrufun iptali davasının yapılan yargılaması sonunda verilen hükmün duruşmalı olarak temyizen tetkiki davalı ... vekilince istenmiş olmakla duruşma için tayin edilen 10.03.2015 Salı günü davacı ... vekili Av. ... geldi. Davalılardan gelen olmadı. Temyiz dilekçesinin süresi içinde verildiği anlaşıldıktan ve hazır bulunan davacı vekili dinlendikten sonra dosya incelendi, gereği düşünüldü.
+
+-K A R A R-
+
+Hükmüne uyulan bozma ilamında, davalı borçlu ile davalı 3. kişi ... arasında ticari örfe dayalı bir ilişkinin bulunduğu ve ticari ilişki dolayısıyla dava konusu temliklerin yapıldığı belirtilmiş ise de hükme esas alınan bilirkişi raporunda davalılar arasındaki ticari ilişkinin boyutları ve iptali istenen temliklerin yapıldığı sırada alacak-borç durumunun yeterince açıklanmadığı bu nedenle davalılar arasındaki ticari ilişkinin temliklerin yapıldığı sıradaki miktarı, kimin alacaklı olduğu dolayısıyla yapılan temliklerin alacak durumu ile münasip olup olmadığı hususlarının açıklığa kavuşturularak hâsıl olacak sonuca göre bir karar verilmesi gereğine değinilmiştir.
+Mahkemece bozmaya uyularak yapılan yargılama sonunda yaptırılan bilirkişi incelemesi sonucu yapılan temliklerin ticari ilişkinin o zamanki bakiyesi ile mütenasip olmadığı gerekçesi ile davanın kabulüne karar verilmiş hüküm davalı ... vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, bozmaya uygun karar verilmiş olmasına kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına, bilirkişi raporunun hüküm kurmaya elverişli olmasına, temlikin yapıldığı sırada mevcut olan alacak-borç bakiyesine göre yapılan temlik miktarlarının uyumlu olmamasına ve kararda yazılı diğer gerekçelere göre davalı ... vekilinin temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, 1.100,00 TL vekalet ücretinin davalı ...'den alınarak duruşmada vekille temsil olunan davacıya verilmesine, ve aşağıda dökümü yazılı 60.105,24 TL kalan onama harcının temyiz eden davalı ...'den alınmasına 10/03/2015 tarihinde karar düzeltme yolu açık olmak üzere oybirliğiyle karar verildi.
