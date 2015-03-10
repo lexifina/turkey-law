@@ -1,0 +1,9 @@
+21. Hukuk Dairesi 2014/18333 E. , 2015/4783 K.
+
+"İçtihat Metni"MAHKEMESİ :İş Mahkemesi
+
+Davacılar, murisinin iş kazası sonucu ölümünden doğan maddi ve manevi tazminatın ödetilmesi davasının yapılan yargılaması sonucunda; bozmaya uyarak ilamda yazılı nedenlerle, 155.000.00 TL maddi ve manevi tazminatın yasal faiziyle birlikte davalılardan ... ile ....'den alınarak davacılara verilmesine, davalılardan ... hakkındaki dava atiye bırakıldığından reddine, ... aleyhine açılan davanın husumet nedeniyle reddine ilişkin hükmün süresi içinde temyizen incelenmesi, davacılar vekilince duruşmasız, davalılardan ...Vekilince de duruşmalı olarak istenilmesi üzerine, dosya incelenerk işin duruşmaya tabi olduğu anlaşılmış ve duruşma için 10/06/2014 Salı günü tayin edilerek, taraflara çağrı kağıdı gönderilmişti. Duruşma günü davalılardan .... Vekili Av..... geldi. Karşı taraf ile diğer davalılar adına gelen olmadı. Duruşmaya başlanarak, hazır bulunan avukatın sözlü açıklaması dinlendikten sonra, duruşmaya son verilerek aynı gün Tetkik Hakimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra, işin gereği düşünüldü ve Eksikliğin ikmali açısından geri çevrilmesine karar verilen dava dosyası yeniden Dairemize gelmiş ve 05/09/2014
+
+tarihinde esasa kaydedilmiş olmakla dosya üzerinde yeniden yapılan inceleme sonucunda aşağıdaki karar tesbit edildi.
+K A R A R
+Dosyadaki yazılara, kararın bozmaya uygun olmasına, delillerin takdirinde bir isabetsizlik bulunmamasına temyiz kapsam ve nedenlerine göre, temyiz eden davacılar ve davalılardan .... vekilerinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun olan hükmün aşağıda yazılı temyiz harcının temyiz edenlerden davacılara ve davalılardan ... 'ne yükletilmesine, ONANMASINA, 11/03/2015 gününde oybirliğiyle karar verildi.
