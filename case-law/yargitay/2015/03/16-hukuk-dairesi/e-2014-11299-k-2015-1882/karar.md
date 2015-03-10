@@ -1,0 +1,9 @@
+16. Hukuk Dairesi 2014/11299 E. , 2015/1882 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+1- Dosyada, kararın katılan .... mirasçısı ...'a, davalı ...'e, ........... kimlik numaralı ... ile ......... kimlik numaralı ...'na ...’a ve .......'ya tebliğine ilişkin bir belge veya bilgi bulunmadığından, adı geçenlere tebligat yapılmış ise buna ilişkin tebliğ belgesinin eklenmesi veya kayıtlara dayanılarak tebliğ gününün açıklanması, tebligat yapılmamış ise kararın 7201 sayılı tebligat Kanunu ve Tebligat Kanununun Uygulanmasına Dair Yönetmelik hükümlerine uygun şekilde tebliğ edilerek temyiz süresinin beklenmesi,
+2- Çekişmeli 604 parsel sayılı taşınmazın kadastro tutanağında belirtilen Asliye Hukuk Mahkemesinin 1966/582 Esas ve 1971/398 Karar sayılı dava dosyasının,
+3- Davalı tarafın tutunduğu 29 Muharrem 1300 tarih ve 2 sayılı tapu kaydı ile katılan ... ve arkadaşlarının tutunduğu Rebiülahir 1285 tarih ve 166 sayılı tapu kaydının tesisinden itibaren tüm tedavülleri ile birlikte okunaklı örneklerinin ve bu tapu kayıtlarının kadastro sırasında revizyon görüp görmediğinin sorularak varsa revizyon gördüğü taşınmazlara ait kesinleşme durumunu da gösterir şekilde onaylı kadastro tutanak örneklerinin ve tutanakları kesinleşmiş ise tapu kayıtlarının,
+4- Çekişmeli taşınmaza komşu 603 ve 605 parsel sayılı taşınmazlara ait kesinleşme durumunu gösterecek şekilde onaylı tutanak örneği ile dayanak belgelerinin, tutanakları kesinleşmiş ise kadastro sonucu oluşan tapu kayıtlarının, şayet davalı iseler ilgili dava dosyalarının getirtilerek dosya içine konulması, bundan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 10.03.2015 gününde oybirliğiyle karar verildi.
