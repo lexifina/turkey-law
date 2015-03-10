@@ -1,0 +1,9 @@
+1. Ceza Dairesi 2015/548 E. , 2015/1357 K.
+
+"İçtihat Metni"MAHKEMESİ : Gaziantep 1. Ağır Ceza Mahkemesi
+SUÇ : Kasten öldürmeye teşebbüs
+
+TÜRK MİLLETİ ADINA
+1) Mağdur .. hakkında açılan davaya katılmaya ve verilen hükmü temyize hakkı olmayan babası ..'ın temyiz talebinin, CMUK'un 317. maddesi uyarınca reddine karar verilmiştir.
+2) Toplanan deliller karar yerinde incelenip, sanık ..’un mağdur ..’i öldürmeye teşebbüs suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suç niteliğini tayin, haksız tahrik ve takdiri indirim sebebinin nitelik ve derecesi takdir kılınmış, savunması inandırıcı gerekçeler ile reddedilmiş, incelenen dosyaya göre verilen hükümde düzelterek onama dışında isabetsizlik görülmemiş olduğundan, sanığın bir sebebe dayanmayan,sanık müdafiinin sübuta ve sair hususlara yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle,
+Türkiye Cumhuriyeti Anayasası'nın 90. maddesinin son fıkrası ve Avrupa İnsan Hakları Sözleşmesinin 6/3-c maddesi gereğince, 5271 sayılı CMK’nın 150, 234 ve 239. maddeleri ile 5320 sayılı Kanunun 13. maddesine dayanılarak hazırlanan Ceza Muhakemesi Kanunu gereğince Müdafii ve Vekillerin Görevlendirilmeleri ile Yapılacak Ödemelerin Usul ve Esaslarına İlişkin Yönetmeliğin 8. maddesi gereğince sanık için baro tarafından görevlendirilen zorunlu müdafii ücretinin sanıktan alınmasına hükmedilemeyeceğinin gözetilmemesi yasaya aykırı ise de bu husus, yeniden yargılamayı gerektirmediğinden CMUK'un 322. maddesinin verdiği yetkiye dayanılarak hüküm fıkrasının 8 numaralı bendindeki “baro müdafii ücreti 561,00 TL olmak üzere toplam 640.75 TL" ibaresinin "toplam 79,75 TL" şeklinde değiştirilmesine karar verilmek suretiyle (DÜZELTİLEN), sair yönleri usul ve yasaya uygun olan hükmün, tebliğnamedeki düşünce gibi (ONANMASINA), 10/03/2015 gününde oybirliği ile karar verildi.
