@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2015/764 E. , 2015/1909 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ : KULLANIM KADASTROSU
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Dairemizin önceki günlü geri çevirme kararı gerekleri tam olarak yerine getirilmeden dosya temyiz incelemesi için gönderilmiştir. Mahkemece geri çevirme kararı üzerine hazırlanan dosya gönderme formu altına “ilamın 1. sırasındaki davalıların temyiz talepleri yoktur..” notu yazılarak dosya gönderilmiş ise de; davalılar ... ve arkadaşları ile davacı ...'nin 07.04.2014 havale tarihli müşterek dilekçelerinde konu olarak “..temyiz dilekçesine cevap ve kararın temyizinden ibaret olduğu” belirtmiş olup, sonuç olarak kararın bozulması istemi ile dilekçe sunmuş olmalarına göre mahkemenin geri çevirme kararı gereğini yerine getirmemesi hatalı olmuştur. Buna göre davalılar ..., ..., ..., ..., ..., ..., ..., ... ile davacı ...'ye temyiz için gerekli harçların yatırılması için 7201 sayılı Tebligat Kanunu ile Tebligat Kanununun Uygulanmasına Dair Yönetmelik hükümlerine uygun şekilde ihtaratlı davetiye tebliğ edilmesi, geri çevirme gereğinin yerine getirildiğinin yetkili hakim tarafından denetlenmesi, yargılamanın uzamasına neden olabilecek bu gibi davranışların sorumluluğu gerektirdiğinin unutulmaması, bundan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 10.03.2015 gününde oybirliğiyle karar verildi.
