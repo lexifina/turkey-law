@@ -1,0 +1,14 @@
+10. Hukuk Dairesi 2015/1647 E. , 2015/4277 K.
+
+"İçtihat Metni"Asliye Hukuk(İş) Mahkemesi
+
+Dava, rücuan tazminat istemine ilişkindir.
+Mahkemece, Dairemiz bozma ilamına uyularak, hükümde belirtilen gerekçelerle davanın kabulüne karar verilmiştir.
+Hükmün, davacı Kurum ve davalı ... avukatları tarafından temyiz edilmesi üzerine, temyiz isteklerinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi tarafından düzenlenen raporla dosyadaki kâğıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+Mahkeme kararlarında nelerin yazılacağı 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 297’nci maddesinde belirtilmiştir. Hükmün sonuç kısmında, gerekçeye ait herhangi bir söz tekrar edilmeksizin, taleplerden her biri hakkında verilen hükümle, taraflara yüklenen borç ve tanınan hakların, sıra numarası altında; açık, şüphe ve tereddüt uyandırmayacak şekilde gösterilmesi gereklidir.
+Aynı kural Hukuk Muhakemeleri Kanunu'nun 298’uncu maddesinde de tekrarlanmıştır. Keza anılan Kanunun 321’inci maddesinde kararın tefhimi, mahkemece hükme ilişkin tüm hususların gerekçesi ile birlikte açıklanması suretiyle olacağı belirtilmiştir. Bu biçim yargıda açıklık ve netlik prensibinin gereğidir. Aksi hal, yeni tereddüt ve ihtilaflar yaratır. Hatta giderek denebilir ki, dava içinden davalar hedefine ulaşmasını engeller. Kamu düzeni ve barışı oluşturulamaz. Ayrıca bozma kararı ile ilk hüküm hayatiyetini yitirdiğinden ona atıf suretiyle hüküm tesisinin yukarıda açıklanan kurallara uygun düşmeyeceği de aşikârdır. (Hukuk Genel Kurulu'nun 19.06.1991 gün 323/391 sayılı, 10.09.1991 gün 281-415 ayılı, 25.09.1991 gün 355-440 ve 28.01.2004 gün 25-48 sayılı kararları).
+Mahkemenin, davalı ... aleyhine açılan davanın reddine, davalı ... aleyhine açılan davanın kabulüne ilişkin ilk kararının, davacı kurum ve davalı .... avukatları tarafından temyizi üzerine, Dairemizin 20.09.2013 günlü ilamıyla bozulmasının ardından, bozmaya uyularak yapılan yargılama sonucunda kurulan eldeki kararda; ilk kararı temyiz etmeyen davalı ... yönünden verilen ret kararının
+kesinleşmiş olduğundan bahisle, anılan davalı yönünden yeniden hüküm tesis edilmeksizin bozma ile hayatiyetini yitiren ilk karara atıf suretiyle yazılı şekilde hüküm tesisi usul ve yasaya aykırı olup bozma nedenidir.
+Kabule göre de, uyuşmazlık sosyal güvenlik hukukundan kaynaklanmakta ve dava iş mahkemesi sıfatıyla açılmış olup; karar başlığında iş mahkemesi sıfatıyla karar verildiğinin yazılması gerektiğinin gözetilmemesi isabetsiz bulunmuştur.
+O halde, davacı Kurum ve davalı ... avukatlarının bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm sair yönler incelenmeksizin bozulmalıdır.
+SONUÇ: Temyiz edilen hükmün yukarıda açıklanan nedenlerle sair yönler incelenmeksizin BOZULMASINA, temyiz harcının istem halinde davalı ...'e iadesine, 10.03.2015 gününde oybirliğiyle karar verildi.
