@@ -1,0 +1,9 @@
+12. Hukuk Dairesi 2014/34349 E. , 2015/5286 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki şikayetçi tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ....tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+İİK.'nun 127. maddesine göre “İlanın birer sureti borçluya ve alacaklıya ve taşınmazın tapu siciline kayıtlı bulunan ilgililerin tapuda kayıtlı adresleri varsa bu adreslerine tebliğ olunur. Adresin tapuda kayıtlı olmaması hâlinde, varsa adres kayıt sistemindeki adresleri tebligat adresleri olarak kabul edilir. Bunların dışında ayrıca adres tahkiki yapılmaz, gazetede veya elektronik ortamda yapılan satış ilanı tebligat yerine geçer.” Taşınmazda pay sahibi olan kişiye satış ilanının usulüne uygun tebliğ edilmemesi ise, başlı başına ihalenin feshi nedenidir.
+Somut olayda, şikayetçi taşınmazın hissedarı olup, takip dosyasında, şikayetçiye satış ilanının tebliğine ilişkin tebliğ evrakı bulunmamaktadır.
+Bu durumda mahkemece, yukarıda açıklanan yasa maddesi gereğince, satış kararı tarihi itibariyle şikayetçinin tapuda kayıtlı adresi olup olmadığının, tapuda kayıtlı adresinin bulunmaması halinde, adres kayıt sistemindeki adresi tebligat adresi olarak kabul edileceğinden, mernis adresinin bulunup bulunmadığının araştırılarak oluşacak sonuca göre karar verilmesi gerekirken eksik inceleme ile yazılı şekilde hüküm tesisi isabetsizdir.
+SONUÇ : Şikayetçinin temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 10.03.2015 gününde oybirliğiyle karar verildi.
