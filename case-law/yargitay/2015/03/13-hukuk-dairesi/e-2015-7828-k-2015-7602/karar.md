@@ -1,0 +1,13 @@
+13. Hukuk Dairesi 2015/7828 E. , 2015/7602 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi(Tüketici Mahkemesi Sıfatıyla)
+
+Taraflar arasındaki alacak davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kabulüne yönelik olarak verilen hükmün süresi içinde davalı avukatınca temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+
+KARAR
+Davacı, davalı banka şubesinden konut kredisi kullandığını, konut kredisinin kullanılması sırasında davalı bankaca komisyon, ekspertiz ücreti ve yapılandırma sırasında yapılandırma ücreti v.b. adı altında toplam 1.300,00 TL kesinti yapıldığını ileri sürerek haksız şekilde alınan toplam 1.300,00 TL.'nin avans faizi ile birlikte davalıdan tahsiline karar verilmesini istemiş, bilirkişi raporu alındıktan sonra davasını 6.034,47 TL. olarak ıslah etmiştir.
+Davalı, davanın reddini dilemiştir.
+Mahkemece; Davacının davasının kabulüne, 6.034,47 TL'nin dava tarihinden itibaren işleyecek avans faizi ile birlikte davalıdan alınarak davacıya verilmesine karar verilmiş, hüküm davalı tarafından temyiz edilmiştir.
+1-Dosyadaki yazılara, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere ve özellikle delillerin takdirinde bir isabetsizlik bulunmamasına göre davalının aşağıdaki bentlerin kapsamı dışında kalan diğer temyiz itirazlarının reddi gerekir.
+2.Davacı dava dilekçesinde fazla haklarını saklı tutarak 1.300,00 TL’nin tahsilini istemiş, yargılama aşamasında verdiği dilekçe ile talebini 6.034,47 TL olarak arttırmıştır. Davacı ıslah ettiği miktar için ıslah tarihinden önce davalıyı temerrüde düşürdüğünü kanıtlayamadığına göre, kısmi ıslah halinde ıslah edilen kısma ıslah tarihinden itibaren faiz talebinde bulunulabilir. Mahkemece bu yön göz ardı edilerek kabul edilen alacağın tamamına dava tarihinden itibaren faiz işletilmesi usul ve yasaya aykırı olup, bozma nedenidir. Ne var ki bu yanlışlığın giderilmesi yeniden yargılama yapılmasını gerektirmediğinden kararın düzeltilerek onanması HUMK’nun 438/7 maddesi hükmü gereğidir.
+SONUÇ:Yukarıda açıklanan 1.bent gereğince davalının diğer temyiz itirazlarının reddine, ikinci bent nedeniyle kararın "hüküm" başlıklı bölümünün 2. bendinde yer alan "6.034,47" TL rakamlarının karardan çıkartılmasına, yerine "1.300,00" rakamlarının yazılmasına, cümlenin sonuna gelmek üzere “ıslah ile arttırılan 4.734,47 TL’nin ıslah tarihi olan 12/12/2014 tarihinden itibaren işleyecek avans faizi ile birlikte davalıdan alınarak davacıya verilmesine” söz ve rakamlarının yazılmasına, hükmün düzeltilmiş bu şekli ile DÜZELTİLEREK ONANMASINA, peşin alınan harcın istek halinde iadesine, 10/03/2015 gününde oybirliğiyle karar verildi.
