@@ -1,0 +1,23 @@
+13. Ceza Dairesi 2014/1995 E. , 2015/4185 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık, konut dokunulmazlığını ihlal etme, mala zarar verme
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+A-Sanık hakkında mala zarar verme suçundan kurulan hükme yönelik temyiz incelemesinde:
+14/04/2011 tarihinde yayınlanarak yürürlüğe giren 6217 sayılı Kanun'un 26. maddesi ile 5320 sayılı Kanuna eklenen ek 2. madde uyarınca doğrudan verilen 3.000. TL'ye kadar olan adli para cezalarından ibaret mahkumiyet hükümleri kesin olup, mala zarar verme suçundan dolayı tayin edilen 2000 TL adli para cezasına ilişkin hükmün, cezanın türü ve miktarı itibariyle temyizi mümkün bulunmadığından, 5320 sayılı Yasanın 8/1. maddesi aracılığı ile 1412 sayılı CMUK'un 317. maddesi gereğince sanık ...'in temyiz talebinin tebliğnameye uygun olarak REDDİNE,
+B- Sanık hakkında hırsızlık suçundan kurulan hükme yönelik temyiz isteminin incelenmesine gelince:
+Müştekinin hırsızlık nedeniyle uğramış olduğu zararın tamamen giderilmemiş olduğunun anlaşılması karşısında CMK'nın 231. maddesinin uygulanamayacağı gözetilerek yapılan incelemede,
+Müştekinin kısmi iade nedeniyle TCK'nın 168. maddesi uyarınca sanığa verilecek cezada indirim yapılmasına dair rızasının bulunup bulunmadığı sorulmadan TCK'nın 168. maddesinin uygulanması ve TCK'nın 168. maddesinin uygulaması sırasında soruşturma aşamasında iadenin kabulü nedeniyle indirim oranının 2/3 oranından fazla olamayacağı gözetilmeden yazılı şekilde ¾ oranında indirim yapılması ile TCK'nın 145.maddesinin uygulanması sırasında hesap hatası sonucu noksan ceza tayini, aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre; suçun sanık tarafından işlendiğini kabulde ve nitelendirmede usul ve yasaya aykırılık bulunmadığı anlaşılmış, diğer temyiz nedenleri de yerinde görülmemiştir.
+Ancak;
+Yargılama gideri olarak hesaplanan 14,00 TL'nin, CMK'nın 324/4. maddesine 6352 sayılı Kanunun 100. maddesiyle eklenen değişiklik gözetilerek, terkin edilecek miktar olan 20 TL'nin altında kaldığından hazineye yükletilmesine karar verilmesi gerektiğinin düşünülmemesi,
+Bozmayı gerektirmiş, sanık ...'in temyiz talebi bu itibarla yerinde görülmüş olduğundan, hükümlerin açıklanan nedenle tebliğnameye aykırı olarak BOZULMASINA, bozma nedenleri yeniden yargılama yapılmasını gerektirmediğinden 5320 sayılı Yasanın 8/1. maddesi yollamasıyla 1412 sayılı CMUK’un 322. maddesinin verdiği yetkiye dayanılarak, hükümden yargılama giderlerine ilişkin kısmın çıkartılarak yerine '' yargılama gideri olarak hesaplanan 14,00 TL'nin, CMK'nın 324/4. maddesine 6352 sayılı Kanunun 100. maddesiyle eklenen değişiklik doğrultusunda hazineye yükletilmesine'' cümlesinin eklenmesi suretiyle, eleştiri dışında diğer yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA,
+C-Sanık hakkında konut dokunulmazlığını ihlal suçundan kurulan hükme yönelik temyiz isteminin incelenmesinde;
+Dosya kapsamına ve ekli CD'nin açılarak yapılan incelemesine göre müze müdürlüğüne ait ören yerinde çalışanlara ait eşyaların ve mutfak malzemelerinin bulunduğu kapısı ve pencereleri bulunan ve bina vasfındaki yere ilişkin mahkemenin konut dokunulmazlığını ihlal suçundan hüküm kurmasında bir isabetsizlik görülmemiş ve teblignamenin bozma isteyen düşüncesi benimsenmemiştir.
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre; suçun sanık tarafından işlendiğini kabulde ve nitelendirmede usul ve yasaya aykırılık bulunmadığı anlaşılmış, diğer temyiz nedenleri de yerinde görülmemiştir.
+Ancak;
+1-Konut dokunulmazlığını ihlal suçundan herhangi bir maddi zararın meydana gelmediğinin ve adli sicil kaydında geri bırakılan hükmün CMK 231/6-a maddesine esas olabilecek kesin hüküm niteliğinde bulunmaması karşısında, dosya içeriğine uygun düşmeyecek şekilde kasten işlenmiş suçtan sabıkası olduğundan bahisle yasal ve yeterli gerekçe gösterilmeden hükmün açıklanmasının geri bırakılmasına yer olmadığına karar verilmesi,
+2- Yargılama gideri olarak hesaplanan 14,00 TL'nin, CMK'nın 324/4. maddesine 6352 sayılı Kanunun 100. maddesiyle eklenen değişiklik gözetilerek, terkin edilecek miktar olan 20 TL'nin altında kaldığından hazineye yükletilmesine karar verilmesi gerektiğinin düşünülmemesi,
+Bozmayı gerektirmiş, sanık ...'in temyiz talebi bu itibarla yerinde görülmüş olduğundan, hükümlerin açıklanan nedenle tebliğnameye aykırı olarak BOZULMASINA, 11/03/2015 tarihinde oybirliğiyle karar verildi.
