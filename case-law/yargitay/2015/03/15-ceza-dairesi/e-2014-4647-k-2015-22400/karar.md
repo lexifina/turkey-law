@@ -1,0 +1,10 @@
+15. Ceza Dairesi 2014/4647 E. , 2015/22400 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Mala zarar verme
+HÜKÜM : Beraat
+
+Dosya incelenerek gereği düşünüldü;
+Mala zarar verme suçu başkasının mülkiyetinde bulunan taşınır veya taşınmaz malın kısmen veya tamamen yıkılması, tahrip edilmesi, yok edilmesi, bozulması kullanılamaz hâle getirilmesi veya kirletilmesiyle oluşur. Bu bakımdan, söz konusu suç, seçimlik hareketli bir suçtur. Yıkma, yalnızca taşınmazlar için söz konusudur. Taşınmazın önceki kullanış biçimine uygun olarak bir daha kullanılamaz duruma getirilmesini ifade eder. Yok etme, suça konu şeyin maddî varlığını ortadan kaldırmaktır. Bozma, suça konu şeyin, amacına uygun olarak kullanılması olanağını ortadan kaldırmaktır. Kirletme, başkasının binasının duvarına yazı yazmak, resim yapmak, afiş ve ilân yapıştırmak şeklinde gerçekleştirilmektedir.
+Sanığın katılanın kızı tanık... ile arkadaş oldukları, sanığın evli olduğunu öğrenen tanık ...'ın arkadaşlığını sona erdirdiği ancak sanığın devamlı tanık ...'ı arayarak rahatsız ettiği, bu hususun HTS raporları ile doğrulandığı, suç tarihinde sabaha karşı saat 05.00 sıralarında .. plaka sayılı aracıyla gelerek katılana ait tanık ...'ın kullanımında olan motorsikleti ateşe vererek yaktığı böylece sanığın yakarak mala zarar verme suçunu işlediğinin iddia edildiği olayda, tanık ....'in motorsikletin yanması üzerine dışarı çıktığında beyaz renkli aracın olay yerinden aniden uzaklaştığı, daha önce hiç görmediği aracın plakasını bildirip teşhis etmesi, diğer tanık ...'ın ise olay gecesi sanığın devamlı kendisini aradığını beyan etmesi, karşısında sanık hakkında TCK'nın 151/1, 152/2-a maddesi uyarıca nitelikli mala zarar verme suçundan mahkumiyet kararı verilmesi gerektiği gözetilmeden, oluşa ve dosya kapsamına uygun olmayan gerekçeyle yazılı şekilde beraat kararı verilmesi,
+Bozmayı gerektirmiş o yer Cumhuriyet savcısının temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün bu sebeplerden dolayı 5320 sayılı Kanun'un 8/1 maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, 11/03/2015 tarihinde oybirliğiyle karar verildi.
