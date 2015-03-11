@@ -1,0 +1,8 @@
+16. Hukuk Dairesi 2014/14222 E. , 2015/1941 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+KANUN YOLU : TEMYİZ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sonucunda 105 ada 24 parsel sayılı 10,481.54 metrekare yüzölçümündeki taşınmaz dava dışı ........ adına tespit ve tescil edilmiş bilahare 25.12.2008 tarihinde davalı ..... ( ....) tarafından kayden satın alınmıştır. Davacı ... tapu kaydına dayanarak davalı adına oluşan tapunun iptali ile ... adına tescili istemiyle dava açmıştır. Mahkemece yapılan yargılama sonunda davanın kabulüne, çekişmeli taşınmazın davacı ... adına tapuya tesciline karar verilmiş; hüküm, davalı vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle Yasa'ya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre davalı ...'ın sair temyiz itirazları yerinde değildir. Ancak; TMK'nın 1023. maddesinde tapu kütüğündeki tescile iyiniyetle dayanarak mülkiyet veya bir başka ayni hak kazanan üçüncü kişinin bu kazanımı korunur hükmü getirilmiştir. Hal böyle olunca; çekişmeli taşınmazı kadastro tespitinin kesinleşmesinden sonra kayden satın alan davalı lehine TMK'nın 1023. maddesinde öngörülen koşulların gerçekleşip gerçekleşmediğinin araştırılması ve sonucuna göre bir karar verilmesi gerekirken eksik incelemeye dayalı olarak karar verilmesi isabetsiz olup, temyiz itirazları bu nedenlerle yerinde bulunduğundan kabulü ile hükmün BOZULMASINA, peşin yatırılan temyiz karar harcının talep halinde temyiz edene iadesine, 11.03.2015 gününde oybirliğiyle karar verildi.
