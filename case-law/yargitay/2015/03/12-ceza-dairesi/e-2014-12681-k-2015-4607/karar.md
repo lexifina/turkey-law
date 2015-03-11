@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2014/12681 E. , 2015/4607 K.
+
+"İçtihat Metni"Mahkemesi :Sulh Ceza Mahkemesi
+Suç : Taksirle yaralama
+Hüküm : TCK'nın 89/1-2-d, 62, 52/2-4. maddeleri gereğince mahkumiyet
+
+Taksirle yaralama suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafiinin sair temyiz itirazlarının reddine, ancak;
+5320 sayılı Kanunun 5560 sayılı Kanunla değişik 13. maddesinin "Ceza muhakemesi Kanunu gereğince soruşturma ve kovuşturma makamlarının istemi üzerine baro tarafından görevlendirilen müdafii ve vekile, avukatlık ücret tarifesinden ayrık olarak, Türkiye Barolar Birliğinin görüşü de alınarak..... Bakanlıkları tarafından birlikte tespit edilecek ücret,... Bakanlığı bütçesinde bu amaçla yer alan ödenekten ödenir. Bu ücret, yargılama giderlerinden sayılır" yönündeki açık hükmü karşısında yaşı küçük katılan.... vekilinin CMK'nın 239. maddesi uyarınca Baro tarafından atanmış olması nedeniyle katılan yararına avukatlık ücretine hükmedilemeyeceği, bu miktarın sanıktan yargılama gideri olarak tahsili gerektiğinin gözetilmemesi,
+Kanuna aykırı olup, hükmün bu nedenle 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılamayı gerektirmeyen bu konuda, aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden, katılan lehine vekalet ücretine ilişkin 6. paragrafın hükümden çıkarılıp hükmün yargılama giderine ilişkin 7. paragrafındaki "toplam 89,90 TL" ibaresi çıkartılıp yerine "89,90 TL yargılama gideri ile 249 TL zorunlu vekil ücreti olmak üzere toplam 338,90 TL'nin sanıktan alınıp hazineye verilmesine" ibareleri eklenmek suretiyle, sair yönleri usul ve kanuna uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 11.03.2015 tarihinde oybirliğiyle karar verildi.
