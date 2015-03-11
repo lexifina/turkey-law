@@ -1,0 +1,6 @@
+15. Ceza Dairesi 2015/4937 E. , 2015/22342 K.
+
+"İçtihat Metni"Mala zarar verme suçundan sanık ...'in Türk Ceza Kanunu'nun 151/1, 53/1. maddeleri gereğince 6 ay hapis cezası ile cezalandrılmasına ve güvenlik tedbirleri uygulanmasına dair...Asliye Ceza Mahkemesi'nin 17.01.2012 tarih ve 2010/217 esas, 2012/9 sayılı karar aleyhine vaki temyiz istemi üzerine bozma talebine dayanılarak dava dosyası Yargıtay Cumhuriyet Başsavcılığının 06.11.2013 tarih ve 2012-63224 sayılı tebliğnamesiyle dairemize gönderilmiş, Dairemizin 27.01.2015 tarih ve 2013/30732 esas 2015/1315 sayılı kararıyla hükmün bozulmasına karar verilmiştir.
+6352 sayılı Yargı Hizmetlerinin Etkinleştirilmesi Amacıyla Bazı Kanunlarda Değişiklik Yapılmasına ve Basın Yoluyla İşlenen Suçlara İlişkin Dava ve Cezaların Ertelenmesi Hakkında Kanunun yürürlüğe girmesi üzerine anılan kanunun 99. maddesiyle değişik 5271 Sayılı CMK.nın 308.maddesi uyarınca Yargıtay Cumhuriyet Başsavcılığından yapılan itiraz üzerine Dosya incelenerek gereği düşünüldü.
+Yargıtay Cumhuriyet Başsavcılığının itiraz dilekçesinde ileri sürülen düşünce yerinde görülmediğinden REDDİNE,
+Dairemizin 27.01.2015 tarih ve 2013/30732 esas 2015/1315 sayılı kararının KALDIRILMASINA YER OLMADIĞINA, itirazın incelenmesi için dosyanın Yargıtay Ceza Genel Kurulu Başkanlığı'na GÖNDERİLMESİNE, 11.03.2015 tarihinde oybirliğiyle karar verildi.
