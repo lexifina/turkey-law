@@ -1,0 +1,9 @@
+7. Ceza Dairesi 2014/8153 E. , 2015/11791 K.
+
+"İçtihat Metni"Asliye Ceza Mahkemesi
+SUÇ : 4733 Sayılı Yasaya Muhalefet
+HÜKÜM : Hükümlülük, müsadere
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+İncelemeye konu bu dosyaya ilişkin suç tarihinin 30.11.2011, iddianame düzenleme tarihinin ise 10.01.2012 olduğu, aynı gün incelemesi yapılan Dairemizin 2014/8544 Esas numarasında kayıtlı aynı mahkemenin 2012/80 Esas - 2012/635 Karar sayılı dosyasına ilişkin suç tarihinin 04.11.2011, iddianame düzenleme tarihinin ise 26.12.2011 olduğu, anılan dosyada sanığın üzerine atılı eylemin benzer mahiyette olduğu dikkate alınarak, dosyaların birleştirilip, sanığın bu eylemleri bir suç işleme kararı icrası kapsamında işleyip işlemediği ve hakkında TCK'nun 43. maddesi uyarınca zincirleme suç hükümlerinin uygulanıp uygulanamayacağı hususu tartışıldıktan sonra bir karar verilmesi gerektiğinin düşünülmemesi,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK.nun 321. maddesi uyarınca sair yönleri incelenmeksizin BOZULMASINA, 11.03.2015 günü oybirliğiyle karar verildi.
