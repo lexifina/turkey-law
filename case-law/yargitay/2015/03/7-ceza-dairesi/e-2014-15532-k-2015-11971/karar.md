@@ -1,0 +1,11 @@
+7. Ceza Dairesi 2014/15532 E. , 2015/11971 K.
+
+"İçtihat Metni"Tebliğname No : 7 - 2013/5916
+MAHKEMESİ : Ankara 1. Asliye Ceza Mahkemesi
+TARİHİ : 08/10/2012
+NUMARASI : 2011/824 (E) ve 2012/1723 (K)
+SUÇ : 4733 Sayılı Yasaya Muhalefet
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+İncelemeye konu bu dosyaya ilişkin suç tarihinin 19.03.2011, iddianame düzenleme tarihinin ise 23.08.2011 olduğu, aynı gün incelemesi yapılan Dairemizin 2014/14408 Esas numarasında kayıtlı aynı mahkemenin 2011/842 Esas, 2012/1724 Karar sayılı dosyasına ilişkin suç tarihinin 11.03.2011, iddianame düzenleme tarihinin ise 06.09.2011, dairemizin 2014/15580 Esas numarasına kayıtlı, aynı mahkemenin 2011/874 Esas, 2012/1275 Karar sayılı dosyasına ilişkin suç tarihinin 04.04.2011, iddianame düzenleme tarihinin 22.09.2011, dairemizin 2014/19215 Esas numarasında kayıtlı aynı mahkemenin 2011/522 Esas, 2012/1975 Karar sayılı dosyasına ilişkin suç tarihinin 21.02.2011, iddianame düzenleme tarihinin 04.05.2011, Dairemizde daha önce incelemesi yapılan 2014/15305 Esas numarasında kayıtlı aynı mahkemenin 2011/938 Esas, 2012/1676 Karar sayılı dosyasının suç tarihinin 12.03.2011, iddianame düzenleme tarihinin 29.10.2011 olduğu, anılan dosyalarda sanığın üzerine atılı eylemlerin benzer mahiyette olduğu dikkate alınarak, sanığın eylemlerinin aynı suç işleme icrası kapsamında kalıp kalmadığı, aralarında hukuki kesinti olup olmadığı ve TCK.nun 43/1.maddesinin uygulanıp uygulanmayacağının belirlenmesi bakımından, anılan dosyaların derdest olması halinde birleştirilmesi, karara bağlanıp kesinleşmiş olması halinde ise dosyaların getirtilip incelenerek ilgili belge örneklerinin dosya arasına konulmasından sonra tüm delillerin birlikte değerlendirilerek sonucuna göre hüküm kurulması gerektiğinin gözetilmemesi,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1.maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK.nun 321.maddesi uyarınca sair yönleri incelenmeksizin BOZULMASINA, 11.03.2015 günü oybirliğiyle karar verildi.
