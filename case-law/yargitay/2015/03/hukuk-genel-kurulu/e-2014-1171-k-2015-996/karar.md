@@ -1,0 +1,6 @@
+Hukuk Genel Kurulu 2014/1171 E. , 2015/996 K.
+
+"İçtihat Metni"MAHKEMESİ : Yargıtay 15. Hukuk Dairesi (İlk Derece)
+
+Taraflar arasındaki “hâkimin hukuki sorumluluğu nedenine dayalı tazminat” davasından dolayı ilk derece mahkemesi sıfatıyla Yargıtay 15. Hukuk Dairesince verilen 20.11.2012 gün ve 2011/2 E. 2012/1 K. sayılı davanın reddine dair kararın, Hukuk Genel Kurulunun 05.02.2014 gün ve 2013/15-232, 2014/63 sayılı ilamıyla onanmasına karar verilmiştir. Süresi içinde davacı vekili tarafından kararın düzeltilmesinin istenilmesi üzerine; Hukuk Genel Kurulunca, dilekçe, düzeltilmesi istenen ilam ve dosyadaki ilgili bütün kağıtlar okunduktan sonra gereği görüşüldü:
+Temyiz ilamında yer alan açıklamalara göre 6217 sayılı Kanun'un 30. maddesi ile 6100 sayılı Hukuk Muhakemeleri Kanunu’na eklenen “Geçici madde 3” atfıyla uygulanmakta olan 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu’nun 440. maddesinde sayılan sebeplerden hiçbirisine uygun olmayan karar düzeltme isteğinin REDDİNE, aynı Kanunun 442/3. ve 4421 sayılı Kanunun 4/b-1 maddeleri gereğince takdiren 248 TL para cezasının karar düzeltme isteyenden alınarak Hazineye gelir kaydedilmesine; Harçlar Kanunu uyarınca eksik kalan 5,40 TL'nin karar düzeltme talep edenden alınmasına, 11.03.2015 gününde oybirliğiyle karar verildi.
