@@ -1,0 +1,12 @@
+12. Ceza Dairesi 2014/11793 E. , 2015/4507 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm : TCK'nın 85/1, 22/3, 62, 53/6, 63. maddeleri gereğince mahkûmiyet
+
+Taksirle öldürme suçundan sanığın mahkûmiyetine ilişkin hüküm, sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Taksirli suçlar açısından temel cezanın belirlenmesinde TCK'nın 61/1 ve 22/4. maddelerinde yer alan ölçütlerden olan failin kusuru, meydana gelen zararın ağırlığı, suçun işleniş biçimi ile suçun işlendiği yer ve zaman nazara alınmak suretiyle TCK'nın 3/1. maddesi uyarınca işlenen fiilin ağırlığıyla orantılı olacak şekilde maddede öngörülen alt ve üst sınırlar arasında hakkaniyete uygun bir cezaya hükmolunması gerekirken, sanığın tam kusurlu olduğunun mahkemece de kabul edildiği somut olayda, taksirinin yoğunluğu gözetilerek, alt sınır aşılarak hak ve nasafete uygun bir ceza tayini yerine, asgari hadden ceza tayin edilmesi, aleyhe temyiz bulunmadığından bozma sebebi sayılmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafiinin olayda bilinçli taksirin unsurlarının bulunmadığına ve TCK'nın 22/6. maddesinin uygulanması gerektiğine ilişkin sair temyiz itirazlarının reddine, ancak;
+1-Sürücü belgesi bulunmayan sanık hakkında TCK'nın 53/6 maddesi gereğince 2 yıl 6 ay süre ile sürücü belgesinin geri alınmasına karar verilmesi,
+2-Katılanlardan ...'ın davada kendisini vekille temsil ettirmiş olması, diğer katılanların vekilinin bulunmaması karşısında vekalet ücretinin hangi katılan lehine takdir edildiği belirtilmeden, karışıklığa yol açacak şekilde ''sanıktan alınarak katılana verilmesine'' şeklindeki ibare ile yetinilmesi,
+Kanuna aykırı olup, hükmün bu nedenlerle 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA; ancak, yeniden yargılamayı gerektirmeyen bu hususlarda, aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden; hüküm fıkrasının "A" bendinin sürücü belgesinin geri alınmasıyla ilgili 5. paragrafının hükümden çıkartılması ve "B" bendinin vekalet ücretiyle ilgili 6. paragrafındaki "katılana verilmesine" ibaresinin çıkartılarak yerine katılan ...'a verilmesine" ibaresinin getirilmesi suretiyle, sair yönleri usul ve kanuna uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 11.03.2015 tarihinde oybirliğiyle karar verildi.
