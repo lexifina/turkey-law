@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2014/7412 E. , 2015/4555 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : 2863 sayılı Kanuna aykırılık
+Hüküm : Sanıklar ... ve ... hakkında 2863 sayılı Kanun'un 74/1-1.cümle, 5237 sayılı TCK'nın 62, 53/1, 63, 54/1 maddeleri gereğince mahkumiyet
+Sanık ... hakkında 2863 sayılı Kanun'un 74/1-1.cümle, 5237 sayılı TCK'nın 53/1, 63, 54/1 maddeleri gereğince mahkumiyet
+
+2863 sayılı Kanuna aykırılık suçundan sanıkların mahkumiyetlerine ilişkin hükümler, sanıklar müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Suç tarihinde, saat 21:00 sıralarında, ... Emniyet Müdürlüğü'ne yapılan ihbarda .. mahallesi,.. mevkiinde, kültür varlığı bulmak amacıyla kazı yapıldığının bildirilmesi üzerine, bahse konu yere gidildiğinde, sanıkların burada, 1,5 metre ve 2 metre derinliğindeki çukurların yanında otururlarken yakalandıkları, dosya kapsamında mevcut 10/03/2011 tarihli tarafsız arkeolog bilirkişi raporunda, kazı yapılan yerin... Koruma Bölge Kurulu'nun 28/09/2007 gün, 674 sayılı kararı ile 2. derece arkeolojik sit alanı olarak tescil edilen sınırlar dahilinde kaldığının belirtildiği, sanıklar savunmalarında, kazı yapmadıklarını beyan etmelerine karşın, yakalanma anında üstlerinin çamurlu olması, suça konu yerdeki çukurların yeni kazılıp, içerisinde kazma ve kürek gibi çeşitli alet ve edevatlar bulunması ile sanıkların gece vakti, saat 22:00 sıralarında, sırf merak ettiklerinden ötürü buraya geldiklerine ilişkin beyanlarının hayatın olağan akışına uygun olmaması karşısında, atılı suçu işlediklerinin tüm dosya kapsamı ile sabit olduğu, anlaşılmakla,
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre sanıklar müdafiinin, sanıkların mahkumiyetleri için kesin ve inandırıcı bir delilin bulunmadığı, eksik inceleme ile karar verildiğine ilişkin temyiz itirazlarının reddiyle, sanıkların mahkumiyetlerine ilişkin hükümlerin isteme uygun olarak ONANMASINA, 11/03/2015 tarihinde oybirliğiyle karar verildi.
