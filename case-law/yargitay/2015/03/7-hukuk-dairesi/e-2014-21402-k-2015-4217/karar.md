@@ -1,0 +1,23 @@
+7. Hukuk Dairesi 2014/21402 E. , 2015/4217 K.
+
+"İçtihat Metni"İş Mahkemesi
+Dava Türü : İşe iade
+
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davalı vekili tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+İş sözleşmesinin geçerli neden olmadan davalı işveren tarafından sendikal nedenle feshedildiğini belirtilen davacı işçi feshin geçersizliğine ve işe iadesi ile işçinin başvurusu, işverenin işe başlatması veya başlatmaması şartına bağlı olmaksızın sendikal tazminata karar verilmesini talep etmiştir.
+Mahkemece feshin geçersizliğine, davacı işçinin işe iadesine karar verilirken, feshin sendikal nedenle yapıldığı gerekçesiyle 6356 sayılı Kanunun 25/5. maddesi gereğince davacının 1 yıllık ücretinin davalıdan alınarak davacıya ödenmesine dair hüküm kurulmuştur.
+4857 sayılı İş Kanununun 21. maddesi uyarınca, mahkemece feshin geçersizliğine karar verildiğinde, işçinin başvurusu üzerine işveren tarafından bir ay içinde işe başlatılmaz ise, işçiye ödenmek üzere en az 4, en çok 8 aylık ücreti tutarında tazminatın belirlenmesi gerekir. Dairemizin yerleşik uygulaması gereği, iş güvencesi niteliğindeki bu tazminat işçinin kıdemi, fesih sebebi gibi olgular dikkate alınarak belirlenmelidir. Maddenin alt ve üst sınırları aşılamaz. Üst sınırın aşılmasının tek istisnası 6356 sayılı Sendikalar ve Toplu İş Sözleşmesi Kanununun 25. maddesindeki sendikal nedenle yapılan fesihlerdir. Bu maddede sendikal neden halinde takdir edilecek tazminatın işçinin en az bir yıllık ücreti tutarında belirleneceği açıklanmıştır. Dairemizin uygulaması bu yöndedir.
+Ayrıca feshin geçersizliği istemi tespit niteliğinde olduğundan, boşta geçen süre için ücret ve diğer hakların miktar belirtilmeksizin, hüküm altına alınması ve ödenmesi gerektiğinin tespiti ile yetinilmesi gerekir.
+Tespit davalarında yalnızca tespit hükmü verilir, eda hükmü verilemez.
+Dosya içeriğine göre somut uyuşmazlıkta davacı işçinin iş sözleşmesinin performans düşüklüğü nedeniyle feshedildiği, davalı işverenin ispat yükümlülüğünü yerine getirmemesi sonucu işverence gerçekleştirilen feshin geçerli nedene dayanmadığı anlaşıldığından feshin geçersizliğine ve davacının işe iadesine ve davacının sendikal örgütlenme sürecinin başladığı 23/12/2013 te sendikaya üye olduğu ve tanık beyanlarından sendikal faaliyette bulunduğu, işverence sendikal örgütlenmenin önüne geçebilmek için konuşmalar yapıldığı ve üretim sorumlusu olarak halen davalı işyerinde çalışan davalı tanığı ...'in "Fabrika Müdürümüz sendikanın iyi bir şey olduğunu ancak Fabrika Sahibinin kabul etmediğini söylüyordu" şeklindeki beyanı da dikkate alındığında feshin sendikal nedenle yapıldığı gerekçesiyle sendikal tazminata karar verilmesi isabetlidir. Ancak hüküm fıkrasında feshin sendikal nedenle olduğu anlaşıldığından 6356 sayılı Kanunun 25/5 maddesi gereğince davacının 1 yıllık ücretinin davalıdan alınarak davacıya ödenmesine şeklinde eda hükmü kurulması hatalı olmuştur. 31/10/2014 tarihli kararda da mahkemece "davacının başvurusu, işverenin işe başlatmaması şartına bağlı olmaksızın eda hükmü kurulduğundan davacının kararı temyiz etmemiş olması etkili görülmeyerek işe başlatmama tazminatının 6356 sayılı Yasanın 25/5. fıkrası uyarınca işçinin başvurusu, işverenin işe başlatmaması şartına bağlı olmaksızın davacının 1 yıllık ücreti tutarında BELİRLENMESİNE", şeklinde hüküm kurulmuştur.
+Yukarıda açıklanan nedenlerle, 4857 sayılı İş Yasasının 20/3. maddesi uyarınca mahkeme kararı bozulup ortadan kaldırılmış ve Dairemizce aşağıdaki şekilde karar vermek gerekmiştir.
+HÜKÜM: Yukarıda açıklanan gerekçe ile;
+1-Mahkemenin kararının BOZULARAK ORTADAN KALDIRILMASINA,
+2-Feshin GEÇERSİZLİĞİNE ve davacının İŞE İADESİNE,
+3-6356 sayılı Yasanın 25/5.fıkrası uyarınca ödenmesi gereken tazminat miktarının davacının 1 yıllık ücreti tutarında BELİRLENMESİNE,
+4-Davacı işçinin işe iadesi için işverene süresi içinde müracaatı halinde hak kazanılacak olan ve kararın kesinleşmesine kadar en çok 4 aya kadar ücret ve diğer haklarının davalıdan tahsilinin GEREKTİĞİNE,
+5-Alınması gereken 27.70 TL harçtan peşin alınan 25.20 TL harcın mahsubu ile kalan 2.50 TL harç giderinin davalıdan alınarak Hazine'ye gelir kaydına,
+6-Davacının yapmış olduğu 187.10 TL yargılama giderinin davalıdan tahsili ile davacıya verilmesine, davalının yaptığı yargılama giderinin üzerinde bırakılmasına,
+7-Karar tarihinde yürürlükte bulunan AAÜT'ne göre 1.500,00 TL avukatlık ücretinin davalıdan alınarak davacıya verilmesine,
+8-Artan gider ve delil avansının ilgilisine iadesine,
+9-Peşin alınan temyiz harcının isteği halinde davalıya iadesine, 11.03.2015 gününde oybirliğiyle KESİN olarak karar verildi.
