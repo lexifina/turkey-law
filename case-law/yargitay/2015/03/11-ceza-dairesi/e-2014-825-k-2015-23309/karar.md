@@ -1,0 +1,11 @@
+11. Ceza Dairesi 2014/825 E. , 2015/23309 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Özel belgede sahtecilik
+HÜKÜM : Mahkumiyet
+
+1-Belgelerde sahtecilik suçlarında aldatma yeteneğinin bulunup bulunmadığının takdiri mahkemeye ait olduğu cihetle, suça konu faturaların getirtilip incelenmek suretiyle özelliklerinin duruşma tutanağına yazılması, bu gözlem sonucunda gerekçeli kararda aldatma kabiliyetine haiz olup olmadığının tartışılması gerektiği gözetilmeden eksik incelemeyle yazılı şekilde hüküm kurulması,
+2-5237 sayılı TCK'nun 43. maddesine göre "Bir suç işleme kararının icrası kapsamında, değişik zamanlarda bir kişiye karşı aynı suçun birden fazla işlenmesi durumunda ya da aynı suçun birden fazla kişiye karşı tek bir fiille işlenmesi" durumunda zincirleme suç hükümlerinin uygulanması mümkün olup; aynı anda işlenen eylemlerde zincirleme suça ilişkin hükümlerin uygulanma olanağı bulunmadığı, suça konu faturaların aynı anda kullanıldığı cihetle, tek bir özel belgede sahtecilik suçundan hüküm kurulması gerektiği gözetilmeden yazılı şekilde hüküm kurulması,
+3-Uzun süreli hapis cezaları ertelenen sanıklar hakkında 5237 sayılı TCK’nun 53. maddesinin 3. fıkrası gereğince aynı maddenin 1. fıkrasının a, b, c ve d bendlerinde yazılı hak yoksunluklarına aynı Yasanın 53/3. maddesi de nazara alınarak hükmedilmesi gerektiğinin gözetilmemesi,
+4- Ayrıntıları Yargıtay Ceza Genel Kurulu'nun 03.02.2009 gün ve 2008/25-13 sayılı kararında açıklandığı üzere, hükmün açıklanmasının geri bırakılmasına ilişkin 5271 sayılı CMK.nun 231-6/c madde ve bendinde işaret olunan zarar kavramının; kanaat verici basit bir araştırma ile belirlenebilir, ölçülebilir maddi zararlara ilişkin olduğu, zarar koşulunun ancak zarar suçlarında dikkate alınması gereken bir unsur olduğu, sahte belgelerin kullanılması suçunda meydana gelmiş ne gibi somut zararın oluştuğu kararda açıklanıp gösterilmeden, "zarar giderilmediği" yönündeki yetersiz gerekçeyle yazılı şekilde hükmün açıklanmasının geri bırakılmasına yer olmadığına karar verilmesi,
+Yasaya aykırı, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, 11.03.2015 gününde oybirliği ile karar verildi.
