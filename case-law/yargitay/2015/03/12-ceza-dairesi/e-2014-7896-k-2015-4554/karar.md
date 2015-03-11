@@ -1,0 +1,8 @@
+12. Ceza Dairesi 2014/7896 E. , 2015/4554 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : 2863 sayılı Kanuna aykırılık
+Hüküm : CMK'nın 223/2-b maddesi gereğince beraat
+
+2863 sayılı Kanuna aykırılık suçundan sanığın beraatine ilişkin hüküm, katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Yapılan yargılama sonunda, ... Yüksek Kurulu'nun 15/03/1980 gün, 11829 sayılı kararı ile korunması gerekli kültür varlığı olarak tescil edilen, .. ili, .. ilçesi, ...mahallesi, 674 ada 40 parsel sayılı taşınmaz üzerinde bulunan yapının, ...Koruma Kurulu'nun 27/02/2002 gün, 13700 sayı ve 30/06/2003 gün, 15052 sayılı kararları ile onaylı projelerine aykırı olarak, dış cephesinin farklı yapılıp, ayrıca ilave bir çekme kat inşa edildiğinin tespiti üzerine, sanık hakkında açılan kamu davası ile ilgili olarak, sanığın, projeyi hazırlayan ...... LTD şirketindeki hissesini 21/12/2001 tarihinde dava dışı ... isimli şahsa devredip, yapı maliki olan ... AŞ. ile ... Denetim AŞ. isimli şirket arasında, bahse konu yapının, denetim kuruluşu tarafından, projelerinin, ruhsat ve eklerine uygun olarak yapılmasının sağlanmasına yönelik 04/09/2002 tarihinde sözleşme imzalanıp,... Belediyesi'ne sunulmuş olması dikkate alındığında, yüklenen suçun sanık tarafından işlenmediğinin sabit olduğu, gerekçeleri gösterilerek mahkemece kabul ve takdir kılınmış olduğundan, katılan vekilinin, eksik incelemeye ve beraat kararının usul ve yasaya aykırı olduğuna ilişkin temyiz itirazlarının reddiyle, beraata ilişkin hükmün isteme uygun olarak ONANMASINA,11/03/2015 tarihinde oybirliğiyle karar verildi.
