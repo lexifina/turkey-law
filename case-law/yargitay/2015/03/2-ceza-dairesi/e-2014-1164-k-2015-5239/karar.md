@@ -1,0 +1,11 @@
+2. Ceza Dairesi 2014/1164 E. , 2015/5239 K.
+
+"İçtihat Metni"Tebliğname No : 11 - 2012/306426
+MAHKEMESİ : Antalya 15. Asliye Ceza Mahkemesi
+TARİHİ : 11/01/2012
+NUMARASI : 2011/255 (E) ve 2012/5 (K)
+SUÇ : Mühür bozma
+
+Dosya incelenerek gereği düşünüldü;
+Sanık hakkında 11.01.2012 tarih ve 255-5 sayılı karar ile elektrik enerjisi hırsızlığı ve mühür bozma suçlarından verilen beraat kararının katılan vekili tarafından temyizi üzerine Yargıtaya gönderilen dava dosyasının, Yargıtay Cumhuriyet Başsavcılığının 17.07.2012 tarih, 2-2012/78352 sayılı yazısı ile 6352 sayılı Yasa'nın geçici 2. maddesinin 2. fıkrası uyarınca işlem yapılmak üzere mahalline iadesi işlemi sadece elektrik enerjisi hırsızlığı suçundan kurulan hükümle ilgili olup, daha önce mühür bozma suçundan kurulan hüküm ile bu hükme karşı yapılan temyiz başvurusunun geçerli olduğu, iadeden sonra mahkemesince 27.07.2012 tarih, 884-972 sayılı karar ile elektrik enerjisi hırsızlığı suçundan tekrar beraat kararı verildiği ancak bu kararın temyiz edilmeden kesinleştiği ve mühür bozma suçundan kurulan 11.01.2012 tarih, 255-5 sayılı beraat kararına yönelik temyiz isteminin sonuçlandırılması için dosyanın tekrar Yargıtaya gönedirildiği, Yargıtay Cumhuriyet Başsavcılığınca mühür bozma suçundan daha önce herhangi bir tebliğname düzenlenmediği halde, Dairemize hitaben yazılan 22.12.2013 tarih ve 11-2012/306426 sayılı üst yazı ile bu konuda daha önce 18.10.2011 tarih, 2010/65686 sayılı tebliğnamenin düzenlenmiş olduğu belirtilerek dosya Dairemize gönderilmiş ise de; üst yazıda belirtilen 2010/65686 sayılı tebliğnamenin bu dosya ile ilişkisinin bulunmadığı ve UYAP'tan yapılan incelemede Siverek 2. Asliye Ceza Mahkemesinin 2008/364 esas sayılı dosyasına ilişkin olduğu, ancak dosya içerisinde bu dosyaya ilişkin olarak düzenlenen ve Yargıtay 11. Ceza Dairesine hitaben yazılan 22.12.2013 tarih,
+2012/306426 sayılı bir tebliğname bulunmakla birlikte bu tebliğnamenin ise UYAP kayıtlarında bulunmadığı anlaşılmakla; öncelikle UYAP kayıtlarının fiziki dosya ile uyumlu hale getirilmesi sağlanarak, dosyanın düzenlencek tebliğname ile birlikte mühür bozma suçuna bakmakla görevli daireye gönderilmesi için incelenmeksizin Yargıtay Cumhuriyet Başsavcılığına gönderilmesine, 12/03/2015 tarihinde oybirliğiyle karar verildi.
