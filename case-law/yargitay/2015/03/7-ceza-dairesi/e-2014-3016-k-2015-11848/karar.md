@@ -1,0 +1,11 @@
+7. Ceza Dairesi 2014/3016 E. , 2015/11848 K.
+
+"İçtihat Metni"Asliye Ceza Mahkemesi
+SUÇ : 4926 Sayılı Yasaya Muhalefet
+HÜKÜM : Hükümlülük, müsadere
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+1-Duruşmaya zorla getirilen sanığın CMK'nın 191. maddesindeki usule uygun olarak kimliği tespit edildikten sonra iddianame okunarak ve CMK'nın 147. maddesindeki diğer hakları hatırlatılarak savunmasının alınması gerekirken yazılı şekilde hüküm kurulması suretiyle savunma hakkının kısıtlanması,
+2-4926 sayılı Yasanın 34. Maddesinin son fıkrasında öngörülen "Bu maddenin uygulanmasında para cezasına esas alınacak değer Gümrük İdaresince belirlenen değerdir." düzenlemesindeki "Gümrük İdaresince" ibaresinin 30.12.2008 gün ve 27906 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren Anayasa Mahkemesi'nin 18.09.2008 gün ve 2006/47 Esas, 2008/144 Karar sayılı kararı ile Anayasaya aykırı görülerek iptal edildiği de dikkate alınmak suretiyle, dava konusu eşya hakkında konusunda uzman bilirkişinin kovuşturma aşamasında tespit ettiği CİF değeri esas alınarak hesaplanan gümrüklenmiş değerin 3 katı üzerinden ön ödeme önerisinde bulunulup sonucuna göre sanığın hukuki durumunun tayin ve takdiri gerekirken, Gümrük İdaresinin resen belirlemiş olduğu değerin 3 misli üzerinden sanığa ön ödeme tebliğ edilerek, ödeme yapmadığından bahisle yazılı şekilde mahkumiyetine hükmolunması,
+3-CMK'nın 231. maddesinde düzenlenen hükmün açıklanmasının geriye bırakılması müessesine engel hali bulunmayan sanığın savunmasında, hükmün açıklanmasının geriye bırakılması müessesinden yararlanmak istediğini de beyan ettiği nazara alınarak, eşyanın ithalinde öngörülen gümrük vergileri ve diğer eş etkili vergiler ile mali yükümlülükler toplamının kamu zararı olduğu bildirilerek süre verilmesi ve sonucuna göre, gerektiğinde CMK'nun 231/9. maddesi de gözetilerek bir karar verilmesinin gerekmesi,
+Yasaya aykırı, sanığın ve O Yer Cumhuriyet Savcısının temyiz itirazları bu nedenle yerinde görüldüğünden 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 12.03.2015 günü oybirliğiyle karar verildi.
