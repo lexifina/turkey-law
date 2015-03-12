@@ -1,0 +1,11 @@
+12. Hukuk Dairesi 2015/2627 E. , 2015/5570 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki alacaklı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Alacaklı tarafından borçlu hakkında çeke dayalı olarak başlatılan kambiyo senetlerine mahsus haciz yoluyla takipte borçlunun (2. ciranta), ilk cironun lehtara ait olmadığı gerekçesi ile alacaklının (4. ciranta) yetkili hamil olamayacağını ileri sürerek takibin iptali istemi ile icra mahkemesine başvurduğu, mahkemece şikayetin kabulüne karar verildiği anlaşılmaktadır.
+6102 sayılı TTK.nun 788. maddesi uyarınca, emre yazılı veya belirli bir kimse lehine düzenlenen çek, ciro ve teslim yolu ile devredilebilir. Çekin emre yazılı veya belirli bir kişi lehine düzenlenmesi halinde, ilk cironun lehtara ait olması gerekir. Lehtarın cirosundan sonra senedi devralan hamiller yetkili hamil olurlar.
+Kambiyo senetleri ile ilgili hak sahipliğini ispat külfeti hakkındaki TTK'nun 686 ve 790. maddelerinde; "senedi elinde bulunduranın kendi hakkı müteselsil ve birbirine bağlı cirolardan anlaşıldığı takdirde yetkili hamil sayılacağı" öngörülmüştür.
+Somut olayda; her ne kadar dayanak çekteki ilk cironun lehtara ait olmadığı açıklanarak takibin iptaline karar verilmişse de, çek aslının incelenmesinde ilk cironun lehtara ait olduğu görülmektedir.
+O halde mahkemece; borçlunun, alacaklının yetkili hamil olmadığına yönelik kambiyo hukukuna ilişkin şikayeti yerinde olmadığından, borçlunun sair itiraz nedenleri incelenerek oluşacak sonuca göre karar verilmesi gerekirken; çek aslı icra müdürlüğünden getirtilmeden çek fotokopisi üzerinde yapılan inceleme ile yetinilerek yazılı şekilde sonuca gidilmesi ve İİK’nun 170/a maddesi uyarınca takibin iptaline karar verilmesi isabetsizdir.
+SONUÇ : Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 12.03.2015 gününde oybirliğiyle karar verildi.
