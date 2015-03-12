@@ -1,0 +1,11 @@
+12. Hukuk Dairesi 2015/3482 E. , 2015/5683 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki borçlu tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Sair temyiz itirazları yerinde değil ise de;
+Alacaklı tarafından ipoteğin paraya çevrilmesi yoluyla başlatılan takipte, borçlunun, usulüne uygun yapılmadığını belirterek ihalenin feshi istemi ile icra mahkemesine başvurduğu, mahkemece şikayetin reddine ve para cezasına karar verildiği anlaşılmaktadır.
+İİK'nun 134/2. maddesinde, ihalenin feshi talebinin reddine karar verilmesi halinde, icra mahkemesinin, davacıyı, feshi istenilen ihale bedelinin %10'u oranında para cezasına mahkum edeceği düzenlenmiştir.
+Somut olayda, ihalenin feshi isteminin, işin esasına girilerek reddedilmesi nedeniyle para cezasına hükmedilmesinde yasaya uymayan bir yön yoktur. Ancak mahkemece, İİK'nun 134/2. maddesi gereğince ihale bedeli üzerinden para cezasına hükmolunması gerekir.
+Bu durumda mahkemece ihalenin feshi istemi reddedilen borçlu aleyhine ihale bedeli olan 52.000,00 TL yerine muhammen bedel olan 99.750,00 TL üzerinden para cezasına hükmedilmesi isabetsiz olduğundan, kararın bozulması gerekir ise de anılan yanlışlığın giderilmesi yeniden yargılama yapılmasını zorunlu kılmadığından, kararın düzeltilerek onanması yoluna gidilmiştir.
+SONUÇ : Borçlunun temyiz itirazının kısmen kabulü ile Bursa 5. İcra Hukuk Mahkemesi'nin 13/11/2014 tarih ve 2013/1039 E. 2014/644 K. sayılı kararının hüküm bölümünün para cezasına ilişkin (2) numaralı bendinin silinmesine, yerine "İİK'nun 134. Maddesi 2 fıkrası gereğince ihale bedeli olan 52.000,00 TL'nin %10'u olan olan 5.200,00 TL para cezasının davacıdan alınmasına,” cümlesinin yazılmasına, kararın düzeltilmiş bu şekliyle İİK'nun 366. ve HUMK’nun 438. maddeleri uyarınca (ONANMASINA), mahkeme kararı düzeltilerek onandığından harç alınmasına yer olmadığına, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 12/03/2015 gününde oybirliğiyle karar verildi.
