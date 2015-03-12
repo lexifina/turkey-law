@@ -1,0 +1,9 @@
+13. Ceza Dairesi 2013/25668 E. , 2015/4487 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Karşılıksız yararlanma
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Sanık hakkında 02.03.2006 tarihli 318124 seri numaralı kaçak elektrik tespit tutanağı ile kaçak elektrik kullanması nedeniyle açılan kamu davasında bilirkişinin dosyaya sunduğu rapora göre 2.419 TL kaçak elektrik tüketimi yapıldığını tespit etmesi ve kurumun yazısı ile sanığın 11.563 TL ödeme yaptığının bildirilmesi karşısında; 02.07.2012 tarihinde kabul edilerek, 28344 sayılı Resmi Gazetede yayımlanan ve 05.07.2012 tarihinde yürürlüğe giren 6352 sayılı Yargı Hizmetlerinin Etkinleştirilmesi Amacıyla Bazı Kanunlarda Değişiklik Yapılması Ve Basın Yoluyla İşlenen Suçlara İlişkin Dava Ve Cezaların Ertelenmesi Hakkında Kanunun Geçici 2. maddesinin l. fıkrası uyarınca aynı maddenin 2. fıkrası gereğince, şikayetçi kurumun zararını tazmin etmesi halinde sanık hakkında ceza verilmesine yer olmadığına karar verilmesi gerektiği gözetilerek, sanığın yaptığı ödemenin suç tutanağı ile ilgili olup olmadığının ilgili kurumdan tereddüte mahal vermeyecek şekilde sorulması, suç tutanağı ile ilgili ise yapılan ödemenin bilirkişinin tespit ettiği zarar miktarını karşılaması halinde sanık hakkında ceza verilmesine yer olmadığına karar verilmesi, kurum zararının ödenmediğinin tespiti durumunda bilirkişinin raporunda belirttiği zarar miktarı olan 2.419 TL'yi ödemesi halinde hakkında ceza verilmesine yer olmadığına karar verileceğinin ihtarı ile sonucuna göre karar verilmesi yerine yazılı şekilde hüküm kurulması ,
+Bozmayı gerektirmiş, sanık ...'ın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı tebliğnameye uygun olarak BOZULMASINA, 12.03.2015 gününde oy birliğiyle karar verildi
