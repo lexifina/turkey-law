@@ -1,0 +1,10 @@
+16. Hukuk Dairesi 2014/2262 E. , 2015/2010 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+1- Davacıların murisi .........'un tüm mirasçılarını gösterecek şekilde aile nüfus kayıt tablosunun,
+2- Dava konusu taşınmazlara uygulanan tapu kayıtlarının tesisinden itibaren tüm tedavüllerinin,
+3- Dava konusu 1991 parsel sayılı taşınmaza komşu parsellere uygulanan, 18.1.1971 tarih ve 307 sıra, 13.10.1952 tarih ve 47 sıra, 7.4.1969 tarih ve 136 ve 137 sıra numaralı tapu kayıtları ile dava konusu 3410 ve 3411 parsel sayılı taşınmazlara komşu parsellere uygulanan 22.2.1982 tarih 31 sıra, 25.8.1978 tarih 177 sıra, 23.8.1978 tarih ve 167 sıra, 25.10.1971 tarih ve 71 sıra, 10.3.1971 tarih ve 27 sıra, 17.1.1972 tarih ve 67 sıra numaralı tapu kayıtlarının oluşum nedenlerini de gösterecek şekilde tesislerinden itibaren (bilgisayar yada daktilo kullanmak suretiyle çıkartılacak) tüm tedavüllerinin,
+4- Dava konusu 3410 ve 3411 parsel sayılı taşınmazlara komşu 4072 ve 4073 parsel sayılı taşınmazların kadastro tutanaklarının tasdikli suretleri ile dayanağını oluşturan kayıt ve belgelerin tesisinden itibaren tüm tedavüllerinin, kadastro tespitleri kesinleşmiş ise kadastro sonucu oluşan tapu kayıtlarının, davalı iseler bu hususta düzenlenecek dosya inceleme tutanağının, hükmen kesinleşenlere ait mahkeme kararları ve krokileri ile Yargıtay ilamlarının onaylı örneklerinin,
+5- Dava konusu 1991, 3410 ve 3411 parsel sayılı taşınmazlara komşu tüm parsellerin kadastro tespitleri kesinleşmiş ise kadastro sonucu oluşan tapu kayıtlarının, davalı iseler bu hususta düzenlenecek dosya inceleme tutanağının, hükmen kesinleşenlere ait mahkeme kararları ve krokileri ile Yargıtay ilamlarının onaylı örneklerinin getirtilerek dosyaya konulması, bu işlemler tamamlandıktan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 12.03.2015 gününde oybirliğiyle karar verildi.
