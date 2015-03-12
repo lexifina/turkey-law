@@ -1,0 +1,9 @@
+13. Hukuk Dairesi 2014/47264 E. , 2015/8094 K.
+
+"İçtihat Metni"... vekili avukat ... ile ... aralarındaki dava hakkında İstanbul 4. Tüketici Mahkemesinden verilen 25.9.2014 gün ve 1032-69 sayılı hükmün davacı avukatı tarafından temyiz edilmesi üzerine dosya incelendi gereği konuşuldu.
+KARAR
+Davacı, 2.647, 91 TL nin davalı tüketiciye iadesine ilişkin Mardin Valiliği İl Tüketici Hakem Heyetinin 25.08.2014 tarih ve 2014/1166 sayılı kararının iptalini istemiştir.
+Dava dilekçesi davalıya tebliğ edilmemiştir.
+Mahkemece, yetkisizlik nedeniyle davanın usulden reddine karar verilmiş, hüküm davacı tarafından temyiz edilmiştir.
+Dava, 6502 Sayılı Tüketicinin Korunması Hakkındaki Kanun’un 70. maddesi gereğince Tüketici Hakem Heyeti tarafından verilen kararın iptali isteğine ilişkindir. Anılan Yasa’nın 68/1.maddesi uyarınca “Değeri iki bin Türk Lirasının altında bulunan uyuşmazlıklarda ilçe tüketici hakem heyetlerine, üç bin Türk lirasının altında bulunan uyuşmazlıklarda il tüketici hakem heyetlerine, büyükşehir statüsünde bulunan illerde ise ikibin TL ile üçbin TL arasındaki uyuşmazlıklarda il tüketici hakem heyetlerine başvuru zorunludur.” Bu değerlerin üzerindeki uyuşmazlıklar için tüketici hakem heyetlerine başvuru yapılamaz. Aynı Yasa’nın 70/5. maddesinde “tüketici hakem heyeti kararlarına karşı yapılan itiraz üzerine tüketici mahkemesinin vereceği kararın kesin olduğu” belirtilmiştir. Mahkemece yukarıda belirtilen parasal değerlerin altındaki uyuşmazlıkla ilgili, Yasanın 70/4. maddesi gereğince yapılan inceleme sonucu verilen karar kesin olup bu karara karşı tarafların temyiz hakkı bulunmamaktadır. Bu nedenle temyiz dilekçesinin reddine karar verilmesi gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle davacının temyiz dilekçesinin REDDİNE, peşin alınan 25,20 TL harcın istek halinde iadesine, HUMK’nun 440/III-2 maddesi uyarınca karar düzeltme yolu kapalı olmak üzere, 12.3.2015 gününde oybirliğiyle karar verildi.
