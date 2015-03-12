@@ -1,0 +1,8 @@
+12. Hukuk Dairesi 2015/2824 E. , 2015/5676 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının temyizine ilişkin dilekçenin reddini mutazammın 16/10/2014 tarih, 2014/27084-24049 sayılı daire ilamının müddeti içinde tashihen tetkiki taraflarca istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi .... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+Borçlu tarafından ihalenin feshi istemi ile yapılan başvurunun, icra mahkemesince, reddine karar verilmesinden sonra, aynı zamanda ihale alıcısı olan alacaklı banka tarafından 25.07.2014 havale tarihli dilekçe ile davanın kabul edildiğinin bildirildiği ve kabul dilekçesine ekli 11.07.2014 tarihli vekaletnameden alacaklı vekilinin kabul yetkisinin bulunduğu görülmüştür.
+İhalenini feshi davasında kabul mümkün olup, HMK.nun 311.maddesi uyarınca kabul beyanı yapıldığı anda kesin hükmün sonuçlarını doğurur. Bu durumda kabul beyanının yapıldığı tarihte geçerli bir temyiz olması nedeniyle mahkeme kararının öncelikle kabul beyanı hakkında karar verilmesi için bozulması gerekirken bu hususun Dairemizce gözardı edilmesi doğru olmadığından tarafların karar düzeltme istemlerinin kabulüne karar vermek gerekmiştir.
+SONUÇ : Tarafların karar düzeltme itirazlarının kabulü ile Dairemizin 16.10.2014 tarih ve 2014/27084-24049 Karar sayılı ret ilamının kaldırılmasına, mahkeme kararının yukarıda yazılı nedenlerle İİK.'nun 366. ve HUMK.'nun 428. maddeleri uyarınca (BOZULMASINA), 12.03.2015 gününde oybirliğiyle karar verildi.
