@@ -1,0 +1,11 @@
+20. Hukuk Dairesi 2014/8757 E. , 2015/1503 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki davanın yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davalılardan ... vekili tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+Davacı ... Yönetimi, 12.11.2010 tarihli dava dilekçesi ile; .... İlçesi, ..... Köyü 849 parsel sayılı 55.566 m² yüzölçümlü taşınmazın, 1978 yılında yapılan arazi kadastrosu sırasında mera olarak sınırlandırılak özel siciline yazıldığını, taşınmazın tamamının kesinleşen orman tahdidi içinde kaldığını iddia ederek, özel sicilindeki kaydının iptaliyle, orman niteliği ile ... adına tescili istemiyle dava açmıştır.
+Mahkemece davanın kabulüne; çekişmeli .... nolu taşınmazın tapu kaydının iptali ile orman niteliğiyle ... adına tapuya kayıt ve tesciline karar verilmiş, hüküm davalılardan ... vekili tarafından temyiz edilmiştir.
+Dava, tapu iptali ve tescil istemine ilişkindir.
+Çekişmeli taşınmazın bulunduğu yerde dava tarihinden önce 28.07.2006 - 28.01.2007 tarihleri arasında ilân edilerek kesinleşen orman kadastrosu ve 2/B madde uygulaması bulunmaktadır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye, uzman orman bilirkişi tarafından kesinleşmiş orman tahdit haritasına dayalı olarak, yöntemine uygun biçimde yapılan uygulama ve araştırmada; çekişmeli parselin tamamının orman tahdit hattı içinde, orman sayılan yerlerden olduğu belirlenerek, yazılı biçimde hüküm kurulmasında bir isabetsizlik bulunmamaktadır. Ancak; davalı taşınmaz, mera yaylak ve kışlak özel sicilinde kayıtlı olduğu halde hüküm yerinde tapu kaydının iptaline karar verilmesi doğru değil ise de, bu husus hükmün bozulmasını ve yeniden yargılama yapılmasını gerektirmediğinden, hükmün düzeltilerek onanması uygun görülmüştür. Bu sebeple, hükmün 2. paragrafında yer alan "...tapu kaydının iptali ile" ibaresi kaldırılarak, bunun yerine "...özel sicilindeki kaydının iptali ile" ibaresinin yazılması suretiyle düzeltilmesine ve hükmün 6100 sayılı Kanunun geçici 3. maddesi atfıyla HUMK'nın 438/7. maddesine göre düzeltilmiş bu şekliyle ONANMASINA 12/03/2015 günü oy birliğiyle karar verildi.
