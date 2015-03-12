@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2014/11855 E. , 2015/4718 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç :Taksirle Yaralama
+Hüküm :TCK'nın 89/4, 62, 50, 52/4, 53/6. maddeleri gereğince ayrı ayrı mahkumiyet.
+
+Taksirle yaralama suçundan sanıkların mahkumiyetlerine ilişkin hükümler, sanıklar müdafileri tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık ... müdafinin bir nedene dayanmayan, sanık ... müdafinin sanığın kusursuz olduğuna, eylem ile sonuç arasında illiyet bağının bulunmadığına, sanık hakkında hükmün açıklanmasının geri bırakılması gerektiğine ilişkin temyiz itirazlarının reddine, ancak;
+Sanıklar hakkında hükmedilen hapis cezalarının adli para cezasına çevrilmesi ve bir gün karşılığının belirlenmesi sırasında yasal dayanağının ve adli para cezasının belirlenmesine esas tam gün sayısının belirtilmemesi suretiyle 5271 sayılı CMK'nın 232/6. maddesi ile TCK'nın 52/3. maddelerine aykırı davranılması,
+Kanuna aykırı olup, hükümlerin bu nedenlerle 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılamayı gerektirmeyen bu konularda, aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, maddenin verdiği yetkiye istinaden hükmün sanık ... hakkındaki 1/4 nolu bendi hükümden çıkarılıp, yerine "Sanığa verilen hapis cezasının sanığın sosyal ve ekonomik durumu, suçun işlenmesi göz önüne alınarak TCK 52/3 maddesi gereğince tam gün sayısının 300 gün olarak belirlenmesine, TCK 50/1-a ve 52/2 maddesi gereğince bir günlüğü taktiren 20,00 TL'den hesaplanarak 6000,00 TL ADLİ PARA CEZASINA ÇEVRİLMESİNE," sanık ... hakkındaki 2/4 nolu bendi hükümden çıkarılıp, yerine "Sanığa verilen hapis cezasının sanığın sosyal ve ekonomik durumu, suçun işlenmesi göz önüne alınarak TCK 52/3 maddesi gereğince tam gün sayısının 150 gün olarak belirlenmesine,
+TCK'nın 50/1-a ve 52/2. maddeleri gereğince bir günlüğü taktiren 20,00 TL'den hesaplanarak 3000,00 TL ADLİ PARA CEZASINA ÇEVRİLMESİNE," bentlerinin eklenmesi suretiyle sair yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 12/03/2015 tarihinde oybirliğiyle karar verildi.
