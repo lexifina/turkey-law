@@ -1,0 +1,6 @@
+17. Hukuk Dairesi 2014/21891 E. , 2015/4144 K.
+
+"İçtihat Metni"Davacı .... ile davalılar ..., ..., ..., ..., ..., ... ve ... arasındaki dava hakkında .... Asliye Ticaret Mahkemesinden verilen 31.10.2012 gün ve 2011/12 - 2012/493 sayılı hüküm dairemizin 21.05.2014 gün ve 2013/2214 – 2014/7980 sayılı kararı ile onamasına karar verilmiş olup, süresi içinde davalı ... vekili ve katılma yolu ile de davacı vekili tarafından kararın düzeltilmesi istenilmiş olmakla dosya incelendi, gereği düşünüldü:
+-K A R A R –
+
+Dosya içeriğine, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre 6100 sayılı HMK.nun geçici 3. maddesinin 2. fıkrası delaletiyle 1086 sayılı HUMK.nun 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteğinin REDDİNE, aynı Yasanın 442. maddesi uyarınca 251,00 TL para cezasının davalı ...'dan ve 251,00 TL para cezasının davacıdan alınarak Hazineye gelir kaydettirilmesine ve aşağıda dökümü yazılı 5,20 TL kalan red harcının karar düzeltme isteyen davalı ...'dan alınmasına, 19.12.2005 gün ve 5411 Sayılı Bankacılık Kanunu'nun 140. maddesi gereğince davacıdan harç alınmamasına, 12/03/2015 tarihinde oybirliğiyle karar verildi.
