@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2014/11262 E. , 2015/4733 K.
+
+"İçtihat Metni"Mahkemesi :Sulh Ceza Mahkemesi
+Suç : Taksirle yaralama
+Hüküm : Beraat
+
+Taksirle yaralama suçundan sanığın beraatine ilişkin hüküm, katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Yapılan yargılama sonunda, yüklenen suç açısından sanığın taksirinin bulunmadığı,gerekçeleri gösterilerek mahkemece kabul ve takdir kılınmış olduğundan, katılan vekilinin kusura, bilirkişi raporlarına ve sair temyiz itirazlarının reddine, ancak;
+1-Hüküm gerekçesinde kusursuz olduğu kanaatine varılarak beraatine hükmedildiği belirtilen sanık hakkında "suçun unsurlarının bulunmadığı" gerekçesi ile hüküm kurulması,
+2-Hükmün esasını teşkil eden kısa kararda ve gerekçeli kararın hüküm kısmında, sanık hakkında beraat hükmü kurulurken, uygulanan kanun maddesinin gösterilmemesi suretiyle CMK'nın 232/6. maddesine aykırı hareket edilmesi,
+Kanuna aykırı olup, hükmün bu nedenle 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK’un 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılamayı gerektirmeyen bu konuda, aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, maddenin verdiği yetkiye istinaden hüküm fıkrasının 1. bendindeki "suçun unsurlarının bulunmadığı" ibaresinin hükümden çıkarılıp yerine “ üzerine atılı suç açısından kusurunun bulunmaması nedeniyle CMK'nın 223/2-c maddesi uyarınca” ibaresi yazılması ve hükümdeki diğer hususların aynen bırakılması suretiyle, sair yönleri usul ve kanuna uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 12/03/2015 tarihinde oybirliğiyle karar verildi.
