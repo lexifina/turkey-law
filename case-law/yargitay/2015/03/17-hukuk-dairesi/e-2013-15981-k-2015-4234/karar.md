@@ -1,0 +1,5 @@
+17. Hukuk Dairesi 2013/15981 E. , 2015/4234 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davalı ...'a gerekçeli karar vekili olduğu belirtilen Avukat ...'ya tebliğ edilmiştir. Yine Avukat ... tarafından vekil sıfatıyla davalı ... adına temyiz yoluna başvurulmuştur. Davalı vekili tarafından sunulan 22.11.2012 havale tarihli dilekçe ekinde ibraz edilen vekaletnamede "Kendisine asaleten ...'ni temsilen ..." adına vekalet verilmiş olup, dosya arasında ... adına vekaletnameye rastlanılmamıştır. Gerekçeli kararın tebliği tarihinde Avukat ...'nın davalı ...'un vekili olduğuna dair vekaletnamesi mevcut ise vekaletnamenin temin edilmesi, mevcut değil ise adı geçen davalı ...'un güncel adresine Tebligat Kanunu'nda yapılan değişiklikler dikkate alınmak suretiyle usulüne uygun şekilde gerekçeli kararın tebliği ile temyiz süresinin beklenilmesi, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 12.03.2015 tarihinde oybirliğiyle karar verildi.
