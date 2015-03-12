@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2015/3898 E. , 2015/8226 K.
+
+"İçtihat Metni"Tebliğname No : 5 - 2014/373327
+
+Dolandırıcılık suçundan sanık Y.. K..'nın yapılan yargılanması sırasında; Adana 5. Ağır Ceza Mahkemesiyle Adana 13. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Adana 13. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Adana 5. Ağır Ceza Mahkemesinin 15/09/2014 gün ve 2014/327 E. 2014/363 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 12/03/2015 tarihinde oybirliğiyle karar verildi.
