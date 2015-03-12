@@ -1,0 +1,10 @@
+16. Hukuk Dairesi 2014/2122 E. , 2015/2008 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+1- Davalılar ... ve ... ile davacılar ..., ... ve ...........’ın veraset ilamlarının,
+2- Malatya ....... Mahkemesinin 2012/20 Esas sayılı dava dosyasının,
+3- ........... Asliye Hukuk Mahkemesinin 1959/169 Esas, 1964/60 Esas sayılı dava dosyaları ile ........... Sulh Hukuk Mahkemesinin 1985/91 Esas sayılı dava dosyalarına ilişkin mahkeme ilamlarının, kesinleşmişse kesinleşme şerhlerinin, keşif tutanağı ve bilirkişi raporu ile, düzenlenecek dosya incelenme tutanaklarının,
+4- Dava konusu 201, 202, 203, 204, 205, 206, 207, 208, 209, 210, 211, 212, 213, 214, 215, 216, 217, 218, 219, 220, 221, 223, 225, 226, 227, 228, 229, 234 ve 245 parsel sayılı taşınmazların tapu kaydının oluşup oluşmadığı hususunun Kadastro Müdürlüğü ve Tapu Müdürlüğünden sorularak, oluşmuş ise tapu kayıtlarının getirtilerek dosyasına konulması,
+5- Dosyada kararın, gerekçeli karar başlığında davalı olarak gözüken ..., ..., .., ..., ..., .............., ..., .............., ..., ..., ..., ..., ..., ......., .........., ..., ..., ..., ...'ye tebliğine ilişkin bir belge veya bilgi bulunmamaktadır. Adı geçenlerin aile nüfus kayıt tablolarının Nüfus Müdürlüğünden getirtilerek dosya içine konulması, ölmüş olanlar varsa, gerekçeli kararın belirlenecek tüm mirasçılarına tebliği; adı geçenler hayatta ise ve karar kendilerine tebliğ edilmişse buna ilişkin tebliğ belgelerinin dosyaya eklenmesi veya kayıtlara dayanılarak tebliğ gününün açıklanması; tebliğ edilmemişse kararın, adı geçen davalılara 7201 sayılı Tebligat Kanunu ile Tebligat Kanununun Uygulanmasına Dair Yönetmelik hükümlerine uygun şekilde tebliğ edilerek temyiz süresinin beklenmesi ve temyiz süresi geçtikten sonra inceleme yapılmak üzere gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 12.03.2015 gününde oybirliğiyle karar verildi.
