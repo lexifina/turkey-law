@@ -1,0 +1,10 @@
+12. Hukuk Dairesi 2014/31141 E. , 2015/5703 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki alacaklı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi .... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+Sair temyiz itirazları yerinde değil ise de;
+Alacaklı tarafından 3 adet bonoya dayalı başlatılan kambiyo senetlerine mahsus haciz yolu ile takipte, borçlunun usulsüz tebligat şikayetinde bulunarak, takibi öğrendiğini bildirdiği tarihe göre süresinde imzaya itiraz ettiği, mahkemece şikayetin kabulü üzerine bilirkişi incelemesi yaptırılarak imzaya itirazın kabulü ile takibin borçlu yönünden durdurulmasına karar verildiği görülmektedir.
+Borçlu vekilinin, 25.09.2013 tarihinde kaydı yapılan itiraz dilekçesinde, takibe konu 2 adet 10.000 TL bedelli ve 1 adet 13.000 TL bedelli her üç senede de itiraz ettiği, alacaklı tarafından itirazın reddinin talep edildiği, buna rağmen takibe konu senetlerden sadece 28.07.2013 vadeli, 13.000 TL bedelli senedin bilirkişi incelemesine gönderildiği ve bilirkişilerce düzenlenen 19.02.2014 tarihli raporda 13.000 TL bedelli bir adet senet üzerinden inceleme yapıldığı, takip konusu diğer senetlerin incelenmediği anlaşılmaktadır.
+O halde mahkemece, takibe ve borçlunun itirazına konu olduğu halde incelemeye gönderilmeyen, 10.000 TL bedelli 10.07.2013 ve 25.05.2013 vade tarihli senetler üzerinde de bilirkişi incelemesi yaptırılmak suretiyle oluşacak sonuca göre karar verilmesi gerekirken eksik inceleme ile yazılı şekilde hüküm tesisi isabetsizdir.
+SONUÇ : Alacaklının temyiz itirazlarının kısmen kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 12.03.2015 gününde oybirliğiyle karar verildi.
