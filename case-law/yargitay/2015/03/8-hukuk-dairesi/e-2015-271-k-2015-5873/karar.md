@@ -1,0 +1,15 @@
+8. Hukuk Dairesi 2015/271 E. , 2015/5873 K.
+
+"İçtihat Metni"İcra Hukuk Mahkemesi
+DAVA TÜRÜ : Şikayet
+
+Yukarıda tarih ve numarası yazılı Mahkeme kararının müddeti içinde temyizen tetkiki davalı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden Daire'ye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+
+K A R A R
+
+Borçlu vekili, vekil edeni Belediye'ye İller Bankası'ndan gönderilen paranın, 5393 sayılı Belediye Yasası'nın 15/son maddesi ve 5779 sayılı İl Özel İdarelerine ve Belediyelere Genel Bütçe Vergi Gelirlerinden Pay Verilmesi Hakkında Kanun'un 7. maddesine göre, haczinin mümkün olmadığını, uygulanan hacizlerin kaldırılmasını talep etmiştir.
+Mahkemece, İller Bankası'ndan gönderilen paranın niteliği gereği kendiliğinden kamuya tahsisli olup haczedilemeyeceğinden şikayetin kabulüne karar verilmiştir.
+5393 sayılı Belediye Yasası'nın 15/son maddesine göre, Belediye'nin proje karşılığı borçlanma yoluyla elde ettiği gelirler, şartlı bağışlar, kamu hizmetlerinde fiilen kullanılan malları ile belediye tarafından tahsil edilen vergi, resim ve harç gelirleri haczolunamaz. Ayrıca 5779 sayılı İl Özel İdarelerine ve Belediyelere Genel Bütçe Vergi Gelirlerinden Pay Verilmesi Hakkında Kanun'un 7. maddesine göre, bu Kanun'da il özel idareleri ve belediyelere, genel bütçe vergi gelirleri tahsilatından ayrılacak paylar ile diğer kanunlarda bu idarelere verilmesi öngörülen paylar vergi hükmünde olup, bu paraların da haczi caiz değildir. Bu maddeye göre haczedilmezlik şikayetinin kabul edilmesi için, mahcuzların kamu hizmetinde fiilen kullanılması gerekli olup, kamuya tahsis kararı alınmasının sonuca etkisi bulunmamaktadır. Öte yandan borçlu Belediye'ce haczi kabil olmayan paralar ile haczi mümkün olan paraların aynı hesapta toplanması ve birbirine karıştırılmasının tespiti halinde bu durum haczedilmezlik hakkından feragat olarak kabul edilmelidir.
+O halde Mahkemece hesap ekstreleri getirtilerek şikayete konu hesapta İller Bankası payı dışında, hesaba yatan paraların nitelikleri, mahiyeti ve kaynağı araştırılarak yukarıda açıklanan Yasa maddeleri kapsamında kalıp kalmadığı belirlenmeli,
+gerektiğinde bilirkişiden rapor alınarak yatan paraların mahiyetleri itibariyle havuz hesabı teşkil edip etmediği veya kamu hizmetinde fiilen kullanılıyor olmaları halinde (bu olgu belirlendiği taktirde) haczedilemeyeceği değerlendirilmelidir. Bu yönde yapılacak inceleme ile sonuca gidilmesi gerekirken eksik inceleme ile yazılı şekilde karar verilmesi doğru değildir.
+SONUÇ: Alacaklı vekilinin temyiz itirazlarının kabulü ile Mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366. ve 6100 sayılı HMK'nun Geçici 3. maddesi yollamasıyla 1086 sayılı HUMK'nun 428. maddesi uyarınca BOZULMASINA, taraflarca HUMK'nun 388/4. (HMK m.297/ç) ve İİK'nun 366/3. maddeleri gereğince Yargıtay Daire ilamının tebliğinden itibaren ilama karşı 10 gün içinde karar düzeltme isteğinde bulunulabileceğine, 12.03.2015 tarihinde oybirliğiyle karar verildi.
