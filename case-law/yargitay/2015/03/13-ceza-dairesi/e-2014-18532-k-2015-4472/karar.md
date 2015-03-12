@@ -1,0 +1,11 @@
+13. Ceza Dairesi 2014/18532 E. , 2015/4472 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre; suçun sanık tarafından işlendiğini kabulde usul ve yasaya aykırılık bulunmadığı anlaşılmış, diğer temyiz itirazları da yerinde görülmemiştir.
+Ancak;
+İşlediği ikinci suç nedeniyle sanık hakkında 5271 sayılı CMK'nın 231/11. maddesi gereğince; geri bırakılan hükmün açıklanması, durumunun yeniden değerlendirilmesi, cezanın yarısına kadar belirlenecek bir kısmının infaz edilmemesine ya da koşullarının varlığı halinde hükümdeki hapis cezasının ertelenmesine veya seçenek yaptırımlara çevrilmesine karar verilerek yeni bir mahkûmiyet hükmü kurulması olanaklı olduğundan, 5271 sayılı CMK'nın 223/1. maddesindeki ‘Duruşmanın sona erdiği açıklandıktan sonra hüküm verilir. Beraat, ceza verilmesine yer olmadığı, mahkûmiyet, güvenlik tedbirine hükmedilmesi, davanın reddi ve düşmesi kararı, hükümdür.’ ve 231/1. maddesindeki ‘Duruşma sonunda, 232 nci maddede belirtilen esaslara göre duruşma tutanağına geçirilen hüküm fıkrası okunarak gerekçesi ana çizgileriyle anlatılır.’ şeklindeki düzenlemeler, Anayasanın ‘hak arama hürriyeti’ başlığı ile düzenlenen 36. maddesindeki ‘herkes, meşru vasıta ve yollardan faydalanmak suretiyle yargı mercileri önünde davacı veya davalı olarak iddia ve savunma ile adil yargılanma hakkına sahiptir.’ hükmü ve taraf olduğumuz Avrupa İnsan Hakları Sözleşmesi’nin 6. maddesindeki ‘adil yargılama’ ilkesi karşısında; hükmün açıklanmasına karar verilebilmesi için öncelikle ceza yargılamasının ‘vasıtasızlık’, ‘aleniyetlik’ ve ‘sözlülük’ ilkeleri gereği duruşma açılarak, sanığın, hakkında yapılan yargılamadan haberdar edilmesi gerektiği gözetilmeden Anayasanın 141 ve 5271 sayılı CMK'nın 34. ile 230. maddelerine aykırı davranılmak suretiyle yazılı şekilde dosya üzerinden hüküm kurulması,
+Bozmayı gerektirmiş, sanık ... müdafiinin temyiz itirazları bu bakımdan yerinde görülmüş olduğundan, hükmün açıklanan nedenlerle istem gibi BOZULMASINA, 12/03/2015 tarihinde oybirliği ile karar verildi.
