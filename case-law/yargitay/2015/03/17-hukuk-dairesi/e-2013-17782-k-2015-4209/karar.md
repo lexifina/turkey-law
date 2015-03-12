@@ -1,0 +1,10 @@
+17. Hukuk Dairesi 2013/17782 E. , 2015/4209 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın kısmen kabulüne dair verilen hükmün süresi içinde davalılar vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+-K A R A R-
+Davacı vekili; davalı tarafa ait araç sürücüsünün kusurlu hareketi ile meydana gelen kazada desteklerinin öldüğünü açıklayıp fazlaya ilişkin haklarının saklı kalmak kaydı ile davacılardan ...'e 500,00 TL, ...'e 500,00 TL ve ...'ya 500,00 TL maddi tazminat ile davacılardan ...'e 20.000,00 TL, ...'a 15.000,00 TL, ...'e 15.000,00 TL ve ...'ye 15.000,00 TL manevi tazminatın olay günü olan 07.07.2007 tarihinden itibaren yasal faizi ile birlikte davalılardan müştereken ve müteselsilen tahsilini talep etmiştir.
+Davalılar vekili; davanın reddini savunmuştur.
+Mahkemece, iddia, savunma, toplanan delillere ve benimsenen bilirkişi raporuna göre; davanın kısmen kabulü ile .... için için 32.271,07 TL, ... için 3.454,19 TL, ... için 3.344,39TL maddi tazminatın, ... için 10.000TL, diğer davacılar için 7.500TL manevi tazminatın 07.07.2007 tarihinden itibaren işleyecek yasal faizi ile birlikte davalılardan müteselsilen ve müştereken tahsiline karar verilmiş; hüküm, davalılar vekili tarafından temyiz edilmiştir.
+Dosya içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp, değerlendirilmesinde ve özellikle, oluşa uygun olarak düzenlenen uzman bilirkişi raporunda belirtilen kusur oranını ve maddi tazminata ilişkin hesaplamanın hükme esas alınmasında bir usulsüzlük bulunmamasına ve manevi tazminatın takdirinde 818 sayılı Borçlar Kanunu'nun 47.maddesindeki özel haller dikkate alınarak hak ve nesafet kuralları çerçevesinde hüküm kurulmuş olmasına göre, davalılar vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddiyle usul ve yasaya uygun bulunan hükmün ONANMASINA ve aşağıda dökümü yazılı 4.220,92 TL kalan onama harcının temyiz eden davalılardan alınmasına 12.3.2015 gününde oybirliğiyle karar verildi.
