@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2014/13625 E. , 2015/23362 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : Mahkumiyet
+
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma sonuçlarına uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre sanık müdafiinin yerinde görülmeyen sair temyiz itirazlarının reddine; ancak:
+Sanığın adli sicil kaydında bulunan, 3167 sayılı Kanun uyarınca verilen mahkumiyetlerine ilişkin eylemlerinin 31.01.2012 tarih ve 28193 sayılı Resmi Gazete'de yayımlanarak 03.02.2012 tarihinde yürürlüğe giren 6273 sayılı Çek Kanununda Değişiklik Yapılmasına Dair Kanun gereğince idari yaptırıma dönüştüğünden 5271 sayılı CMK’nun 231. maddesinin uygulanmasına engel oluşturmadığı, yargılama sürecindeki davranışları ve bir daha suç işlemeyeceği kanaati ile sanık hakkında hükmolunan cezanın 5237 sayılı TCK'nun 62. maddesi uyarınca takdiri indirim uygulanarak, TCK'nun 51. maddesi uyarınca ertelenmesine karar verilmesine rağmen aynı kararda hüküm tarihinde yürürlükte bulunan ve 08.02.2008 günlü 26781 sayılı Resmi Gazete’de yayımlanarak aynı gün yürürlüğe giren ve sanığın lehine sonuç doğuran 5728 sayılı Yasanın 562. maddesiyle değişik 5271 sayılı CMK'nun 231. maddesi gereğince, sanık hakkında CMK.nun 231/5. maddesinde sayılan koşulların olayda gerçekleşip gerçekleşmediği karar yerinde değerlendirilip tartışılmadan, “..231/8 kapsamında olumlu kanıya varılmadığından.." denilmek suretiyle yetersiz ve çelişkili gerekçeyle CMK’nun 231. maddesinin uygulanmamasına karar verilmesi,
+Yasaya aykırı, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK. nun 321. maddesi uyarınca BOZULMASINA, 12.03.2015 gününde oybirliği ile karar verildi.
