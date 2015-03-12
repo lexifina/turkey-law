@@ -1,0 +1,8 @@
+16. Hukuk Dairesi 2014/13101 E. , 2015/2063 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ : KULLANIM KADASTROSU
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kullanım kadastrosu sırasında ........ Köyü çalışma alanında bulunan 160 ada 16 parsel sayılı 1.681,03 metrekare yüzölçümündeki taşınmaz, kadastro tutanağının beyanlar hanesine, 6831 sayılı Yasa'nın 2/B maddesi uyarınca orman sınırları dışına çıkarıldığı ve 20 yılı aşkın zamandır ...'ın fiili kullanımında bulunduğu şerhi yazılarak tarla vasfıyla Hazine adına tespit edilmiştir. Davacı ..., taşınmazın kendi fiili kullanımında olduğu iddiasına dayanarak dava açmıştır. Mahkemece yapılan yargılama sonunda davanın hak düşürücü süre nedeniyle reddine karar verilmiş; hüküm, davacı vekili ve Hazine vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillere, yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre davacılar vekilinin temyiz itirazları yerinde değildir. Ancak, davanın reddedilmesi nedeniyle davalı Hazine vekili yararına, karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesine göre maktu vekalet ücretinin tamamına hükmedilmesi gerekirken daha azına hükmedilmesi isabetsiz olup, temyiz itirazları açıklanan nedenle yerinde görüldüğünden kabulü ile hükmün BOZULMASINA, peşin yatırılan temyiz karar harcının talep halinde temyiz eden davacıya iadesine, 12.03.2015 gününde oybirliğiyle karar verildi.
