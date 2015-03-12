@@ -1,0 +1,12 @@
+11. Hukuk Dairesi 2014/17518 E. , 2015/3432 K.
+
+"İçtihat Metni"MAHKEMESİ :TİCARET MAHKEMESİ
+
+Taraflar arasında görülen davada İstanbul 14. Asliye Ticaret Mahkemesi’nce verilen 30/09/2014 tarih ve 2014/1166-2014/250 sayılı kararın Yargıtayca incelenmesi davacı vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, müvekkili nezdinde sigortalı emtianın İzmir'den Houston/ABD'ye taşınmasının davalı tarafından üstlenildiğini, emtianın konteynır içinde gemiye yüklendiğini, emtianın konteynırdan tahliyesi öncesi kısmen hasarlı olduğunun tespit edildiğini, müvekkilinin sigortalısının zararını karşıladığını, zarardan sorumlu olan davalının aleyhine başlatılan takibe haksız olarak itiraz ettiğini ileri sürerek, itirazın iptalini ve davalı aleyhine % 20'den az olmamak üzere icra inkar tazminatına hükmedilmesini talep ve dava etmiştir.
+Mahkemece, davada deniz taşıması sırasında oluşan zararın rücuen tazmininin talep edildiği, davanın 6102 sayılı TTK'nın 5. kitabında düzenlenen deniz taşımasından kaynaklandığı gerekçesiyle, dava dilekçesinin görev nedeniyle reddine, dosyanın karar kesinleştiğinde talep halinde görevli İstanbul 17. Asliye Ticaret Mahkemesi'ne gönderilmesine karar verilmiştir.
+Kararı, davacı vekili temyiz etmiştir.
+Davaya konu taşıma karma taşıma niteliğinde olup, yük Denizli-İzmir arasında karayolu, İzmir-Texas arasında denizyolu ve Texas-Houston arasında karayoluyla taşınarak alıcıya ulaşmıştır. Bu nedenle uyuşmazlığa CMR 2. maddesinin uygulanması söz konusu değildir. CMR'de hüküm olmayan hallerde TTK hükümleri uygulanacak olup olayda karma taşıma bulunduğu ve hasarın da taşımanın hangi aşamasında meydana geldiği anlaşılamadığından uyuşmazlıkta Asliye Ticaret Mahkemelerinin görevli olduğu gözden kaçırılarak yazılı gerekçe ile görevsizlik kararı verilmesi doğru olmamış, davacı vekilinin temyiz itirazlarının kabulü ile hükmün davacı yararına bozulmasına karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, davacı vekilinin temyiz itirazlarının kabulü ile kararın davacı yararına BOZULMASINA, ödediği temyiz peşin harcın isteği halinde temyiz edene iadesine, 12/03/2015 tarihinde oybirliğiyle karar verildi.
+
+.
