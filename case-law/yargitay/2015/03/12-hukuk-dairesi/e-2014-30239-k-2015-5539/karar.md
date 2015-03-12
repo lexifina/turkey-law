@@ -1,0 +1,9 @@
+12. Hukuk Dairesi 2014/30239 E. , 2015/5539 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki alacaklı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi .... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+Sair temyiz itirazları yerinde değilse de;
+İİK.nun 170/4 maddesine göre, imzaya itirazın kabulüne karar verilmesi halinde icra mahkemesi, senedi takibe koymada kötü niyeti veya ağır kusuru bulunduğu takdirde alacaklıyı senede dayanan takip konusu alacağın % 20’sinden aşağı olmamak üzere tazminata ve alacağın % 10’u oranında para cezasına mahkum eder.
+Somut olayda, senedi ciro yoluyla iktisap eden alacaklının, senetteki imzanın keşidecinin eli ürünü olup olmadığını bilebilecek konumda olmadığı ve borçlu tarafından, alacaklının senedi takibe koymada kötü niyeti veya ağır kusuru bulunduğu da kanıtlanamadığına göre, mahkemece, alacaklının tazminat ve para cezasından sorumlu tutulması isabetsiz olup kararın belirtilen nedenle bozulması gerekir ise de, anılan yanlışlığın giderilmesi yeniden yargılama yapılmasını zorunlu kılmadığından kararın düzeltilerek onanması gerekmiştir.
+SONUÇ: Alacaklının temyiz itirazlarının kısmen kabulü ile Denizli 1. İcra Mahkemesinin 19.06.2014 tarih ve 2013/726 E.-2014/356 K. sayılı kararının hüküm bölümünün 2. bendinde yazılı tazminat ve para cezasına ilişkin kısmın karar metninden tamamen çıkartılmasına, kararın düzeltilmiş bu şekliyle İİK'nun 366. ve HUMK’nun 438. maddeleri uyarınca (ONANMASINA), mahkeme kararı düzeltilerek onandığından harç alınmasına yer olmadığına, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 12.03.2015 gününde oybirliğiyle karar verildi.
