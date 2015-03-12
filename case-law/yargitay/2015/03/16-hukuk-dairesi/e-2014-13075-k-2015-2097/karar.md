@@ -1,0 +1,8 @@
+16. Hukuk Dairesi 2014/13075 E. , 2015/2097 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ : TAPU İPTALİ VE TESCİL
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Yargıtay bozma ilamında özetle; "kadim meralar üzerinde sürdürülen zilyetliğin süresi neye ulaşırsa ulaşsın taşınmaz edinilmesi bakımından zilyede herhangi bir hak bahşetmeyeceği ve hukuken geçerli bir sonuç doğurmayacağı, dört tarafı mera ile çevrili bir yerin kadim meradan açılmak suretiyle elde edildiğinin kabulü gerekeceği, öncesi kadim mera olan bir yerin belediye veya herhangi bir kuruluş ya da kişi tarafından yapılacak her türlü satışının hiçbir şekilde geçerli olmayacağı, bu tür satışlar bakımından kişinin iyi veya kötü niyetli bulunmasının sonuca etkili olmayacağı, tüm bu nedenlerle dört tarafı mera ile çevrili bulunan ve kadim meradan açılmak suretiyle elde edilen taşınmaz hakkında açılan davanın reddine karar verilmesi gerekirken, kabulüne karar verilmesinin usule ve kanuna aykırı olduğu" gereğine değinilmiştir. Mahkemece bozma ilamına uyularak yapılan yargılama sonunda davanın reddine karar verilmiş; hüküm, davacı vekili tarafından temyiz edilmiştir.
+Dosya içeriğine ve mahkemece uyulan bozma kararı gereğince hüküm verilmiş olmasına göre yerinde görülmeyen bütün temyiz itirazlarının reddi ile usul ve yasaya uygun bulunan hükmün ONANMASINA, aşağıda yazılı bakiye temyiz karar harcının temyiz edenden alınmasına, 12.03.2015 gününde oybirliği ile karar verildi.
