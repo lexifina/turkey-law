@@ -1,0 +1,10 @@
+11. Hukuk Dairesi 2014/18424 E. , 2015/3431 K.
+
+"İçtihat Metni"MAHKEMESİ :TİCARET MAHKEMESİ
+
+Hasımsız olarak görülen davada .... Asliye Ticaret Mahkemesi’nce verilen 14/11/2013 tarih ve 2012/254-2013/288 sayılı kararın Yargıtayca incelenmesi davacı vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, faaliyette bulunduğu adresi değiştiren müvekkilinin ticari defterlerini eski adresinde saklamaya devam ettiğini, 2011 yılında 207-2008-2009 yılına ait defterlerin vergi denetmenine ibraz edildiğini, 13.04.2012 tarihinde defterlerin saklandığı adreste büyük bir yangın meydana geldiğini, 2010 yılına ait defterlerin ibrazı için süre istenmesi üzerine, vergi dairesine ibraz edildiği düşünülen defterlerin yangında zayi olduğunun 01.09.2012 tarihinde farkedildiğini ileri sürerek, 2010 yılına ait tüm defter, fatura ve belgeler için zayi belgesi verilmesini talep ve dava etmiştir.
+Mahkemece, vergi denetimi için istendiğinde şirketin 2007-2008 ve 2009 yılına ait defter ve belgelerin ibraz edilmesine rağmen sadece 2010 yılına ait defter ve belgelerin yangın çıkan adreste muhafaza edilmesinin hayatın olağan akışına uygun görülmediği, ibrazı istenen defter ve belgelerin bu adreste tamamen yokolduğunun somut delillerle kanıtlanamadığı gerekçesiyle, davanın reddine karar verilmiştir.
+Kararı, davacı vekili temyiz etmiştir.
+Dava dosyası içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre, davacı vekilinin tüm temyiz itirazları yerinde değildir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacı vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı bakiye 2,50 TL temyiz ilam harcının temyiz edenden alınmasına, 12/03/2015 tarihinde oybirliğiyle karar verildi.
