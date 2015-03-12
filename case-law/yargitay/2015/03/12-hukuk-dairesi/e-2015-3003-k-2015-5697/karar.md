@@ -1,0 +1,10 @@
+12. Hukuk Dairesi 2015/3003 E. , 2015/5697 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki borçlu tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+İcra takip dosyasında alacaklı tarafından borçluya ikinci kez ödeme emri tebliğ edilmesine ilişkin bir talebe rastlanmaması nedeniyle sair temyiz itirazları yerinde değil ise de;
+Alacaklı tarafından bonoya dayalı olarak kambiyo senetlerine mahsus haciz yoluyla başlatılan takibe karşı, borçlu, borca itiraz ederek icra mahkemesine başvurmuş, mahkemece istemin süre aşımından reddi ile borçlu aleyhine tazminata hükmedildiği görülmüştür.
+Borçlunun başvurusu bu hali ile borca itiraz niteliğinde olup, borca itiraz hakkında uygulanması gereken İİK. nun 169/a-6. maddesi; borçlunun itirazının icra mahkemesince esasa ilişkin nedenlerle kabulü halinde, kötü niyeti veya ağır kusuru bulunan alacaklının, takip konusu alacağın %20’sinden aşağı olmamak üzere tazminata mahkum edileceği hükmünü içermektedir.
+Somut olayda, mahkemece istemin süre aşımından reddine karar verilmiş olup itirazın süre yönünden reddine karar verilmesi halinde işin esasına girilmediğinden borçlu aleyhine tazminata hükmedilmesi isabetsiz olup hükmün bu nedenlerle bozulması gerekir ise de anılan yanlışlığın giderilmesi yeniden yargılama yapılmasını zorunlu kılmadığından kararın düzeltilerek onanması yoluna gidilmiştir.
+SONUÇ :Borçlunun temyiz itirazlarının kısmen kabulü ile Aliağa İcra Hukuk Mahkemesi'nin 06.12.2013 tarih ve 2013/100 Esas - 2013/149 Karar sayılı ilamının hüküm bölümünün tazminata ilişkin 2 numaralı bendinin karar metninden çıkartılmasına, kararın düzeltilmiş bu şekliyle İİK 366. ve HUMK’nun 438. maddeleri uyarınca (ONANMASINA), mahkeme kararı düzeltilerek onandığından harç alınmasına yer olmadığına, 12.03.2015 gününde oybirliğiyle karar verildi.
