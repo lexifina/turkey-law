@@ -1,0 +1,14 @@
+8. Hukuk Dairesi 2014/468 E. , 2015/5976 K.
+
+"İçtihat Metni"İcra Hukuk Mahkemesi
+DAVA TÜRÜ : İstihkak
+
+Yukarıda tarih ve numarası yazılı Mahkeme kararının müddeti içinde temyizen tetkiki temyiz eden tarafından istenmesi üzerine bu işle ilgili dosya mahallinden Daire'ye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+
+K A R A R
+
+Davacı üçüncü kişi vekili, .......... İcra Müdürlüğü’nün 2011/3421 sayılı takip dosyasında yazılan talimat uyarınca, ........ İcra Müdürlüğü’nün 2012/70 sayılı talimat dosyasında yapılan 05.09.2012 günlü hacze konu iş makinesinin, davacı üçüncü kişiye ait olup faturalarının bulunduğunu belirterek istihkak iddiasının kabulü ile haczin kaldırılmasına karar verilmesini istemiştir.
+Mahkemece, dosya üzerinden yapılan inceleme sonucu: talimat icra dairesince haciz uygulandığı, bu durumda hacizle ilgili şikayetin talimat icra dairesi olan ....... İcra Müdürlüğü'nün bağlı bulunduğu Ankara İcra Mahkemesince inceleme konusu yapılması gerektiği re'sen gözetilerek yetkisizlik kararı verilmiş; hüküm, davalı alacaklı vekili tarafından temyiz edilmiştir.
+Dava, 6100 sayılı HMK yürürlüğe girdikten sonra açılmış olup bu Kanun’da 1086 sayılı HUMK’nun 512. maddesine paralel bir düzenleme getirilmemiştir. Bu durumda İİK’nun yetkiye ilişkin 4, 50. maddeleri ve 6100 sayılı HMK’nun 5, 6. maddeleri uyarınca genel yetki kuralının uygulanması gerekir. Buna göre istihkak davalarının asıl icra takibinin yapıldığı yer mahkemesi ile davalının yerleşim yeri mahkemesinde açılması mümkündür. HMK’nun 7/1. maddesi gereğince davalının birden fazla olması halinde davanın, bunlardan birinin yerleşim yeri mahkemesinde açılması mümkündür. Basit yargılama usulüne uygun yürütülen taşınır mala ilişkin istihkak davalarında yasaca kesin yetki kuralı öngörülmediğinden yetki itirazı ancak ilk itiraz olarak ileri sürülebilir. HMK'nun 19/4. madde hükmüne göre de yetkinin kesin olmadığı davalarda, davalı süresi içinde ve usulüne uygun olarak yetki itirazında bulunmazsa, davanın açıldığı mahkeme yetkili hale gelir. Hakim doğrudan (re'sen) yetkisizlik kararı veremez.
+Hal böyle olunca; Mahkemece, eldeki davada; duruşma açmaksızın dosya üzerinden yapılan inceleme ile uyuşmazlık bakımından öngörülen kesin yetki kuralı bulunmadığı halde, re'sen yetkisizlik kararı verilmek suretiyle sonuca gidilmesi doğru değildir.
+Yukarıda açıklanan nedenlerle davalı alacaklı vekilinin temyiz itirazlarının kabulüyle hükmün İİK'nun 366. ve HUMK'nun 428. maddesi gereğince BOZULMASINA, taraflarca HUMK'nun 388/4. (HMK m.297/ç) ve İİK'nun 366/3. maddeleri gereğince Yargıtay Daire ilamının tebliğinden itibaren ilama karşı 10 gün içinde karar düzeltme isteğinde bulunulabileceğine, 24,30 TL peşin harcın istek halinde temyiz edene iadesine, 13.03.2015 tarihinde oybirliğiyle karar verildi.
