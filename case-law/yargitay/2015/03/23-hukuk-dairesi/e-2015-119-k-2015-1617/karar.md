@@ -1,0 +1,13 @@
+23. Hukuk Dairesi 2015/119 E. , 2015/1617 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Taraflar arasındaki tespit davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı mahkemenin görevsizliğine yönelik olarak verilen hükmün süresi içinde davalı vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Davacı vekili, müvekkili ile davalı kooperatif yönetim kurulu arasında 14.02.1990 tarihinde bir taşeronluk sözleşmesi düzenlendiğini, müvekkilinin kooperatife üye olmadığı gibi hiç bir zaman kooperatif üyeliğini oluşturan bir belgeyi imzalamadığını ileri sürerek, müvekkilinin kooperatif üyesi olmadığının tespitini talep ve dava etmiştir.
+Davalı vekili, davanın reddini istemiştir.
+Mahkemece, iddia, savunma, deliller ve tüm dosya kapsamına göre; dava konusu uyuşmazlık hakkında görevli mahkemenin... Asliye Ticaret Mahkemesi olduğu gerekçesiyle, mahkemenin görevsizliğine karar verilmiştir.
+Kararı, davalı vekili temyiz etmiştir.
+1-Dosyadaki yazılara, kararın dayandığı delillerle gerektirici sebeplere göre, davalı vekilinin temyiz itirazları yerinde görülmemiştir.
+2-HMK'nın 115/2. maddesi uyarınca, mahkeme, dava şartı noksanlığını tespit ederse davanın usulden reddine karar verir. Bu durumda mahkemece, anılan yasal düzenleme gözönünde bulundurularak, göreve ilişkin dava şartı noksanlığı bulunduğu gerekçesiyle, davanın usulden reddine karar verilmesi gerekirken, yürürlükten kaldırılan 1086 sayılı ...dönemdeki uygulamaya uygun şekilde gerekçede "görevsizlik kararı", hüküm fıkrasında "mahkememizin görevsiz olduğu anlaşılmakla mahkememizin görevsizliğine" ibarelerine yer verilmesi doğru olmamış ise de sonucu itibariyle doğru olan kararın, ...'nın 438/son maddesi uyarınca değişik gerekçeyle ve hüküm fıkrasının 1. bendindeki yanlışlığın giderilmesi yeniden yargılama yapılmasını gerektirmediğinden, aşağıda yazılı olduğu şekilde ...'nın 438/7. maddesi uyarınca düzeltilmesi suretiyle hükmün onanması gerekmiştir.
+SONUÇ:Yukarıda (1) numaralı bentte açıklanan nedenlerle, davalı vekilinin tüm temyiz itirazlarının reddine, (2) numaralı bentte açıklanan nedenlerle, kararın, hüküm fıkrasının 1 numaralı bendindeki '' Mahkememizin görevsizliğine'' ibaresinin hüküm fıkrasından çıkarılarak, yerine "HMK'nın 114/c, 115/2. maddesi uyarınca dava şartı noksanlığı sebebiyle davanın usulden reddine" ibaresinin yazılmasına ve kararın bu şekilde düzeltilerek ve gerekçesi değiştirilerek ONANMASINA, aşağıda yazılı onama harcının temyiz edenden alınmasına, karar düzeltme yolu kapalı olmak üzere, 13.03.2015 tarihinde oybirliğiyle karar verildi.
