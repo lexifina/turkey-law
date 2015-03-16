@@ -1,0 +1,11 @@
+5. Hukuk Dairesi 2014/22016 E. , 2015/4880 K.
+
+"İçtihat Metni"MAHKEMESİ : Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki kamulaştırmasız el atılan taşınmaz bedelinin tahsili davası ile 2942 sayılı Kamulaştırma Kanununun 17. maddesi uyarınca taşınmazın tescili istemli birleştirilen davadan dolayı yapılan yargılama sonunda: asıl davanın kabulüne birleşen davanın reddine dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca incelenmesi, davalı- karşı davacı idare vekilince verilen dilekçe ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü: - K A R A R –
+1- Değerlendirme tarihi olan 2012 yılında, hükme esas alınan bilirkişi raporunda somut emsal kabul edilen taşınmazın Arsa Metrekare Rayiç Bedeli Takdir Komisyonu tarafından resen belirlenen emlak vergisine esas olan m2 değerlerinin, ilgili Belediye Başkanlığı Emlak Vergi Dairesinden istenildikten,
+2-Dava konusu taşınmazların değerlendirme tarihi, hükme esas alınan bilirkişi raporunda somut emsal kabul edilen taşınmazın bilirkişilerce değerlendirmeye esas alınan satış tarihi itibariyle fiili imar uygulaması sonucu oluşan imar parseli mi, yoksa imar planına dahil olmakla birlikte olduğu gibi bırakılan kadastro parseli mi olduklarının ilgili Belediye İmar Müdürlüğü ile Tapu Müdürlüğünden ayrı ayrı sorulduktan,
+3-Bilirkişi kurulunca somut emsal alınan taşınmaz imar parseli ise bulunduğu imar adasında ilgili Belediye Başkanlığı tarafından DOP kesintisi oranının sorulduktan,
+4- Dava konusu taşınmazlar ile somut emsallerin şehir hali hazır haritasında konumları, birbirlerine olan uzaklıkları ve Kaymakamlık, Belediye Binası, Adliye, ticari nitelikte olan yerlere olan mesafelerinin fen bilirkişisi tarafından işaretlettirildikten,
+5-Davalı (karşı davacı) idare tarafından, dava konusu taşınmazların kamulaştırıldığı iddia edilmiş olup, varsa ilgili noter tebligatlarının okunaklı ve onaylı örnekleri ile bankaya bloke edilen bedel var ise bu bedelin kamulaştırma tarihindeki tapu maliklerine ödenip ödenmediği davalı idare ile ilgili noterlik ve banka şubesinden sorulduktan,
+Sonra, alınacak cevaplarla birlikte gönderilmek üzere dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 16.03.2015 gününde oybirliğiyle karar verildi.
