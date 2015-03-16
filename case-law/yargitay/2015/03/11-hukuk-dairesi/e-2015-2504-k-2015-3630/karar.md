@@ -1,0 +1,10 @@
+11. Hukuk Dairesi 2015/2504 E. , 2015/3630 K.
+
+"İçtihat Metni"MAHKEMESİ :TİCARET MAHKEMESİ
+
+Ankara 7. Asliye Ticaret Mahkemesi’nce verilen 18/12/2014 tarih ve 2014/553 D.İŞsayılı kararın Yargıtayca incelenmesi ihtiyati haciz talep eden vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+İhtiyati haciz talep eden vekili, müvekkil banka ile asıl borçlu ... arasında Genel Nakdi ve Gayri Nakdi Kredi Sözleşmesi ve Business Card üyelik sözleşmesi akdedildiğini, aleyhine ihtiyati haciz istenenin adı geçen sözleşmeleri müşterek borçlu ve müteselsil kefil sıfatıyla imzaladığını, asıl borçlunun anılan sözleşmelere dayanarak kredi kullandığını, müvekkil banka tarafından çekilen ihtarnamelere rağmen borcun ödenmediğini ileri sürerek borca müteselsil kefil olan borçlunun taşınır ve taşınmaz malları ile üçüncü kişilerdeki hak ve alacaklarının ihtiyaten haczini talep etmiştir
+Mahkemece, tüm dosya kapsamına göre, aleyhine ihtiyati haciz istenen karşı tarafın TBK 583/1 maddesi gereğince Genel Nakdi ve Gayri Nakdi Kredi Sözleşmesi ve Business Card üyelik sözleşmesine sorumlu olduğu azami miktarı, kefalet tarihi ve müteselsil kefaleti kabul ettiğini kendi el yazısı ile yazmadığı, kefalet sözleşmesinde TBK 583 maddesinde aranan şekil şartlarının bulunmadığı gerekçesiyle ihtiyati haciz talebinin reddine karar verilmiştir.
+Kararı, ihtiyati haciz talep eden vekili temyiz etmiştir.
+Dava dosyası içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre, ihtiyati haciz talep eden vekilinin tüm temyiz itirazları yerinde değildir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, ihtiyati haciz talep eden vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, temyiz harcı peşin alındığından başkaca harç alınmasına mahal olmadığına, 16/03/2015 tarihinde oybirliğiyle karar verildi.
