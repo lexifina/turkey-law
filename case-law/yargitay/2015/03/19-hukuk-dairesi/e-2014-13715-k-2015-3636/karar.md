@@ -1,0 +1,12 @@
+19. Hukuk Dairesi 2014/13715 E. , 2015/3636 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki itirazın iptali davasının bozma ilamına uyularak yapılan yargılaması sonunda, davanın reddine yönelik olarak verilen hükmün davacı vekilince duruşmalı olarak temyiz edilmesi üzerine ilgililere çağrı kağıdı gönderilmişti. Belli günde temlik alan davacı vek. Av. ... gelmiş, diğer taraftan gelen olmadığından onun yokluğundan duruşmaya başlanarak hazır bulunan avukatın sözlü açıklaması dinlenildikten ve temyiz dilekçelerinin süresinde olduğu anlaşıldıktan sonra dosya incelendi, gereği konuşulup düşünüldü.
+
+-KARAR-
+
+1- Dosyadaki yazılara, mahkemece uyulan bozma kararı doğrultusunda inceleme yapılıp hüküm verilmiş olmasına, delillerin takdirinde bir isabetsizlik bulunmamasına, bozmanın kapsamı dışında kesinleşmiş olan yönlere ilişkin temyiz itirazları incelenemeyeceğine göre, davalı ...'ın müteselsil kefaletinin de ipotekle teminat altına alınmış olduğu, dosya içeriğinden ve ipotek resmi senedin tetkikinden anlaşıldığından davacı vekilinin aşağıdaki bendin kapsamı dışında kalan öteki temyiz itirazlarının reddi gerekmiştir.
+2- Davalı ...; dava konusu Genel Kredi Sözleşmesini müteselsil kefil sıfatıyla imzalamış olup, bu davalının kefaletinin ipotekle teminat altına alınmadığı dosya içeriğinden anlaşıldığından dava tarihinde yürürlükte olan 818 sayılı Borçlar Kanunu'nun 487. maddesi hükmüne göre; anılan davalı hakkında ilamsız icra takibine girişilmesine engel bir durum bulunmadığı halde, mahkemece bu davalı bakımından somut olaya ve dosya kapsamına uygun bulunmayan gerekçelerle davanın reddine karar verilmesi doğru görülmemiştir.
+Öte yandan, davacının davalı ... hakkındaki davası reddedildiğinden, bu davalı yönünden takibe girişmesinde haksız ise de, kötüniyetli takip yaptığını gösterir bilgi ve belgeye rastlanılamadığından başka bir anlatımla, davacının takibinde kötüniyetli olduğunun kanıtlanamadığından anılan davalı lehine kötüniyet tazminatına hükmedilmemesi gerekirken, yazılı şekilde karar verilmesi de diğer bir bozma nedenidir.
+SONUÇ : Yukarıda (1) nolu bentte açıklanan nedenlerle davacının diğer temyiz itirazlarının reddine, (2) nolu bentte açıklanan nedenle hükmün temyiz eden davacı yararına BOZULMASINA, vekili Yargıtay duruşmasında hazır bulunan davacı yararına takdir olunan 1.100,00 TL duruşma vekalet ücretinin davalılardan alınarak davacıya verilmesine, peşin harcın istek halinde iadesine, 16.03.2015 gününde oybirliğiyle karar verildi.
