@@ -1,0 +1,10 @@
+13. Hukuk Dairesi 2014/17533 E. , 2015/8297 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki itirazın iptali davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kısmen kabulüne kısmen reddine yönelik olarak verilen hükmün taraflar avukatınca duruşmalı olarak temyiz edilmesi üzerine ilgililere çağrı kağıdı gönderilmişti. Belli günde davalı vekili avukat ... ile davacı ...vekili avukat ...'nun gelmeleriyle duruşmaya başlanılmış ve hazır bulunan avukatların sözlü açıklamaları dinlenildikten sonra karar için başka güne bırakılmıştı. Bu kez temyiz dilekçesinin süresinde olduğu saptanarak dosya incelendi, gereği konuşulup düşünüldü.
+KARAR
+Davacı, emlak komisyoncusu olduğunu, davalı ile imzaladıkları tellallık sözleşmesi uyarınca ücrete hak kazandığı halde, davalının kendisini devre dışı bırakarak taşınmazı satın alması üzerine başlattığı icra takibine vaki itirazın iptali istemi ile eldeki davayı açmış; mahkemece; davanın kısmen kabulüne karar verilmiş; hüküm, taraflarca temyiz edilmiştir.
+1-Davacı, davalının temyizine cevap dilekçesi ile hükmü temyiz etmiş olup, davalının temyiz dilekçesi davacıya 06.03.2014 tarihinde tebliğ edilmiş, katılma yoluyla temyiz dilekçesi ise 19.03.2014 tarihinde verilmiştir. HUMK.nun 433/2 maddesi uyarınca 10 günlük süre geçtikten sonra verilen davacının temyiz dilekçesinin reddine karar vermek gerekmiştir.
+2-Davalının temyizi yönünden; dosyadaki yazılara, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere ve özellikle delillerin takdirinde bir isabetsizlik bulunmamasına göre davalının temyiz itirazlarının reddi gerekir.
+SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle davacının temyiz dilekçesinin REDDİNE, 2. bentte açıklanan nedenlerle temyiz olunan kararın ONANMASINA, 1100,00 TL duruşma avukatlık parasının karşılıklı alınıp birbirlerine ödenmesine, aşağıda dökümü yazılan 4.656,15 TL harcın davalıdan alınmasına, HUMK’nun 440/1 maddesi uyarınca tebliğden itibaren 15 gün içerisinde karar düzeltme yolu açık olmak üzere, 16/03/2015 gününde oybirliğiyle karar verildi.
