@@ -1,0 +1,9 @@
+16. Hukuk Dairesi 2014/11087 E. , 2015/2107 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ : TESCİL
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+
+Davacı ... ve müşterekleri ..... Köyü çalışma alanında bulunan ve kadastro sırasında tespit harici bırakılan taşınmaz bölümü hakkında kazandırıcı zamanaşımı zilyetliğine dayanarak tescil istemiyle dava açmışlardır. Mahkemece yapılan yargılama sonunda; davanın kabulüne, fen bilirkişisi ...... tarafından tanzim edilen 22/09/2006 havale tarihli krokili raporda sarı renk ile boyalı 735.55 metrekare yüzölçümündeki bölümün payları oranında davacı ... ve müşterekleri adına tapuya tesciline karar verilmiş; hüküm, davalı ... vekili tarafından temyiz edilmiştir.
+Kadastroca tescil harici bırakılan yerler için açılan tescil davalarında TMK' nın 713/3. maddesi uyarınca Hazine ve ilgili kamu tüzel kişileri yasal hasımdır. Somut olayda; dava ...ne karşı yürütülmüş ve sonuçlandırılmıştır. Dava konusu yerin bulunduğu .... Köyü Tüzel Kişiliği ile Hazineye husumet yöneltilmesi gerektiği düşünülmemiştir. Taraf teşkili dava şartlarından olup, bu şart sağlanmadan davanın esasına girilemez. Hal böyle olunca Hazine ve ...... Köyü Tüzel Kişiliği'ne husumet yaygınlaştırılıp dava dilekçesi ve duruşma günü yöntemine uygun şekilde tebliğ edilerek taraf teşkili sağlanmalı daha sonra tarafların iddia ve savunmalarına ilişkin tüm deliller toplanıp değerlendirilerek hüküm kurulması gerekirken bu husus göz ardı edilerek yazılı şekilde hüküm kurulması isabetsiz olup, davalı ... vekilinin temyiz itirazları açıklanan nedenlerle yerinde bulunduğundan kabulüyle hükmün BOZULMASINA, bozma nedenine göre diğer hususların şimdilik incelenmesine yer olmadığına, 16.03.2015 gününde oybirliğiyle karar verildi.
