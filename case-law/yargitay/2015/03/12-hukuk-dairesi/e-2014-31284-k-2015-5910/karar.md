@@ -1,0 +1,10 @@
+12. Hukuk Dairesi 2014/31284 E. , 2015/5910 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki borçlu tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Alacaklının, borçlu aleyhinde bir adet bonoya dayanarak başlattığı kambiyo senetlerine özgü haciz yolu ile icra takibinde; borçlunun senetteki imzaya itiraz ettiği, mahkemece uzman bilirkişi görüşü doğrultusunda istemin reddine karar verildiği anlaşılmaktadır.
+İcra Mahkemesi dar yetkili mahkeme olup, borca ve imzaya itiraz halinde İİK'nun 169/a ve 170. maddeleri uyarınca inceleme yapabilir. Yine İİK'nun 170/a maddesi uyarınca "İcra mahkemesi müddetinde yapılan şikayet veya itiraz dolayısıyle, usulü dairesinde kendisine intikal eden işlerde takibin müstenidi olan kambiyo senedinin bu vasfı haiz olmadığı veya alacaklının kambiyo hukuku mucibince takip hakkına sahip bulunmadığı hususlarını re’sen nazara alarak bu fasla göre yapılan takibi iptal edebilir."
+Takibe dayanak bononun düzenleme tarihi 30.12.2013 olup, vade tarihi 30.10.2013'tür. Senedin düzenleme tarihi vade tarihinden sonrasına ait bir tarih olduğundan senedin kambiyo (bono) vasfı bulunmamaktadır.
+O halde, mahkemece, kambiyo senedi niteliğini taşımayan senede dayanan icra takibinin İİK’nun 170/a-2. maddesi gereğince iptaline karar verilmesi gerekirken yazılı şekilde hüküm tesisi isabetsizdir.
+SONUÇ : Borçlunun temyiz itirazlarının kısmen kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), bozma nedenine göre sair temyiz itirazlarının incelenmesine yer olmadığına, peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 16.03.2015 gününde oybirliğiyle karar verildi.
