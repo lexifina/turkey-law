@@ -1,0 +1,76 @@
+10. Ceza Dairesi 2014/4064 E. , 2015/29249 K.
+
+"İçtihat Metni"
+
+Dosya incelendi.
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ :
+Hükmedilen hapis cezasının süresine göre, 5320 sayılı Kanun'un 8. maddesinin 1. fıkrası ile CMUK'nın 318 ve CMK'nın 299. maddeleri uyarınca sanık ... müdafiinin duruşma isteğinin reddine karar verilerek duruşmasız inceleme yapılmıştır.
+Suç tarihlerinin gerekçeli karar başlığında, “ 26/05/2012, (25/05/2012),” yerine “26/05/2012” olarak gösterilmesi, Mahkemece düzeltilmesi mümkün maddi hata kabul edilmiştir.
+Yargılama sürecindeki işlemlerin yasaya uygun olarak yapıldığı, delillerin gerekçeli kararda gösterilip tartışıldığı, vicdanî kanının dosya içindeki belge ve bilgilerle uyumlu olarak kesin verilere dayandırıldığı, eylemlerin sanıklar tarafından gerçekleştirildiğinin saptandığı, eylemlere uyan suç tipi ile yaptırımların aşağıda belirtilen dışında doğru biçimde belirlendiği anlaşıldığından, yerinde görülmeyen diğer temyiz itirazlarının reddine, ancak;
+İstanbul Kriminal Polis Laboratuvarı Müdürlüğü'nce suça konu uyuşturucu maddeden alınan şahit numunenin de müsaderesine karar verilmesi gerektiğinin gözetilmemesi,
+Yasaya aykırı, sanıklar ve müdafilerinin temyiz itirazları bu nedenle yerinde olduğundan, CMUK’nın 321. maddesi gereğince hükümlerin BOZULMASINA; ancak bu durumların yeniden duruşma yapılmaksızın aynı Kanun’un 322. maddesi uyarınca düzeltilmesi ve eksikliğin giderilmesi mümkün bulunduğundan, hüküm fıkrasının müsadereye ilişkin bölümüne “hint keneviri bitki parçaları” ibaresinden sonra gelmek üzere “ve İstanbul Kriminal Polis Laboratuvarı Müdürlüğü'nce alınan şahit numunenin” ibaresinin eklenmesi suretiyle, hükümlerin DÜZELTİLEREK ONANMASINA, hükmolunan hapis
+cezasının süresi ve tutuklama tarihine göre sanık ... müdafiinin salıverme talebinin reddine, sanık ... hakkında Başkan Vekili ...'nın karşı oyu ve oyçokluğuyla, sanık ... yönünden oybirliğiyle, 16.03.2015 tarihinde karar verildi.
+
+KARŞI OY GEREKÇESİ
+(sanık ... hakkında)
+
+A) TARTIŞMANIN KONUSU:
+1- "Uyuşturucu madde ticareti yapma" suçundan sanık ... hakkında CMK'nın 135. maddesi uyarınca verilen "iletişimin denetlenmesi" kararı üzerine, Uğur ile telefon görüşmesi yapan ve belirtilen suça iştirak ettiği ileri sürülen sanık ... hakkında aynı konuda bir karar alınmadan, bu kişiler arasındaki telefon konuşmaları Seydoş aleyhinde delil olarak kullanılabilir mi? Başka bir ifadeyle, telefon konuşmaları Seydoş yönünden "hukuka aykırı olarak elde edilmiş delil" midir?
+2- Telefon konuşmalarının Seydoş yönünden de hukuka uygun delil olduğu kabul edildiğinde ise, mevcut deliller sanık ...'un isnat edilen suçu işlediğini kabule yeterli midir?
+B) SOMUT OLAY, YEREL MAHKEMENİN KABULÜ VE YARGITAY 10. CEZA DAİRESİ ÇOĞUNLUĞUNUN GÖRÜŞÜ:
+1- Somut olayda, "uyuşturucu madde ticareti yapma" suçunu işlediği ileri sürülen şüpheli Uğur'un telefonu hâkim kararıyla dinlemeye alınmış, ancak sanık ...'un bu sanıkla yaptığı telefon konuşmaları hâkim veya Cumhuriyet savcısının kararı olmadan dinlenmiş ve kayda alınmıştır.
+2- Yerel Mahkeme, aleyhinde başka delil bulunmayan sanık ... hakkında, telefon konuşmalarına dayanarak mahkûmiyet hükmü kurmuştur.
+3- Dairemiz tarafından, bu sanık hakkındaki mahkûmiyet hükmünün onanmasına oyçokluğuyla karar verilmiştir.
+C) KONUYA İLİŞKİN ULUSLARARASI VE ULUSAL DÜZENLEMELER:
+1- Avrupa İnsan Hakları Sözleşmesi'nin (AİHS'nin) 8. maddesinin 1. fıkrasına göre, “Her kişi özel ve aile yaşamına, konutuna ve haberleşmesine saygı gösterilmesi hakkına sahiptir. Bu hakların kullanılmasına resmî bir makamın müdahalesi demokratik bir toplumda millî güvenlik, kamu güvenliği, ülkenin ekonomik refahı, düzenin korunması, suçların önlenmesi, sağlığın veya ahlâkın ve başkasının hak ve özgürlüklerinin korunması için zorunlu bulunduğu ölçüde ve kanunla düzenlenmesi koşuluyla olabilir.”
+AİHS'nin başlangıç bölümünde,“Aşağıda imzası bulunan Avrupa Konseyi üyesi hükümetler, Birleşmiş Milletler Genel Kurulu tarafından 10 Aralık 1948'de ilan edilen İnsan Hakları Evrensel Bildirisi'ni, bu Bildiri'nin, metninde açıklanan hakların her yerde ve etkin olarak tanınmasını ve uygulanmasını sağlamayı hedef aldığını, ... Avrupa devletlerinin hükümetleri sıfatıyla, Evrensel Bildiri'de yer alan bazı hakların ortak güvenceye bağlanmasını sağlama yolunda ilk adımları atmayı kararlaştırarak, aşağıdaki hususlarda anlaşmışlardır: ...” denilmiştir.
+AİHS'nin 53. maddesinde, “Bu Sözleşme hükümlerinden hiçbiri, herhangi bir Yüksek Sözleşmeci Taraf’ın yasalarına ve onun taraf olduğu başka bir Sözleşme’ye göre tanınabilecek insan haklarını ve temel özgürlükleri sınırlayamaz veya onlara aykırı düşecek şekilde yorumlanamaz.” hükmü öngörülmüştür.
+2- İnsan Hakları Evrensel Beyannamesi’nin 12. maddesinde, “Hiç kimse, özel hayatı, ailesi, meskeni veya yazışması hususlarında keyfi karışmalara, şeref ve şöhretine karşı tecavüzlere maruz kalamaz. Herkesin bu karışım ve müdahalelere karşı kanun ile korunmaya hakkı vardır.” denilmek suretiyle, kişilerin yazışması ve özel hayatı koruma altına alınmıştır.
+3- Birleşmiş Milletler Medeni ve Siyasi Haklar Sözleşmesi’nin 17. maddesinde, “Hiç kimsenin özel ve aile yaşamına, konutuna veya haberleşmesine keyfi veya hukuka aykırı olarak müdahale edilemez; onuru veya itibarı hukuka aykırı saldırılara maruz bırakılamaz. Herkes bu tür saldırılara veya müdahalelere karşı hukuk tarafından korunma hakkına sahiptir.” hükmüne yer verilmiştir.
+Böylece uluslararası metinlerde haberleşme özgürlüğü ve haberleşmenin gizliliği, “bir temel insan hakkı” olarak kabul edilip koruma altına alınmıştır.
+4- Türkiye Cumhuriyeti Anayasası’nın 22. maddesinde, “Herkes, haberleşme hürriyetine sahiptir. Millî güvenlik, kamu düzeni, suç işlenmesinin önlenmesi, genel sağlık ve genel ahlâkın korunması veya başkalarının hak ve özgürlüklerinin korunması sebeplerinden biri veya birkaçına bağlı olarak usulüne göre verilmiş hâkim kararı olmadıkça; yine bu sebeplere bağlı olarak gecikmesinde sakınca bulunan hallerde de kanunla yetkili kılınmış merciin yazılı emri bulunmadıkça; haberleşme engellenemez ve gizliliğine dokunulamaz. Yetkili merciin kararı yirmidört saat içinde hâkimin onayına sunulur. Hâkim, kararını kırksekiz saat içinde açıklar; aksi halde karar kendiliğinden kalkar.” hükmü yer almaktadır.
+5- Aynı Anayasa'nın 12, 13 ve 14. maddelerine göre;
+a) Temel hak ve hürriyetlerden vazgeçilemez ve bunlar başkasına devredilemez.
+b) Temel hak ve hürriyetler, özlerine dokunulmaksızın yalnızca Anayasanın ilgili maddelerinde belirtilen sebeplere bağlı olarak ve ancak kanunla sınırlanabilir. Bu sınırlamalar, Anayasanın sözüne ve ruhuna, demokratik toplum düzeninin ve lâik Cumhuriyetin gereklerine ve ölçülülük ilkesine aykırı olamaz.
+c) Anayasa hükümlerinden hiçbiri, Devlete ve kişilere, Anayasayla tanınan temel hak ve hürriyetlerin yok edilmesini veya Anayasada belirtilenden daha geniş şekilde sınırlandırılmasını amaçlayan bir faaliyette bulunmayı mümkün kılacak şekilde yorumlanamaz.
+6- 5271 sayılı Ceza Muhakemesi Kanunu'nun (CMK'nın) 135. maddesinde, bir suç nedeniyle yapılan soruşturma kapsamında, şüpheli veya sanığın telekomünikasyon yoluyla iletişiminin tespitinin, dinlenmesinin ve kayda alınmasının yani (haberleşmesinin gizliliğine müdahale edilebilmesinin) koşulları ve biçimsel kuralları belirlenmiş; bu soruşturma tedbirinin hangi suçlar için uygulanabileceği sınırlı olarak sayılmıştır.
+Buna göre, şüphelinin telefonu ancak hâkim kararı ile ya da gecikmesinde sakınca bulunan durumlarda Cumhuriyet savcısının yazılı kararı ile dinlenebilir. Dinlemeye Cumhuriyet savcısı karar vermiş ise, bu kararın derhal hâkimin onayına sunulması gerekir. Hâkim bu kararı onaylamadığı takdirde, telefon dinleme tedbiri derhal kaldırılır.
+7- CMK'nın “Tesadüfen elde edilen deliller” başlığını taşıyan 138. maddesinin ikinci fıkrasında ise, “Telekomünikasyon yoluyla yapılan iletişimin denetlenmesi sırasında, yapılmakta olan soruşturma veya kovuşturmayla ilgisi olmayan ve ancak, 135 inci maddenin altıncı fıkrasında sayılan suçlardan birinin işlendiği şüphesini uyandırabilecek bir delil elde edilirse; bu delil muhafaza altına alınır ve durum Cumhuriyet Savcılığına derhâl bildirilir.” denilmiştir.
+D) KONUYLA İLGİLİ NORMLARIN YORUMU:
+1- AİHS'nin başlangıç bölümü ve 53. maddesi hükümlerine göre;
+a) AİHS insan haklarını ve temel özgürlükleri asgari ölçüde koruyan bir sözleşmedir. Zamanla koruma sınırlarının genişletilmesi amaçlanmıştır.
+b) AİHS'ye taraf olan devletler, iç hukuklarında insan haklarını ve temel özgürlükleri daha fazla koruyacak düzenlemeler yapabilirler veya bu konuda başka bir sözleşmeyi kabul edebilirler. AİHS'nin hiçbir hükmü, bu nitelikteki düzenlemelere aykırı düşecek şekilde
+yorumlanamaz. Başka bir anlatımla, AİHS'ye taraf olan devletlerin, iç hukuklarında veya kabul ettikleri başka bir sözleşmede yer alan insan haklarını ve temel özgürlükleri daha fazla koruyan hükümlerin, AİHS'ye aykırılığı ileri sürülemez.
+2- Temel hak ve özgürlükleri asgari ölçüde koruyan uluslararası sözleşmelerin ve anayasanın bu konudaki hükümleri, temel hak ve özgürlükleri daraltacak şekilde yorumlanamaz. Buna karşın, temel hak ve özgürlüklerin yasalarla daha fazla korunması mümkündür.
+3- Temel hak ve özgürlüklere müdahalenin, kural olarak, hâkim kararına bağlanarak teminat altına alınmasındaki amaç, suçluları değil, masumları korumaktır.
+4- 5271 sayılı Ceza Muhakemesi Kanunu'nun 135. maddesinde şüpheli veya sanığın iletişiminin denetlenebilmesinin koşulları ve kuralları belirlenmiştir. Bunun için;
+a) İlgili maddede sınırlı olarak sayılan suçların işlendiğine ilişkin kuvvetli şüphe sebeplerinin bulunması ve başka suretle delil elde edilememesi,
+b) Hâkim veya gecikmesinde sakınca bulunan hallerde Cumhuriyet savcısının kararı
+Gerekmektedir.
+5- CMK'nın 138. maddesine göre, soruşturması yapılan suç dışında ancak CMK'nın 135. maddesinde sınırlı olarak sayılan suçlardan birine ait delil elde edilmesi halinde durumun Cumhuriyet savcısına bildirilmesi gerekmektedir. Başka bir suçun işlendiğine ilişkin ilk tespit "tesadüfen elde edilen delil" olarak adlandırılmıştır. Bu durumda Cumhuriyet savcısı yeni bir soruşturma başlatabilecektir. CMK'nın 135. maddesine göre bu suçla ilgili olarak şüpheli hakkında iletişimin denetlenmesi kararı alınabilecektir.
+6- Ceza Muhakemesi Kanunu'nun 135. maddesinin 7. fıkrasına göre, bu maddede belirlenen esas ve usuller dışında hiç kimse, bir başkasının telekomünikasyon yoluyla iletişimini dinleyemez ve kayda alamaz.
+7- Anayasa'nın 38. maddesinin 6. fıkrası ile CMK'nın 217. maddesinin 2. fıkrasına göre, hukuka aykırı olarak elde edilen deliller hükme esas alınamaz.
+8- Öte yandan, Türk Ceza Kanunu'nun 133. maddesinde, kişiler arasındaki aleni olmayan konuşmaların rıza dışında dinlenmesi, kayda alınması ve kaydedilerek elde edilen verilerin ifşa edilmesi suç olarak düzenlenmiştir.
+E) KONUNUN DEĞERLENDİRİLMESİ:
+1- Telefon konuşmalarının sanık ... yönünden hukuka aykırı olarak elde edilmiş delil olup olmadığı:
+Önsorun olarak, sanık ...'un telefon konuşmalarının hukuka aykırı olarak elde edilmiş delil olup olmadığı tartışılmış; çoğunluk tarafından hukuka uygun olarak elde edildiği kabul edilmiştir.
+Aşağıda belirttiğim nedenlerle, çoğunluğun bu görüşüne katılmıyorum:
+a) Gerekli koşullar bulunduğunda, bir kişinin telefonunun dinlenmesi ya da konuşmalarının kayda alınması için hâkim veya Cumhuriyet savcısından alınan karar, sadece o kişinin temel hakkına müdahale yetkisi verir. Hakkında karar bulunmayan kişilerin telefonunun dinlenmesi ya da konuşmalarının kayda alınması bu kişiler yönünden “hukuka aykırı delil” niteliğindedir. Avrupa İnsan Hakları Mahkemesi'nin (AİHM'nin) Lambert-Fransa kararı da bu doğrultudadır.
+b) Sanık ...'un telefon konuşmaları, soruşturması yapılan suçla ilgili olduğu için, bu sanık hakkında da ayrıca CMK'nın 135. maddesi kapsamında "iletişimin denetlenmesi" kararı alınması gerekirdi. Böyle bir karar alınmadan telefon konuşmalarının dinlenmesi ve kayda alınması hukuka aykırıdır.
+Sanık ...'un telefon konuşmalarını "tesadüfen elde edilen delil" olarak kabul etmek de mümkün değildir. Çünkü bu konuşmalar soruşturması yapılan suçla ilgilidir.
+c) Anayasa'nın 38. maddesinin 6. fıkrası ile CMK'nın 217. maddesinin 2. fıkrasına göre, hukuka aykırı olarak elde edilen deliller hükme esas alınamaz. Bu hükümler mutlak olup herhangi bir istisnasına yer verilmemiştir.
+d) Türk Ceza Kanunu'nun 133. maddesinin 1. fıkrasında "Kişiler arasındaki aleni olmayan konuşmaları, taraflardan herhangi birinin rızası olmaksızın bir aletle dinleyen veya bunları bir ses alma cihazı ile kaydeden kişi, iki yıldan beş yıla kadar hapis cezası ile cezalandırılır. " hükmüne yer verilmiştir. Kayda alan açısından suç oluşturan konuşmaların hukuka uygun olarak elde edildiğini ve delil olarak kullanılabileceğini savunmak mümkün değildir.
+e) Gerek Anayasa gerekse Ceza Muhakemesi Kanunu'nda, hukuka aykırı yöntemlerle elde edilen delillerin hükme esas alınamayacağı öngörülmüş olup bunun istisnasına yer verilmemiştir. Hukuka aykırı olarak elde edilen delilin "kamu yararı ve benzeri nedenlerle" hükme esas alınmasına olanak yoktur.
+f) Hakkında "iletişimin denetlenmesi kararı bulunmadığı için", sanık ...'un telefon konuşmaları "hukuka aykırı olarak elde edilmiş delil" niteliğindedir ve hükme esas alınamaz. Aksinin kabulü halinde "adil yargılama ve hukuk devleti ilkeleri" ihlal edilmiş olur.
+g) Uluslarası ve ulusal normlara aykırı olan çoğunluk görüşünü kabul etmek mümkün değildir.
+2- Telefon konuşmalarının sanık ... yönünden hukuka uygun olarak elde edilmiş delil olduğu kabul edildiğinde, mevcut deliller bu sanığın isnat edilen suçu işlediğini kabule yeterli midir?
+Çoğunluk tarafından, sanık ...'un telefon konuşmalarının hukuka uygun olarak elde edilmiş delil olduğu kabul edildiğinden, telefon konuşmaları da değerlendirilerek bu sanığın isnat olunan suçu işlediğinin sabit olup olmadığı tartışılmış, çoğunluk tarafından sanık ...'un isnat edilen suçu işlediği sabit görülerek hakkındaki mahkûmiyet hükmü onanmıştır.
+Aşağıda belirttiğim nedenlerle çoğunluğun bu görüşüne de katılmıyorum:
+a) İletişimin dinlenmesi koruma tedbirine başvurulmasındaki asıl amaç, maddî delillere ulaşmada telefon konuşmalarından bir araç olarak yararlanmaktır. Konuşmalardan hareket edilerek, varsa maddî deliller elde edilmelidir.
+b) Demokratik ülkelerin benimsediği pozitif ceza muhakemesi hukukunda, serbest iradeye dayalı ikrar bile mahkûmiyet için yeterli delil sayılmamaktadır. Telefon konuşmaları, somut olay ve olgularla örtüşmedikçe ve bu kapsamda maddî bulgularla desteklenmedikçe, mahkûmiyet için yeterli delil olamaz.
+c) Sanık tüm aşamalarda suçla ilgisinin bulunmadığını söylemiştir. Diğer sanıklardan hiçbiri sanığın suça katıldığına ilişkin beyanda bulunmamıştır.
+d) Telefon konuşmaları dışında sanık aleyhinde delil yoktur.
+e) Değişik anlamlar yüklenmesi mümkün olan telefon konuşmaları ise somut olay ve olgularla örtüşmediği gibi hiçbir maddî bulgu ile de desteklenmemektedir.
+f) Sanık ...'un isnat olunan suçu işlediğine ilişkin, kuşkuyu aşan kesin ve yeterli delil bulunmadığından, sanık hakkında beraat yerine mahkûmiyet hükmü kurulması yasaya aykırıdır.
+F) SONUÇ:
+Sanık ... hakkındaki hükmün bozulması ve sanığın salıverilmesi gerektiği kanısını taşıdığımdan, çoğunluğun onama görüşüne katılmıyorum. 16.03.2015
