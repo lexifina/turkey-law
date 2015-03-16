@@ -1,0 +1,10 @@
+19. Hukuk Dairesi 2014/20556 E. , 2015/3662 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki alacak davasının bozma kararına uyularak yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kısmen kabulüne, kısmen reddine yönelik olarak verilen hükmün süresi içinde davalı vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Davacı vekili, müvekkilinin davalıya sattığı kumaş vb.mallar nedeniyle faturaya dayalı bakiye 223.100-TL alacağının bulunduğunu belirterek, müvekkilinin 223.100-TL bakiye alacağının ticari faizi ile birlikte davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
+Davalı vekili, taraflar arasında alım satım ilişkisi olduğunu kabul etmediklerini, davacı şirketin müvekkiline herhangi bir mal teslim etmediğini ve müvekkilinin davacı şirkete borcunun bulunmadığını belirterek, davanın reddini savunmuştur.
+Mahkemece yapılan yargılamada toplanan deliller ve benimsenen bilirkişi raporuna göre, tarafların ticari defter ve kayıtlarını ibraz etmedikleri, tarafların 2007, 2008 ve 2009 yıllarına ilişkin bağlı bulundukları vergi dairesine yasa gereğince sunmak zorunda oldukları mal ve hizmet alım satımlarına yönelik bildirim belgelerinin dosyaya celp edildiği, davacının BS formlarına göre 2008 ve 2009 yıllarında davalıya 221.365,44-TL'lik mal sattığı, davalının BA formuna göre 8 fatura ile KDV dahil toplam 238.260,96-TL'lik mal aldığının kesin olduğu, davacı tarafın dava dilekçesindeki davalı tarafça 38.000-TL'lik ödemenin yapıldığı beyanı dikkate alındığında davacının dava tarihi itibariyle alacağının 200.260,96-TL olduğunun tespit edildiği gerekçesiyle davanın kısmen kabulü ile 200.260,96-TL''nin davalıdan alınarak davacıya verilmesine karar verilmiş, hüküm davalı vekilince temyiz edilmiştir.
+Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davalı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenden alınmasına, 16.03.2015 gününde oybirliğiyle karar verildi.
