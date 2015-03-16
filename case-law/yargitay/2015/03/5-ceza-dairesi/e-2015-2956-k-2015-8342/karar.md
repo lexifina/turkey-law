@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2015/2956 E. , 2015/8342 K.
+
+"İçtihat Metni"Tebliğname No : 5 - 2014/357132
+
+Dolandırıcılık ve resmi belgede sahtecilik suçlarından sanık N.. Ç..’in yapılan yargılanması sırasında; Malatya 1. Ağır Ceza Mahkemesiyle Malatya 2. Ağır Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine ve iddianamede olayın anlatılış biçimine göre her iki mahkemenin dava dosyaları arasında sanık ve suçları yönünden şahsi, hukuki ve fiili irtibat bulunmadığı anlaşılmakla, davaların birlikte yürütülmesinde yarar görülmediğinden, Malatya 1. Ağır Ceza Mahkemesinin 2014/121 Esas sayılı dosyası ile Malatya 2. Ağır Ceza Mahkemesinin 2011/167 Esas sayılı dosyasının BİRLEŞTİRİLMESİNE YER OLMADIĞINA, davaların ayrı ayrı yürütülmesine, Malatya 1. Ağır Ceza Mahkemesinin 05/06/2014 gün ve 2014/121 Esas sayılı BİRLEŞTİRME KARARININ KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 16/03/2015 tarihinde oybirliğiyle karar verildi.
