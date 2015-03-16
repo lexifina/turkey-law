@@ -1,0 +1,7 @@
+1. Ceza Dairesi 2014/6251 E. , 2015/1478 K.
+
+"İçtihat Metni"MAHKEMESİ : Ağır Ceza Mahkemesi
+SUÇ : Kasten öldürme
+
+TÜRK MİLLETİ ADINA
+Toplanan deliller karar yerinde incelenip, sanık ..'ın maktül .. kasten öldürme suçununun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suç niteliği tayin, cezayı azaltıcı haksız tahrik ve takdiri indirim sebebinin nitelik ve derecesi takdir kılınmış, savunmaları inandırıcı gerekçelerle değerlendirilmiş, incelenen dosyaya göre verilen hükümde düzeltme nedeni dışında isabetsizlik görülmemiş olduğundan, sanık müdafiinin meşru savunmaya, haksız tahrikin derecesine, katılan vekilinin suçun vasfına, haksız tahrikin bulunmadığına, TCK'nun 62. maddesinin uygulanmaması gerektiğine yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle, davada kendisini baro tarafından atanan müdafii ile temsil ettiren müdahil .. lehine vekalet ücretine hükmedilmesi yasaya aykırı ise de, bu husus yeniden yargılamayı gerektirmediğinden, hüküm fıkrasındaki "Müdahil davada kendisini bir vekille temsil ettirdiğinden, karar tarihinde geçerli Avukatlık Asgari Ücret Tarifeleri dikkate alınmak suretiyle, lehine 2640 TL. maktu vekalet ücreti takdir edilerek, bu miktarın sanıktan tahsiliyle, müdahile verilmesine" ibaresinin hüküm fıkrasından çıkartılmasına karar verilmek suretiyle CMUK’nun 322. maddesinin verdiği yetkiye dayanılarak DÜZELTİLEN, hükmün tebliğnamedeki düşünce gibi (ONANMASINA), 16.03.2015 gününde oybirliği ile karar verildi.
