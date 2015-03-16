@@ -1,0 +1,10 @@
+5. Hukuk Dairesi 2014/29913 E. , 2015/4794 K.
+
+"İçtihat Metni"MAHKEMESİ : Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki kamulaştırmasız el atılan taşınmaz bedelinin tahsili davada karar verilmesine yer olmadığına dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca ONANMASI hakkında Daireden çıkan kararı kapsayan 04.11.2014 gün ve 2014/11649 Esas - 2014/24983 Karar sayılı ilama karşı davacılardan ... vd. vekilince verilen dilekçe ile karar düzeltilmesi istenilmiş olmakla dosyadaki belgeler okunup gereği görüşülüp düşünüldü:
+- K A R A R –
+Dava, kamulaştırmasız el atılan taşınmaz bedelinin tahsili istemine ilişkin olup, konusuz kalan dava hakkında karar verilmesine yer olmadığına dair verilen karar Dairemizce onanmış, bu karara karşı davacılar vekilince karar düzeltme isteminde bulunulmuştur.
+Dosyada bulunan kanıt ve belgelerden, dava konusu taşınmazın imar planında konut alanı ve yol olarak ayrılmış olduğu, davalı idarece taşınmazın fen bilirkişisi raporlarında A ile gösterilen 15 m2'lik bölümüne kaldırım olarak el atıldığı, yargılama sırasında ise bu el atmaya son verildiği anlaşılmıştır.
+İmar planında değişiklik yapılmadıkça ve taşınmaza imar planında yolda kaldığı sürece el atmaya son verilmiş sayılmayacağı gibi, dava konusu taşınmazın bulunduğu yerdeki kaldırımın dava konusu taşınmaz dışında öncesinde ve sonrasında fiilen halen devam ettiği göz önünde bulundurulduğunda davalı idarece sadece parsele ilişkin el atmanın kaldırılmış olması fiilen el atmaya son verildiği anlamına gelmiyeceğinden, işin esasına girilerek el atılan bölümün bedeline hükmedilmesi gerekirken, yazılı gerekçelerle davanın reddine karar verildiği, bu kez yapılan incelemede anlaşıldığından,
+Davacılar vekilinin karar düzeltme isteğinin kabulü ile Dairemizin 04.11.2014 gün ve 2014/11649 -24983 sayılı onama ilamının kaldırılmasına hükmün yukarıda yazılı gerekçelerle BOZULMASINA, davacılardan peşin alınan temyiz ve karar düzeltme harçları ile davacılardan ... vd. den peşin alınan temyiz harçlarının istenildiğinde ödeyenlere iadesine ve temyize başvurma harçlarının Hazineye irad kaydedilmesine, 16.03.2015 gününde oybirliğiyle karar verildi.
