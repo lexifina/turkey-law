@@ -1,0 +1,10 @@
+11. Hukuk Dairesi 2015/1383 E. , 2015/3580 K.
+
+"İçtihat Metni"ASLİYE TİCARET MAHKEMESİ
+
+Asliye Ticaret Mahkemesi’nce verilen 21.10.2014 tarih ve 2014/151-2014/149 D.İş sayılı kararın Yargıtayca incelenmesi ihtiyati haciz kararına itiraz edenler vekilleri tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+İhtiyati haciz kararına itiraz eden ... vekili, ihtiyati haciz talebine konu çekin müvekkili tarafından ... Bankası'na tahsil amacıyla teslim edildiğini, tedavüle çıkarılmadığını, ciro silsilesinin kopuk olup davacının kötü niyetli bulunduğunu, çekin banka elinden istem dışı çıktığını, ihtiyati haciz kararına itiraz eden ... Bankası vekili de, ihtiyati haciz kararının yerinde bulunmadığını, takibe konu çekin tahsil için ... Ltd. Şti. tarafından ... Bankası'na verildiğini, rıza dışında bankanın elinden çekin çıktığını, ... 'in meşru hamil olmadığını ileri sürerek verilen ihtiyati haciz kararının kaldırılmasını talep etmiştir.
+Mahkemece, tüm dosya kapsamına göre, ihtiyati haczin yapıldığı 09/09/2014 tarihinde ... 'nin hazır bulunduğu ve bunu öğrendiği, 17/09/2014 tarihinde ise 7 günlük sürenin geçtiği, 3. şahıs yönünden ise bu itirazın ancak menfi tespit davası ile çözülebileceği gerekçesiyle itirazların reddine karar verilmiştir.
+Kararı ihtiyati haciz kararına itiraz edenler vekilleri temyiz etmiştir.
+Dava dosyası içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre, ihtiyati haciz kararına itiraz edenler vekillerinin tüm temyiz itirazları yerinde değildir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, ihtiyati haciz kararına itiraz edenler vekillerinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı bakiye 2,50 TL temyiz ilam harcının temyiz edenlerden ayrı ayrı alınmasına, 16/03/2015 tarihinde oybirliğiyle karar verildi.
