@@ -1,0 +1,9 @@
+8. Ceza Dairesi 2014/28995 E. , 2015/13805 K.
+
+"İçtihat Metni"
+Genel güvenliği kasten tehlikeye sokacak şekilde silahla ateş etme, tehdit ve hakaret suçlarından sanık ... hakkında 22.09.2011 tarihli verilen hükmün açıklanmasının geri bırakılmasına ilişkin kararlar kaldırılarak hükümlerin açıklanmasına ve 5237 sayılı TCK.nun 170/1-c, 125/1, 106/1-2. madde ve fıkraları uyarınca hükümlülüğüne dair;... Asliye Ceza Mahkemesi'nin 18.07.2013 gün, 2012/509 esas, 2013/416 karar sayılı hükmün süresi içinde Yargıtay'ca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava evrakı C.Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+Gereği görüşülüp düşünüldü:
+1- Sanık hakkında hakaret ve tehdit suçlarından tayin olunan adli para cezasının nevi ve miktarına göre hükmün, 6217 sayılı Yasanın 26. maddesi ile eklenen, 5320 sayılı Yasasının geçici 2. maddesi uyarınca kesin nitelikte olup temyizi olanaklı olmadığından, sanık müdafiinin bu suçlardan kurulan hükümlere yönelik temyiz isteminin oybirliğiyle (REDDİNE),
+2- Genel güvenliğin kasten tehlikeye sokulması suçundan kurulan hükme gelince;
+Denetim süresi içinde kasten yeni bir suç işleyen sanık hakkında açıklanan hükümde, CMK.nun 231/11. madde ve fıkrasına aykırı olarak hapis cezasının paraya çevrilip taksitlendirilmesine karar verilmesi aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin soruşturma sonucunda oluşan inanç ve takdirine, suçun oluşumuna ve niteliğine uygun kabul ve uygulamasına, hukuka uygun, yasal ve yeterli olarak açıklanan gerekçeye göre sanık müdafiinin, bir sebebe dayanmayan temyiz itirazları yerinde görülmediğinden reddiyle hükmün (ONANMASINA), 16.03.2015 gününde oybirliğiyle karar verildi.
