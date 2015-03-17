@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2015/2815 E. , 2015/8443 K.
+
+"İçtihat Metni"Güveni kötüye kullanma, özel belgede sahtecilik suçlarından sanık ...'un yapılan yargılanması sırasında; Kırklareli 1. Asliye Ceza Mahkemesiyle Edirne 4. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Edirne 4. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Kırklareli 1. Asliye Ceza Mahkemesinin 09/06/2014 gün ve 2014/382 E. 2014/638 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 17/03/2015 tarihinde oybirliğiyle karar verildi.
