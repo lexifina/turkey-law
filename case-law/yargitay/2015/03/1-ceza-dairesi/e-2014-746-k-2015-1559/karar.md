@@ -1,0 +1,10 @@
+1. Ceza Dairesi 2014/746 E. , 2015/1559 K.
+
+"İçtihat Metni"Ağır Ceza Mahkemesi
+SUÇ : İştirak halinde kasten öldürmeye teşebbüs, 6136 sayılı Yasaya muhalefet
+
+Olayın meydana geldiği cadde üzerinde bulunan .. isimli işyerinin güvenlik kamera görüntülerinin olay anına ilişkin bölümünde, yürüyerek kamera önünden geçen mağdur .. arkasından hızlı adımlarla ve birlikte hareket ettikleri anlaşılan iki kişinin geldiği, bunlardan beyaz montlu olan şahsın elindeki tabancayı mağdura doğrulttuğu, onun arkasındaki koyu renk giysili kişinin ise silah kullanmadan elleri arkasında onları izlediği, eylem sonuçlanınca her ikisinin ters yöne koşarak uzaklaştıkları, olay yerinde bulunan 6 adet boşkovanın incelenmesinde tamamının tek bir silahtan atıldıklarının tespit edildiği olayda:
+1) Sanıklar .. ve ..'a ait mukayese amaçlı yeni fotoğraf ve görüntüler elde edilerek, olaya ait güvenlik kamera görüntüleri ile birlikte bu hususta kendisini geliştirmiş üniversitelerin ilgili bölümleri veya TRT gibi uzman kuruluşlara mensup bilirkişilere incelettirilmesi, yapılacak analiz sonuçlarına göre görüntülerdeki şahısların sanıklar olup olmadığının tespit ettirilmesinden sonra hukuki durumlarının tayin ve takdiri gerekirken, Gaziantep Emniyet Müdürlüğü Radyo Tv ve Foto Film Şube Müdürlüğü'nün yetersiz raporu ile yetinilerek eksik soruşturmayla yazılı şekilde hükümler tesisi,
+2) Balistik raporuna ve kamera görüntülerine göre olayda tek silah kullanıldığı halde her iki sanığın 6136 sayılı Kanuna aykırılık suçundan mahkum edilmesinin ve sanıklar hakkında haksız tahrik nedeniyle indirim yapılmasının denetime imkan verecek şekilde gerekçeleriyle karar yerinde gösterilmemesi,
+3) Sanıklar hakkında 6136 sayılı Kanuna aykırılık suçu ile ilgili olarak hükümlerin açıklanmasının geri bırakılmasını düzenleyen CMK'nın 231. maddesinin uygulanıp uygulanmayacağının tartışılmaması,
+Usule aykırı olup, sanıklar müdafileri ve Cumhuriyet savcısının temyiz itirazları bu itibarla yerinde görüldüğünden, diğer yönleri incelenmeksizin öncelikle bu nedenle sanıklar hakkındaki hükümlerin tebliğnameden farklı düşünce ile (BOZULMASINA), 17/03/2015 gününde oybirliğiyle karar verildi.
