@@ -1,0 +1,9 @@
+12. Hukuk Dairesi 2014/30645 E. , 2015/6282 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki borçlu tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Kambiyo senetlerine mahsus haciz yoluyla takipte borçlulardan ... mahkemeye başvurarak üçüncü kişi ....'ye gönderilen haciz ihbarnamesine verilen cevaba istinaden, haczedilen hakedişlerin borçlunun değil borçlunun ortağı olduğu ... ait olduğunu belirterek hacizlerin kaldırılmasını talep etmiş olup mahkemece istem, haczedilmezlik şikayeti olarak nitelendirilip bu konu hakkında daha önceden karar verildiği belirtilerek süre aşımından ret kararı verilmiştir.
+Takip borçlusu olan ...'nin alacağı için ....'ye gönderilen haciz ihbarnamesine istinaden üçüncü kişi, şirket alacağının doğması ihtimaline binaen haczin kaydedildiğini bildirmiş, daha sonra da 08.04.2014 tarihi itibariyle hak edişlerin muhatabının borçlu şirket değil İsfat Mimarlık-...olduğunu bildirmiştir. Adi ortaklığın ayrı bir tüzel kişiliği olmadığından adi ortaklığı oluşturan ortaklardan her biri şikayet hakkına sahip olup hakedişlerin borçluya ait olmayıp borçlunun ortağı olduğu adi ortaklığa ait olduğu iddiasıyla haczin kaldırılmasına dair talep süresiz şikayete tabidir.
+O halde mahkemece, şikayetin esasının incelenmesi gerekirken, yazılı gerekçe ile istemin reddi yönünde hüküm tesisi isabetsizdir.
+SONUÇ : Borçlunun temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366. ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 17/03/2015 gününde oybirliğiyle karar verildi.
