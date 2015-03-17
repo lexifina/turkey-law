@@ -1,0 +1,11 @@
+20. Hukuk Dairesi 2014/9076 E. , 2015/1633 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki davanın yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davalılar Hazine ve .......... Yönetimi tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+Davacı, dava dilekçesinde sınırlarını bildirdiği ....... Köyünde bulunan tahmini 370 m2 civarındaki taşınmazın tapuda kayıtlı olmadığını, kazandırıcı zamanaşımı zilyedliği yoluyla taşınmaz edinme koşullarının yararına oluştuğunu iddia ederek Medenî Kanunun 713. maddesi hükmüne göre adına tescili istemiyle dava açmıştır.
+Mahkemece, davanın kabulü ile 19.05.2014 tarihli fen bilirkişi raporu eki tescile esas krokide (A) harfi ile işaretlenen 368,927 m2 alanın ev ve bahçesi vasfıyla davacı adına tapuya tesciline karar verilmiş, hüküm davalı ...... ve ..... Yönetimi tarafından temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya göre dava, Medenî Kanunun 713. maddesi hükmü uyarınca tapusuz olan taşınmazın tesciline ilişkindir.
+Çekişmeli taşınmazın bulunduğu yörede, 1975 yılında orman kadastrosu ve 1744 sayılı Kanunla değişik 2. madde uygulaması, 1989 yılında sınırlandırması yapılmamış ormanların kadastrosu ile 3302 sayılı Kanun ile değişik 6831 sayılı Kanunun 2/B madde uygulaması ve aplikasyon yapılmış olup 1970 yılında tapulama çalışması yapılmıştır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye, uzman orman bilirkişi tarafından orman kadastrosu, eski tarihli hava fotoğrafları ve memleket haritasına dayalı olarak yöntemine uygun biçimde yapılan inceleme ve araştırmada çekişmeli taşınmazın orman sayılmayan yerlerden olduğu anlaşıldığına ve adına tescil kararı verilen kişi yararına 3402 sayılı Kanunun 14. maddesinde yazılı kazandırıcı zamanaşımı zilyetliği yoluyla taşınmaz edinme koşullarının oluştuğu belirlenerek yazılı biçimde hüküm kurulmasında bir isabetsizlik bulunmadığına göre, yerinde görülmeyen temyiz itirazlarının reddi ile usûl ve kanuna uygun olan hükmün ONANMASINA, aşağıda yazılı onama harcının .......... Yönetimine yükletilmesine, Hazineden harç alınmasına yer olmadığına 17/03/2015 tarihinde oy birliği ile karar verildi.
