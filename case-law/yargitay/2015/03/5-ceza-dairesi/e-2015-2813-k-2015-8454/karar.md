@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2015/2813 E. , 2015/8454 K.
+
+"İçtihat Metni"Dolandırıcılık, özel belgede sahtecilik suçlarından sanık ...'in yapılan yargılanması sırasında; Alanya 4.Asliye Ceza Mahkemesiyle Alanya 2. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Alanya 2. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Alanya 4. Asliye Ceza Mahkemesinin 18/03/2014 gün ve 2014/137 E. 2014/179 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 17/03/2015 tarihinde oybirliğiyle karar verildi.
