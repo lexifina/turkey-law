@@ -1,0 +1,8 @@
+4. Hukuk Dairesi 2015/3342 E. , 2015/3190 K.
+
+"İçtihat Metni"MAHKEMESİ : Adana 4. Asliye Hukuk Mahkemesi
+TARİHİ : 06/11/2014
+NUMARASI : 2011/210-2014/505
+
+Dosya içeriğine, temyizin kapsamına, uyuşmazlığın tehlike sorumluluğuna ilişkin bulunmasına göre, temyiz inceleme görevi Yargıtay Kanunu'nun 14. maddesi ve Başkanlar Kurulu kararı uyarınca Yargıtay 3. Hukuk Dairesine aittir.
+SONUÇ: Açıklanan nedenlerle, temyiz itirazlarının incelenmesi için dosyanın Yargıtay 3. Hukuk Dairesi Başkanlığına gönderilmesine 17/03/2015 gününde oybirliğiyle karar verildi.
