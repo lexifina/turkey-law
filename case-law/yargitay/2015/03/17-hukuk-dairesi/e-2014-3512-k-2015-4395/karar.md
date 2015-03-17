@@ -1,0 +1,11 @@
+17. Hukuk Dairesi 2014/3512 E. , 2015/4395 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda verilen hükmün duruşmalı olarak temyizen tetkiki davalılar vekilince istenmiş olmakla duruşma için tayin edilen 17.03.2015 Salı günü davalılar .... ve ... vekili Av. ... geldi. Davacılar tarafından gelen olmadı. Temyiz dilekçesinin süresi içinde verildiği anlaşıldıktan ve hazır bulunan davalılar vekili dinlendikten sonra dosya incelendi, gereği düşünüldü.
+
+- K A R A R -
+Davacılar vekili, davalıların sürücüsü ve maliki oldukları aracın çarpması sonucu müvekkillerinin murisinin hayatını kaybettiğini ve müvekkillerinin bu suretle murislerinin desteğinden mahrum kaldıklarını ileri sürerek ıslahla birlikte davacı ... , ... ve ... için 5.000 TL, davacı ... için 7.720,06 TL maddi tazminat ile davacıların her biri için 50.000 TL manevi tazminatın kaza tarihinden itibaren işleyecek yasal faiziyle birlikte davalılardan müştereken ve müteselsilen tahsilini talep etmiş, 20.02.2012 tarihli dilekçesi ile davacı ....'in maddi tazminat talebinden feragat ettiklerini bildirmiştir.
+Davalılar vekili, talep edilen tazminatların çok fahiş olduğunu ileri sürerek davanın reddini savunmuştur.
+Mahkemece, iddia, savunma ve toplanan delillere göre; davacı ...'ın maddi tazminat talebinin feragat nedeniyle reddine, davacı ... için 3.162,85 TL, davacı ... için 7.720,06 TL, davacı ... için 4.359,44 TL maddi tazminat ile davacı ... için 30.000 TL, diğer davacılar için ayrı ayrı 25.000 TL manevi tazminatın kaza tarihinden itibaren işleyecek yasal faiziyle birlikte davalılardan müştereken ve müteselsilen tahsili ile davacılara verilmesine karar verilmiş; hüküm, davalılar vekili tarafından temyiz edilmiştir.
+Dosyadaki yazılara, mahkemece uyulan bozma kararı gereğince hüküm verilmiş olmasına göre, davalılar vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, duruşmada vekille temsil olunmayan davacılar yararına vekalet ücreti takdirine yer olmadığına ve aşağıda dökümü yazılı 5.847,55 TL kalan onama harcının temyiz eden davalılardan alınmasına, 17/03/2015 gününde oybirliğiyle karar verildi.
