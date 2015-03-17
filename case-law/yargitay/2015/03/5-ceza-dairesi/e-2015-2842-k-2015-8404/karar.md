@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2015/2842 E. , 2015/8404 K.
+
+"İçtihat Metni"Kovuşturmaya yer olmadığına dair karara itiraz üzerine yapılan yargılama sırasında; Bursa (kapatılan) 4. Sulh Ceza Hakimliğiyle Yalova Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay Cumhuriyet Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, itirazın niteliğine ve Bursa (kapatılan) 4. Sulh Ceza Hakimliği kararındaki gerekçeye göre, yerinde görülmeyen Yalova Ağır Ceza Mahkemesinin 16/07/2014 gün ve 2014/1437 Değişik İş sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay Cumhuriyet Başsavcılığı'na TEVDİİNE, 17/03/2015 tarihinde oybirliğiyle karar verildi.
