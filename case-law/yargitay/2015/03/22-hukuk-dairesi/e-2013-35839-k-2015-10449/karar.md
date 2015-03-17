@@ -1,0 +1,27 @@
+22. Hukuk Dairesi 2013/35839 E. , 2015/10449 K.
+
+"İçtihat Metni"MAHKEMESİ :İş Mahkemesi
+
+DAVA : Davacı, kıdem, ihbar tazminatı, yıllık izin, fazla çalışma, hafta tatili ile ulusal bayram ve genel tatil ücreti alacaklarının ödetilmesine karar verilmesini istemiştir.
+Mahkeme, isteği kısmen hüküm altına almıştır.
+Hüküm süresi içinde taraflar avukatlarınca temyiz edilmiş olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten sonra dosya incelendi, gereği konuşulup düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+Davacı vekili, müvekkili işçinin iş sözleşmesinin haklı sebep olmadan feshedildiğini, işçilik alacaklarının ödenmediğini ileri sürerek, kıdem tazminatı, ihbar tazminatı, yıllık izin, fazla çalışma, hafta tatili, ulusal bayram ve genel tatil ücreti alacaklarının hüküm altına alınmasını talep etmiştir.
+Davalı vekili, davanın reddini savunmuştur.
+Mahkemece, toplanan deliller ve bilirkişi raporuna dayanılarak, yazılı gerekçeyle davanın kısmen kabulüne karar verilmiştir.
+Kararı taraflar vekilleri temyiz etmiştir.
+1-Dosyadaki yazılara toplanan delillerle kararın dayandığı kanuni gerektirici sebeplere göre, davacının tüm, davalının aşağıdaki bendin kapsamı dışında kalan temyiz itirazları yerinde değildir.
+2-Taraflar arasında, iş sözleşmesinin feshinin haklı sebebe dayanıp dayanmadığı noktasında uyuşmazlık vardır.
+4857 sayılı İş Kanunu'nun 25. maddesinin (II) numaralı bendinin (ı) alt bendinde, işverenin malı olan veya eli altında bulunan makine, tesisat, eşya ya da maddelere otuz günlük ücreti tutarını aşacak şekilde zarar vermesi halinde, işverenin haklı fesih imkanının bulunduğu belirtilmiştir.
+İşçinin kusursuz olduğunun ortaya çıkması durumunda, işverenin haklı fesih imkanı olmadığı gibi işçinin kusuru belli bir yüzde ya da belli bir oran olarak saptanmışsa; zararın miktarının bu kusur nispetinde azaltıldıktan sonra otuz günlük ücreti aşıp aşmadığına bakılmalıdır.
+Zararın işçinin kasıtlı davranışından ya da taksirli eyleminden kaynaklanmasının hukuki sonuca etkisi bulunmamaktadır. Örneğin işverene ait iş makinesi paletlerine kasten metal cisim sokmak suretiyle zarar veren veya trafik kazası sonucu işvereni zarara uğratan işçinin aynı şekilde iş sözleşmeleri haklı nedenle sona erdirilebilir.
+
+Zarar tutarı ile karşılaştırılacak olan işçinin otuz günlük ücretinin brüt ya da net olarak dikkate alınması gerektiği noktasında Kanunda herhangi bir açıklık bulunmamakla birlikte, işçi lehine yorum ilkesi uyarınca brüt ücretin esas alınması gerekir. Otuz gün, bir aydan farklı bir kavramdır. Bu noktada işçiye aylık olarak ödenen ücret yerine, günlük yevmiyesinin otuz katı tutarı dikkate alınmalıdır.
+Maddede sözü edilen ücret dar anlamda ücrettir. İkramiye, prim, fazla çalışma ücreti ve benzeri ödemeler bu maddede yer alan otuz günlük ücret içersinde değerlendirilmemelidir. Ancak, ücretin garanti ücret üzerine yapılan işe göre ilave ücret veya satış primi olarak belirlendiği hallerde, gerçek ücretin bu ödemelerin toplamı olarak değerlendirilmesi yerinde olur. Örneğin uygulamada uluslararası yük taşıyan tır şoförleri asgari ücret ve sefer pirimi karşılığı çalışmaktadır. Sefer primi olarak adlandırılan kısım da dar anlamda ücrettir. Bu durumda maddenin uygulanması anlamında otuz günlük ücret, tır şoförleri yönünden her iki ödemenin toplamına göre belirlenmelidir.
+Zararın otuz günlük ücreti aşması durumunda işverenin fesih hakkı doğar. İşçinin zararı derhal ödemiş ya da ödeyecek olması, işverenin bu hakkını ortadan kaldırmaz. İşverence zarar tutarının işçiden talep edilmemiş olması fesih hakkını ortadan kaldırmaz.
+4857 sayılı İş Kanunu'nun 26. maddesi yönünden bir yıllık hak düşürücü süre, zarara neden olan olayın oluşumu tarihinden itibaren başlar. Ancak altı işgünlük ikinci süre, zarar miktarının belirlenmesinin ardından, bu durumun feshe yetkili makama iletilmesiyle işlemeye başlayacaktır. Zarar miktarının belirlenmesi bazen uzun zaman alabilir ve fesih hakkının kullanılması bakımından zarar miktarının belirlenmesi ve işçinin ücreti ile kıyaslanması zorunluluğu vardır.
+Somut uyuşmazlıkta, davacının iş sözleşmesi, işverene ait araçla kaza yapması neticesinde zarara sebebiyet vermesi gerekçesi gösterilerek işverence feshedilmiştir. Mahkemece, feshin hak düşürücü süre içerisinde yapılmadığı gerekçesiyle kıdem ve ihbar tazminatı alacakları hüküm altına alınmıştır.
+Dosya kapsamına göre, kaza tarihi 16.09.2009 olup, iş sözleşmesi 30.09.2009 tarihinde feshedilmiştir. 4857 sayılı İş Kanunu'nun 26. maddesi yönünden altı günlük hak düşürücü süre zarar miktarının belirlenmesinin ardından, bu durumun feshe yetkili makama iletilmesiyle işlemeye başlayacaktır. Davalı işverence dosyaya sunulan, araçtaki hasarın giderilmesinde yapılan sarfiyata ilişkin faturanın 15.01.2010 tarihinde düzenlendiği nazara alındığında, zararın kesin miktarının belirlenme tarihinin 15.01.2010 olduğu anlaşılmaktadır. Fesih ise, bu tarihten önce yapılmıştır. Dolayısıyla fesih için hak düşürücü süre geçmemiştir. Mahkemece, bu yönün nazara alınmayarak, hak düşürücü sürenin geçtiğinin kabul edilmesi hatalıdır. Anılan sebeple, kusur oranı ve zarar miktarı yönünden ayrı ayrı olmak üzere alanında uzman bilirkişiler marifetiyle inceleme yapılarak, feshin haklı sebebe dayanıp dayanmadığı belirlenmeli ve neticeye göre karar verilmelidir. Yazılı şekilde karar verilmesi bozmayı gerektirmiştir.
+SONUÇ: Temyiz olunan kararın yukarıda yazılı sebepten BOZULMASINA, peşin alınan temyiz harcının istek halinde ilgiliye iadesine, 17.03.2015 gününde oybirliğiyle karar verildi
