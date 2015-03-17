@@ -1,0 +1,9 @@
+12. Hukuk Dairesi 2014/31319 E. , 2015/6144 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki borçlu tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Haczedilmezlik şikayeti, Medeni Usul Hukuku anlamında dava olmayıp İİK'nun 16. maddesi kapsamında "şikayet" niteliğindedir. Bu nedenle inceleme yapılırken aynı Kanunun 18. maddesi hükümlerinin gözönüne alınması gerekir. Hasım yanlış gösterilse veya hiç gösterilmese bile şikayet reddedilmeyip doğru hasma şikayet dilekçesi tebliğ edilmek suretiyle yargılamaya devam edilmesi gerekir. Buna göre haczedilmezlik şikayetinde yasal hasım alacaklı olduğundan karşı taraf olarak alacaklının gösterilmesi zorunludur.
+Somut olayda şikayete konu Konya 7. İcra Müdürlüğü'nün 2014/ 3940 E. sayılı icra takibinin alacaklısı ... .. olup, şikayetin de yasal hasmı ... olmasına rağmen şikayet dilekçesinde hasım olarak ...'ün gösterildiği ve mahkemece adı geçen hakkında yargılama yapılarak sonuçlandırıldığı anlaşılmıştır.
+Mahkemece şikayetin doğru hasım olan ... yöneltilerek yargılamanın yürütülüp, bu kişi hakkında hüküm kurulması ve ... yönünden şikayetin pasif husumet yokluğu nedeniyle reddine karar verilmesi gerekirken alacaklı sıfatı bulunmayan kişi aleyhine yazılı şekilde hüküm tesisi isabetsizdir.
+SONUÇ : Mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366. ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), bozma nedenine göre borçlunun temyiz itirazlarının bu aşamada incelenmesine yer olmadığına, peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 17/03/2015 gününde oybirliğiyle karar verildi.
