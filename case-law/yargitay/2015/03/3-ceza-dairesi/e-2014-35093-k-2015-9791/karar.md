@@ -1,0 +1,11 @@
+3. Ceza Dairesi 2014/35093 E. , 2015/9791 K.
+
+"İçtihat Metni"MAHKEMESİ : Sulh Ceza Mahkemesi
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü;
+Sanık hakkında 5237 sayılı TCK'nin 53/1. maddesinde belirtilen hak yoksunluklarına karar verilmemiş ise de, hak yoksunlukları kasıtlı suçtan verilen hapis cezasına mahkumiyetin kanuni sonucu olup infaz aşamasında dikkate alınabileceğinden, bu husus bozma nedeni yapılmamıştır.
+Yerinde görülmeyen diğer temyiz itirazlarının reddine, ancak;
+Sanık hakkında tekerrür hükümleri uygulanırken, 5275 sayılı Kanunun 108/2 ve 5237 sayılı TCK'nin 58/7. maddeleri dikkate alınarak, tekerrüre esas mahkûmiyetlerden en ağır cezayı içeren Ağır Ceza Mahkemesinin 31/05/2007 tarihinde kesinleşmiş, 25/04/2006 tarih ve 2005/342 Esas- 2006/115 Karar sayılı ilamı ile 5237 sayılı TCK'nin 149/1-a, h ve 53/1, 2 maddeleri gereğince hükmolunan 10 yıl hapis cezasına ilişkin mahkûmiyet hükmünün tekerrüre esas alınması gerektiği gözetilmeden ... Asliye Ceza Mahkemesinin 14/06/2012 tarihinde kesinleşmiş, 09/03/2012 tarih ve 2005/1699 Esas- 2012/484 Karar sayılı ilamı ile hükmolunan 6 yıl 3 ay hapis cezasının tekerrüre esas alınması,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten 5320 sayılı Kanunun 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK’un 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılamayı gerektirmediğinden 1412 sayılı CMUK'un 322. maddesi gereğince, hüküm fıkrasının sanık hakkında tekerrür hükümlerinin uygulanmasına ilişkin bendinin karar metninden çıkarılarak yerine "Sanığın ... Ağır Ceza Mahkemesinin 31/05/2007 tarihinde kesinleşmiş, 25/04/2006 tarih ve 2005/342 Esas- 2006/115 Karar sayılı ilamı ile 5237 sayılı TCK'nin 149/1-a, h ve 53/1, 2 maddeleri gereğince
+hükmolunan 10 yıl hapis cezasına ilişkin tekerrüre esas sabıkası bulunduğundan, sanığın cezasının 5237 sayılı TCK'nin 58/6. maddesi uyarınca mükerrirlere özgü infaz rejimine göre çektirilmesine, cezanın infazından sonra sanık hakkında denetimlik serbestlik tedbiri uygulanmasına, ibaresinin eklenmesi, tekerrüre esas alınan ceza bakımından kazanılmış hakkın dikkate alınmasına, hükmün DÜZELTİLEREK ONANMASINA, 17.03.2015 gününde oybirliğiyle karar verildi.
