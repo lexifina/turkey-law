@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2015/2817 E. , 2015/8442 K.
+
+"İçtihat Metni"Silahlı terör örgütüne üye olmamakla birlikte örgüt adına suç işlemek suçundan sanık ...'in yapılan yargılanması sırasında; Kars Ağır Ceza Mahkemesiyle Erzurum 1. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay Cumhuriyet Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Erzurum 1. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Kars Ağır Ceza Mahkemesinin 01/04/2014 gün ve 2014/175 E. 2014/148 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 17/03/2015 tarihinde oybirliğiyle karar verildi.
