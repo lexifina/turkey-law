@@ -1,0 +1,6 @@
+10. Hukuk Dairesi 2014/27409 E. , 2015/4812 K.
+
+"İçtihat Metni"İş Mahkemesi
+
+Rücuan tazminat davasının yapılan yargılaması sonunda; davanın kabulüne ilişkin hükmün süresi içinde temyizen incelenmesi davalı avukatının istemesi ve duruşma talep etmesi üzerine, dosya incelenerek, işin duruşmaya tabi olduğu anlaşılmış ve duruşma için 17.03.2015 Salı günü tayin edilerek taraflara çağrı kağıdı gönderilmiştir. Duruşma günü duruşma temyiz eden davalı adına Av. ... ile karşı taraf adına Av. ... geldiler. Duruşmaya başlandı. Hazır bulunanların açıklamaları dinlendikten sonra duruşmaya son verilerek aynı günde Tetkik Hakimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+Dosyadaki yazılara, hükmün Dairemizce de benimsenmiş bulunan yasal ve hukuksal gerekçeleriyle dayanağı maddî delillere ve özellikle bu delillerin takdirinde bir isabetsizlik görülmemesine göre, yerinde bulunmayan bütün temyiz itirazlarının reddiyle usul ve kanuna uygun olan hükmün ONANMASINA, davacı avukatı yararına takdiredilen 1.110,00 TL duruşma avukatlık parasının karşı tarafa yükletilmesine, aşağıda yazılı temyiz harcının davalıdan alınmasına, 17.03.2015 gününde oybirliğiyle karar verildi.
