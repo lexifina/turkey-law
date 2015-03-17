@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2013/6087 E. , 2015/23933 K.
+
+"İçtihat Metni"MAHKEMESİ : Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : Mahkumiyet
+
+Sanığın suça konu ... Siteler ...'de işyeri bulunan ...'tan yanında arkadaşı ... var iken aldığını savunması, suça konu belge hakkında alınan 16.04.2010 tarihli rapor içeriğine göre fiziksel ve kimyasal silintiler mevcut olduğu, kağıt liflerinin kısmen deformasyona uğradığı, silinen ibarelerin üstüne mevcut ibarelerin basıldığının bildirilmesi karşısında; ... hakkında kolluk tarafından yapılacak araştırma sonucunda kimlik ve adres bilgilerinin tespit edilmesi halinde ... ile birlikte tanık olarak dinlenilmesi, belgelerde sahtecilik suçlarında aldatma yeteneğinin bulunup bulunmadığının takdirinin hakime ait olduğu gözetilip, sahte olduğu iddia edilen çekin aslı getirtilerek duruşmada incelenmek suretiyle, özellikleri tutanağa geçirilip iğfal kabiliyet yöntemince değerlendirilip, denetime eleverişli olarak dosya arasında bulundurulması, UYAP kayıtlarına göre sanığın benzer eylem nedeniyle yargılanıp aynı savunmayı yaptığı ve beraat ile sonuçlanan ... Asliye Ceza Mahkemesi'nin 2009/354 esas sayılı dosyasının getirtilip, tüm deliller birlikte değerlendirildikten sonra sonucuna göre sanığın hukuki durumunun tespit edilmesi gerekirken eksik inceleme ile yazılı şekilde hüküm kurulması,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün belirtilen sebepten dolayı, 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nun 321. maddesi uyarınca BOZULMASINA, 17.03.2014 gününde oybirliği ile karar verildi.
