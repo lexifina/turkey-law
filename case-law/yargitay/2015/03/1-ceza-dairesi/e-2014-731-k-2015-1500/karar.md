@@ -1,0 +1,7 @@
+1. Ceza Dairesi 2014/731 E. , 2015/1500 K.
+
+"İçtihat Metni"Ağır Ceza Mahkemesi
+SUÇ : Kasten öldürmeye teşebbüs
+
+1) Oluşa ve dosya kapsamına göre; sanığın mağdura sol toraks ön bölgede dört adet, kostolomber bölgede bir adet, batın sol üst kadran bölgesinde iki adet olmak üzere toplam yedi adet bıçak darbesi vurduğu, mide, karaciğer, sol akciğer, diyafram ve dalak yaralanmalarına, dalağının alınması nedeniyle organ işlev yitimine ve hayati fonksiyonlarını orta derecede etkiler nitelikte kot kırığına maruz kalan mağdurun en az üç bıçak yarası nedeniyle hayati tehlike geçirdiği olayda; teşebbüs hükümlerini düzenleyen ve 9 ile 15 yıl arasında hapis cezası öngören 5237 sayılı TCK’nun 35. maddesinin uygulanması sırasında, meydana gelen tehlike ve zararın ağırlığı dikkate alınarak üst sınıra yakın bir ceza yerine 12 yıl hapis cezası verilerek eksik ceza tayin edilmesi, aleyhe temyiz bulunmadığından bozma nedeni yapılmamıştır.
+2) Toplanan deliller karar yerinde incelenip, sanık ..'un mağdur ..'yi öldürmeye teşebbüs suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suç niteliğini tayin, haksız tahrik ve takdiri indirim sebebinin nitelik ve derecesi takdir kılınmış, savunması inandırıcı gerekçeler ile reddedilmiş, incelenen dosyaya göre verilen hükümde eleştiri nedeni dışında isabetsizlik görülmemiş olduğundan, sanık müdafiinin suç vasfına, haksız tahrike vesaireye yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle hükmün, tebliğnamedeki düşünce gibi (ONANMASINA), 17/03/2015 gününde oybirliği ile karar verildi.
