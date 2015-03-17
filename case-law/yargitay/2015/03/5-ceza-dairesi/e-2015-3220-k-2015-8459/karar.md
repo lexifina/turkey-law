@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2015/3220 E. , 2015/8459 K.
+
+"İçtihat Metni"Nitelikli hırsızlığa ve konut dokunulmazlığını ihlal etmeye teşebbüs suçlarından sanık ...'nin yapılan yargılanması sırasında; Kayseri 2. Asliye Ceza Mahkemesiyle Kayseri 3. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Kayseri 2. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Kayseri 3. Ağır Ceza Mahkemesinin 09/09/2014 gün ve 2014/200 E. 2014/178 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 17/03/2015 tarihinde oybirliğiyle karar verildi.
