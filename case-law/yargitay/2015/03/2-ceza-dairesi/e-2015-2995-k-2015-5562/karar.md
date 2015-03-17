@@ -1,0 +1,10 @@
+2. Ceza Dairesi 2015/2995 E. , 2015/5562 K.
+
+"İçtihat Metni"MAHKEMESİ : Asliye Ceza Mahkemesi
+SUÇ : Karşılıksız yararlanma
+
+Dosya incelenerek gereği düşünüldü;
+Katılan müşteki kurum hakkında 12/02/2013 tarihli duruşmada, katılma kararı verildiği halde gerekçeli karar başlığında katılan yerine müşteki sıfatı ile gösterilmesi mahallinde düzeltilebilir yazım hatası kabul edilmiştir.
+1- 02.07.2012 tarihinde kabul edilip 28344 sayılı Resmi Gazete'de yayımlanan ve 05.07.2012 tarihinde yürürlüğe giren 6352 sayılı Kanun'un geçici 2. maddesinin 1. ve 2. fıkrası hükümleri birlikte ele alınıp değerlendirildiğinde, "yapılan değişiklikle amaçlananın bu kapsam dâhilindeki suçlar bakımından kurum zararının ödenmesi halinde, olayın sanık ya da sanıkları hakkında ceza verilmesine yer olmadığı karar verilerek işin esasına girilmesinin önlenmesi" olduğu değerlendirilip, bilirkişi raporunda katılan kurumun zararının ceza katsayısı da uygulanmak suretiyle belirlendiği anlaşılmakla; katılan kurumun cezasız ve vergisiz gerçek zararı yeniden bilirkişiye hesaplattırılıp, sanığa miktar da belirtilmek suretiyle “bilirkişinin hesapladığı, kurumun cezasız ve vergisiz gerçek zararını gidermesi durumunda 6352 sayılı Kanun'un geçici 2. maddesi gereğince hakkında ceza verilmesine yer olmadığına karar verileceğine" ilişkin bildirimde bulunulduktan sonra yasal sürenin geçmesi nedeni ile sanığa makul bir süre de tanınıp bu süre beklenilerek, sonucuna göre sanığın hukuki durumunun takdir ve tayininin gerekli olduğu gözetilmeden yazılı şekilde karar verilmesi,
+2- Onaysız fotokopiden oluşan soruşturma belgelerinin aslı ya da onaylı suretleri dosya içerisinde bulundurulmadan, onaysız fotokopi niteliğindeki suretleri ile yetinilerek 5271 sayılı CMK'nın 169. maddesine aykırı davranılması,
+Bozmayı gerektirmiş, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan diğer yönleri incelenmeyen hükmün 1412 sayılı CMUK'nın 321. maddesi uyarınca bu sebeplerden dolayı istem gibi BOZULMASINA, 17/03/2015 gününde oybirliğiyle karar verildi.
