@@ -1,0 +1,6 @@
+8. Hukuk Dairesi 2015/5062 E. , 2015/6310 K.
+
+"İçtihat Metni"Asliye Hukuk Mahkemesi
+DAVA TÜRÜ : Tespit dışı bırakılan taşınmaz
+
+Dava, kadastro çalışmaları sırasında tespit dışı bırakılan taşınmazın tescili isteğine ilişkin olarak açılıp Mahkemece aynı gerekçelerle karara bağlandığına göre, Yargıtay Başkanlar Kurulu'nun 19.01.2015 tarih 2015/8 sayılı Kararı ile hazırlanıp, 22.01.2015 tarih ve 29244 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren Hukuk Dairelerine ilişkin iş bölümü uyarınca, hükme yöneltilen temyiz itirazlarının incelenmesi Yargıtay (16.) Hukuk Dairesi'ne ait olmakla, gereği için dosyanın anılan Daire Başkanlığı'na GÖNDERİLMESİNE, 17.03.2015 tarihinde oybirliğiyle karar verildi.
