@@ -1,0 +1,14 @@
+17. Hukuk Dairesi 2013/16848 E. , 2015/4378 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tasarrufun iptali davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın kabulüne dair verilen hükmün süresi içinde davacı alacaklı vekili ve davalı ... vekili tarafından temyiz edilmesi üzerine dosya incelendi gereği düşünüldü:
+-K A R A R-
+Davacı alacaklı vekili, borçlu davalı hakkında takip başlatıldığını, borçlunun alacağı karşılayacak mal varlığı bulunmadığı ve hakkındaki takipleri sonuçsuz bırakmak için dava konusu taşınmazları davalı kardeşi ...'e devrettiğini, bu tasarrufun iptaline karar verilmesini istemiştir.
+Davalı ... vekili, müvekkilinin kardeşinin borçlunun ekonomik zorluk içine girmesi nedeni ile kendisininde hissedar olduğu taşınmazların bir başkasına satılmasın diye alındığını, haksız açılan davanın reddi gerektiğini savunmuştur.
+Davalı İbrahim, yetki itirazında bulunmuştur.
+Mahkemece, tüm dosya kapsamından, borcun doğumundan sonra taşınmazların gerçek değerinin altında kardeşi olan davalıya sattığı İİK'nun 278/3-1 maddesine göre tasarrufun bağışlama niteliğinde olduğundan bahisle davanın kabulü ile tasarrufun, icra dosyasındaki alacak ve fer'ilerini karşılayacak oranda iptaline karar verilmiş; hüküm, davacı alacaklı vekili ve davalı ... vekili tarafından temyiz edilmiştir.
+1-Dava dosyası içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre, İİY'nın 278/3 maddesinde belirtilen yakın akrabalar arasındaki tasarruf bağışlama hükmünde sayılıp yapılan tasarrufun iptali tabi olduğunun öngörülmesine, göre davalı ... vekilinin tüm temyiz itirazlarının reddine karar vermek gerekmiştir.
+2-Tasarrufun iptali davalarında davanın kabulüne karar verilmesi halinde alacaklının icra dosyasındaki alacak ve ferilerine şamil olmak üzere tasarrufun iptali ile davacıya bu icra dosyasından haciz ve satış yetkisi verilmesi gerekirken yazılı şekilde tapu kayıtlarının iptali ile yetinilmiş olması doğru değildir.
+Ne var ki, bu yanlışlığın giderilmesi yeniden yargılama yapılmasını gerektirir nitelikte görülmediğinden, 6100 Sayılı HMK'nin geçiçi 3/2 maddesi delaletiyle 1086 sayılı HUMK'nin 438/7 maddesi uyarınca hükmün düzeltilerek onanması gerekmiştir.
+SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle, davalı ... vekilinin tüm temyiz itirazlarının reddine,(2) numaralı bentte açıklanan nedenlerle davacı alacaklı vekilinin temyiz itirazlarının kabulü ile kararın 2 numaralı bendinin sonunda yer alan "İPTALİNE" ibaresinden sonra gelmek üzere, “haciz ve satış yetkisi verilmesine” ibaresinin yazılmasına ve hükmün bu hali ile DÜZELTİLEREK ONANMASINA, peşin alınan harcın istek halinde temyiz eden davacı alacaklıya geri verilmesine, aşağıda dökümü yazılı 12.322,68 TL kalan onama harcının temyiz eden davalı ...'dan alınmasına 17.03.2016 günü oybirliği ile karar verildi.
