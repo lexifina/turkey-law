@@ -1,0 +1,8 @@
+5. Ceza Dairesi 2013/7399 E. , 2015/8476 K.
+
+"İçtihat Metni"MAHKEMESİ : Sulh Ceza Mahkemesi
+SUÇ : İhmali davranışla görevi kötüye kullanma
+
+İlk derece mahkemesince verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+CMK'nın 332. maddesindeki düzenleme itibariyle, maddede belirtilen yükümlülüğe aykırı davranan kişinin kamu görevlisi olmasının zorunlu olmadığı gözetilip, sanığın "istenilen belgelerin bankada bulunmaması üzerine müşteri ve muhasebecisine ulaşılarak eksik belgelerin temin edilip gönderildiği" şeklindeki savunması üzerinde durularak, 07/10/2010 tarihli celsede tanık olarak dinlenilmesine karar verilen ancak bu ara kararından vazgeçilmemesine rağmen beyanı alınmayan ...'ın dinlenilmesi, ilgili bankada belirtilen konuda sanığın görevlendirilip görevlendirilmediği ve ...nın 30/09/2009 ve 04/12/2009 tarihli yazılarının hangi tarihte bankaya ulaştığı hususlarının sorulması, gerektiğinde zimmet defteri, posta listeleri ve banka kayıtları üzerinde inceleme yapılması, eylemin soruşturmanın gecikmesine ve buna bağlı olarak mağduriyete veya kamu zararına neden olup olmadığının belirlenmesi için ...nın olayla ilgili 2009/28492 sayılı soruşturma dosyasının safahatı ve akıbetinin araştırılmasından sonra sanığın hukuki durumunun tayin ve takdiri gerekirken, eksik inceleme ve yanılgılı değerlendirme sonucu yazılı şekilde beraat hükmü kurulması,
+Kanuna aykırı, O yer Cumhuriyet Savcısının temyiz itirazları bu itibarla yerinde görüldüğünden hükmün 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK'nın 321. maddesi uyarınca BOZULMASINA, 18/03/2015 tarihinde oybirliğiyle karar verildi.
