@@ -1,0 +1,14 @@
+5. Hukuk Dairesi 2015/364 E. , 2015/5292 K.
+
+"İçtihat Metni"MAHKEMESİ : Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki kamulaştırmasız el atılan taşınmaz bedelinin tahsili davasından dolayı yapılan yargılama sonunda: Davanın kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca incelenmesi, davalı idare vekilince verilen dilekçe ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü.
+- K A R A R -
+
+Dava, kamulaştırmasız el atılan taşınmaz bedelinin tahsili istemine ilişkindir.
+Mahkemece davanın kabulüne karar verilmiş, hüküm davalı idare vekilince temyiz edilmiştir.
+Mahallinde yapılan keşif sonucu, taşınmazın dava tarihindeki değerinin biçilmesinde ve alınan rapor uyarınca bedelinin tahsiline karar verilmesinde bir isabetsizlik görülmemiştir.Ancak;
+Dava konusu taşınmazın el atılan kısmının Hazine adına tescili yerine davalı idare adına tesciline karar verilmesi,
+Doğru değil ise de ;bu yanılgının giderilmesi yeniden yargılama yapılmasını gerektirmediğinden,
+Gerekçeli kararın 3 numaralı bendinde yer alan(...)ibaresinin çıkarılmasına,yerine (Hazine)ibaresinin yazılmasına,
+Hükmün böylece DÜZELTİLEREK ONANMASINA, 18.03.2015 gününde oybirliğiyle karar verildi.
