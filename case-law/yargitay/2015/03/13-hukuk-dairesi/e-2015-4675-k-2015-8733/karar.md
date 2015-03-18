@@ -1,0 +1,9 @@
+13. Hukuk Dairesi 2015/4675 E. , 2015/8733 K.
+
+"İçtihat Metni"... vekili avukat ... ile ... aralarındaki dava hakkında Antalya 2. Tüketici Mahkemesinden verilen 15.12.2014 gün ve 1053-1311 sayılı hükmün davacı avukatı tarafından temyiz edilmesi üzerine dosya incelendi gereği konuşuldu.
+KARAR
+Davacı banka, Antalya İl Tüketici Hakem Heyetinin 2260 TL nin tüketiciye iadesine ilişkin kararının iptalini istemiştir.
+Davalı davanın reddi ile Hakem Heyeti kararının onanmasını dilemiştir.
+Mahkemece evrak üzerinden davanın reddine karar verilmiş hüküm davacı yanca temyiz edilmiştir.
+Dava, 6502 Sayılı Tüketicinin Korunması Hakkındaki Kanun’un 70. maddesi gereğince Tüketici Hakem Heyeti tarafından verilen kararın iptali isteğine ilişkindir. Anılan Yasa’nın 68/1.maddesi uyarınca “Değeri ikibin Türk Lirasının altında bulunan uyuşmazlıklarda ilçe tüketici hakem heyetlerine, üçbin Türk lirasının altında bulunan uyuşmazlıklarda il tüketici hakem heyetlerine, büyükşehir statüsünde bulunan illerde ise 2.000 TL ile 3.000 TL arasındaki uyuşmazlıklarda il tüketici hakem heyetlerine başvuru zorunludur.” Bu değerlerin üzerindeki uyuşmazlıklar için tüketici hakem heyetlerine başvuru yapılamaz.” Aynı Yasa’nın 70/5. maddesi uyarınca “tüketici hakem heyeti kararlarına karşı yapılan itiraz üzerine tüketici mahkemesinin vereceği kararın kesin olduğu” belirtilmiştir. Mahkemece yukarda belirtilen parasal değerin altındaki uyuşmazlıkla ilgili, Yasanın 70/4. maddesi gereğince yapılan inceleme sonucu verilen karar kesin olup bu karara karşı tarafların temyiz hakkı bulunmamaktadır. Bu nedenle temyiz dilekçesinin reddine karar verilmesi gerekmiştir.
+SONUÇ:Yukarıda açıklanan nedenlerle davacının temyiz dilekçesinin REDDİNE, peşin alınan 25,20 TL harcın istek halinde iadesine, 18.3.2015 gününde oybirliğiyle karar verildi.
