@@ -1,0 +1,8 @@
+1. Ceza Dairesi 2014/6073 E. , 2015/1619 K.
+
+"İçtihat Metni"MAHKEMESİ : Ağır Ceza Mahkemesi
+SUÇ : Kasten öldürmeye teşebbüs, 6136 sayılı Yasaya muhalefet.
+
+TÜRK MİLLETİ ADINA
+1- Sanık ..'un tabanca ile birden fazla ateşi sonucu, mağdurun batın ön duvardan, Sağ torakstan, sağ ve sol uyluk, sol kol kasık bölgesinden olmak üzere ondan fazla isabetle, illiak arter yaralanması nedeniyle hayati tehlike meydana getirecek ve kırıkların ağır derecede hayati fonksiyonlarının etkileyecek şekilde yaralandığı olayda; teşebbüs nedeni ile 9 ila 15 yıl arasında ceza öngören 5237 sayılı TCK.nun 35. maddesi ile uygulama yapılırken, meydana gelen tehlike ve zararın ağırlığı birlikte dikkate alınarak hapis cezasının üst sınıra yakın tayin edilmesi yerine, 13 yıl hapis cezasına hükmedilerek eksik ceza tayini yasaya aykırı ise de, aleyhe temyiz bulunmadığından bu husus bozma nedeni yapılmamıştır.
+2- Toplanan deliller karar yerinde incelenip, sanık ..’in mağdur ..’ı öldürmeye teşebbüs ve 6136 sayılı Yasaya aykırılık suçlarının sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suçlarının niteliği tayin, cezayı azaltıcı bir sebep bulunmadığı takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre verilen hükümlerde eleştiri nedeni dışında isabetsizlik görülmemiş olduğundan, sanık ve müdafiinin suç vasfına, tahrikin varlığına, takdiri indirimin ve CMK’nun 231. maddesinin uygulanması gerektiğine ve sair nedenlere ilişen ve yerinde görülmeyen temyiz itirazlarının reddiyle, hükümlerin tebliğnamedeki düşünce gibi ONANMASINA, tayin olunan cezanın miktarı ve tutuklu kaldığı süre dikkate alınarak sanık müdafiinin tahliye talebinin reddine, 18/03/2015 gününde oybirliği ile karar verildi.
