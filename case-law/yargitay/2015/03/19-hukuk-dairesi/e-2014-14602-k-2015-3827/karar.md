@@ -1,0 +1,8 @@
+19. Hukuk Dairesi 2014/14602 E. , 2015/3827 K.
+
+"İçtihat Metni"
+Asıl ve birleşen dosya davacısı....Metal Madencilik İnş. San.ve Tic. Ltd. Şti.vek. Av. ... ile davalı ... Metal Boru Profil Nakliye İnş. Taah. San.ve Tic. Ltd. Şti., birleşen dosya davalıları 1-.... Factoring Hizmetleri A.Ş.vek. Av. ..., 2-....Bankası TAO .... Şube Müdürlüğü vek. Av. ..., 3-.... Bankası A.Ş. ... Şube Müdürlüğü vek. Av. ...., 4-.... Bankası A.Ş. ... Şube Müdürlüğü (temlik eden) Vera Varlık Yönetim A.Ş.(temlik alan) vek. Av. ... aralarındaki menfi tespit davası hakkında İstanbul (Kapatılan) 37. Asliye Ticaret Mahkemesinden verilen 22.04.2014 gün ve 2014/71 E.-2014/82 K.sayılı hükmün birleşen dosya davalısı ...... Factoring Hizm. A.Ş.vekilince duruşmalı, birleşen dosya davalısı temlik alan ...vekilince duruşmasız olarak temyiz edilmesi üzerine ilgililere çağrı kağıdı gönderilmişti. Belli günde taraflardan kimse gelmemiş olduğundan, incelemenin evrak üzerinde yapılmasına karar verildikten ve temyiz dilekçesinin süresinde olduğu anlaşıldıktan sonra dosya incelendi, gereği konuşulup düşünüldü.
+
+- K A R A R -
+
+Hükmü temyiz eden ve temyiz dilekçesi dosyada bulunan birleşen dosya davalısı ...Varlık Yönetim A.Ş.(temlik alan) vekilinin temyiz dilekçesi temyiz defterine kaydedilmiş ise de, harçtan muaf olmayan anılan birleşen dosya davalısının temyiz harcını yatırdığına dair bilgi ve belge bulunmadığından temyiz harcının yatırılması için muhtıra çıkarılarak HUMK'un 434/3 maddesi uyarınca işlem yapıldıktan sonra sonucuna göre dosyanın gönderilmesi için yerel mahkemesine GERİ ÇEVRİLMESİNE, 18.03.2015 gününde oybirliğiyle karar verildi.
