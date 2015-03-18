@@ -1,0 +1,9 @@
+13. Hukuk Dairesi 2015/5320 E. , 2015/8728 K.
+
+"İçtihat Metni"... vekili avukat ... ile ... vekili avukat ... aralarındaki dava hakkında Kayseri 3. Tüketici Mahkemesinden verilen 03/12/2014 gün ve 2014/568-2014/429 sayılı hükmün davalı avukatı tarafından temyiz edilmesi üzerine dosya incelendi gereği konuşuldu.
+KARAR
+Davacı, Talas İlçe Tüketici Hakem Heyeti kararının iptali ile 1963TL nin yasal faiziyle birlikte davalıdan tahsilini istemiştir.
+Davalı davanın reddini dilemiştir.
+Mahkemece davanın kabulüne karar verilmiş, hüküm davalı tarafından temyiz edilmiştir.
+Dava, 6502 Sayılı Tüketicinin Korunması Hakkındaki Kanun’un 70. maddesi gereğince Tüketici Hakem Heyeti tarafından verilen kararın iptali isteğine ilişkindir. Anılan Yasa’nın 68/1.maddesi uyarınca “Değeri ikibin Türk Lirasının altında bulunan uyuşmazlıklarda ilçe tüketici hakem heyetlerine, üçbin Türk lirasının altında bulunan uyuşmazlıklarda il tüketici hakem heyetlerine, büyükşehir statüsünde bulunan illerde ise ikibin TL ile üçbin TL arasındaki uyuşmazlıklarda il tüketici hakem heyetlerine başvuru zorunludur.” Bu değerlerin üzerindeki uyuşmazlıklar için tüketici hakem heyetlerine başvuru yapılamaz.” Aynı Yasa’nın 70/5. maddesi uyarınca “tüketici hakem heyeti kararlarına karşı yapılan itiraz üzerine tüketici mahkemesinin vereceği kararın kesin olduğu” belirtilmiştir. Mahkemece yukarda belirtilen parasal değerlerin altındaki uyuşmazlıkla ilgili, Yasanın 70/4. maddesi gereğince yapılan inceleme sonucu verilen karar kesin olup bu karara karşı tarafların temyiz hakkı bulunmamaktadır. Bu nedenle temyiz dilekçesinin reddine karar verilmesi gerekmiştir.
+SONUÇ:Yukarıda açıklanan nedenlerle davalının temyiz dilekçesinin REDDİNE, peşin alınan 27,70 Tl harcın istek halinlde iadesine, 18/03/2015 gününde oybirliğiyle karar verildi.
