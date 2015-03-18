@@ -1,0 +1,7 @@
+22. Hukuk Dairesi 2015/5431 E. , 2015/10632 K.
+
+"İçtihat Metni"MAHKEMESİ :İş Mahkemesi
+
+Y A R G I T A Y K A R A R I
+
+Mahkemece hükme esas alınan bilirkişi raporunda incelendiği belirtilen davacıların görevlendirilmesine ilişkin "görevlendirilme" başlıklı belgelerin, davacıların bu görevi yapabilmesine ilişkin sağlık açısından sakıncası olmadığına dair sağlık raporlarının ve davacıların hangi mührü hangi tarihler arasında kullandığına dair varsa davalı iş yeri kayıtlarının incelenmesine gerek görüldüğünden eklenerek gönderilmesi için dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 18.03.2015 gününde oybirliğiyle karar verildi.
