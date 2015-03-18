@@ -1,0 +1,12 @@
+11. Hukuk Dairesi 2014/18687 E. , 2015/3764 K.
+
+"İçtihat Metni"MAHKEMESİ : İZMİR FİKRÎ VE SINAÎ HAKLAR HUKUK MAHKEMESİ
+
+Taraflar arasında görülen davada İzmir Fikrî ve Sınaî Haklar Hukuk Mahkemesi’nce bozmaya uyularak verilen 25/09/2014 tarih ve 2014/75-2014/129 sayılı kararın Yargıtayca incelenmesi davacı vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi .... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, müvekkilinin “kafetaryalar, kahvehaneler, kantinler, kokteyl salonu hizmetleri” sınıfında 1997 yılından beri tescilli “....” markasının sahibi olduğunu, davalının bu markaya tecavüz oluşturacak biçimde “.... ...” unvanı altında kafetarya faaliyetinde bulunduğunu, bu eylemin aynı zamanda haksız rekabet oluşturduğunu ileri sürerek, davalının eylemlerinin haksız rekabet ve marka hakkına tecavüz oluşturduğunun tespitine, bu eylemlerin menine, bu eylemlerde kullanılan araç ve gereçlerin imhasına, hükmün ilanına, 10.000 TL maddi, 25.000 TL manevi tazminatın davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
+Davalı vekili, müvekkilinin lisans sözleşmesi ile hak sahibi olduğu “....” markaları altında faaliyet gösterdiğini, bu faaliyetin kafetaryacılık olarak nitelendirilemeyeceğini, restoran hizmeti sunulduğunu, kaldı ki müvekkilinin hak sahibi olduğu markanın kafetaryacılık sınıfında da tescilli olduğunu savunarak, davanın reddini istemiştir.
+Mahkemece bozma ilamına uyularak yapılan yargılama, iddia, savunma, benimsenen bilirkişi raporu ve tüm dosya kapsamına göre, davalının işletmesinin yeni bir restoran çeşidi olan "..." tanımına uyduğu, menüsü ile restoran mutfağını yansıttığı, bu nedenle davalının eyleminde markaya tecavüz ve haksız rekabet bulunmadığı gerekçesiyle, sabit olmayan markaya tecavüzün durdurulması, maddi ve manevi tazminat istemlerinin reddine karar verilmiştir.
+Kararı, davacı vekili temyiz etmiştir.
+Dosyadaki yazılara, mahkemece uyulan bozma kararı gereğince hüküm verilmiş olmasına ve delillerin takdirinde bir isabetsizlik bulunmamasına göre, davacı vekilinin bütün temyiz itirazları yerinde değildir.
+
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacı vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı bakiye 2,50 TL temyiz ilam harcının temyiz edenden alınmasına, 18/03/2015 tarihinde oybirliğiyle karar verildi.
