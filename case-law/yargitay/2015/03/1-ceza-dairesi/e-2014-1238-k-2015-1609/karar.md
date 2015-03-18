@@ -1,0 +1,10 @@
+1. Ceza Dairesi 2014/1238 E. , 2015/1609 K.
+
+"İçtihat Metni"Ağır Ceza Mahkemesi
+SUÇ : Kasten eşini öldürme, 6136 sayılı Kanuna muhalefet, suç delillerini gizleme.
+
+TÜRK MİLLETİ ADINA
+1- Katılanlar .. ve ..’ın sanık .. hakkında 6136 sayılı kanuna muhalefet suçundan açılan kamu davasına katılma ve kurulan hükmü temyiz etmeye yetkileri bulunmadığından, katılanlar ve vekillerinin bu suçtan kurulan hükme yönelik temyiz istemlerinin CMUK'nun 317. maddesi gereğince reddine karar verilmiştir.
+2- Sanık .. hakkında maktül ..'ı kasten öldürme ve 6136 sayılı Kanuna muhalefet suçları ile, sanık .. hakkında suç delillerini gizleme suçundan verilen beraat hükümlerinin incelenmesinde;
+Tüm dosya kapsamına, hayatın olağan akışına, tanık ...'ın 01/06/2011 ve 05/10/2011 tarihli keşif ve raporla doğrulanan ifadelerine, tanık ..'ın 01/06/2011 tarihli ilk anlatımına, sanık ..'in ellerini yıkarken görülmesine, gömleğinin kol bölgelerinde atış artıklarının tespit edilmesine, maktül ..'a ait svaplarda atış artıklarına rastlanılmamasına, savunmanın bu hususlara uygun düşmemesine göre; yeni evli olan maktül ile sanık ..’in arasında geçimsizlik bulunduğu, olay günü sanığın elinde tabanca ile maktülü evin dışından içine doğru kovaladığı, maktülün baş bölgesine bitişik atış mesafesinden bir kez ateş ederek öldürdüğü, suçta kullanılan tabanca ile boş kovanın sanık ..'in kardeşi olan diğer sanık .. tarafından alınarak saklandığı, daha sonra sanıkların babası tarafından jandarmaya teslim edildiği anlaşılan olayda; sanık ..'in eşini kasten öldürme ve 6136 sayılı Kanuna muhalefet suçlarından, sanık ..'ın ise suç delillerini gizleme suçundan cezalandırılmalarına karar verilmesi gerektiği gözetilmeden, delillerin takdirinde yanılgıya düşülerek yazılı biçimde beraatlerine karar verilmesi,
+Bozmayı gerektirmiş olup, katılanlar ve vekilleri ile Cumhuriyet Savcısının temyiz itirazları bu nedenle yerinde görülmüş olduğundan, hükümlerin, tebliğnamedeki düşünceye uygun olarak (BOZULMASINA), 18/03/2015 gününde oybirliği ile karar verildi.
