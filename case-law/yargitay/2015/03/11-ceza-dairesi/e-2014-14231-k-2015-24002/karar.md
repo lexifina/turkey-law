@@ -1,0 +1,10 @@
+11. Ceza Dairesi 2014/14231 E. , 2015/24002 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi ve özel belgede sahtecilik
+HÜKÜM : Sanıkların her iki suçtan ayrı ayrı beraatlerine
+
+5271 sayılı CMK'nun 217. maddesi uyarınca; sanık ...'nın araç kiralamak için arkadaşı sanık ...'ten aldığı sürücü belgesi ile katılanın işlettiği iş yerine gittiği, katılanın bu ehliyetle araç kiralanamayacağını söylemesi üzerine sürücü belgesindeki fotoğrafı çıkartmadan kendine ait fotoğrafını yapıştırarak sözleşme düzenleyerek araç kiraladığı olayda mahkemece bilirkişi raporu, olayın ortaya çıkış şekli, katılandan beklenilen davranış ile sanık savunmalarına itibar edilerek, duruşmadan edindiği kanaate göre delilleri değerlendirip özel belgede sahtecilik suçunun sübutu yönünden vicdani kanıya ulaşamayan mahkemenin takdir ve kabulünde bir isabetsizlik görülmediğinden tebliğnamedeki bozma düşüncesine iştirak edilmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma neticelerine uygun şekilde oluşan inanç ve takdirine incelenen dosya içeriğine göre katılan vekilinin yerinde görülmeyen sair temyiz itirazlarının reddine: ancak;
+Adli emanetin 2012/1002 sırasında kayıtlı iki adet sürücü adayı sağlık raporları aslının sahiplerine iadesi yerine dosyada delil olarak saklanmasına karar verilmesi,
+Yasaya aykırı, katılan vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün 5320 sayılı Yasanın 8. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılama yapılmasını gerektirmeyen bu hususun aynı Yasanın 322. maddesi gereğince düzeltilmesi mümkün bulunduğundan; hüküm fıkrasından emanetteki belgelerin akıbetine ilişkin bölüm tamamen çıkartılarak yerine “Kayseri adli emanetinin 2012/1002 sırasında kayıtlı suça konu bir adet araç kiralama sözleşmesinin dosyada delil olarak saklanmasına, iki adet sürücü adayı sağlık raporlarının ise sahiplerine iadesine” fıkrası eklenmek suretiyle sair yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 18.03.2015 gününde oybirliğiyle karar verildi.
