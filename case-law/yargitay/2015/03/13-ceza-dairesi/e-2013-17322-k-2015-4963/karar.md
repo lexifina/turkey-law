@@ -1,0 +1,22 @@
+13. Ceza Dairesi 2013/17322 E. , 2015/4963 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık, konut dokunulmazlığını ihlal, mala zarar verme
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+A-Sanık ... hakkında katılan ... ve müşteki ...’e yönelik mala zarar verme suçlarından kurulan hükümler ile sanıklar ..., ... ve ... hakkında katılan ...’ya yönelik mala zarar verme suçundan kurulan hükümlerin incelenmesinde;
+Hükmolunan cezanın miktar ve türüne göre; 21/07/2004 tarihinde yürürlüğe giren 5219 sayılı Kanunun 3-B maddesiyle değişik 1412 sayılı CMUK’nun 305/1.maddesi gereğince hüküm tarihine göre temyizi olanaklı olmadığından sanık ... ile sanıklar ..., ... ve ... müdafiilerinin temyiz isteğinin 5320 sayılı Yasanın 8/1.maddesi yollamasıyla 1412 sayılı CMUK'nun 317.maddesi gereğince tebliğnameye uygun olarak REDDİNE,
+B-Sanık ... ile sanıklar ..., ... ve ... hakkında müşteki ...’ya yönelik eylemleri nedeniyle kurulan hükümlerin incelenmesinde;
+5271 sayılı CMK'nın 231. maddesine göre hükmün açıklanmasının geri bırakılmasına ilişkin kararların itiraz yasa yoluna tabi olduğunun anlaşılması nedeniyle aynı kanunun 264. maddesi uyarınca itiraz mahiyetinde kabul edilmesi gereken temyiz talebinin merciince değerlendirmek üzere, incelenmeksizin mahalline iadesi için Yargıtay Cumhuriyet Başsavcılığı'na İADESİNE,
+C-Sanık ... hakkında müşteki ....’e yönelik hırsızlık eylemi nedeniyle kurulan hükmün incelenmesinde;
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre sanık ...’ın temyiz itirazı yerinde görülmemiş olduğundan reddiyle, usul ve kanuna uygun bulunan hükmün tebliğnameye uygun olarak ONANMASINA,
+D-Sanık ... hakkında katılan ...‘ya yönelik hırsızlık ve konut dokunulmazlığını ihlal eylemleri ile müşteki ...’e yönelik konut dokunulmazlığını ihlal eylemi nedeniyle, sanıklar ..., ... ve ... hakkında katılan ...’ya yönelik hırsızlık ve konut dokunulmazlığını ihlal eylemleri nedeniyle kurulan hükümlerin incelenmesinde;
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre; suçların sanıklar tarafından işlendiğini kabulde ve nitelendirmede usul ve yasaya aykırılık bulunmadığı anlaşılmış, diğer temyiz itirazları da yerinde görülmemiştir.
+Ancak;
+1-Katılan ...’ya yönelik hırsızlık suçundan kurulan hükümlerde, sanıklardan ...’ın yakalandığında hırsızlık suçuna konu eşyalardan 1 adet cep telefonu ile 1 adet kurusıkı tabancayı sakladığı yeri göstermek suretiyle, aynı şekilde sanıklardan ...’in de yakalandığında suça konu eşyalardan 1 adet dijital fotoğraf makinesini sakladığı yeri emniyet görevlilerine göstermek suretiyle katılan ... ile aynı evde birlikte ikamet eden kardeşi diğer katılan ...’ya iadesini sağlayarak katılanların zararlarını kısmen giderdiklerinin anlaşılması karşısında , katılanların yapılan kısmi iadeye rızalarının bulunup bulunmadığı sorularak 5237 sayılı TCK’nın 168. maddesi kapsamında sanıklar hakkında değerlendirme yapılması zorunluluğunun gözetilmemesi,
+2-Katılan ... ve müşteki ....’e yönelik konut dokunulmazlığını ihlal suçundan kurulan hükümlerde, sanıkların adli sicil kaydından sabıkasız olduklarının anlaşılmasına, suçun niteliği gereği katılan ve müştekinin oluşan herhangi bir zararının bulunmamasına göre, sanıklar hakkında “ katılanın zararını gidermedikleri ” şeklindeki hatalı gerekçe ile hükmün açıklanmasının geri bırakılmasına yer olmadığına karar verilmesi ,
+3-Sanık ... hakkında konut dokunulmazlığını ihlal suçlarından kurulan hükümlerde, kısa süreli hapis cezası ertelenen sanık hakkında 5237 sayılı TCK'nın 53/4. maddesine aykırı olarak 53.maddenin uygulanmasına karar verilmesi,
+4-Kabule göre de,
+Sanıklar ..., ... ve ... hakkında konut dokunulmazlığını ihlal suçundan kurulan hükümlerde, sanıkların suç tarihinde 18 yaşını tamamlamamış olması ve daha önce hapis cezasına mahkum edilmediklerin anlaşılması karşısında; 5237 sayılı TCK’nın 50/3. maddesi gereğince, hükmedilen kısa süreli hapis cezasının aynı Kanunun 50/1. maddesinde öngörülen seçenek yaptırımlardan birine çevrilmesinde zorunluluk bulunduğunun gözetilmemesi,
+Bozmayı gerektirmiş, sanık ... ile sanıklar ..., ... ve ... müdafiilerinin temyiz itirazları bu bakımdan yerinde görülmüş olduğundan, hükümlerin açıklanan nedenle tebliğnameye kısmen aykırı olarak BOZULMASINA,18/03/2015 gününde oybirliğiyle karar verildi.
