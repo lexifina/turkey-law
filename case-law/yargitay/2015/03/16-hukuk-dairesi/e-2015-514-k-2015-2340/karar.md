@@ -1,0 +1,8 @@
+16. Hukuk Dairesi 2015/514 E. , 2015/2340 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+DAVA TÜRÜ : KADASTRO
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında ...... Köyü çalışma alanında bulunan 102 ada 359, 360, 111 ada 3, 4 parsel sayılı sırasıyla 18.324.49, 21.520.29, 4.735.12 ve 5.388.60 metrekare yüzölçümündeki taşınmazlar devletin hüküm ve tasarrufu altında bulunan yerlerden olması nedeniyle Hazine adına, 103 ada 2 parsel sayılı 3.314,15 metrekare yüzölçümündeki taşınmaz irsen intikal, taksim ve kazandırıcı zamanaşımı zilyetliği nedeniyle ......... adına tespit edilmiştir. Davacı ... ve arkadaşları, miras yoluyla gelen hakka ve kazandırıcı zamanaşımı zilyetliğine dayanarak dava açmışlardır. Yargılama sırasında ............ mirasçıları davaya dahil edilmiştir. Mahkemece yapılan yargılama sonunda davanın reddine, çekişmeli 102 ada 359 ve 360, 111 ada 3 ve 4 parsel sayılı taşınmazların tespit gibi tescillerine, çekişmeli 103 ada 2 parsel sayılı taşınmazın tespitinin iptali ile eşit hisseyle ............ mirasçıları adlarına tesciline karar verilmiş; hüküm, davacı ... vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı bakiye temyiz karar harcının temyiz edenden alınmasına, 18.03.2015 gününde oybirliği ile karar verildi.
