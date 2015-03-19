@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2015/2832 E. , 2015/8527 K.
+
+"İçtihat Metni"Bina içinde muhafaza altına alınmış olan eşya hakkında hırsızlık ve konut dokunulmazlığını ihlal suçlarından sanık ...'in yapılan yargılanması sırasında; İzmir 12. Ağır Ceza Mahkemesiyle İzmir 16. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve İzmir 12. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen İzmir 16. Asliye Ceza Mahkemesinin 16/06/2014 gün ve 2014/488 E. 2014/423 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 19/03/2015 tarihinde oybirliğiyle karar verildi.
