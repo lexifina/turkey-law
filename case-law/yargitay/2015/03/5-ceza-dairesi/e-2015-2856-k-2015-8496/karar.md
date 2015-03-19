@@ -1,0 +1,3 @@
+5. Ceza Dairesi 2015/2856 E. , 2015/8496 K.
+
+"İçtihat Metni"Dolandırıcılık, iftira, hakaret ve tehdit suçlarından müşteki sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; Devrek Asliye Ceza Mahkemesiyle Zonguldak 1. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosyaya ilişkin düzenlenen Yargıtay C.Başsavcılığının 02/02/2015 tarih ve 5-2014/332524 sayılı tebliğnamesinde görüş bildirilmediği anlaşıldığından açıklanan noksanlık giderilmek üzere, incelenmeyen dosyanın Yargıtay C.Başsavcılığına TEVDİİNE, 19/03/2015 tarihinde oybirliğiyle karar verildi.
