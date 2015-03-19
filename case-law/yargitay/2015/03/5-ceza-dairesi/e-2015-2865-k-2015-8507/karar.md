@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2015/2865 E. , 2015/8507 K.
+
+"İçtihat Metni"Parada sahtecilik suçundan sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; Giresun Ağır Ceza Mahkemesiyle Trabzon 1. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Giresun Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Trabzon 1. Ağır Ceza Mahkemesinin 13/05/2014 gün ve 2014/94 E. 2014/96 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 19/03/2015 tarihinde oybirliğiyle karar verildi.
