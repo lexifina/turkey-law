@@ -1,0 +1,10 @@
+12. Hukuk Dairesi 2015/3786 E. , 2015/6578 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının onanmasını mutazammın 11.12.2014 tarih ve 2014/24847-30154 sayılı daire ilamının müddeti içinde tashihen tetkiki alacaklı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Sair karar düzeltme itirazları yerinde değil ise de;
+Genel haciz yoluyla ilamsız takipte borçlu tarafından geçimini temin ettiği taşınmazları üzerine konulan haczin kaldırılması talep edilmiş, mahkemece şikayetin kabulüne karar verilmiştir.
+... Bankası 5411 Sayılı Bankalar Kanunu'nun 140. maddesi uyarınca harçtan muaf olduğu halde mahkemece harçla sorumluluğuna hükmedildiği ve kararın Dairemizce onandığı, onamaya ilişkin Dairemiz ilamında da temyiz harcı alınmasına karar verildiği görülmüştür.
+Bu durumda yukarıda anılan yasa maddesi uyarınca harçtan muaf olan alacaklı ... Bankası A.Ş'den harç alınması isabetsiz olup, mahkeme kararının bu nedenle bozulması gerekmekle beraber anılan yanlışlığın giderilmesi yeniden yargılama yapılmasını zorunlu kılmadığından kararın düzeltilerek onanması yoluna gidilmesi gerekirken onandığı anlaşılmakla alacaklının karar düzeltme isteminin kısmen kabulü gerekmiştir.
+SONUÇ: Alacaklının karar düzeltme isteminin kısmen kabulü ile Dairemizin 11.12.2014 tarih ve 2014/24847-30154 sayılı onama ilamının "alınması gereken 25,20 TL temyiz harcından, evvelce alınan harç varsa mahsubu ile eksik harcın temyiz edenden tahsiline," ilişkin kısmı ile Ödemiş İcra Hukuk Mahkemesi’nin 24.06.2014 tarih ve 2014/14-162 sayılı kararının hüküm bölümünün “3” nolu bendinde yer alan “40,70TL Harç” ve aynı bentte yer alan “olmak üzere toplam 601.20TL” ibarelerinin karar metninden çıkarılmasına, mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366. ve HUMK'nun 438. maddeleri uyarınca (ONANMASINA), 19.03.2015 gününde oybirliği ile karar verildi.
