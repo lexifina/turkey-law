@@ -1,0 +1,10 @@
+2. Ceza Dairesi 2014/4678 E. , 2015/5849 K.
+
+"İçtihat Metni"Tebliğname No : 2 - 2012/299694
+MAHKEMESİ : Ankara 3. Asliye Ceza Mahkemesi
+TARİHİ : 27/09/2012
+NUMARASI : 2012/795 (E) ve 2012/1023 (K)
+SUÇ : Hırsızlık, konut dokunulmazlığını bozma, mala zarar verme
+
+Dosya incelenerek gereği düşünüldü;
+Yapılan duruşmaya, toplanan delillere, gerekçeye, hakimin kanaat ve takdirine göre temyiz itirazları yerinde olmadığından reddiyle hükmün istem gibi ONANMASINA, 19/03/2015 gününde oybirliğiyle karar verildi.
