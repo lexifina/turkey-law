@@ -1,0 +1,9 @@
+16. Hukuk Dairesi 2014/14369 E. , 2015/2492 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+DAVA TÜRÜ : KADASTRO
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında .... Köyü çalışma alanında bulunan temyize konu 104 ada 24 parsel sayılı 10.167,04 metrekare yüzölçümündeki taşınmaz tapu kaydı nedeniyle davalı Hazine adına tespit edilmiştir. Davacı ..., irsen intikal ve kazandırıcı zamanaşımı zilyetliğine dayanarak dava açmıştır. Mahkemece verilen önceki tarihli hüküm, Yargıtayca "3402 sayılı Yasa'nın 1. maddesi gereğince kadastro hakiminin, çekişmeli taşınmazın tamamı hakkında doğru, açık ve infazı kabil hüküm kurmak zorunluluğuna" değinilerek bozulmuştur. Mahkemece bozma ilamına uyularak yapılan yargılama sonunda davanın kısmen kabulü ile çekişmeli 104 ada 24 parsel sayılı taşınmazın ekli fen bilirkişi raporunda (C) harfi ile gösterilen 287,36 metrekarelik kısmı, (D) harfi ile gösterilen 191,83 metrekarelik kısmının kadastro tespitinin iptali ile aynı adanın birbirini takip eden son parsel numarası verilerek davacı ... adına tapuya kayıt ve tesciline, çekişmeli 104 ada 24 parsel sayılı taşınmazın geriye kalan ve ekli raporda (A) ve (B) harfleri ile gösterilen 9.687,83 metrekare yüzölçümündeki bölümünün kadastro tespiti gibi tapuya kayıt ve tesciline karar verilmiş; hüküm, davalı Hazine vekili tarafından temyiz edilmiştir.
+Dosya içeriğine ve mahkemece uyulan bozma kararı gereğince hüküm verilmiş olmasına göre yerinde görülmeyen bütün temyiz itirazlarının reddi ile usul ve yasaya uygun bulunan hükmün ONANMASINA, Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, 19.03.2015
+gününde oybirliği ile karar verildi.
