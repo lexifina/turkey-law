@@ -1,0 +1,14 @@
+10. Hukuk Dairesi 2014/27552 E. , 2015/5233 K.
+
+"İçtihat Metni"Mahkemesi : İş Mahkemesi
+
+Dava, hizmet tespiti istemine ilişkindir.
+Mahkemece, ilâmında belirtilen gerekçelerle davanın kısmen kabulüne karar verilmiştir.
+Hükmün, davalılar vekilleri tarafından temyiz edilmesi üzerine, temyiz isteklerinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ...... tarafından düzenlenen raporla dosyadaki kâğıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+1-Dosyadaki yazılara, toplanan delillere ve hükmün dayandığı gerektirici sebeplere göre, davalı vekilinin sair temyiz itirazlarının reddi gerekir.
+2-Yargılama giderleri (hüküm tarihinde yürürlükte bulunan) 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 323. maddesinde sayılarak, ğ bendinde vekâlet ücretine de yer verilmiştir. 29.05.1957 gün ve 4/16 sayılı İçtihadı Birleştirme Kararında da belirtildiği üzere, karşı tarafa yüklenmesi gereken ve yargılama giderlerinden olan vekâlet ücretine, diğer yargılama giderlerinde olduğu gibi mahkemece kendiliğinden (re'sen) hükmedilmesi gerekir.
+Kanunda yazılı hâller dışında, yargılama giderlerinin, aleyhine hüküm verilen taraftan alınmasına karar verilir (HMK m. 326/I). Davada iki taraftan her biri kısmen haklı çıkarsa, mahkeme, yargılama giderlerini tarafların haklılık oranına göre paylaştırır (HMK m. 326/2). Hukuk Muhakemeleri Kanunu'nun 326. maddesinde tarafların kusuru değil, davada haklı çıkma oranları göz önünde tutulmuştur.
+Öte yandan; davada, haksız çıkan tarafta, birden fazla kişi varsa, mahkemece, yargılama harç ve giderleri, davadaki ilgilerine göre bu dava arkadaşları arasında paylaştırılmalıdır.
+Temyize konu eldeki davada; davalı Kurum, işverenle birlikte haksız çıkmış olduğuna göre, yargılama giderlerinin de davalılardan teselsül hükümlerine göre tahsili gerekirken, mahkemece, sadece, davalı işverene yargılama giderinin yükletilmesi, usûl ve yasaya aykırı olup bozma nedenidir.
+Ne var ki; bu aykırılığın giderilmesi, yeniden yargılama yapılmasını gerektirmediğinden, hüküm bozulmamalı, 6100 sayılı Hukuk Muhakemeleri Kanunu'nun geçici 3. maddesi gözetilerek, Hukuk Usûlü Muhakemeleri Kanunu'nun 438. maddesi gereğince düzeltilerek onanmalıdır.
+SONUÇ : Hüküm fıkrasının davacı lehine vekalet ücretine ilişkin (3) nolu bendinde yer alan “davalılardan Mevsim ..... ve ............’nden” sözcüklerinin silinerek, yerine; “davalılardan müştereken ve müteselsilen” sözcüğünün, hükmün yargılama giderlerine ilişkin (5) nolu bendine yer alan “davalılardan......'den” sözcüklerinin silinerek, yerine; “(davalı Kurum harçtan muaf olduğundan 217,87 TL’sinden sorumlu tutulmak üzere) davalılardan müştereken ve müteselsilen” sözcüğünün yazılmasına ve hükmün bu şekliyle DÜZELTİLEREK ONANMASINA, aşağıda yazılı temyiz harcının istem hâlinde davalı......'ye iadesine, 19.03.2015 gününde oybirliğiyle karar verildi.
