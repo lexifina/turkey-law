@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2015/3213 E. , 2015/8530 K.
+
+"İçtihat Metni" Tehdit suçundan sanık ...'un yapılan yargılanması sırasında; Düzce (Kapatılan) 2. Sulh Ceza Mahkemesiyle Bolu (Kapatılan) 1. Sulh Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine, CMK'nın 18/2. maddesi hükmüne ve Düzce (Kapatılan) 2. Sulh Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Bolu (Kapatılan) 1. Sulh Ceza Mahkemesinin 05/05/2014 gün ve 2013/626 E. 2014/324 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, 6545 sayılı Yasa hükümlerine göre işlem yapılmak üzere dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 19/03/2015 tarihinde oybirliğiyle karar verildi.
