@@ -1,0 +1,16 @@
+18. Hukuk Dairesi 2014/22279 E. , 2015/3910 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Dava dilekçesinde, Kamulaştırma Yasasının 4650 Sayılı Yasayla değişik hükümleri uyarınca, ... İli Merkez İlçesi ... Mahallesi 2038 ada 3 parsel sayılı taşınmazın kamulaştırma bedelinin tespiti ve idare adına tescili istenilmiştir. Mahkemece davanın kabulüne karar verilmiş, hüküm taraf vekillerince temyiz edilmiştir.
+
+Y A R G I T A Y K A R A R I
+
+Temyiz istemlerinin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+Mahkemece yaptırılan bilirkişi incelemesi sonucu alınan rapor hüküm kurmaya yeterli değildir.
+Şöyle ki;
+1-Dava konusu taşınmazlar üzerinde kat irtifakı kurulu tamamlanmış ve iskan edilmiş bir yapının bağımsız bölümleridir. Kat irtifaklı bağımsız bölümlerin değeri Kat Mülkiyeti Yasası'nın 46. maddesinin son fıkrası hükmüne göre bulunur. Tamamlanmış ve iskan edilmiş yapılarda da uygulanması gereken 634 sayılı Kat Mülkiyeti Kanunu'nun 46. maddesinin son fıkrası "anataşınmazın arsası ile birlikte kamulaştırılması halinde her bağımsız bölümün kamulaştırma bedeli, bağlantılı bulunduğu arsa payı ile eklentileri de gözönünde tutularak ayrı ayrı takdir olunur" hükmünü getirmiştir. Böyle olunca anayapının arsasına 2942 sayılı Kanunun 11. maddesinin 3. fıkrasının (g) bendi gözönünde tutularak kamulaştırma gününden önce özel amacı olmayan emsal satışlara göre; yapılara da aynı maddenin (h) bendi gereğince Çevre ve Şehircilik Bakanlığı'nca yayımlanmış, kamulaştırma (değerlendirme) tarihindeki resmi birim fiyatları ve yapı maliyet hesaplarını gösteren listelere göre (yıpranma payı da düşülerek) değer verilip, buna göre yukarıda açıklanan ilkeler doğrultusunda arsa ile anayapının (ortak yerleri içerir biçimde) değerleri hesaplandıktan sonra zeminle yapı değerleri toplanıp kamulaştırmaya konu edilen bağımız bölümün tapu kaydında yazılı olan arsa payına oranlanmasıyla o bağımsız bölümün karşılığı kamulaştırma bedeli tespit edilmelidir. Şayet o bağımsız bölümün yapısında değeri etkileyecek özellik ve nitelikte diğer bağımsız bölümlerden farklı ilaveler varsa, bunların da gözönünde tutulması gerekir.
+Yukarıda açıklanan hususlara göre kamulaştırma bedelinin tespiti gerekirken, bu esaslara uygun değerlendirme yapmayan ve dükkanın yapısında değeri etkileyecek özellik ve nitelikte bir ilave bulunup bulunmadığı hususunda bir açıklamaya yer vermeyen ve dükkanın yoğun yerleşim ve insan sirkülasyonunun bulunduğu İzmir Caddesine cepheli olması nedeniyle %30 değer artışı uygulayan bilirkişi kurulu raporunun hükme esas alınması,
+2-Mahkemece tespit edilen ve davalılar adına yatırtılan kamulaştırma bedelinin hükümle birlikte davalılara ödenmesine karar verildiğine göre dava tarihinden itibaren dört aylık sürenin bittiği tarihten işletilen faizin karar tarihine kadar olacağının hükümde gösterilmemiş olması,
+Doğru görülmemiştir.
+Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA, temyiz peşin harçlarının istek halinde temyiz edenlere iadesine, 19.03.2015 gününde oybirliğiyle karar verildi.
