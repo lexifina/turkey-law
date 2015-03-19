@@ -1,0 +1,8 @@
+13. Ceza Dairesi 2015/4668 E. , 2015/4972 K.
+
+"İçtihat Metni"
+Hükümlü ... hakkında hırsızlık suçundan yapılan duruşma sonunda, mahkumiyetine ilişkin ...4. Asliye Mahkemesince verilen 25.06.2013 tarih 2012/1024 esas 2013/344 karar sayılı hükmün, hükümlü müdafiinin temyizi üzerine Dairemizin 25.09.2014 tarih ve 2014/26579 esas 2014/26904 karar sayılı ilamı ile oy birliği ile hükümlü müdafiinin temyiz isteminin süresinden sonra yapıldığından bahisle reddine karar verilmesi üzerine, Yargıtay Cumhuriyet Başsavcılığı’nın 18.02.2015 tarih ve 2014/395026 sayılı yazısı ile hükümlü müdafiinin temyiz dilekçesi üzerindeki hakim havalesinin sehven 04.07.2013 yazıldığı, UYAP kayıtlarının incelenmesinde müdafiinin temyizinin 01.07.2013 olduğu bu itibarla temyizini reddi kararı kaldıralarak hükmün esastan incelenerek onanmasına karar verilmesi yönündeki itiraz talebi üzerine dairemize gönderilen dosya 6352 sayılı Yasanın 99. maddesi uyarınca itirazla ilgili yeniden değerlendirme yapılmak üzere okunarak gereği görüşülüp düşünüldü:
+TÜRK MİLLETİ ADINA
+
+Yargıtay Cumhuriyet Başsavcılığı’nın 18.02.2015 tarih ve 2014/395026 sayılı itiraz istemi yerinde görülmüş olduğundan Dairemizin 25.09.2014 tarih ve 2014/26579 esas 2014/26904 karar sayılı hükümlü ... hakkında hırsızlık suçundan kurulan hükme yönelik hükümlü müdafiinin temyiz isteminin reddi kararı kaldırılarak yeniden yapılan incelemede;
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre hükümlü ... müdafiinin temyiz itirazı yerinde görülmemiş olduğundan reddiyle usul ve kanuna uygun bulunan hükmün isteme uygun olarak ONANMASINA, 19.03.2015 gününde oybirliğiyle karar verildi.
