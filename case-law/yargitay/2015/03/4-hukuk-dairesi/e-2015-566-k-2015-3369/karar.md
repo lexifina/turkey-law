@@ -1,0 +1,12 @@
+4. Hukuk Dairesi 2015/566 E. , 2015/3369 K.
+
+"İçtihat Metni"MAHKEMESİ : Gaziantep 1. Asliye Hukuk Mahkemesi
+TARİHİ : 21/10/2014
+NUMARASI : 2011/960-2014/964
+
+Davacı A.. G.. vekili Avukat İbrahim tarafından, davalı M.. B.. aleyhine 14/12/2011 gününde verilen dilekçe ile maddi ve manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne dair verilen 21/10/2014 günlü kararın Yargıtay’ca incelenmesi davalı vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dava, yaralanma nedeniyle uğranılan maddi ve manevi zararın ödetilmesi istemine ilişkindir. Mahkemece istem kısmen kabul edilmiş; karar, davalı M.. B.. vekili tarafından temyiz edilmiştir.
+Davacı vekili müvekkilinin, Endüstri Meslek Lisesi Ahşap Teknoloji bölümü öğrencisi iken, öğretmeni tarafından daire testerede masa parçası kesmesinin istenmesi sonucu sol elinden yaralandığını, alınan maluliyet raporuna göre tüm vücut fonksiyon kaybının % 15 olduğunu belirterek müvekkilinin uğradığı maddi ve manevi zararlarının davalı tarafça giderilmesi isteminde bulunmuştur.
+Davalı M.. B.. bir kamu tüzel kişiliği olup, kural olarak, eylem ve işlemleri kamusal nitelik taşır. Dava konusu olayda, istemin ileri sürülüş ve olayın gerçekleşme biçimine göre davanın anılan davalıya yöneltilmesinin nedeni de davalı idarenin hizmet kusurundan doğan zararın ödetilmesi istemidir. Görevin hiç veya gereği gibi yerine getirilmemesi hizmet kusuru niteliğindedir. İdarenin hizmet kusurundan doğan zararlardan dolayı 2577 sayılı İdari Yargılama Usulü Yasası’nın 2/1-b maddesi gereğince bu tür istemlerin tam yargı davası olarak idari yargı yerinde açılacak davada ileri sürülmesi gerekir. Görev sorunu, kamu düzenine ilişkin olup açıkça veya hiç ileri sürülmese de yargılamanın her aşamasında mahkemelerce kendiliğinden gözetilir.
+Mahkemece açıklanan olgular gözetilerek, yargı yolu bakımından mahkemenin görevsizliği nedeniyle dava dilekçesinin reddine karar verilmesi gerekirken, işin esası incelenerek yazılı şekilde karar verilmiş olması usul ve yasaya uygun düşmediğinden kararın bozulması gerekmiştir.
+SONUÇ: Temyiz edilen kararın yukarıda gösterilen nedenle BOZULMASINA, bozma nedenine göre davalının diğer temyiz itirazlarının incelenmesine şimdilik yer olmadığına 19/03/2015 gününde oybirliğiyle karar verildi.
