@@ -1,0 +1,7 @@
+8. Ceza Dairesi 2014/37506 E. , 2015/14775 K.
+
+"İçtihat Metni"
+6136 sayılı Yasaya aykırılık, kasten yaralama ve genel güvenliği kasten tehlikeye sokacak şekilde silahla ateş etme suçlarından sanık ... hakkında 16.10.2008 tarihli verilen hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırı- larak hükmün açıklanmasına ve 6136 sayılı Yasanın 13/1. 5237 sayılı TCK.nun 86/2 ve 170/1-c madde ve fıkraları uyarınca hükümlülüğüne ve kasten yaralama suçundan verilenen cezanın ertelenmesine dair;.. Asliye Ceza Mahkemesinin 14.11.2013-10.12.2013 gün ve 2013/135 esas, 2013/250 karar, 2013/250 ek karar sayılı hükümlerin süresi içinde Yargıtay'ca incelenmesi Cumhuriyet Savcısı ile sanık tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+Gereği görüşülüp düşünüldü:
+UYAP ortamından alınan nüfus kayıt örneğine göre sanığın hükümden sonra 04.04.2014 tarihinde vefat ettiğinin belirtilmesi karşısında; bu husus araştırılarak, 5237 sayılı TCK.nun 64. maddesi gereğince sanığın hukuki durumun değerlendiril- mesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, Cumhuriyet Savcısının ve sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan sair yönleri incelenmeksizin hükümlerin 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi gereğince (BOZULMASINA), 18.03.2015 gününde oybirliğiyle karar verildi.
