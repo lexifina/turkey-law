@@ -1,0 +1,14 @@
+10. Hukuk Dairesi 2014/23796 E. , 2015/5129 K.
+
+"İçtihat Metni"Mahkemesi : İş Mahkemesi
+
+Dava,...sigortasına giriş tarihinin Türkiye’de sigorta başlangıcı olarak kabul edilmesi gerektiğinin istemine ilişkindir.
+Mahkemece, ilamında belirtildiği şekilde davanın kabulüne karar verilmiştir.
+Hükmün, davalı Kurum vekili tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ....... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+1-Dosyadaki yazılara, toplanan delillere ve hükmün dayandığı gerektirici sebeplere göre davalı Kurum vekilinin sair temyiz itirazlarının reddi gerekir.
+2-5754 sayılı Kanun ile 3201 sayılı Kanunun 5.maddesine 4.fıkra hükmü olarak eklenen ek fıkra ile de; “Yurtdışı hizmet borçlanmasına ait süreler 5510 sayılı ..... ve........Kanununa göre hangi sigortalılık haline göre geçmiş sayılacağının belirlenmesinde; Türkiye’de sigortalılıkları varsa, borçlanma talep tarihindeki en son sigortalılık haline göre, sigortalılıkları yoksa, aynı Kanunun 4 üncü maddesinin birinci fıkrasının (b) bendi kapsamında geçmiş sigortalılık süresi olarak kabul edilir.” hükmü getirilmiştir.
+Anılan 5754 sayılı Yasa ile, 3201 sayılı Yasada yapılan değişiklikler ve getirilen ek düzenlemelere birlikte bakıldığında; başvurulacak kuruluşların belirlenmesinde, eski 3.maddede öngörülen değişik hallerden tümüyle vazgeçilmiş ve sadece; Türkiye’de sigortalılıkları varsa, borçlanma talep tarihindeki en son sigortalılık haline göre, sigortalılıkları yoksa, aynı Kanunun 4 üncü maddesinin birinci fıkrasının (b) bendi kapsamında geçmiş sigortalılık süresi olarak değerlendirileceği öngörülmüştür. Yasanın bu açık hükmü karşısında, artık borçlanılan sürelerin, mülga diğer sosyal güvenlik kanunları kapsamında bir sigortalılık süresi olarak değerlendirilmesi imkanı ortadan kalkmıştır. Yani,Türkiye’de hiçbir sosyal güvenlik kuruluşuna tabi çalışması bulunmayan kişilerin, 3201 sayılı Yasaya dayalı borçlanma sürelerinin 5510 sayılı Yasanın 4/I-b kapsamında sigortalılık süresi olarak değerlendirilmesi yasal bir zorunluluk haline gelmiştir.
+Somut olayda; mahkemece, davacının, Türkiye’deki sigortalılık hali araştırılıp ve buna göre 3201 sayılı Yasa kapsamında yapılan borçlanma işlemine istinaden Alman rant sigortasına giriş tarihinin, 5510 sayılı Kanunun 4/1-a ya da 4/1-b maddesi kapsamında bir sigortalılık başlangıç tarihi olup olmadığı irdelenmeden, yazılı şekilde karar verilmiştir.
+Mahkemece, bu maddi ve hukuki olgular göz önünde tutulmaksızın, eksik inceleme ve araştırmayla yazılı şekilde hüküm kurulması usul ve yasaya aykırı olup bozma nedenidir.
+O hâlde, davalı Kurum vekilinin bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ: Yukarıda açıklanan nedenlerle temyiz edilen hükmün BOZULMASINA, 19.03.2015 gününde oybirliği ile karar verildi.
