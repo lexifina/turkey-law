@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2015/2833 E. , 2015/8526 K.
+
+"İçtihat Metni"Uyuşturucu madde kullanımını kolaylaştırmak suçundan sanık ...'in yapılan yargılanması sırasında; Ödemiş Ağır Ceza Mahkemesiyle Bayındır Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine, CMK'nın 225/1. maddesi hükmüne ve Ödemiş Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Bayındır Asliye Ceza Mahkemesinin 06/12/2013 gün ve 2013/420 E. 2013/554 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 19/03/2015 tarihinde oybirliğiyle karar verildi.
