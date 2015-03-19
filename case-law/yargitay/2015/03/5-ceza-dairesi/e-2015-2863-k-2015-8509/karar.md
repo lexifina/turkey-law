@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2015/2863 E. , 2015/8509 K.
+
+"İçtihat Metni"Bilişim sistemindeki verileri bozma, yok etme, erişilmez kılma ve sisteme veri yerleştirme suçundan sanık ...'in yapılan yargılanması sırasında; Bakırköy 21. Asliye Ceza Mahkemesiyle Bartın Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Bakırköy 21. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Bartın Asliye Ceza Mahkemesinin 10/03/2014 gün ve 2014/162 E. 2014/151 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 19/03/2015 tarihinde oybirliğiyle karar verildi.
