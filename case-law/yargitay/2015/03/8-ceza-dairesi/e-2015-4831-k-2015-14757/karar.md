@@ -1,0 +1,8 @@
+8. Ceza Dairesi 2015/4831 E. , 2015/14757 K.
+
+"İçtihat Metni"MAHKEMESİ : Asliye Ceza Mahkemesi
+SUÇ : 6136 sayılı Yasaya aykırılık
+HÜKÜM : Hükümlülük ve müsadere
+
+Gereği görüşülüp düşünüldü:
+Hükmün, suça konu olup müsadere edilen silahın ruhsat sahibi olduğu iddia edilen ...’a tebliğ edildiğine ilişkin bir belgeye rastlanılmadığından, varsa dosyasına konulması, aksi halde gıyabi hükmün CMK.nun 34/2. madde ve fıkrasında belirtilen başvurulabilecek kanun yolu, süresi, mercii ve şekli de belirtilmek suretiyle yöntemine uygun olarak tebliği sağlanıp belgesi ve temyiz edilmesi halinde dilekçesi de eklenip ek tebliğname düzenlendikten sonra iadesi, temyiz edilmemesi halinde ise sanığın temyizine hasren inceleme yapılmak üzere dosyanın geri gönderilmesi için 21.01.2015 tarihinde Yargıtay Cumhuriyet Başsavcılığına tevdiine karar verildiği, ruhsat sahibinin 13.05.2013 tarihinde vefat ettiğini belirten nüfus kayıt örneğinin evraka eklenerek dos yanın gönderildiği anlaşılmış ise de; hükmün yasal mirasçılarına tebliğ edildiğine ilişkin herhangi bir belgeye rastlanılmadığından, varsa dosyasına konulması, aksi halde gıyabi hükmün, ruhsat sahibinin yasal mirasçılarına CMK.nun 34/2. madde ve fıkrasında belirtilen başvurulabilecek kanun yolu, süresi, mercii ve şekli de belirtilmek suretiyle yöntemine uygun olarak tebliği sağlanarak tebellüğ belgesi ve temyiz edilmesi halinde dilekçeleri de eklenip ek tebliğname düzenlendikten sonra iadesi, temyiz edilmemesi halinde ise sanığın temyizine hasren inceleme yapılmak üzere dosyanın geri gönderilmesi için Yargıtay Cumhuriyet Başsavcılığına (TEVDİİNE), 19.03.2015 gününde oybirliğiyle karar verildi.
