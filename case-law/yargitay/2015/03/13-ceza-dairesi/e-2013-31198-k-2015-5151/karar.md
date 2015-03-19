@@ -1,0 +1,9 @@
+13. Ceza Dairesi 2013/31198 E. , 2015/5151 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Karşılıksız yararlanma
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Hükme esas alınan 26.11.2011 tarihli bilirkişi raporunda, sanık hakkında beraat kararı verilen ...7. Asliye Ceza Mahkemesinin 2010/748 esas ve 2012/1120 karar sayılı dosyasına konu olayın suç tarihi olan 19.06.2010 ile inceleme konusu dosyanın suç tarihi olan 15.10.2010 tarihindeki endeks değerinin karşılaştırılması yapılmış ve iki tarih arasındaki sürenin 116 günden ibaret olmasına karşın 247 gün olarak belirlenmesi sebebi ile fazla gün üzerinden kaçak tüketim bedeli hesap edilmiş ise de; 116 gün esas alınarak öncelikle yeniden bilirkişiden normal tarifeye göre (vergiler dahil cezasız) kurum zararının belirlenmesine esas olmak üzere rapor aldırılıp, 02.07.2012 tarihinde kabul edilip 28344 sayılı Resmi Gazetede yayımlanan ve 05.07.2012 tarihinde yürürlüğe giren 6352 sayılı Yargı Hizmetlerinin Etkinleştirilmesi Amacıyla Bazı Kanunlarda Değişiklik Yapılması Ve Basın Yoluyla İşlenen Suçlara İlişkin Dava Ve Cezaların Ertelenmesi Hakkındaki Kanunun Geçici 2. maddesinin l. fıkrası uyarınca aynı maddenin 2. fıkrası gereğince, şikayetçi kurumun zararını tazmin etmesi halinde sanık hakkında ceza verilmesine yer olmadığına karar verilmesi gerektiği hususu gözetilerek, sanığa “bilirkişi tarafından tespit edilecek vergiler dahil cezasız kaçak kullanım bedeline ilişkin zarar miktarını gidermesi halinde 6352 sayılı Yasının Geçici 2/2 maddesi gereğince hakkında ceza verilmesine yer olmadığına karar verileceğine” dair bildirimde bulunularak sonucuna göre karar verilmesi gerektiğinin düşünülmemesi,
+Bozmayı gerektirmiş, sanık Nizamettin Güler' in temyiz itirazı bu bakımdan yerinde görülmüş olduğundan, hükmün açıklanan nedenle BOZULMASINA, 19.03.2015 gününde oybirliğiyle karar verildi.
