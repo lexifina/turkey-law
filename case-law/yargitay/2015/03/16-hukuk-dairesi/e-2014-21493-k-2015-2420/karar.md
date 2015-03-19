@@ -1,0 +1,8 @@
+16. Hukuk Dairesi 2014/21493 E. , 2015/2420 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+DAVA TÜRÜ : KULLANIM KADASTROSU
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kullanım kadastrosu sırasında ...... Mahallesi çalışma alanında bulunan 2475 ada 22 parsel sayılı 987,42 metrekare yüzölçümündeki taşınmaz, kadastro tutanağının beyanlar hanesine, 6831 sayılı Yasa'nın 2/B maddesi uyarınca orman sınırları dışına çıkarıldığı ve 1993 tarihinden itibaren .... ile ...’ın fiili kullanımında bulunduğu şerhi yazılarak bahçe vasfıyla Hazine adına tespit edilmiştir. Davacı ..., taşınmazın bir bölümünün kendi fiili kullanımında bulunduğu iddiasına dayanarak dava açmıştır. Yargılama sırasında ..., miras yoluyla gelen hakka dayanarak davaya katılmıştır. Mahkemece yapılan yargılama sonunda davanın kabulüne, çekişmeli taşınmazın tapu kaydının beyanlar hanesine, fen bilirkişi raporunda (A) harfi ile gösterilen 293,89 metrekare yüzölçümündeki bölümün 1998 tarihinden beri ...’in, geri kalan 693,53 metrekare yüzölçümündeki bölümün 1993 yılından beri .... mirasçıları ..., ... ve ...’ın fiili kullanımında bulunduğu şerhinin yazılmasına, diğer hususların tespit gibi Hazine adına tapuya tesciline karar verilmiş; hüküm, davalı ... tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı bakiye temyiz karar harcının temyiz edenden alınmasına, 19.03.2015 gününde oybirliği ile karar verildi.
