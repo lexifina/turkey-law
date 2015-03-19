@@ -1,0 +1,7 @@
+10. Hukuk Dairesi 2014/16681 E. , 2015/5027 K.
+
+"İçtihat Metni"... adına Av. ... ile Sosyal Güvenlik Kurumu Başkanlığı adına Av. Havva Hacınecipoğlu arasındaki dava hakkında ... 19. İş Mahkemesinden verilen 23.01.2014 günlü ve 2012/1153-2014/43 karar sayılı hükmün, davacı avukatı tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Alman Rant Sigortasına giriş tarihinin Türkiye’de sigorta başlangıç tarihi olarak tespiti istemine ilişkin olan davada;
+1-Mahkemenin hüküm tarihi sonrası, 11.09.2014 günlü Resmi Gazetede yayımlanarak yürürlüğe giren 6552 sayılı Kanunla 3201 sayılı Kanunda yapılan değişiklikler üzerine davalı Kurumca çıkarılan 29.09.2014 gün ve 2014/27 sayılı Genelge uyarınca;
+Davacı sigortalının, anılan Genelgede öngörülen düzenlemeler çerçevesinde davalı Kurum’a başvurusunun olup olmadığı; başvurunun bulunması halinde, Kurumca herhangi bir işlem yapılıp yapılmadığı veya ne gibi işlemlerin yapıldığı, giderek sigorta başlangıcına ilişkin davacı istemi hakkında uyuşmazlığın devam ettirilip ettirilmediği hususunun, davalı Kurum’a sorularak alınacak cevap eklendikten;
+2- Davacı sigortalının 3201 sayılı Kanun kapsamında borçlanmasına ilişkin tahakkuk ve ödeme belgeleri dahil tüm belgelerin okunaklı onaylı suretleri davalı Kurumdan celbedilip, dosyaya eklendikten; sonra dosyanın incelenmek üzere gönderilmesi için mahalline GERİ ÇEVRİLMESİNE, 19.03.2015 gününde oybirliğiyle karar verildi.
