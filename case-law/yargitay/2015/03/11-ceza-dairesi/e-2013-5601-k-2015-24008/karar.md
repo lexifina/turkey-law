@@ -1,0 +1,10 @@
+11. Ceza Dairesi 2013/5601 E. , 2015/24008 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : Mahkumiyet
+
+1- Dosya içinde bulunan bilirkişi raporunda özetle; “..belirlenen bulgulara atfen, tetkik konusu sürücü belgesindeki halen mevcut fotoğraf görüntüsü ve kimlik bilgilerinin, evvelce belge yüzeyinde bulunan fotoğraf-imza görüntüsü ve kimlik bilgilerinin silinmelerini müteakip sonradan tahrifen oluşturulmuş oldukları sonucuna varılmıştır.” şeklinde tespite yer verilmiş olunmasına, mahkemece 04.03.2010 tarihli duruşmada yapılan gözlemde “ilk bakışta sahte olduğunun anlaşılmasının mümkün olmadığı, görevli kişilerce dikkatli incelenmesi sonucunda sahte olup olmadığının anlaşılabileceği” denilmesine karşın fotoğraf üzerinde soğuk mühür izi bulunup bulunmadığı konusunda ne raporda nede yapılan gözlemde bir tespitin yapılmadığının anlaşılması karşısında, belgede sahtecilik suçlarında aldatma yeteneğinin bulunup bulunmadığının takdiri hakime ait olduğu cihetle, mahkumiyet hükmünün konusunu oluşturan emanette kayıtlı suça konu sahte sürücü belgesi yeniden celp edilip incelenmek suretiyle özelliklerinin duruşma tutanağına yazılması, iğfal kabiliyetinin bulunup bulunmadığının karar yerinde tartışılması ve belge aslının denetime olanak verecek şekilde dosya içine konulması gerektiği gözetilmeden, eksik inceleme ile yazılı şekilde karar verilmesi,
+2-Temel cezanın belirlenmesi sırasında teşdit gerekçelerinin somut olaya uygun ve denetime olanak verecek biçimde gösterilmemesi suretiyle alt sınırdan ayrılınarak ceza tayin edilmesi,
+3-5237 sayılı Yasanın 53. maddesinin 3. fıkrası uyarınca aynı maddenin 1. fıkrasının c bendinde yer alan hak yoksunluğunun sanığın sadece kendi alt soyu üzerindeki yetkileri açısından koşullu salıverilmeye kadar uygulanabileceği gözetilmeden yazılı şekilde hüküm kurulması,
+Yasaya aykırı, sanıkların temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı, 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nun 321. maddesi uyarınca BOZULMASINA, 19.03.2015 gününde oybirliğiyle karar verildi.
