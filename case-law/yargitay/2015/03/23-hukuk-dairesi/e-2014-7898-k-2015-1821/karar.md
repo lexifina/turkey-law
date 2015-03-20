@@ -1,0 +1,13 @@
+23. Hukuk Dairesi 2014/7898 E. , 2015/1821 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Taraflar arasındaki sıra cetveline şikayetin bozma kararına uyularak yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı şikayetin reddine yönelik olarak verilen hükmün süresi içinde şikayetçi vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+-K A R A R-
+Şikayetçi vekili, sıra cetvelinin birinci sırasında yer alan şikayet olunanın haczinin kanuna uygun satış talebinde bulunulmadığı için düştüğünü, zira şikayet olunan tarafından satışa konu araç üzerine kayden haciz konulduğunu, daha sonra fiilen haciz konulmadığı gibi haczin de borçluya 103 davet kağıdı gönderilerek bildirilmediğini, satış avansının eksik yatırıldığını, ayrıca 03.12.2009 tarihli satış talebinden sonra satışla ilgili dosyada herhangi bir işlem yapılmadığını, bu sebeple satış talebinin usulsüz olduğunu ileri sürerek, 20.12.2012 tarihli sıra cetvelinin iptalini talep ve şikayet etmiştir.
+Şikayet olunan vekili, sıra cetveline konu araç üzerine kayden haciz konulmasının yeterli olduğunu ayrıca fiilen hacze gerek bulunmadığını, müvekkilinin haciz tarihinden sonra bir yıl içinde satış talebinde bulunarak satış avansını da yatırdığını, satış tarihi itibari ile haczin devam ettiğini savunarak, şikayetin reddini istemiştir.
+Mahkemece, şikayetin kabulüne dair verilen kararın şikayet olunan vekili tarafından temyiz edilmesi üzerine Dairemizin 22.10.2013 tarih ve 2013/4997 E., 2013/6418 K. sayılı ilamıyla; şikayet olunan alacaklının süresinde satış talebinde bulunduğu ve şikayet olunanın haczinin, ilk haciz olup, mahkemece, şikayet olunanın haczinin ve satışının ayakta olduğunun kabulü ile şikayetin reddine karar verilmesi gerekirken, yasada öngörülmeyen haczin yenilenmesi gerektiği yolundaki yanılgılı gerekçeye dayalı yazılı şekilde karar verilmesi doğru olmadığı gerekçesiyle karar bozulmuştur.
+Mahkemece, bozma kararına uyularak yapılan yargılama sonunda dosya kapsamına göre; şikayetin reddine karar verilmiştir.
+Kararı, şikayetçi vekili temyiz etmiştir.
+Dosyadaki yazılara, mahkemece uyulan bozma kararı doğrultusunda inceleme yapılıp hüküm verilmiş olmasına, delillerin takdirinde bir isabetsizlik bulunmamasına, bozmanın kapsamı dışında kesinleşmiş olan yönlere ilişkin temyiz itirazları incelenemeyeceğine göre, şikayetçi vekilinin temyiz itirazları yerinde görülmemiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, şikayetçi vekilinin tüm temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenden alınmasına, kararın tebliğinden itibaren 10 gün içerisinde karar düzeltme yolu açık olmak üzere, 20.03.2015 tarihinde oybirliğiyle karar verildi.
