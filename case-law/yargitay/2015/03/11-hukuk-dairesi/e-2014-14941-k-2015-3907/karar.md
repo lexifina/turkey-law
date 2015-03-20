@@ -1,0 +1,12 @@
+11. Hukuk Dairesi 2014/14941 E. , 2015/3907 K.
+
+"İçtihat Metni"MAHKEMESİ : İSTANBUL 2.FİKRÎ VE SINAÎ HAKLAR HUKUK MAHKEMESİ
+
+Taraflar arasında görülen davada ....Fikrî ve Sınaî Haklar Hukuk Mahkemesi’nce verilen 31/05/2012 gün ve 2005/18-2012/104 sayılı kararı onayan Daire’nin 07/05/2014 gün ve 2013/1266-2014/8713 sayılı kararı aleyhinde davalılar vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği görüşülüp düşünüldü:
+Davacı vekili, müvekkilinin dünyaca tanınmış "..." markası ve ilgili şekil, logo, yazı, sözcüklerin hak sahibi olduğunu, davalıların “...” markası altında ticaretini yaptıkları ayakkabılarla müvekkiline ait tescilli "..." markasının ayrılmaz ve ayırt edici parçası ve ayrıca müstakil olarak da tescil ettirilmiş olan yan şerit “form strip” 'in ayırt edilemeyecek kadar benzerini "...." marka bazı model ve ayakkabılar üzerinde kullanmak sureti ile çeşitli şekilde ticaretini yapmakta olup, bu surette halk üzerinde müvekkilinin tescilli markası ile benzerlik teşkil eden bağlantı olduğu ihtimalini uyandıran form ve şekilleri kullanarak müvekkilinin markasının saygınlığını zedeleyecek şekilde iltibasa yol açtıklarını, müvekkilinin tanınmışlığından yararlanarak haksız kazanç sağladıklarını ileri sürerek, marka hakkına tecavüzün tespitine karar verilmesini talep ve dava etmiştir. karar verilmesini talep ve dava etmiştir.
+Davalılar vekili, davanın reddini istemiştir.
+Mahkemece davanın kabulüne dair verilen kararın davalılar vekilince temyizi üzerine karar Dairemizin 07.05.2010 gün 2013/1266 E., 2014/8713 K. sayılı ilamıyla onanmıştır.
+Davalılar vekili bu kez karar düzeltme isteminde bulunmuştur.
+Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre, davalılar vekilinin HUMK’nın 440. maddesinde sayılan hallerden hiçbirisini ihtiva etmeyen karar düzeltme isteğinin reddi gerekir.
+
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davalılar vekilinin karar düzeltme isteğinin HUMK’nın 442. maddesi gereğince REDDİNE, aşağıda yazılı bakiye 05,20 TL karar düzeltme harcının ve 3506 sayılı Yasa ile değiştirilen HUMK'nın 442/3. maddesi hükmü uyarınca takdiren 251,00 TL para cezasının karar düzeltilmesini isteyen davalılardan alınarak hazineye gelir kaydedilmesine, 20/03/2015 tarihinde oybirliğiyle karar verildi.
