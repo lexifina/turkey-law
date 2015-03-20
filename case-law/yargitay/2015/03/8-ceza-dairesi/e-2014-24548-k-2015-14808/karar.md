@@ -1,0 +1,6 @@
+8. Ceza Dairesi 2014/24548 E. , 2015/14808 K.
+
+"İçtihat Metni" 6136 sayılı Yasaya aykırılık suçundan sanık .. hakkında 17.11.2008 tarihli verilen hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldı rılarak hükmün açıklanmasına ve 6136 sayılı Yasanın 13/1. madde ve fıkrası uyarınca hükümlülüğüne dair; . Asliye Ceza Mahkemesinin 06.11.2013 gün, 2013/456 esas, 2013/904 karar sayılı hükmün süresi içinde Yargıtay'ca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava evrakı C.Başsavcılığından tebliğ name ile daireye gönderilmekle incelendi:
+Gereği görüşülüp düşünüldü:
+Hükmün açıklanmasının geri bırakılması kararının kesinleşmesinden son ra hükmün açıklanmasını gerektiren koşulların oluşup oluşmadığının duruşma açılıp sanık duruşmadan haberdar edilerek, hukuki durumun değerlendirilmesi gerektiği gözetil- meden, CMK.nun 231/11. madde ve fıkrasına aykırı olarak sanığa duruşma günü usulüne uygun şekilde bildirilmeden, yokluğunda yargılama yapılmak suretiyle savunma hakkının kısıtlanması,
+Yasaya aykırı, sanık müdafiinin temyiz itirazları bu itibarla yerinde gö- rülmüş olduğundan sair yönleri incelenmeyen hükmün bu sebepten dolayı 5320 sayılı Ya sanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi gereğince (BOZULMASINA), 20.03.2015 gününde oybirliğiyle karar verildi.
