@@ -1,0 +1,10 @@
+11. Hukuk Dairesi 2014/18993 E. , 2015/3933 K.
+
+"İçtihat Metni"MAHKEMESİ :TİCARET MAHKEMESİ
+
+Hasımsız olarak görülen davada .... Asliye Ticaret Mahkemesi’nce verilen 28/10/2014 tarih ve 2014/799-2014/446 sayılı kararın Yargıtayca incelenmesi davacı vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, müvekkilinin iletişim sektörüne dayalı olarak işyeri kaydının bulunduğunu, 30/06/2014 tarihi itibari ile bu işletmenin kapatıldığını, müvekkiline ait ticari defterlerin bu tarih itibari ile evinde muhafaza altında tuttuğunu, 2012-2013-2014 yıllarına ait ticari defterlerinin arabasında çıkan yangın sonucu zayi olduğunu ileri sürerek, TTK 82/7 maddesi gereğince zayi belgesi verilmesini talep ve dava etmiştir.
+Mahkemece, tüm dosya kapsamına göre, basiretli bir tacirin ticari defter ve belgelerini şirket merkezinde muhafaza etmesi ve korunması için gerekli tedbirleri alması gerektiği, davacının, defterlerin mutad olarak bulunması gereken yer dışında, araç içindeyken ve sadece araçtan defterlerin yandığı iddiasının hayatın olağan akışına uygun bulunmadığı, muhafaza tedbirlerini almayarak kusurlu davranan davacının talebinin yerinde olmadığı gerekçesiyle, davanın reddine karar verilmiştir.
+Kararı, davacı vekili temyiz etmiştir.
+Dava dosyası içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre, davacı vekilinin tüm temyiz itirazları yerinde değildir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacı vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı bakiye 2,50 TL temyiz ilam harcının temyiz edenden alınmasına, 20.03.2015 tarihinde oybirliğiyle karar verildi.
