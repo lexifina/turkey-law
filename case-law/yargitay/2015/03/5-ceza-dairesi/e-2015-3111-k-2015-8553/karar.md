@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2015/3111 E. , 2015/8553 K.
+
+"İçtihat Metni"Tehdit, kişiyi hürriyetinden yoksun kılma ve tefecilik yapmak suçlarından sanıkların yapılan yargılanmaları sırasında; Aksaray 3. Asliye Ceza Mahkemesiyle Aksaray Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+Aksaray Ağır Ceza Mahkemesinin itiraz üzerine verdiği 12/09/2014 gün ve 2014/1325 Değişik İş sayılı kararın zımni görevsizlik kararı niteliğinde olduğu gözetilerek yapılan incelemede;
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Aksaray 3. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Aksaray Ağır Ceza Mahkemesinin 12/09/2014 gün ve 2014/1325 Değişik İş sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 20/03/2015 tarihinde oybirliğiyle karar verildi.
