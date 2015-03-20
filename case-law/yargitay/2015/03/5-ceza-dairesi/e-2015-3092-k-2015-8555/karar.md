@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2015/3092 E. , 2015/8555 K.
+
+"İçtihat Metni"Dolandırıcılık ve başkasına ait kimlik veya kimlik bilgilerini kullanma suçlarından sanık ...'nin yapılan yargılanması sırasında; Bodrum Ağır Ceza Mahkemesiyle Muğla 1. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Bodrum Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Muğla 1. Ağır Ceza Mahkemesinin 05/08/2014 gün ve 2014/279 E. 2014/218 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 20/03/2015 tarihinde oybirliğiyle karar verildi.
