@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2015/3116 E. , 2015/8539 K.
+
+"İçtihat Metni"Resmi belgede sahtecilik ve dolandırıcılık suçlarından sanık ...'nun yapılan yargılanması sırasında; Konya 18. Asliye Ceza Mahkemesiyle Konya 2. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Konya 18. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Konya 2. Ağır Ceza Mahkemesinin 15/07/2014 gün ve 2014/183 E. 2014/386 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 20/03/2015 tarihinde oybirliğiyle karar verildi.
