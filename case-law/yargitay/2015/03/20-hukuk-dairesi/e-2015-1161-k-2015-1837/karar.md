@@ -1,0 +1,14 @@
+20. Hukuk Dairesi 2015/1161 E. , 2015/1837 K.
+
+"İçtihat Metni"MAHKEMESİ :Tüketici Mahkemesi
+
+Taraflar arasındaki davada ............. Asliye Ticaret ve ......... Tüketici Mahkemelerince ayrı ayrı görevsizlik kararı verilmesi nedeni ile yargı yerinin belirlenmesi için gönderilen dosya içindeki tüm belgeler incelendi, gereği düşünüldü:
+K A R A R
+Dava, ayıplı mal satışı nedeniyle uğranılan zararların tazmini istemine ilişkindir.
+Asliye Ticaret Mahkemesince, taraflar arasındaki uyuşmazlığın 4077 sayılı Kanun uyarınca tüketici işleminden kaynaklandığı, sadece davalının tacir olduğu, davanın ticari dava olmadığı gerekçesiyle görevsizlik kararı verilmiştir.
+Tüketici Mahkemesi ise, taraflardan birinin tüketici olmadığı, dosyaya sunulan faturanın “............” adına düzenlendiği ve tarafların her ikisinin tacir olduğu gerekçesiyle görevsizlik yönünde hüküm kurmuştur.
+4822 sayılı Kanun ile değişik 4077 sayılı Tüketicinin Korunması Hakkında Kanunun Amaç başlıklı 1. maddesinde kanunun amacı açıklandıktan sonra kapsam başlıklı 2. maddesinde “Bu kanun, birinci maddesinde belirtilen amaçlarla mal ve hizmet piyasalarında tüketicinin taraflardan birini oluşturduğu her türlü tüketici işlemini kapsar.” hükmüne yer verilmiştir. Kanunun 3. maddesinde yer alan tanımlamaya göre, mal; alışverişe konu olan taşınır eşyayı, konut ve tatil amaçlı taşınmaz malları ve elektronik ortamda kullanılmak üzere hazırlanan yazılım, ses, görüntü ve benzeri gayri maddi malları, hizmet; bir ücret veya menfaat karşılığında yapılan mal sağlama dışındaki her türlü faaliyeti ifade eder. Satıcı; kamu tüzel kişileri de dahil olmak üzere ticari veya mesleki faaliyetleri kapsamında tüketiciye mal sunan gerçek veya tüzel kişileri kapsar. Tüketici ise, bir mal veya hizmeti ticari veya mesleki olmayan amaçlarla edinen kullanan veya yararlanan gerçek ya da tüzel kişiyi ifade eder.
+Bir hukukî işlemin 4077 sayılı Kanun kapsamında kaldığının kabul edilmesi için kanunun amacı içerisinde yukarıda tanımları verilen, taraflar arasında mal ve hizmet satışına ilişkin bir hukuki işlemin olması gerekir.
+Somut olayda, davacı, davalı firmadan satın aldığı cep telefonunun ayıplı çıktığını ve bu nedenle zarara uğradığını belirterek, fatura karşılığı ödediği ücretin iadesini talep ettiği, Faturanın “...........” adına düzenlendiği ve yurt dışındayken internet aracılığıyla aracılılık yapıp mal takip etmek için, diğer bir anlatımla ticari işini takip etmek için telefon aldığı anlaşılmıştır.
+Bu durumda, telefonun davacının işi ile ilgili olması nedeniyle, davacı ... 4077 sayılı Kanun anlamında tüketici sıfatına sahip olmadığından, uyuşmazlığın Asliye Ticaret Mahkemesi tarafından görülüp, sonuçlandırılması gerekmektedir.
+SONUÇ: Yukarıda açıklanan nedenlerle; 6100 sayılı HMK’nın 21 ve 22. maddeleri gereğince ............. Asliye Ticaret Mahkemesinin YARGI YERİ OLARAK BELİRLENMESİNE 20/03/2015 gününde oy birliğiyle karar verildi.
