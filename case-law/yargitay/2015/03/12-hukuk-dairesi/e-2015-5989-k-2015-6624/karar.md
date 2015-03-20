@@ -1,0 +1,8 @@
+12. Hukuk Dairesi 2015/5989 E. , 2015/6624 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının onanmasını mutazammın 25.11.2014 tarih, 2014/29967-28293 sayılı daire ilamının müddeti içinde tashihen tetkiki borçlu tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Borçlunun usulüne uygun yapılmadığını belirterek ihalenin feshi istemi ile icra mahkemesine başvurduğu, mahkemece şikayetin reddine karar verildiği, iş bu kararın borçlu tarafından temyiz edilmesi üzerine Dairemizin 25/11/2014 tarih ve 2014/29967 E.-28293 K. sayılı ilamı ile onandığı, borçlu vekilinin bu kez karar düzeltme isteminde bulunduğu anlaşılmaktadır.
+Mahkeme kararına karşı borçlu vekili tarafından karar düzeltme isteminde bulunulmasından sonra alacaklı banka yetkililerinin 06/01/2015 tarihli dilekçe ile davayı kabul ettikleri anlaşıldığından borçlunun karar düzeltme isteminin kabulü ile davanın kabulü hakkında mahkemesince bir karar verilmek üzere hükmün bozulması gerekmiştir.
+SONUÇ : Borçlunun karar düzeltme itirazının kabulü ile Dairemizin 25/11/2014 tarih ve 2014/29967 E.-28293 K. onama ilamının kaldırılmasına, alacaklının davayı kabulü hakkında karar verilmek üzere mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), bozma nedenine göre borçlunun sair karar düzeltme itirazlarının incelenmesine yer olmadığına, 20/03/2015 gününde oybirliğiyle karar verildi.
