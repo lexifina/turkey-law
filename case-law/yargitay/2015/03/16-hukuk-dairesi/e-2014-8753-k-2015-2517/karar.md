@@ -1,0 +1,8 @@
+16. Hukuk Dairesi 2014/8753 E. , 2015/2517 K.
+
+"İçtihat Metni"MAHKEMESİ :SULH HUKUK MAHKEMESİ
+DAVA TÜRÜ : 3402 SY'NIN 41.MD.Sİ UYARINCA YAPILAN DÜZELTME İŞLEMİNİN İPTALİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro Müdürlüğünce 3402 sayılı Kadastro Kanunu'nun 41. maddesi uyarınca davalı ...'ın talebi üzerine yapılan düzeltme işlemi sırasında Hacıbozan Köyü çalışma alanında bulunan ve tapuda davacı ... adına kayıtlı olan 115 parsel sayılı 20200 metrekare yüzölçümündeki taşınmaz, 19093 metrekare yüzölçümlü olarak, ...... Köyü çalışma alanında bulunan ve tapuda davacılar ... ve ... adına kayıtlı olan 116 parsel sayılı 14000 metrekare yüzölçümündeki taşınmaz, 12530 metrekare yüzölçümlü olarak, belirlenerek tapu kaydında düzeltme yapılmasına karar verilmiştir. Davacı Hüseyin ve ..., düzeltme işleminin kaldırılması istemiyle ayrı ayrı dava açmışlardır. Mahkemece yapılan yargılama sonunda davanın kabulüne, .... Tarsus Kadastro Müdürlüğü tarafından 23.10.2012 tarih ve 2391 sayılı kararı ile ..... Köyü 115, 116 parsel ve .... Köyü 2 parselde Kadastro Kanunu'nun 41. maddesi uyarınca yapılan düzeltmenin kaldırılmasına karar verilmiş; hüküm, davalı ... vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı bakiye temyiz karar harcının temyiz edenden alınmasına, 20.03.2015 gününde oybirliği ile karar verildi.
