@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2015/3113 E. , 2015/8535 K.
+
+"İçtihat Metni"Görevi kötüye kullanma suçundan sanık ...'ın yapılan yargılanması sırasında; Çorum 4. Asliye Ceza Mahkemesiyle Çorum 2. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine göre; Çorum 4. Asliye Ceza Mahkemesinin 22/09/2014 gün ve 2014/574 E. 2014/90 K. sayılı görevsizlik kararının itirazen Çorum 2. Ağır Ceza Mahkemesince incelenip kaldırılmış olmasına ve Çorum'da birden fazla Ağır Ceza Mahkemesi bulunmasına göre ortada çözümü gereken görev uyuşmazlığının doğmadığı anlaşıldığından, incelenmeyen dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 20/03/2015 tarihinde oybirliğiyle karar verildi.
