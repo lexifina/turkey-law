@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2015/3106 E. , 2015/8551 K.
+
+"İçtihat Metni"Görevi kötüye kullanma suçundan sanıklar ... ve ...'ın yapılan yargılanmaları sırasında; Ardahan Ağır Ceza Mahkemesiyle Ardahan (Kapatılan) Sulh Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Ardahan (Kapatılan) Sulh Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Ardahan Ağır Ceza Mahkemesinin 03/09/2014 gün ve 2014/46 E. 2014/86 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 20/03/2015 tarihinde oybirliğiyle karar verildi.
