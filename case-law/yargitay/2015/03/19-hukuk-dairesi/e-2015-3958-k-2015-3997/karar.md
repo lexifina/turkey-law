@@ -1,0 +1,8 @@
+19. Hukuk Dairesi 2015/3958 E. , 2015/3997 K.
+
+"İçtihat Metni"
+Davacı ... vek. Av. ... ile davalı ... ...vek. Av. ... aralarındaki ipoteğin fekki davası hakkında ... 3.Asliye Hukuk Mahkemesinden verilen 29.05.2014 gün ve 2012/170 E.-2014/228 K.sayılı hükmün davalı vekili tarafından duruşmalı olarak temyiz edilmesi üzerine dosya incelendi, gereği konuşuldu.
+
+- K A R A R -
+
+Hükmü temyiz eden davalı vekili tarafından kararın verilmesinden sonra gider avansı adı altında 75. TL yatırıldığına dair makbuz ibraz edilmiş ve temyiz dilekçesinde duruşma isteminde bulunulmuş ise de, temyiz dilekçesine duruşma pulu eklenmediği ancak dosya gönderme formunda duruşma pulunun alındığı belirtilmiştir. Diğer taraftan, dosya kapsamındaki avans gideri makbuzunun, duruşma posta pulu masrafını içerip içermediği anlaşılamamaktadır. Şayet gider avansı içerisinde duruşma posta pulu masrafı da var ise pul olarak eklenmesi, yok ise bu hususun tutanakla saptanmasından sonra yeniden gönderilmek üzere dosyanın yerel mahkemesine GERİ ÇEVRİLMESİNE, 23.03.2015 gününde oybirliğiyle karar verildi.
