@@ -1,0 +1,9 @@
+(Kapatılan) 18. Hukuk Dairesi 2014/12978 E. , 2015/4128 K.
+
+"İçtihat Metni"Davacılar ... ve ... ile davalılar ... Belediye Başkanlığı ve ... aralarındaki ... Mahallesi ... ada ... parsel sayılı taşınmazın kamulaştırmasız el atma nedenine dayalı olarak bedelinin tahsili davasına dair ... 4. Asliye Hukuk Mahkemesinden verilen 21.02.2013 günlü ve 2012/625-2013/162 sayılı hükmün bozulması hakkında Dairece verilen 14.04.2014 günlü ve 2014/3650-2014/6948 sayılı ilama karşı davacılar vekili tarafından karar düzeltme isteminde bulunulmuştur.
+Bu isteğin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+Davacılar vekilinin karar düzeltme istemi üzerine dosyanın yeniden incelenmesi sonucunda;
+2942 Sayılı Kamulaştırma Kanununun 6487 sayılı Kanunla değiştirilen geçici 6.maddesinin onikinci ve onüçüncü fıkraları 13.03.2015 tarihli Resmi Gazetede yayımlanan Anayasa Mahkemesinin 13.11.2014 tarih, 2013/95 Esas ve 2014/176 Karar sayılı kararıyla iptal edildiğinden; 04.11.1983 tarihinden sonra elatılan taşınmazlar yönünden, kamulaştırmasız elatma nedeniyle açılan davalarda, mahkeme ve icra harçları ile her türlü vekalet ücretinin nispi olarak uygulanması gerektiğinden ve mahkemece de nispi harç ve davacılar yararına nispi vekalet ücretine hükmedilmiş olduğundan Dairemizce maktu harç ve davacılar lehine maktu vekalet ücretine hükmedilmesi yönünde yapılan 2 numaralı bozma bendinin yerinde olmadığı bu kez yapılan incelemeden anlaşıldığından, davacılar vekilinin karar düzeltme isteminin bu nedenle kabulü ile Dairemizin 14.04.2014 gün ve 2014/3650 Esas-2014/6948 Karar sayılı bozma kararının (2) nolu bozma maddesinin ve "Ancak" kelimesinden sonraki satırbaşında yer alan (1) numarasının ilamdan çıkartılarak ilamın bu şekilde düzeltilmesine, ilamdaki diğer hususların aynen muhafazasına, karar düzeltme harcının istek halinde düzeltme isteyene iadesine, 23.03.2015 gününde oybirliğiyle karar verildi.
