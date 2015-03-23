@@ -1,0 +1,15 @@
+12. Hukuk Dairesi 2014/29654 E. , 2015/6767 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki şikayetçi tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi .... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+Sair temyiz itirazları yerinde değil ise de;
+Alacaklı tarafından borçlu Hasan Yeniada hakkında genel haciz yolu ile ilamsız icra takibine başlandığı, takibin kesinleşmesinden sonra borçlunun 07.11.2013 tarihinde öldüğü, borçlunun mirasçısı olan şikayetçinin icra mahkemesine başvurusunda; meskeniyet şikayetinde bulunarak mahcuz taşınmaz üzerindeki haczin kaldırılmasını talep ettiği, mahkemece; takibin tarafı olmayan mirasçının meskeniyet şikayetinde bulunamayacağı gerekçesi ile şikayetin aktif husumet yokluğundan reddine karar verildiği görülmektedir.
+İİK'nun 53. maddesine göre; “Terekenin borçlarından dolayı ölüm günü ile beraber üç gün içinde takip geri bırakılır. Mirasçı mirası kabul veya reddetmemişse bu hususta Kanunu Medenide muayyen müddetler geçinceye kadar takip geri kalır.
+İcra takibi sırasında borçlu öldüğünde tereke henüz taksim edilmemiş veya resmi tasfiyeye tabi tutulmamış yahut mirasçılar arasında aile şirketi tesis olunmamışsa borçlu hayatta olsaydı hangi usul tatbik olunacak idi ise terekeye karşı ona göre takip devam eder.”
+İİK'nun 53. maddesi gereğince borçlunun takip sırasında ölümü halinde alacaklının takip edebileceği iki yol vardır. Bunlardan birincisi takibin terekeye yöneltilmesi, ikincisi de mirasçılara yöneltilmesidir. Buna göre alacaklının tercih hakkını kullanarak, takibi mirasçılar hakkında mı yoksa terekeye karşı mı devam ettireceğini icra dairesine bildirmesi ve buna göre takibini sürdürmesi gerekmektedir.
+Borçlunun ölümü ile beraber borçlu adına kayıtlı taşınmazlar mirasçılara intikal edeceğinden takip mirasçılara yöneltilmeden haciz işlemi yapılamaz.
+Somut olayda muris borçlu Hasan Yeniada'nın, hakkındaki takibin kesinleşmesinden sonra 07.11.2013 tarihinde öldüğü ve takip henüz mirasçılarına yöneltilmeden 14.02.2014 tarihinde muris adına kayıtlı taşınmaz üzerine haciz konulduğu görülmektedir. Haciz tarihi itibariyle taşınmaz şikayetçi ve diğer mirasçılara ait olduğundan takip mirasçılara yöneltilmeden borçluya ait olmayan taşınmaz üzerine haciz konması yasaya aykırı olup, taşınmaz maliki mirasçının şikayet yolu ile icra mahkemesine başvurarak haczin kaldırılmasını istemesi mümkündür.
+
+Mahkemece kamu düzenine aykırılık teşkil eden bu husus re'sen dikkate alınarak haczin kaldırılmasına karar verilmesi gerekirken, şikayetin aktif husumet yokluğu nedeni ile reddi yönünde hüküm tesisi isabetsizdir.
+SONUÇ : Şikayetçinin temyiz itirazlarının kısmen kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 23.03.2015 gününde oybirliğiyle karar verildi.
