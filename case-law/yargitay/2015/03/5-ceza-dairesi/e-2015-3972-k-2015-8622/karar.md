@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2015/3972 E. , 2015/8622 K.
+
+"İçtihat Metni"Hırsızlığa teşebbüs, işyeri dokunulmazlığının ihlali ve silahla tehdit suçlarından sanık ...'ın yapılan yargılanması sırasında; Antalya 18. Asliye Ceza Mahkemesiyle Antalya 5. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve CMK'nın 6. maddesi hükmüne göre, yerinde görülmeyen Antalya 5. Ağır Ceza Mahkemesinin 17/11/2014 gün ve 2014/259 E. 2014/95 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 23/03/2015 tarihinde oybirliğiyle karar verildi.
