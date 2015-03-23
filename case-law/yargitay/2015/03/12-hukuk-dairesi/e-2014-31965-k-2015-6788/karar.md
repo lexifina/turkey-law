@@ -1,0 +1,12 @@
+12. Hukuk Dairesi 2014/31965 E. , 2015/6788 K.
+
+"İçtihat Metni"MAHKEMESİ : İzmir 10. İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki taraflarca istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ..... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+1-Borçlunun temyiz itirazlarının incelenmesinde;
+Tarafların iddia ve savunmalarına, dosya içeriğindeki bilgi ve belgelere ve kararın gerekçesine göre borçlunun temyiz itirazlarının (REDDİNE);
+2-Alacaklının temyiz itirazlarının incelenmesinde;
+Sair temyiz itirazları yerinde değil ise de;
+Alacaklı tarafından borçlu hakkında bonoya dayalı olarak kambiyo senetlerine özgü haciz yolu ile başlatılan icra takibine karşı borçlu icra mahkemesine başvurusunda, sair şikayetleri ile beraber takibin kesinleşmesinden önceki devreye ilişkin zamanaşımı itirazında bulunarak takibin iptalini talep etmiş, mahkemece, şikayetin reddi ile birlikte zamanaşımı itirazının kabulü ile muteriz borçlu yönünden icranın geri bırakılmasına karar verilmiştir.
+Takip borçlusunun takibin işlemsiz bırakıldığını iddia ettiği dönem, takibin kesinleşmesinden önceki devreye ilişkin olup, başvuru bu hali ile İİK'nun 169a/4-5. maddesine göre takibin kesinleşmesinden önceki dönemde bononun zamanaşımına uğradığına yönelik itiraz niteliğindedir. Mahkemece, takibin kesinleşmesinden önceki döneme ilişkin zamanaşımının gerçekleştiği kabul edildiğine göre, İİK'nun 169a/4-5. maddesi gereğince zamanaşımı itirazının kabulü ile takibin durdurulmasına karar verilmesi gerekirken, icranın geri bırakılmasına hükmedilmesi isabetsiz olup, hükmün bu nedenle bozulması gerekir ise de, anılan yanlışlığın giderilmesi yeniden yargılama yapılmasını zorunlu kılmadığından, mahkeme kararının düzeltilerek onanması gerekmiştir.
+SONUÇ : Alacaklının temyiz itirazlarının kısmen kabulü ile İzmir 10. İcra Hukuk Mahkemesi'nin 19/06/2014 tarih ve 2013/392 E., 2014/441 K. sayılı kararının hüküm bölümünün birinci bendinde yer alan, "icranın geri bırakılmasına" sözcüklerinin karar metninden çıkartılmasına, yerine "icra takibinin durdurulmasına" sözcüklerinin yazılmasına, kararın düzeltilmiş bu şekliyle İİK'nun 366. ve HUMK’nun 438. maddeleri uyarınca (ONANMASINA), mahkeme kararı düzeltilerek onandığından harç alınmasına yer olmadığına, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 23/03/2015 gününde oybirliğiyle karar verildi.
