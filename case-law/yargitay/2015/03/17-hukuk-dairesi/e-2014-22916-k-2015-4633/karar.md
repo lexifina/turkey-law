@@ -1,0 +1,6 @@
+17. Hukuk Dairesi 2014/22916 E. , 2015/4633 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Dairemizin 25/02/2014 tarihli geri çevirme kararında davalı ... vekili tarafından verilen temyiz dilekçesinin temyiz defterine kaydedildiği halde harç alınmadan gönderildiği, nisbi harca tabi davalarda hükmü temyiz edenin ilam harcının 1/4'ünü peşin olarak yatırması gerektiği (10.5.1965 gün ve 1/1 İBK), temyiz eden davalının temyiz dilekçesinin süresinde temyiz defterine kaydının yapılmış bulunmasına rağmen peşin temyiz harcını yatırmadığı anlaşıldığı bu durumda, 25.1.1985 gün ve 5/1 sayılı İBK gözönünde tutularak davalıya harcı yatırması için 6100 Sayılı HMK'nin geçici 3/2.maddesi delaletiyle 1086 Sayılı HUMK'nin 434/3.maddesi uyarınca önel verilmesi süresi içinde harç yatırıldığı takdirde, aynı madde gerekleri de yerine getirilerek dosyanın temyiz incelemesi yapılmak üzere gönderilmesi, süresinde harç yatırılmadığı takdirde kararın temyiz edilmemiş sayılmasına karar verilmesi belirtilmiştir.
+Mahkemece adı geçen davalıya anılan yasa hükmüne göre işlem yapılarak ihtarname tebliğ edildiğine dair tebligat parçasına dosya arasına rastlanmadığından yukarıda açıklanan usule uygun işlem yapılarak, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 23/03/2015 tarihinde oybirliği ile karar verildi.
