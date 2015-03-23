@@ -1,0 +1,11 @@
+(Kapatılan) 18. Hukuk Dairesi 2014/15380 E. , 2015/4063 K.
+
+"İçtihat Metni"Davacı DSİ Genel Müdürlüğü ile davalılar ... vd. aralarındaki kamulaştırma bedelinin tespiti ve taşınmaz malın idare adına tescili davasına dair ... Asliye Hukuk Mahkemesinden verilen 07.10.2013 günlü ve 2013/150-2013/464 sayılı hükmün düzeltilerek onanması hakkında Dairece verilen 29.04.2014 günlü ve 2014/818-2014/7910 sayılı ilama karşı bir kısım davalılar vekili Av.... tarafından karar düzeltme isteminde bulunulmuştur.
+Bu isteğin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+Davalı vekilinin karar düzeltme istemi üzerine dosya ve eklerinin yeniden incelenmesi sonucunda; düzelterek onama ilamında tespit edilen bedele faiz uygulaması yapılırken acele el koyma bedeli olarak tespit edilen bedelin mahsubu ile kalan miktarın hesaplanmasında maddi hata yapıldığı ve faizin başlangıç ve bitiş tarihlerinin yanlış gösterildiği anlaşıldığından, davalı vekilinin karar düzeltme isteminin kabulüne; Dairemizin 29.04.2014 gün ve 2014/818 Esas, 2014/7910 Karar sayılı düzeltilerek onama kararının kaldırılmasına karar verilip dosyadaki tüm bilgi ve belgelerin yeniden incelenmesi sonucunda;
+Dosyadaki yazılara, kararın dayandığı kanıtlarla yasal gerektirici nedenlere ve özellikle kanıtların takdirinde bir isabetsizlik görülmemesine göre sair temyiz itirazları yerinde değildir.
+Ancak;
+Mahkemenin gerekçeli kararında, faiz işletilecek bedel ve faiz başlangıç ile bitiş tarihlerinin yanlış alınması doğru görülmemiş ise de bu hususların düzeltilmesi yeniden yargılama yapılmasını gerektirmediğinden gerekçeli kararın (2) nolu hüküm fıkrasının metinden çıkarılarak yerine "Acele el koyma bedeli olarak tespit edilen miktarın hükmedilen kamulaştırma bedelinden mahsubu ile kalan 244.304,32 TL için 14.09.2010 tarihinden ilk karar tarihi olan 13.12.2011 tarihine kadar, kalan 4.830,00 TL için ise 14.09.2010 tarihinden 07.10.2013 tarihine kadar faiz işletilmesine" sözleri yazılmak suretiyle 6100 sayılı HMK.ya 6217 sayılı Kanunla eklenen Geçici 3. madde gözetilerek HUMK.nun 438. maddesi uyarınca hükmün düzeltilmesine ve düzeltilmiş bu şekli ile ONANMASINA, karar düzeltme harcının istek halinde düzeltme isteyene iadesine, 23.03.2015 gününde oybirliğiyle karar verildi.
