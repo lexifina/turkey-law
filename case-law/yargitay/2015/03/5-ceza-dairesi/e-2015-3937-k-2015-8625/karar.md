@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2015/3937 E. , 2015/8625 K.
+
+"İçtihat Metni"Başkasına ait banka veya kredi kartının izinsiz kullanılması suretiyle yarar sağlama suçundan sanık ...'un yapılan yargılanması sırasında; Konya 5. Ağır Ceza Mahkemesiyle Konya 6. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Konya 6. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Konya 5. Ağır Ceza Mahkemesinin 15/10/2014 gün ve 2014/166 E. 2014/42 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 23/03/2015 tarihinde oybirliğiyle karar verildi.
