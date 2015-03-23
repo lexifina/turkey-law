@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2015/3955 E. , 2015/8595 K.
+
+"İçtihat Metni"Dolandırıcılık, suç delillerini yok etme, gizleme veya değiştirme ve sahtecilik suçlarından sanık ...'ün yapılan yargılanması sırasında; Bakırköy 16. Ağır Ceza Mahkemesiyle Bakırköy 1. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Bakırköy 16. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Bakırköy 1. Ağır Ceza Mahkemesinin 25/06/2014 gün ve 2014/343 E. 2014/352 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 23/03/2015 tarihinde oybirliğiyle karar verildi.
