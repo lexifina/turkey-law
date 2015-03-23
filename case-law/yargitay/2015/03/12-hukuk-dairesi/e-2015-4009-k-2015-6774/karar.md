@@ -1,0 +1,14 @@
+12. Hukuk Dairesi 2015/4009 E. , 2015/6774 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki şikayetçi tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Sair temyiz itirazları yerinde değil ise de;
+Borçlu icra mahkemesine başvurusunda, ... Parsel numaralı taşınmazlara ilişkin ihalelerin feshini talep etmiş, mahkemece şikayetin reddi ile şikayetçi borçlu aleyhine 5.065,00 TL para cezasına hükmedilmiştir.
+İİK'nun 134/8. maddesinde; "İhalenin feshini şikayet yolu ile talep eden ilgili, vaki yolsuzluk neticesinde kendi menfaatlerinin muhtel olduğunu ispata mecburdur" düzenlemesi yer almaktadır.
+Somut olayda, ihale konusu taşınmazlardan 29 parsel numaralı olan taşınmazın 3.010,41 TL muhammen bedel ile satışa çıkarıldığı ve 6.050,00 TL üzerinden ihale edildiği, dolayısıyla satış bedelinin taşınmazın muhammen bedelinin üzerinde olduğu anlaşıldığından, zarar unsurunun gerçekleşmemiş olduğu görülmektedir. Şikayetçi, İİK.nun 134/8. maddesi kapsamında kendi menfaatinin muhtel olduğunu ispatlayamadığından bu taşınmaz yönünden ihalenin feshini istemekte hukuki yararı bulunmamaktadır.
+Bu durumda, mahkemece ihalenin feshi isteminin, İİK.nun 134/8.maddesi gereğince zarar unsurunun bulunmaması nedeniyle 29 parsel nolu taşınmaz yönünden esasa girilmeden reddine karar verilmesi gerekirken yazılı şekilde tüm taşınmazlar yönünden esas yönünden reddi isabetsiz ise de, sonuçta istem reddedildiğinden mahkeme kararı sonucu itibariyle doğrudur.
+Ancak İİK.nun 134/2. maddesi uyarınca işin esasına bu nedenle girilmemiş olacağından şikayetçi aleyhine 29 parsel sayılı taşınmaz yönünden para cezasına hükmedilmesi doğru değil ise de, bu yanlışlığın giderilmesi yeniden yargılama yapılmasını gerektirmediğinden kararın düzeltilerek onanması cihetine gidilmiştir.
+Öte yandan, mahkemece ihalesi yapılan her iki taşınmaz üzerinden takdir edilen para cezasının hesabında da hata yapılarak, toplam ihale bedelinin 57.050,00 TL olduğu nazara alındığında % 10'u olan 5.705,00 TL yerine 5.605,00 TL para cezasına hükmedilmesi de isabetsizdir.
+
+SONUÇ : Şikayetçinin temyiz itirazlarının kısmen kabulü ile Düzce İcra Hukuk Mahkemesi'nin 23.9.2014 tarih ve 2014/293 E.-2014/473 K. sayılı kararının hüküm kısmının para cezasına ilişkin 2 nolu bendinde geçen "5.605,00 TL" ibaresinin silinerek yerine "5.100,00 TL" ibaresinin yazılmasına, kararın düzeltilmiş bu şekliyle İİK'nun 366. ve HUMK’nun 438. maddeleri uyarınca (ONANMASINA), mahkeme kararı düzeltilerek onandığından harç alınmasına yer olmadığına, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 23.03.2015 gününde oybirliğiyle karar verildi.
