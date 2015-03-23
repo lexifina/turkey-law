@@ -1,0 +1,13 @@
+12. Hukuk Dairesi 2014/32620 E. , 2015/6763 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra...Hukuk...Mahkemesi
+
+Yukarıda...tarih...ve...numarası...yazılı...mahkeme...kararının...müddeti...içinde...temyizen...tetkiki...borçlu...tarafından...istenmesi...üzerine...bu...işle...ilgili...dosya...mahallinden...daireye...gönderilmiş...olup,...dava...dosyası...için...Tetkik...Hakimi.......tarafından...düzenlenen...rapor...dinlendikten...ve...dosya...içerisindeki...tüm...belgeler...okunup...incelendikten...sonra...işin...gereği...görüşülüp...düşünüldü...:
+Sair...temyiz...itirazları...yerinde...değil...ise...de;
+Alacaklı...tarafından...borçlu...hakkında...üç...adet...bonoya...dayalı...olarak...kambiyo...senetlerine...özgü...haciz...yolu...ile...icra...takibine...başlandığı,...örnek...10...ödeme...emrinin...tebliği...üzerine...borçlunun,...dayanak...bononun...teminat...senedi...olduğunu...ileri...sürerek...takibin...iptalini...talep...ettiği,...mahkemece;...dosya...üzerinden...yapılan...inceleme...ile...istemin...reddine...karar...verildiği...görülmektedir.
+............İİK'nun...169/a-1...maddesine...göre;..."İcra...mahkemesi...hakimi,...itiraz...sebeplerinin...tahkiki...için...iki...tarafı...en...geç...otuz...gün...içinde...duruşmaya...çağırır....Hakim,...duruşma...sonucunda...borcun...olmadığının...veya...itfa...veya...imhal...edildiğinin...resmi...veya...imzası...ikrar...edilmiş...bir...belge...ile...ispatı...halinde...itirazı...kabul...eder....İcra...mahkemesi...hakimi...yetki...itirazının...incelenmesinde...taraflar...gelmese...de...gereken...kararı...verir."...
+.....................Somut...olayda,...takip...dayanağı...bonoların...alacaklıya...teminat...senedi...olarak...verildiği...yönündeki...iddia,...borca...itiraz...olup,...anılan...madde...gereğince...mahkemece...mutlaka...duruşma...açılmalı...ve...itiraz...duruşmalı...olarak...incelenmelidir....Dosya...üzerinden...yapılan...inceleme...ile...sonuca...gidilemez.
+.....................O...halde;...mahkemece,...duruşma...açılarak...ve...tarafların...gösterecekleri...deliller...toplanarak...oluşacak...sonuca...göre...karar...verilmesi...gerekirken,...dosya...üzerinde...inceleme...yapılarak...yazılı...şekilde...hüküm...tesisi...isabetsizdir.
+SONUÇ......:...Borçlunun......temyiz...itirazlarının...kısmen...kabulü...ile...mahkeme...kararının...yukarıda...yazılı...nedenlerle...İİK'nun...366...ve...HUMK’nun...428....maddeleri...uyarınca...(BOZULMASINA),...peşin...alınan...harcın...istek...halinde...iadesine,...ilamın...tebliğinden...itibaren...10...gün...içinde...karar...düzeltme...yolu...açık...olmak...üzere,...23.03.2015...gününde...oybirliğiyle...karar...verildi.
+
+......
