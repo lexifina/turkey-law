@@ -1,0 +1,16 @@
+9. Hukuk Dairesi 2015/3709 E. , 2015/11606 K.
+
+"İçtihat Metni"MAHKEMESİ :İŞ MAHKEMESİ
+DAVA : Davacı, feshin geçersizliğine ve işe iadesine karar verilmesini istemiştir.
+Yerel mahkemece, davanın reddine karar verilmiştir.
+Hüküm süresi içinde davacı avukatı tarafından temyiz edilmiş olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten sonra dosya incelendi, gereği konuşulup düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+Davacı vekili, davalı kuruma ait gemide yağcı olarak görev yaptığını, iş akdinin haklı veya geçerli bir nedene dayanmaksızın feshedildiğini ileri sürerek; feshin geçersizliğine ve davacı işçinin işe iadesine karar verilmesini talep etmiştir.
+Davalı işveren vekili, davacının iş akdinin 854 Sayılı Deniz İş Kanunu’nun ‘önelsiz fesih ve infisah’ başlıklı 14. Maddesi hükmü gereğince müvekkili kurum tarafından feshedildiğini, davacının iş sözleşmesinde görev yaptığı yer olarak görülen kurumlarına ait ....’nin 09.10.2013 tarihinde meydana gelen kazayı kayıtlara geçirmediğini , hasarı gerekli makamlara bildirmediğini, bu kapsamda sorumluluklarına aykırı davrandığını ve kurumu zarara uğrattığını, 854 Sayılı Deniz İş Kanunu’nun ilgili maddesi gereğince iş akdinin feshedildiğini savunmuştur.
+Mahkemece yapılan yargılama sonunda, taraflar arasında düzenlenen belirli süreli iş sözleşmesine göre davacının gemide kadrolu personel olarak işe başladığı, davacının gemi adamı olduğu, görevini gemide yerine getirdiği, davacının, gemi adamı olduğu ve Deniz İş Kanunu kapsamında bulunduğu yasanın 2. maddesinde açık olarak belirlendiği, 4857 sayılı yasanın 4/a maddesinde deniz ve hava taşıma işlerinde bu yasanın uygulanmayacağı belirtildiği, davacının 4857 sayılı yasa kapsamı dışında bulunduğundan, kanunun 18 ve devam eden maddelerinde hüküm altına alınan işe iade davası açma hakkı bulunmadığı gerekçesi ile davanın reddine karar verilmiştir.
+Karar süresinde davacı tarafça temyiz edilmiştir.
+4857 sayılı İş Kanunu kapsamı belirlerken açıkça deniz taşıma işlerinde çalışanların bu kanun kapsamında bulunmayacaklarını belirtmiştir. İş güvencesi hükümleri 4857 sayılı İş Kanunu’nda düzenlenmiş, yine özel kanunun olan Basın İş Kanunu 6. maddesi yollaması ile 4857 sayılı İş Kanunu’nun iş güvencesine ait 18-21. maddelerinin basın çalışanlarına da uygulanacağı belirtilmiştir. Deniz İş Kanunu’nda bu yönde bir düzenleme yoktur. Bu nedenle Deniz İş Kanunu kapsamında çalışan bir gemiadamının 4857 sayılı İş Kanunu’ndaki iş güvencesi hükümlerinin kendisi hakkında genel kanun olduğu veya kıyasen uygulanmasını isteme olanağı yoktur. Bu nedenle mahkemece bu yöndeki tespit doğrudur.
+Ancak salt gemiadamı olmak Deniz İş Kanunu kapsamında olmayı gerektirmez. Gemiadamı olma koşulu yanında 854 sayılı Deniz İş Kanunu’nun 1. Maddesi kapsamında işleten veya gemi sahibi olan işverene ait bir gemi işyerinde ve deniz taşıma işinde çalışması gerekir. Somut uyuşmazlıkta gemiadamı olan davacının davalı kuruma ait Deniz İş Kanunu’nun 1. Maddesi kapsamında sayılan bir gemide çalışıp çalışmadığı ve gemide çalışmış ise yaptığı işin deniz taşıma işi olup olmadığı açıklığa kavuşturulmadan eksik inceleme ile yazılı şekilde karar verilmesi hatalıdır.
+SONUÇ: Temyiz olunan kararın yukarıda yazılı sebepten BOZULMASINA, peşin alınan temyiz harcının istek halinde ilgiliye iadesine, 23/03/2015 gününde oybirliğiyle karar verildi.
