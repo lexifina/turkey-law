@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2015/3976 E. , 2015/8578 K.
+
+"İçtihat Metni"Hırsızlık suçundan sanık ...'ın yapılan yargılanması sırasında; Çarşamba 2. Asliye Ceza Mahkemesiyle Samsun 5. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Çarşamba 2. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Samsun 5. Asliye Ceza Mahkemesinin 15/10/2014 gün ve 2014/507 E. 2014/697 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 23/03/2015 tarihinde oybirliğiyle karar verildi.
