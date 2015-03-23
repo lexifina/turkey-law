@@ -1,0 +1,9 @@
+12. Hukuk Dairesi 2014/32974 E. , 2015/6697 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki alacaklı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Alacaklı tarafından borçlu aleyhine başlatılan genel haciz yoluyla icra takibinde, borçlu icra mahkemesine başvurarak tebligata ve borca itirazlarını ileri sürmüştür. Mahkemece yapılan yargılama sonunda tebligat usulsüz kabul edilmiş ve borçlunun süresinde icra takibine itiraz ettiği kabul belirtilerek icra takibinin durdurulmasına karar verilmiştir.
+İİK'nun 62 ve devamı maddelerinde belirtildiği üzere, genel haciz yoluyla takipte her türlü itirazın icra müdürlüğüne yasal 7 günlük süre içerisinde yapılması gerekir. Borçlunun icra mahkemesine başvurusu bu anlamda geçersiz bir başvurudur. Ancak borçlu, takibe ilişkin olarak kendisine gönderilen ödeme emri tebligatının usulsüzlüğünü icra mahkemesi nezdinde şikayet konusu yapabilir.
+Somut olayda, borçlu tebligatın usulsüzlüğü yanı sıra, borca itiraz etmiş olup, mahkemece tebligata yapılan şikayetin değerlendirilerek tebligatın usulsüzlüğüne karar verilmesi doğru ise de; borca itiraz ile ilgili olarak bu itirazın icra müdürlüğüne yapılması gerektiğinden bu isteğin reddine karra vermek gerekirken, kabulü ile takibin durdurulmasına karar verilmesi doğru değildir.
+SONUÇ : Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366. ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 23/03/2015 gününde oybirliğiyle karar verildi.
