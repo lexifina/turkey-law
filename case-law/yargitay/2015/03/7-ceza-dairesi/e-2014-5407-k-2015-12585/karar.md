@@ -1,0 +1,10 @@
+7. Ceza Dairesi 2014/5407 E. , 2015/12585 K.
+
+"İçtihat Metni"Asliye Ceza Mahkemesi
+SUÇ : 5607 sayılı Yasaya Muhalefet
+HÜKÜM : Hükümlülük, müsadere
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+CMK. 231/7 fıkraya göre sanık hakkında hükmün açıklanmasının geri bırakılıp bırakılmayacağının öncelikle tartışılması, HAGB uygulanmasına yer olmadığına karar verilmesi halinde kısa süreli hapis cezasına seçenek yaptırımların tartışılması gerekirken "seçenek para cezasına hükmolunduğundan 5271 sayılı CMK'nun 231. maddesinin uygulanmasına yer olmadığına" şeklindeki gerekçe ile hükmün açıklanmasının geri bırakılmasına yer olmadığına karar verilmesi yasaya aykırı ise de, suçtan doğan kamu zararının tazmin edilmediği gibi sanığın kasıtlı suçtan hükmün açıklanmasının geri bırakılmasına engel mahkumiyetinin de bulunması nedeniyle anılan husus sonuca etkili görülmeyerek bozma nedeni yapılmamıştır.
+5237 sayılı TCK.nun 58 ve 5275 sayılı Ceza ve Güvenlik Tedbirlerinin İnfazı Hakkında Kanunun 108. maddelerinde "Mükerrirlere özgü infaz rejimi ve denetimli serbestlik tedbiri" uygulanmasına ilişkin düzenlemenin hapis cezasına özgü bulunduğu ve 5275 sayılı Yasanın adli para cezalarının infaz biçimini gösteren 106. maddesinde mükerrerlik ile ilgili bir düzenlemenin yer almadığı gözetilmeden, sanığa verilen adli para cezasının mükerrirlere özgü infaz rejimine göre çektirilmesine ve cezanın infazından sonra denetimli serbestlik tedbiri uygulanmasına karar verilmesi,
+Yasaya aykırı olup, sanığın temyiz itirazları bu nedenle yerinde görüldüğünden ve bu husus yeniden yargılamayı gerektirmediğinden, 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK.nun 322. maddesi uyarınca, hükümden tekerrür hükümlerinin uygulanmasına ilişkin bendin çıkarılmasına karar verilmek suretiyle, sair kısımları aynen bırakılan hükmün DÜZELTİLEREK ONANMASINA, 23/03/2015 tarihinde oybirliğiyle karar verildi.
