@@ -1,0 +1,7 @@
+1. Ceza Dairesi 2015/787 E. , 2015/1645 K.
+
+"İçtihat Metni"MAHKEMESİ : Ağır Ceza Mahkemesi
+SUÇ : Nitelikli öldürmeye teşebbüs
+
+TÜRK MİLLETİ ADINA
+Toplanan deliller karar yerinde incelenip, sanıklar .. ve .. mağdur .. nitelikli öldürmeye teşebbüs suçlarının sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suç niteliği tayin, takdire ilişen cezayı azaltıcı sebebin niteliği takdir kılınmış, savunmaları inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre bozmaya uyularak verilen hükümlerde düzeltme nedeni dışında isabetsizlik görülmemiş olduğundan, sanık .. müdafiinin sübuta, suç niteliğine, vesaireye; sanık .. ve müdafiinin sübuta yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle, sanık .. hakkında mahkemenin 23/05/2012 tarih ve 2011/303 esas, 2012/158 karar sayılı ilk hükümde TCK.nun 58. maddesinin uygulanmasına karar verilmediği ve bu hükmün yalnız sanık tarafından temyiz edildiği anlaşılmakla, bu kez CMUK.nun 326/son maddesi gözelilmeyerek tekerrür hükmünün uygulanmasına karar verilmesi yasaya aykırı ise de bu husus yeniden yargılamayı gerektirmediğinden, hüküm fıkrasından TCK.nun 58.maddesinin uygulandığı bölümün çıkartılmasına karar verilmek suretiyle CMUK.nun 322. maddesinin verdiği yetkiye dayanılarak DÜZELTİLEN hüküm ile sanık .. hakkında mağdur .. nitelikli öldürmeye öldürmeye teşebbüs suçundan kurulan mahkumiyet hükümlerinin tebliğnamedeki düşünce gibi (ONANMASINA), 23/03/2015 gününde oybirliği ile karar verildi.
