@@ -1,0 +1,13 @@
+11. Hukuk Dairesi 2014/18552 E. , 2015/4039 K.
+
+"İçtihat Metni"MAHKEMESİ :TİCARET MAHKEMESİ
+
+Taraflar arasında görülen davada Bursa (Kapatılan) 5. Asliye Ticaret Mahkemesi’nce verilen 10/07/2014 tarih ve 2013/259-2014/183 sayılı kararın Yargıtayca incelenmesi davacı tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı, ... Çelik Kapı Yapı Malzemeleri İnş. San. ve Tic. Ltd. Şti'nin davalı ... ile birlikte hissedarı iken tüm hisselerini noterde düzenlenen sözleşme ile 27.10.2010 tarihinde davalı ...'a devrettiğini, devir işleminin ticaret sicil müdürlüğünde tescil ve ilan edilmediğini ileri sürerek anılan hisse devir sözleşmesi ile yapılan hisse devrinin tespitini talep ve dava etmiştir.
+Davalı ..., davacıdan hissesini devraldığını, ancak diğer ortak ... ile ticari anlamda sıkıntılar yaşadığını, bu nedenle tekrar şirket ortaklığından ayrılmak istediği için tescilinin sağlanmadığını savunmuştur.
+Diğer davalı, davaya cevap vermemiştir.
+Mahkemece, iddia, savunma, bilirkişi raporu ve tüm dosya kapsamına göre, ortakların muvafakatı ve noterden hisse devir sözleşmesi gerektiği, devrin usulüne uygun yapılmadığı gerekçesiyle davanın reddine karar verilmiştir.
+Kararı, davacı temyiz etmiştir.
+Dava, davacı ile davalı ... arasında yapılan limited şirket hisse devrinin tespiti istemine ilişkindir. Mahkemece, hisse devrinin noterde düzenlenmesi ve ortaklar kurulunun bu devre muvafakat vermesi gerektiği, devrin usulüne uygun yapılmadığı gerekçesiyle davanın reddine karar verilmişse de, Bursa 9. Noterliği'nin 27.10.2010 tarih ve 28557 yevmiye nolu işlemi ile taraflar arasındaki hisse devrinin noter huzurunda yapıldığı, noterin tarafların imzalarını tasdik ettiği, şirket ortaklar kurulunun 27.10.2010 tarih ve 2010/2 sayılı kararı ile hisse devrinin kabulü ile devrin pay defterine işlenmesine karar verilerek pay defterine kayıt işleminin de gerçekleştirildiği, ancak ticaret sicil müdürlüğüne başvurulmadığından devrin tescil ve ilan edilmediği anlaşılmaktadır. Bu itibarla devir tarihinde yürürlükte olan 6762 sayılı TTK'nın 520'nci maddesi uyarınca hisse devrinin gerçekleştiğinin kabulü gerekirken yukarıda yazılı gerekçe ile davanın reddine karar verilmesi doğru olmamış, hükmün bozulması gerekmiştir.
+
+SONUÇ:Yukarıda açıklanan nedenlerle davacının temyiz itirazlarını kabulü ile kararın davacı yararına BOZULMASINA, ödediği temyiz peşin harcın isteği halinde temyiz edene iadesine, 23/03/2015 tarihinde oybirliğiyle karar verildi.
