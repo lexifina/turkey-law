@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2015/3934 E. , 2015/8613 K.
+
+"İçtihat Metni"Göçmen kaçakçılığı suçundan sanık ...'in yapılan yargılanması sırasında; Kuşadası 4. Asliye Ceza Mahkemesiyle Menderes 1. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Menderes 1. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Kuşadası 4. Asliye Ceza Mahkemesinin 31/10/2014 gün ve 2014/1582 E. 2014/417 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 23/03/2015 tarihinde oybirliğiyle karar verildi.
