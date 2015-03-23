@@ -1,0 +1,11 @@
+11. Hukuk Dairesi 2014/15629 E. , 2015/3980 K.
+
+"İçtihat Metni"MAHKEMESİ : İSTANBUL 1. FİKRÎ VE SINAÎ HAKLAR HUKUK MAHKEMESİ
+
+Taraflar arasında görülen davada İstanbul 1. Fikrî ve Sınaî Haklar Hukuk Mahkemesi’nce verilen 05/11/2013 gün ve 2012/294-2013/211 sayılı kararı bozan Daire’nin 18/06/2014 gün ve 2014/5346-2014/11707 sayılı kararı aleyhinde davacı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği görüşülüp düşünüldü:
+Davacı vekili, davalılardan ... tarafından hazırlanarak diğer davalı şirkete ait kanalda yayınlanan Hayatın Tanığı isimli belgeselde müvekkilinin Marmaray Kazıları ile ilgili olarak hazırladığı animasyon çalışması ile ....” adlı sergide yer alan posterlerinin müvekkilinden izin alınmaksızın kullanıldığını ileri sürerek, fazlaya ilişkin hakları saklı kalmak kaydı ile şimdilik FSEK’nın 68. maddesine göre 60.000 TL maddi ve 5.000 TL manevi tazminatın faiziyle birlikte davalılardan tahsilini talep ve dava etmiş, ıslahla maddi tazminat talebini 89.328,66 TL’ye çıkarmıştır.
+Davalılar vekili, programda yer alan çalışmaların haklarının ... Kanalı ile yapımcı diğer şirketlere ait olduğunu, müvekkillerinin kullanımın Bern Konvansiyonu 10/1 maddesi ve Avrupa Birliği Direktifleri uyarınca hukuka uygun kısa bir kullanım olduğunu, tazminatın fahiş olduğunu savunarak davanın reddini istemiştir.
+Mahkemece, davanın kısmen kabulüne dair verilen karar davalılar vekilinin temyiz istemi üzerine Dairemizce bozulmuştur.
+Bu kez davacı vekili karar düzeltme isteminde bulunmuştur.
+Yargıtay ilamında benimsenen gerektirici sebeplere göre, davacı vekilinin HUMK’nın 440. maddesinde sayılan hallerden hiçbirini ihtiva etmeyen karar düzeltme isteğinin reddi gerekir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacı vekilinin karar düzeltme isteğinin HUMK’nın 442. maddesi gereğince REDDİNE, aşağıda yazılı bakiye 05,20 TL karar düzeltme harcının ve 3506 sayılı Yasa ile değiştirilen HUMK'nın 442/3. maddesi hükmü uyarınca takdiren 251,00 TL para cezasının karar düzeltilmesini isteyenden alınarak hazineye gelir kaydedilmesine, 23/03/2015 tarihinde oybirliğiyle karar verildi.
