@@ -1,0 +1,9 @@
+1. Ceza Dairesi 2014/5293 E. , 2015/1652 K.
+
+"İçtihat Metni"MAHKEMESİ : Ağır Ceza Mahkemesi
+SUÇ : Nitelikli yağma, kişiyi hürriyetinden yoksun kılma, kasten öldürme
+
+TÜRK MİLLETİ ADINA
+Toplanan deliller karar yerinde incelenip, sanıklar .. ve ..'in nitelikli kasten öldürme, nitelikli yağma ve nitelikli hürriyeti tahdit suçlarının sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suçların nitelikleri tayin, cezaları azaltıcı bir sebebin bulunmadığı takdir kılınmış, savunmaları inandırıcı gerekçelerle değerlendirilip reddedilmiş, incelenen dosyaya göre verilen hükümlerde isabetsizlik görülmediğinden, sanıklar müdafiinin duruşmalı inceleme ve temyiz dilekçesinde sanık .. beraat etmesi gerektiğine, nitelikli öldürme koşullarının bulunmadığına, hürriyeti tahdit suçunun oluşmadığına, takdiri indirimin uygulanması gerektiğine yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle,
+Tüm dosya kapsamına göre nitelikli yağma suçu yol kesmek suretiyle işlenmediği halde TCK'nun 149/1-d bendinin uygulanması kanuna aykırı ise de bu husus yeniden yargılama yapılmasını gerektirmediğinden, CMUK’nun 322. maddesindeki yetkiye dayanılarak; sanıklar .. ve .. hakkında nitelikli yağma suçundan kurulan mahkumiyet hükümlerinde yer alan “TCK 149/1-a-c-d” ibarelerinin “TCK 149/1-a-c” olarak değiştirilmesine karar verilmek suretiyle DÜZELTİLEN ve kısmen resen de temyize tabi bulunan hükümlerin tebliğnamedeki düşünce gibi (ONANMASINA), hükmolunan ceza miktarları ve temyiz incelemesi için geçen süre dışındaki tutukluluk süresi nazara alınarak sanık .. müdafiinin tahliye talebinin REDDİNE, 23/03/2015 gününde oybirliğiyle karar verildi.
+23/03/2015 gününde verilen işbu karar Yargıtay Cumhuriyet Savcısı ... huzurunda ve duruşmada savunmasını yapmış bulunan sanıklar .., .. müdafiileri Avukat ..'in yokluğunda 26/03/2015 gününde usulen ve açık olarak anlatıldı.
