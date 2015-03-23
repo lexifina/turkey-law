@@ -1,0 +1,5 @@
+17. Hukuk Dairesi 2014/23911 E. , 2015/4604 K.
+
+"İçtihat Metni"Davacı ... ile davalılar ...., ...., ...., ..., ..., ..., ..., ..., ..., ..., ..., ..., ... ve ... arasındaki dava hakkında .... Asliye Ticaret Mahkemesinden verilen 17.04.2012 gün ve 2010/199 - 2012/161 sayılı hüküm dairemizin 28.04.2014 gün ve 2012/14633 – 2014/6423 sayılı kararı ile düzeltilerek onanmasına karar verilmiş olup, süresi içinde davalı .... ve ... vekili tarafından kararın düzeltilmesi istenilmiş olmakla dosya incelendi, gereği düşünüldü:
+-K A R A R –
+Dosya içeriğine, Yargıtay ilamında benimsenen gerektirici sebeplere göre 6100 sayılı HMK.nun geçici 3. maddesinin 2. fıkrası delaletiyle 1086 sayılı HUMK.nun 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteğinin REDDİNE, aynı Yasanın 442. maddesi uyarınca 251,00 TL para cezasının davalı ...'dan ve 251,00 TL para cezasının davalı ...'nden alınarak Hazineye gelir kaydettirilmesine ve aşağıda yazılı 47,20 TL fazla alınan tashihi karar peşin harcının davalılar ... ve ...'ne geri verilmesine 23/03/2015 tarihinde oybirliğiyle karar verildi.
