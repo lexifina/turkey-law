@@ -1,0 +1,8 @@
+10. Hukuk Dairesi 2015/2828 E. , 2015/5346 K.
+
+"İçtihat Metni"İş Mahkemesi
+
+Dava, rücuan tazminat istemine ilişkindir.
+Mahkemece, ilamında belirtildiği şekilde davanın kabulüne karar verilmiştir.
+Hükmün, davacı kurum avukatı ve davalı adına Tasfiye Memuru ... tarafından temyiz edilmesi üzerine, temyiz isteklerinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kâğıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+Dosyadaki yazılara, kararın dayandığı delillerle kanunî gerektirici sebeplere ve özellikle; Davanın yasal dayanağı olan 506 Sayılı Kanunun 26. maddesindeki “...sigortalı veya hak sahibi kimselerin işverenden isteyebilecekleri miktarlarla sınırlı olmak üzere...” bölümünün, Anayasa Mahkemesince 23.11.2006 tarih ve 2003/10 Esas 2006/106 Karar sayılı karar ile iptal edilmiş olması karşısında, Kurumun bu maddeden doğan rücu hakkının, “halefiyete” değil, “kanundan doğan basit rücu hakkına” dayandığının kabul edilmesi ve bu kabul çerçevesinde, Kurumun rücu alacağının, ilk peşin değerin kusura tekabül eden miktarıyla sınırlı bulunmasına ve tazminat hesabının bu şekilde yapılmasının gerekmesine göre; eldeki dosyada, Mahkemece, tavan hesabı yapılması ve buna göre tazminat miktarının belirlenmesi isabetsiz ise de; dosya kapsamına göre, sigortalıya bağlanan gelirin ilk peşin sermaye değeri 88.732,89TL’nın %70 kusur karşılığının 62.113,02TL olması karşısında, anılan yanlışlığın sonuca etkili olmayıp ek davada gözetilebilmesinin mümkün bulunmasına göre yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun olan hükmün ONANMASINA, aşağıda yazılı temyiz harcının davalıdan alınmasına, 23.03.2015 gününde oybirliğiyle karar verildi.
