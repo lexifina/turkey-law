@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2015/3974 E. , 2015/8583 K.
+
+"İçtihat Metni"Yağma suçundan sanık ...'in yapılan yargılanması sırasında; Maden Asliye Ceza Mahkemesiyle Elazığ 1. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Maden Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Elazığ 1. Ağır Ceza Mahkemesinin 03/04/2013 gün ve 2013/133 E. 2013/142 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 23/03/2015 tarihinde oybirliğiyle karar verildi.
