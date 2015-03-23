@@ -1,0 +1,7 @@
+17. Hukuk Dairesi 2014/22788 E. , 2015/4654 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Dosya içeriğine göre dava, iş kazasından kaynaklanan manevi tazminat istemine ilişkindir.
+Başkanlar Kurulu Kararı ve Yargıtay Yasasının 14. maddesine göre temyiz inceleme görevi Yüksek Yargıtay 21.Hukuk Dairesine aittir.
+Bu nedenlerle dosyanın anılan Daire Başkanlığına GÖNDERİLMESİNE 23.03.2015 tarihinde oybirliğiyle karar verildi.
