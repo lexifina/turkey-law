@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2015/3973 E. , 2015/8582 K.
+
+"İçtihat Metni"Başkasına ait banka veya kredi kartının izinsiz kullanılması suretiyle yarar sağlama suçundan sanık ...'un yapılan yargılanması sırasında; Akşehir Ağır Ceza Mahkemesiyle Akşehir Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Akşehir Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Akşehir Asliye Ceza Mahkemesinin 11/06/2014 gün ve 2013/622 E. 2014/377 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 23/03/2015 tarihinde oybirliğiyle karar verildi.
