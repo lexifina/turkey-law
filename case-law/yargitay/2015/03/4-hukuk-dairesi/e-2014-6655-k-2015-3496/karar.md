@@ -1,0 +1,6 @@
+4. Hukuk Dairesi 2014/6655 E. , 2015/3496 K.
+
+"İçtihat Metni"MAHKEMESİ : Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalılar ... ve diğerleri aleyhine 12/02/2013 gününde verilen dilekçe ile kurum zararı nedeni ile maddi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kabulüne dair verilen 28/01/2014 günlü kararın Yargıtay’ca incelenmesi davalılar ..., ..., ... ve ... vekilleri tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik görülmemesine, özellikle ödemede bulunan ... ve ... ödemeleri, davalıların birbirlerine karşı açacakları rücu davasında değerlendirileceğinden, bu durumun sonuca etkili görülmemesine göre yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve yasaya uygun olan kararın ONANMASINA ve aşağıda yazılı onama harcının temyiz eden davalılara sorumlulukları oranında yükletilmesine, peşin alınan harcın bundan mahsubuna 23/03/2015 gününde oybirliğiyle karar verildi.
