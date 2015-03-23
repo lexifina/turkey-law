@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2015/3600 E. , 2015/8616 K.
+
+"İçtihat Metni"Suç işlemek amacıyla örgüt kurma suçundan sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; Konya 11. Asliye Ceza Mahkemesiyle Konya 3. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Konya 11. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Konya 3. Ağır Ceza Mahkemesinin 15/10/2014 gün ve 2014/407 E. 2014/484 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 23/03/2015 tarihinde oybirliğiyle karar verildi.
