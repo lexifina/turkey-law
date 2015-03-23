@@ -1,0 +1,13 @@
+10. Hukuk Dairesi 2014/24385 E. , 2015/5362 K.
+
+"İçtihat Metni"İş Mahkemesi
+
+Dava, sürekli iş göremezlik derecesinin tespiti, belirlenen orana göre sürekli iş göremezlik geliri bağlanması ile farkın yasal faiziyle ödenmesi istemine ilişkindir.
+Mahkemece, ilâmında belirtildiği şekilde davanın kabulüne karar verilmiştir.
+Hükmün, davalı Kurum avukatı tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+Husumet konusu, davanın her aşamasında ileri sürülebilir. Taraflarca ileri sürülmese dahi gerek mahkemece, gerekse Yargıtay’ca tarafların bu yönde bir savunmasının olup olmadığına bakılmaksızın kendiliğinden göz önünde tutulur.
+Dosya kapsamına göre; Kurumca, 21.11.2003 tarihli trafik-iş kazası sonucu yaralanan davacıya iş kazası sigorta kolundan sürekli iş göremezlik geliri bağlanmıştır. Davacı, tazminat davasının derdest olup, meslekte kazanma güç kaybı oranının değiştiğinden bahisle, sürekli iş göremezlik derecesinin tespiti, belirlenen orana göre sürekli iş göremezlik geliri bağlanması ile farkın yasal faiziyle ödenmesini talep etmiştir.
+Eldeki davada alınacak karar ile, iş kazası sonucu bağlanan gelirin miktarında değişiklik meydana gelebilecek, işverenin kusurlu olması halinde Kurumca işverene rücu edilecek olması karşısında, davanın işverenin de hak alanını ilgilendirdiği belirgindir. O halde yapılacak iş; HMK’nun 124. maddesinde “…maddi bir hatadan kaynaklanan veya dürüstlük kuralına aykırı olmayan taraf değişikliği talebi, karşı tarafın rızası aranmaksızın hâkim tarafından kabul edilir. Dava dilekçesinde tarafın yanlış veya eksik gösterilmesi kabul edilebilir bir yanılgıya dayanıyorsa, hâkim karşı tarafın rızasını aramaksızın taraf değişikliği talebini kabul edebilir…” hükmü uyarınca, işverenin tereddüde neden olmayacak şekilde tespiti ile işverene usulüne uygun şekilde husumet yöneltilmeli, göstereceği bütün deliller toplandıktan sonra, tüm deliller birlikte değerlendirilerek varılacak sonuca göre bir karar verilmelidir.
+Mahkemece, yukarıda açıklanan maddi ve hukuki ilkeler gözetilerek, yapılacak inceleme ile hasıl olacak sonuca göre karar verilmesi gerekirken, yazılı şekilde karar verilmiş olması, usul ve yasaya aykırı olup, bozma nedenidir.
+O hâlde, davalı Kurum avukatının bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm sair yönler incelenmeksizin bozulmalıdır.
+SONUÇ: Temyiz edilen hükmün sair yönleri incelenmeksizin yukarıda açıklanan nedenlerle BOZULMASINA, 23.03.2015 gününde oybirliğiyle karar verildi.
