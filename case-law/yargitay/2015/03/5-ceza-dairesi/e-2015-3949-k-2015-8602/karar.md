@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2015/3949 E. , 2015/8602 K.
+
+"İçtihat Metni"Dolandırıcılık suçundan sanık ...'ın yapılan yargılanması sırasında; Samsun 1. Ağır Ceza Mahkemesiyle Samsun 4. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Samsun 4. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Samsun 1. Ağır Ceza Mahkemesinin 30/10/2014 gün ve 2014/197 E. 2014/354 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 23/03/2015 tarihinde oybirliğiyle karar verildi.
