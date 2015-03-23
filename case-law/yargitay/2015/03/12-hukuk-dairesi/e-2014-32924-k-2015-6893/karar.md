@@ -1,0 +1,9 @@
+12. Hukuk Dairesi 2014/32924 E. , 2015/6893 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki borçlu tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Alacaklı vekili tarafından borçlu aleyhinde yazılı sözleşme ile kiralanan taşınmazın kira süresinin bitmesi nedeniyle başlatılan tahliye istemli ilamsız takipte borçlu vekili, takibin ve tahliye emrinin iptali istemi ile İcra Mahkemesine başvurmuş, mahkemece itirazın icra müdürlüğüne yapılması gerektiği nedeniyle takibin görev yönünden reddine karar verildiği görülmüştür.
+Takip şekli itibariyle İİK'nun 274/1. maddesi uyarınca itiraz etmek isteyen kiracının itirazını tahliye emrinin tebliğinde itibaren 7 gün içinde icra dairesine bildirmesi gerekmektedir.
+Somut olayda; başvuru itiraz niteliğinde olup, mahkemenin de kabulünde olduğu üzere itirazın icra dairesine yapılması gerekirken, mahkemeye yapılan başvuru fuzuli bir işlem olup mahkemenin bu sebeple başvuruyu reddetmesi gerekirken, yazılı şekilde istemin görev nedeniyle reddine karar verilmesi isabetsiz ise de; sonuçta istem reddedildiğinden sonucu itibari ile doğru olan kararın onanması yoluna gidilmiştir.
+SONUÇ : Borçlunun temyiz itirazlarının reddi ile sonucu doğru mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366. ve HUMK'nun 438. maddeleri uyarınca (ONANMASINA), alınması gereken 27,70 TL temyiz harcından, evvelce alınan harç varsa mahsubu ile eksik harcın temyiz edenden tahsiline, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 23/03/2015 gününde oybirliğiyle karar verildi.
