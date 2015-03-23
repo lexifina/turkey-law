@@ -1,0 +1,15 @@
+(Kapatılan) 18. Hukuk Dairesi 2015/1619 E. , 2015/4039 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Dava dilekçesinde, Kamulaştırma Yasasının 4650 Sayılı Yasayla değişik hükümleri uyarınca, ... İli Merkez İlçesi ... Köyü 357 parsel sayılı taşınmazın kamulaştırma bedelinin tespiti ve idare adına tescili istenilmiştir. Mahkemece davanın kabulüne karar verilmiş, hüküm davacı vekili tarafından temyiz edilmiştir.
+
+Y A R G I T A Y K A R A R I
+
+Temyiz isteminin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+Dosyadaki yazılara, kararın dayandığı kanıtlarla yasal gerektirici nedenlere ve özellikle kanıtların takdirinde bir isabetsizlik görülmemesine göre sair temyiz itirazları yerinde değildir.
+Ancak;
+1-Kamulaştırma Yasasının 4650 sayılı Yasayla değişik arazilere ilişkin 11.maddesinin 1. fıkrasının (f) bendinde, taşınmazın kamulaştırma (dava) tarihindeki mevkii ve şartlarına göre olduğu gibi kullanılması halinde getireceği net gelir üzerinden değerinin belirleneceği öngörülmektedir. Bu yöntemle taşınmazın değerinin saptanmasında, münavebeye alınacak ürünler ve uygulanacak kapitalizasyon faizi yönünden sulu ya da kuru tarım arazisi niteliğinde olup olmaması önem taşır. Mahallinde yapılan keşif sırasında bu yönde herhangi bir tespit yapılmamış, bilirkişi kurulunun raporunda sulu ziraat yapılan arazi olduğu gerekçesiyle sulu arazilerde uygulanan ürün münavebesi ile buna uygun kapitalizasyon faizi esas alınarak değer biçilmiştir. Bilirkişi kurulu raporunda; dosya üzerinde yapılan incelemede dava konusu taşınmazın diğer parsellerle birlikte venk suyundan istifade eder açıklamasına istinaden sulu tarım arazisi olduğu belirlenmiş ise de; sulamanın dava konusu taşınmazın tamamında ve her mevsim için fiilen yeterli olup olmadığı, dereden sulanıyorsa bu suyun kendi doğal akışı ile mi yoksa özel bir pompalama ya da başka bir sistemle mi taşınmaza ulaştığı, yapılan sulamanın başkasının taşınmazındaki bir havuzdan yapılıyor olması durumunda bu sulamanın daimi ve geçerli kabul edilebilmesi için kaynak üzerinde dava konusu taşınmaz lehine bir irtifak hakkı kurulmuş olması gerektiğinden bunun varlığı ve suyun yeterliliği gibi hususlarda ayrıntılı bir biçimde araştırma yapılıp belirlenmeden, pompalama ile sulama varsa buna ilişkin yapılacak giderlerin de üretim masraflarına ilave edilmesi gerektiği düşünülmeden düzenlenen bilirkişi kurulu raporu esas alınarak karar verilmesi ,
+2-Hükme esas alınan bilirkişi raporunda, değerlendirmeye alınan üzüm bağına ait 2012 yılı itibariyle dekar başına asgari ve azami verimini, üretim maliyetini ve ortalama ürün satış fiyatını gösteren resmi verilerin ..., ... ilçe müdürlüğünden getirtilip bilirkişi raporunun denetlenmesi gerektiğinin dikkate alınmaması,
+Doğru görülmemiştir.
+Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA, 23.03.2015 gününde oybirliğiyle karar verildi.
