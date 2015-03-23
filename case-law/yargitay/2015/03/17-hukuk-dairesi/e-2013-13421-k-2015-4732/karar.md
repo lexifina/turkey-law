@@ -1,0 +1,13 @@
+17. Hukuk Dairesi 2013/13421 E. , 2015/4732 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın kısmen kabulüne dair verilen hükmün süresi içinde davalılar ... ve....... vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+-K A R A R-
+Davacı vekili, davalıların işleteni, sürücüsü ve trafik sigortacısı olduğu aracın müvekkilinin kullandığı motosiklete çarparak yaralanmasına ve malul kalmasına neden olduğunu belirterek fazlaya ilişkin hakları saklı kalmak üzere 100,00 TL işgöremezlik tazminatının davalılardan, 30.000,00 TL manevi tazminatın sigorta şirketi dışındaki davalılardan müştereken ve müteselsilen tahsiline karar verilmesini talep etmiştir.
+Davalılar, davanın reddini savunmuştur.
+Mahkemece, toplanan deliller ve benimsenen bilirkişi raporuna göre; maddi tazminat talebinin kabulü ile taleple bağlı kalınarak 100,00 TL'nin davalı sigorta şirketi yönünden dava tarihinden, diğer davalılar yönünden kaza tarihinden itibaren işleyecek yasal faizi ile birlikte davalılardan müştereken ve müteselsilen tahsiline, manevi tazminat talebinin kısmen kabulü ile 10.000,00 TL manevi tazminatın sigorta şirketi dışındaki davalılardan kaza tarihinden itibaren işleyecek yasal faizi ile birlikte müştereken ve müteselsilen tahsiline karar verilmiş; hüküm, davalılar ... ve ......... vekili tarafından temyiz edilmiştir.
+1-Dosya içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre, davalılar ... ve ... vekilinin aşağıdaki bendin kapsamı dışında kalan ve yerinde görülmeyen sair temyiz itirazlarının reddine karar vermek gerekmiştir.
+2-Dava, trafik kazasından kaynaklanan cismani zarar nedeniyle maddi ve manevi tazminat istemine ilişkindir.
+Davacı,...Eğitim ve Araştırma Hastanesi'nde hizmetli kadrosunda görevli iken adı geçen hastanenin 23/07/2012 havale tarihli yazısına göre 17/05/2010 tarihinde emekli olmuştur. Bu durumda mahkemece, aktüer bilirkişiden, davacının emekli olduğu tarih gözetilerek yeniden hesaplama yapılması hususunda ek rapor alınıp sonucuna göre karar verilmesi gerekirken yazılı şekilde hüküm kurulması doğru görülmemiştir.
+SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle, davalılar ... ve ...... vekilinin sair temyiz itirazlarının reddine, (2) nolu bentte açıklanan nedenlerle davalılar ... ve ..... vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA, peşin alınan harcın istek halinde temyiz eden davalılar ... ve....ne geri verilmesine 23.3.2015 gününde oybirliğiyle karar verildi.
