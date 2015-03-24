@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2013/6103 E. , 2015/24137 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik, iftira
+HÜKÜM : Mahkumiyet
+
+Hakkında gerçek kimlik bilgileriyle adam öldürmeye teşebbüs suçundan yakalama kararı bulunan sanığın bulunduğu araçtan şüphelenilerek durdurulup kimliği sorulduğunda gerçek kişi olan ... adına düzenlenmiş sahte nüfus cüzdanını ibraz ederek kendisini bu isimle tanıtması ve yapılan üst aramasında ... marka 9 mm tabanca ve 15 adet merminin ele geçirilmesi üzerine soruşturma başlatılmak üzere polis merkezinde götürülüp burada yapılan araştırmalar sonucunda gerçek kimliğinin tespit edilmesi şeklinde gerçekleşen olayda 6136 sayılı Yasaya muhalefet suçuna ilişkin soruşturma işlemlerinin sahte kimlik bilgilerine göre gerçekleştirilmesi karşısında 5237 sayılı TCK'nun 267. maddesindeki suçun oluşacağından tebliğnamedeki bozma düşüncesine iştirak edilmemiş, sanığın gerçek kimliğinin görevlilerce yapılan inceleme sonucunda ortaya çıkmasına rağmen etkin pişmanlık hükümlerinin uygulanması, tekerrüre esas geçmiş hükümlülüğü bulunmasına karşın 5237 sayılı TCK'nun 58. maddesinin uygulanmaması aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+Toplanan deliller karar yerinde incelenip, sanığın suçlarının sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde vasfı tayin, cezayı azaltıcı sebebin nitelik ve derecesi takdir kılınmış ve incelenen dosyaya göre verilen hükümde eleştiri dışında bir isabetsizlik görülmemiş olduğundan sanık ile müdafiinin yerinde görülmeyen temyiz itirazlarının reddiyle hükümlerin ONANMASINA, 24.03.2015 gününde oybirliği ile karar verildi.
