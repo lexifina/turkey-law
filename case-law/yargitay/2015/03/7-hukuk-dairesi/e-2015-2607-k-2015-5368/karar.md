@@ -1,0 +1,13 @@
+7. Hukuk Dairesi 2015/2607 E. , 2015/5368 K.
+
+"İçtihat Metni"İş Mahkemesi
+Dava Türü : Alacak
+
+Taraflar arasındaki dava sonucunda verilen hükmün, Yargıtayca duruşmalı olarak incelenmesi süresi içinde davalı vekili tarafından istenilmekle, duruşma için tebliğ edilen 24.03.2015 günü belirlenen saatte temyiz eden davalı ...ne izafeten Büyükşehir Belediye Başkanlığı vekili Av. ... geldi. Karşı taraftan gelen olmadı. Gelenin huzuru ile duruşmaya başlandı. Duruşmada hazır bulunan tarafın sözlü açıklamaları dinlendi. Duruşmanın bittiği bildirildi. Dosyadaki belgeler incelendi. Gereği görüşüldü:
+1-Dosyadaki yazılara, hükmün Dairemizce de benimsenmiş bulunan yasal ve hukuksal gerekçeleriyle dayandığı maddi delillere ve özellikle bu delillerin takdirinde bir isabetsizlik görülmemesine göre davalının aşağıdaki bendin kapsamı dışında kalan temyiz itirazlarının reddine,
+2-Davacı vekili, davacının mevsimlik işçilik döneminde geçen çalışmalarının derece ve kademesinde dikkate alınmaması nedeniyle ücret farkı, akti ilave tediye farkı, yasal ilave tediye farkı ve yıpranma primi farkı alacaklarının tahsilini talep etmiştir.
+Davalı davanın reddine karar verilmesini istemiştir.
+Mahkemece davanın kısmen kabulüne karar verilmiştir.
+Mahkemece davanın belirsiz alacak davası olduğu kabul edilmiştir. Oysa dava dilekçesinde davanın açıkça tahsil amaçlı belirsiz alacak davası olduğu yazmamaktadır. Davanın hukuki nitelendirmesi hakime aittir. Davanın Toplu İş Sözleşmesinden kaynaklı fark alacaklara ve 6772 sayılı Yasadan kaynaklanan ilave tediye alacaklarına yönelik olduğu dikkate alındığında derece ve kademenin taraflarca tespiti ve alacağın belirlenmesi kural olarak mümkün olduğundan davanın belirsiz alacak davası olarak açılamayacağı açıktır. Ancak, derece ve kademe uygulamasından yararlandırılmayan davacının haktan faydalanıp faydalanamayacağı tartışmalı olduğundan HMK.'nun 109.maddesi kapsamında kısmi dava açılması mümkündür. Davanın kısmi dava esasları çerçevesinde görülüp sonuçlandırılmaması hatalıdır.
+Mahkemece dava belirsiz alacak davası olmadığı halde yasal ilave tediye alacağına dava ve ıslah tarihlerinden itibaren faize hükmedilmesi gerekirken dava tarihinden itibaren hükmedilmesi, ayrıca kabul edilen alacaklarının miktarlarını denetime elverişli olacak şekilde tek tek yazmadan toplam miktar üzerinden hüküm kurulması hatalı olup bozma nedenidir.
+SONUÇ:Temyiz olunan kararın, yukarıda yazılı nedenlerle BOZULMASINA, Yargıtay duruşmasında kendisini vekille temsil ettiren davalı yararına takdir olunan 1.100,00 TL avukatlık ücretinin davacıdan alınarak davalıya verilmesine, peşin alınan temyiz harcının istek halinde davalıya iadesine, 24.03.2015 gününde oybirliğiyle karar verildi.
