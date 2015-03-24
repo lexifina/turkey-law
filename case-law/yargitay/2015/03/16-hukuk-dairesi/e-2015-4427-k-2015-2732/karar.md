@@ -1,0 +1,9 @@
+16. Hukuk Dairesi 2015/4427 E. , 2015/2732 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ : KULLANIM KADASTROSU
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kullanım kadastrosu sırasında ..... Köyü çalışma alanında bulunan 101 ada 1359 parsel sayılı 4.010,24 metrekare yüzölçümündeki taşınmaz, kadastro tutanağının beyanlar hanesine, 6831 sayılı Yasa'nın 2/B maddesi uyarınca orman sınırları dışına çıkarıldığı ve 1997 tarihinden itibaren .... ve .......'ün fiili kullanımında bulunduğu şerhi yazılarak tarla vasfıyla Hazine adına tespit ve tescil edilmiştir. Davacı Hazine vekili, çekişmeli taşınmazda kimsenin zilyet bulunmadığı iddiasına dayanarak dava açmıştır. Mahkemece yapılan yargılama sonunda davanın durdurulmasına, çekişmeli taşınmaz hakkında 6292 sayılı Yasa kapsamında gerekli başvuruların yapılmaması veya bu başvuruların yapılmasına karşın gerekli yükümlülüklerin yerine getirilmemesi halinde davaya devam olunarak genel hükümlere göre karar verilmesine, tapu kaydına, taşınmazın kadastro tutanağının beyanlar hanesinde yer alan kullanıcı şerhine yönelik olarak Hazine tarafından açılmış bir dava bulunduğu ve bu davanın 6292 sayılı Kanun'un 9. maddesi uyarınca durdurulduğu şerhinin yazılmasına karar verilmiş; hüküm, davacı Hazine vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle Yasa'ya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve Yasa'ya uygun olan hükmün ONANMASINA, Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına,
+24.03.2015 gününde oybirliği ile karar verildi.
