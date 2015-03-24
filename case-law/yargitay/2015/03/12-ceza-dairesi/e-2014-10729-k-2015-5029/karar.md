@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2014/10729 E. , 2015/5029 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm : Beraat
+
+Taksirle öldürme suçundan sanığın beraatine ilişkin hüküm, katılan tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Olay günü gece vakti bölünmüş tek yönlü ortada bariyer bulunan yolda yaya üst geçidine 18 metre mesafede sağdan sola doğru karşıdan karşıya geçmek isteyen yayaya sol şerit üzerinde aracının ön kısmı ile çarpması sonucu ölümüne sebep olduğu olayda; sanığın aşamalarda değişmeyen ifadesine göre yanında seyreden kamyonetin önünden yayanın aniden önüne çıktığını beyan ettiği, olayın görgü tanığı ...'in de olayın hemen akabinde alınan ifadesinde bu beyanı doğruladığı anlaşılmakla sanığın yayanın aniden yan şeritteki kamyonetin önünden geçerek seyir şeridine girmesi sonucu meydana gelen olayda, kusurunun bulunmadığı bu itibarla keşif sonrası düzenlenen bilirkişi raporunda belirlenen kusur durumlarının oluş ve dosya kapsamına uygun olduğu anlaşılmakla sanığın beraatinde bir isabetsizlik görülmediğinden tebliğnamede bu konuda bozma öneren 2 nolu görüşe ve ölenin meydana gelen olay sonucu genel beden travmasına bağlı vertebra, kot, ektremite kırıkları beyin doku harabiyeti ve beyin kanaması sonucu öldüğünün 09.01.2010 tarihli .... İhtisas Dairesi raporunda belirtildği ve oluşun trafik kazasına bağlı genel vücut travması dışında başka bir nedenle meydana geldiği hususunda bir iddia da bulunmadığı anlaşıldığından tebliğnamedeki otopsi tutanağının dosyada bulunmaması nedeniyle bozma öneren 1 nolu görüşe iştirak edilmemiştir.
+Yapılan yargılama sonunda yüklenen suç açısından failin taksirinin bulunmadığının gerekçeleri gösterilerek, mahkemece kabul ve takdir kılınmış olduğundan, katılanın bir nedene dayanmayan temyiz itirazlarının reddiyle, beraate ilişkin hükmün isteme aykırı olarak ONANMASINA, 24.03.2015 tarihinde oybirliğiyle karar verildi
