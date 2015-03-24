@@ -1,0 +1,16 @@
+(Kapatılan) 18. Hukuk Dairesi 2014/15523 E. , 2015/4271 K.
+
+"İçtihat Metni" MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Davacı vekili dava dilekçesinde, mimari projeye aykırılıkların eski hale getirilmesi ile tazminat istemiştir. Mahkemece davanın kısmen kabul kısmen reddine karar verilmiş, hüküm davacı ve davalılar vekilleri tarafından temyiz edilmiştir.
+
+Y A R G I T A Y K A R A R I
+
+Temyiz istemlerinin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+Davacı vekili dava dilekçesinde, hidrofor, wc, yeşil alana parke döşenmesi suretiyle mimari projeye aykırılıkların eski hale getirilmesini, eski hale getirme bedeli, gayrimenkulde oluşan değer kaybı, pencere demirlerinin takılması ücreti ile taşınma ve tadilat bedeli ve tazminat istemiştir. Mahkemece eski hale getirme bedeli olarak 6.200,00 TL ile 2.980,00 TL nakliye, tamirat ve pencere demiri takma bedelinin davalılardan tahsiline, diğer taleplerin reddine karar verilmiştir.
+Dosyadaki yazılara, kararın dayandığı kanıtlarla yasal gerektirici nedenlere ve özellikle kanıtların takdirinde bir isabetsizlik görülmemesine göre sair temyiz itirazları yerinde değildir.
+Ancak;
+634 sayılı Kat Mülkiyeti Kanununun 19. maddesinde “Kat malikleri, anagayrimenkulün bakımına ve mimarı durumu ile güzelliğini ve sağlamlığını titizlikle korumaya mecburdurlar” 2.fıkrasında ise “Kat maliklerinden biri, bütün kat maliklerinin beşte dördünün yazılı rızası olmadıkça anagayrimenkulün ortak yerlerinde inşaat, onarım ve tesisler, değişik renkte dış badana veya boya yaptıramaz. Her kat maliki anagayrimenkule ve diğer bağımsız bölümlere, kusuru ile verdiği zarardan dolayı diğer kat maliklerine karşı sorumludur.” düzenlemesi, Yasanın 33.maddesinin 1. fıkrasının son cümlesinde “Kat maliklerinden birinin yahut onun katından kira akdine, oturma hakkına veya başka bir sebebe dayanarak devamlı surette faydalanan kimsenin, borç ve yükümlerini yerine getirmemesi yüzünden zarar gören kat maliki veya kat malikleri, anagayrimenkulün bulunduğu yerin sulh mahkemesine başvurarak hâkimin müdahalesini isteyebilir” 2. fıkrasında
+ise “Hakim, ilgilileri dinledikten sonra, bu kanuna ve yönetim planına ve bunlarda bir hüküm yoksa, genel hükümlere ve hakkaniyet kaidelerine göre derhal kararını verir ve bunun, tesbit edeceği kısa bir süre içinde yerine getirilmesi lüzumunu ilgiliye tefhim veya tebliğ eder.” hükümleri yer almaktadır.
+Açıklanan yasal düzenlemeler karşısında, İcra ve İflas Kanununun 30. maddesinde bir işin yapılmasına ilişkin mahkeme kararlarının ne şekilde yerine getirileceği açıkça belirtilmiş olup, mahkemece bilirkişi raporunda tespit edilen mimari projeye aykırılıkların eski hale getirilmesine hükmedilmesi ve yapılmasına hükmedilen işlemlerin yerine getirilmesi için davalılara Kat Mülkiyeti Yasası'nın 33. maddesi hükmü uyarınca uygun süre verilmesi ile yetinilmesi gerekirken, eski hale getirme bedeli olarak tespit edilen 6.200,00 TL'nin davalılardan tahsili ile davacılara verilmesine şeklinde hüküm kurulması doğru görülmemiştir.
+Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA, temyiz peşin harçlarının istek halinde temyiz edenlere iadesine, 24.03.2015 gününde oybirliğiyle karar verildi.
