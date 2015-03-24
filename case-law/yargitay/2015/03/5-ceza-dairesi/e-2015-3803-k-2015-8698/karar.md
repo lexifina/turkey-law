@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2015/3803 E. , 2015/8698 K.
+
+"İçtihat Metni"Tehdit ve işyeri dokunulmazlığının ihlali suçlarından sanıkların yapılan yargılanmaları sırasında; Kahramanmaraş 2. Ağır Ceza Mahkemesiyle Kahramanmaraş 5. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Kahramanmaraş 2. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Kahramanmaraş 5. Asliye Ceza Mahkemesinin 18/04/2014 gün ve 2014/147 E. 2014/219 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 24/03/2015 tarihinde oybirliğiyle karar verildi.
