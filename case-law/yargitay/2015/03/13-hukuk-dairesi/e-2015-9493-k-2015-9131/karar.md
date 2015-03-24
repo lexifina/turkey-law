@@ -1,0 +1,12 @@
+13. Hukuk Dairesi 2015/9493 E. , 2015/9131 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki itirazın iptali davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kabulüne yönelik olarak verilen hükmün süresi içinde davalılar avukatınca temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+
+KARAR
+Davacı, davalılara PTT makbuzları ile borç gönderdiğini, bu paranın geri ödenmemesi üzerine davalılar hakkında icra takibi yaptığını, davalıların itirazı üzerine takibin durduğunu belirterek itirazın iptali ile icra inkar tazminatının davalılardan tahsilini talep etmiştir.
+Davalılar, davacının ekonomik sıkıntıda bulunması nedeniyle davacıya borç verdiklerini, davacının PTT kanalı ile gönderdiği paraların aldığı borcun geri ödenmesi olduğunu belirterek davanın reddini dilemişlerdir.
+Mahkemece, davalılardan ...'ün posta çeki hesabına ait bidirim cetveli incelendiğinde, davacının davalı ...'ün posta çeki hesabına toplam 14.150 TL yatırdığını, davalı taraf davacıya borç para verdiğini, bu paraların iadesi olarak kendine iade edildiğini beyan etmiş ise de, davalının daha önce davacıya borç para verdiğine ilişkin herhangi bir makbuz ve belge sunulmadığından, davalı tarafın savunmalarına itibar edilmediği gerekçeleri ile davanın kabulüne karar verilmiş; hüküm, davalılar tarafından temyiz edilmiştir.
+1-Davacı, PTT makbuzu ile davalıya borç verdiğini, ancak ödenmediğini, yaptığı icra takibine haksız olarak itiraz edildiğini belirterek bu davayı açmıştır. Davalı taraf karz akdini kabul etmemiştir. Davacının, PTT makbuzu ile davalılardan ... hesabına 14.150 TL ödeme yaptığı dosya içeriği ile sabit olduğu gibi bu husus taraflarında kabulündedir. Uyuşmazlık, gönderilen havale ile davalılara borç verildiği mi yoksa mevcut bir borcun ödenmesi amacıyla mı yapıldığı hakkındadır. Kural olarak TMK'nın 6.maddesi ve HMK'nın 200. (HUMK 288) maddesi gereğince davacı karz akdini yasal delillerle kanıtlamalıdır. Davacı iddiasını ispat için PTT havalesine dayanmıştır. Havale bir ödeme vasıtasıdır. Bu nedenle havalenin mevcut bir borcun ödenmesi amacıyla yapıldığına dair karine vardır. Bu durumda davacı taraf, davalılara borç olarak para havale ettiği iddiasını yasal delillerle ispat etmek zorundadır. Mahkemece, ispat yükü ters çevrilerek davanın kabulüne karar verilmesi usul ve yasaya aykırı olup bozmayı gerektirir.
+SONUÇ:Yukarıda açıklanan nedenle kararın davalılar yararına BOZULMASINA, peşin alınan harcın istek halinde iadesine, 24/03/2015 gününde oybirliğiyle karar verildi.
