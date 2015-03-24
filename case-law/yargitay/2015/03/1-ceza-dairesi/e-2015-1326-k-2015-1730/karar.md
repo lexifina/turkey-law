@@ -1,0 +1,9 @@
+1. Ceza Dairesi 2015/1326 E. , 2015/1730 K.
+
+"İçtihat Metni"MAHKEMESİ : Ağır Ceza Mahkemesi
+SUÇ : Kasten öldürmeye teşebbüs, 6136 sayılı Yasaya aykırılık, hakaret, tehdit
+
+TÜRK MİLLETİ ADINA
+1- Sanık ..'nin tabanca ile ateş etmesi sonucu mağdur ..’nın sağ kalçadan giriş çıkış ve sol uyluk dış yüzde giriş olmak üzere iki yerinden hayati tehlike meydana getirmeyecek ve basit tıbbi müdahale ile giderilebilecek şekilde yaraladığı olayda;
+Teşebbüs nedeni ile 9 ile 15 yıl arasında ceza öngören 5237 sayılı TCK.nun 35. maddesi ile uygulama yapılırken, meydana gelen zararın ağırlığı dikkate alınarak, makul bir ceza tayin edilmesi yerine, hiç isabet olmaması durumlarında uygulanabilecek şekilde 9 yıl hapis cezasına hükmedilerek eksik ceza tayini yasaya aykırı ise de, aleyhe temyiz bulunmadığından bu husus bozma nedeni yapılmamıştır.
+2- Toplanan deliller karar yerinde incelenip, sanık ...’nin mağdur ..’yı öldürmeye teşebbüs ve 6136 sayılı Yasaya aykırılık suçlarının sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suçlarının niteliği tayin, takdiri cezayı azaltıcı sebebin niteliği takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, sanık .. hakkında hakaret ve tehdit suçlarından elde edilen delillerin hükümlülüğe yeter nitelik ve derecede bulunmadığı gerekçeleri gösterilerek mahkemece kabul ve takdir kılınarak beraatine hükmedilmiş, incelenen dosyaya göre verilen hükümlerde eleştiri nedeni dışında isabetsizlik görülmemiş olduğundan, sanık .. müdafiinin eksik incelemeye, suç vasfına, tahrik indiriminin uygulanması gerektiğine ve 6136 sayılı Yasaya aykırılık suçunda erteleme ve hükmün açıklanmasının geri bırakılmasına karar verilmesi gerektiğine yönelen, müdahil ..’nin sanık ... yönünden sübuta ilişen ve yerinde görülmeyen temyiz itirazlarının reddiyle, sanık .. hakkındaki mahkumiyet hükümleri ile sanık .. hakkındaki beraat hükümlerinin tebliğnamedeki düşünce gibi ONANMASINA, 24/03/2015 gününde oybirliği ile karar verildi.
