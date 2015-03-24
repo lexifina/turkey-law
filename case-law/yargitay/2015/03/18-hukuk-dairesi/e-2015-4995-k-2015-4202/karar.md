@@ -1,0 +1,14 @@
+(Kapatılan) 18. Hukuk Dairesi 2015/4995 E. , 2015/4202 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Dava dilekçesinde; inşaatın bitirilmesi, apartman ortak kullanım alanlarının ve asansörün tamamlanması için yapılan masraflardan davalıların hisselerine düşen bedellerin tahsili istenilmiştir. Mahkemece davanın kısmen kabulüne karar verilmiş, hükmün temyiz incelemesinin duruşmalı olarak yapılması davacılar vekili tarafından yasal süresi içinde verilen temyiz dilekçesi ile istenilmekle taraflara yapılan tebligat üzerine duruşma için tayin olunan 03.03.2015 tarihinde temyiz eden davacılar vekili Av.... ve aleyhine temyiz olunan davalı ... vekili Av. ... geldiler. Gelen vekillerin sözlü açıklamaları dinlendikten sonra dosyadaki bütün kağıtlar okunarak, tetkik hakiminin açıklamaları dinlenip, gereği düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+1-Dava konusu ... ... Sitesinin üzerinde kurulduğu parsel ya da parsellerde kat mülkiyeti veya kat irtifakı kurulup kurulmadığı, bir ya da birden fazla parsel üzerinde olup olmadığı, birden fazla parsel üzerinde bulunuyorsa 5711 sayılı Yasa ile değişik Kat Mülkiyeti Yasasının 66 ve 67. maddeleri gereğince toplu yapıyı oluşturan imar parselleri ve ortak yerlerin tapuda birbirleriyle bağlantılarını sağlamak suretiyle irtibatlandırılıp irtibatlandırılmadığı sorularak buna ilişkin tapu kayıtlarının ve toplu yapı yönetim planı örneğinin, toplu yapı kurulmamış ise ilgili ada ve parsellere ait tapu kaydı ve yönetim planı örneklerinin tapu müdürlüğünden getirtilerek dosyaya konulmasından,
+2-... ... ... Arsa ve Konut Yapı Kooperatifi üyeleri arasında kura çekilmek suretiyle ferdileşmeye geçilip geçilmediğinin, geçilmiş ise ferdileştirme tutanaklarının, kat irtifakı kurulmuş ise yapının fiilen tamamlanmış ve bağımsız bölümlerin üçte ikisinin fiilen kullanılmaya başlanmış olup olmadığının ilgili yönetimden sorulması ve düzenlenecek tutanakla bunların tespit edilmesinden,
+3-Davacılara dava açmak için kat malikleri kurulunca yetki verilip verilmediği, verilmiş ise bu kararın aslı ya da onaylı bir örneği ile ilgili kararı içeren kat malikleri kurulu karar defterinin yönetimden temin edilip dosyaya konulmasından,
+4-Davaya konu taşınmaza ait mimari proje ve bu projede sonradan değişiklik yapılmış ise buna ilişkin tadilat projeleri (onay tarihlerini gösterir şekilde) ile tadilat projelerinin onay tarihindeki tüm kat maliklerinin ya da kat irtifakı sahiplerinin rızasına ilişkin belge ve bilgilerin tapu müdürlüğü ile belediye başkanlığından temin edilmesinden,
+5-... 6.Asliye Hukuk Mahkemesinin 2010/400 Esas, ... 9. Asliye Hukuk Mahkemesinin 2010/30 D. İş ile ... 7.Asliye Hukuk Mahkemesinin 2011/288 Esas sayılı dosyalarının getirtilerek bu dosyaya konulmasından,
+Sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 24.03.2015 gününde oybirliğiyle karar verildi.
