@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2015/3826 E. , 2015/8683 K.
+
+"İçtihat Metni"Uyuşturucu veya uyarıcı madde ticareti yapma veya sağlama suçundan sanıkların yapılan yargılanmaları sırasında; Küçükçekmece 14. Asliye Ceza Mahkemesi, Büyükçekmece 2. Sulh Ceza Mahkemesi ve Bakırköy 10. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev ve yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Küçükçekmece 14. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Bakırköy 10. Ağır Ceza Mahkemesinin 30/11/2012 gün ve 2012/400 E. 2012/421 K. sayılı GÖREVSİZLİK VE YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 24/03/2015 tarihinde oybirliğiyle karar verildi.
