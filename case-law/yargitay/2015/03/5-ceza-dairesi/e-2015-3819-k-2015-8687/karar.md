@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2015/3819 E. , 2015/8687 K.
+
+"İçtihat Metni"Kasten yaralama suçundan sanık ...'un yapılan yargılanması sırasında; Bakırköy 15. Ağır Ceza Mahkemesiyle Bakırköy (kapatılan) 2. Sulh Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine, CMK'nın 225/1. maddesi hükmüne ve Bakırköy 15. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Bakırköy (kapatılan) 2. Sulh Ceza Mahkemesinin 29/04/2014 gün ve 2014/103 E. 2014/641 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın 6545 sayılı Yasa hükümlerine göre işlem yapılmak üzere mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 24/03/2015 tarihinde oybirliğiyle karar verildi.
