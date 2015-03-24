@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2014/10762 E. , 2015/5014 K.
+
+"İçtihat Metni"Mahkemesi :Sulh Ceza Mahkemesi
+Suç : Taksirle yaralama
+Hüküm : TCK'nın 89/1-3b, 62/1, 52/2-4, 53/6. maddeleri gereğince mahkûmiyet, sürücü belgesinin geri alınması, temyiz talebinin reddi
+
+Taksirle yaralama suçundan sanığın mahkumiyetine ilişkin hükme yönelik temyiz isteminin reddi kararı sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanık hakkında adli para cezası ile birlikte 5237 sayılı TCK’nın 53/6 maddesi uyarınca sürücü belgesinin geri alınmasına da karar verilmiş olması nedeniyle hükmün temyizi mümkün olduğu halde, sanık savunmanının hazır olduğu 27/11/2013 tarihli duruşmada kararın "kesin" olduğunun belirtilmiş olması, sanık savunmanının da, gerekçeli kararın kendisine 31/12/2013 tarihinde tebliği üzerine asıl karara yönelik 31/12/2013 tarihinde yaptığı temyiz başvurusunun yasal süre içerisinde olduğunun anlaşılması karşısında, hükmün kesin olduğu nedeniyle temyiz talebinin reddine dair 02/01/2014 tarihli Ek karar kaldırılarak yapılan incelemede;
+Oluşa ve dosya kapsamına göre belediyede otobüs şoförü olarak çalışan sanığın olay günü otobüste yolcu olarak bulunan katılanın otobüsün orta kapısından inerken sanığın dikkatsiz ve acele davranarak aracı hareket ettirmesi sonucu katılanın merdivenlerden düşerek vücudunda uzuv kaybı olacak şekilde yaralanmasına neden olduğu olayda tam kusurlu sanık hakkında temel ceza tayin edilirken, kusuru ve oluşan zararın derecesi dikkate alınarak, alt sınırdan uzaklaşılması gerektiğinin gözetilmemesi, temyiz edenin sıfatına göre bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafiinin kusur oranına ve lehe hükümlerin uygulanması gerektiğine ilişkin temyiz itirazlarının reddiyle, eleştirilen husus dışında sair yönleri usul ve kanuna uygun olan hükmün isteme uygun olarak ONANMASINA, 24.03.2015 tarihinde oybirliğiyle karar verildi.
