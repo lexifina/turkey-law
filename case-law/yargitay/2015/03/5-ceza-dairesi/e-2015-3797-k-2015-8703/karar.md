@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2015/3797 E. , 2015/8703 K.
+
+"İçtihat Metni"Hırsızlık suçundan sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; Gaziantep 5. Ağır Ceza Mahkemesiyle Gaziantep 19. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine, CMK'nın 6. maddesi hükmüne ve Gaziantep 19. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Gaziantep 5. Ağır Ceza Mahkemesinin 23/09/2014 gün ve 2014/268 E. 2014/296 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 24/03/2015 tarihinde oybirliğiyle karar verildi.
