@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2014/3013 E. , 2015/24127 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : Beraat
+
+5237 sayılı TCK'nun 67/2. maddesinde bir suçla ilgili olarak dava zamanaşımını kesen sebepler arasında CMK'nun 98. maddesine göre çıkarılan “yakalama emri”'nin sayılmadığı cihetle zamanaşımını kesen en son işlemin 27.11.2006 tarihli iddianame olduğu kabul edilerek yapılan incelemede;
+5237 sayılı Türk Ceza Kanununun 7 ve 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükmü karşısında; sanığa yüklenen “resmi belgede sahtecilik” suçunun yasada gerektirdiği cezasının türü ve üst sınırı itibariyle tabi olduğu, suç tarihi itibariyle yürürlükte bulunan ve lehe olan 5237 sayılı TCK’nun 204/1. maddesinde öngörülen cezasının üst sınırı itibariyle tabi olduğu aynı Kanunun 66/1-e maddesinde öngörülen 8 yıllık asli dava zamanaşımının, kesici son işlem olan iddianamenin düzenlendiği 27.11.2006 tarihinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış, O yer Cumhuriyet savcısının temyiz itirazları bu nedenle yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılama yapılmasını gerektirmeyen bu hususta aynı Kanunun 322. maddesinde öngörülen yetkiye dayanılarak karar verilmesi mümkün olduğundan, sanık hakkında açılan kamu davasının 5237 sayılı TCK'nun 66/1-e ve 5271 sayılı CMK’nun 223/8. maddeleri uyarınca DÜŞÜRÜLMESİNE, 24.03.2015 gününde oybirliğiyle karar verildi.
