@@ -1,0 +1,12 @@
+17. Hukuk Dairesi 2013/19483 E. , 2015/4818 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın kısmen kabulüne dair verilen hükmün süresi içinde davalılar ... ve ... vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+-K A R A R-
+Davacı vekili, müvekkilinin yolcu olarak bulunduğu davalı ... yönetimindeki minibüs ile davalı ...'ın sevk ve idaresindeki traktörün çarpışması neticesinde her iki kolunda kırık meydana gelecek şekilde yaralandığını, çeşitli ameliyatlar geçirdiğini ve bir yıl boyunca çalışamadığını, kaza nedeniyle maddi ve manevi zarara uğradığını ileri sürerek fazlaya ilişkin hakları saklı kalmak kaydıyla 1.000,00 TL maddi tazminat ile 10.000,00 TL manevi tazminatın davalılardan tahsiline karar verilmesini talep etmiş; 22/052013 tarihli celsede, talep edilen maddi tazminatın, müvekkilinin hastaneye gidiş-geliş için yaptığı masraflara ilişkin olduğunu bildirmiştir.
+Davalılar ... ve ... vekili, kazanın oluşumunda karşı araç sürücüsünün kusurlu olup müvekkili ...'in kusursuz olduğunu, kazaya karışan müvekkili ...'e ait aracın ....'ye kasko sigortalı olduğundan öncelikle sigorta şirketine başvurulması gerektiğini belirterek davanın reddini savunmuştur.
+Davalı .... temsilcisi, davanın reddini savunmuştur.
+Davalı ..., davaya cevap vermemiştir.
+Mahkemece, toplanan delillere göre, davanın kısmen kabulü ile; maddi tazminat talebine ilişkin delil sunulmadığından ispatlanamayan istemin reddine, manevi tazminat talebinin kısmen kabulü ile 7.500,00 TL manevi tazminatın dava tarihinden itibaren işleyecek yasal faiziyle birlikte davalılardan müştereken ve müteselsilen tahsili ile davacılara verilmesine karar verilmiş; hüküm, davalılar ... ve ... vekilince temyiz edilmiştir.
+Dosya içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp değerlendirilmesinde ve özellikle manevi tazminat talebi ile ilgili olarak olayın meydana geliş şekli, tarafların ekonomik ve sosyal durumları, olay nedeniyle duyulan acı ve elemin derecesi ve BK'nın 47. maddesindeki (6098 sayılı TBK m. 56) özel haller dikkate alınarak hak ve nesafet kuralları çerçevesinde hüküm kurulmuş olmasına göre, davalılar ... ve ... vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddiyle usul ve yasaya uygun bulunan hükmün ONANMASINA ve aşağıda dökümü yazılı 384,07 TL kalan onama harcının temyiz eden davalılar ... ve ...'dan alınmasına 24/03/2015 gününde oybirliğiyle karar verildi.
