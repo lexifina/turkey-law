@@ -1,0 +1,8 @@
+1. Ceza Dairesi 2015/907 E. , 2015/1728 K.
+
+"İçtihat Metni"MAHKEMESİ : Ağır Ceza Mahkemesi
+SUÇ : Kasten yaralama
+
+TÜRK MİLLETİ ADINA
+Toplanan deliller karar yerinde incelenip, sanık ..’in mağdur .. kasten yaralama suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suç niteliği tayin, cezayı azaltıcı bir sebep bulunmadığı takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre bozma üzerine verilen hükümde düzeltme nedeni dışında bir isabetsizlik görülmemiş olduğundan, sanık ve müdafıinin sübuta, indirim hükümlerinin uygulanması gerektiğine yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle,
+Türkiye Cumhuriyeti Anayasası'nın 90. maddesi delaleti ile Ülkemizin de taraf olduğu Avrupa İnsan Hakları Sözleşmesi’nin 6/3-c maddesi gereğince, ayrıca Avrupa İnsan Hakları Mahkemesinin, Sözleşmenin anılan maddesinde yer alan ücretsiz müdafii yardımından yararlanma koşullarından “adaletin selametinin gerektirmesi” kıstası ile ilgili yerleşmiş içtihatları da dikkate alınarak; sanığın 5271 sayılı CMK'nun 150/2-3 maddesi gereğince kendisine atanan zorunlu müdafii yardımından ücretsiz olarak faydalanma hakkı bulunduğu halde, müdafii masrafının yargılama giderleri arasında gösterilmesi hukuka aykırı ise de, bu husus yeniden yargılama yapılmasını gerektirmediğinden, 1412 sayılı CMUK'nun 322. maddesinin verdiği yetkiye dayanılarak, hüküm fıkrasında yer alan yargılama giderlerinden müdafii masrafının çıkartılmasına ve yargılama giderleri toplamının 678 TL olarak değiştirilmesine karar verilmek suretiyle DÜZELTİLEN hükmün, tebliğnamedeki düşünceye uygun olarak (ONANMASINA), 24/03/2015 gününde oybirliği ile karar verildi.
