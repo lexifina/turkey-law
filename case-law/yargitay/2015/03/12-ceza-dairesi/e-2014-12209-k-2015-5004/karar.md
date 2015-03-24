@@ -1,0 +1,12 @@
+12. Ceza Dairesi 2014/12209 E. , 2015/5004 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm : TCK'nın 85/1, 62/1, 50/4, 52/2-4, 53/6. maddeleri gereğince mahkumiyet
+
+Taksirle öldürme suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın, mahkumiyet kararının kanuna aykırı olduğuna, hakkında hükmün açıklanması geri bırakılması hükümlerinin uygulanması gerektiğine ilişkin temyiz itirazının reddine, ancak;
+1-Sanık hakkında taksirle öldürme suçundan TCK'nın 85/1. 62 maddeleri gereğince hükmedilen sonuç 2 yıl 6 ay hapis cezasının aynı kanunun 50/4 maddesi uyarınca adli para cezasına çevrilmesi sırasında 18.200- TL yerine hesap hatası sonucu 18.000-TL adli para cezasına hükmedilmesi,
+2-Sanık hakkında hükmedilen edilen hapis cezasının adli para cezasına çevrilmesi sırasında TCK'nın 50/1-a maddesi ile tam gün sayısının belirlenmesi ve adli para cezasının taksitlendirilmesi sırasında kanun maddesinin belirtilmemesi suretiyle 5271 sayılı CMK'nın 232/6. maddesine muhalefet edilmesi,
+Bozmayı gerektirmiş olup, sanığın, temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu sebeblerden dolayı 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince isteme uygun olarak BOZULMASINA, ancak yeniden yargılamayı gerektirmeyen bu hususların aynı Kanunun 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, hüküm fıkrasının beşinci paragrafı çıkarılıp yerine, “suçun işleniş özelliği, sanığın şahsi ve ekonomik durumu, ölenin yakınının şikayetinden vazgeçmiş olması nedeniyle TCK'nın 50/1-a-4, maddesi delaleti ile TCK'nın 52/2. maddesi uyarınca bir günü takdiren 20 TL hesaplanarak TCK'nın 52/3. maddesi gereğince 910 tam gün karşılığı 18.200 TL
+adli para cezasına çevrilmesine,” hüküm fıkrasının altıncı paragrafı çıkarıp yerine ''TCK'nın 52/4. maddesi gereğince verilen ceza miktarı nazara alındığında 1 er ay süre ile 20 eşit taksitle sanıktan tahsiline, taksitlerden birinin süresinde ödenmemesi halinde tamamının tahsiline, yine ödenmeme halinde yukarda verilen hapis cezasının kısmen veya tamamen infaz edileceğinin ihtarına'' bentleri eklenmek suretiyle, sair yönleri usul ve kanuna uygun bulunan hükmün isteme uygun olarak DÜZELTİLEREK ONANMASINA, 24/03/2015 tarihinde oybirliğiyle karar verildi.
