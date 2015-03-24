@@ -1,0 +1,8 @@
+12. Hukuk Dairesi 2014/28815 E. , 2015/7019 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki alacaklı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+Sair temyiz itirazları yerinde değil ise de;
+Borçlu şirketin icra mahkemesine başvurusu; takip dayanağı bonoların düzenlenme tarihleri itibariyle şirketin çift imza ile temsil edildiği, şirket adına ciroya ilişkin imzayı atan Arslan Dalgıç'ın tek başına şirketi temsil yetkisinin bulunmadığı, bu nedenle senetlerden sorumlu tutulamayacaklarına yönelik İİK'nun 169. maddesi kapsamında borca itiraz olup, mahkemece, İİK'nun 169/a-5 fıkrası uyarınca itirazın kabulü ile takibin durdurulmasına karar verilmesi gerekirken, takibin iptaline hükmedilmesi isabetsiz olup, bozmayı gerektirir ise de, anılan yanlışlığın giderilmesi yeniden yargılama yapılmasını zorunlu kılmadığından hükmün düzeltilerek onanması gerekmiştir.
+SONUÇ : Alacaklının temyiz itirazlarının kısmen kabulü ile Sorgun İcra Hukuk Mahkemesi'nin 20.03.2014 tarih ve 2014/10 E.-2014/21 K. sayılı kararının hüküm bölümünün “3” nolu bendindeki "iptaline" sözcüğünün karar metninden çıkartılmasına, yerine "durdurulmasına" sözcüğünün yazılmasına, kararın düzeltilmiş bu şekliyle İİK'nun 366. ve HUMK’nun 438. maddeleri uyarınca (ONANMASINA), mahkeme kararı düzeltilerek onandığından harç alınmasına yer olmadığına, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 24.03.2015 gününde oybirliğiyle karar verildi.
