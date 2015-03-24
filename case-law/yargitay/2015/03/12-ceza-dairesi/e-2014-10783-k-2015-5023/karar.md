@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2014/10783 E. , 2015/5023 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle yaralama
+Hüküm : TCK'nın 89/4, 62/1, 50/1a, 52/2-4, 53/6. maddeleri gereğince mahkûmiyet, sürücü belgesinin geri alınması
+
+Taksirle yaralama suçundan sanığın mahkumiyetine ilişkin hüküm, sanık ve katılanlar vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın bir nedene dayanmayan, katılanlar vekilinin ise ceza miktarına ilişkin temyiz itirazlarının reddine, ancak;
+TCK'nın 52/4. maddesi gereğince, taksitlerden birinin ödenmemesi halinde, geri kalan kısmın tamamının tahsil edileceği ihtarından sonra, aynı madde gereğince “ödenmeyen adli para cezasının hapse çevrileceğinin” ihtar ile birlikte, infaz aşamasında nazara alınması gereken 5275 sayılı Kanunun 106/3. maddesinin de uygulanmasına karar verilmesi
+İsabetsiz olup, hükmün bu nedenle 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK' un 321. maddesi uyarınca BOZULMASINA; ancak, yeniden yargılamayı gerektirmeyen bu konuda aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden; hüküm fıkrasının 7. bendindeki 5275 sayılı Kanunun uygulanmasına ilişkin ibarelerin hükümden çıkarılması suretiyle sair yönleri usul ve kanuna uygun olan hükmün DÜZELTİLEREK ONANMASINA, 24.03.2015 tarihinde oybirliği ile karar verildi.
