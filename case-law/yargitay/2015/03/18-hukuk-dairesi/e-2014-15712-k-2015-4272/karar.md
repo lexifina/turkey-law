@@ -1,0 +1,13 @@
+(Kapatılan) 18. Hukuk Dairesi 2014/15712 E. , 2015/4272 K.
+
+"İçtihat Metni" MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Davacılar vekili dava dilekçesinde, site ortak gider aidat alacağı istemiştir. Mahkemece davanın kabulüne karar verilmiş, hüküm davalı tarafından temyiz edilmiştir.
+Y A R G I T A Y K A R A R I
+
+Temyiz isteminin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+Dava dilekçesinde, 2004-2010 yıllarına ait bir kısım ortak gider alacağının fazlaya ilişkin haklar saklı kalmak kaydı ile 100,00 TL sinin, 25.11.2013 tarihli ıslah dilekçesi ile de 3.777,00 TL arttırılarak tahsili istenilmiş, mahkemece davanın kısmen kabul kısmen reddine karar verilmiştir.
+1-Anataşınmazın birden fazla parsel üzerinde kurulu olup olmadığı, kurulu ise parsellerin ada ve parsel numarası tespit edilip sözü edilen sitenin üzerinde kurulduğu parsel ya da parsellerde kat mülkiyeti veya kat irtifakı kurulup kurulmadığı, birden fazla parselde kurulu ise 5711 sayılı Yasa ile değişik 634 sayılı Kat Mülkiyeti Yasası hükümlerine göre toplu yapı yönetimine geçilip geçilmediği, geçilmiş ise tarihi, 5711 sayılı Yasa ile değişik Kat Mülkiyeti Yasası'nın 66 ve 67. maddeleri gereğince toplu yapıyı oluşturan imar parselleri ve ortak yerlerin tapuda birbirleriyle bağlantıları sağlanmak suretiyle irtibatlandırılıp irtibatlandırılmadığı sorularak buna ilişkin tapu kayıtlarının ve toplu yapı yönetim planı örneğinin, toplu yapı kurulmamış ise ilgili ada ve parsellere ve davlıya ait tapu kayıtlarının ve yönetim planı örneklerinin ilgili tapu müdürlüğünden getirtilip incelenerek hüküm kurulması gerekirken eksik inceleme ile hüküm kurulması,
+2-6100 sayılı HMK.nun 177/2. maddesinde “Islah, sözlü veya yazılı olarak yapılabilir. Karşı taraf duruşmada hazır değilse veya ıslah talebi duruşma dışında yapılıyorsa, bu yazılı talep veya tutanak örneği, haber vermek amacıyla karşı tarafa bildirilir” hükmü düzenlenmiştir. HMK.nun hukuki dinlenme hakkı başlıklı 27. maddesi uyarınca ise davanın tarafları, kendi hakları ile bağlantılı olarak hukuki dinlenilme hakkına sahip olup, bu hak yargılama ile ilgili bilgi sahibi olunmasını da içerir. Yukarıda açıklanan yasal düzenlemeler karşısında, davacı tarafça duruşma dışı yapılan ıslah dilekçesinin davalıya tebliği edilip, varsa beyanı alınarak toplanan bütün delilerin takdiri ile oluşacak sonuca göre karar verilmesi gerekirken yazılı şekilde hüküm kurulması,
+Doğru görülmemiştir.
+Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA, temyiz peşin harcının istek halinde temyiz edene iadesine, 24.03.2015 gününde oybirliğiyle karar verildi.
