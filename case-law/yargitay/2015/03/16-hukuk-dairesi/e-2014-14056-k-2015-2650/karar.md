@@ -1,0 +1,8 @@
+16. Hukuk Dairesi 2014/14056 E. , 2015/2650 K.
+
+"İçtihat Metni"MAHKEMESİ :SULH HUKUK MAHKEMESİ
+DAVA TÜRÜ : TESCİL
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Davacı, kazandırıcı zamanaşımı zilyetliğine dayanarak 5.10.2010 tarihli dilekçesiyle Mahmutlar Köyü çalışma alanında bulunan ve 1956 yılında yapılan kadastro sırasında tespit harici bırakılan taşınmaz bölümünün adına tescili istemiyle dava açmıştır. Mahkemece yapılan yargılama sonunda davanın kısmen kabulüne, çekişmeli taşınmazın 05.03.2013 tarihli bilirkişi raporunda (B) harfi ile gösterilen temyize konu 5800 metrekare yüzölçümlü bölümünün davacı ... adına tesciline karar verilmiş; hüküm, davalı Hazine vekili tarafından temyiz edilmiştir.
+Tapusuz taşınmazlar hakkında kazandırıcı zamanaşımı zilyetliğine dayanarak açılan davalarda, TMK'nın 713/4 ve 5. fıkraları gereğince keşif sonucu elde edilen bilirkişinin rapor ve haritasına göre gerekli yerel ve gazete ilanlarının yöntemine uygun bir biçimde yapılması, ilanın yapıldığı gazete ile ilan tutanaklarının dosya arasına konulması, yasal 3 aylık sürenin dolmasının beklenilmesi gerekir. Dava tescil davası niteliğinde olmasına rağmen mahkemece TMK’nın 713/4. ve 5. maddesinde öngörülen ilanlar yapılmamıştır. Mahkemece yasal zorunluluk olan bu hususun göz ardı edilmesi isabetsiz olup, davalı Hazine'nin temyiz itirazları açıklanan nedenlerle yerinde bulunduğundan kabulüyle hükmün BOZULMASINA, 24.03.2015 gününde oybirliğiyle karar verildi.
