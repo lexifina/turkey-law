@@ -1,0 +1,9 @@
+16. Hukuk Dairesi 2015/4273 E. , 2015/2688 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ : KADASTRO
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sonucu .... Mahallesi çalışma alanında bulunan 1064 parsel sayılı 4745 metrekare yüzölçümündeki taşınmaz hükmen Hazine adına tescil edilmiş; tapu kaydının beyanlar hanesine taşınmaz üzerinde bulunan "üzerindeki evin ...'a ait olduğu" şerhi yazılmıştır. Çekişmeli taşınmaz, 2010 yılında yapılan uygulama kadastrosu sonucu 28097 ada 31 parsel numarasını almış ve yüzölçümü 4.891,95 metrekare olarak değiştirilmiştir. Davacı ..., çekişmeli taşınmazın Kadastro Mahkemesi kararıyla 6831 sayılı Yasa'nın 2/B maddesi uyarınca orman sınırları dışına çıkarılan yerlerden olması nedeniyle Hazine adına tescil edildiğini ve taşınmazın kendi kullanımında olduğunu belirterek, tapu kaydının beyanlar hanesine, taşınmazın 6831 sayılı Yasa'nın 2/B maddesi uyarınca orman sınırları dışına çıkarılan yerlerden olduğu şerhinin yazılmasına karar verilmesini talep etmiştir. Mahkemece yapılan yargılama sonunda davanın kabulüne; çekişmeli 1064 parsel sayılı taşınmazın yenilemeden sonra 28097 ada 31 parsel sayılı taşınmazın beyanlar hanesine 6831 sayılı Yasa'nın 2/B maddesi uyarınca Hazine adına orman sınırları dışına çıkartılan yerlerden olduğuna ilişkin şerh yazılmasına karar verilmiş; hüküm, davalı Hazine vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına,
+24.03.2015 gününde oybirliği ile karar verildi.
