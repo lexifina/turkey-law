@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2015/3809 E. , 2015/8694 K.
+
+"İçtihat Metni"Dolandırıcılık suçundan sanık ...'un yapılan yargılanması sırasında; Erzurum 3. Asliye Ceza Mahkemesiyle Harran Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Erzurum 3. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Harran Asliye Ceza Mahkemesinin 25/03/2014 gün ve 2014/218 E. 2014/131 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 24/03/2015 tarihinde oybirliğiyle karar verildi.
