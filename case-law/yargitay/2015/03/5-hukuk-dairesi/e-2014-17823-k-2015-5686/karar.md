@@ -1,0 +1,13 @@
+5. Hukuk Dairesi 2014/17823 E. , 2015/5686 K.
+
+"İçtihat Metni"MAHKEMESİ : Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki İmar uygulaması sırasında bedele dönüştürülen davacı payına takdir edilen karşılığın arttırılması davasının kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca BOZULMASI hakkında Daireden çıkan kararı kapsayan 27.03.2014 gün ve 2013/23476 Esas - 2014/8678 Karar sayılı ilama karşı davacılar vekilince verilen dilekçe ile karar düzeltilmesi istenilmiş olmakla dosyadaki belgeler okunup gereği görüşülüp düşünüldü:
+- K A R A R -
+İmar uygulaması sırasında bedele dönüştürülen davacı payına takdir edilen karşılığın arttırılması istemine ilişkin davanın kabulüne dair mahkemece verilen karar, davalı idare vekilinin temyizi üzerine Dairemizce bozulmuş, bu karara karşı davacılar vekilince karar düzeltme isteminde bulunulmuştur.
+Dosyada bulunan kanıt ve belgelere, Yargıtay ilamında yazılı gerekçelere göre; davacılar vekilinin aşağıdaki bentler kapsamı dışında kalan sair karar düzeltme istekleri HUMK.nun 440. maddesinde yazılı nedenlerden hiçbirisine uymadığından yerinde görülmemekle birlikte;
+6487 sayılı Yasa'nın 21. maddesi ile 2942 sayılı Kamulaştırma Kanununun başlığı ile birlikte değiştirilen geçici 6. maddesinin 12. fıkrası, 13.03.2015 gün ve 29294 sayılı Resmi Gazete'de yayımlanan Anayasa Mahkemesi'nin 13.11.2014 gün ve 2013/95-2014/176 sayılı kararı ile iptal edilmekle, imar uygulaması sırasında bedele dönüştürülen davacı payına takdir edilen ya da davacı lehine tesis edilen ipotek karşılığının arttırılması davalarında, 6487 sayılı Yasanın 21. maddesi ile 2942 sayılı Yasa'ya eklenen geçici 6. maddenin on ikinci fıkrasının uygulanması mümkün olmadığından,
+Davacılar vekilinin karar düzeltme isteminin kabulü ile Dairemizin 27.03.2014 tarih 2013/23476-2014/8678 sayılı bozma ilamının kaldırılmasına karar verildikten sonra yapılan incelemede;
+Dava, imar uygulaması sırasında bedele dönüştürülen davacı payına takdir edilen karşılığın artırılması istemine ilişkindir.
+Mahkemece bilirkişi incelemeleri yaptırılmıştır. Alınan raporlar yasa hükümlerine uygundur. Arsa niteliğindeki taşınmaza emsal karşılaştırması yapılarak üstün ve eksik yönleri ile oranları belirtilmek suretiyle değer biçilmesinde ve bedel farkının tahsiline karar verilmesinde bir isabetsizlik görülmemiştir.
+Davalı idare vekilinin temyiz itirazları yerinde olmadığından usul ve yasaya uygun hükmün ONANMASINA, peşin alınan karar düzeltme harcının istenildiğinde davacılara iadesine, aşağıda yazılı kalan onama harcının davalı idareden alınmasına, peşin alınan temyize başvurma harcının Hazineye irad kaydedilmesine, 24.03.2015 gününde oybirliğiyle karar verildi.
