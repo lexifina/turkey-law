@@ -1,0 +1,22 @@
+3. Ceza Dairesi 2014/35850 E. , 2015/10485 K.
+
+"İçtihat Metni"Tebliğname No : 3 - 2014/36281
+MAHKEMESİ : Tavşanlı(Kapatılan) 1. Sulh Ceza Mahkemesi
+TARİHİ : 15/11/2013
+NUMARASI : 2013/580 (E) ve 2013/736 (K)
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü;
+Müşteki sanık ... ile müşteki sanık M.. A..'ın 05.11.2013 tarihli duruşmadaki ifadelerinde, şikayetçi olup kamu davasına katılmak istediklerini beyan etmelerine karşın, mahkemece katılma hususunda olumlu ya da olumsuz bir karar verilmediği, müşteki sanıklar vekillerinin hükme yönelik temyiz isteminde bulundukları anlaşılmakla, müşteki ... ile müşteki Mesut'un 5271 sayılı CMK'nin 237/2. maddesi uyarınca kamu davasına katılmasına karar verilerek yapılan incelemede;
+1) Sanık M.. A..'ın katılan A.. A..'ı yaralama suçundan kurulan beraat hükmüne yönelik temyiz talebinin incelenmesinde;
+Yapılan yargılamaya, toplanan ve karar yerinde açıklanan delillere, mahkemenin kovuşturma sonucunda oluşan inanç ve takdirine, gösterilen gerekçeye ve uygulamaya göre katılanın temyiz itirazlarının reddiyle hükmün istem gibi ONANMASINA,
+2) Sanık A.. A..'ın katılan M.. A..'ı yaralama suçundan kurulan beraat hükmüne yönelik temyiz talebinin incelenmesinde;
+Yerinde görülmeyen diğer temyiz itirazlarının reddine, ancak;
+Karar tarihinde yürürlükte olan Avukatlık Asgari Ücret Tarifesi'nin 13/(1) maddesinde; "kamu davasına katılma üzerine, mahkumiyete karar verilmiş ise vekili bulunan katılan lehine Tarifenin ikinci kısım ikinci bölümünde belirlenen avukatlık ücreti sanığa yükletilir." ve aynı tarifenin 13/(5) maddesinde; "beraat eden ve kendisini vekil ile temsil ettiren sanık yararına hazine aleyhine maktu avukatlık ücretine hükmedilir." şeklindeki düzenlemelere nazaran, beraat eden sanık... yararına hazine aleyhine vekalet ücretine hükmedilmesi gerekirken, mahkumiyetine karar verilmeyen katılan ... aleyhine vekalet ücretine hükmedilmesi;
+Bozmayı gerektirmiş, sanık Abdullah müdafiinin temyiz itirazları bu itibarla yerinde
+görüldüğünden hükmün bu sebepten 5320 sayılı Yasanın 8/1 maddesi ile yürürlükte bulunan 1412 sayılı CMUK’un 321. maddesi uyarınca istem gibi BOZULMASINA, ancak 1412 sayılı CMUK’un 322. maddesi uyarınca bu husus yeniden yargılamayı gerektirmediğinden hüküm fıkrasının “katılan sanıklar Tuğba Aydın ve Abdullah Arslan'ın kendilerini vekil ile temsil ettirdiğinden karar tarihinde yürürlükte bulunan AAÜT ye göre 660 TL vekalet ücretinin katılan sanık Mesut dan alınarak katılan sanıklar ... ve...'a verilmesine” dair 7 numaralı bendinin hüküm fıkrasından çıkarılarak yerine “Avukatlık Asgari Ücret Tarifesinin 13/5 maddesi gereğince kendisini vekil ile temsil ettiren beraat eden sanık ... 660,00 TL maktu vekalet ücretinin hazineden alınarak ödenmesine” ibaresinin ilave edilmesi suretiyle hükmün DÜZELTİLEREK ONANMASINA,
+3) Sanık M.. A..'ın müşteki ... yaralama suçundan kurulan beraat hükümlerine yönelik temyiz talebinin incelenmesinde;
+Müşteki ...ın 05.11.2013 tarihli duruşmada sanık eşinin kendisine vurmadığı, vurması ile ilgili bir şikayetinin olmadığı, kendisini aldattığı için şikayetçi olduğunu vekili huzurunda bildirmesi karşısında, kasten yaralama suçundan açılan kamu davasına katılma hakkı bulunmadığından, 5271 sayılı 237 maddesi gereğince sanık M.. A.. hakkında verilen beraat hükmünü temyiz hakkı bulunmadığından 5320 sayılı Kanunun 8/1. maddesi gözetilerek 1412 sayılı CMUK'un 317. maddesi gereğince temyiz isteminin REDDİNE,
+4) Sanık ...ın katılan M.. A..'ı yaralama suçundan kurulan beraat hükmüne yönelik temyiz talebinin incelenmesinde;
+Katılan...'un soruşturma ve kovuşturma aşamasındaki eşi olan sanık ...'nın alnına kemerin demir kısmı ile vurduğuna ilişkin anlatımlarına, soruşturma aşamasında dinlenilen tanık ....'in kargaşa içinde üçünün arasında bir kemer bulunduğuna, kimin elinde olduğunu tam olarak hatırlamadığına dair beyanına, katılanın Tavşanlı Doç. Dr. Mustafa Kalemli Devlet Hastanesi'nce tanzim edilen "frantol bölgede hematom" olduğuna dair 05.07.2013 tarihli genel adli muayene raporu içeriğine ve tüm dosya kapsamına göre sanığın üzerine atılı suç sabit olduğu halde, oluşa ve dosya kapsamına uygun düşmeyen gerekçelerle sanığın beraatine karar verilmesi,
+Bozmayı gerektirmiş, katılan ...vekili ile o yer Cumhuriyet savcısının temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden 5320 sayılı Kanunun 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK’un 321. maddesi uyarınca isteme uygun olarak BOZULMASINA, 24.03.2015 gününde oybirliğiyle karar verildi.
