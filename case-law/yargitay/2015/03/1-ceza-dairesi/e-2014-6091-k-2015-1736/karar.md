@@ -1,0 +1,8 @@
+1. Ceza Dairesi 2014/6091 E. , 2015/1736 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır ceza Mahkemesi
+SUÇ : Kasten öldürmeye teşebbüs, 6136 sayılı Kanuna muhalefet.
+
+TÜRK MİLLETİ ADINA
+1- Sanık ..’ın 6136 sayılı Yasaya aykırılık suçundan verilen doğrudan para cezasına ilişkin mahkumiyet kararı, CMUK’nun 305/1 maddesi uyarınca kesin nitelikte olup, temyizi mümkün olmadığından, sanık müdafiinin bu suçun vasfına yönelik olmayan temyiz talebinin CMUK'nun 317. maddesi uyarınca reddine karar verilmiştir.
+2-Toplanan deliller karar yerinde incelenip, sanık ..’ın mağdur .. öldürmeye teşebbüs suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suç niteliği tayin, cezayı azaltıcı tahrike ve takdire ilişen sebeplerin nitelik ve derecesi takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre verilen hükümde, düzeltme nedeni dışında isabetsizlik görülmemiş olduğundan sanık müdafiinin suç vasfına yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle, Türkiye Cumhuriyeti Anayasası'nın 90.maddesi son fıkrası ve Avrupa İnsan Hakları Sözleşmesinin 6/3-c maddesi uyarınca, 5271 sayılı CMK’nun 150, 234 ve 239. maddeleri gereğince, sanık için baro tarafından görevlendirilen zorunlu müdafii ücretlerinin sanıktan yargılama gideri olarak tahsiline karar verilmesi yasaya aykırı ise de, bu husus yeniden yargılamayı gerektirmediğinden, hüküm fıkrasında yargılama giderlerinin düzenlendiği bölümde yer alan “ Sanık için baro tarafından görevlendirilen zorunlu müdafii gideri 516,00 TL'nin sanıktan tahsili ve hâzineye irat kaydına “ ibaresinin hüküm fıkrasından çıkarılmasına karar verilmek suretiyle DÜZELTİLEN, hükmün tebliğnamedeki düşünce gibi ONANMASINA, 24/03/2015 gününde oybiriliği ile karar verildi.
