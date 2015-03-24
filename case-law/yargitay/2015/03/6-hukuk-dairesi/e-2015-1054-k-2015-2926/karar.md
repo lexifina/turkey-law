@@ -1,0 +1,8 @@
+6. Hukuk Dairesi 2015/1054 E. , 2015/2926 K.
+
+"İçtihat Metni"MAHKEMESİ : İstanbul 5. Asliye Hukuk Mahkemesi
+TARİHİ : 29/05/2014
+NUMARASI : 2014/56-2014/248
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı alacak davasına dair kararın temyiz incelemesi duruşmalı olarak davacı tarafından süresi içinde istenilmekle gün tayin edilerek taraflara gönderilen davetiyelerin tebliğ edilmesi üzerine belli günde davacı vekili Av. Merve ve davalı vekili Av. Tolga geldiler. Hazır bulunanların sözlü beyanı dinlendikten sonra dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Dosya kapsamına, toplanan delillere, mevcut deliller mahkemece takdir edilerek karar verilmiş olmasına ve takdirde de bir isabetsizlik bulunmamıştır. Ancak açılan dava mahkemece red edilmiş ve maktu harç mahsup edilerek fazla ödenen 123.30 tl harc iade edilmiş davacı tarafından ödenen 4282,55 TL ıslah harcı göz ardı edilmesi doğru değilse de bu yanlışlığın düzeltilmesi için hükmün bozularak yeniden duruşma yapılmasında fayda görülmediğinden hüküm fıkrasından harçla ilgili kısmının kaldırılarak yerine “ödenen harçtan 25,20 TL maktu harcın mahsubu ile geriye 4405,85 TL harcın kararın kesinleşmesi ile talep halinde davacıya iadesine” ibaresinin eklenmek sureti ile hükmün HUMK.nun 438.maddesi uyarınca düzeltilmesine ve bu düzeltilmiş şekli ile ONANMASINA.Yargıtay duruşması için kendisini vekille temsil ettiren davalı yararına takdir olunan 1.100.-TL vekalet ücretinin davacıdan alınarak davalıya verilmesine ve aşağıda yazılı temyiz giderinin temyiz edenden alınmasına 24.03.2015 tarihinde oybirliğiyle karar verildi.
