@@ -1,0 +1,8 @@
+16. Hukuk Dairesi 2015/4309 E. , 2015/2693 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ : KULLANIM KADASTROSU
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kullanım kadastrosu sırasında ........... Mahallesi çalışma alanında bulunan 108 ada 3 parsel sayılı 179,21 metrekare yüzölçümündeki taşınmaz, kadastro tutanağının beyanlar hanesine, 6831 sayılı Yasa'nın 2/B maddesi uyarınca orman sınırları dışına çıkarıldığı ve taşınmazın ve üzerindeki 1 katlı kargir evin 12 yıldan beri ...'in fiili kullanımında bulunduğu, şerhi yazılarak bahçe vasfıyla Hazine adına tespit edilmiştir. Davacı ..., taşınmazın kendi fiili kullanımında bulunduğu iddisana dayanarak Kadastro Mahkemesinde açtığı dava, davanın askı ilan tarihinden sonra açıldığı gerekçesiyle görevsizlik nedeniyle Asliye Hukuk Mahkemesine gönderilmiştir. Asliye Hukuk Mahkemesince yapılan yargılama sonunda davanın kabulüne, çekişmeli taşınmazın tapu kaydının beyanlar hanesinde bulunan kullanıcı şerhinin iptaline, beyanlar hanesine, taşınmazın 26.03.2001 tarihinden itibaren ...'in fiili kullanımında bulunduğu şerhinin yazılmasına karar verilmiş; hüküm, davalı Hazine vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, 24/03/2015 gününde oybirliğiyle karar verildi.
