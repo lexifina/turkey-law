@@ -1,0 +1,11 @@
+5. Hukuk Dairesi 2014/17136 E. , 2015/5688 K.
+
+"İçtihat Metni"MAHKEMESİ : Asliye Hukuk Mahkemesi
+
+İmar uygulaması sırasında bedele dönüştürülen davacı payına takdir edilen karşılığın arttırılması istemine ilişkin davanın kabulüne dair mahkemece verilen karar, davalı idare vekilinin temyizi üzerine Dairemizce bozulmuş, bu karara karşı davacılar vekilince karar düzeltme isteminde bulunulmuştur.
+Dosyada bulunan kanıt ve belgelere, Yargıtay ilamında yazılı gerekçelere göre; davacılar vekilinin aşağıdaki bentler kapsamı dışında kalan sair karar düzeltme istekleri HUMK.nun 440. maddesinde yazılı nedenlerden hiçbirisine uymadığından yerinde görülmemekle birlikte;
+6487 sayılı Yasanın 21. maddesi ile 2942 sayılı Kamulaştırma Kanununun başlığı ile birlikte değiştirilen geçici 6. maddesinin 12. Fıkrası, 13.03.2015 gün ve 29294 sayılı Resmi Gazete'de yayınlanan Anayasa Mahkemesinin 13.11.2014 gün ve 2013/95-2014/176 sayılı kararı ile iptal edilmekle, imar uygulaması sırasında bedele dönüştürülen davacı payına takdir edilen ya da davacı lehine tesis edilen ipotek karşılığının arttırılması davalarında, 6487 sayılı Yasanın 21. maddesi ile 2942 sayılı Yasaya eklenen geçici 6. maddenin on ikinci fıkrasının uygulanması mümkün olmadığından,
+Davacılar vekilinin karar düzeltme isteminin kabulü ile Dairemizin 24.03.2014 tarih 2013/23905-2014/8059 sayılı bozma ilamının kaldırılmasına karar verildikten sonra yapılan incelemede;
+Dava, imar uygulaması sırasında bedele dönüştürülen davacı payına takdir edilen karşılığın artırılması istemine ilişkindir.
+Mahkemece bilirkişi incelemeleri yaptırılmıştır. Alınan raporlar yasa hükümlerine uygundur. Arsa niteliğindeki taşınmaza emsal karşılaştırması yapılarak üstün ve eksik yönleri ile oranları belirtilmek suretiyle değer biçilmesinde ve bedel farkının tahsiline karar verilmesinde bir isabetsizlik görülmemiştir.
+Davalı idare vekilinin temyiz itirazları yerinde olmadığından usul ve yasaya uygun olan hükmün ONANMASINA, davacılardan peşin alınan karar düzeltme harcının istenildiğinde iadesine, aşağıda yazılı kalan onama harcının alınmasına, peşin alınan temyize başvurma harcının Hazineye irad kaydedilmesine, 24.03.2015 gününde oybirliğiyle karar verildi.
