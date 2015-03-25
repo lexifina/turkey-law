@@ -1,0 +1,11 @@
+11. Hukuk Dairesi 2014/15433 E. , 2015/4104 K.
+
+"İçtihat Metni"MAHKEMESİ : İSTANBUL 2.FİKRÎ VE SINAÎ HAKLAR HUKUK MAHKEMESİ
+
+Taraflar arasında görülen davada İstanbul 2.Fikrî ve Sınaî Haklar Hukuk Mahkemesi’nce verilen 15/11/2012 gün ve 2009/118-2012/222 sayılı kararı onayan Daire’nin 16/04/2014 gün ve 2013/16759-2014/7470 sayılı kararı aleyhinde davalılar vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği görüşülüp düşünüldü:
+Davacı vekili, davalı ... adına 2007 04616 sayıyla tescilli “...” isimli çoklu endüstriyel tasarımlar ile diğer davalı ... Tasarım Organizasyon ve Taah. Ltd. Şti. adına 2008 00824 sayıyla tescilli “...” adı verilen çoklu endüstriyel tasarımların 554 sayılı KHK'nın 5. maddesi kapsamında kamu düzeni ve genel ahlaka aykırı bulunmaları; tarihi, kültürel varlıklara ait görünümleri içermeleri sebebiyle koruma kapsamı dışında kaldığını ve yine bu tasarımların 554 sayılı KHK'nın 6 ve 7. maddeleri gereği “...” kriterine haiz olmadığı nedeniyle hükümsüzlüğüne ve sicilden terkinine ve verilecek hükmün özetinin ilanına karar verilmesini talep ve dava etmiştir.
+Davalılar vekili davanın reddini istemiştir.
+Mahkemece, davanın kabulüne ilişkin verilen karar davalılar vekilinin temyizi üzerine Dairemizin 16.04.2014 günlü ilamıyla onanmıştır.
+Davalılar vekili bu kez karar düzeltme isteminde bulunmuştur.
+Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre, davalılar vekilinin HUMK’nın 440. maddesinde sayılan hallerden hiçbirisini ihtiva etmeyen karar düzeltme isteğinin reddi gerekir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davalılar vekilinin karar düzeltme isteğinin HUMK’nın 442. maddesi gereğince REDDİNE, aşağıda yazılı bakiye 05,20 TL karar düzeltme harcının ve 3506 sayılı Yasa ile değiştirilen HUMK'nın 442/3. maddesi hükmü uyarınca takdiren 251,00 TL para cezasının karar düzeltilmesini isteyenden alınarak hazineye gelir kaydedilmesine, 25/03/2015 tarihinde oybirliğiyle karar verildi.
