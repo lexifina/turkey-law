@@ -1,0 +1,8 @@
+3. Ceza Dairesi 2015/7100 E. , 2015/10800 K.
+
+"İçtihat Metni"
+Kasten yaralama suçundan sanık ...’in, 5237 sayılı Türk Ceza Kanunu’nun 86/2, 29, 62 ve 52. maddeleri uyarınca 1.500,00 Türk Lirası adli para cezası ile cezalandırılmasına dair ... Asliye Ceza Mahkemesinin 09/10/2014 tarihli ve 2014/130 esas, 2014/247 sayılı kararına karşı Adalet Bakanlığı'nın 29.01.2015 tarih ve 2014/2520 – 7237 sayılı yazısıyla kanun yararına bozma isteminde bulunulduğundan bu işe ait dava dosyası Yargıtay Cumhuriyet Başsavcılığı'nın 10.02.2015 tarih ve 2015/45078 sayılı tebliğnamesi ile Dairemize gönderilmekle incelendi.
+Mezkur ihbarnamede;
+Sanık hakkında hükmolunan cezanın adli para cezası olması ve sabıka kaydında yer alan ilamın adli sicilden silinme koşullarının gerçekleşmiş bulunması karşısında, 5271 sayılı Ceza Muhakemesi Kanunu'nun 231. maddesi uyarınca, sanık hakkında kurulan hükmün açıklanmasının geri bırakılıp bırakılmayacağı hususunda bir değerlendirme yapılmamasında; isabet görülmediğinden bahisle, 5271 sayılı CMK'nin 309.maddesi gereğince anılan kararın bozulması lüzumunun ihbar olunduğu anlaşıldı.
+Gereği görüşülüp düşünüldü:
+Adalet Bakanlığı'nın kanun yararına bozma isteyen yazısına dayanan tebliğnamede ileri sürülen düşünce yerinde görüldüğünden; ... Asliye Ceza Mahkemesinin 09/10/2014 tarihli ve 2014/130 esas, 2014/247 sayılı kararının 5271 sayılı CMK'nin 309/4. maddesi gereğince kanun yararına BOZULMASINA, müteakip işlemlerin mahkemesince yerine getirilmesine, dosyanın mahalline gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 25.03.2015 gününde oybirliğiyle karar verildi.
