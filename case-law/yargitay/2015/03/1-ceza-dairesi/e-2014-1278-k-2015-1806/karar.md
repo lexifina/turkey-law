@@ -1,0 +1,12 @@
+1. Ceza Dairesi 2014/1278 E. , 2015/1806 K.
+
+"İçtihat Metni"Ağır Ceza Mahkemesi
+SUÇ : Kasten öldürmeye teşebbüs etme.
+
+TÜRK MİLLETİ ADINA
+Toplanan deliller karar yerinde incelenip, sanık ..'un mağdur ..'ye yönelik kasten öldürmeye teşebbüs suçunun sübutu kabul, oluşa ve soruşturma sonucuna uygun şekilde suç vasfı tayin, kusurluluğu etkileyen sebeplerden haksız tahrikin niteliği ile takdiri indirim sebebi takdir kılınmış, savunmaları inandırıcı gerekçelerle değerlendirilmiş, incelenen dosyaya göre verilen hükümde bozma nedenleri dışında bir isabetsizlik görülmemiş olduğundan sanık müdafiinin bir nedene dayanmayan ve yerinde görülmeyen vesair temyiz itirazlarının reddine.
+Ancak;
+Mağdur ..'nin sanık ..'un oğlu olduğu ve birlikte aynı evde yaşadıkları, olay tarihi ve öncesinde değişik tarihlerde aralarında çok sayıda tartışma ve gerginliklerin yaşandığı, bu tartışmalar sırasında mağdurun, sanığa hakaret ve tehditlerde bulunduğu, sanığı evden ayrılması için zorladığı, olay tarihinden önce evin çatısında bir kısım eşyaları yaktığı, olay günü de sanığa "evden gitmezsen bu evi yakarım, başına yıkarım" gibi sözler söylediği, olay akşamı da mağdurun yine aynı hususlardan yarattığı tartışma sonrasında evinin damına çıkıp ona taş attığı, evin çatısına taşla vurduğu, sanığın yaşadığı bu olayların etkisinde kalarak evde bulunan av tüfeği ile mağdura bir el ateş ettiği ve mağduru göğüs bölgesinden hematoraks ve pnomotoraksa neden olacak ve hayati tehlike geçirecek şekilde yaraladığı, mağdurun yaralandığını görmesi üzerine eylemine son verdiği ve olay yerinden kaçtığı olayda;
+a) Teşebbüs nedeniyle 13 yıldan 20 yıla kadar hapis cezası öngören 5237 sayılı TCK'nun 35. maddesi ile yapılan uygulama sırasında, meydana gelen zarar ve tehlikenin ağırlığı birlikte gözetilerek sanık hakkında makul bir ceza tayin edilmesi yerine yazılı şekilde 15 yıl hapis cezasına hükmolunması, suretiyle eksik ceza tayini,
+b) Olay tarihinde ve öncesinde mağdurdan sanığa yönelik birden fazla hakaret ve tehdit eylemlerinin ulaştığı boyut gözetilerek, sanık hakkında haksız tahrik nedeniyle makul oranda indirim yapılması yerine yazılı şekilde 1/4 oranında tahrik indirimi yapılması suretiyle fazla ceza tayini,
+Bozmayı gerektirmiş olup, sanık müdafiinin temyiz itirazları bu nedenle yerinde görüldüğünden hükmün tebliğnamedeki düşünceye aykırı olarak (BOZULMASINA), 25/03/2015 gününde oybirliği ile karar verildi.
