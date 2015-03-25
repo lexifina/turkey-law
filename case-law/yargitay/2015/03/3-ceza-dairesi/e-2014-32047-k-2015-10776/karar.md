@@ -1,0 +1,12 @@
+3. Ceza Dairesi 2014/32047 E. , 2015/10776 K.
+
+"İçtihat Metni"MAHKEMESİ : (Kapatılan) Sulh Ceza Mahkemesi
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü;
+Ceza yargılamasında suç mağdurlarının çağrılmaları, hakları, davete uymamaları halinde yapılacak işlemler, dinlenme usulleri, davaya katılma şekli, usülü, katılanın hakları, katılmanın davaya etkisi, katılmadan önceki kararlara itiraz ve kanun yollarına başvurma hakkı CMK 'nin 233 ila 242 maddeleri arasında düzenlenmiştir.
+Şikayetçinin duruşmadan haberdar edilmesi, CMK'nin 234/b-1 maddesinde bir hak olarak düzenlenmiş, nasıl çağrılacağı, davete uymamaları halinde yapılacak işlemler CMK'nin 233, 235. maddelerinde düzenleme altına alınmıştır. CMK'nin 235/1-2-3 maddesi uyarınca mağdur, şikayetçi veya vekilinin dilekçelerinde veya tutanağa geçerilmiş olan beyanlarında belirttikleri adresleri tebligata esas alınır. Bu adrese çıkartılan çağrıya rağmen gelmeyen mağdur, şikayetçiye yeniden tebligatta bulunulmaz. Belirtilen adresin yanlışlığı, eksikliği veya adres değişikliğinin bildirilememesi nedeniyle tebligat yapılamaması hallerinde adresin araştırılması gerekmez.
+Somut olayda müştekinin soruşturma aşamasında bildirdiği adresine mahkemece duruşma gününü bildiren usulüne uygun tebligatın 11/04/2013 tarihinde yapıldığı, adresten taşındığının dönen tebligat parçasında belirtildiği, müştekinin herhangi bir adres değişikliğini mahkemeye bildirmediği, mahkemece yapılan adres araştırmasında gelen kolluk cevabı yazısına göre müştekinin çalışmakta olduğu otel adresine göre .... Nöbetçi Sulh Ceza Mahkemesine yazılan talimatın müştekinin adresten ayrılması nedeniyle bila ikmal iade olunduğu, mahkemece 18/11/2013 tarihli karar celsesinde müştekinin dinlenmesinden vazgeçilerek sanığın beraatine karar verildiği, buna göre müştekinin haricen karardan haberdar olması üzerine hükmü temyiz ettiği ancak sanıktan şikayetçi olan fakat adres değişikliklerini mahkemeye bildirmeyen müştekinin
+dinlenmesinden vazgeçilerek mahkemece karar verilmesinde CMK'nin 235. maddesine
+aykırılık bulunmadığı gibi, CMK'nin 237, 238. maddesi uyarınca duruşmalara katılıp, ya
+da katılma dilekçesi vererek katılan sıfatı almayan müştekinin 5271 sayılı CMK'nin 242/1. maddesi gereğince hükmü temyiz yetkisi bulunmadığından temyiz isteminin 5320 sayılı Yasanın 8/1. maddesi gözetilerek 1412 sayılı CMUK'un 317. maddesi uyarınca REDDİNE, 25/03/2015 gününde oy birliğiyle karar verildi.
