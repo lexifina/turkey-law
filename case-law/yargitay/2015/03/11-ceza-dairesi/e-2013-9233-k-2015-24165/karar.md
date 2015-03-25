@@ -1,0 +1,10 @@
+11. Ceza Dairesi 2013/9233 E. , 2015/24165 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : Mahkumiyet
+
+Belgenin ele geçiriliş biçimi ve dosya arasında bulunan 16.06.2010 tarihli bilirkişi raporunda belirtilen özellikleri nazara alındığında mahkemenin yapılan sahteciliğin aldatma yeteneğini haiz olduğuna ilişkin kabulünde bir isabetsizlik bulunmadığından tebliğnamedeki bozma düşüncesine iştirak edilmemiştir.
+Yapılan duruşmaya, toplanıp karar yerinde gösterilen delillere, mahkemenin tahkikat neticelerine uygun olarak tecelli eden kanaat ve takdirine, tetkik olunan dosya içeriğine göre sanık müdafiinin yerinde görülmeyen sair temyiz itirazlarının reddine; ancak:
+Hükmün açıklanmasının geri bırakılmasına ilişkin 5271 sayılı CMK'nun 231/5. maddesindeki "Hükmün açıklanmasının geri bırakılması, kurulan hükmün sanık hakkında bir hukukî sonuç doğurmamasını ifade eder." hükmü karşısında, dosya arasında bulunan adli sicil kaydındaki ilamın hükmün açıklanmasının geri bırakılmasına ilişkin olup CMK'nun 231. maddesinin uygulanmasına engel teşkil etmediği nazara alınarak, sanık hakkında, takdiri indirim nedeni ve ertelemeye ilişkin hükümler uygulanırken sanığın daha önce kasıtlı bir suçtan dolayı üç aydan fazla hapis cezasına mahkum edilmemiş olması ve suçu işledikten sonra yargılama sürecinde gösterdiği pişmanlık dolayısıyla tekrar suç işlemeyeceği hususunda olumlu kanaate varıldığının belirtilmesi karşısında, hükmün açıklanmasının geri bırakılması hususunun daha önce değerlendirilmesi gerektiği gözetilmeden "hapis cezasının ertelenmiş olması" şeklindeki yasal olmayan gerekçeyle sanık hakkında hükmün açıklanmasının geri bırakılmasına yer olmadığına karar verilmesi,
+Yasaya aykırı, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 25.03.2015 gününde oybirliği ile karar verildi.
