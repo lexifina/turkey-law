@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2015/2917 E. , 2015/5082 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : 2863 sayılı Kanuna aykırılık
+Hüküm : 2863 sayılı Kanunun 74/2, 5237 sayılı TCK'nın 62/1, 50/1-a, 52/2-4, 54. maddeleri uyarınca mahkumiyet.
+
+2863 sayılı Kanuna aykırılık suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanığın, haklarında hükmün açıklanmasının geri bırakılması uygulanan ve kararları temyiz incelemesine gelmeyen diğer sanıklar ile fikir ve eylem birliği içerisinde hareket ederek, kültür varlıkları bulmak amacıyla, ... ilçesi, ... köyü,... mahallesinde bulunan ... Antik Kentinin nekropol alanı içerisinde yer alan bölgede 25 cm derinliğinde bir adet çukur açması karşısında, 2863 sayılı Kanunun 6. maddesi kapsamında kalan bölgede izinsiz kazı yapma eyleminin, aynı Kanunun suç tarihi itibariyle yürürlükte olan 74/1. cümlesi ile suç tarihinden sonra yürürlüğe giren 5728 sayılı Kanun ile değişik 74/1-1. cümlesine temas eden suçu oluşturduğu, sözü edilen hükümler somut olaya ayrı ayrı uygulanmak suretiyle lehe kanun karşılaştırması yapılarak sonucuna göre hüküm tesisi gerekirken hatalı değerlendirme ile değişiklik öncesi 74/2. cümlesi ile 5728 sayılı Kanun ile değişik 74/2. maddesinin karşılaştırmasının yapılması ve sanık hakkında 5728 sayılı Kanun ile değişik 2863 sayılı Kanunun 74/2. maddesi uygulanarak hüküm kurulması, aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+Bozma ilamına uyularak yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafiinin, sanığın atılı suçu işlediğine dair delillerin bulunmadığına, bu nedenle beraatine karar verilmesi gerektiğine ilişkin temyiz itirazlarının reddiyle, hükmün isteme uygun olarak ONANMASINA, 25/03/2015 tarihinde oybirliğiyle karar verildi.
