@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2014/14263 E. , 2015/24151 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : Asıl Karar: Mahkumiyet Ek Karar: Temyiz talebinin reddi
+
+7201 sayılı Tebligat Kanununun 10. maddesi uyarınca “tebligat, tebliğ yapılacak şahsa bilinen en son adresine yapılır” hükmü ile 6099 sayılı Kanunla yapılan değişiklik sonucunda anılan maddeye eklenen “bilinen en son adresin tebligata elverişli olmadığının anlaşılması veya tebligat yapılamaması halinde, muhatabın adres kayıt sisteminde bulunan yerleşim yeri adresi, bilinen en son adresi olarak kabul edilir ve tebligat buraya yapılır” ek fıkra hükmüne aykırı olarak, yokluğunda verilen kararın sanığın dosyadaki bilinen en son 12.02.2009 tarihli sorgusunda beyan ettiği .../Edirne adresi yerine doğrudan mernis adresine anılan Yasanın 21/2. maddesine göre yapılan tebliğ işleminin geçersiz olup öğrenme üzerine sanığın, hükmü yasal sürede temyiz ettiğinin kabulü ile temyizin yasal süre geçtikten sonra yapıldığından bahisle sanığın temyiz isteminin reddine ilişkin usulsüz olarak verilen 29.04.2014 tarihli ek karar kaldırılarak yapılan incelemede;
+Bozmaya uyularak, toplanan deliller karar yerinde incelenip yüklenen suçun sübutu kabul, soruşturma ve kovuşturma sonuçlarına uygun şekilde vasfı tayin, cezayı artırıcı ve azaltıcı sebeplerin nitelik ve derecesi takdir kılınmış, savunmaları inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre verilen hükümde bir isabetsizlik bulunmadığından, sanığın yerinde görülmeyen temyiz itirazlarının reddiyle hükmün istem gibi ONANMASINA, 25.03.2015 gününde oybirliği ile karar verildi.
