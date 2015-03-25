@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2015/3261 E. , 2015/8735 K.
+
+"İçtihat Metni"Dolandırıcılık suçundan sanıkların yapılan yargılanmaları sırasında; Bakırköy 14. Ağır Ceza Mahkemesiyle Bakırköy 18. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine, CMK'nın 6. maddesi hükmüne ve Bakırköy 18. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Bakırköy 14. Ağır Ceza Mahkemesinin 25/09/2014 gün ve 2013/330 E. 2014/284 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 25/03/2015 tarihinde oybirliğiyle karar verildi.
