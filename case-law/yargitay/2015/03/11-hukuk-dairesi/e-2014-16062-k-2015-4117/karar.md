@@ -1,0 +1,8 @@
+11. Hukuk Dairesi 2014/16062 E. , 2015/4117 K.
+
+"İçtihat Metni"ASLİYE TİCARET MAHKEMESİ
+
+Taraflar arasında görülen davada ... Asliye Ticaret Mahkemesi’nce verilen 23.05.2013 gün ve 2010/678-2013/249 sayılı kararı reddeden Daire’nin 30.04.2014 gün ve 2013/17655-2014/8103 sayılı kararı aleyhinde davacı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği görüşülüp düşünüldü:
+Hukuk Usulü Muhakemeleri Kanunu'nun 5219 sayılı Kanun ile değişik 440/III-1'inci maddesi uyarınca 01.01.2014 tarihinden itibaren karar düzeltme sınırı 11.540,00 TL'ye yükseltilmiştir.
+Somut olayda dava değeri 12.013,65 TL olup, mahkemece davanın 6.508,79 TL yönünden kabulüne dair verilen kararın davalı vekilince temyiz edilmesi üzerine Dairemizin 30.04.2014 günlü ilamıyla davalı yararına bozulmuştur. Bu kez bozma kararına karşı davacı vekili tarafından karar düzeltme isteminde bulunulmuş ise de mahkemece kabul edilen miktara karşı davacı tarafça temyiz yoluna başvurulmadığından mahkemece reddedilen miktar yukarıda anılan Kanun hükmü uyarınca karar düzeltme sınırının altında kaldığından davacı vekilinin karar düzeltme dilekçesinin reddi gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin karar düzeltme dilekçesinin REDDİNE, aşağıda yazılı bakiye 05,20 TL karar düzeltme harcının ve 3506 sayılı Yasa ile değiştirilen HUMK'nın 442/3. maddesi hükmü uyarınca takdiren 251,00 TL para cezasının karar düzeltilmesini isteyenden alınarak hazineye gelir kaydedilmesine, 25.03.2015 tarihinde oybirliğiyle karar verildi.
