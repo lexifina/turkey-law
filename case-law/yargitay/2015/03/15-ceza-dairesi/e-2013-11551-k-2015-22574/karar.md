@@ -1,0 +1,12 @@
+15. Ceza Dairesi 2013/11551 E. , 2015/22574 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Nitelikli hırsızlık, konut dokunulmazlığını ihlal, mala zarar verme
+HÜKÜM : Beraat
+
+Dosya incelenerek gereği düşünüldü;
+6545 sayılı Kanun'un 31. maddesiyle, 04/02/1983 tarih ve 2797 sayılı Yargıtay Kanunu'nun 14. maddesinde yapılan değişikliğin, 28/06/2014 tarih ve 29044 sayılı Resmi Gazete'de yayımlanarak yürürlüğe girdiği dikkate alınarak ve söz konusu Kanun değişikliğine göre, “Ceza dairelerinde, daireler arasındaki işbölümünün belirlenmesinde; mahkeme kararındaki nitelendirme, mahkumiyet dışındaki kararlarda ise iddianamede veya iddianame yerine geçen belgedeki nitelendirme esas alınır, çeşitli suçlara ait davalarda, suçların en ağırını incelemeye yetkili olan daire görevlidir” hükmüne yer verildiği, 19/01/2015 tarih ve 2015/8 tarihli Yargıtay Birinci Başkanlık Kurulu kararına göre, tebliğname tarihi 28/06/2014 tarihinden önce olan dosyalarda, görev hususunda iddianamenin dikkate alınacağının belirtildiği,
+Çeşitli suçlara ilişkin açılan davalardan en ağırı saptanırken, hapis cezasının üst sınırı daha fazla olan suça ilişkin dava daha ağır kabul edilmeli, üst sınırların eşit olması halinde bu kez alt sınırı daha fazla hapsi gerektiren suça ilişkin davanın daha ağır olduğu sonucuna varılmalıdır. Hapis cezası ile birlikte öngörülen adli para cezaları ise, her iki suça ilişkin hapis cezalarının alt ve üst sınırlarının eşit olması halinde dikkate alınmalıdır.
+İddianamenin sevk maddeleri ve anlatımında, 5237 sayılı TCK'nın 142/1-b, 151/1 ve 116/1 maddeleri gereğince nitelikli hırsızlık, mala zarar verme, konut dokunulmazlığının ihlali suçlarından kamu davası açılmış olmakla;
+İncelenen dosya içeriğine göre; temyiz incelemesine konu suçlardan nitelikli hırsızlık suçunun cezası, suç tarihi itibarıyla yürürlükte bulunan 5237 sayılı TCK'nın 142/1-b maddesinde 2 yıldan 5 yıla kadar hapis; mala zarar verme suçunun cezası aynı Kanun'un 151/1 maddesi uyarınca 4 aydan 3 yıla kadar hapis; konut dokunulmazlığının ihlali suçunun cezası ise aynı Kanun'un 116/1 maddesinde 6 aydan 2 yıla kadar hapis cezasından ibaret olduğu gözetildiğinde;
+İddianamedeki sevk maddeleri, nitelendirme, anlatım, temyizin kapsamı ve Yargıtay Kanunu'nun Değişik 14. maddesi gereğince temyiz incelemesinin Yüksek (2.) Ceza Dairesinin görevi dahilinde olduğundan Dairemizin GÖREVSİZLİĞİNE, dosyanın ilgili Daireye gönderilmesine, 25/03/2015 tarihinde oybirliğiyle karar verildi.
