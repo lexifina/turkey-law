@@ -1,0 +1,12 @@
+15. Ceza Dairesi 2014/7075 E. , 2015/22549 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Nitelikli mala zarar verme
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+Mala zarar verme suçu başkasının mülkiyetinde bulunan taşınır veya taşınmaz malın kısmen veya tamamen yıkılması, tahrip edilmesi, yok edilmesi, bozulması kullanılamaz hâle getirilmesi veya kirletilmesiyle oluşur. Bu bakımdan, söz konusu suç, seçimlik hareketli bir suçtur. Yıkma, yalnızca taşınmazlar için söz konusudur. Taşınmazın önceki kullanış biçimine uygun olarak bir daha kullanılamaz duruma getirilmesini ifade eder. Yok etme, suça konu şeyin maddî varlığını ortadan kaldırmaktır. Bozma, suça konu şeyin, amacına uygun olarak kullanılması olanağını ortadan kaldırmaktır. Kirletme, başkasının binasının duvarına yazı yazmak, resim yapmak, afiş ve ilân yapıştırmak şeklinde gerçekleştirilmektedir.
+Resmi nikahlı eşinin kendisinden ayrılarak katılan ile birlikte yaşamaya başlamasına sinirlenen sanığın, bu gerekçeyle husumetli olduğu katılana ait evi, görgü tespit tutanağında belirlendiği şekilde, muhtelif yerlerinden yakmak suretiyle nitelikli mala zarar verme suçunu işlediğinin iddia edildiği olayda;
+1-Oluşa, sanığın savunmalarına, katılanın aşamalardaki beyanlarına, tanık anlatımlarına, görgü tespit tutanağına ve tüm dosya kapsamına göre; sanığın, üzerine atılı olan suçu işlediğine ilişkin katılanın iddiasından başkaca, somut ve kesin bir delil elde edilememesi karşısında, kuşkudan sanık yararlanır ilkesi dikkate alınarak; sanığın beraati yerine, delillerin takdir ve değerlendirilmesinde yanılgıya düşülmek suretiyle yazılı şekilde mahkümiyetine hükmolunması,
+2-28/06/2014 tarih ve 29044 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 6545 sayılı Kanun'un 65. maddesiyle 5237 sayılı TCK'nın 152/2-son maddesinde yapılan değişiklik neticesinde, mala zarar verme suçunun yakarak, yakıcı veya patlayıcı madde kullanılarak işlenmiş olması halinde, “verilecek ceza iki katına kadar artırılır” cümlesi, “bir katına kadar arttırılır” şeklinde değiştirilmiş olması karşısında; sanığın hukuki durumunun lehe kanun değişikliği kapsamında yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün bu nedenle 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, 23/03/2015 tarihinde oybirliğiyle karar verildi.
