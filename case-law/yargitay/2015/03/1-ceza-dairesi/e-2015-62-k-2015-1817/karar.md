@@ -1,0 +1,12 @@
+1. Ceza Dairesi 2015/62 E. , 2015/1817 K.
+
+"İçtihat Metni"MAHKEMESİ : Trabzon 1. Ağır Ceza Mahkemesi
+SUÇ : Kasten yaralama sonucu ölüme neden olmak
+
+TÜRK MİLLETİ ADINA
+1-) Katılanların yetkisi bulunmadığından, katılanlar vekilinin duruşmalı inceleme isteminin CMUK.nun 318. maddesi uyarınca reddine,
+2-)Toplanan deliller karar yerinde incelenip, sanık ..'ın kasten yaralama sonucu ölüme neden olma suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suç niteliği tayin, takdire ilişen cezayı azaltıcı sebebin nitelik ve derecesi takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre verilen hükümde isabetsizlik görülmemiş olduğundan, sanık müdafiinin eksik incelemeye, suç niteliğine, TCK.nun 25 ve 27/2. maddelerinin uygulanması gerektiğine, haksız tahrikin varlığına yönelen, katılanlar vekilinin eksik incelemeye ilişen ve yerinde görülmeyen temyiz itirazlarının reddine,
+Ancak;
+Oluşa ve dosya içeriğine göre, sanık .. ile maktul ..'nın tanışmadıkları, olay günü sanığın oturduğu dairenin kapı zilini çalan maktulün, kapı açıldığında “yanlış oldu” diyerek apartmandan çıktığı, yolun karşısına geçip, beklemeye ve sanığın dairesine doğru bakmaya başladığı, bu durumu gören sanık ..'ın maktulün yanına giderek, neden evime doğru bakıyorsun diye sorduğu ve birlikte biraz ileride bulunan derenin kenarına gittikleri, sanık ..'ın aynı soruyu sorduğu, maktulün de senin bildiğin gibi değil diyerek başkaca bir açıklama yapmamasına sinirlenen sanık ..'ın maktule yumrukla vurarak darp etmeye başladığı, darp sırasında maktulün derenin içine düşmesi üzerine olay yerinden ayrıldığı, hastaneye tedavi altına alınan maktulün olaydan altı gün sonra öldüğü, otopsi raporuna göre sağ göz çevresinde, sağ zigoma üzerinde, sol göz medial kenarında, sol dirsekte ekimoz, sağ elde yüzeysel sıyrık, occipital bölgede raddi yara bulunan maktulün ölümünün, künt genel beden travmasına bağlı kafatası ve sağ radius uç kırığı ile birlikte beyin kanaması ve beyin doku harabiyeti sonucu meydana geldiği olayda,
+8-12 yıl arasında hapis cezası öngören TCK.nun 87/4. fıkrasının birinci cümlesinin uygulanması sırasında suçun işleniş şekli, ölümü meydana getiren yaraların niteliği dikkate alınarak makul bir ceza tayin edilmesi gerektiği gözetilmeden 8 yıl hapis cezasına hükmedilerek eksik ceza verilmesi,
+Yasaya aykırı olup, sanık müdafii ve katılanlar vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden hükmün bu nedenle tebliğnamedeki düşünceye aykırı olarak BOZULMASINA, 25/03/2015 gününde oybirliği ile karar verildi.
