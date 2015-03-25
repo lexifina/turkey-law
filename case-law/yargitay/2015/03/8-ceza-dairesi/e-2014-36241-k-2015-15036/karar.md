@@ -1,0 +1,8 @@
+8. Ceza Dairesi 2014/36241 E. , 2015/15036 K.
+
+"İçtihat Metni"
+Parada sahtecilik suçundan sanık ... hakkında 21.09.2010 tarihli verilen hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hük- mün açıklanmasına ve 5237 sayılı TCK.nun 197/1. madde ve fıkrası uyarınca hükümlülüğüne ve müsadereye dair;... Ağır Ceza Mahkemesinin 06.12.2013 gün ve 2013/512 esas, 2013/530 karar sayılı hükmün süresi içinde Yargıtay'ca incelenmesi sanık ve müdafii tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+Gereği görüşülüp düşünüldü:
+1- Parada sahtecilik suçundan, "hükmün açıklanmasının geri bırakılmasına" karar verildikten sonra deneme süresi içerisinde işlenen "kullanmak için uyuşturucu madde bulundurmak" suçunun düzenlendiği 5237 sayılı TCK.nun 191. maddesinde 28.06.2014 günlü Resmi Gazetede yayımlanarak yürürlüğe giren 6545 sayılı Yasa ile yapılan değişikliğin uyarlama yargılaması yapılarak sanık lehine olup olmadığı belirlendikten sonra sonucuna göre sanığın hukuki durumunun tartışılarak hükmün açıklanmasına karar verilip verilmeyeceğinin değerlendirilmesinde zorunluluk bulunması,
+2- Kabul ve uygulamaya göre de; temel ceza tayin olunurken hapis cezası alt sınırdan tayin olunduğu halde, aynı gerekçeyle adli para cezasına esas alınan birim gün sayısının alt sınırdan uzaklaşılarak belirlenmesi suretiyle çelişkiye neden olunması,
+Bozmayı gerektirmiş, sanık ve müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi gereğince (BOZULMASINA), 25.03.2015 gününde oybirliğiyle karar verildi.
