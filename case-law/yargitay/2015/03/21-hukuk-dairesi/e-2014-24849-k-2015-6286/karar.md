@@ -1,0 +1,21 @@
+21. Hukuk Dairesi 2014/24849 E. , 2015/6286 K.
+
+"İçtihat Metni"MAHKEMESİ :İş Mahkemesi
+
+Davacı, davalılardan işverene ait işyerinde geçen çalışmalarının tespitine karar verilmesini istemiştir.
+Mahkeme, ilamında belirtildiği şekilde, isteğin kısmen kabulüne karar vermiştir.
+Hükmün, davalılardan Kurum vekili tarafından temyiz edilmesi üzerine temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tesbit edildi.
+
+K A R A R
+
+Dava, davacının 1.1.2000-17.2.2011 tarihleri arasında geçen ve Kuruma bildirilmeyen sigortalı çalışmalarının tespiti istemine ilişkindir.
+Mahkemece, davanın kısmen kabulü ile hükümde yazılı şekilde çalıştığının tespitine karar verilmiş ise de bu sonuca eksik araştırma ve inceleme ile gidilmiştir.
+Uyuşmazlık, somut olayda fiili çalışma olgusunun ispatı konusunda, mahkemece yapılan inceleme ve araştırmanın hükme yeterli bulunup bulunmadığı noktasında toplanmaktadır.
+Davanın yasal dayanağını oluşturan 506 sayılı Yasa'nın 79/10. ve 5510 sayılı Yasa'nın 86/9. maddeleri bu tip hizmet tespiti davaları için özel bir ispat yöntemi öngörmemiş ise de, davanın niteliği kamu düzenini ilgilendirdiği ve bu nedenle özel bir duyarlılık ve özenle yürütülmesi gerektiği Yargıtay'ın ve giderek Dairemizin yerleşmiş içtihadı gereğidir.
+Bu tür davalarda öncelikle davacının çalışmasına ilişkin belgelerin işveren tarafından verilip verilmediği yöntemince araştırılmalıdır. Bu koşul oluşmuşsa işyerinin gerçekten var olup olmadığı kanun kapsamında veya kapsama alınacak nitelikte bulunup bulunmadığı eksiksiz bir şekilde belirlenmeli daha sonra çalışma olgusunun varlığı özel bir duyarlılıkla araştırılmalıdır. Çalışma olgusu her türlü delille ispat edilebilirse de çalışmanın konusu niteliği başlangıç ve bitiş tarihleri hususlarında tanık sözleri değerlendirilmeli, dinlenen tanıkların davacı ile aynı dönemlerde işyerinde çalışmış ve işverenin resmi kayıtlara geçmiş bordro tanıkları yada komşu işverenlerin aynı nitelikte işi yapan ve bordrolarına resmi kayıtlarına geçmiş çalışanlardan seçilmesine özen gösterilmelidir. Bu tanıkların ifadeleri ile
+çalışma olgusu hiçbir kuşku ve duraksamaya yer vermeyecek şekilde belirlenmelidir. Yargıtay Hukuk Genel Kurulunun 16.9.1999 gün 1999/21-510-527, 30.6.1999 gün 1999/21-549-555- 3.11.2004 gün 2004/21- 480-579 sayılı kararları da bu doğrultudadır.
+Dosyadaki kayıt ve belgelerden; davalı apartman adına Kurum kayıtlarında tescilli işyeri kaydı bulunmadığı, davacının tespite konu dönemde 13.3.2003-31.3.2003 tarihleri arasında davadışı ... sicil numaralı işyerinde, 9.9.2004-21.9.2004 tarihleri arasında ise davadışı 1005118 sicil numaralı işyerinde sigortalı çalışmalarının bulunduğu, dinlenen tanıkalrdan birinin davacının kardeşi diğerinin ise beyana göre davalı apartman sakini (kiracısı) olduğu anlaşılmaktadır.
+Yapılacak iş; işyerinin tescilsiz apartman işyeri olduğu anlaşıldığından, ... ilgili il müdürlüğünden, gerekirse zabıta, vergi dairesi ve meslek odası aracılığı ve muhtarlık marifetiyle işyerinde uyuşmazlık konusu dönemde oturan kişilerin ve komşu olan diğer işyerlerinde çalıştığı tespit edilen kayıtlı komşu iş yeri çalışanlarının; yoksa işyeri sahipleri araştırılıp tespit edilerek çalışmanın niteliği ile gerçek bir çalışma olup olmadığı yönünde yöntemince beyanlarını almak, tanık beyanları arasındaki çelişkiyi gidermek, davalı apartmanın uyuşmazlığa konu dönemdeki gelir-gider defterleri ile karar defterlerini celbetmek, gerektiğinde bu defterler üzerinde bilirkişi incelemesi yaptırmak, davacının işe giriş ve çıkış sürelerini net belirlemek ve gerçek çalışma olgusunu somut ve inandırıcı bilgilere dayalı şekilde 506 sayılı Yasanın 2, 6, 9 ve 79/10 maddeleri gereğince ortaya koyduktan sonra sonucuna göre karar vermekten ibarettir.
+Mahkemece, bu maddi ve hukuki olgular göz önünde tutulmaksızın eksik inceleme ve araştırma ile yazılı şekilde hüküm kurulması usul ve yasaya aykırı olup bozma nedenidir.
+O halde, davalılardan Kurumun bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ: Hükmün yukarıda açıklanan nedenlerle BOZULMASINA, 26/03/2015 gününde oybirliğiyle karar verildi.
