@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2014/17685 E. , 2015/2809 K.
+
+"İçtihat Metni"MAHKEMESİ : KADASTRO
+DAVA TÜRÜ : KULLANIM KADASTROSU
+
+Taraflar arasında görülen dava sonucunda verilen kararın onanmasına ilişkin yukarda belirtilen ilamın karar düzeltme yolu ile incelenmesi ... vs. tarafından süresinde istenilmekle; inceleme raporu ve dosyadaki belgeler okundu. GEREĞİ GÖRÜŞÜLDÜ
+Dairemizin 16.05.2014 günlü ve 2014/6486 Esas, 2014/6269 Karar sayılı onama kararı karar düzeltme isteminde bulunan davacı vekiline 25.07.2014 tarihinde tebliğ edilmiş; 26.08.2014 havale ve harç tarihli dilekçe ile karar düzeltme isteminde bulunulmuştur. 3402 sayılı Kadastro Kanunu'nun 29/son maddesi hükmü uyarınca Kadastro Mahkemeleri adli tatile tabi değildir. 6100 sayılı Hukuk Muhakemeleri Kanunu'nun geçici 3. maddesi hükmüne göre 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu'nun temyiz ve karar düzeltmeye ilişkin hükümleri yürürlükte olup Hukuk Usulü Muhakemeleri Kanunu'nun 440/1. maddesi uyarınca karar düzeltme süresi 15 gündür. Dairemizin onama kararının tebliğ tarihi ile karar düzeltme isteminde bulunma tarihi arasında 15 günlük karar düzeltme süresi geçmiştir. Açıklanan nedenle davacı ... ve arkadaşları vekilinin karar düzeltme isteminin süre yönünden REDDİNE, aynı Kanun'un 442. maddesi uyarınca 250.60 TL para cezası ile aşağıda yazılı bakiye red karar düzeltme harcının düzeltme isteminde bulunanlardan alınmasına, 26.03.2015 gününde oybirliği ile karar verildi.
