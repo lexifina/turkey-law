@@ -1,0 +1,6 @@
+10. Hukuk Dairesi 2014/7033 E. , 2015/5812 K.
+
+"İçtihat Metni"
+... (devredilen SSK) adına Av.... ile ... Elektrik İnşaat İth İhr San Ticaret Limited Şirketi aralarındaki dava hakkında ... 3. İş Mahkemesinden verilen 13.02.2014 günlü ve 669/32 sayılı hükmün, davacı avukatı tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Davada, davalı ... İth İhr San Ticaret Limited Şirketine gıyabi hükmün Tebligat Kanunu'nun 35. maddesine göre tebliğ edildiği görülmüştür. Oysa, bu şirkete evvelinden yapılan tebligatın usulüne uygun olmaması nedeniyle gıyabi hükmün tebliğinin usulsüz olduğu anlaşılmaktadır.
+Mahkemece, anılan şirketin Ticaret sicilinde kayıtlı adresi araştırılarak, burada kayıtlı adresine gıyabi hükmün tebliğinin sağlanması, bu mümkün olmazsa gazete ilanı yoluyla yöntemince tebliğ edilerek, yasal temyiz süresi geçtikten ve gerektiğinde 6100 sayılı Hukuk Muhakemeleri Kanununun Geçici 3.maddesi gereğince, 1086 sayılı Hukuk Usulü Muhakemeleri Kanununun 432. maddesindeki prosedür işletildikten sonra iade edilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, temyiz itirazlarının bu noksanlık giderilip dosya geldikten sonra incelenmesine, 26.03.2015 gününde oybirliğiyle karar verildi.
