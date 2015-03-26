@@ -1,0 +1,7 @@
+5. Ceza Dairesi 2015/3307 E. , 2015/8883 K.
+
+"İçtihat Metni"Tebliğname No : 5 - 2014/362359
+
+213 sayılı Kanuna aykırılık suçundan sanıklar B.. Ü.. ve İ. B. B. 'ın yapılan yargılanmaları sırasında; Ezine Asliye Ceza Mahkemesiyle Karşıyaka 6. Asliye Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+Ezine Asliye Ceza Mahkemesinin, Karşıyaka 6. Asliye Ceza Mahkemesinin birleştirme kararı üzerine verdiği 04/09/2014 gün ve 2013/88 Esas sayılı yetkisizlik kararının mahiyeti itibariyle birleştirmeye yer olmadığına dair karar niteliğinde olduğu gözetilerek yapılan incelemede;
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamelerde olayın anlatılış biçimine göre, her iki mahkemenin dava dosyaları arasında sanıkları, suçları ve olayları yönünden şahsi, hukuki ve fiili irtibat bulunduğu anlaşılmakla, davaların birlikte yürütülmesinde yarar görüldüğünden, Ezine Asliye Ceza Mahkemesinin 2013/88 Esas sayılı dava dosyası ile Karşıyaka 6. Asliye Ceza Mahkemesinin 2014/197 Esas sayılı dava dosyalarının BİRLEŞTİRİLMESİNE, davanın Ezine Asliye Ceza Mahkemesinin 2013/88 Esas sayılı dosyası üzerinden yürütülmesine, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 26/03/2015 tarihinde oybirliğiyle karar verildi.
