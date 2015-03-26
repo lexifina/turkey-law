@@ -1,0 +1,7 @@
+19. Hukuk Dairesi 2014/5569 E. , 2015/4391 K.
+
+"İçtihat Metni" Davacı ... Tekstil San. ve Tic. A.Ş. vek.Av.... ile davalı ... vek.Av.... arasındaki itirazın iptali davası hakkında ... 48. Asliye Ticaret Mahkemesi’nden verilen 07.11.2013 gün ve 2013/35 E. - 2013/195 K. sayılı hükmün davalı vekili tarafından temyiz edilmesi üzerine ve dosyanın temyiz incelemesi yapılması için elektronik ortamda gönderilmesi üzerine dosya incelendi, gereği konuşuldu.
+
+-KARAR-
+
+Her ne kadar dava dosyası elektronik ortamda temyiz incelemesi için Dairemize gönderilmiş ise de, fiziki dava dosyasında bulunan tüm evrakın taranıp taranmadığı anlaşılamadığı gibi, bazı evrakın da taralı olmadığı görülmüştür (Örneğin bilirkişi raporu, vekaletnameler). Bu nedenle sağlıklı bir temyiz incelemesi yapılabilmesi için dava dosyasının fiziki olarak gönderilmesi (dosyanın temyiz incelemesinin uzamaması adına fiziki olarak gönderilen dosyada tebligat parçaları, harç, cevap dilekçeleri, rapor, temyiz dilekçesi, sözleşme, protokol, vekaletnâmeler (karar ve temyiz tarihleri itibariyle süresinin geçmemiş olmasına özen gösterilmesi, geçmiş olması halinde süre olarak geçerli olanların dosyaya eklenmesinin, yargılamaya katılan avukatların vekâletlerinin veya yetki belgelerinin dava dosyasında bulunmasının sağlanması), takip dosyası (tüm evrakı havi onaylı sureti ya da aslı), gerekçeli kararın davalı vekiline tebliğine ilişkin belge vb. belge ve dosyaların bulunmasına özen gösterilmesi) için yerel mahkemesine GERİ ÇEVRİLMESİNE, 26.03.2015 gününde oybirliğiyle karar verildi.
