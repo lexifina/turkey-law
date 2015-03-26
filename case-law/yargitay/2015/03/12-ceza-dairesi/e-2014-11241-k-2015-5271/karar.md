@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2014/11241 E. , 2015/5271 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm : TCK'nın 85/1, 22/3, 62, 63. maddeleri gereğince mahkumiyet
+
+Taksirle öldürme suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+23.09.2012 günü saat 16.40 sıralarında sanık ... yönetimindeki otomobille yerleşim yeri içinde, 10.5 metre genişliğinde, tek yönlü, 3 şeritli, düz, kuru, hafif eğimli, asfalt kaplama yolda süratli biçimde seyrettiği sırada, olay mahalline geldiğinde, sağdan yola girip yeterli kontrolü yapmadan yolun soluna geçişini sürdüren yaya, ...'a otomobilinin sağ ön kısmıyla sol şeritte çarpması neticesinde yayanın vefat ettiği ve sanığın asli kusurlu olduğu olayda, sanık hakkında adalet ve hakkaniyet kuralları uyarınca alt sınırdan daha fazla uzaklaşmak suretiyle ceza tayini gerekirken, yazılı şekilde ceza tayini; aleyhe temyiz bulunmadığından bozma nedeni yapılmamış sanık aşamalardaki ifadelerinde olay günü 80 km hızla seyrettiğini ifade etmekte ise de, sanığın aracında bulunan tanık ...'in sanığın hızının 140 km civarında, tanık ...'ün sanığın hızının 120-130 km civarında olduğuna ilişkin beyanları ile kaza mahallinde bulunup olayı gören tanık ...'ın sanığın 180-200 km hızla seyrettiğine ilişkin anlatımları ile dosyadaki bilgi ve belgelerden sanığın hız tutkunu olduğunun anlaşılması karşısında, sanık hakkında bilinçli taksir hükümlerinin uygulanmasında isabetsizlik bulunmadığı anlaşılmakla;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafiinin bilinçli taksirin koşullarının oluşmadığına ve ceza miktarına ilişkin temyiz itirazlarının reddiyle, hükmün isteme uygun olarak ONANMASINA, 26/03/2015 tarihinde oybirliğiyle karar verildi.
