@@ -1,0 +1,13 @@
+23. Hukuk Dairesi 2014/8679 E. , 2015/1951 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki sıra cetveline itiraz davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı mahkemenin görevsizliğine yönelik olarak verilen hükmün süresi içinde davacı vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Davacı vekili, müvekkilinin müflis şirketten alacaklarının... İcra Hukuk Mahkemesi'nin 2011/301 E., 2011/66 K. sayılı ilamının yanlış yorumlanması sonucu sıra cetveline eksik olarak yazıldığını ileri sürerek, sıra cetvelinin düzeltilmesine karar verilmesini talep ve dava etmiştir.
+Davalı, davaya cevap vermemiştir.
+Mahkemece, iddia ve dosya kapsamına göre; davacı talebinin şikayet mahiyetinde olduğu ve alacağın varlığı ile miktarı hususunda herhangi bir çekişme bulunmadığı gerekçesiyle, görevsizliğe karar verilmiştir.
+Kararı, davacı vekili temyiz etmiştir.
+1-Dosyadaki yazılara, kararın dayandığı delillerle gerektirici sebeplere göre, davacı vekilinin temyiz itirazları yerinde görülmemiştir.
+2-Karar tarihinde yürürlükte olan...'nın 115/2. maddesi uyarınca, mahkeme, dava şartı noksanlığını tespit ederse davanın usulden reddine karar verir. Bu durumda mahkemece, HMK'nın 114/1-c maddesi hükmü uyarınca anılan yasal düzenleme gözönünde bulundurularak, göreve ilişkin dava şartı noksanlığı bulunduğu gerekçesiyle, davanın anılan Kanun'un 115/2. maddesi uyarınca usulden reddine karar verilmesi gerekirken, karar tarihinde yürürlükte olmayan ve göreve ilişkin dava şartı öngörmeyen ...'nın göreve ilişkin 1 ve 27. maddeleri hükümlerine uygun olarak gerekçede ve hüküm fıkrasında "mahkememizin görevsizliğine" ibarelerine yer verilmesi doğru olmamış ise de, sonucu itibariyle doğru olan kararın, ...'nın 438/son maddesi uyarınca değişik gerekçe ile ve hüküm fıkrasının 1. bendindeki yanlışlığın giderilmesi yeniden yargılama yapılmasını gerektirmediğinden, ...'nın 438/7. maddesi uyarınca aşağıda yazılı olduğu şekilde düzeltilmesi suretiyle onanması gerekmiştir.
+SONUÇ:Yukarıda (1) numaralı bentte açıklanan nedenlerle, davacı vekilinin tüm temyiz itirazlarının reddine, (2) numaralı bentte açıklanan nedenlerle, kararın gerekçesi değiştirilerek ve hüküm fıkrasının 1 numaralı bendinde yer alan "mahkememizin görevsizliğine" ibaresi çıkartılarak, yerine "Göreve ilişkin dava şartı noksanlığı bulunduğundan HMK'nın 114/1-c ve 115/2. maddeleri uyarınca davanın usulden reddine" ibaresinin yazılması suretiyle hükmün DÜZELTİLEREK ONANMASINA, karar düzeltme yolu kapalı olmak üzere, 26.03.2015 tarihinde oybirliğiyle karar verildi.
