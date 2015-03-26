@@ -1,0 +1,8 @@
+16. Hukuk Dairesi 2014/19508 E. , 2015/2867 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+DAVA TÜRÜ : KADASTRO
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında ...... Beldesi çalışma alanında bulunan 168 ada 5 ve 169 ada 27 parsel sayılı 1.628,41 ve 18.432,80 metrekare yüzölçümündeki taşınmazlar Asliye Hukuk Mahkemesinde dava konusu olduğundan söz edilerek malik haneleri açık olarak tespit edilmiştir. Davacı ... tarafından davalı Hazine ve ...... Belediye Başkanlığı aleyhine Asliye Hukuk Mahkemesinde açılan ve ...’in müdahil olarak katıldığı tescil davası davaya konu olan parseller hakkında tutanak düzenlenmiş olması nedeniyle görevsizlik kararı verilerek Kadastro Mahkemesine aktarılmıştır. Kadastro Mahkemesinde çekişmeli parsel tutanakları ile dava dosyası birleştirilerek yapılan yargılama sonunda katılanın davasının reddine, davacının davasının kabulüne, dava konusu taşınmazların davacı adına tapuya kayıt ve tesciline karar verilmiş; hüküm, katılan ... ve davalı Hazine vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, aşağıda yazılı bakiye temyiz karar harcının temyiz edenden alınmasına, 26.03.2015 gününde oybirliği ile karar verildi.
