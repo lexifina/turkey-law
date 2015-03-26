@@ -1,0 +1,15 @@
+13. Hukuk Dairesi 2015/516 E. , 2015/9727 K.
+
+"İçtihat Metni"
+MAHKEMESİ : ...Asliye Hukuk Mahkemesi (Tüketici Mahkemesi sıfatıyla)
+
+Taraflar arasındaki alacak davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kabulüne yönelik olarak verilen hükmün süresi içinde davalı avukatınca temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+
+KARAR
+
+Davacı, davalı bankadan kullandığı kredi sırasında kendisinden haksız kesintiler yapıldığını ileri sürerek ıslahla birlikte 2.266,87 TL nin davalıdan faizi ile birlikte tahsiline karar verilmesini istemiştir.
+Davalı davanın reddini dilemiştir.
+Mahkemece davanın kabulü ile 2.266,87 TL nin dava tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan tahsiline karar verilmiş, hüküm davalı tarafça temyiz edilmiştir.
+1-6100 sayılı HMK’nın 294. maddesi gereğince mahkeme, yargılamanın sona erdiği duruşmada hükmü vererek tefhim eder. Hükmün tefhimi, her halde hüküm sonucunun duruşma tutanağına geçirilerek okunması suretiyle olur. Zorunlu nedenlerle sadece hüküm sonucunun tefhim edildiği hallerde, gerekçeli kararın tefhim tarihinden başlayarak bir ay içinde yazılması gerekir. HMK’nın 297/2. maddesi gereğince, hükmün sonuç kısmında, gerekçeye ait herhangi bir söz tekrar edilmeksizin, taleplerden her biri hakkında verilen hükümle, taraflara yüklenen borç ve tanınan hakların, sıra numarası altında, açık, şüphe ve tereddüt uyandırmayacak şekilde gösterilmesi gerekir. Yine HMK’nın 298/2. maddesi gereğince de, gerekçeli karar, tefhim edilen hüküm sonucuna aykırı olamaz. Kararın gerekçesi ile hükmün de birbirine uyumlu olması gerekir. Esasen kısa kararı yazıp, tefhim etmekle davadan elini çekmiş olan hakimin artık bu kararını değiştirmesine yasal olanak da yoktur. Kısa kararla gerekçeli kararın birbirinden farklı olması yargılamanın aleniyeti, kararların alenen tefhim olunmasına ilişkin Anayasanın 141. maddesi ile HMK.nın yukarıda değinilen buyurucu nitelikteki maddelerine de aykırı bir durum yaratır. Ayrıca bu husus kamu düzeni ile ilgili olup, gözetilmesi yasa ile hakime yükletilmiş bir görevdir. Somut olayda karar gerekçesinde uyuşmazlık konusu olan 20/03/2008 tarihli tahsis komisyonu ücreti 1.500,00 TL., ekspertiz ücreti 500,00 TL. tahsil ve tediye komisyonu ücreti 250,00 TL., Hayat Sigortası primi 167,75 TL. konut sigortası primi 93,47 TL. istihbarat ücreti 16.87 TL. olmak üzere toplam 2.528,09 TL nin davalı bankaca haksız olarak talep ve tahsil edildiği bildirilmesine rağmen hüküm fıkrasında 2.266,87TL istem haklı görülerek bu miktar üzerinden davanın kabulüne karar verilmesi karar ve gerekçe arasında açık çelişki yaratmış olup usul ve yasaya aykırı bu durum hükmün bozulmasını gerektirir.
+2-Bozma nedenine göre davalının birinci bent kapsamı dışında kalan sair temyiz itirazlarının incelenmesine bu aşamada gerek görülmemiştir.
+SONUÇ: Yukarıda birinci bentte açıklanan nedenlerle hükmün BOZULMASINA, ikinci bentte açıklanan nedenle davalının sair temyiz itirazlarının incelenmesine yer olmadığına, peşin alınan 38,75 TL harcın istek halinde iadesine, 26/03/2015 gününde oybirliğiyle karar verildi.
