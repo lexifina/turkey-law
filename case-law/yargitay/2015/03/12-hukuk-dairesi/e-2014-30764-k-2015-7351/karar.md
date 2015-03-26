@@ -1,0 +1,6 @@
+12. Hukuk Dairesi 2014/30764 E. , 2015/7351 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki davacı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Senedin teminat senedi olduğu iddiası İİK'nun 169a maddesi kapsamında borca itiraz niteliğinde olup, yasal sürede ileri sürülmemesi halinde, mahkemece kendiliğinden senedin teminat senedi olduğu nedeni ile takibin iptaline karar verilmesinin mümkün bulunmamasına, somut olayda da borçlu tarafından icra mahkemesine verilen başvuru dilekçesinde teminat senedi iddiasının ileri sürülmemiş olmasına, tarafların karşılıklı iddia ve savunmalarına, dayandıkları belgelere, temyiz olunan kararda yazılı gerekçelere göre yerinde bulunmayan temyiz itirazlarının reddiyle usul ve kanuna uygun mahkeme kararının İİK'nun 366. ve HUMK'nun 438. maddeleri uyarınca (ONANMASINA), alınması gereken 27,70 TL temyiz harcından, evvelce alınan harç varsa mahsubu ile eksik harcın temyiz edenden tahsiline, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 26.03.2015 gününde oybirliğiyle karar verildi.
