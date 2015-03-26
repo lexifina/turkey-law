@@ -1,0 +1,9 @@
+12. Hukuk Dairesi 2014/31934 E. , 2015/7272 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki borçlu tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Alacaklı tarafından bonolara dayalı olarak kambiyo senetlerine mahsus haciz yoluyla başlatılan takipte, örnek 10 no'lu ödeme emri tebliği üzerine borçlunun İİK'nun 168/5. maddesinde düzenlenen yasal sürede icra mahkemesine başvurarak; takip dayanağı bonoların zorla imzalatıldığını ileri sürerek takibin iptalini talep ettiği, yargılama aşamasında da borçlunun protokol sunarak borca itiraz ettiği, mahkemece; borçlunun itfa itirazını 5 günlük sürede şikayet dilekçesi ile belirtmediği, alacaklının protokolü kabul etmediği, senetlerin ve ibra protokolünün zorla alındığı iddialarının yargılamayı gerektirdiği gerekçesiyle davanın reddine karar verildiği görülmektedir.
+Borçlunun takibin kesinleşmesinden önce sunmuş olduğu, 25.04.2014 tarihli taraflar arasında anlaşma ve ibra protokolü başlıklı belgede takip konusu borcun ibra edildiği görülmektedir. Alacaklının protokoldeki imzaya itirazı olmadığına göre, alacaklının protokole karşı diğer beyanları dar yetkili icra mahkemesinde dinlenmez.
+O halde mahkemece İİK'nun 169/a-5. maddesine göre itirazın kabulü ile takibin durdurulmasına karar verilmesi gerekirken, yazılı şekilde hüküm tesisi isabetsizdir.
+SONUÇ : Borçlunun temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 26.03.2015 gününde oybirliğiyle karar verildi.
