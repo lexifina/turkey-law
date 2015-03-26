@@ -1,0 +1,11 @@
+11. Hukuk Dairesi 2014/14749 E. , 2015/4230 K.
+
+"İçtihat Metni"MAHKEMESİ :FİKRİ VE SINAÎ HAKLAR HUKUK MAHKEMESİ
+
+Taraflar arasında görülen davada Bakırköy 2. Fikri ve Sınaî Haklar Hukuk Mahkemesi’nce verilen 18/12/2013 gün ve 2013/10-2013/85 sayılı kararı onayan Daire’nin 23/06/2014 gün ve 2014/5941-2014/11903 sayılı kararı aleyhinde davacı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği görüşülüp düşünüldü:
+Davacı vekili, müvekkilinin kendisinin de rol aldığı “...” adlı tiyatro eserinin ilk iki bölümünün senaristi olduğunu, davalı şirket bünyesinde bulunan ... isimli kanalda 24.9.2009 tarihinde dava konusu eserin yayınlandığını, davalı şirketin eserin yayınlanması öncesinde müvekkilinden sözlü ya da yazılı izin almadığı gibi yapılan ihtara rağmen müvekkiline ücret de ödemediğini, bu nedenle müvekkilinin 5846 Sayılı Yasadan kaynaklanan haklarının ihlal edildiğini ileri sürerek fazlaya ilişkin hakları saklı kalmak kaydıyla FSEK'in 70. maddesi gereğince 500.00 TL, 68. maddesi gereğince 500.00 TL olmak üzere toplam 1.000.00 TL maddi, 67 ve 70. maddeleri gereğince 50.000.00 TL manevi tazminatın davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
+Davalı vekili, davanın reddini savunmuştur.
+Mahkemece davanın reddine karar verilmiş, davacı vekili tarafından temyiz edilen karar, Dairemizce onanmıştır.
+Davacı vekili, bu kez karar düzeltme isteminde bulunmuştur.
+Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre, davacı vekilinin HUMK’nın 440. maddesinde sayılan hallerden hiçbirisini ihtiva etmeyen karar düzeltme isteğinin reddi gerekir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacı vekilinin karar düzeltme isteğinin HUMK’nın 442. maddesi gereğince REDDİNE, şağıda yazılı bakiye 05,20 TL karar düzeltme harcının ve 3506 sayılı Yasa ile değiştirilen HUMK'nın 442/3. maddesi hükmü uyarınca takdiren 251,00 TL para cezasının karar düzeltilmesini isteyenden alınarak hazineye gelir kaydedilmesine, 26/03/2015 tarihinde oybirliğiyle karar verildi.
