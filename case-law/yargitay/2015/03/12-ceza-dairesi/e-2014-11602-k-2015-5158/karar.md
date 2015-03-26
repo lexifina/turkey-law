@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2014/11602 E. , 2015/5158 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç :Taksirle Yaralama
+Hüküm :Beraat
+
+Taksirle yaralama suçundan sanıkların beraatlerine ilişkin hükümler, katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+... ili ... İlçesi ...Mahallesi... Cad. No.101 sayılı yerde bulunan binanın sanık ...'a ait olduğu, sanık ..'in yeğeni olan sanık ... ile; binanın dış cephe boyama-kaplama işini yaptırması karşılığında kira ödemeden bir süre evinde oturmasına izin vermesi şeklinde anlaştıkları, bu anlaşma sonucu sanık ...'in savunmasına göre, dosya dışı ...ile sözlü olarak işin yapımı konusunda anlaştıkları, ...ve katılanların inşaatta bir süre çalıştıktan sonra ..'nın işyerinden ayrıldığı ve 10.10.2012 günü katılanların binanın dışında kurulu bulunan iskeleyi sökmeye çalıştıkları sırada, yakından geçen elektrik tellerine temas etmeleri sonucu elektrik çarpmasına bağlı olarak yaralanmaları ile sonuçlanan olayda;
+İnşaat sahibi ...'ın işin yapımı konusunda ehil ve fenni yeterliliği olan kişiler gözetiminde yaptırmaması, yapılan çalışmaları yeterince denetlememesi, sanık ...'in ise inşaatın yakınından geçen müşterek... enerji nakil hattı (ENH) göz önüne alınarak yapılacak çalışmaların planlanmaması, ilgili kuruma başvuru yapılmadan, elektrik hattı güvenli mesafeye uzaklaştırılmadan, inşaatın elektrik hattı bulunan bölgesinde çalışma yapılması, elektrik hattı ile inşaat arasına uygun bariyerler, perdeleme ve benzeri yapılarak hatta temasın önlenmemesi, kazazedelere kişisel koruyucu baret, emniyet kemeri verilmemesi, iskelenin düşmeyi önleyici uygun nitelikte yapılmaması nedeniyle meydana gelen olayda kusurlu olduklarının anlaşılması karşısında, sanıkların atılı suçtan mahkumiyetleri yerine yazılı şekilde beraatlerine karar verilmesi,
+Kanuna aykırı olup, katılan vekilinin itirazları bu nedenle yerinde görüldüğünden, 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK’un 321. maddesi uyarınca, hükmün isteme uygun olarak BOZULMASINA, 26/03/2015 tarihinde oybirliğiyle karar verildi.
