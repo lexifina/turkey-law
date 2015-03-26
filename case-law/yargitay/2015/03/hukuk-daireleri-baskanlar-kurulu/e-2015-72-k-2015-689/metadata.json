@@ -1,0 +1,15 @@
+{
+  "court": "Yargıtay",
+  "chamber": "Hukuk Daireleri Başkanlar Kurulu",
+  "chamber_as_listed": "Hukuk Daireleri Başkanlar Kurulu",
+  "esas_no": "2015/72",
+  "karar_no": "2015/689",
+  "decision_date": "2015-03-26",
+  "source_system": "Yargıtay Karar Arama",
+  "source_url": "https://karararama.yargitay.gov.tr/getDokuman?id=161016900",
+  "source_id": "161016900",
+  "source_sha256": "de0fe21226cb7ab54bae6f3e3d41b0114c87df1d9b7ce20f2063e155fe50cceb",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row yargitay:161016900)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published by the Yargıtay (names replaced by \"...\")"
+}
