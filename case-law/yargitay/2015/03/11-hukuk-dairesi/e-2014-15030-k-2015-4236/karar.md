@@ -1,0 +1,11 @@
+11. Hukuk Dairesi 2014/15030 E. , 2015/4236 K.
+
+"İçtihat Metni"MAHKEMESİ :TİCARET MAHKEMESİ
+
+Taraflar arasında görülen davada Antalya 3. Asliye Ticaret Mahkemesi’nce verilen 24/12/2013 gün ve 2013/290-2013/423 sayılı kararı bozan Daire’nin 18/06/2014 gün ve 2014/4235-2014/116664 sayılı kararı aleyhinde davalı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği görüşülüp düşünüldü:
+Davacı vekili, müvekkilinin davalı şirketin ortağı ve yönetim kurulu üyesi olup, şirketin yönetim kurulu üyelerinin beşinin yabancı uyruklu olduğunu, anılan yönetim kurulu karar tarihi olan 22.11.2010 tarihinde ve yönetim kurulu kararına istinaden 21.01.2011 tarihinde tanzim edilen imza sirkülerinin alındığı tarihte beş yabancı uyruklu yönetim kurulu üyesinin Türkiye'de olmadıklarını, bu itibarla usulsüz şekilde hazırlanan tutanaklar ile imza sirküleri tanzim edilerek şirketin sevk ve idare edildiğini ve yeni imza sirkülerinin çıkarıldığını, yabancı uyruklu üyelerin Türkiye'de bulunmaması nedeniyle tüm imzaların sahte olduğunu ve noter huzurunda atılmadığını ileri sürerek, 21.1.2011 tarihli imza sirkülerinin ve imza sirkülerine esas yönetim kurulu kararının yok hükmünde ve geçersiz olduğunun tespiti ile iptaline karar verilmesini talep ve dava etmiştir.
+Davalı vekili, davanın reddini savunmuştur.
+Mahkemece davanın reddine karar verilmiş, davacı vekili tarafından temyiz edilen karar, Dairemizce bozulmuştur.
+Bu kez davalı vekili, karar düzeltme isteminde bulunmuştur.
+Yargıtay ilamında benimsenen gerektirici sebeplere göre, davalı vekilinin HUMK’nın 440. maddesinde sayılan hallerden hiçbirini ihtiva etmeyen karar düzeltme isteğinin reddi gerekir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davalı vekilinin karar düzeltme isteğinin HUMK’nın 442. maddesi gereğince REDDİNE, aşağıda yazılı bakiye 05,20 TL karar düzeltme harcının ve 3506 sayılı Yasa ile değiştirilen HUMK'nın 442/3. maddesi hükmü uyarınca takdiren 251,00 TL para cezasının karar düzeltilmesini isteyenden alınarak hazineye gelir kaydedilmesine, 26/03/2015 tarihinde oybirliğiyle karar verildi.
