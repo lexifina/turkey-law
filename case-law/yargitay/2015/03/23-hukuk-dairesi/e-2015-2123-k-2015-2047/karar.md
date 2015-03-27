@@ -1,0 +1,8 @@
+23. Hukuk Dairesi 2015/2123 E. , 2015/2047 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+-KARAR-
+
+Yargıtay Birinci Başkanlık Kurulu'nun 19.01.2015 tarih ve 8 sayılı Kararı'nın dayanağı olan 2797 sayılı Yargıtay Yasası'nın 6545 sayılı Kanun'un 31. maddesi ile değişik 14/2-a bendinde, daireler arasındaki iş bölümünün belirlenmesinde mahkeme kararındaki nitelendirme de gözetilerek temyizin kapsamının esas alınacağı öngörülmüştür. Mahkemenin nitelendirmesi ve temyiz kapsamına göre, uyuşmazlık; güçlendirme ve tadilat işini içerir eser sözleşmesinin feshi sebebiyle tazminatın tahsili istemine ilişkin olup, hükmün temyiz incelemesi Dairemizin görevi dışındadır.
+SONUÇ: Yukarıda açıklanan nedenlerle dosyanın, temyiz incelemesini yapmakla görevli Yüksek 15. Hukuk Dairesi Başkanlığı'na GÖNDERİLMESİNE, 27.03.2015 tarihinde oybirliğiyle karar verildi.
