@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2015/4280 E. , 2015/8981 K.
+
+"İçtihat Metni"Tebliğname No : 5 - 2014/416701
+
+Nitelikli yağma suçundan sanık N.. Ç..'nın yapılan yargılanması sırasında; Bakırköy 39. Asliye Ceza Mahkemesiyle Bakırköy 13. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Bakırköy 39. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Bakırköy 13. Ağır Ceza Mahkemesinin 02/07/2014 gün ve 2014/207 E. 2014/306 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, sanığa yüklenen suçun ağır cezalık işten olduğu, 5271 sayılı CMK'nın 102. maddesinde öngörülen tutuklama sürelerindeki sınırların aşılmadığı, sürdürülen tutuklama tedbirinin orantılı olduğu, tutuklama koşullarında bir değişiklik bulunmadığı, dosyanın esastan incelenmesi sırasında hukuki durumunun yeniden değerlendirileceği ve bu aşamada bir mağduriyet ile hak ihlalinin söz konusu olmadığı anlaşılmakla, tahliye isteminin şimdilik REDDİNE, karardan bir suretin istemde bulunana tebliğine, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 27/03/2015 tarihinde oybirliğiyle karar verildi.
