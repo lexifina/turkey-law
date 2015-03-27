@@ -1,0 +1,13 @@
+11. Hukuk Dairesi 2014/18728 E. , 2015/4320 K.
+
+"İçtihat Metni"MAHKEMESİ :FİKRİ VE SINAÎ HAKLAR HUKUK MAHKEMESİ
+
+Taraflar arasında görülen davada Ankara 3. Fikri ve Sınaî Haklar Hukuk Mahkemesi’nce verilen 03/06/2014 tarih ve 2013/157-2014/115 sayılı kararın Yargıtayca incelenmesi davalılar vekilleri tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi .... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, müvekkili şirketin "...." ibareli markaların sahibi olduğunu, davalının bu markalar ile karıştırma ihtimali bulunacak derecede benzer nitelikteki "..." ibareli marka başvurusuna yapılan itirazın YİDK tarafından reddedildiğini, tüketicilerin başvuru konusu markayı müvekkili şirketin seri markalarından birisi olarak algılayacağını belirterek, 2013-M-2557 sayılı YİDK kararının iptaline, tescili halinde markanın hükümsüzlüğüne ve sicilden terkinine karar verilmesini talep ve dava etmiştir.
+Davalı TPE vekili, davacının itiraza dayanak markaları ile başvuruya konu markanın görsel, işitsel ve anlamsal düzeyde benzer olmadığını, haksız yararlanma, zarar verme ihtimalinin de olmadığını savunarak, davanın reddini istemiştir.
+Diğer davalı şirket vekili, markalar arasında benzerlik bulunmadığını, markaların esas unsurları, görünüşleri, verdikleri genel izlenim, söylenişleri, şekilleri ve kullandıkları hizmetler açısından oldukça farklı olduğunu, iltibas bulunmadığını savunarak, davanın reddini istemiştir.
+Mahkemece, iddia, savunma ve tüm dosya kapsamına göre, başvuru kapsamındaki mal ve hizmetlerin itiraza mesnet markaların mal ve hizmet sınıfları ile aynı veya aynı tür veya benzer olduğu, genel izlenim itibariyle işaretlerin benzer olduğu ve karıştırılma ihtimali bulunduğu gerekçesiyle, davanın kabulüne, ... 2013-M-2557 sayılı kararının iptaline, 2010/61214 sayılı markanın hükümsüzlüğüne ve sicilden terkinine karar verilmiştir.
+Kararı, davalılar vekilleri temyiz etmiştir.
+Dava dosyası içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre, davalılar vekillerinin tüm temyiz itirazları yerinde değildir.
+
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davalılar vekillerinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı bakiye 2,50 TL temyiz ilam harcının temyiz edenlerden alınmasına, 27/03/2015 tarihinde oybirliğiyle karar verildi.
