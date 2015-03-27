@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2015/3771 E. , 2015/8976 K.
+
+"İçtihat Metni"Tebliğname No : 5 - 2014/364393
+
+İhtiyati tedbir kararına uymama suçundan sanık A. A. ve suç ortaklarının yapılan yargılanmaları sırasında; Kocaali Sulh Ceza Mahkemesiyle Kocaali Kadastro Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+Dairemizin 21/08/2014 tarih ve 2014/5988 E. 2014/7706 K. sayılı kararı ile Kocaali Sulh Ceza Mahkemesinin görevli kılındığı, ancak yargı yeri belirlenmesi için dosyanın yeniden dairemize gönderildiği anlaşılmışsa da halen geçerliliğini sürdüren 10/06/1942 gün ve 26-16 sayılı Yargıtay İçtihadı Birleştirme Kurulu Kararı ile Dairemizce de benimsenen Yargıtay Ceza Genel Kurulunun 23/05/2000 gün ve 11-117; 27/12/2011 gün ve 2010/1-158 E. 2011/296 K. sayılı kararlarında vurgulandığı gibi merci tayini kararları kesin olup tekrar değerlendirme konusu yapılamayacağından, dosyanın 6545 sayılı Yasa hükümlerine göre işlem yapılmak üzere mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 27/03/2015 tarihinde oybirliğiyle karar verildi.
