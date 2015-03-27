@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2015/4313 E. , 2015/8980 K.
+
+"İçtihat Metni"Tebliğname No : 5 - 2014/423874
+
+Uyuşturucu veya uyarıcı madde imal ve ticareti suçundan sanık M.. Ç..’ın yapılan yargılanması sırasında; Adana 4. Ağır Ceza Mahkemesiyle Adana 3. Ağır Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine ve iddianamede olayın anlatılış biçimine göre her iki mahkemenin dava dosyaları arasında sanık ve suçu yönünden şahsi, hukuki ve fiili irtibat bulunmadığı anlaşılmakla, davaların birlikte yürütülmesinde yarar görülmediğinden, Adana 4. Ağır Ceza Mahkemesinin 2014/162 E. sayılı dava dosyası ile Adana 3. Ağır Ceza Mahkemesinin 2014/180 E. sayılı dava dosyalarının BİRLEŞTİRİLMESİNE YER OLMADIĞINA, davaların ayrı ayrı yürütülmesine, Adana 4. Ağır Ceza Mahkemesinin 25/11/2014 gün ve 2014/162 E. 2014/558 K. sayılı BİRLEŞTİRME KARARININ KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 27/03/2015 tarihinde oybirliğiyle karar verildi.
