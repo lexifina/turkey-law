@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2015/4382 E. , 2015/8957 K.
+
+"İçtihat Metni"Tebliğname No : 5 - 2015/42109
+
+Dolandırıcılık, resmi belgede sahtecilik ve özel belgede sahtecilik suçlarından sanıklar K.. S.. ve A.. K..'in yapılan yargılanmaları sırasında; Adana 5. Ağır Ceza Mahkemesiyle Malatya 3. Ağır Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine ve iddianamede olayın anlatılış biçimine göre her iki mahkemenin dava dosyaları arasında sanıkları ve suçları yönünden şahsi, hukuki ve fiili irtibat bulunmadığı anlaşılmakla, davaların birlikte yürütülmesinde yarar görülmediğinden, Malatya 3. Ağır Ceza Mahkemesinin 2014/364 Esas sayılı dava dosyası ile Adana 5. Ağır Ceza Mahkemesinin 2014/73 Esas sayılı dava dosyalarının BİRLEŞTİRİLMESİNE YER OLMADIĞINA, davaların ayrı ayrı yürütülmesine, Malatya 3. Ağır Ceza Mahkemesinin 31/12/2014 gün ve 2014/364 E. 2014/199 K. sayılı BİRLEŞTİRME KARARININ KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 27/03/2015 tarihinde oybirliğiyle karar verildi.
