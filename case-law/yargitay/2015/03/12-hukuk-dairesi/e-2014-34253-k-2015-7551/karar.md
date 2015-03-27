@@ -1,0 +1,8 @@
+12. Hukuk Dairesi 2014/34253 E. , 2015/7551 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki alacaklı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Alacaklı tarafından borçlu ... aleyhine genel haciz yoluyla ilamsız takip başlatıldığı; borçlunun 11.03.2014 tarihinde icra mahkemesine yaptığı başvuruda gecikmiş itiraz talebinde bulunduğu ve asıl borcu kabul etmekle birlikte faiz ve fer'ilerine itiraz ettiğini bildirdiği, mahkemece alacağın fer'ilerinin yapılacak yargılama sonrasında belirlenmesi gerektiğinden şikayetçinin şikayetinin kabulüne ve takibin iptaline karar verildiği anlaşılmaktadır.
+Borçluya ödeme emri 31.05.2013 tarihinde tebliğ edilmiş, borçlu icra mahkemesine başvurusunu 11.03.2014 tarihinde yapmıştır. Borçlunun icra mahkemesine başvurusu, ilamsız takibe ilişkin ödeme emrinin tebliğinden itibaren itiraz süresini geçirdiğinden bahisle gecikmiş itirazın kabulüne yöneliktir. Mahkemece bu talep incelenerek sonuca gidilmesi gerekirken somut olayla ve dosya kapsamıyla ilgili olmayan gerekçelerle takibin iptal edilmesi isabetsizdir.
+SONUÇ : Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 27/03/2015 gününde oybirliğiyle karar verildi.
