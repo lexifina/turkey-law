@@ -1,0 +1,11 @@
+11. Hukuk Dairesi 2014/19174 E. , 2015/4349 K.
+
+"İçtihat Metni"ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen davada Asliye Hukuk Mahkemesi’nce verilen 06/02/2014 tarih ve 2010/599-2014/71 sayılı kararın Yargıtayca incelenmesi davalılar vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, müvekkili sigorta şirketi ile dava dışı ...arasında Abonman Nakliyat Sigorta Sözleşmesi düzenlendiğini, bu sözleşme gereğince 05.07.2010 tarihli 2004030 sayılı poliçe ile yumurta emtiasının nakliyat rizikolarına karşı sigortalandığını, sigortalı yumurta emtiasının 05.07.2010 tarihinde 42 ... plakalı araç ile nakliyesi sırasında hasarlandığını, emtianın hasarlanması neticesi dava dışı sigortalılarına 9.512,11 TL ödediklerini, tazminat ödeyen müvekkil şirketin TTK gereğince sigortalısının haklarına halef olduğunu ileri sürerek 9.512,11 TL'nin sigortalılarına ödeme tarihinden itibaren işleyecek avans faizi ile birlikte davalılardan tahsiline karar verilmesini talep ve dava etmiştir.
+Davalılar davanın reddini istemiştir.
+Mahkemece, iddia, savunma, bilirkişi raporları ve tüm dosya kapsamına göre, toplam 9.247,46 TL alacağın dava tarihinde yürürlükte olan 6762 sayılı TTK'nın 1301. maddesi gereğince ödeme tarihi olan 19/08/2010 tarihinden itibaren işleyecek avans faizi ile birlikte davalılardan müteselsilen alınarak davacıya verilmesine karar verilmiştir.
+Kararı davalılar vekili temyiz etmiştir.
+Dava dosyası içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre, davalılar vekilinin tüm temyiz itirazları yerinde değildir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davalılar vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı bakiye 473,00 TL temyiz ilam harcının temyiz eden davalılardan alınmasına, 30/03/2015 tarihinde oybirliğiyle karar verildi.
