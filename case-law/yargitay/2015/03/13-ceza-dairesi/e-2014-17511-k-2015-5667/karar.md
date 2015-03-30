@@ -1,0 +1,13 @@
+13. Ceza Dairesi 2014/17511 E. , 2015/5667 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık, konut dokunulmazlığını ihlal
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Suça konu pencerenin sert bir cisimle açılmış olduğunun belirtilmesi karşısında herhangi bir zarar oluşup oluşmadığı nazara alınarak mala zarar verme suçundan zamanaşımı süresi içerisinde işlem yapılması mümkün görülmüştür.
+Konut dokunulmazlığını ihlal etme suçunun birden fazla kişi tarafından birlikte işlendiğinin anlaşılması karşısında, sanık hakkında TCK'nın 119/1-c maddesi gereğince uygulama yapılması gerektiğinin gözetilmemesi, aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre; suçların sanık tarafından işlendiğini kabulde ve nitelendirmede usul ve yasaya aykırılık bulunmadığı anlaşılmış, diğer temyiz itirazları da yerinde görülmemiştir.
+Ancak;
+Sanık hakkında TCK’nın 58/7. ve 5275 sayılı Ceza ve Güvenlik Tedbirlerinin İnfazı hakkındaki Kanunun 108/2. maddeleri uyarınca tekerrür nedeniyle koşullu salıverme süresine eklenecek miktarın, tekerrüre esas alınan cezanın en ağırından fazla olamayacağının anlaşılması karşısında; sanığın adli sicil kaydına göre en ağır cezayı gerektiren mahkumiyetinin tekerrüre esas alınması yerine karar gerekçesinde birden fazla ilamın tekerrüre esas alınması suretiyle infazda duraksamaya neden olunması,
+Bozmayı gerektirmiş, sanık ...'ın temyiz itirazı bu itibarla yerinde görülmüş olduğundan, hükmün açıklanan nedenlerle tebliğnameye aykırı olarak BOZULMASINA, bozma nedeni yeniden yargılama yapılmasını gerektirmediğinden, 5320 sayılı Yasanın 8/1. maddesi yollamasıyla 1412 sayılı CMUK'un 322. maddesinin verdiği yetkiye dayanılarak, hüküm fıkrasından ‘‘TCK'nın 58. maddesinin uygulanmasına’’ ilişkin bölümler çıkarılarak, yerine ‘‘Sanığın ....Asliye Ceza Mahkemesinin 2005/787 - 2006/115 E ve K sayılı ilamıyla mükerrir olduğu anlaşıldığından; 5275 sayılı Yasanın 108/2. maddesi gereğince, anılan ilamla 6136 sayılı Yasaya muhalefet suçundan verilen 1 yıl hapis ve 216 TL adli para cezası dikkate alınarak, hakkında hükmolunan cezanın, 5237 sayılı TCK'nın 58/6. maddesi uyarınca mükerrirlere özgü infaz rejimine göre çektirilmesine ve cezanın infazından sonra denetimli serbestlik tedbirinin uygulanmasına’’ cümlesinin ayrı ayrı eklenmesi suretiyle, eleştiri dışında diğer yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 30.03.2015 gününde oybirliğiyle karar verildi.
