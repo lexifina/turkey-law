@@ -1,0 +1,9 @@
+(Kapatılan) 18. Hukuk Dairesi 2014/14117 E. , 2015/4595 K.
+
+"İçtihat Metni"Davacılar ... vd. ile davalı ... aralarındaki ... Köyü ... ada ... parsel sayılı taşınmazın kamulaştırmasız el atma nedenine dayalı olarak bedelinin tahsili davasına dair Alanya 2.Asliye Hukuk Mahkemesinden verilen 06.11.2012 günlü ve 2011/29-2012/889 sayılı hükmün bozulması hakkında Dairece verilen 10.02.2014 günlü ve 2014/102-1749 sayılı ilama karşı davacılar vekili tarafından karar düzeltme isteminde bulunulmuştur.
+Bu isteğin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+Davacılar vekilinin karar düzeltme istemi üzerine dosyanın yeniden incelenmesi sonucunda;
+2942 Sayılı Kamulaştırma Kanununun 6487 sayılı Kanunla değiştirilen geçici 6.maddesinin onikinci ve onüçüncü fıkraları 13.03.2015 tarihli Resmi Gazetede yayımlanan Anayasa Mahkemesinin 13.11.2014 tarih, 2013/95 Esas ve 2014/176 Karar sayılı kararıyla iptal edildiğinden; 04.11.1983 tarihinden sonra elatılan taşınmazlar yönünden, kamulaştırmasız elatma nedeniyle açılan davalarda, mahkeme ve icra harçları ile her türlü vekalet ücretinin nispi olarak uygulanması gerektiğinden ve mahkemece de nispi harç ve davacı yararına nispi vekalet ücretine hükmedilmiş olduğundan Dairemizce maktu harç ve davacı lehine maktu vekalet ücretine hükmedilmesi yönünde yapılan 2 numaralı bozma bendinin yerinde olmadığı bu kez yapılan incelemeden anlaşıldığından, davacılar vekilinin karar düzeltme isteminin bu nedenle kabulü ile Dairemizin 10.02.2014 gün ve 2014/102 Esas-2014/1749 Karar sayılı bozma kararının (2) nolu bozma maddesinin ilamdan çıkartılarak ilamın bu şekilde düzeltilmesine, ilamdaki diğer hususların aynen muhafazasına, karar düzeltme harcının istek halinde düzeltme isteyene iadesine, 30.03.2015 gününde oybirliğiyle karar verildi.
