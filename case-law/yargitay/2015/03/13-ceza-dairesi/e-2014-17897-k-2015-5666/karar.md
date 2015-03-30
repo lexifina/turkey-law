@@ -1,0 +1,12 @@
+13. Ceza Dairesi 2014/17897 E. , 2015/5666 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık, konut dokunulmazlığını bozma
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre; suçların sanık tarafından işlendiğini kabulde ve nitelendirmede usul ve yasaya aykırılık bulunmadığı anlaşılmış, diğer temyiz nedenleri de yerinde görülmemiştir.
+Ancak;
+1-Sanığın, .... Asliye Ceza Mahkemesinin 2010/113-2010/142 E ve K sayılı ilamıyla iki adet suçtan verilen cezalardan en ağırının tekerrüre esas alınması gerektiği gözetilmeden yazılı şekilde karar verilmesi,
+2-Yargılama gideri olarak hesaplanan 39.00 TL'den sanığın payına düşen miktarın, CMK'nın 324/4 maddesine 6352 sayılı Kanunun 100. maddesiyle eklenen değişiklik gözetilerek terkin edilecek miktar olan 20 TL'nin altında kaldığının anlaşılması karşısında, hazineye yükletilmesine karar verilmesi gerektiğinin gözetilmemesi,
+Bozmayı gerektirmiş, sanık ...'nın temyiz itirazı bu itibarla yerinde görülmüş olduğundan, hükmün açıklanan nedenle tebliğnameye aykırı olarak BOZULMASINA, bozma nedeni yeniden yargılama yapılmasını gerektirmediğinden, 5320 sayılı Yasanın 8/1. maddesi aracılığıyla 1412 sayılı CMUK'un 322. maddesinin verdiği yetkiye dayanılarak, hüküm fıkrasından ‘‘TCK'nın 58. maddesinin uygulanmasına’’ ilişkin bölümler çıkarılarak, yerine ‘‘Sanığın .... Asliye Ceza Mahkemesinin 2010/113-2010/142 E ve K sayılı ilamıyla mükerrir olduğu anlaşıldığından; 5275 sayılı Yasanın 108/2. maddesi gereğince, anılan ilamla hırsızlık suçundan verilen 1 yıl 8 ay hapis cezası dikkate alınarak, hakkında hükmolunan cezanın, 5237 sayılı TCK'nın 58/6. maddesi uyarınca mükerrirlere özgü infaz rejimine göre çektirilmesine ve cezanın infazından sonra denetimli serbestlik tedbirinin uygulanmasına’’ cümlesinin ayrı ayrı eklenmesi, hüküm fıkrasından sanık hakkındaki yargılama giderlerine ilişkin kısmın çıkartılarak yerine '' yargılama gideri olarak hesaplanan 39,00 TL'den sanık ...'nın payına düşen miktarın, CMK'nın 324/4 maddesine 6352 sayılı Kanunun 100. maddesiyle eklenen değişiklik gözetilerek hazineye yükletilmesine'' cümlesinin eklenmesi suretiyle, diğer yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 30.03.2015 gününde oybirliğiyle karar verildi.
