@@ -1,0 +1,11 @@
+8. Ceza Dairesi 2015/2390 E. , 2015/15298 K.
+
+"İçtihat Metni" 6136 sayılı Ateşli Silahlar ve Bıçaklar ile Diğer Aletler Hakkında Kanun’a aykırı davranmak suçundan sanık ...’un, anılan Kanun’un 12/2, 12/4, 5237 sayılı Türk Ceza Kanunu’nun 31/2 ve 62/1. maddeleri gereğince 5 yıl hapis ve 276,00 Türk lirası adli para cezaları ile cezalandırılmasına dair ... Ağır Ceza Mahkemesinin 22.02.2008 tarihli ve 2006/349 esas, 2008/37 sayılı kararını kapsayan dosyası ile ilgili olarak;
+Dosya kapsamına göre, Yargıtay 8. Ceza Dairesinin 03/06/2009 tarihli ve 2008/14082 esas, 2009/8168 sayılı ilamında da belirtildiği üzere, sanık ... ve dosya yer alan diğer sanıkların üzerlerine atılı suçu birlikte işlemedikleri, her birinin kendi eyleminden sorumlu olduğu, bu nedenle sanık hakkında 6136 sayılı Kanun'un 13/2. maddesinden hüküm kurulması gerekirken yazılı şekilde karar verilmesinde isabet görülmeiğinden bahisle 5271 sayılı CMK.nun 309. maddesi uyarınca anılan kararın bozulması lüzumu Yüksek ... Bakanlığı Ceza İşleri Genel Müdürlüğünün 08.01.2015 gün ve 1169 sayılı Kanun Yararına Bozma istemine atfen Yargıtay Cumhuriyet Başsavcılığının 22.01.2015 gün ve KYB/2015-16957 sayılı ihbarnamesi ile dairemize tevdii kılınmakla incelendi.
+
+TÜRK MİLLETİ ADINA
+
+Gereği görüşülüp düşünüldü:
+
+Hakkındaki karar kesinleşen sanık ...'in daha önce...'da bulundurduğu ruhsatsız tabanca ile birlikte satın aldığı vahim nitelikteki, hakkındaki karar kesinleşen sanık... ile birlikte... ilinden...e getiren hü kümlü ...'un vahim nitelikteki tüfekle birlikte bir adet tabanca taşımaktan ibaret eyleminin 6136 sayılı Yasanın 13/2. madde ve fıkrasına aykırılık oluşturduğu gözetilmeden, yazılı şekilde aynı Yasanın 12/2-4. madde ve fıkralarıyla hüküm kurul ması suretiyle fazla ceza tayini,
+Yasaya aykırı ve ...Bakanlığı'nın Kanun Yararına Bozma istemine dayalı Yargıtay Cumhuriyet Başsavcılığının ihbarname içeriği bu itibarla yerinde görüldüğünden ... Ağır Ceza Mahkemesinin 22.02.2008 gün, 2006/349 esas, 2008/37 karar sayılı kararının CMK.nun 309. maddesi uyarınca (BOZULMASINA), hüküm bir bütün olup bozma nedenine göre, hükmedilecek ceza miktarı itibariyle kişiselleştirme nedenlerinin uygulanması ihtimaline binaen gereğinin mahallinde yapılmak üzere, dosyanın ... Bakanlığına gönderilmesi için Yargıtay Cumhuriyet Başsavcılığına tevdiine, 30.03.2015 gününde oybirliğiyle karar verildi
