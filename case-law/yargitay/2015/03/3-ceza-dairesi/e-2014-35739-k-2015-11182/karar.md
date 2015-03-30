@@ -1,0 +1,10 @@
+3. Ceza Dairesi 2014/35739 E. , 2015/11182 K.
+
+"İçtihat Metni"MAHKEMESİ : Sulh Ceza Mahkemesi
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü;
+Yerinde görülmeyen diğer itirazların reddine ancak,
+Sanık hakkında tekerrür hükümlerinin tatbikine karar verilirken, sanığın adli sicil kaydında bulunan ... Sulh Ceza Mahkemesinin 25/06/2013 tarihinde kesinleşmiş 15/05/2013 tarih ve 2012/1037 Esas, 2013/511 Karar sayılı ilamı ile TCK'nun 97/1 ve 62. maddeleri uyarınca hükmolunan 2 ay 15 gün hapis cezasına ilişkin mahkûmiyet hükmü yerine, kesin nitelikte olması nedeniyle tekerrüre esas alınamayacak olan .. .Sulh Ceza Mahkemesinin 14/02/2013 tarihinde kesinleşmiş olan 14/02/2013 tarih ve 2012/603 Esas, 2013/2010 Karar sayılı ilamı ile TCK'nin 86/2, 3-a, 62/1, 52/2,4. maddeleri uyarınca hükmolunan 3.000 TL. adli para cezasına ilişkin mahkûmiyet hükmünün tekerrüre esas alınması,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Kanunun 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK’un 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılamayı gerektirmediğinden 1412 sayılı CMUK'un 322. maddesi gereğince, hüküm fıkrasının sanık hakkında tekerrür hükümlerinin uygulanmasına ilişkin 6. bendinin hüküm fıkrasından çıkartılarak yerine " ... Sulh Ceza Mahkemesinin 25/06/2013 tarihinde kesinleşmiş 15/05/2013 tarih ve 2012/1037 Esas, 2013/511 Karar sayılı ilamı ile TCK'nun 97/1 ve 62. maddeleri uyarınca hükmolunan 2 ay 15 gün hapis cezasından ötürü sanığın cezasının 5237 sayılı TCK'nin 58/6. maddesi uyarınca mükerrirlere özgü infaz rejimine göre çektirilmesine, cezanın infazından sonra sanık hakkında denetimlik serbestlik tedbiri uygulanmasına, kazanılmış hak nedeniyle 5275 sayılı Kanunun 108/2. maddesi yönünden ... Sulh Ceza
+Mahkemesinin 14/02/2013 tarih ve 2012/603 Esas, 2013/2010 Karar sayılı ilamı ile hükmolunan cezanın dikkate alınmasına" ibaresinin eklenmesi suretiyle, hükmün DÜZELTİLEREK ONANMASINA, 30/03/2015 gününde oybirliğiyle karar verildi.
