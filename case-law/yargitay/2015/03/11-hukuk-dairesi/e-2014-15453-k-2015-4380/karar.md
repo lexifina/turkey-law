@@ -1,0 +1,11 @@
+11. Hukuk Dairesi 2014/15453 E. , 2015/4380 K.
+
+"İçtihat Metni"MAHKEMESİ :FİKRİ VE SINAÎ HAKLAR HUKUK MAHKEMESİ
+
+Taraflar arasında görülen davada Ankara 4. Fikri ve Sınaî Haklar Hukuk Mahkemesi’nce verilen 19/12/2012 gün ve 2011/323-2012/277 sayılı kararı düzeltilerek onayan Daire’nin 16/04/2014 gün ve 2013/5268-2014/7467 sayılı kararı aleyhinde davacı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği görüşülüp düşünüldü:
+Davacılar vekili, davalının iş yerinde müvekkili Yay-Bir'e üye olan İletişim Yayıncılık'a ait “Kültür Endüstrisi ve Kültür Yönetimi” isimli kitabın izinsiz ve sözleşmesiz çoğaltılıp satışa sunulduğunu, böylelikle FSEK’ten kaynaklanan çoğaltma ve yayma haklarının ihlal edildiğini ileri sürerek müvekkili Yay- Bir için FSEK 68. madde hükümlerine göre 1000 TL telif tazminatına, davalının müvekkili meslek birliğine üye yayınevlerine yapacağı muhtemel tecavüzün men’ine, davalının eyleminin aynı zamanda haksız rekabet teşkil etmesi nedeniyle diğer müvekkili içinde 1.000 TL manevi tazminata ve haksız rekabetin tespiti ile men’ine karar verilmesini talep ve dava etmiştir
+Davalı vekili, müvekkilinin davaya konu eyleminin kar amacıyla değil eğitim öğretim amacıyla gerçekleştirildiğini savunarak davanın reddini istemiştir.
+Mahkemece, davanın reddine dair verilen karar taraf vekillerinin temyiz istemi üzerine Dairemizce düzeltilerek onanmıştır.
+Bu kez davacı vekili karar düzeltme isteminde bulunmuştur.
+Yargıtay ilamında benimsenen gerektirici sebeplere göre, davacı vekilinin HUMK’nın 440. maddesinde sayılan hallerden hiçbirini ihtiva etmeyen karar düzeltme isteğinin reddi gerekir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacı vekilinin karar düzeltme isteğinin HUMK’nın 442. maddesi gereğince REDDİNE, aşağıda yazılı bakiye 05,20 TL karar düzeltme harcının ve 3506 sayılı Yasa ile değiştirilen HUMK'nın 442/3. maddesi hükmü uyarınca takdiren 251,00 TL para cezasının karar düzeltilmesini isteyenden alınarak hazineye gelir kaydedilmesine, 30/03/2015 tarihinde oybirliğiyle karar verildi.
