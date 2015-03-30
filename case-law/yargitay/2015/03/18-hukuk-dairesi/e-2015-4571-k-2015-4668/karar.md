@@ -1,0 +1,10 @@
+(Kapatılan) 18. Hukuk Dairesi 2015/4571 E. , 2015/4668 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Dava dilekçesinde, kamulaştırmasız el atma nedenine dayalı olarak dava konusu ... Köyü ... ada ... parsel sayılıtaşınmaz bedelinin faiz ve masraflarla birlikte davalı taraftan tahsili istenilmiştir. Mahkemece davanın kısmen kabulüne karar verilmiş, hüküm davalı idare vekili tarafından temyiz edilmiştir.
+
+Y A R G I T A Y K A R A R I
+
+Geri çevirme kararının gereği tam olarak yerine getirilmeden dosyanın gönderildiği anlaşılmaktadır.
+... Belediye Başkanlığı İmar ve Şehircilik Müdürlüğü'nün 18.02.2015 tarihli yazısında, dava konusu taşınmazın mücavir alan sınırları içerisinde ve köy yerleşim alanında olduğu belirtilmiş, aynı belediyenin 11.02.2015 tarihli yazısında ise dava konusu taşınmazın mücavir alan sınırları dışında kaldığı bildirilmiştir. Buna göre yukarıda açıklanan belediye başkanlığı yazıları arasındaki çelişkinin nedeni de sorulmak suretiyle değerlendirme tarihi olan 13.11.2012 gününden önce; dava konusu taşınmazın kesinleşmiş 1/1000 ölçekli uygulama imar planı içinde bulunup bulunmadığı, bu tarih itibariyle kesinleşmiş imar planı içinde olmadığının anlaşılması halinde, belediye veya mücavir alan sınırları içinde olmakla beraber, belediye ve altyapı hizmetlerinden (yol, su, elektrik, çöp toplama, kanalizasyon, aydınlatma vd. gibi) yararlanıp yararlanmadığı, özellikle etrafının meskun olup olmadığı, taşınmaz belediye nazım imar planı içinde ise Yargıtay İçtihadı Birleştirme Büyük Genel Kurulunun 17.04.1998 gün ve 1996/3-1998/1 sayılı kararı uyarınca bu plan kapsamına alındığı tarih ve plandaki konumu, hangi amaçla plan kapsamına alındığı, yerleşim merkezlerine mesafesi, altyapı hizmetlerinden yararlanma ve ulaşım olanakları, kullanma biçimi itibariyle iskan amacına yönelik yapılaşma olasılıkları gibi hususlarının belediye başkanlığından sorularak alınacak cevap yazılarının dosyaya konulmasından sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın mahkemesine yeniden GERİ ÇEVRİLMESİNE, 30.03.2015 gününde oybirliğiyle karar verildi.
