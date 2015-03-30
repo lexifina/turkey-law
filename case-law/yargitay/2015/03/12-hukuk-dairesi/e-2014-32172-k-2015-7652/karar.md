@@ -1,0 +1,12 @@
+12. Hukuk Dairesi 2014/32172 E. , 2015/7652 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki borçlu tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ..... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Sair temyiz itirazları yerinde değil ise de;
+Alacaklı vekili tarafından çeke dayalı olarak kambiyo senetlerine mahsus haciz yolu ile icra takibine başlandığı, borçlu şirkete örnek 10 numaralı ödeme emrinin tebliği üzerine borçlu vekilinin İİK.nun 168/4.maddesinde öngörülen yasal 5 günlük sürede icra mahkemesine başvurarak borca itiraz sebepleri yanında imzanın şirket yetkilisine ait olmadığından bahisle imzaya itiraz ettiği anlaşılmaktadır.
+Mahkemece yaptırılan inceleme sonucunda grafoloji ve sahtecilik uzmanı bilirkişi tarafından düzenlenen 14.07.2014 tarihli raporda; itiraza konu olan imzanın borçlu şirket yetkili temsilcisi Barış Sanğu elinden çıkmadığı kanaatine varıldığı, alacaklının itirazı üzerine Adli Tıp Kurumu Fizik İhtisas Dairesi'nce düzenlenen 08.09.2014 günlü raporda ise, itiraza konu olan imzanın borçlu şirketin yetkili temsilcisi ..... ürünü olduğunun belirtildiği görülmektedir.
+Mahkemece Adli Tıp Kurumu'ndan alınan rapor hükme esas alınarak itirazın reddine karar verilmiş ise de, raporun anılan kurumdan alınmış ve heyetçe düzenlenmiş olması yerleşik Yargıtay içtihatlarına göre ona üstünlük sağlamayacağından bu rapora itibar edilerek sonuca gidilemez. Zira Adli Tıp Kurumu Fizik İhtisas Dairesinin imza incelemesinde son merci olarak kabulü hususunda yasal bir düzenleme bulunmamaktadır (Hukuk Genel Kurulunun 07.10.2009 tarih ve 2009/12-282 sayılı kararı).
+O halde, mahkemece raporlar arasındaki çelişkinin giderilmesi için yeniden ve ehil bilirkişilerden oluşacak bir kuruldan rapor alınarak oluşacak sonuca göre karar verilmesi gerekirken, eksik inceleme ile yazılı şekilde hüküm tesisi isabetsizdir.
+
+SONUÇ : Borçlunun temyiz itirazlarının kısmen kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 30/03/2015 gününde oybirliğiyle karar verildi.
