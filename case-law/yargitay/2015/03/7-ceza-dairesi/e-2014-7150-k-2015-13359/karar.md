@@ -1,0 +1,9 @@
+7. Ceza Dairesi 2014/7150 E. , 2015/13359 K.
+
+"İçtihat Metni"Asliye Ceza Mahkemesi
+SUÇ : 4733 sayılı kanuna muhalefet
+HÜKÜM : Sanığın hükümlülüğüne, müsadereye
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Sanık hakkında tayin edilen temel ceza üzerinden takdiri indirim nedeniyle 5237 sayılı TCK.nun 62/1. maddesi uyarınca 1/6 oranında indirim yapıldığında 1 yıl 8 ay 25 gün hapis cezası ve 104 gün adli para cezasına hükmedilmesi gerekirken, 1 yıl 9 ay 25 gün hapis cezası ile 101 gün adli para cezasına hükmedilmesi ile suçtan zarar görmeyen ve davaya katılma hakkı olmayan gümrük idaresi lehine vekalet ücretine hükmolunması;
+Yasaya aykırı, sanığın temyiz itirazları bu nedenle yerinde görüldüğünden hükmün BOZULMASINA, 5320 sayılı Yasanın 8/1.maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK.nun 322.maddesi uyarınca bu husus yeniden yargılamayı gerektirmediğinden sanık hakkında kurulan hüküm fıkrasında 5237 sayılı TCK'nın 62/1. maddesi ile indirim yapılarak belirlenen " 1 yıl 9 ay hapis 25 gün hapis ve 101 gün adli para cezası " ibareleri çıkartılarak yerine "1 yıl 8 ay 25 gün hapis ve 104 gün adli para cezası "yazılması ve doğrudan hükmedilen gün para cezasının adli para cezasına çevrilmesine ilişkin 5237 sayılı TCK'nın 52/2 maddesinin uygulanmasına dair bentteki "2.020" TL'nin çıkartılarak yerine "2.080" TL yazılması hükmün 4. bendinin" sanığa neticeten 1 yıl8 ay 25 gün hapis ve 2.080 TL adli para cezası ile cezalandırılmasına" şeklinde değiştirilmesi ile hükümden gümrük idaresi lehine vekalet ücretine hükmedilen kısmın çıkartılması diğer yönleri usul ve kanuna uygun bulunan hükmün ve sair kısımlarının aynen bırakılması suretiyle DÜZELTİLEREK ONANMASINA, 30.03.2015 günü oybirliğiyle karar verildi.
