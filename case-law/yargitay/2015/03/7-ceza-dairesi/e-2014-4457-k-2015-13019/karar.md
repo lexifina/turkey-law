@@ -1,0 +1,11 @@
+7. Ceza Dairesi 2014/4457 E. , 2015/13019 K.
+
+"İçtihat Metni"Tebliğname No : 7 - 2012/92539
+MAHKEMESİ : Silopi 1. Asliye Ceza Mahkemesi
+TARİHİ : 29/11/2011
+NUMARASI : 2011/685 (E) ve 2011/1078 (K)
+SUÇ : 5607 sayılı Kanuna Muhalefet
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Katılan Gümrük İdaresinin beraat eden sanık İ.. S.. hakkındaki temyizine göre yapılan incelemede;
+Yapılan duruşmaya, toplanan ve karar yerinde açıklanan delillere, gösterilen gerekçeye ve takdire göre katılan gümrük idaresi temsilcisinin yerinde görülmeyen temyiz itirazlarının reddiyle hükmün istem gibi ONANMASINA, 30.03.2015 günü oybirliğiyle karar verildi.
