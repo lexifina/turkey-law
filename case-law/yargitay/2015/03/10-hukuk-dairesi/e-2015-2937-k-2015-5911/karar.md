@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2015/2937 E. , 2015/5911 K.
+
+"İçtihat Metni"
+... adına Av. ... ile ... adına Av. ... Özel arasındaki dava hakkında ... 16. İş Mahkemesinden verilen 29.04.2014 günlü ve 2014/65-2014/636 karar sayılı hükmün, davalı Kurum avukatı tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Önceki geri çevirme kararımızda davacı sigortalının 3201 sayılı Kanun kapsamında borçlanmasına ilişkin tahakkuk ve ödeme belgeleri dahil tüm belgeleri ile yurtiçinde mevcut sigortalılığına ilişkin belgelerin okunaklı onaylı suretleri istenilmiş ise de, gelen cevabi belgelerden davacının ilk borçlanma talebini iptal ettirdiği ve bu arada yurt içinde çalışmalarının bulunduğu anlaşılmakta olup, davacının iptal ettirdiği ve ilk borçlanmasından sonra yeniden borçlanma talebinde bulunup bulunmadığı ve Kurumca yapılan tahakkuk sonrasında ödemesinin olup olmadığının belirlenmesi için tüm borçlanma ve ödeme belgelerinin davalı Kurumdan celbedilip, dosyaya eklendikten sonra iadesi için dosyanın mahalline GERİ ÇEVRİLMESİNE, temyiz itirazlarının bu noksanlıklar giderilip dosya geldikten sonra incelenmesine, 30.03.2015 gününde oybirliğiyle karar verildi.
