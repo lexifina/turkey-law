@@ -1,0 +1,11 @@
+(Kapatılan) 18. Hukuk Dairesi 2014/15335 E. , 2015/4685 K.
+
+"İçtihat Metni"Davacı ... ile davalı ... vd. aralarındaki ... İli, ... İlçesi, ... Mahallesi ... ada ... parsel sayılı taşınmazın kamulaştırma bedelinin tespiti ve idare adına tescili davasına dair ... 2.Asliye Hukuk Mahkemesinden verilen 16.09.2013 günlü ve 2013/102-343 sayılı hükmün onanması hakkında Dairece verilen 08.04.2014 günlü ve 2014/255-6539 sayılı ilama karşı davacı vekili tarafından karar düzeltme isteminde bulunulmuştur.
+Bu isteğin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+Davacı vekilinin karar düzeltme istemi üzerine dosya ve eklerinin yeniden incelenmesi sonucunda; mahkemece davacı idareye tespit edilen bedelin faizi olarak 1.073,87 TL depo ettirilmiş, ancak daha sonra dava açıldığı tarihten sonra Yasanın yürürlüğe girdiği belirtilerek faiz verilmemesi gerektiği kararı verilmiş ise de, depo ettirilen 1.073,87 TL'nin davacı idareye iadesine karar verilmemiş olduğu anlaşıldığından, davacı vekilinin karar düzeltme isteminin kabulüne, Dairemizin 08.04.2014 gün ve 2014/255 Esas 2014/6539 Karar sayılı onama kararının kaldırılmasına karar verilip dosyadaki tüm bilgi ve belgelerin yeniden incelenmesi sonucunda;
+Dosyadaki yazılara, kararın dayandığı kanıtlarla yasal gerektirici nedenlere ve özellikle kanıtların takdirinde bir isabetsizlik görülmemesine göre sair temyiz itirazları yerinde değildir.
+Ancak;
+Mahkemece 1.073,87 TL faiz bedeli davacı idareye depo ettirilmiş, daha sonra da faiz verilmemesi gerektiğine karar verilmiş olduğuna göre, yatırılan 1.073,87 TL'nin talep halinde davacı idareye iadesine karar verilmemiş olması doğru görülmemiş ise de, bu hususun düzeltilmesi yeniden yargılama yapılmasını gerektirmediğinden gerekçeli kararın 9 nolu hüküm fıkrasından sonra gelmek üzere "10-Davacı tarafından fazladan depo edilen 1.073,87 TL'nin talep halinde davacıya iadesine" sözleri yazılmak suretiyle 6100 sayılı HMK.ya 6217 sayılı Kanunla eklenen Geçici 3. madde gözetilerek HUMK.nun 438. maddesi uyarınca hükmün düzeltilmesine ve düzeltilmiş bu şekli ile ONANMASINA, temyiz onama harcı ile karar düzeltme harcının istek halinde düzeltme isteyene iadesine, 30.03.2015 gününde oybirliğiyle karar verildi.
