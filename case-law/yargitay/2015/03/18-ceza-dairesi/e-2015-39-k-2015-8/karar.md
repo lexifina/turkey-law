@@ -1,0 +1,12 @@
+18. Ceza Dairesi 2015/39 E. , 2015/8 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Göçmen kaçakçılığı
+HÜKÜM : Davanın reddi
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar belgeler ve gerekçe içeriğine göre yapılan incelemede başkaca nedenler yerinde görülmemiştir. Ancak;
+TCK’nın 8. maddesinde belirtildiği üzere, Türkiye'de işlenen suçlar hakkında Türk kanunlarının uygulanacağı, fiilin kısmen veya tamamen Türkiye'de işlenmesi veya neticenin Türkiye'de gerçekleşmesi halinde suçun Türkiye'de işlenmiş sayılacağı, aynı Kanunun 9. maddesine göre Türkiye'de işlediği suçtan dolayı yabancı ülkede hakkında hüküm verilmiş olan kimsenin Türkiye'de yeniden yargılanacağı, TCK’nın 79/1-b maddesinde ise doğrudan doğruya veya dolaylı olarak maddi menfaat elde etmek maksadıyla, yasal olmayan yollardan Türk vatandaşı veya yabancının yurt dışına çıkmasına imkan sağlayan kişinin cezalandırılacağı düzenlenmiştir.
+Yukarıdaki kanun maddeleri ile somut olay birlikte değerlendirildiğinde; sanığın suç tarihinde Kuşadası limanı yakınından bota bindirdiği 7 göçmeni Yunanistan'a ait Samos adasına gayri resmi yolla götürmesi ve Samos adası sahilinde Yunanistan güvenlik güçlerince yakalanması şeklinde iddia olunan eyleminde, göçmenlerin Türkiye’den çıktıkları anda suçun oluşacağı ve Türkiye’de işlenmiş sayılacağı, sanığın Yunanistan’da yargılanmasının anılan suç nedeniyle Türkiye’de yeniden yargılanmasına engel teşkil etmediği, Yunanistan adli makamlarınca düzenlenen tüm adli belgeler getirtilip tercümesi yaptırıldıktan sonra dosyada mevcut tüm deliller değerlendirilerek sanığın hukuki durumun takdir ve tayini gerektiği, mahkumiyeti halinde TCK’nın 16. maddesi uyarınca yabancı ülkede gözaltında, gözlem altında, tutuklulukta veya hükümlülükte geçen sürenin, aynı suçtan dolayı Türkiye'de verilecek cezadan mahsup edilmesi gerektiği gözetilmeden, yazılı gerekçeyle ve mükerrer dava olduğundan bahisle davanın reddine karar verilmesi,
+Kanuna aykırı, sanık ... ve O Yer Cumhuriyet Savcısının temyiz nedenleri ile tebliğnamedeki düşünce yerinde görüldüğünden HÜKMÜN BOZULMASINA, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın esas/hüküm mahkemesine gönderilmesine, 30.03.2015 tarihinde oy birliğiyle karar verildi.
