@@ -1,0 +1,9 @@
+12. Hukuk Dairesi 2014/33933 E. , 2015/7712 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki borçlu tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra temyiz isteminin süresinde olduğu anlaşılmakla işin gereği görüşülüp düşünüldü:
+Alacaklı Site Yönetimi vekili tarafından aidat borçlarına dayanılarak site sakini borçlu aleyhine yapılan ilamsız takipte; Örnek No: 7'ye göre çıkarılan ödeme emrinin bila tebliğ iadesi üzerine, alacaklı vekilinin talebi ile borçluya 7201 Sayılı Tebligat Kanunu'nun Ek 1. maddesine göre tebligat yapıldığı, borçlu vekilinin usulsüz tebligat şikayeti ile icra mahkemesine başvurduğu, mahkemece, şikayetin reddine karar verildiği görülmüştür.
+7201 Sayılı Tebligat Yasası'nın Ek 1. maddesinde sadece apartman yönetimi ve ortak giderler ile ilgili tebligatların yapılmasına dair usul düzenlemiş olup, bu madde hükümleri icra takiplerinde yapılacak tebligatları ve yargılamaya ilişkin tebligatları kapsamaz.
+Somut olayda; ödeme emrinin yukarıda sözü edilen açıklamalar dikkate alındığında yöntemince tebliğ edilmediği ve bu suretle borçlunun itiraz hakkının kısıtlandığı anlaşılmakla, borçlu tarafından usulsüz tebligatın öğrenilme tarihinin ıttıla tarihi olarak kabulü ve tebliğ tarihinin 18.07.2014 tarihi olarak düzeltilmesi gerekli iken, mahkemece yazılı gerekçe ile şikayetin reddine karar vermesi isabetsizdir.
+SONUÇ : Borçlunun temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 30.03.2015 gününde oybirliğiyle karar verildi.
