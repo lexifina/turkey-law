@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2014/18058 E. , 2015/5371 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+DAVA : Koruma Tedbirleri Nedeniyle Tazminat
+HÜKÜM : Gelir kaybı olarak 2.700,68 TL, araca elkonulması nedeniyle 3.150 TL olmak üzere toplam 5.850,68 TL ve 6.000 TL manevi tazminatın davalıdan alınarak davacıya verilmesine
+
+Davacının tazminat talebinin kısmen kabulüne ilişkin hüküm, davalı vekili ve davacı vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Bozma ilamına uyularak yapılan incelemeye, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre davalı vekilinin tüm, davacı vekilinin yerinde görülmeyen sair temyiz itirazlarının reddine, ancak;
+Davacının tutuklu kaldığı döneme ilişkin olarak belirlenen net asgari ücret üzerinden hesaplanacak 3.012 TL’nin gelir kaybı olarak ödenmesine karar verilmesi gerekirken, hükme esas alınan bilirkişi raporunda brüt asgari ücret üzerinden yasal kesintilerin hatalı yapılması suretiyle belirlenen 2.700,68 TL'nin gelir kaybı olarak eksik tayini,
+Kanuna aykırı olup, davacı vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu nedenle 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılamayı gerektirmeyen bu konuda, aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden hükmün 1 numaralı bendinin çıkarılarak yerine ''Davacının maddi tazminat talebinin kısmen kabulü ile gelir kaybı olarak 3.012 TL, araca elkonulması nedeniyle 3.150 TL olmak üzere toplam 6.162 TL maddi tazminatın haksız işlem tarihi olan 17.04.2009 tarihinden hesaplanacak yasal faizi ile birlikte davalı maliye hazinesinden alınarak davacıya verilmesine'' ibaresinin yazılması suretiyle sair yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 30.03.2015 tarihinde oybirliğiyle karar verildi.
