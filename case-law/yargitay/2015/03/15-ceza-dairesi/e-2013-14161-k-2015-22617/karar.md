@@ -1,0 +1,11 @@
+15. Ceza Dairesi 2013/14161 E. , 2015/22617 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Mala zarar verme
+HÜKÜM : Mahkumiyet, beraat
+
+Dosya incelenerek gereği düşünüldü;
+Mala zarar verme suçu başkasının mülkiyetinde bulunan taşınır veya taşınmaz malın kısmen veya tamamen yıkılması, tahrip edilmesi, yok edilmesi, bozulması kullanılamaz hâle getirilmesi veya kirletilmesiyle oluşur. Bu bakımdan, söz konusu suç, seçimlik hareketli bir suçtur. Yıkma, yalnızca taşınmazlar için söz konusudur. Taşınmazın önceki kullanış biçimine uygun olarak bir daha kullanılamaz duruma getirilmesini ifade eder. Yok etme, suça konu şeyin maddî varlığını ortadan kaldırmaktır. Bozma, suça konu şeyin, amacına uygun olarak kullanılması olanağını ortadan kaldırmaktır. Kirletme, başkasının binasının duvarına yazı yazmak, resim yapmak, afiş ve ilân yapıştırmak şeklinde gerçekleştirilmektedir.
+Somut olayda; sanıkların aynı köyde oturup tarlalarının komşu olduğu katılana ait ay çiçeği ekili tarlaya olay tarihinde traktörle sürmek suretiyle zarar verdiklerinin iddia edildiği olayda, dosya içeriğine göre, sanık ...'in atılı suçtan beraatine ve sanık ...'nin mala zarar verme eylemin sabit bulunması nedeniyle aşağıdaki yazılı neden dışında sanıkların mahkumiyetine dair mahkemenin kabulünde isabetsizlik görülmemiştir
+Diğer temyiz itirazları yerinde görülmemiştir, ancak,
+1136 Sayılı Avukatlık Kanunu'nun 168. ve hüküm tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesinin 13. maddesi uyarınca, sanık ...'nin mahkumiyetine karar verilmesine göre, kendisini vekil ile temsil ettiren katılan lehine vekalet ücretine hükmedilmesi gerektiğinin gözetilmemesi, bozmayı gerektirmiş olduğundan hükmün, 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, ancak bu durum aynı kanunun 322. maddesi gereğince yeniden yargılamayı gerektirmediğinden hükümde, katılan lehine 1.100 TL avukatlık ücretinin sanık ...'den alınarak katılana verilmesine' cümlesi eklenmek suretiyle diğer yönleri usül ve yasaya uygun sanık ...'un beraatine dair hükmün DOĞRUDAN, sanık ...'un mahkumiyetine dair hükmün DÜZELTİLEREK ONANMASINA, 30/03/2015 tarihinde oy birliği ile karar verildi.
