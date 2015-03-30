@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2014/10290 E. , 2015/5328 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle yaralama
+Hüküm : TCK'nın 89/4, 62/1, 50/4, 50/1-a, 52/2-4, 53/6. maddeleri gereğince mahkumiyet
+
+Taksirle yaralama suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Asli kusurlu olarak meydana getirdiği kaza sonucunda; bir kişinin hayat fonksiyonlarını ağır (4) derecede etkileyen kemik kırığı oluşacak ve duyularından veya organlarından birinin işlevinin sürekli zayıflamasına neden olacak; bir kişinin de hayat fonksiyonlarını orta (2) derecede etkileyen kemik kırığı oluşacak şekilde yaralanmalarına sebebiyet veren sanık hakkında, TCK'nın 89/4. maddesi gereğince, 6 ay ile 3 yıl arasında hapis cezası tayin ve takdir etmek durumunda olan yerel mahkemece, 2 yıl olarak belirlenen temel hapis cezasının, aynı Kanun'un 3/1. maddesi uyarınca işlenen fiilin ağırlığıyla orantılı, adalet ve hakkaniyete uygun olduğu anlaşıldığından, tebliğnamedeki, sanığa fazla ceza tayin edildiği düşüncesiyle bozma öneren düşünceye iştirak edilmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın eksik incelemeye dayalı olarak karar verildiğine, kusur durumuna ilişkin sair temyiz itirazlarının reddine, ancak;
+Hükmün esasını teşkil eden kısa kararda ve gerekçeli kararın hüküm fıkrasında, sanık hakkında hükmedilen hapis cezasının adli para cezasına çevrilmesine karar verilirken, adli para cezasının belirlenmesine esas tam gün sayısının gösterilmemesi suretiyle TCK'nın 52/3. maddesine aykırı hareket edilmesi,
+Kanuna aykırı olup, sanığın temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu nedenle 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince BOZULMASINA; ancak, yeniden yargılama gerektirmeyen bu hususta aynı Kanun'un 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden; hüküm fıkrasının 4. paragrafındaki, “12.100,00- TL” ibaresinden önce gelmek üzere hükme “605 gün karşılığı” ibaresinin ilave edilmesi suretiyle, sair yönleri usul ve kanuna uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 30.03.2015 tarihinde oybirliğiyle karar verildi.
