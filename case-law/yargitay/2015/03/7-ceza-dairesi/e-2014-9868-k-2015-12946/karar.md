@@ -1,0 +1,13 @@
+7. Ceza Dairesi 2014/9868 E. , 2015/12946 K.
+
+"İçtihat Metni"Asliye Ceza Mahkemesi
+SUÇ : 4926 sayılı Kanuna Muhalefet
+HÜKÜM : Hükümlülük, sigaraların müsaderesine, aracın müsadere talebinin reddi ile karar kesinleştiğinde ruhsat sahibine iadesine
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Dairemizce de benimsenen Yargıtay Ceza Genel Kurulunun 31.01.2012 gün ve 2011/7-465 Esas, 2012/11 Karar sayılı ilamında da belirtildiği üzere, suç tarihinde yürürlükte bulunan 4926 sayılı Yasa'nın 5/son maddesinde belirtilen toplu kaçakçılık suçunun iki kişi tarafından işlenebileceğinin belirtilmiş olması ve sanık ... hakkındaki beraat kararının kesinleşmiş olması karşısında; sanığa suça konu eşyanın bilirkişi tarafından tespit edilen CİF değeri üzerinden hesaplanan gümrüklenmiş değerinin 3 katı üzerinden olmak üzere ön ödeme önerisinde bulunulup sonucuna göre hukuki durumunun tayin ve takdiri yerine soruşturma aşamasında belirlenen gümrüklenmiş değerin 4.5 katı üzerinden yapılan ön ödeme önerisine uymadığından bahisle yazılı şekilde hüküm kurulması,
+Kabul ve uygulamaya göre de;
+1-4926 sayılı Kaçakçılıkla Mücadele Kanununda atılı eylemin müeyyidesi adli para cezasını, 5607 sayılı Kaçakçılıkla Mücadele Kanununda ise hürriyeti bağlayıcı cezanın yanında adli para cezasını da içermekte olduğu; kısa süreli hürriyeti bağlayıcı cezanın 5237 sayılı TCK'nın 50.maddesi gereğince adli para cezasına veya diğer seçenek yaptırımlara çevrilmesi halinde verilen sonuç ceza itibariyle 5607 sayılı yasanın sanık lehine olabileceği gözetilerek;
+2-Dava konusu nakil aracına ilişkin mahkemenin 29.11.2007 gün 2007/412 Esas - 2007/1044 sayılı kararın da araç sahibine iadesine hükmedildiği ve sanık ... hakkında verilen beraat hükmünün kesinleşmesiyle birlikte aracın iadesine ilişkin kurulan hükmünde kesinleştiği gözetilmeden nakil aracı hakkında yeniden hüküm tesisi;
+Olaya suç tarihinde yürürlükte bulunan 4926 sayılı Kaçakçılıkla Mücadele Kanunu ile suç tarihinden sonra 31/03/2007 tarihinde yürürlüğe, giren 5607 sayılı Kaçakçılıkla Mücadele Kanununun ilgili bütün hükümleri uygulanarak elde edilecek sonuçların birbiriyle karşılaştırılması ve karar yerinde tartışılması suretiyle lehe olan yasanın belirlenmesi ve sonucuna göre hüküm kurulması gerekirken, denetime olanak verecek şekilde bu husus tartışılmadan yazılı şekilde hüküm tesisi,
+Yasaya aykırı, sanık vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün 5320 sayılı Yasa'nın 8/1.maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321.maddesi uyarınca BOZULMASINA, 30.03.2015 günü oybirliğiyle karar verildi.
