@@ -1,0 +1,8 @@
+16. Hukuk Dairesi 2015/4838 E. , 2015/2929 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ : KULLANIM KADASTROSU
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı; inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kullanım kadastrosu sırasında .... Köyü çalışma alanında bulunan 1655 parsel sayılı 5.148,48 metrekare yüzölçümündeki taşınmaz, kadastro tutanağının beyanlar hanesine. 6831 sayılı Yasa'nın 2/B maddesi uyarınca orman sınırları dışına çıkarıldığı ve parsel içerisindeki zeytin ağaçlarının .......'e ait olduğu şerhi yazılarak zeytinlik vasfıyla Hazine adına 1995 yılında tespit edilmiştir. Sonradan yapılan güncelleme çalışmaları sırasında taşınmaz aynı niteliği ile intikalen ... mirasçıları zilyetliğinde olduğuna dair şerh verilmiştir. Davacı ..., taşınmazın kendi fiili kullanımında bulunduğu iddiasına dayanarak 20.11.2009 tarihinde dava açmıştır. Mahkemece yapılan yargılama sonunda davanın kullanım kadastrosundan önceki nedenlere dayalı olarak açıldığından 3402 sayılı Kanun'un 12/3. maddesi gereğince hak düşürücü süre nedeniyle reddine karar verilmiş; hüküm, davacı ... vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, toplanan delillere, kararda yazılı gerektirici nedenlere ve kadastro tespitinin kesinleştiği tarih ile dava tarihi arasında 3402 sayılı Kadastro Kanunu'nun 12/3. maddesinde yazılı 10 yıllık hak düşürücü süre geçmiş bulunduğuna göre, yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı bakiye temyiz karar harcının temyiz edenden alınmasına, 30.03.2015 gününde oybirliğiyle karar verildi.
