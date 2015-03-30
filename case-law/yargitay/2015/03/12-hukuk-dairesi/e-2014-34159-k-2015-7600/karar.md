@@ -1,0 +1,10 @@
+12. Hukuk Dairesi 2014/34159 E. , 2015/7600 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki alacaklı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+Alacaklı tarafından borçlu aleyhine çeke dayalı olarak kambiyo senetlerine mahsus haciz yolu ile başlatılan takipte, borçlunun, icra mahkemesine başvurarak imzaya ve borca itiraz ettiği, mahkemece imzaya itirazın kabul edilerek borçlu aleyhine yapılan takibin İİK'nun 170/3. maddesi gereğince durdurulmasına karar verildiği görülmektedir.
+İİK'nun 168/4. maddesi gereğince borçlu, takip müstenidi kambiyo senedindeki imzanın kendisine ait olmadığını beş gün içinde açıkça bir dilekçe ile icra mahkemesine bildirmek zorundadır. Aksi takdirde kambiyo senedindeki imza, bu fasıl gereğince yapılacak icra takibinde kendisinden sadır sayılır. Başka bir deyişle, borçlunun takip dayanağı kambiyo senedindeki imzaya itirazının İİK.nun 170. maddesi gereğince incelenebilmesi için, borçlunun imzanın kendisine ait olmadığı yönündeki iddiasını beş gün içinde ve açıkça icra mahkemesine bildirmesi gerekir.
+Somut olayda, ödeme emrinin, imzaya itiraz eden borçlu ...'a 25/12/2013 tarihinde tebliğ edildiği, borçlu tarafından ise, imzaya itirazın yasal beş günlük süre geçirildikten sonra 31/12/2013 tarihinde yapıldığı görülmektedir.
+Bu durumda mahkemece imzaya itirazın süre aşımından reddine karar verilmesi gerekirken işin esasının incelenerek yazılı şekilde hüküm tesisi isabetsizdir.
+SONUÇ :Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK'nun 428. maddeleri uyarınca (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 30.03.2015 gününde oybirliğiyle karar verildi.
