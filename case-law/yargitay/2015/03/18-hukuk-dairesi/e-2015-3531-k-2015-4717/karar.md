@@ -1,0 +1,8 @@
+(Kapatılan) 18. Hukuk Dairesi 2015/3531 E. , 2015/4717 K.
+
+"İçtihat Metni" MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Dava dilekçesinde, Kamulaştırma Yasasının 4650 Sayılı Yasayla değişik hükümleri uyarınca,... Köyü 3332 ve 3333 parsel sayılı taşınmazların kamulaştırma bedelinin tespiti ve idare adına tescili istenilmiştir. Mahkemece davanın kabulüne karar verilmiş, hüküm davalı vekili tarafından temyiz edilmiştir.
+Y A R G I T A Y K A R A R I
+
+Dairemizin geri çevirme kararı üzerine Salihli ..., ... İlçe Müdürlüğü'nce gönderilen veriler arasındaki çelişkinin, mahkemece verilere ilişkin bilgilerin istendiği tarihte 2013 yılı verilerinin henüz bakanlıkça onaylanmadığı ve teknik elemanlarca hazırlanan verilerin gönderilmesinden kaynaklandığı açıklandığı halde, ikinci kez gönderilen verilere ilişkin bilgilerde bir yıl için dekar başına ortalama verim, fiyat ve üretim giderlerinin gönderilmesi gerekirken aylara göre verilerin değişeceği belirtilmek suretiyle verilerin gönderildiği, dekar başına üretim gideri yerine de kilogram başına üretim giderinin gönderildiği anlaşıldığından mahkemece bu hususlar açıklanmak suretiyle bilirkişi kurulunca münavebeye alınan buğday, buğday samanı, 2. ürün mısır ve 1. ürün mısırın 2013 yılının tamamında geçerli olmak üzere ..., ... ilçe müdürlüğünce belirlenen dekar başına asgari ve azami verimi, kg başına toptan satış fiyatı ve dekar başına ayrıntılı üretim giderine ilişkin veri listesinin getirtilerek dosya içerisine konulması ve bu hususun mahkeme hakimince bizzat denetlenerek temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 30.03.2015 gününde oybirliğiyle karar verildi.
