@@ -1,0 +1,26 @@
+22. Hukuk Dairesi 2015/7617 E. , 2015/12130 K.
+
+"İçtihat Metni"MAHKEMESİ :İş Mahkemesi
+
+DAVA : Davacı, fark ücret alacaklarının ödetilmesine karar verilmesini istemiştir.
+Mahkeme, isteği kısmen hüküm altına almıştır.
+Hüküm süresi içinde davalı avukatı tarafından temyiz edilmiş olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten sonra dosya incelendi, gereği konuşulup düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+Davacı, asıl işveren olan davalı ait iş yerinde; değişen alt işverenlere bağlı olarak çalıştığını, Ocak 2010 dönemi itibariyle aylık ücretinin, işveren tarafından 2009/32 ve 2009/64 sayılı genelgeleri gerekçe gösterilerek düşürüldüğünü, bu durumun 4857 sayılı İş Kanunu'nun 62. maddesine aykırılık teşkil ettiğini ileri sürerek fark ücret alacağının tahsilini talep etmiştir.
+Davalı vekili, ihale makamı konumunda olan müvekkili kurumun işçilik alacaklarından sorumlu tutulamayacağını, 2009/32 sayılı genelgeye göre yapılan değişiklikleri davacının 2010 yılında yeni alt işverenle imzaladığı iş sözleşmesi içeriği ile kabul ettiğini savunarak, davanın reddini istemiştir.
+Mahkemece, toplanan deliller ve bilirkişi raporuna dayanılarak, davanın kabulüne karar verilmiştir.
+Kararı davalı vekili temyiz etmiştir.
+Taraflar arasında uyuşmazlık konusu, çalışma şartlarında işçi aleyhine esaslı değişiklik olup olmadığı noktasında toplanmaktadır.
+
+İş ilişkisinden kaynaklanan ve işin yerine getirilmesinde tabi olunan hak ve borçların tümü, çalışma şartları olarak değerlendirilmelidir.
+4857 sayılı Kanun'un 22. maddesindeki, “İşveren, iş sözleşmesiyle veya iş sözleşmesinin eki niteliğindeki personel yönetmeliği ve benzeri kaynaklar ya da işyeri uygulamasıyla oluşan çalışma koşullarında esaslı bir değişikliği ancak durumu işçiye yazılı olarak bildirmek suretiyle yapabilir. Bu şekle uygun olarak yapılmayan ve işçi tarafından altı işgünü içinde yazılı olarak kabul edilmeyen değişiklikler işçiyi bağlamaz. İşçi değişiklik önerisini bu süre içinde kabul etmezse, işveren değişikliğin geçerli bir nedene dayandığını veya fesih için başka bir geçerli nedenin bulunduğunu yazılı olarak açıklamak ve bildirim süresine uymak suretiyle iş sözleşmesini feshedebilir. İşçi bu durumda 17 ila 21 inci madde hükümlerine göre dava açabilir” şeklindeki düzenleme, çalışma şartlarındaki değişikliğin kanuni dayanağını oluşturur.
+İş sözleşmesinin esaslı unsurları olan işçinin iş görme borcu ile bunun karşılığında işverenin ücret ödeme borcu, çalışma şartlarının en önemlileridir. Çalışma şartlarındaki değişiklik, işverenin yönetim hakkı ile doğrudan ilgilidir. İşveren iş yerinin kârlılığı, verimliliği noktasında işin yürütümü için gerekli tedbirleri alır.
+Kanun'un 22. maddesinin ikinci fıkrasında, çalışma şartlarının, tarafların karşılıklı uzlaşmaları ile değiştirilmesinin her zaman mümkün olduğu kurala bağlanmıştır. Çalışma şartlarında değişiklik konusunda işçinin rızasının yazılı alınması kanun gereğidir. Aynı zamanda işverence değişiklik teklifinin de yazılı olarak yapılması gerekir. İşçi çalışma şartlarında yapılmak istenen değişikliği usulüne uygun biçimde yazılı olarak ve süresi içinde kabul ettiğinde, değişiklik sözleşmesi kurulmuş olur. İşçinin değişikliği kabulü, sadece bu işlem yönünden geçerlidir. Bir başka anlatımla işveren işçinin bir kez vermiş olduğu değişiklik kabulünü, daha sonraki dönemlerde başka değişiklikler için kullanamaz.
+İşçinin değişikliği kabul yazısının işverene ulaşma anına kadar bu değişiklikten vazgeçmesi mümkündür. Yazılı bir kabul olmamakla birlikte işçinin değişikliği kuşkuya yer vermeyecek biçimde kabul anlamına gelen davranışlar içine girmesi halinde, işçinin bu davranışı 22. maddenin ikinci fıkrası anlamında, çalışma şartlarında anlaşma yoluyla değişiklik olarak değerlendirilmelidir. İş yerinde müdür unvanını taşıyan bir işçinin daha alt bir göreve verilmesi ve işçinin bu yeni görevini benimseyerek çalışması durumu buna örnek olarak verilebilir.
+Yapılan değişiklik önerisi, altı işgünü içinde işçi tarafından yazılı olarak kabul edilmediği sürece işçiyi bağlamaz. İşçi çalışma şartlarında esaslı değişikliği kabul etmez ve iş yerinde çalışmaya devam edilirse, değişiklik gerçekleşmemiş ve sözleşme eski şartlarla devam ediyor sayılır.
+Somut olayda, davacı işçi Ocak 2010 dönemi itibariyle aylık ücretinin, işveren tarafından düşürüldüğünü ve bu değişikliğe ilişkin olarak yazılı onayının alınmadığını ileri sürmüştür. Davalı tarafça dosya içerisinde ibraz edilen ve davacı ile alt işveren arasında 01.01.2010 tarihinde imzalanan iş sözleşmesinde davacının aylık brüt ücretinin miktar olarak açıkça belirtildiği ve bu sözleşmenin davacı işçi tarafından itirazi kayıtsız imzalandığı görülmektedir. Davacı, sözleşmenin iradesi sakatlanarak imzalatıldığına ilişkin delil ibraz etmemiştir.
+Bu durumda davacının imzalamış olduğu iş sözleşmesi ile çalışma şartlarındaki esaslı değişikliğe yazılı olarak onay verdiği anlaşılmaktadır. Saptanan bu durum karşısında ve yukarıda açıklanan maddi ve hukuki olgular gözönünde tutulduğunda, fark ücret alacağı talebi yönünden davanın reddi gerekirken kabulüne karar verilmesi isabetsizdir.
+
+SONUÇ: Temyiz olunan kararın, yukarıda yazılı sebepten dolayı BOZULMASINA, 30.03.2015 tarihinde oybirliğiyle karar verildi.
