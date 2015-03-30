@@ -1,0 +1,10 @@
+4. Hukuk Dairesi 2014/8073 E. , 2015/3843 K.
+
+"İçtihat Metni"Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalı ... aleyhine 28/06/2012 gününde verilen dilekçe ile kişilik haklarının ihlali nedeni ile manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne dair verilen 20/02/2014 günlü kararın Yargıtay’ca incelenmesi davacı ve davalı tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+1- Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre davalının tüm, davacının aşağıdaki bendin kapsamı dışında kalan temyiz itirazları reddedilmelidir.
+2- Davacının diğer temyiz itirazına gelince;
+Dava, kişilik haklarının ihlali nedeni ile manevi tazminat istemine ilişkindir. Mahkemece, davanın kısmen kabulüne karar verilmiş , karar, taraflarca temyiz edilmiştir.
+Davacı, dava dilekçesinde talep etmiş olduğu manevi tazminata olay tarihinden itibaren yasal faizi ile baraber hükmedilmesini istemiş olmasına rağmen mahkemece yasal faize karar verilmemiş olması bozmayı gerektirir ise de, bu yanılgının giderilmesi yeniden yargılamayı gerektirmediğinden HUMK’nun 438. maddesi uyarınca karar düzeltilerek onanmalıdır.
+SONUÇ: Temyiz edilen kararın yukarıda (2) sayılı bentte gösterilen nedenle hüküm fıkrasının 1. bendinde bulunan ''....4.000,00 TL tazminatın'' kelimesinden sonra gelmek üzere ''20.12.2008 tarihinden itibaren işleyecek yasal faizi ile beraber olmak üzere'' ibaresinin eklenmek üzere, davalının tüm, davacının diğer temyiz itirazlarının ilk bentte açıklanan nedenlerle reddi ile kararın düzeltilmiş bu biçimi ile ONANMASINA ve aşağıda yazılı onama harcının davalıya yükletilmesine, davacıdan peşin alınan harcın istek halinde geri verilmesine 30/03/2015 gününde oybirliğiyle karar verildi.
