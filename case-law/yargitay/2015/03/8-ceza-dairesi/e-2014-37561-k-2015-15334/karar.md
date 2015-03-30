@@ -1,0 +1,10 @@
+8. Ceza Dairesi 2014/37561 E. , 2015/15334 K.
+
+"İçtihat Metni"
+Parada sahtecilik suçundan sanık ... hakkında 02.02.2009 tarihli verilen hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hük- mün açıklanmasına ve TCK.nun 197/2. madde ve fıkrası uyarınca hükümlülüğüne dair;. Asliye Ceza Mahkemesi'nin 24.12.2013 gün, 2013/189-335 esas-karar sayılı hükmün süresi içinde Yargıtay'ca incelenmesi sanık ve Cumhuriyet Savcısı tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+
+Gereği görüşülüp düşünüldü:
+Suça konu sahte paranın akıbeti hususunda mahallinde her zaman karar verilmesi mümkün görülmüştür.
+Yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin soruşturma sonucunda oluşan inanç ve takdirine, suçun oluşumuna ve niteliğine uygun kabule, hukuka uygun, yasal ve yeterli olarak açıklanan gerekçeye göre sanığın, görevsizliğe, eksik incelemeye, suçun sabit olmadığına; Cumhuriyet Savcısının ise, paraya çevirme ve ertelemeye yönelik yerinde görülmeyen temyiz itirazlarının reddine, ancak:
+Sanık hakkında temel ceza belirlenirken hapis cezası alt sınırdan tayin olduğu halde, aynı gerekçeyle adli para cezasına esas alınan birim gün sayısının alt sınırdan uzaklaşarak belirlenmesi suretiyle çelişkiye neden olunması,
+Yasaya aykırı ise de, yeniden yargılama yapılmasını gerektirmeyen bu hususun, 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nun 322. maddesi gereğince düzeltilmesi mümkün bulunduğundan, hükümde sanık hakkında 5237 sayılı TCK.nun 197/2. madde ve fıkrası uyarınca hapis cezası yanında hükmolunan adli para cezasına esas alınan 365 günün 5 güne, TCK.nun 62. maddesi uyarınca 1/6 oranında indirim yapılarak hükmolunan 304 günün 4 güne, 5237 sayılı TCK.nun 52/2. maddesi uyarınca günlüğü 20 liradan hükmolunan 6080 TL adli para cezasının ise 80 TL'ye indirilmesi suretiyle sair yönleri usul ve yasaya uygun olan hükmün (DÜZELTİLEREK ONANMASINA), 30.03.2015 gününde oybirliğiyle karar verildi.
