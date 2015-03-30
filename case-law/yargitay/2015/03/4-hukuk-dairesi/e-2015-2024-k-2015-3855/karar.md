@@ -1,0 +1,9 @@
+4. Hukuk Dairesi 2015/2024 E. , 2015/3855 K.
+
+"İçtihat Metni"Asliye Hukuk Mahkemesi
+
+Davacılar ... ve diğerleri vekili Avukat ... tarafından, davalı ... aleyhine 23/05/2007 gününde verilen dilekçe ile maddi ve manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın reddine dair verilen 17/09/2014 günlü kararın Yargıtay’ca incelenmesi davacılar vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dava, haksız fiilden kaynaklanan maddi ve manevi tazminat istemine ilşkindir. Yerel mahkemece davanın reddine karar verilmiş; hüküm, davacılar tarafından temyiz edilmiştir.
+Davaya konu edilen olayda, davalı doktorun yapmış olduğu ameliyat nedeni, davalının görevi sırasında ve görevi nedeni ile meydana gelen zarardan sorumlu tutulması istenmiştir.
+Anayasanın 129/5 maddesi, 657 sayılı Devlet Memurları Yasasının 13/1 maddesi gereğince memurlar ve diğer kamu görevlilerinin yetkilerini kullanırken kusurlu eylemleri nedeni ile oluşan zararlardan doğan tazminat davaları kendilerine rücu edilmek kaydı ile ve yasada gösterilen biçim ve koşullara uygun olarak idare aleyhine açılabilir. Kamu görevlisi aleyhine adli yargı yerinde dava açılamayacağına göre kamu görevlisi hakkında adli yargıda açılan tazminat davasında kast ve kusur aranmaksızın husumet nedeni ile davanın reddine karar vermek gerekir. Mahkemece husumetten red kararı verilmesi gerekirken işin esasının incelenmiş olması usul ve yasaya uygun olmadığından kararın bozulması gerekmiştir.
+SONUÇ: Temyiz olunan kararın yukarıda açıklanan nedenlerle BOZULMASINA, bozma nedenine göre davacıların diğer temyiz itirazlarının şimdilik incelenmesine yer olmadığına ve peşin alınan harcın istek halinde geri verilmesine 30/03/2015 gününde oybirliğiyle karar verildi.
