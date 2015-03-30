@@ -1,0 +1,9 @@
+2. Ceza Dairesi 2014/4993 E. , 2015/6448 K.
+
+"İçtihat Metni"MAHKEMESİ : Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+
+Dosya incelenerek gereği düşünüldü:
+Sanığın şikayetçiye ait kilitli motosikletini düz kontak yaparak çaldığı olayda, eyleminin TCK'nın 142/1-b maddesine uyduğu gözetilmeden, aynı Kanun'un 142/1-e maddesi gereğince uygulama yapılması sonuca etkisi olmadığından, daha önce kasıtlı bir suçtan dolayı üç aydan fazla hapis cezasına mahkum edilmiş olan sanık hakkında yasal şartları oluşmadığı halde erteleme kararı verilemeyeceğinin gözetilmemesi karşı temyiz olmadığından bozma nedeni yapılmamış,dosya içeriğine göre diğer temyiz itirazları yerinde görülmemiştir. Ancak;
+5271 sayılı CMK'nın 324/4. maddesi uyarınca "Devlete ait yargılama giderlerinin 21/07/1953 tarihli ve 6183 sayılı Amme Alacaklarının Tahsil Usulü Hakkında Kanun'un 106. maddesindeki terkin edilmesi gereken tutarlardan (20 TL dahil) az olması halinde, bu giderin ... yüklenmesine karar verilir" şeklindeki düzenleme nedeniyle toplam 7,00 TL tutarındaki yargılama giderinin ... yüklenmesine karar verilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 1412 sayılı CMUK’nın 321. maddesi gereğince BOZULMASINA, ancak bu aykırılığın aynı Kanun'un 322. maddesine göre düzeltilmesi mümkün olduğundan hüküm fıkrasından “7 TL yargılama giderinin tahsiline” ilişkin bölümünün çıkartılarak, yerine “yargılama giderinin inceleme tarihi itibariyle 6183 sayılı Amme Alacaklarının Tahsil Usulü Hakkında Kanun'un 106. maddesindeki terkin edilmesi gereken tutardan (20,00 TL'den) daha az olması nedeniyle 5271 sayılı CMK'nın 324/4. maddesi gereğince ... üzerinde bırakılmasına'' karar verilmek suretiyle diğer yönleri usul ve yasaya uygun olan hükmün DÜZELTİLEREK ONANMASINA, 30/03/2015 gününde oybirliğiyle karar verildi.
