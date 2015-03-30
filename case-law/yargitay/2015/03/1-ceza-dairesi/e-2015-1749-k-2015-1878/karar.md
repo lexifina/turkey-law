@@ -1,0 +1,6 @@
+1. Ceza Dairesi 2015/1749 E. , 2015/1878 K.
+
+"İçtihat Metni"Sanık .. hakkında kasten öldürmeye teşebbüs suçundan 5237 sayılı TCK'nun 81/1, 35/2, 53. maddeleri uyarınca cezalandırılması istemiyle Ağır Ceza Mahkemesine kamu davası açıldığı, mahkemece 28.11.2014 tarihinde sanığın eyleminin silahla kasten yaralama suçunu oluşturduğu gerekçesiyle görevsizlik kararı verildiği, dosyanın gönderildiği Asliye Ceza Mahkemesinin 12.12.2014 tarihinde, sanığın kasten öldürmeye teşebbüs suçundan yargılanması gerektiği gerekçesiyle karşı görevsizlik kararı verdiği, Ağır Ceza Mahkemesi ile Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay Cumhuriyet Başsavcılığından tebliğname ile dairemize gönderilmekle incelenerek gereği düşünüldü;
+
+TÜRK MİLLETİ ADINA
+Yargıtay Kanunu'nun 6545 sayılı Kanun'un 31. maddesiyle değişik 14. Maddesine ve Yargıtay Büyük Genel Kurulu’nun 19.01.2015 gün ve 2015/8 sayılı kararına göre; adli yargı içerisindeki mahkemeler arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi hususunda inceleme yapma görevi Yargıtay 5. Ceza Dairesine ait olduğundan Dairemizin GÖREVSİZLİĞİNE, dosyanın Yargıtay 5.Ceza Dairesine GÖNDERİLMESİNE, 30/03/2015 gününde oybirliğiyle karar verildi.
