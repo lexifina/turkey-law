@@ -1,0 +1,10 @@
+17. Ceza Dairesi 2015/77 E. , 2015/20 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle incelenerek, gereği görüşülüp düşünüldü:
+Yargıtay Birinci Başkanlık Kurulu'nun, Dairelerin işbölümünü düzenleyen 19.01.2015 tarih 2015/8 Sayılı kararının "Ortak Hükümler" başlığını taşıyan 3. bendinde, “Daireler arasındaki işbölümünün belirlenmesinde, 28.06.2014 tarihinden önce düzenlenen tebliğnameler bakımından iddianame veya iddianame yerine geçen belgedeki nitelendirmeye göre görevli dairenin belirleneceği, bu tarihten sonra düzenlenen tebliğnameler bakımından ise mahkeme kararındaki nitelendirme, mahkumiyet dışındaki kararlarda da iddianame veya iddianame yerine geçen belgedeki nitelendirmenin esas alınacağının" düzenlendiği;
+Sanık ...'ın 765 sayılı TCY'nin 497/1, 522. maddeleri gereğince yargılanması için açılan davada, Mahkemenin 26.01.2004 tarihli kararıyla sanığın 765 sayılı TC 503/1, 522, 81. maddeleri gereğince cezalandırılmasına karar verildiği, hükmün sanık tarafından temyiz edildiği, Yargıtay 11. Ceza Dairesi'nin 24.10.2005 tarihli kararıyla diğer yönleri incelemeksizin yürürlüğe giren Yasalar çerçevesinde değerlendirme yapılması için hükmün bozulmasına karar verildiği, bozma sonrası sanığın 5237 sayılı TCY'nin 157/1. maddesş gereğince cezalandırılmasına karar verildiği anlaşılmakla;
+İddianamedeki nitelendirmeye, sevk maddelerine, uygulamaya, temyizin kapsamına, tebliğname tarihine, Yargıtay Kanunu'nun 14. maddesine, Yargıtay Büyük Genel Kurulu'nun 19.01.2015 tarih 2015/8 sayılı kararına göre, işin incelenmesi Yüksek 6. Ceza Dairesi'nin görevine girdiğinden Dairemizin GÖREVSİZLİĞİNE, adı geçen Daire tarafından 2797 sayılı Yargıtay Kanunu'na 6572 sayılı Kanunun 27. Maddesi ile eklenen Geçici 14. maddesi gereğince Birinci Başkanlık Kurulunca yapılan ve 22.01.2015 günlü Resmi Gazetede yayımlanarak yürürlüğe giren İşbölümü kararı uyarınca incelemeye konu dosyanın idari tasarruf niteliğinde olan Başkanlık Kararı ile Dairemize devredilmesine karar verildiğinden, dosyanın adı geçen Daireye GÖNDERİLMESİNE, 30.03.2015 tarihinde oybirliğiyle karar verildi.
