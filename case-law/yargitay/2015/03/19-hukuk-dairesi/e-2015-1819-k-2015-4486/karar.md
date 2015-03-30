@@ -1,0 +1,10 @@
+19. Hukuk Dairesi 2015/1819 E. , 2015/4486 K.
+
+"İçtihat Metni"
+Davacı ...Ş. (Eski Ünvanı :... Ofisi A.Ş.) vek. Av. ... ile davalılar 1- ... vek. Av. ... 2- ... Madeni Yağ Akaryakıt İnş. Taş. San. ve Tic. Ltd. Şti. 3- ... arasında görülen dava hakkında ....29. Asliye Ticaret Mahkemesinden verilen 09.04.2013 gün ve 2012/202 E. 2013/78 K. sayılı hükmün onanmasına ilişkin Dairemizin 16.04.2014 gün ve 2014/3504 E. 2014/7543 K. sayılı ilamına karşı davacı vekili tarafından süresi içinde karar düzeltme yoluna başvurulmuş olmakla dosya incelendi, gereği konuşulup düşünüldü.
+
+- K A R A R -
+
+Davacı taraf, akaryakıt bayilik sözleşmesinin imzalanması ile birlikte sözleşmenin ifa edileceği akaryakıt istasyonuna kalıcı yatırımlar yapıldığını, sözleşmenin feshi nedeniyle halen davalının kullanımında olan bu yatırımlardan dolayı davalının sebepsiz zenginleştiğini ileri sürerek, bakiye intifa süresine karşılık gelen kısmının sözleşmenin geçersiz hale geldiği 18.09.2010 tarihi itibariyle güncelleştirilmiş değerinin avans faizi ve faizin KDV'si ile birlikte davalılardan müştereken ve müteselsilen tahsilini talep ve dava etmiştir.
+Bu durumda mahkemece, konusunda uzman bir bilirkişi vasıtasıyla mahallinde keşif yapılarak, davacı tarafından yapıldığı iddia edilen ve halen davalı tarafın kullanımında bulunan kalıcı yatırımların neler olduğunun saptanması ve bu sebeple bakiye intifa süresi yönünden davalının sebepsiz zenginleşip zenginleşmediği belirlenerek, davacının bu yöndeki taleplerinin tüm deliller birlikte tartışılarak değerlendirilmesi sonucunda varılacak uygun sonuç dairesinde bir karar verilmesi gerektiğinden bahisle hükmün bozulması gerekirken, ilamda yazılı nedenlerle onandığı anlaşıldığından davacı vekilinin karar düzeltme isteminin kabulüne karar vermek gerekmiştir.
+SONUÇ : Yukarıda açıklanan nedenlerle davacı vekilinin karar düzeltme isteminin kabulüne, Dairemizin 16.04.2014 tarih, 2014/3504 E. - 2014/7543 K. sayılı onama kararının kaldırılarak, hükmün belirtilen gerekçelerle BOZULMASINA, evvelce alınan onama harcı ile peşin harcın iadesine, 30.03.2015 gününde oybirliğiyle karar verildi.
