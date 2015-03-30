@@ -1,0 +1,10 @@
+13. Ceza Dairesi 2013/30325 E. , 2015/5778 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Karşılıksız yararlanma
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+13.11.2008 tarihli 2008/159 esas ve 2008/369 karar sayılı ilk hükümde temyiz süresinin başlangıcının, sanığa usulüne uygun olarak bildirilmemesi nedeniyle; Anayasa'nın 40/2, 5271 sayılı CMK'nın 34/2, 231/2 ve 232/6. maddeleri gereğince sanığın yanıltıldığı ve bu suretle temyiz talebinin öğrenme üzerine ve süresinde olduğu anlaşılmakla yapılan incelemede;
+Sanığın 05.03.2013 havale tarihli dilekçesinde kurum zararını giderdiğini belirtip dilekçesine de borcunun bulunmadığına dair belge eklediğinin anlaşılması karşısında; sözkonusu belgenin doğruluğunun ve yargılama konusu olaya ilişkin olup olmadığının araştırılarak yargılama konusu olaya ilişkin olmadığının tespiti halinde ise 02.07.2012 tarihinde kabul edilip 28344 sayılı Resmi Gazetede yayımlanan ve 05.07.2012 tarihinde yürürlüğe giren 6352 sayılı “Yargı Hizmetlerinin Etkinleştirilmesi Amacıyla Bazı Kanunlarda Değişiklik Yapılması ve Basın Yoluyla İşlenen Suçlara İlişkin Dava ve Cezaların Ertelenmesi Hakkındaki” Kanun’un geçici 2. maddesinin 1. ve 2. fıkrası hükümleri birlikte ele alınıp değerlendirildiğinde yapılan değişiklikle amaçlananın bu kapsam dâhilindeki suçlar bakımından kurum zararının ödenmesi halinde, olayın sanığı hakkında ceza verilmesine yer olmadığı kararı verilerek işin esasına girilmesinin önlenmesi olduğu gözetilerek, sanığa “normal tarifeye göre hesaplanan cezasız kaçak kullanım bedeli olan 87,59 TL'yi ödeyerek şikayetçi kurumun zararını gidermesi halinde 6352 sayılı Yasanın Geçici 2/2 maddesi gereğince hakkında ceza verilmesine yer olmadığına karar verileceğine” dair bildirimde bulunularak sonucuna göre sanığın hukuki durumunun belirlenmesi gerektiği gözetilmeden yazılı şekilde karar verilmesi,
+Bozmayı gerektirmiş, sanık ...'ın temyiz itirazı bu itibarla yerinde görülmüş olduğundan, hükmün açıklanan nedenle tebliğnameye uygun olarak BOZULMASINA, 30.03.2015 tarihinde oy birliğiyle karar verildi.
