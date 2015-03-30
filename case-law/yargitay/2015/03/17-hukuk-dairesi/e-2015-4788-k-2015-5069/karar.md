@@ -1,0 +1,5 @@
+17. Hukuk Dairesi 2015/4788 E. , 2015/5069 K.
+
+"İçtihat Metni"Davacı ..., ..... (temlik alan) ile davalılar ... Mirasçıları ..., ..., ... diğer davalılar ..., ..., ..., ..., ..., ..., ... ve ... arasındaki dava hakkında ... Asliye Hukuk Mahkemesinden verilen 25/06/2013 gün ve 2010/76 E. ve 2013/458 K. sayılı hükmün Dairenin 25/05/2014 gün ve 2014/4950 Esas ve 2014/12495 Karar sayılı ilamı ile onanmasına karar verilmişti. Süresi içinde temlik eden vekili tarafından kararın düzeltilmesi istenilmekle, dosya incelendi, gereği düşünüldü:
+- K A R A R -
+Dosya içeriğine, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre 6100 sayılı HMK.nin geçici 3.maddesi 2.fıkrası delaletiyle 1086 sayılı HUMK.nin 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteğinin REDDİNE, aynı Yasanın 442. maddesi uyarınca 251,00 TL para cezasının (temlik alan) davacı ...'den alınarak Hazineye gelir kaydettirilmesine ve aşağıda dökümü yazılı 5,20 TL kalan red harcının karar düzeltme isteyen (temlik alan) davacı ...'den alınmasına 30/03/2015 tarihinde oybirliğiyle karar verildi.
