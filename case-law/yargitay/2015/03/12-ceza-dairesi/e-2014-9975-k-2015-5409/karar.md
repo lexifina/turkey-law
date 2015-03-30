@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2014/9975 E. , 2015/5409 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm : TCK'nın 85/1, 62, 50/4-1.a, 52/2-4, 53/6 maddeleri uyarınca mahkumiyet
+
+Taksirle öldürme suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Beyin ve sinir cerrahi uzmanı olan sanığın, 1991 yılında sırtına ağırlık düşmesi sonucu omurları kırılmış, bacakları felç olmuş 1972 doğumlu ölen hastayı, olaydan 6 ay önce muayene ettikten sonra, ameliyatla iyileşebileceği, yeni gelişen sırt ağrılarından kurtulabileceği, bacaklarında gelişen sıçramaların ve omurilik gerginliğine bağlı bulguların düzelebileceği, rehabilitasyona yardımcı olacağını söyleyerek, olay günü, özel hastanede ameliyata aldığı, ameliyat sırasında hastanın kalp yırtılmasına bağlı iç kanama nedeniyle müdahaleye rağmen kurtarılamayarak hayatını kaybettiği olayda; sanığın, DIC gelişmesi sonrası kalpte enfarkt meydana geldiği ve yırtığın bu nedenle oluştuğunu ifade etmesine rağmen, ... İhtisas Kurulu ve Yüksek Sağlık Şurası raporlarına dayanılarak, yapılan ameliyatın gerekliliğinin bulunmadığı, damar yaralanmalarını engellemek amacıyla sol taraftan giriş yapılmadığı, bu tip operasyonlarda büyük damar yaralanmaları görülebilmekle birlikte literatürde bu tip operasyonlar sırasında geliştiği bildirilen kalp yaralanması bulunmadığı, histopatolojik bulguların DIC ve enfarktüsle uyumlu olmadığı, dolayısıyla ölüm olayının meydana gelmesinde kusurlu olduğu kabul edilerek mahkumiyetine karar verilmesinde isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafinin, eksik incelemeye, kusura, ceza miktarına ilişkin temyiz itirazlarının reddiyle, hükmün isteme uygun olarak ONANMASINA, 30.03.2015 tarihinde oybirliğiyle karar verildi.
