@@ -1,0 +1,14 @@
+12. Ceza Dairesi 2014/10619 E. , 2015/5509 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle yaralama
+Hüküm : TCK'nın 89/4, 53/6 . maddeleri gereğince mahkûmiyet, sürücü belgesinin geri alınması
+
+Taksirle yaralama suçundan sanığın mahkumiyetine ilişkin hüküm, sanık ve mağdurlar vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+1-Sanığın temyiz itirazlarının incelenmesinde;
+Sanığın yokluğunda verilip 05.06.2012 tarihinde usulüne uygun tebliğ edilen hükmü 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK’un 310/1. maddesinde öngörülen yasal bir haftalık süre geçtikten sonra 03.09.2012 tarihinde temyiz ettiğinin anlaşılması karşısında; CMUK'un 317. maddesi gereğince temyiz isteminin REDDİNE,
+2-Mağdurlar vekilinin temyiz itirazlarının incelemesine gelince;
+Şikayetçi olduklarını beyan etmelerine rağmen, katılma hakları kendilerine hatırlatılmayan mağdurların CMK'nın 260. maddesi uyarınca katılan sıfatını alabilecek surette suçtan zarar gören sıfatıyla temyiz haklarının bulunduğu kabul edilerek, yaralanmaları nedeniyle suçtan doğrudan zarar gördükleri anlaşılan ve vekilleri aracılığı ile hükmü temyiz etmek suretiyle katılma iradelerini ortaya koyan mağdurların CMK'nın 237/2. maddesi uyarınca davaya katılmalarına karar verilerek yapılan incelemede;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, katılanlar vekilinin ceza miktarına ilişkin temyiz itirazlarının reddine, ancak;
+5320 sayılı Kanunun 5560 sayılı Kanunla değişik 13. maddesinin "Ceza Muhakemesi Kanunu gereğince soruşturma ve kovuşturma makamlarının istemi üzerine baro tarafından görevlendirilen müdafii ve vekile, avukatlık ücret tarifesinden ayrı olarak, Türkiye Barolar Birliğinin görüşü de alınarak .. Bakanlıkları tarafından birlikte tespit edilecek ücret,... Bakanlığı bütçesinde bu amaçla yer alan ödenekten ödenir. Bu ücret, yargılama giderlerinden sayılır" yönündeki açık hükmü karşısında katılanlar vekilinin CMK'nın 239. maddesi uyarınca baro tarafından atanmış olması nedeniyle, 294-TL'nin sanıktan yargılama gideri olarak tahsili gerektiğinin gözetilmemesi,
+Kanuna aykırı olup, hükmün bu nedenle 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA; ancak, yeniden yargılamayı gerektirmeyen bu konuda, aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden, hüküm fıkrasının yargılama giderine ilişkin 6. bentteki "toplam 946 TL ibaresi hükümden çıkartılarak hükmün devamına "zorunlu müdafii ücreti 294 TL dahil olmak üzere toplam 1240,00 TL" ibaresi yazılmak suretiyle, sair yönleri usul ve kanuna uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 31.03.2015 tarihinde oybirliğiyle karar verildi
