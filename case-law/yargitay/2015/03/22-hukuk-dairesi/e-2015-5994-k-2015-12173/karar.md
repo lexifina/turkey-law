@@ -1,0 +1,35 @@
+22. Hukuk Dairesi 2015/5994 E. , 2015/12173 K.
+
+"İçtihat Metni"MAHKEMESİ :İş Mahkemesi
+
+DAVA : Davacı, kıdem, ihbar tazminatı, ücretli izin alacağı, fazla mesai, hafta tatili, ulusal bayram ve genel tatil ve icra takibine yapılan itirazın iptali ile icra inkar tazminatı alacaklarının ödetilmesine karar verilmesini istemiştir.
+Mahkeme, isteği kısmen hüküm altına almıştır.
+Hüküm süresi içinde taraflar avukatları tarafından temyiz edilmiş olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten sonra dosya incelendi, gereği konuşulup düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+Davacı İsteminin Özeti:
+Davacı işçi, iş sözleşmesinin davalı işveren tarafından haksız olarak feshedildiğini ileri sürerek, ihbar ve kıdem tazminatı ile yıllık izin ücreti, fazla çalışma ücreti, hafta tatili ücreti, ulusal bayram ve genel tatil ücreti alacakları; birleşen dava ile de, itirazın iptali ile icra inkar tazminatına hükmedilmesini istemiştir.
+Davalı Cevabının Özeti:
+Davalı işveren vekili, davanın reddine karar verilmesi gerektiğini savunmuştur.
+Mahkeme Kararının Özeti:
+Mahkemece, toplanan deliller ve bilirkişi raporuna dayanılarak, davanın kısmen kabulüne karar verilmiştir.
+Temyiz:
+Kararı taraflar vekilleri temyiz etmiştir.
+Gerekçe:
+1-Dosyadaki yazılara toplanan delillerle kararın dayandığı kanuni gerektirici sebeplere göre, tarafların aşağıdaki bentlerin kapsamı dışındaki diğer temyiz itirazları yerinde değildir.
+2-Taraflar arasında davacının fazla çalışma yapıp yapmadığı konusunda uyuşmazlık bulunmaktadır.
+Fazla çalışma yaptığını iddia eden işçi bu iddiasını ispatla yükümlüdür. İşçinin imzasını taşıyan bordro sahteliği ispat edilinceye kadar kesin delil niteliğindedir. Bir başka anlatımla bordronun sahteliği ileri sürülüp ispatlanmadıkça, imzalı bordroda görünen fazla çalışma alacağının ödendiği varsayılır.
+
+Fazla çalışmanın ispatı konusunda iş yeri kayıtları, özellikle iş yerine giriş çıkışı gösteren belgeler, iş yeri iç yazışmaları, delil niteliğindedir. Ancak, fazla çalışmanın bu tür yazılı belgelerle ispatlanamaması durumunda tarafların dinletmiş oldukları tanık beyanları ile sonuca gidilmesi gerekir. Bunun dışında herkesçe bilinen genel bazı vakıalar da bu noktada göz önüne alınabilir. İşçinin fiilen yaptığı işin niteliği ve yoğunluğuna göre de fazla çalışma olup olmadığı araştırılmalıdır.
+İmzalı ücret bordrolarında fazla çalışma ücreti ödendiği anlaşılıyorsa, işçi tarafından gerçekte daha fazla çalışma yaptığının ileri sürülmesi mümkün değildir. Ancak, işçinin fazla çalışma alacağının daha fazla olduğu yönündeki ihtirazi kaydının bulunması halinde, bordroda görünenden daha fazla çalışmanın ispatı her türlü delille söz konusu olabilir. Buna karşın, bordroların imzalı ve ihtirazi kayıtsız olması durumunda dahi, işçinin geçerli bir yazılı belge ile bordroda yazılı olandan daha fazla çalışmayı yazılı delille ispatlanması gerekir. Fazla çalışmanın yazılı delil ya da tanıkla ispatı imkan dahilindedir. İş yerinde çalışma düzenini bilmeyen ve bilmesi mümkün olmayan tanıkların anlatımlarına değer verilemez.
+İş yerinde en üst düzey konumda çalışan işçinin görev ve sorumluluklarının gerektirdiği ücretinin ödenmesi durumunda ayrıca fazla çalışma ücretine hak kazanamaz. Bununla birlikte üst düzey yönetici konumunda olan işçiye aynı yerde görev ve talimat veren bir yönetici ya da şirket ortağı bulunması durumunda, işçinin çalışma gün ve saatlerini kendisinin belirlediğinden söz edilemeyeceğinden kanuni sınırlamaları aşan çalışmalar için fazla çalışma talep hakkı doğar. O halde üst düzey yönetici bakımından şirketin yöneticisi veya yönetim kurulu üyesi tarafından fazla çalışma yapması yönünde bir talimatın verilip verilmediğinin de araştırılması gerekir. İş yerinde yüksek ücret alarak görev yapan üst düzey yöneticiye işveren tarafından fazla çalışma yapması yönünde açık bir talimat verilmemişse, görevinin gereği gibi yerine getirilmesi noktasında kendisinin belirlediği çalışma saatleri sebebiyle fazla çalışma ücreti talep edemeyeceği kabul edilmelidir.
+Somut olayda, davacı şantiye şefi olarak çalışmıştır. Dosya içeriğinde şantiye şefinin görev tanımına dair belgelere, işin işleyişindeki karar alma buna bağlı olarak mesai saatlerinin belirlenmesindeki yetkileri düzenleyen belgelere ve organizasyon şemasına rastlanmamıştır.
+Davacının çalışma saatlerini kendisi belirleyen, bağımsız çalışan üst düzey yönetici olup olmadığı konusunda davacı tanıkları ile davalı tanığı çelişkili beyanlarda bulunmuşlardır. Dosya içeriğinden davacının üzerinde bir proje müdürü bulunduğu anlaşılmakta ise de, söz konusu proje müdürünün davacının görev yaptığı şantiyede bulunup bulunmadığı, bulunmuş ise aralarındaki çalışma ilişkisi netleşmemiştir.
+Mahkemece, öncelikle davalı şirketteki çalışma sistemine ilişkin düzenlemelerin dosya kapsamına dahil edilmesi, sonrasında tanıkların yeniden dinlenilmesi, davacının üstü konumundaki yönetici ile aralarındaki hiyerarşinin netleştirilip, bu yöneticinin davacının çalışma sistemi üzerinde etkili olup olmadığı, aynı yerde çalışıp çalışmadıkları tespit edilmelidir. Şantiye şefinin görev kapsamı, çalışılan dönem itibariyle organizasyon şemasına göre şirketteki yeri ve konumu değerlendirilerek davacının çalışma saatlerini kendisinin belirleyip belirlemediği, emir ve talimat aldığı başka bir amirinin bulunup bulunmadığı belirlenerek sonuca gidilmelidir. Eksik inceleme ile yazılı şekilde karar verilmesi usul ve kanuna aykırı olup bozmayı gerektirmiştir.
+
+3-Öte yandan, taraflar arasında icra inkar tazminatının şartlarının oluşup oluşmadığı da uyuşmazlık konusudur.
+İtirazın iptali davasında borçlunun haksızlığına karar verilmesi halinde ve alacaklının talep etmiş olması şartıyla, borç miktarının Kanunda gösterilen orandan az olmamak kaydıyla icra inkar tazminatına hükmedilir. İcra inkar tazminatına karar verilebilmesi için alacağın belirli ya da belirlenebilir olması gerekir. Ancak, hak tartışmalı ise icra inkar tazminatına hükmedilemez. Alacağın likit olması şartıyla itirazın iptali davası sonunda borçlunun itirazının kısmen kabulü halinde dahi, kabul edilen kısım bakımından icra inkar tazminatına hükmedilmelidir. İcra inkar tazminatı, asıl alacak bakımından söz konusu olur. İşlemiş faiz isteği yönünden icra inkar tazminatına hükmedilmesi mümkün değildir.
+Somut olayda, mahkemece, birleşen itirazın iptali davasına konu kıdem ve ihbar tazminatı taleplerinin likit alacak niteliği bulunmadığı, yargılama sonucu alacak ve hak kazanma olgusu belirlendiği gerekçesiyle, davacının icra ve inkar tazminatı talebinin reddine karar verilmiştir. Oysa, davacı tarafından kıdem ve ihbar tazminatı yönünden, davalının delil olarak sunduğu tazminat tahakkuk formlarındaki miktarlar esas alınarak icra takibi yapılmıştır. Bu sebeple, itirazin iptali davasına konu alacakların likit olmadığından söz edilemez. Bu durumda, davacının icra inkar tazminatı talebinin kabulü gerekirken, yanlış değerlendirme ile reddine karar verilmesi de hatalıdır.
+Sonuç:
+Temyiz olunan kararın yukarıda yazılı sebeplerden BOZULMASINA, peşin alınan temyiz harcının istek halinde ilgiliye iadesine, 31.03.2015 gününde oybirliğiyle karar verildi.
