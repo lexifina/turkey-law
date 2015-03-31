@@ -1,0 +1,8 @@
+8. Hukuk Dairesi 2014/24809 E. , 2015/7294 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+DAVA TÜRÜ : Men'i müdahale-yıkım, tapu iptali ve tescil
+
+1-Hüküm davalı karşı davacı ... vekili tarafından temyiz edilmiştir. Ancak temyiz karar harcı yatırılmış ise de temyiz başvuru harcının yatırıldığına ilişkin dosya çerisinde herhangi bir tahsilât ya da para makbuzu bulunmamaktadır.
+Bu nedenle hükmü temyiz eden davalı-karşı davacı ... vekili, temyiz başvuru harcını yatırmışsa, buna ait tahsilât, saymanlık ya da para makbuzunun bulunarak dosya arasına konulması, temyiz başvuru harcı yatırılmamışsa HUMK'nun 434/3. (HMK'nun 366. maddesi yollamasıyla aynı Kanun'un 344.) maddesi gereğince temyiz başvuru harcını yatırması için muhtıra çıkarılması, verilecek 7 günlük kesin süre içerisinde temyiz başvuru harcının yatırılması, aksi halde temyizden vazgeçmiş sayılacağı hususunun muhtırada belirtilmesi, verilen kesin süre içinde istenen temyiz başvuru harcını tamamlamadığı takdirde Mahkemece başvurunun yapılmamış sayılmasına karar verileceği konusunda aynı biçimde muhtırada uyarı yapılması, tebliğ tarihinden itibaren 7 günlük kesin sürenin dolmasının beklenilmesi, bu konuda 25.01.1985 tarih ve 5/1 sayılı Yargıtay İçtihatları Birleştirme Kararının kapsamının göz önünde bulundurulması,
+2-Dava konusu 1058 parselin ilk tesis tarihinden itibaren tüm tedavülleri ve dayanak belgeleriyle birlikte tapu kaydının Tapu Sicil Müdürlüğü'nden istenilerek dosya içerisine konulması, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın Yerel Mahkemesi’ne GERİ ÇEVRİLMESİNE, 31.03.2015 tarihinde oybirliğiyle karar verildi.
