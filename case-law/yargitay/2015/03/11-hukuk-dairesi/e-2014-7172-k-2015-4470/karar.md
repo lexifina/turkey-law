@@ -1,0 +1,17 @@
+11. Hukuk Dairesi 2014/7172 E. , 2015/4470 K.
+
+"İçtihat Metni"MAHKEMESİ :TİCARET MAHKEMESİ
+
+Taraflar arasında görülen davada İstanbul (Kapatılan) Anadolu 10. Asliye Ticaret Mahkemesi’nce verilen 23/01/2014 tarih ve 2013/154-2014/20 sayılı kararın duruşmalı olarak incelenmesi davacı vekili tarafından istenmiş olup, duruşma için belirlenen 31/03/2015 günü başkaca gelen olmadığı yoklama ile anlaşılıp hazır bulunan davacı vekili Av. .... dinlenildikten sonra duruşmalı işlerin yoğunluğu ve süre darlığından ötürü işin incelenerek karara bağlanması ileriye bırakıldı. Tetkik Hakimi ... tarafından düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, davalının müvekkil şirkette % 12,25 paya sahip olduğunu, 31.12.2009 tarihi itibariyle 1.277.731,97 TL alacakları olduğunu, bilanço ve faaliyet raporları tasdik edilmek suretiyle borcun kabul edildiğini ileri sürerek, anılan miktarın davalıdan tahsilini istemiştir.
+Davalı vekili, davacıya borçları bulunmadığını, davanın zamanaşımına uğradığını savunarak, davanın reddini istemiştir.
+Mahkemece, iddia, savunma, bilirkişi raporu ve dosya kapsamına göre, davacının 1998 yılında 47 adet makbuz ile davalıya borç verdiğini iddia ettiği, en son borç makbuzunun tarihinin 30.12.1998 tarihli olduğu, 818 Sayılı BK'nun 312. maddesi uyarınca bu tarihe 6 haftalık sürenin eklenmesi ile bulunan tarihten, dava tarihi olan 25.10.2010 tarihine kadar BK'nun 125. maddesinde düzenlenen 10 yıllık zamanaşımı süresinin geçtiği gerekçesiyle, davanın zamanaşımı nedeniyle reddine karar verilmiştir.
+Kararı, davacı vekili temyiz etmiştir.
+Dava dosyası içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre, davacı vekilinin tüm temyiz itirazları yerinde değildir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacı vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı bakiye 2,50 TL temyiz ilam harcının temyiz edenden alınmasına, 31/03/2015 tarihinde oyçokluğuyla karar verildi.
+
+KARŞIOY
+
+Dava, mahkemece karz akdine dayalı alacağın tahsili istemi olarak nitelendirilmiş ve olaya uygulanması gereken 818 sayılı BK'nın 312. maddesi uyarınca en son borç makbuzu tarihi esas alınmak suretiyle yine aynı kanunun 125. maddesine dayalı olarak dava tarihi itibariyle 10 yıllık zamanaşımı süresinin dolduğundan bahisle davanın reddine karar verilmiş; karar Daire çoğunluğunca onanmıştır.
+Mahkemece, davalının zamanaşımı def'inin incelenmesi bakımından kanun uygulamasında hataya düşülmüştür. Davaya uygulanması gereken 818 sayılı BK'nın 128. maddesi uyarınca, zamanaşımı, alacağın muaccel olduğu tarihten itibaren başlar. Yine aynı kanunun 312. maddesi, "Geriye verilmesi için, ne bir muayyen vade ne ihbar müddeti ne de istenildiği zaman muacceliyet kesbedeceği mukavele edilmemiş olan bir borç, ilk talepten itibaren altı hafta içinde geri verilmek lazımdır." hükmünü içermekte olup, alacağın muaccel olduğu tarihin tespiti için alacaklının borçludan talepte bulunduğu ilk tarihin tespiti gerekirken, son borç makbuzu üzerinden bu tarihin tespiti yasaya aykırıdır.
+Bu nedenle, mahkeme kararının bu hususa işaretle bozulması gerektiği kanısında olduğumdan, Daire çoğunluğunun onama görüşüne katılmıyorum.
