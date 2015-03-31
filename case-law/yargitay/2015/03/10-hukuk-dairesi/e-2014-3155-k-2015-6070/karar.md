@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2014/3155 E. , 2015/6070 K.
+
+"İçtihat Metni"
+Sosyal Güvenlik Kurumu Başkanlığı adına Av. ... ile ... Metal San. Tic. Ltd. Şti. aralarındaki dava hakkında ... 1. İş Mahkemesinden verilen 31.12.2013 günlü ve 2012/439-2013/911 sayılı hükmün, davacı Kurum avukatı tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Davalı şirket hakkında verilen kararın Ticaret Sicili tarafından bildirilen adrese TK 35. maddeye göre tebliği edildiği, fakat Ticaret Sicili adresinin "...- ... ilçesi A... Mah. D... Sitesi 20. cadde No: 38" adresi olduğu halde, tebligat belgesinde kapı numarasının 3 olarak belirtildiği, hal böyle olunca, gerekçeli kararın davalı şirkete yöntemince tebliğ edilmediği anlaşıldığından, gerekçeli karar yöntemince tebliğ edilerek, dönen tebligat parçası dosya içine konulduktan sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, bu eksiklik giderilip dosya geldikten sonra temyiz itirazlarının incelenmesine, 31.03.2015 gününde oybirliğiyle karar verildi.
