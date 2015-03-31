@@ -1,0 +1,10 @@
+4. Hukuk Dairesi 2015/1472 E. , 2015/3880 K.
+
+"İçtihat Metni" Sulh Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalı ... aleyhine 06/07/2012 gününde verilen dilekçe ile rücuen tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kabulüne dair verilen 23/10/2014 günlü kararın Yargıtay’ca incelenmesi davalı tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+1-Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre davalının aşağıdaki bendin kapsamı dışında kalan temyiz itirazları reddedilmelidir.
+2- Davalının diğer temyizleri yönünden;
+Dava, rücuen tazminat istemine ilişkindir. Mahkemece davanın kabulüne karar verilmiş; hüküm, davalı tarafından temyiz edilmiştir.
+Davacı idare, davalının neden olduğu olayda yaralanan dava dışı polis memuruna 2330 sayılı Yasa gereğince ödediği tazminatın rücuen tahsilini talep etmektedir. Dava konusu tazminat miktarının belirlendiği ... Emniyet Genel Müdürlüğü Nakdi Tazminat Komisyonu’nun 29/09/2010 tarihli kararında, karar tarihindeki en yüksek devlet memuru brüt aylığının (ek gösterge dahil) yüz maaş tutarının iş gücüne engel bulunan her gün için % 1 oranında hesaplanarak ödeme yapıldığı görülmektedir. Oysa zarar haksız eylemin meydana geldiği tarihte gerçekleşmiştir. Davalının sorumluluğu da bu tarihte başladığından tazminatın, haksız eylem tarihindeki veriler esas alınarak belirlenmesi gerekir. Olay tarihinden sonra alınmış karar tarihindeki kıstaslara göre belirlenen tazminatın rücuen tahsiline karar verilmiş olması, usul ve yasaya aykırı olup bozmayı gerektirmiştir.
+SONUÇ: Temyiz olunan kararın, yukarıda (2) nolu bentte gösterilen nedenle BOZULMASINA, bozma nedenine göre öteki temyiz itirazlarının (1) nolu bentte gösterilen nedenle reddine ve peşin alınan harcın istek halinde geri verilmesine 31/03/2015 gününde oybirliğiyle karar verildi.
