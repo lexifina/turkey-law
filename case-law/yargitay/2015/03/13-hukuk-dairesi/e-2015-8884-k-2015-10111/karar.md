@@ -1,0 +1,13 @@
+13. Hukuk Dairesi 2015/8884 E. , 2015/10111 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi(Tüketici Mahkemesi Sıfatıyla)
+
+Taraflar arasındaki alacak davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kabulüne yönelik olarak verilen hükmün süresi içinde davalı avukatınca temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+
+KARAR
+Davacı, davalı bankadan konut kredisi sözleşmesi ile kredi çektiğini ve sonrasında da bu krediyi yapılandırdığını bu işlemler için davalı banka tarafından kendisinden kesinti yapıldığını, bu kesintinin haksız olduğunu ileri sürerek şimdilik 1.300,00TL' nin, kesinti tarihlerinden itibaren işleyecek avans faizi ile birlikte tahsiline karar verilmesini istemiştir. Davacı davasinı ıslah ederek talebini 2.100,00TL'ye çıkarmıştır.
+Davalı davanın reddini dilemiştir.
+Mahkemece davanın kabulü ile, 2.100,00 TL'nin kesinti tarihinden itibaren avans faizi ile davalıdan tahsiline karar verilmiş, hüküm davalı tarafından temyiz edilmiştir.
+1-Dosyadaki yazılara, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere ve özellikle delillerin takdirinde bir isabetsizlik bulunmamasına göre davalının aşağıdaki bendin kapsamı dışında kalan sair temyiz itirazlarının reddi gerekir.
+2-Davacı eldeki dava ile, kendisinden haksız ve hukuka aykırı olarak tahsil edilen miktarın kesinti tarihinden itibaren işleyecek avans faizi ile birlikte davalıdan tahsilini istemiştir. 6098 sayılı B.K.’nun 117.maddesi hükmü uyarınca muaccel bir borcun borçlusu, alacaklının ihtarı ile mütemerrit olur. Dava konusu olayda davacının, davalıyı, dava tarihinden evvel temerrüde düşüren ihtarı söz konusu değildir. Hal böyle olunca, mahkemece, hükmedilen alacağa dava tarihinden itibaren faiz yürütülmesi gerekirken kesinti tarihinden itibaren faize hükmedilmesi usul ve yasaya aykırı olup bozma nedenidir. Ne var ki yapılan bu yanlışlığın giderilmesi yeniden yargılama yapılmasını gerektirmediğinden kararın düzeltilerek onanması usulün 438/7 maddesi gereğidir.
+SONUÇ: Yukarıda birinci bentte açıklanan nedenlerle davalının diğer temyiz itirazlarının reddine, ikinci bentte açıklanan nedenle temyiz olunan hükmün “Açılan davanın KABULÜNE, 2.100,00 TL'nin davalı taraftan alınarak davacı tarafa verilmesine, 1.500,00 TL'ye 05.09.2008 tarihinden itibaren, 600,00 TL'ye 23.09.2009 tarihinden itibaren avans faizi yürütülmesine,” ibarelerinin hükümden çıkarılarak yerine “ Açılan davanın KABULÜNE, 2.100,00 TL'nin dava tarihinden itibaren işleyecek avans faizi ile birlikte davalı taraftan alınarak davacı tarafa verilmesine, ” söz ve rakamlarının yazılmasına, hükmün düzeltilmiş bu şekli ile DÜZELTİLEREK ONANMASINA, peşin alınan harcın istek halinde iadesine, 31/03/2015 gününde oybirliğiyle karar verildi.
