@@ -1,0 +1,14 @@
+20. Hukuk Dairesi 2015/330 E. , 2015/2358 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki davanın yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davalı Hazine vekili tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+
+K A R A R
+
+Davacı vekili, dava dilekçesinde sınırlarını bildirdiği .......... Kasabası Yalı mevkiinde bulunan taşınmazın, tapuda kayıtlı olmadığını, kazandırıcı zamanaşımı zilyedliği yoluyla taşınmaz edinme koşullarının davacı yararına oluştuğunu iddia ederek Medenî Kanunun 713. maddesi hükmüne göre müvekkili adına tescilini istemiştir.
+Mahkemece, davanın kabulüne ve fen bilirkişi ........ tarafından düzenlenen 07/05/2012 tarihli rapor ve ekindeki krokide (A) harfi ile gösterilen 596,26 m² yüzölçümündeki taşınmazın, davacı adına tapuya tesciline karar verilmiş, hüküm davalı Hazine vekili tarafından temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya göre dava, Medenî Kanunun 713. maddesi hükmü uyarınca tapusuz olan taşınmazın tesciline ilişkindir.
+Çekişmeli taşınmazın bulunduğu yerde tesbit tarihinden önce 2896 sayılı Kanuna göre yapılıp, 15.05.1986 - 15.05.1987 tarihleri arasında ilân edilerek kesinleşen orman kadastrosu bulunmaktadır. Daha sonra 3302 sayılı Kanuna göre yapılıp, 25.05.1989 tarihinde kesinleşen aplikasyon ve 2/B madde uygulaması bulunmaktadır.
+Genel arazi kadastrosu işlemi 1956 yılında yapılmış ve kesinleşmiş, dava konusu taşınmaz çalılık niteliğiyle tescil harici bırakılmıştır. Kesinleşme tarihi ile davanın açıldığı tarih arasında 20 yıllık süre geçmiştir.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye, uzman orman ve ziraat bilirkişileri tarafından orman kadastrosu, eski tarihli hava fotoğrafları ve memleket haritasına dayalı olarak yöntemine uygun biçimde yapılan inceleme ve araştırmada, çekişmeli taşınmazın orman sayılmayan yerlerden olduğu anlaşıldığına, eğimi düşük çalılık nitelikli taşınmazların 6831 sayılı Kanunun 1/j. maddesinin karşı anlamından zilyetlikle edinilebilecek yerlerden olduğuna ve adına tescil kararı verilen kişi yararına 3402 sayılı Kanunun 14. maddesinde yazılı kazandırıcı zamanaşımı zilyetliği yoluyla taşınmaz edinme koşullarının oluştuğu belirlenerek yazılı biçimde hüküm kurulmasında bir isabetsizlik bulunmadığına göre, yerinde görülmeyen temyiz itirazlarının reddi ile usûl ve kanuna uygun olan hükmün ONANMASINA, taraflarca 6100 sayılı HMK'nın geçici 3. maddesi atfıyla HUMK'nın 388/4. (HMK m.297/ç) ve HUMK'nın 440/I maddeleri gereğince Yargıtay Daire ilâmının tebliğinden itibaren ilama karşı 15 gün içinde karar düzeltme isteğinde bulunulabileceğine, Harçlar Kanununun değişik 13/j maddesi gereğince harç alınmasına yer olmadığına 31/03/2015 gününde oy birliği ile karar verildi.
