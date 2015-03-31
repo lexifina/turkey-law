@@ -1,0 +1,9 @@
+3. Ceza Dairesi 2014/36510 E. , 2015/11445 K.
+
+"İçtihat Metni"MAHKEMESİ : Sulh Ceza Mahkemesi
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü:
+Sanık hakkında tekerrür hükümlerinin tatbikine karar verilirken, sanığın adli sicil kaydında bulunan ve en ağır cezayı içeren Asliye Ceza Mahkemesinin 25.12.2008 tarihinde kesinleşmiş, 12.12.2006 tarih ve 2006/325 esas-2006/ 575 karar sayılı ilamı ile 6136 sayılı yasanın 13/1 5237 sayılı TCK'nin 62. maddeleri gereğince 10 ay hapis cezasına ilişkin mahkûmiyet hükmünün tekerrüre esas alınması gerekirken, sanığın adli sicil kaydında bulunan Kahramanmaraş 2.Sulh Ceza Mahkemesinin 27.05.2013 tarihinde kesinleşmiş, 31.12.2009 tarih ve 2009/402 esas-2009/1164 karar sayılı ilamı ile 5237 sayılı TCK'nin 86/2-3a,29. maddeleri gereğince hükmolunan 3 ay 22 gün hapis cezasına ilişkin mahkumiyet hükmünün tekerrüre esas alınması,
+Bozmayı gerektirmiş, o yer Cumhuriyet savcısı ve sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı Kanunun 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK’un 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılamayı gerektirmediğinden 1412 sayılı CMUK'un 322. maddesi gereğince, tekerrür hükümlerinin uygulanmasına ilişkin kısmının karar metninden çıkarılarak yerine "... Asliye Ceza Mahkemesinin 25.12.2008 tarihinde kesinleşmiş, 12.12.2006 tarih ve 2006/325 esas-2006/ 575 karar sayılı ilamı ile 6136 sayılı yasanın 13/1 5237 sayılı TCK'nin 62. maddeleri gereğince 10 ay hapis cezasından dolayı sanığın cezasının 5237 sayılı TCK'nin 58/6. maddesi uyarınca mükerrirlere özgü infaz rejimine göre çektirilmesine, cezanın infazından sonra sanık hakkında
+denetimlik serbestlik tedbiri uygulanmasına, ibaresinin eklenmesi suretiyle, hükmün DÜZELTİLEREK ONANMASINA, 31.03.2015 gününde oybirliğiyle karar verildi.
