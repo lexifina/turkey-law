@@ -1,0 +1,12 @@
+20. Hukuk Dairesi 2014/9950 E. , 2015/2324 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki davadan dolayı yerel mahkemece verilen hüküm davacı ... Yönetimi tarafından temyiz edilmekle, dosya incelendi gereği düşünüldü:
+K A R A R
+Temyiz incelemesi yapılabilmesi için;
+1) Davalı ...'ın açık adresinin ilgili dairelerden ve kolluk marifeti ile araştırılarak, adresinin tespiti durumunda bu adresine Tebligat Kanunu hükümlerine göre gerekçeli kararın tebliğe gönderilmesi, adresi hiçbir surette tespit edilmez ise o takdirde Tebligat Kanununun 28. maddesi gereğince ilânen tebligat hususunun düşünülmesi ve gerekli temyiz süresinin beklenmesi;
+2) Mahkeme hükmünün davalılar ... ve ......... mirasçısı, 18/05/1961 doğumlu kızı ............., 25/02/1947 doğumlu oğlu ......... mirasçısı 12/11/1988 doğumlu kızı .............., 01/02/1937 doğumlu kızı .............. mirasçısı 01/01/1956 doğumlu oğlu ..., davalı ... mirasçısı, 01/01/1938 doğumlu oğlu ......... mirasçıları 12/01/1956 doğumlu karısı .............., 10/12/1964 doğumlu oğlu ..., davalı ... mirasçısı 02/02/2000 doğumlu torununun çocuğu ... adına velilerine, 05/07/2929 doğumlu kızı ..., 01/01/1941 doğumlu oğlu ..., davalı ... mirasçısı, 10/04/1960 doğumlu oğlu Halil Kıran mirasçıları, 04/04/1966 doğumlu eşi ....., 10/07/1983 doğumlu oğlu ..., 01/03/1984 doğumlu kızı ..., 20/02/1987 doğumlu kızı ......., davalı ... mirasçısı 05/01/1966 doğumlu kızı ..., davalı ... mirasçısı 01/02/1956 doğumlu kızı ....., 20/06/1967 doğumlu oğlu ... ve davalı ... mirasçılarına tebliğine dair belgenin dosyada bulunmadığı gözlenmiştir.
+Hüküm tebliğ olunmuş ise, tebliğ belgesi; tebliğe çıkarılmış ve parçası bulunamıyor ise, tebliğ tarihi PTT Müdürlüğünden sorularak, alınacak cevap veya mahkemedeki kayıt ve belgeler incelenerek tebliğ tarihi saptanıp, bu konuda düzenlenecek belgenin dosyaya eklenmesi; ancak, tebligat yapılmamış ise, usûlünce davalılar ve mirasçılarına, bu kişiler hayatta olmadıkları takdirde ise tüm mirasçılarına eksiksiz olarak yapılıp; gerekli temyiz süresinin beklenmesi;
+Ayrıca, dava dosyasının 6100 sayılı Kanunun geçici 3. maddesi atfıyla HUMK'nın 433/3. maddesi ve Hukuk Muhakemeleri Kanunu Yönetmeliğine uygun olarak tarih ve işlem sırasına göre düzenlenip, dizi pusulasına bağlandıktan sonra gönderilmesi gerekmektedir.
+SONUÇ: Değinilen eksiklikler giderilmek üzere, dosyanın yerel mahkemeye gönderilmesine 31/03/2015 günü oy birliği ile karar verildi.
