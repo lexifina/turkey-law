@@ -1,0 +1,12 @@
+(Kapatılan) 18. Hukuk Dairesi 2014/16356 E. , 2015/4798 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Dava dilekçesinde, kamulaştırmasız el atma nedenine dayalı olarak ...Mahallesi 269 ada 594 parsel sayılı taşınmaz bedelinin ve ecrimisilin faiz ve masraflarla birlikte davalı taraftan tahsili istenilmiştir. Mahkemece davanın yargı yolu nedeniyle usulden reddine karar verilmiş, hüküm davacı vekili tarafından temyiz edilmiştir.
+
+Y A R G I T A Y K A R A R I
+
+Temyiz isteminin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+Davacı vekili dava dilekçesinde, dava konusu taşınmazın 279 m² lik kısmının yapılan imar çalışması sırasında kamulaştırmaya ayrıldığını ve davalı idare tarafından kamulaştırma işlemi yapılmadan el atıldığını belirterek, kamulaştırmasız el atma nedeniyle taşınmaz ve ecrimisil bedellerinin tahsilini istemiş; mahkemece, idari yargı yerinde görülmesi gerektiğinden davanın usulden reddine karar verilmiştir.
+Dosya içindeki bilgi ve belgelerin incelenmesinden; 04.06.2013 tarihli fen bilirkişi raporunda, dava konusu 269 ada 594 parselin 545 m² iken 200 m² sinin 2820 ada 2 numaralı parsele, 66 m²'sinin düzenleme ortaklık payına ve 279 m² sinin ise kamulaştırmaya ayrıldığı, kamulaştırmaya ayrılan bu bölümün davacı hissesine göre 21,12 m² sinin ana arter niteliğindeki yolda, 72.05 m² sinin ara arter niteliğindeki yolda kaldığı, bilirkişi kurulu raporunun ekindeki resimlerden ise sokağın asfalt kaplı olup araç ve yaya kullanımına açık olduğu ve fiili el atma olgusunun gerçekleştiği anlaşıldığından, kamulaştırmasız el atma nedeniyle tazminat ve ecrimisil davasında adli yargı görevlidir. Dairemizin 2014/17818 E-18799 K sayılı kararı ile incelenen ... 7.Asliye Hukuk Mahkemesi'nin 2012/504 E-2013/191 K. sayılı dosyasında, aynı parsele ilişkin farklı tapu malikinin açmış olduğu kamulaştırmasız el atma davasının yargılaması sırasında alınan bilirkişi raporları ile de fiili el atma olgusunun gerçekleştiği kabul edilmiştir. Bu durumda mahkemece husumetin hangi idareye ait olacağı da gözönünde tutularak işin esası hakkında karar verilmesi gerekirken, yerinde bulunmayan gerekçeyle davanın usulden reddine karar verilmesi doğru görülmemiştir.
+Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA, temyiz peşin harcının istek halinde temyiz edene iadesine, 31.03.2015 gününde oybirliğiyle karar verildi.
