@@ -1,0 +1,11 @@
+16. Hukuk Dairesi 2014/15208 E. , 2015/2995 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ : TAPU İPTALİ VE TESCİL
+KANUN YOLU : TEMYİZ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca duruşmalı olarak incelenmesi istenilmekle; duruşma için belli edilen gün ve saatte temyiz eden davacı ... vekili Avukat ... ile aleyhine temyiz istenilen ... vekili Avukat ... geldiler. Gelenlerin yüzlerine karşı duruşmaya başlandı. Tarafların sözlü açıklamaları dinlendikten sonra duruşmanın bittiği bildirildi. Süresi içinde inceleme raporu ve dosyadaki belgeler okundu. GEREĞİ GÖRÜŞÜLDÜ:
+Davacı ... 30.12.2011 tarihli dava dilekçesi ile ... Köyünde bulunan 255 parsel sayılı taşınmazın 1953 yılında yapılan kadastro sırasında babası adına tespit edildiğini, bu parselin doğu sınırında bulunan ... Deresi ... değiştirmediği halde, daha sonra yapılan kadastro çalışmaları sırasında 255 parsel sayılı taşınmaz ile ... Deresi arasında 1220, 1221, 1222, 1223, 1224 ve 1493 parsel sayılı taşınmazların oluşturulduğunu, bu taşınmazların kendisine ait 255 parsel sayılı taşınmazla tespiti gerekirken yüzölçümünün düşürüldüğünü bildirerek ve Hazineye husumet yönelterek tapu iptali ve tescil istemiyle dava açmıştır. Mahkemece yapılan yargılama sonunda tescil harici olan 1220, 1221 ve 1223 (113 ada 1) parsel sayılı taşınmazlara yönelik davanın ... Asliye Hukuk Mahkemesi'nin 2005/58 Esas, 2009/57 Karar sayılı dosyasının kesin hüküm oluşturması nedeniyle ve diğer taşınmazlara yönelik davanın Hazinenin husumet ehliyetinin bulunmamasından Hukuk Muhakemeleri Kanunu'nun 114 ve 115. maddeleri gereğince usulden reddine karar verilmiş; hüküm, davacı ... vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, Yargıtay duruşması için belirlenen 1.100,00 TL vekalet ücretinin davacı tarafdan alınarak duruşmada kendisini vekille temsil ettiren davalıya verilmesine,
+aşağıda yazılı bakiye temyiz karar harcının temyiz edenden alınmasına,
+31.03.2015 gününde oybirliği ile karar verildi.
