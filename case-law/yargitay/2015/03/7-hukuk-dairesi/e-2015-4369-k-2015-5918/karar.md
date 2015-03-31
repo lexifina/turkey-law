@@ -1,0 +1,7 @@
+7. Hukuk Dairesi 2015/4369 E. , 2015/5918 K.
+
+"İçtihat Metni"İş Mahkemesi
+Dava Türü : Alacak
+
+Taraflar arasındaki dava sonucunda verilen hükmün, Yargıtayca duruşmalı olarak incelenmesi süresi içinde davalı vekili tarafından istenilmekle, duruşma için tebliğ edilen 31.03.2015 günü belirlenen saatte temyiz eden davalı ... vekili Av. ... ile karşı taraftan davacı ... vekili Av. ... geldiler. Gelenlerin huzuru ile duruşmaya başlandı. Duruşmada hazır bulunan tarafların sözlü açıklamaları dinlendi. Duruşmanın bittiği bildirildi. Dosyadaki belgeler incelendi.
+Dosyadaki yazılara, kararın dayandığı delillerle kanuni gerektirici sebeplere ve özellikle mahkemece fazla mesai ücretinin talep kadarı hüküm altına alınıp bilirkişi raporunda hesap edilen fazla mesai ücretinde yapılan hakkaniyet indirim oranı ve davacının talep edebileceği toplam fazla mesai ücretinin ne kadar olduğu konusunda gerekçede ya da hüküm kısmında tespit yapılmamış ise de bu hususun ek dava açılması halinde mahkemece belirlenmesinin mümkün olduğunun anlaşılmasına göre davalı vekilinin yerinde bulunmayan tüm temyiz itirazlarının reddi ile usul ve kanuna uygun olan hükmün ilave bu gerekçe ile ONANMASINA, Yargıtay duruşmasında kendisini vekille temsil ettiren davacı taraf yararına takdir olunan 1.100,00 TL avukatlık ücretinin davalıdan alınarak davacıya verilmesine, aşağıda yazılı temyiz harcının davalıya yükletilmesine, 31/03/2015 gününde oybirliğiyle karar verildi.
