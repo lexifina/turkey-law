@@ -1,0 +1,10 @@
+7. Ceza Dairesi 2014/7029 E. , 2015/13014 K.
+
+"İçtihat Metni"Asliye Ceza Mahkemesi
+SUÇ : 5607 sayılı Kanuna Muhalefet
+HÜKÜM : Sanığın hükümlülüğüne, müsadereye, iadeye
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+1- Hakkında TCK'nun 231 maddesinin uygulanmasını isteyen ve kendisine bildirilen 310 TL kamu zararını gideren sanık hakkında tayin edilen cezaya ilişkin olarak, kasten işlemiş olduğu bir suçtan mahkumiyetinin bulunduğundan bahisle hükmün açıklanmasının geriye bırakılmasına yer olmadığına ve cezanın ertelenmesine yer olmadığına karar verilmiş ise de, sanığın adli sicil kaydında gözüken ilamın 5237 sayılı TCK’nın 142/1-f fıkrasından mahkumiyetine ilişkin olması ve dosya içerisinde bulunan kesinleşme şerhinde suç türünün elektrik hırsızlığı olarak belirtilmesi karşısında, enerji hırsızlığı suçunun 05.07.2012 tarihinde Resmi Gazete'de yayımlanarak yürürlüğe giren 6352 sayılı Kanunun 82.maddesi uyarınca yürürlükten kaldırılarak TCK'nın 163/3.maddesinde yeniden düzenlenmesi ve anılan Kanunun Geçici 2.maddesinin 2.fıkrasında; elektrik enerjisi hakkında hırsızlık suçundan mahkumiyeti bulunan kişinin anılan Kanunun yürürlüğe girdiği tarihten itibaren 6 ay içinde zararı tamamen tazmin etmesi halinde verilen cezanın tüm sonuçlarıyla ortadan kaldırılacağı hükme bağlanmış olması karşısında, sabıka kaydındaki ilamla ilgili olarak uyarlama yargılaması yapılıp yapılmadığı ve sanık tarafından ödeme yapılıp yapılmadığı belirlendikten sonra hükmün açıklanmasının geri bırakılmasının ve ertelemenin yasal koşullarının oluşup oluşmadığının mahkemesince değerlendirilmesinde zorunluluk bulunması,
+2- Sanık hakkında şartları oluşmadığı halde 5607 sayılı yasanın 4/4 maddesi gereği artırım yapılarak fazla cezaya hükmolunması,
+Yasaya aykırı, katılan gümrük idaresi temsilcisi ve sanığın temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün 5320 sayılı Yasa'nın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321.maddesi uyarınca BOZULMASINA, 31.03.2015 günü oybirliğiyle karar verildi.
