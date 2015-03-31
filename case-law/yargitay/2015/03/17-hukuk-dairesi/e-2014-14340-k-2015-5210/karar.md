@@ -1,0 +1,11 @@
+17. Hukuk Dairesi 2014/14340 E. , 2015/5210 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda verilen hükmün duruşmalı olarak temyizen tetkiki davalılar ... ve ... vekilince istenmiş olmakla duruşma için tayin edilen 31.03.2015 Salı günü davacı ... vekili Av. ... geldi. Davalılar tarafından gelen olmadı. Temyiz dilekçesinin süresi içinde verildiği anlaşıldıktan sonra dosya incelendi, gereği düşünüldü:
+-K A R A R-
+Davacı vekili, davalıların işleten, malik ve sürücüsü olduğu aracın müvekkiline çarpması sonucu yaralanmasına neden olduğunu belirterek fazlaya dair hakları saklı kalmak kaydıyla çalışma gücü kaybı nedeniyle 10.000,00.-TL maddi tazminatın ve 100.000,00.-TL manevi tazminatın olay tarihinden itibaren işleyecek yasal faizi ile tahsilini talep etmiş, talebini ıslah dilekçesi ile arttırmıştır.
+Davalı .... ve .... vekili, müvekkillerinin sorumluluğunun bulunmadığını belirterek davanın reddini savunmuştur.
+Davalı ... vekili, müvekkilinin kusurunun bulunmadığını belirterek davanın reddini savunmuştur.
+Mahkemece, Yargıtay 4.Hukuk Dairesi'nin, 26.03.2013 tarih, 2012/6064 Esas, 2013/5548 Karar sayılı ilamına uyularak yapılan yargılama sonucu, davalı sürücünün % 100 oranında kusurlu oluduğu ve davacının % 16 oranında sürekli çalışma gücü kaybının bulunduğu kabul edilerek davanın kısmen kabul kısmen reddi ile davalı çalışma gücü kaybı nedeniyle 55.155,51.-TL maddi tazminatın ve ayrıca 15.000,00.-TL manevi tazminatın olay tarihinden itibaren işleyecek yasal faizi ile tahsiline karar verilmiş; hüküm, davalı .... ve .... vekili tarafından temyiz edilmiştir.
+Dosya içerisindeki bilgi ve belgelere, mahkemece uyulan bozma kararı doğrultusunda inceleme yapılıp hüküm verilmiş olmasına, mahkeme kararının gerekçesinde, dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre davalı .... ve .... vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddiyle usul ve yasaya uygun bulunan hükmün ONANMASINA ve 1.100,00 TL vekalet ücretinin davalılar .... ve ....'den alınarak duruşmada vekille temsil olunan davacıya verilmesine, aşağıda dökümü yazılı 3.594,22 TL kalan onama harcının temyiz eden davalılar .... ve ....'den alınmasına 31.3.2015 gününde oybirliğiyle karar verildi.
