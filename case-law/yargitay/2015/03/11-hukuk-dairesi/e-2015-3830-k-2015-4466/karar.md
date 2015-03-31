@@ -1,0 +1,7 @@
+11. Hukuk Dairesi 2015/3830 E. , 2015/4466 K.
+
+"İçtihat Metni"ASLİYE TİCARET MAHKEMESİ
+
+Tarafla arasındaki davadan dolayı Asliye Ticaret Mahkemesi’nin 30.12.2014 gün ve 2014/888 - 2014/678 sayılı hükmün Yargıtay’ca incelenmesi duruşmalı olarak taraf vekilleri tarafından istenilmekle dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+Her ne kadar Yargıtay'a gönderme formunda mürafaa pullarının tamam olduğu belirtilmişse de, dosya içerisinde yeterli pul bulunmadığı anlaşıldığından, bu eksikliğin giderilmesi için dosyanın mahalline geri çevrilmesi gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenle, mürafaa günü verilebilmesi için pul eksikliğinin giderilmesi için dosyanın mahalli mahkemesine GERİ ÇEVRİLMESİNE, 31.03.2015 tarihinde oybirliğiyle karar verildi.
