@@ -1,0 +1,9 @@
+16. Hukuk Dairesi 2014/16198 E. , 2015/2998 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ : KULLANIM KADASTROSU
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca duruşmalı olarak incelenmesi istenilmekle; duruşma için belli edilen gün ve saatte temyiz eden ... vekili Avukat ... ..... ile aleyhine temyiz istenilen Hazine vekili Avukat ..... ve .... İdaresi vekili Avukat..... geldiler. Gelenlerin yüzlerine karşı duruşmaya başlandı. Tarafların sözlü açıklamaları dinlendikten sonra duruşmanın bittiği bildirildi. Süresi içinde inceleme raporu ve dosyadaki belgeler okundu. GEREĞİ GÖRÜŞÜLDÜ:
+Kullanım kadastrosu sırasında ..... Mahallesi çalışma alanında bulunan 1883 ada 12 parsel sayılı 1.715,05 metrekare yüzölçümündeki taşınmaz, 6831 sayılı Orman Kanunu'nun 2/B maddesi uygulaması ile orman sınırları dışına çıkarılan yerlerden olduğu açıklanarak Hazine adına tespit ve 6.8.2010 tarihinde tescil edilmiş; tutanağın beyanlar hanesinde çekişmeli taşınmazın tamamının eylemli orman olduğu gösterilmiştir. Davacı ..., 14.3.2013 tarihli dava dilekçesi ile beyanlar hanesindeki eylemli orman şerhinin kaldırılması ve çekişmeli taşınmazın kendi kullanımında olduğu yolunda tapu kaydının beyanlar hanesinde şerh verilmesi istemiyle dava açmıştır. Mahkemece yapılan yargılama sonunda davanın reddine karar verilmiş; hüküm, davacı ... vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, Yargıtay duruşması için belirlenen 1.100,00 TL vekalet ücretinin temyiz eden davacıdan alınarak, duruşmada kendisini vekil ile temsil ettiren davalılara verilmesine,
+aşağıda yazılı bakiye temyiz karar harcının temyiz edenden alınmasına, 31.03.2015 gününde oybirliği ile karar verildi.
