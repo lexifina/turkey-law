@@ -1,0 +1,9 @@
+12. Hukuk Dairesi 2015/5916 E. , 2015/7976 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının bozulmasını mutazammın 09.12.2014 tarih, 2014/22805-29918 sayılı daire ilamının müddeti içinde tashihen tetkiki şikayetçi tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Sair karar düzeltme istemleri yerinde değil ise de;
+İİK'nun 134/8. maddesinde; "İhalenin feshini şikayet yolu ile talep eden ilgili, vaki yolsuzluk neticesinde kendi menfaatlerinin muhtel olduğunu ispata mecburdur" düzenlemesi yer almaktadır.
+Somut olayda, ihalesinin feshi istenen 400.000 TL muhammen bedelli taşınmazın 421.100 TL'ye satıldığı ve dolayısıyla satış bedelinin taşınmazın muhammen bedelinin üzerinde olduğu anlaşılmaktadır. Yerleşik Yargıtay uygulamasına göre satış bedelinin muhammen bedelin yüzde yüzünün üstünde olması halinde zarar unsuru oluşmayacağından, ihalede zarar unsurunun gerçekleşmediğinin kabulü gerekir. Bu durumda haciz alacaklısı şikayetçinin, ihalenin feshi istemi zarar unsuru yokluğu nedeniyle ve işin esasına girilmeden reddedileceğinden aleyhine ihale bedelinin %10'u oranında para cezasına hükmedilmemesi gerekmekte olup, mahkeme kararının bu nedenle onanması gerekirken, Dairemizce, mehkemece para cezasına hükmedilmesine ilişkin 09.12.2014 tarih, 2014/22805-29918 E., K. sayılı bozma ilamının kaldırılmasına ve mahkeme kararının onanmasına karar vermek gerekmiştir.
+SONUÇ : Şikayetçinin karar düzeltme isteminin kısmen kabulü ile Dairemizin 09.12.2014 tarih ve 2014/22805 E.-29918 K. sayılı bozma ilamının kaldırılarak, kararın düzeltilmiş bu şekliyle İİK'nun 366. ve HUMK’nun 438. maddeleri uyarınca (ONANMASINA), 31/03/2015 gününde oybirliğiyle karar verildi.
