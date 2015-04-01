@@ -1,0 +1,10 @@
+7. Ceza Dairesi 2014/5649 E. , 2015/13594 K.
+
+"İçtihat Metni"MAHKEMESİ : Asliye Ceza Mahkemesi
+SUÇ : 5607 sayılı Yasa'ya aykırılık
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+1- Hükmün açıklanmasının geriye bırakılması müessesesinden yararlanmak istediğini beyan eden sanığın, dosyada ... tarafından düzenlenmiş Kaçak Eşyaya Mahsus Tespit Varakası bulunmadığından zarardan haberdar olmadığı da nazara alınarak, kaçakçılık suçlarında yasal olmayan yollardan yurda getirilen veya yurt içinde alım satıma konu edilen eşyanın, ithalinde öngörülen ... vergileri ile diğer eş etkili vergiler ve mali yüklerin ödenmemesi nedeniyle, yoksun kalınan miktarın kamu zararı olduğu ve bu zararın ödenmesi için süre verilerek sonucuna göre gerektiğinde CMK'nun 231/9. maddesi de gözetilerek bir karar verilmesi gerekirken, bu zararı ödemediğinden bahisle ve başka bir gerekçe de gösterilmeden 5271 sayılı CMUK.nun 231.maddesi gereğince hükmün açıklanmasının geri bırakılmasına yer olmadığına karar verilmesi,
+2- Hükümden önce 01/03/2008 gün ve 26803 sayılı Resmi Gazete'de yayımlanarak aynı gün yürürlüğe giren 5739 sayılı Yasa'nın 5. maddesi ile yapılan değişiklikle, 5237 sayılı TCK.nun 50/6. madde ve fıkrasında yer alan "yaptırım" ibaresinin "tedbir" olarak değiştirilip, 5275 sayılı Yasa'nın 106. maddesinin 4. ve 9. fıkralarının yeniden düzenlenip, 10. fıkrasının da yürürlükten kaldırılması karşısında, hükümde infaz yetkisini kısıtlayacak şekilde "ödenmeyen adli para cezasının 5275 sayılı Kanun hükümlerine göre hapse çevrilerek infazına" karar verilmesi,
+3- Suça konu eşyaların 5607 sayılı yasanın 13. maddesi yollaması ile TCK'nın 54/1. maddesi gereğince müsaderesine hükmedilmesi gerekirken kararda yazılı şekilde 5607 sayılı Yasa'nın 12. maddesinin gösterilmesi,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün 5320 sayılı Yasa'nın 8/1.maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321.maddesi uyarınca isteme aykırı olarak BOZULMASINA, 01.04.2015 tarihinde oybirliğiyle karar verildi.
