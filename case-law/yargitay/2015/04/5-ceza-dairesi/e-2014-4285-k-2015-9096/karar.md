@@ -1,0 +1,10 @@
+5. Ceza Dairesi 2014/4285 E. , 2015/9096 K.
+
+"İçtihat Metni"Tebliğname No : 5 - 2012/47681
+MAHKEMESİ : İzmir 5. Ağır Ceza Mahkemesi
+TARİHİ : 10/06/2009
+NUMARASI : 2004/417 Esas, 2009/137 Karar
+SUÇ : Zimmet, denetim görevini ihmal ederek zimmete neden olmak, görevi ihmal, görevi kötüye kullanma, 1163 sayılı Kanuna muhalefet
+
+İlk derece mahkemesince verilen hükümler temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Sanık Ş.. M.. hakkında zimmet suçundan iddianame ile kamu davası açıldığı, 3628 sayılı Yasanın 17 ve 18. maddelerine göre Hazinenin bu suçun zarar göreni olduğu, 1163 sayılı Kooperatifler Kanununun Ek 2/son maddesi gereğince ilgili Bakanlığın kooperatifler ve üst kuruluşlarının yönetim ve denetim kurulu üyeleri ile memurları hakkında görevlerine ilişkin olarak işledikleri suçlardan dolayı açılan kamu davalarına katılma talebinde bulunma hakkına sahip olduğu, bu itibarla CMK'nın 234/1-b maddesi gereğince kovuşturma evresinde sahip oldukları davaya katılma ve öteki haklarını kullanabilmesi için Maliye Bakanlığı Baş Hukuk Müşavirliği ve Muhakemat Genel Müdürlüğü ile Çevre ve Şehircilik Bakanlığının duruşmadan haberdar edilmesi gerektiği, diğer yandan aynı Kanunun 260/1. maddesine göre de kamu davasından haberdar edilmemiş bulunup da katılan sıfatını alabilecek surette suçtan zarar görmüş olanların kanun yollarına başvurma haklarının bulunduğu gözetilerek hükmün bildirilmesinin gerektiği ve ancak dosyada, adı geçen Bakanlıkların duruşmadan haberdar edildiğine ilişkin bilgi ve belgeye rastlanmadığının anlaşılması karşısında; evvela davanın ilgili Bakanlıklara haber verildiğini, hükmün bu kurumlara tebliğ edildiğini gösteren bilgi ve belgeler var ise dosya içine konulması, aksi halde anılan tebligat noksanlıklarının giderilmesi ile tebellüğ belgelerinin ve verildiği takdirde temyiz ve cevap dilekçelerinin eklenmesinden, hükmün temyiz edilmesi halinde ise bu konuda ek tebliğname düzenlendikten sonra iade edilmek üzere esası incelenmeyen dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 01/04/2015 tarihinde oybirliğiyle karar verildi.
