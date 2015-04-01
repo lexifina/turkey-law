@@ -1,0 +1,11 @@
+16. Hukuk Dairesi 2015/4042 E. , 2015/3132 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Dairemizin 25.09.2014 tarihli geri çevirme kararının gerekleri tam olarak yerine getirilmemiştir.
+1- Dava konusu 592 ada 5 sayılı parselin geldileri olan 395 ada 5, 398 ada 1, 413 ada 3, 4 ve 6 ile 3590 parsel sayılı taşınmazların tedavüllü tapu kayıtlarının (kütük sayfalarının) ve kadastral paftasının teminiyle, kadastro çalışmaları sırasında ne olarak tespit edildiği, tescil harici bırakılmışsa neden tescil harici bırakıldığı ile ihdasen tescil öncesi niteliklerinin araştırılması,
+2- Çekişmeli 395 ada 5, 398 ada 1, 413 ada 3, 4 ve 6 ile 3590 parsel sayılı taşınmazların kadastral pafta ile imar paftasının çakıştırmalı krokisinin temin edilmesi,
+3- Çekişmeli 592 ada 5 parsel sayılı taşınmazın ilk tesisinden itibaren tedavüllü tapu kayıtlarının (geldi ve gitti kayıtları denetlenebilir şekilde kütük sayfalarının) ve dayanakları olan imar uygulamasına ilişkin belgelerin (Belediye Encümen Kararları, şuyulandırma cetvelleri, vs) ile 592 ada 5 sayılı imar parselini oluşturan ihdas parsellerinden 395 ada 5, 398 ada 1, 413 ada 3, 4 ve 6 ile 3590 parsel sayılı taşınmazların Hazine adına ihdaslara ilişkin tescil bildirimlerinin (beyannamelerin) dayanaklarıyla birlikte getirtilerek dosya içine konulması,
+4- 592 ada 5 parsel sayılı taşınmaz hakkında düzenlenen (1999, 2007 ve 2009 tarihlerinde) onaylı imar planlarının kesinleşip kesinleşmediğinin araştırılması,
+5- Çekişme konusu 592 ada 5 parsel sayılı taşınmazın her bir imar uygulaması ayrı ayrı gösterilmek suretiyle kadastral pafta ile çakıştırılmış krokinin teminiyle evraka eklenmesi, geri çevirme kararı gereklerinin ve gelen cevabi yazıların ilgili Hakim tarafından titizlikle kontrol edilmesi, gerekirse gelen cevaplardaki çelişkinin giderilmesi için ilgili yerlere yeniden müzekkere yazılması, geri çevirme kararının gerekleri tam olarak yerine getirildikten sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 01.04.2015 gününde oybirliğiyle karar verildi.
