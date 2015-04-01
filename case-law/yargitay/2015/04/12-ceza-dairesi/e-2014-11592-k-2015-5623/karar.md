@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2014/11592 E. , 2015/5623 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle yaralama
+Hüküm : TCK'nın 89/4, 62, 50/1-a, 52, 52/4, 53/6. maddeleri gereğince mahkûmiyet
+
+Taksirle yaralama suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafiinin bir nedene dayanmayan sair temyiz itirazlarının reddine, ancak;
+5320 sayılı Kanunun 5560 sayılı kanunla değişik 13. maddesinin "Ceza Muhakemesi Kanunu gereğince soruşturma ve kovuşturma makamlarının istemi üzerine baro tarafından görevlendirilen müdafii ve vekile, avukatlık ücret tarifesinden ayrı olarak, Türkiye Barolar Birliğinin görüşü de alınarak ...Bakanlıkları tarafından birlikte tespit edilecek ücret, ... Bakanlığı bütçesinde bu amaçla yer alan ödenekten ödenir. Bu ücret, yargılama giderlerinden sayılır" yönündeki açık hükmü karşısında mağdur ... vekilinin CMK'nın 239. maddesi uyarınca baro tarafından atanmış olması nedeniyle, bu miktarın sanıktan yargılama gideri olarak tahsili gerektiğinin gözetilmeyerek, mağdur lehine vekalet ücretine hükmedilmesi,
+Kanuna aykırı olup, hükmün bu nedenle 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA; ancak, yeniden yargılamayı gerektirmeyen bu hususta, aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden; hüküm fıkrasından katılan ...'a yönelik vekalet ücretine ilişkin bendinin çıkartılması ve hükmün yargılama giderleriyle ilgili bendine "gideri olmak üzere toplam 343,57 TL" ibaresinin çıkartılarak yerine "ve 310 TL zorunlu vekil ücreti olmak üzere toplam 653,57 TL " ibaresinin getirilmesi suretiyle, sair yönleri usul ve kanuna uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 01.04.2015 tarihinde oybirliğiyle karar verildi.
