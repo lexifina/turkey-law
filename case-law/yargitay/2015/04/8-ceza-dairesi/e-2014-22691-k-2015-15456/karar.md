@@ -1,0 +1,9 @@
+8. Ceza Dairesi 2014/22691 E. , 2015/15456 K.
+
+"İçtihat Metni"Asliye Ceza Mahkemesi
+SUÇ : 6136 sayılı Yasaya aykırılık
+HÜKÜM : Hükümlülük ve müsadere
+
+Gereği görüşülüp düşünüldü:
+Dosyada mevcut ekspertiz raporu içeriğinde, namlusu içerisinde katı cisim atmasına engel olabilecek herhangi bir tahdit parçası bulunmayan yivsiz-setsiz kaval namluya sahip kalem tipi tabancanın mevcut durumu itibariyle bilinen çaptaki ateşli silah fişeklerini istimale elverişli olmadığı ancak kaval bir namluya sahip olması nedeniyle çapına uygun özel nitelikteki fişekleri istimale uygun olduğunun belirtilmesi ve olayda özel nitelikte fişek ele geçmemiş olması karşısında; dava konusu tabancanın marka, model ve üretim yılı tespit edilerek Bilim, Sanayi ve Teknoloji Bakanlığından marka, model ve üretim yılı itibariyle bu silahların mevcut haliyle üretilmesine izin verilip verilmediği sorulup, bu silahların üretim şeması getirtilip, üretim şemasının temin edile- memesi halinde ise suça konu silahın fotoğrafları, varsa faturası ve dosyadaki Polis Kriminal Raporu eklenip üretici firmadan silahın mevcut şekli ile imal edilip edilmediği, izne uygun imalattan sonra namlu ve gaz ayırıcı parça üzerinde mermi çekirdeği geçişine imkan verecek şekilde tadilat yapılıp yapılmadığı sorulup dosya kül halinde Adli Tıp Kurumu'na gönderilerek silahın üretim izni verilen orjinal haline göre bilye geçişine imkan verecek şekilde tadil edilip edilmediğine dair alınacak bir rapor ile 6136 sayılı Yasa kapsamında kalıp kalmadığı hususu kesin olarak saptandıktan sonra sonucuna göre sanığın hukuki durumunun tayin ve takdiri gerektiği gözetilmeden, eksik araştırma ile yazılı biçimde hüküm kurulması,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş ol- duğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nun 321. madde gereğince (BOZULMASINA), 01.04.2015 gününde oybirliğiyle karar verildi.
