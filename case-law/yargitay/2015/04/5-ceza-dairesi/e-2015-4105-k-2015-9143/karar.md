@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2015/4105 E. , 2015/9143 K.
+
+"İçtihat Metni"Tebliğname No : 5 - 2014/381856
+
+Nitelikli hırsızlık, konut dokunulmazlığını ihlal etme ve mala zarar verme suçlarından sanık E.. M.. ve suç ortaklarının yapılan yargılanmaları sırasında; Gölcük 1. Asliye Ceza Mahkemesiyle Küçükçekmece 1. Asliye Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine, her iki mahkemenin dava dosyaları arasında sanıkları ve suçları yönünden şahsi, hukuki ve fiili irtibat bulunduğu anlaşılmakla, davaların birlikte yürütülmesinde yarar görüldüğünden, Küçükçekmece 1. Asliye Ceza Mahkemesinin 2008/53 Esas sayılı dava dosyası ile Gölcük 1. Asliye Ceza Mahkemesinin 2008/98 Esas sayılı dava dosyalarının BİRLEŞTİRİLMESİNE, davanın Küçükçekmece 1. Asliye Ceza Mahkemesinin 2008/53 Esas sayılı dosyası üzerinden yürütülmesine, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 01/04/2015 tarihinde oybirliğiyle karar verildi.
