@@ -1,0 +1,6 @@
+1. Ceza Dairesi 2014/719 E. , 2015/1937 K.
+
+"İçtihat Metni"MAHKEMESİ : İzmir 1. Ağır Ceza Mahkemesi
+SUÇ : Öz kardeşini kasten öldürmeye teşebbüs
+
+Toplanan deliller karar yerinde incelenip, sanık R.. K..'un mağdur kardeşi H.. K..'u kasten öldürmeye teşebbüs suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suç niteliği tayin, takdire ve tahrike ilişen cezayı azaltıcı sebeplerin nitelik ve derecesi takdir kılınmış, savunması inandırıcı gerekçelerle değerlendirilip kısmen reddedilmiş, incelenen dosyaya göre verilen hükümde düzeltme nedeni dışında isabetsizlik görülmemiş olduğundan, sanık müdafiinin suç niteliğine yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle, verilen cezada TCK'nun 29. maddesi uyarınca uygulama yapılırken indirim oranının yanlış yazılması yasaya aykırı ise de, bu husus yeniden yargılama yapmayı gerektirmediğinden, CMUK'nun 322. maddesinin tanıdığı yetkiye dayanılarak; TCK'nun 29. maddesinin uygulandığı bölümdeki “1/3 oranında indirim yapılarak" ibaresinin, “2/3 oranında indirim yapılarak” olarak değiştirilmesine karar verilmek suretiyle DÜZELTİLEN hükmün tebliğnamedeki düşünce gibi (ONANMASINA), 0l /04 /2015 gününde oybirliği ile karar verildi.
