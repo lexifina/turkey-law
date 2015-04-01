@@ -1,0 +1,5 @@
+15. Ceza Dairesi 2015/7333 E. , 2015/22910 K.
+
+"İçtihat Metni"
+Nitelikli dolandırıcılık suçundan sanık ...'in hakkında yapılan yargılama sonunda ... Asliye Ceza Mahkemesinin 26.09.2013 tarih, 2013/1008 değişik iş sayılı kararı ile gelen dosya Dairemizin 05.05.2014 tarih ve 2014/5113 Esas, 2014/8661 Karar sayılı ilamındaki maddi hatanın düzeltilmesi talebi üzerine Yargıtay Cumhuriyet Başsavcılığının 2014/65892 sayılı tebliğnamesi ile daireye gelmekle incelenerek gereği düşünüldü:
+Dairemizin 05.05.2014 tarih ve 2014/5113 Esas, 2014/8661 Karar sayılı ilamının gereği düşünüldü kısmında "...Ağır Ceza Mahkemesi'nin 26.09.2013 tarih ve 2013/1008 d.iş" yazılmakla maddi hatanın yapıldığı anlaşılmakla, 5560 Sayılı Kanunun 29. maddesi ile değişik 5320 sayılı Kanunun 8. maddesinin 1. fıkrası gereğince düzeltilmesi mümkün görüldüğünden, ilamın gereği düşünüldü kısmında "...Ağır Ceza Mahkemesi'nin 15.08.2013 tarih ve 2013/923 d.iş" olarak düzeltilmesine, dosyanın mahalline gönderilmesi için Yargıtay C. Başsavcılığına TEVDİİNE, 01.04.2015 tarihinde oybirliğiyle karar verildi.
