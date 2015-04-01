@@ -1,0 +1,7 @@
+13. Ceza Dairesi 2015/6608 E. , 2015/6003 K.
+
+"İçtihat Metni"Hırsızlık ve konut dokunulmazlığını ihlal suçundan sanık ... hakkında yapılan duruşma sonunda; hırsızlık suçundan TCK’nun 141/1,31/3,62 maddeleri uygulanmak suretiyle 11 ay 20 gün süreyle mahkumiyetine ilişkin Mahkemesince verilen hükmün sanık müdafiinin temyizi üzerine Dairemizin 11.12.2013 tarih ve 2012/24936-2013/39055 sayılı ilamı ile sanığın eyleminin TCK’nun 142/1-b maddesine uyduğu halde aynı Yasanın 141/1 maddesi ile uygulama yapılması aleyhe temyiz olmadığından eleştirerek Onanması yönündeki kararına karşı, Yargıtay Cumhuriyet Başsavcılığının 11.03.2015 tarih ve 2015/21045 sayılı yazısı ile sanık hakkında hükmedilen kısa süreli hapis cezasının TCK'nun 50/3.maddesinde yazılı tedbirlere çevrilmesi gerektiği belirtilerek kararın Bozulması yönünde itiraz talebinde bulunulması üzerine dosya Dairemize gönderilmekle okunarak gereği görüşülüp düşünüldü:
+
+TÜRK MİLLETİ ADINA
+
+Dairemizin anılan kararında usul ve yasaya aykırı bir yön bulunmaması nedeniyle Yargıtay C.Başsavcılığının 11.03.2015 tarih ve 2015/21045 sayılı itiraz istemi yerinde görülmemiş olduğundan itirazın REDDİ ile 5271 sayılı CMK’nun 308/2.fıkrası uyarınca Dairemizin 11.12.2013 tarih ve 2012/24936-2013/39055 sayılı Onama kararı ile ilgili itirazı incelemek üzere dosyanın Yargıtay Ceza Genel Kuruluna GÖNDERİLMESİNE, 01.04.2015 gününde oybirliğiyle karar verildi.
