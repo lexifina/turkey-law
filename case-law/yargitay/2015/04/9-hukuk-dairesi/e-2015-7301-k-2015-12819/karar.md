@@ -1,0 +1,30 @@
+9. Hukuk Dairesi 2015/7301 E. , 2015/12819 K.
+
+"İçtihat Metni"MAHKEMESİ : ...İŞ MAHKEMESİ
+DAVA : Davacı, kıdem tazminatı ile yıllık izin ücreti, fazla mesai ücreti, genel tatil ücreti, ücret alacağı, prim alacaklarının ödetilmesine karar verilmesini istemiştir.
+Yerel mahkemece, davanın kısmen kabulüne karar verilmiştir.
+Hüküm süresi içinde davalı avukatı tarafından temyiz edilmiş olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten sonra dosya incelendi, gereği konuşulup düşünüldü:
+
+A)Davacı İsteminin Özeti:
+Davacı vekili 16/12/2009 tarihli dava dilekçesinde özetle; müvekkilinin davalı işyerinde 03/04/2003 tarihinde... pazarlamacısı olarak çalışmaya başladığını, müvekkilinin 18/09/2007 tarihinde iş akdine haklı nedenle 4857 sayılı İş Kanununun 24/2 maddesi gereğince feshettiğini, davalı işverenlikçe maaşlarını tam ve zamanında alamadığını fazla çalışma ve tatil günlerinde yaptığı çalışmalarının karşılığını alamadığını, ... İş Mahkemesinin 2007/131 E. 2009/240 K. sayılı dosyası ile dava açıldığını, söz konusu davada bilirkişi ücreti yatırılamadığından reddedildiğini, müvekkilinin mağduriyetinin giderilmesi için mahkememizde yeniden dava açtıklarını beyanla kıdem tazminatı ve ödenmeyen işçilik alacaklarının davalıdan tahsiline karar verilmesini talep etmiştir.
+B)Davalı Cevabının Özeti:
+Davalı vekili dilekçesinde; davacının davalı şirkette ... olarak tabir edilen ahşap inşaat malzemesi pazarlama departmanında çalışan bir personel olduğunu, bu bölümün uzman olmadığı bir bölüm olduğunu, müvekkili şirketin bu konuda bir bölüm açmak istediğini ancak çalışanların deneyimsiz ve özellikle davacının performansının yetersiz olması sebebi ile başarılı olunamadığını, bu departmanda yıllık bakıldığında şirketin zarar ettiğinin görüldüğünü beyanla davacının iddialarının hukuki dayanağının olmadığını, davacının masraflar çıktıktan sonra sattığı ürünlerden elde edilen kardan pay alma şeklinde bir ücretle çalışıyorken son iki yıldır çalıştığı departmanın kar edememesi, davacının aldığı çekleri kontrol etmeden alması, zamlı maaşını da yetersiz bularak istifa dilekçesi verdiği, davaya konu edilen kalemlerin hiç birinde alacağı bulunmadığını beyanla açılan davanın reddine karar verilmesini savunmuştur.
+C) Mahkemenin ilk kararı dairemizin 2012/36867 esas, 2014/30284 karar sayılı ilamı ile özetle ve sonuç olarak "Mahkemece 2009 yılında açılan iş bu davada, 25/04/2012 tarihli oturumda, aynen “1-Davacı vekiline beyanda bulunması için iki haftalık süre verilmesine,
+2-Davacı tarafa tarafından iki haftalık sürede 500,00 TL bilirkişi ücreti yatırıldığında dosyanın mahkememizce resen seçilecek iki kişilik iş güvenliği uzmanı kusur bilirkişilerine tevdiine,
+3-Davacı tarafça bundan sonraki yargılama sırasında kullanılmak üzere iki haftalık kesin süre içerisinde 500 TL gider avansı yatırılmasına
+4-Dosyanın resen seçilecek hesap bilirkişisisine tevdiine, (bir hukukçu bir muhasebeci) 250,00 şer TL bilirkişi ücreti ile bilirkişi tebliğ ücretinin avanstan karşılanmasına”
+şeklinde ara karar oluşturulmuş ve dava 26/09/2012 tarihinde “ açılan davanın gider avansı yatırılmadığı gerekçesi ile reddedilmiş, gerekçeli kararda bilirkişi ücreti yatırılmadığı ve davacının talebinde belirtilen miktarların doğruluğu tespit edilemediği, bu süreçte davasını ispatlayamadığından davacının davasının reddine karar verildiği anlaşılmıştır.
+Öncelikle redde dayanak 25/04/2012 tarihli oturumun 2 numaralı ara kararının ne için oluşturulduğu anlaşılamamıştır.
+1086 sayılı Yasa döneminde açılan iş bu davada yargılama sırasında yürürlüğe giren 6100 sayılı HMK uyarınca yatırttırılması istenen gider avansının ne olduğu mahkemenin ara kararında açıkça belirtilmemiştir.
+Ayrıca dosyanın neden tekrar bilirkişiye sevkedildiğinin gerekçeleri de açıklanmadığı gibi dosyada alınan 21/10/2012 tarihli bilirkişi raporuna neden itibar edilmediğinin gerekçesi açıklanmamış, ara kararlarının yerine getirilmemesinin yaptırımları da belirtilmemiştir.
+Mahkemece usulüne uygun olarak oluşturulmayan yaptırım ve ihtarat içermeyen ara kararına dayanarak davanın reddi hatalıdır.
+Mahkemece tüm dosya kapsamı bir değerlendirmeye tabi tutularak ek bilirkişi raporu gerekirse buna ilişkin HMK’nın 273. maddesi de dikkate alınarak ara kararı oluşturulup davalı vekilinin “kesin hüküm” savunması da değerlendirilerek sonuca gidilmelidir."gerekçeleriyle bozulmuştur.
+Mahkeme kararında özetle; bozma ilamına uyulduğunu, dosyanın ek rapora gönderilmesine gerek görülmediğini, davacının iddası gibi davacının davalı işyerinde çalıştığı dönemde oluşan fazla mesai,yıllık izin, ücret alacakları ödenmediğinden ayrıca sigorta primleri alınan maaşdan gösterilmediğinden davalının feshinin yerinde görülmediği gerekçesiyle davanın kısmen kabul kısmen reddi ile ,davacının kıdem, ücret, yıllık izin, fazla mesai, prim ve genel tatil alacaklarının kabulüne, fazlaya ilişkin hakların saklı tutulmasına karar vermiştir.
+D) Temyiz:
+Kararı davalı temyiz etmiştir.
+E) Gerekçe:
+Dairemizin 2012/36867 esas 2014/30284 karar sayılı bozma ilamında; davalının kesin hüküm savunmasının değerlendirilmesine temas edildiği,ancak mahkemenin davalının kesin hüküm savunması doğrultusunda bir değerlendirme yapmadan karar verdiği anlaşılmaktadır.
+Davacı işçinin aynı çalışma dönemi için aynı taleplerle aynı davalı hakkında ...İş Mahkemesi'nin 2007/131 esas ve 2009/240 karar sayılı dosyası ile 26/09/2007 tarihinde dava açtığı, mahkemenin; "12/02/2009 tarihli celsede verilen kesin süre içinde bilirkişi ücretleri yatırılmadığından ispatlanamayan davanın reddine" gerekçesiyle davayı esastan reddetmesi ve 03.06.2009 tarihinde hükmün kesinleştiği gözetilmeksizin;
+Yerel mahkemece HMK'nın 114.maddesinin 1.fıkrası,(i)bendi gereğince davanın kesin hüküm nedeniyle dava şartı yokluğundan reddi gerekirken yazılı şekilde kabulü hatalı olup, bozmayı gerektirmiştir.
+F) Sonuç:
+Temyiz olunan kararın, yukarıda yazılı sebeplerden dolayı BOZULMASINA, peşin alınan temyiz harcının istek halinde ilgiliye iadesine 01.04.2015 tarihinde oybirliğiyle karar verildi.
