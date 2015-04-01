@@ -1,0 +1,9 @@
+8. Ceza Dairesi 2014/21876 E. , 2015/15444 K.
+
+"İçtihat Metni"Asliye Ceza Mahkemesi
+SUÇ : Banka veya kredi kartlarının kötüye kullanılması
+HÜKÜM : Hükümlülük
+
+Gereği görüşülüp düşünüldü:
+Oluşa ve tüm dosya kapsamına göre; mağdura ait kredi kartı bilgileriyle Antalya ili Muratpaşa ilçesinde internet üzerinden sanal ürünler alınarak alışverilerin gerçekleştiği, sanığın alınan beyanlarında, 2010 yılı Ekim ayı başlarında gittigidiyor.com isimli site adına aradığını söyleyen bir kadının 279 TL harcama yapıp yapmadığını sorarak onay istediğini, kendisinin onay vermediğini, şüphelendiğinden Garanti Bankasındaki hesabını kapattığını, ...com isimli sitede bulunan "..." isimli üyelik hesabına kullanıcı adı ve şifresiyle girmek istediğini ancak giremediğini, bunun üzerine gittigidiyor.com isimli sitede ki üyeliğini iptal ettiğini, şifresini ve kullanıcı adını kimseye vermediğini, atılı suçu inkar etmesi karşısında; sanığın beyanlarının teyidi bakımından, sanığın ...com isimli siteden aranıp aranmadığı, alışveriş hesabını ve bankadaki hesabını kapatıp kapatmadığı, tarih ve saatide sorularak, gittigidiyor.com isimli sitede bulunan "..." isimli üyelik hesabına ait kullanıcı adı ve şifresinin değiştirilip değiştirilmediği, değiştirilmişse tarih ve saati ile hangi IP nolu bilgisayardan değişikliğin yapıldığı tespiti yapılarak, sanık dışındaki kişilerinde sanığa ait kullanıcı adı ve şifreyi ele geçirerek bu işlemleri yapabilme ihtimalinin bulunup bulunmadığı belirlendikten sonra karar verilmesi gerektiği gözetilmeden yazılı şekilde hüküm kurulması,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi gereğince (BOZULMASINA), 01.04.2015 gününde oybirliğiyle karar verildi.
