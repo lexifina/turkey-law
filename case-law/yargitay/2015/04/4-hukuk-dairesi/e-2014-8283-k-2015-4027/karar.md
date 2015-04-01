@@ -1,0 +1,6 @@
+4. Hukuk Dairesi 2014/8283 E. , 2015/4027 K.
+
+"İçtihat Metni"Asliye Hukuk Mahkemesi
+
+Davacı-karşı davalı ... vekili Avukat ... tarafından, davalı-karşı davacı... aleyhine 20/09/2012 gününde verilen dilekçe ile manevi tazminat istenmesi üzerine ve davalı-karşı davacı ... vekili Avukat ... tarafından davacı-karşı davalı ... aleyhine 19/10/2012 günlü dilekçe ile manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne, karşı davanın reddine dair verilen 27/03/2014 günlü kararın Yargıtay’ca incelenmesi davalı-karşı davacı vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik görülmemesine, özellikle; Askeri Yargıtay'ın 25/09/2013 tarih, 2013/1121 esas ve 2013/1095 karar sayılı ilamı ile verilen bozma kararı gözetildiğinde, yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve yasaya uygun olan kararın ONANMASINA ve aşağıda yazılı onama harcının temyiz edene yükletilmesine 01/04/2015 gününde oybirliğiyle karar verildi.
