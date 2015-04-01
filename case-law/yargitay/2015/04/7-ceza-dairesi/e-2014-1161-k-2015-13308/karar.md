@@ -1,0 +1,8 @@
+7. Ceza Dairesi 2014/1161 E. , 2015/13308 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : 4926 sayılı kanuna muhalefet
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Sanıkların üzerlerine atılı kaçakçılık suçu yönünden henüz tefrik kararı verilmeden önce, ...Ağır Ceza Mahkemesi'nin 2006/14 E. sayılı dosyasının 30.01.2006 tarihli tensip tutanağı ile...Müdürlüğü'ne davetiye tebliğine karar verildiği, yine, anılan mahkemenin 2012/65 E. sayılı dosyasının 15.03.2012 tarihli tensip tutanağı ile hangi kurum olduğu açıkça belirtilmeksizin katılan kurum vekiline Yargıtay ilamı ekli davetiye tebliğine karar verildiği, her iki tebligata ilişkin mazbatanın aslı ya da onaylı örneklerinin dosya içerisinde bulunmadığı, tefrikten sonra ise dosyanın yine aynı mahkemenin 2013/16 E. sırasına kaydedilerek katılmasına karar verilen ... vekiline ya da ... herhangi bir tebligat yapılmadan yargılamanın sonlandırıldığı anlaşılmakla;
+Bahse konu tebligat mazbatalarının aslı ya da onaylı örnekleri dosyaya eklenip, atılı suçun niteliğine göre, suçtan doğrudan zarar gören ve yargılamaya katılma hakkı bulunan kurum olan ... herhangi bir duruşma davetiyesi tebliğ edilmediğinin tespiti durumunda, ... gıyabi kararın usulüne uygun olarak tebliğinden, temyiz edilmesi halinde temyiz dilekçesi eklendikten ve bu temyize ilişkin ek tebliğname de düzenlendikten sonra iadesi için dosyanın mahalline gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığı'na TEVDİİNE, 01/04/2015 gününde oybirliğiyle karar verildi.
