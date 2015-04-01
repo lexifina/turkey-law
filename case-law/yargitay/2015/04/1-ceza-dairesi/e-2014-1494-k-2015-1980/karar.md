@@ -1,0 +1,7 @@
+1. Ceza Dairesi 2014/1494 E. , 2015/1980 K.
+
+"İçtihat Metni"MAHKEMESİ : Ağır Ceza Mahkemesi
+SUÇ : Kasten insan öldürmeye teşebbüs
+
+Toplanan deliller karar yerinde incelenip, sanık mağdur kasten öldürmeye teşebbüs suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suç niteliği tayin, takdire ilişen cezayı azaltıcı sebebin niteliği takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre verilen hükümde bozma nedeni dışında bir isabetsizlik görülmemiş olduğundan, sanık ve müdafiinin yerinde görülmeyen sair temyiz itirazlarının reddine,
+Ancak; Mersin Devlet Hastanesinin sanık ile ilgili 09/01/2014 tarihli Engelli Sağlık Kurulu Raporunda; şizofreni hastalığının teşhis edildiğinin anlaşılması karşısında; sanığın dava dosyası ile birlikte İstanbul Adli Tıp Kurumuna gönderilerek, Gözlem İhtisas Dairesinde müşahadeye tabi tutulup, bu Dairece düzenlenecek raporla birlikte 4. İhtisas Kuruluna gönderilerek, cezai ehliyetiyle ilgili olarak rapor alınması, alınan raporlar arasında çelişki bulunması halinde, Adli Tıp Kurumu Genel Kuruluna gönderilerek muayenesi yapılıp rapor alınarak sonucuna göre; sanığın hukuki durumunun değerlendirilmesinde zorunluluk bulunması Bozmayı gerektirmiş olup, sanık ve müdafiinin temyiz itirazları bu nedenle yerinde görüldüğünden, hükmün, tebliğnamedeki düşünceye aykırı olarak (BOZULMASINA), 01/04/2015 gününde oybirliği ile karar verildi.
