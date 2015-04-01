@@ -1,0 +1,7 @@
+1. Ceza Dairesi 2014/1903 E. , 2015/1999 K.
+
+"İçtihat Metni"MAHKEMESİ : Ağır Ceza Mahkemesi
+SUÇ : Kasten yaralama
+
+Oluşa ve dosya kapsamına göre; sanık ve mağdur arasındaki alacak meselesinden kaynaklanan tartışmanın sanık dahil olması ile kavgaya dönüştüğü, mağdur sol klavikula 2 cm. altında sol akciğerde pnömotoraksa ve yaşamını tehlikeye sokan duruma neden olacak nitelikte yaralandığı olayda; meydana gelen zarar ve tehlikenin ağırlığı birlikte değerlendirilerek, 1-3 yıl arasında ceza öngören TCK’nun 86/1 maddesinin uygulanmasında neticeye etkili olacak şekilde yukarı sınıra yakın bir ceza tayini yerine temel cezanın alt sınırdan belirlenerek eksik ceza tayini aleyhe temyiz bulunmadığından bozma nedeni yapılmamıştır.
+Toplanan deliller karar yerinde incelenip, sanıklar mağdur kasten yaralama suçlarının sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suçların niteliği tayin, tahrike ve takdire ilişen cezayı azaltıcı sebeplerin nitelik ve derecesi takdir kılınmış, savunmaları inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre verilen hükümlerde eleştiri nedeni dışında isabetsizlik görülmemiş olduğundan, sanık müdafiinin eksik incelemeye, sübuta, vasfa, haksız tahrikte indirimin az olduğuna, sanık müdafiinin sübuta yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle, hükmün tebliğnamedeki düşünce gibi ONANMASINA, 01.04.2015 gününde oybirliği ile karar verildi.
