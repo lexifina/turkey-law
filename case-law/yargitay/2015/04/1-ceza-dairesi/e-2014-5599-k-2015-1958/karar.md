@@ -1,0 +1,7 @@
+1. Ceza Dairesi 2014/5599 E. , 2015/1958 K.
+
+"İçtihat Metni"MAHKEMESİ : Antalya 4. Ağır Ceza Mahkemesi
+SUÇ : Kasten öldürme, Yağma, Hürriyeti Tahdit, Hırsızlık
+Sanık müdafii ile sanık müdafiinin temyiz dilekçelerinde, maktül eşi olan hakkında eşini tasarlayarak öldürmeye azmettirme suçundan açılan kamu davasına ilişkin yargılamanın Antalya 6. Ağır Ceza Mahkemesinin 2014/12 esas sayılı dosyasında devam ettiğini bildirdikleri anlaşılmakla, Antalya 6. Ağır Ceza Mahkemesinin 2014/12 esas sayılı dosyası ile bu dosya arasında hukuki ve fiili irtibat bulunduğundan, dosyaların birleştirilmesi olanağının araştırılması, karar verilmiş ve karar kesinleşmiş ise dosyanın getirtilip bu dosya arasına konulması ve kanıtların birlikte değerlendirilmesi gerektiğinin düşünülmemesi,
+Usule aykırı olup, sanık müdafiinin temyiz dilekçesinde ve duruşmalı incelemede ileri sürdüğü temyiz itirazları ile, sanık ve müdafii, katılan vekili ile katılan vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden, kısmen re'sen de temyize tabi bulunan hükümlerin bu nedenle, sair yönler incelenmeksizin tebliğnamedeki düşünceye aykırı olarak BOZULMASINA, sanık hakkında tayin olunan ceza miktarı ile tutuklu kaldığı süre dikkate alınarak sanığın tahliye talebinin REDDİNE, 01/04/2015 gününde oybirliği ile karar verildi.
+01/04/2015 gününde verilen işbu karar Yargıtay Cumhuriyet Savcısı huzurunda ve duruşmada savunmasını yapmış bulunan sanık müdafii Avukat yokluğunda 02/04/2015 gününde usulen ve açık olarak anlatıldı.
