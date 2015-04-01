@@ -1,0 +1,10 @@
+15. Ceza Dairesi 2013/9957 E. , 2015/22831 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+HÜKÜM : Beraat
+
+Dosya incelenerek gereği düşünüldü;
+Dolandırıcılık suçunun oluşabilmesi için; failin bir kimseyi, kandırabilecek nitelikte hileli davranışlarla hataya düşürüp, onun veya başkasının zararına, kendisine veya başkasına yarar sağlaması gerekmektedir. Hile nitelikli bir yalandır. Fail tarafından yapılan hileli davranış belli oranda ağır, yoğun ve ustaca olmalı, sergileniş açısından mağdurun inceleme olanağını ortadan kaldıracak nitelikte bir takım hareketler olmalıdır. Kullanılan hileli davranışlarla mağdur yanılgıya düşürülmeli ve bu yanıltma sonucu yalanlara inanan mağdur tarafından sanık veya bir başkasına haksız çıkar sağlanmalıdır. Hilenin kandırıcı nitelikte olup olmadığı olaysal olarak değerlendirilmeli, olayın özelliği, fiille olan ilişkisi, mağdurun durumu, kullanılmışsa gizlenen veya değiştirilen belgenin nitelikleri ayrı ayrı nazara alınmalıdır.
+Katılanın evlenmek amacıyla sanıklardan yardım istediği ve sanıkların tanıştırdığı kişi ile evlendiği, sanıkların aracılık yapmaları nedeniyle katılandan 1.000'er TL istedikleri, katılanın parası olmadığını söyleyerek senet imzalamayı kabul ettiği ve borçlu kısmını imzaladığı senedi sanık ...'e verdiği, sanık ...'in ise senedin alacaklı kısmına kendi adını ve borç kısmına 15.000 TL miktarı yazarak icra takibi başlattığı, sanığın ifadesinde, katılana düğün esnasında borç istemesi üzerine 15.000 TL verdiğini, karşılığında suça konu senedi imzalanmış şekilde aldığını, borç ödenmeyince icra yoluna başvurduğunu beyan ettiği, bu suretle sanıkların dolandırıcılık suçunu işlediklerinin iddia edildiği olayda; sanık ifadeleri, katılan beyanı, tutanaklar ile tüm dosya kapsamına göre, sanıkların beraatine yönelik kabulde isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, katılan vekilinin temyiz itirazlarının reddiyle hükmün ONANMASINA, 01/04/2015 tarihinde oybirliğiyle karar verildi.
