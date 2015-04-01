@@ -1,0 +1,10 @@
+11. Hukuk Dairesi 2014/15259 E. , 2015/4519 K.
+
+"İçtihat Metni"MAHKEMESİ :TİCARET MAHKEMESİ
+
+Hasımsız olarak görülen davada Asliye Ticaret Mahkemesi’nce verilen 04/11/2013 tarih ve 2013/206-2013/306 sayılı kararın Yargıtayca incelenmesi davacı vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava, 6100 sayılı Kanun'un geçici 3/2. maddesi delaletiyle uygulanması gereken HUMK'nın 3156 sayılı Kanun ile değişik 438/1 maddesi hükmü gereğince miktar veya değer söz konusu olmaksızın duruşmalı olarak incelenmesi gereken dava ve işlerin dışında bulunduğundan duruşma isteğinin reddiyle incelemenin dosya üzerinde yapılmasına karar verildikten sonra dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, müvekkili şirkete ait 48 adet boş perakende satış fişinin 08/07/2013 tarihinde, şirket aracının camı kırılmak suretiyle çalındığını ileri sürerek, TTK uyarınca müvekkilinin saklaması gerekli olan bu belgeler hakkında zayi belgesi verilmesine karar verilmesini talep ve dava etmiştir.
+Mahkemece, iddia, toplanan kanıtlar ve tüm dosya kapsamına göre, davaya konu boş perakende satış fişlerinin zayi olması halinde TTK'nın 82/7 maddesinin uygulama alanının bulunmadığı gerekçesiyle davanın reddine karar verilmiştir.
+Karar, davacı vekili tarafından temyiz edilmiştir.
+Dava dosyası içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre, davacı vekilinin tüm temyiz itirazları yerinde değildir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacı vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı bakiye 2,50 TL temyiz ilam harcının temyiz edenden alınmasına, 01/04/2015 tarihinde oybirliğiyle karar verildi.
