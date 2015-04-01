@@ -1,0 +1,10 @@
+23. Ceza Dairesi 2015/1240 E. , 2015/249 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hizmet nedeniyle güveni kötüye kullanma
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+Güveni kötüye kullanma suçunun oluşabilmesi için; başkasına ait olup da, muhafaza etmek veya belirli bir şekilde kullanmak üzere zilyetliği kendisine devredilmiş olan mal üzerinde, failin kendisinin veya başkasının yararına olarak zilyetliğin devri amacı dışında tasarrufta bulunması veya bu devir olgusunu inkar etmesi gerekmektedir.
+Suçun, meslek ve sanat, ticaret veya hizmet ilişkisinin ya da hangi nedenden doğmuş olursa olsun, başkasının mallarını idare etmek yetkisinin gereği olarak tevdi ve teslim edilmiş eşya hakkında işlenmesi hâlinde nitelikli hali oluşmaktadır.
+Bu açıklamalar çerçevesinde somut olay değerlendirildiğinde; sanığın, nakliyesi katılan...Taşımacılık Şirketi tarafından üstlenilen 16.150 kg kurşunsuz benzini yurt dışı etmek üzere aracına yüklediği, ... Gümrük Kapısında yapılan kontroller sırasında yükün 600 kg'lık kısmının eksik olduğunun tespit edildiği, sanık tarafından bu miktar kurşunsuz benzinin bilinmeyen bir şekilde gümrük bölgesinde bırakıldığı iddiasıyla yapılan yargılama sonucunda; mahkemece yapılan 19.07.2006 tarihli keşifte dinlenen bilirkişinin “söz konusu eksilmenin sıcaklığın artmasıyla doğru orantılı olarak buharlaşmasından kaynaklandığını, günde yaklaşık 20 kg benzin yükünün havaya uçarak zayi olabileceğine boşaltım borusunda bulunan manşonda günlük 15 kg kaçak oluşturabileceğine" ilişkin beyanları ve gümrükte kaldığı süre nazara alındığında sanığın savunmaları ile tüm dosya kapsamının incelenmesinde sanığın mahkumiyetine yeter kesin, somut ve inandırıcı deliller olmadığı gözetilmeden sanığın yazılı şekilde mahkumiyetine karar verilmesi,Bozmayı gerektirmiş, sanık müdafinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, 01/04/2015 tarihinde oybirliği ile karar verildi.
