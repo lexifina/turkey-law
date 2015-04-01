@@ -1,0 +1,7 @@
+1. Ceza Dairesi 2015/1253 E. , 2015/2001 K.
+
+"İçtihat Metni"MAHKEMESİ : BAğır Ceza Mahkemesi
+SUÇ : Kasten öldürmeye teşebbüs
+
+Sanık Murat’ın mağdur Hüseyin’i toraksa ve batına nafiz olup organlarından birisinin işlevinin sürekli olarak yitirilmesi niteliğinde olan dalağın alınmasına, pankreas üzerinde splenik arter ve ven yaralamasına ve hayati tehlike geçirmesine neden olacak şekilde toplam 4 bıçak darbesi ile yaraladığı olayda; teşebbüs nedeniyle 9 yıldan 15 yıla kadar hapis cezası öngören 5237 sayılı TCK.nun 35.maddesi uyarınca yapılan uygulama sırasında, meydana gelen zarar ve tehlikenin ağırlığı birlikte değerlendirilerek üst sınıra yakın bir ceza verilmesi yerine yazılı şekilde 10 yıl hapis cezası verilerek eksik ceza tayini, aleyhe temyiz bulunmadığından bozma nedeni yapılmamıştır.
+Toplanan deliller karar yerinde incelenip, sanık Murat’ın mağdur Hüseyin’i kasten öldürmeye teşebbüs suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suç niteliği tayin, cezayı azaltıcı takdire ilişen sebebin nitelik ve derecesi takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre verilen hükümde eleştiri nedeni dışında isabetsizlik görülmemiş olduğundan, sanık müdafiinin eksik incelemeye, sübuta, vasfa, tahrikin varlığına yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle, hükmün tebliğnamedeki düşünce gibi ONANMASINA, 01.04.2015 gününde oybirliği ile karar verildi.
