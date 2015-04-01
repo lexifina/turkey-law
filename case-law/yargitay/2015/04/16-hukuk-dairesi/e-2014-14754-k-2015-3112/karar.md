@@ -1,0 +1,6 @@
+16. Hukuk Dairesi 2014/14754 E. , 2015/3112 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Dairemizin geri çevirme kararında dosya içine konulması gereğine değinilen dava konusu 123 ada 92 parsel sayılı taşınmaza ait kadastro sonucu oluşan tapu kayıt örneğinin gönderilmeyerek geri çevirme kararı gereğinin yerine getirilmediği; sözü edilen taşınmazın dosyaya getirtilen Kadastro Mahkemesinin 2005/333 Esas sayılı dava dosyasında davalı olduğu ve iş bu dava açılmadan Kadastro Mahkemesi tarafından verilen hükmün 08.02.2010 tarihinde kesinleştiği, ancak tapu kaydının halen oluşturulmadığı anlaşılmaktadır. Bu nedenle çekişmeli 123 ada 92 parsel sayılı taşınmazın hükmen kesinleşen tutanağı göz önüne alınarak, Kadastro Mahkemesinin 2005/333 Esas sayılı dava dosyasının mahalli tapu müdürlüğüne devri sağlandıktan ve çekişmeli taşınmaza ait tapu kaydının oluşumu beklenip çekişmeli 123 ada 92 parsel sayılı taşınmaza ait tapu kayıt örneği dosyaya getirtildikten sonra temyiz incelemesi yapılmak üzere iş bu dosyanın ve Kadastro Mahkemesinin 2005/333 Esas sayılı dava dosyasının birlikte gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 01.04.2015 gününde oybirliğiyle karar verildi.
