@@ -1,0 +1,6 @@
+1. Ceza Dairesi 2015/1274 E. , 2015/1972 K.
+
+"İçtihat Metni" Ağır Ceza Mahkemesi
+SUÇ : Kasten öldürmeye teşebbüs
+1)Oluşa ve dosya kapsamına göre, sanık Zeyyad'ın bir tanesi toraksa nafiz olup hemopnömotoraksa ve hayati tehlike geçirmesine neden olacak şekilde toplam üç bıçak darbesi ile mağdur Kazim'ı yaraladığı olayda; teşebbüs nedeniyle 9 yıldan 15 yıla kadar hapis cezası öngören 5237 sayılı TCK'nun 35. maddesi ile yapılan uygulama sırasında, meydana gelen zarar ve tehlikenin ağırlığı birlikte gözetilerek daha makul bir ceza tayini yerine yazılı şekilde 10 yıl hapis cezasına hükmolunması suretiyle eksik ceza tayini aleyhe temyiz bulunmadığından bozma nedeni yapılmamıştır.
+2)Toplanan deliller karar yerinde incelenip, sanık Zeyyad'ın mağdur Kazim'a yönelik kasten öldürme suçuna teşebbüsünün sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suç niteliği tayin, takdire ve tahrike ilişkin cezayı azaltıcı sebeplerin nitelik ve derecesi takdir kılınmış, savunması inandırıcı gerekçelerle değerlendirilmiş, incelenen dosyaya göre bozma üzerine verilen hükümde eleştiri nedeni dışında bir isabetsizlik görülmemiş olduğundan sanık müdafiinin eksik incelemeye, sübuta yönelen ve yerinde görülmeyen sair temyiz itirazlarının reddiyle, hükmün tebliğnamedeki düşünce gibi (ONANMASINA), 01/04/2015 gününde oy birliği ile karar verildi.
