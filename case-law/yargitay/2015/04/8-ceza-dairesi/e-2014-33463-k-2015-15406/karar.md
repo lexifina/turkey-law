@@ -1,0 +1,5 @@
+8. Ceza Dairesi 2014/33463 E. , 2015/15406 K.
+
+"İçtihat Metni" Parada sahtecilik suçundan sanık ... hakkında 14.01.2010 tarihli verilen hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hük- mün açıklanmasına ve 5237 sayılı TCK.nun 197/1. madde ve fıkrası uyarınca hükümlü- lüğüne dair; (ADIYAMAN) 1. Ağır Ceza Mahkemesinin 19.11.2013 gün ve 2009/171 esas, 2010/10 ek karar sayılı hükmün süresi içinde Yargıtay'ca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+Gereği görüşülüp düşünüldü:
+Yapılan yargılamaya,dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin soruşturma sonucunda oluşan inanç ve takdirine, suçun oluşumuna ve niteliğine uygun kabul ve uygulamasına, hukuka uygun, yasal ve yeterli olarak açıklanan gerekçeye göre sanık müdafiinin, sübuta ve lehe hükümlerin uygulanması gerektiğine yönelik temyiz itirazı yerinde görülmediğinden reddiyle hükmün (ONANMASINA), 01.04.2015 gününde oybirliğiyle karar verildi.
