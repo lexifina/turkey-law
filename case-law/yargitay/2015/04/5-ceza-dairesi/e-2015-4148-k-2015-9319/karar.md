@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2015/4148 E. , 2015/9319 K.
+
+"İçtihat Metni"Tebliğname No : KD - 2011/213430
+
+Sanıklar A.. S.. ve A.. S.. hakkında görevi yaptırmamak için direnme ve hakaret suçlarından mahkumiyetlerine ilişkin Manavgat 1. Asliye Ceza Mahkemesince verilen 26/10/2010 tarih ve 2009/868 Esas, 2010/736 Karar sayılı hükmün, sanıklar tarafından temyizi üzerine, Dairemizin 27/11/2014 gün ve 2013/8773 Esas, 2014/11684 Karar sayılı ilamı ile bozulması yönündeki kararına karşı Yargıtay Cumhuriyet Başsavcılığının 07/02/2015 gün ve KD-2011/213430 sayılı yazısı ile maddi hata düzeltme isteminde bulunulması üzerine dosya Daireye verilmekle incelenerek gereği düşünüldü:
+İlamın başlık kısmında Sanık A.. S..'ın adının nüfus kaydına uygun şekilde yazılmasına rağmen anlatım kısmında sehven "Savaş" yazılması suretiyle maddi hata yapıldığı anlaşılmakla, Yargıtay Cumhuriyet Başsavcılığının talebi yerinde görülerek; 5560 sayılı Yasanın 29. maddesi ile değişik 5320 sayılı Yasanın 8. maddesinin 1. fıkrası gereğince Dairemizin 27/11/2014 gün 2013/8773 Esas, 2014/11684 Karar sayılı ilamında "Savaş Sızan" olarak geçen sanığın isminin "A.. S.." olarak DÜZELTİLMESİNE, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 02/04/2015 tarihinde oybirliğiyle karar verildi.
