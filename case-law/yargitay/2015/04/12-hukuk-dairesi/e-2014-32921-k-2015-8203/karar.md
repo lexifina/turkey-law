@@ -1,0 +1,8 @@
+12. Hukuk Dairesi 2014/32921 E. , 2015/8203 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararı Yargıtay 6.Hukuk Dairesince gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+Yargıtay Hukuk ve Ceza Dairelerinin görevleri 2797 sayılı Yargıtay Kanunu'na 6572 sayılı Kanun'un 27.maddesi ile eklenen Geçici 14.maddesi gereğince 19/01/2015 tarih ve 2015/8 sayılı kararla Yargıtay Birinci Başkanlık Kurulu tarafından kabul edilen Yargıtay İş Bölümünde gösterilmiştir.
+Dairemizin 02.09.2014 tarih ve 2014/23654 E. - 19998 K.sayılı ilamı ile; istemin kira alacağından kaynaklanan itirazın kaldırılması talebine ilişkin olduğu gerekçesiyle dosyanın Yargıtay 6.Hukuk Dairesine gönderilmesine karar verildiği, Yagıtay 6.Hukuk Dairesi'nin 20.11.2014 tarih ve 2014/10085 E. - 2014/12776 K.sayılı ilamı ile istemin kat karşılığı inşaat sözleşmesinden kaynaklanan gecikme halinde kararlaştırılan kira tazminatının tahsili için başlatılan icra takibine vaki itirazın kaldırılması istemine ilişkin olduğu ve taraflar arasında kira ilişkisi bulunmadığı gerekçesiyle dosyanın yeniden Dairemize gönderildiği görülmüş ise de, Dairemiz ile Yargıtay 6.Hukuk Dairesi arasında görev uyuşmazlığı doğduğundan uyuşmazlığın halli için dosyanın Yargıtay Hukuk Daireleri Başkanlar Kurulu'na tevdiine karar vermek gerekmiştir.
+SONUÇ :Daireler arasındaki görev uyuşmazlığının halli için dosyanın Yargıtay Hukuk Daireleri Başkanlar Kurulu'na gönderilmesine, 02.04.2015 gününde oybirliğiyle karar verildi.
