@@ -1,0 +1,12 @@
+4. Hukuk Dairesi 2015/3016 E. , 2015/4128 K.
+
+"İçtihat Metni"Asliye Hukuk Mahkemesi
+
+Davacı ... tarafından, davalılar Adliyesi İnfaz Hakimliği ve diğeri aleyhine 14/01/2015 gününde verilen dilekçe ile maddi ve manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın pasif husumet yokluğu nedeniyle reddine dair verilen 15/01/2015 günlü kararın Yargıtay’ca incelenmesi davacı tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dava, haksız eylem nedeniyle maddi ve manevi tazminat ödetilmesi istemine ilişkindir. Mahkemece istem reddedilmiş, karar davacı tarafından temyiz olunmuştur.
+Davacı, E Tipi Kapalı Cezaevi'nde hükümlü olduğunu, İnfaz Hakimliği ve İnfaz Savcılığı tarafından verilen mahkumiyet kararlarının yerinde olmadığını onların yüzünden haksız yere cezaevinde yattığını beyanla uğradığı maddi ve manevi zararın ödetilmesi isteminde bulunmuştur.
+Mahkemece davalılara husumet yöneltilemeyeceğinden davanın pasif husumet yokluğu nedeniyle reddine karar verilmiştir.
+18/06/2014 tarihinde yürürlüğe giren 6545 sayılı Kanun'un 70. maddesi ile 5271 sayılı CMK nın 141. maddesine 3. fıkra olarak eklenen madde hükmü uyarınca “Birinci fıkrada yazan haller dışında suç soruşturması veya kovuşturması sırasında kişisel kusur, haksız fiil veya diğer sorumluluk halleri de dahil olmak üzere hakimler ve Cumhuriyet savcılarının verdikleri kararlar veya yaptıkları işlemler nedeniyle tazminat davaları ancak Devlet aleyhinde açılabilir. “Aynı Kanun'un 142. maddesinde ise tazminat isteminin zarara uğrayanın oturduğu yer ağır ceza mahkemesinde ve eğer o yer ağır ceza mahkemesi tazminat konusu işlemle ilişkili ise ve aynı yerde başka bir ağır ceza dairesi yoksa, en yakın yer ağır ceza mahkemesinde karara bağlanacağı hükmü bulunmaktadır.
+Mahkemelerin görevi kamu düzenini ilgilendirdiğinden öncelikle bir davanın görevli mahkemede görülmesi, husumetin de görevli mahkemece nazara alınması gereklidir.
+Şu durumda, mahkemece anılan yasal düzenlemeler uyarınca eldeki davaya bakma görevinin ağır ceza mahkemesine ait olması nedeni ile öncelikle görevsizlik kararı verilmesi gerekirken pasif husumet yokluğu nedeni ile davanın reddine karar verilmiş olması doğru olmamış kararın açıklanan nedenle bozulması gerekmiştir.
+SONUÇ: Temyiz olunan kararın yukarıda gösterilen nedenlerle BOZULMASINA ve peşin alınan harcın istek halinde geri verilmesine 02/04/2015 gününde oybirliğiyle karar verildi.
