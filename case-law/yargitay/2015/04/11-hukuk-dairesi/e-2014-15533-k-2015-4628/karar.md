@@ -1,0 +1,12 @@
+11. Hukuk Dairesi 2014/15533 E. , 2015/4628 K.
+
+"İçtihat Metni"
+MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen davada ... 1. Asliye Hukuk Mahkemesi’nce verilen 05/12/2013 gün ve 2013/243-2013/486 sayılı kararı onayan Daire’nin 30/06/2014 gün ve 2014/5263-2014/12508 sayılı kararı aleyhinde davacı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği görüşülüp düşünüldü:
+Davacı vekili, tarafların ortak olduğu ...Tic. Ltd. Şti.'nin yatırımları kapsamında 900 m²'lik fabrika binası inşaatı ve 4 adet makine alımına harcanan toplam 495.075,12 TL'nin 174.150 TL'sinin Tarım Bakanlığı'nca hibe edildiğini, 320.095,12 TL'lik kısmının müvekkili tarafından finanse edildiğini, 11.04.2008 tarihli ortaklar kurulu kararı ile ortakların 10 gün içinde ve hisseleri oranında bu miktarı ödeyeceklerinin kararlaştırıldığını, davalının bu süre içerisinde ödeme yapmadığı gibi başlatılan takibe de haksız olarak itiraz ettiğini ileri sürerek, 48.014,27 TL alacak için başlatılan takibe yapılan itirazın iptaline, takibin devamına, % 40 oranında icra inkar tazminatına hükmedilmesine karar verilmesini talep ve dava etmiştir.
+Davalı vekili, karar altındaki imzanın müvekkiline ait olmadığını, fabrika binası ve makinelerin atıl vaziyette bulunduğunu, davalı toplantıda bulunmadığı için muhalefet şerhi düşmesinin mümkün bulunmadığını savunarak, davanın reddini istemiştir.
+Mahkemece, davanın reddine dair verilen karar davacı vekilinin temyiz istemi üzerine Dairemizce onanmıştır.
+Bu kez, davacı vekili karar düzeltme talebinde bulunmuştur.
+Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre, davacı vekilinin HUMK’nın 440. maddesinde sayılan hallerden hiçbirisini ihtiva etmeyen karar düzeltme isteğinin reddi gerekir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacı vekilinin karar düzeltme isteğinin HUMK’nın 442. maddesi gereğince REDDİNE, aşağıda yazılı bakiye 05,20 TL karar düzeltme harcının ve 3506 sayılı Yasa ile değiştirilen HUMK'nın 442/3. maddesi hükmü uyarınca takdiren 251,00 TL para cezasının karar düzeltilmesini isteyenden alınarak hazineye gelir kaydedilmesine, 02/04/2015 tarihinde oybirliğiyle karar verildi.
