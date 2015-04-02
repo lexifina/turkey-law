@@ -1,0 +1,15 @@
+4. Hukuk Dairesi 2015/633 E. , 2015/4098 K.
+
+"İçtihat Metni"Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalılar ... ve diğerleri aleyhine 18/08/2004 gününde verilen dilekçe ile maddi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne dair verilen 23/10/2014 günlü kararın Yargıtay’ca incelenmesi davacı vekili ile davalılar ..., ... ve ... vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+1- Dosyadaki yazılara, kararın bozmaya uygun olmasına, delillerin değerlendirilmesinde bir isabetsizlik bulunmamasına göre tarafların aşağıdaki bendin kapsamı dışında kalan temyiz itirazları reddedilmelidir.
+2- Davalılar ..., ... ve ...'nin ve davacı kurumun diğer temyiz itirazına gelince;
+Dava, kurum zararının tazmini istemine ilişkindir. Mahkemece davanın davalılar ..., ... ve ... yönünden kısmen kabulüne karar verilmiş, hüküm davacı ve davalılardan ..., ... ve ... tarafından temyiz edilmiştir.
+Davacı idare, çalışanları olan davalıların kusurlu eylemleri sonucu dava dışı hak sahiplerine ödenen bedelin kurum zararı olarak tahsilini istemiştir.
+Davalılar davanın reddini savunmuştur.
+Mahkemece, alınan bilirkişi raporuna itibar edilerek ceza mahkemesinde mahkumiyet alan davalılar ..., ... ve ... yönünden davanın kısmen kabulüne, davalılar ..., ... ve ... yönünden davanın reddine karar verilmiştir.
+Dosya kapsamından; davalılar ...'in il müdürü, ...'nun il müdür yardımcısı ve ...'un idari işler şube müdürü olarak görev yaptıkları, haklarında resmi evrakta sahtecilik suçundan kamu davası açıldığı, yapılan yargılama sonucunda davalıların eylemlerinin görevi ihmal suçunu oluşturduğu, ancak bu suç yönünden davanın zamanaşımına uğradığı anlaşılarak davanın ortadan kaldırılmasına karar verildiği anlaşılmaktadır.
+Mahkemece bozmadan önce alınan ve hükme esas kabul edilen 23/07/2007 tarihli Sayıştay Uzmanı bilirkişiden alınan raporda da davalılar ..., ... ve ... denetim görevini ihmal ettiklerin kurum zararından sorumlu oldukları yönünde tespitte bulunulmuştur.
+Şu halde; BK'nın 53. maddesi gereğince beraat kararının hukuk mahkemesini bağlamayacağı, kaldı ki davalılar ..., ... ve ...'un eylemlerinin görevi ihmal suçunu oluşturduğunun tespit edilerek davanın zamanaşımı nedeniyle ortadan kaldırılmasına karar verildiği, bilirkişi raporu ile davalıların denetim görevini ihmal ettiklerinin tespit edildiği anlaşılmakla davalılar ..., ... ve ... 'un belirlenen kurum zararından diğer davalılar ile birlikte müteselsilen sorumlu tutulmaları gerekirken yanılgılı gerekçe ile davanın reddine karar verilmesi doğru bulunmadığından kararın bozulması gerekmiştir.
+SONUÇ: Temyiz olunan kararın yukarıda (2) no'lu bentte gösterilen nedenle taraflar yararına BOZULMASINA; tarafların öteki temyiz itirazlarının ilk bentte gösterilen nedenle reddine ve temyiz eden davalılardan peşin alınan harcın istek halinde geri verilmesine 02/04/2015 gününde oybirliğiyle karar verildi.
