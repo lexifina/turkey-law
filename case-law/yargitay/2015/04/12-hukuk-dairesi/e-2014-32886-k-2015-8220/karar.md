@@ -1,0 +1,6 @@
+12. Hukuk Dairesi 2014/32886 E. , 2015/8220 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki davalı ... tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Yalova 1.Asliye Hukuk Mahkemesi'nin 2012/481 E.sayılı dosyası üzerinden borçlu şirketin iflasın ertelenmesi talebi kapsamında yapılmış ve yapılacak takiplerin durdurulmasına karar verildiği dikkate alındığında İİK.nun 89.maddesine göre gönderilmesi işlemi takip işlemi olduğundan, borçlu şirketin borcu sebebiyle 3.şahıslara İİK.nun 89.maddesine göre haciz ihbarnamelerinin gönderilemeyeceğinin anlaşılmasına, tarafların karşılıklı iddia ve savunmalarına, dayandıkları belgelere, temyiz olunan kararda yazılı gerekçelere göre yerinde bulunmayan temyiz itirazlarının reddiyle usul ve kanuna uygun mahkeme kararının İİK. 366. ve HUMK. 438. maddeleri uyarınca (ONANMASINA), alınması gereken 27,70 TL temyiz harcından, evvelce alınan harç varsa mahsubu ile eksik harcın temyiz edenden tahsiline, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 02.04.2015 gününde oybirliğiyle karar verildi.
