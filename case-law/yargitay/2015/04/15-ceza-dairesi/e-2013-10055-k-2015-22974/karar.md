@@ -1,0 +1,14 @@
+15. Ceza Dairesi 2013/10055 E. , 2015/22974 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hizmet nedeni ile güveni kötüye kullanma
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+Güveni kötüye kullanma suçunun oluşabilmesi için; failin bir malın zilyedi olması, malın iade edilmek veya belirli bir şekilde kullanmak üzere faile rızayla tevdi ve teslim edilmesi, failin kendisine verilen malı, veriliş gayesinin dışında, zilyedi olduğu malda malikmiş gibi satması, rehnetmesi tüketmesi, değiştirmesi veya bozması ve benzeri şekillerde tasarrufta bulunması ya da devir olgusunu inkar etmesi şeklinde, kendisine veya başkasına yarar sağlaması gerekmektedir.
+Suçun, meslek ve sanat, ticaret veya hizmet ilişkisinin ya da hangi nedenden doğmuş olursa olsun, başkasının mallarını idare etmek yetkisinin gereği olarak tevdi ve teslim edilmiş eşya hakkında işlenmesi hâlinde, nitelikli hali oluşmaktadır.
+Sanığın, katılan şirkettin nakliyesini üstlendiği malları taşımak için anlaşma yapmasına rağmen suça konu 19.335,86 TL bedelindeki temizlik malzemesini teslim amacına aykırı olarak mal edindiği somut olayda; sanığın ikrarı, dosyada bulunan sevk irsaliyesi ve faturalar kapsamına göre, hizmet nedeni ile güveni kötüye kullanma suçunun oluştuğuna yönelik kabulde bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, katılan vekili ile sanığın yerinde görülmeyen diğer temyiz itirazlarının reddine,ancak;
+Hükümlünün denetim süresi içinde kasıtlı bir suç işlemesi hâlinde; ertelenen cezanın kısmen veya tamamen infaz kurumunda çektirilmesine karar verileceğine yönelik ihtarın yapılmaması suretiyle TCK'nın 51/7. maddesine,
+Denetim süresinin iyi hâlli olarak geçirildiği takdirde, cezanın infaz edilmiş sayılacağının bildirilmemesi suretiyle TCK'nın 51/8. maddesine aykırı davranılması,
+Bozmayı gerektirmiş, katılan vekili ile sanığın temyiz itirazları bu itibarla yerinde görüldüğünden hükmün 5320 sayılı Kanunun 8/1.maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321.maddesi gereğince BOZULMASINA, ancak yeniden duruşma yapılmasını gerektirmeyen bu hususun aynı kanunun 322.maddesi uyarınca düzeltilmesi mümkün bulunduğundan, hüküm fıkrasına erteleme hükmünden sonra gelmek üzere; TCK'nın 51/7. maddesi gereğince “Hükümlünün denetim süresi içinde kasıtlı bir suç işlemesi hâlinde; ertelenen cezanın kısmen veya tamamen infaz kurumunda çektirilmesinin ihtarına” ve TCK'nın 51/8. maddesi gereğince “Denetim süresinin iyi hâlli olarak geçirildiği takdirde, cezanın infaz edilmiş sayılayacağına” cümleleri eklenmek suretiyle sair yönleri usul ve yasaya uygun olan hükmün DÜZELTİLEREK ONANMASINA, 02.04.2015 tarihinde oybirliğiyle karar verildi.
