@@ -1,0 +1,32 @@
+9. Hukuk Dairesi 2014/1009 E. , 2015/13045 K.
+
+"İçtihat Metni"İŞ MAHKEMESİ
+
+DAVA : Davacı, kıdem tazminatı farkı, ihbar tazminatı farkı ile ücret alacağı, fazla mesai ücreti, asgari geçim indirimi alacağı, ulusal bayram ve genel tatil ücreti alacaklarının ödetilmesine karar verilmesini istemiştir.
+Yerel mahkemece, davanın kısmen kabulüne karar verilmiştir.
+Hüküm süresi içinde davacı avukatı tarafından temyiz edilmiş olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten sonra dosya incelendi, gereği konuşulup düşünüldü:
+
+A) Davacı İsteminin Özeti:
+Davacı vekili, müvekkilinin 07.03.2012 tarihinde haksız olarak işten çıkarıldığını ileri sürerek, kıdem ve ihbar tazminatları ile ücret alacağı, fazla çalışma, ulusal bayram genel tatil ücreti ve asgari geçim indirimi alacaklarının ödetilmesine karar verilmesini istemiştir.
+B) Davalı Cevabının Özeti:
+Davalı vekili, davacının 07/03/2012 tarihinden itibaren izinsiz olarak işe gelmediğini, ihtarname gönderildiğini, cevap alınamadığını savunarak davanın reddini istemiştir.
+C) Yerel Mahkeme Kararının Özeti:
+Mahkemece, toplanan kanıtlar ve bilirkişi raporuna dayanılarak, davalı tarafça haklı nedenle işakdinin feshedildiği iddia edilmiş ise de, kıdem ve ihbar tazminatı ödemeleri yapıldığından iş akdinin davalı tarafça haklı bir neden olmaksızın feshedildiği gerekçesiyle bakiye kıdem ve ihbar tazminatları ile ücret alacağı istemi hüküm altına alınmış, diğer istemlerinin ise reddine karar verilmiştir.
+D) Temyiz:
+Kararı davacı temyiz etmiştir.
+E) Gerekçe:
+1- Dosyadaki yazılara toplanan delillerle kararın dayandığı kanuni gerektirici sebeplere göre, davacının aşağıdaki bentlerin kapsamı dışında kalan temyiz itirazları yerinde değildir.
+2- Davacı işçinin fazla çalışma yapıp yapmadığı konusunda taraflar arasında uyuşmazlık bulunmaktadır.
+Fazla çalışma yaptığını iddia eden işçi bu iddiasını ispatla yükümlüdür. Ücret bordrolarına ilişkin kurallar burada da geçerlidir. İşçinin imzasını taşıyan bordro sahteliği ispat edilinceye kadar kesin delil niteliğindedir. Bir başka anlatımla bordronun sahteliği ileri sürülüp kanıtlanmadıkça, imzalı bordroda görünen fazla çalışma alacağının ödendiği varsayılır.
+Fazla çalışmanın ispatı konusunda işyeri kayıtları, özellikle işyerine giriş çıkışı gösteren belgeler, işyeri iç yazışmaları delil niteliğindedir. Ancak, fazla çalışmanın yazılı belgelerle kanıtlanamaması durumunda tarafların, tanık beyanları ile sonuca gidilmesi gerekir. Bunun dışında herkesçe bilinen genel bazı vakıalar da bu noktada göz önüne alınabilir. İşçinin fiilen yaptığı işin niteliği ve yoğunluğuna göre de fazla çalışma olup olmadığı araştırılmalıdır.
+İmzalı ücret bordrolarında fazla çalışma ücreti ödendiği anlaşılıyorsa, işçi tarafından gerçekte daha fazla çalışma yaptığının ileri sürülmesi mümkün değildir. Ancak, işçinin fazla çalışma alacağının daha fazla olduğu yönündeki ihtirazi kaydının bulunması halinde, bordroda görünenden daha fazla çalışmanın ispatı her türlü delille yapılabilir. Bordroların imzalı ve ihtirazi kayıtsız olması durumunda, işçinin bordroda belirtilenden daha fazla çalışmayı yazılı belge ile kanıtlaması gerekir. İşçiye bordro imzalatılmadığı halde, fazla çalışma ücreti tahakkuklarını da içeren her ay değişik miktarlarda ücret ödemelerinin banka kanalıyla yapılması durumunda, ihtirazi kayıt ileri sürülmemiş olması, ödenenin üzerinde fazla çalışma yapıldığının yazılı delille ispatlanması gerektiği sonucunu doğurmaktadır.
+İş sözleşmelerinde fazla çalışma ücretinin aylık ücrete dahil olduğu yönünde kurallara sınırlı olarak değer verilmelidir. Dairemiz, 270 saatle sınırlı olarak söz konusu hükümlerin geçerli olduğunu kabul etmektedir.
+Günlük çalışma süresinin onbir saati aşamayacağı Kanunda emredici şekilde düzenlendiğine göre, bu süreyi aşan çalışmaların denkleştirmeye tabi tutulamayacağı, zamlı ücret ödemesi veya serbest zaman kullanımının söz konusu olacağı kabul edilmelidir.
+Yine işçilerin gece çalışmaları günde yedibuçuk saati geçemez (İş Kanunu, Md. 69/3). Bu durum günlük çalışmanın, dolayısıyla fazla çalışmanın sınırını oluşturur. Gece çalışmaları yönünden, haftalık kırkbeş saat olan yasal çalışma sınırı aşılmamış olsa da günde yedibuçuk saati aşan çalışmalar için fazla çalışma ücreti ödenmelidir. Dairemizin kararları da bu yöndedir (Yargıtay 9.HD. 23.6.2009 gün 2007/40862 E, 2009/17766 K).
+Fazla çalışma yönünden diğer bir yasal sınırlama da, İş Kanununun 41 inci maddesindeki, fazla çalışma süresinin toplamının bir yılda ikiyüzyetmiş saatten fazla olamayacağı şeklindeki hükümdür. Ancak bu sınırlamaya rağmen işçinin daha fazla çalıştırılması halinde, bu çalışmalarının karşılığı olan fazla mesai ücretinin de ödenmesi gerektiği açıktır. Yasadaki sınırlama esasen işçiyi korumaya yöneliktir (Yargıtay 9.HD. 18.11.2008 gün 2007/32717 E, 2008/31210 K.).
+Fazla çalışmanın belirlenmesinde, 4857 sayılı Yasanın 68 inci maddesi uyarınca ara dinlenme sürelerinin de dikkate alınması gerekir.
+Fazla çalışmaların uzun bir süre için hesaplanması ve miktarın yüksek çıkması halinde Yargıtay’ca son yıllarda taktiri indirim yapılması gerektiği istikrarlı uygulama halini almıştır (Yargıtay 9.HD. 11.2.2010 gün 2008/17722 E, 2010/3192 K; Yargıtay, 9.HD. 18.7.2008 gün 2007/25857 E, 2008/20636 K.). Ancak fazla çalışmanın tanık anlatımları yerine yazılı belgelere ve işveren kayıtlarına dayanması durumunda böyle bir indirime gidilmemektedir. Yapılacak indirim, işçinin çalışma şekline ve işin düzenlenmesine ve hesaplanan fazla çalışma miktarına göre taktir edilmelidir. Hakkın özünü ortadan kaldıracak oranda bir indirime gidilmemelidir(Yargıtay 9.HD. 21.03.2012 gün, 2009/48913 E, 2012/9400 K .).
+Somut olayda, fazla çalışma hususunda davacının günde 2 vardiya halinde 08.00-19.00, 19.00-08.00 saatleri arasında çalıştığının belirtilmesine rağmen davalının bu çalışma sistemine açık bir itirazının olmadığı anlaşılmaktadır. Bu çalışma biçimine göre yapılan hesabı doğrulayan beyanlara itibar edilerek istemin kabulü gerekirken fazla çalışma alacağının tümden reddi hatalıdır.
+3-Ayrıca, dosya kapsamından davacının ulusal bayram genel tatil günlerinde çalışmasının olduğu ancak davalı tarafından bu çalışmaların karşılığının ödendiği ispat edilememiştir. Bu nedenle, davacının ulusal bayram genel tatil ücreti talebinin de kabulü gerekirken reddi hatalıdır.
+F) Sonuç:
+Temyiz olunan kararın, yukarıda yazılı sebeplerden dolayı BOZULMASINA, peşin alınan temyiz harcının istek halinde ilgiliye iadesine 02/04/2015 tarihinde oybirliğiyle karar verildi.
