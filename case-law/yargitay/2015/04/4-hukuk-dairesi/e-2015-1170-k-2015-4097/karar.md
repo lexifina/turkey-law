@@ -1,0 +1,8 @@
+4. Hukuk Dairesi 2015/1170 E. , 2015/4097 K.
+
+"İçtihat Metni"Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalılar ... ve diğerleri aleyhine 21/08/2013 gününde verilen dilekçe ile menfi tespit istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın usulden reddine dair verilen 11/09/2014 günlü kararın Yargıtay’ca incelenmesi davacı vekili ve davalılar vekili tarafından süresi içinde istenilmekle temyiz dilekçelerinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dava, menfi tespit istemine ilişkindir. Mahkemece, davacının itirazı üzerine duran takip nedeniyle menfi tespit davası açmakta hukuki yararı bulunmadığı gerekçesiyle davanın usulden reddine karar verilmiş,hüküm, davacı ve davalılar tarafından temyiz edilmiştir.
+İcra takibinden önce dahi menfi tespit davası açılabileceğinin yasada açıkça düzenlenmiş olmasına (İİK m.72/1); itiraz üzerine takip durmuş bulunmasına rağmen alacaklının, itirazın iptali veya genel hükümlere dayalı dava açma hakkının mevcudiyeti karşısında; borç tehdidi altında olan davacının, menfi tespit davası açmakta hukuki yararı bulunmaktadır. Şu durumda, mahkemece, davacının hukuki yararın varlığının kabulü ile işin esasının çözümlenmesi gerekirken yanılgılı gerekçe ile davanın reddine karar verilmesi doğru bulunmadığından kararın bozulması gerekmiştir.
+SONUÇ: Temyiz olunan kararın, yukarıda gösterilen nedenle davacı yararına BOZULMASINA; bozma nedenine göre tarafların diğer temyiz itirazlarının bu aşamada incelenmesine yer olmadığına ve davacıdan peşin alınan harcın istek halinde geri verilmesine 02/04/2015 gününde oybirliğiyle karar verildi.
