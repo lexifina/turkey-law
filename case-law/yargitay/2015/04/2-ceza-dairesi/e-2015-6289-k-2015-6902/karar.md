@@ -1,0 +1,9 @@
+2. Ceza Dairesi 2015/6289 E. , 2015/6902 K.
+
+"İçtihat Metni"MAHKEMESİ : ................... Asliye Ceza Mahkemesi
+SUÇ : Karşılıksız yararlanma
+
+Dosya incelenerek gereği düşünüldü;
+Katılan vekilinin yokluğunda verilen 27.02.2014 tarih, 2012/31618 Esas - 2014/123 Kararın 20/03/2014 tarihinde tebliğ edildiği ve kararın 27.03.2014 tarihinde temyiz edildiği ve temyiz itirazının süresinde olduğu belirlenerek yapılan incelemede;
+Borcundan dolayı sözleşmesi iptal edilerek sayacı sökülen sanığın kayıtsız sayaç ile su kullandığına dair tutanakların düzenlenmiş olması karşısında; kurum kaydı bulunmayan sayacın kullanıcısı tarafından istenildiği zaman değiştirilmesi mümkün olduğu da dikkate alınarak, sanığın tüketim miktarının belirlenmesini engelleyecek şekilde sayaca müdahale edip etmediğinin tespiti açısından, kayıtsız sayaç ile kullanım süresi tespit edildikten sonra, mahallinde bilirkişi marifetiyle keşif yapılarak sözleşmesiz dönemde normal kullanıma göre tüketebileceği ortalama su miktarı bilirkişiye hesaplattırılarak, kayıtsız sayaçtan geçirilen tüketim miktarıyla uyumlu olup olmadığına dair bilirkişiden rapor alındıktan sonra, sanığın karşılıksız yararlanma kastıyla hakaret edip etmediği değerlendirilerek, suçun sabit olduğu kanaatine varılması halinde, bilirkişi tarafından hesaplanacak kaçak kullanım bedelini ödemesi halinde hakkında 6352 sayılı Kanun'un geçici 2. maddesinin 2. fıkrası uyarınca ceza verilmesine yer olmadığına karar verilebileceği ihtaratında bulunulup ödemesi için makul bir süre de verilerek, sonucuna göre hukuki durumunun tayin ve tespiti gerekirken, eksik araştırma ve inceleme sonucu yazılı şekilde beraatine karar verilmesi,
+Bozmayı gerektirmiş, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı BOZULMASINA, 02/04/2015 gününde oybirliğiyle karar verildi.
