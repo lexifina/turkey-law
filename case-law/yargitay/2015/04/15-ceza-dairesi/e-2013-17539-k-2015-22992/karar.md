@@ -1,0 +1,10 @@
+15. Ceza Dairesi 2013/17539 E. , 2015/22992 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Mala zarar verme, kasten yaralama
+HÜKÜM : Beraat, mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+Mala zarar verme suçu başkasının mülkiyetinde bulunan taşınır veya taşınmaz malın kısmen veya tamamen yıkılması, tahrip edilmesi, yok edilmesi, bozulması kullanılamaz hâle getirilmesi veya kirletilmesiyle oluşur. Bu bakımdan, söz konusu suç, seçimlik hareketli bir suçtur. Yıkma, yalnızca taşınmazlar için söz konusudur. Taşınmazın önceki kullanış biçimine uygun olarak bir daha kullanılamaz duruma getirilmesini ifade eder. Yok etme, suça konu şeyin maddî varlığını ortadan kaldırmaktır. Bozma, suça konu şeyin, amacına uygun olarak kullanılması olanağını ortadan kaldırmaktır. Kirletme, başkasının binasının duvarına yazı yazmak, resim yapmak, afiş ve ilân yapıştırmak şeklinde gerçekleştirilmektedir.
+Katılan sanıklar ... ile ... aynı hatta minibüs çalıştırdıkları, suç tarihinde de yolcu alma meselesi yüzünden aralarında tartışma çıktığı, bu kapsamda katılan sanık ...'in diğer katılan sanık ... aracının ön camına yumruk atarak kırılmasına sebebiyet verdiği, katılan sanık ... de aracını ...'in üzerine sürerek basit tıbbi müdahale ile giderilebilecek ölçüde yaraladığı, bu şekilde katılan sanıkların üzerine atılı mala zarar verme ve kasten yaralama suçlarını işlediklerinin iddia edildiği olayda, mahkemenin katılan sanık ...'in atılı mala zarar verme suçunu işlediğinin sabit olmadığı gerekçesine dayanan beraat kararı ile katılan sanık savunması, katılan ile tanık ifadesi, kesin doktor raporu ve tüm dosya kapsamına göre kasten yaralama suçunun sanık ... tarafından işlendiği anlaşılmakla bu gerekçelere dayanan mahkumiyet kararında bir isabetsizlik bulunmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, katılan sanık ...'in temyiz itirazlarının reddiyle hükümlerin ONANMASINA, 02.04.2015 tarihinde oy birliğiyle karar verildi.
