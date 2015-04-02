@@ -1,0 +1,13 @@
+12. Ceza Dairesi 2014/18479 E. , 2015/5759 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle yaralama
+Hüküm : TCK'nın 89/1, 22/3, 51/1-3, 53/6. maddeleri gereğince mahkumiyet
+
+Taksirle yaralama suçundan sanığın mahkumiyetine ilişkin hüküm, mahalli Cumhuriyet savcısı tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanık hakkında hükmolunan 1 yıl 6 ay hapis cezasından bilinçli taksir nedeniyle artırım yapılırken hesap hatası sonucu eksik ceza tayin edilmesi aleyhe temyiz olmadığından ve kazanılmış hak teşkil ettiğinden bu husus bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, mahalli Cumhuriyet savcısının hükmün açıklanmasının geri bırakılması kararı verilmesi gerektiğine ilişkin temyiz itirazlarının reddine, ancak;
+1- Sanığın eyleminin TCK'nın 89/4. maddesi kapsamında olduğu gözetilmeden hükümde 89/1. maddesi yazılmak suretiyle CMK'nın 232. maddesine aykırı davranılması,
+2-Sanık hakkında tayin edilen hapis cezasının ertelenmesine karar verilirken, TCK’nın 51/7. maddesi uyarınca denetim süresi içinde sanığın kasıtlı bir suç işlemesi ve kendisine yüklenen yükümlülüklere hakimin uyarısına rağmen uymamakta ısrar etmesi halinde ertelenen cezanın kısmen veya tamamen infaz kurumunda çektirilmesine ve TCK'nın 51/8. maddesi uyarınca denetim süresini iyi halli olarak geçirdiği takdirde, cezanın infaz edilmiş sayılacağının kararda belirtilmemesi,
+3-Sürücü belgesinin geri alınmasına karar verilirken sehven “ 6 süre ile geri alınmasına” şeklinde hüküm kurulması,
+Kanuna aykırı olup, hükmün bu nedenle 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılamayı gerektirmeyen bu konularda, aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden, hükmün 1. bendinde yer alan “TCK.89/1.maddesi” ibaresinin “TCK'nın 89/4. maddesi” olarak değiştirilmesi, hükme, ''TCK’nın 51/7. maddesi uyarınca denetim süresi içinde sanığın kasıtlı bir suç işlemesi veya kendisine yüklenen yükümlülüklere hakimin uyarısına rağmen uymamakta ısrar etmesi halinde ertelenen cezanın kısmen veya tamamen infaz kurumunda çektirilmesine karar verileceğinin ve TCK'nın 51/8. maddesi uyarınca denetim süresini iyi halli olarak geçirdiği takdirde, cezanın infaz edilmiş sayılacağının sanığa bildirilmesine' 'ibarelerinin yazılması, yine hükmün 9. bendine “6” ibaresinden sonra gelmek üzere “ay” ibaresinin yazılması suretiyle, sair yönleri usul ve kanuna uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 02/04/2015 tarihinde oybirliğiyle karar verildi.
