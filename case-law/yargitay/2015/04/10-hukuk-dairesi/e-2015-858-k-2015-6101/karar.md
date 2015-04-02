@@ -1,0 +1,10 @@
+10. Hukuk Dairesi 2015/858 E. , 2015/6101 K.
+
+"İçtihat Metni"İş Mahkemesi
+
+Dava, sigorta primine esas kazanç (ücret) tutarının belirlenmesi istemine ilişkindir.
+Mahkemece, ilamında belirtildiği şekilde davanın feragat nedeniyle reddine karar verilmiştir.
+Hükmün, davalı Kurum vekili tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi Yusuf Şahan Kırca tarafından düzenlenen raporla dosyadaki kâğıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+21.12.2011 tarihli Resmi Gazete’de yayımlanarak yürürlüğe giren Avukatlık Asgari Ücret Tarifesi’nin 6. maddesinde “Anlaşmazlık, davanın konusuz kalması, feragat, kabul ve sulh nedenleriyle; delillerin toplanmasına ilişkin ara kararı gereğinin yerine getirilmesinden önce giderilirse, Tarife hükümleriyle belirlenen ücretlerin yarısına, karar gereğinin yerine getirilmesinden sonra giderilirse tamamına hükmolunur” hükmüne yer verilmiş olup, incelemesi yapılan ve feragat nedeni ile reddine karar verilen davada; anlaşmazlığın, delillerin toplanmasına ilişkin ara kararı gereğinin yerine getirilmesinden önce giderildiği gözetilerek, vekil ile temsil olunan davalı Kurum yararına, maktu vekalet ücretinin yarısına karar verilmesi gerekirken, hatalı değerlendirme sonucu davalı Kurum lehine vekalet ücretine hükmedilmemiş olması, usul ve yasaya aykırı olup, bozma nedenidir.
+Ne var ki, bu yanlışlığın giderilmesi, yeniden yargılamayı gerektirmediğinden hüküm bozulmamalı, 01.10.2011 tarihinde yürürlüğe giren 6100 sayılı Hukuk Usulü Muhakemeleri Kanunu’nun geçici 3. maddesi yollaması ile 1086 sayılı Hukuk Usulü Muhakemeleri Kanununun 438. Maddesi gereğince düzeltilerek onanmalıdır.
+SONUÇ: Hüküm fıkrasının son paragrafında yazılı “dair” sözcüğünden önce gelmek üzere, “Davalı Kurum lehine Avukatlık Asgari Ücret Tarifesine göre hesap ve takdir olunan 600,00 TL. vekalet ücretinin davacıdan alınarak kendini vekille temsil ettiren davalı Kuruma verilmesine” cümlesinin yazılmasına ve hükmün bu şekliyle DÜZELTİLEREK ONANMASINA, 02.04.2015 gününde oybirliğiyle karar verildi.
