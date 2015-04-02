@@ -1,0 +1,12 @@
+23. Ceza Dairesi 2015/759 E. , 2015/289 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Nitelikli dolandırıcılık
+HÜKÜM : Beraat
+
+Dosya incelenerek gereği düşünüldü:
+Dolandırıcılık suçunun oluşabilmesi için; failin bir kimseyi, kandırabilecek nitelikte hileli davranışlarla hataya düşürüp, onun veya başkasının zararına, kendisine veya başkasına yarar sağlaması gerekmektedir. Hile nitelikli bir yalandır. Fail tarafından yapılan hileli davranış belli oranda ağır, yoğun ve ustaca olmalı, sergileniş açısından mağdurun inceleme olanağını ortadan kaldıracak nitelikte bir takım hareketler olmalıdır.
+TCK'nın 158/1-e bendinde belirtilen, kamu kurum ve kuruluşlarının zararına olarak dolandırıcılık suçunun işlenmesi, nitelikli hal kabul edilmiştir. Hangi kurum ve kuruluşların, kamusal nitelik taşıdığı, o kurumun kadro bakımından bağlı olduğu durumu düzenleyen mevzuata göre belirlenir.
+Olay günü beyin kanaması ön tanısı nedeniyle rahatsızlanan ...’ın, daha önce nikahsız birlikte yaşadığı ve 2006 yılında ölen ...'ın nikahlı eşi olan sanık ...'ın yeşil kartı ile...Araştırma Hastanesi Nöroloji bölümüne götürüldüğü, sanığa ait yeşil kart ile hastaneye giriş kaydını yaptırdıktan sonra, muayenesini esnasında sağlık karnesindeki fotoğrafa benzememesi nedeniyle durumun hastane görevlilerince fark edilip tutanak tutulduğu, bu şekilde sanığın kamu kurumunun zararına dolandırıcılığa teşebbüs suçunun işlediğinin iddia edildiği olayda;
+Üzerinde herhangi bir tahrifatın yapılmadığı söz konusu sağlık karnesinin aynı gün yapılan incelemesi neticesinde, başkasına ait olduğunun tespit edildiği, buna ilişkin tutanak tanzim edildiği, sağlık karnesinin...’a ait olmadığının basit bir denetim sonucunda kolaylıkla tespit edildiği, sanığın eyleminin, aldatıldığı iddia edilen hastane görevlilerinin denetim olanağını ortadan kaldırmamış olması, yapılan beyanla değil, basit bir incelemeden sonra söz konusu sağlık karnesinin başkasına ait olduğunun tespit edilmesi nedeniyle dolandırıcılık suçunun kurucu unsuru olan hile öğesinin sergileniş açısından karşı tarafın inceleme olanağını ortadan kaldırmaması nedeniyle atılı suçun hile unsurunun oluşmayacağının anlaşılması karşısında; sanık haklında verilen beraat kararlarında bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, katılan vekilinin yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA, 02.04.2015 tarihinde oybirliğiyle karar verildi.
