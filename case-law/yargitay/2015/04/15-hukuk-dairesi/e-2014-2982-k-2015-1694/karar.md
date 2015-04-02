@@ -1,0 +1,13 @@
+15. Hukuk Dairesi 2014/2982 E. , 2015/1694 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Hukuk Hakimliği
+
+Yukarıda tarih ve numarası yazılı hüküm taraf vekillerince temyiz edilmiş, davacı vekili tarafından duruşma istenmiş olmakla duruşma için tayin edilen günde davacı vekili Avukat ... ile davalı vekili Avukat ... geldi. Temyiz dilekçelerinin süresi içinde verildiği anlaşıldıktan ve hazır bulunan taraflar avukatları dinlendikten sonra vaktin darlığından ötürü işin incelenerek karara bağlanması başka güne bırakılmıştı. Bu kere dosyadaki kağıtlar okunduktan sonra işin gereği konuşulup düşünüldü:
+
+- K A R A R -
+
+Dava, eser sözleşmesinden kaynaklanan bakiye iş bedeli alacağın tahsili istemine ilişkin olup; mahkemece davanın reddine dair verilen karar taraf vekillerince temyiz edilmiştir.
+1-Dosyadaki yazılara, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere ve özellikle delillerin takdirinde bir isabetsizlik bulunmamasına göre davacı vekilinin temyiz itirazlarının tümüyle reddi gerekir.
+2-Davalı vekilinin temyizine gelince;
+Davada, davacı yüklenici davalı şirkete ait otelin bir kısım ahşap işlerini yaptığından bahisle bakiye iş bedelinin davalı iş sahibinden tahsilini talep etmiştir. Dava bu şekilde alacak istemiyle açıldığından, davanın davalının borçlu olmaması sebebiyle reddine ilişkin verilen kararda, davanın esası da incelenerek bu yönde bir karar verildiğinden, davalı yararına karar tarihinde geçerli olan Avukatlık Asgari Ücret Tarifesi'nin 12. maddesi uyarınca nispi vekâlet ücretine hükmedilmesi gerekirken, maktu vekâlet ücretine hükmedilmesi doğru olmamıştır. Kararın bu sebeple bozulması gerekir ise de, bu yanlışlığın giderilmesi yeniden yargılama yapılmasını gerektirmediğinden kararın 6100 sayılı HMK'nın geçici 3. maddesi yollamasıyla HUMK'nın 438/VII. maddesi gereği düzeltilerek onanması uygun görülmüştür.
+SONUÇ:Yukarıda 1. bentte açıklanan nedenlerle davacının tüm temyiz itirazlarının reddine, 2. bent uyarınca mahkeme kararının hüküm fıkrasının dördüncü satırındaki “1.500,00 TL” rakamının karardan çıkartılmasına, yerine “8.210,32 TL nispi” rakam kelimesinin yazılmasına, kararın değiştirilmiş bu şekliyle DÜZELTİLEREK ONANMASINA, 1.100,00 TL duruşma vekâlet ücretinin davacıdan alınarak Yargıtay'daki duruşmada vekille temsil olunan davalı şirkete verilmesine, aşağıda yazılı bakiye 2,50 TL temyiz ilam harcının temyiz eden davacıdan alınmasına, ödediği temyiz peşin harcının istek halinde temyiz eden davalıya geri verilmesine, karara karşı tebliğ tarihinden itibaren 15 gün içinde karar düzeltme isteminde bulunulabileceğine 02.04.2015 gününde oybirliğiyle karar verildi.
