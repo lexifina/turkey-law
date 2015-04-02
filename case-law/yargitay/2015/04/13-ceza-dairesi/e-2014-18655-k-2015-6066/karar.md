@@ -1,0 +1,12 @@
+13. Ceza Dairesi 2014/18655 E. , 2015/6066 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık, işyeri dokunulmazlığını ihlal etmek
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre; suçun sanıklar tarafından işlendiğini kabulde usul ve yasaya aykırılık bulunmadığı anlaşılmış, diğer temyiz itirazları da yerinde görülmemiştir.
+Ancak;
+1-Sanık ...’in tekerrüre esas alınan ....Asliye Ceza Mahkemesine ait ilamda iki ayrı suçtan ceza verildiği anlaşılmakla 5275 sayılı Yasanın 108/2. maddesi uyarınca tekerrür nedeniyle koşullu salıverme süresine eklenecek miktarın, tekerrüre esas alınan cezanın en ağırından fazla olamayacağı gözetilmeyerek, sanığa ait en ağır cezayı içeren hükümlülüğü yerine yazılı şekilde karar verilmesi,
+2- Birlikte suç işleyen sanıklar hakkında ortak yapılan yargılama giderlerinin, payları oranında alınmasına karar verilmesi gerekirken, müteselsilen tahsiline karar verilmesi suretiyle 5271 sayılı CMK’nın 326/2. maddesine aykırı davranılması,
+Bozmayı gerektirmiş, sanıklar ... ve ...’in temyiz itirazı bu bakımdan yerinde görülmüş olduğundan, hükmün açıklanan nedenle tebliğnameye uygun olarak BOZULMASINA, bozma nedenleri yeniden yargılama yapılmasını gerektirmediğinden 5320 sayılı Yasanın 8/1. maddesi aracılığıyla CMUK’un 322. maddesinin verdiği yetkiye dayanılarak, hüküm fıkrasından sanık ...’e yönelik TCK’nın 58. maddesinin uygulanmasına ilişkin bölümler çıkarılarak, hüküm fıkrasına “Sanık ... hakkında ... Asliye Ceza Mahkemesinin 2010/354 esas 2011/49 karar sayılı ilamı ile kasten yaralama suçundan verilen 5 ay hapis cezası dikkate alınarak, hakkında hükmolunan cezanın, 5237 sayılı TCK'nın 58/6. maddesi uyarınca mükerrirlere özgü infaz rejimine göre çektirilmesine ve cezanın infazından sonra denetimli serbestlik tedbirinin uygulanmasına” cümleleri yazılmak suretiyle ve yine hüküm fıkrasından yargılama giderlerinin müteselsilen tahsiline ilişkin bölümün çıkartılarak, " Yargılama giderlerinin sanıklardan payları oranında eşit tahsili sonucu, 24.65 TL yargılama giderinin sanık ...’den, 24.65 TL yargılama giderinin sanık ...’dan tahsiline" cümlesinin eklenmesi suretiyle, diğer yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA,02/04/2015 tarihinde oybirliği ile karar verildi.
