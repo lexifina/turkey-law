@@ -1,0 +1,13 @@
+4. Hukuk Dairesi 2015/3238 E. , 2015/4092 K.
+
+"İçtihat Metni"Asliye Hukuk Mahkemesi
+
+Davacı İçişleri Bakanlığı vekili Avukat ... tarafından, davalı ... aleyhine 12/11/2012 gününde verilen dilekçe ile rücuen tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne dair verilen 22/05/2014 günlü kararın Yargıtay’ca incelenmesi davacı vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+1- Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre aşağıdaki bendin kapsamı dışında kalan temyiz itirazları reddedilmelidir.
+2- Diğer temyiz itirazlarına gelince;
+Dava, rücuen tazminat ödetilmesi istemine ilişkindir. Mahkemece, dava kısmen kabul edilmiş; karar davacı tarafından temyiz etmiştir.
+Mahkemece, yargılama giderleri davanın kısmen kabul kısmen ret edilmesi nedeniyle taraflar arasında paylaştırılmış ve davacı yararına kabul edilen tutar üzerinden 305,00 TL vekalet ücretine hükmedilmiştir.
+Karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi'nin 12. maddesinde; (1) Tarifenin ikinci kısmının ikinci bölümünde gösterilen hukuki yardımların konusu para veya para ile değerlendirilebiliyor ise avukatlık ücreti, davanın görüldüğü mahkeme için Tarifenin İkinci Kısmında belirtilen maktu ücretlerin altında kalmamak kaydıyla (yedinci maddenin ikinci fıkrası, dokuzuncu maddenin birinci fıkrasının son cümlesi ile onuncu maddenin son fıkrası hükümleri saklı kalmak kaydıyla,) tarifenin üçüncü kısmına göre belirlenir.
+(2) Ancak hükmedilen ücret kabul veya reddedilen miktarı geçemez.
+Şu durumda, mahkemece, davanın para ile değerlendirilebiliyor olması nedeni ile davacı yararına hesaplanacak vekalet ücretinin tarifenin 12. maddesi uyarınca davanın kabul edilen bölümü üzerinden maktu ücretin altında kalmamak üzere tarifenin üçüncü kısmına göre belirlenmesi gerekirken yanılgılı gerekçe ile eksik vekalet ücretine hükmedilmesi isabetli olmadığından kararın bozulması gerekirse de anılan yanılgı yeniden yargılama yapılmasını gerektirmediğinden HUMK 438/son maddesi uyarınca hükmün düzeltilerek onanması gerekmiştir.
+SONUÇ: Temyiz olunan kararın yukarıda (2) sayılı bentte gösterilen nedenle, hüküm fıkrasının 3 no'lu bendinde yer alan “...305,00 TL...” rakamı silinerek yerine “...1.500,00 TL...” rakamı yazılmasına, davacının diğer temyiz itirazlarının ilk bentteki nedenlerle reddi ile kararın düzeltilen bu biçimi ile ONANMASINA 02/04/2015 gününde oybirliğiyle karar verildi.
