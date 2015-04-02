@@ -1,0 +1,19 @@
+10. Hukuk Dairesi 2015/3431 E. , 2015/6348 K.
+
+"İçtihat Metni"Mahkemesi :Antalya 1. İş Mahkemesi
+Tarihi :01.12.2014
+No :2014/329-2014/574
+
+Dava, trafik iş kazası sonucu sürekli iş göremez hale gelen sigortalıya yapılan yardımlardan oluşan Kurum zararının, ilk davadan bakiyesinin, 506 sayılı Yasanın 9., 10. ve 26. maddeleri gereğince tahsili istemine ilişkindir.
+Mahkemece, bozma ilamına uyularak, ilamında belirtildiği şekilde davanın konusuz kalması nedeniyle karar verilmesine yer olmadığına karar verilmiştir.
+Hükmün, davacı Kurum ve davalılardan H.. Ş.. vekilleri tarafından temyiz edilmesi üzerine, temyiz isteklerinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+Mahkemece, bozma ilamı sonrasında yürütülen yargılama sürecinde dava konusu borcun 6111 sayılı Kanun kapsamında yapılandırılması nedeniyle karar verilmesine yer olmadığına karar verilmiştir.
+6111 sayılı Kanunun 17. maddesinin yirmialtıncı fıkrasında. "işverenlerin ve üçüncü şahısların, 5510 sayılı Kanunun 14 üncü, 21 inci, 23 üncü, 39 uncu ve 76 ıncı maddeleri, 506 sayılı Kanunun mülga 10 uncu, 26 nci, 27 nci ve 28 inci maddeleri, 1479 sayılı Kanunun mülga 63 üncü maddesi ve 5434 sayılı Kanunun mülga 129 uncu maddesi gereğince iş kazası ve meslek hastalığı, malullük, adi malullük ve ölüm halleri ile genel sağlık sigortalısına ve bunların bakmakla yükümlü olduğu kişilere yönelik fiiller nedeniyle ödemekle yükümlü bulundukları her türlü borçları ile bu borçlara kanuni faiz uygulanan sürenin başlangıcından bu Kanunun yayımlandığı tarihe kadar geçen süre için TEFE/ÜFE aylık değişim oranlan esas alınarak hesaplanacak tutarın, bu Kanunda belirtilen süre ve şekilde ödenmesi halinde bu borçlara uygulanan kanuni faizin tahsilinden vazgeçilir." hükmü yer almaktadır.
+Bu düzenleme uyarınca, iş kazası ve meslek hastalığı, malullük, adi malullük ve ölüm halleri ile genel sağlık sigortalısına ve bunların bakmakla yükümlü olduğu kişilere yönelik fiiller nedeniyle açılan rücuan alacak davaları sonucunda verilen mahkeme kararları ile belirlenen ve ödemekle yükümlü bulunulan borçlar için
+
+02.05.2011 tarihine kadar yeniden yapılandırma başvurusunda bulunulması halinde, 6111 sayılı Kanuna göre ödenecek toplam tutar hesaplanacak; suresinde ödenmeyen veya eksik ödenen taksitlerin belirtilen şekilde de ödenmemesi veya bir takvim yılında ikiden fazla taksitin süresinde ödenmemesi veya eksik ödenmesi halinde ise bu Kanun hükümlerinden yararlanma hakkı kaybedilecektir.
+Bununla birlikte, anılan madde kapsamında bulunan Kurum alacağının tahsili amacıyla açılan rucü davalarının yargılama sürecinde, 6111 sayılı Yasadan yararlanmak için Kuruma başvuruyu engelleyen bir düzenleme de bulunmamaktadır.
+Dava açıldıktan sonra meydana gelen bir olay nedeniyle dava konusunun ortadan kalkması; eş söyleyişle tarafların, davanın esası hakkında karar verilmesinde hukuki yararının kalmaması halinde; bu olayın hükümde göz önüne alınması ve mahkemenin, davanın konusuz kalması sebebiyle esas hakkında karar verilmesine yer olmadığına karar vermesi gerekmektedir.
+Davacı Kurum'un cevabi yazısı ekinde bulunan yapılandırma belgelerinde Antalya 1. İş Mahkemesinin 2003/1063 sayılı dosyasına ilişkin olarak alacağın yapılandırılmış olduğunun belirtildiği anlaşılmakta olup, yapılandırılan alacağın ilk rücu dosyasına mı işbu davaya mı ilişkin olduğu yöntemince araştırılmadan hüküm kurulması usul ve yasaya aykırı olup bozma sebebidir.
+O halde, davacı Kurum ve davalılardan H.. Ş.. vekillerinin bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+S O N U Ç : Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA, temyiz harcının istem halinde davalılardan H.. Ş..'na iadesine, 02.04.2015 gününde oybirliğiyle karar verildi.
