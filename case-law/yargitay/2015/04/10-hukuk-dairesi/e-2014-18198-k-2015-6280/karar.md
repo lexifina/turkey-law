@@ -1,0 +1,10 @@
+10. Hukuk Dairesi 2014/18198 E. , 2015/6280 K.
+
+"İçtihat Metni"İş Mahkemesi
+
+Dava, iptal istemine ilişkindir.
+Mahkemece, davanın reddine karar verilmiştir.
+Hükmün davacı avukatı tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+6183 sayılı Kanun hükümleri kapsamında düzenlenen ödeme emirlerinin iptaline yönelik davada, ilgili takip dosyaları ve ödeme emirlerinin davalı Kurumca yargılama aşamasında iptal edilmesi üzerine davanın konusuz kaldığı belirgin bulunmasına karşın, mahkemece dava tarihinde yanılgıya düşülüp, davanın açıldığı tarihten önce Kurum iptal işleminin gerçekleştirildiği benimsenerek, istemin reddine karar verilmesi, usul ve yasaya aykırı olup bozma nedenidir.
+Ne var ki; bu aykırılığın giderilmesi yeniden yargılama yapılmasını gerektirmediğinden karar bozulmamalı, 6100 sayılı Hukuk Muhakemeleri Kanununun geçici 3. maddesinin yollamasıyla 1086 sayılı Hukuk Usulü Muhakemeleri Kanununun 438. maddesi gereğince düzeltilerek onanmalıdır.
+S O N U Ç : Gerekçeli karar başlığında "29.01.2013" olarak yazılı dava tarihinin "15.01.2013" olarak düzeltilmesine, hükmün 1 numaralı bendinde yer alan sözcüklerin çıkartılarak yerine “Konusuz kalan davanın esası hakkında karar verilmesine yer olmadığına,” sözcüklerinin yazılmasına, 2 numaralı bendinde yer alan sözcüklerin çıkartılarak yerine “Davacı tarafça karşılanan harç tutarlarının karar kesinleştiğinde ve isteği durumunda kendisine geri verilmesine,” sözcüklerinin yazılmasına, 3 numaralı bendinde yer alan sözcüklerin çıkartılarak yerine “Avukatlık Asgari Ücret Tarifesi gereğince belirlenen 1.500,00 TL. avukatlık ücretinin davalı Kurumdan alınarak vekil ile temsil olunan davacıya verilmesine,” sözcüklerinin yazılmasına ve bu şekliyle hükmün DÜZELTİLEREK ONANMASINA, aşağıda yazılı temyiz harcının davacıdan alınmasına, 02.04.2015 gününde oybirliğiyle karar verildi.
