@@ -1,0 +1,9 @@
+13. Hukuk Dairesi 2015/8548 E. , 2015/10468 K.
+
+"İçtihat Metni"... vekili avukat ... ile ... vekili avukat ... aralarındaki dava hakkında... Tüketici Mahkemesinden verilen 18/12/2014 gün ve 2014/2190-2014/4380 sayılı hükmün davacı avukatı tarafından temyiz edilmesi üzerine dosya incelendi gereği konuşuldu.
+KARAR
+Davacı, davalının kullandığı krediler nedeniyle masraf olarak kendisinden kesilen 771,34 TL, 850,00TL ve 750,00TL nin iadesi için hakem heyetine başvurduğunu, hakem heyetinin üç ayrı kararla bu bedellerin iadesine hükmetmesinin usulsüz olduğunu ileri sürerek iptallerine karar verilmesini istemiştir.
+Davalı, davanın reddini dilemiştir.
+Mahkemece, davanın reddine, karar verilmiş; hüküm, davacı tarafından temyiz edilmiştir.
+4822 sayılı Tüketicinin Korunması Hakkında Kanun'un 22/5. maddesi gereğince 2014 yılı için değeri 1.272.19 TL nin altında kalan uyuşmazlıklarda Tüketici Sorunları Hakem Heyetleri'ne başvuru zorunludur. Bu uyuşmazlıklarda heyetin verecekleri kararlar tarafları bağlar. Taraflar, bu kararlara karşı 15 gün içinde Tüketici Mahkemesi'ne itiraz edebilirler. Tüketici Sorunları Hakem Heyeti kararına karşı yapılan itiraz üzerine Tüketici Mahkemesi'nin vereceği karar kesindir. Davacı eldeki davayı Tüketici Hakem Heyetinin Kararı'nın iptali istemiyle açmıştır. Uyuşmazlık konusu her bir hakem heyeti kararının değeri yukarıda açıklanan parasal sınırın altında kaldığından 4822 sayılı Tüketicinin Korunması Hakkında Kanunun 22/5. maddesi gereğince davacının temyiz hakkı bulunmamaktadır. O nedenle miktar itibariyle kesin olan karara ilişkin temyiz dilekçesinin reddine karar verilmesi gerekmiştir.
+SONUÇ:Yukarıda açıklanan nedenle temyiz dilekçesinin REDDİNE, peşin alınan 27,70 TL harcın istek halinde iadesine, HUMK’nun 440/III-2 maddesi uyarınca karar düzeltme yolu kapalı olmak üzere, 02/04/2015 gününde oybirliğiyle karar verildi.
