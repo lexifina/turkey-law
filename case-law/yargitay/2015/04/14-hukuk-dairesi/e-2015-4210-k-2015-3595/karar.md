@@ -1,0 +1,14 @@
+14. Hukuk Dairesi 2015/4210 E. , 2015/3595 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Davacı vekili tarafından, davalılar aleyhine 22.08.2013 gününde verilen dilekçe ile ortaklığın giderilmesi istenmesi üzerine yapılan duruşma sonunda; davanın kabulüne dair verilen 29.05.2013 günlü hükmün Yargıtayca incelenmesi davalılardan ... tarafından istenilmekle süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+K A R A R
+Dava, ortaklığın giderilmesi isteğine ilişkindir.
+Mahkemece, davanın kabulüne, satış suretiyle ortaklığın giderilmesine karar verilmiştir.
+Hükmü, davalılardan ... temyiz etmiştir.
+Paydaşlığın satış yoluyla giderilmesi halinde dava konusu taşınmaz üzerinde bina, ağaç vs gibi bütünleyici parça varsa bunların arzla birlikte satılması gerekir. Ancak muhtesatın bir kısım paydaşlara ait olduğu konusunda tapuda şerh varsa veya bu hususta bütün paydaşlar ittifak ediyorlarsa ve muhdesat arzın değerinde bir artış meydana getiriyorsa bu artışın belirlenmesi için dava tarihi itibariyle arzın ve muhdesatın değerleri ayrı ayrı tespit edilir. Belirlenen bu değerler toplanarak taşınmazın tüm değeri bulunur. Bulunan bu değerin ne kadarının arza ne kadarının muhdesata isabet ettiği oran kurulmak suretiyle belirlenir. Satış sonunda elde edilecek bedelin bölüştürülmesinde bu oranlar esas alınarak yapılır. Muhdesata isabet eden kısım muhdesat sahibi paydaşa, geri kalan bedel ise payları oranında paydaşlara dağıtılır. Bütünleyici parçanın arzın paydaşlarına değil de üçüncü şahsa ait olduğunun anlaşılması halinde bu kimseyi muhdesat sahibi olarak davaya dahil etme ve ona satış bedelinden pay vermek mümkün değildir.
+Somut olayda; dava konusu taşınmaz üzerinde bulunan üç katlı kargir evin davacı ... tarafından davalılardan muvafakatname alınarak inşa edildiği, yargılama sırasında da davalılar tarafından bu evin davacıya aidiyeti konusunda bir itiraz ileri sürülmediği dolayısıyla söz konusu evin davacıya ait olduğu konusunda taraflar arasında bir uyuşmazlık bulunmadığı anlaşılmaktadır.
+Ancak bu konuda dairemizin yukarıdaki ilkeleri doğrultusunda oran kurulmadığı gibi satış sonrası elde edilecek bedelin bu orana göre de dağıtımına karar verilmemiştir.
+Bu durumda mahkemece mahallinde yeniden keşif yapılarak dava tarihi itibariyle arzın ve muhdesatın değerleri ayrı ayrı tespit edilerek oran kurulduktan sonra satış bedelinin de buna göre paylaştırılması gerekirken belirtilen hususlar üzerinde durulmadan eksik inceleme ile yazılı şekilde hüküm kurulması doğru görülmemiş, bu sebeple kararın bozulması gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle davalılardan ...'nun temyiz itirazlarının kabulü ile hükmün BOZULMASINA, peşin yatırılan harcın istek halinde yatırana iadesine, 02.04.2015 tarihinde oybirliğiyle karar verildi.
