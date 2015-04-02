@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2014/7031 E. , 2015/6366 K.
+
+"İçtihat Metni"
+Sosyal Güvenlik Kurumu Başkanlığı adına Av. ... ile 1- ... adına Av. ... 2-... 3-...Sigorta AŞ adına Av.... aralarındaki dava hakkında Germencik Asliye Hukuk (İş) Mahkemesinden verilen 09.10.2013 günlü ve 2007/41-2013/601 sayılı hükmün, davacı Kurum avukatı tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+7201 sayılı Kanunun 11’inci maddesi uyarınca vekil vasıtasıyla takip edilen işlerde tebligat vekile yapılır. Anılan madde gereğince gıyabi hükmün vekili yerine davalı ... ... Sigorta AŞ'ne tebliği usulsüz olduğundan; gıyabi hükmün davalı ...... Sigorta AŞ vekiline yöntemince tebliğ edilerek, temyiz süresi geçtikten ve gerektiğinde 6100 sayılı Hukuk Muhakemeleri Kanununun geçici 3. maddesindeki düzenleme de gözetilerek, Hukuk Usulü Muhakemeleri Kanununun 432. maddesindeki prosedür işletildikten sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, temyiz itirazlarının bu noksanlık giderilip dosya geldikten sonra incelenmesine, 02.04.2015 gününde oybirliğiyle karar verildi.
