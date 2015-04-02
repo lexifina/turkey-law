@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2015/3240 E. , 2015/9171 K.
+
+"İçtihat Metni"Tebliğname No : 5 - 2014/322907
+
+Resmi belgede sahtecilik, dolandırıcılık, suç işlemek amacıyla örgüt kurmak ve üye olmak suçlarından sanık A.. Y.. ve suç ortaklarının yapılan yargılanmaları sırasında; İstanbul 3. Ağır Ceza Mahkemesiyle İstanbul 20. Ağır Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine, her iki mahkemenin dava dosyaları arasında sanıkları ve suçları yönünden şahsi, hukuki ve fiili irtibat bulunduğu anlaşılmakla, davaların birlikte yürütülmesinde yarar görüldüğünden, İstanbul 3. Ağır Ceza Mahkemesinin 2013/540 Esas sayılı dava dosyası ile İstanbul 20. Ağır Ceza Mahkemesinin 2008/142 Esas sayılı dava dosyalarının BİRLEŞTİRİLMESİNE, davanın İstanbul 20. Ağır Ceza Mahkemesinin 2008/142 Esas sayılı dosyası üzerinden yürütülmesine, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 02/04/2015 tarihinde oybirliğiyle karar verildi.
