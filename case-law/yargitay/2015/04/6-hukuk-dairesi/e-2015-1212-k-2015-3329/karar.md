@@ -1,0 +1,12 @@
+6. Hukuk Dairesi 2015/1212 E. , 2015/3329 K.
+
+"İçtihat Metni"MAHKEMESİ : İstanbul 16. İcra Hukuk Mahkemesi
+TARİHİ : 25/11/2014
+NUMARASI : 2014/591-2014/858
+
+İcra mahkemesince verilmiş bulunan yukarıda tarih ve numarası yazılı karar, davalı tarafından süresi içinde temyiz edilmiş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Dava, kira alacağının tahsili için girişilen takibe vaki itirazın kaldırılması ve tahliye istemine ilişkindir. Mahkemece, istemin kabulü ile itirazın kaldırılmasına ve kiralananın tahliyesine karar verilmiş, karar davalı tarafından temyiz edilmiştir.
+1-Tarafların karşılıklı iddia ve savunmalarına, dayandıkları belgelere, temyiz olunan kararda yazılı gerekçelere göre, davalının alacağa yönelik temyiz itirazları yerinde değildir.
+2-Davalının tahliyeye yönelik temyiz itirazlarına gelince; davacı 15.08.2014 tarihinde başlattığı icra takibinde, ödenmeyen 2014-2015 yılı yıllık kira alacağı toplam 20.673,60-TL asıl, 438,60-TL işlemiş faizin tahsilini istemiş, ödeme emri borçluya 21.08.2014 tarihinde tebliğ edilmiştir. Dava ise 05.09.2014 tarihinde açılmıştır. Bu durumda yasal 30 günlük süre beklenmeden açılan davada tahliye isteminin reddi gerekirken yazılı şekilde tahliyeye de karar verilmesi doğru değildir.
+Karar bu nedenle bozulmalıdır.
+SONUÇ:Yukarıda (1) No'lu bentte yazılı nedenle kararın alacağa ilişkin kısmının ONANMASINA, (2) No'lu bentte açıklanan nedenlerle temyiz itirazlarının kabulü ile 6100 sayılı HMK.ya 6217 Sayılı Kanunla eklenen geçici 3.madde hükmü gözetilerek HUMK.nın 428 ve İİK.nın 366.maddesi uyarınca kararın tahliyeye ilişkin bölümünün BOZULMASINA ve onanan kısım için aşağıda yazılı temyiz giderinin temyiz edenden alınmasına 02.04.2015 tarihinde oybirliğiyle karar verildi.
