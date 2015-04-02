@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2014/6906 E. , 2015/6224 K.
+
+"İçtihat Metni"
+Sosyal Güvenlik Kurumu Başkanlığı adına Av. ... ile 1-...İnş. Taah. Tic. San. Ltd. Şti. Adına Av. ...; 2- ...İnş. Pet. Nak. Gıda Tic. San. Ltd. Şti; 3- ... İnş. San. Ve Tic. Ltd. Şti. aralarındaki dava hakkında ...Asliye Hukuk Mahkemesi tarafından İş Mahkemesi sıfatıyla verilen 20.11.2013 günlü ve 2011/140-2013/517 karar sayılı hükmün, davalı ... İnş. Taah. Tic. San. Ltd. Şti. avukatı tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Mahkemece, davalılardan ... İnş. Pet. Nak. Gıda Tic. San. Ltd. Şti.ne gıyabi kararın usulünce tebliğ edilemediği anlaşıldığından; gıyabi hükmün anılan davalıya yöntemince tebliğ edilerek, temyiz süresi geçtikten ve gerektiğinde 6100 sayılı Hukuk Muhakemeleri Kanununu Geçici 3. maddesi gereğince, 1086 sayılı Hukuk Usulü Muhakemeleri Kanununun 432. maddesindeki prosedür işletildikten sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, 02.04.2015 gününde oybirliğiyle karar verildi.
