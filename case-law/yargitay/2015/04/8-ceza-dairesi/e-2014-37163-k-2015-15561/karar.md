@@ -1,0 +1,9 @@
+8. Ceza Dairesi 2014/37163 E. , 2015/15561 K.
+
+"İçtihat Metni" Parada sahtecilik suçundan sanık ... hakkında 04.11.2008 tarihli verilen hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanmasına ve 5237 sayılı TCK.nun 197/1. madde ve fıkrası uyarınca hükümlülüğüne dair; Ağır Ceza Mahkemesinin 21.11.2013 gün ve 2013/254 esas, 2013/218 karar sayılı hükmün süresi içinde Yargıtay'ca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+
+Gereği görüşülüp düşünüldü:
+
+Yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin soruşturma sonucunda oluşan inanç ve takdirine, suçun oluşumuna ve niteliğine uygun kabul ve uygulamasına, hukuka uygun, yasal ve yeterli olarak açıklanan gerekçeye göre sanığın, erteleme hükümlerinin uygulan- ması gerektiğine yönelik temyiz itirazlarının reddine, ancak:
+Sanık hakkında suçun işleniş biçimi, ele geçen para miktarı gerekçe gösterilerek alt sınırdan ceza tayin edildiğinin belirtilmesine karşın, hürriyeti bağlayıcı ce- za yanında tayin olunan adli para cezasına esas alınan birim gün sayısının farklı bir gerekçe gösterilmeksizin alt sınırın üstünde belirlenmesi suretiyle çelişkiye neden olunması,
+Yasaya aykırı ise de, yeniden yargılama yapılmasını gerektirmeyen bu hususun, 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nun 322. maddesi gereğince düzeltilmesi mümkün bulunduğundan, “sanığa hapis cezası yanında hükmolunan adli para cezasına esas alınan 300 günün 5 güne, TCK.nun 62. maddesinin uygulanmasıyla belirlenen 250 günün 4 güne, bir gün karşılığı takdir olunan 20 TL ile sonuç gün sayısının çarpılması sonucu bulunan 5000 TL'nin 80 TL’ye indirilmesi” suretiyle sair yönleri usul ve yasaya uygun olan hükmün (DÜZELTİLEREK ONANMASINA), 02.04.2015 gününde oybirliğiyle karar verildi.
