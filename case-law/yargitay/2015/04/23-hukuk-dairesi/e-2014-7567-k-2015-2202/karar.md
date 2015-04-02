@@ -1,0 +1,12 @@
+23. Hukuk Dairesi 2014/7567 E. , 2015/2202 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasında görülen asıl ve birleşen alacak davaları sonucunda verilen hükmün bozulmasına ilişkin Dairemizin 14.03.2014 gün ve 2013/8950 Esas, 2014/1938 Karar sayılı ilamının karar düzeltme yoluyla incelenmesi asıl davada davalılar-birleşen davada davacılar ... ve ... vekili tarafından istenilmekle, dosya incelendi, gereği görüşüldü:
+- KARAR -
+Asıl davada davacı-birleşen davada davalı vekili, müvekkili şirkete ait arsa üzerine yüklenici davalılar tarafından inşaat yapılmak üzere taraflar arasında arsa payı karşılığı inşaat sözleşmesi imzalandığını, ancak davalı yüklenicilerin edimlerini yerine getirmediğini ileri sürerek, kira (gecikme) tazminatı, cezai şart ile eksik ve kusurlu işler bedelinin tahsilini istemiş, yükleniciler vekili ise birleşen davalarda dava konusu bağımsız bölümlere konulan ipoteklerin zamanında kaldırılmadığını ve müvekkillerine sözleşme dışı işler yaptırıldığını ileri sürerek, bu işler bedeli ile sözleşmede belirlenen cezai şart ve uğradıkları zararın tahsilini talep ve dava etmiştir.
+Asıl ve birleşen davalarda davalılar vekilleri, davanın reddini savunmuşlardır.
+Mahkemece yapılan yargılama sonunda; asıl davada davalı-birleşen davada davacı yüklenicilerin inşaatları süresi içinde tamamladıkları, eksik ve kusurlu işler bulunduğu, cezai şart koşullarının oluşmadığı gerekçesiyle, arsa sahibi şirketin açtığı davaların kısmen kabulüne, yüklenicilerin açtığı davalarda ise fazla yapılan iş bedellerinin tahsiline, ipoteklerinin kaldırılmaması nedeniyle istenen cezai şart istemi koşulları oluşmadığı gerekçesi ile bu talebin reddine karar verilmiş, taraf vekillerinin temyizi üzerine, Dairemizin 14.03.2014 gün ve 2013/8950 E., 2014/1938 K. sayılı ilamı ile hüküm taraflar yararına bozulmuştur.
+Bu kez, asıl davada davalılar-birleşen davada davacılar ... ve ... vekili karar düzeltme talebinde bulunmuştur.
+Yargıtay ilamında belirtilen gerektirici sebeplere göre, HUMK'nın 440. maddesinde sayılan hallerden hiçbirisine uymayan karar düzeltme istemnin reddi gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, asıl davada davalılar-birleşen davada davacılar ... ve ... vekilinin karar düzeltme isteminin REDDİNE, 170,00 TL harç ve takdiren 251,00 TL para cezasının karar düzeltme isteyenlerden alınarak Hazine'ye gelir kaydedilmesine, 02.04.2015 tarihinde oybirliğiyle karar verildi.
