@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2014/11345 E. , 2015/5813 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm : TCK' nın 85/1, 62/1, 50/4, 50/1-a, 52/2-4. maddeleri uyarınca mahkumiyet
+
+Taksirle öldürme suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii ile katılanlar vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Yapılan yargılamaya toplanıp karar yerinde gösterilen delillere mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine incelenen dosya kapsamına göre, sanık müdafinin ve katılanlar vekilinin, sair temyiz itirazlarının reddine, ancak;
+1) 13.09.2012 günü saat 16.30 sıralarında sanık ...'ın idaresindeki ... plakalı kamyonla meskun mahal dışı, 6,5 metre genişliğindeki, iki yönlü, iki istikamet de devamlı çizgi ile ayrılmış yolda... yönünden gelip ... yönünde seyri sırasında, aynı yönde ön tarafında seyreden sürücü ...'un idaresindeki ... çekici plakalı tırı yasağa rağmen geçmeye çalıştığı esnada karşı şeride geçmesi neticesinde, karşı yönden gelmekte olan sürücü ...'nün idaresindeki ... plakalı kamyona çarptığı ve ...'nün ölümüne sebebiyet verdiği olayda, tam kusurlu olduğu tespit ve kabul edilen sanık hakkında, iki sınır arasında temel ceza belirlenirken suçun işleniş biçimi, failin taksire dayalı kusurunun yoğunluğu, meydana gelen zararın ağırlığı, maddede öngörülen cezanın alt sınırı da nazara alınmak suretiyle, uygun bir cezaya hükmedilmesi gerektiği nazara alınarak, adalet ve hakkaniyet kuralları uyarınca alt sınırdan daha fazla uzaklaşmak suretiyle ceza tayini gerekirken, yazılı şekilde cezaya hükmolunması;
+2) Olayın meydana geldiği iki istikamet de devamlı çizgi ile ayrılmış yolda, geçmenin yasak olmasına rağmen sanığın önünde seyreden sürücü ...'un idaresindeki tırı geçmeye çalışırken karşı şeridi ihlal etmesi nedeniyle kazanın meydana geldiği, böylece sanık hakkında bilinçli taksirin koşullarının oluştuğu gözetilmeden TCK'nın 22/3. maddesinin uygulanmaması suretiyle eksik ceza tayini,
+Kanuna aykırı olup, katılanlar vekili ve sanık müdafiinin temyiz itirazları bu nedenle yerinde görüldüğünden, 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince, hükmün isteme uygun olarak BOZULMASINA, 03.04.2015 tarihinde oybirliğiyle karar verildi.
