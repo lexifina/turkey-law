@@ -1,0 +1,5 @@
+23. Hukuk Dairesi 2015/2660 E. , 2015/2271 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi (Ticaret Mahkemesi Sıfatıyla)
+Yargıtay Birinci Başkanlık Kurulu'nun 19.01.2015 tarih ve 8 sayılı Kararı'nın dayanağı olan 2797 sayılı Yargıtay Kanunu'nun 6545 sayılı Kanun'un 31. maddesi ile değişik 14/2-a bendinde, daireler arası iş bölümünün belirlenmesinde mahkeme kararındaki nitelendirmenin esas alınacağı öngörülmüştür. Mahkemenin nitelendirilmesine göre uyuşmazlık; yüklenici şifayı olmayan davacının eser sözleşmesine dayalı olarak inşaat için yaptığı harcamaların tahsili istemine ilişkin olup, 15 Hukuk Dairesi'nin 2008/1508 E., 2009/906 K. sayılı bozma ilamına göre, kararın temyiz incelemesi Yüksek 15. Hukuk Dairesi'nin görevine girmektedir. Ne var ki, anılan Yüksek Dairece daha önce dosya Dairemize gönderildiğinden, iş bölümü uyuşmazlığının çözümlenmesi için dosyanın Hukuk Daireleri Başkanlar Kurulu'na gönderilmesi gerekmektedir.
+SONUÇ: Yukarıda açıklanan nedenlerle dosyanın Hukuk Daireleri Başkanlar Kurulu'na GÖNDERİLMESİNE, 03.04.2015 tarihinde oybirliğiyle karar verildi.
