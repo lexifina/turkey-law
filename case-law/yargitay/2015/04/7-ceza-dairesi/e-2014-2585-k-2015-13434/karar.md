@@ -1,0 +1,14 @@
+7. Ceza Dairesi 2014/2585 E. , 2015/13434 K.
+
+"İçtihat Metni"MAHKEMESİ : Asliye Ceza Mahkemesi
+SUÇ : 4733-5607 sayılı Yasalara aykırılık
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+...'nin temyizine yönelik yapılan incelemede;
+Açılan kamu davasının niteliğine ve suç tarihine göre suçtan doğrudan zarar görmeyen ve katılma hakkı bulunmayan...'nin temyiz inceleme isteğinin 5320 sayılı Yasa'nın 8/1 maddesi gereğince yürürlükte bulunan CMUK'nin 317. maddesi uyarınca REDDİNE,
+Sanığın temyiz istemine yönelik incelemede ise;
+Suç tarihi ve suça konu eşyanın niteliğine göre, sanığa atılı eylemin 4733 sayılı kanunun 8/4 maddesinde öngörülen suçu oluşturacağı gözetilmeden, yalnızca anılan bu hüküm uyarınca sanığın mahkumiyetine karar verilmesi ile yetinilmesi gerekirken oluşa ve dosya kapsamına uygun düşmeyen gerekçelerle eylem bölünerek 4733 sayılı Yasa'ya muhalefet suçundan beraat hükmü ve 5607 sayılı Yasa'ya muhalefet suçundan mahkumiyet hükmü verilmesi,
+Sanığın savunmasında, hakkında hükmün açıklanmasının geri bırakılması hükümlerinin uygulanmasını talep etmesi ve hükmün açıklanmasının geri bırakılması hükümlerinin uygulanmasına engel halin bulunmaması hususları nazara alınarak davaya konu eşyanın cif değerine göre...'nce tespit edilen eşyanın ithalinde öngörülen... vergileri ve diğer eş etkili vergiler ile mali yükler toplamından oluşan... kamu zararı olduğunun sanığa bildirilmesi ve sonucuna göre gerektiğinde 5271 sayılı CMK'nin 231/9 maddesi hükümleri gözetilerek bir karar verilmesi gerekirken adli sicil kaydına göre silinme koşulları oluşmuş ilam dışında kaydı bulunmayan sanık hakkında, kasıtlı suçtan mahkumiyeti bulunduğundan bahisle hakkında hükmün açıklanmasının geri bırakılmasına yer olmadığına karar verilmesi,
+5237 sayılı TCK'nın 62. maddesinde takdiri indirim nedeni olarak "failin geçmişi, sosyal ilişkileri, fiilden sonraki ve yargılama sürecindeki davranışları, cezanın failin geleceği üzerindeki olası etkileri gibi" hususların düzenlenmesi karşısında, suç tarihinde düzenlenen adli sicil kaydına göre silinme koşulları oluşmuş ilam dışında kaydı bulunmayan sanık hakkında, sabıkalı geçmişi gözetilerek olumlu kanaat hasıl olmadığından bahisle TCK 62/1 maddesinin uygulanmasına yer olmadığına karar verilmesi,
+Suçtan doğrudan zarar görmeyen ve katılma hakkı bulunmayan ...'nin davaya katılan olarak kabul edilip lehine vekalet ücretine hükmedilmesi,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görüldüğünden hükmün, 5320 sayılı Yasa'nın 8/1 maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nin 321.maddesi uyarınca sanığın cezada kazanılmış hakları saklı tutulmak üzere BOZULMASINA, 06/04/2015 tarihinde oybirliğiyle karar verildi.
