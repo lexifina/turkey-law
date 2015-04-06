@@ -1,0 +1,5 @@
+1. Ceza Dairesi 2014/6315 E. , 2015/2025 K.
+
+"İçtihat Metni"MAHKEMESİ : Ağır ceza Mahkemesi
+SUÇ : Kasten öldürme, hırsızlık
+Toplanan deliller karar yerinde incelenip, sanık maktul çocuk kasten öldürme ve hırsızlık suçlarının sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suçların niteliği tayin, maktul çocuk öldürme suçu açısından tahrike ve takdire, hırsızlık suçu yönünden takdire ilişen cezayı azaltıcı sebeplerin derecesi ve niteliği takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre verilen hükümlerde isabetsizlik görülmemiş olduğundan, sanık müdafiinin eksik incelemeye, suç niteliğine, lehe hükümlerin uygulanması gerektiğine; katılanlar vekilinin haksız tahrik bulunmadığına, yağma suçunun subut bulduğuna, takdiri indirim hükümlerinin uygulanmaması gerektiğine vesaireye yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle, kısmen re'sen de temyize tabi olan hükümlerin tebliğnamedeki düşünce gibi (ONANMASINA), 06/04/2015 gününde oybirliği ile karar verildi.
