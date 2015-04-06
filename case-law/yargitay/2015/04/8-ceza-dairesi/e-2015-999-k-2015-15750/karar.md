@@ -1,0 +1,15 @@
+8. Ceza Dairesi 2015/999 E. , 2015/15750 K.
+
+"İçtihat Metni" 6136 sayılı Yasaya aykırılık ve genel güvenliği tehlikeye sokacak şekilde kasten silahla ateş etme suçlarından sanık ... hakkında 28.07.2008 tarihli verilen hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hük- mün açıklanmasına ve 6136 sayılı Yasanın 13/1. ve 5237 sayılı TCK.nun 170/1-c madde ve fıkrası uyarınca hükümlülüğüne ve müsadereye dair; ... Asliye Ceza Mah- kemesinin 28.07.2008 gün ve 2008/104 esas, 2008/361 karar sayılı hükmün süresi içinde Yargıtay'ca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+
+Gereği görüşülüp düşünüldü:
+
+I- Dosyada mevcut ekspertiz ve Adli Tıp Kurumu raporlarına göre; ses ve gaz fişeklerini istimal etmek üzere imal edilmiş olan tabancanın “namlusu içerisinde bulu- nan gaz ayırıcı parçasının daire şeklinde delikli bir yapıda olduğu, bu haliyle de ses ve gaz fişeklerinden tadil özel şekil ve nitelikte fişekleri atabileceğinin” belirtilmesi, sanığın silahın kurusıkı olduğunu iddia edip fatura ibraz etmesi ve olayda tabanca ile birlikte ses-gaz fişeği kovanları ele geçirilmesi karşısında; tabancanın marka, model ve üretim yılı tespit olunup ... Bakanlığından marka, model ve üretim yılı itibariyle bu silahların mevcut haliyle üretilmesine izin verilip verilmediği sorularak, bu silahların üretim şeması getirtilip, suça konu silahın gaz ayırıcı parçasını gösterir fotoğ- rafları, faturası, polis kriminal ve Adli Tıp Kurumu raporları eklenerek üretici firmadan suça konu silah üzerinde imalattan sonra gaz ayırıcı parça üzerinde mermi geçişine imkan verecek şekilde tadilat yapılıp yapılmadığı sorulup dosya kül halinde Adli Tıp Kurumu'na gönderilerek silahın üretim izni verilen orijinal haline göre bilye geçişine imkan verecek şekilde gaz ayırıcı parçasının tadil edilip edilmediğine dair alınacak bir rapor ile 6136 sayılı Yasa kapsamında kalıp kalmadığı hususu kesin olarak saptandıktan sonra, ayrıca "kurusıkı" olarak tabir edilen tabanca olduğunun anlaşılması halinde ise, yerleşik yerde ateş etme şeklindeki eyleminin 5326 sayılı Kabahatler Kanunu'nun 36/1. madde ve fık- rasında tanımı yapılan gürültüye neden olma kapsamında idari yaptırımı gerektireceği gözetilmeden, eksik araştırmayla yazılı biçimde karar verilmesi,
+
+II- Kabul ve uygulamaya göre de;
+
+1- CMK.nun 231/11. maddesi uyarınca denetim süresi içerisinde kasten yeni bir suç işlemesi nedeniyle hükmün açıklanması halinde verilen hapis cezasının seçenek yaptırımlara çevrilemeyeceğinin gözetilmemesi,
+
+2- 6136 sayılı Yasaya aykırılık suçuna ilişkin olarak, suç tarihi itibariyle 5252 sayılı Yasanın 5/2. maddesi uyarınca temel adli para cezasının 450 TL'den fazla olamayacağının gözetilmemesi,
+
+Yasaya aykırı, sanık müdafiinin temyiz itirazları bu itibarla yerinde gö- rülmüş olduğundan hükümlerin bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nun 321. ve 326/son maddeleri gereğince kazanılmış haklar saklı kalmak kaydıyla (BOZULMASINA), 06.04.2015 gününde oybirliğiyle karar verildi.
