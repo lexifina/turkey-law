@@ -1,0 +1,15 @@
+13. Ceza Dairesi 2013/32241 E. , 2015/6307 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Karşılıksız yararlanma, mühür bozma
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+O yer Cumhuriyet Savcısının temyiz talebinin sadece karşılıksız yararlanma; sanık ...' in temyiz talebinin ise hem karşılıksız yararlanma hem de mühür bozma suçuna yönelik olduğu anlaşılmakla yapılan incelemede;
+I-Sanık hakkında mühür bozma suçu yönünden kurulan hükmün incelenmesinde;
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre sanık ...' in temyiz itirazları yerinde görülmemiş olduğundan reddiyle, usul ve kanuna uygun bulunan hükmün tebliğnameye uygun olarak ONANMASINA,
+II-Sanık hakkında karşılıksız yararlanma suçu yönünden kurulan hükmün incelenmesine gelince;
+Hakkında suça konu evde borç nedeniyle sökülen sayacı takarak kaçak su kullandığına dair tutanak düzenlenen sanığın dava konusu tutanak itibariyle sayacı kullanım süresi tespit edildikten sonra, mahallinde bilirkişi marifetiyle keşif yapılarak, söz konusu evde tüketilebilinecek ortalama su miktarı bilirkişiye hesaplattırıldıktan sonra bulunacak değerin suça konu dönemde evde tüketilen su miktarıyla uyumlu olup olmadığına ve tutanak öncesi tüketimlerle tutanak sonrası tüketimler arasında fark oluşup oluşmadığına dair bilirkişiden rapor alınıp sanığın karşılıksız yararlanma kastıyla hareket edip etmediği belirlendikten sonra hukuki durumunun tayin ve tespiti gerekirken eksik araştırma ve inceleme sonucu, yazılı şekilde karar verilmesi,
+Kabule göre ise;
+02.07.2012 tarihinde kabul edilip 28344 sayılı Resmi Gazetede yayımlanan ve 05.07.2012 tarihinde yürürlüğe giren 6352 sayılı “Yargı Hizmetlerinin Etkinleştirilmesi Amacıyla Bazı Kanunlarda Değişiklik Yapılması ve Basın Yoluyla İşlenen Suçlara İlişkin Dava ve Cezaların Ertelenmesi Hakkındaki” Kanun’un geçici 2. maddesinin 1. ve 2. fıkrası hükümleri birlikte ele alınıp değerlendirildiğinde yapılan değişiklikle amaçlananın bu kapsam dâhilindeki suçlar bakımından kurum zararının ödenmesi halinde, olayın sanığı hakkında ceza verilmesine yer olmadığı kararı verilerek işin esasına girilmesinin önlenmesi olduğu gözetilerek, öncelikle sanık tarafından yapılan kısmi ödemenin bilirkişi tarafından hesaplanacak olan kurum zararını karşılayıp karşılamadığının belirlenmesinin ardından karşılamadığının tespiti halinde ise sanığa “bilirkişi tarafından tespit edilecek vergiler dahil cezasız kaçak kullanım bedeline ilişkin (yapılan kısmi ödeme çıkarıldıktan sonra kalan) zarar miktarını gidermesi halinde 6352 sayılı Yasının Geçici 2/2 maddesi gereğince hakkında ceza verilmesine yer olmadığına karar verileceğine” dair bildirimde bulunularak sonucuna göre karar verilmesi gerektiği gözetilmeden yazılı şekilde karar verilmesi,
+Bozmayı gerektirmiş, o yer C. Savcısı ile sanık ...' in temyiz itirazı bu itibarla yerinde görülmüş olduğundan, hükmün açıklanan nedenlerle tebliğnameye uygun olarak BOZULMASINA, 06.04.2015 tarihinde oy birliğiyle karar verildi.
