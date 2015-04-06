@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2015/3281 E. , 2015/9388 K.
+
+"İçtihat Metni"Tebliğname No : 5 - 2014/345097
+
+Kişiyi hürriyetinden yoksun kılma suçundan sanık G.. K.. ve suç ortaklarının yapılan yargılanmaları sırasında; İzmir 15. Asliye Ceza Mahkemesiyle İzmir 5. Ağır Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine göre her iki mahkemenin dava dosyaları arasında sanıkları ve suçları yönünden şahsi, hukuki ve fiili irtibat bulunmadığı anlaşılmakla, davaların birlikte yürütülmesinde yarar görülmediğinden, İzmir 15. Asliye Ceza Mahkemesinin 2012/842 Esas sayılı dava dosyası ile İzmir 5. Ağır Ceza Mahkemesinin 2013/165 Esas sayılı dava dosyalarının BİRLEŞTİRİLMESİNE YER OLMADIĞINA, davaların ayrı ayrı yürütülmesine, İzmir 15. Asliye Ceza Mahkemesinin 03/02/2014 gün ve 2012/842 Esas sayılı BİRLEŞTİRME KARARININ KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 06/04/2015 tarihinde oybirliğiyle karar verildi.
