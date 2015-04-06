@@ -1,0 +1,6 @@
+1. Ceza Dairesi 2014/6428 E. , 2015/2052 K.
+
+"İçtihat Metni"MAHKEMESİ : Ağır Ceza Mahkemesi
+SUÇ : Kasten öldürme, kasten yaralama
+1- Maktülden katılanlar , sanığın eşi katılan karşı işlediği silahla kasten yaralama, katılan , sanığın maktül kasten öldürme suçlarından açılan davaya katılma ve bu suçlardan kurulan hükümleri temyize yetkileri bulunmadığından, katılanlar ve silahla kasten yaralama, katılan vekilinin kasten öldürme suçundan kurulan hükme yönelen temyiz istemlerinin reddine,
+2- Toplanan deliller karar yerinde incelenip, sanık kasten öldürme ve silahla eşini kasten yaralama suçlarının sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suçlarının niteliği tayin, cezayı azaltıcı tahrik ve takdiri indirim sebebinin nitelik ve derecesi takdir kılınmış, savunmaları inandırıcı gerekçelerle değerlendirilip kısmen reddedilmiş, incelenen dosyaya göre verilen hükümlerde isabetsizlik görülmediğinden, sanık müdafiinin meşru savunma koşullarının varlığına, haksız tahrik nedeniyle yapılan indirimin az olduğuna vesaireye, katılanlar suç vasfına, haksız tahrik ve takdiri indirim hükümlerinin uygulanmaması gerektiğine vesaireye yönelen, katılan vekilinin bir sebebe dayanmayan ve yerinde görülmeyen temyiz itirazlarının reddiyle, sanık hakkında kurulan hükümlerin tebliğnamedeki düşünce gibi ONANMASINA, 06/04/2015 gününde oybirliğiyle karar verildi.
