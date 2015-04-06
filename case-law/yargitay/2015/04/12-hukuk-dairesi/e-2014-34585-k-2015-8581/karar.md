@@ -1,0 +1,9 @@
+12. Hukuk Dairesi 2014/34585 E. , 2015/8581 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki borçlu tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Alacaklı tarafından borçlular aleyhine çeke istinaden yapılan kambiyo senetlerine özgü haciz yoluyla takipte, borçlulardan ...ortaklarından ... icra mahkemesine yaptığı şikayet başvurusunda iş ortaklığının taraf sıfatı bulunmadığını belirterek iş ortaklığı adına yapılan takibin ve ödeme emrinin iptalini talep etmiş, mahkemece itirazın yasal beş günlük süre içerisinde yapılmadığından bahisle şikayet reddedilmiştir.
+6098 sayılı Türk Borçlar Kanunu’nun 620. maddesine göre adi ortaklığın hükmi şahsiyeti bulunmadığından taraf ehliyeti yoktur. Taraf ehliyeti kamu düzeninden olup mahkemece kendiliğinden göz önüne alınmalıdır. Öte yandan yasanın emredici kuralından kaynaklanan ve bir hakkın yerine getirilmesi ile ilgili bulunan bu husus hakkında, ortaklardan her birinin, İİK.nun 16/2. maddesi gereğince, süresiz şikayet hakkı vardır. Adi ortaklığın tüzel kişiliği ve dolayısıyla taraf ehliyeti bulunmadığından adi ortaklık hakkında yapılan takibin ve çıkarılan ödeme emrinin hukuken geçerliliği bulunmamaktadır.
+O halde mahkemece bu husus re’sen gözetilerek ... hakkındaki takibin iptali yerine, yazılı gerekçe ile istemin süre aşımı nedeniyle reddine karar verilmesi isabetsizdir.
+SONUÇ : Borçlunun temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 06.04.2015 gününde oybirliğiyle karar verildi.
