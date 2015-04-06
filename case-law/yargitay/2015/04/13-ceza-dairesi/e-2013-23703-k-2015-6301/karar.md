@@ -1,0 +1,10 @@
+13. Ceza Dairesi 2013/23703 E. , 2015/6301 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Karşılıksız yararlanma
+HÜKÜM : Beraat
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+1-Güven apattmanı yöneticisi olup aleyhinde apartman ortak kullanım alanında kaçak su kullandığına dair yargılama yapılan sanığın öncelikle suç tarihi ve öncesi itibariyle yönetici olarak bulunduğu süre tespit edilip savunması da dikkate alınarak bilirkişi marifetiyle olay mahallinde keşif yapılması, belirlenecek sürede ortak kullanım alanında sarf edilebilecek su miktarı tespit edilip tüketimler arası fark oluştuğu takdirde ödenen fatura miktarı düşümü dahi yapıldıktan sonra karşılıksız yararlanma kastıyla hareket edip etmediğinin tayin ve tesbit edilmesi gerekirken eksik araştırma ve inceleme sonucu yazılı şekilde karar verilmesi,
+2-02.07.2012 tarihinde kabul edilip 28344 sayılı Resmi Gazetede yayımlanan ve 05.07.2012 tarihinde yürürlüğe giren 6352 sayılı “Yargı Hizmetlerinin Etkinleştirilmesi Amacıyla Bazı Kanunlarda Değişiklik Yapılması ve Basın Yoluyla İşlenen Suçlara İlişkin Dava ve Cezaların Ertelenmesi Hakkındaki” Kanun’un geçici 2. maddesinin 1. ve 2. fıkrası hükümleri birlikte ele alınıp değerlendirildiğinde yapılan değişiklikle amaçlananın bu kapsam dâhilindeki suçlar bakımından kurum zararının ödenmesi halinde, olayın sanığı hakkında ceza verilmesine yer olmadığı kararı verilerek işin esasına girilmesinin önlenmesi olduğu gözetilerek, sanığın kurum zararını giderip gidermediği sorularak, gidermediğinin tespiti halinde, sanığa bilirkişi tarafından normal tarifeye göre hesaplanacak olan cezasız kaçak kullanım bedelini ödeyerek şikayetçi kurumun zararını gidermesi halinde 6352 sayılı Yasanın Geçici 2/2 maddesi gereğince haklarında ceza verilmesine yer olmadığına karar verileceğine dair bildirimde bulunularak sonucuna göre sanığın hukuki durumunun belirlenmesi zorunluluğu,
+Bozmayı gerektirmiş, katılan vekilinin temyiz itirazı bu itibarla yerinde görülmüş olduğundan, hükmün açıklanan nedenlerle tebliğnameye uygun olarak BOZULMASINA, 06.04.2015 tarihinde oy birliğiyle karar verildi.
