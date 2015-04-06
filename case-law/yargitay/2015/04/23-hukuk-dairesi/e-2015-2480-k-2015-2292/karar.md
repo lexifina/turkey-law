@@ -1,0 +1,12 @@
+23. Hukuk Dairesi 2015/2480 E. , 2015/2292 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki kooperatif genel kurul kararının iptali davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kabulüne yönelik olarak verilen hükmün süresi içinde davalı vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Davacı vekili, davalı kooperatifin üyesi olduklarını, davalı kooperatifin 25.05.2014 tarihli genel kurul toplantısının 5. maddesinde karar altına alınan davacıların üyelik hakkını kira sözleşmesine dönüştürmek suretiyle üyelikten doğan haklarını yok eden kararın kendiliğinden hükümsüz, butlan olması sebebiyle ilgili kararın iptaline karar verilmesine talep ve dava etmiştir.
+Davalı vekili, davacıların Kooperatif Kanunu'nun 53. maddesine göre dava açma haklarının bulunmadığını, aynı taraflar arasında ve dava konusu aynı olan.... Asliye Hukuk Mahkemesi'nin 2013/192 E. sayılı genel kurul kararının iptali davasının derdest olup, bu nedenlerle öncelikle dava şartı yokluğu sebebiyle davanın reddini istemekle ayrıca davacıların muhalefet şerhi için divan başkanına başvurduklarının ve kabul edilmediği yönündeki iddialarının kesin delil ile ispat edilmedikçe dava açan ortak yönünden alınan kararlara karşı dava açma koşulunun yerine getirilmediğini savunarak, davanın reddini istemiştir.
+Mahkemece iddia savunma ve tüm dosya kapsamına göre; davalı kooperatifin 25.05.2014 günlü alacağın genel kurulunun 5. maddesi ile alınan kararın İmar Kanunu'nun 30 ve 36. maddeleri ile İmar Yönetmeliği'nin 52. maddesine aykırı olup, her ne kadar davacı vekilinin talebinin iptale ilişkin olsa da, mahkemece mutlak butlan durumunun tespit edilmiş olması nedeniyle buna göre bir değerlendirilme yapılması gerektiği gerekçesiyle, davanın kabulüne karar verilmiştir.
+Kararı, davalı vekili temyiz etmiştir.
+Dosyadaki yazılara, kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davalı vekilinin temyiz itirazları yerinde görülmemiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, davalı vekilinin tüm temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, alınması gereken harç peyin yatırıldığından yeniden harç alınmasına yer olmadığına, kararın tebliğinden itibaren 15 gün içerisinde karar düzeltme yolu açık olmak üzere, 06.04.2015 tarihinde oybirliğiyle karar verildi.
