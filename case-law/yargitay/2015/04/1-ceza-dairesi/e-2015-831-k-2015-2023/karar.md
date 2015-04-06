@@ -1,0 +1,6 @@
+1. Ceza Dairesi 2015/831 E. , 2015/2023 K.
+
+"İçtihat Metni"MAHKEMESİ : Ağır Ceza Mahkemesi
+SUÇ : Kasten öldürmeye teşebbüs
+1) Sanıkların mağdurun sol kol, sağ bacak, baş ve batın bölgesine bıçaklarla vurarak, omentum, kolon, ince barsak ve epigastrik damar yaralanmasına, yaşamsal tehlikeye yol açacak şekilde mağduru yaralayarak öldürmeye teşebbüs ettikleri olayda; meydana gelen zararın ağırlığı dikkate alındığında, 5237 sayılı Yasanın 9 ila 15 yıl arasında hapis cezası öngören 35. maddesinin uygulanması sırasında makul bir ceza tayini yerine, cezalarının 9 yıl olarak belirlenmesi, aleyhe temyiz bulunmaması ve CMUK’nun 326/son maddesinin uygulanması nedeniyle bozma sebebi yapılmamıştır.
+2) Toplanan deliller karar yerinde incelenip, sanıklar mağdur öldürmeye teşebbüs suçlarının sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suçların niteliği tayin, takdire ilişen cezayı azaltıcı sebebin niteliği takdir kılınmış, savunmaları inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre bozmaya uyularak verilen hükümlerde eleştiri nedeni dışında isabetsizlik görülmemiş olduğundan, sanıklar müdafiinin sübuta vesaireye yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle, hükümlerin tebliğnamedeki düşünce gibi (ONANMASINA), 06/04/2015 gününde oybirliği ile karar verildi.
