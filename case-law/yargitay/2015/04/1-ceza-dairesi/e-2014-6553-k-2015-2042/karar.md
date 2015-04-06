@@ -1,0 +1,6 @@
+1. Ceza Dairesi 2014/6553 E. , 2015/2042 K.
+
+"İçtihat Metni"MAHKEMESİ : Ağır Ceza Mahkemesi
+SUÇ : Nitelikli Kasten öldürme, 6136 sayılı Yasaya muhalefet
+1- Katılanların 6136 sayılı Kanuna muhalefet suçundan açılan davaya katılma ve bu suçtan kurulan hükmü temyize yetkileri bulunmadığından, katılanlar vekilinin bu suça yönelen temyiz isteminin CMUK’nun 317. maddesi uyarınca reddine,
+2- Toplanan deliller karar yerinde incelenip, sanık kasten öldürme ve 6136 sayılı Kanuna muhalefet suçlarının sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suçlarının niteliği tayin, öldürme suçunda cezayı azaltıcı tahrik sebebinin nitelik ve derecesi, 6136 sayılı Kanuna muhalefet suçunda cezayı azaltıcı bir sebep bulunmadığı takdir kılınmış, savunmaları inandırıcı gerekçelerle değerlendirilip reddedilmiş, incelenen dosyaya göre verilen hükümlerde isabetsizlik görülmediğinden, sanık müdafıinin meşru savunma koşullarının varlığına, suç vasfına vesaireye, katılanlar vekilinin eksik incelemeye, suç vasfına, haksız tahrik hükmünün uygulanmaması gerektiğine vesaireye yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle, sanık hakkında kurulan ve ceza miktarı itibariyle kısmen re’sen de temyize tabi bulunan hükümlerin tebliğnamedeki düşünce gibi ONANMASINA, 06/04/2015 gününde oybirliği ile karar verildi.
