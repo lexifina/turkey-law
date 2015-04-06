@@ -1,0 +1,9 @@
+7. Ceza Dairesi 2014/10335 E. , 2015/13498 K.
+
+"İçtihat Metni"MAHKEMESİ : Asliye Ceza Mahkemesi
+SUÇ : 4926 sayılı Yasa'ya aykırılık
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+4926 sayılı Yasa'nın 34. maddesinde öngörülen 30 günlük yasal ön ödeme süresi beklenmeksizin iddianame düzenlenerek dava açılması karşısında mahkemece yeniden ön ödeme önerisi tebliğ edilip sonucuna göre karar verilmesi gerekirken yargılamaya devamla yazılı şekilde hüküm tesisi,
+4926 sayılı Yasa'nın 34. maddesinin son fıkrasında öngörülen "bu maddenin uygulanmasında para cezasına esas alınacak değer Gümrük İdaresi'nce belirlenen değerdir." düzenlemesindeki "..." ibaresinin hükümden önce 30.12.2008 gün ve 27906 sayılı Resmi Gazetede yayımlanarak yürürlüğe giren Anayasa Mahkemesi'nin 18.09.2008 gün ve 2006/47 esas, 2008/144 karar sayılı kararı ile Anayasaya aykırı görülerek iptal edildiği de dikkate alınmak suretiyle açılan kamu davasının yargılaması sonucunda kurulacak hüküm bakımından maddi gerçeğin belirlenmesinde zorunluluk bulunduğu gözetilerek dava konusu olan 71 karton sigara hakkında konusunda uzman bilirkişinin kovuşturma aşamasında tespit ettiği CİF değerin soruşturma aşamasında tespit edilen CİF değerden daha düşük ve sanık lehine olduğu anlaşılmakla ...'nce lehe olan CİF değer toplamına göre hesaplanmış gümrüklenmiş değer üzerinden sanığa yeniden ödeme önerisi tebliğ edilerek sonucuna göre karar verilmesinin gerekmesi,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün 5320 sayılı yasanın 8/1 maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nin 321. maddesi uyarınca BOZULMASINA, 06/04/2015 tarihinde oybirliğiyle karar verildi.
