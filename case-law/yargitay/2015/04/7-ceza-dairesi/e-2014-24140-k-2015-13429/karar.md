@@ -1,0 +1,8 @@
+7. Ceza Dairesi 2014/24140 E. , 2015/13429 K.
+
+"İçtihat Metni"MAHKEMESİ : Asliye Ceza Mahkemesi
+SUÇ : 5607 sayılı Yasa'ya aykırılık
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Dairemizce aynı gün incelemesi yapılan 2014/6785 Esas sayılı ... Asliye Ceza Mahkemesinin 2011/1695 Esas – 2012/1609 Karar sayılı) dosya ile halen Yargıtay Cumhuriyet Başsavcılığında bulunan; YCBS Esas nosu 2014/90815 ... Asliye Ceza Mahkemesinin 2013/191 Esas, 2013/417 Karar sayılı), 2014/252219.... Asliye Ceza Mahkemesinin 2012/327 Esas, 2013/1346 Karar sayılı), 2014/252195 ... Asliye Ceza Mahkemesinin 2012/190 Esas, 2013/1348 Karar sayılı), 2014/252192 ... Asliye Ceza Mahkemesinin 2012/218 Esas, 2013/1347 Karar sayılı), 2014/ 251589 ... Asliye Ceza Mahkemesinin 2012/689 Esas, 2014/4 Karar sayılı) olan dosyalardaki eylemin benzer suç vasfına yönelik olduğu gözetilerek suç tarihine ve işlenen suçun niteliğine göre adı geçen sanığın eylemlerinin TCK 43. madde kapsamında zincirleme biçimde kaçakçılık suçunu oluşturup oluşturmadığının takdir ve değerlendirilmesi bakımından dosyaların incelenmesi, gerektiğinde birleştirilmesi ve sonucuna göre sanığın hukuki durumunun değerlendirilmesi gerekirken yazılı şekilde hüküm tesisi,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün 5320 sayılı Yasa'nın 8/1.maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321.maddesi uyarınca sair yönleri incelenmeksizin hükmün BOZULMASINA, 06/04/2015 günü oybirliğiyle karar verildi.
