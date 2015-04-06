@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2015/4127 E. , 2015/9375 K.
+
+"İçtihat Metni"Tebliğname No : TM - 2014/379484
+
+Parada sahtecilik ve başkasına ait kimlik veya kimlik bilgilerinin kullanılması suretiyle iftira suçlarından sanık İ.. D.. ve Y.. U..'un yapılan yargılanmaları sırasında; Sakarya 3. Ağır Ceza Mahkemesiyle Düzce 2. Ağır Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine göre Düzce 2. Ağır Ceza Mahkemesince birleştirme uyuşmazlığının çözümünden önce kamu davasının karara bağlandığı anlaşılmakla, bu aşamada davaların birlikte yürütülmesinde yarar görülmediğinden, Sakarya 3. Ağır Ceza Mahkemesinin 2013/97 Esas sayılı dava dosyası ile Düzce 2. Ağır Ceza Mahkemesinin 2014/12 Esas sayılı dava dosyalarının BİRLEŞTİRİLMESİNE YER OLMADIĞINA, davaların ayrı ayrı yürütülmesine, Sakarya 3. Ağır Ceza Mahkemesinin 27/03/2014 tarih, 2013/97 Esas, 2014/89 Karar sayılı BİRLEŞTİRME KARARININ KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 06/04/2015 tarihinde oybirliğiyle karar verildi.
