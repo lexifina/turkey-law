@@ -1,0 +1,15 @@
+14. Hukuk Dairesi 2015/1656 E. , 2015/3747 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacılar vekili tarafından, davalı aleyhine 15.01.2013 gününde verilen dilekçe ile mirasın hükmen reddi istenmesi üzerine yapılan duruşma sonunda; davanın kabulüne dair verilen 21.11.2013 günlü kararın Yargıtayca incelenmesi davalı vekili tarafından istenilmekle süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya ve içerisindeki bütün kâğıtlar incelenerek gereği düşünüldü:
+K A R A R
+
+Dava, mirasın hükmen reddi isteğine ilişkindir.
+Mahkemece, davanın kabulüne muris ...'ın terekesinin borca batık olduğunun tespitine karar verilmiştir.
+Hükmü, davalı vekili temyiz etmiştir
+Ölüm tarihinde mirasbırakanın ödemeden aczi açıkça belli veya resmen tespit edilmiş ise miras reddedilmiş sayılır. (TMK m. 605/2)
+Borcun, murisin şahsi vergi borcu değil, müdürü olduğu limited şirketin vergi borcu olduğu anlaşılmaktadır. 6183 sayılı Amme Alacaklarının Tahsili Usulü Hakkındaki Kanunun 22.7.1998 tarihli 4369 sayılı Kanunla değişik 35. maddesi hükmüne göre; limited şirket ortakları, şirketten tamamen veya kısmen tahsil edilemeyen veya tahsil edilemeyeceği anlaşılan amme alacağından sermaye hisseleri oranında doğrudan doğruya sorumlu olurlar ve bu Kanun gereğince takibe tabi tutulurlar. Aynı Kanuna 25.5.1995 tarihli 4108 sayılı Kanunla ilave edilen Mükerrer 35. madde hükmüne göre de; tüzel kişilerin mal varlığından tamamen veya kısmen tahsil edilemeyen veya tahsil edilemeyeceği anlaşılan amme alacakları, kanuni temsilcilerin şahsi mal varlıklarından bu Kanun hükümlerine göre tahsil edilir. Şu halde açıklanan yasa hükümleri gereğince, murisin temsilcisi olduğu limited şirketin, şirketin malvarlığından tahsil edilemeyen veya tahsil edilemeyeceği anlaşılan vergi borcundan temsilcisi
+
+olarak da şahsi sorumluğu söz konusudur. Murisin yasal mirasçısı olan davacılar hakkında, amme alacaklısı tarafından henüz takibe geçilmemiş olması, yasal mirasçıların borç tehdidi altında olmadıkları anlamına gelmez. Öyleyse, bu işten anlayan bilirkişi veya bilirkişiler eliyle murisin “yasal temsilcisi” olduğu limited şirketin defter, kayıt ve belgeleri üzerinde inceleme yaptırılarak şirketin aktif ve pasifinin saptanması ve murisin şirketin kamu borcundan dolayı sermaye hissesi oranında şahsen sorumlu olacağı miktarın bu suretle belirlenmesi, amme alacağının şirketin malvarlığından tamamen tahsili mümkün ise bu halde davacıların borca batıklığın tespitini istemekte hukuki yararlarının bulunmayacağı gözetilerek isteğin reddedilmesi, değil ise murisin ölüm tarihi itibarıyla tespit edilen terekesi aktifinin borcu karşılamaya yeterli olmaması halinde isteğin kabulüne karar verilmesi gerekirken, bu yönler araştırılmadan eksik inceleme ile yazılı şekilde hüküm kurulması doğru görülmemiştir.
+SONUÇ: Temyiz olunan kararın yukarıda açıklanan nedenlerle BOZULMASINA, kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere, 06.04.2015 tarihinde oybirliği ile karar verildi.
