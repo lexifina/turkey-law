@@ -1,0 +1,12 @@
+11. Ceza Dairesi 2013/7143 E. , 2015/25096 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik, 6136 sayılı Yasaya muhalefet, tehdit, başkasına ait kimlik bilgilerini kullanmak
+HÜKÜM : Mahkumiyet
+
+I-Sanığın, başkasına ait kimlik ve kimlik bilgilerinin kullanılması, tehdit ve 6136 sayılı Yasaya muhalefet suçlarından verilen hükümlere yönelik temyiz itirazlarının incelemesinde;
+Toplanan deliller karar yerinde incelenip, yüklenen suçların sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde vasıfları tayin, cezayı artırıcı ve azaltıcı sebeplerin nitelik ve derecelerii takdir kılınmış ve incelenen dosyaya göre hükümlerde bir isabetsizlik görülmemiş olduğundan sanığın yerinde görülmeyen temyiz itirazlarının reddiyle hükmün istem gibi ONANMASINA,
+II-Sanığın resmi belgede sahtecilik suçundan verilen hükme yönelik temyiz itirazlarının incemesine gelince ;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma neticelerine uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre sanığın yerinde görülmeyen sair temyiz itirazlarının reddine; ancak:
+Suça konu sahte nüfus cüzdanı ile sürücü belgesinin farklı tarihlerde düzenlendiğine veya anılan belgelerin farklı yer ve zamanlarda kullanıldığına ilişkin dosya kapsamında bir bilgi bulunmamasına göre; iki ayrı sahte belgenin aynı anda ele geçirilmesinden ibaret oluşa uygun olarak sübutu kabul edilen eylemin tek suçu oluşturacağı ve belge sayısı ile sanığın kastının yoğunluğu nazara alınarak TCK.nun 61. maddesi uyarınca alt sınırdan ayrılarak ceza tayini gerektiği gözetilmeden, suçun zincirleme işlendiğinden bahisle yazılı şekilde hüküm kurulması,
+Yasaya aykırı ve sanığın temyiz itirazları bu nedenle yerinde olduğundan hükmün bu sebeplerle 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, yeniden duruşma yapılmasını gerektirmeyen bu hususun 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, resmi belgede sahtecilik suçundan kurulan hükümde TCK.nun 43. maddesinin uygulanmasına ilişkin bölümün tamamen çıkartılarak sonuç cezanın " 1 yıl 8 ay hapis cezasına" indirilmek suretiyle sair yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 06.04.2015 gününde oybirliğiyle karar verildi.
