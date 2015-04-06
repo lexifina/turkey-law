@@ -1,0 +1,6 @@
+1. Ceza Dairesi 2014/6450 E. , 2015/2040 K.
+
+"İçtihat Metni"MAHKEMESİ : Ağır Ceza Mahkemesi
+SUÇ : Kasten öldürmeye teşebbüs, kasten yaralama, 6136 sayılı Yasaya aykırılık
+1- Sanık İ hakkında, mağdur kasten silahla yaralama suçundan doğrudan hükmolunan 1500 TL. adli para cezası hüküm tarihi itibariyle kesin nitelikte olup, temyiz kabiliyeti bulunmadığından, sanık müdafiinin temyiz isteminin reddine,
+2- Toplanan deliller karar yerinde incelenip, sanık kasten öldürmeye teşebbüs, silahla kasten yaralama ve 6136 sayılı Kanuna muhalefet suçlarının sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suçlarının niteliği tayin, öldürmeye teşebbüs suçunda cezayı azaltıcı tahrik ve takdiri indirim sebebinin nitelik ve derecesi, silahla kasten yaralama ve 6136 sayılı Kanuna muhalefet suçlarında cezayı azaltıcı takdiri indirim sebebinin niteliği takdir kılınmış, savunmaları inandırıcı gerekçelerle değerlendirilip reddedilmiş, incelenen dosyaya göre verilen hükümlerde isabetsizlik görülmediğinden, sanık müdafiinin bir sebebe dayanmayan ve yerinde görülmeyen temyiz itirazlarının reddiyle, sanık hakkında kurulan hükümlerin tebliğnamedeki düşünce gibi ONANMASINA, 06/04/2015 gününde oybirliği ile karar verildi.
