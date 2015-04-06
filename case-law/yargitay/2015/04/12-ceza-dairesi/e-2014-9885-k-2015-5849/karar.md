@@ -1,0 +1,15 @@
+12. Ceza Dairesi 2014/9885 E. , 2015/5849 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : 1-Taksirle öldürme, 2-Suç üstlenme
+Hüküm : 1-Sanık ... hakkında: TCK'nın 85/1, 50/1-a, 52/2-4, 63. maddeleri gereğince mahkûmiyet
+2-Sanık ... hakkında: TCK’nın 270/1, 50/1-a, 52/2-4, 63. maddeleri gereğince mahkûmiyet
+
+Taksirle öldürme suçundan sanık ...’nin mahkûmiyetine ilişkin hüküm, sanık müdafii ve katılan vekili, sanık ... hakkında suç üstlenme suçundan verilen hüküm sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+1-Sanık ... hakkında verilen mahkumiyet hükmüne yönelik temyiz isteminin incelenmesinde:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafiinin, atılı suçun unsurlarının oluşmadığına, beraat kararı verilmesi gerektiğine ilişkin temyiz itirazlarının reddiyle, hükmün isteme uygun olarak ONANMASINA,
+2-Sanık ... hakkında verilen mahkumiyet hükmüne yönelik temyiz isteminin incelenmesine gelince:
+Dosya kapsamından, kazanın sanık ...’un alkollü olmasından ileri geldiğine dair yeterli delil bulunmadığı, sanığın alkol oranı tespit edilememiş olduğu anlaşıldığından, tebliğnamede bilinçli taksir uygulanması konusunda bozma öneren görüşe iştirak edilmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafiinin, atılı suçun sanık ... tarafından işlendiğine, suç saatinde sanığın olay mahallinde bulunmadığına, kusur durumuna ve eksik incelemeye ilişkin tüm, katılanlar vekilinin, sanık hakkında daha fazla ceza verilmesi gerektiğine, ilişkin diğer temyiz itirazlarının reddine, ancak;
+Sanığın idaresindeki kamyon ile, meskun mahalde, tek yönlü bölünmüş asfalt kaplamalı kuru zeminli, 10,5 metre genişliğindeki 3 şeritli yolun en sol şeridinde seyrettiği sırada, olay mahalline geldiğinde kontrolsüzce sağ şeride manevra yapması neticesindeki aracının sağ yan kısımlarıyla kendisiyle aynı istikamette orta şeridi takiben seyreden müteveffa sürücü ...’nın kullandığı motosiklete sürtmesi sonucunda, motosikletin devrilerek kamyonun sağ tekerleri ile müteveffa sürücünün üzerinden geçmesi ve motosiklet sürücüsünün olay yerinde vefat etmesi ile sonuçlanan kazada, sanığın asli kusurlu oluşu, olay sonrası atılı suçu diğer sanık ...’ye yüklemesi yönündeki eylemleri, yargılamanın her aşamasında atılı suçu inkar etmesi, yargılama sırasında pişman olduğuna dair beyanı bulunmaması dikkate alındığında, sanık hakkında TCK’nın 50/1-a maddesinin uygulama yeri olmadığı gözetilmeden, gerekçe belirtilmeksizin sanık hakkında hükmolunan uzun süreli hapis cezasının TCK’nın 50/1-a maddesi gereğince para cezasına çevrilmesi,
+Kanuna aykırı olup, katılanlar vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden 5320 sayılı Kanunun 8/1. maddesi gereğince halen uygulanmakta olan bulunan 1412 sayılı CMUK'un 321. maddesi uyarınca hükmün isteme uygun olarak BOZULMASINA; 06.04.2015 tarihinde oybirliğiyle karar verildi.
