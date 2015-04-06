@@ -1,0 +1,16 @@
+23. Ceza Dairesi 2015/818 E. , 2015/369 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Dolandırıcılığa teşebbüs, resmi belgede sahtecilik
+HÜKÜM : Beraat
+
+Dosya incelenerek gereği düşünüldü:
+Dolandırıcılık suçunun oluşabilmesi için; failin bir kimseyi, kandırabilecek nitelikte hileli davranışlarla hataya düşürüp, onun veya başkasının zararına, kendisine veya başkasına yarar sağlaması gerekmektedir. Hile nitelikli bir yalandır. Fail tarafından yapılan hileli davranış belli oranda ağır, yoğun ve ustaca olmalı, sergileniş açısından mağdurun inceleme olanağını ortadan kaldıracak nitelikte bir takım hareketler olmalıdır.
+Banka veya kredi kurumlarının araç olarak kullanılması suretiyle dolandırıcılık suçu, TCK’nın 158/1-f maddesinde düzenlenmiştir.
+Banka ya da kredi kurumlarının araç olarak kullanıldığından söz edilebilmesi için, dolandırıcılık fiili gerçekleştirilirken bankaların olağan faaliyetlerinden ya da bu faaliyeti yürüten süjelerden hileli araçlar kullanılarak yararlanılması veya banka ve kredi kurumlarının olağan faaliyetleri nedeniyle üretmiş oldukları maddi varlıkların suçta araç olarak kullanılarak haksız çıkarın elde edilmesi gerekir. Suçun bu nitelikli halinin oluşabilmesi için, bankaya ait mal ve hizmetler ile fonksiyonlarının kullanılması yeterli olup suçun mağdurunun kim olduğunun nitelikli halin oluşumu bakımından ayrıca bir önemi bulunmamaktadır. Bankaların, ödeme aracı olarak kullanılması halinde bu fıkra uygulanamayacaktır.
+Bu açıklamalar çerçevesinde somut olay değerlendirildiğinde; sanığın sahte çek tanzim ederek yeğeni vasıtasıyla katılan bankaya ibraz etmesine rağmen, çekin sahteliğinin ilk bakışta anlaşılması nedeniyle ödeme yapılmadığı, sanığın bu eylemiyle nitelikli dolandırıcılığa teşebbüs ve resmi belgede sahtecilik suçlarını işlediğinin iddia edildiği olayda;
+1- Sanık hakkında resmi belgede sahtecilik suçundan verilen hükmün açıklanmasının geri bırakılması kararına yönelik temyiz itirazlarının incelenmesinde;
+Sanık hakkında kurulan "hükmün açıklanmasının geri bırakılmasına" dair karara yönelik itirazın reddine ilişkin Ağır Ceza Mahkemesi’nin 15.04.2011 gün ve 2011/814 değişik iş sayılı kararı 5271 sayılı CMK’nın 231/12 madde ve fıkrası uyarınca kesin nitelikte olup, bu karara yönelik temyiz yolu kapalı olduğundan katılan vekilinin temyiz isteminin, 5320 Sayılı Yasa'nın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nın 317. maddesi uyarınca REDDİNE,
+2- Sanık hakkında nitelikli dolandırıcılık suçundan verilen beraat kararına yönelik temyiz itirazlarının incelenmesinde;
+Banka görevlilerince çekin sahte olduğunun tespit edilerek ödeme yapılmamış olması, bilirkişi raporunda da suça konu çekin bankaya ibrazı halinde banka görevlilerince sahteliğinin anlaşılacağından bahisle banka görevlilerine yönelik iğfal kabiliyetini haiz olamayacağı belirtilmiş olması nedeniyle dolandırıcılığa teşebbüs suçunun unsurları itibariyle oluşmadığı anlaşıldığından, sanık hakkında verilen beraat kararında bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre; katılan vekilinin yerinde görülmeyen temyiz itirazlarının reddiyle, hükmün ONANMASINA, 06/04/2015 tarihinde oy birliğiyle karar verildi.
