@@ -1,0 +1,9 @@
+12. Hukuk Dairesi 2014/34807 E. , 2015/8700 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki borçlu tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Alacaklı tarafından bonoya dayalı olarak kambiyo senetlerine mahsus haciz yolu ile icra takibine başlandığı, örnek 10 nolu ödeme emrinin 19.09.2013 tarihinde borçluya tebliğ edildiği, borçlunun ise İİK.nun 168/5. maddesinde öngörülen yasal süreden sonra 30.09.2013 tarihinde İİK.nun 65. maddesi uyarınca gecikmiş itiraz talebi ile icra mahkemesine başvurduğu anlaşılmıştır.
+İİK.nun 65/1. maddesi uyarınca gecikmiş itiraza başvurulabilmesi için borçlunun geçerli bir engelinin bulunması zorunludur. Somut olayda; borçlunun gecikmiş itirazına dayanak yaptığı sağlık raporunda istirahatinin uygun görüldüğü, ancak bu itirazın yatak istirahati olmadığı anlaşılmıştır.
+Bu haliyle anılan rapor, İİK.nun 65/1. maddesine uygun bir engelin bulunduğuna delil oluşturmayacağından, mahkemece gecikmiş itiraz talebinin reddine karar verilmesi gerekirken, itirazın esası incelenerek ret kararı verilmesi isabetsiz ise de; sonuçta istem reddedildiğinden sonucu doğru mahkeme kararının onanması gerekmiştir.
+SONUÇ : Borçlunun temyiz itirazlarının reddi ile sonucu doğru mahkeme kararının yukarıda yazılı nedenlerle İİK.'nun 366. ve HUMK.'nun 438. maddeleri uyarınca (ONANMASINA), alınması gereken 27,70 TL temyiz harcından, evvelce alınan harç varsa mahsubu ile eksik harcın temyiz edenden tahsiline, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 06/04/2015 gününde oybirliğiyle karar verildi.
