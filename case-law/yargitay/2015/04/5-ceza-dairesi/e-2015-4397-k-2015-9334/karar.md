@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2015/4397 E. , 2015/9334 K.
+
+"İçtihat Metni"Tebliğname No : 5 - 2014/370507
+
+Güveni kötüye kullanma suçundan sanık B.. D..'ün yapılan yargılanması sırasında; Manisa 6. Asliye Ceza Mahkemesiyle İzmir 16. Sulh Ceza Mahkemesi arasında oluşan olumsuz görev ve yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C. Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine göre, güveni kötüye kullanma suçundan açılan davada İzmir 16. Sulh Ceza Mahkemesinin atılı eylemin hırsızlık suçunu oluşturacağı ve suç yerinin Manisa olacağı gerekçesi ile görevsizlik ve yetkisizlik kararı üzerine inceleme yapan Manisa 6. Asliye Ceza Mahkemesince atılı eylemin hırsızlık suçunu oluşturucağına ilişkin kabulü ancak suç yerinin İzmir olduğu gerekçesi ile verilen yetkisizlik kararında "İzmir Nöbetçi Asliye Ceza Mahkemesi" belirtilerek yetkisizlik kararı verilmesi gerekirken ''İzmir 37. Asliye Ceza Mahkemesi (İzmir kapatılan 16. Sulh Ceza Mahkemesi)'ne" yönelik yetkisizlik kararı verildiği İzmir 37. Asliye Ceza Mahkemesi tarafından verilen bir yetkisizlik kararı olmadığından yetki ihtilafının oluşmadığı nazara alınarak, dosyanın incelenmeksizin mahalline iadesi için Yargıtay C.Başsavcılığına TEVDİİNE, 06/04/2015 tarihinde oybirliğiyle karar verildi.
