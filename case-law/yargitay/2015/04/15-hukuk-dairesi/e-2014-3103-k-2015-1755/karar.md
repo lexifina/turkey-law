@@ -1,0 +1,13 @@
+15. Hukuk Dairesi 2014/3103 E. , 2015/1755 K.
+
+"İçtihat Metni"Mahkemesi :Ticaret Mahkemesi
+
+Yukarıda tarih ve numarası yazılı hükmün temyizen tetkiki taraf vekillerince istenmiş ve temyiz dilekçelerinin süresi içinde verildiği anlaşılmış olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+
+- K A R A R -
+
+Dava, eser sözleşmesinden kaynaklandığı iddia edilen alacak ile ilgili yapılan icra takibine itirazın iptâli ile takibin devamı ve icra inkâr tazminatının davalıdan tahsili talebine ilişkin olup mahkemece davanın kabulüne dair verilen karar taraflarca temyiz edilmiştir.
+1-Dosyadaki yazılara, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere ve özellikle delillerin takdirinde bir isabetsizlik bulunmamasına göre davalının tüm temyiz itirazlarının reddi gerekmiştir.
+2-Davacının temyiz talebine gelince;
+Davacı davasında, davalıdan olan alacağı ile ilgili olarak icra takibine geçtiğini, ancak takibe itiraz edildiğini belirterek, itirazın iptâline ayrıca icra inkâr tazminatının davalıdan tahsiline karar verilmesini istemiş, mahkemece dava aynen kabul edilmiş icra inkâr tazminatı talebinin ise koşulları oluşmadığı gerekçesi ile reddine karar verilmiştir. Dosya kapsamından davalı tarafından akdî ilişkinin inkâr edilmiş olmasına rağmen takibe konu edilen faturanın davalı tarafından kabul edildiği, bu fatura ile ilgili mutabakatın teklif edildiği, faturanın deftere kaydedilip daha sonra çıkarıldığı ancak iade edilmediği anlaşılmaktadır. Bu durumda alacağın borçlu davalı tarafından bilinebilir bir alacak olduğunun kabulü ile davacının icra inkâr tazminatı talebinin de kabulüne karar verilmesi gerekirken reddine karar verilmesi doğru olmamıştır. Ancak bu yanlışlığın giderilmesi yeniden yargılama yapılmasını gerektirmediğinden kararın 6100 sayılı HMK’nın geçici 3. maddesi yollaması ile HUMK’nın 438/VII. maddesi gereği düzeltilerek onanması uygun bulunmuştur.
+SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle davalının tüm temyiz itirazlarının reddine, 2. bent uyarınca mahkeme kararının 1 nolu hüküm fıkrası 5. satırında bulunan “yasal koşulları oluşmayan icra inkâr tazminatı isteminin reddine” cümlesinin karardan çıkarılmasına yerine, “% 40 icra inkâr tazminatının davalıdan tahsile ile davacıya verilmesine” cümlesinin yazılmasına, kararın değiştirilmiş bu haliyle DÜZELTİLEREK ONANMASINA, aşağıda yazılı bakiye 1.148,60 TL temyiz ilam harcının temyiz eden davalıdan alınmasına, ödediği temyiz peşin harcının istek halinde temyiz eden davacıya geri verilmesine, karara karşı tebliğ tarihinden itibaren 15 gün içinde karar düzeltme isteminde bulunulabileceğine 06.04.2015 gününde oybirliğiyle karar verildi.
