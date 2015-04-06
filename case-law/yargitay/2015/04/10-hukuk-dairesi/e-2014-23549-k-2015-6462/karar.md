@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2014/23549 E. , 2015/6462 K.
+
+"İçtihat Metni"
+... adına Av. ... ile ... adına Av. ... arasındaki dava hakkında ...i 2. İş Mahkemesince verilen 18.9.2014 günlü ve 2012/338 E- 2014/103 K sayılı hükmün, davacı vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Gecikmeye ve yeni bir geri çevirmeye mahal verilmeksizin, davalı Kurum nezdinde bulunan, davacıya ait şahsi sicil dosyasının (özellikle Türkiye'de sigortalılık kaydının bulunup bulunmadığı, bulunması halinde tarihlerinin açık ve net olarak görülecek şekilde hizmet döküm cetveli ile davacının yurtdışı borçlanma talep dilekçeleri, yurt dışı çalışma belgesi, borçlanma tahakkuk cetvelinin davacıya tebliğine dair tebligat belgeleri ve borçlanma bedelinin ödenme tarihi bulunur şekilde), aylık tahsis dosyasının, tahsis talep dilekçesi ve özellikle varsa 16.3.2009 tarihli davalı Kuruma başvuru dilekçesinin eksiksiz bir suretinin davalı Kurumdan celbi ile, eklendikten sonra dosyanın incelenmek üzere gönderilmesi için mahalline GERİ ÇEVRİLMESİNE, 06.04.2015 günü oybirliği ile karar verildi.
