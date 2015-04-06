@@ -1,0 +1,9 @@
+12. Hukuk Dairesi 2014/34754 E. , 2015/8586 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki alacaklı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Alacaklı tarafından çekte ismi bulunmayan borçlu aleyhine başlatılan genel haciz yoluyla takipte, borçlunun icra müdürlüğüne süresinde başvurarak takibe ve borca itirazları üzerine takibin durdurulduğu, alacaklının icra takibine itirazın kaldırılması talebiyle icra mahkemesine başvurduğu, mahkemece itirazın kesin kaldırılması şartlarının oluşmadığı gerekçesiyle istemin reddedildiği anlaşılmaktadır.
+Takip dayanağı çek süresinde ibraz edilip yasal unsurları ihtiva etmesi nedeni ile İİK. 68. maddede sayılan belgelerdendir. Çeki lehdardan ciro ile alan alacaklı ..., çeki tanzim eden ve keşideci olduğunu ileri sürdüğü ... hakkında takip başlatmıştır.
+Çekten sorumluluğun doğması için keşidecinin isminin değil, imzasının bulunması yeterlidir. Somut olayda, keşideci olduğu ileri sürülen borçlu İbrahim'in çekteki keşideci imzasını inkar ettiğine göre, İİK. 68/a maddesi uyarınca mahkemece imza incelemesi yaptırılarak oluşacak sonuca göre karar verilmesi gerekirken, eksik inceleme ve yanılgılı değerlendirme ile yazılı şekilde itirazın kaldırılması isteminin reddi doğru değildir.
+SONUÇ : Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 06/04/2015 gününde oybirliğiyle karar verildi.
