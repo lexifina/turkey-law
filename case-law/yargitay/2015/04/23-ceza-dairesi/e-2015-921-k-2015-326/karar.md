@@ -1,0 +1,17 @@
+23. Ceza Dairesi 2015/921 E. , 2015/326 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+Söz konusu senet ile ilgili olarak zamanaşımı süresi içerisinde sanık hakkında resmi belgede sahtecilik suçundan kamu davası açılması mümkün görülmüştür
+Sanığın, yokluğunda verilen gerekçeli kararın tebliğ tarihlerinde,... Ceza İnfaz Kurumu'nda tutuklu bulunduğunun anlaşılması karşısında; sanığın, hakkında verilen mahkumiyet kararına yönelik 11.08.2011 tarihinde yaptığı temyiz isteminin öğrenme üzerine ve süresinde olduğu belirlenerek yapılan incelemede;
+Dolandırıcılık suçunun oluşabilmesi için; failin bir kimseyi, kandırabilecek nitelikte hileli davranışlarla hataya düşürüp, onun veya başkasının zararına, kendisine veya başkasına yarar sağlaması gerekmektedir. Hile nitelikli bir yalandır. Fail tarafından yapılan hileli davranış belli oranda ağır, yoğun ve ustaca olmalı, sergileniş açısından mağdurun inceleme olanağını ortadan kaldıracak nitelikte bir takım hareketler olmalıdır.
+Katılanın iş yerine gelen ve ismini gerçeğe aykırı olarak beyan eden sanığın, Bandırma'da ikamet eden kardeşine hediye bir soba alacağına dair yalan söyledikten sonra yargılama dosyası içerisinde bulunan; fakat içerik olarak gerçeğe aykırı adres ve isim içeren 350 TL bedelli senedi düzenleyerek katılana verip soba almak suretiyle haksız menfaat temin ettiğinin iddia edildiği olayda;
+Oluşa, sanığın savunmalarına, katılanın beyanlarına ve tüm dosya kapsamına göre; sanığın, bu şekilde gerçekleştirdiği sabit görülen eyleminin dolandırıcılık suçunu oluşturduğuna yönelik mahkemenin kabulünde bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın yerinde görülmeyen temyiz itirazlarının reddine, ancak ;
+Yargıtay Ceza Genel Kurulunun 19.06.2007 tarih ve 2007/10-108 E.,2007/152 K. sayılı ilamında da belirtildiği gibi yasa koyucunun ayrıca adli para cezası öngördüğü suçlarda, hapis cezasının alt sınırdan tayini halinde mutlak surette adli para cezasının da alt sınırdan tayini gerektiği yönünde bir zorunluluk bulunmamasına rağmen, yeterli ve yasal gerekçe gösterilmeksizin adli para cezasının alt sınırın üzerinde 30 gün olarak tayin edilmesi,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu nedenlerle yerinde görülmüş olduğundan, hükmün 5320 sayılı Kanun'un 8.maddesi uyarınca uygulanması gereken CMUK'nın 321.maddesi gereğince BOZULMASINA; ancak, bu aykırılığın yeniden duruşma yapılmaksızın aynı Kanun'un 322.maddesi uyarınca düzeltilmesi mümkün bulunduğundan; hükümde yer alan '' 5237 sayılı TCK'nın 157/1, 62, 52/2 maddeleri gereğince sonuç olarak verilen 25 gün adli para cezası karşılığı aynı Kanun'un 52. maddesi gereğince günlüğü 20.00 TL'den olmak üzere 500 TL adli para cezası ile cezalandırılmasına ifadelerinin yerine ''5237 sayılı TCK'nın 157/1 maddesi gereğince 5 gün adli para cezası ile cezalandırılmasına, aynı Kanun'un 62.maddesi uyarınca 1/6 oranında indirim yapılarak 4 gün adli para cezası ile cezalandırılmasına ve aynı Kanun'un 52/2 maddeleri gereğince, verilen 4 gün adli para cezası karşılığı günlüğü 20.00 TL'den olmak üzere sonuç olarak 80.00 TL adli para cezası ile cezalandırılmasına'' ifadelerinin yazılması suretiyle hükmün DÜZELTİLEREK ONANMASINA, 06.04.2014 tarihinde oybirliğiyle karar verildi.
+
+.
