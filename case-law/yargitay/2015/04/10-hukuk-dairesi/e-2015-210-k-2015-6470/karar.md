@@ -1,0 +1,8 @@
+10. Hukuk Dairesi 2015/210 E. , 2015/6470 K.
+
+"İçtihat Metni"İş Mahkemesi
+
+Dava, Alman Rant Sigortasına giriş tarihinin Türkiye’de sigorta başlangıç tarihi olduğunun ve yaşlılık aylığına hak kazandığının tespiti istemlerine ilişkindir.
+Mahkemece, ilamında belirtildiği şekilde davanın kabulüne karar verilmiştir.
+Hükmün, davalı Kurum avukatı tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+Dosyadaki yazılara, kararın dayandığı delillerle kanuni gerektirici sebeplere ve özellikle; 17.5.1971 tarihinde Almanya'da ilk işe başlayan, 28.6.2013 günlü borçlanma başvurusu ve 17.9.2013 günlü ödemesi ile Almanya’da geçen toplamda 3601 günlük yurtdışı süresini 5510 sayılı Yasanın 4/1-a maddesinde öngörülen sigortalılık niteliğinde borçlanan ve 3.3.1951 doğumlu olan davacının, sigortalılık başlangıcının 18 yaşının ikmal ettiği 17.5.1971 tarihi olarak tespiti halinde, 19.9.2013 tarihli tahsis başvurusuna göre 41 yıl sigortalılık süresi ile 3621 gün prim ödemesinin bulunduğu ve 62 yaşını doldurduğu, 506 sayılı Kanunun değişik Geçici 81. madde A yollaması ile 2422 sayılı Yasanın A-b maddesine göre yaşlılık aylığı bağlama koşullarının (15 yıl sigortalılık, 50 yaş ve 3600 gün prim ödeme) oluştuğu, Mahkemece; 506 sayılı Kanun gecici 81/C-bb maddesine göre 15 yıl sigortalılık süresi, 54 yaş ve 3600 prim gün şartlarına tabi olduğuna ilişkin olarak belirtilmesindeki isabetsizliğin sonuca etkisinin bulunmamasına göre, yerinde görülmeyen bütün temyiz itirazlarının reddiyle usûl ve kanuna uygun olan hükmün ONANMASINA, 06.04.2015 gününde oybirliğiyle karar verildi.
