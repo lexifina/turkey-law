@@ -1,0 +1,16 @@
+21. Hukuk Dairesi 2014/11420 E. , 2015/7423 K.
+
+"İçtihat Metni"MAHKEMESİ :İş Mahkemesi
+Davacı, 4.039.00 TL 'nin davalı kuurmdan tahsiline, karar verilmesini istemiştir.
+Mahkeme ilamında belirtildiği şekilde, isteğin kabulüne karar vermiştir.
+Hükmün davalı vekili tarafından temyiz edilmesi üzerine temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+
+K A R A R
+
+Davacı, tedavide kullanılan digital işitme cihazı bedeli için ödediği 4.300TL'den Kurumun ödediği 260,10TL düşülerek, kalan 4.039TL'nin tahsilini istemiş; mahkemece, davanın kabulüne karar verilmiştir.
+Hastanın tedavisinde kullanılan işitme cihazı bedelinin denetlenip, faturadaki haliyle ödenecek nitelikle olup olmadığının ve buna bağlı olarak Kurum tarafından karşılanabilir miktarının rayiç fiyat esas alınarak belirlenmesi gerekir.
+5510 sayılı Yasanın 63. maddesinin ikinci fıkrasında yer alan "'Kurum, finansmanı sağlanacak... hizmetlerinin teşhis ve tedavi yöntemleri ile, (f) bendinde belirtilen... hizmetlerinin türlerini, miktarlarını ve kullanım sürelerini, ödeme usul ve esaslarını... Bakanlığının görüşünü alarak belirlemeye yetkilidir. Kurum, bu amaçla komisyonlar kurabilir, ulusal ve uluslararası tüzel kişilerle işbirliği yapabilir. Komisyonların çalışma usûl ve esasları .... Bakanlığı ile ... Bakanlığının görüşü alınarak Kurumca belirlenir." düzenlemesi ile Genel... Sigortası İşlemleri Yönetmeliği'nin 22. maddesindeki, "Kurum, finansmanı sağlanan ortez, protez, tıbbî araç ve gereç, kişi kullanımına mahsus tıbbi cihaz, tıbbî sarf, iyileştirici nitelikteki tıbbî sarf malzemelerini ve bu malzemelerin temini, garanti süresi sonrası bakımı, onarılması ve yenilenmesi hizmetleri ile, ödeme usul ve esasları... Bakanlığının görüşünü alarak belirlemeye yetkilidir." hükmü gözetilerek; davaya konu cihaz bedelinin ... Kurumu tarafından yukarıda sıralanan düzenlemeler çerçevesinde belirlenmesinin sağlanması, fiyat tespitinin makul süre içerisinde ... Kurumu tarafından gerçekleştirilmemesi halinde ise; tedavinin yapıldığı yıl belirtilmek suretiyle,... Bakanlığı Türkiye İlaç ve Tıbbi Cihaz Kurumu vb. kuruluşlardan sorulup, davaya konu... malzemesine ilişkin ihalelerde teklif edilen fiyat ortalaması esas alınarak rayiç
+-fiyat belirlenmeli; ödemeye esas fiyatın bu şekilde belirlemenin mümkün olmaması durumunda, konu hakkında teknik ve mali bilgiye sahip bilirkişiden, piyasa değerleri ve ilgili kuruluşların görüşü ışığında fiyat tespitine ilişkin rapor alınarak vb. tüm araştırmalar yapılmak suretiyle belirlenip; fatura miktarını aşmayacak şekilde belirlenen rayiç bedelden, sigortalıdan alınacak katılım payı düşüldükten sonra, kalan kısmının tahsiline karar verilmesi gerekir.
+Mahkemece, sıralanan maddi ve hukuki olgular ışığında inceleme yapılmaksızın, yetersiz incelemeye dayalı olarak karar verilmiş olması, usul ve yasaya aykırı olup, bozma nedenidir.
+O halde, davalı Kurum vekilinin bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ: Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA, 07.04.2015 gününde oybirliğiyle karar verildi.
