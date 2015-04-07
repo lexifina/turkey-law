@@ -1,0 +1,11 @@
+15. Ceza Dairesi 2013/10455 E. , 2015/23152 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+Dolandırıcılık suçunun oluşabilmesi için; failin bir kimseyi, kandırabilecek nitelikte hileli davranışlarla hataya düşürüp,onun veya başkasının zararına, kendisine veya başkasına yarar sağlaması gerekmektedir.Hile nitelikli bir yalandır. Fail tarafından yapılan hileli davranış belli oranda ağır, yoğun ve ustaca olmalı,sergileniş açısından mağdurun inceleme olanağını ortadan kaldıracak nitelikte bir takım hareketler olmalıdır. Kullanılan hileli davranışlarla mağdur yanılgıya düşürülmeli ve bu yanıltma sonucu yalanlara inanan mağdur tarafından sanık veya bir başkasına haksız çıkar sağlanmalıdır. Hilenin kandırıcı nitelikte olup olmadığı olaysal olarak değerlendirilmeli,olayın özelliği,fiille olan ilişkisi,mağdurun durumu,kullanılmışsa gizlenen veya değiştirilen belgenin nitelikleri ayrı ayrı nazara alınmalıdır.
+Sanığın, suç tarihinde asker arkadaşı olan katılanın oğlunu arayıp teyzesinin kocasının şoför olarak çalıştığı esnada İran tarafından altın getirdiğini sonra öldüğünü, kendisinin bu altınları bozduramadığını tanıdıkları var ise bozdurup bozdurmayacağını sorduğu, bunu üzerine katılanın oğlu ile birlikte Turgutlu'ya gelerek, sanık ile buluştukları, sanığın katılana bir adet gerçek altın verdiği ve gerçek altını alan katılanın memleketine döndükten sonra kuyumcuya göstererek gerçek olduğunu anladıktan sonra katılanın tekrar sanık ile irtibata geçtiği ve tekrar ...’ya geldikleri, sanık ile pazarlık yaptıkları ve 13.000 TL karşılığında anlaştıkları, sanığın parayı aldıktan
+sonra bir torba içerisinde bulunan sahte altınları katılan ve oğluna verdiği, bu sırada bir işi olduğu bahanesiyle yanlarından uzaklaştığı ve geri dönmediği, sanığın bu şekilde üzerine atılı suçu işlediğinin iddia edildiği olayda, sanık, katılan ve tanık beyanları ile tüm dosya kapsamına göre sanığın atılı suçu işlediği anlaşılmakla hakkında verilen mahkumiyet kararında bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın temyiz itirazlarının reddiyle hükmün ONANMASINA, 07.04.2015 tarihinde oybirliği ile karar verildi.
