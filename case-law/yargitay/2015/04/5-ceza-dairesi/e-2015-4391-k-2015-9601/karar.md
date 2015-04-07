@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2015/4391 E. , 2015/9601 K.
+
+"İçtihat Metni"Tebliğname No : 5 - 2015/15313
+
+6136 sayılı Yasaya muhalefet ve tehlikeli maddeleri izinsiz olarak bulundurma veya el değiştirme suçlarından sanık K.. A..'ın yapılan yargılanması sırasında; Samsun 3. Asliye Ceza Mahkemesiyle Foça Asliye Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine ve iddianamelerde olayın anlatılış biçimine göre her iki mahkemenin dava dosyaları arasında failleri ve suçları yönünden şahsi, hukuki ve fiili irtibat bulunduğu anlaşılmakla, davaların birlikte yürütülmesinde yarar görüldüğünden Samsun 3. Asliye Ceza Mahkemesinin 2013/675 Esas sayılı dosyası ile Foça Asliye Ceza Mahkemesinin 2012/353 Esas sayılı dosyasının BİRLEŞTİRİLMESİNE, iddianame tarihi ve Foça Asliye Ceza Mahkemesinin gerekçesine göre Samsun 3. Asliye Ceza Mahkemesinin 25/09/2014 tarih ve 2013/675 Esas 2014/355 Karar sayılı birleştirme kararının KALDIRILMASINA, yargılamanın Samsun 3. Asliye Ceza Mahkemesi dosyası üzerinden yürütülmesine, dosyanın mahalline gönderilmesi için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 07/04/2015 tarihinde oybirliğiyle karar verildi.
