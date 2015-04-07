@@ -1,0 +1,6 @@
+4. Hukuk Dairesi 2014/15525 E. , 2015/4332 K.
+
+"İçtihat Metni"Simav Asliye Hukuk Mahkemesi
+
+Davacı DSİ Genel Müdürlüğü vekili Avukat ... tarafından, davalı ... Temsilcisi ... aleyhine 19/04/2012 gününde verilen dilekçe ile maddi tazminat istenmesi üzerine yapılan yargılama sonunda; Mahkemece davanın kabulüne dair verilen 13/02/2014 günlü kararın Yargıtay’da duruşmalı olarak incelenmesi davalı vekili tarafından süresi içinde istenilmekle, daha önceden belirlenen 07/04/2015 duruşma günü için yapılan tebligat üzerine temyiz eden davalı şirket temsilcisi Ali Tekel geldi, karşı taraftan davacı adına gelen olmadı. Açık duruşmaya başlandı. Süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten ve hazır bulunanın sözlü açıklaması dinlendikten sonra tarafa duruşmanın bittiği bildirildi. Dosyanın görüşülmesine geçildi. Tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği düşünüldü.
+Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre yerinde bulunmayan bütün temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA ve aşağıda yazılı onama harcının temyiz edene yükletilmesine 07/04/2015 gününde oybirliğiyle karar verildi.
