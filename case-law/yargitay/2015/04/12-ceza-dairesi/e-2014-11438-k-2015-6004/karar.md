@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2014/11438 E. , 2015/6004 K.
+
+"İçtihat Metni"Mahkemesi :Sulh Ceza Mahkemesi
+Suç : Taksirle yaralama
+Hüküm : TCK’nın 89/1-2-b, 51, 51/3. maddeleri gereğince mahkumiyet
+
+Taksirle yaralama suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Sanığın kovuşturma sırasında adli para cezası verilmesine ilişkin bir talebinin bulunmadığı, mahkemece sanık hakkında tayin edilen hapis cezasının ertelenmesine karar verilmiş olduğu ve TCK'nın 50/2. maddesi uyarınca tayin edilen hapis cezasının adli para cezasına çevrilmesinin mümkün bulunmadığı anlaşılmakla tebliğnamedeki 1 numaralı bozma düşüncesine iştirak edilmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın sair temyiz itirazlarının reddine, ancak;
+5237 sayılı TCK’nın 51/7. maddesi uyarınca denetim süresi içinde sanığın kasıtlı bir suç işlemesi halinde cezanın kısmen veya tamamen infazına ikinci suçtan dolayı hüküm veren mahkeme tarafından karar verilebileceği gözetilmeden, infazı kısıtlar biçimde; "denetim süresi içinde kasıtlı bir suç işlenmesi halinde, ertelenen cezanın TCK'nın 51/7. maddesi uyarınca tamamen infazına" karar verilmesi,
+Kanuna aykırı olup, hükmün bu nedenle 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA; ancak, yeniden yargılamayı gerektirmeyen bu hususta, aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden; hükümdeki "Sanığın denetim süresi içerisinde suç işlemesi halinde TCK'nın 51/7. maddesi gereğince cezasının tamamen infazına" ilişkin cümlenin çıkartılıp yerine "Sanığın TCK’nın 51/7. maddesi uyarınca denetim süresi içinde kasıtlı bir suç işlemesi halinde ertelenen cezanın kısmen veya tamamen infaz kurumunda çektirilmesine karar verileceğinin ihtarına ve TCK'nın 51/8. maddesi gereğince sanık denetim süresini iyi halli olarak geçirdiği taktirde cezanın infaz edilmiş sayılmasına” yazılması suretiyle, sair yönleri usul ve kanuna uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 07.04.2015 tarihinde oybirliği ile karar verildi.
