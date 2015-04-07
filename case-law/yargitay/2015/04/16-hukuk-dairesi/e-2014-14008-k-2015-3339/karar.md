@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2014/14008 E. , 2015/3339 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Davacı, ... Köyü ve ... Mahallesi çalışma alanı sınırları arasında bulunan ve kadastro sırasında tespit harici bırakılan taşınmazın bir bölümü hakkında kazandırıcı zamanaşımı zilyetliğine dayanarak tescil istemiyle dava açmıştır. Mahkemece yapılan yargılama sonunda davanın kabulü ile 08.11.2013 havale tarihli teknik bilirkişiler raporuna ekli krokide (A) harfi ile gösterilen 2.375,35 m2'lik taşınmazın davacı adına tapuya tesciline karar verilmiş; hüküm, davalı Hazine temsilcisi tarafından temyiz edilmiştir.
+Dava, 4721 sayılı TMK'nın 713. maddesi ile 3402 sayılı Kadastro Kanunu'nun 14. maddesine dayalı tescil istemine ilişkindir. Bu tür davalarda Mahkemece, dava konusunun TMK'nın 713/5. maddesi uyarınca ilan edilmesi zorunludur. Ne var ki Mahkemece, dava konusu taşınmaz hakkında yasal ilanlar yapılmamıştır. TMK'nın 713/5'inci maddesinde belirtilen gerekli ilanların mutlak surette yapılarak yararı olan kişilere itiraz hakkı tanınması gerektiğinin düşünülmemiş olması isabetsiz olup, davalı Hazine temsilcisinin temyiz itirazları anılan sebeplerle yerinde görüldüğünden hükmün BOZULMASINA, bozma sebebine göre sair hususların incelenmesine yer olmadığına, 07.04.2015 gününde oybirliğiyle karar verildi.
