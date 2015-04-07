@@ -1,0 +1,15 @@
+13. Hukuk Dairesi 2015/8948 E. , 2015/10995 K.
+
+"İçtihat Metni"MAHKEMESİ :Tüketici Mahkemesi
+
+Taraflar arasındaki alacak davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kabulüne yönelik olarak verilen hükmün süresi içinde davalı avukatınca temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+
+KARAR
+
+Davacı, davalı bankadan kullandığı konut kredisi nedeniyle çeşitli adlar altında 1.457,00 TL kesinti yapıldığını ileri sürerek haksız şekilde alınan 1.457,00 TL.'nin avans faizi ile davalıdan tahsiline karar verilmesini istemiştir. Davacı davasını ıslah ederek 2.239,37TL'nin davalıdan tahsilini istemiştir.
+Davalı davanın reddini dilemiştir.
+Mahkemece, davanın kabulüne karar verilmiş; hüküm, davalı tarafından temyiz edilmiştir.
+1-6100 sayılı HMK.nun 294.maddesi gereğince mahkeme, yargılamanın sona erdiği duruşmada hükmü vererek tefhim eder. Hükmün tefhimi her halde hüküm sonucunun duruşma tutanağına geçirilerek okunması suretiyle olur. Zorunlu nedenlerle sadece hüküm sonucunun tefhim edildiği hallerde, gerekçeli kararın tefhim tarihinden başlayarak bir ay içinde yazılması gerekir. HMK.nun 297/2 maddesi gereğince hükmün sonuç kısmında taleplerden her biri hakkında verilen hükümle, taraflara yüklenen borç ve tanınan hakların, sıra numarası altında; açık, şüphe ve tereddüt uyandırmayacak şekilde gösterilmesi gereklidir. HMK.nun 298/2 maddesi gereğince de gerekçeli karar, tefhim edilen hüküm sonucuna aykırı olamaz. Esasen kısa kararı yazıp, tefhim etmekle davadan elini çekmiş olan hakimin artık bu kararını değiştirmesine yasal olanak da yoktur. Kısa kararla gerekçeli kararın birbirinden farklı olması yargılamanın aleniyeti, kararların alenen tefhim olunmasına ilişkin Anayasanın 141. maddesi ile HMK.nun yukarıda değinilen buyurucu nitelikteki maddelerine de aykırı bir durum yaratır. Ayrıca bu husus kamu düzeni ile ilgili olup, gözetilmesi yasa ile hakime yükletilmiş bir görevdir.
+Somut olayda mahkemece hüküm kurulurken kısa kararda "davanın kabulüne, 2.239,37 TL alacağın dava tarihinden itibaren işleyecek avans faizi ile birlikte, 787,37 TL alacağın ıslah tarihi olan 14/10/2014 tarihinden itibaren işleyecek avans faizi ile birlikte davalıdan alınarak davacıya verilmesine, denilmiş, gerekçeli kararın hüküm kısmında ise kısa karardan farklı olarak "davanın kabulüne, 1.457,00 TL alacağın dava tarihinden itibaren işleyecek avans faizi ile birlikte, 787,37 TL alacağın ise ıslah tarihi olan 14/10/2014 tarihinden itibaren işleyecek avans faizi ile birlikte davalıdan alınarak davacıya verilmesine" denilmiş olmakla kısa kararla gerekçeli karar arasında çelişki oluşmuş olup, bu ise az yukarıda açıklandığı üzere usul ve yasaya aykırıdır. Kararın bu nedenle bozulması gerekmiştir.
+2-Bozma şekil ve sebebine göre davalının diğer temyiz itirazlarının bu aşamada incelenmesine gerek görülmemiştir.
+SONUÇ:Yukarıda (1) nolu bentte açıklanan nedenlerle temyiz edilen hükmün BOZULMASINA, (2) nolu bentte yazılı nedenlerle davalının diğer temyiz itirazlarının şimdilik incelenmesine yer olmadığına, peşin alınan harcın istek halinde iadesine, 07.04.2015 gününde oybirliğiyle karar verildi.
