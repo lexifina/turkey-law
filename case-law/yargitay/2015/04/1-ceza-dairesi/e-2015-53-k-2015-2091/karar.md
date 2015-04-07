@@ -1,0 +1,9 @@
+1. Ceza Dairesi 2015/53 E. , 2015/2091 K.
+
+"İçtihat Metni"MAHKEMESİ : Ceza Mahkemesi
+SUÇ : Kasten öldürmeye teşebbüs
+
+A-1-) Sanık hakkında hükmolunan ceza miktarına göre, sanık müdafiinin duruşmalı inceleme isteminin CMUK.nun 318. maddesi uyarınca reddine karar verilmiştir.
+2-a) Sanığın tabanca ile ateşi sonucu mağdurun çenede parçalı kırık oluşturacak basit tıbbi müdahale ile giderilemeyecek, kırığın hayati fonksiyonlara etkisi orta derece olacak şekilde yaraladığı ve yaşamsal tehlike geçirmediği olayda, teşebbüs nedeni ile 9 ile 15 yıl arasında ceza öngören 5237 sayılı TCK.nun 35. maddesi ile uygulama yapılırken, meydana gelen tehlikenin ağırlığı dikkate alınarak, makul bir ceza tayin edilmesi yerine, 10 yıl hapis cezasına hükmedilerek eksik ceza tayini,
+b) Kabul ve gerekçeye göre; onur kırıcı sözler ve hakaretlerden ibaret haksız söz ve davranışların ulaştığı boyut dikkate alındığında, 1/4 ila 3/4 oranları arasında cezadan indirim öngören TCK’nun 29. maddesinin uygulaması sırasında, cezadan alt ve üst sınırlar arasında 1/4 oranına yakın bir indirim yapılması yerine, yazılı şekilde 1/2 oranında indirim yapılması suretiyle eksik ceza tayini,Yasaya aykırı ise de, aleyhe temyiz bulunmadığından bu hususlar bozma nedeni yapılmamıştır.
+B- Toplanan deliller karar yerinde incelenip, sanık mağdur öldürmeye teşebbüs suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suç niteliği tayin, takdiri cezayı azaltıcı sebebin niteliği takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre verilen hükümde eleştiri nedenleri dışında isabetsizlik görülmemiş olduğundan, sanık müdafiinin suç vasfına yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle, hükmün tebliğnamedeki düşünce gibi ONANMASINA, 07/04/2015 gününde oybirliği ile karar verildi.
