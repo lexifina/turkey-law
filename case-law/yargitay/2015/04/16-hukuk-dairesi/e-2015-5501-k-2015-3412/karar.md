@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2015/5501 E. , 2015/3412 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Uygulama kadastrosu sırasında ... Köyü çalışma alanında bulunan ve tapuda ... adına kayıtlı bulunan eski 415 parsel sayılı 19.750 metrekare yüzölçümündeki taşınmaz, 141 ada 44 parsel numarasıyla ve 17.013,89 metrekare yüzölçümlü olarak; ... adına tapuda kayıtlı bulunan eski 420 parsel sayılı 21.100 metrekare yüzölçümündeki taşınmaz, 141 ada 8 parsel numarasıyla ve 24.793,09 metrekare yüzölçümlü olarak tespit edilmiştir. Davacı ..., uygulama kadastrosu sırasında kendisine ait taşınmazın yüzölçümünün eksildiği ve bu eksikliğin davalılar murisi adına kayıtlı 141 ada 8 parsel sayılı taşınmazdan kaynaklandığı iddiasına dayanarak dava açmıştır. Mahkemece yapılan yargılama sonunda davanın reddine ve çekişmeli taşınmazların komisyon kararındaki tespit gibi tapuya tesciline karar verilmiş; hüküm, davacı ... vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, Aşağıda yazılı bakiye temyiz karar harcının temyiz edenden alınmasına, 07.04.2015 gününde oybirliği ile karar verildi.
