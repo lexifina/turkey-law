@@ -1,0 +1,8 @@
+12. Hukuk Dairesi 2015/4550 E. , 2015/8966 K.
+
+"İçtihat Metni"MAHKEMESİ:İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki alacaklı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+HMK'nun 119/1-e maddesi uyarınca şikayetçi iddiasının dayanağı olan bütün vakıaları şikayet dilekçesinde göstermek zorundadır. Aynı Yasa'nın 25. maddesi hükmüne göre de; hakim, şikayet dilekçesinde bildirilen vakıalarla bağlı olup; ileri sürülmeyen maddi olayları kendiliğinden gözetemez.Somut olayda; borçlu şikayet dilekçesinde, kendisine yapılan satış ilanı tebliğ işleminin usulsüzlüğünü ileri sürmediği halde, mahkemece borçlunun şikayet dilekçesinde dayandığı vakıaların dışına çıkılıp, kamu düzeniyle ilgili olmayan, re'sen dikkate alınacak hususlar kapsamında da bulunmayan; "satış ilanının borçluya tebliğ edilmemesi" nedenine dayalı olarak ihalenin feshine karar verilmesi doğru değildir.
+O halde; mahkemece, borçlu tarafından ihalenin feshi nedeni olarak ileri sürülen hususlar incelenerek oluşacak sonuca göre karar verilmesi gerekirken, eksik inceleme ile yazılı şekilde hüküm tesisi isabetsizdir.
+SONUÇ : Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366. ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 07/04/2015 gününde oybirliğiyle karar verildi.
