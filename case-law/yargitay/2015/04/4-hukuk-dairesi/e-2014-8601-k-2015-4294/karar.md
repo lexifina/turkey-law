@@ -1,0 +1,10 @@
+4. Hukuk Dairesi 2014/8601 E. , 2015/4294 K.
+
+"İçtihat Metni"Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalı ... aleyhine 30/09/2011 gününde verilen dilekçe ile araç satış sözleşmesinin iptali istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kabulüne dair verilen 31/12/2013 günlü kararın Yargıtay’ca incelenmesi davalı vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+1- Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre aşağıdaki bendin kapsamı dışında kalan temyiz itirazları reddedilmelidir.
+2- Diğer temyiz itirazlarına gelince;
+Dava, geçersiz araç satışına dayalı iptal ve tescil istemine ilişkindir. Mahkemece, davanın kabulüne karar verilmiş; hüküm, davalı tarafından temyiz edilmiştir.
+Mahkemece, davaya konu aracın davalı adına satış işleminin iptali ile davacı adına tesciline karar verilmiştir. Davalı adına kaydın iptaline karar verilmekle araç mülkiyetinin davacıya ait olduğu kabul edilmiş olacaktır. Ayrıca, 2918 sayılı yasanın 19. ve devamı madelerindeki düzenlemeler uyarınca, araçların trafik tescil işlemleri idari nitelik taşımaktadır. Bu bakımdan, mahkemece idari makamları belirli bir biçimde işlem tesisine zorlayıcı nitelikte tescil kararı verilmesi doğru değil ise de yanılgının giderilmesi yeniden yargılamayı gerektirmediğinden HUMK'nun 438. maddesi uyarınca kararın düzetilmesi gerekmiştir.
+SONUÇ: Temyiz edilen kararın yukarıda (2) nolu bentte gösterilen nedenle hüküm bölümünün ilk fıkrasında yer alan "....davacı adına tesciline" sözcük dizisinin çıkarılmasına, diğer temyiz itirazlarının ilk bentte açıklanan nedenle reddiyle kararın düzeltilmiş bu biçiminin ONANMASINA ve peşin alınan harcın istek halinde geri verilmesine 07/04/2015 gününde oybirliğiyle karar verildi.
