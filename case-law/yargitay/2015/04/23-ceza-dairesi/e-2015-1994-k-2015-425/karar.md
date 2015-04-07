@@ -1,0 +1,13 @@
+23. Ceza Dairesi 2015/1994 E. , 2015/425 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Dolandırıcılık, Resmi begede sahtecilik
+HÜKÜM : Beraat
+
+Dosya incelenerek gereği düşünüldü:
+Dolandırıcılık suçunun oluşabilmesi için; failin bir kimseyi, kandırabilecek nitelikte hileli davranışlarla hataya düşürüp, onun veya başkasının zararına, kendisine veya başkasına yarar sağlaması gerekmektedir. Hile nitelikli bir yalandır. Fail tarafından yapılan hileli davranış belli oranda ağır, yoğun ve ustaca olmalı, sergileniş açısından mağdurun inceleme olanağını ortadan kaldıracak nitelikte bir takım hareketler olmalıdır.
+Banka veya kredi kurumlarının araç olarak kullanılması suretiyle dolandırıcılık suçu, TCK’nın 158/1-f maddesinde düzenlenmiştir.
+Banka ya da kredi kurumlarının araç olarak kullanıldığından söz edilebilmesi için, dolandırıcılık fiili gerçekleştirilirken bankaların olağan faaliyetlerinden ya da bu faaliyeti yürüten süjelerden hileli araçlar kullanılarak yararlanılması veya banka ve kredi kurumlarının olağan faaliyetleri nedeniyle üretmiş oldukları maddi varlıkların suçta araç olarak kullanılarak haksız çıkarın elde edilmesi gerekir. Suçun bu nitelikli halinin oluşabilmesi için, bankaya ait mal ve hizmetler ile fonksiyonlarının kullanılması yeterli olup suçun mağdurunun kim olduğunun nitelikli halin oluşumu bakımından ayrıca bir önemi bulunmamaktadır. Bankaların, ödeme aracı olarak kullanılması halinde bu fıkra uygulanamayacaktır.
+Olaya konu çekin katılan ...'e sanıklar tarafından narenciye alım satımı nedeni ile verildiği, katılan ... tarafından bankaya ibraz edildiğinde karşılıksız çıktığı ve sonraki aşamalarda çekin keşideci kısmındaki imzanın çek hesabı sahibine ait olmadığı,onun yerine başkaları tarafından atıldığı ,yüklenen dolandırıcılık suçunun bankanın maddi varlıklarından olan çekin kullanılması suretiyle işlendiği iddia edilen olayda;
+Eylemin 158/1.f-son ve 204/1 maddesinde düzenlenen "banka veya kredi kurumlarının araç olarak kullanılması sureti ile dolandırıcılık" ve "resmi belgede sahtecilik" suçlarını oluşturabileceği ve bu suçlara ilişkin davaya bakma,delilleri takdir etme ve tartışmanın üst dereceli Ağır Ceza Mahkemesi'nin görevine gireceği gözetilerek görevsizlik kararı verilmesi yerine, yargılamaya devamla yazılı şekilde hüküm kurulması,
+Bozmayı gerektirmiş olup, o yer Cumhuriyet savcısının temyiz itirazları bu itibarla yerinde görülmüş olduğundan, diğer yönleri incelenmeyen hükümlerin bu nedenle, 5320 sayılı Kanun’un 8/1. maddesine istinaden uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, 07/04/2015 tarihinde oybirliğiyle karar verildi.
