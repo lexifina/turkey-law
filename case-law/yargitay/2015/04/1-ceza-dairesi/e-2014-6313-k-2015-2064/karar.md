@@ -1,0 +1,8 @@
+1. Ceza Dairesi 2014/6313 E. , 2015/2064 K.
+
+"İçtihat Metni"MAHKEMESİ : Ağır Ceza Mahkemesi
+SUÇ : Kasten öldürmeye teşebbüs, 6136 sayılı Yasaya aykırılık
+
+1- Oluşa ve dosya kapsamına göre; sanığın olay tarihinde mağdura tabanca ile ateş ederek sol kol, göğüs ve kasık bölgelerinden isabet sağlayıp orta derecede kemik kırığına neden olacak, yaşamsal tehlike oluşturmayacak ve basit tıbbi müdahale ile giderilemeyecek nitelikte yaralayıp öldürmeye teşebbüs ettiği olayda; 9 yıldan 15 yıla kadar hapis cezası öngören TCK'nun 35. maddesinin uygulanması sırasında, meydana gelen zarar ve tehlikenin ağırlığı birlikte dikkate alınarak alt ve üst sınırlar arasında makul bir ceza yerine, yazılı biçimde 9 yıl hapis cezasına hükmolunmak suretiyle eksik ceza tayini, aleyhe temyiz bulunmadığından bozma nedeni yapılmamıştır.
+2- Toplanan deliller karar yerinde incelenip, sanık mağdur kasten öldürmeye teşebbüs ve 6136 sayılı Yasaya aykırılık suçlarının sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suçların niteliği tayin, takdire ilişen cezaları azaltıcı sebebin niteliği takdir kılınmış, savunması inandırıcı gerekçelerle değerlendirilmiş, incelenen dosyaya göre verilen hükümlerde eleştiri nedeni dışında bir
+isabetsizlik görülmemiş olduğundan, sanık ve müdafiilerinin suçun niteliğine, haksız tahrik hükümlerinin uygulanması gerektiğine yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle, hükümlerin, tebliğnamedeki düşünceye uygun olarak (ONANMASINA), ceza miktarı, tutuklulukta kalınan süre nazara alınarak sanık müdafiinin tahliye talebinin REDDİNE, 07/04/2015 gününde oybirliği ile karar verildi.
