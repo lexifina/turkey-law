@@ -1,0 +1,6 @@
+23. Hukuk Dairesi 2014/10441 E. , 2015/2351 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davalı kooperatif adına dosyaya vekalet sunan ve aynı zamanda gerekçeli karar ile temyiz dilekçesinin tebliğ edildiği davalı kooperatif vekili Av. ...avayı yürütmesi halinde taraflar arası menfaat çatışması bulunacağından, gerekçeli kararın tebliği tarihi itibariyle, ticaret sicil memurluğundan, davalı kooperatif temsilcilerinin isimleri ile temsil yetkilerinin kapsamı sorularak, kooperatif yetkililerince adı geçen avukata verilmiş vekaletin sunulmasının sağlanması, aksi halde gerekçeli kararın ve davacı vekilinin temyiz dilekçesinin kooperatif tüzel kişiliği adına tebliğe çıkarılarak müştereken temsile yetkili olan yöneticilerden birine kooperatif adına Tebligat Kanunu 12 ve 13. maddeleri uyarınca usülüne uygun olarak tebliği ile işlemeye başlayan tebliğ ve temyiz ve cevap süresinin beklenmesi, davalı kooperatifi müştereken temsile yetkili olanların tamamının birlikte kaleme almaları gereken temyiz dilekçesiyle hükmü temyiz etmeleri halinde temyiz ve temyize cevap dilekçelerinin eklenmesi için dosyanın yerel mahkemesine geri çevrilmesi gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, dosyanın yerel mahkemesine GERİ ÇEVRİLMESİNE, 07.04.2015 tarihinde oybirliğiyle karar verildi.
