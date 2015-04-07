@@ -1,0 +1,12 @@
+20. Hukuk Dairesi 2014/8021 E. , 2015/2661 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki davanın yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davalı ... vekili tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+Davacı ... Yönetimi, ... Köyü (Mahallesi) 7310 ada 3 parsel sayılı 991 m² yüzölçümlü taşınmazın, 1946 yılında yapılıp kesinleşen orman kadastro sınırları içinde kaldığı iddiasıyla tapu kaydının iptali ile Hazine adına tescilini istemiştir.
+Davalı vekili, 3402 sayılı Kanunun 12. maddesine göre 10 yıllık hak düşürücü sürenin dolduğunu ve Medenî Kanunun 712. maddesi gereğince iyiniyetli iktisabın davalı yararına gerçekleştiğini ileri sürerek, davanın reddini talep etmiştir.
+Mahkemece davanın kabulüne, çekişmeli parselin davalı ... olan tapu kaydının iptaline ve ...niteliğiyle Hazine adına tapuya tesciline karar verilmiş, hüküm davalı ... vekili tarafından temyiz edilmiştir.
+Dava, kesinleşmiş orman tahdidine dayalı tapu kaydının iptali ve tescili istemine ilişkindir.
+Çekişmeli taşınmazın bulunduğu yerde dava tarihinden önce 1946 yılında yapılıp kesinleşen ...kadastrosu bulunmaktadır. Daha sonra 7 numaralı ... Kadastro Komisyonuna bağlı 4 numaralı ekipçe yapılıp 24.03.1976 tarihinde, itirazlar incelenerek sonuçları 7 numaralı Komisyonca 06.04.1983 tarihinde ilân edilerek dava tarihinden önce kesinleşen aplikasyon ve 1744 sayılı Kanun ile değişik 6831 sayılı Kanunun 2. madde uygulaması, 1988 yılında yapılıp, 15.06.1989 tarihinde ilân edilerek dava tarihinden önce kesinleşen aplikasyon ve 3302 sayılı Kanun ile değişik 6831 sayılı Kanunun 2/B madde uygulaması vardır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye, uzman orman bilirkişi kurulu tarafından kesinleşmiş... kadastro haritasına dayalı olarak yöntemine uygun biçimde yapılan uygulama ve araştırma sonucunda çekişmeli taşınmazın orman kadastrosu içinde kalan yerlerden olduğu anlaşıldığına ve yazılı biçimde hüküm kurulmasında bir isabetsizlik bulunmadığına göre, yerinde görülmeyen temyiz itirazlarının reddi ile usûl ve kanuna uygun olan hükmün ONANMASINA, 19.01.2011 tarihinde yürürlüğe giren 6099 sayılı Kanunun 16. maddesi ile 3402 sayılı Kanuna eklenen 36/A madde gereğince davalıdan onama harcı alınmasına yer olmadığına ve temyiz harcının istek halinde iadesine 07/04/2015 gününde oy birliği ile karar verildi.
