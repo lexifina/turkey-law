@@ -1,0 +1,6 @@
+1. Ceza Dairesi 2014/6377 E. , 2015/2089 K.
+
+"İçtihat Metni"MAHKEMESİ : Çarşamba Ağır Ceza Mahkemesi
+SUÇ : Kasten öldürmeye teşebbüs
+
+Toplanan deliller karar yerinde incelenip, sanık mağdur öldürmeye teşebbüs suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suç niteliği tayin, takdiri cezayı azaltıcı sebebin niteliği takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre verilen hükümde bozma nedeni dışında isabetsizlik görülmemiş olduğundan sanık müdafiinin suç vasfına ilişen ve yerinde görülmeyen temyiz itirazlarının reddine, Ancak;Sanık mağdur bıçakla batın sol ön alt duvarından, göğüs sol taraf 4. interkostal aralıkta ön aksiler hat ile 6. intekostal hat seviyesinde olmak üzere üç yerinden göğüs bölgesindekiler hemotoraksa neden olacak ve hayati tehlike meydana getirecek şekilde yaraladığı olayda; teşebbüs nedeni ile 9 ila 15 yıl arasında ceza öngören 5237 sayılı TCK.nun 35. maddesinin uygulanması sırasında, meydana gelen zararın ağırlığı dikkate alınarak alt ve üst sınırlar arasında makul bir ceza tayin edilmesi gerektiği gözetilmeden, 14 yıl hapis cezasına hükmedilerek fazla ceza tayini, Bozmayı gerektirmiş, sanık müdafiinin temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün tebliğnamedeki düşünce hilafına (BOZULMASINA), 07/04/2015 gününde oybirliği ile karar verildi.
