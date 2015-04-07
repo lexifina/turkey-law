@@ -1,0 +1,12 @@
+5. Ceza Dairesi 2014/8748 E. , 2015/9565 K.
+
+"İçtihat Metni"Tebliğname No : 5 - 2014/271134
+MAHKEMESİ : Burdur Ağır Ceza Mahkemesi
+TARİHİ : 29/01/2010
+NUMARASI : 2009/64 Esas, 2010/6 Karar
+SUÇ : Zimmet, görevi kötüye kullanma, resmi belgede sahtecilik
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+CMK'nın 260/1. maddesine göre zimmet suçundan katılan sıfatını alabilecek surette zarar görmüş olan Hazinenin kanun yoluna başvurma hakkının bulunması ve hükümlerin vekili tarafından temyiz edilmesi karşısında 3628 sayılı Yasanın 18. maddesinin verdiği yetkiye dayanılarak sadece bu suç yönünden katılma talebinin KABULÜNE, yine sanık B.. A.. hakkında görevi kötüye kullanma suçundan kurulan mahkumiyet, sanık A.. K.. hakkında sahtecilik suçundan kurulan beraat hükümlerinin mahiyetine göre doğrudan zarar görmesi söz konusu olmayan, bu nedenle hükümleri temyiz etme hakkı bulunmadığı anlaşılan Hazinenin bu suçlardan kurulan hükümlere ilişkin temyiz itirazlarının 5320 sayılı Yasanın 8/1. maddesi de gözetilerek 1412 sayılı CMUK'nın 317. maddesi uyarınca REDDİYLE, incelemenin sanıklar A.. A.. ve B.. A.. hakkında zimmet suçundan verilen beraat hükümleri yönünden katılan Hazine vekilinin ve sanık A.. A.. müdafiinin ise vekalet ücretine hasren temyiz itirazlarıyla sınırlı yapılmasına karar verildikten sonra gereği düşünüldü:
+Avukatlık Asgari Ücret Tarifesinin 13/5. maddesinde yer alan "Beraat eden ve kendisini vekil ile temsil ettiren sanık yararına Hazine aleyhine maktu avukatlık ücretine hükmedilir." biçimindeki düzenleme nazara alınarak, kendisini vekille temsil ettiren ve beraatine karar verilen sanık A.. A.. lehine vekalet ücreti takdir edilmesi gerektiğinin gözetilmemesi,
+Kanuna aykırı, katılan vekili ve sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün 5320 sayılı Yasanın 8/1. maddesi de gözetilerek CMUK'nın 321. maddesi uyarınca BOZULMASINA, ancak bu hususun yeniden duruşma yapılmaksızın aynı Kanunun 322. maddesinin verdiği yetkiye dayanılarak düzeltilmesi mümkün bulunduğundan, hüküm fıkrasına "kendisini vekille temsil ettiren sanık A.. A.. için karar tarihindeki Avukatlık Asgari Ücret Tarifesi uyarınca takdir edilen 2000 TL'nin Hazineden alınarak kendisine verilmesine" ibaresinin eklenmesi suretiyle sair yönleri usul ve kanuna uygun olan sanık A.. A.. hakkındaki hükmün DÜZELTİLEREK, delilleri takdir ve gerekçesi gösterilmek suretiyle sanık B.. A.. hakkında verilen beraat hükmünün ise doğrudan ONANMASINA, 07/04/2015 tarihinde oybirliğiyle karar verildi.
