@@ -1,0 +1,13 @@
+10. Ceza Dairesi 2014/14281 E. , 2015/30834 K.
+
+"İçtihat Metni"Tebliğname No : 10 - 2014/239739
+Mahkeme : GAZİOSMANPAŞA (Kapatılan) 1. Sulh Ceza Mahkemesi
+Karar Tarihi- Numarası : a) Asıl Karar:06/02/2009 - 2008/252 esas ve 2009/84 karar
+b) İnfaz Kararı: 08/05/2014 - 2012/1629 esas ve
+2014/905 karar
+Suç : Kullanmak için uyuşturucu madde bulundurma
+
+Dosya incelendi.
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ :
+08/05/2014 tarih 2012/1629 esas ve 2014/905 karar sayılı karar, hükümlü hakkında 06/02/2009 tarih 2008/252 esas ve 2009/84 karar sayılı hükümle verilip kesinleşen cezanın infazı mahiyetinde görülmüştür.
+Kesinleşen hükmün infazı aşamasında, denetimli serbestlik tedbirinin gereklerine uymadığı gerekçesiyle 5237 sayılı TCK’nın 191. maddesinin 7. fıkrası uyarınca verilen “hükmolunan cezanın infazına” ilişkin 08/05/2014 tarihli kararın, 5275 sayılı Ceza ve Güvenlik Tedbirlerinin İnfazı Hakkında Kanun’un 98. maddesi kapsamında olduğu ve aynı Kanun’un 101. maddesinin 3. fıkrası gereğince itiraz kanun yoluna tabi olması nedeniyle; itirazla ilgili gerekli kararın yetkili ve görevli itiraz merciince verilmesi için, dosyanın incelenmeksizin Yargıtay Cumhuriyet Başsavcılığı'na İADESİNE, 07.04.2015 tarihinde oybirliğiyle karar verildi.
