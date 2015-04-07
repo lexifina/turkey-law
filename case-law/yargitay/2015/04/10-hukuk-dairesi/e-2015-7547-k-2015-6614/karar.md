@@ -1,0 +1,7 @@
+10. Hukuk Dairesi 2015/7547 E. , 2015/6614 K.
+
+"İçtihat Metni"
+... adına Av. ... ... ve ...Belediye Başkanlığı adına Av. ... arasındaki dava hakkında ...(Yenihisar) 1. Asliye Hukuk (İş) Mahkemesi tarafından verilen 18.11.2014 günlü ve 2013/594 esas ve 2014/769 karar sayılı hükmün, taraf avukatları tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Yargıtay 10’uncu Hukuk Dairesinin iş bölümü alanı, özel Kanunlarda başkaca hüküm bulunmadığı takdirde, Yargıtay Kanununun 14’üncü maddesiyle sınırlıdır. Anılan madde hükmünde ise, Dairemizin hasren 506 ve 1479 sayılı Yasalardan doğan uyuşmazlıklara ilişkin olarak İş Mahkemelerinden verilen hüküm ve kararları inceleyeceği öngörülmüştür.
+İnceleme konusu karar, konut edindirme yardımı ve nemasından kaynaklanan alacağın yasal faiziyle tahsili istemli dava sonucu, Dairemizin 11.09.2012 tarihli bozma ilamı üzerine 18.11.2014 tarihinde tesis edilmiştir. 09.09.2012 yürürlük tarihli Yargıtay Büyük Genel Kurulu kararı ve 19.1.2015 tarih ve 8 sayılı 1. Başkanlık Kurulu kararı uyarınca; 5664 sayılı Konut Edindirme Yardımı Hak Sahiplerine Ödeme Yapılmasına Dair Kanun kapsamındaki uyuşmazlıklara ilişkin davalar sonucunda verilen hüküm ve kararları inceleme görevi Yargıtay 21. Hukuk Dairesi’ne ait olup, temyize konu karar, niteliği bakımından Yargıtay 21. Hukuk Dairesinin iş bölümü alanı içine girmektedir.
+SONUÇ : Yukarıda açıklanan nedenlerden dolayı dava dosyasının Yargıtay 21. Hukuk Dairesi’ne GÖNDERİLMESİNE, 07.04.2015 gününde oy birliğiyle karar verildi.
