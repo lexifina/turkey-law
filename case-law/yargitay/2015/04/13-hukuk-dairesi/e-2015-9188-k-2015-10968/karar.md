@@ -1,0 +1,13 @@
+13. Hukuk Dairesi 2015/9188 E. , 2015/10968 K.
+
+"İçtihat Metni"MAHKEMESİ :Tüketici Mahkemesi
+
+Taraflar arasındaki itirazın iptali davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kısmen kabulüne kısmen reddine yönelik olarak verilen hükmün süresi içinde davacı avukatınca temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+KARAR
+Davacı, davalı...konut kredisi kullandığını, faizlerin düşmesi üzerine kredinin yeniden yapılandırıldığını, davalı ... tarafından dosya masrafı ve yapılandırma adı altında toplam 2.379,95 TL kesinti yapıldığını ileri sürerek bu kesinti için icra takibine başvurduğunu, davalının takibe itiraz ettiğini, takibin durduğunu belirterek itirazın iptaline, %20 icra inkar tazminatına karar verilmesini istemiştir.
+Davalı, davanın reddini dilemiştir.
+Mahkemece, davanın kısmen kabulü ile davalının ... 8. İcra Müdürlüğünün 2014/1933 Esas sayılı dosyasında yürütülmekte olan icra takibinin asıl alacak miktarı olan 2379,95-TL yönünden borca itirazın kaldırılarak icra takibinin devamına, Faiz alacağına ilişkin 44,01-TL yönünden icra takibinin iptaline, Yasal koşullar oluşmadığından davalı aleyhine icra inkar tazminatı hükmedilmesine yer olmadığına karar verilmiş; hüküm, davacı tarafından temyiz edilmiştir.
+1-6502 Sayılı Tüketicinin Korunması Hakkında Kanunu'nun 68/1. maddesine göre; değeri iki bin Türk Lirasının altında bulunan uyuşmazlıklarda ilçe tüketici hakem heyetlerine, üç bin Türk Lirasının altında bulunan uyuşmazlıklarda il tüketici hakem heyetlerine, büyükşehir statüsünde bulunan illerde ise iki bin Türk Lirası ile üç bin Türk Lirası arasındaki uyuşmazlıklarda il tüketici hakem heyetlerine başvuru zorunludur.
+Somut olayda davacı kredinin kullanılması sırasında kendisinden tahsil edilen toplam 2.379,95 TL masrafa ilişkin talepte bulunmuştur. Dava tarihi itibariyle 2.379,95 TL kredi masrafına bakma görevinin il tüketici hakem heyetine ait olduğu anlaşılmaktadır. Hal böyle olunca mahkemece, dava değerinin 6502 sayılı yasanın 68. maddesi gereğince Tüketici Sorunları Hakem Heyetine başvuruda bulunmasını zorunlu kılan miktarda olduğu ve bu miktar için mahkemeye dava açılmasının yasa gereği mümkün olmadığı gerekçesiyle davanın dava şartı noksanlığı nedeniyle usulden reddine karar verilmesi gerekirken, yazılı şekilde işin esasına girilerek davanın kabulüne karar verilmiş olması, usul ve yasaya aykırı olup, bozmayı gerektirir.
+2-Bozma nedenine göre davalının sair temyiz itirazlarının incelenmesine bu aşamada gerek görülmemiştir.
+SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle temyiz olunan kararın BOZULMASINA,(2) numaralı bentte açıklanan nedenle davalının sair temyiz itirazlarının incelenmesine yer olmadığına, 07/04/2015 gününde oybirliğiyle karar verildi.
