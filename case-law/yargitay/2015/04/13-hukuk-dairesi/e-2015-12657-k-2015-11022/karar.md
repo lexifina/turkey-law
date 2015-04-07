@@ -1,0 +1,13 @@
+13. Hukuk Dairesi 2015/12657 E. , 2015/11022 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi(Tüketici Mahkemesi Sıfatıyla)
+
+Taraflar arasındaki itirazın iptali davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kabulüne yönelik olarak verilen hükmün süresi içinde davalı avukatınca temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+
+KARAR
+Davacı, davalı ... tüketici kredisi kullandığını, kredi kullanımı sırasında kendisinden haksız yere 2180 TL kesinti yapıldığını, kesintilerin iadesi için Hakem heyetine başvurulduğunu ve hakem heyetinin 2.180 TL nin iadesine karar verdiğini, bu karara dayanarak genel haciz yoluyla ilamsız takip yaptığını ve takibin davalının itirazı ile durduğunu ileri sürerek itirazın iptali ile takibin devamına karar verilmesini istemiştir.
+Davalı, davanın reddini dilemiştir.
+Mahkemece,Davanın KABULÜ ile itirazın iptaline, takibin kaldığı yerden devamına karar verilmiş; hüküm, davalı tarafından temyiz edilmiştir.
+1-Her ne kadar mahkemece, davanın kabulü ile itirazın iptaline karar verilmiş ise de; 28.05.20014 tarihinde yürürlüğe giren 6502 sayılı Tüketicinin Korunması Hakkında Kanun'un 68/1. maddesine göre, değeri 2.000.00.TL' nın altında bulunan uyuşmazlıklarda İlçe Tüketici Hakem Heyetlerine, 3.000.00.TL' nın altında bulunan uyuşmazlıklarda İl Tüketici Hakem Heyetlerine, Büyükşehir statüsünde bulunan illerde ise 2.000.00.TL– 3.000.00.TL arasındaki uyuşmazlıklarda İl Tüketici Hakem Heyetlerine başvuru zorunludur. Bu değerlerin üzerindeki uyuşmazlıklarda ise Tüketici Hakem Heyetlerine başvuru yapılamaz. Somut uyuşmazlıkta, davacı, 09.06.2014 tarihinde açtığı dava ile ... İlçesi Tüketici Sorunları Hakem Heyeti'nin 08.07.2013 tarihli 2.180,00 TL'nin kendisine iadesine ilişkin karara istinaden yapmış olduğu ilamsız takibe itirazın iptaline karar verilmesini istemiştir. Davanın açıldığı tarih itibariyle yürürlüğe girmiş olan 6502 Sayılı Yasa' nın 68. maddesine göre tüketici olan davacının, bu miktar için zorunlu olarak Tüketici Hakem Heyetine başvuru da bulunması gerekirken mahkemeye başvurduğu anlaşıldığından mahkemece dava şartı yokluğu nedeniyle davanın usulden reddine karar verilmesi gerekirken yazılı şekilde esastan karar verilmesi, usul ve yasaya aykırıdır. Bozma nedenidir.
+2-Bozma nedenine göre, davalının temyiz itirazlarının incelenmesine bu aşamada gerek görülmemiştir.
+SONUÇ: Yukarıda 1.bentte açıklanan nedenlerle hükmün BOZULMASINA, 2. bent gereğince davalının temyiz itirazlarının bu aşamada incelenmesine yer olmadığına, peşin alınan harcın istek halinde iadesine, 07/04/2015 gününde oybirliğiyle karar verildi.
