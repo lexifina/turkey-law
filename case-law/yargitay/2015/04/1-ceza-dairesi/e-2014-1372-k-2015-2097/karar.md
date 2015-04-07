@@ -1,0 +1,7 @@
+1. Ceza Dairesi 2014/1372 E. , 2015/2097 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇLAR : Kasten yaralama, konut dokunulmazlığını ihlal etme, 6136 sayılı Kanuna aykırılık ve tehdit
+
+1)Sanık hakkında mağdur yönelik kasten yaralama ve konut dokunulmazlığının ihlali; sanık hakkında ise 6136 sayılı Kanuna muhalefet suçları nedeniyle 5271 sayılı CMK’nun 231/5. maddesi uyarınca verilen hükmün açıklanmasının geri bırakılmasına ilişkin kararlar, aynı Kanunun 231/12. maddesi uyarınca itiraz yasa yoluna tabi olup, temyizi kabil kararlardan olmadığı gibi, itiraz üzerine verilen kararların da temyizi kabil olmaması karşısında; sanık müdafiinin ve Cumhuriyet Savcısının bu suçlardan verilen kararlara yönelen temyiz taleplerinin CMUK'nun 317. maddesi uyarınca reddine karar verilmiştir.
+2)Toplanan deliller karar yerinde incelenip, sanık mağdurlar yönelik tehdit suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suç niteliği tayin, takdire ilişkin cezayı azaltıcı sebebin niteliği takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre verilen hükümde bir isabetsizlik görülmemiş olduğundan sanık müdafiinin sübuta, zincirleme suç hükümlerinin uygulanmasının yerinde olmadığına, haksız tahrik indirimi yapılması gerektiğine yönelen ve yerinde görülmeyen sair temyiz itirazlarının reddiyle, hükmün tebliğnamedeki düşünce gibi (ONANMASINA), 07/04/2015 gününde oy birliği ile karar verildi.
