@@ -1,0 +1,7 @@
+1. Ceza Dairesi 2015/955 E. , 2015/2081 K.
+
+"İçtihat Metni"MAHKEMESİ : Antalya 1. Ağır Ceza Mahkemesi
+SUÇ : Kasten öldürme ve bu suça azmettirme, suçluyu kayırma
+
+1- Dosya kapsamına göre, katılan suçluyu kayırma suçundan da doğrudan zarar gördüğü, bu nedenle vekilinin sanıklar , hakkında kurulan beraat hükümlerini temyiz etme hakkı bulunduğu anlaşıldığından tebliğnamedeki temyizin reddi düşüncesine iştirak edilmemiştir.
+2- Toplanan deliller karar yerinde incelenip, sanıklar maktul karşı kasten öldürme, sanık kasten öldürmeye azmettirme suçlarının sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suç nitelikleri tayin, sanık Askeri yönünden yaş küçüklüğü ve takdire ilişkin, sanıklar yönünden ise takdire ilişkin cezayı azaltıcı sebebin niteliği takdir kılınmış, savunmaları inandırıcı gerekçelerle reddedilmiş, sanık Saniye hakkında kasten öldürmeye azmettirme suçu yönünden, sanıklar hakkında ise suçluyu kayırma suçu yönünden elde edilen delillerin hükümlülüğe yeter nitelik ve derecede bulunmadığı gerekçeleri gösterilerek mahkemece kabul ve takdir kılınmış, incelenen dosyaya göre bozmaya uyularak verilen hükümlerde bir isabetsizlik görülmemiş olduğundan, sanık Askeri müdafiinin, sanık ve müdafiinin cezanın fazla olduğuna, sanık müdafiinin kararın usul ve yasaya aykırı olduğuna, katılan vekilinin sanıklar , yönünden vasfa, sanıklar yönünden sübuta yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle, kısmen re'sen de temyize tabi bulunan hükümlerin tebliğnamedeki düşünce gibi ONANMASINA, 07/04/2015 gününde oybirliği ile karar verildi.
