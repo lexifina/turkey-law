@@ -1,0 +1,12 @@
+18. Hukuk Dairesi 2015/3540 E. , 2015/5455 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+...'nın 28.11.2012 tarihli yazısı ile derneğin kendiliğinden sona erdiğinin tespiti istenilmiştir. Mahkemece davanın kabulüne karar verilmiş, hüküm davalı temsilcisi tarafından temyiz edilmiştir.
+
+Y A R G I T A Y K A R A R I
+Temyiz isteminin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+...'nın 28.12.2012 tarihli yazısı ile Kumluca ...nin kendiliğinden sona erdiğinin tespiti istenilmiş, mahkemece davanın kabulüne karar verilmiştir.
+6100 sayılı Hukuk Muhakemeleri Kanununun 115. maddesinde; mahkemenin dava şartlarının mevcut olup olmadığını davanın her aşamasında kendiliğinden araştıracağı, dava şartı noksanlığını tespit ederse davanın usulden reddine karar vereceği, ancak, dava şartı noksanlığının giderilmesi mümkün ise bunun tamamlanması için kesin süre verileceği, bu süre içinde dava şartı noksanlığı giderilmemişse davayı dava şartı yokluğu sebebiyle usulden reddedeceği belirtilmiş: 119. maddesinde ise, tahdidi olarak dava dilekçesinde bulunması gereken hususlar sayıldıktan sonra ikinci fıkrasında da dava dilekçesinde bulunması gereken bu unsurlardan mahkemenin adı, dava konusu ve değeri, vakıalar, deliller ve hukuki sebepler dışında kalanlardan herhangi birinin eksik bırakılmış, yazılmamış olması durumunda hakimin davacıya eksikliğin tamamlanması için kesin süre vermesi gerektiği hükme bağlanmış, gerek 115 ve gerekse 119. maddelerde verilen kesin sürenin bir haftalık süre olacağı da gösterilmiş olup bu süre içinde eksikliğin tamamlanmaması halinde dava açılmamış sayılır.
+Somut olayda; davacı tarafından mahkemeye verilen yazının usulüne uygun dava dilekçesi niteliğinde olmadığı, yasada belirtilen hususları içermediği gibi hakim tarafından davacıya eksikliklerin tamamlanması için kesin süre de verilmediği anlaşılmaktadır. Gerçekleşen bu durum karşısında, mahkemece yukarıda açıklanan hususlar dikkate alınmadan ve davacıya eksikliklerin tamamlanması için kesin süre verilmeden davanın kabulüne karar verilmesi doğru görülmemiştir.
+Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA, temyiz peşin harcının istek halinde temyiz edene iadesine, 07.04.2015 gününde oybirliğiyle karar verildi.
