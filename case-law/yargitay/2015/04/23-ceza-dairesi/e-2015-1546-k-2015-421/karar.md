@@ -1,0 +1,14 @@
+23. Ceza Dairesi 2015/1546 E. , 2015/421 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hizmet nedeniyle güveni kötüye kullanma
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+Güveni kötüye kullanma suçunun oluşabilmesi için; başkasına ait olup da, muhafaza etmek veya belirli bir şekilde kullanmak üzere zilyetliği kendisine devredilmiş olan mal üzerinde, failin kendisinin veya başkasının yararına olarak zilyetliğin devri amacı dışında tasarrufta bulunması veya bu devir olgusunu inkar etmesi gerekmektedir.
+Suçun, meslek ve sanat, ticaret veya hizmet ilişkisinin ya da hangi nedenden doğmuş olursa olsun, başkasının mallarını idare etmek yetkisinin gereği olarak tevdi ve teslim edilmiş eşya hakkında işlenmesi hâlinde nitelikli hali oluşmaktadır.
+Katılanın, emlak komisyonculuğu yapan sanığa, dairesini satması için talimat verdiği, sanığın ise satmak yerine başkasına kiraya verdiği, katılanın evinin kiraya verildiğini tesadüfen evin önünden geçerken görerek öğrendiği, sanığın hizmet nedeniyle güveni kötüye kullanma suçunu işlediği iddia edilen olayda,
+Sanığın çelişkili beyanları ve kısmi ikrarı, tanık anlatımları, yapılan kira sözleşmesi, tüm dosya kapsamına göre; katılanın evinin anahtarlarını vermek sureti ile zilyetlik devir iradesinin evin satılmasına yönelik olması, katılanın ise zilyetliğin devri amacının dışında evi katılandan habersiz kiraya vermesi ve bu tasarruf ile menfaat temin etmesi karşısında, hizmet nedeni ile güveni kötüye kullanma suçunun oluştuğuna yönelik kabulde bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın yerinde görülmeyen temyiz itirazlarının reddine, ancak ;
+Yargıtay Ceza Genel Kurulunun 19.06.2007 tarih ve 2007/10-108 E.,2007/152 K. sayılı ilamında da belirtildiği gibi yasa koyucunun ayrıca adli para cezası öngördüğü suçlarda, hapis cezasının alt sınırdan tayini halinde mutlak surette adli para cezasının da alt sınırdan tayini gerektiği yönünde bir zorunluluk bulunmamasına rağmen, yeterli ve yasal gerekçe gösterilmeksizin adli para cezasının alt sınırın üzerinde 100 gün olarak tayin edilmesi suretiyle belirlenerek sanığa fazla ceza tayini,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı, BOZULMASINA, ancak yeniden duruşma yapılmasını gerektirmeyen bu hususun aynı Kanun'un 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, hüküm fıkrasından adli para cezasına ilişkin sırasıyla "100 GÜN" ve "2000 TL." ibarelerinin çıkartılarak yerine, sırasıyla "5 GÜN", ve "100 TL" ibarelerinin eklenmesi suretiyle sair yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 07/04/2015 tarihinde oybirliğiyle karar verildi.
