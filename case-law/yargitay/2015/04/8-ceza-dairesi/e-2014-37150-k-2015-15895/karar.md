@@ -1,0 +1,9 @@
+8. Ceza Dairesi 2014/37150 E. , 2015/15895 K.
+
+"İçtihat Metni"MAHKEMESİ : Asliye Ceza Mahkemesi
+SEVK : Hakkı olmayan yere tecavüz
+HÜKÜM : Beraat
+
+Gereği görüşülüp düşünüldü:
+
+Yargıtay Kanununun 6545 sayılı Kanunun 31. maddesi ile değişik 14. maddesi ve aynı kanunla Yargıtay Kanununa eklenen geçici 13. madde uyarınca; hakkında beraat kararı verilen sanık hakkında düzenlenen iddianamede yer alan nitelen dirme ve temyizin kapsamına, Yargıtay Birinci Başkanlık Kurulu'nun 22.01.2015 günlü Resmi Gazete'de yayımlanan 19.01.2015 gün ve 2015/8 sayılı kararına göre temyiz inceleme görevi Yargıtay Yüksek (15.) Ceza Dairesine ait olmakla Dairemizin görevsiz liğine, dosyanın görevli Daireye (GÖNDERİLMESİNE), 08.04.2015 gününde oybir liğiyle karar verildi.
