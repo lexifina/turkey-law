@@ -1,0 +1,9 @@
+7. Ceza Dairesi 2014/5956 E. , 2015/16195 K.
+
+"İçtihat Metni"MAHKEMESİ : Asliye Ceza Mahkemesi
+SUÇ : 5607 sayılı Yasa'ya Muhalefet
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+1-Gün adli para cezası miktarı belirlenirken uygulama maddesinin Türk Ceza Kanunu'nun 52/2. maddesi yerine aynı yasanın 50. maddesi olarak gösterilmesi suretiyle 5271 sayılı CMK.'nun 232/6. maddesine aykırı davranılması,
+2-Sanığın adli sicil kaydında yer alan ve tekerrüre esas alınan mahkumiyet ilamı karar tarihi itibariyle 5820 sayılı Yasa'nın 8. maddesi ile yürülükte bulunan 1412 sayılı CMUK.'nın 305/1. maddesi uyarınca kesin nitelikte olup aynı yasanın 305/son. maddesine göre tekerrüre esas alınamayacağı gözetilmeden, 5237 sayılı TCK.'nın 58. maddesi gereğince hükmolunan cezanın mükerrirlere özgü infaz rejimine göre çektirilmesine karar verilmesi,
+Yasaya aykırı, sanığın temyiz itirazları bu nedenle yerinde görüldüğünden ve bu husus yeniden yargılamayı gerektirmediğinden, 5320 sayılı Yasa'nın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK.'nun 322. maddesi uyarınca, hüküm fıkrasındaki gün adli para cezasının paraya çevrilmesine ilişkin bölümden "TCK 50 madde" ibaresinin çıkarılarak yerine "5237 sayılı TCK.'nın 52/2. maddesi uyarınca" ibaresinin eklenmesine, hükümde yer alan tekerrüre ait "Sanığın, mükerrer suçlu olması nedeniyle TCK.'nın 58. maddesi gereğince sanık hakkında mükerrirlere özgü infaz rejimi uygulanmasına, infazdan sonrada denetimli serbestlik tedbiri uygulanmasına, (... Sulh Ceza Mahkemesi'nin 2006/454-767 Esas-Karar )" bölümünün çıkarılmasına ve diğer kısımların aynen bırakılmasına karar verilmesi suretiyle hükmün DÜZELTİLEREK ONANMASINA, 08.04.2015 tarihinde oybirliğiyle karar verildi.
