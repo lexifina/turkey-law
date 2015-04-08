@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2015/4553 E. , 2015/9632 K.
+
+"İçtihat Metni"Kasten yaralamaya teşebbüs, tehdit, genel güvenliğin kasten tehlikeye sokulması, mala zarar verme ve 6136 sayılı Kanuna muhalefet suçlarından sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; Silvan Asliye Ceza Mahkemesiyle Diyarbakır 6. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Diyarbakır 6. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Silvan Asliye Ceza Mahkemesinin 20/11/2014 gün ve 2013/101 E. 2014/286 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 08/04/2015 tarihinde oybirliğiyle karar verildi.
