@@ -1,0 +1,15 @@
+20. Hukuk Dairesi 2014/9442 E. , 2015/2745 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki davadan dolayı yerel mahkemece verilen hüküm davalılar ..., ..., ... ve davalı ... tarafından temyiz edilmekle, dosya incelendi gereği düşünüldü: K A R A R
+Temyiz incelemesi yapılabilmesi için;
+1) 3402 sayılı Kadastro Kanununun 36. maddesi ile kadastro davaları yargı harcına tâbi tutulmuştur.
+Dosyada, davalılar ..., ... ve ...'dan temyiz harcının alındığını gösteren kayıt ve belge bulunmamaktadır.
+Bu nedenle; davalılar ..., ... ve ...'nın temyiz harcı yatırıp yatırmadığı araştırılıp, yatırmadığı anlaşıldığında, HUMK’nın 434. maddesi uyarınca işlem yapılması gerekip; ancak, harç ödendiği takdirde temyiz incelemesi yapılabilir.
+2) Hükmün davalılar ..., ... ve ...'e tebliğine dair belgeler üzerinde yapılan incelemede; ... ve ...'ya gerekli kararın bildirimi için yapılan tebligatın 7201 sayılı Tebligat Kanunu (özellikle m.16 ve 21) ve Tebligat Kanununun Uygulanmasına Dair Yönetmelik (özellikle m.25 ve 31) hükümlerine uygun olmadığı; tebliğin, muhatabların yakınlarına yapıldığı halde, anılan Kanun ve Yönetmelik maddelerinde yazılı (aynı konutta, ehil vb.) hususların tebligat evrakında yer almadığı ayrıca davalılardan ...'e gerekçeli karar Tebligat Kanununun 21. maddesi gereğince tebliğ edilmiş ise de, tebligatın usulüne uygun olarak yapılmadığı görülmüştür. 7201 sayılı Tebligat Kanununun 21. maddesinde aynen, “Kendisine tebligat yapılacak kimse veya yukarıdaki maddeler mucibince tebligat yapılabilecek kimselerden hiçbiri gösterilen adreste bulunmaz veya tebellüğden imtina ederse, tebliğ memuru tebliğ olunacak evrakı, o yerin muhtar veya ihtiyar heyeti azasından birine veyahut zabıta amir ve memurlarına imza mukabilinde teslim eder ve tesellüm edenin adresini ihtiva eden ihbarnameyi gösterilen adresteki binanın kapısına yapıştırmakla beraber, adreste bulunmama halinde tebliğ olunacak şahsa keyfiyetin haber verilmesini de mümkün oldukça en yakın komşularından birine, varsa yönetici veya kapıcıya da bildirilir. İhbarnamenin kapıya yapıştırıldığı tarih, tebliğ tarihi sayılır.
+Gösterilen adres muhatabın adres kayıt sistemindeki adresi olup, muhatap o adreste hiç oturmamış veya o adresten sürekli olarak ayrılmış olsa dahi, tebliğ memuru tebliğ olunacak evrakı, o yerin muhtar veya ihtiyar heyeti azasından birine veyahut zabıta amir veya memurlarına imza karşılığında teslim eder ve tesellüm edenin adresini ihtiva eden ihbarnameyi gösterilen adresteki binanın kapısına yapıştırır. İhbarnamenin kapıya yapıştırıldığı tarih, tebliğ tarihi sayılır” denilmiştir.
+Gerekçeli kararın davalılar ..., ... ve ...'e yukarıda değinilen mevzuatta belirtilen yönteme uygun şekilde tebliğ edilip, temyiz için gerekli sürenin beklenmesi,
+Ayrıca, dava dosyasının 6100 sayılı Kanunun geçici 3. maddesi atfıyla HUMK'nın 433/3. maddesi ve Hukuk Muhakemeleri Kanunu Yönetmeliğine uygun olarak tarih ve işlem sırasına göre düzenlenip, dizi pusulasına bağlandıktan sonra gönderilmesi gerekmektedir.
+SONUÇ: Değinilen eksiklikler giderilmek üzere, dosyanın yerel mahkemeye gönderilmesine 08/04/2015 günü oy birliği ile karar verildi
+.
