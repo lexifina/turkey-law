@@ -1,0 +1,7 @@
+6. Ceza Dairesi 2015/1117 E. , 2015/39349 K.
+
+"İçtihat Metni"Tebliğname No : Maddi Hata- 2015/92150
+
+Antalya 3. Ağır Ceza Mahkemesince verilen 08.03.2013 gün ve 2011/200 esas, 2013/107 karar sayılı hükmün sanıklar savunmanlarının temyizi üzerine, Dairemizin 30.10.2014 gün ve 2014/5685 esas, 2014/18160 karar sayılı ilamı ile onama ve bozma yolundaki kararına karşı, Yargıtay Cumhuriyet Başsavcılığının 06.04.2015 gün ve 2015/92150 sayılı yazısı ile kararın (I) numaralı bendinde sanık S.. T..'ın katılan B.. K..'ya yönelik yağma ve kişiyi hürriyetinden yoksun kılma suçları için ve adı geçen sanığın katılan M.. A..'a yönelik tehdit suçu için kurulan hükümlerin "onanmasına" karar verildiği halde; kararın (II) numaralı bendinde diğer sanıklar için inceleme yapılıp "bozma" kararı verilirken, bozmaya ilişkin son paragrafta sanık S.. T..'ın adının yazılması suretiyle, karada çelişki yaratıldığından bahisle kararın düzeltilmesi isteminde bulunulması üzerine, dosya 07.04.2015 tarihinde Daireye gönderilmekle okunarak gereği görüşülüp düşünüldü
+T Ü R K M İ L L E T İ A D I N A
+Yargıtay Cumhuriyet Başsavcılığı’nın 06.04.2015 gün ve 2015/92150 sayılı maddi hatanın düzeltilmesi istemi yerinde görüldüğünden kabulü ile Dairemizin 30.10.2014 gün ve 2014/5685 Esas, 2014/18160 sayılı kararında, (II) numaralı bendinin bozmaya ilişkin son paragrafının ikinci satırında yazılı olan "ve S.. T.." kelimelerinin hükümden çıkartılması suretiyle, diğer yönlerinin aynen korunmasına, 08.04.2015 gününde oybirliğiyle karar verildi
