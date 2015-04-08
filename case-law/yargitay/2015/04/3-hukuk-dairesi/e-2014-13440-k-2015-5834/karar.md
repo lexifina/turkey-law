@@ -1,0 +1,17 @@
+3. Hukuk Dairesi 2014/13440 E. , 2015/5834 K.
+
+"İçtihat Metni"MAHKEMESİ : BURSA 3. TÜKETİCİ MAHKEMESİ
+TARİHİ : 10/10/2013
+NUMARASI : 2013/396-2013/189
+
+Taraflar arasındaki Tüketici Sorunları Hakem Heyeti Kararının İptali davasının mahkemece yapılan yargılaması sonucunda, davanın kabulüne yönelik olarak verilen hükmün, süresi içinde davalı tarafından temyiz edilmesi üzerine; temyiz dilekçesinin kabulüne karar verildikten sonra, dosya içerisindeki kağıtlar okunup gereği düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+Davacı vekili dilekçesinde; davalı tüketicinin, davacı kurum aleyhine, elektrik faturasına yansıyan kayıp-kaçak, dağıtım ve sayaç okuma bedelinin iadesine ilişkin olarak Yıldırım Kaymakamlığı Tüketici Sorunları Hakem Heyetine başvurduğunu, hakem heyetince hukuka aykırı olarak tüketicinin talebinin kabulüne karar verildiğini ileri sürerek; Yıldırım Kaymakamlığı Tüketici Sorunları Hakem Heyeti Başkanlığının 16.08.2012 tarih ve 2012/3460 sayılı kararının iptalini talep etmiştir.
+Mahkemece; davacı şirketin EPDK tarafından belirlenen tarifeleri uygulayarak, burada yer alan bedelleri elektrik tüketicisinden almakla yükümlü olduğunu, bu tarifelerde yer alan ve EPDK tarafından belirlenen her türlü bedel ve kurul kararının 4628 sayılı Elektrik Piyasası Kanununun 12. maddesi gereğince idare mahkemesince iptal edilmediği sürece tüketiciyi bağladığı gerekçesi ile davanın kabulü ile hakem heyeti kararının iptaline karar verilmiş; hüküm, davalı tarafından temyiz edilmiştir.
+Uyuşmazlık; davacı dağıtım şirketinin, abonelerinden kayıp-kaçak, dağıtım, sayaç okuma, parekende satış hizmeti ve iletim bedeli isteyip isteyemeyeceği; buradan varılacak sonuca göre Tüketici Hakem Heyeti Kararının iptaline karar verilip verilmeyeceği noktalarında toplanmaktadır.
+Yargıtay HGK. nun (17.12.2014 günlü ve 2014/7-1884 E. 2014/1045 K. sayılı ilamıyla karar düzeltme kanun yolundan da geçen) 21.05.2014 günlü ve 2013/7-2454 E. 2014/679 K. sayılı kararında; elektrik enerjisinin nakli esnasında meydana gelen kayıp ile başka kişiler tarafından kaçak kullanmak (hırsızlanmak) suretiyle kullanılan elektrik bedellerinin, dağıtım şirketleri tarafından kurallara uyan abonelerden tahsil edilemeyeceği kabul edilmiştir.
+Yukarıda değinilen Yargıtay HGK. kararı doğrultusunda yerleşmiş ve kararlılık kazanmış Dairemiz uygulamasına göre; kanunun verdiği genel ve soyut yetkiye dayanılarak Enerji Piyasası Düzenleme Kurumu tarafından ihdas edilen ikincil mevzuat (Yönetmelik, EPDK Kurul kararları ve tebliğleri) hükümleri uyarınca, kayıp-kaçak, dağıtım, sayaç okuma, parekende satış hizmeti ve iletim bedelleri, elektrik abonelerinden tahsil edilemeyecektir. Zira, TRT payında olduğu gibi bu bedellerde ancak Türkiye Cumhuriyeti Anayasasının 73. maddesindeki esas ve ilkeleri karşılayan bir kanun hükmüyle elektrik abonelerinden alınabilecektir.
+Hâl böyle olunca; mahkemece, kayıp-kaçak, dağıtım, sayaç okuma bedeli, parekende satış hizmeti bedeli ve iletim bedelinin elektrik abonelerinden tahsil edilemeyeceği kabul edilip, davanın reddine karar verilmesi gerekirken, aksi gerekçelerle davanın kabulüne karar verilmesi doğru görülmemiştir.
+SONUÇ: Yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA ve peşin alınan temyiz harcının istek halinde temyiz edene iadesine, 08.04.2015 tarihinde oybirliğiyle karar verildi.
