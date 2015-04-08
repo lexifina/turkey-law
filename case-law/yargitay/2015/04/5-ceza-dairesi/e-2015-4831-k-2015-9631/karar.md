@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2015/4831 E. , 2015/9631 K.
+
+"İçtihat Metni"5490 sayılı Kanuna muhalefet suçundan sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; ... Asliye Ceza Mahkemesiyle Sinop Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Ayancık Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Sinop Ağır Ceza Mahkemesinin 01/12/2014 gün ve 2014/110 E. 2014/135 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 08/04/2015 tarihinde oybirliğiyle karar verildi.
