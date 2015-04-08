@@ -1,0 +1,8 @@
+21. Ceza Dairesi 2015/400 E. , 2015/80 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : Beraat
+
+Eski kooperatif başkanı olan sanığın hangi sebeple kardeşi...'e verdiği belli olmayan 30.06.2006 keşide tarihli çeki, yetkili olmadığı dönemde “2008” şeklinde değiştirip tedavüle koymak suretiyle resmi belgede sahtecilik suçunu işlediği iddiasıyla açılan davada sanığın aşamalardaki savunmalarında yüklenen suçu kabul etmeyerek çekin keşide tarihini yetkili olduğu 2007 yılında, “..2008” şeklinde değiştirip kooperatif borcuna karşılık kardeşi ...'e verdiğini belirtmesi, kooperatifin yeni başkanı olan katılanın ise kayıtlarda çekin bulunmadığı gibi sanıkça yetkili olmadığı bir dönemde keşide tarihinin değiştirildiğini söylemesi, bilirkişi raporuna göre çeke ilişkin borcun kooperatif kayıtlarında bulunmadığının anlaşılması karşısında, gerçeğin kuşkuya yer vermeyecek şekilde belirlenebilmesi amacıyla; öncelikle taraflar arasındaki çekin takibine ilişkin icra dosyasının getirtilip incelenmesi, sanığın kardeşi olduğu belirtilen ... ile çekte ciranta olarak isimleri geçen ... ve ....'un tanık olarak duruşmaya çağrılıp çeki hangi hukuki ilişkiye dayanarak hangi tarihte aldıklarının sorulması, varsa buna ilişkin belge ve kayıtların getirtilip incelenmesinden sonra toplanan delillerin sonucuna göre sanığın hukuki durumunun takdir ve tayini gerekirken eksik inceleme sonucu yazılı şekilde karar verilmesi;
+Yasaya aykırı, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 08.04.2015 gününde oybirliği ile karar verildi.
