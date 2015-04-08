@@ -1,0 +1,8 @@
+1. Ceza Dairesi 2015/1152 E. , 2015/2158 K.
+
+"İçtihat Metni"Tebliğname No : 1 - 2014/80338
+MAHKEMESİ : Kütahya 1. Ağır Ceza Mahkemesi
+TARİHİ VE NO : 27/11/2013, 2012/26 (E) ve 2013/248 (K)
+SUÇ : Kasten öldürme, bu suça azmettirme, kasten öldürmeye teşebbüs.
+
+Toplanan deliller karar yerinde incelenip, sanık maktül kasten öldürme, sanık maktül öldürmesi için sanık azmettirme ve sanık mağdur kasten öldürmeye teşebbüs suçlarının sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suçların niteliği tayin, tahrike ve takdire ilişen cezayı azaltıcı sebeplerin nitelik ve derecesi takdir kılınmış, savunmaları inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre bozma üzerine verilen hükümlerde düzeltme nedeni dışında isabetsizlik görülmemiş olduğundan sanık müdafiinin bir sebebe dayanmayan, sanık müdafiinin teşebbüs nedeniyle alt sınırdan ceza verilmesi gerektiğine, lehe hükümlerin uygulanması zorunluluğuna vesaireye, sanık müdafiinin usule, delillerin takdirinde hata yapıldığına, sübuta vesaireye yönelen, katılan vekilinin bir sebebe dayanmayan ve yerinde görülmeyen temyiz itirazlarının reddiyle, Sanık maktül öldürmesi için sanık Tümer’i azmettirmesi suçundan kurulan hükümde, 765 sayılı TCK’nun 64/2.maddesi yerine 38.maddesinin yazılması yasaya aykırı olup bozmayı gerektirmekte ise de bu husus yeniden yargılamayı gerektirmediğinden, hüküm fıkrasındaki “765 sayılı TCK’nun 38.maddesi delaletiyle” ibaresinin “765 sayılı TCK’nun 64/2.maddesi delaletiyle" olarak değiştirilmesine karar verilmesi suretiyle CMUK’nun 322.maddesiyle tanınan yetkiye dayanılarak DÜZELTİLEN, kısmen re’sen de temyize tabi bulunan hükümlerin tebliğnamedeki düşünce gibi (ONANMASINA), 08/04/2015 gününde oybirliği ile karar verildi.
