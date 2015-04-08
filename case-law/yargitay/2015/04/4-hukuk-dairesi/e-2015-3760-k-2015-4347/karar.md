@@ -1,0 +1,10 @@
+4. Hukuk Dairesi 2015/3760 E. , 2015/4347 K.
+
+"İçtihat Metni"Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalı ... aleyhine 02/12/2013 gününde verilen dilekçe ile itirazın iptali istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın reddine dair verilen 03/12/2013 günlü kararın Yargıtay’ca incelenmesi davacı vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dava, su kullanım hizmet bedelinin tahsiline ilişkin yapılan icra takibine itirazın iptali istemine ilişkindir.
+Mahkemece, kamu alacağı niteliğindeki su kullanım hizmet bedelinin 6183 sayılı Yasa'ya göre tahsil edilmesi gerektiği, genel haciz yoluyla takip yapılamayacağı gerekçesiyle istemin reddine karar verilmiş; hüküm, davacı tarafından temyiz edilmiştir.
+Kamu alacağının genel haciz yolu ile takip edilemeyeceğine ilişkin bir yasal düzenleme bulunmamaktadır. Bu konuda seçimlik hakkı bulunan davacı, genel hükümler uyarınca takip ve dava yoluna başvurabilir. Yargıtay Hukuk Genel Kurulu'nun 02/06/2004 gün ve 2004/1-293-319; 06/10/2004 gün ve 2004/1-433-483 ve 02/03/2005 gün ve 2005/1-116-135 sayılı kararları da bu yönde olup, uygulama kararlılık kazanmıştır. Alacaklı, 6183 sayılı Amme Alacaklarının Tahsil Usulü Hakkında Yasa uyarınca tahsil yoluna başvurabileceği gibi genel haciz yolu ile takip yoluna da başvurabilir. Kaldı ki; Sulama Birlikleri Kanunun 13/2. maddesinde birliklerin İcra İflas Kanunu hükümlerine göre alacaklarının tahsili yoluna başvurabilecekleri belirtilmiştir.
+Mahkemece açıklanan yönler gözetilerek, işin esası incelenip oluşacak sonuca göre bir karar verilmesi gerekirken, yerinde olmayan gerekçe ile yazılı biçimde karar verilmiş olması usul ve yasaya uygun düşmediğinden kararın bozulması gerekmiştir.
+SONUÇ: Temyiz edilen kararın yukarıda gösterilen nedenle BOZULMASINA ve peşin alınan harcın istek halinde geri verilmesine 08/04/2015 gününde oybirliğiyle karar verildi.
