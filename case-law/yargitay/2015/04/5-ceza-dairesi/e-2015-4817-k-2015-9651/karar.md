@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2015/4817 E. , 2015/9651 K.
+
+"İçtihat Metni"Tebliğname No : 5 - 2015/11192
+
+Kasten öldürme, 6136 sayılı Kanuna muhalefet ve suç delillerini yok etme, gizleme veya değiştirme suçlarından sanık A.. E.. ve suç ortaklarının yapılan yargılanmaları sırasında; Gaziantep 16. Asliye Ceza Mahkemesiyle Gaziantep 4. Ağır Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine, her iki mahkemenin dava dosyaları arasında sanıkları ve suçları yönünden şahsi, hukuki ve fiili irtibat bulunduğu anlaşılmakla, davaların birlikte yürütülmesinde yarar görüldüğünden, Gaziantep 16. Asliye Ceza Mahkemesinin 2014/369 Esas sayılı dava dosyası ile Gaziantep 4. Ağır Ceza Mahkemesinin 2014/230 Esas sayılı dava dosyalarının BİRLEŞTİRİLMESİNE, davanın Gaziantep 4. Ağır Ceza Mahkemesi dosyası üzerinden yürütülmesine, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 08/04/2015 tarihinde oybirliğiyle karar verildi.
