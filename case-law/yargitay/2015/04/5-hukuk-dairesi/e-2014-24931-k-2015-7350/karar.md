@@ -1,0 +1,15 @@
+5. Hukuk Dairesi 2014/24931 E. , 2015/7350 K.
+
+"İçtihat Metni"MAHKEMESİ : Siirt 1. Asliye Hukuk Mahkemesi
+TARİHİ : 04/03/2014
+NUMARASI : 2013/565-2014/144
+
+Taraflar arasındaki 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davacı idare adına tescili davasından dolayı yapılan yargılama sonunda: Davanın kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca incelenmesi taraf vekillerince verilen dilekçeler ile istenilmiş olmakla dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+- K A R A R -
+Dava, 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davacı idare adına tescili istemine ilişkindir.
+Mahkemece davanın kabulüne karar verilmiş; hüküm, taraf vekillerince temyiz edilmiştir.
+Bilirkişi incelemesi yaptırılmıştır. Arazi niteliğindeki taşınmaza gelir metodu esas alınarak değer biçilmesinde bir isabetsizlik görülmemiştir.Ancak;
+1-Kamulaştırma Kanununun 25/2 maddesi uyarınca; taşınmaz malikinin, mahkemece verilen tescil kararına kadar, taşınmazda yeni inşaat yapma hakkı bulunmaktadır. 02.08.2013 tarihinde yürürlüğe giren 6495 sayılı Yasa ile Kamulaştırma Kanununun 25. maddesine eklenen fıkra ile '' baraj sulama şebekeleri ve boru hatları, karayolu, demiryolu, liman ve havaalanı gibi gelecek yıllara sari büyük projelerde kamu yararı kararı kamulaştırılacak taşınmazların bulunduğu mahalle ve/veya köy muhtarlığında on beş gün süre ile asılmak suretiyle ilan edilir. Kamu yararı kararının ilan süresinin bitiminden itibaren, kamulaştırılacak taşınmazlar üzerine yapılan sabit tesisler ile dikilen ağaçların bedeli, kamulaştırma bedelinin tespitinde dikkate alınmaz'' hükmü getirilmiş ise de, bu yasa yürürlük tarihinden sonra alınan kamu yararı kararları için uygulanacağından, taşınmaz üzerindeki yapıların niteliklerinin belirlenip, yapının iç ve dış özellikleri ayrıntılı olarak incelenerek, elektrik, içme suyu, kanalizasyon tesisatlarının olup, olmadığı, su ve elektirik abonelikleri olup, olmadığı, ıslak ve kuru zemin kaplamaları, çatı kaplaması vs. gibi bir meskende olması gereken tüm unsurları bulunup, bulunmadığı araştırılıp, buna göre varsa eksik imalatlar belirlenip, buna göre yapı sınıfı ile eksik imalat oranı tespit edilmek suretiyle binaya bedel belirlenip, sonucuna göre karar verilmesi gerektiğinin düşünülmemesi,
+2-Dava konusu taşınmaz üzerinde bulunan nar ağaçlarının dosya içerisindeki fotoğraflarına göre dava tarihi itibari ile 2 yaşında olduğundan, bu yaşdaki ağaçlarının dava tarihi itibari ile ve adet olarak maktu bedelleri İl Tarım Müdürlüğünden getirtilip, bilirkişi raporu denetlenmeden, eksik inceleme ile yazılı şekilde hüküm kurulması,
+Doğru görülmemiştir.
+Taraf vekillerinin temyiz itirazları yerinde olduğundan hükmün açıklanan nedenlerle H.U.M.K.nun 428. maddesi gereğince BOZULMASINA, taraflardan peşin alınan temyiz harçlarının istenildiğinde iadesine ve temyize başvurma harçlarının Hazineye irad kaydedilmesine, 08.04.2015 gününde oybirliğiyle karar verildi.
