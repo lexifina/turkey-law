@@ -1,0 +1,10 @@
+5. Hukuk Dairesi 2015/1917 E. , 2015/7361 K.
+
+"İçtihat Metni"MAHKEMESİ : Edirne 2. Asliye Hukuk Mahkemesi
+TARİHİ : 24/10/2014
+NUMARASI : 2014/130-2014/371
+
+Taraflar arasındaki kamulaştırmasız el atılan taşınmaz bedelinin tahsili davasından dolayı yapılan yargılama sonunda: Davanın kısmen kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca incelenmesi davalı idare vekilince verilen dilekçe ile istenilmiş olmakla dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+- K A R A R –
+Mahkemece, uyulan bozma kararı gereğince inceleme ve işlem yapılarak hüküm kurulmuş; karar, davalı idare vekilince temyiz edilmiştir.
+Davalı vekilinin temyiz nedenleri bozma ile kesinleşen yönlere ilişkin olduğundan usul ve yasaya uygun hükmün ONANMASINA, aşağıda yazılı kalan onama harcının alınmasına, peşin alınan temyize başvurma harcının Hazineye irad kaydedilmesine, 08.04.2015 gününde oybirliğiyle karar verildi.
