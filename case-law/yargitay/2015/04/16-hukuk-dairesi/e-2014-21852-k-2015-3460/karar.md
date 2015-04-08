@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2014/21852 E. , 2015/3460 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Yargıtay bozma ilamında özetle; “çekişme konusu taşınmazın davacı ... kullanımında olduğuna karar verildiği halde taşınmaz üzerindeki muhdesat hakkında olumlu olumsuz bir karar verilmemesi ve beyanlar hanesi yerine edinme sebebi bölümünün düzeltilerek hüküm kurulmasının isabetsiz olduğuna değinilmiştir. Mahkemece bozma ilamına uyularak yapılan yargılama sonunda davanın kabulüne, çekişme konusu 3002 ada 4 parsel sayılı taşınmazın beyanlar hanesindeki şerhlerin iptaliyle yerine 6831 sayılı Yasa'nın 2/B maddesi uyarınca orman sınırları dışına çıkarıldığı, 1981 yılından beri davacı ... kullanımında bulunduğu ve üzerindeki binanın davalı ...'ye ait olduğu şerhlerinin yazılarak tapuya tesciline karar verilmiş; hüküm, davacı ... ve davalı ... vekili tarafından temyiz edilmiştir.
+Dosya içeriğine ve mahkemece uyulan bozma kararı gereğince hüküm verilmiş olmasına göre yerinde görülmeyen bütün temyiz itirazlarının reddi ile usul ve yasaya uygun bulunan hükmün ONANMASINA, aşağıda yazılı bakiye temyiz karar harcını ve nispi temyiz karar harcının temyiz edenlerden alınmasına, 08.04.2015 gününde oybirliği ile karar verildi.
