@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2014/12176 E. , 2015/6063 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : 2863 sayılı Kanuna aykırılık
+Hüküm : Beraat
+
+2863 sayılı Kanuna aykırılık suçundan sanığın beraatine ilişkin hüküm, katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre katılan vekilinin, sair temyiz itirazlarının reddine, ancak;
+Suç tarihinde, ... Koruma Kurulu'nun 26/05/1995 gün, 2413 sayılı kararı ile 3. derece arkeoloji sit alanı olarak tescil edilen sınırlar dahilinde yer alan, ...ili, ...beldesi, ... mevkii, 1010 parsel sayılı taşınmaz üzerine, sanık tarafından beton zemin üzeri prefabrike bir yapı inşa ettirilip, duvar ördürüldüğünden bahisle açılan kamu davası ile ilgili olarak, mahkeme tarafından 6498 sayılı Kanun ile 65/1 maddesinde yapılan değişiklik ile koruma kararlarının ilgilisine tebliğ zorunluluğu getirildiği, dosya kapsamı itibariyle ilgili tescil kararının sanığa tebliğ veya ilan edildiğine ilişkin herhangi bir belgeye rastlanmadığı kanaati ile sanığın beraatine ilişkin yazılı şekilde hüküm kurulmuş ise de, sanığın, bahse konu yerin 3. derece arkeolojik sit alanı vasfında olduğunu bilmediğine ilişkin savunmasının aksine herhangi bir delil bulunmadığı gibi suça konu uygulamaların sonradan sanık tarafından kaldırıldığının anlaşılması karşısında,
+Sanığın atılı suç bakımından kastı bulunmadığından CMK'nın 223/2-c maddesi gereğince beraati yerine, 6498 sayılı Kanun ile getirilen düzenlemeler yanlış yorumlanarak, atılı eylemin suç oluşturmayacağı kanaatiyle CMK'nın 223/2-a maddesi gereğince beraatine karar verilmesi,
+Kanuna aykırı olup, hükmün bu nedenle 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA; ancak, yeniden yargılamayı gerektirmeyen bu hususta, aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden; hükmün birinci paragrafındaki, “CMK 223/2-a” ibaresinin çıkartılarak, yerine “CMK'nın 223/2-c” ibaresinin eklenmesi suretiyle, sair yönleri usul ve kanuna uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 08/04/2015 tarihinde oybirliğiyle karar verildi.
