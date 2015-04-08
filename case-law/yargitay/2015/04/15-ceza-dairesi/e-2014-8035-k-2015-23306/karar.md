@@ -1,0 +1,10 @@
+15. Ceza Dairesi 2014/8035 E. , 2015/23306 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Mala zarar verme
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+Mala zarar verme suçu başkasının mülkiyetinde bulunan taşınır veya taşınmaz malın kısmen veya tamamen yıkılması, tahrip edilmesi, yok edilmesi, bozulması kullanılamaz hâle getirilmesi veya kirletilmesiyle oluşur. Bu bakımdan, söz konusu suç, seçimlik hareketli bir suçtur. Yıkma, yalnızca taşınmazlar için söz konusudur. Taşınmazın önceki kullanış biçimine uygun olarak bir daha kullanılamaz duruma getirilmesini ifade eder. Yok etme, suça konu şeyin maddî varlığını ortadan kaldırmaktır. Bozma, suça konu şeyin, amacına uygun olarak kullanılması olanağını ortadan kaldırmaktır. Kirletme, başkasının binasının duvarına yazı yazmak, resim yapmak, afiş ve ilân yapıştırmak şeklinde gerçekleştirilmektedir.Mala zarar verme suçunun kasten veya olası kast ile işlenebileceği, taksirle işlenmesinin mümkün olmadığı bilinmelidir.
+Sanık ... ile temyiz dışı sanık ...'in ... Hukukçular Sitesi sakinleri oldukları; site sınırları içinde bulunan ancak belediyeye terkedilen saha içinde gerek site yönetimi gerekse belediyeden izin almadan çevre düzenlemesi yaparak kepçe ile kazı yaptırmak suretiyle çok sayıda ağaca ve sınır duvarlarına zarar verdikleri iddia edilen olayda, sanığın site müdürünün izni olmadan yapılan düzenleme sonucu sınır duvarına zarar verdiği, bir kısım ağaçları kestirdiği, bu şekilde mala zarar verme suçunu işlediği gerekçesine dayanan mahkemenin kabul ve uygulamasında bir isabetsizlik görülmemiş, eylemin TCK'nın 152/1-c maddesine uygun olmasına rağmen aynı maddenin a fıkrasının uygulanması sonuca etkisi bulunmadığından bozma sebebi yapılmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafinin yerinde görülmeyen temyiz itirazlarının reddiyle, hükmün ONANMASINA, 08/04/2015 tarihinde oy birliğiyle karar verildi.
