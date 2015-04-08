@@ -1,0 +1,13 @@
+20. Hukuk Dairesi 2014/9467 E. , 2015/2752 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki davanın yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı Hazine ve katılan ... Yönetim tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+2003 yılında yapılan kadastro sırasında... İlçesi, ... Köyü 101 ada 106 parsel sayılı 3183,12 m² yüzölçümündeki taşınmaz, senetsizden ve tarla niteliğiyle, 102 ada 37 parsel sayılı 7368,86 m2 yüzölçümündeki taşınmaz, Eylül 1997 tarih ve 21 numaralı tapu kaydı ve tarla niteliğiyle davalı adına tespit ve tescil edilmiştir.
+Davacı Hazine, 30/05/2013 tarihli dilekçesiyle taşınmazların zilyetlikle mülk edinme şartlarının oluşmadığı ve orman olduğu, kayıt miktar fazlası bulunduğu iddiasıyla dava açmış;,,,, taşınmazların orman olduğu iddiasıyla davaya katılmıştır.
+Mahkemece, taşınmazların orman olmadığı ve kayıt miktar fazlasının zilyetlikle kazanılacak yerlerden olduğu gerekçesiyle davanın reddine karar verilmiş, hüküm davacı Hazine ve katılan ... Yönetimi tarafından temyiz edilmiştir.
+Dava, tapu iptali ve tescil istemine ilişkindir.
+Çekişmeli taşınmazların bulunduğu yerde 1966 yılında seri bazda yapılan orman kadastrosu, 3402 sayılı Kanunun 4. maddesine göre yapılıp kesinleşen aplikasyon ve 2/B uygulaması vardır.
+1) Katılan ... Yönetiminin temyiz istemi yönünden;,,,nin usûlüne uygun bir katılımı veya usûlünce açılmış bir davası bulunmadığına göre,,,nin temyiz dilekçesinin REDDİNE, temyiz harcının istek halinde iadesine
+2) Davacı Hazinenin temyiz istemine gelince; incelenen dosya kapsamına, kararın dayandığı gerekçeye ve uzman orman bilirkişi raporuna göre, çekişmeli taşınmazın 1966 yılında kesinleşen orman kadastrosunda iç parsel olarak orman sınırı dışında bırakıldığı, eski tarihli resmî belgelerde de orman sayılmayan yerlerden olduğu, tespite esas alınan değişir sınırlı 7000 m2 yüzölçümlü tapu ile taşınmazın yüzölçümü karşılaştırıldığında kayıt miktar fazlalığı var ise de, incelenen resmî belgelere göre öncesi itibarı ile hiçbir zaman orman olmadığının belirlendiği, 1966 yılında orman kadastrosunun kesinleşmesiyle tapudaki orman sınırının sabit hale geldiği ve üzerinden 20 yıl geçtiği, dolayısıyla artık kayıt miktar fazlasının ormandan kazanıldığından sözedilemeyeceği gözönünde bulundurularak davanın reddine karar verilmesinde isabetsizlik bulunmadığına göre, Hazine'nin yerinde görülmeyen temyiz itirazlarının reddi ile usûl ve kanuna uygun olan hükmün ONANMASINA, Harçlar Kanununun değişik 13/j maddesi gereğince harç alınmasına yer olmadığına 08/04/2015 günü oy birliği ile karar verildi.
