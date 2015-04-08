@@ -1,0 +1,10 @@
+15. Ceza Dairesi 2013/10243 E. , 2015/23305 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Hileli iflas
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+Dosya içeriğinden, katılanın şikayeti ile sanığın işlettiği şirketin mali durumunun bozulduğu halde alacaklarını tahsil edemedikleri gerekçesiyle sanığın şirketinin iflasını isteyerek şikayetçi olunduğu, Antalya Kumluca Ticaret Sicil Memurluğuna kayıtlı olarak faaliyet gösteren ... İnşaat ... Taşımacılık Turizm ve Sanayi Ltd.Şti'nin ... Asliye Hukuk Mahkemesinin (Ticaret Mahkemesi sıfatıyla) 13/02/2007 tarihli kararıyla iflasına karar verildiği ve soruşturma aşamasında alınan bilirkişi raporunda, ... İnşaat Madencilik Taşımacılık Turizm ve Sanayi Ltd.Şti'nin ticari defterinde, pasif kaynaklar bölümünde ortaklara borçlar hesabında 15.995,58 TL'lik şirket borcunun kime ve niçin alındığı konusunda herhangi bir belge ve bilgi bulunmadığından sanığın hileli iflas fiilinin işlendiği ifade edilerek mahkemece bu rapora dayanılmak suretiyle sanığın TCK'nın 161/1-c maddesi uyarınca mahkumiyetine karar verilen olayda,
+Gerçeğin kuşkuya yer bırakmayacak şekilde ortaya çıkartılması açısından, öncelikle ... Asliye Hukuk Mahkemesinin (Tiçaret Mahkemesi Sıfatı ile) 2004/31E. 2007/43K. Sayılı dosya içeriklerinin tutanaklara yansıtılarak ve Yargıtay denetimine olanak verecek şekilde adı geçen dosya içeriğinin onaylı örneklerinin veya asıllarının dosya içine alındıktan sonra, şirkete ait muhasebe kayıt, defter ve belgeleri üzerinde, Ticaret, İcra ve İflas ve Ceza Hukuku alanında uzman üç kişilik bilirkişi kurulu aracılığıyla inceleme yaptırılarak, TCK'nın 161, 162 maddelerinde sayılan eylem ve işlemlerin bulunup bulunmadığı duraksamaya yer vermeyecek şekilde saptanmadan, yetersiz bilirkişi raporuna dayanılarak, yazılı şekilde mahkumiyet hükmü kurulması,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, 08/04/2015 tarihinde oy birliğiyle karar verildi.
