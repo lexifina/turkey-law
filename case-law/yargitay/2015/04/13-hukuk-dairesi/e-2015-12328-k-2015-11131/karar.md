@@ -1,0 +1,10 @@
+13. Hukuk Dairesi 2015/12328 E. , 2015/11131 K.
+
+"İçtihat Metni"... vekili avukat ... ile ... vekili avukat ... aralarındaki dava hakkında ... 11.Tüketici Mahkemesinden verilen 14.11.2014 gün ve 2013/3410 2014/2118 sayılı hükmün davalı avukatı tarafından temyiz edilmesi üzerine dosya incelendi gereği konuşuldu.
+
+KARAR
+Davacı, davalı banka tarafından kullandığı krediden dolayı toplam 1.776.00.TL' nın haksız olarak kesinti yapıldığını, bu bedelin tahsili için icra takibi yaptığını, davalının takibe haksız olarak itiraz ettiğini ileri sürerek vaki itirazın iptaline karar verilmesini istemiştir.
+Davalı, davanın reddini dilemiştir.
+Mahkemece, davanın kısmen kabulü ile takibin asıl alcak olan 1.776.00.TL üzerinden devamına karar verilmiş; hüküm, davalı tarafından temyiz edilmiştir.
+14.7.2004 günlü ve 5219 sayılı yasa ile HUMK.’ nun 427/2 maddesindeki temyiz ile ilgili parasal sınır 1.000.000.000 TL, 5236 sayılı yasanın 19. maddesi uyarınca 01.01.2014 tarihinden itibaren 1.890.00.TL.’ ye çıkarılmıştır. Anılan yasada derdest davalar yönünden ne şekilde uygulanacağı yönünde açık bir uygulama hükmü bulunmamakta ise de Yargıtay Hukuk Genel Kurulunun 23.2.2005 gün ve esas 2005/13-32, karar 2005/85 sayılı kararı uyarınca yerel mahkemelerce kurulan hükümlerin temyizinin ve temyiz incelemesi sonucunda Yargıtay Daireleri ya da Hukuk Genel Kurulunca verilen kararlara karşı karar düzeltme yoluna gidilmesi durumunda temyiz ya da karar düzeltme istemi hangi karara yönelik ise, o karar tarihinde yürürlükte bulunan kanun hükmünün esas alınacağı belirtilmiştir. Temyiz eden davalı tarafından talep edilen ve kabul edilen miktar karar tarihi itibariyle 1.890.00.TL.’yi geçmediğinden HUMK.’ nun 5219 sayılı yasa ile değiştirilen 427. maddesinin 2. fıkrası gereğince davalının temyiz hakkı bulunmamaktadır. O nedenle miktar itibariyle kesin olan karara ilişkin temyiz dilekçesinin reddine karar verilmesi gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenle davalının temyiz dilekçesinin REDDİNE, peşin alınan harcın istek halinde iadesine, 08/04/2015 gününde oybirliğiyle karar verildi.
