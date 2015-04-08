@@ -1,0 +1,10 @@
+15. Ceza Dairesi 2014/11091 E. , 2015/23260 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Mala zarar verme, kasten yaralama
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+Mala zarar verme suçu başkasının mülkiyetinde bulunan taşınır veya taşınmaz malın kısmen veya tamamen yıkılması, tahrip edilmesi, yok edilmesi, bozulması kullanılamaz hâle getirilmesi veya kirletilmesiyle oluşur. Bu bakımdan, söz konusu suç, seçimlik hareketli bir suçtur. Yıkma, yalnızca taşınmazlar için söz konusudur. Taşınmazın önceki kullanış biçimine uygun olarak bir daha kullanılamaz duruma getirilmesini ifade eder. Yok etme, suça konu şeyin maddî varlığını ortadan kaldırmaktır. Bozma, suça konu şeyin, amacına uygun olarak kullanılması olanağını ortadan kaldırmaktır. Kirletme, başkasının binasının duvarına yazı yazmak, resim yapmak, afiş ve ilân yapıştırmak şeklinde gerçekleştirilmektedir.
+Sanığın aracıyla seyir halinde iken katılan ile yol verme sebebi ile tartıştıkları,katılanın Emniyet karşısındaki sigortacıya gitmek için araçtan inip, sigortacıda işini yapıp aracının yanına geldiği, sanık ... kullandığı aracı katılanın üzerine sürerek aracı ile katılana ve aracına çarpıp, müştekinin basit tibbi müdahale ile giderilebilir şekilde yaralanmasına, aracında ise sol ön kapı, sol ayna ve sol çamurluğunda hasara sebebiyet verdiğinin iddia edilen olayda; sanık ve katılan anlatımları,tanık ifadeleri ve tüm dosya kapsamına göre mahkemece verilen mahkumiyet kararında bir isabetsizlik görülmemiş eylem iddianamede belirtildiği gibi iki ayrı suça vücut vermesine rağmen oluşa uygun düşmeyen gerekçeyle tek suç kabulü ile TCK 44. maddesinin uygulanması aleyhe temyiz konusu olmadığından bozma sebebi yapılmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın yerinde görülmeyen temyiz itirazlarının reddiyle, hükmün ONANMASINA, 08.04.2015 tarihinde oybirliği ile karar verildi.
