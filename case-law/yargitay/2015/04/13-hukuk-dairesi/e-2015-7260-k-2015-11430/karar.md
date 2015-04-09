@@ -1,0 +1,13 @@
+13. Hukuk Dairesi 2015/7260 E. , 2015/11430 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi (Tüketici Mahkemesi Sıfatıyla)
+
+Taraflar arasındaki alacak davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davaya mahkemenin yetkisizliğine yönelik olarak verilen hükmün süresi içinde davacı avukatınca temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+
+KARAR
+
+Davacı, 01/01/2013 tarihinde ... Şube Müdürlüğü'nden ... Marka 2012 Model bir araç satın aldığını, aracın 17/01/2013 tarihinde teslim edildiğini, aracı 20/04/2013 tarihinde ... Servisi olan ...'a rutin kontrollerinin yapılması için götürdüğünde, aracın bagaj kapağında boydan boya bir çizgi ve boya çökmelerinin olduğunun fark edildiğini, söz konusu aracı sıfır aldığını, aynı gün ...'ın durumu fabrika ile görüşeceklerini ve bilgi vereceklerini söylemiş olmalarına rağmen bir bilgilendirme yapılmadığını, aracı sıfır kilometrede almış olması sebebiyle söz konusu hatanın aracın orjinalliğini bozduğunu ve fiyatını düşürdüğünü, ayıplı satılan aracın geri alınarak aynı model araç ile değiştirilmesine bunun mümkün olmaması halinde bedelinin aracın satın alındığı tarihten itibaren yasal faizi ile tahsiline, karar verilmesini istemiştir.
+Davalılar, yetki itirazı ile davanın reddini dilemiştir.
+Mahkemece, yetkisizlik kararı ile dosyanın... Yetkili Asliye Hukuk Mahkemesine gönderilmesine karar verilmiş; hüküm, davacı tarafından temyiz edilmiştir.
+Her ne kadar mahkemece, HMK.'nın 6. maddesi gereğince genel yetki kuralının uygulanması gerektiği, davalının davanın açıldığı tarihteki yerleşim yeri mahkemesinin yetkili olduğu, dava açıldığı tarihte davalı tüzel kişilerin yerleşim yerinin ... olduğu anlaşılmakla; dosyanın görevli ve yetkili ... Asliye Hukuk Mahkemesine gönderilmesine karar verilmiş ise de, 4077 sayılı yasanın 23/3. madde ve fıkrasına göre tüketici davalarının tüketicinin ikametgahı mahkemesinde de açılabileceği belirtilmiştir. Bu özel yetkiye ilişkin bir düzenlemedir. Genel yetki kuralı 4077 sayılı yasanın 23. maddesindeki özel yetkili mahkemenin yetkisini kaldırmaz. Dolayısıyla dava, davacının seçimine göre, hem genel ve hem de özel yetkili mahkemede açılabilir. Davacı, yetkili mahkeme yönünden seçimlik hakkını 4077 sayılı yasanın 23/3. maddesi gereğince ikametgahı mahkemesi yönünde kullanmıştır. O halde mahkemece, işin esasına girilerek hasıl olacak sonuca uygun bir karar verilmesi gerekirken yazılı şekilde yetkisizlik kararı verilmesi usul ve yasaya aykırı olup, bozma nedenidir.
+SONUÇ:Yukarıda açıklanan nedenlerle hükmün davacı yararına BOZULMASINA, peşin alınan harcın istek halinde iadesine, 09.04.2015 gününde oybirliğiyle karar verildi.
