@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2014/4863 E. , 2015/6199 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm : TCK’nın 85/2, 62/1, 50/1-a-4, 52/2-4. maddeleri uyarınca mahkumiyet
+
+Taksirle öldürme suçundan sanıkların mahkumiyetlerine ilişkin hükümler, sanıklar müdafiileri tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+... demir çelik şirketi bünyesinde faaliyet gösteren ...Müdürlüğü ‘ne bağlı oksijen ayrıştırma tesisinde, sanıklardan ...’in oksijen ve azot fabrikası müdürü, ...’ın vardiyadan sorumlu formen, mühendis olan ...’nın formenden sorumlu şef, ...’ın başmühendis, mühendis olan ...’ın iş güvenliği birim sorumlusu, ...’un da iş güvenliği formeni olarak görev yaptığı; olay günü, fabrikanın 3 nolu azot pompasında, sıvı azot pompalarını soğuktan korumak için borulara ve pompalara taş yünü ile izolasyon işi yapan 5 işçiden, bir tanesinin, 2.60 metre yüksekliğinde ve 2.40 metre eninde kabinin üst kapağından izolasyon malzemesini içeri attığı, iki işçinin kabinin yan taraflarında çalıştığı, mühendis olan 2 kişinin ise kabin içinde kalarak, atılan malzemeleri istifledikleri sırada, kabin içindeki azot pompasının gaz kaçırması nedeniyle, 2 kişinin zehirlenerek öldüğü, şikayetçi olmayan 3 işçinin ise yaralandığı olayda; sanıklara kusur yükleyen ve hükme esas alınan 11.03.2011 tarihli bilirkişi heyet raporu oluşa ve dosya kapsamına uygun olduğu ve sanıklara kusur izafe edilmesinde bir isabetsizlik görülmediği anlaşılmakla,
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanıklar müdafilerinin kusura ilişkin temyiz itirazlarının reddiyle, hükmün isteme uygun olarak ONANMASINA, 09.04.2015 tarihinde oybirliğiyle karar verildi.
