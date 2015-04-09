@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2015/3841 E. , 2015/9836 K.
+
+"İçtihat Metni"Tebliğname No : 5 - 2014/396047
+
+Dolandırıcılık suçundan sanık O.. Ş..'in yapılan yargılanması sırasında; Adana 2. Asliye Ceza Mahkemesiyle Adana 3. Ağır Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamelerde olayın anlatılış biçimine göre her iki mahkemenin dava dosyaları arasında sanıkları ve suçları yönünden şahsi, hukuki ve fiili irtibat bulunmakla birlikte Adana 3. Ağır Ceza Mahkemesindeki dava dosyası, bu dosyadaki bilgi ve belgelerden de yararlanılarak ayrı yargılama yaparak hüküm verme olanağının bulunması karşısında, davaların birlikte yürütülmesinde zorunluluk görülmediğinden Adana 2. Asliye Ceza Mahkemesinin 2014/1004 Esas sayılı dava dosyası ile Adana 3. Ağır Ceza Mahkemesinin 2014/254 Esas sayılı dava dosyalarının BİRLEŞTİRİLMESİNE YER OLMADIĞINA, davaların ayrı ayrı yürütülmesine, Adana 2. Asliye Ceza Mahkemesinin 2014/1004 Esas sayılı BİRLEŞTİRME KARARININ KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 09/04/2015 tarihinde oybirliğiyle karar verildi.
