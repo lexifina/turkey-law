@@ -1,0 +1,7 @@
+15. Ceza Dairesi 2015/3726 E. , 2015/23366 K.
+
+"İçtihat Metni"
+Dolandırıcılık ve Özel belgede sahtecilik suçlarından sanık ...'in 5237 sayılı TCK'nın 157/1, 52/2 maddeleri gereğince ( 12 kez ) 1 yıl hapis ve 500 TL adli para cezası, 207/1,43 maddeleri gereğince ( iki kez ) 1 yıl 3 ay hapis ve 207/1 maddesi gereğince 1 yıl hapis cezası ile cezalandırılmasına dair ... Asliye Ceza Mahkemesi'nin 31/12/2010 tarihli ve 2010/269 esas, 2010/657 sayılı karar lehine vaki temyiz istemi üzerine onama talebine dayanılarak dava dosyası Yargıtay Cumhuriyet Başsavcılığının 07/03/2013 gün ve 2011/130444 sayılı tebliğnamesiyle dairemize gönderilmiş, Dairemizin 22/01/2015 gün ve 2013/7019 Esas 2015/1040 sayılı kararıyla hükmün onanmasına, düzelterek onanmasına ve bozulmasına karar verilmiştir.
+6352 sayılı Yargı Hizmetlerinin Etkinleştirilmesi Amacıyla Bazı Kanunlarda Değişiklik Yapılmasına ve Basın Yoluyla İşlenen Suçlara İlişkin Dava ve Cezaların Ertelenmesi Hakkında Kanunun yürürlüğe girmesi üzerine anılan kanunun 99. maddesiyle değişik 5271 sayılı CMK'nın 308.maddesi uyarınca Yargıtay Cumhuriyet Başsavcılığından yapılan itiraz üzerine Dosya incelenerek gereği düşünüldü.
+Yargıtay Cumhuriyet Başsavcılığının itiraz dilekçesinde ileri sürülen düşünce yerinde görülmediğinden REDDİNE,
+Dairemizin 22.01.2015 gün ve 2013/7019 esas 2015/1040 sayılı kararının KALDIRILMASINA YER OLMADIĞINA, itirazın incelenmesi için dosyanın Yargıtay Ceza Genel Kurul Başkanlığına sunulmak üzere Yargıtay Cumhuriyet Başsavcılığına GÖNDERİLMESİNE, 09.04.2015 tarihinde oy birliği ile karar verildi.
