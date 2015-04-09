@@ -1,0 +1,8 @@
+1. Ceza Dairesi 2013/6217 E. , 2015/2207 K.
+
+"İçtihat Metni"Tebliğname No : 12 - 2013/70899
+MAHKEMESİ : Söke 1. Ağır Ceza Mahkemesi
+TARİHİ VE NO : 15/11/2012, 2010/314 (E) ve 2012/235 (K)
+SUÇ : Bilinçli taskirle ölüme neden olma
+
+Toplanan deliller karar yerinde incelenip, sanık maktul yönelik bilinçli taksirle ölüme neden olma suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suç niteliği tayin, cezayı azaltıcı bir sebep bulunmadığı takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre verilen hükümde bozma nedeni dışında isabetsizlik görülmemiş olduğundan, sanık müdafiinin eksik incelemeye, olayda bilinçli taksirin bulunmadığına, TCK'nun 62. maddesinin uygulanması gerektiğine, katılanlar vekilinin suç niteliğine yönelen ve yerinde görülmeyen sair temyiz itirazlarının reddine,Ancak;Oluşa ve dosya kapsamına göre; Sanığın olay günü sevk ve idaresindeki aracıyla aşırı alkollü ve asli kusurlu şekilde, yol üzerinde yürümekte olan maktul çarptığı ve ölümüne neden olduğu olayda; sanık hakkında bilinçli taksirle ölüme neden olma suçundan kurulan hükümde, suçun işleniş şekli, suçun işlendiği zaman ve yer, suç konusunun önem ve değeri ile failin taksire dayalı kusurunun ağırlığına göre TCK'nun 85/1. maddesi uyarınca aynı Kanunun 61. maddesindeki ilkeler gözetilerek makul bir temel ceza belirlenmesi gerektiği gözetilmeden yazılı şekilde alt sınırdan uygulama yapılması suretiyle eksik ceza tayini, Bozmayı geretirmiş olup, katılanlar vekilinin temyiz itirazları bu nedenle yerinde görüldüğünden, hükmün tebliğnamedeki düşünceye uygun olarak (BOZULMASINA), 09/04/2015 tarihinde oybirliği ile karar verildi.
