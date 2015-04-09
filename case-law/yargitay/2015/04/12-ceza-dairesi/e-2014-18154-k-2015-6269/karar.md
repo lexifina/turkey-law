@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2014/18154 E. , 2015/6269 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle yaralama
+Hüküm : TCK'nın 89/4, 62, 50/4, 52/2-4, 53/6. maddeleri gereği mahkumiyet
+
+Taksirle yaralama suçundan sanığın mahkûmiyetine ilişkin hüküm, sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanığın üzerine atılı taksirle yaralama suçu, TCK'nın 89. maddesinde hükme bağlanmış olup, aynı maddenin 5. fıkrası gereğince, 1. fıkra kapsamı dışında bulunan bilinçli taksir hali hariç şikayete tabi olduğu, usulüne uygun vekaletnamedeki yetkisine istinaden katılanlar vekilinin, hükümden sonra 29.01.2014 havale tarihli dilekçesiyle, şikayetten vazgeçtiklerini belirttiği anlaşılmakla; sanığın şikayetten vazgeçmeyi kabul edip etmediğinin tespiti ve bu hususun mahkemesince değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş olup, sanık müdafiinin temyiz itirazları bu nedenle yerinde görüldüğünden, 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK’un 321. maddesi gereğince, hükmün BOZULMASINA, 09/04/2015 tarihinde oybirliğiyle karar verildi.
