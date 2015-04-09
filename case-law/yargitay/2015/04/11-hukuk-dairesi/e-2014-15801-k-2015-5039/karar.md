@@ -1,0 +1,12 @@
+11. Hukuk Dairesi 2014/15801 E. , 2015/5039 K.
+
+"İçtihat Metni"
+MAHKEMESİ : FİKRÎ VE SINAÎ HAKLAR HUKUK MAHKEMESİ
+
+Taraflar arasında görülen davada ... Fikrî ve Sınaî Haklar Hukuk Mahkemesi’nce verilen 25/06/2013 gün ve 2013/11-2013/153 sayılı kararı onayan Daire’nin 10/06/2014 gün ve 2014/4656-2014/11013 sayılı kararı aleyhinde davacı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği görüşülüp düşünüldü:
+Davacı vekili, davalının adına tescilli 2004/21216 sayılı ''...'' ile 2003/... sayılı ''...'' markalarını 5 yıl boyunca aralıksız olarak kullanılmadığını ileri sürerek, markaların hükümsüzlüğüne ve sicilden terkinine karar verilmesini talep ve dava etmiştir.
+Davalı vekili, davanın reddini istemiştir.
+Mahkemece, davanın kısmen kabulüne dair verilen karar, davacı vekilinin temyiz istemi üzerine Dairemizin 10.06.2014 tarihli kararı ile onanmıştır.
+Davacı vekili, karar düzeltme isteminde bulunmuştur.
+Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere, her ne kadar davacı tarafça, replik dilekçesi ile talep edilen hususların tamamının kabulüne karar verildiği, HMK'nın 141. maddesi uyarınca iddianın ikinci cevap dilekçesi ile serbestçe değiştirilebileceği gözetildiğinde davalı yararına vekalet ücreti takdir edilmesinin doğru olmadığı ileri sürülmüş ise de, 11.04.2011 tarihinde açılan işbu davanın dava tarihi itibariyle yürürlükte bulunan 1086 sayılı HUMK hükümlerine tabi bulunmasına, 6100 sayılı HMK'nın iddia ve savunmanın genişletilmesine ilişkin 141. maddesinin somut uyuşmazlığa uygulanamayacak olmasına, bu itibarlada mahkemece davanın kısmen reddedilmesi nedeniyle karşı taraf yararına vekalet ücreti takdirinde bir isabetsizlik görülmemesine göre, davacı vekilinin HUMK’nın 440. maddesinde sayılan hallerden hiçbirisini ihtiva etmeyen karar düzeltme isteğinin reddi gerekir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacı vekilinin karar düzeltme isteğinin HUMK’nın 442. maddesi gereğince REDDİNE, aşağıda yazılı bakiye 05,20 TL karar düzeltme harcının ve 3506 sayılı Yasa ile değiştirilen HUMK'nın 442/3. maddesi hükmü uyarınca takdiren 251,00 TL para cezasının karar düzeltilmesini isteyenden alınarak hazineye gelir kaydedilmesine, 09/04/2015 tarihinde oybirliğiyle karar verildi.
