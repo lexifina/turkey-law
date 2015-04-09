@@ -1,0 +1,13 @@
+11. Hukuk Dairesi 2014/18157 E. , 2015/4974 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :FİKRÎ VE SINAÎ HAKLAR HUKUK MAHKEMESİ
+
+Taraflar arasında görülen davada ...Fikrî ve Sınaî Haklar Hukuk Mahkemesi’nce verilen 25/12/2012 gün ve 2011/86-2012/282 sayılı kararı reddeden ve onayan Daire’nin 08/09/2014 gün ve 2013/9161-2014/13323 sayılı kararı aleyhinde davalı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği görüşülüp düşünüldü:
+Davacı vekili, müvekkili ile davalı arasında 26/10/2007 tarihinde "Televizyon Dizi Film Oyuncu Sözleşmesi" akdedildiğini ve sözleşmenin imzalandığı tarihte yürürlüğe girdiğini, bu sözleşme uyarınca davalının ... isimli televizyon kanalında yayınlanan "..." isimli dizinin 10 bölümünde başrol oyuncusu olarak görev aldığını, ancak davalının bu sözleşmenin aslına ve ruhuna aykırı davranarak TRT 1 kanalında yayınlanan "..." adlı başka dizide de başrol oynamaya başladığını ve müvekkilinin dizi çekimlerine habersiz ve mazeretsiz olarak gelmemeye başladığını, davalının sorumsuz davranışı sonucu diziye ait tüm senaryonun değiştirilmek zorunda kalındığını, daha sonra da mecburen dizinin bitirildiğini, tarafların akdettikleri işbu davaya konu sözleşmenin 22.01 maddesi ile, taraflardan birinin sözleşmeyi ihlal etmesi durumunda sözleşmeyi ihlal eden tarafın diğer tarafa 140.000 TL cezai şart ödeyeceği hususunun belirlendiğini ileri sürerek 140.000 TL cezai şart bedelinin dava tarihinden itibaren bankaların uyguladığı en yüksek reeskont faiziyle birlikte davalıdan tahsilini talep ve dava etmiştir.
+Davalı vekili, davanın reddini istemiştir.
+Mahkemece, davanın kısmen kabulüne ilişkin verilen karar taraf vekillerinin temyizi üzerine Dairemizce onanmıştır.
+Davalı vekili bu kez karar düzeltme isteminde bulunmuştur.
+Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre, davalı vekilinin HUMK’nın 440. maddesinde sayılan hallerden hiçbirisini ihtiva etmeyen karar düzeltme isteğinin reddi gerekir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davalı vekilinin karar düzeltme isteğinin HUMK’nın 442. maddesi gereğince REDDİNE, aşağıda yazılı bakiye 05,20 TL karar düzeltme harcının ve 3506 sayılı Yasa ile değiştirilen HUMK'nın 442/3. maddesi hükmü uyarınca takdiren 251,00 TL para cezasının karar düzeltilmesini isteyenden alınarak hazineye gelir kaydedilmesine, 09/04/2015 tarihinde oybirliğiyle karar verildi.
