@@ -1,0 +1,7 @@
+7. Ceza Dairesi 2014/12214 E. , 2015/13614 K.
+
+"İçtihat Metni"MAHKEMESİ : Asliye Ceza Mahkemesi
+SUÇ : 5015 sayılı Yasa'ya aykırılık
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Kaçağa konu eşyanın, gümrük kapısından veya sınırdan yurda sokulmak istenirken ya da hemen sonrasında veya bu eylemlerin kesintiye uğramadan devamı sırasında yakalanması halinde, eyleminin 5607 sayılı Kaçakçılıkla Mücadele Kanunu kapsamında kalacağı ve buna göre suç tarihinde Suriye'den Türkiye'ye giriş yapan sanığın yolcu olarak bulunduğu otobüste yapılan aramada sanığa ait 20 litre motorin ele geçirilmesi karşısında, kaçakçılık suçunun kesintisiz devamı sırasında dava konusu eşyanın yakalandığı ve sanığa atılı eylemin bir bütün halinde 5607 sayılı Kaçakçılıkla Mücadele Kanunu'nun 3/1. maddesi kapsamında kalabileceği cihetle, suçtan doğrudan zarar gören ve katılma hakkı bulunan ...Müdürlüğü duruşmadan haberdar edilmeden yargılama sonlandırıldığı gibi adı geçen kuruma kararın tebliğ edilmediği anlaşıldığından, ... Müdürlüğü'ne gıyabi kararın usulüne uygun olarak tebliğ edilmesi, kurum tarafından kararın temyiz edilmesi halinde, temyiz dilekçesi eklendikten ve bu temyize ilişkin ek tebliğname de düzenlendikten sonra iadesi için dosyanın mahalline gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 09.04.2015 günü oybirliğiyle karar verildi.
