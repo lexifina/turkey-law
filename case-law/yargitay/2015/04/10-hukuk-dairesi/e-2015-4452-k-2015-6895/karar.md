@@ -1,0 +1,17 @@
+10. Hukuk Dairesi 2015/4452 E. , 2015/6895 K.
+
+"İçtihat Metni"İş Mahkemesi
+
+Davacı, 5510 sayılı Kanun’un 81. maddesinin (ı) bendinde yer alan beş puanlık prim indiriminden yararlandırılması gerektiğinin tespitini ve aksine Kurum işleminin iptalini talep etmiştir.
+Mahkemece, bozma ilâmına uyularak ilâmında belirtildiği şekilde davanın kabulüne karar verilmiştir.
+Hükmün, davalı Kurum avukatı tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kâğıtlar okunduktan sonra, işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+Davacı, 2011/3-2012/5 döneminde prim indiriminden yararlandırılmadığını beyanla, indirimden yararlandırılması gerektiğinin tespitini, söz konusu miktarın yasal faiziyle istirdatını ve aksine Kurum işleminin iptalini talep etmiştir.
+Mahkemece bozma kararına uyulmasına karar verilmiştir. Bozma kararına uyulmakla, bozma kararı lehine olan taraf yararına usulü kazanılmış hak doğar ve mahkemece de bozma kararı doğrultusunda karar verilmesi gerekir. (09.05.1960 gün ve 21/9 sayılı İBK) O hâlde mahkemece bozma kararına uyulduğuna göre, bozma kapsamı doğrultusunda inceleme ve araştırma yapılarak karar verilmesi gerekir.
+Mahkemenin genelgede yer alan kısıtlayıcı hükmün anılan maddeden yararlanmayı engellemeyeceğine ilişkin kabulü yerindeyse de, verilen hüküm eksik inceleme ve araştırmaya dayalıdır.
+Nisan 2012 dönemine ilişkin olarak, 67.677, 38 TL prime esas kazanç üzerinden hesaplama yapılmışsa da, ekli tabloda anılan dönem için (877,67TL +405,55 TL) prime esas kazanç bildirildiğinden sözü edilen çelişki giderilmeden hüküm kurulması isabetsiz bulunmuştur.
+Diğer taraftan, davanın yasal dayanağı olan 5510 sayılı Kanunun 81. maddesinin (ı) bendinin 6. cümlesinde, 6111 sayılı Bazı Alacakların Yeniden Yapılandırılması ile Sosyal Sigortalar ve Genel Sağlık Sigortası Kanunu ve Diğer Bazı Kanun ve Kanun Hükmünde Kararnamelerde Değişiklik Yapılması Hakkında
+Kanunun 38. maddesi ile yapılan değişiklik neticesinde; “(Değişik cümle: 13.02.2011 - 6111 S.K./38. md.)Bu bent hükümleri; 21.04.2005 tarihli ve 5335 sayılı Kanunun 30'uncu maddesinin ikinci fıkrası kapsamına giren kurum ve kuruluşlara ait işyerleri ile 08.09.1983 tarihli ve 2886 sayılı Devlet İhale Kanununa, 04.01.2002 tarihli ve 4734 sayılı Kamu İhale Kanununa ve uluslararası anlaşma hükümlerine istinaden yapılan alım ve yapım işleri ile 4734 sayılı Kanundan istisna olan alım ve yapım işlerine ilişkin işyerleri, sosyal güvenlik destek primine tabi çalışanlar ve yurt dışında çalışan sigortalılar hakkında uygulanmaz. Hazinece karşılanan prim tutarları gelir ve kurumlar vergisi uygulamalarında gider veya maliyet unsuru olarak dikkate alınmaz.” hükümleri getirilmiş olup, ihaleli işler kapsam dışı bırakılmıştır.
+Somut olayda, dava konusu dönemde, prim indirimden yararlanılması talep edilen işlerin ihaleli iş olup olmadığı da araştırılmamıştır.
+Mahkemece yapılması gereken iş, aylar itibarıyla prime esas kazanç tablolarını davalı Kurumdan celbetmek, işin ihaleli işlerden yada Kanunda istisna tutulan işlerden olup olmadığını araştırmak, tüm deliller toplandıktan sonra hasıl olacak neticeye göre karar vermekten ibarettir.
+O hâlde, davalı vekilinin bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ : Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA, 09.04.2015 gününde oybirliğiyle karar verildi.
