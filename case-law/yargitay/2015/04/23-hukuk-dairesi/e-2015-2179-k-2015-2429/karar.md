@@ -1,0 +1,7 @@
+23. Hukuk Dairesi 2015/2179 E. , 2015/2429 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Dairemiz'in 17.11.2014 tarihli geri çevirme kararının 2 nolu bendinde belirtildiği gibi, davalı kooperatif tarafından davacıya gönderilen.... Noterliği'nin 01.02.2012 tarih ve 2036 yevmiye nolu birinci ihtarnamesi ile.... Noterliği'nin 20.03.2012 tarih ve 4878 yevmiye nolu ikinci ihtarnamesinin davacıya tebliğine ilişkin tebliğ belgelerinin onaylı ve okunaklı birer örnekleri ile elektronik dosyada bulunmayan, davacının ihracına ilişkin karar ile bu kararın davacıya tebliğine ilişkin belgelerin ilgili Noterlikten istenerek dosyaya içerisine konulması ve temyiz incelemesi yapılmak üzere Dairemiz'e gönderilmesi için geri çevrilmesine karar verildiği halde, geri çevirme gereği yerine getirilmeden,dosya aslının gönderilmesi ile yetinilerek Dairemize iade edildiği anlaşıldığından, 17.11.2014 tarihli geri çevirme kararının 2 nolu bendi doğrultusunda gerekli işlemlerin yapılması için dosyanın yerel mahkemesine ikinci kez geri çevrilmesi gerekmiştir.
+Geri çevirme kararının gereklerinin yerine getirilmemesi, dosyanın sürüncemede kalmasına ve adaletin gecikmesine neden olduğundan bu kez geri çevirme gereklerinin yerine getirilmesi hususunda daha dikkatli ve itinalı davranılması, aksi halin sorumluluk doğuracağının bilinmesi gerekmektedir.
+SONUÇ: Yukarıda açıklanan nedenlerle, dosyanın yerel mahkemesine İKİNCİ KEZ GERİ ÇEVRİLMESİNE, 09.04.2015 tarihinde oybirliğiyle karar verildi.
