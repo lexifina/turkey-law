@@ -1,0 +1,13 @@
+4. Hukuk Dairesi 2015/2048 E. , 2015/4479 K.
+
+"İçtihat Metni"Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalı ... aleyhine 03/01/2014 gününde verilen dilekçe ile manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; zamanaşımı nedeniyle davanın reddine dair verilen 27/11/2014 günlü kararın Yargıtay’ca incelenmesi davacı vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dava, haksız eylem nedeniyle uğranılan manevi zararın ödetilmesi istemine ilişkindir. Mahkemece, zamanaşımı nedeniyle davanın reddine karar verilmiş; hüküm, davacı tarafından temyiz edilmiştir.
+Davacı, davalının hakaret ve tehdit içerikli sözlerine maruz kaldığını, bu eyleminden dolayı davalı hakkında kamu davası açıldığını, ceza aldığını belirterek, kişilik haklarına saldırı nedeniyle manevi tazminat isteminde bulunmuştur.
+Davalı, süresi içinde zamanaşımı defi'nde bulunmuş, esas bakımından da davanın reddi gerektiğini savunmuştur.
+Mahkemece, haksız fiil tarihi 06/07/2010 olduğunu, ceza mahkemesinde 24/06/2011 de karar verildiği, ceza mahkemesindeki kararın kesinleşme süresi ve davanın açılma süreci olan 03/01/2014 arasında iki yıllık zamanaşımı süresinin geçtiği gerekçesiyle davanın zamanaşımı nedeniyle reddine karar verilmiştir.
+818 sayılı Borçlar Yasası'nın 60/2. maddesi (6098 sayılı TBK m.72) gereğince zarara yol açan eylemin, aynı zamanda suç sayılan bir eylemden doğması durumunda olayda uygulanacak zamanaşımı süresi, o suçun bağlı olduğu ceza zamanaşımı süresidir. Dava konusu olay, olay gününde yürürlükte bulunan 5237 sayılı Türk Ceza Yasası'nda tanımlanan hakaret, tehdit ve kişilerin huzur ve sükununu bozma suçları niteliğinde olup uygulanacak ceza zamanaşımı süresi, aynı Yasası'nın 66. maddesi uyarınca 8 yıldır. Olay tarihi 06/07/2010 olup eldeki dava da 03/01/2014 günü açıldığına göre ceza zamanaşımı süresi geçmeden eldeki davanın açıldığı kabul edilmelidir.
+Diğer yandan, ceza zamanaşımı süresinin uygulanabilmesi için haksız eylemin suç niteliğinde olması yeterlidir. Ayrıca ceza davası açılması gerekmediği gibi mahkumiyet kararı verilmesine de gerek yoktur.
+Şu halde, açıklanan yönler gözetilerek, davalının zamanaşımı savunmasının reddiyle işin esası incelenip varılacak sonuca göre bir karar verilmesi gerekirken, yerinde olmayan gerekçeyle, yazılı biçimde karar verilmiş olması usul ve yasaya uygun düşmediğinden kararın bozulması gerekmiştir.
+SONUÇ: Temyiz olunan kararın yukarıda açıklanan nedenle BOZULMASINA ve peşin alınan harcın istek halinde geri verilmesine 09/04/2015 gününde oybirliğiyle karar verildi.
