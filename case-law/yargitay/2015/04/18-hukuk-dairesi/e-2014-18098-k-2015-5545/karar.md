@@ -1,0 +1,14 @@
+18. Hukuk Dairesi 2014/18098 E. , 2015/5545 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Dava dilekçesinde, asansör yapımına izin verilmesi ve bedelinin tahsili istenilmiştir. Mahkemece davanın kabulüne karar verilmiş, hüküm davalı ... tarafından temyiz edilmiştir.
+
+Y A R G I T A Y K A R A R I
+
+1-Davalı ..., ... ve ...'e gerekçeli karar aynı çatı altında ve ehil olup olmadığı belirtilmeksizin kardeşi ...'e tebliğ edildiği anlaşılmıştır.
+Tebligat Yasası'nın 16. maddesine göre, kendisine tebliğ yapılacak şahıs adresinde bulunmazsa tebliğ, kendisi ile aynı konutta oturan ehil ve reşit kişilere veya hizmetçilerinden birine yapılacağından, adı geçen kişinin davalı ile aynı adreste birlikte oturup oturmadığı ve tebligatı almaya ehil ve reşit olup olmadığı tebligat mazbatasında yazılmadığından yapılan tebligat geçerli değildir. Adı geçen davalılara gerekçeli kararın usulüne uygun olarak tebliği ile temyiz ve cevap sürelerinin beklenmesinden,
+2-Davalı ...'a gerekçeli karar Tebligat Yasası'nın 35.maddesi uyarınca tebliğ edilmiştir.
+Tebligat Kanunu'nun 35/2. maddesi “Adresini değiştiren kimse yenisini bildirmediği ve adres kayıt sisteminde yerleşim yeri adresi de tespit edilemediği takdirde, tebliğ olunacak evrakın bir nüshası eski adrese ait binanın kapısına asılır ve asılma tarihi tebliğ tarihi sayılır.” hükümlerini içermektedir. Açıklanan yasa hükmüne göre, adres kayıt sisteminde adresleri tespit edilebilen taraflara Tebligat Kanunu 35. maddesine göre tebligat yapılması yerinde değildir. Gerekçeli karar adı geçen davalıya Tebligat Yasasının 35. maddesine göre tebliğ edilmiş olup, tebligat 6099 Sayılı Yasanın yürürlüğe girmesinden sonra yapılmış olması nedeni ile usulsüzdür. Gerekçeli kararın adı geçen davalının kimlik bilgilerine göre adres kayıt sistemindeki son adresi tespit edilerek, tespit edilen adresine tebliğ edilmesi ile temyiz süresinin beklenilmesinden,
+3-Dava konusu anataşınmazın ada ve parsel numaraları taraf vekillerinin bilgisine başvurularak tespit edilip üzerinde bulunduğu sitenin parsel ya da parsellerde kat mülkiyeti veya kat irtifakı kurulup kurulmadığı, bir ya da birden fazla parsel üzerinde olup olmadığı, birden fazla parsel üzerinde bulunuyorsa 5711 sayılı Yasa ile değişik Kat Mülkiyeti Yasası'nın 66 ve 67. maddeleri gereğince toplu yapıyı oluşturan imar parselleri ve ortak yerlerin tapuda birbirleriyle bağlantılarını sağlamak suretiyle irtibatlandırılıp irtibatlandırılmadığı sorularak buna ilişkin tapu kayıtlarının ve toplu yapı yönetim planı örneğinin, toplu yapı kurulmamış ise ilgili ada ve parsellere ait tapu kaydı ile yönetim planı örneklerinin tapu müdürlüğünden getirtilerek dosyaya konulmasından,
+Sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 09.04.2015 gününde oybirliğiyle karar verildi.
