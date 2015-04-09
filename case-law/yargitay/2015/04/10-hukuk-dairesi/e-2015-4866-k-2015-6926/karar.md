@@ -1,0 +1,12 @@
+10. Hukuk Dairesi 2015/4866 E. , 2015/6926 K.
+
+"İçtihat Metni"Mahkemesi :İş Mahkemesi
+
+Dava, hak sahibi konumunda yer alan davacıya bağlanan ölüm aylığının 5510 sayılı Kanun hükümleri gereğince kesilmesi yönündeki davalı ... Başkanlığı işleminin iptali ile aylığın, kesilme tarihi itibarıyla yeniden bağlanması gerektiğinin tespiti istemine ilişkindir.
+Mahkemece, ilamında belirtildiği şekilde davanın reddine karar verilmiştir.
+Hükmün, davacı vekili tarafından temyiz edilmesi üzerine temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+6100 sayılı yeni HMK'nun 297. ve eski HUMK'nun 388/3. maddesi gereğince hükmün gerekçe bölümünde iki tarafın iddia ve savunmalarının özeti, anlaştıkları ve anlaşamadıkları hususlar, ihtilaflı konular hakkında toplanan deliller, delillerin tartışılması, ret ve üstün tutma sebepleri, sabit görülen vakıalarla, bunlardan çıkarılan sonuç ve hukukî sebep gösterilmelidir. Mahkemelerin her türlü kararlarının gerekçeli olarak yazılması gerektiğini öngören Anayasa'nın 141/3 üncü maddesi, bir Anayasa emirdir. Ayrıca Hukuk Genel Kurulu’nun 15.07.2009 tarih ve 2009/19-285 Esas, 2009/359 Karar sayılı ilamında da belirtildiği üzere; bir mahkeme kararının gerekçesi, o davaya konu maddi olguların mahkemece nasıl nitelendirildiğini, kurulan hükmün hangi nedenlere ve hukuksal düzenlemelere dayandırıldığını ortaya koyar; kısaca, maddi olgularla hüküm arasındaki mantıksal bağlantıyı gösterir.
+Tarafların o dava yönünden, hukuk düzenince hangi nedenle haklı veya haksız görüldüklerini anlayıp değerlendirebilmeleri ve Yargıtay'ın hukuka uygunluk denetimini yapabilmesi için, ortada, usulüne uygun şekilde oluşturulmuş; hükmün hangi nedenle o içerik ve kapsamda verildiğini ayrıntılarıyla gösteren, ifadeleri özenle seçilmiş ve kuşkuya yer vermeyecek açıklıktaki bir gerekçe bölümünün bulunması zorunludur.
+Mahkemece, yukarıda belirtilen ilkelere aykırı olarak gerekçesiz karar verilmesi usul ve yasaya aykırı olup, bozma sebebidir.
+O hâlde, davacı vekilinin bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve sair hususlar incelenmeksizin hüküm bozulmalıdır.
+SONUÇ : Yukarıda açıklanan nedenlerle temyiz edilen hükmün BOZULMASINA, temyiz harcının istek halinde davacıya iadesine, 09.04.2015 gününde oybirliğiyle karar verildi.
