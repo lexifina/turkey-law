@@ -1,0 +1,10 @@
+1. Ceza Dairesi 2014/6307 E. , 2015/2210 K.
+
+"İçtihat Metni"Tebliğname No : 1 - 2013/399412
+MAHKEMESİ : Ankara Batı 2. Ağır Ceza Mahkemesi
+TARİHİ VE NO : 01/10/2013, 2013/232 (E) ve 2013/196 (K)
+SUÇ : Kasten öldürmeye teşebbüs, kasten yaralama, 6136 sayılı Yasaya aykırılık
+
+Sanık müdafiinin dilekçesinin kapsamına göre sadece bu sıfatla temyiz talebinde bulunduğu gözetilerek yapılan incelemede;
+1- Sanık hakkında mağdur yönelik, sanık hakkında ise mağdur yönelik kasten yaralama suçlarından doğrudan verilen adli para cezalarının miktarları bakımından kesin nitelikte olduğu anlaşılmakla, müdafiilerinin, bu suçlardan kurulan hükümlere yönelik temyiz istemlerinin CMUK’nun 317. maddesi uyarınca ayrı ayrı REDDİNE karar verilmiştir.
+2- Toplanan deliller karar yerinde incelenip, sanık mağdur "kasten öldürmeye teşebbüs", mağdur "kasten yaralama", "6136 sayılı Kanuna muhalefet" suçlarının sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suçların niteliği tayin, takdire ilişkin cezalan azaltıcı sebebin niteliği takdir kılınmış, savunması inandırıcı gerekçelerle değerlendirilmiş, incelenen dosyaya göre verilen hükümlerde düzeltme nedeni dışında bir isabetsizlik görülmemiş olduğundan, sanık müdafiinin haksız tahrik hükümlerinin uygulanması gerektiğine yönelen ve yerinde görülmeyen sair temyiz itirazlarının reddiyle, Mağdur yönelik kasten yaralama suçundan kurulan hükümde "silahla" yerine "eşine karşı" işlendiğinin belirtilmesi ve uygulama maddesinin "TCK’nun 86/3-e" yerine "TCK'nun 86/3-a" maddesi olarak gösterilmesi, Kanuna aykırıysa da bu husus yeniden yargılama yapılmasını gerektirmediğinden, 1412 sayılı CMUK’nun 322. maddesindeki yetkiyi dayanılarak, hüküm fıkrasının IV-2 numaralı bendinde yer alan "eşine karşı" ibaresinin "silahla", "TCK'nun 86/3-a" ibaresinin ise "TCK'nun 86/3-e" şeklinde değiştirilmesine karar verilmesi suretiyle DÜZELTİLEN hükümlerin tebliğnamedeki düşünce gibi ONANMASINA, hükmolunan ceza miktarı tutukluluk süresi göz önüne alındığında, sanık tahliye talebinin reddine, 09/04/2015 gününde oybirliği ile karar verildi.
