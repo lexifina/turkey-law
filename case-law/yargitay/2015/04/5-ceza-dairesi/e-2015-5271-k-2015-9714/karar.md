@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2015/5271 E. , 2015/9714 K.
+
+"İçtihat Metni"Tebliğname No : 5 - 2015/55965
+Uyuşturucu veya uyarıcı madde ticareti yapma veya sağlama, suç işlemek amacıyla örgüt kurma ve yönetme ile kurulan bu örgüte üye olma suçlarından sanık R.. B.. ve suç ortaklarının yapılan yargılanmaları sırasında; İstanbul 10. Ağır Ceza Mahkemesi, Bakırköy 10. Ağır Ceza Mahkemesi ve Edirne 1. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Bakırköy 10. Ağır Ceza Mahkemesiyle Edirne 1. Ağır Ceza Mahkemesi kararlarındaki gerekçelere göre, yerinde görülmeyen İstanbul 10. Ağır Ceza Mahkemesinin 09/10/2014 gün ve 2014/228 E. 2014/160 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 09/04/2015 tarihinde oybirliğiyle karar verildi.
