@@ -1,0 +1,14 @@
+18. Hukuk Dairesi 2014/17543 E. , 2015/5548 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Dava dilekçesinde, Kamulaştırma Yasasının 4650 Sayılı Yasayla değişik hükümleri uyarınca,... Köyü 393 parsel sayılı taşınmazın kamulaştırma bedelinin tespiti ve idare adına tescili istenilmiştir. Mahkemece davanın kabulüne karar verilmiş, hüküm davacı vekili ile bir kısım davalı vekili tarafından temyiz edilmiştir.
+Y A R G I T A Y K A R A R I
+
+1-Dosyada veraset ilamı bulunan Ünzile Pehlivan ile tapu maliki ve davalılar arasındaki bağlantıyı gösterir belgeye dosya içerisinde rastlanamadığından söz konusu belgenin (veraset ilamı vs. belgelerin) ilgilisinden istenmesinden,
+2-Tapu maliklerinden ...'a ait veraset ilamının ilgililerden, sorularak alınacak cevap yazılarının ve belgelerin dosyaya konulmasından,
+3-Davacı vekilinin temyiz dilekçesinin temyiz defterine kayıt edilip edilmediği anlaşılamamıştır. Mahkemece bu konu araştırılarak anılan dilekçenin temyiz defterine kaydı varsa bu kaydı gösterir sayfanın onaylı bir örneğinin eklenmesinden,
+4-Kamulaştırma (değerlendirme) tarihi olan 13.12.2011 gününden önce; dava konusu taşınmazın kesinleşmiş 1/1000 ölçekli uygulama imar planı içinde bulunup bulunmadığı, bu tarih itibariyle kesinleşmiş imar planı içinde olmadığının anlaşılması halinde, belediye veya mücavir alan sınırları içinde olmakla beraber, belediye ve altyapı hizmetlerinden (yol, su, elektrik, çöp toplama, kanalizasyon, aydınlatma vd. gibi) yararlanıp yararlanmadığı, özellikle etrafının meskûn olup olmadığı, taşınmaz belediye nazım imar planı içinde ise Yargıtay İçtihadı Birleştirme Büyük Genel Kurulu'nun 17.04.1998 gün ve 1996/3-1998/1 sayılı kararı uyarınca bu plan kapsamına alındığı tarih ve plandaki konumu, hangi amaçla plan kapsamına alındığı, yerleşim merkezlerine uzaklığı, altyapı hizmetlerinden yararlanma ve ulaşım olanakları, kullanma biçimi itibariyle iskan amacına yönelik yapılaşma olasılıkları vs. hususlarının belediye başkanlığından istenmesinden,
+5-Davalılardan ...'a gerekçeli karar ve temyiz dilekçesinin tebliğine dair tebligata dosya içinde rastlanmamıştır. Adı geçen davalıya gerekçeli karar ve temyiz dilekçesinin tebliğ edilip edilmediği, tebliğ edilmişse tebligatın dosyaya konulmasından, tebliğ edilmemişse usulüne uygun tebliğ edilerek temyiz ve cevap sürelerinin beklenmesinden,
+6-7201 sayılı Tebligat Yasası’nın 11. maddesine göre, vekil vasıtasıyla takip edilen işlerde tebligat vekile yapılır. Davalılardan ... kendisini vekil ile temsil ettirdiği halde, davacı vekilinin temyiz dilekçesinin ve gerekçeli kararın adı geçen davalı asile tebliğ edildiği anlaşıldığından, davacı vekilinin temyiz dilekçesi ve gerekçeli kararın davalı vekiline yöntemince tebliği ile cevap ve temyiz süresinin beklenmesinden,
+Sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 09.04.2015 gününde oybirliğiyle karar verildi.
