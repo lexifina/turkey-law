@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2015/4011 E. , 2015/9818 K.
+
+"İçtihat Metni"Tebliğname No : 5 - 2014/372055
+
+Tekzip talebi hakkında yapılan yargılama sırasında; İstanbul 2. Sulh Ceza Hakimliğiyle Küçükçekmece 4. Sulh Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, talebin niteliğine ve İstanbul 2. Sulh Ceza Hakimliği kararındaki gerekçeye göre, yerinde görülmeyen Küçükçekmece 4. Sulh Ceza Mahkemesinin 18/06/2014 gün ve 2014/460 Değişik İş sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 09/04/2015 tarihinde oybirliğiyle karar verildi.
