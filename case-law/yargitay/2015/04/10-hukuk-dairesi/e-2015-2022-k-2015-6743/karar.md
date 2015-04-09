@@ -1,0 +1,11 @@
+10. Hukuk Dairesi 2015/2022 E. , 2015/6743 K.
+
+"İçtihat Metni"Mahkemesi :İş Mahkemesi
+
+Dava, davalı Kurum tarafından tahakkuk ettirilen borcun haksızlığının tespitiyle, itirazı kayıtla ödenen tutarın dava tarihinden itibaren yasal faiziyle birlikte iadesi istemine ilişkindir.
+Mahkemece, ilâmında belirtildiği şekilde davanın kısmen kabulüne karar verilmiştir.
+Hükmün, davacı ile davalı Kurum vekilleri tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kâğıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+Dosyadaki yazılara, toplanan delillere ve hükmün dayandığı gerektirici sebeplere göre, davalı Kurum'un tüm, davacının aşağıdaki bendin kapsamı dışındaki sair temyiz itirazlarının reddi gerekir.
+Uyuşmazlık dönemi itibarıyla yürürlükte bulunan 506 sayılı Yasa'nın Ek 24. maddesinin L bendi uyarınca, davacı kuruluşa ait işyerine ilişkin 01.01.1999-2006 yılı 1.ay arası muhtelif dönemlere ilişkin eksik bildirim nedeniyle tahakkuk ettirilen ve ödeme yazısı üzerine 21.06.2007 tarihinde itirazi kayıtla ödenen 3.218,45 TL'lik sosyal yardım zammının, ödeme tarihinden itibaren yasal faiziyle birlikte istirdatı istemine ilişkin olan davada; hükme esas bilirkişi raporuyla iadeye konu yapılabilecek davacı alacağı 604,42 TL olarak belirlenmesi suretiyle, anılan tutarın dava tarihinden itibaren yasal faiziyle birlikte tahsiline karar verilmesi gerekirken ve esasen Mahkeme kabulünün de bu yönde bulunmasına rağmen, "davalı kurumun 604,42 TL alacağı bulunduğunun kabulüne" şeklinde karar tesisi usul ve yasaya aykırı olup bozma nedenidir.
+Ne var ki; bu aykırılığın giderilmesi yeniden yargılamayı gerektirmediğinden karar bozulmamalı, 6100 sayılı Hukuk Muhakemeleri Kanunu'nun geçici 3. maddesi delaletiyle 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu'nun 438. maddesi uyarınca düzeltilerek onanmalıdır.
+SONUÇ : Hükmün 1 no'lu bendinde yer alan "Davalı Kurum'un 604,42 TL alacağının olduğunun kabulü ile" sözlerinin silinerek yerine "604,42 TL davacı alacağının, dava tarihinden itibaren işleyecek yasal faiziyle birlikte davalıdan tahsiline" sözlerinin yazılmasına ve bu şekliyle hükmün DÜZELTİLEREK ONANMASINA, 09.04.2015 gününde oybirliğiyle karar verildi.
