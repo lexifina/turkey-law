@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2015/4761 E. , 2015/9717 K.
+
+"İçtihat Metni"Tebliğname No : 5 - 2015/32672
+Uyuşturucu veya uyarıcı madde ticareti yapma veya sağlama suçundan sanık M.. İ.. ve suç ortaklarının yapılan yargılanmaları sırasında; Konya 2. Ağır Ceza Mahkemesiyle Konya 1. Ağır Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, her iki dosyada sanıkların üzerine atılı suçların niteliğine, suç tarihleri ve olayların farklı olmasına göre; davaların birlikte yürütülmesinde yarar görülmediğinden, Konya 2. Ağır Ceza Mahkemesinin 2014/331 Esas sayılı dava dosyası ile Konya 1. Ağır Ceza Mahkemesinin 2015/37 Esas sayılı dava dosyalarının BİRLEŞTİRİLMESİNE YER OLMADIĞINA, davaların ayrı ayrı yürütülmesine, Konya 1. Ağır Ceza Mahkemesinin 2015/37 Esas, 2015/14 Karar sayılı BİRLEŞTİRME KARARININ KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 09/04/2015 tarihinde oybirliğiyle karar verildi.
