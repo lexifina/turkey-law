@@ -1,0 +1,8 @@
+16. Hukuk Dairesi 2014/10604 E. , 2015/3653 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Dairemizin 17.12.2013 tarihli geri çevirme kararı ile istenildiği halde 21.10.1991 tarih 79 sıra numaralı tapu kaydının tedavülleri gönderilmemiş olup, 108 ada 16, 17, 18 parsel sayılı taşınmazlara revizyon gören tapu kaydının geldisi olan 15.05.1964 tarih 30 nolu tapu kaydının oluşumuna esas ... Asliye Hukuk Mahkemesinin 12.02.1962 tarih ve 1958/39-1962/3 sayılı dava dosyasının ise bulunamadığı bildirilmiştir. Bu nedenle;
+1- Davalı ...'nin dayandığı 21.10.1991 tarih 79 sıra numaralı tapu kaydının oluşum nedenini de gösterecek şekilde tesisinden itibaren tedavülleri ve varsa dayanak kayıtları ile haritasının getirtilerek dosyasına konulması,
+2- Her ne kadar arşivde ve esas defterinde bulunamadığı bildirilmişse de mahkeme esas ve karar numaralarının yanlış bildirilmiş olması ihtimaline binaen dava konusu 108 ada 16, 17 ve 18 parsel sayılı taşınmazlara revizyon gören tapu kaydının geldisi olan 15.05.1964 tarih 30 nolu tapu kaydının iktisap sütununda, oluşumuna esas olduğu belirtilen Digor Asliye Hukuk Mahkemesine ait ilamın tarihinin, esas ve karar numarasının Tapu Müdürlüğünden yeniden sorularak bildirilen esas karar numarası üzerinden dosyanın yeniden mahkemesinden sorularak bulunması halinde getirtilip dosyasına konulması, bundan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 09.04.2015 gününde oybirliğiyle karar verildi.
