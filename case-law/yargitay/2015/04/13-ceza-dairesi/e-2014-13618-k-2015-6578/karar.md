@@ -1,0 +1,9 @@
+13. Ceza Dairesi 2014/13618 E. , 2015/6578 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık, konut dokunulmazlığını ihlal
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Olay gecesi katılanın evine girilerek bir kısım eşyalarla birlikte ... plaka sayılı aracının kontak anahtarının da alınarak evinin önünde park halinde bulunan aracın çalındığı, ... ve ... Emniyet Müdürlükleri'nin çalıntı araçlarla ilgili olarak yaptıkları operasyon sonucunda olaydan yaklaşık bir yıl sonra 25.08.2008 tarihinde hakkında suç eşyasının satın alınması suçundan ... Asliye Ceza Mahkemesi'ne dava açılan ....'ta ele geçen üzerinde sahte olarak tanzim edilmiş ... sayılı plakalar bulunan aracın yapılan şasi numarası tespiti ile katılana ait araç olduğunun anlaşıldığı, sanığın aşamalarda atılı suçları kabul etmeyerek ... isimli şahsa sattığı aracın 1998 model Compressör model olduğunu, suça konu katılana ait aracın ise 1997 model E-200 model olduğunu, satışın noterde yapıldığını, ...'a sattığı aracı ... ilinde ikamet eden, otogar karşısında .... Otomotiv adlı işyeri olan, sonradan vefat ettiğini öğrendiği ...isimli şahıstan satın aldığını iddia etmesi karşısında; suça konu 34 TH 3899 plaka sayılı araç, ... adlı şahısta ele geçen ... plaka sayılı araç ve sanığın soruşturma aşamasında belirttiği ... plaka sayılı araçlarda trafiğe çıktıkları andan itibaren suç tarihi olan 2008 yılına kadar gerçekleştirilen devir ve temlik işlemlerinin tespit edilerek, delillerin bir bütün halinde değerlendirilmesi ile sonucuna göre bir karar verilmesi gerekirken, eksik inceleme sonucu yazılı şekilde karar verilmesi;
+Bozmayı gerektirmiş, sanık ... müdafiinin temyiz itirazı bu itibarla yerinde görülmüş olduğundan, hükmün açıklanan nedenle tebliğnameye aykırı olarak BOZULMASINA, 09.04.2015 tarihinde oy birliği ile karar verildi.
