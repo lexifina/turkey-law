@@ -1,0 +1,11 @@
+15. Ceza Dairesi 2015/4479 E. , 2015/23351 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Nitelikli hırsızlık, nitelikli mala zarar verme, genel güvenliği kasten tehlikeye sokma
+HÜKÜM : Beraat
+
+Dosya incelenerek gereği düşünüldü;
+Mala zarar verme suçu başkasının mülkiyetinde bulunan taşınır veya taşınmaz malın kısmen veya tamamen yıkılması, tahrip edilmesi, yok edilmesi, bozulması kullanılamaz hâle getirilmesi veya kirletilmesiyle oluşur. Bu bakımdan, söz konusu suç, seçimlik hareketli bir suçtur. Yıkma, yalnızca taşınmazlar için söz konusudur. Taşınmazın önceki kullanış biçimine uygun olarak bir daha kullanılamaz duruma getirilmesini ifade eder. Yok, etme, suça konu şeyin maddî varlığını ortadan kaldırmaktır. Bozma, suça konu şeyin, amacına uygun olarak kullanılması olanağını ortadan kaldırmaktır. Kirletme, başkasının binasının duvarına yazı yazmak, resim yapmak, afiş ve ilân yapıştırmak şeklinde gerçekleştirilmektedir.
+Sanığın, ... Elektrik Dağıtım Anonim Şirketi ... İl Müdürlüğünün 2006 yılı yatırım programında yer alan ... köyü elektrik direği dikim ihalesini aldığı, suç tarihinde katılan ve müştekilerin taşınmazda bulunan bir adet elma ağacı ile bir adet fındık ağacını kestirdiği, katılanın babasından kalma yaklaşık bir kamyon dolusu taşı, taşınmazın içerisinden aldırarak direk diplerinde kullandığı, toprak kaymasını engellemek için yapılan ve katılan ile müştekilerin taşınmazlarının kenarından geçen istinat duvarlarının içindeki taşlardan bir kısmını çıkarttırarak yine direk diplerinde kullandığı, taşların duvarlarından sökülmesi nedeniyle duvarlarda yer yer çökmeler yaşandığı böylece atılı suçları işlediğinin iddia edildiği olayda; sanığın
+savunmaları, katılan, müşteki ve tanık ifadeleri ve tüm dosya kapsamına göre, sanığın atılı suçları işlediğine dair mahkumiyetine yeterli, kesin ve inandırıcı delil elde edilemediği gerekçesiyle kurulan beraat hükmünde isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, katılanın yerinde görülmeyen temyiz itirazlarının reddiyle, usul ve yasaya uygun olan hükmün ONANMASINA, 09.04.2015 tarihinde oy birliğiyle karar verildi.
