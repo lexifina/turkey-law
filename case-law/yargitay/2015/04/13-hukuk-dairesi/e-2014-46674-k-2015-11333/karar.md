@@ -1,0 +1,7 @@
+13. Hukuk Dairesi 2014/46674 E. , 2015/11333 K.
+
+"İçtihat Metni"... vekili avukat ... ile 1-..., 2-... vekili avukat ... aralarındaki dava hakkında ... 1. Asliye Hukuk Mahkemesinden verilen 25.6.2013 gün ve 189-415 sayılı hükmün Dairemizin 24.9.2014 tarih ve 28522-28665 sayılı ilamıyla düzeltilerek onanmasına karar verilmişti. Süresi içinde davalılar avukatınca kararın düzeltilmesi istenilmiş olmakla dosya incelendi, gereği konuşuldu.
+
+K A R A R
+
+Temyiz ilamında belirtilen gerektirici nedenler karşısında usulün 440. Maddesinde sayılan nedenlerden hiçbirisine uygun olmayan karar düzeltme isteğinin REDDİNE ve aynı kanunun 442 maddesi hükmünce 250.00 (ikiyüzelli) Lira para cezası ile aşağıda dökümü yazılı 5.20 TL. kalan harcın karar düzeltme isteyenlere yükletilmesine, 9.4.2015 gününde oybirliğiyle karar verildi.
