@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2014/6104 E. , 2015/6908 K.
+
+"İçtihat Metni"
+... adına Av. ... ile 1) ... adına Av. ... 2) ... A.Ş. adına Av. ... 3) ... aralarındaki dava hakkında ... 1. İş Mahkemesi'nden verilen 21.11.2013 günlü ve 2008/134-2013/702 sayılı hükmün, davacı Kurum ve davalılardan ... ve ... A.Ş. vekilleri tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Davalardan ... vekiline nisbi temyiz harcını Hukuk Usulü Muhakemeleri Kanununun 434/3. maddesi gereğince yatırması için çıkarılan muhtıra 14.02.2014 tarihinde tebliğ edilmiştir. Harcın yatırıldığına ilişkin dosyada bir belge ve bilgi bulunmamaktadır. Harcın yatırıldığını gösteren tahsilat makbuzunun dosyaya alınması, süresinde yatırılmış ise hiçbir işlem yapılmaksızın dosyanın Dairemize gönderilmesi, süresinde yatırılmamış ise, Hukuk Usulü Muhakemeleri Kanununun 434/3. maddesinin son cümlesi gereğince kararın temyiz edilmemiş sayılmasına karar verilmesi, bu kararın da tebliğ edilmesi ve temyiz süresi geçtikten sonra gönderilmesini teminen dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 09.04.2015 gününde oybirliğiyle karar verildi.
