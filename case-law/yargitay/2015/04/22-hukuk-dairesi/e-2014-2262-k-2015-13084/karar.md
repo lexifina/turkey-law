@@ -1,0 +1,24 @@
+22. Hukuk Dairesi 2014/2262 E. , 2015/13084 K.
+
+"İçtihat Metni"
+MAHKEMESİ :İş Mahkemesi
+
+DAVA : Davacı, kıdem ve ihbar tazminatı alacaklarının ödetilmesine karar verilmesini istemiştir.
+Mahkeme, isteği kısmen hüküm altına almıştır.
+Hüküm süresi içinde davalı avukatı tarafından temyiz edilmiş olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten sonra dosya incelendi, gereği konuşulup düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+Davacı vekili, davacının davalıya ait işyerinde 06.04.2009-10.09.2012 tarihleri arasında çalıştığını, iş sözleşmesinin işverence haksız olarak feshedildiğini, tazminatlarının ödenmediğini ileri sürerek, ihbar ve kıdem tazminatı alacaklarının faizleriyle birlikte davalıdan tahsilini istemiştir.
+Davalı vekili, iş sözleşmesinin haklı sebeple feshedildiğini belirterek davanın reddini talep etmiştir.
+Mahkemece davacının, davalıya ait işyerinde 06.04.2009-10.09.2012 tarihleri arasında çalıştığı, son devamsızlığının 31.08.2012 tarihinde olduğu, işverence devamsızlığın haklı bir mazerete dayanıp dayanmadığının araştırılmadığı ve bu konuda davacı işçiye herhangi bir bildirimde bulunulmadığı, 4857 sayılı İş Kanunu'nun 25/I-a. maddesi yönünden ise davacının sağlık sorunu sebebiyle son devamsızlığının 07.08.2012-10.08.2012 tarihleri arasında olması sebebiyle davalı işverence 4857 sayılı Kanun'un 26. maddesinde öngörülen altı iş günlük süre geçtikten sonra fesih hakkının kullanıldığı, bu sebeplerle feshin haklı sebebe dayanmadığı, davacının kıdem ve ihbar tazminatına hak kazandığı gerekçesiyle bilirkişi raporu doğrultusunda davanın kabulüne karar verilmiştir.
+Kararı kanuni süresi içinde davalı temyiz etmiştir.
+1-Dosyadaki yazılara toplanan delillerle kararın dayandığı kanuni gerektirici sebeplere göre, davalının aşağıdaki bendin kapsamı dışında kalan temyiz itirazları yerinde değildir.
+2-İş sözleşmesinin hak düşürücü süre içinde feshedilip feshedilmediği hususu taraflar arasında uyuşmazlık konusudur.
+İşçi veya işveren bakımından haklı fesih sebeplerinin ortaya çıkması halinde, iş sözleşmesinin diğer tarafının sözleşmeyi haklı sebeple fesih yetkisinin kullanılma süresi sınırsız değildir. Bu bakımdan 4857 sayılı Kanun'un 26. maddesinde, fesih sebebinin öğrenildiği tarih ile olayın gerçekleştiği tarih başlangıç esas alınmak üzere iki ayrı süre öngörülmüştür. Bu süreler içinde fesih yoluna gitmeyen işçi ya da işverenin feshi, haklı bir feshin sonuçlarını doğurmaz. Bu süre, feshe sebep olan olayın diğer tarafça öğretilmesinden itibaren altı işgünü ve herhalde fiilin gerçekleştiği tarihten itibaren bir yıl olarak belirlenmiştir.
+Altı iş günlük süre işçi ya da işverenin haklı feshe sebep olan olayı öğrendiği günden itibaren işlemeye başlar. Olayı öğrenme günü hesaba katılmaksızın, takip eden iş günleri sayılarak altıncı günün bitiminde haklı fesih yetkisi sona erer.
+İşverenin tüzel kişi olması durumunda altı iş günlük süre feshe yetkili merciin öğrendiği günden başlar. Bu konuda müfettiş soruşturması yapılması, olayın disiplin kurulunca görüşülmesi süreyi başlatmaz. Olayın feshe yetkili kişi ya da kurula intikal ettirildiği gün altı iş günlük sürenin başlangıcını oluşturur. Bir yıllık süre ise her durumda olayın gerçekleştiği günden başlar.
+4857 sayılı Kanun'un 26. maddesinde öngörülen altı işgünlük ve bir yıllık süreler ayrı ayrı hak düşürücü niteliktedir. Bir başka anlatımla fesih hakkının öğrenmeden itibaren altı iş günü ve olayın gerçekleşmesinden itibaren bir yıl içinde kullanılması şarttır. Sürelerden birinin dahi geçmiş olması haklı fesih imkânını ortadan kaldırır. Hak düşürücü sürenin niteliğinden dolayı taraflar ileri sürmese dahi, hâkim re'sen dikkate almak zorundadır.
+Bu maddede belirtilen süreler geçtikten sonra bildirimsiz fesih hakkını kullanan taraf, haksız olarak sözleşmeyi bozmuş sayılacağından ihbar tazminatı ile şartları oluşmuşsa kıdem tazminatından sorumlu olur.
+Somut olayda, iş sözleşmesinin 4857 sayılı Kanun'un 25/I-a. maddesince feshi şartlarının oluşmadığına ilişkin mahkeme kararı doğrudur. Ancak, davacının 13.08.2012 Pazartesi günü (Pazar günü genel tatilinin sonrasında) ve 31.08.2012 Cuma günü (30 Ağustos Zafer Bayramı sonrasında) mazeretsiz olarak işe gelmediği, 4857 sayılı Kanun'un 25/II-g. maddesindeki devamsızlığa bağlı haklı fesih şartlarının oluştuğu ortadadır. Bu durumda, haklı sebeple fesih hakkının işverence 4857 sayılı Kanun'un 26. maddesinde belirtilen süre içinde yapılıp yapılmadığının tesbiti için, Cumartesi gününün işyerinde işgünü olup olmadığı ve feshe yetkili makamın davacının devamsızlığını öğrendiği tarih araştırılarak sonucuna göre karar verilmesi gerekirken eksik inceleme ile yazılı şekilde hüküm kurulması usul ve kanuna aykırı olup bozmayı gerektirir.
+SONUÇ: Temyiz olunan kararın yukarıda yazılı sebeplerden BOZULMASINA, peşin alınan temyiz harcının istek halinde ilgiliye iadesine, 09.04.2015 gününde oybirliği ile karar verildi.
