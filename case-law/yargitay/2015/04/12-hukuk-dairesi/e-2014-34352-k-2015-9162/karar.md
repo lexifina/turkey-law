@@ -1,0 +1,6 @@
+12. Hukuk Dairesi 2014/34352 E. , 2015/9162 K.
+
+"İçtihat Metni"MAHKEMESİ:İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki alacaklı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+... 6. İcra Hukuk mahkemesi'nin 30.10.2014 tarih ve 2014/752 E. - 2014/799 K.sayılı kararı kesin nitelikte olmayıp temyizi kabil karar niteliğinde olduğundan aynı mahkemenin 24.11.2014 tarih ve 2014/752-799 E-K sayılı temyiz talebinin reddine ilişkin ek kararının oybirliğiyle kaldırılmasına karar verildi. İşin esasına ilişkin temyiz itirazlarının incelenmesine geçildi.Alacaklının temyiz itirazlarının incelenmesinde;Tarafların karşılıklı iddia ve savunmalarına, dayandıkları belgelere, temyiz olunan kararda yazılı gerekçelere göre yerinde bulunmayan temyiz itirazlarının reddiyle usul ve kanuna uygun mahkeme kararının İİK'nun 366. ve HUMK'nun 438. maddeleri uyarınca (ONANMASINA), harç alınmasına yer olmadığına, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 09/04/2015 gününde oybirliğiyle karar verildi.
