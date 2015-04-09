@@ -1,0 +1,15 @@
+23. Ceza Dairesi 2015/1043 E. , 2015/498 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+Dolandırıcılık suçunun oluşabilmesi için; failin bir kimseyi, kandırabilecek nitelikte hileli davranışlarla hataya düşürüp, onun veya başkasının zararına, kendisine veya başkasına yarar sağlaması gerekmektedir. Hile nitelikli bir yalandır. Fail tarafından yapılan hileli davranış belli oranda ağır, yoğun ve ustaca olmalı, sergileniş açısından mağdurun inceleme olanağını ortadan kaldıracak nitelikte bir takım hareketler olmalıdır.
+Bu açıklamalar çerçevesinde somut olay değerlendirildiğinde ;
+Sanığın hizmetli olarak çalıştığı hastanede kendisini döner sermayede çalıştığını beyan ederek mağdurdan 21.01.2010 tarihinde 550 TL bıçak parası, 04.02.2010 tarihinde ise özel oda ücreti olarak 960TL alarak haksız yararlar sağlaması eylemlerinin "zincirleme dolandırıcılık" suçunu oluşturduğu iddia edilen somut olayda;
+1- Yargıtay C.G.K'nın 21.05.2002 tarih ve 95/252 sayılı kararı ile benzer diğer kararlarında açıklandığı üzere; mahkeme kararları gerekçeli olmalıdır. Gerekçe, hükmün dayanaklarının akla, hukuka ve dosya içeriğine uygun açıklamasıdır. Gerekçe, dosyadaki bilgi-belgelerin yerinde gösterildiğini gösterir biçimde geçerli, yeterli ve yasal olmalıdır. Bir hüküm CMK'nın 230. maddesinde de gösterildiği şekliyle sorun, gerekçe ve sonuç kısımlarından oluşmalı, gerekçede suçun yasal unsurları başta olmak üzere sabit ve muhakkak sayılan olaylar ve eğer kanıt başka olaylardan çıkarılmış ise bunlar gösterilmeli, cezanın kaldırılmasını, arttırılmasını, indirilmesini gerektiren hususlar açıklanmalı hangi kanıtlara neden itibar edildiği, hangilerinin geçersiz sayıldığı, "denetime olanak verecek şekilde" vurgulanmalıdır. Temyiz konusu mahkumiyet hükmünün gerekçesinde; CMK'nın 230/1. fıkrasının a, c ve d bentlerinde belirtilen hususlar denetime olanak verecek şekilde gösterilmeden karar verilmesi,
+Anayasa'nın 141, 5271 sayılı CMK'nın 34/1, 230 maddeleri ile 1412 sayılı CMUK'nın 308/7 maddeleri uyarınca, mahkeme kararlarının Yargıtay denetimine olanak verecek biçimde açık ve gerekçeli olması ve Yargıtay’ın bu işlevini yerine getirmesi için gerekçe bölümünde , mevcut delillerin tartışılması ve değerlendirilmesi, hükme esas alınan ve reddedilen delillerin açıkça gösterilmesi, ulaşılan kanaat ve delillerle sonuç arasında bağ kurulması gerektiği gözetilmeden gerekçesiz karar verilmesi,
+2- Kabule göre;
+TCK'nın 62 maddesine göre yapılan indirim sırasındaki hesap hatası nedeniyle, sonuç adli para cezasının 100TL yerine, 80 TL olarak belirlenmek suretiyle eksik cezaya hükmedilmesi,
+Bozmayı gerektirmiş, sanığn temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı Kanun'un 8/1. Maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, 1412 sayılı CMUK'nın 326/son maddesinin gözetilmesine, 09.04.2015 tarihinde oybirliğiyle karar verildi.
