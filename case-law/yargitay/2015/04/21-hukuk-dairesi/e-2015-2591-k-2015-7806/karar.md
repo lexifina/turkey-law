@@ -1,0 +1,20 @@
+21. Hukuk Dairesi 2015/2591 E. , 2015/7806 K.
+
+"İçtihat Metni"MAHKEMESİ :İş Mahkemesi
+
+Davacılar murisinin iş kazası sonucu ölümünden doğan maddi ve manevi tazminatın ödetilmesine karar verilmesini istemiştir.
+Mahkeme ilamında belirtildiği şekilde, isteğin kısmen kabulüne karar vermiştir.
+Hükmün, davacılar vekilince duruşmasız, davalılardan ... İnş. Taah. Ve Tur. Tic. Ltd. Şti., ..., ve Ic İçtaş İnş. San. Ve Tic. A.Ş. vekilince de duruşmalı olarak temyiz edilmesi üzerine temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi ... Kapuszuoğlu tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan ve temyiz konusu hükme ilişkin dava, Hukuk Usulü Muhakemeleri Kanununun 438. maddesinde sayılı ve sınırlı olarak gösterilen hallerden hiçbirine uymadığından Yargıtay incelemesinin duruşmalı olarak yapılmasına ilişkin isteğin reddine karar verildikten sonra işin gereği düşünüldü ve aşağıdaki karar tesbit edildi.
+K A R A R
+Dava, sigortalının iş kazası sonucunda vefatı nedeniyle yakınlarının manevi zararlarının giderilmesi istemine ilişkindir.
+Mahkemece istemlerin kısmen kabulüne karar verilmiştir.
+Dosyadaki kayıt ve belgelerden, her ne kadar Kurum tarafından yapılan tahkikat neticesinde düzelnenen rapor dosyada mevcut ise de mahkemece olaya ilişkin kusur raporu aldırılmadığı, yine temyiz eden bir kısım davalılar vekili tarafından davanın sigorta şirketine ihbarı talep edilmiş ise, davanın sigorta şirketine ihbar edilmemiş olduğu anlaşılmaktadır.
+İş kazalarında olay, İş Hukuku ve sosyal güvenlik ilkeleri çerçevesinde değerlendirilmeye tabi tutulmalıdır. İşverenin iş kazası sonucu meydana gelen zarar nedeniyle hukuki sorumluluğu yasa ve içtihatlarla belirlenmiş olan ayrık haller dışında ilke olarak iş aktinden doğan işçiyi gözetme ( koruma ) borcuna aykırılıktan kaynaklanan kusura dayalı sorumluluktur. İnsan yaşamının kutsallığı çerçevesinde işverenin işçilerin sağlığını ve güvenliğini sağlamak için gerekli olanı yapmak ve bu husustaki şartları sağlamak ve araçları noksansız bulundurmakla yükümlü olduğu İş Kanunu'nun 77. maddesinin açık buyruğudur.
+İş kazasından doğan tazminat davalarının özelliği gereği, İş Kanunu'nun 77. maddesinin öngördüğü koşulları göz önünde tutarak ve özellikle işverenin niteliğine göre, işyerinde uygulanması gereken İşçi Sağlığı ve İş Güvenliği Tüzüğü'nün ilgili maddelerini incelemek suretiyle, işverenin işyerinde alması gerekli önlemlerin neler olduğu, hangi önlemleri aldığı, hangi önlemleri almadığı, alınan önlemlere işçinin uyup uymadığı gibi hususlar ayrıntılı bir biçimde incelenmek suretiyle kusurun aidiyeti ve oranı hiçbir kuşku ve duraksamaya yer vermeyecek biçimde belirlenmelidir. (Hukuk Genel Kurulunun 16/06/2004 gün ve 2004/21-365 E.-369 K.sayılı kararı da aynı yöndedir )
+
+Somut olayda mahkemece, işinin ehli, tamamı iş güvenliği uzmanlarından oluşan kusur bilirkişi heyeti oluşturularak kusur oranlarının tespit ettirilmediği anlaşılmış olup, söz konusu hüküm, bu yönleri ile usul ve yasaya aykırıdır.
+Yapılacak iş, İş Kanununun 77. maddesi ile yönetmelik hükümleri göz önünde tutularak yöntemince iş güvenliği uzmanlarından oluşan 3 kişilik bilirkişi heyetinden oluşan bilirkişi kurulundan kusur raporu alınarak çıkacak sonuca göre bir karar verilmesinden ibarettir.
+Kabule göre de, davacılar lehine hükmedilen manevi tazminatlar fazla olduğu gibi, davacılar aleyhine reddedilen manevi tazminatların toplamı üzerinden tek bir red vekalet ücretine hükmetmek gerekirken ayrı ayrı red vekalet ücretlerine hükmedilmesi, talep edilmiş olmasına rağmen davanın sigorta şirketine ihbar edilememiş olması da hatalıdır.
+Mahkemece, bu maddi ve hukuki olgular dikkate alınmaksızın eksik inceleme ve araştırma ile yazılı şekilde karar verilmesi usul ve yasaya aykırı olduğundan bozmayı gerektirmektedir.
+O halde, temyiz eden tarafların bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ: Hükmün yukarıda açıklanan nedenlerle BOZULMASINA, bozma nedenine göre diğer temyiz itirazlarının incelenmesine şimdilik yer olmadığına, temyiz harcının istek halinde temyiz edenlere iadesine, 09/04/2015 gününde oybirliğiyle karar verildi.
