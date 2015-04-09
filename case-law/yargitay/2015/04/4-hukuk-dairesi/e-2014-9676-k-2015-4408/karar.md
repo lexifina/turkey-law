@@ -1,0 +1,10 @@
+4. Hukuk Dairesi 2014/9676 E. , 2015/4408 K.
+
+"İçtihat Metni"Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalılar ... ve diğerleri aleyhine 11/08/2010 gününde verilen dilekçe ile basın yoluyla kişilik haklarına saldırıdan dolayı manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne dair verilen 08/04/2014 günlü kararın Yargıtay’ca incelenmesi davalılar vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+1- Dosyadaki yazılara, kararın bozmaya uygun olmasına, delillerin değerlendirilmesinde bir isabetsizlik bulunmamasına göre davalılar ... ve ...'ün temyiz itirazları reddedilmelidir.
+2- Davalı ...'nun temyiz itirazlarına gelince; dava, yayın yoluyla kişilik haklarına saldırıdan dolayı uğranılan manevi zararın ödetilmesi istemine ilişkindir. Mahkemece, bozmaya uyularak istemin bir bölümü kabul edilmiş; karar, davalılar tarafından temyiz edilmiştir.
+5187 sayılı Basın Kanunu'nun 13. maddesinde süreli ve süresiz yayınlarda hukuki sorumlular düzenlenmiştir. Buna göre süreli yayınlarda eser sahibi ile yayın sahibi ve varsa temsilcisi, yayın sahibi tüzel kişi şirketse, anonim şirketlerde yönetim kurulu başkanı, diğer şirketlerde en üst yönetici, şirket ile birlikte müştereken ve müteselsilen sorumludur. Davalı ... yazı işleri müdürü olup, 5187 sayılı Kanun'un 13. maddesine göre hukuken sorumluluğu bulunmamaktadır.
+Şu durumda, davalı ... hakkındaki istemin husumet nedeni ile reddi yerine onun yönünden de istemin kısmen kabulüne karar verilmesi doğru olmamış, kararın bozulması gerekmiştir.
+SONUÇ: Temyiz olunan kararın yukarıda (2) sayılı bentte gösterilen nedenle davalı ... yararına BOZULMASINA, (1) sayılı bentte gösterilen nedenlerle davalılar ... ve ...'ün temyiz itirazlarının reddine ve davalı ...'ndan peşin alınan harcın istek halinde geri verilmesine 09/04/2015 gününde oybirliğiyle karar verildi.
