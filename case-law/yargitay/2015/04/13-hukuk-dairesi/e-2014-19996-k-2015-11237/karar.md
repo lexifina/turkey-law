@@ -1,0 +1,12 @@
+13. Hukuk Dairesi 2014/19996 E. , 2015/11237 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki itirazın iptali davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın reddine yönelik olarak verilen hükmün süresi içinde davacı avukatınca temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+KARAR
+Davacı, davalı ile aralarında hizmet sözleşmesi bulunduğunu, edimini ifa ettiğini, hizmet bedelinin ödenmediğini, alacağın tahsili için başlattığı icra takibine de itiraz edildiğini ileri sürerek itirazın iptalini istemiştir.
+Davalı, davanın reddini dilemiştir.
+Mahkemece, davacının davasının faiz alacağı yönünden reddine, icra inkar tazminatı talebinin reddine, ... İcra Müdürlüğünün 2013/ 503 esas sayılı dosyasında takip tarihinden itibaren asıl alacağın işletilecek faizin yasal faiz olduğunun tespitine karar verilmiş; hüküm, davacı tarafından temyiz edilmiştir.
+1-Dosyadaki yazılara, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere ve özellikle delillerin takdirinde bir isabetsizlik bulunmamasına göre davacının sair itirazlarının reddi gerekir.
+2-Davacı, davalı ile aralarında hizmet alımına ilişkin sözleşme olduğunu, hizmet bedelinin ödenmediğini, yapılan icra takibine de itiraz edildiğini ileri sürerek itirazın iptali istemiyle eldeki davayı açmıştır. Mahkemece, davacının davasının faiz alacağı yönünden reddine, icra inkar tazminatı talebinin reddine, ... İcra Müdürlüğünün 2013/ 503 esas sayılı dosyasında takip tarihinden itibaren asıl alacağın işletilecek faizin yasal faiz olduğunun tespitine karar verilmiştir. Davacı tacir olup, dava konusu alacak ticari işletmesi ile ilgili olduğundan davacı alacağın avans faizi ile tahsilini isteyebilir. Bu durumda mahkemece hükmedilen alacağa avans faiz yürütülecek şekilde karar verilmesi gerekirken yasal faiz uygulanmasına karar verilmesi usul ve yasaya aykırı olup, bozma nedenidir. Ne var ki bu yanlışlığın giderilmesi yeniden yargılama yapılmasını gerektirmediğinden hükmün düzeltilerek onanması HUMK'nun 438/7.maddesi gereğidir.
+SONUÇ:Yukarıda birinci bentte açıklanan nedenlerle davacının diğer temyiz itirazlarının reddine, ikinci bentte açıklanan nedenlerle hüküm fıkrasının üçüncü bendinde yer alan “yasal” kelimesinin hükümden çıkartılarak yerine “avans” kelimesinin yazılmasına, hükmün düzeltilmiş bu şekliyle ONANMASINA, peşin alınan 25,20 TL harcın istek halinde iadesine, 09/04/2015 gününde oybirliğiyle karar verildi.
