@@ -1,0 +1,13 @@
+13. Ceza Dairesi 2014/4822 E. , 2015/6644 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Karşılıksız yararlanma
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+CMK'nın 260/1. maddesine göre katılan sıfatını alabilecek surette suçtan zarar görmüş bulunanlar için kanun yolunun açık olduğu, müşteki kurumun şikayet dilekçesi ile sanığın cezalandırılmasını istediği, davaya katılma talebinde bulunduğu ve mahkemece verilen hükmü temyiz etmekle açıkça katılma iradesini ortaya koyduğu, Dairemizce de benimsenen Yargıtay Ceza Genel Kurulunun 19.10.2010 gün ve 2010/9-149 Esas, 2010/205 Karar sayılı kararında da belirtildiği üzere mağdurun katılan sıfatını alabilecek surette suçtan zarar gördüğü konusunda araştırma yapmayı gerektirecek bir tereddüt bulunmadığı görülmekle, CMK'nın 237/2. maddesi uyarınca suçtan zarar gören müşteki ...'ın davaya katılmasına ve vekilinin katılan vekili olarak kabul edilmesine karar verilmekle, katılan vekilinin temyizi üzerine yapılan incelemede;
+15.03.2013 tarihli celsede sanık müdafiine bilirkişi raporunun elden tebliğ edilmiş olması karşısında tebliğnamede bozma isteyen 1 numaralı düşünceye iştirak edilmemiştir.
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre; suçun sanık tarafından işlendiğini kabulde ve nitelendirmede usul ve yasaya aykırılık bulunmadığı anlaşılmış, diğer temyiz itirazları da yerinde görülmemiştir.
+Ancak;
+Ceza Genel Kurulunun 07.02.2012 gün ve 397-25 sayılı kararında da belirtildiği üzere; katılan lehine vekalet ücretine hükmedilmesi için, ceza davasının mahkumiyetle sonuçlanması ve katılanın kendisini hukuki yardımından yararlandığı bir vekille temsil ettirmesi yeterli olup ayrıca vekilin duruşmaları takip etmesi zorunluluğu bulunmadığı gözetilmeden, maktu vekalet ücreti yerine dilekçe yazım ücretine hükmolunması,
+Bozmayı gerektirmiş, katılan ... vekili ve sanık ...'ın temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün açıklanan nedenle tebliğnameye uygun olarak BOZULMASINA, bozma nedeni yeniden yargılama yapılmasını gerektirmediğinden, 5320 sayılı Yasanın 8/1. maddesi yollamasıyla 1412 sayılı CMUK'un 322. maddesinin verdiği yetkiye dayanılarak, hüküm fıkrasından "Avukatlık Asgari Ücret Tarifesine göre 245 TL dilekçe yazma ücretinin katılan dareye verilmesine" ilişkin bölümün çıkarılarak, yerine "1.320,00 TL. vekalet ücretinin sanıktan alınarak katılan kuruma verilmesine" cümlesinin eklenmesi suretiyle, diğer yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 09.04.2015 tarihinde oybirliği ile karar verildi.
