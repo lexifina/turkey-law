@@ -1,0 +1,9 @@
+14. Hukuk Dairesi 2015/5586 E. , 2015/3881 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+K A R A R
+
+Dava, 6831 sayılı Orman Kanununun 112. ve devamı maddelerine göre tazminat isteğine ilişkindir.
+2797 sayılı Yargıtay Kanununa 6572 sayılı Kanunun 27. maddesi ile eklenen Geçici 14. maddesi gereğince Yargıtay Birinci Başkanlık Kurulunun Hukuk Dairelerinin işbölümünü düzenleyen 19.01.2015 tarihli ve 2015/8 sayılı Kararına göre ve davanın açıklanan niteliği itibariyle temyiz inceleme görevi Yargıtay 4. Hukuk Dairesine ait bulunmaktadır.
+SONUÇ: Yukarıda açıklanan nedenlerle, dosyanın ilgisi yönünden Yargıtay 4. Hukuk Dairesi Başkanlığına GÖNDERİLMESİNE, 10.04.2015 tarihinde oybirliğiyle karar verildi.
