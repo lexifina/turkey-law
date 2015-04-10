@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2015/4225 E. , 2015/9965 K.
+
+"İçtihat Metni"Kasten yaralama ve 6136 sayılı Kanuna muhalefet suçlarından sanık ....'ın yapılan yargılanması sırasında; Kahta Asliye Ceza Mahkemesiyle ... Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve ... Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen .... Ağır Ceza Mahkemesinin 30/04/2014 gün ve 2014/136 E. 2014/133 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 10/04/2015 tarihinde oybirliğiyle karar verildi.
