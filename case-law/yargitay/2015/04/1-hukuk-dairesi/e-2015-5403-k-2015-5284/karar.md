@@ -1,0 +1,11 @@
+1. Hukuk Dairesi 2015/5403 E. , 2015/5284 K.
+
+"İçtihat Metni"MAHKEMESİ : ADİLCEVAZ ASLİYE HUKUK MAHKEMESİ
+TARİHİ : 13/01/2015
+NUMARASI : 2013/136-2015/7
+
+-KARAR-
+
+Mahkeme kararındaki nitelendirmeye göre dava; muhtesatın aidiyetinin tespiti istemine ilişkindir
+Yargıtay Birinci Başkanlık Kurulunun 19.01.2015 tarih ve 8 sayılı kararı ile aynen kabul edilen ve 22.01.2015 günü Resmi Gazetede yayımlanarak 02.02.2015 tarihinde yürürlüğe giren hukuk dairelerine ilişkin işbölümü uyarınca temyiz incelemesi Yargıtay 8. Hukuk Dairesine ait bulunmaktadır.
+Hal böyle olunca, yukarıda açıklanan nedenlerle, dosyanın ilgisi yönünden anılan Daire Başkanlığına GÖNDERİLMESİNE,10.04.2015 tarihinde oybirliğiyle karar verildi.
