@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2014/12698 E. , 2015/6307 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm : CMK'nın 231/11. maddesi gereğince hükmün açıklanması ile, TCK' nın 85/1, 62/1. maddeleri uyarınca mahkumiyet
+
+Taksirle öldürme suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Taksirle öldürme suçundan sanık hakkında yapılan yargılama sonucunda, 5237 sayılı Türk Ceza Kanunu'nun 85/1, 62. maddeleri gereğince 1 yıl 8 ay hapis cezası ile cezalandırılmasına, 5271 sayılı Ceza Muhakemesi Kanunu'nun 231/5. maddesi gereğince sanık hakkındaki hükmün açıklanmasının geri bırakılmasına, aynı maddenin 8. fıkrası uyarınca 5 yıllık denetim süresine tâbi tutulmasına dair ...Asliye Ceza Mahkemesinin 24/03/2010 tarihli ve 2008/08 esas, 2010/29 sayılı ve 11.05.2011 tarihinde kesinleşen kararını müteakip sanığın deneme süresi içerisinde 20/09/2011 tarihinde kamu görevlisine karşı görevinden dolayı alanen hakaret suçunu işlediği ve ... Asliye Ceza Mahkemesi’nin bu suçtan hapisten çevrilme 7.080 TL adli para cezası ile sanığın mahkumiyetine karar verdiği ve hükmün 13/05/2013 tarihinde kesinleştiği ve ihbar üzerine duruşma açılarak önceki hükmün 5271 sayılı Ceza Muhakemesi Kanunu'nun 231/11. maddesi gereğince açıklanmasına dair aynı Mahkemenin 18/07/2013 tarihli ve 2013/35 esas, 2013/62 sayılı kararını kapsayan dosya incelendi:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafiinin, kusura ve hakkında TCK'nın 50, 51. maddelerinin uygulanması gerektiğine ilişkin temyiz itirazlarının reddiyle, hükmün isteme uygun olarak ONANMASINA, 10.04.2015 tarihinde oybirliğiyle karar verildi.
