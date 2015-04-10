@@ -1,0 +1,10 @@
+12. Hukuk Dairesi 2015/9662 E. , 2015/9310 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki borçlu tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+Alacaklı tarafından genel haciz yoluyla başlatılan takibe karşı borçlu ... Taahüt. Ve Tic. Ltd. Şti. icra mahkemesine başvurusunda; iflas erteleme davasında verilen tedbir ara kararı nedeniyle takibin iptalini talep etmiş, mahkemece, takibin tedbir kararından sonra 13/01/2015 tarihinde yapıldığı ve aynı tarihte ihtiyati haczin uygulanarak menkul haczinin gerçekleştiği, ihtiyati haciz kararı ve haciz işlemleri takip işlemi olmadığından ve tedbir ara kararında bu husus belirtildiğinden şikayetin reddine karar verildiği görülmüştür. .
+Kocaeli Asliye Ticaret Mahkemesinin 18.09.2014 tarih ve 2014/766 Esas sayılı ihtiyati tedbir kararının (A) fıkrasında; davacı borçlu aleyhine 6183 sayılı Kanuna dayalı yapılan takipler de dahil olmak üzere hiç bir takip yapılmamasına ve evvelce başlamış takiplerin durmasına karar verildiği görülmektedir.
+Somut olayda alacaklı tarafından borçlu hakkında Kocaeli Asliye Ticaret Mahkemesi'nin 2015/31 D.iş esas, 2015/31 sayılı ihtiyati haciz kararı alındıktan sonra, aynı gün (13.01.2015 tarihinde) esas takibe geçildiği, dolayısıyla şikayete konu takibin ihtiyati tedbir kararından (18.09.2014 tarihinden) sonra 13.01.2015 tarihinde başlatıldığı görülmektedir.
+O halde mahkemece şikayetin kabulü ile takibin iptaline karar verilmesi gerekirken yazılı gerekçe ile istemin reddi yönünde hüküm tesisi isabetsizdir.
+SONUÇ : Borçlunun temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 10.04.2015 gününde oybirliğiyle karar verildi.
