@@ -1,0 +1,8 @@
+16. Hukuk Dairesi 2014/12742 E. , 2015/3789 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında ... Köyü çalışma alanında bulunan 122 ada 7, 13 ve 14 parsel sayılı 718.79, 12.972.30, 431.54 metrekare yüzölçümündeki taşınmazlar Asliye Hukuk Mahkemesinde dava konusu olduğundan söz edilerek malik haneleri açık bırakılmak suretiyle tespit edilmiştir. Davacı ..., tarafından davalı ... mirasçıları aleyhine Asliye Hukuk Mahkemesinde açılan müdahalenin men'i ve tescil davası davaya konu olan parseller hakkında tutanak düzenlenmiş olması nedeniyle Kadastro Mahkemesine aktarılmıştır. Yargılama sırasında ... ve ..., taşınmazların ortak murisleri ...'dan intikal ettiği iddiası ile davacı yanında davaya katılmışlardır. Kadastro Mahkemesinde, çekişmeli parsel tutanakları ile aktarılan dava dosyası birleştirilerek yapılan yargılama sonunda davacı ve müdahil davacıların davasının kabulü ile dava konusu 122 ada 7, 13 ve 14 sayılı parsellerin kök muris ...'ın veraset ilamında gösterilen mirasçıları adına payları oranında tesciline karar verilmiş; hüküm, davalı ... mirasçıları vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı bakiye nispi temyiz karar harcının temyiz edenlerden alınmasına,
+10.04.2015 gününde oybirliği ile karar verildi.
