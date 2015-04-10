@@ -1,0 +1,14 @@
+14. Hukuk Dairesi 2015/2047 E. , 2015/3899 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Davacı vekili tarafından, 16.11.2013 gününde verilen dilekçe ile mirasçılık belgesi istenmesi üzerine yapılan duruşma sonunda; davanın reddine dair verilen 19.12.2014 günlü hükmün Yargıtayca incelenmesi davacı tarafından istenilmekle süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+_ K A R A R _
+Dava, mirasçılık belgesi verilmesi isteğine ilişkindir.
+Mahkemece, davacının mirasçılık ilişkilerini ispatlayamadığı gerekçesiyle davanın reddine karar verilmiştir.
+TMK'nın 29. maddesinde; bir kimsenin sağ veya ölü olduğunu veya belirli bir zamanda ya da başka bir kimsenin ölümünde sağ bulunduğunu ileri süren kimsenin iddiasını ispat etmek zorunda olduğu, 30. maddesinde de doğum ve ölümün öncelikle nüfus sicilindeki kayıtlarla, nüfus sicilinde bir kayıt yoksa veya bulunan kaydın doğru olmadığı anlaşılırsa her türlü delille kanıtlanabileceği belirtilmiştir.
+Somut olaya gelince; davacı muris ...'ın mirasçılarından olduğunu, ...'ın vefat ettiğini, geriye kızı ...'i bıraktığını, murisin kızı 01.07.1839 doğumlu ...'nın 1883 doğumlu oğlu ...'in kızı 1905 doğumlu ...'ın davacının annesi olduğunu belirterek mirasçılık belgesi verilmesini istemiş, delil olarak da nüfus kayıtlarına, ... Asliye Hukuk Mahkemesinin 1962/285 Esas, 1973/14 Karar sayılı dosyasına, cilt no 29, sayfa no 10 ve sıra no 134'te kayıtlı tapu kaydı ile tanık beyanlarına dayanmıştır. Nüfus kayıtları ve veraset ilamlarından davacının annesi ...'ın babasının ..., onun da annesinin ... kızı ... olduğu ve muris ...'a ait olduğu ileri sürülen tapu kaydında da ... oğullarından ...in ... ölünce evlatları ...'yı bıraktığı, yine ...'nın oğlu ...'in ölmesi ile eşi ... ve evlatları ...'yı bıraktığının yazıldığı, yine kolluk tarafından bildirilen tanıklar ve davacı tanıklarının beyanından davacının murisi ...'ın çocuklarının ... olduğu anlaşılmaktadır.
+
+Buna göre, mahkemece öncelikle muris adına kayıtlı olduğu bildirilen taşınmazların tapu kayıtları ile tapulama tutanakları ile dayanak belgeleri, ... Asliye Hukuk Mahkemesinin 1962/285 Esas, 1973/14 Karar sayılı kararında yazılı Rebiülahir ... tarih ve ... sayılı tapu kaydı ile cilt no ..., sayfa no ... ve sıra no 134'te kayıtlı tapunun dosyasına getirtilip tapu kayıtlarındaki intikal tablosu ile tanık beyanları birlikte incelenmeli, mirasçılığın her türlü delille kanıtlanabileceği gözetilerek tapu kayıt maliki ... ile davacılar arasında ırsi bağ olup olmadığı tespit edilerek sonucuna göre bir hüküm kurulmalıdır.
+Eksik inceleme yazılı şekilde hüküm kurulması doğru görülmemiş, bu sebeple kararın bozulması gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle temyiz olunan kararın BOZULMASINA, peşin yatırılan harcın istek halinde yatırana iadesine, 10.04.2015 tarihinde oybirliği ile karar veridi.
