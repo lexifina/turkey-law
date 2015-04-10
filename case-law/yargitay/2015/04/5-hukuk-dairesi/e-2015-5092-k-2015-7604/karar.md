@@ -1,0 +1,13 @@
+5. Hukuk Dairesi 2015/5092 E. , 2015/7604 K.
+
+"İçtihat Metni"MAHKEMESİ : Büyükçekmece 3. Asliye Hukuk Mahkemesi
+TARİHİ : 19/12/2013
+NUMARASI : 2013/100-2013/712
+
+Taraflar arasındaki imar uygulaması sırasında bedele dönüştürülen davacı payına takdir edilen karşılığın arttırılması davasının kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca ONANMASI hakkında Daireden çıkan kararı kapsayan 11.11.2014 gün ve 2014/11720 Esas - 2014/25691 Karar sayılı ilama karşı davalı idare vekilince verilen dilekçe ile karar düzeltilmesi istenilmiş olmakla, dosyadaki belgeler okunup gereği konuşulup düşünüldü:
+
+-K A R A R-
+Dava, imar uygulaması sırasında bedele dönüştürülen davacı payına takdir edilen karşılığın arttırılması istemine ilişkindir.
+Mahkemece, verilen karar davalı idare vekilinin temyizi üzerine Dairemizce Onanmış, bu karara karşı davalı idare vekilince karar düzeltme talebinde bulunulmuş ise de;
+Davalı idare vekili 09.04.2015 havale tarihli dilekçesi ile karar düzeltme talebinden feragat ettiğini bildirmiştir.
+Vaki feragat nedeniyle davalı idare vekilinin karar düzeltme dilekçesinin REDDİNE, peşin alınan karar düzeltme harcının istenildiğinde iadesine, 10.04.2015 gününde oybirliğiyle karar verildi.
