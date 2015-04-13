@@ -1,0 +1,7 @@
+12. Hukuk Dairesi 2015/130 E. , 2015/9617 K.
+
+"İçtihat Metni"MAHKEMESİ:İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki borçlu tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+Alacaklı tarafından bonoya dayalı olarak kambiyo senetlerine özgü haciz yoluyla icra takibine başlandığı, örnek 10 numaralı ödeme emrinin tebliği üzerine borçlu ...'ın yasal sürede icra mahkemesine yaptığı başvuruda; borca ve imzaya itiraz ederek takibin durdurulması ve iptalini talep ettiği mahkemece borca itiraz nedenleri incelenerek davanın reddine karar verildiği görülmektedir.Borçlunun yasal süresi içinde icra mahkemesine yaptığı başvuruda borca itirazlarının yanında ayrıca imzayada itiraz ettiği anlaşıldığından mahkemece imza itirazına ilişkin değerlendirme yapılmadan karar verilmesi doğru değildir.O halde mahkemece imza itirazının da esası incelenerek oluşacak sonuca göre karar verilmesi gerekirken eksik inceleme ile karar verilmesi isabetsizdir.
+SONUÇ:Borçlunun temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK'nun 428. maddeleri uyarınca (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 13.04.2015 gününde oybirliğiyle karar verildi.
