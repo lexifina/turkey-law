@@ -1,0 +1,18 @@
+14. Hukuk Dairesi 2015/2207 E. , 2015/3974 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Davacı vekili tarafından, 11.04.2014 gününde verilen dilekçe ile mirasçılık belgesi verilmesi istenmesi üzerine yapılan duruşma sonunda; davanın kabulüne dair verilen 25.04.2014 günlü hükmün Yargıtayca incelenmesi davacı ... vekili tarafından istenilmekle süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya ve içerisindeki bütün evrak incelenerek gereği düşünüldü:
+
+K A R A R
+Dava, mirasçılık belgesi verilmesine ilişkindir.
+Davacı ..., murisi (babası) ...'un 21.12.2013 tarihinde öldüğünü, diğer mirasçıların tamamının mirası reddettiklerini, bu nedenle muris ...'un tek mirasçısı olarak davacının mirasçı olduğunu gösterecek şekilde mirasçılık belgesi verilmesini istemiştir.
+Mahkemece, davanın kabulü ile muris ...'un mirası (20) pay kabul edilerek; (5) payının murisin eşi ...'a, (3) payının murisin kızı ...'a, (3) payının murisin oğlu ...'a, (3) payının murisin kızı ...'a, (3) payının murisin kızı ...'a, (3) Payının murisin oğlu ...'a aidiyetine, ...'un murisleri olan babaları ...'un mirasını reddetmeleri hususunun terekenin paylaşımı sırasında gözönünde bulundurulmasına karar verilmiştir.
+Hükmü davacı vekili, mirasçılık belgesinde mirası reddedenlerin miras paylarının davacı mirasçıya intikal şeklinin kararda gösterilmesi gerektiği belirterek temyiz etmiştir.
+Mirasçılık belgesi verilmesi hususu Türk Medeni Kanunu'nun 598. maddesinde düzenlenmiştir. Mirasçılık belgesi, aksi ispat edilinceye kadar adına düzenlenmiş bulunan kişi ve kişilerin mirasçılığı lehine bir karine
+
+oluşturur. Bu belge; muris mirasçıları arasındaki irs (soy) ilişkisini göstermesi yanında mirasın (terekenin) mirasçılara intikalini de sağlayıcı bir işleve sahiptir. Bu nedenlerle; mirası reddeden (TMK m. 605/1) mirasçı veya mirasçılar varsa düzenlenecek mirasçılık belgesinde, mirasçılık sıfatına sahip olan kişi veya kişiler ile miras paylarının gösterilmesi ve mirası ret durumuna işaret edilmekle yetinilmemesi; mirası ret nedeniyle, mirasçılık sıfatını kaybedenlerin ve bunların payının akıbetinin (kime kalacağının)'da gösterilmesi gerekir. Bu bakımdan; verilen mirasçılık belgesinde yasal mirasçılar ile bunların miras paylarının gösterilmesi yerinde ise de; “mirası reddin hukuki sonuçlarının terekenin paylaştırılmasında dikkate alınmasına" şeklindeki kabul hatalı olmuştur.
+TMK'nın 611 maddesi" ndeki "Yasal mirasçılardan biri mirası reddederse onun payı, miras açıldığı zaman kendisi sağ değilmiş gibi hak sahiplerine geçer" hükmü uyarınca; mirası reddedenlerin miras paylarının diğer mirasçılara intikal şeklinin kararda gösterilmesi gerekir. Bu hüküm karşısında, mirası reddeden mirasçılardan ...'un miras payı tamamen mirası reddetmeyen davacı ...'a geçmiş olacaktır.
+Sonuç olarak mahkemece, temyize konu kararda olduğu şekilde ret durumu yokmuş gibi yasal mirasçılar ve miras payları gösterildikten ve mirası reddeden mirasçılar işaret edildikten sonra; mirası reddeden mirasçılar gözönüne alındığında mahkemece “yasal mirasçılar ...'un mirası ret durumu nedeniyle muris ...'un yasal mirasçısı sıfatını kaybetmiş oldukları ve bunların miras payının davacı ...'a intikal etmiş olduğu; böylece muris ...'un mirasının tamamı (1) pay kabul edilerek (1) payının davacı kızı ...'a intikal edeceğinin belirtilmesine” şeklinde karar oluşturulmalıdır.
+Mahkemece, belirtilen hususlar gözetilmeden yazılı şekilde hüküm kurulması doğru görülmemiş, bu sebeple kararın bozulması gerekmiştir.
+SONUÇ : Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA, peşin yatırılan harcın istek halinde yatırana iadesine, 13.04.2015 tarihinde oybirliği karar verildi.
