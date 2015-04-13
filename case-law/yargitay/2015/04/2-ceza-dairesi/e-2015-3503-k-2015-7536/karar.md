@@ -1,0 +1,8 @@
+2. Ceza Dairesi 2015/3503 E. , 2015/7536 K.
+
+"İçtihat Metni"MAHKEMESİ : Asliye Ceza Mahkemesi
+SUÇ : Karşılıksız yararlanma
+
+Dosya incelenerek gereği düşünüldü;
+02.07.2012 tarihinde kabul edilip 28344 sayılı Resmi Gazete'de yayımlanan ve 05.07.2012 tarihinde yürürlüğe giren 6352 sayılı Kanun'un geçici 2. maddesinin 1. ve 2. fıkrası hükümleri birlikte ele alınıp değerlendirildiğinde "yapılan değişiklikle amaçlananın bu kapsam dâhilindeki suçlar bakımından kurum zararının ödenmesi halinde, olayın sanık ya da sanıkları hakkında ceza verilmesine yer olmadığı karar verilerek işin esasına girilmesinin önlenmesi" olduğu değerlendirilip, katılan kurumun cezasız ve vergisiz gerçek zararı konusunda uzman bir bilirkişiye hesaplattırılıp kesin olarak tespit ettirilmesi, ayrıca katılan kurumun 11.11.2011 tarihli yazısında sanığın kısmi ödeme yaptığının belirtildiği görülmekle, katılan kurumdan yapılan kısmi ödeme miktarının sorulması, sanığa "bilirkişinin hesapladığı kurum zararından varsa kısmi ödeme miktarı çıkarıldıktan sonra kalan zararı gidermesi durumunda 6352 sayılı Kanun'un geçici 2. maddesi gereğince hakkında ceza verilmesine yer olmadığına karar verileceğine" ilişkin ödenmesi gereken zarar miktarını açıkça içeren bir bildirimde bulunulduktan sonra yasal sürenin geçmesi nedeni ile sanığa makul bir süre de tanınıp bu süre beklenilerek sonucuna göre sanığın hukuki durumunun takdir ve tayininin gerekli olduğunun gözetilmemesi,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan diğer yönleri incelenmeyen hükmün 1412 sayılı CMUK'nın 321. maddesi uyarınca bu sebepten dolayı istem gibi BOZULMASINA, 13/04/2015 gününde oybirliğiyle karar verildi.
