@@ -1,0 +1,19 @@
+17. Hukuk Dairesi 2015/4211 E. , 2015/5852 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+D
+Taraflar arasındaki tasarrufun iptali davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı mahkemenin görevsizliğine dair verilen hükmün süresi içinde davacı vekili tarafından temyiz edilmesi üzerine dosya incelendi gereği düşünüldü:
+-K A R A R-
+Davacı Mehmet vekili, davalı borçlu . ve .aleyhine icra takibi yaptıklarını, borcu karşılayacak malı bulunamadığını ileri sürerek borçluların, dava konusu taşınmazlarını diğer davalılara satışına ilişkin tasarrufların iptalini talep etmiştir.
+Davalılar Kerim ve Kemal vekili davanın reddini savunmuşlardır.
+Diğer davalılara usulüne uygun davetiye tebliğine rağmen duruşmalara gelmemiş ve davaya cevap vermemiştir.
+Mahkemece, davanın istihkak davası niteliğinde olduğu bu nedenle de icra hukuk mahkemesinde bakılması gerektiği gerekçesi ile mahkemenin görevsizliğine karar verilmiş; hüküm, davacı vekili tarafından temyiz edilmiştir.
+Dava, İİK.277 ve devamı maddelerine dayanılarak açılmış tasarrufun iptali istemine ilişkindir.
+İcra ve İflas Kanununun 277 ve izleyen maddelerinde düzenlenen tasarrufun iptali davalarında amaç, borçlunun haciz ya da iflasından önce yaptığı ve aslında geçerli olan bazı tasarrufların geçersiz ya da "iyiniyet kurallarına aykırılık" nedeniyle alacaklıya karşı sonuçsuz kalmasını ve dolayısıyla o mal üzerinden cebri icraya devamla alacağın tahsilini sağlamaktır.
+Davacı, iptal davası sabit olduğu takdirde, tasarruf konusu mal üzerinde cebri icra yolu ile hakkını almak yetkisini elde eder ve tasarruf konusu taşınmaz mal ise
+.
+davalı, üçüncü şahıs üzerindeki kaydın düzeltilmesine gerek olmadan o taşınmazın haciz ve satışını isteyebilir (İİK.md.283/1). Bu yasal nedenle iptal davası, alacaklıya alacağını tahsil olanağını sağlayan, nisbi nitelikte yasadan doğan bir dava olup tasarrufa konu malların aynı ile ilgili değildir.
+İcra ve İflas Kanununu 282. maddesi gereğince iptal davaları borçlu ve borçlu ile hukuki muamelede bulunan veya borçlu tarafından kendilerine ödeme yapılan kimseler ile bunların mirasçıları aleyhine açılır. Ayrıca, kötüniyetli üçüncü şahıslar hakkında da iptal davası açılabilir.
+Borçlunun aciz ya da iflasından önce yaptığı iptale tabi tasarrufları, üç grup altında ve İİK.nın 278, 279 ve 280. maddelerinde düzenlenmiştir. Ancak, bu maddelerde iptal edilebilecek bütün tasarruflar, sınırlı olarak sayılmış değildir. Kanun, iptale tabi bazı tasarruflar için genel bir tanımlama yaparak hangi tasarrufların iptale tabi olduğu hususunun tayinini hakimin takdirine bırakmıştır (İİK.md.281). Bu yasal nedenle de davacı tarafından İİK.nun 278, 279 ve 280.maddelerden birine dayanılmış olsa dahi mahkeme bununla bağlı olmayıp diğer maddelerden birine göre iptal kararı verebilir (Y.H.G.K.25.11.1987 Tarih, 1987/15-380 Esas ve 1987/872 Karar sayılı ilamı). Genelde, borçlunun iptal edilebilecek tasarrufları, alacaklılarından mal kaçırılmasına yönelik olarak yapılan ivazsız veya aciz halinde yapılan tasarruflar ile alacaklılarına zarar verme kastıyla yapılan tasarruflardır.
+Somut olaya dönüldüğünde, davacı taraf davalı borçlulara kefil olmuş ve onların ödememeleri nedeniyle borcu ödemiştir. Bundan sonra da alacaklı konumuna geçerek alacağını tahsil amacıyla borçluların yaptığı tasarrufların iptalini istemiştir. Bu hale göre dava, tasarrufun iptali davası olup genel mahkemelerde görülmesi gerektiğinden mahkemece yargılamaya devam edilerek davanın şartlarının araştırılması ve sonucuna göre bir karar verilmesi yerine yazılı şekilde görevsizlik kararı verilmesi isabetli değildir.
+SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA, peşin alınan harcın istek halinde temyiz eden davacıya geri verilmesine 13/04/2015 tarihinde karar düzeltme yolu kapalı olmak üzere oybirliği ile karar verildi.
