@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2015/1771 E. , 2015/6347 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Dava : 466 sayılı Kanun gereğince tazminat
+Hüküm : Davanın Reddi
+
+Davacının tazminat talebinin reddine ilişkin hüküm, davacı vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+1 Haziran 2005 tarihinde yürürlüğe giren 5320 sayılı Ceza Muhakemesi Kanununun Yürürlük ve Uygulama Şekli Hakkındaki Kanunun 18. maddesi ile 07.05.1964 gün ve 466 sayılı Kanun Dışı Yakalanan veya Tutuklanan Kimselere Tazminat Verilmesi Hakkındaki Kanun yürürlükten kaldırılmış, 5271 sayılı CMK'nın Yedinci Bölümünde, Koruma Tedbirleri Nedeniyle Tazminat ana başlığı altında, 141 ilâ 144. maddelerinde, tazminat isteme koşulları ve sonuçları yeniden kapsamlı bir şekilde düzenlenmiş ise de; 5320 sayılı Kanunun 6/2. maddesindeki Ceza Muhakemesi Kanununun 141 ilâ 144. madde hükümlerinin 1 Haziran 2005 tarihinden itibaren yapılan işlemler hakkında uygulanacağı bu tarihten önceki işlemler hakkında ise, 07.05.1964 tarihli ve 466 sayılı Kanun Dışı Yakalanan veya Tutuklanan Kimselere Tazminat Verilmesi Hakkında Kanun hükümlerinin uygulanmasına devam olunacağının belirtilmiş olması karşısında, tazminat istemi hakkında 466 sayılı Kanun hükümleri esas alınarak karar verilmesi yerine, tutuklama işleminin yapıldığı tarihte yürürlükte olmayan 5271 sayılı CMK'nın 142/1. maddesi gereğince davanın süre yönünden reddine karar verilmesi sonucu etkili görülmediğinden bozma nedeni yapılmamıştır.
+Bozma ilamına uyularak yapılan incelemeye, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, davacı vekilinin temyiz itirazlarının reddiyle, hükmün isteme uygun olarak ONANMASINA, 13.04.2015 tarihinde oybirliğiyle karar verildi.
