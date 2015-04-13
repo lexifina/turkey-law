@@ -1,0 +1,14 @@
+23. Ceza Dairesi 2015/2070 E. , 2015/531 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Nitelikli dolandırıcılık
+HÜKÜM : Beraat
+
+Dosya incelenerek gereği düşünüldü:
+Dolandırıcılık suçunun oluşabilmesi için; failin bir kimseyi, kandırabilecek nitelikte hileli davranışlarla hataya düşürüp, onun veya başkasının zararına, kendisine veya başkasına yarar sağlaması gerekmektedir. Hile nitelikli bir yalandır. Fail tarafından yapılan hileli davranış belli oranda ağır, yoğun ve ustaca olmalı, sergileniş açısından mağdurun inceleme olanağını ortadan kaldıracak nitelikte bir takım hareketler olmalıdır.
+TCK'nın 158/1-e bendinde belirtilen, kamu kurum ve kuruluşlarının zararına olarak dolandırıcılık suçunun işlenmesi, nitelikli hal kabul edilmiştir. Hangi kurum ve kuruluşların, kamusal nitelik taşıdığı, o kurumun kadro bakımından bağlı olduğu durumu düzenleyen mevzuata göre belirlenir. Bu nitelikli halin oluşması için, eylemin kamu kurum ve kuruluşlarının mal varlığına zarar vermek amacıyla işlenmesi gerekir.
+Zarar vermek, kamu kurum ve kuruluşlarından hakkı olmayan bir parayı almak ya da bir borcu geri vermemek şeklinde olabilir. Bu suçun zarar göreni kamu kurum ve kuruluşunun tüzel kişiliğidir. Kamu kurum ve kuruluşlarının zarar görmesi söz konusu değilse bu suç oluşmayacaktır. Dolandırıcılık suçunun kamu yararına çalışan hayır kurumlarının zararına işlenmesi madde kapsamında değildir.
+Bu açıklamalar çerçevesinde somut olay değerlendirildiğinde ;
+Sanık ...’in gebeliği sebebiyle muayene olmak için 07/10/2009 tarihinde ... Özel Hastanesi’ne 08/10/2009 tarihinde ise ... Sağlık Ocağı’na, eltisi olan şüpheli ... ile birlikte gittiği ve burada eltisi ...’ye ait sağlık karnesi ile muayene olmak suretiyle kurumu zarara uğrattıkları ve böylece iştirak halinde nitelikli dolandırıcılık suçunu işlediklerinin iddia edildiği olayda,
+Sanık ...’in ...’ye ait sağlık karnesi üzerinde bulunan fotoğraf ve kimlik bilgileri üzerinde herhangi bir tahrifat yapmadan hastaneye müracaat ederek belgeyi görevlilere ibraz ettiği, muayene için gelen kişilerin ibraz ettiği belgedeki kişi olup olmadığını denetleme görevi bulunan hastane görevlilerinin de muayene edilen kişinin karne sahibi olmadığını ilk bakışta anlayabilecekleri, sanığın bu durumun denetlenmesi imkanını ortadan kaldırıcı bir davranışının bulunmadığı, dolayısıyla dolandırıcılık suçunun aldatıcılık unsurunun da gerçekleşmediği anlaşılmakla; sanıklara atılı dolandırıcılık suçunun yasal unsurlarının oluşmadığı anlaşılmakla,
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, katılan vekilinin yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA, 13.04.2015 tarihinde oybirliğiyle karar verildi.
