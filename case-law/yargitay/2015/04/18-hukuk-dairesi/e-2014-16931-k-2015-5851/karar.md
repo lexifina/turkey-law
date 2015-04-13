@@ -1,0 +1,8 @@
+18. Hukuk Dairesi 2014/16931 E. , 2015/5851 K.
+
+"İçtihat Metni"Davacı ... ile davalı ... aralarındaki... Köyü 117 ada 5 parsel sayılı taşınmazın kamulaştırma bedelinin tespiti ve idare adına tescili davasına dair ... Asliye Hukuk Mahkemesinden verilen 30.05.2013 günlü ve 2012/539-2013/462 sayılı hükmün bozulması hakkında Dairece verilen 28.04.2014 günlü ve 2014/5398-7741 sayılı ilama karşı davalı vekili tarafından karar düzeltme isteminde bulunulmuştur.
+Bu isteğin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+Davalı vekilinin karar düzeltme istemi üzerine dosyanın yeniden incelenmesi sonucunda; Mahkemece verilen kararın sadece davalı vekilince temyiz edilmesi nedeniyle bu durumun göz önüne alınıp bozma öncesi belirlenen bedelin davalı lehine kazanılmış hak oluşturduğu hususunun da bozma ilamında belirtilmesi gerektiği bu kez yapılan incelemeden anlaşıldığından, davalı vekilinin karar düzeltme isteminin bu nedenle kabulü ile Dairemizin 28.04.2014 gün ve 2014/5398-7741 sayılı bozma ilamına son paragraf olarak “Mahkemece, yukarıda belirtilen hususlarda bilirkişi kurulundan ek rapor alınıp hükmün sadece davalı vekilince temyiz edildiği ve mahkemece belirlenen toplam kamulaştırma bedelinin davalı lehine usulü kazanılmış hak oluşturduğu hususu da gözetilmek suretiyle bir karar verilmelidir.” cümlesi yazılmak suretiyle ilamın bu şekilde düzeltilmesine, ilamdaki diğer hususların aynen muhafazasına, karar düzeltme harcının istek halinde düzeltme isteyene iadesine, 13.04.2015 gününde oybirliğiyle karar verildi.
