@@ -1,0 +1,8 @@
+15. Ceza Dairesi 2015/4965 E. , 2015/23467 K.
+
+"İçtihat Metni"
+Mala zarar verme suçundan sanık ...'un, 5237 sayılı Türk Ceza Kanunu'nun 151/1. 62, 52. maddeleri uyarınca 2,000,00 adli para cezası ile cezalandırılmasına dair ... Asliye Ceza Mahkemesinin 30/09/2014 tarihli ve 2013/289 esas, 2014/443 sayılı karar aleyhine Yüksek Adalet Bakanlığınca verilen 12/02/2015 gün ve 2015/3688/11046 sayılı kanun yararına bozma talebine dayanılarak dava dosyası Yargıtay Cumhuriyet Başsavcılığının 24/02/2015 gün ve 2015/61955 sayılı tebliğnamesiyle dairemize gönderilmekle okundu.
+Kanun yararına bozma isteyen tebliğnamede;
+Dosya kapsamına göre; ... Cumhuriyet Başsavcılığının 19/12/2007 tarihli iddianamesiyle sanık hakkında kasten yaralama suçundan kamu davası açıldığı, sanık hakkında mala zarar verme suçundan açılmış bir dava olmadığı gözetilmeden, yazılı şekilde mahkumiyet kararı verilmesinde isabet görülmediğinden 5271 Sayılı CMK'nın 309. maddesi uyarınca anılan kararın bozulması lüzumu kanun yararına bozma talebine dayanılarak ihbar olunmuştur.
+GEREĞİ DÜŞÜNÜLDÜ:
+Kanun yararına bozmaya atfen düzenlenen ihbarnamedeki düşünce yerinde görüldüğünden ... Asliye Ceza Mahkemesi”nin 30/09/2014 tarih ve 2013/289 esas, 2014/443 sayılı kararının 5271 sayılı CMK”nın 309. maddesi gereğince aleyhte etki etmemek üzere, BOZULMASINA, bozma nedenine göre,sanık hakkında mala zarar verme suçundan zamanaşımı süresi içinde dava açılıp açılmaması hususu mahallinde değerlendirilmek üzere, mala zarar verme suçundan mahkumiyete ilişkin kısmın hüküm fıkrasından ÇIKARTILMASINA, bu suçtan hükmolunan cezaların ÇEKTİRİLMEMESİNE, 13/04/2015 tarihinde oy birliğiyle karar verildi.
