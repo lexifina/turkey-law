@@ -1,0 +1,12 @@
+23. Ceza Dairesi 2015/1967 E. , 2015/563 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Ceza Mahkemesi
+SUÇ : Güveni kötüye kullanma
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+Güveni kötüye kullanma suçunun oluşabilmesi için; failin bir malın zilyedi olması, malın iade edilmek veya belirli bir şekilde kullanmak üzere faile rızayla tevdi ve teslim edilmesi, failin kendisine verilen malı, veriliş gayesinin dışında, zilyedi olduğu malda malikmiş gibi satması, rehnetmesi tüketmesi, değiştirmesi veya bozması ve benzeri şekillerde tasarrufta bulunması ya da devir olgusunu inkar etmesi şeklinde, kendisine veya başkasına yarar sağlaması gerekmektedir.
+Sanığın, katılana ait ... plakalı aracı, ... 'e ait iş yerinden 05.11.2007 tarihinde 500 TL karşılığında 10 günlüğüne kiraladığı, sürenin bitiminde 200 TL daha verdiği ve kira süresini 4 gün kadar uzattığı, 19.11.2007 tarihinde aracı teslim etmesi gerekirken teslim etmediği ve kendisine ulaşılamadığı, katılana ait aracın 04/02/2008 tarihinde hasarlı olarak terk edilmiş vaziyette elektrik direğine çarpık vaziyette kolluk tarafından bulunduğu ve katılana teslim edildiği olayda, sanık ve katılan beyanları, kira sözleşmesi, oto teslim tutanağı ile tüm dosya kapsamına göre, eylemin güveni kötüye kullanma suçunu oluşturduğuna yönelik mahkemenin kabulünde bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın yerinde görülmeyen diğer temyiz itirazlarının reddine, ancak;
+Sanık hakkında hapis cezası alt sınırdan tayin olunduğu halde ayrıca yasal ve yeterli gerekçe gösterilmeden aynı gerekçeyle adli para cezasına esas alınması gereken tam gün sayısının alt sınırdan uzaklaşılarak tayini suretiyle çelişkiye düşülmesi,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görüldüğünden hükmün 5320 sayılı Kanun'un 8/1.maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nın 321. maddesi uyarınca BOZULMASINA, ancak bu aykırılık aynı Kanunun 322. maddesi gereğince yeniden yargılamayı gerektirmediğinden hüküm fıkrasında yer alan; adli para cezasına ilişkin sırasıyla "6 gün", "5 gün", ve " 100 TL" adli para cezası terimlerinin tamamen çıkartılarak yerine, sırasıyla "5 gün", "4 gün", ve " 80 TL" adli para cezası ibaresinin eklenmesi suretiyle sair yönleri usul ve yasaya uygun bulunan hükümlerin DÜZELTİLEREK ONANMASINA, 13.04.2015 tarihinde oybirliği ile karar verildi.
