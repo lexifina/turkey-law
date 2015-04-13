@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2014/16098 E. , 2015/3888 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında ... Köyü çalışma alanında bulunan 120 ada 63 parsel sayılı 3.892.46 metrekare yüzölçümündeki taşınmaz kazandırıcı zamanaşımı zilyetliği nedeniyle 1/3 payla ..., ... ve ... adına tespit edilmiştir. İtirazı Kadastro Komisyonunda reddedilen davacı ..., çekişmeli taşınmazın müşterek muristen intikal ettiği ve mirasçılar arasında terekenin taksim edilmediği iddiasına dayanarak dava açmıştır. Mahkemece yapılan yargılama sonunda davanın kabulüne, çekişmeli 120 ada 63 parsel sayılı taşınmazın muris ...'ın mirası taksim edilmediğinden miras payları oranında mirasçılar adına, ancak sağ eş ... hissesini davacıya sattığı anlaşılmakla bu payın da davacıya verilmesi sureti ile tapuya tesciline karar verilmiş; hüküm, davacı ... vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı bakiye temyiz karar harcının temyiz edenden alınmasına, 13.04.2015 gününde oybirliği ile karar verildi.
