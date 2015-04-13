@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2014/16072 E. , 2015/3879 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında ... Köyü çalışma alanında bulunan 3251, 3252 ve 3253 parsel sayılı 83.36, 722.20 ve 38.676,18 metrekare yüzölçümündeki taşınmazlar, kazandırıcı zamanaşımı zilyetliği nedeniyle davalı ... adına tespit edilmiştir. Davacı Hazine, çekişmeli taşınmazların devletin hüküm ve tasarrufu altındaki yerlerden olduğunu ileri sürerek dava açmıştır. Mahkemece yapılan yargılama sonunda davanın kısmen kabulüne, çekişmeli 3252 parsel sayılı taşınmazın kadastro tespitinin iptali ile kanal vasfı ile Hazine adına tesciline, 3253 parsel sayılı taşınmazın 04.04.2014 tarihli fen bilirkişi raporunda (B) harfi ile gösterilen 26.068,06 metrekare yüzölçümlü bölümünün tespitinin iptali ile Hazine adına tesciline, 3251 parsel ve 3253 parsel sayılı taşınmazın (A) harfi ile gösterilen 12.608,12 metrekare yüzölçümündeki bölümünün tespit gibi tapuya tesciline karar verilmiş; hüküm, davacı Hazine temsilcisi tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, 13.04.2015 gününde oybirliği ile karar verildi.
