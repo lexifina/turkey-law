@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2013/7803 E. , 2015/25341 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : Mahkumiyet
+
+1- Suça konu sahte çekin arkasında 1. ciranta olan ...'in, aldığı araba bedelini ödemekte zorlandığından kullanması için çeki kendisine sanığın verdiğine yönelik beyanı, sanığın da ...'e ... marka araç sattığını, ... bir süre sonra aracını değiştirmek istemesi üzerine birlikte ... oto pazarına gittiklerini, pazarda aracı ... isimli bir şahsa sattıklarını ve bu satış karşılığında suça konu çeki aldıklarını, daha sonra ...'e ... galericilik yapan ... isimli şahıstan ... marka araç aldıklarını ve peşinat olarak çeki verdiklerini savunması karşısında; gerçeğin kuşkuya yer vermeyecek biçimde ortaya çıkarılması bakımından, sanık ile ... arasında araç alımı olup olmadığının, olmuş ise bu aracın taraflarca ... pazarında ... isimli şahsa satılıp satılmadığının araştırılıp satılmış ise ... kimlik bilgileri tespit edilerek beyanının alınması, ... ile sanığın ve tanık ...'in yazı ve imza örneklerinin temin edilerek çek üzerinde yazı ve imza incelemesi yaptırıldıktan sonra sanığın hukuki durumunun takdir ve tayini gerekirken eksik inceleme sonucu sanığın mahkumiyetine karar verilmesi,
+2- Kabule göre de; Suç tarihinde yürürlükte bulunan Türk Ticaret Kanununun 692/5 ve 693/son maddelerine göre çeklerde keşide yerinin gösterilmesi zorunlu olup gösterilmediği takdirde çekin özel belge sayılacağı cihetle; suça konu çekte keşide yerinin yazılmaması nedeniyle çek vasfını taşımadığı ve özel belge niteliğinde olduğu gözetilmeden resmi belgede sahtecilik suçundan sanığın mahkumiyetine hükmolunması,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, 13.04.2015 gününde oybirliği ile karar verildi.
