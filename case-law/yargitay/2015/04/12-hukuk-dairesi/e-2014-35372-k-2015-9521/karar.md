@@ -1,0 +1,8 @@
+12. Hukuk Dairesi 2014/35372 E. , 2015/9521 K.
+
+"İçtihat Metni"MAHKEMESİ:İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki alacaklı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Şikayetçi ... Vergi Dairesi Müdürlüğü... İcra Müdürlüğü'nün yediemin ücret alacağına ilişkin 2014/1124 sayılı takip dosyası ile satışı yapılan araç üzerinde kendi hacizlerinin bulunduğundan bahisle sıra cetveli düzenlenmesi talebinin icra müdürlüğünce 29/09/2014 tarihinde reddine ilişkin kararın iptali ile dosya alacaklısının yeniden alacağının tespiti ile sıra cetveli düzenlenmesi talep edilmiş, mahkemece şikayetin kabulü ile şikayete konu kararın iptaline ve icra müdürlüğünce sıra cetveli düzenlenmesine dair verilen karar alacaklı vekilince temyiz edilmiştir.
+İİK'nun 115. maddesine göre satış talebi ile ihale tarihi arasındaki yediemin ücreti aracın paraya çevirme giderlerinden (takip giderlerinden) olması nedeniyle sıra cetveline konu olmadan öncelikle ödenmesi gerektiği dikkate alınarak şikayetin reddi gerekirken kabulü isabetsizdir.
+SONUÇ : Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366. ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 13/04/2015 gününde oybirliğiyle karar verildi.
