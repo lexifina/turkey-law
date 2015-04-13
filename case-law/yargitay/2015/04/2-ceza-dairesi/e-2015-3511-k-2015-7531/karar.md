@@ -1,0 +1,8 @@
+2. Ceza Dairesi 2015/3511 E. , 2015/7531 K.
+
+"İçtihat Metni"MAHKEMESİ : Asliye Ceza Mahkemesi
+SUÇ : Karşılıksız yararlanma
+
+Dosya incelenerek gereği düşünüldü;
+02.07.2012 tarihinde kabul edilerek, 28344 sayılı Resmi Gazete'de yayımlanan ve 05.07.2012 tarihinde yürürlüğe giren 6352 sayılı Yargı Hizmetlerinin Etkinleştirilmesi Amacıyla Bazı Kanunlarda Değişiklik Yapılması Ve Basın Yoluyla İşlenen Suçlara İlişkin Dava Ve Cezaların Ertelenmesi Hakkında Kanun'un geçici 2. maddesinin l. fıkrası uyarınca aynı maddenin 2. fıkrası gereğince, katılan kurumun zararını tazmin etmesi halinde sanık hakkında ceza verilmesine yer olmadığına karar verilmesi gerektiği değerlendirilerek, 07.12.2009 tarihli bilirkişi raporunda zarar hesaplanırken normal tarife yerine kaçak kullanım nedeniyle cezalı tarifenin esas alındığı anlaşılmakla, bilirkişiden katılan kurumun vergisiz ve cezasız gerçek zararının tespitine ilişkin ek rapor alınarak, sanığa "bilirkişinin belirlediği kurum zararını gidermesi halinde 6352 sayılı Kanun'un geçici 2/2 maddesi gereğince hakkında ceza verilmesine yer olmadığına karar verileceğine" ilişkin, ödenmesi gereken zarar miktarını açıkça içeren bir bildirimde bulunulduktan sonra yasal sürenin geçmesi nedeni ile sanığa makul bir süre de tanınıp bu süre beklenilerek sonucuna göre sanığın hukuki durumunun takdir ve tayininin gerekli olduğunun gözetilmemesi,
+Bozmayı gerektirmiş, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan diğer yönleri incelenmeyen hükmün 1412 sayılı CMUK'nın 321. maddesi uyarınca bu sebepten dolayı isteme aykırı olarak BOZULMASINA, 13/04/2015 gününde oybirliğiyle karar verildi.
