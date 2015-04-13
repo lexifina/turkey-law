@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2015/5422 E. , 2015/3849 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kullanım kadastrosu sonucu ... Mahallesi çalışma alanında bulunan 133 ada 2 parsel sayılı 332.33 m2 yüzölçümündeki taşınmaz, beyanlar hanesine “6831 sayılı Yasa'nın 2/B maddesi uyarınca Hazine adına orman sınırları dışına çıkarıldığı ve Hazine'nin kullanımında olduğu” şerhi yazılarak bahçe vasfı ile Hazine adına tespit ve tescil edilmiştir. Davacı ... çekişmeli taşınmazın kendi fiili kullanımında olduğu iddiası ile dava açmıştır. Mahkemece yapılan yargılama sonunda davanın kabulüne, çekişmeli 133 ada 2 parsel sayılı taşınmazın tapu kaydının beyanlar hanesinde bulunan kullanıcı şerhinin iptaline, taşınmazın tapu kaydının beyanlar hanesine, taşınmazın ve taşınmaz üzerinde bulunan inşaat temelinin 10.06.2000 tarihinden beri davacı ...'un fiili kullanımında olduğunun şerh edilmesine karar verilmiş; hüküm, davalı Hazine vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, 13.04.2015 gününde oybirliği ile karar verildi.
