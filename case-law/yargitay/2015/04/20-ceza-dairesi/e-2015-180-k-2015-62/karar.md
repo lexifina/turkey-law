@@ -1,0 +1,15 @@
+20. Ceza Dairesi 2015/180 E. , 2015/62 K.
+
+"İçtihat Metni"Mahkeme : Ağır Ceza Mahkemesi
+Suç : Uyuşturucu madde ticareti yapma
+Hüküm : Mahkûmiyet
+
+Dosya incelendi.
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ :
+A) Sanıklar ... ve ... hakkında uyuşturucu madde ticareti yapma suçundan kurulan mahkûmiyet hükümlerinin incelenmesinde;
+Yargılama sürecindeki işlemlerin kanuna uygun olarak yapıldığı, aşamalarda ileri sürülen iddia ve savunmaların toplanan tüm delillerle birlikte gerekçeli kararda gösterilip tartışıldığı, eylemin sanıklar tarafından gerçekleştirildiğinin saptandığı, vicdanî kanının dosya içindeki belge ve bilgilerle uyumlu olarak kesin verilere dayandırıldığı, eyleme uyan suç tipi ile yaptırımların doğru biçimde belirlendiği anlaşıldığından; sanıklar müdafilerinin yerinde görülmeyen temyiz itirazlarının reddiyle, hükümlerin ONANMASINA, hükmolunan ceza miktarı ile tutuklu kalınan süre göz önüne alınarak sanık Salahattin hakkındaki salıverilme talebinin reddine,
+B) Sanık ... hakkında uyuşturucu madde ticareti yapma suçundan kurulan mahkûmiyet hükmünün incelenmesinde;
+Yargılama sürecindeki işlemlerin yasaya uygun olarak yapıldığı, delillerin gerekçeli kararda gösterilip tartışıldığı, eylemin sanık tarafından gerçekleştirildiğinin saptandığı, vicdanî kanının dosya içindeki belge ve bilgilerle uyumlu olarak kesin verilere dayandırıldığı, eyleme uyan suç tipinin doğru biçimde belirlendiği anlaşıldığından, yerinde görülmeyen diğer temyiz itirazlarının reddine, ancak;
+Sanığın adli sicil kaydında yer alan ve tekerrüre esas olduğu anlaşılan sabıkalarından en ağır cezayı içeren Asliye Ceza Mahkemesi’nce 2004/411 esas ve 2008/7 karar sayı ile verilen 5 yıl 10 ay hapis cezası yerine, daha az cezayı içeren, Silifke Ağır Ceza Mahkemesi'nce 2006/3 esas ve 2006/315 karar sayı ile verilen 1 yıl 8 gün hapis cezasının esas alınması suretiyle, 5237 sayılı TCK’nın 58 ve 5275 sayılı Kanun'un 108/2. maddelerine aykırı davranılması,
+Yasaya aykırı, sanık ve müdafiinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan, hükmün CMK'nın 321. maddesi gereğince BOZULMASINA; ancak bu aykırılığın yeniden duruşma yapılmaksızın aynı Kanun'un 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan;
+Hüküm fıkrasından sanık hakkındaki tekerrürle ilgili bölümünün çıkarılması ve yerine “Tekerrür oluşturan Asliye Ceza Mahkemesi'nin 2004/411 esas ve 2008/7 karar sayılı ilamı ile verilen 5 yıl 10 ay hapis cezası nedeniyle, hükmolunan cezanın 5237 sayılı TCK'nın 58. maddesinin 6 ve 7. fıkraları uyarınca mükerrirlere özgü infaz rejimine göre çektirilmesine ve cezasının infazından sonra sanık hakkında denetimli serbestlik tedbirinin uygulanmasına; ancak sanığın kazanılmış hakkı nedeniyle infaz sırasında tekerrüre esas alınan hapis cezası miktarının 1 yıl 8 ay olarak dikkate alınmasına” ibaresinin yazılması suretiyle, hükmün DÜZELTİLEREK ONANMASINA, hükmolunan ceza miktarı ile tutuklu kalınan süre göz önüne alınarak sanık Ergin hakkındaki salıverilme talebinin reddine,13.04.2015 tarihinde oybirliğiyle karar verildi.
