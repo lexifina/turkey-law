@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2015/4753 E. , 2015/10116 K.
+
+"İçtihat Metni"Tebliğname No : 5 - 2015/29652
+
+Resmi belgede sahtecilik ve dolandırıcılık suçlarından sanık E.. T..'ın yapılan yargılanması sırasında; İzmir 2. Ağır Ceza Mahkemesiyle İstanbul Anadolu 2. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve İstanbul Anadolu 2. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen İzmir 2. Ağır Ceza Mahkemesinin 31/12/2014 gün ve 2014/400 E. 2014/451 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 13/04/2015 tarihinde oybirliğiyle karar verildi.
