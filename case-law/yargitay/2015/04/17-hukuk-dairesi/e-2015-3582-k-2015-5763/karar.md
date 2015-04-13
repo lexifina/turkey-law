@@ -1,0 +1,5 @@
+17. Hukuk Dairesi 2015/3582 E. , 2015/5763 K.
+
+"İçtihat Metni"Davacı ... ile davalılar ... ve ... aralarındaki dava hakkında..Asliye Ticaret Mahkemesinden verilen 20/06/2012 gün ve 2011/62 Esas 2012/118 sayılı hüküm Dairemizin 29/09/2014 gün, 2013/16653 Esas ve 2014/12876 sayılı Kararı ile düzeltilerek onanmasına karar verilmişti. Süresi içinde davacı vekili ve davalı ... vekili tarafından kararın düzeltilmesi istenilmiş olmakla, dosya incelendi, gereği düşünüldü:
+- K A R A R -
+Dosyadaki yazılara, Yargıtay ilamında benimsenen gerektirici sebeplere göre 6100 sayılı HMK'nın geçici 3/2 maddesi delaletiyle 1086 sayılı HUMK'nın 440. maddesinde sayılan hallerden hiçbirisine uymayan karar düzeltme isteminin REDDİNE, aynı Yasanın 442. maddesi uyarınca 251,00 TL'şer para cezasının davacıdan ve davalı ...'dan alınarak Hazineye gelir kaydettirilmesine ve aşağıda dökümü yazılı 5,20 TL kalan red harcının karar düzeltme isteyen davacıdan alınmasına, aşağıda dökümü yazılı 57,60 TL peşin harcın karar düzeltme harcına mahsubuna 13.4.2015 tarihinde oybirliğiyle karar verildi.
