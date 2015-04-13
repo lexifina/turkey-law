@@ -1,0 +1,11 @@
+8. Hukuk Dairesi 2014/8972 E. , 2015/8287 K.
+
+"İçtihat Metni"İcra Hukuk Mahkemesi
+DAVA TÜRÜ : Şikayet
+
+Yukarıda tarih ve numarası yazılı Mahkeme kararının müddeti içinde temyizen tetkiki temyiz eden tarafından istenmesi üzerine bu işle ilgili dosya mahallinden Daire'ye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+KARAR
+İlama dayalı olarak başlatılan takipte borçlu vekili İcra Mahkemesi'nden, İcra Müdürlüğü'nün 2012/7669 Esas sayılı dosyasında takibe konu alacağın vekil edeni tarafından takipten önce ödenmesi nedeniyle takibin iptaline karar verilmesini istemiş, Mahkemece, takibe konu borcun takipten önce alacaklı yana ait banka hesabına ödendiği gerekçesiyle itirazın kabulü ile icranın geri bırakılmasına karar verilmesi üzerine, hüküm, alacaklı vekilince temyiz edilmiştir.
+İİK'nun 33/1. maddesinde "İcra emrinin tebliği üzerine borçlu yedi gün içinde dilekçe ile İcra Mahkemesi'ne başvurarak borcun zamanaşımına uğradığı veya imhal veya itfa edildiği itirazında bulunabilir. İtfa veya imhal iddiası yetkili mercilere re'sen yapılmış veya usulüne göre tasdik edilmiş yahut icra dairesinde veya İcra Mahkemesi'nde veya mahkeme önünde ikrar olunmuş senetle tevsik edildiği takdirde icra geri bırakılır" hükmü düzenlenmiştir.
+Somut olayda; borçluya icra emri 21.06.2012 tarihinde tebliğ edilmiş, borcun icra takibinden önce ödendiğine ilişkin itiraz 05.08.2013 tarihinde yapılarak icranın geri bırakılması talep edilmiştir. Buna göre, icra emri tebliğine göre yedi günlük itiraz süresinden sonra takip konusu alacağın takip tarihinden önceki bir tarihte ödendiği iddiasında bulunulmuştur. Mahkemece ödeme iddiasının yasal süre içinde yapılmadığı nazara alınarak itirazın reddine karar verilmesi gerekirken yazılı şekilde kabulüne dair hüküm tesisi isabetsizdir.
+SONUÇ: Alacaklı vekilinin temyiz itirazlarının kabulü ile Mahkeme kararının yukarıda yazılı nedenlerle 6100 sayılı HMK'nun Geçici 3. maddesi yollamasıyla 1086 sayılı HUMK'nun 428. maddesi uyarınca BOZULMASINA, taraflarca HUMK'nun 388/4. (HMK m. 297/ç) ve İİK'nun 366/3. maddeleri gereğince Yargıtay Daire ilamının tebliğinden itibaren ilama karşı 10 gün içinde karar düzeltme isteğinde bulunulabileceğine, 13.04.2015 tarihinde oybirliğiyle karar verildi.
