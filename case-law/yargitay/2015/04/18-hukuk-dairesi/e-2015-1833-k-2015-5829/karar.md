@@ -1,0 +1,9 @@
+18. Hukuk Dairesi 2015/1833 E. , 2015/5829 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Dava dilekçesinde,... Mahallesi 3030 ada 21 parsel sayılı taşınmazın Kamulaştırma Yasasının 4650 Sayılı Yasayla değişik hükümleri uyarınca, kamulaştırma bedelinin tespiti ve idare adına tescili istenilmiştir. Mahkemece davanın kabulüne karar verilmiş, hüküm taraf vekillerince temyiz edilmiş, davalı vekilinin duruşma istemi pul yokluğu nedeniyle reddedillmiştir.
+
+Y A R G I T A Y K A R A R I
+
+... Gıda, Tarım ve Hayvancılık İlçe Müdürlüğü'nce dosyaya gönderilen 2013 yılı veri cetvelinin okunaklı olmadığı, ... Gıda, Tarım ve Hayvancılık İlçe Müdürlüğü'nce gönderilen veri cetvellerinde üretim giderlerinin ayrıntılı gösterilmediği, ... Gıda, Tarım ve Hayvancılık İl Müdürlüğü'nün gönderdiği veri cetvelinde buğdayın sulu ve kuru arazideki asgari ve azami verim durumu ile üretim giderinin ayrı ayrı bildirilmediği ve Akdeniz ilçe verilerinin ise dosyaya getirtilmediği anlaşılmaktadır. Bu nedenle, bilirkişi kurulunca değerlendirmeye alınan buğday ve samanı ile marul ve patlıcanın 2013 yılı itibarıyla sulu ve kuru şartlarda ayrı ayrı dekar başına asgari-azami verimi, ayrıntılı üretim giderleri çizelgesi (üretim maliyet cetvelini oluşturan masraf kalemlerini -özellikle motopompla sulama giderlerini- gösterir biçimde tüm harcama kalemlerini açıklayan) ve kilogram başına toptan satış fiyatlarını içeren ve gerçekçi istatistiki bilgilere dayanarak belirlenmiş bulunan veri cetvellerinin çevre il ve ilçelerin ... gıda, tarım ve hayvancılık müdürlüklerinden ve yine buğday ve samanı ile marul ve patlıcanın yukarıda sözü edilen ayrıntılı ve okunaklı veri cetvelinin ... Gıda, Tarım ve Hayvancılık İlçe Müdürlğü'nden getirtilerek dosya içerisine konulmasından sonra temyiz incelemesi yapılmak üzere iadesi için dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 13.04.2015 gününde oybirliğiyle karar verildi.
