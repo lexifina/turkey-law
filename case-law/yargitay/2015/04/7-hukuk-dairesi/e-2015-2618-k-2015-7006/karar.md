@@ -1,0 +1,7 @@
+7. Hukuk Dairesi 2015/2618 E. , 2015/7006 K.
+
+"İçtihat Metni"İş Mahkemesi
+Dava Türü : İşe iade
+
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi taraf vekillerince istenilmekle, temyiz isteklerinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Dosyadaki yazılara, kararın dayandığı delillerle kanuni gerektirici sebeplere ve özellikle tıbbi tanıtım temsilcisi olan ve bu nedenle sadece tanıtım görevi olan davacının IMS verileri üzerinde doğrudan yetkisi yok ise de sonuçta davacı bu veriler üzerinden prim almakta ve performans değerlendirmesine tabi tutulmakta olup davacının bu sanal satış nedeni ile menfaat temin ettiği, davalının ise zarar gördüğü açık olup davacı hakkında kamu davasının açılmasına neden olacak kadar emare bulunduğu kabul edildiğinden davacının menfaat temin etmesi ve davalının zarar görmesi nedeni ile taraflar arasında güven ilişkisinin zedelendiği, iş ilişkisinin olumsuz etkilendiği, davalı işveren açısından en azından fesih tarihi itibari ile geçerli nedenlerin bulunduğunun geçerli olan bu feshin daha ağır olan haklı neden niteliğinde olup olmadığı açılan kamu davasının veya davacı tarafından açılacak kıdem ve ihbar tazminatı davasının sonucunda ortaya çıkacağının anlaşılmasına göre tarafların tüm temyiz itirazlarının reddiyle sonucu itibariyle doğru olan hükmün bu ilave gerekçe ile ONANMASINA, aşağıda yazılı temyiz harçlarının taraflara yükletilmesine, 13.04.2015 gününde oybirliğiyle KESİN olarak karar verildi.
