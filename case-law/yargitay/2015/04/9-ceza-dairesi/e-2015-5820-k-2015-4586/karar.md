@@ -1,0 +1,8 @@
+9. Ceza Dairesi 2015/5820 E. , 2015/4586 K.
+
+"İçtihat Metni"Mahkemesi : Asliye Ceza
+Suç : Kullanmak için uyuşturucu madde bulundurma
+Hüküm : Hükmolunan cezanın infazı
+
+Dosya incelenerek gereği düşünüldü:
+24.03.2010 tarihli mahkumiyet hükmünün 13.09.2010 tarihinde kesinleşmesinden sonra, tedavi ve denetimli serbestlik tedbirinin gereklerine uygun davranılmaması nedeniyle, 5237 sayılı TCK'nın 191. maddesinin karar tarihinde yürürlükte olan 7. fıkrası uyarınca, hükmolunan cezanın infazına ilişkin olarak verilen kararın, 5275 sayılı Ceza ve Güvenlik Tedbirlerinin İnfazı Hakkında Kanunun 98. maddesi uyarınca verilen bir karar niteliğinde olması ve aynı Kanunun 101. maddesinin 3. fıkrası uyarınca itiraz kanun yoluna tabi bulunması nedeniyle, itirazla ilgili olarak gerekli kararın yetkili ve görevli itiraz merciince verilmesi için, dosyanın incelenmeksizin Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 13.04.2015 tarihinde oybirliğiyle karar verildi.
