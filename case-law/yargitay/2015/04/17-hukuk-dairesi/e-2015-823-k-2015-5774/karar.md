@@ -1,0 +1,14 @@
+17. Hukuk Dairesi 2015/823 E. , 2015/5774 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın maddi tazminat istemine ilişkin bölümün kabulüne, manevi tazminat isteminin ise kısmen kabulüne dair verilen hükmün süresi içinde davalı ..i. vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+
+- K A R A R -
+
+Davacı vekili, davalı tarafa ait araç sürücüsünün kusurlu hareketi ile meydana gelen kazada davacının yaralandığını açıklayıp, fazlaya dair haklarını saklı tutarak 36.225 TL maddi ve 20.000 TL manevi tazminatın kaza tarihinden itibaren işleyecek yasal faizi ile birlikte davalılardan müştereken ve müteselsilen (davalı sigorta şirketi poliçe limiti ile sınırlı sorumlu olarak) tahsiline karar verilmesini talep etmiştir.
+Davalılar vekilleri, davanın reddini savunmuştur.
+Mahkemece, davanın kabulüne dair verilen karar davalı araç maliki şirket vekilinin temyizi üzerine, Dairenin 07.02.2012 gün ve 2011/1704-2012/1265 sayılı ilamı ile “ davalı .., dava dışı ...'e kiralandığına göre, taraflar arasında yapılan kira sözleşmesinin uzun süreli ve 3.kişileri bağlayacak güçte bir kira sözleşmesi olup olmadığı, aracın teslim edilip edilmediği, araç üzerinde fiili hakimiyet ve ekonomik yararlanma bulunup bulunmadığı, kira sözleşmesinin ve kira bedelinin maliye ve vergi Dairelerine bildirilip
+
+bildirilmediği, ibraz edilen sözleşme yükümlülüklerinin kim tarafından yerine getirildiği, gerektiğinde işleten ve kiracının varsa ticari defter ve kayıtları üzerinde bilirkişi marifetiyle inceleme yaptırılmak suretiyle kira sözleşmesinin, fatura, ruhsat, cari hesap hareketleri gibi yan delillerle desteklenip desteklenmediği, işletenlik sıfatının kimde bulunduğu, hususları tartışılarak sonucuna göre bir karar verilmek gerekirken, eksik inceleme ile yazılı şekilde hüküm kurulması doğru görülmediğinden” bahisle bozulmuş, mahkemece bozmaya uyularak bilirkişi incelemesi de dahil olmak üzere yapılan yargılama sonunda; maddi tazminata ilişkin istemin ıslah edilmiş haliyle kabulü ile, 36.225 TL maddi, manevi tazminat isteminin ise kısmen kabul kısmen reddiyle 15.000 TL manevi tazminatın kaza tarihinden itibaren işleyecek yasal faizi ile birlikte davalılardan müştereken ve müteselsilen (davalı sigorta şirketi sadece maddi tazminattan limit dahilinde ve dava tarihinden itibaren işleyecek yasal faizden sorumlu olarak) tahsiline karar verilmiş; hüküm, davalı .. vekili tarafından temyiz edilmiştir.
+Dosyadaki yazılara, mahkemece uyulan bozma kararı gereğince hüküm verilmiş olmasına göre, davalı araç maliki şirket vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA ve aşağıda dökümü yazılı 2.649,58 TL kalan onama harcının temyiz eden ...'den alınmasına 13/04/2015 gününde oybirliğiyle karar verildi.
