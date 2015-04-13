@@ -1,0 +1,11 @@
+15. Ceza Dairesi 2014/10081 E. , 2015/23518 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Mala zarar verme, yaralama
+HÜKÜM : Beraat
+
+Dosya incelenerek gereği düşünüldü;
+Mala zarar verme suçu başkasının mülkiyetinde bulunan taşınır veya taşınmaz malın kısmen veya tamamen yıkılması, tahrip edilmesi, yok edilmesi, bozulması kullanılamaz hâle getirilmesi veya kirletilmesiyle oluşur. Bu bakımdan, söz konusu suç, seçimlik hareketli bir suçtur. Yıkma, yalnızca taşınmazlar için söz konusudur. Taşınmazın önceki kullanış biçimine uygun olarak bir daha kullanılamaz duruma getirilmesini ifade eder. Yok etme, suça konu şeyin maddî varlığını ortadan kaldırmaktır. Bozma, suça konu şeyin, amacına uygun olarak kullanılması olanağını ortadan kaldırmaktır. Kirletme, başkasının binasının duvarına yazı yazmak, resim yapmak, afiş ve ilân yapıştırmak şeklinde gerçekleştirilmektedir.
+Sanığın, olay tarihinde kimliği belirlenemeyen üç arkadaşıyla birlikte parti konvoyunda bulunan şikayetçi ...’in aracının yanına yaklaşarak parti ambleminin bulunduğu bayrağı istedikleri, şikayetçinin babası tanık ...'ın sanık ve arkadaşlarına parti amblemli bayraklardan verdikten sonra, sanığın aracın camındaki bayraklardan birini çekip almasına sinirlenen şikayetçi ve babasının sanık ve arkadaşları ile tartışmaya başladığı, sanık ve arkadaşlarının bayrak çubukları ve tekme atmak suretiyle şikayetçiyi yaraladıkları, daha sonra da şikayetçinin aracının camını kırarak olay yerinden uzaklaştıkları olayda;
+Sanığın yargılamanın tüm aşamalarında atılı suçu işlemediğini savunması, tanık ...’ın sanığın fotoğrafından teşhis etmesine karşın yargılama aşamasında sanığın teşhis etmediğini beyan etmesi, tanık ...’nin oğlunu dövenleri tanıyamayacağını ifade etmesi karşısında, gerçeğin kuşkuya yer bırakmayacak şekilde tespiti için şikayetçi ile sanığın yüzleştirilerek olaya dahil olanlar arasında bulunup bulunmadığı sorularak sonucuna göre sanığın hukuki durumunun takdir ve tayini gerekirken eksik inceleme ile yazılı şekilde hüküm kurulması,
+Bozmayı gerektirmiş, Cumhuriyet savcısının temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nın 321. maddesi uyarınca BOZULMASINA, 13/04/2015 tarihinde oybirliği ile karar verildi.
