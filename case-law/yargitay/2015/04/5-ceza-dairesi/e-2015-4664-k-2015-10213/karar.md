@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2015/4664 E. , 2015/10213 K.
+
+"İçtihat Metni"Tebliğname No : 5 - 2014/371707
+
+Suçu ve suçluyu övmek suçundan sanık M.. A..'ın yapılan yargılanması sırasında; Kars Ağır Ceza Mahkemesiyle Erzurum 2. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Erzurum 2. Ağır Ceza Mahkemesinin yetkisizlik kararındaki gerekçeye göre, yerinde görülmeyen Kars Ağır Ceza Mahkemesinin 22/08/2014 gün ve 2014/395 E. 2014/340 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 14/04/2015 tarihinde oybirliğiyle karar verildi.
