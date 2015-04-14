@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2014/14591 E. , 2015/3973 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında ... Köyü çalışma alanında bulunan 128 ada 4 parsel sayılı 691,71 metrekare yüzölçümündeki taşınmaz Asliye Hukuk Mahkemesinde dava konusu olduğundan söz edilerek malik hanesi açık bırakılmak suretiyle tespit edilmiştir. Kadastro tespitinden önce davacı ... tarafından davalılar murisi ... oğlu ... aleyhine Asliye Hukuk Mahkemesinde açılan el atmanın önlenmesi davası, davaya konu olan parsel hakkında tutanak düzenlenmiş olması nedeniyle Kadastro Mahkemesine aktarılmıştır. Kadastro Mahkemesinde yapılan yargılama sonunda elatmanın önlenmesi davasının reddine, dava konusu 128 ada 4 parsel sayılı taşınmazın tarafların ortak murisi ... oğlu ... mirasçılarının miras payları oranında adlarına tesciline, taşınmaz üzerinde bulunan kargir binanın davalı ... oğlu ... mirasçılarına ait olduğunun tapunun beyanlar hanesinde gösterilmesine karar verilmiş; hüküm, davacı ... vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı bakiye temyiz karar harcının temyiz edenden alınmasına, 14.04.2015 gününde oybirliği ile karar verildi.
