@@ -1,0 +1,5 @@
+8. Ceza Dairesi 2015/6604 E. , 2015/16188 K.
+
+"İçtihat Metni" 6136 sayılı Yasaya aykırılık suçundan sanık ... hakkında 21.04.2008 tarihli verilen hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırı- larak hükmün açıklanmasına ve 6136 sayılı Yasanın 15/1. madde ve fıkrası uyarınca hükümlülüğüne ve ertelemeye dair; Sulh Ceza Mahkemesinin 25.11.2013 gün, 2013/564 esas, 2013/923 karar sayılı hükmün süresi içinde Yargıtay'ca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcı- lığından tebliğname ile daireye gönderilmekle incelendi:
+Gereği görüşülüp düşünüldü:
+Kesinleşen hükümlerde infaza ilişkin olarak verilen kararlar 5275 sayılı Yasanın 98. ila 101. maddeleri uyarınca itiraz mümkün olup temyiz olanağı bulunma- dığından; sanığın isteminin 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nun 317. maddesi gereğince (REDDİNE), gereğinin mahal- linde yerine getirilmesi için dosyanın Yargıtay Cumhuriyet Başsavcılığına (TEVDİİNE), 14.04.2015 gününde oybirliğiyle karar verildi.
