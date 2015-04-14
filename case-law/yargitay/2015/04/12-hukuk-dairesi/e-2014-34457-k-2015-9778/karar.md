@@ -1,0 +1,10 @@
+12. Hukuk Dairesi 2014/34457 E. , 2015/9778 K.
+
+"İçtihat Metni"MAHKEMESİ:İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki alacaklı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Alacaklı tarafından borçlu aleyhine (1) adet bonoya dayalı olarak kambiyo senetlerine mahsus haciz yoluyla icra takibine geçildiği, borçlunun icra mahkemesine yaptığı başvuruda, takip konusu bononun teminat senedi olarak verildiğini ileri sürerek borca itiraz ettiği, mahkemece senet üzerinde teminat senedi ibaresi olduğu gerekçesiyle takibin iptaline karar verildiği anlaşılmaktadır.
+Takip dayanağı senedin teminat senedi olduğu iddiasının, hangi ilişkinin teminatı olduğu senet üzerine yazılmak suretiyle ya da yazılı bir belge ile ispatlanması gerekir (HGK'nun 06.03.2013 tarih ve 2012/12-768 E., 2013/312 K. sayılı ve yine HGK'nun 20.06.2001 tarih ve 2001/12-496 sayılı kararları).
+Somut olayda, borçlunun itirazında takibe dayanak senette yer alan “teminat için düzenlenmiştir” kaydına dayandığı görülmektedir. Borçlu, senedin teminat senedi olduğu iddiasını, hangi ilişkinin teminatı olduğunu senet üzerine yazılmak suretiyle ya da ayrıca yazılı bir belge ile ispat edememiştir.
+O halde, mahkemece, borçlunun iddiasını yazılı bir belge ile ispat edemediği ve alacaklı tarafından da takip dayanağı bononun teminat senedi olduğuna yönelik bir kabul beyanının bulunmadığı gözetilerek bu yöndeki itirazın reddine karar verilmesi gerekirken yazılı gerekçe ile takibin iptali yönünde hüküm tesisi isabetsizdir.
+SONUÇ: Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366. ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 14/04/2015 gününde oybirliğiyle karar verildi.
