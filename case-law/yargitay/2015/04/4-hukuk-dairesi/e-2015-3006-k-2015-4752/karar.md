@@ -1,0 +1,10 @@
+4. Hukuk Dairesi 2015/3006 E. , 2015/4752 K.
+
+"İçtihat Metni"Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalılar ... ve diğeri aleyhine 24/04/2010 gününde verilen dilekçe ile manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın reddine dair verilen 08/10/2013 günlü kararın Yargıtay’ca incelenmesi davacı vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+1- Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre davacının aşağıdaki bendin kapsamı dışında kalan temyiz itirazları reddedilmelidir.
+2- Davacının diğer temyiz itirazlarına gelince;
+Dava basın yoluyla kişilik haklarının ihlalinden kaynaklanan manevi tazminat istemine ilişkindir. Mahkemece, davanın reddine karar verilmiş; hüküm davacı tarafından temyiz edilmiştir.
+Mahkemece davanın reddine , davalılar lehine Avukatlık Asgari Ücret Tarifesi madde 6 gereğince 4.210,00TL vekalet ücretine karar verilmiştir. Karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi'nin 10/3 maddesinde “davanın tamamen reddi durumunda, avukatlık ücreti tarifenin ikinci kısmının ikinci bölümüne göre hükmolunur.” hükmünü içermektedir. Mahkemece, yanılgıya düşülerek anılan hükme aykırı olarak davalı lehine fazla avukatlık ücreti tayin edilmesi doğru değil ise de, anılan yanılgının giderilmesi için yeniden yargılama yapılması gerekmediğinden Hukuk Usulü Muhakemeleri Kanunu'nun 438/son maddesi gereğince kararın bu yönden düzeltilerek onanması gerekmiştir.
+SONUÇ: Temyiz olunan kararın yukarıda (2) no'lu bentde gösterilen nedenlerle hüküm fıkrasının 3. bendindeki “4.210,00” rakamının silinerek yerine “1.320” rakamının yazılmasına, kararın düzeltilmiş bu biçiminin ONANMASINA, (1) no'lu bentte gösterilen nedenlerle davacının diğer temyiz itirazlarının reddine ve peşin alınan harcın istek halinde geri verilmesine 14/04/2015 gününde oybirliğiyle karar verildi.
