@@ -1,0 +1,14 @@
+13. Hukuk Dairesi 2015/13908 E. , 2015/12100 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi (Tüketici Mahkmeesi Sıfatıyla)
+
+Taraflar arasındaki alacak davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kabulüne yönelik olarak verilen hükmün süresi içinde davalı avukatınca temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+
+KARAR
+
+Davacı, davalı bankadan Konut kredisi kullandığını, kendisinden dosya masrafı adı altında tahsil edilen ıslahen 2.544,30 TL'nin dava tarihinden itibaren işleyecek avans faiziyle birlikte davalıdan tahsiline karar verilmesini istemiştir,
+Davalı, davanın reddini dilemiştir.
+Mahkemece, davanın kabulüne karar verilmiş, hüküm, davalı tarafından temyiz edilmiştir.
+1-Dosyadaki yazılara, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere ve özellikle delillerin takdirinde bir isabetsizlik bulunmamasına göre davalının sair temyiz itirazlarının reddi gerekir.
+2-Davacı davalı bankanın, kullanmış olduğu Konut Kredisi nedeniyle haksız tahsil ettiği bedellerin tahsili için eldeki davayı açmış olup davadan önce davalı bankayı temerrüte düşürdüğüne ilişkin dosyada delil ve bilgi bulunmamaktadır. Davacı dava dilekçesi ile 1.300,00 TL talepte bulunmuş, 27.01.2015 tarihli celsede sözlü olarak 1.244,30 TL talebini artırarak davasını ıslah etmiştir. Mahkemece kabul edilen miktarın 1.300,00 TL'sine dava tarihinden; 1.244,30 TL'sine ise ıslah tarihi olan 27.01.2015 tarihinden itibaren avans faiz işletilerek davalıdan tahsiline karar verilmesi gerekirken yazılı şekilde hüküm tesisi usul ve yasaya aykırı olup bozma nedenidir. Ne var ki, bu yanlışlığın giderilmesi yeniden yargılamayı gerektirmediğinden hükmün düzeltilerek onanması HUMK'nun 438/7.maddesi gereğidir.
+SONUÇ: Yukarıda açıklanan (1) nolu bent gereğince davalının sair temyiz itirazlarının reddine, (2) nolu bent gereğince temyiz edilen kararın “Hüküm” başlıklı bölümünün 1.bendinde yer alan “ Davanın KABULÜ ile ; 2.544,30 TL’nin dava tarihinden itibaren işleyecek avans faizi ile birlikte davalıdan alınarak davacıya verilmesine, ” ifadesinin çıkarılarak yerine “Davanın KABULÜNE, 2.544,30 TL alacağın 1.300,00 TL'sine dava; 1.244,30 TL'sine ise ıslah tarihi olan 27.01.2015 tarihinden itibaren işleyecek avans faizi ile birlikte davalı bankadan alınarak davacıya ödenmesine ” söz ve rakamlarının yazılarak kararın düzeltilmesine, kararın düzeltilmiş bu şekliyle ONANMASINA, peşin alınan harcın istek halinde iadesine, 14.04.2015 gününde oybirliğiyle karar verildi.
