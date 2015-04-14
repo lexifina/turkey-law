@@ -1,0 +1,10 @@
+10. Hukuk Dairesi 2015/8377 E. , 2015/7230 K.
+
+"İçtihat Metni"Mahkemesi :İş Mahkemesi
+
+Dava, itirazın iptali ve icra inkar tazminatı istemine ilişkindir.
+Mahkemece konusuz kalan dava hakkında karar verilmesine yer olmadığına karar verilmiştir.
+Hükmün, davalı tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+21.07.2004 gün ve 25529 sayılı Resmi Gazete’de yayımlanarak, öngördüğü istisnalar dışındaki hükümleri yayım tarihinde yürürlüğe giren, 14.07.2004 tarih ve 5219 sayılı “Çeşitli Kanunlarda Değişiklik Yapılmasına Dair Kanun” ve ayrıca 5236 sayılı Kanun; katsayı artışı da uygulanmak suretiyle bu kanunların yürürlük tarihinden sonra yerel mahkemelerce verilen hükümler yönünden 2014 yılı için 6100 sayılı Hukuk Muhakemeleri Kanununun geçici 3. maddesindeki atıf nedeniyle 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu’nun 427.maddesindeki temyiz (kesinlik) sınırını 1.890,00 TL olarak değiştirmiştir.
+Alacağın bir kısmının dava edilmiş olması halinde temyiz (kesinlik) sınırının tespitinde alacağın tamamı gözetilmesi; tamamı dava edilen bir alacağın kısmen kabulünde ise temyiz (kesinlik) sınırının belirlenmesinde kabul ve reddedilen miktarların esas alınması HUMK'nun 427. maddesi hükmü gereğidir.
+Somut olayda; ödeme nedeniyle karar verilmesine yer olmadığına ilişkin karara karşı, davalı vekilinin 15.01.2015 tarihinde tavzih talebinde bulunularak, vekalet ücreti yönünden, maddi hatanın giderilmesi istendiği; Mahkemenin, 28.01.2015 tarih ve 2014/498 esas ve 572 karar sayılı ek kararı ile karar düzeltme koşulları oluşmadığından tavzih talebinin reddine karar verildiği, bu kez davalının ek kararı temyiz ettiği anlaşılmışsa da; dava konusu alacağın tamamı 262,32 TL olup, yukarıda değinilen temyiz (kesinlik) sınırının altında bulunduğu ve anılan ek karara karşı temyiz yoluna başvurulması hükmolunan miktar itibariyle mümkün bulunmadığından, davalının temyiz dilekçesinin miktar itibarıyla kesinlik nedeniyle REDDİNE, 14.04.2015 gününde oybirliğiyle karar verildi.
