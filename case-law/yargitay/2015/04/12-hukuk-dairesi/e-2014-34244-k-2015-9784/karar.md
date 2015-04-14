@@ -1,0 +1,11 @@
+12. Hukuk Dairesi 2014/34244 E. , 2015/9784 K.
+
+"İçtihat Metni"MAHKEMESİ:İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki taraflarca tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+1-Davalı-3. Kişinin temyiz itirazlarının incelenmesinde;
+Yargıtay ilamında belirtilen bozma sebepleri çerçevesinde işlem yapılarak karar verilmiş, bozma ile kesinleşen hususların yeniden temyiz sebebi yapılmasına usul hükümleri elvermemiş bulunmasına ve temyiz edilen kararda yazılı gerekçelere göre yerinde olmayan temyiz sebeplerinin reddiyle bozma gereğine ve usule uygun mahkeme kararının İİK'nun 366. ve HUMK'nun 438. maddeleri uyarınca (ONANMASINA),
+2-Davacı-alacaklının temyiz itirazlarının incelenmesinde;
+Alacaklının, kambiyo senetlerine mahsus haciz yoluyla başlattığı takipte, üçüncü kişi ... İnş.Ltd.Şirketi’ne İİK.nun 89/1.maddesi gereğince gönderilen haciz ihbarnamesine üçüncü şahıs tarafından itiraz edildiğini belirterek tazminata hükmedilmesi istemi ile icra mahkemesine başvurduğu, mahkemece, istemin kısmen kabul kısmen reddine karar verildiği görülmektedir.İİK.nun 89/4. maddesi koşullarında açılan tazminat davaları, genel hükümler dairesinde incelenip sonuçlandırılır. Bu nedenle kendisini vekil ile temsil ettiren ve davasında haklı çıkan taraf lehine avukatlık ücret tarifesi uyarınca nispi vekalet ücreti takdir edilmesi gerekir.
+Bu durumda alacaklı tarafından açılan tazminat davası kısmen kabul kısmen reddildiğine ve davacı alacaklı ile davalı 3. Kişi kendisini vekil ile temsil ettirdiğine göre davanın kabul-ret oranına göre avukatlık ücret tarifesi uyarınca nispi vekalet ücreti, harç ve yargılama giderine hükmedilmesi gerekirken yazılı şekilde hüküm tesisi isabetsizdir.
+SONUÇ : Davacı-alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yukarıda (2) nolu bentte yazılı nedenlerle İİK'nun 366. ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 14/04/2015 gününde oybirliğiyle karar verildi.
