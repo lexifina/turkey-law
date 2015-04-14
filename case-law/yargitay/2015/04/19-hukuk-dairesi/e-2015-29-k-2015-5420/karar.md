@@ -1,0 +1,13 @@
+19. Hukuk Dairesi 2015/29 E. , 2015/5420 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki itirazın iptali davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kabulüne yönelik olarak verilen hükmün süresi içinde davalı vekilince her ne kadar duruşmalı olarak temyiz edilmiş ise de, miktar itibariyle bu istemin reddiyle, incelemenin evrak üzerinde yapılmasına karar verildikten sonra dosya incelendi, gereği konuşulup düşünüldü.
+
+- K A R A R -
+
+Davacı vekili, faturaya dayalı alacaklarının tahsili için giriştikleri icra takibine davalının haksız olarak itiraz ettiğini iddia ederek, itirazın iptaline ve icra inkar tazminatına hükmolunmasını talep ve dava etmiştir.
+Davalı vekili, davacının müvekkiline takibe konu fatura karşılığı mal veya hizmet verdiğini kanıtlayamadığını savunarak, davanın reddini istemiştir.
+Mahkemece iddia, savunma, toplanan delillere, benimsenen asıl ve ek bilirkişi raporuna göre; davacının, davalıya fatura karşılığı malzeme satışı yapıp, bu satışı ticari defterlerine alacak olarak kaydettiği, borcun ödenmediği, davacının, davalıdan 8.019,28 TL alacaklı olduğu gerekçesiyle davanın kabulüne karar verilmiş, hüküm davalı vekili tarafından temyiz edilmiştir.
+Dava, faturaya dayalı alacağın tahsili için yapılan ilamsız icra takibine vaki itirazın iptali istemine ilişkindir. Davalı, aleyhindeki icra takibine yönelik olarak hem borca hem de icra dairesinin yetkisine itiraz etmiştir. Yetkili icra dairesinde takip yapılması itirazın iptali davası şartlarından birisidir. Somut olayda mahkemece, icra dairesinin yetkisine itiraz ile ilgili olumlu veya olumsuz bir karar verilmemesi doğru olmadığı gibi kabule göre de davalı vekili, takip ve dava konusu fatura içeriği malların alınmadığını savunduğundan davacının sözkonusu faturalardaki malları davalıya satıp, teslim ettiğini ispatlaması gerekir. Tek başına fatura düzenlenmesi akdi ilişkinin varlığının ve mal tesliminin kanıtı olamaz. Ayrıca faturaların davacı defterlerinde kayıtlı olması da teslimini kanıtlamaya yeterli değildir. Davacı, iddiasının delili olarak herbirinin altında teslim alan isim ve imzaları bulunan veresiye fişleri sunmuştur. Bu durumda mahkemece, icra dairesinin yetkisine yönelik itirazın yerinde görülmesi halinde, sözkonusu veresiye fişleri altındaki imzanın davalının yetkilisi ya da çalışanına ait olup olmadığı yönünden araştırma ve inceleme yapılarak tüm deliller birlikte değerlendirildikten sonra varılacak uygun sonuç dairesinde bir karar verilmesi gerekirken, eksik inceleme ile yazılı şekilde hüküm kurulması da isabetsizdir.
+SONUÇ: Yukarıda açıklanan nedenlerle kararın davalı yararına BOZULMASINA, peşin harcın istek halinde iadesine, 14.04.2015 gününde oybirliğiyle karar verildi.
