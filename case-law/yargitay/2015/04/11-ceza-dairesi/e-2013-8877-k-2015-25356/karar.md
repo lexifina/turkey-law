@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2013/8877 E. , 2015/25356 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : Mahkumiyet
+
+Hükümlü hakkında, resmi belgede sahtecilik suçundan mahkemece 13.11.2007 tarihinde 2007/541 karar sayılı kararla verilen erteli hapis cezasının temyiz edilmeden 21.11.2007 tarihinde kesinleştiği, ... Sulh Ceza Mahkemesi'nin erteli cezanın aynen infazı yönünde ihbarı üzerine ve mahkemenin yaptığı değerlendirme sonucunda 24.01.2011 günlü kararla hükmün açıklanmasının geri bırakılmasına karar verildiği, hükümlünün denetim süresinde suç işlediğinden bahisle mahkeme tarafından yeniden ele alınarak 03.05.2011 tarihinde hükmün açıklanmasına karar verildiği anlaşılmakla; hükümlü hakkında verilen "hükmün açıklanmasının geri bırakılmasına" ilişkin kararın 5560 sayılı Yasa ile değişik 5271 sayılı CMK.nun 231/12. maddesi uyarınca, Yargıtay Ceza Genel Kurulu'nun 03.02.2009 gün ve 250/13 sayılı kararında da açıklandığı üzere itiraza tabi olduğu, bu nedenle hükümlünün denetim süresi içinde yeni bir suç işlemesi nedeniyle açıklanması geri bırakılan hükmün yeniden açıklanması yönündeki kararında aynı yasa yoluna tabi olacağı anlaşılmakla, O yer Cumhuriyet savcısının temyizinin itiraz dilekçesi olarak kabulü ile, mercii tarafından karara bağlanmak üzere mahalline gönderilmesi için dosyanın Yargıtay Cumhuriyet Başsavcılığı’na TEVDİİNE, 14.04.2015 gününde oybirliğiyle karar verildi.
