@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2015/4627 E. , 2015/10167 K.
+
+"İçtihat Metni"Tebliğname No : 5 - 2015/24135
+
+Rüşvet almak ve vermek, görevi kötüye kullanma suçlarından sanık Ö.. C.. ve suç ortaklarının yapılan yargılanmaları sırasında; İzmir 6. Ağır Ceza Mahkemesiyle Ödemiş Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve İzmir 6. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Ödemiş Ağır Ceza Mahkemesinin 20/06/2014 gün ve 2014/152 E. 2014/173 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 14/04/2015 tarihinde oybirliğiyle karar verildi.
