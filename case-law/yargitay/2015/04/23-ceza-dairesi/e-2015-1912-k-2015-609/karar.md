@@ -1,0 +1,11 @@
+23. Ceza Dairesi 2015/1912 E. , 2015/609 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Nitelikli dolandırıcılık
+HÜKÜM : Beraat
+
+Dosya incelenerek gereği düşünüldü:
+Karar başlığında suç tarihinin “02/04/2010” olarak yazılması gerekirken “01/06/2010” olarak yazılması hususunun mahallinde düzeltilebilecek maddi hata niteliğinde olduğu belirlenerek yapılan incelemede;
+Dolandırıcılık suçunun oluşabilmesi için; failin bir kimseyi, kandırabilecek nitelikte hileli davranışlarla hataya düşürüp, onun veya başkasının zararına, kendisine veya başkasına yarar sağlaması gerekmektedir. Hile nitelikli bir yalandır. Fail tarafından yapılan hileli davranış belli oranda ağır, yoğun ve ustaca olmalı, sergileniş açısından mağdurun inceleme olanağını ortadan kaldıracak nitelikte bir takım hareketler olmalıdır.
+TCK'nın 158/1-e bendinde belirtilen, kamu kurum ve kuruluşlarının zararına olarak dolandırıcılık suçunun işlenmesi, nitelikli hal kabul edilmiştir. Hangi kurum ve kuruluşların, kamusal nitelik taşıdığı, o kurumun kadro bakımından bağlı olduğu durumu düzenleyen mevzuata göre belirlenir.
+Suç tarihinde sanık ...'ün hamile olması nedeniyle akrabası olan sanık ... ile birlikte sağlık ocağına müracaat ettiği, buradan sanık ...'ün ...Kadın Doğum Hastanesine sevk edildiği, hastane girişinin sanık ...'a ait yeşil kart üzerinden yapıldığı ve böylelikle sanık ...'ün doğumuna ilişkin giderlerin sanık ...'a ait yeşil kart üzerinden katılan kurum tarafından karşılanmasının sağlandığı iddia edilen olayda; sanıkların suça konu yeşil kart üzerinde her hangi bir tahrifat yapmadıkları, bu haliyle ilgilinin nüfus cüzdanı ve suça konu yeşil kart karşılaştırılmak suretiyle yapılacak basit bir denetimle sanıkların eylemlerinin ortaya çıkarılabileceği, sanıkların hastane yetkililerinin inceleme eğilimini ortadan kaldıracak aldatıcı davranışlarda bulunmadıkları anlaşıldığından sanıklar hakkında verilen beraat kararında bir isabetsizlik görülmemiştir. Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, katılan vekilinin yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA, 14/04/2015 tarihinde oybirliğiyle karar verildi.
