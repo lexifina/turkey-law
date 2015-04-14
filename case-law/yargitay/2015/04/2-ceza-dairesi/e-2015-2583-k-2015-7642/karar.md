@@ -1,0 +1,8 @@
+2. Ceza Dairesi 2015/2583 E. , 2015/7642 K.
+
+"İçtihat Metni"MAHKEMESİ : Asliye Ceza Mahkemesi
+SUÇ : Karşılıksız yararlanma
+
+Dosya incelenerek gereği düşünüldü:
+Sanık hakkında abone kaydı olmayan sayaç ile ikametinde elektrik kullanıldığına dair tutanak düzenlenerek kamu davası açıldığının anlaşılması karşısında, kuruma kaydı bulunmayan sayacın kullanıcısı tarafından istenildiği zaman değiştirilmesinin mümkün olduğu da dikkate alınarak, sanığın tüketim miktarının belirlenmesini engelleyecek şekilde sayaca müdahale edip etmediğinin tespiti açısından; mahallinde bilirkişi marifetiyle keşif yapılarak, kurulu güç tespit edilip, sanığın tutanağa konu yerde ikamet etmeye başladığı 2011 yılı ekim ayından tutanak tarihi olan 27.12.2011 tarihine kadar abonesiz dönemde normal kullanıma göre tüketebileceği ortalama elektrik miktarı bilirkişiye hesaplattırılarak, kayıtsız sayaçtan geçirilen tüketim miktarıyla uyumlu olup olmadığına dair bilirkişiden rapor alınıp, sanığın karşılıksız yararlanma kastıyla hareket edip etmediği belirlenerek, suçun sabit olduğunun tespiti halinde, varsa yaptığı ödemeler mahsup edildikten sonra sanığa bilirkişi tarafından hesaplanacak vergiler ve cazalar hariç kaçak kullanım bedelini ödemesi durumunda hakkında 6352 sayılı Yasa'nın geçici 2. maddesinin 2. fıkrası uyarınca ceza verilmesine yer olmadığına karar verileceği ihtarında bulunulup, ödemesi için makul bir süre de verilerek sonucuna göre, hukuki durumunun tayin ve tespiti gerekirken eksik araştırma ve inceleme sonucu, yazılı şekilde karar verilmesi,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu bakımdan yerinde görülmüş olduğundan, hükmün açıklanan nedenlerle istem gibi BOZULMASINA, 14.04.2015 gününde oybirliğiyle karar verildi.
