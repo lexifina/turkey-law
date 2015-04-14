@@ -1,0 +1,9 @@
+1. Ceza Dairesi 2015/14 E. , 2015/2273 K.
+
+"İçtihat Metni"Tebliğname No : 1 - 2014/10195
+MAHKEMESİ : İstanbul 21. Ağır Ceza Mahkemesi
+TARİHİ VE NO : 05/11/2013, 2013/317 (E) ve 2013/333 (K)
+SUÇ : Kasten öldürmeye teşebbüs
+
+1) Oluşa ve dosya kapsamına göre; mağdur silah sesleri üzerine başka bir odaya kaçarak içeriye girip kapıyı kilitlediği, sanık Sedat’ın, kilitli olan kapının penceresinden mağdur Nurdan'a birden fazla ateş ederek sağ skapula üst ve alt uç bölgelerinden isabetle sağ toraksta pnömotoraks ve homotoraks meydana getirecek ve yaşamını tehlikeye sokacak şekilde yaraladığı, kurşun çekirdeğinin birinin mağdurun kalp ve sternum bölgesinde kaldığı, sanığın yatak odasına yönelmesi nedeniyle mağdurun bu fırsattan yararlanarak bulunduğu odadan hızla çıkarak evden ayrıldığı olayda; suçta kullanılan silahın elverişliliği, mağdurun hedef alınan vücut bölgeleri, atış sayısı ve meydana gelen yaraların niteliği dikkate alındığında, 9 yıldan 15 yıla kadar hapis cezası öngören 5237 sayılı TCK.nun 35. maddesi ile uygulama yapılırken makul bir ceza tayini yerine, hiç isabet olmaması durumunda uygulanması mümkün olan alt sınırdan uygulama yapılarak eksik ceza tayini aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+2) Toplanan deliller karar yerinde incelenip, sanık mağdur kasten öldürmeye teşebbüs suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suç niteliği tayin, takdire ilişen cezayı azaltıcı sebebin niteliği takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre bozma üzerine verilen hükümde eleştiri nedeni dışında isabetsizlik görülmemiş olduğundan, sanık müdafiinin bir nedene dayanmayan ve yerinde görülmeyen temyiz itirazlarının reddiyle, hükmün tebliğnamedeki düşünce gibi ONANMASINA, 14/04/2015 gününde oybirliği ile karar verildi.
