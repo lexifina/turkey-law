@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2015/4719 E. , 2015/10316 K.
+
+"İçtihat Metni"Tebliğname No : 5 - 2015/30652
+
+Hırsızlık suçundan sanık F.. K.. ile nitelikli yağma suçundan sanıklar T.. D.. ve M.. G..'ın yapılan yargılanmaları sırasında; Kütahya 2. Asliye Ceza Mahkemesiyle Kütahya 1. Ağır Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriklerine, Kütahya 2. Asliye Ceza Mahkemesiyle Kütahya 1. Ağır Ceza Mahkemesine açılan davaların mağdurları aynı olmakla birlikte, suç tarihlerinin, sanıklarının ve olaylarının farklı olmasına, varsa ortak delillerin onaylı örneklerinin temininin de mümkün bulunmasına ve her iki dosyanın yargılama aşamasına göre birleştirilmelerinde fiili ve hukuki yarar bulunmamasına göre BİRLEŞTİRİLMESİNE YER OLMADIĞINA, Kütahya 2. Asliye Ceza Mahkemesinin 29/12/2014 gün ve 2014/780 E. 2014/800 K. sayılı birleştirme kararının KALDIRILMASINA, davaların her mahkemenin kendi dosyası üzerinden yürütülmesine, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 14/04/2015 tarihinde oybirliğiyle karar verildi.
