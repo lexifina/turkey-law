@@ -1,0 +1,19 @@
+9. Hukuk Dairesi 2014/1517 E. , 2015/14221 K.
+
+"İçtihat Metni"MAHKEMESİ : ... İŞ MAHKEMESİ
+DAVA : Taraflar arasındaki, kıdem tazminatı ile yıllık izin ücreti ve ikramiye alacaklarının ödetilmesi davasının yapılan yargılaması sonunda; ilamda yazılı nedenlerle gerçekleşen miktarın faiziyle birlikte davalıdan alınarak davacıya verilmesine ilişkin hüküm süresi içinde duruşmalı olarak temyizen incelenmesi davalı avukatınca istenilmesi üzerine dosya incelenerek işin duruşmaya tabi olduğu anlaşılmış ve duruşma için 14/04/2015 Salı günü tayin edilerek taraflara çağrı kağıdı gönderilmişti. Duruşma günü davalı adına Avukat ... ile karşı taraf adına Avukat ... geldiler. Duruşmaya başlanarak hazır bulunan avukatların sözlü açıklamaları dinlendikten sonra duruşmaya son verilerek Tetkik Hakimi tarafından düzenlenen rapor sunuldu, dosya incelendi gereği konuşulup düşünüldü:
+A) Davacı İsteminin Özeti:
+Davacı, iş sözleşmesini davalının hukuka aykırı tutumları nedeni ile feshettiğini ileri sürerek, kıdem tazminatı yıllık izin ve ödenmeyen ikramiye alacaklarını istemiştir.
+B) Davalı Cevabının Özeti:
+Davalı, davacının devamsızlık yaptığını savunarak, davanın reddini istemiştir.
+C) Yerel Mahkeme Kararının Özeti:
+Mahkemece, toplanan kanıtlar ve bilirkişi raporuna dayanılarak, davanın kısmen kabulüne karar verilmiştir.
+D) Temyiz:
+Kararı davalı temyiz etmiştir.
+E) Gerekçe:
+1-Dosyadaki yazılara toplanan delillerle kararın dayandığı kanuni gerektirici sebeplere göre, davalının aşağıdaki bendin kapsamı dışında kalan diğer temyiz itirazlarının reddine,
+2- 4857 sayılı İş Kanunu’nun 24/I.a maddesinde, “İş sözleşmesinin konusu olan işin yapılması işin niteliğinden doğan bir sebeple işçinin sağlığı veya yaşayışı için tehlikeli olursa”, işçi süresi belirli olsun veya olmasın iş sözleşmesini sürenin bitiminden önce veya bildirim süresini beklemeksizin feshedebileceği belirtilmiştir. Anılan normatif düzenlemede işçinin iş sözleşmesini haklı nedenle feshi “iş sözleşmesinin konusu olan işin yapılmasının işin niteliğinden doğan bir sebeple işçinin sağlığı veya yaşayışı için tehlikeli olması” olgusuna bağlanmıştır. Bu nedenle fesih hakkının doğması için tehlikenin işin niteliğinden kaynaklanması ve bu tehlike işçinin sağlığını veya yaşayışını etkilemelidir. İşçinin rahatsızlığı veya hastalığının işyeri ve iş koşulları ile ilişkisi ortaya konmalıdır. İşçinin iş sözleşmesini haklı nedenle feshi “iş sözleşmesinin konusu olan işin yapılmasının işin niteliğinden doğan bir sebeple işçinin sağlığı veya yaşayışı için tehlikeli olması” olgusuna bağlanmıştır.
+Somut uyuşmazlıkta, mahkemece davacının iş sözleşmesini feshinin haklı nedene dayandığı gerekçesi ile kıdem tazminatı isteğinin kabulüne karar verilmiştir.
+Dosya içeriğinde davacının hastalığının işin niteliğinden kaynaklandığı, bu hastalığın işyeri ve iş koşulları ile ilişkisi somut olarak ortaya konmamış, sağlık kurulu raporu da sunulmamıştır.Sadece davacının lumberve intervertebraldisk bozuklukları olduğu yönünde tedavi evrakları sunulmuştur. Bu nedenle davacının hastalığının veya rahatsızlığının başlamasına ve gerekse tekrarlanmasına işyeri ve çalışma koşullarının neden olup olmayacağı, rahatsızlığın işin niteliğinden kaynaklanıp kaynaklanmadığı, davacının sağlığı veya yaşayışı için tehlike yaratıp yaratmadığı yönlerinde rapor alınmalı ve sonucuna göre feshin haklı nedene dayanıp dayanamadığı değerlendirilmelidir. Eksik inceleme ve yetersiz sağlık raporu ile feshin haklı nedene dayandığının kabulü ile kıdem tazminatının tahsiline karar verilmesi hatalıdır.
+F) Sonuç
+Temyiz olunan kararın yukarıda yazılı sebepten BOZULMASINA, davalı yararına takdir edilen 1.100.00 TL duruşma avukatlık parasının karşı tarafa yükletilmesine, peşin alınan temyiz harcının istek halinde ilgiliye iadesine, 14/04/2015 gününde oybirliği ile karar verildi.
