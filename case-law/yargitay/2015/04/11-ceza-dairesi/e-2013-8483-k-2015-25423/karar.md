@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2013/8483 E. , 2015/25423 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : Mahkumiyet
+
+Ayrıntısı Yargıtay Ceza Genel Kurulunun 30.03.1992 gün ve 80/98 sayılı kararında da belirtildiği üzere, belgede sahtecilik suçlarında, önceden verilen rıza üzerine borçlu yerine onun imzasının atılmasında zarar verme bilinç ve iradesi ile hareket edilmediğinden suç kastından söz edilemeyeceği, rızanın açık veya zımni olabileceği cihetle; somut olayda sanık ...'nın aşamalardaki savunmalarında diğer sanık ...'nin akrabası olduğunu, suça konu çeki ...'nin kaynı ve aynı zamanda beraber iş ortaklığı yaptığı...'dan hatıra binaen kullanmak üzere aldığını, kendisinin de borçlarına karşılık şikayetçi firmaya verdiğini ve borcunu kabul ettiğine yönelik savunmasının, suça konu çekte keşideci olan sanık ...'nin, ...'nın yakın akrabası olup ... iş aldıklarını ve kullanmak üzere hatır çeki istemesi üzerine kullanması amacıyla verdiğine ilişkin beyanı ile doğrulanması ve mahkemenin kabulünün de bu şekilde olması karşısında; çekin, sahibi tarafından rıza dahilinde verilip daha sonra düzenlenerek keşide edilmesi eyleminde sanığın sahtecilik kastıyla hereket ettiğinden söz edilemeyeceği ve bu halde suçun manevi unsurunun gerçekleşmediği gözetilerek beraati yerine yazılı şekilde mahkumiyetine karar verilmesi,
+Yasaya aykırı, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, bozmanın 1412 sayılı CMUK'nın 325. maddesi uyarınca sanık ...'ye teşmiline, 14.04.2015 gününde oybirliği ile karar verildi.
