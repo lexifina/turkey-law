@@ -1,0 +1,16 @@
+8. Hukuk Dairesi 2014/9719 E. , 2015/8360 K.
+
+"İçtihat Metni"İcra Hukuk Mahkemesi
+DAVA TÜRÜ : İcra emrine itiraz
+
+Yukarıda tarih ve numarası yazılı Mahkeme kararının müddeti içinde temyizen tetkiki temyiz eden tarafından istenmesi üzerine bu işle ilgili dosya mahallinden Daire'ye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+
+K A R A R
+
+Borçlu vekili İcra Mahkemesi'ne başvurusunda, vekil edeni hakkında İcra Müdürlüğü'nün 2013/25035 Esas sayılı dosyasından takip yapıldığını, takip talebi ve ödeme emrinde vergi kimlik numarasının yazılmadığını, takibe konu mahkeme kararının kesinleşmeden takibe konulamayacağını, faiz hesabının ilama aykırı yapıldığını ileri sürerek icra takibinin iptaline karar verilmesini istemiştir.
+Mahkemece, takip talebi ve icra emrinde İİK'nun 58/1 maddesi uyarınca, alacaklının vergi kimlik numarası ile ödemenin yapılacağı banka adı ve hesap bilgilerinin yazılı olmadığı, bu anlamda kısmen banka hesap numarası yönünden icra emrinin takip talebine uygun da düzenlenmediği, yine icra emrinde faizin başlangıç ve bitiş tarihlerinin yazılı olmadığı, bunun İİK'nun 58/3 maddesine aykırı olduğu gerekçesi ile şikayetin kabulüne, icra emrinin iptaline karar verilmiştir. Hüküm alacaklı vekili tarafından temyiz edilmiştir.
+İİK'nun 58/1.maddesine göre takip talebinde alacaklının ve varsa kanuni temsilcisinin ve vekilinin adı, soyadı, vergi kimlik numarası, şöhret ve yerleşim yerinin yazılı olması ve aynı kanunun 60/1.maddesine göre de alacaklı ile ilgili bu bilgilerin takip talepnamesine uygun olarak ödeme emrinde de gösterilmesi gerektiği belirtilmiş bulunmaktadır.
+Ayrıca, alacaklı takibini bir vekil vasıtası ile yapmakta ise takip talebinde ve ödeme emrinde ayrıca vekilin adı, soyadı ve adresinin gösterilmesi takip talebine vekaletnamenin aslı ve onanmış bir örneğinin eklenmesi gerekir.
+Somut olayda, Mahkemece her ne kadar alacaklının vergi kimlik numarası, ödemenin yapılacağı banka hesap bilgileri ile faizin başlangıç ve bitiş tarihlerinin yazılı olmadığı gerekçesi ile şikayetçi yönünden icra emrinin iptaline karar verilmiş ise de, takip talebi ile icra emrinde faiz başlangıç tarihleri belirtilmiş olup, Yasa'da faizin bitiş tarihlerinin belirtilmesi zorunluluğu bulunmamaktadır. Vergi kimlik numarası ile ödemenin yapılacağı banka hesap bilgilerinin ise her zaman tamamlanması mümkün olup, ödeme emrinin iptali nedeni olarak kabul edilemez. (HGK.nun 23.06.2004 tarih ve 2004/12-356 - 379 sayılı kararı)
+O halde, Mahkemece, borçlunun sair itirazları incelenerek, oluşacak sonuca göre bir karar verilmesi gerekirken eksik inceleme ile sonuca gidilmesi isabetsizdir.
+SONUÇ: Alacaklı vekilinin temyiz itirazlarının kabulü ile Mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve 6100 sayılı HMK'nun Geçici 3. maddesi yollamasıyla 1086 sayılı HUMK'nun 428. maddeleri uyarınca BOZULMASINA, taraflarca HUMK'nun 388/4. (HMK m.297/ç) ve İİK'nun 366/3. maddeleri gereğince Yargıtay Daire ilamının tebliğinden itibaren ilama karşı 10 gün içinde karar düzeltme isteğinde bulunulabileceğine 14.04.2015 tarihinde oybirliğiyle karar verildi.
