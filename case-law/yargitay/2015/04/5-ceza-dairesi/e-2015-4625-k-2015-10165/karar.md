@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2015/4625 E. , 2015/10165 K.
+
+"İçtihat Metni"Tebliğname No : 5 - 2015/23063
+
+Dolandırıcılık suçundan sanık E.. E..'un yapılan yargılanması sırasında; İzmir 10. Ağır Ceza Mahkemesiyle Ankara 11. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Ankara 11. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen İzmir 10. Ağır Ceza Mahkemesinin 29/12/2014 gün ve 2014/436 E. 2014/266 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 14/04/2015 tarihinde oybirliğiyle karar verildi.
