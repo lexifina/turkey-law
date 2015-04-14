@@ -1,0 +1,6 @@
+4. Hukuk Dairesi 2014/11882 E. , 2015/4762 K.
+
+"İçtihat Metni"Asliye Hukuk Mahkemesi
+
+Davacılar ... ve diğerleri vekili Avukat ... tarafından, davalı T.C. Adalet Bakanlığı aleyhine 15/05/2013 gününde verilen dilekçe ile icra müzekkeresinin sahteliğinin tespiti ve iptali istenmesi üzerine yapılan yargılama sonunda; Mahkemece davanın usulden reddine dair verilen 04/12/2013 günlü kararın Yargıtay’da duruşmalı olarak incelenmesi davacılar vekili tarafından süresi içinde istenilmekle, daha önceden belirlenen 14/04/2015 duruşma günü için yapılan tebligat üzerine temyiz eden davacılar gelmedi, karşı taraftan davalı hazine vekili Avukat ... geldi. Açık duruşmaya başlandı. Süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten ve hazır bulunanın sözlü açıklaması dinlendikten sonra tarafa duruşmanın bittiği bildirildi. Dosyanın görüşülmesine geçildi. Tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği düşünüldü.
+Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere göre yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA ve davalı yararına takdir olunan 1.100,00 TL duruşma avukatlık ücreti ile aşağıda yazılı onama harcının davacılara yükletilmesine 14/04/2015 gününde oybirliğiyle karar verildi.
