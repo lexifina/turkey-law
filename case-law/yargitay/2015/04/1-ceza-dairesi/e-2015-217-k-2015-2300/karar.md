@@ -1,0 +1,11 @@
+1. Ceza Dairesi 2015/217 E. , 2015/2300 K.
+
+"İçtihat Metni"Tebliğname No : 1 - 2014/410347
+MAHKEMESİ : Konya 1. Ağır Ceza Mahkemesi
+TARİHİ VE NO : 12/03/2013, 2011/484 (E) ve 2013/95 (K)
+SUÇ : Tasarlayarak öldürme ve bu suça yardım, kasten yaralama
+
+Toplanan deliller karar yerinde incelenip, sanık maktul karşı kasten öldürme, sanık kasten öldürmeye yardım suçlarının sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suç nitelikleri tayin, cezaları azaltıcı sebebin niteliği takdir kılınmış, savunmaları inandırıcı gerekçelerle reddedilmiş, sanık hakkında kasten öldürmeye yardım suçundan elde edilen delillerin hükümlülüğe yeter nitelik ve derecede bulunmadığı gerekçeleri gösterilerek mahkemece kabul ve takdir kılınmış, incelenen dosyaya göre verilen hükümlerde bozma nedeni dışında bir isabetsizlik görülmemiş olduğundan, sanık Yusuf müdafiinin vasfa, haksız tahrik bulunduğuna, sanık müdafiinin bir nedene dayanmayan, katılan vekilinin sanık yönünden cezaların az olduğuna, takdiri indirimin uygulanmaması gerektiğine yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle;
+A- Sanık hakkında maktule karşı kasten öldürme, katılan karşı kasten yaralama suçlarından kurulan mahkumiyet hükümleri ile sanık hakkında maktule karşı kasten öldürmeye yardım suçundan kurulan beraat hükümlerinin tebliğnamedeki düşünce gibi ONANMASINA,
+B- Sanık hakkında maktule karşı kasten öldürmeye yardım suçundan kurulan hükme yönelik temyize gelince;
+Oluş ve dosya kapsamına göre, olay tarihinde sanık maktule öldürmesinde ve katılan yaralamasında kullandığı av tüfeğini olay tarihinden 3-4 gün önce evinde saklayan, olay yerine getiren ve olay sırasında sanık işareti ile maktule ve katılanlardan gizleyerek araçtan alıp sanık veren daha sonra da birlikte kaçan sanık eyleminde yardımın ulaştığı boyut ve netice gözetilerek, 15-20 yıl arasında ceza öngören 5237 sayılı TCK'nun 39/2-c maddesinin uygulaması sırasında üst sınırdan ceza tayini yerine yazılı şekilde alt sınırdan hüküm kurulmak suretiyle eksik ceza tayini, Bozmayı gerektirmiş, katılan vekilinin temyiz itirazları bu nedenle yerinde görüldüğünden, hükmün tebliğnamedeki düşünceye aykırı olarak BOZULMASINA, 14/04/2015 gününde oybirliği ile karar verildi.
