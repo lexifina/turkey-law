@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2015/4777 E. , 2015/10211 K.
+
+"İçtihat Metni"Tebliğname No : 5 - 2015/11521
+
+Hırsızlık suçundan sanık S.. M.. ve suç ortaklarının yapılan yargılanmaları sırasında; Beykoz 1. Asliye Ceza Mahkemesiyle Kocaeli 2. Asliye Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, Beykoz 1. Asliye Ceza Mahkemesine ve Kocaeli 2. Asliye Ceza Mahkemesine açılan davaların mağdurları ve olaylarının farklı olmasına, varsa ortak delillerin onaylı örneklerinin temininin de mümkün bulunmasına, her iki dosyanın yargılama aşamasına göre birlikte yürütülmelerinde usul ekonomisi ve maddi hakikatin tespiti yönünde fiili ve hukuki yarar bulunmadığından Beykoz 1. Asliye Ceza Mahkemesinin 2014/56 Esas sayılı dava dosyası ile Kocaeli 2. Asliye Ceza Mahkemesinin 2013/558 Esas sayılı dava dosyalarının BİRLEŞTİRİLMESİNE YER OLMADIĞINA, Beykoz 1. Asliye Ceza Mahkemesinin 22/10/2014 gün ve 2014/56 Esas, 2014/814 Karar sayılı birleştirme kararının KALDIRILMASINA, davaların her mahkemenin kendi dosyası üzerinden yürütülmesine, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 14/04/2014 tarihinde oybirliğiyle karar verildi.
