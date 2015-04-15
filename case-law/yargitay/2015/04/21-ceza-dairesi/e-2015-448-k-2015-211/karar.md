@@ -1,0 +1,8 @@
+21. Ceza Dairesi 2015/448 E. , 2015/211 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Nitelikli dolandırıcılık, resmi belgede sahtecilik
+HÜKÜM : Beraat
+
+Dosya kapsamına göre, suç tarihinin... Müdürlüğü ... Başkanlığı görevlilerince soruşturmanın yapıldığı 25.03.2005 tarihinden ileri gidemeyeceği belirlenerek yapılan incelemede gereği görüşüldü;
+5237 sayılı Türk Ceza Kanununun 7 ve 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükmü karşısında; sanığa yüklenen “nitelikli dolandırıcılık” suçunun yasada gerektirdiği cezasının türü ve üst sınırı itibariyle tabi olduğu suç tarihinde yürürlükte bulunan ve sanık lehine olan 765 sayılı TCK.nun 102/4. maddesinde öngörülen 5 yıllık; “resmi belgede sahtecilik” suçu yönünden ise suç tarihinden sonra yürürlüğe giren ve sanık lehine olan 5237 sayılı TCK'nun 204/1. maddesinde öngörülen cezasının miktarına göre tabi olduğu aynı Kanunun 66/1-e maddesinde öngörülen 8 yıllık asli dava zamanaşımının, kesici son işlem olan sanığın sorgusunun yapıldığı 27.02.2007 tarihinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış, katılan vekilinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan sair yönleri incelenmeyen hükümlerin CMUK'nun 322. maddesindeki yetkiye dayanılarak sanık hakkındaki kamu davalarının gerçekleşen asli zamanaşımı nedeniyle “nitelikli dolandırıcılık” suçu bakımından 765 sayılı TCK.nun 102/4; “resmi belgede sahtecilik” suçu yönünden ise, 5237 sayılı TCK.nun 66/1-e ve 5271 sayılı CMK’nun 223/8. maddeleri gereğince DÜŞÜRÜLMESİNE, 15.04.2015 gününde oybirliği ile karar verildi.
