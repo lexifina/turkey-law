@@ -1,0 +1,5 @@
+4. Hukuk Dairesi 2015/409 E. , 2015/4799 K.
+
+"İçtihat Metni"Asliye Hukuk Mahkemesi
+
+01/04/2015 tarihinde kabul edilip 11/04/2015 günlü Resmi Gazetede yayımlanarak yürürlüğe giren 6644 sayılı Yasa'nın 2. maddesi ile 2797 sayılı Yargıtay Kanunu'nun 60. maddesi başlığı ile birlikte değiştirilmiştir. Bu düzenlemeye göre, dosya kendisine gönderilen ilgili hukuk dairesi bir ay içinde yapacağı ön inceleme sonucunda işbölümü bakımından kendisini görevli görmez ise gerekçeleri ile birlikte dosyayı Hukuk İşbölümü İnceleme Kurulu'na gönderecektir. Dosya içeriğine, temyizin kapsamına, uyuşmazlığın 09/07/2007 tarihinde Dairemizce önceki karar bozulmuş ise de, Yargıtay Büyük Genel Kurulu'nun 21/01/2013 gün ve bir sayılı kararı ile trafik kazasına dayalı tüm tazminat istemleri Yargıtay Hukuk Dairesi'nin görev alanına alınmakla yukarıdaki yasal düzenleme de dikkate alındığında dosyanın görevli Daire belirlenmek üzere Hukuk İşbölümü İnceleme Kurulu'na gönderilmesine 15/04/2015 gününde oybirliğiyle karar verildi.
