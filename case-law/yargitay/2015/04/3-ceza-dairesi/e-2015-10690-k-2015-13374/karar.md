@@ -1,0 +1,8 @@
+3. Ceza Dairesi 2015/10690 E. , 2015/13374 K.
+
+"İçtihat Metni"Tebliğname No : 2015/70370- Kanun Yararına Bozma
+Sanık M.. K..'nın diğer sanık B.. K..'ya yönelik fiili nedeniyle kasten yaralama suçundan 5237 sayılı Türk Ceza Kanunu'nun 86/2, 86/3-e ve 62. maddeleri uyarınca 3.000,00 Türk Lirası adli para cezası ile cezalandırılmasına dair Pütürge Sulh Ceza Mahkemesinin 04/09/2013 tarihli ve 2011/136 esas, 2013/61 sayılı kararına karşı Adalet Bakanlığı'nın 18.02.2015 tarih ve 2015/4247 – 12774 sayılı yazısıyla kanun yararına bozma isteminde bulunulduğundan bu işe ait dava dosyası Yargıtay Cumhuriyet Başsavcılığı'nın 02.03.2015 tarih ve 2015/70370 sayılı tebliğnamesi ile Dairemize gönderilmekle incelendi.
+Mezkur ihbarnamede;
+Dosya kapsamına göre; 5271 sayılı Ceza Muhakemesi Kanunu'nun 225/1. maddesi gereğince, hükmün ancak iddianamede unsurları gösterilen suça ilişkin fiil ve fail hakkında verilebileceği cihetle, Sanık M.. K..’nın diğer sanık B.. K..’ya yönelik fiili nedeniyle iddianamede bir talep olmaması karşısında, fiil hakkında dava açılmadığı gözetilmeden yazılı şekilde karar verilmesinde; isabet görülmediğinden bahisle, 5271 sayılı CMK'nin 309. maddesi gereğince anılan kararın bozulması lüzumunun ihbar olunduğu anlaşıldı.
+Gereği görüşülüp düşünüldü:
+Adalet Bakanlığı'nın kanun yararına bozma isteyen yazısına dayanan tebliğnamede ileri sürülen düşünce yerinde görüldüğünden; Pütürge Sulh Ceza Mahkemesinin 04/09/2013 tarihli ve 2011/136 esas, 2013/61 sayılı Kararının 5271 sayılı CMK'nin 309/4. maddesi gereğince kanun yararına BOZULMASINA, dosyanın mahalline gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 15.04.2015 gününde oybirliğiyle karar verildi.
