@@ -1,0 +1,12 @@
+23. Ceza Dairesi 2015/1382 E. , 2015/629 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Özel belgede sahtecilik, nitelikli dolandırıcılık
+HÜKÜM : Beraat
+
+Dosya incelenerek gereği düşünüldü:
+Dolandırıcılık suçunun oluşabilmesi için; failin bir kimseyi, kandırabilecek nitelikte hileli davranışlarla hataya düşürüp, onun veya başkasının zararına, kendisine veya başkasına yarar sağlaması gerekmektedir. Hile nitelikli bir yalandır. Fail tarafından yapılan hileli davranış belli oranda ağır, yoğun ve ustaca olmalı, sergileniş açısından mağdurun inceleme olanağını ortadan kaldıracak nitelikte bir takım hareketler olmalıdır.
+TCK'nın 158/1-d bendinde belirtilen, kamu kurum ve kuruluşlarının, kamu meslek kuruluşlarının, siyasî parti, vakıf veya dernek tüzel kişiliklerinin araç olarak kullanılması suretiyle dolandırıcılık suçunun işlenmesi, nitelikli hâl kabul edilmiştir. Söz konusu kurum ya da kuruluşların konumunun suçun işlenmesinde kolaylık sağlayacağı düşüncesi, bu kurum ve kuruluşların bu suçta araç olarak kullanılmasının, ağırlaştırıcı neden olmasını gerektirmiştir.
+Bu nitelikli halin uygulanabilmesi için, bunların isminin kullanılması yeterli olmayıp bunlara ait maddi varlığın veya bu tüzel kişiliklerle bağ kurulmasını sağlayan somut başka olguların kullanılması gerekir. Bu kurumlara ait kimlik belgesinin gösterilmesi, basılı evrak ve makbuzların sunulması, taşıtın kullanılması, mağdur üzerinde bentte sayılan tüzel kişiliklerden gelinildiğine veya buralardan aranıldığına dair bir düşünce oluşturulması ve mağdurun aldatılması gerekmektedir.
+Bu açıklamalar çerçevesinde somut olay değerlendirildiğinde; sanığın yabancı uyruklu şahıslardan para temin etmek için, aralarında muvazaalı olarak düzenlenen, esasen herhangi bir geçerliliği bulunmayan gayrimenkul satış vaadi sözleşmesine dayalı olarak katılan hakkında icra takibi başlatması sonucu haksız şekilde menfaat temin etmek suretiyle özel belgede sahtecilik ve nitelikli dolandırıcılık suçlarını işlediğinin iddia edildiği olayda; sanığın beraatına yönelik mahkemenin kabulünde herhangi bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre; katılanın yerinde görülmeyen temyiz itirazlarının reddiyle, hükümlerin ONANMASINA, 15/04/2015 tarihinde oy birliğiyle karar verildi.
