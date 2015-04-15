@@ -1,0 +1,11 @@
+4. Hukuk Dairesi 2015/1140 E. , 2015/4784 K.
+
+"İçtihat Metni"Sulh Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalı ... aleyhine 23/09/2011 gününde verilen dilekçe ile itirazın iptalinin istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kabulüne dair verilen 07/12/2012 günlü kararın Yargıtay’ca incelenmesi taraflar vekillerince süresi içinde istenilmekle temyiz dilekçelerinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dava, sulama bedelinin tahsili amacıyla başlatılan icra takibine karşı yapılan itirazın iptali, takibin devamı ve icra inkar tazminatı istemine ilişkindir. Mahkemece davanın kabulüne karar verilmiş; hüküm, taraflar vekillerince temyiz edilmiştir.
+Davacı, davalının sulama birliğine ait kanallardan arazilerini suladığı halde 2008, 2009 ve 2010 yıllarına ait sulama bedellerini ödememesi nedeniyle hakkında yapılan icra takibine haksız olarak itiraz ettiğini belirterek, itirazın iptaline, takibin devamına ve icra inkar tazminatına karar verilmesini talep etmiştir.
+Davalı, arazisini davacıya ait suyla sulamadığını beyanla davanın reddini savunmuştur.
+Mahkemece; davacının davasında haklı olduğu belirtilerek davanın kabulüne karar verilmiştir.
+Dosyadaki bilgi ve belgeler ve özellikle mahkemece keşif sırasında dinlenen mahalli bilirkişiler ile yargılama sırasında dinlenen tanıkların beyanlarından, davacının dava konusu taşınmazı içinden çıkan kaynaktan suladığı anlaşılmaktadır. Yine jeoloji mühendisi bilirkişinin 25/06/2012 tarihli raporunda, davacının taşınmazında yeraltı suyunun yüzeylendiğinin gözlemlendiği, bundan ötürü ayrıca bir sulama gereğinin bulunmadığı, söz konusu alanda mevcut olan yer altı sularının tüm alanı sulayabilecek kapasitede bulunduğu belirtilmiştir. Şu durumda davacıya ait taşınmazın, davacı birliğe ait su ile sulandığı kanıtlanamadığından davanın reddine karar verilmesi gerekirken, yazılı şekilde karar verilmesi doğru olmamıştır. Kararın bu nedenle bozulması gerekmiştir.
+SONUÇ: Temyiz olunan kararın yukarıda açıklanan nedenlerle BOZULMASINA, bozma nedenine göre davacının tüm, davalının diğer temyiz itirazlarının şimdilik incelenmesine yer olmadığına ve davalıdan peşin alınan harcın istek halinde geri verilmesine 15/04/2015 gününde oybirliğiyle karar verildi.
