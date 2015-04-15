@@ -1,0 +1,8 @@
+2. Ceza Dairesi 2014/3391 E. , 2015/7753 K.
+
+"İçtihat Metni"MAHKEMESİ : Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık, işyeri dokunulmazlığını bozma, mala zarar verme
+
+Dosya incelenerek gereği düşünüldü:
+7201 sayılı Tebligat Kanunu'nun 19.maddesine göre tutuklu ve hükümlülere ait tebliğlerin yapılmasını, bunların bulunduğu müessese müdür veya memurunun temin edeceği, yine Tebligat Kanunu'nun Uygulanmasına Dair Yönetmelik'in 28.maddesine göre de (1) “tutuklu ve hükümlülere tebligat yapılmasını, bu kişilerin bulunduğu kurum müdürü, müdür yoksa orayı idare eden memur temin eder. (2) Bir yıl veya daha fazla hürriyeti bağlayıcı ceza ile mahkûm olup kendilerine kanuni temsilci atanmış olanlara ait tebligat, 19. maddeye göre yapılır. (3) Tutuklu ve hükümlüye tebligat yapılamazsa tebliğ mazbatasına müdür veya memur tarafından belirtilen sebep şerh verilir” şeklindeki düzenlemeler birlikte değerlendirildiğinde;
+Somut olayda, ....... Tipi Kapalı Ceza İnfaz Kurumunda başka suçtan hükümlü olarak bulunan sanıkların yokluğunda verilen kararın “yetkili memur Yaşar Demirbilek, infaz katibi-161” imzasına tebliğ edilmesi nedeniyle, yukarıda anılan maddeler gereğince yapılmayan tebligatların usulsüz olduğunun anlaşılması karşısında; UYAP kayıtlarına göre halen aynı cezaevinde bulundukları anlaşılan sanıklara gerekçeli kararın usulüne uygun olarak tebliği ile buna ilişkin tebliğ evrakı ile birlikte, verilmesi halinde temyiz dilekçeleri de eklenerek dosyanın temyiz incelemesi için Dairemize gönderilmesi amacıyla, mahalline iade edilmek üzere Yargıtay Cumhuriyet Başsavcılığına GÖNDERİLMESİNE, 15/04/2015 gününde oybirliğiyle karar verildi.
