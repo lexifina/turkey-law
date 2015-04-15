@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2013/7413 E. , 2015/25443 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Ceza Mahkemesi
+SUÇ : Resmi belgenin düzenlenmesinde yalan beyan
+HÜKÜM : Mahkumiyet
+
+Resmi belgenin düzenlenmesi sırasında yalan beyan suçunun oluşması için, kişinin açıklamaları üzerine yetkili bir kamu görevlisi tarafından resmi bir belgenin düzenlenmesi ve düzenlenen resmi belgenin, beyanın doğruluğunu ispat edici bir güce sahip olması gerekir. Yalan beyanın tek başına kanıtlama gücünün bulunmadığı, bu beyana rağmen görevlinin, beyan edilen hususların doğruluğunu araştırıp da belgeyi sonra düzenlemesinin gerekli olduğu takdirde, belgeye dayanak oluşturan bilgi yalan beyan olmayıp görevlinin araştırması sonucu ulaştığı bilgi olduğundan yine beyan olunan bilgiler ilgili memur ya da makamın başkaca araştırma yapmasını, belge incelemesini gerektirirse veya yalan beyan üzerine memurun kandırılamaması neticesinde doğru şekilde belge oluşturulması durumunda anılan suçun oluşmayacağı açıktır.
+Yukarıdaki açıklamalar ışığında somut olay değerlendirildiğinde; hakkında yakalama kararı bulunan sanığın, vefat eden arkadaşına ait sürücü belgesini görevlilere ibraz ettiği, ancak sürücü belgesindeki fotoğrafın sanığa benzemediği farkedilip tekrar sorulması üzerine bu kez sanığın gerçek kimliğini itiraf ettiği, yalan beyana inanılmayıp gerçek kimlik bilgilerine göre resmi belge düzenlendiği anlaşılmakla, olayda resmi belgenin düzenlenmesinde yalan beyanda bulunmak suçunun unsurları itibariyle oluşmadığı gözetilmeden, yazılı şekilde mahkumiyet hükmü tesis edilmesi,
+Yasaya aykırı, Cumhuriyet savcısının temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı, 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nun 321. maddesi uyarınca BOZULMASINA, 15.04.2015 gününde oybirliğiyle karar verildi.
