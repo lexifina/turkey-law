@@ -1,0 +1,8 @@
+1. Ceza Dairesi 2014/1918 E. , 2015/2355 K.
+
+"İçtihat Metni"Tebliğname No : 1 - 2013/160857
+MAHKEMESİ : Malatya 1. Ağır Ceza Mahkemesi
+TARİHİ VE NO : 21/02/2013, 2010/108 (E) ve 2013/69 (K)
+SUÇ : Kasten yaralama
+
+Toplanan deliller karar yerinde incelenip, sanığın eyleminin sübutu kabul, cezayı azaltıcı haksız tahrik ve takdiri indirim sebebinin nitelik ve derecesi takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre verilen hükümde bozma nedeni dışında isabetsizlik görülmemiş olduğundan, sanık müdafiinin suç vasfına yönelen ve yerinde görülmeyen sair temyiz itirazlarının reddine;Ancak;Oluşa ve dosya içeriğine göre, arkadaş olan mağdur ile sanığın aldıkları alkolün etkisiyle aralarında çıkan tartışmanın kavgaya dönüştüğü, arabanın içinde yaşanan boğuşma sonrasında gittikleri kahvede tartışmanın sürdüğü sırada, sanığın tabanca ile yaklaşık 2-3 metre mesafeden, hedef gözeterek ateş edip sol pariatel bölgede sıyrık oluşturacak şekilde mağduru yaraladıktan sonra iki el daha ateş ettiği, olay yerinde bulunan tanıkların müdahalesi ile eylemine son verdiği anlaşılan olayda; suçta kullanılan elverişli silah, hedef alınan vücut bölgesi, meydana gelen yaralanmanın niteliği, engel sebebin varlığı dikkate alındığında, sanığın kastının öldürmeye yönelik olduğu ve kasten öldürmeye suçundan cezalandırılması gerektiği gözetilmeden yanılgılı değerlendirme sonucu yazılı şekilde kasten yaralama suçundan hüküm kurulması, Bozmayı gerektirmiş olup, sanık müdafiinin ve Cumhuriyet Savcısının temyiz itirazları bu itibarla yerinde görülmekle, hükmün tebliğnamedeki düşünce gibi BOZULMASINA, 15/04/2015 günü oybirliği ile karar verildi.
