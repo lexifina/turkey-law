@@ -1,0 +1,6 @@
+Hukuk Genel Kurulu 2015/562 E. , 2015/1197 K.
+
+"İçtihat Metni"MAHKEMESİ : İstanbul Anadolu 3. Asliye Ticaret Mahkemesi
+
+Taraflar arasındaki dava "anonim şirket hisselerinin aidiyetinin tespiti ve tescili" davasından dolayı, bozma üzerine direnme yoluyla; İstanbul Anadolu 3. Asliye Ticaret Mahkemesince verilen 27.02.2014 gün ve 2013/460 E., 2014/58 K. sayılı kararın bozulmasını kapsayan ve Yargıtay Hukuk Genel Kurulundan çıkan 12.11.2014 gün ve 2014/11-801 E., 2014/891 K sayılı ilamın, karar düzeltilmesi yoluyla incelenmesi davacılar vekili tarafından verilen dilekçe ile istenilmiş olmakla; Hukuk Genel Kurulunca dilekçe, düzeltilmesi istenen ilam ve dosyadaki ilgili bütün kağıtlar okunduktan sonra gereği görüşüldü:
+Temyiz ilamında gösterilen gerektirici nedenlere göre 6217 sayılı Kanun'un 30. maddesi ile 6100 sayılı Hukuk Muhakemeleri Kanunu’na eklenen “Geçici madde 3” atfıyla uygulanmakta olan 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu’nun 440. maddesinde sayılan sebeplerden hiçbirisine uygun olmayan karar düzeltme isteğinin REDDİNE, aynı Kanun'un 442/3. ve 4421 sayılı Kanunun 4/b-1 maddeleri gereğince takdiren 248,00 TL. para cezasının karar düzeltme isteyenden alınarak Hazineye gelir kaydedilmesine, 15.04.2015 gününde oyçokluğu ile karar verildi.
