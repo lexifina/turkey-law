@@ -1,0 +1,10 @@
+7. Ceza Dairesi 2014/9760 E. , 2015/14153 K.
+
+"İçtihat Metni"MAHKEMESİ : Asliye Ceza Mahkemesi
+SUÇ : 4733 sayılı Yasa'ya muhalefet
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+1-Mahkemelerin her türlü kararlarının gerekçeli olmasının Anayasa’nın 141/3, 5271 sayılı CMK 34, 230 ve 289/g maddelerinin amir hükmü olduğu dikkate alınarak; iddia, savunma, sanıkların lehinde ve aleyhindeki delillerin tartışılması, sübutu kabul edilen veya edilmeyen eylemlerin belirlenerek sanıklara yüklenen suçun yasal öğelerinin gösterilmesi gerektiği gözetilmeden, yazılı şekilde gerekçeden yoksun hüküm kurulması,
+2-Suç tarihi ve ele geçen eşyanın niteliğine göre, sanıkların 5752 sayılı Yasa ile değişik 4733 sayılı Yasa'nın 8/4.maddesi uyarınca cezalandırılması gerektiği gözetilmeksizin yazılı şekilde hüküm tesisi,
+3-CMK'nın 231. maddesinde düzenlenen hükmün açıklanmasının geriye bırakılması müessesine engel hali bulunmayan sanığın savunmasında, hükmün açıklanmasının geriye bırakılmasını kabul ettiğini beyan ettiği ve dosyada Kaçak Eşyaya Mahsus Tespit Varakası bulunmadığından zarardan haberdar olmadığı da nazara alınarak, kaçakçılık suçlarında yasal olmayan yollardan yurda getirilen veya yurt içinde alım satıma konu edilen eşyanın, ithalinde öngörülen... ile diğer eş etkili vergiler ve mali yüklerin ödenmemesi nedeniyle, yoksun kalınan miktarın kamu zararı olduğu ve bu zararın ödenmesi için süre verilerek sonucuna göre gerektiğinde CMK'nun 231/9. maddesi de gözetilerek bir karar verilmesi gerekirken, müşteki kurum zararı dikkate alındığından bahisle ve başka bir gerekçe de gösterilmeden 5271 sayılı CMUK.nun 231.maddesi gereğince hükmün açıklanmasının geri bırakılmasına yer olmadığına karar verilmesi,
+Yasaya aykırı, katılan ... vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün 5320 sayılı Yasa'nın 8/1.maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321.maddesi uyarınca isteme uygun olarak BOZULMASINA, 15.04.2015 tarihinde oybirliğiyle karar verildi.
