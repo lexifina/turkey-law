@@ -1,0 +1,12 @@
+7. Ceza Dairesi 2014/10368 E. , 2015/14098 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5015 sayılı kanuna muhalefet
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+I) CMK.nun 231 .maddesinde düzenlenen hükmün açıklanmasının geri bırakılması müessesesine engel hali bulunmayan ve mahkemede alınan savunmasında hakkında hükmün açıklanmasının geri bırakılmasına karar verilmesini kabul ettiğini beyan eden sanığa, dava konusu eşyanın bilirkişi tarafından belirlenen Cif değeri esas alınarak gümrük idaresince hesaplanan "eşyanın ithalinde öngörülen gümrük vergileri ve diğer eş etkili vergiler ile mali yükler toplam tutarı” olan miktarın kamu zararı olduğunun bildirilmesi ve sonucuna göre, gerektiğinde Ceza Muhakemesi Kanununun 231/9 fıkrası da gözetilerek bir karar verilmesi gerekirken, dosya kapsamında KEMT varakası ve bilirkişi raporu olmaması nedeniyle kurum zararını bilmeyen ve sabıkasız olan sanığın zararı gidermediğinden bahisle hükmün açıklanmasının geri bırakılmasına yer olmadığına karar verilmesi,
+II) Uzun süreli hapis cezası ertelenen sanık hakkında hapis cezasına mahkumiyetin yasal sonucu olan TCK'nun 53. maddesinin uygulanmaması,
+III) 5237 Sayılı TCK'nun 51/7. maddesi gereğince sanığın denetim süresi içinde kasıtlı bir suç işlemesi halinde; ertelenen cezanın kısmen veya tamamen infaz kurumunda çektirilmesine karar verilmesi gerektiği halde, infazı kısıtlayacak şekilde sanığın denetim süresi içerisinde kasıtlı bir suç işlemesi halinde ertelenen cezanın tamamen infaz kurumunda çektirilmesine karar verilmesi,
+IV) Dava konusu akaryakıtın 5015 sayılı yasanın Ek-5/1 maddesi uyarınca müsaderesine karar verilmesi gerekirken yazılı şekilde dava konusu eşyanın 5607 sayılı kanunun 13 ve TCK.nun 54. maddesi uyarınca müsaderesine karar verilmesi,
+V) Avukatlık Asgari Ücret Tarifesinin 13/1.maddesi uyarınca, kendisini vekille temsil ettiren katılan kurum lehine maktu vekalet ücretine hükmedilmesi gerektiği gözetilmeden, yazılı şekilde dilekçe yazım ücretine hükmedilmesi,
+Yasaya aykırı, katılan kurum vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün, 5320 sayılı yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, 15.04.2015 günü oybirliğiyle karar verildi.
