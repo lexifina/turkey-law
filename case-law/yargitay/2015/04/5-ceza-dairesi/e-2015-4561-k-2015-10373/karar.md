@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2015/4561 E. , 2015/10373 K.
+
+"İçtihat Metni"Tebliğname No : 5 - 2015/41282
+
+Rüşvet suçundan sanık A.. K.. ve suç ortaklarının yapılan yargılanmaları sırasında; İstanbul 19. Ağır Ceza Mahkemesiyle Bakırköy 9. Ağır Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine ve iddianamede olayın anlatılış biçimine göre; her iki mahkemenin dava dosyaları arasında sanıkları ve suçları yönünden şahsi, hukuki ve fiili irtibat bulunmadığı anlaşılmakla, davaların birlikte yürütülmesinde yarar görülmediğinden, İstanbul 19. Ağır Ceza Mahkemesinin 2012/108 Esas sayılı dava dosyası ile Bakırköy 9. Ağır Ceza Mahkemesinin 2014/309 Esas sayılı dava dosyalarının BİRLEŞTİRİLMESİNE YER OLMADIĞINA, davaların ayrı ayrı yürütülmesine, İstanbul 19. Ağır Ceza Mahkemesinin 14/10/2014 gün ve 2012/108 Esas sayılı BİRLEŞTİRME KARARININ KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 15/04/2015 tarihinde oybirliğiyle karar verildi.
