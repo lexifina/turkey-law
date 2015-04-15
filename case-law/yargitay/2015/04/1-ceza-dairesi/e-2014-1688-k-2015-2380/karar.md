@@ -1,0 +1,12 @@
+1. Ceza Dairesi 2014/1688 E. , 2015/2380 K.
+
+"İçtihat Metni"Tebliğname No : 1 - 2013/143068
+MAHKEMESİ : Vezirköprü Ağır Ceza Mahkemesi
+TARİHİ VE NO : 20/02/2013, 2010/27 (E) ve 2013/28 (K)
+SUÇ : Kasten öldürmeye teşebbüs, kasten yaralama, hakaret,
+
+Katılanlar vekilinin sanık hakkında TCK'nun 64/1. ve CMK'nun 223/8. maddeleri gereğince verilen düşme kararlarını temyiz etmediği kabul edilerek yapılan incelemede;
+1-) Oluşa, dosya içeriğine, mahkemenin kabul ve gerekçesine göre; sanık , katılan yönelik eyleminin yaralama olarak nitelendirilmesinde isabetsizlik görülmediğinden, kasten öldürmeye teşebbüsten cezalandırılması gerektiğine yönelen tebliğnamedeki bozma düşüncesi benimsenmemiştir.
+2-) Sanık katılanlar kasten silahla yaralama suçlarından mahkumiyetine, sanık hakaret suçundan beraatine, sanık katılan kasten yaralama suçundan beraatine, sanık katılan kasten silahla yaralama suçundan mahkumiyetine ilişkin kurulan hükümlerin incelenmesinde; Toplanan deliller karar yerinde incelenip, sanıkların mahkum oldukları suçların sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suçların nitelikleri tayin, takdire ve tahrike ilişen cezaları azaltıcı sebeplerin nitelik ve derecesi takdir kılınmış, savunmaları inandırıcı gerekçelerle değerlendirilip kısmen reddedilmiş, sanık yönünden elde edilen delillerin hükümlülüğe yeter nitelik ve derecede bulunmadığı gerekçeleri gösterilerek mahkemece kabul ve takdir kılınmış, incelenen dosyaya göre verilen hükümlerde bozma nedeni dışında isabetsizlik görülmemiş olduğundan, sanık müdafiinin eksik incelemeye, vesaireye yönelen, katılan . ve katılan sanık müdafiinin bir nedene dayanmayan ve yerinde görülmeyen sair temyiz itirazlarının reddiyle,
+a-) Sanık katılanlar kasten silahla yaralama suçlarından mahkumiyetine, sanık hakaret suçundan beraatine, sanık katılan kasten silahla yaralama suçundan mahkumiyetine ilişkin kurulan hükümlerin kısmen tebliğnamedeki düşünce gibi ONANMASINA,
+b-) Sanık hakkında katılan kasten yaralama suçundan kurulan hüküm yönünden; Tüm dosya kapsamına, oluşa ve kendi beyanına göre; sanığın yumrukla katılan vurduğu anlaşıldığından, kasten yaralama suçundan TCK'nun 86/2. maddesi uyarınca mahkumiyeti yerine yazılı şekilde beraatine karar verilmesi, Bozmayı gerektirmiş olup katılan vekilinin temyiz itirazları bu nedenle yerinde görüldüğünden, hükmün CMUK'nun 321. maddesi uyarınca tebliğnamedeki düşünce gibi BOZULMASINA, 15/04/2015 gününde oybirliği ile karar verildi.
