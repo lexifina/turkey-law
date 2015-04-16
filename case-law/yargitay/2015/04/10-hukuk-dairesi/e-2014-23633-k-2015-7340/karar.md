@@ -1,0 +1,14 @@
+10. Hukuk Dairesi 2014/23633 E. , 2015/7340 K.
+
+"İçtihat Metni"Mahkemesi :İş Mahkemesi
+
+Dava, ödeme emrinin iptali istemine ilişkindir.
+Mahkemece, ilâmında belirtildiği şekilde davanın kabulüne karar verilmiştir.
+Hükmün, davalı Kurum avukatı tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+1-Dosyadaki yazılara, toplanan delillere ve hükmün dayandığı gerekçelere göre sair temyiz itirazlarının reddi gerekir.
+2-Tüzel kişi işverenlerin ortak ve yetkililerinin kamu alacaklarından sorumluluğu, 6183 sayılı Kanunun 35, mükerrer 35, mülga 506 sayılı Kanunun 80. ve bazı maddeleri dışında 01.10.2008 tarihinde yürürlüğe giren 5510 sayılı Kanunun 88. maddesinde düzenlenmiştir.
+506 sayılı Kanunun 80/12 maddesi, "Sigorta primlerini haklı sebepleri olmaksızın, birinci fıkrada belirtilen süre içerisinde tahakkuk ve tediye etmeyen kamu kurum ve kuruluşların tahakkuk ve tediye ile görevli kamu görevlileri mesul muhasip, sayman ile tüzelkişiliği haiz diğer işverenlerin üst düzeydeki yönetici veya yetkilileri kuruma karşı, işverenleri ile birlikte müştereken ve müteselsilen sorumludur." hükmünü öngörmüş, 5510 sayılı Kanunun 88/20 maddesi de bazı farklar dışında anılan maddeye paralel düzenleme getirmiş olup, "Kurumun sigorta primleri ve diğer alacakları haklı bir sebep olmaksızın bu Kanunda belirtilen sürelerde ödenmez ise kamu idarelerinin tahakkuk ve tediye ile görevli kamu görevlileri, tüzel kişiliği haiz diğer işverenlerin şirket yönetim kurulu üyeleri de dahil olmak üzere üst düzeydeki yönetici veya yetkilileri ile kanuni temsilcileri Kuruma karşı işverenleri ile birlikte müştereken ve müteselsilen sorumludur. " hükmünü öngörmüştür.
+Somut olayda, iptali istenen ödeme emrinin 2008/7-2008/12 dönemleri arasına ilişkin olduğu, mahkemece davacılardan ...’in dava dışı Anonim Şirketin yönetim kurulu üyesi olmakla birlikte, yönetim kurulu başkanı ya da yardımcısı olmadığı, temsil ve ilzam yetkisinin de bulunmadığından bahisle ödeme emrinin iptaline karar verildiği anlaşılmıştır.
+Yukarıda anlatılanlar ışığında, 5510 sayılı Kanunun 88/20 maddesi gereğince kanunun yürürlüğe girdiği 01.10.2008 tarihinden sonra tahakkuk edilen şirket prim borçlarından, şirket yönetim kurulu üyeleri de sorumlu olduğundan, ticaret sicil kayıtları ve dosya içeriğine göre davacılardan ...’in 21.09.2005 tarihinden itibaren toplamda altı yıllığına yönetim kurulu üyesi seçildiği sabit olmakla, 01.10.2008 tarihi sonrasına ilişkin prim borçlarından sorumluluğuna karar verilmesi gerekirken yazılı şekilde hüküm kurulması, usul ve yasaya aykırı olup bozma nedenidir.
+O hâlde, davalı Kurum avukatının bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ:Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA, 16.04.2015 gününde oybirliğiyle karar verildi.
