@@ -1,0 +1,11 @@
+15. Ceza Dairesi 2014/10107 E. , 2015/23796 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Nitelikli mala zarar verme; Zincirleme silahla tehdit 6136 sayılı Yasanın 13/1. maddesine aykırılık
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+Mala zarar verme suçu başkasının mülkiyetinde bulunan taşınır veya taşınmaz malın kısmen veya tamamen yıkılması, tahrip edilmesi, yok edilmesi, bozulması kullanılamaz hâle getirilmesi veya kirletilmesiyle oluşur. Bu bakımdan,söz konusu suç,seçimlik hareketli bir suçtur. Yıkma, yalnızca taşınmazlar için söz konusudur.Taşınmazın önceki kullanış biçimine uygun olarak bir daha kullanılamaz duruma getirilmesini ifade eder. Yok etme, suça konu şeyin maddî varlığını ortadan kaldırmaktır. Bozma, suça konu şeyin, amacına uygun olarak kullanılması olanağını ortadan kaldırmaktır. Kirletme, başkasının binasının duvarına yazı yazmak, resim yapmak, afiş ve ilân yapıştırmak şeklinde gerçekleştirilmektedir.
+Çevreye rahatsızlık verdiği ihbarı üzerine hakkında Kabahatlar Kanunu’na göre işlem yapılıp idari para cezası uygulanarak serbest bırakılan ve bu duruma öfkelenen alkollü sanığın, Şehit ... Polis Merkezi’nden ayrıldıktan yaklaşık bir saat sonra tekrar aynı mahale gelip Polis Merkezi ve Polis Lojmanları binasına 50 metre kadar uzaktan ruhsatsız-ele geçmeyen tabanca ile anılan binaları hedef alarak ateş etmesi neticesinde 18/12/2011 (saat: 02.50) tarihli tutanak ve krokilerde belirlenen şekilde mermi çekirdeği isabetlerini sağlayıp hasarlar oluşturması eylemlerinin “ nitelikli (kamu malına) mala zarar verme”; “zincirleme silahla tehdit” “6136 sayılı Yasanın 13/1. maddesine aykırılık” suçlarını oluşturduğu iddia edilen somut olayda;
+6136 sayılı Kanuna Muhalefet “Nitelikli mala zarar verme” ve “Zincirleme silah tehdit ” suçlarından verilen “mahkumiyet” hükümlerine yönelen sanık müdafiinin temyiz itirazların incelenmesinde;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafiinin yerinde görülmeyen temyiz itirazlarının reddiyle, anılan hükümlerin ONANMASINA, 16/04/2015 tarihinde oybirliğiyle karar verildi.
