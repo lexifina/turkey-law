@@ -1,0 +1,30 @@
+4. Ceza Dairesi 2014/45950 E. , 2015/27189 K.
+
+"İçtihat Metni"Tehdit suçundan sanık .., 5237 sayılı Türk Ceza kanununun 106/1-1.cümle, 43, 29 ve 62. maddeleri uyarınca 4 ay 5 gün hapis cezası ile cezalandırılmasına, 5271 sayılı Ceza Muhakemesi Kanunu'nun 231. maddesi uyarınca hükmün açıklanmasının geri bırakılmasına dair, ... Asliye Ceza Mahkemesinin 30/04/2014 tarihli ve 2013/255 esas, 2014/178 sayılı kararına yönelik itirazın reddine ilişkin, ... Ağır Ceza Mahkemesinin 23/06/2014 tarihli ve 2014/362 değişik iş sayılı kararının,..Bakanlığı tarafından kanun yararına bozulmasının istenilmesi üzerine, Yargıtay Cumhuriyet Başsavcılığının 13/11/2014 gün ve 367183 sayılı istem yazısıyla, Dairemize gönderilen dava dosyası incelendi.
+
+İstem yazısında; “Dosya kapsamına göre hükmün açıklanmasının geri bırakılmasına yönelik karara karşı yapılan itirazın, Yargıtay Ceza Genel Kurulunun 22/01/2013 tarihli ve 2012/10-534 esas, 2013/15 sayılı kararında da belirtildiği üzere, 5271 sayılı Kanun'un 231. maddesindeki koşulların oluşup oluşmadığının yanı sıra suçun sübutuna ilişkin de incelenmesi gerekeceği cihetle, sanık tarafından delil bulunmadığı, suçun subüt bulmadığı gibi mahkûmiyet kararının esasına yönelik nedenlerle söz konusu karara itiraz edildiğinin anlaşılması karşısında, merciince kararın esasına ilişkin herhangi bir değerlendirme yapılmadan, kararın 5271 sayılı Kanun'un 231. maddesindeki koşullar yönünden usul ve yasaya uygun olduğu gerekçesiyle, yalnızca bu yönden incelenerek yazılı şekilde itirazın reddine karar verilmesinde isabet görülmemiştir.” denilmektedir.
+
+TÜRK MİLLETİ ADINA
+I-Olay:
+Tehdit suçundan sanık ... hakkında yapılan yargılama sonucunda, ... Asliye Ceza Mahkemesinin 30/04/2014 tarihli kararıyla, hapis cezası ile cezalandırılmasına ve koşulları oluştuğundan hükmün açıklanmasının geri bırakılmasına karar verildiği, sanığın beraat etmesi gerektiği gerekçesiyle karara itirazı üzerine, mercii .... Ağır Ceza Mahkemesince, şekil yönünden yapılan inceleme sonucu itirazın reddine karar verildiği, kesin olan bu karara karşı kanun yararına bozma yoluna başvurulduğu anlaşılmıştır.
+
+II- Kanun Yararına Bozma İstemine İlişkin Uyuşmazlığın Kapsamı:
+Hükmün açıklanmasının geri bırakılması kararını itiraz üzerine inceleyen merciin, hükmü usul ve esas yönünden denetleme yetkisinin bulunup bulunmadığının belirlenmesine ilişkindir.
+
+III- Hukuksal Değerlendirme:
+5271 sayılı CMK’nın 231. maddesinde düzenlenen “hükmün açıklanmasının geri bırakılması” müessesesinin uygulanabilmesi için, anılan maddenin 6. fıkrasında belirtilen objektif ve subjektif koşulların bulunması ve öncelikle sanığın isnad edilen suçu işlediğinin yapılan yargılama sonucu belirlenmesi gerekmektedir.
+CMK’nın 231. maddesinin 12. fıkrasına göre hükmün açıklanmasının geri bırakılması kararına karşı itiraz yoluna başvurulabilecektir.
+Olağan kanun yollarından olan itiraz, 5271 sayılı CMK’nun 267 ila 271. maddeleri, arasında düzenlenmiş olup "İtiraz olunabilecek kararlar" başlıklı 267. maddesinde; "Hâkim kararları ile kanunun gösterdiği hâllerde, mahkeme kararlarına karşı itiraz yoluna gidilebilir" şeklindeki düzenlemeye göre, kural olarak sadece hakim kararlarına karşı gidilebilecek olan itiraz yoluna, kanunlarda açıkça gösterilmiş olunması kaydıyla mahkeme kararlarına karşı da başvurulması mümkündür.
+CMK’nın 270 ve 271. maddelerine göre, itiraz incelemesi kural olarak duruşmasız ve dosya üzerinden yapılacak, merci gerekli görürse Cumhuriyet savcısı, müdafii veya vekili de dinleyebilecektir. Bunun yanında merci, yazı ile cevap verebilmesi için itiraz istemini Cumhuriyet savcısı ve karşı tarafa bildirebilecek, kendisi de inceleme ve araştırma yapabileceği gibi gerekli gördüğünde bunların yapılması konusunda emir de verebilecektir.
+CMK’nın itirazla ilgili yukarıda yer verilen maddelerinde, hükmün açıklanmasının geri bırakılmasına yönelik itirazın yalnızca şekil yönünden inceleneceği, esasın inceleme dışı bırakılacağına dair bir düzenleme bulunmamaktadır.
+Yargıtay Ceza Genel Kurulu da 22/01/2013 tarih ve 2012/10-534 esas, 2013/15 sayılı kararında; “İtiraz mercii, O Yer Cumhuriyet Savcısının suç vasfına yönelik aleyhe başvurusu üzerine incelemesini sadece şekli olarak değil, hem maddi olay hem de hukuki yönden yapmalı, gerekli gördüğünde cevap vermesi için itirazı sanık müdafiine tebliğ etmeli ve Cumhuriyet savcısı ile sanık müdafiini dinlemeli, yine ihtiyaç duyduğu konular varsa gerekli araştırma ve incelemeyi yapmalı ya da bunların yapılmasını sağlamalı ve bunun sonucunda da TCK'nun 191/2. maddesi gereğince verilen tedavi ve denetimli serbestlik kararının isabetli olup olmadığına karar vermelidir.” şeklindeki gerekçesiyle itirazın hem maddi hem hukuki yönden ele alınması ve her yönden hukuka uygunluğunun denetlenmesi gerektiğine karar vermiştir.
+İnceleme konusu somut olayda; sanık ....'nun hükmün açıklanmasının geri bırakılmasına yönelik mahkeme kararına, tehdit suçunu işlemediği, delillerin çelişkili olduğu gerekçesiyle itirazda bulunması üzerine, itirazı inceleyen ... Ceza Mahkemesince, hükmün açıklanmasının geri bırakılması kararının yalnızca şekil yönünden incelenebileceği, esasa ve sübuta ilişkin inceleme yapılamayacağı gerekçesiyle itirazın reddine karar verildiği görülmektedir.
+Yukarıda yer verilen Ceza Genel Kurulu kararında da vurgulandığı üzere, itirazı inceleyen merciin hem usul hem esas yönünden inceleme yaparak, her türlü hukuka aykırılıkları denetleyebileceği anlaşıldığından, itirazın yalnızca hükmün açıklanmasının geri bırakılması koşullarının bulunup bulunmadığı ile sınırlı yapılması gerektiğine yönelik gerekçeyle, kararın esası incelenmeksizin itirazın reddine karar verilmesi hukuka aykırıdır.
+
+IV- Sonuç ve Karar:
+Yukarıda açıklanan nedenlerle;
+Yargıtay Cumhuriyet Başsavcılığı’nın kanun yararına bozma isteği doğrultusunda düzenlediği tebliğnamedeki düşünce yerinde görüldüğünden,
+
+1-..Ağır Ceza Mahkemesinin 23/06/2014 tarihli ve 2014/362 değişik iş sayılı kararının, 5271 sayılı CMK’nın 309. maddesi uyarınca BOZULMASINA,
+
+2-Aynı Kanun maddesinin 4-a fıkrası gereğince, sonraki işlemlerin mahallinde tamamlanmasına, 16.04.2015 tarihinde oybirliğiyle karar verildi.
