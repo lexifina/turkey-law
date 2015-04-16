@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2015/6553 E. , 2015/7532 K.
+
+"İçtihat Metni"
+... adına Av. ... ile ... Raf İnşaat Taahhüt Ticaret ve Sanayi A.Ş. adına Av. ... aralarındaki dava hakkında ... 21. İş Mahkemesi'nden verilen 16.01.2014 günlü ve 2013/578-2014/13 sayılı hükmün, taraf vekilleri tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Davalılardan ... Raf İnşaat Taahhüt Ticaret ve Sanayi A.Ş. vekiline nisbi temyiz harcını Hukuk Usûlü Muhakemeleri Kanunu'nun 434/3. maddesi gereğince yatırması için çıkarılan muhtıra 20.02.2015 tarihinde tebliğ edilmiştir. Harcın yatırıldığına ilişkin dosyada bir belge ve bilgi bulunmamaktadır. Harcın yatırıldığını gösteren tahsilat makbuzunun dosyaya alınması, süresinde yatırılmış ise hiçbir işlem yapılmaksızın dosyanın Dairemize gönderilmesi, süresinde yatırılmamış ise, Hukuk Usûlü Muhakemeleri Kanunu'nun 434/3. maddesinin son cümlesi gereğince kararın temyiz edilmemiş sayılmasına karar verilmesi, bu kararın da tebliğ edilmesi ve temyiz süresi geçtikten sonra gönderilmesini teminen dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 16.04.2015 gününde oybirliğiyle karar verildi.
