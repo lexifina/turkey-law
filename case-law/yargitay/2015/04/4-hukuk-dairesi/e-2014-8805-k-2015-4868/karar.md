@@ -1,0 +1,11 @@
+4. Hukuk Dairesi 2014/8805 E. , 2015/4868 K.
+
+"İçtihat Metni"Sulh Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalı ... aleyhine 24/09/2010 gününde verilen dilekçe ile manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın reddine dair verilen 24/09/2013 günlü kararın Yargıtay’ca incelenmesi davacı vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dava, kasten yaralama ve hakaret eylemine dayalı manevi tazminat istemine ilişkindir. Mahkemece, istemin reddine karar verilmiş; hüküm, davacı vekilince temyiz edilmiştir.
+Davacı dava dilekçesinde, davalı tarafından fiili saldırıya uğramak suretiyle yaralandığını ve hakarete uğradığını belirterek manevi tazminat talep etmiştir.
+Dosya kapsamından, davacının basit tıbbi müdahale ile giderilebilecek şekilde davalı tarafından yaralandığı, davalının söz konusu olay nedeniyle, basit yaralama, tehdit, hakaret ve mala zarar verme suçlarından yargılandığı, Asliye Ceza Mahkemesi'nin 05/11/2009 tarih, 2006/1321 esas, 2009/1027 karar sayılı kararıyla tehdit, hakaret ve mala zarar verme suçlarından beraatine, kasten yaralama suçundan mahkumiyetine ve hükmün açıklanmasının geri bırakılmasına karar verildiği anlaşılmaktadır.
+Mahkemece, davacının manevi tazminat isteminin, müessir fiilin karşılıklı itişip kakışma sonucu oluştuğu, herhangi bir kasıt olmadığı, davalının kişilik haklarına saldırı niteliğindeki tehdit ve hakaret suçlarından beraat ettiği, davalı tarafından davacıya yönelik kişilik haklarına saldırı niteliğinde bir eylem bulunmadığı gerekçesi ile reddine karar verilmiştir.
+Davacının, davalı tarafından yaralandığı mahkemenin de kabulünde olduğuna göre, dosya içeriği değerlendirilerek, 818 sayılı Borçlar Kanunu'nun 47. (6098 sayılı TBK’nın 56.) maddesi gereğince davacı yararına uygun bir miktarda manevi tazminata hükmedilmesi gerekirken, yerinde olmayan gerekçeyle davanın tümden reddine karar verilmiş olması usul ve yasaya uygun düşmediğinden kararın bozulması gerekmiştir.
+SONUÇ: Temyiz edilen kararın yukarıda açıklanan nedenlerle davacı yararına BOZULMASINA ve peşin alınan harcın istek halinde geri verilmesine 16/04/2015 gününde oybirliğiyle karar verildi.
