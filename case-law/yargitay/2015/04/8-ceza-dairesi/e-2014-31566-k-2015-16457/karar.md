@@ -1,0 +1,6 @@
+8. Ceza Dairesi 2014/31566 E. , 2015/16457 K.
+
+"İçtihat Metni"Gereği görüşülüp düşünüldü:
+Sanıkların oturduğu apartmanda katılanın kiracı olduğu, katılanın kirala- dığı dairenin kullanımı nedeniyle katılan ile sanıklar arasında ihtilaf çıktığı ve Samsun 2. Sulh Hukuk Mahkemesinin 2010/929 Esas, 2010/1402 Karar sayılı ilamı ile katılanın daireyi işyeri olarak kullanmasının ve dairede köpek beslenmesinin önlenmesine, köpeğin ana gayrimenkulden uzaklaştırılmasına, karar gereğini yerine getirmez ise bağımsız bölümden tahliyesine ve kararın icraen infazına karar verildiği, kararın 05.05.2011 tarihinde Yargıtay tarafından onanıp kesinleşerek icra yoluyla katılanın taşınmazdan tah- liye edildiği olayda;
+Katılanın tahliyeden sonra aynı dairede kedi köpek beslemeye devam etmesi nedeniyle bundan rahatsızlık duyan sanıkların apartmanın dışkapı kilidini değiştir- mekten ibaret eylemlerinde atılı suçun unsurlarının oluşmadığı, olayın hukuki ihtilaf mahiyetinde olduğu, sanıkların beraatine karar verilmesi gerektiği gözetilmeden, yazılı gerekçe ile mahkumiyetlerine karar verilmesi,
+Yasaya aykırı, sanıklar müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükümlerin bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi gereğince (BOZULMASINA), 16.04.2015 gününde oybirliğiyle karar verildi.
