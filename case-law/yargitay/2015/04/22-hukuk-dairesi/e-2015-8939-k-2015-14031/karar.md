@@ -1,0 +1,17 @@
+22. Hukuk Dairesi 2015/8939 E. , 2015/14031 K.
+
+"İçtihat Metni"
+MAHKEMESİ :İş Mahkemesi
+
+DAVA : Davacı, fark ücret, fark fazla çalışma, ek ödeme, yemek ve koruyucu madde bedeli, sosyal yardım, yıpranma primi ve ilave tediye ücreti alacaklarının ödetilmesine karar verilmesini istemiştir.
+Mahkeme, isteği kısmen hüküm altına almıştır.
+Hüküm süresi içinde davalı avukatı tarafından temyiz edilmiş olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten sonra dosya incelendi, gereği konuşulup düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+Davacı vekili, davalıya ait işyerinde çalışan müvekkili işçinin kayden taşeron firma işçisi olarak gösterildiğini, müvekkilinin ... Sendikasına üye olduğunu ve üyeliğinin davalı işverene bildirilerek işyerinde yürürlükte bulunan toplu iş sözleşmesinden yararlanma talebinde bulunulduğunu, davalı işverence ise bu talebin kabul edilmediğini, işçinin 6772 sayılı Kanun'un sağladığı haklardan ve toplu iş sözleşmesi hükümlerinden yararlandırılmadığını, davacı adına açılan dava neticesinde mahkemece, asıl işveren-alt işveren ilişkisinin muvazaalı kabul edilerek işçinin işe ilk giriş tarihinden itibaren davalının işçisi olduğunun ve toplu iş sözleşmesi hükümlerinden yararlandırılması gerektiğinin tespitine karar verildiğini, kararın Yargıtay 9. Hukuk Dairesi'nce onanarak kesinleştiğini, müvekkilinin gerek 6772 sayılı Kanun'dan kaynaklanan gerekse yürürlükteki toplu iş sözleşmesinden kaynaklanan işçilik hak ve alacaklarının ödenmediğini ileri sürerek, aylık ücret, fazla çalışma ücreti, ek ödeme, yemek ve koruyucu madde yardımı, sosyal yardım, yıpranma primi ve ilave tediye alacaklarının hüküm altına alınmasını talep etmiştir.
+Davalı vekili, davacının mevzuata uygun şekilde yapılan ihalelerin yüklenicisi olan firmalar işçisi olarak çalıştığını, müvekkili kuruma husumet yöneltilemeyeceğini, yapılan hizmet alım sözleşmelerinin kanuna uygun olarak yapıldığını, sözleşmelerin muvazaalı olmadığını, davacının 6772 sayılı Kanun'dan ve işyerinde yürürlükte bulunan toplu iş sözleşmelerinden yararlanamayacağını, dava konusu taleplerin haksız olduğunu ve zamanaşımına uğradığını ileri sürerek davanın reddini savunmuştur.
+Mahkemece, davacının çalıştığı dönemdeki yüklenici firmalara dava ihbar edilmiş, toplanan kanıtlar ve bilirkişi raporuna dayanılarak, yazılı gerekçeyle davanın kabulüne karar verilmiştir.
+Kararı, davalı vekili temyiz etmiştir.
+Somut uyuşmazlıkta, mahkemece, kısa kararda, 32.284,86 TL fark ücret alacağı, 11.561,50 TL ilave tediye alacağı, 10.372,75 TL ek ödeme alacağı, 4.187,56 TL sosyal yardım alacağı, 9.465,13 TL yıpranma primi alacağı hüküm altına alınmış; yemek ve korucu madde yardımı alacağı ile fazla çalışma ücreti alacağına yönelik taleplerin ise reddine karar verilmiştir. Gerekçeli kararda ise, 13.201,56 TL fark ücret alacağı, 8.227,73 TL ilave tediye alacağı, 6.869,61 TL ek ödeme alacağı, 4.245,26 TL sosyal yardım alacağı,6.268,52TL yıpranma primi alacağı, 38,79 TL yemek ve koruyucu madde yardımı alacağı ile 1.862,50 TL fazla çalışma ücreti alacağı hüküm altına alınarak, kısa karar ile gerekçeli karar arasında çelişki oluşturulmuştur. Salt bu aykırılık 10.04.1992 gün ve 1991/7 Esas, 1992/4 karar sayılı Yargıtay İçtihadı Birleştirme Kararına göre, kararın bozulmasını gerektirmiştir.
+SONUÇ: Temyiz olunan kararın yukarıda yazılı sebepten BOZULMASINA, bozma sebebine göre diğer temyiz itirazlarının bu aşamada incelenmesine yer olmadığına, 16.04.2015 tarihinde oybirliğiyle karar verildi.
