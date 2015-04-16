@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2015/4802 E. , 2015/10472 K.
+
+"İçtihat Metni"Tebliğname No : 5 - 2015/6933
+
+Haksız tutuklama nedeniyle tazminat talebi üzerine yapılan yargılama sırasında; Bakırköy 14. Ağır Ceza Mahkemesiyle Bakırköy15. Ağır Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine göre; her iki mahkemenin dava dosyaları arasında talep sahipleri ve konuları yönünden şahsi, hukuki ve fiili irtibat bulunduğu anlaşılmakla, davaların birlikte yürütülmesinde yarar görüldüğünden, Bakırköy 15. Ağır Ceza Mahkemesinin 2014/494 Esas sayılı dava dosyası ile Bakırköy 14. Ağır Ceza Mahkemesinin 2014/508 Esas sayılı dava dosyalarının BİRLEŞTİRİLMESİNE, Bakırköy 14. Ağır Ceza Mahkemesinin gerekçesine göre Bakırköy 15. Ağır Ceza Mahkemesinin 02/12/2014 tarih ve 2014/494 E. 2014/377 K. sayılı BİRLEŞTİRME KARARININ KALDIRILMASINA, yargılamanın Bakırköy 15. Ağır Ceza Mahkemesinin 2014/494 Esas sayılı dosyası üzerinden yürütülmesine, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 16/04/2015 tarihinde oybirliğiyle karar verildi.
