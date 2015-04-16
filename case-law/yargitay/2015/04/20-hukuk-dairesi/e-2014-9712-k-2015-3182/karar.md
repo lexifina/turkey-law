@@ -1,0 +1,11 @@
+20. Hukuk Dairesi 2014/9712 E. , 2015/3182 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki davadan dolayı yerel mahkemece verilen hüküm davacı ve davalı tarafından temyiz edilmekle, dosya incelendi gereği düşünüldü:
+K A R A R
+Temyiz incelemesi yapılabilmesi için;
+1) Dava konusu taşınmaza komşu 163 ada 1 parsel ait kesinleşme şerhli kadastro tutanak örnekleri ile davalı olanlara ait dava dosyaları asılları ile kesinleşmiş iseler tapu kayıtlarının ilgili yerlerden istenerek bu dosya arasına konulması,
+2) Kadastro tespitinden 20 yıl önceki tarihlerdeki kullanım durumunu ve tasarruf sınırlarını belirlemek üzere 1990'lı yıllara ait memleket haritaları ve dayanağı hava fotoğrafları bulunduğu yerden getirtilerek dosya içine konulduktan sonra, dava dosyasının, hükme esas alınan raporu düzenleyen fen ve orman bilirkişilerine verilerek; getirtilen 1990'lı yıllara ait hava fotoğrafları ile bunlardan elde edilen memleket haritalarının ölçekleri kadastro paftası ölçeğine, yine, kadastro paftası ölçeği de memleket haritası ve hava fotoğrafı ölçeğine bilgisayar ortamında (Net-Cad veya benzeri programlar kullanılarak) çevrildikten sonra, bu haritalar dosya içerisinde yer alan çekişmeli taşınmazların tamamının bulunduğu yeri gösterir şekilde geniş kadastro pafta örneği de dikkate alınarak komşu ve yakın komşu parselleri de gösterecek şekilde birbiri üzerine aplike edilmek suretiyle, çekişmeli taşınmazların konumlarının çevre parsellerle birlikte memleket haritası ve hava fotoğrafı üzerinde gösterilmesi, hava fotoğrafının stereoskop aleti vasıtasıyla üç boyutlu incelemesi yapılarak, taşınmaz üzerindeki bitki örtüsünü oluşturan unsurların tek tek sayı olarak tarif edildiği, ağaçların cinsi, ortalama yaşı, kapalılık oranı, hakim ağaç türü ve kullanım şeklinin detaylı olarak incelenmesi,
+Ayrıca, dava dosyasının 6100 sayılı Kanunun geçici 3. maddesi atfıyla HUMK'nın 433/3. maddesi ve Hukuk Muhakemeleri Kanunu Yönetmeliğine uygun olarak tarih ve işlem sırasına göre düzenlenip, dizi pusulasına bağlandıktan sonra gönderilmesi gerekmektedir.
+SONUÇ: Değinilen eksiklikler giderilmek üzere, dosyanın yerel mahkemeye gönderilmesine 16/04/2015 günü oy birliği ile karar verildi.
