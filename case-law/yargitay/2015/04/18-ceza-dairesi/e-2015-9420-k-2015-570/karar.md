@@ -1,0 +1,10 @@
+18. Ceza Dairesi 2015/9420 E. , 2015/570 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Ceza Mahkemesi
+SUÇ : Hakaret
+HÜKÜM : Ceza verilmesine yer olmadığına
+
+KARAR
+1136 sayılı Avukatlık Kanunu’nun 58/1. maddesinde; “Avukatların avukatlık veya Türkiye...ya da baroların organlarındaki görevlerinden doğan veya görev sırasında işledikleri suçlardan dolayı haklarında soruşturma,... Bakanlığının vereceği izin üzerine, suçun işlendiği yer Cumhuriyet Savcısı tarafından yapılır.” Aynı Kanun’un 59. maddesinde ise; “58 inci maddeye göre yapılan soruşturmaya ait dosya ... Bakanlığı Ceza İşleri Genel Müdürlüğüne tevdi olunur. İnceleme sonunda kovuşturma yapılması gerekli görüldüğü takdirde dosya, suçun işlendiği yer ağır ceza mahkemesine en yakın bulunan ağır ceza mahkemesi Cumhuriyet Savcılığına gönderilir. Cumhuriyet Savcısı beş gün içinde, iddianamesini düzenliyerek dosyayı son soruşturmanın açılmasına veya açılmasına yer olmadığına karar verilmek üzere ağır ceza mahkemesine verir. ...Haklarında son soruşturmanın açılmasına karar verilen avukatların duruşmaları, suçun işlendiği yer ağır ceza mahkemesinde yapılır. (Ek cümle: 02/05/2001 - 4667/38. md.) Durum avukatın kayıtlı olduğu baroya bildirilir” hükümleri gözetilerek,
+Avukat olan sanığın aynı yerde memur yönelik hakaret ettiğine ilişkin iddianın, sanığın avukatlık görevi sırasında olduğu, avukatların görevlerinden doğan veya görevleri sırasında işledikleri suçlarından dolayı soruşturma ve kovuşturmanın, ... Bakanlığı’nın vereceği izin üzerine yürütülmesi gerektiği, sanık avukat hakkında soruşturma ve kovuşturma izni alınmamış olması nedeniyle, mahkemece CMK’nın 223/8. maddesi uyarınca durma kararı verilmesi gerekirken, genel hükümler çerçevesinde kovuşturma yapılarak, yazılı şekilde karar verilmesi,
+Yasaya aykırı bozmayı gerektirmiş olduğundan katılan vekili ve sanık müdafiinin temyiz nedenleri ile tebliğnamedeki düşünce yerinde görüldüğünden HÜKMÜN başkaca yönleri incelemeksizin BOZULMASINA, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın esas/hüküm mahkemesine gönderilmesine, 16/04/2015 tarihinde oy birliğiyle karar verildi.
