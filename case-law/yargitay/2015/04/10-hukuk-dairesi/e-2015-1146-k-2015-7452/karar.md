@@ -1,0 +1,11 @@
+10. Hukuk Dairesi 2015/1146 E. , 2015/7452 K.
+
+"İçtihat Metni"Mahkemesi :İş Mahkemesi
+
+Dava, ... Rant sigortasına girişin Türkiye'de sigorta başlangıcı olarak belirlenmesi, borçlanmanın 5510 sayılı Yasanın 4/1-a madde kapsamında sayılması ve yurt dışında ... Vatandaşlığı döneminde geçen sürelerin 3201 sayılı Yasa uyarınca borçlanabileceğinin tespiti istemine ilişkindir.
+Mahkemece, ilâmında belirtildiği şekilde davanın feragat nedeniyle reddine karar verilmiştir.
+Hükmün, davacı vekili tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kâğıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+10.09.2014 tarih 6552 sayılı Yasa'nın 30. maddesi ile 3201 sayılı Yasa'ya eklenen geçici 8. maddesiyle “1'inci madde ile 5'inci maddenin beşinci fıkrasında bu maddeyi ihdas eden Kanunla yapılan değişiklikler, bu maddenin yürürlüğe girdiği tarihten önce Kurum aleyhine, bu Kanunun bu maddenin yürürlük tarihinden önceki 1'inci maddesi ile 5'inci maddesinin beşinci fıkrası uyarınca açılmış ve henüz sonuçlanmamış davalardan feragat edenler hakkında da uygulanır. Davadan feragat edilmesi hâlinde davacı aleyhine yargılama giderlerine hükmedilmez” hükmü getirilmiştir. Bu hâliyle davacının talebinin 3201 sayılı Yasa'nın geçici 8. maddesinde belirtilen taleplerden olduğu nazara alındığında, davalı Kurum lehine yargılama giderlerine hükmedilmemesi gerekirken, aksi yönde hüküm kurulması bozma nedenidir.
+Ne var ki; bu hususun düzeltilmesi, yeniden yargılama yapılmasını gerektirmediğinden, hüküm bozulmamalı, 6217 sayılı Kanunun 30'uncu maddesi ile 6100 sayılı Hukuk Muhakemeleri Kanunu'na eklenen geçici 3'üncü madde atfıyla uygulanmakta olan 1086 sayılı Hukuk Muhakemeleri Kanunu'nun 438'inci maddesi gereğince düzeltilerek onanmalıdır.
+SONUÇ: 1-Hükmün 4 numaralı fıkrasının tamamen silinerek, yerine, “Davalı Kurum tarafından yapılan yargılama giderinin kendi üzerinde bırakılmasına" sözlerinin yazılmasına ;
+2-Hükmün 5 numaralı fıkrasının tamamen silinerek hüküm fıkrasından çıkarılmasına ve kararın bu şekliyle DÜZELTİLEREK ONANMASINA, aşağıda yazılı temyiz harcının davacıdan alınmasına, 16.04.2015 gününde oybirliğiyle karar verildi.
