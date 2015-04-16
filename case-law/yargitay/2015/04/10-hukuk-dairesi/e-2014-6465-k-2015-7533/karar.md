@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2014/6465 E. , 2015/7533 K.
+
+"İçtihat Metni"
+Sosyal Güvenlik Kurumu Başkanlığı (devredilen Bağ-Kur) adına Av. ... ile 1-... 2-... Anonim ... Sigorta A.Ş. adına Av. ... aralarındaki dava hakkında ... Asliye Hukuk( İş) Mahkemesi'nden verilen 25.04.2013 günlü ve 2009/283-2013/96 sayılı hükmün, davacı Kurum avukatı tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+7201 sayılı Kanunun 11’inci maddesi uyarınca vekil vasıtasıyla takip edilen işlerde tebligat vekile yapılır. Anılan madde gereğince gıyabi hükmün vekili yerine davalı ... A.Ş.'ye tebliği usulsüz olduğundan; gıyabi hükmün davalı ... A.Ş. vekiline yöntemince tebliğ edilerek, temyiz süresi geçtikten ve gerektiğinde 6100 sayılı Hukuk Muhakemeleri Kanunu'nun geçici 3. maddesindeki düzenleme de gözetilerek, Hukuk Usûlü Muhakemeleri Kanunu'nun 432. maddesindeki prosedür işletildikten sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, temyiz itirazlarının bu noksanlık giderilip dosya geldikten sonra incelenmesine, 16.04.2015 gününde oybirliğiyle karar verildi.
