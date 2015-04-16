@@ -1,0 +1,11 @@
+23. Hukuk Dairesi 2014/6694 E. , 2015/2588 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasında görülen tapu iptali ve tescil davası sonucunda verilen hükmün onanmasına ilişkin Dairemizin 11.04.2014 gün ve 209 Esas, 2841 Karar sayılı ilamının karar düzeltme yoluyla incelenmesi davacı vekilince istenilmekle, dosya incelendi, gereği görüşüldü:
+Davacı vekili, davacı yüklenici ile dava dışı arsa sahibi arasında imzalanan arsa payı karşığılı inşaat sözleşmesi bulunduğunu, davalıların, sözleşmedeki haklarını, arsa sahibinden temlik aldıklarını, arsa sahibine, arsasının yarısına karşılık davacının, 250.000,00 DM ödediğini, buna ilişkin 27.09.2000 günlü sözleşmenin yeni ele geçirildiğini, davalıların davacı olduğu ve daha önce görülen ve kesinleşen tapu iptal ve tescil davasında, davanın davalılar lehine sonuçlandığını, ancak sözü edilen belgenin davalılarca ibraz edilmediği için o davada dikkate alınamadığını ileri sürerek, yargılamanın yenilenmesini ve diğer davanın reddine karar verilmesini talep ve dava etmiştir.
+Davalılar vekili, sözkonusu belgedeki imzanın davalılara ait olmadığını, davanın yasal süresinde açılmadığını savunarak, davanın reddini istemiştir.
+Mahkemece, yeni ele geçirildiği iddia edilen belgenin davacının elinde olması gereken belgelerden olduğu, yenilenmesi istenen davada davacı yüklenicinin 250.000,00 DM'yi arsa sahine ödediği hususunun incelendiği, esasen davacı tarafından 28.05.2010 günü açılan başka bir davada, davacı yüklenicinin bu belgeye dayandığı ve böylece bu dava tarihi itibariyle belgeden haberdar olduğu halde 3 aylık sürede eldeki davayı açmadığı gerekçesiyle, davanın reddine dair verilen karar, davacı vekilinin temyiz istemi üzerine, Dairemizin 11.04.2014 tarih ve 209 E., 2841 K. sayılı ilamıyla onanmıştır.
+Bu kez, davacı vekili karar düzeltme isteminde bulunmuştur.
+Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre, HUMK'nın 440. maddesinde sayılan hallerden hiçbirisine uymayan karar düzeltme isteminin reddi gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, davacı vekilinin karar düzeltme isteminin REDDİNE, 5,20 TL harç ve takdiren 251,00 TL para cezasının karar düzeltme isteyenden alınarak Hazine'ye gelir kaydedilmesine, 16.04.2015 tarihinde oybirliğiyle karar verildi.
