@@ -1,0 +1,8 @@
+2. Ceza Dairesi 2014/5703 E. , 2015/7983 K.
+
+"İçtihat Metni"MAHKEMESİ : Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+
+Dosya incelenerek gereği düşünüldü;
+Sanık ....'ın katılana ait şirkette, gerçek kimliğini gizleyerek “....” adına düzenlenmiş sahte sürücü belgesi ile hileli şekilde şoför olarak işe başladığı , birkaç defa katılan şirkete ait yük aracı ile mal taşıyarak katılanın güvenini kazandıktan sonra suça konu 25.400 Kg ağırlığındaki alüminyum kompozit paneli İran'a götürmek üzere .... .....'dan şirkete ait araca yükleyip araç ve mallarla birlikte ortadan kaybolduktan sonra diğer sanıklara sattığı, aracın ise Kayseri'de içinde “....” adına düzenlenmiş sürücü belgesi ile terk edilmiş ve boş halde bulunduğu olayda, diğer sanıkların suça konu malları satın aldıklarının anlaşılması karşısında , sanıklar ....., ....(.. oğlu), .....(... oğlu), ....., ....., .... ve ..... 'ın eyleminin TCK'nın 165/1 maddesinde tanımlanan suçu oluşturup oluşturmadığının tayin ve takdiri ile sanık .....'ın bir kamu kurumu olan Emniyet Genel Müdürlüğünün maddi varlıklarından sayılan sürücü belgesini eyleminde araç olarak kullandığının anlaşılması karşısında sanığın eyleminin, TCK'nın 158/1-d maddesinde yazılı nitelikli dolandırıcılık suçunu oluşturup oluşturmadığına ilişkin delilleri takdir ve tartışma görevinin üst dereceli Ağır Ceza Mahkemesine ait bulunduğu gözetilerek görevsizlik kararı verilmesi gerekirken duruşmaya devam edilerek yazılı şekilde hüküm kurulması,
+Bozmayı gerektirmiş, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı isteme aykırı olarak BOZULMASINA 16/04/2015 tarihinde oybirliğiyle karar verildi.
