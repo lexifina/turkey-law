@@ -1,0 +1,12 @@
+21. Ceza Dairesi 2015/339 E. , 2015/246 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : Mahkumiyet
+
+Yapılan duruşmaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma sonuçlarına uygun şekilde oluşan kanaat ve takdirine, incelenen dosya içeriğine göre; sanığın resmi belgede sahtecilik suçunun sübutu kabul, suç vasfı tayin, takdiri indirim nedeninin niteliği takdir kılınmış incelenen dosyaya göre verilen hükümde bozma nedenleri dışında bir isabetsizlik görülmemiş olduğundan, sanık müdafiinin yerinde görülmeyen sair temyiz itirazlarının reddine,
+Ancak;
+1-5271 sayılı CMK'nun 5728 sayılı Yasa ile değişik 231/5. maddesi uyarınca 2 yıl veya daha az süreli hapis veya adli para cezasına ilişkin mahkumiyet hükmünün açıklanmasının geri bırakılmasına karar verilebilmesi için, sanığın daha önce kasıtlı bir suçtan mahkum olmamış bulunması, mahkemece sanığın kişilik özellikleri ile duruşmadaki tutum ve davranışları gözönünde bulundurularak yeniden suç işlemeyeceği hususunda kanaate varılması ve suçun işlenmesiyle mağdurun veya kamunun uğradığı zararın aynen iade, suçtan önceki hale getirme veya tazmin suretiyle tamamen giderilmesi gerekmektedir. İncelenen dosyada sanığa yüklenen "resmi belgede sahtecilik" suçu neticesinde meydana gelen somut bir zarar bulunmadığı gözetilip, dosyaya getirtilen ilamdan sabıka kaydındaki hükümlülük kaydının silinme koşullarının oluştuğunun anlaşılması karşısında suç tarihi itibarıyla engel sabıkası da bulunmayan ve hakkında TCK'nun 62. maddesi uyarınca takdiri indirim uygulanıp “bir daha suç işlemeyeceği kanaati ile” hükmolunan hapis cezasının ertelenmesine karar verilen sanığın hukuksal durumunun belirtilen yasal ölçütlere göre değerlendirilmesi yerine "dosyaya yansıyan kişiliği ve suçun niteliğine göre" şeklinde dosya kapsamına uymayan yetersiz gerekçeyle hükmün açıklanmasının geri bırakılmasına yer olmadığına karar verilmesi,
+2-Kabul ve uygulamaya göre de; Uzun süreli hapis cezası ertelenen sanık hakkında 5237 sayılı TCK’nun 53. maddesinin 3. fıkrası uyarınca aynı maddenin 1. fıkrasının c bendinde yer alan hak yoksunluğunun sanığın kendi alt soyu üzerindeki yetkileri açısından hiçbir şekilde uygulanamayacağı gözetilmeden yazılı şekilde hüküm kurulması,
+
+Yasaya aykırı olup sanık müdafiinin temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün tebliğnamedeki istem gibi BOZULMASINA, 16.04.2015 gününde oybirliği ile karar verildi.
