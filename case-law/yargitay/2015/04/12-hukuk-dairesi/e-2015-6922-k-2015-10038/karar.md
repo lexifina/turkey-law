@@ -1,0 +1,9 @@
+12. Hukuk Dairesi 2015/6922 E. , 2015/10038 K.
+
+"İçtihat Metni"MAHKEMESİ:Sulh Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki davacılar tarafınadan istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+1- Asıl ve birleşen davanın davacılarının sulh mahkemesinin ihalenin feshi isteminin reddine yönelik kararı temyizinin incelenmesinde;
+Tarafların karşılıklı iddia ve savunmalarına, dayandıkları belgelere, temyiz olunan kararda yazılı gerekçelere göre yerinde bulunmayan temyiz itirazlarının reddiyle usul ve kanuna uygun mahkeme kararının (ONANMASINA),
+2- İİK.nun 134/2. maddesi uyarınca ihalenin feshi talebinin reddine karar verilmesi halinde mahkeme davacıyı feshi istenilen ihale bedelinin yüzde onu oranında para cezasına mahkum eder. Yasanın bu hükmü emredici nitelikte olup kamu düzenine ilişkin bulunduğundan mahkemece re’sen uygulanmalıdır. Hukuk Genel Kurulu'nun 06.10.2004 tarih ve 2004/1-433 esas sayılı kararında da benimsendiği üzere kamu düzenine aykırılıkta aleyhe bozma ilkesi nazara alınamayacağından, mahkemece ihalenin feshi istemi esastan reddedilen 2014/619 Esas sayılı asıl davanın davacıları aleyhine para cezasına hükmedilmesi gerekirken, bu husus göz ardı edilerek anılan davacılar hakkında para cezasına hükmolunmaması yasaya aykırı bulunmuştur.
+SONUÇ :Mahkeme kararının yukarıda (2). maddede yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca para cezasına hasren (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 16.04.2015 gününde oybirliğiyle karar verildi.
