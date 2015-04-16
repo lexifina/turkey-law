@@ -1,0 +1,13 @@
+18. Hukuk Dairesi 2014/16440 E. , 2015/6141 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Dava dilekçesinde, kamulaştırmasız el atma nedenine dayalı olarak ... Mahallesi 607 ada 12 parsel sayılı taşınmaz bedelinin faiz ve masraflarla birlikte davalı taraftan tahsili istenilmiştir. Mahkemece davanın kabulüne karar verilmiş, hüküm taraf vekillerince temyiz edilmiştir.
+
+Y A R G I T A Y K A R A R I
+
+1-Dava konusu taşınmaza yol yapılmak suretiyle hangi tarihte (gün, ay, yıl olarak) el atıldığının taraflardan,
+2-El atma tarihi tespit edildikten sonra, el atma tarihinin 09.10.1956-04.11.1983 tarihleri arasında olduğunun belirlenmesi halinde o tarih itibariyle, 04.11.1983 tarihinden sonra el atıldığının anlaşılması halinde ise, dava tarihi itibariyle imar planı içinde olup olmadığının, imar planı içinde ise ilk olarak imara alınış tarihi, ölçeği ve türü (nazım-uygulama), belediye veya mücavir alan sınırları içinde olmakla beraber tüm belediye ve altyapı hizmetlerinden (yol, su, elektrik, çöp toplama, kanalizasyon, aydınlatma vd. gibi) yararlanıp yararlanmadığı, özellikle etrafının meskûn olup olmadığı, taşınmaz belediye nazım imar planı içinde ise Yargıtay İçtihadı Birleştirme Büyük Genel Kurulu'nun 17.04.1998 gün ve 1996/3-1998/1 sayılı kararı uyarınca (nazım imar planı içinde bulunan ancak, belediye hizmetlerinden yararlanmayan ve meskûn yerler arasında yer almayan bir taşınmazın arsa olarak değerlendirilebilmesi için) bu plan içine alındığı tarih ve plandaki konumu, hangi amaçla plan kapsamına alındığı, yerleşim merkezlerine uzaklığı, sınırları ve mücavir alan içinde yer aldığı belediyenin nüfus ve yapılaşma yoğunluğu, genişleme hızı, taşınmazın altyapı hizmetlerine yakınlığı, ulaşım olanakları, kullanma biçimi itibariyle iskan amacına yönelik yapılaşma imkanları, bu verilere göre taşınmazın nazım planının hazırlanma amacı olan uygulama imar planı kapsamına alınmasının yakın bir olasılık olması vs. hususlarının belediye başkanlığından,
+Getirtilerek dosyaya konulmasından,
+3-Davacı vekili temyize cevap dilekçesinde kararın düzeltilerek onanmasını talep etmiş olmakla bu dilekçeninin temyiz dilekçesi niteliğinde olup olmadığı açıklattırılarak, temyiz dilekçesi niteliğinde ise temyiz defterine kayıt edilip edilmediği ve temyiz harcının alınıp alınmadığı araştırılarak, bunlara ilişkin bilgi ve belgelerin dosyaya konulması, süresi içinde temyiz defterine kayıt yapılmış ancak harç alınmamış ise HUMK. nun 434. maddesinin 3.fıkrası hükmü uyarınca gerekli tebligat yapılarak harcın süresinde tamamlattırılmasından,
+Sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 16.04.2015 gününde oybirliğiyle karar verildi.
