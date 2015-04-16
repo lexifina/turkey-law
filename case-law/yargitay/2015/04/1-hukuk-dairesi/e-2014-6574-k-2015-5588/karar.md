@@ -1,0 +1,21 @@
+1. Hukuk Dairesi 2014/6574 E. , 2015/5588 K.
+
+"İçtihat Metni"MAHKEMESİ : KUŞADASI 1. ASLİYE HUKUK MAHKEMESİ
+TARİHİ : 10/12/2013
+NUMARASI : 2010/349-2013/611
+
+Taraflar arasında görülen tapu iptali ve tescil davası sonunda, yerel mahkemece davanın reddine ilişkin olarak verilen karar davacılar vekili tarafından yasal süre içerisinde temyiz edilmiş olmakla dosya incelendi, Tetkik Hakimi ... ..'in raporu okundu, açıklamaları dinlendi, gereği görüşülüp düşünüldü;
+
+-KARAR-
+
+Dava, yolsuz tescil iddiasına dayalı tapu iptal ve tescil isteğine ilişkindir.
+Davacı, dava dışı borçlu E.. K.. aleyhine Kuşadası 1. İcra Müdürlüğünde başlatılan 1986/588 sayılı takip sırasında haczedilen 138 parseldeki 13/48 payı cebri ihale sonucu satın aldığını, ancak açılan davalar neticelenip ihale kesinleşmesine rağmen adına tescil yapılmadığını, daha sonra da davalı adına satış yoluyla tescil edildiğini ileri sürerek, 138 parseldeki 13 numaralı bağımsız bölümün 1/2 payının tapusunun iptali ile adına tesciline karar verilmesini istemiştir.
+Davalı, zamanaşımı süresinin geçtiğini, kesin hüküm itirazında bulunduklarını, davacının haklarını temlik ettiğini ve sıfatı bulunmadığını belirterek davanın reddini savunmuştur.
+Mahkemece, davacıların mülkiyet hakkının henüz aleniyet kazanmadığı, davalının iyiniyetli olduğu, davacıların davalının iyiniyetli olmadığı yönünde bir iddia da ileri sürmediği gerekçeleriyle davanın reddine karar verilmiştir.
+Dosya içeriği ve toplanan delillerden; dava konusu taşınmazın Kuşadası 1. İcra Müdürlüğünün 1986/588 sayılı dosyasında dava dışı borçlu E.. K.. aleyhine yapılan icra takibi sonucunda 01.12.1986 tarihinde davacıların murisi İ.. Ü..'na ihale edildiği, açılan ihalenin feshi davasının redle sonuçlandığı, dava dışı E.. K.. tarafından açılan menfi tespit istekli Kuşadası Asliye Hukuk Mahkemesinin bozmadan sonra 1997/758 Esas, 1998/761 Karar sayılı dosyasında davanın feragat nedeniyle reddine karar verildiği, çekişme konusu 13 numaralı bağımsız bölümün 1/2 payının 23.09.1987 tarihinde dava dışı şirket yetkilisi E.. K..'nin satış suretiyle davalı M.. Ç..'a temlik ettiği anlaşılmaktadır.
+./..
+Bilindiği üzere; Türk Medeni Kanununun 705/2. maddesinde "Miras, mahkeme kararı, cebri icra, işgal, kamulaştırma hâlleri ile kanunda öngörülen diğer hâllerde, mülkiyet tescilden önce kazanılır. Ancak, bu hâllerde malikin tasarruf işlemleri yapabilmesi, mülkiyetin tapu kütüğüne tescil edilmiş olmasına bağlıdır." hükmüne yer verilmiş, öte yandan Yargıtay İçtihadı Birleştirme Büyük Genel Kurulu'nun 08.11.1991 tarihli ve 1990/4 Esas, 1991/3 sayılı kararı ile tapu iptal ve tescil istekli davada dava açma iradesinin iktisabın kötüniyete dayalı olduğu iddiasını da taşıdığı ve kötüniyet iddiasının hukuki mahiyeti itibariyle itiraz niteliğinde bulunduğu ve bu nedenle de yargılama sona erinceye kadar iddia ve savunmanın genişletilmesi yasağına tabi olmadan her zaman ileri sürülebileceği hüküm altına alınmıştır.
+Somut olaya gelince; yukarıda belirtilen yasal düzenlemeler ve yargısal karar gözetildiğinde, 01.12.1986 tarihinde ihale sonucunda taşınmaz mülkiyetinin TMK'nun 705. Maddisi uyarıcan davacı İ.. Ü..'na geçtiği tartışmasızdır.
+Öte yandan, taşınmaz kaydında birden çok haciz şerhi ve 01.05.1991 tarihli ithiyati tedbir şerhinin bulunduğu, her ne kadar taşınmaz birden çok el değiştirmiş ise de; tüm alıcılar ve davalının şerhleri görerek edinmesi, ayrıca çekişme konusu bağımsız bölümün yer aldığı site 46 adet villadan oluşmakta olup, bu yerle ilgili pek çok hukuki ihtilaf olması, bunlarla ilgili bir kısım haberlerin basına da yansıması karşısında çok büyük olmayan ilçede dava konusu taşınmazın ihtilaflı olduğunun bilinmemesinin hayatın olağan akışına ters düştüğü, dolayısıyla davalının iktisabının iyiniyetli olmadığı sonucuna ulaşılmaktadır.
+Hâl böyle olunca, davalının iktisabının iyiniyetli olmadığı gözetilerek davanın kabulüne karar verilmesi gerekirken, yazılı gerekçelerle davanın reddine karar verilmiş olması doğru değildir.
+Davacıların temyiz itirazı, açıklanan nedenlerden dolayı yerindedir. Kabulü ile hükmün (6100 sayılı Yasanın geçici 3.maddesi yollaması ile) 1086 sayılı HUMK'un 428.maddesi gereğince BOZULMASINA, alınan peşin harcın temyiz edene geri verilmesine, 16.04.2015 tarihinde oybirliğiyle karar verildi.
