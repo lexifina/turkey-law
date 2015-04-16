@@ -1,0 +1,10 @@
+1. Ceza Dairesi 2014/1936 E. , 2015/2399 K.
+
+"İçtihat Metni"Tebliğname No : 1 - 2013/153815
+MAHKEMESİ : Çarşamba Ağır Ceza Mahkemesi
+TARİHİ VE NO : 15/03/2013, 2012/177 (E) ve 2013/52 (K)
+SUÇ : Kasten öldürmeye teşebbüs, güveni kötüye kullanma, silahla tehdit, mala zarar verme
+
+1- Sanık hakkında güveni kötüye kullanma, mala zarar verme ve silahla tehdit suçlarından verilen beraat ile düşme kararlarının gerekçesine yönelik olmayan ve sanığın hukuki menfaati bulunmayan, müdafiinin temyiz isteminin CMUK’nun 317. maddesi uyarınca reddine karar verilmiştir.
+2- Mağdur olaydan bir kaçgün önce sanığa sopa ile vurarak hafif şekilde yaralaması nedeniyle haksız hareketin ulaştığı boyut dikkate alınarak, 1/4'den 3/4'e kadar ceza indirimi öngören TCK'nun 29. maddesi uyarınca, asgari oranda indirim yapılması yerine, 2/4 oranında indirim uygulanarak eksik ceza tayini aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+3- Toplanan deliller karar yerinde incelenip, sanık kasten öldürmeye teşebbüs suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suç niteliği tayin, cezayı azaltıcı takdiri indirim sebebinin niteliği takdir kılınmış, savunması inandırıcı gerekçelerle değerlendirilmiş, incelenen dosyaya göre verilen hükümde eleştiri ve düzeltme nedeni dışında isabetsizlik görülmemiş olduğundan, sanık müdafiinin ve Cumhuriyet savcısının suç vasfına yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle; yargılama giderinin 6183 sayılı Kanunun 106. maddesinde belirlenen miktardan az olması nedeniyle 5271 sayılı CMK'nun 324/4 maddesine 6352 sayılı Kanunla eklenen cümle gereğince Hazine üzerinde bırakılması yerine, sanıktan tahsiline karar verilmesi yasaya aykırı ise de, bu husus yeniden yargılama yapılmasını gerektirmediğinden, 1412 sayılı CMUK'nun 322. maddesinin verdiği yetkiye dayanılarak, 8,00.TL yargılama giderinin 5271 sayılı CMK’nun 324/4 maddesi uyarınca Hazine üzerinde bırakılmasına karar verilmek suretiyle DÜZELTİLEN hükmün tebliğnamedeki düşünce gibi ONANMASINA, 16/04/2015 gününde oybirliği ile karar verildi.
