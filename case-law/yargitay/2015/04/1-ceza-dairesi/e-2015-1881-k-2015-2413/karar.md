@@ -1,0 +1,10 @@
+1. Ceza Dairesi 2015/1881 E. , 2015/2413 K.
+
+"İçtihat Metni"Tebliğname No : 1 - 2015/98503
+MAHKEMESİ : Kars Ağır Ceza Mahkemesi
+TARİHİ VE NO : 09/07/2013, 2013/193 (E) ve 2013/238 (K)
+SUÇ : Kan gütme saikiyle tasarlayarak öldürme, maddi faili belli olmayacak şekilde öldürme, 6136 sayılı Yasaya muhalefet
+
+Toplanan deliller karar yerinde incelenip, sanık maktul kan gütme saiki ile tasarlayarak öldürme, maktul İbrahim’i asli maddi faili belli olmayacak şekilde öldürme, 6136 sayılı Yasaya aykırılık, sanık 6136 sayılı Yasaya aykırılık suçlarının sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suçların niteliği tayin, takdire ilişen cezayı azaltıcı sebebin nitelik ve derecesi takdir kılınmış, savunmaları inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre bozmaya uyularak verilen hükümlerde bozma nedeni dışında isabetsizlik görülmemiş olduğundan, sanık müdafiinin sübuta, lehe hükümlerin uygulanmadığına yönelen, sanık müdafiinin sübuta ilişen ve yerinde görülmeyen temyiz itirazlarının reddiyle,
+1-) Sanık hakkında maktul kan gütme saiki ile tasarlayarak öldürme ve maktul asli maddi faili belli olmayacak şekilde öldürme suçlarından kurulan hükümlerin tebliğnamedeki düşünce gibi ONANMASINA,
+2-) Sanıklar hakkında 6136 sayılı Yasaya aykırılık suçundan kurulan hükümler yönünden; 6136 sayılı Yasaya aykırılık suçunun, aynı Yasanın 13/2 maddesinde öngörülen cezanın üst sınırına göre 765 sayılı TCK.nun 102/3 ve 104/2 maddesinde belirtilen 15 yıllık zamanaşımı süresine tabi olduğu, suç tarihi olan 08.04.2000 tarihinden, temyiz incelemesine kadar bu sürenin dolduğu anlaşılmakla, sanık müdafii ve sanık müdafiinin temyiz itirazları bu itibarla yerinde görüldüğünden hükmün BOZULMASINA, ancak bu husus yeniden yargılamayı gerektirmediğinden, CMUK.nun 322. maddesinin verdiği yetkiye dayanılarak sanıklar hakkında açılan kamu davasının tebliğnamedeki düşünceye aykırı olarak 765 sayılı TCK.nun 102/3 ve 104/2 ve CMK.nun 223/8 maddesi uyarınca zamanaşımı nedeniyle DÜŞÜRÜLMESİNE, 17/04/2015 gününde oybirliği ile karar verildi.
