@@ -1,0 +1,12 @@
+11. Hukuk Dairesi 2014/18841 E. , 2015/5396 K.
+
+"İçtihat Metni"
+MAHKEMESİ :TİCARET MAHKEMESİ
+
+Taraflar arasında görülen davada ... 9. Asliye Ticaret Mahkemesi’nce verilen 28/05/2012 gün ve 2006/356-2012/186 sayılı kararı bozan Daire’nin 15/04/2014 gün ve 2012/17265-2014/7449 sayılı kararı aleyhinde davacı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği görüşülüp düşünüldü:
+Davacı vekili, davalıların müvekkili bankanın yönetim kurulu üyesi, genel müdür ve şube müdürü statüsünde yönetici oldukları dönem içinde dışı ... Mensucat Fabrikası AŞ’ye bankanın iç mevzuatına aykırı olarak kredi tahsis edildiğini, bu kredinin tahsil edilemediğini, bankanın uğradığı bu zarardan davalıların sorumlu olduklarını ileri sürerek, toplam 67.891.402,01 TL’nin temerrüt faizi ile birlikte davalılardan tahsilini talep ve dava etmiştir.
+Davalılar vekilleri ayrı ayrı, zamanaşımı defi ile birlikte, müvekkilleri tarafından kredi tahsisi yapılarken banka iç mevzuatına uygun hareket edildiğini, gerekli araştırmalar yapılarak yeterli teminat karşılığı kredi tahsis edildiğini savunarak, davanın reddini istemiştir.
+Mahkemece, dava dışı firmaya kullandırılan kredi nedeniyle yeterli teminat alındığı, davalıların banka iç mevzuatına uygun hareket ettikleri, usulsüz bir işlem yapmadıkları, bu nedenle kredinin tahsil edilememesinde davalılara atfedilecek bir kusurun bulunmadığı, kaldı ki dava dışı firma hakkında halen takibin devam ettiği, alacağın tahsil edilemediğinin kesinleşmediği, dolayısı ile banka zararının henüz oluşmadığı gerekçesiyle, davanın reddine dair verilen karar davacı vekili ile bir kısım davalılar vekilleri tarafından temyizi üzerine Dairemizin 15/04/2014 tarihli kararı ile bozulmuştur.
+Davacı vekili karar düzeltme isteminde bulunmuştur.
+Yargıtay ilamında benimsenen gerektirici sebeplere göre, davacı vekilinin HUMK’nın 440. maddesinde sayılan hallerden hiçbirini ihtiva etmeyen karar düzeltme isteğinin reddi gerekir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacı vekilinin karar düzeltme isteğinin HUMK’nın 442. maddesi gereğince REDDİNE, davacı taraf harç ve cezadan muaf olduğundan harç ve ceza alınmasına mahal olmadığına, 17/04/2015 tarihinde oybirliğiyle karar verildi.
