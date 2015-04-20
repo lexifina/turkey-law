@@ -1,0 +1,18 @@
+18. Hukuk Dairesi 2014/16660 E. , 2015/6319 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Dava dilekçesinde, Kamulaştırma Yasasının 4650 Sayılı Yasayla değişik hükümleri uyarınca,... Köyü 151 ada 27 parsel sayılı taşınmazın kamulaştırma bedelinin tespiti ve idare adına tescili istenilmiştir. Mahkemece davanın kabulüne karar verilmiş, hüküm davalı ve davacı vekilleri tarafından temyiz edilmiştir.
+Y A R G I T A Y K A R A R I
+
+Temyiz istemlerinin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+Dosyadaki yazılara, kararın dayandığı kanıtlarla yasal gerektirici nedenlere ve özellikle kanıtların takdirinde bir isabetsizlik görülmemesine göre sair temyiz itirazları yerinde değildir.
+Ancak;
+1-Dava konusu taşınmaz 8.660,51 m² olup 1.583,82 m² si kamulaştırılmıştır. Taşınmaz üzerinde verim çağında 15 yaşında 5 adet ıhlamur, 10 yaşında 3 adet ayva, 10-15 yaşlarında 18 erik, 15 yaşında 1 kiraz ve 1 ceviz, 10 yaşında 2 adet elma olmak üzere toplam 30 ağacın bulunduğu anlaşılmıştır. Buna göre kamulaştırılan taşınmazda meyve ağaçlarının bulunduğu kısmın yüzölçümünün tespit edilerek kapama karışık meyve bahçesi olarak, kamulaştırılan diğer kısmın ise tarım arazisi olarak değerinin tespiti gerekirken tamamının tarım arazisi olarak kabulü ile zemin ve meyve ağaçlarına ayrı ayrı değer verilmesi suretiyle kamulaştırma bedelinin tespit edilmesi,
+2-Dairemizce incelenen .... Asliye Hukuk Mahkemesinin 2012/274 Esas, 2013/83 Karar (Dairemizin 2013/16583 Esas-2014/859 Karar) sayılı dosyasına getirtilen gıda, tarım ve hayvancılık ilçe müdürlüğü verilerine göre; 2012 yılı itibariyle sulu şartlarda değerlendirmeye alınan çileğin ilk yıl ortalama verimi 200 kg, ilk yıl üretim masrafı ise 1949 TL/da olduğu halde hükme esas alınan bilirkişi raporunda sırasıyla 1200 kg ve 912,66 TL/da alınması suretiyle bedel tespit edilmesi,
+Ayrıca;
+3-Anayasa Mahkemesi 1. Bölümünün 19.12.2013 tarih ve 2013/817 sayılı kararında kamulaştırma bedelinin tespiti için açılan davada uzun süren bir yargılama sonunda dava tarihi itibarıyla belirlenen bedele hükmedilmesinin Anayasanın 35. maddesinde güvence altına alınan mülkiyet hakkının ihlal edildiği kabul edilerek mal sahibine tazminat ödenmesine karar verilmiştir.
+Yasa koyucu da bu hak ihlalini dikkate alarak 6459 sayılı Kanunun 6. maddesi ile 2942 sayılı Kanunun 10. maddesine eklenen fıkrada (yürürlük tarihi 30.04.2013) kamulaştırma bedelinin tespiti için açılan davanın dört ay içinde sonuçlandırılmaması halinde tespit edilen bedele bu sürenin bitiminden itibaren faiz uygulanmasına ilişkin düzenleme getirmiştir.
+Her ne kadar getirilen bu faiz hükmü maddi hukuka ilişkin olup aynı yasanın 29. maddesi gereğince yayımı tarihinden sonra açılacak davalara uygulanması gerekir ise de; 30.04.2013 tarihinden sonra açılacak davalar için yapılan bu düzenleme ile Anayasa Mahkemesinin makul süreyi aşan yargılamanın hak ihlali oluşturduğuna ilişkin kararı birlikte değerlendirildiğinde, 30.04.2013 tarihinden önce açılmış ve henüz kesinleşmemiş kamulaştırma bedelinin tespiti ile tescil davalarında öngörülen dört aylık yargılama süresinin makul süre kabul edilerek hakkaniyet gereğince taşınmaz malikinin zararının giderilmesi amacıyla dava tarihinden itibaren dört aylık sürenin bittiği tarihten karar tarihine kadar tespit edilen kamulaştırma bedeline faiz uygulanması gerektiğinin düşünülmemesi,
+Doğru görülmemiştir.
+Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA, temyiz peşin harcının istek halinde temyiz edenlerden davalı tarafa iadesine, 20.04.2015 gününde oybirliğiyle karar verildi.
