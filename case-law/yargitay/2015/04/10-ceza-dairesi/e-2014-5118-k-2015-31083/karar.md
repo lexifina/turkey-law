@@ -1,0 +1,11 @@
+10. Ceza Dairesi 2014/5118 E. , 2015/31083 K.
+
+"İçtihat Metni"Adalet Bakanlığı'nın, kullanmak için uyuşturucu madde bulundurma suçundan sanık ... hakkında İskenderun 2. Sulh Ceza Mahkemesi'nce 29.12.2008 tarihinde 2007/277 esas ve 2007/426 karar sayı ile verilen kamu davasının düşmesine ilişkin ek kararın kanun yararına bozulmasına ilişkin talebi üzerine, Yargıtay Cumhuriyet Başsavcılığı’nca 10.06.2014 tarihli ihbar yazısı ekinde dosyanın Dairemize gönderildiği anlaşıldı.
+Dosya incelendi.
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ:
+İncelenen dosyadan;
+a) İskenderun 2. Sulh Ceza Mahkemesi'nce 27.09.2007 tarihinde 2007/277 esas ve 2007/426 karar sayı ile verilen, sanık ...'ın TCK'nın 191. maddesinin 2. fıkrası uyarınca tedavi ve denetimli serbestlik tedbirine tabi tutulmasına ilişkin kararın itiraz edilmeksizin kesinleştiği;
+b) Sanığın, tedavi ve denetimli serbestlik tedbirinin gereklerini yerine getirmesi üzerine, İskenderun 2. Sulh Ceza Mahkemesi'nce 29.12.2008 tarihinde 2007/277 esas ve 2007/426 karar sayılı ek karar ile sanığın tedavi ve denetimli serbestlik tedbirine uyduğu gerekçesiyle, TCK'nın 191. maddesinin 5. fıkrası uyarınca «kamu davasının düşmesine» karar verildiği
+Anlaşılmıştır.
+Kanun yararına bozma talebi ve ihbar yazısında, «5237 sayılı Türk Ceza Kanunu’nun 191/7. maddesi uyarınca, sanığın tedavi ve denetimli serbestlik tedbirinin gereklerine uygun davranması hâlinde mahkûm olduğu cezanın infaz edilmiş sayılacağı ve Cumhuriyet savcılığınca sadece yerine getirme fişi tanzim edilmesi gerektiği gözetilmeden, sanığın tedavi ve denetimli serbestlik tedbirine uyduğundan bahisle kamu davasının düşürülmesine karar verilmesinde isabet görülmemiştir.» denilerek, İskenderun 2. Sulh Ceza Mahkemesi'nin 29.12.2008 tarihli ek kararının bozulması istenmiştir.
+Mahkemece, tedavi ve denetimli serbestlik tedbirine tabi tutulmasına karar verilen sanığın, tedbirin gereklerini yerine getirmesi nedeniyle, açılan kamu davasının düşmesine karar verilmesinde yasaya aykırılık bulunmadığından; yerinde görülmeyen kanun yararına bozma isteğinin CMK'nın 309. maddesi gereğince REDDİNE, dosyanın Adalet Bakanlığı'na iletilmek üzere Yargıtay Cumhuriyet Başsavcılığı’na gönderilmesine, 20.04.2015 tarihinde oybirliğiyle karar verildi.
