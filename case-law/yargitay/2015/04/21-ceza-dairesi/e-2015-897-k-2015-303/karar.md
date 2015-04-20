@@ -1,0 +1,8 @@
+21. Ceza Dairesi 2015/897 E. , 2015/303 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : Beraat
+
+Sanığın ... Emniyet Müdürlüğü ... Şube Müdürlüğü'ne müracaat ederek,... Federasyonundan aldığını beyan ettiği sürücü belgesini Türkiye Cumhuriyeti sürücü belgesine dönüştürmek istediği, bunun üzerine şüpheliye ... belge nolu ... seri nolu D sınıfı sürücü belgesinin verildiği, daha sonra konu ile ilgili olarak ... Büyükelçiliğine şüpheli ...'in sürücü belgesinin doğruluğunun teyidi için yazı yazıldığı ve ... Büyükelçiliğinden gelen cevabi yazıda ... adına sürücü belgesi düzenlenmediği belirtildiğinden sanığın yetkili makamlara sunduğu ... Federasyonuna ait sürücü belgesinin sahte olduğunun iddia ve kabul edildiği olayda; belgenin teyidi için yapılan araştırma sonucunda sahte olduğunun anlaşıldığının belirtilmesi karşısında, emniyet makamlarından yabancı bir sürücü belgesinin Türkiye Cumhuriyeti sürücü belgesine dönüştürülmek için müracaat edildiğinde, belgenin gerçekliğinin kaynağından mutaden araştırılıp araştırılmadığının sorulması, mutad araştırma yapıldığının tespiti halinde, araştırma sonunda belgenin sahteliğinin ortaya çıkacak olması nedeniyle hukuki sonuç doğurmayacağından resmi belgede sahtecilik suçunun unsurları itibariyle oluşmayacağı, aksi halde sübutu halinde suçun oluşacağı dikkate alınarak toplanan tüm delillerin birlikte değerlendirilmesi suretiyle sanığın hukuki durumunun belirlenmesi gerektiği gözetilmeden eksik inceleme ile yazılı şekilde beraat kararı verilmesi,
+Yasaya aykırı olup Cumhuriyet savcısının temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün tebliğnamedeki isteme aykırı olarak BOZULMASINA, 20.04.2015 gününde oybirliği ile karar verildi.
