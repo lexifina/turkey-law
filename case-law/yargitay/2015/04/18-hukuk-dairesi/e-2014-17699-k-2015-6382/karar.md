@@ -1,0 +1,11 @@
+18. Hukuk Dairesi 2014/17699 E. , 2015/6382 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Dava dilekçesinde, Kamulaştırma Yasasının 4650 Sayılı Yasayla değişik hükümleri uyarınca,... Mahallesi 221 ada 12 parsel sayılı taşınmazın kamulaştırma bedelinin tespiti ve idare adına tescili istenilmiştir. Mahkemece davanın kabulüne karar verilmiş, hüküm davacı vekili tarafından temyiz edilmiştir.
+
+Y A R G I T A Y K A R A R I
+
+4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanunu'nun 14/3. maddesi uyarınca kamulaştırma davalarında paydaşlar arasında zorunlu dava arkadaşlığı yoktur.
+Temyize konu miktar her bir paydaş açısından karar tarihi itibariyle 1.890,00 TL.sını geçmemektedir.
+HUMK.nun 5219 sayılı Yasa ile değişik 427. maddesinin ikinci fıkrası uyarınca miktar veya değeri 1.890,00 TL.yı geçmeyen kararlar kesin olduğundan miktar yönünden temyiz dilekçesinin REDDİNE, 20.04.2015 gününde oybirliğiyle karar verildi.
