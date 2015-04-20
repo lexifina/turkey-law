@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2014/16147 E. , 2015/4333 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sonucunda ... Köyü çalışma alanında bulunan 145 ada 1 parsel sayılı 1.671,90 metrekare yüzölçümündeki taşınmaz devletin hüküm ve tasarrufu altında bulunan yerlerden olması sebebiyle ham toprak vasfı ile Hazine adına tespit ve tescil edilmiştir. Davacı ..., irsen intikal, taksim ve kazandırıcı zamanaşımı zilyetliği nedenine dayanarak çekişmeli taşınmazın tapu kaydının iptali ile adına tescili istemiyle dava açmıştır. Mahkemece yapılan yargılama sonunda davanın reddine karar verilmiş; gerekçeli karar davacı vekiline 02.06.2014 tarihinde tebliğ edilmiş, hüküm davacı vekili tarafından 19.06.2014 tarihinde temyiz edilmiştir. 19.06.2014 tarihli ek kararla davacı vekilinin temyiz dilekçesinin süre yönünden reddine karar verilmiş, bu kez süresinde ek karar davacı vekilince temyiz edilmiştir.
+Dosya içeriğine, toplanan delillere, kararda yazılı gerektirici nedenlere göre yerinde bulunmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan ek kararın ONANMASINA, aşağıda yazılı bakiye temyiz karar harcının temyiz eden davacıdan alınmasına, 20.04.2015 gününde oybirliğiyle karar verildi.
