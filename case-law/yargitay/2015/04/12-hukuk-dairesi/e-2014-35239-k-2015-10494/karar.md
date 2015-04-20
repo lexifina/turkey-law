@@ -1,0 +1,7 @@
+12. Hukuk Dairesi 2014/35239 E. , 2015/10494 K.
+
+"İçtihat Metni"MAHKEMESİ:İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki...Kiralama A.Ş. tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+6361 sayılı Finansal Kiralama, Faktoring ve Finansman Şirketleri Kanunu'nun 33/3.maddesine göre: "Sözleşmeden kaynaklanan borçlara karşılık teminat olarak alınan ipoteklerin paraya çevrilmesinde 2004 sayılı Kanunun 150/ı maddesi hükümleri uygulanır."Ancak bu hükmün uygulanabilmesi için sözleşme tarihinin, anılan yasanın yürürlük tarihi olan 13.12.2012'den sonra olması gerekir.Somut olayda, finansal kiralama sözleşmesinin tarihi 22.09.2011 olup yasanın yürülük tarihinden sonradır.
+O halde mahkemece istemin bu nedenle reddi gerekirken yazılı gerekçe ile reddi doğru değil ise de sonuçta istem reddedildiğinden, sonucu doğru mahkeme kararının onanması gerekmiştir.SONUÇ : ...nin temyiz itirazlarının reddi ile sonucu doğru mahkeme kararının yukarıda yazılı nedenlerle İİK.'nun 366. ve HUMK.'nun 438. maddeleri uyarınca (ONANMASINA), alınması gereken 27,70 TL temyiz harcından, evvelce alınan harç varsa mahsubu ile eksik harcın temyiz edenden tahsiline, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 20/04/2015 gününde oybirliğiyle karar verildi.
