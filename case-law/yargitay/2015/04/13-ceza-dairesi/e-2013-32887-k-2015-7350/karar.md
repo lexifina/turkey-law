@@ -1,0 +1,9 @@
+13. Ceza Dairesi 2013/32887 E. , 2015/7350 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Karşılıksız yararlanma
+HÜKÜM : Beraat
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Sanığın kovuşturma aşamasının 12.05.2011 tarihinde alınan savunmasında, ev sahibinin suça konu saati söktüğünü beyan ettiğinin bu suretle elektrik sayacının sökülmesinden haberdar olduğunun anlaşılması karşısında; sayacın sökülmesinden sonra su kullanımına devam edip etmediğinin ve devam etmiş ise su kullanım süresinin kesin bir biçimde tespiti ile kullanım süresi içerisinde normal kullanıma göre tüketebileceği ortalama su miktarı bilirkişiye hesaplattırılarak bilirkişiden rapor alınıp, 02.07.2012 tarihinde kabul edilerek, 28344 sayılı Resmi Gazetede yayımlanan ve 05.07.2012 tarihinde yürürlüğe giren 6352 sayılı Yargı Hizmetlerinin Etkinleştirilmesi Amacıyla Bazı Kanunlarda Değişiklik Yapılması Ve Basın Yoluyla İşlenen Suçlara İlişkin Dava Ve Cezaların Ertelenmesi Hakkında Kanunun Geçici 2. maddesinin l. fıkrası uyarınca aynı maddenin 2. fıkrası gereğince, şikayetçi kurumun zararını tazmin etmesi halinde sanık hakkında ceza verilmesine yer olmadığına karar verilmesi gerektiği gözetilerek, sanığın kurumun zararını giderip gidermediği sorularak, gidermediğinin tespiti halinde, “bilirkişi tarafından tespit edilecek normal tarifeye göre vergiler dahil, cezasız kaçak kullanım bedeline ilişkin zararı gidermesi halinde 6352 sayılı Yasının Geçici 2/2 maddesi gereğince hakkında ceza verilmesine yer olmadığına karar verileceğine” dair bildirimde bulunularak sonucuna göre karar verilmesi yerine yazılı şekilde eksik inceleme ve araştırma ile yetinilerek hüküm kurulması,
+Bozmayı gerektirmiş, katılan vekilinin temyiz itirazı bu bakımdan yerinde görülmüş olduğundan, hükmün açıklanan nedenlerle BOZULMASINA, 20.04.2015 gününde oybirliğiyle karar verildi.20.04.2015 gününde oybirliğiyle karar verildi.
