@@ -1,0 +1,14 @@
+2. Ceza Dairesi 2015/4497 E. , 2015/8057 K.
+
+"İçtihat Metni"Tebliğname No : 2 - 2013/361522
+MAHKEMESİ : Kızıltepe 1. Asliye Ceza Mahkemesi
+TARİHİ : 21/05/2013 ve 17/05/2012 tarihli kararlar
+NUMARASI : 2012/1169 (E) ve 2013/235 (K)
+SUÇ : Karşılıksız yararlanma, mühür bozma
+
+Dosya incelenerek gereği düşünüldü:
+1- Sanık hakkında mühür bozma suçundan kurulan 17/05/2012 tarihli mahkumiyet hükmüne yönelik temyiz talebinin incelenmesinde;
+Mühür bozma suçundan doğrudan hükmolunan adli para cezasının miktar ve türüne göre; 14/04/2011 tarihli Resmi Gazete'de yayımlanarak aynı gün yürürlüğe giren 31/03/2011 tarih ve 6217 sayılı Kanun'un 26. maddesi ile 5320 sayılı Ceza Muhakemesi Kanunu'nun Yürürlük ve Uygulama Şekli Hakkında Kanun'a eklenen geçici 2. maddesi gereğince doğrudan hükmolunan 3.000 TL dahil adli para cezasına mahkumiyet hükümlerinin temyizi mümkün olmadığından sanık müdafiinin temyiz isteminin aynı Kanun'un 317. maddesi gereğince istem gibi REDDİNE,
+2- Sanık hakkında karşılıksız yararlanma suçundan kurulan 21/05/2013 tarihli mahkumiyet hükmüne yönelik temyiz talebinin incelenmesinde;
+Katılan kurum tarafından kaçak elektrik kullanım bedelinin 16706,50 TL olarak hesaplanarak ödenmediğinin belirtilmesine karşın, elektrik bilirkişisi tarafından kaçak elektrik kullanım bedelinin katılan kurumun bildirdiği kaçak elektrik kullanım bedelinden farklı olarak 7257,74 TL hesaplanması, kurumun tahakkuk ve talep ettiği kaçak elektrik kullanım bedeli ile bilirkişi tarafından hesaplanan kaçak elektrik kullanım bedeli arasında açık farklılık bulunması karşısında, 02.07.2012 tarihinde kabul edilerek, 28344 sayılı Resmi Gazete'de yayımlanan ve 05.07.2012 tarihinde yürürlüğe giren 6352 sayılı Yargı Hizmetlerinin Etkinleştirilmesi Amacıyla Bazı Kanunlarda Değişiklik Yapılması ve Basın Yoluyla İşlenen Suçlara İlişkin Dava ve Cezaların Ertelenmesi Hakkında Kanun'un geçici 2. maddesinin l. fıkrası uyarınca aynı maddenin 2. fıkrası gereğince, bilirkişi tarafından hesap edilen vergiler ve cezalar hariç normal tarifeye göre belirlenen 7257,74 TL'lik kaçak kullanım bedelini tazmin etmesi halinde sanık hakkında ceza verilmesine yer olmadığına karar verilmesi gerektiği gözetilerek, sanığa makul bir süre tanınarak “...katılan kurumun bilirkişi tarafından hesaplanan 7257,74 TL miktarındaki zararının giderilmesi halinde 6352 sayılı Kanun'un geçici 2/2 maddesi gereğince hakkında ceza verilmesine yer olmadığına kararı verileceğine...” dair bildirimde bulunularak sonucuna göre sanığın hukuki durumunun belirlenmesi gerektiği gözetilmeden eksik inceleme ve soruşturma sonucu yazılı biçimde hüküm kurulması,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu sebeplerden istem gibi BOZULMASINA, 20.04.2015 tarihinde oybirliğiyle karar verildi.
