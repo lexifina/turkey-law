@@ -1,0 +1,8 @@
+1. Ceza Dairesi 2014/2005 E. , 2015/2464 K.
+
+"İçtihat Metni"Tebliğname No : 1 - 2013/162795
+MAHKEMESİ : Bandırma Ağır Ceza Mahkemesi
+TARİHİ VE NO : 03/04/2013, 2013/23 (E) ve 2013/103 (K)
+SUÇ : Ölüme neden olacak şekilde kasten yaralama
+
+Toplanan deliller karar yerinde incelenip, sanık kasten yaralama sonucu ölüme neden olma suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suç niteliği tayin, haksız tahrik ve takdiri indirim sebebinin nitelik ve derecesi takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre verilen hükümde bozma nedeni dışında isabetsizlik görülmemiş olduğundan, sanık müdafiinin sübuta, suç vasfına, haksız tahrike, katılanlar vekilinin haksız tahrike ve sair hususlara yönelen ve yerinde görülmeyen temyiz itirazlarının reddine;Ancak;Oluşa ve dosya kapsamına göre; 28.04.2012 tarihinde meydana gelen tartışma sırasında sanığın, maktülün sırtına tekmeyle vurarak sağ travmatik hemopnömotoraksa ve hayati tehlike geçirmesine neden olacak şekilde yaraladığı, maktülün bu yaralanmaya bağlı olarak 01.05.2012 günü öldüğü anlaşılan olayda, TCK'nun 61. maddesi uyarınca, aynı kanunun 87/4. maddesine göre alt ve üst sınırlar arasında temel cezanın belirlenmesi sırasında, meydana gelen tehlike ve zararın ağırlığına göre alt sınırdan uzaklaşılarak makul bir ceza tayini yerine, yazılı şekilde alt sınırdan hapis cezası belirlenmek suretiyle eksik ceza tayini, Bozmayı gerektirmiş olup, katılanlar vekilinin temyiz itirazları bu itibarla yerinde görülmekle hükmün, tebliğnamedeki düşünceye aykırı olarak BOZULMASINA, 20/04/2015 gününde oybirliği ile karar verildi.
