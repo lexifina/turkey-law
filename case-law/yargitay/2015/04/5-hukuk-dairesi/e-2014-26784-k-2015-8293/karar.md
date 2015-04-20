@@ -1,0 +1,12 @@
+5. Hukuk Dairesi 2014/26784 E. , 2015/8293 K.
+
+"İçtihat Metni"MAHKEMESİ : Bartın 1. Asliye Hukuk Mahkemesi
+TARİHİ : 03/06/2014
+NUMARASI : 2012/457-2014/368
+
+Taraflar arasındaki kamulaştırmasız el atılan taşınmaz bedelinin tahsili davasından dolayı yapılan yargılama sonunda: Davanın kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca incelenmesi davalı idare vekilince verilen dilekçe ile istenilmiş olmakla dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+
+-K A R A R
+Temyiz konusu yapılan miktar 1.890,00 -TL’nin altındadır.
+Karar tarihinde yürürlükte bulunan 5219 sayılı kanunla değişik H.U.M.K’un 427.maddesi uyarınca, 1.890,00 -TL’den az olan taşınır mal ve alacak davalarına ilişkin hükümler kesindir.
+Bu nedenle davalı idare vekilinin temyiz dilekçesinin REDDİNE, peşin alınan temyiz harcının istenildiğinde iadesine ve temyize başvurma harcının Hazineye irad kaydedilmesine, 20.04.2015 gününde oybirliğiyle karar verildi.
