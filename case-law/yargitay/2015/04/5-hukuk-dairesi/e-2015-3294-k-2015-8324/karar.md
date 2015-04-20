@@ -1,0 +1,14 @@
+5. Hukuk Dairesi 2015/3294 E. , 2015/8324 K.
+
+"İçtihat Metni" Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki kamulaştırmasız el atılan taşınmaz bedelinin tahsili davasının kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca ONANMASI hakkında Daireden çıkan kararı kapsayan 03.11.2014 gün ve 2014/9339 Esas - 2014/24652 Karar sayılı ilama karşı davalı idare vekilince verilen dilekçe ile karar düzeltilmesi istenilmiş olmakla dosyadaki belgeler okunup gereği görüşülüp düşünüldü:
+- K A R A R -
+Dosyada bulunan kanıt ve belgelere , Yargıtay ilamında yazılı gerekçelere göre davalı idare vekilinin karar düzeltme istekleri HUMK'nun 440. maddesinde yazılı nedenlerden hiç birisine uymadığından yerinde değildir. Ancak;
+6487 sayılı Yasanın 21. maddesi ile 2942 sayılı Kamulaştırma Kanununun başlığı ile birlikte değiştirilen geçici 6. maddesinin 13. fıkrası Anayasanının 2. ve 35. maddelerine aykırı bulunarak iptal edilmiş olup, 04.11.1983 tarihinden soranki döneme ilişkin el atmalarda nispi ilam harcı alınması gerektiğinden,
+Dairemizin 03.11.2014 gün ve 2014/9339-24652 sayılı onama ilamının kaldırılmasına karar verildikten sonra yapılan incelemede,
+Dava kamulaştırmasız el atılan taşınmaz bedelinin tahsili istemine ilişkindir. Ancak;
+Mahallinde yapılan keşif sonucu alınan rapor uyarınca taşınmazın dava tarihindeki değerinin biçilmesinde ve bedelinin davalı idareden tahsiline karar verilmesi doğru olduğu gibi, el atılan taşınmazın davacı üzerindeki tapusunun iptali ile davalı idare adına tesciline karar verilmesinde bir isabetsizlik görülmemiştir. Ancak;
+6487 sayılı Yasanın 21. maddesi ile 2942 sayılı Kamulaştırma Kanununun başlığı ile birlikte değiştirilen geçici 6. maddesinin 13. fıkrası "09.10.1956 ile 04.11.1983 tarihlerini kapsayan dönemde oluşan mağduriyetlerin gidirilmesi amacıyla getirilen ve malikler aleyhine bir takım hükümler içeren bu istisnai düzenlemenin 04.11.1983 tarihinden sonraki dönem içinde uygulanmasının hukuk güvenliğini zedeleyeceği"gerekçesiyle Anayasanının 2. ve 35. maddelerine aykırı bulunarak iptal edilmiş olup, mahkemece nispi harç ve nispi vekalet ücretine hükmedilmesi gerektiğinden ,
+Gerekçeli kararın harca ilişkin dördüncü paragrafının karardan tümü ile çıkartılmasına, yerine (Alınması gereken 15.164,82-TL nispi ilam harcından peşin alınan 24,30-TL harcın mahsubu ile bakiye 15.140,50-TL harcın davalıdan tahsili ile Hazineye gelir olarak kaydedilmesine, davacı tarafından karşılanan 24,30-TL harcın da davalıdan alınarak davacıya verilmesine) cümlesinin yazılmasına,
+Hükmün böylece DÜZELTİLEREK ONANMASINA, davalı idareden aşağıda yazılı kalan harcın alınmasına ve karar düzeltme harcının istenildiğinde iadesine, davacıdan peşin alınan temyiz ve taraflardan peşin alınan temyize başvurma harçlarının Hazineye irad kaydedilmesine, 20.04.2015 gününde oybirliğiyle karar verildi.
