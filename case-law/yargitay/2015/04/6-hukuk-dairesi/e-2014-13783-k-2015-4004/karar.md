@@ -1,0 +1,8 @@
+6. Hukuk Dairesi 2014/13783 E. , 2015/4004 K.
+
+"İçtihat Metni"MAHKEMESİ : Çorum İcra Hukuk Mahkemesi
+TARİHİ : 14/10/2014
+NUMARASI : 2014/465-2014/489
+
+İcra mahkemesince verilmiş bulunan yukarıda tarih ve numarası yazılı karar, davacı tarafından süresi içinde temyiz edilmiş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Dosya kapsamına ve bozma kararı gereğince işlem yapılarak karar verilmiş bulunmasına göre yerinde olmayan temyiz itirazlarının reddi ile usul ve kanuna ve bozma gereklerine uygun olan kararın ONANMASINA ve aşağıda yazılı temyiz giderinin temyiz edenden alınmasına,20.042015 tarihinde oybirliğiyle karar verildi.
