@@ -1,0 +1,8 @@
+15. Hukuk Dairesi 2015/55 E. , 2015/2036 K.
+
+"İçtihat Metni"Davacı-k.davalı ... ile davalı-k.davacı ... arasındaki davadan dolayı ... Asliye Ticaret Mahkemesince verilen 09.04.2014 gün ve 2012/114-2014/70 sayılı hükmün Yargıtayca incelenmesi davacı-k.davalı vekili tarafından istenilmekle dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+
+- K A R A R -
+
+Davacı-karşı davalı vekili tarafından sunulan temyiz dilekçesi içeriğinden hem asıl dava hakkında verilen davanın reddine dair kararın, hem de karşı davada verilen davanın kabulüne dair kararın temyiz edildiği anlaşılmaktadır. Asıl ve karşı dava birbirinden bağımsız davalar olup, her bir kararın temyiz incelemesinin yapılabilmesi için ayrı ayrı temyiz harçlarının yatırılması zorunludur. Asıl ve karşı davada ayrı ayrı verilen kararları temyiz eden davacı-karşı davalıdan sadece asıl davanın reddine ilişkin karar nedeniyle maktu temyiz harcı ve temyiz başvuru harcı alınmış, karşı davanın kabulüne ilişkin verilen karar nedeniyle alınması gerekli 123,60 TL temyiz başvuru harcı alınmamıştır. Bu nedenle, 6100 sayılı Hukuk Muhakemeleri Kanunu’nun geçici 3. maddesi yollamasıyla 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu’nun 434/III. maddesinde gösterilen prosedürün uygulanması suretiyle davacı - karşı davalı tarafından karşı davanın kabulüne ilişkin verilen karar nedeniyle yatırılması gereken harcın yatırılmasının sağlanması, ondan sonra temyiz incelemesi yapılmak üzere dosyanın Dairemize gönderilmesi için mahalline geri çevrilmesi gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle eksikliğin ikmâli amacıyla dosyanın mahalline GERİ ÇEVRİLMESİNE, 20.04.2015 gününde oybirliğiyle karar verildi.
