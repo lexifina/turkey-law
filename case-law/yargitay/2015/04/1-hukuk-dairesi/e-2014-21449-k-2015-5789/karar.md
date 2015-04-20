@@ -1,0 +1,19 @@
+1. Hukuk Dairesi 2014/21449 E. , 2015/5789 K.
+
+"İçtihat Metni"MAHKEMESİ : ADANA 1. ASLİYE HUKUK MAHKEMESİ
+TARİHİ : 16/05/2013
+NUMARASI : 2010/711-2013/297
+
+Taraflar arasındaki davadan dolayı Adana 1. Asliye Hukuk Hakimliğinden verilen 16.05.2013 gün ve 2010/711 esas 2013/297 sayılı hükmün onanmasına ilişkin olan 29.09.2014 gün ve 519-15018 sayılı kararın düzeltilmesi süresinde davalı vekili tarafından istenilmiş olmakla, dosya incelendi gereği görüşülüp düşünüldü:
+
+-KARAR-
+
+Dava; muris muvazaası hukuksal nedenine dayalı tapu iptal ve tescil olmadığı taktirde tenkis isteğine ilişkin olup yargılama sırasında dava tenkis isteğine hasredilmiştir.
+Davacılar, ortak mirasbırakanları Ş... M... D...'ın 76 parsel sayılı, kat irtifakı kurulu taşınmazdaki 1, 10 ve 30 numaralı bağımsız bölümlerini mirastan mal kaçırma amaçlı ve muvazaalı olarak torunu olan davalı Serdar'a satış suretiyle temlik ettiğini ileri sürerek, payları oranında iptal-tescil, olmadığı takdirde tenkise karar verilmesini istemişler, yargılama sırasında da isteklerini tenkise hasretmişler, bilahare davacılardan Z.. İ.. davadan feragat etmiştir.
+Davalı, davanın reddini savunmuştur.
+Davanın kısmen kabulüne ilişkin olarak verilen karar Dairece, “...öncelikle davanın TMK.'nun 571. maddesinde düzenlenen hak düşürücü süre içerisinde açılıp açılmadığının değerlendirilmesi, süresinde açıldığının saptanması halinde yukarıda değinilen ilkeler çerçevesinde soruşturma yapılarak sonucuna göre karar verilmesi gerekirken eksik soruşturma ile yetinilip yazılı biçimde hüküm kurulmasının doğru olmadığı....” gerekçesiyle bozulmuş, mahkemece bozma ilamına uyularak yapılan yargılama sonunda; davacı Z.. İ.. bakımından feragat nedeniyle davanın reddine ilişkin önceden verilen karar kesinleştiğinden bu konuda yeniden karar verilmesine yer olmadığına, davacı A.. D..'ın davasının bozma ilamından sonra davasından feragatı nedeniyle reddine, davacı A.. D.. davasının hak düşürücü süre içinde açılmadığı gerekçesiyle dava şartı yokluğundan davanın reddine, davalı yararına 1.320.00 TL avukatlık ücretinin davacılardan tahsiline ilişkin kararın davacı A.. D.. ve davalı tarafından temyizi üzerine Dairece; hükmüne uyulan bozma kararında gösterildiği şekilde işlem yapıldığı gerekçesiyle hüküm onanmıştır
+
+Ne var ki; davacı A.. D.. yanısıra davalı tarafından da hüküm avukatlık ücreti bakımından temyiz edildiği halde davalı temyizinin değerlendirilmediği görülmektedir.
+Bilindiği üzere; Avukatlık Asgari Ücret Tarifesinin 3/2. maddesinde ret sebebi ortak olan davacılar aleyhine tek bir vekâlet ücretine hükmedileceği düzenlenmiştir.
+Somut olayda; A.. D.. tarafından davadan feragat edilmiş, A.. D..'ın davası ise dava şartının gerçekleşmediği gerekçesiyle reddedilmiş, davalı lehine tek - maktu vekâlet ücretine hükmedilmiştir. Davacı A.. D.. bakımından dava şartının gerçekleşmediği gerekçesiyle davanın reddine karar verildiğine göre davalı yararına maktu avukatlık ücreti taktirinde bir isabetsizlik bulunmamaktadır. Ancak davacı A.. D.. bakımından yargılamanın son aşamasında davadan feragat edildiği gözetilerek davalı yararına nispi avukatlık ücreti taktir edilmesi gerekirken yanılgılı değerlendirme ile avukatlık parasına hükmedilmemiş olması doğru değildir.
+Anılan bu husus, davalı vekilinin karar düzeltme isteği üzerine bu kez yapılan inceleme sonucu anlaşıldığından, karar düzeltme isteğinin HUMK'nun 440. maddesi uyarınca kabulüyle, Dairenin 29/09/2014 tarih, 2014/519 Esas, 2014/15018 Karar sayılı onama ilamının ortadan kaldırılmasına, yukarıda değinilen hususlar gözetilerek bir hüküm kurulması için yerel Mahkemenin 16/05/2013 tarih, 2010/711 Esas, 2013/297 karar , sayılı kararının (6100 sayılı Yasanın geçici 3.maddesi yollaması ile) 1086 sayılı HUMK.'nın 428.maddesi gereğince BOZULMASINA, alınan peşin harcın temyiz edene geri verilmesine, 20.04.2015 tarihinde oyburluğuyla karar verildi.
