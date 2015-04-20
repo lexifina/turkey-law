@@ -1,0 +1,14 @@
+15. Ceza Dairesi 2013/10889 E. , 2015/23937 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hizmet nedeniyle güveni kötüye kullanma
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+Güveni kötüye kullanma suçunun oluşabilmesi için; failin bir malın zilyedi olması, malın iade edilmek veya belirli bir şekilde kullanmak üzere faile rızayla tevdi ve teslim edilmesi, failin kendisine verilen malı, veriliş gayesinin dışında, zilyedi olduğu malda malikmiş gibi satması, rehin etmesi, tüketmesi, değiştirmesi veya bozması ve benzeri şekillerde tasarrufta bulunması ya da devir olgusunu inkar etmesi şeklinde, kendisine veya başkasına yarar sağlaması gerekmektedir.
+Suçun, meslek ve sanat, ticaret veya hizmet ilişkisinin ya da hangi nedenden doğmuş olursa olsun, başkasının mallarını idare etmek yetkisinin gereği olarak tevdi ve teslim edilmiş eşya hakkında işlenmesi hâlinde, nitelikli hali oluşmaktadır.
+Sanığın, sevk ve idaresindeki araç ile Irak ülkesine götürülmek üzere ... Tesislerinden ...kg. kurşunsuz benzin yükünü teslim alarak yola çıktığı, ... Gümrük Sahasına geldiğinde yapılan incelemede 550 kg.'lık yükün eksik olduğunun tespit edildiği, bu suretle sanığın hizmet nedeniyle güveni kötüye kullanma suçunu işlediğinin iddia edildiği olayda;
+Ceyhan'dan yakıt yükleyen sanığın ... Gümrük Sahasına ulaştığında gümrükte yapılan kontrolde yakıt yükünde azalma olduğunun anlaşılması karşısında, gerçeğin kuşkuya yer vermeyecek şekilde tespiti bakımından, sanığın eksilttiği kabul edilen 550 kg. yakıtı aracından nasıl boşalttığının belirlenmesi, mühürlerde oynama yapılıp yapılmadığı, aracın
+
+ağırlığındaki eksilmenin normal olup olmadığının araştırılması, katılan firma yetkilisinin olaya ilişkin ayrıntılı beyanına başvurulup, ilgili belgeler de temin edilerek Irak'a gönderilen yakıtın suç sonrası alıcıya teslim edilip edilmediği, edildi ise hangi miktarda teslim edildiği, teslim edilen kısmın kaçak olayı tespit tutanağında belirtilen miktar ile örtüşüp örtüşmediğinin sorulması, varsa buna ilişkin belgelerin dosya içerisine konulması, sanığın kaç gün yolda bekleme yaptığı hususunun araştırılması, araçta sızıntı olup olmadığının araştırılması, sanığın yükleme yaptığı tesiste başka hangi araçlara aynı gün yükleme yapıldığı tespit edilerek, bu araçların ... Gümrük Kapısından çıkış yapıp yapmadıkları araştırılarak ... Gümrük Kapısında alınan kantar tartım sonuçları da soruşturulup araçların tümünde kurşunsuz benzin yükü eksikliği olup olmadığının sorulmasından sonra, toplanan tüm delillerin birlikte değerlendirilerek sonucuna göre sanığın hukuki durumunun takdir ve tayini gerekirken, eksik inceleme sonucu yazılı şekilde hüküm kurulması,
+Bozmayı gerektirmiş, sanık müdafilerinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün bu nedenlerle, 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, 20/04/2015 tarihinde oybirliğiyle karar verildi.
