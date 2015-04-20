@@ -1,0 +1,11 @@
+15. Ceza Dairesi 2014/11351 E. , 2015/23952 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Mala zarar verme
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+Mala zarar verme suçu başkasının mülkiyetinde bulunan taşınır veya taşınmaz malın kısmen veya tamamen yıkılması, tahrip edilmesi, yok edilmesi, bozulması kullanılamaz hâle getirilmesi veya kirletilmesiyle oluşur. Bu bakımdan,söz konusu suç,seçimlik hareketli bir suçtur. Yıkma,yalnızca taşınmazlar için söz konusudur. Taşınmazın önceki kullanış biçimine uygun olarak bir daha kullanılamaz duruma getirilmesini ifade eder. Yok etme, suça konu şeyin maddî varlığını ortadan kaldırmaktır. Bozma,suça konu şeyin, amacına uygun olarak kullanılması olanağını ortadan kaldırmaktır. Kirletme, başkasının binasının duvarına yazı yazmak, resim yapmak, afiş ve ilân yapıştırmak şeklinde gerçekleştirilmektedir.
+Somut olayda; sanıkların olay tarihinde aralarında alacak borç ilişkisi bulunan katılanın ikametgahına birlikte gelerek kapıyı çaldıkları kapı açılmayınca bağırıp çağırdıktan sonra ... taşla diğer sanıkların tekme ile vurmak suretiyle kapıda hasara neden olduklarının iddia edildiği olayda,sanıkların mala zarar verme eylemin sabit bulunması nedeniyle aşağıdaki yazılı neden dışında sanıkların mahkumiyetine dair mahkemenin kabulünde isabetsizlik görülmemiştir.
+Diğer temyiz itirazları yerinde görülmemiştir, ancak,
+Sanıklar ... ve ... haklarındaki hükümlerde, TCK'nın 53/4 maddesinin "kısa süreli hapis cezası ertelenmiş veya fiili işlediği sırada 18 yaşını doldurmamış kişiler hakkında birinci fıkra hükmü uygulanmaz" düzenlemesi karşısında kısa süreli hapis cezasıyla mahkum olan sanıklar hakkında 53/1 maddesinin uygulanamayacağının gözetilmemesi, bozmayı gerektirmiş olduğundan hükmün, 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, ancak bu durum aynı kanunun 322. maddesi gereğince yeniden yargılamayı gerektirmediğinden ... ve ... haklarındaki "hüküm fıkrasındaki 53/1 maddesindeki haklardan yoksun bırakılmasına" ibaresinin hükümden çıkartılması suretiyle diğer yönleri usül ve yasaya uygun hükmün DÜZELTİLEREK, sanık ... hakkındaki hükmün DOĞRUDAN ONANMASINA, 20/04/2015 tarihinde oy birliği ile karar verildi.
