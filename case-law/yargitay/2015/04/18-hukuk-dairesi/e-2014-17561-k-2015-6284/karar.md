@@ -1,0 +1,10 @@
+18. Hukuk Dairesi 2014/17561 E. , 2015/6284 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Dava dilekçesinde, ... İli ... İlçesi ... Mahallesi 9393 ada 4 parsel sayılı taşınmazın kamulaştırmasız el atma nedenine dayalı olarak bedelinin faiz ve masraflarla birlikte davalı taraftan tahsili istenilmiştir. Mahkemece davanın kabulüne karar verilmiş, hüküm davalı vekili tarafından temyiz edilmiştir.
+Y A R G I T A Y K A R A R I
+Temyiz isteminin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+Dosyadaki yazılara, kararın dayandığı kanıtlarla yasal gerektirici nedenlere ve özellikle kanıtların takdirinde bir isabetsizlik görülmemesine göre sair temyiz itirazları yerinde değildir.
+Ancak;
+2942 Sayılı Kamulaştırma Kanunu'nun 6487 sayılı Kanunla değiştirilen Geçici 6.maddesinin onikinci ve onüçüncü fıkaraları 13.03.2015 tarihli Resmi Gazete'de yayımlanan Anayasa Mahkemesi'nin 13.11.2014 tarih, 2013/95 Esas ve 2014/176 Karar sayılı kararıyla iptal edildiğinden; 04.11.1983 tarihinden sonra el atılan taşınmazlar yönünden, kamulaştırmasız el atma nedeniyle açılan davalarda, mahkeme ve icra harçları ile her türlü vekalet ücretinin nispi olarak uygulanması gerekmekte olup, maktu harca hükmedilmesi doğru değil ise de; bu yanılgının giderilmesi yeniden yargılama yapılmasını gerektirmediğinden, gerekçeli kararın hüküm fıkrasının 4 nolu bendinde yer alan "Harçlar Yasası uyarınca alınması gereken harç peşin alındığından başka harç alınmasına yer olmadığına" ibaresinin tamamen ve 4 nolu bendinde "54,20 ve 1.290,70" ibarelerinin hükümden çıkarılarak yerine sırasıyla "1.502,82 ve 2.739,32 " ibarelerinin yazılması, 5 nolu bendin 4 nolu bent olmasına ve takip eden numaraların buna göre devam etmesi suretiyle 6100 sayılı HMK.ya 6217 sayılı Kanunla eklenen Geçici 3. madde gözetilerek HUMK.nun 438. maddesi uyarınca hükmün düzeltilmesine ve düzeltilmiş bu şekli ile ONANMASINA, temyiz peşin harcının istek halinde temyiz edene iadesine, 20.04.2015 gününde oybirliğiyle karar verildi.
