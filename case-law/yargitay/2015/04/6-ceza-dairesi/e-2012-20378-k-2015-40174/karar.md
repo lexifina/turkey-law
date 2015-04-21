@@ -1,0 +1,18 @@
+6. Ceza Dairesi 2012/20378 E. , 2015/40174 K.
+
+"İçtihat Metni"MAHKEMESİ : Ağır Ceza Mahkemesi
+SUÇ : Yağma, kişiyi hürriyetinden yoksun kılma
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya görüşüldü:
+
+I- Sanıklar... ve... hakkında kişiyi hürriyetinden yoksun kılma suçundan kurulan hükümlerin incelenmesinde;
+
+5271 sayılı CMK’nın 231/5. maddesi kapsamında verilen kararların temyizi olanaklı bulunmayıp aynı maddenin 12. fıkrası uyarınca itirazı olanaklı kararlardan olduğu ve itirazı incelemeye yetkili ve görevli mahkemece karar verildiği de anlaşılmakla, dosyanın incelenmeden mahkemesine gönderilmesi için Yargıtay Cumhuriyet Başsavcılığı'na İADESİNE,
+II- Sanık ... hakkında kişiyi hürriyetinden yoksun kılma suçundan kurulan hükmün incelenmesinde;
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan elverişli kanıtlara, gerekçeye ve Hakimler Kurulunun takdirine göre; katılanlar ... ve ... vekili ile sanık savunmanının temyiz itirazları yerinde görülmemiş olduğundan reddiyle, usul ve kanuna uygun bulunan hükmün isteme uygun olarak ONANMASINA,
+III- Sanıklar ...ve... hakkında yağma suçundan kurulan hükümlerin incelenmesinde;
+Katılanlar vekilinin temyiz isteminin, sanıklar ... ve ... hakkında yağma suçundan hükmedilen beraat kararlarına yönelik olduğu anlaşılmakla yapılan incelemede;
+Oluş ve dosya içeriği, katılanlar... ve...’in aşamalarda alınan beyanları, tanıklar... ve...’ın ifadelerine göre; katılan ...’in sanık ...’dan temin ettiği para ile cep telefonu kontörü alıp sattığı, borç aldığı paranın bir kısmını kontör vererek ödediği, elde ettiği kârdan da sanığa pay verdiği, bir süre sonra katılan ...’ın işlerinin bozulduğu ve sanık...’dan aldığı parayı ödeyemediği, borcun ödenmesi hususunda tarafların bir kaç kez babaları da yanlarında olduğu halde görüştükleri ancak uzlaşamadıkları, suç tarihinde sabah 08:00 sıralarında işyerine gitmekte olan katılan ...’in kimliği tespit edilemeyen kişiler tarafından silah kullanılarak zorla arabaya bindirildiği ve ..... göl kenarında bulunan sanık ...’e ait işyerine götürüldüğü, bu kişilerin zorlaması nedeniyle katılan ...’nin oğlu ...’ı arayarak, “... git, ... gelip seni alacak” diyerek telefonu kapattığı, bunun üzerine parka giden katılan ...’ın sanıklar ... ve ... ile kimliği belirlenemeyen kişiler tarafından zorla arabaya bindirildiği, onun da sanık ...’e ait işyerine götürüldüğü, sanıkların burada katılanlara silah doğrultup aile fertlerini öldürmekle tehdit ederek her biri 10.000 TL değerinde yedi adet senet imzalattırdıkları, katılanların şikayetçi olması üzerine yakalanan sanık ...’ın üzerinde suça konu senetlerin ele geçirilerek muhafaza altına alındığı, sanıkların savunmalarında, “Katılanların senetleri borca karşılık rızaları ile imzalayarak verdiklerini” beyan ettiklerinin anlaşılması karşısında;
+1) Sanık...’in, yağma suçundan mahkumiyeti yerine, kanıtların değerlendirilmesinde ve takdirinde yanılgıya düşülerek yazılı biçimde beraatine karar verilmesi,
+2) Katılan ...’ın, sanık ...’ya olan borcuna karşılık yaptığı ödeme ve kontör kartı miktarının duraksamaya yer vermeyecek şekilde belirlenmesinden sonra sanıklar... ve ...’ın, hukuki alacağın tahsili amacıyla yağma suçu açısından hukuki sorumluluklarının tayin ve takdiri gerekirken, eksik inceleme ile yazılı şekilde hüküm kurulması,
+Bozmayı gerektirmiş, katılanlar ... ve ... vekilinin temyiz itirazı bu bakımdan yerinde görülmüş olduğundan, hükmün açıklanan nedenlerle isteme aykırı olarak BOZULMASINA, 21.04.2015 tarihinde oybirliği ile karar verildi.
