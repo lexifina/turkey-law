@@ -1,0 +1,16 @@
+13. Ceza Dairesi 2015/6760 E. , 2015/7339 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık, işyeri dokunulmazlığının ihlali, mala zarar verme
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+I- Hırsızlık suçundan kurulan hükümlerin temyiz incelemesinde;
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre sanıklar ... ve ...'ın temyiz itirazları yerinde görülmemiş olduğundan reddiyle usul ve kanuna uygun bulunan hükümlerin tebliğnameye uygun olarak ONANMASINA,
+II- İşyeri dokunulmazlığının ihlali ve mala zarar verme suçlarından kurulan hükümlerin temyiz incelemesine gelince;
+Sanıklar hakkında işyeri dokunulmazlığının ihlali suçundan kurulan hükümde; müştekinin zararının hırsızlık ve mala zarar verme suçlarına ilişkin olduğu, işyeri dokunulmazlığını bozma suçu yönünden ise giderilebilir somut bir zararın söz konusu olmadığı gözetilmeden, zararın giderilmemesine ilişkin yetersiz gerekçe ile CMK’nın 231. maddesinin uygulanmasına yer olmadığına karar verilmiş ise de; sanık ...'ın önceden kasıtlı suçtan hükümlülüğünün bulunması,
+Sabıka kaydına göre hakkında, 11.06.2013 tarihinde kesinleşen hükmün açıklanmasının geri bırakılması kararı verilmiş olan sanık ... hakkında ise, 28/06/2014 tarih ve 29044 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 6545 sayılı Kanun'un 72. maddesiyle 5271 sayılı Kanunun 231. maddesinin sekizinci fıkrasına birinci cümlesinden sonra gelmek üzere eklenen “Denetim süresi içinde, kişi hakkında kasıtlı bir suç nedeniyle bir daha hükmün açıklanmasının geri bırakılmasına karar verilemez.” şeklindeki düzenleme nedeniyle, 08.02.2008 tarihinde yürürlüğe giren 5728 sayılı Yasanın 562. maddesi ile değişik 5271 sayılı CMK’nun 231. maddesindeki hükmün açıklanmasının geri bırakılması hükümlerinin uygulanma olanağı bulunmadığı anlaşılmakla yapılan incelemede;
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve Hakimin takdirine göre; suçların sanıklar tarafından işlendiğini kabulde ve nitelendirmede usul ve yasaya aykırılık bulunmadığı anlaşılmış, diğer temyiz itirazları da yerinde görülmemiştir.
+Ancak;
+5237 sayılı Türk Ceza Kanunu'nun 53/4. maddesinde yer alan “Kısa süreli hapis cezası ertelenmiş veya fiili işlediği sırada onsekiz yaşını doldurmamış olan kişiler hakkında birinci fıkra hükmü uygulanmaz.” şeklindeki düzenleme karşısında; verilen kısa süreli hapis cezası ertelenen sanık hakkında, aynı Kanun'un 53/1. maddesindeki haklardan yoksun bırakılmasına karar verilemeyeceğinin gözetilmemesi,
+Bozmayı gerektirmiş, sanıklar ... ve ...'ın temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükümlerin açıklanan nedenlerle tebliğnameye aykırı olarak BOZULMASINA, bozma nedeni yeniden yargılama yapılmasını gerektirmediğinden, 5320 sayılı Yasanın 8/1. maddesi aracılığıyla 1412 sayılı CMUK'un 322. maddesinin verdiği yetkiye dayanılarak, hüküm fıkrasından ‘‘TCK’nın 53/1 maddenin uygulanmasına’’ ilişkin bölümlerin çıkartılması suretiyle, diğer yönleri usul ve yasaya uygun bulunan hükümlerin DÜZELTİLEREK ONANMASINA, 21.04.2015 tarihinde oybirliği ile karar verildi.
