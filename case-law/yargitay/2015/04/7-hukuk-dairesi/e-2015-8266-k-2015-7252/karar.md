@@ -1,0 +1,7 @@
+7. Hukuk Dairesi 2015/8266 E. , 2015/7252 K.
+
+"İçtihat Metni"Mahkemesi : İş Mahkemesi
+Dava Türü : Alacak
+
+Taraflar arasındaki dava sonucunda verilen hükmün, Yargıtayca duruşmalı olarak incelenmesi süresi içinde davalı vekili tarafından istenilmekle, duruşma için tebliğ edilen 21.04.2015 günü belirlenen saatte temyiz eden davalı taraftan gelen olmadı. Karşı taraftan davacı ... vekili Av... Karakaya geldi. Gelenin huzuru ile duruşmaya başlandı. Duruşmada hazır bulunan tarafın sözlü açıklamaları dinlendi. Duruşmanın bittiği bildirildi. Dosyadaki belgeler incelendi. Gereği görüşüldü:
+Dosyadaki yazılara, kararın dayandığı delillerle kanuni gerektirici sebeplere ve özellikle davalı vekilinin sunduğu temyiz dilekçesinde mahkeme kararının hangi nedenlerle bozulması gerektiğine dair temyiz nedeni bildirilmemiş olması, Dairemizce gerekçeli temyiz dilekçesi sunularak temyiz edilen dosyalarda da temyiz dilekçesinde belirtilen temyiz nedenleriyle bağlı kalınarak temyiz incelemesi yapılıyor olması ile yine mahkeme kararında Dairemizce kamu düzenini ilgilendiren ve re'sen bozma nedeni yapılmasını gerektirecek bir hata bulunmadığının anlaşılmasına göre davalı vekilinin bozma isteğinin reddiyle usul ve kanuna uygun olan hükmün ONANMASINA, Yargıtay duruşmasında kendisini vekille temsil ettiren davacı yararına takdir olunan 1.100,00 TL avukatlık ücretinin davalıdan alınarak davacıya verilmesine, aşağıda yazılı temyiz harcının temyiz eden davalıya yükletilmesine, 21.04.2015 gününde oybirliğiyle karar verildi.
