@@ -1,0 +1,6 @@
+16. Hukuk Dairesi 2014/17602 E. , 2015/4352 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca duruşmalı olarak incelenmesi istenilmekle; duruşma için belli edilen gün ve saatte temyiz eden ... vekili Avukat ... ile aleyhine temyiz istenilen Hazine vekili Avukat ... ve ... vekili Avukat ... geldiler. Gelenlerin yüzlerine karşı duruşmaya başlandı. Tarafların sözlü açıklamaları dinlendikten sonra duruşmanın bittiği bildirildi. Süresi içinde inceleme raporu ve dosyadaki belgeler okundu. GEREĞİ GÖRÜŞÜLDÜ:
+Davacı ... vekili olarak kararı temyiz eden Av. ...'e adı geçen şahıs taralından dava tarihi itibariyle ya da daha sonrasında verilmiş vekaletnamenin olup olmadığı hususu, vekilden ayrıntılı olarak sorularak, vekalet verilmiş ise vekaletnamenin aslı ya da onaylı örneğinin dosyaya konulması, vekalet verilmemiş ise vekilden alınacak yazı cevabının dosyaya konulması, anılan vekilin davacı ...’a ait vekaletnamesi yok ise davacı asile 7201 sayılı Tebligat Kanunu ile Tebligat Kanununun Uygulanmasına Dair Yönetmelik hükümlerine uygun şekilde tebliğ edilerek temyiz süresinin beklenmesi, bundan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 21.04.2015 gününde oybirliğiyle karar verildi.
