@@ -1,0 +1,6 @@
+16. Hukuk Dairesi 2014/18345 E. , 2015/4337 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca duruşmalı olarak incelenmesi istenilmekle; duruşma için belli edilen gün ve saatte temyiz eden ... vekili Avukat ... ile aleyhine temyiz istenilen ... vekili Avukat ... geldiler. Gelenlerin yüzlerine karşı duruşmaya başlandı. Tarafların sözlü açıklamaları dinlendikten sonra duruşmanın bittiği bildirildi. Süresi içinde inceleme raporu ve dosyadaki belgeler okundu. GEREĞİ GÖRÜŞÜLDÜ:
+Karaoluk Köyü çalışma alanında bulunan çekişmeli 129 ada 57 parsel sayılı taşınmaz ile bu taşınmaza komşu olan 129 ada 47, 56 ve 58 parsel sayılı taşınmazların kesinleşme durumlarını da belirtecek şekilde kadastro tutanaklarının onaylı örneklerinin ve varsa tespitlerin dayanağı olan belgelerin, tespitleri kesinleşmiş ise kadastro sonucu oluşan tapu kayıtlarının, davalı iseler düzenlenecek dosya inceleme tutanaklarının, hükmen kesinleşmiş iseler mahkeme ilamlarının onaylı örneklerinin getirtilerek dosyasına konulması ve bundan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 21.04.2015 gününde oybirliğiyle karar verildi.
