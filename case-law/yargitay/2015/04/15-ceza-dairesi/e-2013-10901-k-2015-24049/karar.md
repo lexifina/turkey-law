@@ -1,0 +1,12 @@
+15. Ceza Dairesi 2013/10901 E. , 2015/24049 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Nitelikli güveni kötüye kullanma
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+Güveni kötüye kullanma suçunun oluşabilmesi için; failin bir malın zilyedi olması, malın iade edilmek veya belirli bir şekilde kullanmak üzere faile rızayla tevdi ve teslim edilmesi, failin kendisine verilen malı, veriliş gayesinin dışında, zilyedi olduğu malda malikmiş gibi satması, rehnetmesi tüketmesi, değiştirmesi veya bozması ve benzeri şekillerde tasarrufta bulunması ya da devir olgusunu inkar etmesi şeklinde, kendisine veya başkasına yarar sağlaması gerekmektedir.
+Somut olayda; 26/03/2007-08/08/2007 tarihleri arasında şikayetçi ... Gıda...A.Ş ticari ünvanlı şirkette tahsilat elemanı olarak çalışan sanığın, 19/07/2007 tarihinde ondört ayrı şirket müşterisi ile yapılan "hesap mutabakatları" çerçevesinde onlardan tahsil ettiği veya etmesi gerektiği toplamda 4.132 TL'yi münasip zaman zarfına anılan şirket hesaplarına intikal ettirmeyerek mal edinmesi eyleminin "nitelikli güveni kötüye kullanma" suçunu oluşturduğunu takdir eden mahkemenin kabul ve uygulamasında aşağıdaki bozma nedeni dışında bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre sanık müdafiinin yerinde görülmeyen sair temyiz itirazlarının reddine,ancak;
+Temel hapis cezası alt sınırdan takdir ve tayin olunduğu halde aynı gerekçeye dayanılarak adli para cezasının belirlenmesine esas alınan temel tam gün birim sayısının asgari hadden uzaklaşılarak belirlenmesi suretiyle hükümde çelişkiye neden olunması,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Kanunun 8/1.maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321.maddesi uyarınca BOZULMASINA, ancak; yeniden duruşma yapılmasını gerektirmeyen bu hususun aynı kanunun 322.maddesi uyarınca düzeltilmesi mümkün bulunduğundan, hüküm fıkrasının 1.paragrafındaki "ALTI", 2.paragrafındaki "BEŞ" 4.paragrafındaki "100" ibare ve rakamının çıkartılarak yerlerine sırasıyla "BEŞ"; "DÖRT"; "80" ibareleri ve rakamı yazılmak suretiyle sair yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 21/04/2015 tarihinde oybirliğiyle karar verildi.
