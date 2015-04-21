@@ -1,0 +1,7 @@
+12. Hukuk Dairesi 2015/7720 E. , 2015/10605 K.
+
+"İçtihat Metni"MAHKEMESİ:İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının onanmasını mutazammın 09.12.2014 tarih, 23376/29926 sayılı daire ilamının müddeti içinde tashihen tetkiki 3.kişi tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:Alacaklı tarafından, 3. kişi banka aleyhine İİK'nun 89/4 maddesi uyarınca tazminat davası açıldığı, mahkemece davanın kabulüne karar verildiği, iş bu kararın 3. kişi tarafından temyiz edilmesi üzerine Dairemizin 09/12/2014 tarih ve 2014/ 23376 – 29926 E.K. sayılı ilamı ile onandığı, onama kararına karşı 3. kişi tarafından karar düzeltme talebinde bulunulduğu anlaşılmıştır.Bu aşamadan sonra davacı vekilinin 06.02.2015 tarihli dilekçesi ile davadan feragat ettiği, vekaletnamesinde davadan feragat yetkisinin bulunduğu görülmekle, Dairemizin onama kararının kaldırılarak, davacının davadan feragatı hakkında bir karar verilmek üzere kararın bozulması gerekmiştir.
+SONUÇ : 1- Dairemizin 09/12/2014 tarih ve 2014/ 23376 Esas ve 2014/ 29926 K. sayılı ONAMA ilamının kaldırılmasına,
+2- Alacaklının davadan feragatı hakkında bir karar verilmek üzere mahkeme kararının İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), 21.04.2015 gününde oybirliğiyle karar verildi.
