@@ -1,0 +1,8 @@
+8. Hukuk Dairesi 2014/6638 E. , 2015/9004 K.
+
+"İçtihat Metni" Asliye Hukuk Mahkemesi
+DAVA TÜRÜ : Muhdesatın tespiti
+
+Hüküm ve temyiz dilekçesi davalı .....'ya 7201 sayılı Tebligat Kanunu hükümlerine uygun olarak yapılmamıştır. 7201 sayılı Tebligat Kanunu'nun 3220 sayılı Kanun'un 7. maddesiyle değişik 21/1. maddesi "kendisine tebligat yapılacak kimse veya yukarıdaki maddeler mucibince tebligat yapılabilecek kimselerden hiçbiri gösterilen adreste bulunmaz veya tebellüğden imtina ederse, tebliğ memuru tebliğ olunacak evrakı, o yerin muhtar ve ihtiyar heyeti azasından birine veya zabıta amir ve memurlarına imza mukabilinde teslim eder ve tesellüm eden adresini ihtiva eden ihbarnameyi gösterilen adresteki binanın kapısına yapıştırmakla beraber, adreste bulunmama halinde tebliğ olunacak şahsa keyfiyetin haber verilmesini de mümkün oldukça en yakın komşularından birine, varsa yönetici veya kapıcıya da bildirir..." hükmünü ihtiva etmektedir.
+Hükmün ve temyiz dilekçesinin davalı .....'ya tebliğine ilişkin tebligat parçasına, "Muhatap dağıtım saatlerinde adreste bulunmadığından evrak mahalle muhtarına bırakılarak, 2 nolu form haneye yapıştırıldı, keyfiyeti kendisine duyurulması için en yakın komşusuna haber verildi " açıklaması yazılarak tebliğ yapıldığı, ancak en yakın komşunun ismi belirtilmediği gibi imzası da bulunmamaktadır. Bu nedenle davalıya yapılan tebliğ usulsüzdür.
+Yukarıda açıklanan nedenle, hükmün ve temyiz dilekçesinin davalı .....'ya 7201 sayılı Tebligat Kanunu'nun ilgili hükümleri uyarınca usulüne uygun olarak tebliğ edilerek temyiz süresinin beklenilmesi, ondan sonra temyiz incelemesi yapılmak üzere Dairemize gönderilmesi için dosyanın Mahkemesi'ne GERİ ÇEVRİLMESİNE, 21.04.2015 tarihinde oybirliğiyle karar verildi.
