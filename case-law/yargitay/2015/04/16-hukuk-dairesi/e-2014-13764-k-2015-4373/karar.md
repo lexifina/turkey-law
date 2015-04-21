@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2014/13764 E. , 2015/4373 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kullanım kadastrosu sırasında ... Köyü çalışma alanında bulunan 201 ada 7 parsel sayılı 6.924,82 metrekare yüzölçümündeki taşınmaz, kadastro tutanağının beyanlar hanesine, 6831 sayılı Yasa'nın 2/B maddesi uyarınca orman sınırları dışına çıkarıldığı ve 1995 tarihinden itibaren ...'ın fiili kullanımında bulunduğu şerhi yazılarak tarla vasfıyla Hazine adına tespit edilmiştir. Davacılar ... ve ..., taşınmazı davalı ...'tan satın aldıkları ve taşınmazın müştereken kendi fiili kullanımlarında bulunduğu iddiasıyla dava açmışlardır. Mahkemece yapılan yargılama sonunda davacı ... tarafından açılan davanın reddine, ... tarafından açılan davanın ise feraget nedeniyle reddine, dava konusu çekişmeli 201 ada 7 parselde kayıtlı taşınmazın beyanlar hanesinin aynen muhafaza edilerek 3402 sayılı Yasa'nın Ek-4 maddesi gereğince Hazine adına tapuya kayıt ve tesciline karar verilmiş; hüküm, davacı ... tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı bakiye temyiz karar harcının temyiz edenden alınmasına, 21.04.2015 gününde oybirliğiyle karar verildi.
