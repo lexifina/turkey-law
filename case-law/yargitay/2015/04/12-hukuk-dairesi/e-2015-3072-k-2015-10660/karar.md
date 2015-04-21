@@ -1,0 +1,8 @@
+12. Hukuk Dairesi 2015/3072 E. , 2015/10660 K.
+
+"İçtihat Metni"MAHKEMESİ:İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki alacaklı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+İİK.'nun 169/a-1. maddesi gereğince; borcun bulunmadığı veya itfa yahut imhal edildiği, resmi veya imzası ikrar edilmiş bir belge ile kanıtlandığı takdirde mahkemece itiraz kabul edilir. Dairemizin yerleşik içtihatlarına göre de, sunulan ödeme belgesinin, takip konusu borca ilişkin olarak verildiğinin kabul edilebilmesi için, belgede, takip dayanağı senede açıkça atıf yapılması zorunludur.Somut olayda borçlunun itfa itirazına dayanak yaptığı 01.05.2013 ve 26.07.2013 tarihli "Tutanaktır" başlıklı belgelerde, senedin vade tarihi dışında, takibe konu senede açıkça atıfta bulunulmadığı belirlenmiştir. Alacaklı taraf, bu ödemelerin takip konusu bonoya ilişkin olmadığını ve sunulan ödeme belgelerinde takibe konu bonoya atıfta bulunulmadığını savunmuştur. Bu durumda, borca itirazın İİK'nun 169/a maddesine göre usulünce ispatlandığı sonucuna varılamaz.
+O halde mahkemece borca itirazın tümden reddi gerekirken, yazılı gerekçe ile kısmen kabulü yönünde hüküm tesisi isabetsizdir.
+SONUÇ : Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 21.04.2015 gününde oybirliğiyle karar verildi.
