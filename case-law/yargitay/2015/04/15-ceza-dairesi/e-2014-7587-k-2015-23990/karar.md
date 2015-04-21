@@ -1,0 +1,10 @@
+15. Ceza Dairesi 2014/7587 E. , 2015/23990 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Kamu malına zarar verme, 2565 sayılı yasaya aykırılık
+HÜKÜM : Beraat
+
+Dosya incelenerek gereği düşünüldü;
+Mala zarar verme suçu başkasının mülkiyetinde bulunan taşınır veya taşınmaz malın kısmen veya tamamen yıkılması, tahrip edilmesi, yok edilmesi, bozulması kullanılamaz hâle getirilmesi veya kirletilmesiyle oluşur. Bu bakımdan, söz konusu suç, seçimlik hareketli bir suçtur. Yıkma, yalnızca taşınmazlar için söz konusudur. Taşınmazın önceki kullanış biçimine uygun olarak bir daha kullanılamaz duruma getirilmesini ifade eder. Yok etme, suça konu şeyin maddî varlığını ortadan kaldırmaktır. Bozma, suça konu şeyin, amacına uygun olarak kullanılması olanağını ortadan kaldırmaktır. Kirletme, başkasının binasının duvarına yazı yazmak, resim yapmak, afiş ve ilân yapıştırmak şeklinde gerçekleştirilmektedir.
+Sanıklar ... ve ...'nın, yanında ... Eğitim Merkezi Komutanlığı bulunan ve bu nedenle 2. derece askeri bölge olarak kabul edilen arsada bu niteliği itibarı ile yapılacak her hangi bir ağaç kesme veya inşaat nevinden çalışmalar için ilgili komutanlığın “olur”unu almaları gerekirken bu yola başvurmayıp izinsiz olarak ağaç kesme ve yol açma işlemi yaptıkları, ayrıca sanık ... yine aynı yer üzerinde yapacağı kooperatif evleri nedeni ile yaptırdığı kazı sırasında halen Merkez Komutanlığın kullanımında olup hazine arazisine ait su isale hattının zarar görmesine neden olduğu, sanıkların bu şekilde üzerlerine atılı suçları işlediklerinin iddia edildiği olayda, sanık, tanık ve katılan beyanları ile tüm dosya kapsamına göre sanıklara atılı suçlatın unsurları itibariyle oluşmadığı anlaşılmakla bu gerekçeye dayanan mahkemenin beraat kararlarında bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, katılanlar vekillerinin temyiz itirazlarının reddiyle hükümlerin ONANMASINA, 21.04.2015 tarihinde oybirliği ile karar verildi.
