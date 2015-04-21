@@ -1,0 +1,6 @@
+8. Hukuk Dairesi 2014/6648 E. , 2015/8993 K.
+
+"İçtihat Metni"Asliye Hukuk Mahkemesi
+DAVA TÜRÜ : Tapu iptali ve tescil, tazminat
+
+Taraflar arasındaki uyuşmazlık, tapu dışı satın almaya dayalı tapu iptali ve tescil mümkün olmadığı takdirde üzerindeki muhdesat nedeniyle yapılan faydalı ve zorunlu giderlerin tahsili isteğine ilişkindir. Mahkemece, tapu iptali ve tescil isteğinin reddine, faydalı ve zorunlu giderler hakkında alacağa hükmetmiş, hükmü bir kısım davalılar alacak talebi yönünden temyzi etmiştir. Alacak talebinin dayanağı sebepsiz zenginleşme (TMK 77 vd maddeleri) hükümleridir. Temyiz incelemesi sebepsiz zenginleşmeden kaynaklanan alacak istemine münhasır olduğuna göre; Yargıtay Birinci Başkanlık Kurulu'nun 19.1.2015 tarih 2015/8 sayılı Kararı ile hazırlanıp, 22.1.2015 tarihli ve 29244 sayılı Resmi Gazetede yayımlanarak yürülüğüe giren Hukuk Daireleri'ne ilişkin iş bölümü uyarınca , hükme yöneltilen temyiz itirazlarının incelenmesi Yargıtay (3.) Hukuk Dairesi'nin görevine girmektedir. 11 Nisan 2015 tarihi itibari ile Resmi Gazetede yayımlanarak yürülüğe giren 6644 Sayılı Kanunun 2. maddesi ile değişik 2797 Sayılı Kanunun 60.maddesinin 1. ve 3. fıkraları uyarınca dosyanın görevli Daireyi belirlemek üzere HUKUK İŞBÖLÜMÜ İNCELEME KURULUNA GÖNDERİLMESİNE, 21.04.2015 tarihinde oybirliğiyle karar verildi.
