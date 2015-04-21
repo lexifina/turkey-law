@@ -1,0 +1,12 @@
+11. Hukuk Dairesi 2014/18954 E. , 2015/5570 K.
+
+"İçtihat Metni"
+MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen davada ... 1. Asliye Hukuk Mahkemesi’nce verilen 20/11/2012 gün ve 2010/96-2012/535 sayılı kararı bozan Daire’nin 27/06/2014 gün ve 2013/5115-2014/12279 sayılı kararı aleyhinde davalılar vekilleri tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği görüşülüp düşünüldü:
+Davacı vekili, davacının kaptanı olduğu ... teknesinin kışlama bakım ve onarımının yapılması için davalı ... Marina İşletmeciliği A....nin işlettiği marinaya getirildikten sonra marina yetkilileri tarafından davalı ... isimli yolcu gemisinin yan tarafına bağlandığını, meteoroloji tarafından 48 saat önceden bilgisi verilen kuvvetli fırtınanın 22-23 Ocak 2009 tarihinde başladığını, 23 Ocak 2009 günü motoru çalışmayan davalı... teknesinin palamarlarının koptuğunu, marina yetkilileri tarafından tekne bağlama sistemine aykırı olarak bağlanan ve palamarları kopan davalı ... gemisinin sürüklenerek sancak tarafında bulunan davacıya ait tekneye çarptığını, çarpma ve aşırı yaslanma sonucu kara ile çarpan gemi arasına sıkışan teknenin yaklaşık 3 saat bu durumda kaldığını, meydana gelen hasardan davalıların sorumlu olduğunu ileri sürerek, 155.014,64 Euro’nun faizi ile birlikte davalılardan tahsilini talep ve dava etmiştir.
+Davalı vekili, davanın reddini savunmuştur.
+Mahkemece davanın reddine karar verilmiş, davacı vekili tarafından temyiz edilen karar, Dairemizce bozulmuştur.
+Bu kez davalılar vekilleri, karar düzeltme isteminde bulunmuşlardır.
+Yargıtay ilamında benimsenen gerektirici sebeplere göre, davalılar vekillerinin HUMK’nın 440. maddesinde sayılan hallerden hiçbirini ihtiva etmeyen karar düzeltme isteğinin reddi gerekir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davalılar vekillerinin karar düzeltme isteğinin HUMK’nın 442. maddesi gereğince REDDİNE, aşağıda yazılı bakiye 05,20 TL karar düzeltme harcının ve 3506 sayılı Yasa ile değiştirilen HUMK'nın 442/3. maddesi hükmü uyarınca takdiren 251,00 TL para cezasının karar düzeltilmesini isteyenlerden ayrı ayrı alınarak hazineye gelir kaydedilmesine, 21/04/2015 tarihinde oybirliğiyle karar verildi.
