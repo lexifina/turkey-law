@@ -1,0 +1,13 @@
+15. Ceza Dairesi 2014/7557 E. , 2015/23988 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Mala zarar verme
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+Mala zarar verme suçu başkasının mülkiyetinde bulunan taşınır veya taşınmaz malın kısmen veya tamamen yıkılması, tahrip edilmesi, yok edilmesi, bozulması kullanılamaz hâle getirilmesi veya kirletilmesiyle oluşur. Bu bakımdan,söz konusu suç,seçimlik hareketli bir suçtur. Yıkma,yalnızca taşınmazlar için söz konusudur. Taşınmazın önceki kullanış biçimine uygun olarak bir daha kullanılamaz duruma getirilmesini ifade eder. Yok etme, suça konu şeyin maddî varlığını ortadan kaldırmaktır. Bozma,suça konu şeyin, amacına uygun olarak kullanılması olanağını ortadan kaldırmaktır. Kirletme, başkasının binasının duvarına yazı yazmak, resim yapmak, afiş ve ilân yapıştırmak şeklinde gerçekleştirilmektedir.
+Katılanın, araçla trafikte seyir halinde iken, sanığın kullandığı motosiklet ile gelip katılanın aracına arkadan çarptığı daha sonra belinden çıkardığı bıçağı aracın camına fırlattığı, bıçağın araca çarpıp yere düştüğü, katılanın aracı yeniden çalıştırıp hareket ederek çıkmaz sokağa girdiği ve 50-60 metre ilerde durduğu, sanığın bu sefer aracın tekerlerini bıçakla kesip patlattığı ayrıca araca vurarak hasar verdiği ve bu şekilde üzerine atılı suçu işlediğinin iddia edildiği olayda, sanık, tanık ve katılan beyanları ile tüm dosya kapsamına göre atılı suçun sanık tarafından işlendiği anlaşılmakla hakkında verilen mahkumiyet kararında bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre yerinde görülmeyen sair temyiz itirazlarının reddine, ancak;
+a- TCK'nın 33/1.maddesine göre suç tarihinde 21 yaşını tamamlamamış, sağır ve dilsiz olan sanık hakkında hükmedilen kısa süreli hapis cezasının TCK'nın 50/3. maddesi uyarınca aynı maddenin 1. fıkrasında yazılı seçenek yaptırımlardan birine çevrilmesi zorunluluğunun gözetilmemesi,
+b- Sanığın savunmasının alınması için görevlendirilen tercüman bilirkişiye ödenen 70 TL ücretin, 5271 sayılı CMK’nın 324/5. maddesi uyarınca yargılama giderinden sayılamayacağı ve bu giderin Devlet Hazinesince karşılanacağı gözetilmeden, sanığa yükletilmesi,
+Bozmayı gerektirmiş, sanık müdafinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün bu nedenlerle, 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA, 21.04.2015 tarihinde oybirliği ile karar verildi.
