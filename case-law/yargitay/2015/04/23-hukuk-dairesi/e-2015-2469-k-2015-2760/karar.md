@@ -1,0 +1,9 @@
+23. Hukuk Dairesi 2015/2469 E. , 2015/2760 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Dava, 1163 sayılı Kooperatifler Kanunu'nu 62. madde hükmü ve 98. maddesi yollamasıyla 6102 sayılı TTK'nın 553. (6762 sayılı TTK'nın 336/5.) madde hükmü uyarınca kooperatif eski yöneticilerinin sorumluluğuna dayalı tazminat istemine ilişkindir.
+1163 sayılı Kooperatifler Kanunu’nun 98. maddesi yollamasıyla dava tarihi itibariyle yürürlükte bulunan 6102 sayılı TTK'nın 555/1. maddesi gereği işbu davanın davacı kooperatif adına temsilcileri ya da vekili tarafından açılması gerekir.
+Somut olayda, gerekçeli karar, davacı kooperatif denetçilerinin şahısları adına verdikleri vekaletname ile tevkil edilmiş vekile tebliğ edilmiş olup, gerekçeli karar, adı geçen vekil tarafından temyiz edilmiştir.
+Bu durumda mahkemece, Ticaret Sicil Memurluğu'na yazı yazılarak, davanın geldiği aşamada davacı kooperatifi temsil ile yetkili yöneticiler belirlenip, bunlar tarafından hükmü temyiz eden vekile yönetici sıfatıyla verdikleri vekaletnamelerin sunulmasına sağlanması, mümkün olmadığı takdirde gerekçeli kararın ve temyiz dilekçesinin davacı kooperatif tüzel kişiliğine tebliği, müştereken temsile yetkili olan yöneticilerinden ya da koşulları oluştuğunda memur veya müstahdemlerinden birine kooperatif adına Tebligat Kanunu'nun 12 ve 13. maddeleri uyarınca usülüne uygun tebliği ile başlayan temyiz süresinin beklenmesi, müştereken temsile yetkili olanların birlikte kaleme almaları gerekli dilekçe ile hükmü temyiz etmeleri halinde veya temyiz dilekçesini benimsediklerini belirtir dilekçe sunmaları halinde benimseme dilekçesinin davalılar vekiline tebliği için dosyanın mahkemesine geri çevrilmesi gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, dosyanın yerel mahkemesine GERİ ÇEVRİLMESİNE, 21.04.2015 tarihinde oybirliğiyle karar verildi.
