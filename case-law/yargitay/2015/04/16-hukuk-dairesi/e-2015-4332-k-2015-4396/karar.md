@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2015/4332 E. , 2015/4396 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen kararın onanmasına ilişkin yukarda belirtilen ilamın karar düzeltme yolu ile incelenmesi ... ve ... tarafından süresinde istenilmekle; inceleme raporu ve dosyadaki belgeler okundu. GEREĞİ GÖRÜŞÜLDÜ:
+1- Dosyada, Yargıtay ilamının tashihi karar isteyen davalı mirasçısı ... adına tebliğine ilişkin bir belge veya bilgi bulunmamaktadır. Yargıtay ilamı, adı geçene tebliğ edilmişse buna ilişkin tebliğ belgesinin dosyaya eklenmesi veya kayıtlara dayanılarak tebliğ gününün açıklanması, bulunamaz ise bu hususun tutanağa bağlanması,
+2- Tespite esas alınan ve davalıların dayanağı Ağustos 1952 tarih 46 sayılı tapu kaydının oluşumuna esas dava dosyasının bulunamadığı bildirilmiş ise de, bu kez de mahkeme karar kartonu ve Tapu Müdürlüğünden araştırma yapılarak tapu kaydının oluşumuna esas ... Sulh Hulk Mahkemesinin 18.07.1952 tarih 1951/163 sayılı dosyaya ait okunaklı karar örneğinin getirtilmesi, karar örneği de bulunamadığı takdirde mahkeme esas ve karar defterlerinden araştırma yapılarak davanın taraflarının belirlenmesi ve ilgili defter bölüm fotokopilerinin denetime esas olmak üzere dosyaya eklenmesi, sonrasında dava dosyasının inleme yapılmak üzere gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 21.04.2015 gününde oybirliğiyle karar verildi.
