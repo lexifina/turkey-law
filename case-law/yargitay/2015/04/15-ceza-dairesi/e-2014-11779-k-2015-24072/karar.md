@@ -1,0 +1,10 @@
+15. Ceza Dairesi 2014/11779 E. , 2015/24072 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Mala zarar verme, kasten yaralama
+HÜKÜM : Beraat, düşme
+
+Dosya incelenerek gereği düşünüldü;
+Mala zarar verme suçu başkasının mülkiyetinde bulunan taşınır veya taşınmaz malın kısmen veya tamamen yıkılması, tahrip edilmesi, yok edilmesi, bozulması kullanılamaz hâle getirilmesi veya kirletilmesiyle oluşur. Bu bakımdan, söz konusu suç, seçimlik hareketli bir suçtur. Yıkma,yalnızca taşınmazlar için söz konusudur. Taşınmazın önceki kullanış biçimine uygun olarak bir daha kullanılamaz duruma getirilmesini ifade eder. Yok etme, suça konu şeyin maddî varlığını ortadan kaldırmaktır. Bozma, suça konu şeyin, amacına uygun olarak kullanılması olanağını ortadan kaldırmaktır. Kirletme, başkasının binasının duvarına yazı yazmak, resim yapmak, afiş ve ilân yapıştırmak şeklinde gerçekleştirilmektedir.
+Mağdur Sertan Can'ın diğer mağdur ...'a ait araç ile seyir halindeyken kendisini sollayan sanığın camdan attığı bir şişenin aracın camına isabet edip, kırılmasına ve kırılan cam parçalarının mağdur ...'ın basit tıbbi müdahale ile giderilebilir şekilde yaralanmasına neden olduğunun iddia edildiği somut olayda; mağdurların kovuşturma aşamasında şikayetlerinden vazgeçmeleri karşısında soruşturması ve kovuşturması şikayete tabii olan mala zarar verme suçu nedeni ile verilen düşme kararı ile sanığın, aşamalarda değişmeyen savunmasında şişe fırlatmadığını söylemesi, mağdurların kovuşturma aşamasında, sanığın aracının tekerinden bir cismin fırlamış olabileceğini söylemeleri karşısında yaralama kastı ile şişe fırlattığına dair mahkûmiyetine yeter, her türlü şüpheden uzak, kesin ve inandırıcı delil elde edilmediği gerekçesi ile verilen beraat kararında bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafiiin yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA, 21.04.2015 tarihinde oybirliğiyle karar verildi.
