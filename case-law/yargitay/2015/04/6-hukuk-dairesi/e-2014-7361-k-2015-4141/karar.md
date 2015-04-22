@@ -1,0 +1,14 @@
+6. Hukuk Dairesi 2014/7361 E. , 2015/4141 K.
+
+"İçtihat Metni"MAHKEMESİ : Sivas 1. Sulh Hukuk Mahkemesi
+TARİHİ : 28/02/2014
+NUMARASI : 2012/285-2014/312
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı itirazın iptali davasına dair karar, davacı tarafından süresi içinde temyiz edilmiş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Dava, kira alacağının tahsili için başlatılan icra takibine yapılan itirazın iptali istemine ilişkindir. Mahkemece davanın kısmen kabulüne karar verilmiş hüküm davacı vekili tarafından temyiz edilmiştir.
+1-Dosya kapsamına, toplanan delillere, mevcut deliller mahkemece takdir edilerek karar verilmiş olmasına, takdirde de bir isabetsizlik bulunmamasına göre davacı vekilinin aşağıdaki bendin kapsamı dışında kalan temyiz itirazları yerinde değildir.
+2-Davacı vekilinin icra inkar tazminatına yönelik temyiz itirazlarına gelince;
+İcra ve İflas Kanunu’nun 67/2 maddesinde düzenlenen icra inkar tazminatının amacı alacağın tahsilini geciktirmeye yönelik haksız itirazları önlemektir. Eğer alacaklı itirazın iptali davasında haklı çıkar ve borçlunun itirazının haksızlığına karar verilirse, istek halinde alacaklı yararına, eğer davalı borçlu haklı çıkar ve dava reddedilirse bu kez alacaklının takibinde haksız ve kötü niyetli olması koşulu ile yine istek halinde borçlu yararına tazminata hükmedilir. Ne var ki icra inkar tazminatı, niteliği gereği ancak itirazın iptali davası sonucunda davanın tamamen veya kısmen kabulüne karar verilmesi koşuluna bağlı olarak hükmolunan miktar üzerinden tahsiline karar verilebilecek bir tazminattır. Yasa ile güdülen amaç borçlu olduğu miktarı bilebilecek durumda olan borçlunun ödeme emri üzerine icra borcunu inkar etmesini önlemek, gerçekte alacaklı olmayan alacaklının da borçluya zarar vermesini engellemektir.
+Somut olayda, davacı 08.02.2010 tarihinde başlattığı takip ile 2007, 2008 ve 2009 yılı kira bedelleri toplamı 64.774,05 TL alacağın tahsilini talep etmiştir. İcra takibinde ve davada dayanılan, hükme esas alınan 01.01.2006 başlangıç tarihli ve bir yıl süreli kira sözleşmesinde yıllık kira bedeli 15.600 TL olarak belirlenmiştir. Mahkemenin de kabulünde olduğu üzere sözleşmede belirlenen artış oranı muayyen olmamakla birlikte yıllık kira bedelinin 15.600 TL olduğu tartışmasızdır. Bu nedenle sözleşmede belirlenen yıllık kira bedeli esas alınmak suretiyle yani alacağının likit olan kısmı olan 46.800 TL üzerinden icra inkar tazminatına da hükmedilmesi gerekirken, yazılı şekilde bu istemin reddine karar verilmesi doğru değildir.
+Hüküm bu nedenle bozulmalıdır.
+SONUÇ: Yukarıda (2) nolu bentte açıklanan nedenlerle temyiz itirazlarının kabulü ile 6100 sayılı HMK.ya 6217 Sayılı Kanunla eklenen geçici 3.madde hükmü gözetilerek HUMK.nın 428.maddesi uyarınca hükmün BOZULMASINA, istek halinde peşin alınan temyiz harcının temyiz edene iadesine, 22.04.2015 tarihinde oybirliğiyle karar verildi.
