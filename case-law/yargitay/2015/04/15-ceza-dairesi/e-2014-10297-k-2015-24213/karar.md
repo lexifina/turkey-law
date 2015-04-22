@@ -1,0 +1,10 @@
+15. Ceza Dairesi 2014/10297 E. , 2015/24213 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Mala zarar verme
+HÜKÜM : Beraat
+
+Dosya incelenerek gereği düşünüldü;
+Mala zarar verme suçu başkasının mülkiyetinde bulunan taşınır veya taşınmaz malın kısmen veya tamamen yıkılması, tahrip edilmesi, yok edilmesi, bozulması kullanılamaz hâle getirilmesi veya kirletilmesiyle oluşur. Bu bakımdan, söz konusu suç, seçimlik hareketli bir suçtur. Yıkma, yalnızca taşınmazlar için söz konusudur. Taşınmazın önceki kullanış biçimine uygun olarak bir daha kullanılamaz duruma getirilmesini ifade eder. Yok etme, suça konu şeyin maddî varlığını ortadan kaldırmaktır. Bozma, suça konu şeyin, amacına uygun olarak kullanılması olanağını ortadan kaldırmaktır. Kirletme, başkasının binasının duvarına yazı yazmak, resim yapmak, afiş ve ilân yapıştırmak şeklinde gerçekleştirilmektedir. Mala zarar verme suçunun kasten veya olası kast ile işlenebileceği, taksirle işlenmesinin mümkün olmadığı bilinmelidir.
+Sanığın ayrı yaşadığı eşi ile çocuğunu görmeye ve barışmaya geldiği yerde, kayınpederi olan katılanlar ... ile kayınbiraderi olan ... ile tartışma yaşadığı sırada , sanığın katılanlara ait berber dükkanı camını kırdığı iddia edilen olayda, oluşa ve dosya kapsamına göre, olay tarihinde sanık ile katılanlar arasında çıkan tartışma sırasında, sanığın katılanlara ait berber dükkanının camını kırdığı, tanık ... oturumda sanığın elinin kanadığını gördüğünü beyan ettiği ve sanığın da soruşturma evresinde alınan ifadesinde berber dükkanının camını kırmak suretiyle dışarı çıktığını dolaylı olarak ikrar etmesi karşısında, yasal olmayan gerekçe ile dosya içeriğine uygun olmayacak şekilde sanık hakkında mala zarar verme suçundan beraat kararı verilmesi,
+Bozmayı gerektirmiş, O yer Cumhuriyet savcısının temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nın 321. maddesi uyarınca BOZULMASINA, 22/04/2015 tarihinde oy birliğiyle karar verildi.
