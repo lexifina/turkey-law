@@ -1,0 +1,11 @@
+2. Ceza Dairesi 2015/4122 E. , 2015/8579 K.
+
+"İçtihat Metni"Tebliğname No : 2 - 2013/342207
+MAHKEMESİ : Bakırköy 5. Asliye Ceza Mahkemesi
+TARİHİ : 23/05/2013
+NUMARASI : 2013/36 (E) ve 2013/547 (K)
+SUÇ : Karşılıksız yararlanma
+
+Dosya incelenerek gereği düşünüldü;
+Sanığın 26.08.2013 tarihli temyiz dilekçesi ile katılan kurumun zararını giderdiğini beyan ederek buna dair belge örneği sunması karşısında sanığın 6352 sayılı Kanun'un geçici 2. maddesi ile getirilen düzenleme yönünden haksız yere hak kaybına uğramasının önlenmesi için örneği sunulan dosya içerisindeki belgenin doğruluğunun ve yargılama konusu olaylara ilişkin olup olmadığı hususunun tespit edilmesi, söz konusu ödemenin yargılama konusu olaylara ilişkin olmaması halinde ise; 02.07.2012 tarihinde kabul edilip 28344 sayılı Resmi Gazete'de yayımlanan ve 05.07.2012 tarihinde yürürlüğe giren 6352 sayılı “Yargı Hizmetlerinin Etkinleştirilmesi Amacıyla Bazı Kanunlarda Değişiklik Yapılması ve Basın Yoluyla İşlenen Suçlara İlişkin Dava ve Cezaların Ertelenmesi Hakkındaki” Kanun'un geçici 2. maddesinin 1. ve 2. fıkrası hükümleri birlikte ele alınıp değerlendirildiğinde, "yapılan değişiklikle amaçlananın bu kapsam dâhilindeki suçlar bakımından kurum zararının ödenmesi halinde, olayın sanık ya da sanıkları hakkında ceza verilmesine yer olmadığı kararı verilerek işin esasına girilmesinin önlenmesi" olduğu değerlendirilip, anılan Kanun'un geçici 2. maddesi gereğince; sanığa, kurum tarafından belirlenen kaçak tüketim miktarı ile bilirkişi tarafından belirlenen miktar arasında bariz fark bulunduğundan “şikâyetçi kurumun bilirkişi tarafından cezasız ve vergisiz olarak tespit edilen 367,45 TL tutarındaki zararını gidermesi halinde hakkında ceza verilmesine yer olmadığı kararı verileceği” hususunda bildirimde bulunulduktan sonra yasal sürenin geçmesi nedeni ile sanığa makul bir süre de tanınıp bu süre beklenilerek, sonucuna göre sanığın hukuki durumunun takdir ve tayininin gerekli olduğu gözetilmeden, yasal süre geçirilip yazılı şekilde karar verilmesi,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan diğer yönleri incelenmeyen hükmün bu sebepten dolayı istem gibi BOZULMASINA, 22.04.2015 gününde oybirliğiyle karar verildi.
