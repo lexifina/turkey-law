@@ -1,0 +1,18 @@
+21. Hukuk Dairesi 2015/4860 E. , 2015/8912 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk İş Mahkemesi
+
+Davacı, davalılardan işverene ait işyerinde 15/06/1991-06/08/2007 tarihleri arasında köy bekçisi olarak çalıştığının tespitine karar verilmesini istemiştir.
+Mahkeme ilamında belirtildiği şekilde, isteğin kısmen kabulüne karar vermiştir.
+Hükmün davalılar vekilleri tarafından temyiz edilmesi üzerine temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+
+K A R A R
+
+Dava, davacının davalı Buğdaylı köyü muhtarlığı tüzel kişiliği nezdinde köy bekçisi olarak 15/06/1991 tarihinden 06/08/2007 tarihine kadar kesintisiz olarak çalıştığının tespiti istemine ilişkindir.
+Mahkemece, Dairemizin 12.09.2013 tarih ve 2012/9410 Esas, 2013/15709 Karar sayılı bozma ilamına uyulması sonucu yapılan yargılama sonucunda, davanın kısmen kabulü ile davacının 1.8.1992-6.8.2007 tarihleri arasında 5408 gün ve 33.295.66 TL sigorta primine esas kazanç ile çalıştığının tespitine, fazla istemin reddine karar karar verilmiş ise de bu sonuca bozma ilamının gerekleri yerine getirilmeden gidilmiştir.
+Davanın yasal dayanağını oluşturan 506 sayılı Yasa'nın 79/10. ve 5510 sayılı Yasa'nın 86/9. maddeleri bu tip hizmet tespiti davaları için özel bir ispat yöntemi öngörmemiş ise de, davanın niteliği kamu düzenini ilgilendirdiği ve bu nedenle özel bir duyarlılık ve özenle yürütülmesi gerektiği Yargıtay'ın ve giderek Dairemizin yerleşmiş içtihadı gereğidir.
+Bu tür davalarda öncelikle davacının çalışmasına ilişkin belgelerin işveren tarafından verilip verilmediği yöntemince araştırılmalıdır. Bu koşul oluşmuşsa işyerinin gerçekten var olup olmadığı kanun kapsamında veya kapsama alınacak nitelikte bulunup bulunmadığı eksiksiz bir şekilde belirlenmeli daha sonra çalışma olgusunun varlığı özel bir duyarlılıkla araştırılmalıdır. Çalışma olgusu her türlü delille ispat edilebilirse de çalışmanın konusu niteliği başlangıç ve bitiş tarihleri hususlarında tanık sözleri değerlendirilmeli, dinlenen tanıkların davacı ile aynı dönemlerde işyerinde çalışmış ve işverenin resmi kayıtlara geçmiş bordro tanıkları yada komşu işverenlerin aynı nitelikte işi yapan ve bordrolarına resmi kayıtlarına geçmiş çalışanlardan seçilmesine özen gösterilmelidir. Bu tanıkların ifadeleri ile çalışma olgusu hiçbir kuşku ve duraksamaya yer vermeyecek şekilde belirlenmelidir. Yargıtay Hukuk Genel Kurulunun 16.9.1999 gün 1999/21-510-527, 30.6.1999 gün 1999/21-549-555- 3.11.2004 gün 2004/21- 480-579 sayılı kararları da bu doğrultudadır.
+Yapılacak iş; 1991-1994 ve 1994-2007 yılları arası davalı köy tüzel kişiliğinde görev yapan muhtar ve azaları Kaymakamlık aracılığı ile tespit etmek, bu kişilerin çalışmanın niteliği ile gerçek bir çalışma olup olmadığı yönünde yöntemince beyanlarını almak, tanık beyanları arasındaki çelişkiyi gidermek ve davacının işe giriş ve çıkış sürelerini net belirlemek ve gerçek çalışma olgusunu somut ve inandırıcı bilgilere dayalı şekilde 506 sayılı Yasanın 2, 6, 9 ve 79/10 maddeleri gereğince ortaya koyduktan sonra infazda tereddüt oluşturmayacak şekilde karar vermekten ibarettir.
+Mahkemece, bu maddi ve hukuki olgular göz önünde tutulmaksızın yazılı şekilde hüküm kurulması usul ve yasaya aykırı olup bozma nedenidir.
+O halde, davalılar vekillerinin bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ: Hükmün yukarıda açıklanan nedenlerle BOZULMASINA, temyiz harcının istek halinde davalılardan ...'na iadesine, 22/04/2015 gününde oybirliğiyle karar verildi.
