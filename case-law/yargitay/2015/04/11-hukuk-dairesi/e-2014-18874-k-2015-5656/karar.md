@@ -1,0 +1,12 @@
+11. Hukuk Dairesi 2014/18874 E. , 2015/5656 K.
+
+"İçtihat Metni"
+MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen davada ... 1. Asliye Hukuk Mahkemesi’nce verilen 26/11/2013 gün ve 2013/626-2013/567 sayılı kararı onayan Daire’nin 16/10/2014 gün ve 2014/8271-2014/15707 sayılı kararı aleyhinde davacı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği görüşülüp düşünüldü:
+Davacı vekili dava ve ıslah dilekçesiyle, tarafların dava dışı ... Tic. Ltd. Şti.'yi kurduklarını, daha sonra müvekkilinin şirketten ayrılıp şirketteki hak ve alacaklarına karşılık senetler aldığını, şirket yetkilisi olan davalı ile davacının belirtilen senetlerin vadesinde ödenmemesi halinde her bir senet için günlük 500,00 TL gecikme zammı ödenmesini öngören bir protokol imzaladıklarını, senetler için bu miktar gecikme zammı öngörülmesinin sebebinin müvekkilinin gerçek alacağının senetlerin toplamı olan 120.000,00 TL'den çok daha fazla olması olduğunu, borçlu şirketin senetleri vadesinde ödemediği için 14 adet senet için icra takibi yapıldığını ve 3.752,78 TL faiz alacağının tahsil edildiğini, protokol gereği 30.05.2007 tarihli senet dışındaki senetlerin hepsinin vadesinden sonra ödendiğini ileri sürerek, günlük 500,00 TL gecikme zammı alacağı olmak üzere 365.000,00 TL'nin ticari faiz ile birlikte davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
+Davalı vekili, davanın reddini savunmuştur.
+Mahkemece, davanın kısmen kabul kısmen reddine ilişkin verilen karar, davacı vekilinin temyizi temyizi üzerine Dairemizin 16.10.2014 günlü ilamıyla onanmıştır.
+Davacı vekili, bu kez karar düzeltme isteminde bulunmuştur.
+Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre, davacı vekilinin HUMK’nın 440. maddesinde sayılan hallerden hiçbirisini ihtiva etmeyen karar düzeltme isteğinin reddi gerekir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacı vekilinin karar düzeltme isteğinin HUMK’nın 442. maddesi gereğince REDDİNE, aşağıda yazılı bakiye 05,20 TL karar düzeltme harcının ve 3506 sayılı Yasa ile değiştirilen HUMK'nın 442/3. maddesi hükmü uyarınca takdiren 251,00 TL para cezasının karar düzeltilmesini isteyenden alınarak hazineye gelir kaydedilmesine, 22/04/2015 tarihinde oybirliğiyle karar verildi.
