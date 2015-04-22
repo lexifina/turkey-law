@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2013/7115 E. , 2015/25708 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgeyi bozmak
+HÜKÜM : Mahkumiyet
+
+Sanığın, mağdur ...'un kimlik bilgileri ve fotoğrafı ile nüfus cüzdanı talep belgesi düzenleyip muhtara onaylattırdığı belge üzerindeki mevcut fotoğrafı söküp, kendi fotoğrafını yapıştırdığı eylemle ilgili açılan kamu davasında, hakim tarafından belge üzerinde yapılan incelemede fotoğraf üzerinde mühür izinin bulunmaması nedeniyle iğfal kabiliyetinin olmadığının belirtildiği ve bu nedenle “resmi belgeyi bozmak” suçundan mahkumiyet hükmünün kurulduğunun anlaşılması karşısında; sanığın kastının gerçek bir resmi belgeyi bozmak olmayıp, fotoğraf değişikliği suretiyle belgenin içindeki gerçeği değiştirmek olduğu ve herhangi bir hakkın kullanılmasının engellenmemesi nedeniyle de TCK'nun 205. maddesindeki suçun unsurlarının oluşmadığı, suça konu belgede gerçekleştirilen sahteciliğin iğfal kabiliyetini taşıması halinde eylemin TCK'nun 204/1. maddesindeki suçu oluşturacağı, dosya kapsamında bulunan nüfus cüzdanı talep belgesi aslının heyetimizce incelenmesinde de; belgedeki değişikliğin ilk bakışta anlaşılması nedeniyle sahtecilikte iğfal kabiliyetinin bulunmadığı, bu nedenle sanığa atılı suçun unsurları oluşmadığından sanığın beraatine karar verilmesi gerektiği gözetilmeden cezalandırılmasına karar verilmesi,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 22.04.2015 gününde oybirliği ile karar verildi.
