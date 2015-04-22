@@ -1,0 +1,12 @@
+6. Hukuk Dairesi 2014/7099 E. , 2015/4138 K.
+
+"İçtihat Metni"MAHKEMESİ : İzmir 2. Sulh Hukuk Mahkemesi
+TARİHİ : 09/07/2013
+NUMARASI : 2012/1030-2013/816
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı tazminat davasına dair karar, davacı tarafından süresi içinde temyiz edilmiş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Dava, kiralanan araçtaki hasar bedeli ve gelir kaybı istemine ilişkindir. Mahkemece davanın reddine karar verilmiş, hüküm davacı vekili tarafından temyiz edilmiştir.
+Davacı vekili, dava dilekçesinde; müvekkiline ait .... plaka sayılı aracın davalıya kiralandığını, davalının kullanımında iken meydana gelen trafik kazası sonucunda aracın pert olduğunu, davalının olayda tam kusurlu olduğunu belirterek 36.000 TL hasar bedeli ile yeni araç satın alınması için gerekli 20 günlük süre için 1.200 gelir kaybı olmak üzere 37.200 TL tazminatın davalıdan tahsiline karar verilmesini talep etmiştir. Davalı vekili, davanın reddini savunmuştur.
+Taraflar arasında 14/03/2012 başlangıç tarihli kira sözleşmesi konusunda uyuşmazlık bulunmamaktadır. Kira sözleşmesinde, kiralayana ait araçların, zorunlu ve isteğe bağlı sigortalar ile teminat altına alındığı, kiracının % 100 kusurlu olması halinde zararın tamamından şahsen sorumlu olacağı, muafiyetli hasar sigortasının kiralama fiyatına dahil oduğu düzenlenmiştir. Dava konusu aracın, dar kapsamlı kasko sigorta poliçesi ile sigortalandığı anlaşılmaktadır. Kasko Sigortası Genel Şartları A.5 maddesinde teminat dışında kalan haller belirtilmiş olup " % 100 kusurlu" olma hali teminat dışında bırakılmamıştır. Meydana gelen hasar, sözleşmede belirtildiği şekilde kasko sigorta poliçesi düzenlenmesi halinde teminat kapsamında kalmaktadır. Bu nedenle kiracı, araçta meydana gelen hasardan sorumlu tutulamaz ise de kiralanan araç pert olup, davacının kiralanan aracın aynı model ve niteliklerini taşıyan bir aracı piyasadan alabileceği süre belirlenerek, bu süre için gelir kaybına hükmedilmesi gerekirken yazılı şekilde bu talebin de reddine karar verilmesi doğru değildir.
+Hükmün bu nedenlerle bozulması gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulü ile 6100 sayılı HMK.ya 6217 Sayılı Kanunla eklenen geçici 3.madde hükmü gözetilerek HUMK.nın 428.maddesi uyarınca hükmün BOZULMASINA, istek halinde peşin alınan temyiz harcının temyiz edene iadesine, 22.04.2015 tarihinde oybirliğiyle karar verildi.
