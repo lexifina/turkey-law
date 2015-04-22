@@ -1,0 +1,10 @@
+1. Ceza Dairesi 2015/1509 E. , 2015/2546 K.
+
+"İçtihat Metni"Tebliğname No : 1 - 2014/102228
+MAHKEMESİ : Manisa 1. Ağır Ceza Mahkemesi
+TARİHİ VE NO : 18/02/2014, 2014/36 (E) ve 2014/51 (K)
+SUÇ : Kasten öldürmeye teşebbüs
+
+1-) Oluşa ve tüm dosya içeriğine göre; sanık ...'nın olay tarihinde ruhsatsız tabancası ile sırt bölgesinde ciltaltı harabiyete neden olacak, basit bir tıbbi müdahale ile iyileşemeyecek şekilde katılan ... yaraladığı olayda, tehlike ve zararın ağırlığı birlikte dikkate alınarak 5237 sayılı Yasanın 9 yıldan 15 yıla kadar hapis cezası öngören 35. maddesinin uygulanması sırasında alt ve üst sınırlar arasında makul bir ceza tayini yerine cezanın 9 yıl olarak belirlenmesi suretiyle eksik ceza tayini aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+2-)Toplanan deliller karar yerinde incelenip, sanık ...'un katılan H.. H..’yu kasten öldürmeye teşebbüs suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suç niteliği tayin, takdire ilişen cezayı azaltıcı sebebin niteliği takdir kılınmış, savunması inandırıcı gerekçelerle değerlendirilip reddedilmiş, incelenen dosyaya göre bozmaya uyularak verilen hükümde eleştiri ve düzeltme nedenleri dışında isabetsizlik görülmemiş olduğundan, sanık ve müdafıinin adil yargılanma hakkının ihlal edildiğine, sübuta, suç niteliğine, haksız tahrikin varlığına yönelen ve yerinde görülmeyen sair temyiz itirazlarının reddiyle, yargılama giderinin 6183 sayılı Kanunun 106. maddesinde belirlenen miktardan az olması nedeniyle 5271 sayılı CMK’nun 324/4. maddesine 6352 sayılı Kanunla eklenen cümle gereğince hazine üzerinde bırakılması yerine, sanıktan tahsiline karar verilmesi yasaya aykırı ise de, bu husus yeniden yargılama
+yapılmasını gerektirmediğinden, 1412 sayılı CMUK'nun 322. maddesinin verdiği yetkiye dayanılarak, hüküm fıkrasında yer alan 16 TL yargılama giderinin 5271 sayılı CMK’nun 324/4 maddesine 6352 sayılı Kanunla eklenen cümle gereğince Hazine üzerinde bırakılmasına karar verilmek suretiyle DÜZELTİLEN hükmün tebliğnamedeki düşünce gibi ONANMASINA, 22/04/2015 gününde oybirliği ile karar verildi.
