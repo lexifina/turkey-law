@@ -1,0 +1,9 @@
+1. Ceza Dairesi 2015/2203 E. , 2015/2562 K.
+
+"İçtihat Metni"Tebliğname No : 3 - 2011/258615
+MAHKEMESİ : Karşıyaka 1. Ağır Ceza Mahkemesi
+TARİHİ VE NO : 28/02/2011, 2010/114 (E) ve 2011/69 (K)
+SUÇ : Kasten yaralama
+
+Dairemizin 10.07.2014 tarih ve 2012/3083 Esas, 2014/3799 sayılı Kararı ile “Yargıtay Büyük Genel Kurulu’nun 24.01.2014 tarih, 2014/1; Yargıtay Ceza Daireleri Başkanlar Kurulu’nun 27.12.2012 tarih, 2012/Bşk-41 esas ve 2012/41; 27.12.2013 tarih, 2013/Bşk-213 esas ve 2013/219 sayılı Kararlar ile Yargıtay Kanunu'nun 6545 sayılı Kanun'un 31. maddesi ile değişik 14. maddesi ve aynı Kanunla Yargıtay Kanunu'na eklenen geçici 13. madde uyarınca; mahkeme kararındaki nitelendirmeye, temyizin kapsamına göre sanıklar ... haklarında kasten yaralama suçundan kurulan hükümlerle ilgili olarak temyizen inceleme yapma yetki ve görevinin Yargıtay 3. Ceza Dairesi'ne ait olduğu anlaşılmakla, Dairemizin GÖREVSİZLİĞİNE, dosyanın yetkili ve görevli Yargıtay 3. Ceza Dairesi'ne gönderilmesine” karar verildiği, Yargıtay 3.Ceza Dairesi’nin 16.03.2015 tarih ve 2014/30500 Esas, 2015/9433 sayılı Kararı ile “dava konusu eylemin iddianamede belirlenen yasal niteliğine, uygulanması öngörülen yasa maddelerine ve tebliğname tarihine göre; mahkemece kurulan hükme yönelik temyiz itirazlarının incelenmesi 28.06.2014 tarih ve 6545 sayılı Yasanın 31. maddesi ile değişik Yargıtay Kanununun 14. maddesi uyarınca Yüksek Yargıtay 1. Ceza Dairesine ait bulunduğundan” bahisle görevsizlik kararı verilerek görev uyuşmazlığı nedeniyle dosyanın Yüksek Yargıtay Ceza Daireleri Başkanlar Kurulu’na gönderilmesine karar verildiği halde sehven Dairemize gönderildiği anlaşılmakla,
+Görev uyuşmazlığının çözümü için dosyanın Yargıtay Kanununun 173. maddesi uyarınca Ceza Daireleri Başkanlar Kurulu'na TEVDİİNE, 22/04/2015 gününde oybirliği ile karar verildi.
