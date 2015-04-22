@@ -1,0 +1,12 @@
+11. Hukuk Dairesi 2014/18690 E. , 2015/5626 K.
+
+"İçtihat Metni"
+MAHKEMESİ :FİKRÎ VE SINAÎ HAKLAR HUKUK MAHKEMESİ
+
+Taraflar arasında görülen davada ... Fikrî ve Sınaî Haklar Hukuk Mahkemesi’nce verilen 26/02/2014 gün ve 2011/59-2014/29 sayılı kararı onayan Daire’nin 30/09/2014 gün ve 2014/7797-2014/14931 sayılı kararı aleyhinde davalı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği görüşülüp düşünüldü:
+Davacı vekili, davalının müvekkiline ait 2008 03132 sayılı endüstriyel tasarım tescil belgesine konu sandalyelerden üreterek işyerinde sattığını ileri sürerek, endüstriyel tasarım hakkına tecavüz teşkil eden ve/veya haksız rekabet oluşturan tüm faaliyetlerin durdurulmasına, tecavüzün önlenmesine, ürünlerin piyasadan toplanmasına, imhasına, 5.000,00 TL maddi, 5.000,00 TL manevi ve 5.000,00 TL itibar tazminatına karar verilmesini talep ve dava etmiş, ıslah dilekçesiyle maddi tazminat talebini 14. 390,40 TL'ye çıkarmıştır.
+Davalı vekili, davanın reddini istemiştir.
+Mahkemece, davanın kısmen kabulüne, davacıya ait tasarım tescili bulunan sandalye ürününün belirgin benzerini üretme, satma, tanıtma eylemlerinin tasarım hakkına tecavüz, haksız rekabet oluşturduğunun tespitine, bu eylemin önlenmesine, durdurulmasına, tecavüz konusu davalıya ait sandalyelerin imhasına, 5.000,00 TL maddi, 5.000,00 TL manevi tazminatın davalıdan tahsiline, kanıtlanamayan itibar tazminatı talebinin reddine dair verilen kararın taraf vekillerince temyizi üzerine karar dairemizce onanmıştır.
+Davalı vekili bu kez karar düzeltme isteminde bulunmuştur.
+Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre, davalı vekilinin HUMK’nın 440. maddesinde sayılan hallerden hiçbirisini ihtiva etmeyen karar düzeltme isteğinin reddi gerekir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davalı vekilinin karar düzeltme isteğinin HUMK’nın 442. maddesi gereğince REDDİNE, aşağıda yazılı bakiye 05,20 TL karar düzeltme harcının ve 3506 sayılı Yasa ile değiştirilen HUMK'nın 442/3. maddesi hükmü uyarınca takdiren 251,00 TL para cezasının karar düzeltilmesini isteyenden alınarak hazineye gelir kaydedilmesine, 22/04/2015 tarihinde oybirliğiyle karar verildi.
