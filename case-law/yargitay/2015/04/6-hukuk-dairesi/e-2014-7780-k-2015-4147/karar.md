@@ -1,0 +1,10 @@
+6. Hukuk Dairesi 2014/7780 E. , 2015/4147 K.
+
+"İçtihat Metni"MAHKEMESİ : İstanbul(Kapatılan) 17. Sulh Hukuk Mahkemesi
+TARİHİ : 20/03/2014
+NUMARASI : 2013/547-2014/198
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı kiracılığın tespiti davasına dair karar, davacı ve davalı İ.. T.. tarafından süresi içinde duruşmalı olarak temyiz edilmiş, ancak nitelik itibariyle duruşmaya tabi olmadığından duruşma isteğinin reddine karar verildikten sonra dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+1- Davalı Ş.. K..na hüküm tebliğine ilişkin tebligat parçasına dosya arasında rastlanılmamıştır. Davalıya hüküm tebliğ edilmiş ise tebligat parçasının evraka eklenmesi, tebliğ edilmemiş ise tebligatın yapılması,
+2- Dava konusu taşınmazın 2886 Sayılı Yasa gereğince ihale ile kiraya verilip verilmediği araştırılarak ihale ile kiraya verilmiş ise ihale evraklarının ilgililerden temini ile evraka eklenmesi,
+3-Davacı vekilinin temizi üzerine, davalı İ... İ... O... İşletmeleri Tic. AŞ. vekili tarafından verilen 04/06/2014 tarihli cevap dilekçesinde, hükmün vekalet ücreti yönünden düzeltilerek onanmasının talep edilmesi isteği katılma yolu ile hükmün temyiz edildiğini göstermektedir. Dosyada yapılan incelemeden katılma yolu ile kararı temyiz eden davalıdan temyiz harcı alındığına ve temyiz dilekçesinin hangi tarihte temyiz defterine kaydedildiğine ilişkin bir belgeye veya kayda rastlanamamıştır. Temyiz harcı yatırılmış ise harç tahsil makbuzunun evraka eklenmesi ve temyiz dilekçesi temyiz defterine kaydedilmiş ise kayıt tarihinin tespit edilmesi, temyiz defterine kayıt tarihi itibariyle temyizin süresinde yapılıp yapılmadığının belirlenmesi, temyiz süresinde yapılmış, ancak temyiz harcı yatırılmamış ise davalılar vekiline HUMK 434/son maddesi gereğince muhtıra gönderilerek temyiz harcının ve giderlerinin tamamlattırılması ve ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın mahalline GERİ ÇEVRİLMESİNE, 22.04.2015 tarihinde oybirliğiyle karar verildi.
