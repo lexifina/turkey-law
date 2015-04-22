@@ -1,0 +1,7 @@
+15. Ceza Dairesi 2015/3725 E. , 2015/24139 K.
+
+"İçtihat Metni"
+Nitelikli dolandırıcılık suçundan sanıklar ... ve ...'in, 5237 sayılı Türk Ceza Kanunu'nun 158/1-f, 52, 62, 53 maddeleri gereğince neticeten ayrı ayrı 2'şer yıl 11'er ay hapis ve 92500'er TL adli para cezası cezalandırılmasına dair ... Ağır Ceza Mahkemesi'nin 07/04/2010 tarihli ve 2009/15 esas, 2010/114 karar sayılı karara yönelik sanıklar müdafii tarafından yapılan ve sanıklar aleyhine kurulan hükme ilişkin temyiz istemi üzerine onama talebine dayanılarak dava dosyası Yargıtay Cumhuriyet Başsavcılığının 13/11/2012 gün ve 2010/273873 sayılı tebliğnamesiyle dairemize gönderilmiş, Dairemizin 10/06/2014 gün ve 2012/18790 Esas, 2014/11554 Karar sayılı kararıyla hükmün düzeltilerek onanmasına karar verilmiştir.
+6352 sayılı Yargı Hizmetlerinin Etkinleştirilmesi Amacıyla Bazı Kanunlarda Değişiklik Yapılmasına ve Basın Yoluyla İşlenen Suçlara İlişkin Dava ve Cezaların Ertelenmesi Hakkında Kanunun yürürlüğe girmesi üzerine anılan kanunun 99. maddesiyle değişik 5271 sayılı CMK'nın 308. maddesi uyarınca Yargıtay Cumhuriyet Başsavcılığından yapılan itiraz üzerine dosya incelenerek gereği düşünüldü.
+Yargıtay Cumhuriyet Başsavcılığının itiraz dilekçesinde ileri sürülen düşünce yerinde görülmediğinden REDDİNE,
+Dairemizin 10/06/2014 gün ve 2012/18790 Esas, 2014/11554 Karar sayılı kararının KALDIRILMASINA YER OLMADIĞINA, itirazın incelenmesi için dosyanın Yargıtay Ceza Genel Kurul Başkanlığı'na GÖNDERİLMESİNE, 22/04/2015 tarihinde oybirliğiyle karar verildi
