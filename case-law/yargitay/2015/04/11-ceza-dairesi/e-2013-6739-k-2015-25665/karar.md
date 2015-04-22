@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2013/6739 E. , 2015/25665 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Kamu kurum ve kuruluşlarının zararına dolandırıcılık, Resmi belgede sahtecilik
+HÜKÜM : Zamanaşımı nedeniyle ortadan kaldırma
+
+Dosya içerisinde fotokopileri bulunan senetlerin incelenmesinde suç tarihinde yürürlükte olan Türk Ticaret Kanunu'nun 688/1. maddesinde belirtilen “. Senet metninde (Bono) veya (Emre muharrer senet) kelimesini ve senet Türkçe'den başka bir dilde yazılmışsa o dilde bono karşılığı olarak kullanılan kelimeyi;” ihtiva eder koşulunun suça konu senetlerde bulunmadığı gibi senetlerin ciro yoluyla tedavül imkanının da olmadığından, anılan belgelerin özel belge hükmünde olduğu cihetle mahkemenin kabülünde bir isabetsizlik bulunmadığından tebliğnamede bozma isteyen düşünceye iştirak olunmamıştır
+5237 sayılı Türk Ceza Kanunu’nun 7 ve 5252 sayılı Türk Ceza Kanunu’nun Yürürlük ve Uygulama Şekli Hakkında Kanun’un 9. maddeleri hükmü karşısında; sanığa yüklenen ve değişen suç vasfına göre "dolandırıcılık" suçunun yasada gerektirdiği cezasının türü ve üst sınırı itibariyle tabi olduğu, suç tarihinde yürürlükte bulunan ve sanıklar lehine olan 765 sayılı TCK’nun 102/4. maddesinde öngörülen asli dava zamanaşımının suç tarihi olan 18/02/2005'den iddianamenin tanzim edildiği 01.06.2010 tarihine kadar gerçekleştiğinden bahisle kamu davasının vaki zamanaşımı nedeniyle düşürülmesi gerektiği gerekçeleri gösterilerek mahkemece kabul ve takdir kılınmış olduğundan, katılan vekilinin yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA, 22.04.2015 gününde oybirliğiyle karar verildi.
