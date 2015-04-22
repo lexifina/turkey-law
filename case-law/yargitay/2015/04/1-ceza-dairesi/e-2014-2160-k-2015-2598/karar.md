@@ -1,0 +1,10 @@
+1. Ceza Dairesi 2014/2160 E. , 2015/2598 K.
+
+"İçtihat Metni"Tebliğname No : 3 - 2012/248363
+MAHKEMESİ : Ankara 1. Ağır Ceza Mahkemesi
+TARİHİ VE NO : 30/12/2011, 2011/165 (E) ve 2011/520 (K)
+SUÇ : Kasten yaralama
+
+1- Oluşa ve dosya kapsamına göre; sanıklar .. ile ... araçları ile seyir halinde iken tanık A1i ..’ın kullandığı araç ile aynı yönde seyir halinde olan katılan .. .. ve tanıkların sanıkların sellektör yapması nedeniyle durdukları ve araçlarından inen katılan ve sanıkların tartışmaya başladığı, tanıkların araya girmesi nedeniyle sanıklar ile katılanın araçlarına döndükten kısa bir süre sonra katılanın tekrar sanıklara yönelerek sinkaflı sözlerle hakaret ettiği, sanıkların da ele geçmeyen bıçakla katılanı kafatasında kemik kırığı oluşturacak ve hayati tehlike geçirecek şekilde yaraladıkları olayda; meydana gelen zarar ve tehlikenin ağırlığı birlikte değerlendirilerek, 1-3 yıl arasında ceza öngören TCK’nun 86/1 maddesinin uygulanmasında neticeye etkili olacak şekilde alt ve üst sınır arasında makul bir ceza tayini yerine temel cezanın alt sınırdan belirlenmesi, ayrıca hakaretten ibaret olan haksız tahrik oluşturan eylem nedeniyle, cezanın dörtte birinden dörtte üçüne kadarının indirilmesini öngören 5237 sayılı TCK.nun 29. maddesinin uygulanması sırasında asgari hadde yakın oranda indirim yapılması yerine, 1/2 oranında indirim yapılarak eksik ceza tayini aleyhe temyiz bulunmadığından bozma nedeni yapılmamıştır.
+2- Toplanan deliller karar yerinde incelenip, sanıklar ... ile ...’ın katılan .. ..’e karşı kasten yaralama suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suç niteliği tayin, cezayı azaltıcı tahrike ve takdire ilişkin sebebin nitelik ve derecesi takdir kılınmış, savunmaları inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre verilen hükümde eleştiri dışında
+bir isabetsizlik görülmemiş olduğundan, sanık ... müdafiinin sübuta, sanık ... müdafiinin kararın usul ve yasaya aykırı olduğuna yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle hükmün tebliğnamedeki düşünce gibi ONANMASINA, 22/04/2015 gününde oybirliği ile karar verildi.
