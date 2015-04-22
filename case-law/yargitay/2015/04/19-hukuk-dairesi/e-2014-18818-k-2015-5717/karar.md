@@ -1,0 +1,9 @@
+19. Hukuk Dairesi 2014/18818 E. , 2015/5717 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliyeukukahkemesi
+
+-
+yuşmazlığınirasınükmeneddialebindenaynaklanmasınaöreararınemyizncelemesiairemizinöreviışındalup,üksek.Hukukairesiningöreviahilindedir.
+11.04.2015arihindeesmiazetedeayınlanarakürürlüğeiren644ayılıanunlaeğişik797ayılıanunun0.maddesiyarıncaörevliaireninelirlenmesiçinosyanınukukşbölümüncelemeurulu'naönderilmesierekmektedir.
+SONUÇukarıdaçıklananedenlerleosyanınüksek.Başkanlığaunulmasına,2.04.2015ünündeybirliğiyleararerildi.
