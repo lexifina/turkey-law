@@ -1,0 +1,16 @@
+18. Hukuk Dairesi 2014/17232 E. , 2015/6722 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Dava dilekçesinde, kamulaştırmasız el atma nedenine dayalı olarak ... Köyü 98 parsel sayılı taşınmaz bedelinin faiz ve masraflarla birlikte davalı taraftan tahsili istenilmiştir. Mahkemece davanın kabulüne karar verilmiş, hüküm davalı vekili tarafından temyiz edilmiştir.
+
+Y A R G I T A Y K A R A R I
+
+1-Dava konusu taşınmaza, hangi kurum tarafından hangi tarihte (gün, ay, yıl olarak) el atıldığının taraflardan,
+2-El atma tarihi tespit edildikten sonra, el atma tarihinin 09.10.1956-04.11.1983 tarihleri arasında olduğunun belirlenmesi halinde o tarih itibariyle, 04.11.1983 tarihinden sonra el atıldığının anlaşılması halinde ise, dava tarihi itibariyle imar planı içinde olup olmadığının, imar planı içinde ise ilk olarak imara alınış tarihi, ölçeği ve türü (nazım-uygulama), belediye veya mücavir alan sınırları içinde olmakla beraber tüm belediye ve altyapı hizmetlerinden (yol, su, elektrik, çöp toplama, kanalizasyon, aydınlatma vd. gibi) yararlanıp yararlanmadığı, özellikle etrafının meskûn olup olmadığı, taşınmaz belediye nazım imar planı içinde ise Yargıtay İçtihadı Birleştirme Büyük Genel Kurulu'nun 17.04.1998 gün ve 1996/3-1998/1 sayılı kararı uyarınca (nazım imar planı içinde bulunan ancak, belediye hizmetlerinden yararlanmayan ve meskûn yerler arasında yer almayan bir taşınmazın arsa olarak değerlendirilebilmesi için) bu plan içine alındığı tarih ve plandaki konumu, hangi amaçla plan kapsamına alındığı, yerleşim merkezlerine uzaklığı, sınırları ve mücavir alan içinde yer aldığı belediyenin nüfus ve yapılaşma yoğunluğu, genişleme hızı, taşınmazın altyapı hizmetlerine yakınlığı, ulaşım olanakları, kullanma biçimi itibariyle iskan amacına yönelik yapılaşma imkanları, bu verilere göre taşınmazın nazım planının hazırlanma amacı olan uygulama imar planı kapsamına alınmasının yakın bir olasılık olması vs. hususlarının ... Belediye Başkanlıklarından ayrı ayrı,
+3-Dava konusu ... Köyü 578 parsel sayılı taşınmazın 18.06.2013 olan değerlendirme, somut emsal alınarak incelenen...Köyü 98 parsel sayılı taşınmazın ise değerlendirmeye esas alınan 16.03.2011 olan satış tarihleri itibariyle imar düzenlemesi sonucu meydana gelen imar parselleri olup olmadıklarının, imar parseli iseler düzenleme ortaklık payının düşülüp düşülmediğinin, düşülmüş ise oranının ... Belediye İmar ve Tapu Müdürlüklerinden,
+4-Dava konusu taşınmaza emsal alınarak incelenen ... Köyü 98 parsel sayılı taşınmazın değerlendirmeye esas alınan 16.03.2011 tarihli (alıcısını, satıcısını ve satış bedelini gösteren) tapu kaydı ve resmi satış akit tablosunun ve ihalesine ilişkin belgelerin onaylı bir örneğinin tapu müdürlüğünden,
+5-Dava konusu...Köyü 578 parsel ile somut emsal alınan...Köyü 98 parsel sayılı taşınmazların bulundukları cadde, sokak itibariyle belediyece belirlenen 2013 yılındaki emlak vergisine esas asgari m² değerlerinin .... Belediye Başkanlıklarından,
+6-Dava konusu...Köyü 578 parsel ile somut emsal alınarak incelenen ...Köyü 98 parsel sayılı taşınmazların ilk tesis tarihinden itibaren tedavüllü tapu kayıt örneklerinin tapu müdürlüğünden,
+Getirtilerek alınacak cevap yazılarının dosyaya konulmasından sonra temyiz incelemesi yapılmak üzere iadesi için dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 22.04.2015 gününde oybirliğiyle karar verildi.
