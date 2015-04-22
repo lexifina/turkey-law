@@ -1,0 +1,10 @@
+23. Ceza Dairesi 2015/2407 E. , 2015/893 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Nitelikli dolandırıcılık, edimin ifasına fesat karıştırmak
+HÜKÜM : Beraat
+
+Dosya incelenerek gereği düşünüldü:
+Sanık ...'in kazanmış olduğu yakıt ihalesi sonucunda ... Başmüdürlüğü'ne ve... İşletme Müdürlüğü'ne kolarifer yakıtı tedarik ettiği, daha sonra... Büyükşehir Belediye Başkanlığı Çevre Sağlığı Şube Müdürlüğü'nce bu kurumlarda ki kalorifer yakıt tanklarından alınan fuel oil numunelerinin analizi sonucunda, kalorifer yakıtı sınır değerlerine uygun olmadığını, teknik düzenlemede yer alan özelliklere aykırı olduğu iddia olunan somut olayda,
+Sanık ...ve tanık olarak dinlenen...görevlileri ... ve ...'ın aksi ispat edilemeyen beyanlarına göre, söz konusu yakıtın ...Ofisi'nden sanık ve tanıkların gözetiminde alındığı, daha sonra Belediye Çevre Sağlığı Şube Müdürlüğü'ne götürülerek alınan numunelerin analizi neticesinde yakıtın belirtilen özelliklere uygun olduğunun tespiti sonucunda, yakıtın kurum yakıt tanklarına boşaltıldığı, yakıt boşlatılmadan önce Belediye Çevre Sağlığı Şube Müdürlüğü'nce yapılan yakıtın uygun olduğuna dair analiz raporunun sahteliğine veya gerçek dışı olduğuna dair her hangi bir iddianın söz konusu olmadığı gibi alınan bu numunelerinde üzerinden belirli bir zaman geçmesi nedeni ile imha edildiğinin belirtildiği, soruşturma sırasında alınan numunelerin, sanık tarafından yakıtın kurum tanklarına boşaltıldığı tarihten yaklaşık 10 ay sonra alındığı, bu hususun tankların temizliğinden kaynaklanabileceği hususları bir bütün halinde dikkate alındığında, sanığın kamu kurumuna karşı dolandırıcılık ve edimin ifasına fesat karıştırma suçlarını işlediğine dair her türlü şüpheden uzak, kesin ve inandırıcı deliller elde edilemediğinden verilen beraat kararında bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, katılan vekilinin yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA, 22/04/2015 tarihinde oybirliği ile karar verildi.
