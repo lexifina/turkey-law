@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2015/236 E. , 2015/4700 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki Belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kullanım kadastrosu sonucunda 164 ada 8 parsel sayılı 201,87 metrekare yüzölçümündeki taşınmaz, beyanlar hanesine 6831 sayılı Yasa'nın 2/B maddesi uyarınca Hazine adına orman sınırları dışına çıkarıldığı, davalı ...'in kullanımında olduğu şerhi verilerek tarla niteliği ile davalı Hazine adına tespit ve tescil edilmiştir. Davacı ..., kendi kullanımında bulunan 164 ada 7 parsel sayılı taşınmazın bir bölümünün 164 ada 8 parsel sayılı taşınmaz içinde bırakıldığını öne sürerek dava açmıştır. Yargılama sırasında ... davaya dahil edilmiştir. Mahkemece yapılan yargılama sonunda davanın kabulüne, çekişmeli 164 ada 8 parselden fen bilirkişisi ... tarafından düzenlenen 20.04.2013 tarihli rapor ve haritada (A) harfi ile gösterilen 15.24 meterkare yüzölçümündeki bölümün ifrazı ve 164 ada 7 parsel sayılı taşınmaza eklenmesine karar verilmiş; hüküm, davalı Hazine vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, 24.04.2015 gününde oybirliği ile karar verildi.
