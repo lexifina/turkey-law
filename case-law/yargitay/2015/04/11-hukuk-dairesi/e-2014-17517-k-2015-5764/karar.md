@@ -1,0 +1,9 @@
+11. Hukuk Dairesi 2014/17517 E. , 2015/5764 K.
+
+"İçtihat Metni"
+MAHKEMESİ :TİCARET MAHKEMESİ
+
+Taraflar arasında görülen davada ... Asliye Ticaret Mahkemesi'nce verilen 08.10.2013 gün ve 2011/419-2013/509 sayılı kararı bozan Daire'nin 02.06.2014 gün ve 2014/1852-2014/10286 sayılı kararı aleyhinde davacı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş olmakla, dosyadaki kağıtlar elektronik ortamda okundu gereği konuşulup düşünüldü:
+Ulusal Yargı Ağı Bilişim Sistemi (UYAP) kullanılarak Yargıtay'a elektronik ortamda gönderilen dosyaların elektronik ortamda incelenebilmesi için dosyadaki tüm evrakların "taranma" suretiyle okunaklı biçimde elektronik ortama aktarılmış olması zorunludur. (HMK.md.445) Hiç kaydedilmemiş veya sisteme kaydedildiği halde taranmamış, eksik ya da hatalı taranmış veya usulüne uygun tarandığı halde doğru isimlendirilmemiş evrak barındıran dosyaların elektronik ortamda incelenebilmesi mümkün değildir. Açıklanan sebeple, fiziki imkansızlık sebebiyle taranmayan belge var ise, dosyanın elektronik ortamda değil, fiziki olarak gönderilmesi (duruşmalı dosyaların her halükarda elektronik değil, fiziki olarak gönderilmesi) gerekmektedir.
+Temyize konu, Dairemize elektronik ortamda gönderilen ve sisteme kaydedilen dosyanın yapılan ön incelemesinde, yukarıdaki esaslara uyulmadığı, bir kısım evrakların dosyada görülmediği (cevap dilekçesi, bilirkişi raporları) anlaşılmıştır. Bu halde, dosyanın elektronik ortamda incelenebilmesi mümkün değildir. Mahkemesince dosyanın yeniden kontrol edilerek eksiklerin gösterilen şekilde tamamlanması, fiziki imkansızlık sebebiyle bunun mümkün olmaması halinde ise, hem elektronik ortamda hem de fiziki olarak gönderilmesi amacıyla dosyanın mahalli mahkemesine iadesine karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle dosyanın mahalli mahkemesine GERİ ÇEVRİLMESİNE, 24.04.2015 tarihinde oybirliğiyle karar verildi.
