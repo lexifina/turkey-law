@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2015/1286 E. , 2015/4705 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında ... Köyü çalışma alanında bulunan 148 ada 5 ve 17 ve 149 ada 5 parsel sayılı 9.006.71, 6.141.02 ve 8.030.81 metrekare yüzölçümündeki taşınmazlar vergi kaydı nedeniyle, 150 ada 5 ve 15 parsel sayılı 15.553.00 ve 9.886.23 metrekare yüzölçümündeki taşınmazlar ise tapu kaydı nedeniyle davalılar ..., ..., ..., ..., ..., ..., ... ve ... ile bir kısım davalıların murisi ... adlarına paylı olarak tespit edilmiştir. Davacı ... ve ..., miras yoluyla gelen hak, paylaşma ve kazandırıcı zamanaşımı zilyetliği nedeniyle dava açmıştır. Mahkemece usule ilişkin bozma ilamına uyularak yapılan yargılama sonunda davanın reddine ve çekişmeli taşınmazların tespit gibi tapuya tescillerine karar verilmiş; hüküm, davacı ... tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı bakiye temyiz karar harcının temyiz edenden alınmasına, 24.04.2015 gününde oybirliği ile karar verildi.
