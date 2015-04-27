@@ -1,0 +1,5 @@
+17. Hukuk Dairesi 2015/4000 E. , 2015/6110 K.
+
+"İçtihat Metni"Davacı .. ile davalılar ... ve ... arasındaki dava hakkında.. Asliye Hukuk Mahkemesi'nce verilen 11/07/2013 gün ve 2003/334 Esas 2013/447 Karar sayılı hükmün, Dairemizin 25/02/2014 gün ve 2014/1611-2564 sayılı kararı ile bozulmasına karar verilmiş olup, süresi içinde davacı vekili, davalı ... vekili ve davalı ... tarafından kararın düzeltilmesi istenilmiş olmakla, dosya incelendi, gereği düşünüldü:
+- K A R A R -
+6100 Sayılı HMK.nun Geçici 3/2.maddesi delaletiyle, HUMK.nun 427/5, 440/III-1.maddesinde öngörülen karar düzeltme parasal sınırı 01.01.2014 tarihinden itibaren 11.530,00 TL'ye çıkarılmıştır. Mahkemece, talep edilen 4.188,34 TL tazminatın davalı ...'ndan tahsiline, diğer davalı yönünden davanın reddine karar verilmiş olup hüküm anılan tarihten sonra incelenmekle davalının karar düzeltme dilekçesinin REDDİNE, tashihi karar peşin harcın karar düzeltme isteyen davacı ve davalılara geri verilmesine 27/04/2015 tarihinde oybirliğiyle karar verildi.
