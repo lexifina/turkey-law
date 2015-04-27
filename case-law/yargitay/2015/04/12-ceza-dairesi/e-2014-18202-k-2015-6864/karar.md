@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2014/18202 E. , 2015/6864 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm : TCK'nın 85/1, 62. maddeleri gereği mahkumiyet
+
+Taksirle öldürme suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Olay tarihinde sanığa ait 6 katlı inşaatın bodrum kat merdivenlerinde temizlik yapmak için bulunan ölen ...'in seyyar lambayı elinde taşıdığı sırada sol elinde bulunan çıplak metallı lambanın yerdeki su ile de temas ederek akım geçirmesi sonucu öldüğü olayda müşteki, sanık, tanık beyanları ve bilirkişi raporları ile kazaya asli kusurlu olarak sebebiyet verdiği belirlenen sanık hakkında, kusur durumu dikkate alınarak, iki sınır arasında temel ceza belirlenirken suçun işleniş biçimi, failin taksire dayalı kusurunun yoğunluğu, maddede öngörülen cezanın üst sınırı nazara alınmak suretiyle, adalet ve hakkaniyet kurallarına uygun şekilde asgari hadden daha fazla uzaklaşmak suretiyle ceza tayini gerektiğinin gözetilmemesi aleyhe temyiz bulunmadığından bozma nedeni yapılmamış, TCK'nın 50/4. maddesinin sanık hakkında uygulanıp uygulanmamasına karar verilirken, sanığın kişiliği, sosyal ve ekonomik durumu, yargılama sürecinde duyduğu pişmanlık ve suçun işlenmesindeki özelliklerin nazara alınması gerektiği, sanığın kusur durumu, meydana gelen zararın ağırlığı dikkate alındığında mahkemenin takdirinde bir isabetsizlik bulunmadığından tebliğnamedeki bozma düşüncesine iştirak edilmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafiinin kusur oranına, fazla ceza verildiğine ilişkin temyiz itirazlarının reddiyle eleştiri dışında hükmün isteme aykırı olarak ONANMASINA, 27.04.2015 tarihinde oybirliğiyle karar verildi.
