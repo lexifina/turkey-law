@@ -1,0 +1,5 @@
+12. Hukuk Dairesi 2015/1014 E. , 2015/11271 K.
+
+"İçtihat Metni"MAHKEMESİ:İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki davacı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :Dosyada bulunan nüfus kayıt örneğinden, borçlu ...'nin 11.11.2011 tarihinde öldüğü anlaşılmış olup, borçlu vekilinin, ölüm tarihi itibariyle vekalet görevi sona erdiğinden, öncelikle mahkemece borçlu vekiline, muris (borçlu) ...'nin mirasçılarından vekaletnamelerini temin etmesi için uygun süre verilmesi, bunun yerine getirilmemesi halinde ise, mahkemenin gerekçeli kararının murisin (borçlunun) aile nüfus kayıt tablosuna göre mirasçılarına tebliğ edilip, yasal temyiz sürelerinin geçmesi beklendikten sonra tebligat parçalarıyla birlikte gönderilmesi için dosyanın mahalline GERİ ÇEVRİLMESİNE, 27/04/2015 gününde oybirliğiyle karar verildi.
