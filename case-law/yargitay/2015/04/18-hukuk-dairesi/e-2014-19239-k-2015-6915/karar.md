@@ -1,0 +1,10 @@
+18. Hukuk Dairesi 2014/19239 E. , 2015/6915 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Dava dilekçesinde, Türk Medeni Kanununun 405. maddesi gereğince vasi tayini istenilmiştir. Mahkemece davanın kabulüne karar verilmiş, hüküm davacı vekili tarafından temyiz edilmiştir.
+
+Y A R G I T A Y K A R A R I
+
+Türk Medeni Kanununun 405. maddesi uyarınca vasi atanması istenilmiş, mahkemenin davanın kabulüne dair kararına talepte bulunan tarafından, vasinin şahsına ilişkin nedenlerle itiraz edilmiştir.
+Türk Medeni Kanununun 422. maddesi gereğince vasinin sıfatına karşı yapılan itirazları veya vasinin ileri sürdüğü kaçınma sebeplerini (özürleri) inceleme görevi; öncelikle vesayet makamı olan sulh mahkemesine, onun kabul etmemesi halinde denetim makamı olan asliye mahkemesine aittir. Öyle ise vasinin şahsına ilişkin itirazı, yukarıda açıklanan kurallar çerçevesinde değerlendirilip, vesayet makamınca özür nedenleri yerinde görülmediği takdirde buna ilişkin kararla birlikte evrakın denetim makamına gönderilmesi ve Türk Medeni Kanunu'nun 488. maddesi uyarınca denetim makamınca bu konuda kesin bir karar verilmesi için dosyanın mahkemesine İADESİNE, 27.04.2015 gününde oybirliğiyle karar verildi.
