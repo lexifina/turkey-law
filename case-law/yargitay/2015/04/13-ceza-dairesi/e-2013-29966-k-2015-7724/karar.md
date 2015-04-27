@@ -1,0 +1,11 @@
+13. Ceza Dairesi 2013/29966 E. , 2015/7724 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Karşılıksız yararlanma
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+02.07.2012 tarihinde kabul edilip 28344 sayılı Resmi Gazetede yayımlanan ve 05.07.2012 tarihinde yürürlüğe giren 6352 sayılı Yargı Hizmetlerinin Etkinleştirilmesi Amacıyla Bazı Kanunlarda Değişiklik Yapılması Ve Basın Yoluyla İşlenen Suçlara İlişkin Dava Ve Cezaların Ertelenmesi Hakkındaki Kanunun Geçici 2. maddesinin l. fıkrası uyarınca aynı maddenin 2. fıkrası gereğince, şikayetçi kurumun zararını tazmin etmesi halinde sanık hakkında ceza verilmesine yer olmadığına karar verilmesi gerektiği hususu gözetilerek, sanığın kurum zararını giderip gidermediği sorularak, gidermediğinin tespiti halinde, öncelikle bilirkişiden normal tarifeye göre sanığa (vergiler dahil cezasız) kurum zararının belirlenmesine esas olmak üzere rapor aldırılıp ardından sanığa “bilirkişi tarafından tespit edilecek vergiler dahil cezasız kaçak kullanım bedeline ilişkin zarar miktarını gidermesi halinde 6352 sayılı Yasının Geçici 2/2 maddesi gereğince hakkında ceza verilmesine yer olmadığına karar verileceğine” dair bildirimde bulunularak sonucuna göre karar verilmesi gerektiğinin düşünülmemesi,
+Kabul ve uygulamaya göre de;
+Hüküm tarihinden önce yürürlüğe giren 02.07.2012 tarih ve 6352 sayılı yasanın 82. maddesi ile sanığa isnat edilen elektrik enerjisi hakkında hırsızlık suçunu düzenleyen 5237 sayılı TCK'nın 142/1-f maddesinin yürürlükten kaldırılıp, sözkonusu eylemin aynı yasanın 83. maddesi uyarınca 5237 sayılı TCK' nın 163. maddesine eklenen 3. fıkra ile karşılıksız yararlanma suçuna dönüştürülmüş olduğu bu suretle suç tarihinde yürürlükte bulunan TCK' nın 142/1-f maddesi ile daha sonra yürürlüğe giren 163/3. maddesi arasında karşılaştırma yapılıp sanığın lehine olan yasa maddesine göre sanık hakkında hüküm kurulması gerektiği gözetilmeden yazılı şekilde karar verilmesi,
+Bozmayı gerektirmiş, o yer Cumhuriyet Savcısı ile sanık ... müdafiinin temyiz itirazı bu itibarla yerinde görülmüş olduğundan, hükmün açıklanan nedenlerle tebliğnameye uygun olarak BOZULMASINA, 27.04.2015 gününde oybirliğiyle karar verildi.
