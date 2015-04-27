@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2015/5617 E. , 2015/10668 K.
+
+"İçtihat Metni"Tebliğname No : 5 - 2015/32866
+
+5271 sayılı CMK'nın 40 vd. maddeleri uyarınca eski hale getirme istemi üzerine yapılan yargılama sırasında; Nevşehir Ağır Ceza Mahkemesiyle Hacıbektaş Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine göre; Hacıbektaş Asliye Ceza Mahkemesinin, sanığın eski hale getirme talebinin reddine ilişkin kararına vaki itiraz üzerine dosyayı CMK'nın 42/2. maddesi uyarınca itirazın incelenmesi için Nevşehir Ağır Ceza Mahkemesine gönderdiği, Nevşehir Ağır Ceza Mahkemesinin de hükümlü M.. Y..'ın eski hale getirme istemini incelemeye yetkili ve görevli yer Yargıtay ilgili Dairesi olduğundan bahisle görevsizlik kararı verdiği, ancak dosyanın yargılamaya konu suça ilişkin verilen kararı temyizen incelemekle görevli Yargıtay ilgili Ceza Dairesine gönderilmeden Dairemize gönderildiği, bu aşamada mahkemeler arasında çözümü gereken bir görev uyuşmazlığının bulunmadığı anlaşıldığından, incelenmeyen dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 27/04/2015 tarihinde oy birliğiyle karar verildi.
