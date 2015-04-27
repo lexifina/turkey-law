@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2014/19593 E. , 2015/6825 K.
+
+"İçtihat Metni"Mahkemesi :Ağır ceza Mahkemesi
+Dava : Koruma tedbirleri nedeniyle tazminat
+Hüküm : 1.701,54 TL maddi ve 3.000 TL manevi tazminatın davalıdan alınarak davacıya verilmesine
+
+Davacının tazminat talebinin kısmen kabulüne ilişkin hüküm, davalı vekili ve davacı vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Yapılan incelemeye, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre davalı vekili ve davacı vekilinin yerinde görülmeyen sair temyiz itirazlarının reddine, ancak;
+1- Hükmün 2 numaralı bendinde, davacı lehine tayin olunan maddi ve manevi tazminat miktarlarına davacının da talebine uygun olarak tutuklama tarihinden itibaren yasal faize hükmolunduğunun belirtilmiş olmasına rağmen, yine aynı bentte dosya içeriği ile de uyumlu olmayacak şekilde ''davacının faiz talebinin ilk hükmün Yargıtayca bozulmasından sonra talep edilmiş olmakla reddine'' ibaresine yer verilmesi suretiyle hükmün karıştırılması,
+2- Davacı yararına hüküm tarihinde yürürlükte bulunan 2014 yılına ait Avukatlık Asgari Ücret Tarifesince belirlenen 3.000 TL’nin maktu vekalet ücreti olarak ödenmesine karar verilmesi gerekirken, önceki yıla ait maktu vekalet ücreti olan 2.640 TL’nin ödenmesine karar verilmesi,
+Kanuna aykırı olup, davalı vekili ve davacı vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu nedenlerle 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılamayı gerektirmeyen bu konuda, aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden hükmün 2 numaralı bendinin hüküm fıkrasından çıkarılarak yerine ''1.701,54 TL maddi, 3.000 TL manevi tazminatın tutuklama tarihi olan 10.08.2012 tarihinden itibaren işleyecek yasal faizi ile birlikte davalı maliye hazinesinden alınarak davacıya verilmesine, davacının fazlaya ilişkin isteminin reddine'' ibaresinin, yine hükmün 3 numaralı bendindeki ''2.640 TL'' ibaresinin çıkarılarak yerine ''3.000 TL'' ibaresinin yazılması suretiyle sair yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 27.04.2015 tarihinde oybirliğiyle karar verildi.
