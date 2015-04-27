@@ -1,0 +1,24 @@
+9. Hukuk Dairesi 2014/14597 E. , 2015/14898 K.
+
+"İçtihat Metni"MAHKEMESİ : ... İŞ MAHKEMESİ
+DAVA : Davacı - karşı davalı, asıl davada kıdem tazminatı ile fazla mesai ücreti, hafta tatili ücreti, yıllık izin ücreti, asgari geçim indirimi alacağı, ulusal bayram ve genel tatil ücreti alacaklarının ödetilmesine, birleşen davada ise davalı - karşı davacı ihbar tazminatı ile cezai şart alacaklarının ödetilmesine karar verilmesini istemiştir.
+Yerel mahkemece, asıl dava ve birleşen davanın reddine karar verilmiştir.
+Hüküm süresi içinde davacı - karşı davalı avukatı tarafından temyiz edilmiş olmakla, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten sonra dosya incelendi, gereği konuşulup düşünüldü:
+
+A)Davacı İsteminin Özeti:
+Davacı, 2003-02.10.2010 tarihleri arasında davalı işverenlik nezdinde çalıştığını, davalı tarafından fazla çalışma ücretlerinin ödenmediğini, sigorta primlerinin düşük ücret üzerinden yatırıldığını, bu sebeplerle İş Kanunu'nun 24/2-e-f bentleri uyarınca iş akdini haklı olarak feshettiğini iddia ederek kıdem tazminatı, asgari geçim indirimi alacağı, yıllık ücretli izin alacağı, hafta tatili alacağı, fazla mesai alacağı ile ulusal bayram ve genel tatil alacaklarının davalıdan tahsiline karar verilmesini talep etmiştir.
+B) Davalı Cevabının Özeti:
+Davalı, davacının 15.01.2007-04.10.2010 tarihleri arasında işverenlik nezdinde çalıştığını, işverenliğe ait şirket ortaklarından ...’un ortaklıktan ayrıldıktan sonra aynı sektörde Platin Kuaför Malz. San. ve Tic. Ltd. Şti. ünvanlı işyerini kurduğunu, davacının burada çalışmak üzere iş akdini haklı bir sebebe dayanmaksızın feshettiğini, tüm alacakları yönünden işverenliği ibra ettiğini, herhangi bir alacağı bulunmadığını savunarak davanın reddine karar verilmesini talep etmiştir. Karşı dava ile ihbar tazminatı ile cezai şart talebinde bulunmuştur.
+C) Yerel Mahkeme Kararının Özeti:
+Mahkemece, toplanan kanıtlara dayanılarak, davacının hizmet sözleşmesinin dava tarihi itibarı ile sona ermediği, kıdem tazminatı ve yıllık izin ücretine hak kazanamayacağı, 04/10/2010 tarihli miktar içermeyen ibranamede bulunan imzanın davacı eli ürünü olduğu, davacının imzaya herhangi bir itirazının bulunmadığı, ibraname içeriğine göre davacının tüm yasal haklarını aldığını, hiçbir hak ve alacağının bulunmadığını beyan ettiğinden geçerli olan ibraname gereği davacının fazla mesai, hafta tatili ve ulusal bayram ve genel tatil günleri ücret alacakları talebinin yerinde olmadığı, karşı dava konusu ihbar tazminatı ve cezai şartın koşulları oluşmadığı gerekçesi ile davanın reddine karar verilmiştir.
+D) Temyiz:
+Kararı davacı - karşı davalı vekili yasal süresi içinde temyiz etmiştir.
+E) Gerekçe:
+1- Mahkeme davacının kıdem tazminatı ile yıllık izin alacağı talebini iş yeri devri gerekçesi ile reddetmiştir. Dosyadaki bilgi ve belgeler dikkate alındığında ayrıca hizmet akdi devri de söz konusu olmadığından mahkemenin kıdem tazminatı talebini iş yeri devri gerekçesi nedeni ile reddetmesi hatalı ise de davacının hizmet akdini iş yeri ortaklığından ayrılıp yeni iş yeri kuran ...’un yanında çalışmak amacıyla kendisinin haklı bir neden olmadan feshettiği anlaşıldığından kıdem tazminatı talebinin reddi sonuç itibariyle doğrudur.
+2- Dosyadaki yazılara toplanan delillerle kararın dayandığı kanuni gerektirici sebeplere göre, davacı - karşı davalının aşağıdaki bentlerin kapsamı dışında kalan temyiz itirazları yerinde değildir.
+3- Mahkemece her ne kadar 04.10.2010 tarihli ibranameye dayanılarak fazla mesai ve ulusal bayram genel tatil ücreti talebi reddedilmiş ise de; söz konusu ibranamenin davacı ve aynı konumda olup işten ayrılanlar için aynı içerikte matbu olarak düzenlenmiş olması, alacakların tek tek sayılmaması nedeni ile geçerli kabul edilmesi mümkün değildir.
+Asgari geçim indirimi talebi yönünden ise bilirkişi raporunda belirtildiği üzere asgari geçim indirimi ödemesi yapılmayan aylar olduğunun tespiti nedeni ile talebin reddi hatalıdır. Ayrıca fesih gerçekleştiğinden davacı yıllık izin ücretine de hak kazanacaktır.
+Fazla mesai talebi yönünden; Dairemizde aynı gün temyiz incelemesi yapılan ... İş Mahkemesinin 2011/ 233 Esas, 2913/ 799 Karar sayılı dava dosyasında alınan bilirkişi raporunda; davalı iş yerinde haftanın 6 günü 08.30-18.30 arası çalışma olduğu, buna göre haftalık 9 saatlik fazla mesai çalışması yapıldığı tespit edilmiştir.
+Uygulama birliği açısından; davacının fazla mesai çalışmasının haftalık 9 saat olduğu, milli bayram günlerinde çalıştığı kabul edilerek sonuca gidilmelidir. Asgari geçim indirimi ve yıllık izin ücreti de hükme bağlanmalıdır. Belirtilen nedenlerle hükmün bozulması gerekmiştir.
+F) Sonuç:
+Temyiz olunan kararın, yukarıda yazılı sebeplerden dolayı BOZULMASINA, peşin alınan temyiz harcının istek halinde ilgiliye iadesine 27/04/2015 tarihinde oybirliğiyle karar verildi.
