@@ -1,0 +1,10 @@
+10. Hukuk Dairesi 2015/3381 E. , 2015/7749 K.
+
+"İçtihat Metni"Mahkemesi :İş Mahkemesi
+
+Dava hak sahibi konumunda yer alan davacıya bağlanan ölüm aylığının 5510 sayılı Kanun hükümleri gereğince kesilmesi yönündeki davalı ... Başkanlığı işleminin iptali ile aylığın, kesilme tarihi itibarıyla yeniden bağlanması gerektiğinin tespiti, birleşen dava ise yersiz ödenen aylıkların yasal faiziyle birlikte tahsili istemine ilişkindir.
+Mahkeme, ilamında belirtildiği şekilde asıl davanın kabulüne, Kurumca açılan birleşen davanın ise reddine karar vermiştir.
+Hükmün, taraflar vekilleri tarafından temyiz edilmesi üzerine, temyiz isteklerinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kâğıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+Karar tarihinde yürürlükte bulunan ...'nin 12. maddesinde; hukuki yardımların konusu para veya para ile değerlendirilebiliyor ise avukatlık ücretinin, (yedinci maddenin ikinci fıkrası, dokuzuncu maddenin birinci fıkrasının son cümlesi ile onuncu maddenin son fıkrası hükümleri saklı kalmak kaydıyla,) Tarifenin üçüncü kısmına göre belirleneceği öngörülmüş olup, mahkemece, birleşen 2014/607 esas sayılı dosya yönünden, yargılamada vekil ile temsil olunan asıl davanın davacısı, birleşen davanın davalısı yararına avukatlık ücreti belirlenirken, nisbi vekalet ücretine hükmetmek gerekirken, maktu ücretin karara bağlanması, usul ve yasaya aykırı olup, bozma nedenidir.
+Ne var ki, bu aykırılığın düzeltilmesi yeniden yargılamayı gerektirmediğinden hüküm bozulmamalı, 6100 sayılı Hukuk Muhakemeleri Kanunu'nun geçici 3. maddesi yollamasıyla uygulanmakta olan mülga 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu'nun 438’inci maddesi uyarınca düzeltilerek onanmalıdır.
+SONUÇ: Hüküm fıkrasının birleşen 2014/607 Esas sayılı dosya yönünden davacı yararına vekalet ücretini düzenleyen 5 no’lu bendinde yer alan "1500,00 TL" ifadesinin silinerek, yerine "6.257,118 TL nisbi" sözcüklerinin yazılmasına ve hükmün bu şekliyle DÜZELTİLEREK ONANMASINA, 27.04.2015 günü oybirliğiyle karar verildi.
