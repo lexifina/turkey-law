@@ -1,0 +1,8 @@
+4. Hukuk Dairesi 2015/3862 E. , 2015/5095 K.
+
+"İçtihat Metni"MAHKEMESİ : Aile Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalı ... aleyhine 26/02/2013 gününde verilen dilekçe ile tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın görev yönünden reddine dair verilen 25/03/2014 günlü kararın Yargıtay’ca incelenmesi davacı vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dava, evliliğin sona ermesi sonucu beklenen menfaatlerin zarar görmesinden kaynaklanan tazminat istemine ilişkindir. Yerel mahkemece, mahkemenin görevsiz olduğuna karar verilmiş; karar davacı vekili tarafından temyiz edilmiştir.
+Dava, 4721 sayılı Türk Medeni Kanunu'nun 174. maddesi kapsamında tazminat istemine dayanmaktadır. 4787 sayılı Aile Mahkemelerinin Kuruluş ve Yargılama Usullerine Dair Kanun’un 4/1. maddesi; 4721 sayılı Medeni Kanun’un İkinci Kitabı’ndan Üçüncü Kısım hariç olmak üzere (TMK.md.118-395, 5133 sayılı Kanun md.2-3) kaynaklanan bütün davaların Aile Mahkemesi’nde bakılacağını, geçici 1.maddesi de; sonuçlanmamış davaların yetkili ve görevli Aile Mahkemesi’ne devredileceğini hükme bağlamıştır. Bu haliyle uyuşmazlığın Aile Mahkemesi’nde çözümlenmesi gerekir. Şu durumda, davaya Aile Mahkemesi sıfatı ile bakılması gerekirken, görevsizlik kararı verilerek Asliye Hukuk Mahkemesine gönderilmesi doğru değildir. Bu nedenle usul ve yasaya aykırı olan kararın bozulması gerekmiştir.
+SONUÇ: Temyiz olunan kararın, yukarıda gösterilen nedenle BOZULMASINA ve peşin alınan harcın istek halinde geri verilmesine 27/04/2015 gününde oybirliğiyle karar verildi.
