@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2014/22133 E. , 2015/25739 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : Mahkumiyet
+
+Sanığın, şikayetçi ...' ın sahip olduğu ... Plastik Ltd. Şti.nin alt bayii olarak açık hesap usulünde çalışıp, sürekli aralarında mal alışverişi olduğunu ve ay sonunda borç dökümü yapılıp buna göre ödeme yapıldığını, suça konu çekin de bu şekilde şikayetçiye verildiğini savunması, yine ... Plastik Ltd. Şti.' ne verilmiş olan 15/10/2008 keşide tarihli 6.750 TL meblağlı başka bir çekle ilgili ... Ağır Ceza Mahkemesinin 2009/440 Esas numaralı dosyasında resmi belgede sahtecilik suçundan karar verilmesi ve 15/08/2006 keşide tarihli 5.500 TL'lik çekin de diğer çekle aynı emanet numarasına kaydedilip, diğer çekle ilgili karar verilirken suça konu çekle ilgili herhangi bir karar verilmemesi, somut olaydaki çekin ... Ağır Ceza Mahkemesinin 2009/440 Esas numaralı dosyasından ayrılarak ayrı bir emanet numarasına kaydedilmesi ve bu davaya konu edilmesi karşısında, şikayetçi ... celp edilerek, suça konu çekin, 15/10/2008 keşide tarihli 6.750 TL meblağlı çeke konu aynı ticari ilişki kapsamında verilip verilmediği sorulup, sonucuna göre zincirleme suç hükümlerinin uygulanıp uygulanmayacağı tartışılarak sanığın hukuki durumunun tayini gerektiği gözetilmeden eksik araştırma ile yazılı şekilde karar verilmesi,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca istem gibi BOZULMASINA, 27.04.2015 gününde oybirliği ile karar verildi.
