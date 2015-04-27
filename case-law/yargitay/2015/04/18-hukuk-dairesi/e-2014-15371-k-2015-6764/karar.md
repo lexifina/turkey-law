@@ -1,0 +1,9 @@
+18. Hukuk Dairesi 2014/15371 E. , 2015/6764 K.
+
+"İçtihat Metni"
+Davacı ... ile davalı ... Müdürlüğü aralarındaki... Köyü 156 ada 53 parsel sayılı taşınmazın kamulaştırmasız el atma nedenine dayalı olarak bedelinin tahsili davasına dair ... Asliye Hukuk Mahkemesinden verilen 27.05.2013 günlü ve 2012/520-2013/218 sayılı hükmün bozulması hakkında Dairece verilen 12.05.2014 günlü ve 2014/6733-8698 sayılı ilama karşı taraf vekillerince karar düzeltme isteminde bulunulmuştur.
+Bu isteklerinin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+Taraf vekillerinin karar düzeltme istemi üzerine dosya ve eklerininin yeniden incelenmesi sonucunda; davaya konu taşınmazın tapu kaydında mevcut ipoteğin bedele yansıtılmamış olması nedeniyle de kararın bozulması gerektiği ve 2942 Sayılı Kamulaştırma Kanunu'nun 6487 sayılı Kanunla değiştirilen Geçici 6.maddesinin onikinci ve onüçüncü fıkraları 13.03.2015 tarihli Resmi Gazete'de yayımlanan Anayasa Mahkemesi'nin 13.11.2014 tarih, 2013/95 Esas ve 2014/176 Karar sayılı kararıyla iptal edildiğinden; 04.11.1983 tarihinden sonra el atılan taşınmazlar yönünden, kamulaştırmasız el atma nedeniyle açılan davalarda, mahkeme ve icra harçları ile her türlü vekalet ücretinin nispi olarak uygulanması gerektiği yönündeki yasal düzenleme nedeniyle Dairemizin 12.05.2014 tarih ve 2014/6733 Esas-8698 Karar sayılı bozma ilamının (2) numaralı bendindeki davacı lehine maktu vekalet ücreti takdiri gerektiğine ilişkin bozmanın kaldırılarak yerine (2) numaralı bent olarak "2-Dava konusu taşınmazın tapu kaydında mevcut ipoteğin kamulaştırma bedeline yansıtılması gerektiğinin düşünülmemesi," şeklindeki ilave bozma bendi yazılmasına, (1) numaralı bozma bendi ile ilamda yer alan diğer hususların aynen muhafazasına, karar düzeltme harcının istek halinde düzeltme isteyenlerden davacı tarafa iadesine, 27.04.2015 gününde oybirliğiyle karar verildi.
