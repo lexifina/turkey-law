@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2014/13411 E. , 2015/6898 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm : TCK'nın 85/1, 62, 52, 52/4. maddeleri gereğince mahkumiyet
+
+Taksirle öldürme suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Kendilerini vekille temsil ettiren katılanlar lehine tayin edilen vekalet ücretinin sanık ile temyize gelmeyen diğer sanıklardan tahsili ile katılanlara verilmesi yerine hazineye irat kaydına karar verilmesi mahallinde düzeltilebilir yazım yanlışlığı olarak kabul edilmiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre; sanık müdafinin sanığın kusurunun bulunmadığına ve eksik incelemeye ilişkin temyiz itirazlarının reddine, ancak;
+Sanık hakkında hükmolunan 2 yıl 6 ay hapis cezasının adli para cezasına çevrilmesi sırasında uyugulama maddelerinin gösterilmemesi ve adli para cezasının belirlenmesine esas tam gün sayısının belirtilmemesi suretiyle CMK'nın 232/6. ve TCK'nın 52/3. maddelerine aykırı davranılması,
+Kanuna aykırı olup, hükmün bu nedenle 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK’un 321. maddesi gereğince BOZULMASINA, ancak yeniden yargılamayı gerektirmeyen bu hususlarda aynı Kanunun 322. maddesi uyarınca karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden; sanık ... hakkında hükmün 4. paragrafının yerine “Sanığa verilen 2 yıl 6 ay hapis cezasının sanığın şahsi, sosyal ve ekonomik durumu ile suçun işlenmesindeki özellikler nazara alınarak TCK'nın 50/4. maddesi delaletiyle TCK'nın 50/1-a maddesi gereğince adli para cezasına çevrilmesine; TCK'nın 52/3. maddesi gereğince adli para cezasının belirlenmesine esas tam gün sayısının 910 tam gün olarak belirlenmesine; TCK'nın 52/2. maddesi gereğince sanığın ekonomik ve diğer şahsi halleri göz önünde bulundurularak bir gün karşılığı adli para cezasının takdiren 30 TL olarak hesabıyla 27.300 TL adli para cezası ile cezalandırılmasına” cümlesinin eklenmesi suretiyle, sair yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 27/04/2015 tarihinde oybirliğiyle karar verildi.
