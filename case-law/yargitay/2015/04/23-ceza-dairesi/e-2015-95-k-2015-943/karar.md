@@ -1,0 +1,14 @@
+23. Ceza Dairesi 2015/95 E. , 2015/943 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hizmet nedeniyle güveni kötüye kullanma
+HÜKÜM : Mahkumiyet, beraat
+
+Dosya incelenerek gereği düşünüldü:
+Sanık... ile katılan ... arasında 3226 sayılı Finansal Kiralama Kanunu çerçevesinde, finansal kiralama sözleşmesinin aktedildiği, bu sözleşmede diğer sanık ...'nin müşterek borçlu müteselsil kefil olduğu, bu sözleşmeye göre bir adet traktörün sanık ...’e finansal kiralandığı, sanıklar kiralama sözleşmesinden doğan kira bedelleri toplamını ve temerrüt faizlerini vadesinde ödemediğinden temerrüde düştüğü ve bu nedenle sanıklara ihtarname keşide edildiği, ihtarnamenin tebliğinden itibaren yasal sürede belirtilen borçların tam ve eksiksiz ödenmediği, bu sebeple sözleşmenin fesh olduğu, sanıkların hukuki ilişkiye konu traktörü teslim etmedikleri bu eylemleri ile ticari ilişkiden doğan güveni kötüye kullanma suçunu işlediklerinin iddia olunduğu olayda; sanık... yönünden hizmet nedeniyle güveni kötüye kullanma suçunun oluştuğuna, sanık ... yönünden atılı suçun unsurları itibariyle oluşmadığına yönelik kabulde bir isabetsizlik görülmemiştir.
+1-Sanık ... hakkında verilen beraat hükmüne yönelik temyiz itirazlarının incelenmesinde;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre katılan vekilinin yerinde görülmeyen temyiz itirazlarının reddi ile hükmün ONANMASINA,
+2- Sanık... hakkındaki mahkumiyet hükmüne yönelik temyiz itirazlarının incelenmesinde;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre sanık müdafiinin yerinde görülmeyen temyiz itirazlarının reddine, ancak;
+Yargıtay Ceza Genel Kurulunun 19.06.2007 tarih ve 2007/10-108 E.,2007/152 K. sayılı ilamında da belirtildiği gibi yasa koyucunun ayrıca adli para cezası öngördüğü suçlarda, hapis cezasının alt sınırdan tayini halinde mutlak surette adli para cezasının da alt sınırdan tayini gerektiği yönünde bir zorunluluk bulunmamakta ise de yeterli ve yasal gerekçe gösterilmeksizin adli para cezasının alt sınırın üzerinde 120 gün olarak tayin edilmesi,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, ancak yeniden duruşma yapılmasını gerektirmeyen bu hususun aynı kanunun 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, hüküm fıkrasından adli para cezasına ilişkin sırasıyla "120 GÜN", "100 GÜN" ve "2.000 TL" terimlerinin tamamen çıkartılarak yerine, sırasıyla "5 GÜN", "4 GÜN" ve "80 TL" ibarelerinin eklenmesi suretiyle sair yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 27.04.2015 tarihinde oybirliğiyle karar verildi.
