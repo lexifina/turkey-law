@@ -1,0 +1,6 @@
+12. Hukuk Dairesi 2015/4154 E. , 2015/11311 K.
+
+"İçtihat Metni"MAHKEMESİ:İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının bozulmasını mutazammın 30.10.2014 tarih, 23548/25413 sayılı daire ilamının müddeti içinde tashihen tetkiki davalı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+Dairemiz ilamında, icra dosyasındaki en son işlem tarihinin 24.04.2006 tarihi yerine 16.03.2006 şeklinde yanlış gösterilmesinin varılan hukuki sonuca etkisinin bulunmadığının anlaşılmasına, düzeltilmesi istenen Yargıtay ilamıyla bunda atıf yapılan mahkeme kararında yazılı gerekçeler ve dosyada mevcut belgeler karşısında karar düzeltme isteği yerinde görülmediği gibi HUMK. nun 440. maddesinde yazılı dört halden hiç birine de uymadığından İİK.nun 366. ve HUMK.nun 442. maddeleri uyarınca (REDDİNE), takdiren 250,00 TL para cezasının karar düzeltme isteyenden alınmasına, 57,60 TL karar düzeltme harcından, evvelce alınan harç varsa mahsubu ile eksik harcın karar düzeltme isteyenden tahsiline, 27.04.2015 gününde oybirliğiyle karar verildi.
