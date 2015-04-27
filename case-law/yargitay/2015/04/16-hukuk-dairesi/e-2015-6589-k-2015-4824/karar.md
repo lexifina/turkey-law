@@ -1,0 +1,8 @@
+16. Hukuk Dairesi 2015/6589 E. , 2015/4824 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kullanım kadastrosu sırasında ... Köyü çalışma alanında bulunan 665 parsel sayılı 4.461,71 m2 yüzölçümündeki taşınmaz, beyanlar hanesine “6831 sayılı Yasa'nın 2/B maddesi uyarınca Hazine adına orman sınırları dışına çıkarıldığı ve ...in kullanımında olduğu şerhi yazılarak tarla vasfı ile Hazine adına tespit edilmiştir. Aynı zamanda köy muhtarı olan davacı ... çekişmeli parselde lehine verilen zilyetlik şerhinin kaldırılması istemi ile dava açmıştır. Mahkemece yapılan yargılama sonunda davanın kabulüne, çekişmeli 665 parsel sayılı taşınmazın kullanım kadastro tutanağının iptali ile beyanlar hanesine “6831 sayılı Kanun 2/B maddesi uyarınca Hazine adına orman sınırı dışına çıkarıldığı, iş bu taşınmazın 1981 yılından beri köy tüzel kişiliği tarafından kullanıldığı ve okul tarlası olarak ihaleye çıkartılarak gelirinin ise köy okulu masrafları için harcanmak üzere Kaymakamlığa ait olduğu” şerhinin yazılmasına, aynı vasıf ve miktarla Hazine adına tapuya kayıt ve tesciline karar verilmiş; hüküm, davalı Hazine vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına,
+27.04.2015 gününde oybirliği ile karar verildi.
