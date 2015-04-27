@@ -1,0 +1,10 @@
+21. Ceza Dairesi 2015/561 E. , 2015/437 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : Mahkumiyet
+
+"Sanığın suç öncesi ve sonrası davranışları, kişiliği nazara alınarak cezasından takdiri indirim yapılmasına takdiren yer olmadığına" şeklindeki ifadelerle takdiri indirimi uygulamayan mahkemenin gösterdiği gerekçe somut olayın özelliklerine göre yasal ve yeterli görüldüğünden tebliğnamede bu hususa ilişen bozma düşüncesine iştirak edilmemiştir.
+Yapılan duruşmaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma sonuçlarına uygun şekilde oluşan kanaat ve takdirine, incelenen dosya içeriğine göre; sanık ...'un resmi belgede sahtecilik suçunun sübutu kabul, suç vasfı tayin kılınmış, incelenen dosyaya göre verilen hükümde bozma nedeni dışında bir isabetsizlik görülmemiş olduğundan, sanığın yerinde görülmeye sair temyiz itirazlarının reddine, ancak;
+UYAP üzerinden yapılan sorgulamadan, dosya içinde bulunan belgelerden ve sanığın savunmasından, muayenede sahtecilik eylemlerinden dolayı sanık hakkında resmi belgede sahtecilik suçundan ayrı ayrı bir çok kamu davasının açıldığının anlaşılması karşısında, ayrıntıları Yargıtay Ceza Genel Kurulu'nun 22.04.2014 gün ve 2013/11-397-2014/202 sayılı kararında açıklandığı üzere, belgelerde sahtecilik suçunun hukuki konusunun kamu güveni olduğu ve fiil tarihleri de dikkate alınarak; sanığın fiillerinin her biri yenilenen kasıtla işlenmiş ayrı suçları mı, yoksa bir suç işleme kararıyla kanunun aynı hükmünün kısa zaman aralıkları içerisinde, birkaç kez ihlal etmek suretiyle zincirleme biçimde işlenmiş tek suçu mu oluşturduğunun değerlendirilmesi açısından, sanık hakkında benzer eylemlerden açılan tüm dosyalar getirtilip incelenerek mümkünse birleştirilmeleri, değilse bu davayı ilgilendiren kısımlarının onaylı örnekleri dosya içerisine konulup sonucuna göre hukuki durumunun belirlenmesi gerektiği gözetilmeden, eksik inceleme ile yazılı şekilde karar verilmesi,
+Yasaya aykırı olup sanığın, temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün istem gibi BOZULMASINA, 27.04.2015 gününde oybirliği ile karar verildi.
