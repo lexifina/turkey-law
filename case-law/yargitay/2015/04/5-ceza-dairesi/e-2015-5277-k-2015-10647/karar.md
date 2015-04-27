@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2015/5277 E. , 2015/10647 K.
+
+"İçtihat Metni"Tebliğname No : 5 - 2015/60862
+
+Yağma ve şantaj suçlarından sanık İ.. K.. ve suç ortaklarının yapılan yargılanmaları sırasında; Balıkesir 2. Ağır Ceza Mahkemesiyle Balıkesir 3. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Balıkesir 2. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Balıkesir 3. Asliye Ceza Mahkemesinin 18/11/2014 gün ve 2012/498 E. 2014/541 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 27/04/2015 tarihinde oybirliğiyle karar verildi.
