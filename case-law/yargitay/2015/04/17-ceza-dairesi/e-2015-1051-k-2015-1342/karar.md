@@ -1,0 +1,12 @@
+17. Ceza Dairesi 2015/1051 E. , 2015/1342 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle incelenerek, gereği görüşülüp düşünüldü:
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre; suçun sanıklar tarafından işlendiğini kabulde ve nitelendirmede usul ve yasaya aykırılık bulunmadığı anlaşılmış, diğer temyiz nedenleri de yerinde görülmemiştir.
+Ancak;
+1-Sanık ...'ın soruşturma aşamasında pişmanlığını dile getirip karşı tarafın zararını karşılamayı kabul etmesi, yine sanık ...'ın pişmanlığını ifade etmesi, 10/05/2009 tarihinde saat 21.00 itibarıyla tutulan muhafaza altına alma tutanağı içeriğine göre sanıkların almış oldukları bir kısım eşyaların yerini söylemeleri üzerine bu eşyaların müştekiye iadesinin sağlandığı ayrıca, 10/05/2009 tarihinde saat 17.25 itibarıyla tutulan yakalama ve muhafaza alma tutanağında sanık ...'ın yakalanması sonrasında bulunduğu yerin karşısında müştekiye ait bir kısım eşyaların muhafaza altına alındığı, bu eşyaların da teslimi ile müştekinin tüm eşyalarının kendisine iade edildiğinin anlaşılması karşısında; saat 17.25 itibarıyla düzenlenen tutanak içeriğine göre sanık ... yakalandığında suça konu eşyaların yerini kendisinin gösterip göstermediği açıklığa kavuşturulduktan, şayet kendisi göstermiş ise tüm eşyaların soruşturma aşamasında sanıklarca iadesinin sağlanmış olacağı, kendisi göstermemiş ve güvenlik güçlerince yapılan araştırmada bu eşyalar bulunmuş ise, bu durumda sadece saat 21.00 de düzenlenen tutanağa göre kısmi iade sağlanmış olması nedeniyle müştekinin kısmi iadeye muvafakat edip etmeyeceği sorulduktan sonra sanıklar hakkında TCK'nın 168. maddesinin uygulanıp uygulanmayacağının tartışılıp değerlendirilmesi gerektiği gözetilmeden eksik kovuşturma ile yazılı şekilde hüküm kurulması,
+2-Yargılama gideri olarak hesaplanan 22,00 TL'den sanıkların payına düşen miktarın CMK'nın 324/4. maddesine 6352 sayılı Kanunun 100. maddesiyle eklenen değişiklik gözetilerek, terkin edilecek miktar olan 20,00 TL'nin altında kaldığının anlaşılması karşısında, hazineye yükletilmesine karar verilmesi zorunluluğu,
+Bozmayı gerektirmiş, sanıklar ... ve ... müdafiilerinin temyiz nedenleri bu bakımdan yerinde görülmüş olduğundan, hükümlerin açıklanan nedenle tebliğnameye aykırı olarak BOZULMASINA, 27/04/2015 gününde oybirliğiyle karar verildi.
