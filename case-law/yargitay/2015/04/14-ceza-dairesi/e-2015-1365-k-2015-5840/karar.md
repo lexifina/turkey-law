@@ -1,0 +1,8 @@
+14. Ceza Dairesi 2015/1365 E. , 2015/5840 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Kişiyi hürriyetinden yoksun kılma
+HÜKÜM : Tehdit suçundan mahkûmiyet
+
+İlk derece mahkemesince bozma üzerine verilen hüküm temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Delillerle iddia ve savunma, duruşma göz önünde tutularak tahlil ve takdir edilmiş sübutu kabul olunan fiilin unsurlarına uygun şekilde tavsif ve tatbikatı yapılmış bulunduğundan, sanık müdafiin yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA, 27.04.2015 tarihinde oybirliğiyle karar verildi.
