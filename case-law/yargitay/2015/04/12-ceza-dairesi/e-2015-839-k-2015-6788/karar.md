@@ -1,0 +1,8 @@
+12. Ceza Dairesi 2015/839 E. , 2015/6788 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle öldürme
+Karar : Sanıklar hakkında TCK'nın 85/1, 62, 53/1, CMK'nın 231/5. maddeleri gereğince verilen 17.07.2014 tarihli hükmün açıklanmasının geri bırakılması kararına yönelik itirazın reddine ilişkin mercii... Ağır Ceza Mahkemesinin 15.10.2014 tarihli ve 2014/2605 değişik iş sayılı kararı
+
+Taksirle öldürme suçundan sanıklar hakkında verilen 17.07.2014 tarihli hükmün açıklanmasının geri bırakılması kararına yönelik itirazın reddine ilişkin mercii ... Ağır Ceza Mahkemesinin 15.10.2014 tarihli ve 2014/2605 değişik iş sayılı kararı, katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Hükmün açıklanmasının geri bırakılması kararının CMK'nın 231/12. maddesi uyarınca itiraz kanun yoluna tabi bulunduğu, aynı Kanun'un 264. maddesi uyarınca kabul edilebilir bir başvuruda mercide yanılmanın başvuranın hakkını ortadan kaldırmayacağı, mahkemece kararın temyize değil, itiraza tabi olduğu nazara alınarak, katılan vekilinin 08.09.2014 tarihli temyiz isteminin, itiraz mahiyetinde değerlendirilmesi için CMK'nın 264/2. maddesi uyarınca dosyanın merciine gönderildiği, ... Ağır Ceza Mahkemesinin 15.10.2014 tarihli ve 2014/2605 değişik iş sayılı kararıyla katılan vekilinin itirazının reddine karar verilmesinin ardından katılan vekilince mercii kararına yönelik 20.10.2014 tarihinde tekrar temyiz isteminde bulunulduğu anlaşılmakla, mercii kararı ancak kanun yararına bozma konusu yapılabileceğinden, katılan vekilinin temyiz isteminin, 5320 sayılı Kanunun 8. maddesi yollamasıyla halen yürürlükte bulunan 1412 Sayılı CMUK'un 317. maddesi gereğince isteme uygun olarak REDDİNE, 27.04.2015 tarihinde oybirliğiyle karar verildi.
