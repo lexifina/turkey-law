@@ -1,0 +1,12 @@
+13. Ceza Dairesi 2013/29971 E. , 2015/7842 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Karşılıksız yararlanma
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek gereği düşünüldü: 1-... isimli kişinin adının yer aldığı suça konu 23.12.2005 ve 26.11.2005 tarihli tutanaklardan suç yeri adresinin "... yolu No:.." olduğunun, sanık ...'ün;soruşturma aşamasında alınan savunmasından aynı adresin 88 numaralı dükkanında faaliyet gösterip ... ile ortak olduğunun ve sanık ... ile ...'ün beyanlarından adı geçen ... isimli kişiyi tanımadıklarını beyan ettiklerinin anlaşılması karşısında; "... yolu No:..." adresinde faaliyet gösteren iş yerinin sanık ...'e ait olup olmadığının belirlenerek hukuki durumunun tespit edilmesi;
+2-02.07.2012 tarihinde kabul edilip 28344 sayılı Resmi Gazetede yayımlanan ve 05.07.2012 tarihinde yürürlüğe giren 6352 sayılı Yargı Hizmetlerinin Etkinleştirilmesi Amacıyla Bazı Kanunlarda Değişiklik Yapılması ve Basın Yoluyla İşlenen Suçlara İlişkin Dava ve Cezaların Ertelenmesi Hakkındaki Kanunun Geçici 2. maddesinin 1. fıkrası uyarınca aynı maddenin 2. fıkrası gereğince, şikayetçi kurumun zararını tazmin etmesi halinde sanık hakkında ceza verilmesine yer olmadığına karar verilmesi gerektiği hususu gözetilerek, sanığın kurum zararını giderip gidermediği sorularak, gidermediğinin tespiti halinde, öncelikle bilirkişiden normal tarifeye göre sanığa (vergiler dahil cezasız) kurum zararının belirlenmesine esas olmak üzere rapor aldırılıp ardından sanığa "bilirkişi tarafından tespit edilecek vergiler dahil cezasız kaçak kullanım bedeline ilişkin zarar miktarını gidermesi halinde 6352 sayılı Yasının Geçici 2/2 maddesi gereğince hakkında ceza verilmesine yer olmadığına karar verileceğine" dair bildirimde bulunularak sonucuna göre karar verilmesi gerektiğinin düşünülmemesi,
+Kabul ve uygulamaya göre de;
+Sanık hakkında hükmolunan 1 yıl 15 hapis cezasının ertelenmesi karşısında, 5237 sayılı TCK'nın 51/3 maddesi uyarınca belirlenen denetim süresinin hükmolunan ceza miktarından az olamayacağı gözetilrneyerek yazılı olduğu şekilde 1 yıllık denetim süresinin belirlenmesi,
+Bozmayı gerektirmiş, sanık ... müdafiinin temyiz itirazı bu itibarla yerinde görülmüş olduğundan, hükmün açıklanan nedenlerle tebliğnameye aykırı olarak BOZULMASINA, 27.04.2015 gününde oybirliğiyle karar verildi.
