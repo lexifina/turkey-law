@@ -1,0 +1,7 @@
+12. Hukuk Dairesi 2015/1043 E. , 2015/11303 K.
+
+"İçtihat Metni"MAHKEMESİ:İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki alacaklı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+Sair temyiz itirazları yerinde değil ise de;7201 sayılı Tebligat Kanunu'nun 32.maddesi gereğince tebliğ, usulüne aykırı yapılmış olsa bile muhatabı tebliğe muttali olmuş ise muteber sayılır. Muhatabın beyan ettiği tarih, tebliğ tarihi olarak kabul edilir.O halde mahkemece, ödeme emri tebliğ işleminin usulsüz olduğu kabul edildiğine göre, 7201 sayılı Tebligat Kanunu'nun 32. maddesi uyarınca tebliğ tarihinin düzeltilmesi gerekirken ödeme emrinin iptaline karar verilmesi isabetsizdir.
+SONUÇ: Alacaklının temyiz itirazlarının kısmen kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 27.04.2015 gününde oybirliğiyle karar verildi.
