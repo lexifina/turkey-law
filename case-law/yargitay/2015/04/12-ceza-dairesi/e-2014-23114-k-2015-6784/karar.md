@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2014/23114 E. , 2015/6784 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Verileri hukuka aykırı olarak verme veya ele geçirme
+Hüküm : Beraat
+
+Verileri hukuka aykırı olarak verme veya ele geçirme suçundan sanığın beraatine ilişkin hüküm, katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanığın verileri hukuka aykırı olarak verme veya ele geçirme suçundan dolayı TCK'nın 136/1. maddesi gereğince cezalandırılmasının talep edildiği 19.09.2013 tarihli iddianamede; sanığın, eski eşi olan katılana ait facebook hesabı ile elektronik posta adresinin şifrelerini değiştirip, katılanın bilişim sistemindeki kendisine ait kısımlara erişimini engellediğinin iddia edilmiş olması karşısında, iddianamedeki anlatımın içeriğinden sanık hakkında TCK'nın 244/2. maddesinde tanımlanan sistemi engelleme, bozma, verileri yok etme veya değiştirme suçundan dava açıldığı anlaşılmakla,
+Katılan vekili tarafından temyiz incelemesine konu edilen eyleme ilişkin iddianamedeki anlatıma, 28.06.2014 tarihli ve 29044 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 6545 sayılı Kanun'un 31. maddesi ile değişik Yargıtay Kanunu'nun 14. maddesindeki; “Ceza dairelerinde: a) Daireler arasındaki iş bölümünün belirlenmesinde mahkeme kararındaki nitelendirme, mahkûmiyet dışındaki kararlarda ise iddianamede veya iddianame yerine geçen belgedeki nitelendirme esas alınır.” hükmüne, 20.07.2014 tarihli, 29066 sayılı Resmi Gazete'de yayımlanan ve tebliğname tarihinde yürürlükte bulunan 17.07.2014 gün ve 2014/2 sayılı Yargıtay Büyük Genel Kurul kararına göre, temyize konu beraat hükmünün incelenmesi görevi Yargıtay 8. Ceza Dairesine ait bulunduğundan, Dairemizin GÖREVSİZLİĞİNE, dosyanın ilgili Daireye GÖNDERİLMESİNE, 27.04.2015 tarihinde oybirliğiyle karar verildi.
