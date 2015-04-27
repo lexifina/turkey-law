@@ -1,0 +1,5 @@
+4. Hukuk Dairesi 2014/9283 E. , 2015/5134 K.
+
+"İçtihat Metni"MAHKEMESİ : Asliye Hukuk Mahkemesi
+
+01/04/2015 tarihinde kabul edilip 11/04/2015 günlü Resmi Gazetede yayımlanarak yürürlüğe giren 6644 sayılı Yasa'nın 2. maddesi ile 2797 sayılı Yargıtay Kanunu'nun 60. maddesi başlığı ile birlikte değiştirilmiştir. Bu düzenlemeye göre, dosya kendisine gönderilen ilgili hukuk dairesi bir ay içinde yapacağı ön inceleme sonucunda işbölümü bakımından kendisini görevli görmez ise gerekçeleri ile birlikte dosyayı Hukuk İşbölümü İnceleme Kurulu'na gönderecektir. Dosya içeriğine, temyizin kapsamına, uyuşmazlığın davacının dava dışı eşi ile birlikte davalıdan psikolojik (evlilik) hizmet alması nedeni ile düzenlenen değerlendirme raporunun mahkemeye sunulmasına dayalı maddi tazminat istemine ilişkin bulunmasına göre temyiz inceleme görevi Hukuk Dairesi ile ilgili Yargıtay Hukuk Daireleri Başkanlar Kurulu kararının 1. maddesi hatırlatma bölümü 3. paragrafı gereğince Hukuk Dairesi'ne aittir. Yukarıdaki yasal düzenleme de dikkate alındığında dosyanın görevli Daire belirlenmek üzere Hukuk İşbölümü İnceleme Kurulu'na gönderilmesine 27/04/2015 gününde oybirliğiyle karar verildi.
