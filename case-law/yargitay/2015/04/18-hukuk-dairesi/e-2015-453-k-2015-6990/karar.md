@@ -1,0 +1,17 @@
+18. Hukuk Dairesi 2015/453 E. , 2015/6990 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Dava dilekçesinde, Kamulaştırma Yasasının 4650 Sayılı Yasayla değişik hükümleri uyarınca, kamulaştırma bedelinin tespiti ve taşınmaz malın idare adına tescili istenilmiştir. Mahkemece davanın kabulüne karar verilmiş, hükmün temyiz incelemesi taraf vekillerince, incelemenin duruşmalı olarak yapılması ise davacı vekili tarafından yasal süresi içinde verilen temyiz dilekçesi ile istenilmekle taraflara yapılan tebligat üzerine duruşma için tayin olunan günde temyiz edenlerden davalı ve davacı adına gelen olmadı. Dosyadaki bütün kağıtlar okunarak, tetkik hakiminin açıklamaları dinlenip, gereği düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+Dosyadaki yazılara, kararın dayandığı kanıtlarla yasal gerektirici nedenlere ve özellikle kanıtların takdirinde bir isabetsizlik görülmemesine göre sair temyiz itirazları yerinde değildir.
+Ancak;
+1-Kamulaştırma Yasası’nın 4650 Sayılı Yasayla değişik 11. maddesinin birinci fıkrasının arazilere ilişkin (f) bendinde taşınmaz malın kamulaştırma (dava) tarihindeki mevki ve şartlarına göre olduğu gibi kullanılması halinde getireceği net gelir üzerinden değerinin belirleneceği öngörülmektedir. Her ne kadar dava konusu tüm taşınmazlar kapama bağ olarak değerlendirilerek bedel belirlenmiş ise de, hükme esas alınan bilirkişi raporunda davaya konu taşınmazlar üzerinde bulunan bağın 40 yaş üstü olduğunun, kuru şartlarda ve bakımsız olarak nitelendirildiğinin, bu nedenle minimum verimin biraz üstünde verim getireceğinin belirtilmesi karşısında davaya konu taşınmazlar üzerindeki bağın 40 yaşın üstünde olduğu ve ekonomik ömrünü tamamladığı dikkate alınarak davaya konu taşınmazların tamamının kuru tarım arazisi olarak değerlendirilip zemin değeri tesbit edilerek varsa bağ omcaları için odun değeri diğer meyve ağaçlarına ise maktuen değer verilmesi suretiyle kamulaştırma bedelinin tespiti gerekirken yerinde olmayan gerekçe ile davaya konu taşınmazların kapama bağ kabul edilerek yazılı şekilde hüküm kurulması,
+2-Dosya içerisinde bulunan kıymet takdir komisyonu raporuna göre taşınmazın üzerinde bulunan muhdesatın enkazı mal sahibine bırakıldığı belirtilmiştir. Ancak taşınmaz maliki enkazı almaya zorlanamaz. Takdir komisyonu, enkazın mal sahibine ait olduğunu belirtmiş, mal sahibi de buna itiraz etmemiş ve dava konusu yapmamış ise enkaz değeri tespit edilerek bu bedelin kamulaştırma bedelinden düşülmesi gerekir. Böyle bir durum yoksa enkaz, belirlenen bedelden
+düşülemez. Mahkemece, mal sahibinin enkazı alıp almadığı, isteyip istemediği belirlenip enkazın akıbetinin araştırılarak enkazın mal sahibi tarafından alındığının anlaşılması halinde ağaç enkaz bedelinin tespit edilen kamulaştırma bedelinden düşürülmesi, aksi halde enkaz bedeli düşülmemesi gerekirken yeterli araştırma yapılmadan yazılı şekilde enkaz bedelleri düşülerek karar verilmesi,
+3-Mahkemece tespit edilen ve davalı adına banka hesabına yatırtılan kamulaştırma bedelinin hükümle birlikte davalıya ödenmesine karar verildiğinden, dava tarihinden itibaren dört aylık sürenin bitiminden karar tarihine kadar faize hükmedilmesi gerekirken faizin bitiş tarihi gösterilmeyerek bu konuda hataya düşülmesi,
+Doğru görülmemiştir.
+Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA, temyiz peşin harçlarının istek halinde temyiz edenlere iadesine, 28.04.2015 gününde oybirliğiyle karar verildi.
