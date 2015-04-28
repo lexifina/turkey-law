@@ -1,0 +1,10 @@
+4. Hukuk Dairesi 2015/2444 E. , 2015/5227 K.
+
+"İçtihat Metni"MAHKEMESİ : Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalılar ... ve diğerleri aleyhine 27/02/2012 gününde verilen dilekçe ile itirazın iptali istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kabulüne dair verilen 25/06/2013 günlü kararın Yargıtay’ca incelenmesi davalılar tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dava, itirazın iptali istemine ilişkindir. Mahkemece, davanın kabulüne karar verilmiş; hüküm, davalılar tarafından temyiz edilmiştir.
+Davacı, davalılar aleyhine icra takibi yürüttüklerini, davalıların ödeme emrine itiraz ederek icra takibini durdurduklarını belirterek davalıların itirazlarının iptali ile icra inkar tazminatına karar verilmesini talep etmiştir.
+Davalılar, davanın reddini savunmuştur.
+Mahkemece, 13/05/2010 tarih, 41/16-129/16 sayılı İçişleri Bakanlığı Mahalli İdareler Kontrolörlüğünce düzenlenen kamu zarar tespit raporunun idari yargıca geçersiz sayılmadıkça hukuk düzeni içinde varlığını koruyacağı, adli yargının, kamu zararı raporuna müdahale edemeyeceği gerekçesi ile davanın kabulüne karar verilmiş ise de, dava konusu icra takibindeki borcun kaynağı olarak gösterilen kamu zarar tespit raporu dava açılan mahkemeyi bağlayıcı bir belge olmadığından tarafların iddia ve savunması doğrultusunda gösterilecek deliller toplanmalı, gerekirse zararın miktarı ve sorumlu olanların tespiti bakımından bilirkişi heyetinden rapor alınmalı ve sonucuna göre karar verilmelidir. Bu yön gözetilmeden eksik inceleme ile karar verilmesi usul ve yasaya aykırı olup bozmayı gerektirmiştir.
+SONUÇ: Temyiz olunan kararın, yukarıda gösterilen nedenle BOZULMASINA; bozma nedenine göre davalıların öteki temyiz itirazlarının ise şimdilik incelenmesine yer olmadığına ve peşin alınan harcın istek halinde geri verilmesine 28/04/2015 gününde oybirliğiyle karar verildi.
