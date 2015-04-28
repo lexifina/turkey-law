@@ -1,0 +1,11 @@
+10. Hukuk Dairesi 2015/3376 E. , 2015/8152 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Hukuk (İş) Mahkemesi
+
+Dava, hizmet tespiti istemine ilişkindir.
+Mahkemece, davanın kabulüne karar verilmiştir.
+Hükmün, davalılar avukatları tarafından temyiz edilmesi üzerine, temyiz isteklerinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+1- Yapılan yargılama sonunda, mahkemenin esasa dair kabulünde bir isabetsizlik yok ise de, aralarında zorunlu dava arkadaşlığı bulunmayan davalı gerçek kişilerin sorumlu bulundukları sürelerin belirlenmemesi,
+2- Kanunda yazılı hâller dışında, yargılama giderlerinin, aleyhine hüküm verilen taraftan alınmasına karar verilir (HMK m. 326/I). Davada iki taraftan her biri kısmen haklı çıkarsa, mahkeme, yargılama giderlerini tarafların haklılık oranına göre paylaştırır (HMK m. 326/2). Hukuk Muhakemeleri Kanununun 326. maddesinde tarafların kusuru değil, davada haklı çıkma oranları göz önünde tutulmuştur. Davada, haksız çıkan tarafta, birden fazla kişi varsa mahkemece yargılama harç ve giderleri, davadaki ilgilerine göre bu dava arkadaşları arasında paylaştırılmalıdır. Davalı Kurum, işveren konumundaki gerçek kişilerle birlikte haksız çıkmış olduğuna göre, yargılama giderlerinin de davalılardan teselsül hükümlerine göre tahsili gerekirken, Mahkemece, sadece davalı gerçek kişilere yükletilmesi, usul ve yasaya aykırı olup bozma nedenidir.
+Ne var ki bu aykırılığın giderilmesi, yeniden yargılamayı gerektirmediğinden, karar bozulmamalı, (Hukuk Muhakemeleri Kanunu'nun geçici 3. maddesi gereğince) Hukuk Usulü Muhakemeleri Kanunu’nun 438. maddesi uyarınca düzeltilerek onanmalıdır.
+SONUÇ : Hüküm fıkrasının hizmet tespitine dair ikinci bendinin tamamen silinerek yerine; “Davacının 15/10/2001- 29/09/2004 tarihleri arasında davalılardan ..., 01/01/2008- 31/05/2008 ve 01/12/2009- 17/05/2010 tarihleri arasında ise, ... nezdinde çalıştığının TESPİTİNE,”, dördüncü ve beşinci bentlerdeki; “davalılar... ve ... 'dan” sözcüklerinin silinerek yerlerine; “davalılardan” sözcüğünün yazılmasına, kısa kararın da bu yönde düzeltilmesine ve hükmün bu şekliyle DÜZELTİLEREK ONANMASINA, 28.04.2015 günü oybirliği ile karar verildi.
