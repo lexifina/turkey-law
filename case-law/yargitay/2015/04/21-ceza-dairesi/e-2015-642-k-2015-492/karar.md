@@ -1,0 +1,10 @@
+21. Ceza Dairesi 2015/642 E. , 2015/492 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : Mahkumiyet
+
+Yapılan duruşmaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma sonuçlarına uygun şekilde oluşan kanaat ve takdirine, incelenen dosya içeriğine göre; sanığın suçunun sübutu kabul, suç vasfı tayin, takdiri indirim nedeninin niteliği takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre verilen hükümde düzeltme nedeni dışında bir isabetsizlik görülmemiş olduğundan, sanığın yerinde görülmeyen temyiz itirazlarının reddine,
+Ancak;
+Ayrıntıları Yargıtay Ceza Genel Kurulunun 18.06.2013 gün 2013/8-151/304 sayılı ilamında açıklandığı üzere, birden fazla tekerrüre esas alınabilecek hükümlülüğün bulunması halinde bunlardan en ağırının esas alınması gerektiği cihetle; Asliye Ceza Mahkemesinin 23.10.2007 tarihinde kesinleşen, 2005/118 esas ve 2007/492 karar sayılı ilamın, tekerrüre esas alınan Asliye Ceza Mahkemesinin ilamından daha ağır hükümlülük içerdiği ve mükerrirlik uygulamasına esas alınması gerektiğinin gözetilmemesi, yasaya aykırı ise de;
+Yeniden yargılama yapılmasını gerektirmeyen bu hususun 5320 sayılı Kanunun 8. maddesi uyarınca uygulanması gereken 1412 sayılı Kanunun 322. maddesi uyarınca düzeltilmesi mümkün görüldüğünden, hükmün tekerrür uygulamasına ilişkin fıkrasındaki ' Asliye Ceza Mahkemesi'nin 20.04.2006 gün, 2004/1289 esas ve 2006/217 karar sayılı" ibaresi çıkartılarak yerine " Asliye Ceza Mahkemesinin 23.10.2007 tarihinde kesinleşen, 2005/118 esas ve 2007/492 karar sayılı" ibaresinin eklenmesi suretiyle sair yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, aleyhe temyiz bulunmadığından, 1412 sayılı CMUK'nun 326/son ve 5275 sayılı Yasanın 108/2. maddeleri gereğince koşullu salıverilmeye eklenecek sürenin, hatalı uygulama sonucu hükümde gösterilen ilam nedeniyle koşullu salıverilmeye eklenecek süreden fazla olmayacağı hususunun infaz aşamasında gözetilmesine, 28.04.2015 gününde oybirliği ile karar verildi.
