@@ -1,0 +1,13 @@
+10. Hukuk Dairesi 2015/8208 E. , 2015/8041 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Hukuk (İş) Mahkemesi
+
+Dava, ödeme emirlerinin iptaline karar verilmesi istemine ilişkindir.
+Mahkemece, ilamında belirttiği gerekçelerle davanın kabulüne karar verilmiştir.
+Hükmün, davalı avukatı temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kâğıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+Dava, davacıya gönderilen 2 adet ödeme emrinin iptali istemine ilişkin olup, Mahkemece, ödeme emirlerine konu idari para cezası tahakkuku işleminin yerinde olmadığı sonucuna varılarak ödeme emirlerinin iptaline karar verilmiştir.
+5510 sayılı Kanunun, ''Kurumca verilecek idari para cezaları" başlığını taşıyan 102'ncı maddesi gereğince; idari para cezalarının ilgiliye tebliğ edilmekle tahakkuk edeceği, tebliğ tarihinden itibaren 15 gün içinde Kuruma itiraz edilebileceği ve itirazın takibi durduracağı, itirazın reddi halinde tebliğden itibaren otuz gün içinde yetkili idare mahkemesine başvurabilecekleri, bu süre içinde başvurunun yapılmamış olması durumunda, idarî para cezasının kesinleşeceği, tebliğ tarihinden itibaren on beş gün içinde Kuruma ödenmeyen idarî para cezalarının, bu Kanunun 89'inci maddesi hükmü gereğince hesaplanacak gecikme cezası ve gecikme zammı ile birlikte tahsil edileceği düzenlemesi getirilmiştir.
+Öte yandan 6183 sayılı Yasanın 55.maddesi, vadesinde ödenmeyen kamu alacaklarının tahsili amacıyla ödeme emri düzenlenmesi olanağını öngörmüş olup; ödeme emrine konu edilen alacağın kesinleşmiş ve tahsil edilebilir aşamaya gelmiş olması zorunluluğu bulunmaktadır. Bu durumda ise, 5510 sayılı Yasa 102. maddesi uyarınca başlamış olan itiraz prosedürünün bulunup bulunmadığı, özellikle ... 1. İdare Mahkemesi'nde açıldığı bildirilen 2013/1059 esas ve 1060 esas sayılı davaların idari para cezalarının iptali istemine ilişkin olup olmadığı ve sonucu araştırılarak, idari para cezasının kesinleşip kesinleşmediği belirlenmeli, kesinleşen idari para cezası miktarının tespitiyle,ancak bu miktara ilişkin ödeme emirleri yönünden, 6183 sayılı Yasanın 58. maddesinde sınırlı olarak sayılmış nedenlere dayalı olarak inceleme yapılmak suretiyle sonuca ulaşılması gereği gözetilmelidir.
+Mahkemece, eksik inceleme ve araştırma sonucu yanılgılı değerlendirmeyle karar verilmesi, usul ve yasaya aykın olup, bozma nedenidir.
+O halde, davalı vekilinin bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ: Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA, 28.04.2015 gününde oybirliğiyle karar verildi.
