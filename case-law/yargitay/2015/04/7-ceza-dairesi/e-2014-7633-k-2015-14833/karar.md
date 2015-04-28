@@ -1,0 +1,8 @@
+7. Ceza Dairesi 2014/7633 E. , 2015/14833 K.
+
+"İçtihat Metni"MAHKEMESİ : Asliye Ceza Mahkemesi
+SUÇ : 4733 sayılı Yasa'ya Muhalefet
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Eksik araştırma bulunmadığına, Üye 'nun karşı oyu ve oyçokluğuyla karar verilerek yapılan incelemede;
+Tüm dosya içeriğine göre, ... İlçe Emniyet Müdürlüğü görevlilerince yapılan istihbari çalışmalar neticesinde sanık ...'ın adına kayıtlı.... plakalı araçla sigara kaçakçılığı yaptığı bilgisinin edinilmesi üzerine, suç tarihinde anılan araçta yapılan aramada 1545 karton... marka ve 900 karton... marka kaçak sigaraların ele geçirilmesi şeklinde gerçekleşen olayda, sanığın tüm aşamalarda .... plakalı aracı kardeşi olan diğer sanık ....'a çocuklarını okuluna götürmesi için suç tarihinden bir ay önce gönderdiğini, yakalanan sigaralarla ilgisinin bulunmadığını savunması diğer sanık...'ın da bu savunmayı doğrulaması karşısında; sanık ...'ın mahkumiyetine yeterli, her türl.da UYAP sisteminde yapılan sorgulamada benzer suçtan yargılandığı dosyalarının bulunması ve 30.11.2011 tarihli ihbar tutanağında ....plakalı araçla 2-3 günde bir TEM otoyolunu kullanarak ... arasında kaçakçılık yapıldığının belirtilmesi karşısında; suç tarihinden başlayarak bir ay öncesine kadar .... plakalı aracın ihbarda belirtildiği şekilde sık sık geçiş yapıp yapmadığı hususunun ilgili kurumdan araştırılıp kayıtları getirilerek sonucu göre hüküm kurulması gerektiği düşüncesi ile sayın çoğunluğun bozma gerekçesine katılmıyorum.
