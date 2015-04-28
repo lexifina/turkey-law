@@ -1,0 +1,16 @@
+18. Hukuk Dairesi 2014/22651 E. , 2015/6961 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Dava dilekçesinde, Kamulaştırma Yasasının 4650 Sayılı Yasayla değişik hükümleri uyarınca, ... Kasabası 178 ada 48 parsel ve 177 ada 74 parsel sayılı taşınmazların kamulaştırma bedelinin tespiti ve idare adına tescili istenilmiştir. Mahkemece davanın kabulüne karar verilmiş, hükmün temyiz incelemesinin duruşmalı olarak yapılması davacı vekili tarafından yasal süresi içinde verilen temyiz dilekçesi ile istenilmekle taraflara yapılan tebligat üzerine duruşma için tayin olunan günde temyiz eden davacı adına gelen olmadı. Aleyhine temyiz olunan davalı vekili Av... geldi. Gelen vekilin sözlü açıklaması dinlendikten sonra dosyadaki bütün kağıtlar okunarak, tetkik hakiminin açıklamaları dinlenip, gereği düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+Dosyadaki yazılara, kararın dayandığı kanıtlarla yasal gerektirici nedenlere ve özellikle kanıtların takdirinde bir isabetsizlik görülmemesine göre sair temyiz itirazları yerinde değildir.
+Ancak;
+1-Dava konusu taşınmazlardan kapama karışık meyve bahçesi olarak nitelendirilen 74 parselin %85’i ceviz, geri kalanı muhtelif oranlarda meyve bahçesi olarak kabul edilmiştir. Acele el koyma dosyasında yer alan kıymet takdir raporunda taşınmazda 25 yaşında 5 adet, 15 yaşında 3 adet ve 5 yaşında 2 adet ceviz ağacının bulunduğu anlaşılmaktadır. Verim çağında olmayan 5 yaşında 2 adet ceviz ağacı değerlendirme tarihi itibariyle 8 yaşında kabul edilmiş ve bunların kapladığı alan da kapama ceviz bahçesi olarak değerlendirilmiştir. Bu iki adet cevizin kapladığı alan çıkarılıp diğer ceviz ağaçlarının kapladığı alan kapama ceviz bahçesi kabul edilerek değerlendirme yapılması gerekirken hatalı hesaplama yapılmak suretiyle fazla bedel tespiti,
+2-Dosya içerisinde bulunan kıymet takdir komisyonu raporuna göre taşınmazın üzerinde bulunan muhdesatın enkazı mal sahibine bırakıldığı belirtilmiştir. Ancak taşınmaz maliki enkazı almaya zorlanamaz. Takdir komisyonu, enkazın mal sahibine ait olduğunu belirtmiş, mal sahibi de buna itiraz etmemiş ve dava konusu yapmamış ise enkaz değeri tespit edilerek bu bedelin kamulaştırma bedelinden düşülmesi gerekir. Böyle bir durum yoksa enkaz, belirlenen bedelden düşülemez. Mahkemece, mal sahibinin enkazı alıp almadığı, isteyip istemediği belirlenip enkazın akıbetinin araştırılarak mal sahibi tarafından alındığının anlaşılması halinde ağaç enkaz bedelinin tespit edilen kamulaştırma bedelinden düşürülmesi, aksi halde enkaz bedeli düşülmemesi gerekirken yeterli araştırma yapılmadan yazılı şekilde enkaz bedelleri düşülerek karar verilmesi,
+3-Mahkemece tespit edilen ve davalı adına banka hesabına yatırtılan kamulaştırma bedelinin hükümle birlikte davalıya ödenmesine karar verildiğinden, dava tarihinden itibaren dört aylık sürenin bitiminden karar tarihine kadar faize hükmedilmesi gerekirken faizin bitiş tarihi gösterilmeyerek bu konuda hataya düşülmesi,
+Doğru görülmemişir.
+Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA, temyiz peşin harcının istek halinde temyiz edene iadesine, 28.04.2015 gününde oybirliğiyle karar verildi.
