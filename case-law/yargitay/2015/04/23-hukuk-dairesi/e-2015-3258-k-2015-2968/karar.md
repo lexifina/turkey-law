@@ -1,0 +1,8 @@
+23. Hukuk Dairesi 2015/3258 E. , 2015/2968 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+İhtiyati tedbire itiraz edenlerin itirazlarının ilamda yazılı nedenlerden dolayı reddine yönelik olarak verilen hüküm süresi içinde ihtiyati tedbir itiraz edenler vekilince duruşmalı olarak temyiz edilmiştir.
+Temyize konu karar niteliği gereği duruşmaya tâbi olmadığından duruşma isteminin reddiyle incelemenin evrak üzerinde yapılmasına karar verildikten ve temyiz isteğinin süresinde olduğu anlaşıldıktan sonra dosya incelendi, gereği konuşulup düşünüldü.
+Yargıtay İçtihatları Birleştirme Hukuk Genel Kurulu'nun 21.02.2014 tarih ve 2013/1 Esas, 2014/1 Karar sayılı ilamında; ilk derece mahkemelerince verilen ihtiyati tedbir taleplerinin reddi veya bu taleplerin kabulü halinde itiraz üzerine verilen kararların bölge adliye mahkemelerinin göreve başlama tarihine kadar istinaf yolu yerine temyiz yoluyla incelenemeyeceği öngörülmüştür. Temyizi kabil olmayan kararların temyiz istemleri hakkında mahkemece bir karar verilebileceği gibi, 01.06.1990 gün ve 1989/3 Esas, 1990/4 Karar sayılı İçtihadı Birleştirme Kararı uyarınca, Yargıtay tarafından da karar verilebileceğinden, ihtiyati tedbire itiraz edenler vekilinin ihtiyati tedbirin kaldırılması talebinin reddi kararına yönelik temyiz isteminin HUMK'nın 432/4. madde hükmü uyarınca reddi gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, ihtiyati tedbire itiraz edenler vekilinin ihtiyati tedbire itirazının reddine ilişkin 23.03.2015 tarihli karara yönelik temyiz isteminin REDDİNE, peşin alınan harcın istek halinde iadesine, 28.04.2015 tarihinde oybirliğiyle karar verildi.
