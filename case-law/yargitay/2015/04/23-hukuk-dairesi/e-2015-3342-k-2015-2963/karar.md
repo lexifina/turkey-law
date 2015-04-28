@@ -1,0 +1,7 @@
+23. Hukuk Dairesi 2015/3342 E. , 2015/2963 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+..5219 sayılı Kanun ile yapılan değişiklik sonucu Hukuk Muhakemeleri Usulü Kanunu'nun (HUMK) 427. maddesinde öngörülen kesinlik sınırı, 5236 sayılı Kanun'un 19. maddesiyle HUMK’a eklenen Ek-Madde 4'te öngörülen yeniden değerleme oranı da dikkate alındığında 2014 yılı için 1.890.00 TL'dir.
+HUMK'nın, 21.07.2004 tarihinde yürürlüğe giren 5219 sayılı Kanun ile değişik 427/4. madde hükmüne göre alacağın tamamının dava edilmiş olması halinde, asıl istemin kabul edilmeyen bölümü, anılan kesinlik sınırını geçmeyen davacı tarafın, temyiz hakkı bulunmamakta ise de, davalı tarafça, kesinlik sınırı üzerinde kalan miktara yönelik temyiz yoluna başvurulması halinde, davacı tarafın, katılma yolu ile temyiz hakkı saklıdır. Somut olayda, dava dilekçesinde belirtilen dava değerine göre 1.020,00 TL yönünden takibe itirazın iptali istenilmiş olup, mahkemece, davalının 291,82 TL'lik yönünden itirazının iptaline dair verilen karar, reddedilen miktar yönünden davacı vekilince temyiz edilmiştir. İstemin reddedilen kısmı, yukarıda anılan madde hükmüne göre temyiz sınırının altında kaldığı gibi, temyizin katılma yolu ile temyiz de olmamasına göre, davacı vekilinin temyiz isteminin reddine karar verilmesi gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, davacı vekilinin temyiz isteminin mahkeme hükmünün kesin olması nedeniyle REDDİNE, peşin alınan harcın istek halinde iadesine, karar düzeltme yolu kapalı olmak üzere, 28.04.2015 tarihinde oybirliğiyle karar verildi.
