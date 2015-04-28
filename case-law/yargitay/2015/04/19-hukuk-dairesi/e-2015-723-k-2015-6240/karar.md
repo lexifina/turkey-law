@@ -1,0 +1,10 @@
+19. Hukuk Dairesi 2015/723 E. , 2015/6240 K.
+
+"İçtihat Metni"
+Davacı ....vek. Av. ... ile davalılar 1- ...vek. Av. ... 2- ... vek. Av. ... aralarındaki menfi tespit - istirdat davası hakkında ...Asliye Ticaret Mahkemesinden verilen 29/05/2014 gün ve 2013/245 E. -2014/261 K. sayılı hükmün davalılardan .. vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşuldu.
+
+- K A R A R -
+
+Mahkemece davanın kısmen kabul kısmen reddine ilişkin olarak 29.05.2014 tarih, tarih, 2013/245 E, 2014/261 K. sayılı karar verilmiştir. Verilen hüküm davacı ... davalılar vekilleri tarafından temyiz edilmiş ise de, davacı vekili 02.09.2014 tarihli dilekçesi ile davadan feragat ettiğini bildirmiştir. Mahkemece davacının feragati üzerine 26.09.2014 tarihli ek karar ile “davadan feragat edilmiş olması nedeniyle karar verilmesine yer olmadığına" ilişkin hüküm kurulmuştur. Yerel mahkemece 17.10.2014 tarihli 2. ek karar ile davalılardan ...'nin temyiz harcı ve giderlerini yatırmadığından temyiz isteminin reddine, davanın kısmen kabul ve kısmen reddine ilişkin asıl kararın kesinleşmesinden önce davadan feragat edildiği ve feragate ilişkin olarak da ek karar verildiği anlaşıldığından davalı ...vekilinin dosyanın temyiz incelemesine gönderilmesine ilişkin isteminin reddine karar verilmiştir.
+Davalı ...nin Dairemizce incelemeye konu edilen temyizi 17.10.2014 tarihli ek kararına yöneliktir. 17.10.2014 tarihli dosyanın gönderilmesine ilişkin talebin reddine dair ek karar davalı ...vekiline 06.11.2014 tarihinde tebliğ edilmiş, bu kararın temyizi ise 14.11.2014 tarihinde yapılmıştır. HUMK'nun 432. maddesi uyarınca, temyiz talebinin reddine dair yerel mahkemece verilen kararın tebliğinden itibaren 7 gün içinde ret kararı temyiz edilebilir. Somut olayda yerel mahkemece verilen 17.10.2014 tarihli ret kararı davalı ...tarafından süresi geçirildikten sonra temyiz edilmiş olduğundan istemin süre yönünden reddi gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle davalı ...vekilinin 17.10.2014 tarihli ek karara yönelik temyiz isteminin süre yönünden REDDİNE, peşin harcın istek halinde iadesine, 28.04.2015 gününde oybirliğiyle karar verildi.
