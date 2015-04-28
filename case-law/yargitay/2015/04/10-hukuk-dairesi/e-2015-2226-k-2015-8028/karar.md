@@ -1,0 +1,13 @@
+10. Hukuk Dairesi 2015/2226 E. , 2015/8028 K.
+
+"İçtihat Metni"Mahkemesi :İş Mahkemesi
+
+Dava, ... adına Kurum'a bildirilen sigortalı hizmetlerin davacıya ait olduğunun tespiti istemine ilişkindir.
+Mahkeme, ilâmında belirtildiği şekilde davanın kabulüne karar vermiştir.
+Hükmün, davalı vekili tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+Dava, davacının kurum kayıtlarında ... olan isminin ... olarak düzeltilmesi istemine ilişkindir. Mahkemece davacının davasının kabulüne karar vermiştir.
+Bu tür aidiyet ve tespit davalarında gerçeğin tam olarak saptanması için, işin kuşku ve duraksamaya yer vermeyecek şekilde etraflıca araştırılması gereği ortadır. Vazgeçilemez ve devredilemez nitelikteki temel haklardan olan sosyal güvenlik hakkının yaşama geçirilmesine yönelik tespit ve aidiyet davalarının kamu düzenine ilişkin davalardan olduğu gözetilerek, davacının iddiasının gerçekliğinin resen araştırma ile saptanması gereklidir.
+Mahkemece davanın kabulü yönünde yapılan araştırma ve inceleme, hüküm kurmaya yeterli ve elverişli değildir. Zira davanın aidiyet davası olduğu gözetilerek buna göre araştırma yapılmalı, işe giriş bildirgesindeki imzanın davacıya aidiyeti yönü belirlenmeli, çalışmaların geçtiği dönemdeki işyerine ilişkin dönem bordoları, işyeri dosyası celbedilmeli, bildirilen çalışma döneminde davacıyı yakından tanıması gereken müdür, şef, çalışma arkadaşları ile aynı yerde çalışması bulunan bordo tanıkları gerekirse re’sen saptanarak, bilgi ve görgülerine başvurulmalı, beyanlar arasında çelişki oluşması halinde, bu çelişki giderilmeye çalışılmalı, işe giriş bildirgesinin verildiği işyerinde 1981/1. dönem bordrosunda yer alan ...isimli kişi araştırılarak böyle bir şahıs olup olmadığı, davacı aynı kişi olup olmadığı eğer aynı kişi değilse tanık sıfatıyla bilgisine başvurulmalı, böylece bu konuda gerekli tüm soruşturma yapılarak uyuşmazlık konusu husus, hiçbir kuşku ve duraksamaya yer bırakmayacak biçimde çözümlenip; deliller hep birlikte değerlendirilip takdir edilerek varılacak sonuç uyarınca bir karar verilmelidir.
+Mahkemece, açıklanan bu yönler üzerinde durulmaksızın eksik araştırma ve inceleme ile yazılı şekilde karar verilmesi, usul ve yasaya aykırı olup, bozma nedenidir.
+O hâlde, davalı vekilinin bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ: Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA, 28.04.2015 gününde oybirliğiyle karar verildi.
