@@ -1,0 +1,15 @@
+{
+  "court": "Yargıtay",
+  "chamber": "18. Ceza Dairesi",
+  "chamber_as_listed": "18. Ceza Dairesi",
+  "esas_no": "2015/363",
+  "karar_no": "2015/662",
+  "decision_date": "2015-04-28",
+  "source_system": "Yargıtay Karar Arama",
+  "source_url": "https://karararama.yargitay.gov.tr/getDokuman?id=180094400",
+  "source_id": "180094400",
+  "source_sha256": "cc87cacd161a5fc77f12ecb923ca55c2b16225b08524efa876c5c37a81a5e2d2",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row yargitay:180094400)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published by the Yargıtay (names replaced by \"...\")"
+}
