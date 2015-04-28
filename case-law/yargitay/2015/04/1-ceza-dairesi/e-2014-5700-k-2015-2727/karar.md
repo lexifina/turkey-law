@@ -1,0 +1,11 @@
+1. Ceza Dairesi 2014/5700 E. , 2015/2727 K.
+
+"İçtihat Metni"Tebliğname No : 1 - 2013/299362
+MAHKEMESİ : Karşıyaka 1. Ağır Ceza Mahkemesi
+TARİHİ VE NO : 03/07/2013, 2008/350 (E) ve 2013/328 (K)
+SUÇ : Tasarlayarak kasten öldürme, 6136 sayılı Yasaya aykırılık
+
+1-a) Katılan ve vekilinin yokluklarında verilen hükmü, CMUK'nun 310. maddesinde belirtilen bir haftalık yasal süre geçtikten sonra katılan vekili tarafından 04.09.013 havale tarihli dilekçesi ile temyiz edildiği anlaşılmakla, yasal süresinden sonraki temyiz isteminin;
+b) Katılan ve vekilinin 6136 sayılı Kanuna aykırılık suçundan kurulan hükmü temyize yetkileri bulunmadığından, katılan ve vekilinin sanıklar hakkında 6136 sayılı Kanuna muhalefet suçundan kurulan zamanaşımı nedeniyle düşürülme hükümlerine yönelik temyiz istemlerinin; CMUK’nun 317. maddesi uyarınca reddine karar verilmiştir.
+2- Sanıklar hakkında tasarlayarak kasten öldürme ve 07.05.2005 tarihli 6136 sayılı Kanuna muhalefet suçlarından kurulan hükümler ile sanık hakkında 02.07.2007 tarihli 6136 sayılı Kanuna muhalefet suçundan kurulan hükmün incelenmesinde;
+Toplanan deliller, karar yerinde incelenip, sanık 6136 sayılı Kanuna muhalefet suçunun sübutu kabul, oluşa ve soruşturma sonucuna uygun şekilde suç vasfı tayin, takdiri indirim sebebi takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, sanıklar 6136 sayılı Kanuna muhalefet suçlarının, sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suç vasıfları tayin edilerek dava zamanaşımı nedeniyle 765 sayılı TCK'nun 102/4 ve 104/2 ile 5271 sayılı CMK'nun 223/8 maddeleri uyarınca kamu davalarının düşürülmesine karar verilmiş, sanıklar hakkında maktül yönelik tasarlayarak öldürme suçundan 5271 sayılı CMK'nun 223/2-e maddesi uyarınca, elde edilen delillerin mahkumiyete yeter nitelik ve derecede bulunmadığı gerekçeleri gösterilerek mahkemece kabul ve takdir kılınmış; incelenen dosyaya göre verilen hükümlerde isabetsizlik görülmemiş olduğundan, sanık müdafinin 6136 sayılı Kanuna muhalefet suçundan kurulan mahkümiyet hükmünün sübutuna, takdire, katılan ve vekilinin eksik incelemeye, sübuta, yönelen ve yerinde görülmeyen sair temyiz itirazlarının reddiyle, hükümlerin tebliğnamedeki düşünce gibi (ONANMASINA), 28/04/2015 gününde oybirliği ile karar verildi.
