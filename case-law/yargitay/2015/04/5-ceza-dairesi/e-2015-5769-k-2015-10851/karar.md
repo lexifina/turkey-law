@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2015/5769 E. , 2015/10851 K.
+
+"İçtihat Metni"Tebliğname No : 5 - 2015/44861
+
+Görevi kötüye kullanma suçundan sanık İ.. N..’ın yapılan yargılanması sırasında; Muğla 2. Ağır Ceza Mahkemesiyle Söke 1. Ağır Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamelerde olayların anlatılış biçimine, dava dosyalarının geldikleri aşamaya ve dosyanın onaylı örneği getirtilip ayrı ayrı yargılama yaparak hüküm verme olanağının bulunmasına göre her iki mahkemenin dava dosyaları arasında sanık ve suçu yönünden şahsi, hukuki ve fiili irtibat bulunmakla birlikte, davaların birlikte yürütülmesinde zorunluluk görülmediğinden Muğla 2. Ağır Ceza Mahkemesinin 2014/270 Esas sayılı dava dosyası ile Söke 1. Ağır Ceza Mahkemesinin 2011/258 Esas sayılı dava dosyalarının BİRLEŞTİRİLMESİNE YER OLMADIĞINA, davaların ayrı ayrı yürütülmesine, Muğla 2. Ağır Ceza Mahkemesinin 21/01/2015 gün ve 2014/270 E. 2015/21 K. sayılı BİRLEŞTİRME KARARININ KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 28/04/2015 tarihinde oybirliğiyle karar verildi.
