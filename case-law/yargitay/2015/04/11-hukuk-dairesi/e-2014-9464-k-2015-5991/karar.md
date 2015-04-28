@@ -1,0 +1,13 @@
+11. Hukuk Dairesi 2014/9464 E. , 2015/5991 K.
+
+"İçtihat Metni"
+MAHKEMESİ :TİCARET MAHKEMESİ
+
+Taraflar arasında görülen davada ... 18. Asliye Ticaret Mahkemesi’nce verilen 30/12/2013 tarih ve 2013/63-2013/332 sayılı kararın duruşmalı olarak incelenmesi davalı banka vekili ve feri müdahil ... vekili tarafından istenmiş olup, duruşma için belirlenen 28.04.2015 günü başkaca gelen olmadığı yoklama ile anlaşılıp hazır bulunan davalı ...Ş. vekili Av. ... ve ... vekili Av. ... dinlenildikten sonra duruşmalı işlerin yoğunluğu ve süre darlığından ötürü işin incelenerek karara bağlanması ileriye bırakıldı. Tetkik Hakimi ... tarafından düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, müvekkili tarafından ... AŞ ... Şubesi’ne 16.11.1999 tarihinde 78.000 TLyatırıldığını, parasını çekmek istediğinde paranın off-shore bankasına havale edildiğinin söylendiğini, kendisinin bu yönde talimatı bulunmadığını ileri sürerek, 63.000 USD’nin 16.11.1999 tarihinden itibaren faizi ile birlikte tahsiline karar verilmesini talep ve dava etmiştir.
+Davalı vekili, müvekkili ile ... Bank Ltd’nin ayrı tüzel kişilikler olduğunu, müvekkiline husumet düşmeyeceğini, müvekkili bankanın davacının talebi doğrultusunda sadece havale talimatını gerçekleştirdiğini, hesap cüzdanına karşı çıkmadığını, istemin zamanaşımına uğradığını, diğer iddiaların da yerinde olmadığını savunarak, davanın reddini istemiştir.
+Feri müdahil ... vekili, davanın reddini istemiştir.
+Mahkemece, iddia, savunma, bilirkişi raporları ve tüm dosya kapsamına göre, davanın kabulü ile 63.000 USD’nin 16.11.1999 tarihinden itibaren 3095 Sayılı Kanun’un 4/A maddesi gereğince faizi ile birlikte tahsiline karar verilmiştir.
+Kararı, davalı Banka vekili ve feri müdahil ... vekili temyiz etmiştir.
+Dava dosyası içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmaması ile davalının sorumluluğunun mülga BK’nun 41, 55 ve mülga TTK’nun 336. maddelerinden kaynaklanmasına göre davalı banka vekili ve feri müdahil ... vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle davalı Banka vekili ve feri müdahil ... vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usul ve yasaya uygun bulunan hükmün ONANMASINA, feri müdahil ... harçtan muaf olduğundan, harç alınmasına mahal olmadığına, ödediği temyiz peşin harcın isteği halinde temyiz eden davalı ...'a iadesine, 28.04.2015 tarihinde oybirliğiyle karar verildi.
