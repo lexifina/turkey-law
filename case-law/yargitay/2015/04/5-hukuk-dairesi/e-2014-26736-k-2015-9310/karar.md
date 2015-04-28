@@ -1,0 +1,16 @@
+5. Hukuk Dairesi 2014/26736 E. , 2015/9310 K.
+
+"İçtihat Metni"Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki kamulaştırmasız el atılan taşınmaz bedelinin tahsili davası ile birleştirilen 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davacı idare adına tescili davasının kabulüne dair verilen yukarıda tarih ve numaraları yazılı hükmün Yargıtayca incelenmesi taraf vekillerince verilen dilekçeler ile istenilmiş, davacı vekilince de temyiz dilekçesinde duruşma isteminde bulunulmuş olmakla, duruşma için belirlenen 28.04.2015 günü usulüne göre çağrı kağıdı gönderilmesine rağmen gelmediklerinden taraf vekillerinin yokluklarında incelemenin evrak üzerinden yapılmasına karar verilerek dosyadaki kağıtlar okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü.
+- K A R A R -
+Dava, kamulaştırmasız el atılan taşınmaz bedelinin tahsili; birleştirilen dava ise 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davacı idare adına tescili istemine ilişkindir.
+Mahkemece, her iki davanın da kabulüne karar verilmiş; hüküm, taraf vekillerince temyiz edilmiştir.
+Bilirkişi incelemesi yaptırılmıştır. Arsa niteliğindeki taşınmaza emsal karşılaştırması yapılarak değer biçilmesinde ve taşınmazın kamulaştırılan ve el atılan bölümlerinin bedeli tespit edilerek davacılara (birleştirilen dosyanın davalılarına) ödenmesine, bu bölümlerin davacılar (birleştirilen dosyanın davalıları) adına olan tapu kaydının iptali ile yol olarak terkinine karar verilmesinde bir isabetsizlik görülmemiştir.
+Bu nedenle davalı (birleştirilen davanın davacısı) idare vekilinin tüm, davacılar (birleştirilen davanın davalıları) vekilinin ise aşağıdaki bent dışında kalan sair temyiz itirazları yerinde değildir. Ancak;
+13.03.2015 gün ve 29294 sayılı Resmi Gazete’ de yayınlanan Anayasa Mahkemesinin 13.11.2014 gün ve 2013/95-2014/176 sayılı kararı ile; 6487 saylı Yasanın 21. Maddesi ile 2942 sayılı Kamulaştırma Kanununun başlığı ile birlikte
+
+değiştirilen geçici 6. maddesinin 13. fıkrası Anayasanın 2 ve 35. maddelerine aykırı bulunarak iptal edilmiştir. Dosyada bulunan delil ve belgelere göre, dava konusu taşınmaza 04.11.1983 gününden sonra el atıldığı anlaşılmakla, asıl dava yönünden nispi harç ve nispi vekâlet ücretine hükmedilmesi gerektiğinden,
+a) Gerekçeli kararın hüküm fıkrasından harca ilişkin 4. paragrafında geçen (6487 Sayılı yasa gereği davalar maktu harca tabi olduğundan; iş bu davada 0,90 TL eksik harcın davalı İstanbul Belediyesinden tahsiline) ibaresinin çıkartılmasına yerine “Alınması gereken 3.765,25.-TL karar harcından peşin yatırılan 24,30.-TL.’nin mahsubu ile bakiye 3.740,95.-TL.’nin davalı idareden alınarak Hazineye gelir kaydedilmesine,” cümlesinin yazılmasına,
+b) Gerekçeli kararın hüküm fıkrasının vekâlet ücretine ilişkin 7. paragrafında geçen (Davacılar lehine, iş bu dosyada 1.500,00 TL) ibaresinin çıkartılmasına, yerine (Davacılar lehine, iş bu dosyada 6.360,00.-TL nispi) ibaresinin yazılmasına,
+Hükmün böylece DÜZELTİLEREK ONANMASINA, peşin alınan temyiz harçlarının istenildiğinde iadesine ve temyize başvurma harçlarının Hazineye irad kaydedilmesine, 28.04.2015 gününde oybirliğiyle karar verildi.
