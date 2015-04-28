@@ -1,0 +1,25 @@
+22. Hukuk Dairesi 2014/4542 E. , 2015/15527 K.
+
+"İçtihat Metni"
+MAHKEMESİ :İş Mahkemesi
+
+DAVA : Davacı, ihbar tazminatı, fazla mesai, hafta tatili, ulusal bayram ve genel tatil ücreti ile ücret alacaklarının ödetilmesine karar verilmesini istemiştir.
+Mahkeme, isteği kısmen hüküm altına almıştır.
+Hüküm süresi içinde davalı avukatı tarafından temyiz edilmiş olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten sonra dosya incelendi, gereği konuşulup düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+Davacı vekili, müvekkilinin davalı iş yerinde silindir operatörü olarak çalıştığını, aylık 1.750.00 TL net ek olarak yemek-servis ücreti karşılığı çalıştığını, mesaisinin haftanın yedi günü 07:00-22:00 arası olduğunu, Kasım ayı ücretinin ödenmediğini, iş sözleşmesinin haksız olarak feshedildiğini belirterek ihbar tazminatı, fazla mesai alacağının, hafta tatili alacağını, ulusal bayram ve genel tatil alacağının, ücret alacağının davalıdan tahsiline karar verilmesini talep etmiştir.
+Davalı vekili, davanın reddini savunmuştur.
+Mahkeme Kararının Özeti:
+Mahkemece, söz konusu alacaklara ilişkin taleplerin kabulüne karar verilmiştir.
+Temyiz:
+Kararı davalı vekilli temyiz etmiştir.
+1-Dosyadaki yazılara toplanan delillerle kararın dayandığı kanuni gerektirici sebeplere göre, davalının aşağıdaki bendin kapsamı dışında kalan temyiz itirazları yerinde değildir.
+2-Taraflar arasında davacının aylık ücretinin miktarı uyuşmazlık konusudur.
+4857 sayılı İş Kanunu’nun 32. maddesinin ilk fıkrasında, genel anlamda ücret, bir kimseye bir iş karşılığında işveren veya üçüncü kişiler tarafından sağlanan ve para ile ödenen tutar olarak tanımlanmıştır.
+İş sözleşmesinin tarafları, asgarî ücretin altında kalmamak kaydıyla sözleşme özgürlüğü çerçevesinde ücretin miktarını serbestçe kararlaştırabilirler. İş sözleşmesinde ücretin miktarının açıkça belirtilmemiş olması, taraflar arasında iş sözleşmesinin bulunmadığı anlamına gelmez. Böyle bir durumda dahi ücret, 6098 sayılı Türk Borçlar Kanunu’nun 401. maddesine göre tespit olunmalıdır. İş sözleşmesinde ücretin kararlaştırılmadığı hallerde ücretin miktarı, asgari ücretten az olmamak üzere emsal ücret göz önünde tutularak belirlenir.
+4857 sayılı Kanun’un 8. maddesinde, işçi ile işveren arasında yazılı iş sözleşmesi yapılmayan hallerde en geç iki ay içinde işçiye çalışma şartlarını, temel ücret ve varsa eklerini, ücret ödeme zamanını belirten bir belgenin verilmesi zorunlu tutulmuştur. Aynı Kanun’un 37. maddesinde, işçi ücretlerinin iş yerinde ödenmesi ya da banka hesabına yatırılması hallerinde, ücret hesap pusulası türünde bir belgenin işçiye verilmesinin zorunlu olduğu hükme bağlanmıştır. Usulünce düzenlenmiş olan bu tür belgeler, işçinin ücreti noktasında işverenden sadır olan yazılı delil niteliğindedir. Kişi kendi muvazaasına dayanamayacağından, belgenin muvazaalı biçimde işçinin isteği üzerine verildiği iddiası işverence ileri sürülemez. Ancak böyle bir husus ileri sürülsün ya da sürülmesin, muvazaa olgusu mahkemece resen araştırılmalıdır.
+Çalışma hayatında daha az vergi ya da sigorta pirimi ödenmesi amacıyla zaman zaman, iş sözleşmesi veya ücret bordrolarında gösterilen ücretlerin gerçeği yansıtmadığı görülmektedir. Bu durumda gerçek ücretin tespiti önem kazanır. İşçinin kıdemi, meslek unvanı, fiilen yaptığı iş, iş yerinin özellikleri ve emsal işçilere ödenen ücretler gibi hususlar dikkate alındığında imzalı bordrolarda yer alan ücretin gerçeği yansıtmadığı şüphesi ortaya çıktığında, bu konuda tanık beyanları gözetilmeli ve işçinin meslekte geçirdiği süre, iş yerinde çalıştığı tarihler, meslek unvanı ve fiilen yaptığı iş bildirilerek, ilgili işçi ve işveren kuruluşlarından emsal ücretin ne olabileceği araştırılmalı ve tüm deliller birlikte değerlendirilerek bir sonuca gidilmelidir.
+Somut olayda, Davacı aylık net 1.750,00 TL ücrete ek olarak yemek ve servis yardımı almak suretiyle çalıştığını belirterek işçilik alacaklarının hüküm altına alınmasını talep etmiştir. Mahkemece davacının aylık brüt 2.444,47 TL ücretle çalıştığı kabul edilmiştir. Hükme esas alınan bu ücret, finisher operatörü yönünden emsal ücret araştırması yapılması sonucu tespit edilen ücrettir. Davacı silindir operatörü olduğunu beyan etmiş, davalı ise davacının silindir operatör yardımcısı olduğunu savunmuş ise de dosya kapsamından davacının silindir operatörü olduğu anlaşılmaktadır. O halde mahkemece, işçinin meslekte geçirdiği süre, iş yerinde çalıştığı tarihler, meslek unvanı ve fiilen yaptığı iş doğru bildirilerek, iş sözleşmesinin feshedildiği tarihteki emsal ücret araştırması işçi ve işveren meslek kuruluşlarından da usulüne uygun emsal ücret araştırması yapılarak sonucuna göre tüm deliller birlikte değerlendirilerek karar verilmesi gerekirken, eksik inceleme ve yetersiz emsal ücret araştırması ile yazılı şekilde karar verilmesi isabetsizdir.
+SONUÇ: Temyiz olunan kararın yukarıda yazılı sebeple BOZULMASINA, peşin alınan temyiz harcının istek halinde ilgiliye iadesine, 28.04.2015 gününde oybirliği ile karar verildi.
