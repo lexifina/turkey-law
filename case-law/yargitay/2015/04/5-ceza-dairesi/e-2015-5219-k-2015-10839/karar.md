@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2015/5219 E. , 2015/10839 K.
+
+"İçtihat Metni"Tebliğname No : 5 - 2014/406937
+
+Hırsızlık ve kasten yaralama suçlarından sanık H.. K..'nın yapılan yargılanması sırasında; Antalya 5. Ağır Ceza Mahkemesiyle Antalya 9. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Antalya 5. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Antalya 9. Asliye Ceza Mahkemesinin 31/10/2014 gün ve 2014/443 E. 2014/826 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 28/04/2015 tarihinde oybirliğiyle karar verildi.
