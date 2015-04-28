@@ -1,0 +1,9 @@
+13. Ceza Dairesi 2015/6992 E. , 2015/7951 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık, konut dokunulmazlığını ihlal etme, mala zarar verme
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+08.04.2010 gün ve 2009/315-2010/668 sayılı hükmün sanık tarafından yasal süresi içerisindeki temyizi üzerine, Dairemizin 10.12.2013 günlü kararı ile, eylemin hırsızlık suçunu oluşturduğu gözetilmeden suç eşyasının satın alınması suçundan hükmün bozulmasına, 1412 sayılı CMUK’un 326/son maddesi uyarınca kazanılmış hakkın korunmasına karar verildiğinin; bozma sonrası yapılan yargılamada sanığın da hazır bulunduğu 06.03.2014 tarihli hüküm celsesinde, CMK'nın 223/1-5, 231/1 ve 232. maddeler gereğince hükmün açıklandığının anlaşılması karşısında; mahkemece hüküm verildikten sonra dosyanın tekrar ele alınarak maddi hataların düzeltilmesi dışında, hüküm fıkrasının değiştirilmesi mümkün olmayıp, hükmün verilmesi sırasında yapılan yanlış uygulamalar ancak temyiz ya da hükmün temyiz edilmeden kesinleşmesi söz konusu ise kanun yararına bozma yolu ile düzeltilebilir. Sanık hakkında 06.03.2014 tarih ve 2014/81 esas, 2014/149 karar sayılı hükmün verilmesinden sonra dosyanın tekrar ele alınıp evrak üzerinde verilen 01.04.2014 tarih ve 2014/81 esas, 2014/149 karar sayılı hüküm, hukuki değerden yoksun ve yok hükmünde olduğundan, hukuken varlık kazanmayan bir kararın temyiz davasına konu edilmesi de mümkün değildir.
+Bu nedenlerle; ... hakkında yeniden kurulan 01.04.2014 tarih ve 2014/81 esas, 2014/149 karar sayılı ek karara yönelik, konusu bulunmayan temyiz isteminin 5320 sayılı Kanun'un 8/1. maddesi yollaması ile 1412 sayılı CMUK'un 317. maddesi uyarınca, isteme uygun olarak REDDİNE, 28.04.2015 tarihinde oybirliğiyle karar verildi.
