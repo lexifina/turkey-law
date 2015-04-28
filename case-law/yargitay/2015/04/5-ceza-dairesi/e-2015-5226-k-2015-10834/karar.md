@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2015/5226 E. , 2015/10834 K.
+
+"İçtihat Metni"Tebliğname No : 5 - 2014/406155
+
+Yaralama suçundan sanık C.. K.. ve suç ortaklarının yapılan yargılanmaları sırasında; Devrek (Kapatılan) Sulh Ceza Mahkemesiyle Zonguldak 2. Ağır Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine ve iddianamede olayın anlatılış biçimine göre; her iki mahkemenin dava dosyaları arasında sanıkları ve suçları yönünden şahsi, hukuki ve fiili irtibat var ise de, birleştirilmesi istenen Zonguldak 2. Ağır Ceza Mahkemesinin dosyasının karara çıktığı anlaşılmakla, Devrek (Kapatılan) Sulh Ceza Mahkemesinin 2013/175 E. sayılı dava dosyası ile Zonguldak 2. Ağır Ceza Mahkemesinin 2013/53 E. sayılı dava dosyalarının BİRLEŞTİRİLMESİNE YER OLMADIĞINA, davaların ayrı ayrı yürütülmesine, Devrek (Kapatılan) Sulh Ceza Mahkemesinin 09/05/2013 gün ve 2013/175 E. 2013/267 K. sayılı BİRLEŞTİRME KARARININ KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 28/04/2015 tarihinde oybirliğiyle karar verildi.
