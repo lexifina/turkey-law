@@ -1,0 +1,17 @@
+14. Hukuk Dairesi 2015/1410 E. , 2015/4749 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı vekili tarafından, davalılar aleyhine 16.07.2009 gününde verilen dilekçe ile satış vaadi sözleşmesine dayalı tapu iptali ve tescil istenmesi üzerine yapılan muhakeme sonunda; davanın reddine dair verilen 24.12.2013 günlü hükmün Yargıtayca, duruşmalı olarak incelenmesi davacı vekili tarafından istenilmekle, tayin olunan 28.04.2015 günü için yapılan tebligat üzerine gelen olmadı. Açık duruşmaya başlandı. Süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra duruşmanın bittiği bildirildi. İş karara bırakıldı. Bilahare dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+K A R A R
+Dava, satış vaadi sözleşmesine dayalı tapu iptali ve tescil kabul edilmediği takdirde rayiç değerin tahsili isteğine ilişkindir.
+Davalılar, sözleşmede belirlenen bakiye bedelin ödenmediği gerekçesiyle davanın reddini savunmuşlardır.
+Mahkemece, satış vaadi sözleşmesinde belirlenen edimlerin tam olarak yerine getirildiği ispat edilemediğinden davanın reddine karar verilmiştir.
+Hükmü, davacı vekili temyiz etmiştir.
+Kaynağını Borçlar Kanununun 22. maddesinden alan taşınmaz satış vaadi sözleşmeleri, Borçlar Kanununun 213. maddesi ile Türk Medeni Kanununun 706. ve Noterlik Kanununun 89. maddesi hükümleri uyarınca noter önünde re’sen düzenlenmesi gereken, bir başka anlatımla geçerliliği resmi şekil şartına bağlı kılınan, tam iki tarafa borç yükleyen ve kişisel hak sağlayan sözleşme türüdür. Vaat alacaklısı, taşınmaz satış vaadi sözleşmesi ile mülkiyet devir borcu yüklenen satıcıdan edim yerine getirilmediğinde Türk Medeni Kanununun 716. maddesi uyarınca açacağı tapu iptali ve tescil davasında borcun hükmen yerine getirilmesini isteyebilir.
+
+Taşınmaz mal satış vaadi sözleşmesine dayanan tescil isteminin hüküm altına alınabilmesi için sözleşmede kararlaştırılan bedel ödenmiş olmalıdır. Ancak, bedelden ödenmeyen bir kısım var ise bu bedel Borçlar Kanununun 81. maddesi uyarınca depo ettirilmelidir.
+Somut uyuşmazlıkta, davacının dayandığı .... Noterliği'nin 04.04.1968 tarihli, 002824 yevmiye nolu satış vaadi sözleşmesi ile taşınmaz bedeli 4.200 Lira olarak belirlenerek 500 TL'nin peşin ödendiği, bakiye bedelin de 01.05.1968 tarihinden itibaren her ay 100 Lira ödeneceği ve taksitlerin herhangi birisinin ay içinde ödenmemesi halinde bakiye borcun tamamının muacceliyet kesbedeceği kararlaştırıldığı halde mahkemece, davacının satış vaadi sözleşmesinde belirlenen bedelin tamamını ödediği ispatlanamadığı gerekçesiyle davanın reddine karar verildiği görülmüştür.
+Bu durumda mahkemece, dava konusu edilen ve satış vaadine konu kısmın dava tarihindeki rayiç değeri, ayrıca davacının ödediği tespit edilen bedelin satış vaadi sözleşmesindeki taşınmaz satış bedeline oranı belirlenmeli, bu bedeller belirlendikten sonra taşınmazın dava tarihindeki rayiç değerinden davacının ödediği bedelin oranı mahsup edildikten sonra bakiye bedelin ödenmesi için davacıya süre verilerek sonucuna göre bir karar verilmesi gerekir.
+Mahkemece, belirtilen hususlar gözetilmeden yazılı şekilde hüküm kurulması doğru görülmemiş, bu nedenle kararın bozulması gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarının kabulü ile hüküm BOZULMASINA, peşin yatırılan harcın istek halinde yatırana iadesine, kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere, 28.04.2015 tarihinde oybirliği ile karar verildi.
