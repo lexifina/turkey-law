@@ -1,0 +1,14 @@
+12. Ceza Dairesi 2014/13973 E. , 2015/7012 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle yaralama, trafik güvenliğini tehlikeye sokma
+Hüküm : TCK'nın 89/4, 62/1, 50/1a, 52/2-4, 179/3-2, 62/1, 50/1a, 52/2 maddeleri gereğince mahkûmiyet,
+
+Taksirle yaralama ve trafik güvenliğini tehlikeye sokma suçundan sanığın mahkumiyetine ilişkin hükümler, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+1-Taksirle yaralama suçundan sanığın mahkumiyetine ilişkin hükme yönelik temyiz itirazlarının incelemesinde;
+Sanığın, 175 promil alkollü vaziyette sevk ve idaresindeki araç ile seyri sırasında şerit ihlali yaparak karşıdan gelen araca çarpması şeklinde meydana gelen olayda sanığın eyleminde bilinçli taksirin koşullarının oluştuğu ve tayin olunan cezasında bu nedenle 5237 sayılı TCK'nın 22/3. maddesi uyarınca arttırım yapılması gerektiği gözetilmeden, yazılı şekilde hüküm kurularak, sanık hakkında eksik ceza tayini, aleyhe temyiz bulunmadığından bozma sebebi sayılmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, incelenen dosya kapsamına göre, sanığın lehine hükümlerin uygulanması gerektiğine ilişkin temyiz itirazlarının reddiyle hükmün isteme uygun olarak ONANMASINA;
+2- Trafik güvenliğini tehlikeye sokma suçundan sanığın mahkumiyetine ilişkin hükme yönelik temyiz itirazlarının incelemesine gelince;
+Olay sırasında alkollü olduğunu beyan eden sanığın yapılan ölçüme göre 175 promil alkollü şekilde kullandığı araçla yaralamalı trafik kazasına sebebiyet verdiği, TCK'nın ''Trafik Güvenliğini Tehlikeye Sokma'' başlıklı 179. maddesinin 3. fıkrasında alkol ve uyuşturucu madde etkisiyle emniyetli bir şekilde araç sevk ve idare edemeyecek olan kişinin araç kullanma halinin suç olarak düzenlendiği, maddede belirtilen suçun tehlike suçu olup, somut olayda ise iki kişinin yaralanmış olması sebebiyle zarar suçunun oluştuğu dikkate alındığında; sanığın yalnızca taksirle yaralama suçundan cezalandırılmasına karar verilmesiyle yetinilmesi, trafik güvenliğini tehlikeye sokma suçundan hüküm verilmesine yer olmadığına karar verilmesi gerekirken, trafik güvenliğini tehlikeye sokma suçundan da mahkumiyetine karar verilmesi,
+Kanuna aykırı olup, sanığın temyiz itirazları bu nedenle yerinde görüldüğünden hükmün bu sebepden dolayı 5320 sayılı Kanunun 8/1. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince BOZULMASINA, yeniden yargılama gerektirmeyen bu konuda aynı Kanunun 322. maddesi uyarınca karar verilmesi mümkün bulunduğundan sanık hakkında trafik güvenliğini tehlikeye sokma suçundan mahkumiyete ilişkin hüküm fıkrasının
+hükümden çıkartılıp yerine "trafik güvenliğin tehlikeye sokma suçundan hüküm verilmesine yer olmadığına" karar verilmek suretiyle hükmün DÜZELTİLEREK ONANMASINA, 28.04.2015 tarihinde oybirliğiyle karar verildi.
