@@ -1,0 +1,12 @@
+10. Hukuk Dairesi 2015/8517 E. , 2015/8051 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Hukuk(İş) Mahkemesi
+
+Dava, itirazın iptali ve icra inkar tazminatı istemine ilişkindir.
+Mahkemece, hükümde belirtilen gerekçelerle davanın reddine karar verilmiştir.
+Hükmün, davacı Kurum vekili tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra, işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+Anayasanın 129/5 maddesinde “memurlar ve diğer kamu görevlilerinin yetkilerini kullanırken işledikleri kusurlardan doğan tazminat davaları, kendilerine rücu edilmek kaydıyla ve Kanunun gösterdiği şekil ve şartlara uygun olarak, ancak idare aleyhine açılabilir.” hükmünün öngörülmüş olmasına, keza 657 sayılı Kanununun 13.maddesi de bu hususu amir olduğundan yetkilerini kullanırken deyiminin, uygulamada görevlerini yaparken biçiminde yorumlanmasına, normlar hiyerarşisine göre önce Anayasa ve sonra sırasıyla, Kanun, tüzük ve yönetmelik hükümlerinin uygulanması prensibinin hukukun evrensel kurallarından bulunmasına göre eylem veya işlemin görev kusuru olarak nitelendirilebildiği hallerde, kişisel kusura dayanılarak memur hakkında Adli Yargıda doğrudan doğruya dava açılmayacağı açıktır.
+Davalı ...'ın açıklanan biçimde polis memuru statüsünde çalıştığının anlaşılması karşısında; hakkında açılan davanın husumet yokluğundan reddine karar verilmesi gerekirken, kusuru bulunmadığından reddine karar verilmesi isabetsizdir.
+5510 sayılı Kanunun 88. maddesinin 17. fıkrasının “… Kurumun taraf olduğu her türlü dava ve icra takiplerinin kısmen veya tamamen aleyhe neticelenmesi halinde 2004 sayılı İcra ve İflas Kanununda yazılı tazminat ve cezalar Kurum hakkında uygulanmaz.” hükmü karşısında, davalı Kurumun icra inkar tazminatı ile sorumlu olmadığı gözetilmeksizin, yazılı şekilde hüküm kurulması, usul ve yasaya aykırı olup bozma nedenidir.
+Ne var ki; bu aykırılıkların giderilmesi, yeniden yargılamayı gerektirmediğinden, karar bozulmamalı, 6100 sayılı Hukuk Muhakemeleri Kanununun Geçici 3. maddesi delaletiyle 1086 sayılı Hukuk Usulü Muhakemeleri Kanununun 438. maddesi uyarınca düzeltilerek onanmalıdır.
+SONUÇ: Açıklanan nedenlerle hüküm fıkrasındaki Kurum aleyhine % 20 icra inkar tazminatı öngören ibarenin hükümden çıkarılmasına ve gerekçenin yukarıda yapılan açıklamalar kapsamında DÜZELTİLEREK ONANMASINA, 28.4.2015 gününde oybirliğiyle karar verildi.
