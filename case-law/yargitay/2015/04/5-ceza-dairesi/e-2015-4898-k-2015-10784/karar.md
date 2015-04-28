@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2015/4898 E. , 2015/10784 K.
+
+"İçtihat Metni"Tebliğname No : 5 - 2015/5404
+
+Dolandırıcılık ve resmi belgede sahtecilik suçlarından sanık B.. T.. ve suç ortaklarının yapılan yargılanmaları sırasında; İstanbul 5. Ağır Ceza Mahkemesiyle İstanbul 7. Ağır Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine ve iddianamede olayın anlatılış biçimine göre her iki mahkemenin dava dosyaları arasında suçları yönünden hukuki ve fiili irtibat bulunmadığı anlaşılmakla, davaların birlikte yürütülmesinde yarar görülmediğinden, İstanbul 5. Ağır Ceza Mahkemesinin 2010/245 Esas sayılı dava dosyası ile İstanbul 7. Ağır Ceza Mahkemesinin 2012/444 Esas sayılı dava dosyalarının BİRLEŞTİRİLMESİNE YER OLMADIĞINA, davaların ayrı ayrı yürütülmesine, İstanbul 7. Ağır Ceza Mahkemesinin 05/12/2014 gün 2012/444 Esas sayılı BİRLEŞTİRME KARARININ KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 28/04/2015 tarihinde oybirliğiyle karar verildi.
