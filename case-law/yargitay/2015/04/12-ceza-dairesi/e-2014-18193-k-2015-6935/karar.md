@@ -1,0 +1,8 @@
+12. Ceza Dairesi 2014/18193 E. , 2015/6935 K.
+
+"İçtihat Metni"Mahkemesi :Sulh Ceza Mahkemesi
+Suç : 2863 sayılı Kanuna aykırılık
+Hüküm : Beraat
+
+2863 sayılı Kanuna aykırılık suçundan sanığın beraatine ilişkin hüküm, katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Yapılan yargılama sonunda, suç tarihinde sanığın, aynı suçtan haklarında hükmün açıklanmasının geri bırakılmasına karar verilen ... ve ... ile birlikte, ...ilçesi, ... köyünde bulunan kayalık alanda, kültür varlığı bulmak amacıyla kazı yaptığından bahisle açılan kamu davası ile ilgili olarak, sanığın dosya kapsamında mevcut ifadelerinde, olay günü, arkadaşı olan ...'ın arayarak, kendisini ... yol ayrımına bırakmasını istediğini, bunun üzerine ...ilçe merkezine gelerek ... ve yanında bulunan ...'i aracına alıp, belirttiği yere bıraktığını, bu kişileri aracına aldığında yanlarında siyah çanta ile beyaz bir çuval bulunduğunu, çanta ve çuvalın içerisinde ne olduğunu bilmediğini, daha sonra ...' ın saat 18:00 sıralarında kendisini arayıp, belirttiği yerden almasını istediğini, bunun üzerine ... ve ...'i alıp ...ilçe merkezine geldiklerini, olayla ilgisinin bulunmadığını beyan ettiği, ... ve ...'in ise benzer beyanlarda bulundukları, dosya kapsamı itibariyle sanığın atılı suça iştirak ettiğine ilişkin mahkumiyeti için yeterli delil bulunmadığı, bu kapsamda, yüklenen suçun sanık tarafından işlendiğinin sabit olmadığı, gerekçeleri gösterilerek mahkemece kabul ve takdir kılınmış olduğundan, katılan vekilinin, sanığın mahkumiyetine karar verilmesi gerektiğine ilişkin temyiz itirazlarının reddiyle, beraata ilişkin hükmün isteme uygun olarak ONANMASINA, 28/04/2015 tarihinde oybirliğiyle karar verildi.
