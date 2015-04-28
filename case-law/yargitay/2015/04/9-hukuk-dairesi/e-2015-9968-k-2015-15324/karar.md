@@ -1,0 +1,8 @@
+9. Hukuk Dairesi 2015/9968 E. , 2015/15324 K.
+
+"İçtihat Metni"MAHKEMESİ : ... İŞ MAHKEMESİ
+DAVA : Davacı, fazla çalışma ücreti ve performans primi alacaklarının ödetilmesine karar verilmesini istemiştir.
+Yerel mahkemece, davanın kabulüne karar verilmiştir.
+Hüküm süresi içinde taraflar avukatlarınca temyiz edilmiş olmakla, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten sonra dosya incelendi, gereği konuşulup düşünüldü:
+
+Dosyadaki yazılara, kararın dayandığı delillerle kanuni gerektirici sebeplere ve özellikle delillerin takdirinde bir isabetsizlik görülmemesine göre, iki tarafın yerinde bulunmayan bütün temyiz itirazlarının reddi ile usul ve kanuna uygun olan hükmün ONANMASINA, aşağıda yazılı temyiz giderinin temyiz edenlere yükletilmesine, 28/04/2015 gününde oybirliği ile karar verildi.
