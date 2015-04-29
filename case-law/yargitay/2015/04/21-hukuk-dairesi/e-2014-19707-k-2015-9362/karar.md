@@ -1,0 +1,7 @@
+21. Hukuk Dairesi 2014/19707 E. , 2015/9362 K.
+
+"İçtihat Metni"MAHKEMESİ :İş Mahkemesi
+
+Davacı, iş kazası sonucu maluliyetinden doğan maddi ve manevi tazminat ile bakıcı giderinin ödetilmesi davasının yapılan yargılaması sonunda; bozmaya uyarak ilamda yazılı nedenlerle, davalılardan ... aleyhine açılan davanın kusursuz olması nedeniyle reddine, 398.448.00TL maddi ve manevi tazminat ile tedavi giderinin yasal faiziyle birlikte diğer davalılardan müştereken ve müteselsilen alınarak davacıya verilmesine ilişkin hükmün süresi içinde temyizen incelenmesi davalılardan ... Elektrik Dağıtım A.Ş. vekilince duruşmalı, ... vekilince de duruşmasız olarak istenilmesi üzerine, dosya incelenerek, işin duruşmaya tabi olduğu anlaşılmış ve duruşma için 29/04/2015 Çarşamba günü tayin edilerek taraflara çağrı kağıdı gönderilmişti. Duruşma günü davalılardan ... Elektrik Dağıtım A.Ş. Vekili Avukat .... geldi. Karşı taraf ile diğer davalılar adına gelen olmadı. Duruşmaya başlanarak hazır bulunan Avukatın sözlü açıklaması dinlendikten sonra duruşmaya son verilerek aynı gün Tetkik Hakimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği konuşulup düşünüldü ve aşağıda karar tesbit edildi.
+K A R A R
+Dosyadaki yazılara, kararın bozmaya uygun olmasına, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davalılar vekillerinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun olan hükmün ONANMASINA, aşağıda yazılı temyiz harcının temyiz eden davalılara yükletilmesine, 29/04/2015 gününde oybirliğiyle karar verildi.
