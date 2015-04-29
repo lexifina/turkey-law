@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2015/5186 E. , 2015/10996 K.
+
+"İçtihat Metni"Tebliğname No : 5 - 2015/12067
+
+4081 sayılı Kanun uyarınca verilen karara karşı itiraz üzerine yapılan yargılama sırasında; İzmir 3. Sulh Ceza Hakimliğiyle İzmir 3. Sulh Hukuk Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+Yargıtay İçtihadı Birleştirme Kurulunun 20/06/1960 tarih ve 1960/14 sayılı Kararıyla; "Hukuk ve ceza mahkemeleri arasında selbi vazife uyuşmazlığı çıktığı takdirde, dava konusu işin hukuka ait olması halinde Hukuk Dairesinin, cezaya ilişkin olduğu takdirde de ceza dairesinin mercii tayinine vazifeli olacağına" karar verilmiş olmasına, uyuşmazlık konusu olayda zarar tazminine yönelik karar verilmiş olmasına göre; İzmir 3. Sulh Ceza Hakimliği ile İzmir 3. Sulh Hukuk Mahkemesi arasında meydana gelen görev uyuşmazlığını çözme görevi 6100 sayılı HMK'nın 21, 22 ve 23. maddeleri gereğince Yüksek Yargıtay 17. Hukuk Dairesine ait olduğundan Dairemizin GÖREVSİZLİĞİNE, bu nedenle dosyanın Hukuk İş Bölümü İnceleme Kuruluna GÖNDERİLMESİNE, 29/04/2015 tarihinde oybirliğiyle karar verildi.
