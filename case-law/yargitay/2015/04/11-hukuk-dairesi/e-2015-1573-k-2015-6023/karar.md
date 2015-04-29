@@ -1,0 +1,12 @@
+11. Hukuk Dairesi 2015/1573 E. , 2015/6023 K.
+
+"İçtihat Metni"
+MAHKEMESİ :FİKRİ VE SINAÎ HAKLAR HUKUK MAHKEMESİ
+
+Taraflar arasında görülen davada ... 3. Fikri ve Sınaî Haklar Hukuk Mahkemesi’nce verilen 12/12/2013 tarih ve 2013/154-2013/251 sayılı kararın Yargıtayca incelenmesi davalı ... vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, müvekkilinin "..." ibaresinin marka olarak tescili için ... nazdinde yaptığı başvurunun "...+şekil" ibareli markaya benzer olduğu gerekçesi ile KHK’nın 7/1-b bendi uyarınca reddedildiğini, oysa başvurunun komposizyon biçimleri, yazı karakterleri ve renklerinin markaları ilk bakışta bıraktıkları izlenim ile redde gerekçe gösterilen markaların ayniyet ya da ayırt edilemeyecek derecede benzerlik içermediğini, KHK 7/1-b hükmü koşullarının gerçekleşmediğini ileri sürerek, ... kararının iptaline, başvurunun kabulüne ve hükmün ilanına karar verilmesini talep ve dava etmiştir.
+Davalı ... vekili, davanın reddini istemiştir.
+Mahkemece, çekişmeli başvuru kapsamındaki hizmetlerin ortalama tüketicileri tarafından işaretlerin (markaların) okunuş, yazılış, anlam ve genel izlenim itibariyle hemen hemen aynı gibi algılanmasına olanak bulunmadığı; KHK'nın 8/1-b bendi anlamında benzerlik tartışması gerektiren bir benzerliğin ise KHK 7/1-b hükmü anlamında mutlak ret sebebi kapsamında kabul edilemeyeceği, hizmetler yönünden gerçekleşen aynı veya aynı tür olma halinin işaretler aynı veya ayırt edilemeyecek derecede benzer olmadığından sonuca etkisinin bulunmadığı; somut olayda KHK'nın 7/1-b hükmü koşulları gerçekleşmediği gerekçesi ile ... kararının iptaline karar verilmiştir.
+Kararı davalı ... vekili temyiz etmiştir.
+Dava dosyası içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre, davalı ... vekilinin tüm temyiz itirazları yerinde değildir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davalı ... vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı bakiye 2,50 TL temyiz ilam harcının temyiz edenden alınmasına, 29/04/2015 tarihinde oybirliğiyle karar verildi.
