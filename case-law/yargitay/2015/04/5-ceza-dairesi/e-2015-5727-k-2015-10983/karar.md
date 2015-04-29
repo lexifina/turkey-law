@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2015/5727 E. , 2015/10983 K.
+
+"İçtihat Metni"Tebliğname No : 5 - 2015/55572
+
+Dolandırıcılık ve resmi belgede sahtecilik suçlarından sanık N.. S.. ve suç ortaklarının yapılan yargılanmaları sırasında; Bakırköy 14. Ağır Ceza Mahkemesiyle İstanbul 18. Ağır Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine göre her iki mahkemenin dava dosyaları arasında sanıkları ve suçları yönünden şahsi, hukuki ve fiili irtibat bulunmadığı anlaşılmakla, davaların birlikte yürütülmesinde yarar görülmediğinden, Bakırköy 14. Ağır Ceza Mahkemesinin 2014/161 Esas sayılı dava dosyası ile İstanbul 18. Ağır Ceza Mahkemesinin 2013/83 Esas sayılı dava dosyalarının BİRLEŞTİRİLMESİNE YER OLMADIĞINA, davaların ayrı ayrı yürütülmesine, Bakırköy 14. Ağır Ceza Mahkemesinin 21/01/2015 gün ve 2014/161 E. 2015/8 K. sayılı BİRLEŞTİRME KARARININ KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 29/04/2015 tarihinde oybirliğiyle karar verildi.
