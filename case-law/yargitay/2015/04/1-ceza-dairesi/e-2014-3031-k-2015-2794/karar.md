@@ -1,0 +1,11 @@
+1. Ceza Dairesi 2014/3031 E. , 2015/2794 K.
+
+"İçtihat Metni"Tebliğname No : 1 - 2013/195052
+MAHKEMESİ : Elazığ 1. Ağır Ceza Mahkemesi
+TARİHİ VE NO : 19/03/2013, 2012/313 (E) ve 2013/102 (K)
+SUÇ : Kasten öldürmeye teşebbüs, mala zarar vermek, kasten yaralama
+
+1- Katılan-sanıklar müdafiilerinin 19/03/2013 tarihinde tefhim edilen hükmü, bir haftalık temyiz süresi geçtikten sonra temyiz ettiği, sanıkların mala zarar verme suçu yönünden doğrudan verilen para cezalarıyla ilgili hükümlerin kesin olduğu anlaşılmakla, katılan sanıklar müdafiilerinin temyiz taleplerinin CMUK'nun 317. maddesi uyarınca reddine, incelemenin Sanıklar hakkında kasten öldürmeye teşebbüs, sanık hakkında mağdur kasten yaralama suçlarından kurulan hükümlerle sınırlı olarak yapılmasına karar verilmiştir.
+2- Oluşa, tüm dosya kapsamına ve sanıklar ayrı ayrı tabancalarıyla ateş etmelerine göre, mağdur yönelik eylemden birlikte sorumlu tutularak cezalandırılmalarına dair mahkemenin kabul ve gerekçesinde bir isabetsizlik görülmediğinden tebliğnamedeki bozma düşüncesi benimsenmemiştir.
+3- Sanıklar birlikte ve ayrı ayrı tabancalarla ateş ederek mağdur sol çeneden girip enseden çıkan mermi ile hayati tehlike geçirmeksizin yaralayarak öldürmeye teşebbüs ettikleri olayda; 9 yıldan 15 yıla kadar hapis cezası öngören TCK’nun 35. maddesi ile yapılan uygulama sırasında, meydana gelen zarar ve tehlikenin ağırlığı dikkate alınarak, alt ve üst sınırlar arasında makul cezalar verilmesi yerine, sadece hiç isabet olmayan hallerde verilebilecek şekilde 9 yıl hapis cezaları tayini, aleyhe temyiz bulunmadığından bozma nedeni yapılmamıştır.
+4- Toplanan deliller karar yerinde incelenip, sanık mağdur , sanıklar ise mağdur kasten öldürmeye teşebbüs, sanık mağdur kasten yaralama suçlarının sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suçların niteliği tayin, tahrike ve takdire ilişen cezayı azaltıcı sebeplerin niteliği takdir kılınmış, savunmaları inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre verilen hükümlerde eleştiri sebepleri dışında isabetsizlik görülmemiş olduğundan, sanıklar müdafiilerinin sübuta, vasfa, yönelen ve yerinde görülmeyen sair temyiz itirazlarının reddiyle; hükümlerin kısmen tebliğnamedeki düşünce gibi ONANMASINA, 29/04/2015 günü oybirliği ile karar verildi.
