@@ -1,0 +1,12 @@
+22. Hukuk Dairesi 2014/3969 E. , 2015/15677 K.
+
+"İçtihat Metni"
+MAHKEMESİ :İş Mahkemesi
+
+DAVA : Davacı, kıdem ve ihbar tazminatı alacaklarının ödetilmesine karar verilmesini istemiştir.
+Mahkeme, isteği kısmen hüküm altına almıştır.
+Hüküm süresi içinde davalı avukatı tarafından temyiz edilmiş olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten sonra dosya incelendi, gereği konuşulup düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+Dosyadaki yazılara, kararın dayandığı delillerle kanuni gerektirici sebeplere ve özellikle davalı iş yeri personel ve disiplin yönetmeliğine göre disiplin kurulu tarafından karar alınması gerekli iken fesih konusunda bu yönde bir karar bulunmadığı anlaşılmakla davalı vekilinin yerinde bulunmayan bütün temyiz itirazlarının reddiyle hükmün bu değişik gerekçe ile ONANMASINA, aşağıda yazılı temyiz giderinin temyiz edene yükletilmesine, 29.04.2015 gününde oybirliğiyle karar verildi.
