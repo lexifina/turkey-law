@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2015/5716 E. , 2015/10962 K.
+
+"İçtihat Metni"Dolandırıcılık suçundan sanık ...'ın yapılan yargılanması sırasında; Ordu Ağır Ceza Mahkemesiyle İstanbul 9. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Ordu Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen İstanbul 9. Ağır Ceza Mahkemesinin 24/10/2014 gün ve 2014/251 E. 2014/74 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 29/04/2015 tarihinde oybirliğiyle karar verildi.
