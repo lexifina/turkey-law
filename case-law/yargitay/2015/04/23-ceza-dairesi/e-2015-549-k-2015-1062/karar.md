@@ -1,0 +1,14 @@
+23. Ceza Dairesi 2015/549 E. , 2015/1062 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hizmet nedeniyle güveni kötüye kullanma
+HÜKÜM : Beraat
+
+Dosya incelenerek gereği düşünüldü:
+Sanıkların katılana ait eczanede çalıştıkları, ... ilinde reçete yolsuzluğu suçundan başka bir soruşturma dosyasından yapılan operasyon kapsamında sanıkların evlerinde koliler halinde çok miktarda ilaç, kesilmiş küpür, hasta raporları ele geçirildiği, bu operasyondan sonra katılanın ... Asliye Hukuk Mahkemesi vasıtası ile eczanesinde yaptırdığı tespitte, defter ve kayıtlar ile eczanede ki fiili ilaç mevcudu arasında 211.362,42 TL eksiklik olduğunun tespit edildiği, bu şekilde sanıkların mallarını idare etmek yetkisinin kendilerine verilmiş olduğu katılana ait eczaneden mal edinmek ve kendi menfaatleri için kullanmak suretiyle hizmet nedeniyle güveni kötüye kullanma suçunun işlendiği iddia olunan somut olayda,
+O yer Cumhuriyet Savcısı ve katılan vekilinin yerinde görülmeyen diğer temyiz itirazlarının reddine,
+Ancak;
+Katılanın, iş yerinde çalışan sanıklar tarafından ilaçların götürüldüğünü ve iade edilmediğini idda etmiş olması, başka bir soruşturma nedeniyle yapılan arama sonucunda ilaçların sanıkların evlerinde ele geçirilmiş olması ve sanıklarında evlerinde ele geçirilen ilaçların katılanın bilgisi dahilinde bulundurduklarını savunmuş olmaları karşısında, gerçeğin kuşkuya yer bırakmayacak şekilde tespiti bakımından;
+1) Katılan ve sanıkların şüpheli konumunda bulunduğu ... İlinde yapılan ilaç ve reçete yolsuzluğu ile ilgili dosyanın getirtilmesi suretiyle, getirtilen bu dosyanın incelenerek yargılamaya konu eylem ile irtibatlı olan bilgi ve belgelerin onaylı suretlerinin dosya içerisine alınması,
+2) Sanık ...'un “çalıştıkları katılana ait eczanenin kurum ile sözleşmesinin fesh edilmesi nedeni ile kurum güvencesi olan hastalara ilaç veremedik, bu nedenle bize yakın eczanelerde reçeteleri hazırlatarak hastalarımızın ilaçlarını temin ediyorduk, o dönem biz eczanede ... ve ben olmak üzere 4 kişi çalışıyorduk, bu konuda çalışma arkadaşlarımdan bilgi almanız mümkündür” şeklindeki 28.04.2010 tarihli yazılı savunmasında ismini belirttiği .... ve ...'ın tanık olarak ifadelerinin alınarak, sanıkların evlerinde bulunan ilaçlar, kesilmiş küpürler ve hasta raporlarının katılanın bilgisi dahilinde bulunup bulunmadığı hususunun sorulması ve toplanan tüm delillerin sonucuna göre sanığın hukuki durumunun tayin ve takdirinin gerektiği gözetilmeden eksik incelemeyle yazılı şekilde beraat kararı verilmesi,
+Bozmayı gerektirmiş, o yer Cumhuriyet Savcısı ve katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, 29/04/2015 tarihinde oybirliği ile karar verildi.
