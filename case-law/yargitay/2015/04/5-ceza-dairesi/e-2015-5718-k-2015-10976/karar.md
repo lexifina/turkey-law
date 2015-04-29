@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2015/5718 E. , 2015/10976 K.
+
+"İçtihat Metni"Karşılıksız yararlanma suçundan sanık ...'ün yapılan yargılanması sırasında; Rize Ağır Ceza Mahkemesiyle Pazar Sulh Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Rize Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Pazar Sulh Ceza Mahkemesinin 09/06/2014 gün ve 2014/242 E. 2014/323 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın 6545 sayılı Yasa hükümleri gözetilerek mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 29/04/2015 tarihinde oybirliğiyle karar verildi.
