@@ -1,0 +1,11 @@
+1. Ceza Dairesi 2014/2640 E. , 2015/2779 K.
+
+"İçtihat Metni"Tebliğname No : 1 - 2013/184234
+MAHKEMESİ : Çorlu 2. Ağır Ceza Mahkemesi
+TARİHİ VE NO : 02/04/2013, 2012/31 (E) ve 2013/47 (K)
+SUÇ : Nitelikli şekilde kasten öldürmeye teşebbüs
+
+1-) Sanık ..’in mağdur ...’a yönelik nitelikli şekilde mala zarar verme suçundan verilen mahkumiyet hükmü yönünden; Olay tarihinden yaklaşık 3 ay önce sanığın mağdurun ikamet ettiği apartmana hırsızlık amacıyla girmesi üzerine mağdur ve tanıklar tarafından yakalanarak polise teslim edildiği, sanığın bu olaydan dolayı mağdura duyduğu kızgınlık nedeniyle korkutmak amacıyla mağdura ait dairenin girişinde yangın çıkararak kapıya ve paspasa zarar verdiği olayda; CMK.nun 2/1-j ve 90. maddesine göre suç üstü hali nedeniyle mağdur tarafından yakalanmasına bağlı olarak sanığın mağdura yönelik mala zarar verme suçunu işlemesi karşısında sanık hakkında TCK.nun 152/1-g maddesinin uygulanması gerektiğinin gözetilmemesi, aleyhe temyiz bulunmadığından bozma nedeni yapılmamıştır.
+2-) Toplanan deliller karar yerinde incelenip, sanık .. mağdur ... yönelik nitelikli şekilde tehdit ve mala zarar verme suçlarının sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suçların niteliği tayin, takdire ilişen cezayı azaltıcı sebebin niteliği takdir kılınmış, savunması inandırıcı gerekçelerle değerlendirilmiş, incelenen dosyaya göre verilen hükümlerde eleştiri ve düzeltme nedeni dışında isabetsizlik görülmemiş olduğundan, sanık müdafiinin teşdide, mala zarar verme suçu
+yönünden düşme kararı verilmesi gerektiğine, haksız tahrik indirimi ve etkin pişmanlık hükümlerinin uygulanması gerektiğine, vesaireye yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle,
+Suçta kullanılmayan ve sanığın yakalandığı sırada üzerinde bulunan çakı bıçağının sanığa iadesi yerine müsaderesine karar verilmesi yasaya aykırı ise de; bu husus yeniden yargılamayı gerektirmediğinden, hükmün dördüncü paragrafının "Adli Emanetin 2012/362 sırasında kayıtlı olan ve suçta kullanılmayan çakı bıçağının sanığa iadesine" şeklinde değiştirilmesine karar verilmek suretiyle CMUK.nun 322. maddesindeki yetkiye dayanılarak DÜZELTİLEN hükümlerin tebliğnamedeki düşünce gibi ONANMASINA, 29/04/2015 gününde oybirliği ile karar verildi.
