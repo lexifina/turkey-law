@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2014/16572 E. , 2015/7103 K.
+
+"İçtihat Metni"Mahkemesi :Sulh Ceza Mahkemesi
+Suç : Taksirle yaralama ve trafik güvenliğini tehlikeye sokma
+Hüküm : a) Taksirle yaralama suçundan; TCK'nın 89/1-2-b-e, 22/3, 52/2-4. Maddeleri gereğince mahkumiyet
+b) Trafik güvenliğini tehlikeye sokma suçundan; 179/3-2, 50/1-a 52/2-4. maddeleri gereğince mahkûmiyet
+
+Taksirle yaralama ve trafik güvenliğini tehlikeye sokma suçlarından, sanığın mahkumiyetine ilişkin hükümler, sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafinin, mahkumiyet kararlarının kanuna aykırı olduğuna ilişkin temyiz itirazlarının reddine, ancak;
+Sanığın, kolluk kuvvetleri tarafından yapılan alkol kontrolünde 2.02 promil alkollü halde aracı ile seyir halindeyken, yolun karşısına geçmekte olan mağdur ...'ya çarpıp kaçtığı olayda, mağdurun yaşamı tehlikeye sokacak ve 6. (ağır) derece kemik kırığına neden olacak şekilde yaranlanmasına sebebiyet verdiği ve güvenli sürüş yeteneğini kaybettiği, dolayısıyla atılı trafik güvenliğini tehlikeye sokma ve taksirle yaralama suçlarının oluştuğunun kabulünde bir isabetsizlik bulunmadığı, ancak bir fiil ile birden fazla farklı suçun oluşmasına neden olan sanığın taksirle yaralama suçundan mahkumiyetine karar verilmiş olması karşısında, ayrıca trafik güvenliğini tehlikeye sokma suçundan da mahkumiyetine karar verilmesi,
+Kanuna aykırı olup, hükmün, bu nedenlerle 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince BOZULMASINA, ancak yeniden yargılamayı gerektirmeyen bu hususta, aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden; trafik güvenliğini tehlikeye sokma suçundan sanığın mahkumiyetine ilişkin kısmın hükümden çıkarılarak yerine ''Trafik güvenliğini tehlikeye sokma suçundan karar verilmesine yer olmadığına'' ibaresinin eklenmesi, suretiyle sair yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 29/04/2015 tarihinde oybirliğiyle karar verildi.
