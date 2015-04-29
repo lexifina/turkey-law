@@ -1,0 +1,8 @@
+9. Hukuk Dairesi 2015/9641 E. , 2015/15723 K.
+
+"İçtihat Metni"MAHKEMESİ : ... İŞ MAHKEMESİ
+DAVA : Davacı, kıdem zammı, kıdemli işçiliği teşvik primi ve yıpranma bedelinin ödetilmesine karar verilmesini istemiştir.
+Yerel mahkemece, bozmaya uyarak davanın reddine karar verilmiştir.
+Hüküm süresi içinde davacı avukatı tarafından temyiz edilmiş olmakla, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten sonra dosya incelendi, gereği konuşulup düşünüldü:
+
+Dosyadaki yazılara, kararın bozmaya uygun olmasına delillerin takdirinde bir isabetsizlik bulunmamasına göre, yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun olan hükmün ONANMASINA, 29/04/2015 gününde oybirliği ile karar verildi.
