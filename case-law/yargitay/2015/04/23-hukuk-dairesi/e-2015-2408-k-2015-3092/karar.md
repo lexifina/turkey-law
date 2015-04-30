@@ -1,0 +1,7 @@
+23. Hukuk Dairesi 2015/2408 E. , 2015/3092 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Dosyada, gerekçeli kararı, davalı Mustafa Kaynar İnşaat Malzemeleri Taah. Tic. Ltd. Şti. adına tebliğ alan Av. ...'ya veklaetnamenin Mustafa Kaynar adına verildiği ve davalı şirket tarafından verilmiş bir vekaletnamenin bulunmadığı anlaşılmıştır.
+Davalı Mustafa Kaynar İnşaat Malzemeleri Taah. Tic. Ltd. Şti. tarafından Av. ...'ya verilmiş vekaletname varsa dosyaya sunulmasının temini, bunun mümkün olmaması halinde gerekçeli karar, Av. ... tarafından sunulan temyiz dilekçesi ve işbu geri çevirme kararının davalı şirkete tebliğe çıkarılarak, Tebligat Kanunu ve Yönetmelik hükümlerine uygun olarak tebliği ile işlemeye başlayan temyiz süresinin beklenmesi, kararı temyiz etmesi halinde temyiz dilekçesinin eklenmesi, temyiz etmemesi halinde temyize muvafakat edip etmediği hususunda temyiz süresi içinde imzalı yazılı dilekçe vermesi halinde usulüne uygun kimlik tespiti de yapılarak, bu hususun bir tutanak ile belirlenmesi, temyiz dilekçesinin ya da temyiz dilekçesini benimsediğini yazılı olarak beyan etmesi halinde bu dilekçenin davacı vekiline tebliği ile temyize cevap süresinin beklenmesi, temyiz edilmesi halinde temyiz dilekçesinin eklenmesi için dosyanın yerel mahkemesine geri çevrilmesi gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, dosyanın yerel mahkemesine GERİ ÇEVRİLMESİNE, 30.04.2015 tarihinde oybirliğiyle karar verildi.
