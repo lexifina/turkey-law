@@ -1,0 +1,12 @@
+5. Hukuk Dairesi 2015/4104 E. , 2015/9677 K.
+
+"İçtihat Metni"Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun l0.maddesine dayanan kamulaştırma konusu irtifak hakkı bedelinin tespiti ve bu hakkın davacı idare adına tescili davasından dolayı yapılan yargılama sonunda: Davanın kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca incelenmesi davacı idare vekilince verilen dilekçe ile istenilmiş olmakla dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+- K A R A R -
+Mahkemece, uyulan bozma kararı gereğince inceleme ve işlem yapılarak hüküm kurulmuş; karar, davacı idare vekilince temyiz edilmiştir.
+Davacı idare vekilinin aşağıdaki hususlar haricindeki sair temyiz itirazları bozma ile kesinleşen yönlere ilişkindir. Ancak:
+Bozma öncesi tespit edilen bedelden daha az bedele hükmedildiği halde fazla yatırılan bedelin iadesine karar verilmemesi,
+Doğru değilse de; bu yanılgının giderilmesi yeniden yargılama yapılmasını gerektirmediğinden,
+Gerekceli kararın hüküm fıkrasına ayrı bir bent olarak (Davacı idarece tarafından fazla yatırılmış olan 12.636,88-TL'nin davalıca bankadan çekilmiş ise davalıdan alınarak davacı idare verilmesine, iş bu bedel bankadan çekilmemiş ise davacı idareye iadesine) paragrafının eklenmesine,
+Hükmün böylece DÜZELTİLEREK ONANMASINA, peşin alınan temyiz harcının istenildiğinde iadesine ve temyize başvurma harcının Hazineye irad kaydedilmesine, 30.04.2015 gününde oybirliğiyle karar verildi.
