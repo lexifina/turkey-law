@@ -1,0 +1,13 @@
+9. Ceza Dairesi 2015/551 E. , 2015/4860 K.
+
+"İçtihat Metni"Mahkemesi : Ağır Ceza
+Suç : Uyuşturucu madde ticareti yapma
+Hüküm : 1- Sanıklar ... ve ... hakkında; TCK'nın 188/3, 39/2-c, 62/1, 52/2-4, 53, 63, 54. maddeleri uyarınca mahkumiyet, müsadere 2- Sanık ... hakkında; TCK'nın 188/3, 31/3, 62/1, 52/2-4, 51/1-3, 63, 54. maddeleri uyarınca mahkumiyet, erteleme, müsadere
+3- Sanık ..... hakkında; TCK'nın 188/3, 62/1, 52/2-4, 53, 63, 54. maddeleri mahkumiyet, müsadere
+
+Dosya incelenerek gereği düşünüldü:
+Tekerrüre esas mahkumiyeti bulunan sanıklar ... ve .... hakkında TCK'nın 58/6. maddesinin uygulanmaması aleyhe temyiz olmadığından bozma nedeni yapılmamış, gerekçeli karar başlığında suç tarihinin "10.11.2011, 17.11.2011, 07.12.2011" yerine "2011" olarak yazılması mahallinde düzeltilebilir maddi hata kabul edilmiştir.
+Yapılan yargılama sonunda toplanan deliller karar yerinde incelenip, sanıkların suçlarının sübutu kabul, olay niteliğine ve kovuşturma sonuçlarına uygun şekilde vasfı tayin edilmiş, cezayı azaltıcı sebebin niteliği takdir kılınmış, savunmaları inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre verilen hükümlerde eleştiri ve düzeltme nedenleri dışında bir isabetsizlik görülmemiş olduğundan sanıklar ... ve ... müdafileri ile sanık ....'ın yerinde görülmeyen diğer temyiz itirazlarının reddine, ancak;
+1- .... Kriminal Polis Laboratuvarınca alınan uyuşturucu maddeye ilişkin numunelerin de müsaderesine karar verilmesi gerektiğinin düşünülmemesi,
+2- 5275 sayılı Ceza ve Güvenlik Tedbirlerinin İnfazı Hakkında Kanunun 106/4. maddesine göre suç tarihinde onsekiz yaşını doldurmadığı anlaşılan sanık .. hakkında hükmedilen adlî para cezasının ödenmemesi hâlinde hapse çevrilemeyeceğinin gözetilmemesi,
+Kanuna aykırı olup hükümlerin bu nedenlerle BOZULMASINA, bu hususların yeniden yargılama yapılmaksızın CMUK'nın 322. maddesine göre düzeltilmesi mümkün bulunduğundan; hükmün müsadereye ilişkin fıkrasında yer alan "suç eşyalarının ve uyuşturucu maddelerden artan miktarların" ibaresinden sonra gelmek üzere "ve ... Kriminal Polis Laboratuvarınca alınan numunelerin", hükmün adli para cezasının taksitlendirilmesine ilişkin fıkradaki "ödenmeyen adli para cezasının hapse çevrileceğinin ihtarına" ilişkin kısmın sanık .... yönünden hükümden çıkartılarak, yerine "adli para cezasının ödenmemesi halinde Ceza ve Güvenlik Tedbirlerinin İnfazı Hakkında Kanunun 106. maddesinin 4 ve 11. fıkraları gereğince 6183 sayılı Amme Alacaklarının Tahsili Usulü Hakkında Kanuna göre işlem yapılmasına" ibarelerinin eklenmesi suretiyle, diğer yönleri usul ve kanuna uygun olan hükümlerin DÜZELTİLEREK ONANMASINA, 30.04.2015 tarihinde oybirliğiyle karar verildi.
