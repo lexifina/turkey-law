@@ -1,0 +1,14 @@
+17. Hukuk Dairesi 2013/20130 E. , 2015/6231 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın kısmen kabulüne dair verilen hükmün süresi içinde davalılar vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+-K A R A R-
+Davacı vekili, davalıların sürücüsü ve işleteni olduğu aracın yaya olan desteklerine çarparak ölümüne neden olduğunu, ceza davasının devam ettiğinden kusur durumunun tespit edilmesi gerektiğini belirterek davacının eşi Arzu ve kaza sırasında yanında bulunan kardeşi Sema için 15.000,00'er TL,diğer davacılar için 12.000,00'er TL manevi tazminatın kaza tarihinden yasal faizi ile davalılardan müştereken ve müteselsilen tahsiline karar verilmesini talep etmiştir.
+Davalılar vekili, kazada davacıların desteğinin kusurlu olduğunu belirterek davanın reddini savunmuştur.
+Mahkemece, toplanan delillere ve bilirkişi raporuna dayanılarak; davacı ... için 5.000,00 TL davacı ... için 5.000,00 TL davacı ... için 5.000,00 TL davacı ...için 5.000.00 TL davacı ... için 1.500,00 TL davacı ... için 1.500,00 TLmanevi tazminatın olay tarihinden itibaren işleyecek yasal faizi ile birlikte davalılardanmüştereken ve mütesilsilen tahsiline, fazlaya ilişkin talebin reddine karar verilmiş; hüküm davalılar vekili tarafından temyiz edilmiştir.
+1-6100 sayılı HMK'nun geçici 3/2.maddesi delaletiyle 1086 sayılı HUMK'nun 427.maddesinde öngörülen kesinlik sınırı 1.1.2013 tarihinden itibaren 1.822 TL’ye çıkarılmıştır.
+Temyize konu ... ve ... için verilen karar anılan yasanın yürürlüğünden sonra verildiğinden,
+davalılar yönünden kesin niteliktedir. Kesin olan kararların temyiz istemleri hakkında mahkemece bir karar verilebileceği gibi, 1.6.1990 gün 3/4 sayılı İçtihadı Birleştirme Kararı uyarınca Yargıtay’ca da temyiz isteminin reddine karar verilebilir.
+2-Diğer davacılar yönünden verilen kararda davalılar vekilinin temyiz itirazlarının incelenmesinde; dosya içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp değerlendirilmesinde ve özellikle manevi tazminat talebi ile ilgili olarak hüküm kurulurken olayın meydana geliş şekli, tarafların ekonomik ve sosyal durumları, olay nedeniyle duyulan acı ve elemin derecesi ve B.K.nun 47. (6098 sy 56.) maddesindeki özel haller dikkate alınmış bulunduğuna göre, davalılar vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddiyle usul ve yasaya uygun bulunan hükmün onanmasına karar verilmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle davalılar vekilinin temyiz itirazlarının temyize getirilen miktara yönelik hükmün kesin olması nedeniyle REDDİNE, 2 nolu bentte açıklanan nedenlerle davalılar vekilinin temyiz itirazlarının reddi ile verilen hükmün ONANMASINA ve aşağıda dökümü yazılı 972,70 TL kalan onama harcının temyiz eden davalılardan alınmasına 30.4.2015 gününde oybirliğiyle karar verildi.
