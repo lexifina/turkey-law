@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2014/18855 E. , 2015/7227 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm : TCK'nın 85/2, 62, 50/4, 50/1-a, 52/2-4, 53/6, 63.maddeleri gereğince mahkumiyet
+
+Taksirle öldürme suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii ve katılanlar vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafiinin kusura, bilirkişi raporuna ve sanığın beraatine karar verilmesi gerektiğine, katılanlar vekilinin ise, kusura, ceza miktarına, hükmedilen hapis cezasının adli para cezasına çevrilmemesi gerektiğine ve sair temyiz itirazlarının reddine, ancak;
+1-Sanık hakkında hükmolunan 2 yıl 6 ay hapis cezasının adli para cezasına çevrilmesi sırasında yılın 365 gün yerine 360 gün hesaplanması nedeniyle sonuç cezanın 18.200 TL yerine 18.000 TL olarak belirlenmesi,
+2-Hapis cezasının adli para cezasına çevrilmesi esnasında adli para cezasının belirlenmesine esas tam gün sayısının gösterilmemesi suretiyle 5271 sayılı CMK'nın 232/6. ve TCK'nın 52/3. maddelerine aykırı davranılması,
+Kanuna aykırı olup, hükmün bu nedenlerle 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılamayı gerektirmeyen bu konularda, aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden hüküm fıkrasının 5. bendinin çıkarılarak yerine “Sanığa verilen 2 yıl 6 ay hapis cezasının sanığın kişiliği, sosyal ve ekonomik durumu ve suçun işlenmesindeki özellikler nazara alınarak TCK'nın 50/4. maddesi delaletiyle TCK'nın 50/1-a maddesi gereğince adli para cezasına çevrilmesine; TCK'nın 52/3. maddesi gereğince adli para cezasının belirlenmesine esas tam gün sayısının 910 tam gün olarak belirlenmesine; TCK'nın 52/2. maddesi gereğince sanığın ekonomik ve diğer şahsi halleri göz önünde bulundurularak bir gün karşılığı adli para cezasının takdiren 20 TL olarak hesabıyla 18.200TL adli para cezası ile cezalandırılmasına” ibarelerinin eklenmesi suretiyle sair yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 30/04/2015 tarihinde oybirliğiyle karar verildi.
