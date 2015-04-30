@@ -1,0 +1,9 @@
+12. Hukuk Dairesi 2015/970 E. , 2015/11885 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki şikayetçi tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Şikayetçi tarafından tahliye emrinin iptali istemiyle şikayet yoluyla icra mahkemesine başvurulduğu, mahkemece istemin süresinde olmadığından reddine karar verildiği görülmektedir.
+İhalenin kesinleşmesi ve taşınmazın alıcı adına tescilinin ardından taşınmazın ...'a devredildiği, bunun üzerine satış memurunca taşınmazda bulunan şikayetçiye taşınmazı tahliye etmesi için İİK'nun 135. maddesi uyarınca tahliye emri gönderildiği, tahliye emrinin 01.09.2014 günü tebliğ edildiği görülmektedir. Anılan madde uyarınca gönderilen tahliye emrine karşı şikayetçinin İİK'nun 16/1. maddesi uyarınca 7 günlük sürede sulh hukuk mahkemesine şikayet hakkı bulunmaktadır.
+Mahkemenin tahliye emrine ilişkin şikayetin 7 günlük süreye tabi olduğuna dair tespiti yerinde ise de, yeni malikin talebi ile şikayetçi adına çıkan ikinci tebligatın tebliğ tarihi olan 01.09.2014 gününe göre 08.09.2014 tarihinde yapılan şikayet süresinde olup, işin esasının incelenmesi ile oluşacak sonuca göre karar verilmesi gerekirken, taşınmazın devretmiş olan eski malik tarafından çıkartılan tebliğ evrakı dikkate alınarak istemin süresinde olmadığından reddine karar verilmesi isabetsizdir.
+SONUÇ : Şikayetçinin temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 30/04/2015 gününde oybirliğiyle karar verildi.
