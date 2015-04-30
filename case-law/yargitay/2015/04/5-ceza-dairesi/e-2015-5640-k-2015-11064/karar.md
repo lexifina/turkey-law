@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2015/5640 E. , 2015/11064 K.
+
+"İçtihat Metni"Tebliğname No : 5 - 2015/73154
+
+Hırsızlık suçundan sanık B.. E.. ve suç ortaklarının yapılan yargılanmaları sırasında; Bursa 1. Asliye Ceza Mahkemesiyle Küçükçekmece 13. Asliye Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamelerde olayın anlatılış biçimine göre her iki mahkemenin dava dosyaları arasında sanıkları ve suçları yönünden şahsi, hukuki ve fiili irtibat bulunmakla birlikte Küçükçekmece 13. Asliye Ceza Mahkemesi dava dosyasındaki bilgi ve belgelerden de yararlanılıp ayrı yargılama yapmak suretiyle hüküm verme olanağının bulunması karşısında, davaların birlikte yürütülmesinde zorunluluk görülmediğinden Küçükçekmece 13. Asliye Ceza Mahkemesinin 2013/65 Esas sayılı dava dosyası ile Bursa 1. Asliye Ceza Mahkemesinin 2009/971 Esas sayılı dava dosyalarının BİRLEŞTİRİLMESİNE YER OLMADIĞINA, davaların ayrı ayrı yürütülmesine, Bursa 1. Asliye Ceza Mahkemesinin 2009/971 Esas sayılı BİRLEŞTİRME KARARININ KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 30/04/2015 tarihinde oybirliğiyle karar verildi.
