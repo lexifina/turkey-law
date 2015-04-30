@@ -1,0 +1,9 @@
+19. Hukuk Dairesi 2015/3087 E. , 2015/6486 K.
+
+"İçtihat Metni"
+
+Davacı... vek.Av. ... ile davalı ... vek.Av. ... arasındaki sözleşmenin feshi davası hakkında ... Asliye Hukuk Mahkemesi’nden (Tic. Mah. Sıf.) verilen 11.11.2014 gün, 2014/760 Esas, 2014/1122 Karar sayılı hükmün davacı vekili tarafından temyiz edilmesi ve dosyanın temyiz incelemesi yapılması için elektronik ortamdan Dairemize gönderilmesi üzerine dosya incelendi, gereği konuşuldu.
+
+- K A R A R -
+
+Her ne kadar mahkemece dosya elektronik ortamda temyiz incelemesine gönderilmiş ise de, fiziki dava dosyasında bulunan tüm evrakın taranıp taranmadığı anlaşılamadığı gibi, taralı olan bir kısım evrakın da okunamadığı (örneğin dava dilekçesi, dava dilekçesine ekli fatura ve bir kısım tebliğ mazbataları) ve taranan evrakın sıralı olarak taranmaması nedeni ile kontrolünün sağlanamadığı görülmüştür. Bu nedenle sağlıklı bir temyiz incelemesi yapılabilmesi için dava dosyasının fiziki olarak gönderilmesi (dosyanın temyiz incelemesinin uzamaması adına fiziki olarak gönderilen dosyada tebligat parçaları, harç, dava dilekçesi, cevap dilekçeleri, bilirkişi raporu, temyiz dilekçesi, sözleşme, araç satışına ve teslimine ilişkin fatura ve belgelerin onaylı bir sureti, taraflarca çekilen ihtarnamelerin onaylı birer suretleri, aracın trafik kaydına ilişkin belge, ekspertiz raporu, araca ilişkin belgeler (garanti, satış vs.), vekaletnâmeler (karar ve temyiz tarihleri itibariyle süresinin geçmemiş olmasına özen gösterilmesi, geçmiş olması halinde süre olarak geçerli olanların dosyaya eklenmesinin, yargılamaya katılan ve kendisine tebligat yapılan avukatların vekâletlerinin veya yetki belgelerinin dava dosyasında bulunmasının sağlanması) ile temyiz incelemesi için gerekli belgelerin bulunmasına özen gösterilmesi) için yerel mahkemesine GERİ ÇEVRİLMESİNE, 30.04.2015 gününde oybirliğiyle karar verildi.
