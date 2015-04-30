@@ -1,0 +1,12 @@
+4. Hukuk Dairesi 2015/3939 E. , 2015/5361 K.
+
+"İçtihat Metni"MAHKEMESİ : Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalı ... aleyhine 28/04/2014 gününde verilen dilekçe ile maddi ve manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın zamanaşımı nedeni ile reddine dair verilen 25/11/2014 günlü kararın Yargıtay’ca incelenmesi davacı vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dava, taksirle ölüme neden olunmasından kaynaklanan maddi ve manevi tazminat ödetilmesi istemine ilişkindir. Mahkemece istem zamanaşımı nedeni ile reddedilmiş; karar, davacı tarafından temyiz olunmuştur.
+Davacı, müteveffa eşinin İzmir ili Bayraklı İlçesi Laka deresi olarak bilinen dere üzerindeki köprüden geçerken, köprünün korkuluklarının yeterince güvenli olmaması ve aydınlatmanın da yeterli olmaması nedeni ile aşağıya düşerek hayatını kaybettiğini iddia ederek uğradığı maddi ve manevi zararının davalı Karşıyaka Belediyesi Başkanlığı'ndan ödetilmesi isteminde bulunmuştur.
+Davalı, davanın reddi gerektiğini savunmuştur.
+Mahkemece, olayın 06/09/2007 tarihinde meydana geldiği davanın ise 28/04/2014 gününde açıldığı, zamanaşımı süresinin dolduğu kanaatine varılarak istemin zamanaşımından reddine karar verilmiştir.
+Davalı Belediye Başkanlığı bir kamu tüzel kişisidir. Anılan tüzel kişiliğe bağlı olarak ve kamusal kurallar çerçevesinde faaliyet gösteren Belediye organlarının eylem ve işlemleri de kamusal nitelikte olup kamu hizmeti kavramı çerçevesindedir. İstemin ileri sürülüş ve olayın gerçekleşme biçimine göre davanın anılan davalıya yöneltilmesinin nedeni de davalı Belediye’nin hizmet kusuruna ilişkindir. 2577 sayılı İdari Yargılama Usulü Kanunu'nun 2/1-b maddesi gereğince bu tür istemlerin tam yargı davası olarak idari yargı yerinde açılacak davada ileri sürülmesi gerekir.
+Mahkemece, görevin kamu düzenine ilişkin bulunması ve resen nazara alınması gerektiği gözetilerek uyuşmazlığın çözümünde öncelikle idari yargı yerinin görevli olması nedeni ile yargı yolu bakımından mahkemenin görevsizliğine karar verilmesi gerektiğinden kararın bozulması gerekmiştir.
+SONUÇ : Temyiz olunan kararın yukarıda gösterilen nedenle BOZULMASINA, bozma nedenine göre öteki temyiz itirazlarının şimdilik incelenmesine yer olmadığına ve peşin alınan harcın istek halinde geri verilmesine 30/04/2015 gününde oybirliğiyle karar verildi.
