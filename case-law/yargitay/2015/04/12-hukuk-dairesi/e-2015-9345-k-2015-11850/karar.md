@@ -1,0 +1,7 @@
+12. Hukuk Dairesi 2015/9345 E. , 2015/11850 K.
+
+"İçtihat Metni"MAHKEMESİ:İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki borçlu tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Sair temyiz itirazları yerinde değil ise de; İpoteğin paraya çevrilmesi yoluyla yapılan takipte, taşınmazı ipotekle yükümlü olarak satın alan borçlu taşınmaz malikinin, kendisine gönderilen hesap kat ihtarnamesine süresinde itiraz etmesine rağmen ilamlı takip yapıldığını ve limitin aşıldığını ileri sürerek takibin iptali istemiyle icra mahkemesine başvurduğu, mahkemece, ipotek limitinin aşıldığına ilişkin şikayet hakkında bir inceleme yapılmaksızın şikayetin reddine karar verildiği görülmüştür.Mahkemece borçlunun, ipotek limitinin aşıldığı yönündeki şikayeti ile ilgili olarak HMK'nun 297/2. maddesi gereğince değerlendirme yapılarak oluşacak sonuca göre karar verilmesi gerekirken, bu konuda olumlu veya olumsuz bir karar verilmemesi isabetsizdir.
+SONUÇ : Borçlunun temyiz itirazlarının kısmen kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 30/04/2015 gününde oybirliğiyle karar verildi.
