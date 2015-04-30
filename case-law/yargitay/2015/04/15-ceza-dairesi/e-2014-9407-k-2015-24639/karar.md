@@ -1,0 +1,10 @@
+15. Ceza Dairesi 2014/9407 E. , 2015/24639 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+Mala zarar verme suçu başkasının mülkiyetinde bulunan taşınır veya taşınmaz malın kısmen veya tamamen yıkılması, tahrip edilmesi, yok edilmesi, bozulması kullanılamaz hâle getirilmesi veya kirletilmesiyle oluşur. Bu bakımdan, söz konusu suç, seçimlik hareketli bir suçtur. Yıkma, yalnızca taşınmazlar için söz konusudur. Taşınmazın önceki kullanış biçimine uygun olarak bir daha kullanılamaz duruma getirilmesini ifade eder. Yok etme, suça konu şeyin maddî varlığını ortadan kaldırmaktır. Bozma, suça konu şeyin, amacına uygun olarak kullanılması olanağını ortadan kaldırmaktır. Kirletme, başkasının binasının duvarına yazı yazmak, resim yapmak, afiş ve ilân yapıştırmak şeklinde gerçekleştirilmektedir.
+Somut olayda; İnternet ortamında bilgisayar-cep telefonu ve sarf malzemeleri satışı işi ile iştigal ettiğini bildiren sanığın, www.sahibinden.com adlı internet sitesinde satışa arzettiği Iphone 16 GB marka cihazı satın almak niyetiyle ilanda verilen telefon numarasını arayan şikayetçiden, anlaşmaya konu parayı ... H.L şubesi nezdindeki şahsi hesabına göndermesini istemesi, şikayetçinin de 04/03/2011 tarihinde 10:04 ve 16:36 saatlerinde iki işlemle (197 TL ve 247 TL) parayı anılan hesaba havale etmesine rağmen, cep telefonunun şikayetçiye teslim edilmemesi eyleminin sûbutu halinde TCK'nın 158/1-f maddesinde tanımlanan "nitelikli dolandırıcılık" suçunu oluşturup oluşturmayacağına ilişkin delilleri tayin ve takdir görevinin Ağır Ceza Mahkemesine ait olduğu gözetilerek "görevsizlik kararı" verilmesi gerekirken yargılamaya devamla yazılı şekilde karar verilmesi,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün bu sebepten dolayı 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, 30/04/2015 tarihinde oybirliğiyle karar verildi.
