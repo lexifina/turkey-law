@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2014/20138 E. , 2015/8187 K.
+
+"İçtihat Metni"
+Sosyal Güvenlik Kurumu Başkanlığı adına Av. ... ile 1-..., 2-..., 3-..., 4-İnci Şengün, 5-..., 6-... aralarındaki dava hakkında ... 2. İş Mahkemesinden verilen 21.03.2014 günlü ve 2013/361 E. 2014/139 K. sayılı hükmün, davalı ... tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Müteveffanın mirasçı olan kızı ... 'ün 30.12.1980 tarihinde öldüğü anlaşılmakla; her ne kadar mirasçısı olarak ... davaya dahil edilmiş ise de nüfus kayıtlarında ...'ün bir de kızının olduğu anlaşıldığından, yeni bir geri çevirmeye mahal verilmeksizin, müteveffa ...'ün nüfus kaydı celb edilerek, mirasçıları tespit edilip, karar mirasçılarına tebliğ yapılarak takiben, temyiz süresi geçtikten ve 01.10.2011 tarihinde yürürlüğe giren 6100 sayılı Hukuk Muhakemeleri Kanunu'nun geçici 3. maddesi yollamasıyla gerektiğinde Hukuk Usulü Muhakemeleri Kanunu'nun 432. maddesindeki prosedür işletildikten sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, 30.04.2015 gününde oybirliğiyle karar verildi.
