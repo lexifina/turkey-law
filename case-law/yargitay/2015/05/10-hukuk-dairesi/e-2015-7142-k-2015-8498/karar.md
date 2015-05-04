@@ -1,0 +1,14 @@
+10. Hukuk Dairesi 2015/7142 E. , 2015/8498 K.
+
+"İçtihat Metni"Mahkemesi : İş Mahkemesi
+
+Dava, hizmet tespiti istemine ilişkindir.
+Mahkemece, ilamında belirtildiği şekilde davanın kabulüne karar verilmiştir.
+Hükmün, davalı Kurum vekili tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi ... tarafından düzenlenen raporla dosyadaki kâğıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+1-Dosyadaki yazılara, toplanan delillere ve hükmün dayandığı gerekçelere göre, davalı Kurum vekilinin sair temyiz itirazlarının reddi gerekir.
+2-Dosyadaki bilgi, belge ve tanık beyanlarından, davacının talebi olan 3.10.2006-31.8.2009 tarihleri arasında Yapı Denetimi hakkında 4708 sayılı Kanunun ve buna ilişkin Yapı Denetim Yönetmeliğinin 16. maddesine göre davacının, yapı kontrol görevini sürdürdüğü sürece başka bir mesleki ve inşaat işlerinde faaliyette bulunmasının yasak olduğu, davacının hali hazırda emeğini davacının emrinde hazır beklettiği bu nedenle Mahkemenin tam zamanlı olarak çalıştığı yönünde kabulü isabetli ise de; prime esas kazanç yönünden asgari ücretin üzerindeki kabulü isabetsizdir.
+Davanın niteliği gereği, çalışma olgusu her türlü delille ispatlanabilmesine karşın, ücretin ispatında bu denli bir serbestlik söz konusu değildir. Hukuk Genel Kurulu'nun 2005/21-409 E., 2005/413 K. sayılı kararında da belirtildiği üzere, Hukuk Usulü Muhakemeleri Kanunu'nun 288. maddesindeki (Hukuk Muhakemeleri Kanunu'nun 200. maddesi) yazılı sınırları aşan ücret alma iddialarının yazılı delille kanıtlanması zorunluluğu bulunmaktadır. 506 sayılı Kanunun 78. maddesinde prime esas günlük kazançların alt ve üst sınırlarının ne olacağı gösterilmiştir. Günlük kazancın alt sınırı, HUMK'nun 288. maddesinde belirtilen sınırı aşıyorsa ücretin yazılı delille saptanması gereğinin pratikte bir önemi kalmayacaktır. Zira, 506 sayılı Kanunun 78. maddesine göre, günlük kazançları alt sınırın altında olan sigortalılar ile, ücretsiz çalışan sigortalıların günlük kazançları alt sınır üzerinden hesaplanacaktır.
+
+İncelenen dosyada prime esas kazancın asgari ücretin üstünde olduğuna ilişkin yazılı delil mevcut olmamasına rağmen aylık brüt 1043,17 TL ücret olduğuna karar verilmesi usul ve yasaya aykırı olup bozma nedenidir.
+Ne var ki; bu aykırılıkların giderilmesi yeniden yargılamayı gerektirmediğinden, karar bozulmamalı, 6100 sayılı Hukuk Muhakemeleri Kanununun Geçici 3. maddesi delaletiyle, 1086 sayılı Hukuk Usulü Muhakemeleri Kanununun 438. maddesi uyarınca düzeltilerek onanmalıdır.
+SONUÇ: Hüküm 1. fıkrasının 2.bendinde yer alan “aylık brüt 1043,17 TL ücret " rakam ve sözcükleri silinerek yerine “asgari ücret” sözcüklerinin yazılmasına, hükmün bu şekliyle DÜZELTİLEREK ONANMASINA, 04.05.2015 gününde oybirliğiyle karar verildi.
