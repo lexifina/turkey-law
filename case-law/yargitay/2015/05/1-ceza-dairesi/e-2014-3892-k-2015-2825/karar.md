@@ -1,0 +1,9 @@
+1. Ceza Dairesi 2014/3892 E. , 2015/2825 K.
+
+"İçtihat Metni"SUÇ : Kasten öldürmeye teşebbüs
+
+1-a)Sanığın tabanca ile ateş ederek çocuk mağdur .. kafa sol temporal bölgeden isabetle beyin ödemine, yaşamsal tehlike geçirmesine ve sol temporalde hayat fonksiyonlarını ağır (4) derecede etkileyecek nitelikte kemik kırığına neden olduğu olayda; teşebbüs nedeniyle 13 yıldan 20 yıla kadar hapis cezası öngören TCK'nun 35. maddesi ile uygulama yapıldığı sırada meydana gelen zarar ve tehlikenin ağırlığı birlikte değerlendirilerek üst sınıra yakın bir ceza yerine yazılı şekilde 15 yıl hapis cezasına hükmedilmesi suretiyle eksik ceza tayini,
+b)Dosya içeriğine, mevcut delillere ve oluşa göre; çocuk mağdur ...’in, sanığa hakaret edip, sopa ile basit tıbbi müdahale ile giderilebilecek şekilde koluna vurmaktan ibaret haksız fiil niteliğindeki eylemleri nedeniyle, cezadan 1/4 den 3/4 oranına kadar indirim öngören TCK’nun 29. maddesi ile uygulama yapıldığı sırada asgari sınıra yakın bir oranda indirim yapılması yerine 2/4 oranında indirim yapılması suretiyle eksik ceza tayini, aleyhe temyiz bulunmadığından bozma nedeni yapılmamıştır.
+2-Toplanan deliller karar yerinde incelenip, sanık D.. G..’in, çocuk mağdur ...’ı kasten öldürmeye teşebbüs suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suç niteliği tayin, eleştiri nedeni saklı kalmak üzere cezayı azaltıcı tahrik ve takdiri indirim sebebinin nitelik ve derecesi takdir kılınmış, savunmaları inandırıcı gerekçelerle değerlendirilip kısmen reddedilmiş, incelenen dosyaya göre verilen hükümde eleştiri nedenleri dışında isabetsizlik görülmediğinden, sanık müdafiinin eksik incelemeye, suç vasfına vesaireye yönelen ve yerinde görülmeyen
+
+temyiz itirazlarının reddiyle, sanık hakkında kurulan hükmün tebliğnamedeki düşünce gibi ONANMASINA, 04/05/2015 gününde oybirliğiyle karar verildi.
