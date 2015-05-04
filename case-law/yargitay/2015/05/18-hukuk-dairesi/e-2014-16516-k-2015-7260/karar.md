@@ -1,0 +1,9 @@
+18. Hukuk Dairesi 2014/16516 E. , 2015/7260 K.
+
+"İçtihat Metni"Davacı ... ile davalı ...Büyükşehir Belediye Başkanlığı aralarındaki kamulaştırmasız el atma nedenine dayalı olarak taşınmaz bedelinin tahsili davasına dair ... Asliye Hukuk Mahkemesinden verilen 12.03.2013 günlü ve 2012/366-2013/60 sayılı hükmün düzeltilerek onanması hakkında Dairece verilen 29.05.2014 günlü ve 2014/8048-9479 sayılı ilama karşı davacı vekili tarafından karar düzeltme isteminde bulunulmuştur.
+Bu isteğin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+Davacı vekilinin karar düzeltme istemi üzerine dosya ve eklerinin yeniden incelenmesi sonucunda; 2942 sayılı Kamulaştırma Kanunu'nun 6487 sayılı Kanunla değiştirilen geçici 6. maddesinin onikinci ve onüçüncü fıkraları 13.03.2015 tarihli Resmi Gazetede yayımlanan ...'nin 13.11.2014 tarih ve 2013/95 Esas, 2014/176 Karar sayılı kararıyla iptal edildiğinden 04.11.1983 tarihinde sonra el atılan taşınmazlar yönünden; kamulaştırmasız el atma nedeniyle açılan davalarda mahkeme ve icra harçları ile her türlü vekalet ücretinin nispi olarak uygulanması gerektiği yönünde getirtilen bu yasal düzenleme dikkate alınarak harç ve vekalet ücretleri yönünden mahkeme harç ve vekalet ücretleri nispi olarak uygulandığından yapılan düzeltilerek onamanın yerinde olmadığı, bu kez yapılan incelemeden anlaşıldığından davacı vekilinin karar düzeltme isteminin kabulüne, Dairemizin 29.05.2014 gün ve 2014/8048 Esas-2014/9479 Karar sayılı düzeltilerek onama kararının kaldırılmasına karar verilip dosyadaki tüm bilgi ve belgelerin incelenmesi sonucunda;
+Dosyadaki yazılara, kararın dayandığı kanıtlar ile yasal gerektirici nedenlere göre, yerinde görülmeyen temyiz itirazlarının reddi ile usule ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı fazla alınan temyiz peşin harcının istek halinde düzeltme isteyene iadesine 04.05.2015 gününde oybirliğiyle karar verildi.
