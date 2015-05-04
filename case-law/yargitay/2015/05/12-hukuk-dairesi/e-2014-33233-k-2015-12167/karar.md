@@ -1,0 +1,9 @@
+12. Hukuk Dairesi 2014/33233 E. , 2015/12167 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki alacaklı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+Sair temyiz itirazları yerinde değil ise de;
+Alacaklı tarafından iki adet bonoya dayalı olarak kambiyo senetlerine mahsus haciz yolu ile icra takibine başlandığı, örnek 10 nolu ödeme emri tebliği üzerine borçlu tarafından yasal sürede bonolardaki imzanın kendisine ait olmadığı belirtilerek icra mahkemesine başvurulduğu anlaşılmaktadır. Borçlunun başvurusu bu hali ile imzaya itiraz niteliğindedir. İmzaya itiraz hakkında uygulanması gereken İİK. nun 170/3. maddesi uyarınca; “İtirazın kabulü kararı ile takip durur.”
+O halde, mahkemece, borçlunun, imzaya itirazı kabul edildiğine göre, İİK.nun 170/3. maddesi uyarınca takibin durdurulmasına karar verilmesi gerekirken, takibin iptaline hükmedilmesi isabetsiz olup hükmün bu nedenle bozulması gerekir ise de anılan yanlışlığın giderilmesi yeniden yargılama yapılmasını zorunlu kılmadığından kararın düzeltilerek onanması gerekmiştir.
+SONUÇ :Alacaklının temyiz itirazlarının kısmen kabulü ile İcra Hukuk Mahkemesi'nin 12.09.2014 tarih ve 2013/24 E. - 2014/14 K. sayılı kararının hüküm bölümünün 1. maddesindeki "iptaline" kelimesinin karar metninden çıkartılmasına, yerine "durdurulmasına" kelimesinin yazılmasına, kararın düzeltilmiş bu şekliyle İİK'nun 366. ve HUMK’nun 438. maddeleri uyarınca (ONANMASINA), mahkeme kararı düzeltilerek onandığından harç alınmasına yer olmadığına, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 04/05/2015 gününde oybirliğiyle karar verildi.
