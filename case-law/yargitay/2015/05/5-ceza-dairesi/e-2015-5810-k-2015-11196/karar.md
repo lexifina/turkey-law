@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2015/5810 E. , 2015/11196 K.
+
+"İçtihat Metni"Tebliğname No : 5 - 2015/53848
+
+Korku, kaygı ve panik yaratabilecek şekilde silahla ateş etmek, 6136 sayılı Kanuna aykırılık, kasten öldürmeye teşebbüs, silahla tehdit suçlarından sanık R.. Ç.. ve suç ortaklarının yapılan yargılanmaları sırasında; İstanbul 18. Asliye Ceza Mahkemesiyle İstanbul 18. Ağır Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamelerde olayların anlatılış biçimlerine göre, her iki mahkemenin dava dosyaları arasında sanıkları ve suçları yönünden şahsi, hukuki ve fiili irtibat bulunduğu anlaşılmakla, davaların birlikte yürütülmesinde yarar görüldüğünden, İstanbul 18. Asliye Ceza Mahkemesinin 2013/612 Esas sayılı dava dosyası ile İstanbul 18. Ağır Ceza Mahkemesinin 2013/518 Esas sayılı dava dosyalarının BİRLEŞTİRİLMESİNE, davanın İstanbul 18. Ağır Ceza Mahkemesi dosyası üzerinden yürütülmesine, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 04/05/2015 tarihinde oybirliğiyle karar verildi.
