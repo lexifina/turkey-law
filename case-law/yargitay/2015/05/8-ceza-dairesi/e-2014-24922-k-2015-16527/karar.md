@@ -1,0 +1,6 @@
+8. Ceza Dairesi 2014/24922 E. , 2015/16527 K.
+
+"İçtihat Metni" 6136 sayılı Yasaya aykırılık suçundan sanık ...hakkında 23.01.2009 tarihli verilen hükmün açıklanmasının geri bırakılmasına ilişkin karar kal- dırılarak hükmün açıklanmasına ve 6136 sayılı Yasanın 13/1. madde ve fıkrası uyarınca hükümlülüğe dair; Asliye Ceza Mahkemesi'nin 19.02.2014 gün, 2013/806, 2014/98 esas-karar sayılı hükmün süresi içinde Yargıtay'ca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+Gereği görüşülüp düşünüldü:
+Hükmün açıklanmasıyla birlikte hükmün açıklanmasının geri bırakılma- sına dair kararın bütün hüküm ve sonuçları ile ortadan kalkacağı gözetildiğinde, emanette kayıtlı suç eşyasının akıbeti hakkında mahallinde bir karar verilmesi mümkün görülmüş- tür.
+Yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin soruşturma sonucunda oluşan inanç ve takdirine, suçun oluşumuna ve niteliğine uygun kabul ve uygulamasına, hukuka uygun, yasal ve yeterli olarak açıklanan gerekçeye göre sanığın, bir sebebe dayanmayan temyiz itirazları yerinde görülmediğinden reddiyle hükmün (ONANMASINA), 04.05.2015 gününde oybirliğiyle karar verildi.
