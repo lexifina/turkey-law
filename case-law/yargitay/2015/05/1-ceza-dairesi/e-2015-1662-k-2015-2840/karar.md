@@ -1,0 +1,6 @@
+1. Ceza Dairesi 2015/1662 E. , 2015/2840 K.
+
+"İçtihat Metni"SUÇ : Kasten öldürmeye teşebbüs
+
+1-)Oluşa ve dosya içeriğine göre; sanık ... bıçakla mağdur ... batın bölgesinden bir kez vurarak, karaciğer yaralanması meydana getirdiği, yaşamsal tehlike geçirmesine neden olduğu olayda, 9-15 yıl arasında hapis cezası öngören 5237 sayılı TCK.nun 35. maddesinin uygulanması sırasında meydana gelen zarar ve tehlikenin ağırlığı birlikte dikkate alınarak makul bir ceza tayin edilmesi gerekirken yazılı şekilde 15 yıl hapis cezası verilmesi CMUK 326/son maddesinin uygulanması nedeniyle sonuca etkili görülmediğinden bozma nedeni yapılmamıştır.
+2-)Toplanan deliller karar yerinde incelenip, sanık ... mağdur ...'ı öldürmeye teşebbüs suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suç niteliği tayin, haksız tahrikin nitelik ve derecesi takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre bozma üzerine verilen hükümde eleştiri nedeni dışında bir isabetsizlik görülmemiş olduğundan, sanık müdafiinin, meşru savunmaya ilişen ve yerinde görülmeyen temyiz itirazlarının reddiyle, hükmün tebliğnamedeki düşünce gibi ONANMASINA, 04/05/2015 gününde oybirliği ile karar verildi.
