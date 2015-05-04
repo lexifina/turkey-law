@@ -1,0 +1,12 @@
+18. Hukuk Dairesi 2015/5609 E. , 2015/7330 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+Dava dilekçesinde, ... İli ... İlçesi ... Kasabası 79 parsel sayılı taşınmazın kamulaştırmasız el atma nedenine dayalı olarak bedelinin faiz ve masraflarla birlikte davalı taraftan tahsili istenilmiştir. Mahkemece davanın kabulüne karar verilmiş, hüküm davalı vekili tarafından temyiz edilmiştir.
+Y A R G I T A Y K A R A R I
+Temyiz isteminin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+Mahkemece hükme esas alınan bilirkişi raporu hüküm kurmaya elverişli değildir,
+Şöyle ki;
+11.06.2013 tarihinde yürürlüğe giren 6487 sayılı Yasa ile 2942 sayılı Kamulaştırma Kanunu'nun değiştirilen Geçici 6. maddesi uyarınca 09.10.1956 tarihi ile 04.11.1983 tarihleri arasında fiilen el atılan taşınmazlara ilişkin olarak açılan kamulaştırmasız el atma davalarında taşınmazın el atma tarihindeki nitelikleri esas alınarak dava tarihindeki değerinin tespit edilmesi gerekir. Geri çevirme kararlarımızda dosyaya getirtilen yazı cevapları ile dosyadaki bilgi ve belgelerden, dava konusu taşınmaza 10.06.1982 tarihinde el atıldığı ve bu tarih itibariyle dava konusu taşınmazın 1/1000 ölçekli uygulama ve 1/5000 ölçekli nazım imar planı kapsamında olmadığı, mücavir alan sınırlarında bulunmadığı anlaşıldığından taşınmazın arsa niteliğinde kabulüne olanak yoktur.
+Yukarıda açıklanan nedenlerle taşınmazın arazi olarak değerlendirilmesi gerekirken arsa niteliğine göre değerlendirme yapılarak buna göre bedel belirlenmiş olması doğru görülmemiştir.
+Mahkemece, dava konusu taşınmazların arazi niteliğine göre Kamulaştırma Kanununun kıymet takdiri esaslarını gösteren 11. maddesinin üçüncü fıkrasının özellikle arazilere ilişkin (f) bendi gereğince taşınmaz malın mevkii ve şartlarına göre ve olduğu gibi kullanılması halinde, ekilecek ürünler ve bu ürünlerin elde edilmesi için yapılacak harcamalar gözönünde tutularak, net gelirin hesaplanması ve bilimsel yolla değerinin bulunması, bedel tespitinde etkisi olan diğer tüm unsurlar da dikkate alınarak 4. fıkra uyarınca her bir unsurun gerekçeleri ve değere katkı oranları ayrı ayrı belirtilip dayanakları gösterilmek suretiyle değerlendirilerek kamulaştırmasız el atma karşılığının belirlenmesi gerekir.
+Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA, 04.05.2015 gününde oybirliğiyle karar verildi.
