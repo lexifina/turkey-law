@@ -1,0 +1,15 @@
+14. Hukuk Dairesi 2014/12649 E. , 2015/4965 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı vekili tarafından, davalı aleyhine 18.02.2013 gününde verilen dilekçe ile tapu iptali ve tescil istenmesi üzerine yapılan duruşma sonunda; davanın reddine dair verilen 18.03.2014 günlü hükmün Yargıtayca incelenmesi davacı vekili tarafından istenilmekle süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+_ K A R A R _
+Dava, TMK'nın 725. maddesi gereğince tapu iptali tescil isteğine ilişkindir.
+Davalı vekili, davanın reddini savunmuştur.
+Mahkemece, dava konusu taşınmazın tarla niteliğinde olduğu, tarla niteliğinde bulunun bir taşınmazın ifrazının mümkün olmadığı, ifrazı mümkün olmayan bir taşınmaza karşı taşkın yapı nedeniyle temliken tescil davasının açılmasının mümkün olmadığı gerekçesiyle davanın reddine karar verilmiştir.
+Hükmü, davacı vekili temyiz etmiştir.
+1-Yapılan yargılamaya, toplanan delillere ve tüm dosya içeriğine göre, davacı vekilinin aşağıdaki bendin kapsamı dışındaki temyiz itirazları yerinde görülmemiş, reddine karar vermek gerekmiştir.
+2-TMK'nın 725. maddesinde, "Bir yapının başkasına ait araziye taşırılan kısmı, eğer yapıyı yapan malik taşırılan arazi üzerinde bir irtifak hakkına sahip bulunuyorsa, ona ait taşınmazın bütünleyici parçası olur.
+Böyle bir irtifak hakkı yoksa, zarar gören malik taşmayı öğrendiği tarihten başlayarak onbeş gün içinde itiraz etmediği, aynı zamanda durum ve koşullar da haklı gösterdiği takdirde, taşkın yapıyı iyiniyetle yapan kimse, uygun bir bedel karşılığında taşan kısım için bir irtifak hakkı kurulmasını veya bu kısmın bulunduğu arazi parçasının mülkiyetinin kendisine devredilmesini isteyebilir." Belirtilen kanun hükmünde bir yapıdan bahsedilmektedir.
+Kendi malzemesi ile başkasının arsası üzerine inşaat yapan kişinin tapu iptali ve tescil talep edebilmesi için başkasının taşınmazına bir yapı yapılmış olması gerekmektedir. Somut olayda, davacı TMK'nın 725. maddesi anlamında bir yapı nedeniyle değil komşu taşınmaza taşkın olarak inşa ettiği duvardan dolayı temliken tescil istemektedir. Fen bilirkişisi raporunda B ve C harfleri ile gösterilen yapıların ise akaryakıt istasyonuna ait yapılar ve halı sahaya ait binalar olduğu, kalıcı nitelikte bir yapı niteliğinde olmadığı anlaşıldığından temliken tescile konu edilemez. Davanın belirtilen bu gerekçe ile reddi gerekirken, tarla niteliğindeki taşınmazın ifrazının mümkün olmadığı gerekçesiyle reddedilmesi doğru görülmediğinden HUMK'nın 438/7 maddesi gereğince hükmün gerekçesinin düzeltilerek onanmasına karar vermek gerekmiştir.
+SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle davacı vekilinin diğer temyiz itirazlarının reddine, 2 numaralı bentte açıklanan nedenlerle hükmün gerekçesinin yukarıdaki şekilde değiştirilerek DÜZELTİLMİŞ bu gerekçe ile ONANMASINA, peşin harcın istek halinde yatırana iadesine, kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere 04.05.2015 tarihinde oybirliğiyle karar verildi.
