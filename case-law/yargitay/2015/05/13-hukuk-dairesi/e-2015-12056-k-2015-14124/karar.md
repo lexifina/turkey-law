@@ -1,0 +1,14 @@
+13. Hukuk Dairesi 2015/12056 E. , 2015/14124 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi (Tüketici Mahkemesi sıfatıyla)
+
+Taraflar arasındaki alacak davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kabulüne yönelik olarak verilen hükmün süresi içinde davalı avukatınca temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+
+KARAR
+
+Davacı, davalı bankadan konut kredisi kullandığını, faizlerin düşmesi üzerine kredinin yeniden yapılandırıldığını, davalı banka tarafından komisyon, dosya masrafı ve yapılandırma ücreti adı altında kesinti yapıldığını ileri sürerek, 3.910,71 TL’nin kesinti tarihinden itibaren işleyecek avans faizi ile birlikte davalıdan tahsiline karar verilmesini istemiştir.
+Davalı; davanın reddini dilemiştir.
+Mahkemece, davanın kabulüne, 3.910,71 TL’nin kesinti tarihlerinden itibaren işleyecek avans faizi ile birlikte davalıdan tahsiline karar verilmiş; hüküm, davalı tarafından temyiz edilmiştir.
+1-Dosyadaki yazılara, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere ve özellikle delillerin takdirinde bir isabetsizlik bulunmamasına göre davalının aşağıdaki bendin kapsamı dışında kalan sair temyiz itirazlarının reddi gerekir.
+2-Dava, konut kredisi sözleşmesi nedeniyle davacıdan haksız olarak alınan masrafların tahsili istemine ilişkin olup, 3.910,71 TL’nin yasal faizi ile birlikte tahsili talep edilmiştir. 6098 sayılı Türk Borçlar Kanunu’nun 117.maddesi gereğince muaccel bir borcun borçlusu, alacaklının ihtarı ile mütemerrit olur. Dava konusu olayda davacının, davalıyı dava tarihinden önce temerrüde düşürdüğü ispat edilemediğine göre, mahkemece hükmedilen alacak miktarının, dava dilekçesi ile talep edilen miktarına dava tarihinden itibaren faiz yürütülmesi gerekirken, açıklanan husus göz ardı edilerek, tüm alacak miktarına kesinti tarihlerinden itibaren faiz yürütülmüş olması usul ve yasaya aykırı olup, bozmayı gerektirir. Ne var ki; yapılan bu yanlışlığın giderilmesi yeniden yargılama yapılmasını gerektirmediğinden kararın düzeltilerek onanması HMUK’un 438/7 maddesi gereğidir.
+SONUÇ : (1) no‘lu bent gereğince davalının sair temyiz itirazlarının reddine, (2) no‘lu bentte açıklanan nedenlerle mahkeme kararının “Hüküm” başlıklı bölümünün ikinci bendinde geçen “1.650,00 TL nin 06/02/2008; 1.150,00 TL nin 28/08/2009; 710,71 TL nin 24/08/2010; 400,00 TL nin 03/12/2012 tarihinden işleyecek avans faizi ile birlikte davalıdan alınarak davacıya verilmesine” söz ve rakamlarının karardan çıkarılarak, yerine “Davaya konu 3.910,71 TL alacağın, dava tarihi olan 25.7.2014 tarihinden itibaren işleyecek avans faiziyle birlikte davalıdan alınarak davacıya verilmesine” söz ve rakamlarının yazılmasına, hükmün düzeltilmiş bu şekliyle ONANMASINA, peşin alınan 27,70 TL harcın istek halinde iadesine, 4.5.2015 gününde oybirliğiyle karar verildi.
