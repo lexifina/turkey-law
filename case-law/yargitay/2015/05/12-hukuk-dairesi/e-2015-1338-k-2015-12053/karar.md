@@ -1,0 +1,10 @@
+12. Hukuk Dairesi 2015/1338 E. , 2015/12053 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki borçlular tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Alacaklı tarafından borçlular aleyhine bonoya dayalı olarak kambiyo senetlerine mahsus haciz yoluyla takip başlatıldığı, borçluların şikayet yoluyla icra mahkemesine yaptıkları başvuruda, örnek 10 ödeme emrinin usulsüz olarak tebliğ edildiğini ileri sürerek tebliğ tarihinin düzeltilmesini talep ettikleri, mahkemece, tebliğ tarihinin düzeltilmesinde borçluların hukuki yararı bulunmadığı gerekçesi ile şikayetin reddine karar verildiği anlaşılmaktadır.
+7201 Sayılı Tebligat Kanunu'nun 32. maddesinde; “Tebliğ usulüne aykırı yapılmış olsa bile, muhatabı tebliğe muttali olmuş ise muteber sayılır. Muhatabın beyan ettiği tarih, tebliğ tarihi addolunur” hükmü yer almaktadır.
+Örnek 10 ödeme emri tebliğ tarihinin düzeltilmesinin, borca ve imzaya itiraz süresi, takip dayanağı senedin vasfına yönelik şikayet süresi, ödeme süresinin başlaması ve takibin kesinleşmesi gibi nedenlerle borçlular yararına sonuçları doğmaktadır.
+O halde mahkemece borçluların usulsüz tebligat şikayetinin esasının incelenmesi, ödeme emrinin borçlulara usulsüz tebliğ edildiğinin tespiti halinde ise, Tebligat Kanunu'nun 32. maddesi uyarınca öğrenme tarihine göre tebliğ tarihinin düzeltilmesine karar verilmesi gerekirken, yazılı şekilde hüküm tesisi isabetsizdir.
+SONUÇ : Borçluların temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 04/05/2015 gününde oybirliğiyle karar verildi.
