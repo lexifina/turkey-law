@@ -1,0 +1,11 @@
+8. Ceza Dairesi 2014/24972 E. , 2015/16554 K.
+
+"İçtihat Metni"Ağır Ceza Mahkemesi
+SUÇ : 6136 sayılı Yasaya aykırılık
+HÜKÜM : Hükümlülük ve müsadere
+
+Gereği görüşülüp düşünüldü:
+Dosya kapsamı ve UYAP ortamından yapılan araştırmada; ekspertiz ra- poruna göre, suça konu tabancadan elde edilen mukayese kovanlarının, 11.02.2012 tari- hinde Haymana ilçesinde meydana gelen 6136 sayılı Yasaya muhalefet ve mala zarar ver- me olayında ele geçirilen 2 adet kovan görüntüleri ile aralarında yakınlık görüldüğünün, bu kovanlar laboratuvara gönderildiği takdirde suça konu silahtan atılıp atılmadığı hususunda kesin bir sonuca varılabileceğinin belirtilmesi, söz konusu olayda adı geçen Mevlüt Yazar'ın eylemi sanıktan aldığı suça konu tabancayla gerçekleştirdiğini beyan etmesi, sanık hakkında 11.02.2012 tarihli 6136 sayılı Yasaya muhalefet eylemi nedeniyle, 25.04.2012 tarihli iddianame ile 6136 sayılı Yasanın 13/1. maddesi uyarınca açılan davada, Asliye Ceza Mahkemesi'nin 2012/168-221 esas-karar sayılı 14.06.2012 tarihli kararı ile sanığın mahkumiyetine karar verildiği ve bu kararın sanığın temyizi üzerine Yargıtay Ceza Dairesi'nin 2012/32478-24764 esas-karar sayılı kararı ile ona- narak 13.11.2012 tarihinde kesinleştiğinin anlaşılması ve tanık...'in silahın ele geçiril- diği 14.05.2012 tarihinde alınan beyanında silahı bu tarihten yaklaşık 1,5 ay önce sanıktan aldığını söylemesi karşısında; 6136 sayılı Yasaya aykırılık suçunun mütemadi suçlardan olduğu ve hukuki kesintiyi oluşturan iddianamenin düzenlendiği tarihe kadar gerçek- leştirilen eylemlerin tek suç, bu tarihten sonra gerçekleştirilen eylemlerin ise ayrı suç oluşturacağı gözetilerek, mükerrer cezalandırılmasının önlenmesi bakımından söz konusu dosyadaki bu davayı ilgilendiren delillerin onaylı örneklerinin dosyaya konulduktan sonra tüm delillerin birlikte değerlendirilerek sanığın hukuki durumunun buna göre takdir ve tayini gerektiği gözetilmeden, eksik incelemeyle yazılı biçimde hüküm kurulması,
+
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş
+olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca uy- gulanması gereken 1412 sayılı CMUK.nun 321. maddesi gereğince (BOZULMASINA), 04.05.2015 gününde oybirliğiyle karar verildi.
