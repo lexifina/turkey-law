@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2014/19752 E. , 2015/7316 K.
+
+"İçtihat Metni"Mahkemesi : Ağır Ceza Mahkemesi
+Hüküm : 9.988,95 TL maddi ve 15.000 TL manevi tazminatın davalıdan alınarak davacıya verilmesine
+
+Davacının tazminat talebinin kısmen kabulüne ilişkin hüküm, davalı vekili ve davacı vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Yapılan incelemeye, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre davalı vekili ve davacı vekilinin yerinde görülmeyen sair temyiz itirazlarının reddine, ancak;
+1- Davacının tutuklu kaldığı dönemde geçerli olan net asgari ücret miktarları üzerinden hesaplanacak 9.445 TL’nin maddi tazminat olarak ödenmesine karar verilmesi gerekirken, hükme esas alınan bilirkişi raporunda brüt asgari ücret üzerinden eksik yasal kesinti yapılması suretiyle belirlenen 9.988,95 TL'nin maddi tazminat olarak fazla tayini,
+2- Davacının talebi gereğince tayin olunan manevi tazminat miktarına da tutuklama tarihinden itibaren yasal faize hükmedilmesi gerekirken, manevi tazminat açısından yasal faize hükmedilmemesi,
+3- Davacı lehine hükmolunan toplam tazminat miktarına göre karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi uyarınca nisbi vekalet ücretine hükmedilmesi gerekirken, 2.640 TL maktu vekalet ücretine hükmedilmesi
+Kanuna aykırı olup, davalı vekili ve davacı vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu nedenlerle 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılamayı gerektirmeyen bu konuda, aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden maddi tazminat miktarının 9.445 TL'ye indirilmesi, hükmün manevi tazminata ilişkin 2 numaralı bendindeki ''davalı'' ibaresinden önce gelmek üzere ''tutuklama tarihi olan 17.12.2009 tarihinden itibaren işleyecek yasal faizi ile birlikte'' ibaresinin eklenmesi, hükmün 3 numaralı bendindeki ''2.640 TL maktu'' ibaresinin çıkarılarak yerine ''2.933,4 TL nisbi'' ibaresinin yazılması suretiyle sair yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 04.05.2015 tarihinde oybirliğiyle karar verildi.
