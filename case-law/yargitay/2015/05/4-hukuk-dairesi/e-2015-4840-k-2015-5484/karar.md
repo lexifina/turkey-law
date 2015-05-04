@@ -1,0 +1,11 @@
+4. Hukuk Dairesi 2015/4840 E. , 2015/5484 K.
+
+"İçtihat Metni"MAHKEMESİ : Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalı ... aleyhine 31/05/2010 gününde verilen dilekçe ile itirazın iptali istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın reddine dair verilen 14/02/2011 günlü kararın Yargıtay’ca incelenmesi davacı vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dava, itirazın iptali istemine ilişkindir. Mahkemece, davanın reddine karar verilmiş; hüküm, davacı tarafından temyiz edilmiştir.
+Davacı, davalı tarafından ödenmeyen sulama bedeli için İcra Müdürlüğü’nün 2008/1529 esas sayılı dosyası ile ilamsız icra takibi başlattığını, davalının itirazı ile takibin durduğunu belirterek, itirazın iptali ile haksız itiraz nedeniyle icra inkâr tazminatına karar verilmesini talep etmiştir.
+Mahkemece, davacının kamu kurumu niteliğinde olduğu, 6183 sayılı Kanun gereğince alacağını mahalli tahsil dairesi aracılığı ile yapması gerektiği, geçerli bir takip bulunmadığından itirazın iptalinin de istenemeyeceği gerekçesiyle davanın reddine karar verilmiştir.
+Kamu alacağının genel haciz yoluyla takip edilemeyeceğine ilişkin bir yasal düzenleme bulunmamaktadır. Bu konuda seçimlik hakkı bulunan davacı, genel hükümler uyarınca takip ve dava yoluna başvurabilir. Yargıtay Hukuk Genel Kurulu'nun 02/06/2004 gün ve 2004/1-293-319; 06/10/2004 gün ve 2004/1-433-483 ile 02/03/2005 gün ve 2005/1-116-135 sayılı kararları da bu yönde olup, uygulama kararlılık kazanmıştır. Alacaklı, 6183 sayılı Amme Alacaklarının Tahsil Usulü Hakkında Kanun uyarınca tahsil yoluna başvurabileceği gibi genel haciz yoluyla takip yoluna da başvurabilir.
+Mahkemece açıklanan yönler gözetilerek, işin esası incelenip oluşacak sonuca göre bir karar verilmesi gerekirken, yerinde olmayan gerekçeyle yazılı biçimde karar verilmiş olması usul ve yasaya uygun düşmediğinden kararın bozulması gerekmiştir.
+SONUÇ: Temyiz edilen kararın yukarıda gösterilen nedenle BOZULMASINA, bozma nedenine göre diğer temyiz itirazlarının incelenmesine şimdilik yer olmadığına ve peşin alınan harcın istek halinde geri verilmesine 04/05/2015 gününde oybirliğiyle karar verildi.
