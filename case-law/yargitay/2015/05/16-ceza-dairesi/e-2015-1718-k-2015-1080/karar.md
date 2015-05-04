@@ -1,0 +1,9 @@
+16. Ceza Dairesi 2015/1718 E. , 2015/1080 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Suç : Silahlı terör örgütünün propagandasını yapma
+Hüküm : 3713 sayılı Kanunun 7/2, 62, 50, 52. maddeleri uyarınca mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+Hükümden sonra 30.04.2013 tarihli Resmî Gazete'de yayımlanarak yürürlüğe giren 6459 sayılı Kanunun 8. maddesi ile 3713 sayılı Kanunun 7. maddesinin 2. fıkrasında yapılan değişiklik nedeniyle sanığın hukukî durumunun yeniden takdir ve tayininde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün sair yönleri incelenmeksizin öncelikle bu sebepten dolayı BOZULMASINA, 04.05.2015 tarihinde oybirliğiyle karar verildi.
