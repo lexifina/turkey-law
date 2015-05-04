@@ -1,0 +1,10 @@
+10. Ceza Dairesi 2015/2471 E. , 2015/31313 K.
+
+"İçtihat Metni"Tebliğname No : 10 - 2015/81234
+Mahkeme : ŞANLIURFA 2. Ağır Ceza Mahkemesi
+Karar Tarihi- Numarası : 21/01/2015 - 2014/382 esas ve 2015/17 karar
+Suç : Uyuşturucu madde ticareti yapma
+
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ :
+Hükmedilen hapis cezasının süresine göre 5320 sayılı Kanun'un 8/1, 1412 sayılı CMUK'nın 318. ve CMK'nın 299. maddeleri uyarınca sanık müdafiinin duruşma isteminin reddine karar verilerek duruşmasız inceleme yapılmıştır.
+Yargılama sürecindeki işlemlerin yasaya uygun olarak yapıldığı, delillerin gerekçeli kararda gösterilip tartışıldığı, eylemin sanık tarafından gerçekleştirildiğinin saptandığı, vicdanî kanının dosya içindeki belge ve bilgilerle uyumlu olarak kesin verilere dayandırıldığı, eyleme uyan suç tipi ile yaptırımların doğru biçimde belirlendiği anlaşıldığından; sanık müdafiinin yerinde görülmeyen temyiz itirazlarının reddiyle, hükmün ONANMASINA, hükmolunan hapis cezasının süresi ile tutuklama tarihine göre sanığın salıverilme isteğinin reddine, 04/05/2015 tarihinde oybirliğiyle karar verildi.
