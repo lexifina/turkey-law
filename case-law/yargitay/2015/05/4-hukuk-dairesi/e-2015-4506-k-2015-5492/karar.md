@@ -1,0 +1,8 @@
+4. Hukuk Dairesi 2015/4506 E. , 2015/5492 K.
+
+"İçtihat Metni"MAHKEMESİ : Asliye Hukuk Mahkemesi
+
+Davacılar ... ve diğerleri vekili Avukat ... tarafından, davalı ... aleyhine 29/08/2013 gününde verilen dilekçe ile haksız fiil nedeniyle manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne dair verilen 27/11/2014 günlü kararın Yargıtay’ca incelenmesi davalı vekili Avukat ... tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dava, haksız fiil nedeni ile uğranılan maddi zararın ödetilmesi istemine ilişkindir. Mahkemece, istemin kısmen kabulüne karar verilmiş, hüküm davalı tarafından temyiz edilmiştir.
+Davalı ... bir kamu tüzel kişisidir. Kamusal kurallar çerçevesinde faaliyet göstermekte olup eylem ve işlemleri de kamusal niteliktedir ve kamu hizmeti kavramı çerçevesindedir. Davada ileri sürülüş ve olayın gerçekleşme biçimine göre, davanın anılan davalıya yöneltilmesinin nedeni de hizmet kusurudur. Kamu hizmetinin görülmesi sırasında ve hizmet kusurundan doğan zararların gideriminde idari yargı görevlidir. (2577 sayılı İYUY. m.2) Mahkemece, bu davalı hakkında yargı yolu bakımından görevsizlik kararı verilmesi gerekir. Mahkemece bu yön üzerinde durulmadan anılan davalı hakkında işin esası incelenerek karar verilmiş olması bozmayı gerektirmiştir.
+SONUÇ: Temyiz olunan kararın yukarıda gösterilen nedenle BOZULMASINA bozma nedenine göre diğer temyiz itirazlarının incelenmesine yer olmadığına ve peşin alınan harcın istek halinde geri verilmesine 04/05/2015 gününde oybirliğiyle karar verildi.
