@@ -1,0 +1,11 @@
+12. Hukuk Dairesi 2015/8265 E. , 2015/12096 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki alacaklı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Sair temyiz itirazları yerinde değil ise de;
+Şikayetçi borçlular ... ve ... icra mahkemesine başvurularında; diğer fesih nedenleri yanında borçlu ...'ya satış ilanının tebliğ edilmediğini de ileri sürerek 22.8.2013 tarihli taşınmaz ihalesinin feshini talep etmişler, mahkemece borçlu ...'a yapılmış bir satış ilanı tebligatı olmadığı gerekçesiyle şikayetin kabulü ile ihalenin feshine karar verilmiştir.
+Somut olayda, borçlu ....'a yapılmış bir satış ilanı tebligatı olmadığından ihalenin feshine ilişkin mahkeme kararı adı geçen yönünden doğru ise de; şikayet dilekçesinde borçlu... yönünden satış ilanı tebliğ işleminin usulsüz olduğuna ilişkin bir iddia ileri sürülmediği gibi bu borçlu adına çıkartılan satış ilanı tebligatının 23.07.2013 tarihinde bizzat kendisine tebliğ edildiği anlaşılmıştır.
+İİK.nun 127. maddesi gereğince taşınmaz satışlarında, satış ilanının bir örneği borçluya tebliğ edilmelidir. Şikayetçi borçlu ....'a satış ilanının tebliğ edilmemiş olması veya usulsüz tebliğ edilmesi başlı başına ihalenin feshi sebebi olup, adı geçen yönünden ihalenin feshine karar verilmesi yerinde olmakla beraber, bu borçluya satış ilanı tebliğ edilmemiş olması nedeniyle diğer borçlu ... yönünden de ihalenin feshi isabetsizdir.
+O halde, mahkemece şikayetçi borç... yönünden sair fesih nedenlerinin incelenerek oluşacak sonuca göre bir karar verilmesi gerekirken şikayetin her iki borçlu yönünden kabulü isabetsizdir.
+SONUÇ : Alacaklının temyiz itirazlarının kısmen kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 04/05/2015 gününde oybirliğiyle karar verildi.
