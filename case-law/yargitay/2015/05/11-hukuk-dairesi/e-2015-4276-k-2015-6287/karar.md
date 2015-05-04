@@ -1,0 +1,11 @@
+11. Hukuk Dairesi 2015/4276 E. , 2015/6287 K.
+
+"İçtihat Metni"MAHKEMESİ : SULH HUKUK MAHKEMESİ
+
+Taraflar arasında görülen davada ... Sulh Hukuk Mahkemesi’nce bozmaya uyularak verilen 05/04/2013 tarih ve 2013/21-2013/38 sayılı kararın Yargıtayca incelenmesi davalılar vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, müvekkilinin davalılara tarım sigorta poliçesi ile sigortaladığı kayısı bahçesindeki ağaçlarda don olayı neticesinde hasar oluştuğu, hasar bedelinin davalılardan talep edilmesine rağmen ödenmediğini ileri sürerek fazlaya ilişkin hakları saklı kalmak kaydıyla şimdilik 1.000,00 TL'nin zarar tarihinden itibaren işleyecek reeskont faiz oranı ile birlikte davalılardan müştereken ve müteselsilen tahsilini talep ve dava etmiştir.
+Davalı vekili, davalı ... hakkında husumet itirazında bulunarak, müvekkili şirketin herhangi bir tazminat ödeme yükümlülüğünün bulunmadığını, çiçek döneminde yaşanan hasarlar ve fizyolojik dökülmelerin teminat dışı olması nedeniyle sigortalıya tazminat ödenmediğini savunarak davanın reddini talep etmiştir.
+Mahkemece bozma üzerine yapılan yargılama neticesinde; “davacının kısmi dava açtığı ve fazlaya ilişkin haklarını saklı tutarak 1.000,00 TL'nin tahsilini istediği, tespit raporuna göre davacının zararının 12.255,00 TL olduğu, dava tarihi itibariyle mahkemenin görevsiz olduğu ve görevli mahkemenin asliye hukuk mahkemesi olduğu” gerekçesiyle mahkemenin görevsizliğine ve dosyanın talep halinde dosyanın ... Asliye Hukuk Mahkemesine gönderilmesine karar verilmiştir.
+Karar, bu kez davalılar vekilince temyiz edilmiştir.
+Dosyadaki yazılara, mahkemece uyulan bozma kararı gereğince hüküm verilmiş olmasına göre, davalılar vekilinin bütün temyiz itirazları yerinde değildir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davalılar vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, temyiz harcı davalılardan peşin alındığından başkaca harç alınmasına mahal olmadığına, 04/05/2015 tarihinde oybirliğiyle karar verildi.
