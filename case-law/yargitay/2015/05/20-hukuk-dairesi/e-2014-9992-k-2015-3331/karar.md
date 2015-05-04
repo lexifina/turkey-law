@@ -1,0 +1,6 @@
+20. Hukuk Dairesi 2014/9992 E. , 2015/3331 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Dosya kapsamına, iddia ve savunmaya, mahkemece kabul edilen hukukî niteliğe göre uyuşmazlık, davacı gerçek kişiler tarafından ve gerçek kişiler aleyhine açılan ve yörede 5831 sayılı Kanunun 8'inci maddesi ile 3402 sayılı Kanuna eklenen Ek 4. maddesine göre yapılan ve kesinleşen kullanım kadastrosunda adına tespit ve tescili yapılan ve davalı gerçek kişiler lehine muhdesat şerhi verilen taşınmazların, muris muvazaasına dayalı olarak zilyetlik ve muhdesat şerhinin iptali istemine ilişkindir. 2797 sayılı Yargıtay Kanununun 14. maddesi ve Yargıtay Birinci Başkanlık Kurulunun 19.01.2015 gün ve 2015/8 sayılı iş bölümü kararı uyarınca temyiz incelemesinin Dairemizin görevi dışında olup 1. Hukuk Dairesine ait olduğu düşünüldüğünden, 2797 sayılı Yargıtay Kanununun 01/04/2015 tarihli ve 6644 sayılı Kanunun 2. maddesiyle değişik 60/3. maddesi uyarınca görevli Dairenin belirlenmesi için dosyanın Hukuk İş Bölümü İnceleme Kuruluna gönderilmesine karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle; dosyanın Hukuk İş Bölümü İnceleme Kuruluna gönderilmesine 04/05/2015 gününde oy birliği ile karar verildi.
