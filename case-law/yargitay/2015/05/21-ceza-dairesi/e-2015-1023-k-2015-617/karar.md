@@ -1,0 +1,8 @@
+21. Ceza Dairesi 2015/1023 E. , 2015/617 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : Mahkumiyet
+
+Fikir ve eylem birliği içerisinde hareket eden sanıklardan ...'un, kardeşi sanık ...'a ait 0052110 nolu çeki yetkili olmadığı halde sahte bir şekilde keşide edip aldığı mal karşılığında katılan ...'ye vererek resmi belgede sahtecilik suçunu işledikleri iddiasıyla açılan kamu davasında, sanık müdafiileri tarafından hükümden sonra ibraz edilen 06.12.2013 havale tarihli dilekçe içeriği ve ekindeki belgelere göre, suça konu çek nedeni ile sanıklar hakkında resmi belgede sahtecilik suçundan ...Asliye Ceza Mahkemesi'nin 2010/191 esas sayılı dosyasında ayrı bir davanın görüldüğü ve yargılama neticesinde sanık ...'un beraatine, sanık ...'un ise mahkumiyetine karar verildiğinin anlaşılması karşısında, gerçeğin kuşkuya yer vermeyecek biçimde belirlenmesi ve mükerrer yargılama yapılmaması bakımından, anılan dava dosyasının getirtilip incelenerek, özetinin duruşma tutanağına geçirilmesi ve bu davayı ilgilendiren delillerin onaylı örneklerinin denetime olanak verecek biçimde dosyaya intikalinin sağlanmasından sonra mükerrir dava olup olmadığı hususu da gözetilerek sanıkların hukuki durumlarının değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanıkların temyiz itirazları bu itibarla yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca tebliğnamedeki isteme aykırı olarak BOZULMASINA, 04.05.2015 gününde oybirliği ile karar verildi.
