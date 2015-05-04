@@ -1,0 +1,5 @@
+16. Hukuk Dairesi 2014/13643 E. , 2015/5357 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Çekişmeli 452 ada 4 parsel sayılı taşınmaz 1967 yılında yapılan tesis kadastrosu sırasında orman olarak tapulama harici bırakılmış iken 1997 yılında yapılan orman kadastrosunda orman dışında bırakılmış ve 2011 yılında 3402 sayılı Yasa'nın Geçici 8. maddesine istinaden yapılan kadastro sırasında ise Hazine adına tespit edilmiştir. Belirtilen durumda; davacılar tarafından kazandırıcı zamanaşımı zilyetliği nedenine dayanarak dava açılmış olup ihtilafın halli için çekişmeli taşınmaz hakkında orman araştırması yapılması gerekeceğinden, 2797 sayılı Yargıtay Kanunu’nun Geçici 14. maddesi ve Yargıtay Birinci Başkanlık Kurulu'nun 2015/8 sayılı iş bölümü kararı uyarınca temyiz inceleme görevinin Yargıtay 20. Hukuk Dairesine ait bulunması nedeniyle görevli Dairenin belirlenmesi bakımından dosyanın, 6644 sayılı Kanunla değişik 2797 sayılı Yargıtay Kanunu'nun 60/2 maddesi uyarınca Hukuk İş Bölümü İnceleme Kurulu’na GÖNDERİLMESİNE, 04.05.2015 gününde oybirliğiyle karar verildi.
