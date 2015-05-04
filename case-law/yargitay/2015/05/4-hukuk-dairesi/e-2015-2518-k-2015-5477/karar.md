@@ -1,0 +1,5 @@
+4. Hukuk Dairesi 2015/2518 E. , 2015/5477 K.
+
+"İçtihat Metni"MAHKEMESİ : Asliye Hukuk Mahkemesi
+
+Dosya incelemesinde; Dairemiz 18/06/2014 tarihli 2014/7013 Esas, 2014/10104 Karar sayılı ilamı ile uyuşmazlığın TMK'nun 1007. Maddesine dayalı tazminat istemine ilişkin bulunduğu gerekçesiyle dosyanın Yargıtay Hukuk Dairesi'ne gönderilmesine karar verildiği, anılan Daire'nin 12/02/2015 tarihli 2014/16397 Esas, 2015/2061 Karar sayılı ilamı ile görevsizlik kararı vererek dosyanın Dairemize gönderildiği anlaşılmıştır. 01/04/2015 tarihinde kabul edilip 11/04/2015 günlü Resmi Gazetede yayımlanarak yürürlüğe giren 6644 sayılı Yasa'nın 2. maddesi ile 2797 sayılı Yargıtay Kanunu'nun 60. maddesi başlığı ile birlikte değiştirilmiştir. Bu düzenlemeye göre, dosya kendisine gönderilen ilgili hukuk dairesi bir ay içinde yapacağı ön inceleme sonucunda işbölümü bakımından kendisini görevli görmez ise gerekçeleri ile birlikte dosyayı Hukuk İşbölümü İnceleme Kurulu'na gönderecektir. Açıklanan nedenle dosyanın, olumsuz görev uyuşmazlığının çözülmesi için Yargıtay Hukuk İşbölümü İnceleme Kurulu'na gönderilmesine 04/05/2015 gününde oybirliğiyle kabul edildi.
