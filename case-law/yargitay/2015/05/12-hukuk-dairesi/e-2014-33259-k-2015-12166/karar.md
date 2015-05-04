@@ -1,0 +1,8 @@
+12. Hukuk Dairesi 2014/33259 E. , 2015/12166 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki alacaklı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+Alacaklı tarafından borçlu aleyhine adi kiraya ait ilamsız takip yapıldığı, borçlunun 13 örnek ödeme emri tebligatının usulsüz olduğunu belirterek öğrenme tarihi olan 04.06.2014 tarihinin tebliğ tarihi olarak kabul edilmesi istemiyle İcra Mahkemesi'ne başvurduğu, mahkemece istemin kabulüne karar verildiği anlaşılmaktadır.
+Somut olayda, borçlunun ödeme emrinde belirtilen bilinen son adresinin adres kayıt sistemindeki adresiyle aynı olduğu, borçlunun adres kayıt sistemindeki adresine çıkartılan ilk tebligatın isim vermeyen komşusunun muhatabın yurtdışında İsviçre'de oturduğunu beyan etmesi nedeni ile iade edildiği, borçlunun adres kayıt sistemindeki adresine bu kez ilgili merciin şerhi de düşülmek suretiyle 26.03.2014 tarihinde TK'nun 21/2. maddesi uyarınca usulüne uygun olarak tebliğ işlemi gerçekleştirilmiştir. Bu durumda şikayetin reddine karar verilmesi gerekirken yazılı gerekçe ile kabulüne dair karar verilmesi isabetsizdir.
+SONUÇ : Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 04.05.2015 gününde oybirliğiyle karar verildi.
