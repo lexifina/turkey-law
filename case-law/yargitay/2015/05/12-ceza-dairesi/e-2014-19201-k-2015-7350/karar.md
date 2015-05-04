@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2014/19201 E. , 2015/7350 K.
+
+"İçtihat Metni"Mahkemesi :Sulh Ceza Mahkemesi
+Suç : Taksirle yaralama
+Hüküm : TCK'nın 89/1, 89/2-b, 62/1, 51/1-3, 53/6. maddeleri gereğince mahkumiyet – erteleme
+
+Taksirle yaralama suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Taksirli suçlar açısından temel cezanın belirlenmesinde TCK'nın 61/1 ve 22/4. madde ve fıkralarında yer alan ölçütlerden olan failin kusuru, meydana gelen zararın ağırlığı, suçun işleniş biçimi ile suçun işlendiği yer ve zaman nazara alınmak suretiyle TCK'nın 3/1. maddesi uyarınca işlenen fiilin ağırlığıyla orantılı olacak şekilde maddede öngörülen cezanın alt ve üst sınırları arasında hakkaniyete uygun bir cezaya hükmolunması gerekirken, katılanın hayat fonksiyonlarını ağır ( 4.) derecede etkileyecek nitelikte kemik kırığı oluşacak şekilde yaralandığı olayda, doğrultu değiştirme manevralarını yanlış yapması nedeni ile tam kusurlu olan sanık hakkındaki temel cezanın asgari hadden uzaklaşılarak belirlenmesi gerektiğinin gözetilmemesi aleyhe temyiz bulunmadığından bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın kusura ve hükmün açıklanmasının geri bırakılması gerektiğine ilişkin temyiz itirazlarının reddine, ancak;
+TCK'nın 89/1. maddesindeki yaptırımın hapis veya adli para cezası olarak belirlendiği, mahkemece hapis cezasının tercih edilmesine rağmen temel cezanın 3 ay hapis yerine 90 gün hapis cezası olarak tayini,
+Kanuna aykırı olup, hükmün bu nedenle 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince BOZULMASINA; ancak, yeniden yargılama gerektirmeyen bu hususta aynı Kanun'un 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden; hükmün 1. bendindeki “ 90 gün” ibaresinin “ 3 ay”, 2. bendindeki “135 gün” ibaresinin “4 ay 15 gün” ve 3. bendindeki “112 gün” ibaresinin “3 ay 22 gün” şeklinde değiştirilmesi suretiyle, sair yönleri usul ve kanuna uygun bulunan hükmün DÜZELTİLEREK ONANMASINA 04/05/2015 tarihinde oybirliğiyle karar verildi.
