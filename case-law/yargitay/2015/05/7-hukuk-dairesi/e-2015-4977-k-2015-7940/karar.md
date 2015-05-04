@@ -1,0 +1,16 @@
+7. Hukuk Dairesi 2015/4977 E. , 2015/7940 K.
+
+"İçtihat Metni"Mahkemesi : İzmir 4. İş Mahkemesi
+Tarihi : 19/11/2014
+Numarası : 2013/499-2014/965
+
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davalı vekili tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Davacı işçi, iş sözleşmesinin geçerli bir neden olmadan feshedildiğini ileri sürerek feshin geçersizliğine, çalıştırılmadığı süre için en çok dört aylık ücret ve diğer hakları ile işe başlatmama tazminatının belirlenmesini ayrıca kıdem ve ihbar tazminatı ile yıllık izin alacaklarının davalıdan tahsili istemiştir.
+Davalı işveren, davalıya ait kamyonla çimento götüren davacının yurt dışına kaçak içki ve sigara çıkarmak isterken yakalandığını, iş akdinin haklı nedenle feshedildiğini savunarak davanın reddine karar verilmesi gerektiğini savunmuştur.
+Mahkemece, toplanan deliller uyarınca davacının iş akdinin davalı işveren tarafından geçerli nedenle feshedildiği gerekçesi ile feshin geçersizliği ve işe iade talebinin reddine, işveren tarafından feshin yasal süre içerisinde yapılmadığı gerekçesi ile kıdem ve ihbar tazminatı ile yıllık izin alacağı taleplerinin kabulüne karar verilmiştir.
+HMK'nun 167. (HUMK'nun 46) maddesinde mahkemenin yargılamanın iyi bir şekilde yürütülmesini sağlamak için, birlikte açılmış veya sonradan bildirilmiş davaların ayrılmasına, davanın her aşamasında, talep üzerine veya kendiliğinden karar verebileceği, bu durumda mahkemenin ayrılmasına karar verilen davalara bakmaya devam edeceği 4857 sayılı Yasanın 20.maddesinde işçinin fesih bildiriminin tebliğ tarihinden itibaren bir ay içinde İş Mahkemesinde dava açabileceği davanın seri (HMK'nun 447.maddesine göre basit yargılama usulü) usulüne göre iki ay içinde sonuçlandırılacağı, mahkemece verilen kararın temyiz halinde Yargıtay'ın bir ay içinde kesin olarak karar vereceği bildirilmiştir.
+Feshin geçersizliği ve işe iade isteminin mahkemece iki ay içinde sonuçlandırılması ve Yargıtay'ca bir ay içinde kesin olarak karar verilmesi gerekliliği bu istem ile birlikte kıdem ve ihbar tazminatı ile yıllık ücretli izin ve işçilik alacaklarının aynı davada birlikte veya terditli olarak istenmesi olanağını ortadan kaldırmaktadır. Esasen işçinin açmış olduğu işe iade davasında kıdem ve ihbar tazminatı ile yıllık izin alacaklarını talep etmiştir. Mahkemece bu yön üzerinde durulmamıştır. İşe iadeyle birlikte veya terditli olarak diğer işçilik haklarının da dava edildiği hallerde bu davaların ayrılmasına karar verilerek yargılama yapılmalıdır.
+Yapılacak iş; bu alacaklara ilişkin davanın feshin geçersizliği ve işe iade istemine ilişkin davadan tefrik edilerek ayrı esasa kaydederek sonuçlandırmaktır.
+Mahkemece kıdem ve ihbar tazminatı ile yıllık izin alacaklarına ilişkin dava tefrik edilmeden yazılı şekilde karar verilmesi usul ve yasaya aykırı olup bozma nedenidir.
+O halde davalının bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ: Hükmün yukarıda açıklanan nedenle BOZULMASINA, bozma nedenine göre davalının öteki itirazlarının incelenmesine şimdilik yer olmadığına, peşin alınan temyiz harcın istek halinde davalıya iadesine 04/05/2015 gününde oybirliğiyle karar verildi.
