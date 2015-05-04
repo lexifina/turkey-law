@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2014/20276 E. , 2015/7296 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Hüküm : Davanın kısmen kabulü ile 5.299,98 TL maddi, 7.000 TL manevi tazminatın davalı Hazineden alınarak davacıya verilmesine
+
+Davacının tazminat talebinin kısmen kabulüne ilişkin hüküm, davalı vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Gerekçeli karar başlığında ''dava'' ibaresi yerine, ''suç’’ ve suç yeri ibarelerine yer verilmiş olması, mahallinde düzeltilmesi mümkün yazım yanlışlığı olarak kabul edilmiştir.
+Yapılan incelemeye, toplanıp karar yerinde gösterilen delillere, incelenen dosya kapsamına göre, davalı vekilinin sair temyiz itirazlarının reddine, ancak;
+29/05/1957 tarih ve 4-16 sayılı Yargıtay İçtihadı Birleştirme Kararında da belirtildiği üzere, vekalet ücreti, yargılama giderleri kapsamında olup, bu hakkın asıl davadan bağımsız olarak dava konusu yapılamayacağı ancak ait olduğu davada hüküm altına alınması gereken ve ilgili davada temyizen incelenebilecek haklardan olduğundan, ceza davasında ödenmeyen vekalet ücretinin, maddi tazminat kapsamında ayrıca dava konusu yapılamayacağının belirtilmiş olması karşısında, tazminat talebinin dayanağı olan ceza dava dosyasında, beraatine hükmedilen davacının kendisini vekil ile temsil ettirmiş olduğu gerekçesiyle, ''990'' TL vekalet ücretinin maddi tazminat kapsamında hüküm altına alınması suretiyle, davacı yararına fazla maddi tazminata hükmedilmesi,
+İsabetsiz olup, davalı vekilinin temyiz itirazları bu nedenle yerinde görüldüğünden hükmün 5320 sayılı Kanunun 8/1. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince BOZULMASINA, ancak yeniden yargılamayı gerektirmeyen bu hususun aynı Kanunun 322. maddesine göre düzeltilmesi mümkün bulunduğundan, hüküm fıkrasının birinci bendinde davacı lehine hükmolunan maddi tazminat miktarının ''4.309,98'' TL'ye indirilmesi suretiyle sair yönleri usul ve kanuna uygun olan hükmün DÜZELTİLEREK ONANMASINA, 04.05.2015 tarihinde oybirliğiyle karar verildi.
