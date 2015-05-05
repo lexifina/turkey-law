@@ -1,0 +1,7 @@
+14. Hukuk Dairesi 2015/635 E. , 2015/5019 K.
+
+"İçtihat Metni"MAHKEMESİ :Tüketici Mahkemesi
+
+Davacı vekili tarafından, davalılar aleyhine 28.04.2009 gününde verilen dilekçe ile tapu iptali ve tescil ile haczin kaldırılması istenmesi üzerine yapılan muhakeme sonunda; bozma ilamına uyularak davanın reddine dair verilen 28.03.2014 günlü hükmün Yargıtayca, duruşmalı olarak incelenmesi davacı vekili ile davalı ... tarafından istenilmekle tayin olunan 05.05.2015 günü için yapılan tebligat üzerine temyiz eden davacı vekili Av. ... ile karşı taraftan temyiz eden davalı ... ile davalı ... vekili Av. ... geldiler. Açık duruşmaya başlandı. Süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra gelen tarafın sözlü açıklamaları dinlendi. Duruşmanın bittiği bildirildi. İş karara bırakıldı. Bilahare dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+_ K A R A R _
+Mahkemece uyulan Dairemizin bozma İlamı doğrultusunda hüküm kurulmuş olmasına göre yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA, 1.100 TL Yargıtay duruşma vekalet ücretinin davacıdan alınarak davalı ... 'ye verilmesine, davacı tüketici harçtan muhaf olduğundan harç alınmasına yer olmadığına aşağıda yazılı onama harcının diğer temyiz edene yükletilmesine, kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere, 05.05.2015 tarihinde oybirliği ile karar verildi.
