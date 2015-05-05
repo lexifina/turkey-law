@@ -1,0 +1,11 @@
+19. Hukuk Dairesi 2015/2832 E. , 2015/6601 K.
+
+"İçtihat Metni"Davacılar 1-... mirasçısı ... 2-...Şti. vek. Av. ... ile davalılar 1-... vek. Av. ... 2-... vek. Av. ... arasında görülen dava hakkında ...Asliye Ticaret Mahkemesi 'nden verilen 08/05/2013 gün ve 2012/129 - 2013/148 E.K. sayılı hükmün bozulmasına ilişkin Dairemizin 06/03/2014 gün ve 2014/194 - 2014/4498 E.K. sayılı ilamına karşı davalı ... A.Ş ve diğer davalı ... vekillerince süresi içinde karar düzeltme yoluna başvurulmuş olmakla dosya incelendi, gereği konuşulup düşünüldü:
+
+- K A R A R -
+Mahkemece davanın kabulüne dair verilen karar davalılar vekillerinin temyizi üzerine Dairemizin 06.03.2014 günlü kararıyla, ilamda yazılı nedenlerle davalı ...Şti'nin temyiz itirazlarının reddine, davalı ... A.Ş yararına bozulmasına karar verilmiştir.
+Bu karara karşı davalılar vekilleri karar düzeltme isteminde bulunmuş, Dairemizin 16.12.2014 günlü kararı ile, davalı ... A.Ş vekilinin karar düzeltme isteminin reddine, davalı ...Şti. vekilinin karar düzeltme isteminin ise süre yönünden reddine karar verilmiş, bu karara karşı davalı ...Şti. vekilince, karar düzeltme isteminin süresi içinde yapıldığı, ancak maddi hata sonucu istemin reddedildiği belirtilerek maddi hatanın düzeltilmesi talebinde bulunulmuştur.
+Yeniden yapılan incelemede;davalı ... Şti. vekilinin, yerel mahkeme kararını temyizi üzerine Dairemizce 06.03.2014 tarih, 2014/194 E, 2014/4498 K. sayılı, davalı ...Şti'nin temyiz isteminin reddine dair verilen ilama karşı yasal süresi içinde kararın düzeltilmesi talebinde bulunulduğu, ancak maddi hata sonucu süre geçtiğinden bahisle karar düzeltme isteminin reddedildiği anlaşılmıştır.
+Davalı ... Şti. vekilinin maddi hatanın düzeltilmesi isteminin kabulüne ve Dairemizin 16.12.2014 tarih 2014/16164 E, 2014/18153 K. sayılı, davalı ... Şti. vekilinin karar düzeltme isteminin süre yönünden reddine dair kararın kaldırılmasına,
+Davalı ...Şti. vekilinin karar düzeltme itirazının incelenmesi sonucu;
+Yargıtay ilamında belirtilen gerektirici sebeplere göre, HUMK'nun 440. maddesinde sayılan hallerden hiçbirisine uymayan davalı ... Şti. vekilinin karar düzeltme isteminin REDDİNE, takdiren 228,00 TL para cezasının karar düzeltme isteyenden alınarak hazineye gelir kaydedilmesine, 05.05.2015 gününde oybirliğiyle karar verildi.
