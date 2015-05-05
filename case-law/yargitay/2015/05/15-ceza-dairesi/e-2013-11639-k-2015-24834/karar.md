@@ -1,0 +1,10 @@
+15. Ceza Dairesi 2013/11639 E. , 2015/24834 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Güveni kötüye kullanma, görevi kötüye kullanma
+HÜKÜM : Beraat
+
+Dosya incelenerek gereği düşünüldü;
+Güveni kötüye kullanma suçunun oluşabilmesi için; failin bir malın zilyedi olması, malın iade edilmek veya belirli bir şekilde kullanmak üzere faile rızayla tevdi ve teslim edilmesi, failin kendisine verilen malı, veriliş gayesinin dışında, zilyedi olduğu malda malikmiş gibi satması, rehnetmesi tüketmesi, değiştirmesi veya bozması ve benzeri şekillerde tasarrufta bulunması ya da devir olgusunu inkar etmesi şeklinde, kendisine veya başkasına yarar sağlaması gerekmektedir.
+Somut olayda; sanığın, alacaklı şikayetçi ... vekili sıfatıyla, borçlu ... hakkında ...İcra Müdürlüğünün 2008/1104 sayılı dosyası üzerinden yürüttüğü takip sırasında, kiracı olan borçluyu, müvekkilinin taşınmazından tahliye ettiği, evin anahtarı ile doğalgaz kartının sanığa 2008 yılı Temmuz ayında vermesine rağmen şikayetçiye teslim etmediği gibi, 13/11/2008 tarihinde şikayetçinin bilgisi olmaksızın doğalgaz sayacını söktürerek bir süre kartını kullandığı iddia edilen olayda sanığın doğalgaz kartını kasasına koyduğu, sehven kendi kartı zannederek 30/12/2008 tarihinde 500 TL'lik doğalgaz aldığı, kartın kontrolü sırasında 500 TL'lik doğalgazın sayaca yüklenmesi nedeniyle şikayetçiye ait evin doğalgaz sayacını söktürdüğü, olayın yanlış anlaşılmadan kaynaklandığı, ... sanıktan şikayetçi olmuş ise de 30/10/2008 tarihli alındı ve ibra belgesiyle sanıkta bulunan doğalgaz kartını aldığı ve doğalgaz sayacının yerine takılarak tüm zararının giderildiği, sanığın suç işleme kastının olmadığı anlaşıldığından beraatına dair mahkemenin kabulünde bir isabetsizlik görülmemiştir,
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, Cumhuriyet savcısının yerinde görülmeyen temyiz itirazlarının reddiyle, hükmün ONANMASINA, 05.05.2015 tarihinde oybirliğiyle karar verildi.
