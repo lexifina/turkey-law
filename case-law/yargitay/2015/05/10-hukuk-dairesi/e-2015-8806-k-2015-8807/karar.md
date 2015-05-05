@@ -1,0 +1,10 @@
+10. Hukuk Dairesi 2015/8806 E. , 2015/8807 K.
+
+"İçtihat Metni"Mahkemesi : Asliye Hukuk (İş) Mahkemesi
+
+Dava, hizmet tespiti istemine ilişkindir.
+Mahkemece, ilâmında belirtildiği şekilde davanın açılmamış sayılmasına karar verilmiştir.
+Hükmün, davalılardan Kurum vekili tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi ...tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+Karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi'nin 7. maddesinde; " (1) Görevsizlik veya yetkisizlik nedeniyle dava dilekçesinin reddine, davanın nakline veya davanın açılmamış sayılmasına ön inceleme tutanağı imzalanıncaya kadar karar verilmesi durumunda Tarifede yazılı ücretin yarısına, ön inceleme tutanağı imzalandıktan sonra karar verilmesi durumunda tamamına hükmolunur. Şu kadar ki, davanın görüldüğü mahkemeye göre hükmolunacak avukatlık ücreti, ikinci kısmın ikinci bölümünde yazılı miktarları geçemez" hükmüne yer verilmiş olup, incelemesi yapılan ve açılmamış sayılmasına karar verilen davada, ön inceleme tutanağı imzalanmadığı gözetilerek, vekil ile temsil olunan davalı Kurum yararına Tarife’de yazılı maktu avukatlık ücretine hükmedilmesi gerekirken, hatalı değerlendirme sonucu 1/2 oranında maktu avukatlık ücretine hükmedilmesi, usul ve yasaya aykırı olup bozma nedenidir.
+Ne var ki; bu aykırılığın giderilmesi yeniden yargılamayı gerektirmediğinden, karar bozulmamalı, 6100 sayılı Hukuk Muhakemeleri Kanununun Geçici 3. maddesi delaletiyle 1086 sayılı Hukuk Usulü Muhakemeleri Kanununun 438. maddesi uyarınca düzeltilerek onanmalıdır.
+SONUÇ : Hükme vekalet ücretine ilişkin olarak bir bent eklenerek "davalı Kurum kendisini vekille temsil ettirdiğinden karar tarihinde yürürlükte bulunan AAÜT'e göre hesaplanan 750 TL vekalet ücretinin davacıdan alınarak davalıya verilmesine" yazılmasına ve kararın bu şekliyle DÜZELTİLEREK ONANMASINA, 05.05.2015 gününde oybirliğiyle karar verildi.
