@@ -1,0 +1,13 @@
+17. Hukuk Dairesi 2014/15250 E. , 2015/6637 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tasarrufun iptali davasının yapılan yargılaması sonunda verilen hükmün duruşmalı olarak temyizen tetkiki davalı şirket vekilince istenmiş olmakla duruşma için tayin edilen 05.05.2015 Salı günü davacı ... ile davalı ... vekili Av. ... ile davalı ... vekili Av. ... geldiler. Temyiz dilekçesinin süresi içinde verildiği anlaşıldıktan ve hazır bulunan taraf vekilleri dinlendikten sonra dosya incelendi, gereği düşünüldü.
+
+-K A R A R-
+
+Hükmüne uyulan bozma ilamında, dava konusu taşınmazların tapudaki satış bedeli ile gerçek değeri yönünden misli fark bulunup bulunmadığının tespiti amacıyla keşif yapılıp rapor alınmadığından dava konusu tasarrufların İİK 278/3-2 yönünden iptale tabi olup olmadığının bu aşamada belirlenmesi mümkün değil ise de, dava konusu taşınmazların alacağına mahsuben davalı 3.kişiye devredildiği davalıların kabulünde olduğundan; alacağa mahsuben yapılan taşınmaz devrinin mutad ödeme olmaması nedeniyle.. İcra Müdürlüğünün 2009/7721 takip dosyası yönünden İİK 279/1-2 madde gereğince, ayrıca davalılar arasındaki ticari ilişki nedeniyle ve davalı 3.kişi şirketin davalı borçlunun ortağı olduğu dava dışı .. olan kredi borcunun kefili olması nedeniyle borçlunun durumunu ve amacının bilebilecek kişilerden olması nedeniyle İİK 280/1 madde gereğince dava konusu tasarrufların takip konusu alacak ve fer'ileriyle sınırlı olarak iptaline; yine ...İcra Müdürlüğünün 2010/2747 (Yenileme ile 2011/24302 )takip dosyası yönünden de
+
+davalı 3.kişi şirketin davalı borçlunun durumunu ve amacını bilebilecek kişilerden olması nedeniyle dava konusu tasarrufların İİK 280/1 madde gereğince takip konusu alacak ve ferileriyle sınırlı olarak iptaline karar verilmesi gerekirken yazılı gerekçeyle hüküm tesisinin isabetli olmadığına değinilmiştir.
+Mahkemece bozmaya uyularak yapılan yargılama sonunda davanın kabulüne karar verilmiş; hüküm, davalı Şirket vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, bozmaya uygun karar verilmiş olmasına kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına, bozma ile kesinleşen hususlarda yeniden inceleme yapılmasının mümkün olmamasına ve kararda yazılı diğer gerekçelere göre davalı Şirket vekilinin temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, duruşmada vekille temsil olunmayan davacı yararına vekalet ücreti takdirine yer olmadığına, aşağıda dökümü yazılı 2.310,95 TL kalan onama harcının temyiz eden davalı ....'den alınmasına 05.05.2015 tarihinde karar düzeltme yolu açık olmak üzere oybirliği ile karar verildi.
