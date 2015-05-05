@@ -1,0 +1,10 @@
+9. Hukuk Dairesi 2015/8460 E. , 2015/16377 K.
+
+"İçtihat Metni"MAHKEMESİ : İŞ MAHKEMESİ
+DAVA :Taraflar arasındaki, kıdem tazminatı, ihbar tazminatı ile yıllık izin ücreti, fazla mesai ücreti, genel tatil ücreti, hafta tatili ücreti, ücret farkı alacaklarının ödetilmesi davasının yapılan yargılaması sonunda; ilamda yazılı nedenlerle gerçekleşen miktarın faiziyle birlikte davalıdan alınarak davacıya verilmesine ilişkin hükmün süresi içinde temyizen incelenmesi taraflar avukatlarınca istenilmesi ve davacı avukatı tarafından duruşma talep edilmesi üzerine dosya incelenerek işin duruşmaya tabi olduğu anlaşılmış ve duruşma için 05/05/2015 Salı günü tayin edilerek taraflara çağrı kağıdı gönderilmişti. Duruşma günü davacı adına Avukat .. . ile karşı taraf adına Avukat . .. geldiler. Duruşmaya başlanarak hazır bulunan avukatların sözlü açıklamaları dinlendikten sonra duruşmaya son verilerek Tetkik Hakimi tarafından düzenlenen rapor sunuldu, dosya incelendi gereği konuşulup düşünüldü:
+Y A R G I T A Y K A R A R I
+1-Dosyadaki bilgi ve belgelere, delillerin taktirinde bir isabetsizlik görülmemesine göre tarafların aşağıdaki sebep dışındaki temyiz itirazları yerinde görülmemiştir.
+2-Davalı Kurumun 1606 sayılı Kanunu'nun 3685 sayılı Kanun ile değişen 1. maddesi uyarınca harçtan muaf olduğu gözetilmeden davacının yatırdığı peşin ve ıslah harcının iadesine hükmedilmemesi hatalı olup, bozma sebebi ise de bu yanlışlığın düzeltilmesi yeniden yargılamayı gerektirmediğinden hükmün 6100 sayılı HMK’nın geçici 3/1. maddesi yollaması ile HUMK. nun 438/7. maddesi uyarınca düzeltilerek onanmasına karar verilmiştir.
+Sonuç:
+Temyiz olunan kararın hüküm fıkrasının 5 numaralı bendinin sonuna,
+“- Peşin alınan 74.80 TL harç ile 1.872,00 TL ıslah harcın toplamı olan 1.946,80 TL'nin isteği halinde davacıya iadesine sözlerinin yazılmasına, hükmün bu şekilde DÜZELTİLEREK ONANMASINA, davacı yararına takdir edilen 1.100.00 TL duruşma avukatlık parasının davalıya, davalı yararına takdir edilen 1.100.00 TL duruşma avukatlık parasının davacıya, aşağıda yazılı temyiz giderinin de temyiz edene yükletilmesine, 05/05/2015 gününde oybirliğiyle karar verildi.
