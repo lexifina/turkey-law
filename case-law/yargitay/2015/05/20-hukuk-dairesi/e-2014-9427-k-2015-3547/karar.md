@@ -1,0 +1,12 @@
+20. Hukuk Dairesi 2014/9427 E. , 2015/3547 K.
+
+"İçtihat Metni"MAHKEMESİ : ... Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki davanın yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davalı ... ve dahili davalı ... tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+
+1959 yılında yapılan kadastro sırasında ... Köyü 135 parsel sayılı 286.625 m2 yüzölçümündeki taşınmaz, mera niteliğiyle ... Köyü Tüzel Kişiliği adına tespit edilmiş, itiraz edilmemesi üzerine mera niteliğiyle ... adına tapuya tescili yapılmıştır.
+Davacı ..., 135 parsel sayılı taşınmazın büyük kesiminin kesinleşen orman tahdit haritası içinde kaldığını, öncesi ve mevcut durumu itibariyle eylemli biçimde orman olduğunu ileri sürüp tapu kaydının iptal edilerek orman niteliğiyle ... adına tapuya tescili, davalıların elatmasının önlenmesi ve beyanlar hanesindeki şerhlerin silinmesi istemiyle dava açmıştır. Daha sonra 13.12.2012 havale tarihli ıslah dilekçesiyle; çekişmeli taşınmazın tamamının eylemli biçimde orman olduğu anlaşıldığından tapu kaydının iptal edilip orman niteliğiyle ... adına tescili ve beyanlar hanesindeki şerhlerin silinmesini istemiştir.
+Mahkemece; çekişmeli taşınmazın tamamının orman tahdidi içinde kaldığı ve eylemli biçimde orman olduğu gerekçesiyle davanın kabulüne, dava konusu taşınmazın tapu kaydının iptal edilerek orman niteliğiyle ... adına tapuya tesciline, elatmanın önlenmesi isteğinin reddine karar verilmiş, hüküm davalı ... ve dahili davalı ... tarafından temyiz edilmiştir.
+Dava; tapu iptali ve tescil ile elatmanın önlenmesi ve beyanlar hanesindeki şerhlerin silinmesi istemine ilişkindir.
+Çekişmeli taşınmazın bulunduğu yörede 1944 ve 1945 yıllarında 3116 sayılı Kanun hükümlerine göre yapılıp kesinleşen orman kadastrosu, 1950 yılında makiye ayırma, daha sonra 1744 sayılı Kanun hükümlerine göre yapılıp 23.11.1982 tarihinde ilân edilerek kesinleşen aplikasyon ve 2. madde uygulaması ile 3302 sayılı Kanun hükümlerine göre yapılıp 17.01.1994 tarihinde ilân edilerek kesinleşen aplikasyon ve 2/B madde uygulaması vardır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye göre, yerinde görülmeyen temyiz itirazlarının reddi ile usûl ve kanuna uygun olan hükmün ONANMASINA, Harçlar Kanununun değişik 13/j maddesi gereğince harç alınmasına yer olmadığına 05/05/2015 gününde oy birliği ile karar verildi.
