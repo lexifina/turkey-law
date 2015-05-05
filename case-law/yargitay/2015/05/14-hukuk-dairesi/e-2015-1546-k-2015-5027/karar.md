@@ -1,0 +1,7 @@
+14. Hukuk Dairesi 2015/1546 E. , 2015/5027 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı vekili tarafından, davalılar aleyhine 06.08.2013 gününde verilen dilekçe ile tapu iptali ve tescil kabul edilmediği takdirde tazminat istenmesi üzerine yapılan muhakeme sonunda; davanın davalılar ... ve ... yönünden reddine, davalı ... yönünden tapu iptali ve tescil talebinin reddine, tazminat talebinin kısmen kabulü ve kısmen reddine dair verilen 04.11.2014 günlü hükmün Yargıtayca duruşmalı olarak incelenmesi davacı vekili tarafından istenilmekle tayin olunan 05.05.2015 günü için yapılan tebligat üzerine temyiz eden davacı vekili Av. ... ile karşı taraftan davalılar ... vekili Av. ... geldiler. Açık duruşmaya başlandı. Süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra gelenlerin sözlü açıklamaları dinlendi. Duruşmanın bittiği bildirildi. İş karara bırakıldı. Bilahare dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+_ K A R A R _
+Yapılan yargılamaya, toplanan delillere ve dosya içeriğine göre, mahkeme kararı ve dayandığı gerekçeler usul ve yasaya uygun bulunduğundan yerinde olmayan temyiz itirazlarının reddiyle hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edene yükletilmesine, 1.100 TL Yargıtay duruşma vekalet ücretinin davacıdan alınarak kendisini vekille temsil ettiren davalı ... 'ne verilmesine, kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere, 05.05.2015 tarihinde oybirliği ile karar verildi.
