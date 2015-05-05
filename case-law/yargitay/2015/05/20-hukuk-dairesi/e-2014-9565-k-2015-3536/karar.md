@@ -1,0 +1,14 @@
+20. Hukuk Dairesi 2014/9565 E. , 2015/3536 K.
+
+"İçtihat Metni"MAHKEMESİ : Beykoz 1. Asliye Hukuk Mahkemesi
+TARİHİ : 03/12/2013
+NUMARASI : 2012/579 - 2013/672
+
+Taraflar arasındaki davadan dolayı yerel mahkemece verilen hüküm davacılar vekili tarafından temyiz edilmekle, duruşma isteminin değerden reddine karar verildikten sonra dosya incelendi gereği düşünüldü:
+K A R A R
+Temyiz incelemesi yapılabilmesi için;
+1) Çiftlik Köyü 1612 ada 6 parsel sayılı taşınmazın bulunduğu yere ilişkin tesis kadastrosu ve kullanım kadastro paftasının orijinilinden çekilmiş fotokopilerinin kadastro müdürlüğünden istenmesi,
+2) Çekişmeli taşınmazın bulunduğu yere ilişkin 3116, 1744, 2896 ve 3302 sayılı kanunlar hükümleri uyarınca yapılıp kesinleşen orman kadastrosu, aplikasyon, 2. madde, 2/B madde uygulamaları ile 4499 ve 3402 sayılı kanunlara 5831 sayılı Kanun ile eklenen Ek- 4. madde uyarınca yapılan düzeltme işlemlerine ilişkin çalışma tutanakları, orman kadastrosu, aplikasyon, orman rejimi dışına çıkarma ve düzeltme haritalarının orijinalinden çekilmiş fotokopi örnekleri, yöreye ait en eski tarihli memleket haritası bulundukları yerlerden getirtildikten sonra dava dosyası raporları hükme dayanak yapılan fen ve orman bilirkişilerine verilerek; eski tarihli orijinal-renkli (renkli fotokopi) memleket haritası, kesinleşen orman kadastrosu, aplikasyon, orman rejimi dışına çıkarma, 4499 ve 3402 sayılı kanunlara 5831 sayılı Kanun ile eklenen Ek- 4. madde uyarınca yapılan düzeltme haritalarının ölçekleri kadastro paftası ölçeğine, yine kadastro paftası ölçeği de bu haritaların ölçeğine bilgisayar ortamında (Net-Cad veya benzeri programlar kullanılarak) çevrildikten sonra, bu haritalar birbiri üzerine ablike edilerek düzenlenecek bu haritalarda komşu ve yakın komşu parsellerin birlikte gösterilmesi,
+3) Yine, değişik açı ve uzaklıklarda olan, en az 4 ya da 5 orman tahdit sınır (OTS) noktası görülecek biçimde, dava konusu taşınmaz ile komşu taşınmazların, memleket haritası, kadastro paftası, ilk orman kadastrosu, aplikasyon, orman rejimi dışına çıkarma, 4499 ve 3402 sayılı kanunlara 5831 sayılı Kanun ile eklenen Ek- 4.madde uyarınca yapılan düzeltme hattına göre konumları orman kadastro haritasındaki sınır noktaları ile kadastro paftası üzerinde ayrı renkli kalemlerle çizilmek ve çekişmeli yerin kuzeyindeki yol ile güneyindeki dereyi de gösterir şekilde kendilerinden müşterek imzalı krokili ek rapor alınıp dosyaya konulması ,
+Ayrıca, dava dosyasının 6100 sayılı Kanunun geçici 3. maddesi atfıyla HUMK'nın 433/3. maddesi ve Hukuk Muhakemeleri Kanunu Yönetmeliğine uygun olarak tarih ve işlem sırasına göre düzenlenip, dizi pusulasına bağlandıktan sonra gönderilmesi gerekmektedir.
+SONUÇ: Değinilen eksiklikler giderilmek üzere, dosyanın yerel mahkemeye gönderilmesine 05/05/2015 günü oy birliği ile karar verildi.
