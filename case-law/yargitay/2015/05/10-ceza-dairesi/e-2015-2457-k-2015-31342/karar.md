@@ -1,0 +1,10 @@
+10. Ceza Dairesi 2015/2457 E. , 2015/31342 K.
+
+"İçtihat Metni"Tebliğname No : 10 - 2015/84813
+Mahkeme : BOĞAZLIYAN Ağır Ceza Mahkemesi
+Karar Tarihi- Numarası : 04/02/2015 - 2014/90 esas ve 2015/13 karar
+Suç : Uyuşturucu madde ticareti yapma
+
+Dosya incelendi.
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ :
+Yargılama sürecindeki işlemlerin kanuna uygun olarak yapıldığı, aşamalarda ileri sürülen iddia ve savunmaların toplanan tüm delillerle birlikte gerekçeli kararda gösterilip tartışıldığı, eylemin sanık tarafından gerçekleştirildiğinin saptandığı, vicdanî kanının dosya içindeki belge ve bilgilerle uyumlu olarak kesin verilere dayandırıldığı, eyleme uyan suç tipi ile yaptırımların doğru biçimde belirlendiği anlaşıldığından; sanık ve müdafiinin yerinde görülmeyen temyiz itirazlarının reddiyle, hükmün ONANMASINA, hükmolunan ceza miktarı ile tutuklu kalınan süre gözönüne alınarak sanık hakkındaki tahliye talebinin reddine, 05.05.2015 tarihinde oybirliğiyle karar verildi.
