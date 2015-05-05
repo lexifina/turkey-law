@@ -1,0 +1,15 @@
+18. Hukuk Dairesi 2015/4843 E. , 2015/7545 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Dava dilekçesinde, dava konusu ... Mahallesi 561 parsel sayılı taşınmazın Kamulaştırma Yasasının 4650 Sayılı Yasayla değişik hükümleri uyarınca, kamulaştırma bedelinin tespiti ve idare adına tescili istenilmiştir. Mahkemece davanın kabulüne karar verilmiş, hükmün temyiz incelemesi taraf vekillerince, incelemenin duruşmalı olarak yapılması ise davalı vekili tarafından yasal süresi içinde verilen temyiz dilekçesi ile istenilmekle taraflara yapılan tebligat üzerine duruşma için tayin olunan günde temyiz edenlerden davalı ve davacı adına gelen olmadı. Dosya eksiklik nedeniyle mahalline geri çevrilmiş olup, bu kez iade edilmekle dosyadaki bütün kağıtlar okunarak, tetkik hakiminin açıklamaları dinlenip, gereği düşünüldü:
+Y A R G I T A Y K A R A R I
+
+Dairenin 09.12.2014 tarihli geri çevirme kararının gereği tam olarak yerine getirilmemiştir.
+Bu nedenle;
+1-Kamulaştırma (değerlendirme) tarihi olan 16.09.2011 gününden önce; dava konusu taşınmazın kesinleşmiş 1/1000 ölçekli uygulama imar planı içinde bulunup bulunmadığı, bu tarih itibariyle kesinleşmiş imar planı içinde olmadığının anlaşılması halinde, belediye veya mücavir alan sınırları içinde olmakla beraber, belediye ve altyapı hizmetlerinden (yol, su, elektrik, çöp toplama, kanalizasyon, aydınlatma vd. gibi) yararlanıp yararlanmadığı, özellikle etrafının meskûn olup olmadığı, taşınmaz belediye nazım imar planı içinde ise ...'nun 17.04.1998 gün ve 1996/3-1998/1 sayılı kararı uyarınca bu plan kapsamına alındığı tarih ve plandaki konumu, hangi amaçla plan kapsamına alındığı, yerleşim merkezlerine uzaklığı, altyapı hizmetlerinden yararlanma ve ulaşım olanakları, kullanma biçimi itibariyle iskan amacına yönelik yapılaşma olasılıkları vs. hususlarının belediye başkanlığından,
+2-Dava konusu ... 561 parsel sayılı taşınmazın 16.09.2011 olan değerlendirme, somut emsal alınarak incelenen 5996 ada 14 ve 12949 ada 12 parsel sayılı taşınmazların sırasıyla 23.02.2010 ve 08.02.2011 olan satış tarihleri itibariyle imar düzenlemesi sonucu oluşmuş imar parselleri olup olmadıkları, imar parseli iseler düzenleme ortaklık payının düşülüp düşülmediğinin, düşülmüş ise oranlarının belediye imar ve şehircilik müdürlüğü ile tapu müdürlüğünden,
+
+3-Bilirkişi kurulunca somut emsal alınarak incelenen ... Mahallesi 5996 ada 14 ve aynı mahalle 12949 ada 12 parsel sayılı taşınmazların bulunduğu cadde ve sokak itibariyle belirlenen 2011 yılındaki emlak vergisine esas asgari m² değerlerinin belediye başkanlığından,
+4-Dava konusu 561 parsel sayılı taşınmaz ile emsal olarak incelenen ... Mahallesi 5996 ada 14 ve 12949 ada 12 parsel sayılı taşınmazların ilk tesisinden itibaren tedavüllü tapu kayıtlarının tapu müdürlüğünden,
+Sorularak alınacak cevap yazıları ve getirtilen belgelerin dosyaya konulmasından ve istenilen hususların yerine getirildiğinin mahkeme hakimince bizzat denetlenmesinden sonra temyiz incelemesi yapılmak üzere iadesi için dosyanın mahkemesine yeniden GERİ ÇEVRİLMESİNE, 05.05.2015 gününde oybirliğiyle karar verildi.
