@@ -1,0 +1,5 @@
+16. Hukuk Dairesi 2014/16672 E. , 2015/5427 K.
+
+"İçtihat Metni"MAHKEMESİ :SULH HUKUK MAHKEMESİ
+
+Dava, Kadastro Kanununu'nun 41. maddesi gereği Kadastro Müdürlüğünün düzeltme kararının iptali istemine ilişkin iken yargılama sırasında davaya katılan ... ; düzeltme işleminin iptali istemi ile birlikte ayrıca çekişmeli taşınmazların orman sayılan kısımlarının tapu kayıtlarının iptali ile orman vasfıyla ... adına tapuya tescilini talep etmiş, mahkemece de kısmen bu yönde hüküm kurulmuştur. Bu halde oluşturulan hükmün içeriği, davada Hazine ve ... taraf olması ve Orman İdaresinin talebi gözetildiğinde somut olayda orman araştırması yapılması zorunlu olmakla, 2797 sayılı Yargıtay Kanunu'nun Geçici 14. maddesi ve Yargıtay Birinci Başkanlık Kurulu'nun 2015/8 sayılı iş bölümü kararı uyarınca temyiz inceleme görevinin Yargıtay 20. Hukuk Dairesine ait bulunması nedeniyle görevli Dairenin belirlenmesi bakımından dosyanın, 6644 sayılı Kanunla değişik 2797 sayılı Yargıtay Kanunu'nun 60/2 maddesi uyarınca Hukuk İş Bölümü İnceleme Kurulu'na GÖNDERİLMESİNE, 05.05.2015 gününde oybirliğiyle karar verildi.
