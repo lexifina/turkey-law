@@ -1,0 +1,7 @@
+19. Hukuk Dairesi 2014/18606 E. , 2015/6584 K.
+
+"İçtihat Metni"Davacı ... vek. Av. ... ile davalı ...Şti. vek. Av. ... aralarındaki itirazın iptali davası hakkında... Asliye Ticaret Mahkemesinden verilen 26.03.2013 gün ve 2013/45 E. - 2013/64 K. Sayılı hükmün davacı vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşuldu.
+- K A R A R -
+
+Dairemizin 06.03.2014 tarihli geri çevirme kararında heyetçe incelenmesine gerek görülen ...Asliye Ticaret Mahkemesi’nin 2011/210 Esas sayılı dava dosyasının eklenerek gönderilmesi istenilmiş olup, mahkemece söz konusu dosya mahkemesinden istenilmiş, ancak verilen cevabi müzekkerede, 18.05.2012 tarihinde verilen yetkisizlik kararı ile dosyanın 15.07.2013 tarihinde ...Hukuk Mahkemeleri Tevzi Bürosuna yollandığı belirtilmiş, bunun üzerine ... Asliye Ticaret Mahkemesine yazılan müzekkereye karşılık söz konusu dosyanın ...Asliye Ticaret Mahkemesi’nin 2014/1107 Esas sayısını aldığı ve dosyanın taranarak ekte gönderildiği belirtilmesine rağmen örneği gönderildiği belirtilmesine rağmen örneği gönderilen evrak dosyanın kapsamı hakkında bir bilgi vermediği ve dosya bu haliyle Dairemize gönderildiği anlaşılmaktadır. Bu durumda Dairemiz geri çevirme kararı gereği tam olarak yerine getirilmemiştir.
+Bu nedenle ... Asliye Ticaret Mahkemesinin 2014/1107 Esas sayılı dosyasının aslının veya onaylı örneğinin celbedilip, gönderilmesi için dosyanın yerel mahkemesine tekrar GERİ ÇEVRİLMESİNE, 05.05.2015 gününde oybirliğiyle karar verildi.
