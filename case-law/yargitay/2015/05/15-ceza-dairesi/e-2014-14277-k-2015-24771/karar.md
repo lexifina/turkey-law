@@ -1,0 +1,10 @@
+15. Ceza Dairesi 2014/14277 E. , 2015/24771 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Mala zarar verme
+HÜKÜM : Beraat
+
+Dosya incelenerek gereği düşünüldü;
+Mala zarar verme suçu başkasının mülkiyetinde bulunan taşınır veya taşınmaz malın kısmen veya tamamen yıkılması, tahrip edilmesi, yok edilmesi, bozulması kullanılamaz hâle getirilmesi veya kirletilmesiyle oluşur. Bu bakımdan,söz konusu suç,seçimlik hareketli bir suçtur. Yıkma,yalnızca taşınmazlar için söz konusudur. Taşınmazın önceki kullanış biçimine uygun olarak bir daha kullanılamaz duruma getirilmesini ifade eder. Yok etme, suça konu şeyin maddî varlığını ortadan kaldırmaktır. Bozma,suça konu şeyin, amacına uygun olarak kullanılması olanağını ortadan kaldırmaktır. Kirletme, başkasının binasının duvarına yazı yazmak, resim yapmak, afiş ve ilân yapıştırmak şeklinde gerçekleştirilmektedir.
+Sanıklardan ...'in... ilçesi... Beldesi'nde dere ıslah çalışmaları yapan... isimli firmanın sahibi, sanık ...'ın da bu firmada kepçe operatörü olarak çalıştığı, dere ıslah çalışmaları esnasında sanıklar tarafından katılana ait taşınmazın içinde bulunan bir adet ceviz ağacının kepçe ile sökülerek zarar verildiği, ayrıca söz konusu taşınmazda bulunan sebze ve meyvelerin şüphelilerin kurduğu beton santralinden dolayı tozlandığı iddia olunan somut olayda; gerçeğin kuşkuya yer bırakmayacak şekilde tespiti bakımından, 13/09/2012 tarihli Jandarma tarafından olay yeri tespit tutanağında "katılana ait bir adet ceviz ağacının kanal ıslah çalışmaları sırasında kepçe ile köklendiği" yazılı olmasına karşın, tutanak mümzileri dinlenilmeden, sanıkların kastının tespiti bakımından mahkeme tarafından olay mahallinde keşif yapılmadan sanıkların kasıtları olmadığının kabulü ile eksik inceleme ve araştırma ile yazılı şekilde beraatlerine karar verilmesi,
+Bozmayı gerektirmiş, katılanın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, 05/05/2015 tarihinde oybirliği ile karar verildi.
