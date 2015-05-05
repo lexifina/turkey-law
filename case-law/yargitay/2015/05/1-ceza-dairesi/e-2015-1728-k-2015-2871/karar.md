@@ -1,0 +1,6 @@
+1. Ceza Dairesi 2015/1728 E. , 2015/2871 K.
+
+"İçtihat Metni"SUÇ : Kasten öldürmeye teşebbüs
+
+1- Oluşa ve tüm dosya kapsamına göre; sanığın tabanca ile ateş ederek ince barsak laserasyonuna, yaşamsal tehlike geçirmesine neden olacak şekilde mağduru yaralayarak öldürmeye teşebbüs ettiği olayda; TCK.nun 35. maddesi ile uygulama yapılırken, meydana gelen zararın ağırlığı dikkate alınarak, 9-15 yıl aralığında makul bir ceza tayin edilmesi gerekirken, sadece hiç isabet olmayan olaylarda uygulama imkanı bulunan şekilde alt sınırdan ceza tayini, CMUK’nun 326/son maddesinin uygulanmış olması ve karşı temyiz bulunmaması nedeniyle bozma nedeni yapılmamıştır.
+2- Toplanan deliller karar yerinde incelenip, sanığın mağdur ... kasten öldürmeye teşebbüs suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suç niteliği tayin, takdire ilişen cezayı azaltıcı sebebin niteliği takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre bozmaya uyularak verilen hükümde eleştiri nedeni dışında isabetsizlik görülmemiş olduğundan, sanık müdafiinin kararın usul ve yasaya aykırı olduğuna vesaireye yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle, hükmün tebliğnamedeki düşünce gibi ONANMASINA, 05/05/2015 gününde oybirliği ile karar verildi.
