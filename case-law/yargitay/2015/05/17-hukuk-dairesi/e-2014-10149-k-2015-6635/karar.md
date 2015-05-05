@@ -1,0 +1,12 @@
+17. Hukuk Dairesi 2014/10149 E. , 2015/6635 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki tasarrufun iptali davasının yapılan yargılaması sonunda verilen hükmün duruşmalı olarak temyizen tetkiki davalı ... vekilince istenmiş olmakla duruşma için tayin edilen 05.05.2015 Salı günü davacı vekili Av. .. ile davalı ... vekili Av. ... geldiler. Diğer davalı tarafından gelen olmadı. Temyiz dilekçesinin süresi içinde verildiği anlaşıldıktan ve hazır bulunan taraf vekilleri dinlendikten sonra dosya incelendi, gereği düşünüldü.
+
+-K A R A R-
+
+Somut olayda davacı alacaklı tarafından dosyaya kesin aciz belgesi ibraz edilmemiş ise de borçlu davalının adresinde değişik zamanlarda yapılan haciz işlemleri sonucu tutulan haciz tutanakları, borçlu davalıya ait olup haciz konulan taşınmazlar yönünden yapılan kıymet takdirine ilişkin olarak verilen bilirkişi raporları ile bu taşınmazlar üzerinde davacının haczinden önce gelen çok sayıda haciz bulunması nedeniyle davacının alacağını karşılamayacağının anlaşılmasına, icra takip dosyasında değişik kişi ve kurumlara yazılan yazılara verilen cevaplardan ve tüm dosya kapsamından borçlu davalının mal varlığının borcuna yetmediğinin anlaşılması nedeniyle dosyadaki haciz tutanaklarının İİK.nın 105. maddesi uyarınca geçici aciz belgesi yerine geçtiğinin kabulü ile dava şartının gerçekleştiği düşünülerek tarafların delillerinin toplandıktan sonra hasıl olacak sonuca göre bir karar verilmesi gerekirken yazılı olduğu üzere davanın reddine karar verilmiş olması doğru bulunmamıştır.
+
+Mahkemece, bozmaya uyularak yapılan yargılama sonunda davanın kabulüne karar verilmiş hüküm davalı ... vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına, dava konusu ipoteğin, borçlunun teminat göstermeği evvelce taahhüt etmiş olduğu haller müstesna olmak üzere borçlu tarafından mevcut bir borcu temin için yapılan rehinler kapsamında olmasına ve kararda yazılı diğer gerekçelere göre davalı ... vekilinin temyiz itirazlarının reddi ile usul ve yasaya uygun bulunan hükmün ONANMASINA, 1.100,00 TL vekalet ücretinin davalı ... Arpacığlu'ndan alınarak duruşmada vekille temsil olunan davacıya verilmesine ve aşağıda dökümü yazılı 5.123,25 TL kalan onama harcının temyiz eden davalı ...'ndan alınmasına, 05/05/2015 tarihinde karar düzeltme yolu açık olmak üzere oybirliğiyle karar verildi.
