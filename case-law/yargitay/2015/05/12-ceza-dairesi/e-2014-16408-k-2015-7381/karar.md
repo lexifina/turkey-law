@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2014/16408 E. , 2015/7381 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç :Taksirle yaralama
+Hüküm :TCK'nın 89/4, 62/1, 50/1-a, 52/2-4. maddeleri gereğince mahkumiyet.
+
+Taksirle yaralama suçundan sanığın mahkûmiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Taksirle yaralama suçundan ... Asliye Ceza Mahkemesi’nin 28.02.2012 tarih ve 2011/284 esas - 2012/74 karar sayılı, 30/03/2012 tarihinde kesinleşmiş bulunan ilamı ile hakkında hükmün açıklanmasının geri bırakılması kararı verilip, 5 yıl denetim süresi belirlenen sanığın denetim süresi içinde işlediği kasıtlı suç nedeniyle ... Sulh Ceza Mahkemesi’nin 25/12/2013 tarih ve 2013/840 E. 2013/1808 K sayılı ilamı ile kasten basit yaralama suçundan mahkumiyetine karar verildiği ve bu hükmün 25/12/2013 tarihinde kesinleştiği, CMK’nın 231/11. maddesi gereğince yapılan ihbar üzerine duruşma açılarak önceki hükmün açıklanması ile yetinilmesi gerekirken, 5271 sayılı CMK'nın 231. maddesinin 11. fıkrası uyarınca ancak, kendisine yüklenen yükümlülükleri yerine getiremeyen sanık hakkında durumu değerlendirilerek, kısmi infaz veya koşulların varlığı halinde TCK'nın 50 ve 51. maddelerinin uygulanması suretiyle yeni bir mahkumiyet hükmü kurulabileceği gözetilmeksizin, yeniden suç işleyen sanık hakkında kurulan hükümdeki hapis cezasının, adli para cezasına çevrilmesi, aleyhe temyiz bulunmadığından bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın hakkında erteleme kararı verilmesi gerektiğine ilişkin temyiz itirazlarının reddiyle, hükmün isteme uygun olarak ONANMASINA, 05/05/2015 tarihinde oybirliğiyle karar verildi.
