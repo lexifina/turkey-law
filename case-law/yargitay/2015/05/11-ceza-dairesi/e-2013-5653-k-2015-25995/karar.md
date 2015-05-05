@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2013/5653 E. , 2015/25995 K.
+
+"İçtihat Metni"MAHKEMESİ : Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : Mahkumiyet
+
+Yokluğunda verilen hükmün, sanığın sorgusunda beyan ettiği adresine 7201 sayılı Tebligat Kanunu'nun 35. maddesi uyarınca 27.09.2007 tarihinde yapılan tebliğ işleminin, daha önce adli mercilerce bu adrese usulüne uygun bir tebligat yapılmamış olması ve bu adresin işlem tarihi itibari ile aynı Kanunun 35/son maddesi kapsamında sayılan adreslerden bulunmaması karşısında geçersiz olduğu cihetle; öğrenme üzerine vaki temyiz isteminin süresinde kabulü ile gereği görüşüldü:
+5237 sayılı Türk Ceza Kanununun 7 ve 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükmü karşısında; sanığa yüklenen “resmi belgede sahtecilik” suçunun, 5237 sayılı TCK'nun 204/1. maddesindeki cezasının miktarına göre tabi olduğu, aynı Kanunun 66/1-e maddesinde öngörülen asli dava zamanaşımının, kesici son işlem olan 30.04.2007 tarihli hükümden inceleme tarihine kadar gerçekleştiği anlaşılmış, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılama yapılmasını gerektirmeyen bu hususta aynı Kanunun 322. maddesinde öngörülen yetkiye dayanılarak karar verilmesi mümkün olduğundan, sanık hakkındaki kamu davasının, gerçekleşen zamanaşımı nedeniyle 5237 sayılı TCK’nun 66/1-e ve 5271 sayılı CMK’nun 223/8. maddeleri uyarınca DÜŞÜRÜLMESİNE, 05.05.2015 gününde oybirliğiyle karar verildi.
