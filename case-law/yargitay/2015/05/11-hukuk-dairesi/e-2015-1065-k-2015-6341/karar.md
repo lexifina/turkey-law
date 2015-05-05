@@ -1,0 +1,13 @@
+11. Hukuk Dairesi 2015/1065 E. , 2015/6341 K.
+
+"İçtihat Metni"MAHKEMESİ : MALATYA 4. ASLİYE HUKUK MAHKEMESİ
+TARİHİ : 06/03/2013
+NUMARASI : 2011/461-2013/87
+
+Taraflar arasında görülen davada Malatya 4. Asliye Hukuk Mahkemesi’nce verilen 06/03/2013 gün ve 2011/461-2013/87 sayılı kararı bozan Daire’nin 17/10/2014 gün ve 2013/11988-2014/15922 sayılı kararı aleyhinde davalı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği görüşülüp düşünüldü:
+Davacı vekili, davacının M. İli, M. ilçesi, U. Köyü, ... parselde kayıtlı bulunan yetişmiş kayısı bahçesini davalıya sigorta ettirildiğini, taşınmaz üzerinde bulunan kaysı ağaçlarının 17-18-19 Mart 2010 tarihinde meydana gelen don olayından dolayı büyük zarara uğradığını, Malatya 1.Sulh Hukuk Mahkemesi'nin 2010/180 D.İş sayılı dosyası ile delil tespiti yaptırdıklarını, meyvede hasar tespit edildiğini ileri sürerek, 46.800 TL'nin olay tarihinden itibaren işleyecek reeskont faizi ile birlikte davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
+Davalı vekili, yapılan tespit sonucu aldırılan bilirkişi raporunun gerçeği yansıtmadığını, hesaplamaların hatalı olduğunu, hasarın ağaçların çiçeklenme döneminde meydana geldiğini, bu durumun sigorta poliçesi teminatı kapsamı dışında kaldığını belirterek açılan davanın reddine karar verilmesini istemiştir.
+Mahkemece, don olayının ağaçların meyveye döndüğü dönemde meydana geldiği ve meydana gelen zararın sigorta poliçesi teminatı kapsamında kaldığı, zararın 37.992 TL olduğu gerekçesiyle davanın kısmen kabulü ile 37,992 TL'nin dava tarihinden itibaren işleyecek reeskont faizi ile birlikte davalıdan tahsiline, fazlaya dair istemin reddine dair verilen karar davalı vekili tarafından temyizi üzerine Dairemizin 17/10/2014 tarihli kararı ile bozulmuştur.
+Davalı vekili karar düzeltme isteminde bulunmuştur.
+Yargıtay ilamında benimsenen gerektirici sebeplere göre, davalı vekilinin HUMK’nın 440. maddesinde sayılan hallerden hiçbirini ihtiva etmeyen karar düzeltme isteğinin reddi gerekir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davalı vekilinin karar düzeltme isteğinin HUMK’nın 442. maddesi gereğince REDDİNE, aşağıda yazılı bakiye 05,20 TL karar düzeltme harcının ve 3506 sayılı Yasa ile değiştirilen HUMK'nın 442/3. maddesi hükmü uyarınca takdiren 251,00 TL para cezasının karar düzeltilmesini isteyenden alınarak hazineye gelir kaydedilmesine, 05.05.2015 tarihinde oybirliğiyle karar verildi.
