@@ -1,0 +1,9 @@
+13. Ceza Dairesi 2014/38089 E. , 2015/8401 K.
+
+"İçtihat Metni" KANUN YARARINA BOZMA
+
+Hırsızlık ve mala zarar verme suçlarından sanık ...’ın 5237 sayılı TCK'nın 142/1-b, 143, 62 maddeleri gereğince 2 yıl 2 ay 20 gün hapis ve 151/1, 62. maddeleri gereğince 3 ay 10 gün hapis cezası ile cezalandırılmasına, Bursa 2. Çocuk Mahkemesinin 21.06.2011 tarih ve 2010/710 esas, 2011/491 sayılı ilâmı tekerrüre esas teşkil ettiğinden cezasının, TCK'nın 58/6. maddesi gereğince mükerrirlere özgü infaz rejimine göre çektirilmesine dair, Kula Asliye Ceza Mahkemesinin 17.07.2013 tarih ve 2012/293 esas, 2013/238 karar sayılı kararına karşı, Adalet Bakanlığı'nın 24.11.2014 gün ve 94660652-105-45-10602-2014-20748/70494 sayılı yazısı ile kanun yararına bozma ihbarında bulunulduğundan Yargıtay Cumhuriyet Başsavcılığı'nın 27.03.2015 gün ve 2014/391859 sayılı ihbarnamesiyle Dairemize gönderildiği,
+MEZKUR İHBARNAMEDE;
+Dosya kapsamına göre; Adli sicil kaydına göre onsekiz yaşını tamamladıktan sonra tekerrüre esas bir mahkûmiyeti bulunmayan sanığın cezasının Çocuk Mahkemesinin 21.06.2011 tarih ve 2010/710 esas, 2011/491 karar sayılı ilâmı nedeniyle mükerrirlere özgü infaz rejimine göre çektirilmesine karar verilmesinde isabet görülmediğinden anılan kararın bozulması gerektiğinin ihbar olunduğu, anlaşılmıştır.
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ:
+Kanun yararına bozma istemine dayanan Yargıtay Cumhuriyet Başsavcılığının ihbar yazısı yerinde görüldüğünden istemin kabulü ile hırsızlık ve mala zarar verme suçlarından sanık ... hakkında verilen ve kesinleşen Kula Asliye Ceza Mahkemesinin 17.07.2013 tarih ve 2012/293 esas, 2013/238 karar sayılı hükmün, 5271 sayılı CMK'nın 309. maddesinin 4. fıkrasının (d) bendi gereğince BOZULMASINA, 5237 sayılı TCK'nın 58/6 ve 5275 sayılı CGTİHK’nın 108/4. maddelerinin uygulanmasına ilişkin paragrafların hüküm fıkrasından çıkartılmasına, hükmün diğer kısımlarının aynen muhafazasına, 05.05.2015 tarihinde oybirliğiyle karar verildi.
