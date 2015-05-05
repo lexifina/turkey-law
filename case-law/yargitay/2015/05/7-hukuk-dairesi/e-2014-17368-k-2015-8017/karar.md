@@ -1,0 +1,15 @@
+7. Hukuk Dairesi 2014/17368 E. , 2015/8017 K.
+
+"İçtihat Metni"Mahkemesi : Mersin 5. İş Mahkemesi
+Tarihi : 08/07/2014
+Numarası : 2013/505-2014/231
+
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi taraf vekillerince istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+1.Dosyadaki yazılara, hükmün Dairemizce de benimsenmiş bulunan yasal ve hukuksal gerekçeleriyle dayandığı maddi delillere ve özellikle bu delillerin takdirinde bir isabetsizlik görülmemesine göre davacının tüm, davalının aşağıdaki bentlerin kapsamı dışında kalan temyiz itirazlarının reddine.
+2.Davacı vekili, mevsimlik işçilik döneminde geçen çalışmalarının derece ve kademesinde dikkate alınmaması nedeniyle derece kademe tespiti ile ücret farkı, akti ilave tediye farkı, yasal ilave tediye farkı ve yıllık alacaklarının tahsilini talep etmiştir.
+Davalı davanın reddine karar verilmesini istemiştir.
+Mahkemece davanın kısmen kabulüne karar verilmiştir.
+6772 sayılı Yasa’dan kaynaklanan ilave tediye alacağına dava belirsiz alacak davası olarak açıldığından talepte gözetilerek dava tarihinden itibaren yasal faiz oranını aşmamak üzere en yüksek banka mevduat faizi yerine Bakanlar Kurulu’nca belirlenen tarihlerden itibaren doğrudan yasal faize hükmedilmesi hatalıdır.
+3.Yıllık izin ücreti alacağı bakımından hükme esas alınan bilirkişi raporunda, davacı işçinin hak kazandığı brüt yıllık izin ücreti alacağından, damga ve gelir vergisi kesintilerinin yapılmasıyla yetinilerek, alacağın net miktarı tespit edilmiştir.
+Gerek 506 sayılı Sosyal Sigortalar Kanunu'nun mülga 77. maddesi, gerekse 5510 sayılı Sosyal Sigortalar ve Genel Sağlık Sigortası Kanunu'nun 80. maddesi uygulamasında (b) bendinde sayılan “Ayni yardımlar ve ölüm, doğum ve evlenme yardımları, görev yollukları, seyyar görev tazminatı, kıdem tazminatı, iş sonu tazminatı veya kıdem tazminatı mahiyetindeki toplu ödeme, keşif ücreti, ihbar ve kasa tazminatları ile Kurumca tutarları yıllar itibarıyla belirlenecek yemek, çocuk ve aile zamları, işverenler tarafından sigortalılar için özel sağlık sigortalarına ve bireysel emeklilik sistemine ödenen ve aylık toplamı asgari ücretin % 30’unu geçmeyen özel sağlık sigortası primi ve bireysel emeklilik katkı payları tutarları, prime esas kazanca tabi tutulmaz.” ücretler sigorta priminden muaf olup, (c) bendine göre “c) (b) bendinde belirtilen istisnalar dışında her ne adla yapılırsa yapılsın tüm ödemeler ile ayni yardım yerine geçmek üzere yapılan nakdi ödemeler prime esas kazanca tabi tutulur. Diğer kanunlardaki prime tabi tutulmaması gerektiğine dair muafiyet ve istisnalar bu Kanunun uygulanmasında dikkate alınmaz.” düzenlemesi yer almakla yıllık izin istisna kapsamında kalmadığından prime esas kazançlar içerisinde olup sadece gelir ve damga vergisi kesilerek alacağın net tutarının belirlenmesi hatalıdır.
+SONUÇ: Temyiz olunan kararın, yukarıda yazılı nedenlerle BOZULMASINA, aşağıda yazılı temyiz harcının davacıya yükletilmesine, peşin alınan temyiz harcının istek halinde davalıya iadesine, 05/05/2015 gününde oybirliğiyle karar verildi.
