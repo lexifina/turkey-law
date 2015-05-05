@@ -1,0 +1,11 @@
+1. Ceza Dairesi 2014/5827 E. , 2015/2891 K.
+
+"İçtihat Metni"SUÇ : Çocuğu veya beden veya ruh bakımından kendini savunamayacak kişiyi öldürme, kasten öldürmeye azmettirme, 6136 sayılı Yasaya aykırılık, tehdit.
+
+Toplanan deliller karar yerinde incelenip, sanık...'un maktüller .. ve ..’ı kasten öldürme, mağdur .. silahla tehdit ve 6136 sayılı Yasaya aykırılık suçlarının sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suç vasıfları tayin edilmiş, takdiri indirim sebebinin bulunmadığı takdir kılınmış, savunması inandırıcı gerekçelerle değerlendirilerek reddedilmiş,
+
+sanık ....'un maktüller .. ve .. kasten öldürme suçuna azmettirmeden elde edilen delillerin hükümlülüğe yeter nitelik ve derecede bulunmadığı gerekçeleri gösterilerek mahkemece kabul ve takdir kılınmış, incelenen dosyaya göre verilen hükümlerde bozma nedeni dışında bir isabetsizlik görülmemiş olduğundan, sanık .. müdafiinin TCK'nun 25 ve 28. maddelerinin tartışılmadığına, haksız tahrikin varlığına, takdiri indirimin uygulanması gerektiğine, katılan vekilinin sanık İsmail yönünden suçların tasarlayarak işlendiğine, sanık .. yönünden suçların sübutuna yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle,
+A- Sanık .. hakkında mağdur ..’yi silahla tehdit ve 6136 sayılı Yasaya aykırılık suçları ile sanık ...'un maktüller .. ve .. kasten öldürme suçuna azmettirmeden kurulan hükümlerin tebliğnamedeki düşünceye uygun olarak (ONANMASINA),
+B- Sanık ...'un maktüller .. ve .. kasten öldürme suçlarından kurulan hükümler yönünden yapılan incelemede,
+Maktül .. 23.01.1996 doğumlu olmasına rağmen 19.02.1997 tarihinde, maktül ... ise 15.10.1994 doğumlu olmasına rağmen 19.02.1997 tarihinde nüfusta tescil edildiği anlaşılmakla; maktüllere ait doğum tutanakları ve dayanaklarının getirtilmesi, resmi bir kurumda doğup doğmadıklarının araştırılması, doğmamışlar iseler yaşlarına ilişkin olarak gerekli deliller toplanarak İstanbul Adli Tıp Kurumundan rapor aldırıldıktan sonra sanığın hukuki durumunun tayin ve takdiri gerekirken yazılı şekilde eksik incelemeyle hükümler kurulması,
+Yasaya aykırı olup, sanık müdafiinin temyiz itirazları bu itibarla yerinde görüldüğünden, hükümlerin tebliğnamedeki düşünceye aykırı olarak BOZULMASINA, 05/05/2015 gününde oybirliği ile karar verildi.
