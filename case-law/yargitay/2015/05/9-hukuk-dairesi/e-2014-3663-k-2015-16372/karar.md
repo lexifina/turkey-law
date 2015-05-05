@@ -1,0 +1,28 @@
+9. Hukuk Dairesi 2014/3663 E. , 2015/16372 K.
+
+"İçtihat Metni"MAHKEMESİ : İŞ MAHKEMESİ
+DAVA : Taraflar arasındaki, kıdem tazminatı ile ikramiye alacağı, fazla mesai ücreti ile izin ücreti alacaklarının ödetilmesi davasının yapılan yargılaması sonunda; ilamda yazılı nedenlerle gerçekleşen miktarın faiziyle birlikte davalıdan alınarak davacıya verilmesine ilişkin hüküm süresi içinde duruşmalı olarak temyizen incelenmesi davalı avukatınca istenilmesi üzerine dosya incelenerek işin duruşmaya tabi olduğu anlaşılmış ve duruşma için 05.05.2015 Salı günü tayin edilerek taraflara çağrı kağıdı gönderilmişti. Duruşma günü davalı adına Avukat . .. ile karşı taraf adına Avukat .. .. geldiler. Duruşmaya başlanarak hazır bulunan avukatların sözlü açıklamaları dinlendikten sonra duruşmaya son verilerek Tetkik Hakimi tarafından düzenlenen rapor sunuldu, dosya incelendi gereği konuşulup düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+A) Davacı İsteminin Özeti:
+Davacı, ilaç üretimi yapan işyerinde üretim bölümünde çalıştığını, iş sözleşmesinin işverence haksız feshedildiğini ileri sürerek, kıdem tazminatı ile fazla çalışma, ikramiye ve ödenmeyen ücret alacaklarını istemiştir.
+B) Davalı Cevabının Özeti:
+Davalı, davacının ilaç tartım işini yaptığını ve fazla çalışmasının olmadığını savunarak, davanın reddini istemiştir.
+C) Yerel Mahkeme Kararının Özeti:
+Mahkemece, toplanan kanıtlar ve bilirkişi raporuna dayanılarak, davacının fazla çalışma yaptığı ve ikramiye alacaklarının ödenmediği gerekçesi ile davanın kısmen kabulüne karar verilmiştir.
+D) Temyiz:
+Kararı davalı, fazla çalışma açısından beyanına değer verilen tanıkların bu tanıklıkları dolayısıyla ceza davasında yalancı tanıklıktan yargılandıkları ve beyanlarının dikkate alınmayacağı gerekçesi ile temyiz etmiştir.
+E) Gerekçe:
+1- Dosyadaki yazılara toplanan delillerle kararın dayandığı kanuni gerektirici sebeplere göre, davalının aşağıdaki bendin kapsamı dışında kalan diğer temyiz itirazlarının reddine,
+2- Davacı işçinin fazla çalışma yapıp yapmadığı konusunda taraflar arasında uyuşmazlık bulunmaktadır.
+Fazla çalışma yaptığını iddia eden işçi bu iddiasını ispatla yükümlüdür. Ücret bordrolarına ilişkin kurallar burada da geçerlidir. İşçinin imzasını taşıyan bordro sahteliği ispat edilinceye kadar kesin delil niteliğindedir. Bir başka anlatımla bordronun sahteliği ileri sürülüp kanıtlanmadıkça, imzalı bordroda görünen fazla çalışma alacağının ödendiği varsayılır.
+Fazla çalışmanın ispatı konusunda işyeri kayıtları, özellikle işyerine giriş çıkışı gösteren belgeler, işyeri iç yazışmaları delil niteliğindedir. Ancak, fazla çalışmanın yazılı belgelerle kanıtlanamaması durumunda tarafların, tanık beyanları ile sonuca gidilmesi gerekir. Bunun dışında herkesçe bilinen genel bazı vakıalar da bu noktada göz önüne alınabilir. İşçinin fiilen yaptığı işin niteliği ve yoğunluğuna göre de fazla çalışma olup olmadığı araştırılmalıdır.
+İmzalı ücret bordrolarında fazla çalışma ücreti ödendiği anlaşılıyorsa, işçi tarafından gerçekte daha fazla çalışma yaptığının ileri sürülmesi mümkün değildir. Ancak, işçinin fazla çalışma alacağının daha fazla olduğu yönündeki ihtirazi kaydının bulunması halinde, bordroda görünenden daha fazla çalışmanın ispatı her türlü delille yapılabilir. Bordroların imzalı ve ihtirazi kayıtsız olması durumunda, işçinin bordroda belirtilenden daha fazla çalışmayı yazılı belge ile kanıtlaması gerekir. İşçiye bordro imzalatılmadığı halde, fazla çalışma ücreti tahakkuklarını da içeren her ay değişik miktarlarda ücret ödemelerinin banka kanalıyla yapılması durumunda, ihtirazi kayıt ileri sürülmemiş olması, ödenenin üzerinde fazla çalışma yapıldığının yazılı delille ispatlanması gerektiği sonucunu doğurmaktadır.
+İş hukukunda çalışma olgusunu, bu kapsamda fazla mesai yaptığını, tatillerde çalıştığını iddia eden işçi, karşılığı ücretin ödendiğini de işveren kanıtlamalıdır.
+Fazla ve tatillerde çalışma her türlü delille kanıtlanabilir. Fazla çalışmanın ispatı konusunda işyeri kayıtları, özellikle işyerine giriş çıkışı gösteren belgeler, işyeri iç yazışmaları, delil niteliğindedir.
+İşçinin çalışma olgusunun tespitinde işyerinde veya komşu işyerinde çalışanların tanıklığı önemli olduğu gibi tanık olarak dinlenecek kişinin tanıklığına güveni etkileyebilecek bir durumun olup olmadığı da araştırılmalıdır.
+Diğer taraftan 6100 HMK.’un tanıkla ilgili hükümleri incelendiğinde, 250. Maddesinde “Tanığın davada yararı bulunmak gibi tanıklığının doğruluğu konusunda kuşkuyu gerektiren sebepler varsa, bunu iki taraftan biri iddia ve ispat edebilir” ve 254. Maddesinde ise “Dinleme sırasında öncelikle tanıktan adı, soyadı, doğum tarihi, mesleği, adresi, taraflarla akrabalığının veya başka bir yakınlığının bulunup bulunmadığı, tanıklığına duyulacak güveni etkileyebilecek bir durumu olup olmadığı sorulur” kurallarına yer verilmiştir.
+Somut olayda, davacı fazla mesai yaptığını ileri sürmüş, mahkemece isteğin kabulüne karar verilmiştir. Ancak fazla mesai ücret alacağı konusunda hakkında ceza davası bulunan tanıkların beyanına göre hüküm kurulmuştur. Tanıklığa güveni etkileyecek bir durum sözkonusu olduğundan, açılan ceza davası sonucu bekletici mesele yapılmalı, gerekirse davalı işyerinin tüm dönem kayıtları incelenerek davacının fazla mesai yapıp yapmadığı saptanmalı, davacının çalışma süresi içinde fazla çalışma yapıp yapmadığı kesin olarak saptanıp, sonucuna göre karar verilmelidir. Eksik inceleme ile karar verilmesi hatalıdır.
+F) Sonuç:
+Temyiz olunan kararın yukarıda yazılı sebepten BOZULMASINA, davalı yararına takdir edilen 1.100.00 TL. duruşma avukatlık parasının karşı tarafa yükletilmesine, peşin alınan temyiz harcının istek halinde ilgiliye iadesine, 05.05.2015 gününde oybirliği ile karar verildi.
