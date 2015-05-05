@@ -1,0 +1,10 @@
+4. Hukuk Dairesi 2014/9186 E. , 2015/5520 K.
+
+"İçtihat Metni"MAHKEMESİ : Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalı ... aleyhine 15/10/2004 gününde verilen dilekçe ile tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne dair verilen 01/10/2013 günlü kararın Yargıtay’ca incelenmesi davalı vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+1- Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre davalının aşağıdaki bendin kapsamı dışında kalan temyiz itirazları reddedilmelidir.
+2- Davalının diğer temyiz itirazına gelince;
+Dava haksız fiilden kaynaklanan maddi ve manevi tazminat istemine ilişkindir. Mahkemece, davanın kısmen kabulüne karar verilmiş; hüküm, davalı vekili tarafından temyiz edilmiştir.
+Davacı, dava dilekçesinde hükmedilecek tazminata dava tarihinden itibaren yasal faiz yürütülmesi isteminde bulunmuştur. Mahkemece, gerekçe de gösterilmeksizin olay tarihinden itibaren yasal faiz yürütülmesine karar verilmiştir. HUMK 74. maddesi (HMK 26) göre Hâkim, tarafların talep sonuçlarıyla bağlıdır; ondan fazlasına veya başka bir şeye karar veremez. Bu kapsamda dava tarihi yerine olay tarihinden faize hükmedilmesi usul ve yasaya aykırıdır. Ne var ki, düşülen bu yanılgının giderilmesi yeniden yargılama yapılmasını da gerektirmediğinden; hükmün, HUMK’nun 438. maddesi uyarınca düzeltilerek onanması gerekmiştir.
+SONUÇ: Temyiz edilen kararın, yukarıda (2) no'lu bentte gösterilen nedenle hüküm bölümünün 1 ve 2. bendinde yer alan “06/07/2004 Tarihinden” ifadesinin çıkarılarak yerine "15/10/2004 dava tarihinden" ifadesinin yazılmasına; davalının öteki temyiz itirazlarının (1) no'lu bentteki nedenlerle reddiyle kararın düzeltilmiş bu biçiminin ONANMASINA ve peşin alınan harcın istek halinde geri verilmesine 05/05/2015 gününde oybirliğiyle karar verildi.
