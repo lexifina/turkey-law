@@ -1,0 +1,12 @@
+15. Ceza Dairesi 2015/7469 E. , 2015/24845 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Kamu malına zarar verme
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+Mala zarar verme suçu başkasının mülkiyetinde bulunan taşınır veya taşınmaz malın kısmen veya tamamen yıkılması, tahrip edilmesi, yok edilmesi, bozulması kullanılamaz hâle getirilmesi veya kirletilmesiyle oluşur. Bu bakımdan, söz konusu suç, seçimlik hareketli bir suçtur. Yıkma, yalnızca taşınmazlar için söz konusudur. Taşınmazın önceki kullanış biçimine uygun olarak bir daha kullanılamaz duruma getirilmesini ifade eder. Yok etme, suça konu şeyin maddî varlığını ortadan kaldırmaktır. Bozma, suça konu şeyin, amacına uygun olarak kullanılması olanağını ortadan kaldırmaktır. Kirletme, başkasının binasının duvarına yazı yazmak, resim yapmak, afiş ve ilân yapıştırmak şeklinde gerçekleştirilmektedir.
+Somut olayda; sanığın, kalmakta olduğu ceza infaz kurumundaki hücre kapısının camını kırması şeklindeki eyleminin, kamu malına zarar verme suçunu oluşturduğuna dair mahkemenin kabulünde bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, yerinde görülmeyen diğer temyiz itirazlarının reddine, ancak;
+Sanığın adli sicil kaydında yer alan ... Ağır Ceza Mahkemesinin 10.10.2007 tarih ve 2007/14-2007/261 E-K sayılı karar sayılı ilamının tekerrüre esas alınması gerektiği gözetilmeyerek, temyiz dışı ...’a ait olan ilamın esas alınarak yazılı şekilde karar verilmesi,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün bu nedenlerle, 5320 sayılı Kanun’un 8/1. maddesine istinaden uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, ancak yeniden duruşma yapılmasını gerektirmeyen bu hususun aynı kanunun 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, kazanılmış hak nedeniyle tekerrüre esas alınan ceza miktarının mahkemece hatalı olarak tekerrüre esas alınan ilamdaki ceza miktarından fazla olmaması kaydıyla, hüküm fıkrasından tekerrür hükümlerinin uygulandığı 2-e bendindeki ibarenin çıkarılarak yerine “sanığın adli sicil kaydında yer alan ... Ağır Ceza Mahkemesi’nin 10.10.2007 tarih ve 2007/145-261 E-K sayılı mahkumiyet kararı nedeniyle, sanığa verilen cezanın mükerrirlere özgü infaz rejimine göre çektirilmesine" denilmesi suretiyle hükmün DÜZELTİLEREK ONANMASINA, 05.05.2015 tarihinde oybirliğiyle karar verildi.
