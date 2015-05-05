@@ -1,0 +1,8 @@
+14. Hukuk Dairesi 2015/1458 E. , 2015/5022 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+Davacı vekili tarafından, davalı aleyhine 27.06.2002 gününde verilen dilekçe ile müdahalenin men'i ve tazminat istenmesi üzerine yapılan muhakeme sonunda; davanın reddine dair verilen 15.07.2014 günlü hükmün Yargıtayca, duruşmalı olarak incelenmesi davacı vekili tarafından istenilmekle, tayin olunan 05.05.2015 günü için yapılan tebligat üzerine temyiz eden davacı asil ve vekili Av. ... ile karşı taraftan davalı vekili Av. ... geldiler. Başka gelen olmadı. Açık duruşmaya başlandı. Eski hale getirme talepli temyiz dilekçesinin kabulüne karar verildikten sonra gelen tarafların sözlü açıklamaları dinlendi. Duruşmanın bittiği bildirildi. İş karara bırakıldı. Bilahare dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+
+K A R A R
+1-... 'nün 20.09.2006 tarihli yazısında; davacıya tahsis edilen ağaçlandırma sahasının 40.000 m2 kısımla sınırlandırılarak uygulama projesinin buna göre revize edilmesinin ve ağaçlandırma izninin 40.000 m2 yüzölçümlü kısmı üzerinde devam ettirilmesinin uygun görüldüğü belirtilmiş ise de bu işlemin ..., ... tarafından onaylanıp onaylanmadığının tespitine dayanak alınan karar vs. belgelerin ... ve ...'nden sorulup getirtilmesi,
+2-Davacı adına tahsis edilen 100 dekarlık uygulama proje alanının 60 dekarlık kısmının ... Özel Kuvvetler Komutanlığı'na tahsis edilip edilmediği, tahsis edilmiş ise buna ilişkin belgelerin, haritaların ... getirtilmesi ve Dairemize gönderilmesi için dosyanın MAHALLİNE İADESİNE, 05.05.2015 tarihinde oybirliği ile karar verildi.
