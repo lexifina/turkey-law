@@ -1,0 +1,10 @@
+23. Ceza Dairesi 2015/738 E. , 2015/1226 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Nitelikli dolandırıcılık, resmi belgede sahtecilik, özel belgede sahtecilik
+HÜKÜM : Beraat
+
+Dosya incelenerek gereği düşünüldü:
+Her ne kadar gerekçeli kararda suç adı olarak nitelikli dolandırıcılık ve özel belgede sahtecilik suçları belirtilmemiş ise de bu eksikliğin mahallinde düzeltilmesi mümkün görülmüştür.
+Sanık ...'ün ... Plastik Ambalaj İnşaat ve Ticaret Ltd. Şirketinin temsile yetkili ortağı olduğu, uzun süredir ticari ilişki içinde oldukları katılan şirkete olan birikmiş borçları nedeniyle olay tarihinde katılan şirketle yeniden yapılandırma sözleşmesinin imzalandığı, bu sözleşmede sanık ...'ün babası olan sanık ...'ün şirkette temsil yetkisi olmadığı halde ... Plastik Ambalaj İnşaat ve Ticaret Ltd. Şirketi adına asıl borçlu, kendisi adına da kefil sıfatıyla imza attığı, sözleşmede belirtilen 27 adet senedi de yine şirketi temsilen asıl borçlu, kendisi adına kefil sıfatı ile imzalayıp katılan şirkete verdiği, bu suretle sanıkların iştirak halinde özel ve resmi belgede sahtecilik, tacir veya şirket yöneticisi olan ya da şirket adına hareket eden kişilerin ticari faaliyetleri sırasında dolandırıcılık suçlarını işledikleri iddia olunan somut olayda; sanıklarla katılan şirket arasında uzun süren bir ticari ilişki olduğu ve katılan şirketin sanıklardan hangisinin şirket yetkilisi olduğunu bilebilecekleri, sanık ...'ün, kendi imzasını kullandığı ve taklit imza atmadığı, sanıkların suç işleme kastı ile hareket ettiklerine dair delil bulunmadığı, şüpheden sanık yararlanır ilkesi de gözönüne alındığında verilen beraat kararında bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, katılan vekilinin ve dosya arasında vekaletnamesinin bulunmaması nedeniyle sanıklar müdafiinin yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA, 05/05/2015 tarihinde oybirliği ile karar verildi.
