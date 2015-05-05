@@ -1,0 +1,16 @@
+8. Hukuk Dairesi 2014/10116 E. , 2015/9961 K.
+
+"İçtihat Metni" İcra Hukuk Mahkemesi
+DAVA TÜRÜ : Şikayet
+
+Yukarıda tarih ve numarası yazılı Mahkeme kararının müddeti içinde temyizen tetkiki temyiz eden tarafından istenmesi üzerine bu işle ilgili dosya mahallinden Daire'ye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+
+K A R A R
+
+6100 sayılı Hukuk Muhakemeleri Kanunu'nun 297/2. maddesinde; "...Hükmün sonuç kısmında, gerekçeye ait herhangi bir söz tekrar edilmeksizin, taleplerden her biri hakkında verilen hükümle, taraflara yüklenen borç ve tanınan hakların, sıra numarası altında; açık, süphe ve tereddüt uyandırmayacak şekilde gösterilmesi gereklidir..." düzenlemesine yer verilmiştir.
+Bu biçim, yargıda açıklık ve netlik prensibinin gereğidir; aksi hal, yeni tereddüt ve ihtilaflar yaratır. Hatta giderek denebilir ki, dava içinden davalar doğar, hükmün hedefine ulaşılmasını engeller, kamu düzeni ve barışı oluşturulamaz (Yargıtay Hukuk Genel Kurulunun 2011/6-18 Esas-2011/30 Karar sayılı, 19.6.1991 gün 323/391 sayılı; 10.9.1991 gün 281-415 sayılı; 25.9.1991 gün 355-440 sayılı; 05.12.2007 gün ve 2007/3-981/936 sayılı; 23.01.2008 gün ve 2008/14-29/4 sayılı kararları).
+Somut olayda, borçlu vekilinin ilama dayalı takipte, brüt alacakların nete dönüştürülmemesi nedeniyle fazla alacak ve hatalı faiz istendiği istemiyle İcra Mahkemesi'ne başvurduğu, Mahkemece ''Davanın kabulü ile Alanya 1. İcra Müdürlüğü'nün 2013/2863 Esas sayılı dosyasında; fazla mesai ücret alacağının hesaplanması 1.893,36 TL, UGBT 182,30 TL, nisbi harcın faizi 3,02 TL, yargılama gideri 1,64 TL nisbi vekalet ücreti 12,50 TL, fazla ödenen kısım 11.661,07 TL, genel toplamın 7.889,31 TL olduğu, kalan 3.771,76 TL'lık kısmın yeniden İcra Müdürlüğü'nce hesaplanmasına, fazla kısmın iadesine,'' şeklinde karar verildiği anlaşılmaktadır. Mahkemece bilirkişi incelemesi yaptırılmış, fakat açık ve net bir şekilde icra emrinin ne miktar için iptal edildiği yazılmamıştır.
+
+Mahkemece verilen hüküm bu haliyle açık olmadığı gibi, şüphe ve tereddüt uyandıracak, infazda zorluk çıkaracak şekildedir. Hukuk Genel Kurulu'nun 08.10.1997 tarih ve 1997/12-517 Esas-1997/776 Karar sayılı kararında da vurgulandığı üzere, ilamların infaz edilecek kısmı hüküm bölümüdür. Diğer bir anlatımla hüküm içeriğinin aynen infazı zorunludur. İlamın infaz edilecek kısmı yorum yoluyla belirlenemez. Bu nedenle hüküm fıkrasının hiçbir tereddüte yer vermeyecek şekilde açıkça yazılması zorunludur.
+O halde, mahkemece, HMK'nun 297/2. maddesi gözeltilmek suretiyle infazı mümkün ve anlaşılabilir nitelikte karar verilmek üzere hüküm bozulmalıdır.
+SONUÇ: Alacaklı vekilinin temyiz itirazının kabulü ile Mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve 6100 sayılı HMK'nun Geçici 3. maddesi yollamasıyla 1086 sayılı HUMK'nun 428. maddesi uyarınca BOZULMASINA, bozma nedenine göre alacaklının temyiz itirazlarının bu aşamada incelenmesine yer olmadığına, taraflarca HUMK'nun 388/4. (HMK m.297/ç) ve İİK'nun 366/3. maddeleri gereğince Yargıtay Daire ilamınn tebliğinden itibaren ilama karşı 10 gün içinde karar düzeltme isteğinde bulunulabileceğine, 05.05.2015 tarihinde oybirliğiyle karar verildi.
