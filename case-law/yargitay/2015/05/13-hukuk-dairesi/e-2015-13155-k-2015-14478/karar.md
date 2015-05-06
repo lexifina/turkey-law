@@ -1,0 +1,13 @@
+13. Hukuk Dairesi 2015/13155 E. , 2015/14478 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi (Tüketici Mahkemesi Sıfatıyla)
+
+Taraflar arasındaki alacak davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kabulüne yönelik olarak verilen hükmün süresi içinde davalı avukatınca temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+KARAR
+Davacı, davalı bankadan konut kredisi kullandığını, bankanın kendisinden yapılandırma ve dosya masrafı adı altında toplam 3001TL fazla para tahsil ettiğini belirterek bu meblağın dava tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan tahsiline karar verilmesini istemiş; bilahare talebini ıslah ederek 3316,66 TL’ye çıkarmıştır.
+Davalı, davanın reddini dilemiştir.
+Mahkemece, davanın kabulü ile 3316,66 -TL’nin dava tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan alınarak davacıya verilmesine karar verilmiş; hüküm, davalı tarafından temyiz edilmiştir.
+1-Dosyadaki yazılara, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere ve özellikle delillerin takdirinde bir isabetsizlik bulunmamasına göre davalının aşağıdaki bendin kapsamı dışında kalan sair temyiz itirazlarının reddi gerekir.
+2-Dava, Konut Kredisi Sözleşmesinden kaynaklanan kesintilerin iadesine ilişkin olup, mahkemece davanın kabulü ile 3316,66 -TL'nin dava tarihinden itibaren hesaplanacak yasal faiziyle birlikte davalıdan alınarak davacıya verilmesine karar verilmiştir. Davacı dava dilekçesi ile 3001,00TL talepte bulunmuş, ıslah dilekçesi ile talebini 315,66-TL artırarak davasını ıslah etmiştir. Mahkemece, kabul edilen miktarın 3001,00 TL'sine dava tarihinden; 315,66-TL'sine ise ıslah tarihinden itibaren yasal faizi işletilerek davalıdan tahsiline karar verilmesi gerekirken yazılı şekilde tüm alacak yönünden dava tarihinden itibaren faize hükmedilmesi usul ve yasaya aykırı olup bozma nedenidir.
+Ne var ki, bu yanlışlığın giderilmesi yeniden yargılamayı gerektirmediğinden hükmün düzeltilerek onanması HUMK'nun 438/7.maddesi gereğidir.
+SONUÇ: Yukarıda birinci bentte belirtilen nedenlerle davalının diğer temyiz itirazlarının reddine, ikinci bentte belirtilen nedenle temyiz olunan kararın hüküm bölümünün birinci bendinde yazılı “3316,66 TL'nin dava tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan tahsili ile davacıya ödenmesine ,” söz ve rakamlarının karardan çıkartılarak yerine "3316,66TL nin 3001,00-TL’sine dava tarihinden, 315,66TL'sine ıslah tarihi olan 27.01.2015 tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan alınarak davacıya verilmesine” söz ve rakamlarının yazılmasına, hükmün düzeltilmiş bu şekli ONANMASINA, peşin alınan 25,20 TL harcın istek halinde iadesine, 06/05/2015 gününde oybirliğiyle karar verildi.
