@@ -1,0 +1,9 @@
+11. Hukuk Dairesi 2014/17400 E. , 2015/6434 K.
+
+"İçtihat Metni"MAHKEMESİ : KARABÜK 2. ASLİYE HUKUK MAHKEMESİ
+TARİHİ : 04/07/2013
+NUMARASI : 2012/604-2013/216
+
+Taraflar arasında görülen davada Karabük 2. Asliye Hukuk Mahkemesi'nce verilen 04/07/2013 gün ve 2012/604 - 2013/216 sayılı kararı onayan Daire'nin 30/04/2014 gün ve 2014/1426 - 2014/8142 sayılı kararı aleyhinde asıl davada davacı-birleşen davada davalı A.. A.. vekili tarafından karar düzeltmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği de anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği görüşülüp düşünüldü:
+Dosyanın incelenmesinde; davalı şirketin, Dairemizin 30/04/2014 tarih, 2014/1426 esas 2014/8142 karar sayılı onama ilamında önce ve fakat yerel mahkeme kararından sonra, 21/02/2014 tarihinde 6102 sayılı TTK'nın Geçici 7. maddesi gereğince re'sen ticaret sicilinden kaydının silindiği, buna rağmen Dairemizin anılan onama ilamının TK'nın 35. maddesine göre tebliğ edildiği anlaşılmaktadır. Ancak tüzel kişiliğini kaybeden davalı şirkete TK'nın 35. maddesine göre çıkarılan tebligat usulsüz olduğundan, mahkemece 6102 sayılı TTK'nın geçici 7/2. maddesi de değerlendirilerek, tüzel kişiliği sona eren şirketin ihyası için davacı tarafa süre verilip, şirket ihya edildikten sonra davalı şirkete, Dairemizin onama ilamı ve davacının karar düzeltme dilekçesinin Tebligat Kanunu hükümlerine uygun olarak tebliği sağlandıktan sonra dosyanın davacının karar düzeltme isteminin incelenmesi için Dairemize gönderilmek üzere yerel mahkemeye geri çevrilmesine karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle dosyanın yerel mahkemeye GERİ ÇEVRİLMESİNE, 06/05/2015 tarihinde oybirliğiyle karar verildi.
