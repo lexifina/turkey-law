@@ -1,0 +1,12 @@
+15. Ceza Dairesi 2014/14005 E. , 2015/24902 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Mala zarar verme, hakaret, tehdit ve genel güvenliğin kasten tehlikeye sokulması
+HÜKÜM : Mahkumiyet, beraat
+
+Dosya incelenerek gereği düşünüldü;
+6545 sayılı Kanun'un 31. maddesiyle, 04/02/1983 tarih ve 2797 sayılı Yargıtay Kanunu'nun 14. maddesinde yapılan değişikliğin, 28/06/2014 tarih ve 29044 sayılı Resmi Gazete'de yayımlanarak yürürlüğe girdiği dikkate alınarak ve söz konusu Kanun değişikliğine göre, “Ceza dairelerinde, daireler arasındaki işbölümünün belirlenmesinde; mahkeme kararındaki nitelendirme, mahkumiyet dışındaki kararlarda ise iddianamede veya iddianame yerine geçen belgedeki nitelendirme esas alınır, çeşitli suçlara ait davalarda, suçların en ağırını incelemeye yetkili olan daire görevlidir” hükmüne yer verildiği, 19/01/2015 tarih ve 2015/8 tarihli Yargıtay Birinci Başkanlık Kurulu kararına göre, tebliğname tarihi 28/06/2014 tarihinden önce olan dosyalarda, görev hususunda iddianamenin dikkate alınacağının belirtildiği,
+Çeşitli suçlara ilişkin açılan davalardan en ağırı saptanırken, hapis cezasının üst sınırı daha fazla olan suça ilişkin dava daha ağır kabul edilmeli, üst sınırların eşit olması halinde bu kez alt sınırı daha fazla hapsi gerektiren suça ilişkin davanın daha ağır olduğu sonucuna varılmalıdır. Hapis cezası ile birlikte öngörülen adli para cezaları ise, her iki suça ilişkin hapis cezalarının alt ve üst sınırlarının eşit olması halinde dikkate alınmalıdır.
+İddianamenin sevk maddeleri ve anlatımında, 5237 sayılı TCK'nın 170/1-a, 151/1 ve 106/1 maddeleri gereğince mala zarar verme, genel güvenliğin kasten tehlikeye sokulması ve tehdit suçlarından kamu davası açılmış olmakla;
+İncelenen dosya içeriğine göre; temyiz incelemesine konu suçlardan mala zarar verme suçunun cezası, suç tarihi itibarıyla yürürlükte bulunan 5237 sayılı TCK'nın 151/1 maddesinde dört aydan üç yıla kadar hapis; genel güvenliğin kasten tehlikeye sokulması suçunun cezası aynı Kanun'un 170/1-a maddesi uyarınca altı aydan üç yıla kadar hapis; tehdit suçunun cezası ise aynı Kanun'un 106/1. cümle maddesinde 6 aydan 2 yıla kadar hapis cezasından ibaret olduğu gözetildiğinde;
+İddianamedeki sevk maddeleri, nitelendirme, anlatım, temyizin kapsamı ve Yargıtay Kanunu'nun Değişik 14. maddesi gereğince temyiz incelemesinin Yüksek (8.) Ceza Dairesinin görevi dahilinde olduğundan Dairemizin GÖREVSİZLİĞİNE, dosyanın ilgili Daireye gönderilmesine, 06/05/2015 tarihinde oybirliğiyle karar verildi.
