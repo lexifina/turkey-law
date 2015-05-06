@@ -1,0 +1,5 @@
+8. Ceza Dairesi 2015/1521 E. , 2015/16707 K.
+
+"İçtihat Metni" 6136 sayılı Yasaya aykırılık suçundan sanık ... hakkında 27.06.2008 tarihli verilen hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanmasına ve 6136 sayılı Yasanın 13/1. madde ve fıkrası uyarınca hükümlülüğüne dair; Asliye Ceza Mahkemesinin 07.10.2013 gün, 2013/231 esas, 2013/274 karar sayılı hükmün süresi içinde Yargıtay'ca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+Gereği görüşülüp düşünüldü:
+Yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin soruşturma sonucunda oluşan inanç ve takdirine, suçların oluşumuna ve niteliğine uygun kabul ve uygulamasına, hukuka uygun, yasal ve yeterli olarak açıklanan gerekçeye göre sanık müdafiinin, eksik incelemeye, cezanın fazla olduğuna ve lehe hükümlerin uygulanmadığına yönelik temyiz itirazlarının reddiyle hükmün (ONANMASINA), 06.05.2015 gününde oybirliğiyle karar verildi.
