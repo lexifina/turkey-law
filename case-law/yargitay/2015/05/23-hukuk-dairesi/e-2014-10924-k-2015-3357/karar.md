@@ -1,0 +1,7 @@
+23. Hukuk Dairesi 2014/10924 E. , 2015/3357 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Yargıtay Birinci Başkanlık Kurulu'nun 19.01.2015 tarih ve 8 sayılı Kararı'nın dayanağı olan 2797 sayılı Yargıtay Yasası'nın 6545 sayılı Kanun'un 31. maddesi ile değişik 14/2-a bendinde, daireler arasındaki iş bölümünün belirlenmesinde mahkeme kararındaki nitelendirme de gözetilerek temyizin kapsamının esas alınacağı öngörülmüştür. Mahkemenin nitelendirmesi ve temyiz kapsamına göre, uyuşmazlık; davacının alacaklı olduğu dava dışı borçlular .... - .... adi ortaklığının, davalıya ait ...'nun inşaatını yapım bedeliyle ilgili davalıdan alacaklı olduğu iddiasına dayalı ve dava dışı .... - ... ortaklığının davalıdan alacaklı olduğunun tespiti istemine ilişkin olup, .... İcra Müdürlüğü'nün İİK'nın 120/2. maddesi uyarınca ...'nin ...'ne karşı alacak veya tahsil davası açması için verilen 20.03.2013 tarihli yetki belgesiyle açılan bir dava olmasına, diğer bir deyişle, İİK'nın 94. maddesine göre alınan yetkiye dayalı açılan bir dava bulunmamasına göre, hükmün temyiz incelemesi Yüksek 15. Hukuk Dairesi'nin görevi kapsamındadır.
+Bu durumda, 11.04.2015 tarihinde yürürlüğe giren Yargıtay Kanunu ile Hukuk Muhakemeleri Kanunu'nda değişiklik yapılması hakkındaki 6644 sayılı Kanun gereğince dosyanın Hukuk İşbölümü İnceleme Kurulu'na gönderilmesi gerekmektedir.
+SONUÇ: Yukarıda açıklanan nedenlerle dosyanın, Hukuk İşbölümü İnceleme Kurulu'na GÖNDERİLMESİNE, 06.05.2015 tarihinde oybirliğiyle karar verildi
