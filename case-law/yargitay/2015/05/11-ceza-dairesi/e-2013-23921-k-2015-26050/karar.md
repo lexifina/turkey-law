@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2013/23921 E. , 2015/26050 K.
+
+"İçtihat Metni"MAHKEMESİ : Ağır Ceza Mahkemesi
+SUÇ : Kamu görevlisinin resmi belgede sahteciliği
+HÜKÜM : Mahkumiyet
+
+765 sayılı TCK.nun 339 ve 5237 sayılı TCK.nun 204/2. maddesinde öngörülen memurun (kamu görevlisinin) resmi belgede sahteciliği suçunun oluşabilmesi için memurun görevi sırasında ve kanuni yetkisine dayanarak bir belgeyi sahte olarak düzenlemesi gerekmektedir. Sahte resmi belge düzenleyen kişi memur olsa dahi suça konu belgeyi düzenleme yetkisi yoksa eylem 765 sayılı TCK.nun 342/1 ve 5237 sayılı TCK.nun 204/1. maddesinde öngörülen memur olmayan kimsenin resmi belgede sahteciliği suçunu oluşturacaktır.
+Bu açıklamalar ışığında; sanığın yetkisi dışında 1. sicil amiri tarafından doldurulması gereken "1. sicil amirinin notu" hanesini doldurmuş olması karşısında eyleminin memur olmayan kişinin resmi belgede sahteciliği suçunu oluşturacağı,
+5237 sayılı Türk Ceza Kanununun 7 ve 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükmü karşısında; “memur olmayan kimsenin resmi belgede sahteciliği” suçunun sonradan yürürlüğe giren ve sanık lehine olan 5237 sayılı TCK.nun 204/1. maddesinde öngörülen cezanın miktarına göre tabi olduğu aynı Kanunun 66/1-e, 67. maddelerinde öngörülen dava zamanaşımının, suçun işlendiği 2002 tarihinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış ve sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılama yapılmasını gerektirmeyen bu hususta aynı Kanunun 322. maddesinde öngörülen yetkiye dayanılarak karar verilmesi mümkün olduğundan, sanıklar hakkındaki kamu davasının, gerçekleşen zamanaşımı nedeniyle 5237 sayılı TCK.nun 66/1-e, 67 ve 5271 sayılı CMK.nun 223/8. maddeleri uyarınca DÜŞÜRÜLMESİNE, 06.05.2015 tarihinde oybirliğiyle karar verildi.
