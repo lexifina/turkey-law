@@ -1,0 +1,13 @@
+18. Ceza Dairesi 2015/18793 E. , 2015/1060 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Görevi yaptırmamak için direnme, hakaret
+HÜKÜMLER : Mahkumiyet
+
+Yerel Mahkemece verilen hükümler temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede:
+1- Sanık, alkol ölçümü yapmak isteyen görevli polislere “bana, sağı solu arattırmayın, sizi sürdürürüm” biçiminde sözler söylemiş ise de, sanığın, polis memurlarının görev yerini değiştirme yetkisinin bulunmaması karşısında, görevi yaptırmamak için direnme suçunun cebir veya tehdit öğelerinin nasıl oluştuğu tartışılıp açıklanmadan, yetersiz gerekçeyle bu suçtan hükümlülük kararı verilmesi,
+2-Hakaret fiillerinin cezalandırılmasıyla korunan hukuki değer, kişilerin onur, şeref ve saygınlığı olup, bu suçun oluşabilmesi için, davranışın kişiyi küçük düşürmeye yönelik olarak gerçekleşmesi gerekmektedir. Bir hareketin tahkir edici olup olmadığı bazı durumlarda nispi olup, zamana, yere ve duruma göre değişebilmektedir. Kamu görevlileri veya sivil vatandaşa yönelik her türlü ağır eleştiri veya rahatsız edici sözlerin hakaret suçu bağlamında değerlendirilmemesi, sözlerin açıkça, onur, şeref, ve saygınlığı rencide edebilecek nitelikte somut bir fiil veya olgu isnadını veya sövmek fiilini oluşturması gerekmektedir. Yargılamaya konu somut olayda; alkolmetreye üflemek istemeyen sanığın "beni bu alete kimse üfletemez, üflersem o... çocuğuyum, benim kanımı kimse alamaz, salak mıyım lan, sizin yaptığınız polisliğin ben kralını yaparım, ehliyetimi kimse elimden alamaz" şeklindeki ifadeleri bir bütün olarak değerlendirildiğinde, bu sözlerin, muhatapların onur, şeref ve saygınlığını rencide edici boyutta olmayıp, kaba ve nezaket dışı davranış niteliğinde olduğu ve hakaret suçunun unsurlarının oluşmadığı gözetilmeden, yasal olmayan ve yerinde görülmeyen gerekçeyle mahkumiyet kararı verilmesi,
+3- Kabule göre de, suçun birden fazla görevliye karşı işlenmesi karşısında, TCK'nın 43/2. maddesi uygulanması gerektiğinin düşünülmemesi,
+Kanuna aykırı ve O Yer Cumhuriyet Savcısı ile sanık ... müdafiinin temyiz nedenleri yerinde görüldüğünden tebliğnamedeki isteme aykırı olarak HÜKÜMLERİN BOZULMASINA, yeniden hüküm kurulurken 1412 sayılı CMUK'nın 326/son maddesinin gözetilmesine, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın esas/hüküm mahkemesine gönderilmesine, 06/05/2015 tarihinde oy birliğiyle karar verildi.
