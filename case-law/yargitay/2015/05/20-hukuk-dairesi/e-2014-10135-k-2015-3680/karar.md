@@ -1,0 +1,6 @@
+20. Hukuk Dairesi 2014/10135 E. , 2015/3680 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Dosya, Yargıtay 16. Hukuk Dairesi davanın 2/B işleminin iptali istemine ilişkin olduğu gerekçesi ile görevsizlik kararı verilerek Dairemize gönderilmiş ise de, dosya kapsamına ve hâkimin nitelemesine göre dava, "kullanım kadastro tutanağının iptali" istemine ilişkindir. İşbölümü kararının 16. Hukuk Dairesinin görevlerini gösteren 8. maddesinde "tarafın sıfatına ve talebin niteliğine bakılmaksızın" kullanım kadastrosundan kaynaklanan davaların 16. Hukuk Dairesinin görevinde olduğu belirtilmiştir. Bu nedenle ve 2797 sayılı Yargıtay Kanununun 14. maddesi ile Yargıtay Birinci Başkanlık Kurulunun 19.01.2015 tarih 2015/8 sayılı İşbölümü kararı uyarınca temyiz inceleme görevi Dairemize ait bulunmamaktadır. İşbölümü Kararı uyarınca temyiz inceleme görevinin 16. Hukuk Dairesine ait olduğu değerlendirilmektedir.
+SONUÇ : Yukarıda açıklanan nedenlerle ve 2797 sayılı Yargıtay Kanununun 6444 sayılı Kanunun 2. maddesi ile değişik 60/3. maddesi uyarınca dosyanın, temyiz incelemesini yapmakla görevli hukuk dairesinin belirlenmesi için, Yargıtay Hukuk İşbölümü İnceleme Kuruluna gönderilmesine 06/05/2015 gününde oy birliği ile karar verildi.
