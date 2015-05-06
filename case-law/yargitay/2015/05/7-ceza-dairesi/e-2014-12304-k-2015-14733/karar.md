@@ -1,0 +1,14 @@
+7. Ceza Dairesi 2014/12304 E. , 2015/14733 K.
+
+"İçtihat Metni"MAHKEMESİ : Asliye Ceza Mahkemesi
+SUÇ : 5607 sayılı Yasa'ya Muhalefet
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Olay tutanağından, elindeki siyah poşetle sokakta duran sanığın durumundan şüphelenilmesi üzerine, güvenlik güçlerince elindeki poşete bakılmış ve içinde dava konusu bandrolsüz ve kaçak sigara olduğu görülmesi üzerine karakola götürüldüğü anlaşılmış olup, sanığın talimatla alınan savunmasında üzerine atılı suçlamayı kabul etmeyerek, suça konu 110 paket sigarayı daha önce kendisine borç verdiği şahıstan borcuna karşılık aldığını ve kendisinin kullanmak için eve götürdüğü sırada yakalandığını ifade etmiştir.Sanık ve kaçak eşya konusunda mahkemece verilmiş usulüne uygun bir arama kararı olmadığı gibi gecikmesinde sakınca olduğu gerekçesiyle Cumhuriyet Savcısı tarafından da verilmiş bir yazılı arama izni ya da Cumhuriyet Savcısı'na ulaşılamaması nedeniyle kolluk amirince verilmiş yazılı arama emri de bulunmaması karşısında hukuka aykırı arama sonucu ele geçen eşyanın yasak delil niteliğinde olduğu, bu eşyanın kaçak olmasının durumu değiştirmeyeceği, sanığın sigaraları ticari amaçla aldığına dair herhangi bir ikrarı da bulunmadığı nazara alındığında Anayasanın 38/2, 5271 sayılı CMUK.'nun 206/2-a, 217/2, 230/1. madde ve fıkralarına göre hukuka aykırı surette elde edilen delillere dayanılarak yazılı şekilde hüküm kurulması,
+Kabul ve uygulamaya göre de;
+1-Suç tarihi ve ele geçen eşyanın niteliğine göre, sanığın 5752 sayılı Yasa ile değişik 4733 sayılı Yasa'nın 8/4. fıkrası uyarınca cezalandırılması gerektiği gözetilmeksizin yazılı şekilde hüküm tesisi,
+2-Suçtan doğrudan zarar görmeyen ve katılma hakkı bulunmayan Gümrük İdaresi'nin davaya katılan olarak kabul edilip lehine vekalet ücretine hükmolunması,
+3-Sanık hakkında hükmolunan gün karşılığı adli para cezasının miktarı belirlenirken uygulama maddesinin gösterilmemesi suretiyle 5271 sayılı CMK.'nun 232/6. maddesine muhalefet edilmesi,
+4-Sabıkası bulunmayan sanık talimatla alınan savunmasında, hükmün açıklanmasının geri bırakılmasına karar verilmesini talep ettiği ancak kamu zararının kendisine bildirilmediği gözetilmeden kamu zararını etkin pişmanlık suretiyle gidermediğinden bahisle yasal ve yerinde olmayan gerekçe ile hükmün açıklanmasının geri bırakılmasına yer olmadığına karar verilmesi,
+5-Dava konusu eşyanın müsaderesi ile yetinilmesi gerekirken söz konusu eşyanın 5607 sayılı Yasa'nın 16. maddesi uyarınca tasfiyesine hükmedilmesi,
+Yasaya aykırı, O yer Cumhuriyet Savcısı ile sanığın temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün 5320 sayılı Yasa'nın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 06.05.2015 tarihinde oybirliğiyle karar verildi.
