@@ -1,0 +1,14 @@
+18. Ceza Dairesi 2015/345 E. , 2015/1077 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Konut dokunulmazlığının ihlali, mala zarar verme, hakaret, yaralama, tehdit
+HÜKÜM : Mahkumiyet
+
+Yerel Mahkemece verilen hükümler temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar belgeler ve gerekçe içeriğine göre yapılan incelemede başkaca nedenler yerinde görülmemiştir.
+Ancak;
+1- Anayasanın 141/3, CMK’nın 34, 230 ve 1412 sayılı CMUK’nın 308/7. maddeleri uyarınca, mahkeme kararlarının sanıkları, mağdurları, Cumhuriyet Savcısını ve de herkesi inandıracak ve temyiz denetimine olanak verecek biçimde olması, Yargıtay'ın gerekçelerde tutarlık denetimini yapabilmesi için; kararın dayandığı tüm verilerin bu veriler konusunda mahkemenin ulaştığı sonuçların, iddianamenin, savunma ile mağdur ve tanık anlatımlarına ilişkin değerlendirmelerin, hangi kanıtlara hangi nedenle üstünlük tanındığının açık olarak kurulacak hükmün gerekçesine yansıtılması ve mahkemece ulaşılan vicdani kanı sonucunda, sanığın hangi eylemlerinin suç sayıldığı açıklandıktan sonra kabul edilen bu eylemlerin hukuki nitelendirilmesinin yapılması, cezada artırım ve indirim gerektiren nedenlerin kanuni bağlamda tartışılması gerekir.
+Yargılamaya konu somut olayda; yaralama, tehdit, hakaret, mala zarar verme ve konut dokunulmazlığının ihlali suçlarının ne şekilde oluştuğu, unsurlarının ne şekilde gerçekleştiği açıklanmadan, çelişkili ve farklı anlatımlarda bulunan taraf ve tanık beyanlarından hangilerine hangi gerekçe ile itibar edildiği gösterilmeden, hükmün gerekçesiz bırakılması,
+2- Kabule göre de; sanıkların suç tarihinden önce adli sicil kayıtlarının bulunmaması, yeniden suç işlemeyecekleri kanaatiyle tüm suçlardan verilen hapis cezalarının ertelenmesi, tehdit, hakaret ve konut dokunulmazlığının ihlali suçlarından dolayı giderilmesi gereken somut (maddi) bir zararın oluşmaması, yaralama ve mala zarar verme suçları nedeniyle de tespit edilen somut (maddi) bir zararının bulunmaması ve manevi zararın da hükmün açıklanmasının geri bırakılmasının uygulanmasına engel teşkil etmemesi karşısında, CMK’nın 231/5. maddesindeki diğer hususlar değerlendirilmeden, “suçtan zararın tazmin suretiyle tamamen giderilmesi şartı olayda söz konusu olmadığından" biçimindeki, kanuni ve yeterli olmayan gerekçeler ile anılan Kanun maddesinin uygulanmasına yer olmadığına karar verilmesi,
+Kanuna aykırı ve sanık ...'nın temyiz nedenleri ile tebliğnamedeki düşünce yerinde görüldüğünden HÜKMÜN BOZULMASINA, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın esas/hüküm mahkemesine gönderilmesine, 06/05/2015 tarihinde oy birliğiyle karar verildi.
