@@ -1,0 +1,13 @@
+14. Hukuk Dairesi 2015/5668 E. , 2015/5206 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Davacı vekili tarafından, davalılar aleyhine 03.07.2012 gününde verilen dilekçe ile ortaklığın giderilmesi istenmesi üzerine yapılan duruşma sonunda; davanın kabulüne dair verilen 21.03.2013 günlü hükmün Yargıtayca incelenmesi bir kısım davalılar vekili tarafından istenilmekle süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+K A R A R
+Dava, ortaklığın giderilmesi isteğine ilişkindir.
+Mahkemece, davanın kabulüne karar verilmiştir.
+Hükmü, bir kısım davalılar vekili temyiz etmiştir.
+1-Yapılan yargılamaya, toplanan delillere ve dosya kapsamına göre bir kısım davalılar vekilinin aşağıdaki bendin kapsamı dışında kalan temyiz itirazları yerinde görülmemiş, reddi gerekmiştir.
+2-Paydaşlığın (ortaklığın) giderilmesi davaları iki taraflı, taraflar için benzer sonuçlar doğuran davalar olup, sonuçta kazanan ve kaybeden taraftan söz edilemeyeceğinden yargılama giderleri ve vekalet ücretinin taraflara payları oranında yükletilmesi gerekir.
+Somut olaya gelince; 492 sayılı Harçlar Kanunu ve eki Tarifenin karar ve ilam harcına ilişkin hükmü uyarınca karar tarihi (21.03.2013) itibariyle gayrimenkulün satış bedeli üzerinden alınacak harcın binde 11,38 olması gerekirken binde 9,9 oranında alınmasına karar verilmesi ayrıca hüküm sonucunda harcın ve vekalet ücretinin taraflara tapudaki ve mirasçılık belgesindeki payları oranında yükletilmesi gerekirken belirtilen hususların gözardı edilmesi doğru görülmemiş ise de bu hususlar kararın bozulmasını ve yeniden yargılama yapılmasını gerektirmediğinden HUMK'nun 438/7. maddesi uyarınca hüküm sonucunun aşağıdaki şekilde düzeltilerek onanmasına karar vermek gerekmiştir.
+SONUÇ: Yukarıda (1.) bentte açıklanan nedenlerle bir kısım davalılar vekilinin diğer temyiz itirazlarının reddine, (2.) bentte açıklanan nedenlerle hüküm fıkrasının yedinci paragrafında yer alan "... % 09,9 oranında harç alınarak" ibaresinin hüküm sonucundan çıkarılarak bunun yerine "... binde 11,38 oranında karar ve ilam harcının taraflardan tapudaki ve mirasçılık belgesindeki payları oranında alınarak" ibaresinin yazılmasına, hüküm fıkrasının onuncu paragrafında yer alan "taraflardan alınarak" ibaresinin hüküm sonucundan çıkarılarak bunun yerine" taraflardan tapudaki ve mirasçılık belgesindeki payları oranında alınarak" ibaresinin yazılmasına, hükmün HUMK'nun 438/7. maddesi gereğince DEĞİŞTİRİLMİŞ ve DÜZELTİLMİŞ bu şekliyle ONANMASINA, peşin yatırılan harcın istek halinde yatırana iadesine, 07.05.2015 tarihinde oybirliğiyle karar verildi.
