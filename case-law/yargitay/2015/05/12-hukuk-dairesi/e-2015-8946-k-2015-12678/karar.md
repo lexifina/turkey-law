@@ -1,0 +1,8 @@
+12. Hukuk Dairesi 2015/8946 E. , 2015/12678 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının onanmasını/bozulmasını mutazammın 10.11.2014 tarih ve 2014/28978-26532 Karar sayılı daire ilamının müddeti içinde tashihen tetkiki davacı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Sulh Hukuk Mahkemesi'nin 23.01.2015 tarih ve 2014/196-591 sayılı "karar düzeltme talebinin süre yönünden reddine dair ek karar"ın süresinde temyizi edildiği anlaşılmaktadır.
+Mahkemelere, HUMK'nun 432/4. maddesi hükmü uyarınca temyiz istemi yönünden tanınan hakkın karar düzeltme ile ilgili olarak anılan yasada adı geçen maddedeki düzenlemeye paralel bir hüküm bulunmadığından karar düzeltme isteminin yerinde olup olmadığına dair incelemenin Yargıtay'a ait olması nedeniyle mahkemenin Yargıtay'ın görev alanına giren konuda karar vermesi isabetsiz olduğundan, Sulh Hukuk Mahkemesi'nin 23.01.2015 tarih ve 2014/196-591 sayılı karar düzeltme talebinin reddine dair ek kararının kaldırılmasına oybirliği ile karar verildikten sonra şikayetçinin karar düzeltme isteminin incelenmesi geçildi:
+Yargıtay ilamı, kararın düzeltilmesini isteyene 09.01.2015 tarihinde tebliğ edildiği halde karar düzeltme dilekçesi belirli süre geçirildikten sonra, 21.01.2015 tarihinde verilip kaydettirilmiştir. Karar düzeltme dilekçesinin süre aşımı bakımından (REDDİNE), 07.05.2015 gününde oybirliğiyle karar verildi.
