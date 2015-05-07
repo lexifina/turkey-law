@@ -1,0 +1,4 @@
+10. Hukuk Dairesi 2014/24872 E. , 2015/8875 K.
+
+"İçtihat Metni"... adına Av. ... ile Sosyal Güvenlik Kurumu Başkanlığı adına Av. ... arasındaki dava hakkında ... 2. İş Mahkemesi'nden verilen 01.07.2014 günlü ve 2011/1177-2014/910 karar sayılı hükmün, davalı Kurum avukatı tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Davacıya ait davalı Kurum nezdindeki şahsi sicil dosyasının (özellikle; 3201 sayılı Kanun kapsamındaki borçlanma başvurusuna ilişkin, borçlanma talep dilekçesi, yurtdışı sürelerini gösterir TR4 formüleri ve ödeme belgesi dahil tüm kayıt ve belgeleri içerecek şekilde) eksiksiz bir suretinin celbi ile eklendikten sonra dosyanın incelenmek üzere gönderilmesi için mahalline GERİ ÇEVRİLMESİNE, temyiz itirazlarının bu noksanlıklar giderilip dosya geldikten sonra incelenmesine, 07.05.2015 gününde oybirliğiyle karar verildi.
