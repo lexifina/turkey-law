@@ -1,0 +1,6 @@
+23. Hukuk Dairesi 2014/7385 E. , 2015/3385 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Birleşen 2010/100 E. Sayılı dosyada şikayetçi .... vekilinin temyiz istemi, temyiz giderlerinin, gönderilen muhtırada belirtilen sürede yatırılmadığı gerekçesiyle, mahkemenin 17.06.2014 tarihli ek kararıyla reddedilmiş olup, ek karar anılan şikayetçi vekili tarafından temyiz edilmemiştir. Katılma yoluyla temyiz, asıl temyize sıkı sıkıya bağlı olduğundan, asıl temyiz istemi yönünden geçerli bir temyiz bulunmadıkça katılma yoluyla temyiz de geçerli olmaz. Bu durumda, birleşen 2010/101 E. sayılı dosyada şikayetçi - asıl ve birleşen 2010/100 E. sayılı dosyada şikayet olunan ... ile birleşen 2010/101 E. sayılı dosyada şikayetçi ... vekilinin katılma yoluyla temyiz isteminin reddine karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, birleşen 2010/101 E. sayılı dosyada şikayetçi - asıl ve birleşen 2010/100 E. sayılı dosyada şikayet olunan ... ile birleşen 2010/101 E. sayılı dosyada şikayetçi ... vekilinin katılma yoluyla temyiz isteminin REDDİNE, peşin alınan harçların istek halinde temyiz edenlere iadelerine, kararın tebliğinden itibaren 10 gün içerisinde karar düzeltme yolu açık olmak üzere, 07.05.2015 tarihinde oybirliği ile karar verildi.
