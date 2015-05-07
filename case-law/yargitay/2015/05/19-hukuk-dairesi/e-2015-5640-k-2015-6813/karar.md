@@ -1,0 +1,10 @@
+19. Hukuk Dairesi 2015/5640 E. , 2015/6813 K.
+
+"İçtihat Metni"MAHKEMESİ
+
+Taraflar arasındaki menfi tespit davasının bozma kararına uyularak yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın feragat nedeniyle reddine yönelik olarak verilen hükmün süresi içinde davacı vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Davacı vekili, vekaletnamesindeki feragat yetkisine dayanarak davadan feragat etmiş, mahkemece 12.09.2014 tarihinde davanın feragat nedeniyle reddine, bakiye 7.190,75 TL. harcın davacıdan tahsiline karar verilmiştir.
+Davacı vekilinin temyizi aleyhine hüküm altına alınan karar ilam harcına ilişkindir.
+492 Sayılı Harçlar Kanunu'nun 22. maddesi “Davadan feragat veya davayı kabul veya sulh, muhakemenin ilk celsesinde vuku bulursa, karar ve ilam harcının üçte biri, daha sonra olursa üçte ikisi alınır.” hükmünü içermektedir. Harçlar Kanunu Genel Tebliğ ekinde yer alan (1) sayılı Tarife'nin III/2-a maddesinde davanın reddi halinde maktu harç alınacağı düzenlenmiştir. Hal böyle olunca, davacı vekilinin muhakemenin ilk celsesinden sonra davadan feragat ettiği gözetilerek hüküm tarihindeki maktu karar ilam harcının 2/3'üne hükmedilerek peşin yatırılan harçtan bakiye kalan kısım var ise davacıya iadesine hükmedilmesi gerekirken bu miktarı aşacak şekilde nisbi karar ilam harcına hükmedilmesi doğru değil ise de, bu yanlışlığın giderilmesi yeniden yargılama yapılmasını gerektirmediğinden hükmün HUMK 438/7 madde hükmü gereğince düzeltilerek onanması gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle kararın hüküm fıkrasının 6 nolu bendinde yer alan “Alınması gerekli 2/3 feragat harcı olan 10.667,15 TL. harçtan peşin alınan 3.476,40 TL. harcın mahsubu ile bakiye 7.190,75 TL. harcın davacıdan tahsili ile hazineye irat kaydına” ibaresinin hükümden çıkarılarak yerine, “Peşin alınan 3.476,40 TL. harçtan alınması gerekli 2/3 feragat harcı olan 16,80 TL. harcın mahsubu ile bakiye 3.459,60 TL. harcın talebi halinde davacıya iadesine” ibaresinin yazılmasına ve hükmün düzeltilen bu şekliyle ONANMASINA, peşin harcın istek halinde iadesine, 07.05.2015 gününde oybirliğiyle karar verildi.
