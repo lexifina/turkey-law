@@ -1,0 +1,9 @@
+7. Ceza Dairesi 2014/14510 E. , 2015/14811 K.
+
+"İçtihat Metni"MAHKEMESİ : Asliye Ceza Mahkemesi
+SUÇ : 4956 sayılı Kanuna Muhalefet
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+1- 4926 Sayılı Yasanın 34. maddesi "... On gün içinde ödeyeceğini yazılı olarak bildirdiği ve otuz gün içinde merciine ödediği takdirde hakkında kamu davası açılmaz" amir hükmünü içermekte olup, sanığa ön ödemenin 17.08.2005 tarihinde tebliğ edildiği ancak, 30 günlük yasal ön ödeme süresi beklenilmeden 05.09.2005 tarihinde iddianame ile kamu davası açıldığı anlaşılmakla, mahkemece sanığa yeniden usulüne uygun ön ödeme çıkarılarak sonucuna göre bir karar verilmesi gerekirken yazılı şekilde hüküm kurulması,
+2- 4926 sayılı Yasa'nın 34. maddesinin son fıkrasında öngörülen "bu maddenin uygulanmasında para cezasına esas alınacak değer, gümrük idaresince belirlenen değerdir." düzenlemesindeki "gümrük idaresince" ibaresinin hükümden önce 30.12.2008 gün ve 27096 sayılı Resmi Gazetede yayımlanarak yürürlüğe giren Anayasa Mahkemesinin 18.09.2008 gün ve 2006/47 Esas, 2008/144 Karar sayılı kararı ile Anayasaya aykırı görülerek iptal edilmiş olması karşısında, kurulacak hüküm bakımından maddi gerçeğin belirlenmesinde zorunluluk bulunduğu gözetilerek, sanığa dava konusu eşyanın bilirkişi tarafından belirlenecek CİF değeri esas alınarak gümrük idaresince hesaplanmış gümrüklenmiş değerin 3 katı üzerinden usulüne uygun olarak önödeme önerisinde bulunulup sonucuna göre hukuki durumunun tayin ve takdiri gerekirken yazılı şekilde uygulama yapılması,
+Yasaya aykırı, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün 5320 sayılı Yasa'nın 8/1. maddesi uyarınca yürürlükte bulunan 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, 07.05.2015 günü oybirliğiyle karar verildi.
