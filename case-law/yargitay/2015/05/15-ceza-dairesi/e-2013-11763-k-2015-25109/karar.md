@@ -1,0 +1,12 @@
+15. Ceza Dairesi 2013/11763 E. , 2015/25109 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+Dolandırıcılık suçunun oluşabilmesi için; failin bir kimseyi, kandırabilecek nitelikte hileli davranışlarla hataya düşürüp, onun veya başkasının zararına, kendisine veya başkasına yarar sağlaması gerekmektedir.
+Hile nitelikli bir yalandır. Fail tarafından yapılan hileli davranış belli oranda ağır, yoğun ve ustaca olmalı,sergileniş açısından mağdurun inceleme olanağını ortadan kaldıracak nitelikte bir takım hareketler olmalıdır. Kullanılan hileli davranışlarla mağdur yanılgıya düşürülmeli ve bu yanıltma sonucu yalanlara inanan mağdur tarafından sanık veya bir başkasına haksız çıkar sağlanmalıdır.
+Hilenin kandırıcı nitelikte olup olmadığı olaysal olarak değerlendirilmeli,olayın özelliği,fiille olan ilişkisi,mağdurun durumu, kullanılmışsa gizlenen veya değiştirilen belgenin nitelikleri ayrı ayrı nazara alınmalıdır.
+Sanığın, evini kiralamak isteyen tanık ...'a kendisini TURYAP Şişli Şubesi temsilcisi ... olarak tanıtıp, dosya içerisinde bulunan kartviziti verdiği, bunun üzerine tanığın evine ait anahtarları teslim ettiği sanığın, ... Gazetesi'ne ilan vererek evi kiralamak için müşteri aradığı, katılanın ilanda belirtilen telefon numarasından sanık ile görüştüğü, buluştuklarında sanığın kendisini ev sahibi ... olarak tanıtıp ikinci bir sahte isim kullandığı, katılana güven telkin etmek için dosyada bulunan .. .nin sahibi olduğuna dair kartvizit verdiği, 500,00 TL kira, ve 1.000,00 TL depozito karşılığında anlaşıp, kira sözleşmesi yaptıkları, katılanın evin kilitlerini değiştirip taşınma hazırlığı yaptığı sırada tanığın emlakçısının eve müşteri getirmesi üzerine durumun anlaşıldığı somut olayda; sanığın savcılık aşamasındaki ikrara yönelik savunması ve tüm dosya kapsamına göre; gazeteye verilen ilanın sadece sanığa ulaşılmasına yardımcı olduğu, şikâyetçinin aldanmasında ve hileli hareketlerin gerçekleştirilmesinde kolaylık sağlamadığı, esas hileli hareketlerin yüz yüze gelindiği sırada sergilendiği gözetilerek TCK'nın 157/1 maddesinde düzenlenen dolandırıcılık suçunun temel şeklinin oluştuğuna yönelik kabulde bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafiinin yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA, 07.05.2015 tarihinde oybirliğiyle karar verildi.
