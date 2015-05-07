@@ -1,0 +1,10 @@
+12. Hukuk Dairesi 2015/2283 E. , 2015/12800 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki borçlu tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+Alacaklı tarafından borçlu hakkında bonoya dayalı olarak kambiyo senetlerine özgü haciz yolu ile takip yapıldığı, borçlu şirketin icra mahkemesine başvurusunda; bonoyu lehtara, aralarındaki alışveriş ilişkisinin teminatı olarak verdiğini, alışverişin şartlarının gerçekleşmediğini, senedin buna rağmen lehtar tarafından alacaklıya ciro edildiğini, alacaklının bu durumdan haberdar olup kötü niyetli olduğunu ileri sürerek takibin durdurulmasını istemiş, mahkemece istemin esastan reddine karar verilmiştir.
+İİK'nun 168/4-5. maddesine göre, borçlu, ödeme emrinin tebliğinden itibaren 5 gün içinde icra mahkemesinde itiraz ve kambiyo hukukuna ilişkin şikayette bulunabilir. Bu süre geçirildikten sonra yapılan başvuru geçersizdir.
+Somut olayda; ödeme emri borçluya 28/05/2014 tarihinde tebliğ edilmiş ve tebligatın usulsüzlüğü de ileri sürülmemiştir. Borçlu ise, yasal 5 günlük süreden sonra 10/06/2014 tarihinde icra mahkemesine başvurmuştur.
+Bu durumda mahkemece, istemin süre aşımı nedeniyle reddine karar verilmesi gerekirken işin esasının incelenerek yazılı gerekçe ile reddi isabetsiz ise de sonuçta istem reddedildiğinden sonucu doğru mahkeme kararının onanması gerekmiştir.
+SONUÇ :Borçlunun temyiz itirazlarının reddi ile sonucu doğru mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK'nun 438. maddeleri uyarınca (ONANMASINA), alınması gereken 27,70 TL temyiz harcından, evvelce alınan harç varsa mahsubu ile eksik harcın temyiz edenden tahsiline, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 07.05.2015 gününde oybirliğiyle karar verildi.
