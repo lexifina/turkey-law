@@ -1,0 +1,10 @@
+5. Ceza Dairesi 2013/7694 E. , 2015/11420 K.
+
+"İçtihat Metni"Tebliğname No : 5 - 2012/266679
+MAHKEMESİ : Bakırköy 31. Asliye Ceza Mahkemesi
+TARİHİ : 24/05/2012
+NUMARASI : 2011/339 Esas, 2012/652 Karar
+SUÇ : Tefecilik
+
+İlk derece mahkemesince verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Sanık hakkında tefecilik suçundan iddianame ile kamu davası açıldığı, Hazinenin bu suçun zarar göreni olduğu, bu sıfatının gereği olarak CMK'nın 234/b maddesi gereğince kovuşturma evresinde sahip olduğu davaya katılma ve öteki haklarını kullanabilmesi için Maliye Bakanlığı Başhukuk Müşavirliği ve Muhakemat Genel Müdürlüğünün duruşmadan haberdar edilmesi gerektiği, diğer yandan aynı Kanunun 260/1. maddesine göre de kamu davasından haberdar edilmemiş bulunup da katılan sıfatını alabilecek surette suçtan zarar görmüş olanların kanun yollarına başvurma haklarının bulunduğu, 30/05/2011 günlü tensiple “Defterdarlık makamına iddianame ekli duruşma günü tebliğine” 28/09/2011 günlü celsede “sanığın kayıtlı olduğu Bahçelievler Vergi Dairesine iddianameden bir suret ve duruşma gününün tebliğine” karar verildiği, UYAP sisteminden yapılan incelemede Bakırköy Cumhuriyet Başsavcılığının 08/09/2012 günlü müzekkeresi ile 2011/43646 sayılı bu suçla ilgili bilgi ve kanıtların da yer alma ihtimali bulunan kovuşturmaya yer olmadığına dair karar ve eklerinin gönderildiği, Mahkemenin ise 12/09/2012 günlü müzekkere ile 24/05/2012 tarihinde işbu davanın sonuçlanmış olduğundan bahisle anılan soruşturma evrakını iade ettiği anlaşılmakla; evvela Bakırköy Cumhuriyet Başsavcılığının 2011/43646 sayılı kovuşturmaya yer olmadığına dair karar ve ekleri ile var ise davanın tebliğ edildiğini gösteren bilgi ve belgelerin dosya içine konulması, aksi halde anılan tebligat noksanlığının giderilmesi, hükmün temyiz edilmesi halinde ise bu konuda ek tebliğname düzenlendikten sonra iade edilmek üzere esası incelenmeyen dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 07/05/2015 tarihinde oybirliğiyle karar verildi.
