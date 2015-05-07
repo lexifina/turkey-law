@@ -1,0 +1,9 @@
+21. Ceza Dairesi 2015/546 E. , 2015/925 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : Mahkumiyet
+
+Gerekçeli karar başlığına 10.03.2008 olarak yanlış yazılan suç tarihinin sanık ... yönünden sahte muayene işleminin yapıldığı 05.06.2007; temyiz dışı sanık ... yönünden ise, suça konu sahte muayene işlemini havi motorlu araç trafik belgesine bu sanıktan alınarak el konulduğu 08.03.2008 tarihleri olarak mahallinde düzeltilmesi mümkün görülmüştür.
+Dosya kapsamı ile UYAP sistemi üzerinden yapılan incelemede motorlu araç trafik tescil belgelerinin aracın muayenesi bölümünde sahtecilik yapmak suçundan cezalandırılması istemi ile hakkında kamu davası açılan sanığın benzer suçlardan bir çok mahkemede yargılandığı, bu dosyalardan bazılarında hüküm kurulup, temyiz incelemesi sonucunda hükümlerin benzer gerekçelerle bozulmalarına karar verildiğinin anlaşılması karşısında; mükerrer yargılamanın önlenmesi ve zincirleme suç hükümlerinin uygulanıp uygulanmayacağının tartışılması bakımından, sanık hakkında benzer suçlardan başka mahkemelerdeki dava dosyalarının celb edilip incelenerek özetlerinin duruşma tutanağına geçirilmesi, birleştirme olanağının bulunması halinde kamu davalarının birleştirilmesi, aksi takdirde bu davayı ilgilendiren delillerin onaylı suretlerinin dosyaya intikali sağlanıp, zincirleme suç hükümlerinin uygulanıp uygulanmayacağı karar yerinde tartışılarak sonucuna göre hukuki durumunun belirlenmesi gerekirken eksik inceleme ile yazılı şekilde hüküm kurulması;
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten, 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca isteme aykırı olarak BOZULMASINA, 07.05.2015 gününde oybirliğiyle karar verildi.
