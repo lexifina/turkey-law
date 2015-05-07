@@ -1,0 +1,6 @@
+12. Hukuk Dairesi 2015/1279 E. , 2015/12695 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki davalı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+İhtiyati haciz kararının icra dairesinin yetkisine herhangi bir etkisi olmayıp (HGK'nun 15.01.2014 tarih ve 2013/12-476 Esas, 2015/5 Karar sayılı kararı), yetki konusunda İİK'nun 50. maddesi atfı ile HMK'nun genel yetki kurallarının uygulanması gerekmekle, HMK'nun 6/1. maddesi uyarınca borçlunun yerleşim yerinin bulunduğu İcra Dairesi'nin yetkili olduğunun anlaşılmasına, tarafların karşılıklı iddia ve savunmalarına, dayandıkları belgelere, temyiz olunan kararda yazılı gerekçelere göre yerinde bulunmayan temyiz itirazlarının reddiyle usul ve kanuna uygun mahkeme kararının İİK'nun 366. ve HUMK'nun 438. maddeleri uyarınca (ONANMASINA), alınması gereken 27,70 TL temyiz harcından, evvelce alınan harç varsa mahsubu ile eksik harcın temyiz edenden tahsiline, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 07.05.2015 gününde oybirliğiyle karar verildi.
