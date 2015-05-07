@@ -1,0 +1,10 @@
+15. Ceza Dairesi 2015/6028 E. , 2015/25058 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+Dolandırıcılık suçunun oluşabilmesi için; failin bir kimseyi, kandırabilecek nitelikte hileli davranışlarla hataya düşürüp, onun veya başkasının zararına, kendisine veya başkasına yarar sağlaması gerekmektedir. Hile nitelikli bir yalandır. Fail tarafından yapılan hileli davranış belli oranda ağır, yoğun ve ustaca olmalı, sergileniş açısından mağdurun inceleme olanağını ortadan kaldıracak nitelikte bir takım hareketler olmalıdır. Kullanılan hileli davranışlarla mağdur yanılgıya düşürülmeli ve bu yanıltma sonucu yalanlara inanan mağdur tarafından sanık veya bir başkasına haksız çıkar sağlanmalıdır. Hilenin kandırıcı nitelikte olup olmadığı olaysal olarak değerlendirilmeli, olayın özelliği, fiille olan ilişkisi, mağdurun durumu, kullanılmışsa gizlenen veya değiştirilen belgenin nitelikleri ayrı ayrı nazara alınmalıdır.
+Somut olayda; Sanığın,...com adlı internet sitesinde Iphone 3G marka telefonu ilanla satışa arzetmesi, ilanda belirtilen telefon numarasını arayarak irtibat kuran ve pazarlık neticesi anlaşma sağladığı katılandan kapora olarak 200 TL istemesi, şikayetçinin de bu miktarı ATM cihazını kullanarak göndermesi, paranın ... 4 no'lu ATM cihazından sanık tarafından çekilmesine rağmen cep telefonunun şikayetçiye teslim edilmemesi şeklinde gerçekleştiği iddia olunan eylemin sübutu halinde TCK'nın 158/1-f maddesinde tanımlanan "nitelikli dolandırıcılık" suçunu oluşturup oluşturmayacağına ilişkin delilleri tayin ve takdiri görevinin üst dereceli Ağır Ceza Mahkemesine ait olduğu gözetilerek "görevsizlik kararı" verilmesi yerine yargılamaya devamla yazılı biçimde hüküm tesisi,
+Bozmayı gerektirmiş, sanık müdafinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün bu sebepten dolayı 5320 sayılı Kanunun 8/1.maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, 07/05/2015 tarihinde oybirliği ile karar verildi.
