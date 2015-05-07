@@ -1,0 +1,15 @@
+17. Hukuk Dairesi 2013/18911 E. , 2015/6929 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın kabulüne dair verilen hükmün süresi içinde davalı vekili tarafından temyiz edilmesi üzerine dosya incelendi gereği düşünüldü:
+-K A R A R-
+
+Davacı vekili, müvekkiline ait işyerinin davalı tarafından işyeri sigorta poliçesi ile sigortalandığını, işyerinde 26.01.2009 tarihinde hırsızlık olayı gerçekleştiğini, davalının sigorta tazminatını ödemeyi reddettiğini ileri sürerek, 10.000,00 TL tazminatın davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
+Davalı vekili, davacının ilk sigorta prim peşinatını ve poliçe taksitini yatırmadığını bu nedenle sigorta teminatının başlamadığını savunarak, davanın reddini istemiştir.
+Mahkemece, iddia, savunma ve toplanan delillere göre davanın kabulüne, 10.000,00 TL tazminatın 01.07.2009 dava tarihinde itibaren işleyecek reeskont faiziyle birlikte davalıdan tahsiline karar verilmiş; hüküm, davalı vekili tarafından temyiz edilmiştir.
+Dava, iş yeri sigorta poliçesine dayalı tazminat istemine ilişkindir.
+Davacıya ait işyerine ait 3996800 nolu iş yeri sigorta poliçesi davalı sigorta şirketince 06.12.2008-06.12.2009 vadeli olarak düzenlenmiştir.Sigortalı iş yerinde 26.01.2009 tarihinde hırsızlık meydana gelmiştir.Taraflar arasındaki çekişmenin konusunu, rizikodan önce poliçenin priminin tahsil edilip edilmediği yani hırsızlık gerçekleştiğinde sigorta teminatının başlayıp başlamadığı oluşturmaktadır.
+Sigorta Hukukunda sigorta sözleşmesinin meydana gelmiş olması sigortacının sorumluluğunun başlamış olmasını gerektirmez. Sigortacının sorumluluğunun başlaması için TTK'nun 1282(1421) ve 1295 maddeleri hükümlerine göre prim ödenmedikçe sigortacının sorumluluğu başlamaz.
+Mahkemece alınan 10.04.2012 tarihli bilirkişi raporuna göre, davaya konu poliçenin ... acenteliği tarafından tanzim edildiği, ... acenteliği tarafından düzenlenen bir tahsilat makbuzunun bulunmadığı, davalı şirket bilgisayar çıktılarına göre de poliçe için herhangi bir tahsilat kaydının girilmediği tespiti yapılmıştır. 26.6.2012 tarihli bilirkişi raporunda ise davalı sigorta şirketinin bilgisayar kayıtlarına göre 3615376 nolu ... adına olan sigorta poliçesinden tahakkuk eden iade alacağının, dava konusu olan 3996800 nolu sigorta poliçe borcuna mahsup edildiği ile ilgili kaydın olmadığı, dava konusu olan 3996800 nolu sigorta poliçesine istinaden hırsızlık tarihinden sonra 30.07.2010 tarihinde 71,06 TL tutarında tahsilat yapıldığının kayıtlı olduğu yönündeki tespit karşısında, davalı sigortacının sorumluluğunun başlamadığının kabulü ile davanın reddine karar verilmesi gerektiği halde, yanılgılı gerekçe ile yazılı şekilde karar verilmesi doğru olmayıp bozmayı gerektirmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, davalı vekilinin temyiz itirazlarının kabulü ile hükmün davalı yararına BOZULMASINA, peşin alınan harcın istek halinde temyiz eden davalıya geri verilmesine 07/05/2015 gününde oybirliğiyle karar verildi.
