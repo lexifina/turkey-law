@@ -1,0 +1,8 @@
+7. Ceza Dairesi 2014/24354 E. , 2015/14831 K.
+
+"İçtihat Metni"MAHKEMESİ : Asliye Ceza Mahkemesi
+SUÇ : 4733 sayılı kanuna muhalefet
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Hükmü temyiz etmeyen sanık ...'in duruşmada bildirdiği ve aynı zamanda mernis adresi olan ikametine çıkarılan gıyabi kararın adresin sürekli kapalı olduğundan bahisle Tebligat Kanunu'nun 21/2 maddesi gereği tebliğ edildiği anlaşılmış ise de, gıyapta verilen kararın dosya kapsamına göre sanığın yargılama aşamasında bildirdiği bilinen en son adresine tebliğ edilmesi, bu adrese çıkartılacak tebilgatın bila- tebliğ iade edilmesi halinde ise, 6099 sayılı yasa ile değişik 7201 sayılı Tebligat Kanunun 21/2. maddesi uyarınca mernis adresine tebligat yapılması gerekirken, doğrudan mernis adresine 7201 sayılı Tebligat Kanunun 21/2. fıkrası uyarınca tebligat yapılması usulsüz olduğundan yine,
+Hükmü temyiz etmeyen sanık...'ın duruşmada bildirdiği adresi yerine, soruşturma aşamasında bildirdiği ve duruşma gününü bildirir tebligatın bila tebliğ iade geldiği adresine çıkarılan gıyabi kararın kardeşi ...'a tebliğ edildiği görülmüş ise de, tebligattan kardeşinin ehil olup olmadığı ve aynı konutta sanıkla birlikte oturup oturmadığı anlaşılamadığından yapılan tebligatın geçerli sayılamayacağı cihetle, kararın sanıklara 6099 sayılı Yasa ile değişik 7201 sayılı Yasa hükümlerine göre usulüne uygun olarak tebliği ile temyiz etmeleri halinde, temyiz dilekçesi eklendikten ve bu temyize ilişkin ek tebliğname de düzenlendikten sonra iadesi için dosyanın mahalline gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 07.05.2015 günü oybirliğiyle karar verildi.
