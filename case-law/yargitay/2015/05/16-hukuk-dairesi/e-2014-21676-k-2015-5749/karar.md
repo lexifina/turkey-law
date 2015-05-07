@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2014/21676 E. , 2015/5749 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Yargıtay bozma ilamında özetle; "uyuşmazlık konusu taşınmazın 1975 yılında yapılan tapulama çalışmaları sonucunda taşlık niteliğiyle tespit dışı bırakıldığı açıklanarak dava tarihine göre 20-25 yıl öncesine ait iki ayrı tarihte çekilmiş stereoskopik çift hava fotoğraflarının usulüne uygun bir biçimde yetkili mercilerden getirtilerek jeodezi ve fotogrametri uzmanı harita mühendisi bilirkişiler marifetiyle stereoskop aleti altında incelettirilerek taşınmazın, sınırları itibariyle dava tarihinden geriye doğru 20 yıl önce zilyet edilip edilmediğinin belirlenmesi" gereğine değinilmiştir. Mahkemece bozma ilamına uyularak yapılan yargılama sonunda davanın reddine karar verilmiş; hüküm, davacı ... tarafından temyiz edilmiştir.
+Dosya içeriğine, mahkemece hükmüne uyulan bozma kararında açıklandığı gibi işlem yapılıp sonucuna göre hüküm verilmiş olmasına, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde bulunmayan temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, temyiz karar harcının temyiz eden davacıdan alınmasına, 07.05.2015 gününde oybirliği ile karar verildi.
