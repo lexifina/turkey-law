@@ -1,0 +1,13 @@
+12. Hukuk Dairesi 2014/33826 E. , 2015/12856 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki alacaklı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+Sair temyiz itirazları yerinde değil ise de;
+Alacaklı tarafından başlatılan çeke dayalı kambiyo senetlerine özgü icra takibinde borçlu, çekin lehtar tarafından teminat olarak alacaklıya verildiği, alacaklının ipotek tesis ettiğini, aynı alacak için birden fazla takip başlattığını, ödeme emrinde tahsilde tekerrür olmamak kaydı ibaresinin olmadığını, ödeme emrinde faiz oranı ve başlangıç tarihinin belirtilmediğini, takip konusu çek örneğinin ödeme emri ekinde taraflarına gönderilmediğini, faizin fahiş olduğunu, menfi tespit davasında borçlu olmadığının tespit edildiğini bildirerek takibin iptalini talep etmiştir.
+Mahkemece, takip talebinin usulüne uygun düzenlenmediği, tahsilde tekerrür olmama kaydının yer almadığı, menfi tespit davasının kabulle sonuçlandığı, asıl alacak belirtilmediği ve faiz oranlarının da açıkça yazılmadığı, takibin usulüne uygun olmadığı gerekçeleri ile takibin iptaline karar verildiği görülmüştür.
+....sayılı dosyasında borçlu ... tarafından lehtar .... aleyhine açılan menfi tespit davasının 26/09/2013 tarihinde kabulle sonuçlandığı, anlaşılmakla; borçlunun, takibin diğer borçlusu olan dava dışı lehtar şirket hakkında açtığı menfi tespit davasının kabulüne karar verilmesi sözkonusu menfi tespit davasının tarafı olmayan alacaklı aleyhine hukuki sonuç doğurmaz.
+Borçlu, ayrıca tahsile tekerrür olmama kaydının bulunmadığını, aynı alacak için birden fazla takip başlatıldığını iddia etmiş ise de mükerrer olduğunu iddia ettiği bir takip dosyası bildirmediği anlaşılmış olmakla mahkemenin takibin iptali gerekçesi yerinde değildir.
+Ancak, takip talebine aykırı olacak şekilde asıl alacağın niteliğinin farklı yazılmış olması, faiz oranının ve başlangıç tarihinin yazılmamış olması hususları gözetildiğinde ödeme emrinin takip talebine uygun düzenlenmediği anlaşılmaktadır.
+O halde mahkemece yukarıda açıklanan nedenlerle ödeme emrinin iptaline karar verilmesi ile yetinilmesi gerekirken takibin iptali yönünde hüküm tesisi isabetsizdir.
+SONUÇ :Alacaklının temyiz itirazlarının kısmen kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK'nun 428. maddeleri uyarınca (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 07.05.2015 gününde oybirliğiyle karar verildi.
