@@ -1,0 +1,5 @@
+16. Hukuk Dairesi 2015/7045 E. , 2015/6024 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Dava, kadastro tespitine itiraz istemine ilişkin olup, dava konusu 116 ada 1 parsel sayılı taşınmazın orman vasfı ile Hazine adına tespit edildiği, davalılar ... ve ... tarafından orman iddiasında bulunulduğu, orman bilirkişisi raporunda (B) harfi ile gösterilen kısmın orman sayılan yerlerden olduğunu rapor ettiği, (B) harfi ile gösterilen kısma ilişkin mahkemece orman vasfı ile Hazine adına tespit gibi tesciline dair karar verildiği ve orman yönünden araştırma yapılması gerekli olduğundan, 2797 sayılı Yargıtay Kanunu'nun Geçici 14. maddesi ve Yargıtay Birinci Başkanlık Kurulu'nun 2015/8 sayılı iş bölümü kararı uyarınca temyiz inceleme görevinin Yargıtay 20. Hukuk Dairesine ait bulunması nedeniyle görevli Dairenin belirlenmesi bakımından dosyanın, 6644 sayılı Kanunla değişik 2797 sayılı Yargıtay Kanunu'nun 60/2 maddesi uyarınca Hukuk İş Bölümü İnceleme Kurulu'na GÖNDERİLMESİNE, 08.05.2015 gününde oybiriliği ile karar verildi.
