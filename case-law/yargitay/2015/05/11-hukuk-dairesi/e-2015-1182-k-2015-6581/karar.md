@@ -1,0 +1,13 @@
+11. Hukuk Dairesi 2015/1182 E. , 2015/6581 K.
+
+"İçtihat Metni"MAHKEMESİ : ANKARA 2. FİKRİ VE SINAÎ HAKLAR HUKUK MAHKEMESİ
+TARİHİ : 04/06/2014
+NUMARASI : 2013/249-2014/166
+
+Taraflar arasında görülen davada Ankara 2. Fikri ve Sınaî Haklar Hukuk Mahkemesi’nce verilen 04/06/2014 tarih ve 2013/249-2014/166 sayılı kararın Yargıtayca incelenmesi davacı vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, müvekkilinin ''F.'' ibareli tanınmış markaların sahibi olduğunu, davalının müvekkili ile aynı sınıftaki ürünleri içeren "B." ibareli marka tescil başvurusunda bulunduğunu, tanınmışlık, iltibas ve kötüniyet vakıalarına dayanarak başvurunun reddi istemi ile itirazda bulunduklarını, itirazlarının reddedildiğini, kararın haksız ve hukuka aykırı olduğunu, başvurunun tescilinin müvekkilinin ''F.'' esas ve ayırt edici unsurlu markaları ile iltibasa sebebiyet vereceğini ileri sürerek, YİDK kararının iptali ile davalı adına tescil edilen markanın hükümsüzlüğü ile sicilden terkinine karar verilmesini talep ve dava etmiştir.
+Davalı TPE ve şirket vekilleri, davacının markaları ile davalının başvurusunun farklı olduğunu, bu nedenle ortalama tüketicileri iltibasa düşürmesinin mümkün olmadığını savunarak, davanın reddini istemişlerdir.
+Mahkemece, iddia, savunma ve tüm dosya kapsamına göre, davacının ''F.'' ibareli markalarıyla davalının "B." ibareli başvurusu arasında biçim, düzenleme ve tertip tarzı itibariyle görsel, sescil ve anlamsal olarak genel izlenimde ortalama tüketicileri iltibasa düşürecek derecede bir benzerlik bulunmadığı, başvuru konusu işaret ile davacı markaları arasında işletmesel bağlantılandırmayı tesis eden herhangi bir unsurun bulunmadığı, davacı itirazlarının reddine dair kurum kararının hukuka uygun olduğu gerekçesiyle, davanın reddine karar verilmiştir.
+Kararı, davacı vekili temyiz etmiştir.
+Dava dosyası içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre, davacı vekilinin tüm temyiz itirazları yerinde değildir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacı vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, temyiz harcı peşin alındığından başkaca harç alınmasına mahal olmadığına, 08.05.2015 tarihinde oybirliğiyle karar verildi.
