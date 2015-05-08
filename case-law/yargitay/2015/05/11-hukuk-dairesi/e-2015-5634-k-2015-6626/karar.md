@@ -1,0 +1,14 @@
+11. Hukuk Dairesi 2015/5634 E. , 2015/6626 K.
+
+"İçtihat Metni"MAHKEMESİ : KONYA 3. ASLİYE HUKUK MAHKEMESİ
+TARİHİ : 11/12/2014
+NUMARASI : 2014/608-2014/801
+
+Taraflar arasında görülen davada Konya 3. Asliye Hukuk Mahkemesi’nce verilen 11/12/2014 tarih ve 2014/608-2014/801 sayılı kararın Yargıtayca incelenmesi davalı vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, Almanya Flensburg Yerel(Sulh Hukuk) Mahkemesi tarafından verilen 30.03.2009 tarih 62 C 398/08 numaralı kararın kesinleştiğini ileri sürerek, bu kararın ve yargılama masraflarına dair masraf tespit kararının tenfizine karar verilmesini talep ve dava etmiştir.
+Davalı vekili, davanın reddini istemiştir.
+Mahkemece, uyulan bozma ilamı ve tüm dosya kapsamına göre, asıl hükmün tenfizine ilişkin karar kesinleştiğinden bu konuda karar verilmesine yer olmadığına, tavzih kararı bozulduğundan bu kere davanın kabulü çatısı altına tenfizi talep edilen aynı mahkemenin aynı sayılı yargılama masraf tespit kararının tenfizine karar verilmiştir.
+Kararı, davalı vekili temyiz etmiştir.
+Mahkemenin davacının taleplerinden biri hakkında(unutma nedeniyle) olumlu veya olumsuz hiçbir karar vermemiş olması halinde davalı, davacının diğer taleplerinin kabulüne ilişkin olan hükmü temyiz ederse, Yargıtay, davalının temyiz itirazını reddederse, hüküm onamakla yetinir; davacının taleplerinden biri hakkında karar vermediğini bir bozma sebebi yapamaz. Bu halde davacı, birinci davada hakkında karar verilmeyen talebi için ikinci bir (yeni) dava açabilir.(Bkz Prof. Dr. Baki Kuru, Hukuk Muhakemeleri Usulü, S.3122)
+Somut olayda, davacı tarafça yabancı mahkemenin asıl kararı ile birlikte masraf tespit kararının da tenfizi talep edilmiş, mahkemece dava kabul edilmekle birlikte yalnızca asıl kararın tenfizine dair hüküm kurulmuştur. Davacı vekilinin talebi üzerine tavzih kararı verilerek kararın arkasına masraf kararının da tenfizine dair şerh düşülmüştür. Asıl karar ve tavzih kararını davalı vekili temyiz etmiş, Dairemizce, asıl karar onanmış, tavzih kararı ise tavzihle davalıya yüklenen borcun genişletilemeyeceği gibi tavzih usulüne de uyulmadığı gerekçesiyle davalı yararına bozulmuştur. Mahkemece, bozma öncesi hüküm kurulmayan masraf tespit kararı hakkında bozma sonrası tenfiz hükmü kurması yerinde görülmemiş, kararın davalı yararına bozulması gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle davalı vekilinin temyiz itirazının kabulü ile kararın davalı yararına BOZULMASINA, ödediği temyiz peşin harcın isteği halinde temyiz edene iadesine, 08/05/2015 tarihinde oybirliğiyle karar verildi.
