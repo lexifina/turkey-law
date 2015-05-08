@@ -1,0 +1,5 @@
+16. Hukuk Dairesi 2015/7305 E. , 2015/6027 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Dava, kadastro tespitine itiraz istemine ilişkin olup, müdahil Orman İdaresi tarafından orman iddiasında bulunulduğu, dosyaya ibraz edilen orman bilirkişisi raporunda orman sayılan yerlerden olduğunun bildirildiği, bozma öncesi yerel mahkeme kararının temyizen incelenmesi sonucunda orman araştırması yapılması gerektiğinden eksik inceleme sonucu bozulduğu mahkemece niza konusu taşınmaza ilişkin orman vasfıyla Hazine anlaşıldığından, orman yönünden araştırma yapılması gerekli olmakla, 2797 sayılı Yargıtay Kanunu'nun Geçici 14. maddesi ve Yargıtay Birinci Başkanlık Kurulu'nun 2015/8 sayılı iş bölümü kararı uyarınca temyiz inceleme görevinin Yargıtay 20. Hukuk Dairesine ait bulunması nedeniyle görevli Dairenin belirlenmesi bakımından dosyanın, 6644 sayılı Kanunla değişik 2797 sayılı Yargıtay Kanunu'nun 60/2 maddesi uyarınca Hukuk İş Bölümü İnceleme Kurulu'na GÖNDERİLMESİNE, 08.05.2015 gününde oybirliğiyle karar verildi.
