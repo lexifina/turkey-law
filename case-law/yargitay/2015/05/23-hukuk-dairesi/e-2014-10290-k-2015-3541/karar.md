@@ -1,0 +1,12 @@
+23. Hukuk Dairesi 2014/10290 E. , 2015/3541 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Taraflar arasındaki sıra cetveline şikayetin yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı şikayetin reddine yönelik olarak verilen hükmün süresi içinde şikayetçi vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Şikayetçi vekili, .... İcra Müdürlüğü'nün 2013/786 Esas sayılı dosyasından borçluya ait aracın satılarak paraya çevrildiğini ve derece kararı ile sıra cetveli yapıldığını, yapılan derece kararına göre şikayet olunanın alacaklı olduğu .... İcra Müdürlüğü'nün 2013/773 Esas sayılı dosyasının birinci sıraya alındığını, ihale bedelinin tamamının bu dosyaya ödenmesine karar verildiğini, bu dosyadan konulan haczin düşmüş olduğunu ileri sürerek, yapılan 12.11.2013 tarihli derece kararı ve sıra cetvelinin iptali ile alacaklarının birinci sıraya kaydını, bu talepleri kabul edilmediği takdirde derece kararı ve sıra cetvelinin iptali ile ihale bedelinin iki dosya arasında garameten paylaştırılmasını talep ve şikayet etmiştir.
+Şikayet olunan vekili, şikayetin reddini istemiştir.
+Mahkemece, iddia, savunma ve tüm dosya kapsamına göre; şikayet olunanın alacaklı olduğu .... İcra Müdürlüğü'nün 2013/773 E. sayılı dosyasından borçlunun araçları üzerine 28.01.2013 tarihinde kesin haciz konulduğu, alacaklı tarafından bedeli paylaşıma konu aracın haciz tarihinden itibaren süresinde satışının talep edilip satış avansının yatırıldığı, icra memurunca aracın henüz ele geçirilememesi nedeniyle satış talebinin reddine karar verildiği, 28.01.2013 tarihli haczin düşmediği ve şikayetçinin ihtiyati haczinin kesinleşme tarihi 31.01.2013 olduğundan garameten paylaşmanın da mümkün olmadığı gerekçesiyle, şikayetin reddine karar verilmiştir.
+Kararı, şikayetçi vekili temyiz etmiştir.
+Dosyadaki yazılara, kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, şikayetçi vekilinin temyiz itirazları yerinde görülmemiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, şikayetçi vekilinin tüm temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan İcra Mahkemesi kararının İİK’nun 366. maddesi uyarınca ONANMASINA, aşağıda yazılı onama harcının temyiz edenden alınmasına, kararın tebliğinden itibaren 10 gün içerisinde karar düzeltme yolu açık olmak üzere, 11.05.2015 tarihinde oybirliğiyle karar verildi.
