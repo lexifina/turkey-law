@@ -1,0 +1,11 @@
+11. Hukuk Dairesi 2015/1437 E. , 2015/6679 K.
+
+"İçtihat Metni"MAHKEMESİ : ASLİYE TİCARET MAHKEMESİ
+
+Taraflar arasında görülen davada ....Asliye Tcaret Mahkemesi’nce bozmaya uyularak verilen 10/06/2014 tarih ve 2013/488-2014/317 sayılı kararın Yargıtayca incelenmesi davacı vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, müvekkili şirketin satın aldığı ... boru ve bağlantı parçalarının....’dan ....’ye ve sonra... Limanından... Bölge Müdürlüğü'ne taşınması için davalı ile anlaşma yapıldığını, ancak yükün yanlış yüklenmesi, konteynerlerde sıkışık şekilde istiflenmesi ve hatalı konteyner tipi kullanılması nedeniyle yükün boşaltılması esnasında hasar oluştuğunu ileri sürerek, 38.429,98 TL’nin davalıdan tahsilini talep ve dava etmiştir.
+Davalı vekili, davanın zamanaşımına uğradığını, malların hasarlanmasından müvekkilinin sorumlu olmadığını, yüklemenin, istiflemenin ve boşaltmanın müvekkili tarafından yapılmadığını, davacının ihbar külfetini yerine getirmediğini savunarak davanın reddini istemiştir.
+Mahkemece bozma ilamına uyularak, iddia, savunma, bilirkişi raporu ve tüm dosya kapsamına göre; davalı taşıyanın malların taşınmasından sorumlu olduğu ve navlun sözleşmesine uygun olarak taşıma işini yaptığı, herhangi bir kusurunun da bulunmadığı, ancak hasarın boşaltma sırasında oluştuğu, malların gemiye yüklenmesi, elden geçirilmesi, ambalajlanması, istifi ve boşaltma işlerinin de davacı tarafça yerine getirildiği gerekçesiyle davanın reddine karar verilmiştir.
+Karar, davacı vekilince temyiz edilmiştir.
+Dosyadaki yazılara, mahkemece uyulan bozma kararı gereğince hüküm verilmiş olmasına ve delillerin takdirinde bir isabetsizlik bulunmamasına göre, davacı vekilinin bütün temyiz itirazları yerinde değildir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacı vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı bakiye 2,50 TL temyiz ilam harcının temyiz edenden alınmasına, 11/05/2015 tarihinde oybirliğiyle karar verildi.
