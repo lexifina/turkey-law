@@ -1,0 +1,8 @@
+7. Ceza Dairesi 2014/31521 E. , 2015/14922 K.
+
+"İçtihat Metni"MAHKEMESİ : Asliye Ceza Mahkemesi
+SUÇ : 4733 sayılı Yasa'ya aykırılık
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Temyiz incelemesine konu bu dosyaya ilişkin suç tarihinin 24.04.2012, iddianame düzenleme tarihinin ise 10.07.2012 olduğu, Dairemizde 2014/21777 esas sayıda aynı gün incelenen...Asliye Ceza Mahkemesinin 2012/1980 esas sayılı dava dosyasındaki suç tarihinin 19.04.2012, iddianame düzenleme tarihinin 08.08.2012 olduğu, ayrıca Yargıtay Cumhuriyet Başsavcılığında incelemesi bulunan ...Asliye Ceza Mahkemesinin 2012/1573 esas, 2012/1550 esas ve 2012/1577 esas sayılı dosyalarına ilişkin suç tarihlerinin 22.03.2012, 22.04.2012 ve 29.03.2012, iddianame düzenleme tarihlerinin ise 12.06.2012, 29.05.2012 ve 12.06.2012 olduğu, anılan dosyalarda da sanık hakkında kaçak ve bandrolsüz sigara satmak eyleminden dava açılıp mahkumiyetine karar verildiği dikkate alınarak, anılan dosyalar getirtilip incelendikten sonra gerektiğinde birleştirilerek, sanığın bu eylemleri bir suç işleme kararı icrası kapsamında işleyip işlemediği ve hakkında 5237 sayılı TCK’nun 43. maddesi uyarınca zincirleme suç hükümlerinin uygulanıp uygulanamayacağı hususu tartışıldıktan sonra bir karar verilmesinin gerekmesi,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün 5320 sayılı yasanın 8/1.maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK.nun 321.maddesi uyarınca sair yönleri incelenmeksizin BOZULMASINA, 11.05.2015 günü oybirliğiyle karar verildi.
