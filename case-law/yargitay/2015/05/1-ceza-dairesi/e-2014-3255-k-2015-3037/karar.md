@@ -1,0 +1,7 @@
+1. Ceza Dairesi 2014/3255 E. , 2015/3037 K.
+
+"İçtihat Metni"SUÇ : Kasten öldürmeye teşebbüs, 6136 sayılı Yasaya aykırılık
+
+Oluşa ve dosya kapsamına göre; Sanık ve mağdur arasında çıkan tartışma sonrasında sanığın tabancayla bir el ateş ederek mağduru sol boyun bölgesinden hayati tehlike geçirmeyecek ve basit tıbbi müdahale ile giderilemeyecek düzeyde yaralayıp eylemine kendiliğinden son vererek mağduru hasteneye götürdüğü olayda; Dairemizin yerleşik uygulamalarına göre, sanık icra hareketlerini tamamlayıp neticenin meydana gelmesini önlediğinden, eyleminin öldürmeye teşebbüs olarak nitelendirilmesi gerekmekle beraber, 5237 sayılı TCK'nun 36. maddesinde düzenlenen gönüllü vazgeçme hükmü gözönünde tutularak kasten yaralama suçundan hüküm kurulması gerektiğinin düşünülmemesi sonuca etkili görülmediğinden bozma nedeni yapılmamıştır.
+Toplanan deliller karar yerinde incelenip, sanık .. mağdur ... kasten yaralama ve 6136 sayılı Yasa’ya muhalefet suçlarının sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suç vasfı tayin edilmiş, cezayı azaltıcı takdiri indirim sebebinin niteliği takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre verilen hükümlerde eleştiri nedeni dışında bir isabetsizlik görülmemiş olduğundan, Cumhuriyet Savcısının suç vasfına, sanık müdafiinin, suç vasfına, lehe hükümlerin
+uygulanmamasına yönelik yerinde görülmeyen temyiz itirazlarının reddiyle, hükümlerin tebliğnamedeki düşünce gibi ONANMASINA, 11/05/2015 gününde oybirliği ile karar verildi.
