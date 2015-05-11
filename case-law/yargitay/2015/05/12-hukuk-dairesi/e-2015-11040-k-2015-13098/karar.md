@@ -1,0 +1,9 @@
+12. Hukuk Dairesi 2015/11040 E. , 2015/13098 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki davalı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+Dairemizin 23.02.2015 tarih ve 2014/35312 Esas, 2015/3464 Karar sayılı geri çevirme kararı ile İcra Dairesi'nin 2013/3642 Esas sayılı takip dosyasının aslının, 06.5.2014 tarihinde yapılan satışa ilişkin masrafların dökümü ile birlikte, artırma şartnamesinin (c) bendinde yer alan ve en yüksek bedel olarak belirtilen 50.132,80 TL'nin dayanağının ilgili icra müdürlüğünden temin edilerek gönderilmesi istenmiştir.
+Mahkemece, ilgili icra dairesine Dairemizin geri çevirme kararının ikmali için 09.3.2015 tarihli müzekkere yazılmış ise de; müzekkere cevabı beklenmeden ve geri çevirme kararının gereği yerine getirilmeden dosya temyiz incelemesi yapılmak üzere yeniden Dairemize gönderilmiştir.
+İade kararlarının aynen yerine getirilmesi yasal zorunluluk teşkil etmekle aksine davranış işin sürüncemede kalmasına yol açacağından, ilgili hakim ve personelin sorumluluğunu doğurur.
+Bu doğrultuda; mahkemece gerekli hassasiyetin gösterilerek sorumluluk doğurabilecek ve yargılamanın uzamasına sebebiyet verebilecek davranıştan kaçınılarak 23.02.2015 tarihli geri çevirme kararında belirtildiği üzere;. İcra Dairesi'nin 2013/3642 Esas sayılı takip dosyasının aslının, 06.5.2014 tarihinde yapılan satışa ilişkin masrafların dökümü ile birlikte, artırma şartnamesinin (c) bendinde yer alan ve en yüksek bedel olarak belirtilen 50.132,80 TL'nin dayanağının ilgili icra müdürlüğünden temin edilerek gönderilmesi için dosyanın mahalline ikinci kez GERİ ÇEVRİLMESİNE, 11.05.2015 gününde oybirliğiyle karar verildi.
