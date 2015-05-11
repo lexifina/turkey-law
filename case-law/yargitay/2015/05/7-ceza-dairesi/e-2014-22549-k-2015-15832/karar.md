@@ -1,0 +1,13 @@
+7. Ceza Dairesi 2014/22549 E. , 2015/15832 K.
+
+"İçtihat Metni"MAHKEMESİ : Asliye Ceza Mahkemesi
+SUÇ : 4733 sayılı Yasa'ya aykırılık
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Sanık ve kaçak eşya konusunda mahkemece verilmiş usulüne uygun bir arama kararı olmadığı gibi gecikmesinde sakınca olduğu gerekçesiyle Cumhuriyet Savcısı tarafından da verilmiş bir yazılı arama izni ya da Cumhuriyet Savcısına ulaşılamaması nedeniyle kolluk amirince verilmiş yazılı arama emri de bulunmaması karşısında hukuka aykırı arama sonucu ele geçen eşyanın yasak delil niteliğinde olduğu, ancak sanığın dava konusu sigaraları ticari amaçla aldığına ve işyerinde depoladığına dair ikrarının bulunduğu cihetle, bu husus bozma nedeni yapılmamıştır.
+Açılan davanın niteliği itibariyle suçtan doğrudan zarar görmeyen ve katılma hakkı bulunmayan Gümrük İdaresi'nin davaya katılan olarak kabul edilip lehine vekalet ücretine hokmulanması,
+Yasaya aykırı, sanığın temyiz itirazları bu nedenlerle yerinde görüldüğünden ve bu hususlar yeniden yargılamayı gerektirmediğinden, 5320 sayılı Yasa'nın 8/1.maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 322.maddesi uyarınca; Gümrük İdaresi'ne vekalet ücreti verilmesine ilişkin kısmın hükümden çıkartılmasına karar verilmek suretiyle, sair kısımları aynen bırakılan hükmün DÜZELTİLEREK ONANMASINA, 11.05.2015 günü oyçokluğu ile karar verildi.
+
+KARŞI OY
+
+5271 sayılı CMK'nın 116/119.maddelerinde arama kararının hangi hallerde ve ne şekilde alınacağı kanun koyucu tarafından açıkça düzenlenmiş olup, sanık ve dava konusu kaçak eşya hakkında mahkemece verilmiş bir arama kararı olmadığı gibi, gecikmesinde sakınca olduğu gerekçesiyle Cumhuriyet Savcısı tarafından da verilmiş bir yazılı arama izni ya da Cumhuriyet Savcısına ulaşılamaması nedeniyle kolluk amirince verilmiş yazılı arama emri de bulunmaması karşısında, hukuka aykırı arama sonucu ele geçen eşyanın yasak delil niteliğindeki sigaraların kaçak ve bandrolsüz olduğu yapılan bilirkişi incelemesiyle belirlendiği mahkemecede bilirkişi raporunun hükme esas alındığı, halbuki suçun maddi konusu olan usulsüz arama sonucu ele geçen sigaralar yok sayılıp üzerinde herhangi bir inceleme yapılmaması gerekirdi.Anayasa'nın 38/2, 5271 sayılı CMK'nın 206/2-a, 217/2, 230/1 madde ve fıkralarına göre, hukuka aykırı surette elde edilen delillere dayanılarak mahkumiyet hükmü kurulamayacağı gözetilerek, sanığın beraati gerektiği düşüncesiyle bozma yerine sayın çoğunluğun verdiği düzeltilerek onama kararına katılmıyorum.
