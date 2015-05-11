@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2014/19213 E. , 2015/7847 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle yaralama
+Hüküm : CMK'nın 231. maddesi uyarınca açıklanan TCK'nın 89/4, 22/3, 62/1, 50/1-a, 52/2-4. maddeleri gereğince mahkumiyet
+
+Taksirle yaralama suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Taksirle yaralama suçundan mahkemenin, 03.06.2010 tarih ve 2010/76 E- 2010 /195 K sayılı, 06.07.2010 tarihinde kesinleşen kararı ile hakkında hükmün açıklanmasının geri bırakılması kararı verilip, 5 yıl denetim süresi belirlenen sanığın, denetim süresi içinde işlediği kasıtlı suç nedeniyle, ... Sulh Ceza Mahkemesi'nin 27.03. 2013 tarih ve 2012/1342 E - 2013/489 K. sayılı ilamı ile mahkumiyetine karar verildiği, bu kararın 22.12.2013 tarihinde kesinleştiği, CMK’nın 231/11. maddesi gereğince yapılan ihbar üzerine duruşma açılarak, 03.06.2010 tarih ve 2010/76 E- 2010 /195 K sayılı hükmün açıklanması ile yetinilmesi gerekirken, 5271 sayılı CMK'nın 231. maddesinin 11. fıkrası uyarınca; ancak, kendisine yüklenen yükümlülükleri yerine getiremeyen sanık hakkında durumunun değerlendirilerek, kısmi infaz veya koşulların varlığı halinde, TCK'nın 50. ve 51. maddelerinin uygulanması suretiyle yeni bir mahkumiyet hükmü kurulabileceği gözetilmeksizin, yeniden suç işleyen sanık hakkında, önceki hükmün açıklanması ile yetinilmesi yerine, kurulan hükümdeki hapis cezasının adli para cezasına çevrilmesi, aleyhe temyiz bulunmadığından bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın erteleme ve hükmün açıklanmasının geri bırakılması hükümlerinin uygulanması gerektiğine ilişkin temyiz itirazlarının reddiyle, hükmün isteme uygun olarak ONANMASINA, 11/05/2015 tarihinde oybirliğiyle karar verildi.
