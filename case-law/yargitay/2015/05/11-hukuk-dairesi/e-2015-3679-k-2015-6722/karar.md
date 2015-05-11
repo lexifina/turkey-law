@@ -1,0 +1,7 @@
+11. Hukuk Dairesi 2015/3679 E. , 2015/6722 K.
+
+"İçtihat Metni"MAHKEMESİ : FİKRİ VE SINAÎ HAKLAR HUKUK MAHKEMESİ
+
+Dava, marka hakkına tecavüz ve haksız rekabetin tespiti, önlenmesi, durdurulması ve hükmün ilanı istemlerinden ibarettir. Mahkemece yukarda tarih ve numarası verilen karar ile dava kabul edilmiş, karar taraf vekilleri tarafından temyiz edilmiş olmakla dosya Dairemize gönderilmiş olup, bu aşamada davacı vekili ile davalı vekilinin 20.04.2015 tarihli iki ayrı dilekçe ile davadan ve temyiz isteminden karşılıklı olarak feragat ettiklerini bildirdikleri gözlenmiş olmakla dosya re'sen ele alındı, gereği görüşülüp düşünüldü.
+Uyuşmazlık, tarafların üzerinde serbestçe tasarruf edebilecekleri nitelikte olup temyiz aşamasında sunulan davadan feragat dilekçesi HMK'nın 74. maddesi de gözetildiğinde, HMK’nın 307 vd. maddeleri uyarınca sonuç doğurucu niteliktedir. Bu nedenle, Yargıtay İBK’nun 11.4.1940 gün ve 70 sayılı ve HGK’nun 21.11.1981 gün ve 1981/2-551 sayılı kararları uyarınca, öncelikle, davadan feragate ilişkin bir hüküm verilmesini teminen yerel mahkeme kararının bozulmasına karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle yerel mahkeme kararının BOZULMASINA, bozma sebep ve şekline göre mümeyyiz taraf vekillerinin temyizden feragat istemleriyle ile ilgili bir inceleme yapılmasına yer olmadığına, ödedikleri temyiz peşin harcın istekleri halinde temyiz edenlere iadesine, 11/05/2015 tarihinde oybirliğiyle karar verildi.
