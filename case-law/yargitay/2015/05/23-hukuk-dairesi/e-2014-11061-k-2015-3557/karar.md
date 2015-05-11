@@ -1,0 +1,14 @@
+23. Hukuk Dairesi 2014/11061 E. , 2015/3557 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki sıra cetvelindeki sıra itiraz davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın reddine yönelik olarak verilen hükmün süresi içinde davacı vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+
+- K A R A R -
+
+Davacı vekili, müvekkili tarafından .... İcra Müdürlüğü'nün 2012/1483 sayılı dosyası ile borçlu ... hakkında icra takibi yapıldığını, davalı alacaklı tarafından da aynı borçlu aleyhine icra takibi yapılan .... İcra Müdürlüğü'nün 2011/1197 sayılı dosyasında borçluya ait ... plakalı aracın satışının gerçekleştirildiğini, satış bedelinin düzenlenen sıra cetveline göre 1. sıradaki rehin alacaklısı olan davalıya ödenmesine karar verildiğini, ancak TMK'nın 938. maddesinin taşınırların ancak zilyetliğin devri suretiyle rehnedilebileceklerini öngördüğünü, sıra cetveli yapılan 2011/1197 sayılı takip dosyanın alacaklısı ile rehin alacaklının aynı şahıs olduğunu, rehinli aracın trafikten men edildiği ve dolayısıyla da rehin alacaklısının zilyetliğinde bulunmadığının haciz zaptı ile tespit edildiğini, rehin alacaklısı olan davalının alacağının muvazaalı olduğunu ileri sürerek, sıra cetvelinden çıkartılarak satış bedelinin müvekkilinin alacaklı olduğu icra dosyasına ödenmesine karar verilmesini talep ve dava etmiştir.
+Davalı vekili, TMK'nın 940/2. maddesi uyarınca "kanun gereğince bir sicile tescili zorunlu olan taşınır mallar üzerinde zilyetlik devredilmeden de, taşınır malın kayıtlı bulunduğu sicile yazılmak suretiyle" rehin kurulabileceğini, müvekkilinin borçluya sattığı ... plakalı aracın satışı nedeniyle bakiye kalan 8.000,00 TL alacağı için satım konusu araca rehin konulduğunu, alacağının muvazaalı olmadığını savunarak, davanın reddini istemiştir.
+Mahkemece iddia, savunma ve tüm dosya kapsamına göre; kanun hükmü uyarınca devir ve teslim yapılmadan da rehin imkanının tanındığı, davalı ile borçlu arasında araç satışının gerçekleştiği, araç bedelinin bir kısmının borçlu tarafından ödendiği, aracın borçlu adına kayıt ve tescilinin yapılması ile araç satış bedelinden kalan borca istinaden rehnin konulduğu, davacının iddiasını ispatlıyamadığı başkaca somut delil sunamadığı gerekçesiyle, davanın reddine karar verilmiştir.
+Kararı, davacı vekili temyiz etmiştir.
+Dosyadaki yazılara, kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davacı vekilinin temyiz itirazları yerinde görülmemiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, davacı vekilinin tüm temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenden alınmasına, kararın tebliğinden itibaren 10 gün içerisinde karar düzeltme yolu açık olmak üzere, 11.05.2015 tarihinde oybirliğiyle karar verildi.
