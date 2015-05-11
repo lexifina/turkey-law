@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2015/3437 E. , 2015/7808 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Hüküm : Davanın kısmen kabulü ile 2.200 TL maddi, 4.000 TL manevi tazminatın davalı Hazineden alınarak davacıya verilmesine
+
+Davacının tazminat talebinin kısmen kabulüne ilişkin hüküm, davalı vekili ve davacı vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Bozma ilamına uyularak yapılan incelemeye, toplanıp karar yerinde gösterilen delillere, incelenen dosya kapsamına göre, davacı vekilinin tüm, davalı vekilinin sair temyiz itirazlarının reddine, ancak;
+29/05/1957 tarih ve 4-16 sayılı Yargıtay İçtihadı Birleştirme Kararında da belirtildiği üzere, vekalet ücreti, yargılama giderleri kapsamında olup, bu hakkın asıl davadan bağımsız olarak dava konusu yapılamayacağı ancak ait olduğu davada hüküm altına alınması gereken ve ilgili davada temyizen incelenebilecek haklardan olduğundan, ceza davasında ödenmeyen vekalet ücretinin, maddi tazminat kapsamında ayrıca dava konusu edilemeyeceğinin belirtilmiş olması karşısında, tazminat talebinin dayanağı olan ceza dava dosyasında, beraatine hükmedilen davacı lehine ''2.200'' TL vekalet ücretinin maddi tazminat olarak hüküm altına alınması,
+İsabetsiz olup, davalı vekilinin temyiz itirazları bu nedenle yerinde görüldüğünden hükmün 5320 sayılı Kanunun 8/1. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince BOZULMASINA; ancak, yeniden yargılama yapmayı gerektirmeyen bu hususun aynı Kanunun 322. maddesine göre düzeltilmesi mümkün bulunduğundan, davacı lehine ceza dava dosyasına ilişkin vekalet ücreti olarak hükmolunan ‘’2.200’’ TL maddi tazminata ilişkin birinci bendin hüküm fıkrasından çıkartılması suretiyle sair yönleri usul ve kanuna uygun olan hükmün DÜZELTİLEREK ONANMASINA, 11.05.2015 tarihinde oybirliğiyle karar verildi.
