@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2014/16070 E. , 2015/6102 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında ... çalışma alanında bulunan 101 ada 82 parsel sayılı 4.811,57 metrekare yüzölçümündeki taşınmaz kazandırıcı zamanaşımı zilyetliği nedeniyle ... adına tespit edilmiştir. Davacı ..., çekişmeli taşınmazın devletin hüküm ve tasarrufu altındaki yerlerden olduğuna, davacı ... ise çekişmeli taşınmazın 545.68 metrekarelik kısmının kazandırıcı zamanaşımı zilyetliği nedeni ile kendisine ait olduğu iddiasına dayanarak ayrı ayrı dava açmıştır. Mahkemece dava dosyaları birleştirilerek yapılan yargılama sonunda davacı ... davasının reddine, davacı ...'nın davasının kabulü ile çekişmeli 101 ada 82 parsel sayılı taşınmazın fen bilirkişi raporunda (B) harfi ile gösterilen 545.68 metrekarelik kısmının davacı ... adına aynı adanın son parsel numarası verilmek üzere tesciline karar verilmiş; hüküm, davacı ... vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, ... harçtan muaf olduğundan harç alınmasına yer olmadığına, 11.05.2015 gününde oybirliği ile karar verildi.
