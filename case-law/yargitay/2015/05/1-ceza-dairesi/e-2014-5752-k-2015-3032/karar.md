@@ -1,0 +1,6 @@
+1. Ceza Dairesi 2014/5752 E. , 2015/3032 K.
+
+"İçtihat Metni"SUÇ : Tasarlayarak bir suçu gizlemek, başka bir suçun delillerini gizlemek ya da yakalanmamak için öldürme, nitelikli yağma
+
+Toplanan deliller karar yerinde incelenip, sanığın nitelikli yağma ve nitelikli yağma suçunun işlenmesini kolaylaştırmak amacı ile tasarlayarak öldürme suçlarının sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suçların niteliği tayin, cezaları azaltıcı bir sebep bulunmadığı takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre bozmaya uyularak verilen hükümlerde isabetsizlik görülmemiş olduğundan, sanık müdafiinin temyiz dilekçesinde ve duruşmalı incelemede savunma hakkının kısıtlandığına, sanığın cezai ehliyetinin bulunmadığına, meşru savunmaya, suç vasfına, haksız tahrike, takdiri indirim uygulanması gerektiğine, vesaireye yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle, kısmen re'sen de temyize tabi olan hükümlerin tebliğnamedeki düşünce gibi (ONANMASINA), 12/05/2015 gününde oybirliği ile karar verildi.
+12/05/2015 gününde verilen işbu karar Yargıtay Cumhuriyet Savcısı ..'in huzurunda ve duruşmada savunmasını yapmış bulunan sanık ... müdafii Avukat ... 'un yokluğunda 14/05/2015 gününde usulen ve açık olarak anlatıldı.
