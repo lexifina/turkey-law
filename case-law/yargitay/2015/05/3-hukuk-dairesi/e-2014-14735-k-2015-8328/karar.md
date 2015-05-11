@@ -1,0 +1,10 @@
+3. Hukuk Dairesi 2014/14735 E. , 2015/8328 K.
+
+"İçtihat Metni"MAHKEMESİ : ANKARA 11. TÜKETİCİ MAHKEMESİ
+TARİHİ : 28/05/2014
+NUMARASI : 2013/2267-2014/1258
+
+Taraflar arasındaki aboneliğin tesisi davasının mahkemece yapılan yargılaması sonucunda, davanın kabulüne yönelik olarak verilen hükmün, süresi içinde davalı vekili tarafından temyiz edilmesi üzerine; temyiz dilekçesinin kabulüne karar verildikten sonra, dosya içerisindeki kağıtlar okunup gereği düşünüldü:
+
+Y A R G I T A Y K A R A R I
+Dosyadaki yazılara, kararın dayandığı delillerle kanuni gerektirici sebeplere ve özellikle delillerin takdirinde bir isabetsizlik görülmemesine göre, yerinde bulunmayan bütün temyiz itirazlarının reddi ile usul ve kanuna uygun olan hükmün ONANMASINA, 584.90 TL fazla alınan temyiz harcının istek halinde temyiz edene iadesine, 11.05.2015 günü oybirliğiyle karar verildi.
