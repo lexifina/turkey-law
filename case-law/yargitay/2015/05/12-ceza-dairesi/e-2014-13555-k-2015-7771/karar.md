@@ -1,0 +1,12 @@
+12. Ceza Dairesi 2014/13555 E. , 2015/7771 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Suç : Taksirle öldürme
+Hükümler : 1- Sanık ... hakkında: TCK'nın 85/2, 62/1, 53/6, 63. maddeleri gereğince mahkumiyet
+2- Katılan sanık ... hakkında: TCK'nın 85/1, 62/1, 50/1-a, 52/2-4. maddeleri gereğince mahkumiyet
+
+Taksirle öldürme suçundan sanığın ve katılan sanığın mahkumiyetlerine ilişkin hükümler, sanık müdafii ve katılan sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafiinin bir nedene dayanmayan, katılan sanığın kusur durumuna, hükmedilen hapis cezasının ertelenmemiş olmasına, hükmün açıklanmasının geri bırakılmamasına ilişkin sair temyiz itirazlarının reddine, ancak;
+1- Yargıtay Ceza Genel Kurulu'nun 07/07/2009 tarih 2009/9-62-191 sayılı kararında da vurgulandığı üzere, taksirli suçlar açısından TCK'nın 61/1. maddesinin (g) bendinde yer alan “failin güttüğü amaç ve saiki” gerekçesine dayanılamayacağının gözetilmemesi,
+2- Katılan sanığa hükmedilen uzun süreli hapis cezasının adli para cezasına çevrilmesine karar verilirken, uygulanan kanun maddesinin, “TCK'nın 50/4. maddesi atfıyla aynı Kanun'un 50/1-a maddeleri” yerine, “TCK'nın 50/1-a maddesi” olarak gösterilmesi suretiyle CMK'nın 232/6. maddesine ve adli para cezasının belirlenmesine esas tam gün sayısının gösterilmemesi suretiyle TCK'nın 52/3. maddesine aykırı hareket edilmesi,
+Kanuna aykırı olup, sanık müdafiinin ve katılan sanığın temyiz itirazları bu itibarla yerinde görüldüğünden, hükümlerin bu nedenlerle 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince BOZULMASINA; ancak, yeniden yargılama gerektirmeyen bu hususlarda aynı Kanun'un 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden; A ve B harfiyle gösterilen hükümlerin 1 numaralı paragraflarındaki, “suçun sebep ve saikleri,” ibarelerinin hükümlerden çıkarılması, B harfiyle gösterilen hükmün 6 numaralı paragrafındaki, “TCK nın 50/1-a, 52/2 maddesi” ibaresinin, “TCK'nın 50/4. maddesi atfıyla aynı Kanun'un 50/1-a ve 52/2. maddeleri”, aynı paragraftaki, “12.100,00 TL” ibaresinin, “605 gün karşılığı 12.100,00 TL” şeklinde değiştirilmesi suretiyle, sair yönleri usul ve kanuna uygun bulunan hükümlerin DÜZELTİLEREK ONANMASINA, 11.05.2015 tarihinde oybirliğiyle karar verildi.
