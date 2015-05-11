@@ -1,0 +1,9 @@
+18. Hukuk Dairesi 2014/17614 E. , 2015/7866 K.
+
+"İçtihat Metni"Davacılar ... vd. ile davalı ... aralarındaki ... Mahallesi 231 ada 48, 49 ve 50 parsel sayılı taşınmazların kamulaştırmasız el atma nedenine dayalı taşınmaz bedelinin tazmini ve ecrimisil davasına dair ...Asliye Hukuk Mahkemesinden verilen 16.04.2013 günlü ve 2011/390-2013/209 sayılı hükmün bozulması hakkında Dairece verilen 03.07.2014 günlü ve 2014/10348-2014/11942 sayılı ilama karşı davalı vekili tarafından karar düzeltme isteminde bulunulmuştur.
+Bu isteğin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+Davalı vekilinin karar düzeltme istemi üzerine dosya ve eklerinin yeniden incelenmesi sonucunda; 2942 sayılı Kamulaştırma Kanunu'nun 6487 sayılı Kanunla değiştirilen Geçici 6. maddesinin onikinci ve onüçüncü fıkraları 13.03.2015 tarihli Resmi Gazete'de yayımlanan ...'nin 13.11.2014 tarih ve 2013/95 Esas, 2014/176 Karar sayılı kararıyla iptal edildiğinden 04.11.1983 tarihinde sonra el atılan taşınmazlar yönünden; kamulaştırmasız el atma nedeniyle açılan davalarda mahkeme ve icra harçları ile her türlü vekalet ücretinin nispi olarak uygulanması gerektiği yönünde getirtilen bu yasal düzenlemeye göre ve karar düzeltmeye gelen davalının sıfatı dikkate alındığında mahkemece nispi harca ve davalı idare lehine nispi vekalet ücretine hükmedilmesi nedeniyle bu yönlerden bozma yapılmasına gerek olmadığı anlaşıldığından davalı vekilinin karar düzeltme isteminin kabulüne, Dairemizin 03.07.2014 gün ve 2014/10348 Esas-2014/11942 Karar sayılı bozma kararının 4 nolu bendinin son satırında yer alan "harç ve" sözcüklerinin yerinin "davacılar lehine" sözcüklerinin yazılmasına ve bozma kararındaki diğer hususların aynen muhafazasına, karar düzeltme harcının istek halinde düzeltme isteyene iadesine, 11.05.2015 gününde oybirliğiyle karar verildi.
+NE.
