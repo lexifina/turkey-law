@@ -1,0 +1,13 @@
+14. Hukuk Dairesi 2014/12885 E. , 2015/5264 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Davacı vekili tarafından, davalılar aleyhine 12.05.2010 gününde verilen dilekçe ile ortaklığın giderilmesi istenmesi üzerine yapılan duruşma sonunda; davanın kabulüne dair verilen 27.12.2013 günlü hükmün Yargıtayca incelenmesi bir kısım davalılar tarafından istenilmekle süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+K A R A R
+Dava, ortaklığın giderilmesi isteğine ilişkindir.
+Mahkemece, ortaklığın satış suretiyle giderilmesine karar verilmiştir.
+Bir kısım davalılar hükmü temyiz etmiştir.
+1-Yapılan yargılamaya, toplanan delillere ve dosya kapsamına göre bir kısım davalıların aşağıdaki bendin kapsamı dışında kalan temyiz itirazları yerinde görülmemiş, reddi gerekmiştir.
+2- Paydaşlığın (ortaklığın) giderilmesi davaları, paylı mülkiyet veya elbirliği mülkiyetine konu taşınır veya taşınmaz mallarda paydaşlar (ortaklar) arasında mevcut birlikte mülkiyet ilişkisini sona erdirip ferdi mülkiyete geçmeyi sağlayan, iki taraflı, tarafları için benzer sonuçlar doğuran davalardır. Bu nedenle sonuçta kazanan ve kaybeden taraftan söz edilemeyeceğinden yargılama giderleri ve vekalet ücretinin taraflara payları oranında yükletilmesi gerekir.
+Somut olaya gelince; satış bedeli üzerinden % 011,38 oranında alınacak harcın paydaşların tapudaki payları oranında alınmasına karar verilmemesi ve vekil ile temsil olunan davalı Hazine vekili yararına Avukatlık Asgari Ücret Tarifesi uyarınca vekalet ücreti takdir olunmaması doğru görülmemiş ise de bu hususlar kararın bozulmasını ve yeniden yargılama yapılmasını gerektirmediğinden HUMK’nın 438/7 maddesi gereğince hüküm sonucunun aşağıdaki şekilde düzeltilerek onanmasına karar vermek gerekmiştir.
+SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle bir kısım davalıların diğer temyiz itirazlarının reddine, 2. bent uyarınca hüküm fıkrasının satış bedeli üzerinden alınacak harca ilişkin 6 numaralı bendinin çıkartılarak yerine " satış bedeli üzerinden % 011,38 oranında paydaşların tapudaki payları oranında harç alınmasına" cümlesi eklenmek suretiyle ve hüküm fıkrasına "davalı maliye hazinesi kendini vekil ile temsil ettirdiğinden, hüküm tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesine göre 990,00 TL maktu vekalet ücretinin taraflardan tapu kaydındaki ve mirasçılık belgesindeki payları oranında alınarak bu davalıya verilmesine'' bendinin eklenmesine, hükmün HUMK'nun 438/7. maddesi gereğince DEĞİŞTİRİLMİŞ ve DÜZELTİLMİŞ bu şekliyle ONANMASINA, peşin yatırılan harcın istek halinde yatırana iadesine, 11.05.2015 tarihinde oybirliği ile karar verildi.
