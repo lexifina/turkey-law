@@ -1,0 +1,9 @@
+12. Hukuk Dairesi 2015/3422 E. , 2015/13248 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki borçlu tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+Alacaklı tarafından borçlu ...hakkında çeke istinaden yapılan ve kesinleşen kambiyo senetlerine mahsus haciz yoluyla takip sonucu, borçlu iş ortaklığının malları hakkında haciz ve satış işlemleri başlatılmış, borçlu iş ortaklığının ortaklarından ......, adi ortaklığın tüzel kişiliği olmadığından bahisle icra müdürlüğü işleminin iptali talebiyle icra mahkemesine şikayette bulunmuş, mahkemece şikayetin süre nedeniyle reddine karar verilmiştir.
+Başvuru haczin kaldırılmasına ilişkin olup, hacze yönelik şikayetin en geç satış tarihine kadar yapılması gerekir. Satışla beraber haciz kalkacağından, dolayısıyla bu tarihten sonra haczin kaldırılması isteminin konusu bulunmayacağından dinlenme olanağı yoktur.
+Borçlunun şikayeti her ne kadar kamu düzenine ilişkin olup, İİK'nun 16/2. maddesi uyarınca süreye tâbi değil ise de, şikayet tarihinden önce hacizli mallar satılarak paraya çevrildiğinden ve dolayısıyla şikayetin dinlenme olanağı bulunmayıp mahkemenin ret kararı sonucu itibariyle doğru olduğundan kararın onanması gerekmiştir.
+SONUÇ: Borçlunun temyiz itirazlarının reddi ile sonucu doğru mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366. ve HUMK'nun 438. maddeleri uyarınca (ONANMASINA), alınması gereken 27,70 TL temyiz harcından, evvelce alınan harç varsa mahsubu ile eksik harcın temyiz edenden tahsiline, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 11.05.2015 gününde oybirliğiyle karar verildi.
