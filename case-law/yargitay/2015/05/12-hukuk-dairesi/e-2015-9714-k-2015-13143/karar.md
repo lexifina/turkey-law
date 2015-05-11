@@ -1,0 +1,10 @@
+12. Hukuk Dairesi 2015/9714 E. , 2015/13143 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki şikayetçi tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Sair temyiz itirazları yerinde değil ise de;
+İİK'nun 134/2. maddesinde; “İhalenin feshini, Borçlar Kanunu'nun 226. maddesinde yazılı sebepler de dahil olmak üzere yalnız satış isteyen alacaklı, borçlu, tapu sicilindeki ilgililer ve pey sürmek suretiyle ihaleye iştirak edenler yurt içinde bir adres göstermek koşuluyla icra mahkemesinden şikayet yolu ile ihale tarihinden itibaren yedi gün içinde isteyebilirler” hükmüne yer verilmiştir.
+Somut olayda, şikayetçi üçüncü kişi yukarıda belirtilen kişilerden olmadığından ihalenin feshini talep edemez. Mahkemenin belirtilen nedenle istemin reddi yönündeki kararı yerindedir.
+Ancak; ihalenin feshi istemi aktif husumet ehliyeti yokluğu nedeniyle reddedildiğine göre, bu durumda İİK'nun 134/2. maddesi uyarınca işin esasına girilmediğinden şikayetçi aleyhine para cezasına hükmedilmemesi gerekirken, şikayetçinin para cezası ile sorumlu tutulması isabetsiz olup, hükmün bu nedenle bozulması gerekir ise de, anılan yanlışlığın giderilmesi yeniden yargılama yapılmasını zorunlu kılmadığından kararın düzeltilerek onanması gerekmiştir.
+SONUÇ : Şikayetçinin temyiz itirazlarının kısmen kabulü ile İcra Hukuk Mahkemesi'nin 25.02.2015 tarih ve 2014/626 E., 2015/105 K. sayılı kararının para cezası ile ilgili (2) numaralı bendinin karar metninden tamamen çıkarılmasına, kararın düzeltilmiş bu şekliyle İİK'nun 366. ve HUMK’nun 438. maddeleri uyarınca (ONANMASINA), mahkeme kararı düzeltilerek onandığından harç alınmasına yer olmadığına, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 11/05/2015 gününde oybirliğiyle karar verildi.
