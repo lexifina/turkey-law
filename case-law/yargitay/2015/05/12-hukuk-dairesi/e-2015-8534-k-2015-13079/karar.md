@@ -1,0 +1,11 @@
+12. Hukuk Dairesi 2015/8534 E. , 2015/13079 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki alacaklı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+1-İşin niteliği bakımından temyiz tetkikatının duruşmalı olarak yapılmasına, HUMK'nun 438. ve İİK'nun 366. maddeleri hükümleri müsait bulunmadığından bu yoldaki isteğin reddi oybirliğiyle kararlaştırıldıktan sonra işin esası incelendi:
+2-Kural olarak ileride doğacak muhtemel bir hakkın haczi mümkün değildir. İİK'nun 89. maddesi gereğince üçüncü şahsa, borçlunun, nezdinde doğmuş ve doğacak hak ve alacaklarının haczi şeklinde haciz ihbarnamesi çıkarılması halinde, üçüncü şahsın sorumluluğu, haciz ihbarnamesinin kendisine ulaştığı tarihteki mevcut (fiili) durumla sınırlıdır. Rutin ödemeler (kira alacakları vs.) dışında ileride doğacak, doğması muhtemel bir hakkın bu aşamada üçüncü şahıslarca net olarak bilinmesi mümkün olmadığından, haciz ihbarnamesi muhtemel alacaklar açısından sonuç doğurmaz.
+Borçlunun, üçüncü kişi nezdinde ileride doğması muhtemel alacaklarının haczi ise;ancak İİK'nun 78. maddesi kapsamında gönderilecek haciz yazısı ile mümkündür.
+Somut olayda, alacaklı tarafından üçüncü kişiye İİK'nun 78. maddesi uyarınca gönderilen haciz müzekkeresi ile borçlunun doğacak tüm hak ve alacakları ile hakedişleri üzerine haciz konulduğu görülmektedir. Yukarıda açıklandığı üzere;borçlu şirketin şikayetçi üçüncü kişi nezdinde doğacak alacaklarının bu şekilde haczi mümkün olduğundan kanuna aykırılık bulunmamaktadır.
+O halde,mahkemece, şikayetin tümden reddine karar verilmesi gerekirken; yanılgılı değerlendirmeyle yazılı şekilde hüküm tesisi isabetsizdir.
+SONUÇ : Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yukarıda (2) nolu bentte yazılı nedenlerle İİK'nun 366. ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 11/05/2015 gününde oybirliğiyle karar verildi.
