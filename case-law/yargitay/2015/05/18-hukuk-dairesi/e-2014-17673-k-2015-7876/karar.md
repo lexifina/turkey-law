@@ -1,0 +1,20 @@
+18. Hukuk Dairesi 2014/17673 E. , 2015/7876 K.
+
+"İçtihat Metni"Davacı Karayolları Genel Müdürlüğü ile davalılar ... vd. aralarındaki...arsel sayılı taşınmazın kamulaştırma bedelinin tespiti ve idare adına tescili davasına dair ...Hukuk Mahkemesinden verilen 24.12.2013 günlü ve 2010/323-2013/1333 sayılı hükmün onanması hakkında Dairece verilen 10.06.2014 günlü ve 2014/8917-2014/10267 sayılı ilama karşı davalılardan ... vekili tarafından karar düzeltme isteminde bulunulmuştur.
+Bu isteğin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+Davalı ... vekilinin karar düzeltme istemi üzerine dosya ve eklerinin yeniden incelenmesi sonucunda mahkeme kararının aşağıda açıklanan nedenlerle bozulması gerekirken onandığı bu kez yapılan incelemeden anlaşıldığından davalı vekilinin karar düzeltme isteminin kabulüne, Dairemizin 10.06.2014 gün ve 2014/8917 Esas - 2014/10267 Karar sayılı onama karının kaldırılmasına karar verildikten sonra dosyadaki tüm bilgi ve belgelerin incelenmesi sonucunda;
+1-2942 sayılı Kamulaştıram Yasasının 4650 sayılı Yasayla değişik 11. maddesinin birinci fıkrasının (g) bendi gereğince arsalarda kamulaştırma gününden önceki özel amacı olmayan emsal satışlara göre değer tespiti gerekir. Dosya içindeki belgelerden, bilirkişi kurulunca somut emsal olarak incelenen Hacı İshaklı Köyü 1579 parsel sayılı taşınmazın 29.03.2010 tarihli satışının serbest satış olmayıp kamulaştırma nedeniyle malikin kamulaştırmayı yapan idareyle uzlaşması sonucu tespit edilen kamulaştırma bedeli olduğu anlaşıldığından emsal olarak kabul edilemez.
+Buna göre mahkemece, dava konusu taşınmazın arsa niteliğinde olduğu kabul edildiğine göre Kamulaştırma Kanununun kıymet takdiri esaslarını gösteren 11. maddesinin arsalara ilişkin (g) bendi uyarınca kamulaştırma gününden önce özel amacı olmayan emsal satışlara göre satış değerinin tespiti ve bedelin tespitinde etkisi olan diğer unsurlarda dikkate alınarak (ı) bendi gereğince her unsurun gerekçeleri ve değere katkı oranları ayrı ayrı belirlenip dayanakları gösterilmek suretiyle değerlendirilerek kamulaştırma bedelinin saptanması gerektiğini düşünülmemesi,
+Doğru görülmemiştir.
+Ayrıca;
+2-Anayasa Mahkemesi 1. Bölümünün 19.12.2013 tarih ve 2013/817 sayılı kararında, kamulaştırma bedelinin tespiti için açılan davada uzun süren bir yargılama sonunda, dava tarihi itibarıyla belirlenen bedele hükmedilmesinin Anayasanın 35. maddesinde güvence altına alınan mülkiyet hakkının ihlal edildiği kabul edilerek mal sahibine tazminat ödenmesi gerektiği belirtilmiştir.
+Yasa koyucu da, bu hak ihlalini dikkate alarak, 6459 sayılı Kanunun 6. maddesiyle 2942 sayılı Kanunun 10. maddesine eklenen fıkrada (yürürlük tarihi 30.04.2013) kamulaştırma bedelinin tesbiti için açılan davanın dört ay içinde sonuçlandırılmaması halinde, tespit edilen bedele bu sürenin bitiminden itibaren faiz uygulanmasına ilişkin düzenleme getirmiştir.
+../...
+
+2014/17673-2015/7876 -2-
+
+Her ne kadar, getirilen bu faiz hükmü maddi hukuka ilişkin olup, aynı yasanın 29. maddesi gereğince yayımı tarihinden sonra açılacak davalara uygulanması gerekir ise de; 30.04.2013 tarihinden sonra açılacak davalar için yapılan bu düzenleme ile Anayasa Mahkemesinin makul süreyi aşan yargılamanın hak ihlali oluşturduğuna ilişkin kararı birlikte değerlendirildiğinde, 30.04.2013 tarihinden önce açılmış ve henüz kesinleşmemiş kamulaştırma bedelinin tespiti ve tescili davalarında öngörülen dört aylık yargılama süresinin makul süre kabul edilerek, hakkaniyet gereğince taşınmaz malikinin zararının giderilmesi amacıyla dava tarihinden itibaren dört aylık sürenin bittiği tarihten, karar tarihine kadar tespit edilen kamulaştırma bedeline faiz uygulanması gerektiğinden de hükmün bozulması gerekmiştir.
+Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA, karar düzeltme harcının istek halinde düzeltme isteyene iadesine, 11.05.2015 gününde oybirliğiyle karar verildi.
