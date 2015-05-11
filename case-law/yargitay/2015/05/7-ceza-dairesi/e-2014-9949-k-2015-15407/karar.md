@@ -1,0 +1,10 @@
+7. Ceza Dairesi 2014/9949 E. , 2015/15407 K.
+
+"İçtihat Metni"MAHKEMESİ : Ağır Ceza Mahkemesi
+SUÇ : 5411 sayılı Kanuna Muhalefet
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Sair temyiz itirazları yerinde değil ise de;
+Sanığın kıdemli servis yetkilisi olarak çalıştığı bankada, banka müşterilerinin hesaplarından onların bilgisi dışında sahte imza atmak suretiyle hesaplarından virman yoluyla aktarmalar yapıp, yine sahte imzalar atmak suretiyle fişler düzenlediği ve mevduat hesaplarındaki paraların bir kısmını kendisi ve yakınlarının hesaplarına ya da gerçekte var olmayan sahte hesaplara kıymet virmanı işlemi gerçekleştirdiği iddia edilmesi karşısında mudilere ait bankada mevcut orjinal imzalarla, bilirkişi ve müfettiş raporunda belirtilen sahte mudi imzası taşıyan fişlerdeki imzalar karşılaştırılıp, aldatma kabiliyetinin bulunup bulunmadığının mahkemece saptanması, işlemlerin çokluğu ve duraksama halinde mahkemeye yardımcı olma ve aydınlatma bakımından bankacılık işlemleri konusunda uzman bir bilirkişinin görüşüne başvurulup, her bir işlem bakımından duraksamaya yer bırakmayacak şekilde, eylemlerin ayrı ayrı basit veya nitelikli zimmet olup olmadıkları tespit edilerek, sonucuna göre bir karar verilmesi gerekirken, eksik incelemeye dayalı olarak, tüm eylemler basit zimmet kabul edilmek suretiyle yazılı şekilde karar verilmesi,
+2-Mahkemece sanığın banka zararını kovuşturma başladıktan sonra tamamen ödediği kabul edildiği halde 5411 sayılı Kanunun 160/5.maddesi uyarınca 1/3 oranında indirim yapılması gerekirken 1/2 oranında indirim yapılması suretiyle eksik ceza tayini;
+Yasaya aykırı, katılan vekilinin, sanık müdafiinin ve O yer Cumhuriyet Savcısının temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün 5320 sayılı Yasanın 8/1.maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK.nun 321.maddesi uyarınca BOZULMASINA, 11.05.2015 günü oybirliğiyle karar verildi.
