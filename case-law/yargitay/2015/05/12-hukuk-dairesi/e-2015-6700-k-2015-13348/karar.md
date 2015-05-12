@@ -1,0 +1,9 @@
+12. Hukuk Dairesi 2015/6700 E. , 2015/13348 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki borçlu tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+Sair temyiz itirazları yerinde değil ise de;
+İİK'nun 134. maddesinin 2. fıkrasında “…Talebin reddine karar verilmesi halinde icra mahkemesi davacıyı feshi istenilen ihale bedelinin yüzde onu oranında para cezasına mahkum eder. Ancak işin esasına girilmemesi nedeniyle talebin reddi halinde para cezasına hükmolunamaz” düzenlemesine yer verilmiştir.
+Somut olayda, icra dairesince taşınmazın ihalesi 21.10.2014 tarihinde yapılmış olup ihalenin feshi istemi 7 günlük hak düşürücü süre geçtikten sonra 19.11.2013 tarihinde istenilmiştir. Mahkemece borçluya yapılan satış ilanı tebliğ işleminin usulsüzlüğüne yönelik şikayetin, öğrenme tarihine göre süresinde yapılmadığı kabul edilerek ihalenin feshi isteminin süreden reddedildiği görülmektedir. Bu durumda işin esasına girilmeden şikayet reddedildiğine göre, %10 para cezasına hükmedilmesi isabetsiz ise de anılan yanlışlığın giderilmesi yeniden yargılama yapılmasını gerektirmediğinden hükmün düzeltilerek onanmasına karar vermek gerekmiştir.
+SONUÇ: Borçlunun temyiz itirazlarının kısmen kabulü ile Keles İcra Hukuk Mahkemesi'nin 24.12.2014 tarih ve 2014/14 E., 2014/15 K. sayılı kararının hüküm bölümünün para cezasına ilişkin (2) numaralı bendinin karar metninden çıkarılmasına, kararın düzeltilmiş bu şekliyle İİK.nun 366. ve HUMK’nun 438. maddeleri uyarınca (ONANMASINA), mahkeme kararı düzeltilerek onandığından harç alınmasına yer olmadığına, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 12.05.2015 gününde oybirliğiyle karar verildi.
