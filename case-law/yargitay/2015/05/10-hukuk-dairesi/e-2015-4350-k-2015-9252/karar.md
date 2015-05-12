@@ -1,0 +1,12 @@
+10. Hukuk Dairesi 2015/4350 E. , 2015/9252 K.
+
+"İçtihat Metni"Mahkemesi : Asliye Hukuk (İş) Mahkemesi
+
+Dava, 2925 ve 506 sayılı Kanunlar kapsamındaki sigortalılıkların aynı Kurumda geçtiği gözetilerek 506 sayılı kapsamında yaşlılık aylığı bağlanması istemine ilişkindir.
+Mahkeme, bozma ilamına uyduktan sonra yaptığı yargılama sonucu davanın kabulüne karar vermiştir.
+Hükmün, davalı Kurum avukatının temyiz etmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki belgeler okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+Mahkemenin uyma kararı verdiği Dairemizin bozma ilamında açıklandığı üzere; "davanın yasal dayanağı 2829 sayılı Sosyal Güvenlik Kurumlarına Tabi Olarak Geçen Hizmetlerinin Birleştirilmesi Hakkındaki Kanunun 8. maddesidir. Anılan madde hükmüne göre; birleştirilmiş hizmet süreleri toplamı üzerinden ilgililere son 7 yıllık fiili hizmet süresi içinde fiili hizmet süresi fazla olan kurumca kendi mevzuatına göre aylık bağlanır. Bu bağlamda 2829 sayılı Yasa kapsamında birleştirilecek süreler; anılan yasanın 2. maddesi hükmünde sıralanan kurumlarda; (T.C. Emekli Sandığı, Esnaf ve Sanatkarlar ve Diğer Bağımsız Çalışanlar Sosyal Sigortalar Kurumu ile Sosyal Sigortalar Kurumu ve 506 sayılı Sosyal Sigortalar Kanununun geçici 20. maddesine göre kurulan emekli sandıklarında) 5434 sayılı T.C. Emekli Sandığı Kanunu, 1479 sayılı Esnaf ve Sanatkar ve Diğer Bağımsız Çalışanlar Sosyal Sigortalar Kurumu Kanunu, 506 sayılı Sosyal Sigortalar Kanunu, 2925 sayılı Tarım İşçileri Sosyal Sigortalar Kanunu ve 2926 sayılı Tarımda kendi adına ve hesabına çalışanlar Sosyal Sigortalar Kanunu hükümlerine göre kurumlarına emeklilik keseneği veya malullük yaşlılık ölüm sigortaları primi ödenerek geçirilen sürelerdir..."
+Bu yasal çerçevede; son 7 yıllık fiili (primi ödenen) hizmet süresi içinde fiili hizmet süresi fazla olan kurumca kendi mevzuatına göre aylık bağlanması gerektiği gözetilerek değerlendirme yapılması gerekirken; son 7 takvim yılı esas alınarak yanılgılı değerlendirme yapılmak suretiyle yazılı şekilde karar verilmiş olması, usul ve yasaya aykırı olup bozma nedenidir.
+
+O halde, davalı Kurum avukatının bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ: Hükmün yukarıda açıklanan nedenlerle BOZULMASINA, 12.05.2015 gününde oybirliğiyle karar verildi.
