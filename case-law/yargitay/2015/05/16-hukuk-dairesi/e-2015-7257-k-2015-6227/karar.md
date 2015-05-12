@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2015/7257 E. , 2015/6227 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kullanım kadastrosu sırasında ... çalışma alanında bulunan 122 ada 1885 parsel sayılı 24.750,99 metrekare yüzölçümündeki taşınmaz, beyanlar hanesine 6831 sayılı Yasa'nın 2/B maddesi uyarınca Hazine adına orman sınırları dışına çıkarıldığı ve 1987 yılından beri ...'ın kullanımında olup üzerindeki zeytin ağaçlarının bu kişiye ait olduğu şerhi verilerek tarla niteliği ile Hazine adına tespit ve tescil edilmiştir. Davacı ..., çekişmeli taşınmazın kendi kullanımında olduğu iddiası ve adına zilyetlik şerhi verilmesi istemiyle dava açmıştır. Mahkemece yapılan yargılama sonunda davanın kabulü ile çekişmeli taşınmazın fen bilirkişi raporunda (A) harfi ile gösterilen 9.818,87 metrekarelik bölümünün davacı ...'in kullanımında olduğunun beyanlar hanesinde yazılmasına karar verilmiş; hüküm, davalı ... vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 27,70 TL temyiz karar harcının temyiz edenden alınmasına, 12.05.2015 gününde oybirliği ile karar verildi.
