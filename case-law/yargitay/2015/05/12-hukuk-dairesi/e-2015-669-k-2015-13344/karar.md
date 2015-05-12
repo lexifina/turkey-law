@@ -1,0 +1,9 @@
+12. Hukuk Dairesi 2015/669 E. , 2015/13344 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki taraflarca istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+İİK'nun 68/1. maddesi gereğince; talebine itiraz edilen alacaklının takibi, imzası ikrar veya noterlikçe tasdik edilen borç ikrarını içeren bir senede yahut resmi dairelerin veya yetkili makamların yetkileri dahilinde ve usulüne göre verdikleri bir makbuz veya belgeye müstenit ise, alacaklı itirazın kaldırılmasını isteyebilir. İİK'nun 68/1. maddesinde yer alan yetkili makamların düzenledikleri belgelerin takip dayanağı yapılıp, ilamsız takibe konulabilmesi için, kanunda bu belgelerin, İİK'nun 68. maddesinde sayılanlardan olduğuna ilişkin özel hüküm bulunması gerekir (İİK'nun 143/2, 105/1,251/1, gibi).
+Somut olayda, alacaklının, kefillik borcu nedeniyle yapılan, banka borç ödeme dekontuna dayalı olarak kefil sıfatıyla ödediği miktarın, borçlulardan rücuen tahsili amacıyla genel haciz yolu ile takip yaptığı anlaşılmaktadır. Takip dayanağı banka dekontları İİK'nun 68. maddesinde yazılı mücerret borç ikrarını içeren belge niteliğinde değildir
+O halde; mahkemece, alacağın tahsili yargılamayı gerektirdiğinden itirazın kaldırılması isteminin reddi yerine yazılı şekilde kabulü yönünde hüküm tesisi isabetsizdir.
+SONUÇ : Borçluların temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366. ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), bozma nedenine göre alacaklının temyiz itirazlarının incelenmesine yer olmadığına, peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 12/05/2015 gününde oybirliğiyle karar verildi.
