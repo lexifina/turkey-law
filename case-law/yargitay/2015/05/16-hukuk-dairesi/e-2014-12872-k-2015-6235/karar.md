@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2014/12872 E. , 2015/6235 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında ... çalışma alanında bulunan 190 ada 43 ve 121 ada 189 parsel sayılı 382,69 ve 5.198 metrekare yüzölçümündeki taşınmazlar irsen intikal, taksim, hibe ve kazandırıcı zamanaşımı zilyetliği nedeniyle ... adına tespit edilmişlerdir. Davacı ..., ... ve ..., taşınmazların paylaşımda kendilerine düştüğü iddiasına dayanarak dava açmışlardır. Mahkemece yapılan yargılama sonunda çekişmeli 121 ada 189 parsel sayılı taşınmaz bakımından davanın reddine, taşınmazın tespit gibi tesciline, çekişmeli 190 ada 43 parsel sayılı taşınmaz bakımından davanın kabulüne, taşınmazın fen bilirkişi raporunda (A) harfi ile gösterilen 127,56 m2'lik kısmının eşit hisseyle davacılar ..., ... ve ... adlarına, fen bilirkişi raporunda (B) ve (C) harfleriyle gösterilen kısımlarının davalı ... adına tesciline karar verilmiş; hüküm, davacı ... tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı bakiye temyiz karar harcının temyiz edenden alınmasına, 12.05.2015 gününde oybirliği ile karar verildi.
