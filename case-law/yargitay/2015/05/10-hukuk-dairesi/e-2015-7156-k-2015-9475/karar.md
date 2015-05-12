@@ -1,0 +1,4 @@
+10. Hukuk Dairesi 2015/7156 E. , 2015/9475 K.
+
+"İçtihat Metni"... adına Av. ... ile ... adına Av. ... aralarındaki dava hakkında ... 1. İş Mahkemesi'nden verilen 29.01.2015 günlü ve 2013/634-2015/36 sayılı hükmün, davalı avukatı tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Davacının yargılama aşamasında Kurumca kabul edilen sigortalılık süreleri ile Kurumca kabul edilip 1479 sayılı Yasa'nın Ek 19 veya 5510 sayılı Yasa'nın geçici 17. maddeleri gereği durdurulan ve bu kapsamda davacı tarafından ihya edilebilecek ve 6552 sayılı Yasa kapsamında prim borçlarının yapılandırılmasına esas sigortalılık süreleri Kurum'dan sorularak, celp edilecek evrakın, iş bu dosyaya eklendikten sonra gönderilmek üzere, dosyanın mahalline GERİ ÇEVRİLMESİNE, 12.05.2015 gününde oybirliğiyle karar verildi.
