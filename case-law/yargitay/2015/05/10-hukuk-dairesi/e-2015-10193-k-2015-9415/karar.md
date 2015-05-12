@@ -1,0 +1,12 @@
+10. Hukuk Dairesi 2015/10193 E. , 2015/9415 K.
+
+"İçtihat Metni"Mahkemesi : İş Mahkemesi
+
+Dava, yersiz ödendiği ileri sürülen yetim aylıklarının davalıdan yasal faizi ile geri alınması için başlatılan icra takibine yönelik itirazın iptali ve icra inkar tazminatı istemine ilişkindir.
+Mahkemece, ilâmında belirtildiği şekilde, bozma üzerine, davanın reddine karar verilmiştir.
+Hükmün, davacı Kurum vekili tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ....l tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+Mahkemece yapılan yargılama sonunda verilen ilk hüküm, Dairemizce yapılan temyiz denetimi üzerine bozulmuş olup, 13.02.2014 gün ve 19864/2641 sayılı anılan ilama uyulmasına karşın, bozma gereklerinin tam anlamıyla yerine getirilmediği belirgindir. Öncelikle, yersiz aylık dönemine ilişkin tüm belgeler dosya içerisine celbedilmeli ve sonrasında; davacı ile boşandığı eşinin fiili beraberliğinin ortaya konulmasına ilişkin olarak yargılamada ortaya çıkan belirsizliğin giderilmesi için, özellikle tarafların yeniden evlenme tarihi olan 24.08.2009 öncesine ilişkin olarak, dava konusu edilen 01.10.2008-24.08.2009 dönemi de belirtilmek sureti ile davalı ve eşinin geçmişe dönük olarak, adres kayıt sistemindeki adresleri Nüfus Müdürlüğü'nden araştırılmalı, yersiz ödeme sebebiyle iade talep edilen dönemde ikamet ettikleri tespit edilen adreslerde emniyet araştırması yapılmalı,seçmen bilgi kayıtları getirtilmeli, varsa çalışmaları nedeniyle resmi/özel kurum ve kuruluşlara verilen belgelerde yer alan adresler dikkate alınmalı, medula sisteminde kayıtlı adresleri araştırılmalı, talep konusu dönemde boşanan eşlerin kayıtlı oldukları yerde görev yapmış/yapmakta olan, mahalle/köy muhtar ve azalarından kanaat edinmeye yetecek kadarının tanık sıfatıyla bilgi ve görgülerine başvurulmalı, böylelikle “boşanılan eşle eylemli olarak birlikte yaşama” olgusunun gerçekleşip gerçekleşmediği, toplanan kanıtlar ışığı altında değerlendirildikten sonra elde edilecek sonuca göre hüküm kurulmalıdır.
+
+Bu maddi ve hukuki olgular göz önünde bulundurulmaksızın, mahkemece eksik inceleme ve araştırma sonucu davanın reddine karar verilmesi, usul ve yasaya aykırı olup, bozma nedenidir.
+O hâlde, davacı Kurum vekilinin bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ: Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA, 12.05.2015 gününde oybirliğiyle karar verildi.
