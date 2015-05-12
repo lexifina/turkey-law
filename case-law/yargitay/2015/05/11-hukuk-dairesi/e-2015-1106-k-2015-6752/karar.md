@@ -1,0 +1,13 @@
+11. Hukuk Dairesi 2015/1106 E. , 2015/6752 K.
+
+"İçtihat Metni"MAHKEMESİ : İSTANBUL (KAPATILAN) 20. ASLİYE TİCARET MAHKEMESİ
+TARİHİ : 27/09/2012
+NUMARASI : 2011/167-2012/209
+
+Taraflar arasında görülen davada İstanbul (Kapatılan) 20. Asliye Ticaret Mahkemesi’nce verilen 27/09/2012 gün ve 2011/167-2012/209 sayılı kararı onayan Daire’nin 02/05/2014 gün ve 2013/260-2014/8196 sayılı kararı aleyhinde davalı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği görüşülüp düşünüldü:
+Davacı vekili, müvekkili şirketin, davalının ürettiği ilaç ürünlerinin tanıtımına, pazarlanmasına ve sipariş alınmasına ilişkin yüklendiği edimleri yerine getirmesine ve hizmet bedeline ilişkin faturayı düzenleyip davalıya göndermesine rağmen davalının faturayı ticari kayıtlara işlemeyip iade ettiğini, oysa Ekim ayına ilişkin olarak 622.110,00 YTL sipariş gerçekleştirildiğini, davalının bunun 515.338,00 YTL olan kısmı için fatura tanzim ederek siparişleri karşıladığını, bu kısım siparişlerin bedellerinin davalının hesaplarına ulaşmadığı ve faturanın bu nedenle zamanından önce düzenlenip gönderildiği gerekçesiyle faturanın iade edilmemesi karşısında, bunun hizmet faturasının bedeline esas teşkil edecek matrah yönünden davalının kabul ve ikrarının bulunduğu anlamına geldiğini, sözleşmede hizmet bedeli faturasının ay bitmeden, satılan malın vadesine uygun olacak şekilde davacıya ödemenin yapılacağının kararlaştırıldığını, satış bedellerinin davalıya ulaşması koşulunun aranamayacağını ileri sürerek, davacının 121.540 YTL fatura bedeli kadar davalıdan alacaklı olduğunun tespitini, ıslah dilekçesi ile bu meblağın tahsilini talep ve dava etmiştir.
+Davalı vekili, davanın reddini istemiştir.
+Mahkemece, davanın kabulüne dair verilen karar davalı vekilinin temyizi üzerine Dairemizce onanmıştır.
+Davalı vekili bu kez karar düzeltme isteminde bulunmuştur.
+Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre, davalı vekilinin HUMK’nın 440. maddesinde sayılan hallerden hiçbirisini ihtiva etmeyen karar düzeltme isteğinin reddi gerekir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davalı vekilinin karar düzeltme isteğinin HUMK’nın 442. maddesi gereğince REDDİNE, aşağıda yazılı bakiye 05,20 TL karar düzeltme harcının ve 3506 sayılı Yasa ile değiştirilen HUMK'nın 442/3. maddesi hükmü uyarınca takdiren 251,00 TL para cezasının karar düzeltilmesini isteyenden alınarak hazineye gelir kaydedilmesine, 12/05/2015 tarihinde oybirliğiyle karar verildi.
