@@ -1,0 +1,12 @@
+10. Hukuk Dairesi 2015/6267 E. , 2015/9375 K.
+
+"İçtihat Metni"Mahkemesi : Asliye Hukuk (İş) Mahkemesi
+
+Dava, 2926 sayılı Kanun ile 5510 sayılı Kanun'un 4,b/4. maddesi kapsamında Tarım Bağ-Kur sigortalılığının tespiti istemine ilişkindir.
+Mahkemece, ilâmında belirtildiği şekilde, davanın kısmen kabulüne, kısmen reddine karar verilmiştir.
+Hükmün, taraflar vekillerince temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ...tarafından düzenlenen raporla dosyadaki kâğıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+1-Davanın yasal dayanağı olan 2926 sayılı Kanunun “Sigortalılığın başlangıcı ve zorunlu oluşu” başlığını taşıyan 5. maddesinin birinci fıkrasında, “2. madde kapsamına girenler, on sekiz yaşını doldurdukları tarihi takip eden yıl başından itibaren sigortalı sayılırlar. Ancak, 7. maddede belirtilen süre içinde kayıt ve tescillerini yaptırmayan sigortalıların hak ve yükümlülükleri kayıt ve tescil edildikleri tarihi takip eden ay başından itibaren başlar.” düzenlemesi ile anılan Kanunun 36. maddesi gereği olarak da, Kurum'un prim alacaklarını Bakanlar Kurulu kararıyla ürün bedellerinden tevkif suretiyle tahsilinin olanaklı kılınması karşısında, davacı adına tespitine karar verilen dönem yönünden, 1995 yılı 3. ayında yapılan tevkifatı takip eden aybaşı olan, 01.04.1995 tarihinden itibaren sigortalılığın başlatılması yerine, yazılı şekilde karar verilmiş olması isabetsizdir.
+2-Yapılan yargılama sonunda, dosya kapsamından, davacının 2926 sayılı Kanun kapsamında, sigortalılığa esas tarımsal faaliyetinin 31.12.1995 tarihi itibariyle son bulduğu, anılan tarihten sonra sigortalılık iradesini ortaya koyacak herhangi bir başvurusu, prim ödemesi, ürün satışı veya bu satışlardan yapılan prim tevkifatı olmadığı gözetilmeksizin yazılı şekilde karar verilmesi usul ve yasaya aykırı olup bozma nedenidir.
+Ne var ki; bu aykırılığın giderilmesi yeniden yargılamayı gerektirmediğinden karar bozulmamalı, 6100 sayılı Hukuk Muhakemeleri Kanunu'nun geçici 3. maddesi delaletiyle 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu'nun 438. maddesi uyarınca düzeltilerek onanmalıdır.
+
+SONUÇ : Hükmün 2. paragrafında yer alan "01.05.1995 ile 31.12.1996" tarihlerinin silinmelerine, yerine, "01.04.1995 ile 31.12.1995" yazılmasına bendin sonunda yer alan "Tarım Bağ-Kur kaydının 01.05.1995 tarihinden oluşturulmasının gerektiği" ifadesinin silinmesine ve bu şekliyle hükmün DÜZELTİLEREK ONANMASINA, aşağıda yazılı temyiz harcının davacıdan alınmasına, 12.05.2015 gününde oybirliğiyle karar verildi.
