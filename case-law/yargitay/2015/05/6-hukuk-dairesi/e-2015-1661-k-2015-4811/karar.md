@@ -1,0 +1,14 @@
+6. Hukuk Dairesi 2015/1661 E. , 2015/4811 K.
+
+"İçtihat Metni"MAHKEMESİ : Çorlu Sulh Hukuk Mahkemesi
+TARİHİ : 06/11/2014
+NUMARASI : 2013/454-2014/1497
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı kira bedelinin tespiti davasına dair karar, davalı tarafından süresi içinde temyiz edilmiş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Dava, kira bedelinin tesbiti istemine ilişkindir. Mahkemece davanın kısmen kabulüne karar verilmiş, hüküm davalı tarafından temyiz edilmiştir.
+Davacı vekili davalının 28.02.2007 başlangıç tarihli beş yıl süreli kira sözleşmesi ile 4 yıllık kira bedeli olarak 80.000 TL peşin ödeyerek ve 4. yılın sonunda kira bedelinin piyasa rayiçleri dikkate alınarak belirleneceğinin karalaştırıldığı ve kira kontratının imzalandığı tarihten sonra davalı şirketin kullanmakta olduğu kira sözleşmesine konu yerin, tadilatlar ve eklemeler ile büyüdüğünü, daha geniş bir kapalı alan ile açık alanın davalı şirketçe kullanılmaya başlandığını belirterek dava konusu taşınmazın 26/12/2010 tarihinden itibaren kira bedelinin aylık 6.000 TL, 26/12/2011 tarihinden itibaren kira bedelinin 7.500 TL olduğunun tespiti, ayrıca sonraki yıl kira dönemine ilişkin kira bedelinin tespitini istemiştir. Davalı, davanın reddini savunmuştur. Mahkemece 28.02.2013 tarihinden itibaren aylık kiranın 6.000 TL olarak tespitine karar verilmiştir.
+1-)Dosya kapsamına, toplanan delillere, mevcut deliller mahkemece takdir edilerek karar verilmiş ve kira bedelinin brüt olarak tespit edilmiş olduğunun anlaşılmasına göre davalının aşağıdaki bendin kapsamı dışındaki sair temyiz itirazları yerinde değildir.
+2-)Davalının diğer temyiz itirazlarının incelenmesinde;
+Taraflar arasında 28.2.2007 başlangıç tarihli, beş yıl süreli kira sözleşmesi hususunda uyuşmazlık bulunmamaktadır. Kira sözleşmesi başlangıç tarihinden itibaren üç yıl ve daha fazla süre geçtiğinden mahkemece bilirkişiler aracılığı ile dava konusu yerin boş olarak yeniden kiralanması halinde getirebileceği kira bedelinin tespit edilmiş olmasında bir usulsüzlük bulunmamaktadır. Ne var ki, Yerleşik Yargıtay Kararları uyarınca bilirkişilerce belirlenen brüt kira bedelinden mahkemece kiracının uzun süreden beri oturduğu, eski kiracı olduğu nazara alınarak TBK.nun 51, 52 (BK 43, 44) maddesi gereğince kiracı lehine %10-20 oranında bir hakkaniyet indirimi yapılması gerekirken indirim yapılmaksızın bilirkişi tarafından tespit edilen kira bedeline hükmedilmesi hatalıdır.
+Hüküm bu nedenlerle bozulmalıdır.
+SONUÇ: Yukarıda 2 nolu bentte açıklanan nedenlerle temyiz itirazlarının kabulü ile 6100 sayılı HMK.ya 6217 Sayılı Kanunla eklenen geçici 3.madde hükmü gözetilerek HUMK.nın 428.maddesi uyarınca hükmün BOZULMASINA, istek halinde peşin alınan temyiz harcının temyiz edene iadesine, 12.05.2015 tarihinde oybirliğiyle karar verildi.
