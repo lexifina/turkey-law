@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2014/19514 E. , 2015/7996 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm : TCK'nın 85/2,62/1,53/6 maddeleri gereğince mahkûmiyet, sürücü belgesinin geri alınması
+
+Taksirle öldürme suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii ve katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafii ve katılan vekilinin kusura ve ceza miktarına ilişkin temyiz itirazlarının reddine,ancak;
+Oluşa ve mahkemenin kabulüne göre; sanığın, olay tarihinde, sevk ve idaresindeki otomobil ile meskun mahal dışında gece vakti aydınlatması olmayan yolda seyri sırasında aynı yönde önünde seyreden, yük taşımaya müsait olmayan görünürlüğünü kapatacak şekilde 690 paket kaçak sigara yüklü motosiklete çarparak, iki kişinin ölümüne tali kusurlu olarak sebep olan sanık hakkında, meydana gelen zararın ağırlığı gözetildiğinde, temel cezanın alt sınırdan uzaklaşılarak belirlenmesinde bir isabetsizlik bulunmamakla birlikte, TCK'nın 50/4, 50/1-a maddelerinde, taksirli suçlardan dolayı hükmolunan uzun süreli hapis cezasının, suçlunun kişiliğine, sosyal ve ekonomik durumuna, yargılama sürecinde duyduğu pişmanlığa ve suçun işlenmesindeki özelliklere göre, adli para cezasına çevrilebileceği belirtildiği halde, meydana gelen olayda tali kusurlu olduğuda dikkate alınarak, dosyada bulunan adli sicil kaydına göre mahkumiyeti bulunmayan ve yargılama sürecindeki davranışları lehine değerlendirilen sanık hakkında, kişilik ve sosyo ekonomik durumu dikkate alınarak, tayin edilen cezanın paraya çevrilmesi gerekirken, delillerin takdirinde yanılgıya düşülerek, yazılı şekilde hüküm kurulması,
+Kanuna aykırı olup, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün bu sebeplerden dolayı 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince isteme uygun olarak BOZULMASINA, 12.05.2015 tarihinde oybirliğiyle karar verildi.
