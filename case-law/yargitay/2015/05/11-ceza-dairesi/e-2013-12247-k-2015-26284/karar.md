@@ -1,0 +1,12 @@
+11. Ceza Dairesi 2013/12247 E. , 2015/26284 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Ceza Mahkemesi
+SUÇ : 6136 sayılı Yasaya Muhalefet, resmi belgenin düzenlenmesinde yalan beyan
+HÜKÜM : Mahkumiyet
+
+1- Sanık hakkında 6136 sayılı Yasaya Muhalefet suçundan kurulan mahkumiyet hükmüne yönelik temyiz itirazlarının incelenmesinde;
+Toplanan deliller karar yerinde incelenip, sanığın suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde vasfı tayin, cezayı artırıcı ve azaltıcı sebeplerin bulunmadığı takdir kılınmış ve incelenen dosyaya göre verilen hükümde bir isabetsizlik görülmemiş olduğundan sanığın yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA,
+2- Sanık hakkında resmi belgenin düzenlenmesinde yalan beyan suçundan kurulan mahkumiyet hükmüne yönelik temyiz itirazlarının incelenmesine gelince;
+Resmi belgenin düzenlenmesi sırasında yalan beyan suçunun oluşması için, kişinin açıklamaları üzerine yetkili bir kamu görevlisi tarafından resmi bir belgenin düzenlenmesi ve düzenlenen resmi belgenin, beyanın doğruluğunu ispat edici bir güce sahip olması gerekir. Yalan beyanın tek başına kanıtlama gücünün bulunmadığı, bu beyana rağmen görevlinin, beyan edilen hususların doğruluğunu araştırıp da belgeyi sonra düzenlemesinin gerekli olduğu takdirde, belgeye dayanak oluşturan bilgi yalan beyan olmayıp görevlinin araştırması sonucu ulaştığı bilgi olduğundan yine beyan olunan bilgiler ilgili memur ya da makamın başkaca araştırma yapmasını, belge incelemesini gerektirirse veya yalan beyan üzerine memurun kandırılamaması neticesinde doğru şekilde belge oluşturulması durumunda anılan suçun oluşmayacağı açıktır.
+Yukarıdaki açıklamalar ışığında somut olay değerlendirildiğinde; hırsızlık suçundan hükümlü olan ve cezaevinden firar etmesi nedeniyle hakkında yakalama kararı bulunan sanığın adresinde kimliği sorulduğunda kendisini ağabeyi ... olarak tanıtması, şüpheli hareketleri üzerine kimliğinin belirlenebilmesi için karakola götürüldüğünde sanığın babasının gerçek kimliğini söylemesi üzerine gerçek kimlik bilgileri ile tutanak düzenlenmesi şeklinde gerçekleşen olayda resmi belgenin düzenlenmesinde yalan beyanda bulunmak suçunun unsurları itibariyle oluşmadığı gözetilmeden, yazılı şekilde mahkumiyet hükmü tesis edilmesi,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı, 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nun 321. maddesi uyarınca, BOZULMASINA, 12.05.2015 gününde oybirliği ile karar verildi.
