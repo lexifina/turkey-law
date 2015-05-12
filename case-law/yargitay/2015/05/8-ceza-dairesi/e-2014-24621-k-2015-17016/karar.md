@@ -1,0 +1,6 @@
+8. Ceza Dairesi 2014/24621 E. , 2015/17016 K.
+
+"İçtihat Metni" 6136 sayılı Yasaya aykırılık suçundan Hükümlü ... hakkında verilen hapis cezasının TCK.nun 50. maddesi gereğince, en az iki yıl süreyle bir meslek veya sanat edinmeyi sağlamak amacıyla bir eğitim kurumuna devam etme seçenek yaptırımına çevrildiği fakat söz konusu yükümlülüğü elinde olmayan sebeplerle uyma imkanı kalmadığı anlaşıldığından, yeniden yapılan inceleme sonunda; hükümlü hakkında verilen hapis cezasının, TCK.nun 50/1-a maddesi uyarınca adli para cezasına çevrilmesine dair Asliye Ceza Mahkemesinin 24.12.2013 gün ve 2008/315 esas, 2009/12 ek karar sayılı hükmün süresi içinde Yargıtay'ca incelenmesi hükümlü müdafii tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+
+Gereği görüşülüp düşünüldü:
+Hükümlü hakkında seçenek yaptırımının değiştirilmesine ilişkin verilen karar 5275 sayılı Yasanın 98, 101. maddeleri uyarınca itiraza tabi olup temyiz olanağı bulunmadığından hükümlü müdafiinin temyiz isteminin 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken CMUK.nun 317. maddesi uyarınca (REDDİNE), CMK.nun 264. maddesine göre kanun yolunun belirlenmesinde yanılma, başvuranın hakkını ortadan kaldırmayacağından gereğinin mahallinde takdir ve ifasına, 12.05.2015 gününde oybirliğiyle karar verildi.
