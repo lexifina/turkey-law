@@ -1,0 +1,7 @@
+7. Ceza Dairesi 2014/19695 E. , 2015/15039 K.
+
+"İçtihat Metni"MAHKEMESİ : Asliye Ceza Mahkemesi
+SUÇ : 5846 sayılı Kanuna Muhalefet
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+İddianamedeki sevk ve nitelendirmeye, hükmün konusuna ve 2797 sayılı Yargıtay Kanunu'na 6752 sayılı Kanun'un 27.maddesi ile eklenen geçici 14.maddesi ile Yargıtay Birinci Başkanlık Kurulu'nun iş bölümüne ilişkin 19.01.2015 tarih ve 2015/8 sayılı kararına göre, temyiz inceleme görevi Yargıtay Yüksek 19. Ceza Dairesine ait bulunduğundan, Dairemizin GÖREVSİZLİĞİNE, dosyanın anılan daireye sunulmak üzere Yargıtay Cumhuriyet Başsavcılığı'na TEVDİİNE, 12/05/2015 günü oybirliğiyle karar verildi.
