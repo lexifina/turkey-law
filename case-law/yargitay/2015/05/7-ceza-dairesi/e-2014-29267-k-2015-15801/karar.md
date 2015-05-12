@@ -1,0 +1,9 @@
+7. Ceza Dairesi 2014/29267 E. , 2015/15801 K.
+
+"İçtihat Metni"MAHKEMESİ : Asliye Ceza Mahkemesi
+SUÇ : 5607 sayılı Kanuna Muhalefet
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Sanık hakkında Dairemizde daha önce incelemesi yapılan sırasıyla 2010/3825, 2010/11698, 2014/1009 Esas sayılı olup 30/07/2007, 10/08/2007, 26/02/2008 suç tarihli benzer eylemler nedeniyle .. Cumhuriyet Başsavcılığının 04/10/2007, ... Cumhuriyet Başsavcılığının 19/10/2007, 30/06/2008 tarihli iddinameleri ile davası açılan ve Pasinler Asliye Ceza Mahkemesinin 2007/156, Asliye Ceza Mahkemesinin 2007/502 ve 2008/653 esasında kayıtlı dosyalar bulunduğu gözetilerek,
+Sanığın anılan dosyalardaki eylemi ile temyiz incelemesine konu dava dosyasındaki eyleminin benzer suç vasfına yönelik olduğu gözetilerek Yargıtay Ceza Genel Kurulunun 08.04.2014 gün ve 2013/7-591 E 2014/171 K sayılı kararında ayrıntıları belirtildiği şekilde, suçun işleniş biçimi, suçun işlenmesindeki özellikler, fiillerin işlendikleri yer ve işlenme zamanı, fiiller arasında geçen süre, korunan değer ve yarar, hareketin yöneldiği maddi konunun niteliği, olayların oluş ve gelişimi ile dış dünyaya yansıyan diğer tüm özelliklerin birlikte değerlendirilmesiyle eylemin TCK.nun 43.maddesi kapsamında kalıp kalmadığının belirlenmesi için sözkonusu dosyalar derdest ise birleştirilmesi, kesinleşmiş ise getirtilip incelenenerek ilgili belge örneklerinin dosya içine alınması ve sonucuna göre sanığın hukuki durumunun takdiri gerektiğinin gözetilmemesi,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu sebepten dolayı, 5320 sayılı Yasa'nın 8/l.maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK.nun 321 .maddesi uyarınca sair yönleri incelenmeksizin BOZULMASINA, 12.05.2015 tarihinde oybirliğiyle karar verildi.
