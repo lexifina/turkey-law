@@ -1,0 +1,8 @@
+13. Ceza Dairesi 2014/5407 E. , 2015/8864 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık, konut dokunulmazlığının ihlali, mala zarar verme
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Sanık ... hakkında mağdur Ufuk Karadeniz'e yönelik eylemi sebebiyle ... Asliye Ceza Mahkemesi tarafından 11.06.2009 tarihinde 2009/81 E. 2009/274 K. sayılı ilam ile Hükmün Açıklanmasının Geri Bırakılması kararının verildiği, bu kararın kesinleşmesine müteakip denetime uyulmaması nedeniyle mahkemece yeniden esasa kaydedilerek 2011/17 Esas sıra numarası aldığı, yapılan bu yargılama sonucunda 09.03.2011 tarihinde sanık ... ile birlikte diğer sanık ... hakkında müştekiler Ufuk Karadeniz ve ...'a karşı eylemleri nedeniyle hükmün açıklandığı, bu hükmün temyizi üzerine Dairemizin 2014-8387 Esas sırasına kaydedildiği ve 16.04.2015 tarihinde 2014/8387E ve 2015/7081 K. sayılı ilamı ile sanık ... hakkında kurulan hükmün bozulmasına karar verildiği, daha sonra sanık ...'nın denetim süresi içerisinde suç işlemesi nedeniyle ... Asliye Ceza Mahkemesi tarafından sehven yeniden dosyanın 2012/49 Esas sırasına kaydedildiği, yapılan yargılama sonucunda 09.05.2012 tarihinde sanık ... hakkında müşteki Ufuk Karadeniz'e yönelik eylemi sebebiyle tekrar hükmün açıklandığı ve açıklanan bu hükmün temyizi üzerine Dairemizin 2014/5407 Esas sayılı sırasına kaydedildiği anlaşılmakla, aynı konu hakkında daha önce temyiz incelemesi yapıldığı için dosyanın isteme aykırı olarak İNCELENMEKSİZİN İADESİNE, 12/05/2015 gününde oybirliğiyle karar verildi.
