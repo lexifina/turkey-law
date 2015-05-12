@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2015/6005 E. , 2015/11529 K.
+
+"İçtihat Metni"Tebliğname No : 5 - 2015/79531
+
+5607 sayılı Yasaya muhalefet suçundan sanıklar M.. A.. ve M.. T..'in yapılan yargılanmaları sırasında; İstanbul 56. Asliye Ceza Mahkemesiyle İstanbul Anadolu 1. Asliye Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamelerde olayların anlatılış biçimine ve suç tarihlerine göre; her iki mahkemenin dava dosyaları arasında sanıkları ve suçları yönünden şahsi, hukuki ve fiili irtibat bulunmaması karşısında, davaların birlikte yürütülmesinde zorunluluk görülmediğinden, İstanbul 56. Asliye Ceza Mahkemesinin 2014/51 Esas sayılı dava dosyası ile İstanbul Anadolu 1. Asliye Ceza Mahkemesinin 2013/248 Esas sayılı dava dosyalarının BİRLEŞTİRİLMESİNE YER OLMADIĞINA, davaların ayrı ayrı yürütülmesine, İstanbul 56. Asliye Ceza Mahkemesinin 18/12/2014 gün ve 2014/51 Esas, 2014/871 Karar sayılı BİRLEŞTİRME KARARININ KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 12/05/2015 tarihinde oybirliğiyle karar verildi.
