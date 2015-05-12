@@ -1,0 +1,14 @@
+9. Hukuk Dairesi 2015/9129 E. , 2015/17404 K.
+
+"İçtihat Metni"MAHKEMESİ : İŞ MAHKEMESİ
+DAVA :Taraflar arasındaki, kıdem tazminatı, ihbar tazminatı ile yıllık izin ücreti, ulusal bayram, genel tatil ücreti ve fazla mesai ücreti alacaklarının ödetilmesi davasının yapılan yargılaması sonunda; ilamda yazılı nedenlerle gerçekleşen miktarın faiziyle birlikte davalıdan alınarak davacıya verilmesine ilişkin hüküm süresi içinde duruşmalı olarak temyizen incelenmesi davalılar avukatlarınca istenilmesi üzerine dosya incelenerek işin duruşmaya tabi olduğu anlaşılmış ve duruşma için 12/05/2015 Salı günü tayin edilerek taraflara çağrı kağıdı gönderilmişti. Duruşma günü davalılardan ... adına Avukat . ... ile karşı taraf adına Avukat . ... geldiler. Duruşmaya başlanarak hazır bulunan avukatların sözlü açıklamaları dinlendikten sonra duruşmaya son verilerek Tetkik Hakimi tarafından düzenlenen rapor sunuldu, dosya incelendi gereği konuşulup düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+Davacı işçi iş sözleşmesinin işverence haksız olarak feshedildiğini ileri sürerek, kıdem, ihbar tazminatı ile yıllık izin ücreti ve fazla çalışma, ulusal bayram ve genel tatil ücreti alacaklarının ödetilmesi istekleriyle bu davayı açmıştır.
+Davalılar husumet ve devamsızlık nedeniyle haklı feshe dayanan savunmalarda bulunmuşlardır.
+Mahkemece isteklerin kısmen kabulüne karar verilmiş hükmü davalılar temyiz etmiştir.
+1-Dosyadaki yazılara, toplanan delillerle kararın dayandığı kanuni gerektirici sebeplere göre davalıların aşağıdaki bendin kapsamı dışında kalan temyiz itirazları yerinde değildir.
+2-Taraflar arasında, işçilik alacaklarının zamanaşımına uğrayıp uğramadığı konusunda uyuşmazlık bulunmaktadır.
+Davacı, bilirkişi tarafından yapılan hesaplamaya göre fazla çalışma ve genel tatil alacakları yönünden 08.04.2011 tarihinde ek dava açmış ve bu dosya ile birleştirilmiştir. Davalı işveren, ek davaya karşı süresinde verdiği yazılı itiraz dilekçesinde zamanaşımı definde bulunmuştur. Hem mülga 818 sayılı Borçlar Kanunun 126/3, hem de 01.07.2012 tarihinde yürürlüğe giren 6098 sayılı Borçlar Kanunun 147/1 maddesine göre işçi ücretlerine ilişkin davalar 5 yıllık zamanaşımına tabidir. Fazla çalışma ve genel tatil alacağı bu tür alacaklardandır. Bu nedenle ek dava ile talep edilen fazla çalışma ve genel tatil alacaklarının ek dava tarihinden geriye doğru 5 yılın dışında kalan ve ilk dava dilekçesinde talep edilen miktardan fazla olan kısmı zamanaşımına uğramıştır. Gerekirse bilirkişiden ek rapor alınmak suretiyle davacının fazla çalışma ve genel tatil alacakları hakkında yeniden bir karar verilmelidir.
+SONUÇ: Temyiz olunan kararın yukarıda yazılı sebepten BOZULMASINA, davalılardan .... yararına takdir edilen 1.100.00 TL duruşma avukatlık parasının karşı tarafa yükletilmesine, peşin alınan temyiz harcının istek halinde ilgiliye iadesine, 12/05/2015 gününde oybirliği ile karar verildi.
