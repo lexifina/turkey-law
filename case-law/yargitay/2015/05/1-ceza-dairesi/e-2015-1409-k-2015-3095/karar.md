@@ -1,0 +1,6 @@
+1. Ceza Dairesi 2015/1409 E. , 2015/3095 K.
+
+"İçtihat Metni"SUÇ : Kasten babasını öldürme
+
+Toplanan deliller karar yerinde incelenip, sanık ...'ın babası olan maktul ..’i öldürme suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suç niteliği tayin, cezayı azaltıcı bir sebep bulunmadığı takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre verilen hükümde düzeltme nedeni dışında isabetsizlik görülmemiş olduğundan sanık müdafiinin eksik incelemeye, TCK’nun 29 ve 32. maddelerinin uygulanması gerektiğine ve sair nedenlere ilişen ve yerinde görülmeyen temyiz itirazlarının reddiyle,
+Sanık hakkında 5237 sayılı TCK’nun 58 maddesi uyarınca mükerirlere özgü infaz rejimi uygulandıktan sonra TCK’nun 58/7 maddesi uyarınca denetimli serbestlik kararı verilmesi gerektiğinin gözetmemesi yasaya aykırı ise de bu husus yeniden yargılama gerektirmediğinden, CMUK’nun 322. maddesinin verdiği yetkiye dayanılarak, hüküm fıkrasında 5 nolu bentten sonra gelmek üzere "5237 sayılı TCK’nun 58/7 maddesi uyarınca denetimli serbestlik tedbirinin uygulanmasına” ibaresinin eklenmesine karar verilmek suretiyle DÜZELTİLEN, re'sen de temyize tâbi bulunan hükmün teblignamedeki düşünce gibi ONANMASINA, 12/05/2015 gününde oybirliği ile karar verildi.
