@@ -1,0 +1,7 @@
+9. Hukuk Dairesi 2014/4220 E. , 2015/17720 K.
+
+"İçtihat Metni"MAHKEMESİ : İŞ MAHKEMESİ
+
+Y A R G I T A Y K A R A R I
+
+Elektronik olarak gönderilen dosyada uyap üzerinden yapılan incelemede dosyaya sunulduğu belirtilen işyeri şahsi dosyası taranmadığı anlaşıldığından mahkemece dosyanın ASLININ fizik olarak gönderilmesi için yerel mahkemesine GERİ ÇEVRİLMESİNE, 13/05/2015 gününde oybirliği ile karar verildi.
