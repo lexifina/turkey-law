@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2015/6123 E. , 2015/11558 K.
+
+"İçtihat Metni"Tebliğname No : 5 - 2015/41493
+
+Uyuşturucu ve uyarıcı madde ithal etmek suçundan sanık S.. Ş..'nün yapılan yargılanması sırasında; Bakırköy 9. Ağır Ceza Mahkemesiyle Bakırköy 7. Ağır Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine göre her iki mahkemenin dava dosyaları arasında sanık ve suç yönünden hukuki ve fiili irtibat bulunmadığı anlaşılmakla, davaların birlikte yürütülmesinde yarar görülmediğinden, Bakırköy 9. Ağır Ceza Mahkemesinin 2014/54 Esas sayılı dava dosyası ile Bakırköy 7. Ağır Ceza Mahkemesinin 2014/340 Esas sayılı dava dosyalarının BİRLEŞTİRİLMESİNE YER OLMADIĞINA, davaların ayrı ayrı yürütülmesine, Bakırköy 7. Ağır Ceza Mahkemesinin 12/11/2014 gün, 2014/340 Esas, 2014/342 Karar sayılı BİRLEŞTİRME KARARININ KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 13/05/2015 tarihinde oybirliğiyle karar verildi.
