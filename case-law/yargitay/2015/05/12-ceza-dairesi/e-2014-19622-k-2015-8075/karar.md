@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2014/19622 E. , 2015/8075 K.
+
+"İçtihat Metni"Mahkemesi : Asliye Ceza Mahkemesi
+Suç : Taksirle yaralama
+Hüküm : TCK'nın 89/4, 62, 52/1, 53/6. maddeleri gereğince mahkûmiyet
+
+Taksirle yaralama suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Olay gecesi, idaresindeki kamyonet ile, meskun mahal dışında, şerit çizgileri ile bölünmüş, tek yönlü, 7 metre genişliğindeki aydınlatmasız, düz yolda seyir halindeyken, direksiyon hakimiyetini kaybederek karşı şeride geçen ve karşı yönden gelen araçla çarpışan sanık hakkında olaydan yaklaşık bir saat sonra doktor Soner Yüksel tarafından düzenlenen adli muayene raporunda "alkolmetre ile ölçümü reddettiğinin, nefes yolu, konuşma şekli ve hareketlerinden aşırı alkollü olduğunun" saptandığı ifade edildiği, müşahade altındayken haber vermeden hastaneden ayrılan sanığın aracında yapılan incelemede, bir adet boş bira şişesi bulunduğu, yola çıkmadan önce iki bira içtiğini beyan eden ve alkollü şekilde gece vakti araç kullanarak şerit ihlali yapıp karşı araçta bulunan üç kişinin yaralanmasına tam kusurlu şekilde sebebiyet veren sanığın eyleminde bilinçli taksir şartlarının oluştuğu, meydana gelen zararın ağırlığı ve kusur durumu gözetilerek adalet ve hakkaniyet kuralları uyarınca asgari hadden uzaklaşmak suretiyle ceza tayini ve temel cezanın TCK'nın 22/3. maddesi uyarınca artırılması gerekirken, yazılı şekilde hüküm kurulmak suretiyle eksik cezaya hükmedilmesi aleyhe temyiz bulunmadığından bozma konusu yapılmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, incelenen dosya kapsamına göre, sanığın, kusura ilişkin temyiz itirazlarının reddiyle, hükmün eleştirilen hususlar dışında isteme uygun olarak ONANMASINA, 13.05.2015 tarihinde oybirliğiyle karar verildi.
