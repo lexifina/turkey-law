@@ -1,0 +1,10 @@
+15. Ceza Dairesi 2014/13237 E. , 2015/25412 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Mala zarar verme, kasten yaralama
+HÜKÜM : Beraat
+
+Dosya incelenerek gereği düşünüldü;
+Mala zarar verme suçu başkasının mülkiyetinde bulunan taşınır veya taşınmaz malın kısmen veya tamamen yıkılması, tahrip edilmesi, yok edilmesi, bozulması kullanılamaz hâle getirilmesi veya kirletilmesiyle oluşur. Bu bakımdan, söz konusu suç, seçimlik hareketli bir suçtur. Yıkma, yalnızca taşınmazlar için söz konusudur. Taşınmazın önceki kullanış biçimine uygun olarak bir daha kullanılamaz duruma getirilmesini ifade eder. Yok etme, suça konu şeyin maddî varlığını ortadan kaldırmaktır. Bozma, suça konu şeyin, amacına uygun olarak kullanılması olanağını ortadan kaldırmaktır. Kirletme, başkasının binasının duvarına yazı yazmak, resim yapmak, afiş ve ilân yapıştırmak şeklinde gerçekleştirilmektedir.
+Sanıklar ..., ... ve ...'in yönetimlerinde bulunan araç ile seyir halinde iken arıza yapıp park halinde bulunan katılan ...'in kiralamış olduğu ... plaka sayılı aracın bulunduğu yere geldikleri ve yardım amaçlı araca oto çekme halatını takıp aracı çekmeye çalıştıkları sırada, sanıklarla katılanlar arasında çıkan tartışmada; sanıkların birlikte katılanlar ... ve ...ya tokat atmak suretiyle darp ettikleri ve daha sonra da katılan ...'in kiralamış olduğu ... plaka sayılı aracın arka bagaj kısmında muhtelif çökmeler oluşturacak şekilde araca kasten zarar verdikleri iddia edilen olayda, yapılan yargılama neticesine göre, sanıkların üzerine atılı suçları işlediklerine dair mahkumiyetlerine yeterli her türlü şüpheden uzak kesin ve inandırıcı delil elde edilemediği gerekçesine dayanan mahkemenin kabulünde bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, katılan vekilinin yerinde görülmeyen temyiz itirazlarının reddiyle, hükümlerin ONANMASINA, 13/05/2015 tarihinde oy birliğiyle karar verildi.
