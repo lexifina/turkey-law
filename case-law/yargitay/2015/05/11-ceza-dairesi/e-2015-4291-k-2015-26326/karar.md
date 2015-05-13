@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2015/4291 E. , 2015/26326 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik, Başkasına ait kimlik bilgilerini kullanmak
+HÜKÜM : Mahkumiyet
+
+Bozmaya uyularak yapılan duruşmaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma sonuçlarına uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre sanık müdafiinin yerinde görülmeyen sair temyiz itirazlarının reddine, ancak;
+5271 sayılı CMK'nun 5728 sayılı Yasa ile değişik 231/5. maddesi uyarınca 2 yıl veya daha az süreli hapis ve adli para cezasına ilişkin mahkumiyet hükmünün açıklanmasının geri bırakılmasına karar verilebilmesi için, sanığın daha önce kasıtlı bir suçtan mahkum olmamış bulunması, mahkemece sanığın kişilik özellikleri ile duruşmadaki tutum ve davranışları gözününde bulundurularak yeniden suç işlemeyeceği hususunda kanaate varılması ve suçun işlenmesiyle mağdurun veya kamunun uğradığı zararın aynen iade, suçtan önceki hale getirme veya tazmin suretiyle tamamen giderilmesi gerekmektedir. İncelenen dosyada sanığın adli sicil kaydında yer alan hükümlülüklerinin suç tarihinden sonraya ait olduğu, suç tarihi itibariyle adli sicil kaydının bulunmadığı, hükmolunan hapis cezalarının miktarı itibariyle de engel bir durumun bulunmadığı gözetilmeden, sanığın hukuksal durumunun belirtilen yasal ölçütlere göre değerlendirilmesi gerektiği nazara alınmadan "sanığa verilen hapis cezalarının miktarları, sabıka durumu göz önüne alınarak CMK'nun 231. maddesinin uygulanmasına yer olmadığı" şeklindeki yasal ve yeterli olmayan gerekçe ile yazılı şekilde karar verilmesi,
+Yasaya aykırı, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 13.05.2015 gününde oybirliğiyle karar verildi.
