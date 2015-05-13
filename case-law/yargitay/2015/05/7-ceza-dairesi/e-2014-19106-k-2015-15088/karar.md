@@ -1,0 +1,11 @@
+7. Ceza Dairesi 2014/19106 E. , 2015/15088 K.
+
+"İçtihat Metni"MAHKEMESİ : Asliye Ceza Mahkemesi
+SUÇ : 4926 sayılı Kanuna Muhalefet
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+I-4926 sayılı Kaçakçılıkla Mücadele Kanununda atılı eylemin müeyyidesi adli para cezasını, 5607 sayılı Kaçakçılıkla Mücadele Kanununda ise hürriyeti bağlayıcı cezanın yanında adli para cezasını da içermekte olduğu; kısa süreli hürriyeti bağlayıcı cezanın 5237 sayılı TCK'nun 50.maddesi gereğince adli para cezasına veya diğer seçenek yaptırımlara çevrilmesi halinde verilen sonuç ceza itibariyle 5607 sayılı yasanın sanık lehine olabileceği gözetilerek;
+Olaya suç tarihinde yürürlükte bulunan 4926 Sayılı Kaçakçılıkla Mücadele Kanunu ile suç tarihinden sonra 31/03/2007 tarihinde yürürlüğe giren 5607 Sayılı Kaçakçılıkla Mücadele Kanununun ilgili bütün hükümleri uygulanarak elde edilecek sonuçların birbiriyle karşılaştırılması ve karar yerinde tartışılması suretiyle lehe olan yasanın belirlenmesi ve sonucuna göre hüküm kurulması gerekirken, denetime olanak verecek şekilde bu husus tartışılmadan yazılı şekilde karar verilmesi,
+II-CMK.nun 231 .maddesinde düzenlenen hükmün açıklanmasının geri bırakılması müessesesine engel hali bulunmayan ve mahkemede alınan savunmasında hakkında hükmün açıklanmasının geri bırakılmasına karar verilmesini kabul ettiğini ve 06.01.2012 tarihinde yakalandığı yer mahkemesinde alınan savunmasında asgari ücretle çalışmasının dikkate alınmasını talep ederek kamu zararını ödemek istediğini beyan eden sanığa, gerektiğinde Ceza Muhakemesi Kanunun 231/9 fıkrası da gözetilerek bir karar verilmesi gerekirken, mağdur kurumun zararını gidermediğinden bahisle yeterli olmayan gerekçe ile sanık hakkında hükmün açıklanmasının geri bırakılmasına yer olmadığına karar verilmesi,
+III-Sanığın gözaltında kaldığı sürenin 5237 sayılı TCK. nun 63. maddesi gereğince cezasından mahsubuna karar verilmemesi,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün, 5320 sayılı yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, 13.05.2015 tarihinde oybirliğiyle karar verildi.
