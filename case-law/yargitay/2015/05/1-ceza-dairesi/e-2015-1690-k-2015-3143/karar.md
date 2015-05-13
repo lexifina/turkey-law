@@ -1,0 +1,7 @@
+1. Ceza Dairesi 2015/1690 E. , 2015/3143 K.
+
+"İçtihat Metni"SUÇ : Kasten öldürme, olası kastla yaralama
+
+Sanık .. hakkında mağdur ....ı kasten yaralama suçundan hüküm kurulurken TCK’nun 86/2.maddesiyle temel ceza belirlenerek TCK’nun 86/3-e maddesi ile artırım yapıldıktan sonra TCK’nun 21/2.maddesi uyarınca indirim yapılması ve TCK’nun 62.maddesi uyarınca takdiri indirim yapılarak sonuç cezanın belirlenmesi gerekirken yazılı şekilde TCK’nun 86/2.maddesinin tatbikinden sonra 21/2.maddesinin uygulanması ve daha sonra TCK’nun 86/3-e ve 62.maddelerinin uygulanması sonuca etkili görülmediğinden bozma nedeni yapılmamıştır.
+Toplanan deliller karar yerinde incelenip, sanık ...’ın maktul ...’i kasten öldürme, mağdur ...’ı kasten yaralama suçlarının sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suçların niteliği tayin, kasten öldürme suçu yönünden cezayı azaltıcı tahrike ve takdire ilişen sebeplerin, kasten yaralama suçu yönünden takdire ilişen sebebin nitelik ve derecesi takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre bozmaya uyularak verilen hükümde eleştiri nedeni dışında isabetsizlik görülmemiş
+olduğundan, sanık müdafiinin cezanın fazla tayin edildiğine, katılan vekilinin vasfa, tahrikin bulunmadığına yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle, hükümlerin tebliğnamedeki düşünceye kısmen uygun olarak ONANMASINA, 13/05/2015 gününde oybirliği ile karar verildi.
