@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2013/10745 E. , 2015/26369 K.
+
+"İçtihat Metni"MAHKEMESİ : Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : Mahkumiyet
+
+Yargıtay Ceza Genel Kurulu'nun 30.03.1992 gün ve 80-98 sayılı kararında ayrıntılı biçimde açıklandığı üzere; belgede sahtecilik suçlarında mağdurun rızası hukuka uygunluk nedeni sayılamazsa da failin, belgede sahtekarlıkta bulunmak kastına etki yaptığı, belgede sahtecilik suçlarında kastın ise, zarar vermek bilinç ve iradesi olduğu cihetle, sanığın, çek keşidecisi...’in işyerinde kardeşi... ile birlikte çalıştıklarını,...’nın çek keşide etme konusunda vekaletnamesinin bulunduğunu, suça konu çeki ... ve...’nın bilgi ve rızası dahilinde imzalayarak şirket alacaklısına verdiğini savunması,...’nın da sanığın savunmasını doğrulaması karşısında; gerçeğin kuşkuya yer vermeyecek şekilde belirlenmesi ve suç kastının tespiti bakımından; dava konusu çekten dolayı varsa icra takip dosyasının getirtilip incelenmesi, borca itiraz veya ödeme bulunup bulunmadığının, sanığın bu şekilde... adına daha önce çek/senet imzalayıp imzalamadığının, çekin şirket borcuna karşılık verilip verilmediğinin araştırılarak sanığın "resmi belgede sahtecilik" kastı ile hareket edip etmediği kesin olarak belirlendikten sonra sonucuna göre hukuki durumunun takdir ve tayini gerekirken eksik araştırma sonucu yazılı şekilde hüküm tesisi,
+Yasaya aykırı, Cumhuriyet savcısı ve sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı, 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, 13.05.2015 gününde oybirliğiyle karar verildi.
