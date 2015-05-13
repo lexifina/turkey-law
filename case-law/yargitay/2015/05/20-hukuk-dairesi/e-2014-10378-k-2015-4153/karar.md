@@ -1,0 +1,14 @@
+20. Hukuk Dairesi 2014/10378 E. , 2015/4153 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki davadan dolayı yerel mahkemece verilen hüküm davalı ve ... tarafından temyiz edilmekle, dosya incelendi gereği düşünüldü:
+
+Temyiz incelemesi yapılabilmesi için;
+1) Çekişmeli taşınmazın bulunduğu yörede 1975 yılında yapıldığı anlaşılan orman kadastrosu ile 1988 yılında yapıldığı anlaşılan aplikasyon ve 2/B uygulamasına ilişkin işe başlama, çalışma (çalışma tutanaklarının tamamı), işi bitirme ve sonuçlarının askı ilân tutanakları ile taşınmazın bulunduğu yeri orman tahdit sınır noktalarıyla birlikte gösterir onaylı orman tahdit harita örneklerinin ayrı ayrı dosyada yer alması,
+2) Dava konusu taşınmazı ve çevresini gösterir, dava tarihinden 15-20 yıl öncesine ait (1980-1990'lı yıllara ait) hava fotoğrafları ile bu hava fotoğraflarından üretilmiş memleket haritaları ile 1957 tarihli bilirkişi raporlarına esas alınan memleket haritasının dayanağı olan hava fotoğrafı ilgili yerlerden getirtildikten sonra,
+3) Raporu hükme esas alınan fen ve orman bilirkişilerinden ek rapor alınarak;
+a) Keşif sırasında uygulandığı bildirilen 1957 tarihli orijinal-renkli (renkli fotokopi) memleket haritası ile dayanağı hava fotoğrafı ve 1980 - 1990'lı yıllara ait memleket haritası ve hava fotoğraflarının (1/5000, 1/10000 ve 1/25000 ölçekli olarak ayrı ayrı) ölçekleri kadastro paftası ölçeğine, yine kadastro paftası ölçeği de bu haritaların ölçeğine bilgisayar ortamında (... veya benzeri programlar kullanılarak) çevrildikten sonra, bu haritalar birbiri üzerine aplike edilmek suretiyle, çekişmeli taşınmazın konumunu çevre parsellerle birlikte memleket haritaları ve hava fotoğrafları üzerinde gösterilmesi, hava fotoğraflarının stereoskopik incelemesi yapılarak taşınmazların üzerindeki bitki örtüsünün ve bitki örtüsünü oluşturan unsurların sayı olarak tarif edildiği, ağaçların cinsi, yaşı, kapalılık oranı, hakim ağaç türü ve varsa kullanım durumunun detaylı olarak belirtildiği açıklamalı imzalı rapor alınarak,
+b) Değişik açı ve uzaklıklarda olan, en az 4 ya da 5 orman tahdit sınır (OTS) noktası görülecek biçimde, dava konusu taşınmaz ile komşu taşınmazların, orijinal kadastro paftası, orijinal orman kadastro haritası ile aplikasyon ve 2/B madde uygulama haritasına göre konumu ve orman kadastro haritasındaki sınır noktaları ile varsa aplikasyon haritasındaki sınır noktaları bu haritalar ile paftaların tümü üzerinde ayrı renkli kalemlerle çizilip gösterilerek imzalı rapor alınarak,
+bu dosya içine konulması; ayrıca, dava dosyasının 6100 sayılı Kanunun geçici 3. maddesi atfıyla HUMK'nun 433/3. maddesi ve Hukuk Muhakemeleri Kanunu Yönetmeliğine uygun olarak tarih ve işlem sırasına göre düzenlenip, dizi pusulasına bağlandıktan sonra gönderilmesi gerekmektedir.
+SONUÇ: Değinilen eksiklikler giderilmek üzere, dosyanın yerel mahkemeye gönderilmesine 13/05/2015 günü oy birliği ile karar verildi.
