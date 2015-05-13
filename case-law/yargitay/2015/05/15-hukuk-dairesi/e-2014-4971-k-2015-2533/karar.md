@@ -1,0 +1,7 @@
+15. Hukuk Dairesi 2014/4971 E. , 2015/2533 K.
+
+"İçtihat Metni"Davacı... ile davalı ... Kaymakamlığı İl Özel İdaresi Köylere Hizmet Götürme Birliği Başkanlığı arasındaki davadan dolayı ... Asliye Hukuk Hakimliğince verilen 18.02.2014 gün ve 2012/345-2014/61 sayılı hükmün Yargıtayca incelenmesi davalı vekili tarafından istenilmekle dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+
+- K A R A R -
+
+Karar tarihinden sonra yürürlüğe giren 6360 sayılı ondört ilde ... Belediyesi Ve Yirmiyedi İlçe Kurulması İle Bazı Kanun ve Kanun Hükmünde Kararnamelerde Değişiklik yapılmasına dair Kanun'un 1/5. maddesi uyarınca İl Özel İdareleri'nin tüzel kişiliği kaldırılmıştır. Aynı Kanun'un 3/2. maddesinin son cümlesinde, söz konusu İl Özel İdaresi'nin mahkemelerde süren davaları ile İl Özel İdaresi olarak faaliyet gösterdikleri dönem ve yapılan işlemlere ilişkin olarak açılacak davalarda muhatabın devir işleminin yapıldığı ilgili kurum ve kuruluş olduğu; yine aynı Kanun'un geçici 1. maddesinde devir, tasfiye ve paylaştırma işlemlerinin yürütmek üzere vali tarafından devir, tasfiye ve paylaştırma komisyonu kurulacağı belirtilmiştir. Bu sebeple, ... Valiliği'nden görülmekte olan bu davanın devir, tasfiye ve paylaştırma komisyonu tarafından hangi kuruma devredildiği sorularak, gelecek yazı cevabında belirtilen kuruma gerekçeli kararın tebliğ edilerek temyiz süresinin beklenmesinden, süresi içinde temyiz edilmesi halinde gerekli işlemlerin ikmâl edilmesinden sonra gönderilmesi için dosyanın mahalline GERİ ÇEVRİLMESİNE, 13.05.2015 gününde oybirliğiyle karar verildi.
