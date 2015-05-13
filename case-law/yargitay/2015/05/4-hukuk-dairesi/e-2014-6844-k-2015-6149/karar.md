@@ -1,0 +1,6 @@
+4. Hukuk Dairesi 2014/6844 E. , 2015/6149 K.
+
+"İçtihat Metni"MAHKEMESİ : Asliye Hukuk Mahkemesi
+
+Davacı ... ve diğerleri vekili Avukat ... tarafından, davalı ... ve diğerleri aleyhine 07/03/2011 gününde verilen dilekçe ile maddi ve manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; kısmen kabulüne dair verilen kararın süresinde temyiz edilmemesi nedeniyle davacılar vekilinin temyiz dilekçesinin reddine dair verilen ek kararın Yargıtay’ca incelenmesi davacılar vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Hükmü temyiz eden tarafa kararın tebliğ edildiği tarih ile temyiz dilekçesinin mahkemeye verildiği tarih arasında yasada öngörülen temyiz süresi geçmiştir. Mahkemece bu yön belirlenmek suretiyle verilen temyiz isteminin reddine ilişkin kararda bir isabetsizlik bulunmamaktadır. Bu nedenle yerinde olmayan temyiz itirazlarının reddi ile temyiz isteminin reddine ilişkin hükmün ONANMASINA ve aşağıda yazılı onama harcının davacılara yükletilmesine, peşin alınan harcın bundan mahsubuna 13/05/2015 gününde oybirliğiyle karar verildi.
