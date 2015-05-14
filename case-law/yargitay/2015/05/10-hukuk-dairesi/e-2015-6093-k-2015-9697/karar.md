@@ -1,0 +1,4 @@
+10. Hukuk Dairesi 2015/6093 E. , 2015/9697 K.
+
+"İçtihat Metni"... adına Av. ... ile 1-... adına Av. ... 2-... adına Av. ... ve 3...Evleri Konut Yapı Koop. arasındaki dava hakkında ... 8. İş Mahkemesi’nden verilen 15.10.2014 gün ve 2013/202-2014/488 E.-K. sayılı hükmün temyiz yolu ile incelenmesi davalı Kurum vekili tarafından istenilmesi üzerine dosya incelendi, gereği düşünüldü :
+Davalı ... adına davaya katılan Av. ...’nun vekaletnamesinin temin edilip dosyaya eklendikten ve davalı ...Evleri Konut Yapı Kooperatifine gerekçeli kararın tebliğ edilip temyiz süresi geçtikten ve gerektiğinde 6100 sayılı Hukuk Muhakemeleri Kanunu'nun geçici 3. maddesi uyarınca 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu'nun 432. maddesindeki prosedür işletildikten sonra gönderilmek üzere dosyanın yerel mahkemesine GERİ ÇEVRİLMESİNE, temyiz itirazlarının bu eksiklik giderilip dosya geldikten sonra incelenmesine, 14.05.2015 gününde oybirliğiyle karar verildi.
