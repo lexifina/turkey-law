@@ -1,0 +1,10 @@
+15. Ceza Dairesi 2014/15601 E. , 2015/25542 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Mala zarar verme
+HÜKÜM : Beraat
+
+Dosya incelenerek gereği düşünüldü;
+Mala zarar verme suçu başkasının mülkiyetinde bulunan taşınır veya taşınmaz malın kısmen veya tamamen yıkılması, tahrip edilmesi, yok edilmesi, bozulması kullanılamaz hâle getirilmesi veya kirletilmesiyle oluşur. Bu bakımdan, söz konusu suç, seçimlik hareketli bir suçtur. Yıkma,yalnızca taşınmazlar için söz konusudur. Taşınmazın önceki kullanış biçimine uygun olarak bir daha kullanılamaz duruma getirilmesini ifade eder. Yok etme, suça konu şeyin maddî varlığını ortadan kaldırmaktır. Bozma, suça konu şeyin, amacına uygun olarak kullanılması olanağını ortadan kaldırmaktır. Kirletme, başkasının binasının duvarına yazı yazmak, resim yapmak, afiş ve ilân yapıştırmak şeklinde gerçekleştirilmektedir.
+Sanığın, katılana ait işyerini kiraladığı, bir süre sonra kira borcunu ödemediği için hakkında icra takibi başlatıldığı, haciz işlemi için gelen memurlarca suça konu işyerinin kapısının yerinde olmadığının, ön ve yan camlarının kırık olduğunu tespit edildiği somut olayda; sanığın, suça konu kapıyı kendisinin yaptırdığını, ancak parasını ödeyemediği için kapıyı yapan kişi tarafından sökülüp götürüldüğünü, camları ise kendisinin kırmadığını savunması karşısında öncelikle kapıyı yapan kişinin kim olduğu tespit edilerek sanığın savunmasının doğru olup olmadığı yönünde tanık sıfatı ile beyanının alınması, katılan yeniden dinlenerek suça konu işyerinin camlarının önceden kırık olup olmadığı, sanığın hor kullanılması neticesine söz konusu zararların oluşup oluşmadığı araştırılıp, sonucuna göre sanığın kastının bulunup bulunmadığının değerlendirilmesi gerektiği gözetilmeden eksik inceleme ile yazılı şekilde hüküm kurulması,
+Bozmayı gerektirmiş, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün bu sebepten dolayı 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, 14.05.2015 tarihinde oybirliğiyle karar verildi.
