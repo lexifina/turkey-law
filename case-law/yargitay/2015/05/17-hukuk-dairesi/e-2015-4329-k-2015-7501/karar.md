@@ -1,0 +1,7 @@
+17. Hukuk Dairesi 2015/4329 E. , 2015/7501 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+-K A R A R-
+Dosyanın tetkikinde davalı ...'un 16.12.2012 de vefat ettiği ve mirasçı olarak ..., ... ve ...'un kaldığı, müteveffa davalı ... vekili Av. ... tarafından davalı ... ile ilgili yetki belgesi ibraz edildiği ancak ölümle vekalet ilişkisi sona erdiğinden Av. ...'ın mirasçılara ait yeni vekaletname ibraz etmesi gerektiği halde dosyada vekaletnameye rastlanılmadığı, temyiz dilekçesi veren Av. ... Ilgın'ın davalı ...'a ait vekaletnamesinin de tespit edilemediği, ayrıca son celse Av...'ın davalı ... ve ... vekili olarak hazır olduğunun zapta geçtiği, avukatın duruşmada davalı ... ve .... vekili olarak söz aldığı görülmekle birlikte dosyada adı geçen avukatın da vekaletnamasine rastlanılmadığından avukat ile temsil edilen davalarda gerekçeli kararın vekile tebliği gerektiğinden, şayet davalı ... ve ... tarafından Av. .....'a verilmiş vekaletname varsa dosyaya eklenmesi ve gerekçeli kararın adı geçen vekile tebliğ edilmesi sağlanmalıdır. Ayrıca Av. ... Ilgın'ın davalı ... 'a ait vekaletnamesinin de dosyaya ibrazı sağlanmalı, temyiz dilekçesi tebliğleri de usulüne uygun bir şekilde yapıldıktan sonra incelenmek üzere dairemize gönderilmesi için dosyanın yerel mahkemesine geri çevrilmesi gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, dosyanın yerel mahkemesine GERİ ÇEVRİLMESİNE 14.5.2015 tarihinde oybirliğiyle karar verildi.
