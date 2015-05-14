@@ -1,0 +1,13 @@
+8. Hukuk Dairesi 2014/7567 E. , 2015/11394 K.
+
+"İçtihat Metni"Asliye Hukuk Mahkemesi
+DAVA TÜRÜ : Muhdesatın tespiti, ecrimisil
+
+...... ile .... ve müşterekleri
+
+aralarındaki muhdesat tespiti ve birleşen dava ecrimisil davalılarının kabulüne dair Erzincan 1. Asliye Hukuk Mahkemesi'nden verilen 21.01.2014 gün ve 407/17 sayılı hükmün Yargıtay'ca incelenmesi davacı-karşı davalı vekili ve davalı-karşı davacılar vekili tarafından süresinde istenilmiş olmakla; dosya incelendi, gereği düşünüldü:
+
+K A R A R
+1-Davalılar-birleşen davada davacılar vekili; mahkemece asıl dava yönünden verilen kabul kararına ilişkin hükmü temyiz etmiştir. 6100 sayılı HMK'nun Geçici 3. maddesi yollamasıyla 1086 sayılı HUMK'nun 434/2. maddesine göre, temyiz isteği harca tabi ise harcın yatırıldığı tarihte hükmün temyiz edildiği kabul edilir. Temyiz harcının kaynağı HMK'nun 344 (HUMK.nun 434/2.) maddesi ve 07.07.1965 tarih 1965/1 Esas, 1965/1 Karar sayılı Yargıtay İçtihatı Birleştirme Kurulu Kararıdır. Bu İçtihadı Birleştirme Kararına göre, temyiz yoluna başvurmada maktu ilam harcının tamamının ya da nispi ilam harcının 1/4'ünün peşin olarak alınması gerekir.
+Dosya arasında bulunan 20/02/2014 tarihli makbuz içeriğine göre yatırılması gerekli nispi temyiz karar harcının eksik yatırıldığı görülmüştür. Bu açıklamalara göre, "temyiz karar harcı” eksik alındığından HMK'nun 366. maddesi yollamasıyla aynı Kanun'un 344 (HUMK.nun 434/3.) maddesi gereğince davalılar vekiline eksik yatırılan nispi temyiz karar harcının yedi gün içinde yatırılması için muhtıra çıkarılması, verilecek 7 günlük kesin süre içerisinde temyiz karar harcının tamamlanması, aksi halde temyizden vazgeçmiş sayılacağı hususunun muhtırada belirtilmesi, verilen kesin süre içinde istenen nispi temyiz karar harcı tamamlanmadığı taktirde mahkemece başvurunun yapılmamış sayılmasına karar verileceği konusunda aynı biçimde uyarı yapılması, tebliğ tarihinden itibaren 7 günlük kesin sürenin dolmasının beklenilmesi, bu konuda 25.01.1985 tarih ve 5/1 sayılı Yargıtay İçtihatları Birleştirme kararının kapsamının gözönünde bulundurulması,
+2- Yukarıda bentte açıklanan eksiklik yerine getirildiği takdirde, incelemesine gerek duyulan ve dosya içerisinde bulunmayan taraflar arasındaki ortaklığın giderilmesi davasına ilişkin Erzincan Sulh Hukuk Mahkemesi’nin 2012/849 Esas sayılı dosyasının kesinleşmiş ise aslının, kesinleşmemiş ise onaylı örneğinin incelenmek ve iade edilmek üzere bulunduğu yerden getirtilerek dosyası arasına alınması, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın Yerel Mahkemesine GERİ ÇEVRİLMESİNE, 14.05.2015 tarihinde oybirliğiyle karar verildi.
