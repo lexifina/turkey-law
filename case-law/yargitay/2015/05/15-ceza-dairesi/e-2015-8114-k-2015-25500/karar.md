@@ -1,0 +1,7 @@
+15. Ceza Dairesi 2015/8114 E. , 2015/25500 K.
+
+"İçtihat Metni"
+Hizmet nedeni ile güveni kötüye kullanma suçundan sanık ...'ın, 5237 sayılı Türk Ceza Kanunu'nun 155/2, maddesi gereğince cezalandırılmasına dair .... Asliye Ceza Mahkemesi'nin 29.11.2013 tarihli ve 2013/274 esas, 2013/892 sayılı kararı lehine vaki temyiz istemi üzerine bozma talebine dayanılarak dava dosyası Yargıtay Cumhuriyet Başsavcılığının 12.06.2014 tarih ve 2014/50893 sayılı tebliğnamesi ile dairemize gönderilmiş, Dairemizin 02.12.2014 tarih ve 2014/20295 Esas 2014/10162 sayılı kararıyla itiraza konu katılanlar ..., ..., ..., ..., ..., mağdurlar ..., ..., ..., ..., ... dışında kalan diğer katılan, mağdur ve şikayetçilere yönelik mahkûmiyet hükümlerinin onamasına karar verilmiştir.
+6352 sayılı Yargı Hizmetlerinin Etkinleştirilmesi Amacıyla Bazı Kanunlarda Değişiklik Yapılmasına ve Basın Yoluyla İşlenen Suçlara İlişkin Dava ve Cezaların Ertelenmesi Hakkında Kanunun yürürlüğe girmesi üzerine anılan kanunun 99. maddesiyle değişik 5271 sayılı CMK'nın 308. maddesi uyarınca Yargıtay Cumhuriyet Başsavcılığından yapılan itiraz üzerine Dosya incelenerek gereği düşünüldü.
+Yargıtay Cumhuriyet Başsavcılığının itiraz dilekçesinde ileri sürülen düşünce yerinde görülmediğinden REDDİNE,
+Dairemizin 02.12.2014 tarih ve 2014/20295 Esas 2014/10162 sayılı kararının KALDIRILMASINA YER OLMADIĞINA, itirazın incelenmesi için dosyanın Yargıtay Ceza Genel Kurul Başkanlığına sunulmak üzere Yargıtay Cumhuriyet Başsavcılığına GÖNDERİLMESİNE, 14.05.2015 tarihinde oybirliğiyle karar verildi.
