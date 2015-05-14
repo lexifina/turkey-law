@@ -1,0 +1,22 @@
+5. Hukuk Dairesi 2015/6190 E. , 2015/11063 K.
+
+"İçtihat Metni"MAHKEMESİ : Ankara 4. Asliye Hukuk Mahkemesi
+TARİHİ : 18/12/2013
+NUMARASI : 2013/182-2013/571
+
+Taraflar arasındaki kamulaştırmasız el atılan taşınmaz bedelinin tahsili davasının kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca ONANMASI hakkında Daireden çıkan kararı kapsayan 01.12.2014 gün ve 2014/14398 Esas - 2014/27840 Karar sayılı ilama karşı davalı idare vekilince verilen dilekçe ile karar düzeltilmesi istenilmiş olmakla dosyadaki belgeler okunup gereği görüşülüp düşünüldü:
+- K A R A R -
+Kamulaştırmasız el atılan taşınmaz bedelinin tahsili istemine ilişkin davanın kabulüne dair mahkemece verilen karar,davalı idare vekilinin temyizi üzerine Dairemizce onanmış, bu karara karşı davalı idare vekilince karar düzeltme isteminde bulunulmuştur.
+Dosyada bulunan kanıt ve belgelere göre, davalı idare vekilinin aşağıdaki bent dışında kalan karar düzeltme istemleri HUMK'nun 440.maddesinde yazılı nedenlerden hiçbirine uymadığından yerinde değildir.Ancak,
+13.03.2015 gün ve 29294 sayılı Resmi Gazete'de yayınlanan Anayasa Mahkemesinin 13.11.2014 gün ve 2013/95-2014/176 sayılı kararı uyarınca davalı idare vekilinin karar düzeltme isteminin kabulü ile Dairemizin 01.12.2014 gün ve 2014/14398-27840 sayılı ilamının kaldırılmasına karar verildikten sonra yapılan incelemede;
+Dava, kamulaştırmasız el atılan taşınmaz bedelinin tahsili istemine ilişkindir.
+Mahkemece davanın kabulüne karar verilmiş; hüküm, davalı idare vekilince temyiz edilmiştir.
+Davalı idarece dava konusu taşınmazların bulunduğu yere ilişkin kentsel dönüşüm projesi nedeniyle yapılan kamulaştırma işlemine dayanılarak davacı taraf ile davalı idare arasında Kamulaştırma Kanununun 8. maddesi gereğince tarafların uzlaşması nedeniyle yapılan Kadastro Arsa Sözleşmesinin gereği davacılar tarafından ferağ verilerek taşınmazın tapusunun davalı idareye devredildiği, ancak davalı idarece sözleşmede belirtilen yükümlülüklerin yerine getirilmediği analaşılmıştır.
+Bu sırada, Dikmen Vadisi 1, 2, 3, 4 ve 5. etaplara ilişkin Konut ve Çevre Geliştirme projesi kapsamındaki 1, 2 ve 3. etap çalışmalarının tamamlanıp hayata geçirildiği 4 ve 5. Etap uygulaması nedeniyle dava konusu taşınmazı da kapsayan bölgede fiilen çalışmaların başladığı, bu plan kapsamında kalıp da anlaşma sağlanan şahıslara ait tüm konutların ve dava konusu taşınmazların etrafındaki yapı ve muhtesatların da yıkıldığı, bu alan içinde muhtelif yerlerde
+şantiyeler kurulduğu, yapılan yıkımlar nedeniyle yolların, telefon ve elektrik hatlarının tahrip edildiği, bölgenin topografik yapısının bozulduğu, dava konusu taşınmazlardan yararlanma ve kullanma olanağının ortadan kalktığı, bu nedenle dava konusu taşınmaza kamulaştırmasız el atma olgusunun gerçekleştiği tespit edilmiştir.
+Belirtilen nedenlerle, projenin bir bütün olduğu, davacılara ait davalı idareye devredilen taşınmazların da Dikmen Vadisi 4. ve 5. etap Kentsel Dönüşüm alanı içerisinde kaldığı anlaşıldığından, mahallinde yapılan keşif sonucu, taşınmazın değerinin, bilirkişi kurulunca düzenlenen rapor ile tespit edilmesinde, bedelin davalı idareden tahsiline karar verilmesinde bir isabetsizlik görülmemiştir.Ancak,
+13.03.2015 gün ve 29294 sayılı Resmi Gazete'de yayınlanan Anayasa Mahkemesinin 13.11.2014 gün ve 2013/95-2014/176 sayılı kararı ile;
+6487 sayılı Yasanın 21. Maddesi ile 2942 sayılı kamulaştırma Kanununun başlığı ile birlikte değiştirilen geçici 6. maddesinin on üçüncü fıkrası “09.10.1956 ile 04.11.1983 tarihlerini kapsayan dönemde oluşan mağduriyetlerin giderilmesi amacıyla getirilen ve malikler aleyhine bir takım hükümler içeren bu istisnai düzenlemenin 04.11.1983 tarihinden sonraki dönem içinde uygulanmasının hukuk güvenliğini zedeleyeceği” gerekçesiyle Anayasanın 2. ve 35. maddelerine aykırı bulunarak iptal edilmiştir.
+Bu durumda; 04.11.1983 tarihinden sonraki döneme ilişkin el atmalarda nispi harca hükmedilmesi gerektiğinden,
+b-Gerekçeli kararın 2.bendinin çıkartılmasına,yerine ( Alınması gereken 16.396,50TL karar ve ilam harcından peşin ve ıslah yoluyla alınan toplam 195,10 TL harcın mahsubu ile eksik kalan 16.201,40 TL harcın davalı idareden alınarak Hazineye gelir kaydına,davacı taraftanpeşin ve ıslah yoluyla alınan 195,10 TL harcın davalı idareden alınarak davacı tarafa verilmesine,) cümlesinin yazılmasına,
+Hükmün böylece DÜZELTİLEREK ONANMASINA, aşağıda yazılı kalan harcın alınmasına, peşin alınan temyize başvurma harcının Hazineye irad kaydedilmesine, 14.05.2015 gününde oybirliğiyle karar verildi.
