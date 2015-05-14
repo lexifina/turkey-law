@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2014/11970 E. , 2015/6298 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında ... çalışma alanında bulunan temyize konu 114 ada 38, 39 ve 57 parsel sayılı 5.437.15, 11.200.31 ve 12.442,67 metrekare yüzölçümündeki taşınmazlar 4753 sayılı Yasa ile oluşan tapu kaydı nedeniyle davalı ... adına tespit edilmiştir. Davacı ..., irsen intikal, taksim ve kazandırıcı zamanaşımı zilyetliğine dayanarak dava açmıştır. Yargılama sırasında ..., aynı nedenlere dayanarak davaya katılmıştır. Mahkemece yapılan yargılama sonunda davanın kabulüne, çekişmeli 114 ada 38 ve 39 parsel sayılı taşınmazların müdahil ..., çekişmeli 114 ada 57 parsel sayılı taşınmazın ise davacı ... adına tesciline karar verilmiş; hüküm, davalı ... vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına ve ... tapusunun oluşturulduğu tarihe kadar 3402 sayılı Kadastro Kanunu'nun 46/1 ve 14. maddelerinde öngörülen zilyetlikle mülk edinme şartlarının gerçekleştiği mahkemece yapılan keşif, uygulama, bilirkişi ve tanık sözleri ile belirlendiğine göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, ... harçtan muaf olduğundan harç alınmasına yer olmadığına, 14.05.2015 gününde oybirliği ile karar verildi.
