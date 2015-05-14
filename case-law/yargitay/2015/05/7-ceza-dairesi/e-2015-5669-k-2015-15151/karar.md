@@ -1,0 +1,8 @@
+7. Ceza Dairesi 2015/5669 E. , 2015/15151 K.
+
+"İçtihat Metni"MAHKEMESİ : Asliye Ceza Mahkemesi
+SUÇ : 4733 sayılı kanuna muhalefet
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Sanığın benzer eylemleri nedeniyle hakkında açılan davalar bakımından uyap kayıtlarında yapılan incelemeye göre, Dairemizin 2014/24917 esas sayılı, Asliye Ceza Mahkemesi'nin 2013/257-1269 esas ve karar sayılı dosyasında, suç tarihinin 30/08/2012, iddianame düzenleme tarihinin 10/01/2013 olduğu, yine halen görülmekte olan Asliye Mahkemesi'nin 2015/292 esas sayılı dosyasında, suç tarihinin 11/08/2012, iddianame tanzim tarihinin 12/03/2013 olduğu, bu dosya ile birleştirilmesine karar verilen ... Asliye Ceza Mahkemesi'nin 2013/10-1197 esas ve karar sayılı dosyasında suç tarihinin 01/09/2012, iddianame düzenleme tarihinin 30/12/2012 olduğu, yine halen yargılaması devam eden ...Asliye Mahkemesi'nin 2015/1249 esas sayılı dosyasında, suç tarihinin 11/11/2012, iddianame tanzim tarihinin 12/09/2014 olduğu gözetilerek, sanığın eylemlerinin TCK'nın 43/1 maddesi kapsamında kalıp kalmadığının belirlenmesi bakımından, anılan dosyaların temyiz incelemesine konu bu dosya ile birleştirildikten sonra tüm delillerin birlikte değerlendirilerek sonucuna göre hüküm kurulması gerektiğinin gözetilmemesi,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görüldüğünden, sair hususları incelenmeyen hükmün 5320 sayılı Yasa'nın 8/1.maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321.maddesi uyarınca BOZULMASINA, 14.05.2015 günü oybirliğiyle karar verildi.
