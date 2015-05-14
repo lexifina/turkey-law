@@ -1,0 +1,14 @@
+18. Hukuk Dairesi 2014/20639 E. , 2015/8227 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Dava dilekçesinde, Kamulaştırma Kanunun 4650 sayılı Kanunla değişik hükümleri uyarınca .... sayılı taşınmazın kamulaştırma bedelinin tespiti ve idare adına tescili istenilmiştir. Mahkemece davanın kabulüne karar verilmiş, hükmün temyiz incelemesinin duruşmalı olarak yapılması davacı vekili tarafından yasal süresi içinde verilen temyiz dilekçesi ile istenilmekle taraflara yapılan tebligat üzerine duruşma için tayin olunan günde temyiz eden davacı ve aleyhine temyiz olunan davalılar adına gelen olmadı. Dosyadaki bütün kağıtlar okunarak, tetkik hakiminin açıklamaları dinlenip, gereği düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+1-Dava konusu taşınmazın 28/04/2011 olan değerlendirme tarihi itibariyle kesinleşmiş 1/1000 ölçekli uygulama imar planı içinde bulunup bulunmadığı, bu tarih itibariyle kesinleşmiş imar planı içinde olmadığının anlaşılması halinde, belediye veya mücavir alan sınırları içinde olmakla beraber, belediye ve altyapı hizmetlerinden (yol, su, elektrik, çöp toplama, kanalizasyon, aydınlatma vd. gibi) yararlanıp yararlanmadığı, özellikle etrafının meskûn olup olmadığı, taşınmaz belediye nazım imar planı içinde ise Yargıtay İçtihadı Birleştirme Büyük Genel Kurulunun 17.04.1998 gün ve 1996/3-1998/1 sayılı kararı uyarınca bu plan kapsamına alındığı tarih ve plandaki konumu, hangi amaçla plan kapsamına alındığı, yerleşim merkezlerine mesafesi, altyapı hizmetlerinden yararlanma ve ulaşım olanakları, kullanma biçimi itibariyle iskan amacına yönelik yapılaşma olasılıkları vs. hususlarının belediye başkanlığından,
+2-Dava konusu taşınmaza emsal alınarak incelenen ... parseli değerlendirmede esas alınan 08/02/2012 tarihli, .. parselin ise 08/07/1998 tarihli (alıcı, satıcı, satış bedeli ve miktarını gösterir) tapu kayıtları ile satış akit tablolarının tapu müdürlüğünden,
+3-Dava konusu .... parsel sayılı taşınmaz ile emsal olarak incelenen yukarıda belirtilen taşınmazların bulunduğu cadde ve sokak itibariyle belediyece belirlenen 2011 yılındaki emlak vergisine esas asgari m² değerlerinin ilgili belediye başkanlıklarından,
+4-Dava konusu taşınmazın 28.04.2011 olan değerlendirme, somut emsal alınarak incelenen taşınmazların ise değerlendirmeye esas alınan satış tarihleri itibariyle imar düzenlemesi sonucu meydana gelen imar parselleri olup olmadıkları, imar parseli iseler düzenleme ortaklık payının düşülüp düşülmediği, düşülmüşse oranının belediye imar ve tapu müdürlüklerinden,
+5-Dava konusu taşınmaz ile emsal olarak incelenen taşınmazların ilk tesisinden itibaren tüm tedavüllerini gösteren tapu kayıtlarının tapu müdürlüğünden,
+Sorularak alınacak cevap yazılarının ve belgelerinin dosyaya konulmasından sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 14.05.2015 gününde oybirliğiyle karar verildi.
