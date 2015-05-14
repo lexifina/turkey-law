@@ -1,0 +1,11 @@
+19. Hukuk Dairesi 2015/3696 E. , 2015/7224 K.
+
+"İçtihat Metni"MAHKEMESİ
+Taraflar arasındaki alacak davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı mahkemenin görevsizliğine yönelik olarak verilen hükmün süresi içinde davacı vekili ile davalı OMV ....vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Davacı vekili, müvekkili şirkete ait aracın, akaryakıt alındıktan sonra arızalandığını, akaryakıtın bozuk olmasından araçta arıza olduğunu iddia ederek aracın onarımı için yapılan 9.261.89 TL.ile tamir süresince kiralanan araç nedeniyle ödenen 2.690 TL.nin faizi ile birlikte tahsilini talep ve dava etmiştir.
+Davalı Hasçalık Ltd.Şti., davanın reddi gerektiğini savunmuştur.
+Davalı OMV ....vekili cevap dilekçesinde, davacının, müvekkili şirket bayisinden satın aldığı motorinin standartlara uygun olup, davacıya ait araçta meydana gelen arızanın yakıtla bir ilgisi bulunmadığını savunarak davanın reddini istemiştir.
+Mahkemece 4077 Sayılı Yasanın 3.ve 23.maddesi uyarınca, bu kanunun uygulanması ile ilgili her türlü ihtilafa tüketici mahkemelerinde bakılacağının öngörüldüğü, davacı tüketici ile davalılar arasında motorin (dizel motor) yakıt satımından kaynaklanan bir uyuşmazlık bulunduğu gerekçesiyle davacı vekilinin davalılar aleyhine açmış olduğu alacak davasının HMK.nun 114/c, 115/2.maddesi gereğince usulden reddine, mahkemenin görevsizliğine, karar kesinleştikten sonra süresi içinde başvuru yapıldığında dava dosyasının ...Tüketici Mahkemesi’ne gönderilmesine, aksi halde davanın açılmamış sayılmasına karar verileceğine hükmolunmuş, karar davacı vekili ve davalı OMV ....(eski ünvanı ....) vekili tarafından temyiz edilmiştir.
+Davaya konu ticari nitelikteki araç, tüzel kişi tacir sıfatına haiz davacı şirketin mülkiyetinde ve kullanımındadır. 6102 sayılı TTK.nun 19.maddesi gereğince tacirin işlerinin ticari olması esas olduğundan somut olayda görevli mahkeme aynı kanunun 5.maddesi gereğince Ticaret Mahkemesi’dir. Bu husus gözetilmeden, yanılgılı gerekçeyle yazılı şekilde karar verilmesi usul ve yasaya aykırıdır.
+SONUÇ: Yukarıda açıklanan nedenlerle hükmün temyiz eden davacı ve davalı OMV ....(eski ünvanı ....) yararına BOZULMASINA, peşin harcın istek halinde iadesine, 14.05.2015 gününde oybirliğiyle karar verildi.
