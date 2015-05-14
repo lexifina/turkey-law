@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2015/5960 E. , 2015/11596 K.
+
+"İçtihat Metni"Tebliğname No : 5 - 2015/83359
+
+Hırsızlık suçundan sanık A.. E..'nin yapılan yargılanması sırasında; Batman 2. Ağır Ceza Mahkemesiyle Batman 2. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Batman 2. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Batman 2. Asliye Ceza Mahkemesinin 12/11/2014 gün ve 2014/253 E. 2014/454 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 14/05/2015 tarihinde oybirliğiyle karar verildi.
