@@ -1,0 +1,10 @@
+12. Hukuk Dairesi 2015/9387 E. , 2015/13734 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki ihale alıcısı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Alacaklı tarafından icra mahkemesine yapılan başvuruda ihale sırasındaki usulsüzlük nedeni ile 03.01.2014 tarihli ihalenin feshi talep edilmiş, mahkemece borçlulara yapılan satış ilanı tebliğ işleminin usulsüz olduğu gerekçesi ile ihalenin feshine karar verilmiştir.
+HMK'nun 119/1-e maddesi uyarınca şikayetçi iddiasının dayanağı olan bütün vakıaları şikayet dilekçesinde göstermek zorundadır. Aynı yasanın 25. maddesi hükmüne göre de; hakim, şikayet dilekçesinde bildirilen vakıalarla bağlı olup; ileri sürülmeyen maddi olayları kendiliğinden gözetemez.
+Somut olayda; alacaklının şikayet dilekçesinde, kendisine ya da başkasına yapılan satış ilanı tebliğ işleminin usulsüzlüğü ileri sürülmediği halde, mahkemece alacaklının şikayet dilekçesinde dayandığı vakıaların dışına çıkılıp, re'sen dikkate alınacak hususlar kapsamında da bulunmayan; "satış ilanının borçluya tebliğ edilmemesi" nedenine dayalı olarak ihalenin feshine karar verilmesi doğru değildir. Kaldı ki, satış ilanının tebliğ edilmediği ve usulsüz tebliğ edildiği iddiası ancak ilgilisince ileri sürülebilir.
+O halde mahkemece, alacaklının şikayet dilekçesinde ileri sürdüğü fesih nedeni ile ilgili inceleme yapılarak oluşacak sonuca göre karar verilmesi gerekirken yanılgılı değerlendirme ile yazılı şekilde hüküm tesisi isabetsizdir.
+SONUÇ : İhale alıcısının temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366. ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 14/05/2015 gününde oybirliğiyle karar verildi.
