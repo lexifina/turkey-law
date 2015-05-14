@@ -1,0 +1,17 @@
+13. Ceza Dairesi 2014/23079 E. , 2015/9210 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık, işyeri dokunulmazlığının ihlali
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+I-Sanık hakkında işyeri dokunulmazlığını ihlal suçundan kurulan hükmün incelenmesinde;
+Sanığın, geceleyin işyeri dokunulmazlığını bozma suçunu diğer sanık ... ile birlikte işlediğinin anlaşılması karşısında, hakkında 5237 sayılı TCK'nın 119/1-c maddesinin uygulanması gerektiğinin gözetilmemesi, karşı temyiz bulunmadığından bozma nedeni yapılmamıştır.
+Ceza Genel Kurulu'nun 04.03.2008 tarih ve 647/43 ile 23.03.2004 tarih ve 41/70 sayılı kararlarında da belirtildiği üzere; sanık hakkında TCK'nın 119/1-c maddesinin uygulanmamış olması sebebiyle, 5237 Sayılı TCK'nın 116/4. maddesi gereğince ceza 1 yıl olarak belirlenip, TCK'nın 31/3. maddesi gereğince 1/3 indirim yapılarak 8 ay hapis olarak belirlenmiş ve aynı Yasanın 50/1. maddesindeki adli para cezası veya seçenek yaptırımlardan birine çevirme müessesesinin uygulanabilirlik sınırları içerisine girmiş ise de; sanığın sabit kabul edilen eyleminin asıl cezasına TCK'nın 119/1-c maddesi gereğince bir kat arttırım yapılmak suretiyle 2 yıl olarak belirlenip TCK'nın 31/3. maddesi uyarınca hapis cezası 1 yıl 4 ay olarak belirlenip, TCK'nın 62/1. maddesi gereğince de 1/6 oranında indirim sonucu 1 yıl 1 ay 10 gün olarak belirleneceğinden ve aksi hal sanığın; önceki yanılgılı uygulama nedeniyle ortaya çıkan hafif sonuç cezadan, ikinci kez mahkumiyetin sonuçlarını da kapsayacak şekilde yararlandırılmasını sağlayacak, sanığa daha önce bir kez tanınmış olan atıfet genişletilmek suretiyle hakkaniyete aykırı sonuçların doğmasına, adalet ve eşitlik ilkelerinin zedelenmesine yol açılmış olacağından, hükmolunması gereken ceza miktarı itibariyle, 5271 sayılı 50/1. maddesi gereğince adli para cezasına veya seçenek yaptırımlardan birisine çevrilmesine olanak bulunmadığı anlaşılmış, bu nedenle bozma isteyen düşünceye iştirak edilmemiştir.
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre sanık ... müdafiinin temyiz itirazı yerinde görülmemiş olduğundan reddiyle, eleştiri dışında, usul ve kanuna uygun bulunan hükmün isteme aykırı olarak ONANMASINA,
+II-Sanık hakkında hırsızlık suçundan kurulan hükmün incelenmesine gelince;
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve Hakimin takdirine göre suçun sanık tarafından işlendiğini kabulde usul ve yasaya aykırılık bulunmadığından, diğer temyiz itirazları yerinde görülmemiştir.
+Ancak;
+1-Sanık ve HAGB uygulanan diğer sanık Mehmet'in aşamalarda, eylemi gece 01:00 ile 03:00 saatleri arasında değişen saatlerde işledikleri beyan etmeleri, Kandilli Rasathanesi verilerine göre güneşin 07:06'da doğduğunun anlaşılması karşısında; sanık hakkında TCK'nın 143. maddesinin uygulanmaması,
+2-Hırsızlık suçundan hükmedilen kısa süreli hürriyeti bağlayıcı cezanın 5237 sayılı TCK'nın 50/1. maddesindeki adli para cezası veya seçenek yaptırımlardan birisine çevrilmesi gerektiğinin gözetilmemesi,
+Bozmayı gerektirmiş, sanık ... müdafiinin temyiz itirazı bu itibarla yerinde görülmüş olduğundan, hükmün açıklanan nedenle istem gibi BOZULMASINA, ceza süresi bakımından kazanılmış hakkın gözetilmesine, 14.05.2015 gününde oybirliğiyle karar verildi.
