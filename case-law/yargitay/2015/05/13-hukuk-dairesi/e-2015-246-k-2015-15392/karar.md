@@ -1,0 +1,7 @@
+13. Hukuk Dairesi 2015/246 E. , 2015/15392 K.
+
+"İçtihat Metni"... İle ... vekili avukat ... aralarındaki dava hakkında...Tüketici Mahkemesinden verilen 8.4.2014 tarih ve 2013/542 2014/439 sayılı hükmün Dairenin 21.10.2014 tarih ve 2014/24364-32301 sayılı ilamıyla onanmasına karar verilmişti. Süresi içinde davacı avukatınca kararın düzeltilmesi istenilmiş olmakla dosya incelendi, gereği konuşuldu.
+
+KARAR
+14.7.2004 günlü ve 5219 sayılı yasa ile HUMK' nun 440/III-1 maddesindeki karar düzeltme ile ilgili parasal sınır 6 . 000.000.000 TL'ye çıkarılmıştır. Yine 1.6.2005 tarih ve 5236 sayılı yasanın 19. maddesiyle eklenen Ek madde 4 uyarınca Karar Düzeltme parasal sının Maliye Bakanlığınca tespit ve ilan olunan yeniden değerlendirilme oranında arttırılıp her takvim yılı başından geçerli olacak şekilde uyarlanacağı hükme bağlanmıştır. Buna göre; 2014 yılı için karar düzeltme sınırı 11 . 530, 00-TL'dir. Bu durumda davacı tarafından karar düzeltme .istenen hükümde, reddedilen miktar karar tarihi itibariyle 11. 530, 0 0-TL'yi geçmediğinden HUMK.nun 5219 sayılı yasa ile değiştirilen 440/III-1 maddesi gereğince davacının karar düzeltme talebinde bulunma hakkı bulunmamaktadır. O nedenle miktar itibariyle kesin olan karara ilişkin karar düzeltme dilekçesinin reddine karar verilmesi gerekmiştir.
+SONUÇ:Yukarıda açıklanan nedenle davacının karar düzeltme dilekçesinin REDDİNE, 14/05/2015 gününde oybirliğiyle karar verildi.
