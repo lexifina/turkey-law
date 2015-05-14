@@ -1,0 +1,9 @@
+13. Ceza Dairesi 2014/31208 E. , 2015/9151 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+06.10.2006 tarihinde çalınan müşteki ...'e ait aracın plakalarının ve müştekiye ait sürücü belgesi ve ruhsatın içinde bulunduğu başka bir müştekiye ait çalıntı aracı kullanırken yakalanan sanığın bu aracı ... ve ...'ten kiraladığına ve bu araç içindeki çalıntı plaka ve eşyalardan haberi olmadığına ilişkin savunması, sanığın içinde yakalandığı diğer müşteki ...'e ait araç hakkında hırsızlıktan açılan kamu davasında müşteki ...'in aracını çalanların sanık ve Yasin olmadığına ilişkin beyanı doğrultusunda beraat etmesi ve sanığın içinde yakalandığı aracın üzerinde takılı plakalar hakkında hırsızlıktan açılan kamu davasında mahkumiyet alması karşısında; sanığın yargılandığı bu dosyalar olan ... Asliye Ceza Mahkemesi'nin 2007/61 esas sayılı ve ... Asliye Ceza Mahkemesi'nin 2006/202 esas sayılı dosyalarının denetime olanak verecek şekilde onaylı birer örneğinin getirtilip dosya içine konularak incelenmesi ayrıca ... Başkanlığı'ndan sanığın suç tarihinde kullandığı cep telefonu numarasının tespiti ile bu hattın olay tarih ve saatinde hangi baz istasyonundan sinyal aldığının sorulup ve sanığın savunmasında ismi geçen ...'in açık kimlik ve adres bilgileri sanıktan sorularak tespit edilip ...'in mahkemece tanık sıfatıyla dinlenerek sanığın içinde yakalandığı çalıntı aracı sanığa kendisinin kiralayıp kiralamadığı sorularak sonucuna göre sanığın hukuki durumunun tayin ve takdiri gerekirken eksik inceleme ile yazılı şekilde karar verilmesi
+Bozmayı gerektirmiş, sanık ...'ın temyiz itirazları bu bakımdan yerinde görülmüş olduğundan hükmün açıklanan nedenle tebliğnameye kısmen uygun kısmen aykırı olarak BOZULMASINA, 14.05.2015 tarihinde oybirliğiyle karar verildi.
