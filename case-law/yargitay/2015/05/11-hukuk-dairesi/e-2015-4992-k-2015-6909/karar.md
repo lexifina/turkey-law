@@ -1,0 +1,9 @@
+11. Hukuk Dairesi 2015/4992 E. , 2015/6909 K.
+
+"İçtihat Metni"MAHKEMESİ : SULH HUKUK MAHKEMESİ
+
+Hasımsız olarak görülen davadan dolayı.... Sulh Hukuk Mahkemesi’nce verilen 27/11/2013 gün ve 2012/882-2013/1435 sayılı hükmün Yargıtayca incelenmesi davacı vekili tarafından istenilmekle dosyadaki kağıtlar elektronik ortamda okundu gereği konuşulup düşünüldü:
+Dava dosyası temyiz incelemesi için elektronik ortamda gönderilmiştir.
+Ulusal Yargı Ağı Bilişim Sistemi (UYAP) kullanılarak Yargıtay'a elektronik ortamda gönderilen dosyaların elektronik ortamda incelenebilmesi için dosyadaki tüm evrakların “taranma” suretiyle okunaklı biçimde elektronik ortama aktarılmış olması zorunludur. (HUMK.md.445) Hiç kaydedilmemiş veya sisteme kaydedildiği halde taranmamış, eksik ya da hatalı taranmış veya usulüne uygun tarandığı halde doğru isimlendirilmemiş evrak barındıran dosyaların elektronik ortamda incelenebilmesi mümkün değildir. Açıklanan sebeple, fiziki imkansızlık sebebiyle taranmayan belge var ise, dosyanın elektronik ortamda değil, fiziki olarak gönderilmesi gerekmektedir.
+Temyize konu, dairemize elektronik ortamda gönderilen ve sisteme kaydedilen dosyanın yapılan ön incelemesinde yukarıdaki esaslara uyulmadığı görülmektedir. (örn: Temyiz isteminin süresinde olup olmadığının denetimi yönünden gerekçeli kararın tebliğine ilişkin tebligat parçaları taranmamıştır.) Bu halde dosyanın elektronik ortamda incelenebilmesi mümkün değildir. Mahkemesince dosyanın yeniden kontrol edilerek eksiklerin gösterilen şekilde tamamlanması, fiziki imkansızlık sebebiyle bunun mümkün olmaması halinde ise hem elektronik ortamda hem fiziki olarak gönderilmesi amacıyla dosyanın mahalli mahkemesine geri çevrilmesine karar vermek gerekmiştir.
+SONUÇ:Yukarıda açıklanan nedenlerle, dosyanın mahal mahkemesine GERİ ÇEVİRMESİNE 14/05/2015 tarihinde oybirliğle karar verildi.
