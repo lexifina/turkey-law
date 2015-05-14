@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2013/6845 E. , 2015/26412 K.
+
+"İçtihat Metni"MAHKEMESİ : Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : Mahkumiyet
+
+Yapılan duruşmaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma neticelerine uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre sanığın yerinde görülmeyen sair temyiz itirazlarının reddine ancak;
+Sanık hakkında, UYAP ortamında yapılan araştırmada, benzer nitelikteki fiilleri nedeniyle mahkûmiyetine karar verilmiş ve temyiz incelemesi sırası bekleyen kamu davaları ve kesinleşmiş mahkumiyet kararları bulunduğu anlaşıldığından, ayrıntıları Yargıtay Ceza Genel Kurulu'nun 22.04.2014 gün ve 2013/11-397-2014/202 sayılı kararında açıklandığı üzere, belgelerde sahtecilik suçunun hukuki konusunun kamu güveni olduğu ve fiil tarihleri de dikkate alınarak; sanığın fiillerinin her biri yenilenen kasıtla işlenmiş ayrı suçları mı, yoksa bir suç işleme kararıyla kanunun aynı hükmünün kısa zaman aralıkları içerisinde, birkaç kez ihlal etmek suretiyle zincirleme biçimde işlenmiş tek suçu mu oluşturduğunun değerlendirilmesi açısından, benzer nitelikteki ... Asliye Ceza Mahkemesinin 2010/294 Esas 2011/32 Karar, ... Asliye Ceza Mahkemesinin 2010/776 Esas 2011/216 Karar ve... Asliye Ceza Mahkemesinin 2009/824 Esas 2013/29 Karar sayılı dava dosyaları ile sanık hakkında varsa benzer eylemlerden açılan diğer dava dosyaları getirtilip incelenerek mümkünse birleştirilmeleri, aksi halde bu davayı ilgilendiren kısımlarının onaylı örnekleri dosya içerisine konulup sonucuna göre sanığın hukuki durumunun tayin ve takdiri gerektiği gözetilmeden, eksik inceleme ile yazılı şekilde karar verilmesi,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı, 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 14.05.2015 gününde oybirliği ile karar verildi.
