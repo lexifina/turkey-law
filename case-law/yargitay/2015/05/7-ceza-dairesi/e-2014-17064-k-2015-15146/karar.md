@@ -1,0 +1,14 @@
+7. Ceza Dairesi 2014/17064 E. , 2015/15146 K.
+
+"İçtihat Metni"MAHKEMESİ : Asliye Ceza Mahkemesi
+SUÇ : 5015 sayılı Kanuna Muhalefet
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Sanığın daha önce usulüne uygun tebligat yapılmayan adresine gönderilen gerekçeli karar tebligatının iade gelmesinin ardından, Tebligat Kanunu'nun 35.maddesine göre tebliğin yapılması usulsüz olduğu, aynı zamanda sanığın mernis adresinde yapılmış olan tebliğin Tebligat Kanunu'nun 21/2.maddesine de uygun olmadığı anlaşıldığından, sanığın temyizinin öğrenme üzerine süresinde kabul edilerek ve mahkemenin 13.02.2014 gün ve 2012/64 esas, 2013/311 karar sayılı temyiz talebinin reddine dair ek kararı kaldırılarak 19.03.2013 tarihli hükme yönelik sanığın temyizine göre yapılan incelemede;
+Suç ve hüküm tarihlerinde yürürlükte bulunan 5015 sayılı...Kanunu'nun Ek 5.maddesinde kaçakçılığın özel bir türü olarak .. kaçakçılığı suçu düzenlenmiş, anılan yasanın ek 3.maddesinde ise kaçak petrole ilişkin olarak bu kanunda yer almayan hususlarda, 5607 sayılı Kaçakçılıkla Mücadele Kanunu hükümlerinin uygulanacağı öngörülmüştür.
+5015 sayılı ... Piyasası Kanunu'nda davaya bakmakla görevli mahkemelerin belirlenmemesi ve yapılan atıf nedeniyle, bu davalara bakacak mahkemelerin görevleri ile ilgili olarak Kaçakçılıkla Mücadele Kanunundaki düzenlemenin uygulanması gerekmektedir.
+Suç ve karar tarihlerinde yürürlükte bulunan 5607 sayılı Kaçakçılıkla Mücadele Kanunu'nun 17.maddesinin 2.fıkrasında "Bu kanun kapsamına giren suçlar dolayısıyla açılan davalar, Adalet Bakanlığının teklifi üzerine Hakimler ve Savcılar Yüksek Kurulunca belirlenen Asliye Ceza Mahkemelerinde görülür. Ancak bu suçlarla bağlantılı olarak Resmi Belgede Sahtecilik suçunun işlenmesi halinde, görevli mahkeme Ağır Ceza Mahkemesidir." hükmü bulunmaktadır.
+Bu kurala göre kaçakçılık davalarının uzman mahkemelerde görülmesinin amaçlandığı açıktır.
+Nitekim, 5607 sayılı Kaçakçılıkla Mücadele Kanunu'nun 17/2.maddesi uyarınca, Hakimler ve Savcılar Yüksek Kurulu, 24.07.2007 gün ve 346 sayılı kararı ile, kaçakçılık suçlarına, "yargılama yapacak yerde birden fazla Asliye Ceza veya Ağır Ceza Mahkemeleri varsa ...Asliye Ceza veya Ağır Ceza Mahkemelerinin bakmasını...." kararlaştırmıştır.
+Bu durum karşısında, 5015 sayılı ... Kanunu'nun Ek 5.maddesi uyarınca açılan kamu davasına bakma görevinin ... Asliye Ceza Mahkemesine ait olduğu gerekçesiyle görevsizlik kararı verilmesi gerekirken, duruşmaya devamla yazılı şekilde hüküm tesisi,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan 5320 sayılı Yasa'nın 8/1.maddesi uyarınca yürürlükte bulunan 1412 sayılı CMUK.nun 321.maddesi uyarınca sair yönleri incelenmeyen hükmün BOZULMASINA, 14.05.2015 günü oybirliğiyle karar verildi.
