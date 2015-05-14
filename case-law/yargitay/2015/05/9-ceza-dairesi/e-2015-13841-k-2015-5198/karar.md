@@ -1,0 +1,8 @@
+9. Ceza Dairesi 2015/13841 E. , 2015/5198 K.
+
+"İçtihat Metni"Mahkemesi : Sulh Ceza
+Suç : Kullanmak için uyuşturucu madde bulundurma
+Hüküm : Sanık hakkında; TCK'nın 191/2-3-4-5. maddeleri uyarınca tedavi ve denetimli serbestlik
+
+Dosya incelenerek gereği düşünüldü:
+Kullanmak için uyuşturucu veya uyarıcı madde satın alma, kabul etme veya bulundurma suçundan dolayı, TCK'nın 191. maddesinin 2. fıkrası gereğince verilen "tedavi ve denetimli serbestlik tedbiri uygulanmasına" ilişkin kararın, sözü edilen fıkraya 14.04.2011 tarihinde yürürlüğe giren 6217 sayılı Kanun ile eklenen son cümleye göre, durma kararı niteliğinde olup itiraz kanun yoluna tabi olması nedeniyle, inceleme yapılmasına yer olmadığına, gereğinin merciince yerine getirilmesine, 14.05.2015 tarihinde oybirliğiyle karar verildi.
