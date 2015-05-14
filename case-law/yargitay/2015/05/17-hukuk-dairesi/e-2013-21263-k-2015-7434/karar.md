@@ -1,0 +1,16 @@
+17. Hukuk Dairesi 2013/21263 E. , 2015/7434 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın kabulüne dair verilen hükmün süresi içinde davalı vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+-K A R A R-
+
+Davacı vekili; zorunlu trafik sigorta poliçesi olmayan aracın kendine kusurlu olarak çarpması sonucunda ... raporuna göre %31 oranında genel çalışma gücünden kaybettiğini,belirterek fazlaya ilişkin hakları saklı kalmak kaydı ile 8.000 TL iş göremezlik tazminatının temerrüt tarihinden itibaren yasal faizi ile birlikte davalıdan tahsilini talep etmiştir. Davacı vekili; 12/02/2013 tarihinde taleplerini 69.787,17 TL' olarak ıslah etmiştir.
+Davalı vekili; davanın reddini savunmuştur.
+Mahkemece, iddia, savunma, toplanan delillere ve benimsenen bilirkişi raporuna göre; davanın kabulü ile 69.787,17 TL'nin 26/07/2010 temerrüt tarihinden itibaren işleyecek avans faizi ile birlikte davalıdan tahsiline karar verilmiş; hüküm, davalı vekili tarafından temyiz edilmiştir.
+1-Dosyadaki yazılara, kararın dayandığı delillerle gerektirici sebeplere ve delillerin takdirinde bir isabetsizlik bulunmamasına ve mahkemece davalı vekilinin zamanaşımı def'isi yönünden gerekçeli kararda tartışmış olmasına göre davalı vekilinin aşağıdaki bent kapsamı dışında kalan diğer temyiz itirazlarının reddi gerekmiştir.
+2-Dava Borçlar Kanunu'nun 46. maddesi (6098 sayılı TBK md. 54) gereğince çalışma gücünün kaybı nedeniyle maddi tazminat istemine İlişkindir.
+
+“Cismani Zarar Halinde Lazım Gelen Zarar ve Ziyan” başlığı altında düzenlenen BK'nın 46. maddesinde, bedensel zarara uğranılması nedeni ile talep edilebilecek zarar türleri belirtilmekte olup çalışma gücü kaybı da bu zarar türleri arasında yer almaktadır. Haksız fiil sonucu çalışma gücü kaybının olduğu iddiası ve buna yönelik bir talebinin bulunması halinde, zararın kapsamının belirlenmesi açısından maluliyetin varlığı ve oranının belirlenmesi gerekmektedir. Söz konusu belirlemenin ise.... bölümleri gibi kuruluşlardan haksız fiilin gerçekleştiği tarihte yürürlükte olan Sosyal Sigortalar Sağlık İşlemleri Tüzüğü veya Çalışma Gücü ve Meslekte Kazanma Gücü Kaybı Oranı Tespit İşlemleri Yönetmeliği hükümleri dikkate alınarak yapılması gerekmektedir.
+Somut olayda davacının yaralanmasına neden olan kazaya bağlı maluliyeti ... alınan %31 sürekli iş göremezlik durumuna göre tazminat hesabı belirlenmiştir. Ancak anılan rapor Sosyal Sigortalar Sağlık İşlemleri Tüzüğü veya Çalışma Gücü ve Meslekte Kazanma Gücü Kaybı Oranı Tespit İşlemleri Yönetmeliği hükümlerine göre düzenlenmiş bir rapor değildir. Mahkemece davalı tarafın itirazları da gözetilerek ..., davacının maluliyeti belirlenerek, bu maluliyet oranı üzerinden aktüer hesabı yaptırılması gerekirken, bu hususlara uyulmadan karar verilmesi bozmayı gerektirmiştir.
+SONUÇ: Yukarıda 1 numaralı bentte açıklanan nedenlerle davalı vekilinin sair temyiz itirazlarının reddine, 2 numaralı bentte açıklanan nedenlerle davalı vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA, peşin alınan harcın istek halinde temyiz eden davalıya geri verilmesine 14.05.2015 gününde oybirliğiyle karar verildi.
