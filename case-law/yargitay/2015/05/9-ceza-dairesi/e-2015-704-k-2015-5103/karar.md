@@ -1,0 +1,12 @@
+9. Ceza Dairesi 2015/704 E. , 2015/5103 K.
+
+"İçtihat Metni"Mahkemesi : Ağır Ceza
+Suç : Uyuşturucu madde ticareti yapma
+Hüküm : 1- Sanıklar ... ve ... hakkında; TCK'nın 37. maddesi yollamasıyla 188/3, 43/1, 52/1-2, 53/1-2-3, 58/6-7, 63, 54/1-4. maddeleri uyarınca mahkumiyet, müsadere 2- Sanık ... hakkında; TCK'nın 37. maddesi yollamasıyla 188/3, 43/1, 52/1-2, 53/1-2-3, 63, 54/1-4. maddeleri uyarınca mahkumiyet, müsadere
+
+Dosya incelenerek gereği düşünüldü:
+Gerekçeli karar başlığında suç tarihinin "10.01.2012, 12.01.2012" yerine "24.09.2011, 10.01.2012" olarak yazılması mahallinde düzeltilmesi mümkün maddi hata kabul edilmiş, TCK'nın 43/1. maddesinin uygulanması sırasında belirlenen temel gün adli para cezasında artırım yapılmayarak eksik ceza tayini aleyhe temyiz bulunmadığından bozma nedeni yapılmamıştır.
+Yapılan yargılama sonunda toplanan deliller karar yerinde incelenip, sanıkların suçlarının sübutu kabul, olay niteliğine ve kovuşturma sonuçlarına uygun şekilde vasfı tayin edilmiş, savunmaları inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre verilen hükümlerde eleştiri ve düzeltme nedenleri dışında bir isabetsizlik görülmemiş olduğundan sanıklar müdafilerinin ve sanık ...'nin yerinde görülmeyen diğer temyiz itirazlarının reddine, ancak;
+1- ... Kriminal Polis Laboratuvarınca alınan uyuşturucu maddeye ilişkin numunelerin de müsaderesine karar verilmesi gerektiğinin düşünülmemesi,
+2- Sanık ...'nin adli sicil kaydında yer alan ... Asliye Ceza Mahkemesinin 05.06.2007 tarih 2007/318 esas 2007/440 karar sayılı kamu malına zarar verme suçundan 1 yıl denetim süresi belirlenerek ertelenen 10 ay hapis cezası mahkumiyetinin 05.07.2007 tarihinde kesinleştiği, denetim süresinin 05.07.2008 tarihinde dolduğu ve infaz edilmiş sayıldığı, TCK'nın 58/2-b maddesi uyarınca infaz tarihinden itibaren 3 yıl geçtikten sonra uyuşturucu madde ticareti yapma suçunun işlenmesi nedeniyle tekerrüre esas alınamayacağının gözetilmemesi,
+Kanuna aykırı olup hükümlerin bu nedenle BOZULMASINA, bu hususun yeniden yargılama yapılmaksızın CMUK'nın 322. maddesine göre düzeltilmesi mümkün bulunduğundan; hükmün sanık ... hakkında tekerrür uygulamasına ilişkin bölümün hükümden çıkarılması, müsadereye ilişkin 5. fıkrasında yer alan "...suç teşkil eden esrar maddelerinin" ibaresinden sonra gelmek üzere "ve ... Kriminal Polis Laboratuvarınca alınan numunelerin" ibaresinin eklenmesi suretiyle, diğer yönleri usul ve kanuna uygun olan hükümlerin DÜZELTİLEREK ONANMASINA, 14.05.2015 tarihinde oybirliğiyle karar verildi.
