@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2014/19933 E. , 2015/8261 K.
+
+"İçtihat Metni"Mahkemesi : Asliye Ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm : CMK'nın 231/11. maddesi uyarınca açıklanan TCK'nın 85/1, 62/1, 50/1a-4, 52/2-4, 53/6 maddeleri gereğince mahkûmiyet, sürücü belgesinin geri alınması
+
+Taksirle öldürme suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Taksirle ölüme neden olmak suçundan ... Asliye Ceza Mahkemesinin 2009/285E-2011/259K sayılı ilamı ve 12.05.2011 tarihli, 06.07/2011 tarihinde kesinleşen kararı ile hakkında hükmün açıklanmasının geri bırakılması kararı verilip 5 yıl denetim süresi belirlenen sanığın, denetim süresi içinde işlediği kasıtlı suç nedeni ile ... Sulh Ceza Mahkemesinin 24/12/2013 tarih ve 2013/612 E sayılı kararı ile cezalandırılmasına karar verildiği ve bu kararın 03/12/2013 tarihinde kesinleştiği, CMK'nın 231/11. maddesi uyarınca yapılan ihbar üzerine duruşma açılarak 12/05/2011 tarihli ve 2009/285 E-2011/259 K. sayılı hükmün açıklanması ile yetinilmesi gerekirken, CMK'nın 231/11. maddesi gereğince ancak kendisine yüklenen yükümlülükleri yerine getiremeyen sanık hakkında durumun değerlendirilerek, kısmi infaz veya koşulların varlığı halinde TCK'nın 50. ve 51. maddelerinin uygulanması sureti ile yeni bir mahkumiyet hükmü kurulabileceği gözetilmeden, yeniden suç işleyen sanık hakkında kurulan hükümdeki hapis cezasının adli para cezasına çevrilmesi, aleyhe temyiz bulunmadığından bozma sebebi sayılmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın para cezasını ödeyecek durumu olmadığına ilişkin temyiz itirazlarının reddiyle, hükmün isteme uygun olarak ONANMASINA, 15.05.2015 tarihinde oybirliğiyle karar verildi.
