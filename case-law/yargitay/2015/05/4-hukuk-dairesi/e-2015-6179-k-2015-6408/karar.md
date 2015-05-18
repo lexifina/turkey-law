@@ -1,0 +1,12 @@
+4. Hukuk Dairesi 2015/6179 E. , 2015/6408 K.
+
+"İçtihat Metni"MAHKEMESİ : Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalı ... aleyhine 27/07/2012 gününde verilen dilekçe ile haksız şikayet nedeniyle maddi ve manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; HMK 114-115 maddeleri gereğince husumet nedeniyle dava şartı yokluğundan davanın reddine dair verilen 11/03/2014 günlü kararın Yargıtay’ca incelenmesi davacı vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dava, haksız şikayet nedeni ile uğranılan maddi ve manevi zararın ödetilmesi istemine ilişkindir. Mahkemece, husumet yokluğundan davanın reddine karar verilmiş, hüküm, davacı tarafından temyiz edilmiştir.
+Davacı, davalının şikayeti sonucu hırsızlık suçundan tutuklandığını, yargılandığını ve beraat ettiğini belirterek haksız şikayet nedeni ile oluşan maddi ve manevi zararın ödetilmesi isteminde bulunmuştur.
+Davalı, davanın reddini savunmuştur.
+Mahkemece, davacının haksız tutuklama nedeni ile maliyeye yönelik olarak Ağır Ceza Mahkemesi'nde tazminat davası açtığı, bu davada Maliye tarafından ödenen tazminatın davalı ...'a rücu edip etmeme hakkının ... Hazinesine ait olduğu belirtilerek husumet nedeni ile HMK 114. ve 115. maddeleri gereğince davanın reddine karar verilmiştir.
+Dosya kapsamından, davacının, davalının haksız şikayeti sonucu tutuklandığını ve beraat ettiğini, davalının eylemi sonucunda maddi ve manevi olarak zarar gördüğünü belirterek tazminat talebinde bulunduğu anlaşılmıştır. Davacının, kendisini haksız olarak şikayet ettiğini düşündüğü kişiye karşı dava açma hakkı bulunmaktadır. Bu durumda, davalının taraf sıfatı bulunmaktadır. Davacı, davalıya husumet yönlendirebilir. Davacı tarafından Ceza Mahkemesi'nde açılan tazminat davası, haksız tutuklama nedeni ile açılmıştır. İş bu dava ise, davacı tarafından kendisini haksız olarak şikayet eden davalıya yöneltilmiştir.
+Mahkemece haksız şikayet nedeni ile işin esası incelenerek sonucuna göre karar verilmesi gerekirken yerinde olmayan gerekçe ile davanın husumet nedeniyle reddi usul ve yasaya uygun düşmediğinden kararın bozulması gerekmiştir.
+SONUÇ: Temyiz olunan kararın yukarıda gösterilen nedenlerle BOZULMASINA ve peşin alınan harcın istek halinde geri verilmesine 18/05/2015 gününde oybirliğiyle karar verildi.
