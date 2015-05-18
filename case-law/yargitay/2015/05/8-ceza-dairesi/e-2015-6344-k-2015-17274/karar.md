@@ -1,0 +1,5 @@
+8. Ceza Dairesi 2015/6344 E. , 2015/17274 K.
+
+"İçtihat Metni" 6136 sayılı Yasaya aykırılık suçundan 17.01.2007 tarihinde mahku- miyetine karar verilen ve cezası ertelenen hükümlü M.. K..'ın denetim süresi içinde kasıtlı suç işlediği ve mahkumiyet cezası alması nedeniyle yapılan yargılama sonunda; önceki hükmün aynen infazına dair Sulh Ceza Mahkemesinin 26.02.2014 gün, 2013/1153 esas, 2014/202 karar sayılı hükmün süresi içinde Yargıtay'ca incelenmesi hükümlü tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+Gereği görüşülüp düşünüldü:
+Hükümlü hakkında erteli hükmün aynen infazına ilişkin karar 5275 sayılı Yasanın 98, 101. madddeleri uyarınca itiraza tabi olup tmeyiz olanağı bulunmadığından hükümlünün temyiz isteminin 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken CMUK.nun 317. maddesi uyarınca (REDDİNE), CMK.nun 264. maddesine göre kanun yolunun belirlenmesinde yanılma, başvuranın hakkını ortadan kaldırmayacağından gereğinin mahallinde takdir ve ifasına, 18.05.2015 gününde oybirliğiyle karar verildi.
