@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2014/22487 E. , 2015/8387 K.
+
+"İçtihat Metni"Mahkemesi : Ağır Ceza Mahkemesi
+Dava : Koruma tedbirleri nedeniyle tazminat
+Hüküm : 4.989,69 TL maddi ve 10.000 TL manevi tazminatın davalıdan alınarak davacıya verilmesine
+
+Davacının tazminat talebinin kısmen kabulüne ilişkin hüküm, davalı vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Yapılan incelemeye, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre davalı vekilinin yerinde görülmeyen sair temyiz itirazlarının reddine, ancak;
+1- Tazminat davasının dayanağı olan ceza dosyasında davacının fiilen 232 gün tutuklu kaldığı ve gözaltına ilişkin herhangi bir talep de bulunmadığı dikkate alındığında, davacının tutuklu kaldığı döneme ilişkin olarak ... Bakanlığınca belirlenen net asgari ücret miktarları üzerinden hesaplama yapıldığında bulunan 4.031 TL’nin maddi tazminat olarak ödenmesine karar verilmesi gerekirken, hükme esas alınan bilirkişi raporunda gözaltı süresi de dahil edilerek 236 gün için brüt asgari ücret üzerinden eksik yasal kesinti yapılması suretiyle belirlenen 4.989,69 TL'nin maddi tazminat olarak fazla tayini,
+2- Yasal faizin tutuklama tarihi olan 04.11.2008 tarihinden itibaren talep edildiği dikkate alınmadan, tayin olunan maddi ve manevi tazminat miktarlarına gözaltı tarihi olan 01.11.2008 tarihinin 01.08.2008 olarak hatalı da belirtilmesi suretiyle yasal faize hükmedilmesi,
+Kanuna aykırı olup, davalı vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu nedenlerle 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılamayı gerektirmeyen bu konularda, aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden maddi tazminat miktarının 4.031 TL'ye indirilmesi, hüküm fıkrasının 1 ve 2 numaralı bendlerindeki ''haksız işlem tarihi olan 01.08.2008'' ibarelerinin çıkarılarak yerlerine ''tutuklama tarihi olan 04.11.2008'' ibaresinin yazılması suretiyle sair yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 18.05.2015 tarihinde oybirliğiyle karar verildi.
