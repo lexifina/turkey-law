@@ -1,0 +1,12 @@
+12. Ceza Dairesi 2014/7534 E. , 2015/8360 K.
+
+"İçtihat Metni"Mahkemesi : Ağır Ceza Mahkemesi
+Dava : Koruma tedbirleri nedeniyle tazminat
+Hüküm : Davanın kısmen kabulü ile 934,13 TL maddi, 30.000 TL manevi tazminatın davalı Hazineden alınarak davacıya verilmesine
+
+Davacının tazminat talebinin kısmen kabulüne ilişkin hüküm, davalı vekili ve davacılar... vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Yapılan incelemeye, toplanıp karar yerinde gösterilen delillere, incelenen dosya kapsamına göre, davalı vekili ve davacılar... vekilinin sair temyiz itirazlarının reddine, ancak;
+1-Uyap kayıt sistemi üzerinden çıkartılan nüfus kayıt örneğine göre, davacı asılın dava tarihinden sonra 10.05.2013 tarihinde öldüğü anlaşılmış olup, asıl hak sahibinin ölümü ile ölen lehine doğmuş hak ve alacakları talep etme hakkının TMK'nın 599. maddesi gereğince yasal mirasçılarına geçeceği, bu kapsamda davacının (murisin) sağlığında haksız tutuklama nedenine dayalı olarak uğradığı kayıpların giderilmesine ilişkin açmış olduğu tazminat hakkını (davasını) da kapsayacağı ve bu hakkın yasal mirasçılarına geçeceğinin anlaşılması karşısında, ölenin yasal mirasçılarının vekilleri aracılığıyla dosyaya sunmuş oldukları usulüne uygun vekaletname dikkate alınarak, davaya dahil edilmeleri ve yapılacak yargılama sonucu ölenin yasal mirasçıları lehine hak ve nasafet ilkelerine uygun bir tazminata hükmedilmesi yerine, davacının yasal mirasçıları olan... ve ...'in davaya dahil edilmeleri yönünde herhangi bir karar verilmeden, davaya devam ile yazılı şekilde hüküm kurulması,
+2-Kabule göre de;
+Nesnel bir ölçüt olmamakla birlikte, davacı lehine hükmedilecek manevi tazminatın davacının sosyal ve ekonomik durumu, üzerine atılı suçun niteliği, tutuklanmasına neden olan olayın cereyan tarzı, tutuklu kaldığı süre ve benzeri hususlar ile tazminat davasının kesinleşeceği tarihe kadar yasal faizi ile birlikte elde edeceği parasal değer dikkate alınıp, hak ve nasafet ilkelerine uygun makul bir miktar olarak tayin ve tespiti gerekirken, belirlenen ölçütlere uymayacak miktarda çok fazla manevi tazminata hükmolunması,
+İsabetsiz olup, davalı vekili ve davacılar... vekilinin temyiz itirazları bu nedenle yerinde görüldüğünden hükmün 5320 sayılı Kanunun 8/1. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince isteme uygun olarak BOZULMASINA, 18.05.2015 tarihinde oybirliğiyle karar verildi.
