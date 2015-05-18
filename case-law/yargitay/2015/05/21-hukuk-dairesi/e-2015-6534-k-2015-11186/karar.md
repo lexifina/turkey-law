@@ -1,0 +1,9 @@
+21. Hukuk Dairesi 2015/6534 E. , 2015/11186 K.
+
+"İçtihat Metni"Davacı .... Vek.Av.... ile davalı .... Vek.Av.... aralarındaki tespit davası hakkında İş Mahkemesince verilen 10/06/2014 gün ve 2013/431-2014/181 Sayılı kararın Onanmasına ilişkin Dairemizin 04/11/2014 gün ve 19078-22538 Sayılı ilamına karşı davacı vekili tarafından süresi içinde karar düzeltme/maddi hatanın düzeltilmesi yoluna başvurulmuş olmakla dosya incelendi. Gereği konuşulup düşünüldü.
+
+K A R A R
+
+Davacı vekili; yaşlılık aylığı başlangıç tarihinin 01.07.2013 yerine 01.07.2014 olarak yazılmasının hatalı olduğunu belirterek, düzeltilmesini istemiştir.
+Mahkemece 10.06.2014 tarih 2013/431Esas-2014/181K sayılı kararda, "davacının 01/07/2014 tarihinden itibaren yaşlılık aylığı almaya hak kazandığının tespitine" karar verilmiştir. Dairemizce de 04.11.2014 tarih, 2014/19078 Esas, 2014/22538 Karar sayılı ilam ile bu hükmün onanmasına karar verilmiş ise de bu sonucun maddi yanılgıya dayalı olduğu dosya içinden anlaşılmaktadır. Zira davacının tahsis talep tarihinin 28.06.2013 olduğu anlaşılmaktadır. Maddi hataya dayalı olarak verilen kararların taraflar yönünden usulü kazanılmış hak durumunu oluşturmayacağı giderek her zaman düzeltilmesinin mümkün olduğu Yargıtay'ın oturmuş ve yerleşmiş görüşlerindendir. Bu nedenle Dairemizin 04.11.2014 tarih, 2014/19078 Esas, 2014/22538Karar sayılı ONAMA KARARININ KALDIRILMASINA ve hüküm fıkrasında yapılan yanlışlığın yeniden yargılama yapılmasını gerektirmediği görülmekle yerel mahkeme kararı bozulmamalı, 6100 sayılı HMK'nun 370/2 maddesi hükmü uyarınca düzeltilerek onanmalıdır.
+SONUÇ:Yukarıda açıklanan nedenlerle hüküm fıkrasının 3.paragrafındaki "01/07/2014" rakamlarının silinerek, yerine; "01.07.2013" rakamlarının yazılmasına ve hükmün bu düzeltilmiş şekliyle ONANMASINA, 18/05/2015 gününde oybirliğiyle karar verildi.
