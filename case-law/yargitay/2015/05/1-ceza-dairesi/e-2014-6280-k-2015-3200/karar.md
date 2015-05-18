@@ -1,0 +1,6 @@
+1. Ceza Dairesi 2014/6280 E. , 2015/3200 K.
+
+"İçtihat Metni"SUÇ : Kasten öldürmeye teşebbüs etmek
+
+Sanık ... bıçakla mağdur ... karın, göğüs ve kasık bölgelerinden batına nafiz, hayati tehlike meydana getirecek ve basit tıbbi müdahale ile giderilemeyecek şekilde üç bıçak darbesiye yaraladığı ve tanıkların araya girmesiyle sonlanan olayda; teşebbüs nedeni ile 9 ile 15 yıl arasında ceza öngören 5237 sayılı TCK.nun 35 maddesi ile uygulama yapılırken, meydana gelen zararın ağırlığı dikkate alınarak, makul bir ceza tayin edilmesi yerine, hiç isabet olmaması durumlarında uygulanabilecek şekilde 9 yıl hapis cezasına hükmedilerek eksik ceza tayini aleyhe temyiz bulunmadığından bozma sebebi yapılmamıştır.
+Toplanan deliller, karar yerinde incelenip, sanık .. mağdur .. kasten öldürmeye teşebbüs suçunun sübutu kabul, takdire ilişen cezayı azaltıcı sebebin derecesi takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre verilen hükümde eleştiri nedeni dışında bir isabetsizlik görülmemiş olduğundan, sanık müdafiinin sübuta yönelik yerinde görülmeyen temyiz itirazlarının reddiyle, hükmün tebliğnamedeki düşünce gibi ONANMASINA, 18/05/2015 gününde oybirliği ile karar verildi.
