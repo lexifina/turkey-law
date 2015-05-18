@@ -1,0 +1,14 @@
+13. Hukuk Dairesi 2014/21757 E. , 2015/16056 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki muarazanın önlenmesi davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kabulüne yönelik olarak verilen hükmün süresi içinde davalı avukatınca temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+
+KARAR
+
+Davacı; Okumuş eczanesinin sahibi olduğunu, davalı kurumca yapılan soruşturma neticesinde 2 adet reçetede reçete arkasındaki imzanın reçete sahibine veya yakınına ait olmadığının tespit edilmesi üzerine taraflar arasında imza edilen 2009 protokolünün 6.3.3. maddesi gereğince işlem yapılarak reçete bedellerinim 5 katı tutarında ceza işlemi uygulandığını, ancak 2012 yılı protokolü ilgili hükümleri gereği, uygulanan 7.183,95 TL cezai işlemin haksız olarak tahsil edilmiş olduğunu belirterek, davalı kurumun yaptığı işlemin iptali ile sözleşmenin devamına karar verilmesini istemiştir.
+Davalı, işlemin mevzuata uygun olduğunu savunarak davanın reddini dilemiştir.
+Mahkemece, davanın kabulüne karar verilmiş; hüküm, taraflarca temyiz edilmiştir.
+1-Dosyadaki yazılara, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere ve özellikle delillerin takdirinde bir isabetsizlik bulunmamasına göre davalının tüm davacının aşağıdaki bent dışında kalan sair temyiz itirazlarının reddi gerekir.
+2-Karar tarihinde yürürlükte bulunan ..nin 12/1. Maddesinde “Tarifenin ikinci kısmının ikinci bölümünde gösterilen hukuki yardımların konusu para veya para ile değerlendirilebiliyor ise avukatlık ücreti, davanın görüldüğü mahkeme için Tarifenin İkinci Kısmında belirtilen maktu ücretlerin altında kalmamak kaydıyla (yedinci maddenin ikinci fıkrası, dokuzuncu maddenin birinci fıkrasının son cümlesi ile onuncu maddenin son fıkrası hükümleri saklı kalmak kaydıyla,) Tarifenin üçüncü kısmına göre belirlenir.” hükmü yer almaktadır. Anılan hüküm dikkate alınarak, mahkemece, davacı taraf lehine 1.500 TL ücreti vekalete hükmedilmesi gerekirken yazılı şekilde karar verilmesi usul ve yasaya aykırıdır. Bozma nedenidir. Ne var ki bu yanlışlığın giderilmesi yeniden yargılama yapılmasını gerektirmediğinden hükmün düzeltilerek onanması ...’nun 438/7. maddesi gereğidir.
+SONUÇ: Yukarıda açıklanan birinci bent gereğince, davalının tüm, davacının sair temyiz itirazlarının reddine, ikinci bent gereğince, davacının temyiz itirazının kabulü ile kararın hüküm kısmının 4. paragrafında yer alan “Davacı yan kendisini vekil ile temsil ettirdiğinden ... Maddesine göre hesaplanan 1.000,00.TL. Vekalet ücretinin davalı yandan alınarak davacı yana verilmesine,” cümlesindeki “1.000,00 TL” ibaresinin hükümden çıkartılarak yerine “1.500,00 TL” rakamlarının yazılmasına, hükmün düzeltilmiş bu şekli ile ONANMASINA, peşin alınan harcın istek halinde iadesine, 18.05.2015 gününde oybirliğiyle karar verildi.
