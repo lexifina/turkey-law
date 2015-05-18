@@ -1,0 +1,18 @@
+21. Hukuk Dairesi 2015/6577 E. , 2015/11000 K.
+
+"İçtihat Metni"MAHKEMESİ :İş Mahkemesi
+
+Davacı, sigorta başlangıç tarihinin 24/05/1985 olduğunun tespitine karar verilmesini istemiştir.
+Mahkeme ilamında belirtildiği şekilde, isteğin kısmen kabulüne karar vermiştir.
+Hükmün davalılardan Kurum vekili tarafından temyiz edilmesi üzerine temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tesbit edildi.
+K A R A R
+
+Dava, sigortalılık başlangıcının 24.05.1985 tarihi olduğunun tespiti istemine ilişkindir.
+Mahkemece, davanın kabulüne karar verilmiştir.
+Davanın yasal dayanağını oluşturan 506 sayılı Yasa'nın 108.maddesinin 1.fıkrasında; " Malullük, yaşlılık ve ölüm sigortalarının uygulanmasında nazara alınacak sigortalılık süresinin başlangıcı, sigortalının, yürürlükten kaldırılmış 5417 ve 6900 sayılı kanunlara veya bu kanuna tabi olarak ilk defa çalışmaya başladığı tarihdir." hükmü düzenlenmiştir.
+Bir kimsenin sigortalı sayılabilmesi için sigortalı işe giriş bildirgesinin varlığı yeterli değildir. Aynı zamanda o kimsenin Yasa'nın belirlediği biçimde (506 sayılı Yasa'nın 2. maddesi ve 5510 sayılı Yasa'nın 4/a maddesi) eylemli olarak çalışması da koşuldur. Bu yön 506 sayılı Yasa'nın 6. maddesi ile 5510 sayılı Yasa'nın 7/a maddesinde ve Yargıtay Hukuk Genel Kurulu'nun 1999/21-549-555, 2005/21-437-448 ve 2007/21-306-320 sayılı kararlarında da vurgulanmıştır. Bu bakımdan davacının işyerinde eylemli olarak çalışıp çalışmadığının yöntemince araştırılması gerektiği ortadadır.
+Bu tür davalar yalnızca bir günlük çalışmanın tespitinden ibaret olarak görülmemeli, bir günlük çalışmanın kabulü ile saptanacak sigortalılık başlangıcının sigortalıya sağlayacağı sigortalılık süresi ile birlikte kazandıracağı haklar dikkate alınmalı ve giriş bildirgesi ile birlikte eylemli çalışmanın bulunup bulunmadığı özellikle belirlenmeli, buna göre dönem bordrosunda yer alan ve davacının talep ettiği tarihte çalışması mevcut tanıklar ile gerektiğinde komşu işyerleri çalışanları olduğu kayıtlarla ya da emniyet yolu ile yaptırılacak araştırma ile belirlenen kimselerin beyanlarına başvurulmalı, sonucuna göre karar verilmelidir.
+.... bildirgesinin 24.05.1985 tarihinde davalı Kuruma verildiği, davalı işyerinin 28.02.1983-12.05.1999 tarihleri arasında kanun kapsamında olduğu, dönem bordrosu verilmediği, komşu işyeri araştırmasında işyerinin boş olduğunun, davacının tanınmadığının tespit edildiği, bir davacı tanığının beyanına başvurulduğu anlaşılmaktadır.
+Yapılacak iş, davacının çalıştığının tespitini istediği işyerine komşu işyerinde çalıştığını beyan eden davacı tanığının komşu işyerinden verilen işe giriş bildirgesini getirtmek ve komşu işyeri çalışanı olduğunu ortaya koymak, söz konusu işyerinin bir işhanı içinde bulunduğu anlaşıldığından iş hanı yönetiminden dava dönemindeki komşu işyerlerini sormak, Sosyal Güvenlik Kurumu, zabıta, maliye, meslek odası aracılığı ve muhtarlık marifetiyle işyerine o tarihte komşu olan diğer işyerlerinde uyuşmazlık konusu dönemde çalıştığı tespit edilen kayıtlı komşu işyeri çalışanları; yoksa işyeri sahipleri araştırılıp tespit edilerek çalışmanın niteliği ile gerçek bir çalışma olup olmadığı yönünde yöntemince beyanlarını almak ve gerçek çalışma olgusunu somut ve inandırıcı bilgilere dayalı şekilde ortaya koyduktan sonra sonucuna göre karar vermekten ibarettir.
+O halde, davalı Kurumun bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ: Hükmün yukarıda açıklanan nedenlerle BOZULMASINA, 18.05.2015 gününde oybirliğiyle karar verildi.
