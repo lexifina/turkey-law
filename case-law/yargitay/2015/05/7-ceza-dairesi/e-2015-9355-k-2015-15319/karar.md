@@ -1,0 +1,8 @@
+7. Ceza Dairesi 2015/9355 E. , 2015/15319 K.
+
+"İçtihat Metni"MAHKEMESİ : Asliye Ceza Mahkemesi
+SUÇ : 4733 sayılı Kanuna Muhalefet
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+7201 sayılı Tebligat Kanunu'nun 21/2 maddesinde "Gösterilen adres muhatabın adres kayıt sistemindeki adresi olup, muhatap o adreste hiç oturmamış veya o adresten sürekli olarak ayrılmış olsa dahi, tebliğ memuru tebliğ olunacak evrakı, o yerin muhtar veya ihtiyar heyeti azasından birine veyahut zabıta amir veya memurlarına imza karşılığında teslim eder ve tesellüm edenin adresini ihtiva eden ihbarnameyi gösterilen adresteki binanın kapısına yapıştırır. İhbarnamenin kapıya yapıştırıldığı tarih, tebliğ tarihi sayılır." hükmü yer almaktadır.
+Bu açıklamalar çerçevesinde, sanığın gıyabında verilen hüküm, Tebligat Kanunu'nun 21/2.maddesine göre tebliğe çıkartıldığı, ancak tebliğ şerhinde, tebliğ memuru tarafından 2 nolu ihbarname kağıdının muhatabın kapısına yapıştırıldığına dair bir açıklamanın yer almadığı gibi 7201 sayılı Kanun'un 21 ve 23.maddesi ile Tebligat Tüzüğünün 28.maddesinde belirtilen esaslara uyulmadığı, tebligatta muhatabın adreste bulunmama sebebinin de gösterilmediği anlaşılmakla, yapılan tebligatın geçerli sayılamayacağı cihetle, gıyabi kararın sanığa Tebligat Kanunu'na uygun olarak tebliğ edilmesi, hükmü temyiz etmesi halinde temyiz dilekçesi eklendikten ve bu temyize ilişkin ek tebliğname de düzenlendikten sonra Dairemize iadesi için dosyanın mahalline gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 20.05.2015 günü oybirliği ile karar verildi.
