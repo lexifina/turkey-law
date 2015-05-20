@@ -1,0 +1,9 @@
+7. Ceza Dairesi 2014/14258 E. , 2015/15312 K.
+
+"İçtihat Metni"MAHKEMESİ : Asliye Ceza Mahkemes
+SUÇ : 5607 sayılı Yasa'ya aykırılık
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+4733 sayılı yasanın 8/5-ı maddesinde yer alan "Kurumdan uygunluk belgesi almadan enfiye, çiğneme, nargile tütünü veya yaprak sigara kağıdı ya da makaron üretenler ile satan veya satışa arz edenlere beş bin Yeni Türk Lirası idari para cezası verilir" şeklindeki düzenlemenin yurt içinde yapılan üretimler için geçerli olduğu, ele geçen yabancı menşeili, yurda yasal olmayan yollardan giren ve ticari mahiyette olan eşyanın 5607 sayılı yasanın 3/5 maddesi kapsamında değerlendirilmesi gerektiği gözetildiğinde;
+Sanığın hazırlıktan beri değişmeyen savunmasında, yakalanan eşyayı Diyarbakırda faaliyet gösteren ... Ticaretin sahibi olan ... dan ... satın aldığını ifade ederek 16.2.2012 tarihli sevk irsaliyesini sunduğu dikkate alınarak, sanık tarafından ibraz edilen ...Ticarete ait 16.2.2012 günlü 14422 sayılı sevk irsaliyesini düzenleyen şirketin yetkilisi dinlenerek suça konu eşyayı sanığa satıp satmadıkları sorulup, varsa satış işleminin ticari defterlerine 213 sayılı yasaya uygun şekilde işlenip işlenmediği araştırılarak ve eşyanın ithaline kadar menşeine inilerek sanığın hukuki durumunun tayin ve takdiri gerekirken, eksik incelemeye dayalı olarak yazılı şekilde karar verilmesi,
+Yasaya aykırı, sanık müdafi, O yer Cumhuriyet Savcısı ve katılan gümrük idaresi vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden hükmün 5320 sayılı Yasa'nın 8/1.maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321.maddesi uyarınca BOZULMASINA, 20.05.2015 günü oybirliğiyle karar verildi.
