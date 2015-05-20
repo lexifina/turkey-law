@@ -1,0 +1,9 @@
+7. Ceza Dairesi 2015/12558 E. , 2015/15562 K.
+
+"İçtihat Metni"MAHKEMESİ : Asliye Ceza Mahkemesi
+SUÇ : 5607 sayılı Yasa'ya aykırılık
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Gıyabi kararın sanığın savunmasında bildirdiği ve mernis adresi olan adresine 7201 sayılı Tebligat Kanunu'nun 21.maddesi gereğince muhtara teslim edilmek suretiyle tebliğ edildiği anlaşılmakta ise de, tebliğ mazbatasında sanığın tevziat saatinde adresten ayrılma sebebinin gösterilmediği gibi en yakın komşusuna haber verildiğine dair bilgiye yer verilmediği buna göre sanığa yapılan tebligatın geçersiz olduğu anlaşılmakla, sanığın öğrenme üzerine yaptığı temyizin süresinde olduğu kabul edilerek, temyiz talebinin reddine dair yerel mahkemenin 23.01.2015 tarihli ek kararı da kaldırılarak, sanığın 23.09.2014 tarihli gerekçeli karara yönelik temyiz itirazlarının incelenmesinde ise,
+Dava konusu kaçak sigaralardan 42 adedinin 12.11.2014 tarihli imha tutanağı ile imha edildiği,kalan 10 adedinin ise numune olarak Gümrük Müdürlüğüne teslim edildiği gözetilmeksizin tamamı hakkında müsadere kararı verilmesi,
+Yasaya aykırı, sanığın temyiz itirazları bu nedenle yerinde görüldüğünden ve bu hususlar yeniden yargılamayı gerektirmediğinden, 5320 sayılı Yasa'nın 8/1.maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 322.maddesi uyarınca, hükmün eşya müsaderesine ilişkin kısmın çıkarılarak yerine "Dava konusu sigaralardan 42 adedi imha edildiğinden bu konuda karar verilmesine yer olmadığına,... Müdürlüğüne teslim edilen 10 adet kaçak sigaranın ise TCK'nın 54/1.maddesi gereğince müsaderesine” ibaresinin eklenmesi suretiyle diğer kısımları aynen bırakılan hükmün DÜZELTİLEREK ONANMASINA, 20/05/2015 tarihinde oybirliğiyle karar verildi.
