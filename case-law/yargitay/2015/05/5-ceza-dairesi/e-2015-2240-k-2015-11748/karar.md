@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2015/2240 E. , 2015/11748 K.
+
+"İçtihat Metni"Tebliğname No : 5 - 2015/5153
+
+Silahlı terör örgütüne üye olma, terör örgütü propagandası yapma, mala zarar verme ve 2911 sayılı Yasaya muhalefet suçlarından sanık Abdullah ve suç ortaklarının yapılan yargılanmaları sırasında; İstanbul Anadolu 6. Ağır Ceza Mahkemesiyle İstanbul Anadolu Çocuk Ağır Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine, her iki mahkemenin dava dosyaları arasında sanıklar ve suçlar yönünden şahsi, hukuki ve fiili irtibat bulunduğu anlaşılmakla, davaların birlikte yürütülmesinde yarar görüldüğünden, İstanbul Anadolu 6. Ağır Ceza Mahkemesinin 2014/120 E. sayılı dava dosyası ile İstanbul Anadolu Çocuk Ağır Ceza Mahkemesinin 2014/211 E. sayılı dava dosyalarının BİRLEŞTİRİLMESİNE, davanın İstanbul Anadolu 6. Ağır Ceza Mahkemesi dosyası üzerinden yürütülmesine, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 21/05/2015 tarihinde oybirliğiyle karar verildi.
