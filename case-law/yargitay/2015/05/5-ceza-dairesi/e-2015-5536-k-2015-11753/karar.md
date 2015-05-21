@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2015/5536 E. , 2015/11753 K.
+
+"İçtihat Metni"Tebliğname No : 5 - 2015/30968
+
+Parada sahtecilik suçundan sanıklar A.. Y.. ve Ali Satılmış'ın yapılan yargılanmaları sırasında; İstanbul 6. Ağır Ceza Mahkemesiyle Hatay 1. Ağır Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine, her iki mahkemenin dava dosyaları arasında sanıklar ve suçlar yönünden şahsi, hukuki ve fiili irtibat bulunduğu anlaşılmakla, davaların birlikte yürütülmesinde yarar görüldüğünden, İstanbul 6. Ağır Ceza Mahkemesinin 2013/331 E. sayılı dava dosyası ile Hatay 1. Ağır Ceza Mahkemesinin 2013/232 E. sayılı dava dosyalarının BİRLEŞTİRİLMESİNE, İstanbul 6. Ağır Ceza Mahkemesinin 21/10/2014 gün ve 2013/331 E. 2014/302 K. sayılı BİRLEŞTİRME KARARININ KALDIRILMASINA, davanın İstanbul 6. Ağır Ceza Mahkemesi dosyası üzerinden yürütülmesine, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 21/05/2015 tarihinde oybirliğiyle karar verildi.
