@@ -1,0 +1,15 @@
+23. Ceza Dairesi 2015/834 E. , 2015/1762 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Güveni kötüye kullanma
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+Katılan .... ile sanık arasında finansal kiralama sözleşmesi yapılarak üç adet römorkun sanığa kiralandığı halde sanığın bu sözleşmeden doğan kira bedelini ödemediğinden römorkları iade etmediğinden, katılan şirket tarafından sözleşmesinin fesh edilerek sanığa aldığı römorkları iade etmesi için ... Noterliği'nce düzenlenen ihtarnamenin tebliğ edildiği halde tanınan sürede römorkları katılan şirkete teslim etmediği anlaşıldığından güveni kötüye kullanma suçunun oluştuğuna yönelik kabulde bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın yerinde görülmeyen sair temyiz itirazlarının reddine, ancak ;
+Yargıtay Ceza Genel Kurulu'nun 19.06.2007 tarih ve 2007/10-108 E.,2007/152 K. sayılı ilamında da belirtildiği gibi yasa koyucunun ayrıca adli para cezası öngördüğü suçlarda, hapis cezasının alt sınırdan tayini halinde mutlak surette adli para cezasının da alt sınırdan tayini gerektiği yönünde bir zorunluluk bulunmamasına rağmen, yeterli ve yasal gerekçe gösterilmeksizin adli para cezasının alt sınırın üzerinde 60 gün olarak tayin edilmesi,
+Sanık hakkında belirlenen gün para cezası, adli para cezasına çevrilirken uygulanan yasa maddesinin hükümde gösterilmemesi,
+
+TCK’nın 53/4. maddesi gereğince, kısa süreli hapis cezası ertelenen sanık hakkında aynı maddenin birinci fıkrasında gösterilen hak yoksunluklarına hükmedilemeyeceğinin gözetilmemesi,
+Hapis cezası ertelenen sanığın, denetim süresi içinde kasıtlı bir suç işlemesi halinde ertelenen cezasının "kısmen veya tamamen" infaz kurumunda çektirilmesine karar verileceğinin ihtarı yerine, ertelenen cezanın "tamamen yerine getirilmesine" karar verileceğinin belirtilmesi suretiyle TCK'nın 51/7. maddesine aykırı davranılması,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, ancak yeniden duruşma yapılmasını gerektirmeyen bu hususların aynı Kanun'un 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, hüküm fıkrasından adli para cezasına ilişkin sırasıyla "60 GÜN", "50 GÜN" ve "1000 TL." terimlerinin tamamen çıkartılarak yerine, sırasıyla "5 GÜN", "4 GÜN" ve "80 TL" ibarelerinin eklenmesi; “1 günü takdiren 20 TL” ifadesinden önce gelmek üzere “TCK 52. madde gereğince” ibarelerinin eklenmesi; hükümde yer alan TCK'nın 53. maddesinin uygulanmasına ilişkin bölümün çıkartılması; hükmün TCK'nın 51/7. maddesine ilişkin kısmında yer alan “tamamen” kelimesinin çıkartılarak yerine “kısmen veya tamamen” cümlesinin eklenmesi suretiyle sair yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 21.05.2014 tarihinde oybirliğiyle karar verildi.
