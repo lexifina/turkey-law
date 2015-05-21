@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2015/3607 E. , 2015/11749 K.
+
+"İçtihat Metni"Tebliğname No : 5 - 2015/51138
+
+Dolandırıcılık ve özel belgede sahtecilik suçlarından sanıklar M.. D.. ve A.. Y..'nın yapılan yargılanmaları sırasında; İstanbul 20. Ağır Ceza Mahkemesiyle Bakırköy 10. Ağır Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine göre; her iki mahkemenin dava dosyaları arasında sanıklar ve suçları yönünden şahsi, hukuki ve fiili irtibat bulunmadığı anlaşılmakla, davaların birlikte yürütülmesinde yarar görülmediğinden, İstanbul 20. Ağır Ceza Mahkemesinin 2012/19 E. sayılı dava dosyası ile Bakırköy 10. Ağır Ceza Mahkemesinin 2014/433 E. sayılı dava dosyalarının BİRLEŞTİRİLMESİNE YER OLMADIĞINA, davaların ayrı ayrı yürütülmesine, Bakırköy 10. Ağır Ceza Mahkemesinin 22/12/2014 gün ve 2014/433 E. 2014/489 K. sayılı BİRLEŞTİRME KARARININ KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 21/05/2015 tarihinde oybirliğiyle karar verildi.
