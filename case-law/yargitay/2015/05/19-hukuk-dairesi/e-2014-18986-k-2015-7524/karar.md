@@ -1,0 +1,13 @@
+19. Hukuk Dairesi 2014/18986 E. , 2015/7524 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Ticaret Mahkemesi
+Taraflar arasındaki menfi tespit davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kabulüne yönelik olarak verilen hükmün süresi içinde davalı vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+
+- K A R A R -
+Davacı vekili, müvekkili aleyhine davalı tarafından bonolara dayalı olarak icra takibine girişildiğini, icra takibine konu bonolardaki keşideci imzasının müvekkiline ait olmadığını ileri sürerek takibe konu bonolardan dolayı borçlu olmadığının tespitine ve %20 tazminata karar verilmesini talep ve dava etmiştir.
+Davalı vekili, davacı ile müvekkilinin ortağı olduğu dava dışı ... Şti arasında cari hesap ilişkisi bulunduğunu, davacının cari hesap borcuna karşılık olarak dava konusu bonoları verdiğini belirterek davanın reddine ve % 40 tazminata karar verilmesini istemiştir.
+Mahkemece yapılan yargılama ve alınan ... Raporu doğrultusunda, dava ve takibe konu bonolardaki imzanın davacıya ait olmadığı, tazminat koşullarının oluşmadığı gerekçesiyle davanın kabulüne, icra takibine konu bonolardan dolayı borçlu olmadığının tespitine, davacının kötü niyet tazminatı isteminin reddine karar verilmiş, hüküm davalı vekilince temyiz edilmiştir.
+1- Dosyadaki yazılara, kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davalı vekilinin yerinde görülmeyen aşağıdaki bent dışındaki öteki temyiz itirazlarının reddi gerekmiştir.
+2- Dava, icra takibine konu bonolardaki imzanın sahteliği iddiasına dayalı olarak bonolardan dolayı borçlu olunmadığının tespiti istemine ilişkindir. Hükme dayanak yapılan ... Kurumu Fizik İhtisas Dairesinin raporunda incelemeye esas alınan mukayese belgelerin bir çoğunun fotokopi olduğu dosya içeriğinden anlaşılmaktadır. Fotokopi belgeler üzerinde yapılan imza incelemesinde sağlıklı bir sonuca ulaşılması mümkün bulunmadığından dosyada fotokopileri bulunan bonoların tanzim tarihinden önceki dönemlere ait mukayese imzalarını taşıyan belgelerin asılları getirtilmek suretiyle konusunda uzman kişilerden oluşturulacak 3 kişilik bilirkişi heyetinden imza incelemesi sonucunda yeniden ayrıntılı ve Yargı denetimine elverişli rapor alınıp varılacak uygun sonuç dairesinde bir karar verilmesi gerekirken eksik inceleme ile yazılı şekilde hüküm kurulması doğru görülmemiştir.
+SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle davalı vekilinin öteki temyiz itirazlarının reddine, (2) nolu bentte açıklanan nedenlerle hükmün BOZULMASINA, peşin harcın istek halinde iadesine, 21.05.2015 gününde oybirliğiyle karar verildi.
