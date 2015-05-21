@@ -1,0 +1,11 @@
+19. Hukuk Dairesi 2014/20029 E. , 2015/7538 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+Taraflar arasındaki itirazın iptali davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kabulüne yönelik olarak verilen hükmün süresi içinde davalı tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Davacı banka vekili, kredi kartı borcu nedeniyle davalı hakkında ...İcra Müdürlüğü'nün 2014/1913 esas numaralı dosyası ile icra takibi başlatıldığını, davalının itirazı üzerine takibin durduğunu belirterek, itirazın iptali ile davalı aleyhine %20 oranından aşağı olmamak kaydıyla icra inkar tazminatına karar verilmesini talep ve dava etmiştir.
+Davalı, icra takibine konu olan asıl alacağı kabul etttiğini,itirazının faize ilişkin olduğunu ve takibin bu yönüyle durduğunu,davacı bankanın talep ettiği faiz oranının Tüketicinin Korunması Hakkında Kanun'a ve Borçlar Kanunu hükümlerine aykırılık teşkil ettiğinden ve geçersiz olduğunu savunarak, davanın reddi ile davacı aleyhinde %20 oranından az olmamak kaydıyla tazminata hükmedilmesini talep etmiştir.
+Mahkemece; yapılan yargılama ve bilirkişi raporuna göre, davanın kabulüne, itirazın iptali ile takibin devamına, davalı borçlunun itirazında haksız olması nedeniyle davacı lehine inkar tazminatına karar verilmiş, hüküm davalı tarafından temyiz edilmiştir.
+Davacı bankanın kredi kartı alacağı için başlattığı icra takibinde, davalı işlemiş faize ve faiz oranına itiraz etmiş, asıl alacak üzerinde itirazda bulunmamıştır. İtirazın kısmi yapılmış olması nedeniyle itiraza uğramayan asıl alacak yönünden icra takibi kesinleşmiştir. Asıl alacak miktarı üzerinden itirazın iptali davası açılmasında davacının hukuki yararı yoktur. Mahkemece itiraz nedeniyle kesinleşmeyen işlemiş faiz ve faiz oranı üzerinden inceleme ve araştırma yapılıp sonucuna göre bir karar verilmesi gerekirken icra takibine konu kesinleşen miktarlar üzerinden hüküm oluşturulup inkar tazminatına ve masraflara hükmedilip hüküm kurulması doğru olmamış, mahkeme kararının bozulması gerekmiştir.
+SONUÇ : Yukarıda açıklanan nedenelerle hükmün davalı yararına BOZULMASINA, peşin harcın istek halinde iadesine, 21.05.2015 gününde oybirliğiyle karar verildi.
