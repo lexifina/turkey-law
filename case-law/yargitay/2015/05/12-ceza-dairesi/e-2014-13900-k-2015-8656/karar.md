@@ -1,0 +1,12 @@
+12. Ceza Dairesi 2014/13900 E. , 2015/8656 K.
+
+"İçtihat Metni"Mahkemesi : Sulh Ceza Mahkemesi
+Suç : Trafik güvenliğini tehlikeye sokma
+Hüküm : TCK'nın 179/3, 50/1-a, 52/2. maddeleri gereğince mahkumiyet
+
+Trafik güvenliğini tehlikeye sokma suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Kasıtlı suçlar açısından temel cezanın belirlenmesinde TCK’nın 61/1. madde ve fıkralarında yer alan ölçütlerden olan failin kastı, suçun işleniş biçimi ile meydana gelen tehlikenin ağırlığı nazara alınmak suretiyle TCK’nın 3/1. maddesi uyarınca işlenen fiilin ağırlığıyla orantılı olacak şekilde maddede öngörülen alt ve üst sınırlar arasında hakkaniyete uygun bir cezaya hükmolunması gerekirken, sanığın 186 promil alkollü olarak araç kullandığı gözetilerek, alt sınır aşılarak hak ve nasafete uygun bir ceza yerine alt sınırdan ceza tayini aleyhe temyiz bulunmadığından bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın bir nedene dayanmayan temyiz itirazlarının reddine, ancak;
+1-Sanık hakkında trafik güvenliğini tehlikeye sokma suçundan hüküm kurulduğu sırada yasal dayanak olan 5237 sayılı TCK'nın 179/3. maddesi delaletiyle 179/2. maddesinin belirtilmesi gerekirken sadece 179/3. maddesinin belirtilmesi suretiyle 5271 sayılı CMK'nın 232/6. maddesine aykırı davranılması,
+2- İnfazı kısıtlar şekilde ödenmeyen adli para cezasının 5275 sayılı Kanunun 106/3. maddesi gereğince hapse çevrilmesine karar verilmesi,
+Kanuna aykırı olup, hükmün bu nedenlerle 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılamayı gerektirmeyen bu konularda, aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, hüküm fıkrasının 1. bendinde yer alan "TCK'nın 179/3. maddesi" ibaresinin "TCK'nın 179/3. maddesi delaletiyle 179/2. maddesi" olarak değiştirilmesi, yine hükmün 2. bendinin 3. fıkrasında yer alan “adli para cezası ödenmediği takdirde kalan cezanın 5275 sayılı Kanunun 106/3. maddesi gereğince hapse çevrilmesine ilişkin bölümün hükümden çıkartılarak yerine "TCK'nın 52/4. maddesi uyarınca ödenmeyen adli para cezasının hapse çevrileceğinin sanığa ihtarına" ibaresi yazılmak ve diğer hususlar aynen bırakılmak suretiyle, eleştiri dışında usul ve kanuna uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 21/05/2015 tarihinde oybirliğiyle karar verildi.
