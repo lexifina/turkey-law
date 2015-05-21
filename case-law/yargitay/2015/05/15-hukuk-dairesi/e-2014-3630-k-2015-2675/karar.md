@@ -1,0 +1,9 @@
+15. Hukuk Dairesi 2014/3630 E. , 2015/2675 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Hukuk Hakimliği
+
+Yukarıda tarih ve numarası yazılı hüküm taraf vekillerince temyiz edilmiş, davacı-birleşen dosya davalısı vekili tarafından duruşma istenmiş olmakla duruşma için tayin edilen günde davacı-birleşen dosya davalısı vekili Avukat ... ve Avukat ... ile davalı-birleşen dosya davacısı vekili Avukat .... geldi. Temyiz dilekçelerinin süresi içinde verildiği anlaşıldıktan ve hazır bulunan taraflar avukatları dinlendikten sonra vaktin darlığından ötürü işin incelenerek karara bağlanması başka güne bırakılmıştı. Bu kere dosyadaki kağıtlar okunduktan sonra işin gereği konuşulup düşünüldü:
+
+- K A R A R -
+
+Dosyadaki yazılara, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere ve özellikle davacı yüklenici davalı idareye verdiği 07.02.2008 tarihli yazıyla kendi düzenlediği 68/kesin nolu hakediş tutarının ihtilaflı kalemler de eklenmek suretiyle ödenmesini miktar göstererek istemiş ise de, yazının düzenlendiği tarih itibariyle sözleşme ve eklerine uygun olarak çıkarılmış bir kesin hesap bulunmadığından ve davacının kesin hesap alacağı muaccel hale gelmemiş olduğundan mahkemece sözü edilen yazının temerrüde esas alınmayarak faizin dava ve ıslah tarihlerinden başlatılmasında yasaya aykırılık bulunmamasına göre yerinde bulunmayan bütün temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 1.100,00'er TL duruşma vekillik ücretinin taraflardan karşılıklı olarak alınarak Yargıtay'daki duruşmada vekille temsil olunan diğer tarafa verilmesine, aşağıda yazılı bakiye 2,50 TL temyiz ilam harcının temyiz eden davacı-birleşen dosya davalısından alınmasına, 25.06.2010 tarih ve 6001 sayılı Yasa’nın 12/2. maddesi uyarınca ... harçtan muaf olduğundan harç alınmasına yer olmadığına, karara karşı tebliğ tarihinden itibaren 15 gün içinde karar düzeltme isteminde bulunulabileceğine 21.05.2015 gününde oybirliğiyle karar verildi.
