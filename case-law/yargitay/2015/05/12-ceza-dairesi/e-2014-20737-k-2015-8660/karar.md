@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2014/20737 E. , 2015/8660 K.
+
+"İçtihat Metni"Mahkemesi : Sulh Ceza Mahkemesi
+Suç : Taksirle yaralama
+Hüküm : TCK' nın 89/1, 62, 51/1-3-6-7. maddeleri gereğince mahkumiyet
+
+Taksirle yaralama suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Olay günü saat 21.50 sıralarında, yerleşim yeri içinde, 12 metre genişliğinde, aydınlatmanın olduğu, iki yönlü, kuru, eğimsiz, düz, asfalt kaplama yolda ... Caddesi üzerinde seyir halinde iken, gidiş istikametine göre sol tarafına ...Caddesi'ne dönüş yapmak isteyen sanık sürücü ...'in yönetimindeki otomobilin sağ ön kısmı ile .... Caddesi üzerinde karşı istikamette seyir halinde olan katılan sürücü ... yönetimindeki üç tekerlekli bisikletin sağ yan kısmının dörtlü kavşakta çarpışması neticesinde katılanın basit tıbbi müdahale ile giderilecek şekilde yaralandığı olayda, sanığın taksirinin yoğunluğu ve bir kişinin basit tıbbi müdahaleyle giderilebilir şekilde yaralandığı gözetilerek, alt sınır aşılarak hak ve nesafete uygun bir ceza tayini yerine, asgari hadden ceza tayin edilmesi, temyiz edenin sıfatına göre bozma sebebi yapılmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın bir nedene dayanmayan temyiz itirazlarının reddine, ancak;
+Cezası ertelenen sanık hakkında 5237 sayılı TCK'nın 51/8. maddesi uyarınca denetim süresini iyi halli olarak geçirdiği taktirde cezanın infaz edilmiş sayılacağının kararda belirtilmemesi,
+Kanuna aykırı olup, hükmün bu nedenle 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK’un 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılamayı gerektirmeyen bu konuda, aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden hüküm fıkrasının 7. bendinin sonuna “TCK'nın 51/8. maddesi gereğince sanık denetim süresini iyi halli olarak geçirdiği taktirde cezanın infaz edilmiş sayılmasına” ibaresinin eklenmesi suretiyle, eleştiri dışında sair yönleri usul ve kanuna uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 21/05/2015 tarihinde oybirliğiyle karar verildi.
