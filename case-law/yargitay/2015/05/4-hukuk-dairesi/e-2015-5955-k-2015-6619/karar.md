@@ -1,0 +1,13 @@
+4. Hukuk Dairesi 2015/5955 E. , 2015/6619 K.
+
+"İçtihat Metni"MAHKEMESİ : Asliye Ticaret Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalı ... aleyhine 22/04/2014 gününde verilen dilekçe ile menfi tespit ve maddi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; mahkemenin yetkisizliğine dair verilen 22/10/2014 günlü kararın Yargıtay’ca incelenmesi davacı vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+1- Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere göre davacının aşağıdaki bendin kapsamı dışında kalan temyiz itirazları reddedilmelidir.
+2- Davacının diğer temyiz itirazlarına gelince;
+Dava, haksız fiil nedeniyle uğranılan maddi zararın ödetilmesi istemine ilişkindir. Mahkemece yetkisizlik nedeni ile dava dilekçesinin reddine karar verilmiş; karar davacı tarafından temyiz edilmiştir.
+Davacı şirket, davalı şirket tarafından HES barajı yapım çalışmaları sırasında kendi şirketine ait su iletişim borusuna kepçe ile zarar verdiklerini iddia ederek zararının tespitini ve uğradığı maddi zararın ödetilmesi isteminde bulunmuştur.
+Davalı kendi ikametgahı mahkemesinin yetkili olduğunu ileri sürerek, davanın reddini savunmuştur.
+Mahkemece, HMK'nun 16. maddesi uyarınca haksız fiilden doğan davalarda haksız fiilin işlendiği yer mahkemesinin yetkili olduğunu,davacının bu yerde dava açmadığını, HMK'nun 6. Maddesi uyarınca davalının ikametgahı mahkemesininde yetkili olduğundan davalının usulüne uygun yetki itirazı uyarınca mahkemenin yetkisizliği nedeni ile dava dilekçesinin reddine karar verilmiştir.
+Dosya içeriğinden, davanın dayanağının haksız fiil olduğu anlaşılmaktadır. 6100 sayılı HMK'nun 16. maddesi “Haksız fiilden doğan davalarda, haksız fiilin işlendiği veya zararın meydana geldiği yahut gelme ihtimalinin bulunduğu yer ya da zarar görenin yerleşim yeri mahkemesi de yetkilidir.” hükmü ile dava açılacak yer mahkemesi konusunda davacıya seçimlik hak tanımıştır. Davacı-zarar görenin yerleşim yerinin İstanbul olduğu, 16. madde gereğince davacı-zarar görenin yerleşim yeri mahkemesinin de yetkili olduğu ve davacının seçimlik hakkını yerleşim yeri olarak kullandığının anlaşılması karşısında, davanın yetkili mahkemede açıldığının kabulü gerekirken, yanılgılı değerlendirme ile yetkisizlik kararı verilmesi doğru değildir. Kararın bu nedenle bozulması gerekmiştir.
+SONUÇ: Temyiz olunan kararın yukarıda (2) nolu bentte gösterilen nedenlerle BOZULMASINA, diğer temyiz itirazlarının ilk bentteki nedenlerle reddine ve peşin alınan harcın istek halinde geri verilmesine 21/05/2015 gününde oybirliğiyle karar verildi.
