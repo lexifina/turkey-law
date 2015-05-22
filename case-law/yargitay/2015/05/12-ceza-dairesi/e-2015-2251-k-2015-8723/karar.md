@@ -1,0 +1,8 @@
+12. Ceza Dairesi 2015/2251 E. , 2015/8723 K.
+
+"İçtihat Metni"Mahkemesi: Asliye Ceza Mahkemesi
+Suç : 2863 sayılı Kanuna aykırılık
+Hüküm : Zamanaşı nedeniyle düşme
+
+2863 sayılı Kanuna aykırılık suçundan sanık hakkında açılan davanın zamanaşımı nedeniyle düşmesine ilişkin hüküm, katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Yapılan yargılama sonunda sanık hakkında açılan kamu davasının, zamanaşımının dolduğu gerekçe gösterilerek mahkemece düşmesine karar verilmesinde isabetsizlik bulunmadığından, katılan vekilinin, bir nedene dayanmayan temyiz itirazlarının reddiyle, kamu davasının düşmesine ilişkin hükmün isteme uygun olarak ONANMASINA, 22/05/2015 tarihinde oybirliğiyle karar verildi.
