@@ -1,0 +1,7 @@
+7. Hukuk Dairesi 2015/8328 E. , 2015/9664 K.
+
+"İçtihat Metni"İş Mahkemesi
+Dava Türü : Alacak
+
+Taraflar arasındaki dava sonucunda verilen hükmün, Yargıtayca süresi içinde duruşmalı olarak incelenmesi davacı ve davalılar .... Tarafından istenilmekle, duruşma için tebliğ edilen 21.04.2015 günü belirlenen saatte temyiz eden davalılar .. ... ... Gen.Müd. vekili Av.... ve ... ... vekili Av. ...., temyiz eden davacı .... vekili Av. .... ile karşı taraftan diğer davalı .... vekili Av.... geldiler. Gelenlerin huzuru ile duruşmaya başlandı. Duruşmada hazır bulunan tarafların sözlü açıklamaları dinlendi. Duruşmanın bittiği bildirildi. Dosyadaki belgeler incelendi. Gereği görüşüldü:
+Dosyadaki yazılara, hükmün Dairemizce de benimsenmiş bulunan yasal ve hukuksal gerekçeleriyle dayandığı maddi delillere ve özellikle bu delillerin takdirinde bir isabetsizlik görülmemesine göre, taraf vekillerinin yerinde bulunmayan tüm temyiz itirazlarının reddiyle usul ve kanuna uygun olan hükmün ONANMASINA, Yargıtay duruşmasında kendisini vekille temsil ettiren davacı taraf yararına takdir olunan 1.100,00 TL avukatlık ücretinin davalılar .. ....... Gen.Müd.ile .....'den alınarak davacıya verilmesine, Yargıtay duruşmasında kendisini vekille temsil ettiren davalılar yararına takdir olunan 1.100,00 TL avukatlık ücretinin davacıdan alınarak davalılara verilmesine, aşağıda yazılı temyiz harçlarının temyiz eden davacı ve davalılar .. .... Gen.Müd.ile ....'ne yükletilmesine, 22/05/2015 gününde oybirliğiyle karar verildi.
