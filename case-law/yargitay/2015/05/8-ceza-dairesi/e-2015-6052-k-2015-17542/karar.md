@@ -1,0 +1,7 @@
+8. Ceza Dairesi 2015/6052 E. , 2015/17542 K.
+
+"İçtihat Metni"
+6136 sayılı Yasaya aykırılık suçundan sanık ... hakkında 17.12.2009 tarihli verilen hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırı- larak hükmün açıklanmasına ve 6136 sayılı Yasanın 13/1. madde ve fıkrası uyarınca hükümlülüğüne ve müsadereye dair; Asliye Ceza Mahkemesinin 20.11.2014 gün, 2014/562 esas, 2014/420 karar sayılı hükmün süresi içinde Yargıtay'ca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsav- cılığından tebliğname ile daireye gönderilmekle incelendi:
+Gereği görüşülüp düşünüldü:
+Türkiye Cumhuriyeti Anayasa'sının 141. maddesi ve karar tarihinde yürür- lükte bulunan 5271 sayılı Ceza Muhakemesi Kanununun 34 ve 230. maddeleri uyarınca, mahkeme kararlarının Yargıtay denetimine olanak sağlayacak biçimde açık olması ve Yargıtay'ın bu işlevini yerine getirebilmesi için, kararın dayandığı tüm kanıtların, bu kanıtlara göre mahkemenin ulaştığı sonuçların, iddia, savunma ve dosyadaki diğer belgelere ilişkin değerlendirmeler ile sanığın eyleminin ve yüklenen suçun unsurlarının nelerden ibaret olduğunun açık olarak gerekçeye yansıtılması gerekirken, bu kurallara uyulmaksızın gerekçeden yoksun yazılı şekilde hüküm kurulması,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş oldu- ğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca uygu- lanması gereken 1412 sayılı CMUK.nun 321. maddesi gereğince (BOZULMASINA), 22.05.2015 gününde oybirliğiyle karar verildi.
