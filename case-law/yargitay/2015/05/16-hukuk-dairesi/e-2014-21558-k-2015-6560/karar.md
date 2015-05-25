@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2014/21558 E. , 2015/6560 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında ... Köyü çalışma alanında bulunan 113 ada 139 parsel sayılı 3.709,36 metrekare yüzölçümündeki taşınmaz ... oğlu ...'ın zilyetliğinde olup Asliye Hukuk Mahkemesinde dava konusu olduğundan söz edilerek malik hanesi açık bırakılmak suretiyle tespit edilmiştir. Davacılar ... ve ... tarafından davalılar ... ve ... Köyü aleyhine Asliye Hukuk Mahkemesinde açılan tescil davası, davaya konu olan parsel hakkında tutanak düzenlenmiş olması nedeniyle Kadastro Mahkemesine aktarılmıştır. Kadastro Mahkemesinde, çekişmeli parsel tutanağı ile aktarılan dava dosyası birleştirilerek yapılan yargılama sonunda davanın reddine, çekişmeli 113 ada 139 parsel sayılı taşınmazın Hazine adına tesciline karar verilmiş; hüküm, davacılar ... ve ... tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı bakiye temyiz karar harcının temyiz eden davacılardan alınmasına, 25.05.2015 gününde oybirliği ile karar verildi.
