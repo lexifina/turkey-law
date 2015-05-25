@@ -1,0 +1,9 @@
+10. Hukuk Dairesi 2015/9491 E. , 2015/9864 K.
+
+"İçtihat Metni"Y A R G I T A Y İ L Â M I
+... adına Av. ... ile 1-... Kurumu Başkanlığı adına Av. ... 2-...Un San. Tic. AŞ adına Av. ... arasındaki dava hakkında .... İş Mahkemesinin 13.05.2014 günlü ve 2008/1018-2014/214 sayılı Kabul kararının, Dairemizin 01.12.2014 tarih ve 2014/22357-2014/25246 sayılı ilamı ile onanmasına karar verilmiştir.
+Davalı ...Un San. ve Tic. A.Ş. vekili tarafından, kararın düzeltilmesi istemiyle başvurulması üzerine, .... İş Mahkemesinin 03.02.2015 tarihli ek karar ile talebin reddine ilişkin karar temyiz edilmiş olmakla, dosya incelendi, gereği konuşulup düşünüldü.
+Hukuk Usulü Muhakemeleri Kanunu’nun 440 ve devam eden maddelerinde yer alan düzenlemeler itibariyle karar düzeltme (Tashihi Karar) istemi Yargıtay’ın (temyiz incelemesi sonucunda vermiş olduğu bazı) kararlarına karşı tanınmış bir kanun yolu olup, karar düzeltme talebi, bu kararı vermiş olan Yargıtay Dairesinde incelenip karara bağlanması gerekirken, yerel mahkemenin Yargıtay’ın yerine geçerek karar düzeltme isteminin reddine karar vermiş olması, usul ve yasaya aykırıdır.
+Açıklanan nedenlerle mahkemenin 03.02.2015 tarihli red kararlarının bozularak ortadan kaldırılmasına ve işin esastan incelenmesinde;
+Davalı... Un San. Tic. AŞ vekili karar düzeltme talep etmiş ise de, Dairemizin kararında maddi hata bulunmamaktadır. Davalı.... İnşaat ve San A.Ş vekilinin karar düzeltme istemine ilişkin olarak yapılan incelemede 5521 sayılı İş Mahkemeleri Kanunu’nun 8. maddesinin son fıkrası hükmüne göre İş Mahkemelerinden verilen kararlara karşı karar düzeltme yoluna başvurulamaz. Bu bakımdan davalı .... Un San. Tic. AŞ vekilinin karar düzeltme başvurusunun reddi gerekir.
+SONUÇ : Yukarıda açıklanan nedenle karar düzeltme isteminin REDDİNE, 25.05.2015 gününde oybirliğiyle karar verildi.
