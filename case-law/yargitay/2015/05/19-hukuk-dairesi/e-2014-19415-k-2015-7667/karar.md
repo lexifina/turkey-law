@@ -1,0 +1,10 @@
+19. Hukuk Dairesi 2014/19415 E. , 2015/7667 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki menfi tespit davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kabulüne yönelik olarak verilen hükmün süresi içinde davalı vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Davacı vekili, davalı bankanın müvekkilinin kefaleti ile aynı zamanda babası olan dava dışı ...'na esnek ticari kredi, teminat mektubu ve çek karnesi hesapları açtığını,asıl borçlunun 2007 yılında vefat ettiğini, bu hesaplarla ilgili olarak müvekkiline ihtarname gönderildiğini ve akabinde icra takibi başlatıldığını, müvekkilinin ihtara konu cüzi miktardaki esnek ticari kredi ve teminat mektubu komisyonu bedellerini bankaya ödediğini, ancak davalı bankanın depo bedelleri ile ilgili olarak icra takibine devam ettiğini, müvekkilinin çek sorumluluk bedellerinin deposu yönünden bir sorumluluğunun olmadığını belirterek takibe konu 32.813,00 TL depo talebi ve faizi yönünden müvekkilinin davalıya borçlu olmadığının tespitine karar verilmesini talep ve dava etmiştir.
+Davalı vekili, davacı iddialarının yersiz olduğunu, davacının borçtan sorumlu olduğunu savunarak davanın reddini istemiştir.
+Mahkemece toplanan delillere göre; davacının kefil sıfatıyla imzaladığı genel kredi sözleşmesinde bankanın sebep göstermeden müşteri elinde kalan çek yaprakları bedelinin faizsiz bir hesapta depo edilmesini talep edebileceği yönünde bir hüküm olmadığı, davalı tarafından çeklere yönelik yapılan bir ödeme de olmadığı, dolayısıyla davalının çek yaprağı gayrinakdi risk depo talebinde bulunamayacağı gerekçesiyle davanın kabulüne karar verilmiş, hüküm davalı vekili tarafından temyiz edilmiştir.
+Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davalı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenden alınmasına, 25.05.2015 gününde oybirliğiyle karar verildi.
