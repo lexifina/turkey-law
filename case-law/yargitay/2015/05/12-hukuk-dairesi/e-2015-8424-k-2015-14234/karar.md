@@ -1,0 +1,9 @@
+12. Hukuk Dairesi 2015/8424 E. , 2015/14234 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki ihale alıcısı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+İİK.nun 126/son maddesinin göndermesi ile taşınmaz satışlarında da uygulanması gereken aynı Kanunun 114/2. maddesi gereğince ilanın şekli, artırmanın tarzı, yer ve günü, gazete ile yapılıp yapılmayacağı icra müdürlüğünce ilgililerin menfaatine uygun olacak şekilde tespit edilir. Satışın gerçekleştirilmesinde, hem alacaklının alacağını tahsil etmesi, hem de borçlunun borcunu ödemesi ve bu suretle tarafların karşılıklı menfaatlerinin dikkate alınması esastır.
+Somut olayda, adliye divanhanesinde yapılmasına karar verilen ilan 25/12/2013 tarihinde ilan panosunda askıya çıkartılmış olup, bu tutanağın hangi tarihte indirildiğinin belirtilmemesi ihalenin feshi nedeni olarak kabul edilemez. Kaldı ki satış kararına uygun olarak Belediyesi'nde 30.12.2013, 21.01.2014 ve 19.02.2014 tarihlerinde, yerel gazete olan "........i'nde ve elektronik ortamda ilanlar yapılmış olup ilanlardan beklenen amaç yasanın öngördüğü şekilde yerine getirilmiş bulunmaktadır.
+O halde, mahkemece, ihalede başkaca bir usulsüzlük de bulunmadığına göre istemin reddine karar verilmesi gerekirken yerinde olmayan yazılı gerekçe ile kabulü isabetsizdir.
+SONUÇ : İhale alıcısının temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 25/05/2015 gününde oybirliğiyle karar verildi.
