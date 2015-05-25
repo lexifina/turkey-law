@@ -1,0 +1,11 @@
+8. Ceza Dairesi 2015/7758 E. , 2015/17578 K.
+
+"İçtihat Metni" Karşılıksız yararlanma suçundan sanık ...'nın, 5237 sayılı Türk Ceza Kanunu'nun 163/3, 62 ve 51. maddeleri gereğince 10 ay hapis cezası ile cezalandırılmasına, cezasının ertelenmesine ve aynı Kanun'un 53/1-a-b-d bentlerinde sayılı haklardan yoksun bırakılmasına dair Asliye Ceza Mahke- mesinin 15.01.2013 tarihli ve 2012/520 esas, 2013/25 sayılı kararını kapsayan dosyasıyla ilgili olarak;
+Anılan karara karşı 11.03.2014 tarihli ve 94660652-105-10-10509- 2013/4785/17749 sayılı yazımız ile kanun yararına bozma yoluna başvurularak diğer bazı kanun yararına bozma nedenlerinin yanında, hükmün açıklanmasının geri bırakıl- ması uygulanmayan karşılıksız yararlanma suçu bakımından 1-2 nolu bentte; 5237 sayılı Kanun'un 53/4. maddesinde yer alan "Kısa süreli hapis cezası ertelenmiş veya fiili işlediği sırada onsekiz yaşını doldurmamış olan kişiler hakkında birinci fıkra hükmü uygulanmaz." şeklindeki düzenleme karşısında, kısa süreli hapis cezası ertelenen sanık hakkında, aynı Kanun'un 53/1. maddesindeki hak yoksunluklarına karar verileme- yeceğinin gözetilmemesinde isabet görülmediğinden bahisle 5271 sayılı CMK.nun 309. maddesi uyarınca anılan kararın bozulması lüzumu Yüksek Adalet Bakanlığı Ceza İşleri Genel Müdürlüğünün 22.01.2015 gün ve 5283 sayılı Kanun Yararına Bozma istemine atfen Yargıtay Cumhuriyet Başsavcılığının 04.02.2015 gün ve KYB/2015-35518 sayılı ihbarna- mesi ile dairemize tevdii kılınmakla incelendi.
+
+TÜRK MİLLETİ ADINA
+
+Gereği görüşülüp düşünüldü:
+5237 sayılı TCK. nunu 53/4 maddesi uyarınca, kısa süreli hapis cezası ertelenen hükümlü hakkında, aynı yasanın 53. maddesinde belirtili hak yoksunluklarına hükmolunmayacağının gözetilmemesi,
+Yasaya aykırı ve Adalet Bakanlığı'nın Kanun Yararına Bozma istemine dayalı Yargıtay Cumhuriyet Başsavcılığının ihbarname içeriği bu itibarla yerinde
+görüldüğünden, Karşılıksız Yararlanma suçundan Asliye Ceza Mahkeme- sinin 15.01.2013 gün, 2012/520 esas, 2013/25 karar sayılı kararının CMK.nun 309. maddesi uyarınca (BOZULMASINA), hükümden 5237 sayılı TCK.nun 53. maddesinin uygulanmasına ilişkin bölümün çıkartılması, infazın bu şekilde yapılmasına, dosyanın Adalet Bakanlığına gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına tevdiine, 25.05.2015 gününde oybirliğiyle karar verildi.
