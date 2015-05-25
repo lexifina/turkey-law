@@ -1,0 +1,8 @@
+10. Hukuk Dairesi 2015/2810 E. , 2015/9939 K.
+
+"İçtihat Metni"Mahkemesi :İş Mahkemesi
+
+Dava, ... sigortasına girdiği ve 18 yaşını ikmal ettiği 13.03.1978 tarihinin Türkiye'de ilk sigortaya giriş tarihi olarak kabul edilmesi ve yaşlılık aylığı bağlanması gerektiğinin tespiti istemine ilişkindir.
+Mahkemece, ilamında belirtildiği şekilde davanın kabulüne karar verilmiştir.
+Hükmün, davalı Kurum avukatı tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+Dosyadaki yazılara, kararın dayandığı delillerle kanuni gerektirici sebeplere ve özellikle; 13.03.1978 tarihinde Avusturya'da ilk işe başlayan, 19.07.2013 ve 24.07.2013 günlü ödemesi ile Avusturya’da geçen toplamda 3600 günlük yurtdışı süresini 5510 sayılı Yasanın 4/1-a maddesinde öngörülen sigortalılık niteliğinde borçlanan ve 01.03.1953 doğumlu olan davacının, sigortalılık başlangıcının 13.03.1978 tarihi olarak tespiti halinde, 25.07.2013 tarihli tahsis başvurusuna göre 35 yıl sigortalılık süresi ile 3605 gün prim ödemesinin bulunduğu ve 60 yaşını doldurduğu, 506 sayılı Kanunun değişik Geçici 81. maddesinin C/bc fıkrasına göre yaşlılık aylığı bağlama koşullarının (15 yıl sigortalılık, 58 yaş ve 3600 gün prim ödeme) oluştuğu, Mahkemece; 506 sayılı kanun 60. maddesine göre 15 yıl sigortalılık süresi ve 3600 prim gün şartlarına tabi olduğuna ilişkin olarak belirtilmesindeki isabetsizliğin sonuca etkisinin bulunmamasına göre, yerinde görülmeyen bütün temyiz itirazlarının reddiyle usûl ve kanuna uygun olan hükmün ONANMASINA, 25.05.2015 gününde oybirliğiyle karar verildi.
