@@ -1,0 +1,18 @@
+1. Hukuk Dairesi 2015/6712 E. , 2015/7564 K.
+
+"İçtihat Metni"MAHKEMESİ : VİRANŞEHİR ASLİYE HUKUK MAHKEMESİ
+TARİHİ : 04/07/2013
+NUMARASI : 2012/665-2013/402
+
+Taraflar arasında görülen ecrimisil davası sonunda, yerel mahkemece davanın, kabulüne ilişkin olarak verilen karar taraf vekillerince yasal süre içerisinde temyiz edilmiş olmakla dosya incelendi, Tetkik Hakimi 'ın raporu okundu, açıklamaları dinlendi, gereği görüşülüp düşünüldü;
+
+-KARAR-
+
+Dava, ecrimisil isteğine ilişkindir.
+Davacı, maliki olduğu 516 parsel sayılı taşınmazına davalı T.. M..nün çizdiği proje doğrultusunda diğer davalı DSİ Genel Müdürlüğü tarafından kanal inşa edilmek suretiyle müdahale edildiğini ileri sürerek ecrimisil isteğinde bulunmuştur.
+Davalılar savunma getirmemişlerdir.
+Mahkemece, çekişme konusu taşınmaza müdahalenin keşfen saptandığı gerekçesiyle davanın kabulüne karar verilmiştir.
+Bilindiği üzere; yargılamanın sağlıklı bir biçimde sürdürülmesi, iddia ve savunma ile ilgili delillerin eksiksiz toplanıp tartışılabilmesi davanın süratle sonuçlandırabilmesi, öncelikle tarafların yargılama gününden haberdar edilmesi ile mümkündür. Kişinin hangi yargı merciinde duruşmasının bulunduğunu, hakkındaki iddia ve isnatların nelerden ibaret olduğunu bilebilmesi, usulüne uygun olarak tebligat yapılması ile sağlanabilir. 6100 Sayılı Hukuk Muhakemeleri Kanununun (HMK) 27. maddesi hükmünde çok açık bir şekilde vurgulanan temel kurala göre, mahkeme, tarafları dinlemeden, onları iddia ve savunmalarını bildirmeleri için usulüne uygun olarak davet etmeden hükmünü veremez. Bu bakımdan davetin ve bunun yazılı şeklinin (davetiyenin) davadaki önemi büyüktür. Asıl olan tarafların huzurunda yargılamanın yürütülmesi olmakla birlikte, hukuk mahkemelerinde, taraflar yargılamaya katılmasalar bile mutlaka duruşmadan haberdar edilmelidirler. Duruşmaya gelinmese dahi ilgilinin yokluğunda davaya devam edilip karar verilmesine usûlün olanak tanıdığı hallerde, açıklanan biçimdeki uyarıyı taşıyan davetiyenin tebliğ edilmesinden ve yasaya uygun biçimde taraf teşkilinin tamamlanmasından sonra işin esasına girilmesi, deliller toplanarak bir sonuca ulaşılması gereklidir. Değinilen işlemleri nedeniyle tebligat, bilgilendirme yanında, belgelendirme özelliği de bulunan bir usul işlemidir. Bu nedenle tebliğ ile ilgili 7201 sayılı Tebligat Kanunu ve Tüzüğü hükümleri tamamen şeklidir. Kanun ve Tüzüğün amacı, tebliğin muhatabına ulaşması, konusu ile ilgili olarak kişilerin bilgilendirilmesi ve bu hususun belgeye bağlanmasıdır.
+Somut olaya gelince; davalılardan T.. M..ne dava dilekçesi ve duruşma gününün tebliğ edilmediği, davada yer alması sağlanmadan neticeye gidildiği görülmektedir. Yukarıda belirtilen işlemler yapılmaksızın ve ilkeler göz ardı edilerek sonuca gidilmiş olmasının doğru olduğu kabul edilemez. Esasen, taraf teşkilinin sağlanması Anayasanın 90/son maddesi delaletiyle AİHS'nin 6. maddesi hükmü uyarınca adil yargılanma hakkının da bir gereğidir.
+Hâl böyle olunca, davalılardan T.. M..'ne, dava dilekçesi ve duruşma gününün usulüne uygun olarak tebliği edilmesi, ondan sonra davacının taşınmazından geçen kanal DSİ Genel Müdürlüğü tarafından açılmış ise de, bunun T.. M.. projesi olup olmadığının açıklığa kavuşturulması, hasıl olacak sonuca göre bir karar verilmesi gerekirken anılan hususlar gözardı edilerek yazılı şekilde hüküm kurulması isabetsizdir.
+Tarafların temyiz isteklerinin kabulü ile hükmün açıklanan nedenlerden ötürü (6100 sayılı Yasanın geçici 3.maddesi yollaması ile) 1086 sayılı HUMK'un 428.maddesi gereğince BOZULMASINA, bozma nedenine göre öteki temyiz itirazlarının şimdilik incelenmesine yer olmadığına, alınan peşin harcın temyiz edene geri verilmesine, 25.05.2015 tarihinde oybirliğiyle karar verildi.
