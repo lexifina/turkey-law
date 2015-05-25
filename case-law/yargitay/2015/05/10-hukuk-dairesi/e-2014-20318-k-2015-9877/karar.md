@@ -1,0 +1,17 @@
+10. Hukuk Dairesi 2014/20318 E. , 2015/9877 K.
+
+"İçtihat Metni"Mahkemesi :İş Mahkemesi
+
+Dava, çalıştırılan sigortalılara yapılan yol ve yemek yardımlarının kurumca prime esas kazanç matrahına dahil edildiği gerekçesi ile 506 sayılı Yasanın 84'üncü maddesi kapsamında yersiz ödenen primlerin iadesi istemine ilişkindir.
+Mahkemece, davanın kabulüne karar verilmiştir.
+Hükmün davalı Kurum avukatı tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi .... tarafından düzenlenen raporla dosyadaki kâğıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+1-Dosyadaki yazılara, toplanan delillere ve hükmün dayandığı gerektirici sebeplere göre davalı kurum avukatının sair temyiz itirazlarının reddi gerekir.
+2-Davacı şirketin İzmir'deki 3 ayrı işyeri üzerinden 01.01.2006-31.12.2007 tarihleri arasında yapılan ihaleli işler nedeniyle aslen işyerleri nezdinde çalışan sigortalılara yapılan yemek ve yol yardımlarının 506 sayılı Yasanın 77'nci maddesi kapsamında prime esas kazanç matrahına dahil edilmemesi gerekirken kurumca yasaya aykırı olarak dahili suretiyle fazladan alınan primlerin iadesi istemiyle açıldığı anlaşılan bu davada, mahkemece bilirkişiden alınan rapor ile yapılan hesap sonucunda sigortalılara yapılan yemek ve yol paraları yardımlarının prime esas kazanca dahil edilmemesi gerektiği kanaatiyle yapılan yardımlar üzerinden tahakkuk ettirilen primlerin iadesine karar verilmiş ise de verilen kararın yanılgılı değerlendirmeye dayalı olduğu anlaşılmaktadır.
+"Davanın yasal dayanağı, uyuşmazlık tarihinde yürürlükte bulunan mülga 506 sayılı Sosyal Sigortalar Kanununun 77. maddesi olup, anılan maddede; “Sigortalılarla işverenlerin bir ay için ödeyecekleri primlerin hesabında:
+a)Sigortalıların o ay için hakettikleri ücretlerin,
+b)Prim, ikramiye ve bu nitelikteki her çeşit istihkaktan sigortalılara o ay içinde ödenenlerin,
+
+c)İdare veya kaza mercilerince verilen karar gereğince (a) ve (b) fıkralarında yazılı kazançlar niteliğinde olmak üzere sigortalılara o ay içinde yapılan ödemelerin, brüt toplamı esas alınır." hükmü mevcut iken 01.01.2004 tarihinden itibaren yürürlüğe giren 4958 Sayılı Yasanın 36'ncı maddesi ile değiştirilerek; "Şu kadar ki, ölüm, doğum ve evlenme yardımları, yolluklar, kıdem, ihbar ve kasa tazminatları, aynî yardımlar ile Çalışma ve Sosyal Güvenlik Bakanlığınca miktarları yıllar itibariyle belirlenecek yemek, çocuk ve aile zamları, sigorta primlerinin hesabına esas tutulacak kazançların aylık tutarının tespitinde nazara alınmaz. Bunların dışında her ne ad altında ödeme yapılırsa yapılsın tüm ödemeler prime tabi tutulur…” denilmektedir.
+Eldeki davada ise, Mahkemece aldırılan bilirkişi raporunda, sigortalılara yapılan yemek yardımları bakımından ihale ve dava konusu dönemler olan 2006 ve 2007 yılları bakımından, Çalışma ve Sosyal Güvenlik Bakanlığınca miktarları yıllar itibariyle belirlenecek yemek yardımlarının prim matrahına dahil olduğu, artan kısım üzerinden alınan primlerin iadesi gerekeceği dikkate alınmaksızın, ödenen yemek paralarının tamamının dikkate alınması suretiyle yazılı şekilde karar verilmesi, usul ve yasaya aykırı olup bozma nedenidir.
+O hâlde, davalı Kurum vekilinin bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ : Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA, 25.05.2015 gününde oybirliğiyle karar verildi.
