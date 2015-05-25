@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2014/16186 E. , 2015/6545 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sonucunda ... çalışma alanında bulunan 121 ada 95 parsel sayılı 137.815,61 metrekare yüzölçümündeki ham toprak vasıflı taşınmaz devletin hüküm ve tasarrufu altında bulunan yerlerden olması nedeniyle ... adına tespit edilmiş, hükmen 137.135,53 metrekare yüzölçümü ile ... adına tescil edilmiştir. Davacı ..., kazandırıcı zamanaşımı zilyetliği nedenine dayanarak çekişmeli taşınmazın tapu kaydının iptali ile adına tescili istemiyle dava açmıştır. Mahkemece yapılan yargılama sonunda davanın kabulü ile çekişmeli 121 ada 95 parsel sayılı taşınmazın fen bilirkişi haritasından (A) harfi ile gösterilen 9.541,03 metrekare yüzölçümündeki kısmının tapu kaydının iptali ile davacı adına tesciline karar verilmiş; hüküm, ... temsilcisi tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, ... harçtan muaf olduğundan harç alınmasına yer olmadığına, 25.05.2015 gününde oybirliği ile karar verildi.
