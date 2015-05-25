@@ -1,0 +1,10 @@
+15. Ceza Dairesi 2014/16811 E. , 2015/25652 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Mala zarar verme, trafik güvenliğinin kasten tehlikeye sokulması
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+Mala zarar verme suçu başkasının mülkiyetinde bulunan taşınır veya taşınmaz malın kısmen veya tamamen yıkılması, tahrip edilmesi, yok edilmesi, bozulması kullanılamaz hâle getirilmesi veya kirletilmesiyle oluşur. Bu bakımdan, söz konusu suç, seçimlik hareketli bir suçtur. Yıkma, yalnızca taşınmazlar için söz konusudur. Taşınmazın önceki kullanış biçimine uygun olarak bir daha kullanılamaz duruma getirilmesini ifade eder. Yok etme, suça konu şeyin maddî varlığını ortadan kaldırmaktır. Bozma, suça konu şeyin, amacına uygun olarak kullanılması olanağını ortadan kaldırmaktır. Kirletme, başkasının binasının duvarına yazı yazmak, resim yapmak, afiş ve ilân yapıştırmak şeklinde gerçekleştirilmektedir.
+Somut olayda; sanıklardan ...’in, ...plaka sayılı aracıyla seyir halindeyken, arkasından gelen ...’ün kullandığı... plakalı aracın kendisini takip ettiğini düşünerek, aracını kenara çektikten sonra dışarı çıkarak beklediği ve yanından geçen ...’ın aracına ruhsatlı silahıyla bir el ateş ettiği, Jandarma görevlilerince yapılan incelemede, ...’ın arabasının sol arka kapısında bir adet mermi deliğinin olduğunun tespit edildiği, olay sonrasında düzenlenen 20.11.2010 tarihli adli muayene raporunda, aşırı derecede alkollü olduğu tespit edilen sanık ...’ın, bu haliyle emniyetli araç kullanmasının sakıncalı olduğu belirtildiği anlaşıldığından, sanıklardan ...’ün eyleminin, trafik güvenliğini kasten tehlikeye sokma; ...’ın eyleminin ise, mala zarar verme suçlarını oluşturduğuna dair mahkemenin kabulünde bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık ... müdafii ile katılan sanık ...’ün yerinde görülmeyen temyiz itirazlarının reddiyle hükümlerin ONANMASINA, 25.05.2015 tarihinde oybirliğiyle karar verildi.
