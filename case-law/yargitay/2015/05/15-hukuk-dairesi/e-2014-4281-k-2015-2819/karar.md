@@ -1,0 +1,14 @@
+15. Hukuk Dairesi 2014/4281 E. , 2015/2819 K.
+
+"İçtihat Metni"Mahkemesi :İstanbul 28. Asliye Ticaret Mahkemesi
+Tarihi :12.11.2013
+Numarası :2011/98-2013/312
+
+Yukarıda tarih ve numarası yazılı hükmün temyizen tetkiki taraf vekillerince istenmiş ve temyiz dilekçelerinin süresi içinde verildiği anlaşılmış olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+
+- K A R A R -
+
+Dava, eser sözleşmesinden kaynaklanan bakiye iş bedelinin tahsili için başlatılan icra takibine davalının vaki itirazının iptâli istemine ilişkin olup, mahkemece davanın kısmen kabulüne dair verilen karar, taraf vekillerince temyiz edilmiştir.
+1-Dosyadaki yazılara, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere ve özellikle delillerin takdirinde bir isabetsizlik bulunmamasına göre davacının tüm, davalının aşağıdaki bendin kapsamı dışında kalan sair temyiz itirazları yerinde bulunmamış, reddi gerekmiştir.
+2-Mahkemenin gerekçeli kararının hüküm fıkrasının 6. bendinde “davacının yaptığı anlaşılan 13,10 TL başvuru harcı, 98,60 TL peşin harç, 20 tebligat tutarı 128,00 TL, 2.400,00 TL bilirkişi ücreti toplam 2.639,70 TL'nin tarafların davada haklı çıkma oranlarına göre 1.255,00 TL'sinin davalıdan alınarak davacıya verilmesine, bakiyesinin davacı üzerinde bırakılmasına” karar verilmiş ise de, mahkemenin 19/04/2013 tarihli ara kararı uyarınca davalı vekilince mahkeme veznesine 900,00 TL bilirkişi ücreti yatırıldığı halde, bu tutar davacı tarafça ödenmiş gibi masraflara katılarak paylaştırılması doğru olmamıştır. Kararın bu sebeple bozulması gerekirse de, düşülen bu yanlışlığın giderilmesi yeniden yargılama yapılmasını gerektirmediğinden, hükmün HMK'nın geçici 3. maddesi yollamasıyla HUMK'nın 438/VII. maddesi uyarınca düzeltilerek onanması uygun bulunmuştur.
+SONUÇ:Yukarıda 1. bentte açıklanan nedenlerle, davacının tüm, davalının sair temyiz itirazlarının reddine, 2. bent uyarınca hüküm fıkrasının 6. bendinin tümüyle hüküm fıkrasından çıkarılmasına, yerine “davacı tarafından yapılan 13,10 TL başvuru harcı, 98,60 TL peşin harç, 20 tebligat tutarı 128,00 TL, 1.500,00 TL bilirkişi ücreti olmak üzere toplam 1.739,70 TL yargılama giderinin tarafların davada haklı çıkma oranlarına göre 730,67 TL'sinin davalıdan alınarak davacıya verilmesine, bakiyesinin davacı üzerinde bırakılmasına; davalı tarafından yapılan 900,00 TL bilirkişi ücretinden ibaret yargılama giderinin tarafların davada haklı çıkma oranlarına göre 432,00 TL'sinin davacıdan alınarak davalıya verilmesine, bakiyesinin davalı üzerinde bırakılmasına” rakam ve kelimelerinin yazılmasına, hükmün değiştirilen bu şekliyle DÜZELTİLEREK ONANMASINA, aşağıda yazılı bakiye 2,50 TL temyiz ilam harcının temyiz eden davacıdan alınmasına, ödediği temyiz peşin harcının istek halinde temyiz eden davalıya geri verilmesine, karara karşı tebliğ tarihinden itibaren 15 gün içinde karar düzeltme isteminde bulunulabileceğine 25.05.2015 gününde oybirliğiyle karar verildi.
