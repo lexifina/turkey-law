@@ -1,0 +1,10 @@
+12. Hukuk Dairesi 2015/3947 E. , 2015/14095 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki alacaklı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Sair temyiz itirazları yerinde değil ise de;
+Alacaklı tarafından kambiyo senetlerine mahsus haciz yolu ile icra takibine başlandığı, örnek (10) numaralı ödeme emrinin tebliği üzerine borçluların, icra mahkemesine yaptığı başvuruda dayanak senedin teminat amacıyla verildiğini belirterek takibin iptalini talep ettikleri görülmektedir.
+Bu haliyle borçluların başvurusu borca itiraz niteliğinde olup, anılan itiraz hakkında uygulanması gereken İİK'nun 169/a-5 maddesi nazara alındığında; itirazın kabulü kararı ile takip durur.
+Somut olayda takibe konu senedin teminat olarak verildiği ve alacağın yargılamaya muhtaç olduğu sabit olup mahkemece borçluların, borca itirazı kabul edildiğine göre, İİK'nun 169/a-5.maddesi uyarınca takibin borçlular yönünden durdurulmasına karar verilmesi gerekirken, takibin iptaline hükmedilmesi isabetsiz olmakla hükmün bu nedenle bozulması gerekir ise de, anılan yanlışlığın giderilmesi yeniden yargılama yapılmasını zorunlu kılmadığından kararın düzeltilerek onanması gerekmiştir.
+SONUÇ :Alacaklının temyiz itirazlarının kısmen kabulü ile İcra Hukuk Mahkemesi'nin 24.12.2014 tarih ve 2014/507 E.-2014/583 K. sayılı kararının hüküm bölümünün birinci bendindeki "iptaline" kelimesinin karar metninden çıkartılmasına, yerine "durdurulmasına" kelimesinin yazılmasına, kararın düzeltilmiş bu şekliyle İİK'nun 366. ve HUMK’nun 438. maddeleri uyarınca (ONANMASINA), mahkeme kararı düzeltilerek onandığından harç alınmasına yer olmadığına, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 25/05/2015 gününde oybirliğiyle karar verildi.
