@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2014/16536 E. , 2015/6521 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Davacı, ... çalışma alanında bulunan ve kadastro sırasında tespit harici bırakılan 1237 parsel sayılı 385.796,35 metrekare yüzölçümündeki taşınmaz kayıt dışı kalmış yerlerin tescili (ihya) yolu ile 14.06.2002 tarihinde tarla vasfıyla ... adına tescil edilmiştir. Davacı, satın alma kazandırıcı zamanaşımı zilyetliği ve imar-ihyaya dayanarak taşınmazın bir bölümü hakkında tapu iptali ve tescil istemiyle dava açmıştır. Mahkemece yapılan yargılama sonunda davanın reddine karar verilmiş; hüküm, davacı ... vekili tarafından temyiz edilmiştir.
+Davacı ... vekili, kendisine 20.02.2014 tarihinde tebliğ edilen kararı, 10.03.2014 tarihinde temyiz etmiştir. Kararın tebliğ edildiği tarih ile temyiz tarihi arasında, 6100 sayılı Hukuk Muhakemeleri Kanunu'nun Geçici 3. maddesi uyarınca yürürlükte bulunan 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu'nun 432/1. maddesinde öngörülen 15 günlük temyiz süresi geçmiştir. Yargıtay İçtihatları Birleştirme Büyük Genel Kurulu'nun 01.06.1990 tarih, l989/3 Esas ve l990/4 Karar sayılı Kararı ve 6100 sayılı Kanun'un Geçici 3. maddesi uyarınca yürürlükte bulunan 1086 sayılı Kanun'un 432/4. maddesi gereğince temyiz isteminin süre yönünden REDDİNE, peşin yatırılan temyiz karar harcının talep halinde temyiz edene iadesine, 25.05.2015 gününde oybirliğiyle karar verildi.
