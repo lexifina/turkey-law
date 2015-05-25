@@ -1,0 +1,17 @@
+18. Ceza Dairesi 2015/1234 E. , 2015/1769 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Ceza Mahkemesi
+SUÇLAR : Hakaret, tehdit
+HÜKÜM : Düşme, beraat
+
+Yerel Mahkemece verilen hükümler temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar belgeler ve gerekçe içeriğine göre yapılan incelemede başkaca nedenler yerinde görülmemiştir.
+Ancak;
+1-Hakaret fiillerinin cezalandırılmasıyla korunan hukuki değer, kişilerin onur, şeref ve saygınlığı olup, bu suçun oluşabilmesi için, davranışın kişiyi küçük düşürmeye yönelik olarak gerçekleşmesi gerekmektedir. Bir hareketin tahkir edici olup olmadığı bazı durumlarda nispi olup, zamana, yere ve duruma göre değişebilmektedir. Kamu görevlileri veya sivil vatandaşa yönelik her türlü ağır eleştiri veya rahatsız edici sözlerin hakaret suçu bağlamında değerlendirilmemesi, sözlerin açıkça, onur, şeref, ve saygınlığı rencide edebilecek nitelikte somut bir fiil veya olgu isnadını veya sövmek fiilini oluşturması gerekmektedir. Yargılamaya konu somut olayda; sanığın “kimsin lan sen” biçimindeki sözleri muhatabın onur, şeref ve saygınlığını rencide edici boyutta olmayıp, kaba ve nezaket dışı hitap tarzı niteliğinde olduğu ve hakaret suçunun unsurlarının oluşmadığı gözetilmeden, beraat kararı yerine yazılı şekilde hüküm kurulması,
+2- Tehdit fiili, kişinin ruh dinginliğini bozan, iç huzurunu, bilinç ve irade özgürlüğünü ihlal eden bir olgudur. Fiilin mağdur üzerinde ciddi bir korku yaratabilmesi açısından sonuç almaya objektif olarak elverişli, yeterli ve uygun olması gerekir. Ayrıca tehdidin somut olayda muhatap üzerinde etkili olması şart değildir. Bu nedenle mağdurun korkup korkmadığının araştırılması gerekmez.
+Tehdit suçunun manevi öğesi genel kasttan ibaret olup suçun yasal tanımındaki unsurlarının bilerek ve istenerek işlenmesini ifade eder. Olayda tasarlamanın varlığı aranmadığı gibi, saikin de önemi yoktur.
+Kavga ve tartışma sırasında haksız bir fiilin kendisinde husule getirdiği şiddetli öfke ve elemin (gazabın) failin iradesini etkileyen bir etken olarak kusur yeteneğinde meydana getirdiği azalma nedeniyle koşulları varsa ancak yasal indirim nedeni olarak kabul edilebilmesi olanaklı ise de, önceden ilke boyutunda kastı kaldıran ve suçun oluşumunu engelleyen bir husus olarak kabulü mümkün değildir.
+Bu açıklamalar doğrultusunda, sanığın mağdura hitaben "dışarıda sakın görüşmeyelim, dışarıda görmeyeyim, seni camdan atarım'' şeklinde tehdit ettiği tanık ... tarafından da doğrulanması karşısında, “tehdit suçunun tasarlama unsuru ile korkutuculuk unsurlarının oluşmadığı” şeklindeki kanuni olmayan gerekçeyle beraat kararı verilmesi,
+3- Kabule göre de; ... Müdürlüğü'nde müdür olan sanığın, aynı bölümde memur olan mağdura, mağdurun izin talebinde bulunması nedeniyle aralarında çıkan tartışma sonucu “kimsin lan sen” diyerek görevi nedeniyle hakaret etmesi eyleminin, TCK’nın 125/3-a maddesine uyduğu gözetilmeden, hakaret eyleminin “aralarındaki husumet nedeniyle” işlendiği şeklindeki kanuni olmayan gerekçeyle, şikayetten vazgeçme nedeniyle düşme kararı verilmesi,
+Kanuna aykırı ve O Yer Cumhuriyet Savcısının temyiz nedenleri ile tebliğnamedeki düşünce yerinde görüldüğünden HÜKÜMLERİN BOZULMASINA, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın esas/hüküm mahkemesine gönderilmesine, 25.05.2015 tarihinde oy birliğiyle karar verildi.
