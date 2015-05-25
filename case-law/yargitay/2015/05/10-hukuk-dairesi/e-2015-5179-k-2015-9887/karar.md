@@ -1,0 +1,4 @@
+10. Hukuk Dairesi 2015/5179 E. , 2015/9887 K.
+
+"İçtihat Metni"... adına Av. ... ile 1-Sosyal Güvenlik Kurumu Başkanlığı adına Av. ..., 2-... adına Av. ... aralarındaki dava hakkında Batman İş Mahkemesi'nden verilen 16.12.2014 günlü ve 2013/141E.-2014/1384K. sayılı hükmün, temyizen incelenmesi, davacı ... avukatı tarafından istenilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Dosya arasından, davacı ile davalı idare arasında yapılan istisna akdine konu rasıtlık işinin, Köy hizmetleri ile ilgisinin olup olmadığının davalı Kurumdan ve İl Özel İdaresinden sorulmak suretiyle cevabi belgelerin dosya arasına ekledikten sonra gönderilmek üzere, dosyanın mahalline GERİ ÇEVRİLMESİNE, bu eksiklik giderilip dosya geldikten sonra temyiz itirazlarının incelenmesine 25.05.2015 gününde oybirliğiyle karar verildi.
