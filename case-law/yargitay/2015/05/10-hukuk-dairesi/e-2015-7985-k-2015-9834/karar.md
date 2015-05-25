@@ -1,0 +1,4 @@
+10. Hukuk Dairesi 2015/7985 E. , 2015/9834 K.
+
+"İçtihat Metni"Sosyal Güvenlik Kurumu Başkanlığı adına Av. ... ile 1- ... (...) 2-... 3-... 4-... 5-... 6-... 7-... adlarına Av.... Çapa aralarındaki dava hakkında ... Asliye Hukuk (İş) Mahkemesinden verilen 27.11.2014 günlü ve 2013/239-2014/272 sayılı hükmün, davacı Kurum ve davalılardan ... (...), ... avukatları tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Dava konusu edilen 02.04.2006 tarihli iş kazası sonucu vefat eden sigortalı ...’ın hak sahibi ...’a bağlanan ve gelire giriş tarihi itibariyle geçerli ilk peşin sermaye değerli gelir ve sosyal yardım zammı miktarını, onay ve gelire giriş tarihini de gösterir biçimde Kurum'dan sorularak, ilgili tablo dosya içine eklendikten sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, bu eksiklik giderilip dosya geldikten sonra temyiz itirazlarının incelenmesine, 25.05.2015 gününde oybirliğiyle karar verildi.
