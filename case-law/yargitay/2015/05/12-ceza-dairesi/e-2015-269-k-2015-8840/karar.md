@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2015/269 E. , 2015/8840 K.
+
+"İçtihat Metni"Mahkemesi : Asliye Ceza Mahkemesi
+Suç : Kişiler arasındaki konuşmaların dinlenmesi ve kayda alınması
+Hüküm : CMK'nın 223/2-a maddesi gereğince beraat
+
+Kişiler arasındaki konuşmaların dinlenmesi ve kayda alınması suçundan sanığın beraatine ilişkin hüküm, katılan tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Katılan ile sanığın, aynı sitede oturdukları ve site yönetiminden kaynaklanan olaylar nedeniyle aralarında tartıştıkları, olay tarihinde site genel kurul toplantısının sanık tarafından kayda alındığı, toplantı esnasında katılanın sanığa "ne seviyesiz insansın sen" diyerek hakaret ettiği gerekçesiyle, sanığın, site toplantısına ait kamera kayıtlarını CD'ye aktarıp, katılanın kendisine hakaret ettiği iddiasıyla katılan hakkında yaptığı suç duyurusu ekinde delil olarak sunması şeklinde gerçekleşen olayda,
+Sanığın, site toplantısında gerçekleşen konuşma içeriklerini kaydedip, bu kaydı içeren CD'yi, suç duyurusu ekinde delil olarak vermesi biçimindeki eyleminde, konuşmaların herkese açık bir alanda gerçekleşmesi ve tanık beyanlarıyla kameranın herkesin görebileceği şekilde toplantı yerine konulduğunu beyan etmeleri dikkate alındığında, aleniyet unsuru gerçekleşmediğinden TCK’nın 133/1.maddesinde düzenlenen kişiler arasındaki konuşmaların dinlenmesi ve kayda alınması suçu oluşmayacağı gibi, konuşma ayrıntıları dökümünü üçüncü kişi ya da kişilerle paylaştığı ve/veya çoğaltarak dağıttığına ilişkin hakkında bir iddia ileri sürülmeyen sanığın, soruşturma aşamasındaki iddiasını ispatlama amacını taşıyan eyleminde, hukuka aykırı hareket ettiği bilinciyle hareket etmediği anlaşılmakla, sanığın beraatine karar verilmesinde isabetsizlik görülmemiştir.
+Yapılan yargılama sonunda, yüklenen fiilin kanunda suç olarak tanımlanmamış olduğu gerekçeleri gösterilerek mahkemece kabul ve takdir kılınmış olduğundan, katılanın, suçun unsurlarının oluştuğuna ve beraat hükmüne ilişkin yerinde görülmeyen temyiz itirazlarının reddiyle, beraate ilişkin hükmün isteme uygun olarak ONANMASINA, 25.05.2015 tarihinde oybirliğiyle karar verildi.
