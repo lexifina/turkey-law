@@ -1,0 +1,10 @@
+15. Ceza Dairesi 2014/16385 E. , 2015/25675 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Kamu malına zarar verme
+HÜKÜM : Beraat
+
+Dosya incelenerek gereği düşünüldü;
+Mala zarar verme suçu başkasının mülkiyetinde bulunan taşınır veya taşınmaz malın kısmen veya tamamen yıkılması, tahrip edilmesi, yok edilmesi, bozulması kullanılamaz hâle getirilmesi veya kirletilmesiyle oluşur. Bu bakımdan, söz konusu suç, seçimlik hareketli bir suçtur. Yıkma, yalnızca taşınmazlar için söz konusudur. Taşınmazın önceki kullanış biçimine uygun olarak bir daha kullanılamaz duruma getirilmesini ifade eder. Yok etme, suça konu şeyin maddî varlığını ortadan kaldırmaktır. Bozma, suça konu şeyin, amacına uygun olarak kullanılması olanağını ortadan kaldırmaktır. Kirletme, başkasının binasının duvarına yazı yazmak, resim yapmak, afiş ve ilân yapıştırmak şeklinde gerçekleştirilmektedir.
+Olay tarihinde katılan... Müdürlüğü'ne ait .. Müdürlüğü Beyazkule İşletmesinde bulunan...no'lu mercimek ekili parsel içinde 13-18 yaşları arasında üç kişi tarafından küçükbaş hayvan otlatıldığının işletme çalışanları özel güvenlik personelleri tanıklar ... ve ... tarafından görülmesi üzerine hayvanların ekin içinden çıkartıldıkları ve adı geçen tanıklarca yapılan araştırma neticesinde hayvanların sanıklara ait olduğunun tespit edildiği, hayvanların ekin içinde otlatılması nedeniyle 01.04.2011 tarihli zarar tespit tutanağına göre katılanın 2.136 TL zarara uğratıldığı olayda; sanıkların hayvanların bizzat başında bulunmadıkları hayvanların sanıkların çocukları tarafından otlatıldıklarından bahisle atılı suçun sanıklar tarafından işlenmediğinin sabit olması nedeniyle beraatlarına yönelik kabulde bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, katılan vekilinin yerinde görülmeyen temyiz itirazlarının reddiyle, hükmün ONANMASINA, 25/05/2015 tarihinde oybirliğiyle karar verildi.
