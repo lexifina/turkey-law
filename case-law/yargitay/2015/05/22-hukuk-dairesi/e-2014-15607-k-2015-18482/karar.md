@@ -1,0 +1,26 @@
+22. Hukuk Dairesi 2014/15607 E. , 2015/18482 K.
+
+"İçtihat Metni"
+MAHKEMESİ :İş Mahkemesi
+AVUKAT ...
+
+DAVA : Davacı, kıdem tazminatı, fazla mesai, ulusal bayram ve genel tatil, izin ücreti ile ücret alacaklarının ödetilmesine karar verilmesini istemiştir.
+Mahkeme, isteği kısmen hüküm altına almıştır.
+Hüküm süresi içinde davalı avukatı tarafından temyiz edilmiş olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten sonra dosya incelendi, gereği konuşulup düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+Davacı İsteminin Özeti:
+Davacı, iş sözleşmesini ödenmeyen işçilik alacakları sebebi ile haklı olarak feshettiğini ileri sürerek, kıdem tazminatı ile izin, ücret, fazla çalışma ve genel tatil alacaklarını istemiştir.
+Davalı Cevabının Özeti:
+Davalı, davacının iş sözleşmesinin haklı sebeplerle feshedildiğini savunarak, davanın reddini istemiştir.
+Mahkeme Kararının Özeti:
+Mahkemece, toplanan deliller ve bilirkişi raporuna dayanılarak, davacının iş sözleşmesini fesihte haklı olduğu gerekçesiyle davanın kısmen kabulüne karar verilmiştir.
+Temyiz:
+Kararı davalı vekili temyiz etmiştir.
+Gerekçe:
+1-Dosyadaki yazılara toplanan delillerle kararın dayandığı kanuni gerektirici sebeplere göre, davalının aşağıdaki bendin kapsamı dışındaki tüm temyiz itirazlarının reddine karar vermek gerekmiştir.
+2-Davacı işçinin fazla çalışma yapıp yapmadığı hususu taraflar arasında uyuşmazlık konusudur.
+Somut olayda; davacının fazla çalışma talebi tanık anlatımlarına göre hesaplanıp hüküm altına alınmıştır. Mahkemece hükme esas alınan bilirkişi raporunda, davacının 05:30-14:30 ve 15:00-24:00 vardiyalarındaki çalışmasında yarım saat ara dinlenme kullandığı kabul edilerek hesaplama yapılmıştır. Davacının söz konusu vardiyada dokuz saatlik çalışmasına göre bir saat ara dinlenme düşülmesi gerekli iken, yarım saat düşülmesi isabetli olmamıştır. Bu sebeple; davacının 05:30-14:30 ve 15:00-24:00 saatleri arasındaki çalışmasından bir saat ara dinlenmesi düşülerek hesaplama yapılması gerekirken yarım saat ara dinlenmesinin düşülmesi hatalı olup bozmayı gerektirmiştir.
+Sonuç:
+Temyiz olunan kararın, yukarıda yazılı sebepten dolayı BOZULMASINA, peşin alınan temyiz harcının istek halinde ilgiliye iadesine, 26.05.2015 tarihinde oybirliğiyle karar verildi.
