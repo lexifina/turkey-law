@@ -1,0 +1,9 @@
+12. Hukuk Dairesi 2015/11167 E. , 2015/14421 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki borçlu tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+Alacaklı tarafından taşınır rehninin paraya çevrilmesi yolu ile ilamsız icra takibine başlandığı ve borçluya örnek 8 nolu ödeme emri tebliğ edildiği, borçlunun icra mahkemesine başvurusunda, takibin mükerrer olduğunu ileri sürerek iptalini istediği, mahkemece şikayetin reddine karar verildiği görülmüştür.
+Takibin şekline göre, İİK'nun 147. maddesi göndermesi ile aynı Kanun'un 62. maddesi uyarınca borçlunun her türlü itirazını ödeme emrinin tebliği tarihinden itibaren (7) günlük sürede icra dairesine yapması zorunludur. Mükerrerlik iddiası da borca itiraz niteliğinde olduğundan, yasal sürede icra dairesine yapılmalıdır. İcra dairesi yerine, icra mahkemesine yapılan itiraz fuzuli olup, bir hukuki sonuç doğurmaz.
+O halde mahkemece, borçlunun iddiasının borca itiraz niteliğinde olduğu gözetilerek istemin reddine karar verilmesi gerekirken, işin esasının incelenerek sonuca gidilmesi isabetsiz ise de, sonuçta istem reddedildiğinden sonucu itibariyle doğru olan kararın onanması gerekmiştir.
+SONUÇ : Borçlunun temyiz itirazlarının reddi ile sonucu doğru mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366. ve HUMK'nun 438. maddeleri uyarınca (ONANMASINA), alınması gereken 27,70 TL temyiz harcından, evvelce alınan harç varsa mahsubu ile eksik harcın temyiz edenden tahsiline, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 26.05.2015 gününde oybirliğiyle karar verildi.
