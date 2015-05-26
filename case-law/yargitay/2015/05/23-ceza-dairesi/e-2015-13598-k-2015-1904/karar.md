@@ -1,0 +1,12 @@
+23. Ceza Dairesi 2015/13598 E. , 2015/1904 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Kamu malına zarar verme, görevi yaptırmamak için direnme, kamu görevlisine görevinden dolayı hakaret
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+Suç tarihinde sanığın karıştığı bir adli olay nedeniyle polis merkezine getirildiği, sanığın taşkın davranışları üzerine kendisine ve çevresine zarar vermesini önlemek amacıyla kelepçe takılarak kontrol altına alınmaya çalışıldığı, sanığın güç kullanarak bileğindeki kelepçeyi kırdığı ve kendisine müdahale eden katılan polis memuruna sinkaflı sözlerle hakaret ettiği, ”seninle görüşeceğiz, seni öldüreceğim” diyerek tehdit etmek suretiyle katılanın görevini yapmasını engellediği; katılan beyanı, sanığın kısmi ikrar içeren savunması, kolluk tutanakları ve tüm dosya kapsamından anlaşıldığından kamu malına zarar verme,görevi yaptırmamak için direnme,kamu görevlisine görevinden dolayı hakaret suçlarının oluştuğuna yönelik kabulde bir isabetsizlik görülmemiştir.
+Adli sicil kaydına göre tekerrüre esas mahkumiyeti bulunan sanık hakkında TCK'nın 58. maddesi uyarınca mükerrirlere özgü infaz rejiminin uygulanmasına karar verilmesi gerektiğinin gözetilmemesi, kamu malına zarar verme ve görevi yaptırmamak için direnme suçlarında TCK'nın 29. maddesi uyarınca haksız tahrik hükümlerinin uygulanamayacağının gözetilmemesi aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+Sanığın kamu görevlisine görevinden dolayı hakaret suçundan 365 gün adli para cezası ile cezalandırıldığı, devamla; sanığın cezasından TCK'nın 29. maddesi uyarınca 1/ 4 indirim yapılarak 273 gün, TCK'nın 62. maddesi uyarınca 1/ 6 indirim yapılarak 227 gün ve günlüğü 20 TL'den paraya çevrilerek sonuç olarak 4540 TL adli para cezası ile cezalandırılmasına karar verilmesi gerekirken yazılı şekilde sanığa fazla ceza tayin edilmesi,
+
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, ancak yeniden duruşma yapılmasını gerektirmeyen bu hususun aynı Kanu'nun 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, hüküm fıkrasından adli para cezasına ilişkin sırasıyla "274 GÜN", "228 GÜN" ve "4560 TL" ibarelerinin çıkartılarak yerine, sırasıyla "273 GÜN", "227 GÜN" ve "4540 TL" ibarelerinin eklenmesi suretiyle sair yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 26/05/2015 tarihinde oybirliği ile karar verildi.
