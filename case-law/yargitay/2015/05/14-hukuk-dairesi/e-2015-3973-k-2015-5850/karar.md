@@ -1,0 +1,7 @@
+14. Hukuk Dairesi 2015/3973 E. , 2015/5850 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı vekili tarafından, davalılar aleyhine 27.10.2011 gününde verilen dilekçe ile haricen satın almaya dayalı tapu iptali ve tescil kabul edilmediği takdirde tazminat istenmesi üzerine yapılan muhakeme sonunda; davanın davalı ... yönünden husumet nedeniyle reddine davalı ... yönünden tapu iptali ve tescil davasının reddine, alacak talebinin kabulüne dair verilen 16.01.2014 günlü hükmün Yargıtayca, duruşmalı olarak incelenmesi davalılar vekili; temyiz yolu ile incelenmesi davacı vekili tarafından istenilmekle, tayin olunan 26.05.2015 günü için yapılan tebligat üzerine temyiz eden davalılar vekili Av. ... geldi. Başka gelen olmadı. Açık duruşmaya başlandı. Süresinde olduğu anlaşılan temyiz dilekçelerinin kabulüne karar verildikten sonra gelenin sözlü açıklamaları dinlendi. Duruşmanın bittiği bildirildi. İş karara bırakıldı. Bilahare dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+_K A R A R_
+Yapılan yargılamaya, toplanan delillere ve dosya içeriğine göre, mahkeme kararı ve dayandığı gerekçeler usul ve yasaya uygun bulunduğundan yerinde olmayan temyiz itirazlarının reddiyle hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenlere yükletilmesine, kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere, 26.05.2015 tarihinde oybirliği ile karar verildi.
