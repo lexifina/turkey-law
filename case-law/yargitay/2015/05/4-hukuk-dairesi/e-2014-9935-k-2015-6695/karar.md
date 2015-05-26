@@ -1,0 +1,10 @@
+4. Hukuk Dairesi 2014/9935 E. , 2015/6695 K.
+
+"İçtihat Metni"MAHKEMESİ : Asliye Hukuk Mahkemesi
+
+Davacı ... Genel Müdürlüğü vekili Avukat ... tarafından, davalı ... aleyhine 31/07/2013 gününde verilen dilekçe ile maddi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kabulüne dair verilen 20/02/2014 günlü kararın Yargıtay’ca incelenmesi davalı tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dava, haksız fiil nedeniyle uğranılan maddi zararın ödetilmesi istemine ilişkindir. Mahkemece istem kabul edilmiş; karar davalı tarafından temyiz edilmiştir.
+Davacı idare, davalının ormandan işgal ve faydalanma eyleminde bulunduğunu iddia ederek ağaçlandırma gideri isteminde bulunmuştur.
+Dosya kapsamından; davalı hakkında orman alanının işgali, ormandan faydalanma ve orman içine yerleşilmesi suçundan kamu davası açılmış, ceza dosyasında alınan bilirkişi raporuna göre, işgal edilen alanın bir kısmının 10 yıldan fazla bir zamandır ziraat alanı olarak kullanıldığı, dava konusu yerde ağaç ve ağaçcık tahribatı olmadığı anlaşıldığından davalı sanığın eyleminin işgal ve faydalanma olarak değerlendirilerek mahkumiyetine ve cezanın ertelenmesine karar verildiği, temyiz incelemesi sonucunda kararın onandığı anlaşılmıştır.
+Şu durumda, dava konusu yerin çok uzun zamandır tarım arazisi olarak kullanıldığı, dava konusu yerde davalı tarafından ağaç kesilmediği ve orman örtüsünün tahrip edilmediği anlaşıldığından davacı orman idaresinin ağaçlandırma gideri istemine ilişkin davasının tümden reddi yerine kabulü usul ve yasaya aykırıdır. Kararın bu nedenle bozulması gerekmiştir.
+SONUÇ: Temyiz olunan kararın yukarıda açıklanan nedenlerle BOZULMASINA, bozma nedenine göre davalının diğer temyiz itirazlarının şimdilik incelenmesine yer olmadığına ve peşin alınan harcın istek halinde geri verilmesine 26/05/2015 gününde oybirliğiyle karar verildi.
