@@ -1,0 +1,14 @@
+18. Hukuk Dairesi 2014/20127 E. , 2015/8609 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Dava dilekçesinde, kamulaştırmasız el atma nedenine dayalı olarak ... İlçesi Merkez ...Mevkii 1401 parsel sayılı taşınmaz bedelinin faiz ve masraflarla birlikte davalı taraftan tahsili istenilmiştir. Mahkemece davanın kabulüne karar verilmiş, hüküm davalı vekili tarafından temyiz edilmiştir.
+
+Y A R G I T A Y K A R A R I
+
+1-Dava konusu ... mevkii 1401 parsel sayılı taşınmazın kesinleşmiş 1/1000 ölçekli uygulama imar planı içinde bulunup bulunmadığı, kesinleşmiş imar planı içinde olmadığının anlaşılması halinde belediye veya mücavir alan sınırları içinde olmakla beraber belediye ve altyapı hizmetlerinden (yol, su, elektrik, çöp toplama, kanalizasyon, aydınlatma vd. gibi) yararlanıp yararlanmadığı, özellikle etrafının meskûn olup olmadığı, taşınmaz belediye nazım imar planı içinde ise Yargıtay İçtihadı Birleştirme Büyük Genel Kurulunun 17.04.1998 gün ve 1996/3-1998/1 sayılı kararı uyarınca (nazım imar planı içinde bulunan ancak, belediye hizmetlerinden yararlanmayan ve meskûn yerler arasında yer almayan bir taşınmazın arsa olarak değerlendirilebilmesi için) bu plan içine alındığı tarih ve plandaki konumu, hangi amaçla plan kapsamına alındığı, yerleşim merkezlerine uzaklığı, sınırları ve mücavir alan içinde yer aldığı belediyenin nüfus ve yapılaşma yoğunluğu, genişleme hızı, taşınmazın altyapı hizmetlerine yakınlığı, ulaşım olanakları, kullanma biçimi itibariyle iskan amacına yönelik yapılaşma imkanları, belediye başkanlığından,
+2-Bilirkişi kurulunca somut emsal olarak incelenen ... İlçesi ... Mahallesi 7054 parsel sayılı taşınmazın değerlendirmeye esas alınan 11.09.2006 satış tarihi itibariyle ve dava konusu ... mevkii 1401 parsel sayılı taşınmazın değerlendirme tarihi (29.12.2010) itibariyle imar düzenlemesi sonucu oluşmuş imar parselleri olup olmadıklarının, imar parseli iseler düzenleme ortaklık payının düşülüp düşülmediğinin, düşülmüş ise oranının belediye başkanlığı imar ve tapu müdürlüklerinden,
+3-Bilirkişi kurulunca somut emsal olarak incelenen ... İlçesi ... Mahallesi 7054 parsel sayılı taşınmazın değerlendirmeye esas alınan 11.09.2006 tarihli satışına ilişkin (alıcısını, satıcısını ve satış bedelini gösterir) resmi satış akit tablolarının tapu müdürlüğünden,
+4-Dava konusu ... mevkii 1401 parsel sayılı taşınmaz ile somut emsalin ilk tesis tarihinden itibaren tüm tedavülleri ile birlikte tapu kayıtlarının ilgili tapu müdürlüğünden,
+5-Dava konusu ... mevkii 1401 parsel ile somut emsal alınan ... İlçesi ... Mahallesi 7054 parsel sayılı taşınmazların bulundukları cadde ve sokak itibariyle belediyece belirlenen 2010 yılı emlak vergisine esas asgari m² değerlerinin belediye başkanlığından,
+Sorularak alınacak cevap yazıları ile istenilen belgelerin dosyaya konulmasından sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 26.05.2015 gününde oybirliğiyle karar verildi.
