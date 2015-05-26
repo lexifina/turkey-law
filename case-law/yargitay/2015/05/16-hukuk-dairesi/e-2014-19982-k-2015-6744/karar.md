@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2014/19982 E. , 2015/6744 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Davacı ... çalışma alanında bulunan ve kadastro sırasında tespit harici bırakılan taşınmazın bir bölümü hakkında kazandırıcı zamanaşımı zilyetliğine dayanarak tescil istemiyle dava açmıştır. Yargılama sırasında davacı ... murisi ... mirasçıları ... ve arkadaşları davaya dahil edilmiştir. Mahkemece yapılan yargılama sonunda davanın kısmen kabulüne, çekişmeli taşınmazın fen bilirkişi tarafından hazırlanan 14.07.2010 tarihli rapor eki haritada (A) harfiyle işaretli 1043 metrekare yüzölçümündeki bölümün payları oranında muris Ahmet Duru mirasçıları davacı ... ile dahili davacılar ... ve arkadaşları, adlarına tapuya tesciline karar verilmiş; hüküm, davacı ... vekili ile davalı ... vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, ... harçtan muaf olduğundan harç alınmasına yer olmadığına, aşağıda yazılı fazla yatırılan bakiye nispi temyiz karar harcının temyiz eden davacıya iadesine, 26.05.2015 gününde oybirliği ile karar verildi.
