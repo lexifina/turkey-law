@@ -1,0 +1,18 @@
+22. Ceza Dairesi 2015/1396 E. , 2015/1253 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlığa teşebbüs , Mala zarar verme
+HÜKÜM : Mahkumiyet
+
+Yerel Mahkemece verilen hükümler temyiz edilmekle, kararların nitelik, ceza türü, süresi ve suç tarihine göre dosya görüşüldü:
+I-Sanık ... hakkında hırsızlık ve mala zarar verme suçlarından kurulan hükümler ile sanık ... hakkında mala zarar verme suçundan kurulan hükmün temyiz incelemesinde:
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve Hakimin takdirine göre; suçların sanıklar tarafından işlendiğini kabulde usul ve yasaya aykırılık bulunmadığından, diğer temyiz itirazları yerinde görülmemiştir.
+Ancak;
+6352 sayılı Kanun'un 100. maddesi ile 5271 sayılı CMK'nın 324. maddesinin 4. fıkrasına eklenen “Devlete ait yargılama giderlerinin 21.07.1953 tarihli ve 6183 sayılı Amme Alacaklarının Tahsil Usulü Hakkında Kanun'un 106. maddesindeki terkin edilmesi gereken tutarlardan az olması halinde, bu giderin Devlet Hazinesi'ne yüklenmesine karar verilir” şeklindeki düzenleme nedeniyle toplam 1.30 TL yargılama giderinin Devlet Hazinesine yüklenmesine karar verilmesi gerektiğinin gözetilmemesi,
+Bozmayı gerektirmiş, sanık ... ve ...'nin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün açıklanan sebepten dolayı 1412 sayılı CMUK'nun 321. maddesi gereğince BOZULMASINA, ancak bu aykırılık yeniden yargılanmayı gerektirmediğinden, aynı Yasa'nın 322. maddesi uyarınca hüküm fıkrasından yargılama giderleri ile ilgili kısmın çıkartılmasına, yerine "toplam 1.30 TL olan yargılama giderinin 6183 sayılı Amme Alacaklarının Tahsil Usulü Hakkında Kanun'un 106. maddesindeki terkin edilmesi gereken tutardan (20 TL'den) daha az olması nedeniyle 5271 sayılı CMK'nın 324/4. maddesi gereğince Devlet Hazinesi'ne yüklenmesine'' cümlesinin eklenmesine karar verilmek suretiyle,diğer yönleri usul ve yasaya uygun bulunan hükümlerin DÜZELTİLEREK ONANMASINA,
+II-Sanık ... hakkında hırsızlık suçundan kurulan hükmün temyiz incelemesine gelince;
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve Hakimin takdirine göre; suçun sanık tarafından işlendiğini kabulde usul ve yasaya aykırılık bulunmadığından, diğer temyiz itirazları yerinde görülmemiştir.
+Ancak;
+1-Suçun işlenmesi ile mağdurun veya kamunun uğradığı zararın aynen iade, suçtan önceki hale getirme ve tazmin suretiyle tamamen giderilmesi koşullarının arandığı, dosyada mevcut adli sicil kaydına göre geçmiş hükümlülüğü bulunmayan sanığın hiçbir şey almadan kaçması sonucu hırsızlık suçunun kalkışma aşamasında kalması nedeniyle herhangi bir zarar doğmadığı, aracın camını kırmanın ise 5237 sayılı TCK'nın 151/1. maddesi yönünden değerlendirilip mala zarar vermek suçundan da ayrıca cezalandırılmasına karar verildiği dikkate alındığında; yasa normunun objektif ve subjektif kriterleri gözetilerek, koşulların oluşup oluşmadığının değerlendirilmesi gerekirken “mağdurun zararlarının karşılanmadığı şekilde” dosya içeriğine uygun düşmeyen yetersiz gerekçe ile sanık hakkında hükmün açıklanmasının geri bırakılmasına yer olmadığına karar verilmesi,
+2-Yargılama masrafının 6183 sayılı Kanunun 106. maddesinde belirlenen 20 TL’den az olması nedeniyle 6352 sayılı Kanunun 100. Maddesi ile değişik 5271 sayılı CMK’nın 324/4. maddesi gereğince Hazineye yükletilmesine karar verilmesi gerektiğinin gözetilmemesi,
+Bozmayı gerektirmiş, sanık ...'nin temyiz itirazı bu itibarla yerinde görülmüş olduğundan, hükmün açıklanan nedenlerle tebliğnameye aykırı olarak BOZULMASINA, 26.5.2015 tarihinde oybirliğiyle karar verildi.
