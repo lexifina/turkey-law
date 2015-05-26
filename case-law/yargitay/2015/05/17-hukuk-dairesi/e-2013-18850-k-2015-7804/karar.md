@@ -1,0 +1,16 @@
+17. Hukuk Dairesi 2013/18850 E. , 2015/7804 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı maddi ve manevi tazminat taleplerinin kısmen kabulüne dair verilen hükmün, süresi içinde davalılar vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+-K A R A R-
+Davacılar vekili, Akaryakıt istasyonundan aniden ve kontrolsüz şekilde çıkan davalı ... 'un sürücüsü, diğer davalı ...'ın işleteni olduğu minibüsün, önce davacının sürücüsü ve işleteni olduğu araca çarpması ve ardından davacının aracının savrularak dava dışı... idaresindeki araçlar ile çarpışması sonucunda meydana gelen zincirleme trafik kazasında müvekkilin aracının kullanılmaz hale geldiğini ve davacının yaralandığını belirterek, 7.500,00 TL araç hasarı için maddi tazminat ile 10.000,00 manevi tazminatın kaza tarihinden itibaren işleyecek faizi ile birlikte davalılardan müştereken ve müteselsilen tahsilini talep ve dava etmiştir.
+Davalı ..., kaza tarihinden önce kazaya karışan aracı haricen diğer davalı ...'a sattığını ve teslim ettiğini belirterek davanın reddini savunmuştur.
+Davalı ... vekili, davanın reddine karar verilmesini talep etmiştir.
+Mahkemece; toplanan delillere ve benimsenen bilirkişi raporuna göre, maddi ve manevi tazminat taleplerinin kısmen kabulü ile 6.500,00 TL araç hasarından kaynaklanan tazminatın ve 5.000,00 TL manevi tazminatın kaza tarihinden itibaren işleyecek yasal faizi ile birlikte davalılardan müştereken ve müteselsilen tahsiline, fazlaya ilişkin istemin reddine karar verilmiş; hüküm, davalı ... vekili ve davalı ... tarafından temyiz edilmiştir.
+
+Dava, trafik kazasından kaynaklanan maddi ve manevi tazminat istemine ilişkindir.
+1-Dava dosyası içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre, davalıların aşağıda yazılı bent dışında kalan sair temyiz itirazlarının reddi gerekmiştir.
+2-Manevi tazminat zenginleşme aracı olmamakla beraber, bu yöndeki talep hakkındaki hüküm kurulurken olay sebebiyle duyulan acı ve elemin kısmen de olsa giderilmesi amaçlanmalı ve bu sebeple tarafların sosyal ve ekonomik durumları ile birlikte olayın meydana geliş şekli de gözönünde tutularak, B.K.’nun 47. maddesindeki özel haller dikkate alınarak, hak ve nesafet kuralları çerçevesinde bir sonuca varılmalıdır. Zira, M.K'nun 4.maddesinde, kanunun takdir hakkı verdiği hallerde hakimin hak ve nesafete göre hükmedeceği öngörülmüştür.
+Somut olayda, kaza tarihi, davacının yaralanmasının niteliği ve tarafların sosyal ve ekonomik durumlarına ilişkin hususlar birlikte değerlendirildiğinde, davacı için takdir olunan manevi tazminatın fazla olduğu görülmüş ve hakkaniyete uygun bir manevi tazminata hükmedilmek üzere kararın bozulması gerekmiştir.
+SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle davalıların sair temyiz itirazlarının reddine; (2) numaralı bentte belirtilen nedenlerle davalıların temyiz itirazlarının kabulü ile hükmün BOZULMASINA, peşin alınan harcın istek halinde temyiz eden davalılara geri verilmesine 26/05/2015 gününde oybirliğiyle karar verildi.
