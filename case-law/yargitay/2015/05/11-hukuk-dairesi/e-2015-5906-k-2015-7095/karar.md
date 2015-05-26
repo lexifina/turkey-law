@@ -1,0 +1,7 @@
+11. Hukuk Dairesi 2015/5906 E. , 2015/7095 K.
+
+"İçtihat Metni"MAHKEMESİ : ASLİYE TİCARET MAHKEMESİ
+
+... Asliye Ticaret Mahkemesi’nce verilen 03/07/2014 gün ve 2014/281-2014/281 D.İş sayılı kararı onayan Daire’nin 12/01/2015 gün ve 2014/17748-2015/134 sayılı kararı aleyhinde ihtiyati haciz isteyen (alacaklılar) vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dosya içerisindeki tüm belgeler okunup, incelendikten sonra gereği görüşülüp düşünüldü:
+İİK'nın 265/son maddesi uyarınca ihtiyati haciz kararına itiraz üzerine verilen kararlara karşı temyiz yoluna başvurulabilir. Yargıtay bu başvuruyu öncelikle inceler ve verdiği karar kesindir. İhtiyati haciz kararına itiraz eden vekilinin talebinin kabulüne ilişkin kararın temyizi üzerine Dairemizce tesis edilen onama kararı kesin olduğundan ve bu karara karşı karar düzeltme yolu bulunmadığından ihtiyati haciz isteyen alacaklı vekilinin karar düzeltme dilekçesinin reddi gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, ihtiyati haciz isteyen (alacaklı) vekilinin karar düzeltme dilekçesinin REDDİNE, alınması gereken 57,60 TL karar düzeltme harcı peşin ödenmiş olduğundan yeniden alınmasına yer olmadığına, 3506 sayılı Yasa ile değiştirilen HUMK'nın 442/3. maddesi hükmü uyarınca, takdiren 251,00 TL para cezasının karar düzeltilmesini isteyenden alınarak Hazine’ye gelir kaydedilmesine, 26/05/2015 tarihinde oybirliğiyle karar verildi.
