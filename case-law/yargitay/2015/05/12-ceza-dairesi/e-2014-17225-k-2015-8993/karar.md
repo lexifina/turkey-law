@@ -1,0 +1,12 @@
+12. Ceza Dairesi 2014/17225 E. , 2015/8993 K.
+
+"İçtihat Metni"Mahkemesi : Sulh Ceza Mahkemesi
+Suç : 2863 sayılı Kanuna aykırılık
+Hüküm : 2863 sayılı Kanunun 74/2, 5237 sayılı TCK'nın 51.maddeleri uyarınca mahkumiyet ve hapis cezasının ertelenmesi
+
+2863 sayılı Kanuna aykırılık suçundan sanıkların mahkumiyetlerine ilişkin hüküm sanıklar tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+1- Sanıklar ... ve ...'nın temyiz istemlerinin değerlendirilmesinde;
+Hüküm yüzlerine karşı tefhim edilen sanıklar ... ve ...'nın, 1412 sayılı CMUK'un 310/1. maddesinde öngörülen yasal bir haftalık süre geçtikten sonra, 23/07/2013 tarihinde hükmü temyiz ettikleri anlaşıldığından, sanıklar ... ve ...'nın temyiz istemlerinin 1412 sayılı CMUK'un 317. maddesi uyarınca isteme uygun olarak REDDİNE,
+2- Sanıklar ... ve ...'nın temyiz istemlerinin incelenmesine gelince;
+Sanıklar ... ve ... haklarında, suça konu taşınmazda izinsiz olarak kazı yaptıkları iddia edilerek 2863 sayılı Kanunun 74/2-1. cümlesi uyarınca cezalandırılması istemi ile dava açıldığı, sanıklara isnat olunan kültür varlıkları bulmak amacıyla izinsiz kazı yapma suçunun 2863 sayılı Kanunun 6. maddesi kapsamında kalan bir yerde işlenmesi halinde, aynı Kanunun 74/1. cümlesinin uygulanacağı, kazının belirtilen kapsam dışında bir yerde işlenmesi halinde ise 74/1-1. cümleye göre belirlenecek temel cezadan, 74/1-2. cümle uyarınca indirim yapılacağı, 2863 sayılı Kanunun 5728 sayılı Kanun ile değişik 74/2 maddesinin, izinsiz kazı yapılması halinde uygulanmayıp, 2863 sayılı Kanun kapsamında tescilli veya 6. madde uyarınca tescile gerek olmadan korunması gerekli yerlerde icra edilmek kaydıyla araziye fiziki müdahale teşkil etmeyen yüzeysel araştırma faaliyetlerinde bulunulması durumunda mevzu bahis olacağı, bu bakımdan sanıkların soruşturma ve kovuşturma aşamasındaki beyanları ile diğer tüm deliller birlikte değerlendirilerek yargılama yapma görevinin 5235 sayılı Adli Yargı İlk Derece Mahkemeleri ile Bölge Adliye Mahkemelerinin Kuruluş, Görev ve Yetkileri Hakkında Kanunun 10, 11 ve 12. maddeleri uyarınca Asliye Ceza Mahkemesine ait olduğu gözetilmeksizin, yargılamaya devamla davanın sonuçlandırılması,
+Kanuna aykırı olup, sanıklar ... ve ...'nın temyiz itirazları bu itibarla yerinde görüldüğünden, sanıkların kazanılmış hakları saklı kalmak kaydıyla, sair yönleri incelenmeyen hükmün, bu sebepten dolayı 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince isteme uygun olarak BOZULMASINA, 26/05/2015 arihinde oybirliğiyle karar verildi.
