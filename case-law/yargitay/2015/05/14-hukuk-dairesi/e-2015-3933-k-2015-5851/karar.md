@@ -1,0 +1,7 @@
+14. Hukuk Dairesi 2015/3933 E. , 2015/5851 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacılar vekili tarafından, davalı aleyhine 15.11.2013 gününde verilen dilekçe ile birleştirilen davada davacılar vekili tarafından davalı aleyhine 25.12.2013 gününde verilen dilekçe ile temliken tescil kabul edilmediği takdirde tazminat istenmesi üzerine yapılan duruşma sonunda, asıl ve birleştirilen davaların reddine dair verilen 7.11.2014 günlü hükmün Yargıtayca, duruşmalı olarak incelenmesi asıl dosya davacılar vekili tarafından istenilmekle, tayin olunan 26.05.2015 günü için yapılan tebligat üzerine temyiz eden birleştirilen dosya davacısı ... ile karşı taraftan kayyım vekili Av. ... geldiler. Başka gelen olmadı. Açık duruşmaya başlandı. Süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra gelenlerin sözlü açıklamaları dinlendi. Duruşmanın bittiği bildirildi. İş karara bırakıldı. Bilahare dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+_K A R A R_
+Yapılan yargılamaya, toplanan delillere ve dosya içeriğine göre, mahkeme kararı ve dayandığı gerekçeler usul ve yasaya uygun bulunduğundan yerinde olmayan temyiz itirazlarının reddiyle hükmün ONANMASINA, 1.100 TL Yargıtay duruşma vekalet ücretinin birleştirilen dosya davacılarından alınarak davalı kayyıma verilmesine, aşağıda yazılı onama harcının temyiz edenlere yükletilmesine, kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere, 26.05.2015 tarihinde oybirliği ile karar verildi.
