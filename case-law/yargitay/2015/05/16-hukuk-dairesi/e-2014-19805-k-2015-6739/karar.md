@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2014/19805 E. , 2015/6739 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sonucu ... çalışma alanında bulunan 115 ada 6 parsel sayılı 189,04 metrekare yüzölçümündeki taşınmaz kazandırıcı zamanaşımı zilyetliği nedeniyle çeşme ve arsası vasfıyla ... Tüzel Kişiliği adına tespit ve tescil edilmiştir. Davacı tapu kaydı, irsen intikal, taksim ve kazandırıcı zamanaşımı zilyetliğine dayanarak taşınmazın bir bölümüne yönelik tapu iptal ve tescil istemiyle dava açmıştır. Mahkemece yapılan yargılama sonunda; davanın kabulü ile çekişmeli 115 ada 6 parsel sayılı taşınmazın fen bilirkişi tarafından hazırlanan 12.07.2013 tarihli rapor ve eki haritada (A) harfiyle işaretli 67,56 metrekare yüzölçümündeki bölümün davalı adına olan tapu kaydının iptali ile davacıya ait 115 ada 5 parsel sayılı taşınmaza eklenmek suretiyle davacı adına tapuya tesciline karar verilmiş; hüküm, davalı ... Tüzel Kişiliği tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı bakiye temyiz karar harcının temyiz edenden alınmasına, 26.05.2015 gününde oybirliği ile karar verildi.
