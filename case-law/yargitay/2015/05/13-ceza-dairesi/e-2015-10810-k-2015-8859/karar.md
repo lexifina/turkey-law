@@ -1,0 +1,9 @@
+13. Ceza Dairesi 2015/10810 E. , 2015/8859 K.
+
+"İçtihat Metni"
+
+Hırsızlık, konut dokunulmazlığını bozma, görevli memura direnme ve şantaj suçlarından sanık ... hakkında yapılan duruşma sonunda; Hırsızlık, konut dokunulmazlığını bozma, görevli memura direnme ve şantaj suçlarından mahkumiyetine ilişkin ... Asliye Ceza Mahkemesince verilen 16.07.2012 tarih 2007/2 Esas ve 2012/2 Karar sayılı hükümlerin sanığın temyizi üzerine Yargıtay Ceza Dairesi’nin 17.03.2015 tarih ve 2014/29887-2015/4736 sayılı ilamı ile hırsızlık, konut dokunulmazlığını bozma ve görevli memura direnme suçlarından verilen hükmün düzeltilerek onanması, şantaj suçundan verilen hükmün ise bozulması yolundaki kararına karşı, Yargıtay Cumhuriyet Başsavcılığı’nın 09.04.2015 tarih ve 6-2013/371830 sayılı yazısı ile sanık hakkında şantaj suçundan kurulan hükmün bozulması yönünde verilen kararda maddi hata olup olmadığı yönündeki karar düzeltme talebinde bulunulması üzerine dosya Dairemize gönderilmekle okunarak gereği görüşülüp düşünüldü:
+
+Yargıtay Cumhuriyet Başsavcılığının 09.04.2015 tarih ve 6-2013/371830 sayılı karar düzeltme istemi yerinde görülmüş olduğundan Dairemizin 17.03.2015 tarih ve 2014/29887-2015/4736 sayılı şantaj suçuna ilişkin Bozma kararı kaldırılarak yeniden yapılan incelemede;
+Sanığın, katılan ...'den çaldıkları otoyu katılana geri vermek için para isteyip vermemesi halinde aracı yakacaklarını söylemesi karşısında, eylemin yağma suçunu oluşturup oluşturmadığına ilişkin delilleri takdir ve değerlendirme yetkisinin üst dereceli Ağır Ceza Mahkemesine ait olduğu gözetilmeden yargılamaya devamla yazılı şekilde hüküm kurulması,
+Bozmayı gerektirmiş, sanık ...'ın temyiz itirazı bu itibarla yerinde görülmüş olduğundan, hükmün açıklanan nedenlerle isteme aykırı olarak BOZULMASINA, 26.05.2015 gününde oybirliğiyle karar verildi.
