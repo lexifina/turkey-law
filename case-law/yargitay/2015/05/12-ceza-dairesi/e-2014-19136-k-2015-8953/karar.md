@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2014/19136 E. , 2015/8953 K.
+
+"İçtihat Metni"Mahkemesi : Ağır Ceza Mahkemesi
+Dava : Koruma tedbirleri nedeniyle tazminat
+Hüküm : Maddi tazminat talebinin reddi, 6.000 TL manevi tazminatın gözaltı tarihinden itibaren işleyecek yasal faiziyle birlikte davalıdan alınarak davacıya verilmesi
+
+Davacının maddi tazminat talebinin reddine ve manevi tazminat talebinin kısmen kabulüne ilişkin hüküm davacı vekili ve davalı vekili tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Tazminat davasının dayanağını oluşturan ... Ağır Ceza Mahkemesinin 2008/9-2009/104Esas, Karar sayılı ceza dava dosyasının incelenmesinden; sanığın (davacının) terör örgütü üyesi olma suçundan beraatine hükmedildiği, hükmün Yargıtay 9. Ceza Dairesi tarafından onanarak 21.03.2013 tarihinde kesinleştiği, davanın işlem tarihi itibariyle yürürlükte bulunan CMK'nın 142/1. maddesinde öngörülen süre içinde yetkili ve görevli mahkemeye açıldığı, dava için kanunda öngörülen yasal şartların oluştuğu anlaşılmış, hükmedilen manevi tazminatın davacının sosyal ve ekonomik durumu, üzerine atılı suçun niteliği, tutuklanmasına neden olan olayın cereyan tarzı, tutuklu kaldığı süre, tutuklama tarihi ile tazminat davasının kesinleştiği tarihe kadar ele geçecek parasal değer ve benzeri hususlar da gözetilmek suretiyle hakkaniyet ölçüsünü aşmayacak bir şekilde, hak ve nasafet kurallarına uygun makul bir miktar olarak tayin ve tespit edildiği anlaşılmakla tebliğnamedeki bozma düşüncesine iştirak edilmemiştir.
+Yapılan incelemeye, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, davacı vekilinin bir neden dayanmayan, davalı vekilinin eksik incelemeye ve tazminat miktarına ilişkin temyiz itirazlarının reddiyle, hükmün isteme aykırı olarak ONANMASINA, 26.05.2015 tarihinde oybirliği ile karar verildi.
