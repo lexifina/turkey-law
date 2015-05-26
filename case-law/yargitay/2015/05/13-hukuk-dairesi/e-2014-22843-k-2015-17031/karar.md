@@ -1,0 +1,13 @@
+13. Hukuk Dairesi 2014/22843 E. , 2015/17031 K.
+
+"İçtihat Metni"MAHKEMESİ :Tüketici Mahkemesi
+
+Taraflar arasındaki sözleşmenin feshi davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın reddine yönelik olarak verilen hükmün süresi içinde davacı avukatınca temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+
+KARAR
+Davacı, davalı şirket ile 12.03.2006 tarihinde 8.955 EURO bedel ile devre tatil sözleşmesi imzalandığını, tesisin yapı kullanım izninin bulunmadığından fesih koşullarının oluştuğunu ileri sürerek sözleşmenin feshi ile ödediği 6 yıllık bedelin davalı üzerinde bırakılarak 8.411,85Euro sözleşme bedelinin faizi ile birlikte tahsiline karar verilmesini istemiştir.
+Davalı, davacının tesisi görerek sozleşmeyi imzaladığını, kapıdan satışın söz konusu olmadığını, süresinde cayma hakkını kullanmadığını savunarak, davanın reddini dilemiştir.
+Mahkemece, sözleşmenin tarihinden 6 yıla yakın süre geçtikten sonra fesih isteminin TMK'nın 2. Maddesinde düzenlenen iyi niyet kuralları ile bağdaşmayacağı gerekçesi ile davanın reddine karar verilmiş; hüküm, davacı tarafından temyiz edilmiştir.
+Davacı, 12.03.2006 tarihli devre tatil sözleşmesini imzaladığını, ancak tatil hakkını hiç kullanmadığını, tesisin kullanıma hazır halde kendisine tesliminin yapılmadığını belirterek, sözleşmenin feshi ile, ödemiş olduğu 8.411,85 Euro bedelin iadesi istemiyle eldeki davayı açmış, davalı ise devre tatil sözleşmesinin kapıdan satış şeklinde yapılmadığını, davacının tesisleri bizzat görerek sözleşmeyi imzaladığını savunmuştur.
+Davacı ile davalı arasında imzalanan devre tatil sözleşmesinde devre tatile konu tesisin 145-146 parsel üzerinde bitmiş, 154 parsel üzerinde yapımı bitmiş tesis olduğu açıklanmıştır. Kuşadası Belediyesi'nin mahkemeye hitaben gönderdiği 18.12.2013 tarihli yazıda, 16, 146, 166 parsellerin yapı kullanma izin belgesinin bulunmadığı belirtilmiştir. O halde mahkemece, sözleşmeye konu devre tatil alanı için yapı kullanma izninin bulunup bulunmadığı, kullanıma hazır olup olmadığı, tesisin sözleşme şartlarını taşıyıp taşımadığı hususları gerektiğinde Belediye ve ilgili kurumlardan ayrıntılı şekilde sorulup araştırıp, davacının yapı kullanma izninin bulunmadığı tesiste tatil hakkını kullanma ve sözleşmeyi ayakta tutma zorunluluğunun bulunmadığı gözetilerek, sonucuna uygun bir karar verilmelidir. Mahkemece, davacının bu yöndeki iddiaları üzerinde durularak, gerekli araştırma ve inceleme yapılarak bir karar verilmesi gerekirken, eksik inceleme ve yanlış değerlendirme ile yazılı şekilde karar verilmesi usul ve yasaya aykırı olup, bozmayı gerektirir.
+SONUÇ:Yukarıda açıklanan nedenlerle temyiz edilen kararın temyiz eden davacı yararına BOZULMASINA, 26/05/2015 gününde oybirliğiyle karar verildi.
