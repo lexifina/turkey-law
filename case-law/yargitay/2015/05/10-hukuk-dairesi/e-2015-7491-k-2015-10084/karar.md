@@ -1,0 +1,18 @@
+10. Hukuk Dairesi 2015/7491 E. , 2015/10084 K.
+
+"İçtihat Metni"Mahkemesi :İş Mahkemesi
+
+Davacı, trafik-iş kazası sonucu ölen sigortalının hak sahiplerine bağlanan peşin sermaye değerli gelirler ile cenaze giderinin 5510 sayılı Yasanın 21. maddesi uyarınca tahsiline karar verilmesini istemiştir.
+
+Mahkemece, bozmaya uyularak ilamında belirtildiği şekilde davanın kabulüne karar verilmiştir.
+Hükmün, davacı ve davalı sigorta şirketi avukatlarınca temyiz edilmesi üzerine, temyiz isteklerinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi .... tarafından düzenlenen raporla dosyadaki kâğıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+1-Dosyadaki yazılara, toplanan delillere ve hükmün dayandığı gerektirici sebeplere göre davacı vekilinin tüm, davalı vekilinin aşağıda belirtilen temyiz itirazları dışında kalan sair temyiz itirazlarının reddine,
+Dava, 21.01.2012 tarihli trafik-iş kazasından doğan rücu tazminatı istemine ilişkin olup, Davanın yasal dayanağı 5510 sayılı Yasanın 21. maddesidir.
+Sigorta şirketleri, sigortaladığı aracın sürücüsü ile şayet tespit edilmişse araç malikinin kusurlarıyla ve poliçe limitleriyle sınırlı biçimde zarardan sorumlu tutulabilirler. Kurumun kanundan doğan basit rücu hakkı nedeniyle, tazmin sorumlularının sigortalı ya da hak sahiplerine yapmış oldukları ödemelerin rücu alacağından düşülmemesi gerekmekte ise de; sigorta şirketlerinin 2918 sayılı Kanun kapsamında poliçeye dayalı akdi sorumluluğu nedeniyle poliçe limitini teşkil eden miktarın sigortalı ya da hak sahiplerine ödediğinin geçerli belgelerle kanıtlanması durumunda; sigorta şirketlerinin mükerrer ödeme ile karşı karşıya bırakılmaması bakımından ödedikleri miktar oranında sorumlu tutulmaması, yargılama giderleriyle vekalet ücretinden sorumluluğun da, poliçe limiti kapsamındaki ödeme yükümlülüğüyle orantılı olarak belirlenmesi gerekir.
+Ne var ki, Sigorta Şirketi tarafından poliçeye dayalı olarak sigortalı ya da hak sahiplerine yapılan ödemenin; kurumun rücu hakkının sigortalı ya da hak sahiplerine tanınan haktan bağımsız olarak kullanılması, başka bir anlatımla halefiyet ilkesine
+.
+dayanmaması nedeniyle, 506 sayılı Yasanın 26. maddesi kapsamındaki diğer tazmin sorumlularının tavan sınırlamasına tabi olmayan sadece sigortalı ya da hak sahiplerine bağlanan gelirin ilk peşin değeri ve buna uygulanan kusur payı ile sınırlı bulunan sorumluluklarında rücu alacağından düşülemeyeceği de unutulmamalıdır.
+Davada somutlaşan olayda, davalı sigorta şirketi zorunlu mali mesuliyet sigorta poliçesi kapsamında Cem Sınanmış'a 8.308,23 TL'i dava açılmadan önce Ölüm tazminatı olarak ödediğini savunmuş olup, buna dair ödeme dekontu sunmuştur. Söz konusu belgede sadece ödeme miktarı ve tarihi yazılı olup, ödeme yapılan Cem Sınanmış'ın kim olduğu ve hangi sebeple yapıldığına dair bilginin bulunmadığı anlaşılmaktadır.
+Mahkemece; yukarıda açıklanan ilkeler gözetilmek suretiyle ödeme yapılıp yapılmadığı, yapılmışsa kime yapıldığı ve poliçedeki hangi teminat yönünden ödeme yapıldığı, tarih ve miktarı dayanağı belgeler de getirtilerek, gerektiğinde sigorta şirketi kayıtları üzerinde inceleme yapılarak yöntemince araştırıldıktan sonra hasıl olacak sonuca göre bir karar verilmesi gerekirken eksik araştırma ve inceleme ile sigorta şirketi yönünden yazılı şekilde karar verilmesi usul ve yasaya aykırı olup, bozma nedenidir.
+O hâlde, davalı avukatının bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ : Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA, temyiz harcının istek halinde davalılardan ... Sigorta A.Ş.'ye iadesine, 26.05.2015 gününde oybirliği ile karar verildi.
