@@ -1,0 +1,14 @@
+13. Ceza Dairesi 2013/24605 E. , 2015/9582 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Karşılıksız yararlanma, mühür bozma
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+6352 sayılı Kanunun geçici 2. maddesinin 2. fıkrası uyarınca dosyanın iadesinin sadece elektrik enerjisi hakkında hırsızlık suçundan kurulan hükümle ilgili olup, mühür bozma suçundan kurulan ilk hüküm ve bu hükme karşı yapılan temyiz başvuruları geçerli olduğundan, sanık ... müdafiinin mühür bozma suçundan kurulan 30.09.2009 tarih, 2007/125 esas ve 2009/1494 karar sayılı karara yönelik temyiz talebi ile elektrik enerjisi hakkında hırsızlık (karşılıksız yararlanma) suçundan kurulan 22.01.2013 tarih, 2012/841 esas ve 2013/38 karar sayılı karara yönelik temyiz talebinin incelemesinde,
+I-Sanık hakkında mühür bozma suçundan kurulan hükmün incelenmesinde;
+Hükmolunan cezanın miktar ve türüne göre; 21/07/2004 tarihinde yürürlüğe giren 5219 sayılı Kanunun 3-B maddesiyle değişik 1412 sayılı CMUK'un 305/1. maddesi gereğince hüküm tarihine göre temyizi olanaklı olmadığından, sanık ... müdafiinin temyiz isteğinin 5320 sayılı Yasanın 8/1.maddesi yollamasıyla 1412 sayılı CMUK'un 317. maddesi gereğince tebliğnameye uygun olarak REDDİNE,
+II-Sanık hakkında elektrik enerjisi hakkında hırsızlık (karşılıksız yararlanma) suçundan kurulan hükmün incelenmesine gelince;
+1-Sanığın aşamalardaki savunma beyanları gözetildiğinde; sayacın sökülme tarihinden tutanak tarihine kadar olan tüketimlerin sayaç tarafından tespit edilip edilmediği konusunda mahallinde keşif yapılarak teknik bilirkişiden rapor alınması, sonucuna göre de sanığın karşılıksız yararlanma kastı ile hareket edip etmediğinin değerlendirilmesi gerekirken, eksik araştırma ile yazılı şekilde hüküm kurulması,
+2-02.07.2012 tarihinde kabul edilip 28344 sayılı Resmi Gazetede yayımlanan ve 05.07.2012 tarihinde yürürlüğe giren 6352 sayılı Yargı Hizmetlerinin Etkinleştirilmesi Amacıyla Bazı Kanunlarda Değişiklik Yapılması ve Basın Yoluyla İşlenen Suçlara İlişkin Dava ve Cezaların Ertelenmesi Hakkında ki Kanunun Geçici 2. maddesinin l. fıkrası uyarınca aynı maddenin 2. fıkrası gereğince, şikayetçi kurumun zararını tazmin etmesi halinde sanık hakkında ceza verilmesine yer olmadığına karar verilmesi gerektiği hususu gözetilerek, sanığa bilirkişi tarafından (vergiler dahil cezasız) kurum zararının belirlenmesine esas olmak üzere normal tarifeye göre hesaplanacak kaçak kullanım bedelini ödeyerek şikayetçi kurumun zararını gidermesi halinde 6352 sayılı Yasanın Geçici 2/2 maddesi gereğince hakkında ceza verilmesine yer olmadığına karar verileceğine dair bildirimde bulunularak sonucuna göre karar verilmesi zorunluluğu,
+Bozmayı gerektirmiş, sanık ... müdafiinin temyiz itirazı bu bakımdan yerinde görülmüş olduğundan, hükmün açıklanan nedenlerle tebliğnameye uygun olarak BOZULMASINA, 26.05.2015 gününde oybirliğiyle karar verildi.
