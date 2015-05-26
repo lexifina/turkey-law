@@ -1,0 +1,16 @@
+17. Hukuk Dairesi 2015/1978 E. , 2015/7728 K.
+
+"İçtihat Metni"MAHKEMESİ :Tüketici Mahkemesi
+
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın reddine dair verilen hükmün süresi içinde davacı vekili tarafından temyiz edilmesi üzerine dosya incelendi gereği düşünüldü:
+-K A R A R-
+
+Davacı vekili, müvekkilinin maliki ve sürücüsü olduğu.... marka aracının 10.04.2014 tarihinde karıştığı kazada hasarlandığını, aracının kasko sigorta poliçesini düzenleyen davalı ... şirketinin hasardan sorumlu olduğunu ileri sürerek, fazlaya ilişkin hakları saklı kalmak kaydıyla 21.000 TL hasar bedelinin davalıdan tahsilini talep ve dava etmiştir. Davalı vekili, davacının aracını poliçe genel şartlarına aykırı olarak ...Ulaşım Hizmetlerine kiralamış olduğunu, kaldı ki kazanın aslında poliçe tanziminden bir gün önce 07.04.2014 tarihinde gerçekleşmiş olduğunu savunarak davanın reddini istemiştir.
+Mahkemece, davacı araç sahibinin aracını kiraladığı, davacının tüketici konumunda olmadığı, aracını kiraya vererek kullanmak suretiyle ticari amaçla kullandığından Ticaret Mahkemesinin görevli olduğu gerekçesiyle dava dilekçesinin görev yönünden reddine karar verilmiş; hüküm, davacı vekili tarafından temyiz edilmiştir.
+Dava, kasko sigorta poliçesinden kaynaklanan tazminat istemine ilişkindir.
+28.05.2014 tarihinde yürürlüğe giren 6502 sayılı “Tüketicinin Korunması Hakkında Kanun’un (TKHK) 2. maddesinde Kanun'un kapsamı “bu Kanun, her türlü tüketici işlemi ile tüketiciye yönelik uygulamaları kapsar” şeklinde açıklanmıştır. Kanun'un “tanımlar” başlıklı 3. maddesinin (l)
+
+bendinde ise tüketici işlemi, “Mal veya hizmet piyasalarında kamu tüzel kişileri de dâhil olmak üzere ticari veya mesleki amaçlarla hareket eden veya onun adına ya da hesabına hareket eden gerçek veya tüzel kişiler ile tüketiciler arasında kurulan, eser, taşıma, simsarlık, sigorta, vekâlet, bankacılık ve benzeri sözleşmeler de dâhil olmak üzere her türlü sözleşme ve hukuki işlemi ifade eder” biçiminde tanımlanmıştır.
+6502 sayılı TKHK'nın 73. maddesi uyarınca tüketici işlemleri ile tüketiciye yönelik uygulamalardan doğacak uyuşmazlıklara ilişkin davalarda tüketici mahkemesi görevli kılınmıştır. Bunun yanında Kanun'un 83. maddesinde de taraflardan birinin tüketicinin oluşturduğu işlemler ile ilgili diğer kanunlarda düzenleme olmasının, bu işlemin tüketici işlemi sayılmasını ve bu Kanun'un görev ve yetkiye ilişkin hükümlerinin uygulanmasını engellemeyeceği belirtilmiştir.
+Davacı ile davalı ... şirketi arasında kurulan kasko sigorta poliçesine ilişkin sözleşmenin 6502 sayılı TKHK'nın 3. maddesi anlamında bir tüketici işlemi olduğu, davacının somut olayda aracını kiraya vermiş olsa dahi TTK’nun 11. ve 12. maddeleri anlamında ticari işletme yürütmediği ve tacir olmadığı, görevli mahkemenin Tüketici Mahkemesi olduğu, mahkemece tarafların iddia ve savunmalarına göre davanın esasına girilerek sonucuna göre karar verilmesi gerekirken Ticaret Mahkemesi'nin görevli olduğu gerekçesi ile davanın görevsizlik nedeni ile usulden reddine karar verilmesi doğru görülmemiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarının kabulü ile hükmen BOZULMASINA, peşin alınan harcın istek halinde temyiz eden davacıya geri verilmesine 26.05.2015 gününde oybirliğiyle karar verildi.
