@@ -1,0 +1,10 @@
+12. Hukuk Dairesi 2015/3814 E. , 2015/14409 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki şikayetçi tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Şikayetçinin icra mahkemesine başvurarak, talimatla haczedilen... ... plaka sayılı araç üzerinde . Sulh Ceza Mahkemesinin 2013/1142 D.iş sayılı dosyasından verilen el koyma kararı bulunduğundan 5607 sayılı Kaçakçılıkla Mücadele Kanunu'nun 10 vd. maddeleri uyarınca haczin kaldırılması talebinde bulunduğu, mahkemece, ceza mahkemesince müsadereye karar verilmediği gerekçesi ile şikayetin reddine karar verildiği görülmüştür.
+.. İcra Dairesi'nin 2014/360 esas sayılı dosyasından yazılan 21.04.2014 tarihli talimat doğrultusunda, . İcra Müdürlüğü'nün 2014/32 talimat sayılı dosyası ile rehinli aracın muhafazaya alındığı ve 3. kişinin haczin kaldırılması istemiyle Malatya İcra Hukuk Mahkemesi'ne başvurduğu anlaşılmıştır.
+Rehnin paraya çevrilmesi yolu ile takipte haciz sözkonusu olmadığından, haczin kaldırılmasından anlaşılması gereken muhafazanın kaldırılması olup, muhafaza işlemi asıl icra dairesinin talimatı doğrultusunda yapıldığından, bu konudaki şikayeti inceleme yetkisi de İİK.nun 4. maddesi uyarınca asıl icra dairesinin bağlı olduğu İstanbul İcra Hukuk Mahkemesi'ne aittir.
+O halde mahkemece, yetkisizliğe ve dosyanın yetkili İstanbul İcra Hukuk Mahkemesi'ne gönderilmesine karar verilmesi gerekirken, şikayetin esasının incelenerek yazılı şekilde hüküm tesisi isabetsizdir.
+SONUÇ : Mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca re'sen (BOZULMASINA), bozma nedenine göre şikayetçinin temyiz itirazlarının bu aşamada incelenmesine yer olmadığına, peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 26/05/2015 gününde oybirliğiyle karar verildi.
