@@ -1,0 +1,25 @@
+18. Hukuk Dairesi 2015/6266 E. , 2015/8618 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Dava dilekçesinde, Kamulaştırma Yasasının 4650 Sayılı Yasayla değişik hükümleri uyarınca, ... Köyü 148 ada 8, 14 ve 50 parsel sayılı taşınmazların kamulaştırma bedelinin tespiti ve idare adına tescili istenilmiştir. Mahkemece davanın kabulüne karar verilmiş, hüküm davacı vekili ile davalı ... vekili tarafından temyiz edilmiştir.
+
+Y A R G I T A Y K A R A R I
+
+Temyiz istemlerinin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+1-Davacının temyizi yönünden;
+4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanunu'nun 14/3. maddesi uyarınca kamulaştırma davalarında paydaşlar arasında zorunlu dava arkadaşlığı yoktur.
+Temyize konu miktar her bir paydaş açısından karar tarihi itibariyle 1.890,00 TL.sını geçmemektedir.
+HUMK.nun 5219 sayılı Yasa ile değişik 427. maddesinin ikinci fıkrası uyarınca miktar veya değeri 1.890,00 TL.yı geçmeyen kararlar kesin olduğundan miktar yönünden temyiz dilekçesinin REDDİNE,
+2-Davalı ... vekilinin temyizi yönünden;
+Mahkemece bozma ilamına uyulmuş ise de, gereği tam olarak yerine getirilmemiştir.
+Şöyle ki;
+Mahkemece verilen ilk karar Dairemizce, bilirkişi kurulu raporunda yapılan hesaplamaların denetime olanak verecek şekilde, ürün adı, verim miktarı, toptan satış fiyatı, maliyeti, net geliri biçiminde bir çizelge halinde gösterilmesi gerekirken, münavebe hububat, bağ gösterilmek suretiyle ve hiçbir hesaplamaya dayanmayan bilirkişi kurulu raporu hükme esas alınmak suretiyle karar verilmesi nedeniyle bozulmuştur. Mahkemece bozmaya uyulduğuna göre, bozma gerekleri yerine getirilmeli ve bozma ilamında belirtilen hususları karşılar nitelikte bilirkişi raporu düzenlenmelidir.
+Hükme dayanak yapılan bilirkişi raporlarında dava konusu taşınmazların bir kısmının üzüm bağı, bir kısmının ise boş tarım arazisi niteliğinde olduğunun belirtildiği anlaşılmıştır.
+Kamulaştırma Yasası’nın 4650 Sayılı Yasayla değişik 11. maddesinin 1. fıkrasının arazilere ilişkin (f) bendinde taşınmaz malın kamulaştırma (dava) tarihindeki mevki ve şartlarına göre olduğu gibi kullanılması halinde getireceği net gelir üzerinden değerinin belirleneceği öngörülmektedir. Taşınmaz üzerinde taşınmaza kapama bahçe niteliği verebilecek yaşta ve sayıda bağ mevcut olması halinde bunların kaplayacağı alana göre kapama bağ olarak değerlendirilmesi gerekir. Buna göre dava konusu taşınmazların kaç metrekaresinin kapama bağ olduğu tespit edilerek, kapama bağ olan bölümlerinin bu niteliğine göre, kalan bölümün ise açık tarım arazisi olarak kabul edilip , bölgede sulu tarım arazilerinde ekilmesi mutad ürünlerin neler olduğu saptanıp , ürünlerin değerlendirme yılı (2009) itibariyle dekar başına ortalama verimi ve üretim giderleri ile kg başına ortalama satış fiyatını gösteren resmi veriler gıda, tarım ve hayvancılık ilçe müdürlüğünden getirtilerek bu verilere göre getireceği net gelirin hesaplanması ve kamulaştırma bedelinin saptanması gerektiğinin düşünülmemesi,
+Kabule göre ise;
+2-... 1. Bölümünün 19.12.2013 tarih ve 2013/817 sayılı kararında, kamulaştırma bedelinin tesbiti için açılan davada uzun süren bir yargılama sonunda, dava tarihi itibarıyla belirlenen bedele hükmedilmesinin Anayasanın 35. maddesinde güvence altına alınan mülkiyet hakkının ihlal edildiği kabul edilerek mal sahibine tazminat ödenmesi gerektiği belirtilmiştir.
+Yasa koyucu da, bu hak ihlalini dikkate alarak, 6459 sayılı Kanunun 6. maddesiyle 2942 sayılı Kanunun 10. maddesine eklenen fıkrada (yürürlük tarihi 30.04.2013) kamulaştırma bedelinin tesbiti için açılan davanın dört ay içinde sonuçlandırılmaması halinde, tespit edilen bedele bu sürenin bitiminden itibaren faiz uygulanmasına ilişkin düzenleme getirmiştir.
+Her ne kadar, getirilen bu faiz hükmü maddi hukuka ilişkin olup, aynı yasanın 29. maddesi gereğince yayımı tarihinden sonra açılacak davalara uygulanması gerekir ise de; 30.04.2013 tarihinden sonra açılacak davalar için yapılan bu düzenleme ile ...nin makul süreyi aşan yargılamanın hak ihlali oluşturduğuna ilişkin kararı birlikte değerlendirildiğinde, 30.04.2013 tarihinden önce açılmış ve henüz kesinleşmemiş kamulaştırma bedelinin tespiti ve tescili davalarında öngörülen dört aylık yargılama süresinin makul süre kabul edilerek, hakkaniyet gereğince taşınmaz malikinin zararının giderilmesi amacıyla dava tarihinden itibaren dört aylık sürenin bittiği tarihten, (bozma kararı ile hükmedilen kamulaştırma bedelinin değişmediği de dikkate alındığında) ilk karar tarihine kadar tespit edilen kamulaştırma bedeline faiz uygulanması gerekirken ikinci karar tarihine kadar yasal faiz uygulanmasına karar verilmiş olması
+Doğru görülmemiştir.
+Bu itibarla yukarıda açıklanan esaslar göz önünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA, temyiz peşin harçlarının istek halinde temyiz edenlere iadesine, 26.05.2015 gününde oybirliğiyle karar verildi.
