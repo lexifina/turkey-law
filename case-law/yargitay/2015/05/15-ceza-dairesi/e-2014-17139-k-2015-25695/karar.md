@@ -1,0 +1,12 @@
+15. Ceza Dairesi 2014/17139 E. , 2015/25695 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Mala zarar verme
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+Mala zarar verme suçu başkasının mülkiyetinde bulunan taşınır veya taşınmaz malın kısmen veya tamamen yıkılması, tahrip edilmesi, yok edilmesi, bozulması kullanılamaz hâle getirilmesi veya kirletilmesiyle oluşur. Bu bakımdan,söz konusu suç,seçimlik hareketli bir suçtur. Yıkma,yalnızca taşınmazlar için söz konusudur. Taşınmazın önceki kullanış biçimine uygun olarak bir daha kullanılamaz duruma getirilmesini ifade eder. Yok etme, suça konu şeyin maddî varlığını ortadan kaldırmaktır. Bozma,suça konu şeyin, amacına uygun olarak kullanılması olanağını ortadan kaldırmaktır. Kirletme, başkasının binasının duvarına yazı yazmak, resim yapmak, afiş ve ilân yapıştırmak şeklinde gerçekleştirilmektedir.
+Olay tarihinden dört gün önce müştekinin kendisine ait aracı kardeşi olan sanığa verdiği, olay tarihinde kardeşine sinirlenen sanığın aracı yakarak zarar verdiği, sanığın bu şekilde üzerine atılı suçu işlediğinin iddia edildiği olayda,
+a- Suç tarihi itibariyle kardeş oldukları görünen sanık ile müştekinin bu durumları nazara alınarak; 5237 sayılı TCK'nın 167/1-c maddesine göre, "aynı konutta beraber yaşayan kardeşlerden birinin zararına suçun işlenmesi halinde ilgili akraba hakkında ceza verilmeyeceği" hükmü ile aynı kanun maddesinin 2. fıkrasındaki; aynı konutta beraber yaşamayan kardeşlerden birinin zararına olarak bu suçun işlenmesi halinde ilgili akraba hakkında şikayet üzerine verilecek ceza yarısı oranında indirilir" hükmü de gözetilerek, sanık ve müştekinin aynı konutta birlikte yaşayıp yaşamadığı araştırılıp, sanık hakkında şahsi cezasızlık ve cezada indirim düzenleyen 5237 sayılı TCK'nın 167. maddesinin uygulanıp uygulanmayacağının tartışılmasından sonra sanığın hukuki durumunun tayin ve takdirinin gerektiği gözetilmeden eksik incelemeyle hüküm kurulması,
+b- Hükümden sonra, 28.06.2014 tarih ve 29044 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 6545 sayılı Kanun'un 65. maddesiyle 5237 sayılı TCK'nın 152/2-a maddesinde yapılan değişiklik nedeniyle sanığın hukuki durumunun yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, o yer Cumhuriyet savcısının ve sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, 26.05.2015 tarihinde oybirliğiyle karar verildi.
