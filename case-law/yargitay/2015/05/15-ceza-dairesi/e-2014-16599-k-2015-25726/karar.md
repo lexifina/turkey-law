@@ -1,0 +1,11 @@
+15. Ceza Dairesi 2014/16599 E. , 2015/25726 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Mala zarar verme
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+Mala zarar verme suçu başkasının mülkiyetinde bulunan taşınır veya taşınmaz malın kısmen veya tamamen yıkılması, tahrip edilmesi, yok edilmesi, bozulması kullanılamaz hâle getirilmesi veya kirletilmesiyle oluşur. Bu bakımdan, söz konusu suç, seçimlik hareketli bir suçtur. Yıkma, yalnızca taşınmazlar için söz konusudur. Taşınmazın önceki kullanış biçimine uygun olarak bir daha kullanılamaz duruma getirilmesini ifade eder. Yok etme, suça konu şeyin maddî varlığını ortadan kaldırmaktır. Bozma, suça konu şeyin, amacına uygun olarak kullanılması olanağını ortadan kaldırmaktır. Kirletme, başkasının binasının duvarına yazı yazmak, resim yapmak, afiş ve ilân yapıştırmak şeklinde gerçekleştirilmektedir.
+08/05/2005 tarihinde ... Stadyumunda ... Spor ile ... Spor arasında yapılan futbol müsabakası sonrasında çıkan olaylar neticesinde Yenişehir Stadyumunun soyunma odalarında lavabo, kapı, duş fıskiyesi, çöp kutusu, çeşitli cam ve koltukların kırılması ile ilgili başlatılan soruşturmada stadyumun Gençlik ve İl Spor Müdürlüğünün kullanımında olan kamu malı statüsünde olduğu, zararın konuk takım olan ... Spor Kulübünün yönetici, antrenör ve futbolcu kadrosunda bulunan şahıslar tarafından meydana getirildiğinin tespit edildiği, sanığın da ... Spor kulübü oyuncularından olup kamu malına zarar verdiği iddia edilen olayda,
+Sanık hakkında 20.05.2009 tarihinde 2006/280 Esas 2009/98 sayılı Karar ile verilen hükmün açıklanmasının geri bırakılmasına dair kararın, sanığın adresine yapılan tebligatın askerde olması nedeniyle usulüne uygun olmadığından, bu tebligat sonucu hüküm kesinleştirilerek sanığın denetim süresi içerisinde yeniden suç işlediği gerekçesi ile hükmün açıklanamayacağı gözetilmeden yazıl şekilde 16.01.2013 tarihli ek karar ile hüküm kurulması,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, 26.05.2015 tarihinde oybirliğiyle karar verildi.
