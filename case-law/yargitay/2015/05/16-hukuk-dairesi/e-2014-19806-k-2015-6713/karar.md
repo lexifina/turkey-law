@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2014/19806 E. , 2015/6713 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sonucu çalışma alanında bulunan 291 ada 5 parsel sayılı 247,03 metrekare yüzölçümündeki taşınmaz kazandırıcı zamanaşımı zilyetliği nedeniyle davalı ... adına tespit ve tescil edilmiştir. Davacı ..., kadastro sırasında kendi adına yazılan 291 ada 3 parsel sayılı taşınmazına ait duvarın davalıya ait 291 ada 5 parsel sayılı taşınmazda kaldığı iddiasına dayanarak dava açmıştır. Mahkemece yapılan yargılama sonunda davanın kabulü ile çekişmeli 291 ada 5 parsel sayılı taşınmazın fen bilirkişi tarafından hazırlanan 11.04.2014 tarihli raporda (A) harfiyle işaretli 1,60 metrekare yüzölçümündeki duvarın davacıya ait olduğunun tespiti ile bu bölümün 291 ada 3 parsel sayılı taşınmaz ile birleştirilmesine ve davacı adına tesciline, karar verilmiş; hüküm, davalı ... tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı bakiye temyiz karar harcının temyiz edenden alınmasına, 26.05.2015 gününde oybirliğiyle karar verildi.
