@@ -1,0 +1,11 @@
+12. Hukuk Dairesi 2015/4079 E. , 2015/14317 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki borçlu tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+Borçlu icra müdürlüğünden dosya kapak hesabının yapılmasını, faiz hesaplanırken değişen faiz oranlarının esas alınmasını talep etmiş, talebin reddedilmesi üzerine şikayet yoluyla icra mahkemesine başvurmuş, mahkemece Dairemiz bozma ilamı doğrultusunda bilirkişi raporu ile kapak hesabı yaptırıldıktan sonra, icra mahkemelerinin faiz uyarlama yetkisinin bulunmadığı gerekçesiyle şikayetin reddine karar verilmiş, karar borçlu tarafından değişen oranlarda faiz uygulanması gerektiği iddiasıyla temyiz edilmiştir.
+Genel haciz yoluyla ilamsız icra takibinde işleyecek faiz oranına itiraz, borca itiraz olup, İİK'nun 62. maddesi uyarınca ödeme emrinin tebliğinden itibaren yedi günlük sürede icra dairesine yapılmalıdır. Aksi halde talep edilen faiz oranı kesinleşir.
+Somut olayda, 7.800.-TL asıl alacağın takip tarihinden itibaren işleyecek %70 faizi ile tahsilinin istendiği, borçlunun icra dairesine itirazda bulunmadığı, talep edilen faiz oranının bu şekilde kesinleştiği görülmektedir.
+Mahkemece alınan 23/05/2014 tarihli bilirkişi raporu ile de yukarıda açıklanan ilkelere uygun olarak, takipten sonrasına %70 oran üzerinden faiz uygulanarak dosya kapak hesabının yapıldığı anlaşılmıştır.
+O halde, mahkemece, bu gerekçe ile borçlunun şikayetinin reddi gerekirken, olaya uygun düşmeyen yazılı gerekçeyle reddedilmesi isabetsiz ise de sonuçta istem reddedildiğinden sonucu doğru mahkeme kararının onanması cihetine gidilmiştir.
+SONUÇ :Borçlunun temyiz itirazlarının reddi ile sonucu doğru mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK'nun 438. maddeleri uyarınca (ONANMASINA), alınması gereken 27,70 TL temyiz harcından, evvelce alınan harç varsa mahsubu ile eksik harcın temyiz edenden tahsiline, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 26.05.2015 gününde oybirliğiyle karar verildi.
