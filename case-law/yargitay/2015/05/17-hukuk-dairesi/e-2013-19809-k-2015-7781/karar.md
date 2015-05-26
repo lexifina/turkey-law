@@ -1,0 +1,17 @@
+17. Hukuk Dairesi 2013/19809 E. , 2015/7781 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın reddine dair verilen hükmün süresi içinde davacılar vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+-K A R A R-
+Davacılar vekili, müvekkillerinin murisi ...'in, yolcu taşıma işinde kullanılan .... plaka sayılı araçta yolcu iken gerçekleşen tek taraflı kazada vefat ettiğini, aracın zorunlu koltuk ferdi kaza sigortasının yaptırılmadığını, bu nedenle davalının sorumlu olduğunu ileri sürerek fazlaya ilişkin hakları saklı kalmak kaydıyla 10.000 TL tazminatın temerrüt tarihinden itibaren işleyecek temerrüt faiziyle birlikte davalıdan tahsilini talep etmiştir.
+Davalı vekili, olayda 4925 Sayılı Taşıma Kanunu'na uygun bir taşıma olmadığından müvekkilinin sorumluluğunun bulunmadığını ileri sürerek davanın reddini savunmuştur.
+Mahkemece, iddia, savunma ve toplanan delillere göre; aracın arızi taşımada kullanılması, belli bir güzergahta taşıma yapılmaması nedeniyle 4925 Sayılı Taşıma Kanunu'na uygun bir taşımanın bulunmadığı gerekçesiyle davanın reddine karar verilmiş; hüküm, davacılar vekili tarafından temyiz edilmiştir.
+Dava, taşıma işinde kullanılan aracın zorunlu koltuk ferdi kaza sigortasının bulunmaması nedeniyle davalı ...'ndan bir miktar tazminatın tahsili istemine ilişkindir.
+Karayolu Yolcu Taşımacılığı Zorunlu Koltuk Ferdi Kaza Sigortası, yolculuğun başlangıcından bitişine kadar, otobüsün içinde veya dışında, otobüs hareket halinde iken veya değilken, yolculuk sırasında veya bekleme, duraklama ve mola yerlerinde karşılaşılabilecek her türlü kazalara karşı, sigortalılar (yolcular, sürücüler ve yardımcılar) yararına taşımacı tarafından yaptırılması zorunlu bir kaza (can) sigortası olup, kazanın oluşunda taşımacının yada sürücü ve
+
+yardımcılarının bir kusurları bulunmasa bile, ölümlerde sigorta poliçesinde yazılı tutarın tamamı, bir zarar (destekten yoksunluk) hesabı yapılmaksızın, ölen kişinin mirasçılarına eksiksiz ve kesintisiz olarak; yaralanmalarda beden gücü kayıp oranına göre zarar gören kişilere ödenir.
+Taşımacı, Yönetmelik hükümleri uyarınca “Zorunlu Koltuk Ferdi Kaza Sigortası” yaptırmamışsa, yolcular bir kazaya uğradıklarında, kendisinin veya eylemlerinden sorumlu olduğu sürücü ve yardımcılarının “bir kusurları bulunmasa bile” kaza tarihinde Koltuk Sigortaları için belirlenen limitler üzerinden tazminat ödemek zorundadır. Aynı şekilde zarar görenler, ...'na başvurma hakkına da sahiptir. Bunun için ortada kanuna uygun olarak gerçekleştirilen bir taşımanın bulunması gerekmekte olmayıp, ticari taşımanın varlığı yeterlidir.
+Somut olaya bakıldığında, kaza günü sürücü ...'ın okul öğrencilerini turnuva için ..... götürdüğü, yani taşıma işi yapıldığı ve aracın zorunlu koltuk ferdi kaza sigortasının yaptırılmadığı hususu sabittir. Aracın yetki belgesiz çalışması ya da o gün için arızi taşıma yapılması, taşımacının zorunlu koltuk ferdi kaza sigortası yaptırma zorunluluğunu ortadan kaldırmadığı gibi, sigortanın yapılmaması halinde davalı ...'nın sorumluluğunu da ortadan kaldırmaz.
+O halde mahkemece davanın kabulüne karar verilmesi gerekirken, yazılı olduğu şekilde hatalı gerekçe ile reddine karar verilmiş olması doğru görülmemiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle davacılar vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA, peşin alınan harcın istek halinde temyiz eden davacılara geri verilmesine 26.05.2015 günü oybirliğiyle karar verildi.
