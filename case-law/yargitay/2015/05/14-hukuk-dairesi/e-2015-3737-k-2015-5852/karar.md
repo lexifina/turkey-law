@@ -1,0 +1,7 @@
+14. Hukuk Dairesi 2015/3737 E. , 2015/5852 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı vekili tarafından, davalı aleyhine 19.02.2014 gününde verilen dilekçe ile satış vaadi sözleşmesinin iptali ve şerhin terkini, birleştirilen 2014/89 Esas sayılı dosya ile davacı ... tarafından davalı şirket aleyhine satış vaadi sözleşmesine dayalı tapu iptali ve tescil istenmesi üzerine yapılan muhakeme sonunda; asıl davanın reddine, birleştirilen davanın kabulüne dair verilen 02.10.2014 günlü hükmün Yargıtayca, duruşmalı olarak incelenmesi davacı-davalı vekili tarafından istenilmekle, tayin olunan 26.05.2015 günü için yapılan tebligat üzerine temyiz eden davacı-davalı vekili Av. ... ile karşı taraftan davalı-davacı vekili Av. ... geldiler. Açık duruşmaya başlandı. Süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra gelenlerin sözlü açıklamaları dinlendi. Duruşmanın bittiği bildirildi. İş karara bırakıldı. Bilahare dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+_K A R A R_
+Yapılan yargılamaya, toplanan delillere ve dosya içeriğine göre, mahkeme kararı ve dayandığı gerekçeler usul ve yasaya uygun bulunduğundan yerinde olmayan temyiz itirazlarının reddiyle hükmün ONANMASINA, 1.100 TL Yargıtay duruşma vekalet ücretinin davacı-davalıdan alınarak davalı-davacı ...'ya verilmesine, aşağıda yazılı onama harcının temyiz edene yükletilmesine, kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere, 26.05.2015 tarihinde oybirliği ile karar verildi.
