@@ -1,0 +1,9 @@
+12. Hukuk Dairesi 2015/3799 E. , 2015/14404 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki borçlu tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+Borçlunun İcra Hukuk Mahkemesi'ne başvurusunda; kıymet takdirine itirazın yanısıra meskeniyet şikayetinde de bulunduğu, anılan mahkemenin 2013/846-2014/179 sayılı ve 25.02.2014 tarihli kararında, kıymet takdirine itiraz yönünden mahkemenin yetkisizliğine, dosyanın yetkili İcra Hukuk Mahkemesine gönderilmesine, meskeniyet şikayeti yönünden ise, açılan davanın tefriki ile mahkemenin başka bir esasına kaydının yapılmasına karar verildiği, ... İcra Hukuk Mahkemesi'nce, kıymet takdirine itirazın reddi ile birlikte meskeniyet şikayeti yönünden de hüküm kurulduğu anlaşılmıştır.
+. İcra Hukuk Mahkemesi'nce sadece kıymet takdirine itiraz yönünden yetkisizlik kararı verilmiş olup, ... İcra Hukuk Mahkemesi'nce yetkisizlik kararı verilen konu (kıymet takdirine itiraz) dışına çıkılarak başka bir konuda da (meskeniyet şikayeti hakkında da) hüküm kurulması mümkün olmadığı gibi, usul ve yasaya da aykırıdır.
+O halde mahkemece, sadece kıymet takdirine itirazla ilgili karar verilmesi ile yetinilmesi gerekirken, yetkisizlik kararının kapsamı dışında kalan meskeniyet şikayeti hakkında da hüküm kurulması isabetsizdir.
+SONUÇ : Borçlunun temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 26.05.2015 gününde oybirliğiyle karar verildi.
