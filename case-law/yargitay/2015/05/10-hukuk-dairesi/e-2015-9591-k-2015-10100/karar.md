@@ -1,0 +1,17 @@
+10. Hukuk Dairesi 2015/9591 E. , 2015/10100 K.
+
+"İçtihat Metni"Mahkemesi :İş Mahkemesi
+
+Davacı, Hollanda ülkesinde çalışmağa başladığı 29.10.2002 tarihinin Türkiye’de sigorta başlangıcı olarak tespitini istemiştir.
+Mahkemece, davanın kabulü ile 29.10.2002 tarihinin Türkiye'de sigorta başlangıç tarihi olarak tespitine karar verilmiştir.
+Hükmün, davalı Kurum vekili tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+Dava, Türkiye Cumhuriyeti ile Hollanda Devleti arasındaki Sosyal Güvenlik Sözleşmesinin 29’uncu maddesi hükmü gereğince, Hollanda ülkesinde çalışmaya başlanılan 29.12.2002 tarihinin Türkiye’de sigorta başlangıcı olarak tespiti istemine ilişkindir.
+Anılan sözleşmenin 29’uncu maddesine uygun şekilde yurtdışı çalışmalarını gösterir çalışma belgeleri celbedilmeksizin, sigorta başlangıcına ilişkin mahkeme kabulü, eksik inceleme ve araştırmaya dayalıdır.
+Her ne kadar ... Başkonsolosluğu Çalışma ve Sosyal Güvenlik Ateşeliği yazısıyla, davacının 29.12.2002 tarihinden itibaren çalıştığı belirtilerek, Hollanda'da çalıştığı işyeri gösterilmiş ise de, anılan belgenin, davacının Ateşeliğe ibraz ettiği belgeler üzerine düzenlenmiş olması, Hollanda sigorta Merciine ait bulunmaması ve Hollanda yaşlılık sigorta rejimi bilgilerini içermemesi karşısında hükme esas alınamaz.
+Türkiye Cumhuriyeti ile Hollanda arasında imzalanan Sosyal Güvenlik Sözleşmesinin, konuya ilişkin 29’uncu maddesi hükmü, Malullük,Yaşlılık ve Ölüm sigortaları hakkındaki Türk mevzuatının uygulanmasında, sigortalı, Türkiye’de yaşlılık sigortasına tabi işe girmeden önce, Hollanda’da bir yaşlılık sigortasına tabi olmuşsa, bahis konusu Hollanda rejimine tabi olduğu (18 yaşın ikmal edilmesi şartı ile) ilk günün, Türk mevzuatına göre yaşlılık sigortasına tabi işe ilk defa girdiği gün olarak kabul edileceğini öngörmüştür.
+
+Şu halde, yapılması gereken iş; yukarıdaki açıklamalar çerçevesinde, öncelikle, davacıya ait Hollanda yaşlılık sigorta rejimine tabi sigortalılık sürelerini gösterir Hollanda Sigorta Mercii hizmet cetvelleri gibi ilgili kayıt ve belgeler davalı Kurum’dan usulünce celbedilerek, Hollanda yaşlılık rejimine ilk tabi olunan tarih belirlenmeli; Türkiye Cumhuriyeti ile Hollanda arasındaki Sosyal Güvenlik Sözleşmesinin sigorta başlangıcına dair 29’uncu madde hükmünün uygulanmasını gerektirecek nitelikte bir sigorta girişinin bulunması halinde, sigorta başlangıcına dair istem hakkında bir hüküm verilmelidir.
+Öte yandan; 11.09.2014 tarihli Mükerrer Resmi Gazetede yayımlanarak yürürlüğe giren 6552 sayılı Kanunun ile 3201 sayılı Kanunda yapılan değişiklerin ardından davalı Kurum tarafından çıkarılan 29.09.2014 tarih 2014/27 sayılı Genelge'de Hollanda yaşlılık sigorta rejimine giriş tarihinin Türkiye'de sigorta başlangıç tarihi olarak kabul edileceği belirtilmiş olduğundan; davacıya anılan Genelge kapsamında Kuruma başvurması için süre verilerek, uyuşmazlığın devam edip etmediği tespit edilerek, sonucuna göre bir karar verilmelidir.
+Mahkemece, bu maddi ve hukuki olgular gözönünde tutulmaksızın, eksik inceleme ve araştırmayla yazılı şekilde hüküm kurulması, usul ve yasaya aykırı olup, bozma nedenidir.
+O hâlde, davalı Kurum vekilinin bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ: Yukarıda açıklanan nedenlerle temyiz edilen hükmün BOZULMASINA, 26.05.2015 gününde oybirliğiyle karar verildi.
