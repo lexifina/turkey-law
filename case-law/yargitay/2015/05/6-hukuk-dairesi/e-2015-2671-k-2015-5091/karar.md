@@ -1,0 +1,12 @@
+6. Hukuk Dairesi 2015/2671 E. , 2015/5091 K.
+
+"İçtihat Metni"MAHKEMESİ : İstanbul Anadolu 12. Asliye Hukuk Mahkemesi
+TARİHİ : 23/10/2014
+NUMARASI : 2013/75-2014/532
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı kira bedelinin uyarlanması davasına dair kararın temyiz incelemesi duruşmalı olarak davalı ve davacı tarafından süresi içinde istenilmekle gün tayin edilerek taraflara gönderilen davetiyelerin tebliğ edilmesi üzerine belli günde davacı vekili Av. S.. A.. ve davalı vekili Av. A.. A.. geldiler. Hazır bulunanların sözlü beyanları dinlendikten sonra dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Dava, kira bedelinin uyarlanmasına ilişkindir.Mahkemece davanın reddine karar verilmiş, hüküm davacı tarafından duruşmalı olarak katılım yoluyla da davalı tarafından temyiz edilmiştir.
+1-Dosya kapsamına toplanan delilere hükmün dayandığı gerekçelere göre ,uyarlama şartlarının gerçekleşmediğine,bozma gereklerine uygun karar verilmiş olmasına göre davacı vekilinin temyiz itirazları yerinde değildir.
+2-Davalı vekilinin vekalet ücretine ilişkin temyizine gelince:
+Davacı vekili dava dilekçesinde halen 28.175 TL olan brüt kira bedelinin 01.08.2011 tarihinden itibaren 60.000 TL olarak uyarlanmasını istemiştir. Dava değeri yönünden dava dilekçesinde 28.175 TL ile uyarlanması istenilen 60.000 TL arasındaki aylık fark olan 31.825 TL'nin yıllık tutarı 381.900 TL üzerinden harç yatırılmıştır. Her ne kadar bozmadan önce mahkemece aylık kira 47.000 TL olarak uyarlanmış ise de bu karar Yargıtay 3. Hukuk Dairesinin bozma kararı ile ortadan kalkmıştır.O nedenle dava red edildiğinden davalı yararına dava dilekçesinde belirtilen aylık 28.175 TL ile uyarlanması istenilen 60.000 TL arasındaki farkın yıllık tutarı ve harca esas değer olan yıllık 381.900 TL üzerinden karar tarihindeki Avukatlık Asgari Ücret Tarifesine göre nispi vekalet ücretine hükmedilmesi gerekirken yazılı şekilde eksik vekalet ücretine hükmedilmesi doğru olmadığından hükmün bozulması gerekmiştir.
+SONUÇ:Yukarıda (2) No'lu bentte açıklanan nedenlerle temyiz itirazlarının kabulü ile 6100 sayılı HMK.ya 6217 Sayılı Kanunla eklenen geçici 3.madde hükmü gözetilerek HUMK.nın 428.maddesi uyarınca hükmün vekalet ücretine yönelik kısmının BOZULMASINA, Yargıtay duruşması için kendisini vekille temsil ettiren davalı yararına takdir olunan 1.100.-TL vekalet ücretinin davacıdan alınarak davalıya verilmesine, istek halinde peşin alınan temyiz harcının temyiz edene iadesine, 26/05/2015 tarihinde oybirliğiyle karar verildi.
