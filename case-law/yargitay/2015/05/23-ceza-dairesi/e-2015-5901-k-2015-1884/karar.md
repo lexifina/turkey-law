@@ -1,0 +1,9 @@
+23. Ceza Dairesi 2015/5901 E. , 2015/1884 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Nitelikli dolandırıcılık
+HÜKÜM : Beraat
+
+Dosya incelenerek gereği görüşülüp düşünüldü:
+Sanığın özürlü olmadığı halde özürlü olduğunu belirten sahte raporla 2022 sayılı Kanun kapsamında katılan kuruma başvurarak kamu kurumu zararına dolandırıcılığa teşebbüs suçunu işlediği iddia olunan somut olayda, sanığın sahte sağlık kurulu raporuyla 2022 sayılı Kanun kapsamında maaş almak amacıyla herhangi bir başvurusunun bulunmadığı, raporun tek başına ve doğrudan Sosyal Güvenlik Kurumu Başkanlığına gönderildiği, bu şekilde maaş başvuru talebi ile diğer belgeler eklenmeden mal müdürlüğü yerine doğrudan kuruma gönderilen rapora istinaden maaş bağlanamayacağının ilgili mevzuat ve kurumun yazısı ile sabit olduğu, ayrıca kurumun herhangi bir zararının da bulunmadığı, tüm bu hususlar dikkate alındığında nitelikli dolandırıcılık suçunun maddi ve manevi unsurlarının oluşmadığı gerekçelerine dayanan ve sanığın beraatine ilişkin olan mahkemenin kabulünde bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, katılan vekilinin yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA, 26/05/2015 tarihinde oybirliğiyle karar verildi.
