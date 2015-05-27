@@ -1,0 +1,11 @@
+4. Hukuk Dairesi 2015/6581 E. , 2015/6841 K.
+
+"İçtihat Metni"MAHKEMESİ : Sulh Hukuk Mahkemesi
+
+Davacı ... Müdürlüğü'ne izafeten ... İşletme Müdürlüğü vekili Avukat ... tarafından, davalılar ... ve diğeri aleyhine 06/01/2011 gününde verilen dilekçe ile maddi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kabulüne dair verilen 26/11/2014 günlü kararın Yargıtay’ca incelenmesi davalılar tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dava, haksız fiil nedeniyle uğranılan zararın tazmini istemine ilişkindir. Mahkemece davanın kabulüne karar verilmiş, hüküm davalılar tarafından temyiz edilmiştir.
+Davacı idarece, davalının Devlet ormanı sınırları içinde kalan yerde işgal ve faydalanma eylemi gerçekleştirdiği belirtilerek ağaçlandırma giderinin tazmini talep edilmiştir.
+Dosya arasındaki bilgi ve belgelerden; 23/06/2005 tarihinde tanzim edilen suç tutanağı uyarınca yapılan soruşturma sonucu, davalının orman içindeki boşluk alanı tarla olarak kullandığı iddiası ile davalı hakkında kamu davası açılmış, bilirkişi raporuna göre, arazi üzerinde ağaç ve fidan kesme ve sökme eylemleri olmadığı, orman boşluğunun kullanıldığı, eylemin işgal ve faydalanma olduğunun belirtildiği, Domaniç Sulh Ceza Mahkemesi tarafından yapılan yargılama sonucu eylem "işgal ve faydalanma" olarak değerlendirilerek mahkumiyete ve hürriyeti bağlayıcı cezanın ertelenmesine karar verildiği, kararın Yargıtay Ceza Dairesinde onanarak kesinleştiği anlaşılmıştır.
+Dava konusu edilen tazminat tutarı işgal edilen ve faydalanılan sahanın yeniden ağaçlandırılması için gerekli olan ağaçlandırma giderine ilişkindir.
+Şu durumda, dava konusu yerde davalı tarafından herhangi bir ağaç kesilmediği ve orman örtüsünün tahrip edilmediği anlaşıldığından ağaçlandırma gideri istemine ilişkin olan davanın reddi yerine kabulü doğru olmadığından kararın bozulması gerekmiştir.
+SONUÇ: Temyiz edilen kararın yukarıda açıklanan nedenlerle BOZULMASINA, bozma nedenine göre diğer temyiz itirazlarının incelenmesine yer olmadığına ve peşin alınan harcın istek halinde geri verilmesine 27/05/2015 gününde oybirliğiyle karar verildi.
