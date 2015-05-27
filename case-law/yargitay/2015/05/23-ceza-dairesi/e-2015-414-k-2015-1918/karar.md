@@ -1,0 +1,19 @@
+23. Ceza Dairesi 2015/414 E. , 2015/1918 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Nitelikli dolandırıcılık, özel belgede sahtecilik
+HÜKÜM : Beraat
+
+Dosya incelenerek gereği düşünüldü;
+....'nin temsilcisi olan ...'nün diğer sanıkları şirkette çalışmadıkları halde çalışıyor gibi gösterip sigortalı bildiriminde bulunarak kendisinin ve diğer sanıkların sigortalı işçi olarak kaydını yaptırdığı, kaydı yapılan bir kısım sanıkların ... ... Kurumu'ndan sağlık gideri yardımlarından faydalandıkları ve bu şekilde kamu kurumu olan ...... Kurumunu 4.660 TL zarara uğratmak suretiyle nitelikli dolandırıcılık ve özel belgede sahtecilik suçlarını işlediklerinin iddia edildiği olayda,
+1-Sanıklar ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ... ve ... hakkında nitelikli dolandırıcılık ve özel belgede sahtecilik suçlarından verilen beraat hükmüne yönelik temyiz itirazlarının incelenmesinde;
+
+Sanık ve tanık beyanları ile tüm dosya kapsamına göre, sanıkların fiilen söz konusu işyerinde çalıştıklarına dair tanık beyanları, işyerinin idari ve vergi mevzuatlarına uygun olarak kurulmuş bulunan gerçek bir işyeri olması, ...'na verilmiş bulunan işe giriş bildirgesinin sahte olmaması, sigorta primlerinin muntazaman ödenmiş olması nedenleriyle katılan kurumun zararından da bahsedilemeyeceği hususları nazara alındığında, sanıklara yüklenen suçların unsurlarının oluşmadığı anlaşıldığından, bu gerekçelere dayanan mahkemenin beraat kararında bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, o yer Cumhuriyet savcısı ve katılan vekilinin yerinde görülmeyen temyiz itirazlarının reddiyle, hükmün ONANMASINA,
+2-Sanıklar ..., ..., ..., ... ve ... hakkında nitelikli dolandırıcılık ve özel belgede sahtecilik suçlarından verilen beraat hükmüne yönelik temyiz itirazlarının incelenmesinde;
+Sanık ve tanık beyanları ile tüm dosya kapsamına göre, sanıkların fiilen söz konusu işyerinde çalıştıklarına dair tanık beyanları, işyerinin idari ve vergi mevzuatlarına uygun olarak kurulmuş bulunan gerçek bir işyeri olması, ...na verilmiş olan işe giriş bildirgesinin sahte olmaması, sigorta primlerinin muntazaman ödenmiş olması nedenleriyle katılan kurumun zararından da bahsedilemeyeceği hususları nazara alındığında, sanıklara yüklenen suçların unsurlarının oluşmadığı anlaşıldığından, bu gerekçelere dayanan mahkemenin beraat kararında bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, o yer Cumhuriyet savcısı, katılan vekili ve sanıklar müdafiinin yerinde görülmeyen diğer temyiz itirazlarının reddine, ancak;
+1136 sayılı Kanun'un 168. ve hüküm tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi'nin 13. maddesinin 5. fıkrası uyarınca, beraat eden ve kendisini vekille temsil ettiren sanıklar lehine maktu avukatlık ücretine hükmedilmesi gerektiğinin gözetilmemesi,
+Bozmayı gerektirmiş, sanıklar müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, ancak yeniden duruşma yapılmasını gerektirmeyen bu hususun aynı Kanun'un 322. maddesi uyarınca düzeltilmesi
+
+mümkün bulunduğundan, hüküm fıkrasına "Sanıklar ..., ..., ..., ... ve ...'nün kendilerini vekil ile temsil ettirdiği anlaşıldığından, hüküm tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi hükümlerine göre belirlenen 2.200 TL vekalet ücretinin hazineden alınarak sanıklara verilmesi" fıkrasının eklenmesi suretiyle hükmün DÜZELTİLEREK ONANMASINA, 27/05/2015 tarihinde oybirliğiyle karar verildi.
