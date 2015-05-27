@@ -1,0 +1,8 @@
+21. Ceza Dairesi 2015/196 E. , 2015/1378 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : Mahkumiyet
+
+Sanık hakkında, ...’nun kimlik bilgilerini kullanarak iki ayrı şirket kurduğu ve adına verilen ... Şubesine ait çek karnesinden 1 adet 20.02.2004 keşide tarihli olarak düzenleyip ciro ettiği çekin bilahare katılana ulaştığı iddiasıyla sahtecilik suçundan açılan kamu davasında, sanığın ...Ağır Ceza Mahkemesinin 2009/37 Esas ve 2009/97 Karar nolu dava dosyasında aynı eylem nedeniyle yargılanıp ceza aldığını savunması, dosyada mevcut karar örneklerinin incelenmesinden, .... Ağır Ceza Mahkemesinin 2005/121-2006/301 E.K (bozma sonrası 2009/37-97 E.K) sayılı dosyasının da benzer mahiyette olması karşısında, mükerrer cezalandırmanın önlenmesi bakımından; ... Ağır Ceza Mahkemesinin belirtilen dava dosyasına konu suçlardan Alanya ilinde gerçekleştirilen sahte çek tanzim etmek eylemine ilişkin iddianame ya da iddianameler ve bu dosyayı ilgilendiren diğer belgelerin denetime olanak sağlayacak şekilde onaylı birer suretlerinin dosyaya intikali sağlandıktan sonra belgelerin incelenerek bu davanın mükerrer olup olmadığı araştırılarak, sonucuna göre davanın mükerrer olması halinde sanık hakkında açılan davanın CMK'nun 223/7. maddesi gereğince öncelikle reddine karar verilmesi gerektiği gözetilmeden eksik soruşturma ile mahkumiyeti kararı verilmesi,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 27.05.2015 gününde oybirliği ile karar verildi.
