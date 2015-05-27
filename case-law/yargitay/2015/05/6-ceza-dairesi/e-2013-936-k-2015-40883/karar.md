@@ -1,0 +1,15 @@
+6. Ceza Dairesi 2013/936 E. , 2015/40883 K.
+
+"İçtihat Metni"MAHKEMESİ : Ağır Ceza Mahkemesi
+SUÇ : Yağma
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya görüşüldü:
+Yağma suçunun 5237 sayılı TCK’nın 149.maddesinin 1.fıkrasının (c) ve (h) bendlerine aykırı biçimde, birden fazla kişi tarafından birlikte geceleyin işlendiği, bu nedenle aynı Yasanın 61.maddesi uyarınca temel ceza belirlenirken bunların değerlendirilmesi ve alt sınır aşılarak ceza uygulaması yapılması gerekirken, yetersiz ve oluşa uygun düşmeyen gerekçe ile yazılı şekilde hüküm kurulması, 5237 sayılı TCK’nın 150/2.maddesindeki “malın değerinin azlığı” kavramının, 765 sayılı TCK’nın 522.maddesindeki “hafif” veya “pek hafif” ölçütleriyle her iki maddenin de cezadan indirim olanağı sağlaması dışında benzerliği bulunmadığı, “değerin azlığının” 5237 sayılı Yasaya özgü ayrı ve yeni bir kavram olduğu, Yasa koyucunun amacı ile suçun işleniş biçimi, olayın özelliği ve sanığın özgülenen kastı da gözetilmek suretiyle, daha çoğunu alma olanağı varken yalnızca gereksinimi kadar ve değer olarak da gerçekten az olan şeylerin alınması durumunda, yasal ve yeterli gerekçeleri de açıklanarak uygulanabileceği gözetilmeden, somut olayda koşulları bulunmadığı halde, 150/2. maddesinin düzenleniş amacının dışında yorumlar getirilerek cezadan indirim yapılması, karşı temyiz olmadığından ve sanık hakkında 5237 Sayılı TCK 168/3. maddesinin 31/3. maddesinden önce uygulanması suretiyle aynı kanunun 61. maddesine aykırı davranılmış ise de sonuç cezaya etkili olmayacağından bozma nedeni yapılmamıştır.
+
+Dosya içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve Hakimler Kurulunun takdirine göre; suçun sanık tarafından işlendiğini kabulde ve nitelendirmede usul ve yasaya aykırılık bulunmadığından diğer temyiz itirazları yerinde görülmemiştir.
+
+Ancak;
+
+TC. Anayasa’sının 90. maddesinin son fıkrası ve Avrupa İnsan Hakları Sözleşmesi’nin 6/3-c maddesi ışığında, 5271 sayılı CMK'nın 150, 234 ve 239. maddeleri ile 5320 sayılı Yasanın 13. maddesine dayanılarak hazırlanan, Ceza Muhakemesi Kanunu Gereğince Müdafi ve Vekillerin Görevlendirilmeleri ile Yapılacak Ödemelerin Usul ve Esaslarına İlişkin Yönetmeliğin 8. maddesi gereğince, baro tarafından görevlendirilen zorunlu savunmanının ücretinin sanıktan alınmasına hükmedilemeyeceği, bu ücretlerin ...Bakanlığı bütçesinde bu amaçla ayrılan ödenekten karşılanacağı gözetilmeden, yazılı şekilde zorunlu savunman ücretinin sanıktan alınmasına hükmedilmesi,
+
+Bozmayı gerektirmiş, sanık .... savunmanının temyiz itirazları bu bakımdan yerinde görülmüş olduğundan, hükmün açıklanan nedenle tebliğnameye aykırı olarak BOZULMASINA, bozma nedeni yeniden yargılama yapılmasını gerektirmediğinden 5320 sayılı Yasanın 8/1.maddesi yollamasıyla 1412 sayılı CMUK’nın 322.maddesinin verdiği yetkiye dayanılarak, hüküm fıkrasından “yargılama giderlerine ilişkin” bölüm çıkartılması suretiyle, diğer yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 27/05/2015 tarihinde oybirliği ile karar verildi.
