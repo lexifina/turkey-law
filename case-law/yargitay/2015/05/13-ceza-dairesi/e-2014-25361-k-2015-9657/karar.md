@@ -1,0 +1,11 @@
+13. Ceza Dairesi 2014/25361 E. , 2015/9657 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık, konut dokunulmazlığının ihlali
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Hırsızlık suçundan kurulan hükümde, sanığın eyleminin TCK’ nın 142/1-b maddesine uyduğu halde, yazılı şekilde TCK’nın 141/1. maddesi ile uygulama yapılmak suretiyle eksik ceza tayini, aleyhe temyiz bulunmadığından bozma nedeni yapılmamıştır. Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre; suçların sanık tarafından işlendiğini kabulde ve nitelendirmede usul ve yasaya aykırılık bulunmadığı anlaşılmış, diğer temyiz itirazları da yerinde görülmemiştir.
+Ancak;
+Sanık hakkında kurulan hükümlerde, tekerrüre esas alınan ... Ağır Ceza Mahkemesi’nin 08.12.2005 gün ve 2004/152 esas, 2005/255 karar sayılı ilamında hükümlülüğün birden fazla suçtan verilen cezalardan oluşması karşısında, en ağır cezayı içeren hükümlülüğün tekerrüre esas alınması gerektiğinin gözetilmemesi,
+Bozmayı gerektirmiş, sanık ...’un temyiz itirazı bu itibarla yerinde görülmüş olduğundan, hükümlerin açıklanan nedenlerle tebliğnameye aykırı olarak BOZULMASINA, bozma nedeni yeniden yargılama yapılmasını gerektirmediğinden, 5320 sayılı Yasanın 8/1. maddesi yollamasıyla 1412 sayılı CMUK' un 322. maddesinin verdiği yetkiye dayanılarak, hüküm fıkrasından “ 5237 sayılı TCK' nın 58. maddesinin uygulanmasına ” ilişkin bölümlerin çıkarılarak, hüküm fıkrasına “ Sanık ...’un ... Ağır Ceza Mahkemesi’nin 08.12.2005 gün ve 2004/152 esas, 2005/255 karar sayılı ilamında birden çok suçtan verilen hükümlülük kararı nedeniyle mükerrir olduğu anlaşıldığından; 5275 sayılı Yasanın 108/2. maddesi gereğince, anılan ilamda taammüden adam öldürmek suçundan TCK’ nın 81. maddesi gereğince verilen 15 yıl hapis cezasının dikkate alınarak, hakkında hükmolunan cezanın 5237 sayılı TCK'nın 58/6-7. maddesi uyarınca mükerrirlere özgü infaz rejimine göre çektirilmesine ve cezanın infazından sonra denetimli serbestlik tedbirinin uygulanmasına” cümlesinin eklenmesi suretiyle, eleştiri dışında diğer yönleri usul ve Yasaya uygun bulunan hükümlerin DÜZELTİLEREK ONANMASINA, 27/05/2015 gününde oybirliğiyle karar verildi.
