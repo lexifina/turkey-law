@@ -1,0 +1,10 @@
+2. Ceza Dairesi 2014/2415 E. , 2015/10918 K.
+
+"İçtihat Metni"Tebliğname No : 2 - 2012/255709
+MAHKEMESİ : Denizli Çocuk Mahkemesi
+TARİHİ : 16/05/2012
+NUMARASI : 2010/648 (E) ve 2012/541 (K)
+SUÇ : Hırsızlık, iş yeri dokunulmazlığının ihlali
+
+Dosya incelenerek gereği düşünüldü;
+Yapılan duruşmaya, toplanan delillere, gerekçeye, hakimin kanaat ve takdirine göre temyiz itirazları yerinde olmadığından reddiyle hükmün istem gibi ONANMASINA, 27/05/2015 gününde oybirliğiyle karar verildi.
