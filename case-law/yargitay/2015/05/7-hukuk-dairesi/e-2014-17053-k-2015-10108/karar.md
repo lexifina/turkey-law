@@ -1,0 +1,18 @@
+7. Hukuk Dairesi 2014/17053 E. , 2015/10108 K.
+
+"İçtihat Metni"Mahkemesi : İş Mahkemesi
+Dava Türü : Alacak
+
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davalı vekili tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+1- Dosyadaki yazılara, hükmün Dairemizce de benimsenmiş bulunan yasal ve hukuksal gerekçeleriyle dayandığı maddi delillere ve özellikle bu delillerin takdirinde bir isabetsizlik görülmemesine göre davalının aşağıdaki bendin kapsamı dışında kalan temyiz itirazlarının reddine,
+2- Davacı, davalı işyerinde 02.05.2008-11.10.2013 tarihleri saha destek işçisi olarak çalıştığını, fazla mesai ücretlerinin ödenmediğini bildirerek fazla mesai, hafta tatili ve genel tatil ücreti alacaklarının tahsilini talep etmiştir.
+Davalı, davanın reddini istemiştir.
+Mahkemece, davanın kısmen kabulüne karar verilmiştir.
+Taraflar arasındaki uyuşmazlık,davacının fazla mesai ücretine hak kazanıp kazanmadığı noktasında toplanmaktadır.
+4857 sayılı İş Kanununun 41. maddesinin ikinci fıkrası uyarınca, fazla çalışma saat ücreti, normal çalışma saat ücretinin yüzde elli fazlasıdır. İşçiye fazla çalışma yaptığı saatler için normal çalışma ücreti ödenmişse, sadece kalan yüzde elli kısmı ödenir.
+Fazla çalışma ücretinin son ücrete göre değil, ait olduğu dönem ücretiyle hesaplanması gerekir
+İşçinin normal çalışma ücretinin sözleşmelerle haftalık kırbeş saatin altında belirlenmesi halinde, işçinin bu süreden fazla, ancak kırkbeş saate kadar olan çalışmaları “fazla sürelerle çalışma” olarak adlandırılır (İş Kanunu, Md. 41/3). Bu şekilde fazla saatlerde çalışma halinde ücret, normal çalışma saat ücretinin yüzde yirmibeş fazlasıdır.
+Yine işçilerin gece çalışmaları günde yedibuçuk saati geçemez (İş Kanunu, Md. 69/3). Bu durum günlük çalışmanın, dolayısıyla fazla çalışmanın sınırını oluşturur. Gece çalışmaları yönünden, haftalık kırkbeş saat olan yasal çalışma sınırı aşılmamış olsa da günde yedibuçuk saati aşan çalışmalar için fazla çalışma ücreti ödenmelidir.
+Dosya kapsamında yer alan ve karara esas alınan bilirkişi raporu irdelendiğinde; işveren tarafından dosyaya sunulan işe giriş-çıkış kayıtlarına göre davacının günlük çalışma sürelerinin belirlendiği,günlük 9 saat çalışma ve 1 saat ara dinlenme dikkate alındığında 10 saati aşan sürelerin fazla çalışma olarak kabul edildiği ve raporun açıklama kısmında girişlerde 15-20 dakikaya kadar erken girişlerin, çıkışlarda ise 25 dakikaya kadar geç çıkışların nazara alınmayacağının belirtildiği anlaşılmaktadır.
+Öncelikle İş Kanunun açık düzenlemesi karşısında fazla çalışma değerlendirmesi haftalık bazda yapılmalıdır.Bu durumun istisnası gece çalışmalarıdır. Bilirkişi raporunda "...Haftalık hesaplama yapılması halinde hafta ortası maaş değişikliklerinin hesaba yansıtılmasında hatalar olabileceğinden..." şeklinde yasal karşılığı bulunmayan sebep ileri sürülerek günlük bazda değerlendirme yapılması ve fazla çalışma hesaplanması hatalıdır. Bilirkişi raporundaki giriş çıkış kayıtları incelendiğinde, bazı haftalarda çalışılan gün sayısının 4 gün olduğu ve hatta bazı haftalarda çalışılan gün sayısının 3 güne kadar inebildiği görülmüştür ki; bu tarihlerde haftalık çalışma 45 saatin altında kaldığı halde fazla mesai hasabı yapılarak hataya düşülmüştür. Yapılacak iş işe giriş-çıkış kayıtlarına göre davacının haftalık çalışma saati belirlenerek buna göre davacının fazla mesai yapıp yapmadığı belirlenmelidir. Mahkemece bu hususa dikkat edilmeksizin fazla mesai ücretinin hatalı şekilde hesaplanmış olması doğru olmayıp bozma nedenidir.
+SONUÇ: Temyiz olunan kararın yukarıda yazılı nedenle BOZULMASINA, peşin alınan temyiz harcının istek halinde davalıya iadesine, 27.05.2015 gününde oybirliği ile karar verildi.
