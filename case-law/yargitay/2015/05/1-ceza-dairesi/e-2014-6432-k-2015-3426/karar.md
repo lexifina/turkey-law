@@ -1,0 +1,11 @@
+1. Ceza Dairesi 2014/6432 E. , 2015/3426 K.
+
+"İçtihat Metni"Tebliğname No : 1 - 2013/400570
+MAHKEMESİ : Gebze 1. Ağır Ceza Mahkemesi
+TARİHİ VE NO : 24/10/2013, 2011/342 (E) ve 2013/298 (K)
+SUÇ : Kasten öldürmeye teşebbüs
+
+1-) Dosya kapsamına göre sanık ... hakkında TCK.nun 29. maddesi uyarınca yapılan uygulamada haksız tahrik oluşturan söz ve hareketlerin ulaştığı boyut gözönüne alındığında asgari düzeyde haksız tahrik indirimi yapılması gerekirken, verilen cezada 1/2 oranında indirim uygulanarak eksik ceza tayini, aleyhe temyiz bulunmadığından bozma nedeni yapılmamıştır.
+2-) Toplanan deliller karar yerinde incelenip, sanık ... mağdur ... yönelik öldürmeye teşebbüs suçunun sübutu kabul oluşa ve soruşturma sonuçlarına uygun şekilde suç niteliği tayin, eleştiri nedeni saklı kalmak üzere tahrike ve takdire ilışen cezayı azaltıcı sebeplerin nitelik ve derecesi takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre verilen hükümde eleştiri ve düzeltme nedenleri dışında isabetsizlik görülmemiş olduğundan, sanık müdafiinin suç niteliğine, lehe hükümlerin uygulanması gerektiğine yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle,
+Türkiye Cumhuriyeti Anayasası'nın 90. maddesi son fıkrası ve Avrupa İnsan Hakları Sözleşmesinin 6/3-c maddesi uyarınca, 5271 sayılı CMK'nun 150, 234 ve 239. maddeleri ile 5320 sayılı Yasanın 13. maddesine dayanılarak hazırlanan Ceza Muhakemesi Kanunu Gereğince Müdafii ve Vekillerin Görevlendirilmeleri ile Yapılacak Ödemelerin Usul ve Esaslarına İlişkin Yönetmeliğin 8. maddesi gereğince, baro tarafından görevlendirilen zorunlu müdafii ücretlerinin sanıktan alınmasına hükmedilemeyeceği, bu ücretlerin Adalet Bakanlığı bütçesinde bu amaçla ayrılan ödenekten karşılanacağı gözetilmeksizin, yazılı şekilde zorunlu müdafii ücretlerinin sanık ... tahsiline karar verilmesi yasaya aykırı ise de, bu husus yeniden yargılamayı gerektirmediğinden, hüküm fıkrasındaki " Sanık
+R.. B..'e CMK.nun 150 maddesi gereğince görevlendirilen müdafii ücreti 498 TL.," ibaresinin çıkarılarak yargılama gideri toplamı olan "1.656,40TL" ibaresinin "1.158,40TL" olarak değiştirilmesine karar verilmek suretiyle CMUK.nun 322. maddeye dayanılarak DÜZELTİLEN hükmün tebliğnamedeki düşünce gibi (ONANMASINA), 27/05/2015 gününde oybirliği ile karar verildi.
