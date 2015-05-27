@@ -1,0 +1,9 @@
+4. Hukuk Dairesi 2015/1078 E. , 2015/6845 K.
+
+"İçtihat Metni"MAHKEMESİ : Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalı ... aleyhine 01/03/2012 gününde verilen dilekçe ile maddi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın husumetten reddine dair verilen 27/11/2014 günlü kararın Yargıtay’ca incelenmesi davacı vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+1- Dosyadaki yazılara ve mahkemece uyulan bozma gereğince karar verilmiş olmasına göre davacının aşağıdaki bendin kapsamı dışında kalan temyiz itirazları reddedilmelidir.
+2- Davacının diğer temyiz itirazlarına gelince; dava, haksız el koyma nedeniyle maddi tazminat istemine ilişkindir. Mahkemece, davanın pasif husumet yokluğundan reddine karar verilmiş; hüküm, davacı tarafça temyiz edilmiştir.
+Davanın pasif husumet yokluğu nedeniyle reddine karar verildiği nazara alınarak, karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi'nin 7/2. maddesi uyarınca maktu vekalet ücretine hükmedilmesi gerektiği halde, nispi vekalet ücretine hükmedilmesi doğru görülmemiştir. Ancak vekalet ücreti açısından, verilen bu kararla ilgili yanılgının giderilmesi yeniden yargılama yapılmasını da gerektirmediğinden; kararın, HUMK’nun 438. maddesi uyarınca düzeltilerek onanması gerekmiştir.
+SONUÇ: Temyiz edilen kararın, yukarıda (2) nolu bentte gösterilen nedenlerle hüküm kısmının 5. fıkrasından “21.137,56” sayısının çıkarılarak; yerine “1.500,00” sayısının eklenmesine, davacının diğer temyiz itirazlarının (1) nolu bentte açıklanan nedenle reddine ve kararın düzeltilmiş bu biçiminin ONANMASINA ve peşin alınan harcın istek halinde geri verilmesine 27/05/2015 gününde oybirliğiyle karar verildi.
