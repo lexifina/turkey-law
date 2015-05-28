@@ -1,0 +1,6 @@
+8. Ceza Dairesi 2015/6316 E. , 2015/17810 K.
+
+"İçtihat Metni" Parada sahtecilik suçundan sanık ... hakkında 13.11.2008 tarihli verilen hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanmasına ve TCK.nun 197/1. madde ve fıkrası uyarınca hükümlülüğüne dair; Ağır Ceza Mahkemesi'nin 13.03.2014 gün ve 2014/24-58 esas-karar sayılı hükmün süresi içinde Yargıtay'ca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+Gereği görüşülüp düşünüldü:
+Hükmün açıklanmasıyla birlikte hükmün açıklanmasının geri bırakılmasına dair kararın bütün hüküm ve sonuçları ile ortadan kalkacağı gözetildiğinde emanette kayıtlı eşyaların akıbeti hakkında mahallinde bir karar verilmesi mümkün görülmüştür.
+Bozmaya uyularak; yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin soruşturma sonucunda oluşan inanç ve takdirine, suçların oluşumuna ve niteliğine uygun kabul ve uygulamasına, hukuka uygun, yasal ve yeterli olarak açıklanan gerekçeye göre sanık müdafiinin, suçun sabit olmadığına ve teşebbüse yönelik temyiz itirazları yerinde görülmediğinden reddiyle hükmün (ONANMASINA), 28.05.2015 gününde oybirliğiyle karar verildi.
