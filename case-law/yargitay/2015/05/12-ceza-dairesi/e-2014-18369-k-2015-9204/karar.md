@@ -1,0 +1,13 @@
+12. Ceza Dairesi 2014/18369 E. , 2015/9204 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : 2863 sayılı Kanuna aykırılık, İmar kirliliğine neden olma
+Hüküm : Her iki suçtan; Beraat
+
+2863 sayılı Kanuna aykırılık ve imar kirliliğine neden olma suçlarından sanığın beraatine ilişkin hüküm, katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+1- İmar kirliliğine neden olma suçundan sanığın beraatine ilişkin hükmün incelenmesinde;
+2863 sayılı Kanuna aykırılık suçundan zarar gördüğünden davaya katılmasına karar verilen ... adına hazine vekilinin, imar kirliliğine neden olma suçundan sanık hakkında tesis edilen hükmü temyiz etme hak ve yetkisi bulunmadığı anlaşılmakla, katılan vekilinin anılan suça yönelik temyiz isteminin 1412 sayılı CMUK'un 317. maddesi uyarınca isteme uygun olarak REDDİNE,
+2- 2863 sayılı Kanuna aykırılık suçundan sanığın beraatine ilişkin hükmün incelenmesine gelince;
+Katılan vekilinin diğer temyiz itirazlarının reddine, ancak;
+Sanığın, ... Koruma Kurulu'nun 25/12/1996 tarih ve 6387 sayılı kararı ile tescilli 3. derece arkeolojik sit alanı içerisinde yer alan ... Sitesi'ndeki bağımsız bölümünde, ... Belediyesince düzenlenen inşaat ruhsatı eki onaylı projesine aykırı olarak kapalı alanlar oluşturduğunun iddia olunduğu, sanığın aşamalardaki savunmalarında, suça konu müdahalelerin 2000 – 2001 yıllarında gerçekleştirildiğini beyan ettiği, dosya kapsamında mevcut bilirkişi raporunda kapalı alanların inşa edilme zamanının belirlenemediğinin belirtildiği anlaşılmakla; adı geçen site içerisinde bulunan sanığın kullanımındaki taşınmazın yapımına ilişkin belediyede ve yetkili Koruma Bölge Kurulu'nda mevcut tüm bilgi, belge, proje ve fotoğraflar getirtilip, olay yerinde önceki keşfe katılmayan inşaat mühendisi bilirkişi/bilirkişiler refakate alınmak suretiyle yeniden keşif yapılması, suça konu kapalı alan imalatlarında kullanılan malzemelerin cinsi, yıpranma durumu, renk solmaları, teknik olarak ilk inşa sürecinde ya da daha sonra yapılabilecek türden imalatlar olup olmadıkları dikkate alınıp, dosya kapsamı da değerlendirilerek yapım zamanlarının her türlü şüpheden uzak biçimde belirlenmesi ve sonucuna göre sanığın hukuki durumunun takdir ve tayini gerektiği gözetilmeksizin, eksik araştırma ve hatalı değerlendirme ile beraate dair hüküm tesisi,
+Kanuna aykırı olup, katılan vekilinin temyiz itirazları bu nedenle yerinde görüldüğünden, 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince beraate ilişkin hükmün isteme aykırı olarak BOZULMASINA, 28/05/2015 tarihinde oybirliğiyle karar verildi.
