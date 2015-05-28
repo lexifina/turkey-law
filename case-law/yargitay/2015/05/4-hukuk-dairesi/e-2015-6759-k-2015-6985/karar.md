@@ -1,0 +1,13 @@
+4. Hukuk Dairesi 2015/6759 E. , 2015/6985 K.
+
+"İçtihat Metni"MAHKEMESİ : Asliye Hukuk Mahkemesi
+
+Davacılar ... ve diğerleri vekili Avukat ... tarafından, davalılar ... ve diğeri aleyhine 03/11/2009 gününde verilen dilekçe ile tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın husumet nedeniyle reddine dair verilen 17/02/2015 günlü kararın Yargıtay’ca incelenmesi davacılar vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dava, doktor hatası nedeni ile uğranılan maddi ve manevi zararın ödetilmesi istemine ilişkindir. Yerel mahkemece istem reddedilmiş; karar davacılar tarafından temyiz edilmiştir.
+Davacılar, ... Devlet Hastanesi doktorları olan davalıların görevlerini ihmalleri nedeni ile murislerinin yaşamını yitirdiğini iddia ederek uğradıkları maddi ve manevi zararların ödetilmesi isteminde bulunmuşlardır.
+Davalılar davanın reddi gerektiğini savunmuşlardır.
+Mahkemece, benimsenen Adli Tıp Kurumu raporu uyarınca davalı doktorlara atfı kabil bir kusur bulunmadığından davanın reddine karar verilmiştir.
+Kamu görevlilerinin yetkilerini kullanırken veya görevlerini yaparken kişilere zarar vermesi ilgili kamu kurumunun hizmet kusurunu oluşturur. Bu durumda sorumlu, kamu görevlisinin emrinde çalışmakta olduğu kamu kurumu olup dava o kurum aleyhine açılmalıdır. (T.C. Anayasası 40/III, 129/V, 657 Sy. K.13, HGK 2011/4-592 E., 2012/25 K.) Bu konuda yasal düzenlemeler emredici hükümler içermektedir. Diğer yandan Sorumluluk Hukukunun temel ilkeleri açısından bakıldığında da bu şekilde düzenlemenin mevzuatta yer almış olması zarar görenin zararının karşılanması yönünde önemli bir teminattır.
+Davaya konu edilen olayda, davacıların murisinin acil servisine götürüldüğü ... Devlet Hastanesi'nde genel cerrah ve dahiliye uzmanı olan davalı doktorlar tarafından bizzat muayene edilmeyerek gereken müdahalenin zamanında yapılmamış olması nedeni ile yaşamını yitirdiği iddia edildiğine göre, Anayasa'nın 129/5. maddesi ile 657 sayılı Devlet Memurları Yasası'nın 13/1. maddesi gereğince adli yargı yerinde davalılara yönelik açılan davada kastı ve kusuru aranmaksızın husumet nedeni ile davanın reddine karar verilmesi gerekir.
+Mahkemece açıklanan yasal düzenleme gözetilerek, davalı doktorlar hakkındaki davanın husumet nedeniyle reddedilmesi gerekirken, işin esasının incelenmiş olması usul ve yasaya uygun düşmediğinden kararın bozulması gerekmiştir.
+SONUÇ: Temyiz olunan kararın yukarıda (2) sayılı bentte gösterilen nedenlerle BOZULMASINA, davacıların öteki temyiz itirazlarının incelenmesine yer olmadığına 28/05/2015 gününde oybirliğiyle karar verildi.
