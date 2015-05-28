@@ -1,0 +1,4 @@
+10. Hukuk Dairesi 2014/6701 E. , 2015/10426 K.
+
+"İçtihat Metni"Sosyal Güvenlik Kurumu Başkanlığı adına Av. ... ile 1 - .... adına Av. ..., 2 – ... Yönetim Tem. Tic. ve Ltd. Şti., 3 – ... adına Av. ..., İhbar Olunan: ... adına Av. ... aralarındaki dava hakkında ... 2. İş Mahkemesinden verilen 24.2.2013 günlü ve 2011/732 – 2013/802 sayılı hükmün, davalılardan .... vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Sigortalıya gelir bağlama kararında, 01.10.2010 tarihli kontrol muayene kaydının öngörülmesi karşısında, kontrol muayene kaydının sonucunda sürekli iş göremezlik derecesinde değişiklik olup olmadığı, değişiklik olması halinde değişikliğin ilk peşin sermaye değerli gelire etkisinin olup olmadığı davacı Kurum’dan araştırılarak, alınacak cevap eklendikten sonra incelenmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, 28.05.2015 gününde oybirliğiyle karar verildi.
