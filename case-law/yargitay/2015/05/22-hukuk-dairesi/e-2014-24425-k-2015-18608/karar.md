@@ -1,0 +1,28 @@
+22. Hukuk Dairesi 2014/24425 E. , 2015/18608 K.
+
+"İçtihat Metni"
+MAHKEMESİ :İş Mahkemesi
+
+DAVA : Davacı, kıdem, ihbar tazminatı, yıllık izin, ücret, asgri geçim indirimi, fazla mesai, hafta tatili ile ulusal bayram ve genel tatil ücreti alacaklarının ödetilmesine karar verilmesini istemiştir.
+Mahkeme, isteği kısmen hüküm altına almıştır.
+Hüküm süresi içinde davalı avukatı tarafından temyiz edilmiş olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten sonra dosya incelendi, gereği konuşulup düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+Davacı İsteminin Özeti:
+Davacı vekili, davacının, davalıya ait iş yerinde montaj elemanı olarak çalıştığını, iş sözleşmesinin işveren tarafından haklı sebep olmaksızın feshedildiğini belirterek, müvekkilinin ihbar ve kıdem tazminatı, ücret, asgari geçim indirimi, yıllık izin ücreti, fazla mesai, hafta tatili ve genel tatil ücreti alacaklarının tahsiline karar verilmesini istemiştir.
+Davalı Cevabının Özeti:
+Davalı vekili, davanın reddine karar verilmesi gerektiğini savunmuştur.
+Mahkeme Kararının Özeti:
+Mahkemece, istekler kısmen hüküm altına alınmıştır.
+Temyiz:
+Kararı davalı temyiz etmiştir.
+Gerekçe:
+1-Dosyadaki yazılara toplanan delillerle kararın dayandığı kanuni gerektirici sebeplere göre, davalının aşağıdaki bendin kapsamı dışında kalan temyiz itirazları yerinde değildir.
+2-Taraflar arasında işçiye ödenen aylık ücretin miktarı konusunda uyuşmazlık bulunmaktadır.
+4857 sayılı İş Kanunu'nun 32. maddenin ilk fıkrasında, genel anlamda ücret, bir kimseye bir iş karşılığında işveren veya üçüncü kişiler tarafından sağlanan ve para ile ödenen tutar olarak tanımlanmıştır.
+Kural olarak ücretin miktarı ve ekleri gibi konularda ispat yükü işçidedir. Ancak bu noktada, 4857 sayılı Kanun'un 8 ve 37. maddelerinin işverene bu konuda bazı yükümlülükler de göz ardı edilmemelidir. Bahsi geçen kurallar, İş sözleşmesinin taraflarının ispat yükümüne yardımcı nitelikte olduğu gibi, çalışma yaşamındaki kayıt dışılığı önlenmesi amacına da hizmet etmektedir. Bu yönde belgenin verilmiş olması ispat açısından işveren lehine olmakla birlikte, belgenin düzenlenerek işçiye verilmemiş oluşu, işçinin ücret, sigorta pirimi, çalışma şartları ve benzeri konularda kanuni güvencelerini zedeleyebilecek durumdadır. Çalışma belgesi ile ücret hesap pusulasının düzenlenerek işçiye verilmiş olması, iş yargısını ağırlıklı olarak meşgul eden, işe giriş tarihi, ücret, ücretin ekleri ve çalışma koşullarının belirlenmesi bakımından da önemli kolaylıklar sağlayacaktır. Bu bakımdan ücretin ispatı noktasında taraflar delillerinin değerlendirilmesi sırasında, işverence düzenlenmesi gereken bu tür belgelerin düzenlenmiş olup olmamasının da gözetilmesi gerekir.
+İş sözleşmesi veya ücret bordrolarında gösterilen ücretlerin gerçeği yansıtmadığı durumlarda gerçek ücretin tespiti önem kazanır. İşçinin kıdemi, meslek unvanı, fiilen yaptığı iş, işyerinin özellikleri ve emsal işçilere ödenen ücretler gibi hususlar dikkate alındığında imzalı bordrolarda yer alan ücretin gerçeği yansıtmadığı şüphesi ortaya çıktığında, bu konuda tanık beyanları gözetilmeli ve işçinin meslekte geçirdiği süre, işyerinde çalıştığı tarihler, meslek unvanı ve fiilen yaptığı iş bildirilerek ilgili işçi ve işveren kuruluşlarından emsal ücretin ne olabileceği araştırılmalıdır.
+Dosya içeriğine göre, davacı son ücretinin net 1.850,00 TL olduğunu iddia etmiş, davalı ise asgari ücretten düzenlenmiş imzasız bordrolar sunmuştur. Mahkemece asgari ücret ve iddia edilen ücrete göre seçenekli hesaplama yapan bilirkişi raporunun iddia rakamına dayanılarak yapılan hesaplamaya itibar edilmek suretiyle istekler karara bağlanmıştır. Emsal ücret araştırmasının ise bilirkişi raporundan sonra sonuçlandığı anlaşılmaktadır. Bu durumda dava konusu alacakların delil durumuna uygun olan emsal ücret araştırmasına göre hesaplatılması gerekir. Yazılı şekilde eksik inceleme ile karar verilmesi hatalı olup bozmayı gerektirmiştir.
+Sonuç:
+Temyiz olunan kararın, yukarıda yazılı sebepten dolayı BOZULMASINA, peşin alınan temyiz harcının istek halinde ilgiliye iadesine 28.05.2015 tarihinde oybirliğiyle karar verildi.
