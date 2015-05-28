@@ -1,0 +1,16 @@
+17. Hukuk Dairesi 2014/1234 E. , 2015/7943 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın reddine dair verilen hükmün süresi içinde davacı vekili tarafından temyiz edilmesi üzerine dosya incelendi gereği düşünüldü:
+-K A R A R-
+Davacı vekili, davalı tarafın zorunlu mali sorumluluk sigortacısı olduğu aracın sebep olduğu kazada müvekkilinin yaralandığını ve malul olduğunu açıklayıp fazlaya dair hakları saklı kalmak kaydı ile 1.000,00 TL maddi tazminatın tahsiline karar verilmesini talep etmiştir.
+Davalı vekili, müvekkili tarafından yapılan ödeme nedeni ile davacının karşılanmamış zararı bulunmadığını belirterek davanın reddine karar verilmesini talep etmiştir.
+Mahkemece, toplanan delillere ve benimsenen bilirkişi raporuna göre davalı ... şirketince yapılan ödeme sebebi ile davacının karşılanmamış zararı bulunmadığından açılan davanın reddine karar verilmiş; hüküm, davacı vekili tarafından temyiz edilmiştir.
+1-Dava, trafik kazasından kaynaklanan cismani zarar nedeniyle maddi tazminat istemine ilişkindir.
+“Cismani Zarar Halinde Lazım Gelen Zarar ve Ziyan” başlığı altında düzenlenen TBK'nın 46. maddesinde, bedensel zarara uğranılması nedeni ile talep edilebilecek zarar türleri belirtilmekte olup manevi tazminat da bu zarar türleri arasında yer almaktadır. Haksız fiil sonucu çalışma gücü kaybının olduğu iddiası ve buna yönelik bir talebinin bulunması halinde, zararın kapsamının belirlenmesi açısından maluliyetin varlığı ve oranının belirlenmesi gerekmektedir. Söz konusu belirlemenin ise... bölümleri gibi kuruluşların çalışma gücü kaybı olduğu iddia edilen kişide bulunan şikayetler dikkate alınarak oluşturulacak uzman doktor heyetinden, haksız fiilin gerçekleştiği tarihte yürürlükte olan Sosyal Sigortalar Sağlık İşlemleri Tüzüğü veya Çalışma Gücü ve Meslekte Kazanma
+
+Gücü Kaybı Oranı Tespit İşlemleri Yönetmeliği hükümleri dikkate alınarak yapılması gerekmektedir.
+Dava, trafik kazasından kaynaklanan işgücü kaybı tazminatı istemine ilişkindir. Mahkemece davacının kaza nedeniyle meydana gelen işgücü kaybı hususunda ............'ndan alınan raporu hükme esas alınmış ise de rapor kaza tarihinde yürürlükte bulunmayan sosyal sigortalar Sağlık işlemleri tüzüğüne göre düzenlenmiştir. Kaza, 21.10.2009 tarihinde gerçekleşmiş olup maluliyet oranının tespiti açısından Çalışma Gücü ve Meslekte Kazanma Gücü Kaybı Oranı Tespit İşlemleri Yönetmeliği yürürlüktedir. Davacının trafik kazası nedeniyle işgücü kaybı oranının kesin olarak belirlenmesi için kaza tarihinde yürürlükte bulunan Çalışma Gücü ve Meslekte Kazanma Gücü Kaybı Oranı Tespit İşlemleri Yönetmeliği'ne göre rapor alınarak sonucuna göre karar vermek gerekirken eksik inceleme ile yazılı şekilde hüküm kurulması isabetli bulunmamıştır.
+2-Bozma neden ve şekline göre davacı vekilinin sair temyiz itirazlarının şimdilik incelenmesine yer olmadığına dair karar vermek gerekmiştir.
+SONUÇ: Yukarıda 1 nolu bentte açıklanan nedenlerle davacı vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA, 2 nolu bentte açıklanan nedenlerle davacı vekilinin sair temyiz itirazlarının şimdilik incelenmesine yer olmadığına, peşin alınan harcın istek halinde temyiz eden davacıya geri verilmesine 28.5.2015 gününde oybirliğiyle karar verildi.
