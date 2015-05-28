@@ -1,0 +1,9 @@
+12. Hukuk Dairesi 2015/3931 E. , 2015/14611 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki alacaklı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+Alacaklı vekili tarafından bir adet bonoya dayalı olarak yapılan kambiyo senetlerine özgü haciz yoluyla takipte ödeme emrinin borçluya 09.04.2012 tarihinde tebliğ edildiği, borçlu icra mahkemesine yaptığı 24.07.2014 tarihli başvurusunda kambiyo şikayeti yanında zamanaşımı itirazı ile borca itirazda bulunduğu, mahkemece takibin iptaline karar verildiği görülmektedir.
+Borçlunun icra mahkemesine başvurusu İİK.nun 170/a madde kapsamında şikayet ile aynı yasanın 168/5.maddesi kapsamında itiraz olup, İİK'nun 168/3 ve 168/5 maddeleri gereğince 5 günlük süreye tabidir. Daha sonra borçlu yenileme emri tebliğ edilmesi ise ona yeni bir itiraz hakkı bahşetmez.
+Somut olayda borçluya gönderilen örnek 10 numaralı ödeme emri 09.04.2012 tarihinde tebliğ edilmiş, borçlu itiraz ve şikayetlerini süresinden sonra 24.07.2014 tarihinde bildirmiştir. Borçlunun şikayet dilekçesinde ödeme emri tebligatının usulsüz olarak yapıldığı yönünde bir iddiası da bulunmamaktadır. Bu durumda, istemin süre aşımı nedeni ile reddi gerekirken, işin esasının incelenerek şikayetin kabulüne karar verilmesi isabetsizdir.
+SONUÇ :Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK'nun 428. maddeleri uyarınca (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 28.05.2015 gününde oybirliğiyle karar verildi.
