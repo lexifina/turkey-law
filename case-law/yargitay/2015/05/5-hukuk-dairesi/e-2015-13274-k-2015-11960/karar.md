@@ -1,0 +1,9 @@
+5. Hukuk Dairesi 2015/13274 E. , 2015/11960 K.
+
+"İçtihat Metni"MAHKEMESİ : İstanbul 7. Asliye Hukuk Mahkemesi
+TARİHİ : 30/10/2014
+NUMARASI : 2011/501-2014/236
+
+01.04.2015 tarihinde kabul edilip, 11.04.2015 günlü Resmi Gazete'de yayımlanarak yürürlüğe giren 6644 sayılı Yasa'nın 2.maddesi ile 2797 sayılı Yargıtay Kanununun 60.maddesi başlığı ile birlikte değiştirilmiştir. Bu düzenlemeye göre, dosya kendisine gönderilen ilgili hukuk dairesi yapacağı ön inceleme sonucunda işbölümü bakımından kendisini görevli görmez ise, gerekçeleri ile birlikte dosyayı Hukuk İşbölümü İnceleme Kurulu'na gönderecektir.
+Bu durumda dosya içeriğine, ve temyizin kapsamına, uyuşmazlığın tapu kaydına ve mülkiyet hakkına dayalı ecrimisil istemine ilişkin bulunduğuna göre, temyiz inceleme görevi Yargıtay Kanununun 14.maddesi ve Başkanlar Kurulu kararı uyarınca Yargıtay 1. Hukuk Dairesi'ne aittir.
+Yukarıdaki yasal düzenleme de dikkate alındığında, dosyanın görevli Dairesi belirlenmek üzere Hukuk İşbölümü İnceleme Kurulu'na GÖNDERİLMESİNE, 28.05.2015 gününde oybirliğiyle karar verildi.
