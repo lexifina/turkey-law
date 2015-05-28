@@ -1,0 +1,10 @@
+4. Hukuk Dairesi 2015/6589 E. , 2015/6948 K.
+
+"İçtihat Metni"MAHKEMESİ : Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalılar ... ve diğerleri aleyhine 09/09/2013 gününde verilen dilekçe ile maddi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın dava şartı yokluğu nedeniyle reddine dair verilen 25/12/2014 günlü kararın Yargıtay’ca incelenmesi davacı vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dava, haksız fiil nedeniyle uğranılan maddi zararın ödetilmesi istemine ilişkindir. Mahkemece dava şartı yokluğu nedeniyle davanın reddine karar verilmiş; karar davacı tarafından temyiz olunmuştur.
+Davacı idare, davalıların murisinin tarlasındaki anızları yakarak yangının tarlanın yanındaki ağaçlandırma sahasına sirayet etmesi ile meydana gelen orman yangının da, idarenin zarara uğramasına neden olduğunu ileri sürerek uğradığı zararın ödetilmesi isteminde bulunmuştur.
+Mahkemece; yangın çıkan alanın ormanla ilgisinin olmadığı, ağaçlandırma sahasının sahibinin hazine olduğu,orman yönetiminin aktif dava ehliyetinin bulunmadığı benimsenerek dava reddedilmiştir.
+Dosya arasındaki bilgi ve belgelere göre dava konusu ağaçlandırma sahasının mülkiyeti hazineye aittir. Ağaçlandırma sahasına Karaman... Müdürlüğü'nce yapılan çalışmalar sonucunda fiilen orman vasfı kazandırılmıştır. Sonradan orman vasfı kazanmış ağaçlandırma sahalarının da tesisi, işletmesi, faydalanma ve korunmasına ilişkin haklar, ... İdaresine aittir. Mahkemece mülkiyet hazineye ait olduğundan davacı ... İdaresinin aktif dava ehliyeti olmadığına kararı verilmiş ise de davacı ... İdaresinin eldeki dava bakımından aktif dava ehliyeti mevcuttur. İşin esası incelenerek karar verilmesi gerekirken yukarıda açıklanan gerekçe ile davanın reddedilmiş olması usul ve yasaya aykırı olup bozmayı gerekmiştir.
+SONUÇ: Temyiz olunan kararın yukarıda gösterilen nedenle davacı yararına BOZULMASINA 28/05/2015 gününde oybirliğiyle karar verildi.
