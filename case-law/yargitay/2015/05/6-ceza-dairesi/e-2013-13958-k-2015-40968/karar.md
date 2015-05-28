@@ -1,0 +1,11 @@
+6. Ceza Dairesi 2013/13958 E. , 2015/40968 K.
+
+"İçtihat Metni"MAHKEMESİ : Ağır Ceza Mahkemesi
+SUÇ : Yağma
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya görüşüldü:
+I-Sanık .... hakkında kurulan hükmün temyiz incelemesinde;
+Beraat kararının gerekçesine yönelik bulunmayan sanık ... savunmanının temyiz isteminde, sanığın hukuki yararı olmadığından, adı geçen sanık savunmanının bu konudaki temyiz isteminin, 5320 sayılı Yasanın 8/1. Maddesi yollamasıyla 1412 sayılı CMUK.nun 317. maddesi uyarınca REDDİ,
+II-Sanıklar ... ve ... hakkında kurulan hükmün temyiz incelemesinde;
+Oluş ve dosya içeriğine göre; sanık ...'in, katılan tarafından işine son verilmesi üzerine, katılanın işyerinin önünde 2 el silahla ateş ettiği, katılanın kendisine müdahalede bulunduğu, sanık ...'ın katılana "polislere güvenme birdahakinde kafana sıkacam" diyerek tehdit ettiği, ertesi günü saat 14.00 sıralarında sanıkların katılana ait işyerine geldikleri, sanık ...'in "ya bu dükkanın anahtarını bana vereceksin, ya da seni öldüreceğim, beni işsiz bıraktın bu nedenle bana günde 300 TL" vereceksin diyerek tehdit ettiği, sanıkların ertesi günü yanlarında kimliği tespit edilemeyen başka şahıslarla tekrar işyerine gelip, katılana “300 TL ver” diyerek para istedikleri, katılanın 300 TL parasının olmadığını, 30 TL parasının bulunduğunu söylemesi üzerine, sanıkların zorla cebinden 30 TL alarak gittikleri, ayrıca sanık...'in 05.02.2010 günü katılanın kullandığı telefona "... son kez diyorum, ortalığı bulandırma, bak bu alemde seni bozarım, anam avradım olsun bozarım, benim bir işaretim yeter, ya sen gidersin, ya da ben, Allah kime verirse, canımı sıkma, senden haraç değil dükkanını alırım, canımı sıkma" şeklinde mesaj çekerek katılanı tehdit ettiğinin anlaşılması karşısında; sanıkların eylemlerinin bir bütün halinde yağma suçunu oluşturduğu gözetilmeden yazılı şekilde mahkumiyetlerine karar verilmesi,
+Bozmayı gerektirmiş, sanıklar... ve ... savunmanının temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün açıklanan nedenle isteme aykırı olarak BOZULMASINA, 5320 sayılı Yasanın 8/1. maddesi yollamasıyla 1412 sayılı CMUK.nun 326/son maddesi gereğince ceza süresi bakımından kazanılmış haklarının saklı tutulmasına, 28.05.2015 tarihinde oybirliği ile karar verildi.
