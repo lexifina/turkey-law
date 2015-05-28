@@ -1,0 +1,7 @@
+23. Hukuk Dairesi 2014/4298 E. , 2015/4011 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+1- Yargılama sırasında dava değerinin 14.160,00 TL olduğu belirlenmiş olup, bu miktar üzerinden hesaplanan 241,81 TL nispi temyiz karar harcı yatırılması gerekirken 137,00 TL olarak yatırıldığından eksik alınan 104,81 TL harcın temyiz eden davalı ... vekilince tamamlanması için gerekli işlemler yapılarak, sunulacak makbuzun eklenmesi,
+2- Gerekçeli kararın ve davalı vekilinin temyiz dilekçesinin tebliğ edildiği Av....'e davacı tarafından verilmiş bir vekaletnamenin dosya kapsamında bulunmadığı anlaşılmaktadır. Davacı vekili olarak vekaletnamesi bulunan ve Dairemizin 2015/3299 esasında kayıtlı temyiz incelemesine konu .... Asliye Hukuk Mahkemesi'nin 2013/245 esas ve 2013/554 karar sayılı dosyasında da davacı vekili olarak vekaletname sunan Av. ...'ın anılan dosyada davacı tarafından ....Noterliği'nin 08.12.2010 tarih ve 8357 yevmiye sayılı azilnamesi ile vekaletten azledildiği anlaşıldığından, davacı tarafından Av. ... adına düzenlenmiş vekaletnamenin adı geçen vekilden temini veya dosyaya vekaletname sunmuş olan Av. ...'ya gerekçeli kararın ve davalı vekilinin temyiz dilekçesinin tebliğ edilerek, temyiz süresi beklendikten sonra, temyiz edilmesi halinde gerekli işlemler de yapılarak gönderilmesi için dosyanın yerel mahkemesine geri çevrilmesi gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle,dosyanın yerel mahkemesine GERİ ÇEVRİLMESİNE, 28.05.2015 tarihinde oybirliğiyle karar verildi.
