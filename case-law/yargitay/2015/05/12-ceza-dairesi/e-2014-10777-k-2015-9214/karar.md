@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2014/10777 E. , 2015/9214 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm : TCK' nın 85/2, 53/6,63. maddeleri gereğince mahkumiyet
+
+Taksirle öldürme suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Ölen ...'ın baba adının "..." olmasına rağmen gerekçeli karar başlığına "..." olarak yazılması, mahallinde düzeltilebilir yazım hatası kabul edilmiştir.
+Sanık sürücü ...'in 08.11.2005 tarihinde saat 07:55 sıralarında yönetiminde bulunan araç ile yerleşim yeri dışında, 7 metre genişliğinde, bölünmemiş, hafif virajlı, eğimsiz, ıslak zeminli, asfalt kaplama yolda ...'dan ..'a hareket halinde iken, ... İlçesi ... Köyü mevkiine geldiği sırada aracın kontrolünü kaybederek yolun solundan çıkarak aracı devirip takla atıp durduğu olayda, araçta bulunan ...'ın öldüğü, ... ve ...'ın basit tıbbi müdahale ile giderilecek şekilde, ...'in hayati tehlikeye, organlarından birinin işlevini yitirmesine ve 3. derece kemik kırığına neden olacak şekilde, ...'nın hayati tehlikeye neden olacak şekilde, ...'nin ise 2. derece kemik kırığına neden olacak şekilde yaralandıkları ve sanığın tam kusurlu olduğu olayda, sanığın taksirinin yoğunluğu ve bir kişinin ölümü ile iki kişinin basit tıbbi müdahaleyle giderilebilir şekilde, üç kişinin de nitelikli şekilde yaralandığı gözetilerek, asgari hadden daha fazla uzaklaşılarak hak ve nasafete uygun bir ceza tayin edilmesi ile yargılama aşamasında kendisini vekil aracılığı ile temsil ettiren katılan ... yararına vekalet ücretine hükmolunması gerektiğinin gözetilmemesi, temyiz edenin sıfatına göre bozma sebebi yapılmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın beraatine karar verilmesi gerektiğine ilişkin temyiz itirazlarının reddiyle, hükmün isteme uygun olarak ONANMASINA, 28/05/2015 tarihinde oybirliğiyle karar verildi.
