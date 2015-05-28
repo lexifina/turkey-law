@@ -1,0 +1,10 @@
+15. Ceza Dairesi 2014/16305 E. , 2015/25948 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Mala zarar verme, kasten yaralama
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+Mala zarar verme suçu başkasının mülkiyetinde bulunan taşınır veya taşınmaz malın kısmen veya tamamen yıkılması, tahrip edilmesi, yok edilmesi, bozulması kullanılamaz hâle getirilmesi veya kirletilmesiyle oluşur. Bu bakımdan, söz konusu suç, seçimlik hareketli bir suçtur. Yıkma, yalnızca taşınmazlar için söz konusudur. Taşınmazın önceki kullanış biçimine uygun olarak bir daha kullanılamaz duruma getirilmesini ifade eder. Yok etme, suça konu şeyin maddî varlığını ortadan kaldırmaktır. Bozma,suça konu şeyin, amacına uygun olarak kullanılması olanağını ortadan kaldırmaktır. Kirletme, başkasının binasının duvarına yazı yazmak, resim yapmak, afiş ve ilân yapıştırmak şeklinde gerçekleştirilmektedir.
+Sanığın, suç tarihinde ailesiyle yaşadığı sorunlar nedeniyle sokak ortasında ulu orta küfür ettiği, öncelikle bu yönde kendisini uyaran müşteki ... ile tartışıp üzerinde bulunan bıçakla yaralamaya çalıştığı, ancak müştekinin kaçması sonucu eylemini gerçekleştiremediği, akabinde olaya müdahale eden müşteki ...'u bıçakla diğer müşteki...'i eliyle basit tıbbi müdahale ile giderilebilecek ölçüde kasten yaraladığı, daha sonra müşteki ...ın aracının lastiğini kesip tekme atmak suretiyle zarar verdiği, bu şekilde sanığın üzerine atılı mala zarar verme ve kasten yaralama suçlarını işlediğinin iddia edildiği olayda, sanık savunması, müşteki ifadesi, görgü tespit tutanağı, kesin doktor raporları ve tüm dosya kapsamına göre suçların sanık tarafından işlendiği sabit olmakla bu gerekçelere dayanan mahkemenin kabulünde bir isabetsizlik bulunmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın temyiz itirazlarının reddiyle hükümlerin ONANMASINA, 28.05.2015 tarihinde oy birliğiyle karar verildi.
