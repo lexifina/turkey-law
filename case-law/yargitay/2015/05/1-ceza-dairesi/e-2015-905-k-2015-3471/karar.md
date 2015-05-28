@@ -1,0 +1,12 @@
+1. Ceza Dairesi 2015/905 E. , 2015/3471 K.
+
+"İçtihat Metni"Tebliğname No : 1 - 2014/71489
+MAHKEMESİ : İstanbul 21. Ağır Ceza Mahkemesi
+TARİHİ VE NO : 16/01/2014, 2012/496 (E) ve 2014/13 (K)
+SUÇ : Kasten öldürme, 6136 sayılı Yasaya aykırılık
+
+1-) Sanık hakkında 6136 sayılı Yasaya aykırılık suçundan kurulan hükümde 600.TL adli para cezası yerine 500.TL şeklinde eksik ceza verilmesi karşı temyiz bulunmadığından bozma nedeni yapılmamıştır.
+2-) Toplanan deliller karar yerinde incelenip, sanık A.. G..'in, maktul B.. G..'i kasten öldürme ve 6136 sayılı Yasaya aykırılık suçlarının sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suçların niteliği tayin, cezaları azaltıcı sebebin bulunmadığı takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre verilen hükümlerde eleştiri ve düzeltme nedenleri dışında isabetsizlik görülmemiş olduğundan, sanık ve müdafiinin “haksız tahrike, takdiri indirime” vesaireye yönelen ve yerinde görülmeyen sair temyiz itirazlarının reddine;
+Ancak;
+Türkiye Cumhuriyeti Anayasası'nın 90.maddesinin son fıkrası ve Avrupa İnsan Hakları Sözleşmesinin 6/3-c. maddesi uyarınca, 5271 sayılı CMK’nun 150, 234 ve 239. maddeleri ile 5320 sayılı Kanunun 13.maddesine dayanılarak hazırlanan
+Ceza Muhakemesi Kanunu Gereğince Müdafii ve Vekillerin Görevlendirilmeleri ile Yapılacak Ödemelerin Usul ve Esaslarına İlişkin Yönetmeliğin 8.maddesi gereğince, baro tarafından görevlendirilen zorunlu müdafii ve vekil ücretlerinin sanıklardan alınmasına hükmedilemeyeceği, bu ücretlerin Adalet Bakanlığı bütçesinde bu amaçla ayrılan ödenekten karşılanacağı gözetilmeksizin, yazılı şekilde Baro tarafından görevlendirilen zorunlu müdafii ve vekil ücretlerinin tahsiline karar verilmesi yasaya aykırı ise de, bu husus yeniden yargılamayı gerektirmediğinden, yargılama giderleri ile ilgili bölümde yer alan “sanığa baro tarafından görevlendirilen baro müdafiilerine ödenen/ödenecek olan soruşturma aşaması için 172, mahkeme aşaması için 561.TL ve ayrıca müdahile mahkeme aşaması için baroca görevlendirilen vekiline ödenen/ödenecek olan 561.TL ücreti vekalet” şeklindeki kısmın hüküm fıkrasından çıkartılmasına ve yargılama giderleri toplamının "1500,30.TL" olarak değiştirilmesine karar verilmek suretiyle 1412 sayılı CMUK'nun 322.maddesinin verdiği yetkiye dayanılarak DÜZELTİLEN, kasten öldürme suçu yönünden re'sen de temyize tabi olan hükümlerin tebliğnamedeki düşünce gibi ONANMASINA, 28.05.2015 tarihinde oybirliğiyle karar verildi.
