@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2014/14280 E. , 2015/9225 K.
+
+"İçtihat Metni"Mahkemesi :Sulh Ceza Mahkemesi
+Suç : Trafik güvenliğini tehlikeye sokma
+Hüküm : TCK'nın 179/3 delaletiyle 179/2, 53, 58/6. maddeleri gereğince mahkumiyet
+
+Trafik güvenliğini tehlikeye sokma suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın bir nedene dayanmayan temyiz itirazlarının reddine, ancak;
+Hükümde, sanığın sabıka kaydındaki mahkûmiyetlerden hangisinin tekerrüre esas alındığının belirtilmesi gerektiği halde, sanık hakkında birden fazla mahkumiyet hükmü içeren ilamlardan söz edilerek ve her ikisinin de tekerrüre esas alınması suretiyle hüküm kurulması,
+Kanuna aykırı olup, hükmün bu nedenlerle 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılamayı gerektirmeyen bu konuda, aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, sanığın, ... Asliye Ceza mahkemesince 03.12.2010 tarih, 2007/103 esas, 2010/451 karar sayılı ilamı ile hırsızlık suçundan verilen 1 yıl 11 ay 10 gün hapis cezasını içerir ilamın sonuçları açısından sanık bakımından en ağır cezayı içerdiği ve tekerrüre esas alınması gerektiği sonucuna varılarak, hükmün D bendinin hükümden çıkarılıp “sanık hakkında ...Asliye Ceza mahkemesince 03.12.2010 tarih, 2007/103 esas, 2010/451 karar sayılı ilamı ile hırsızlık suçundan verilen 1 yıl 11 ay 10 gün hapis cezasını ilişkin ilamın tekerrüre esas olduğu anlaşılmakla, TCK'nın 58/6. maddesi gereğince sanığın cezasının mükerrirlere özgü infaz rejimine göre çektirilmesine ve cezanın infazından sonra denetimli serbestlik tedbiri uygulanmasına” cümlesinin eklenmesi ve hükümdeki diğer hususların aynen bırakılması suretiyle, sair yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 28/05/2015 tarihinde oybirliğiyle karar verildi.
