@@ -1,0 +1,6 @@
+23. Hukuk Dairesi 2014/5922 E. , 2015/4043 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi (Ticaret Mahkemesi Sıfatıyla)
+
+İİK'nın dava tarihinden önce 01.07.2012 tarihinde yürürlüğe giren 6103 sayılı Kanun ile değişik 179/a- 2. maddesi “Kayyımın atanmasına ilişkin karar, kayyımın mahkemece belirlenmiş görevleri ve temsil yetkisi ile bunların sınırları ve iflâsın ertelenmesine ilişkin talep 166'ncı maddenin ikinci fıkrasındaki usul ile mahkeme tarafından ilân ve ticaret siciline tescil ettirilir.” hükmünü içermektedir. Mahkemece 04.09.2013 tarihli tensip kararının 5 no'lu bendi ile erteleme talebinin İİK'nın 166. maddesinde görülen usulle ilanına karar verilmiş olup, dosyada Ticaret Sicil Gazetesi ve mahhali gazete örneği bulunmasına rağmen tirajı ellibinin (50.000) üzerinde olan ve yurt düzeyinde dağıtımı yapılan gazetede ilan edildiğine ilişkin gazete nüshasına rastlanmamıştır. Anılan ilanın yapıldığına ilişkin gazete nüshasının varsa dosya içine konulması, ilan yapılmamış ise eksik ilanın yapılarak, ilana ilişkin gazete örneğinin dosya içerisine konulması,için dosyanın yerel mahkemesine geri çevrilmesi gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenle, elektronik ortamda gönderilen dava dosyasının yerel mahkemesine GERİ ÇEVRİLMESİNE, 28.05.2015 tarihinde oybirliğiyle karar verildi.
