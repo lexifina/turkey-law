@@ -1,0 +1,12 @@
+13. Hukuk Dairesi 2015/1003 E. , 2015/17249 K.
+
+"İçtihat Metni"MAHKEMESİ :Tüketici Mahkemesi
+
+Taraflar arasındaki alacak davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın reddine yönelik olarak verilen hükmün süresi içinde davacı avukatınca temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+KARAR
+Davacı, 30.12.2002 tarihli "..Satış Sözleşmesi" ile davalıdan .. ilçesi 189 ada ,,parselde yapılacak olan A-4 Blok, .. numaralı daireyi satın aldığını, davalı tarafından verilen ilanlarda, satış maketlerinde ve planlarda basketbol sahaları, tenis sahaları, çocuk oyun alanları, büfe, çocuk kulübü, personel yeri, otoparklar, yüzme havuzları, jimnastik salonu, kafe ve diğer peyzaj ve sosyal alanların etrafı çevrili site içinde gösterildiğini, ancak yapılan araştırma sonucunda da bu sosyal tesislerin kamuya ait arazı içerisinde bulunduğunun anlaşıldığını, sözleşmenin gereği gibi ifa edilmediğini, bu durumun eksik ve ayıplı işler kapsamında değerlendirilmesi gerekliğini, açıklanan nedenle konutunun değer kaybettiğini ileri sürerek, fazlaya ilişkin hakları saklı kalmak kaydıyla şimdilik 20.000,00-TL bedel indirimi (değer kaybı) ve tazminatın davalıdan tahsiline karar verilmesini istemiştir.
+Davalı, davanın reddini dilemiştir.
+Mahkemece, davanın reddine karar verilmiş; hüküm, davacı tarafından temyiz edilmiştir.
+1-Mahkemece, davacının 4077 Sayılı Yasada düzenlenmiş olan 30 günlük açık ayıp ihbarı süresi içerisinde ihbarda bulunmadığı ayrıca taşınmazın davacı tarafından satın alınmasından itibaren 5 yıllık zamanaşımı süresinin de dolduğu gerekçesi ile davanın reddine karar verilmiştir. Mahkemecc, bu şekilde kararın gerekçe bölümünde davanın hem esastan hem de usulden red sebepleri açıklanmış, nüküm kısmında ise, sadece davanın reddi denilmiştir. Bir davada usul yönünden red sebepleri var ise, davanın usulden reddine karar verilmekle yetinilmesi gerekir. Davanın hem usulden hem de esastan reddine karar verilmesi mümkün değildir. Açıklanan nedenlerle, verilen karar usul ve yasaya aykırı olup, bozmayı gerektirir.
+2-Bozma nedenine göre davacının sair temyiz itirazlarının incelenmesine gerek görülmemiştir.
+SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle temyiz edilen hükmün davacı yararına BOZULMASINA, (2) nolu bentte açıklanan nedenlerle davacının sair temyiz itirazlarının incelenmesine yer olmadığına, peşin alınan 25,20 TL harcın istek halinde iadesine, 28/05/2015 gününde oybirliğiyle karar verildi.
