@@ -1,0 +1,4 @@
+10. Hukuk Dairesi 2015/6453 E. , 2015/10432 K.
+
+"İçtihat Metni"... adına Av. ... ile SGK Başkanlığı adına Av. ... arasındaki dava hakkında ... 2. İş Mahkemesinden verilen 15.01.2015 günlü ve 2014/78-2015/64 karar sayılı hükmün, tarafların vekillerince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Davacının 13.11.2012 tarihli yurtdışı borçlanma talep dilekçesi ve ... 2. İş Mahkemesinin 29.05.2014 tarih ve 2014/78 E. Sayılı yazısına istinaden davacı adına tahakkuk ettirilen borçlanma bedelinin ödenip ödenmediği, ödeme olması halinde ilgili bilgi ve belgeler ile davacının yeni tarihli yurtiçi sigortalılığını gösterir hizmet cetveli celbedilip, dosyaya eklendikten sonra iadesi için dosyanın mahalline GERİ ÇEVRİLMESİNE, temyiz itirazlarının bu noksanlıklar giderilip dosya geldikten sonra incelenmesine, 28.05.2015 gününde oybirliğiyle karar verildi.
