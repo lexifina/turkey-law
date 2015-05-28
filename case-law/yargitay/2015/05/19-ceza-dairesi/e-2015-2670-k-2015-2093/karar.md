@@ -1,0 +1,7 @@
+19. Ceza Dairesi 2015/2670 E. , 2015/2093 K.
+
+"İçtihat Metni"
+Ödeme şartını ihlal suçundan sanık ...'in, 2004 sayılı İcra ve İflas Kanunu’nun 340. maddesi gereğince 3 aya kadar tazyik hapsi ile cezalandırılmasına dair İcra Ceza Mahkemesinin 18/09/2014 tarihli ve 2014/541 esas, 2014/567 sayılı kararı aleyhine Yüksek Adalet Bakanlığının 18/02/2015 gün ve 12959 sayılı kanun yararına bozma istemini içeren yazısı ekindeki dava dosyası Yargıtay Cumhuriyet Başsavcılığının 06/03/2015 gün ve KYB.2015-73114 sayılı ihbarnamesi ile daireye verilmekle okundu.
+Anılan ihbarnamede;
+İcra Ceza Mahkemesince, sanık adına çıkarılan duruşmaya çağrı kağıdının sanığın mernis adresine Tebligat Kanunu’nun 21.maddesi uyarınca tebliğ edildiği anlaşılmış ise de, dosyada mevcut Melikgazi Askerlik Şubesinin 29/12/2014 tarihli yazısından sanığın tebligat tarihi itibariyle askerlik vazifesini ifa ettiği anlaşılmakla sanığın savunma hakkının kısıtlanması suretiyle karar tesisinde isabet görülmediği gerekçesiyle 5271 Sayılı Ceza Muhakemesi Kanunu’nun 309.maddesi uyarınca anılan kararın kanun yararına bozulması isteminde bulunulmakla gereği görüşülüp düşünüldü;
+Yargıtay Cumhuriyet Başsavcılığının kanun yararına bozma istemine dayanan ihbarname içeriği yerinde görüldüğünden, Kayseri 2. İcra Ceza Mahkemesinin 18/09/2014 tarihli ve 2014/541 esas, 2014/567 karar sayılı kararının CMK’nın 309/4. maddesi uyarınca BOZULMASINA, müteakip işlemlerin mahallinde mahkemesince yapılmasına, 28.05.2015 tarihinde oybirliğiyle karar verildi.
