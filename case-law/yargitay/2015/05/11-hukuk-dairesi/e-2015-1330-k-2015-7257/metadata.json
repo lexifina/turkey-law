@@ -1,0 +1,15 @@
+{
+  "court": "Yargıtay",
+  "chamber": "11. Hukuk Dairesi",
+  "chamber_as_listed": "11. Hukuk Dairesi",
+  "esas_no": "2015/1330",
+  "karar_no": "2015/7257",
+  "decision_date": "2015-05-29",
+  "source_system": "Yargıtay Karar Arama",
+  "source_url": "https://karararama.yargitay.gov.tr/getDokuman?id=170694500",
+  "source_id": "170694500",
+  "source_sha256": "e865dbb567f779f05efa3f203c4fd0ef0ad4a2c889a75917f4126ceeb23f4440",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row yargitay:170694500)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published by the Yargıtay (names replaced by \"...\")"
+}
