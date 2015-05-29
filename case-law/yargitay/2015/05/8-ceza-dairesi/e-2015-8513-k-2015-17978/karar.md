@@ -1,0 +1,6 @@
+8. Ceza Dairesi 2015/8513 E. , 2015/17978 K.
+
+"İçtihat Metni" Suçu ve suçluyu övme suçundan sanık ... 'ın yapılan yargılaması sonunda; hükümlülüğüne dair Sulh Ceza Mahkemesinden verilen 31.10.2013 gün ve 2013/372 esas, 2013/432 sayılı kararın temyiz incelemesi sonunda; Dairemizce verilen 17.02.2015 gün ve 2014/34461 esas 2015/9626 sayılı kararda maddi hata yapıldığından bahisle iş bu hatanın düzeltilmesine yönelik Yargıtay Cumhuriyet Başsavcılığının 16.04.2015 gün ve MHD. 8-2014/8310 sayılı talebi üzerine dosya yeniden ince- lendi:
+Gereği görüşülüp düşünüldü:
+Dairemizin 17.02.2015 tarih ve 2014/34461 esas, 2015/9626 karar sayılı bozma kararına karşı Yargıtay Cumhuriyet Başsavcılığınca 16.04.2015 tarihli yazı ile maddi hatanın düzeltilmesi talebinde bulunulması üzerine dosya incelendi:
+Dairemizin 17/02/2015 tarih ve 2014/34461 esas, 2015/9626 karar sayılı ilamının başlığında yerel mahkeme karar tarihinin yer aldığı bölümdeki “31.05.2013” ibaresi çıkarılarak yerine, ''31.10.2013'' ibaresinin yazılması suretiyle, 5320 sayılı Kanunun 5560 sayılı Kanunla değişik 8/1. madde ve fıkrası uyarınca maddi hatanın düzeltil- mesine, ilamdaki diğer hususların aynen korunmasına, dosyanın mahalline gönderilmesi için Yargıtay Cumhuriyet Başsavcılığına (TEVDİİNE), 29.05.2015 gününde oybirliğiyle karar verildi.
