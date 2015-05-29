@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2014/7007 E. , 2015/9272 K.
+
+"İçtihat Metni"Mahkemesi:Asliye Ceza Mahkemesi
+Suç : 2863 sayılı Kanuna aykırılık
+Hüküm : 2863 sayılı Kanunun 65/a, TCK'nın 62, 52/2, 51/1-3.maddeleri gereğince mahkumiyet
+
+2863 sayılı Kanuna aykırılık suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+... Yüksek Kurulu'nun 24/01/1964 tarih ve 2322 sayılı kararı ile korunması gerekli taşınmaz kültür varlığı olarak tescilli, ... Varlıklarını Koruma Bölge Kurulu'nun 08/07/2010 tarih ve 1254 sayılı kararı ile kentsel sit alanı içerisinde kalan, mülkiyeti ... vakfına ait, ... Camii külliyesinde yer alan ve halihazırda lojman olarak kullanılan ... Mektebi içerisinde aykırı uygulamalar yaptığı iddiasıyla sanık ... hakkında dava açıldığı, sanığın savunmasında, 1990 yılında ... Cami'ne müezzin olarak atandığını, o tarihten beri lojmanda müftülük oluruyla oturduğunu, daha evvel lojmanda caminin ilk imamlarının oturduğunu, ancak kendisinden önce 12 yıl kadar boş kaldığını, kendisine tahsis edilmeden önce lojmanın harabe şeklinde olduğunu, lojman tashihi yapıldıktan sonra müftülüğün çatı ve pencere tadilatı yaptırdığını, kendisinin ise merdivenlerin aslına zarar vermeden sadece halı ile kaplattığını beyan ettiği, dosya kapsamında mevcut yüksek mimar bilirkişi raporunda, taşınmazda yapılan uygulamaların ne zaman yapıldığının anlaşılmasının teknik olarak mümkün görülmediğinin belirtildiği anlaşılmakla, sanığın beraati yerine yazılı şekilde hüküm tesis edilmesi,
+Kanuna aykırı olup, sanığın temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu sebepten dolayı 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince isteme uygun olarak BOZULMASINA, 29/05/2015 tarihinde oybirliğiyle karar verildi.
