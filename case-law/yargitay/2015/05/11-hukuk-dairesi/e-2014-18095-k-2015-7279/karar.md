@@ -1,0 +1,7 @@
+11. Hukuk Dairesi 2014/18095 E. , 2015/7279 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen davada Asliye Hukuk Mahkemesi’nce verilen 21/02/2013 gün ve 2012/1-2013/65 sayılı kararı bozan Daire’nin 12/09/2014 gün ve 2013/9757-2014/13666 sayılı kararı aleyhinde davalı...vekili ve davalı J... vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği görüşülüp düşünüldü:
+Dosyanın incelenmesinde, davalı Bakanlık adına tebliğe çıkarılan Dairemiz bozma ilamının, avukat ...'a tebliğ edildiği, adı geçen avukatın davalı Bakanlığı temsile yetkili olduğuna dair yetki belgesinin dosyada bulunmadığı, şayet avukat ..., davalı Bakanlığı temsile yetkili ise buna ilişkin belgenin dosya içerisine konulması, aksi halde bozma ilamının davalı Bakanlığa usulünce tebliği ile buna ilişkin mazbatanın dosyaya eklenmesi ve karar düzeltme süresinin beklenilmesi, bundan sonra her halükarda karar düzeltme incelenmesinin yapılması için dosyanın Dairemize gönderilmesini teminen dosyanın mahal mahkemesine geri çevrilmesine karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan eksik hususların tamamlanması için dosyanın mahal mahkemesine GERİ ÇEVRİLMESİNE, 29/05/2015 tarihinde oybirliğiyle karar verildi.
