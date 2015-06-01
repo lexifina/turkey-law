@@ -1,0 +1,9 @@
+16. Hukuk Dairesi 2014/22224 E. , 2015/7101 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Dava konusu ... (...) Köyü 55 ve 115 parsel sayılı taşınmazların 76 numaralı Toprak Tevzi Komisyonu tarafından yapılan çalışmalarda 926 ve 1385 sayılı komisyon parsellerine isabet ettiği dosya içindeki bilgi ve belgelerden anlaşılmakla;
+1- 926 ve 1385 sayılı komisyon parsellerini bir arada gösterir Toprak Tevzi Pafta haritasının, sözü edilen taşınmazlara ait belirtmelik tutanaklarının, toprak tevzi çalışmaları sırasında uygulanmış ise kayıt ve belgelerin (tesislerinden itibaren tüm tedavülleri ile birlikte), dağıtım cetvelinin (tablendikatif) onaylı örneklerinin,
+2- ... Köyü 55 ve 115 parsel sayılı taşınmazları bir arada gösterir kadastro pafta haritasının, bu taşınmazlara komşu 39, 52, 58, 59, 60, 114, 116 ve 117 sayılı kadastro parsellerinin kesinleşme durumlarını gösterir biçimde kadastro tespit tutanaklarının ve tespitleri sırasında uygulanmış ise kadastro tespitlerine dayanak kayıt ve belgelerin (tesislerinden itibaren tüm tedavülleri ile birlikte), kesinleşmiş ise kadastro sonucu oluşan tapu kayıt örneklerinin,
+3- 926 ve 1385 sayılı komisyon parsellerini bir arada gösterir Toprak Tevzi Pafta haritasının ... Müdürlüğü’ne gönderilerek bu pafta haritası ile kadastro pafta haritasının çakıştırılıp 926 ve 1385 sayılı komisyon parsellerini dıştan çevreleyen komşu kadastro parsellerinin işaretlenmesi-belirlenmesi istenerek, bu taşınmazların kesinleşme durumları gösterir biçimde kadastro tespit tutanağı ve oluşmuş ise kadastro sonucu oluşan tapu kayıt örneklerinin bulundukları yerlerden ayrı ayrı getirtilerek dosya içine konulması, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 01.06.2015 gününde oybirliğiyle karar verildi.
