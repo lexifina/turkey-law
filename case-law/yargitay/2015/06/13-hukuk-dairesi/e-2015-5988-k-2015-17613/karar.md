@@ -1,0 +1,15 @@
+13. Hukuk Dairesi 2015/5988 E. , 2015/17613 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi (Tüketici Mahkemesi sıfatıyla)
+
+Taraflar arasındaki alacak davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kısmen kabulüne kısmen reddine yönelik olarak verilen hükmün süresi içinde davacı avukatınca temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+
+KARAR
+
+Davacı; davalı banka ile Konut Kredisi Sözleşmesi imzaladığını, dosya masrafı ve yapılandırma bedeli adı altında kendisinden 5.132,92TL kesinti yapıldığını, yapılan bu kesintinin haksız olduğunu ileri sürerek tahsil tarihinden itibaren işleyecek yasal faizi ile tarafına iadesine karar verilmesini istemiştir.
+Davalı; davanın reddini dilemiştir.
+Mahkemece, davanın kısmen kabulüne, 2900 TL alacağın dava tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan alınarak davacıya verilmesine karar verilmiş, hüküm davacı tarafından temyiz edilmiştir.
+1-Dosyadaki yazılara, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, kararın bozmaya uygun olmasına ve özellikle delillerin takdirinde bir isabetsizlik bulunmamasına göre davacının aşağıdaki bendin kapsamı dışında kalan diğer temyiz itirazlarının reddi gerekir.
+2-Dava, kullanılan kredi kapsamında davalı tarafından yapılan haksız kesintinin tahslili isteminden ibarettir. Mahkemece daha önce davanın kabulü yönünde verilen karar Dairemizin 2014/3314 Esas ve 2014/3362 Karar sayılı ilamı ile kesintiye tabi masraf kalemleri için erken kapama ücreti olup olmadığının tespiti ile sonucuna göre hüküm tesis edilmesi gerektiğinden bahisle bozulmuştur. 4077 sayılı kanunun 10/B maddesinde, “Tüketici, konut finansmanı kuruluşuna borçlandığı toplam miktarı önceden ödeyebileceği gibi aynı zamanda bir ya da birden çok ödemeyi vadesinden önce yapabilir. Faiz oranının sabit olarak belirlenmesi halinde, sözleşmede yer verilmek suretiyle, bir ya da birden fazla ödemenin vadesinden önce yapılması durumunda konut finansmanı kuruluşu tarafından tüketiciden erken ödeme ücreti talep edilebilir. Erken ödeme ücreti gerekli faiz indirimi yapılarak hesaplanan ve tüketici tarafından konut finansmanı kuruluşuna erken ödenen tutarın yüzde ikisini geçemez. Oranların değişken olarak belirlenmesi halinde tüketiciden erken ödeme ücreti talep edilemez” hükmü yer almaktadır. Buna göre taraflar arasındaki kredi sözleşmesinin faiz türüne göre, davacıdan kredi borcunun erken kapatılması halinde erken kapama ücretinin tahsilinde hukuka aykırılık bulunmamaktadır.
+Dosya kapsamında, davacıdan erken ödenen tutarın yüzde ikisi oranında 1425,15 TL erken kapama ücreti tahsil edilmesi yukarıda yapılan açıklama doğrultusunda yasal ise de, bu bedelin haricinde 807,77 TL erken kapama faizi tahsili yasal olmayıp yersizdir. Anılan Yasal nedenler gözetilmeksizin eksik inceleme ile yazılı şekilde karar verilmesi usul ve yasaya aykırı olup bozma nedenidir
+SONUÇ: Yukarıdan birinci bentte açıklanan nedenlerle davacının sair temyiz itirazlarının reddine, ikinci bentte açıklanan nedenlerle kararın davacı yararına BOZULMASINA, 1.6.2015 gününde oybirliğiyle karar verildi.
