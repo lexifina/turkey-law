@@ -1,0 +1,6 @@
+16. Hukuk Dairesi 2014/22085 E. , 2015/7081 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Dava konusu taşınmazı dıştan çevreleyen 582 sayılı mera parselinin tutanağının ... Kadastro Mahkemesinin 1994/4 Esas sayılı dava dosyasında davalı olduğu belirlendiğinden, sözü edilen dava dosyasının bulunduğu yerden getirtilerek dosya arasına konulması, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 01.06.2015 gününde oybirliğiyle karar verildi.
