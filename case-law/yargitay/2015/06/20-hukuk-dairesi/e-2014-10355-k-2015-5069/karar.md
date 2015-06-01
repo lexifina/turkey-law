@@ -1,0 +1,12 @@
+20. Hukuk Dairesi 2014/10355 E. , 2015/5069 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki davadan dolayı yerel mahkemece verilen hüküm ... ve.... ile .... ve arkadaşları vekili tarafından temyiz edilmekle, dosya incelendi gereği düşünüldü:
+K A R A R
+Temyiz incelemesi yapılabilmesi için;
+1) Çekişmeli taşınmazların bulunduğu yörede 1967 yılında ilân edilerek kesinleştiği anlaşılan orman tahdidi, 1978 yılında ilân edilen evvelce sınırlandırılması yapılmış devlet ormanlarında 6831 sayılı Kanunun değişik 2. maddesi uygulaması çalışması, 1990 yılında ilân edilen evvelce sınırlandırması yapılmış ormanlarda 6831 sayılı Kanunun 3302 sayılı Kanun ile değişik 2/B madde uygulaması ile henüz sınırlandırması yapılmamış ormanların kadastrosu ve 2/B madde uygulaması çalışmalarına ilişkin işe başlama, çalışma, işi bitirme ve sonuçlarının askı ilân tutanakları ile taşınmazların bulunduğu yeri orman tahdit sınır noktalarıyla birlikte gösterir onaylı orman tahdit harita örneğinin eksiksiz olarak,
+2) Dava konusu 159 ada 4 parsel sayılı taşınmazın bulunduğu ....nde 1993 yılında yapılan arazi kadastrosuna ait dava konusu taşınmaz ve komşularını gösterir arazi kadastro paftasının kadastro müdürlüğünden getirtilerek dava konusu taşınmaza komşu taşınmazların tespit edilmesi sonrasında komşu 159 ada 5 sayılı parsel ve diğer komşu parsellere ait kesinleşme şerhi de bulunan tutanak örnekleri ile varsa tespite esas alınan tapu ve vergi kayıtlarının; itirazlı olmaları halinde ilgili dava dosyalarının; tapu kayıtları mahkeme kararı sonucu oluşmuş ise kesinleşme şerhlerini içerir karar örneklerinin,
+3) Dava konusu 159 ada 4 parsel sayılı taşınmaza komşu bulunan 159 ada 5 sayılı parsel ile tespit edilecek diğer komşu parsellere ilişkin olarak ..., ... ve tapu malikleri tarafından açılmış tapu iptali ve tescil davası ya da orman tahdidine itiraz/iptal davasının olup olmadığı tapu malikleri, ..., ....nden sorulmak ve mahkeme kayıtlarından da incelenmek suretiyle tesbit edilmesi, bulunduğu takdirde dava dosyası aslının,
+ilgili yerlerden getirtilerek dosya içerisine konulması, ayrıca, dava dosyasının 6100 sayılı Kanunun geçici 3. maddesi atfıyla HUMK'nın 433/3. maddesi ve Hukuk Muhakemeleri Kanunu Yönetmeliğine uygun olarak tarih ve işlem sırasına göre düzenlenip, dizi pusulasına bağlandıktan sonra gönderilmesi gerekmektedir.
+SONUÇ: Değinilen eksiklikler giderilmek üzere, dosyanın yerel mahkemeye gönderilmesine 01/06/2015 günü oy birliği ile karar verildi.
