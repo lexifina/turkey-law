@@ -1,0 +1,8 @@
+8. Ceza Dairesi 2014/26724 E. , 2015/18079 K.
+
+"İçtihat Metni" 6136 sayılı Yasaya aykırılık suçundan sanık ... hakkında 22.02.2011 tarihli verilen hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanmasına ve 6136 sayılı Yasanın 13/1. madde ve fıkrası uyarınca hükümlülüğüne dair; Asliye Ceza Mahkemesinin 19.06.2014 gün, 2009/818 esas, 2011/84 ek karar sayılı hükmün süresi içinde Yargıtay'ca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı C.Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+
+Gereği görüşülüp düşünüldü:
+Yerinde görülmeyen sair temyiz itirazlarının reddine, ancak:
+... Laboratuvarının 23.07.2009 tarihli ekspertiz raporuna göre, ...Müdürlüğünün 30.04.2009 tarihli yazısına konu olayda ele geçen "2" adet boş kovanın suça konu silahtan atıldığının anlaşılması karşısında; 6136 sayılı Yasaya aykırılık suçunun kesintisiz suçlardan olduğu ve hukuki kesintiyi oluşturan iddianamenin düzenlendiği tarihe kadar gerçekleştirilen eylemlerin tek suç, bu tarihten sonra gerçekleştirilen eylemlerin ise ayrı suç oluşturacağı gözetilerek, mükerrer cezalandırılmanın önlenmesi bakımından sanık hakkında ekspertiz raporunda anılan olaydan dolayı 6136 sayılı Yasaya aykırılık suçundan başka dava açılıp açılmadığı ve açılmış ise iddianame tarihleri saptanıp sonucuna göre hukuki durumunun tayin ve takdiri gerekirken, eksik araştırmayla yazılı biçimde mahkumiyet hükmü kurulması,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi gereğince (BOZULMASINA), 01.06.2015 gününde oy birliğiyle karar verildi.
