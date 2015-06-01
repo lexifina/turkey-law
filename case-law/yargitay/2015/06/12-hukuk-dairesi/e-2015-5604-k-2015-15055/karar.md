@@ -1,0 +1,10 @@
+12. Hukuk Dairesi 2015/5604 E. , 2015/15055 K.
+
+"İçtihat Metni"MAHKEMESİ : ... İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki borçlu tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+İki veya daha fazla işletmenin belli bir amaca ulaşmak için katkılarını birleştirdikleri adi ortaklığın tüzel kişiliği bulunmadığından taraf ehliyeti de yoktur. 6098 sayılı TBK'nun 620. maddesinde de açıklandığı üzere, adi ortaklığın hükmi şahsiyeti bulunmadığından ortaklar, ortaklık borçlarından dolayı alacaklılara karşı doğrudan doğruya ve sınırsız olarak tüm varlıklarıyla sorumludurlar. Adi ortaklığın tüzel kişiliği olmadığından aktif ve pasif dava (takip) ehliyeti de bulunmamaktadır.
+Taraf ehliyeti kamu düzeninden olup mahkemece kendiliğinden gözönüne alınmalıdır. Yasanın emredici kuralından kaynaklanan ve bir hakkın yerine getirilmemesi ile ilgili bulunan bu husus İİK'nun 16/2. maddesi gereğince süresiz şikayete tâbidir.
+Şikayete konu takipte, borçlu olarak adi ortaklığı oluşturan şirketler yanında ayrıca adi ortaklığın (... İş Ortaklığının) gösterildiği anlaşıldığından, yukarıda da açıklandığı üzere adi ortaklığın tüzel kişiliği ve dolayısıyla taraf ehliyeti bulunmadığından adi ortaklık hakkında yapılan takibin hukuken geçerliliği bulunmamaktadır.
+O halde mahkemece anılan husus re’sen gözetilerek iş ortaklığı hakkında başlatılan takibin iptaline karar verilmesi gerekirken yazılı şekilde hüküm tesisi isabetsizdir.
+SONUÇ : Borçlunun temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366. ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 01/06/2015 gününde oybirliğiyle karar verildi.
