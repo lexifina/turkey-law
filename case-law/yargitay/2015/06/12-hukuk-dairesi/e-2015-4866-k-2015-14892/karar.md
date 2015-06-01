@@ -1,0 +1,13 @@
+12. Hukuk Dairesi 2015/4866 E. , 2015/14892 K.
+
+"İçtihat Metni"MAHKEMESİ : ... İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki şikayetçi tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Sair temyiz itirazları yerinde değil ise de;
+İpotek borçlusu tarafından İİK'nun 153. maddesi gereğince ipotek bedelinin ... İcra Müdürlüğü'nün 2014/7656 Esas sayılı dosyasına depo edildiği, ipotek alacaklısının, dosyadaki paranın harçsız ödenmesi talebinin icra müdürlüğünce reddedilerek harç hususunda karar alınana kadar paranın ödenmemesine karar verildiği, ipotek alacaklısı tarafından, harç kesilmesine ilişkin kararın iptali istemiyle icra mahkemesine başvurulduğu, mahkemece; Harçlar Kanunu'nun 28. maddesine göre harcın alınması gerektiği gerekçesiyle şikayetin reddine karar verildiği anlaşılmaktadır.
+492 sayılı Harçlar Kanunu'na göre; harç, yapılan bir hizmet karşılığı olarak devletin aldığı paradır. Harç tahsil edilebilmesi için açık bir yasal düzenleme bulunması zorunludur. Buna göre ancak, 492 sayılı Harçlar Kanunu'na ekli (1) sayılı tarifenin B/I- 3. fıkrasında belirtilen hallerde ve takip safhalarına göre tahsil harcı alınabilir.
+Öte yandan 2548 sayılı Cezaevleri ile Mahkeme Binaları İnşası Karşılığı Olarak Alınacak Harçlar ve Mahkûmlara Ödettirilecek Yiyecek Bedelleri Hakkında Kanunun 1.maddesi uyarınca icra dairelerince miktar ve kıymeti belirli olan ilamlı ve ilamsız alacaklardan tahsil olunan paranın % 2’si oranında harç alınır.
+Şu hale göre, İİK'nun 153. maddesine dayalı olarak ipoteğin fekki talebi, bir icra takibi olmadığından, tahsil harcının ve cezaevi harcının tahakkuku koşulları oluşmamıştır.
+Bunun yanında, İİK'nun 153. maddesinde de, ipotek bedelinin depo edilip alacaklıya ödeme yapılması halinde harç alınacağına ilişkin bir yasal düzenleme de bulunmadığından maktu başvurma harcı dışında başka harç alınamaz.
+Bu durumda icra müdürlüğünün tahsil ve cezaevi harcı kesilmesine ilişkin işlemi yasaya aykırı olduğundan mahkemece şikayetin kabulüne karar verilmesi gerekirken, yazılı gerekçe ile istemin reddi yönünde hüküm tesisi isabetsizdir.
+SONUÇ : Şikayetçinin temyiz itirazlarının kısmen kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366. ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 01/06/2015 gününde oybirliğiyle karar verildi.
