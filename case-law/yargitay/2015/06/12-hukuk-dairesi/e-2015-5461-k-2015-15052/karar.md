@@ -1,0 +1,9 @@
+12. Hukuk Dairesi 2015/5461 E. , 2015/15052 K.
+
+"İçtihat Metni"MAHKEMESİ : ... İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki borçlu tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+Alacaklı tarafından daha önce icra yoluyla ödenen çek bedelinin tahsili amacıyla genel haciz yolu ile ilamsız icra takibine başlandığı, borçluya örnek ... numaralı ödeme emrinin tebliğ edildiği, borçlunun icra mahkemesine başvurarak, alacaklının takip dosyasında 6 aydan fazla bir süre hiç bir işlem yapmaması sebebiyle zamanaşımının gerçekleştiği iddiasıyla icranın geri bırakılmasını talep ettiği, mahkemece, alacağın 10 yıllık zamanaşımına tâbi olduğu gerekçesiyle davanın reddine karar verildiği görülmektedir.
+Borçlunun bu iddiası borca itiraz niteliğinde olup, bu itirazın genel haciz yolu ile ilamsız icra takibinde İİK.nun 62/1.maddesi uyarınca, ödeme emrinin tebliğ tarihinden itibaren yedi gün içinde icra müdürlüğüne yapılması gerekir. İcra müdürlüğü yerine icra mahkemesine yapılan itiraz fuzuli olup bir hukuki sonuç doğurmaz.
+Mahkemece, belirtilen nedenle istemin reddi yerine işin esasının incelenerek sonuca gidilmesi doğru değil ise de, sonuçta istem reddedildiğinden sonucu itibariyle doğru olan kararın onanması gerekmiştir.
+SONUÇ :Borçlunun temyiz itirazlarının reddi ile sonucu doğru mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK'nun 438. maddeleri uyarınca (ONANMASINA), alınması gereken 27,70 TL temyiz harcından, evvelce alınan harç varsa mahsubu ile eksik harcın temyiz edenden tahsiline, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 01.06.2015 gününde oybirliğiyle karar verildi.
