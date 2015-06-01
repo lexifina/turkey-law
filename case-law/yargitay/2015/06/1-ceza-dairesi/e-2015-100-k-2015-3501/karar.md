@@ -1,0 +1,7 @@
+1. Ceza Dairesi 2015/100 E. , 2015/3501 K.
+
+"İçtihat Metni"MAHKEMESİ : Ağır Ceza Mahkemesi
+SUÇ : Kasten öldürmeye teşebbüs, kasten yaralama, silahla tehdit, 6136 sayılı Yasaya aykırılık
+
+1- Sanık ... hakkında mağdur.....'ı kasten yaralama suçundan hüküm kurulurken suçun saldırı ve savunmada kullanılmaya elverişli olan tabancanın kabzasıyla işlenmesi nedeniyle sanığın TCK'nun 86/2,3-e maddeleri uyarınca cezalandırılmasına karar verilmesi yerine; tabanca kabzası silah kabul edilmeyerek TCK'nun 86/2. maddesi gereğince hüküm kurulması suretiyle eksik ceza tayini, aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+2- Toplanan deliller karar yerinde incelenip, sanık ....'ın, mağdur ...'ı kasten öldürmeye teşebbüs, mağdur ....'yi silahla tehdit, mağdur .....’ı kasten yaralama ve 6136 sayılı Yasaya aykırılık suçlarının sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suçların niteliği tayin, cezayı azaltıcı bir neden bulunmadığı takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre verilen hükümlerde eleştiri nedeni dışında isabetsizlik görülmemiş olduğundan, sanık ve müdafiinin eksik incelemeye, suç niteliğine, lehe olan hükümlerin uygulanması gerektiğine, kararın usul ve yasaya aykırı olduğuna yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle, hükümlerin tebliğnamedeki düşünce gibi ONANMASINA, 01/06/2015 gününde oybirliği ile karar verildi.
