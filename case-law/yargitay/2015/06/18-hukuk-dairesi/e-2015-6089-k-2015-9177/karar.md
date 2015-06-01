@@ -1,0 +1,14 @@
+(Kapatılan) 18. Hukuk Dairesi 2015/6089 E. , 2015/9177 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Dava dilekçesinde, kamulaştırmasız el atma nedenine dayalı olarak ... İli ... İlçesi ... Mahallesi ... parsel sayılı taşınmaz bedelinin faiz ve masraflarla birlikte davalı taraftan tahsili istenilmiştir. Mahkemece davanın kabulüne karar verilmiş, hüküm davalı vekili tarafından temyiz edilmiştir.
+
+Y A R G I T A Y K A R A R I
+
+Dairenin bir önceki geri çevirme kararının gereği tam olarak yerine getirilmemiştir.
+Şöyle ki;
+1-Geri çevirme kararı ile dosya arasına alınan ... Belediye Başkanlığının ve ... Belediye Başkanlığının davaya konu taşınmazların arsa niteliğine sahip olup olmadığı konusundaki yazı cevapları çelişkili olup yazı cevapları arasındaki çelişki de giderilecek şekilde davaya konu taşınmazın 16.03.1977 tarihi itibariyle 1/1000 ölçekli uygulama imar planında kalıp kalmadığı, kalmıyor ise belediye veya mücavir alan sınırları içinde olup olmadığı ve tüm belediye ve altyapı hizmetlerinden (yol, su, elektrik, çöp toplama, kanalizasyon, aydınlatma vd. gibi) yararlanıp yararlanmadığı, özellikle etrafının meskûn olup olmadığı, taşınmaz belediye nazım imar planı içinde ise Yargıtay İçtihadı Birleştirme Büyük Genel Kurulunun 17.04.1998 gün ve 1996/3-1998/1 sayılı kararı uyarınca (nazım imar planı içinde bulunan ancak, belediye hizmetlerinden yararlanmayan ve meskûn yerler arasında yer almayan bir taşınmazın arsa olarak değerlendirilebilmesi için) bu plan içine alındığı tarih ve plandaki konumu, hangi amaçla plan kapsamına alındığı, yerleşim merkezlerine uzaklığı, sınırları ve mücavir alan içinde yer aldığı belediyenin nüfus ve yapılaşma yoğunluğu, genişleme hızı, taşınmazın altyapı hizmetlerine yakınlığı, ulaşım olanakları, kullanma biçimi itibariyle iskan amacına yönelik yapılaşma imkanları, bu verilere göre taşınmazın nazım planının hazırlanma amacı olan uygulama imar planı kapsamına alınmasının yakın bir olasılık olması vs. hususlarının her iki Belediye Başkanlığından,
+2-Dava konusu taşınmaz ile somut emsal alınarak incelenen ... ada ... parsel sayılı taşınmazın (bağlı bulunduğu cadde veya sokak dikkate alınarak) 2012 yılı için belirlenen emlak vergisine esas asgari m² değerlerinin belediye başkanlığından,
+3-Dava konusu taşınmazın 13.12.2012 olan değerlendirme, bilirkişi kurulunca somut emsal alınarak incelenen ... ada ... parsel numaralı taşınmazın ise 04.07.2005 olan satış tarihi itibarıyla İmar Kanunu hükümleri uyarınca düzenlemeye tabi tutulup tutulmadıklarının, tutulmuşlarsa ne oranda düzenleme ortaklık payı kesildiğinin tapu müdürlüğü ve belediye başkanlığından,
+Sorulup alınacak cevap yazılarının dosya arasına konulmasından ve istenilen hususların yerine getirildiğinin mahkeme hakimince bizzat denetlenmesinden sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın mahkemesine yeniden GERİ ÇEVRİLMESİNE, 01.06.2015 gününde oybirliğiyle karar verildi.
