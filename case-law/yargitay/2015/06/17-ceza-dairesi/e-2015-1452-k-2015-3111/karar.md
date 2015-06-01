@@ -1,0 +1,12 @@
+17. Ceza Dairesi 2015/1452 E. , 2015/3111 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Suç eşyasının satın alınması veya kabul edilmesi
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle incelenerek, gereği görüşülüp düşünüldü:
+Yargıtay Ceza Genel Kurulu'nun Dairemizce de benimsenen 22.01.2013 tarih ve 2012/1431 esas 2013/18 karar sayılı içtihadında belirtildiği üzere, “Sanık hakkında hükmolunan cezanın TCK'nın 58/6-7 maddesi gereğince mükerrirlere özgü infaz rejimine göre çektirilmesine” denilmiş olması ve 5275 sayılı kanunun 108/2 maddesinde, “Tekerrür nedeniyle koşullu salıverme süresine eklenecek miktar, tekerrüre esas alınacak cezanın en ağırından fazla olamaz.” hükmü uyarınca tekerrüre esas alınacak ilamın infaz aşamasında belirlenebilecek olması karşısında, hükümde tekerrüre esas alınacak ilamın gösterilmemesi bozma nedeni yapılmamıştır
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre; suçun sanık tarafından işlendiğini kabulde usul ve yasaya aykırılık bulunmadığı anlaşıldığından, diğer temyiz nedenleri yerinde görülmemiştir.
+Ancak;
+6183 sayılı Kanunun 106/1. maddesinde belirlenen 20 TL’den az gerçekleşen yargılama masrafının, 6352 sayılı Kanunun 100. maddesi ile eklenen 5271 sayılı CMK'nın 324/4 maddesi gereğince Devlet Hazinesine yüklenmesine karar verilmesi gerektiğinin düşünülmemesi,
+Bozmayı gerektirmiş, sanık ...'un temyiz nedeni bu bakımdan yerinde görülmüş olduğundan, hükmün açıklanan nedenle tebliğnameye aykırı olarak BOZULMASINA, bozma nedeni yeniden yargılama yapılmasını gerektirmediğinden, 5320 sayılı Yasanın 8/1. maddesi yollamasıyla 1412 sayılı CMUK’nun 322. maddesinin verdiği yetkiye dayanılarak, hüküm fıkrasından yargılama gideri ile ilgili bölümde yer alan "Dosyada yapılan 5 davetiye posta gideri 14,00 TL, 2 talimat posta gideri 5,10 TL, toplamı 19,10 TL yargılama giderinin kamu yararına sanıktan tahsiline" cümlesinin çıkarılarak, yerine ''19.10 TL yargılama giderinin 6183 sayılı Kanunun 106/1. maddesinde belirlenen 20 TL'den az olması nedeniyle 6352 sayılı Kanunun 100. maddesi ile eklenen 5271 sayılı CMK'nın 324/4 maddesi gereğince Devlet Hazinesine yükletilmesine” cümlesinin eklenmesi suretiyle, eleştiri dışında, diğer yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 01.06.2015 tarihinde oybirliğiyle karar verildi.
