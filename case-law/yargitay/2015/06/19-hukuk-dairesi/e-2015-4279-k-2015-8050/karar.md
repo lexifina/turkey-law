@@ -1,0 +1,11 @@
+19. Hukuk Dairesi 2015/4279 E. , 2015/8050 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Taraflar arasındaki itirazın iptali davasının bozma kararına uyularak yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kısmen kabul,kısmen reddine yönelik olarak verilen hükmün süresi içinde davalı vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+
+- K A R A R -
+Davacı vekili, mal satışından kaynaklanan faturalara dayalı alacağın tahsili için girişilen icra takibine davalı tarafından haksız olarak itiraz edildiğini ileri sürerek, itirazın iptali ile takibin devamına %40 icra inkar tazminatının davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
+Davalı vekili, müvekkilinin davacıdan aldığı mal karşılığı 06.11.2009 tarihli 4.304,64 TL'lik çek verdiğini, çekte tahrifat yapılarak muhatap bankadan 14.304,64 TL tahsil edildiğini, çekte sahtecilik nedeniyle ağır ceza mahkemesinde dava açıldığını, fazladan tahsil edilen 10.000 TL'ye karşılık icra takibine konu iki adet faturaya konu malların müvekkiline gönderildiğini, bir başka ifade ile icra takibine konu faturalardaki mallar için müvekkili şirketin ödeme yapması gerekmediği gibi üste daha 5.808,64 TL alacağı bulunduğunu belirterek, davanın reddi ile %40 tazminatın davacıdan tahsilini istemiştir.
+Mahkemece, davalının fatura bedellerini ödemediği gerekçesi ile davanın kabulüne dair verilen 20/02/2013 tarihli karar, Dairemizin 10/02/2014 tarihli 2014/1008 E., 2014/2590 K. sayılı kararı ile, kararın gerekçe bölümü ile hüküm kısmı arasında çelişki yaratıldığı gibi harca esas değer olarak gösterilen dava değerinin dışında çıkılarak talepten fazlaya hükmedilmiş olması nedeniyle bozulmuş, mahkemece bozma kararına uyularak yapılan yargılama sonucunda davanın kısmen kabul,kısmen reddine karar verilmiş, hüküm davalı vekili tarafından temyiz edilmiştir.
+Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davalı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenden alınmasına, 01.06.2015 gününde oybirliğiyle karar verildi.
