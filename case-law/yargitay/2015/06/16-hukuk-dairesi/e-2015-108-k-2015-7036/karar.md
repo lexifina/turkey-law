@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2015/108 E. , 2015/7036 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında ... Köyü çalışma alanında bulunan 153 ada 20, 179 ada 4, 180 ada 16 parsel sayılı 6.456.71, 13.672.93, 1.520.51 metrekare yüzölçümündeki taşınmazlardan 179 ada 4 sayılı parsel irsen intikal, taksim, hisse satışı ve kazandırıcı zamanaşımı zilyetliği nedeniyle ... ve ... adına, 153 ada 20 ve 180 ada 16 sayılı parsel satın alma ve kazandırıcı zamanaşımı zilyetliği nedeniyle ... ve ... adına tespit edilmiştir. Davacı ..., taşınmazların ...'dan kaldığı ve taksim edilmediği, tüm mirasçılar adına tescil edilmesi gerektiği iddiasına dayanarak dava açmıştır. Mahkemece yapılan yargılama sonunda davanın reddine ve çekişme konusu 153 ada 20, 179 ada 4, 180 ada 16 parsel sayılı taşınmazların tespit gibi tesciline karar verilmiş; hüküm, davacı ... tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı bakiye temyiz karar harcının temyiz edenden alınmasına, 01.06.2015 gününde oybirliği ile karar verildi.
