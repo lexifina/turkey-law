@@ -1,0 +1,7 @@
+12. Ceza Dairesi 2014/23247 E. , 2015/9324 K.
+
+"İçtihat Metni"Mahkemesi : Ağır Ceza Mahkemesi
+
+Davacının tazminat talebinin kısmen kabulüne ilişkin hüküm, davalı vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+30.07.2013 olan dava tarihinin gerekçeli karar başlığında 05.08.2013 olarak yazılması mahallinde düzeltilebilir yazım yanlışlığı kabul edilmiş, davacının tutuklu kaldığı döneme ilişkin olarak ...Bakanlığınca belirlenen net asgari ücret miktarları üzerinden hesaplama yapıldığında bulunan 14.237 TL’nin maddi tazminat olarak ödenmesine karar verilmesi gerekirken, net asgari ücret miktarlarını daha düşük tespit ederek hesaplama yapan bilirkişi raporunun hükme esas alınması suretiyle maddi tazminatın 12.806,20 TL olarak tayini ile davacı yararına hükmedilen toplam tazminat miktarına göre karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi uyarınca nisbi vekalet ücretine hükmedilmesi gerekirken 3.000 TL maktu vekalet ücretine hükmedilmesi temyiz edenin sıfatına göre bozma nedeni yapılmamıştır.
+Yapılan incelemeye, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre davalı vekilinin tazminat miktarına, faize ve vekalet ücretine ilişkin temyiz itirazlarının reddiyle hükmün, isteme uygun olarak ONANMASINA, 01.06.2015 tarihinde oybirliğiyle karar verildi.
