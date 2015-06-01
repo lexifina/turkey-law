@@ -1,0 +1,15 @@
+7. Ceza Dairesi 2014/6955 E. , 2015/16304 K.
+
+"İçtihat Metni"MAHKEMESİ : Asliye Ceza Mahkemesi
+SUÇ : 4733 sayılı Yasa'ya Muhalefet
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+07/02/2013 tarihinde usulüne uygun olarak tebliğ edilen hükmü, yasal süresinden sonra 19/02/2013 tarihinde temyiz etmiş bulunan sanığın temyiz inceleme isteğinin reddine dair mahkemenin 01/03/2013 tarih 2012/766 Esas-2013/35 Karar sayılı ek kararı usul ve yasaya uygun bulunduğundan sanığın yerinde görülmeyen temyiz itirazlarının reddiyle red kararının istem gibi ONANMASINA, 01/06/2015 tarihinde oyçokluğuyla karar verildi.
+KARŞI OY
+
+Gıyapta verilen kararın sanığa, kovuşturma aşamasında bildirdiği ve aynı zamanda MERNİS adresi olan adrese, tebliğ zarfının üzerine "MERNİS ADRESİ" şerhi yazılmak suretiyle tebliğ edildiği anlaşılmıştır.
+6099 sayılı Yasa'nın 3. maddesiyle 7201 sayılı Tebligat Kanunu'nun 10. maddesine eklenen 2. fıkraya göre; gerçek kişilere yapılacak tebligatla ilgili olarak iki aşamalı bir yol benimsenmiştir. İlk olarak dosya kapsamında sanığın bildirdiği adrese tebligat çıkarılacak ve tebligatın bila tebliğ iade edilmesi halinde, sanığın adres kayıt sistemindeki yerleşim yeri adresine Tebligat Kanunu'nun 21/2. maddesine göre tebligat çıkarılacaktır.
+Hem yasa metninde, hem yasanın uygulanmasını gösteren yönetmelikte ve hem de madde gerekçesinde sanığın sadece adres kayıt sistemindeki yerleşim yeri adresinin bilinen adres olarak tespit edilmesi halinde doğrudan doğruya 7201 sayılı Yasa'nın 21/2. maddesine göre tebligat çıkarılacağı açıklamasına yer verilmiş, bilakis bildirilen adrese tebligat yapılmaması halinde 21/2'ye göre tebligat yapılacağı önemle vurgulanmıştır. Adrese dayalı kayıt sistemindeki adres, tebligat yapılamayacağı açıkça anlaşılan bir adres olmadığı için, öncelikle, MERNİS adresine normal bir tebligat çıkartılarak Tebligat Kanunu'nun 21/1. maddesinde ve Tebligat Yönetmeliği'nin 30. maddesinde sanık lehine olan araştırmaların yapılarak tebligatın sanığa ulaşması ve bilgilendirme işleminin yerine getirilmesi gerekir.
+Ayrıca Tebligat Yönetmeliği'nin 79. maddesinde; 7201 sayılı Yasa'nın 21/2. maddesine göre çıkarılacak tebligatların açık mavi renkli zarflarla yapılacağının belirtilmesi bu usulün hemen başvurulacak bir yol olmadığı, istisna olarak ve belirli şartların oluşması halinde başvurulacak bir tebligat şekli olduğunu da göstermektedir.
+Dava konusu olayda; mahkemece tespit edilen MERNİS adresine çıkartılan tebliğ zarfının üzerinde "MERNİS adresi" şerhi yazılmak suretiyle imzası alınmaksızın komşusuna haber verilmek ve evrakın mahalle muhtarına verilmesi suretiyle gerekçeli kararın tebliğ edildiği görülmüştür.
+Bu durumda sanık ...'a yapılan tebligatın usulsüz olduğundan, sanığın temyizinin öğrenme üzerine ve süresinde olduğu kabul edilip mahkemenin red kararı kaldırılarak esastan inceleme yapılması gerektiği düşüncesiyle sayın çoğunluğun ek karara yönelik onama kararına katılmıyorum.
