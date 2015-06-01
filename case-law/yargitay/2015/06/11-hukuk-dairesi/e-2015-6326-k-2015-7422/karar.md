@@ -1,0 +1,14 @@
+11. Hukuk Dairesi 2015/6326 E. , 2015/7422 K.
+
+"İçtihat Metni"MAHKEMESİ : BODRUM 2. ASLİYE HUKUK MAHKEMESİ
+(TİCARET MAHKEMESİ SIFATIYLA)
+TARİHİ : 20/05/2014
+NUMARASI : 2013/353-2014/236
+
+Taraflar arasında görülen davada Bodrum 2. Asliye Hukuk Mahkemesi’nce verilen 20/05/2014 tarih ve 2013/353-2014/236 sayılı kararın Yargıtayca incelenmesi davalı vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı; banka ile aralarında akdedilen kredi sözleşmesi hükümlerine dayanarak davalı banka tarafından emekli maaşını aldığı hesap üzerine bloke konulduğunu, emekli maaşına haciz konulamayacağını, haczi caiz olmayan bir malın haczedilebilirliği hakkında alacaklı ile yapmış olduğu anlaşmanın geçerli olmadığını ileri sürerek emekli maaşı üzerindeki blokenin kaldırılmasını ve hesaptaki paranın tarafına ödenmesini talep ve dava etmiştir.
+Davalı vekili; blokenin kredi sözleşmesinden kaynaklanan ve hem borçlu davacı hem de banka tarafından kabul edilmiş hükümler çerçevesinde borçlunun borcuna mahsuben rehin ve hapis hakkına dayanak konulduğunu savunarak davanın reddini istemiştir.
+Mahkemece iddia, savunam ve tüm dosya kapsamına göre; kredi sözleşmesi hükümlerine dayanarak davalı banka şubesi tarafından kredi geri ödemelerini geciktiren davacının SGK'dan aldığı emekli maaşına bloke konulduğu, 506 sayılı Sosyal Sigortalar Kanunu 121. maddesi uyarınca, bu kanuna göre bağlanan gelir ve aylıklar ile sağlanan yardımların haczedilemeyeceği İcra İflas Kanunu 83. maddesi uyarınca borçlunun, hacizden önceki bir dönemde haczi caiz olmayan bir malın haczedilebileceği hakkında alacaklı ile yapmış olduğu anlaşmanın geçersiz olduğu, davacının imzaladığı kredi sözleşmesinin rehin ve hapis hakkına ilişkin 15. maddesinin maaş üzerinde davacının tasarrufunu engelleyici nitelikte olup Borçlar Kanunu 19 ve 20. maddeleri uyarınca geçersiz olduğu gerekçesiyle davanın kabulü ile davacının davalı banka nezdinde bulunan emekli maaşının yattığı hesap üzerindeki blokenin kaldırılmasına, dava tarihinden itibaren işleyecek yasal faizi ile birlikte bloke edilmiş miktarın davacıya ödenmesine karar verilmiştir.
+Kararı, davalı vekili temyiz etmiştir.
+Dava dosyası içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre, davalı vekilinin tüm temyiz itirazları yerinde değildir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davalı vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı bakiye 405,00 TL temyiz ilam harcının temyiz edenden alınmasına, 01/06/2015 tarihinde oybirliğiyle karar verildi.
