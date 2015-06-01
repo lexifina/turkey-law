@@ -1,0 +1,16 @@
+(Kapatılan) 18. Hukuk Dairesi 2015/2062 E. , 2015/9188 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Dava dilekçesinde, ... İli ... İlçesi ... Köyü ... Mevkii ..., ..., ..., ... ve ... parsel sayılı taşınmazların kamulaştırmasız el atma nedenine dayalı olarak bedelinin ve ecrimisilin faiz ve masraflarla birlikte davalı taraftan tahsili istenilmiştir. Mahkemece davanın kısmen kabulüne karar verilmiş, hüküm taraf vekillerince temyiz edilmiştir.
+
+Y A R G I T A Y K A R A R I
+
+Temyiz istemlerinin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+Mahkemece bozmaya uyulmuş ise de, gereği tam olarak yerine getirilmemiştir.
+Şöyle ki,
+1-Bozma ilamında davaya konu taşınmaza el atılması nedeni ile kalan kısımdan DSİ kanalı geçmesi nedeni ile değer artışı olacığından, kalan kısımda değer artışı hesaplanarak karar verilmesi gerektiği belirtilerek bozma yapılmış ise de, bozma ilamından sonra hükme esas alınan bilirkişi raporunda kalan kısım için %15 değer artışı olacağı belirtilmiş ,ancak hesaplama yapıldığı sırada ise kamulaştırılan alanın bedeli %50 hesaplanak ödenmesi gereken tazminat bedeli tesbit edilmiştir. Mahkemece kalan kısımdaki değer artışı çelişki yaratmayacak şekilde tesbit edilip davaya konu taşınmaza el atılmasından geriye kalan kalanın bedeli üzerinden değer artışı oranı araştırılarak kalan kısımdaki değer artışı hesaplanıp bedel düşülmesi gerekirken çelişkili ve yanlış değerlendirme yapan bilirkişi raporuna göre karar verilmesi,
+2-01.10.2011 gün ve 662 sayılı Kanun Hükmünde Kararname ile 6200 sayılı Devlet Su İşleri Genel Müdürlüğü'nün Teşkilat ve Görevleri Hakkında Kanun'a eklenen geçici 9. maddenin 3. paragrafında ise DSİ'nin mülkiyetinde iken 5018 sayılı Kanunun geçici 12. maddesi gereğince Hazineye devredilen ve DSİ faaliyetleri için Hazine adına kamulaştırılan taşınmazlardan bu maddenin yayımı tarihi itibarıyla satışı yapılmamış, başka kurum ve kuruluşlara tahsis edilmemiş ve devredilmemiş olanların mülkiyetinin, bu maddenin yayımı tarihinden itibaren altı ay içinde DSİ adına re'sen tescil edileceği, tescil işlemi nedeniyle hiç bir bedel ve harç alınmayacağı hükmünü içerdiğinden, kamulaştırılan taşınmazın davacı DSİ Genel Müdürlüğü adına tesciline karar verilmesi gerekirken Hazine adına tesciline karar verilmiş olması,
+3-2942 sayılı Kamulaştırma Kanununun 6487 sayılı Kanunla değiştirilen Geçici 6.maddesinin onikinci ve onüçüncü fıkaraları 13.03.2015 tarihli Resmi Gazete'de yayımlanan Anayasa Mahkemesinin 13.11.2014 tarih, 2013/95 Esas ve 2014/176 Karar sayılı kararıyla iptal edildiğinden; 04.11.1983 tarihinden sonra el atılan taşınmazlar yönünden, kamulaştırmasız el atma nedeniyle açılan davalarda, mahkeme ve icra harçlarının nisbi olarak uygulanması gerekmektedir. Buna göre mahkemece nisbi harca hükmedilmesi gerekirken maktu harca hükmedilmiş olması,
+Doğru görülmemiştir.
+Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA, temyiz peşin harçlarının istek halinde temyiz edenlere iadesine, 01.06.2015 gününde oybirliğiyle karar verildi.
