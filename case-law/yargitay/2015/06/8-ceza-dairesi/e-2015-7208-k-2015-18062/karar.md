@@ -1,0 +1,13 @@
+8. Ceza Dairesi 2015/7208 E. , 2015/18062 K.
+
+"İçtihat Metni" 6136 sayılı Yasaya aykırılık suçundan sanık A.. K.. hakkında 24.12.2009 tarihli verilen hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanmasına ve 6136 sayılı Yasanın 13/1. madde ve fıkrası uyarınca hükümlülüğüne dair; Asliye Ceza Mahkemesinin 21.10.2014 gün ve 2014/175 esas, 2014/461 karar sayılı hükmün süresi içinde Yargıtay'ca ince- lenmesi sanık müdafii tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Baş- savcılığından tebliğname ile daireye gönderilmekle incelendi:
+
+Gereği görüşülüp düşünüldü:
+
+1- CMK.nun 231/11. maddesine göre hükmün açıklanmasına yönelik kararda; hükmün açıklanmasının geri bırakılmasına ilişkin ilk hükmün ortadan kalkması nedeniyle Türkiye Cumhuriyeti Anayasa'sının 141/3, CMK.nun 34 ve 230. maddeleri uyarınca yeni hükmün gerekçesinde, iddia ve savunmada ileri sürülen görüşlerin yazılması, kanıtların tartışılarak değerlendirilmesi, hükme esas alınan ve reddedilen kanıtlar ile mahkemece ulaşılan kanaatin, sanığın suç oluşturduğu veya oluşturmadığı sabit görülen fiilin belirtilmesi ve bu fiilin nitelendirilmesinin yapılması suretiyle infazı kabil bir hüküm kurulması gerekirken, gerekçesiz olarak ve hükmün açıklaması geri bırakılan karara atıf yapılmak suretiyle hükümler kurulması,
+
+2- İstanbul Kriminal Polis Laboratuvarı Müdürlüğünün 06.05.2006 tarihli ekspertiz raporuna göre, 24.11.2005 tarihinde gerçekleşen silahla yaralama olayında kullanılan tabanca olduğunun tespit edilmesi, 6136 sayılı Yasaya aykırılık suçunun kesintisiz suçlardan olması ve iddianamenin düzenlenmesi ile hukuki kesintinin oluşması karşısında, sanığın mükerrer cezalandırılmasının önlenmesi bakımından bahsi geçen olay nedeniyle sanık hakkında 6136 sayılı Yasaya aykırılık suçundan dava açılıp açılmadığı saptanarak mümkün olduğunda davaların birleştirilmesi, aksi halde incelenerek dosya içerisine alınıp bu davaları ilgilendiren delillerin onaylı örneklerinin dosyaya konulduktan sonra tüm delillerin birlikte değerlendirilerek sanığın hukuki durumunun buna göre takdir ve tayini gerektiği gözetilmeden, eksik incelemeyle yazılı biçimde hüküm kurulması,
+
+3- Davaya konu silahın atışa elverişli olup olmadığı ve 6136 sayılı Yasa kapsamında bulunup bulunmadığı hususunun belirtildiği raporun dosyada bulunmaması,
+
+Yasaya aykırı, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi gereğince (BOZUL- MASINA), 01.06.2015 gününde oybirliğiyle karar verildi.
