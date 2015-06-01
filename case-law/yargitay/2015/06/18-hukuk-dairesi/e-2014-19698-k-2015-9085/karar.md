@@ -1,0 +1,8 @@
+(Kapatılan) 18. Hukuk Dairesi 2014/19698 E. , 2015/9085 K.
+
+"İçtihat Metni"Davacılar ... vd. ile davalı ... aralarındaki ... İli ... Mahallesi ... ada ... parsel sayılı taşınmazın kamulaştırmasız el atma nedenine dayalı olarak bedelinin tahsili davasına dair ... 1.Asliye Hukuk Mahkemesinden verilen 19.11.2013 günlü ve 2012/428-2013/513 sayılı hükmün onanması hakkında Dairece verilen 16.06.2014 günlü ve 2014/2068-10596 sayılı ilama karşı davacılar vekili tarafından karar düzeltme isteminde bulunulmuş, mahkemece harç ve avansın verilen sürede yatırılmaması nedeniyle karar düzeltme isteminin reddedilmesi üzerine davacılar vekili bu kez verilen ret kararını temyiz etmiştir.
+Bu isteğin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+Her ne kadar mahkemece harç ve masrafların yatırılmadığı belirtilerek davacılar vekilinin karar düzeltme talebi ek karar ile reddedilmiş ise de, Yargıtay kararlarına karşı, karar düzeltme talebinde bulunulması halinde inceleme yetkisi ilgili Hukuk Dairesine ait olduğundan ... 1. Asliye Hukuk Mahkemesinin 02.10.2014 gün ve 2012/428-2013/513 sayılı ek kararının kaldırılmasına karar verildikten sonra yapılan incelemede; davacılar vekilinin karar düzeltme yoluna başvurduğu halde posta ve tebliğ giderlerini yatırmadığı, mahkemece belirlenen süre içerisinde de muhtırada sözü edilen masrafı mahkeme veznesine depo etmediği anlaşıldığından, karar düzeltmeye başvurma hakkı ortadan kalkmış olmakla vaki karar düzeltme isteğinin REDDİNE, karar düzeltme harcının istek halinde düzeltme isteyene iadesine, 01.06.2015 gününde oybirliğiyle karar verildi.
