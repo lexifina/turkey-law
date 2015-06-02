@@ -1,0 +1,13 @@
+11. Hukuk Dairesi 2014/10800 E. , 2015/7490 K.
+
+"İçtihat Metni"MAHKEMESİ : YOZGAT 2. ASLİYE HUKUK MAHKEMESİ
+TARİHİ : 21/11/2013
+NUMARASI : 2013/145-2013/875
+
+Taraflar arasında görülen davada Yozgat 2. Asliye Hukuk Mahkemesi’nce bozmaya uyularak verilen 21/11/2013 tarih ve 2013/145-2013/875 sayılı kararın duruşmalı olarak incelenmesi davacı vekili tarafından istenmiş olup, duruşma için belirlenen 02/06/2015 günü başkaca gelen olmadığı yoklama ile anlaşılıp hazır bulunan davalılar vekili Av. S.. Y.. dinlenildikten sonra duruşmalı işlerin yoğunluğu ve süre darlığından ötürü işin incelenerek karara bağlanması ileriye bırakıldı. Tetkik Hakimi tarafından düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, müvekkillinden yüksek faiz getireceği ve istendiği an geri ödeneceği garantisi ile (11.248,42) Euro tahsil edildiğini, daha sonra müvekkiline bu paranın geri ödenmesinin mümkün olmadığının bildirildiğini, davalıların Bankacılık Kanunu'na aykırı şekilde mevduat topladığını, SPK'na aykırı olarak aracılık faaliyetinde bulunup hisse senetlerini halka arz ettiklerini, bu konuda davalı D.. U.. ve dava dışı diğer yöneticiler hakkında verilen ceza kararının kesinleştiğini, şirket defterlerinin de usulüne uygun tutulmadığını ve bu konuda da anılan yöneticiler hakkında mahkumiyet kararı verilip kesinleştiğini ileri sürerek, müvekkilinin davalı şirketle ortaklık ilişkisi bulunmadığının tespitini, şimdilik (11.248,42) Euro karşılığı (20.919,81) TL'nın temerrüt faiziyle birlikte davalılardan tahsilini talep ve dava etmiştir.
+Davalılar vekili, davanın reddini savunmuştur.
+Mahkemece, bozma ilamına uyularak yapılan yargılama ve dosya kapsamına göre, açılan davanın ispatlanabilmesi ve davacının davadaki haklılığının tespiti için mahkemece bozma ilamı gereğince bilirkişi heyetinden rapor alınmasının gerektiği, davacının kesin süreye rağmen bilirkişi ücretini yatırmadığı gerekçesiyle, davanın reddine karar verilmiştir.
+Kararı, davacı vekili temyiz etmiştir.
+Dosyadaki yazılara, mahkemece uyulan bozma kararı gereğince hüküm verilmiş olmasına ve delillerin takdirinde bir isabetsizlik bulunmamasına göre, davacı vekilinin bütün temyiz itirazları yerinde değildir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacı vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, takdir olunan 1.100 TL duruşma vekalet ücretinin davacıdan alınarak davalılara verilmesine, aşağıda yazılı bakiye 2,50 TL temyiz ilam harcının temyiz edenden alınmasına, 02/06/2015 tarihinde oybirliğiyle karar verildi.
