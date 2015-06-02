@@ -1,0 +1,13 @@
+15. Ceza Dairesi 2013/12963 E. , 2015/26083 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Ceza Mahkemesi
+SUÇ : Güveni kötüye kullanma
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+Güveni kötüye kullanma suçunun oluşabilmesi için; failin bir malın zilyedi olması,malın iade edilmek veya belirli bir şekilde kullanmak üzere faile rızayla tevdi ve teslim edilmesi,failin kendisine verilen malı,veriliş gayesinin dışında,zilyedi olduğu malda malikmiş gibi satması, rehnetmesi tüketmesi,değiştirmesi veya bozması ve benzeri şekillerde tasarrufta bulunması ya da devir olgusunu inkar etmesi şeklinde, kendisine veya başkasına yarar sağlaması gerekmektedir.
+Sanığın, katılan ...'den 21/12/2009 günü iki günlüğüne bir araç kiraladığı, Manavgat'a giden sanığın arabanın arızalanması üzerine arabayı tamirciye bıraktığı, aracın ruhsatını yanına aldığı, tamircinin aracın ertesi gün yapılacağını söylediği, ancak sanığın ertesi gün aracı almaya gitmediği, aracı da vermesi gereken günde katılana vermediği, sanığın bu şekilde üzerine atılı suçu işlediğinin iddia edildiği olayda; sanık, tanık ve katılan beyanları ile tüm dosya kapsamına göre, atılı suçun sanık tarafından işlendiği anlaşılmakla hakkında verilen mahkumiyet kararında bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre sanığın yerinde görülmeyen sair temyiz itirazlarının reddine, Ancak;
+a-Hapis cezası alt sınırdan tayin edildiği halde adli para cezası belirlenirken yeterli ve yasal gerekçe gösterilmeksizin, aynı gerekçeyle tam gün sayısının asgari hadden uzaklaşılması suretiyle belirlenerek sanığa fazla ceza tayini,
+b-5237 sayılı TCK’nın 53/4. maddesi gereğince, kısa süreli hapis cezası ertelenen sanık hakkında 5237 sayılı aynı Kanunun 53/1 maddesi maddesinde gösterilen hak yoksunluklarına hükmedilemeyeceğinin gözetilmemesi,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu nedenlerle yerinde görülmüş olduğundan, hükmün 5320 sayılı yasanın 8.maddesi uyarınca uygulanması gereken CMUK'un 321.maddesi gereğince BOZULMASINA; fakat, bu aykırılığın yeniden duruşma yapılmaksızın aynı Kanun'un 322.maddesi uyarınca düzeltilmesi mümkün bulunduğundan; hüküm fıkrasından ”TCK 53.madde gereğince sanık hakkında güvenlik tedbirlerine hükmedilmesine” ilişkin kısmın çıkartılması ve hüküm fıkrasından, adli para cezasının uygulanmasına ilişkin olarak sırasıyla "180 gün", "150 gün" ve ''3.000 TL'' adli para cezası terimlerinin tamamen çıkartılarak yerine, sırasıyla ''5 gün'', ''4 gün'', ''80 TL'' adli para cezası ibaresinin eklenmesi suretiyle hükmün DÜZELTİLEREK ONANMASINA, 02.06.2015 tarihinde oybirliğiyle karar verildi..
