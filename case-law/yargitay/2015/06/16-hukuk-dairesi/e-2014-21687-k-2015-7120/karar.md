@@ -1,0 +1,8 @@
+16. Hukuk Dairesi 2014/21687 E. , 2015/7120 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca duruşmalı olarak incelenmesi istenilmekle; duruşma için belli edilen gün ve saatte temyiz eden... vs. vekili Avukat ... ile aleyhine temyiz istenilen ... vekili Avukat ... geldiler. Gelenlerin yüzlerine karşı duruşmaya başlandı. Tarafların sözlü açıklamaları dinlendikten sonra duruşmanın bittiği bildirildi. Süresi içinde inceleme raporu ve dosyadaki belgeler okundu. GEREĞİ GÖRÜŞÜLDÜ:
+Arazi kadastrosu sonucunda ... Köyü çalışma alanında bulunan 140 ada 1 parsel sayılı 13.654,93 metrekare yüzölçümündeki taşınmaz beyanlar hanesine 6831 sayılı Yasa'nın 2/B maddesi uyarınca ... adına orman sınırları dışına çıkarıldığı şerhi verilerek tarla niteliği ile ... adına tespit edilmiş, 27.06.1997 tarihinde de orman niteliği ile hükmen tescil edilmiştir. Davacılar ... ve ..., satın almaya dayanarak adlarına zilyetlik şerhi verilmesi istemi ile dava açmıştır. Mahkemece yapılan yargılama sonunda davanın reddine karar verilmiş, hüküm davacılar vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, Yargıtay duruşması için belirlenen 1.100.00 TL vekalet ücretinin davacılardan alınarak duruşmada kendisini vekil ile temsil ettiren davalı ...ye verilmesine,
+aşağıda yazılı bakiye temyiz karar harcının temyiz edenlerden alınmasına, 02.06.2015 gününde oybirliği ile karar verildi.
