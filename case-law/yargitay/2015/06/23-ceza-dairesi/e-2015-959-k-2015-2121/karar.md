@@ -1,0 +1,16 @@
+23. Ceza Dairesi 2015/959 E. , 2015/2121 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Nitelikli dolandırıcılık, resmi belgede sahtecilik
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği görüşülüp düşünüldü:
+Gerekçeli karar başlığında katılan ... A.Ş.'nin “mağdur” olarak gösterilmesi mahallinde düzeltilebilir maddi hata olarak değerlendirilmiştir.
+Sanık ...'ın, nüfus cüzdanını kaybettiğinden bahisle muhtarlığa müracaat ettiği, amcasının oğlu ...'ın kimlik bilgilerini vererek nüfus cüzdanı talep belgesi düzenlettiği ve nüfus müdürlüğünden üzerinde kendi fotoğrafı bulunan, ancak ...'ın kimlik bilgilerine göre düzenlenmiş nüfus cüzdanını aldığı, daha sonra sahte nüfus cüzdanını kullanarak katılan şirketin ...Kredi Kolay Şube Müdürlüğünden tüketici kredisi sözleşmesi imzalayıp 6.700 TL kredi kullandığı anlaşıldığından, nitelikli dolandırıcılık ve resmi belgede sahtecilik suçlarının oluştuğuna yönelik kabulde bir isabetsizlik görülmemiştir.
+1-Resmi belgede sahtecilik suçundan verilen hükme yönelik temyiz incelemesinde;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, katılan vekilinin yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA,
+2-Nitelikli dolandırıcılık suçundan verilen hükme yönelik temyiz itirazlarının incelenmesinde;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, katılan vekilinin yerinde görülmeyen temyiz itirazlarının reddine,
+Ancak;
+5237 sayılı TCK'nın 158. maddesinin 1. fıkrasının (e), (f), (j) ve (k) bentlerinde belirtilen nitelikli hallerde suçtan elde edilen haksız menfaati belli ise; TCK'nın 52. madde hükmü de gözetilmek sureti ile haksız menfaatin iki katından az olmayacak şekilde temel adli para cezası aynı Kanun'un 61. maddesi uyarınca gün olarak belirlenerek artırım ve indirimler gün üzerinden yapıldıktan sonra, ortaya çıkacak sonuç gün sayısı ile bir gün karşılığı 52/2. madde hükmü gereğince 20-100 TL arasında takdir edilecek miktarın çarpılması neticesinde sonuç adli para cezasının belirlenmesi gerekirken doğrudan elde edilen haksız menfaatin iki katı esas alınıp indirimin de bu miktar üzerinden yapılması suretiyle infazda tereddüt oluşturacak şekilde ceza tayini,
+Bozmayı gerektirmiş, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, ancak yeniden duruşma yapılmasını gerektirmeyen bu hususun aynı Kanun'un 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, hüküm fıkrasından adli para cezasına ilişkin kısımların tamamen çıkartılması ve ''670 gün karşılığı adli para cezasının TCK'nın 62. maddesi gereğince 1/6 oranında indirilmesi suretiyle 558 gün karşılığı adli para cezasının TCK'nın 52/2. maddesi gereğince bir gün karşılığı 20 TL.den paraya çevrilerek sanığın 11.160 TL adli para cezası ile cezalandırılmasına'' ifadesinin eklenmesi suretiyle sair yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 02/06/2015 tarihinde oybirliği ile karar verildi.
