@@ -1,0 +1,7 @@
+5. Ceza Dairesi 2015/6557 E. , 2015/12032 K.
+
+"İçtihat Metni"Tebliğname No : 5 - 2015/95113
+
+Vergi Usul Kanununa aykırılık suçundan sanık M.. T..'in yapılan yargılanması sırasında; Kırıkkale 3. Asliye Ceza Mahkemesiyle Mersin 9. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+Kırıkkale 3. Asliye Ceza Mahkemesinin tefrikten sonraki 29/12/2014 gün ve 2014/669 E. 2014/606 K. sayılı yetkisizlik kararının mahiyeti itibariyle birleştirme uyuşmazlığı niteliğinde olduğu ve uyuşmazlığın Kırıkkale 3. Asliye Ceza Mahkemesiyle Mersin 7. Asliye Ceza Mahkemesi arasında olduğu gözetilerek yapılan incelemede;
+İncelenen dosya içeriğine göre, Kırıkkale 3. Asliye Ceza Mahkemesince birleştirme uyuşmazlığının çözümünden önce kamu davasının karara bağlandığı anlaşılmakla, bu aşamada davaların birlikte yürütülmesinde yarar görülmediğinden, Kırıkkale 3. Asliye Ceza Mahkemesinin 2013/507 Esas sayılı dava dosyası ile Mersin 7. Asliye Ceza Mahkemesinin 2013/964 Esas sayılı dava dosyalarının BİRLEŞTİRİLMESİNE YER OLMADIĞINA, davaların ayrı ayrı yürütülmesine, Mersin 7. Asliye Ceza Mahkemesinin 15/09/2014 gün ve 2013/964 E. 2014/425 K. sayılı BİRLEŞTİRME KARARININ KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 02/06/2015 tarihinde oybirliğiyle karar verildi.
