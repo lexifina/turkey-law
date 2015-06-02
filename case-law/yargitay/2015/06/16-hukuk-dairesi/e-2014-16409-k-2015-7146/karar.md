@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2014/16409 E. , 2015/7146 K.
+
+"İçtihat Metni"MAHKEMESİ :SULH HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+... Müdürlüğü'nce 3402 sayılı Kadastro Kanunu'nun 41. maddesi uyarınca re'sen yapılan düzeltme işlemi sırasında ... Köyü çalışma alanında bulunan ve tapuda davacılar ... ve ... adına kayıtlı olan 364 parsel sayılı 38.400,00 metrekare yüzölçümündeki taşınmaz, 33.672,84 metrekare yüzölçümlü olarak belirlenerek tapu kaydında düzeltme yapılmasına karar verilmiştir. Davacılar ... ve ... düzeltmenin usul ve yasaya aykırı yapıldığını, çekişmeli taşınmazın bulunduğu köyde kadastronun 1959 yılında, komşu Sofular Köyünde ise 1973 yılında yapıldığını, mükerrerlik durumunda sonra yapılan kadastronun hükümsüz olduğunu öne sürerek Sofular Köyü 3067 parsel maliki ... ile ...ne husumet yöneltmek suretiyle dava açmıştır. Mahkemece yapılan yargılama sonunda davanın reddine karar verilmiş; hüküm, davacılar ... ve ... vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı bakiye temyiz karar harcının temyiz edenlerden alınmasına, 02.06.2015 gününde oybirliği ile karar verildi.
