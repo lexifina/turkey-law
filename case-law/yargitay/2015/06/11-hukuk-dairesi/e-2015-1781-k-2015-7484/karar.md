@@ -1,0 +1,20 @@
+11. Hukuk Dairesi 2015/1781 E. , 2015/7484 K.
+
+"İçtihat Metni"MAHKEMESİ : YOZGAT 2. ASLİYE HUKUK MAHKEMESİ
+TARİHİ : 27/03/2014
+NUMARASI : 2013/82-2014/308
+
+Taraflar arasında görülen davada Yozgat 2. Asliye Hukuk Mahkemesi’nce verilen 27/03/2014 gün ve 2013/82-2014/308 sayılı kararı bozan Daire’nin 01/12/2014 gün ve 2014/14315-201418658 sayılı kararı aleyhinde davalılar vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği görüşülüp düşünüldü:
+Davacı vekili, davalı şirketin içinde bulunduğu Y. Grubu tarafından 1990 yılından itibaren Almanya başta olmak üzere birçok ülkede garanti verilerek binlerce insandan mevduat toplandığını, müvekkilinin 20.000 DM (10.225,83 Euro) karşılığı 18.629,42 TL karşılığında hisse senedi ile ortak olduğunu, parasını her istediği anda alabileceği garantisinin verildiğini, müvekkiline her hangi bir faiz ve para ödemesi yapılmadığını ileri sürerek müvekkili tarafından yatırılan 10.225,83 Euro (20.000 DM) karşılığı 18.629,42 TL'nın talep tarihinden itibaren işleyecek yasal faizi ile birlikte davalılardan tahsiline karar verilmesini talep ve dava etmiştir.
+Davalılar vekili, davanın reddini istemiştir.
+Mahkemece, uyulan bozma ilamı, alınan bilirkişi raporu ve tüm dosya kapsamına göre, davalı D.. U.. yönünden pasif husumet yokluğu nedeniyle, davalı şirket yönünden esastan davanın reddine dair verilen kararın davacı vekilince temyizi üzerine karar dairemizce bozulmuştur.
+Davalılar vekili, bu kez karar düzeltme isteminde bulunmuştur.
+Yargıtay ilamında benimsenen gerektirici sebeplere göre, davalılar vekilinin HUMK’nın 440. maddesinde sayılan hallerden hiçbirini ihtiva etmeyen karar düzeltme isteğinin reddi gerekir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davalılar vekilinin karar düzeltme isteğinin HUMK’nın 442. maddesi gereğince REDDİNE, alınması gereken 57,60 TL karar düzeltme harcı peşin ödenmiş olduğundan yeniden alınmasına yer olmadığına, 3506 sayılı Yasa ile değiştirilen HUMK'nın 442/3. maddesi hükmü uyarınca, takdiren 251,00 TL para cezasının karar düzeltilmesini isteyen davalılardan alınarak Hazine’ye gelir kaydedilmesine, 02/06/2015 tarihinde oyçokluğuyla karar verildi.
+
+KARŞI OY YAZISI
+
+Dava, geçerli şekilde ortaklık ilişkisinin kurulmadığının tespiti, hukuka aykırı şekilde kurulan yatırım ilişkisinin hükümsüzlüğü ve davalılar tarafından tahsil edilen paranın istirdadına ilişkindir.
+Mahkemece, hükmüne uyulan Dairemizin bozma ilamı doğrultusunda rapor düzenlenmesi için dosya Ticaret Hukuku Öğretim Üyesi, Mali Müşavir-Sermaye Piyasası Kurulu Bağımsız Denetçisi ve Sermaye Piyasası Hukuku Uzmanından oluşturulan bilirkişi kuruluna tevdi edilmiş, bilirkişi kurulu ibraz ettiği raporunda, davacının hisse senetlerini devren pay senedi almak surtiyle iktisap ettiği, payların T. kayıtlarında yer aldığı, bu tespit ve değerlendirmelere göre davacının davalı şirkete ortak olduğu, 6762 sayılı TTK'nın 405/2. maddesine göre şirkete sermaye olarak koyduğu nakti geri isteyemeyeceği, aynı Yasanın 329. maddesine göre de şirketin kendi hisse senetlerini geri almasının sınırlı hallerde mümkün olabilmesi nedeniyle, davacının bu yöndeki taleplerinin de yerinde görülemeyeceğini beyan etmişlerdir.
+Mahkemece, iddia, savunma, benimsenen bilirkişi raporu ve dosya kapsamına göre, davalı şirket yönünden davanın ispat olunamadığından, davalı D.. U.. yönünden ise pasif husumet yokluğundan davanın reddine karar verilmiştir.
+Dosya kapsamına, uyulan bozma kararı gereğince alınan bilirkişi kurulu raporuna göre hüküm verilmiş olmasına ve delillerin takdirinde bir isabetsizlik bulunmamasına göre, davalılar vekilinin karar düzeltme talebinin kabulü ile usul ve yasaya uygun yerel mahkeme kararının onanması gerektiği görüşünde olduğumdan, Dairemizin aksi yönde oluşan sayın çoğunluğunun kararına katılmıyorum. 02.06.2015
