@@ -1,0 +1,19 @@
+19. Hukuk Dairesi 2014/10988 E. , 2015/8176 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Ticaret Mahkemesi
+vek.Av. ...
+
+Taraflar arasındaki alacak davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kabulüne yönelik olarak verilen hükmün davalı vekili ve fer'i müdahil vekilince duruşmalı olarak temyiz edilmesi üzerine ilgililere çağrı kağıdı gönderilmişti. Belli günde davacı vek...ile fer'i müdahil vek...gelmiş, davalı taraftan kimse gelmemiş olduğundan onun yokluğunda duruşmaya başlanarak hazır bulunan avukatların sözlü açıklamaları dinlenildikten ve temyiz dilekçesinin süresinde olduğu anlaşıldıktan sonra dosya incelendi, gereği konuşulup düşünüldü.
+
+-KARAR-
+
+Davacı vekili, davalı şirketten satın alınan araçta, üretimden kaynaklanan ayıp olduğunu, değişim veya bedel iadesi yönündeki keşide ettikleri ihtarnamenin sonuçsuz kaldığını iddia ederek, aracın davalı satıcı firma tarafından geri alınarak araç bedeli 79.750 TL'nin ticari faiziyle birlikte tahsilini talep ve dava etmiştir.
+Davalı vekili cevabında, araçtaki arızanın, gizli ayıptan kaynaklı olmayıp, aracın kullanımından kaynaklandığını, müvekkili şirketçe servis olarak araçta meydana gelen zararın garanti kapsamında tamir edildiğini, sorunsuz olarak teslim edildiğini savunarak, davanın reddini istemiştir.
+... vekili, müvekkili şirketin dava konusu aracın yetkili ithalatçısı olup, davanın kabulü halinde davalı bayi tarafından müvekkili şirkete rücu edileceğinden davalı yanında fer'i müdahale talebinde bulunduklarını, davada zamanaşımı süresinin dolduğunu, araçta imalat hatası olmadığını, davacının aracı kötü kullanımından kaynaklanan arızaların meydana geldiğini, davacı talebinin koşullarının bulunmadığını savunarak, davanın reddine karar verilmesini istemiştir.
+Mahkemece iddia, savunma ve toplanan delillere göre, davaya konu aracın okul servisi olarak kullanılmak üzere alındığı, ancak aracın davacının araçtan beklediği faydayı azaltan özelliklere sahip olduğu bu haliyle araçta gizli ayıp olduğu, davalının aracın bu arızayı vermemesi için her 500 km'de bir otoyolda veya şehirlerarası yolda 20 dakika yüksek sürat ve devirde kullanılması gerektiğini ileri sürdüğü, oysa davacının aracı okul taşıtı olarak kullanmak üzere aldığı, aracın sürekli şehir içinde kullanılacağının davalı satıcının bilgisi dahilinde olduğu, zira aracı kendisinin okul taşıtı olarak dizayn edip sattığı ve okul taşıtına uygun olup olmadığını bilen kişi olduğunu, İl Trafik Komisyonunun 17.03.1999 tarihli kanun ile okul taşıtlarının büyükşehir dışına çıkışının yasaklandığı, bunun davalı tarafından bilinmesi gerektiği, el kitabında bu hususun yazdığını söyleyerek davalının bu sorumluluktan kurtulamayacağı, davalının, aracın bu özelliğini davacıya ayrıca bildirdiğine ve buna rağmen davacı tarafından satın alındığına dair bir delil sunulmadığı, davalının, davacıdan aracın okul taşıtına engel halinin gizlendiği, bu nedenle davacının aracın bedelini talep etme hakkına sahip olduğu gerekçesiyle davanın kabulüne karar verilmiş, hüküm davalı vekili ve fer'i müdahil vekili tarafından temyiz edilmiştir.
+
+.../...
+
+Dava, satılan malın ayıplı olduğu iddiasına dayanmaktadır. Davalı taraf arızanın kullanım hatasından kaynaklandığını savunmaktadır. Bu durumda mahkemece konusunda uzman bir bilirkişi veya bilirkişi heyetine inceleme yaptırılarak araçta ayıp olup olmadığının ve varsa bunun kullanım hatasından kaynaklanıp, kaynaklanmadığının tespit ettirilmesi ve sonucuna göre bir karar verilmesi gerekirken bu yönde inceleme yaptırılmadan eksik inceleme sonucu yazılı şekilde hüküm kurulması doğru görülmemiştir.
+SONUÇ : Yukarıda açıklanan nedenlerle hükmün davalı taraf yararına BOZULMASINA, vekili Yargıtay duruşmasında hazır bulunan fer'i müdahil Mercedes Benz Türk A.Ş. yararına takdir olunan 1.100,00 TL duruşma vekalet ücretinin davacıdan alınıp, fer'i müdahile verilmesine, peşin harçların istek halinde iadesine, 02.06.2015 gününde oybirliğiyle karar verildi.
