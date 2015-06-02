@@ -1,0 +1,7 @@
+1. Ceza Dairesi 2014/5833 E. , 2015/3586 K.
+
+"İçtihat Metni"MAHKEMESİ : Ağır ceza Mahkemesi
+SUÇ : Kasten öldürmeye teşebbüs.
+
+1) Oluşa ve tüm dosya kapsamına göre sanığın mağduru, bıçakla sol skapuia ve sol göğüs bölgelerinden hemopnömotoraksla hayati tehlike geçirmesine, sol el bileğinden ise basit bir tıbbi müdahaleyle giderilemeyecek nitelikte tendon lezyonuna neden olacak şekilde yaraladığı olayda, teşebbüs hükümlerini düzenleyen ve 9 ile 15 yıl arasında hapis cezası öngören TCK'nun 35. maddesinin uygulanması sırasında, meydana gelen tehlike ve zararın ağırlığı dikkate alınarak makul bir ceza tayini yerine, 11 yıl hapis cezası verilmesi ve TCK'nun 29 ile 62 maddeleri uyarınca yapılan indirimler sırasında 7 yıl 3 ay 15 gün hapis cezası yerine 6 yıl 3 ay şeklinde eksik ceza tayini, aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+2)Toplanan deliller karar yerinde incelenip, sanık ....'in mağdur ...'i öldürmeye teşebbüs suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suç niteliği tayin, haksız tahrik ve takdiri indirim sebebinin nitelik ve derecesi takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre verilen hükümde eleştiri nedeni dışında isabetsizlik görülmemiş olduğundan, sanık müdafıinin sübuta, meşru müdafaaya, haksız tahrike yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle hükmün tebliğnamedeki düşünce gibi (ONANMASINA), 02/06/2015 gününde oybirliği ile karar verildi.
