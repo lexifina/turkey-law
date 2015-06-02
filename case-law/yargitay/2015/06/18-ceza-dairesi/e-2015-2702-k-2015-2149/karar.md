@@ -1,0 +1,11 @@
+18. Ceza Dairesi 2015/2702 E. , 2015/2149 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Ceza Mahkemesi
+SUÇ : Hakaret
+HÜKÜM : Mahkumiyet
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü:
+Temiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+Katılan vekilinin hükümden sonra verdiği 03.03.2015 tarihli dilekçe ile şikayetinden vazgeçmesi karşısında, TCK’nın 73/4. maddesi uyarınca sanıktan şikayetten vazgeçmeyi kabul edip etmediği sorularak, sonucuna göre davanın düşmesine karar verilip verilmeyeceğinin değerlendirilmesi zorunluluğu,
+Bozmayı gerektirmiş, sanık ...'in temyiz nedenleri yerinde görüldüğünden tebliğnameye aykırı olarak, başkaca yönleri incelenmeksizin HÜKMÜN BOZULMASINA, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın esas/hüküm mahkemesine gönderilmesine, 02/06/2015 tarihinde oy birliğiyle karar verildi.
