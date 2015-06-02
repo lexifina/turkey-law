@@ -1,0 +1,10 @@
+11. Ceza Dairesi 2013/10721 E. , 2015/26569 K.
+
+"İçtihat Metni"Tebliğname No : 11 - 2011/344723
+MAHKEMESİ : Hatay 2. Asliye Ceza Mahkemesi
+TARİHİ : 21/06/2011
+NUMARASI : 2011/293 (E) ve 2011/471 (K)
+SUÇ : Özel belgede sahtecilik
+
+İlgili kurumdan 05.. numaralı hatta ilişkin, suç tarihlerini kapsar HTS raporlarının getirtilerek, en çok görüşme yapılan yeteri kadar şahsın ve tespiti halinde abonelik sözleşmesinde belirtilen adreste oturan şahısların tanık sıfatıyla dinlenmek suretiyle suça konu hattın fiilen kim tarafından kullanıldığı belirlenip, fiili olarak kullanan sanıktan başkası ise sanıkla yakınlık-tanışıklık durumunun da araştırılması yine mağdura ait nüfus cüzdanının gönderildiği faks numarası tespit edilerek sanıkla bir irtibatı olup olmadığının tespiti, sübutu halinde eylemin, hükümden sonra 19.02.2014 tarih ve 28918 sayılı Resmi Gazete’de yayımlanarak aynı gün yürürlüğe giren 6518 sayılı Kanunun 104 ve 105. maddeleri ile değişik 5809 sayılı Elektronik Haberleşme Kanunu'nun 63. maddesinin 10. fıkrası ile yaptırıma bağlanan 56. maddesinin 4. fıkrasındaki "Kişinin bilgisi ve rızası dışında işletmeci veya adına iş yapan temsilcisi tarafından abonelik tesisi, işlemi veya elektronik kimlik bilgisini haiz cihazların kayıt işlemi yapılamaz ve yaptırılamaz, bu amaçla gerçeğe aykırı evrak düzenlenemez, evrakta değişiklik yapılamaz ve bunlar kullanılamaz" ve 5. fıkrasındaki "Gerçeğe aykırı evrak düzenlemek veya değiştirmek suretiyle kişinin bilgi ve rızası dışında tesis edilmiş olan abonelikler kullanılamaz" hükmü karşısında; özel hüküm niteliğinde bulunan 5809 sayılı Elektronik Haberleşme Kanunu'nun 56. maddesindeki suçu oluşturacağı da gözetilerek, sonucuna göre sanığın hukuki durumunun takdir ve tayini gerekirken eksik araştırma sonucu yazılı şekilde hüküm tesisi,
+Yasaya aykırı, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 02.06.2015 gününde oybirliğiyle karar verildi.
