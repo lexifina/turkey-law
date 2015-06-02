@@ -1,0 +1,7 @@
+1. Ceza Dairesi 2014/4397 E. , 2015/3591 K.
+
+"İçtihat Metni"MAHKEMESİ : Ağır Ceza Mahkemesi
+SUÇ : Kardeşini öldürmeye teşebbüs, kasten öldürmeye teşebbüs
+
+1) Oluşa ve tüm dosya kapsamına göre, sanıkların mağduru, bıçakla batın, sol göğüs ve sol dirsek bölgelerinden, karaciğer, ince ve kalın bağırsak yaralanmalarıyla sinir kesisine ve hayati tehlike geçirmesine neden olacak şekilde yaraladıkları olayda, teşebbüs hükümlerini düzenleyen sanık ... yönünden 13 ile 20 yıl, sanık .... yönünden ise 9 ile 15 yıl arasında hapis cezası öngören TCK'nun 35. maddesinin uygulanması sırasında, meydana gelen tehlike ve zararın ağırlığı dikkate alınarak makul cezalar tayin edilmesi yerine, ...'ya 14 yıl, ....'a ise 10 yıl hapis cezası verilmesi, aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+2) Toplanan deliller karar yerinde incelenip, sanıklar...'un mağdur ...’i öldürmeye teşebbüs suçlarının sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suç nitelikleri tayin, takdiri indirim sebebinin nitelik ve derecesi takdir kılınmış, savunmaları inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre verilen hükümlerde eleştiri nedeni dışında isabetsizlik görülmemiş olduğundan, müdafiilerinin eksik incelemeye, sübuta, suç vasfına yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle, hükümlerin tebliğnamedeki düşünce gibi ONANMASINA, 02/06/2015 gününde oybirliği ile karar verildi.
