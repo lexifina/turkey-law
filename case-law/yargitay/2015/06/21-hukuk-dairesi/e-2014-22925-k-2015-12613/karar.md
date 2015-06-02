@@ -1,0 +1,8 @@
+21. Hukuk Dairesi 2014/22925 E. , 2015/12613 K.
+
+"İçtihat Metni"
+MAHKEMESİ :İş Mahkemesi
+
+Davacılar murisinin, iş kazası sonucu ölümünden doğan maddi ve manevi tazminatın ödetilmesi davasının yapılan yargılaması sonunda; bozmaya uyarak ilamda yazılı nedenlerle, davalılardan... aleyhine açılan davanın pasif husumet yokluğundan reddine, . ve ... aleyhine açılan dava atiye bırakıldığından karar verilmesine yer olmadığına, 93.699,00TL maddi ve manevi tazminatın yasal faiziyle birlikte diğer davalılardan müştereken ve müteselsilen alınarak davacılara verilmesine ilişkin hükmün süresi içinde temyizen incelenmesi, davalılardan... ve .... vekillerince istenilmesi ve de duruşma talep edilmesi üzerine, dosya incelenerek, işin duruşmaya tabi olduğu anlaşılmış ve duruşma için 02/06/2015 Salı günü tayin edilerek taraflara çağrı kağıdı gönderilmişti. Duruşma günü davalılardan .... ve .. .. vekili Avukat ... ile karşı taraf vekili Avuka.. geldiler. Diğer davalılar adına gelen olmadı. Duruşmaya başlanarak hazır bulunan Avukatların sözlü açıklamaları dinlendikten sonra duruşmaya son verilerek aynı gün Tetkik Hakim...tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği konuşulup düşünüldü ve aşağıda karar tesbit edildi.
+K A R A R
+Dosyadaki yazılara, kararın bozmaya uygun olmasına, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davalılardanb.. vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun olan hükmün ONANMASINA, Davacılar yararına takdir edilen 1.100.00TL. duruşma Avukatlık parasının karşı tarafa yükletilmesine, aşağıda yazılı temyiz harcının temyiz edenlere yükletilmesine, 02/06/2015 gününde oybirliğiyle karar verildi.
