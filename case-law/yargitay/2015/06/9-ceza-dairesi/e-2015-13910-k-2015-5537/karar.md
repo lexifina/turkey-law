@@ -1,0 +1,14 @@
+9. Ceza Dairesi 2015/13910 E. , 2015/5537 K.
+
+"İçtihat Metni"Mahkemesi : Asliye Ceza
+
+Kullanmak için uyuşturucu veya uyarıcı madde bulundurmak suçundan sanık...'un, 5237 sayılı Türk Ceza Kanununun 191/2. maddesi gereğince tedavi ve denetimli serbestlik tedbirine tabi tutulmasına, sanığın tedavi ve denetimli serbestlik tedbirine uygun davranması halinde davanın düşürülmesine dair ... Asliye Ceza Mahkemesinin 07.11.2014 tarihli ve 2014/545 esas, 2014/265 sayılı kararı ile ilgili olarak;
+Dosya kapsamına göre, 6545 sayılı Türk Ceza Kanunu İle Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanunun 85. maddesi ile 5320 sayılı Ceza Muhakemesi Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanuna eklenen geçici 7/2. maddede "Bu Kanunun yürürlüğe girdiği tarih itibarıyla Türk Ceza Kanununun 191 inci maddesinde tanımlanan suç nedeniyle yürütülen kovuşturmalarda, hakkında daha önce denetimli serbestlik veya tedavi tedbiri uygulanmayan kişilerle ilgili olarak 191 inci madde hükümleri çerçevesinde hükmün açıklanmasının geri bırakılması kararı verilir." şeklindeki düzenlemenin 28.06.2014 tarihli ve 29044 sayılı Resmi Gazetede yayınlanarak yürürlüğe girdiği nazara alındığında, hakkında daha önce denetimli serbestlik veya tedavi tedbiri uygulanıp, uygulanmadığı araştırılarak, uygulanmamış ise sanık hakkında hükmün açıklanmasının geri bırakılmasına karar verilmesi gerektiğinin gözetilmeden yazılı şekilde karar verilmesinde isabet görülmediğinden bahisle, 5271 sayılı CMK'nın 309. maddesi uyarınca anılan kararın bozulması lüzumu Adalet Bakanlığının 26.03.2015 tarih ve 2015/6756/21283 sayılı kanun yararına bozma talebine atfen, Yargıtay Cumhuriyet Başsavcılığının 06.04.2015 tarih ve 2015/116391 sayılı tebliğnamesi ile daireye ihbar ve dava evrakı tevdii kılınmakla;
+Dosya incelenerek gereği düşünüldü:
+Kovuşturması devam eden bu suç nedeniyle tedavi ve/veya denetimli serbestlik tedbiri uygulanmamış olan sanık hakkında, karardan önce 28.06.2014 tarihli Resmi Gazetede yayımlanarak yürürlüğe giren 6545 sayılı Kanunun 68.
+maddesi ile değiştirilen TCK'nın 191. maddesi ve aynı Kanunun 85. maddesi ile 5320 sayılı Kanuna eklenen geçici 7. maddenin 2. fıkrası uyarınca, 191. madde hükümleri çerçevesinde hükmün açıklanmasının geri bırakılmasına karar verilmesinde zorunluluk bulunduğunun anlaşılması karşısında kanun yararına bozma talebine dayanılarak düzenlenen tebliğnamedeki bozma isteği, incelenen dosya kapsamına nazaran bu gerekçeyle yerinde görüldüğünden, ... Asliye Ceza Mahkemesinin 07.11.2014 tarih ve 2014/545-2014/265 sayılı kararının CMK’nın 309. maddesi uyarınca BOZULMASINA, müteakip işlemlerin mahallinde yapılmasına, dosyanın gereği için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 02.06.2015 tarihinde oybirliğiyle karar verildi.
+
+H. Çolak M. Özkan R. Sarıoğlu D. Çetin C. Doğan Başkan V. Üye Üye Üye Üye
+
+Kararına Uygundur. A. D.
+Yazı İşl. Md.
