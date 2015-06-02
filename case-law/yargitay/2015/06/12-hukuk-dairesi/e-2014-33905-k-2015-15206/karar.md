@@ -1,0 +1,10 @@
+12. Hukuk Dairesi 2014/33905 E. , 2015/15206 K.
+
+"İçtihat Metni"MAHKEMESİ : ... İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki alacaklılar tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+Sair temyiz itirazları yerinde değil ise de;
+Alacaklılar tarafından borçlular hakkında 1 adet bonoya dayalı olarak başlatılan kambiyo senetlerine özgü haciz yoluyla ile icra takibinde; borçluların, örnek 10 numaralı ödeme emri tebliği üzerine yasal süre ,çerisinde icra mahkemesine yaptıkları başvuruda ; sair şikayetlerinin yanı sıra takip dayanağı bono bedelinin ödendiğini ileri sürerek borca itiraz ettikleri, mahkemece; borca itirazın kabulü ile takibin iptaline karar verildiği görülmektedir.
+İİK'nun 168/5. maddesine dayalı borca itiraz hakkında uygulanması gereken aynı kanunun 169/a-5 maddesinin 5. fıkrasında; "İtirazın kabulü kararı ile takip durur" hükmüne yer verilmiştir.
+Mahkemece, borçlunun borca itirazı kabul edildiğine göre, İİK’nun 169/a-5. maddesi uyarınca takibin durdurulmasına karar verilmesi gerekirken; takibin iptali yönünde hüküm tesisi isabetsiz olup, hükmün bu nedenle bozulması gerekir ise de, anılan yanlışlığın giderilmesi yeniden yargılama yapılmasını zorunlu kılmadığından, kararın düzeltilerek onanması gerekmiştir.
+SONUÇ :Alacaklıların temyiz itirazlarının kısmen kabulü ile Kemer İcra Hukuk Mahkemesi’nin 18.09.2014 tarih ve 2014/128 E. - 2014/167 K. sayılı kararının hüküm bölümünün birinci bendinde yer alan, "İPTALİNE" sözcüğünün karar metninden çıkarılmasına, yerine "DURDURULMASINA" sözcüğünün yazılmasına, kararın düzeltilmiş bu şekliyle İİK'nun 366. ve HUMK’nun 438. maddeleri uyarınca (ONANMASINA), mahkeme kararı düzeltilerek onandığından harç alınmasına yer olmadığına, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 02.06.2015 gününde oybirliğiyle karar verildi.
