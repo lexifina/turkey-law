@@ -1,0 +1,12 @@
+10. Hukuk Dairesi 2015/8397 E. , 2015/10803 K.
+
+"İçtihat Metni"Mahkemesi : İş Mahkemesi
+Dava, rücuen tazminat istemine ilişkindir.
+
+Mahkemece, ilamında belirtildiği şekilde davanın kısmen kabulüne karar verilmiştir.
+Hükmün, davacı Kurum ve davalılardan...ve ... vekili tarafından temyiz edilmesi üzerine, temyiz isteklerinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ... arafından düzenlenen raporla dosyadaki kâğıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+1-Davanın yasal dayanağını oluşturan 506 sayılı Yasanın 26. maddesinde ki halefiyet ilkesi uyarınca, Kurumun rücu alacağı; hak sahiplerinin tazmin sorumlularından isteyebileceği maddi zarar (Tavan) miktarı ile sınırlı iken, ...’nin, 21.03.2007 gün ve 26649 sayılı Resmi Gazetede yayınlanan 23.11.2006 gün ve E:2003/10, K:2006/106 sayılı kararı ile 26. maddedeki “…sigortalı veya hak sahibi kimselerin işverenden isteyebilecekleri miktarla sınırlı olmak üzere…” bölümünün Anayasaya aykırılık nedeniyle iptali sonrasında, Kurumun rücu hakkının, yasadan doğan kendine özgü ve sigortalı ya da hak sahiplerinin hakkından bağımsız basit rücu hakkına dönüşmüş olması karşısında, ilk peşin değerli gelirler ile harcama ve ödemelerin; tazmin sorumlularının kusuruna isabet eden miktarıyla sınırlı kısmına hükmedilmesi gerekirken, gerçek zarar tavan hesabı yapılmış olması ve peşin değerli gelirin 506 sayılı Kanunun 92. maddesi gözetilmeksizin belirlenmesi isabetsizse de, bu hususlar temyiz edenin sıfatına göre bozma sebebi sayılmamıştır. .
+2-Davalılardan ... ve ... lehine, karar tarihi itibariyle de yürürlükte olan Avukatlık Asgari Ücret Tarifesi’ne göre reddedilen miktar üzerinden nisbi vekalet ücretine hükmetmek gerekirken, yazılı şekilde hüküm tesisi usul ve yasaya aykırı olup, bozma nedenidir.
+./..
+Ne var ki; bu aykırılıkların giderilmesi yeniden yargılama yapılmasını gerektirmediğinden hüküm bozulmamalı, 6100 sayılı Hukuk Muhakemeleri Kanununun geçici 3. maddesindeki atıf gözetilerek, Hukuk Usulü Muhakemeleri Kanununun 438. maddesi gereğince düzeltilerek onanmalıdır.
+S O N U Ç : Hüküm fıkrasına son paragraf olarak "Davanın reddi nedeniyle kendini vekille temsil ettiren davalılardan... ve ... lehine 1.233, 53 TL vekalet ücretinin davacı Kurumdan alınarak davalı ... ve ..'ne verilmesine" cümlesinin yazılmasına ve hükmün bu şekilde DÜZELTİLEREK ONANMASINA, aşağıda yazılı temyiz harcının davalılardan ...'den alınmasına, 02.06.2015 gününde oybirliğiyle karar verildi.
