@@ -1,0 +1,16 @@
+20. Hukuk Dairesi 2014/8784 E. , 2015/5164 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki davadan dolayı yerel mahkemece verilen hüküm davacı ... vekili, müdahil ...... Yönetimi vekili ile davalı ... ve birleşen dosya davalısı ... tarafından temyiz edilmekle, dosya incelendi gereği düşünüldü:
+
+K A R A R
+
+Temyiz incelemesi yapılabilmesi için;
+1) Çekişmeli taşınmazlar ve geniş çevresini gösterir ve sınırında varsa komşu köylere ait orijinal kadastro paftaları getirtilerek, taşınmazlara komşu ve yakın komşu parsellere ait kadastro tutanak suret ve eklerinin, varsa dayanak tapu ve vergi kayıt örneklerinin tüm tedavülleriyle birlikte, davalı iseler dava dosyalarının, kesinleştilerse kadastroca oluşan son tapu kayıt örneklerinin getirtilerek,
+2) Çekişmeli taşınmazların sınırında başka köy kadastro sınırları var ise, dosya fen bilirkişine verilerek, çekişmeli taşınmazlar ve komşu köy kadastro paftalarının kenarlaştırılması istenerek düzenlenecek rapor ve krokinin,
+3) Çekişmeli taşınmazların bulunduğu yörede orman kadastrosu yapılıp yapılmadığının sorularak, yapılmış ise çekişmeli taşınmazlara komşu orman kadastro tutanağı ve orijinal kadastro pafta örneğinin istenerek,
+4) Dayanak 1304 tarih 149, 201 ve 211 yoklama numaralı tapu kayıtlarının ve 1973 tarih 21 tahrir numaralı vergi kayıtlarının, ilk tesisinden itibaren tüm gittileriyle birlikte tapu müdürlüğünden getirtilmesi; tapu kayıtları tescil hükmü ile oluşmuş ise dava dosyasının, yine, bu tapu kayıtlarının kadastro sırasında revizyon görüp görmediği sorularak, revizyon gördüğü parseller var ise, bunlara ilişkin tutanak örnekleri ile davalı olanlara ait dava dosyaları asıllarının, kesinleştilerse tapu kayıt örneklerinin; revizyon görmemiş ise nedeninin sorularak alınacak cevabî yazının dosyaya konulması,
+5) Dava dosyasının, hükme esas alınan raporları düzenleyen fen ve orman bilirkişilerine verilerek orijinal-renkli (renkli fotokopi) en eski tarihli ve 1980-1990'lı yıllara ait memleket haritası ve hava fotoğrafı (1/5000 ve 1/25000 ölçekli olarak ayrı ayrı) ölçeğini çekişmeli taşınmazlar ve geniş çevresini gösterir kadastro paftası ölçeğine, yine bu kadastro paftası ölçeğinin de memleket haritası ve hava fotoğrafı ölçeğine bilgisayar ortamında (Net-Cad veya benzeri programlar kullanılarak) çevrildikten sonra, her iki harita komşu ve yakın komşu parselleri de gösterecek şekilde birbiri üzerine aplike edilmek suretiyle, çekişmeli taşınmazların konumunu çevre parsellerle birlikte en eski ve yeni tarihli memleket haritası ve hava fotoğrafları üzerinde gösterecekleri ve çekişmeli taşınmazlar ve çevresinin hava fotoğraflarında ne olduğu ve bitki örtüsünün ne olarak göründüğünün ve kullanım durumunun ne olduğunun açıklanması suretiyle düzenlenecek müşterek imzalı raporun alınarak,
+bu dosya içine konulması; ayrıca, dava dosyasının 6100 sayılı Kanunun geçici 3. maddesi atfıyla HUMK'nın 433/3. maddesi ve Hukuk Muhakemeleri Kanunu Yönetmeliğine uygun olarak tarih ve işlem sırasına göre düzenlenip, dizi pusulasına bağlandıktan sonra gönderilmesi gerekmektedir.
+SONUÇ: Değinilen eksiklikler giderilmek üzere, dosyanın yerel mahkemeye gönderilmesine 02/06/2015 günü oy birliği ile karar verildi.
