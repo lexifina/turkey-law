@@ -1,0 +1,12 @@
+12. Ceza Dairesi 2014/23002 E. , 2015/9465 K.
+
+"İçtihat Metni"Tebliğname No : 12 - 2014/164644
+Mahkemesi : Siirt Ağır Ceza Mahkemesi
+Tarihi : 22/01/2014
+Numarası : 2013/146 – 2014/23
+
+Davacı vekilinin 26.02.2007 tarihli dilekçesi ile müvekkili davacının bir suç soruşturması nedeniyle tutuklu kaldığını, yapılan yargılama sonunda üzerine atılı suçtan beraatine hükmedildiğini belirterek 466 sayılı Kanun gereğince maddi ve manevi tazminat istemine ilişkin açılan davanın mahkemece kısmen kabulüne ilişkin hüküm, davalı vekili ve davacı vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Tazminat davasının dayanağını oluşturan Van Devlet Güvenlik Mahkemesinin, 1998/7 Esas - 2000/25 Karar sayılı ceza dava dosyasının incelenmesinde; sanığın (davacının) terör örgütüne yardım etme suçundan, tutuklu kaldığı ve yapılan yargılama sonunda beraatine hükmedildiği, hükmün temyiz incelemesi sonucu 30.11.2006 tarihinde kesinleştiği, tazminat davasının 26.02.2007 tarihinde işlem tarihi itibariyle yürürlükte bulunan 466 sayılı Kanun gereğince öngörülen süre içinde yetkili ve görevli mahkemeye açıldığı, dava için kanunda öngörülen yasal şartların oluştuğu anlaşılmakla,
+Bozma ilamına uyularak yapılan yargılamaya, toplanan ve karar yerinde açıklanan delillere, mahkemenin kovuşturma sonucunda oluşan inanç ve takdirine, gösterilen gerekçeye ve uygulamaya göre, davalı vekilinin tüm, davacı vekilinin sair temyiz itirazlarının reddine, ancak;
+Davanın kısmen kabul edilmesi karşısında davacı lehine karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi gereğince maktu vekalet ücretine hükmedilmesi gerekirken dilekçe yazma ücretine karar verilmesi,
+Kanuna aykırı olup, davacı vekilinin temyiz itirazı bu itibarla yerinde görüldüğünden, hükmün bu nedenle 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılamayı gerektirmeyen bu konuda, aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden hükmün vekalet ücretine ilişkin 4. bendinin hükümden bütünüyle çıkartılarak yerine 4. bent olarak “Karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi gereğince 3.000 TL maktu vekalet ücretinin davalıdan alınarak davacıya verilmesine,” ibaresinin eklenmesi suretiyle sair yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 02.06.2015 tarihinde oybirliğiyle karar verildi.
