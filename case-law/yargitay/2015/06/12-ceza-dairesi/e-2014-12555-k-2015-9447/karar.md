@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2014/12555 E. , 2015/9447 K.
+
+"İçtihat Metni"Mahkemesi : Asliye Ceza Mahkemesi
+Suç : 2863 sayılı Kanuna aykırılık
+
+2863 sayılı Kanuna aykırılık suçundan sanıkların beraatlerine ilişkin hükümler, katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, incelenen dosya kapsamına göre katılan vekilinin, sair temyiz itirazlarının reddine, ancak;
+...Koruma Bölge Kurulu'nun 15/09/2004 gün, 59 sayılı kararı ile tespit ve ilan edilen, aynı Kurul'un 08/03/2005 gün, 423 sayılı kararı ile sınırları yeniden düzenlenen "... cami ve çevresi kentsel sit alanı etkileme geçiş alanı” içerisinde kalmakta olan ... ilçesi, ... mahallesi,.. pafta, 71 ada, 19 parsel sayılı taşınmazın izinsiz olarak zemin kat dış kısmına taş kaplama yapılıp, kapı ve pencerelerinin değiştirildiği, iç ve dış boya yapıldığının tespit edilmesi üzerine, yapı maliki olan sanıklar hakkında açılan kamu davası ile ilgili olarak, sanık... müdafinin 07/05/2013 tarihli celsede,... Asliye Ceza Mahkemesi'nin 2012/466 esas sayılı dosyası üzerinden, sanıklara isnat edilen eylemle ilgili olarak yargılama yapıldığına ilişkin beyanları karşısında,... Asliye Ceza Mahkemesi'nin 2012/466 esas sayılı dava dosyası getirtilip, iddianameye konu eylemler incelenip, iddianameye konu tutanaklar karşılaştırılarak sanıklar hakkında aynı fiil nedeniyle önceden verilmiş bir hüküm veya açılmış bir davanın olup olmadığı açıklığa kavuşturulup, sonucuna göre sanıkların hukuki durumlarının takdir ve tayini gerektiğinin nazara alınmaması,
+Kanuna aykırı olup, katılan vekilinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan, hükmün 5320 sayılı Kanun'un 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca, isteme aykırı olarak BOZULMASINA, 02/06/2015 tarihinde oybirliğiyle karar verildi.
