@@ -1,0 +1,10 @@
+6. Hukuk Dairesi 2014/9246 E. , 2015/5330 K.
+
+"İçtihat Metni"MAHKEMESİ . Sulh Hukuk Mahkemesi
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı alacak ve kiracılığın tespiti davasına dair karar, davalı ve davacı tarafından süresi içinde temyiz edilmiş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Dava, kiracı tarafından açılan, rödovans sözleşmesinin halen yürürlükte olduğunun tespiti ve alacak istemine ilişkindir. Mahkemece, davanın ticari nitelikte olduğu belirtilerek görevsizlik kararı verilmiş, hüküm davacı ve davalı vekili tarafından temyiz edilmiştir.
+01.10.2011 tarihinde yürürlüğe giren 6100 Sayılı HMK.nun 4/1-a maddesine göre "Kiralanan taşınmazların, 09.06.1932 tarihli ve 2004 Sayılı İcra ve İflas Kanununa göre ilamsız icra yoluyla tahliyesine ilişkin hükümler ayrık olmak üzere, kira ilişkisinden doğan alacak davaları da dahil olmak üzere tüm uyuşmazlıkları konu alan davalar ile bu davalara karşı açılan davalarda" Sulh Hukuk Mahkemesi görevlidir. Mahkemelerin görevi kamu düzenine ilişkin kurallardan olup, yargılamanın her aşamasında istek üzerine ya da re'sen gözetilmesi gerekir.
+Somut olayda, davacı kiralacı, davalı kirayanın 26.03.2013 tarihli rödovans sözleşmesinden kaynaklanan yükümlülüklerine aykırı davrandığını belirterek sözleşmenin geçerli olduğunun tespiti ve yaptığı masraflar bedelinin tahsili isteminde bulunmuş olup, uyuşmazlık taraflar arasındaki kira ilişkisinden kaynaklanmaktadır. Dava, 6100 Sayılı HMK'nun yürürlüğe girmesinden sonra 06.03.2014 tarihinde açıldığına göre davaya bakmakla Sulh Hukuk Mahkemesi görevlidir. Bu durumda mahkemece işin esasının incelenerek sonucuna göre karar verilmesi gerekirken, yazılı gerekçe ile Asliye Ticaret Mahkemesinin görevli olduğundan bahisle görevsizlik kararı verilmesi doğru değildir.
+Hüküm bu nedenle bozulmalıdır.
+SONUÇ:Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulü ile 6100 sayılı HMK.ya 6217 Sayılı Kanunla eklenen geçici 3.madde hükmü gözetilerek HUMK.nın 428.maddesi uyarınca hükmün BOZULMASINA, istek halinde peşin alınan temyiz harcının temyiz edene iadesine, 02.06.2015 tarihinde oybirliğiyle karar verildi.
