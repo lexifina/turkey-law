@@ -1,0 +1,4 @@
+10. Hukuk Dairesi 2015/1921 E. , 2015/10763 K.
+
+"İçtihat Metni"... adına Av. ... ile 1-Sosyal Güvenlik Kurumu Başkanlığı adına Av. ..., 2-... Ltd. Şti. aralarındaki dava hakkında ... 3. İş Mahkemesi'nden verilen 26.11.2014 günlü ve 2013/236 E., 2014/582 K. sayılı hükmün, davacı vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Davacının, bağkur sigortalılığa ilişkin prim ödemelerini gösteriri şekilde şahsi sicil dosyasının, vergi mükellefiyeti kayıtlarının ilgili yerlerden araştırılarak bu konudaki belgelerin temininden sonra, dosyanın temyiz incelemesi için gönderilmek üzere dosyanın mahallîne GERİ ÇEVRİLMESİNE, davacı vekilinin temyiz itirazlarının bu noksanlık giderilip dosya geldikten sonra incelenmesine, 02.06.2015 gününde oybirliğiyle karar verildi.
