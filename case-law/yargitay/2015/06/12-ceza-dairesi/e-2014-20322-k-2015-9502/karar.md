@@ -1,0 +1,8 @@
+12. Ceza Dairesi 2014/20322 E. , 2015/9502 K.
+
+"İçtihat Metni"Mahkemesi : Ağır Ceza Mahkemesi
+Suç : Taksirle öldürme
+
+Taksirle öldürme suçundan sanık ....'ün beraatine, sanık ...'ın ise mahkumiyetine ilişkin hükümler, katılanlar vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Dairemizin 17.09.2013 tarih 2012/33552 - 2013/20410 sayılı ilamı ile, sanık ....'ün taksirle öldürme suçundan beraati gerekirken mahkumiyetine karar verilmesi, yine sanık ...'ın meydana gelen olayda tam kusurlu olması nedeniyle alt sınırdan daha fazla uzaklaşılması gerekirken alt sınıra yakın ceza tayini isabetsizliğinden verilen hükmün bozulmasına karar verilmesi üzerine yerel mahkemece sanık .... yönünden bozma ilamına uyularak beraat kararı verilirken, sanık ... yönünden ise ceza miktarının hakkaniyete uygun olduğu gerekçesi ile 10.03.2014 tarihli oturumda direnme kararı verildiği anlaşılmakla;
+Yerel Mahkemece, Yargıtay 12. Ceza Dairesinin 17.09.2013 gün ve 2012/33552- 2013/20410 sayılı bozma ilamı sanık ... yönünden 10.03.2014 tarihli oturumda direnilmesine karar verildiği, direnme kararının isabetli olup olmadığı, yeni hüküm veya eylemli uyma sonucu verilip verilmediğinin değerlendirme yetkisinin Yargıtay Ceza Genel Kuruluna ait bulunduğu her ne kadar sanık .... hakkındaki uyma hükmünü inceleme yetkisi Dairemize ait ise de Ceza Genel Kurulunca verilecek hükmün Dairemiz incelemesine konu olan sanık .... hakkındaki hükmün de etkileme ihtimali bulunduğu gözetilerek öncelikle direnme yönünden inceleme yapılmak üzere, dosyanın Yargıtay Birinci Başkanlığına gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 02.06.2015 tarihinde oybirliğiyle karar verildi.
