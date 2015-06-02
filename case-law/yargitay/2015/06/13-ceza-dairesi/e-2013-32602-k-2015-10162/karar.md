@@ -1,0 +1,13 @@
+13. Ceza Dairesi 2013/32602 E. , 2015/10162 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Karşılıksız yararlanma ve mühür bozma
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+6352 sayılı Kanunun geçici 2. maddesinin 2. fıkrası uyarınca iade kararı sadece elektrik enerjisi hakkında hırsızlık (karşılıksız yararlanma) suçundan kurulan hükümle ilgili olup, mühür bozma suçundan kurulan ilk hüküm ve bu hükme karşı yapılan temyiz başvuruları geçerli olduğundan, iade kararından sonra mühür bozma suçu yönünden kurulan 11.02.2013 tarihli 2012/470 Esas ve 2013/154 Karar sayılı ikinci karar yok hükmünde olup sanık ...' in mühür bozma suçundan kurulan 01.11.2010 tarihli 2010/183 Esas ve 2010/437 Karar sayılı hükme yönelik temyiz talebi ile elektrik enerjisi hakkında hırsızlık (karşılıksız yararlanma) suçundan kurulan 11.02.2013 tarihli 2012/470 Esas ve 2013/154 sayılı hükme yönelik temyiz taleplerinin yapılan incelemesinde;
+1-Sanık hakkında mühür bozma suçundan kurulan hükmün incelenmesinde;
+Suça konu sayacın suç tarihinden önce mühürlendiğini gösterir mühürleme tutanağının dosyada bulunmadığının anlaşılması karşısında; kurum tarafından usulüne uygun şekilde mühürlenip mühürlenmediği araştırılıp, mühürleme tutanağı varsa aslı veya onaylı sureti dosyaya getirtilerek sonucuna göre sanığın hukuki durumunun takdiri gerekirken, eksik incelemeyle yazılı şekilde karar verilmesi,
+2-Sanık hakkında elektrik enerjisi hakkında hırsızlık (karşılıksız yararlanma) suçundan kurulan hükmün incelenmesine gelince;
+02.07.2012 tarihinde kabul edilip 28344 sayılı Resmi Gazetede yayımlanan ve 05.07.2012 tarihinde yürürlüğe giren 6352 sayılı Yargı Hizmetlerinin Etkinleştirilmesi Amacıyla Bazı Kanunlarda Değişiklik Yapılması ve Basın Yoluyla İşlenen Suçlara İlişkin Dava ve Cezaların Ertelenmesi Hakkında ki Kanunun Geçici 2. maddesinin l. fıkrası uyarınca aynı maddenin 2. fıkrası gereğince, şikayetçi kurumun zararını tazmin etmesi halinde sanık hakkında ceza verilmesine yer olmadığına karar verilmesi gerektiği hususu gözetilerek, sanığa bilirkişi tarafından hesaplanan kaçak kullanım bedeli olan 1.081,07 TL'yi ödeyerek şikayetçi kurumun zararını gidermesi halinde 6352 sayılı Yasanın Geçici 2/2 maddesi gereğince hakkında ceza verilmesine yer olmadığına karar verileceğine dair bildirimde bulunularak sonucuna göre karar verilmesi gerektiği gözetilmeden zarar miktarı belirtmeyen eksik bildirimle yazılı şekilde karar verilmesi,
+Bozmayı gerektirmiş, sanık ...'in temyiz itirazı bu bakımdan yerinde görülmüş olduğundan, hükmün açıklanan nedenle BOZULMASINA, 02.06.2015 gününde oybirliğiyle karar verildi.
