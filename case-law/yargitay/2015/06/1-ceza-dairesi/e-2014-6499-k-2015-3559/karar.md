@@ -1,0 +1,7 @@
+1. Ceza Dairesi 2014/6499 E. , 2015/3559 K.
+
+"İçtihat Metni"MAHKEMESİ : Ağır Ceza Mahkemesi
+SUÇ : Kasten öldürme, öldürme
+
+Toplanan deliller karar yerinde incelenip, sanık....'ın kasten öldürme suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suç niteliği tayin, cezayı azaltıcı tahrik sebebinin nitelik ve derecesi takdir kılınmış, savunmaları inandırıcı gerekçelerle değerlendirilip kısmen reddedilmiş, sanık.....’ün öldürme suçu ile ilgili olarak elde edilen delillerin mahkumiyete yeter nitelik ve derecede bulunmadığından beraatıne karar verilmiş, incelenen dosyaya göre verilen hükümlerde isabetsizlik görülmediğinden, sanık ... müdafıinin temyiz dilekçesi ve duruşmalı incelemede haksız tahrik nedeniyle yapılan indirimin az olduğuna, takdiri indirim hükmünün uygulanması gerektiğine vesaireye, katılan ...'nun, sanık ...'in öldürme suçundan cezalandırılması gerektiğine, sanık ....'e verilen cezanın az olduğuna vesaireye yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle, sanık ... hakkında öldürme suçundan kurulan ve ceza miktarı itibariyle re'sen de temyize tabi bulunan mahkumiyet hükmü ile sanık ... hakkında öldürme suçundan kurulan beraat hükmünün tebliğnamedeki düşünce gibi ONANMASINA, 02/06/2015 gününde oybirliği ile karar verildi.
+02/06/2015 gününde verilen iş bu karar Yargıtay Cumhuriyet Savcısı ....'in huzurunda ve duruşmada savunmasını yapmış bulunan sanık ..... müdafii Avukat ....'ın yokluğunda 04/06/2015 gününde usulen ve açık olarak anlatıldı.
