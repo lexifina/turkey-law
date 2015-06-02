@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2015/6560 E. , 2015/12011 K.
+
+"İçtihat Metni"Tebliğname No : 5 - 2015/104439
+
+Tasarlayarak ve kan gütme saikiyle kasten öldürmeye teşebbüs ve görevi yaptırmamak için direnme suçlarından sanık K.. P.. ve suç ortaklarının yapılan yargılanmaları sırasında; İzmir 11. Ağır Ceza Mahkemesiyle İzmir 10. Ağır Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine ve UYAP sisteminden yapılan sorgulamaya göre; İzmir 10. Ağır Ceza Mahkemesince birleştirme uyuşmazlığının çözümünden önce kamu davasının karara bağlandığı anlaşılmakla, bu aşamada davaların birlikte yürütülmesinde yarar görülmediğinden, İzmir 11. Ağır Ceza Mahkemesinin 2014/307 Esas sayılı dava dosyası ile İzmir 10. Ağır Ceza Mahkemesinin 2014/300 Esas sayılı dava dosyalarının BİRLEŞTİRİLMESİNE YER OLMADIĞINA, davaların ayrı ayrı yürütülmesine, İzmir 11. Ağır Ceza Mahkemesinin 25/09/2014 gün ve 2014/307 Esas, 2014/212 Karar sayılı BİRLEŞTİRME KARARININ KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 01/06/2015 tarihinde oybirliğiyle karar verildi.
