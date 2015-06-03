@@ -1,0 +1,14 @@
+19. Hukuk Dairesi 2014/20309 E. , 2015/8244 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+DAVALILAR : 1-... vek.Av.... 2-... vek.Av....
+
+Taraflar arasındaki menfi tespit davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın görev yönünden reddine yönelik olarak verilen hükmün süresi içinde davacı vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+
+Davacı vekili, müvekkilinin 14/10/2009 tarihine kadar yaklaşık 8 ay ...Şirketinde ve grup şirketlerinde uluslararası tır sürücüsü olarak çalıştığını, işe girebilmek için çalıştığı şirkete 4 adet açık teminat senedi verdiğini, iş yerinden ayrıldıktan sonra bu senetlerden bir tanesinin şirketin büyük ortağı ...nın oğlu ... tarafından takibe konulduğunu, takip dayanağı senedin bir alacak-borç ilişkisi ile ilgili düzenlenmediği gibi, davalılara borcunun da bulunmadığını belirterek, takip konusu borcun gerçek bir borç olmadığının tespitine, takibe konulan senedin ve icra takibinin iptaline, icraen tahsil edilen ve dava sırasında tahsil edilecek olan meblağın istirdatına, %20'den aşağı olmamak üzere tazminata karar verilmesini talep ve dava etmiştir
+Davalı ... vekili, adı geçen bononun müvekkili ile davacı arasındaki borç- alacak ilişkisinden kaynaklandığını, davacının borcu ödemediğinden dolayı diğer davalı hamil ... tarafından icra takibi başlatıldığını, senedin kanunen teminat senedi özelliği taşımadığını beyanla, davanın reddini istemiştir.
+Davalı ... vekili, davanın 1 yıllık hak düşürücü süre içerisinde açılmadığını, bu nedenle öncelikle davanın usulden reddinin gerektiğini, senedin kanunen teminat senedi özelliği taşımadığını beyanla, davanın reddine, davacı aleyhine kötü niyet tazminatına karar verilmesini istemiştir.
+Mahkemece, dava konusu bononun TTK'da düzenlenmesi sebebiyle davanın ticari işlerden sayıldığı, Asliye Ticaret Mahkemesinin tüm ticari davalar ile ticari nitelikteki çekişmesiz yargı işlerine bakmakla görevli olduğu, Asliye Ticaret Mahkemesi ile Asliye Hukuk Mahkemesi ve diğer hukuk mahkemeleri arasındaki ilişkinin görev ilişkisi olduğu, 6100 sayılı HMK nın 1. maddesi uyarınca göreve ilişkin kurallar kamu düzeninden olup yargılamanın her aşamasında resen gözetilmesi gerektiğinden davaya bakma görevinin Asliye Ticaret Mahkemesine ait olduğu ve göreve ilişkin dava şartı noksanlığı bulunduğu gerekçesiyle davanın görev yönünden usulden reddi ile dosyanın ... Asliye Ticaret Mahkemesine gönderilmesine karar verilmiş, hüküm davacı vekilince temyiz edilmiştir.
+
+Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere göre, davacı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenden alınmasına, 03.06.2015 gününde oybirliğiyle karar verildi.
