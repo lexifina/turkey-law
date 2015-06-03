@@ -1,0 +1,9 @@
+8. Ceza Dairesi 2015/7561 E. , 2015/18177 K.
+
+"İçtihat Metni" 6136 sayılı Yasaya aykırılık suçundan sanık ... hakkında 30.12.2008 tarihli verilen hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanmasına ve 6136 sayılı Yasanın 13/1. madde ve fıkrası uyarınca hükümlülüğüne dair; Asliye Ceza Mahkemesinin 15.07.2014 gün, 2014/219 esas, 2014/170 karar sayılı hükmün süresi içinde Yargıtay'ca incelenmesi sanık müdafiinin tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+
+Gereği görüşülüp düşünüldü:
+
+Yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin soruşturma sonucunda oluşan inanç ve takdirine göre sanık müdafiinin, eksik incelemeye ve kararın usul ve yasaya aykırı ol- duğuna ilişkin sair temyiz itirazlarının reddine, ancak:
+Suç tarihi itibari ile sanık hakkında hapis cezası yanında tayin edilen adli para cezasının 5252 sayılı Yasanın 5/2. madde ve fıkraları uyarınca 450 TL'den fazla olamayacağı gözetilmeden, suç tarihinden sonra yürürlüğe giren 5728 sayılı Yasa ile değişik 6136 sayılı Yasanın 13/1. maddesi uyarınca yazılı şekilde karar verilmesi,
+Yasaya aykırı ise de, yeniden yargılama yapılmasını gerektirmeyen bu hususun, 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nun 322. maddesi gereğince düzeltilmesi mümkün bulunduğundan, hükümde hapis cezası yanında tayin edilen "30 gün" yerine "450 TL" TCK.nun 62. maddesinin uy- gulanması sonucu belirlenen "25 gün" yerine "375 TL" yazılması ve 52. maddenin uygulanmasına ilişkin bölümün hükümden çıkarılması suretiyle sair yönleri usul ve ya- saya uygun bulunan hükmün (DÜZELTİLEREK ONANMASINA), 03.06.2015 gü- nünde oybirliğiyle karar verildi.
