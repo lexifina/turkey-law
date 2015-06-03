@@ -1,0 +1,11 @@
+3. Ceza Dairesi 2015/14367 E. , 2015/18836 K.
+
+"İçtihat Metni"
+Kasten yaralama suçundan sanıklar ,,,,.. ve ..,.'ın 5237 sayılı Türk Ceza Kanunu’nun 86/3-e, 87/1-d, 87/son ve 62/1. maddeleri uyarınca ayrı ayrı 4 yıl 2 ay hapis cezası ile cezalandırılmalarına dair .... Asliye Ceza Mahkemesinin 02/07/2014 tarihli ve 2011/36 esas, 2014/49 sayılı kararına karşı Adalet Bakanlığı'nın 08.04.2015 tarih ve 2015/7801–24946 sayılı yazısıyla kanun yararına bozma isteminde bulunulduğundan bu işe ait dava dosyası Yargıtay Cumhuriyet Başsavcılığı'nın 21.04.2015 tarih ve 2015/133338 sayılı tebliğnamesi ile Dairemize gönderilmekle incelendi.
+Mezkur ihbarnamede;
+Dosya kapsamına göre,
+1) Sanıklara verilen hapis cezasına esas alınan sevk maddesinin gösterilmemesi suretiyle, 5271 sayılı Ceza Muhakemesi Kanunu’nun 232/6. maddesine muhalefet edilmesinde,
+2) İddianamede sanıkların eylemlerine uyan sevk maddeleri arasında 5237 sayılı Kanun’un 87/son maddesinin gösterilmemesi karşısında, 5271 sayılı Kanun’un 226/1. maddesi uyarınca sanıklara ek savunma hakkı verilmeden anılan madde uyarınca mahkumiyet hükmü kurulmasında,
+3) Sanık ..... hakkında, 5237 sayılı Kanun’un 86/3-e, 87/1-d-son maddelerinin uygulandığı, bu maddeler gereğince verilecek cezanın alt sınırının 5 yıl olduğunun belirtilmesi nedeniyle, 5271 sayılı Kanun’un 196/2. maddesi gereği alt sınırı 5 yıl ve daha fazla hapis cezasının gerektiren suçlarda sanığın istinabe sureti ile sorguya çekilemeyeceğinden, sanığın mahkemesince sorgusu yapılmadan karar verilmek sureti ile 5271 sayılı Kanun’un 196/2. maddesine muhalefet edilmesinde; isabet görülmediğinden bahisle, 5271 sayılı CMK'nin 309.maddesi gereğince anılan kararın bozulması lüzumunun ihbar olunduğu anlaşıldı.
+Gereği görüşülüp düşünüldü:
+Adalet Bakanlığı'nın kanun yararına bozma isteyen yazısına dayanan tebliğnamede ileri sürülen düşünce yerinde görüldüğünden; Selim Asliye Ceza Mahkemesinin 02/07/2014 tarihli ve 2011/36 esas, 2014/49 sayılı kararının 5271 sayılı CMK'nin 309/4. maddesi gereğince kanun yararına BOZULMASINA, müteakip işlemlerin mahallinde mahkemesince yerine getirilmesine, dosyanın mahalline gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE; 03.06.2015 gününde oybirliğiyle karar verildi.
