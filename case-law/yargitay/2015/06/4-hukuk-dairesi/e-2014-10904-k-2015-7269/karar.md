@@ -1,0 +1,21 @@
+4. Hukuk Dairesi 2014/10904 E. , 2015/7269 K.
+
+"İçtihat Metni"MAHKEMESİ : Sulh Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalı ... aleyhine 10/08/2004 gününde verilen dilekçe ile manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne dair verilen 25/03/2014 günlü kararın Yargıtay’ca incelenmesi davalı tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dava, haksız eylem nedeniyle uğranılan manevi zararın ödetilmesi istemine ilişkindir. Mahkemece, istemin kısmen kabulüne karar verilmiş; karar, davalı tarafından temyiz edilmiştir.
+Kamu görevlilerinin yetkilerini kullanırken veya görevlerini yaparken kişilere zarar vermesi, ilgili kamu kurumunun hizmet kusurunu oluşturur. Bu durumda sorumlu, kamu görevlisinin emrinde çalışmakta olduğu kamu kurumu olup dava o kurum aleyhine açılmalıdır. (TC Anayasası 40/III, 129/V, 657 Sy. K.13, HGK 2011/4-592 E., 2012/25 K.) Bu konuda yasal düzenlemeler, emredici hükümler içermektedir. Diğer yandan Sorumluluk Hukukunun temel ilkeleri açısından bakıldığında da; bu şekilde düzenlemenin mevzuatta yer almış olması zarar görenin zararının karşılanması yönünde önemli bir teminattır.
+Davaya konu edilen olayda; davalı muhtar tarafından Tebliğ Kanunu hükümlerine aykırı olarak mahkeme tebliğ evrakının teslim alınması nedeniyle zarara uğranıldığı ileri sürüldüğüne göre, Anayasa'nın 129/5. maddesi ile 657 sayılı Devlet Memurları Kanunu'nun 13/1. maddesi gereğince kamu görevlisi hakkında dava açılamayacağından husumet nedeni ile davanın reddine karar verilmesi gerekir.
+Yerel mahkemece açıklanan yasal düzenleme gözetilerek, davalı hakkındaki davanın husumet nedeniyle reddedilmesi gerekirken, işin esasının incelenmiş olması usul ve yasaya uygun düşmediğinden kararın bozulması gerekmiştir.
+SONUÇ: Temyiz olunan kararın yukarıda gösterilen nedenle BOZULMASINA, bozma nedenine göre davalının diğer temyiz itirazlarının incelenmesine yer olmadığına ve peşin alınan harcın istek halinde geri verilmesine 03/06/2015 gününde oyçokluğuyla karar verildi.
+
+KARŞI OY YAZISI
+
+Anayasa’nın 129/5. maddesi ile 657 sayılı Devlet Memurları Yasası’nın 13/1. maddesi gereğince memurlar ve diğer kamu görevlilerinin yetkilerini kullanırken kusurlu eylemleri nedeniyle oluşan zararlardan doğan tazminat davaları, kendilerine rücu edilmek kaydıyla ve yasada gösterilen biçim ve koşullara uygun olarak idare aleyhine açılabilir. İdare aleyhine böyle bir davanın açılabilmesi, hizmet kusurundan kaynaklanmış, idari işlem ve eylem niteliğini yitirmemiş davranışlar ile sınırlıdır. Kamu görevlisinin, özellikle haksız eylemlerde, Anayasa ve özel yasalardaki bu güvenceden yararlanma olanağı bulunmamaktadır.
+Dava dilekçesinde belirtilen maddi olgulardan davalının salt kişisel kusuruna dayanıldığının anlaşılması karşısında öncelikle bu iddia doğrultusunda delillerin toplanıp değerlendirilerek sonuca varılması gerekir. Açıklanan nedenlerle çoğunluğun bozma kararına katılmıyorum. 03/06/2015
+
+KARŞI OY YAZISI
+
+Davacı taraf davalının kişisel kusuruna dayanarak tazminat talebinde bulunmuştur. Kamu görevlileri, görev sırasında salt kişisel kusurlarına dayanan eylemlerde kişisel olarak sorumludur.
+Anayasa'nın 129/5 maddesi ile 657 sayılı Devlet Memurları Kanunu'nun 13/1. maddesi gereğince memurlar ve diğer kamu görevlilerinin kusurlu eylemleri nedeniyle oluşan zararlardan doğan tazminat davalılarının kendilerine rücu kaydıyla idare aleyhine açılabileceğine ilişkin düzenlemeler, haksız eylemi gerçekleştiren kamu görevlisine karşı doğrudan tazminat davası açmaya engel değildir. Zarar görenlerin haksız eylem failine karşı doğrudan dava açamayacaklarını savunmak, temel haklardan olan ve Anayasa'nın 36 ve AİHS'nin 13. maddesinde güvence altına alınan "hak arama özgürlüğüne" aykırı olacaktır. Zarar görenler isterse, doğrudan kişisel kusurlarından dolayı haksız eylemi gerçekleştiren kamu görevlisine karşı tazminat davası açabilecekleri gibi, isterlerse Devlete karşı da dava açabilirler.
+Somut olayda davacı, davalının kişisel kusuruna dayanarak dava açtığından pasif husumet yokluğu nedeniyle davanın reddine karar verilmesi doğru olmadığı düşüncesiyle değerli çoğunluğun kararına katılmıyorum. 03/06/2015
