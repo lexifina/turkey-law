@@ -1,0 +1,17 @@
+17. Hukuk Dairesi 2014/2114 E. , 2015/8150 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın kısmen kabulüne dair verilen hükmün süresi içinde davalı ... vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+-K A R A R-
+Davacı vekili, müvekkili ...'in, sevk ve idaresindeki motosiklet ile davalıların sürücüsü ve işleteni olduğu aracın çarpışması neticesinde malul kalacak şekilde yaralandığını, davalı sürücünün kazada asli kusurlu olup hakkında ...Sulh Ceza Mahkemesi'nin 2007/200 Esas sayılı dosyasıyla dava açıldığını, müvekkilinin kaza sebebiyle işten ve güçten yoksun kalıp tedavisi için masraflar yaptığını, maddi ve manevi zarara uğradığını ileri sürerek fazlaya ilişkin hakları saklı kalmak kaydıyla gelir kaybı için 500,00 TL, hasar gören motosikletin tamir bedeli için 177,00 TL, tedavi giderleri için 105,00 TL maddi tazminat ve 19.000,00 TL manevi tazminatın kaza tarihinden itibaren işleyecek yasal faiziyle birlikte davalılardan tahsilini talep etmiştir.
+Davalı ... vekili, kazanın oluşumunda müvekkilinin kusursuz olduğunu belirterek davanın reddini savunmuştur.
+Davalı ..., davanın reddine karar verilmesini talep etmiştir.
+Mahkemece, toplanan delillere ve benimsenen bilirkişi raporuna göre, davanın kısmen kabulü ile 586,50 TL maddi tazminat ile 8.000,00 TL manevi tazminatın olay tarihinden itibaren işleyecek yasal faiziyle birlikte davalılardan müştereken ve müteselsilen alınarak davacıya verilmesine karar verilmiş; hüküm, davalı ... vekili tarafından temyiz edilmiştir.
+Dava, trafik kazasından kaynaklanan maddi ve manevi tazminat istemine ilişkindir.
+1- Davalı vekilinin hükmedilen maddi tazminata ilişkin temyiz isteminin incelenmesinde;
+6100 Sayılı HMK'nın geçici 3. maddesi delaletiyle mülga 1086 Sayılı HUMK'nun 427. maddesinde öngörülen temyiz kesinlik sınırı 1.1.2013 tarihinden itibaren 1.820,00 TL'sına çıkartılmıştır.
+Davalı aleyhine hükmedilen maddi tazminat miktarı 586,00 TL olup temyize konu karar anılan tarihten sonra verildiğinden kesin niteliktedir. Kesin olan kararların temyiz istemleri hakkında mahkemece bir karar verilebileceği gibi 1.6.1990 gün 3/4 sayılı İçtihadı Birleştirme Kararı uyarınca ...'ca da temyiz isteminin reddine karar verilebileceğinden davalı vekilinin maddi tazminata yönelik temyiz isteminin reddine karar vermek gerekmiştir.
+2- Davalı vekilinin hükmedilen manevi tazminata ilişkin temyiz isteminin incelenmesinde;
+Dosya içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp değerlendirilmesinde ve özellikle manevi tazminat talebi ile ilgili olarak olayın meydana geliş şekli, tarafların ekonomik ve sosyal durumları, olay nedeniyle duyulan acı ve elemin derecesi ve BK'nın 47. maddesindeki (6098 sayılı TBK m. 56) özel haller dikkate alınarak hak ve nesafet kuralları çerçevesinde hüküm kurulmuş olmasına göre, davalı vekilinin yerinde görülmeyen temyiz itirazlarının reddiyle usul ve yasaya uygun bulunan hükmün onanmasına karar vermek gerekmiştir.
+SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle, davalı ... vekilinin temyiz isteminin reddine, (2) numaralı bentte açıklanan nedenlerle davalı ... vekilinin temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA ve aşağıda dökümü yazılı 439,89 TL kalan onama harcının temyiz eden davalı ...'dan alınmasına 03/06/2015 gününde oybirliğiyle karar verildi.
