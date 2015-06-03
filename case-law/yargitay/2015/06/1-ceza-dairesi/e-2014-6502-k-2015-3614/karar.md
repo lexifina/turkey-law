@@ -1,0 +1,7 @@
+1. Ceza Dairesi 2014/6502 E. , 2015/3614 K.
+
+"İçtihat Metni"MAHKEMESİ : Ağır Ceza Mahkemesi
+SUÇ : Kasten öldürmeye teşebbüs
+
+1-) Oluşa ve dosya kapsamına göre; Sanık ...'un bıçakla mağdur ....'ı batın bölgesinden iki kez, sol kalçadan da bir kez yaraladığı, mağdurun batın bölgesine isabet eden bir bıçak darbesinin batına nafiz olup bağırsak segmentelerinin dışarı çıkmasına, ince bağırsakta perforasyona ve hayati tehlike geçirmesine neden olduğu olayda; Teşebbüs nedeniyle 9 yıldan 15 yıla kadar hapis cezası öngören TCK’nun 35. maddesi ile yapılan uygulama sırasında, meydana gelen zarar ve tehlikenin ağırlığı dikkate alınarak, alt ve üst sınırlar arasında makul bir ceza verilmesi yerine, 10 yıl hapis cezasına hükmolunarak eksik ceza tayini, aleyhe temyiz bulunmadığından bozma nedeni yapılmamıştır.
+2-) Toplanan deliller karar yerinde incelenip, sanık ....un mağdur ...'ı öldürmeye teşebbüs suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suç niteliği tayin, takdire ilişen cezayı azaltıcı sebebin niteliği takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre verilen hükümde eleştiri nedeni dışında isabetsizlik görülmemiş olduğundan, sanık müdafiinin suç niteliğine, eksik incelemeye, haksız tahrik indirimi uygulanması gerektiğine, teşdide yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle, hükmün tebliğnamedeki düşünce gibi (ONANMASINA), 03/06/2015 gününde oybirliği ile karar verildi.
