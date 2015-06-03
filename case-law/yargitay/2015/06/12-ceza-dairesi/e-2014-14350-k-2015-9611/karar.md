@@ -1,0 +1,8 @@
+12. Ceza Dairesi 2014/14350 E. , 2015/9611 K.
+
+"İçtihat Metni"Mahkemesi : Sulh Ceza Mahkemesi
+Suç : Trafik güvenliğini tehlikeye sokma
+
+Trafik güvenliğini tehlikeye sokma suçundan sanığın mahkumiyetine ilişkin hüküm, mahalli Cumhuriyet savcısı tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Kasıtlı suçlar açısından temel cezanın belirlenmesinde TCK’nın 61/1. maddesinde yer alan ölçütlerden olan failin kastı, suçun işleniş biçimi ile meydana gelen tehlikenin ağırlığı nazara alınmak suretiyle TCK’nın 3/1. maddesi uyarınca işlenen fiilin ağırlığıyla orantılı olacak şekilde maddede öngörülen alt ve üst sınırlar arasında hakkaniyete uygun bir cezaya hükmolunması gerekirken, sanığın 1,90 promil alkollü olarak araç kullandığı olayda, sanığın kastının yoğunluğu, almış olduğu alkolün miktarı ve meydana gelen tehlikenin ağırlığı gözetilerek, alt sınır aşılarak hak ve nasafete uygun bir ceza yerine alt sınırdan ceza tayini aleyhe temyiz bulunmadığından bozma nedeni yapılmamış; adli sicil kaydının yapılan kontrolünde daha önce TCK'nın 86/1. maddesi gereğince hapis cezasına mahkumiyeti TCK'nın 51/1. maddesi uyarınca ertelenerek 3 yıl denetim süresine tabi tutulan ve denetim süresi içinde atılı suçu işleyen sanık hakkında mahkemesince TCK'nın 51/7. maddesi hükümlerine göre işlem yapılmak üzere mahallinde ihbarda bulunulması mümkün görülmüştür.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, mahalli Cumhuriyet savcısının hükmün açıklanmasının geri bırakılması kararı verilmesi gerektiğine iişkin temyiz itirazlarının reddiyle, hükmün isteme uygun olarak ONANMASINA, 03.06.2015 tarihinde oybirliğiyle karar verildi.
