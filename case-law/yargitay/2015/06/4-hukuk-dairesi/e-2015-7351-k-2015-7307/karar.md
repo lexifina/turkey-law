@@ -1,0 +1,10 @@
+4. Hukuk Dairesi 2015/7351 E. , 2015/7307 K.
+
+"İçtihat Metni"MAHKEMESİ : Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... ve diğeri tarafından, davalı ... aleyhine 09/06/2014 gününde verilen dilekçe ile kişilik haklarına saldırı nedeniyle manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne dair verilen 02/04/2015 günlü kararın Yargıtay’ca incelenmesi davalı vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+1- Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre aşağıdaki bendin kapsamı dışında kalan temyiz itirazları reddedilmelidir.
+2- Diğer temyiz itirazlarına gelince;
+Dava, hakaret eylemi nedeniyle manevi tazminat istemine ilişkindir. Mahkemece, davanın kısmen kabulüne karar verilmiş; hüküm, davalı tarafından temyiz edilmiştir.
+Dosya kapsamından, davanın kısmen kabulüne karar verildiği ancak, davalı yararına reddedilen miktar üzerinden vekalet ücretine hükmedilmediği anlaşılmaktadır. Mahkemece davalı yönünden hüküm tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi'nin 10. maddesi uyarınca vekalet ücretine hükmedilmemiş olması kararın bozulmasını gerektirir ise de, bu yanılgının giderilmesi yeniden yargılamayı gerektirmediğinden kararın, HUMK'nun 438/son uyarınca düzeltilerek onanması gerekmiştir.
+SONUÇ: Temyiz edilen kararın, yukarıda (2) no'lu bentte gösterilen nedenle hüküm fıkrasının vekalet ücretine ilişkin 3 numaralı bendinin devamına gelmek üzere 'Davalı da kendisini vekil ile temsil ettirdiğinden temyizdeki taleple bağlı kalınarak 240,00 TL vekalet ücretinin davacıdan alınarak davalıya verilmesine' cümlesinin eklenmesine, diğer temyiz itirazlarının ilk bentte açıklanan nedenlerle reddine ve kararın düzeltilmiş bu biçiminin ONANMASINA ve peşin alınan harcın istek halinde geri verilmesine 03/06/2015 gününde oybirliğiyle karar verildi.
