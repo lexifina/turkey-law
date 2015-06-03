@@ -1,0 +1,7 @@
+1. Ceza Dairesi 2015/2523 E. , 2015/3647 K.
+
+"İçtihat Metni"MAHKEMESİ : Ağır Ceza Mahkemesi
+SUÇ : Kasten öldürmeye teşebbüs, kasten yaralama
+
+1)27.03.2014 tarihli celsede katılan ...’in sanık ..’den ve katılan ...'nün sanık ...’ten şikayetçi olmadığını belirtmesi karşısında davaya katılma ve haklarında verilen hükümleri temyize hakları bulunmadığından, katılan-sanık ... müdafiinin ve katılan-sanık ... müdafiinin katılan sıfatıyla yaptığı temyiz taleplerinin CMUK’nın 317 maddesi uyarınca reddine karar verilmiştir.
+2)Toplanan deliller karar yerinde incelenip, sanık ...’in mağdur ...’yü kasten öldürmeye teşebbüs ve sanık ...’nün mağdur ...’i kasten yaralama suçlarının sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suçların niteliği tayin, tahrike ve takdire ilişen cezayı azaltıcı sebeplerin nitelik ve derecesi takdir kılınmış, savunmaları inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre bozma üzerine verilen hükümlerde isabetsizlik görülmemiş olduğundan sanık ... müdafiinin tahrik nedeniyle azami indirim uygulanması gerektiğine, meşru savunma koşullarının oluştuğuna vesaireye ilişen, sanık ... müdafiinin delillerin takdirinde hata yapıldığına, eksik incelemeye, tahrik nedeniyle azami indirim uygulanması gerektiğine, meşru savunma koşullarının oluştuğuna vesaireye yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle hükümlerin tebliğnamedeki düşünce gibi (ONANMASINA), 03/06/2015 gününde oybirliği ile karar verildi.
