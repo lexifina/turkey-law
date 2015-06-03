@@ -1,0 +1,10 @@
+6. Hukuk Dairesi 2015/5291 E. , 2015/5454 K.
+
+"İçtihat Metni"MAHKEMESİ : İcra Hukuk Mahkemesi
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı karar, davalı tarafından süresi içinde temyiz edilmiş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Davacı kiraya veren tarafından davalı kiracı hakkında tahliye taahhüdüne dayalı olarak başlatılan icra takibine, davalı tarafından itiraz edilmesi üzerine davacı kiraya veren icra mahkemesine başvurarak itirazın kaldırılması ve kiralananın tahliyesine karar verilmesi isteminde bulunmuştur. Mahkemece itirazın kaldırılmasına ve kiralananın tahliyesine karar verilmiş, karar davalı vekili tarafından temyiz edilmiştir.
+Davacı 31.10.2014 tarihinde başlatmış olduğu icra takibi ile 18.02.2014 tanzim ve 18.10.2014 tahliye tarihli adi yazılı belgeye dayanarak taşınmazın tahliyesini istemiştir. Davalı kiracı süresi içinde yapmış olduğu itirazında, taahhüdün tarih kısmının boş olarak kiralayana verildiğini daha sonra tarih eklenerek takibe konu edildiğini belirterek, tahliye taahhüdündeki tarihe açıkça itiraz ettiğini belirtmiştir.
+İcra takibine dayanak oluşturan tahliye taahhüdü noterlikçe tanzim veya tasdik edilmiş değildir. İİK.nun 275.maddesi ve 04.12.1957 tarih, 11/26 sayılı İBK gereğince alacaklı, imzası ikrar olunsa bile tarihi inkar edilen tahliye taahhüdüne dayalı olarak itirazın kaldırılmasını isteyemeyeceğinden uyuşmazlığın halli yargılamayı gerektirir. Somut olayda davalı kiracı tanzim tarihine karşı çıkmış olmakla uyuşmazlığın yargılamayı gerektiği gözetilerek itirazın kaldırılması isteminin reddine karar verilmesi gerekirken yazılı şekilde itirazın kaldırılmasına ve kiralananın tahliyesine karar verilmesi doğru değildir.
+Karar bu nedenle bozulmalıdır.
+SONUÇ:Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulü ile 6100 sayılı HMK.ya 6217 Sayılı Kanunla eklenen geçici 3.madde hükmü gözetilerek HUMK.nın 428.maddesi uyarınca hükmün BOZULMASINA ve temyiz harcı peşin alındığından başkaca harç alınmasına mahal olmadığına, 03/06/2015 tarihinde oybirliğiyle karar verildi.
