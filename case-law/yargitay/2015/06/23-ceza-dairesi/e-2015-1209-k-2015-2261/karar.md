@@ -1,0 +1,10 @@
+23. Ceza Dairesi 2015/1209 E. , 2015/2261 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+HÜKÜM : Beraat
+
+Dosya incelenerek gereği düşünüldü:
+Sanığın, beyaz eşya satıcısı olan katılandan kendisinin zengin olduğu, antika işi yaptığı ve yabancı uyruklu kişilerle ticaret yaptığını söyleyerek senet karşılığında beyaz eşya, telefon ve 30.000 TL borç aldığı, ancak borçlarını ödemeyerek kaçtığı ve birçok kişiden aynı şekilde para alarak dolandırıcılık suçunun işlediğinin iddia edildiği olayda;
+Beyaz eşya ticareti ile iştiğal eden katılanla beyaz eşya ve telefon satın almak suretiyle tanışıp kendisinin önemli biri olduğunu, yabancı uyruklu kişiler ile ticaret yaptığını, çok zengin olduğunu, antika işiyle ilgilendiğini, antika mobilya alıp sattığını, ortak olabileceklerini söyleyerek ve katılanı lüks döşenen evinde misafir edip kendisinin zengin olduğu yönünde güven telkin ederek katılandan 30.000 TL'yi nakit olarak alıp karşılığında senet veren, dosya içeriğinde hükmü temyiz etmeyen ve bir nedenle hakkında verilen beraat kararları kesinleşen diğer katılanlar ...'den kendisini zengin gösterip ve antika işi yaptığını söyleyerek 20.000 TL'yi nakit olarak alan, diğer katılan ...'den kendisine zengin ve dindar görüntüsü vererek 200 adet Cumhuriyet altınını alarak karşılığında 100.000 TL tutarındaki senedi veren, şikayetçi ...'dan da kendisinin Mit ajanı olduğunu ve istihbaratta çalıştığını söyleyerek 1.300 gram altını alan ve daha sonra adresini boşaltarak bir daha kendisine ulaşılamayan sanığın, baştan beri dolandırıcılık kastıyla hareket ettiği gözetilmeyerek mahkumiyeti yerine oluşa ve dosya kapsamına uygun olmayan yetersiz gerekçeyle yazılı şekilde beraat kararı verilmesi.
+Bozmayı gerektirmiş, katılan ...'nin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321 maddesi uyarınca BOZULMASINA, 04/06/2015 tarihinde oybirliğiyle karar verildi.
