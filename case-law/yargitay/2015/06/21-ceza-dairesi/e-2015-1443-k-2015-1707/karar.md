@@ -1,0 +1,9 @@
+21. Ceza Dairesi 2015/1443 E. , 2015/1707 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Özel belgede sahtecilik
+HÜKÜM : Mahkumiyet
+
+Yapılan duruşmaya, toplanıp karar yerinde gösterilen delillere, mahkemenin tahkikat neticelerine uygun olarak tecelli eden kanaat ve takdirine, tetkik olunan dosya içeriğine göre sanık ve müdafiinin yerinde görülmeyen sair temyiz itirazlarının reddine; ancak:
+Kambiyo senetlerinde yapılan sahteciliğin resmi belgede sahtecilik suçunu oluşturabilmesi için ilgili kambiyo senedinin Türk Ticaret Kanununda öngörülen bütün unsurları taşıması gerekli olup Yargıtay İBK'nun 14.12.1992 tarih ve 1/5 sayılı kararında da açıklandığı üzere; kambiyo senetlerinde bulunması zorunlu olan tanzim yerinin bir duraksamaya meydan vermeyecek biçimde açık ve anlaşılır olması gerekmektedir. Suça konu senedin dosyada bulunan fotokopisinde TTK'nun 688. maddesinde öngörülen ve bulunması zorunlu unsurlardan olan ''tanzim yerinin'' gösterilmemiş olması, ayrıca keşide edenin ismi yanında da herhangi bir yer yazılmamış olması karşısında; gerçeğin kuşkuya yer vermeyecek şekilde belirlenmesi ve suç vasfının tayini amacıyla, suça konu senet aslı duruşmaya getirtilerek, tanzim yerinin yazılı olup olmadığı araştırılıp, tanzim yerinin yazılmamış olduğunun tespiti durumunda sanığın eyleminin özel belgede sahtecilik suçunu oluşturacağı ve denetime olanak sağlanması bakımından da çek aslının dosya içinde bulundurulması gerektiği gözetilmeden, yazılı şekilde resmi belgede sahtecilik suçundan mahkumiyetine karar verilmesi,
+Yasaya aykırı, sanık ve müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca istem gibi BOZULMASINA, 04.06.2015 gününde oybirliği ile karar verildi.
