@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2014/17449 E. , 2015/7265 K.
+
+"İçtihat Metni"MAHKEMESİ :SULH HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kullanım kadastrosu sırasında ... Mahallesi çalışma alanında bulunan 147 ada 3 ve 149 ada 1 parsel sayılı 14,02 ve 180,18 metrekare yüzölçümündeki taşınmazlar, kadastro tutanağının beyanlar hanesine, 6831 sayılı Yasa'nın 2/B maddesi uyarınca orman sınırları dışına çıkarıldığı şerhi yazılarak bahçe vasfıyla Hazine adına tespit edilmiştir. Davacı ..., taşınmazların kendi fiili kullanımında bulunduğu iddiasına dayanarak dava açmıştır. Asliye Hukuk Mahkemesince yapılan yargılama sonunda mahkemenin görevsizliğine, kararın kesinleşmesinden itibaren iki hafta içerisinde başvurulması halinde dosyanın görevli ... Sulh Hukuk Mahkemesine gönderilmesine dair verilen görevsizlik kararı temyiz edilmeksizin kesinleşmiş; Sulh Hukuk Mahkemesince yapılan yargılama sonunda ise, dava dilekçesinin görev yönünden reddine, mahkemenin görevsizliğine, görevli Mahkemenin ... Asliye Hukuk Mahkemesi olduğuna karar verilmiş; hüküm, davacı ... tarafından temyiz edilmiştir.
+Dosya içeriğine, toplanan delillere, kararda yazılı gerektirici nedenlere göre yerinde bulunmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı bakiye temyiz karar harcının temyiz edenden alınmasına, 04.06.2015 gününde oybirliği ile karar verildi.
