@@ -1,0 +1,7 @@
+12. Ceza Dairesi 2014/11057 E. , 2015/9920 K.
+
+"İçtihat Metni"Mahkemesi : Asliye Ceza Mahkemesi
+Suç : Taksirle yaralama
+
+Taksirle yaralama suçundan sanık...'nun beraatine, sanıklar ... ve ...''in mahkumiyetine ilişkin hükümler ile temyiz talebinin reddine ilişkin karar, sanık ... müdafii, sanık... müdafii,katılanlar vekili ve müştekiler vekili tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Katılma hakkına sahip olup, olay nedeniyle yaralanan ve şikayetçi olan ... ve ...'ın dava ve duruşmalardan haberdar edilmemesi ve yargılamanın hiç bir aşamasına davet edilmemeleri nedeniyle davaya katılamadıkları gibi, dosya arasında gerekçeli kararın tebliğ edildiğine ve karar tarihinden önce müşteki . ...'nun Avukat ...veya ... müşteki ...'ın kendisini kendisini dava ve duruşmalarda temsil etmek üzere Avukat... vekalet verdiğine dair bir belgeye de rastlanılmadığından, tebligat belgeleri ve vekaletnamenin varsa dosyasına konularak gönderilmesi, aksi halde gerekçeli kararın usulune uygun olarak, müştekilere “kararı süresi içinde temyiz hakları bulunduğuna dair şerhi ihtiva eder şekilde” tebliğ edilerek, verildiği takdirde temyiz dilekçelerinin de eklenmesi ve temyiz istemlerine ilişkin düzenlenecek ek tebliğname ile birlikte iadesinin temini için, mahalline gönderilmek üzere dosyanın Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 04/06/2015 tarihinde oybirliğiyle karar verildi.
