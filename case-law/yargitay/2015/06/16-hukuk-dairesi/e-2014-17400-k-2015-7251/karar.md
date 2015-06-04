@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2014/17400 E. , 2015/7251 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sonucu ... Mahallesi çalışma alanında bulunan 143 ada 90 parsel sayılı 3.889,76 metrekare yüzölçümündeki taşınmaz tapu kaydı, hibe, satın alma ve kazandırıcı zamanaşımı zilyetliği nedeniyle eşit paylarla ... ve ... adına tespit ve tescil edilmiştir. Davacı ..., irsen intikal, taksim, satın alma ve kazandırıcı zamanaşımı zilyetliğine dayanarak tapu kaydının iptali ve çekişmeli taşınmazın bir bölümünün adına tescili istemiyle dava açmıştır. Mahkemece yapılan yargılama sonunda davanın kabulü ile çekişmeli 143 ada, 90 parsel sayılı davalılar adına tapuda kayıtlı olan taşınmazın tapu kaydının 23.05.2013 tarihli bilirkişi raporuna ekli haritada (A) harfi ile gösterilen 215,38 m2’lik kısmının iptali ile, iptal edilen kısma son parsel numarası verilerek davacı ... adına kayıt ve tesciline, bakiye kısmın davalıların üzerinde bırakılmasına karar verilmiş; hüküm, davalı ... vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı bakiye temyiz karar harcının temyiz edenden alınmasına, 04.06.2015 gününde oybirliği ile karar verildi.
