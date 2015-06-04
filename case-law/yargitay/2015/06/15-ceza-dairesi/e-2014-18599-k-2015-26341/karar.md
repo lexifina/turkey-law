@@ -1,0 +1,10 @@
+15. Ceza Dairesi 2014/18599 E. , 2015/26341 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Kamu malına zarar verme
+HÜKÜM : Düşme
+
+Dosya incelenerek gereği düşünüldü;
+Mala zarar verme suçu başkasının mülkiyetinde bulunan taşınır veya taşınmaz malın kısmen veya tamamen yıkılması, tahrip edilmesi, yok edilmesi, bozulması kullanılamaz hâle getirilmesi veya kirletilmesiyle oluşur. Bu bakımdan, söz konusu suç, seçimlik hareketli bir suçtur. Yıkma,yalnızca taşınmazlar için söz konusudur. Taşınmazın önceki kullanış biçimine uygun olarak bir daha kullanılamaz duruma getirilmesini ifade eder. Yok etme, suça konu şeyin maddî varlığını ortadan kaldırmaktır. Bozma, suça konu şeyin, amacına uygun olarak kullanılması olanağını ortadan kaldırmaktır. Kirletme, başkasının binasının duvarına yazı yazmak, resim yapmak, afiş ve ilân yapıştırmak şeklinde gerçekleştirilmektedir.
+Askerlik şubesinin güvenlik kaygıları nedeni ile Finike Belediyesince, şubenin yan tarafında bulunan park yerlerinden iki tanesinin kapatılması amacıyla dikilen dubaların sanık tarafından söküldüğünün iddia edildiği somut olayda; askerlik şubesi, ... ve kaymakamlığın cevabi yazılarında suça konu dubaların mülkiyetinin kendilerine ait olmadıklarını beyan etmeleri, belediye başkanlığının suça konu park yerinin kapatılması konusunda alınan herhangi bir kararın bulunmadığını bildirmesi ile söz konusu dubaların kim ya da hangi kurum tarafından konulduğunun tespit edilmemesi karşında, mülkiyeti konusunda ihtilaf bulunan suç eşyalarının sökülmesi eyleminin TCK'nın 151/1 maddesinde düzenlenen mala zarar verme suçu kapsamında değerlendirilmesinin gerektiği ve bu haliyle soruşturmasının ve kovuşturmasının şikayete bağlı olduğu suç nedeni ile yapılan herhangi bir şikayetin bulunmaması gözetilerek verilen düşme kararında bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, o yer Cumhuriyet savcısının yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA, 04.06.2015 tarihinde oybirliğiyle karar verildi.
