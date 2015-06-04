@@ -1,0 +1,5 @@
+9. Hukuk Dairesi 2015/14255 E. , 2015/20550 K.
+
+"İçtihat Metni"MAHKEMESİ : .................. İŞ MAHKEMESİ
+
+Dosyada yapılan inceleme neticesi, Uyap sistemine 21.03.14 tarihinde gerekçeli temyiz dilekçesinin özel evrak şeklinde kaydedildiği, bu dilekçede gerekçeli kararın tebliğ edilmediğinin açıklandığı, Uyap ekranında yapılan incelenme sırasında temyiz başvurusu değerlendirilmesi adı altında 09.09.2013 tarihinde temyiz posta giderlerinin (ve eksik harcın) tamamlatılması konusunda tebliğ olunan muhtıraya rağmen yasal süre içerisinde eksiklik tamamlanmadığından, HMK'nun 344/1 maddesi gereğince davacı tarafın temyiz isteminden vazgeçmiş sayılmasına ilişkin kararın kaydedildiği görülmüştür. Yine sistemden ve fiziken dosyadan yapılan incelemede ek karara, muhtıraya ve tebliğine ilişkin evraklara rastlanmamıştır.Mahkemece Uyap sisteminde kayıtlı 23/07/2013 tarihli davacı tarafın temyiz isteminden vazgeçmiş sayılmasına ilişkin kararın tebliği ile bu kararın temyizi halinde usuli işlemlerin tamamlanması için mahkemesine GERİ ÇEVRİLMESİNE, 04.06.2015 tarihinde oybirliğiyle karar verildi.
