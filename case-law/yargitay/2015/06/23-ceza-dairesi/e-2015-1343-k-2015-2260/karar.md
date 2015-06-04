@@ -1,0 +1,13 @@
+23. Ceza Dairesi 2015/1343 E. , 2015/2260 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hizmet nedeniyle güveni kötüye kullanma
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+Oluşa, sanığın ikrar içeren savunmalarına, bilirkişi raporuna ve tüm dosya kapsamına göre; katılan sigorta şirketinin acentesi olarak faaliyet gösteren sanığın, farklı tarihlerde tanzim ettiği sigorta poliçelerinden katılan nam ve hesabına tahsil ettiği toplamda 152.924,65 TL'yi katılan şirkete teslim etmesi gerekirken, hizmet ilişkisinin gereklerine aykırı hareket ederek tahsil ettiği paraları katılana teslim etmeyip uhdesinde bulundurması şeklinde gerçekleştirdiği sabit görülen eyleminin hizmet nedeniyle güveni kötüye kullanma suçunu oluşturduğuna yönelik mahkemenin kabulünde bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sair temyiz itirazlarının reddine; ancak,
+1-Sanığın, farklı tarihlerde ve birden fazla kez katılan şirket adına tahsil ettiği paraları uhdesinde bulundurduğunun sabit olduğu dikkate alınarak; 5237 sayılı TCK'nın 43/1 maddesi kapsamında, aynı suç işleme kararıyla Kanun'un aynı hükmünü birden fazla ihlal etmek suretiyle ve değişik zamanlarda birden fazla kez menfaat temin etmiş olduğunun anlaşılması karşısında, sanık hakkında ceza verilirken zincirleme suç hükümlerinin uygulanmayarak eksik ceza tayini,
+2-Yargıtay Ceza Genel Kurulunun 19.06.2007 tarih ve 2007/10-108 E., 2007/152 K. sayılı ilamında da belirtildiği gibi Kanun koyucunun ayrıca adli para cezası öngördüğü suçlarda, hapis cezasının alt sınırdan tayini halinde mutlak surette adli para cezasının da alt sınırdan tayini gerektiği yönünde bir zorunluluk bulunmamasına rağmen, yeterli ve yasal gerekçe gösterilmeksizin adli para cezasının alt sınırın üzerinde tayin edilmesi,
+3-5237 sayılı TCK'nın 50/1-f maddesine göre, sanık hakkında belirlenen kısa süreli hapis cezasının "kamuya yararlı bir işte çalıştırılmaya çevrilmesine" karar verilmesi ile yetinilmesi gerekirken, "8 ay süre ile denetimli serbestlik şube müdürlüğünce belirlenecek bir kamu kurumunda kamuya yararlı işlerden evrak işlerinde çalıştırılması tedbirine çevrilmesine" denilmek suretiyle infazı kısıtlayacak şekilde hüküm kurulması,
+Bozmayı gerektirmiş, katılan vekilinin temyiz itirazlarının bu nedenle yerinde görülmüş olduğundan, 5320 sayılı Kanun'un 8/1 maddesi uyarınca uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi gereğince hükmün BOZULMASINA, 04/06/2015 tarihinde oybirliği ile karar verildi.
