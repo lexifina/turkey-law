@@ -1,0 +1,13 @@
+13. Hukuk Dairesi 2015/7976 E. , 2015/18747 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki itirazın iptali davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın reddine yönelik olarak verilen hükmün süresi içinde davacı avukatınca temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+KARAR
+
+Davacı, davalıdan olan alacağının tahsili için yaptıkları icra takibine vaki itirazın iptali ile icra inkar tazminatına hükmedilmesini talep etmiştir.
+Davalı, davanın reddini dilemiştir.
+Mahkemece, davanın feragat nedeniyle reddine karar verilmiş, hüküm davacı tarafından temyiz edilmiştir.
+Davacı, davalıdan olan alacağının tahsili için yaptıkları icra takibine vaki itirazın iptali ile icra inkar tazminatına hükmedilmesini talep etmiştir.Ancak ön inceleme duruşmasında davadan feragat ettiğini bildirmiş,mahkemece davanın feragat nedeniyle reddine karar verilmiştir.Harçlar Kanununun 22.maddesinde “ Davadan feragat veya davayı kabul veya sulh, muhakemenin ilk celsesinde vuku bulursa,karar ve ilam harcının üçte biri, daha sonra olursa üçte ikisi alınır. “ şeklinde düzenleme getirilmiştir.Buna göre karar tarihi itibarıyla alınması gerekli maktu karar ve ilam harcının 1/3'ünün alınması gerekirken nisbi harca hükmedilmesi usul ve yasaya aykırı olup bozmayı gerektirir.Yine, davanın feragat nedeniyle reddi nedeniyle 2014 yılı Avukatlık Asgari Ücret tarifesinin 6.maddesinde, ”Anlaşmazlık, davanın konusuz kalması, feragat, kabul, sulh veya herhangi bir nedenle ön inceleme tutanağı imzalanıncaya kadar giderilirse, tarife hükümleriyle belirlenen ücretlerin yarısına, ön inceleme tutanağı imzalandıktan sonra giderilirse tamamına hükmolunur...”şeklinde düzenleme getirildiği halde, nisbi olarak hesaplanan vekalet ücretine hükmedilmesi de usul ve yasaya aykırı olup bozmayı gerektirir.
+Ne var ki bu yanlışlığın giderilmesi yeniden yargılama yapılmasını gerektirmediğinden HMUK’un 438/7 maddesi gereğince hükmün düzeltilerek onanmasına karar verilmesi gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenle hüküm fıkrasının 2.bendinin silinerek yerine “Davadan ön inceleme duruşmasında feragat edilmesi nedeniyle alınması gerekli 54,6 TL maktu harcın 1/3 ü 14,1 TL nin peşin alınan 176,85 TL nisbi harçtan mahsubu ile bakiye 162,75 TL nin davacıya iadesine”, 4.bendin silinerek yerine” Davadan öninceleme duruşmasında feragat edilmesi nedeniyle AAÜT'e göre verilecek maktu vekalet ücretinin yarısı olan 750 TL nin davalıdan tahsili ile davacıya verilmesine” cümleleri yazılarak kararın bu şekliyle düzeltilerek ONANMASINA, peşin alınan 25,20 TL harcın istek halinde iadesine, HUMK’nun 440/III-2 maddesi uyarınca karar düzeltme yolu kapalı olmak üzere, 04/06/2015 gününde oybirliğiyle karar verildi.
