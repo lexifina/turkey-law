@@ -1,0 +1,8 @@
+12. Ceza Dairesi 2014/20840 E. , 2015/9838 K.
+
+"İçtihat Metni"Mahkemesi : Sulh Ceza Mahkemesi
+Suç : Taksirle yaralama
+
+Taksirle yaralama suçundan sanığın beraatine ilişkin hükmün, katılan ve mahalli Cumhuriyet savcısı tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Katılan idaresindeki motosiklet ile meskun mahalde saat 20.30 sıralarında alacakaranlıkta tek yönlü asfalt kaplama yolda seyir halinde iken olay yerine geldiğinde daha önce yere dökülmüş motor yağı birikintisi üzerinden geçerken kontrolünü kaybederek kayarak düştüğü ve vücutta kemik kırığı meydana gelecek ve yaşam fonksiyonlarını 2 (orta) derecede etkileyecek nitelikte yaralandığı, sanığın idaresindeki özel halk otobüsünün arızası nedeniyle kazadan yaklaşık bir saat önce yola yağ döktüğünün tespit edildiği olayda; tanıklar ... “işyerinin karşısında bulunan otobüs durağına ... plakalı özel halk otobüsünün durduğu, tüm yolcularını indirdiği, daha sonra çok yavaş hareket ederek arkasından yoğun duman çıkartarak ilerlediği sırada yağ akıttığını gördüğü, yağ dökülmesinden 1 saat sonra müştekinin motosikleti ile yağlı zeminden geçerken düştüğü ” şeklindeki beyanları karşısında; sanığın önlem alacak kadar zamanı olduğu halde hiçbir önlem almaması nedeniyle kusurlu kabulü gerekeceğinden, mahkumiyeti yerine yazılı şekilde beraatine karar verilmesi,
+Kanuna aykırı olup, katılan ve mahalli Cumhuriyet savcısının temyiz itirazları bu nedenle yerinde görüldüğünden 5320 sayılı Kanun'un 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca hükmün isteme uygun olarak BOZULMASINA, 04.06.2015 tarihinde oybirliğiyle karar verildi.
