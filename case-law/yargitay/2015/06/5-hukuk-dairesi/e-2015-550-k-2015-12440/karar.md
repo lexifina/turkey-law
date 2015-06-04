@@ -1,0 +1,19 @@
+5. Hukuk Dairesi 2015/550 E. , 2015/12440 K.
+
+"İçtihat Metni"MAHKEMESİ : Ankara 6. Asliye Hukuk Mahkemesi
+TARİHİ : 17/07/2014
+NUMARASI : 2012/13-2014/440
+
+Taraflar arasındaki kamulaştırmasız el atılan taşınmaz bedelinin tahsili davasından dolayı yapılan yargılama sonunda: Davanın kısmen kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca incelenmesi, taraf vekillerince verilen dilekçeler ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+- K A R A R –
+Dava, kamulaştırmasız el atılan taşınmaz bedelinin tahsili istemine ilişkindir.
+Mahkemece davanın kısmen kabulüne karar verilmiş; hüküm, taraf vekillerince temyiz edilmiştir.
+Dosyada bulunan kanıt ve belgelerden; dava konusu edilen ve 12.08.2008 tarihinde tapuya tescili sağlanan imar uygulaması sonucu oluşan ....... ada..... parsel sayılı taşınmazın altlığını oluşturan 120, 121 ve 144 parseller ile ilgili olarak, davalılardan TEDAŞ tarafından ............ enerji nakil hattı güzergahına isabet etmesi nedeniyle 1990 yılında kamulaştırma kararı alınarak işlemlerin tamamlandığı, ancak davacının başka yerde bulunan kadastral 114 parsel sayılı taşınmazdaki hissesinin 2008 yılında tapuya tescili sağlanan imar uygulaması sonucu 50189 ada 4 parsele şuyulandırıldığı, davacının hissesinin geldisi olan kadastral 114 parsel sayılı taşınmaz ile ilgili olarak da 1973 yılında mülga TEK Genel Müdürlüğü tarafından Çankaya-...enerji nakil hattının yapımı nedeniyle kamulaştırma kararı alındığı anlaşılmıştır.
+Mahkemece yapılan inceleme, hüküm kurmaya elverişli değildir. Şöyle ki;
+Hükme esas alınan fen bilirkişisi B. tarafından düzenlenen krokili raporda, dava konusu taşınmazın, kaç m2’lik kısmının enerji nakil hattı izdüşümünde kaldığı, taşınmazdan hangi enerji nakil hattı ya da hatlarının geçtiği, taşınmazdan geçen enerji nakil hatlarının mülga TEK Genel Müdürlüğü tarafından 1973 yılında kamulaştırması yapılan Çankaya-Gölbaşı enerji nakil hattı mı, yoksa, TEDAŞ tarafından inşa olunan Çankaya II TM-Kayaş II TM enerji nakil hattı mı olduğu, hiçbir tereddüde yer vermeyecek şekilde ve açıkça belirlenmemiştir.
+
+Bu durumda, dava konusu taşınmaz başında yeniden keşif yapılarak, taşınmazdan geçen enerji nakil hattı ya da hatlarının fiili alanı, taşınmazdan geçiş güzergahı ve hangi enerji nakil hatları olduğu açıkça belirlenip, davacının hissesinin geldisi olan kadastral ....parsel sayılı taşınmaz ve bu taşınmazdan geçen enerji nakil hattı ile dava konusu 50189 ada 4 parsel ve üzerinden geçen enerji nakil hatları aynı kroki üzerinde gösterilerek,
+1-Dava konusu taşınmazdan 1973 yılında mülga TEK Genel müdürlüğü tarafından kamulaştırması yapılan Çankaya – Gölbaşı enerji nakil hattının geçtiğinin tespit edilmesi halinde, davacıya intikal eden kadastral 114 parselde kendisi ya da bayii olan şahıslar yönünden kamulaştırma işlemlerinin tamamlanıp tamamlanmadığı da araştırılıp sonucuna göre karar verilmesi,
+2-Taşınmazdan TEDAŞ tarafından inşa olunan ........... enerji nakil hattının geçtiğinin tespit edilmesi halinde ise, bu hat ile ilgili olarak davacı açısından tamamlanmış bir kamulaştırma işlemi bulunmadığı ve kamulaştırmasız el atma olgusunun gerçekleştiği gözetilerek, söz konusu hattın yüz ölçümü, geometrik durumu ve dava konusu taşınmazdan geçiş güzergahı ile park olarak düzenlenen taşınmazda can güvenliği riski oluşturup oluşturmadığı da gözetilerek belirlenecek olan değer kaybı oranına göre irtifak hakkı karşılığı tespit edilip sonucuna göre karar verilmesi gerekirken, eksik inceleme ile hüküm kurulması
+Doğru görülmemiştir.
+Taraf vekillerinin temyiz itirazları yerinde olduğundan hükmün yukarıda açıklanan nedenlerle BOZULMASINA, taraflardan peşin alınan temyiz harçlarının istenildiğinde iadesine temyize başvurma harçlarının Hazineye irad kaydedilmesine, 04.06.2015 gününde oybirliğiyle karar verildi.
