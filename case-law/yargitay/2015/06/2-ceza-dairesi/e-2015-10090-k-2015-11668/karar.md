@@ -1,0 +1,9 @@
+2. Ceza Dairesi 2015/10090 E. , 2015/11668 K.
+
+"İçtihat Metni"Tebliğname No : KYB - 2015/72392
+
+Hırsızlık ve mala zarar verme suçlarından sanık İ.. Ö..'nin; 5237 sayılı Türk Ceza Kanunu'nun 142/1-a; 143; 152/1-a; 62/1 (iki kez) ve 53.(iki kez) maddeleri uyarınca 3 yıl 1 ay 15 gün ve 1 yıl 8 ay hapis cezası ile cezalandırılmasına dair Karabük 2. Asliye Ceza Mahkemesinin 11/06/2009 tarihli ve 2008/321 esas, 2009/255 sayılı karar aleyhine Yüksek Adalet Bakanlığınca verilen 16.02.2015 gün ve 2014-4005/12137 sayılı kanun yararına bozma talebine dayanılarak dava dosyası Yargıtay Cumhuriyet Başsavcılığının 06.03.2015 gün ve 2015/72392 sayılı tebliğnamesiyle dairemize gönderilmekle okundu.
+Kanun yararına bozma isteyen tebliğnamede;
+Dosya kapsamına göre; sanığın Türk Telekom A.Ş.’ye ait telefon kablolarını kestikten sonra suçun konusu olan söz konusu eşyayı yararlanmak amacıyla alıp götürmekten ibaret eylemlerinin bir bütün halinde sadece hırsızlık suçunu oluşturacağı gözetilmeden, yazılı şekilde hırsızlık ve mala zarar verme suçlarından ayrı ayrı cezalandırılmasına karar verilmesinde isabet görülmediğinden 5271 sayılı CMK'nın 309. maddesi uyarınca anılan kararın bozulması lüzumu kanun yararına bozma talebine dayanılarak ihbar olunmuştur.
+GEREĞİ DÜŞÜNÜLDÜ:
+10/11/2014 tarihli katip imzası bulunan yazıda, 11/06/2009 tarihli gerekçeli kararın, 28/08/2009 tarihinde sanığın aynı konutta birlikte yaşadıkları yengesi S. Ö.'ye tebliğ edildiğinin belirtildiği, ancak onaylı örneği gönderilen dosya içerisinde tebligat yapıldığına ilişkin tebligat ilmuhaberine rastlanmadığından sanığa gerekçeli kararın tebliğine ilişkin tebligat belgesi eklenerek incelenmek üzere dairemize gönderilmesi için dosyanın incelenmeksizin mahalline iade edilmek üzere Yargıtay Cumhuriyet Başsavcılığına GÖNDERİLMESİNE, 04/06/2015 gününde oybirliğiyle karar verildi.
