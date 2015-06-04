@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2015/9253 E. , 2015/7280 K.
+
+"İçtihat Metni"MAHKEMESİ :SULH HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kullanım kadastrosu sırasında ... Köyü çalışma alanında bulunan 138 ada 900 parsel sayılı 5.804,04 metrekare yüzölçümündeki taşınmaz, kadastro tutanağının beyanlar hanesine, 6831 sayılı Yasa'nın 2/B maddesi uyarınca orman sınırları dışına çıkarıldığı ve İlyas Karakan'ın fiili kullanımında bulunduğu şerhi yazılarak tarla vasfıyla ... adına tespit edilmiştir. Davacı ..., beyanlar hanesinde kimlik bilgilerinin yanlış yazıldığı iddiasına dayanarak dava açmıştır. Mahkemece yapılan yargılama sonunda davanın kabulüne, çekişmeli 138 ada 900 parsel sayılı ... adına kayıtlı taşınmazdaki 6831 sayılı Kanun'un 2/B maddesine göre kullanım malikinin "İlyas" olan adının nüfus kaydına uygun olarak "..." şeklinde kayıt ve tashihine, tapu kayıtlarının bu şekilde düzeltilmesine karar verilmiş; hüküm, davalı ... vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, ... harçtan muaf olduğundan harç alınmasına yer olmadığına, 04.06.2015 gününde oybirliği ile karar verildi.
