@@ -1,0 +1,13 @@
+22. Ceza Dairesi 2015/507 E. , 2015/1569 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Yerel Mahkemece verilen hükümler temyiz edilmekle, kararın nitelik, ceza türü, süresi ve suç tarihine göre dosya görüşüldü:
+Tekerrüre esas hükümlülüğü bulunan sanık ... hakkında 5237 sayılı TCK'nın 58. maddesinin uygulanmaması aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+Yapılan duruşmaya, toplanan delillere, mahkemenin soruşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine göre diğer temyiz itirazları yerinde görülmemiştir.
+Ancak;
+1-Sanık ...'ın adli sicil kaydında yer alan .... Asliye Ceza Mahkemesinin 09/04/2003 tarih 2002/478 Esas - 2003/349 Karar sayılı ve erteli hapis cezasına ilişkin ilamı ile; sanık ...'nun adli sicil kaydında yer alan .... Asliye Ceza Mahkemesinin 28/01/2003 tarih 2002/622 Esas - 2003/27 Karar sayılı ve erteli hapis cezasına ilişkin ilamı yönünden yeniden değerlendirme yapılmak ve aynen infazı yönünde karar verilmek üzere dosyasına ihbarda bulunulması ile yetinilmesi gerekirken yazılı olduğu şekilde erteli cezaların aynen infazına karar verilmesi,
+2-5237 sayılı TCK'nın 51. maddesinin 7. fıkrasında “Hükümlünün denetim süresi içinde kasıtlı bir suç işlemesi veya kendisine yüklenen yükümlülüklere, hâkimin uyarısına rağmen, uymamakta ısrar etmesi hâlinde; ertelenen cezanın kısmen veya tamamen infaz kurumunda çektirilmesine karar verilir.” hükmü uyarınca özgürlüğü bağlayıcı ceza olan hapis cezasının aynen infazına karar verilebileceği, anılan maddede ise erteli para cezalarının infazı konusunda bir hüküm bulunmaması karşısında, sanık ...'nun adli sicil kaydında yer alan... Sulh Ceza Mahkemesinin 02/04/2003 tarih 1999/281 Esas - 2003/95 Karar sayılı ve erteli adli para cezasına ilişkin ilamı konusunda sanığın aleyhine olacak biçimde aynen infaz kararı verilemeyeceği gözetilmeden; kabule göre de, yeniden değerlendirme yapılmak ve aynen infazı yönünde karar verilmek üzere dosyasına ihbarda bulunulması ile yetinilmesi gerekirken yazılı olduğu şekilde erteli cezanın aynen infazına karar verilmesi,
+Bozmayı gerektirmiş, sanıklar ... ve ...'nun temyiz itirazları bu bakımdan yerinde görülmüş olduğundan hükümlerin bu sebeplerden dolayı 1412 sayılı CMK'nın 321. maddesi gereğince istem gibi BOZULMASINA, ancak bu aykırılık yeniden yargılamayı gerektirmediğinden, 5320 sayılı Yasanın 8/1. maddesi aracılığıyla 1412 sayılı CMUK'nın 322. maddesinin verdiği yetkiye dayanılarak, hüküm fıkrasından "765 sayılı TCK'nın 95/2. maddesi gereğince aynen infazına" ibarelerinin çıkartılması suretiyle, diğer yönleri usul ve yasaya uygun bulunan hükümlerin DÜZELTİLEREK ONANMASINA, 04/06/2015 tarihinde oybirliğiyle karar verildi.
