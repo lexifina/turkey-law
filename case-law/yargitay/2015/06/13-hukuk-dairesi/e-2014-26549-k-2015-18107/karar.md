@@ -1,0 +1,8 @@
+13. Hukuk Dairesi 2014/26549 E. , 2015/18107 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+Taraflar arasındaki alacak davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kısmen kabulüne kısmen reddine yönelik olarak verilen hükmün taraflar avukatınca duruşmalı olarak temyiz edilmesi üzerine ilgililere çağrı kağıdı gönderilmişti. Belli günde davacı ... vekili avukat... geldi. Karşı taraftan gelen olmadığından onun yokluğunda duruşmaya başlanılmış ve hazır bulunan avukatın sözlü açıklaması dinlenildikten sonra karar için başka güne bırakılmıştı. Bu kez temyiz dilekçesinin süresinde olduğu saptanarak dosya incelendi, gereği konuşulup düşünüldü.
+KARAR
+1-Davacı, davalının temyizine cevap dilekçesi ile hükmü temyiz etmiş olup, davalının temyiz dilekçesi davacıya 06.06.2014 tarihinde tebliğ edilmiş, katılma yoluyla temyiz dilekçesi ise 17.06.2014 tarihinde verilmiştir. HUMK.nun 433/2 maddesi uyarınca 10 günlük süre geçtikten sonra verilen davacının temyiz dilekçesinin reddine karar vermek gerekmiştir.
+2-Dosyadaki yazılara, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere özellikle delillerin takdirinde bir isabetsizlik bulunmamasına göre davalının temyiz itirazlarının reddi gerekmiştir.
+SONUÇ: Yukarıda birinci bentte açıklanan nedenle davacının temyiz dilekçesinin REDDİNE, ikinci bentte açıklanan nedenle davalının temyiz itirazlarının reddi ile hükmün ONANMASINA, aşağıda dökümü yazılan 9.943,34 TL harcın davalıdan alınmasına, HUMK’nun 440/1 maddesi uyarınca tebliğden itibaren 15 gün içerisinde karar düzeltme yolu açık olmak üzere, 04/06/2015 gününde oybirliğiyle karar verildi.
