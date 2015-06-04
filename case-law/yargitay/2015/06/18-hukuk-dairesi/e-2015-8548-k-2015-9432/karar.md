@@ -1,0 +1,18 @@
+(Kapatılan) 18. Hukuk Dairesi 2015/8548 E. , 2015/9432 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Dava dilekçesinde, Kamulaştırma Yasasının 4650 Sayılı Yasayla değişik hükümleri uyarınca, ... İli ... İlçesi ... Köyü ...-... parsel sayılı taşınmazların kamulaştırma bedelinin tespiti ve idare adına tescili istenilmiştir. Mahkemece davanın kabulüne karar verilmiş, hüküm davalılar tarafından temyiz edilmiştir.
+
+Y A R G I T A Y K A R A R I
+
+Temyiz isteminin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+Mahkemece yapılan araştırma ve inceleme hüküm kurmaya yeterli değildir.
+Şöyle ki;
+1-Dava konusu taşınmazlardan ... parsel yönünden, bilirkişi raporunda dava konusu taşınmaz dava tarihi itibariyle bağ olarak belirlendiğine göre, taşınmazın olduğu gibi kullanılması halinde getireceği net gelir üzerinden değerlendirme yapılırken ekonomik olarak değer ifade eden ilk ürününün (yaş üzümün) verim, üretim gideri ve ortalama satış fiyatlarının gıda, tarım ve hayvancılık ilçe müdürlüğünden getirtilerek bu ürün üzerinden bildirilen veriler esas alınarak değer belirlemek gerekirken, işleme tabi tutulduktan sonra elde edilen kuru üzüm üretimine göre değerlendirme yapılmış olması,
+2-Dava konusu taşınmazlardan ... parsel yönünden; 2942 sayılı Yasanın (4650 Sayılı Yasayla değişik) 11. maddesinin (f) bendi uyarınca arazi niteliğindeki taşınmaz malın kamulaştırma (değerlendirme) tarihindeki mevkii ve şartlarına göre ve olduğu gibi kullanılması halinde getireceği net gelir üzerinden bilimsel yöntemle kamulaştırma bedeli tespit edilir.
+Yargıtay uygulamalarına göre, dikkate alınması gereken özel bir neden veya yanlış bulunmadığı takdirde ciddi istatistiki bilgilere dayandığı bilinen gıda, tarım ve hayvancılık müdürlüğünün münavebeye alınacak ürünler için değerlendirme yılına ilişkin ortalama verilerinin (dekar başına verim, üretim gideri ve toptan satış fiyatı) değerlendirmeye esas alınması gerekir. Mahkemece yapılan keşif sonucu bilirkişi kurulunca düzenlenen raporda, dosyada bulunan 2011 yılı gıda, tarım ve hayvancılık il müdürlüğü verilerine göre buğdayın üretim gideri 246,30 TL iken 274,50 TL alınması yine dometesin üretim gideri 764,72 TL iken 774,75 TL alınması suretiyle daha düşük kamulaştırma bedelinin tespit edilmiş olması,
+3-Kamulaştırma Yasasının 11. maddesinin son fıkrası hükmüne göre, kamulaştırma yoluyla irtifak hakkı tesisinde, kamulaştırma nedeniyle taşınmazda oluşacak değer düşüklüğü kamulaştırma bedelidir. Davalı vekilince enerji nakil hattının dava konusu taşınmazlardan ... parsel üzerinde bulunan muhdesata zarar verdiği iddia edildiğinden bilirkişi kurulunca muhdesadın taşınmazdaki konumu, zarar görüp görmediği, iletişim hatlarının izdüşümünde bulunup bulunmadığı ya da izdüşüme mesafesi araştırılıp değer kaybı olup olmadığı, varsa hangi oranda olduğu tespit edilmek suretiyle irtifak bedelinin hesaplanması gerekirken eksik inceleme ile hüküm kurulması,
+4-Mahkemenin acele el koyma dosyasında tespit edilip idarece davalı adına bankaya yatırılan bedel ile kamulaştırma bedel tespit ve tescil dosyasında saptanıp hüküm altına alınan bedel arasındaki farkın (idarece fazladan yatırılmış olan paranın) davalı tarafça bankadan çekilmesine kadar varsa işlemiş olan mevduat faizi ile birlikte davacı idareye ödenmesi gerektiğinin düşülmemesi,
+Doğru görülmemiştir.
+Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA, temyiz peşin harcının istek halinde temyiz edene iadesine, 04.06.2015 gününde oybirliğiyle karar verildi.
