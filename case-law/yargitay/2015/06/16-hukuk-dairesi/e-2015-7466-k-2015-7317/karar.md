@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2015/7466 E. , 2015/7317 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kullanım kadastrosu sırasında ... Mahallesi çalışma alanında bulunan 39 ada 6 parsel sayılı 218,29 metrekare yüzölçümündeki taşınmaz, kadastro tutanağının beyanlar hanesine, 6831 sayılı Yasa'nın 2/B maddesi uyarınca orman sınırları dışına çıkarıldığı, taşınmaz ve üzerindeki iki katlı kargir binanın 2000 yılından beri ... çocukları ..., ... ve ...'ın müşterek kullanımında olduğu şerhi yazılarak bahçe niteliğiyle ... adına tespit ve tescil edilmiş, daha sonra 6292 sayılı Kanun gereğince ... Belediyesi'ne satılmıştır. Davacı ..., çekişmeli taşınmazın kendisi ile kardeşi ...'a ait olduğu, diğer kardeşi ...'ın bir hakkının bulunmadığı iddiası ile dava açmıştır. Mahkemece yapılan yargılama sonunda davanın reddine karar verilmiş; hüküm, davacı vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına ve dava konusu taşınmazın satış yoluyla ... uhdesinden çıkmasından sonra açılan davanın dinlenme olanağı bulunmadığına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, temyiz karar harcı peşin yatırıldığından harç alınmasına yer olmadığına, 04.06.2015 gününde oybirliğiyle karar verildi.
