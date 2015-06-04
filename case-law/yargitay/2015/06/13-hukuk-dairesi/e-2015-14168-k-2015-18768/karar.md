@@ -1,0 +1,8 @@
+13. Hukuk Dairesi 2015/14168 E. , 2015/18768 K.
+
+"İçtihat Metni".. vekili avukat ... ile ... vekili avuka... aralarındaki alacak davası hakkında... Asliye Hukuk Mahkemesinden verilen 25/11/2014 gün ve 2014/2010-2014/1008 sayılı hükmün Dairenin 02/02/2015 tarih ve 2015/887-2015/2253 sayılı ilamiyle dilekçenin reddine karar verilmişti. Süresi içinde davalı avukatı tarafından kararın düzeltilmesi istenilmiş olmakla dosya incelendi, gereği konuşuldu.
+KARAR
+
+14.7.2004 günlü ve 5219 sayılı yasa ile HUMK nun 440/III-1 maddesindeki karar düzeltme ile ilgili parasal sınır 6.000.000.000 TL’ye 5236 sayılı yasanın 19. maddesi uyarınca 1.1.2013 tarihinden itibaren de 11.100 TL.ye çıkarılmıştır. Anılan yasalarda derdest davalar yönünden ne şekilde uygulanacağı yönünde açık bir uygulama hükmü bulunmamakta ise de Yargıtay Hukuk Genel Kurulunun 23.2.2005 gün ve esas 2005/13-32, karar 2005/85 sayılı kararı uyarınca yerel mahkemelerce kurulan hükümlerin temyiz incelemesi sonucunda Yargıtay daireleri tarafından verilen kararlara karşı karar düzeltme yoluna gidilmesi durumunda karar düzeltme istemi hangi karara yönelik ise, o karar tarihinde yürürlükte bulunan kanun hükmünün esas alınacağı belirtilmiştir. Bu durumda 1.1.2014 tarihinden sonra verilen ve 11.530 TL den az olan hükümlerin onanması veya bozulmasına ilişkin Yargıtay kararları hakkında karar düzeltme yoluna başvurulamaz. Karar düzeltme isteği Dairemizin 2015/887-2253 esas ve karar sayılı, 2.2.2014 tarihli ilamına ilişkin olduğuna göre davalı tarafın 2000 TL alacağa yönelik karar düzeltme dilekçesinin reddine karar verilmesi gerekmiştir.
+SONUÇ:Yukarıda açıklanan nedenle karar düzeltme dilekçesinin REDDİNE, 04/06/2015 gününde oybirliğiyle karar verildi.
+.
