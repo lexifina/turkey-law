@@ -1,0 +1,12 @@
+13. Ceza Dairesi 2014/24441 E. , 2015/10329 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+5237 sayılı TCK.'nın 142/1-c bendinde hırsızlık suçunun 'Halkın yararlanmasına sunulmuş ulaşım aracı içinde veya bunların varış veya kalkış yerlerinde bulunan eşya hakkında' işlenmiş olmasının düzenlendiği, otogarın sınırlarının belli olduğu ve geniş bir alan olduğu, somut olayda sanığın İstanbul otogarının alt katında yıkama alanında bulunan ve temizlik yapılan park halindeki, kapıları açık otobüs içindeki cep telefonunu çaldığı anlaşılmaakla sanık hakkında 5237 sayılı TCK'nın 142/1-c maddesinin uygulanmasında herhangi bir isabetsizlik bulunmadığından tebliğnamedeki bozma isteyen düşünceye iştirak edilmemiştir.
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye, hakimin takdirine göre; suçun sanık tarafından işlendiğini kabulde usul ve yasaya aykırılık bulunmadığı anlaşılmış, diğer temyiz itirazları yerinde görülmemiştir.
+Ancak;
+Tekerrüre esas olduğu belirtilen... Asliye Ceza Mahkemesi'nin 2012/445 Esas 2012/936 Karar sayılı ilamın birden fazla suçtan verilen cezaları içermesi nedeniyle; ilamdaki en ağır ceza olan hırsızlık suçundan verilen 1 yıl 1 ay 10 gün hapis cezasının tekerrüre esas alınması gerektiğinin gözetilmemesi,
+Bozmayı gerektirmiş, sanık ...'ın temyiz itirazı bu itibarla yerinde görülmüş olduğundan, hükmün açıklanan nedenlerle tebliğnameye kısmen uygun olarak BOZULMASINA, bozma nedeni yeniden yargılama yapılmasını gerektirmediğinden 5320 sayılı Yasanın 8/1.maddesi yollamasıyla 1412 sayılı CMUK’un 322. maddesinin verdiği yetkiye dayanılarak, hüküm fıkrasından 58. maddelerin uygulanmasına ilişkin bölüm çıkarılarak, yerine “ sanık ...'ın ... Asliye Ceza Mahkemesi’nin 2012/445 esas ve 2012/936 karar sayılı ilamında birden çok suçtan verilen hükümlülük kararı nedeniyle mükerrir olduğu anlaşıldığından; 5275 sayılı Yasanın 108/2. maddesi gereğince, anılan ilamda hırsızlık suçundan verilen 1 yıl 1 ay 10 gün hapis cezası dikkate alınarak hakkında hükmolunan cezanın 5237 sayılı TCK'nın 58/6. maddesi uyarınca mükerrirlere özgü infaz rejimine göre çektirilmesine ve cezanın infazından sonra denetimli serbestlik tedbirinin uygulanmasına ” cümlelerinin eklenmesi suretiyle diğer yönleri usul ve yasaya uygun bulunan hükmün, DÜZELTİLEREK ONANMASINA, 04.06.2015 tarihinde oybirliği ile karar verildi.
