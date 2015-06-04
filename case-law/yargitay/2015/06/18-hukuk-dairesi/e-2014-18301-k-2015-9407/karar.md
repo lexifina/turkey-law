@@ -1,0 +1,13 @@
+(Kapatılan) 18. Hukuk Dairesi 2014/18301 E. , 2015/9407 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Dava dilekçesinde, Kamulaştırma Yasasının 4650 Sayılı Yasayla değişik hükümleri uyarınca, ... İli ... İlçesi ... Köyü ... parsel sayılı taşınmazın kamulaştırma bedelinin tespiti ve idare adına tescili istenilmiştir. Mahkemece davanın kabulüne karar verilmiş, hüküm taraf vekillerince temyiz edilmiştir.
+
+Y A R G I T A Y K A R A R I
+
+1-Dava konusu ... parsel sayılı taşınmazın 22.07.2013 tarihi itibariyle imar planı içinde olup olmadığı, imar planı içinde ise tarihi, ölçeği ve türü (nazım-uygulama), belediye ve diğer altyapı hizmetlerinden (yol, su, elektrik, çöp toplama, kanalizasyon, aydınlatma gibi) yararlanma durumu, etrafının meskun olup olmadığı, nazım imar planı içinde ise Yargıtay İçtihadı Birleştirme Büyük Genel Kurulu'nun 17.04.1998 gün ve 1996/3-1998/1 sayılı kararı uyarınca (nazım imar planı içinde bulunan ancak, belediye hizmetlerinden yararlanmayan ve meskûn yerler arasında yer almayan bir taşınmazın arsa olarak değerlendirilebilmesi için) bu plan içine alındığı tarih ve plandaki konumu, hangi amaçla plan kapsamına alındığı, yerleşim merkezlerine uzaklığı, sınırları ve mücavir alan içinde yer aldığı belediyenin nüfus ve yapılaşma yoğunluğu, genişleme hızı, taşınmazın altyapı hizmetlerine yakınlığı, ulaşım olanakları, kullanma biçimi itibariyle iskan amacına yönelik yapılaşma imkanları, bu verilere göre taşınmazın nazım planının hazırlanma amacı olan uygulama imar planı kapsamına alınmasının yakın bir olasılık olması vs. hususlarının belediye başkanlığından,
+2-Dava konusu taşınmazın değerlendirme tarihi olan 22.07.2013 ve somut emsal alınarak incelenen ... Mahallesi ... ada ... parsel sayılı taşınmazın 05.07.2006 olan satış tarihi itibariyle imar uygulaması sonucu meydana gelen imar parselleri olup olmadıklarının, imar parseli iseler düzenleme ortaklık payının düşülüp düşülmediğinin, düşülmüş ise oranının belediye imar ve tapu müdürlüklerinden,
+3-Dava konusu ... parsel sayılı taşınmaz ile somut emsal alınarak incelenen ... Mahallesi ... ada ... parsel sayılı taşınmazın bulunduğu cadde, sokak itibariyle belediyece belirlenen 2013 yılındaki emlak vergisine esas asgari m² değerlerinin belediye başkanlığından
+4-Dava konusu taşınmaz ile somut emsal alınarak incelenen ... Mahallesi ... ada ... parsel sayılı taşınmazın ilk tesis tarihinden itibaren tedavülllü tapu kayıt örneğinin tapu müdürlüğünden,
+Getirtilip dosyaya konulmasından sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 04.06.2015 gününde oybirliğiyle karar verildi.
