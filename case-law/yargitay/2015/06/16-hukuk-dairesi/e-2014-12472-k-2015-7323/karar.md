@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2014/12472 E. , 2015/7323 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sonucu ... Köyü çalışma alanında bulunan 117 ada 3 parsel sayılı 17.500,00 metrekare yüzölçümündeki taşınmaz kazandırıcı zamanaşımı zilyetliği nedeniyle ... adına tespit ve tescil edilmiş, intikal yoluyla 1/7 hissesi ... adına, satış yoluyla 2/7'şer hissesi ..., ... ve ... adlarına tescil edilmiştir. Davacı ..., satın alma, irsen intikal ve kazandırıcı zamanaşımı zilyetliğine dayanarak tapu iptal ve tescil ile olmadığı takdirde sebepsiz zenginleşmeden kaynaklanan alacak istemli terditli dava açmıştır. Mahkemece yapılan yargılama sonunda tapu iptal ve tescil davası bakımından davanın reddine, alacak davası bakımından 370,00 TL'nin davalılardan payları oranında alınarak davacıya verilmesine karar verilmiş; hüküm, davacı ... vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı bakiye temyiz karar harcının temyiz eden davacıdan alınmasına, 05.06.2015 gününde oybirliğiyle karar verildi.
