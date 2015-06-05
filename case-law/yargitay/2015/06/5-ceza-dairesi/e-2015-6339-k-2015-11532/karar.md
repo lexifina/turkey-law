@@ -1,0 +1,10 @@
+5. Ceza Dairesi 2015/6339 E. , 2015/11532 K.
+
+"İçtihat Metni"ebliğname No : 5 - 2013/284964
+MAHKEMESİ : Isparta 1. Asliye Ceza Mahkemesi
+TARİHİ : 11/04/2013
+NUMARASI : 2012/1083 Esas, 2013/352 Karar
+SUÇ : Görevi kötüye kullanma
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Dairemizin 12/05/2015 tarih ve 2015/6339 Esas, 2015/11532 Karar sayılı ilamı ile (Isparta 1. Asliye Ceza Mahkemesinin 11/04/2013 gün ve 2012/1083 Esas, 2013/352 Karar) dava dosyasının "İddianame içeriğine, sevke, temyizin kapsamına, 2797 sayılı Yargıtay Kanununa 6572 sayılı Kanunun 27. maddesi ile eklenen geçici 14. madde uyarınca oluşturulan Yargıtay Birinci Başkanlık Kurulu tarafından hazırlanan ve 22/01/2015 tarih, 29244 sayılı Resmi Gazete'de yayımlanarak yürürlüğe girip 02/02/2015 tarihi itibariyle uygulanmaya başlanan 19/01/2015 tarih ve 2015/8 sayılı iş bölümü kararına ve bu kararda Yargıtay Ceza Daireleri iş bölümünü düzenleyen ortak hükümlerde yer alan "Ceza daireleri yürürlük tarihinden önce kendisine gelip bozma veya başka nedenlerle daire dışına gönderdiği işlerden kendisine geri gelenlere bakar." düzenlemesine ve tebliğnamenin düzenlendiği tarihte yürürlükte bulunan Yargıtay Kanununun 14. maddesine göre, temyiz incelemesi yapma görevinin daha önce bozma kararı veren Yüksek Yargıtay 4. Ceza Dairesine ait bulunduğu" gerekçesiyle görevsizlik kararı verildiği, ancak 4. Ceza Dairesi Başkanlığı tarafından 03/06/2015 gün 66078164/2015-774-117 sayılı üst yazı ile 02/04/2015 gün, 2015/5963 Esas, 2015/25720 Karar sayılı ilamlarının görevsizlik kararı niteliğinde olduğu, Daireler arasındaki görev uyuşmazlığı çözülmek üzere Yargıtay Başkanlar Kuruluna gönderilmesi gerektiğinden bahisle dosyayı Dairemize iade ettiği anlaşılmakla; daha önceden görevsizlik kararı veren Yargıtay 4. Ceza Dairesi ile Dairemiz arasında çıkan görev uyuşmazlığının giderilmesi için dosyanın Ceza Daireleri Başkanlar Kuruluna GÖNDERİLMESİNE, 05/06/2015 tarihinde oybirliğiyle karar verildi.
