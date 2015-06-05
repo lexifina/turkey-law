@@ -1,0 +1,8 @@
+12. Ceza Dairesi 2014/15163 E. , 2015/9970 K.
+
+"İçtihat Metni"Mahkemesi : Sulh Ceza Mahkemesi
+Suç : Trafik güvenliğini tehlikeye sokma
+
+Trafik güvenliğini tehlikeye sokma suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Tek yönlü ve 3 şeritli yolun orta şeridinde sevk ve idaresindeki servis aracıyla seyir halinde olan sanığın, kırmızı ışığın yeşil ışığa dönmesi ile önündeki araçları sollamak için sol şeride girdiğinde arkasından gelen müştekinin, servis aracına çarpmamak için direksiyonu sola kırdığı ve orta refüje çarpması şeklinde gelişen olay nedeniyle, trafik güvenliğini tehlikeye sokma suçundan sanığın cezalandırılmasına karar verilmiş ise de, TCK'nın "Trafik güvenliğini tehlikeye sokma" başlıklı 179/2. maddesinde, alkol veya uyuşturucu madde etkisi olmaksızın kasıtlı olarak, kişilerin hayat, sağlık ve mal varlığı açısından tehlike yaratacak şekilde araç sevk ve idare edilmesi suçunun düzenlendiği, maddede düzenlenen suçun ancak kasten işlenebilen suçlardan olduğu, atılı suçun oluşabilmesi için aracın kasıt ya da olası kasıtla kişilerin hayat, sağlık ve malvarlığı açısından tehlike yaratacak bir şekilde sevk ve idare edilmesi gerektiği, somut olayda sanığın kastının bulunmaması nedeniyle atılı suçun unsurları oluşmadığı gerekçesi ile beraat hükmü verilmesi gerektiği gözetilmeden mahkumiyetine karar verilmesi,
+Kanuna aykırı olup, sanığın temyiz itirazları bu nedenle yerinde görüldüğünden, 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince beraate ilişkin hükmün isteme aykırı olarak BOZULMASINA, 05/06/2015 tarihinde oybirliğiyle karar verildi.
