@@ -1,0 +1,4 @@
+10. Hukuk Dairesi 2015/9872 E. , 2015/11275 K.
+
+"İçtihat Metni"... adına Av. ... ile ... Kurumu Başkanlığı adına Av. ...aralarındaki dava hakkında ... 1. İş Mahkemesi tarafından verilen 11.02.2015 günlü ve 2014/839 Esas 2015/62 Karar sayılı hükmün, temyizen incelenmesi davalı Kurum avukatı tarafından istenilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Davaya konu 2003/10876 Sayılı ödeme emirlerinin arka sayfalarını da içerir şekilde onaylı ve okunaklı birer suretleri ile davacıya tebliğine ilişkin tebligat belgesinin ve ayrıca davacının ödeme emrinden sonra davalı Kuruma itirazı var ise, bu itirazın ve Kurumca itiraza verilen cevabi yazının tebliğ tarihini de belirtir belge ile birlikte Kurum'dan sorularak istenip eklenmesi için dosyanın mahalline GERİ ÇEVRİLMESİNE, davalı Kurum avukatının temyiz itirazlarının bu noksanlık giderilip dosya geldikten sonra incelenmesine 08.06.2015 gününde oybirliğiyle karar verildi.
