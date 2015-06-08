@@ -1,0 +1,10 @@
+2. Ceza Dairesi 2015/7046 E. , 2015/11761 K.
+
+"İçtihat Metni"Tebliğname No : 8 - 2014/232927
+MAHKEMESİ : Bakırköy 25. Asliye Ceza Mahkemesi
+TARİHİ : 26/03/2014
+NUMARASI : 2012/291 (E) ve 2014/182 (K)
+SUÇ : Karşılıksız yararlanma
+
+Dosya incelenerek gereği düşünüldü;
+Yapılan duruşmaya, toplanan delillere, gerekçeye, hakimin kanaat ve takdirine göre temyiz itirazları yerinde olmadığından reddiyle hükmün istem gibi ONANMASINA, 08.06.2015 gününde oybirliğiyle karar verildi.
