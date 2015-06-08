@@ -1,0 +1,10 @@
+7. Ceza Dairesi 2014/17014 E. , 2015/16960 K.
+
+"İçtihat Metni"MAHKEMESİ : Asliye Ceza Mahkemesi
+SUÇ : 5607 sayılı kanuna muhalefet
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Suç tarihi ve ele geçen eşyanın niteliği itibariyle sanığın eyleminin 5752 sayılı Yasa ile değişik 4733 sayılı Yasa'nın 8/4. fıkrası kapsamında kaldığı düşünülmeden 5607 sayılı Yasa'ya muhalefetten yazılı şekilde hüküm kurulması aleyhe temyiz bulunmadığından bozma nedeni yapılmamıştır.
+Sanık hakkında 5237 sayılı TCK'nın 61. maddesi gereğince temel ceza belirlenirken ''sanığın ekonomik ve sosyal durumu'' şeklinde yasal olmayan gerekçe gösterilmiş ise de sair gerekçeler yerinde görüldüğünden ve Kaçakçılık suçunda kamu zararının "eşyanın ithalinde öngörülen gümrük vergileri ve diğer eş etkili vergiler ile mali yükler" toplam tutarının olduğu ve sanık tarafından giderilmediği cihetle, 5271 sayılı CMK'nın 231.maddesinin uygulama imkanı bulunmadığından,sanık hakkında ''yörede sigara ve akaryakıt kaçakçılığının geçim kaynağı haline gelecek derecede yaygın oluşu da gözetilerek aynı zamanda cezanın caydırıcı ve önleyici etkisini sanık üzerinde göstermesi gerekliliği yanısıra adaletin gerçek anlamda ancak bu şekilde tecelli edeceği'' seklinde yasal olmayan gerekçe ile hükmün açıklanmasının geriye bırakılmasına yer olmadığına karar verilmesi bozma sebebi yapılmayarak sanığın temyiz istemine yönelik yapılan incelemede;
+Suçtan zarar görmeyen ve davaya katılma hakkı olmayan gümrük idaresi lehine vekalet ücretine hükmolunması;
+Yasaya aykırı, sanığın temyiz itirazları bu nedenle yerinde görüldüğünden ve bu husus yeniden yagılamayı gerektirmediğinden, 5320 sayılı yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK.nun 322. maddesi uyarınca, hükümden gümrük idaresi lehine vekalet ücretine hükmedilen kısmın çıkarılması suretiyle hükmün DÜZELTİLEREK ONANMASINA, hükmün sair kısımlarının aynen bırakılmasına,08.06.2015 günü oybirliğiyle karar verildi.
