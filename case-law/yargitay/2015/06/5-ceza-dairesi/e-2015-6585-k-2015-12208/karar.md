@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2015/6585 E. , 2015/12208 K.
+
+"İçtihat Metni"Tebliğname No : 5 - 2013/355358
+
+Güveni kötüye kullanma ve dolandırıcılığa teşebbüs suçlarından sanıklar M.. N.. ve Y.. G..'in yapılan yargılanmaları sırasında; Ödemiş 2. Asliye Ceza Mahkemesi ile İstanbul 7. Sulh Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine ve UYAP sisteminden yapılan sorgulamaya göre; Ödemiş 2. Asliye Ceza Mahkemesince birleştirme uyuşmazlığının çözümünden önce kamu davasının karara bağlandığı anlaşılmakla, bu aşamada davaların birlikte yürütülmesinde yarar görülmediğinden, İstanbul 7. Sulh Ceza Mahkemesinin 2012/972 Esas sayılı dava dosyası ile Ödemiş 2. Asliye Ceza Mahkemesinin 2013/140 Esas sayılı dava dosyalarının BİRLEŞTİRİLMESİNE YER OLMADIĞINA, davaların ayrı ayrı yürütülmesine, İstanbul 7. Sulh Ceza Mahkemesinin 26/09/2013 tarihli, 2012/972 Esas, 2013/751 Karar sayılı BİRLEŞTİRME KARARININ KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 08/06/2015 tarihinde oybirliğiyle karar verildi.
