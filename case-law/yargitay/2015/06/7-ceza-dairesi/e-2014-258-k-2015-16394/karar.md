@@ -1,0 +1,13 @@
+7. Ceza Dairesi 2014/258 E. , 2015/16394 K.
+
+"İçtihat Metni"MAHKEMESİ : Asliye Ceza Mahkemesi
+SUÇ : 4733 sayılı Kanuna Muhalefet
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Sanık ...'in temyizine yönelik yapılan incelemede;
+Müsadereye konu içkiler ve nakil vasıtası hakkında mahallinde her zaman karar verilmesi mümkün görülmüştür.
+Sanığın adli sicil bilgilerinde hükmün açıklanmasının geri bırakılmasına ilişkin kaydın bulunduğu, bu kararın nihai bir karar olmaması nedeniyle hükmün açıklanmasının geri bırakılmasına engel teşkil etmediği halde sanık hakkında kasıtlı suçtan mahkumiyetinin bulunmasının gerekçe gösterilmesi ve sanığın talimat yoluyla alınan savunmasında hükmün açıklanmasının geri bırakılması hükümlerinin uygulanmasını talep ettiği ancak talimat evrakı ekinde zarar miktarını gösteren kemt varakasının olmadığı, bu suretle sanığın zarar miktarını bilmediği ve sanığa davaya konu eşyanın cif değerine göre, Gümrük İdaresi'nce tespit edilen eşyanın ithalinde öngörülen gümrük vergileri ve diğer eş etkili vergiler ile mali yükler toplamından oluşan gümrük vergilerinin kamu zararı olduğunun bildirilmesinden sonra objektif ve subjektif şartların birlikte değerlendirilmesi ve gerektiğinde 5271 sayılı CMK'nun 231/9 maddesi hükümleri de gözetilerek sonucuna göre karar verilmesinin gerekmesi,
+5237 sayılı TCK'nun 62.maddesinde takdiri indirim nedeni olarak "failin geçmişi, sosyal ilişkileri, fiilden sonraki ve yargılama sürecindeki davranışları, cezanın failin geleceği üzerindeki olası etkileri gibi" hususların düzenlenmesi karşısında, suç tarihinde düzenlenen adli sicil kaydına göre CMK 231. madde uyarınca hükmün açıklanmasının geri bırakılması ilamı dışında kaydı bulunmayan sanık hakkında sabıkalı geçmişi gözetilerek olumlu kanaat oluşmadığından bahisle TCK 62/1 maddesinin uygulanmasına yer olmadığına karar verilmesi,
+5237 Sayılı TCK'nun 51/7 maddesi gereğince sanığın denetim süresi içinde kasıtlı bir suç işlemesi halinde ertelenen cezanın kısmen veya tamamen infaz kurumunda çektirilmesine karar verilmesi gerektiği halde infazı kısıtlayacak şekilde ertelenen cezanın tamamen infaz kurumunda çektirilmesine karar verilmesi,
+Atılı suçun niteliğine göre suçtan zarar görmediği halde davaya katılmasına karar verilen Gümrük İdaresi lehine vekâlet ücretine hükmedilmesi,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görüldüğünden hükmün, 5320 sayılı Yasa'nın 8/1 maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321.maddesi uyarınca BOZULMASINA, 08/06/2015 tarihinde oybirliğiyle karar verildi.
