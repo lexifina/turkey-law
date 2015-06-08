@@ -1,0 +1,15 @@
+17. Hukuk Dairesi 2015/7591 E. , 2015/8320 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tasarrufun iptali davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın kabulüne dair verilen hükmün süresi içinde davalı ... vekili, davalı ...Veri Oluşturma Temizlik Hizmetleri İnş Tur. San. İç ve Dış. Tic. Ltd. Şti ve davalı ... vekili, davalı ... vekili, davalı ... vekili, davalı ... vekili tarafından temyiz edilmesi üzerine dosya incelendi gereği düşünüldü:
+
+-K A R A R-
+
+Asıl ve birleşen davanın davacı vekili, davalı borçlu ... aleyhine ... takibi yaptıklarını, borcu karşılayacak mal bulunamadığını ileri sürerek borçlunun, dava konusu taşınmazlarını diğer davalılara satışına ilişkin tasarrufların iptalini talep etmiştir.
+Davalı ... vekili, davalı ...Veri Oluşturma Temizlik Hizmetleri İnş Tur. San. İç ve Dış. Tic. Ltd. Şti ve davalı ... vekili, davalı ... vekili ile davalı ... vekili davanın reddini savunmuşlardır.
+Mahkemece, taşınmazın satış bedeli ile gerçek değeri arasında ciddi bir nispetsizlik bulunduğu ve davalıların taşınmazları üzerlerindeki ipotek ile satın aldıkları, davalıların birbirleri ile gerek ticari gerekse ailevi ilişkileri nedeniyle irtibat bulunduğu, tasarrufun iptali şartlarının oluştuğu gerekçesi ile davanın kabulüne karar verilmiş; hüküm, davalı ... vekili, davalı ...Veri Oluşturma Temizlik Hizmetleri İnş Tur. San. İç ve Dış. Tic. Ltd. Şti ve davalı ... vekili, davalı ... vekili, davalı ... ... vekili, davalı ... vekili
+Davalı ... vekili tarafından nisbi harcın yatırılmaması nedeniyle verilen temyiz isteminin reddine ilişkin karar da adı geçen vekil tarafından temyiz edilmiştir.
+Davacılar vekilinin tavzih istemi üzerine verilen karar da davalı ... vekili, davalı ...Veri Oluşturma Temizlik Hizmetleri İnş Tur. San. İç ve Dış. Tic. Ltd. Şti. vekili ve davalı ... vekili tarafından temyiz edilmiştir.
+Dairemizin 16/03/2015 gün ve 2015/3228 esas ve 2015/4297 karar sayılı ilamı ile borçlu ...’in de temyiz ettiği belirtilerek inceleme yapılmış ise de alt kısımda isminin sehven yazılmadığı anlaşılmış olmakla madde hatanın düzeltilmesi gerekmiştir.
+SONUÇ: Yukarıda numaralı bentte açıklanan nedenlerle Dairemizin 16/03/2015 gün ve 2015/3228 esas ve 2015/4297 karar sayılı ilamının 3. sayfasında yer alan 3 nolu bendinin başlangıcına “Borçlu ... vekilinin, ” ibaresinin eklenerek bent sonundaki “bu davalıların” ibaresinin çıkarılmasına, 4 nolu bendin başlangıcına “Borçlu ... vekilinin ve ” ibaresinin eklenerek bent içindeki “bu davalı” ibaresinin çıkarılarak yerine “davalı ...’in” ibaresinin yazılmasına ve 5 nolu bendin başlangıcına da “Borçlu ... vekilinin ve ” ibaresinin eklenerek bent içindeki “adı geçen davalının” ibaresinin çıkarılmasına yerine “davalı ... ...’ın” ibaresinin yazılmasına, Dairemiz ilamının 4. sayfasındaki sonuç bölümünde yer alan “... vekilinin”, “... vekilinin” ve “ ... vekilinin” ibarelerinden sonra gelmek üzere de “ davalı borçlu ... vekilinin” ibarelerinin eklenmesine ve maddi hatanın bu şekilde DÜZELTİLMESİNE, 08/06/2015 tarihinde oybirliği ile karar verildi.
