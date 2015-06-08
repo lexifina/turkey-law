@@ -1,0 +1,20 @@
+21. Hukuk Dairesi 2014/17312 E. , 2015/13065 K.
+
+"İçtihat Metni"
+MAHKEMESİ : İş Mahkemesi
+
+Davacı, davalı Kurum tarafından ödenmeyen tedavi giderinin tahsiline karar verilmesini istemiştir.
+Mahkeme ilamında belirtildiği şekilde, isteğin kabulüne karar vermiştir.
+Hükmün davalı vekili tarafından temyiz edilmesi üzerine temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tesbit edildi.
+
+K A R A R
+
+Dava, davacıların murisleri ...'ın tedavi giderlerinin yasal faizi ile birlikte davalı Kurumdan tahsili istemine ilişkindir.
+Mahkemece, davanın kabulü ile hükümde yazılı şekilde karar verilmiştir.
+Dosyadaki kayıt ve belgelerden, davacıların murisi ...'ın 27.04.2012 tarihinde vefat ettiği, geriye yasal mirasçıları olarak ..., ...ve ... ..'in kaldığı, işbu davanın ... ve ...tarafından davalı Kuruma yöneltildiği anlaşılmaktadır.
+Yargıtay Hukuk Genel Kurulu’nun 08.07.2009 tarihli, 2009/21-286 Esas ve 2009/328 Karar sayılı ilamında ayrıntıları açıklandığı üzere; Bir davanın birden fazla kişi tarafından veya birden fazla kişi aleyhine açılabilmesi için, aynı tarafta yer alanlar arasında hukuksal bir bağlantının bulunması gerekir. Hukukumuzda bu bağlantı, karşılığını dava arkadaşlığı kurumunda bulmaktadır. Dava arkadaşlığı, zorunlu ve ihtiyari dava arkadaşlığı olmak üzere iki ana başlık altında ve zorunlu dava arkadaşlığı da yine kendi içinde maddi ve şekli olmak üzere ikili ayrımla düzenlenmekte olup, anılan kavramların açıklanmasında yarar vardır.
+Dava konusu olan hak, birden fazla kişi arasında ortak olup da, bu hukuki ilişki hakkında, mahkemece, bütün ilgililer için aynı şekilde ve tek bir karar verilmesi gereken hallerde, dava arkadaşlığının maddi bakımdan mecburi olduğunun kabulü gerekir. Diğer bir ifadeyle, bir hakkın, birden fazla kişi tarafından, birlikte veya birden fazla kişiye karşı kullanılmasının zorunlu olduğu hallerde, bu hak dava konusu edildiği zaman, o hakla ilgili birden fazla kişi zorunlu dava arkadaşı durumundadır. Dava arkadaşlığının hangi hallerde mecburi olduğu maddi hukuka göre belirlenir. Zorunlu dava arkadaşlığında; dava arkadaşları arasındaki ilişki çok sıkı olduğundan, davada birlikte hareket etmek durumundadırlar. Mahkeme ise dava sonunda, zorunlu dava arkadaşlarının hepsi hakkında aynı ve tek bir karar verecektir. Zorunlu dava arkadaşlığında, dava konusu olan hak tektir ve dava arkadaşı sayısı kadar müddeabih bulunmamaktadır.
+Bazı hallerde ise, birden fazla kişinin birlikte veya birden fazla kişiye karşı birlikte dava açılmasında maddi bir zorunluluk olmadığı halde, kanun; gerçeğin daha iyi ortaya çıkmasını, taraflar arasındaki hukuki ilişkinin doğru sonuca bağlanmasını sağlamak için, birden fazla kişinin birlikte dava açmasını veya birden fazla kişiye karşı dava açılmasını usulen zorunlu kılmıştır ki, bu durumda şekli bakımdan mecburi dava arkadaşlığı söz konusudur. Böyle bir davada, dava arkadaşları hakkında tek bir karar verilmesi veya dava arkadaşlarının hep birlikte ve aynı şekilde hareket etme zorunluluğunun varlığından söz edilemez.
+Somut olayda, murisleri ...'ın tedavi giderinin tahsilini isteyen davacılar ile dava dışı ... Akdilek arasında mecburi dava arkadaşlığının bulunduğu, ... Akdilek'in davacı sıfatının bulunmaması sebebi ile davaya onay vermesi (buna ilişkin vekalet sunması) ya da Türk Medeni Kanunu'nun 640. maddesi uyarınca terekeye temsilci atanması için davacılara süre verilerek, terekeye temsilci atanmakla davacıların davadaki sıfatlarının sona ereceği de göz önünde bulundurularak, taraf teşkili sağlandıktan sonra karar verilmesi gerekirken bu eksiklik yerine getirilmeden karar verilmiş olması usul ve yasaya aykırı olup bozma sebebidir.
+O halde, davalı Kurumun bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ: Temyiz edilen hükmün yukarıda açıklanan nedenlerle sair yönler incelenmeksizin BOZULMASINA, 08/06/2015 gününde oybirliğiyle karar verildi.
