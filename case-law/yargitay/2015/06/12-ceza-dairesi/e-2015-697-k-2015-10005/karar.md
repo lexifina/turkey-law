@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2015/697 E. , 2015/10005 K.
+
+"İçtihat Metni"Mahkemesi : Asliye Ceza Mahkemesi
+Suç : Özel hayatın gizliliğini ihlal
+
+Özel hayatın gizliliğini ihlal suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanığın, alış veriş merkezinin en üst katında bulunan bayanlar tuvaletine girdikten sonra, tuvalet kabinlerinden birine girerek kapıyı kapattığı, katılanın da, sanığın içerisinde bulunduğu kabinin yanındaki tuvalet kabinine girerek tuvalet ihtiyacını giderdiği, bu sırada sanığın bulunduğu tuvalet kabinindeki klozetin üzerine çıkarak iki kabin arasındaki görülmeyi engelleyen paravanın üzerinden kafasını uzatarak katılanın içinde bulunduğu tuvalet kabinini gizlice gözetlediği, tuvalette bulunun diğer bayanların, katılanın tuvaletinin yanındaki kabinde bulunan ve katılanı gözetleyen erkek şahsın çocuk olduğunu zannederek önce sanığın bulunduğu tuvaletin kapısına vurarak tuvaletten çıkması için uyardıkları, katılanın tuvalet kabininden çıkarak lavaboda elini yıkamaya gittiği sırada, tuvaletteki şahsın çocuk olmadığını anlayan bayanların erkek var diye bağırdıkları ve katılanın yanına gelerek sanığın kendisini gözetlediklerini beyan ettikleri, daha sonra sanığın tuvaletten çıkarak kaçması şeklinde gerçekleşen olayda,
+Katılanın beyanı, teşhis ve CD inceleme tutanakları dikkate alındığında, sanığın üzerine atılı eylemin sabit olduğu anlaşıldığından, sanığın eylemine uyan TCK’nın 134/1-1.cümle gereğince cezalandırılmasında bir isabetsizlik görülmemiş olup,
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafiinin, sübuta ve mahkumiyet hükmüne ilişkin temyiz itirazlarının reddiyle, hükmün isteme uygun olarak ONANMASINA, 08/06/2015 tarihinde oybirliğiyle karar verildi.
