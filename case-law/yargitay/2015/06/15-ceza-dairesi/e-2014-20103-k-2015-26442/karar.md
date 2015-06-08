@@ -1,0 +1,14 @@
+15. Ceza Dairesi 2014/20103 E. , 2015/26442 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Mala zarar verme, tehdit
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+Mala zarar verme suçu başkasının mülkiyetinde bulunan taşınır veya taşınmaz malın kısmen veya tamamen yıkılması, tahrip edilmesi, yok edilmesi, bozulması kullanılamaz hâle getirilmesi veya kirletilmesiyle oluşur. Bu bakımdan, söz konusu suç, seçimlik hareketli bir suçtur. Yıkma, yalnızca taşınmazlar için söz konusudur. Taşınmazın önceki kullanış biçimine uygun olarak bir daha kullanılamaz duruma getirilmesini ifade eder. Yok etme, suça konu şeyin maddî varlığını ortadan kaldırmaktır. Bozma, suça konu şeyin, amacına uygun olarak kullanılması olanağını ortadan kaldırmaktır. Kirletme, başkasının binasının duvarına yazı yazmak, resim yapmak, afiş ve ilân yapıştırmak şeklinde gerçekleştirilmektedir.
+Sanığın, katılana ait 8 adet ağacı kestikten sonra, "Önüme çıkma olacaklardan ben sorumlu değilim" şeklinde sair tehditte bulunduğunun iddia edildiği olayda;
+1-Tehdit suçundan kurulan hükme yönelik yapılan temyiz itirazlarının incelenmesinde;
+Sanık hakkında hükmolunan cezanın miktar ve türüne göre; 5320 sayılı Kanuna, 6217 sayılı Yargı Hizmetlerinin Hızlandırılması Amacıyla Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanun’un 26. maddesiyle eklenen geçici 2. maddesi uyarınca, doğrudan verilen 3.000 TL ve altında kalan adli para cezasının temyizinin karar tarihi itibariyle mümkün olmaması karşısında, sanık müdafiinin temyiz isteminin 5320 sayılı Kanun’un 8/1. maddesine istinaden uygulanması gereken 1412 sayılı CMUK'nın 317. maddesi gereğince REDDİNE,
+2-Mala zarar verme suçundan kurulan hükme yönelik yapılan temyiz itirazlarının incelenmesinde;
+Sanığın aşamalardaki tüm savunmalarında, suça konu ağaçları katılanın rızası doğrultusunda yolu genişletmek amacıyla kestiğini belirterek suçlamaları kabul etmemesi ve tanık...’in alınan ifadesinde, aynı zamanda akrabaları olan taraflar arasında yol açma meselesi yüzünden niza çıkması üzerine aracılık yaparak ağaçların kesilmesi ve yol açmaya izin verilmesi hususunda İsmail’den ricada bulunduğunu, bunun sonucunda katılanın ağaçların sanık tarafından kesilmesine rıza gösterdiğini, ancak sonrasında katılanın dolduruşa getirilmesi üzerine şikayetçi olduğunu belirtmesi hususları birlikte değerlendirildiğinde, sanığın söz konusu ağaçları katılanın rızası dışında kestiğine dair bir delil bulunmaması nedeniyle beraatına karar verilmesi gerekirken, yazılı gerekçelerle mahkumiyetine hükmedilmesi,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün bu nedenlerle, 5320 sayılı Kanun'un 8/1. maddesine istinaden uygulanması gereken 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA, 08.06.2015 tarihinde oybirliğiyle karar verildi.
