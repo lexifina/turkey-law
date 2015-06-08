@@ -1,0 +1,4 @@
+10. Hukuk Dairesi 2014/27064 E. , 2015/11278 K.
+
+"İçtihat Metni"... Başkanlığı adına Av.... ile ... adına Av. ... arasındaki dava hakkında ... Asliye Hukuk (İş) Mahkemesi'nden verilen 08.05.2014 günlü ve 2011/222E.-2014/257K. sayılı hükmün, temyizen incelenmesi davacı Kurum avukatı tarafından istenilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Dosya arasından, davacıya vefat eden eşi üzerinden bağlanan gelir dosyasının bulunmadığı anlaşılmakla, öncelikle davacıya ait olduğu belirtilen 3/21130115703 numaralı tahsis dosyasının tamamının davalı kurumdan sorulmak suretiyle temini ve işbu dosyaya ekledikten sonra gönderilmek üzere, dosyanın mahalline GERİ ÇEVRİLMESİNE, bu eksiklik giderilip dosya geldikten sonra temyiz itirazlarının incelenmesine 08.06.2015 gününde oybirliğiyle karar verildi.
