@@ -1,0 +1,4 @@
+21. Ceza Dairesi 2015/9999 E. , 2015/1743 K.
+
+"İçtihat Metni"Resmi belgede sahtecilik suçundan sanık hakkında yapılan yargılama sonucunda; mahkumiyetine ilişkin .... Sulh Ceza Mahkemesince verilen 18.02.2010 gün 2008/1206 Esas, 2010/132 Karar sayılı hükmün sanık müdafii tarafından temyizi üzerine Yargıtay 11. Ceza Dairesi'nin 18.12.2014 gün 2013/1980 Esas, 2014/22056 Karar sayılı bozma ilamına karşı Yargıtay Cumhuriyet Başsavcılığı'nın 08.01.2015 tarihli vaki itirazı üzerine dosya Dairemize gönderilmekle incelenerek gereği görüşüldü:
+İtiraza konu kararın Yargıtay 11. Ceza Dairesi'nin 18.12.2014 gün 2013/1980 Esas, 2014/22056 Karar sayılı ilamına ilişkin olması karşısında, gereğinin takdir ve ifası için dosyanın Yargıtay 11. Ceza Dairesi Başkanlığı'na gönderilmesine, 08.06.2015 gününde oybirliği ile karar verildi.
