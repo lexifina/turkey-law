@@ -1,0 +1,7 @@
+8. Ceza Dairesi 2014/26773 E. , 2015/18576 K.
+
+"İçtihat Metni" 6136 sayılı Yasaya aykırılık suçundan sanık ... hakkında 17.03.2011 tarihli verilen hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanmasına ve 6136 sayılı Yasanın 13/1. madde ve fıkrası uyarınca hükümlülüğüne dair; Asliye Ceza Mahkemesinin 05.06.2014 gün, 2013/724 esas, 2014/584 karar sayılı hükmün süresi içinde Yargıtay'ca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+
+Gereği görüşülüp düşünüldü:
+
+Ceza Genel Kurulu'nun 18.03.2008 gün 7/56, 07.04.2009 gün 16/50, 16.06.2009 gün 57/168, 17.11.2009 gün 212/269, 24.11.2009 gün 164/275, 12.07.2010 gün 155/172 sayılı kararlarında belirtildiği üzere, kendisine zorunlu müdafii atandığından haberdar olmayan sanığa gerekçeli karar ve müdafiinin temyiz dilekçesi usulüne uygun olarak tebliğ edilip, belirtilen tebligat eksikliklerine ilişkin belgeler ve ve kendilerine karar tebliğ edilenlerce hükmün temyiz edilmesi halinde temyiz dilekçeleri eklenip ek tebliğname de düzenlendikten sonra iadesi, temyiz edilmemesi halinde ise sanık müdafiinin temyizine hasren inceleme yapılmak üzere geri gönderilmesi kaydıyla dosya- nın incelenmeksizin mahalline gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına (TEVDİİNE), 08.06.2015 gününde oybirliğiyle karar verildi.
