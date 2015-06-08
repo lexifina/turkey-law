@@ -1,0 +1,13 @@
+16. Ceza Dairesi 2015/2447 E. , 2015/1740 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Suç : Silahlı terör örgütüne yardım etme
+Hüküm : TCK'nın 314/3 ve 220/7. maddelerinin
+yollamasıyla 314/2, 3713 sayılı Kanunun 5/1,
+TCK'nın 62, 53/1, 58/6-9, 63. maddeleri
+uyarınca mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+Terör örgütlerinin yurtiçi ve yurtdışındaki kamplarına örgüte katılmak üzere eleman göndermenin, bu örgütlere üye sağlamanın başlıca yollarından biri olduğu, terör örgütlerinin amaç suçun işlenmesi yolunda güven, disiplin ve sıkı irtibata önem veren iş bölümüne dayalı, hiyerarşik düzene sahip yapılar olarak istihbarat, gizlilik, güvenlik ve denetim konularında duyarlı oldukları, işleyiş ve yapılanma itibariyle bu özellikleri gösteren terör örgütlerinin, örgütün "hiyerarşik yapısına" dahil edilmek üzere gönderilen elemanları, irtibat halinde olmadıkları, güvenilir bulmadıkları, denetlemedikleri kaynaklardan kabul etmeyecekleri gibi, gizlilik ve güvenlik kuralları ile hiyerarşiye uymayan kişilerin bu tür faaliyetlerine de izin vermeyecekleri, terör örgütlerine yeni eleman temin etme, barındırma, gönderme veya ulaşımını sağlama gibi faaliyetlere ilişkin organizasyonun örgütsel yapı dışında değerlendirilemeyeceği göz önüne alındığında;
+Somut olay bakımından; sanığın, örgütsel bilincin geliştirilmesi ve askeri eğitimin verilmesi amacıyla PKK terör örgütünün dağ kadrosuna katılmaya karar veren tanıklar ... ve ...'i terör örgütüne gönderdiğinin, tanık ...'in müdafii eşliğinde alınan kolluk, savcılık, sorgu beyanları, fotoğraf teşhis tutanakları ile tüm dosya kapsamından anlaşıldığı, böylelikle belli bir organizasyon dahilinde ve gizlilik içerisinde hareket ederek tanıklarla irtibata geçip onların örgütün kırsal kadrolarına katılmalarına yönelik faaliyette bulunan sanığın eyleminin, hiyerarşik yapısına dahil olmak suretiyle örgüte üye olma suçunu oluşturacağı, hukuki durumunun buna göre takdir ve tayini gerektiği gözetilmeden delillerin değerlendirilmesinde yanılgıya düşülerek yazılı şekilde hüküm kurulması, TCK’nın 314/3 ve 220/7. maddelerindeki atfın niteliği karşısında aleyhe temyiz bulunmaması bozma nedeni yapılmamıştır.
+Bozma üzerine yapılan yargılama sonunda toplanan deliller karar yerinde incelenip, sanığın suçunun sübutu kabul, olay niteliğine ve kovuşturma sonuçlarına uygun şekilde suç vasfı tayin edilmiş, cezayı azaltıcı sebebin niteliği takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre verilen hükümde bir isabetsizlik görülmemiş olduğundan, sanık müdafiinin yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA, 08.06.2015 tarihinde oybirliğiyle karar verildi.
