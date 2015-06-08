@@ -1,0 +1,4 @@
+21. Ceza Dairesi 2015/9440 E. , 2015/1767 K.
+
+"İçtihat Metni"Resmi belgede sahtecilik suçundan sanık hakkında yapılan yargılama sonucunda; mahkumiyetine ilişkin ... Asliye Ceza Mahkemesince verilen 14.07.2010 gün 2010/67-81 E.K. sayılı hükmün sanık ve Cumhuriyet savcısı tarafından temyizi üzerine Yargıtay 11. Ceza Dairesi'nin 15.12.2014 gün 2013/703 Esas, 2014/21730 Karar sayılı bozma ilamına karşı Yargıtay Cumhuriyet Başsavcılığı'nın 08.01.2015 tarihli vaki itirazı üzerine dosya Dairemize gönderilmekle incelenerek gereği görüşüldü:
+İtiraza konu kararın Yargıtay 11. Ceza Dairesi'nin 15.12.2014 gün 2013/703 Esas, 2014/21730 Karar sayılı ilamına ilişkin olması karşısında, gereğinin takdir ve ifası için dosyanın Yargıtay 11. Ceza Dairesi Başkanlığı'na gönderilmesine, 08.06.2015 gününde oybirliği ile karar verildi.
