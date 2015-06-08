@@ -1,0 +1,11 @@
+17. Hukuk Dairesi 2014/2297 E. , 2015/8357 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın kısmen kabulüne dair verilen hükmün süresi içinde davalılar ..., ..., ..., ..., ..., ..., ..., ..., ... vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+
+- K A R A R -
+Asıl davada davacı vekili, davalı ...'in sürücüsü, davalı...'nin maliki, diğer davalıların ise otobüsün işleteni olan ...'ın murisleri olduğunu, kaza yapan otobüste yolcu olan murisi ...'nin vefat ettiğini, murisinin ölümünden dolayı üzüldüğünü, bu nedenle 10.000,00-TL manevi tazminatın davalılardan tahsiline karar verilmesini, yine birleşen dosya davacısı, kaza yapan ... plakalı otobüste yolcu olan murisi ...nin vefat ettiğini, murisinin ölümünden dolayı üzüntü çektiğini, bu nedenle 8.000,00-TL manevi tazminatın davalılardan tahsiline karar verilmesini talep etmiştir.
+Davalılar ..., ..., ..., ..., ..., ..., ..., ... vekili, kaza nedenei ile sorumluluğun davalı malik ve sürücüye ait olduğunu belirterek davanın reddini savunmuştur.
+Mahkemece, toplanan deliller ve dosyada bulunan belgelere göre, davacı ...'nin davasının kısmen kabulü ile, 3.000,00-TL manevi tazminatın 22.06.2005 kaza tarihinden itibaren işleyecek yasal faizi ile birlikte davalılardan müştereken ve müteselsilen alınarak davacıya verilmesine, birleşen davada, davacı ...'ın davasının kısmen kabulü ile, 3.000,00-TL manevi tazminatın olay tarihi 22.06.2005 tarihinden itibaren işleyecek yasal faizi ile birlikte davalılardan müştereken ve müteselsilen alınarak davacıya verilmesine, karar verilmiş; hüküm, davalılar ..., ..., ..., ..., ..., ..., ..., ..., ... vekili tarafından temyiz edilmiştir.
+Dosya içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde, dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre davalılar ..., ..., ..., ..., ..., ..., ..., ..., ... vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddiyle usul ve yasaya uygun bulunan hükmün ONANMASINA, aşağıda dökümü yazılı 307,36 TL kalan onama harcının temyiz eden davalılar ..., ..., ..., ..., ..., ..., ..., ..., ...'dan alınmasına 08/06/2015 gününde oybirliğiyle karar verildi.
