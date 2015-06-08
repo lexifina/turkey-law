@@ -1,0 +1,15 @@
+(Kapatılan) 18. Hukuk Dairesi 2015/5487 E. , 2015/9664 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Dava dilekçesinde, Kamulaştırma Yasasının 4650 Sayılı Yasayla değişik hükümleri uyarınca, ... İli ... İlçesi ... Köyü ... parsel sayılı taşınmazın kamulaştırma bedelinin tespiti ve idare adına tescili istenilmiştir. Mahkemece davanın kabulüne karar verilmiş, hüküm davacı vekili tarafından temyiz edilmiştir.
+
+Y A R G I T A Y K A R A R I
+
+1-Dosyanın incelenmesinden, davacı vekilinin temyiz dilekçesinin temyiz defterine kayıt edilip edilmediği anlaşılamamıştır. Mahkemece bu konu araştırılarak anılan dilekçenin temyiz defterine kaydı varsa bu kaydı gösterir sayfanın onaylı bir örneğinin dosyaya konulmasından,
+2-Dava konusu taşınmazın değerlendirme (12.12.2005), tarihi itibariyle imar planı içinde olup olmadığı, imar planı içinde ise tarihi, ölçeği ve türü (nazım-uygulama), belediye ve diğer altyapı hizmetlerinden (yol, su, elektrik, çöp toplama, kanalizasyon, aydınlatma gibi) yararlanma durumu, etrafının meskun olup olmadığı, nazım imar planı içinde ise Yargıtay İçtihadı Birleştirme Büyük Genel Kurulu'nun 17.04.1998 gün ve 1996/3-1998/1 sayılı kararı uyarınca (nazım imar planı içinde bulunan ancak, belediye hizmetlerinden yararlanmayan ve meskûn yerler arasında yer almayan bir taşınmazın arsa olarak değerlendirilebilmesi için) bu plan içine alındığı tarih ve plandaki konumu, hangi amaçla plan kapsamına alındığı, yerleşim merkezlerine uzaklığı, sınırları ve mücavir alan içinde yer aldığı belediyenin nüfus ve yapılaşma yoğunluğu, genişleme hızı, taşınmazın altyapı hizmetlerine yakınlığı, ulaşım olanakları, kullanma biçimi itibariyle iskan amacına yönelik yapılaşma imkanları, bu verilere göre taşınmazın nazım planının hazırlanma amacı olan uygulama imar planı kapsamına alınmasının yakın bir olasılık olması vs. hususlarının belediye başkanlığından,
+3-Dava konusu taşınmaza emsal alınan ... Mahallesi ... parsel sayılı taşınmazın tapu kaydı ve 26.10.2005 tarihli resmi satış akit tablosunun (alıcısı, satıcısı, satış bedeli ve miktarını gösteren) onaylı örneğinin tapu müdürlüğünden,
+4-Dava konusu taşınmazın 12.12.2005 olan dava, emsal alınan ... Mahallesi ... parsel sayılı taşınmazın ise incelenen satış tarihi (26.10.2005) itibarıyla İmar Yasası gereğince düzenleme görmüş imar parselleri olup olmadıklarının, imar parseli iseler düzenleme ortaklık payı olarak uygulanan indirim oranlarının belediye başkanlığından ve sözü edilen taşınmazların 2005 yılı itibariyle bulundukları sokak ve caddelere göre belediyece belirlenen emlak vergisine esas asgari m² değerlerinin yine belediye başkanlığından,
+5-Dava konusu taşınmaz üzerinde bulunan ağaçların 2005 yılı itibarıyla yaş ve cinslerine göre rayiç fiyatlarının gıda, tarım ve hayvancılık il müdürlüğünden,
+6-Davaya konu taşınmazın ve emsal alınan taşınmazın tüm tedavülleri ile birlikte tapu kaydının tapu müdürlüğünden,
+Getirtilerek alınacak cevap yazılarının dosyaya konulmasından sonra temyiz incelemesi yapılmak üzere iadesi için dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 08.06.2015 gününde oybirliğiyle karar verildi.
