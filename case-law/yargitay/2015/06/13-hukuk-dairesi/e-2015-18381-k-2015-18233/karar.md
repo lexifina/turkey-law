@@ -1,0 +1,14 @@
+13. Hukuk Dairesi 2015/18381 E. , 2015/18233 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi (Tüketici Mahkemesi sıfatıyla)
+
+Taraflar arasındaki alacak davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kabulüne yönelik olarak verilen hükmün süresi içinde davalı avukatınca temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+
+KARAR
+
+Davacı, davalı bankadan konut kredisi kullandığını, kendisinden kesinti yapıldığını ileri sürerek, fazlaya ilişkin hakları saklı kalmak üzere şimdilik 10 TL’nin kesinti tarihinden itibaren işleyecek avans faizi ile birlikte davalıdan tahsilini istemiş, 15.12.2014 tarihli ıslah dilekçesiyle talebini 3.572,50 TL.'ye çıkarmıştır.
+Davalı; davanın reddini dilemiştir.
+Mahkemece, davanın kabulüne karar verilmiş, Hüküm, davalı tarafından temyiz edilmiştir.
+1-Dosyadaki yazılara, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere ve özellikle delillerin takdirinde bir isabetsizlik bulunmamasına göre davalının aşağıdaki bendin kapsamı dışında kalan sair temyiz itirazlarının reddi gerekir.
+2-Davacı eldeki dava ile, kendisinden haksız yere tahsil edilen 10 TL'nin kesinti tarihinden itibaren işleyecek avans faizi ile birlikte davalıdan tahsilini istemiş, 05.02.2015 tarihli dilekçe ile talebini ıslah ederek 3.572,50 TL ne çıkarmıştır. Mahkemece hükmedilen alacağın tamamına kesinti tarihinden itibaren faiz uygulanmıştır. 6098 sayılı B.K.'nıın 117.maddesi hükmü uyarınca muaccel bir borcun borçlusu, alacaklının ihtarı ile mütemerrit olur. Dava konusu olayda davacının, davalıyı, dava tarihinden önce temerrüde düşüren ihtarı söz konusu değildir. Hal böyle olunca. Mahkemece, hükmedilen alacağın dava dilekçesinde talep edilen kısmına dava, ıslah ile artırılan miktarına ise ıslah tarihinden itibaren faiz yürütülmesi gerekirken alacağın tamamına kesinti tarihinden itibaren faize hükmedilmesi usul ve ve yasaya aykırı olup bozma nedenidir. Ne var ki, yapılan bu yanlışlığın giderilmesi yeniden yargılama yapılmasını gerektirmediğinden kararın düzeltilerek onanması usulün 438/7 maddesi gereğidir.
+SONUÇ: Yukarıda birinci bentte açıklanan nedenlerle davalının diğer temyiz, itirazlarının reddine, ikinci bentte açıklanan nedenle temyiz olunan kararın hüküm fıkrasının birinci bendinde yer alan “3.572,50-TL'nin kesinti tarihinden itibaren başlayacak yasal faizi ile birlikte davalıdan alınarak davacıya verilmesine,” cümlesinin hükümden çıkartılarak yerine “ 3.592,50 TL alacağın 10 TL sinin dava, 3.582,50 TL sinin ıslah tarihi olan 15.12.2014 tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan alınarak davacıya verilmesine," cümlesinin yazılmasına, hükmün düzeltilmiş bu şekli ile ONANMASINA, peşin alınan harcın istek halinde iadesine, HUMK’nun 440/III-2 maddesi uyarınca karar düzeltme yolu kapalı olmak üzere, 8.6.2015 gününde oybirliğiyle karar verildi.
