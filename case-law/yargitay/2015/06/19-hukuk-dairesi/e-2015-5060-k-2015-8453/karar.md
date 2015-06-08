@@ -1,0 +1,12 @@
+19. Hukuk Dairesi 2015/5060 E. , 2015/8453 K.
+
+"İçtihat Metni"
+Davacı ... vek.Av.... ile davalı ...vek.Av.... arasında görülen dava hakkında.... Asliye Ticaret Mahkemesinden verilen 22/10/2013 gün ve 2011/342-2013/211 E.K. sayılı hükmün bozulmasına ilişkin Dairemizin 27.11.2014 gün ve 2014/11137-17102 E.K. sayılı ilamına karşı davacı vekili tarafından süresi içinde karar düzeltme yoluna başvurulmuş olmakla dosya incelendi, gereği konuşulup düşünüldü.
+
+- K A R A R -
+
+Davanın temelini oluşturan icra takibine konu edilen faturalarda alacağın komisyon alacağı olduğu belirtildiği gibi mahkemece alınan bilirkişi kurulu raporunda da dava konusu alacağın komisyon alacağı niteliğinde olduğu açıkça saptanmıştır.
+Davalı taraf, davacının iddiasını ispat etmesi gerektiğini ve faturanın tek başına alacağın kanıtı olamayacağını savunarak davanın reddini istemiş ve mahkemece aynı gerekçelerle feragat edilen kısım dışında kalan alacağa ilişkin talebin kanıtlanamadığı gerekçesi ile davanın reddine karar verilmiş ise de, davacı taraf davalı şirketin genel müdür asistanı sıfatı ile ...önderilen e-posta mesajlarında davalı tarafça borcun kabul edildiğinin ve mesajlarda belirtilen tarihlerde ödeme yapılacağının belirtildiğinin mahkemece dikkate alınmamasının doğru olmadığı ileri sürülmüştür.
+Bu durumda mahkemece davacı tarafın delil olarak dayandığı ve dosyaya sunulmuş olan e-posta mesajları üzerinde durulup, bu mesajların davalı tarafça gönderilen mesajlar olması halinde davalıyı bağlayıcılığı ve davanın sonucuna etkisi tartışılıp değerlendirilerek sonucuna göre bir karar verilmesi gerekirken eksik inceleme ile yazılı şekilde hüküm kurulması doğru olmadığından hükmün bu nedenle bozulması ve bozma nedenine göre diğer temyiz itirazlarının incelenmesine yer olmadığına karar verilmesi gerekirken ilamda yazılı nedenlerle davacı vekilinin diğer temyiz itirazlarının reddi ile sadece kötüniyet tazminatı bakımından bozma kararı verildiği anlaşıldığından davacı vekilinin karar düzeltme talebinin kabulü ile hükmün değişik gerekçe ile bozulmasına karar vermek gerekmiştir.
+SONUÇ:Yukarıda açıklanan nedenlerle davacı vekilinin karar düzeltme talebinin kabulü ile Dairemizin 27.11.2014 tarih 2014/11137 E. 2014/17102 K. sayılı kararının kaldırılmasına, hükmün belirtilen gerekçelerle BOZULMASINA, bozma nedenine göre davacı vekilinin öteki temyiz itirazlarının şimdilik incelemesine yer olmadığına,
+peşin harcın istek halinde iadesine, 08.06.2015 gününde oybirliğiyle karar verildi.
