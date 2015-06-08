@@ -1,0 +1,8 @@
+7. Ceza Dairesi 2014/24927 E. , 2015/16524 K.
+
+"İçtihat Metni"MAHKEMESİ : Asliye Ceza Mahkemesi
+SUÇ : 4733 sayılı Yasa'ya Muhalefet
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Sanığın talimat yoluyla savunmasının alındığı ve engel sabıkasının bulunmadığı gözetildiğinde suç işleme konusundaki eğilimi, kişiliği ve suçtan sonraki davranışları hakkında ve ertelenmesi halinde ileride bir daha suç işlemekten çekineceği konusunda mahkemede hangi gerekçe ile olumlu kanaat oluşmadığı tartışılmadan, yine sanığın talimat yoluyla alınan savunmasında hükmün açıklanmasının geri bırakılması hükümlerinin uygulanmasını talep ettiği ancak talimat evrakı ekinde zarar miktarını gösteren kemt varakasının olmadığı, bu suretle sanığın zarar miktarını bilmediği ve sanığa davaya konu eşyanın cif değerine göre, Gümrük İdaresi'nce tespit edilen eşyanın ithalinde öngörülen gümrük vergileri ve diğer eş etkili vergiler ile mali yükler toplamından oluşan gümrük vergilerinin kamu zararı olduğunun bildirilmesinden sonra objektif ve subjektif şartların birlikte değerlendirilmesi ve gerektiğinde 5271 sayılı CMK.'nun 231/9. maddesi hükümleri de gözetilerek sonucuna göre karar verilmesinin gerektiği halde yazılı şekilde karar verilmesi,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görüldüğünden hükmün, 5320 sayılı Yasa'nın 8/1 maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 08/06/2015 tarihinde oybirliğiyle karar verildi.
