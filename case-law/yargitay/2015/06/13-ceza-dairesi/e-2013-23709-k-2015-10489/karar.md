@@ -1,0 +1,14 @@
+13. Ceza Dairesi 2013/23709 E. , 2015/10489 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Karşılıksız yararlanma, mühür bozma
+HÜKÜM : Beraat
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek gereği düşünüldü:
+6352 sayılı Kanunun geçici 2. maddesinin 2. fıkrası uyarınca iade kararı sadece elektrik enerjisi hakkında hırsızlık (karşılıksız yararlanma) suçundan kurulan hükümle ilgili olup, mühür bozma suçundan kurulan ilk hüküm ve bu hükme karşı yapılan temyiz başvuruları geçerli olup o yer C. Savcısının mühür bozma suçundan kurulan 22.03.2011 tarihli hükme yönelik temyiz talebi ile katılan vekilinin elektrik enerjisi hakkında hırsızlık (karşılıksız yararlanma) suçundan kurulan 29.01.2013 tarihli hükme yönelik temyiz talebinin yapılan incelemesinde;
+1-Sanık hakkında mühür bozma suçundan kurulan hükmün incelenmesinde;
+5271 sayılı CMK'nın 231. maddesi uyarınca hükmün açıklanmasının geri bırakılmasına ilişkin kararın temyizi olanaklı bulunmayıp aynı maddenin 12. fıkrası uyarınca itirazı olanaklı kararlardan olduğu ve CMK' nın 264/1. maddesi uyarınca o yer C. Savcısı yönünden yasa yoluna başvuruda ve mercide yanılmanın haklarını ortadan kaldırmayacağının anlaşılması karşısında; CMK'nın 264/2. maddesi uyarınca itirazı incelemeye yetkili ve görevli mahkemeye, Mahkemesince iletilmek üzere dosyanın incelenmeden İADESİNE,
+2-Sanık hakkında elektrik enerjisi hakkında hırsızlık (karşılıksız yararlanma) suçundan kurulan hükmün incelenmesine gelince;
+a-Sanığın sayaç harici linye hattı çekmek suretiyle kaçak elektrik kullandığının anlaşılması karşısında; sanığın atılı suçtan mahkumiyeti yerine beraatine karar verilmesi,
+b-02.07.2012 tarihinde kabul edilip 28344 sayılı Resmi Gazetede yayımlanan ve 05.07.2012 tarihinde yürürlüğe giren 6352 sayılı Yargı Hizmetlerinin Etkinleştirilmesi Amacıyla Bazı Kanunlarda Değişiklik Yapılması Ve Basın Yoluyla İşlenen Suçlara İlişkin Dava Ve Cezaların Ertelenmesi Hakkındaki Kanunun Geçici 2. maddesinin l. fıkrası uyarınca aynı maddenin 2. fıkrası gereğince, şikayetçi kurumun zararını tazmin etmesi halinde sanık hakkında ceza verilmesine yer olmadığına karar verilmesi gerektiği hususu gözetilerek, sanığın kurum zararını giderip gidermediği sorularak, gidermediğinin tespiti halinde, öncelikle bilirkişiden normal tarifeye göre sanığa (vergiler dahil cezasız) kurum zararının belirlenmesine esas olmak üzere rapor aldırılıp ardından sanığa “bilirkişi tarafından tespit edilecek vergiler dahil cezasız kaçak kullanım bedeline ilişkin zarar miktarını gidermesi halinde 6352 sayılı Yasının Geçici 2/2. maddesi gereğince hakkında ceza verilmesine yer olmadığına karar verileceğine” dair bildirimde bulunularak sonucuna göre karar verilmesi gerektiği gözetilmeden yazılı şekilde karar verilmesi,
+Bozmayı gerektirmiş, katılan vekilinin temyiz itirazı bu itibarla yerinde görülmüş olduğundan, hükmün açıklanan nedenlerle BOZULMASINA, 08.06.2015 tarihinde oybirliğiyle karar verildi.
