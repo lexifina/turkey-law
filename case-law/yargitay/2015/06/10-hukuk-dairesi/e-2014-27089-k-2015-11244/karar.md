@@ -1,0 +1,11 @@
+10. Hukuk Dairesi 2014/27089 E. , 2015/11244 K.
+
+"İçtihat Metni"Mahkemesi :İş Mahkemesi
+Dava, davacının yaşlılık aylığı tahsisi istemine ilişkindir.
+
+Mahkemece, ilamında belirtilen gerekçelerle davanın kısmen kabulüne karar verilmiştir.
+Hükmün, tarafların vekilleri tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra, işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+1-Dosyadaki yazılara, toplanan delillere ve hükmün dayandığı gerektirici sebeplere göre, davacı vekilinin sair, davalı Kurum vekilinin tüm temyiz itirazlarının reddi gerekir.
+2-Davanın yasal dayanağı 5510 sayılı ... ve ... Kanununun geçici 7.maddesi delaletiyle mülga 506 sayılı Yasanın 60 ve Geçici 81. maddeleridir. 01.01.1965 doğumlu olan davacı yönünden, sigortalılık başlangıç tarihi 01.07.1987 tarihi iken, 24.10.2013 tarihinde ödenen sekiz aylık askerlik süresinin borçlanılması sonrası, sigortalılık başlangıç tarihinin 01.11.1986 tarihi olduğu gözetildiğinde, 4759 sayılı Yasanın 3. maddesi ile değişen 506 sayılı Yasanın Geçici 81. maddenin B fıkrası gereği, 23.05.2002 tarihinde 15 yıl 6 ay 22 gün sigortalılık süresi bulunan davacının, anılan madde çerçevesinde, yaşlılık aylığı tahsisi için, 25 sigortalılık süresini doldurması, 5300 gün yaşlılık, malullük ve ölüm sigortaları primini ödemiş ve 49 yaşını doldurmuş olması şarttır. 03.01.2014 tarihinde tahsis talebinde bulunan davacı yönünden, tahsis talep tarihi itibariyle anılan şartların gerçekleştiği gözetilerek, 01.02.2014 tarihinden itibaren yaşlılık aylığı tahsisine karar verilmesi gerekirken, hatalı değerlendirme sonucu, yazılı şekilde hüküm tesisi, usul ve yasaya aykırı olup bozma nedenidir.
+Ne var ki; bu aykırılığın giderilmesi yeniden yargılamayı gerektirmediğinden, karar bozulmamalı, 6100 sayılı Hukuk Muhakemeleri Kanununun Geçici 3. maddesi delaletiyle 1086 sayılı Hukuk Usulü Muhakemeleri Kanununun 438. maddesi uyarınca düzeltilerek onanmalıdır.
+SONUÇ : Hüküm fıkrasının 1. Bendindeki “01/10/2014” rakamlarının silinerek, yerine “01/02/2014” rakamlarının yazılmasına ve hükmün bu şekliyle DÜZELTİLEREK ONANMASINA, aşağıda yazılı temyiz harcının davacıdan alınmasına, 08.06.2015 gününde oybirliğiyle karar verildi.
