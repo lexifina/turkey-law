@@ -1,0 +1,10 @@
+13. Hukuk Dairesi 2015/18081 E. , 2015/18915 K.
+
+"İçtihat Metni"... vekili avukat ...ile ... vekili avukat ... aralarındaki dava hakkında ... Tüketici Mahkemesinden verilen 26.3.2015 gün ve 4428-537 sayılı hükmün davacı avukatı tarafından temyiz edilmesi üzerine dosya incelendi gereği konuşuldu.
+KARAR
+Davacı, davalı ... ile yapılan gayrimenkul satış sözleşmesi gereğince 16 ay içerisinde teslim edilmesi gereken dairenin süresinden sonra 1 ay 26 gün geç teslim edildiğini belirterek Çankaya İlçe Tüketici Hakem Heyeti kararının iptalini istemiştir.
+Davalı, konut teslimi için belirli bir tarih verilmediğini belirterek davanın reddini dilemiştir.
+Mahkemece, davanı reddine karar verilmiş; hüküm davacı tarafından temyiz edilmiştir.
+4822 sayılı Tüketicinin Korunması Hakkında Kanun'un 22/5. maddesi gereğince 2013 yılı için değeri 1.191,52 TL’nin altında kalan uyuşmazlıklarda Tüketici Sorunları Hakem Heyetlerine başvuru zorunludur. Bu uyuşmazlıklarda heyetin verecekleri kararlar tarafları bağlar. Taraflar bu kararlara karşı 15 gün içinde tüketici mahkemesine itiraz edebilirler. Tüketici sorunları hakem heyeti kararına karşı yapılan itiraz üzerine tüketici mahkemesinin vereceği karar kesindir. Değeri 2013 yılı için 1.191,52 TL ve üstündeki uyuşmazlıklarda tüketici sorunları hakem heyetlerinin verecekleri kararlar tüketici mahkemelerinde delil olarak ileri sürülebilir hükmünü getirmiştir.
+Somut uyuşmazlıkta davacı söz konusu davayı tüketici hakem heyetinin kararının iptali istemiyle açmıştır. Uyuşmazlık konusu dava değeri 330,00 TL olup yukarıda açıklanan parasal sınırın altında kaldığından 4822 sayılı Tüketicinin Korunması Hakkında Kanun'un 22/5. maddesi gereğince davacının temyiz hakkı bulunmamaktadır. O nedenle miktar itibariyle kesin olan karara ilişkin temyiz dilekçesinin reddine karar verilmesi gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenle temyiz dilekçesinin REDDİNE, HUMK’nun 440/III-2 maddesi uyarınca karar düzeltme yolu kapalı olmak üzere, 8.6.2015 gününde oybirliğiyle karar verildi.
