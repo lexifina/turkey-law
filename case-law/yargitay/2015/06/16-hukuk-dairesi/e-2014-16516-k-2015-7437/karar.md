@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2014/16516 E. , 2015/7437 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sonucu ... Köyü çalışma alanında bulunan 112 ada 35 parsel sayılı 4800 metrekare yüzölçümündeki taşınmaz vergi kaydı, irsen intikal, taksim, satın alma ve kazandırıcı zamanaşımı zilyetliği nedeniyle ..., ..., ... adına, 112 ada 65 parsel sayılı 6800 m2 yüzölçümündeki taşınmaz satın alma, irsen intikal, taksim ve kazandırıcı zamanaşımı zilyetliği ve vergi kaydı nedeniyle ... adına tespit ve tescil edilmiştir. Davacılar ... ve arkadaşları, miras yoluyla gelen hakka, vergi kaydına, çekişmeli taşınmazların müşterek muristen intikal ettiği ve mirasçılar arasında terekenin taksim edilmediği iddiasına dayanarak tapu iptal ve tescil istemiyle dava açmıştır. Mahkemece yapılan yargılama sonunda davanın reddine karar verilmiş; hüküm, davacılar ... ve arkadaşları vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı bakiye temyiz karar harcının temyiz edenlerden alınmasına, 08.06.2015 gününde oybirliği ile karar verildi.
