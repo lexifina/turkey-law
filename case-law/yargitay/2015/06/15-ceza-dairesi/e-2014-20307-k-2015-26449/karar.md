@@ -1,0 +1,10 @@
+15. Ceza Dairesi 2014/20307 E. , 2015/26449 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Hizmet nedeniyle güveni kötüye kullanma
+HÜKÜM : Ortadan kaldırma
+
+Dosya incelenerek gereği düşünüldü;
+Güveni kötüye kullanma suçunun oluşabilmesi için; failin bir malın zilyedi olması, malın iade edilmek veya belirli bir şekilde kullanmak üzere faile rızayla tevdi ve teslim edilmesi, failin kendisine verilen malı, veriliş gayesinin dışında, zilyedi olduğu malda malikmiş gibi satması, rehnetmesi, tüketmesi, değiştirmesi veya bozması ve benzeri şekillerde tasarrufta bulunması ya da devir olgusunu inkar etmesi şeklinde, kendisine veya başkasına yarar sağlaması gerekmektedir.
+... Barosuna kayıtlı avukat olan sanığın, kendisine verilen vekâletname uyarınca açmış olduğu kamulaştırma bedelinin artırılması davasında, dilekçeyi verirken fazlaya ilişkin hakları saklı tutmayıp, ıslah etme talebini de hak düşürücü Süre geçtikten sonra yapması nedeniyle yenilenen miktar yönünden davanın reddine karar verilmesine sebebiyet vermesi ve bu dava sonucunda davalıdan 28.09.2005 tarihinde tahsil ettiği 33.310,27 TL’yi katılan ve diğer davacılara üç ay süreyle ödemeyerek uhdesinde tutmasından ibaret eyleminin, hizmet nedeniyle güveni kötüye kullanma suçunu oluşturduğu ve suç tarihinin de tahsilâtın en son yapıldığı 28.09.2005 gününden sonra olduğu anlaşıldığından; suç tarihinde 5237 sayılı Kanun hükümlerinin yürürlükte bulunduğunun kabulü gerektiğinden zamanaşımının gerçekleşmediği gözetilmeden, suç tarihinin ve buna bağlı olarak yürürlükte bulunan yasanın tespitinde yanılgı sonucu 765 sayılı Kanun hükümleri uyarınca dava zamanaşımı süresinin dolduğundan bahisle kamu davasının ortadan kaldırmasına karar verilmesi,
+Bozmayı gerektirmiş, katılanın temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün bu nedenlerle, 5320 sayılı Kanun'un 8/1. maddesine istinaden uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, 08.06.2015 tarihinde oybirliğiyle karar verildi.
