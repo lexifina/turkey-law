@@ -1,0 +1,12 @@
+16. Ceza Dairesi 2015/2669 E. , 2015/1742 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Suç : Silahlı terör örgütüne yardım etme
+Hüküm : TCK'nın 220/7 ve 314/3. maddesi yollamasıyla 314/2, 3713 sayılı Kanunun 5/1, TCK'nın 220/7-2. cümlesi, 62, 53/1-2-3, 58/9. maddeleri uyarınca mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+Hükmedilen cezanın süresine göre şartları bulunmadığından, sanık müdafiinin duruşmalı inceleme isteğinin 1412 sayılı CMUK’nın 318. maddesi uyarınca REDDİNE,
+Suç adının gerekçeli karar başlığında “silahlı terör örgütüne yardım etme” olarak düzeltilmesi mahallinde mümkün olarak görülmüştür.
+Bozmaya uyularak yapılan yargılama sonunda toplanan deliller karar yerinde incelenip, sanığın suçunun sübutu kabul, olay niteliğine ve kovuşturma sonuçlarına uygun şekilde vasfı tayin edilmiş, cezayı azaltıcı sebebin niteliği takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre verilen hükümde aşağıdaki husus dışında bir isabetsizlik görülmemiş olduğundan sanık ve sanık müdafiinin yerinde görülmeyen diğer temyiz itirazlarının reddine, ancak;
+Sanık hakkında öncelikle temel ceza tayin edilip sonrasında TCK'nın 220. maddesi 7. fıkra 2. cümle ile indirim uygulandıktan sonra devamında 3713 sayılı Kanunun 5. maddesi gereğince arttırım yapılması gerekirken, yazılı şekilde uygulama yapılması suretiyle fazla ceza tayini,
+Kanuna aykırı olup hükmün bu nedenle BOZULMASINA, bu hususun yeniden yargılama yapılmaksızın CMUK'nın 322. maddesine göre düzeltilmesi mümkün bulunduğundan, hükümden I-2, 3 ve 4. bölümlerinin çıkartılması, "I-2" yerine "Sanığın eyleminin örgüt içindeki hiyerarşik yapıya dahil olmamakla birlikte, örgüte bilerek ve isteyerek yardım etme olması nedeniyle verilen cezanın yapılan yardımın niteliği dikkate alınarak TCK'nın 220/7 maddesinin 2. cümlesi gereğince takdiren 2/3 oranında indirilerek 1 yıl 8 ay hapis cezası ile cezalandırılmasına", "I-3" yerine "Sanığa verilen cezanın 3713 sayılı Kanunun 5/1 maddesi gereğince yarı oranında arttırılarak 1 yıl 18 ay hapis cezası ile cezalandırılmasına", "I-4" yerine "Sanığın duruşmalardaki tutum ve davranışları ile suçtan pişman olduğu kanaatine varılması sebebiyle verilen cezanın TCK'nın 62. maddesi gereğince takdiren 1/6 oranında indirilerek neticeten 1 yıl 13 ay hapis cezası ile cezalandırılmasına" ibarelerinin eklenmesi suretiyle diğer yönleri usul ve kanuna uygun olan hükümlerin DÜZELTİLEREK ONANMASINA, 08.06.2015 tarihinde oybirliğiyle karar verildi.
