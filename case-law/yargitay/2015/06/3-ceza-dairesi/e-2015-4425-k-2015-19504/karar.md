@@ -1,0 +1,8 @@
+3. Ceza Dairesi 2015/4425 E. , 2015/19504 K.
+
+"İçtihat Metni"MAHKEMESİ : Sulh Ceza Mahkemesi
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü;
+Sanığın tekerrüre esas alınabilecek adli sicil kaydında bulunan...Asliye Ceza Mahkemesinin 06.06.2012 tarihinde kesinleşmiş 2011/1081 E- 2012/484 K sayılı ilamı ile elektrik enerjisi hakkında hırsızlık suçundan önceki mahkûmiyetine ilişkin ceza hükmü ile ilgili olarak, hükümden önce 05.07.2012 tarihli Resmi Gazetede yayımlanarak yürürlüğe giren 6352 sayılı Kanunun Geçici 2/2. maddesi ile "Abonelik esasına göre yararlanılabilen elektrik enerjisinin, suyun ve doğal gazın sahibinin rızası olmaksızın ve tüketim miktarının belirlenmesini engelleyecek şekilde tüketilmesi dolayısıyla bu Kanunun yürürlüğe girdiği tarih itibarıyla hakkında hırsızlık suçundan dolayı kovuşturma yapılan veya kesinleşmiş olup olmadığına bakılmaksızın hakkında hüküm verilen kişinin, bu Kanun yürürlüğe girdiği tarihten itibaren altı ay içinde, zararı tamamen tazmin etmesi hâlinde, hakkında cezaya hükmolunmaz, verilen ceza tüm sonuçlarıyla ortadan kalkar" hükmünün getirilmesi karşısında, mahkemesinden TCK'nin 7. maddesi uyarınca uyarlama yargılaması yapılıp yapılmadığı sorularak sonucuna göre tekerrür hususunun değerlendirilmesi gerekirken eksik kovuşturma ile sanık hakkında tekerrür hükümlerin uygulanması,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün bu sebeplerden 5320 sayılı Yasanın 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK'un 321. maddesi BOZULMASINA, 08.06.2015 gününde oybirliğiyle karar verildi.
