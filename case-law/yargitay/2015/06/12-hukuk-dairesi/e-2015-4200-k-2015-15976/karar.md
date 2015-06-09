@@ -1,0 +1,10 @@
+12. Hukuk Dairesi 2015/4200 E. , 2015/15976 K.
+
+"İçtihat Metni"MAHKEMESİ : ... İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki alacaklı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+Alacaklı tarafından borçlu aleyhine yürütülen genel haciz yolu icra takibinde; alacaklının "itiraz edilmeksizin kesinleşen asıl alacak üzerinden hesaplanacak tahsil harcı ve muhtıranın ödenmesi için borçluya muhtıra gönderilmesini talebinin" reddine dair 05.02.2014 tarihli icra müdürlüğü kararının iptali istemi ile şikayet yolu ile icra mahkemesine başvurduğu, mahkemece şikayetin reddine karar verildiği görülmektedir.
+HMK'nun 298/2. maddesine uygun olarak, tarafların hak ve yükümlülüklerini gösteren kısa karar ile daha sonra yazılan gerekçeli kararın birbirine uygun olması zorunludur. Gerekçeli karar, tefhim edilen hüküm sonucuna aykırı olamaz.
+Somut olayda, mahkemece, dosya üzerinden yapılan inceleme sonucunda, şikayetin reddine karar verildiği halde, karar gerekçesinde; “icra müdürlüğünün yerinde bulunmayan 05.02.2014 tarihli kararının kaldırılması gerektiği” belirtilmiş, bu şekilde, hüküm ile gerekçe arasında çelişki yaratılmıştır.
+O halde; mahkemece yapılacak iş, yukarıda değinilen ilke ve yasa hükümleri gözetilmek suretiyle alacaklının şikayeti hakkında, hüküm ile gerekçe arasındaki çelişki giderilerek, önceki kararla bağlı olmaksızın, vicdani kanaatine göre yeni, açık ve infaz edilebilir bir karar vermekten ibarettir. Bu durumda mahkeme kararı belirtilen nedenlerle bozulmalıdır.
+SONUÇ :Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK'nun 428. maddeleri uyarınca (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 09.06.2015 gününde oybirliğiyle karar verildi.
