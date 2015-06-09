@@ -1,0 +1,10 @@
+12. Hukuk Dairesi 2015/6407 E. , 2015/16106 K.
+
+"İçtihat Metni"MAHKEMESİ : ... İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki alacaklı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Alacaklı tarafından borçlu aleyhine kira alacağından dolayı yapılan 13 örnek icra takibinde, borçlunun usulsüz tebligat şikayetinde bulunduğu, mahkemece "davanın kabulüne" karar verildiği anlaşılmıştır.
+6100 Sayılı HMK'nun 294. maddesi gereğince; hükmün tefhimi, her halde hüküm sonucunun duruşma tutanağına geçirilerek okunması suretiyle olur. Aynı Kanun'un 297/2. maddesine göre ise; hükmün sonuç kısmında, gerekçeye ait herhangi bir söz tekrar edilmeksizin, taleplerden her biri hakkında verilen hükümle, taraflara yüklenen borç ve tanınan hakların, sıra numarası altında; açık, şüphe ve tereddüt uyandırmayacak şekilde gösterilmesi gereklidir.
+Somut olayda, mahkemece, kararın gerekçe bölümünde, ödeme emrinin tebliğinin iptaline karar verildiği belirtilmiş, fakat hüküm fıkrasında "davanın kabulüne" denilmekle yetinilmiştir. HMK'nun 297/2. maddesi nazara alındığında, hüküm fıkrası açık olmadığı gibi, infazda da tereddüt yaratacak niteliktedir.
+O halde, mahkemece, yukarıda anılan madde hükümleri gözeltilmek suretiyle infazı mümkün ve tereddüte mahal vermeyecek, anlaşılabilir nitelikte hüküm kurulması gerekirken, yazılı şekilde hüküm tesisi doğru olmadığından kararın bozulması gerekmiştir.
+SONUÇ : Mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366. ve HUMK’nun 428. maddeleri uyarınca re'sen (BOZULMASINA), bozma nedenine göre alacaklının temyiz itirazlarının bu aşamada incelenmesine yer olmadığına, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 09/06/2015 gününde oybirliğiyle karar verildi.
