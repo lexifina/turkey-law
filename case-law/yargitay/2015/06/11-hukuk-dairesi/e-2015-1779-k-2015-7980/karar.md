@@ -1,0 +1,13 @@
+11. Hukuk Dairesi 2015/1779 E. , 2015/7980 K.
+
+"İçtihat Metni"MAHKEMESİ : YOZGAT 2. ASLİYE HUKUK MAHKEMESİ
+TARİHİ : 29/05/2014
+NUMARASI : 2013/379-2014/495
+
+Taraflar arasında görülen davada Yozgat 2. Asliye Hukuk Mahkemesi’nce verilen 29/05/2014 gün ve 2013/379-2014/495 sayılı kararı bozan Daire’nin 01/12/2014 gün ve 2014/14603-2014/18673 sayılı kararı aleyhinde davalılar vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği görüşülüp düşünüldü:
+Davacı vekili, davalıların her istendiği an geri ödeneceği ve yatırılan paralar karşılığı yüksek faiz verileceği garantisiyle binlerce kişiden para topladıklarını, bu kapsamda müvekkilinden de hisse senedi devir ve kabul sözleşmesi başlıklı belge karşılığında para alındığını, ancak müvekkilince istenmesine rağmen alınan paranın geri ödenmediğini, davalıların eylemlerinin hukuki dayanağının bulunmadığını, TTK, Bankalar Kanunu ve SPK hükümlerinin ihlal edildiğini, anılan kanunlar uyarınca müvekkilinin şirket ortağı yapılmasının mümkün bulunmadığını, şirket yönetim kurulu üyelerinin yürütülen bu faaliyetler nedeniyle defalarca yargılandıklarını ve mahkum edildiklerini, yapılan bu yargılamalar neticesinde şirket defterlerinde bulunan kayıtların gerçeği yansıtmadığının tespit edildiğini, TTK'nın 336. maddesi uyarınca davalı D.. U..'ın da ortaya çıkan zarardan sorumlu olduğunu ileri sürerek, geçerli bir ortaklık ilişkisinin bulunmadığının tespitine, kurulan yatırım ilişkisinin hükümsüzlüğüne, 9.000 DM karşılığı 8.519,46 TL alacağın en yüksek ticari faiziyle birlikte tahsiline karar verilmesini talep ve dava etmiştir.
+Davalılar vekili, davanın reddini istemiştir.
+Mahkemece, davanın reddine dair verilen karar davacı vekilinin temyizi üzerine Dairemizce bozulmuştur.
+Bu kez davalılar vekili, karar düzeltme isteminde bulunmuştur.
+Yargıtay ilamında benimsenen gerektirici sebeplere göre, davalılar vekilinin HUMK’nın 440. maddesinde sayılan hallerden hiçbirini ihtiva etmeyen karar düzeltme isteğinin reddi gerekir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davalılar vekilinin karar düzeltme isteğinin HUMK’nın 442. maddesi gereğince REDDİNE, alınması gereken 57,60 TL karar düzeltme harcı peşin ödenmiş olduğundan yeniden alınmasına yer olmadığına, 3506 sayılı Yasa ile değiştirilen HUMK'nın 442/3. maddesi hükmü uyarınca, takdiren 251,00 TL para cezasının karar düzeltilmesini isteyenden alınarak Hazine’ye gelir kaydedilmesine, 09/06/2015 tarihinde oybirliğiyle karar verildi.
