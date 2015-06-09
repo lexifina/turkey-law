@@ -1,0 +1,12 @@
+13. Ceza Dairesi 2015/11796 E. , 2015/10568 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık, konut dokunulmazlığı ihlali, mala zarar verme
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Hırsızlık eyleminin, müştekiye ait inşaatta kullanımları gereği açıkta bırakılan kalıp döşeme saclarına yönelik olduğunun anlaşılması karşısında, sanık hakkında TCK'nın 142/1-e maddesi yerine, TCK'nın 141/1. maddesi ile hüküm kurulması ve çalınan 18 adet kalıp döşeme sacının toplam değerinin suç tarihi itibariyle 270 TL olması sebebiyle; suç tarihindeki ekonomik koşullara ve paranın satın alım gücüne göre çalınan sacların değeri az kabul edilemeyeceğinden koşulları oluşmadığı halde sanık hakkında TCK'nın 145. maddesinin uygulanması aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre; suçun sanık tarafından işlendiğini kabulde ve nitelendirmede usul ve yasaya aykırılık bulunmadığı anlaşılmış, diğer temyiz itirazları da yerinde görülmemiştir.
+Ancak;
+Sanıktan tahsiline karar verilen toplam 16 TL yargılama giderinin inceleme tarihi itibariyle 6183 sayılı Amme Alacaklarının Tahsil Usulü Hakkında Kanunun 106. maddesindeki terkin edilmesi gereken tutardan (20 TL'den) daha az olması nedeniyle 5271 sayılı CMK'nın 324/4. maddesi gereğince Devlet hazinesine yüklenilmesi gerektiğinin gözetilmemesi,
+Bozmayı gerektirmiş, sanık ... müdafiinin temyiz istemi bu itibarla yerinde görülmüş olduğundan, hükmün açıklanan nedenle tebliğnameye aykırı olarak BOZULMASINA, bozma nedeni yeniden yargılama yapılmasını gerektirmediğinden, 5320 sayılı Yasa'nın 8/1. maddesi yollamasıyla, 1412 sayılı CMUK’un 322. maddesinin verdiği yetkiye dayanılarak, yargılama giderlerinin tahsiline ilişkin bölümün çıkarılarak yerine, “yargılama gideri olarak yapılan toplam 16 TL'nin inceleme tarihi itibariyle 6183 sayılı Amme Alacaklarının Tahsil Usulü Hakkında Kanunun 106. maddesindeki terkin edilmesi gereken tutardan (20 TL'den) daha az olması nedeniyle 5271 sayılı CMK'nın 324/4. maddesi gereğince Devlet hazinesine yüklenilmesine'' cümlesinin eklenmesi suretiyle, eleştiri dışında diğer yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 09.06.2015 gününde oybirliğiyle karar verildi.
