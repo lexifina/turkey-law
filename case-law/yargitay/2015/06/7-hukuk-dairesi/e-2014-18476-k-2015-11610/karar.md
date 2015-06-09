@@ -1,0 +1,10 @@
+7. Hukuk Dairesi 2014/18476 E. , 2015/11610 K.
+
+"İçtihat Metni"İş Mahkemesi
+Dava Türü : Alacak
+
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davalı .. vekili tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+1-Dosyadaki yazılara, hükmün Dairemizce de benimsenmiş bulunan yasal ve hukuksal gerekçeleriyle dayanağı maddi delillere ve özellikle bu delillerin takdirinde bir isabetsizlik görülmemesine göre, davalının aşağıdaki bendin kapsamı dışında kalan temyiz itirazlarının reddine,
+2-492 sayılı Harçlar Kanununun 13/j maddesinde Genel Bütçeye dahil idarelerin bu Kanunun 1 ve 3 sayılı tarifelerine giren bütün işlemlerinin harçtan müstesna olacağı belirtilmiştir.
+Somut olayda, hüküm fıkrasının harca ilişkin (4) numaralı bendinde 494,03 TL bakiye karar harcının davalıdan tahsili ile Hazineye irat kaydına ve (6) numaralı bendinde peşin harç ve başvurma harcı olmak üzere toplam 189,05 TL harcın da yargılama gideri olarak davalılardan alınarak davacıya verilmesine karar verilmiştir. Harçlar Kanunu uyarınca davalı .. harçtan muaf olduğundan, davalı Bakanlık aleyhine harca hükmedilmiş olması hatalıdır. Ancak bu yanlışlığın düzeltilmesi yeniden yargılamayı gerektirmediğinden, hüküm bozulmammalı düzeltilerek onanmalıdır.
+SONUÇ :Yukarıda açıklanan nedenle, hüküm fıkrasının harca ilişkin (4) numaralı bendindeki "davalılardan müştereken ve müteselsilen tahsili" sözcükleri silinerek yerlerine, "davalı ..'den tahsili" sözcüklerinin yazılmasına ve (6) numaralı bendinin silinerek yerine, "Davacı tarafça yapılan 24,30 TL başvurma harcı ve 164,75 Tl peşin harcın davalı ..'den; 116,00 TL davetiye gideri, 26,40 TL yazışma gideri, 60,00 TL yazışma gideri, 225,00 TL bilirkişi ücreti olmak üzare toplam 427,40 TL yargılama giderinin davalılardan müştereken ve müteselsilen tahsili ile davacıya ödenmesine" rakam ve sözcüklerinin yazılmasına, hükmün düzeltilen bu şekli ile ONANMASINA, 09/06/2015 gününde oybirliği ile karar verildi.
