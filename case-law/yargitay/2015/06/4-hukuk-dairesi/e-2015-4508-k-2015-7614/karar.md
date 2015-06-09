@@ -1,0 +1,11 @@
+4. Hukuk Dairesi 2015/4508 E. , 2015/7614 K.
+
+"İçtihat Metni"MAHKEMESİ : Ticaret Mahkemesi
+
+Taraflar arasındaki maddi ve manevi tazminat davasından dolayı yerel mahkemece verilen gün ve sayısı yukarıda yazılı kararın; Dairemizin 03/12/2014 gün ve 2014/782-2014/16515 sayılı ilamıyla bozulmasına karar verilmiştir. Süresi içinde davalı vekili tarafından kararın düzeltilmesi istenilmiş olmakla HUMK’nun 440-442. maddeleri uyarınca tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Temyiz ilamında bildirilen gerektirici nedenler karşısında Hukuk Usulü Muhakemeleri Kanununun değişik 440. maddesinde sayılan nedenlerden hiç birine uygun olmayan karar düzeltme isteğinin reddine ve aynı kanunun 442/3. ve 4421 sayılı Kanunun 2. ve 4/b-1. maddeleri gereğince takdiren 248,00 TL para cezasının karar düzeltme isteyenden alınarak hazineye gelir kaydedilmesine 09/06/2015 gününde oyçokluğuyla karar verildi.
+
+KARŞI OY YAZISI
+
+Islah, taraflardan birinin yapmış olduğu bir usul işleminin tamamen veya kısmen düzeltilmesidir. Davanın tamamen ıslahı durumunda, dava dilekçesinden itibaren bütün usul işlemleri yapılmamış sayılması gerekir. Kısmı ıslahta talep sonucu kısmen artırılabileceği gibi, dava sebebi (vakıalar) da kısmen değiştirebilir. Gerek kısmı ıslahta, gerekse davanın tamamen ıslahından sonra tarafların yaptığı usul işlemi, teşmil edeceği noktadan itibaren yapılmamış sayılması sonucunu doğurur. Dolayısıyla davanın açıldığı tarihte kesilen zamanaşımı süresinin, ıslahla yenilenen davanın zamanaşımı süresi olarak kabul etmek mümkün değildir. Islah halinde zamanaşımı süresi, ıslah tarihinde kesilmiş olur. Islahla dava sebebi bütünüyle değişmişse artık yeni bir davanın varlığı kabul edileceğinden zamanaşımı süresi de, ıslahın yapıldığı tarihte kesilmiş olacaktır. İstem sonucunu artıran kısmı davadaki ıslahta ise zamanaşımı süresi kısmen artırılan bölüm yönünden yine ıslah tarihinde kesilmiş olacaktır.
+Bu nedenlerle, mahkemece maddi tazminat talebinin ıslahla artırılan kısmının zamanaşımına uğradığına dair verilen hükmün, Dairemizce bozulmasına ilişkin kararın (2-a) bendinin kaldırılarak hükmün onanması gerektiği düşüncesiyle çoğunluğun görüşüne katılmıyorum. 09/06/2015
