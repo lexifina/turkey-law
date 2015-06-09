@@ -1,0 +1,14 @@
+17. Hukuk Dairesi 2013/18773 E. , 2015/8475 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda verilen hüküm taraf vekilleri tarafından temyiz edilmiş, davalı vekilince de duruşma talep edilmiş olmakla duruşma için tayin edilen 09.06.2015 Salı günü davacı vekili Av. ... ile davalı vekili Av. ... geldiler. Temyiz dilekçesinin süresi içinde verildiği anlaşıldıktan ve hazır bulunan taraf vekilleri dinlendikten sonra dosya incelendi, gereği düşünüldü.
+-K A R A R-
+Davacı vekili, müvekkilinin davalının zorunlu mali mesuliyet sigortacısı olduğu araçta yolcu iken gerçekleşen tek taraflı kazada yaralanarak daimi maluliyete uğradığını ileri sürerek ıslahla birlikte 113.752,23 TL geçici ve sürekli iş göremezlik zararının dava tarihinden itibaren işleyecek yasal faiziyle birlikte davalıdan tahsilini talep etmiştir.
+Davalı vekili, davacının hatır için taşındığını, ayrıca alkollü sürücünün aracına binmekle müterafik kusurlu olduğunu ileri sürerek davanın reddini savunmuştur.
+Mahkemece, iddia, savunma ve toplanan delillere göre; davanın kısmen kabulü ile 1.540,43 TL geçici, 95.148,97 TL sürekli iş göremezlik tazminatı olmak üzere toplam 96.689,40 TL'nin dava tarihinden itibaren işleyecek yasal faiziyle birlikte davalıdan alınarak davacıya verilmesine karar verilmiş; hüküm, davacı ve davalı vekili tarafından temyiz edilmiştir.
+1-Mahkemece toplanıp değerlendirilen delillere, özellikle oluşa ve dosya içeriğine uygun olarak düzenlenen uzman bilirkişi raporunda belirtilen tazminata ilişkin hesaplamanın hükme esas alınmasında bir usulsüzlük bulunmamasına göre davacı vekilinin tüm, davalı vekilinin aşağıdaki bendin kapsamı dışında kalan ve yerinde görülmeyen sair temyiz itirazlarının reddine karar vermek gerekmiştir.
+
+2-Dava, trafik kazasından kaynaklanan geçici ve sürekli iş göremezlik tazminatı istemine ilişkindir.
+Mahkemece olayda hatır taşımasının bulunduğu ve davacının da alkollü sürücünün aracına binmekle müterafik kusurlu olduğu kabul edilmiş, toplam tazminattan %5 oranında hatır taşıması nedeniyle, %10 oranında da müterafik kusur nedeniyle indirim yapılmıştır. Davaya konu olayda hatır taşıması ve davacının müterafik kusurunun varlığı tartışmasız olmakla beraber, her ikisi için ayrı ayrı belirlenen indirim oranları azdır. Hükmün bu nedenle bozulması gerekmiştir.
+SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle davacı vekilinin tüm, davalı vekilinin sair temyiz itirazlarının reddine, (2) numaralı bentte açıklanan nedenlerle davalı vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA, 1.100,00 TL vekalet ücretinin davacıdan alınarak duruşmada vekille temsil olunan davalıya verilmesine, aşağıda dökümü yazılı 3,40 TL kalan harcın temyiz eden davacıdan alınmasına ve peşin alınan harcın istek halinde temyiz eden davalıya geri verilmesine 09/06/2015 tarihinde oybirliğiyle karar verildi.
