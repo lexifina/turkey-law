@@ -1,0 +1,8 @@
+12. Ceza Dairesi 2014/21719 E. , 2015/10112 K.
+
+"İçtihat Metni"Ağır Ceza Mahkemesi
+Hüküm : Davanın reddi
+
+Davacının 15.05.2013 tarihli dilekçesi ile bir suç soruşturması nedeniyle gözaltında kaldığını, yapılan soruşturma sonunda üzerine atılı suçla ilgili olarak hakkında ek kovuşturmaya yer olmadığına dair karar verildiğini belirterek CMK’nın 141. ve devamı maddeleri gereğince maddi ve manevi tazminat istemine ilişkin açılan davanın mahkemece reddine ilişkin hüküm, davacı vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Tazminat davasının dayanağı olan .. Cumhuriyet Başsavcılığı’nın 2012/6806 Soruşturma sayılı dosyasında davacı hakkında 02.01.2013 tarihinde ek kovuşturmaya yer olmadığına dair karar verildiği, müşteki tarafından yapılan itiraz sonucunda... Ceza Mahkemesinin 16.04.2013 tarih 2013/253 değişik iş sayılı kararı ile ek kovuşturmaya yer olmadığına dair kararın kaldırılmasına karar verildiği, davacı hakkında bunun üzerine ..Asliye Ceza Mahkemesinin, 2013/335 Esas sayılı ceza dava dosyasında kamu davası açıldığı, dosyanın karar tarihi itibariyle halen derdest bulunduğu, davacı hakkında verilmiş ve kesinleşmiş bir beraat hükmünün bulunmadığının anlaşılması karşısında davacının tazminata ilişkin açılan davasının 6100 sayılı HMK'nın 294. ve devamı maddeleri gereğince reddine karar verilmesinde isabetsizlik görülmemekle,
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, davacının temyiz itirazlarının reddiyle hükmün ONANMASINA, 09.06.2015 tarihinde oy birliğiyle karar verildi.
