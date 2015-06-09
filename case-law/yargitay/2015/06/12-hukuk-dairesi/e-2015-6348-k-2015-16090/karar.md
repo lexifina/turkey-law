@@ -1,0 +1,11 @@
+12. Hukuk Dairesi 2015/6348 E. , 2015/16090 K.
+
+"İçtihat Metni"MAHKEMESİ : ... İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki borçlu tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Sair temyiz itirazları yerinde değil ise de;
+İİK.'nun 170/a maddesinde; "Borçlu,alacaklının bu fasıl hükümlerine göre takip hakkı olmadığını 168 inci maddenin 3 üncü bendine göre şikayet yolu ile ileri sürebilir.
+İcra mahkemesi müddetinde yapılan şikayet veya itiraz dolayısıyle, usulü dairesinde kendisine intikal eden işlerde takibin müstenidi olan kambiyo senedinin bu vasfı haiz olmadığı veya alacaklının kambiyo hukuku mucibince takip hakkına sahip bulunmadığı hususlarını re'sen nazara alarak bu fasla göre yapılan takibi iptal edebilir.
+(Ek: 9/11/1988 - 3494/34 md.) Her ne suretle olursa olsun, imza inkarı itirazı geri alınmış veya borç kısmen veya tamamen kabul edilmiş ise bu madde hükmü uygulanmaz. " hükmüne yer verilmiştir.
+Somut olayda borçlunun istemi, bononun kambiyo vasfına haiz olmadığına yönelik İİK'nun 170/a maddesi kapsamında şikayet olup, anılan madde kapsamında şikayetin reddi halinde tazminat verileceğine dair yasal düzenleme bulunmadığından mahkemece borçlunun tazminatla sorumlu tutulması isabetsiz olup kararın bu nedenle bozulması gerekir ise de, bu yanlışlığın giderilmesi yeniden yargılama yapılmasını zorunlu kılmadığından, mahkeme kararının düzeltilerek onanmasına karar vermek gerekmiştir.
+SONUÇ : Borçlunun temyiz itirazlarının kısmen kabulü ile ... İcra Hukuk Mahkemesi'nin 10.11.2014 tarih ve 2012/242 E., 2014/254 K. sayılı kararının hüküm bölümünün tazminata ilişkin 1. fıkrasında yer alan " takip konusu 17.496,00 TL asıl alacağın % 20 'si oranında tazminatın davacıdan alınarak davalıya verilmesine " ilişkin cümlenin karar metninden tümüyle çıkarılmasına, kararın düzeltilmiş bu şekliyle İİK'nun 366. ve HUMK’nun 438. maddeleri uyarınca (ONANMASINA), mahkeme kararı düzeltilerek onandığından harç alınmasına yer olmadığına, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 09.06.2015 gününde oybirliğiyle karar verildi.
