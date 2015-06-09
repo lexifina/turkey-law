@@ -1,0 +1,10 @@
+21. Ceza Dairesi 2015/962 E. , 2015/1815 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Kamu görevlisinin resmi belgede sahteciliği
+HÜKÜM : Mahkumiyet
+
+1- Suç tarihinde ... İlçesi ... Köyü İhtiyar Heyeti üyeleri olan sanıkların, ... Asliye Hukuk Mahkemesinin 2006/35 E. sayılı dosyasında görülen ve köylülerin davacı olduğu Tapu İptali ve Tescil davasında, davacıların adli yardımdan yararlanması amacıyla düzenlenen Fakirlik Kağıtlarını, 30.11.2007 tarihli yazıyla Heyet olarak bahsi geçen mahkemeye sundukları, İslahiye Asliye Hukuk Mahkemesince, sunulan belgelerin usulsüz olarak tanzim edildiği tespit edilerek düzenleyenler hakkında suç duyurusunda bulunulduğu, Fakirlik Kağıdı alan şahıslar hakkında yapılan Sosyal ve Ekonomik Durum Araştırması ve Kaymakamlık Ön İnceleme Raporuna istinaden, haklarında Fakirlik Kağıdı düzenlenen şahısların gerçek durumu ile Fakirlik Belgesindeki ekonomik durumlarının örtüşmediği iddiasıyla 'kamu görevlisinin resmi belgede sahteciliği' suçundan açılan kamu davasında, suça konu Fakirlik Kağıtlarının, "İşi" ile ilgili bölümlerinde; "tarım işçisi", "amelelik", "çiftçi", "köy muhtarıydı (uzaklaştı)", "yaşlı 65 maaşı", "bir traktör mevcuttur", "yaşlı 2022'ye göre 3 ayda 240 YTL", "durumu iyidir", "Bağkur emeklisi", "8 dönüm kıraç arazisi vardır", "Tedaş emeklisi maaşlı", "memur emeklisi" gibi ibarelerin mevcut olması ve sanıkların da savunmalarında; haklarında Fakirlik Kağıdı düzenlenen şahısların durumu ne ise onu belirttiklerini beyan etmeleri karşısında, sanıkların sahtecilik kastı ile hareket ettiklerini gösteren delillerin nelerden ibaret olduğu kararda gösterilmeden yazılı şekilde hüküm tesisi,
+2- Kabule göre de;
+Yargılama giderlerinin her bir sanığa sebep olduğu tutar kadar ayrı ayrı yükletilmesi yerine, 5271 sayılı CMK'nun 326/2. maddesine aykırı biçimde eşit olarak alınmasına karar verilmesi,
+Yasaya aykırı, sanıkların temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca isteme aykırı olarak BOZULMASINA, 09.06.2015 gününde oybirliği ile karar verildi.
