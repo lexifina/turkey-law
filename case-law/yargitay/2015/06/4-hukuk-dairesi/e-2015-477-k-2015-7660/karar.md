@@ -1,0 +1,8 @@
+4. Hukuk Dairesi 2015/477 E. , 2015/7660 K.
+
+"İçtihat Metni"MAHKEMESİ : Asliye Hukuk Mahkemesi
+
+1- Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere göre davacının aşağıdaki bendin kapsamı dışında kalan temyiz itirazları reddedilmelidir.
+2- Davacının diğer temyiz itirazına gelince;
+Dava ve birleşen dava, Hüküm tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi'nin 7/2 maddesinde "Davanın dinlenebilmesi için kanunlarda öngörülen şartın yerine getirilmemiş olması ve husumet nedeniyle davanın reddine karar verilmesinde davanın görüldüğü mahkemeye göre tarifenin ikinci kısmının ikinci bölümünde yazılı miktarları geçmemek üzere üçüncü kısmında yazılı avukatlık ücretine hükmolunur" şeklinde düzenleme bulunmaktadır. Mahkemece asıl ve birleşen davada bu husus göz önüne alınmaksızın davalı yararına usul ve yasaya aykırı olarak fazla miktarda vekalet ücretine hükmedilmiş olması doğru görülmemiştir. Ne var ki, bu yanılgının giderilmesi yeniden yargılama yapılmasını gerektirmediğinden kararın HUMK'nun 438/son maddesi uyarınca düzeltilerek onanması uygun görülmüştür.
+SONUÇ: Temyiz olunan kararın yukarıda (2) nolu bentte gösterilen nedenle, davalı lehine vekalet ücreti takdir edilmesine ilişkin hüküm fıkrasının 3. paragrafında yer alan “7.969,20 TL”, "6.262,00 TL" ve "14.231,20 TL" ibarelerinin çıkartılarak yerlerine sırasıyla “1.500,00 TL”, "1.500,00 TL" ve "3.000,00 TL" ibarelerinin yazılmasına, davacının diğer temyiz itirazlarının ilk bentte açıklanan nedenlerle reddiyle kararın düzeltilmiş bu biçiminin ONANMASINA ve davacı yararına takdir olunan 1.100,00 TL duruşma avukatlık ücretinin davalıya yükletilmesine, peşin alınan harcın istek halinde geri verilmesine 09/06/2015 gününde oybirliğiyle karar verildi.
