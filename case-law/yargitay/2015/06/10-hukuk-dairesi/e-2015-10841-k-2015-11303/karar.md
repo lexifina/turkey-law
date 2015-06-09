@@ -1,0 +1,15 @@
+10. Hukuk Dairesi 2015/10841 E. , 2015/11303 K.
+
+"İçtihat Metni"Mahkemesi :İş Mahkemesi
+Dava, re'sen prim ve gecikme zammı tahakkukuna dair Kurum işleminin iptali istemine ilişkindir.
+
+Mahkeme, davanın kısmen kabulüne karar vermiştir.
+Hükmün, davalı avukatı tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kâğıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+5510 sayılı Kanunun 59 ve 100. maddeleri uyarınca Kurumun denetim ve kontrol ile görevlendirilmiş memurları tarafından tutulan tutanaklar aksi kanıtlanıncaya kadar geçerlidir. Diğer bir anlatımla; yetkili kişilerce düzenlenen ve tarafların ihtirazi kayıt koymaksızın imzaladığı tutanaklar aksi kanıtlanıncaya kadar geçerli olup, aksi ancak yazılı delille kanıtlanabilir.
+Ne var ki, aksi kanıtlanıncaya kadar geçerli olan "tutanaklar" ile ifade edilen; Kurumun denetim ve kontrol ile görevlendirilmiş memurları tarafından belgelere dayalı olarak düzenlenmiş olanlar ile belgeye dayalı olmamakla birlikte düzenlenmesinde hazır bulunan işveren, sigortalı veya üçüncü kişi beyanları uyarınca düzenlenerek doğruluğu ilgili kişilerin imzaları ile tasdik edilen ve imza inkarına konu olmayan tutanaklardır.
+Kurumun denetim ve kontrol ile görevlendirilmiş memurları tarafından yapılan incelemelere dayalı tutanakların değerlendirildiği ve varılan sonucun yazıya geçirildiği raporların, sadece memur veya müfettiş tarafından düzenlenmiş olmaları, anılan raporların 4857 sayılı İş Kanunu’nun 92/son maddesi ile 5510 sayılı Kanunun 59 ve 100. maddeleri kapsamında aksinin yazılı delille kanıtlanması gereken belgeler olarak kabulleri için yeterli değildir.
+Buna göre, özellikle, rapor veya ekli tutanaklarda imzası bulunmayanlar yönünden, söz konusu tutanakların aksinin yazılı delille kanıtlanması yükümünden söz etmek mümkün değildir.
+Kurumun denetim ve kontrol ile görevlendirilmiş memurları ve iş müfettişi raporlarının, rapora dayanak alınan tutanaklar ile birlikte değerlendirilmesi ve ancak belirtilen nitelikteki ekli tutanakların anılan Kanun kapsamında aksi sabit oluncaya kadar geçerli belge olduğunun kabulü, 4857 sayılı İş Kanunu’nun 92/son maddesinin açık hükmü karşısında zorunludur.
+Somut olayda; dinlenen ve tanzime dayanak alınan tüm sigortalı ve haksahiplerinin imzalı beyanlarıda dahil olmak üzere eksiksiz olarak müfettiş raporu celbedildikten sonra, aksinin ispatının yukarıda anlatılan yasal çerçevede değerlendirildiği ve ispat yükümünün davacıda olduğu gözetilmek suretiyle yapılacak inceleme sonucuna göre karar verilmesi gerektiği gözetilelmeksizin eksik inceleme ve yanılgılı değerlendirme sonucu yazılı şekilde hüküm kurması, usul ve yasaya aykırı olup, bozma nedenidir.
+O hâlde, davalı Kurum avukatının bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ : Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA, 09.06.2015 gününde oybirliğiyle karar verildi.
