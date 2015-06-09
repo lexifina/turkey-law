@@ -1,0 +1,9 @@
+22. Ceza Dairesi 2015/3174 E. , 2015/1839 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Beraat
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle, kararın nitelik, ceza türü, süresi ve suç tarihine göre dosya görüşüldü:
+Oluş ve dosya kapsamına göre; suç tarihinde orman idaresine gelen bir ihbarda sanığın, sevk ve idaresindeki araçta kaçak odun yüklü olarak Kemer Mahallesindeki benzin istasyonunda olduğunun bildirilmesi üzerine, orman muhafaza memurları tarafından bahse konu yere gidildiğinde sanığın kullandığı araç içinde yaklaşık 1 yıl önce kesilmiş, 250 kg. ağırlığında yakacak odunun nakliye tezkeresi olmadan taşındığının tespit edildiği, sanık hakkında Orman Kanununun 91/2-3. maddeleri uyarınca cezalandırılması istemiyle ... Sulh Ceza Mahkemesine kamu davası açıldığı, Mahkemenin dosyada mevcut 2007/1028 E., 2008/497 K. Sayılı fotokopiden ibaret kararında "sanığın mahkemeye sunduğu tapu kayıtları fen bilirkişisi aracılığıyla keşif yapılarak zemine uygulandığı, emvalin sanığın tapulu arazisindeki dip kütüklere uymadığı, orman idaresi tarafından keşif yöresinde üretilip orman yoluna istiflenmiş ve stoklara kaydedilmiş lif yonga odunu olması nedeniyle eylemin hırsızlık suçuna uyduğu" gerekçesiyle görevsizlik kararı verildiğinin anlaşılması karşısında;... Sulh Ceza Mahkemesinin 2007/1028 E., 2008/497 K. sayılı dosyası getirtilip, aslı veya onaylı örneği dosya içerisine alındıktan sonra delillerin bir bütün halinde değerlendirilerek sonucuna göre hüküm kurulması gerekirken, eksik araştırma ve yeterli olmayan gerekçeyle sanık hakkında beraat hükmü verilmesi,
+Bozmayı gerektirmiş, katılan vekilinin temyiz itirazı bu bakımdan yerinde görülmüş olduğundan hükmün açıklanan nedenlerle isteme uygun olarak BOZULMASINA, 09.06.2015 gününde oybirliğiyle karar verildi.
