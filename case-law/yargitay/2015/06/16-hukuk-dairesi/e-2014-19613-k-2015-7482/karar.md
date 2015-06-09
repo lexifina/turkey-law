@@ -1,0 +1,9 @@
+16. Hukuk Dairesi 2014/19613 E. , 2015/7482 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+1- Dosyada kararın davalı ... mirasçıları ... (...), ... (...) ve ... (...) adlarına tebliğine ilişkin bir belge veya bilgi bulunmamaktadır. Karar, adı geçenlere tebliğ edilmişse buna ilişkin tebliğ belgesinin dosyaya eklenmesi veya kayıtlara dayanılarak tebliğ gününün açıklanması; tebliğ edilmemişse kararın, ..., ... ve ... adlarına 7201 sayılı Tebligat Kanunu ile Tebligat Kanunu'nun Uygulanmasına Dair Yönetmelik hükümlerine uygun şekilde tebliğ edilerek temyiz süresinin beklenmesi,
+2- Davacı ... oğlu 1930 doğumlu ...'in UYAP sisteminden alınan nüfus kaydına göre 2011 yılında vefat ettiği, adı geçenin nüfus kayıt örneğinde çocuğunun bulunmadığı anlaşılmış ancak verasete esas olacak şekilde nüfus kayıtları temin edilememiştir. Bu halde öncelikle davacı ...'e ait verasete esas açık nüfus kayıtlarının getirtilmesi, sonrasında dosyanın bizzat mahkeme hakimi tarafından kontrol edilerek davacı ... mirasçılarından adlarına karar tebliğ edilmeyenler var ise adı geçen ... mirasçıları adına 7201 sayılı Tebligat Kanunu ile Tebligat Kanunu'nun Uygulanmasına Dair Yönetmelik hükümlerine uygun şekilde kararın tebliğ edilerek temyiz süresinin beklenmesi,
+3- Tarafların ortak miras bırakanı olduğu belirtilen ... oğlu ...'ne ait verasete esas açık nüfus kayıtlarının getirtilmesi,
+4- Çekişmeli taşınmaza komşu 148 ada 41 ve 82 parsellerin tespitine esas alınan 176 sayılı vergi kaydının getirtilerek dosyaya konulması, sonrasında inceleme yapılmak üzere gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 09.06.2015 gününde oybirliğiyle karar verildi.
