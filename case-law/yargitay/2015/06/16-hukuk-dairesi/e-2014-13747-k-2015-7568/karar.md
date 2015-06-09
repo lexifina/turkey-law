@@ -1,0 +1,5 @@
+16. Hukuk Dairesi 2014/13747 E. , 2015/7568 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Dava, 2011 sayılı parsel olarak vakıf adına kayıtlı iken 2981 sayılı Yasa'nın 10/b maddesi uyarınca yapılan uygulamada imar uygulaması dışında bırakıldığı bu nedenle tescil dışı kaldığı belirtilen taşınmazın tescili isteğine ilişkin olup, ihtilaf 2981/8290 sayılı Yasa uygulamasından ve taşınmazın tamamının uygulamaya dahil edilip edilmediği ve dava konusu yere karşılık davacı idare lehine kanuni ipotek tesis edilip edilmediği noktalarında toplanmış olmakla, 2797 sayılı Yargıtay Kanunu'nun Geçici 14. maddesi ve Yargıtay Birinci Başkanlık Kurulu'nun 2015/8 sayılı iş bölümü kararı uyarınca temyiz inceleme görevinin Yargıtay 14. Hukuk Dairesine ait bulunması nedeniyle görevli Dairenin belirlenmesi bakımından dosyanın, 6644 sayılı Kanunla değişik 2797 sayılı Yargıtay Kanunu'nun 60/2 maddesi uyarınca Hukuk İş Bölümü İnceleme Kurulu'na GÖNDERİLMESİNE, 09.06.2015 gününde oybirliğiyle karar verildi.
