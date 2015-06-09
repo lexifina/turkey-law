@@ -1,0 +1,6 @@
+6. Hukuk Dairesi 2015/1009 E. , 2015/5688 K.
+
+"İçtihat Metni"MAHKEMESİ :. Asliye Ticaret Mahkemesi
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı menfi tespit davasına dair kararın temyiz incelemesi duruşmalı olarak davacı-karşı davalı ve davalı-karşı davacı tarafından süresi içinde istenilmekle gün tayin edilerek taraflara gönderilen davetiyelerin tebliğ edilmesi üzerine belli günde davacı-karşı davalı vekili Av. .. ile davalı-karşı davacı vekili Av... geldiler. Hazır bulunanların sözlü açıklamaları dinlendikten sonra, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Dosya kapsamına, toplanan delillere, mevcut deliller mahkemece takdir edilerek karar verilmiş olmasına ve takdirde de bir isabetsizlik bulunmamasına göre yerinde görülmeyen temyiz itirazlarının reddi ile usul ve kanuna uygun olan hükmün ONANMASINA,Yargıtay duruşması için kendisini vekille temsil ettiren davalı-karşı davacı yararına takdir olunan 1.100.-TL vekalet ücretinin davacı-karşı davalıdan alınarak davalı-karşı davacıya verilmesine, Yargıtay duruşması için kendisini vekille temsil ettiren davacı-karşı davalı yararına takdir olunan 1.100.-TL vekalet ücretinin davalı-karşı davacıdan alınarak davacı-karşı davalıya verilmesine ve aşağıda yazılı temyiz giderlerinin temyiz edenlerden alınmasına 09.06.2015 tarihinde oybirliğiyle karar verildi.
