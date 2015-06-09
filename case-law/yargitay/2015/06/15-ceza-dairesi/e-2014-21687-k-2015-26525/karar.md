@@ -1,0 +1,13 @@
+15. Ceza Dairesi 2014/21687 E. , 2015/26525 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Mala zarar verme, hakaret, tehdit, konut dokunulmazlığını ihlal
+HÜKÜM : Mahkumiyet, hükmün açıklanmasının geri bırakılması
+
+Dosya incelenerek gereği düşünüldü;
+I)Sanık hakkında hakaret, tehdit, konut dokunulmazlığını ihlal suçlarından verilen hükmün açıklanmasının geri bırakılmasına dair kararlara yönelik incelemede;
+5271 sayılı CMK'nın 231. maddesine göre verilen ve davayı sonuçlandırıcı nitelikte olmayan “hükmün açıklanmasının geri bırakılmasına” ilişkin karara karşı aynı kanunun 231/12. maddesine göre itiraz yolu açık olup temyiz olanağı bulunmadığı, sanık hakkında verilen hükmün açıklanmasının geri bırakılmasına ilişkin kararlara karşı sanığın yaptığı itirazı üzerine, ilgili Ağır Ceza Mahkemesinin yaptığı inceleme sonucunda verilen ret kararı ile verilen hükümlerin kesinleştiği anlaşıldığından, sanığın bu kararlara yönelik temyiz isteminin, 5320 sayılı Kanun'un 8/1.maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 317.maddesi gereğince REDDİNE,
+2- Sanık hakkında mala zarar verme suçundan kurulan hükme yönelik incelemede;
+Mala zarar verme suçu başkasının mülkiyetinde bulunan taşınır veya taşınmaz malın kısmen veya tamamen yıkılması, tahrip edilmesi, yok edilmesi, bozulması kullanılamaz hâle getirilmesi veya kirletilmesiyle oluşur. Bu bakımdan, söz konusu suç, seçimlik hareketli bir suçtur. Yıkma, yalnızca taşınmazlar için söz konusudur. Taşınmazın önceki kullanış biçimine uygun olarak bir daha kullanılamaz duruma getirilmesini ifade eder. Yok etme, suça konu şeyin maddî varlığını ortadan kaldırmaktır. Bozma, suça konu şeyin, amacına uygun olarak kullanılması olanağını ortadan kaldırmaktır. Kirletme, başkasının binasının duvarına yazı yazmak, resim yapmak, afiş ve ilân yapıştırmak şeklinde gerçekleştirilmektedir.
+Sanığın, katılan ...'ın kendisinden şirket kurma bahanesi ile aldığı parayı maledindiği ve geri ödememek için süre oyaladığı düşüncesiyle, katılanların evinin kapı camını kırdığı iddia edilen somut olayda; sanık savunmaları, birbirini doğrulayan katılan ve tanık beyanları, görgü tespit tutanağı ve tüm dosya kapsamına göre mahkemenin suçun haksız tahrik altında sanık tarafından işlendiğine dair mahkumiyete yönelik kabulünde bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın ve katılanlar vekilinin temyiz itirazlarının reddiyle hükmün ONANMASINA, 09.06.2015 tarihinde oybirliğiyle karar verildi.
