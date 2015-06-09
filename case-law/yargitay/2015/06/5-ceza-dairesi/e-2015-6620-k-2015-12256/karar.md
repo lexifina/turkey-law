@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2015/6620 E. , 2015/12256 K.
+
+"İçtihat Metni"Tebliğname No : 5 - 2015/113145
+
+Kişiyi hürriyetinden yoksun kılma suçundan sanık İ.. K..'nın yapılan yargılanması sırasında; Pazarcık Asliye Ceza Mahkemesiyle Gaziantep 6. Ağır Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine ve iddianamede olayın anlatılış biçimine göre her iki mahkemenin dava dosyaları arasında sanıkları ve suçları yönünden hukuki ve fiili irtibat bulunmadığı anlaşılmakla, davaların birlikte yürütülmesinde yarar görülmediğinden, Pazarcık Asliye Ceza Mahkemesinin 2014/74 Esas sayılı dava dosyası ile Gaziantep 6. Ağır Ceza Mahkemesinin 2015/80 Esas sayılı dava dosyalarının BİRLEŞTİRİLMESİNE YER OLMADIĞINA, davaların ayrı ayrı yürütülmesine, Pazarcık Asliye Ceza Mahkemesinin 17/03/2015 gün ve 2014/74 E. 2015/252 K. sayılı BİRLEŞTİRME KARARININ KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 09/06/2015 tarihinde oybirliğiyle karar verildi.
