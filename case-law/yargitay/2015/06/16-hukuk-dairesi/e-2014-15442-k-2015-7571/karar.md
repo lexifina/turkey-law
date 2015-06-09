@@ -1,0 +1,8 @@
+16. Hukuk Dairesi 2014/15442 E. , 2015/7571 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında ... Köyü çalışma alanında bulunan 101 ada 237 parsel sayılı 2.406,50 metrekare yüzölçümündeki taşınmaz kazandırıcı zamanaşımı zilyetliği nedeniyle davalılar ... ve arkadaşları adına tespit edilmiştir. Davacılar ... ve ... kazandırıcı zamanaşımı zilyetliğine dayanarak dava açmışlardır. Kadastro çalışmalarından önce, ... tarafından davacılar ... ve ... aleyhine Sulh Hukuk Mahkemesinde açılan elatmanın önlenmesi davası, davaya konu olan parsel hakkında tutanak düzenlenmiş olması nedeniyle Kadastro Mahkemesine aktarılmıştır. Kadastro Mahkemesinde, çekişmeli parsel tutanağı ile aktarılan dava dosyası birleştirilerek yapılan yargılama sonunda davacılardan ...'in davasının kabulüne; çekişmeli 101 ada 237 parsel sayılı taşınmazın kadastro komisyon tutanağının iptali ile davacı ... adına tapuya kayıt ve tesciline, davacı ...'nin ve birleşen dosya davacısı-davalı ...'ın davasının reddine karar verilmiş; hüküm, davalılar ve birleşen dosya davacısı ... vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı bakiye temyiz karar harcının temyiz edenlerden alınmasına,
+09.06.2015 gününde oybirliği ile karar verildi.
