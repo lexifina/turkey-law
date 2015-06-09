@@ -1,0 +1,11 @@
+12. Hukuk Dairesi 2015/6047 E. , 2015/15919 K.
+
+"İçtihat Metni"MAHKEMESİ : ... İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki alacaklı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Alacaklı, borçlu hakkında bonoya dayalı olarak kambiyo senetlerine mahsus haciz yolu ile ilamsız icra takibi başlatmış; borçlu süresi içerisinde icra mahkemesine yaptığı başvuruda borca itiraz ederek takip dayanağı bononun teminat olarak diğer borçlu lehtara verildiğini, lehtar tarafından arkadaşı olan alacaklıya ciro edilerek bononun takibe konulduğunu ileri sürerek, takibin iptalini talep etmiştir.
+Takibe konu bononun TTK hükümlerine uygun olarak şekli unsurları taşıdığı, keşidecisinin ... lehtarının ise ... olduğu, alacaklının ciranta konumunda yetkili hamil olduğu görülmektedir.
+6102 sayılı TTK'nun 778/1-a maddesi göndermesiyle bonolar hakkında da uygulanması gereken aynı Kanun'un 687/1. maddesi gereğince, kural olarak, bonodan dolayı kendisine müracaat olunan kimse keşideci veya önceki hamillerden biriyle kendi arasında doğrudan doğruya var olan ilişkilere dayanan def'ileri müracaatta bulunan hamile karşı ileri süremez. Bu kuralın istisnası da aynı fıkrada düzenlenmiş olup, buna göre, hamil, bonoyu iktisap ederken bile bile borçlunun zararına hareket etmiş ise, borçlu, keşideci veya önceki hamillerle arasındaki hukuki ilişkiden kaynaklanan def'ileri müracaatta bulunan hamile karşı da ileri sürebilecektir.
+Somut olayda ciranta konumunda olan takip alacaklısı ...'ın kötüniyetli olduğu iddia edilmiş ise de, bu hususta ispata yeterli delil ibraz edilmemiştir.
+Hal böyle olunca, mahkemece, şikayetin reddine karar verilmesi gerekirken, yanılgılı değerlendirmeyle, takibin iptali yönünde yazılı şekilde hüküm tesisi isabetsizdir.
+SONUÇ : Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366. ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 09/06/2015 gününde oybirliğiyle karar verildi.
