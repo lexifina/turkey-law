@@ -1,0 +1,12 @@
+13. Hukuk Dairesi 2014/24185 E. , 2015/19162 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki alacak davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın reddine yönelik olarak verilen hükmün süresi içinde davacı avukatınca temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+
+KARAR
+Davacı avukat olduğunu, davalının kendisini haksız azlettiğini ve vekalet ücretini ödemediğini ileri sürerek, fazlası saklı 527.731,73 TL'nin azil tarihinden yasal faiziyle tahsiline karar verilmesini istemiştir.
+Davalı, Eyüp/İstanbul mahkemeleri'nin yetkili olduğunu savunarak davanın reddini dilemiştir.
+Mahkemece,davalının ikamet adresinin Eyüp/İSTANBUL olup HMK 6.maddesi uyarınca genel yetkili mahkeme davalının davanın açıldığı tarihteki yerleşim yeri mahkemesi olduğu anlaşıldığından dava dilekçesinin yetki yönünden reddi ile mahkemenin yetkisizliğine, yetkili mahkemenin İstanbul Nöbetçi Asliye Hukuk Mahkemeleri olduğuna karar verilmiş;hüküm,davacı tarafından temyiz edilmiştir.
+HMK.nun 6. maddesi gereğince bir davada genel yetkili mahkeme, davalının ikametgahının bulunduğu yer mahkemesidir. Aynı kanunun 10. maddesinde sözleşmeden doğan davalar için, sözleşmenin ifa edileceği yer mahkemesinin de yetkili olduğu belirtilmiştir ki, buda özel yetkiye ilişkin düzenlemedir. Davacı, davasını özel veya genel yetkili mahkemelerden herhangi birinde açabilir.Dava konusu olayda davacı, avukatlık vekalet ücret sözleşmesinden kaynaklanan ücret alacağının tahsili istemiyle eldeki davayı açmıştır. Türk Borçlar Kanunu'nun 89.maddesinin 1.fıkrasına göre sözleşmeden doğan para borcu,sözleşmede aksi kararlaştırılmamışsa, alacaklının ödeme zamanındaki ikametgahında ödenir. Alacaklı, bu para borcunun ödenmesi için kendi ikametgahında takip başlatıp dava açabilir. Dava konusu olayda da alacaklı davacı, para alacağının ödetilmesi için ikametgahı olan Küçükçekmece Asliye Hukuk Mahkemesi'nde alacak davası açmıştır.Bu nedenle mahkemece yapılan yetki itirazının reddiyle işin esasının incelenmesi gerekirken, aksine düşüncelerle davalının ikametgahı mahkemesinin yetkili olduğundan bahisle yazılı şekilde hüküm kurulmuş olması,usul ve yasaya aykırı olup bozmayı gerektirir.
+SONUÇ:Yukarıda açıklanan nedenlerle temyiz edilen hükmün davacı yararına BOZULMASINA, peşin alınan harcın istek halinde iadesine, 10/06/2015 gününde oybirliğiyle karar verildi.
