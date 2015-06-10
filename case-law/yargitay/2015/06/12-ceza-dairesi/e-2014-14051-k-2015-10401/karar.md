@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2014/14051 E. , 2015/10401 K.
+
+"İçtihat Metni"Sulh Ceza Mahkemesi
+Suç : Trafik güvenliğini tehlikeye sokma
+Hüküm : CMK'nın 223/2-c maddesi gereğince beraat
+
+Trafik güvenliğini tehlikeye sokma suçundan sanığın beraatine ilişkin hüküm, mahalli Cumhuriyet savcısı tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Gündüz vakti, idaresindeki kamyonet ile, meskun mahalde, orta refüj ile bölünmüş tek yönlü caddede seyir halindeyken, olay mahalli dört yönlü ışık kontrollü kavşaktan seyir yönüne kırmızı ışık yanmasına rağmen seyrini sürdüren sanığın, aynı kavşağa sağ taraftaki caddeden yeşil ışık yanmakta iken giriş yapan şikayetçinin idaresindeki kamyonetin sol yan arka kısmına kavşak içinde çarpması şeklinde gerçekleşen olayla ilgili soruşturma evresinde 05.11.2013 tarihli ifadesinde ilk ışıkta sarı yanmakta olduğunu, ikinci ışıkta ise yanan kırmızı ışık üzerine yağış nedeniyle ıslak ve kaygan olan yolda fren yapmasına rağmen duramadığını ve geçebileceğini düşünerek seyrini sürdürdüğünü beyan eden sanığın hızını hava ve yol koşullarına göre ayarlamayarak mevcut hızıyla yaklaştığı kavşağa seyir yönüne kırmızı ışık yandığı halde kırmızı ışıkta geçme kastı ile hareket ettiği ve kırmızı ışık ihlali yapmak suretiyle ve iradi olarak kavşağa girmesi nedeniyle TCK'nın 179/2. maddesinde tarif edilen trafik güvenliğini tehlikeye sokma suçunun yasal unsurlarının oluştuğu gözetilmeksizin, atılı suçtan cezalandırılması yerine, sanığın kasten kırmızı ışıkta geçtiğinin tespit edilemediği gerekçesi ile yazılı şekilde beraatine karar verilmesi,
+Kanuna aykırı olup, mahalli Cumhuriyet savcısının temyiz itirazları bu nedenle yerinde görüldüğünden, 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince, beraate ilişkin hükmün isteme uygun olarak BOZULMASINA, 10.06.2015 tarihinde oybirliğiyle karar verildi.
