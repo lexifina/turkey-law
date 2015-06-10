@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2015/6974 E. , 2015/12294 K.
+
+"İçtihat Metni"Tebliğname No : 5 - 2015/112131
+
+Uyuşturucu veya uyarıcı madde ticareti yapma veya sağlama suçundan sanık T.. A.. ve suç ortaklarının yapılan yargılanmaları sırasında; Diyarbakır 2. Ağır Ceza Mahkemesiyle Diyarbakır 4. Ağır Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine göre, her iki mahkemenin dava dosyaları arasında sanıkları, suçları ve olayları yönünden şahsi, hukuki ve fiili irtibat bulunduğu anlaşılmakla, davaların birlikte yürütülmesinde yarar görüldüğünden, Diyarbakır 2. Ağır Ceza Mahkemesinin 2013/316 Esas sayılı dava dosyası ile Diyarbakır 4. Ağır Ceza Mahkemesinin 2014/62 Esas sayılı dava dosyalarının BİRLEŞTİRİLMESİNE, Diyarbakır 2. Ağır Ceza Mahkemesinin 26/02/2015 gün, 2013/316 E. 2015/83 K. sayılı BİRLEŞTİRME KARARININ KALDIRILMASINA, davanın Diyarbakır 2. Ağır Ceza Mahkemesinin 2013/316 Esas sayılı dosyası üzerinden yürütülmesine, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 10/06/2015 tarihinde oybirliğiyle karar verildi.
