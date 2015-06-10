@@ -1,0 +1,10 @@
+1. Ceza Dairesi 2015/1332 E. , 2015/3789 K.
+
+"İçtihat Metni"MAHKEMESİ : Ağır Ceza Mahkemesi
+SUÇ : Kasten öldürme
+
+Toplanan deliller karar yerinde incelenip, sanık ....’nin maktül ....'a yönelik eyleminin sübutu kabul, tahrike ilişen cezayı azaltıcı sebebin nitelik ve derecesi takdir kılınmış, savunması inandırıcı gerekçelerle değerlendirilmiş, incelenen dosyaya göre verilen hükümde bozma nedeni dışında isabetsizlik görülmemiş olduğundan, sanık müdafiinin haksız tahrik indirim miktarının az olduğuna, vesaireye yönelen ve yerinde görülmeyen temyiz itirazlarının reddine,
+Ancak;
+Oluşa, dosya içeriğindeki delillere ve sanık .....'nin aksi sabit olmayan savunmasının içeriğine göre; olay tarihinde sanığın maktülle birlikte bağevinde alkol aldıkları, içkilerinin bitmesi üzerine maktülün sanığa küfür ederek rakı alıp gelmesini söylediği, sanığın da maktülü küfür etmemesi konusunda uyararak bağevinden ayrıldığı, sanığın alkol almaya devam ettiği, parası bitince rakı yerine şarap alarak beğevine geri döndüğü, maktülün sanığa şarap getirmesi nedeniyle yine küfür ettiği, ayrıca aşırı derecede alkollü olan maktülün meyve bıçağı ile sanığa doğru hamle yaparak saldırmasının yarattığı hiddetin etkisinde kalan sanığın, maktülün elinden aldığı bıçakla alın, boyun, göğüs, karın, sol kol, sol el parmakları, sağ omuz, sağ koltuk altı, sağ kol, sağ el, sağ uyluk, sol uyluk ve kalça sol taraftan toplam 23 darbeyle yaralamak suretiyle maktülün ölümüne sebebiyet verdiği olayda; sanığın kendisine hakaret edilip bıçakla saldırılmasına sinirlenerek art arda gerçekleştirdiği bıçak darbeleriyle maktülü öldürmüş olması karşında, canavarca hisle ve eziyet çektirerek öldürme suçunun unsurları oluşmadığı anlaşıldığı halde,
+TCK'nun 81/1 maddesi yerine vasıfta yanılgıya düşülerek TCK'nun 82/1 -b maddesi uyarınca hüküm kurulması,
+Bozmayı gerektirmiş olup, sanık müdafıinin temyiz itirazları bu itibarla yerinde görüldüğünden, re'sen de temyize tabi olan hükmün CMUK.nun 321 maddesi uyarınca tebliğnamedeki düşünceye aykırı olarak (BOZULMASINA), 10/06/2015 gününde oybirliği ile karar verildi.
