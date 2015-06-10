@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2014/21418 E. , 2015/10242 K.
+
+"İçtihat Metni"Asliye Ceza Mahkemesi
+Suç : 2863 sayılı Kanuna aykırılık
+Hüküm : CMK'nın 223/7. maddesi gereğince davanın reddi
+
+2863 sayılı Kanuna aykırılık suçundan sanık hakkında açılan kamu davasının reddine ilişkin hüküm, katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+1. derece doğal sit alanı olduğu kabul edilmiş bölge içerisinde kaldığı tespit edilen Muğla ili, ... ilçesi,.... köyü, 113 ada, 256 sayılı parselde, Muğla Valiliği İl Özel İdaresi görevlilerince 08.04.2008 tarihli denetimde, izinsiz olarak 18 adet bungalov tipi yapı yapıldığının tespit edilmesi üzerine, izinsiz yapıları yaptırdığı tespit edilen sanık ... hakkında soruşturmaya başlandığı ve 2863 sayılı Kanuna aykırılık suçundan davanın açıldığı, . Asliye Ceza Mahkemesinin 2011/346 Esas sayılı dava dosyası üzerinden görülmekte olan davanın yargılama aşamasında, sanığın aynı eylemi nedeniyle Asliye Ceza Mahkemesinde de yargılandığı ve 2010/507 Esas, 2012/822 Karar sayılı kararla mahkumiyetine karar verildiğinin tespit edildiği, dosya kapsamına getirilen . Asliye Ceza Mahkemesinin bahsedilen bu dosyasının mahkemece incelendiği ve her iki dava dosyasının sanığının, davaya konu yerin ve eylemlerin aynı olduğunun, izinsiz yapılan davaya konu bungalov tipi evlerin 15 gün arayla farklı birimlerce tespit edilmeleri nedeniyle sanık hakkında iki kez dava açıldığı belirlenmiş olmakla, sanık hakkında açılan mükerrer davanın reddine karar verilmesinde bir aykırılığın bulunmadığı anlaşılmakla,
+Yapılan yargılama sonunda sanık hakkında açılan davanın, aynı eylem nedeniyle önceden açılmış bir davanın mevcut olduğu gerekçe gösterilerek, mahkemece reddine karar verilmesinde isabetsizlik bulunmadığından, katılan vekilinin, kararın eksik incelemeyle verildiğine ilişkin temyiz itirazlarının reddiyle, davanın reddine ilişkin hükmün isteme uygun olarak ONANMASINA, 10/06/2015 tarihinde oybirliğiyle karar verildi.
