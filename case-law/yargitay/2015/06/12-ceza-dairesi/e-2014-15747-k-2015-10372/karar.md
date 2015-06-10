@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2014/15747 E. , 2015/10372 K.
+
+"İçtihat Metni"Sulh Ceza Mahkemesi
+Suç : Trafik güvenliğini tehlikeye sokma
+Hüküm : CMK'nın 231/11. maddesi uyarınca açıklanan, TCK'nın 179/3-2, 62/1, 53/1. maddeleri gereğince mahkûmiyet
+
+Trafik güvenliğini tehlikeye sokma suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Trafik güvenliğini tehlikeye sokma suçundan yapılan yargılama sonucunda, sanığın TCK’nın 179/3-2, 62/1. maddeleri gereğince 1 ay 20 gün hapis cezasıyla cezalandırılmasına, CMK’nın 231/5. maddesi gereğince sanık hakkındaki hükmün açıklanmasının geri bırakılmasına, aynı maddenin 8. fıkrası uyarınca sanığın 5 yıllık denetim süresine tabi tutulmasına dair Sulh Ceza Mahkemesi'nin 07.01.2013 tarih, 2013/51 esas, 2013/6 karar sayılı kararının 15.01.2013 tarihinde kesinleştiği, denetim süresi içinde, sanık hakkında 30.01.2014 tarihinde işlediği trafik güvenliğini tehlikeye sokma suçundan Sulh Ceza Mahkemesi'nin 2014/122 esas, 2014/287 karar sayılı 15.04.2014 tarihli kararı ile mahkumiyetine karar verildiği ve bu kararın 05.05.2014 tarihinde kesinleşmesiyle, 5 yıllık denetim süresi içerisinde kasten suç işlediği gerekçesiyle yapılan ihbar üzerine CMK'nın 231/11. maddesi gereğince hükmün açıklanmasına ilişkin . Sulh Ceza Mahkemesinin 14.05.2014 tarih ve 2014/341 esas, 2014/297 sayılı kararını kapsayan dosya incelendi:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın savunma hakkının kısıtlandığına, lehe hükümlerin uygulanması gerektiğine ve eksik incelemeye ilişkin temyiz itirazlarının reddiyle, açıklanan hükmün isteme uygun olarak ONANMASINA, 10.06.2015 tarihinde oybirliğiyle karar verildi.
