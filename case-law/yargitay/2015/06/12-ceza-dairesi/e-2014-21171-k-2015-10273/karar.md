@@ -1,0 +1,8 @@
+12. Ceza Dairesi 2014/21171 E. , 2015/10273 K.
+
+"İçtihat Metni"Sulh) Ceza Mahkemesi
+Suç : Taksirle yaralama
+Hüküm : TCK'nın 223/2-c maddesi gereğince beraat
+
+Taksirle yaralama suçundan sanığın beraatine ilişkin hüküm, katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Yapılan yargılama sonunda, yüklenen suç açısından failin taksirinin bulunmadığı, gerekçeleri gösterilerek mahkemece kabul ve takdir kılınmış olduğundan, katılan vekilinin, eksik inceleme sonucu hüküm tesis edildiğine ilişkin temyiz itirazlarının reddiyle, beraata ilişkin hükmün isteme uygun olarak ONANMASINA, 10/06/2015 tarihinde oybirliğiyle karar verildi.
