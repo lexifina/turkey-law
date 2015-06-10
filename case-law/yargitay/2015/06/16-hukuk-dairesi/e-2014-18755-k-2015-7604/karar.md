@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2014/18755 E. , 2015/7604 K.
+
+"İçtihat Metni"MAHKEMESİ :SULH HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kullanım kadastrosu sırasında, ... İlçesi ... Mahallesi çalışma alanında bulunan 154 ada 19 parsel sayılı 186,42 metrekare yüzölçümündeki taşınmaz, 6831 sayılı Orman Kanunu'nun 2/B maddesi uygulaması ile orman sınırları dışına çıkarılan yerlerden olduğu açıklanarak ... adına tespit ve 24.9.2010 tarihinde tescil edilmiş; tutanağın beyanlar hanesinde bu taşınmaz ve üzerindeki iki katlı binanın 1998 yılında beri ... evlatları ... ve ...'nin müştereken fiili kullanımlarında olduğu gösterilmiştir. Davacı ..., 21.10.2010 tarihli dava dilekçesi ile beyanlar hanesinde yer alan adının ... ... oğlu ... olarak düzeltilmesi istemiyle dava açmıştır. Mahkemece yapılan yargılama sonunda davanın kabulüne ve çekişmeli taşınmazın tapu kaydının beyanlar hanesinde ... oğlu ... ... adının "... ... oğlu ... olarak düzeltilmesine ve tapuya bu şekilde tesciline karar verilmiş; hüküm, davalı ... vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, ... harçtan muaf olduğundan harç alınmasına yer olmadığına, 10.06.2015 gününde oybirliği ile karar verildi.
