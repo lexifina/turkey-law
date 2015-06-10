@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2014/13610 E. , 2015/10393 K.
+
+"İçtihat Metni"Sulh Ceza Mahkemesi
+Suç : Trafik güvenliğini tehlikeye sokma
+Hüküm : TCK'nın 179/3-2, 53/1, 58/6-7. maddeleri gereğince mahkûmiyet
+
+Trafik güvenliğini tehlikeye sokma suçundan sanığın mahkumiyetine ilişkin hüküm, mahalli Cumhuriyet savcısı tarafından sanık aleyhine temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, mahalli Cumhuriyet savcısının sair temyiz itirazlarının reddine, ancak;
+Sanığın adli sicil kaydında yer alan Asliye Ceza Mahkemesinin 09.06.2011 tarihli, 2011/16 esas, 2011/113 karar sayılı mala zarar verme suçundan verilen 10 ay hapis cezasına mahkumiyeti içerir ilamın en ağır cezayı içerdiği ve tekerrüre esas alınması gerekirken adli sicil kaydındaki Asliye Ceza Mahkemesi'nin 2011/76 esas, 2011/144 karar sayılı ve 06.09.2011 kesinleşme tarihli kasten yaralama suçundan hükmedilen 3.000 TL adli para cezasına ilişkin ilamın tekerrüre esas alınması,
+Kanuna aykırı olup, hükmün bu nedenle 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA; ancak, yeniden yargılamayı gerektirmeyen bu hususta, aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden; “Sanığın adli sicil kaydında bulunan Asliye Ceza mahkemesince 09.06.2011 tarihli, 2011/16 esas, 2011/113 karar sayılı ilamın tekerrür esas olduğu anlaşılmakla hükmolunan hapis cezasının TCK'nın 58/6. maddesi gereğince sanığın cezasının mükerrirlere özgü infaz rejimine göre çektirilmesine ve aynı Kanunun 58/7. maddesi gereğince cezanın infazından sonra denetimli serbestlik tedbirinin uygulanmasına” bendinin getirilmesi suretiyle, sair yönleri usul ve kanuna uygun bulunan hükmün isteme uygun olarak DÜZELTİLEREK ONANMASINA, 10.06.2015 tarihinde oybirliğiyle karar verildi.
