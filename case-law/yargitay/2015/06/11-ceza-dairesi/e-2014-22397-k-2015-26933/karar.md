@@ -1,0 +1,11 @@
+11. Ceza Dairesi 2014/22397 E. , 2015/26933 K.
+
+"İçtihat Metni"Tebliğname No : 11 - 2013/251324
+MAHKEMESİ : Malatya 1. Asliye Ceza Mahkemesi
+TARİHİ : 16/05/2013
+NUMARASI : 2012/923 (E) ve 2013/452 (K)
+SUÇ : Resmi belgede sahtecilik
+
+Sahtecilik suçlarında mağdurun, suçun maddi unsurunun hedef aldığı kişi olup, suça konu trafik, tescil ve eki belgelerinde araç istiap haddinin gerçeğe aykırı oluşturulması ile bu belgelerin emniyet müdürlüğüne sunularak kullanılması karşısında tebliğnamedeki red isteyen düşünceye iştirak edilmemiştir.
+07 AER 46 plakada kayıtlı iken istiap haddinin 5 kişi olduğu, sanık B.. B..'in aracı ... plakaya tescili sırasında istiap haddinin 7+1 olarak projesiz ve muayenesiz olarak kayıt edildiği olayda, sanık Bayram'ın devir işlemlerini sanık S.. S..'ya yaptırdığını savunması, sanık Saim'in de sanık Bayram'ı tanıdığını, bu kişiye ait araçların devir işlemlerini kendilerine yaptırdıklarını, bu aracın devir işlemlerini kendilerinin yaptığını ifade etmesinin doğru olabileceğini ancak sahtecilikle bir ilgisinin olmadığını savunması, ekspertiz raporunda 297823 seri numaralı müracaat ve işlem formunun 12. bölümünde yer alan istiap haddinde değişiklik yapıldığının belirtilmesi karşısında gerçeğin kuşkuya yer bırakmayacak biçimde belirlenebilmesi bakımından ... seri numaralı müracaat ve işlem formunda B.. B.. ismi altındaki imzanın kime ait olduğunun belirlenmesi, araçın hali hazırda istiap haddinin ne kadar olduğuna ilişkin inceleme yaptırılması ile belgelerde sahtecilik suçlarında aldatma yeteneğinin bulunup bulunmadığının takdiri hakime ait olduğu cihetle, suça konu belgelerin aslı duruşmaya getirtilip incelenmek suretiyle, özelliklerinin duruşma tutanağına yazılması, aldatıcı nitelikte olup olmadığının kararda tartışılması ve denetime imkan verecek şekilde dosya içine konulup elde edilen tüm deliller birlikte değerlendirilerek hukuki durumun takdir ve tayini gerekirken eksik soruşturma sonucu yazılı şekilde hüküm kurulması,
+Yasaya aykırı, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 10.06.2015 gününde oybirliğiyle karar verildi.
