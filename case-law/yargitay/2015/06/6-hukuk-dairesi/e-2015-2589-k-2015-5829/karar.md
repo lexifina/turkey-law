@@ -1,0 +1,6 @@
+6. Hukuk Dairesi 2015/2589 E. , 2015/5829 K.
+
+"İçtihat Metni"MAHKEMESİ : . Sulh Hukuk Mahkemesi
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı tahliye davasına dair karar Dairemizin 29.05.2014 gün ve 2014/3059-7032 sayılı ilamı ile onanmasına karar verilmesi üzerine bu defa davalı tarafından yasal süresinde karar düzeltme isteminde bulunulmuş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+.. .. Noterliğinin 22.08.2012 tarihli ve.. yevmiyeli ihtarnamesinin incelenmesinden muhatabının dava dışı ... olduğu, aynı ihtarnamenin dava dilekçesi ekinde sunulan suretinde ise muhatabın davalı kiracı .... olduğu anlaşılmaktadır. Dosyada muhattabı ... olan ihtarnamenin tebliğ şerhi var ise de ....'a gönderilen ihtarnamede tebliğ şerhi bulunmamaktadır. Mahkemece... Noterliğinin 22.08.2012 tarihli ve 9. yevmiyeli ihtarnamesinin muhattabı ... olan sureti hakkında araştırma yapılarak daval....' a gönderilen ihtarname ve ihtarnamenin tebliğinin ve tebliğ şerhinin ilgili merciden temin edilmesi, yine dava dilekçesi ekinde davalıya iadeli taahütlü olarak gönderilen ihtar tebliğinin varsa ilgili merciden temin edilmesi, ondan sonra temyiz incelemesi yapılmak üzere yeniden gönderilmesi için, dosyanın mahalline GERİ ÇEVRİLMESİNE, 11.06.2015 tarihinde oybirliğiyle karar verildi.
