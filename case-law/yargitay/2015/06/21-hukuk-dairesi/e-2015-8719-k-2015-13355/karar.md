@@ -1,0 +1,19 @@
+21. Hukuk Dairesi 2015/8719 E. , 2015/13355 K.
+
+"İçtihat Metni"MAHKEMESİ :İş Mahkemesi
+
+Davacı, 01/04/1976 tarihinin sigortalı hizmetine başlangıç teşkil ettiğinin tespitine karar verilmesini istemiştir.
+Mahkeme ilamında belirtildiği şekilde, isteğin kabulüne karar vermiştir.
+Hükmün davalı vekili tarafından temyiz edilmesi üzerine temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+
+K A R A R
+
+Dava, davacının sigorta başlangıç tarihinin 01/04/1975 tarihi olduğunun tespiti istemine ilişkindir.
+Yerel mahkemenin davanın kabulüne ilişkin önceki kararı davalı Kurum vekili tarafından temyiz edilmiş ve dava dilekçesindeki istem ve mevcut delil durumuna göre yapılan inceleme ile Dairemizce, “Yapılacak iş, davaya konu işyeriyle ilgili 1974/4 dönem bordrosnda yazılı bordro tanıklarını dinlemek, Kurumdan, vergi dairesinden veya Belediyeden sorulmak suretiyle dava konusu işyerinin talep edilen dönemdeki adresine göre zabıta araştırması ile tespit edilecek komşu işyerlerinde benzer işi yapan işlerle uğraşan işverenler veya bu işverenlerin resmi kayıtlarına geçmiş çalışanlarını tespit etmek, sonrasında bu işyerlerinde çalıştığı tespit edilen kayıtlı komşu işyeri çalışanlarının kayıtlar...’dan getirtilerek çalışmanın niteliği ile gerçek bir çalışma olup olmadığı yönünde yöntemince beyanlarını almak, davalı Kurumdan dava konusu tarihte sigorta müfettiş raporunun bulunup bulunmadığının, sigortalı sicili ve işveren sicilinin Kurumun hangi ünitesince verildiği ve hangi yılın ve ayın serilerinden olduğunu sormak, çalışma olgusunu somut ve inandırıcı bilgilere dayalı şekilde 506 sayılı Yasanın 2, 6, 9 ve 79/8. maddeleri gereğince kanıtladıktan sonra davanın nitelikçe kamu düzenini ilgilendirdiği nazara alınıp araştırma genişletilerek sonucuna göre karar vermekten ibarettir.” denilerek bozulmuştur.
+Yerel Mahkemece Dairemizin bozma ilamına uyularak yapılan yargılama sonunda; davacının 01/04/1975 tarihinde işveren Ç..... nezdinde 1 gün çalıştığının tespiti ile sigortalılık başlangıcının ise 18 yaşını ikmal ettiği 09/08/1976 tarihi olduğunun tespitine karar verilmiştir.
+Dosyadaki kayıt ve belgelerden; Yargıtay Bozma ilamına uyulmasına karar verildiği, kolluk araştırması ile komşu işyeri tespitinin yapılmaya çalışıldığı, işyeri sicil numarasının 1974 yılı 10. ayına ait serilerden olduğunun bildirildiği, işyeri dosyası iz ve imha olduğu için müfettiş raporu bulunup bulunmadığına dair bilgi verilemediğinin bildirildiği ancak 1974/4. dönem bordrosunda yazılı bordro tanıklarının dinlenmediği ve davacının sigorta sicil numarasının hangi yıl ve aya ait serilerden olduğunun tespit edilmediği anlaşılmaktadır.
+Mahkemece bozma kararına uyulduğu halde, bozma kararı gerekleri yerine getirilmemiştir. 9.5.1960 gün ve 21/9 sayılı İçtihadı Birleştirme Kararı uyarınca bozma kararına uyan mahkeme artık bozma kararı gereğince işlem yapmak ve hüküm vermek zorundadır.
+Yapılacak iş, davaya konu işyeriyle ilgili 1974/4. dönem bordrosunda yazılı bordro tanıklarını dinlemek, davacının sigorta sicil numarasının hangi yıl ve aya ait serilerden olduğunu Kurumdan sormak, çalışma olgusunu somut ve inandırıcı bilgilere dayalı şekilde 506 sayılı Yasanın 2, 6, 9 ve 79/8. maddeleri gereğince kanıtladıktan sonra davanın nitelikçe kamu düzenini ilgilendirdiği nazara alınıp araştırma genişletilerek sonucuna göre karar vermekten ibarettir.
+Mahkemece bu maddi ve hukuki olgulara ve özellikle, anılan içtihadı birleştirme kararına aykırı biçimde yazılı şekilde hüküm kurulması usul ve yasaya aykırı olup bozma nedenidir.
+O halde, davalı Kurum vekilinin bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ: Hükmün yukarıda açıklanan nedenlerle BOZULMASINA, 11/06/2015 gününde oybirliğiyle karar verildi.
