@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2015/3946 E. , 2015/7813 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında ... Köyü çalışma alanında bulunan 101 ada 2, 102 ada 67, 68, 69, 76 ve 77 parsel sayılı 31.871.38, 16.822.59, 7.244.10, 6.905.39, 27.948.70 ve 25.075.14 metrekare yüzölçümündeki taşınmazlar Asliye Hukuk Mahkemesinde dava konusu olduklarından söz edilerek malik haneleri açık olarak tespit edilmiştir. Davacılar ... tarafından davalı ... aleyhine Asliye Hukuk Mahkemesinde açılan ve birleştirilen tapu iptali ve tescil davası davaya konu olan parseller hakkında tutanak düzenlenmiş olması nedeniyle görevsizlik kararı verilerek Kadastro Mahkemesine aktarılmıştır. Kadastro Mahkemesinde çekişmeli parsel tutanakları ile dava dosyası birleştirilerek yapılan yargılama sonunda davanın kabulüne, dava konusu taşınmazların davacı ... mirasçılarından dahili davacı ... adına tapuya kayıt ve tesciline karar verilmiş; hüküm, davalı ... vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, ... harçtan muaf olduğundan harç alınmasına yer olmadığına, 11.06.2015 gününde oybirliğiyle karar verildi.
