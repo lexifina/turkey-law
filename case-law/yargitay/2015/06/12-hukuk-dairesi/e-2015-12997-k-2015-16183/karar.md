@@ -1,0 +1,11 @@
+12. Hukuk Dairesi 2015/12997 E. , 2015/16183 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki borçlular tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Sair temyiz itirazları yerinde değil ise de;
+Alacaklı tarafından, bonoya dayalı olarak kambiyo senetlerine özgü haciz yoluyla borçlu hakkında başlatılan takipte, borçlular vekilinin diğer şikayet ve itiraz nedenleri yanında takip dayanağı belgenin ödeme emri ekinde gönderilmediğini de ileri sürerek ödeme emri ve takibin iptali istemi ile icra mahkemesine başvurduğu; mahkemece, istemin reddine karar verildiği anlaşılmaktadır.
+İİK'nun 58/3. maddesi gereğince; alacak bir belgeye dayanmakta ise, belge aslının veya alacaklı yahut mümessili tarafından tasdik edilmiş borçlu sayısından bir fazla örneğinin takip talebi anında icra dairesine verilmesi ve ayrıca Hukuk Genel Kurulu'nun 02.02.2000 tarih ve 2000/12-50 E., 2000/47 K. sayılı kararında da açıklandığı üzere İİK'nun 61/l. maddesi (2). cümlesi gereğince takip bir belgeye dayanıyor ise, belgenin onaylı bir örneğinin ödeme emri ile birlikte borçluya gönderilmesi zorunludur.
+Somut olayda, alacaklının, takip talebinde, takip dayanağı olarak 05.07.2013 tanzim tarihli senedi gösterdiği, ancak, borçlulara 10.04.2014 tarihinde tebliğ edilen ödeme emri tebligat parçalarının incelenmesinde senedin tasdikli örneğinin borçlulara ödeme emri ekinde gönderilmediği görülmektedir.
+O halde, mahkemece; borçluların İİK’nun 61/1. maddesinde öngörülen yasal zorunluluğun yerine getirilmemesinden kaynaklanan şikayetlerinin kabulü ile ödeme emrinin iptaline karar verilmesi gerekirken borçlular vekilinin bu yöne ilişkin istemini de kapsar biçimde ret kararı verilmesi isabetsizdir.
+SONUÇ : Borçluların temyiz itirazlarının kısmen kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366. ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 11/06/2015 gününde oybirliğiyle karar verildi.
