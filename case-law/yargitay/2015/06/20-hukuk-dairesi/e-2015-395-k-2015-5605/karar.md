@@ -1,0 +1,18 @@
+20. Hukuk Dairesi 2015/395 E. , 2015/5605 K.
+
+"İçtihat Metni"MAHKEMESİ : Tavşanlı Kadastro Mahkemesi
+TARİHİ : 02/12/2014
+NUMARASI : 2014/21 - 2014/147
+
+Taraflar arasındaki davanın yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davalı Hazine vekili tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+
+K A R A R
+
+Davacı Orman Yönetimi, 3402 sayılı Kanunun 4. maddesini değiştiren 5304 sayılı Kanunun 3. maddesi gereğince Eğriöz köyünde yapılan ve kısmî olarak askıya çıkartılan orman kadastrosu sırasında dava dilekçesine ekli krokide taralı olarak gösterilen taşınmazların orman sınırları dışında bırakıldığını, oysa bu yerlerin orman sayılan yerlerden olduğunu ileri sürerek ve Hazineyi hasım göstermek suretiyle tesbitin iptali ve çekişmeli yerin orman niteliği ile Hazine adına tescilini istemiştir.
+Mahkemece, dava konusu taşınmazla ilgili olarak 131 ada 52 parsel altında belgesizden, temyize konu dava nedeniyle niteliği, yüzölçümü ve malik hanesi boş bırakılmak suretiyle tesbit tutanağı düzenlenerek 3402 sayılı Kadastro Kanununun 5. maddesi gereğince kadastro mahkemesine gönderilmiş, mahkemece edinme sebebi sütununda ismi yazılı A.. K.. davaya dahil edilmiştir.
+Yapılan yargılama sonucunda Orman Yönetiminin davasının kabulüne, çekişmeli taşınmazın tamamının 3371.60 m2 yüzölçümü ile orman niteliğinde Hazine adına tapuya tesciline, 6099 sayılı Kanunun 16. maddesi ile 3402 sayılı Kanuna eklenen 36/A madde gereğince yargılama giderlerinin davacı üzerinde bırakılmasına ve davacı vekili lehine vekâlet ücreti takdirine yer olmadığına karar verilmiş, hüküm Hazine tarafından temyiz edilmiştir. Temyiz incelemesi üzerine yerel mahkeme hükmü Yargıtay 20. Hukuk Dairesinin 04.04.2013 tarih ve 2012/9215 E. - 2013/3791 K. sayılı ilâmı ile bozulmuştur.
+Hükmüne uyulan bozma ilâmında özetle; "Davanın kısmî ilân süresi içinde açıldığı, tutanağın malik hanesinin boş olarak düzenlendiği, bu nedenle mahkemece gerçek hak sahibinin bulunması gerektiği, ayrıca dava konusu taşınmazın niteliğinin belirlenmesinde öncelikle devlet ormanı olup olmadığının saptanması, yerin orman olup olmadığı ve hukukî durumu uzman orman mühendisi ya da orman yüksek mühendisi bilirkişi eliyle ve öncesi itibariyle araştırılması gerektiği, uygulamaya ve araştırmaya dayalı, bilirkişilerin onayını taşıyan krokili bilimsel verileri bulunan yeterli rapor alınmalı; 6831 sayılı Kanunun 17/2. maddesi gereğince orman içi açıklığı olup olmadığı belirlenmeli; eylemli durumu üzerinde durulup varsa üzerindeki orman örtüsünün yoğunluğu, ağaçların yaşları ve alt flora ile toprak yapısı, eğim durumu incelenmeli, eylemli durumu ile eski tarihli belgelerdeki görünümü arasında çelişki olması halinde, bu yön bilirkişilere açıklattırılıp çelişki giderilmeli, oluşacak sonuç çerçevesinde bir karar verilmelidir." denilmiştir.
+Mahkemece bozma ilâmına uyularak yapılan yargılama sonunda; dava konusu Tavşanlı ilçesi, Eğriöz köyü, 131 ada 52 sayılı parselin kadastro tespitinin iptali ile bitişiğindeki 101 ada 1 orman parseli ile birleştirilerek orman vasfı ile Hazine adına tapuya tesciline karar verilmiş, hüküm davalı Hazine vekili tarafından temyiz edilmiştir.
+Dava kadastro tesbitine itiraz niteliğindedir.
+Çekişmeli taşınmazın bulunduğu yerde 3402 sayılı Kanunun 5304 sayılı Kanun ile değişik 4. maddesi hükmüne göre orman kadastrosu yapılmıştır.
+Dosya kapsamına ve mahkemece uyulan bozma kararı gereğince işlem yapılarak hüküm kurulmuş olduğuna göre, yerinde görülmeyen temyiz itirazlarının reddiyle, usûl ve kanuna uygun olan hükmün ONANMASINA, Harçlar Kanununun değişik 13/j maddesi gereğince harç alınmasına yer olmadığına 11/06/2015 gününde oy birliği ile karar verildi.
