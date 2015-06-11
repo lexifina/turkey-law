@@ -1,0 +1,10 @@
+7. Ceza Dairesi 2014/18483 E. , 2015/16603 K.
+
+"İçtihat Metni"MAHKEMESİ : Asliye Ceza Mahkemesi
+SUÇ : 5607 sayılı Yasa'ya Muhalefet
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+1-Sanığın adli sicilinde davayı sona erdiren nihai bir hüküm niteliğinde olmayan, hükmün açıklanmasının geri bırakılması kararları dışında hükümlülüğünün bulunmadığı ve 5271 sayılı CMK.'nun 231 maddesinin uygulanmasında objektif koşullar yönünden engel hali bulunmayan sanığın aşamalardaki savunmasında hakkında hükmün açıklanmasının geri bırakılmasını kabul etmediği yönünde bir beyanının da bulunmadığı gözetilmekle,
+Hükmün açıklanmasının geri bırakılmasının koşulları arasında sayılan ve 5271 sayılı CMK.'nun 231/6-(b) bendinde düzenlenen sübjektif şarta ilişkin olumlu veya olumsuz bir değerlendirme yapılmadığı gibi, dava konusu eşyanın bilirkişi tarafından belirlenen ve sanık lehine olan Cif değeri, kaçak olmadığı anlaşılan 1 adet cep telefonunun da gözetilmesiyle esas alınarak, Gümrük İdaresi'nce hesaplanacak “eşyanın ithalinde öngörülen gümrük vergileri ve diğer eş etkili vergiler ile mali yükler” toplam tutarı olan miktarın kamu zararı olduğunun sanığa bildirilmesi ve sonucuna göre, gerektiğinde Ceza Muhakemesi Kanun'nun 231/9. fıkrası da gözetilerek bir karar verilmesi gerekirken, sanığa Gümrük İdaresi'nce belirlenen yüksek Cif değerine esas vergilerin kamu zararı olarak teklif edilmesi sonucu, sanık hakkında zararı ödemediğinden bahisle 5271 sayılı CMK.'nun 231. maddesinin uygulanmasına yer olmadığına karar verilmesi,
+2- Bilgi Teknolojileri ve İletişim Kurumu'nun 30/01/2012 tarihli yazısı ekinde yer alan listeye göre, 3 sıra no'da bulunan 354861022352951 imei no'lu dava konusu cep telefonunun kaçak olmadığının gözetilmemesi,
+Yasaya aykırı olup, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün 5320 Sayılı Yasa'nın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK.'nun 321. maddesi uyarınca BOZULMASINA, 11/06/2015 tarihinde oybirliğiyle karar verildi.
