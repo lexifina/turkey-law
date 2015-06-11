@@ -1,0 +1,4 @@
+10. Hukuk Dairesi 2015/7224 E. , 2015/11593 K.
+
+"İçtihat Metni"... adına Av. ...ile 1-... Kurumu Başkanlığı adına Av. ..., 2-Tasfiye.... adına Av. ... arasındaki dava hakkında ... 1. Asliye Hukuk (İş) Mahkemesi'nden verilen 08.01.2015 günlü ve 2012/958E-2015/32K sayılı hükmün, davalı ... vekili ve davalı ... . Tesisleri A.Ş. vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Davacının, ilgili Askerlik Şubesi Başkanlığı'ndan, (izin süresi kullanılmaması, rapor vs. nedenlerle) erken terhis olup olmadığı, erken terhis hâlinde erken terhis tarihi sorularak ilgili bilgi ve belgenin temininden sonra, dosyanın temyiz incelemesi için gönderilmek üzere dosyanın mahallîne GERİ ÇEVRİLMESİNE, temyiz itirazlarının bu noksanlık giderilip dosya geldikten sonra incelenmesine, 11.06.2015 gününde oybirliğiyle karar verildi.
