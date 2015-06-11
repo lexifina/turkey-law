@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2014/19364 E. , 2015/7828 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında, ... Mahallesi çalışma alanında bulunan, 192 ada 1113 parsel sayılı 2.395,21 metrekare yüzölçümündeki taşınmazın beyanlar hanesine krokisinde (B) harfi ile gösterilen üç katlı bina ... ve ...’ya ait olduğu şerhi yazılarak, miras yolu ile gelen hak ve kazandırıcı zamanaşımı zilyetliği nedeniyle davacı ..., davalı ... ve dava dışı müşterekleri adına tespit edilmiştir. Davacı ..., taşınmazın beyanlar hanesinde bulunan ve müştereken yazılan muhdesat şerhinin zemin ve 1. katının kendisine, 2. katının davalıya ait olduğu şeklinde düzeltilmesi istemiyle dava açmıştır. Mahkemece yapılan yargılama sonunda davanın reddine, çekişme konusu 192 ada 1113 parsel sayılı taşınmazın tespit gibi tapuya tesciline, karar verilmiş; hüküm davacı ... vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı bakiye temyiz karar harcının temyiz edenden alınmasına, 11.06.2015 gününde oybirliği ile karar verildi.
