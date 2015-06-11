@@ -1,0 +1,7 @@
+8. Hukuk Dairesi 2014/9307 E. , 2015/12932 K.
+
+"İçtihat Metni"MAHKEMESİ : Asliye Hukuk Mahkemesi
+DAVA TÜRÜ : Tapu iptali ve tescil
+
+1-Dosya içeriğinden, hüküm başlığında adları yer almayan davalılar ...., .... ve ....'na gerekçeli kararın tebliği hususunda hiç tebligat çıkartılmadığı anlaşılmaktadır. Gerekçeli karar ve temyiz dilekçesi adı geçenlere tebliğ edilmiş ise tebligat parçalarının bulunduğu yerden alınarak dosya arasına konulması veya kayıtlara dayanılarak tebliğ tarihlerinin açıklanması, gerekçeli karar ve temyiz dilekçesi adı geçenlere hiç tebliğe çıkarılmamış ise, 7201 sayılı Tebligat Kanunu hükümleri uyarınca yöntemine uygun bir biçimde tebliğ edilerek bu noksanlığın yerine getirilmesi (adı geçenlere veya vefat etmişlerse nüfus kayıtlarına yahut veraset belgesine göre tespit edilecek mirasçılarına tebligat çıkartılması), temyiz süresinin beklenmesi,
+2- Dava konusu 197 ve 198 parsel sayılı taşınmazların kök tapusu olan ve tapulama çalışmalarında 197 parsel sayılı taşınmaza revizyon gören Eylül 1333 tarih 128 sıra numaralı tapu kaydı ile 198 parsel sayılı taşınmaza revizyon gören Eylül 1333 tarih 60 sıra numaralı tapu kaydının ilk oluşturulduğu günden itibaren tüm geldi ve gittileriyle, intikal görmüş ise maliklerini de gösterir biçimde yerel ..Müdürlüğü'nden temin edilerek dosyasına arasına alınması ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın Yerel Mahkeme'ye GERİ ÇEVRİLMESİNE, 11.06.2015 tarihinde oybirliğiyle karar verildi.
