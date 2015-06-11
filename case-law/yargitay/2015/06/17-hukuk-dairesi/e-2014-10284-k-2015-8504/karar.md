@@ -1,0 +1,18 @@
+17. Hukuk Dairesi 2014/10284 E. , 2015/8504 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın zamanaşımı yönünden reddine dair verilen hükmün süresi içinde davacı vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+
+-K A R A R-
+
+Davacı vekili, davalı şirketin trafik sigortacısı olan aracın sürücüsü/işleteni desteğin yaşanan tek taraflı trafik kazasında vefat ettiğini, kazanın desteğin kusurundan kaynaklandığını belirterek fazlaya ilişkin hakları saklı kalmak koşuluyla 10.000,00TL destekten yoksun kalma tazminatı alacağının doğum tarihinden itibaren işleyecek ticari faizi ile davalıdan tahsiline karar verilmesini talep etmiştir.
+Davalı vekili, talebin zamanaşımına uğradığını, kazanın tek taraflı olup işleten sürücünün kusurundan kaynaklandığından poliçe teminatı dışında olduğunu belirterek davanın reddini savunmuştur.
+Mahkemece, zamanaşımı nedeni ile davanın reddine karar verilmiş; hüküm davacı vekili tarafından temyiz edilmiştir.
+Dava, trafik kazasından kaynaklanan destekten yoksun kalma tazminatı istemine ilişkindir.
+818 saylı BK.nun 41. maddesinde haksız fiil tanımlanmış, 60. maddesinde de haksız fiilden zarar görenin bundan kaynaklanan zararın tazmini istemi ile açacağı davaların, zararı ve faili öğrendiği tarihten itibaren 1 ve herhalde haksız fiil tarihinden itibaren 10 yıllık zamanaşımı süresine tabi bulunduğu belirtilmiştir.
+Buna karşılık, 2918 sayılı ....nun 109/I. maddesinde "Motorlu araç kazalarından doğan maddi zararların tazminine ilişkin talepler, zarar görenin zararı ve tazminat yükümlüsünü öğrendiği tarihten başlayarak 2 yıl ve her halde, kaza gününden başlayarak 10 yıl içinde zamanaşımına uğrar" hükmüne, yine aynı kanunun 109/II. maddesinde ise, "dava, cezayı gerektiren bir fiilden doğar ve Ceza Kanunu bu fiil için daha uzun bir zamanaşımı süresi öngörmüş ise, bu süre maddi tazminat talepleri için de geçerlidir" hükmüne yer verilmiştir.
+2918 sayılı Kanunun anılan madde hükmünde, gözden kaçırılmaması gereken husus, ceza kanununda öngörülen daha uzun zamanaşımı süresinin, tazminat talebi ile açılacak davalar için de geçerli olabilmesinin, sadece eylemin Ceza Kanununa göre suç sayılması koşuluna bağlanmış bulunmasıdır. Bu düzenlemenin iki ayrı sonucu bulunmaktadır. Söz konusu yasa hükmü, ceza zamanaşımının uygulanabilmesi için sadece eylemin aynı zamanda bir suç oluşturmasını yeterli görmekte; bunun dışında, fail hakkında mahkumiyet kararıyla sonuçlanmış bir ceza davasının varlığı, hatta böyle bir ceza davasının açılması ya da zarar görenin o davada tazminat yönünden bir talepte bulunmuş olması koşulu aranmamaktadır. Dahası, söz konusu hükümde, ceza zamanaşımının uygulanması bakımından sürücü ve diğer sorumlular (örneğin işleten) arasında bir ayrım da yapılmamış, böylece kuralın bunların tümü için geçerli olduğu, hepsi için aynı zamanaşımı süresinin uygulanacağı öngörülmüştür (HGK'nın 10.10.2001 gün 2001/19-652-705 ve HGK'nın 16.04.2008 gün, 2008/4-326-325 sayılı kararları ile uzamış ceza zamanaşımı benimsenmiştir).
+Açıklanan ilkeler ışığında somut olay incelenecek olursa; kaza 19.02.2010 tarihinde gerçekleşmiş, davacı vekilince dava 21.05.2013 tarihli dilekçeyle zamanaşımı süresinde açılmış ve aynı gün harcı yatırılmıştır. O Halde mahkemece,işin esasına girilerek sonucuna göre karar vermek gerekirken yazılı şekilde hüküm kurulması isabetli bulunmamış, bozmayı gerektirmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarının kabulü ile verilen hükmün BOZULMASINA, peşin alınan harcın istek halinde temyiz eden davacıya geri verilmesine 11.06.2015 gününde oybirliğiyle karar verildi.
