@@ -1,0 +1,21 @@
+(Kapatılan) 18. Hukuk Dairesi 2014/21021 E. , 2015/10142 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Dava dilekçesinde, Kamulaştırma Yasasının 4650 Sayılı Yasayla değişik hükümleri uyarınca, ... İli ... İlçesi ... Köyü ... parsel sayılı taşınmazın kamulaştırma bedelinin tespiti ve idare adına tescili istenilmiştir. Mahkemece davanın kabulüne karar verilmiş, hüküm davacı vekili tarafından temyiz edilmiştir.
+
+Y A R G I T A Y K A R A R I
+
+Temyiz isteminin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+1-Taşınmaz arsa niteliğinde kabul edilerek ona göre değerlendirme yapan bilirkişi raporlarına dayanılarak hüküm kurulmuş ise de; bu konuda herhangi bir inceleme yapılmamıştır.
+Bakanlar Kurulunun Yargıtay'ca kısmen benimsenen 28.2.1983 gün ve 1983/6122 sayılı kararı uyarınca, imar planında yer almayan bir taşınmazın, arsa sayılabilmesi için belediye veya mücavir alan sınırları içinde olmakla beraber, belediye hizmetlerinden (belediyece meskun olduğu için veya meskun hale getirileceği için sunulan yol, su, elektrik, ulaşım, çöp toplama, kanalizasyon, aydınlatma vs.) yararlanan ve meskun yerler arasında yer alması gerekir.
+Taşınmaz belediye nazım imar planı içinde ise, Yargıtay İçtihatları Birleştirme Büyük Genel Kurulunun 17.4.1998 gün ve 1996/3-1998/1 Sayılı Kararı uyarınca, bu plan kapsamına alındığı tarih ve plandaki konumu, altyapı hizmetlerinden yararlanma ve ulaşım olanakları, belediye merkezine uzaklığı, kullanım biçimi itibariyle iskan amacına yönelik yapılaşma olasılıkları da değerlendirilmek üzere araştırılmalıdır.
+Bu hususlar belediye başkanlığından ve diğer ilgili merciilerden sorulup alınacak cevap yazılarına göre taşınmazın arsa niteliğinde olup olmadığı araştırılmadan, arsa niteliğine göre değerlendirme yapılması,
+Kabule göre;
+2-Mahkemece dava konusu taşınmazın değerlendirilmesinde birkaç emsal incelenmiş ise de, bunların hiçbiri emsal olarak alınmamış, soyut olarak dava konusu taşınmazın 30 TL olacağı belirtilerek bir değer bulunmuştur. Kamulaştırma Yasası'nın kıymet takdiri esaslarını gösteren 11. maddesinin 1. fıkrasının özellikle arsalara ilişkin (g) bendi uyarınca, kamulaştırma gününden önce özel amacı olmayan emsal satışlara göre satış değerinin tesbiti ve bedelin tesbitinde etkisi olan diğer unsurlar da dikkate alınarak her unsurun gerekçeleri ve
+değere katkı oranları ayrı ayrı belirlenip dayanakları gösterilmek suretiyle değerlendirilerek kamulaştırma bedelinin tespiti gerekmektedir.
+Emsalin kamulaştırılan taşınmazla aynı konumda olması, taşınmaza yakın mesafede bulunması, aynı nitelik ve özellikleri taşıması, benzer yüzölçümünde veya kamulaştırmaya yakın günlerde satılması zorunlu değildir. Aynı özellik ve nitelikleri taşıyan başka yerlerde bulunan ve kamulaştırma gününden önce satılmış taşınmazlar da emsal alınabilir. Bu emsalin satış fiyatına, Türkiye İstatistik Kurumu üretici fiyat endeksi uygulanmak suretiyle değerlendirme tarihinde oluşan fiyatı bulunduktan sonra, dava konusu taşınmazla karşılaştırılıp incelenerek aradaki farklılıklar tespit edilip üstün ve eksik yönleri açıklanmalı, bu nitelik ve farklılıkların taşınmazın değerine olan etkilerinin ne olduğu gösterilerek dava konusu taşınmazın değeri belirlenmelidir.
+2942 sayılı Yasanın 11. maddesinin (d) bendi gereğince, emlak vergi değerlerinin dava konusu taşınmaz ile emsalin karşılaştırılmasında gözönünde tutulması gerekir. Bu bakımdan, dava konusu taşınmazın ve emsalin emlak vergisine esas tutulan asgari m² değerlerinin oranı ile bilirkişi raporunda değerlendirmeye esas alınan oran birbirinden fahiş ölçüde farklı olduğunda, bu farklılık ve çelişki giderilmelidir.
+Buna göre; tarafların vereceği ya da re'sen belirlenecek emsal kayıtlar tapu müdürlüğünden getirtildikten ve bunun imar parseli olup olmadığı da sorulup saptandıktan sonra, yukarıda açıklanan esaslara uygun incelemeyi ve sonucunu içeren ek bilirkişi raporları alınıp oluşacak sonuca göre bir karar verilmesi gerektiğinin düşünülmemesi,
+Doğru görülmemiştir.
+Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA, 11.06.2015 gününde oybirliğiyle karar verildi.
