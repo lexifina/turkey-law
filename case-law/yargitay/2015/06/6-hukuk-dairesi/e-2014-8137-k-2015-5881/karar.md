@@ -1,0 +1,8 @@
+6. Hukuk Dairesi 2014/8137 E. , 2015/5881 K.
+
+"İçtihat Metni"MAHKEMESİ : Sulh Hukuk Mahkemesi
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı tevdii mahalli istemine dair karar, davacı tarafından süresi içinde temyiz edilmiş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Davacı, tevdii mahalli tayini suretiyle kiralayan adına banka hesabına yatırılan paranın kendisine iadesini istemiştir. Mahkemece, tevdii mahalline ödenen paranın aidiyeti hususu yargılamayı gerektirdiğinden istemin reddine karar verilmiş, karar, davacı tarafından temyiz edilmiştir.
+Dosya kapsamından; davacının, 2009/482 Değişik iş sayılı dosya üzerinden 8.9.2009 tarihli tevdii mahalli tayini kararı verilerek kira bedellerinin davalı kiralayan adına banka hesabına yatırıldığını, taşınmazın gerçek malikleri tarafından aleyhine açılan men’i müdahale ve ecr-i misil istemli dava sonucunda taşınmazdan çıkarıldığını ileri sürerek tevdii mahalline yatırılan paraların kendisine ödenmesini istediği anlaşılmaktadır. Davacı, 2009/482D.İş dosyası üzerinden talepte bulunduğuna göre davanın alacak ve tazminat davası olarak nitelendirilmesi yürürlükteki 6100 sayılı Hukuk Muhakemeleri Kanuna göre mümkün değildir. Davacının istemi tevdii mahalli tayini kararının kaldırılmasına ilişkindir. HMK.nun 362, 382. maddeleri gereğince tevdii mahalli tayini talebi çekişmesiz yargı işlemlerinden olup, kararın temyizi kabil kararlardan olmaması nedeniyle temyiz isteminin reddine karar vermek gerekmiştir.
+SONUÇ:Yukarıda açıklanan nedenle davacının temyiz isteminin(dilekçe) REDDİNE, istek halinde peşin alınan temyiz harcının temyiz edene iadesine, 11.06.2015 tarihinde oybirliğiyle karar verildi
