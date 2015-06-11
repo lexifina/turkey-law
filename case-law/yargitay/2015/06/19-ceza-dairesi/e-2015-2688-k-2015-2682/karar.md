@@ -1,0 +1,8 @@
+19. Ceza Dairesi 2015/2688 E. , 2015/2682 K.
+
+"İçtihat Metni"Tebliğname No : KYB - 2015/93043
+
+6102 sayılı Türk Ticaret Kanunu'na aykırılık suçundan sanık K.. A..'un, aynı Kanun’un 950 ve 5237 sayılı Türk Ceza Kanunu'nun, 62 ve 52/2. maddeleri gereğince 500,00 Türk lirası adlî para cezası ile cezalandırılmasına dair Terme Sulh Ceza Mahkemesinin 06/06/2014 tarihli ve 2013/415 esas, 2014/351 karar sayılı kararı aleyhine Yüksek Adalet Bakanlığından verilen 06/03/2015 gün ve 16930 sayılı kanun yararına bozma istemini içeren dava dosyası Yargıtay Cumhuriyet Başsavcılığının 24/03/2015 gün ve KYB.2015-93043 sayılı ihbarnamesi ile daireye verilmekle okundu.
+Anılan ihbarnamede;
+6102 sayılı Türk Ticaret Kanunu'nun 950. maddesinde düzenlenen suçun ön ödemeye tabi olması ve soruşturma aşamasında sanığa usulüne uygun ön ödeme teklifinde bulunulmamış olması sebebiyle, 5237 sayılı Kanun’un 75/3. maddesi yollamasıyla, aynı maddenin 2. fıkrasına göre mahkemesince ön ödeme işlemi yapılması, sanığın para cezasını ödemesi halinde ise kamu davasının düşmesine karar verilmesi gerektiği gözetilmeden, yazılı şekilde karar verilmesinde isabet görülmediği gerekçesiyle 5271 Sayılı Ceza Muhakemesi Kanunu’nun 309. maddesi uyarınca anılan kararın kanun yararına bozulması isteminde bulunulmakla gereği görüşülüp düşünüldü;
+Yargıtay Cumhuriyet Başsavcılığı'nın kanun yararına bozma istemine dayanan ihbarname içeriği yerinde görüldüğünden Terme Sulh Ceza Mahkemesinin 06/06/2014 tarihli ve 2013/415 Esas, 2014/351 Karar sayılı kararının CMK'nın 309/4. maddesi uyarınca BOZULMASINA, müteakip işlemlerin mahallinde mahkemesince yapılmasına, 11/06/2015 tarihinde oybirliğiyle karar verildi.
