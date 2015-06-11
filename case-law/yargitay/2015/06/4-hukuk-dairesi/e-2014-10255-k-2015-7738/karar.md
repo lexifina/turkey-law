@@ -1,0 +1,6 @@
+4. Hukuk Dairesi 2014/10255 E. , 2015/7738 K.
+
+"İçtihat Metni"MAHKEMESİ : Asliye Hukuk Mahkemesi
+
+Uyuşmazlık, öncelikle satış vaadi sözleşmesine dayalı tapu iptali ve tescil istemine ilişkin olup yargılama aşamasında bedele dönüştürülmüş ve mahkemece bedele hükmedilmiştir. Yargıtay Kanunu'nun 14. maddesinin 2. fıkrasının (b) bendi uyarınca "Bir davadaki, uyuşmazlık konusu, taraflar arasındaki hukuki ilişkinin aslına değil de bu ilişkiden doğan diğer isteklerle ilgili ise, temyiz incelemesi asıl hukuki ilişkiye ait hüküm ve kararları inceleyen dairece yapılır." hükmü gereğince uyuşmazlığa bakmak Dairemizin görevinde değildir. Kaldı ki Yargıtay Hukuk Dairesi haksız eylemden kaynaklanan tazminat davalarına bakmakta olup, olayda haksız eylem bulunduğundan söz edilmemiştir. Davacı ile bir kısım davalılar arasında satış vaadi sözleşmesi düzenlenmiş, davalı Belediyece de imar uygulaması yapılmıştır.
+Açıklanan bu durum karşısında davaya bakmak hiç bir şekilde Dairemizin görevinde değildir. Dosyanın Yargıtay'a geliş tarihi de gözetilerek görevli Dairenin belirlenmesi için Yargıtay Hukuk İşbölümü İnceleme Kurulu'na gönderilmesi gerekmiştir. Bu nedenle dosyanın Yargıtay Hukuk İşbölümü İnceleme Kurulu'na gönderilmesine 11/06/2015 gününde oybirliğiyle karar verildi.
