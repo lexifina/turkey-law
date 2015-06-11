@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2015/6731 E. , 2015/12357 K.
+
+"İçtihat Metni"Tebliğname No : 5 - 2015/110292
+
+Özel belgede sahtecilik suçundan sanık Ö.. Y..'ın yapılan yargılanması sırasında; Bakırköy 25. Asliye Ceza Mahkemesiyle Bakırköy 3. Ağır Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamelerde olayın anlatılış biçimine göre her iki mahkemenin dava dosyaları arasında sanıkları yönünden şahsi, hukuki ve fiili irtibat bulunmakla birlikte Bakırköy 3. Ağır Ceza Mahkemesindeki dava dosyası, bu dosyadaki bilgi ve belgelerden de yararlanılarak ayrı yargılama yaparak hüküm verme olanağının bulunması karşısında, davaların birlikte yürütülmesinde zorunluluk görülmediğinden Bakırköy 25. Asliye Ceza Mahkemesinin 2012/855 Esas sayılı dava dosyası ile Bakırköy 3. Ağır Ceza Mahkemesinin 2012/80 Esas sayılı dava dosyalarının BİRLEŞTİRİLMESİNE YER OLMADIĞINA, davaların ayrı ayrı yürütülmesine, Bakırköy 25. Asliye Ceza Mahkemesinin 2012/855 Esas sayılı BİRLEŞTİRME KARARININ KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 11/06/2015 tarihinde oybirliğiyle karar verildi.
