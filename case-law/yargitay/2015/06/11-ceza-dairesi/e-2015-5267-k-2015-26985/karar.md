@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2015/5267 E. , 2015/26985 K.
+
+"İçtihat Metni"Tebliğname No : 11 - 2013/380860
+MAHKEMESİ : İzmir 2. Asliye Ceza Mahkemesi
+TARİHİ : 18/11/2013
+NUMARASI : 2013/557 (E) ve 2013/678 (K)
+SUÇ : İftira
+
+2297 sayılı Yargıtay Kanunu'nun 6545 sayılı Kanun ile değişik 14. maddesi uyarınca, daireler arasındaki iş bölümünün belirlenmesinde mahkumiyet kararındaki nitelendirme esas alınacağından ve 22.01.2015 tarih 29244 sayılı Resmi Gazete'de yayımlanarak 02.02.2015 tarihinde yürürlüğe giren Yargıtay Birinci Başkanlık Kurulu'nun işbölümüne ilişkin 19.01.2015 tarih ve 8 sayılı kararının Ceza Daireleri İş Bölümünü düzenleyen A-Ortak hükümler kısmının 5. bendindeki "Ceza daireleri yürürlük tarihinden önce kendisine gelip bozma veya başka nedenlerle daire dışına gönderdiği işlerden kendisine geri gelenlere bakar.Ancak;bu işbölümüyle konusu bakımından başka daireye verilen ve bozma veya başka nedenlerle Yargıtay incelemesinden geçmiş bulunan dosyaların tekrar Yargıtay'a gelmesi halinde yeni iş bölümüne göre görevli daire tarafından incelenir" şeklindeki düzenlemeye göre; bendin ilk cümlesinde önceki iş bölümlerinde de yer verilen Yargıtay'ın ilgili dairesine gelipte bozma veya herhangi bir nedenle daire dışına gönderilen bir dosyanın tekrar gelmesi halinde incelemesinin bu daire tarafından yapılacağının, bendin ikinci cümlesinde ise, 19.01.2015 tarihli iş bölümü ile dairesi değiştirilen işe ait dosyanın daha önce bozma veya başka nedenlerle Yargıtay incelemesinden geçmiş olsa bile tekrar Yargıtay'a gelmesi halinde bozma veya herhangi bir nedenle dosyayı inceleyen daireye değil anılan iş bölümüyle belirlenen yeni dairesinin bakacağının hükme bağlandığı anlaşılmakla, tebliğname tarihine, anılan iş bölümüne, hükmün konusuna, temyizin kapsamına göre temyiz inceleme görevi Yüksek 16. Ceza Dairesine ait olduğundan Dairemizin GÖREVSİZLİĞİNE, dosyanın görevli Daireye gönderilmesine, 11.06.2015 gününde oybirliğiyle karar verildi.
