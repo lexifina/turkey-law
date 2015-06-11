@@ -1,0 +1,8 @@
+21. Ceza Dairesi 2015/1907 E. , 2015/1956 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Özel belgede sahtecilik, özel belgeyi bozma, yok etme veya gizleme
+HÜKÜM : Mahkumiyet
+
+... Kooperatifi başkanı olan sanık ...'ın, kooperatifin defter ve belgeleri üzerinde tahrifat yapmak suretiyle zincirleme özel belgede sahtecilik, diğer sanıklar ..., ... ve ...'ın da kooperatifin defter ve belgelerini yok etmek, gizlemek suçlarını işlediklerinin iddia olunması şeklinde gerçekleşen eylemlerinin 1163 sayılı Kooperatifler Kanununun 62/son maddesi uyarınca; kooperatif yönetim kurulu üyeleri ile memurlarının kooperatifin para ve malları ile evrak ve belgeleri üzerinde işledikleri suçlar nedeniyle kamu görevlisi gibi cezalandırılacağına dair hüküm karşısında; sanık ...'ın eyleminin 5237 sayılı TCK'nun 204/2. maddesinde yazılı “kamu görevlisinin resmi belgede sahteciliği" ve diğer sanıklar ..., ... ve ...'ın eylemlerinin de anılan Yasanın 205. maddesinde öngörülen “kamu görevlisinin resmi belgeyi yok etme, gizleme" suçlarını oluşturup oluşturmayacağına ilişkin delilleri takdir ve değerlendirme görevinin üst dereceli ağır ceza mahkemesine ait olduğu gözetilerek, görevsizlik kararı verilmesi gerekirken duruşmaya devamla yazılı şekilde hüküm kurulması,
+Yasaya aykırı, sanıklar ..., ... ve ... müdafileri ile sanık ...''ın temyiz itirazları bu itibarla yerinde görülmüş olduğundan sair yönleri incelenmeyen hükümlerin bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 11.06.2015 gününde oybirliği ile karar verildi.
