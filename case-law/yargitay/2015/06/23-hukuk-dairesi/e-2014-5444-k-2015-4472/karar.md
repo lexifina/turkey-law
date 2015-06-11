@@ -1,0 +1,9 @@
+23. Hukuk Dairesi 2014/5444 E. , 2015/4472 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Ticaret Mahkemesi
+
+- K A R A R -
+Temyiz dilekçesinin verilme usulü HUMK'nın 434. maddesinde açıklanmış olup, buna göre harca tabi ise temyiz defterine kayıt ettirilip, temyiz harcının yatırılmış olması gerekmektedir. Temyiz defterine kayıt ettirilip, harcı alınmayan temyiz dilekçeleri bakımından çözüm getiren 21.05.1985 gün 1984/5 esas, 1985/1 karar sayılı Yargıtay İçtihadı Birleştirme Kararı'nda harca tabi olmasına rağmen hesap edilip ilgilisinden alınmadan temyiz defterine kaydedilen temyiz dilekçesi hakkında HUMK'nın 434/3. maddesinde öngörülen eksik harç ödenmesi ile ilgili işlemin kıyasen uygulanması ve bu durumda temyiz isteminin temyiz defterine kaydedildiği tarihte yapılmış sayılması gerektiği açıklanmıştır.
+Somut olayda, asıl dava sıra cetveline itiraz, birleşen dava ise menfi tespit istemlerine ilişkindir. Asıl ve birleşen davalarda davacılar vekili temyiz dilekçelerinde, hukuken ayrı ayrı varlıklarını devam ettiren asıl ve birleşen davalara yönelik temyiz itirazlarını ileri sürmüş oldukları halde tek bir temyiz başvuru ve karar harcı yatırmıştır. Temyiz isteminin, 03.04.2012 tarihinde yürürlüğe giren Hukuk Muhakemeleri Kanunu Yönetmeliği'nin 48. maddesi uyarınca süresinde kaydı yapılmış ise de, ayrı ayrı temyiz başvuru ve karar harcının yatırılması gerekmektedir. Hükmü temyiz eden vekile hangi davalar yönünden harçları yatırmadığına ilişkin yazılı açıklamaları alındıktan sonra harcı yatırılmayan dava yönünden anılan harçları yatırması için HUMK'nın 434/3. maddesi uyarınca muhtıra çıkarılması, sonucuna göre gerektiğinde aynı hüküm uyarınca mahkemece bir karar verilmesi, harçları yatan dava yönünden dosyanın temyiz incelemesi yapılmak üzere gönderilmesi için yerel mahkemesine geri çevrilmesi gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, dosyanın yerel mahkemesine GERİ ÇEVRİLMESİNE, 11.06.2015 tarihinde oybirliğiyle karar verildi.
