@@ -1,0 +1,6 @@
+8. Hukuk Dairesi 2015/10986 E. , 2015/13186 K.
+
+"İçtihat Metni"MAHKEMESİ : Asliye Hukuk Mahkemesi
+DAVA TÜRÜ : Tapu iptali ve tescil
+
+Mahkeme tarafından yapılan nitelendirmeden de anlaşıldığı üzere taraflar arasındaki uyuşmazlık, hükümde de gözönüne alınan kadastro öncesi Hazine'ye ait 02.12.1957 tarih, 99 sıra numralı tapu kaydına dayanılarak açılan, kadastro sonucu davalılar adına oluşan 394 ve 395 parsellere ait tapu kayıtlarının iptali ve tescil (taşınmazların su altında kalmaları sebebiyle mülkiyetin Hazineye ait olduğunun tespitine) isteğine ilişkin bulunduğuna göre, Yargıtay Kanunu 14. maddesi uyarınca Yargıtay Birinci Başkanlık Kurulu'nun 19.01.2015 tarih 2015/8 sayılı Kararı ile hazırlanıp, 22.01.2015 tarihli ve 29244 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren hukuk dairelerine ilişkin iş bölümü uyarınca, hükme yöneltilen temyiz itirazlarının incelenmesi Yargıtay (16.) Hukuk Dairesi'nin görevine girmektedir. 11 Nisan 2015 tarihi itibariyle Resmi Gazete'de yayımlanarak yürürlüğe giren 6644 sayılı Kanun'un 2. maddesi ile değişik 2797 sayılı Kanun'un 60. maddesinin 1. ve 3. fıkraları uyarınca dosyanın görevli daireyi belirlemek üzere HUKUK İŞBÖLÜMÜ İNCELEME KURULU'NA GÖNDERİLMESİNE, 12.06.2015 tarihinde oybirliğiyle karar verildi.
