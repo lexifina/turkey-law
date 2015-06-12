@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2015/6732 E. , 2015/12440 K.
+
+"İçtihat Metni"Tebliğname No : 5 - 2015/107602
+
+Yaralama suçundan sanık B.. M..'ın yapılan yargılanması sırasında; Gaziantep 5. Ağır Ceza Mahkemesiyle, Gaziantep 18. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Gaziantep 18. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Gaziantep 5. Ağır Ceza Mahkemesinin 19/03/2015 gün ve 2015/77 E. 2015/81 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 12/06/2015 tarihinde oybirliğiyle karar verildi.
