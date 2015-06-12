@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2014/13919 E. , 2015/10645 K.
+
+"İçtihat Metni"Sulh Ceza Mahkemesi
+Suç :Trafik güvenliğini tehlikeye sokma
+Hüküm :TCK'nın 179/3-2, 62, 52/2-4 maddeleri gereğince mahkumiyet.
+
+Trafik güvenliğini tehlikeye sokma suçundan sanığın mahkumiyetine ilişkin hüküm, mahalli Cumhuriyet savcısı tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanık hakkında 27/04/2008 tarihinde işlediği suçla ilgili olarak yapılan yargılama sonunda mahkemenin, 22/07/2008 gün ve 2008/37 E – 2008/119 K. sayılı kararı ile sanığın TCK'nın 179/3-2, 62. maddeleri gereğince 25 gün hapis cezası ile cezalandırılmasına, 5271 sayılı CMK'nın 231/5. maddesi gereğince hükmün açıklanmasının geri bırakılmasına ve CMK'nın 231/8. maddesi uyarınca, 5 yıl süre ile denetim süresine tabi tutulmasına karar verildiği;
+Bu kararın kesinleştiği 29/09/2008 tarihinden sonra, sanık hakkında öngörülen 5 yıllık denetim süresi içerisinde 21/05/2009 tarihinde Asliye Ceza Mahkemesi'nin 2013/1 E – 2013/94 K sayılı dosyasına konu olan kasıtlı suçu işlediği ve bu suçtan da hükmün açıklanmasının geri bırakılmasına karar verildiği;
+Hükmün açıklanmasının geri bırakılması kararının ‘hüküm’ niteliğinde olmadığı, 5271 sayılı CMK'nın 23/11. maddesi uyarınca kasıtlı suç işlenmesi nedeniyle hükmün açıklanmasına karar verilebilmesi için sonraki suçtan mahkumiyet hükmü verilmesi gerektiği, sanık hakkında Asliye Ceza Mahkemesi'nin 25/04/2013 tarihli hükmün açıklanmasının geri bırakılması kararının, bu anlamda suçun işlendiğine esas kabul edilemeyeceği ve Sulh Ceza Mahkemesinin 22/07/2008 tarihli açıklanması geri bırakılan hükmün açıklanmasına neden kabul edilemeyeceği gözetilmeden, sanık hakkındaki hükmün açıklanmasına karar verilmesi,Kanuna aykırı olup, mahalli Cumhuriyet savcısının temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu sebepten dolayı 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca isteme aykırı olarak BOZULMASINA, 12/06/2015 tarihinde oybirliğiyle karar verildi.
