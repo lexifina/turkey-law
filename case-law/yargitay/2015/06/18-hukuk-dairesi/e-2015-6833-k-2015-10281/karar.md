@@ -1,0 +1,17 @@
+(Kapatılan) 18. Hukuk Dairesi 2015/6833 E. , 2015/10281 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Dava dilekçesinde, ... İlçesi ... Köyü ... ada ... ve ... parsel sayılı taşınmazların Kamulaştırma Yasasının 4650 Sayılı Yasayla değişik hükümleri uyarınca, kamulaştırma bedelinin tespiti ve idare adına tescili istenilmiştir. Mahkemece davanın kabulüne karar verilmiş, hüküm davacı vekili ile davalı Hazine ve ... vekilleri tarafından temyiz edilmiştir.
+
+Y A R G I T A Y K A R A R I
+
+Temyiz istemlerinin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+Dosyadaki yazılara, kararın dayandığı kanıtlarla yasal gerektirici nedenlere ve özellikle kanıtların takdirinde bir isabetsizlik görülmemesine göre sair temyiz itirazları yerinde değildir.
+Ancak;
+1-Dairenin bir önceki bozma kararı öncesi mahkemece verilen ilk karar salt davacı vekili ile davalılardan Hazine vekilince temyiz edilmiş olduğundan davalı Hazine dışındaki diğer davalıların payı için davacı yararına usuli kazanılmış hak gözardı edilerek diğer davalılar payı yönünden de bozmadan sonraki hükümde fazla kamulaştırma bedeli tespit edilmesi doğru görülmemiştir.
+Ayrıca;
+2-Anayasa Mahkemesi 1. Bölümünün 19.12.2013 tarih ve 2013/817 sayılı kararında, kamulaştırma bedelinin tespiti için açılan davada uzun süren bir yargılama sonunda, dava tarihi itibarıyla belirlenen bedele hükmedilmesinin Anayasa'nın 35. maddesinde güvence altına alınan mülkiyet hakkının ihlal edildiği kabul edilerek mal sahibine tazminat ödenmesi gerektiği belirtilmiştir.
+Yasa koyucu da, bu hak ihlalini dikkate alarak, 6459 sayılı Kanunun 6. maddesiyle 2942 sayılı Kanunun 10. maddesine eklenen fıkrada (yürürlük tarihi 30.04.2013) kamulaştırma bedelinin tescili için açılan davanın dört ay içinde sonuçlandırılmaması halinde, tespit edilen bedele bu sürenin bitiminden itibaren faiz uygulanmasına ilişkin düzenleme getirmiştir.
+Her ne kadar, getirilen bu faiz hükmü maddi hukuka ilişkin olup, aynı Yasanın 29. maddesi gereğince yayımı tarihinden sonra açılacak davalara uygulanması gerekir ise de; 30.04.2013 tarihinden sonra açılacak davalar için yapılan bu düzenleme ile Anayasa Mahkemesi'nin makul süreyi aşan yargılamanın hak ihlali oluşturduğuna ilişkin kararı birlikte değerlendirildiğinde, 30.04.2013 tarihinden önce açılmış ve henüz kesinleşmemiş kamulaştırma bedelinin tespiti ve tescili davalarında öngörülen dört aylık yargılama süresinin makul süre kabul edilerek, hakkaniyet gereğince taşınmaz malikinin zararının giderilmesi amacıyla ilk kararla hükmedilen bedele dava tarihinden itibaren dört aylık sürenin bittiği 21.05.2011 tarihinden ilk karar tarihi olan 03.02.2012 tarihine kadar ikinci kararla artan bedele de dava tarihinden itibaren dört aylık sürenin bittiği 21.05.2011 tarihinden ikinci karar tarihi olan 04.12.2014 tarihine kadar yasal faiz uygulanması gerekirken gerekçeli kararda uygulanacak faizin başlangıcının 20.05.2011 olarak alınması ve tüm bedel için 30.10.2014 tarihine kadar faize hükmedilmiş olduğundan da hükmün bozulması gerekmiştir.
+Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA, temyiz peşin harcının istek halinde temyiz edenlerden Doğanşehir Belediye Başkanlığına iadesine, 15.06.2015 gününde oybirliğiyle karar verildi.
