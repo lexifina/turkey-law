@@ -1,0 +1,14 @@
+23. Ceza Dairesi 2015/1317 E. , 2015/2560 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik, nitelikli dolandırıcılık
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+1- Sanık hakkındaki nitelikli dolandırıcılık suçundan kurulan hükme yönelik temyiz incelemesinde;
+5271 sayılı CMK'nın 231. maddesine göre verilen ve davayı sonuçlandırıcı nitelikte olmayan "hükmün açıklanmasının geri bırakılmasına" ilişkin karara karşı aynı Kanun'un 231/12 maddesine göre itiraz yolu açık olup temyiz olanağı bulunmadığı, hükmün açıklanmasının geri bırakılması kararına karşı katılan vekili ve sanık müdafinin yaptığı itiraz üzerine, ...Ağır Ceza Mahkemesi’nce red kararı verildiği ve hükmün kesinleştiği, bu karara yönelik temyiz yolu kapalı olduğu anlaşıldığından sanık ve müdafiinin temyiz isteminin, 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’un 317. maddesi uyarınca REDDİNE,
+2- Sanık hakkındaki resmi belgede sahtecilik suçundan kurulan hükme yönelik temyiz incelemesinde;
+Sanığın üç ayrı taşınmazında pamuk ekmediği halde, pamuk ektiğini beyan ederek köy muhtarlığından onaylı resmi belge düzenlettiği ve bu belgeyi kullanarak 30.03.2010 tarihinde ... İlçe Tarım Müdürlüğünden prim ödemesini talep etmek suretiyle üzerine atılı suçu işlediği iddia olunan olayda, sanığın savunması, tanık anlatımı, keşif ve bilirkişi raporu ve tüm dosya kapsamına göre sanığın eyleminin resmi belgede sahtecilik suçunu oluşturduğuna yönelik kabulde bir isabetliksizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, katılan vekili , sanık ve sanık müdafinin yerinde görülmeyen temyiz itirazlarının reddine, ancak;
+1136 sayılı Kanun'un 168. ve hüküm tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi'nin 13. maddesinin 1. fıkrası uyarınca, mahkumiyet kararı verilmesi halinde kendisini vekille temsil ettiren katılan lehine maktu avukatlık ücretine hükmedilmesi gerektiğinin gözetilmemesi,
+Bozmayı gerektirmiş, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu nedenle 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, ancak yeniden duruşma yapılmasını gerektirmeyen bu hususun aynı Kanun'un 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, hüküm fıkrasına "katılanın kendisini vekil ile temsil ettirdiği anlaşıldığından, hüküm tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi hükümlerine göre belirlenen 2200 TL vekalet ücretinin sanıktan alınarak katılana verilmesi" cümlesinin eklenmesi suretiyle sair yönleri usul ve yasaya uygun olan hükmün DÜZELTİLEREK ONANMASINA, 15.06.2015 tarihinde oybirliğiyle karar verildi.
