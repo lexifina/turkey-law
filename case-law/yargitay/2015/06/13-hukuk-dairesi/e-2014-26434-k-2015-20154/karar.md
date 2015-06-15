@@ -1,0 +1,14 @@
+13. Hukuk Dairesi 2014/26434 E. , 2015/20154 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki sözleşmenin iptali davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın reddine yönelik olarak verilen hükmün süresi içinde davacı avukatınca temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+
+KARAR
+
+Davacı, davalıdan araç satın aldığını, aracı aldıktan sonra yaptırdığı Tramer poliçe sorgulamasıyla aracın 19/12/2011 tarihinde pert olduğunu, aracı Kasko Sigorta ettirmek için başvurduğu sigorta şirketinden de ağır hasarla trafikten çekilen ve onarılarak görünümü düzeltilen bu araca Kasko Sigorta da yaptırılamayacağını öğrendiğini, kendisine ayıplı mal satıldığını belirterek araç satış sözleşmesinin iptali ile satış bedeli 22.700,00 TL'nin satış tarihinden itibaren ticari faizi ile birlikte davalıdan tahsiline karar verilmesini istemiştir.
+Davalı, araçta pert kaydı olduğunu kendisinin de bilmediğini, davacının kontrollerini yaptırarak satın aldığını ve kusuru olmadığını savunarak davanın reddini dilemiştir.
+Mahkemece, davanın reddine karar verilmiş; hüküm, davacı tarafından temyiz edilmiştir.
+Taraflar arasındaki uyuşmazlık, Borçlar Kanununun 194 ve devamı maddelerinde düzenlenen, ayıba karşı tekeffül hükümlerinden kaynaklanmaktadır. Davacının, satın aldığı araçla ilgili olarak Trafik Şube Müdürlüğü'nce tutulan kayıtları, aracın sigorta kayıtlarını, TRAMER kayıtlarını inceleme ve mahkemenin kabulünün aksine TRAMER'e SMS atarak bilgi edinme yükümlülüğü de yoktur. Davalı taraf, satış öncesinde davacıyı aracın pert olduğu konusunda bilgilendirdiğini veya davacının bu hususu bildiğini ispatlayamamıştır. Satışa konu araç hukuki ayıplıdır. Satıcı ayıpların varlığını bilmese bile onlardan sorumludur. Davalı satıcının ayıba karşı tekeffül borcu bulunmaktadır. Bu nedenle davacının sözleşmeden dönmesi haklı nedene dayanmaktadır.
+Somut olayda, davacının 30.07.2013 tarihinde davalıdan satın aldığı aracın kaza sonucu çekme belgeli olduğu, davacının davalıdan aracı bu hali ile satın aldığı anlaşılmaktadır. Davacının olayda kusurundan söz edilemez. Az yukarıda açıklanan ilkeler doğrultusunda ayıba karşı tekeffül hükümleri gereğince davacı uğradığı zararları akidi olan davalıdan isteyebilir. Davacı BK 194 ve sonraki ayıba karşı tekeffül maddeleri hükümlerine göre davalıdan tazminat istemekte haklıdır. Mahkemece davacının talep edebileceği tazminat miktarı konusunda uzman bilirkişi aracılığı ile taraf, mahkeme ve Yargıtay denetimine elverişli şekilde araştırılıp tespit edilerek hasıl olacak sonuca uygun şekilde karar verilmesi gerekirken, yazılı şekilde davanın reddi usul ve yasaya aykırı olup bozma nedenidir
+SONUÇ: Yukarıda açıklanan nedenlerle temyiz olunan kararın davacı yararına BOZULMASINA, peşin alınan harcın istek halinde iadesine, 15.6.2015 gününde oybirliğiyle karar verildi.
