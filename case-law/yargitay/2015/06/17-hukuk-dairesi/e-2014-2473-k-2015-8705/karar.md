@@ -1,0 +1,17 @@
+17. Hukuk Dairesi 2014/2473 E. , 2015/8705 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki maddi ve manevi tazminat davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın kısmen kabulüne dair verilen hükmün süresi içinde davacı vekili ve davalı vekili tarafından temyiz edilmesi üzerine dosya İncelendi, gereği düşünüldü:
+
+- K A R A R -
+
+Davacı vekili, müvekkilinin motorsikletle seyri sırasında, davalının maliki ve sürücüsü olduğu traktörle meydana gelen kazda, davalının tam kusurlu olduğunu, müvekkilinin dalağının alındığını, kaza nedeniyle çalışma gücünün kayba uğradığını ve manen zarar uğradığını belirterek 10.000,00-TL maddi ve 50.000,00-TL manevi tazminatın 14.09.2010 kaza tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan tahsilini talep etmiştir.
+Davacı vekili, 12.12.2012 havale tarihli ıslah dilekçesi ile maddi tazminat talebini 54.581,46-TL'ye yükseltmiştir.
+Davalı ... vekili, davacının tam kusurlu olduğunu belirterek davanın reddini savunmuştur.
+Mahkemece, toplanan deliller ve benimsenen bilirkişi raporuna göre davanın kısmen kabulüyle, 54.581,46-TL maddi tazminatın 14.09.2010 tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan alınarak davacıya verilmesine, 7.500,00- TL manevi tazminatın 14.09.2010 tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan alınarak davacıya verilmesine, karar verilmiş; hüküm, davacı vekili ve davalı vekili tarafından temyiz edilmiştir.
+1)Dosya içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre davacı vekilinin aşağıdaki bendin kapsamı dışında kalan sair, davalı vekilinin tüm temyiz itirazlarının reddi gerekmiştir.
+
+2-Dava, trafik kazasından kaynaklanan yaralanma nedeni ile maluliyet tazminatı ve manevi tazminat istemine ilişkindir.
+Manevi tazminat, zarara uğrayanda manevi huzuru gerçekleştirecek ve tazminata benzer bir fonksiyonu da olan özgün bir nitelik taşır. Manevi tazminat, bir ceza olmadığı gibi, mamelek hukukuna ilişkin zararın karşılanmasını da amaç edinmemiştir. Zarar görenin zenginleşmemesi, zarar sorumlusunun da fakirleşmemesi gerekmektedir. Takdir edilecek miktarın, mevcut halde elde edilmek istenen tatmin duygusunun etkisine ulaşmak için gerekli olan miktar kadar olması gerekir. 22.6.1976 günlü ve 7/7 sayılı İçtihadı Birleştirme Kararı’nın gerekçesinde de takdir edilecek manevi tazminatın tutarını etkileyecek özel hal ve şartlar açıkça gösterilmiştir. Bunlar her olaya göre değişebileceğinden hakim, bu konuda takdir hakkını kullanır iken ona etkili olan nedenleri de karar yerinde objektif ölçülere göre isabetli bir biçimde göstermelidir. Somut olayda, davacının yaralanma derecesi %15 maluliyet oranı, davalının kazada tam kusurlu olması, tarafların ekonomik ve sosyal durumu, olay tarihine göre paranın alım gücü gibi nedenler dikkate alındığında, davacı için hükmedilen manevi tazminat miktarı az olup, daha fazla manevi tazminata hükmedilmesi gerekirken yazılı şekilde hüküm kurulması bozmayı gerektirmiştir.
+SONUÇ:Yukarıda (1) numaraları bentte açıklanan nedenlerle davacı vekilinin sair, davalı vekilinin tüm temyiz itirazlarının reddine, (2) numaralı bentte açıklanan nedenlerle davacı vekilinin temyiz itirazının kabulü ile hükmün BOZULMASINA, peşin alınan harcın istek halinde temyiz eden taraflara geri verilmesine 15/06/2015 gününde oybirliğiyle karar verildi.
