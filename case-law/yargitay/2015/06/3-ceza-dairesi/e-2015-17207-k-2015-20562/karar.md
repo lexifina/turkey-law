@@ -1,0 +1,9 @@
+3. Ceza Dairesi 2015/17207 E. , 2015/20562 K.
+
+"İçtihat Metni"Tebliğname No : 2015/177674 - Kanun Yararına Bozma
+
+Basit yaralama suçundan sanık.....’nün, 5237 sayılı Türk Ceza Kanunu’nun 86/2, 86/3-e ve 62. maddeleri gereğince 10 ay hapis cezası ile cezalandırılmasına, 5237 sayılı Türk Ceza Kanunu'nun 58. maddesine göre mükerrirlere özgü infaz rejiminin ve cezanın infazından sonra denetimli serbestlik tedbirinin uygulanmasına dair.... Asliye Ceza Mahkemesinin 20/09/2011 tarihli ve 2011/210 Esas, 2011/377 sayılı Kararına karşı....'nın 11.05.2015 tarih ve 2015/9262–29923 sayılı yazısıyla kanun yararına bozma isteminde bulunulduğundan bu işe ait dava dosyası Yargıtay Cumhuriyet Başsavcılığı'nın 21.05.2015 tarih ve 2015/177674 sayılı tebliğnamesi ile Dairemize gönderilmekle incelendi.
+Mezkur ihbarnamede;
+Dosya kapsamına göre, adli sicil kaydında yer alan ve tekerrüre esas alınan.... Ağır Ceza Mahkemesinin 2004/217 Esas, 2004/237 sayılı Kararına konu fiilin işlendiği tarihte onsekiz yaşından küçük bulunması karşısında, sanık hakkında 5237 sayılı Türk Ceza Kanunu’nun 58/5. maddesi gereğince tekerrür hükümlerinin uygulanamayacağı gözetilmeden, yazılı şekilde karar verilmesinde; isabet görülmediğinden bahisle, 5271 sayılı CMK'nin 309. maddesi gereğince anılan kararın bozulması lüzumunun ihbar olunduğu anlaşıldı.
+Gereği görüşülüp düşünüldü:
+.....ı'nın kanun yararına bozma isteyen yazısına dayanan tebliğnamede ileri sürülen düşünce yerinde görüldüğünden;... Asliye Ceza Mahkemesinin 20/09/2011 tarihli ve 2011/210 Esas, 2011/377 sayılı Kararının 5271 sayılı CMK'nin 309/4. maddesinin (d) bendi gereğince kanun yararına BOZULMASINA, sanık hakkında kurulan hükümden TCK'nin 58. maddesinin uygulanmasına ilişkin parağrafın çıkartılmasına, hükmün diğer kısımlarının aynen korunmasına, infazın bu şekilde yapılmasına, dosyanın mahalline gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE; 15.06.2015 gününde oybirliğiyle karar verildi.
