@@ -1,0 +1,16 @@
+2. Ceza Dairesi 2015/10004 E. , 2015/12395 K.
+
+"İçtihat Metni"Tebliğname No : 2 - 2012/239467
+MAHKEMESİ : Manisa 3. Asliye Ceza Mahkemesi
+TARİHİ : 19/06/2012
+NUMARASI : 2011/718 (E) ve 2012/623 (K)
+SUÇ : Hırsızlık, kasten yaralama ve 6136 sayılı Kanun'a muhalefet
+
+Dosya incelenerek gereği düşünüldü;
+I- Sanık hakkında kasten yaralama suçundan kurulan mahkumiyet hükmüne yönelik temyiz isteminin incelenmesinde;
+Kasten yaralama suçundan hükmolunan cezanın miktar ve türüne göre hükmün; 14.04.2011 tarihinde yürürlüğe giren 6217 sayılı Kanun'un 26. maddesiyle, 5320 sayılı Ceza Muhakemesi Kanunu'nun Yürürlük ve Uygulama Şekli Hakkındaki Kanun'a eklenen geçici 2. maddesinde, Bölge Adliye Mahkemeleri faaliyete geçinceye kadar hapis cezasından verilenler hariç olmak üzere sonuç olarak belirlenen üçbin Türk Lirası dahil adli para cezasına ilişkin mahkumiyet hükümlerine karşı temyiz yasa yoluna başvurulamayacağı öngörülmekle, hüküm tarihine göre temyizi mümkün olmadığından, sanığın temyiz isteğinin 5320 sayılı Kanun'un 8. maddesine göre yürürlükte bulunan 1412 sayılı CMUK'nın 317. maddesi gereğince istem gibi REDDİNE,
+II- Sanık hakkında hırsızlık ve 6136 sayılı kanuna muhalefet suçlarından kurulan mahkumiyet hükümlerine yönelik temyiz isteminin incelenmesinde;
+Dosya içeriğine göre diğer temyiz itirazları yerinde görülmemiştir. Ancak;
+1- Sanık hakkında, hükmün açıklanmasının geri bırakılmasına yer olmadığına karar verilirken, 5271 sayılı CMK'nın 231. maddesinde sayılan nesnel (objektif) ve öznel koşulların değerlendirilip buna ilişkin gerekçelerin gösterilmesi gerektiği, sanığın adli sicil kaydına göre daha önce kasıtlı suçtan mahkumiyetinin bulunmadığı, adli sicil kaydındaki ilamın hükmün açıklanmasının geri bırakılmasına ilişkin olduğu, dolayısıyla hükmün açıklanmasının geri bırakılmasına karar verilmesi için aranan 5271 sayılı CMK'nın 231/6-a maddesinde gösterilen “kasıtlı suçtan mahkum olmama” nesnel (objektif) koşulunun bulunduğu, hırsızlık suçunun teşebbüs aşamasında kalması ve 6136 sayılı Kanuna muhalefet suçunun da zarar doğurmayan suçlardan olması nedeni ile de hükmün açıklanmasının geri bırakılmasına ilişkin nesnel (objektif) koşullardan bir diğeri olan mağdurun maddi bir zararının olmadığı da gözetilerek, sanık hakkında 5271 sayılı CMK'nın 231. maddesinin 6. fıkrasının (b) bendinde belirtilen, “sanığın kişilik özellikleri ile duruşmadaki tutum ve davranışları göz önünde bulundurularak yeniden suç işlemeyeceği hususunda kanaate varılması” öznel (sübjektif) koşulunun oluşup oluşmadığı değerlendirilerek sonucuna göre sanığın hukuki durumunun belirlenmesi gerekirken “kasıtlı suçtan mahkumiyeti bulunduğundan” biçimindeki yeterli olmayan gerekçe ile hükmün açıklanmasının geri bırakılmasına yer olmadığına karar verilmesi,
+2- Sanığa yargılama gideri olarak yükletilen zorunlu müdafiilik ücretinin, 5271 sayılı CMK'nın 101/3. maddesi uyarınca soruşturma aşamasında yapılan sorgusu esnasında mahkemece sanığı savunmak üzere bir avukatın görevlendirilmesinden kaynaklandığı ve yasal zorunluluğa dayanması nedeniyle, zorunlu müdafi için ödenen avukatlık ücretinin sanığa yargılama gideri olarak yükletilemeyeceğinin gözetilmemesi,
+Bozmayı gerektirmiş, sanığın temyiz itirazları yerinde görülmüş olduğundan hükümlerin açıklanan nedenlerle BOZULMASINA, 15/06/2015 gününde oybirliğiyle karar verildi.
