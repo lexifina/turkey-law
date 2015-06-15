@@ -1,0 +1,13 @@
+15. Ceza Dairesi 2014/23251 E. , 2015/26842 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Mala zarar verme
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+Mala zarar verme suçu başkasının mülkiyetinde bulunan taşınır veya taşınmaz malın kısmen veya tamamen yıkılması, tahrip edilmesi, yok edilmesi, bozulması kullanılamaz hâle getirilmesi veya kirletilmesiyle oluşur. Bu bakımdan, söz konusu suç, seçimlik hareketli bir suçtur. Yıkma, yalnızca taşınmazlar için söz konusudur. Taşınmazın önceki kullanış biçimine uygun olarak bir daha kullanılamaz duruma getirilmesini ifade eder. Yok etme, suça konu şeyin maddî varlığını ortadan kaldırmaktır. Bozma, suça konu şeyin, amacına uygun olarak kullanılması olanağını ortadan kaldırmaktır. Kirletme, başkasının binasının duvarına yazı yazmak, resim yapmak, afiş ve ilân yapıştırmak şeklinde gerçekleştirilmektedir.
+Somut olayda; sanığın, hükümlü olarak kalmakta olduğu ceza infaz kurumundaki odanın eşyalarını kasten yakması şeklindeki eyleminin, mala zarar verme suçunu oluşturduğuna dair mahkemenin kabulünde bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın yerinde görülmeyen diğer temyiz itirazlarının reddine, ancak;
+1-28.06.2014 tarih ve 29044 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 6545 sayılı Kanun'un 65. maddesiyle 5237 sayılı TCK'nın 152/2-son maddesinde yapılan değişikliğe göre, mala zarar verme suçunun yakarak, yakıcı veya patlayıcı madde kullanılarak işlenmiş olması halinde artırım miktarının öngörüldüğü bölümde yer alan, “Verilecek ceza iki katına kadar artırılır” cümlesindeki “iki katına” ibaresinin çıkartılarak yerine “bir katına” ibaresinin eklenmiş olması karşısında ve mahkûmiyet kararındaki artırım oranı da dikkate alınarak, söz konusu kanun değişikliğine göre, bu durumun yeniden değerlendirilmesinde zorunluluk bulunması,
+2-6352 sayılı Kanun'un 100. maddesi ile 5271 sayılı CMK'nın 324. maddesinin 4. fıkrasına eklenen “Devlete ait yargılama giderlerinin 21.07.1953 tarihli ve 6183 sayılı Amme Alacaklarının Tahsil Usulü Hakkında Kanun'un 106. maddesindeki terkin edilmesi gereken tutarlardan (20,00 TL dahil) az olması halinde, bu giderin Devlet Hazinesine yüklenmesine karar verilir” şeklindeki hüküm dikkate alınmadan, toplam 13,45 TL yargılama giderinin sanıktan tahsiline karar verilmesi,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün bu nedenlerle, 5320 sayılı Kanun'un 8/1. maddesine istinaden uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, 15.06.2015 tarihinde oybirliğiyle karar verildi.
