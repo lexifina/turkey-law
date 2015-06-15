@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2014/15614 E. , 2015/10815 K.
+
+"İçtihat Metni"Mahkemesi : Sulh Ceza Mahkemesi
+Suç : Trafik güvenliğini tehlikeye sokma
+Hüküm : TCK'nın 179/3-2, 62/1, 53/1. maddeleri gereğince mahkumiyet
+
+Trafik güvenliğini tehlikeye sokma suçundan sanığın mahkumiyetine ilişkin hüküm, mahalli Cumhuriyet savcısı tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanığın idaresindeki otomobil ile metro çalışması nedeniyle trafik işaret ve levhaları yerleştirilerek tek yönlü olarak trafiğe açılan caddeye ters yönden girerek seyrine devam ettiği sırada istikametine göre sağındaki sokaktan çıkarak kendi istikametine seyretmek isteyen sürücü T.. S.. idaresindeki otomobile çarptığı olayda, sanığın tek yönlü olduğunu bildiği yola ters yönden girerek seyrine devam edip kişilerin hayat, sağlık ve malvarlığı açısından tehlikeli olacak şekilde araç kullanması nedeni ile yüklenen suçun unsurları oluştuğundan mahkemenin kabulünde isabetsizlik bulunmamakla, tebliğnamedeki bozma düşüncesine iştirak edilmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre; mahalli Cumhuriyet savcısının sübuta ilişkin temyiz itirazlarının reddine, ancak;
+Meydana gelen olayda sanığın alkollü olduğuna ilişkin iddia ve tespit bulunmadığından sanığın eyleminin TCK'nın 179/2. maddesinde tanımlanan trafik güvenliğini tehlikeye sokma suçunu oluşturduğu ve mahkemenin kabulü de bu yönde olduğu halde, temel cezanın tayini sırasında, sanığın alkollü olduğu da belirtilerek uygulama yeri bulunmayan TCK'nın 179/3. maddesine de yer verilmesi,
+Kanuna aykırı olup, hükmün bu nedenle 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK’un 321. maddesi gereğince BOZULMASINA, ancak yeniden yargılamayı gerektirmeyen bu hususta aynı Kanunun 322. maddesi uyarınca karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden; hükmün 1. paragrafında bulunan “ile alkol oranı” ve “ 179/3 delaleti ile ” ibarelerinin çıkartılması suretiyle sair yönleri usul ve kanuna uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 15/06/2015 tarihinde oybirliğiyle karar verildi.
