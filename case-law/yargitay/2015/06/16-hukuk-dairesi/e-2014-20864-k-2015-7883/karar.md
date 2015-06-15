@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2014/20864 E. , 2015/7883 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı; inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında .../... Mahalle çalışma alanında bulunan 181 ada 52 parsel sayılı 1.713,91 metrekare yüzölçümündeki taşınmaz, vergi kaydı, taksim ve kazandırıcı zamanaşımı zilyetliği nedeni ile ... adına tespit edilmiş ve 05.12.1994 tarihinde hükmen tapuya tescil edilmiştir. Davacı ... 25.07.2013 tarihli dava dilekçesi ile, kendisine ait 181 ada 48 parsel sayılı taşınmazın yüzölçümünde eksiklik olduğu, bu eksikliğin davalıya ait 181 ada 52 parsel sayılı taşınmazdan kaynaklandığı iddiasına dayanarak dava açmıştır. Mahkemece yapılan yargılama sonunda davanın hak düşürücü süre nedeni ile reddine karar verilmiş; hüküm, davacı ... tarafından temyiz edilmiştir.
+Dosya içeriğine, toplanan delillere, kararda yazılı gerektirici nedenlere ve kadastro tespitinin kesinleştiği tarih ile dava tarihi arasında 3402 sayılı Kadastro Kanunu'nun 12/3. maddesinde yazılı 10 yıllık hak düşürücü süre geçmiş bulunduğuna göre, yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı bakiye temyiz karar harcının temyiz eden davacıdan alınmasına, 15.06.2015 gününde oybirliğiyle karar verildi.
