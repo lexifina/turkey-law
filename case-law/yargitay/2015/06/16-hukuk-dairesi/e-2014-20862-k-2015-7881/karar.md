@@ -1,0 +1,8 @@
+16. Hukuk Dairesi 2014/20862 E. , 2015/7881 K.
+
+"İçtihat Metni"MAHKEMESİ :SULH HUKUK MAHKEMESİ
+DAVA TÜRÜ : KULLANIM KADASTROSU
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kullanım kadastrosu sırasında ... Köyü çalışma alanında bulunan 3682 ve 3693 parsel sayılı 6.489,90 ve 7.670,20 metrekare yüzölçümündeki taşınmazlar, kadastro tutanağının beyanlar hanesine, 6831 sayılı Yasa'nın 2/B maddesi uyarınca orman sınırları dışına çıkarıldığı ve ...Ağa varislerinin fiili kullanımında bulunduğu şerhi yazılarak tarla vasfıyla ... adına tespit edilmiştir. Davacı ..., müşterek murislerinin isminin “...” olmasına rağmen beyanlar hanesinde “...Ağa” olarak yazıldığı iddiasına dayanarak dava açmıştır. Mahkemece yapılan yargılama sonunda davanın kabulüne, çekişmeli taşınmazın tarla vasfıyla adına tapuya tesciline, tapu kaydının beyanlar hanesine, taşınmazın 6831 sayılı Yasanın 2/B maddesi uyarınca orman sınırları dışına çıkarıldığı ve ...Dursun varıslerinin fiili kullanımında bulunduğu şerhinin yazılmasına karar verilmiş daha sonra mahkemece verilen karar tavzih edilerek “...” ibaresi “...” olarak düzeltilmiş; hüküm, davalı vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 27,70 TL temyiz karar harcının temyiz eden taraftan alınmasına, 15.06.2015 gününde oybirliği ile karar verildi.
