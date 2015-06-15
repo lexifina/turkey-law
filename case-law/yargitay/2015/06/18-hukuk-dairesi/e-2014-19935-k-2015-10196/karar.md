@@ -1,0 +1,11 @@
+(Kapatılan) 18. Hukuk Dairesi 2014/19935 E. , 2015/10196 K.
+
+"İçtihat Metni"Davacı ... Konakları Site Yönetimi ile davalı ... İnşaat Ltd. Şti. aralarındaki ortak gider alacağının tahsili davasına dair ... ... 13. Sulh Hukuk Mahkemesinden verilen 24.09.2013 günlü ve 2009/376-2013/882 sayılı hükmün onanması hakkında Dairece verilen 12.06.2014 günlü ve 2014/5417-2014/10474 sayılı ilama karşı davacı vekili tarafından karar düzeltme isteminde bulunulmuştur.
+Bu isteğin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+Davacı vekilinin karar düzeltme istemi üzerine dosya ve eklerinin yeniden incelenmesi sonuncunda, mahkeme kararının aşağıda açıklanan hususta düzeltilerek onanması gerekirken onandığı bu kez yapılan incelemeden anlaşıldığından, davalı vekilinin karar düzeltme isteminin kabulüne, Dairemizin 12.06.2014 gün ve 2014/5417 Esas-2014/10474 Karar sayılı onama kararının kaldırılmasına karar verildikten sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü;
+Dosyadaki yazılara, kararın dayandığı kanıtlarla yasal gerektirici nedenlere ve özellikle kanıtların takdirinde bir isabetsizlik görülmemesine göre sair temyiz itirazları yerinde değildir.
+Ancak;
+Dava dilekçesinde, davalının Mayıs 2009 tarihi itibariyle avans borcu olduğu belirtilerek fazlaya dair hakları saklı tutularak alacağın şimdilik 2.000,00 TL'lik kısmının aylık %5 gecikme faiziyle birlikte tahsili istenmiş, yargılama aşamasında alacağın tamamı için dava tarihinden itibaren aylık %5 gecikme faiziyle tahsili için davanın ıslah edildiği anlaşıldığından, alacağın tamamı için dava tarihinden itibaren aylık %5 gecikme tazminatı ile birlikte davalıdan alınmasına karar verilmesi gerekirken, ıslah edilen kısım için ıslah tarihinden itibaren geçikme tazminatına hükmedilmiş olması doğru görülmemiş ise de, bu yanılgının giderilmesi yeniden yargılama yapılmasını gerektirmediğinden gerekçeli kararın ikinci paragrafındaki "kalan 15.497,00 TL ye ıslah tarihi olan 14.02.2013 tarihinden itibaren" sözleri çıkarılmak ve "2.000,00 TL" yerine "17.497,00 TL" yazılmak suretiyle 6100 sayılı HMK.ya 6217 sayılı Kanunla eklenen Geçici 3. madde gözetilerek HUMK.nun 438. maddesi uyarınca hükmün düzeltilmesine ve düzeltilmiş bu şekli ile ONANMASINA, 15.06.2015 gününde oybirliğiyle karar verildi.
