@@ -1,0 +1,15 @@
+5. Hukuk Dairesi 2015/2268 E. , 2015/13669 K.
+
+"İçtihat Metni"MAHKEMESİ : Şavşat Asliye Hukuk Mahkemesi
+TARİHİ : 26/09/2014
+NUMARASI : 2013/639-2014/266
+
+Taraflar arasındaki 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun l0.maddesine dayanan kamulaştırma konusu irtifak hakkı bedelinin tespiti ve bu hakkın davacı idare adına tescili davasından dolayı yapılan yargılama sonunda: Davanın kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca incelenmesi, davacı idare vekilince verilen dilekçe ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü.
+- K A R A R -
+Dava, 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun l0.maddesine dayanan kamulaştırma konusu irtifak hakkı bedelinin tespiti ve bu hakkın davacı idare adına tescili istemine ilişkindir.
+Mahkemece davanın kabulüne karar verilmiş; hüküm, davacı idare vekilince temyiz edilmiştir.
+Arazi niteliğindeki taşınmaza net geliri esas alınarak değer biçilmesinde, taşınmazın niteliği, tamamının yüzölçümü, geometrik durumu ve enerji nakil hattı güzergahı dikkate alınarak değer düşüklüğü oranı belirtilmek suretiyle irtifak hakkı karşılığının tespit edilmesinde ve tespit edilen bedelin bloke ettirilerek hükmün kesinleşmesi beklenmeden davalı tarafa ödenmesine karar verilmesinde bir isabetsizlik görülmemiştir. Ancak;
+Fark kamulaştırma bedeline faiz uygulanması gerekirken, infazda tereddüt oluşturacak şekilde kamulaştırma bedeline faiz uygulanması,
+Doğru değil ise de; bu yanılgının giderilmesi yeniden yargılama yapılmasını gerektirmediğinden,
+Gerekçeli kararın hüküm fıkrasının 8 numaralı bendinde yer alan (tespit edilen) ibaresinin çıkartılmasına, yerine (fark) ibaresinin yazılmasına,
+Hükmün böylece DÜZELTİLEREK ONANMASINA, peşin alınan temyiz harcının istenildiğinde iadesine ve temyize başvurma harcının Hazineye irad kaydedilmesine, 15.06.2015 gününde oybirliğiyle karar verildi.
