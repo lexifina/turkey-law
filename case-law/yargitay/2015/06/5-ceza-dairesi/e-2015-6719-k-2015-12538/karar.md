@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2015/6719 E. , 2015/12538 K.
+
+"İçtihat Metni"Tebliğname No : 5 - 2015/109971
+
+Uyuşturucu veya uyarıcı madde ticareti yapma veya sağlama suçundan sanık K.. Y..'ın yapılan yargılanması sırasında; Malatya 1. Ağır Ceza Mahkemesiyle Sivas 1. Ağır Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, Sivas 1. Ağır Ceza Mahkemesince birleştirme uyuşmazlığının çözümünden önce kamu davasının karara bağlanmış olmasına ve dosyanın onaylı örneğinin getirtilmesi olanağına göre; bu aşamada davaların birlikte yürütülmesinde zaruret görülmediğinden, Sivas 1. Ağır Ceza Mahkemesinin 2014/113 Esas sayılı dava dosyası ile Malatya 1. Ağır Ceza Mahkemesinin 2014/184 Esas sayılı dava dosyalarının BİRLEŞTİRİLMESİNE YER OLMADIĞINA, davaların ayrı ayrı yürütülmesine, Malatya 1. Ağır Ceza Mahkemesinin 06/11/2014 tarih ve 2014/184 Esas, 2014/269 sayılı BİRLEŞTİRME KARARININ KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 15/06/2015 tarihinde oybirliğiyle karar verildi.
