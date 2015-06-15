@@ -1,0 +1,9 @@
+12. Hukuk Dairesi 2015/6582 E. , 2015/16498 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki borçlu tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+Sair temyiz itirazları yerinde değil ise de;
+Alacaklı .... tarafından, borçlu ... aleyhine başlatılan ilamsız takipte borçlu tarafça yetkiye ve borca kısmi itirazda bulunulması üzerine dosyanın gönderildiği yetkili ... İcra Dairesince çıkarılan ödeme emrine karşı borçlu tarafça bu kez borcun tamamına itiraz edildiği, alacaklı tarafça yetkisiz icra dairesinde borcun kısmen kabul edilmesi nedeni ile haciz talebinde bulunulduğu ancak; icra müdürlüğünce takibin durdurulduğu gerekçesi ile talebin reddedildiği, alacaklı vekilinin icra müdürünün haciz talebinin reddi kararını şikayet ettiği mahkemece şikayetin kabul edilerek memurluk işleminin kaldırıldığı görülmektedir.
+Somut olayda alacaklı tarafça başlatılan ilamsız takipte borçlu yetki itirazında bulunmuş, dosya yetkili icra dairesine gönderilmiştir. Yetkili icra dairesinden borçluya gönderilen ödeme emri borçluya yeniden itiraz hakkı verir. Borçlu tarafından, yetkili icra dairesinden gönderilen ödeme emrine ilişkin borcun tamamına itiraz edildiğinden yetkili icra dairesince takibin durudurulması usule uygundur. Mahkemece şikayetin reddine karar verilmesi gerekirken kabulü yönünde hüküm tesisi isabetsizdir.
+SONUÇ :Borçlunun temyiz itirazlarının kısmen kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK'nun 428. maddeleri uyarınca (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 15.06.2015 gününde oybirliğiyle karar verildi.
