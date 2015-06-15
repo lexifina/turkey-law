@@ -1,0 +1,21 @@
+3. Hukuk Dairesi 2014/15052 E. , 2015/10969 K.
+
+"İçtihat Metni"MAHKEMESİ : DİYARBAKIR 4. ASLİYE HUKUK MAHKEMESİ
+TARİHİ : 31/03/2014
+NUMARASI : 2011/259-2014/462
+
+Taraflar arasındaki menfi tespit davasının mahkemece yapılan yargılaması sonucunda, davanın kısmen kabulüne yönelik olarak verilen hükmün, süresi içinde davalı tarafından temyiz edilmesi üzerine; temyiz dilekçesinin kabulüne karar verildikten sonra, dosya içerisindeki kağıtlar okunup gereği düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+Davacı vekili; müvekkilinin petrol istasyonu işlettiğini, müvekkili hakkında 22.07.2010 tarihli Kaçak Elektrik Tespit Tutanağı düzenlendiğini ve bu tutanağa istinaden 34.246,40 TL kaçak elektrik faturası ile 92.348,10 TL 'lik ek tahakkuk yapıldığını, kaçak elektrik kullanımı olmadığını ileri sürerek, müvekkilinin tahakkuk eden toplam 126.594,50 TL kaçak elektrik bedelinden dolayı borçlu olmadığının tespitine karar verilmesini talep ve dava etmiştir.
+Davalı vekili; davacının iş yerinde yapılan kontrollerde petrol tesisinin tamamının termik manyetik şalter ile kumanda edilerek kaçak elektrik kullanıldığının tespit edildiği belirterek, davanın reddini savunmuştur.
+Mahkemece, davanın kısmen kabul kısmen reddi ile, 22.07.2010 tarihli kaçak elektrik tüketim tahakkuk faturası ile kaçak ek tahakkuk faturası nedeniyle davacının davalıya 114.458,41 TL borçlu olmadığının tespitine, 12.135,59 TL fazlaya ilişkin talebin reddine karar verilmiş, hüküm davalı vekili tarafından temyiz edilmiştir.
+4628 sayılı Elektrik Piyasası Kanuna dayanılarak hazırlanan ve 25 Eylül 2002 günlü resmi gazetede yayınlanarak, 1.3.2003 tarihinde yürürlüğe giren, Elektrik Piyasası Müşteri Hizmetleri Yönetmeliğinin 13. maddesi hükmünde; gerçek veya tüzel kişiler tarafından, sayaca müdahale edilerek mevzuata aykırı bir şekilde tüketilmesi, kaçak elektrik enerjisi tüketimi olarak kabul edilmiş; 15. madde hükmünde de, kaçak ve usulsüz elektrik enerjisi kullanımına ilişkin tespit, süre, tüketim miktarı hesaplama, tahakkuk, ödeme yöntemleri ile diğer usul ve esasların dağıtım lisansı sahibi tüzel kişiler tarafından belirlenerek Kuruma sunulacağı ve kurul onayı ile uygulamaya konulacağı açıklanmıştır.
+
+Elektrik Piyasası Müşteri Hizmetleri Yönetmeliği’nin uygulanmasına ilişkin usul ve esasları düzenlemek üzere; Enerji Piyasası Düzenleme Kurumu tarafından, 1 Ocak 2006 tarihinden itibaren geçerli olmak üzere, dağıtım lisansı sahibi tüzel kişiler tarafından uygulanacak “Kaçak ve Usulsüz Elektrik Enerjisi Kullanılması Durumunda Yapılacak İşlemlere İlişkin Usul ve Esaslar” hakkında 622 sayılı karar alınmıştır.
+Somut olayda; davacının 9786 nolu ticari abone olduğu, petrol istasyonu işlettiği, davacı hakkında düzenlenen 10.06.2010 tarihli Kaçak Elektrik Tespit Tutanağı ile, abonenin sayaca girmeden termik manyetik şalterin çıkışından ayrı bir hat alarak petrol tesisisin tamamını, başka bir termik şarter ile kumanda ederek kaçak elektrik kullandığı tespit edilmiş olup, tutanakta kurulu gücün 100 kwh olduğu belirtilmiştir.
+Hükme esas alınan 02.01.2014 tarihli Bilirkişi Raporunda; abonelik sözleşmesinde kurulu gücün 19 kwh olarak yazması nedeniyle, kaçak kullanım bedeli hesaplanırken 19 kwh dikkate alınmış, kaçak kullanım bedelinin 12.136,09 TL olduğu, 114.458,41 TL açısından davanın yerinde olduğu belirtilmiştir.
+Kaçak elektrik tespit tutanağı aksi sabit oluncaya kadar geçerli olan resmi belgelerden olup, aksi de ispat edilmedikçe, doğru olduğunun kabulü gerekir.
+Hal böyle olunca; mahkemece, önceki bilirkişiler dışında oluşturulacak üç kişilik uzman bilirkişi kuruluna verilerek talep edilen kaçak elektrik bedelinin kaçak elektrik tespit tutanağında belirtilen 100 kwh kurulu güç üzerinden, yönetmelik ve kurul kararlarında açıklanan yöntemle hesaplanması konusunda denetime elverişli rapor alınması gerekirken, yetersiz bilirkişi raporu doğrultusunda yazılı şekilde hüküm tesisi usul ve yasaya uygun görülmemiş olup, bu husus bozmayı gerektirmiştir.
+SONUÇ: Yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA ve peşin alınan temyiz harcının istek halinde temyiz edene iadesine, 15.06.2015 tarihinde oybirliğiyle karar verildi.
