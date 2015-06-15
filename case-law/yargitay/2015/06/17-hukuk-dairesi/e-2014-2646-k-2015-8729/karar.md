@@ -1,0 +1,15 @@
+17. Hukuk Dairesi 2014/2646 E. , 2015/8729 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın kabulüne dair verilen hükmün süresi içinde davacılar vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+- K A R A R -
+
+Davacılar vekili, davalılar desteği ...'ın sürücüsü olduğu araç ile davalıya trafik sigortalı aracın çarpışması sonucu desteğin vefat ettiğini, kazanın meydana gelmesinde davalıya sigortalı araç sürücüsünün kusurlu olduğunu belirterek ıslahla birlikte davacılar için toplam 70.557,56 TL destekten yoksun kalma tazminatının temerrüt tarihi olan 03/01/2011 tarihinden itibaren işleyecek avans faizi ile birlikte davalıdan tahsiline karar verilmesini talep etmiştir.
+Davalı vekili, davanın reddini savunmuştur.
+Mahkemece, toplanan deliller ve benimsenen bilirkişi raporuna göre; davanın kabulü ile davacılar için toplam 70.557,76 TL destekten yoksun kalma tazminatının davalıdan tahsiline, tazminatın 500,00 TL'sine dava tarihinden, 70.057,76 TL'sine ıslah tarihinden itibaren yasal faiz yürütülmesine karar verilmiş; hüküm, davacılar vekili tarafından temyiz edilmiştir.
+Dava, trafik kazasından kaynaklanan destekten yoksun kalma tazminatı istemine ilişkindir.
+Davalı sigorta şirketi kazaya neden olan aracın trafik sigortacısıdır. 2918 sayılı KTK.nun 99/1. maddesi ile Zorunlu Mali Sorumluluk Sigorta Poliçesi Genel Şartları`nın
+
+B.2. maddesi uyarınca rizikonun, bilgi ve belgeleri ile birlikte sigortacıya ihbar edildiği tarihten itibaren 8 iş günü içinde sigortanın tazminatı ödeme yükümlülüğü bulunmakta, bu sürenin sonunda ödememe halinde temerrüt gerçekleşmektedir. Zarar gören, gerek kısmi davaya, gerekse sonradan açtığı ek davaya veya ıslaha konu ettiği kısma ilişkin olarak temerrüt tarihinden itibaren faiz isteme hakkına sahiptir. Somut uyuşmazlıkta, davacılar vekili tarafından 02/08/2010 tarihli dilekçe ile davalı sigorta şirketine başvurularak müvekkillerinin destek yoksun kalma zararının karşılanması talep edilmiş, davalı sigorta şirketi tarafından davacılara 16/12/2010 tarihinde 84.858,00 TL ödeme yapılmıştır. Bu durumda mahkemece, taleple bağlı kalınarak hükmedilen tazminatın tamamı için 03/01/2011 tarihinden itibaren faiz yürütülmesine karar verilmesi gerekirken yazılı şekilde hüküm kurulması doğru olmayıp, bozma nedeni ise de; bu yanılgının giderilmesi yargılamanın tekrarını gerektirir nitelikte görülmediğinden, hükmün 6100 sayılı HMK'nun geçici 3/2 maddesi delaletiyle 1086 sayılı HUMK'nun 438/7 maddesi uyarınca hükmün düzeltilerek onanmasına karar vermek gerekmiştir.
+SONUÇ:Yukarıda açıklanan nedenlerle, davacılar vekilinin temyiz itirazlarının kabulü ile hüküm fıkrasının 1. bendindeki “dava tarihinden” ve “ıslah tarihinden” ibarelerinin hükümden çıkartılarak yerine “03/01/2011 tarihinden” ibaresinin yazılmasına ve hükmün bu şekli ile DÜZELTİLEREK ONANMASINA, peşin alınan harcın istek halinde temyiz eden davacılara geri verilmesine 15/06/2015 gününde oybirliği ile karar verildi.
