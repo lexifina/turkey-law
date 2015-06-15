@@ -1,0 +1,14 @@
+5. Hukuk Dairesi 2015/7901 E. , 2015/13491 K.
+
+"İçtihat Metni"MAHKEMESİ : İstanbul 8. Asliye Hukuk Mahkemesi
+TARİHİ : 09/12/2014
+NUMARASI : 2010/401-2014/502
+
+Taraflar arasındaki kamulaştırmasız el atılan taşınmaz bedelinin tahsili davasından dolayı yapılan yargılama sonunda: Davanın kısmen kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca incelenmesi, taraf vekillerince verilen dilekçeler ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+- K A R A R –
+Mahkemece uyulan bozma kararı gereğince inceleme ve işlem yapılarak hüküm kurulmuş; karar, taraf vekillerince temyiz edilmiştir.
+Bilirkişi incelemeleri yaptırılmıştır. Alınan raporlar ve yapılan inceleme hüküm kurmaya elverişli değildir. Şöyle ki;
+Arsa niteliğindeki taşınmaza değer biçilirken Kamulaştırma Kanununun 11/1-g kamulaştırma gününden önceki özel amacı olmayan, dava konusu taşınmaza yakın yerlerden, yakın tarihli ve benzer yüzölçümlü satışlar emsal alınıp, üstünlük oranlaması da yapılarak hesaplaması zorunlu olduğu halde, raporu hükme esas bilirkişi kurulunca dava konusu taşınmazdan farklı mahallelerde bulunan satışlar emsal alınmak suretiyle değer biçildiği gibi, dava konusu taşınmaz ile raporu hükme esas alınan bilirkişi kurulunca emsal olarak kabul edilen taşınmazların Arsa Metrekare Rayiç Bedeli Takdir Komisyonunca belirlenen emlak vergisine esas m² değerleri karşılaştırıldığında, dava konusu taşınmazın emsallerden daha değerli olduğu anlaşılmasına rağmen, bilirkişi kurulunca emsallerin dava konusu taşınmazdan daha değerli olduğu kabul edildiğinden rapor inandırıcı ve hüküm kurmaya elverişli değildir.
+Bu nedenle, taraflara dava konusu taşınmazın bulunduğu yerden, benzer yüzölçümlü ve yakın tarihli serbest satışları bildirmeleri için imkan tanınması, lüzumu halinde resen emsal celbi yoluna gidilmesi ve yeniden oluşturulacak bilirkişi kurulu ile keşif yapılarak rapor alınması ve emsallerin satışına ilişkin belgeler ilgili Tapu Müdürlüğünden, değerlendirme tarihi olan 2005 yılında dava konusu taşınmaz ile bilirkişi kurulunca emsal kabul edilecek taşınmazların, Arsa Metrekare Rayiç Bedeli Takdir Komisyonu tarafından belirlenen emlak vergisine esas m² değerleri de ilgili Belediye Başkanlığı Emlak Vergi Dairesinden istenip, dava konusu taşınmazın emsal taşınmazlara göre üstünlük oranı yönünden bilirkişi kurulu raporu da denetlenerek, sonucuna göre hüküm kurulması gerektiği gözetilmeden geçersiz bilirkişi raporuna göre karar verilmesi,
+Doğru görülmemiştir.
+Taraf vekillerinin temyiz itirazları yerinde olduğundan hükmün açıklanan nedenlerle H.U.M.K.nun 428. maddesi gereğince BOZULMASINA, taraflardan peşin alınan temyiz harcının istenildiğinde iadesine ve temyize başvurma harcının Hazineye irad kaydedilmesine, 15.06.2015 gününde oybirliğiyle karar verildi.
