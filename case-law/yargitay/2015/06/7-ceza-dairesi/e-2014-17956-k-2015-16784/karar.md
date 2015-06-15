@@ -1,0 +1,7 @@
+7. Ceza Dairesi 2014/17956 E. , 2015/16784 K.
+
+"İçtihat Metni"MAHKEMESİ : Asliye Ceza Mahkemesi
+SUÇ : 5015 sayılı Yasa'ya aykırılık
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Kaçağa konu eşyanın, gümrük kapısından veya sınırdan yurda sokulmak istenirken ya da hemen sonrasında veya bu eylemlerin kesintiye uğramadan devam sırasında yakalanması halinde, eylemin 5607 sayılı Kaçakçılıkla Mücadele Kanunu kapsamında kalacağı ve buna göre suç tarihinde sınırda yürütülen faaliyet sırasında İran sınırından Türkiye topraklarına yasa dışı geçiş yapan 4 kişilik atlı grup tespit edilmesi üzerine sanık ...'ın 4 adet at ve 2 jelikan içerisinde 100 litre kaçak akaryakıtla ele geçirilmesi karşısında, 5607 sayılı Kanun'un 3/1-ikinci cümlesinin uygulama alanı bulabileceği nazara alınarak, suçtan doğrudan zarar gören ve katılma hakkı bulunan Gümrük Müdürlüğü duruşmadan haberdar edilmeden yargılama sonlandırıldığı gibi adı geçen kuruma kararın tebliğ edilmediği anlaşıldığından, gıyabi kararın Gümrük Müdürlüğü'ne usulüne uygun olarak tebliğinden, temyiz edilmesi halinde temyiz dilekçesi eklendikten ve bu temyize ilişkin ek tebliğname de düzenlendikten sonra iadesi için dosyanın mahalline gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 15/06/2015 tarihinde oybirliğiyle karar verildi.
