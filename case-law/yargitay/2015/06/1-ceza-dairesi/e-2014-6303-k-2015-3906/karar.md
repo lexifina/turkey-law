@@ -1,0 +1,7 @@
+1. Ceza Dairesi 2014/6303 E. , 2015/3906 K.
+
+"İçtihat Metni"MAHKEMESİ : Ağır Ceza Mahkemesi
+SUÇ : Kasten öldürme
+
+Toplanan deliller karar yerinde incelenip, sanık ....'ın maktül .....'ü kasten öldürme suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suç vasfı tayin edilmiş, cezayı azaltıcı bir neden bulunmadığı takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre verilen hükümde düzeltme nedeni dışında bir isabetsizlik görülmemiş olduğundan, sanık müdafıinin, duruşmalı incelemede ve temyiz dilekçelerinde, eksik araştırmaya, tahrik hükümlerinin uygulanması gerektiğine, takdiri indirim uygulanmamasına yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle,
+Mükerrir sanık hakkında tekerrür hükümlerini düzenleyen 5237 sayılı TCK’nun 58. maddesinin uygulanması sırasında cezanın infazından sonra denetimli serbestlik tedbiri uygulanmasına karar verilmemesi yasaya aykırı ise de; bu aykırılık yeniden yargılamayı gerektirmediğinden hükmün tekerrüre ilişkin bölümüne "TCK.nun 58/6. maddesi uyarınca cezanın infazından sonra denetimli serbestlik tedbiri uygulanmasına" İbaresinin eklenmesine karar verilmek suretiyle CMUK’nun 322. maddesindeki yetkiye dayanılarak DÜZELTİLEN ve re'sen de temyize tabi hükmün, tebliğnamedeki düşünceye uygun olarak (ONANMASINA), 16/06/2015 gününde oybirliği ile karar verildi....in huzurunda ve duruşmada savunmasını yapmış bulunan sanık .... müdafii Avukat ......'ın yokluğunda 18/06/2015 gününde usulen ve açık olarak anlatıldı.
