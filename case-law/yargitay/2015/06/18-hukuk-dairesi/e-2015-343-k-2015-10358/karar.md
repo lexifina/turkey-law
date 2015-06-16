@@ -1,0 +1,17 @@
+(Kapatılan) 18. Hukuk Dairesi 2015/343 E. , 2015/10358 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Dava dilekçesinde, kamulaştırmasız el atma nedenine dayalı tazminat istenilmiştir. Mahkemece davanın kısmen kabulüne karar verilmiş, hükmün temyiz incelemesi taraf vekillerince, incelemenin duruşmalı olarak yapılması ise davacı vekili tarafından yasal süresi içinde verilen temyiz dilekçesi ile istenilmekle taraflara yapılan tebligat üzerine duruşma için tayin olunan günde temyiz edenlerden davacı vekili Av.... geldi. Davalı adına gelen olmadı. Gelen vekilin sözlü açıklaması dinlendikten sonra dosyadaki bütün kağıtlar okunarak, tetkik hakiminin açıklamaları dinlenip, gereği düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+1-Dava konusu taşınmaza ne zaman el atıldığının (gün-ay-yıl olarak) taraflardan,
+2-El atma tarihi tespit edildikten sonra, el atma tarihinin 09.10.1956- 04.11.1983 tarihleri arasında olduğunun belirlenmesi halinde o tarih itibariyle, 04.11.1983 tarihinden sonra el atıldığının anlaşılması halinde ise, dava tarihi itibariyle imar planı içinde olup olmadığının, imar planı içinde ise ilk olarak imara alınış tarihi, ölçeği ve türü (nazım-uygulama), bu tarih itibariyle belediye veya mücavir alan sınırları içinde olup olmadığının, taşınmaz belediye nazım imar planı içinde ise Yargıtay İçtihadı Birleştirme Büyük Genel Kurulu'nun 17.04.1998 gün ve 1996/3-1998/1 sayılı kararı uyarınca (nazım imar planı içinde bulunan ancak, belediye hizmetlerinden yararlanmayan ve meskûn yerler arasında yer almayan bir taşınmazın arsa olarak değerlendirilebilmesi için) bu plan içine alındığı tarih ve plandaki konumu, hangi amaçla plan kapsamına alındığı, belediye ve diğer altyapı hizmetlerinden, (yol, su, elektrik, çöp toplama, kanalizasyon, aydınlatma gibi) yararlanma durumunun, etrafının meskûn bulunup bulunmadığının, yerleşim merkezine uzaklığının, beldenin gelişme yönünde olup olmadığının ilgili belediye başkanlığından,
+3-Dava konusu taşınmaz ile somut emsal alınarak incelenen ... Mahallesi ... ada ... parsel sayılı taşınmazın bulundukları cadde veya sokak itibariyle belirlenen 2013 yılı emlak vergisine esas asgari m² değerlerinin belediye başkanlığından,
+4-Dava konusu taşınmaza emsal alınarak incelenen ... Mahallesi ... ada ... parsel sayılı taşınmazın 26.01.2007 tarihli (alıcısı, satıcısı, satış bedeli ve miktarını gösteren) tapu kaydı ile akit tablosunun tapu müdürlüğünden,
+5-Dava konusu taşınmazın ile emsal taşınmazın ilk tesisinden itibaren tedavülleriyle birlikte tüm tapu kayıtlarının tapu müdürlüğünden,
+6-Bilirkişi kurulunca somut emsal olarak incelenen ... Mahallesi ... ada ... parsel sayılı taşınmazın değerlendirmeye esas alınan satış tarihi ve dava konusu taşınmazın 11.10.2013 olan değerlendirme tarihi itibariyle imar düzenlemesi sonucu oluşmuş imar parseli olup olmadıklarının, imar parseli iseler düzenleme ortaklık payının düşülüp düşülmediğinin, düşülmüş ise oranının belediye başkanlığı imar ve tapu müdürlüklerinden,
+7-Davacının dava açılmadan önce 2942 sayılı Kamulaştırma Kanununa eklenen Geçici 6. madde öngörülen uzlaşma yoluna gitmek üzere başvuruda bulunup bulunmadığının ilgili idarede,
+8-... 3 Asliye Hukuk Mahkemesinin 2009/508 Esas sayılı dosyasının mahkemesinden
+Getirtilip dosyaya konulmasından sonra temyiz incelemesi yapılmak üzere iadesi için dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 16.06.2015 gününde oybirliğiyle karar verildi.
