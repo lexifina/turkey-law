@@ -1,0 +1,11 @@
+12. Hukuk Dairesi 2015/13233 E. , 2015/16756 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki alacaklı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+Sair temyiz itirazları yerinde değil ise de;
+Borçlu tarafından, hakkında başlatılan genel haciz yolu ile ilamsız takipte haczedilen taşınmaz hakkında, İİK'nun 82. maddesinin 1. fıkrasının 12. bendi kapsamında haczin kaldırılması istemiyle icra mahkemesine başvurulduğu, mahkemece şikayetin kabulüne karar verildiği görülmektedir.
+Borçlunun daha önce ipotek ettiği taşınmazı hakkında sonradan haczedilmezlik şikayetinde bulunabilmesi için ipoteğin mesken kredisi, esnaf kredisi, zirai kredi gibi zorunlu olarak kurulmuş ipoteklerden olması gerekir. Zira zorunlu olarak kurulan ipoteğin meskeniyet şikayetine engel teşkil etmeyeceği ilkesi, bu ipoteğin sosyal amaçlı olarak verilen kredinin teminatını oluşturmasından kaynaklanmaktadır. Bunun dışında, borçlunun serbest iradesi ile kurduğu ipotekler, adı geçenin daha sonra bu yerle ilgili olarak meskeniyet iddiasında bulunmasını engeller. Ancak, haciz tarihi itibariyle ipotek konusu borcun ödenmiş olması halinde, ipotekle yükümlü bulunmayan taşınmaz hakkında meskeniyet şikayetinde bulunulabilir.
+Somut olayda, ... ... ilçesi ... ada,... parsel, ... nolu bağımsız bölüm üzerinde haciz tarihinden önce 26.01.2012 tarihli .... lehine tesis edilmiş ipoteğin mevcut olduğu görülmektedir.
+O halde mahkemece, lehine ipotek şerhi olan bankadan ipoteğin mahiyeti, verilme nedeni sorularak ve tapudan ipotek akit tablosu getirtilerek zorunlu ipotek olup olmadığı, zorunlu ipotek değil ise haciz tarihinden önce ipoteğe konu borcun ödenip ödenmediği tespit edilerek, oluşacak sonuca göre karar verilmesi gerekirken, eksik inceleme ile yazılı şekilde hüküm tesisi isabetsizdir.
+SONUÇ :Alacaklının temyiz itirazlarının kısmen kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK'nun 428. maddeleri uyarınca (BOZULMASINA), ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 16.06.2015 gününde oybirliğiyle karar verildi.
