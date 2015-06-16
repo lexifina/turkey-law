@@ -1,0 +1,12 @@
+11. Hukuk Dairesi 2015/1983 E. , 2015/8349 K.
+
+"İçtihat Metni"MAHKEMESİ : İSTANBUL 7. ASLİYE TİCARET MAHKEMESİ
+TARİHİ : 04/02/2014
+NUMARASI : 2013/185-2014/9
+
+Taraflar arasında görülen davada İstanbul 7. Asliye Ticaret Mahkemesi’nce verilen 04/02/2014 gün ve 2013/185-2014/9 sayılı kararı onayan Daire’nin 04/11/2014 gün ve 2014/8173-2014/16828 sayılı kararı aleyhinde davacı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği görüşülüp düşünüldü:
+Davacı vekili, borsa yatırılması olan müvekkilinin davalı şirketin hisselerinden satın aldığını, şirketin bir adet hisse değerinin 2 yılda 430,00 TL'den 29.00 TL'ye düştüğünü, davalıların yönetim kurullarının kötüniyetli haksız kazanç aktarımları ve menfaat teminleri nedeniyle bu sonucun ortaya çıktığını ayrıca yapılan resmi açıklamalarla yatırımcıların aldatıldığını ve hisselerle ilgili karar verme yetkilerinin tesir altına alındığını, hisse satışı ve sermaye artırımı konusunda usulsüzlükler yapıldığını, 6102 sayılı TTK'nın 371/5. maddesine göre temsile veya yönetime yetkili olanların, görevlerini yaptıkları sırada işledikleri haksız fiillerden şirketin sorumlu olduğu, davalı derneğin de şirketin hakim ortağı olduğunu, yönetim kurulunu seçecek güçte bulunduğunu, müvekkilini zarara uğratan fiillerin bir kısmının dernek eliyle meydana geldiğini ileri sürerek, gerçek zarar ve tazminat tutarı belirlenerek şimdilik 5.000,00 TL'nin faiziyle birlikte davalılardan müştereken ve müteselsilen tahsilini talep ve dava etmiştir.
+Davalı vekili, davanın reddini savunmuştur.
+Mahkemece davanın reddine karar verilmiş, taraf vekillerince temyiz edilen karar, Dairemizce onanmıştır.
+Yargıtay ilamında benimsenen gerektirici sebeplere göre, davacı vekilinin HUMK’nın 440. maddesinde sayılan hallerden hiçbirini ihtiva etmeyen karar düzeltme isteğinin reddi gerekir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacı vekilinin karar düzeltme isteğinin HUMK’nın 442. maddesi gereğince REDDİNE, alınması gereken 57,60 TL karar düzeltme harcı peşin ödenmiş olduğundan yeniden alınmasına yer olmadığına, 3506 sayılı Yasa ile değiştirilen HUMK'nın 442/3. maddesi hükmü uyarınca, takdiren 251,00 TL para cezasının karar düzeltilmesini isteyenden alınarak Hazine’ye gelir kaydedilmesine, 16/06/2015 tarihinde oybirliğiyle karar verildi.
