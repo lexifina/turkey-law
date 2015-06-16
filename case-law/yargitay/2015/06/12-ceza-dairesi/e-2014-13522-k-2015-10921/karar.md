@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2014/13522 E. , 2015/10921 K.
+
+"İçtihat Metni"Mahkemesi:Sulh Ceza Mahkemesi
+Suç : Trafik güvenliğini tehlikeye sokma
+Hüküm : CMK'nın 231/11. maddesi uyarınca açıklanan TCK'nın 179/3-2, 62/1 maddeleri gereğince mahkûmiyet,
+
+Trafik güvenliğini tehlikeye sokma suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Trafik güvenliğini tehlikeye sokma suçundan sanık hakkında yapılan yargılama sonucunda, Türk Ceza Kanunu'nun 179/3 maddesi gereğince 25 gün hapis cezası ile cezalandırılmasına, 5271 sayılı Ceza Muhakemesi Kanunu'nun 231/5. maddesi gereğince sanık hakkındaki hükmün açıklanmasının geri bırakılmasına, aynı maddenin 8. fıkrası uyarınca 5 yıllık denetim süresine tâbi tutulmasına dair .. Sulh Ceza Mahkemesinin 03/02/2011 tarih, 2010/674 Esas, 2011/45 karar sayılı ilamını müteakip sanığın deneme süresi içerisinde kasıtlı bir suç işlemesi nedeniyle duruşma açılarak hükmün 5271 sayılı Ceza Muhakemesi Kanunu'nun 231/11. maddesi gereğince açıklanmasına dair aynı Mahkemenin 16.01.2014 tarihli ve 2010/674- 2011/45 sayılı ek kararını kapsayan dosya incelendi.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre sanığın, sair temyiz itirazlarının reddine, ancak;
+Türk Ceza Kanunu'nun 50/3. bendinde yer alan "Daha önce hapis cezasına mahkûm edilmemiş olmak koşuluyla, mahkûm olunan otuz gün ve daha az süreli hapis cezası ile fiili işlediği tarihte onsekiz yaşını doldurmamış veya altmışbeş yaşını bitirmiş bulunanların mahkûm edildiği bir yıl veya daha az süreli hapis cezası, birinci fıkrada yazılı seçenek yaptırımlardan birine çevrilir." şeklindeki düzenleme karşısında, daha önce hapis cezasına mahkûm edilmemiş bulunan sanık hakkında tayin olunan 25 gün kısa süreli hapis cezasının 50/1. maddede öngörülen seçenek yaptırımlardan birine çevrilmesinde zorunluluk olduğunun gözetilmemesi,
+Kanuna aykırı olup, sanığın temyiz itirazları bu nedenlerle yerinde görüldüğünden hükmün 5320 sayılı Kanunun 8.maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince isteme aykırı olarak BOZULMASINA, 16.06.2015 tarihinde oybirliğiyle karar verildi.
