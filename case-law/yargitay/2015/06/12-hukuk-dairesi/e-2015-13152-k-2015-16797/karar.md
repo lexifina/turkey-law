@@ -1,0 +1,10 @@
+12. Hukuk Dairesi 2015/13152 E. , 2015/16797 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi (İcra Hukuk)
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki alacaklı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Sair temyiz itirazları yerinde değil ise de,
+Hâkim, HMK'nun 266. maddesi uyarınca, ancak çözümü hukuk dışında, özel veya teknik bilgiyi gerektiren hâllerde, bilirkişi incelemesi yaptırabilir. Hâkimlik mesleğinin gerektirdiği genel ve hukuki bilgiyle çözümlenmesi mümkün olan konularda ise bilirkişiye başvuramaz.
+Somut olayda, takibin iptalinin gerekip gerekmediği hususu, hâkimlik mesleğinin gerektirdiği genel ve hukuki bilgiyle çözümlenmesi mümkün olan konulardan olup bu hususta bilirkişi incelemesi yaptırılmış olması doğru görülmemiştir.
+Öte yandan, borçlu hakkında ipoteğin paraya çevrilmesi yolu ile ilamlı takip başlatılmış olup, İİK'nun 150/ı maddesine göre yapılan ipoteğin paraya çevrilmesi yoluyla ilamlı takipte kötü niyet tazminatı verileceğine ilişkin bir yasal düzenleme bulunmadığı halde, mahkemece istemi kabul edilen borçlu lehine tazminata hükmedilmesi isabetsiz olup, kararın bu nedenle bozulması gerekir ise de, anılan yanlışlığın giderilmesi yeniden yargılama yapılmasını gerektirmediğinden kararın düzeltilerek onanması yoluna gidilmiştir.
+SONUÇ : Alacaklının temyiz itirazlarının kısmen kabulü ile ... Asliye (İcra) Hukuk Mahkemesi'nin 02.03.2015 tarih ve 2014/140-2015/49 sayılı kararının hüküm bölümünün % 20 oranında kötü niyet tazminatına hükmedilmesine ilişkin iki no.lu bendinin karar metninden çıkartılmasına, kararın düzeltilmiş bu şekliyle İİK'nun 366. ve HUMK’nun 438. maddeleri uyarınca (ONANMASINA), mahkeme kararı düzeltilerek onandığından harç alınmasına yer olmadığına, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 16/06/2015 gününde oybirliğiyle karar verildi.
