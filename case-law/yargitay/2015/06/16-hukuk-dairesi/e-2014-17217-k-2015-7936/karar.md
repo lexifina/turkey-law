@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2014/17217 E. , 2015/7936 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında ... Köyü çalışma alanında bulunan 2935 parsel sayılı 12.984,48 metrekare yüzölçümündeki taşınmaz ... Kadastro Mahkemesinin 1975/439-1991/9 sayılı Kararı ile gerçek kadastronun, müstakil parseller halinde tespiti yapılmak üzere tutanak ve dosyanın eklerinin ... Müdürlüğüne gönderilmesi üzerine; kazandırıcı zamanaşımı zilyetliğine dayanılarak ... adına tespit edilmiştir. Davalının itirazı Kadastro Komisyonunca kabul edilerek taşınmazın davalı ... adına tesciline karar verilmiştir. Davacı ..., öncesinde ... adına tespit edilen taşınmaz hakkında ikinci kadastronun bütün sonuçlarıyla hükümsüz sayıldığı ve taşınmazın ...ye ait yerlerden bulunduğu iddiasına dayanarak dava açmıştır. Mahkemece yapılan yargılama sonunda davanın reddine çekişmeli 2935 parsel sayılı taşınmazın Kadastro Komisyon kararı gibi davalı ... adına tesciline karar verilmiş; hüküm, davacı ... temsilcisi tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, ... harçtan muaf olduğundan harç alınmasına yer olmadığına, 16.06.2015 gününde oybirliği ile karar verildi.
