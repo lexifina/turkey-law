@@ -1,0 +1,11 @@
+6. Hukuk Dairesi 2015/4081 E. , 2015/5967 K.
+
+"İçtihat Metni"MAHKEMESİ : . Asliye Hukuk Mahkemesi
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı tazminat davasına dair kararın temyiz incelemesi duruşmalı olarak davacı tarafından süresi içinde istenilmekle gün tayin edilerek taraflara gönderilen davetiyelerin tebliğ edilmesi üzerine belli günde davacı vekili Av. ... geldi. Hazır bulunanın sözlü beyanı dinlendikten sonra dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Dava, kira sözleşmesinden kaynaklanan tazminat istemine ilişkindir. Mahkemece davanın reddine karar verilmiş, hüküm davacı vekili tarafından duruşmalı olarak temyiz edilmiştir.
+Mahkemelerin görevi kanunla düzenlenir. Göreve ilişkin kurallar, kamu düzenindendir. 6100 Sayılı HMK.'nun 114/c maddesi gereğince mahkemelerin görevi dava şartı olup, yasanın 115.maddesi gereğince mahkeme dava şartının bulunup bulunmadığını re'sen araştırmakla yükümlüdür.
+Taraflar arasındaki uyuşmazlık kira sözleşmesinden kaynaklanmaktadır. 6100 Sayılı HMK.'nun 4/a maddesi gereğince kiralanan taşınmazların, 09.06.1932 tarihli ve 2004 sayılı İcra ve İflas Kanununa göre ilamsız icra yoluyla tahliyesine ilişkin hükümler ayrık olmak üzere, kira ilişkisinden doğan alacak davaları da dahil olmak üzere tüm uyuşmazlıkları konu alan davalar ile bu davalara karşı açılan davalar sulh hukuk mahkemesinde görülür. Taraflar arasındaki dava 6100 Sayılı HMK.'nun yürürlük tarihi olan 01.10.2011 tarihinden sonra 21.12.2012 tarihinde açıldığına göre mahkemece taraflar arasındaki uyuşmazlığın kira sözleşmesinden kaynaklanması ve 6100 Sayılı HMK.'nun hükümleri nazara alınarak sulh hukuk mahkemesi görevli olduğundan mahkemenin görevsizliğine karar verilmesi gerekirken, davanın esası hakkında karar verilmesi doğru değildir.
+Hüküm bu nedenle bozulmalıdır.
+SONUÇ:Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulü ile 6100 sayılı HMK.ya 6217 Sayılı Kanunla eklenen geçici 3.madde hükmü gözetilerek HUMK.nın 428.maddesi uyarınca hükmün BOZULMASINA, bozma nedenine göre sair hususların
+incelenmesine yer olmadığına Yargıtay duruşması için kendisini vekille temsil ettiren davacı yararına takdir olunan 1.100.-TL vekalet ücretinin davalıdan alınarak davacıya verilmesine ve istek halinde peşin alınan temyiz harcının temyiz edene iadesine, 16/06/2015 tarihinde oybirliğiyle karar verildi.
