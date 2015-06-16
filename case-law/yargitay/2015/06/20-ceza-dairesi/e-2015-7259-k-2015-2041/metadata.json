@@ -1,0 +1,15 @@
+{
+  "court": "Yargıtay",
+  "chamber": "20. Ceza Dairesi",
+  "chamber_as_listed": "20. Ceza Dairesi",
+  "esas_no": "2015/7259",
+  "karar_no": "2015/2041",
+  "decision_date": "2015-06-16",
+  "source_system": "Yargıtay Karar Arama",
+  "source_url": "https://karararama.yargitay.gov.tr/getDokuman?id=183873100",
+  "source_id": "183873100",
+  "source_sha256": "8130e79933b81a141ffae4993e034639d20dd6aecd63dd9a9f82a10a7f1da8fa",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row yargitay:183873100)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published by the Yargıtay (names replaced by \"...\")"
+}
