@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2014/10105 E. , 2015/11919 K.
+
+"İçtihat Metni"... adına Av. ... ile...adına Av. ... aralarındaki dava hakkında ... Asliye Hukuk (İş) Mahkemesinden verilen 14.01.2014 günlü ve 2007/138-2014/16 sayılı hükmün, davalı avukatı tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Davalı adına davayı takip eden Av. ...'a verilen vekaletname süreli olup 31.12.2007 tarihinde sona ermiştir.
+Bu nedenle Mahkemece öncelikle anılan avukattan kesin süre içeren muhtıra ile karar ve temyiz tarihlerini kapsayacak şekilde vekaletname ibrazı istenmeli, vekaletname ibrazı halinde dosyanın aynen, ibraz edilmemesi halinde ise gıyabi hükmün davalı asile yöntemince tebliğ edilerek, temyiz süresinin geçirilmesi ile gerektiğinde 6100 sayılı Hukuk Muhakemeleri Kanununun geçici 3’üncü maddesindeki düzenleme gereği, Hukuk Usulü Muhakemeleri Kanununun 432’inci maddesindeki prosedür işletildikten sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, temyiz itirazlarının bu noksanlık giderilip dosya geldikten sonra incelenmesine, 16.06.2015 gününde oybirliğiyle karar verildi.
