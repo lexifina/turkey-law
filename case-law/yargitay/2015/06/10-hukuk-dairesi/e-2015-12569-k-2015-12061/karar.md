@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2015/12569 E. , 2015/12061 K.
+
+"İçtihat Metni"... Başkanlığı adına Av. ... ile ...San. ve.... adına Av. ... aralarındaki dava hakkında ... 3. İş Mahkemesinden verilen 08.09.2014 günlü ve 2004/69-2014/442 sayılı hükmün, tarafların avukatları tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+24.10.1998 tarihli iş kazası nedeniyle sigortalı...'a gelir bağlanmasına ilişkin gelir bağlama kararları ile sürekli iş göremezlik derecesi tespit kararlarına göre; sigortalının 01.12.2002 gelire girme tarihi itibarıyla %35,20 oranında sürekli iş göremezliğe maruz kaldığı, ancak ... 3. İhtisas Kurulu ile ...Genel Kurulunun, anılan iş kazasına bağlı geliştiği bildirilen arızasının, %20 oranında meslekte kazanma gücünden kaybetmiş sayılacağı belirlenmiş olmakla;
+Gelire girme tarihi itibariyle %20 sürekli iş göremezlik derecesi üzerinden, sigortalıya bağlanan ilk peşin değerli gelirin davalı Kurum'dan sorulup belirlenmek ve cevabi yazı dosyaya eklendikten sonra gönderilmek üzere, dosyanın mahalline GERİ ÇEVRİLMESİNE, 16.06.2015 gününde oybirliğiyle karar verildi.
