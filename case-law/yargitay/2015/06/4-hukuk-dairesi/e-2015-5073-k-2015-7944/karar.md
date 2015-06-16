@@ -1,0 +1,15 @@
+4. Hukuk Dairesi 2015/5073 E. , 2015/7944 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalı ... aleyhine 18/06/2009 gününde verilen dilekçe ile tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kabulüne dair verilen 07/05/2014 günlü kararın Yargıtay’ca incelenmesi davalı vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+1- Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre davalının aşağıdaki bendin kapsamı dışında kalan temyiz itirazları reddedilmelidir.
+2- Davalının diğer temyiz itirazlarına gelince;
+Dava, orman yangını nedeniyle uğranılan zararın ödetilmesi istemine ilişkindir. Mahkemece, istemin kabulüne karar verilmiş; hüküm, davalı tarafından temyiz edilmiştir.
+Davacı idare, davalının taksirle neden olduğu orman yangını sonucu meydana gelen maddi zararın giderilmesi isteminde bulunmuştur.
+Davalı, davanın reddi gerektiğini savunmuştur.
+Mahkemece, davalının yangına sebebiyet vermesi nedeniyle tazminattan sorumlu olduğu belirtilerek alınan bilirkişi raporu doğrultusunda davanın kabulüne karar verilmiştir.
+a) Dosya kapsamından ve alınan bilirkişi raporundan yangının örtü yangını niteliğinde olduğu, herhangi bir orman emvali ve fidan zayiatı olmadığı anlaşılmasına rağmen ağaçlandırma giderine hükmedilmesi usul ve yasaya aykırı olup bozmayı gerektirir.
+b) Orman yangınına müdahale eden ve kiralık olduğu anlaşılan helikopterlere ilişkin davacı idare ile helikopter sahipleri arasında kira sözleşmesi tanzim edilip edilmediği, böyle bir sözleşme varsa helikopter kullanım ücretinin ne şekilde belirlendiği, hiç kullanılmasa bile kira ücretinin ödenmesinin gerekip gerekmediği, fiilen kullanımın kira ücretine etkisi araştırılmamış, helikopter kullanımından kaynaklanan yangın söndürme masrafının tamamından davalı sorumlu tutulmuştur. Anılan hususlarda araştırma yapılıp ek bilirkişi raporu alındıktan sonra sonucuna göre karar verilmesi gerekirken, yanılgılı bilirkişi raporuna göre davalının sorumlu tutulması nedeniyle karar bozulmalıdır.
+c) Dava konusu orman yangınının yaz aylarının en sıcak günlerinde, nisbi nemin azaldığı, otların kuruduğu, rüzgârın da etkili olduğu olağanüstü hava koşullarında meydana geldiği anlaşılmaktadır. Şu halde; davalının kastının bulunmaması, olay tarihi, hava koşulları dikkate alındığında, mahkemece BK'nun 43. (TBK 51) maddesi uyarınca belirlenen tazminat miktarından indirim gerekip gerekmediği hususunun tartışılıp irdelenmesi ve sonucuna göre karar verilmesi gerekirken, açıklanan hususun gözetilmemiş olması sebebi ile de karar bozulmalıdır.
+SONUÇ: Temyiz edilen kararın yukarıda (2/a-b-c) nolu bentte açıklanan nedenlerle BOZULMASINA, davalının diğer temyiz itirazlarının ilk bentte gösterilen nedenlerle reddine ve peşin alınan harcın istek halinde geri verilmesine 16/06/2015 gününde oybirliğiyle karar verildi.
