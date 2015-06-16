@@ -1,0 +1,21 @@
+22. Hukuk Dairesi 2014/11005 E. , 2015/20712 K.
+
+"İçtihat Metni"MAHKEMESİ :İş Mahkemesi
+DAVA : Davacı, kıdem ve ihbar tazminatı, fazla mesai ve ulusal bayram genel tatili ücret alacaklarının ödetilmesine karar verilmesini istemiştir.
+Mahkeme, isteği kısmen hüküm altına almıştır.
+Hüküm süresi içinde davalı avukatı tarafından temyiz edilmiş olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten sonra dosya incelendi, gereği konuşulup düşünüldü:
+
+Y A R G I T A Y K A R A R I
+Davacı İsteminin Özeti:
+Davacı, iş sözleşmesinin haksız şekilde işverence feshedildiğini ileri sürerek, kıdem ve ihbar tazminatları ile bir kısım işçilik alacağının hüküm altına alınmasını talep etmiştir.
+Davalı Cevabının Özeti:
+Davalı, davacının iş sözleşmesinin haklı sebeplerle feshedildiğini savunarak, davanın reddini istemiştir.
+Mahkeme Kararının Özeti:
+Mahkemece, toplanan deliller ve bilirkişi raporuna dayanılarak, davanın kısmen kabulüne karar verilmiştir.
+Temyiz:
+Kararı davalı vekili temyiz etmiştir.
+Gerekçe:
+1-Dosyadaki yazılara toplanan delillerle kararın dayandığı kanuni gerektirici sebeplere göre, davalının aşağıdaki bendin kapsamı dışındaki tüm temyiz itirazlarının reddine karar vermek gerekmiştir.
+2-Davacı işçinin fazla çalışma yapıp yapmadığı hususu taraflar arasında uyuşmazlık konusudur.
+Somut olayda; davacının fazla çalışma talebi tanık anlatımlarına göre hesaplanıp hüküm altına alınmıştır. Mahkemece hükme esas alınan bilirkişi raporunda, davacının 05:30-14:30 ve 15:00-24:00 vardiyalarındaki çalışmasında yarım saat ara dinlenme kullandığı kabul edilerek hesaplama yapılmıştır. Davacının söz konusu vardiyada dokuz saatlik çalışmasına göre bir saat ara dinlenme düşülmesi gerekli iken, yarım saat düşülmesi isabetli olmamıştır. Bu sebeple; davacının 05:30-14:30 ve 15:00-24:00 saatleri arasındaki çalışmasından bir saat ara dinlenmesi düşülerek hesaplama yapılması gerekirken yarım saat ara dinlenmesinin düşülmesi hatalı olup bozmayı gerektirmiştir.
+Sonuç : Temyiz olunan kararın, yukarıda yazılı sebepten dolayı BOZULMASINA, peşin alınan temyiz harcının istek halinde ilgiliye iadesine, 16.06.2015 tarihinde oybirliğiyle karar verildi.
