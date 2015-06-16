@@ -1,0 +1,11 @@
+9. Ceza Dairesi 2015/8582 E. , 2015/5883 K.
+
+"İçtihat Metni"Mahkemesi : Asliye Ceza
+Suç : Mala zarar verme
+Hüküm : TCK'nın 152/1-a, 168/2, 62, 53, 63. maddeleri uyarınca mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+Hükümden sonra yürürlüğe giren 6545 sayılı Kanunun 65. maddesi ile mala zarar verme suçunu düzenleyen TCK'nın 152/1. maddesinde öngörülen cezanın üst sınırı "altı" yıldan "dört" yıla indirilmiş ise de; sanık hakkında anılan suç nedeniyle alt sınırdan temel ceza tayin edilmiş olması karşısında bu husus sonuca etkili görülmediğinden bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre sanığın yerinde görülmeyen diğer temyiz itirazlarının reddine, ancak;
+Aleyhe temyiz edilmeyen ilk hükümde mala zarar verme suçundan 3000 TL adli para cezasına ilişkin ilk hükmün sanığın temyizi üzerine bozulması nedeniyle, kazanılmış hakkı bulunan sanık hakkında bozma sonrasında kurulan hükümde tayin olunan hapis cezasının adli para cezasına çevrilmesi gerektiği gözetilmeden hapis cezasına karar verilmesi suretiyle CMUK'nın 326/4. maddesine muhalefet edilmesi,
+Kanuna aykırı olup, hükmün bu nedenle BOZULMASINA, bu hususun yeniden yargılama yapılmaksızın CMUK’nın 322. maddesine göre düzeltilmesi mümkün bulunduğundan, sanık hakkında mala zarar verme suçu ile ilgili hükümden TCK'nın 53/1. maddesinin uygulanmasına dair bölümün çıkarılması ve yerine CMUK'nın 326/son maddesi uyarınca mala zarar verme suçundan TCK'nın 152/1-a, 168/2 ve 62/1. maddelerinin uygulanması sonucunda hükmedilen 5 ay hapis cezasının TCK'nın 50/1-a maddesi uyarınca günlüğü 20 TL'den 3.000 TL adli para cezasına indirilmesi ve hükmedilen adli para cezasının miktarı, sanığın ekonomik ve sosyal durumu gözönüne alınarak TCK'nın 52/4. maddesi uyarınca 24 eşit aylık taksitlerle tahsiline taksitlerden birinin ödenmemesi halinde kalan cezanın tümden tahsiline yasal ihtarlara rağmen ödenmeyen adli para cezalarının hapse çevrilmesine, cümlelerinin eklenmesi suretiyle diğer yönleri usul ve kanuna uygun olan hükmün DÜZELTİLEREK ONANMASINA, 16.06.2015 tarihinde oybirliğiyle karar verildi.
