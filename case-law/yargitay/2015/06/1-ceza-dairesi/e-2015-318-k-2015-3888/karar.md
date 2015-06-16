@@ -1,0 +1,7 @@
+1. Ceza Dairesi 2015/318 E. , 2015/3888 K.
+
+"İçtihat Metni"MAHKEMESİ : Ağır Ceza Mahkemesi
+SUÇ : Kasten öldürmeye teşebbüs
+
+1- Oluşa ve tüm dosya kapsamına göre; sanığın olay tarihinde av tüfeği ile ateş ederek mağdurun sağ göğüs, batın, lomber ve kol bölgelerinden isabet sağlayıp mide, ince bağırsak ve karaciğerde yaralanmaya, pnömotoraksa ve yaşamı tehlikeye sokan duruma neden olarak öldürmeye teşebbüs ettiği anlaşılan olayda; 9 yıldan 15 yıla kadar hapis cezası öngören TCK'nun 35. maddesinin uygulanması sırasında, meydana gelen zarar ve tehlikenin ağırlığı birlikte dikkate alınarak, üst sınıra yakın bir ceza yerine, yazılı biçimde 10 yıl hapis cezasına hükmolunarak eksik ceza tayini, aleyhe temyiz bulunmadığından bozma nedeni yapılmamıştır.
+2-Toplanan deliller karar yerinde incelenip, sanık ..'nin mağdur ...'ı kasten öldürmeye teşebbüs suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suç niteliği tayin, tahrike ve takdire ilişen cezayı azaltıcı sebeplerin nitelik ve derecesi takdir kılınmış, savunması inandırıcı gerekçelerle değerlendirilmiş, incelenen dosyaya göre verilen hükümde eleştiri nedeni dışında bîr isabetsizlik görülmemiş olduğundan, sanık müdafıinin meşru savunmaya, suçun niteliğine, tahrikin derecesine, vesaireye yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle, hükmün, tebliğnamedeki düşünceye uygun olarak (ONANMASINA), 16/06/2015 gününde oybirliği ile karar verildi.
