@@ -1,0 +1,4 @@
+10. Hukuk Dairesi 2015/12830 E. , 2015/12003 K.
+
+"İçtihat Metni"... adına Av. ... ile 1-Sosyal Güvenlik Kurumu Başkanlığı adına Av. ..., 2-... aralarındaki dava hakkında ... İş Mahkemesince verilen 18/02/2015 günlü ve 2013/671-2015/34 sayılı hükmün, davalı Kurum avukatı tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Mahkemece, aleyhine hüküm kurulan ve öncesinde de dava dilekçesi tebliğ edilmeyen davalı ...'ya gıyabi hükmün de tebliğ edilmediği anlaşılmakla; gecikmeye mahal verilmeksizin, davalının tespit edilecek adresine gıyabi hükmün usulüne uygun tebliğinin sağlanmasını takiben, temyiz süresi geçtikten ve 01.10.2011 tarihinde yürürlüğe giren 6100 sayılı Hukuk Muhakemeleri Kanunu'nun geçici 3. maddesi yollamasıyla gerektiğinde Hukuk Usulü Muhakemeleri Kanunu'nun 432. maddesindeki prosedür işletildikten sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, 16.06.2015 gününde oybirliğiyle karar verildi.
