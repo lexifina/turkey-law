@@ -1,0 +1,4 @@
+10. Hukuk Dairesi 2015/1589 E. , 2015/12017 K.
+
+"İçtihat Metni"... adına Av. ... ile Sosyal Güvenlik Kurumu Başkanlığı adına Av. ... aralarındaki dava hakkında ... 1. Asliye Hukuk (İş) Mahkemesi'nden verilen 11.09.2014 günlü ve 2013/214-2014/899 sayılı hükmün, davalı Kurum avukatı tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Davacıya ait davalı Kurum nezdindeki şahsi sicil dosyasının eksiksiz bir suretinin (özellikle, 3201 sayılı Yasa kapsamındaki borçlanma başvuru belgeleri, borçlanma talep dilekçesi, borçlanma bedelinin ödendiğine dair ödeme belgesi, tahsis talep başvurusu ile yurtiçi sigortalılık kayıt ve tescilinin olup olmadığı v.s. tüm kayıt ve belgeleri içerecek şekilde) celbi ile eklendikten sonra dosyanın incelenmek üzere gönderilmesi için mahalline GERİ ÇEVRİLMESİNE, 16.06.2015 günü oybirliği ile karar verildi.
