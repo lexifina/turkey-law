@@ -1,0 +1,10 @@
+12. Hukuk Dairesi 2015/6243 E. , 2015/16790 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki şikayetçi tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+Şikayetçi ... icra mahkemesine başvurusunda, icra dosyasında bankaya ipotekli gayrimenkulün satıldığını, banka alacağı kapanmamış olup, bakiye alacak talebinin ve sıra cetveli yapılması talebinin icra müdürlüğünce reddedildiğini ileri sürerek müdürlük işleminin iptaline karar verilmesini talep etmiş, mahkemece istemin reddine karar verilmiştir.
+İİK'nun 140. maddesi gereğince; “Satış tutarı bütün alacaklıların alacağını tamamen ödemeye yetmezse icra dairesi alacaklıların bir sıra cetvelini yapar.” Sıra cetvelini düzenleme yetkisi ilk haczi koyan icra dairesine aittir. Haczin talimatla uygulanması halinde sıra cetvelinin esas icra dairesince düzenlenmesi gerekir.
+İİK'nun 100. maddesi gereğince, borçluya ait paranın veya satılan malın tutarı vezneye girinceye kadar birden fazla alacaklı tarafından haciz konulması halinde anılan madde hükmü gereği icra müdürlüğünce derece kararı yapılması gerekir. Derece kararının yapılması için mutlaka satış sonucu para elde edilmesi zorunlu değildir.
+Somut olayda, ipotek alacaklısının ileri sürdüğü itirazlar, ancak sıra cetveli yapıldıktan sonra değerlendirilebilecek itirazlar olup mahkemece icra müdürlüğüne sıra cetveli yapılması konusunda talimat verilmesi gerekirken yazılı gerekçe ile istemin reddi isabetsizdir.
+SONUÇ :Şikayetçinin temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK'nun 428. maddeleri uyarınca (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 16.06.2015 gününde oybirliğiyle karar verildi.
