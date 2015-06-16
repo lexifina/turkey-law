@@ -1,0 +1,8 @@
+16. Hukuk Dairesi 2014/17037 E. , 2015/7946 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Yargıtay bozma ilamında özetle; "mahkemece çekişmeli taşınmaz üzerinde davacı yararına kazandırıcı zamanaşıım zilyetliği ile iktisap koşullarının oluştuğu gerekçesiyle taşınmazın tapu kaydının iptaline karar verilmiş ise de; keşif yapılmadan karar verildiğini, mahallinde keşif yapılarak taşınmaz su altında kalsa bile pafta üzerinde değerlendirme yapılarak tespit öncesi davacının zilyetliğinin belirlenmeye çalışılması, ... Bölge Müdürlüğünden baraj için hangi tarihte su tutulmaya başlandığı, taşınmaz su altında kalmadan fotoğraf ve film çekilip çekilmediğinin sorulup saptanması, davacının ekonomik amaca uygun zilyetliğinin ortaya çıkması halinde ise mülkiyetin tespitine karar verilmesi" gereğine değinilmiştir. Mahkemece bozma ilamına uyularak yapılan yargılama sonunda davanın kabulüne, çekişmeli 103 ada 397 parselin tapu kaydının iptaline, taşınmazın davacı ...'in mülkiyetinde olduğunun tespitine karar verilmiş; hüküm, davalı ... temsilcisi tarafından temyiz edilmiştir.
+Dosya içeriğine, mahkemece hükmüne uyulan bozma kararında açıklandığı gibi işlem yapılıp sonucuna göre hüküm verilmiş olmasına, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde bulunmayan temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, ... harçtan muaf olduğundan harç alınmasına yer olmadığına,
+16.06.2015 gününde oybirliği ile karar verildi.
