@@ -1,0 +1,11 @@
+1. Hukuk Dairesi 2015/7634 E. , 2015/8896 K.
+
+"İçtihat Metni"MAHKEMESİ : İSTANBUL 11. ASLİYE HUKUK MAHKEMESİ
+TARİHİ : 12/11/2013
+NUMARASI : 2012/418-2013/521
+
+Taraflar arasındaki davadan dolayı İstanbul 11.Asliye Hukuk Hakimliğinden verilen 12.11.2013 gün ve 2012/418-Esas 521 Karar sayılı hükmün onanmasına ilişkin olan 12.02.2015 gün ve 1954-2047 sayılı kararın düzeltilmesi süresinde davalı vekili tarafından istenilmiş olmakla, dosya incelendi gereği görüşülüp düşünüldü:
+
+-KARAR-
+
+Karar düzeltme dilekçesinde yazılı nedenler HUMK'un 440.maddesinde gösterilen dört halden hiçbirine uymamaktadır. Bu nedenle, 6100 sayılı Yasanın geçici 3.maddesi yollamasıyla karar düzeltme isteğinin REDDİNE, davalı Hazineden harç alınmasına yer olmadığına,16.6.2015 tarihinde oybirliğiyle karar verildi.
