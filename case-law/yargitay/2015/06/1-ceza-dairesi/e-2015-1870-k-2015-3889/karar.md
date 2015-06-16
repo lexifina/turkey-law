@@ -1,0 +1,7 @@
+1. Ceza Dairesi 2015/1870 E. , 2015/3889 K.
+
+"İçtihat Metni"MAHKEMESİ : Ağır Ceza Mahkemesi
+SUÇ : Kasten yaralama
+
+1- Oluşa ve tüm dosya kapsamına göre; sanığın olay tarihinde bıçakla vurarak hemopnömotoraksa ve yaşamı tehlikeye sokan duruma neden olacak şekilde mağduru yaraladığı anlaşılan olayda; TCK'nun 61. maddesi gereğince meydana gelen zarar ve tehlikenin ağırlığı birlikte dikkate alınarak, 1 ile 3 yıl aralığında hapis cezası öngören aynı Kanunun 86/1 maddesinin uygulanması sırasında temel cezanın alt sınırdan uzaklaşılarak tayini yerine, yazılı biçimde 1 yıl hapis cezasına hükmolunmak suretiyle eksik ceza tayini, aleyhe temyiz bulunmadığından bozma nedeni yapılmamıştır.
+2- Toplanan deliller karar yerinde incelenip, sanık ....'in mağdur ...'u kasten yaralama suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suç niteliği tayin, tahrike ve takdire ilişen cezayı azaltıcı sebeplerin nitelik ve derecesi takdir kılınmış, savunması inandırıcı gerekçelerle değerlendirilmiş, incelenen dosyaya göre bozma üzerine verilen hükümde eleştiri nedeni dışında bir isabetsizlik görülmemiş olduğundan, sanık müdafiilerinin sübuta, suçun niteliğine, cezadan indirimin alt dereceden yapılmaması gerektiğine, vesaireye yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle, hükmün, tebliğnamedeki düşünceye uygun olarak (ONANMASINA), 16/06/2015 gününde oybirliği ile karar verildi.
