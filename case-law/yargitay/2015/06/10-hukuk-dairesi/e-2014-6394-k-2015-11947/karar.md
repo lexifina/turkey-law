@@ -1,0 +1,14 @@
+10. Hukuk Dairesi 2014/6394 E. , 2015/11947 K.
+
+"İçtihat Metni"Mahkemesi :İş Mahkemesi
+Dava, rücuan tazminat istemine ilişkindir.
+
+Mahkemece, ilamında belirtildiği şekilde davanın husumet nedeniyle reddine karar verilmiştir.
+Hükmün, davacı vekili tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+Dava, iş kazası sonucu sürekli iş göremez duruma giren sigortalıya bağlanan gelir, geçici iş göremezlik ödemeleri ve tedavi gideri nedeniyle uğranılan Kurum zararının işveren ...’den tahsili istemine ilişkin olup, davalının yargılama sırasında ölümü üzerine ek dava yolu ile mirasçısı ...'e husumet yöneltilmiş, davalı ...'ün ve en yakın mirasçıları olduğu anlaşılan ... ve ...ün de mirası reddettiklerinin anlaşılması üzerine, terekenin resmi tasfiyesi için ... Sulh Hukuk Mahkemesi'ne başvurulduğu, Mahkemece davanın kabulüne ve tereke tasfiye memuru olarak ...’nin görevlendirildiği, eldeki davada ise; tereke temsilcisi ...’nin yöntemince davaya dahil edildiği halde, tüm mirasçıların mirası reddettikleri, terekenin resmî tasfiyeye girdiği gerekçesi ile dava reddedilmiştir.
+Mirası reddeden davalı ... hakkında verilen karar yerinde ise de, tereke hakkında husumet nedeniyle davanın reddine karar verilmesi isabetsiz bulunmuştur.
+Yargılama sırasında vefat eden tarafların mirasçılarının mirası reddetmeleri halinde konunun miras hukuku hükümleri çerçevesinde çözümlenmesi gerekir. TMK’nın 612. maddesinde en yakın yasal mirasçıların, mirasın tamamını reddetmesi halinde reddedilen mirasın iflas hükümlerine göre tasfiye edileceği hükme bağlanmıştır. Buna göre tasfiyenin de sulh hukuk mahkemesince yapılması gerekeceğinden mahkemece mahallin sulh hakimine durum bildirilmeli, mirasın iflas kurallarına göre tasfiyesi sağlanmalı, atanacak temsilci ile davaya devam olunmalıdır.
+Somut olayda mahkemenin gerekçesinde de açıklandığı üzere terekenin ... Sulh Hukuk Mahkemesi’nin 2007/7 Esas ve 2010/66 Karar sayılı dosyasında tasfiye işlemlerine başlandığı ve temsilci atandığı anlaşılmaktadır. Bu durumda mahkemece, taraf teşkili sağlandığından işin esasına girilerek karar verilmesi gerekirken davayı takip edebilecek kimse kalmadığı gerekçesi ile ret kararı verilmesi doğru olmamış, bozulması gerekmiştir.
+Mahkemece, yukarıda açıklanan maddi ve hukuki ilkeler uyarınca araştırma yapılarak hasıl olacak sonuca göre karar verilmesi gerekirken, yazılı şekilde karar verilmiş olması, usul ve yasaya aykırı olup, bozma nedenidir.
+O halde, davacı vekilinin bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ: Yukarıda açıklanan nedenlerle hükmün BOZULMASINA, 16.06.2015 gününde oybirliğiyle karar verildi.
