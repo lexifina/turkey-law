@@ -1,0 +1,15 @@
+15. Hukuk Dairesi 2014/5949 E. , 2015/3391 K.
+
+"İçtihat Metni"Mahkemesi :Ankara 11. Asliye Ticaret Mahkemesi
+Tarihi :25.03.2014
+Numarası :2011/48-2014/76
+
+Yukarıda tarih ve numarası yazılı hükmün temyizen tetkiki davalı vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+
+Dava, eser sözleşmesinden kaynaklanan bakiye iş bedelinin tahsili amacıyla girişilen icra takibine vâki itirazın iptâli, takibin devamı ve icra inkâr tazminatının davalı yükleniciden tahsili istemlerine ilişkin olup; mahkemece davanın kısmen kabulüne dair verilen karar davalı yüklenici vekilince temyiz edilmiştir.
+1-Dosyadaki yazılara, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere ve özellikle delillerin takdirinde bir isabetsizlik görülmemesine göre davalı vekilinin aşağıdaki bendin kapsamı dışında kalan diğer temyiz itirazları yerinde görülmemiş, reddi gerekmiştir.
+2-Taraflar arasında akdedilen sözleşmenin 6/1. maddesinde, davalı yüklenici tarafından davacı taşeron şirkete yaptığı imalâtlar nedeniyle verilecek çeklerin imalât tamamlandıktan sonra kullanılacağı, imalâta dönüşmeyen çeklerin taşeron tarafından ödeneceği kararlaştırılmıştır.
+Davalı yüklenici şirketçe, iş bedelinin sözleşmenin 6/1. maddesinde verileceği öngörülen çeklerle ödendiği ileri sürülmüş, mahkemece banka kanalıyla yapılan araştırmalardan sonuç elde edilemediği, çeklerin taşerona verildiği ve ödendiğinin kanıtlanamadığı gerekçesiyle, çeklerle yapıldığı ileri sürülen ödemeler kabul edilmemiştir. Kural olarak, mahkemenin gerekçesinde bir isabetsizlik bulunmamakla beraber, 18.05.2008 tarih, .... seri numaralı ve 25.000,00 TL bedelli iken sonradan bedeli 15.000,00 TL olarak düzeltilen, yüklenici şirketin lehdar olduğu ve davacı şirketin temsilcisinin eşi ve şirketin mesul müdürü olduğu anlaşılan A.. İ..S..'a, onun tarafından da üçüncü kişilere ciro edilen çek, sözleşmenin 6/1. maddesinde bu şekilde ödeme yapılacağının kabul edilmiş olması ve bu çekin ciro silsilesinde davacı taşeron şirketi temsilen A..İ..S..'ın isim ve imzasının bulunması dikkate alındığında, bu çekte yazılı miktarın, yüklenici tarafından yapılmış ödeme olarak kabul edilmesi gerekir.
+Bu durumda, davalı tarafından yapılan ödemelerin toplamı 63.929,00 TL olup, iş bedeli olarak hesaplanan 91.160,80 TL'den bu miktarın mahsubu halinde bakiye 27.231,80 TL yönünden davanın kabulü ile itirazın iptâli ve takibin devamına karar verilmesi yerine daha fazla miktar yönünden davanın kabulüne karar verilmiş olması doğru olmamış, kararın bozulması gerekmiştir.
+SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle davalının diğer temyiz itirazlarının reddine, 2. bent uyarınca kabulüyle hükmün davalı yüklenici şirket yararına BOZULMASINA, ödediği temyiz peşin harcının istek halinde temyiz eden davalıya geri verilmesine, karara karşı tebliğ tarihinden itibaren 15 gün içinde karar düzeltme isteminde bulunulabileceğine 16.06.2015 gününde oybirliğiyle karar verildi.
