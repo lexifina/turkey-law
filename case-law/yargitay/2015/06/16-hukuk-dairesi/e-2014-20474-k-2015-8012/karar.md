@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2014/20474 E. , 2015/8012 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Davacı ..., ... Köyü çalışma alanında bulunan ve kadastro sırasında tespit harici bırakılan yolun bir bölümü hakkında kazandırıcı zamanaşımı zilyetliğine dayanarak adına tescil istemiyle ve adına kayıtlı 247 ada 19 parsel sayılı taşınmazın sınırının yanlış belirlendiği, bir kısmının 247 ada 18 parsel sayılı taşınmazda kaldığı iddiasına dayanarak tapu iptal ve adına tescil istemiyle dava açmıştır. Yargılama sırasında ... davaya dahil edilmiştir. Mahkemece yapılan yargılama sonunda davacının yola yönelik davasının reddine, 247 ada 18 parsel sayılı taşınmaza yönelik davanın tefrikine karar verilmiş; hüküm, davacı ... vekili ile davalılar ... ve ... vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı fazla yatırılan nispi temyiz karar harcının temyiz eden davacıya iadesine, aşağıda yazılı bakiye nispi temyiz karar harcının temyiz eden davalılardan alınmasına, 17.06.2015 gününde oybirliği ile karar verildi.
