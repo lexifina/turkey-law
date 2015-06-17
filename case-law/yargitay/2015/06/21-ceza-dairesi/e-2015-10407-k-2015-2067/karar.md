@@ -1,0 +1,4 @@
+21. Ceza Dairesi 2015/10407 E. , 2015/2067 K.
+
+"İçtihat Metni"Resmi belgede sahtecilik suçundan sanıklar hakkında yapılan yargılama sonucunda; mahkumiyetlerine ilişkin ... Asliye Ceza Mahkemesince verilen 02.12.2010 gün 2010/789 Esas, 2010/734 Karar sayılı hükmün sanıklar tarafından temyizi üzerine Yargıtay 11. Ceza Dairesi'nin 20.01.2015 gün 2013/2233 Esas, 2015/822 Karar sayılı bozma ilamına karşı Yargıtay Cumhuriyet Başsavcılığı'nın 03.03.2015 tarihli vaki itirazı üzerine dosya Dairemize gönderilmekle incelenerek gereği görüşüldü:
+İtiraza konu kararın Yargıtay 11. Ceza Dairesi'nin 20.01.2015 gün 2013/2233 Esas, 2015/822 Karar sayılı ilamına ilişkin olması karşısında, gereğinin takdir ve ifası için dosyanın Yargıtay 11. Ceza Dairesi Başkanlığı'na gönderilmesine, 17.06.2015 gününde oybirliği ile karar verildi.
