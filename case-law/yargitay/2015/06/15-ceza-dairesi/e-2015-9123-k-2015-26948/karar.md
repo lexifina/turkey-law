@@ -1,0 +1,13 @@
+15. Ceza Dairesi 2015/9123 E. , 2015/26948 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Mala zarar verme, resmen teslim olunan yere el konulması ve bozulması
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+Mala zarar verme suçu başkasının mülkiyetinde bulunan taşınır veya taşınmaz malın kısmen veya tamamen yıkılması, tahrip edilmesi, yok edilmesi, bozulması kullanılamaz hâle getirilmesi veya kirletilmesiyle oluşur. Bu bakımdan, söz konusu suç, seçimlik hareketli bir suçtur. Yıkma, yalnızca taşınmazlar için söz konusudur. Taşınmazın önceki kullanış biçimine uygun olarak bir daha kullanılamaz duruma getirilmesini ifade eder. Yok etme, suça konu şeyin maddî varlığını ortadan kaldırmaktır. Bozma, suça konu şeyin, amacına uygun olarak kullanılması olanağını ortadan kaldırmaktır. Kirletme, başkasının binasının duvarına yazı yazmak, resim yapmak, afiş ve ilân yapıştırmak şeklinde gerçekleştirilmektedir.
+Katılana ait arsanın, kesinleşmiş mahkeme kararı gereğince tahliyesine karar verildiği, bu tahliye kararına istinaden infaz işleminin İcra Müdürlüğü tarafından 29/09/2011 tarihinde yapıldığı, katılan tarafından kapılarına kalın zincir ve asma kilit ile kilit vurulduğu halde 30/09/2011 tarihinde sanık ... ve bu sanığın oğlu ... ile sanık ...'in çalışanı olan sanık ...'ün İcra Müdürlüğü'nce resmen teslim edildiğini bildikleri halde katılana ait yerin kapı kilitlerini kırarak içeri girdikleri ve söz konusu yeri otopark olarak işletmeye devam ettikleri somut olayda;
+1-Sanıklar hakkında mala zarar verme suçundan kurulan hükme yönelik olarak yapılan temyiz incelemesinde;
+Hükmolunan cezanın miktar ve türüne göre karar tarihi itibariyle; 5320 sayılı Ceza Muhakemesi Kanunu'nun Yürürlük ve Uygulama Şekli Hakkındaki Kanun'a, 6217 sayılı Yargı Hizmetlerinin Hızlandırılması Amacıyla Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanun'un 26. maddesiyle eklenen geçici 2. maddesi uyarınca, doğrudan verilen 3.000 TL ve altında kalan adli para cezalarının temyizinin mümkün olmaması karşısında, sanığın temyiz isteminin 5320 sayılı Kanun'un 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK'nın 317. maddesi gereğince REDDİNE,
+2-Sanıklar hakkında resmen teslim olunan yere el konulması ve bozulması suçundan kurulan hükme yönelik olarak yapılan temyiz incelemesinde;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, ... müdafii, sanık ... ve sanık ...'ün yerinde görülmeyen temyiz itirazının reddiyle hükümlerin ONANMASINA, 17.06.2015 tarihinde oybirliğiyle karar verildi.
