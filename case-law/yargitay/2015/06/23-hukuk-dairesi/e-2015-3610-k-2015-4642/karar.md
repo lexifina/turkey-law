@@ -1,0 +1,13 @@
+23. Hukuk Dairesi 2015/3610 E. , 2015/4642 K.
+
+"İçtihat Metni"
+MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Taraflar arasındaki sıra cetveline şikayetin yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı mahkemenin görevsizliği nedeniyle dava dilekçesinin reddine yönelik olarak verilen hükmün süresi içinde şikayetçi vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Şikayetçi vekili,dava dışı borçlu ... hakkında... 4. İcra Müdürlüğünün 2011/2241 Esas sayılı dosyasında başlatılan takipte haczedilen taşınmaz paylarınıortaklığın giderlimesi davası sonucu satıldığını, icra müdürlüğünce düzenlenen sıra cetvelinde geçerli bir haczi bulunmayan şikayet olunana pay ayrılmasının yerinde olmadığını ileri sürerek, sıra cetvelinin iptaline karar verilmesini talep ve dava etmiştir.
+Şikayet olunan vekili, davanın reddini istemiştir.
+Mahkemece, iddia, savunma ve dosya kapsamına göre; ortaklığın giderilmesi davası sonucu satış memurluğunca satılan taşınmazın bedelinin dağıtıma konu edildiği, satış memurunun sulh hukuk mahkemesince atındığı, İİK'nın 4/son maddesi gereğince icra yetkisini haiz sulh hukuk mahkemelerinin muamelelerine karşı vuku bulacak şikayet ve itirazların sulh hukuk mahkemesince incelenmesi gerektiği gerekçesiyle mahkemenin görevsizliği nedeniyle dava dilekçesinin reddine, karar kesinleştiğinde ve talep halinde dosyanın sulh hukuk mahkemesine gönderilmesine karar verilmiştir.
+Kararı, şikayetçi vekili temyiz etmiştir.
+Borçluya ait malın satışından sonra düzenlenen sıra cetveline karşı şikayet yoluyla icra mahkemesinde, dava yoluyla mahkemede itiraz edilebilir. İtiraz alacağın esas ve miktarına yönelikse dava yoluyla mahkemede (İİK m.142/1), sadece sıraya yönelikse şikayet yoluyla tetkik merciinde (İİK m.142/son) ileri sürülmelidir. Somut olayda, borçluya ait taşınmaz payının satışı sonrası, satılan pay üzerinde birden fazla haciz bulunması nedeniyle, sıra cetveli yapılması için satım bedeli yetkili icra müdürlüğüne gönderilerek sıra cetveli düzenlenmesi istenmiş, icra müdürlüğünce düzenlenen sıra cetveline karşı şikayette bulunulmuştur. Şikayet dilekçesinde satış memurunun işlemine karşı bir itiraz veya şikayet bulunmamaktadır. Şikayetçi vekili, İİK'nun 142. maddesi uyarınca sıra cetveline karşı şikayette bulunduğundan görevli olan icra mahkemesince işin esasına girilerek bir karar verilmesi gerekirken yanılgılı değerlendirme ile yazılı şekilde karar verilmesi doğru görülmemiş, bozmayı gerektirmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, şikayetçi vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA, peşin alınan harcın istek halinde iadesine, karar düzeltme yolu kapalı olmak üzere, 17.06.2015 tarihinde oybirliğiyle karar verildi.
