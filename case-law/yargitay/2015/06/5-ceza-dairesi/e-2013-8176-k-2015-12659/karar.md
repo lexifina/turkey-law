@@ -1,0 +1,11 @@
+5. Ceza Dairesi 2013/8176 E. , 2015/12659 K.
+
+"İçtihat Metni"Tebliğname No : 4 - 2011/205952
+MAHKEMESİ : Çameli Asliye Ceza Mahkemesi
+TARİHİ : 02/02/2011
+NUMARASI : 2009/43 Esas, 2011/14 Karar
+SUÇ : Görevi kötüye kullanma
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Suç tarihinde sanığın Çameli İcra Müdürü olarak görev yaptığı, M. A. K.'in vekalet ücretinden kaynaklanan alacağının tahsili amacıyla Çameli İcra Müdürlüğü'nün 2006/113 Esas sayılı dosyası kapsamında C.. İ.. ve Dudu İnanç'ın mirasçıları sıfatıyla katılan H.. İ.. ve T. İ. aleyhine ilamsız icra takibinde bulunduğu, ödeme emrinin tebliği üzerine katılanın yasal süresi içinde Köyceğiz İcra Müdürlüğü'nde alacaklıya borcu bulunmadığını ve D. İ.'ın yasal mirasçısı olmadığını belirterek icra takibine itiraz ettiği, itiraz üzerine katılan hakkındaki ilamsız icra takibinin durması gerekirken sanığın Çameli Tapu Sicil Müdürlüğüne yazdığı 08/12/2006 tarihli müzekkere ile katılan ve diğer borçluların iştirak halinde malik oldukları taşınmazlara haciz şerhi konulması talebinde bulunduğu, Tapu Sicil Müdürlüğünün 15/12/2006 tarihli yazı ile anılan şahıslar adına gayrimenkul olmaması nedeni ile talebin reddine karar verdiği, ancak sanığın 18/01/2007 tarihinde Çameli Tapu Sicil Müdürlüğüne yeniden müzekkere yazarak haciz talebinde bulunması üzerine Çameli Tapu Sicil Müdürlüğünce katılan ve diğer borçluların iştirak halinde malik oldukları taşınmazlara 18/01/2008 tarihinde haciz şerhi konulduğu, bu şekilde sanığın görevinin gereklerine aykırı hareket etmek suretiyle katılanın mağduriyetine sebebiyet verdiği tanıklar M.. K.. ve F.. K..'nın beyanları, borca itiraz dilekçesinin postadan sanık tarafından teslim alınması ve tüm dosya kapsamından anlaşılmakla, yüklenen icrai davranışla görevi kötüye kullanma suçunun tüm unsurlarıyla oluştuğu gözetilmeden dosya kapsamı, oluşa uygun düşmeyen gerekçeler ve yanılgılı değerlendirme sonucu yazılı şekilde beraat kararı verilmesi,
+Kanuna aykırı, katılanın temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün 5320 sayılı Kanunun 8/1. maddesi de gözetilerek CMUK'nın 321. maddesi uyarınca BOZULMASINA, 17/06/2015 tarihinde oybirliğiyle karar verildi.
