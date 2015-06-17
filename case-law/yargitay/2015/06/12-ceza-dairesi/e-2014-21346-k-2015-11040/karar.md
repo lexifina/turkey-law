@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2014/21346 E. , 2015/11040 K.
+
+"İçtihat Metni"Mahkemesi : Asliye Ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm : TCK'nın 85/1, 62/1, 52/2-4, 53/6 maddeleri gereğince mahkumiyet
+
+Taksirle öldürme suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Taksirli suçlar açısından temel cezanın belirlenmesinde TCK’nın 61/1 ve 22/4. madde ve fıkralarında yer alan ölçütlerden olan failin kusuru, yaralı sayısı ve yaralanma derecesi, suçun işleniş biçimi ile suçun işlendiği yer ve zaman nazara alınmak suretiyle TCK’nın 3/1. maddesi uyarınca işlenen fiilin ağırlığıyla orantılı olacak şekilde maddede öngörülen alt ve üst sınırlar arasında hakkaniyete uygun bir cezaya hükmolunması gerekirken, meydana gelen olayda asli kusurlu olan sanık hakkında asgari hadden ceza tayin edilmesi, aleyhe temyiz olmadığından, bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre sanık müdafiinin, meydana gelen olayda sanığın kusurunun bulunmadığı ve lehe olan hükümlerin uygulanmadığına ilişkin sair temyiz itirazlarının reddine, ancak;
+Sanık hakkında hükmedilen 1 yıl 8 ay hapis cezasının adli para cezasına çevrilmesi esnasında, adli para cezasının tespitine esas tam gün sayısının ve yasal dayanağının belirtilmemesi suretiyle TCK'nın 52/3. ve 50/4-50/1-a maddelerine aykırı davranılması,
+Kanuna aykırı olup, hükmün bu nedenle 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılamayı gerektirmeyen bu konuda, aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden, hükmün hapis cezasının paraya çevrilmesine ilişkin dördüncü paragrafın "Sanığa verilen 1 yıl 8 ay hapis cezasının TCK'nın 50/4. maddesi delaletiyle 50/1-a. ve 52/3. maddeleri gereğince 605 gün adli para cezasına çevrilmesine, 52/2. maddesi gereğince günlüğü 20 TL'den olmak üzere 12.100 TL adli para cezası ile cezalandırılmasına" şeklinde değiştirilip, sair yönleri usul ve yasaya uygun bulunan hükmün, DÜZELTİLEREK ONANMASINA, 17/06/2015 tarihinde oybirliğiyle karar verildi.
