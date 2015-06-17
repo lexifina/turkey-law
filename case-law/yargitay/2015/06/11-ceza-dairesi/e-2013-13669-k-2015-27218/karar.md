@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2013/13669 E. , 2015/27218 K.
+
+"İçtihat Metni"Tebliğname No : 11 - 2012/42388
+MAHKEMESİ : Manisa 1. Ağır Ceza Mahkemesi
+TARİHİ : 29/12/2011
+NUMARASI : 2011/205 (E) ve 2011/414 (K)
+SUÇ : Resmi belgede sahtecilik
+
+Sanık hakkında Manisa Cumhuriyet Başsavcılığının 11/06/2007 tarih ve 2007/2086 Esas sayılı iddianame ile katılan S.. A..'ya yönelik eylemleri nedeniyle dolandırıcılık ve Resmi belgede sahtecilik suçlarını işlediği iddiasıyla TCK'nun 204/1 ve 157/1. maddeleri uyarınca cezalandırılması istemiyle kamu davası açıldığı, Manisa 1. Asliye Ceza Mahkemesinin 06/05/2008 tarih, 2007/273 Esas ve 2008/351 Karar sayılı ilamı ile sanığın resmi belgede sahtecilik suçundan beraatine, dolandırıcılık suçundan mahkumiyetine karar verildiği, verilen kararın yalnızca sanık tarafından dolandırıcılık suçundan kurulan mahkumiyet hükmüne yönelik temyiz edildiği, resmi belgede sahtecilik suçundan kurulan hükmün temyize konu edilmediği ve Dairemizin 2010/9704 Esas, 2011/830 Karar sayılı ilamı ile sanığın üzerine atılı dolandırıcılık suçuyla ilgili yargılama görevinin ağır ceza mahkemesine ait olduğundan bahisle görevsizlik kararı verilmesi gerektiğinden hükmün yalnızca dolandırıcılık suçu yönünden bozulduğu, bozmadan sonra Manisa 1. Asliye Ceza Mahkemesinin 2011/200 Esas ve 2011/289 Karar sayılı kararı ile dolandırıcılık suçu yönünden görevsizlik kararı verildiği ve dosyanın Manisa 1. Ağır Ceza Mahkemesine gönderildiği cihetle, 06.05.2008 tarihinde beraat hükmü kurulup kesinleşen ve görevsizlik kararına da konu edilmeyen resmi belgede sahtecilik suçundan mahkumiyet kararı verilmesi hukuken geçersiz olduğundan sanığın bu suçtan verilen mahkumiyet hükmüne yönelen temyizinin 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken, 1412 sayılı CMUK’nun 317. maddesi gereğince REDDİNE, 17/06/2015 gününde oybirliği ile karar verildi.
