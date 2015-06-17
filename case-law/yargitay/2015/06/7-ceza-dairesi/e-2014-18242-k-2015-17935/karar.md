@@ -1,0 +1,19 @@
+7. Ceza Dairesi 2014/18242 E. , 2015/17935 K.
+
+"İçtihat Metni"MAHKEMESİ : Asliye Ceza Mahkemesi
+SUÇ : 4733 sayılı Yasa'ya Muhalefet
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+I-Suçun niteliğine göre, suçtan doğrudan zarar görmeyen Gümrük İdaresi'nin hükmü temyize hakkı bulunmadığından, Gümrük İdaresi vekilinin temyiz isteğinin 5320 sayılı Yasa'nın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK.'nun 317. maddesi uyarınca oybirliğiyle REDDİNE,
+II-Sanığın temyiz itirazlarının incelenmesinde;
+Sair temyiz itirazları yerinde değil ise de,
+1-5237 sayılı TCK.'nın 51/7. maddesi gereğince sanığın denetim süresi içinde kasıtlı bir suç işlemesi halinde; ertelenen cezanın kısmen veya tamamen infaz kurumunda çektirilmesine karar verilmesi gerektiği halde, infazı kısıtlayacak şekilde sanığın denetim süresi içerisinde kasıtlı bir suç işlemesi halinde ertelenen cezanın tamamen infaz kurumunda çektirilmesine karar verilmesi,
+2-Kısa süreli olmayan hapis cezası ertelenen sanık yönünden, takdir hakkının TCK.'nın 53. maddesinin 1. fıkrasının (e) bendinin uygulanmaması yönünde kullanılmasında bir isabetsizlik görülmemiş ise de, anılan maddenin 3. fıkrasında öngörülen koşullara uygun olarak, sanık hakkında 1. fıkranın (c) bendinin de uygulanması gerektiği hususunun gözetilmemesi,
+Yasaya aykırı, sanığın temyiz itirazları bu nedenle yerinde görüldüğünden ve bu husus yeniden yargılamayı gerektirmediğinden, 5320 sayılı Yasa'nın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK.'nun 322. maddesi uyarınca;
+1-Sanık hakkında TCK'nın 51/7. maddesinin uygulanmasına ilişkin hüküm fıkrasında yer alan "tamamen" ibaresinin çıkartılması, bunun yerine "kısmen veya tamamen" ibaresinin yazılması,
+2-Sanık hakkında TCK.'nın 53. maddesinin uygulanmasına ilişkin fıkranın hükümden çıkartılması, bunun yerine "Sanığın, TCK.'nın 53. maddesinin 1. fıkrasının (a), (b) ve (d) bentlerinde yazılı haklardan 2. fıkra gereğince cezanın infazı tamamlanıncaya kadar yoksun bırakılmasına, 3. fıkra uyarınca sanığın kendi alt soyu yönünden 1. fıkranın (c) bendinin uygulanmasına yasal imkan bulunmadığına, kendi alt soyu dışındakiler yönünden ise 1. fıkranın (c) bendinde yazılı haklardan cezanın infazı tamamlanıncaya kadar yoksun bırakılmasına," ibaresinin yazılması, diğer kısımlarının aynen bırakılması suretiyle hükmün oyçokluğuyla DÜZELTİLEREK ONANMASINA, 17/06/2015 gününde karar verildi.
+
+KARŞI OY:
+
+Sanığın 4733 ve 5607 sayılı Yasa'lara Muhalefet suçlarını işlediği iddiası ile açılan davanın yargılaması sonucunda 4733 sayılı Yasa hükümleri uygulanmak suretiyle mahkumiyet kararı verilmiş ise de,
+5271 sayılı TCK.'nın 116/119. maddelerinde arama kararının hangi hallerde ve ne şekilde alınacağı kanun koyucu tarafından açıkça düzenlenmiş olup, sanık ve dava konusu kaçak eşya hakkında mahkemece verilmiş bir arama kararı olmadığı gibi, gecikmesinde sakınca olduğu gerekçesiyle Cumhuriyet Savcısı tarafından da verilmiş bir yazılı arama izni ya da Cumhuriyet Savcısı'na ulaşılamaması nedeniyle kolluk amirince verilmiş yazılı arama emri de bulunmaması karşısında, hukuka aykırı arama sonucu ele geçen eşyanın yasak delil niteliğinde olduğu, eşyanın kaçak olmasının durumu değiştirmeyeceği, sanığın da inkara yönelik savunmada bulunarak dava konusu eşyayı sahiplenmediği dikkate alınıp, Anayasa'nın 38/6, 5271 sayılı CMK'nun 206/2-a, 217/2, 230/1 madde ve fıkralarına göre, hukuka aykırı surette elde edilen delillere dayanılarak mahkumiyet hükmü kurulamayacağı gözetilerek, sanığın beraati yerine delillerin takdirinde yanılgıya düşülmek suretiyle yazılı şekilde hüküm kurulması yasaya aykırı olduğundan, yerel mahkeme kararının bozulması gerektiği düşüncesi ile sayın çoğunluğun düzeltilerek onama kararına katılmıyoruz.
