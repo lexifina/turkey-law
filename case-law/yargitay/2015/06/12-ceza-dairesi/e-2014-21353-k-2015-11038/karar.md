@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2014/21353 E. , 2015/11038 K.
+
+"İçtihat Metni"Mahkemesi : Asliye Ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm : TCK'nın 85/1, 62/1 maddeleri gereğince mahkumiyet
+
+Taksirle öldürme suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Taksirli suçlar açısından temel cezanın belirlenmesinde TCK’nın 61/1 ve 22/4. madde ve fıkralarında yer alan ölçütlerden olan failin kusuru, yaralı sayısı ve yaralanma derecesi, suçun işleniş biçimi ile suçun işlendiği yer ve zaman nazara alınmak suretiyle TCK’nın 3/1. maddesi uyarınca işlenen fiilin ağırlığıyla orantılı olacak şekilde maddede öngörülen alt ve üst sınırlar arasında hakkaniyete uygun bir cezaya hükmolunması gerekirken, meydana gelen olayda tam kusurlu olan sanık hakkında asgari hadden daha fazla uzaklaşılarak ceza tayin edilmesi gerektiğinin gözetilmemesi, aleyhe temyiz bulunmadığından, bozma nedeni yapılmamış, 17/01/2012 tarihli ölü muayene ve otopsi tutanağının zabıt katibi tarafından imzalanmaması, mahallinde düzeltilebilir yazım eksikliği olarak değerlendirilmiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın teşdide ve eksik araştırma ile hüküm kurulduğuna ilişkin sair temyiz itirazlarının reddine, ancak;
+Yargıtay Ceza Genel Kurulu'nun 07/07/2009 tarih 2009/9-62-191 sayılı kararında da vurgulandığı üzere, taksirli suçlar açısından temel cezanın belirlenmesinde TCK'nın 61/1. maddesinin (g) bendinde yer alan "failin güttüğü amaç ve saik" gerekçesine dayanılamayacağının gözetilmemesi;
+Kanuna aykırı olup, hükmün bu nedenle 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılamayı gerektirmeyen bu konuda, aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden, hükmün birinci paragrafındaki, “suç işleme sebep ve saikleri” ibaresinin hükümden çıkartılıp, sair yönleri usul ve yasaya uygun bulunan hükmün, DÜZELTİLEREK ONANMASINA, 17/06/2015 tarihinde oybirliğiyle karar verildi.
