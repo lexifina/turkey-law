@@ -1,0 +1,8 @@
+16. Hukuk Dairesi 2014/20751 E. , 2015/8036 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Dairemizin önceki günlü geri çevirme kararı ile davacının dayandığı 25.02.1961 tarihli 28 ve 49 sıra nolu tapu kayıtlarının onaylı örneklerinin ilk tesisten itibaren tüm (geldi-gitti kayıtlarıyla) tedavülleriyle gönderilmesi istenilmesine rağmen geri çevirme kararı gereklerinin kısmen yerine getirildiği, tapu kayıtlarının tedavüllerinde malik hanesi ve iktisap sebebi sütunlarının bu dahi (önceki kayıt gibi) olarak yer aldığı veya okunamadığı, önceki kayıtlar getirtilmediğinden iktisap sebebinin bilinemediği ve yine bu kayıtların geldisi olan Teşrinsani 341 tarihli ve 27 ile 35 nolu tapu kayıtlarının gönderilmediği anlaşıldığından;
+1- Davacının dayandığı 25.02.1961 tarihli 28 ve 49 sıra nolu tapu kayıtlarının geldisi olan Teşrinsani 341 tarihli ve 27 ile 35 nolu tapu kayıtlarının,
+2- Davacının dayandığı 25.02.1961 tarihli 28 ve 49 sıra nolu tapu kayıtlarının onaylı örneklerinin tarih, malik ve iktisap sebebi sütunlarının açıkça ve (bilgisayar veya daktilo ile yazılı şekilde) okunaklı olarak gösterir şekilde, tesisinden itibaren tüm tedavüllerinin, birbirini takip eder şekilde getirtilerek dosyaya konulması, gelen cevapların ilgili hakim tarafından titizlikle incelenerek yeniden geri çevirmeye sebebiyet verilmeksizin temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 17.06.2015 gününde oybirliğiyle karar verildi.
