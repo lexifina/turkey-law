@@ -1,0 +1,14 @@
+15. Ceza Dairesi 2014/23283 E. , 2015/26963 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Mala zarar verme
+HÜKÜM : Düşme
+
+Dosya incelenerek gereği düşünüldü;
+Mala zarar verme suçu başkasının mülkiyetinde bulunan taşınır veya taşınmaz malın kısmen veya tamamen yıkılması, tahrip edilmesi, yok edilmesi, bozulması kullanılamaz hâle getirilmesi veya kirletilmesiyle oluşur. Bu bakımdan, söz konusu suç, seçimlik hareketli bir suçtur. Yıkma, yalnızca taşınmazlar için söz konusudur. Taşınmazın önceki kullanış biçimine uygun olarak bir daha kullanılamaz duruma getirilmesini ifade eder. Yok etme, suça konu şeyin maddî varlığını ortadan kaldırmaktır. Bozma, suça konu şeyin, amacına uygun olarak kullanılması olanağını ortadan kaldırmaktır. Kirletme, başkasının binasının duvarına yazı yazmak, resim yapmak, afiş ve ilân yapıştırmak şeklinde gerçekleştirilmektedir.
+Sanığın, mağdureye ait evin penceresini kırdığı somut olayda; mağdurenin şikayetçi olmaması nedeniyle verilen düşme kararında bir isabetsizlik görülmemiştir.
+Sanık hakkında CMK'nın 231. maddesi gereğince hükmün açıklanmasının geri bırakılması kararı verildiği, ancak denetim süresi içerisinde yeni bir suç işlemesi nedeniyle yeniden yargılama yapıldığı, yapılan bu yargılama sırasında mağdure ve sanığın tekrar beyanlarının alındığı ve şikayetten vazgeçme nedeniyle davanın düşürülmesine karar verilmesine yönelik kabulde bir isabetsizlik görülmemiştir.
+Hükmün açıklanmasının geri bırakılması kararının davayı sonuçlandıran bir hüküm olmaması, ayrıca sanık hakkında hükmün açıklanması sırasında bu defa şikayet şartı yokluğu nedeniyle düşme kararı verilmesi, hükmün açıklanmasının geri bırakılması müessesenin işlevi açısından maddi ceza hukuku normu özelliği yanı sıra ceza muhakemesi hukuku normu özelliğinin de bulunması ve bunun sonucu olarak kıyas imkanının da bulunduğu gözetilerek 5271 sayılı CMK'nın 231/11. maddesindeki: "Denetim süresi içinde kasten yeni bir suç işlemesi veya denetimli serbestlik tedbirine ilişkin yükümlülüklere aykırı davranması halinde, mahkeme hükmü açıklar. Ancak mahkeme, kendisine yüklenen yükümlülükleri yerine getiremeyen
+
+sanığın durumunu değerlendirerek; cezanın yarısına kadar belirleyeceği bir kısmının infaz edilmemesine ya da koşullarının varlığı halinde hükümdeki hapis cezasının ertelenmesine veya seçenek yaptırımlara çevrilmesine karar vererek yeni bir mahkûmiyet hükmü kurabilir." şeklindeki uygulamalaradan daha lehe olduğu için tebliğnamedeki düşünceye iştirak edilmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, Cumhuriyet savcısının yerinde görülmeyen temyiz itirazının reddiyle hükmün ONANMASINA, 17.06.2015 tarihinde oybirliğiyle karar verildi.
