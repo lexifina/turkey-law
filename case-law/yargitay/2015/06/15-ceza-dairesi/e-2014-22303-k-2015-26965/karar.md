@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2014/22303 E. , 2015/26965 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Mala zarar verme
+HÜKÜM : Beraat
+Dosya incelenerek gereği düşünüldü;
+Mala zarar verme suçu başkasının mülkiyetinde bulunan taşınır veya taşınmaz malın kısmen veya tamamen yıkılması, tahrip edilmesi, yok edilmesi, bozulması kullanılamaz hâle getirilmesi veya kirletilmesiyle oluşur. Bu bakımdan, söz konusu suç, seçimlik hareketli bir suçtur. Yıkma, yalnızca taşınmazlar için söz konusudur. Taşınmazın önceki kullanış biçimine uygun olarak bir daha kullanılamaz duruma getirilmesini ifade eder. Yok etme, suça konu şeyin maddî varlığını ortadan kaldırmaktır. Bozma,suça konu şeyin, amacına uygun olarak kullanılması olanağını ortadan kaldırmaktır. Kirletme, başkasının binasının duvarına yazı yazmak, resim yapmak, afiş ve ilân yapıştırmak şeklinde gerçekleştirilmektedir.
+Sanığın zilyetliğinde bulunan vakıf arazisinin yapılan imar değişikliği sonucu mülkiyetinin katılana geçtiği, katılanın suça konu taşınması satın almadan önce taşınmaz üzerinde sanığın diktiği zeytin ve dut ağaçlarının bulunduğu, katılan taşınmazı satın aldığında da bu hususu bildiği, taşınmazı satın aldıktan sonra sanıktan dikmiş olduğu ağaçları kesmesini, araziyi satacağını söylediği, sanığın da dikmiş olduğu iki adet zeytin ve bir adet dut ağacını keserek odun yaptığı, katılanın sanıktan ağaçların bedelini istediği, sanığın da kabul etmemesi üzerine hakkında şikayetçi olduğu olayda, mala zarar verme suçunun unsurları bulunmadığındn verilen beraat kararında bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, katılanın yerinde görülmeyen temyiz itirazlarının reddiyle, hükmün ONANMASINA, 17.06.2015 tarihinde oybirliğiyle karar verildi.
