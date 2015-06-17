@@ -1,0 +1,12 @@
+19. Hukuk Dairesi 2014/19006 E. , 2015/8990 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki itirazın iptali davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kabulüne yönelik olarak verilen hükmün süresi içinde davalı vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+
+- K A R A R -
+Davacı vekili, müvekkili aleyhine davalı yanca ilamlı icra yoluyla yapılan icra takibinde müvekkilinin emekli maaşına haciz konulduğunu, sözkonusu haczin kaldırılması için şikayet yolu ile açılan davada... İcra Hukuk Mahkemesi’nin 25.06.2012 tarih, 2012/223 E, 2012/419 K sayılı kararı ile emekli maaşı üzerine konulan haczin 28.01.2011 tarihinden geçerli olacak şekilde kaldırılmasına karar verildiğini, 28.01.2011 tarihinden itibaren hukuka aykırı olarak yapılan kesintilerin kesinti tarihinden itibaren işlemiş faizi ile birlikte davalıdan tahsili için davalı aleyhine girişilen icra takibinin haksız itiraz sonucu durduğunu ileri sürerek, itirazın iptali ile takibin devamına icra inkar tazminatına karar verilmesini talep ve dava etmiştir.
+Davalı vekili, davacının kesintinin yapıldığı icra dosyasından anılan icra mahkemesi kararına dayanarak iade isteminde bulunabileceğini, davacının talebinin haksız olduğunu belirterek, davanın reddine karar verilmesini istemiştir.
+Mahkemece yapılan yargılama ve alınan bilirkişi raporu sonucunda, davacının emekli maaşından yapılan kesintinin iadesi isteminde haklı olduğu, talebi ile bağlı kalındığı gerekçesiyle davanın kabulüne itirazın iptali ile takibin devamına ve icra inkar tazminatına karar verilmiş, hüküm davalı vekilince temyiz edilmiştir.
+Davacının emekli maaşından kesinti yapılamayacağına dair... İcra Hukuk Mahkemesi'nin 25.06.2012 tarih, 2012/223 E., 2012/419 K. sayılı ilamı uyarınca, icra müdürlüğü tarafından davacının emekli maaşından yapılan kesintinin yasal dayanağı kalmamıştır. İİK.nun 40. maddesi uyarınca davacı usulsüz yapılan kesintinin iadesi için icra dairesinden icranın iadesi isteminde bulunabilir. Bu durumda davacının dava açmakta hukuki yararı bulunmamaktadır. Mahkemece bu yönler gözetilmeksizin işin esasına girilerek yazılı şekilde karar tesisinde isabet görülmemiştir.
+SONUÇ:Yukarıda açıklanan nedenlerle hükmün davalı yararına BOZULMASINA, bozma nedenine göre sair temyiz itirazlarının şimdilik incelenmesine yer olmadığına, peşin harcın istek halinde iadesine, 17.06.2015 gününde oybirliğiyle karar verildi.
