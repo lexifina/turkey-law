@@ -1,0 +1,8 @@
+21. Ceza Dairesi 2015/1509 E. , 2015/2086 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgenin düzenlenmesinde yalan beyan
+HÜKÜM : Mahkumiyet
+
+Bir suç soruşturmasının bulunmadığı veya beyanın resmi bir belgeye dayanak teşkil etmediği hallerde, kamu görevlisinin göreviyle bağlantılı olarak sorması durumunda, kimliği hakkında gerçeğe aykırı beyanda bulunulması veya kimlik ve adresle ilgili bilgi vermekten kaçınılması halinde eylemin Kabahatler Kanunu’nun 40/1. maddesindeki kimliği hakkında yalan beyanda bulunmak idari yaptırımını gerektireceği cihetle, sanığın oluşu kabul edilen eyleminin, Kabahatler Kanunu’nun 40. maddesinin birinci fıkrasına uygun bulunduğu gözetilmeden suç vasfında yanılgı sonucu yazılı şekilde hüküm kurulması,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, ancak sanığın lehine bulunan ve eylemine uyan 5326 sayılı Yasanın 40/1. maddesinde öngörülen idari para cezasının miktarına göre aynı Yasanın 20/2-c maddesinde yazılı soruşturma zamanaşımının eylemin gerçekleştiği 26.08.2009 tarihinden temyiz inceleme tarihine kadar gerçekleştiği anlaşıldığından yeniden yargılama yapılmasını gerektirmeyen bu hususta 1412 sayılı CMUK’nun 22 ve Kabahatler Kanununun 24. maddesinin verdiği yetkiye dayanılarak karar verilmesi mümkün bulunduğundan Kabahatler Kanununun 20/1. maddesi uyarınca sanık hakkında İDARİ PARA CEZASI VERİLMESİNE YER OLMADIĞINA, 17.06.2015 gününde oybirliği ile karar verildi.
