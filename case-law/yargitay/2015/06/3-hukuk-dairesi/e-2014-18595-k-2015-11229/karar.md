@@ -1,0 +1,18 @@
+3. Hukuk Dairesi 2014/18595 E. , 2015/11229 K.
+
+"İçtihat Metni"MAHKEMESİ : ANKARA 4. TÜKETİCİ MAHKEMESİ
+TARİHİ : 30/05/2014
+NUMARASI : 2014/252-2014/862
+
+Taraflar arasındaki menfi tespit davasının mahkemece yapılan yargılaması sonucunda, davanın reddine yönelik olarak verilen hükmün, süresi içinde davacı vekili tarafından temyiz edilmesi üzerine; temyiz dilekçesinin kabulüne karar verildikten sonra, dosya içerisindeki kağıtlar okunup gereği düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+Davacı vekili dilekçesi ile; davalı şirketin müvekkili aleyhine takip başlattığını, ödeme emrinde görünen ... no.lu telefon hattı için müvekkilinin abonelik sözleşmesi yapmadığı gibi hiçbir zaman da bu hattı kullanmadığını, .... no.lu hattı ise uzun bir süre kullandıktan sonra hattın borç nedeniyle kullanıma kapatıldığını, ödeme emrindeki 26.01.2005 dönemine ait 955TL borca bir itirazları olmamakla birlikte hattın kullanıma kapatıldıktan sonraki döneme ait kullanımın müvekkile ait olmadığını iddia ederek, müvekkili aleyhine yürütülen takip dosyasında 955TL dışında borçlu olmadığının tespitini talep ve dava etmiştir.
+Davalı vekili cevap dilekçesi ile; davacının açtığı menfi tespit davasının haksız ve dayanaksız olduğunu, takip konusu alacağın sözleşmeye ve faturaya dayandığını savunarak davanı reddini dilemiştir.
+Mahkemece; 15.03.2013 tarihli bilirkişi raporu ile D.. V.. adına düzenlenmiş, 03.02.2005 tanzim tarihli, .... GSM numarasını havi Turkcell abonelik sözleşmesi'nde ve yine D.. V.. adına düzenlenmiş ve yine ... GSM numarasını içeren (Bila tarihli) Turkcell abonelik sözleşmesi içeriğinde"Abone Adı Soyadı İmza" bölümlerine tersim olunmuş imzaların davacı D.. V.. elinden çıkmış olduğu tespit edildiği gerekçesi ile davanın reddine karar verilmiş, hüküm davacı vekili tarafından temyiz edilmiştir.
+Dosyadaki yazılara, kararın dayandığı delillerle kanuni gerektirici sebeplere ve özellikle delillerin takdirinde bir isabetsizlik görülmemesine göre, sair temyiz itirazları yerinde değildir. Ancak;
+Davalı Turkcell AŞ davacı aleyhine Ankara 12.İcra Dairesinin 2011/11326E sayılı dosya ile; .... ve ....no.lu hatların ödenmeyen faturaları nedeniyle toplam 4.095,30TL'lik takip başlatmıştır. Davacı vekili ise ... no.lu hattın müvekkiline ait olmadığını iddia etmiş ancak yapılan imza incelemesinde bu hatta ilişkin abonelik sözleşmesinde bulunan imzanın davacı müvekkiline ait olduğu tespit edilmiştir. Bu hatta ilişkin mahkemenin red kararında bir isabetsizlik bulunmamaktadır.
+Ancak; davacı vekili ... no.lu hatta ilişkin olarak ise müvekkilinin uzun süre bu hattı kullandığı fakat daha sonra kullanıma kapatıldığını, takip dosyasındaki 26.01.2005 son ödeme tarihli fatura dışındaki faturalara ait kullanımın müvekkiline ait olmadığını iddia etmiştir. Ne var ki mahkemece davacı vekilinin bu iddiasına ilişkin her hangi bir inceleme yapılmaksızın ....no.lu hatta ait abonelik sözleşmesinde bulunan imzanın davacıya ait olduğundan bahisle davanın reddine karar verilmiştir.
+O halde mahkemece; davacı vekilinin .... no.lu hatta yönelik iddialarına ilişkin taraf delilleri toplanarak gerekirse bilirkişiden rapor alınmak suretiyle oluşacak sonuca göre bir karar verilmesi gerekirken eksik inceleme ve yanılgılı değerlendirme ile davanın reddi doğru görülmemiş bozmayı gerektirmiştir.
+SONUÇ: Yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA ve peşin alınan temyiz harcının istek halinde temyiz edene iadesine, 17.06.2015 tarihinde oybirliğiyle karar verildi.
