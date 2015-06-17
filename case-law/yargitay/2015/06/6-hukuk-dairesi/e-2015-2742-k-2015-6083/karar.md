@@ -1,0 +1,10 @@
+6. Hukuk Dairesi 2015/2742 E. , 2015/6083 K.
+
+"İçtihat Metni"MAHKEMESİ : . Asliye Hukuk Mahkemesi
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı elatmanın önlenmesi ve ecrimisil tazminatının tahsili davasına dair karar, davacı tarafından süresi içinde temyiz edilmiş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Dava, elatmanın önlenmesi ve ecrimisil istemine ilişkindir. Mahkemece görevsizlik kararı verilmiş, hüküm davacı vekili tarafından temyiz edilmiştir.
+Davacı vekili, dava dilekçesinde; mülkiyeti müvekkiline ait taşınmazın dava dışı ... San. ve Tic. Ltd. Şti'ne kiraya verildiğini, kira sözleşmesinde kiralananın devrinin yasaklandığını, davalının herhangi bir yazılı kira sözleşmesine dayalı olmaksızın taşınmazı işgal ettiğini belirterek elatmasının önlenmesini ve ecrimisil tazminatının tahsilini talep etmiştir. Davalı, alt kiracı olduğunu beyanla davanın reddini savunmuştur. Mahkemece, davacı ile üst kiracı arasında düzenlenmiş bir kira sözleşmesi olduğu, alt kiracı ile yapılan kira sözleşmesinin geçerli olup olmadığı, davalının geçerli bir kira sözleşmesine göre taşınmazı kullanıp kullanmadığı hususularının değerlendirilip tartışılmasının görevli mahkemeye ait olduğu, davada Sulh Hukuk Mahkemesinin görevli olduğu gerekçesiyle görevsizlik kararı verilmiştir.
+Dava, mülkiyet hakkına dayalı elatmanın önlenmesi ve ecrimisil istemine ilişkindir. Dava, mülkiyet hakkına dayalı elatmanın önlenmesi ve ecrimisil davası olduğuna göre uyuşmazlığın çözümünde görevli mahkeme 6100 sayılı HMK’nun 2. maddesi uyarınca Asliye Hukuk Mahkemesidir. Bu nedenle Mahkemece, davanın esasının incelenmesi, sonucuna göre bir karar verilmesi gerekirken, yazılı gerekçe ile görevsizlik kararı verilmesi doğru değildir.
+Hüküm bu nedenle bozulmalıdır.
+SONUÇ:Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulü ile 6100 sayılı HMK.ya 6217 Sayılı Kanunla eklenen geçici 3.madde hükmü gözetilerek HUMK.nın 428.maddesi uyarınca hükmün BOZULMASINA, istek halinde peşin alınan temyiz harcının temyiz edene iadesine, 17/06/2015 tarihinde oybirliğiyle karar verildi.
