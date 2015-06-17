@@ -1,0 +1,14 @@
+15. Hukuk Dairesi 2014/6622 E. , 2015/3440 K.
+
+"İçtihat Metni"Mahkemesi :Gediz Asliye Hukuk Hakimliği
+Tarihi :15.07.2014
+Numarası :2012/66-2014/369
+
+Yukarıda tarih ve numarası yazılı hükmün temyizen tetkiki davalı vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+
+- K A R A R -
+
+Dava, eser sözleşmesinden kaynaklanan iş bedeli alacağının tahsili için yapılan icra takibine vaki itirazın iptâli, takibin devamı ve %40 icra inkâr tazminatı tayini istemine ilişkindir. Mahkemece davanın kabulüne dair verilen karar davalı vekili tarafından temyiz edilmiştir.
+1-Dosyadaki yazılara, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere ve özellikle delillerin takdirinde bir isabetsizlik bulunmamasına göre davalı vekilinin aşağıdaki bendin kapsamı dışında kalan sair temyiz itirazları yerinde görülmemiş, reddi gerekmiştir.
+2-İcra takip talebinde 13.450,00 TL asıl alacak ile 984,98 TL işlemiş faizden oluşan toplam 14.434,98 TL alacağın takip tarihinden itibaren uygulanacak yasal faiziyle birlikte tahsili istenmiş, davalı borçlu tarafından borcun tamamına itiraz edilmiştir. Dava dilekçesinde harca esas değer 13.450,00 TL olarak gösterilmiş ve bu miktar üzerinden harç yatırılmıştır. Harç yatırılan miktar takip talebindeki asıl alacağa karşılık geldiğinden ve sonradan harç ikmâli de yapılmadığından eldeki davanın takip talebindeki asıl alacakla sınırlı olarak açıldığının kabulü gerekir. Takip talebindeki faiz alacağı ile ilgili olarak harcı yatırılmak ya da sonradan tamamlanmak suretiyle usulen açılmış bir dava bulunmamaktadır. 6100 sayılı HMK'nın 26. maddesi uyarınca hakim tarafların talep sonucuyla bağlı olup ondan fazlasına karar veremeyeceğinden mahkemece talebin aşılarak işlemiş faiz alacağı yönünden de hüküm kurulması yasaya aykırı olmuştur. Kararın bu nedenle bozulması gerekirse de, yanlışlığın giderilmesi yeniden yargılama yapılmasını gerektirmediğinden, HMK'nın geçici 3. maddesi yollaması ile HUMK'nın 438/VII. maddesi gereğince kararın düzeltilerek onanması uygun bulunmuştur.
+SONUÇ: Yukarıdaki 1. bentte açıklanan nedenlerle davalı vekilinin sair temyiz itirazlarının reddine, 2. bent uyarınca kabulü ile kararın hüküm fıkrasının 1 numaralı bendinin karar metninden çıkarılmasına, yerine "Davanın KABULÜ ile Gediz 1. İcra Müdürlüğü'nün 2012/125 esas sayılı icra takip dosyasındaki borçlunun itirazının iptaline, takibin 13.450,00 TL asıl alacak bakımından devamına" cümlesinin eklenmesine, hükmün değiştirilmiş bu şekliyle DÜZELTİLEREK ONANMASINA, ödediği temyiz peşin harcının istek halinde temyiz eden davalıya geri verilmesine, karara karşı tebliğ tarihinden itibaren 15 gün içinde karar düzeltme isteminde bulunulabileceğine 17.06.2015 gününde oybirliğiyle karar verildi.
