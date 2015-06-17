@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2014/14754 E. , 2015/11011 K.
+
+"İçtihat Metni"Mahkemesi: Sulh Ceza Mahkemesi
+Suç : Trafik güvenliğini tehlikeye sokma
+Hüküm : CMK'nın 231. maddesi uyarınca açıklanan TCK'nın 179/2, 62, 50/1-a, 52/2 maddeleri gereğince mahkumiyet
+
+Trafik güvenliğini tehlikeye sokma suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle;
+Trafik güvenliğini tehlikeye sokma suçundan sanık hakkında yapılan yargılama sonucunda, Türk Ceza Kanunu'nun 179/2, 62. maddeleri gereğince 25 gün hapis cezası ile cezalandırılmasına, 5271 sayılı Ceza Muhakemesi Kanunu'nun 231/5. maddesi gereğince sanık hakkındaki hükmün açıklanmasının geri bırakılmasına, aynı maddenin 8. fıkrası uyarınca 5 yıllık denetim süresine tâbi tutulmasına dair ... Sulh Ceza Mahkemesinin 24/01/2011 tarihli ve 2010/1367 esas, 2011/71 karar sayılı kararını müteakip sanığın deneme süresi içerisinde 03/09/2012 tarihinde kasten yaralama suçunu işlediği ve ... Sulh Ceza Mahkemesi’nin bu suçtan sanığın mahkumiyetine karar verdiği ve hükmün 27/03/2013 tarihinde kesinleştiği ve ihbar üzerine dosya yeniden ele alınarak önceki hükmün 5271 sayılı Ceza Muhakemesi Kanunu'nun 231/11. maddesi gereğince açıklanmasına dair Mahkemenin 25/10/2013 tarihli ve 2013/330 - 2013/662 sayılı kararını kapsayan dosya incelendi.
+Motosiklet ehliyeti bulunmayan sanığın, olay tarihinde, saat 19:00 sıralarında, sevk ve idaresindeki motosiklet ile yayalara ait yaya geçidini kullanarak, karşı tarafa geçmek istediği sırada, istikametine göre sol taraftan gelen bir araçla çarpması şeklinde meydana gelen olayda, sanığın motosikletini, kişilerin hayatı, sağlığı ve malvarlığı açısından tehlikeli oluşturabilecek şekilde kullandığı anlaşılmakla;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre sanığın, tayin edilen cezanın haksız olduğuna ilişkin temyiz itirazlarının reddiyle, hükmün isteme uygun olarak ONANMASINA, 17/06/2015 tarihinde oybirliğiyle karar verildi.
