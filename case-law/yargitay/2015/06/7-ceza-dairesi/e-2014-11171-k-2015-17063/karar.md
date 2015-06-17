@@ -1,0 +1,9 @@
+7. Ceza Dairesi 2014/11171 E. , 2015/17063 K.
+
+"İçtihat Metni"MAHKEMESİ : Asliye Ceza Mahkemesi
+SUÇ : 5607 sayılı Yasa'ya Muhalefet
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+1-Mahkeme kararında "sanığın daha önce elektrik hırsızlığı suçu nedeniyle almış olduğu hükmün açıklanmasının geri bırakılmasına ilişkin sabıkasının bulunduğundan sanık hakkında yeniden 5271 sayılı CMK.'nın 231/5 maddesinin takdiren uygulanmasına yer olmadığına” şeklinde gerekçe gösterilmiş ise de, sanığın adli sicil kaydında mahkumiyete esas teşkil eden hükümlülüğünün bulunmadığı ancak, önceki eylemi nedeniyle hükmün açıklanmasının geri bırakılmasına dair karar bulunduğu, bu kararın kasıtlı suçtan mahkumiyet anlamında olmadığından hükmün açıklanmasının geri bırakılmasının yeniden değerlendirilmesine engel teşkil etmediği gözetilmediği gibi, sanığın savunmasında hükmün açıklanmasının geri bırakılması müessesesinden yararlanmak istediğini de beyan ettiği ve kamu zararı olan "eşyanın ithalinde öngörülen gümrük vergileri ve diğer eş etkili vergiler ile mali yükler toplam tutarı” olan 1.048,88TL'yi de 28.02.2012 tarih ve 0998507 sayılı makbuzla ödediği de gözetilerek bir karar verilmesi gerekirken, adli sicil kaydındaki hükmün açıklanmasının geri bırakılması kararının varlığından bahisle ve başka bir gerekçe gösterilmeden yazılı şekilde hüküm tesisi,
+2-Dava konusu ve kaçak olduğu tespit edilen 1040 kg. muzun müsaderesi veya iadesi hususunda karar verilmemesi,
+Yasaya aykırı, katılan Gümrük İdaresi temsilcisinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün 5320 sayılı Yasa'nın 8/1. maddesi uyarınca yürürlükte bulunan 1412 sayılı CMUK.'nun 321. maddesi uyarınca BOZULMASINA, 17.06.2015 tarihinde oybirliğiyle karar verildi.
