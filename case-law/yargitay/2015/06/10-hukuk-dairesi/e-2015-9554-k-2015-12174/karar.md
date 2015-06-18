@@ -1,0 +1,4 @@
+10. Hukuk Dairesi 2015/9554 E. , 2015/12174 K.
+
+"İçtihat Metni" ... adına Av. ... ile 1-) ... Başkanlığı adına Av. ... 2-) ... adına Av. ... arasındaki dava hakkında ... 11. İş Mahkemesi’nden verilen 19.12.2014 gün ve 2012/311-2014/1106 E.-K. sayılı hükmün temyiz yolu ile incelenmesi taraflar vekilleri tarafından istenilmesi üzerine dosya incelendi, gereği düşünüldü :
+Davalı ...’nin 5018 sayılı Kamu Mali Yönetimi ve Kontrol Kanununa ekli II sayılı cetvelde sayılan Özel Bütçeli İdareler arasında yer almadığı ve Harçlar Kanununun 13/j maddesi uyarınca dava ve takip işlerinde teminat yatırmak ile harç yatırmaktan muaf Kurum ve Kuruluşlardan olmadığı gözetilerek, bu davalıdan temyiz yoluna başvuru ve temyiz karar harcı tahsil edilerek makbuzu dosyaya eklendikten sonra gönderilmek üzere dosyanın yerel mahkemesine GERİ ÇEVRİLMESİNE, temyiz itirazlarının bu eksiklik giderilip dosya geldikten sonra incelenmesine, 18.06.2015 gününde oybirliğiyle karar verildi.
