@@ -1,0 +1,9 @@
+8. Ceza Dairesi 2014/36844 E. , 2015/19444 K.
+
+"İçtihat Metni"MAHKEMESİ : Asliye Ceza Mahkemesi
+SUÇ : Banka veya kredi kartlarının kötüye kullanılması
+HÜKÜM : Beraat
+
+Gereği görüşülüp düşünüldü:
+Katılanın, sanık ....' den mal ve hizmet alımı yapılmış gibi kredi kartından komisyon karşılığında para çekmesini istediği, ancak sanık ...'in tak- sitli çekim yapmaması nedeniyle, katılanın kartını alarak sanık ...'in işyerinden kontör satışı yapılmış gibi 27.400 TL'lik taksitli çekim yaptırdığı, sanık ... 'in para olmadığını daha sonra gelmesini söyleyerek katılana parasını vermediği, iki gün sonra parasını almaya gelen katılana sanık ..'in parayı sanık ...in bir elemanına verdiğini onun da parayı alarak kaçtığını beyan ettiği olayda, sanıkların eyleminin fikir ve eylem birliği içerisinde TCK.nun 241. maddesi uyarınca tefecilik suçunu oluşturacağı cihetle, katılan vekilinin sanıklar hakkında tefecilik suçundan ayrıca suç duyurusunda bulunduklarını, soruşturmanın devam ettiğini bildirmesi karşısında, sanıkların mükerrer cezalandırılmalarının önlenmesi bakımından öncelikle sanıklar hakkında tefecilik suçundan açılmış bir soruşturmanın bulunup bulunmadığı ve akıbeti araştırılıp, dava açılması halinde mümkün olduğunda davaların birleştirilmesi, aksi halde incelenerek dosya içerisine alınıp bu davayı ilgilendiren delillerin onaylı örneklerinin dosyaya konulduktan sonra sanıkların hukuki durumunun takdir ve tayini gerekirken eksik araştırmayla yazılı şekilde hükümler kurulması,
+Yasaya aykırı, Cumhuriyet Savcısı ve katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükümlerin bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi gereğince (BOZULMASINA), 18.06.2015 gününde oybirliğiyle karar verildi.
