@@ -1,0 +1,7 @@
+8. Hukuk Dairesi 2014/13820 E. , 2015/13389 K.
+
+"İçtihat Metni"MAHKEMESİ : Asliye Hukuk Mahkemesi
+DAVA TÜRÜ : Tespit istemli
+
+... Bakanlığı ....... Dairesi Başkanlığı'nın 30.12.2013 tarih ve 9919 sayılı yazıları ile; dosyadaki tüm belgelerin taranarak sisteme aktarılması, dosyanın elektronik ortamda Yargıtay'a gönderilmesinin sağlanması, dosyada fiziki imkansızlık nedeniyle taranamamış belge varsa dosyanın fiziki olarak gitmesi seçeneğinin seçilerek temyiz formunun buna göre doldurularak, dosyanın fiziki olarak gönderilmesi gerektiği belirtilmiştir.
+Elektronik olarak Dairemize gönderilen dava dosyasının UYAP ortamında incelenmesinde; dosyanın eksiksiz taranarak elektronik ortama aktarılmadığı, görülmüştür. Temyize konu olarak....Asliye Hukuku Mahkemesi'nin 2012/358 Esas-2014/22 Karar sayılı dosya kapsamında tapu kayıtları, pafta, kroki, keşif tutanağı, bilirkişi raporları, vs. belgelerin olduğu da dikkate alınarak temyiz incelemesinin sağlıklı yapılabilmesi amacıyla UYAP ekranndan dosyanın fiziki gönderilmesi seçeneği seçilerek dosyanın fiziki olarak gönderilmesi ve taraflar arasında görülen dava konusu taşınmazda ortaklığın giderilmesine ilişkin olduğu anlaşılan... Sulh Hukuk Mahkemesi'nin 2012/51 Esas sayılı dosyasının kesinleşmiş ise aslının, kesinleşmemiş ise onaylı örneğinin dosya arasına alınması ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın Yerel Mahkemesi'ne GERİ ÇEVRİLMESİNE, 18.06.2015 tarihinde oybirliğiyle karar verildi.
