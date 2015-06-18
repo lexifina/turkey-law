@@ -1,0 +1,16 @@
+13. Hukuk Dairesi 2014/25259 E. , 2015/20805 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki alacak davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kısmen kabulüne kısmen reddine yönelik olarak verilen hükmün süresi içinde davalı tarafından temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+
+KARAR
+
+Davacı, davalıya borç para verdiğini ancak ödemediğini ileri sürerek 14.000 TL.nin faizi ile ödetilmesini istemiştir.
+Davalı, duruşmaya gelmemiştir.
+Mahkemece, davanın kısmen kabulü ile, 10.000 TL.nin faizi ile davalıdan tahsiline karar verilmiş; hüküm, davalı tarafından temyiz edilmiştir.
+1-Savunma hakkı Anayasanın 36.maddesinde güvence altına alındığı gibi, karar tarihinde yürürlükte bulunan HMK.nun 27.maddesi hükmüne göre de, davanın tarafları, müdahiller ve yargılamanın diğer ilgilileri, kendi hakları ile bağlantılı olarak hukuki dinlenilme hakkına sahip olup, başka bir anlatımla, davalıya savunma hakkını kullanma olanağı verilmeden hüküm kurulamaz. HMK.'nın 320/1.maddesinde "mahkeme mümkün olan hallerde tarafları duruşmaya davet etmeden dosya üzerinden karar vereceği" belirtilmişse de bunun ancak ön inceleme aşamasında ve "mümkün olan hallerde" olduğu belirtilmek suretiyle yasanın uygulama alanı dar bir çerçeve ile belirlenmiştir.
+HMK'nın 27.maddesinde belirtildiği üzere davanın taraflarının, kendi hakları ile bağlantılı olarak hukuki dinlenilme hakları mevcut olup, bu hak çerçevesinde tarafların açıklama ve ispat hakkını kullanabilmeleri gerekmektedir. Hukuki dinlenilme hakkının usul hukukundaki bir diğer yansıması ise, HMK madde 297/ 1-c bendinde yer almış olup buna göre, mahkemelerin gerekçeli kararlarında, tarafların iddia ve savunmalarının özeti, anlaştıkları ve anlaşamadıkları hususlar, çekişmeli vakıalar hakkında toplanan deliller, delillerin tartışılması ve değerlendirilmesi ile sabit görülen vakıalarla bunlardan çıkarılan sonuç ve hukuki sebeplerin belirtilmesi gerektiği vurgulanmaktadır.
+Eldeki davada; mahkemece davalıya, davacının dava dilekçesinde bildirdiği adresine duruşma gününü bildirir davetiye gönderildiği ve okunaksız şekilde tebligat kanununun 21. Maddesine göre tebliğ edildiğinin şerh düşüldüğü anlaşılmaktadır. Ancak davacının dayanağı sözleşme ile mernis kaydındaki adresinin farklı olduğu ve mahkeme kararının mernis adresine tebliği edildiği anlaşılmaktadır. Hal böyle olunca, Tebligat Kanunu hükümlerine uygun olmayan şekilde yapılan tebligatın geçerli olduğu kabul edilemez. Dava dilekçesi geçerli şekilde davalıya tebliğ edilmeden yargılama yapılarak hüküm verilmesi davalının savunma hakkının kısıtlanması sonucunu doğurur. O halde dava dilekçesinin usulüne uygun şekilde davalıya tebliği ile savunma hakkı tanındıktan sonra davanın esasının incelenmesi gerekirken, bu yönün gözardı edilerek yazılı şekilde hüküm kurulması usul ve yasaya aykırı olup bozmayı gerektirir.
+2-Bozma nedenine göre davalının sair temyiz itirazlarının şimdilik incelenmesine gerek görülmemiştir.
+SONUÇ: Yukarıda 1.bentte açıklanan nedenle kararın davalı yararına BOZULMASINA, 2.bentte açıklanan nedenle, davalının sair temyiz itirazlarının incelenmesine yer olmadığına, peşin alınan harcın istek halinde iadesine, 18.6.2015 gününde oybirliğiyle karar verildi.
