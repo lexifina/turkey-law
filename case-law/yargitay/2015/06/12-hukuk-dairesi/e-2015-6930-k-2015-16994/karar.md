@@ -1,0 +1,10 @@
+12. Hukuk Dairesi 2015/6930 E. , 2015/16994 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki alacaklı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+Alacaklı tarafından başlatılan genel haciz yolu ile ilamsız takipte borçluların, ... İcra Müdürlüğü'nün 2014/455 E.sayılı dosyasından 26/06/2014 günü yapılan ödeme emrine ilişkin tebliğ işleminin usulsüz olduğunu ileri sürerek, tebliğ tarihinin öğrenme tarihi olarak düzeltilmesini talep ettikleri, mahkemece işin esası incelenerek istemin kabulü ile tebliğ tarihinin beyan edilen öğrenme tarihi olarak düzeltilmesine karar verildiği anlaşılmaktadır.
+Ödeme emri tebliğ işleminin usulsüzlüğü iddiasının yasal dayanağı İİK.nun 16. maddesi olup, bu yöndeki şikayetin, aynı maddenin 1. fıkrası uyarınca usulsüz tebliğ işleminin öğrenildiği tarihten itibaren 7 günlük süre içerisinde icra mahkemesine bildirilmesi gerekir.
+Somut olayda, borçlular vekili, 12/09/2014 tarihli şikayet dilekçesinde ödeme emri tebliğ işleminden 03/07/2014 tarihinde haberdar olduklarını bildirmiş olup, takip dosyasında da 04/07/2014 tarihli borca itiraz dilekçeleri bulunduğu görülmektedir.
+Bu durumda, borçluların bildirdiği öğrenme tarihine göre, 12/09/2014 tarihinde icra mahkemesine yaptıkları başvuru, İİK'nun 16/1. maddesinde öngörülen yasal yedi günlük süreden sonra olup, istemin süresinde olmadığından reddi gerekirken şikayetin esası incelenerek kabulü yönünde hüküm tesisi isabetsizdir.
+SONUÇ : Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 18.06.2015 gününde oybirliğiyle karar verildi.
