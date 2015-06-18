@@ -1,0 +1,22 @@
+21. Hukuk Dairesi 2015/86 E. , 2015/14164 K.
+
+"İçtihat Metni"MAHKEMESİ :İş Mahkemesi
+
+Davacı, iş kazası sonucu maluliyetinden doğan maddi ve manevitazminatın ödetilmesine karar verilmesini istemiştir.
+Mahkeme ilamında belirtildiği şekilde, isteğin kısmen kabulüne karar vermiştir.
+Hükmün taraf vekillerince temyiz edilmesi üzerine temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+
+K A R A R
+
+1-Dosyadaki yazılara, toplanan delillere, hükmün dayandığı gerektirici nedenlere göre; davacının tüm, davalının aşağıdaki bendin kapsamı dışında kalan sair temyiz itirazlarının reddine,
+2-Dava, zararlandırıcı sigorta olayı sonucu sürekli iş göremezliğe uğrayan sigortalının maddi ve manevi zararlarının giderilmesi istemine ilişkindir.
+Mahkemece, 24.520,39 TL maddi, 10.000,00 TL manevi tazminatın davalıdan alınıp davacıya verilmesine karar verilmiştir.
+Dosya kapsamından manevi tazminat isteminin ıslah dilekçesi ile dile getirildiği, ıslah harcının yatırıldığı, başvuru harcının ise yatırılmadığı, maddi tazminat talebinin reddedilen kısmı üzerinden davalı lehine vekalet ücretine hükmedilirken hata yapıldığı anlaşılmaktadır.
+6100 sayılı H.M.K'nın 176 ve devam maddelerinde düzenlenmiş olan ıslah müessesesi, mahkemeye yöneltilmesi gereken tek taraflı ve açık bir irade beyanı ile tarafların dilekçelerinde belirttikleri vakıaları, dava konusunu veya istem sonucunun değiştirebilmesi imkanını sağlamaktadır. Usule ilişkin işlemlerin tamamen ya da kısmen ıslahı mümkündür. Ancak, her iki durumda da usulüne uygun açılmış bir davanın bulunması şarttır. Başka bir anlatımla ıslah, açılmış bir davada taraflarca yapılmış usule ilişkin işlemlere yönelik olarak yapılmalıdır. Bu bağlamda, yargılaması devam eden bir dava içinde ıslah ile ikinci bir davanın açılması olanağı bulunmamaktadır. Davacı isterse dava dilekçesini tamamen ıslah ederek dava konusunu değiştirebilirse de, yeni dava konusu önceki dava konusunun yerine geçer ve yine tek bir dava söz konusu olur.
+Öte yandan harca tabi davalarda her dava açılırken davalıdan başvurma harcı ile nispi harca tabi davalarda nispi karar ve ilam harcının dörtte biri peşin olarak alınır. Gerekli harçlar alındıktan sonra dava dilekçesi esas defterine kaydedilir ve dava, dava dilekçesinin esas defterine kayıt edildiği tarihte açılmış sayılır. Ancak, davacı peşin harç(nispi harç) yanında başvuru harcını da yatırarak yeni bir talepte bulunur ise bu durum yeni bir ek dava olarak nitelendirilmelidir.
+Somut olayda manevi tazminata ilişkin ıslah dilekçesinin, nispi harç yatırılmak suretiyle mahkemeye verilmesi ve fakat başvuru harcının yatırılmaması nedenleriyle bir ek dava dilekçesi olarak kabulü dahi mümkün değildir.
+Yine, karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi'nin 12/1. maddesinde; tarifenin ikinci kısmının ikinci bölümünde gösterilen hukuki yardımların konusu para veya para ile değerlendirilebiliyor ise avukatlık ücretinin, davanın görüldüğü mahkeme için Tarifenin İkinci Kısmında belirtilen maktu ücretlerin altında kalmamak kaydıyla, tarifenin üçüncü kısmına göre hesaplanacağının açıkça belirtilmesine rağmen, mahkemece maddi tazminatın red edilen kısmı üzerinden davalı yararına eksik vekalet ücreti takdir edilmesi hatalıdır.
+Bu açıklamalardan olarak, davacının ayrıca manevi tazminat davası açma hakkı saklı kalmak üzere manevi tazminata ilişkin ıslah isteminin reddine karar verilmesi, maddi tazminat talebinin reddedilen kısmı üzerinden davalı lehine hükmedilecek red vekalet ücretinin de maktu vekalet ücretinden az olmayacak şekilde takdir edilmesi gerekirken, davacının söz konusu ıslahına değer verilerek manevi tazminat isteminin kısmen kabulüne, davalı lehine maddi tazminat açısından red vekalet ücreti olarak maktu vekalet ücretinin altında kalacak şekilde 1.000,00 TL vekalet ücreti ödenmesine dair yazılı şekilde hüküm kurulması doğru olmamıştır.
+Mahkemece bu maddi ve hukuki olgular nazara alınmaksızın yazılı şekilde karar verilmesi usul ve yasaya aykırı olup bozma nedenidir.
+O halde davalının bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ:Hükmün yukarıda açıklanan nedenlerle BOZULMASINA,temyiz harcının istek halinde davalıya iadesine, aşağıda yazılı temyiz harcının davacıya yükletilmesine, 18/06/2015 gününde oybirliğiyle karar verildi.
