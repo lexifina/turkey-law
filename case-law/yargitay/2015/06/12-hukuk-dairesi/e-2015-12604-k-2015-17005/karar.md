@@ -1,0 +1,10 @@
+12. Hukuk Dairesi 2015/12604 E. , 2015/17005 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki şikayetçi tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Şikayetçi ... tarafından ortaklığın giderilmesi sonucu satışına karar verilen 12 parsel sayılı taşınmaza ilişkin 07.11.2014 tarihli ihalenin feshi talep edilmiş, mahkemece istemin aktif husumet yokluğundan reddine karar verilmiştir.
+Mahkeme kararında da belirtildiği üzere, İİK'nun 134/2. maddesinde; "İhalenin feshini, Borçlar Kanunu'nun 226. maddesinde yazılı sebepler de dahil olmak üzere yalnız satış isteyen alacaklı, borçlu, tapu sicilindeki ilgililer ve pey sürmek sureti ile ihaleye iştirak edenler, yurt içinde bir adres göstermek koşulu ile icra mahkemesinden şikayet yoluyla ihale tarihinden itibaren yedi gün içinde isteyebilirler" hükmüne yer verilmiştir.
+Somut olayda, ihale konusu taşınmazın tapu kaydının incelenmesinde, şikayetçi adına 16.07.2012 tarihli haczin bulunduğu, icra müdürlüğünce 24.09.2014 tarihinde satış kararı verilmesinin ardından satış ilanının şikayetçi haciz alacaklısı vekiline de 23.10.2014 günü tebliğ edildiği görülmektedir. Bu durumda şikayetçi haciz alacaklısı konumunda olup, İİK'nun 134/2. maddesi gereğince ihalenin feshini isteyebilecek tapudaki ilgililerdendir.
+O halde mahkemece şikayetin esası incelenerek oluşacak sonuca göre karar verilmesi gerekirken istemin aktif husumet yokluğundan reddine karar verilmesi isabetsizdir.
+SONUÇ : Şikayetçinin temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366. ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 18/06/2015 gününde oybirliğiyle karar verildi.
