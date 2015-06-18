@@ -1,0 +1,8 @@
+7. Ceza Dairesi 2014/29498 E. , 2015/17775 K.
+
+"İçtihat Metni"MAHKEMESİ : Asliye Ceza Mahkemesi
+SUÇ : 5607 sayılı Yasaya muhalefet
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Sanığın benzer eylemleri nedeniyle hakkında açılan davalar bakımından UYAP kayıtlarında yapılan incelemeye göre, dairemizin 2014/29420 Esas sırasına kayıtlı olan, ... Asliye Ceza Mahkemesi'nin 2012/2352 Esas ve 2013/466 Karar sayılı dosyasında suç tarihinin 24/10/2010 iddianame düzenleme tarihinin 30/12/2010 olduğu, temyiz edilmeden kesinleşen aynı Mahkemenin 2012/2353 Esas ve 2013/440 Karar sayılı dosyasında suç tarihinin 02/10/2010, iddianame tanzim tarihinin 28/01/2011 olduğu, yine temyiz edilmeden kesinleşen aynı Mahkemenin 2011/211esas ve 2011/587 karar sayılı dosyasında suç tarihin 07/11/2010, iddianame düzenleme tarihinin 02/02/2011 olduğu ve halen yargılaması devam eden ... Asliye Ceza Mahkemesi'nin 2015/1036 Esas sayılı dosyasında suç tarihin 30/10/2010 ve iddianame tanzim tarihinin ise 21/02/2011 olduğu gözetilerek, sanığın eylemlerinin TCK'nın 43/1 maddesi kapsamında kalıp kalmadığının belirlenmesi bakımından, kesinleşen dosyaların getirtilip incelenmesi ile anılan diğer dosyaların temyiz incelemesine konu bu dosya ile birleştirildikten sonra tüm delillerin birlikte değerlendirilerek sonucuna göre hüküm kurulması gerektiğinin gözetilmemesi,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görüldüğünden, sair hususları incelenmeyen hükmün 5320 sayılı Yasa'nın 8/1.maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321.maddesi uyarınca BOZULMASINA, 18/06/2015 gününde oybirliğiyle karar verildi.
