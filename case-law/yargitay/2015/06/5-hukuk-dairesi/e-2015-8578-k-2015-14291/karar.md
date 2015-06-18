@@ -1,0 +1,12 @@
+5. Hukuk Dairesi 2015/8578 E. , 2015/14291 K.
+
+"İçtihat Metni"MAHKEMESİ : İstanbul Anadolu 14. Asliye Hukuk Mahkemesi
+TARİHİ : 10/04/2013
+NUMARASI : 2012/136-2013/181
+
+Taraflar arasındaki kamulaştırmasız el atılan taşınmaz bedelinin tahsili davasının kısmen kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca DÜZELTİLEREK ONANMASI hakkında Daireden çıkan kararı kapsayan 09.06.2014 gün ve 2014/8685 Esas - 2014/16444 Karar sayılı ilama karşı davalı idare vekilince verilen dilekçe ile karar düzeltilmesi istenilmiş olmakla dosyadaki belgeler okunup gereği görüşülüp düşünüldü:
+- K A R A R -
+Kamulaştırmasız el atılan taşınmaz bedelinin tahsili istemine ilişkin davanın kısmen kabulüne dair mahkemece verilen karar, davalı idare vekilinin temyizi üzerine Dairemizce düzeltilerek onanmış, bu karara karşı davalı idare vekilince karar düzeltme isteminde bulunulmuştur.
+Dairemizin 09.06.2014 gün ve 2014/8685-2014/16444 sayılı düzelterek onama kararında karar harcının ve vekalet ücretinin maktu olarak alınmasına dair düzeltme yapılmış ise de; 13.03.2015 gün ve 29294 sayılı Resmi Gazete'de yayınlanan Anayasa Mahkemesinin 13.11.2014 gün ve 2013/95-2014/176 sayılı kararı ile;
+6487 sayılı Yasanın 21. maddesi ile 2942 sayılı kamulaştırma Kanununun başlığı ile birlikte değiştirilen geçici 6. maddesinin on üçüncü fıkrası “09.10.1956 ile 04.11.1983 tarihlerini kapsayan dönemde oluşan mağduriyetlerin giderilmesi amacıyla getirilen ve malikler aleyhine bir takım hükümler içeren bu istisnai düzenlemenin 04.11.1983 tarihinden sonraki dönem içinde uygulanmasının hukuk güvenliğini zedeleyeceği” gerekçesiyle Anayasanın 2. ve 35. maddelerine aykırı bulunarak iptal edilmiştir.
+Bu durumda; 04.11.1983 tarihinden sonraki döneme ilişkin el atmalarda nispi harca hükmedilmesi gerektiğinden, davalı idare vekilinin karar düzeltme isteminin kabulüne, Dairemizin 09.06.2014 gün ve 2014/8685-2014/16444 sayılı kararının karar düzeltme isteyenin sıfatı dikkate alınarak, 5. paragrafının tüm bentleriyle birlikte çıkartılmasına, yerine (Gerekçeli kararın hüküm fıkrasının 6. bendindeki (5.548,33-TL nispi) ibaresinin çıkartılmasına, yerine (1.320,00TL) ibaresinin yazılmasına,) cümlesinin yazılmasına, bu düzeltmenin Dairemizdeki karar aslına da İŞLENMESİNE, davalı idareden peşin alınan temyiz ile karar düzeltme harçlarının istenildiğinde iadesine ve temyize başvurma harcının Hazineye irad kaydedilmesine, 18.06.2015 gününde oybirliğiyle karar verildi.
