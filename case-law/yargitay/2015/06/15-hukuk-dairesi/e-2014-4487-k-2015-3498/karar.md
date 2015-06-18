@@ -1,0 +1,7 @@
+15. Hukuk Dairesi 2014/4487 E. , 2015/3498 K.
+
+"İçtihat Metni"Davacı-k.davalı M.. Dek. D..Doğrama Em. İnş. San. Ltd. Şti. ile davalı-k.davacı B..Tel.Tur.Petrol İnş. San. Tic. Ltd. Şti. arasındaki davadan dolayı Bakırköy 7. Asliye Ticaret Mahkemesince verilen 06.03.2014 gün ve 2011/127-2014/64 sayılı hükmün Yargıtayca incelenmesi taraf vekillerince istenilmekle dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+
+- K A R A R -
+
+Davalı ve karşı davacı vekili tarafından sunulan temyiz dilekçesi içeriğinden, hem asıl dava hakkında verilen davanın kısmen kabulüne dair kararın, hem de karşı dava hakkında verilen davanın reddine dair kararın temyiz edildiği anlaşılmaktadır. Asıl ve karşı dava birbirinden bağımsız davalar olup, her bir kararın temyiz incelemesinin yapılabilmesi için ayrı ayrı temyiz harçlarının yatırılması zorunludur. Asıl ve karşı davada ayrı ayrı verilen asıl davanın kısmen kabulüne yönelik olarak temyiz başvuru harcı ve nispi peşin harç alınmış, ancak karşı davanın reddine ilişkin kararın temyiz başvurusu nedeniyle alınması gereken maktu temyiz harcı alınmamıştır. Bu nedenle 6100 sayılı HMK'nın geçici 3. maddesi yollamasıyla 1086 sayılı HUMK'nın 434/III. maddesinde gösterilen prosedürün uygulanması suretiyle davalı ve karşı davacı tarafından eksik yatırılan harcın ikmâlinin sağlanması, ondan sonra dosyanın Dairemize gönderilmesi için mahalline GERİ ÇEVRİLMESİNE, 18.06.2015 gününde oybirliğiyle karar verildi.
