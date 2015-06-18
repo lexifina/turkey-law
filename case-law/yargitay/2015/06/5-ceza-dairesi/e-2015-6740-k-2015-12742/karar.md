@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2015/6740 E. , 2015/12742 K.
+
+"İçtihat Metni"Tebliğname No : 5 - 2015/99558
+
+Nitelikli dolandırıcılık ve kamu görevlisinin resmi belgede sahteciliği suçlarından sanıklar Y.. D.. ve İbrahim Sağgöz'ün yapılan yargılanmaları sırasında; Erzurum 1. Ağır Ceza Mahkemesiyle Erzurum 2. Ağır Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine ve iddianamede olayın anlatılış biçimine göre; her iki mahkemenin dava dosyaları arasında sanıklar ve suçlar yönünden şahsi, hukuki ve fiili irtibat bulunduğu anlaşılmakla, davaların birlikte yürütülmesinde yarar görüldüğünden, Erzurum 1. Ağır Ceza Mahkemesinin 2014/343 Esas sayılı dava dosyası ile Erzurum 2. Ağır Ceza Mahkemesinin 2015/7 Esas sayılı dava dosyalarının BİRLEŞTİRİLMESİNE, davanın Erzurum 1. Ağır Ceza Mahkemesinin 2014/343 Esas sayılı dosyası üzerinden yürütülmesine, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 18/06/2015 tarihinde oybirliğiyle karar verildi.
