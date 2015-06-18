@@ -1,0 +1,8 @@
+21. Ceza Dairesi 2015/363 E. , 2015/2148 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : Beraat
+
+Sanığın ... İli Merkezinde faaliyet gösteren ... Sürücü Kursuna başvurarak, kursa gitmeden ve sınavlara girmeden ehliyet almak konusunda kurs yetkilileriyle anlaştığı, kurs yetkililerince sahte olarak düzenlenmiş motorlu taşıt sürücü sertifikasına istinaden, ... İl Emniyet Müdürlüğü Trafik Tescil ve Denetleme Şube Müdürlüğü görevlileri tarafından, aralarındaki anlaşmaya dayalı olarak sahte içerikli sürücü belgesi düzenlendiği, sanığın bu şekilde düzenlenmiş sahte sürücü belgesini alıp kullandığı belirtilerek yüklenen resmi belgede sahtecilik suçunu işlediğinin iddiasıyla açılan davada; dosya arasında onaylı sureti bulunan 21.07.2009 gün ve 2009/83 no.lu iddianame örneğine göre; sanığın eylemleriyle; haklarında örgüt faaliyeti çerçevesinde resmi belgede sahtecilik suçundan ... Ağır Ceza Mahkemesine kamu davası açılan sürücü kursu yetkilileri ve polis memurlarının eylemleri arasında hukuki ve fiili irtibat bulunduğu gözetilip davaların birleştirilmesi ve sanığın sınava girmeden alınan ehliyetin sahte olduğunu bilmesi gerektiğinden suç kastının bulunduğu da gözetilerek delillerin değerlendirilmesi gerekirken eksik soruşturma ve yasal ve yeterli olmayan gerekçeler ile yazılı şekilde sanığın beraatine karar verilmesi,
+Yasaya aykırı, Cumhuriyet savcısının temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca istem gibi BOZULMASINA, 18.06.2015 gününde oybirliği ile karar verildi.
