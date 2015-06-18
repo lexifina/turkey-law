@@ -1,0 +1,15 @@
+{
+  "court": "Danıştay",
+  "chamber": "9. Daire",
+  "chamber_as_listed": "Danıştay 9. Daire Başkanlığı",
+  "esas_no": "2015/5600",
+  "karar_no": "-",
+  "decision_date": "2015-06-18",
+  "source_system": "Danıştay Karar Arama",
+  "source_url": "https://karararama.danistay.gov.tr/getDokuman?id=106476200",
+  "source_id": "106476200",
+  "source_sha256": "2a16d0bb0a2f3bf3871337c48f6064c7fab584d645cc8d000dca1aa5cadfb3dc",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row danistay:106476200)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published by the Danıştay (names replaced by \"...\")"
+}
