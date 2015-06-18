@@ -1,0 +1,11 @@
+7. Ceza Dairesi 2014/22582 E. , 2015/17182 K.
+
+"İçtihat Metni"MAHKEMESİ : Asliye Ceza Mahkemesi
+SUÇ : 5015 sayılı Yasa'ya Muhalefet
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+1-Sanığın kasıtlı bir suçtan erteli 1 yıl 8 ay hapis cezasına mahkumiyetine karar verilmiş olması karşısında 5237 sayılı TCK.'nın 53/1-2-3 madde ve fıkraları uyarınca belli hakları kullanmaktan mahrumiyetine hükmedilmesi gerektiğinin gözetilmemesi,
+2-6352 sayılı Kanun'un 100. maddesi ile 5271 sayılı CMK.'nun 324. maddesinin 4. fıkrasına eklenen ek cümle uyarınca devlete ait yargılama giderlerinin 6183 sayılı Amme Alacaklarının Tahsil Usulü Hakkında Kanunun 106. maddesindeki terkin edilmesi gereken tutardan az olması halinde bu giderin Devlet Hazinesine yüklenmesine karar verilmesi gerektiği gözetilmeden 14 TL yargılama giderinin sanığa yükletilmesine karar verilmesi,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün açıklanan sebeplerden dolayı 1412 sayılı CMUK.'nın 321. maddesi gereğince BOZULMASINA, ancak bu aykırılıklar yeniden yargılanmayı gerektirmediğinden, aynı Yasa'nın 322. maddesi uyarınca;
+1-Sanık hakkındaki hükme “Sanığın, 5237 sayılı TCK.'nın 53/l-a,b,d ve e bentlerinde belirtilen haklarından aynı maddenin 2. fıkrası uyarınca hapis cezasının infazı tamamlanıncaya; 53/1-c maddesinde yazılı haklardan ise anılan maddenin 3. fıkrası gereğince, kendi altsoyu dışındaki diğer kişilere yönelik bu hakları bakımından da hapis cezasının infazı tamamlanıncaya kadar yoksun bırakılmasına,” bendinin eklenmesine,
+2-Hüküm fıkrasından yargılama giderleri ile ilgili kısmın çıkartılmasına, yerine “4- Toplam 14 TL olan yargılama giderinin 6183 sayılı Amme Alacaklarının Tahsil Usulü Hakkında Kanun'un 106. maddesindeki terkin edilmesi gereken tutardan ( 20 TL'den ) daha az olması nedeniyle 5271 sayılı CMK.'nun 324/4. maddesi gereğince Devlet Hazinesi'ne yüklenmesine," cümlesinin eklenmesine, karar verilmek suretiyle diğer kısımları usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 18/06/2015 gününde oybirliğiyle karar verildi.
