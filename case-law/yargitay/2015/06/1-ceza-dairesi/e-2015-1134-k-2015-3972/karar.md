@@ -1,0 +1,6 @@
+1. Ceza Dairesi 2015/1134 E. , 2015/3972 K.
+
+"İçtihat Metni"MAHKEMESİ : Ağır Ceza Mahkemesi
+SUÇ : Kasten öldürme, kasten yaralama, 6136 sayılı Kanuna muhalefet
+
+Toplanan deliller karar yerinde incelenip, sanık .....'in maktül .....'ı "kasten öldürme", katılan .....'ı "kasten yaralama" ve 6136 sayılı Kanun'a muhalefet suçlarının sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suçların niteliği tayin, kasten öldürme suçu yönünden tahrike ilişkin cezayı azaltıcı sebebin nitelik ve derecesi ile takdiri indirim sebebi bulunmadığı takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre verilen hükümlerde isabetsizlik görülmemiş olduğundan, katılan vekilinin kasten öldürme suçunda haksız tahrik hükümlerinin uygulanmaması gerektiğine, kasten yaralama suçunda suç vasfına ilişen sanık müdafiinin meşru savunmaya, sübuta, suç vasfına, haksız tahrikin oranına, TCK'nun 62. maddesinin uygulanması gerektiğine yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle hükümlerin tebliğnamedeki düşünceye uygun olarak (ONANMASINA), hükmolunan ceza miktarına, sanığın tutuklu kaldığı süreye göre tahliye talebinin reddine, 18/06/2015 gününde oybirliği ile karar verildi.
