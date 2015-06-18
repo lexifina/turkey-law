@@ -1,0 +1,10 @@
+15. Ceza Dairesi 2014/23559 E. , 2015/27096 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Nitelikli mala zarar verme
+HÜKÜM : Beraat
+
+Dosya incelenerek gereği düşünüldü;
+Mala zarar verme suçu başkasının mülkiyetinde bulunan taşınır veya taşınmaz malın kısmen veya tamamen yıkılması, tahrip edilmesi, yok edilmesi, bozulması kullanılamaz hâle getirilmesi veya kirletilmesiyle oluşur. Bu bakımdan, söz konusu suç, seçimlik hareketli bir suçtur. Yıkma, yalnızca taşınmazlar için söz konusudur. Taşınmazın önceki kullanış biçimine uygun olarak bir daha kullanılamaz duruma getirilmesini ifade eder. Yok, etme, suça konu şeyin maddî varlığını ortadan kaldırmaktır. Bozma, suça konu şeyin, amacına uygun olarak kullanılması olanağını ortadan kaldırmaktır. Kirletme, başkasının binasının duvarına yazı yazmak, resim yapmak, afiş ve ilân yapıştırmak şeklinde gerçekleştirilmektedir.
+... ilçesi Yukarı ... Köyü'nde ikamet eden ... ... isimli şahsın İran İslam Cumhuriyeti topraklarında at ile kaçak akaryakıt getirdiği sırada ateşli silah ile yaralandığı, tanık ...'ün manga komutanı olduğu grubun bu sırada pusu faaliyetinden döndüğü, Y.Tulgalı Köyü'ne geldiklerinde köy meydanında yüze yakın kişiden oluşan bir kalabalık gördükleri, kalabalığın aracı durdurmaya çalıştığı, aracı kalabalığın içerisinde durmayarak ilerlediği, bu esnada sanıkların, söz konusu askeri aracın ön camını kırdıklarının iddia edildiği olayda; tüm dosya kapsamına göre, sanıkların inkâra yönelik savunmalarının aksine atılı suçu işlediklerine dair her türlü şüpheden uzak, kesin ve inandırıcı delil elde edilemediği gerekçesiyle kurulan beraat hükmünde isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, o yer Cumhuriyet savcısının yerinde görülmeyen temyiz itirazlarının reddiyle, usul ve yasaya uygun olan hükümlerin ONANMASINA, 18.06.2015 tarihinde oy birliğiyle karar verildi.
