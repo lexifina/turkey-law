@@ -1,0 +1,9 @@
+(Kapatılan) 18. Hukuk Dairesi 2015/9289 E. , 2015/10665 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Dava dilekçesinde, eğitim ve öğretim giderlerinden kaynaklanan 25.607,61 TL alacağın 11.11.2010 tarihinden itibaren işleyecek yasal faiz ve masraflarla birlikte davalı taraftan tahsili istenilmiştir. Mahkemece davanın kısmen kabulüne karar verilmiş, hüküm davalılar tarafından temyiz edilmiştir.
+
+Y A R G I T A Y K A R A R I
+
+Dairenin geri çevirme kararı ile davalının eğitim gördüğü ... Lisesinin 2006-2011 yıllara ait gerçek harcama kalemlerini ve masraflarını gösterir güncellenmemiş ve enflasyon katsayısı uygulanmamış maliyet broşürlerinin gönderilmesi istenilmiş, Deniz Lisesi Komutanlığının 22.04.2015 tarihli yazısı ile maliyetin nasıl hesaplanacağı açıklanarak, davalının ilişiğinin kesildiği tarihte 2010 yılı mali yılının tamamlanmaması nedeniyle bir önceki yılın aynı dönemindeki verilerin kullanıldığı ve bu verilerin Türkiye İstatistik Kurumunun açıkladığı Üretici Fiyat Endeksi % olarak yıllık artış oranı ile çarpıldığı daha sonra öğrencinin 2010 yılı içinde o dönemde okulda bulunduğu gün sayısı ile oranlandığı belirtilerek yazı ekinde temel değişkenler çizelgesi adı altında çizelgeler gönderilmiş olup, gönderilen çizelgeler denetime elverişli olmadığı gibi Dairenin geri çevirme kararını karşılar nitelikte bulunmamaktadır. Bu nedenle davalının eğitim gördüğü Deniz Lisesinin 2006-2011 yıllara ait gerçek harcama kalemlerini ve masraflarını gösterir güncellenmemiş ve enflasyon katsayısı uygulanmamış maliyet broşürlerinin ve buna ilişkin tüm belgelerin davacı idareden temin edilerek alınacak cevap yazılarının dosyaya konulmasından ve istenilen hususların yerine getirildiğinin bizzat hakimlikçe denetlenmesinden sonra temyiz incelemesi yapılmak üzere iadesi için dosyanın mahkemesine yeniden GERİ ÇEVRİLMESİNE, 18.06.2015 gününde oybirliğiyle karar verildi.
