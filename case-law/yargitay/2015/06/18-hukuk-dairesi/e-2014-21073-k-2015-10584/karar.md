@@ -1,0 +1,18 @@
+(Kapatılan) 18. Hukuk Dairesi 2014/21073 E. , 2015/10584 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Dava dilekçesinde, kamulaştırmasız el atma nedenine dayalı olarak ... İli ... İlçesi ... Köyü ... ada ... parsel sayılı taşınmaz bedelinin faiz ve masraflarla birlikte davalı taraftan tahsili istenilmiştir. Mahkemece davanın kabulüne karar verilmiş, hüküm davalı vekili tarafından temyiz edilmiştir.
+
+Y A R G I T A Y K A R A R I
+
+Temyiz isteminin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+Dosyadaki yazılara, kararın dayandığı kanıtlarla yasal gerektirici nedenlere ve özellikle kanıtların takdirinde bir isabetsizlik görülmemesine göre sair temyiz itirazları yerinde değildir.
+Ancak;
+1-Kamulaştırma Yasasının 4650 sayılı Yasayla değişik 11. maddesinin birinci fıkrasının arazilere ilişkin (f) bendinde taşınmazın dava tarihindeki mevkii ve şartlarına göre olduğu gibi kullanılması halinde getireceği net gelir üzerinden değerinin belirleneceği öngörülmekte olup bu yöntemle taşınmazın değerinin saptanmasında münavebeye alınacak ürünler yönünden sulu ya da kuru tarım arazisi niteliğinde olup olmaması önem taşıdığından; bilirkişi kurulu raporunda, dava konusu taşınmaz "pompajla sulanabilen sulu tarım arazisi " olarak değerlendirilerek, dava konusu taşınmaz sulu tarım arazisi kabul edildiğine göre, sulu şartlarda yetiştirilen ürünler münavebeye alınması suretiyle bedel belirlenmesi gerekirken, kuru şartlarda yetiştiği kabul edilen nohutun münavebeye alınması suretiyle bedel belirlenmesi,
+2-İrtifak hakkı tesis edilmek amacıyla yapılan kamulaştırma işleminde kamulaştırma bedeli, taşınmazın irtifak hakkı tesisinden önceki değeri ile irtifak hakkı tesis edildikten sonraki değeri arasındaki farktan ibarettir. Taşınmazın niteliğine göre Kamulaştırma Yasasının 11. maddesinin ikinci fıkrası hükmü gereğince taşınmazın tamamının bir bütün olarak değeri tespit edildikten sonra aynı maddenin son fıkrası uyarınca irtifak kurulması nedeniyle taşınmazda meydana gelecek değer düşüklüğünün oran ve tutarının gerekçeleri ile belirtilmesi gerekir. İrtifak kurulması nedeniyle taşınmazda meydana gelecek değer düşüklüğü, taşınmazın cinsi, niteliği, kullanım şekli, üzerinde bulunan bina, ağaç v.s. etkilenip etkilenmediği, irtifak hakkının niteliği, (boru hattı, enerji nakil hattı vs.) taşınmazda kapladığı alan ve yeri, mesafesi ve istikameti dikkate alınarak belirlenir. Taşınmazdan geçen enerji nakil hattının geçtiği yer, binaya mesafesi, binanın enerji
+nakil hattından etkilenip etkilenmeyeceği ve ne şekilde etkilendiği bilirkişi kurulundan alınacak denetime elverişli rapor ile tespit edilmelidir. Bu hususlar araştırılıp binanın enerji nakil hattından etkilenip etkilenmediği, ne şekilde etkilendiği tespit edilip açıklanmadan, bina değer kaybı ve arazinin toplam değeri üzerinden irtifak bedeli hesaplayan bilirkişi kurulu raporuna göre hüküm kurulması,
+3-Hükmedilen tazminat bedeline dava tarihinden itibaren yasal faiz işletilmesi gerekirken, davalı kuruma başvuru tarihinden itibaren yasal faiz verilmesi,
+4-Hüküm fıkrasının 2 nolu bendinde irtifak alanının davacı adına olan tapu kaydının iptali ile kullanım hakkı davalı idareye ait olmak üzere ... Genel Müdürlüğü adına tapuya kayıt ve tesciline karar verilmesi gerekirken, yazılı şekilde davalı idare adına tesciline karar verilmesi ,
+Doğru görülmemiştir.
+Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA, temyiz peşin harcının istek halinde temyiz edene iadesine, 18.06.2015 gününde oybirliğiyle karar verildi.
