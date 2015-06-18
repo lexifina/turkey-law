@@ -1,0 +1,10 @@
+19. Hukuk Dairesi 2014/18666 E. , 2015/9086 K.
+
+"İçtihat Metni"MAHKEMESİ
+Taraflar arasındaki itirazın iptali davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kısmen kabulüne yönelik olarak verilen hükmün süresi içinde davalı şirket müdürü tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+
+Davacı vekili, müvekkili ile davalı arasındaki tek yetkili satıcılık sözleşmesi gereğince davalıya siparişi verilen malların ödemelerinin de yapıldığını, ancak davalı tarafından teslimin gerçekleştirilmediğini, yapılan ödemenin iadesi için başlatılan icra takibinin davalının itirazı ile durdurduğunu belirterek, itirazın iptaline, takibin devamına ve inkar tazminatına karar verilmesini talep ve dava etmiştir.
+Davalı, davacının sipariş ettiği ve ön ödemeyi yapmaya söz verdiği, fakat almadığı malların depolarında bulunduğunu, sipariş verildiği halde ödenmeyen mallar olduğunu, davacının başka firmalardan ürün aldığını, zarara uğradıklarını bildirerek, davanın reddine karar verilmesini istemiştir.
+Mahkemece, toplanan kanıtlara göre, davalının proforma fatura düzenleyerek icapta bulunduğu, davacının da faturalarda yazılı bedelleri ödeyerek icabı kabul ettiği, davalının teslimi ya da davacının temerrüdünü kanıtlaması gerektiği, taraflar arasındaki elektronik yazışmalara göre, davalının teslim için yeni süreler talep ettiği halde teslimin gerçekleşmediği, bu durumda davacının siparişleri iptal ederek yaptığı ödemeleri geri isteyebileceği gerekçesi ile, davanın kısmen kabulüne, itirazın kısmen iptali ile takibin, 53.221,13 TL asıl alacak, 1.969,68 TL işlemiş faiz, 162,99 TL ihtarname masrafı üzerinden devamına karar verilmiş, hüküm davalı şirket müdürü... tarafından temyiz edilmiştir.
+Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davalı şirket müdürünün yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenden alınmasına, 18.06.2015 gününde oybirliğiyle karar verildi.
