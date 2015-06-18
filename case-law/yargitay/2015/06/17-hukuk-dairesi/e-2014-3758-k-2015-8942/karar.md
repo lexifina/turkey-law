@@ -1,0 +1,23 @@
+17. Hukuk Dairesi 2014/3758 E. , 2015/8942 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın yetki yönünden reddine dair verilen hükmün süresi içinde davacılar vekili tarafından temyiz edilmesi üzerine dosya incelendi gereği düşünüldü:
+
+-K A R A R-
+
+Davacılar vekili, davalıların işleteni sürücüsü ve zorunlu mali mesuliyet sigortacısı olduğu aracın karıştığı trafik kazasında, müvekkillerinin desteği ....'ın ölümüne sebebiyet verdiğini ileri sürerek, fazlaya ilişkin hakları saklı kalmak üzere 1.000,00 TL maddi tazminat ile davacılar için ayrı ayrı 100.000,00'er TL manevi tazminatın, 03.09.2013 kaza tarihinden işleyecek faiziyle birlikte davalılardan müteselsilen tahsiline karar verilmesini talep ve dava etmiştir.
+Davalı .... vekili, cevap dilekçesinde yetki itirazında bulunmuş ve İstanbul mahkemelerinin yetkili olduğunu bildirmiştir.
+Davalı ... ve .... Mad. İnş. Asf. Ltd. Şti vekili, cevap dilekçesinde yetki itirazında bulunmuş ve .... Asliye Hukuk Mahkemesi'nin yetkili olduğunu bildirmiştir.
+Mahkemece yapılan değerlendirme sonucunda, kazanın ... İlçesinde meydana geldiği, HMK'nın 5 ve 16. maddeleri gereğince davaya bakmakla yetkili mahkemenin... Asliye Hukuk Mahkemesi olduğu gerekçesiyle dava
+dilekçesinin yetki yönünden reddine, talep halinde dosyanın yetkili .... Asliye Hukuk Mahkemesine gönderilmesine karar verilmiş; hüküm, davacılar vekili tarafından temyiz edilmiştir.
+Dava, trafik kazasından kaynaklanan maddi ve manevi tazminat istemine ilişkindir.
+6100 sayılı HMK.'nın genel yetkiyi düzenleyen 6. maddesininin 1. fıkrasına göre; "Genel yetkili mahkeme, davalı gerçek veya tüzel kişinin davanın açıldığı tarihteki yerleşim yeri mahkemesidir. ", 7. maddesinde de," davalı birden fazla ise dava, bunlardan birinin yerleşim yeri mahkemesinde açılabilir. Ancak, dava sebebine göre kanunda, davalıların tamamı hakkında ortak yetkiyi taşıyan bir mahkeme belirtilmişse, davaya o yer mahkemesinde bakılır. Birden fazla davalının bulunduğu hâllerde, davanın, davalılardan birini sırf kendi yerleşim yeri mahkemesinden başka bir mahkemeye getirmek amacıyla açıldığı, deliller veya belirtilerle anlaşılırsa, mahkeme, ilgili davalının itirazı üzerine, onun hakkındaki davayı ayırarak yetkisizlik kararı verir." denilmektedir. Yine aynı Yasa'nın 16. maddesinde ise, "Haksız fiilden doğan davalarda, haksız fiilin işlendiği veya zararın meydana geldiği yahut gelme ihtimalinin bulunduğu yer ya da zarar görenin yerleşim yeri mahkemesi de yetkilidir." hükmü yer almaktadır.
+Diğer taraftan, 2918 Sayılı Karayolları Trafik Kanunu'nun 110. Maddesinde ise "Motorlu araç kazalarından dolayı hukuki sorumluluğa ilişkin davalar, sigortacının merkez veya şubesinin veya sigorta sözleşmesini yapan acentanın bulunduğu yer mahkemelerinden birinde açılabileceği gibi, kazanın vuku bulduğu yer mahkemesinde de açılabilir." ifadesine yer verilmiştir.
+Bir davada, birden fazla genel ve özel yetkili mahkeme varsa, davacı bu mahkemelerden birinde dava açmak hususunda bir seçimlik hakka sahiptir. Davacı, davasını bu genel ve özel yetkili mahkemelerden hiçbirinde açmaz ve yetkisiz bir mahkemede açarsa, o zaman seçme hakkı davalılara geçer.
+Mahkemece, haksız fiilden kaynaklanan davada, HMK.'nın 16. maddesi gereğince davaya bakmakla yetkili mahkemenin kazanın meydana geldiği .... Asliye Hukuk Mahkemesi olduğuna karar verilmiştir.
+HMK 16. madde hükmü, HUMK.’daki düzenlemeye oranla daha genişletilmiş ve ayrıntılandırılmıştır. Ancak, HMK.'da kesin yetki halleri açıkça sayılmış olup, haksız fiile ilişkin davalardaki yetki, kesin yetki olmayıp, bir seçimlik
+yetkidir. Ortak yetkili mahkemede dava açılmasının zorunlu olması durumu, ancak zorunlu dava arkadaşlığına ilişkin hükümlerin varlığı halinde uygulanır.
+Yetki itirazının ileri sürülmesi ile ilgili kurallar HMK'nın 19. maddesinde düzenlenmiştir. Maddenin 4. bendine göre; “Yetkinin kesin olmadığı davalarda, davalı, süresi içinde ve usulüne uygun olarak yetki itirazında bulunmazsa, davanın açıldığı mahkeme yetkili hâle gelir.” Somut olayda davalılar yetki itirazlarında farklı mahkemeleri yetkili göstermişler, ayrıca davalı ... vekili ise yetki itirazında dahi bulunmamıştır.
+Bu durumda, davacıların seçimlik hakkını kullanarak davayı zarar gören sıfatıyla kendi ikametgahları olan Gölbaşı'nda açtıklarına göre, mahkemece, HMK.'nın 16.maddesi hatalı yorumlanmak suretiyle yetkisizlik kararı verilmesi doğru görülmemiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, davacılar vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA, peşin alınan harcın istek halinde temyiz eden davacılara geri verilmesine 18.6.2015 gününde oybirliğiyle karar verildi.
