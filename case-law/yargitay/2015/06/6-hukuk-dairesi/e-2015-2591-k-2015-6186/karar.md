@@ -1,0 +1,5 @@
+6. Hukuk Dairesi 2015/2591 E. , 2015/6186 K.
+
+"İçtihat Metni"MAHKEMESİ : Sulh Hukuk Mahkemesi
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı itirazın iptali-tahliye davasına dair karar Dairemizin 18/11/2014 gün ve 2014/10922-2014/12568 sayılı ilamı ile bozulmasına karar verilmesi üzerine davalılar tarafından mahalli mahkemesine sunulan dilekçe ile mahkemece verilen önceki hükümde direnilmesi istenmiştir. Karar düzeltme incelemesinin yapılabilmesi, tarafların Yargıtay ilamına karşı karar düzeltme yoluna başvurmaları ile mümkündür. Tarafların Dairemizce verilen bozma ilamına karşı karar düzeltme talep ettiklerine dair dosyada herhangi bir bilgi, belge ve başvuru dilekçelerine rastlanılmamıştır. Davalıların dosya arasında bulunan 09/02/2015 tarihli dilekçeleri karar düzeltme istemine ilişkin olmayıp mahkemece verilen önceki hükümde direnilmesi talebiyle mahkemeye sunulmuştur. Bu durumda yapılacak işlem bulunmadığından dosyanın mahkemesine İADESİNE ve esasın bu şekilde kapatılmasına, 18/06/2015 tarihinde oybirliğiyle karar verildi.
