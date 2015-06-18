@@ -1,0 +1,14 @@
+12. Hukuk Dairesi 2015/11494 E. , 2015/16957 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki borçlular tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Alacaklı tarafından kredi sözleşmesine dayalı olarak başlatılan genel haciz yoluyla takibe karşı borçluların, ödeme emri ile birlikte takip dayanağı belgelerin örneğinin gönderilmediğini belirterek ödeme emri ve takibin iptali istemi ile icra mahkemesine başvurduğu, mahkemece, şikayetin reddine karar verildiği anlaşılmaktadır.
+1-Borçlu ...'ın temyiz itirazlarının incelenmesinde;
+Şikayet tarihi itibariyle borçlu ...'a henüz tebliğ edilmiş bir ödeme emri bulunmadığından şikayetin konusu yoktur. Bu nedenle adı geçen borçlunun temyiz itirazlarının REDDİNE,
+2-Borçlu ...'ın temyiz itirazlarına gelince;
+Sair temyiz itirazları yerinde değil ise de;
+İİK'nun 58/3. maddesi gereğince, alacak, bir belgeye dayanmakta ise, belgenin aslının veya alacaklı yahut mümessili tarafından tasdik edilmiş borçlu sayısından bir fazla örneğinin takip talebi anında icra dairesine verilmesi ve ayrıca Hukuk Genel Kurulu'nun 02/02/2000 tarih ve 2000/12-50 Esas, 2000/47 sayılı kararında da açıklandığı üzere İİK.nun 61/l. maddesi (2). cümlesi gereğince de takip bir belgeye dayanıyor ise, belgenin onaylı bir örneğinin ödeme emri ile birlikte borçluya gönderilmesi zorunludur.
+Somut olayda, borçlu ... adına çıkarılan ödeme emri tebliğine ilişkin evrak incelendiğinde, takip dayanağı belgelerin gönderilmediği anlaşılmaktadır ki, bu husus mahkemenin de kabulündedir. Her ne kadar mahkemece, yasal sürede takibe itiraz edildiği ve itiraz dilekçesi içeriğine göre dayanak belge ve eklerinin incelendiği böylece, tebliğ evrakına dayanak belgelerin eklenmesindeki amacın gerçekleştiği ve bir mağduriyetin yaşanmadığı gerekçesi ile şikayetin reddine karar verilmiş ise de, mahkemenin, İİK.nun 61.maddesine aykırı olarak takip dayanağı belgelerin icra dosyasında incelenerek itiraz edildiği değerlendirmesi usul ve yasaya aykırıdır (HGK.nun 23/05/2001 tarih ve 2001-12-428 E.-426 K. sayılı kararı).
+O halde, mahkemece, borçlu ... yönünden şikayetin kabulüne karar verilmesi gerekirken yazılı gerekçe ile reddi isabetsizdir.
+SONUÇ : Borçlu ...'ın temyiz itirazlarının kısmen kabulü ile mahkeme kararının yukarıda (2) nolu bentte yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 18/06/2015 gününde oybirliğiyle karar verildi.
