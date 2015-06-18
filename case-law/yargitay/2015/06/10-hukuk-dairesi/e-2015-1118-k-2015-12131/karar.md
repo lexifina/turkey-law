@@ -1,0 +1,4 @@
+10. Hukuk Dairesi 2015/1118 E. , 2015/12131 K.
+
+"İçtihat Metni"... adına Av. ... ile ... Başkanlığı adına Av. ... arasındaki dava hakkında ... İş Mahkemesinden verilen 03.09.2014 günlü ve 2012/852-2014/394 sayılı hükmün, davalı Kurum avukatı tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Davacıya ait davalı Kurum nezdindeki yurtdışı borçlanma sicil dosyasının (özellikle; 3201 sayılı Kanun kapsamındaki borçlanma başvurusuna ilişkin, borçlanma talep dilekçesi, yurtdışı sürelerini gösterir ... formüleri ve ödeme belgesi ile yurtiçi çalışmaları dahil tüm kayıt ve belgeleri içerecek şekilde) eksiksiz bir suretinin celbi ile eklendikten sonra dosyanın incelenmek üzere gönderilmesi için mahalline GERİ ÇEVRİLMESİNE, temyiz itirazlarının bu noksanlıklar giderilip dosya geldikten sonra incelenmesine, 18.06.2015 gününde oybirliğiyle karar verildi.
