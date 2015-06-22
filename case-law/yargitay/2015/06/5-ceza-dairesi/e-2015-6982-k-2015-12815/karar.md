@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2015/6982 E. , 2015/12815 K.
+
+"İçtihat Metni"Tebliğname No : 5 - 2015/150885
+
+Resmi belgede sahtecilik, iftira, suç delillerini yok etme, gizleme veya değiştirme ve işkence suçlarından sanık A.. S.. ve suç ortaklarının yapılan yargılanmaları sırasında; İstanbul 9. Ağır Ceza Mahkemesiyle İstanbul 7. Ağır Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamelerde olayın anlatılış biçimine göre; her iki mahkemenin dava dosyaları arasında sanıkları ve suçları yönünden şahsi, hukuki ve fiili irtibat bulunduğu anlaşılmakla, davaların birlikte yürütülmesinde yarar görüldüğünden, İstanbul 9. Ağır Ceza Mahkemesinin 2014/285 Esas sayılı dava dosyası ile İstanbul 7. Ağır Ceza Mahkemesinin 2013/260 Esas sayılı dava dosyalarının BİRLEŞTİRİLMESİNE, davanın İstanbul 7. Ağır Ceza Mahkemesi dosyası üzerinden yürütülmesine, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 22/06/2015 tarihinde oybirliğiyle karar verildi.
