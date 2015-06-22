@@ -1,0 +1,10 @@
+21. Ceza Dairesi 2015/1565 E. , 2015/2204 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : Mahkumiyet
+
+Kardeşi ... adına düzenlenmesine rağmen kendi fotoğrafını taşıyan sahte nüfus cüzdanı talep belgesini kullanarak Nüfus Müdürlüğüne müracaatla sahte nüfus cüzdanını temin eden sanığın eyleminin “zincirleme olarak işlenen resmi belgede sahtecilik” suçunu oluşturduğu ve hakkında 5237 sayılı TCK'nun 43/1. maddesinin uygulanması gerektiği gözetilmeden yazılı şekilde hüküm kurulması suretiyle eksik ceza tayini isabetsizliği aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+Yapılan duruşmaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma neticelerine uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre sanığın yerinde görülmeyen sair temyiz itirazlarının reddine ancak;
+Sanığın adli sicil kaydında yer alan tekerrüre esas ilamlardan sadece daha ağır cezayı içeren .... Ağır Ceza Mahkemesi'nin 2005/348 Karar sayılı ilamının esas alınması gerektiği gözetilmeden, infazda tereddüte sebebiyet verecek şekilde anılan ilam ile birlikte daha az cezayı içeren İzmir 20. Asliye Ceza Mahkemesi'nin 2007/185 Karar sayılı ilamının da esas alınması ve hakkında hükmolunan cezanın mükerrirlere özgü infaz rejimine göre çektirilmesine karar verilen sanık için cezanın infazından sonra denetimli serbestlik tedbiri uygulanmasına karar verilmemesi,
+Yasasa aykırı ise de, yeniden duruşma yapılmasını gerektirmeyen bu hususların 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nun 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, hüküm fıkrasında tekerrüre ilişkin uygulamanın yapıldığı bentte “... ASLCM’nin 2005/85 Esas, 2007/185 Karar sayılı” ibaresinin çıkartılması ve aynı cümelinin sonuna "cezanın infazından sonra denetimli serbestlik tedbirinin uygulanmasına" ibaresinin eklenilmesi suretiyle eleştiri dışında sair yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 22.06.2015 gününde oybirliği ile karar verildi.
