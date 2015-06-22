@@ -1,0 +1,4 @@
+10. Hukuk Dairesi 2014/16446 E. , 2015/12446 K.
+
+"İçtihat Metni"... adına Av. ... ile Sosyal Güvenlik Kurumu Başkanlığı adına Av. ... arasındaki dava hakkında ... 1. İş Mahkemesi’nden verilen 05.06.2014 gün ve 2012/234 E. -2014/450 K. sayılı hükmün temyiz yolu ile incelenmesi, davalı vekili tarafından istenilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Yeniden geri çevirmeye neden olunmayacak şekilde; davacının 12.09.1995-06.01.2011 süre bakımından dava açtığı dikkate alınarak Kurumdan, davacının 5510 sayılı Yasanın 4/1-b maddesi kapsamında davacıyı sigortalı kabul ettiği süreler getirtilip dosyaya konulduktan sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, bu eksiklikler giderilip dosya geldikten sonra temyiz itirazlarının incelenmesine, 22.06.2015 gününde oybirliğiyle karar verildi.
