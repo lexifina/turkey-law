@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2015/2306 E. , 2015/11320 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suçlar : Hakaret, verileri hukuka aykırı olarak verme veya ele geçirme
+Hükümler : 1- Hakaret suçundan: TCK'nın 125/2. maddesi yollamasıyla aynı Kanun'un 125/1, 62, 52, 52/4. maddeleri gereğince iki kez mahkumiyet
+2- Verileri hukuka aykırı olarak verme veya ele geçirme suçundan: Beraat
+
+Hakaret suçundan sanığın mahkumiyetine ilişkin hükümler, sanık tarafından, verileri hukuka aykırı olarak verme veya ele geçirme suçundan sanığın beraatine ilişkin hüküm, katılan tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Kurulan hükmün hukuki bir sonuç doğurmamasına imkan veren ve bu yönüyle sanık lehine olduğunda şüphe bulunmayan hükmün açıklanmasının geri bırakılmasının sanık hakkında uygulanabilmesi için, diğer koşulların varlığının yanında, “Sanığın kişilik özellikleri ile duruşmadaki tutum ve davranışları göz önünde bulundurularak yeniden suç işlemeyeceği hususunda kanaate ulaşılması” gerektiği dikkate alındığında, karşı tarafla uzlaşmak için hiçbir çaba harcamayan ve daha önce aynı mağdura yönelik hakaret suçundan dolayı hakkında hükmün açıklanmasının geri bırakılması kararı verilmiş olan sanık hakkındaki hükümlerin açıklanmasının geri bırakılmamış olmasına dair mahkemenin takdirinde hukuka aykırılık görülmediğinden, tebliğnamedeki, hakaret suçundan kurulan hükümlerin açıklanmasının geri bırakılmamasına karar verilirken gösterilen gerekçenin yetersiz olduğundan bahisle bozma öneren görüşe iştirak edilmemiştir.
+Yapılan yargılama sonunda, sanığa yüklenen verileri hukuka aykırı olarak verme veya ele geçirme suçunun sanık tarafından işlendiğinin sabit olmadığı gerekçeleri gösterilerek mahkemece kabul ve takdir kılınmış olduğundan,
+Sanık hakkında hakaret suçundan yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın eksik incelemeye dayalı olarak karar verildiğine, katılanın sübuta ilişkin temyiz itirazlarının reddiyle, verileri hukuka aykırı olarak verme veya ele geçirme suçundan kurulan beraat hükmünün isteme uygun olarak, hakaret suçundan kurulan mahkumiyet hükümlerinin isteme aykırı olarak ONANMASINA, 22.06.2015 tarihinde oybirliğiyle karar verildi.
