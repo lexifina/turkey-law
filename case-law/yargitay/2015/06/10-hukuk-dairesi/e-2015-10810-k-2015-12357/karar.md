@@ -1,0 +1,15 @@
+10. Hukuk Dairesi 2015/10810 E. , 2015/12357 K.
+
+"İçtihat Metni"Mahkemesi :İş Mahkemesi
+Asıl dava, itirazın iptali, takibin devamı ile icra inkar tazminatı; karşı dava ise, kurum işleminin iptali ve hizmet tespiti istemine ilişkindir.
+
+Mahkemece, asıl davanın kabulüne, karşı davanın reddine karar verilmiştir.
+Hükmün, taraf vekilleri tarafından temyiz edilmesi üzerine, temyiz isteklerinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra, işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+1-Asıl dava yönünden; 21.07.2004 gün ve 25529 sayılı Resmi Gazete’de yayımlanarak, öngördüğü istisnalar dışındaki hükümleri yayım tarihinde yürürlüğe giren, 14.07.2004 tarih ve 5219 sayılı “Çeşitli Kanunlarda Değişiklik Yapılmasına Dair Kanun” ve ayrıca 5236 sayılı Kanun, katsayı artışı da uygulanmak suretiyle bu kanunların yürürlük tarihinden sonra yerel mahkemelerce verilen hükümler yönünden 2015 yılı için 6100 sayılı Hukuk Muhakemeleri Kanununun geçici 3. maddesindeki atıf nedeniyle 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu’nun 427. maddesindeki temyiz (kesinlik) sınırını 2080,00 TL olarak değiştirmiştir.
+Kesinlik sınırı kamu düzeni ile ilgilidir. Temyiz sınırı belirlenirken yalnız dava konusu edilen taşınır malın veya alacağın değeri dikkate alınır. Faiz, icra (inkar) tazminatı, vekalet ücreti ve yargılama giderleri hesaba katılmaz.
+Alacağın bir kısmının dava edilmiş olması halinde temyiz (kesinlik) sınırının saptanmasında alacağın tamamının gözetilmesi; tümü dava konusu yapılan bir alacağın kısmen kabulünde ise temyiz (kesinlik) sınırının belirlenmesinde kabul ve reddedilen miktarların esas alınması, 6100 sayılı Hukuk Muhakemeleri Kanunu'nun Geçici 3. maddesi delaletiyle, 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu’nun 427’nci maddesi hükmü gereğidir.
+
+Somut olayda; asıl davada hüküm altına alınan ve temyiz konusu yapılan tutar, yukarıda değinilen temyiz (kesinlik) sınırının altında bulunduğundan ve anılan karara karşı temyiz yoluna başvurulması hükmolunan miktar itibariyle mümkün bulunmadığından, taraf vekillerinin asıl dava yönünden temyiz dilekçelerinin miktar itibarıyla kesinlik nedeniyle REDDİNE,
+2- Karşı dava yönünden; Mahkemece davanın reddine karar verilmiştir. Bu halde karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi gereğince red nedeni ile davacı-Karşı davalı kurum yararına maktu vekalet ücreti takdiri gerekirken nisbi vekalet ücreti takdir edilmesi, usul ve yasaya aykırı olup, bozma nedenidir.
+Ne var ki, bu yanlışlığın giderilmesi, yeniden yargılamayı gerektirmediğinden, hüküm bozulmamalı, 01.10.2011 tarihinde yürürlüğe giren 6100 sayılı Hukuk Usulü Muhakemeleri Kanununun Geçici 3. maddesi yollaması ile 1086 sayılı Hukuk Usulü Muhakemeleri Kanununun 438. maddesi gereğince düzeltilerek onanmalıdır.
+SONUÇ: Hüküm fıkrasının davacı-karşı davalı Kurum yararına vekalet ücreti takdirine ilişkin 7. bendinde yer alan “849,72 TL” ibaresinin silinerek yerine, “1.500,00 TL” yazılmasına ve kararın bu şekliyle DÜZELTİLEREK ONANMASINA, 22.06.2015 gününde oybirliğiyle karar verildi.
