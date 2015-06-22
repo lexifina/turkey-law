@@ -1,0 +1,4 @@
+10. Hukuk Dairesi 2015/13236 E. , 2015/12408 K.
+
+"İçtihat Metni"... adına Av. ... ile ... adına Av.... arasındaki dava hakkında ... 2. İş Mahkemesinden verilen 24.03.2015 günlü ve 2014/234 E.-2015/183 K. sayılı hükmün, temyizen incelenmesi davalı Kurum avukatı tarafından istenilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Dosya arasından, davacıya ait olan ve vefat eden eşi üzerinden bağlanan ölüm aylığı tahsis dosyasının bulunmadığı anlaşılmakla, öncelikle davacının eşi ...'a ait sigortalılık ve davacıya airt ölüm aylığı tahsis dosyasının okunaklı birer örneklerinin tamamının davalı kurumdan sorulmak suretiyle temini ve işbu dosyaya ekledikten sonra gönderilmek üzere, dosyanın mahalline GERİ ÇEVRİLMESİNE, bu eksiklik giderilip dosya geldikten sonra temyiz itirazlarının incelenmesine 22.06.2015 gününde oybirliğiyle karar verildi.
