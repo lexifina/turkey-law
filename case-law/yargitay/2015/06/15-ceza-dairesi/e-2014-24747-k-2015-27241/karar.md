@@ -1,0 +1,11 @@
+15. Ceza Dairesi 2014/24747 E. , 2015/27241 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Kamu malına zarar verme, trafik güvenliğini tehlikeye sokma
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+Mala zarar verme suçu başkasının mülkiyetinde bulunan taşınır veya taşınmaz malın kısmen veya tamamen yıkılması, tahrip edilmesi, yok edilmesi, bozulması kullanılamaz hâle getirilmesi veya kirletilmesiyle oluşur. Bu bakımdan, söz konusu suç, seçimlik hareketli bir suçtur. Yıkma, yalnızca taşınmazlar için söz konusudur. Taşınmazın önceki kullanış biçimine uygun olarak bir daha kullanılamaz duruma getirilmesini ifade eder. Yok etme, suça konu şeyin maddî varlığını ortadan kaldırmaktır. Bozma, suça konu şeyin, amacına uygun olarak kullanılması olanağını ortadan kaldırmaktır. Kirletme, başkasının binasının duvarına yazı yazmak, resim yapmak, afiş ve ilân yapıştırmak şeklinde gerçekleştirilmektedir.
+Sanık ...’in alınan doktor raporuna göre 92 promil alkollü olduğu ve alınan hekim raporuna göre emniyetli bir şekilde araç sevk ve idare edemeyecek olmasına rağmen sevk ve idaresindeki ... plakalı araç ile arkadaşları sanık ... ve tanık ... ile birlikte seyir halinde iken mağdur ...’nin kullandığı ... plakalı halk otobüsünü geçmeye çalışırken maddi hasarlı kaza yaptığı, sonrasında olay yerine görevli polislerin intikal ettiği, şahısların doktor raporları aldırıldıktan sonra çarşı polis merkezine getirildikleri burada sanık ...’ın alkollü bir şekilde taşkınlık yaparak polis merkezinde duvarda asılı bulunan emniyet rütbelerini gösterir levhanın camına vurmak suretiyle kırıp zarar verdiği olayda; trafik güvenliğini tehlikeye sokma ve kamu malına zarar verme suçlarının oluştuğuna yönelik kabulde bir isabetsizlik görülmemiştir.
+Sanık ...’in adli sicil kaydında tekerrüre esas mahkumiyeti bulunduğu halde TCK'nın 58. maddesinin uygulanmaması aleyhe temyiz bulunmadığından bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanıkların yerinde görülmeyen temyiz itirazlarının reddiyle, hükümlerin ONANMASINA, 22/06/2015 tarihinde oybirliği ile karar verildi.
