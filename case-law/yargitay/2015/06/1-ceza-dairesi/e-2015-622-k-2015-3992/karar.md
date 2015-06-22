@@ -1,0 +1,7 @@
+1. Ceza Dairesi 2015/622 E. , 2015/3992 K.
+
+"İçtihat Metni"MAHKEMESİ : Ağır Ceza Mahkemesi
+SUÇ : Kasten öldürme, kasten öldürmeye teşebbüs
+
+1) Sanık ....'ün mağdur ....'ın göğüs ve batın bölgesine bıçakla 3 kez vurarak yaşamsal tehlikeye neden olduğu olayda, meydana gelen tehlike ve zararın ağırlığı dikkate alındığında, 5237 sayılı Yasanın 9 ila 15 yıl arasında hapis cezası öngören 35. maddesinin uygulanması sırasında makul bir ceza tayini yerine yanılgılı değerlendirme ile yazılı şekilde 10 yıl olarak belirlenmesi aleyhe temyiz bulunmadığından, bozma nedeni yapılmamıştır
+2) Toplanan deliller karar yerinde incelenip, sanık ....'ün maktül ....'ı kasten öldürme, mağdur ....'ı öldürmeye teşebbüs suçlarının sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suçların niteliği tayin, tahrike ve takdire ilişen cezaları azaltıcı sebeplerin derecesi ve niteliği takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, sanık ... hakkında elde edilen delillerin hükümlülüğe yeter nitelik ve derecede bulunmadığı gerekçeleri gösterilerek mahkemece kabul ve takdir kılınmış, incelenen dosyaya göre verilen hükümlerde eleştiri nedeni dışında isabetsizlik görülmemiş olduğundan, sanık .... müdafiinin meşru savunmaya; Cumhuriyet Savcısının .... yönünden sübuta yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle, hükümlerin tebliğnamedeki düşünce gibi (ONANMASINA), 22/06/2015 gününde oybirliği ile karar verildi.
