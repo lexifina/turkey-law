@@ -1,0 +1,20 @@
+7. Hukuk Dairesi 2015/4599 E. , 2015/12662 K.
+
+"İçtihat Metni"Mahkemesi : İş Mahkemesi
+Dava Türü : Alacak
+
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davacı vekili tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+1-Dosyadaki yazılara, hükmün Dairemizce de benimsenmiş bulunan yasal ve hukuksal gerekçeleriyle dayandığı maddi delillere ve özellikle bu delillerin takdirinde bir isabetsizlik görülmemesine göre, davacının aşağıdaki bendin kapsamı dışındaki temyiz itirazlarının reddine,
+2-Davacı, davalı işyerinde satış elemanı olarak çalışırken iş akdini fazla mesailerinin ödenmemesi nedeniyle haklı nedenle feshettiğinden bahisle kıdem tazminatı ile fazla mesai alacaklarının hüküm altına alınmasını istemiştir.
+Davalı, davacının iş akdini kendisinin haklı nedenle olmadan feshettiğini, tüm haklarının ödendiğini hiçbir alacağı olmadığını savunarak, davanın reddini talep etmiştir.
+Mahkemece, davacının reddine karar verilmiştir.
+Fazla çalışma ücretlerinin hesabı konusunda taraflar arasında uyuşmazlık bulunmaktadır.
+4857 sayılı İş Kanununun 41 inci maddesinin ikinci fıkrası uyarınca, fazla çalışma saat ücreti, normal çalışma saat ücretinin yüzde elli fazlasıdır. İşçiye fazla çalışma yaptığı saatler için normal çalışma ücreti ödenmişse, sadece kalan yüzde elli kısmı ödenir.
+Kanunda öngörülen yüzde elli fazlasıyla ödeme kuralı nispi emredici niteliktedir. Tarafların sözleşmeyle bunun altında bir oran belirlemeleri mümkün değilse de, daha yüksek bir oran tespiti olanaklıdır.
+Fazla çalışma ücretinin son ücrete göre hesaplanması doğru olmayıp, ait olduğu dönem ücretiyle hesaplanması gerekir. Yargıtay kararları da bu yöndedir. Bu durumda fazla çalışma ücretlerinin hesabı için işçinin son ücretinin bilinmesi yeterli olmaz. İstek konusu dönemler açısından da ücret miktarlarının tespit edilmesi gerekir. İşçinin geçmiş dönemlere ait ücretinin belirlenememesi halinde, bilinen ücretin asgari ücrete oranı yapılarak buna göre tespiti gerekir. Ancak işçinin işyerinde çalıştığı süre içinde terfi ederek çeşitli unvanlar alması veya son dönemlerde toplu iş sözleşmesinden yararlanılması gibi durumlarda, meslek kuruluşundan bilinmeyen dönemler için ücret araştırması yapılmalı ve dosyadaki diğer delillerle birlikte değerlendirmeye tabi tutularak bir karar verilmelidir.
+İşçinin normal çalışma ücretinin sözleşmelerle haftalık kırbeş saatin altında belirlenmesi halinde, işçinin bu süreden fazla, ancak kırkbeş saate kadar olan çalışmaları “fazla sürelerle çalışma” olarak adlandırılır (İş Kanunu, Md. 41/3). Bu şekilde fazla saatlerde çalışma halinde ücret, normal çalışma saat ücretinin yüzde yirmibeş fazlasıdır.
+4857 sayılı Yasanın 41 inci maddesinin dördüncü fıkrası, işçiye isterse ücreti yerine serbest zaman kullanma hakkı tanımıştır. Bu süre, fazla çalışma için her saat karşılığı bir saat otuz dakika, fazla süreli çalışmada ise bir saat onbeş dakika olarak belirlenmiştir. Bu sürelerin de sözleşmelerle attırılması mümkündür.
+Fazla çalışmaların aylık ücret içinde ödendiğinin öngörülmesi ve buna uygun ödeme yapılması halinde, yıllık 270 saatlik fazla çalışma süresinin ispatlanan fazla çalışmalardan indirilmesi gerekir.
+Somut olayda, davacı satış temsilcisi olup fazla mesai yaptığı hususu dosya içeriği ile sabittir. Bilirkişi de yıllık 270 saati aşan fazla mesai alacağını hesaplayacağını beyan etmiştir. Ancak raporun açıklama kısmındaki rakamlar ile tablodaki rakamlar birbiri ile uyumlu değildir. Bu haliyle rapor denetime elverişli değildir. Yapılacak iş yeniden rapor alınarak davacının fazla mesai alacağının tutarını ve buna bağlı olarak da iş akdinin haklı nedenle feshedilip edilmediği ve kıdem tazminatına hak kazanıp kazanmadığı hususunda bir karar vermektir.
+O halde davacı vekilinin bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve karar bozulmalıdır.
+SONUÇ: Temyiz olunan kararın, yukarıda yazılı nedenlerle BOZULMASINA, Peşin alınan temyiz harcının istek halinde, davacıya iadesine, 22/06/2015 tarihinde oybirliğiyle karar verildi.
