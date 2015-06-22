@@ -1,0 +1,8 @@
+7. Ceza Dairesi 2014/16122 E. , 2015/17213 K.
+
+"İçtihat Metni"MAHKEMESİ : Asliye Ceza Mahkemesi
+SUÇ : 5015 sayılı Yasa'ya Muhalefet
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Dava konusu kaçak eşyanın 5015 sayılı Yasanın EK 5/1 maddesi yollamasıyla 5237 sayılı TCK'nın 54. maddesi uyarınca müsadere kararı verilmesi gerektiğinin gözetilmemesi,
+Yasaya aykırı, sanığın ve katılan vekilinin temyiz itirazları bu nedenle yerinde görüldüğünden ve bu husus yeniden yargılamayı gerektirmediğinden, 5320 sayılı Yasa'nın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK.nun 322. maddesi uyarınca, hükmün müsadere ile ilgili bölümüne "TCK'nun 54/1. maddesi..." ibaresinden önce gelmek üzere "5015 sayılı Yasanın EK 5/1 Maddesi yollamasıyla" ibaresinin eklenmesi ve diğer kısımların aynen bırakılması suretiyle hükmün DÜZELTİLEREK ONANMASINA, 22.06.2015 tarihinde oybirliğiyle karar verildi.
