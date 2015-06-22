@@ -1,0 +1,15 @@
+4. Ceza Dairesi 2015/12570 E. , 2015/31771 K.
+
+"İçtihat Metni"Tebliğname No : 4 - 2015/172124
+MAHKEMESİ : Antalya 14. Asliye Ceza Mahkemesi
+TARİHİ : 25/03/2010
+NUMARASI : 2009/982 (E) ve 2010/181 (K)
+SUÇ : Tehdit
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar belgeler ve gerekçe içeriğine göre yapılan incelemede başkaca nedenler yerinde görülmemiştir.
+Ancak;
+Tehdit fiili, kişinin ruh dinginliğini bozan, iç huzurunu, bilinç ve irade özgürlüğünü ihlal eden bir olgudur. Fiilin mağdur üzerinde ciddi bir korku yaratabilmesi açısından sonuç almaya objektif olarak elverişli, yeterli ve uygun olması gerekir. TCK’nın 106/2-d bendinde tanımlanan ağırlaştırıcı nedeninin uygulanabilmesi için, tehdidin “var olan veya var sayılan suç örgütlerinin oluşturdukları korkutucu güçten yararlanılarak” işlenmelidir. Bendin uygulanabilmesi için failin, var olan veya var sayılan suç örgütüne üye olması, yöneticisi olması gerekmediği gibi suç örgütünün, eylemden önce hukuken TCK'nın 220. maddesi ya da 3713 sayılı Kanun kapsamında örgüt olarak kabul edilmiş olması da şart değildir. Bendin ağırlaştırıcı neden olarak kabulü, tehdidin kaynağının suçla irtibatlı organize bir güce dayanması nedeniyle gerçekleştirilme olasılığının yüksekliği, tehlikenin nerede, ne zaman ve ne şekilde geleceğinin kestirilememesi, buna bağlı olarak da korunma ya da savunma yapmanın zor oluşudur. Korkutucu güç olarak “var olan veya var sayılan suç örgütlerinin” kullanılması, fiilin tehlikeliliğini, failin ise ciddiliğini, kararlılığını ortaya koyarken, mağdurda, muhatap olacağı bireysel tehdide göre daha yoğun korku, kaygı ve endişe yaratmaktadır. Mağdurun, bireysel tehdide göre daha yoğun korku, kaygı ve endişeye maruz kaldığının kabul edilebilmesi için, failin, suç örgütüyle dolaylı bile olsa bağlantısı olduğu veya olabileceği ya da en azından suç örgütü ile zayıf da olsa irtibatının bulunduğu ihtimaline inanmasını gerektirecek makul nedenlerinin bulunması gerekir.
+Somut olayda, sanığın olay tarihinde Emniyet Genel Müdürlüğü nöbetçi amirlik hizmetlerinde kullanılan telefonları arayarak "Ben Ergenekoncuyum, 36 yaşında eski bir polisim, çok iyi bir nişancıyım, elimde kalem tabanca var, Başbakana ya da üst düzey AKP yöneticilerine önümüzdeki günlerde suikast düzenleyeceğim” demekten ibaret tehdit eyleminin, ne suretle TCK'nın 106/2-d maddesinde öngörülen var olan veya varsayılan suç örgütlerinin korkutucu etkisinden yararlanılarak gerçekleştirildiği tartışılıp açıklanmadan, yetersiz gerekçeyle anılan madde uyarınca mahkumiyet kararı verilmesi,
+Kanuna aykırı ve sanık M.. D..’in temyiz nedenleri yerinde görüldüğünden tebliğnamedeki onama düşüncesinin reddiyle HÜKMÜN BOZULMASINA, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın esas/hüküm mahkemesine gönderilmesine, 22/06/2015 tarihinde oybirliğiyle karar verildi.
