@@ -1,0 +1,13 @@
+13. Ceza Dairesi 2013/26247 E. , 2015/11533 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Karşılıksız yararlanma, mühür bozma
+HÜKÜM : Karşılıksız yararlanma suçundan ceza verilmesine yer olmadığına, mühür bozma suçundan mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+6352 sayılı Kanunun geçici 2. maddesinin 2. fıkrası uyarınca iade kararı sadece elektrik enerjisi hakkında hırsızlık (karşılıksız yararlanma) suçundan kurulan hükümle ilgili olup, mühür bozma suçundan kurulan önceki hüküm ve bu hükme karşı yapılan temyiz başvuruları geçerli olup sanık ...' in mühür bozma suçundan kurulan 06.04.2011 tarihli 2008/547 Esas ve 2011/274 Karar sayılı hükme yönelik temyiz talebi ile katılan vekilinin elektrik enerjisi hakkında hırsızlık (karşılıksız yararlanma) suçundan kurulan 30.11.2012 tarihli 2012/876 Esas ve 2012/830 Karar sayılı hükme yönelik temyiz taleplerinin yapılan incelemesinde;
+1-Sanık hakkında elektrik enerjisi hakkında hırsızlık (karşılıksız yararlanma) suçundan kurulan hükmün incelenmesinde;
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre katılan vekilinin temyiz itirazları yerinde görülmemiş olduğundan reddiyle, usul ve kanuna uygun bulunan hükmün ONANMASINA,
+2-Sanık hakkında mühür bozma suçundan kurulan hükmün incelenmesine gelince;
+Suça konu sayacın suç tarihinden önce mühürlendiğini gösterir mühürleme tutanağının dosyada bulunmadığının anlaşılması karşısında; katılan kurumdan tutanak tarihinden önce bir mühürleme tutanağının bulunup bulunmadığının sorularak varsa getirtilerek sonucuna göre sanığın hukuki durumunun tayin ve tespiti yerine yazılı şekilde karar verilmesi,
+Bozmayı gerektirmiş, sanık ...' in temyiz itirazları bu bakımdan yerinde görülmüş olduğundan, hükmün açıklanan nedenle tebliğnameye uygun olarak BOZULMASINA, 22.06.2015 gününde oybirliğiyle karar verildi.
