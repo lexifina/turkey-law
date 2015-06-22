@@ -1,0 +1,11 @@
+10. Ceza Dairesi 2015/3287 E. , 2015/31877 K.
+
+"İçtihat Metni"Tebliğname No : KYB - 2015/127202
+
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ:
+İncelenen dosyadan;
+a) Aydın 1. Sulh Ceza Mahkemesi'nce 24.06.2008 tarihinde 2008/338 esas ve 2008/495 karar sayı ile verilen, hükümlüler E.. G.., M.. T.., C.. M.., H.. A.., B.. K.. ve Z.. M..'un TCK'nın 191. maddesinin 1. fıkrası ve 62. maddesi gereğince 10 ay hapis cezası ile cezalandırılmalarına, ayrıca aynı Kanunun 191. maddesinin 2. fıkrası uyarınca tedavi ve denetimli serbestlik tedbirine tabi tutulmalarına ilişkin hükümlerin temyiz edilmeksizin kesinleştiği;
+b) Hükümlülerin, tedavi ve denetimli serbestlik tedbirinin gereklerini yerine getirmeleri üzerine, Mahkemesince hükümlü Hakan hakkında 14.09.2012, diğer hükümlüler hakkında 04.06.2012 tarihinde 2008/338 esas ve 2008/495 karar sayılı ek karar ile hükümlülerin tedavi ve denetimli serbestlik tedbirine uyduğu gerekçesiyle, TCK'nın 191. maddesinin 5. fıkrası uyarınca «kamu davasının düşmesine» karar verildiği
+Anlaşılmıştır.
+Kanun yararına bozma talebi ve ihbar yazısında, «5237 sayılı Türk Ceza Kanunu’nun 191/7. maddesi uyarınca, sanıkların tedavi ve denetimli serbestlik tedbirinin gereklerine uygun davranması hâlinde mahkûm olduğu cezanın infaz edilmiş sayılacağı ve Cumhuriyet savcılığınca sadece yerine getirme fişi tanzim edilmesi gerektiği gözetilmeden sanıkların tedavi ve denetimli serbestlik tedbirine uyduğundan bahisle kamu davasının düşmesine karar verilmesinde isabet görülmemiştir.» denilerek, Mahkeme'nin 06.08.2012 ve 14.09.2012 tarihli ek kararlarının bozulması istenmiştir.
+Tedavi ve denetimli serbestlik tedbirinin gereklerine uygun davranmaları nedeniyle hükümlülerin cezalarının infaz edilmiş sayılacağı gözetilmeden, davanın düşmesine karar verilmesi yasaya aykırı olup, kanun yararına bozma talebi yerinde görüldüğünden; Aydın 1. Sulh Ceza Mahkemesi'nin 04.06.2012 ve 14.09.2012 tarihli 2008/338 esas ve 2008/495 karar sayılı ek kararlarının 5271 sayılı CMK'nın 309. maddesinin 3. fıkrası gereğince kanun yararına BOZULMASINA, aynı Kanun'un 309. maddesinin 4. fıkrasının (a) bendi uyarınca gerekli işlemin yapılması için, dosyanın Adalet Bakanlığı'na iletilmek üzere Yargıtay Cumhuriyet Başsavcılığı'na gönderilmesine, 22.06.2015 tarihinde oybirliğiyle karar verildi.
