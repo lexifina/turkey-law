@@ -1,0 +1,11 @@
+7. Ceza Dairesi 2014/24910 E. , 2015/17277 K.
+
+"İçtihat Metni"MAHKEMESİ : Asliye Ceza Mahkemesi
+SUÇ : 5607 sayılı Kanuna Muhalefet
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Sanık 06.05.2014 tarihli dilekçesinde adresine gönderilen tebligatın kendisi ile aynı konutta oturmayan ağabeyi ...'ya tebliğ edildiğini, kendisinin de haberinin olmadığını, böylece yapılan tebligatın usulsüz olduğunu öne sürdüğüne göre, 5271 sayılı CMK.nun 42/1.maddesi uyarınca temyiz talebini de içeren eski hale getirme istemi konusunda karar verme yetkisi dairemize ait bulunduğundan mahkemenin eski hale getirme talebi hakkında verdiği 22.05.2014 tarihli 2014/39 esas, 2014/143 karar sayılı ek-karar hukuken geçersiz ve yok hükmünde olup, bu konuda verilen ek karar kaldırılarak yapılan incelemede;
+Sanık tarafından ibraz edilen adres bilgisi içeren nüfus kayıt örneklerine göre sanığın tebligat gönderilen adresi ile tebliğin yapıldığı ağabeyi ...'nın ikamet adresinin farklı olduğu, sanığın da bunu ileri sürdüğü cihetle 25.04.2014 tarihli tebligatla yapılan gerekçeli karar tebliğinin 7201 sayılı Tebligat Yasasına uygun yapılmadığı anlaşılmakla, eski hale getirme talebinin kabulü ile öğrenme üzerine sanığın temyiz isteği yasal süresinde kabul edilerek;
+Sanığın ve katılan Gümrük idaresi adına hazine vekilinin 22.05.2014 tarihli hükme yönelik temyiz taleplerinin incelenmesinde;
+Dava konusu sigaraların 24/03/2014 günü numune alınarak imha suretiyle tasfiye edildiği gözetilmeksizin tüm eşyanın zoralımına karar verilmesi,
+Yasaya aykırı, sanığın ve katılan Gümrük idaresi adına hazine vekilinin temyiz itirazları bu nedenle yerinde görüldüğünden ve bu hususlar yeniden yargılamayı gerektirmediğinden, 5320 sayılı Yasa'nın 8/1.maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 322.maddesi uyarınca, hükmün eşya müsaderesine ilişkin kısmın çıkarılarak yerine "Dava konusu sigaralar 2 karton numune alınarak imha edildiğinden, imha edilenler yönünden karar verilmesine yer olmadığına, numune alınan 2 karton kaçak sigaranın ise TCK'nın 54/1.maddesi gereğince müsaderesine” ibaresinin eklenmesi suretiyle diğer kısımları aynen bırakılan hükmün DÜZELTİLEREK ONANMASINA, 22.06.2015 günü oybirliğiyle karar verildi.
