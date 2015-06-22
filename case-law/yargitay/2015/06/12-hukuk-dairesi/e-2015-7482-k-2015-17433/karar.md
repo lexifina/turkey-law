@@ -1,0 +1,9 @@
+12. Hukuk Dairesi 2015/7482 E. , 2015/17433 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki şikayetçi tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Alacaklı tarafından borçlu ... aleyhine başlatılan ilamsız takipte şikayetçi, tüzel kişiliği bulunmayan ...ye karşı başlatılan takibin iptali istemiyle icra mahkemesine başvurmuş, mahkemece, takip dosyasında taraf olmayan şikayetçinin aktif dava ehliyetinin bulunmadığı gerekçesiyle şikayetin reddine karar verilmiştir.
+İİK'nun 18/3. maddesinde; "Aksine hüküm bulunmayan hallerde icra mahkemesi, şikayet konusu işlemi yapan icra dairesinin açıklama yapmasına ve duruşma yapılmasına gerek olup olmadığını takdir eder; duruşma yapılmasını uygun gördüğü takdirde ilgilileri en kısa zamanda duruşmaya çağırır ve gelmeseler bile gereken kararı verir...." düzenlemesi yer almaktadır.
+Bu durumda mahkemece, şikayetin mahiyetine göre duruşma açılıp, varsa tarafların delilleri ile birlikte ... Asliye Hukuk Mahkemesi'nin 2014/186 Esas sayılı dosyası da getirtilip, alacaklının borçlu olarak şikayetçiyi benimseyip benimsemediği değerlendirildikten sonra oluşacak sonuca göre karar verilmesi gerekirken, eksik inceleme ile yazılı şekilde hüküm tesisi isabetsizdir.
+SONUÇ : Şikayetçinin temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366. ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 22/06/2015 gününde oybirliğiyle karar verildi.
