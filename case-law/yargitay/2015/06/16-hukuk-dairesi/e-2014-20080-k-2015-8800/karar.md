@@ -1,0 +1,8 @@
+16. Hukuk Dairesi 2014/20080 E. , 2015/8800 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ : TAPU İPTALİ VE TESCİL
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sonucu ... Köyü çalışma alanında bulunan 260 parsel sayılı 163.800,00 metrekare yüzölçümündeki taşınmaz tapu kaydı nedeniyle demiryolu ve istasyon binası ve kantar vasfı ile adına tespit ve tescil edilmiştir. Davacı ... Müdülüğü vekili, taşınmazın istimlak nedeniyle davacı idareye ait olduğu iddiasına dayanarak tapu iptal ve tescil istemiyle dava açmıştır. Mahkemece yapılan yargılama sonunda davanın reddine karar verilmiş; hüküm, davacı idare vekili tarafından temyiz edilmiştir.
+Dava, niteliği itibarı ile kadastrodan önce yapılan istimlak nedeniyle kadastro sonucu oluşan tapu kaydının iptali ve tescil istemine yöneliktir. Mahkemece, esasa girilerek 1949 yılında istimlak sonucu tapu kaydının adına oluştuğu gerekçesi ile davanın reddine karar verilmiştir. Her ne kadar, çekişmeli taşınmazın kadastro tespitinin kesinleştiği 26.03.1973 tarihi ile dava tarihi olan 05.03.2012 günü arasında 3402 sayılı Kadastro Kanunu'nun 12/3. maddesinde yazılı 10 yıllık hak düşürücü süre geçmiş olması nedeniyle davanın esasına girilmeden, maddi hukuka ilişkin dava şartı yokluğu nedeniyle reddi gerekmekte ise de red kararı sonucu itibarı ile doğru olduğundan hükmün ONANMASINA, aşağıda yazılı bakiye temyiz karar harcının temyiz edenden alınmasına, 22.06.2015 gününde oybirliğiyle karar verildi.
