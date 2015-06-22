@@ -1,0 +1,9 @@
+16. Hukuk Dairesi 2014/18285 E. , 2015/8724 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ : TAPU İPTALİ VE TESCİL
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Yargıtay bozma ilamında özetle; mahkemece yeniden keşif yapılarak, muris ...'den gelen taşınmazın mirasçıları arasında ve tüm mirasçıların katılımıyla paylaşılıp paylaşılmadığının, paylaşım, satış veya bağış yoluyla davacıya geçip geçmediğinin araştırılması; şayet, murisin terekesi mirasçıları arasında ve tüm mirasçıların katılımıyla paylaşıma tabi tutulmamış, taşınmaz paylaşım, satış veya bağış yoluyla davacıya intikal etmemiş ise, davacının terekeye dahil taşınmaz için tek başına üçüncü kişilere karşı dava açma sıfat ve ehliyeti bulunmadığından ve tek başına kendi adına iptal ve tescil isteğinde bulunduğundan, TMK'nın 702. maddesi gereğince davanın reddine karar verilmesi, şayet terekeye dahil taşınmaz açıklanan yollarla davacıya geçmiş veya davacı tek mirasçı ise davanın kabulüne karar verilmesi gereğine değinilmiştir. Mahkemece bozma ilamına uyularak yapılan yargılama sonunda davanın kabulüne, çekişmeli 183 ada 11 parsel sayılı taşınmazın fen bilirkişi raporunda (B) harfi ile gösterilen 7.068,08 metrekare yüzölçümündeki bölümünün tapu kaydının iptali ile davacı adına tesciline karar verilmiş; hüküm, davalı vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, mahkemece hükmüne uyulan bozma kararında açıklandığı gibi işlem yapılıp sonucuna göre hüküm verilmiş olmasına, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde bulunmayan temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, ... harçtan muaf olduğundan harç alınmasına yer olmadığına, 22.06.2015
+gününde oybirliği ile karar verildi.
