@@ -1,0 +1,11 @@
+21. Ceza Dairesi 2015/1457 E. , 2015/2216 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik, Başkalarına ait kimlik veya kimlik bilgilerinin kullanılması, Genel güvenliğin kasten tehlikeye sokulması, 6136 sayılı Yasaya muhalefet
+HÜKÜM : Mahkumiyet
+
+1-Sanık hakkında “6136 sayılı Yasaya muhalefet” suçundan kurulan hükme yönelik temyiz itirazlarının incelenmesinde;
+Toplanan deliller karar yerinde incelenip, sanığın suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde vasfı tayin, cezayı azaltıcı sebebin niteliği takdir kılınmış, incelenen dosyaya göre verilen hükümde bir isabetsizlik görülmemiş olduğundan sanığın yerinde görülmeyen temyiz itirazlarının reddiyle hükmün istem gibi ONANMASINA,
+2-Sanık hakkında “resmi belgede sahtecilik, başkasına ait kimlik veya kimlik bilgilerinin kullanılması ve genel güvenliğin kasten tehlikeye sokulması” suçlarından kurulan hükümlere yönelik temyiz itirazlarının incelenmesine gelince;
+Sanığın, müşteki sanık ...'ya ait sürücü belgesine kendi fotoğrafını yapıştırıp, araç kiraladığı ve bu araçla seyir halinde iken müştekilerle tartışma yaşamaları üzerine, suça konu ele geçirilemeyen silahla müştekilerin aracına ateş etmek suretiyle yüklenen resmi belgede sahtecilik, başkasına ait kimlik veya kimlik bilgilerinin kullanılması ve genel güvenliğin kasten tehlikeye sokulması suçlarını işlediğinin iddia ve kabul olunduğu olayda; suça konu sürücü belgesinin ele geçmemesi karşısında, belgenin aldatma kabiliyetinin bulunup bulunmadığı tespit edilemediğinden resmi belgede sahtecilik, sanığın işlediği bir suç nedeniyle kendisi hakkında soruşturma ve kovuşturma yapılmasını engellemek amacı bulunmadığından başkasına ait kimlik veya kimlik bilgilerinin kullanılması, müştekilerin aracına ateş ederek mala zarar verme suçundan yargılanan sanığın, aynı eyleminde unsurları bulunmadığından genel güvenliğin kasten tehlikeye sokulması suçunun oluşmayacağı gözetilmeden, belirtilen suçlardan ayrı ayrı beraati yerine, yazılı şekilde mahkumiyetine hükmolunması,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca istem gibi BOZULMASINA, 22.06.2015 gününde oybirliği ile karar verildi.
