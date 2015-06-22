@@ -1,0 +1,4 @@
+10. Hukuk Dairesi 2015/12717 E. , 2015/12405 K.
+
+"İçtihat Metni"... adına Av. ... ile Sosyal Güvenlik Kurumu Başkanlığı adına Av. ... arasındaki dava hakkında ... 2. İş Mahkemesi'nden verilen 11.03.2015 günlü ve 2012/512E. - 2015/255 K. sayılı hükmün, temyizen incelenmesi davacı ve davalı Kurum avukatı tarafından istenilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Dosya arasından, davalı Kurumca davacı hakkında 09.05.2012 tarihli aylık kesme ve yersiz ödemelerin iadesine ilişkin tahakkuk işleminden sonra davacıya hitaben yazılan B.13.2.SGK.0.10.01.00.STİ-2/3558438 sayılı yazının hangi tarihte tebliğ edildiği hususunun Kurum'dan sorulması ile cevabi yazının eklenmesi suretiyle temini ve işbu dosyaya ekledikten sonra gönderilmek üzere, dosyanın mahalline GERİ ÇEVRİLMESİNE, bu eksiklik giderilip dosya geldikten sonra temyiz itirazlarının incelenmesine 22.06.2015 gününde oybirliğiyle karar verildi.
