@@ -1,0 +1,10 @@
+13. Ceza Dairesi 2015/10792 E. , 2015/11622 K.
+
+"İçtihat Metni"
+Hırsızlık suçundan sanık ...’in 5237 sayılı TCK'nın 142/1-b ve 43/1. maddeleri uyarınca 2 yıl 8 ay hapis cezası ile cezalandırılmasına ve 53. maddedeki haklardan yoksun bırakılmasına dair ... Asliye Ceza Mahkemesinin 16.09.2014 tarih ve 2014/104 esas, 2014/341 karar sayılı kararına karşı ... Bakanlığının 18.03.2015 tarih ve 94660652-105-16-1962-2015-6177/19143 sayılı yazısı ile kanun yararına bozma ihbarında bulunulduğundan Yargıtay Cumhuriyet Başsavcılığı'nın 30.03.2015 gün ve 2015/105632 sayılı ihbarnamesiyle Dairemize gönderildiği,
+
+MEZKUR İHBARNAMEDE;
+Dosya kapsamına göre; sanığın kovuşturma başlamadan önce mağdurun zararını gidermiş olması karşısında, 5237 sayılı TCK'nın 168/1. maddesi gereğince cezasından indirim yapılması gerektiği gözetilmeden yazılı şekilde fazla ceza tayin olunmasında isabet görülmediğinden anılan kararın bozulması gerektiğinin ihbar olunduğu, anlaşılmıştır.
+
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ:
+Kanun yararına bozma istemine dayanan Yargıtay Cumhuriyet Başsavcılığı'nın ihbar yazısı, incelenen dosya içeriğine göre yerinde görüldüğünden kabulü ile hırsızlık suçundan sanık ... hakkında ... Asliye Ceza Mahkemesinin 16.09.2014 tarih ve 2014/104 esas, 2014/341 karar sayılı hükmün 5271 sayılı CMK'nın 309. maddesi gereğince BOZULMASINA, bozma uygulamaya yönelik olduğundan aynı maddenin 4. fıkrasının (d) bendi gereğince, hüküm fıkrasının 5237 sayılı TCK'nın 142/1-b maddesi gereğince 2 yıl hapis ve aynı Kanun’un 43/1 maddesi gereğince 1/3 oranında artırım yapılarak 2 yıl 8 ay hapis cezası ile cezalandırılması ile ilgili hüküm fıkrasından sonra gelmek üzere, tayin olunan hapis cezasının “TCK'nın 168/1 maddesi gereğince soruşturma aşamasında gerçekleşen zararın tazmin edilmesi hususu nazara alınarak takdiren 2/3 indirim yapılarak 10 ay 20 gün hapis cezası ile cezalandırılmasına” cümlesinin eklenmesine, karardaki diğer hususların aynen yerinde bırakılmasına, dosyanın mahalline gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına İADESİNE, 23.06.2015 tarihinde oy birliğiyle karar verildi.
