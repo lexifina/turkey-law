@@ -1,0 +1,11 @@
+10. Hukuk Dairesi 2015/10428 E. , 2015/12666 K.
+
+"İçtihat Metni"Mahkemesi :İş Mahkemesi
+Dava, hizmet tespiti istemine ilişkindir.
+
+Mahkemece, ilamında belirtildiği üzere bozma ilamına uyularak davanın kabulüne karar verilmiştir.
+Hükmün, davalı Kurum vekili ve davalı şirket vekili tarafından temyiz edilmesi üzerine, temyiz isteklerinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ...tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+Yargılama giderleri davada haksız çıkan, yani aleyhine hüküm verilen tarafa yükletilmelidir. ( HMK 326/1) Eğer davayı kazanan taraf davayı bir vekil aracılığı ile takip etmişse haksız çıkan (davayı kaybeden) taraf yargılama gideri olarak vekalet ücreti ödemeye de mahkum edilir. (HMK 323,) Davada haksız çıkan tarafta birden fazla kişi varsa mahkeme yargılama harç ve giderlerini davadaki ilgilerine göre bu dava arkadaşları arasında paylaştırılmalıdır. (HMK 326/3,) Eldeki davada da; ... ve davalı işveren ... haksız çıkmış olduğuna göre, yargılama giderlerinin her iki davalıdan birlikte tahsili gerekirken, Mahkemece, sadece davalı işveren ...'ne yargılama giderinin ve vekalet ücretinin yükletilmesi, usul ve yasaya aykırıdır.
+Ne var ki, bu yanlışlığın giderilmesi, yeniden yargılamayı gerektirmediğinden, hüküm bozulmamalı, 01.10.2011 tarihinde yürürlüğe giren 6100 sayılı Hukuk Usulü Muhakemeleri Kanununun Geçici 3. maddesi yollaması ile 1086 sayılı Hukuk Usulü Muhakemeleri Kanununun 438. maddesi gereğince düzeltilerek onanmalıdır.
+SONUÇ: 1-Hüküm fıkrasının vekalet ücretine ilişkin (4) nolu bendinin silinerek, yerine; “ Kendisini vekil ile temsil ettiren davacı yararına hüküm tarihindeki avukatlık asgari ücret tarifesine göre hesaplanan 1.500,00 TL vekalet ücretinin davalılardan müştereken ve müteselsilen tahsili ile davacıya verilmesine”sözlerinin yazılmasına,
+2-Hüküm fıkrasının yargılama giderlerine ilişkin (5) nolu bendinin tamamen silinerek, yerine; "Davacı tarafından yapılan 550,15 TL yargılama giderinin, davalılardan müştereken ve müteselsilen tahsili ile davacıya verilmesine”sözlerinin yazılmasına ve hükmün bu şekliyle DÜZELTİLEREK ONANMASINA, 23.06.2015 gününde oybirliğiyle karar verildi.
