@@ -1,0 +1,12 @@
+20. Hukuk Dairesi 2015/96 E. , 2015/6217 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki davadan dolayı yerel mahkemece verilen hüküm davacı ... Yönetimi tarafından temyiz edilmekle, dosya incelendi gereği düşünüldü:
+
+K A R A R
+
+Temyiz incelemesi yapılabilmesi için;
+Hükme dayanak yapılan orman bilirkişi kurulu raporu ekindeki 1958 yılı memleket haritasında sadece çekişmeli taşınmaz gösterilmiş olup çevre parsellerle birlikte geniş aplike yapılmamış, yine uygulandığı belirtilen en eski tarihli hava fotoğrafının tarihi belirtilmediği gibi, taşınmazın eski tarihli hava fotoğrafındaki konumu da gösterilmemiştir. Diğer taraftan orman bilirkişi kurulu raporunda çekişmeli taşınmazın doğu bölümünün %8-10, yola doğru olan kesiminin %35-40 eğimli olduğu belirtilmiş ise de eğimin neye göre belirlendiği açıklanmamıştır. Bu sebeplerle yöreye ait en eski tarihli hava fotoğrafı, memleket haritası, münhanili kadastro paftası, halihazır harita ve topoğrafik harita bulundukları yerlerden getirtildikten sonra dava dosyasının, hükme esas alınan raporu düzenleyen fen ve orman bilirkişi kuruluna verilerek en eski tarihli orijinal-renkli (renkli fotokopi) memleket haritasının ve bu memleket haritasının yapımında kullanılan en eski tarihli hava fotoğrafının ölçeklerini kadastro paftası ölçeğine, yine kadastro paftası ölçeğinin de memleket haritası ve hava fotoğrafı ölçeğine bilgisayar ortamında (Net-Cad veya benzeri programlar kullanılarak) çevrildikten sonra, her iki harita komşu ve yakın komşu parselleri de gösterecek şekilde birbiri üzerine aplike edilmek suretiyle, çekişmeli taşınmazın konumunu çevre parsellerle birlikte memleket haritası ve hava fotoğrafı üzerinde gösterecekleri, ayrıca hava fotoğrafı kadastro paftası ile çakıştırılıp stereoskop aletiyle incelenerek, çekişmeli taşınmazın üzerinde neler gözüktüğünü (ağaçların cinsini, sayısını, yaşını, kapalılık oluşturup oluşturmadıklarını), ayrıca münhanili kadastro paftasından, memleket haritası, halihazır harita ve topoğrafik haritalardan da yararlanılmak suretiyle çekişmeli yerin gerçek eğimini belirtir şekilde müşterek imzalı rapor kendilerinden alınarak dosya içine konulması,
+Ayrıca, dava dosyasının 6100 sayılı Kanunun geçici 3. maddesi atfıyla HUMK'nın 433/3. maddesi ve Hukuk Muhakemeleri Kanunu Yönetmeliğine uygun olarak tarih ve işlem sırasına göre düzenlenip, dizi pusulasına bağlandıktan sonra gönderilmesi gerekmektedir.
+SONUÇ: Değinilen eksiklikler giderilmek üzere, dosyanın yerel mahkemeye gönderilmesine 23/06/2015 günü oy birliği ile karar verildi.
