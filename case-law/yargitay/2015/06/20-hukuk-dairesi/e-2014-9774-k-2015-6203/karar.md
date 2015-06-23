@@ -1,0 +1,13 @@
+20. Hukuk Dairesi 2014/9774 E. , 2015/6203 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki davadan dolayı yerel mahkemece verilen hüküm davacı ... Yönetimi tarafından temyiz edilmekle, dosya incelendi gereği düşünüldü:
+K A R A R
+Yargıtayca incelenmesine gerek görülen;
+1) Çekişmeli taşınmazın bulunduğu yörede yapılan 2/B madde uygulamasına ilişkin çalışma tutanakları ile çekişmeli taşınmazın bulunduğu yeri orman sınır noktalarıyla birlikte gösterir 2/B haritasının orijinalinden çekilmiş renkli fotokopi örneğinin ... Yönetiminden istenerek,
+2) Dava dosyasının, hükme esas alınan raporu düzenleyen fen ve orman bilirkişi kuruluna verilerek;
+a) Keşif sırasında uygulandığı belirtilen 1958 yılı orijinal-renkli (renkli fotokopi) memleket haritasının ve 1948 yılı hava fotoğrafının ölçeklerini kadastro paftası ölçeğine, yine kadastro paftası ölçeğinin de memleket haritası ve hava fotoğrafı ölçeğine bilgisayar ortamında (Net-Cad veya benzeri programlar kullanılarak) çevrildikten sonra, her iki harita komşu ve yakın komşu parselleri, ...ile... da gösterecek şekilde birbiri üzerine aplike edilmek suretiyle, çekişmeli taşınmazın konumunu çevre parsellerle birlikte memleket haritası ve hava fotoğrafı üzerinde gösterecekleri ayrıca hava fotoğrafı, kadastro paftası ile çakıştırılarak stereoskop aletiyle incelenerek, çekişmeli taşınmazın üzerinde neler gözüktüğünü (ağaçların cinsini, sayısını ve kapalılık oluşturup oluşturmadıklarını) belirtir şekilde müşterek imzalı rapor alınarak,
+b) Yine 3116 sayılı Kanuna göre 1948 yılında yapılıp kesinleşen orman tahdit haritası, aplikasyon ve orman sınırları dışına çıkarma haritalarıyla tapulama paftası ölçekleri denkleştirilip birbiri üzerine aplike edilerek, ayrıca ilk orman tahdidine ilişkin ilk orman tahdidine ait çalışma tutanaklarındaki açı, mesafe değerleri, yön tarifleri, sabit noktalar esas alınarak, 10575 ilâ 10592 orman tahdit sınır (OTS) noktaları, .... ve ... görülecek biçimde, dava konusu taşınmazın ve komşu taşınmazların ilk orman kadastrosu, aplikasyon ve orman rejimi dışına çıkarma hattına göre konumları, orman kadastro haritasındaki sınır noktaları ile aplikasyon ve orman rejimi dışına çıkarma haritalarındaki sınır noktaları kadastro paftası üzerinde ayrı renkli kalemlerle çizilmek suretiyle kendilerinden müşterek imzalı krokili ek rapor alınıp,
+bu dosya arasına konulması; ayrıca, dava dosyasının 6100 sayılı Kanunun geçici 3. maddesi atfıyla HUMK'nın 433/3. maddesi ve Hukuk Muhakemeleri Kanunu Yönetmeliğine uygun olarak tarih ve işlem sırasına göre düzenlenip, dizi pusulasına bağlandıktan sonra gönderilmesi gerekmektedir.
+SONUÇ: Değinilen eksiklikler giderilmek üzere, dosyanın yerel mahkemeye gönderilmesine 23/06/2015 günü oy birliği ile karar verildi.
