@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2015/7280 E. , 2015/12920 K.
+
+"İçtihat Metni"Tebliğname No : 5 - 2015/148858
+
+Başkasına ait banka veya kredi kartının izinsiz olarak kullanılması suretiyle yarar sağlama suçundan sanık Fırat ...'ün yapılan yargılanması sırasında; Büyükçekmece 3. Asliye Ceza Mahkemesiyle Balıkesir 3. Asliye Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine ve iddianamelerde olayın anlatılış biçimine göre; her iki mahkemenin dava dosyaları arasında sanıklar ve suçlar yönünden şahsi, hukuki ve fiili irtibat bulunduğu anlaşılmakla, davaların birlikte yürütülmesinde yarar görüldüğünden, Büyükçekmece 3. Asliye Ceza Mahkemesinin 2009/1744 Esas sayılı dava dosyası ile Balıkesir 3. Asliye Ceza Mahkemesinin 2014/560 Esas sayılı dava dosyalarının BİRLEŞTİRİLMESİNE, davanın Büyükçekmece 3. Asliye Ceza Mahkemesinin 2009/1744 Esas sayılı dosyası üzerinden yürütülmesine, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 23/06/2015 tarihinde oybirliğiyle karar verildi.
