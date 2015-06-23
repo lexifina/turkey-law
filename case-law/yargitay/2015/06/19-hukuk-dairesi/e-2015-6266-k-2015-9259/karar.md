@@ -1,0 +1,10 @@
+19. Hukuk Dairesi 2015/6266 E. , 2015/9259 K.
+
+"İçtihat Metni"
+Davacı - bir. dosya davacısı .... vek. Av. ... ile davalı - birl. dosya davalısı...... arasında görülen dava hakkında... Asliye Hukuk Mahkemesinden verilen 26.11.2013 gün ve 2013/159 E. - 2013/331 K. sayılı hükmün bozulmasına ilişkin Dairemizin 18.06.2014 gün ve 2014/4408 E. - 2014/11412 K. sayılı ilamına karşı davacı vekili tarafından süresi içinde karar düzeltme isteminin süre yönünden reddine ilişkin Dairemizin 19.01.2015 gün, 2014/17086 E. - 2015/420 K. sayılı kararına karşı davacı vekilinin maddi hata düzeltilmesi talebi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+
+- K A R A R -
+
+1- Dairemizin 18.06.2014 gün ve 2014/4408 Esas – 2014/11412 Karar sayılı bozma kararı davacı vekiline 22.08.2014 tarihinde tebliğ edilmiş olup, 15 günlük yasal süre içinde 04.09.2014 tarihinde karar düzeltme talebinde bulunulduğu uyap kayıtlarından anlaşıldığı halde maddi hata sonucu talebin süresinde olmadığı gerekçesi ile Dairemizin 19.01.2015 tarih, 2014/17086 Esas – 2015/420 Karar sayılı kararı ile red edildiği anlaşıldığından davacı vekilinin maddi hatanın düzeltilmesi talebinin kabulü ile Dairemizin süre yönünden karar düzeltme talebinin reddine ilişkin kararının kaldırılarak davacı vekilinin süresinde olduğu anlaşılan karar düzeltme talebinin incelenmesi gerekmiştir.
+2- Yargıtay ilamında belirtilen gerektirici sebeplere göre, davacı vekilinin karar düzeltme talebinin reddi gerekmiştir.
+SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle davacı vekilinin maddi hatanın düzeltilmesi talebinin kabulü ile Dairemizin 19.01.2015 tarih, 2014/17086 Esas – 2015/420 Karar sayılı “davacı vekilinin karar düzeltme talebinin süre yönünden reddine” ilişkin kararının kaldırılmasına, (2) nolu bentte belirtilen sebeplerle davacı vekilinin yerinde görülmeyen karar düzeltme talebinin REDDİNE, 05.20 TL harç ve takdiren 248.00 TL. para cezasının karar düzeltme isteyenden alınarak hazineye gelir kaydedilmesine, 23.06.2015 gününde oybirliğiyle karar verildi.
