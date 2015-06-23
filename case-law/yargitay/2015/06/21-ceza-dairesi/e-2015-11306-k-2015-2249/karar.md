@@ -1,0 +1,9 @@
+21. Ceza Dairesi 2015/11306 E. , 2015/2249 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : Mahkumiyet
+
+Yapılan duruşmaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma sonuçlarına uygun şekilde oluşan kanaat ve takdirine, incelenen dosya içeriğine göre; sanığın resmi belgede sahtecilik suçunun sübutu kabul, suç vasfı tayin kılınmış, incelenen dosyaya göre verilen hükümde bozma nedeni dışında bir isabetsizlik görülmemiş olduğundan, sanığın yerinde görülmeyen sair temyiz itirazlarının reddine, ancak;
+UYAP üzerinden yapılan sorgulamadan, dosya içinde bulunan belgelerden ve sanığın savunmasından, muayenede sahtecilik eylemlerinden dolayı hakkında resmi belgede sahtecilik suçundan ayrı ayrı bir çok kamu davasının açıldığının anlaşılması karşısında, ayrıntıları Yargıtay Ceza Genel Kurulu'nun 22.04.2014 gün ve 2013/11-397-2014/202 sayılı kararında açıklandığı üzere, belgelerde sahtecilik suçunun hukuki konusunun kamu güveni olduğu ve fiil tarihleri de dikkate alınarak; sanığın fiillerinin her biri yenilenen kasıtla işlenmiş ayrı suçları mı, yoksa bir suç işleme kararıyla kanunun aynı hükmünün kısa zaman aralıkları içerisinde, birkaç kez ihlal etmek suretiyle zincirleme biçimde işlenmiş tek suçu mu oluşturduğunun değerlendirilmesi açısından, benzer eylemlerden açılan tüm dosyalar getirtilip incelenerek mümkünse birleştirilmeleri, değilse bu davayı ilgilendiren kısımlarının onaylı örnekleri dosya içerisine konulup sonucuna göre hukuki durumunun belirlenmesi gerektiği gözetilmeden, eksik inceleme ile yazılı şekilde karar verilmesi,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca istem gibi BOZULMASINA, 23.06.2015 gününde oybirliğiyle karar verildi.
