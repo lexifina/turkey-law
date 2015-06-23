@@ -1,0 +1,8 @@
+8. Ceza Dairesi 2015/6617 E. , 2015/19742 K.
+
+"İçtihat Metni" 6136 sayılı Yasaya aykırılık suçundan sanık ... hakkında 20.12.2011 tarihli verilen hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanmasına ve 6136 sayılı Yasanın 13/1. madde ve fıkrası uyarınca hükümlülüğüne dair; .... Asliye Ceza Mahkemesinin 14.07.2014 gün ve 2013/331 esas, 2014/405 karar sayılı hükmün süresi içinde Yargıtay'ca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+
+Gereği görüşülüp düşünüldü:
+
+Sanık hakkındaki hükmün açıklanmasının geri bırakılması kararının, deneme süresi içerisinde yeni bir suç işlemesi sebebiyle CMK.nun 231/11. madde ve fıkrası uyarınca açıklanabilmesi için, hükmün açıklanmasının geri bırakılmasına ilişkin kararın kesinleştiği tarihinden sonra yeni suçun işlenmesi ve kesinleşmiş bir mahkumiyet kararının bulunmasının zorunlu olduğu ve dosya kapsamında ise sanık hakkında deneme süresi içinde işlenen İstanbul 14. Sulh Ceza Mahkemesinin 30.05.2013 gün, 2012/628 esas, 2013/623 karar sayılı ilamı ile kullanmak için uyuşturucu veya uyarıcı madde satın almak, kabul etmek veya bulundurmak suçundan verilen denetimli serbestlik tedbirine tabi tutulma kararının mahkumiyet hükmü niteliğinde olmadığı ve hükmün açıklanmasının geri bırakılması kararının açıklanamayacağı gözetilmeden, koşulları bulunmadığı halde yazılı şekilde hükmün açıklanmasına karar verilmesi,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulan ması gereken 1412 sayılı CMUK.nun 321. maddesi gereğince (BOZULMASINA), 23.06.2015 gününde oybirliğiyle karar verildi.
