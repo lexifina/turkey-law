@@ -1,0 +1,10 @@
+12. Hukuk Dairesi 2015/6213 E. , 2015/17623 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki taraflarca istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Alacaklı tarafından bonoya dayalı olarak hakkında başlatılan kambiyo senetlerine özgü haciz yolu ile icra takibinde borçlunun örnek 10 numaralı ödeme emri tebliği üzerine yasal süre içerisinde icra mahkemesine başvurusunda yetkiye, borca ve faize itirazı yanı sıra, senedin kambiyo senedi vasfında olmadığını, teminat senedi olduğunu ileri sürerek takibin iptalini talep ettiği, mahkemece; "yetkiye ve borca itirazın yerinde olmadığı, senedin kambiyo senedi vasfında olduğu, senedin teminat senedi olduğu iddiasının ise genel mahkemelerde değerlendirilebileceği" gerekçesi ile istemin reddine karar verildiği görülmektedir.
+Borçlunun, takip dayanağı senedin 03.05.2013 tarihli “Sözleşmedir” başlıklı protokol kapsamında verildiğine yönelik icra mahkemesine başvurusu İİK'nun 169/a maddesine dayalı borca itiraz niteliğinde olup, icra mahkemesince incelenip sonuçlandırılması gerekir.
+O halde; mahkemece, senedin teminat senedi olduğuna ilişkin itirazın esası incelenerek oluşacak sonuca göre bir karar verilmesi gerekirken, istemin genel mahkemelerde yargılamayı gerektirdiğinden bahisle reddi isabetsizdir.
+Diğer yandan, borçlu icra mahkemesine başvurusunda faize de itiraz ettiği halde, mahkemece anılan talep konusunda olumlu ya da olumsuz bir karar verilmemesi de doğru görülmemiştir.
+SONUÇ : Borçlunun temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), bozma nedenine göre alacaklının temyiz itirazlarının bu aşamada incelenmesine yer olmadığına, peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 23/06/2015 gününde oybirliğiyle karar verildi.
