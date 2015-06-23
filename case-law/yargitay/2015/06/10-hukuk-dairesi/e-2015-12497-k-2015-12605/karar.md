@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2015/12497 E. , 2015/12605 K.
+
+"İçtihat Metni"... adına Av. ... ile 1-Sosyal Güvenlik kurumu Başkanlığı adına Av. ... 2-... 3-... 4-... 5-... 6-... 7-... 8-... 9-... 10-... 11-... 12-... aralarındaki dava hakkında ... 1. İş Mahkemesi'nden verilen 27.03.2015 günlü ve 2012/248-2015/138 sayılı hükmün, davacı avukatı tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+1-) Gıyabi hükmün dahili davalılara yöntemince tebliğ edilerek temyiz süresinin geçirilmesi ile gerektiğinde 6100 sayılı Hukuk Muhakemeleri Kanunu'nun geçici 3’üncü maddesindeki düzenleme gereği, Hukuk Usûlü Muhakemeleri Kanunu'nun 432’inci maddesindeki prosedür işletildikten sonra;
+2-) Davalı avukatı temyiz dilekçesinde duruşma istemiş olup, gider avansı alındığı halde dahili davalı sayısıda gözetildiğinde duruşma için gerekli sayıda posta pulları dosya içerisinden çıkmamıştır. Hâl böyle olunca, yatırılan gider avansı kullanılarak duruşma yapılması için dahili davalıların sayısıda gözetilerek gerekli posta pulları temin edildikten sonra eklenerek gönderilmesi için dosyanın mahalline GERİ ÇEVRİLMESİNE, 23.06.2015 gününde oybirliğiyle karar verildi.
