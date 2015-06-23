@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2014/10147 E. , 2015/12512 K.
+
+"İçtihat Metni"Sosyal Güvenlik Kurumu Başkanlığı (devredilen ...) adına Av. ... ile . ... . San A.Ş. adına Av. ... aralarındaki dava hakkında ... 1. Asliye (İş) Mahkemesinden verilen 29.01.2014 günlü ve 2012/215 E, 2014/56 sayılı hükmün, taraflar avukatı tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Kararı temyiz eden davalı vekilinin nisbi temyiz harcı yatırması gerekirken, maktu harç yatırmak suretiyle eksik temyiz harcı yatırıldığı anlaşılmaktadır.
+“Hukuk Usulü Muhakemeleri Kanununun 434. maddesi (6100 sayılı Hukuk Muhakemeleri Kanununun Geçici 3. maddesinde yer alan 1086 sayılı Yasanın temyize ilişkin hükümlerinin uygulanmasının gerektiğine ilişkin düzenleme gereğince) ile ilgili 25.01.1985 gün ve 5/1 sayılı İçtihadı Birleştirme Kararı hükmü gereğince, temyiz isteği, dilekçenin temyiz defterine kaydettirildiği tarihte yapılmış sayılır ve temyiz dilekçesi verilirken gerekli harç ve giderlerin tamamı ödenir. Temyiz harç ve giderlerinin eksik ödenmiş veya hiç ödenmemiş olduğunun sonradan anlaşılmı
