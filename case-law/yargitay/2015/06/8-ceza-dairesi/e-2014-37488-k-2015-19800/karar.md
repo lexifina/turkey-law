@@ -1,0 +1,11 @@
+8. Ceza Dairesi 2014/37488 E. , 2015/19800 K.
+
+"İçtihat Metni"MAHKEMESİ : Asliye Ceza Mahkemesi
+SUÇ : Hakkı olmayan yere tecavüz
+HÜKÜM : Beraat
+
+Gereği görüşülüp düşünüldü:
+
+Suça konu yaylanın Belediye sınırları içinde olduğunun anlaşılması ve mahkemenin de Yargıtay bozma kararına uyması karşısında, bozma nedenine uygun şekilde mahallinde keşif yapılıp, taşınmazın niteliği, bina vasfında olup olmadığı, yapımı için ruhsat gerekip gerekmediği, İmar mevzuatı içinde kalıp kalmadığı, tecavüze konu yapının özel imar rejimine tabi yerde olup olmadığı ve yapım tarihi de araştırılarak sonucuna göre TCK.nun 184. maddesi uyarınca sanığın hukuki durumunun tayin ve takdiri gerekirken, eksik araştırmayla yazılı şekilde karar verilmesi,
+
+Yasaya aykırı, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi gereğince (BOZULMASINA), 23.06.2015 gününde oybirliğiyle karar verildi.
