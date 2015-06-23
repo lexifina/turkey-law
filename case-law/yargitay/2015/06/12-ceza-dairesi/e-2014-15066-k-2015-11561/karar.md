@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2014/15066 E. , 2015/11561 K.
+
+"İçtihat Metni"Mahkemesi : Sulh Ceza Mahkemesi
+Suç : Trafik güvenliğini tehlikeye sokma
+Hüküm : TCK'nın 179/3-2, 62/1. maddeleri gereğince mahkumiyet
+
+Trafik güvenliğini tehlikeye sokma suçundan sanığın mahkumiyetine ilişkin hüküm, sanık ile mahalli Cumhuriyet savcısı tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanığın, 179 promil alkollü halde Samsun Yolu üzerinde idaresindeki aracı ile seyir halindeyken karşı yönden gelen aracın şeridine girmek suretiyle maddi hasarlı kazaya sebebiyet verdiği ve aynı suç nedeniyle tekerrüre esas mahkumiyetinin bulunduğu anlaşılmakla, tebliğnamede (a) maddesi ile belirtilen bozma görüşüne iştirak edilmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın, mahkumiyet kararının kanuna aykırı olduğuna, mahalli Cumhuriyet savcısının tayin edilen cezanın adli para cezasına çevrilmesi hususunda bir değerlendirme yapılmadığına ilişkin temyiz itirazlarının reddine, ancak;
+Sanığın adli sicil kaydında bulunan...Sulh Ceza Mahkemesi'nin 03.05.2011 tarihli, 2010/1620 esas ve 2011/658 karar sayılı, 13.09.2011 tarihinde kesinleşen TCK'nın 179/2 sayılı maddesi gereğince mahkumiyetine ilişkin ilamın tekerrüre esas olması itibarıyla 5237 sayılı TCK'nın 58/6. maddesinin uygulanması gerektiğinin gözetilmemesi,
+Kanuna aykırı olup, hükmün bu nedenle 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılamayı gerektirmeyen bu konuda, aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden, hükme, yargılama giderleri kısmından önce gelmek üzere "... Sulh Ceza Mahkemesi'nin 03.05.2011 tarihli, 2010/1620 esas ve 2011/658 karar sayılı ilamı tekerrüre esas teşkil ettiğinden bu ilam nedeniyle mükerrir sayılmasına, TCK'nın 58/6. maddesi gereğince cezasının mükerrirlere özgü infaz rejimine göre çektirilmesine” ibaresi eklenmek suretiyle diğer yönleri usul ve kanuna uygun bulunan hükmün, DÜZELTİLEREK ONANMASINA, 23/06/2015 tarihinde oybirliğiyle karar verildi.
