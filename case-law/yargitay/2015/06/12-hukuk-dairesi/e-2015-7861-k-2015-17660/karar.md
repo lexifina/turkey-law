@@ -1,0 +1,10 @@
+12. Hukuk Dairesi 2015/7861 E. , 2015/17660 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki davalı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+Kambiyo senetlerin mahsus haciz yoluyla takipte borçlular imzaya itiraz etmiş olup, mahkemece yapılan imza incelemesinin ardından istemin kabulü ile takibin durdurulmasına karar verilmiştir.
+21.04.2008 tarihinde yapılan kambiyo senetlerine mahsus haciz yoluyla takipte ödeme emri tebligatı borçlulara 02.05.2008 tarihinde yapılmış olup, borçlular ... ve ... yasal sürede mahkemeye başvurarak itirazda bulunmuşlar ancak, takip edilmeyen davada 02.03.2011'de açılmamış sayılma kararı verilmiştir. Ardından 14.05.2013 tarihinde yakip yenilenmiş olup, borçlulara yenileme emri tebliği üzerine borçlular icra mahkemesine başvurarak imzaya itiraz etmişlerdir.
+Borçlular 02.05.2008 tarihinde ödeme emri tebligatı üzerine yasal sürede mahkemeye başvurmuş olup, dava takip edilmediği için HMK'nun 409/5. maddesi uyarınca davanın açılmamış sayılmasına karar verildiğinden takip artık kesinleşmiştir. Borçlulara her ne kadar 14.05.2013 tarihinde yenilenmesi üzerine yenileme emri tebliğ edilmiş ise de, borçluların itirazı, İİK.nun 168/4. maddesi kapsamında imzaya itiraz olup, bu maddeye göre ödeme emri tebliği tarihinden itibaren beş günlük sürede yapılması gerekir. Takibin yenilenmesi ve yenileme emrinin tebliğ edilmesi yeniden itiraz hakkı vermez.
+O halde mahkemece, istemin süre aşımından reddi gerekirken işin esasının incelenerek kabul kararı verilmesi isabetsizdir.
+SONUÇ : Mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), bozma nedenine göre sair temyiz itirazlarının incelenmesine yer olmadığına, peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 23.06.2015 gününde oybirliğiyle karar verildi.
