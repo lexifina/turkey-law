@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2014/10461 E. , 2015/11589 K.
+
+"İçtihat Metni"Mahkemesi : Ağır Ceza Mahkemesi
+Hüküm : Tazminat talebinin reddi
+
+Davacı vekilinin 13.12.2010 tarihli dilekçesi ile müvekkili davacının bir suç soruşturması nedeniyle tutuklandığını, yapılan yargılama sonunda müvekkili hakkında ceza verilmesine yer olmadığına hükmedildiğini belirterek CMK’nın 141. ve devamı maddeleri gereğince manevi tazminat istemine ilişkin açılan davanın mahkemece reddine ilişkin hüküm, davacı vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Bozma ilamına uyularak yapılan yargılamaya, toplanan ve karar yerinde açıklanan delillere, mahkemenin kovuşturma sonucunda oluşan inanç ve takdirine, gösterilen gerekçeye ve uygulamaya göre, davacı vekilinin sair temyiz itirazlarının reddine, ancak;
+Tazminat davasının dayanağı olan... Ağır Ceza Mahkemesinin, 2010/140 Esas - 2010/197 Karar sayılı ceza dava dosyasının incelenmesinde; sanığın (davacının) adam öldürmeye teşebbüs suçundan tutuklu kaldığı, yapılan yargılama sonunda eyleminin TCK'nın 25/1. maddesi kapsamında olduğu belirtilerek ceza verilmesine yer olmadığına ve beraatine hükmedildiği, 5271 sayılı CMK'nın 223/2-d maddesinde yüklenen suçun sanık tarafından işlenmesine rağmen olayda hukuka uygunluk nedeni bulunması halinde beraat kararı verileceğinin belirtilmesi karşısında, bozma ilamından sonra Dairemizce gidilen içtihat değişikliğine göre davacının hukuka uygunluk halinde bulunduğu halde tutuklanması nedeniyle tazminata hak kazandığı gözetilerek tazminat istemi hakkında bir karar verilmesi gerektiğinin gözetilmemesi,
+Bozmayı gerektirmiş olup, davacı vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden hükmün bu sebeplerden 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK’un 321. maddesi gereğince, isteme aykırı olarak BOZULMASINA, 23.06.2015 tarihinde oy birliğiyle karar verildi.
