@@ -1,0 +1,13 @@
+12. Hukuk Dairesi 2015/13760 E. , 2015/17512 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki alacaklı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Sair temyiz itirazları yerinde değil ise de;
+Somut olayda ihaleye esas alınan kıymet taktir raporunda aracın değerinin 40.000 TL olarak belirlendiği, raporun 28.04.2014 tarihinde borçluya tebliğ edildiği, borçlunun 7 günlük şikayet süresi içerisinde ... İcra Hukuk Mahkemesi'ne itiraz ettiği, itirazın, kıymet takdiri masrafı yatırılmadığı gerekçesi ile 03.07.2014 tarih ve 2014/591 E. - 2014/725 K.sayılı karar ile reddine karar verildiği görülmüştür.
+Kıymet takdirine itiraz üzerine mahkemece verilecek kararlar kesin olmakla beraber süresinde şikayet hakkının kullanıldığı hallerde icra mahkemesince itirazın incelemesiz reddedilmesi halinde, icra mahkemesi kararının, ihalenin feshinin istenmesi sırasında incelenmesi mümkündür.
+Öte yandan İİK'nun 134/8. maddesinde; "İhalenin feshini şikayet yolu ile talep eden ilgili, vaki yolsuzluk neticesinde kendi menfaatlerinin muhtel olduğunu ispata mecburdur" düzenlemesi yer almaktadır.
+Yerleşik Yargıtay uygulamasına göre satış bedelinin muhammen bedelin yüzde yüzünün üstünde olması halinde zarar unsuru oluşmayacağından, ihalede zarar unsurunun gerçekleşmediğinin kabulü gerekir.
+Her ne kadar somut olayda, feshi istenilen ihaleye konu olan aracın satış bedeli muhammen bedeli ile aynı olduğu anlaşılsa da, borçlunun yasal sürede kıymet takdirine itiraz ettiği ve kıymet takdiri raporunun usulüne uygun kesinleşmediği görülmektedir.
+O halde mahkemece, borçlunun kıymet taktirine itirazının mahallinde keşif ve bilirkişi incelemesi yapılmak suretiyle incelenerek, aracın tespit edilecek değerinin ihalede esas alınan muhammen bedelin üzerinde olması halinde ihalenin feshine karar verilmesi, muhammen bedelin altında olması halinde ise zarar unsuru oluşmayacağından ihalenin feshi isteminin reddine karar verilmesi gerekirken, eksik inceleme ile ihalenin feshine karar verilmesi isabetsizdir.
+SONUÇ : Alacaklının temyiz itirazlarının kısmen kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 23/06/2015 gününde oybirliğiyle karar verildi.
