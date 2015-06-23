@@ -1,0 +1,8 @@
+16. Hukuk Dairesi 2014/16925 E. , 2015/8848 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+DAVA TÜRÜ : KADASTRO
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında ... Köyü çalışma alanında bulunan 127 ada 74 parsel sayılı 573,20 metrekare yüzölçümündeki taşınmaz kazandırıcı zamanaşımı zilyetliği nedeniyle 128 ada 79 ve 153 ada 1 parsel sayılı 2.371.28 ve 6.595,31 metrekare yüzölçümündeki taşınmazlar ise irsen intikal, taksim ve kazandırıcı zamanaşımı zilyetliği nedeniyle davalı ... adına; 130 ada 3, 7, 128 ada 78 ve 125 ada 23 parsel sayılı 397.57, 191.34, 2.276.77 ve 1.875,65 metrekare yüzölçümündeki taşınmazlar ise irsen intikal, taksim ve kazandırıcı zamanaşımı zilyetliği nedeniyle davalı ... adına tespit edilmiştir. Davacı ..., miras yoluyla gelen hakka ve kazandırıcı zamanaşımı zilyetliğine dayanarak taşınmazların 1/2 payının kendi adına; 1/2 payının ise dava dışı ... varisleri adına tapuya tescili istemli dava açmıştır. Mahkemece yapılan yargılama sonunda davanın reddine çekişmeli 127 ada 74, 128 ada 79, 153 ada 1, 125 ada 23, 128 ada 78, 130 ada 3 ve 7 parsel sayılı taşınmazların tespit gibi tesciline karar verilmiş; hüküm, davacı ... tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı bakiye temyiz karar harcının temyiz edenden alınmasına, 23.06.2015 gününde oybirliği ile karar verildi.
