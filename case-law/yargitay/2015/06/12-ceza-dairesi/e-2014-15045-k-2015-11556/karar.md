@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2014/15045 E. , 2015/11556 K.
+
+"İçtihat Metni"Mahkemesi : Sulh Ceza Mahkemesi
+Suç : Trafik güvenliğini tehlikeye sokma
+Hüküm : TCK'nın 179/3-2, 62/1, 53/1, 58/6. maddeleri gereğince mahkumiyet
+
+Trafik güvenliğini tehlikeye sokma suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın, mahkumiyet kararının kanuna aykırı olduğuna ilişkin temyiz itirazlarının reddine ancak;
+Sanığın adli sicil kaydında tekerrüre esas alınabilecek birden fazla hükümlülüğün bulunması halinde bunlardan en ağırının esas alınması gerektiği, sanığın adli sicil kaydında bulunan ... Sulh Ceza Mahkemesi'nin 17.04.2013 tarihli, 2012/1275 esas ve 2013/433 karar sayılı, 03.07.2013 tarihinde kesinleşen TCK'nın 125/1 sayılı maddesi gereğince hükmedilen 1 yıl 15 gün hapis cezasının tekerrüre esas alınabilecek en ağır cezayı içerdiğinin anlaşılmasına rağmen mahkemece ... Sulh Ceza Mahkemesi'nin 2 ay 15 gün hapis cezasına ilişkin 2012/294 E, 2013/64 K. sayılı ilamının tekerrüre esas alınması,
+Kanuna aykırı olup, hükmün bu nedenle 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılamayı gerektirmeyen bu konuda, aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden, hükmün tekerrüre ilişkin fıkrasının hüküm fıkrasından çıkarılarak yerine, " ... Sulh Ceza Mahkemesi'nin 17.04.2013 tarihli, 2012/1275 esas ve 2013/433 karar sayılı, ilamı tekerrüre esas teşkil ettiğinden bu ilam nedeniyle mükerrir sayılmasına, TCK'nın 58. maddesi gereğince cezasının 2. kez mükerrirlere özgü infaz rejimine göre çektirilmesine, ” ibaresi eklenmk suretiyle diğer yönleri usul ve kanuna uygun bulunan hükmün, DÜZELTİLEREK ONANMASINA, 23/06/2015 tarihinde oybirliğiyle karar verildi.
