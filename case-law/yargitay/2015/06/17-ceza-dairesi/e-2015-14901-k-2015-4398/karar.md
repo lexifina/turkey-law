@@ -1,0 +1,12 @@
+17. Ceza Dairesi 2015/14901 E. , 2015/4398 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle incelenerek, gereği görüşülüp düşünüldü:
+Dosya kapsamına göre, sanıkların, olay günü gece saat 01.00 sıralarında kullanım ve tahsis gereği konfeksiyon malzemesi ve halı naklinde kullanılan kamyonun kasasından müştekiye ait 4 adet halı ve içinde bayan kazağı bulunan 2 adet çuvalı çaldıklarının anlaşılması karşısında, eylemlerinin TCK'nın 142/1-e maddesinde yazılı bulunan suça uyduğu gözetilmeden sanıklar hakkında kurulan hükümde aynı Yasanın 141/1. maddesi uygulanmak suretiyle eksik cezaya hükmedilmesi aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre; atılı suçun sanıklar tarafından işlendiğini kabulde usul ve yasaya aykırılık bulunmadığı anlaşılmış, diğer temyiz nedenleri yerinde görülmemiştir.
+Ancak;
+Bu dava sebebiyle yapılan ve sanık ...'ın sarfına neden olduğu 4,85 TL yargılama gideri ile sanık ... (...) ...'ın sarfına neden olduğu 4,25 TL nin 6352 sayılı yasanın 100. maddesi ile CMK'nın 324. maddesinin dördüncü fıkrasına eklenen cümle gereğince, 6183 sayılı Amme Alacaklarının Tahsil Usulü Hakkında Kanunun 106. maddesindeki terkin edilmesi gereken tutardan az olduğunun ve bu nedenle sanıklara yargılama gideri olarak yükletilmeyeceğinin değerlendirilmemesi,
+Bozmayı gerektirmiş, sanıklar ... ve ... (...) ... müdafiinin temyiz nedenleri bu itibarla yerinde görülmüş olduğundan, hükmün açıklanan nedenle tebliğnameye aykırı olarak BOZULMASINA, bozma nedeni yeniden yargılama yapılmasını gerektirmediğinden, 5320 sayılı Yasanın 8/1. maddesi aracılığıyla 1412 sayılı CMUK'nun 322.maddesinin verdiği yetkiye dayanılarak, hüküm fıkrasından yargılama gideri ile ilgili bölüm çıkarılarak yerine ''Bu dava sebebiyle yapılan ve sanık ...'ın sarfına neden olduğu 4,85 TL yargılama gideri ile sanık ... (...) ...'ın sarfına neden olduğu 4,25 TL nin 6183 sayılı Amme Alacaklarının Tahsil Usulü Hakkında Kanunun 106. maddesindeki terkin edilmesi gereken tutardan az olması nedeniyle 5271 sayılı CMK'nın 324/4. maddesi uyarınca Devlet Hazinesine yüklenmesine” ibaresi eklenmek suretiyle, eleştiri dışında diğer yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 23.06.2015 gününde oy birliğiyle karar verildi.
