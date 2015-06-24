@@ -1,0 +1,15 @@
+15. Ceza Dairesi 2015/837 E. , 2015/27450 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Kamu malına zarar verme
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+Mala zarar verme suçu başkasının mülkiyetinde bulunan taşınır veya taşınmaz malın kısmen veya tamamen yıkılması, tahrip edilmesi, yok edilmesi, bozulması kullanılamaz hâle getirilmesi veya kirletilmesiyle oluşur. Bu bakımdan, söz konusu suç, seçimlik hareketli bir suçtur. Yıkma, yalnızca taşınmazlar için söz konusudur. Taşınmazın önceki kullanış biçimine uygun olarak bir daha kullanılamaz duruma getirilmesini ifade eder. Yok etme, suça konu şeyin maddî varlığını ortadan kaldırmaktır. Bozma, suça konu şeyin, amacına uygun olarak kullanılması olanağını ortadan kaldırmaktır. Kirletme, başkasının binasının duvarına yazı yazmak, resim yapmak, afiş ve ilân yapıştırmak şeklinde gerçekleştirilmektedir.
+Sanığın başka suçtan Fethiye Cezaevinde hükümlü olarak bulunduğu, yargılamasının devam ettiği bir başka suçun duruşmasına katılmak üzere cezaevi aracıyla İzmir ili Kemalpaşa ilçesine sevk edildiği, sanığın yolculuk sırasında bulunduğu cezaevi aracının kabinini eline geçirdiği bir iğne ile kazıyarak "Kemalpaşalı, Parsalı, 12/02/2013" ibarelerini içeren yazılar yazdığı, bu suretle atılı suçu işlediğinin iddia edildiği olayda; sanık ikrarı, katılan beyanı, dosya içerisinde mevcut olan zarara dair fotoğraflar ile tüm dosya kapsamına göre sanığın mahkumiyetine yönelik kabulde isabetsizlik görülmemiştir.
+Belirlenen gün para cezası, adli para cezasına çevrilirken, uygulama maddesi olarak 5237 sayılı TCK'nın 52/2 maddesi yazılmamış ise de bu eksikliğin mahallinde tamamlanması mümkün görülmüştür.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre sanığın yerinde görülmeyen sair temyiz itirazlarının reddine, ancak;
+6352 sayılı Kanunun 100 maddesi ile değişik CMK'nin 324/4 maddesi ek cümlesinin devlete ait giderlerinin 21/07/1953 tarih ve 6183 sayılı Amme Alacaklarını Tahsil Usulü Hakkında Kanunun 106 maddesindeki terkin edilmesi gereken tutarlardan az olması halinde, bu giderlerin devlet hazinesine yükletilmesine karar verilir,
+
+hükmüne rağmen terkin tutarı olan 20 TL altındaki yargılama giderinin sanığa yükletilmesine karar verilmesi,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu nedenlerle yerinde görülmüş olduğundan, hükmün 5320 sayılı Kanun'un 8. maddesi uyarınca uygulanması gereken CMUK'nın 321. maddesi gereğince BOZULMASINA; fakat, bu aykırılığın yeniden duruşma yapılmaksızın aynı Kanun'un 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, hüküm fıkrasından yargılama giderine ilişkin kısmın çıkartılıp yerine, "CMK'nın 324/4 maddesi ve 6352 sayılı kanunun 100. maddesine ek cümle gereğince terkin sınırı altında kalan yargılama giderinin kamu üzerine bırakılmasına" denilmek suretiyle hükmün DÜZELTİLEREK ONANMASINA, 24.06.2015 tarihinde oybirliği ile karar verildi.
