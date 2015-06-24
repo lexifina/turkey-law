@@ -1,0 +1,10 @@
+15. Ceza Dairesi 2014/25597 E. , 2015/27362 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Mala zarar verme
+HÜKÜM : Beraat
+
+Dosya incelenerek gereği düşünüldü;
+Mala zarar verme suçu başkasının mülkiyetinde bulunan taşınır veya taşınmaz malın kısmen veya tamamen yıkılması, tahrip edilmesi, yok edilmesi, bozulması kullanılamaz hâle getirilmesi veya kirletilmesiyle oluşur. Bu bakımdan, söz konusu suç, seçimlik hareketli bir suçtur. Yıkma, yalnızca taşınmazlar için söz konusudur. Taşınmazın önceki kullanış biçimine uygun olarak bir daha kullanılamaz duruma getirilmesini ifade eder. Yok etme, suça konu şeyin maddî varlığını ortadan kaldırmaktır. Bozma, suça konu şeyin, amacına uygun olarak kullanılması olanağını ortadan kaldırmaktır. Kirletme, başkasının binasının duvarına yazı yazmak, resim yapmak, afiş ve ilân yapıştırmak şeklinde gerçekleştirilmektedir.
+Sanık ...'in, teyzesi olan katılan ...'nın kullandığı aracın sol dikiz aynasını kırdığı somut olayda; dosya kapsamında bulunan araç ruhsatı, araç vergisi ödeme dekontları ve zorunlu sigorta poliçesinden suça konu aracın sanığın annesi olan tanık Emine Hatun Adalı'ya ait olduğunun anlaşılması karşısında; sanık hakkkında 5237 sayılı TCK'nın 151/1 ve 167/1-c maddeleri ile 5271 sayılı CMK'nın 223/4-b maddesi gereğince "ceza verilmesine yer olmadığına" karar verilmesi gerekirken yazılı şekilde beraatine karar verilmesi,
+Bozmayı gerektirmiş, katılanın temyiz itirazları bu itibarla yerinde görüldüğünden hükmün 5320 sayılı Kanun'un 8/1.maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nın 321. maddesi uyarınca BOZULMASINA, ancak bu aykırılık aynı Kanunun 322. maddesi gereğince yeniden yargılamayı gerektirmediğinden hükmün tamamen kaldırılarak yerine "sanık hakkında mala zarar verme suçundan 5237 sayılı TCK'nın 151/1 ve 167/1-b maddeleri ile 5271 sayılı CMK'nın 223/4-b maddesi gereğince ceza verilmesine yer olmadığına" denilmesi suretiyle sair yönleri usul ve yasaya uygun bulunan hükümlerin DÜZELTİLEREK ONANMASINA, 24.06.2015 tarihinde oybirliğiyle karar verildi.
