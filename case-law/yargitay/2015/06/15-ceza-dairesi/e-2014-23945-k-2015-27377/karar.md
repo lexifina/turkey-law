@@ -1,0 +1,14 @@
+15. Ceza Dairesi 2014/23945 E. , 2015/27377 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Mala zarar verme
+HÜKÜM : Beraat
+
+Dosya incelenerek gereği düşünüldü;
+1-Sanıklar ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ... hakkında mala zarar verme suçundan verilen beraat kararlarının temyiz incelemesinde;
+Mala zarar verme suçu başkasının mülkiyetinde bulunan taşınır veya taşınmaz malın kısmen veya tamamen yıkılması, tahrip edilmesi, yok edilmesi, bozulması kullanılamaz hâle getirilmesi veya kirletilmesiyle oluşur. Bu bakımdan, söz konusu suç, seçimlik hareketli bir suçtur. Yıkma, yalnızca taşınmazlar için söz konusudur. Taşınmazın önceki kullanış biçimine uygun olarak bir daha kullanılamaz duruma getirilmesini ifade eder. Yok etme, suça konu şeyin maddî varlığını ortadan kaldırmaktır. Bozma,suça konu şeyin, amacına uygun olarak kullanılması olanağını ortadan kaldırmaktır. Kirletme, başkasının binasının duvarına yazı yazmak, resim yapmak, afiş ve ilân yapıştırmak şeklinde gerçekleştirilmektedir.
+Katılana ait eve Turkcell İletişim A.Ş. tarafından GSM radyo baz istasyonu kurulduğu, sanıkların GSM radyo baz istasyonunun radyasyon yayması sebebiyle sağlığa zararlı olduğu ve insanların kanser hastalığına yakalanmalarına neden olduğundan mahallelerinde kurulmasına karşı olmaları nedeniyle tepki göstererek katılanın evine taş atmak suretiyle zarar verdikleri iddia olunan olayda, sanıkların mala zarar verme suçunu işlediklerine dair yeterli delil olmadığı gerekçesiyle verilen beraat kararında bir isabetsizlik görülmemiş, tanık ...'ın katılanın boşanmış olmalarına rağmen aynı evde yaşamakta olan eşi olması ve ifadesinde sanıklar ..., ..., ..., ..., ..., ..., ...'in taş attığını ancak bu sırada eve isabet eden taş olmadığını, karakola şikayetçi olmak üzere gittiklerini döndüklerinde evin zarar gördüğünü beyan etmesi karşısında bu sanıklar yönünden bozma isteyen tebliğname düşüncesine iştirak edilmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, katılan vekilinin yerinde görülmeyen temyiz itirazlarının reddiyle, hükümlerin ONANMASINA,
+2-Sanık ... hakkında mala zarar verme suçundan verilen beraat kararının temyiz incelemesinde;
+Sanığın hüküm tarihinden sonra 02.04.2014 tarihinde vefat ettiğinin UYAP'tan temin edilen 23.06.2015 tarihli nüfus kaydından anlaşılması karşısında; hakkında açılan kamu davasının 5237 sayılı TCK’nın 64/1. maddesi uyarınca düşürülmesine karar verilip verilmeyeceğinin mahkemesince değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan diğer yönleri incelenmeyen hükmün bu sebepten dolayı 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, 24.06.2015 tarihinde oybirliğiyle karar verildi.
