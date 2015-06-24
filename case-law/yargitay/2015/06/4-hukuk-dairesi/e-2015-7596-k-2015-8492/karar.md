@@ -1,0 +1,11 @@
+4. Hukuk Dairesi 2015/7596 E. , 2015/8492 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalı ... aleyhine 29/11/2012 gününde verilen dilekçe ile itirazın iptali istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kabulüne dair verilen 22/11/2013 günlü kararın Yargıtay’ca incelenmesi davacı vekili ve davalı vekili taraflarından süresi içinde istenilmekle temyiz dilekçelerinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+1-Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre
+davacının tüm, davalının aşağıdaki bendin kapsamı dışında kalan temyiz itirazları reddedilmelidir.
+2-Davalının diğer temyiz itirazına gelince;
+Dava, itirazın iptali istemine ilişkindir. Mahkemece, davanın kabulüne karar verilmiş; hüküm, davacı ve davalı tarafından temyiz edilmiştir.
+492 sayılı Harçlar Kanunu’nun 13/j maddesi uyarınca; Genel Bütçeye dâhil idarelerin bu Kanunun 1 ve 3 sayılı tarifelerine giren bütün işlemleri harçtan müstesnadır. Açıklanan nedenle davalı ...'nün davada harçtan sorumlu tutulması doğru değildir. Ne var ki; bu yanılgının giderilmesi yeniden yargılamayı gerektirmediğinden mahkeme kararının HUMK'un 438/son maddesi uyarınca kararın düzeltilmesi gerekmiştir.
+SONUÇ: Temyiz edilen kararın yukarıda (2) numaralı bentte gösterilen nedenle, hüküm fıkrasının 2. bendinde yer alan "...Harçlar Kanunu gereğince alınması gereken 837,85 TL harçtan peşin olarak alınan 182,15 TL harcın mahsubu ile bakiye 655,70 TL harcın davalıdan alınarak hazineye irat kaydına…" ifadelerinin silinerek yerine "...Davalı harçtan muaf olduğundan, harç alınmasına yer olmadığına, Davacı tarafından yatırılan 182,15 TL harcın karar kesinleştiğinde ve istek halinde davacıya iadesine..." ifadelerinin yazılmasına, davacının tüm, davalının diğer temyiz itirazlarının ilk bentte gösterilen nedenlerle reddi ile kararın düzeltilmiş bu biçimi ile ONANMASINA ve aşağıda yazılı onama harcının davacıya yükletilmesine 24/06/2015 gününde oybirliğiyle karar verildi.
