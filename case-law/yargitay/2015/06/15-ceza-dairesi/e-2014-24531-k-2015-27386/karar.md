@@ -1,0 +1,10 @@
+15. Ceza Dairesi 2014/24531 E. , 2015/27386 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Mala zarar verme
+HÜKÜM : Beraat
+
+Dosya incelenerek gereği düşünüldü;
+Mala zarar verme suçu başkasının mülkiyetinde bulunan taşınır veya taşınmaz malın kısmen veya tamamen yıkılması, tahrip edilmesi, yok edilmesi, bozulması kullanılamaz hâle getirilmesi veya kirletilmesiyle oluşur. Bu bakımdan, söz konusu suç, seçimlik hareketli bir suçtur. Yıkma, yalnızca taşınmazlar için söz konusudur. Taşınmazın önceki kullanış biçimine uygun olarak bir daha kullanılamaz duruma getirilmesini ifade eder. Yok etme, suça konu şeyin maddî varlığını ortadan kaldırmaktır. Bozma,suça konu şeyin, amacına uygun olarak kullanılması olanağını ortadan kaldırmaktır. Kirletme, başkasının binasının duvarına yazı yazmak, resim yapmak, afiş ve ilân yapıştırmak şeklinde gerçekleştirilmektedir.
+Sanıklardan ...'in site yönetim kurulu başkanı, sanıklar ..., ... ve ...'in ise site çalışanı oldukları, aynı sitede oturan katılana ait kamelya, köy fırını ve tel çitleri sökerek yıktıkları iddia olunan olayda, site yönetim kurulu'nun kararıyla site sınırları içerisinde bulunan parsel no: 123'te bulunan şikayet konusu ortak alanda bulunan çöp, atık maddeler ve yanıcı özelliği bulunan tahta, kozalak vs. gibi maddelerin ve parselde yaşayan üyelerin şikayetine konu yangına sebebiyet verebilecek nitelikteki ortak alandaki ocak, barbekü gibi malzemelerin kaldırılmasına, bu alandaki saklanması mümkün olan malzemenin emanete alınmasına dair karar alındığı, sanıkların site yönetim kurulu kararı doğrultusunda hareket ettikleri, başkaca site sakinleri hakkında da benzer uygulamalar yapıldığının anlaşıldığı, bu nedenle mala zarar verme suçunun unsurlarının oluşmadığına yönelik kabulde bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, katılanın yerinde görülmeyen temyiz itirazlarının reddiyle, hükümlerin ONANMASINA, 24/06/2015 tarihinde oybirliğiyle karar verildi.
