@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2015/7078 E. , 2015/12980 K.
+
+"İçtihat Metni"Tebliğname No : 5 - 2015/133190
+
+Nitelikli dolandırıcılık ve özel belgede sahtecilik suçlarından sanık A.. Y.. ve suç ortaklarının yapılan yargılanmaları sırasında; Gaziantep 6. Ağır Ceza Mahkemesiyle Gaziantep 4. Ağır Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine ve iddianamede olayın anlatılış biçimine göre; her iki mahkemenin dava dosyaları arasında sanıkları, suçları ve olayları yönünden şahsi, hukuki ve fiili irtibat bulunduğu anlaşılmakla, davaların birlikte yürütülmesinde yarar görüldüğünden, Gaziantep 6. Ağır Ceza Mahkemesinin 2015/90 Esas sayılı dava dosyası ile Gaziantep 4. Ağır Ceza Mahkemesinin 2015/65 Esas sayılı dava dosyalarının BİRLEŞTİRİLMESİNE, Gaziantep 4. Ağır Ceza Mahkemesinin 31/03/2015 gün, 2015/65 Esas, 2015/74 Karar sayılı BİRLEŞTİRME KARARININ KALDIRILMASINA, davanın Gaziantep 4. Ağır Ceza Mahkemesinin 2015/65 Esas sayılı dava dosyası üzerinden yürütülmesine, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 24/06/2015 tarihinde oybirliğiyle karar verildi.
