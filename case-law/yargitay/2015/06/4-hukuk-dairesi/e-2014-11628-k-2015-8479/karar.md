@@ -1,0 +1,10 @@
+4. Hukuk Dairesi 2014/11628 E. , 2015/8479 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalı ... ve diğerleri aleyhine 11/12/2009 gününde verilen dilekçe ile manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne dair verilen 06/05/2014 günlü kararın Yargıtay’ca incelenmesi davacı vekili ve davalılar vekilleri tarafından süresi içinde istenilmekle temyiz dilekçelerinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+1- Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre davacı ile davalılardan ... ve ...'ın tüm temyiz itirazları reddedilmelidir.
+2- Davalılardan ...'ın temyiz itirazlarına gelince:
+Dava, basın yoluyla kişilik haklarının ihlaline dayalı manevi tazminat istemine ilişkindir. Mahkemece, davanın kısmen kabulüne karar verilmiş; hüküm, davacı ve davalılar tarafından temyiz edilmiştir.
+Dava konusu haberin yayınlandığı tarihte yürürlükte olan 5187 sayılı Basın Kanunu’nun 13. maddesinde “Basılmış eserler yoluyla işlenen fiillerden doğan maddi ve manevi zararlardan dolayı süreli yayınlarda, eser sahibi ile yayın sahibi ve varsa temsilcisi, süresiz yayınlarda ise eser sahibi ile yayımcı, yayımcının belli olmaması halinde ise basımcı müştereken ve müteselsilen sorumludur.” şeklindeki düzenleme ile yazı işleri müdürü sorumlular arasında sayılmamıştır. Bu nedenle davalı ... yönünden husumet nedeniyle davanın reddine karar verilmesi gerekirken sorumlu tutulmuş olması kararın bozulmasını gerektirmiştir.
+SONUÇ: Temyiz edilen kararın, yukarıda (2) numaralı bentte gösterilen nedenlerle davalılardan ... yararına BOZULMASINA, davacının ve davalılardan ... ve ...'ın tüm temyiz itirazlarının ilk bentte gösterilen nedenlerle reddine ve davalılardan ...'tan peşin alınan harcın istek halinde geri verilmesine 24/06/2015 gününde oybirliğiyle karar verildi.
