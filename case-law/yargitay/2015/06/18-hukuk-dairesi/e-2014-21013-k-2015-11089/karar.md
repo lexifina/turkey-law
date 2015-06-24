@@ -1,0 +1,12 @@
+(Kapatılan) 18. Hukuk Dairesi 2014/21013 E. , 2015/11089 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Dava dilekçesinde, Kamulaştırma Yasasının 4650 Sayılı Yasayla değişik hükümleri uyarınca, ... İli ... İlçesi ... Mahallesi ... ada ... parsel sayılı taşınmazın kamulaştırma bedelinin tespiti ve idare adına tescili istenilmiştir. Mahkemece davanın kabulüne karar verilmiş, hüküm bir kısım davalı ve davacı vekilleri tarafından temyiz edilmiştir.
+
+Y A R G I T A Y K A R A R I
+1-Dava konusu ... ... ada ... parsel sayılı taşınmazın 23.10.2008 olan değerlendirme, somut emsal olarak incelenen ... Mahallesi ... ada ... parsel sayılı taşınmazın değerlendirmeye esas alınan 15.12.2007 olan satış tarihi itibariyle, somut emsal olarak incelenen ... ... ada ... parsel sayılı taşınmazın değerlendirmeye esas alınan 20.04.2004 olan satış tarihi itibariyle, somut emsal olarak incelenen ... Mahallesi ... ada ... ve ... parsel sayılı taşınmazların değerlendirmeye esas alınan 02.06.2006 olan satış tarihi itibariyle, imar düzenlemesi sonucu meydana gelen imar parselleri olup olmadıklarının, imar parseli iseler düzenleme ortaklık payının düşülüp düşülmediğinin, düşülmüş ise oranının belediye imar ve tapu müdürlüklerinden,
+2-Dava konusu ... ... ada ... parsel sayılı taşınmaz ile somut emsal olarak incelenen ... Mahallesi ... ada ... parsel, ... ... ada ... parsel, ... Mahallesi ... ada ... ve ... parsel sayılı taşınmazların bulunduğu cadde veya sokak itibariyle belediyece belirlenen 2008 yılındaki emlak vergisine esas asgari m² değerlerinin ilgili belediye başkanlığından,
+3-Dava konusu ... ... ada ... parsel sayılı taşınmazın ilk tesisinden itibaren tüm tedavülleri ile birlikte tapu kayıtlarının tapu müdürlüğünden,
+4-Somut emsal olarak incelenen ... Mahallesi ... ada ... parsel sayılı taşınmazın değerlendirmeye esas alınan 15.12.2007, ... ... ada ... parsel sayılı taşınmazın değerlendirmeye esas alınan 20.04.2004, ... Mahallesi ... ada ... ve ... parsel sayılı taşınmazların değerlendirmeye esas alınan 02.06.2006 tarihli resmi satış akit tablolarının (alıcı, satıcı ve satış bedelini gösteren) onaylı ve okunaklı örneği ile taşınmazların ilk tesisinden itibaren tüm tedavülleri ile birlikte tapu kayıtlarının ilgili tapu müdürlüklerinden,
+Sorularak alınacak cevap yazılarının dosyaya konulmasından sonra temyiz incelemesi yapılmak üzere iadesi için dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 24.06.2015 gününde oybirliğiyle karar verildi.
