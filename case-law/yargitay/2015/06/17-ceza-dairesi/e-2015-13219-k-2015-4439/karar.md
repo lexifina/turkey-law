@@ -1,0 +1,10 @@
+17. Ceza Dairesi 2015/13219 E. , 2015/4439 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Mala zarar verme
+HÜKÜM : Beraat
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle incelenerek, gereği görüşülüp düşünüldü:
+Yargıtay Birinci Başkanlık Kurulu'nun, Dairelerin işbölümünü düzenleyen 19.01.2015 tarih 2015/8 sayılı kararının "Ortak Hükümler" başlığını taşıyan 3. bendinde, “Daireler arasındaki işbölümünün belirlenmesinde, 28.06.2014 tarihinden önce düzenlenen tebliğnameler bakımından iddianame veya iddianame yerine geçen belgedeki nitelendirmeye göre görevli dairenin belirleneceği, bu tarihten sonra düzenlenen tebliğnameler bakımından ise mahkeme kararındaki nitelendirme, mahkumiyet dışındaki kararlarda da iddianame veya iddianame yerine geçen belgedeki nitelendirmenin esas alınacağının, ceza dairelerinin yürürlük tarihinden önce kendisine gelip bozma veya başka nedenlerle daire dışına gönderdiği işlerden kendisine gelenlere bakacağı, ancak bu işbölümüyle konusu bakımından başka daireye verilen ve bozma veya başka nedenlerle Yargıtay incelemesinden geçmiş bulunan dosyaların tekrar Yargıtay'a gelmesi halinde yeni iş bölümüne göre görevli daire tarafından inceleneceğinin" düzenlendiği;
+Sanığın, 5237 sayılı TCK'nın 149/1-a-d, 151/1, 21/2. maddeleri gereğince yargılanması için açılan davada, Mahkemenin 26.11.2010 gün, 2010/324 Esas, 2010/254 Karar sayılı atılı suçlardan mahkumiyetine ilişkin hükmün, sanık müdafii tarafından temyiz edildiği, Yargıtay Ceza Dairesi'nin 27.10.2011 gün, 2011/5569 Esas, 2011/44591 Karar sayılı kararıyla yağma suçundan kurulan hükmün onanmasına, mala zarar verme suçundan kurulan hükmün bozulmasına ve bozma kararı sonucunda adı geçen suçtan beraatine ilişkin hükmün temyiz edildiği anlaşılmakla;
+İddianamedeki nitelendirmeye, sevk maddelerine, uygulamaya, temyizin kapsamına, tebliğname tarihine, Yargıtay Kanunu'nun 14. maddesine, Yargıtay Birinci Başkanlık Kurulu'nun 19.01.2015 tarih 2015/8 sayılı kararına göre, işin incelenmesi Yüksek Ceza Dairesi'nin görevine girdiğinden Dairemizin GÖREVSİZLİĞİNE, dosyanın adı geçen Daireye GÖNDERİLMESİNE, 24.06.2015 tarihinde oybirliğiyle karar verildi.
