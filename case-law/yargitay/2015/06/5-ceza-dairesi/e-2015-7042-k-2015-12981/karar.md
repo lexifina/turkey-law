@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2015/7042 E. , 2015/12981 K.
+
+"İçtihat Metni"Tebliğname No : 5 - 2015/135350
+
+5607 sayılı Kanuna muhalefet suçundan sanık M.. A..'ın yapılan yargılanması sırasında; Elazığ 1. Asliye Ceza Mahkemesiyle Kırıkkale 1. Asliye Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine ve iddianamede olayın anlatılış biçimine göre; her iki mahkemenin dava dosyaları arasında sanıklar, suçlar ve olaylar yönünden şahsi, hukuki ve fiili irtibat bulunduğu anlaşılmakla, davaların birlikte yürütülmesinde yarar görüldüğünden, Elazığ 1. Asliye Ceza Mahkemesinin 2014/760 Esas sayılı dava dosyası ile Kırıkkale 1. Asliye Ceza Mahkemesinin 2014/658 Esas sayılı dava dosyalarının BİRLEŞTİRİLMESİNE, Elazığ 1. Asliye Ceza Mahkemesinin 19/03/2015 gün ve 2014/760 E. 2015/205 K. sayılı BİRLEŞTİRME KARARININ KALDIRILMASINA, davanın Elazığ 1. Asliye Ceza Mahkemesinin 2014/760 Esas sayılı dosyası üzerinden yürütülmesine, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 24/06/2015 tarihinde oybirliğiyle karar verildi.
