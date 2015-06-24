@@ -1,0 +1,11 @@
+7. Ceza Dairesi 2014/22110 E. , 2015/17503 K.
+
+"İçtihat Metni"Asliye Ceza Mahkemesi
+SUÇ : 4926 sayılı Yasaya Muhalefet
+HÜKÜM : Hükümlülük
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Mahkemelerin her türlü kararının gerekçeli olması Anayasanın 141/3 ve 5271 CMUK.nun 34, 230 ve 289/g madde ve fıkralarının amir hükmü olduğu dikkate alınarak, kararda iddia, savunma, sanığın leh ve aleyhindeki delillerin açıkça belirtilip tartışılarak, yasal öğelerin gösterilmesi gerektiği hususuna uyulmadan, genel bir değerlendirme sonucu yetersiz gerekçe ile karar verilmesi,
+Kabule göre de;
+4926 sayılı Yasa'nın 34. maddesinin son fıkrasında yer alan "Bu maddenin uygulanmasında para cezasına esas alınacak değer, Gümrük İdaresince belirlenen değerdir." düzenlemesindeki "Gümrük İdaresince" ibaresinin hükümden önce 30.12.2008 gün ve 27096 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren Anayasa Mahkemesi'nin 18.09.2008 gün ve 2006/47 Esas, 2008/144 Karar sayılı kararı ile Anayasaya aykırı görülerek iptal edildiği de dikkate alınmak suretiyle, sanığa 07.04.2006 tarihinde yapılan ön ödeme ihtaratı sonrasında yasal 30 günlük süre beklenmeden 26.4.2006 günlü iddianame ile dava açıldığı ve yargılama esnasında mahkemece yazılan talimata rağmen talimat mahkemesince yeniden ön ödeme ihtaratı yapılmadığı anlaşılmakla; dava konusu eşya hakkında yargılama sırasında alınan bilirkişi raporu ile belirlenen CİF değer Gümrük İdaresince düzenlenen KEMT varakasında yazılı CİF değer ile aynı olduğundan 2738 TL gümrüklenmiş değer dikkate alınarak sanığa yeniden 3 katı üzerinden ön ödeme önerisi usulüne uygun tebliğ edilerek, suç tarihinde yürürlükte bulunan 4926 sayılı Yasa'nın 34. maddesi uyarınca tebliğden itibaren 30 günlük sürenin beklenmesinin ardından, sonucuna göre bir karar verilmesi gerekirken bu husus yerine getirilmeksizin yazılı şekilde hüküm tesisi.
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görüldüğünden, kararın 5320 sayılı Yasa'nın 8/1. maddesi gereğince yürurlükte bulunan 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, sanığın cezada kazanılmış hakkının saklı tutulmasına, 24/06/2015 gününde oybirliğiyle karar verildi.
