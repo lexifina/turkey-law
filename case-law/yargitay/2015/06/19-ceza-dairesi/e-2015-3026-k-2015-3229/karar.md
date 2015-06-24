@@ -1,0 +1,13 @@
+19. Ceza Dairesi 2015/3026 E. , 2015/3229 K.
+
+"İçtihat Metni"MAHKEMESİ : Asliye Ceza Mahkemesi
+SUÇ : 213 Sayılı Kanuna Aykırılık
+
+Yerel Mahkemece verilen hükümler temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya incelendi, gereği görüşülüp düşünüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+Pik döküm faaliyeti ile iştigal eden sanığın, 2005 ve 2006 takvim yıllarında ... Vergi Dairesi mükellefi ... tarafından düzenlenen sahte faturaları yasal defterlerine kaydederek kullandığının iddia ve kabul olunduğu olayda, sanığın suçlamayı kabul etmeyerek ... ile ticari ilişkisinin bulunduğunu ve suça konu faturaların sahte olmadığını beyan etmesi karşısında; dosya içinde örneği bulunan vergi suçu raporu gereğince adı geçen şahıs hakkında sahte fatura düzenlemek suçundan dava açılıp açılmadığı, açılmışsa akıbeti araştırılıp bu dava ile birleştirilememesi halinde, dava dosyası celp edilip incelenerek özetinin duruşma tutanağına geçirilmesi, bu davayı ilgilendiren ve sahteliği belirleyen delillerin onaylı örneklerinin dava dosyasına intikal ettirilmesi, faturaların gerçek alım satım karşılığı olup olmadığının tesbiti bakımından, mal ve para akışını gösteren sevk ve taşıma irsaliyeleri, teslim tesellüm belgeleri, bedellerinin ödendiğine ilişkin ticari teamüle uygun kanıtlama yeteneği olan geçerli ödeme belgeleri ve satıcının kasasına ya da banka hesabına girip girmediğinin tespiti ile, faturaları düzenleyen mükellefin yeterli üretimi, mal girişi ya da stoğu olup olmadığı dikkate alınarak, faturaları düzenleyen ile sanığın ticari defter ve belgeleri üzerinde karşılaştırmalı bilirkişi incelemesi yaptırılması ve sonucuna göre sanığın hukuki durumunun belirlenmesi gerektiği gözetilmeden, eksik inceleme ile yazılı şekilde hükümler kurulması,
+2- Kabule göre de;
+a) 2005 ve 2006 takvim yıllarında değişik tarihlerde birden fazla fatura kullanıldığı belirlendiği halde, zincirleme suç hükümlerinin uygulanmaması suretiyle eksik ceza tayini,
+b) Suça konu faturaların Katma Değer Vergisinde kullanılması nedeniyle gerekçeli karar başlığında suç tarihlerinin 21.01.2006 ve 21.12.2006 yerine 01.04.2006 ve 01.04.2007 olarak yanlış gösterilmesi suretiyle, CMK'nın 232/2-c maddesine aykırı davranılması,
+Kanuna aykırı ve sanık müdafiinin temyiz nedenleri yerinde görüldüğünden tebliğnameye kısmen uygun olarak HÜKÜMLERİN BOZULMASINA, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın esas/hüküm mahkemesine gönderilmesine, kazanılmış hakkın saklı tutulmasına 24.06.2015 tarihinde oybirliğiyle karar verildi.
