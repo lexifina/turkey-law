@@ -1,0 +1,9 @@
+21. Ceza Dairesi 2015/9059 E. , 2015/2296 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik, Hizmet nedeniyle güveni kötüye kullanma
+HÜKÜM : 1-Resmi belgede sahtecilik suçundan beraat
+2- Hizmet nedeniyle güveni kötüye kullanma suçundan zamanaşımı nedeniyle düşme
+
+Sanığa yüklenen “hizmet nedeniyle güveni kötüye kullanma” suçunun gerektirdiği cezasının miktar ve nev'i itibariyle tabi olduğu 765 sayılı TCK'nun 102/4. maddesine göre hesaplanan beş yıllık dava zamanaşımının; 09.07.2004 olan suç tarihinden iddianamenin düzenlendiği 18.10.2010 tarihine kadar dolmasına rağmen; anılan suç için 765 sayılı TCK'nun 102/4 ve 104/2. maddelerinde öngörülen 7 yıl 6 aylık dava zamanaşımı süresinin hüküm tarihinde dolduğu gerekçesi ile dava zamanaşımı nedeniyle kamu davasının düşürülmesine karar verilmesi yasaya aykırı ise de; bu husus sonuca etkili görülmediğinden bozma nedeni yapılmamıştır.
+5237 sayılı Türk Ceza Kanununun 7 ve 5349 sayılı Kanunla değişik 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükmü karşısında; mahkemece yapılan yargılama sonunda sanığa yüklenen “hizmet nedeniyle güveni kötüye kullanma” suçunun Yasada gerektirdiği cezasının türü ve üst sınırı itibariyle tabi olduğu suç tarihinde yürürlükte bulunan ve sanık lehine olan 765 sayılı TCK'nun 102/4 ve 104/2. maddelerinde öngörülen dava zamanaşımı, suç tarihinden hüküm tarihine kadar gerçekleştiğinden kamu davasının vaki zamanaşımı nedeniyle düşürülmesi gerektiği; sanığın “resmi belgede sahtecilik” suçu yönünden ise suç kastıyla hareket ettiğine dair elde edilen delillerin hükümlülüğe yeter nitelik ve derecede bulunmadığı dosya içeriğine uygun şekilde gerekçeleri gösterilerek mahkemece kabul ve takdir kılınmış olduğundan; katılanın bir sebebe dayanmayan ve yerinde görülmeyen temyiz itirazlarının reddiyle hükümlerin tebliğnamedeki istem gibi ONANMASINA, 24.06.2015 gününde oybirliği ile karar verildi.
