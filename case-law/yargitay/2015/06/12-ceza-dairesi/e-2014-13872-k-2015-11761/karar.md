@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2014/13872 E. , 2015/11761 K.
+
+"İçtihat Metni"Mahkemesi : Asliye Ceza Mahkemesi
+Suç : Trafik güvenliğini tehlikeye sokma
+Hüküm : TCK'nın 179/3-2, 62, 52/2-4. maddeleri gereğince mahkumiyet
+
+Trafik güvenliğini tehlikeye sokma suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, incelenen dosya kapsamına göre, sanığın kararın usul ve yasaya aykırı olduğuna ilişkin temyiz itirazlarının reddine, ancak;
+Olay tarihinde sanığın meskun mahalde, hız limiti 70 km olan, iki şeritli, tek yönlü, kuru zeminli, düz yolda, gündüz vakti seyri sırasında, olay mahalli 4 yönlü ışık kontrollü kavşağa geldiğinde önünde ışığın kırmızı yanması nedeniyle durmakta olan araca çarparak onunda çarpmanın etkisiyle önündeki araca çarpması şeklindeki olayda olay yerinde olaydan 20 dakika sonra alkolmetre ile yapılan ölçümde 0.53 promil alkollü olduğunun belirlendiği, olaydan yaklaşık 1 saat sonra ... Hastanesinde kan tahlili sonucu alınan rapora göre 0.46 promil alkollü olduğunun tespit edildiği, .. Kurulunun tespitlerine göre kişiden kişiye farklılık göstermekle birlikte geçen her saatte kandaki alkol oranının 15 promil düştüğü gözetildiğinde, olay sırasında yaklaşık olarak 0.58 promil alkollü olduğunun kabulü gerektiği, olay yerinde sanığın kullandığı araca ait 30 metre fren izi bulunduğu dikkate alındığında, olayın, hızını mahal şartlarına göre ayarlama, kavşaklara yaklaşırken hızını azaltmaması neticesi meydana geldiği kanaatına varılmış, sanığın güvenli sürüş yeteneğinin ortadan kalktığına dair dışa yansıyan olumsuz herhangi bir davranışının da tespit edilmemiş olması karşısında, atılı suçtan sanığın beraatine karar verilmesi gerekirken, dosya kapsamına uygun düşmeyen gerekçelerle, yazılı şekilde mahkumiyetine karar verilmesi,
+Kabule göre de, sanık hakkında tayin olunan 25 gün cezasının adli para cezasına çevrilmesi sırasında yapılan hataya bağlı olarak sonuç adli para cezasının eksik tayini;
+Kanuna aykırı olup, sanığın temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu sebeplerden dolayı 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince isteme aykırı olarak BOZULMASINA, 24/06/2015 tarihinde oybirliğiyle karar verildi.
