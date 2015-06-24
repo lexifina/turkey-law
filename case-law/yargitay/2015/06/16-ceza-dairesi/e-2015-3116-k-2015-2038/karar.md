@@ -1,0 +1,7 @@
+16. Ceza Dairesi 2015/3116 E. , 2015/2038 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Suç : 2911 sayılı Kanuna muhalefet, görevi yaptırmamak için direnme
+Hüküm : Hükmün açıklanması ve 2911 sayılı Kanunun 32/1, 33/1, 765 sayılı TCK'nın 59, 647 sayılı Kanunun 4, 5 ve 265/1-3-4, 3713 sayılı Kanunun 5, TCK'nın 59, 36. maddeleri gereğince mahkumiyet
+Dosya incelenerek gereği düşünüldü:
+Sanığa isnat edilen ve daha ağır bir suçu oluşturma ihtimali bulunmayan eylem 2911 sayılı Kanunun 32/1, 33/1 ve 32/2. maddesinde yaptırıma bağlanmış olup, anılan suç TCK'nın 102/4. maddesi uyarınca 5 yıllık zamanaşımına tabidir. Kesen nedenlerin varlığı halinde süre yeniden işlemekte ise de, bu süre 104/2. maddesi uyarınca en fazla yarı oranında uzayacağından, suç tarihi olan 15.03.2005 tarihinden itibaren 765 sayılı TCK'nın 102/4 ve 104/2. maddelerinde öngörülen 7 yıl 6 aylık zamanaşımı inceleme tarihinden önce gerçekleşmiş olmakla, sanığın temyiz itirazları bu itibarla yerinde görülmüş olup, hükmün gerçekleşen zamanaşımı nedeniyle 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'nın 321. maddesi gereğince BOZULMASINA, aynı Kanunun 322. maddesinin verdiği yetkiye dayanılarak, 765 sayılı TCK'nın 102/4, 104/2 ve 5271 sayılı CMK'nın 223/8. maddeleri gereğince kamu davasının DÜŞMESİNE, 24.06.2015 tarihinde yapılan müzakerede isteme uygun olarak oybirliğiyle karar verildi.
