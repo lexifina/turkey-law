@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2014/13877 E. , 2015/11749 K.
+
+"İçtihat Metni"Mahkemesi : Sulh Ceza Mahkemesi
+Suç : Trafik güvenliğini tehlikeye sokma
+Hüküm : TCK'nın 179/3-2, 62, 53/1, 58. maddeleri gereğince mahkumiyet
+
+Trafik güvenliğini tehlikeye sokma suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın beraatine, cezanın adli para cezasına çevrilmesi, ertelenmesi ve hükmün açıklanmasının geri bırakılmasına karar verilmesi gerektiğine ilişkin temyiz itirazlarının reddine, ancak;
+Sanık hakkında tekerrür hükümlerinin uygulanması sırasında yasal dayanak olan TCK'nın 58. maddelerinin 6. ve 7. fıkrasının ve tekerrüre esas alınan ilamın gösterilmemesi suretiyle 5271 sayılı CMK'nın 232/6. maddesine muhalefet edilmesi,
+Kanuna aykırı olup, yerel mahkeme hükmünün bu nedenlerle 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK’un 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılamayı gerektirmeyen bu konularda, aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, hükmün tekerrür hükümlerinin uygulanmasına ilişkin bölümünün çıkarılarak yerine ''Sanığın, sabıkasına konu ... Ağır Ceza Mahkemesinin 14.10.2008 tarih ve 2008/126 – 2008/278 karar sayılı ilamı ile 6136 sayılı Kanuna aykırılık suçundan 6136 sayılı Kanunun 13/1, TCK'nın 62, 53/1-2-3, 63. maddeleri gereğince 1 yıl 15 gün hapis ve 375 TL adli para cezası ile cezalandırıldığı, hükmün 27.06.2012 tarihinde kesinleştiği anlaşıldığından sanığın TCK'nın 58/6. maddesi gereğince cezasının mükerrirlere özgü infaz rejimlerine göre çektirilmesine ve sanığın TCK'nın 58/7. maddesi uyarınca denetimli serbestlik tedbirine tabi tutulmasına'' ibaresinin yazılması suretiyle, sair yönleri usul ve kanuna uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 24/06/2015 tarihinde oybirliğiyle karar verildi.
