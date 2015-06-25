@@ -1,0 +1,13 @@
+4. Hukuk Dairesi 2015/7054 E. , 2015/8620 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı T.C. ... vekili Avukat ... tarafından, davalılar ... ve diğerleri aleyhine 22/12/2008 gününde verilen dilekçe ile rücuen tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne dair verilen 28/11/2013 günlü kararın Yargıtay’ca incelenmesi taraflar vekillerince süresi içinde istenilmekle temyiz dilekçelerinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+1- Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine davacının tüm, davalıların aşağıdaki bendin kapsamı dışında kalan temyiz itirazları reddedilmelidir
+2- Davalıların diğer temyiz itirazına gelince;
+Dava, 2330 sayılı Kanun uyarınca rücuen tazminat istemine ilişkindir. Mahkemece, davanın kısmen kabulüne karar verilmiş; hüküm, taraflarca temyiz edilmiştir.
+Davacı, olay günü meydana gelen kavga sonucunda, davalıların Emniyet Müdürlüğü'nde görevli emniyet amiri ..., komiser ... ve polis memuru ...'ün yaralanmasına neden olduklarını ve davacı idare tarafından adı geçenlere 2330 sayılı Kanun hükümleri uyarınca nakdi tazminat ödendiğini belirterek, yapılan ödemenin davalılardan rücuen tahsilini talep etmiştir.
+Davalılar, davanın reddedilmesi gerektiğini savunmuşlardır.
+Mahkemece, dava dışı polis memurlarından ...'un yaralanmasından sadece davalı ...'ın, ...'ın yaralanmasından sadece davalı ...'nun sorumlu olduğu, ...'ün yaralanmasından ise tüm davalıların sorumlu olduğu gerekçesi ile davalıların kendi aralarındaki sorumluluk miktarları tespit edilmiş ve belirlenen toplam tazminat miktarının, tüm davalılardan müteselsilen tahsiline karar verilmiştir.
+Dava rücuen tazminat istemine ilişkin olduğundan, zararın doğmasına neden olduğu iddia edilen davalılardan her biri, yalnızca kendi kusuruna isabet eden miktardan sorumludur. Davalıların mahkemece takdir edilen zararın tamamından müteselsilen sorumlu tutulmaları doğru değildir. Rücuda teselsül olmaz ilkesi uyarınca, her bir davalının somut olaydaki kusur ve sorumluluğuna göre tazminata karar verilmelidir. Açıklanan nedenle kararın bozulması gerekmiştir.
+SONUÇ: Temyiz edilen kararın, yukarıda (2) numaralı bentte gösterilen nedenlerle davalılar yararına BOZULMASINA, davacının tüm, davalıların diğer temyiz itirazlarının (1) numaralı bentte gösterilen nedenlerle reddine ve davalılardan peşin alınan harcın istek halinde geri verilmesine 25/06/2015 gününde oybirliğiyle karar verildi.
