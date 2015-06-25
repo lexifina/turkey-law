@@ -1,0 +1,7 @@
+1. Ceza Dairesi 2015/991 E. , 2015/4123 K.
+
+"İçtihat Metni"MAHKEMESİ : Ağır Ceza Mahkemesi
+SUÇ : Tasarlayarak öldürmeye teşebbüs
+
+Mağdurun ateşli silah yarası sonucunda batına nafiz iç organ yaralanmalarına ve kanamaya neden olacak, yaşamını tehlikeye sokacak şekilde yaralandığının anlaşılması karşısında; teşebbüs nedeniyle 13 yıldan 20 yıla kadar hapis cezası öngören TCK’nun 35.maddesi ile uygulama yapılırken, meydana gelen zarar ve tehlikenin ağırlığı göz önünde bulundurarak ve işlenen fiilin ağırlığıyla orantılı olarak makul cezalara hükmolunması yerine yazılı şekilde sanıklar hakkında 16 yıl hapis cezaları tayin edilmesi, karşı temyiz bulunmadığından bozma nedeni yapılmamıştır.
+Toplanan deliller karar yerinde incelenip, sanıklar .... ve ....'nin, mağdur .....'e karşı tasarlayarak öldürmeye teşebbüs suçlarının sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suç niteliği tayin, takdire ilişkin cezaları azaltıcı sebebin niteliği takdir kılınmış, savunmaları inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre verilen hükümlerde isabetsizlik görülmemiş olduğundan, sanıklar ve müdafiilerinin "suç vasfının belirlenmesinde hata yapıldığına, meşru savunma ve haksız tahrik hükümlerinin uygulanması gerektiğine, ceza miktarının fazla olduğuna" vesaireye yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle, hükümlerin tebliğnamedeki düşünceye uygun olarak ONANMASINA, verilen cezaların miktarı ve tutukluluk süreleri dikkate alınarak sanıkların tahliye taleplerinin REDDİNE, 25.06.2015 tarihinde oybirliği ile karar verildi.
