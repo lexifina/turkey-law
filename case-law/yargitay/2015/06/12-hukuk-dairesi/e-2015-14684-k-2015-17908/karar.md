@@ -1,0 +1,10 @@
+12. Hukuk Dairesi 2015/14684 E. , 2015/17908 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki alacaklı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+Alacaklı tarafından bonoya dayalı olarak başlatılan kambiyo senetlerine mahsus haciz yoluyla takibe karşı borçlunun, dayanak senet bedelini lehtara ödediğini bu nedenle borca itiraz ettiğini belirterek icra mahkemesine başvurduğu, mahkemece, davacının sunduğu makbuzla iddiasını ispatladığı gerekçesi ile takibin durdurulmasına karar verildiği anlaşılmaktadır.
+İİK.’nun 168/5. maddesi hükmü gereği, borçlunun, borcu olmadığını veya borcun itfa edildiğini, mehil verildiğini, alacağın zamanaşımına uğradığını, yetki itirazını sebepleri ile birlikte beş gün içinde icra mahkemesine bildirmesi gerekir.
+Somut olayda, alacaklı tarafından bonoya dayalı olarak kambiyo senetlerine mahsus haciz yolu ile icra takibine başlandığı, ödeme emrinin borçluya 22/09/2014 tarihinde tebliğ edildiği, borçlunun ise İİK’nun 168/5.maddesinde öngörülen yasal beş günlük süreden sonra 09/10/2014 tarihinde icra mahkemesine başvurduğu görülmektedir. Borçlunun itirazı, İİK'nun 168/5. maddesi kapsamında olup, bu maddeye göre beş günlük sürede yapılması gerekir.
+O halde, mahkemece, itirazın süre aşımı nedeniyle reddi gerekirken itirazın esası incelenerek yazılı gerekçe ile takibin durdurulmasına karar verilmesi isabetsizdir.
+SONUÇ : Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), bozma nedenine göre sair temyiz itirazlarının incelenmesine yer olmadığına, peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 25.06.2015 gününde oybirliğiyle karar verildi.
