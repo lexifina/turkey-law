@@ -1,0 +1,7 @@
+4. Hukuk Dairesi 2014/11335 E. , 2015/8592 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalılar ... ve diğerleri aleyhine 16/10/2003 gününde verilen dilekçe ile manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne dair verilen 09/04/2013 günlü kararın Yargıtay’ca incelenmesi davalılar vekili tarafından istenilmekle dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Davalılar vekili olarak duruşmalara kabulüne karar verilen avukatın, davalılardan yalnız ... ve ...'ndan alınan vekaletnamesi dosya arasında bulunmakta olup diğer davalılar tarafından verilmiş vekaletnamelere dosya arasında rastlanmamıştır. Eksik vekaletnamelerin dosya arasına alınması, vekaletnamelerin ibraz edilmemesi halinde anılan davalılara gerekçeli kararın tebliği ile temyiz süresinin beklenmesinden sonra dosyanın gönderilmesi gerekmektedir. Yine dava konusu olan ... Gazetesi'nin 25/09/2003 ve 26/09/2003 günlü sayılarının dosya arasına getirtilmediği, yalnız davacının ibraz ettiği sayfaların bulunduğu görülmüştür. Gazetenin künyesinin tespiti bakımından dava konusu edilen sayılarının dosya arasına konulması gereklidir. Eksikliklerin giderilmesi için dosyanın mahkemesine çevrilmesi gerekmiştir.
+SONUÇ: Yukarıda gösterilen şekilde işlem yapılmak üzere dosyanın mahkemesine GERİ ÇEVRİLMESİNE 25/06/2015 gününde oybirliğiyle karar verildi.
