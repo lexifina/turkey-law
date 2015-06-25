@@ -1,0 +1,10 @@
+12. Hukuk Dairesi 2015/7940 E. , 2015/17881 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki alacaklı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Alacaklının, borçlu aleyhinde bir adet bonoya dayanarak başlattığı kambiyo senetlerine özgü haciz yolu ile icra takibinde; borçlunun senedin teminat senedi olarak verildiğinden bahisle takibin iptalini talep ettiğini, mahkemece iddianın doğru ve yerinde olduğu gerekçesiyle istemin kabulüne takibin iptaline karar verildiği anlaşılmaktadır.
+İİK'nun 170/a maddesi uyarınca "İcra mahkemesi müddetinde yapılan şikayet veya itiraz dolayısıyle, usulü dairesinde kendisine intikal eden işlerde takibin müstenidi olan kambiyo senedinin bu vasfı haiz olmadığı veya alacaklının kambiyo hukuku mucibince takip hakkına sahip bulunmadığı hususlarını re’sen nazara alarak bu fasla göre yapılan takibi iptal edebilir."
+Takibe dayanak bononun düzenleme tarihi 04.11.2014 olup, vade tarihi ise 07.05.2014'tür. Senedin düzenleme tarihi vade tarihinden sonrasına ait bir tarih olduğundan senedin kambiyo (bono) vasfı bulunmamaktadır.
+O halde, mahkemece, kambiyo senedi niteliğini taşımayan senede dayanan icra takibinin İİK’nun 170/a-2. maddesi gereğince iptaline karar verilmesi gerekir iken yazılı gerekçe ile takibin iptali doğru değil ise de sonuçta takip iptal edildiğinden sonucu doğru mahkeme kararının onanması yoluna gidilmiştir.
+SONUÇ: Alacaklının temyiz itirazlarının reddi ile sonucu doğru mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366. ve HUMK'nun 438. maddeleri uyarınca (ONANMASINA), alınması gereken 27,70 TL temyiz harcından, evvelce alınan harç varsa mahsubu ile eksik harcın temyiz edenden tahsiline, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 25/06/2015 gününde oybirliğiyle karar verildi.
