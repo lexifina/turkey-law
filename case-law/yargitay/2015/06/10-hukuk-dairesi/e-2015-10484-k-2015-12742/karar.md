@@ -1,0 +1,12 @@
+10. Hukuk Dairesi 2015/10484 E. , 2015/12742 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Hukuk (İş) Mahkemesi
+Dava, hizmet tespiti istemine ilişkindir.
+
+Mahkemece, ilamında belirtilen gerekçelerle davanın reddine karar verilmiştir.
+Hükmün, davacı vekili tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+Davanın yasal dayanağı 5510 sayılı Kanun’un 86. maddesi ve mülga 506 sayılı Kanun’un 79. maddesidir. 506 sayılı Yasanın 2. maddesi hükmüne göre bir hizmet aktine dayanarak bir veya birkaç işveren tarafından çalıştırılanlar bu Kanuna göre sigortalı sayılırlar. Hizmet akdinin unsurları, hizmetin belirli veya belirli olmayan bir zaman içinde görülmesi, hizmet akdinin konusu olan edimin işverene ait işyerinde yerine getirilmesi, edimin ifasında işveren denetimi ve gözetimi altında bulunulması, edimin ücret karşılığında yapılması ve ücretin zaman esası üzerinden saptanmasıdır.
+Davada somutlaşan olayda; dosya kapsamından, davacının; hizmetli olarak çalıştığını iddia ettiği “...” nin, esas itibariyle...’na bağlı ve halen anılan ... bünyesinde faal olduğu, davacının ihtilaf konusu 05.02.2001-01.06.2009 tarihleri arasında davalı ...'ndan yardım aldığını ve bunun karşılığında ...’na bağlı ...’nde çalıştığını iddia etmesi karşısında, işverenlerden birinin davalı olarak yer alan ... olduğu gibi, diğerinin de ...olduğu anlaşılmış olup, Mahkemece, ...’na HMK.'nın 124. maddesi dikkate alınmak suretiyle husumet yöneltmesi için davacıya mehil verilmeli, Bakanlığın ibraz edeceği deliller toplanarak elde edilecek sonuca göre, çalışmanın varlığı, başlangıç ve bitiş tarihleri, çalışmanın kesintili mi kesintisiz mi, sürekli mi dönemlik mi olduğu hiçbir kuşku ve duraksamaya meydan vermeyecek biçimde belirlenerek, davaya konu talep hakkında bir karar verilmelidir.
+Mahkemece, yukarıda belirtilen hukuki ve fiili durumlar gözetilip, hasıl olacak sonuca göre karar verilmesi gerekirken, eksik inceleme ve araştırma ile hüküm kurulmuş olması, usul ve yasaya aykırı olup, bozma nedenidir.
+O hâlde, davacı vekilinin bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve sair yönleri incelenmeksizin hüküm bozulmalıdır.
+SONUÇ: Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA, 25.06.2015 gününde oy birliğiyle karar verildi.
