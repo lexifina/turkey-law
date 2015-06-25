@@ -1,0 +1,9 @@
+7. Ceza Dairesi 2014/24988 E. , 2015/17635 K.
+
+"İçtihat Metni"Asliye Ceza Mahkemesi
+SUÇ : 4733 sayılı Yasa'ya Muhalefet
+HÜKÜM : Hükümlülük
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Sanığın benzer eylemleri nedeniyle hakkında açılan davalar bakımından Uyap kayıtlarında yapılan incelemeye göre, Dairemizin 2014/15153 esas sırasına kayıtlı olan, Asliye Ceza Mahkemesi'nin 2012/1959 esas ve 2014/847 karar sayılı dosyasında, suç tarihinin 22/04/2012, iddianame düzenleme tarihinin 08/08/2012 olduğu, yine Dairemizin 2015/14447 esas sırasına kayıtlı olan, Asliye Ceza Mahkemesi'nin 2012/2328 esas ve 2014/399 karar sayılı dosyasında, suç tarihinin 29/07/2012, iddianame tanzim tarihinin 30/11/2012 olduğu ve bu dosya ile birleşen aynı mahkemenin 2013/9-1341 esas ve karar sayılı dosyasında, suç tarihinin 26/07/2012, iddianame tanzim tarihinin ise 25/12/2012 olduğu, inceleme sonucunda temyiz inceleme isteminin reddine karar verildiği, ayrıca temyiz edilmeden kesinleşen aynı mahkemenin 2012/2049 esas ve 2013/170 karar sayılı dosyasında, suç tarihinin 04/05/2012, iddianame tanzim tarihinin ise 03/10/2012 olduğu gözetilerek, sanığın eylemlerinin TCK.'nın 43/1. maddesi kapsamında kalıp kalmadığının belirlenmesi bakımından, ret kararı verilen ve kesinleşen dosyanın getirtilip incelenmesi ile anılan diğer dosyaların temyiz incelemesine konu bu dosya ile birleştirildikten sonra tüm delillerin birlikte değerlendirilerek sonucuna göre hüküm kurulması gerektiğinin gözetilmemesi,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görüldüğünden, sair hususları incelenmeyen hükmün 5320 sayılı Yasa'nın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321.maddesi uyarınca BOZULMASINA, 25.06.2015 günü oy birliğiyle karar verildi.
