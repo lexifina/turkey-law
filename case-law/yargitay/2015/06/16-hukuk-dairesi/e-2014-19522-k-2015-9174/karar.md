@@ -1,0 +1,8 @@
+16. Hukuk Dairesi 2014/19522 E. , 2015/9174 K.
+
+"İçtihat Metni"MAHKEMESİ :SULH HUKUK MAHKEMESİ
+DAVA TÜRÜ : 3402 SY'NIN 41.MD.Sİ UYARINCA YAPILAN DÜZELTME İŞLEMİNİN İPTALİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+... Müdürlüğünce 3402 sayılı Kadastro Kanunu'nun 41. maddesi uyarınca re'sen yapılan düzeltme işlemi sırasında, ... Mahallesi çalışma alanında bulunan ve tapuda ... adına kayıtlı olan 819 parsel sayılı 742,00 metrekare yüzölçümündeki taşınmaz, 636,52 metrekare yüzölçümlü olarak, ... adına kayıtlı olan 820 parsel sayılı 624,00 metrekare yüzölçümündeki taşınmaz 657,11 metrekare yüzölçümlü olarak, ... adına kayıtlı olan 821 parsel sayılı 908,00 metrekare yüzölçümündeki taşınmaz 955,53 metrekare yüzölçümlü olarak belirlenerek tapu kaydında düzeltme yapılmasına karar verilmiştir. Davacı ... tarafından düzeltme işlemi sonucunda maliki bulunduğu 820 parsel sayılı taşınmazın tesis kadastrosu sırasında belirlenen sınırlarının değiştirildiğini ileri sürerek yapılan düzeltme işleminin iptali istemiyle dava açmışlardır. Mahkemece yapılan yargılama sonunda davanın ikinci defa takipsiz bırakılması nedeniyle HMK'nın 150/6. maddesi gereğince davanın açılmamış sayılmasına karar verilmiş; hüküm davacı ... vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı bakiye temyiz karar harcının temyiz edenden alınmasına, 25.06.2015 gününde oybirliği ile karar verildi.
