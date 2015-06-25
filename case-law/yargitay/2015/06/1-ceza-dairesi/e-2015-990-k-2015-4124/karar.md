@@ -1,0 +1,10 @@
+1. Ceza Dairesi 2015/990 E. , 2015/4124 K.
+
+"İçtihat Metni"MAHKEMESİ : Ağır Ceza Mahkemesi
+SUÇ : Kasten öldürme
+
+Toplanan deliller karar yerinde incelenip, sanık .....'ın, maktül......'yi kasten öldürme suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suç niteliği tayin, takdire ilişkin cezayı azaltıcı sebebin niteliği takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre verilen hükümde bozma nedeni dışında isabetsizlik görülmemiş olduğundan, katılanlar vekilinin “suçun vasfına”, sanık müdafiinin “kararın Yasaya aykırı ve haksız olduğuna”, vesaireye yönelen ve yerinde görülmeyen temyiz itirazlarının reddine,
+Ancak;
+Oluşa ve tüm dosya kapsamına göre, olay gününden önce sanığa ait keçilerin, maktülün ekin tarlasına girdiği, olay günü ise sanığın keçilerini otlattığı sırada maktülün, önüne çıktığı, keçilerin tarlaya girmesinden dolayı aralarında tartışma başladığı, maktülün av tüfeğini sanığa doğrultması üzerine sanığın kendi av tüfeği ile maktüle doğru bir el ateş edip olay yerinden ayrıldığı, sonrasında karakola gidip teslim olduğu, maktülün ateşli silah yaralanması sonucunda öldüğü anlaşılan olayda;
+Olayı gören herhangi bir tanık bulunmadığı, sanığın “maktülün tehdit ve hakaret içerikli sözler söyleyip, kendisine tüfek doğrulttuğu” şeklindeki savunmasının aksi sabit olmadığı gibi olay yerinde yapılan incelemelerde maktüle ait ......... seri numaralı av tüfeğinin emniyeti açık ve namlusunda iki adet av fişeği olduğu halde bulunduğu, bu tespitlerin sanığın savunması ile uyumluluk gösterdiği, ilk haksız hareketin kimden kaynaklandığının tespit edilemediğinin anlaşılması karşısında, bu yönden oluşan şüpheli durum sanık lehine yorumlanmak suretiyle, hakkında TCK'nun 29. maddesi uyarınca makul düzeyde haksız tahrik indirimi yapılması gerektiği gözetilmeden, yanılgılı değerlendirme sonucunda anılan maddenin uygulanmaması,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, re'sen de temyize tabi olan hükmün tebliğnamedeki düşünceye uygun olarak BOZULMASINA, 25/06/2015 tarihinde oybirliğiyle karar verildi.
