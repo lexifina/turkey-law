@@ -1,0 +1,12 @@
+4. Hukuk Dairesi 2015/5201 E. , 2015/8619 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalı ... aleyhine 19/01/2011 gününde verilen dilekçe ile maddi ve manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kabulüne dair verilen 27/11/2014 günlü kararın Yargıtay’ca incelenmesi davalı vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+1- Dosyadaki yazılara, kararın bozmaya uygun olmasına, delillerin değerlendirilmesinde bir isabetsizlik bulunmamasına göre davalının aşağıdaki bendin kapsamı dışında kalan temyiz itirazları reddedilmelidir.
+2- Davalının diğer temyiz itirazına gelince;
+Dava, haksız fiil nedeniyle maddi ve manevi tazminat istemine ilişkindir. Mahkemece, davanın kabulüne karar verilmiş; hüküm, davalı tarafından temyiz edilmiştir.
+Dosya kapsamından, davalı şirketin yüklenicisi tarafından yapılan doğalgaz sayacı bağlama işlemleri sırasında su tesisatı borusunun patladığı ve davacıya ait daireyi su bastığı anlaşılmaktadır.
+Davacı, yeni almış olduğu dava konusu eve, emeklilik döneminde yerleşmeyi düşünürken, böyle bir zararla karşılaşması nedeniyle evden soğuduğunu ve üzüldüğünü belirterek manevi tazminat isteminde bulunmuş, mahkemece davacının bu istemi kabul edilmiştir.
+Haksız fiil nedeniyle manevi tazminata karar verilebilmesi için, haksız fiilin kişilik haklarına saldırı niteliğinde bulunması gerekmektedir. Diğer bir deyişle, davacının manevi tazminata hak kazanabilmesi için, olay tarihinde yürürlükte bulunan 818 sayılı Borçlar Kanunu'nun 49. maddesinde yer alan koşullar oluşmalıdır. Somut olayda, davacının fiilen ikamet etmediği evi temiz su basmıştır. Bu durum maddi zarara ve kişide belli düzeyde üzüntüye sebep olsa da, kişilik haklarına saldırı niteliğinde değerlendirilemez ve manevi tazminatı gerektirmez. Açıklanan nedenlerle davacının manevi tazminat isteminin, reddine karar verilmesi gerekirken, aksi yönde hüküm kurulması usul ve yasaya uygun düşmediğinden kararın bozulması gerekmiştir.
+SONUÇ: Temyiz edilen kararın, yukarıda (2) numaralı bentte gösterilen nedenlerle BOZULMASINA, davalının diğer temyiz itirazlarının (1) numaralı bentte gösterilen nedenlerle reddine ve peşin alınan harcın istek halinde geri verilmesine 25/06/2015 gününde oybirliğiyle karar verildi.
