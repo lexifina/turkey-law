@@ -1,0 +1,25 @@
+21. Hukuk Dairesi 2015/101 E. , 2015/14774 K.
+
+"İçtihat Metni"MAHKEMESİ :İş Mahkemesi
+
+Davacı, murisinin iş kazası sonucu ölümünden doğan maddi ve manevi tazminatın ödetilmesine karar verilmesini istemiştir.
+Mahkeme ilamında belirtildiği şekilde, isteğin kısmen kabulüne karar vermiştir.
+Hükmün davalılardan ..., ..., ... ve .... vekillerince temyiz edilmesi üzerine temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+
+K A R A R
+
+1-Dosyadaki yazılara, toplanan delillere, hükmün dayandığı gerektirici nedenlere göre; davalıların aşağıdaki bendin kapsamı dışında kalan sair temyiz itirazlarının reddine,
+2-Dava, sigortalının iş kazası sonucunda vefatı nedeniyle yakınlarının maddi ve manevi zararlarının giderilmesi istemine ilişkindir.
+Mahkemece, davalılardan .... ve ... hakkındaki atiye terk edildiğinden talep gibi bu davalılar hakkındaki davanbın atiye bırakılmasına, maddi tazminat istemlerinin taleple bağlı kalınarak kabulüne, eş ve çocukların manevi tazminat istemlerinin kısmen kabulüne, kardeşlerin manevi tazminat istemlerinin ise kabulüne karar verilmiştir.
+Dosya kapsamından kazanın meydana gelişinde murisin kusursuz olduğu, davalı ...'in %20, davalı ...'ın %20, davalı ...Aş.'nin %20, davalı ...'ın %10, davalı ... .. %20 ve davalı ...'in ise %10 oranında kusurlu oldukları, aşamalarda bir adet kök hesap raporu ile buna ek olarak hesap raporları aldırıldığı, davacı tarafın 18/11/2011 tarihli birinci ek hesap raporuna itiraz etmediği ve bu ek hesap raporu doğrultusunda davasını ıslah ettiği anlaşılmaktadır.
+
+3-Gerek mülga BK’nun 47 ve gerekse yürürlükteki 6098 sayılı TBK’nun 56. maddesinde hakimin bir kimsenin bedensel bütünlüğünün zedelenmesi durumunda, olayın özelliklerini göz önünde tutarak, ölenin yakınlarına da manevi tazminat olarak uygun bir miktar paranın ödenmesine karar verebileceği öngörülmüştür. Hakimin manevi zarar adı ile ölenin yakınlarına verilmesine karar vereceği para tutarı adalete uygun olmalıdır. Hükmedilecek bu para, zarara uğrayanda manevi huzuru doğurmayı gerçekleştirecek tazminata benzer bir fonksiyonu olan özgün bir nitelik taşır. Bir ceza olmadığı gibi, mamelek hukukuna ilişkin zararın karşılanmasını da amaç edinmemiştir. O halde, bu tazminatın sınırı onun amacına göre belirlenmelidir. Takdir edilecek miktar, mevcut halde elde edilmek istenilen tatmin Duygusunun etkisine ulaşmak için gerekli olan kadar olmalıdır. 26.06.1966 günlü ve 7/7 sayılı Yargıtay İçtihadı Birleştirme Kararı’nın gerekçesinde takdir olunacak manevi tazminatın tutarını etkileyecek özel hal ve şartlar da açıkça gösterilmiştir. Bunlar her olaya göre değişebileceğinden hakim bu konuda takdir hakkını kullanırken ona etkili olan nedenleri de karar yerinde objektif ölçülere göre isabetli bir biçimde göstermelidir.
+Manevi tazminatın tutarını belirleme görevi hakimin takdirine bırakılmış ise de hükmedilen tutarın uğranılan manevi zararla orantılı, duyulan üzüntüyü hafifletici olması gerekir.
+Hakimin bu takdir hakkını kullanırken, ülkenin ekonomik koşulları tarafların sosyal ve ekonomik durumları paranın satın alma gücü, tarafların kusur durumu olayın ağırlığı olay tarihi gibi özellikleri göz önünde tutması, bunun yanında olayın işverenin sağlığı ve güvenliği önlemlerini yeterince alınmamasından kaynaklandığı da gözetilerek gelişen hukuktaki yaklaşıma da uygun olarak tatmin duygusu yanında caydırıcılık uyandıran oranda manevi tazminat takdir edilmesi gerektiği açıkça ortadadır. ( HGK 23.6.2004, 13/291-370)
+Bu ilkeler gözetildiğinde, davacı kardeşler yararına hükmedilen 10.000,00'er TL manevi tazminat fazladır.
+4- Hukuk Usulü Muhakemeleri Kanununda “usuli kazanılmış hak” kavramına ilişkin açık bir hüküm bulunmamaktadır. Bu kurum, davaların uzamasını önlemek, hukuki alanda istikrar sağlamak ve kararlara karşı genel güvenin sarsılmasını önlemek amacıyla Yargıtay uygulamaları ile geliştirilmiş, öğretide kabul görmüş ve usul hukukunun vazgeçilmez, ana ilkelerinden biri haline gelmiştir. Anlam itibariyle, bir davada, mahkemenin yada tarafların yapmış olduğu bir usul işlemi ile taraflardan biri lehine doğmuş ve kendisine uyulması zorunlu olan hakkı ifade etmektedir.
+Bu açıklamalardan olarak somut olayda, davacı vekilinin 18/11/2011 tarihli hesap raporuna itirazda etmemesi üzerine, davalılar lehine usuli kazanılmış hak oluştuğu, 18/11/2011 tarihli hesap raporunda belirlenen maddi zarar miktarlarını aşacak şekilde maddi tazminata hükmedilemeyeceği gözden kaçırılarak fazlaya ilişkin hakların saklı tutulması doğru olmamıştır
+Mahkemece bu maddi ve hukuki olgular nazara alınmaksızın yazılı şekilde karar verilmesi usul ve yasaya aykırı olup bozma nedenidir.
+O halde davalıların bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ:Hükmün yukarıda açıklanan nedenlerle BOZULMASINA,temyiz harcının istek halinde temyiz edenlere iadesine
+25/06/2015 gününde oybirliğiyle karar verildi.
