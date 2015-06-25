@@ -1,0 +1,10 @@
+20. Hukuk Dairesi 2015/300 E. , 2015/6417 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki davadan dolayı yerel mahkemece verilen hüküm davacı , dahili davacı ... Yönetimi ve davalılardan ... vekili tarafından temyiz edilmekle, dosya incelendi gereği düşünüldü:
+K A R A R
+Temyiz incelemesi yapılabilmesi için;
+Çekişmeli taşınmazın bulunduğu yere ait 1950'li yıllara ait çekilmiş stereoskopik hava fotoğrafları ve bu fotoğraflara dayanılarak üretilmiş orijinal renkli memleket haritaları bulundukları yerlerden getirtildikten sonra getirtilen memleket haritaları ve hava fotoğrafları ile dava dosyasının, hükme esas alınan raporu düzenleyen fen ve orman bilirkişilerine verilerek orijinal-renkli (renkli fotokopi) memleket haritalarının ve hava fotoğrafının ölçeklerini kadastro paftası ölçeğine, yine kadastro paftası ölçeğinin de memleket haritaları ve hava fotoğrafları ölçeğine bilgisayar ortamında (Net-Cad veya benzeri programlar kullanılarak) çevrildikten sonra, her iki harita komşu ve yakın komşu parselleri de gösterecek şekilde birbiri üzerine aplike edilmek suretiyle, çekişmeli taşınmazın konumunu çevre parsellerle birlikte memleket haritaları ve hava fotoğrafları üzerinde gösterecekleri, ayrıca, hava fotoğrafları ve dayanağı haritalar stereoskop aletiyle ve üç boyutlu olarak incelettirilip taşınmazın niteliğinin bu belgelerde ne şekilde görüldüğü ve çekişmeli taşınmaz üzerindeki bitki örtüsünü oluşturan unsurların tek tek sayı olarak tarif edildiği, ağaçların cinsi, ortalama yaşı, kapalılık oranı, hakim ağaç türü ve kullanım şeklini detaylı olarak belirtir şekilde müşterek imzalı rapor alınarak dosya içine konulması,
+Ayrıca, dava dosyasının 6100 sayılı Kanunun geçici 3. maddesi atfıyla HUMK'nın 433/3. maddesi ve Hukuk Muhakemeleri Kanunu Yönetmeliğine uygun olarak tarih ve işlem sırasına göre düzenlenip, dizi pusulasına bağlandıktan sonra gönderilmesi gerekmektedir.
+SONUÇ: Değinilen eksiklikler giderilmek üzere, dosyanın yerel mahkemeye gönderilmesine 25/06/2015 günü oy birliği ile karar verildi.
