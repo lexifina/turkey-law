@@ -1,0 +1,9 @@
+7. Ceza Dairesi 2014/17001 E. , 2015/17996 K.
+
+"İçtihat Metni"MAHKEMESİ : Asliye Ceza Mahkemesi
+SUÇ : 5607 sayılı Kanuna Muhalefet
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+1.Sanığın adli sicil kaydında bulunan hükmün açıklanmasının geri bırakılması kararının davayı sona erdiren nihai hüküm niteliğinde olmadığı ve hükmün açıklanmasının geri bırakılmasının yeniden değerlendirilmesine engel teşkil etmediği gözetilmeden, bu karardan edinilen ve sanığın duruşmaya gelmemesi gibi CMK'nın 231 .maddesinde düzenlenmeyen gerekçelerle kamu zararını ödeyen ve CMK'nın 231.maddesindeki objektif ve sübjektif şartlara engeli olmayan sanık hakkında TCK'nın 62 ve CMK'nın 231.maddelerinin uygulanmaması,
+2.Sanık hakkında “cezanın süresi, geçmişte ertelemeye engel mahkumiyetinin bulunmaması (HAGB dair kararın' kesin hüküm niteliğinde olmaması) ve suçu işledikten sonra yargılama sürecinde gösterdiği pişmanlık dolayısıyla, hükmün açıklanmasının geri bırakılması yerine ancak hapis cezasının dışarıda yerine getirilmesi niteliğindeki erteleme kurumunun uygulanması halinde tekrar suç işlemeyeceği yönünde mahkememizde kanaat oluştuğundan" şeklindeki gerekçeyle hapis cezasının ertelenmesine karar verildiği halde, kamu zararını gideren ve hükmün açıklanmasının geri bırakılmasına engel hali olmayan sanık hakkında adli sicil kaydındaki hükmün açıklanmasının geri bırakılması kararı ve mazeretsiz duruşmaya gelmemesi nedeniyle olumsuz kanaat edinildiğinden bahisle TCK’nın 62. ve CMK'nın 231.maddesi uygulanmayarak hükmün gerekçesinde çelişkiye düşülmesi,
+Yasaya aykırı olup, sanığın temyiz itirazları bu itibarla yerinde görüldüğünden,hükmün 5320 sayılı Yasa'nın 8/1.maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321.maddesi uyarınca BOZULMASINA, 25.06.2015 günü oybirliğiyle karar verildi.
