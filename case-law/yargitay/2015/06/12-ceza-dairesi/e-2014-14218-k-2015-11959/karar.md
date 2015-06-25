@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2014/14218 E. , 2015/11959 K.
+
+"İçtihat Metni"Sulh Ceza Mahkemesi
+Suç : Trafik güvenliğini tehlikeye sokma
+Hüküm : CMK'nın 231/11. maddesi gereğince açıklanan TCK'nın 179/2-3, 62, 50, 52/2-4. maddeleri gereğince mahkumiyet
+
+Trafik güvenliğini tehlikeye sokma suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Trafik güvenliğini tehlikeye sokma suçundan yapılan yargılama sonucunda, sanığın TCK’nın 179/2-3, 62. maddeleri gereğince 25 gün hapis cezasıyla cezalandırılmasına, CMK’nın 231/5. maddesi gereğince sanık hakkındaki hükmün açıklanmasının geri bırakılmasına, aynı maddenin 8. fıkrası uyarınca sanığın 5 yıllık denetim süresine tabi tutulmasına dair Sulh Ceza Mahkemesinin 19.12.2008 tarih, 2008/240 esas, 2008/192 karar sayılı kararının 08.01.2009 tarihinde kesinleşmesini müteakip denetim süresi içerisinde sanığın 20.04.2013 tarihinde işlediği tehdit suçu nedeniyle Sulh Ceza Mahkemesinin 2013/212- 2013/499 sayılı kararı ile mahkumiyetine ilişkin temyiz edilmeksizin 22/10/2013 tarihinde kesinleşen hükümle durumun mahkemeye ihbarı üzerine, hükmün 5271 sayılı Ceza Muhakemesi Kanunu'nun 231/11. maddesi gereğince açıklanmasına ilişkin hüküm incelendi;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın sair temyiz itirazlarının reddine, ancak;
+Sanık hakkında tayin edilen adli para cezasının, taksitlendirilmesine karar verilirken, TCK'nın 52/4. maddesi uyarınca taksit sayısının, 4'ten az olamayacağı gözetilmeden, yazılı şekilde 2 taksit halinde ödenmesine karar verilmesi,
+Kanuna aykırı olup, hükmün bu nedenle 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılamayı gerektirmeyen bu konuda, aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden hükmün 4. bendinde yer alan "2" ibaresinin çıkartılarak yerine "4" ibaresinin yazılması suretiyle sair yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 25.06.2015 tarihinde oybirliğiyle karar verildi.
