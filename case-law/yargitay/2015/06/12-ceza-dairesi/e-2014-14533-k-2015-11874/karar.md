@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2014/14533 E. , 2015/11874 K.
+
+"İçtihat Metni"Sulh Ceza Mahkemesi
+Suç : Trafik güvenliğini tehlikeye sokma
+Hüküm : TCK’nın 179/3-2, 62/1, 50/6, 50/1-a, 52/2-4.maddeleri uyarınca mahkumiyet
+
+Trafik güvenliğini tehlikeye sokma suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, incelenen dosya kapsamına göre; sanığın sair temyiz itirazlarının reddine, ancak;
+TCK'nın 50/6. maddesinde bulunan “yaptırımın” ibaresinin 01.03.2008 tarihli Resmi Gazete'de yayımlanan 5739 sayılı Kanunun 4. maddesi ile “tedbirin” olarak değiştirilmesi ile sözü edilen maddenin birinci fıkrasının “a” bendi uyarınca hapis cezasının adli para cezasına çevrilmesi seçenek yaptırım, diğer bentlerde düzenlenen hususların ise seçenek tedbir niteliğinde olduğu, TCK'nın 50/6. maddesinde hüküm kesinleştikten sonra Cumhuriyet savcılığınca yapılan tebligata rağmen otuz gün içinde seçenek tedbirin gereklerinin yerine getirilmesine başlanmaması veya başlanıp da devam edilmemesinin sonuçlarının düzenlediği, somut durumda ise sanık hakkında bir tedbir niteliğini haiz olmayan, uzun süreli hapis cezasının adli para cezasına çevrilmesine karar verildiği, kaldı ki bu durumun hükmün tesisi aşamasında değil, hükmün kesinleşmesinden sonra infaz aşamasında nazara alınacağı hususu gözetilmeksizin, infazı kısıtlayacak şekilde hapis cezasından çevrilen adli para cezasının ödenmemesi halinde TCK'nın 50/6. maddesi gereğince hapis cezasının infaz edileceğinin ihtarına karar verilmesi,
+Kanuna aykırı olup, hükmün bu nedenle 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA; ancak, yeniden yargılamayı gerektirmeyen bu konuda, aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden hüküm fıkrasının 6. paragrafının hükümden çıkartılması suretiyle sair yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 25.06.2015 tarihinde oybirliğiyle karar verildi.
