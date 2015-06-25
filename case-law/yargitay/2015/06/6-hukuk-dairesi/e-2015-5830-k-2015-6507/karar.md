@@ -1,0 +1,9 @@
+6. Hukuk Dairesi 2015/5830 E. , 2015/6507 K.
+
+"İçtihat Metni"MAHKEMESİ : Beykoz Sulh Hukuk Mahkemesi
+TARİHİ : 04/03/2014
+NUMARASI : 2013/627-2014/342
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı kira bedelinin tespiti davasına dair karar, davacılar tarafından süresi içinde temyiz edilmiş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Dosya daha önce Dairemizin geri çevirme kararı ile hükmün davacı vekili tarafından temyiz edilmesi üzerine, davalı vekilinin temyize cevap dilekçesinde kararının bozulmasını talep ettiği, yasal süresi içerisinde verilen temyize cevap dilekçesinin katılma yolu ile temyiz niteliğinde olduğu ancak davalıdan temyiz başvuru harcının ve temyiz harcının alındığına dair makbuza rastlanmadığı belirtilerek HUMK.nun 434/3.maddesi gereği işlem yapılması için mahalline geri çevrilmiştir.
+Dairemizin geri çevirme kararı üzerine mahkemece davalı vekiline ihtarlı davetiye çıkarılarak, temyiz harcını yatırmadı ise temyiz harcı olan 163,70 TL nin 7 gün içerisinde mahkeme veznesine yatırılması aksi halde temyiz isteminin reddine karar verileceği hususunda uyarılı davetiye gönderilmiş olup, davetiyenin davalı vekiline 28.04.2015 tarihinde tebliğ edildiği anlaşılmıştır. Mahkemece temyiz harcının yatırılmadığı hususunda tutanak düzenlenerek dosyanın temyiz incelemesi yapılmak üzere Dairemize gönderildiği görülmüştür. Temyiz harcının süresinde yatırılmaması halinde ne gibi bir işlem yapılacağı davalı vekiline gönderilen ihtarda belirtilmesine rağmen her hangi bir ek karar verilmeksizin dosya gönderilmiş olduğundan, mahkemece Hukuk Usûlü Muhakemeleri Kanunu'nun 434/3. Maddesi gereğince bir karar verilmesi, bu kararın da tebliğ edilmesi ve temyiz süresi geçtikten sonra, dosyada davacının da temyizi bulunduğundan dosyanın temyiz incelemesi yapılmak üzere Dairemize gönderilmesi için dosyanın mahal mahkemesine GERİ ÇEVRİLMESİNE, 25/06/2015 tarihinde oybirliğiyle karar verildi.
