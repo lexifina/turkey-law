@@ -1,0 +1,7 @@
+4. Hukuk Dairesi 2014/11382 E. , 2015/8609 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalı ... aleyhine 25/04/2007 gününde verilen dilekçe ile maddi ve manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne dair verilen 27/12/2013 günlü karar ile temyiz isteminin süreden reddine dair verilen 14/04/2014 günlü ek kararın Yargıtay’ca incelenmesi davalı vasisi tarafından istenilmekle dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Hukuk Usulü Muhakemeleri Kanunu'nun 432. maddesinde; temyizin, kanuni süre geçtikten sonra yapılması veya temyizi kabil olmayan bir karara ilişkin olması durumunda, kararı veren mahkemece temyiz isteminin reddine karar verileceği ve Yargıtay'a gönderme için yatırılan parayı kullanarak ret kararını kendiliğinden ilgiliye tebliğ edeceği, bu ret kararının da tebliğinden itibaren yedi gün içinde temyiz edilebileceği düzenlenmiştir. Mahkemenin, temyiz isteminin süre nedeniyle reddine dair 14/04/2014 tarihli ek kararı, davalı vasisine 02/05/2014 tarihinde tebliğ edilmiş, karar süresinden sonra 06/06/2014 tarihinde temyiz edilmiştir. Açıklanan nedenle davalının temyiz inceleme isteğinin reddi gerekmiştir.
+SONUÇ; Yukarıda gösterilen nedenlerle davalının temyiz dilekçesinin REDDİNE ve peşin alınan harcın istek halinde geri verilmesine 25/06/2015 gününde oybirliğiyle karar verildi.
