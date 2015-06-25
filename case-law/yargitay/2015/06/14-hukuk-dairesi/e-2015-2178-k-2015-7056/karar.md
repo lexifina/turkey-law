@@ -1,0 +1,16 @@
+14. Hukuk Dairesi 2015/2178 E. , 2015/7056 K.
+
+"İçtihat Metni"MAHKEMESİ : Küçükçekmece 2. Sulh Hukuk Mahkemesi
+TARİHİ : 16/05/2014
+NUMARASI : 2014/516-2014/519
+
+Davacı vekili tarafından, 08.05.2014 gününde verilen dilekçe ile mirasçılık belgesinin istenmesi üzerine yapılan duruşma sonunda; davanın kabulüne dair verilen 16.05.2014 günlü hükmün Yargıtayca incelenmesi davacı tarafından istenilmekle süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+K A R A R
+Dava, mirasçılık belgesinin istemine ilişkindir.
+Davacı, muris'in eşi F.. E...'in, kızları L.. D.. ve B.. Ş..'in, müteveffa H.. E..'in sağlığında Bakırköy 3.. Noterliğinin 21.12.2011 tarih ve 28.... yevmiye no'lu mirastan feragat sözleşmesi imzaladığını, feragat sözleşmesinin gözönüne alınarak murise ait mirasçılık belgesi verilmesini talep etmiştir.
+Mahkemece, davanın kabulüne karar verilmiştir.
+Hükmü, davacı mirasçılık belgesinde mirastan feragatin hukuki sonuçlarının gösterilmediği gerekçesiyle temyiz etmiştir.
+TMK'nun 495 ile 501. maddelerinde yasal mirasçılar, izleyen maddelerde de mirasbırakanın ölüme bağlı tasarrufu sonucu oluşan mirasçılık gösterilmiştir (TMK m. 516, 520, 521, 522). Bu yasal düzenlemeler göz önünde bulundurularak TMK'nun 598. maddesine göre düzenlenen mirasçılık belgeleri aksi ispat edilinceye kadar geçerli olan, adına düzenlenmiş bulunan kişi ve kişilerin mirasçılığı lehine bir karine oluşturur. Bu belge; miras bırakanla mirasçıları arasındaki irs (soy) ilişkisini göstermesi yanında, mirasın (terekenin) mirasçılara intikalini de sağlayıcı bir işleve sahiptir. Tüm bu nedenlerle; mirastan feragat eden (TMK m. 528) mirasçı veya mirasçılar varsa, düzenlenecek mirasçılık belgesinde, mirasçılık sıfatına sahip olan kişi veya kişiler ile miras paylarının gösterilmesi ve mirastan feragat durumuna işaret edilmekle yetinilmemesi; mirastan feragat nedeniyle, mirasçılık sıfatını kaybedenlerin ve bunların payının akıbetinin de (kime kalacağının) gösterilmesi gerekir. Mahkemece, talep, nüfus kayıtları ve mirasçılardan F... E..., L.. D.. ve B.. Ş..'e ilişkin mirastan feragat kararı değerlendirilerek, mirastan feragat eden mirasçıların paylarının kime kalacağı hususunun açıkça gösterilmek suretiyle mirasçılık belgesinin düzenlenmesi gerekir. Bu bakımdan; verilen mirasçılık belgesinde yasal mirasçılar ile bunların miras paylarının gösterilmesi yerinde ise de; “mirastan feragatin hukuki sonuçlarının” düzenlenen mirasçılık belgesine yansıyacak şekilde gösterilmemiş olması hatalı olmuştur.
+Somut olayda, murisin eşi F... E.., kızları L.. D.. ve B.. Ş.. mirastan davacı lehine feragat etmeleri nedeniyle mirasçılık sıfatlarını kaybetmişlerdir. Mirasçılık belgesinde F..E.., L.. D.. ve B.. Ş.. feragat ettiklerine işaret edilmeli ve paylarının kime veya kimlere kalacağı gösterilmelidir.
+Mahkemece, belirtilen hususlar gözetilmeden yazılı şekilde hüküm kurulması doğru görülmemiş, bu sebeple kararın bozulması gerekmiştir.
+SONUÇ:Yukarıda açıklanan nedenlerle davacı temyiz itirazlarının kabulü ile hükmün BOZULMASINA, peşin yatırılan harcın istek halinde yatırana iadesine, kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere, 25.06.2015 tarihinde oybirliği ile karar verildi.
