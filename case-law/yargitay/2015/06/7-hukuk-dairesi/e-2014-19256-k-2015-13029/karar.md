@@ -1,0 +1,11 @@
+7. Hukuk Dairesi 2014/19256 E. , 2015/13029 K.
+
+"İçtihat Metni"Mahkemesi : İş Mahkemesi
+Dava Türü : Alacak
+
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davalı .. vekili tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+1-Dosyadaki yazılara, hükmün Dairemizce de benimsenmiş bulunan yasal ve hukuksal gerekçeleriyle dayanağı maddi delillere ve özellikle bu delillerin takdirinde bir isabetsizlik görülmemesine göre, davalının aşağıdaki bendin kapsamı dışındaki temyiz itirazlarının reddine,
+2-Davacı tarafça HMK'nun 109. maddesine göre kısmi dava açıldığı, 14.5.2014 tarihli ıslah dilekçesiyle davanın ıslah edildiği anlaşılmaktadır. Fazla mesai ücreti alacağı bakımından dava dilekçesinde talep edilen tutara dava tarihinden, ıslaha konu olan tutara ise ıslah tarihinden itibaren talebe göre yasal faiz oranını aşmamak üzere en yüksek banka mevduat faizi işletilmesi gerekirken; hüküm altına alınan toplam tutara dava tarihinden itibaren yasal faiz oranını aşmamak üzere en yüksek banka mevduat faizi işletilmesi hatalı olduğu gibi dahili davalı olunan gerçek kişi .. olduğu halde karar başlığında ..a'nın yazılmayarak yalnızca firma adı olan ...nin dahili davalı olarak yazılmış olması da infaz sırasında sorun çıkaracağından doğru olmamıştır.
+Ne var ki; bu yanlışlıkların giderilmesi yeniden yargılamayı gerektirmediğinden, hüküm bozulmamalı kararı diğer davalının temyiz etmediği de gözetilerek düzeltilerek onanmalıdır.
+SONUÇ:Yukarıda açıklanan nedenlerle mahkemenin karar başlığındaki ".." isminin çıkarılarak yerine "...." sözcüklerinin yazılmasına hüküm fıkrasının 1-c bendi çıkartılarak yerine;
+" c-1997,93 TL fazla mesai ücreti alacağının 27.9.2012 dava tarihinden itibaren yasal faiz oranını aşmamak üzere en yüksek banka mevduat faiziyle birlikte davalı Üniversitenin faiz yönünden sorumluluğu 200,00 TL'lik kısmının 27.09.2012 dava tarihinden bakiye 1797,93 TL'lik kısmının ise 14.05.2014 ıslah tarihinden itibaren yasal faiz oranını aşmamak üzere en yüksek banka mevduat faizi ile sınırlı olmak üzere davalılardan müştereken ve müteselsilen tahsili ile davacıya verilmesine," rakam ve sözcüklerinin yazılmasına, hükmün düzeltilen bu şekli ile ONANMASINA, 25.6.2015 gününde oybirliği ile karar verildi.
