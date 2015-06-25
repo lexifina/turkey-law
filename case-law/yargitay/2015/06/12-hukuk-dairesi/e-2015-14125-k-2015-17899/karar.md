@@ -1,0 +1,10 @@
+12. Hukuk Dairesi 2015/14125 E. , 2015/17899 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki borçlu tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Sair temyiz itirazları yerinde değil ise de;
+İİK’nun 134/8. maddesinde; "İhalenin feshini şikayet yolu ile talep eden ilgili, vaki yolsuzluk neticesinde kendi menfaatlerinin muhtel olduğunu ispata mecburdur" düzenlemesi yer almaktadır.
+Somut olayda, ihale konusu ... ili, ... ilçesi, ... köyü , ... Ada, ... Parsel'de kayıtlı arsa vasıflı taşınmazın 35.040,00 TL muhammen bedel ile satışa çıkarıldığı ve 37.300,00 TL üzerinden ihale edildiği görülmektedir. Bu durumda anılan madde kapsamında belirtilen zarar unsuru gerçekleşmemiş olup, borçluların menfaatlerinin ne şekilde muhtel olduğu hususu da ispatlanamadığından ihalenin feshini istemekte hukuki yararları bulunmamaktadır.
+Bu nedenle, mahkemece ihalenin feshi isteminin, İİK'nun 134/8. maddesi gereğince zarar unsurunun bulunmaması nedeniyle esasa girilmeden reddine karar verilmesi ve para cezasına hükmedilmemesi gerekirken, istemin yazılı gerekçe ile reddi ve ayrıca para cezasına hükmolunması doğru olmadığından, açıklanan nedenlerle kararın bozulması gerekir ise de, anılan yanlışlığın düzeltilmesi yeniden yargılama yapılmasını zorunlu kılmadığından kararın düzeltilerek onanması gerekmiştir.
+SONUÇ :Borçlunun temyiz itirazlarının kısmen kabulü ile ... İcra Hukuk Mahkemesi'nin 26.02.2015 tarih ve 2015/14 E - 2015/170 K. sayılı kararının hüküm bölümünün para cezasına ilişkin ikinci bendinin karar metninden tamamen çıkarılmasına, kararın düzeltilmiş bu şekliyle İİK'nun 366. ve HUMK’nun 438. maddeleri uyarınca (ONANMASINA), mahkeme kararı düzeltilerek onandığından harç alınmasına yer olmadığına, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 25.06.2015 gününde oybirliğiyle karar verildi.
