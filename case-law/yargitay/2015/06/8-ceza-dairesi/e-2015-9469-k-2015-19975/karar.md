@@ -1,0 +1,8 @@
+8. Ceza Dairesi 2015/9469 E. , 2015/19975 K.
+
+"İçtihat Metni" 6136 sayılı Yasaya aykırılık ve genel güvenliği kasten tehlikeye sokacak şekilde silahla ateş etme suçlarından sanık ... hakkında 29.01.2009 tarihli verilen hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanmasına ve 6136 sayılı Yasanın 13/1. ve 5237 sayılı TCK.nun 170/1-c madde ve fıkraları uyarınca hükümlülüğüne ve müsadereye dair; ... Asliye Ceza Mahkemesinin 08.05.2014 gün ve 2014/224 esas, 2014/470 karar sayılı hükmün süresi içinde Yargıtay'ca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+
+Gereği görüşülüp düşünüldü:
+
+Sanık hakkında suç tarihinde yürürlükte bulunan 5252 sayılı Yasanın 5/2. maddesi uyarınca hapis cezası yanında 343 TL adli para cezasına hükmedilmesi gerekirken, 5728 sayılı Yasayla değişik 6136 sayılı Kanunun 13/1. maddesi uyarınca adli para cezasına esas alınacak birim gün sayısının 30 gün olduğu da gözetilmeden 5 gün karşılığı adli para cezasına hükmedilmesi sureti ile eksik ceza tayini aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin soruşturma sonucunda oluşan inanç ve takdirine, suçun oluşumuna ve niteliğine uygun kabul ve uygulamasına, hukuka uygun, yasal ve yeterli olarak açıklanan gerekçeye göre sanık müdafiinin, suçun sübut bulmadığına yönelik temyiz itirazları yerinde görülmediğinden reddiyle hükümlerin (ONANMASINA), 25.06.2015 gününde oybirliğiyle karar verildi.
