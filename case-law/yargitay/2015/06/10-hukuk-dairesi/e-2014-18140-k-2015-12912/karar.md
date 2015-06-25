@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2014/18140 E. , 2015/12912 K.
+
+"İçtihat Metni"... ile ... Başkanlığı adına Av. ... arasındaki dava hakkında ... 1. Asliye Hukuk.( İş ) Mahkemesinden verilen 03.03.2014 günlü ve 2012/422 – 2014/175 sayılı hükmün, davalı Kurum vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Davaya konu tıbbi cihaz bedeli ile ilgili olarak ödemenin ... ... kapsamında yapılıp yapılmadığı, davacının ... ... iştirakçisi olup olmadığı, ... ... iştirakçisi olması halinde hangi tarihten itibaren ... ... iştirakçisi olduğu dosya kapsamından anlaşılamamaktadır
+Davaya konu tıbbi cihaz bedeli ile ilgili olarak ödemenin ... ... kapsamında yapılıp yapılmadığı, davacının ... ... iştirakçisi olup olmadığı, ... ... iştirakçisi olması halinde hangi tarihten itibaren ... ... iştirakçisi olduğu Kurumdan sorularak, şahsi dosyasının Kurumdan celbedilip, dosyaya eklendikten sonra iadesi için dosyanın mahalline GERİ ÇEVRİLMESİNE, temyiz itirazlarının bu noksanlıklar giderilip dosya geldikten sonra incelenmesine, 25.06.2015 gününde oybirliğiyle karar verildi.
