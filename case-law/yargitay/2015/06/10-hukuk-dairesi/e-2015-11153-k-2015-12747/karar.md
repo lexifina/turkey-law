@@ -1,0 +1,4 @@
+10. Hukuk Dairesi 2015/11153 E. , 2015/12747 K.
+
+"İçtihat Metni"... adına Av. ... ile 1-) ... adına Av. ... 2-) ... 3-... 4-... adlarına Av. ... arasındaki dava hakkında ... 4. İş Mahkemesi’nden verilen 19.03.2015 gün ve 2014/6-2015/92 E.-K. sayılı hükmün temyiz yolu ile incelenmesi davacı vekili ve davalılar vekilleri tarafından istenilmesi üzerine dosya incelendi, gereği düşünüldü :
+Davalı işverenler ..., ..., ... adlarına bir kez temyiz yoluna başvuru ve temyiz karar harcı alındığı anlaşılmakla, bu davalılardan iki kez daha temyiz yoluna başvuru ve temyiz karar harcı tahsil edilerek, makbuzu dosyaya eklendikten sonra gönderilmek üzere dosyanın yerel mahkemesine GERİ ÇEVRİLMESİNE, temyiz itirazlarının bu eksiklik giderilip dosya geldikten sonra incelenmesine, 25.06.2015 gününde oybirliğiyle karar verildi.
