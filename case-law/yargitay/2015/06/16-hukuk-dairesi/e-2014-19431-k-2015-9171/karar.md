@@ -1,0 +1,8 @@
+16. Hukuk Dairesi 2014/19431 E. , 2015/9171 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+DAVA TÜRÜ : KADASTRO
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi süresinde duruşmalı olarak istenmiştir. Yargıtay duruşması için gerekli tebligat giderlerinin ödenmemesi nedeniyle duruşma isteminin reddine, incelemenin evrak üzerinde yapılmasına karar verildi. İnceleme raporu ve dosyadaki belgeler okundu. GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında, ... Köyü çalışma alanında bulunan, 153 ada 11 parsel sayılı 249,80 metrekare yüzölçümündeki taşınmazın beyanlar hanesine taşınmaz üzerindeki iki katlı kargir ev ... evlatları ... ve ...'a ait olduğu şerhi yazılarak, miras yolu ile gelen hak ve kazandırıcı zamanaşımı zilyetliği nedeniyle davacı ..., davalılar ..., ... ve dava dışı müşterekleri adına tespit edilmiştir. Davacı ... taşınmazın beyanlar hanesinde bulunan ve davalılar adına yazılan muhdesat şerhinin kaldırılması istemiyle dava açmıştır. Mahkemece yapılan yargılama sonunda davanın kabulüne, çekişme konusu 153 ada 11 parsel sayılı taşınmazın kadastro tutanağının beyanlar hanesinde bulunan şerhin iptaline, taşınmazın diğer tüm nitelikleri ile tespit gibi tapuya tesciline, karar verilmiş; hüküm, davalılar ... ve ... vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı bakiye temyiz karar harcının temyiz edenlerden alınmasına, 25.07.2015 gününde oybirliği ile karar verildi.
