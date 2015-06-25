@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2014/15227 E. , 2015/11808 K.
+
+"İçtihat Metni"Mahkemesi : Sulh Ceza Mahkemesi
+Suç : Trafik güvenliğini tehlikeye sokma
+Hüküm : 5237 sayılı TCK'nın 179/3, 50/3. maddeleri uyarınca mahkumiyet
+
+Trafik güvenliğini tehlikeye sokma suçundan sanığın mahkumiyetine ilişkin hüküm, sanık ile katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın, kazanın oluşumunda katılanın kusurlu olduğuna, trafik güvenliğini tehlikeye sokmadığına; katılan vekilinin, sanığa az ceza verildiğine, eksik inceleme ve araştırma ile hüküm kurulduğuna ilişkin temyiz itirazlarının reddine, ancak;
+1- Alkol veya uyuşturucu madde etkisiyle araç kullandığı tespit edilen sanık hakkındaki temel cezanın, 5237 sayılı TCK'nın 179/3. maddesi delaletiyle 179/2. maddesi uyarınca tayini gerektiğinin gözetilmemesi,
+2- Sanık hakkında bir tam gün karşılığı takdir edilen adli para cezasının miktarı belirlenirken uygulanan kanun maddesinin gösterilmemesi suretiyle 5271 sayılı CMK'nın 232/6 maddesine muhalefet edilmesi,
+Kanuna aykırı olup, hükmün bu nedenlerle 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA; ancak, yeniden yargılamayı gerektirmeyen bu hususlarda, aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden; hüküm fıkrasının (1) numaralı bendinde yer alan kanun maddesinin, “5237 sayılı TCK'nın 179/3. maddesi delaletiyle 179/2. maddesi” şeklinde; (4) numaralı bendinde yer alan kanun maddelerinin, “5237 sayılı TCK'nın 50/3 ve 52/2 maddeleri” şeklinde düzeltilmesi suretiyle, sair yönleri usul ve kanuna uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 25/06/2015 tarihinde oybirliğiyle karar verildi.
