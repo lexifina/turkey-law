@@ -1,0 +1,10 @@
+12. Hukuk Dairesi 2015/7820 E. , 2015/18001 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki borçlu tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Sair temyiz itirazları yerinde değil ise de;
+Alacaklı tarafından bonoya dayalı olarak kambiyo senetlerine mahsus haciz yolu ile başlatılan takipte borçlu, imzaya ve faize itiraz ederek takibin durdurulmasını istemiş, mahkemece borçlunun itirazlarının itirazının reddine karar verildiği görülmüştür.
+İİK'nun 170/3. maddesinde; “İnkar edilen imzanın borçluya ait olduğu anlaşılırsa ve itiraz ile birlikte takip ikinci fıkraya göre durdurulmuşsa, borçlu sözü edilen senede dayanan takip konusu alacağın yüzde yirmisinden aşağı olmamak üzere inkar tazminatına ve takip konusu alacağın yüzde onu oranında para cezasına mahkum edilir ve itiraz reddedilir” düzenlemesine yer verilmiştir.
+Somut olayda borçlunun itirazı üzerine takip durdurulmadığından aleyhine inkar tazminatına ve para cezasına hükmedilmesi doğru değil ise de anılan yanlışlığın giderilmesi, yeniden yargılama yapılmasını gerektirmedeğinden kararın düzeltilerek onanması gerekmiştir.
+SONUÇ : Borçlunun temyiz itirazlarının kısmen kabulü ile ... İcra Hukuk Mahkemesi'nin 13.01.2015 tarih ve 2014/257 Esas, 2015/12 Karar sayılı kararının hüküm bölümünde yer alan "takip konusu alacağın %20'si oranında inkar tazminatının davacıdan alınarak davalıya verilmesine, takip konusu alacağın %10'u oranında para cezasının davacıdan alınarak hazineye irat kaydına" sözcüklerinin karar metninden çıkarılmasına, kararın düzeltilmiş bu şekliyle İİK'nun 366. ve HUMK’nun 438. maddeleri uyarınca (ONANMASINA), mahkeme kararı düzeltilerek onandığından harç alınmasına yer olmadığına, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 26/06/2015 gününde oybirliğiyle karar verildi.
