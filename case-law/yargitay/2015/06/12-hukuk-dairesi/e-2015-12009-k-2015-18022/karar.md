@@ -1,0 +1,10 @@
+12. Hukuk Dairesi 2015/12009 E. , 2015/18022 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının bozulmasını mutazammın 27.01.2015 tarih, 2014/30357 E., 2015/1983 K. sayılı daire ilamının müddeti içinde tashihen tetkiki borçlu tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Alacaklı tarafından bonolara dayalı olarak kambiyo senetlerine mahsus haciz yoluyla başlatılan takibe karşı borçlunun, senetlerdeki imzaların kendisine ait olmadığını ileri sürerek takibin iptali istemi ile icra mahkemesine başvurduğu, mahkemece, imzaya itirazın kabulüne dair verilen kararın Dairemizin 27/01/2015 tarih ve 2014/30357 E.-2015/1983 K. sayılı ilamı ile bozulduğu, bu karara karşı borçlu tarafından karar düzeltme talebinde bulunulduğu anlaşılmıştır.
+Mahkemece yaptırılan ilk bilirkişi incelemesi sonucu düzenlenen raporda bonolardaki imzaların borçluya ait olduğu tespit edilmiş olmakla beraber borçlunun sözkonusu rapora itiraz etmesi üzerine alınan 2. ve 3. raporlarda ise, takibe konu senetlerdeki imzaların itiraz eden borçlunun eli ürünü olup olmadığı hususunda daha ileri tespite gidilemediğinin belirtildiği görülmüştür.
+İlk rapora itibar edilmediğine ve 1. ve 2. rapor arasındaki çelişkinin giderilmesi için 3. rapor alındığına göre, uyuşmazlığın son rapora göre sonuçlandırılması doğrudur.
+O halde, imzaya itirazın kabulüne ilişkin mahkeme kararı doğru olup, Dairemizce onanması gerekirken, bozulduğu anlaşılmakla borçlunun karar düzeltme isteminin kabulü gerekmiştir.
+SONUÇ : Borçlunun karar düzeltme isteminin kabulü ile Dairemizin 27/01/2015 tarih ve 2014/30357 E.-2015/1983 K. sayılı bozma ilâmının kaldırılmasına, mahkeme kararının yukarıda yazılı nedenlerle İİK. 366. ve HUMK. 438. maddeleri uyarınca (ONANMASINA), 26/06/2015 gününde oybirliğiyle karar verildi.
