@@ -1,0 +1,8 @@
+12. Ceza Dairesi 2014/16048 E. , 2015/12022 K.
+
+"İçtihat Metni"Sulh Ceza Mahkemesi
+Suç : Trafik güvenliğini tehlikeye sokma
+Hüküm : TCK'nın 179/3-2, 62/1, 51, 51/3-6-7-8. maddeleri gereğince
+Trafik güvenliğini tehlikeye sokma suçundan sanığın mahkumiyetine ilişkin hüküm, mahalli Cumhuriyet savcısı tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Kaza ihbarı üzerine olay yerine gidildiğinde, aracının şöför mahallinde oturur vaziyette bulunan sanığın olaya müdahale etmek isteyen kolluk güçlerine zorluk çıkardığı, kendisini seyir halindeki araçların önüne atarak trafiği tehlikeye soktuğu, akabinde yapılan alkol ölçümünde 1.52 promil alkollü olduğunun tespit edildiği, hüküm tarihi itibariyle 5271 sayılı CMK’nın 5728 sayılı yasa ile değişik 231/5. maddesinin yürürlükte olup, mahkemece hükmün gerekçe ve hüküm kısmında hükmün açıklanmasının geri bırakılması hükümleri tartışılmamış ise de, sanığın 2012 tarihli hükmün açıklanmasının geri bırakılmasına ilişkin adli sicil kaydının bulunduğu ve olayın oluş şekli de göz önüne alındığında hükmün açıklanmasının geri bırakılması şartlarının sanık hakkında oluşmadığı anlaşılmakla, tebliğnamedeki bozma öneren görüşe iştirak edilmemiştir.
+Yapılan yargılamaya toplanıp karar yerinde gösterilen delillere mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine incelenen dosya kapsamına göre, mahalli Cumhuriyet savcısının hükmün açıklanmasının geri bırakılması hükümlerinin uygulanması gerektiğine ilişkin yerinde görülmeyen temyiz itirazlarının reddiyle hükümlerin isteme aykırı olarak ONANMASINA, 26.06.2015 tarihinde oybirliğiyle karar verildi.
