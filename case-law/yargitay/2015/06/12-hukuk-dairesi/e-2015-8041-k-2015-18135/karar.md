@@ -1,0 +1,10 @@
+12. Hukuk Dairesi 2015/8041 E. , 2015/18135 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki alacaklı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Sair temyiz itirazları yerinde değil ise de;
+Alacaklı tarafından çeke dayalı olarak kambiyo senetlerine mahsus haciz yolu ile icra takibine başlandığı, örnek (10) numaralı ödeme emrinin tebliği üzerine borçlunun icra mahkemesine yaptığı başvuruda, dayanak çekin keşide tarihi itibariyle borçlu şirketin çift imza ile temsil olunduğu, takip dayanağı çek üzerinde tek imza bulunduğunu belirterek takibin iptalini istediği anlaşılmaktadır.
+Bu haliyle borçlunun başvurusu borca itiraz niteliğinde olup, anılan itiraz hakkında uygulanması gereken İİK'nun 169/a-5. maddesi uyarınca; “İtirazın kabulü kararı ile takip durur.”
+Mahkemece, borçlunun borca itirazı kabul edildiğine göre, İİK'nun 169/a-5.maddesi uyarınca takibin borçlu yönünden durdurulmasına karar verilmesi gerekirken, takibin iptaline hükmedilmesi isabetsiz olup, hükmün bu nedenle bozulması gerekir ise de, anılan yanlışlığın giderilmesi yeniden yargılama yapılmasını zorunlu kılmadığından kararın düzeltilerek onanması gerekmiştir.
+SONUÇ : Alacaklının temyiz itirazlarının kısmen kabulü ile Bursa 4. İcra Hukuk Mahkemesi'nin 30.12.2014 tarih ve 2014/833E.-2014/922 K. sayılı kararının hüküm bölümünün üçüncü paragrafında geçen cümlesindeki "iptaline" kelimesinin karar metninden çıkartılmasına, yerine "durdurulmasına" kelimesinin yazılmasına, kararın düzeltilmiş bu şekliyle İİK'nun 366. ve HUMK’nun 438. maddeleri uyarınca (ONANMASINA), mahkeme kararı düzeltilerek onandığından harç alınmasına yer olmadığına, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 29.06.2015 gününde oybirliğiyle karar verildi.
