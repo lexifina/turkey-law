@@ -1,0 +1,7 @@
+4. Hukuk Dairesi 2014/10783 E. , 2015/8774 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacılar ... ve diğerleri tarafından, davalılar ... ve diğeri aleyhine 22/06/2009 gününde verilen dilekçe ile maddi ve manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne dair verilen 24/09/2013 günlü kararın Yargıtay’ca incelenmesi davalılardan ... vasisi ... tarafından istenilmekle dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dosya içeriğinden; gerekçeli kararın davalılardan ... vasisi ...’ya tebliğ edildiği ancak, 03/06/2012 tarihli celsede Sulh Hukuk Mahkemesinin 2010/216 esas 2011/278 karar sayılı vesayet kararının gönderildiği, vasi ...'ya dava dilekçesi ve vesayet kararının 15/05/2012 tarihinde vasiye tebliğ edildiği, vasi ...'nın ibraz ettiği 21/05/2012 tarihli dilekçe ile vasi olmayı kabul etmediğini beyan ettiğinin görülüp tutanağa yazıldığı, 02/07/2013 tarihli celsede vasi ...'nın mernis adresine ıslah ve yenileme dilekçesi ile birlikte duruşma gününü bildirir meşruhatlı davetiye çıkartılmasına yönelik arar karar verildiği anlaşılmaktadır. Anılan çelişkinin giderilerek davalılardan ...’nın gerçek vasisinin tespit edilip usulüne uygun biçimde gerekçeli kararın tebliğ edilmesi gerektiğinden dosyanın yerel mahkemesine geri çevrilmesine karar verildi.
+SONUÇ: Yukarıda açıklanan şekilde işlem yapılmak üzere dosyanın mahal mahkemesine GERİ ÇEVRİLMESİNE 29/06/2015 gününde oybirliğiyle karar verildi.
