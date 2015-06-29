@@ -1,0 +1,10 @@
+12. Hukuk Dairesi 2015/8845 E. , 2015/18359 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki borçlu tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Sair temyiz itirazları yerinde değil ise de;
+Alacaklı tarafından borçlu hakkında genel haciz yolu ile başlatılan (7) örnek ilamsız icra takibinde borçlu vasisinin icra müdürlüğüne borca itirazı üzerine takibin durduğu, alacaklının itirazın kaldırılması istemi ile icra mahkemesine başvurduğu, mahkemece, itirazın kaldırılmasına ve icra inkar tazminatına hükmedildiği anlaşılmaktadır.
+İİK'nun 67/3. maddesinde; "İtiraz eden veli, vasi veya mirasçı ise, borçlu hakkında tazminat hükmolunması kötüniyetin sübutuna bağlıdır" hükmü yer almaktadır.
+Somut olayda, borçlu adına imza itirazında bulunan vasinin, kötüniyetle itirazda bulunduğu saptanmadığı halde, mahkemece aleyhine tazminata hükmedilmesi isabetsiz olup, hükmün belirtilen sebeple bozulması gerekir ise de, anılan yanlışlığın giderilmesi yeniden yargılama yapılmasını zorunlu kılmadığından kararın düzeltilerek onanması gerekmiştir.
+SONUÇ : Borçlunun temyiz itirazlarının kısmen kabulü ile ... İcra Hukuk Mahkemesi'nin 01/12/2014 tarih ve 2014/160 E. – 2014/179 K. sayılı ilamının hüküm bölümünün 2. maddesindeki “asıl alacağın %40'ı oranında icra inkar tazminatının davalı borçludan alınıp davacı alacaklıya verilmesine" şeklindeki kısmın karar metninden çıkartılmasına, yerine "alacaklının tazminat talebinin reddine" ibarelerinin yazılmasına, kararın düzeltilmiş bu şekliyle İİK'nun 366. ve HUMK’nun 438. maddeleri uyarınca (ONANMASINA), mahkeme kararı düzeltilerek onandığından harç alınmasına yer olmadığına, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 29/06/2015 gününde oybirliğiyle karar verildi.
