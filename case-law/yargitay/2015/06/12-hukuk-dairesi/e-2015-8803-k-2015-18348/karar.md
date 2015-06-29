@@ -1,0 +1,9 @@
+12. Hukuk Dairesi 2015/8803 E. , 2015/18348 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki alacaklı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+Alacaklı tarafından borçlu aleyhine, iki adet bonoya dayalı olarak kambiyo senetlerine mahsus haciz yoluyla takip başlatıldığı, takibin kesinleşmesinden sonra, borçlunun icra mahkemesine başvurarak, takip sonrası zamanaşımının dolduğu gerekçesi ile icranın geri bırakılması isteminde bulunduğu, mahkemece TTK'nun 726. maddesindeki altı aylık zamanaşımı süresinin dolduğu gerekçesiyle davanın kabulüne, davacılar hakkındaki icranın geri bırakılmasına karar verildiği anlaşılmaktadır.
+Takip dayanağı bononun tanzim tarihi itibariyle yürürlükte bulunan 6762 sayılı TTK'nun 690. maddesinin göndermesiyle bonolar hakkında da uygulanması gereken aynı yasanın 661. maddesi gereğince, poliçeyi kabul eden muhataba (bonoyu düzenleyen keşideciye) karşı başlatılacak takiplerde zamanaşımı süresi, vadeden itibaren üç yıldır.
+O halde, mahkemece, yukarıda yapılan açıklama ve ilkeler doğrultusunda üç yıllık zamanaşımı süresinin geçip geçmediği belirlendikten sonra oluşacak sonuca göre karar verilmesi gerekirken, zamanaşımı süresinin altı ay olduğu gerekçesi ile istemin kabulü yönünde hüküm tesisi isabetsizdir.
+SONUÇ :Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK'nun 428. maddeleri uyarınca (BOZULMASINA), ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 29.06.2015 gününde oybirliğiyle karar verildi.
