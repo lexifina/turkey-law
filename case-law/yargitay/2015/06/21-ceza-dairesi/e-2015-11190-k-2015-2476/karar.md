@@ -1,0 +1,10 @@
+21. Ceza Dairesi 2015/11190 E. , 2015/2476 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : Asıl karar: Yargılamanın yenilenmesi talebinin reddi
+
+Ek karar: Temyiz isteminin reddi
+
+5271 sayılı Ceza Muhakemesi Kanununun 311 ve devamı maddelerinde yargılamanın yenilenmesi istemi nedenleri ve bu istem üzerine yapılacak işlemler açıklanmış olup, 319. maddede ise; yargılamanın yenilenmesi isteminin kabule değer görülmemesi nedeniyle duruşma yapılmaksızın reddedileceği, bu karara karşı da itiraz yasa yolunun açık olduğu belirtilmiştir.
+İncelenen dosya içeriğine göre, resmi belgede sahtecilik suçundan ... Ağır Ceza Mahkemesinin 30.09.2009 gün ve 2001/241 Esas, 2009/254 Karar sayılı mahkumiyet hükmünün kesinleşmesini mütakip, hükümlü müdafiinin 03.04.2013 havale tarihli dilekçe ile açıkça infazın durdurulması ve yargılamanın yenilenmesi isteminde bulunduğu, ... Ağır Ceza Mahkemesinin 06/05/2013 tarih, 2013/397 değişik iş numaralı kararı ile CMK'nun 318 ve 319. maddeler uyarınca talebin reddine karar verdiği, hükümlü müdafiinin anılan karara itiraz etmesi üzerine dosyanın ... Ağır Ceza Mahkemesine gönderildiği, ... Ağır Ceza Mahkemesince 19/06/2013 tarih 2013/713 değişik iş sayılı karar ile itirazın reddine karar verildiği, hükümlü müdafinin söz konusu kararı temyiz etmesi üzerine ... Ağır Ceza Mahkemesinin yukarıda anılan itirazın reddine ilişkin kararın kesin olması, temyize tabi olmaması nedeniyle 04/09/2013 gün ve 2013/730 değişik İş numaralı karar ile hükümlü müdafiinin talebini CMK'nun 296/1 madde gereği reddettiği, hükümlü müdafiinin bu kez ... Ağır Ceza Mahkemesinin 2013/730 değişik iş numaralı kararını temyiz ettiği anlaşılmakla; CMK'nun 319. maddesi uyarınca yargılamanın yenilenmesi isteğinin kabule değer görülmemesi nedeniyle reddi kararı, aynı maddenin 3. fıkrası gereğince itiraza tabi olup temyizi mümkün bulunmadığından ve itiraz mercinin kararının da kesin olması nedeniyle vaki temyiz isteminin 5320 sayılı Yasanın 8/1.maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 317. maddesi uyarınca REDDİNE, 29.06.2015 günü oybirliğiyle karar verildi.
