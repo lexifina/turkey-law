@@ -1,0 +1,11 @@
+(Kapatılan) 18. Hukuk Dairesi 2014/20794 E. , 2015/11465 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Dava dilekçesinde, kamulaştırmasız el atma nedenine dayalı olarak ... İli ... İlçesi ... Köyü ... ada ... ve ... parsel sayılı taşınmazların bedelinin faiz ve masraflarla birlikte davalı taraftan tahsili istenilmiştir. Mahkemece davanın kabulüne karar verilmiş, hüküm taraf vekillerince temyiz edilmiştir.
+
+Y A R G I T A Y K A R A R I
+
+Temyiz istemlerinin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+Dava, davalı idarece yapılan baraj nedeniyle dava konusu taşınmazlara ulaşım imkanı kalmadığı gerekçesiyle uğranılan zararın tahsili istemine ilişkin olup, uygulama ve öğretide; idarelerin hizmetlerin yürütülmesi sırasında tek yanlı irade açıklamalarıyla kamu hukuku esaslarına dayanarak ilgililerin hukuki durumlarını etkileyecek şekilde yaptıkları işlemler idari işlem, görev ve yetki alanlarına giren konularda hukuka uygun olarak yaptığı fiiller ile bu görevleriyle ilgili hareketsiz kalmaları idari eylem olarak tanımlandığı, somut olayda, idarenin icra yetkisini hukuka aykırı olarak kullanması olarak nitelendirilebilecek fiili el atma durumu söz konusu olmadığına göre, 3194 sayılı İmar Kanunu'nun ilgili maddeleri uyarınca tek yanlı idari işlemle düzenlenen imar planları ve bu planlara dayanılarak yapılan işlemlerin idari nitelik taşıdığının, söz konusu imar planlarının zamanında uygulamaya geçirilmemesi durumunun da idari eylem olduğunun kabulünün gerekeceği, yine Uyuşmazlık Mahkemesi'nin 09.04.2012 gün 2011/238 Esas-2012/63 Karar ve 2012/41 Esas-2012/77 Karar sayılı kararı ile fiili el atmanın olmadığı durumlarda idari yargı yerinin görevli bulunduğunun oybirliği ile karara bağlandığı dikkate alındığında, 6487 sayılı Yasa ile getirilen değişiklik yürürlüğe girmeden önce de idari yargı yeri görevli olup, davanın usulden reddine karar verilmesi gerekirken işin esasına girilerek hüküm kurulması doğru olmamıştır.
+Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA, temyiz peşin harçlarının istek halinde temyiz edenlere iadesine, 29.06.2015 gününde oybirliğiyle karar verildi.
