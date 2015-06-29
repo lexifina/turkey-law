@@ -1,0 +1,7 @@
+4. Hukuk Dairesi 2015/6888 E. , 2015/8748 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalılar ... ve diğerleri aleyhine 24/08/2009 gününde verilen dilekçe ile tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne dair verilen 21/11/2013 günlü kararın Yargıtay’ca incelenmesi davacı vekili ile davalılardan ... ve Adil Özdemir mirasçıları vekili tarafından istenilmekle dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dosyasının incelenmesinde; mahkeme gerekçeli kararının davalı ...'a 7201 sayılı Tebligat Kanunu 21/2. maddesine göre tebliğ edildiği anlaşılmakta ise de yapılan tebligat usul ve yasaya uygun değildir. Tebligat memuru mazbata üzerine bina görevlisinin beyanına dayanarak davalının şehir dışında Adana Devlet Hastanesi'nde yattığına dair şerh düşmüştür. Davalının hastaneden ne zaman çıkacağı belli olmayıp adresten ne kadar süre ile ayrıldığı da bilinebilir değildir. Şu halde, mahkemece usul ve yasaya uygun şekilde gerekçeli karar tebliğ işlemleri tesis edilmek ve belirtilen eksikliğin tamamlanmasını takiben temyiz süresi beklendikten sonra dosyanın temyiz incelemesi yapılmak üzere dairemize gönderilmesi gerekmektedir.
+SONUÇ: Yukarıda açıklanan şekilde işlem yapılıp, eksiklikler tamamlandıktan sonra temyiz incelemesi yapılmak üzere Yargıtay’a yeniden gönderilmesi için, dosyanın yerel mahkemeye, GERİ ÇEVRİLMESİNE 29/06/2015 gününde oybirliğiyle karar verildi.
