@@ -1,0 +1,14 @@
+12. Ceza Dairesi 2015/1020 E. , 2015/12068 K.
+
+"İçtihat Metni"Asliye Ceza Mahkemesi
+Suç : Verileri hukuka aykırı olarak verme veya ele geçirme, tehdit, hakaret
+Hüküm : 1- Verileri hukuka aykırı olarak verme veya ele geçirme
+suçundan: TCK'nın 136/1, 53/1. maddeleri gereğince mahkumiyet,
+2- Tehdit suçundan: TCK’nın 106/1-1. cümle, 53/1. maddeleri gereğince mahkumiyet,
+3- Hakaret suçundan: TCK’nın 125/2, 53/1. maddeleri gereğince mahkumiyet.
+
+Verileri hukuka aykırı olarak verme veya ele geçirme, tehdit ve hakaret suçlarından sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Gerekçeli kararın, sanığın cezaevinde tutuklu olması nedeniyle 16/01/2014 tarihinde vasisi olan annesine tebliğ edildiği, cezaevinde tutuklu olması nedeniyle karardan haberdar olmadığını ve temyiz süresini kaçırdığını belirten sanığın, 14/04/2013-10/04/2014 tarihleri arasında nolu L tipi kapalı ceza infaz kurumunda tutuklu olduğunun Ceza İnfaz Kurumu’nu 10/04/2014 tarihli yazısı ile anlaşılması karşısında; eski hale getirme talebinin, temyiz inceleme mercii Yargıtay’ın ilgili dairesi olduğundan, sanığın öğrenme üzerine vaki temyiz ve eski hale getirme isteği yerinde görülmekle, mahkemece verilen sanığın eski hale getirme isteminin kabulüne ilişkin karar hukuki değerden yoksun olmakla eski hale getirme talebinin kabulüne ilişkin ek kararın kaldırılmasına karar verilerek yapılan incelemede;
+Oluşa ve dosya kapsamına göre; sanığın, kendi adına kayıtlı 0532 246 …. nolu cep telefonundan, bir şekilde temin ettiği katılana ait 0232…. nolu ev telefonunu arayarak, TTnet yetkilisi olmadığı halde kendisini TTNet yetkilisi olarak tanıttıktan sonra, TTNet abonesi olan katılanın hediye kazandığını, hediye göndermek için kimlik, adres ve şahsi bilgilerine gereksinim duyduklarını belirterek, katılandan kişisel bilgilerini istediği, katılanın da buna inanarak, isim, soyisim ve ev adresini sanığa verdikten sonra, sanıktan kuşkulanması üzerine, sanığa, sorulara cevap vermek istemediğini ve telefonu kapatacağını söylediği, bunun üzerine sanığın, telefonda katılana hitaben "beni 30 saniye dinlemeyip telefonu kapatırsan senin a.... Koyarım yüzüne kezzap atarım " diyerek hakaret ve tehditte bulunduğu, katılanın şikayeti sonrasında telefonun sanık adına kayıtlı olduğunun tespit edilmesi üzerine sanık hakkında kamu davası açılan olayda;
+Bahse konu telefonun sanık adına kayıtlı olması ve sanığın telefonu kendisinin kullandığını beyan etmesi dikkate alındığında, mahkemece atılı suçların sabit olduğu gözetilerek mahkumiyet kararı verilmesinde bir isabetsizlik görülmemiş olup;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın, atılı suçları işlemediğine ilişkin temyiz itirazlarının reddiyle, hükmün isteme uygun olarak ONANMASINA, 29/06/2015 tarihinde oybirliğiyle karar verildi.
