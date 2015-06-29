@@ -1,0 +1,8 @@
+17. Hukuk Dairesi 2015/4141 E. , 2015/9289 K.
+
+"İçtihat Metni"Davacılar ..., ..., ..., ..., ... ile davalılar ... ve ... arasındaki dava hakkında ... 1. Asliye Hukuk Mahkemesi'nce verilen 07/03/2013 gün ve 2012/267 Esas 2013/120 Karar sayılı hükmün, Dairemizin 25/09/2014 gün ve 2013/11256-2014/12705 sayılı ilamı ile bozulmasına karar verilmiş olup, süresi içinde davalı ... vekili tarafından kararın düzeltilmesi istenilmiş olmakla, dosya incelendi, gereği düşünüldü:
+- K A R A R -
+1-Davalı vekilinin, davacılar ..., ... ve ... yönünden karar düzeltme isteminin incelenmesinde;
+6100 Sayılı HMK.nun Geçici 3/2.maddesi delaletiyle, HUMK.nun 427/5, 440/III-1. maddesinde öngörülen karar düzeltme parasal sınırı 01.01.2014 tarihinden itibaren 11.530,00 TL'ye çıkarılmıştır. Dava dilekçesinde, davacılar ..., ... ve ... için ayrı ayrı 10.000,00'er TL manevi tazminat talep edilmiş, mahkemece, davacılar için ayrı ayrı 4.000,00'er TL manevi tazminata hükmedilmiş olup hüküm anılan tarihten sonra incelenmekle davalı vekilinin adı geçen davacılar yönünden karar düzeltme dilekçesinin REDDİNE,
+2-Davalı vekilinin, davacılar ... ve ... yönünden karar düzeltme isteminin incelenmesinde;
+Dosya içeriğine, ... ilamında benimsenen gerektirici sebeplere göre 6100 Sayılı HMK.nın geçici 3. maddesinin 2.fıkrası delaletiyle 1086 Sayılı HUMK.nın 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteğinin REDDİNE, aynı Yasanın 442. maddesi uyarınca 251,00 TL para cezasının davalıdan alınarak Hazineye gelir kaydettirilmesine ve aşağıda dökümü yazılı 57,60 TL peşin harcın karar düzeltme harcına mahsubuna 29/06/2015 tarihinde oybirliğiyle karar verildi.
