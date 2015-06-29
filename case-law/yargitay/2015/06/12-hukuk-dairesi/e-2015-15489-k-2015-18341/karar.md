@@ -1,0 +1,9 @@
+12. Hukuk Dairesi 2015/15489 E. , 2015/18341 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının onanmasını mutazammın 22/01/2015 tarih, 2014/26641 Esas - 2015/1560 Karar sayılı daire ilamının müddeti içinde tashihen tetkiki alacaklı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Kambiyo senetlerine mahsus haciz yolu ile başlatılan icra takibinde örnek 10 ödeme emrinin itiraz eden borçlu şirkete Tebligat Kanunu'nun 21. maddesine göre 12.12.2013 tarihinde tebliğ edildiği, borçlunun ise 19.12.2013 tarihli başvuru dilekçesinde, ödeme emri gönderildiğini 19.12.2013 tarihinde öğrendiğini belirterek icra dairesinin yetkisine ve borca itiraz ettiği, icra mahkemesince, ödeme emri tebligatının usulsüz olduğu gerekçesiyle tebliğ tarihinin öğrenme tarihi olarak düzeltilmesine ve yetki itirazının kabulüne karar verildiği görülmektedir.
+Borçlunun itiraz dilekçesinde, tebligatın usulsüz olduğu yönünde açıkça bir şikayette bulunulmadığından icra mahkemesinin tebligatın usulsüz olup olmadığını değerlendirmesi mümkün değildir.
+O halde mahkemece, borçlunun itirazlarının süre aşımından reddi yerine tebligat işleminin usulsüz olduğu gerekçesiyle itirazın esasının incelenerek istemin kabulü isabetsiz olup, mahkeme kararının belirtilen nedenle bozulması gerekirken, Dairemizce onandığı anlaşılmakla alacaklının karar düzeltme isteminin kabulü gerekmiştir.
+SONUÇ: Alacaklının karar düzeltme isteminin kabulü ile Dairemizin 22.01.2015 tarih ve 2014/26641 E., 2015/1560 K. sayılı onama ilamının kaldırılmasına, mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366. ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), 29/06/2015 gününde oybirliğiyle karar verildi.
