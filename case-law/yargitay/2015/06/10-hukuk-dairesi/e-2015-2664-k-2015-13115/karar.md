@@ -1,0 +1,4 @@
+10. Hukuk Dairesi 2015/2664 E. , 2015/13115 K.
+
+"İçtihat Metni"... adına Av. ... ile Sosyal Güvenlik Kurumu Başkanlığı adına Av. ... arasındaki dava hakkında ... 1. İş Mahkemesi’nden verilen 27.11.2014 gün ve 2013/320 E - 2014/482 K sayılı hükmün temyiz yolu ile incelenmesi davalı tarafından istenilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Yeniden geri çevirmeye neden olunmayacak şekilde; Kurum'dan, davacının 3201 sayılı Yasa kapsamında borçlanma yapıp yapmadığı (yapmışsa dosyasının suretinin de gönderilmesi) ve Türkiye’de sigortalılık başlangıcının 01.06.1988 olarak kabul edilip edilmediği sorularak dosyaya konulduktan sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, bu eksiklikler giderilip dosya geldikten sonra temyiz itirazlarının incelenmesine, 29.06.2015 gününde oybirliğiyle karar verildi.
