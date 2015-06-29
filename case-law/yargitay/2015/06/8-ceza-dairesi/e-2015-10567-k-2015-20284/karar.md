@@ -1,0 +1,13 @@
+8. Ceza Dairesi 2015/10567 E. , 2015/20284 K.
+
+"İçtihat Metni" Banka veya kredi kartının kötüye kullanılması suçundan sanık ..'in, 5237 sayılı Türk Ceza Kanunu'nun 37/1. maddesi yollaması ile 245/1, 43/2, 62, ve 52/2. maddeleri gereğince 3 yıl 1 ay 15 gün hapis ve 2.080.00 yeni Türk lirası adli para cezası ile cezalandırılmasına dair ... Asliye Ceza Mahkemesinin 11.05.2007 tarihli ve 2006/497 esas, 2007/294 sayılı kararını kapsayan dosya incelendi.
+Hüküm fıkrasının 2. bendinin 2. paragrafında, aynı suç işleme kararının icrası kapsamında avnı suçun müştekiye karşı birden fazla işlediğinden bahisle sanık hakkında hükmolunan cezadan artırım yapılırken, 5237 sayılı Kanun'un 43/1. fıkrası yerine, 43/2. fıkrasının yazılmasının mahallinde halli mümkün maddi hata olarak kabulü ile kanun yararına bozma incelemesine konu edilmeyerek yapılan incelemede,
+Sanık hakkında 5237 sayılı Kanun'un 245/1. maddesi gereğince hükmolunan hapis cezası asgari hadden tayin olunduğu halde, hapis cezası yanında hükmolunan adli para cezasının birim gün sayısının gerekçe gösterilmeksizin alt sınırdan uzaklaşılarak 100 gün olarak tayininde isabet görülmediğinden bahisle 5271 sayılı CMK.nun 309. maddesi uyarınca anılan kararın bozulması lüzumu Yüksek Adalet Bakanlığı Ceza İşleri Genel Müdürlüğünün 18.05.2015 gün ve 32337 sayılı kanun yararına bozma istemine atfen Yargıtay Cumhuriyet Başsavcılığının 01.06.2015 gün ve ....sayılı ihbarnamesi ile dairemize tevdii kılınmakla incelendi.
+
+TÜRK MİLLETİ ADINA
+
+Gereği görüşülüp düşünüldü:
+
+Hükümlü hakkında 5237 sayılı TCK.nun 245/1 madde ve fıkrası uyarınca temel hürriyeti bağlayıcı ceza alt sınırdan tayin edilmesine karşın, hürriyeti bağlayıcı ceza yanında tayin olunan adli para cezalarının farklı gerekçe göstermeksizin alt sınırın üstünde tayini suretiyle çelişkiye neden olunması,
+
+Yasaya aykırı ve Adalet Bakanlığı'nın Kanun Yararına Bozma istemine dayalı Yargıtay Cumhuriyet Başsavcılığının ihbarname içeriği bu itibarla yerinde görüldüğünden .....Asliye Ceza Mahkemesinin 11.05.2007 gün, 2006/497 esas, 2007/294 karar sayılı kararının CMK.nun 309. maddesi uyarınca (BOZULMASINA), hükümlü ... hakkında TCK.nun 245/1 madde ve fıkrası uyarınca temel hürriyeti bağlayıcı ceza yanında hükmedilen adli para cezasına esas alınan 100 günün 5 güne, TCK.nun 43. maddesinin uygulanması sonucu hükmedilen 125 günün 6 güne, TCK.nun 62. maddesinin uygulanması sonucu hükmedilen 104 günün 5 güne, TCK.nun 52/2 maddesi uyarınca, belirlenen gün sayısının adli para cezasına çevrilmesi sonucu hükmedilen 2080 TL'nin 100 TL'ye indirilmesine, infazın bu miktarlar üzerinden yapılmasına, dosyanın Adalet Bakanlığına gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına tevdiine, 29.06.2015 gününde oybirliğiyle karar verildi.
