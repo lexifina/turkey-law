@@ -1,0 +1,10 @@
+23. Ceza Dairesi 2015/1529 E. , 2015/3023 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Nitelikli dolandırıcılık
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+Olay tarihinde sanığın, şikayetçi ...'ın arkadaşı olan ... isimli şahsın msn şifresini kırarak şikayetçiyle sohbet ettiği, şikayetçinin kredi kartına ait bilgileri kendisinden isteyerek bir arkadaşının kendisine havale yapacağını söylediği, bu şekilde sanığın internet üzerinden şikayetçinin kredi bilgilerini aldığı ve kredi kartından 1.800 TL meblağında tasarrufta bulunmak suretiyle bilişim sistemlerini araç olarak kullanmak suretiyle nitelikli dolandırıcılık suçunu işlediği iddia olunan olayda, sanığın ikrarı, şikayetçinin beyanı ve tüm dosya kapsamına göre bilişim sistemlerinin araç olarak kullanılması suretiyle nitelikli dolandırıcılık suçunun oluştuğuna yönelik kabulde bir isabetsizlik görülmemiştir.
+5237 sayılı TCK'nın 158. maddesinin 1. fıkrasının (f) bentlerinde sayılan hallerde adli para cezasının tayininde eğer suçtan elde edilen haksız menfaat miktarı belli ise; o takdirde tespit olunacak temel gün, suçtan elde olunan haksız menfaatin iki katından az olmayacak şekilde asgari bu miktara yükseltilerek belirlenecek gün sayısı üzerinden arttırma ve eksiltmeler yapıldıktan sonra ortaya çıkacak sonuç gün sayısı ile bir gün karşılığı aynı kanunun 52. maddesi uyarınca, 20-100 TL arasında takdir olunacak miktarın çarpılması neticesinde sonuç adli para cezası belirlenecektir. Bu açıklama kapsamında sonuç adli para cezasının gün karşılığı belirlenmesi gerekirken, yazılı şekilde doğrudan haksız elde olunan menfaatin iki katı esas alınmak suretiyle karar verilmesi sonuç ceza itibariyle bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA, 29.06.2015 tarihinde oybirliği ile karar verildi.
