@@ -1,0 +1,10 @@
+1. Ceza Dairesi 2015/2329 E. , 2015/4146 K.
+
+"İçtihat Metni"MAHKEMESİ : Ağır Ceza Mahkemesi
+SUÇ : Kasten öldürmeye teşebbüs, hakaret, yaralama
+
+Toplanan deliller karar yerinde incelenip, sanıklar ... ve ...'nın mağdur...'ye yönelik eylemlerinin sübutu kabul, tahrike ilişkin cezayı azaltıcı sebebin derecesi takdir kılınmış, savunmaları inandırıcı gerekçelerle değerlendirilmiş, elde edilen delillerin sanık ... hakkında mağdur ...'ye yönelik hakaret suçundan mahkumiyete yeter nitelik ve derecede bulunmadığı gerekçeleri gösterilerek mahkemece kabul ve takdir kılınmış, incelenen dosyaya göre verilen hükümlerde bozma nedeni dışında bir isabetsizlik görülmemiş olduğundan sanık ... müdafiinin bir nedene dayanmayan, sanık ... müdafiinin teşdide, haksız tahrikin derecesine, katılan ... vekilinin sanıklar hakkında haksız tahrik hükümlerinin uygulanmasının yerinde olmadığına yönelen ve yerinde görülmeyen sair temyiz itirazlarının reddiyle,
+1)Sanık ... hakkında mağdur ...'ye yönelik hakaret suçundan kurulan beraat hükmünün tebliğnamedeki düşünce gibi (ONANMASINA),
+2)Sanıklar ... ve ... hakkında mağdur...'ye yönelik kasten yaralama suçlarından kurulan mahkumiyet hükümleri yönünden yapılan incelemede;
+Oluşa ve dosya içeriğine göre, sanıkların kendilerine hakaret eden amcaları olan mağduru beş tanesi sırt bölgesinde olmak üzere toplam on bıçak darbesi ile yaraladıkları, sırt bölgesinde bulunan kesilerden bir tanesinin ise toraksa nafiz olup hemopnömotoraksa ve hayati tehlikeye neden olduğu olayda; kullanılan aletlerin niteliği, hedef alınan vücut bölgeleri, darbe sayısı ve şiddeti ile meydana gelen yaralanmaya göre sanıkların fiilleri ile açığa çıkan kasıtlarının öldürmeye yönelik olduğu ve bu nedenle kasten öldürme suçuna teşebbüsten cezalandırılmalarına karar verilmesi gerektiği gözetilmeden, suçların niteliğinde yanılgıya düşülerek yazılı şekilde kasten yaralama suçlarından hüküm kurulması,
+Bozmayı gerektirmiş olup, Cumhuriyet Savcısı ve katılan vekilinin temyiz itirazları bu nedenle yerinde görüldüğünden, hükümlerin tebliğnamedeki düşünce gibi (BOZULMASINA), 29/06/2015 gününde oybirliği ile karar verildi.
