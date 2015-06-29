@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2015/7096 E. , 2015/13141 K.
+
+"İçtihat Metni"Tebliğname No : 5 - 2015/133181
+
+Özel belgede sahtecilik ve nitelikli dolandırıcılık suçlarından sanıklar Ö.. K.. ve Erkan'ın yapılan yargılanmaları sırasında; Gaziantep 4. Ağır Ceza Mahkemesiyle Gaziantep 6. Ağır Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine ve iddianamede olayın anlatılış biçimine göre; her iki mahkemenin dava dosyaları arasında sanıkları ve suçları yönünden şahsi, hukuki ve fiili irtibat bulunduğu anlaşılmakla, davaların birlikte yürütülmesinde yarar görüldüğünden, Gaziantep 6. Ağır Ceza Mahkemesinin 2015/89 Esas sayılı dava dosyası ile Gaziantep 4. Ağır Ceza Mahkemesinin 2015/64 Esas sayılı dava dosyalarının BİRLEŞTİRİLMESİNE, Gaziantep 4. Ağır Ceza Mahkemesinin 31/03/2015 gün ve 2015/64 Esas, 2015/76 Karar sayılı BİRLEŞTİRME KARARININ KALDIRILMASINA, davanın Gaziantep 4. Ağır Ceza Mahkemesinin 2015/64 Esas sayılı dosyası üzerinden yürütülmesine, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 29/06/2015 tarihinde oybirliğiyle karar verildi.
