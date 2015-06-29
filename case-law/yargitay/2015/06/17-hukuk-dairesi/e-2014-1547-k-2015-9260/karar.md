@@ -1,0 +1,19 @@
+17. Hukuk Dairesi 2014/1547 E. , 2015/9260 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın kısmen kabulüne dair verilen hükmün süresi içinde davalı ...ş vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+
+- K A R A R -
+
+Davacı vekili, müvekkilinin ... Turizme ait otobüsle şehirler arası yolculuk yaptığı sırada meydana gelen kaza sonucunda sürekli olarak işgücü kaybına uğradığını, bu nedenle ferdi kaza sigortası kapsamında davalı tarafından sigortalanan koltukta oturan müvekilinin uğradığı 8.000,00-TL maddi zararın olay tarihinden itibaren işleyecek ticari faiziyle birlikte davalıdan tahsilini talep etmiştir.
+Davacı vekili, ıslah dilekçesi ile talebini 150.000,00 TL'ye yükseltmiştir.
+Davalı ...'a usulüne uygun dava dilekçesi tebliğ edilmiş olmasına rağmen davaya cevap vermemiştir.
+Mahkemece, toplanan deliller ve benimsenen bilirkişi raporuna göre, davanın kısmen kabulü ile 100.299,03-TL'nin dava tarihinden itibaren işleyecek reeskont faiz ile birlikte davalıdan alınarak davacıya verilmesine,karar verilmiş;hüküm, davalı ... vekili tarafından temyiz edilmiştir.
+1)Dosya içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre, davalı vekilinin aşağıdaki bendin kapsamı dışında kalan sair temyiz itirazlarının reddi gerekmiştir.
+2-Dava, trafik kazasından doğan iş göremezlik tazminatı istemine ilişkindir.
+Davacı taraf, trafik kazası sonucu yaralanması nedeni ile daimi maluliyete uğradığını ileri sürmüş, mahkemece Adli Tıp uzman raporunda Sosyal ... Sağlık İşlemleri Tüzüğü Hükümleri dikkate alınarak belirtilen % 30,2 sürekli çalışma gücü kaybına göre tazminat hesabı yapılan bilirkişi raporu hükme esas alınarak belirlenen maddi tazminata hükmedilmiştir.
+“Cismani Zarar Halinde Lazım Gelen Zarar ve Ziyan” başlığı altında düzenlenen Borçlar Kanunu'nun 46. maddesinde, bedensel zarara uğranılması nedeni ile talep edilebilecek zarar türleri belirtilmekte olup çalışma gücü kaybı da bu zarar türleri arasında yer almaktadır. Haksız fiil sonucu çalışma gücü kaybının olduğu iddiası ve buna yönelik bir talebinin bulunması halinde, zararın kapsamının belirlenmesi açısından maluliyetin varlığı ve oranının belirlenmesi gerekmektedir. Sözkonusu belirlemenin ise Adli Tıp Kurumu İhtisas Dairesi veya Üniversite Hastanelerinin Adli Tıp Anabilim Dalı bölümleri gibi kuruluşların çalışma gücü kaybı olduğu iddia edilen kişide bulunan şikayetler dikkate alınarak oluşturulacak uzman doktor heyetinden, haksız fiilin gerçekleştiği tarihte yürürlükte olan Çalışma Gücü ve Meslekte Kazanma Gücü Kaybı Oranı Tespit İşlemleri Yönetmeliği hükümleri dikkate alınarak yapılması gerekmektedir.
+Somut olayda davacının yaralanmasına neden olan kazaya bağlı maluliyetine ilişkin olarak dosyada 18.03.2010 tarihli ... Eğitim ve Araştırma Hastanesi sağlık kurul raporu ve adli tıp uzmanından alınan rapor bulunmakta ise de, maluliyet oranı kaza tarihine göre yürürlükte bulunan Çalışma Gücü ve Meslekte Kazanma Gücü Kaybı Oranı Tespit İşlemleri Yönetmeliği hükümleri dikkate alınarak belirlenmemiş olup yukarıda yapılan açıklamalar dikkate alınarak davacının çalışma gücü kaybı oranının belirlenmesi gerekirken eksik araştırma ve inceleme ile yazılı olduğu şekilde karar verilmiş olması doğru görülmemiştir.
+SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle davalı ... vekilinin sair temyiz itirazlarının reddine, (2) numaralı bentte açıklanan nedenlerle davalı ... vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA, peşin alınan harcın istek halinde temyiz eden davalı ...'ne geri verilmesine 29/06/2015 gününde oybirliğiyle karar verildi.
