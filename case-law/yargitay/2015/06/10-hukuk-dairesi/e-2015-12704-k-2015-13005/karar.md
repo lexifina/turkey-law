@@ -1,0 +1,4 @@
+10. Hukuk Dairesi 2015/12704 E. , 2015/13005 K.
+
+"İçtihat Metni"Davacı ... adına Av. ... ile davalılar Sosyal Güvenlik Kurumu Başkanlığı adına Av. ... ve ... arasındaki dava hakkında, ... Asliye Hukuk Mahkemesi (İş Mahkemesi Sıfatıyla) tarafından verilen 13.03.2015 gün ve 2013/547 Esas, 2015/118 Karar sayılı hükmün temyizen incelenmesi davalı Kurum vekili tarafından istenilmesi üzerine, dosya incelendi gereği konuşulup düşünüldü.
+Davacının 15.10.1988 tarihli işe giriş bildirgesinin Kuruma intikal edip etmediği ve işe giriş bildirgesinde davacıya verilmiş olan 15826868 sigorta sicil numarasının hangi yıla ait serilerden olduğu Kurumdan sorularak celp edilecek evrakın, iş bu dosyaya eklendikten sonra gönderilmek üzere, dosyanın mahalline GERİ ÇEVRİLMESİNE, 29.06.2015 gününde oybirliğiyle karar verildi.
