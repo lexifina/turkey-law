@@ -1,0 +1,6 @@
+16. Hukuk Dairesi 2015/4503 E. , 2015/9333 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+DAVA TÜRÜ : KADASTRO
+
+Orman İdaresi, çekişmeli 2347 ada 1 parsel sayılı taşınmazın orman olarak tapuya tescili istemi ile davaya katılmış olduğuna ve mahkemece de çekişmeli taşınmazın bir bölümünün orman vasfı ile tapuya tesciline karar verilmiş olduğuna göre; 2797 sayılı Yargıtay Kanunu'nun Geçici 14. maddesi ve Yargıtay Birinci Başkanlık Kurulu'nun 2015/8 sayılı iş bölümü kararı uyarınca temyiz inceleme görevinin Yargıtay 20. Hukuk Dairesine ait bulunması nedeniyle görevli Dairenin belirlenmesi bakımından dosyanın, 6644 sayılı Kanunla değişik 2797 sayılı Yargıtay Kanunu'nun 60/2. maddesi uyarınca Hukuk İş Bölümü İnceleme Kurulu'na GÖNDERİLMESİNE, 29.06.2015 gününde oybirliğiyle karar verildi.
