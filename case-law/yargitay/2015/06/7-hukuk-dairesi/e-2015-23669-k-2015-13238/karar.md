@@ -1,0 +1,7 @@
+7. Hukuk Dairesi 2015/23669 E. , 2015/13238 K.
+
+"İçtihat Metni"Mahkemesi : İş Mahkemesi(Müstemir Yetkili)
+Dava Türü : Yetki Belgesinin Hükümsüzlüğünün Tespiti
+
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davacı vekili tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Dosyadaki yazılara, kararın dayandığı delillerle kanuni gerektirici sebeplere ve özellikle davacı vekilinin davayı, olumlu yetki tespitine itiraz davasında verilen kesinleşmiş kararın tebliğinden itibaren 6 iş günlük süre geçtikten sonra bakanlıkça düzenlenerek verilen yetki belgesinin hükümsüzlüğünün tespiti istemli olarak açtığı davayı, 18.02.2015 tarihli ıslah dilekçesi ile davanın dayandığı maddi ve hukuki vakıaları tamamen değiştirerek toplu iş sözleşmesi görüşmelerinin uyuşmazlık ile sonuçlanması üzerine verilen grev kararının uygulanmaması nedeni ile 6356 sayılı Yasa'nın 60/4. maddesine göre yetki belgesinin hükümsüz kaldığının tespiti şeklinde ıslah etmiş ise de, davacı vekilinin ıslah dilekçesini harçlandırmadığı anlaşıldığından, mahkemenin davada ileri sürülen iddialara göre yaptığı değerlendirmenin ve verdiği kararın sonucu itibari ile doğru olduğunun anlaşılmasına göre davacı vekilinin temyiz itirazlarının reddi ile hükmün ilave bu gerekçe ise ONANMASINA,davacıdan temyiz harcı peşin alındığından yeniden alınmasına yer olmadığına, 29/06/2015 gününde oybirliğiyle karar verildi.
