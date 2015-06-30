@@ -1,0 +1,4 @@
+10. Hukuk Dairesi 2015/11089 E. , 2015/13219 K.
+
+"İçtihat Metni"... adına Av. ... ile 1-...adına Av. ... 2-... adına Av. ... aralarındaki dava hakkında .... İş Mahkemesinden verilen 27.02.2015 günlü ve 2013/259-2015/97 sayılı hükmün, temyizen incelenmesi davalı Kurum avukatınca istenilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Mahkemece, temyiz hracının tamamlanması için çıkarılan 09.04.2015 tarihli muhtıraya rağmen davalının harcı ikmal etmemesi nedeniyle davalının temyiz talebinin reddine ilişkin ek kararın tebliğ edilmediği anlaşılmakla; temyizin reddine ilişkin ek kararın davalı vekiline tebliği ile buna ilişkin tebliğ belgelerinin dosyasına konulması, temyiz süresi geçtikten ve gerektiğinde Hukuk Usulü Muhakemeleri Kanunu'nun 432. maddesindeki prosedür işletildikten sonra gönderilmek üzere dosanın mahalline GERİ ÇEVRİLMESİNE, 30.06.2015 gününde oybirliğiyle karar verildi.
