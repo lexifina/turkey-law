@@ -1,0 +1,5 @@
+22. Hukuk Dairesi 2015/16320 E. , 2015/22785 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Dairemizce daha önce davacının, davalı asıl işveren iş yerindeki 1998-2000 tarihleri arasındaki çalışma süresi boyunca sigortalı hizmet cetvelinde kaydı bulunan iş yerlerinin hangi şirketlere ait olduğu, bu şirketlerin davalı Belediyeden ihale ile iş alıp almadığının tespiti ile; iş almış iseler ilgili dönem hizmet alım sözleşmelerinin incelenmesine ihtiyaç duyulduğundan, getirtilip eklendikten sonra gönderilmesi için dosya geri çevrilmiş olup; mahkemece geri çevirme gereklerinin tam olarak yerine getirilmediği ve çalışma kaydı bildiren şirketlerin davalı Belediyeden ihale ile iş alıp almadıkları tespit edilmeden dosyanın Dairemize gönderildiği anlaşıldığından; bu defa ihmali bulunanlar hakkında kanuni işlem uygulanmasının gündeme geleceği de dikkate alınarak, kayden işveren olan şirketlerin davalıdan ihale ile iş alıp almadığının belirlenmesi ve iş almışlarsa ilgili dönem hizmet alım sözleşmelerinin gönderilmesi için dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 30.06.2015 gününde oybirliğiyle karar verildi.
