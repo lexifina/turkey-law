@@ -1,0 +1,13 @@
+10. Hukuk Dairesi 2014/10720 E. , 2015/13252 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Hukuk (İş) Mahkemesi
+Dava, trafik kazasında vefat eden sigortalının hak sahibine bağlanan aylıklar ile yapılan diğer ödemeden oluşan 27.597,49 TL Kurum zararının şimdilik 6.899,37 TL'sinin, 1479 sayılı Kanunun 63. maddesince tazmini istemine ilişkindir.
+
+Mahkemece, 13.02.2014 tarihli ilamında belirtildiği üzere, davanın 1.379,87 TL yönünden kısmen kabulüne, fazlaya dair talebin reddine karar vermiştir.
+Hükmü, davacı Kurum ve davalılardan ... ve ... avukatlarının temyiz etmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kâğıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+1- 21.07.2004 gün ve 25529 sayılı Resmi Gazete’de yayımlanarak, öngördüğü istisnalar dışındaki hükümleri yayım tarihinde yürürlüğe giren, 14.07.2004 tarih ve 5219 sayılı “Çeşitli Kanunlarda Değişiklik Yapılmasına Dair Kanun” ve ayrıca 5236 sayılı Kanun; katsayı artışı da uygulanmak suretiyle bu kanunların yürürlük tarihinden sonra yerel mahkemelerce verilen hükümler yönünden 2014 Yılı için 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu’nun 427. maddesindeki (6100 sayılı Hukuk Muhakemeleri Kanununun Geçici 3. maddesinde yer alan 1086 sayılı Kanunun temyizi ilişkin hükümlerinin uygulanmasının gerektiğine ilişkin düzenleme gereğince)temyiz (kesinlik) sınırını 1.890 TL. olarak değiştirmiştir.
+Alacağın bir kısmının dava edilmiş olması halinde temyiz (kesinlik) sınırının belirlenmesinde alacağın tamamının gözetilmesi; tamamı dava edilen bir alacağın kısmen kabulünde ise, temyiz (kesinlik) sınırının belirlenmesinde, kabul ve reddedilen miktarların esas alınması, HUMK'nun 427. maddesi hükmü gereğidir.
+Somut olayda, yerel mahkemece hüküm altına alınan alacak miktarı, yukarıda değinilen temyiz (kesinlik) sınırının altında bulunduğundan, anılan karara karşı davalılar ... ve ... avukatının temyiz yoluna başvurması, hükmolunan miktar itibariyle mümkün değildir.
+Hal böyle olunca, davalılar ... ve ... avukatının temyiz dilekçesinin miktar itibariyle kesinliği nedeniyle REDDİNE;
+2- Davacı Kurum avukatının temyiz itirazlarının incelenmesine gelince;
+Dosyadaki yazılara, hükmün Dairemizce de benimsenmiş bulunan yasal ve hukuksal gerekçeleriyle dayanağı maddi delillere ve özellikle bu delillerin takdirinde bir isabetsizlik görülmemesine göre, yerinde bulunmayan bütün temyiz itirazlarının reddiyle usûl ve kanuna uygun olan hükmün ONANMASINA, aşağıda yazılı temyiz harcının davalılar ... ve ...'dan alınmasına, 30.06.2016 gününde oybirliğiyle karar verildi.
