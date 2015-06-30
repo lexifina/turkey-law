@@ -1,0 +1,8 @@
+16. Hukuk Dairesi 2015/7007 E. , 2015/9440 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ : KULLANIM KADASTROSU
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kullanım kadastrosu sırasında ... Mahallesi çalışma alanında bulunan 2484 ada 29 parsel sayılı 185,38 metrekare yüzölçümündeki taşınmaz, beyanlar hanesine 6831 sayılı Yasa'nın 2/B maddesi gereğince orman sınırları dışına çıkarıldığı ve üzerindeki kargir bina ile birlikte 1995 yılından beri ...'nin fiili kullanımında olduğu şerhi yazılarak bahçe niteliğiyle adına tespit ve tescil edilmiştir. Davacı ..., taşınmaz üzerindeki binanın zemin katının kendisine ait olduğu iddiasıyla taşınmazın 1/4 payı üzerinde adına zilyetlik şerhi verilmesi istemi ile dava açmıştır. Mahkemece yapılan yargılama sonunda davanın kabulüne ve çekişmeli taşınmazın beyanlar hanesinde kullanıcı olarak adı geçen davalı ...'nin zilyetliği toplam 46 pay olarak kabul edilerek 10/46 payının iptaline, bahçe niteliğindeki taşınmazın ve üzerindeki 4 katlı binanın zemin kat dairesine tekabül eden 10/46 payının davacı ...'nün fiili kullanımında olduğunun beyanlar hanesine şerhine karar verilmiş; hüküm, davalı ... vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, temyiz karar harcının temyiz edenden alınmasına, 30.06.2015 gününde oybirliği ile karar verildi.
