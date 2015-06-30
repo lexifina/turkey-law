@@ -1,0 +1,6 @@
+10. Hukuk Dairesi 2015/1933 E. , 2015/13186 K.
+
+"İçtihat Metni"... adına Av. ... ile Sosyal Güvenlik Kurumu Başkanlığı adına Av. ... aralarındaki dava hakkında ... İş Mahkemesi’nce verilen 09.05.2013 tarih ve 2011/238-2013/183 sayılı hükmün temyizen incelenmesi davalı Kurum vekili tarafından istenilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Önceki geri çevirme kararımızla, Davalı Kuruma müzekkere yazılarak 30.11.1994 tarihli... adına yapıldığı belirtilen tevkifata ilişkin bilgilerin ve tevkifat bedelinin Kuruma intikal edip etmediğinin davalı Kurumdan sorularak gerekli belgeler celbedilip eklendikten sonra gönderilmesi istenmişse de, 26.07.1999 tarih ve 2.609, 600 Tevkifat tutarı bedelli tevkifata ilişkin bilgilerin gönderildiği anlaşılmakta olup,
+1) 30.11.1994 tarihli, ... adına yapıldığı belirtilen 59,500 TL tutarlı, 27 sıra nolu tevkifata ilişkin bilgilerin, tevkifat listesinin ve tevkifatın Kuruma intikal edip etmediğinin davalı Kurumdan sorularak cevabi yazı ve ekleri eklendikten sonra gönderilmek üzere,
+2)Nüfus Müdürlüğüne müzekkere yazılarak ana, baba adı ve doğum tarihi belirtilmeksizin ...ve ... adına bulunan kayıtların gönderilmesi temin edilerek cevabi yazı eklendikten sonra gönderilmek üzere, dosyanın mahalline GERİ ÇEVRİLMESİNE, 30.06.2015 gününde oybirliğiyle karar verildi.
