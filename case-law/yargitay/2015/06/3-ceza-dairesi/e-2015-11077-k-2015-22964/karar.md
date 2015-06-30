@@ -1,0 +1,10 @@
+3. Ceza Dairesi 2015/11077 E. , 2015/22964 K.
+
+"İçtihat Metni"Tebliğname No : 3 - 2014/343538
+MAHKEMESİ : Turhal 2. Asliye Ceza Mahkemesi(Turhal (Kapatılan) Sulh Ceza Mahkemesi
+TARİHİ : 18/07/2014
+NUMARASI : 2013/45 (E) - 2014/82 (K)
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü;
+28.06.2014 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 6545 sayılı Türk Ceza Kanunu ile Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanunun 84. maddesi ile 5320 sayılı Kanuna eklenen geçici 6. maddenin 1. fıkrasında "Bu maddenin yürürlüğe girdiği tarihte sulh ceza mahkemeleri kaldırılmıştır." ifadesinin bulunmasına, aynı Kanunun 104. maddesine göre kanunun yayımlandığı tarihte yürürlüğe gireceğinin belirtilmesine, kanunun geçici 6. maddesinin 7. fıkrasında "sulh ceza hakimlikleri faaliyete geçirilinceye kadar, sulh ceza mahkemelerinin görev alanına giren her türlü kararı vermeye kaldırılan Sulh ceza mahkemeleri yetkilidir." şeklindeki madde ile sulh ceza mahkemelerinin görevlerinin ne zamana kadar süreceğinin açıklanmasına, bu kanun hükümleri uyarınca Hakimler ve Savcılar Yüksek Kurulu 1. Dairesi tarafından 16.07.2014 tarih ve 1642 sayılı Karar ile Turhal ilçesinde Sulh Ceza Hakimliğinin faaliyete geçirilmesine dair karar alınarak kurulun internet sitesinden duyurulmak suretiyle karar tarihi itibariyle Sulh Ceza Mahkemelerinin kaldırılmış bulunmasına göre, HSYK'nin anılan kararı ile faaliyeti sona erdirildiği halde Sulh Ceza Mahkemesi olarak yargılamaya devam olunarak dosyanın hüküm ile karara bağlanmak suretiyle sonuçlandırılamayacağı, mahkemenin buna dair 18.07.2014 tarih, 2013/228 Esas, 2014/621 Karar sayılı kararının HUKUKEN YOK HÜKMÜNDE olduğu kabul edilerek, 6545 sayılı Yasanın geçici 6. maddesinin 7. fıkrasında öngörülen biçimde kaldırılan mahkemeye ait dava dosyanın ilgili asliye ceza mahkemesine devri sağlanarak, yargılamaya hüküm öncesi aşamadan devam olunarak bir karar verilmek üzere dosyanın mahalli mahkemesine gönderilmesi için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 30.06.2015 gününde oybirliğiyle karar verildi.
