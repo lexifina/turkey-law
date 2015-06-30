@@ -1,0 +1,12 @@
+12. Hukuk Dairesi 2015/15729 E. , 2015/18587 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki alacaklı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+Menkul rehninin paraya çevrilmesi yoluyla takipte borçlular rehin açığı belgesine dayalı olarak yapılan hacizlerin kaldırılmasını talep etmişler, mahkemece rehin açığı belgesine dayalı olarak sadece genel haciz yoluyla takip yapılabileceği oysa takibin ilamlı takip olarak başlatıldığı gerekçesiyle kabul kararı verilmiştir.
+İİK'nun 152/1. maddesi uyarınca rehin, satış isteyenin alacağına derece itibariyle rüçhanı olan diğer rehinli alacakların tutarından fazla bir bedelle alıcı çıkmamasından dolayı satılamazsa veya satılıp da tutarı takip olunan alacağa yetmezse, alacaklıya bütün veya geri kalan alacağı için bir belge verilir.
+Yine 152/3. madde uyarınca alacaklı, satış yapılmamışsa artırma gününden,satış yapılması halinde satışın kesinleşmesi tarihinden itibaren bir sene içinde haciz yolu ile takip talebinde bulunursa yeniden icra veya ödeme emri tebliğine lüzum yoktur.
+Somut olayda 21.08.2014 tarihinde borçlular hakkında menkul rehninin paraya çevrilmesi yoluyla takip başlatılmış olup, devam eden aşamalarda alacaklıya rehin açığı belgesi verilmiş ve alacaklı da bu belgeye dayalaı olarak bir kısım borçlular hakkında haciz talebinde bulunmuştur.
+İİK'nun 152/3. maddesi gereğince rehin açığı belgesinin ayrı takip konusu yapılması gerekip, rehin açığı belgesine dayalı olarak, menkul rehninin paraya çevrilmesi yoluyla takibe devam edilip haciz işlemi yapılması mümkün değildir.
+O halde mahkemece şikayetin bu sebeple kabulü gerekirken yazılı gerekçeyle kabulü doğru değil ise de sonuçta şikayet kabul edildiğinden sonucu doğru mahkeme kararının onanması yoluna giidlmiştir.
+SONUÇ: Alacaklının temyiz itirazlarının reddi ile sonucu doğru mahkeme kararının yukarıda yazılı nedenlerle İİK.'nun 366. ve HUMK.nun 438. maddeleri uyarınca (ONANMASINA), alınması gereken 27,70 TL temyiz harcından, evvelce alınan harç varsa mahsubu ile eksik harcın temyiz edenden tahsiline, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 30.06.2015 gününde oybirliğiyle karar verildi.
