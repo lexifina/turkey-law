@@ -1,0 +1,13 @@
+6. Ceza Dairesi 2013/11664 E. , 2015/42326 K.
+
+"İçtihat Metni"Ağır Ceza Mahkemesi
+SUÇ : Yağma, kişiyi hürriyetinden yoksun kılma
+HÜKÜM : TCK'nın 73/4. maddesi uyarınca Düşme
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya görüşüldü:
+
+Bir ceza davasının konusu, fertlerin hayatlarından alınan belli bir kesitin ceza hukuku ve ceza yargılaması hukuku bakımından değerlendirilmesidir. Ayrıca iddianamede belirtilen maddi vakıalar karışımı ile sınırlandırılan insan davranışlarıdır. Ancak kesin hükmün önleme etkisinde fiilin aynılığı unsuruna başvurmak gerekir. Fiilin aynı olduğu durumlarda da davanın kapsamına girilerek bu konuda yargılamanın yapılıp, hüküm vermek gerektiği sonucuna varılmalıdır. Bu fiiller sonradan ayrı bir davanın konusu da olmamalıdır. Ceza yargılamasında her uyuşmazlık için ayrı bir yargılama yapılması temel ilkedir. Ancak bağlantılı uyuşmazlıklar bakımından yasaların bu kuraldan ayrıldığı görülmektedir. Bağlantının varlığı halinde yargılamanın birleştirilmesi, bekletici sorun veya nisbi yargılama kavramları ortaya çıkar. Birleştirme için uyuşmazlıklar arasında bağlantı olmalıdır. Sanıklar hakkında aynı suçlardan açılmış olan davaların aralarında bağlantı olup, birleştirmenin faydalı olması halinde birleştirilip yargılamanın yapılması asıldır. Birleştirmede fayda ve olanak koşulları yargıca bırakıldığından birleştirmede ihtiyarilikten bahsedilmekte ise de yargılamanın tümü bakımından faydalı olacağı durumda davaların birleştirilmesi yoluna gidilmelidir. Kaldı ki dava konuları aynı veya eylemin başlangıç ve bitiş süreçlerindeki suç örgüsünün tümünün birlikte ortaya çıktığı durumlarda birleştirmenin zaruret olduğu düşünülmelidir.
+Hal böyle olunca;
+Yakınan .....’ın aşamalarda alınan ifadeleri, sanıkların savunmaları ve tüm dosya kapsamı bir arada değerlendirildiğinde; sanıklar ... ve ..... ile fikir ve eylem birliği içerisinde hareket edip yağma suçuna iştirak ettiği iddia olunan ... hakkında yürütülen soruşturma evrakı ile hakkında dava açılmış ise dosyası getirtilip, mümkünse temyize konu dosya ile birleştirilmesi, mümkün değilse dosya içerinde bu olaylarla ilgili delillerin neler olduğu irdelenip, gereğinde onaylı örneğinin dosyaya konulmasından ve olaya ilişkin tüm deliller toplandıktan sonra, sanıkların hukuki durumunun tayin ve takdiri gerektiği dikkate alınmadan eksik inceleme ile yazılı biçimde hüküm kurulması,
+
+Bozmayı gerektirmiş, o yer Cumhuriyet Savcısının temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün açıklanan nedenle tebliğnameye uygun olarak BOZULMASINA, 30.06.2015 tarihinde oybirliğiyle karar verildi.
