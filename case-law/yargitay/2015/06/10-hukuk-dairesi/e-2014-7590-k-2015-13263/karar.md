@@ -1,0 +1,4 @@
+10. Hukuk Dairesi 2014/7590 E. , 2015/13263 K.
+
+"İçtihat Metni"... Başkanlığı adına Av. ... ile 1-...A.Ş. adına Av. ... 2-... adına Av. ... aralarındaki dava hakkında ... 1. İş Mahkemesi'nden verilen 20.01.2014 günlü ve 2005/178-2014/10 sayılı hükmün, davacı ve davalılardan ... A.Ş. avukatları tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Davalı ... vekili ...'a gerekçeli kararın tebliğine ilişkin belge dosya içinde bulunmamaktadır. Tebligat parçası dönmüşse dosya içine konularak, tebligat yapılmamışsa gerekçeli karar yöntemince tebliğ edilerek temyiz süresinin geçirilmesi beklenildikten sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, bu eksiklik giderilip dosya geldikten sonra temyiz itirazlarının incelenmesine, 30.06.2015 gününde oybirliğiyle karar verildi.
