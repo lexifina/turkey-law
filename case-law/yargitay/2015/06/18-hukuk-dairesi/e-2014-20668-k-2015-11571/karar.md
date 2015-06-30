@@ -1,0 +1,9 @@
+(Kapatılan) 18. Hukuk Dairesi 2014/20668 E. , 2015/11571 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Davanamede derneğin feshine karar verilmesi talep edilmiştir. Mahkemece talebin kabulüne karar verilmiş, hüküm davalı vekili tarafından temyiz edilmiştir.
+
+Y A R G I T A Y K A R A R I
+
+Davalı derneğe ait tüzük, 2011 yılı ve sonrasına ait yönetim kurulu karar defteri ile 2011 yılı ve sonrasında yapılan genel kurul toplantı tutanaklarının davalı dernekten istenerek bu dosya içerisine konulmasından sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 30.06.2015 gününde oybirliğiyle karar verildi.
