@@ -1,0 +1,9 @@
+16. Ceza Dairesi 2015/4174 E. , 2015/2208 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Başkasına ait kimlik veya kimlik bilgilerini kullanma
+Hüküm : TCK'nın 268/1. maddesi delaletiyle 267/1, 62, 53. maddeleri uyarınca mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+Cumhuriyet Başsavcılığınca yürütülen farklı bir soruşturmada yaptırılan parmak izi incelemesi sonucunda Çorlu İlçesinde ... ismiyle suç kaydı bulunduğu tespit edilen sanık hakkında gerçek ismini gizleyerek adını ... olarak bildirme eyleminden dolayı evrakın gönderildiği Cumhuriyet Başsavcılığınca verilen yetkisizlik kararı üzerine soruşturma yürüten Gaziosmanpaşa Cumhuriyet Başsavcılığınca kamu davası açılıp, Asliye Ceza Mahkemesince incelemeye konu hüküm verilmiş ise de, sanığın hükme konu eylemi nedeniyle soruşturmanın yetkisizlik kararı öncesinde re'sen Gaziosmanpaşa Cumhuriyet Başsavcılığınca yapıldığı ve dosya içerisinde bulunan Asliye Ceza Mahkemesinin 03.05.2010 gün ve 2009/80-2010/422 sayılı kesinleşen ilamına konu kararın verildiğinin anlaşılması karşısında, Ceza yargılamasının amacı somut gerçeğin hiçbir duraksamaya ve kuşkuya yer bırakmayacak biçimde saptanması olduğundan , inceleme konusu olay ile ilgili olarak, Asliye Ceza Mahkemesinin 03.05.2010 gün ve 2009/80-2010/422 sayılı kesinleşen ilamına konu dosyası getirtilip, davaların içerik ve tarafları ile sanığın suça konu beyanı üzerine düzenlenen belgelerin aynı olup olmadığı saptanmadan eksik incelemeyle yazılı biçimde hüküm kurulması,
+Kanuna aykırı, sanığın temyiz istemi bu bakımdan yerinde görülmüş olduğundan, hükmün ceza miktarı bakımından kazanılmış hak saklı kalmak kaydıyla 5320 sayılı Kanunun 8/1. maddesi aracılığıyla 1412 sayılı CMUK'nın 321 ve 326. maddeleri uyarınca BOZULMASINA, 30.06.2015 tarihinde oybirliğiyle karar verildi.
