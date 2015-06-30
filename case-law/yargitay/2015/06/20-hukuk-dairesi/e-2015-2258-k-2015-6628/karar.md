@@ -1,0 +1,12 @@
+20. Hukuk Dairesi 2015/2258 E. , 2015/6628 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Vesayet hukukuna ilişkin olarak yapılan yargılamada .... Sulh Hukuk ve ... 1. Sulh Hukuk Mahkemelerince ayrı ayrı yetkisizlik kararı verilmesi nedeni ile yargı yerinin belirlenmesi için gönderilen dosya içindeki tüm belgeler incelendi, gereği düşünüldü:
+
+K A R A R
+
+Dosya kapsamından, ... 1. Sulh Hukuk Mahkemesinin verdiği 20.01.2015 gün ve 2014/882 E. - 2015/44 K. sayılı kararın taraflara tebliğ edilip kesinleşme şerhi verilmeden gönderildiği anlaşılmaktadır.
+6100 sayılı HMK’nın 22/2. maddesinde "İki mahkemenin aynı dava hakkında göreve veya yetkiye ilişkin olarak verdikleri kararlar kanun yoluna başvurulmaksızın kesinleştiği takdirde, görevli veya yetkili mahkeme, ilgisine göre bölge adliye mahkemesince veya Yargıtayca belirlenir." hükmüne yer verilmiştir.
+Yargı yeri belirlenebilmesi için, her iki kararın da temyiz edilmeksizin kesinleşmiş olması gerektiğinden öncelikle, anılan yetkisizlik kararının mahkemesince taraflara tebliği sağlanmalı, temyiz edilmesi halinde dosyanın Yargıtay ilgili hukuk dairesine, temyiz edilmeden kesinleşmesi halinde kesinleşme şerhi verildikten sonra yargı yeri belirlenmesi için Daireye gönderilmesi gerekmektedir.
+SONUÇ: Bu aşamada yargı yeri belirleme koşulları bulunmayan dosyanın mahalline GERİ ÇEVRİLMESİNE 30/06/2015 gününde oy birliğiyle karar verildi.
