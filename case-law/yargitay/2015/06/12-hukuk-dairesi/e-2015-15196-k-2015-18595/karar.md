@@ -1,0 +1,12 @@
+12. Hukuk Dairesi 2015/15196 E. , 2015/18595 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki borçlu tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+1-Karar başlığında şikayetçi ...'un adının yazılmaması mahallinde düzeltilmesi mümkün olduğundan bozma nedeni yapılmamıştır.
+2-Borçlu ....'nin temyiz itirazlarının incelenmesinde;
+Tarafların iddia ve savunmalarına, dosya içeriğindeki bilgi ve belgelere ve kararın gerekçesine göre borçlunun temyiz itirazlarının REDDİNE;
+3-Şikayetçi ..., dayanak kredide müşterek borçlu-müteselsil kefil sıfatına sahip olup takibin tarafı değildir, ayrıca şikayetçi, tapudaki ilgili sıfatına da sahip değildir.
+O halde, mahkemece adı geçen ... yönünden şikayetin aktif husumet yokluğundan reddi gerekirken işin esasının incelenmesi doğru değil ise de sonuçta istemin reddine karar verildiğinden bu husus bozma nedeni yapılmamıştır.
+Ancak, İİK'nun 134. maddesinin ikinci fıkrasının son cümlesine göre işin esasına girilmeden ihalenin feshi talebinin reddi halinde şikayetçi aleyhine para cezasına hükmedilemeyeceği öngörülmektedir. Bu durumda şikayetçilerin ihalenin feshi istemi aktif husumet yokluğu nedeniyle ve işin esasına girilmeden reddedileceğinden aleyhlerine ihale bedelinin %10’u oranında para cezasına hükmedilmesi isabetsiz olup, mahkeme kararının bu nedenle bozulması gerekmekle beraber anılan yanlışlığın giderilmesi yeniden yargılama yapılmasını zorunlu kılmadığından karar düzeltilerek onanması yoluna gidilmiştir.
+SONUÇ: Şikayetçi ...'un temyiz itirazlarının kısmen kabulü ile ... İcra Mahkemesi’nin 03.03.3015 tarih ve 2014/651 E., 2015/54 K.sayılı kararının hüküm bölümünün para cezası ile ilgili 2. maddesinin tümünün silinerek karar metninden çıkartılmasına, onun yerine " İİK 134/2 Maddesi gereğince ihale bedelinin %10 tutarında para cezasının şikayet eden ....'den tahsiline, hazineye irad kaydına" cümlesinin eklenmesine, kararın düzeltilmiş bu şekliyle İİK.nun 366. ve HUMK’nun 438. maddeleri uyarınca (ONANMASINA), mahkeme kararı düzeltilerek onandığından harç alınmasına yer olmadığına, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 30.06.2015 gününde oybirliğiyle karar verildi.
