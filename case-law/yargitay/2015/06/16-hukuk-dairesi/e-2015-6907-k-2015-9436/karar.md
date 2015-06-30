@@ -1,0 +1,8 @@
+16. Hukuk Dairesi 2015/6907 E. , 2015/9436 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+DAVA TÜRÜ : KULLANIM KADASTROSU
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kullanım kadastrosu sırasında ... Mahallesi çalışma alanında bulunan 8346 ada 19 parsel sayılı 400,00 metrekare yüzölçümündeki taşınmaz, beyanlar hanesine 6831 sayılı Yasa'nın 2/B maddesi gereğince orman sınırları dışına çıkarıldığı ve krokisinde (A) harfi ile gösterilen temyize konu 72,00 metrekarelik bölümün ...'nın kullanımında olduğu şerhi yazılarak arsa niteliğiyle ... adına tespit edilmiştir. Davacı ..., krokisinde (A) harfi ile gösterilen bölümün bir kısmının kendi kullanımında bulunduğu iddiasıyla adına zilyetlik şerhi verilmesi istemi ile dava açmıştır. Mahkemece yapılan yargılama sonunda davanın kısmen kabulüne ve dava konusu taşınmazın krokisinde (A) harfi ile gösterilen bölümünün fen bilirkişi raporunda (A1) olarak gösterilen 54,00 metrekarelik kısmının davacı ...'ın kullanımında olan (B) bölümüne eklenmek suretiyle davacının kullanımında olduğunun şerhine, geriye kalan ve (A2) olarak gösterilen 18,00 metrekarelik bölümün tespit gibi tesciline karar verilmiş; hüküm, davalı ... vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, temyiz karar harcı peşin yatırıldığından harç alınmasına yer olmadığına, 30.06.2015 gününde oybirliği ile karar verildi.
