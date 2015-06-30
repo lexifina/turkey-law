@@ -1,0 +1,11 @@
+10. Hukuk Dairesi 2015/11081 E. , 2015/13159 K.
+
+"İçtihat Metni"Mahkemesi :İş Mahkemesi
+Dava, davacının sigortalılık başlangıç tarihinin 01.02.1983 tarihi olduğunun tespiti istemine ilişkindir.
+
+Mahkemece, ilâmında belirtildiği şekilde davanın reddine karar verilmiştir.
+Hükmün, davacı vekili tarafından temyiz edilmesi üzerine temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kâğıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+Davanın yasal dayanağını oluşturan 506 sayılı Kanunun 108’inci maddesinde sigortalılık süresi düzenlenmiş olup, sigortalı statüsünde bulunmayan bir kimsenin sigortalılık süresinden söz edilemez. Olağan olarak sigortalılık niteliği, 506 sayılı Kanunun 2’nci maddesine göre hizmet akdinin kurulması ve 6’ncı madde gereğince çalışmaya başlanması ile edinilir. Sigortalılığın zorunlu, kişiye bağlı, devredilemez niteliği gereğince bu tür davaların kamu düzenine ilişkin olduğu açık ve özel bir duyarlılıkla çözümlenmesi zorunludur. Yöntemince düzenlenip süresinde Kuruma verilen işe giriş bildirgesi, kişinin işe alındığını gösteren yazılı kanıt niteliğinde ise de, eylemli çalışmanın varlığının ortaya konulması açısından tek başına yeterli kabul edilemez. Anılan Kanunun 2, 6 ve 108’inci maddelerindeki düzenlemelerde de belirtildiği gibi, sigortalılığın oluşumu yönünden çalışma olgusunun varlığı zorunludur ve fiili hizmet saptanmadıkça, sadece iş sözleşmesine dayanılması durumunda dahi sigortalılık söz konusu olamaz.
+Somut olayda, davacı, davalı işverene ait iş yerinde işçi olarak 01.02.1983 tarihinde bir gün süre ile çalıştığının tespitini talep etmiş olup, mahkemece, dosyadaki mevcut deliller uyarınca davacının davasını ispat edemediği gerekçesi ile davanın reddine karar verilmiştir. Dosya kapsamında bulunan bilgi ve belgeler, toplanan deliller ve birbirini doğrulayan ve tamamlayan tanık beyanları göz önüne alınarak davanın kabulü yerine reddine karar verilmesi usul ve yasaya aykırı olup, bozma nedenidir.
+O hâlde, davacı vekilinin bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ:Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA, temyiz harcının istek halinde davacıya iadesine, 30.06.2015 gününde oybirliğiyle karar verildi.
