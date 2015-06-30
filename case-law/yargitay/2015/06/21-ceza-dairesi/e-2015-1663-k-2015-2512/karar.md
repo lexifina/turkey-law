@@ -1,0 +1,9 @@
+21. Ceza Dairesi 2015/1663 E. , 2015/2512 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : Mahkumiyet
+
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma neticelerine uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre sanığın yerinde görülmeyen sair temyiz itirazlarının reddine; ancak:
+Sanık hakkında hükmedilen hapis cezasının "sanığın daha önce kasıtlı bir suçtan dolayı üç aydan fazla hapis cezasına mahkum edilmemiş olması ve suçu işledikten sonra yargıma sürecinde gösterdiği davranışlar nedeniyle tekrar suç işlemeyeceği konusunda mahkememizde vicdani kanaat oluştuğundan" denilmek suretiyle ertelenmesi karşısında; ayrıntıları Yargıtay Ceza Genel Kurulunun 03.06.2008 gün 2008/7-133-162 sayılı kararında açıklandığı üzere, koşullu bir düşme nedeni oluşturan "hükmün açıklanmasının geri bırakılması" müessesesinin objektif koşulların varlığı halinde, CMK'nun 231/7. maddesi uyarınca diğer kişiselleştirme hükümlerinden önce ve re'sen mahkemece değerlendirilmesi gerektiği gözetilmeden, anılan hususun hüküm fıkrasında hiç tartışılmadan, hükmün gerekçesinde ise "sanığın kişilik özellikleri ile duruşmadaki tutum ve davranışları göz önünde bulundurularak yeniden suç işlemeyeceği hususunda vicdani kanaatin oluşmaması ve suçun işlenmesiyle mağdurun veya kamunun uğradığı zararın aynen iade, suçtan önceki hale getirme veya tanzim suretiyle tamamen giderilmemiş olması" denilmek suretiyle yasal ve yeterli olmayan erteleme gerekçesi ile çelişen şekilde hükmün açıklanmasının geri bırakılmasına yer olmadığına karar verilmesi,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 30.06.2015 gününde oybirliğiyle karar verildi.
