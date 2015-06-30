@@ -1,0 +1,4 @@
+10. Hukuk Dairesi 2015/11266 E. , 2015/13165 K.
+
+"İçtihat Metni"Sosyal Güvenlik Kurumu Başkanlığı adına Av. ... ile ... A.Ş. adına Av. ... ... arasındaki dava hakkında ... 1. İş Mahkemesi'nden verilen 10.04.2015 günlü ve 2013/45-2015/207 sayılı hükmün, davalı vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Davacı Kurum'a müzekkere yazılarak, gelirin başladığı tarih itibariyle 506 sayılı Yasa'nın 92. maddesi uyarınca indirilmiş hali üzerinden hesaplanan ilk peşin sermaye değerli gelir miktarının, ayrıca, gelirin bağlandığı tarihten, 92. maddenin uygulandığı tarihe kadar fazladan yapılan fiili ödeme miktarının da sorularak cevabi yazı eklendikten sonra gönderilmek üzere, gönderilmek üzere, dosyanın mahalline GERİ ÇEVRİLMESİNE, temyiz itirazlarının bu noksanlıklar giderilip dosya geldikten sonra incelenmesine, 30.06.2015 gününde oybirliğiyle karar verildi.
