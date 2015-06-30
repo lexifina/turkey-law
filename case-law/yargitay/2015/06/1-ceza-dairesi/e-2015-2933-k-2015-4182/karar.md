@@ -1,0 +1,6 @@
+1. Ceza Dairesi 2015/2933 E. , 2015/4182 K.
+
+"İçtihat Metni"MAHKEMESİ : Ağır Ceza Mahkemesi
+SUÇ : Bir suçun işlenmesini kolaylaştırmak amacıyla kasten öldürme
+
+Toplanan deliller karar yerinde incelenip, sanıklar ..... ve.....'ın maktül .....'ü yağma suçunu işlemek amacıyla öldürme suçlarının sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suçlarının niteliği tayin, cezayı azaltıcı bir sebep bulunmadığı takdir kılınmış, savunmaları inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre verilen hükümlerde isabetsizlik görülmemiş olduğundan sanık ... ve müdafiinin sübuta, teşdidin yerinde olmadığına ve sair nedenlere ilişen, sanık ... ve müdafiinin sübuta, zaman aşımının bulunduğuna, takdiri indirimin uygulanması gerektiğine yönelen, sanık .... ve vekilinin sübuta, suç vasfına, lehe indirimlerin uygulanması gerektiğine ve sair nedenlere ilişen, sanık ... ve müdafiinin, suç vasfına, takdiri indirimin uygulanması gerektiğine ve sair nedenlere yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle re'sen de temyize tâbi bulunan hükümlerin tebliğnamedeki düşünce gibi ONANMASINA, tayin olunan cezanın miktarı ve tutuklu kaldığı süre dikkate alınarak sanık ... ve müdafiinin tahliye talebinin REDDİNE, 30/06/2015 gününde oybirliği ile karar verildi.
