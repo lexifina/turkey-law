@@ -1,0 +1,8 @@
+12. Hukuk Dairesi 2015/14295 E. , 2015/18561 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki davalı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+Mahkemece, genel kurul kararının iptali davasında yetkisizlik kararı verilmiş, karar taraf vekillerince temyiz edilmiş ve davalı vekili temyiz harç ve masrafları yönünden adli yardım talebinde bulunmuştur. Davalının bu başvurusu, Yargıtay Yüksek 11. Hukuk Dairesi'nin 15.12.2014 tarih ve 2014/12311 - 19794K. sayılı kararı ile davalı tarafça dilekçenin ekinde sunulan belgelerin adli yardım talebini gerektirir nitelikte görülmediği gibi davanın kabulü yönündeki mahkeme kararına ilişkin temyiz istemleri bakımından peşin olarak yatırılması gereken harç ve sair giderlerin çok cüz'i olduğu, bir ticaret şirketinin bu giderleri dahi karşılayamayacak durumda bulunmasının makul ve inandırıcı olmadığı gerekçesiyle reddedilmiştir. Bu karara karşı davalı vekili tarafından süresinde itiraz edilmesi üzerine HMK'nun 337/2. maddesi uyarınca itirazı inceleme görevi Dairemize ait olmakla dosya Dairemize gönderilmiştir.
+Davalının iddia ve savunmalarına, dayandığı belgelere, itiraz olunan kararda yazılı gerekçelere göre yerinde bulunmayan itiraz sebeplerinin reddine karar vermek gerekmiştir.
+SONUÇ: Davalının itirazının yukarıda açıklanan nedenlerle (REDDİNE), ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 30.06.2015 gününde oybirliğiyle karar verildi.
