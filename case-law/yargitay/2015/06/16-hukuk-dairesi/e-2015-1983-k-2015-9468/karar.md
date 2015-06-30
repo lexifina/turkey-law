@@ -1,0 +1,8 @@
+16. Hukuk Dairesi 2015/1983 E. , 2015/9468 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+DAVA TÜRÜ : KADASTRO
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca duruşmalı olarak incelenmesi istenilmekle; duruşma için belli edilen 24.12.2013 gün ve saatte temyiz eden ... vekili Avukat ... geldi. Aleyhine temyiz istenilen taraftan gelen olmadı. Gelenin yüzüne karşı duruşmaya başlandı. Sözlü açıklamaları dinlendikten sonra duruşmanın bittiği bildirildi. Süresi içinde inceleme raporu ve dosyadaki belgeler okundu. GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında ... Köyü çalışma alanında bulunan 134 ada 9 parsel sayılı 2.186.97 metrekare yüzölçümündeki taşınmaz vergi kaydı, taksim, ifraz, hibe ve kazandırıcı zamanaşımı zilyetliği nedeniyle 143 ada 15 parsel sayılı 1.026.30 metrekare yüzölçümündeki taşınmaz tapu kaydı, vergi kaydı, ifraz, hibe ve kazandırıcı zamanaşımı zilyetliği nedeniyle ... oğlu ... adına tespit edilmiştir. Davacı ... ve müşterekleri vekili, yasal süresi içinde çekişmeli taşınmazların ortak miras bırakan ... 'den kaldığı ve tüm mirasçıları adına tescili gerektiği iddiasına dayanarak dava açmıştır. Mahkemece yapılan yargılama sonunda davanın kabulüne ve çekişmeli taşınmazların miras payları oranında ... mirasçıları adına tesciline karar verilmiş; hüküm, davalı ... vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı bakiye temyiz karar harcının temyiz edenden alınmasına, 30.06.2016 gününde oybirliği ile karar verildi.
