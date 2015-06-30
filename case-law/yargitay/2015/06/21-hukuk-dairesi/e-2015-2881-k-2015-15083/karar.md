@@ -1,0 +1,19 @@
+21. Hukuk Dairesi 2015/2881 E. , 2015/15083 K.
+
+"İçtihat Metni"MAHKEMESİ :İş Mahkemesi
+
+Davacı, adına düzenlenen icra emirlerinin iptali ile davalı kuruma borçlu olmadıklarının tespitine ve müvekiller adına kayıtlı bulunan mallar üzerine konan hacizlerin karar verilmesini istemiştir.
+Mahkeme ilamında belirtildiği şekilde, isteğin kabulüne karar vermiştir.
+Hükmün davalı vekili tarafından temyiz edilmesi üzerine temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+
+K A R A R
+
+Dava, davacılar adına düzenlenen icra emirlerinin iptali ile davalı kuruma borçlu olmadıklarının tespiti ve davacılar adına kayıtlı bulunan mallar üzerine konan hacizlerin kaldırılması istemine ilişkindir.
+Mahkemece, davanın kabulü ile davacı ... adına kayıtlı Maltepe ilçesi yenikariye mah. 101 ada 22 parselde kayıtlı taşınmaz üzerine konan ve davacı ... adına kayıtlı...plakalı araç üzerine konan hacizlerin kaldırılmasına, icra emirlerinin iptaline, borçlu bulunmadıklarının tespitine karar verilmiştir.
+5510 sayılı Yasanın uygulanmasından önce yürürlükte bulunan 506 sayılı Yasa'nın 80/12. maddesinde, sigorta primlerini haklı sebepleri olmaksızın tahakkuk ve tediye etmeyen kamu kurum ve kuruluşların tahakkuk ve tediye ile görevli kamu görevlileri mesul muhasip, sayman ile tüzelkişiliği haiz diğer işverenlerin üst düzeydeki yönetici veya yetkililerinin kuruma karşı, işverenleri ile birlikte müştereken ve müteselsilen sorumlu olacakları öngörülmüş ve primlerin ödenmesinde müteselsilen sorumlu "üst düzey yönetici" ve "yetkiliden" söz edebilmek için ise primlerin tahakkuk ve ödenmesinde yetkili üst düzey yönetici olması, yönetim kurulu başkanı, başkan yardımcısı gibi ünvan taşıması veya temsil ve ilzam yetkisine sahip yönetim kurulu üyesi olması gerekli idi.
+1.10.2008 tarihinde yürürlüğe giren 5510 sayılı Yasa ile yeni bir düzenleme getirilmiş 88. maddesinde “Kurumun sigorta primleri ve diğer alacakları haklı bir sebep olmaksızın bu Kanında belirtilen sürelerde ödenmez ise Kamu idarelerini tahakkuk ve tediye ile görevli kamu görevlileri, tüzel kişiliğe haiz diğer işverenlerin şirket Yönetim Kurulu üyeleri de dahil olmak üzere üst düzeydeki yönetici veya yetkilileri ile kanuni temsilcileri Kuruma karşı işverenleri ile birlikte müştereken ve müteselsilen sorumludur” hükmü yer almaktadır. Görüldüğü üzere 506 sayılı Yasa döneminde tüzelkişiliğe haiz işverenlerin yönetim Kurulu üyelerini prim borcundan sorumlu olması için, üst düzey yönetici, şirketi temsil ve ilzam yetkisinin bulunması gerekirken 5510 sayılı yasada prim borçlarından sorumlu tutulmak için Yönetim Kurulu üyesi olması yeterli bulunmuştur.
+Somut olayda; dosya içerisinde davacılar adına gönderilen bir ödeme emri bulunmadığı gibi ödeme emrinin gönderilip gönderilmediği ve buna göre icra takibinin kesinleşip kesinleşmediği de anlaşılamamaktadır.
+Yapılacak iş, davacılar adına Kurum tarafından ödeme emri gönderilip gönderilmediğini ve buna göre davacılar adına icra takibinin kesinleşip kesinleşmediğini belirlemek, ödeme emri gönderilmemiş veya takip kesinleşmemiş ise haciz işlemi uygulanamayacağından haciz işleminin iptaline karar vermek, ödeme emri gönderilmiş ise takibe konu borcun hangi döneme ait olduğunu tespit etmek, yukarıda bahsi geçen 506 ve 5510 sayılı Kanunlarda yer alan yasal düzenlemeler ışıgında davacıların borçtan sorumlu olup olmadıklarını değerlendirmek ve davacılar adına uygulanan haczin kaldırılıp kaldırılamaycağını bu duruma göre belirlemekten ibarettir.
+Mahkemece, bu maddi ve hukuki olgular göz önünde tutulmaksızın yazılı şekilde hüküm kurulması usul ve yasaya aykırı olup bozma nedenidir.
+O halde, davalı Kurumun bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ: Yukarıda açıklanan nedenlerle hükmün BOZULMASINA, 30/06/2015 tarihinde oybirliğiyle karar verildi.
