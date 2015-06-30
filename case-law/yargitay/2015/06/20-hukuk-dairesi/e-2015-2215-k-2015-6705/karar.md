@@ -1,0 +1,13 @@
+20. Hukuk Dairesi 2015/2215 E. , 2015/6705 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki itirazın iptali davasında ... 26. Asliye Hukuk ve ... 6. Asliye Ticaret Mahkemelerince ayrı ayrı görevsizlik kararı verilmesi nedeni ile yargı yerinin belirlenmesi için gönderilen dosya içindeki tüm belgeler incelendi,gereği düşünüldü:
+
+K A R A R
+
+Dava, davacı banka ile davalı arasında düzenlenen kredi kartı üyelik sözleşmesinden kaynaklanan borç nedeniyle başlatılan icra takibine vaki itirazın iptali istemine ilişkindir.
+Asliye ticaret mahkemesince, dava ve takip tarihinde yürürlükte olan 6102 sayılı TTK'nın 5/3 maddesi uyarınca mahkemeler arasındaki ilişkinin görev ilişkisi olması sebebiyle mahkememizce Yargıtay 17. Hukuk Dairesinin 12/07/2013 tarih 2013/6707 E. - 2013/11357 K. sayılı ilâmı da gözetilerek bu davada asliye hukuk mahkemesi görevli olduğu gerekçesi ile görevsizlik yönünde hüküm kurulmuştur.
+Asliye hukuk mahkemesi tarafından ise, 5464 sayılı Banka Kartları ve Kredi Kartları Kanununun 44. maddesine göre; Kart çıkaran kuruluşlar tarafından kart hamilleri aleyhine açılacak davalarda 1086 sayılı Hukuk Usûlü Muhakemeleri Kanununun görev ve yetkiye ilişkin hükümleri uygulanır. 6102 sayılı Türk Ticaret Kanunun 4/1 maddesine göre; her iki tarafın da ticari işletmesiyle ilgili hususlardan doğan hukuk davaları ile tarafların tacir olup olmadıklarına bakılmaksızın; bankalara, diğer kredi kuruluşlarına, finansal kurumlara ve ödünç para verme işlerine ilişkin düzenlemelerde, öngörülen hususlardan doğan hukuk davaları ticari dava sayılır. 6102 sayılı Türk Ticaret Kanununun 5/3. maddesine göre de; asliye ticaret mahkemesi ile asliye hukuk mahkemesi ve diğer hukuk mahkemeleri arasında ilişki görev ilişkisi olup, bu durumda göreve ilişkin usûl hükümleri uygulanır, gerekçesi ile görevsizlik yönünde hüküm kurulmuştur.
+Somut olayda işin esası hakkındaki uyuşmazlık, kredi kartından kaynaklanan borcun tahsili amacıyla yapılan icra takibine vaki itirazın iptaline ilişkin olup, taraflar arasındaki ilişkinin bankacılık işleminden kaynaklandığı, davanın açıldığı 27.01.2014 tarihi itibariyle yürürlükte olan 6102 sayılı Kanunun 4/f maddesi gereğince davanın mutlak ticari dava niteliğinde olduğu ve davanın 28.05.2014 tarihinde yürürlüğe giren 6502 sayılı Tüketicinin Korunması Hakkındaki Kanunun yürürlüğe giriş tarihinden önce açıldığı anlaşıldığından, itirazın iptali hakkındaki uyuşmazlığın TTK hükümleri çerçevesinde asliye ticaret mahkemesinde görülmesi gerekmektedir.
+SONUÇ: Yukarıda açıklanan nedenlerle, 6100 sayılı HMK’nın 21 ve 22. maddeleri gereğince ... 6. Asliye Ticaret Mahkemesinin YARGI YERİ OLARAK BELİRLENMESİNE 30.06.2015 gününde oy birliğiyle karar verildi.
