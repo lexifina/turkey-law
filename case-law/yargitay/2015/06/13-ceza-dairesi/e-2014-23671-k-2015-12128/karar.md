@@ -1,0 +1,18 @@
+13. Ceza Dairesi 2014/23671 E. , 2015/12128 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+A- Hırsızlık ve geceleyin konut dokunulmazlığını ihlal suçundan kurulan hükümlere yönelik temyiz isteminin incelenmesinde;
+5237 sayılı TCK’nın 53. maddesi uygulanmamış ise de, mahkumiyetin kanuni sonucu olarak infaz aşamasında gözetilmesi mümkün görüldüğünden bozma nedeni yapılmamış; Dairemizce de benimsenen ve Yargıtay CGK'nın 26.03.2013 günlü, 2012/6-1232 esas ve 2013/106 karar sayılı içtihadında belirtildiği üzere, çalınan malın 3. kişiye satılması halinde; 5237 sayılı TCK'nın 168. maddesinin uygulanabilmesi için hırsızlık suçunun failinin, bizzat pişmanlık göstererek, hırsızlık suçunun mağdurunun zararını tazmin etmesi yanında satın alanın zararını da gidermesi gerekir. Somut olayda, TCK'nın 165. maddesinden satın alan sanık ... hakkında beraat kararı verildiğine göre, mağdurun zararının karşılanmasının yanında, satın alana çalıntı televizyon için ödediği paranın da iade edilmesi halinde, etkin pişmanlık hükümleri uygulanabileceği için TCK'nın 168/2. maddesinin uygulanma koşulları bulunmadığı hâlde sanık hakkında etkin pişmanlık hükümlerinin uygulanması, aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre; suçun sanık tarafından işlendiğini kabulde ve nitelendirmede usul ve yasaya aykırılık bulunmadığı anlaşılmış, diğer temyiz itirazları da yerinde görülmemiştir.
+Ancak;
+6183 sayılı Kanunun 106/1. maddesinde belirlenen 20 TL’den az gerçekleşen yargılama masrafının, 6352 sayılı Kanunun 100. maddesi ile eklenen 5271 sayılı CMK'nın 324/4 maddesi gereğince Devlet Hazinesine yüklenmesine karar verilmesi gerektiğinin düşünülmemesi,
+Bozmayı gerektirmiş, sanık ...’in temyiz istemi bu itibarla yerinde görülmüş olduğundan, hükmün açıklanan nedenle isteme aykırı olarak BOZULMASINA, bozma nedeni yeniden yargılama yapılmasını gerektirmediğinden, 5320 sayılı Yasanın 8/1. maddesi yollamasıyla1412 sayılı CMUK'nın 322. maddesinin verdiği yetkiye dayanılarak, hüküm fıkrasından 8 TL yargılama giderinin sanıktan tahsiline ilişkin bölümün çıkartılması ve yerine "Bir çağrı kağıdı 8 TL yargılama giderinin 6183 sayılı Kanunun 106/1. maddesinde belirlenen 20 TL’den az olması nedeniyle 6352 sayılı Kanunun 100. maddesi ile eklenen 5271 sayılı CMK'nın 324/4 maddesi gereğince Devlet Hazinesine yüklenmesine” cümlesinin eklenmesi suretiyle, eleştiri dışında, diğer yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA,
+B- Mala zarar vermek suçundan kurulan hükme yönelik temyiz isteminin incelenmesine gelince;
+1- Hırsızlık suçunun işlenmesi amacıyla mala zarar verme suçunun işlenmesi durumunda ayrıca mala zarar verme suçundan da hükümlülük kararı verilmesi gerekir ise de, somut olayda 29.04.2013 tarihli görgü ve tespit tutanağı ile 30.04.2013 tarihli olay yeri inceleme raporunun içeriğine göre sanığın konuta girdiği yatak odası balkon ahşap kapısında zorlama izi, zarar ve ziyan bulunmadığının anlaşılması karşısında; unsurları itibariyle oluşmayan mala zarar verme suçundan sanığın beraatı yerine, yazılı biçimde mahkumiyetine hükmedilmesi,
+2- Kabule göre de;
+Özgürlüğü bağlayıcı ceza ile hükümlülüğüne karar verilen sanık hakkında 5237 sayılı TCK'nın 53. maddesi ile uygulama yapılmaması,
+Bozmayı gerektirmiş, sanık ...’in temyiz istemi bu bakımdan yerinde görülmüş olduğundan, hükmün açıklanan nedenlerle isteme aykırı olarak BOZULMASINA, 30.06.2015 tarihinde oybirliğiyle karar verildi.
