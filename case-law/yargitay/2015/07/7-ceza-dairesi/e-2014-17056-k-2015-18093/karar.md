@@ -1,0 +1,9 @@
+7. Ceza Dairesi 2014/17056 E. , 2015/18093 K.
+
+"İçtihat Metni"MAHKEMESİ : Asliye Ceza Mahkemesi
+SUÇ : 5607 sayılı Yasaya Muhalefet
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Sanığın talimatla alınan savunmasında, hükmün açıklanmasının geriye bırakılmasına karar verilmesini istediği ve zarardan haberdar olmadığı da nazara alınarak, kaçakçılık suçlarında yasal olmayan yollardan yurda getirilen veya yurt içinde alım satıma konu edilen eşyanın, ithalinde öngörülen gümrük vergileri ile diğer eş etkili vergiler ve mali yüklerin ödenmemesi nedeniyle, yoksun kalınan miktarın kamu zararı olduğu ve bu zararın ödenmesi için süre verilerek sonucuna göre karar verilmesi gerekmekte ise de; mahkemece CMK.nun 231. maddesinin uygulanmaması hususunda ayrıca "Sanığın kişilik özelliklerine göre yeniden suç işlemeyeceği yönünde kanaat oluşmadığı" gerekçesine de dayanılarak sübjektif koşullar yönünden yeterli değerlendirme yapılması nedeniyle bu husus bozma nedeni yapılmamıştır.
+Sanığa verilen adli para cezasının ödenmemesi halinde hapse çevrileceğinin ihtarına karar verilmesi gerekirken yazılı şekilde "ödenmeyen adli para cezasının 5275 sayılı Kanun hükümlerine göre hapse çevrilerek infazına" karar verilmesi,
+Yasaya aykırı, sanığın temyiz itirazları bu nedenle yerinde görüldüğünden ve bu husus yeniden yargılamayı gerektirmediğinden, 5320 sayılı Yasa'nın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 322. maddesi gereğince, hükmün 4. bendinde yer alan "ödenmeyen adli para cezasının 5275 sayılı Kanun hükümlerine göre hapse çevrilerek infazına," şeklindeki bölüm çıkarılarak yerine "ödenmeyen adli para cezasının hapse çevrileceğinin ihtarına" ibaresinin yazılması ve diğer kısımların aynen bırakılması suretiyle hükmün DÜZELTİLEREK ONANMASINA, 02.07.2015 gününde oybirliğiyle karar verildi.
