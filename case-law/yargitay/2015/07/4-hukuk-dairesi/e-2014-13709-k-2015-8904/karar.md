@@ -1,0 +1,10 @@
+4. Hukuk Dairesi 2014/13709 E. , 2015/8904 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalılar ... ve diğerleri aleyhine 25/12/2011 gününde verilen dilekçe ile manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davalılardan ... hakkındaki davanın feragat nedeniyle reddine, ... hakkında vefat nedeniyle karar verilmesine yer olmadığına, davalılar ..., ..., ... ve ... hakkındaki davanın reddine, diğerleri hakkındaki davanın kısmen kabulüne dair verilen 18/03/2014 günlü kararın Yargıtay’ca incelenmesi davacı vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+1- Davacının, davalılardan ..., ..., ..., ..., ...'e yönelik temyiz itirazları yönünden:
+Hukuk Usulü Muhakemeleri Kanunu’na 5236 sayılı yasa ile eklenen ek 4. madde gereğince HUMK’nun 427. maddesi uyarınca davanın ya da mahkemece kabul edilmeyen bölümünün 1.890,00 TL’yi geçmemesi durumunda karar kesindir. Somut olayda temyize konu olan tutarlar, herbir davalı açısından ayrı ayrı değerlendirildiğinde bu düzeye ulaşmadığından davacının, anılan davalılar açısından temyiz inceleme isteğinin reddi gerekmiştir.
+2- Davacının, davalılar ..., ... ve ... hakkında verilen kararlara yönelik temyizi açısından;
+Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre yerinde bulunmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan kararın onanması gerekmiştir.
+SONUÇ: Davacının, davalılardan ..., ..., ..., ..., ... hakkında verilen kararlar yönünden yukarıda (1) numaralı bentte gösterilen nedenle temyiz dilekçesinin reddine; davalılar ..., ... ve ... ile ilgili verilen hüküm yönünden yukarda (2) numaralı bentte açıklanan nedenlerle davacının temyiz itirazlarının reddiyle verilen kararın ONANMASINA ve aşağıda yazılı onama harcının temyiz edene yükletilmesine 01/07/2015 gününde oybirliğiyle karar verildi.
