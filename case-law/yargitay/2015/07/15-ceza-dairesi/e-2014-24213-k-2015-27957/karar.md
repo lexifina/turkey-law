@@ -1,0 +1,10 @@
+15. Ceza Dairesi 2014/24213 E. , 2015/27957 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Mala zarar verme
+HÜKÜM : Beraat
+
+Dosya incelenerek gereği düşünüldü;
+Mala zarar verme suçu başkasının mülkiyetinde bulunan taşınır veya taşınmaz malın kısmen veya tamamen yıkılması, tahrip edilmesi, yok edilmesi, bozulması kullanılamaz hâle getirilmesi veya kirletilmesiyle oluşur. Bu bakımdan, söz konusu suç, seçimlik hareketli bir suçtur. Yıkma, yalnızca taşınmazlar için söz konusudur. Taşınmazın önceki kullanış biçimine uygun olarak bir daha kullanılamaz duruma getirilmesini ifade eder. Yok etme, suça konu şeyin maddî varlığını ortadan kaldırmaktır. Bozma, suça konu şeyin, amacına uygun olarak kullanılması olanağını ortadan kaldırmaktır. Kirletme, başkasının binasının duvarına yazı yazmak, resim yapmak, afiş ve ilân yapıştırmak şeklinde gerçekleştirilmektedir.
+Sanık ile katılan arasında para alışverişi nedeniyle husumet bulunduğu, sanığın konuşmak için katılanın işyerine gittiği, katılanla tartışmaya başladığı, tartışmanın kavgaya dönüştüğü, kavga esnasında sanığın işyerinde bulunan kaseleri yere fırlatarak kırdığı, böylece sanığın mala zarar verme suçunu işlediğinin iddia edildiği olayda, tanık ...'in sanığın kaseleri kırdığını görmediği, sadece bir bardağın kırıldığını ancak bu bardağında yere atma neticesinde mi yoksa tartışma sırasında mı kırıldığını görmediğini beyan etmesi karşısında, sanık savunması, katılan beyanı, tanık beyanları, olay yeri inceleme tutanağı ve tüm dosya kapsamına göre atılı mala zarar verme suçunun sanık tarafından işlendiğine yönelik yeterli, kesin ve inandırıcı delil elde edilemediği gerekçesine dayanan mahkemenin beraat yönünde kabulünde isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, katılanın temyiz itirazlarının reddiyle hükmün ONANMASINA, 01/07/2015 tarihinde oybirliğiyle karar verildi.
