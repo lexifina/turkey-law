@@ -1,0 +1,10 @@
+15. Ceza Dairesi 2015/10585 E. , 2015/27888 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Kamu malına zarar verme
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+Mala zarar verme suçu başkasının mülkiyetinde bulunan taşınır veya taşınmaz malın kısmen veya tamamen yıkılması, tahrip edilmesi, yok edilmesi, bozulması kullanılamaz hâle getirilmesi veya kirletilmesiyle oluşur. Bu bakımdan, söz konusu suç, seçimlik hareketli bir suçtur. Yıkma, yalnızca taşınmazlar için söz konusudur. Taşınmazın önceki kullanış biçimine uygun olarak bir daha kullanılamaz duruma getirilmesini ifade eder. Yok etme, suça konu şeyin maddî varlığını ortadan kaldırmaktır. Bozma, suça konu şeyin, amacına uygun olarak kullanılması olanağını ortadan kaldırmaktır. Kirletme, başkasının binasının duvarına yazı yazmak, resim yapmak, afiş ve ilân yapıştırmak şeklinde gerçekleştirilmektedir.
+Sanıkların Milas Karayolu üzerinde bulunan Meşelik Köyü girişindeki Milas Belediyesi'ne ait minibüs durağı ile reklam panosunun camlarını, ayrıca dört adet floresan ampulü kırdıkları olayda, kamu malına zarar verme suçunun oluştuğuna yönelik kabulde bir isabetsizlik görülmemiş, Yargıtay Ceza Genel Kurulu'nun 19/06/2012 tarih ve 2012/3-97 Esas ve 2012/245 karar sayılı kararı çerçevesinde, şikayetçi kurumda meydana gelen zararın miktarının belirlendiği, sanıkların da aşamalarda zararı karşılamak istediğine ilişkin bir savunmada bulunmadıkları gibi, zararın ödenmesi yönünde herhangi bir irade de ortaya koymamış olmaları karşısında, sanıkların TCK'nın 168. maddesindeki etkin pişmanlıktan yararlanabilmesi imkanın sağlanabilmesi açısından, suçtan zarar gören Milas Belediyesinin kamu davasından haberdar edilerek davaya katılma olanağının sağlanması gerektiğine ilişkin bozma düşüncesine iştirak edilmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanıkların yerinde görülmeyen temyiz itirazlarının reddiyle, hükmün ONANMASINA, 01.07.2015 tarihinde oybirliğiyle karar verildi.
