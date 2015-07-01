@@ -1,0 +1,8 @@
+21. Ceza Dairesi 2015/1606 E. , 2015/2554 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik, iftira
+HÜKÜM : Beraat
+
+Sanıklar hakkında “resmi belgede sahtecilik” ve sanıklardan ... hakkında ayrıca “iftira” suçundan cezalandırılmaları talebiyle açılan davada, iddianame anlatımında sanıkların resmi belgede sahtecilik suçunu, yaş küçüklüğü nedeniyle evrakı tefrik edilen... ile birlikte fikir ve eylem birliği içerisinde işlediklerinin belirtilmesi, dosya arasındaki ekspertiz raporunda senetteki keşideci imzasının...'ün elinden çıktığının kuvvetle muhtemel olduğu görüşünün bildirilmesi karşısında; sanıklara yüklenen resmi belgede sahtecilik eylemlerinin iftira suçu yönünden de sübuta etki edeceği cihetle; gerçeğin kuşkuya yer vermeyecek şekilde belirlenebilmesi açısından; yaşı küçük... hakkında "resmi belgede sahtecilik" suçundan yürütülen ve tefrik edilen soruşturmanın akıbeti araştırılarak ... Asliye Ceza Mahkemesi'nin 2010/18 Esas sayılı dosyasında yargılandığının iddia olunması nedeniyle dosyasının getirtilip incelenmesi, mümkünse davaların birleştirilmesi, aksi halde bu davayı ilgilendiren delillerin tutanağa geçirilip onaylı suretlerinin dosya arasına alınmasından sonra toplanan tüm deliller birlikte değerlendirilerek sanıkların hukuki durumlarının takdir ve tayini gerektiği gözetilmeden, eksik soruşturma sonucu yazılı şekilde karar verilmesi,
+Yasaya aykırı, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükümlerin bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi gereğince tebliğnamedeki istem gibi BOZULMASINA, 01.07.2015 gününde oybirliği ile karar verildi.
