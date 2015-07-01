@@ -1,0 +1,9 @@
+22. Ceza Dairesi 2015/2711 E. , 2015/3156 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Ceza verilmesine yer olmadığı kararı
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle, kararın niteliği ve suç tarihine göre dosya görüşüldü:
+05/10/2009 tarihli tutanakla, sanığın ruhsat almadan devletin hüküm ve tasarrufunda bulunan dere yatağından kum çıkardığının tespit edildiği olayda, 3213 sayılı Maden Kanunu’nun 5177 sayılı Kanun ile değişik 2-a maddesinde "inşaat ile yol yapımında kullanılan ve tabiatta doğal olarak bulunan kum ve çakılın” maden olarak kabul edildiği, 3213 sayılı Yasanın 12/5.maddesine göre "...bu şekilde maden çıkartılması ve/veya sevk edilmesi Devlet malına karşı işlenmiş fiil sayılır. Bu fiili işleyenler adli takibat yapılmak üzere ilgili makamlara bildirilir." hükmü, hüküm tarihinden sonra yürürlüğe giren 27621 sayılı, 24/06/2010 tarihli Resmi Gazete'de yayımlanan 5995 sayılı Maden Kanununda ve Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanun'un 6.maddesiyle 3213 sayılı Maden Kanunu'nun 12.maddesinin 5.fıkrasının değiştirildiği, buna göre; "Ruhsatı olmadan veya başkasına ait ruhsat alanı içerisinde üretim yapıldığının tespiti halinde, sevk edilen madene... el konulur. Bu fiili işleyenlere, bu fıkra kapsamında üretilmiş olup, el konulan ve el konulma imkanı ortadan kalkmış olan tüm madenin ocak başı satış bedelinin üç katı tutarında idari para cezası uygulanır..." hükmüne yer verildiği dolayısıyla; söz konusu değişiklik sonrasında sanıkların eyleminin suç olmaktan çıkıp, sadece idari yaptırımı (idari para cezası) gerektirdiği, kanunda suç olmaktan çıkmış bir eylemden dolayı sanık hakkında beraat kararı verilmesi zorunluluğu;
+Bozmayı gerektirmiş, O yer Cumhuriyet savcısı, katılan kurum vekili ve sanık ...'in temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı BOZULMASINA, 01/07/2015 tarihinde oybirliğiyle karar verildi.
