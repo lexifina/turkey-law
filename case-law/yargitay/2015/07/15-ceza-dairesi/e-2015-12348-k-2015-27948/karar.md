@@ -1,0 +1,7 @@
+15. Ceza Dairesi 2015/12348 E. , 2015/27948 K.
+
+"İçtihat Metni"
+Sanık ...'ın nitelikli dolandırıcılık suçundan TCK'nın 158/d-son, 35/2,62, 52/2-4, 53. maddeleri uyarınca 2 yıl 6 ay hapis ve 30.000 TL adli para cezası, sanıklar ... ve ...'ın TCK'nın 158/d-son, 35/2, 62, 52/2-4,53 maddeleri uyarınca 2 yıl 6 ay hapis cezası ile cezalandırılmalarına dair, Manavgat Ağır Ceza Mahkemesi'nin 24.04.2013 tarih ve 2012/27 esas 2013/92 karar sayılı kararın sanıklar müdafiilerinin vaki temyiz istemi üzerine bozma talebine dayanılarak dava dosyası Yargıtay Cumhuriyet Başsavcılığı'nın 2015/129617 sayılı tebliğnamesi ile dairemize gönderilmiş, Dairemizin 27.05.2015 tarih ve 2015/8122 esas, 2015/25767 karar sayılı kararı ile onanmasına karar verilmiştir.
+6352 sayılı Yargı Hizmetlerinin Etkinleştirilmesi amacıyla Bazı Kanunlarda Değişiklik Yapılmasına ve Basın Yoluyla İşlenen Suçlara İlişkin Dava ve Cezaların Ertelenmesi Hakkında Kanunun yürürlüğe girmesi üzerine anılan kanunun 99. maddesiyle değişik 5271 sayılı CMK'nın 308. maddesi uyarınca Yargıtay Cumhuriyet Başsavcılığından yapılan itiraz üzerine dosya incelenerek gereği düşünüldü.
+Yargıtay Cumhuriyet Başsavcılığının itiraz dilekçesinde ileri sürülen düşünce yerinde görülmediğinden REDDİNE,
+Dairemizin 27.05.2015 tarih ve 2015/8122 esas, 2015/25767 karar sayılı kararının KALDIRILMASINA YER OLMADIĞINA, itirazın incelenmesi için dosyanın Yargıtay Ceza Genel Kurul Başkanlığına GÖNDERİLMESİNE, 01.07.2015 tarihinde oybirliğiyle karar verildi.
