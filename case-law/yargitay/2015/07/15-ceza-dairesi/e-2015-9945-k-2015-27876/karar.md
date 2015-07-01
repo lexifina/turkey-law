@@ -1,0 +1,11 @@
+15. Ceza Dairesi 2015/9945 E. , 2015/27876 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+Yargıtay Büyük Genel Kurulunun 19/01/2015 tarih ve 2015/8 sayılı kararının Yargıtay Ceza Daireleri İşbölümünü düzenleyen II nolu bölümün, ortak hükümler başlığının 5. bendinde, "Ceza Daireleri yürürlük tarihinden önce kendisine gelip bozma veya başka nedenlerle Daire dışına gönderdiği işlerden kendisine geri gelenlere bakar" hükmüne yer verilmiştir.
+İncelenen dosya içeriğine göre;
+... Ağır Ceza Mahkemesi'nin 2001/403 esas, 2003/24 Ek Karar sayılı 05.07.2005 tarihli kararı ile sanık hakkında verilen hüküm, Yargıtay 6. Ceza Dairesi'nin 15.12.2010 tarih, 2007/14892 esas ve 2010/20665 karar sayılı kararı ile bozularak mahalline gönderilmiştir.
+Açıklanan nedenlerle Yargıtay Kanunu'nun Değişik 14. maddesi ve Yargıtay Büyük Genel Kurulunun 19/01/2015 tarih ve 2015/8 sayılı kararı gereğince temyiz incelemesinin Yüksek (6.) Ceza Dairesi'nin görevi dahilinde olduğundan Dairemizin GÖREVSİZLİĞİNE, dosyanın ilgili Daire'ye gönderilmesine, 01.07.2015 tarihinde oybirliğiyle karar verildi.
