@@ -1,0 +1,7 @@
+1. Ceza Dairesi 2015/2669 E. , 2015/4214 K.
+
+"İçtihat Metni"MAHKEMESİ : Ağır Ceza Mahkemesi
+SUÇ : Kasten yaralama
+
+Sanık ... hakkında katılanlar ... ve ...'u kasten silahla yaralama suçundan kurulan mahkumiyet hükümlerinin incelenmesinde;
+Toplanan deliller karar yerinde incelenip, sanığın suçlarının sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suçların niteliği tayin, takdire ve tahrike ilişen cezaları azaltıcı sebeplerin nitelikleri ve dereceleri takdir kılınmış, savunması inandırıcı gerekçelerle değerlendirilip kısmen reddedilmiş, incelenen dosyaya göre bozmaya uyularak kurulan hükümlerde düzeltme nedenleri dışında isabetsizlik görülmemiş olduğundan, sanık müdafiinin bir nedene dayanmayan ve yerinde görülmeyen sair temyiz itirazlarının reddiyle, verilen cezalarda TCK'nun 62. maddesi uyarınca indirim yapılırken oranın yanlış yazılması ve hayati tehlike nedeniyle artırım yapılırken uygulama maddesinin yanlış gösterilmesi Yasaya aykırı ise de, bu hususlar yeniden yargılamayı gerektirmediğinden, CMUK'nun 322. maddesindeki yetkiye dayanılarak, hüküm fıkrasının mahsus bölümlerindeki, “TCK'nun 62. maddeye göre cezasının takdiren 1/2 oranında indirilerek” ibarelerinin “TCK'nun 62. maddesi gereğince cezasının takdiren 1/6 oranında indirilerek” “hayati tehlike geçirdiğinden TCK'nun 86/1-d maddeye göre” ibarelerinin ise “hayati tehlike geçirdiğinden TCK'nın 87/1-d maddesine göre” şeklinde değiştirilmesine karar verilmek suretiyle DÜZELTİLEN hükümlerin tebliğnamedeki düşünce gibi ONANMASINA, 01/07/2015 gününde oybirliği ile karar verildi.
