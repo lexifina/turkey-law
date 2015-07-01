@@ -1,0 +1,11 @@
+1. Ceza Dairesi 2015/1279 E. , 2015/4210 K.
+
+"İçtihat Metni"MAHKEMESİ : Ağır Ceza Mahkemesi
+SUÇ : Kişiyi yerine getirdiği kamu görevi nedeniyle öldürmeye teşebbüs, silahla tehdit
+
+Toplanan deliller karar yerinde incelenip, sanık ... mağdur ... yerine getirdiği kamu görevi nedeniyle kasten öldürmeye teşebbüs ve mağdur ... silahla tehdit suçlarının sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suçların niteliği tayin, takdire ilişen cezayı azaltıcı sebebin niteliği takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre verilen hükümlerde düzeltme nedenleri dışında isabetsizlik görülmemiş olduğundan, sanık ve müdafiinin delillerin takdirinde hata yapıldığına, sübuta, vasfa, TCK’nun 82/1-g maddesinin uygulanma koşullarının bulunmadığına vesaireye yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle,
+Sanığın, mağdur ... tehdit suçunu silahla işlediği kabul edildiği halde hüküm fıkrasında madde, fıkra ve bendinin “106/2-a” yerine “106/2" olarak yazılması ve Türkiye Cumhuriyeti Anayasası’nın 90. maddesi delaleti ile Ülkemizin de taraf olduğu Avrupa İnsan Hakları Sözleşmesi’nin 6/3-c maddesi uyarınca, ayrıca Avrupa İnsan Hakları Mahkemesinin, Sözleşmenin anılan maddesinde yer alan ücretsiz müdafii yardımından yararlanma koşullarından "adaletin selametinin gerektirmesi" kıstası ile ilgili yerleşmiş içtihatları da dikkate alınarak; sanığın, CMK’nun 150/2 maddesi uyarınca kendisine atanan müdafii yardımından ücretsiz olarak faydalanma hakkı bulunduğu halde, müdafii ücretinin yargılama giderleri arasında gösterilmesi hukuka aykırı ise de bu husus yeniden yargılama yapılmasını gerektirmediğinden,
+CMUK’nun 322. maddesindeki yetkiye dayanılarak,
+1) Sanığın mağdur ... tehdit suçundan kurulan hükümde "TCK’nun 106/2" yazılan madde numarasının "TCK'nun 106/2-a" olarak değiştirilmesine,
+2) Hüküm fıkrasının mahsus bölümünde yer alan, sanık ... için kovuşturma aşamasında görevlendirilen müdafii ücreti olan 561.-TL.nin yargılama giderlerinden çıkartılmasına, sonuç olarak "609.-TL" olarak belirlenen yargılama giderlerinin "48.-TL" olarak değiştirilmesine,
+Karar verilmesi suretiyle DÜZELTİLEN hükümlerin tebliğnamedeki düşünce gibi (ONANMASINA), 01/07/2015 gününde oybirliği ile karar verildi.
