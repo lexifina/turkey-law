@@ -1,0 +1,12 @@
+18. Hukuk Dairesi 2015/9224 E. , 2015/11590 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+DAHİLİ DAVALI : ...
+
+Dava dilekçesinde, davalı kiracının ortak alana el atmasının önlenmesi, haksız işgal nedeniyle şimdilik 5.000 TL ecrimisilin faiz ve masraflarla birlikte davalı taraftan tahsili istenilmiştir. Mahkemece davanın kısmen kabulü ile el atmanın önlenmesi ve ecrimisil talebinin reddine karar verilmiş, hüküm taraf vekillerince temyiz edilmiştir.
+Y A R G I T A Y K A R A R I
+Temyiz istemlerinin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+Davacılar vekili dava dilekçesinde, davalı tarafın ortak alana yönelik haksız el atmanın tespiti ve men'i ile haksız ve hukuka aykırı el atmaya son verilmesi konusunda davalıya ihtarda bulunulmasına, haksız işgal başlangıcından itibaren oluşan zarar için fazlaya ilişkin talep ve dava hakları saklı kalmak kaydıyla 5.000.00 TL ecrimisilin işgal tarihinden itibaren işleyecek yasal faiziyle birlikte tahsiline karar verilmesini talep etmiş, mahkemece davanın kısmen kabulüne karar verilmiştir.
+Dosyaya getirtilen tapu kaydından dava konusu anayapının tek parsel üzerinde ve kat mülkiyeti kurulu olduğu anlaşılmaktadır. 634 sayılı Kat Mülkiyeti Yasası'nın Ek 1. maddesinde, bu kanunun uygulanmasından doğacak her türlü anlaşmazlığın sulh hukuk mahkemesinde çözümleneceği hükme bağlanmıştır. Ecrimisil davası Kat Mülkiyeti Yasası'nın uygulanmasından kaynaklanmayıp, anılan Yasa maddesi hükmünün bu istem yönünden uygulama olanağı bulunmamaktadır. 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 2.maddesine göre dava konusunun değer ve miktarına bakılmaksızın malvarlığı haklarına ilişkin davalarla, şahıs varlığına ilişkin davalarda görevli mahkeme aksine bir düzenleme bulunmadıkça asliye hukuk mahkemesidir. Ecrimisil istemi de malvarlığı haklarına ilişkin olduğundan davanın bu niteliğine ve genel hükümlere göre davaya asliye hukuk mahkemesinde bakılmak üzere ecrimisil davasının tefriki ile görevsizlik kararı verilmesi gerekirken davanın esası hakkında hüküm kurulması doğru görülmemiştir.
+Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile şimdilik diğer yönleri incelenmeksizin hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA, temyiz peşin harçlarının istek halinde temyiz edenlere iadesine, 01.07.2015 gününde oybirliğiyle karar verildi.
