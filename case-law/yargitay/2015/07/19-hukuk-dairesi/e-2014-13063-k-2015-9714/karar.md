@@ -1,0 +1,7 @@
+19. Hukuk Dairesi 2014/13063 E. , 2015/9714 K.
+
+"İçtihat Metni"Asıl ve birleşen dosyada davacı ...vek.Av.... ile asıl ve birleşen dosyada davalı ....vek.Av.... aralarındaki menfi tespit-itirazın iptali davası hakkında .... Asliye Ticaret Mahkemesinden verilen 14/04/2014 gün ve 2010/372-2014/121 E.K.sayılı hükmün davacı vekilince duruşmalı, davalı vekilince de duruşmasız olarak temyiz edilmesi üzerine ilgililere çağrı kağıdı gönderilmiştir. Belli günde davacı vek.Av.... ile davalı vek.Av....'ın gelmiş olmalarıyla duruşmaya başlanarak hazır bulunan avukatların sözlü açıklamaları dinlenildikten ve temyiz dilekçesinin süresinde olduğu anlaşıldıktan sonra dosya incelendi, gereği konuşulup düşünüldü.
+
+- K A R A R -
+
+Birleşen davalar bağımsızlıklarını korur. Davacı vekilince asıl davaya konu hüküm ile birlikte birleşen davaya konu hüküm de temyiz edildiği halde iki ayrı maktu temyiz harcı ve temyiz yoluna başvurma harcı yatırılması gerekirken, bir adet maktu temyiz harcı ve temyiz yoluna başvurma harcının ödendiği dosya arasındaki sayman mutemedi alındı belgesinin tetkikinden görülmüştür. Bu durumda kararın temyiz incelemesinin yapılabilmesi için gerekli olan maktu temyiz harcı ve temyiz yoluna başvurma harcının ikmaline yönelik HUMK.nun 434/3.maddesi uyarınca işlem yapıldıktan sonra sonucuna göre dosyanın yeniden gönderilmek üzere mahkemesine GERİ ÇEVRİLMESİNE, 01.07.2015 gününde oybirliğiyle karar verildi.
