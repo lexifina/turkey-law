@@ -1,0 +1,13 @@
+13. Ceza Dairesi 2013/22312 E. , 2015/12329 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Karşılıksız yararlanma
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+1-Suç tarihinin 12/02/2007 olmasına karşın gerekçeli kararda 13/02/2006 olarak gösterilmesi,
+2-Hakkında suça konu evde abonesiz olarak sayaçtan kaçak elektrik kullandığına dair tutanak düzenlenen sanığın dava konusu tutanak itibariyle söz konusu sayacı kullanım süresi tespit edildikten sonra, mahallinde bilirkişi marifetiyle keşif yapılarak, söz konusu evdeki elektrikli aletlerin durumu itibariyle kurulu güç ve mümkün olduğu taktirde de faaliyet durumuna göre bu aletlerin çalışma süreleri belirlenip böylece söz konusu dönemde normal kullanıma göre tüketebileceği ortalama elektrik miktarı bilirkişiye hesaplattırıldıktan sonra bulunacak değerin tükettiği miktarla uyumlu olup olmadığına ve tutanak öncesi tüketimlerle tutanak sonrası tüketimler arasında fark oluşup oluşmadığına dair bilirkişiden rapor alınıp sanığın karşılıksız yararlanma kastıyla hareket edip etmediği belirlendikten sonra hukuki durumunun tayin ve tespiti gerekirken eksik araştırma ve inceleme sonucu, yazılı şekilde karar verilmesi,
+3-02.07.2012 tarihinde kabul edilip 28344 sayılı Resmi Gazetede yayımlanan ve 05.07.2012 tarihinde yürürlüğe giren 6352 sayılı “Yargı Hizmetlerinin Etkinleştirilmesi Amacıyla Bazı Kanunlarda Değişiklik Yapılması ve Basın Yoluyla İşlenen Suçlara İlişkin Dava ve Cezaların Ertelenmesi Hakkındaki” Kanun’un geçici 2. maddesinin 1. ve 2. fıkrası hükümleri birlikte ele alınıp değerlendirildiğinde yapılan değişiklikle amaçlananın bu kapsam dâhilindeki suçlar bakımından kurum zararının ödenmesi halinde, olayın sanığı hakkında ceza verilmesine yer olmadığı kararı verilerek işin esasına girilmesinin önlenmesi olduğu gözetilerek, sanığa bilirkişi tarafından normal tarifeye göre hesaplanacak olan cezasız kaçak kullanım bedelini ödeyerek şikayetçi kurumun zararını gidermesi halinde 6352 sayılı Yasanın Geçici 2/2 maddesi gereğince haklarında ceza verilmesine yer olmadığına karar verileceğine dair bildirimde bulunularak sonucuna göre sanığın hukuki durumunun belirlenmesi zorunluluğu,
+Kabule göre de;
+Sanık hakkında verilen kısa süreli hapis cezasının ertelenmesi karşısında; 5237 sayılı TCK' nın 53/1. maddesinin uygulanmasına karar verilmesi suretiyle aynı yasanın 53/4. maddesine aykırı davranılması,
+Bozmayı gerektirmiş, sanık ...' ün temyiz itirazı bu itibarla yerinde görülmüş olduğundan, hükmün açıklanan nedenlerle tebliğnameye uygun olarak BOZULMASINA, 01.07.2015 tarihinde oy birliğiyle karar verildi.
