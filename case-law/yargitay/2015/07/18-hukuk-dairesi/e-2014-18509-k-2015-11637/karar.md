@@ -1,0 +1,25 @@
+18. Hukuk Dairesi 2014/18509 E. , 2015/11637 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+Vek.Av....
+DAVALILAR : 1-... Vek.Av....
+2-... vd.
+
+Dava dilekçesinde, taşınmazda kat mülkiyeti tesis edilerek ortaklığın giderilmesi istenilmiştir. Mahkemece davanın kabulüne karar verilmiş, hüküm taraf vekillerince temyiz edilmiştir.
+
+Y A R G I T A Y K A R A R I
+
+Temyiz istemlerinin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+Davacı vekili dava dilekçesinde,... parselde kayıtlı paylı mülkiyete tabi üzerinde yapı bulunan taşınmazdaki ortaklığın 634 sayılı Yasanın 10. maddesinde öngörülen kat mülkiyetine geçilmek suretiyle giderilmesini istemiş, mahkemece davanın kabulüne karar verilmiştir.
+Dosyada toplanan belge ve bilgiler ile özellikle bilirkişi raporları içeriğinden, dava konusu taşınmaz üzerinde yapı olduğu, ancak davalı ...'e isabet ettiği beyan edilen zemin kattaki dükkan dışında diğer bağımsız bölümlere dair herhangi bir incelemenin mevcut olmadığı anlaşılmaktadır.
+Kat Mülkiyeti Yasası'nın 10. maddesi hükmüne göre kat mülkiyetine konu olmaya elverişli bir taşınmaz üzerindeki ortaklığın giderilmesi davasında, ortak maliklerden birinin yargılamanın herhangi bir aşamasında paylaşmanın kat mülkiyeti kurulması yoluyla yapılmasını istemesi durumunda hakim, Kat Mülkiyeti Yasası'ndaki yasal koşulların oluşması halinde ve 12. maddedeki belgeleri de tamamlattırıp taşınmaz mülkiyetinin kat mülkiyetine çevrilmesine ve paylar denkleştirilmek suretiyle bağımsız bölümlerin ortaklara ayrı ayrı özgülenmesine karar vermelidir.
+Kat Mülkiyeti Yasası hükümlerine uygun olarak, üzerinde kat mülkiyetine elverişli yapı bulunan ortak taşınmazda kat mülkiyetine geçilebilmesi için, üzerindeki yapının mimari projesine uygun biçimde tamamlanmış ya da projesi olmamakla birlikte fiili durumuna göre çizdirilmiş imara ve fenne uygunluğu ilgili makamca onaylanmış projesinin olması, bağımsız bölümlerinin başlı başına kullanmaya elverişli bulunması (M.1), yapının tümünün kargir olması (M.50/2) ve her paydaşa en az bir bağımsız bölüm düşmesi, ayrıca 12. maddede yazılı belgelerin (belediyeden onaylı proje, yapı kullanma belgesi ve yönetim planı) tamamlattırılması gerekmektedir. Bu koşulların gerçekleşmesi durumunda anılan ../...
+
+2014/18509-2015/11637 -2-
+
+Yasa'nın 10. maddesinin son fıkrası hükmünce taşınmazda kat mülkiyetine geçilebilecek ve açılan davada ortaklığın bu yolla giderilmesine karar verilebilecektir.
+Yargıtay’ın yerleşmiş uygulamalarında, tamamlanmış yapının fiili durumu ile onaylı projesi arasında aykırılıkların bulunması ya da yapının imara uygun ancak projesiz inşa edilmiş olması gibi kat mülkiyeti kurulmasına engel oluşturan eksikliklerin mevcut olması durumunda hemen kat mülkiyeti kurulamayacağı sonucuna varılmayarak, bu eksikliklerin giderilip yasal koşullara uygun hale getirilmesi mümkün ise bunun isteyen tarafa tamamlattırılması yoluna gidilmesi gerektiği kabul edilmektedir.
+Dava konusu taşınmaz üzerindeki yapının katlarının paydaşlardan her birine en az bir kat özgülenecek sayıda olduğundan bu yönüyle üzerinde kat mülkiyeti kurulmasına elverişli ise de, kat mülkiyetine geçiş için bunlar yeterli olmayıp, yukarıda açıklanan diğer tüm koşulların (12. maddede yazılı belgelerin) varlığını da aramak gerekir. Ayrıca yapının her bir katının bir bağımsız bölüm olarak kullanılması mümkün olacak nitelikte olup olmadığı açısından da incelenmesi gerekmektedir.
+Ortaklığın kat mülkiyeti kurularak giderilmesi davalarının özelliği olarak gerek davacı taraf ve gerekse davalı taraf aynı haklara sahiptir.
+Bu bakımdan somut olayda mahkemece; dava konusu taşınmaz üzerindeki yapıda her bir bağımsız bölümün (konumu, yüzölçümü, kullanım amacı ve eklentileri yerinde incelenip irdelenerek) değeri ve bu değere göre özgülenecek arsa payı uzman bilirkişi aracılığıyla saptanıp varsa fiili taksime göre, öncelikle davacı kooperatif ile davalı ve diğer paydaşlar arasında taksime dair sözleşme ve bağımsız bölümlerin dağıtımına dair varsa kura çekimi sonuçları bunun göz önünde bulundurulması, taksim yoksa çekilecek kura ile önce her paydaşa birer bağımsız bölüm özgülendikten ve gerekiyorsa bedel farkı nedeni ile ödenecek ivaz da belirlenmek suretiyle payların denkleştirilmesi, yönetim planının paydaşlar (tanınan süreye rağmen) tarafından imzalamaktan kaçınılması halinde imzalanmış sayılması suretiyle tahkikatın ikmal edilmesinden sonra kat mülkiyetine geçiş yoluyla ortaklığın giderilmesine, belirtilen koşulların oluşmaması halinde ise taşınmazın satışına karar verilmesi gerekirken, davalı tarafa mehil verilip yerine getirmediğinden bahisle ve yukarıda açıklanan hususları içermeyen bilirkişi raporu hükme esas alınarak yetersiz araştırma ve eksik inceleme sonucu karar verilmesi doğru görülmemiştir.
+Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA, temyiz peşin harçlarının istek halinde temyiz edenlere iadesine, 01.07.2015 gününde oybirliğiyle karar verildi.
