@@ -1,0 +1,10 @@
+4. Hukuk Dairesi 2015/5375 E. , 2015/8931 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacılar ... ve diğerleri vekili Avukat ... tarafından, davalı ... aleyhine 27/07/2009 gününde verilen dilekçe ile maddi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın ve birleşen davaların kısmen kabulüne dair verilen 08/01/2015 günlü kararın Yargıtay’ca incelenmesi davalı tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dava, haksız eylem nedeni ile maddi tazminat istemine ilişkindir. Mahkemece, davanın ve birleşen davaların kısmen kabulüne karar verilmiş; hüküm, davalı vekili tarafından temyiz olunmuştur.
+Davalı vekili, 08/01/2015 günlü karar duruşmasına Kayseri İş Mahkemesi'nde duruşması olduğunu ve duruşmaya katılmayacağını bildirerek mazeret dilekçesi göndermiş, mahkemece davalı vekilinin mazeretinin kabulüne karar verildiği halde davalı vekilinin yokluğunda yargılamaya devam edilerek davanın esası hakkında karar verilmiştir.
+Hukuk Muhakemeleri Kanunu 27. maddesi “Davanın tarafları, müdahiller ve yargılamanın diğer ilgilileri, kendi hakları ile bağlantılı olarak hukuki dinlenilme hakkına sahiptirler. Bu hak; yargılama ile ilgili olarak bilgi sahibi olunmasını, açıklama ve ispat hakkını, mahkemenin, açıklamaları dikkate alarak değerlendirmesini ve kararların somut ve açık olarak gerekçelendirilmesini, içerir.” hükmünü düzenlemektedir.
+Mahkemece yasal düzenlemeler gözetilerek davalı vekilinin mazereti kabul edildiğine göre, yeni duruşma günü ve saati bildirilerek, usulün davalı vekiline tanıdığı hakların kullanılmasına olanak sağlanması gerekirken, davalının savunma hakkı kısıtlanarak işin esası ile ilgili hüküm kurulmuş olması usul ve yasaya aykırı olup bozmayı gerektirmiştir.
+SONUÇ: Temyiz olunan kararın yukarıda gösterilen nedenle BOZULMASINA, bozma nedenine göre davalının diğer temyiz itirazlarının şimdilik incelenmesine yer olmadığına ve peşin alınan harcın istek halinde geri verilmesine 01/07/2015 gününde oybirliğiyle karar verildi.
