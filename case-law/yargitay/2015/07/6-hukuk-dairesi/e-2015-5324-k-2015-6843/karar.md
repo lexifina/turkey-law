@@ -1,0 +1,6 @@
+6. Hukuk Dairesi 2015/5324 E. , 2015/6843 K.
+
+"İçtihat Metni"MAHKEMESİ : Sulh Hukuk Mahkemesi
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı tahliye davasına dair karar, davacılar tarafından süresi içinde temyiz edilmiş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Dosya daha önce Dairemizce verilen 16.04.2015 tarihli geri çevirme kararı ile, davacı vekili tarafından sunulan temyiz dilekçesinin davalılardan....'ne tebliğine dair belgeye dosya arasında rastlanmadığı belirtilerek, temyiz dilekçesinin adı geçen davalıya tebliği ile temyize cevap süresinin beklenmesi ondan sonra gönderilmesi için dosyanın mahalline geri çevrilmesine karar verilmiş ise de, geri çevirme kararı gereği yerine getirilmemiştir. Dosya evrakı üzerine konularak gönderilen 05.03.2015 tarihli tebligat mahkemece verilen gerekçeli kararın davalı temsilcisine tebliğine ilişkin olup, tebliğ belgesinde davacı tarafından sunulan temyiz dilekçesinin eklendiğine ilişkin bir ibare bulunmamaktadır. Bu sebeple geri çevirme kararı gereğinin titizlikle yerine getirilerek davacı vekili tarafından sunulan temyiz dilekçesinin adı geçen davalıya tebliği ile temyize cevap süresinin beklenmesi ondan sonra gönderilmesi için dosyanın mahalline GERİ ÇEVRİLMESİNE, 02.07.2015 tarihinde oybirliğiyle karar verildi.
