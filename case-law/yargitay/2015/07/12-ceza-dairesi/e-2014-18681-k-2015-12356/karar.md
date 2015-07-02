@@ -1,0 +1,7 @@
+12. Ceza Dairesi 2014/18681 E. , 2015/12356 K.
+
+"İçtihat Metni"Mahkemesi : Ağır Ceza Mahkemesi
+Suç : Taksirle öldürme
+
+Taksirle öldürme suçundan sanıkların beraatlerine ilişkin hükümler, katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+CMK'nın 237/1. maddesinde, mağdur, suçtan zarar gören gerçek ve tüzel kişiler ile malen sorumlu olanların, ilk derece mahkemesindeki kovuşturma evresinin her aşamasında hüküm verilinceye kadar şikayetçi olduklarını bildirerek kamu davasına katılabilecekleri belirtilmiş olup, aynı Kanun'un 237/2. maddesinin, “Kanun yolu muhakemesinde davaya katılma isteğinde bulunulamaz. Ancak, ilk derece mahkemesinde ileri sürülüp reddolunan veya karara bağlanmayan katılma istekleri, kanun yolu başvurusunda açıkça belirtilmişse incelenip karara bağlanır.” hükmü de nazara alındığında, usulüne uygun olarak davetiye tebliğ edilip, duruşma günü bildirilen müştekilerden ...'in ölenlerin kardeşi olduğu, 29.01.2009 tarihli duruşmada şikayetçi olmadığını beyan ettiği, müştekilerden ölenlerin anne ve babası olan ... ve . ...'in 04.06.2009 tarihli duruşmada şikayetçi olmadıklarını bildirerek CMK'nın 237/1. maddesi uyarınca katılan sıfatını almadıkları anlaşılmakla, hükmü temyize hakları bulunmaması nedeniyle 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK’un 317. maddesi uyarınca müştekilerin temyiz isteminin REDDİNE, 02.07.2015 tarihinde oybirliğiyle karar verildi.
