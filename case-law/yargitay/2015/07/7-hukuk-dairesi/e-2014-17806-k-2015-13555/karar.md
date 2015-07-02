@@ -1,0 +1,23 @@
+7. Hukuk Dairesi 2014/17806 E. , 2015/13555 K.
+
+"İçtihat Metni"Mahkemesi : Samandağ 1. Asliye Hukuk Mahkemesi
+(İş Mahkemesi Sıfatıyla)
+Tarihi : 20/02/2014
+Numarası : 2012/1103-2014/60
+
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi taraf vekillerince istenilmekle, temyiz isteklerinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+1-Dosyadaki yazılara, hükmün Dairemizce de benimsenmiş bulunan yasal ve hukuksal gerekçeleriyle dayandığı maddi delillere ve özellikle bu delillerin takdirinde bir isabetsizlik görülmemesine göre davalının tüm, davacının aşağıdaki bendin kapsamı dışında kalan temyiz itirazlarının reddine,
+2-Davacı, iş akdinin haksız nedenle sona erdirildiğini iddia ederek kıdem tazminatı alacağının davalıdan tahsilini talep etmiştir.
+Davalı, davanın reddine karar verilmesi gerektiğini savunmuştur.
+Mahkeme, davanın kabulüne karar verilmiştir.
+Kıdem tazminatı hesabında dikkate alınması gereken ücret noktasında taraflar arasında uyuşmazlık söz konusudur.
+Kıdem tazminatı hesabında esas alınacak ücret, işçinin son ücretidir. Başka bir anlatımla, iş sözleşmesinin feshedildiği anda geçerli olan ücrettir. İhbar öneli tanınmak suretiyle yapılan fesihte önelin bittiği tarihte fesih gerçekleştiğinden, önelin bittiği tarihteki ücret esas alınmalıdır. Bildirim öneli tanınmaksızın ve ihbar tazminatı da ödenmeden (tam olarak ödenmeden) işverence yapılan fesih durumunda ise, bildirim öneli sonuna kadar işyerinde uygulamaya konulan ücret artışından, iş sözleşmesi feshedilen işçinin de yararlanması ve tazminatının bu artan ücret esas alınarak hesaplanması gerekir.
+Somut olayda, davacının iş akdi 25.01.2008 tarihinde son bulmuştur. 2007 Aralık ayı ücret bordrosuna göre davacının ücreti brüt 1. 713,90 TL olarak tahakkuk ettirilmiştir. 2008 Ocak ayında ise 24 gün üzerinden tahakkuk ettirilen ücretin 1.330,80 TL olduğu ve bu miktarın 30 güne tekabül eden brüt tutarının 1.663,50 TL şeklinde 2007 Aralık ayından daha düşük tahakkuk ettirildiği anlaşılmaktadır. Mahkemece yapılacak iş, bu farkın asgari geçim indiriminden kaynaklanıp kaynaklanmadığı araştırılarak asgari geçim indiriminden kaynaklanıyorsa şimdiki gibi, kaynaklanmıyorsa 2007 Aralık ayındaki ücretin son gerçek ücret olduğu kabul edilerek davacının kıdem tazminatını bu ücrete göre hesaplayarak çıkacak sonuca göre karar vermektir.
+O halde davacı vekilinin bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve karar bozulmalıdır.
+SONUÇ: Temyiz olunan kararın yukarıda yazılı nedenle BOZULMASINA, peşin alınan temyiz harcının istek halinde davacıya iadesine, aşağıda yazılı temyiz harcının davalıya yükletilmesine, 02.07.2015 gününde oyçukluğu ile karar verildi.
+
+KARŞI OY
+
+4857 sayılı Yasanın 120.maddesinde 1475 sayılı İş Kanununun 14.maddesi hariç diğer maddelerinin yürürlükten kaldırıldığı, geçici 1'inci maddesinin ikinci fıkrasında ise bu Kanunun 120'nci maddesi ile yürürlükte bırakılan 1475 sayılı İş Kanununun 14'üncü maddesinini birinci fıkrasının 1'inci ve 2'nci bendi ile onbirinci fıkrasında anılan Kanunun 16, 17 ve 26'ncı maddelerine yapılan atıfların, bu Kanunun 24, 25 ve 32'nci maddelerine yapılmış sayılacağı bildirilmiştir.
+1475 sayılı Yasanın 14'üncü maddesinde kıdem tazminatına esas olacak ücretin hesabında 26'ncı maddenin birinci fıkrasında yazılı ücrete ilaveten işçiye sağlanmış olan para ve para ile ölçülmesi mümkün akdi ve kanundan doğan menfaatlerin gözönünde tutulacağı ifade edilmiş, 4857 sayılı Yasanın 32'nci maddesinde ise genel anlamda ücretin "bir kimseye bir iş karşılığında işveren veya üçüncü kişiler tarafından sağlanan ve para olarak ödenen tutar" olarak tarif edilmiştir.
+Asgari geçim indirimi ile bireyin veya ailenin asgari geçim düzeyini sağlayacak bölümünün toplam gelirden düşülerek vergi dışı bırakılması suretiyle işçiye Devlet tarafından sağlanan kanuni ve nakdi bir yardımdır. 1475 sayılı Yasanın 14'üncü maddesine göre kıdem tazminatına esas alınacak ücretin hesabında para ile ölçülebilecek "KANUNDAN" doğan menfaatlerin gözönünde tutulacağının, 4857 sayılı Yasanın 32'nci maddesindede ücretin bir kimseye bir iş karşılığında işveren veya "üçünçü kişiler tarafından sağlanan ve "para" olarak ödenen tutar olarak tarif edilmesine göre davacı işçiye Devlet tarafından Kanunla vergi indirimi şeklinde sağlanan parasal bir menfaat olan asgari geçim indirimi tutarının kıdem tazminatı hesabında esas alınacak giydirilmiş ücretin bulunmasında nazara alınması gerektiğinden kıdem tazminatı hesabının 2007 Aralık ayı ücreti üzerinden yapılması için mahkeme kararının bozulması görüşünde olduğumdan Sayın Çoğunluğun bozma kararı gerekçesine katılmıyorum.
