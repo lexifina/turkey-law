@@ -1,0 +1,21 @@
+18. Hukuk Dairesi 2015/9430 E. , 2015/11760 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Dava dilekçesinde, Kamulaştırma Kanununun 4650 Sayılı Kanunla değişik hükümleri uyarınca, ... parsel sayılı taşınmazın kamulaştırma bedelinin tespiti ve idare adına tescili istenilmiştir. Mahkemece davanın kabulüne karar verilmiş, hüküm davacı vekili tarafından temyiz edilmiştir.
+Y A R G I T A Y K A R A R I
+
+Temyiz isteminin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+Mahkemece yapılan araştırma ve inceleme ile alınan bilirkişi raporu karar vermeye yeterli değildir.
+Şöyle ki;
+2942 sayılı Kamulaştırma Kanununun 4650 sayılı Kanunla değişik 11. maddesinin 1. fıkrasının (g) bendi gereğince, arsalarda değerlendirme gününden önceki özel amacı olmayan emsallerin satış değeri esas alınarak değerinin tespit edilmesi gerektiğinden, gerçekçi ve doğru sonuca ulaşılabilmesi için, emsal alınan taşınmazın satış tarihinin değerlendirme tarihinden önce ve değerlendirme tarihine yakın bulunması, dava konusu taşınmaza örnek teşkil edebilecek nitelikte, dava konusu taşınmaz ile aynı veya yakın semtlerde bulunması, topografik yapısı, manzarası, konumu, üzerinde yapılabilecek inşaat ve katlar için izin ve ruhsat sınırları, yüzölçümü, imar uygulamasına konu edilmiş olup olmadığı, sokak, cadde veya şehir alanlarına cephesi ve mesafesi gibi yönlerden benzer veya yakın özelliklere sahip bulunmalıdır.
+Emsalin kamulaştırılan taşınmazla aynı konumda olması, taşınmaza yakın mesafede bulunması, aynı nitelik ve özellikleri taşıması, benzer yüzölçümünde olması veya kamulaştırmaya yakın günlerde satılması zorunlu değildir. Aynı özellik ve nitelikleri taşıyan başka yerlerde bulunan ve değerlendirme gününden önce satılmış olan taşınmazlar da emsal alınabilir. Bu emsalin satış fiyatına Türkiye İstatistik Kurumu üretici fiyat endeksi uygulanmak suretiyle değerlendirme tarihinde oluşan fiyatı bulunduktan sonra dava konusu taşınmazla karşılaştırılıp incelenerek aradaki farklılıklar belirtilip üstün ve eksik yönleri açıklanmalı, bu nitelik ve farklılıkların taşınmazın değerine olan etkilerinin ne olduğu belirtilmeli ve bu suretle yapılacak karşılaştırma ile dava konusu taşınmazın değeri belirlenmelidir.
+./..
+
+2015/9430-11760 -2-
+
+İncelenen emsal imar parseli olup da dava konusu taşınmazın bu nitelikte olmaması halinde, dava konusu taşınmazın yapılacak karşılaştırmadan sonra bulunacak değerinden, İmar Yasası da gözetilerek, düzenleme ortaklık payına tekabül edecek oranda indirim yapılması gerektiği de dikkate alınmalıdır.
+2942 sayılı Yasa'nın 4650 sayılı Yasa ile değişik 11. maddesinin 1. fıkrasının (d) bendi gereği emlak vergi değerlerinin de dava konusu taşınmazın emsalle karşılaştırılmasında gözönünde tutulması gerekir. Buna göre dava konusu taşınmaz ve emsalin emlak vergisine esas tutulan asgari 2013 yılı itibariyle belirlenen m² değerlerinin ilgili belediye başkanlığından getirtilerek karşılaştırılması ve değerlendirmeye esas alınan oranlar fahiş ölçüde farklı olduğunda bu farklılık ve çelişkinin giderilmiş olması gerekir.
+Bilirkişi kurulunca somut emsal alınan Alaşar Mahallesi 4490 ada 13 parsel sayılı taşınmazın 16.08.2007 tarihli satış akit tablosunun incelenmesinde, belediyenin bir anonim şirkete satışı olup, bu satışın tarafları ve taşınmazların nitelikleri dikkate alındığında ticari amaçlı bir satış olduğu ve taşınmazın gerçek değerini yansıtmadığı izlenimini uyandırdığı anlaşılmaktadır. Bu nedenle, emsal olacak nitelikte olmadığı ve gerçekçi olmayan yanıltıcı sonuçlara götüreceği kuşkusuzdur.
+Mahkemece, tarafların vereceği ya da re'sen belirlenecek emsal kayıtlar tapu müdürlüğünden getirtildikten ve bunların imar parseli olup olmadığı sorulup saptandıktan sonra yukarıda açıklanan esaslara uygun incelemeyi ve sonucunu içeren ek bilirkişi raporları alınıp hasıl olacak sonuca göre karar verilmelidir. Mahkemece tüm bu hususlara riayet edilmeksizin düzenlenen rapor doğrultusunda hüküm kurulması doğru görülmemiştir.
+Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA, temyiz peşin harcının istek halinde temyiz edene iadesine, 02.07.2015 gününde oybirliğiyle karar verildi.
