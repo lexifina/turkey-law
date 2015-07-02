@@ -1,0 +1,8 @@
+19. Ceza Dairesi 2015/7702 E. , 2015/3598 K.
+
+"İçtihat Metni"Tebliğname No : KYB - 2015/153789
+
+5809 sayılı Elektronik Haberleşme Kanunu'na muhalefet suçundan sanık Y.. M..'un, 5809 sayılı Kanun’un 56/4, 63/10 ve 5237 sayılı Türk Ceza Kanunu'nun 52/2 maddeleri uyarınca 1.000,00 Türk lirası adli para cezası ile ayrı ayrı 7 kez cezalandırılmasına dair Şanlıurfa 2. Asliye Ceza Mahkemesinin 25/09/2014 tarihli ve 2012/398 esas, 2014/1043 sayılı kararı aleyhine Yüksek Adalet Bakanlığının 14/04/2015 gün ve 26516 sayılı kanun yararına bozma istemini içeren yazısı ekindeki dava dosyası Yargıtay Cumhuriyet Başsavcılığının 11/05/2015 gün ve KYB.2015-153789 sayılı ihbarnamesi ile daireye verilmekle okundu.
+Anılan ihbarnamede;
+Dosya kapsamına göre, Şanlıurfa 2. Asliye Ceza Mahkemesinin 2012/398 esas sayılı dosyası ile birleştirilen aynı sanık hakkındaki aynı mahkemenin 2013/328 esas sayılı dosyasının iddianamesi sanığa tebliğ edilmeden, bu dosyadaki atılı suç yönünden sanığın savunması alınmadan savunma hakkı kısıtlanmak suretiyle hüküm kurulmasında isabet görülmediği gerekçesiyle 5271 Sayılı Ceza Muhakemesi Kanunu’nun 309.maddesi uyarınca anılan kararın kanun yararına bozulması isteminde bulunulmakla gereği görüşülüp düşünüldü;
+Yargıtay Cumhuriyet Başsavcılığının kanun yararına bozma istemine dayanan ihbarname içeriği yerinde görüldüğünden, Şanlıurfa 2. Asliye Ceza Mahkemesinin 25/09/2014 tarihli ve 2012/398 esas, 2014/1043 karar sayılı kararının 2013/328 esas sayılı dosya yönünden CMK’nın 309/4. maddesi uyarınca BOZULMASINA, müteakip işlemlerin mahallinde mahkemesince yapılmasına, 02/07/2015 tarihinde oybirliğiyle karar verildi.
