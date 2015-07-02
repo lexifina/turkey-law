@@ -1,0 +1,13 @@
+10. Hukuk Dairesi 2015/14720 E. , 2015/13591 K.
+
+"İçtihat Metni"Mahkemesi : Asliye Hukuk (İş) Mahkemesi
+Dava, hizmet ve sigorta primine esas kazanç tutarının tespiti istemine ilişkindir.
+Mahkemece uyulan bozma ilamı sonrasında, davanın kısmen kabulüne karar verilmiştir.
+Hükmün, taraflar avukatlarınca temyiz edilmesi üzerine Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+1-) Davalı ... vekilinin temyiz istemi yönünden;
+5521 sayılı İş Mahkemeleri Kanununun 8. maddesi gereğince iş mahkemesinin nihai kararları 8 gün içinde temyiz edilebilmekte olup 16.03.2015 tarihinde tebliğ edilen karara karşı yasal süre geçtikten sonra 25.03.2015 günü temyiz yoluna başvurulduğundan, 01.06.1990 gün ve 1989/3 Esas - 1990/4 Karar sayılı Yargıtay İçtihadı Birleştirme Kararı da dikkate alınarak temyiz dilekçesinin süre aşımı nedeniyle reddi gerekmektedir.
+2-) Davacı vekili ile davalı SGK Başkanlığı vekilinin temyiz itirazları yönünden, dosyadaki yazılara, toplanan delillere ve hükmün dayandığı gerektirici sebeplere göre aşağıdaki bendin kapsamı dışında kalan itirazların reddi gerekir.
+Davalı işverene ait işyerinde 08.08.1999 – 25.07.2010 tarihleri arasında hizmet akdine tabi olarak geçmesine karşın davalı Kuruma bildirilmeyen çalışma sürelerinin ve sigorta primine esas kazanç tutarının tespitine ilişkin davanın yasal dayanakları 506 sayılı Kanunun 77. ve 79/10. maddeleri ile 5510 sayılı Kanunun 80. ve 86/9. maddeleri olup mahkemece yapılan yargılamada, hüküm altına alınan dönemlere ilişkin bir kısım tarihlerde maddi hataya düşülmesi, usul ve yasaya aykırı olup bozma nedenidir.
+Ne var ki bu aykırılıkların giderilmesi yeniden yargılama yapılmasını gerektirmediğinden karar bozulmamalı, 6100 sayılı Hukuk Muhakemeleri Kanununun Geçici 3. maddesinin yollamasıyla 1086 sayılı Hukuk Usulü Muhakemeleri Kanununun 438. maddesi gereğince düzeltilerek onanmalıdır.
+S O N U Ç : 1-) Davalı ... vekilinin temyiz dilekçesinin süre aşımı nedeniyle REDDİNE,
+2-) Davacı vekili ile davalı Kurum vekilinin temyiz itirazları yönünden, hükmün 1 numaralı bendinde yer alan “01/03/2000 – 31/03/2000” tarihlerinin çıkartılarak yerine “01/03/2001 – 31/03/2001” tarihlerinin, “01/03/2002 – 31/03/2003” tarihlerinin çıkartılarak yerine “01/03/2003 – 31/03/2003” tarihlerinin, “01/07/2003 – 30/11/2004” tarihlerinin çıkartılarak yerine “01/07/2003 – 30/11/2003” tarihlerinin, “30/11/2011” tarihinin çıkartılarak yerine “30/11/2007” tarihinin, “180” rakamlarının çıkartılarak yerine “120” rakamlarının yazılmasına ve bu şekliyle hükmün DÜZELTİLEREK ONANMASINA, 02.07.2015 gününde oybirliğiyle karar verildi.
