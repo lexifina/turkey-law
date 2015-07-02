@@ -1,0 +1,25 @@
+9. Hukuk Dairesi 2014/10745 E. , 2015/23837 K.
+
+"İçtihat Metni"MAHKEMESİ : İŞ MAHKEMESİ
+DAVA : Davacı, kıdem tazminatı, ihbar tazminatı ile yıllık izin ücreti, fazla mesai ücreti, hafta tatili ücreti, genel tatil ücreti ve asgari geçim indirimi alacaklarının ödetilmesine karar verilmesini istemiştir.
+Yerel mahkemece, davanın kısmen kabulüne karar verilmiştir.
+
+Hüküm süresi içinde davalı avukatı tarafından temyiz edilmiş olmakla, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten sonra dosya incelendi, gereği konuşulup düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+A) Davacı İsteminin Özeti:
+Davacı vekili, davacının 1986 yılında davalıya ait işyerinde işe girdiğini, 2002 yılında emekli olmasına rağmen çalışmaya devam ettiğini, bu tarihte herhangi bir ödeme yapılmadığını, aylık ücreti 1.500,00 TL olmasına rağmen asgari ücret üzerinden kuruma bildirildiğini, 01.01.2010 tarihinde iş sözleşmesinin haksız feshedildiğini, izinlerin eksik kullandırıldığını, fazla mesai yaptığını, tatillerde çalıştığını, karşılığı ücretlerinin ödenmediğini, ihtarname ile alacaklarını istemesine rağmen ödenmediğini belirterek kıdem ve ihbar tazminatı ile yıllık ücretli izin, fazla mesai ve tatil çalışmaları karşılığı ücret ve asgari geçim indirim alacağının davalıdan tahsiline karar verilmesini talep etmiştir.
+B) Davalı Cevabının Özeti:
+Davalı işveren vekili zamanaşımı itirazı yanında davacının istifa ederek ayrıldığını, izin kullandığını, fazla mesai ve tatillerde çalışmadığını savunmuş, ibraname sunmuştur.
+C) Yerel Mahkeme Kararının Özeti:
+Mahkemece yapılan yargılama sonunda, davacının davalı şirkette belirsiz süreli iş akdi ile çalıştığı, daha sonra sözleşmesinin feshedildiği, yapılan feshin bilirkişi raporundaki yerinde görülen gerekçelere göre haksız olduğu, aldırılan bilirkişi raporunda davacının hak ettiği alacak miktarlarının İş hukuku ilkeleri çerçevesinde usulünce ve gerekçeleri de belirtilerek gösterildiği, hesaplama yönteminin mahkememizce de benimsendiği, bilirkişinin tarafsızlığına ilişkin taraf vekillerince bir iddianın ortaya atılmadığı rapora yapılan eleştirilerin teknik boyutta kaldığı bu yönü ile mevcut raporun hüküm vermeye yeter nitelikte olduğu sonucuna varıldığı gerekçesi ile davanın kısmen kabulüne karar verilmiştir.
+D) Temyiz:
+Karar davalı vekili tarafından temyiz edilmiştir.
+E) Gerekçe:
+Anayasa’nın 138 ve 141. maddeleri uyarınca Hakimler, Anayasaya, kanuna ve hukuka uygun olarak vicdanı kanaatlerine göre hüküm verirler ve bütün mahkemelerin her türlü kararları gerekçeli olarak yazılır. Bu gerekçede hukuki esaslara ve kurallara dayanmalı, nedenleri açıklanmalıdır.
+Diğer taraftan 01.10.2011 tarihinde yürürlüğe giren 6100 Sayılı HMK.’un 27. Maddesinde hukuki dinlenilme hakkı kurala bağlanmıştır. Hukukî dinlenilme hakkı, Anayasanın 36 ncı maddesinde ve Avrupa İnsan Hakları Sözleşmesinin 6 ncı maddesinde düzenlenen adil yargılanma hakkının en önemli unsurudur. Hukuki Dinlenilme Hakkı” gereğince davanın tarafları, müdahiller ve yargılamanın diğer ilgilileri, kendi hakları ile bağlantılı olarak hukuki dinlenilme hakkına sahip olup, bu hakkın yargılama ile ilgili olarak bilgi sahibi olunmasını, açıklama ve ispat hakkını, mahkemenin, açıklamaları dikkate alarak değerlendirmesini ve kararların somut ve açık olarak gerekçelendirilmesini içermektedir. Mahkemeler, kararlarını somut ve açık bir şekilde gerekçelendirmek zorundadırlar. Eksik, şeklî ve görünüşte gerekçe yazılması adil yargılanma hakkının (hukukî dinlenilme hakkının), ihlâlidir.
+HMK.’un 297. maddesinde de, verilecek hükümde tarafların iddia ve savunmalarının özetinin, anlaştıkları ve anlaşamadıkları hususların, çekişmeli vakıalar hakkında toplanan delillerin, delillerin tartışılması ve değerlendirilmesinin, sabit görülen vakıalarla bunlardan çıkarılan sonuç ve hukuki sebeplerin yer alması gerektiği açıkça vurgulanmıştır. Kararın gerekçesinde maddi olay saptanmalı, hukuki niteliği ve uygulanacak hukuki kurallar belirlenmeli, bu konuda gerekli inceleme ve delillerden sözedilmeli, hukuk kuralları somut olaya uygulanmalı ve sonunda hüküm kurulmalıdır. Maddi olgularla hüküm fıkrası arasındaki hukuki bağlantı da ancak bu şekilde kurulabilecek, ayrıca yasal unsurları taşıyan bu gerekçe sayesinde, kararların doğruluğunun denetlenebilmesi mümkün olacaktır.
+Somut uyuşmazlıkta, mahkeme gerekçeyi bilirkişi raporuna dayandırmıştır. Hukuki nitelendirme ve gerekçelendirme hakime aittir. Somut uyuşmazlıkta davacının iddiası, davalının savunması üzerinde durulmamış, deliller özellikle istifa ve ibranamenin geçerliği, savunma ile çelişip çelişmediği tartışılmamış, maddi olay saptanmamış, kısaca karar gerekçesiz yazılmıştır. Bilirkişi raporuna atıf kararın gerekçeli olduğunu göstermez. Gerekçesiz karar yazılması, adil yargılanma hakkının ihlalidir. Kararın salt bu nedenle bozulmasına karar verilmiştir.
+F) Sonuç:
+Temyiz olunan kararın, sair yönleri incelenmeksizin yukarıda yazılı sebepten dolayı BOZULMASINA, peşin alınan temyiz harcının istek halinde ilgiliye iadesine 02/07/2015 tarihinde oybirliğiyle karar verildi.
