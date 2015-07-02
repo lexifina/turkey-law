@@ -1,0 +1,10 @@
+18. Hukuk Dairesi 2014/22151 E. , 2015/11813 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Dava dilekçesinde, eğitim öğretim giderinden kaynaklanan 9.011,37 TL alacağın ilişik kesme tarihinden itibaren işleyecek yasal faiziyle birlikte tahsili istenilmiştir. Mahkemece davanın kısmen kabulüne karar verilmiş, hüküm taraf vekillerince temyiz edilmiştir.
+Y A R G I T A Y K A R A R I
+Temyiz istemlerinin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+Davacı vekili dava dilekçesi ile davalı ...ı emrinde görevli iken disiplinsizlik ve ahlaki durum nedeniyle 11 Haziran 2009 tarihinde mecburi hizmet süresini tamamlamadan ilişiğinin kesildiğini, davalının ödeyeceği tazminat toplamının 14.361,37 TL asıl alacak, 3.743,37 TL işlemiş faiz olmak üzere toplam 18.104,87 TL alacak tespit edildiğini, davalının 5.350,00 TL ödeme yaptığını, davalının asıl borcundan geriye kalan 9.011,37 TL alacağı kaldığını ileri sürerek, fazlaya ilişkin hakları saklı kalmak kaydıyla 9.011,37 TL alacağın 11 Haziran 2009 tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan tahsilini istemiş; mahkemece, davanın kısmen kabulüne karar verilmiştir.
+Dava, 926 Sayılı Türk Silahlı Kuvvetleri Personel Kanunu'ndan kaynaklanan eğitim ve öğretim alacağının tahsili istemine ilişkin olup, taraflar arasındaki uyuşmazlığın, “6000 sayılı Askeri Mahkemeler Kuruluşu ve Yargılama Usulü Kanunu ile Bazı Kanun ve Kanun Hükmünde Kararnamelerde Değişiklik Yapılmasına Dair Kanun” ile "09.11.2013 günlü Resmi Gazete'de yayımlanarak yürürlüğe girmiş bulunan Türk Silahlı Kuvvetleri Personelinin Öğrenim, Eğitim ve Yetiştirme Masraflarının Tespitine Dair Yönetmelikte Değişiklik Yapılmasına Dair Yönetmelik'in 1. maddesi ile yapılan düzenleme" ile ... üzere mahkeme hükmünün bozulması gerekmiştir.
+Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA, temyiz peşin harcının istek halinde temyiz edenlerden davalı tarafa iadesine, 02.07.2015 gününde oybirliğiyle karar verildi.
