@@ -1,0 +1,34 @@
+Ceza Daireleri Başkanlar Kurulu 2015/201 E. , 2015/512 K.
+
+"İçtihat Metni"Görevsizlik Kararı Veren
+Yargıtay Daireleri : 13 ve 11. Ceza Daireleri
+Mahkemesi : . Asliye Ceza
+
+Sanık F.. M..'in elektrik hırsızlığı suçundan TCK'nun 142/1-f maddesi uyarınca cezalandırılması istemiyle açılan kamu davasının yapılan yargılaması neticesi, eylemin mühür bozma suçunu oluşturduğu kabul edilerek aynı kanunun 204/1, 62 ve 53. maddeleri uyarınca mahkûmiyetine karar verilmiştir.
+Sanığın temyizi üzerine Yargıtay 13. Ceza Dairesince 22.04.2015 gün ve 20664-7473 sayı ile;
+"İddianamedeki nitelendirmeye, sevke, temyizin kapsamına, Yargıtay Kanununun 14. maddesine ve Yargıtay Büyük Genel Kurulunun 21.01.2013 gün 2013/1 sayılı kararına göre, işin incelenmesinin Yüksek 11. Ceza Dairesinin görevine girdiği, ..."
+Yargıtay 11. Ceza Dairesince de 11.06.2015 gün ve 5451-26997 sayı ile;
+"Tebliğname tarihinde yürürlükte olan Yargıtay Büyük Genel Kurulunun işbölümüne ilişkin 21.01.2013 gün ve 2013/1 sayılı kararı ile 2797 sayılı Yargıtay Kanununun 6545 sayılı Kanun ile değişiklikten önceki 14. maddesinde yer alan ‘ceza dairelerinin görevlerinin tayininde, davadaki tavsif esas alınır, muhtelif suçlara ait davalarda en ağırını incelemeye yetkili daire görevlidir’ hükmü uyarınca;
+21.03.2011 günlü iddianamede sanığın kaçak elektrik kullandığından bahisle TCK'nun 142/1-f maddesi gösterilmek suretiyle elektrik enerjisi hakkında hırsızlık suçu tavsif edilerek kamu davası açılmıştır.
+Bu itibarla, tebliğname tarihine, iddianamedeki sevk ve tavsife, temyizin kapsamına ve Yargıtay Kanununun 14. maddesine göre temyiz inceleme görevinin 13. Ceza Dairesine ait olduğu, ..."
+Gerekçesiyle karşılıklı görevsizlik kararları verilmiştir.
+Oluşan olumsuz görev uyuşmazlığının çözülmesi için Yargıtay Birinci Başkanlığına gönderilen dosya, Ceza Daireleri Başkanlar Kurulunca değerlendirilmiş ve açıklanan gerekçe ile karara bağlanmıştır.
+
+TÜRK MİLLETİ ADINA
+CEZA DAİRELERİ BAŞKANLAR KURULU KARARI
+Yargıtay 13 ve 11. Ceza Daireleri arasında oluşan ve çözülmesi gereken uyuşmazlık, hırsızlık suçundan açılan kamu davasının yapılan yargılaması neticesi sanık hakkında mühür bozma suçundan verilen mahkûmiyet hükmünün temyiz incelemesinin hangi Özel Dairece yapılması gerektiğinin belirlenmesine ilişkindir.
+2797 sayılı Yargıtay Kanununun Ceza Dairelerinin görevini düzenleyen 6110 sayılı Kanunla değişik 14. maddesinin üçüncü fıkrasının a bendi; "Daireler arasındaki işbölümünün belirlenmesinde dava açan belgedeki nitelendirme esas alınır, açıklama ile sevk maddelerinin uyumsuz olduğu durumlarda, açıklamaya itibar edilir" şeklinde iken, 28.06.2014 tarih ve 29044 sayılı Resmi Gazetede yayımlanarak yürürlüğe giren 6545 sayılı Kanunun 31. maddesi ile; "daireler arasındaki iş bölümünün belirlenmesinde mahkeme kararındaki nitelendirme, mahkûmiyet dışındaki kararlarda ise iddianame veya iddianame yerine geçen belgedeki nitelendirme esas alınır" şeklinde değiştirilmiş,
+2797 sayılı Yargıtay Kanununa 6545 sayılı Kanunun 37. maddesi ile eklenen Geçici 13/5. maddesinde; "Yargıtay Büyük Genel Kurulunun iş bölümünün onaylanmasına ilişkin kararı uygulanmaya başlayıncaya kadar bu kanunla yapılan değişiklikten önceki iş bölümüne ilişkin hükümler uygulanmaya devam olunur" düzenlemesi yapılmış, madde gerekçesinde de; "Yargıtay Büyük Genel Kurulunun işbölümünün onaylanmasına ilişkin kararı Resmi Gazetede yayımlanıp yürürlüğe girinceye kadar bu kanunla yapılan değişiklikten önceki işbölümüne ilişkin hükümler uygulanmaya devam olunacaktır" açıklamasına yer verilmiştir.
+6572 sayılı Kanunun 27. maddesi ile 2797 sayılı Yargıtay Kanununa eklenen Geçici 14. madde uyarınca yeniden oluşturulan Yargıtay Birinci Başkanlık Kurulu tarafından kabul edilerek 22.01.2015 gün ve 29244 sayılı Resmi Gazetede yayımlanıp 02.02.2015 tarihinde yürürlüğe giren 19.01.2015 gün ve 2015/8 sayılı işbölümü kararının "Yargıtay Ceza Daireleri İşbölümü Ortak Hükümler" başlıklı bölümünde de; "Daireler arasında iş bölümünün belirlenmesinde 28.06.2014 tarihinden önce düzenlenen tebliğnameler bakımından iddianame veya iddianame yerine geçen belgedeki nitelendirmeye göre görevli daire belirlenir. Bu tarihten sonra düzenlenen tebliğnameler bakımından ise mahkeme kararındaki nitelendirme, mahkûmiyet dışındaki kararlarda da iddianame veya iddianame yerine geçen belgelerdeki nitelendirme esas alınır" hükmü kabul edilmiştir.
+Öte yandan, ilkeleri Yargıtay Ceza Daireleri Başkanlar Kurulunun 13.11.2014 gün ve 245-281 sayılı kararı başta olmak üzere birçok kararında açıklandığı üzere; Yargıtay Daireleri arasındaki görev ilişkisi adli yargı ilk derece mahkemeleri arasında varolan ve kamu düzenine ilişkin bulunan görev ilişkisi niteliğinde olmayıp, 2797 sayılı Yargıtay Kanununun 6545 sayılı Kanunla değişik 14. maddesinde yer alan "hukuk daireleri ile ceza daireleri kendi aralarında işbölümü esasına göre çalışır" şeklindeki düzenlemeden de anlaşılacağı üzere idari nitelikte işbölümü ilişkisidir. Dairelerin bakacağı işler, işbölümü ilişkisine ait ilkeler ile işbölümündeki hükümlerin hangi tarihten itibaren geçerli olacağını belirlemek Yargıtay'ın ilgili kurullarına aittir.
+Bu bakımdan 2797 sayılı Yargıtay Kanununun Ceza Dairelerin görevlerini düzenleyen 14. maddesinin üçüncü fıkrasının (a) bendinde 6545 sayılı Kanunla yapılan değişikliğin 28.06.2014 tarihinden önce tanzim edilen tebliğnameler bakımından uygulanması mümkün olmayıp uyuşmazlığın tebliğname tarihinde yürürlükte bulunan işbölümüne ilişkin hükümler uyarınca çözümlenmesi gerekmektedir.
+Buna göre;
+21.05.2013 olan tebliğname tarihinde ceza dairelerinin görevinin belirlenmesinde esas alınması gereken iddianamede yargılamaya konu eylem; "sanığın işyerine gidildiğinde, daha önce kesilen elektriğin mühür koparılıp yeniden bağlandığı ve kaçak elektrik kullanıldığının tespit edildiği" şeklinde anlatılarak hırsızlık suçundan kamu davası açıldığının belirtilmesi, aynı tarihte yürürlükte olan 2797 sayılı Yargıtay Kanunun 6110 sayılı Kanunun 8. maddesi ile değişik 14. maddesindeki;
+"Ceza dairelerinde;
+a) Daireler arasındaki işbölümünün belirlenmesinde dava açılan belgedeki nitelendirme esas alınır, açıklama ile sevk maddelerinin uyumsuz olduğu durumlarda, açıklamaya itibar edilir" şeklindeki kanuni düzenleme birlikte değerlendirildiğinde, hırsızlık suçuna ilişkin hükümleri temyizen inceleme görevi, Yargıtay Kanunun 14. maddesi uyarınca Yargıtay 13. Ceza Dairesine aittir.
+Bu itibarla, Yargıtay 11. Ceza Dairesinin görevsizlik kararı isabetli bulunduğundan, Yargıtay 13. Ceza Dairesinin görevsizlik kararının kaldırılmasına ve dosyanın anılan daireye gönderilmesine karar verilmelidir.
+
+SONUÇ:
+Açıklanan nedenlerle;
+1- Yargıtay 13. Ceza Dairesinin 22.04.2015 gün ve 20664-7473 sayılı görevsizlik kararının KALDIRILMASINA,
+2- Dosyanın, Yargıtay 13. Ceza Dairesine GÖNDERİLMESİNE, 02.07.2015 günü oybirliğiyle karar verildi.
