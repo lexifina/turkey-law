@@ -1,0 +1,12 @@
+10. Hukuk Dairesi 2015/11034 E. , 2015/13415 K.
+
+"İçtihat Metni"Mahkemesi : İş Mahkemesi
+Dava, hizmet ve sigortalılık başlangıcının tespiti istemine ilişkindir.
+Mahkemece, ilamında belirtilen gerekçelerle davanın kabulüne karar verilmiştir.
+Hükmün, davalı Kurum vekili tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+1-) Dosyadaki yazılara, toplanan delillere ve hükmün dayandığı gerektirici sebeplere göre davacının sigortalılık başlangıcının tespitine ilişkin kararda bir isabetsizlik bulunmadığı anlaşıldığından davalı Kurum vekilinin buna ilişkin ve aşağıdaki bendin kapsamı dışında kalan sair temyiz itirazlarının reddi gerekir.
+2-) Hizmet tespiti davalarında, Sosyal Sigortalar Kurumu (SGK) yasal hasım konumunda olup, elde edilecek hükmün sigortalılık hakları yönünden uygulayıcısı konumundadır. Husumet konusu, öncelikle halledilmesi gereken bir konu olup; Sosyal Sigortalar Kurumu yanında, tespiti istenen sürede; işyerinde, işveren olarak bulunanların tümü kendi hak alanını da ilgilendirdiğinden zorunlu dava arkadaşıdır. Zira, davanın niteliği itibariyle alınacak ilam, sonuçta SSK tarafından infaza ve böylece sigortalının bu hakkının tesciliyle sigorta primlerinin işverenden tahsiline yol açacağından sigortalıyı çalıştıran gerçek veya tüzel kişilere karşı da açılması gerekir.
+Eldeki davada, davacının, dava dışı işverene ait işyerinde 02.05.1983-30.09.1983 tarihleri arasında hizmet akdine tabi olarak geçen ve primleri ödenmesine rağmen davalı Kurum tarafından kabul edilmediği iddia edilen 150 günlük çalışma süresinin tespitini talep ettiği anlaşılmış ve dosya kapsamındaki Kurum kayıtlarına göre de, primlerin ödendiğine ilişkin bir delile rastlanmamış olup, mahkemece davacıya/vekiline talebi açıklattırılarak, hizmet tespitini talep etmeleri halinde işverene de husumetin yöneltilmesi ve HMK’nın 124. maddesi gereğince işveren davaya dahil edilerek, göstereceği deliller de toplanmak suretiyle, sonucuna göre karar verilmesi gerekmektedir.
+Bu maddi ve hukuki olgular göz önünde bulundurulmaksızın, mahkemece eksik inceleme ve araştırma sonucu yazılı şekilde karar verilmesi, usul ve yasaya aykırı olup bozma nedenidir.
+O hâlde, davalı Kurum vekilinin bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+S O N U Ç : Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA, 02.07.2015 gününde oybirliğiyle karar verildi.
