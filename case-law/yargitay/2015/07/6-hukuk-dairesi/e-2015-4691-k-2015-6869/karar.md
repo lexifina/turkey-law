@@ -1,0 +1,10 @@
+6. Hukuk Dairesi 2015/4691 E. , 2015/6869 K.
+
+"İçtihat Metni"MAHKEMESİ : Asliye Hukuk Mahkemesi
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı tazminat davasına dair karar, davacı tarafından süresi içinde temyiz edilmiş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Dava, hasılat kira sözleşmesinden kaynaklanan alacak istemine ilişkindir. Mahkemece yazılı kira sözleşmesinin sona erdiği, yeniden kira ilişkisinin kurulamadığı, zarar ile davalı eylemi arasında illiyet bağı bulunmadığı gerekçesiyle davanın reddine karar verilmiş, hüküm davacı vekili tarafından temyiz edilmiştir.
+6100 Sayılı HMK.nun 4/1-a maddesinde, Sulh Hukuk Mahkemeleri, dava konusunun değer veya tutarına bakılmaksızın; kiralanan taşınmazların, 9/6/1932 tarihli ve 2004 sayılı İcra ve İflas Kanun'una göre ilamsız icra yoluyla tahliyesine ilişkin hükümler ayrık olmak üzere, kira ilişkisinden doğan alacak davaları da dâhil olmak üzere tüm uyuşmazlıkları konu alan davalar ile bu davalara karşı açılan davaları görürler, hükmüne yer verilmiştir.
+Somut olayda; Uyuşmazlık, hasılat kira sözleşmesinden kaynaklanmakta olup, taraflar arasındaki 01.01.2008 başlangıç tarihli ve beş yıl süreli kira sözleşmesi T.B.K.nın 367. maddesi gereğince bir yıl süre ile yenilenmiştir. Dava 02.07.2013 tarihinde açılmıştır. Dava tarihinde yürürlükte olan HMK. 4/1-a maddesi gereğince dava değerine bakılmaksızın davaya bakma görevi Sulh Hukuk Mahkemesine aittir. Bu nedenle mahkemece görevsizlik kararı verilmesi gerekirken yazılı şekilde işin esası hakkında karar verilmesi doğru değildir.
+Hüküm bu nedenle bozulmalıdır.
+SONUÇ:Yukarıda açıklanan nedenlerle davalıların temyiz itirazlarının kabulü ile 6100 sayılı HMK.ya 6217 Sayılı Kanunla eklenen geçici 3.madde hükmü gözetilerek HUMK.nın 428.maddesi uyarınca hükmün BOZULMASINA ve bozma nedenine göre sair hususların incelenmesine yer olmadığına, istek halinde peşin alınan temyiz harcının temyiz edene iadesine, 02.07.2015 tarihinde oybirliğiyle karar verildi.
