@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2014/15839 E. , 2015/12341 K.
+
+"İçtihat Metni"Mahkemesi : Sulh Ceza Mahkemesi
+Suç : Trafik güvenliğini tehlikeye sokma
+
+Trafik güvenliğini tehlikeye sokma suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Trafik güvenliğini tehlikeye sokma suçundan yapılan yargılama sonucunda, sanığın TCK’nın 179/3, 62 maddeleri gereğince 2 ay 15 gün gün hapis cezasıyla cezalandırılmasına, CMK’nın 231/5. maddesi gereğince sanık hakkındaki hükmün açıklanmasının geri bırakılmasına, aynı maddenin 8. fıkrası uyarınca sanığın 5 yıllık denetim süresine tabi tutulmasına dair... Sulh Ceza Mahkemesinin 19/11/2013 tarih 2013/540 esas 2013/666 karar sayılı kararının 11.12.2013 tarihinde kesinleşmesini müteakip sanığın denetim süresi 26.02.2014 tarihinde işlediği trafik güvenliğini tehlikeye sokma suçu nedeniyle aynı mahkemenin 2014/173 esas 2014/256 karar sayılı 15.04.2014 tarihli kararı ile sanığın 1500 TL adli para cezası ile cezalandırılmasına karar verilmiş olup bu kararın 14.05.2014 tarihinde kesinleşmesi nedeniyle hükmün CMK'nın 231/11. maddesi gereğince açıklanmasına ilişkin aynı Mahkemenin 21.05.2014 tarih, 2014/276 esas 2014/326 karar sayılı kararını kapsayan dosya incelendi.
+CMK'nın 231/11. maddesi gereğince, sanık hakkında, açıklanması geri bırakılan 19.11.2013 tarihli hükümde 2 ay 15 gün hapis cezasının açıklanması ile yetinilmesi yerine, TCK'nın 50/1-a, 52/2. maddeleri uyarınca hapis cezasının, adli para cezasına çevrilmesi, aleyhe temyiz bulunmadığından bozma sebebi yapılmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın, kararın usul ve kanuna aykırı olduğuna ilişkin temyiz itirazlarının reddiyle, eleştiri dışında hükmün isteme uygun olarak ONANMASINA, 02.07.2015 tarihinde oybirliğiyle karar verildi.
