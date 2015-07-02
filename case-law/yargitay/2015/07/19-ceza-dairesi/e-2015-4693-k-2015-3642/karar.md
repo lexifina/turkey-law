@@ -1,0 +1,18 @@
+19. Ceza Dairesi 2015/4693 E. , 2015/3642 K.
+
+"İçtihat Metni"Tebliğname No : 7 - 2012/72552
+MAHKEMESİ : Ankara 1. Fikri ve Sınaî Haklar Ceza Mahkemesi
+TARİHİ : 30/12/2011
+NUMARASI : 2011/313 (E) ve 2011/488 (K)
+SUÇ : 5846 Sayılı Kanuna Aykırılık
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya incelendi, gereği görüşülüp düşünüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede, başkaca nedenler yerinde görülmemiştir.
+Ancak;
+5846 sayılı Kanunun 08.02.2008 tarih ve 26781 sayılı Resmi Gazetede yayımlanarak yürürlüğe giren 5728 sayılı Kanun ile değişik 81. maddesinin 4. fıkrasında "bandrol yükümlülüğüne aykırı ya da bandrolsüz olarak bir eseri çoğaltıp satışa arz eden, satan dağıtan veya ticari amaçla satın alan ya da kabul eden kişi bir yıldan beş yıla kadar hapis ve beşbin güne kadar adli para cezasıyla cezalandırılır." içtimayı düzenleyen 13. fıkrasında; "bandrol yükümlülüğüne aykırılığın aynı eserle ilgili olarak 71. maddenin birinci fıkrasının (1) numaralı bendinde tanımlanan suçla birlikte işlenmesi halinde, fail hakkında sadece 71. maddeye göre cezaya hükmolunur. Ancak verilecek ceza üçte biri oranında artırılır." hükümleri yer almaktadır.
+5728 sayılı Kanun ile değişik 71/1. maddesinde "bu kanunda koruma altına alınan fikir ve sanat eserleriyle ilgili manevi, mali veya bağlantılı hakları ihlal ederek: Bir eseri, icrayı, fonogramı veya yapımı hak sahibi kişilerin yazılı izni olmaksızın işleyen, temsil eden, çoğaltan, değiştiren, dağıtan, her türlü işaret, ses veya görüntü nakline yarayan araçlarla umuma ileten, yayımlayan ya da hukuka aykırı olarak işlenen veya çoğaltılan eserleri satışa arz eden, satan, kiralamak veya ödünç vermek suretiyle ya da sair şekilde yayan, ticari amaçla satın alan, ithal veya ihraç eden, kişisel kullanım amacı dışında elinde bulunduran ya da depolayan kişi hakkında bir yıldan beş yıla kadar hapis veya adli para cezasına hükmolunur" ifadelerine yer verilmiştir.
+5237 sayılı TCK'nın 5560 sayılı Kanun ile değişik 61/9. maddesi gereğince "adli para cezasının seçimlik ceza olarak öngörüldüğü suçlarda bu cezaya ilişkin gün biriminin alt sınırı, o suç tanımındaki hapis cezasının alt sınırından az, üst sınırı da hapis cezasının üst
+sınırından fazla olamayacağına" dair düzenleme 19.12.2006 tarih 26381 sayılı Resmi Gazetede yayımlanarak yürürlüğe girmiş olup, bu tarihten önce işlenen suçlarda 5846 sayılı Kanunun 71/1. maddesinde yer alan seçimlik adli para cezasının alt sınırının 5237 sayılı TCK'nın 52/1. maddesi gereğince 5 gün adli para cezası olduğu açıktır.
+Tüm bu yasal düzenlemeler ve suç tarihi de gözetildiğinde; izinsiz çoğaltılmış bandrolsüz CD satmak eylemi, Yargıtay Ceza Genel Kurulunun 2005/7-67 Esas- 2005/97 Karar ve 19.07.2005 tarihli kararında da belirtildiği üzere 5846 sayılı Kanunun "manevi, mali veya bağlantılı haklara tecavüz" suçunu düzenleyen 71 ve "bandrolsüzlüğü" düzenleyen 81. maddede tanımlanan suçları oluşturduğundan, eser üzerinde manevi ve mali hak sahibi olan katılanların sanıktan şikayetçi olmaları karşısında, 5846 sayılı Kanunun 81/13. madde yollamasıyla sanık lehine olan, seçimlik cezai müeyyide içeren 71. madde uyarınca hüküm kurulması gerekirken yazılı şekilde karar verilmesi,
+Kanuna aykırı sanık müdafinin temyiz nedenleri ile tebliğnamedeki düşünce yerinde görüldüğünden HÜKMÜN BOZULMASINA, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın esas/hüküm mahkemesine gönderilmesine, 02.07.2015 tarihinde oybirliğiyle karar verildi.
