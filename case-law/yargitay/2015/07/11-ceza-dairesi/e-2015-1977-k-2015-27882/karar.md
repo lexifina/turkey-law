@@ -1,0 +1,10 @@
+11. Ceza Dairesi 2015/1977 E. , 2015/27882 K.
+
+"İçtihat Metni"Tebliğname No : 11 - 2014/19403
+MAHKEMESİ : Gaziosmanpaşa 4. Asliye Ceza Mahkemesi
+TARİHİ : 01/10/2013
+NUMARASI : 2010/638 (E) ve 2013/855 (K)
+SUÇ : Mühür bozma
+
+19.12.2010 tarihli iddianame ile sanık hakkında 22.10.2009 tarihinde yapılan mühürlemenin 12.05.2010 tarihinde fek edildiğinden bahisle cezalandırılması istemi ile kamu davası açıldığı, ancak aynı yer ile ilgili duruşmada incelenen Gaziosmanpaşa 2. Asliye Ceza Mahkemesinin 2010/279 Esas sayılı dosyasında, 04.03.2010 tarihli iddianame ile bu kez, 22.10.2009 tarihinde yapılan mühürlemenin (temyize konu dosyadaki mühürleme ile aynı tarih) 05.11.2009 tarihinde fek edildiğinden bahisle mühür bozma suçundan kamu davası açıldığının anlaşılması karşısında; mükerrer dava veya zincirleme suç hükümleri ya da 12.05.2010 fek tarihinin ayrı bir suç oluşturup oluşturmadığının tespiti bakımından, Gaziosmanpaşa 2. Asliye Ceza Mahkemesinin 2010/279 Esas sayılı dava dosyasının akıbeti araştırılıp bu dosya ile birleştirilmesi, mümkün olmadığında bu davayı ilgilendiren delillerin onaylı örneklerinin denetime olanak verecek biçimde dosyaya intikalinin sağlanması ve bir mührün bir kez bozulabileceği, sonradan mühür bozma suçundan bahsedilebilmesi için tekrar mühürleme işleminin yapılması gerektiğinden, her tespitten sonra tekrar mühürleme işleminin yapılıp yapılmadığı, yapılmış ise 12.05.2010 tarihinden önceki son mühürleme işleminin hangi tarihte yapıldığı belirlendikten ve ilgili tutanak getirtilip incelendikten sonra, sanığın mühür bozma eylemleri ile ilgili zincirleme suç hükümlerinin uygulanma olanağının ve mükerrer dava bulunup bulunmadığının tartışılması, sonucuna göre sanığın hukuki durumunun belirlenmesi gerektiği gözetilmeden eksik inceleme ile yazılı şekilde hüküm kurulması,
+Yasaya aykırı, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 02.07.2015 gününde oybirliğiyle karar verildi.
