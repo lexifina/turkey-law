@@ -1,0 +1,8 @@
+13. Hukuk Dairesi 2015/21016 E. , 2015/23096 K.
+
+"İçtihat Metni"... ile .... aralarındaki alacak davası hakkında ....Tüketici Mahkemesinden verilen 11.12.2014 gün ve 2014/500-2140 sayılı hükmün davalı avukatı tarafından temyiz edilmesi üzerine dosya incelendi gereği konuşuldu.
+KARAR
+Davacı, davalı bankadan konut kredisi kullandığını ve krediyi yapılandırdırğını, bu işlemler sırasında kendisinden masraf adı altında 3.153,53 TL kesinti yapıldığını, dava tarihinden itibaren işleyecek avans faizi ile birlikte davalıdan tahsil edilerek kendisine iadesini talep etmiş; davalı davanın reddini dilemiştir.
+Mahkeme, davanın kısmen kabulüne 2.781,23 TL' nin dava tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan alınarak davacıya verilmesine karar vermiştir.
+Dosya içeriğine göre; gerekçeli karar davalıya 23.03.2015 tarihinde tebliğ edilmiş olup, temyiz tarihi ise 28.05.2015 tarihidir. Temyiz süresinin son günü 07.04.2015 tarihidir. Kararın bu tarihten sonraki bir tarihte temyiz edildiği, bu halde, 3156 sayılı yasanın 20. maddesiyle değiştirilen HUMK.'nun 432/1. maddesi uyarınca; yasanın yürürlüğe girdiği 6.4.1985 tarihinden itibaren verilen kararlarda temyiz süresinin 15 gün olup, Yargıtay İçtihadı Birleştirme Büyük Genel Kurulunun 1.6.1990 gün ve esas 1989/3 karar 1990/4 sayılı İçtihadı Birleştirme Kararı uyarınca, temyiz süresi geçtikten sonra verilen temyiz dilekçesinin reddine karar verilmesi gerektiği anlaşılmıştır.
+SONUÇ: Yukarıda açıklanan nedenle davalının TEMYİZ DİLEKÇESİNİN REDDİNE, peşin alınan harcın istek halinde iadesine, 02/07/2015 gününde oybirliğiyle karar verildi.
