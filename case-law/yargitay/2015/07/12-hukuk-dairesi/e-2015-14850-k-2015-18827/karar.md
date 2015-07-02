@@ -1,0 +1,10 @@
+12. Hukuk Dairesi 2015/14850 E. , 2015/18827 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının onanmasını mutazammın 10.03.2015 tarih ve 2015/3350-5395 Karar sayılı daire ilamının müddeti içinde tashihen tetkiki borçlu tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Borçlu vekilinin, taşınmaz ihalesinin feshi istemiyle icra mahkemesine başvurduğu, borçlu vekiline, Tebligat Kanunu'nun 17. maddesine göre yapılan satış ilanı tebliğ işleminin usulsüz olduğu mahkemenin de kabulünde ise de, mahkemece, dinlenen tanık beyanlarına göre borçlu vekilinin ihalede hazır bulunması nedeniyle, ihaleye muttali olduğu gerekçesiyle şikayetin reddine karar verildiği görülmektedir.
+Satış ilanı, borçlu tarafa, satışa hazırlanabilmesi, kendince gerekli duyuruları yapabilmesi ve daha fazla müşteri bulabilmesi için satıştan makul bir süre önce tebliğ edilmelidir. Dolayısıyla borçlunun ya da varsa vekilinin ihalede hazır bulunması, bu zorunluluğu ortadan kaldırmaz.
+İİK.nun 127. maddesi gereğince taşınmaz satışlarında, satış ilanının bir örneği borçluya tebliğ edilmelidir. Borçluya satış ilanının tebliğ edilmemiş olması veya usulsüz tebliğ edilmesi başlı başına ihalenin feshi sebebidir.
+O halde mahkemece; borçlu vekili Av. ...'a gönderilen satış ilanı tebliğ işlemi usulsüz olduğundan şikayetin kabulü ile ihalenin feshine karar verilmesi gerekirken, istemin reddi yönünde hüküm tesisi isabetsiz olup, mahkeme kararının bu nedenle bozulması gerekirken Dairemizce onandığı anlaşılmakla borçlunun karar düzeltme isteminin kabulü gerekmiştir.
+SONUÇ : Borçlunun karar düzeltme isteminin kabulü ile Dairemizin 10.03.2015 tarih ve 2015/3350 E.- 2015/5395 K. sayılı onama ilamının kaldırılmasına, mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), 02.07.2015 gününde oybirliğiyle karar verildi.
