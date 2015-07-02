@@ -1,0 +1,12 @@
+7. Ceza Dairesi 2014/25503 E. , 2015/18352 K.
+
+"İçtihat Metni"MAHKEMESİ : Asliye Ceza Mahkemesi
+SUÇ : 4733 sayılı Yasaya Muhalefet
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+I- Sanığın, hakkında verilen mahkumiyet hükmüne yönelik temyiz itirazlarının incelenmesinde;
+Kamu davasına katılmasına karar verilmeyen ... Kurumu lehine dilekçe yazım ücretine hükmolunması,
+Yasaya aykırı, sanığın temyiz itirazları bu nedenle yerinde görüldüğünden ve bu husus yeniden yargılamayı gerektirmediğinden, 5320 sayılı yasanın 8/1. maddesi uyarınca yürürlükte bulunan 1412 sayılı CMUK'nın 322. maddesi gereğince, hüküm fıkrasından ... Kurumu lehine dilekçe yazım ücreti verilmesine ilişkin bendin çıkartılması ile diğer hususların aynen bırakılması suretiyle mahkumiyet hükmünün DÜZELTİLEREK ONANMASINA,
+II- Sanığın, nakil aracının iadesi kararı yönünden temyiz itirazlarının incelenmesine gelince;
+Sanık ... soruşturma aşamasındaki beyanında suçta kullanılan nakil aracının kayden malikini tanımadığını, aracı ... ilçesinde bulunan ve araç kiralayan ... İletişim adlı firmadan yazılı sözleşme yapmadan kiraladığı beyan ettiği, aracın soruşturma aşamasında kayden malikin verdiği vekaletnameye istinaden .... adlı şahsa yediemin olarak teslim edildiği ve el konulan nakil aracının kayden maliki ...'in dinlenmesi için mahkeme tarafından talimat yazıldığı ancak iade edilen tebligat sonucunda dinlenmediği gözetilerek, aracın iyi niyetli 3. kişiye ait olup olmadığının tespiti bakımından; kayden malik ..., .... ve ... İletişim adlı firmanın yetkilisinin davadan haberdar edilip dinlenilerek aracın gerçek sahibinin belirlenmesi ve iyi niyetli üçüncü kişi olup olmadığının tespite edilmesi, aracın fiilen kim tarafından kullanıldığının kolluk marifetiyle araştırılması, geçmişe yönelik olarak varsa bu aracın sürücü olarak sanık hakkında trafik kurallarına aykırılıktan verilmiş para cezası bulunup bulunmadığı hususları araştırılıp birlikte değerlendirilerek aracın iyi niyetli 3. kişiye ait olup olmadığı belirlendikten sonra müsaderesine ya da iadesine karar Esas verilmesi gerekirken eksik soruşturma ile yazılı şekilde hüküm kurulması,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarilerinde görüldüğünden nakil iadesi kararı yönünden hükmün 5320 sayılı Yasanın 8/1 maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, 02/07/2015 gününde oybirliğiyle karar verildi.
