@@ -1,0 +1,14 @@
+13. Ceza Dairesi 2014/3131 E. , 2015/12427 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Karşılıksız yararlanma, mühür bozma
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+1- Sanık hakkında mühür bozma suçundan kurulan 07.05.2010 tarih 2009/405E – 2010/225K sayılı hükmün temyiz incelemesinde;
+...Asliye Ceza Mahkemesi'nin 2005/378 – 2007/834K sayılı kararı ile tekerrüre esas eski hükümlülüğü bulunan sanık hakkında 5237 Sayılı TCK'nın 58. maddesinin uygulanmaması karşı temyiz olmadığından bozma nedeni yapılmamıştır.
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre sanık ...'n temyiz itirazları yerinde görülmemiş olduğundan reddiyle usul ve kanuna uygun bulunan hükmün tebliğnameye uygun olarak ONANMASINA,
+2- Sanık hakkında karşılıksız yararlanma suçundan kurulan 12.04.2013 tarih 2012/535E – 2013/206K sayılı hükmün temyiz incelemesinde;
+...Asliye Ceza Mahkemesi'nin 2005/378 – 2007/834K sayılı kararı ile tekerrüre esas eski hükümlülüğü bulunan sanık hakkında 5237 Sayılı TCK'nın 58. maddesinin uygulanmaması karşı temyiz olmadığından bozma nedeni yapılmamıştır.
+a- 02.07.2012 tarihinde kabul edilerek, 28344 sayılı Resmi Gazetede yayımlanan ve 05.07.2012 tarihinde yürürlüğe giren 6352 sayılı Yargı Hizmetlerinin Etkinleştirilmesi Amacıyla Bazı Kanunlarda Değişiklik Yapılması Ve Basın Yoluyla İşlenen Suçlara İlişkin Dava Ve Cezaların Ertelenmesi Hakkında Kanunun Geçici 2. maddesinin l. fıkrası uyarınca aynı maddenin 2. fıkrası gereğince, şikayetçi kurumun zararını tazmin etmesi halinde sanık hakkında ceza verilmesine yer olmadığına karar verilmesi gerektiği gözetilerek, sanığın kurumun zararını giderip gidermediği sorularak, gidermediğinin tespiti halinde, sanık hakkında düz borudan kaçak su kullandığına dair tutanak tutulması ve sanığın dosyadaki beyanından suçu işlemediğini ifade etmesi de dikkate alınarak; sanığın suça konu yerde ne kadar süredir oturduğunun ve kaçak kullanımın ne zaman başladığının kesin olarak saptanması, suç tutanağı öncesi ve sonrası tüketim föyleri getirtilerek, kullanım süresi içerisinde normal kullanıma göre tüketebileceği ortalama su miktarı belirlendikten sonra, bilirkişi tarafından tespit edilecek normal tarifeye göre vergiler dahil, cezasız kaçak kullanım bedeline ilişkin zararı gidermesi halinde 6352 sayılı Yasa’nın Geçici 2/2 maddesi gereğince hakkında ceza verilmesine yer olmadığına karar verileceğine” dair bildirimde bulunularak sonucuna göre karar verilmesi gerektiğinin düşünülmemesi,
+Bozmayı gerektirmiş, sanık ...'un temyiz itirazları bu bakımdan yerinde görülmüş olduğundan, hükmün açıklanan nedenle tebliğnameye uygun olarak BOZULMASINA, 02.07.2015 gününde oybirliğiyle karar verildi.
