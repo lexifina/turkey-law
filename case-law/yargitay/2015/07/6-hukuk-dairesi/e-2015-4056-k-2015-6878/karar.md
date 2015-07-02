@@ -1,0 +1,10 @@
+6. Hukuk Dairesi 2015/4056 E. , 2015/6878 K.
+
+"İçtihat Metni"MAHKEMESİ : Sulh Hukuk Mahkemesi
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı itirazın iptali davasına dair kararın temyiz incelemesi duruşmalı olarak davacı ve davalı tarafından süresi içinde istenilmekle gün tayin edilerek taraflara gönderilen davetiyelerin tebliğ edilmesi üzerine belli günde davalı vekili Av... ile davacı vekili Av... . geldiler. Hazır bulunanların sözlü beyanları dinlendikten sonra dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Dava kira, fatura, depozito alacağı ve faydalı masrafların tahsili amacı ile başlatılan icra takibine itirazın iptali istemine ilişkindir. Mahkemece davanın kısmen kabulüne karar verilmiş hüküm davacı ve davalı tarafından temyiz edilmiştir.
+1-Dosya kapsamına, toplanan delillere, kararın dayandığı gerekçelere göre davacının tüm, davalının aşağıdaki bendin kapsamı dışındaki temyiz itirazları yerinde değildir.
+2- Davalının icra inkar tazminatına ilişkin temyiz itirazına gelince İcra İflas Kanunun 67. maddesi hükmü uyarınca icra takibinde haksız ve kötü niyetli olan alacaklının diğer tarafın talebi üzerine icra inkar tazminatına mahkum edilmesi gerekmektedir. Anılan madde uyarınca davanın kabulü halinde davacı alacaklı yararına icra inkar tazminatına hükmedilmesi için alacaklı tarafından takip konusu yapılan alacağın miktarının borçlu tarafından tahkik ve tayini mümkün ve bu itibarla alacak likit olması gerekir. Takip de istenilen alacak faydalı ve zorunlu masraflar , demirbaş eşya ve hor kullanım bedeli düşüldükten sonra kalan depozito bedelinin tahsili olduğundan ve bu masrafların değerinin tespiti yargılamayı gerektirdiğinden alacak likit değildir. Bu nedenle mahkemece icra inkar tazminatı isteminin reddine karar verilmesi gerekirken yazılış şekilde kabulüne karar verilmesi doğru değildir.
+Hüküm bu nedenle bozulmalıdır.
+SONUÇ: yukarda 2 nolu bentte açıklanan nedenle hükmün BOZULMASINA, istek halinde peşin alınan temyiz harcının temyiz edene iadesine, 02.07.2015 tarihinde oybirliğiyle karar verildi.
