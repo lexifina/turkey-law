@@ -1,0 +1,10 @@
+23. Ceza Dairesi 2015/1628 E. , 2015/3168 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Nitelikli dolandırıcılık, resmi belgede sahtecilik
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+Şikâyetçi ...’in, sanık ...'in dayısı olduğu, ...’in rahatsızlanarak hastaneye kaldırıldığı ve bir süre hastanede yattığı bu nedenle emekli maaşını bir kaç ay çekemediği, bu durumu bilen ve dayısı ...'in birikmiş maaşını çekmek isteyen sanık ...'in arkadaşı sanık ...'in verdiği fikirle şikâyetçinin nüfus cüzdanını bir şekilde ele geçirip sanıklar ... ve Sevgi buluştuğu, şikâyetçinin emekli maaşını çekme konusunda anlaştıkları, bu bağlamda, sanıkların öncelikle sanık ... tarafından temin edilen şikâyetçiye ait nüfus cüzdanındaki fotoğrafı sökerek nüfus cüzdanına sanık ...'in fotoğrafını yapıştırdıkları ve bilahare bu nüfus cüzdanı sanık ...’ in kendisini şikâyetçi ... olarak tanıtıp diğer sanık ...’e emekli maaşı çekmesi konusunda noterde vekâletname düzenlettirdiği, akabinde sanık ...’ in sahte vekâletname ile bankaya başvurarak 17.02.2009 tarihinde 656 TL, 23.02.2009 tarihinde 650 TL şikâyetçiye ait emekli maaşını çektiği, sanıkların son olarak 24.4.2009 tarihinde adı geçen bankaya gittiklerinde Halkbank yetkilisinin şikâyetçi ...’ in bankadaki imzası ile dekontlara atılan imzalar arasında farklılık olduğunu saptayıp şüphelenmesi üzerine sanıkların bankadan kaçtıkları anlaşıldığından, TCK’nın 158/1-d maddesi uyarınca nitelikli dolandırıcılık ve resmi belgede sahtecilik suçlarının oluştuğuna yönelik kabulde bir isabetsizlik görülmemiştir.
+Dolandırıcılık eylemlerinin banka aracı kılınarak Sosyal Güvenlik Kurumu zararına işlenmesi nedeniyle TCK’nın 158/1-e-f maddeleri uyarınca nitelikli dolandırıcılık suçunu oluşturduğu gözetilmeden eksik ceza tayini, aleyhe temyiz olmadığından bozma yapılmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık Sevgi müdafii ile diğer sanıkların yerinde görülmeyen temyiz itirazlarının reddiyle hükümlerin ONANMASINA, 02.07.2015 tarihinde oybirliğiyle karar verildi.
