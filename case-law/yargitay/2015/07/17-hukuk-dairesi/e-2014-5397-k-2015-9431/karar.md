@@ -1,0 +1,16 @@
+17. Hukuk Dairesi 2014/5397 E. , 2015/9431 K.
+
+"İçtihat Metni"MAHKEMESİ : Kocaeli Asliye Ticaret Mahkemesi
+TARİHİ : 11/12/2012
+NUMARASI : 2008/165-2012/296
+
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın reddine dair verilen hükmün süresi içinde davacı vekili tarafından temyiz edilmesi üzerine dosya incelendi gereği düşünüldü:
+
+-K A R A R-
+
+Davacı vekili, müvekkilince endüstriyel paket sigorta poliçesi ile sigortalanan dava dışı sigortalıya ait emtiaların, davalıların kiracısı ve işleteni olduğu işyerinde 28.04.2007 tarihinde çıkan yangının sigortalı işyerine sirayet etmesi sonucunda müvekkili tarafından sigortalısına 282.000 Euro ve 893.841,02 TL'nın ödendiğini, yangının çıkmasında davalıların kusurları olduğunu ileri sürerek, 282.000 Euro ve 893.841,02 TL'nın ödeme tarihleri olan 27.06.2007 ve 23.10.2007 tarihlerinden işleyecek avans faiziyle birlikte davalılardan müteselsilen tahsiline karar verilmesini talep ve dava etmiştir.
+Davalılar vekilleri, davanın reddini istemiştir.
+Mahkemece, iddia, savunma ve toplanan delillere göre davacı tarafından TTK'nın 1301. maddesine göre teminat kapsamı dışında kalmasına rağmen lütuf ödemesi ismi verilen ödemeler yapmış olmasından dolayı rücu imkanının olmadığı, halefiyete dayanarak davalılardan talepte bulunamayacağı ve BK'nın 162. maddesindeki temlik hükümlerine dayanarak talepte bulunmasının da mümkün olmadığı gerekçesiyle, davacı tarafından tüm davalılar aleyhine açılan rücuen tazminat davasının reddine karar verilmiş; hüküm, davacı vekili tarafından temyiz edilmiştir. Dava, endüstriyel paket sigorta poliçesine dayalı rücuen tazminat istemine ilişkindir.
+1-Dosyadaki yazılara, kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre davacı vekilinin aşağıdaki bendin kapsamı dışında kalan sair temyiz itirazlarının reddi gerekmiştir.
+2-Mahkemece davacı tarafından teminat kapsamı dışında kalan ödemeyi lütuf ödemesi olarak yaptığı gerekçesiyle davanın tümden reddine karar verilmiş ise de, varılan sonuç davacı tarafından yapılan 23.10.2007 tarihli 893.841,02 TL lik ödeme yönünden dosyadaki delillere uygun düşmemektedir. 23,10.2007 tarihli ibranamede açıkca ifade edildiği gibi sigortalı bu miktar tazminat tutarını davacı sigortacıdan tahsil etmiş talep ve dava haklarını da sigorta şirketine temlik etmiştir. BK'nun 162 ve TBK nın 183 ve müteakip maddelerinde düzenlendiği üzere alacağın temliki hükümlerine göre davacı sigorta şirketi alacağın temliki nedeniyle zarar görenin haklarına ve dava hakkına sahip olmuştur. Davacının aktif dava ehliyeti vardır. Açıklanan nedenlerle mahkemece davacı tarafından yapılan 893.841,02 TL lik ödeme yönünden işin esasına girilerek tüm deliller birlikte değerlendirilerek sonucuna göre hüküm kurulması gerekirken eksik inceleme ile yazılı şekilde karar verilmesi doğru olmayıp bozmayı gerektirmiştir.
+SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle, davacı vekilinin sair temyiz itirazlarının reddine, (2) numaralı bentte açıklanan nedenlerle davacı vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA, peşin alınan harcın istek halinde temyiz eden davacıya geri verilmesine 2.7.2015 gününde oybirliğiyle karar verildi.
