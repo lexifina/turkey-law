@@ -1,0 +1,8 @@
+2. Ceza Dairesi 2014/12219 E. , 2015/13792 K.
+
+"İçtihat Metni"MAHKEMESİ : ... Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık, konut dokunulmazlığının ihlali, mala zarar verme
+
+Dosya incelenerek gereği düşünüldü;
+13.02.2011 tarihinde temyiz dışı sanık ...'in şüpheli hareketler sergilemesi sonucunda kolluk görevlileri tarafından yakalandığında, mağdur ... ile başka bir kimsenin evine yakalandığı gün hırsızlık amacıyla girdiğine, bu iki hırsızlık olayının öncesinde de katılan ...'in ikametinde meydana gelen hırsızlık olayını da kapsayacak şekilde birçok eve hırsızlık amacıyla sanık ... ile birlikte girdiklerine, suça konu eşyaları çaldıklarını ve çaldıkları eşyaları temyiz dışı sanıklar ... ve ...'a sattıklarını beyan ettiğine ve suça konu yerleri gösterdiğine ilişkin 14.02.2011 tarihli yakalama tutanağının tanzim edildiği, sanık ...'in de 14.02.2011 tarihinde yakalandığında, katılana ve mağdura yönelik gerçekleştirilen hırsızlıklarla birlikte birçok hırsızlık olayını temyiz dışı sanık ... ile birlikte gerçekleştirdiğini beyan ettiğine dair yakalama tutanağının tanzim edildiği; ancak sanık ...'in tüm aşamalarda atılı suçlamaları ve kolluk tutanağını kabul etmediğini beyan ettiği, dosya kapsamında sanığın üzerine atılı suçları işlediğine ilişkin aynı eylemden mahkum edilen sanık ...'in suç atma niteliğindeki soyut iddiası dışında, mahkumiyetine yeterli kesin ve inandırıcı kanıtların neler olduğu karar yerinde açıklanıp tartışılmadan, yeterli olmayan gerekçeyle yazılı şekilde hüküm kurulması,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün 1412 sayılı CMUK'nın 321. maddesi uyarınca bu sebeplerden dolayı BOZULMASINA, 02/07/2015 gününde oybirliğiyle karar verildi.
