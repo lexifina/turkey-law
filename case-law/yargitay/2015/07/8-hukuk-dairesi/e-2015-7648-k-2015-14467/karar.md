@@ -1,0 +1,7 @@
+8. Hukuk Dairesi 2015/7648 E. , 2015/14467 K.
+
+"İçtihat Metni"MAHKEMESİ : Asliye Hukuk Mahkemesi
+DAVA TÜRÜ : Tapu iptali ve tescil
+
+Talep ve hüküm, ölünceye kadar bakıp gözetme hukuki sebebine dayalı tapu iptali tescil isteğine ilişkindir. Sözleşme adi yazılı olarak yapılmış olup, bakım borçlusunun edimini tapulu taşınmazdaki miras payı oluşturmaktadır. Öncelikle ölünceye kadar bakıp gözetme sözleşmesinin sonuç doğurup doğurmayacağının değerlendirilmesi, ondan sonra miras payının devrinin mümkün olup olmadığının değerlendirilmesi yapılacaktır. Bu durumda Yargıtay Kanunu'nun 14. maddesi uyarınca Yargıtay Birinci Başkanlık Kurulu'nun 19.01.2015 tarih 2015/8 sayılı Kararı ile hazırlanıp, 22.01.2015 tarihli ve 29244 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren Hukuk Daireleri'ne ilişkin iş bölümü uyarınca, hükme yöneltilen temyiz itirazlarının incelenmesi Yargıtay (14.) Hukuk Dairesinin görevine girmektedir.
+Daha önce gerek Yargıtay 14. Hukuk Dairesi, Yargıtay 16. Hukuk Dairesi ve Yargıtay 1. Hukuk Dairesi de temyiz inceleme görevinin kendilerine ait olmadığına karar vermişlerdir. Bu durumda görevli Dairenin Hukuk İş Bölümü İnceleme Kurulu tarafından belirlenmesi gerekmektedir. 11.04.2015 tarihinde Resmi Gazetede yayımlanarak yürürlüğe giren 6644 Sayılı Kanunun 2. maddesi ile değişik 2797 Sayılı Kanunun 60. maddesinin 1. ve 3. fıkraları uyarınca dosyanın görevli Daireyi belirlemek üzere HUKUK İŞ BÖLÜMÜ İNCELEME KURULU'NA GÖNDERİLMESİNE, 03.07.2015 tarihinde oybirliğiyle karar verildi.
