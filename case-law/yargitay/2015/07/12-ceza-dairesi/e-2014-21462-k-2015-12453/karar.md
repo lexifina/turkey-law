@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2014/21462 E. , 2015/12453 K.
+
+"İçtihat Metni"Mahkemesi : Sulh Ceza Mahkemesi
+Suç : Taksirle yaralama
+
+Taksirle yaralama suçundan sanığın mahkumiyetine ilişkin hüküm sanık müdafii ile katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafi ile katılan vekilinin yerinde görülmeyen sair temyiz itirazlarının reddine, ancak;
+Sanık hakkında hükmedilen adli para cezasının ödenmemesi halinde TCK'nın 52/4. maddesi gereğince hapis cezasına çevrilmesi yerine 5275 sayılı Kanun'un 106. maddesi gereğince hapse çevrileceğinin bildirilmesi,
+Kanuna aykırı olup, hükmün bu nedenle 5320 sayılı Kanun'un 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA; ancak, yeniden yargılamayı gerektirmeyen bu konuda, aynı Kanun'un 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden; hükmün 5. bendindeki “5275 sayılı Ceza ve Güvenlik Tedbirlerinin İnfazı Hakkındaki Kanunun 106'ncı maddesi uygun şekilde yapılan ödeme emrinin tebliğine rağmen taksitlerden birinin zamanında ödenmemesi halinde geriye kalan kısmın tamamının tahsil edilir hale geleceği ve ödenmeyen adli para cezasının hapse çevrileceğinin sanığa ihtarına (ihtarat yapıldı)” ibaresinin hükümden çıkartılmasına, yerine "taksitlerden birinin zamanında ödenmemesi hâlinde geri kalan kısmın tamamının tahsil edileceği ve ödenmeyen adlî para cezasının hapse çevrileceğinin sanığa ihtarına," bendinin eklenmesi suretiyle, sair yönleri usul ve Kanuna uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 03.07.2015 tarihinde oybirliğiyle karar verildi.
