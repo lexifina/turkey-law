@@ -1,0 +1,17 @@
+12. Hukuk Dairesi 2015/15664 E. , 2015/19018 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki borçlu ve alacaklı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+1) Alacaklının temyiz itirazlarının incelenmesinde;
+Tarafların karşılıklı iddia ve savunmalarına, dayandıkları belgelere, temyiz olunan kararda yazılı gerekçelere göre yerinde bulunmayan temyiz itirazlarının reddine,
+2) Borçlunun temyiz itirazlarının incelenmesinde;
+Sair temyiz itirazları yerinde değil ise de;
+Şikayetçi borçlu icra mahkemesine başvurusunda, sair itirazları ile birlikte satış ilanının kendisine usulüne uygun tebliğ edilmediğini belirterek menkul ihalesinin feshini talep etmiş, mahkemece istemin reddine ve ihale bedelinin %10'u oranında para cezasına karar verilmiştir.
+İhalesinin feshi istenen mahcuz mallar menkul niteliğinde olup, menkul malların satışına ilişkin hükümlere tabidir.
+Dairemizin süreklilik kazanan yerleşik uygulamalarında açıklandığı üzere, taşınır satışlarında satış ilanının taraflara tebliğine gerek yok ise de, icra müdürlüğünce "satış ilanının borçluya" tebliğine karar verilmiş olması halinde, adı geçene satış ilanının Tebligat Kanunu hükümlerine göre usulüne uygun olarak tebliğ edilmesi gerekir.
+Somut olayda ise, icra müdürlüğünce 14.10.2014 tarihinde satış ilanının ilgililerine tebliğine karar verilmiştir. Borçluya gönderilen satış ilanı tebligatının incelenmesinde; muhatabın tevziat saatlerinde günlük işinde olduğu belirtilerek TK'nun 21/1. maddesi uyarınca tebligat yapıldığı anlaşılmaktadır. Tebliğ memurunun muhatabın geçici olarak işte olduğunu ve tevziat saatlerinden sonra döneceğini ne şekilde araştırıp tespit ettiğini belirtmesi, araştırma yaptığı komşu, kapıcı, yönetici vb... gibi kimselerin adını tespit etmesi, en azından belirlenebilir şekilde ifade etmesi gerekmektedir. Tebligat Yönetmeliği'nin 35/1. maddesi uyarınca tebliğ memurunun, adreste bulunmama sebebini bilmesi muhtemel komşu, yönetici, kapıcı, muhtar, ihtiyar heyeti veya meclisi üyeleri, kolluk amir ve memurlarından
+
+araştırarak beyanlarını tebliğ mazbatasına yazıp imzalatması, imzadan çekinmeleri halinde bu durumu yazarak imzalaması gerekir. Zira bu belgelerne işlemi, devamı işlemleri belirlemesi yanında muamelenin doğru olup olmadığına karar verilmesi yönünden yardımcı olacak ve tebliği isteyen makam ve hakimin denetimini sağlayacaktır. Bu sebeplerle borçluya yapılan satış ilanı tebligatı 7201 Sayılı Kanun'un 21/1. ve Tebligat Yönetmeliği'nin 35. maddesi gereğince usulsüzdür.
+Bu durumda satış ilanının borçluya usulüne uygun tebliğ edilmemiş olması İİK'nun 127. maddesi gereğince başlı başına ihalenin feshi sebebi olduğundan, mahkemece şikayetin kabulü ile ihalenin feshine karar verilmesi gerekirken yazılı gerekçe ile istemin reddi yönünde hüküm tesisi isabetsizdir.
+SONUÇ : Borçlunun temyiz itirazlarının kısmen kabulü ile mahkeme kararının yukarıda (2) numaralı bentte yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 03/07/2015 gününde oybirliğiyle karar verildi.
