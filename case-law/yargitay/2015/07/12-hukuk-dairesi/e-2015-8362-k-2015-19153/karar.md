@@ -1,0 +1,10 @@
+12. Hukuk Dairesi 2015/8362 E. , 2015/19153 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki alacaklı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+Alacaklı tarafından borçlu hakkında bonoya dayalı olarak kambiyo senetlerine özgü haciz yolu ile başlatılan icra takibinde, örnek 10 numaralı ödeme emrinin tebliği üzerine borçlunun yasal süre içerisinde icra mahkemesine başvurusunda, dayanak bononun teminat senedi olduğunu ileri sürerek takibin iptalini talep ettiği, mahkemece; dosya üzerinden yapılan inceleme sonucu şikayetin kabulü ile takibin iptaline karar verildiği görülmektedir
+İİK'nun 169/a-1. maddesinde; "İcra hakimi, itiraz sebeplerinin tahkiki için iki tarafı en geç otuz gün içinde duruşmaya çağırır. Hakim duruşma sonucunda borcun olmadığının veya itfa veya imhal edildiğinin resmi veya imzası ikrar edilmiş belge ile ispatı halinde itirazı kabul eder" hükmü yer almaktadır.
+Somut olayda, borçlunun icra mahkemesine başvurusu, İİK.nun 168/5. maddesi kapsamında borca itiraz niteliğinde olup, itirazın incelenmesi aynı kanunun 169/a maddesi gereğince duruşmalı olarak yapılmalıdır. Dosya üzerinden yapılan inceleme ile sonuca gidilemez.
+O halde, mahkemece, borca itiraz hakkında duruşma açılıp, taraf teşkili sağlandıktan ve varsa tarafların iddia ve delilleri toplanıp değerlendirildikten sonra oluşacak sonuca göre karar verilmesi gerekirken, evrak üzerinde ve eksik inceleme sonucu yazılı şekilde hüküm tesisi isabetsizdir.
+SONUÇ : Alacaklının temyiz itirazlarının kısmen kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), bozma nedenine göre sair temyiz itirazlarının bu aşamada incelenmesine yer olmadığına, peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 06.07.2015 gününde oybirliğiyle karar verildi.
