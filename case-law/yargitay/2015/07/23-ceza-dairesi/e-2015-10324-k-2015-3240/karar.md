@@ -1,0 +1,10 @@
+23. Ceza Dairesi 2015/10324 E. , 2015/3240 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hizmet nedeniyle güveni kötüye kullanma
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+Katılanın ... 20238 Ada 2 parsel A Blok 1 nolu bağımsız bölümü ... Yönetiminden satın aldığı ve söz konusu satış işlemi kooparatif yönetim kurulunda karar alınarak hisse devir sözleşmesi yapıldığı, söz konusu kooparatif yönetimi tarafından emlakçılık yapan sanığa tapuda devir işlemlemlerini kooparatif adına gerçekleştirmek üzere noterden katılana satışını içeririr özel vekaletname ile yetki verdikleri ancak sanığın söz konusu bağımsız bölümün devrine ilişkin işlemleri gerçekleştirmeyip başkasına satarak hizmet nedeniyle güveni kötüye kullanma suçunu işlediği iddia olunan olayda;
+Katılanın ... Arsa ve Konut Yapı Kooperatifi yöneticilerinden davaya konu taşınmazı satın almak için 07.10.2009 tarihinde 84.000 TL verdiği, buna mukabil kooperatif yöneticilerinin davaya konu taşınmazın katılana devredilmesi için sanığa vekalet verdikleri, sanığa mesleği gereği komisyon ücreti de verildiği, buna rağmen 22.12.2009 tarihinde kooperatif yöneticilerinin sanığa davaya konu taşınmazı katılan dışında başka kişilere satması için ayrıca bir vekaletname verdiği, sanığın aldığı bu vekaletnameye istinaden davaya konu taşınmazı Mehmet İrem isimli şahsa sattığı, bu itibarla sanık ve katılan arasındaki davaya konu olayın hukuki ihtilaf mahiyetinde olduğu anlaşılmakla unsurları itibarıyla oluşmayan hizmet nedeniyle güveni kötüye kullanma ve dolandırıcılık suçlarının unsurlarının oluşmaması nedeniyle beraat kararı verilmesi gerektiği gözetilmeden dosya kapsamına uygun olmayan yetersiz gerekçeyle yazılı şekilde mahkumiyet kararı verilmesi,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, 06.07.2015 tarihinde oybirliği ile karar verildi.
