@@ -1,0 +1,6 @@
+6. Hukuk Dairesi 2015/2755 E. , 2015/6932 K.
+
+"İçtihat Metni"MAHKEMESİ : Sulh Hukuk Mahkemesi
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı itirazın iptali davasına dair karar Dairemizin 15.09.2014 gün ve 2014/7917-2014/9737 sayılı ilamı ile bozulmasına karar verilmesi üzerine bu defa davacı ve davalı tarafından yasal süresinde karar düzeltme isteminde bulunulmuş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Mahkemenin kararında ve Yargıtay ilamında yazılı sebeplere, taraflar arasında görülüp kesinleşen temerrüt davasının temerrüt olgusunu tespit ettiğine, bu davadaki alacağa ilişkin uyuşmazlıkta 1.10.2007-1.10.2008 kira döneminden sonra mahkemece tespit edilen miktara kira sözleşmesindeki artırım şartına uygun olarak hesaplama yapılarak varsa bakiye kira alacağının tespit edileceğinin anlaşılmasına göre 6100 sayılı HMK.ya 6217 Sayılı Kanunla eklenen geçici 3.madde hükmü gözetilerek HUMK.nın 440.maddesinde yazılı hallerden hiçbirine uymayan karar düzeltme isteminin REDDİNE ve aynı Yasanın 442.maddesi gereğince takdiren 248.00.-TL para cezasının taraflardan ayrı ayrı alınmasına, aşağıda yazılı harcın karar düzeltme isteyen davalıdan alınmasına, davacıdan karar düzeltme peşin alındığından başkaca harç alınmasına mahal olmadığına, 06.07.2015 tarihinde oybirliğiyle karar verildi.
