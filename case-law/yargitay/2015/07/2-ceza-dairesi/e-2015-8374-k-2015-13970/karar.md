@@ -1,0 +1,12 @@
+2. Ceza Dairesi 2015/8374 E. , 2015/13970 K.
+
+"İçtihat Metni"MAHKEMESİ : ... Asliye Ceza Mahkemesi
+SUÇ : Karşılıksız yararlanma, mühür bozma
+
+Dosya incelenerek gereği düşünüldü;
+1- Sanık hakkında mühür bozma suçundan kurulan mahkumiyet hükmüne yönelik temyiz isteminin incelenmesinde;
+Mühür bozma suçundan hükmolunan cezanın miktar ve türüne göre hükmün; 14.04.2011 tarihinde yürürlüğe giren 6217 sayılı Kanun'un 26. maddesiyle, 5320 sayılı Ceza Muhakemesi Kanunu'nun Yürürlük ve Uygulama Şekli Hakkındaki Kanun'a eklenen geçici 2. maddesinde, Bölge Adliye Mahkemeleri faaliyete geçinceye kadar hapis cezasından verilenler hariç olmak üzere sonuç olarak belirlenen üçbin Türk Lirası dahil adli para cezasına ilişkin mahkumiyet hükümlerine karşı temyiz yasa yoluna başvurulamayacağı öngörülmekle, hüküm tarihine göre temyizi mümkün olmadığından, sanığın temyiz isteğinin 5320 sayılı Kanun'un 8. maddesine göre yürürlükte bulunan 1412 sayılı CMUK'nın 317. maddesi gereğince istem gibi REDDİNE,
+2- Sanık hakkında karşılıksız yararlanma suçundan kurulan mahkumiyet hükmüne yönelik temyiz isteminin incelenmesinde;
+Yapılan duruşmaya, toplanan delillere mahkemenin soruşturma sonuçlarına uygun oluşan kanaat ve takdirine göre diğer itirazlar yerinde görülmemiştir. Ancak;
+5237 sayılı TCK’nın 51/7. maddesi gereğince hapis cezası ertelenen sanığın denetim süresi içinde kasıtlı bir suç işlemesi halinde, ertelenen cezanın kısmen veya tamamen infaz kurumunda çektirilmesine karar verileceği hususunun ihtar edilmesi ile yetinilmesi gerekirken, yazılı şekilde "... denetim süresi içinde kasıtlı bir suç işlemesi halinde ertelenen cezanın tamamen infaz edilmesine karar verileceğinin ihtarına" şeklinde belirtilmesi suretiyle infazda duraksamaya neden olunması,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün bu sebepten dolayı BOZULMASINA, ancak bu aykırılığın aynı Kanun'un 322. maddesi gereğince düzeltilmesi mümkün bulunduğundan, hüküm fıkrasından 5237 sayılı TCK'nın 51/7. maddesine ilişkin ihtaratın çıkartılmasına, yerine "5237 sayılı TCK’nın 51/7. maddesi gereğince cezası ertelenen sanığın denetim süresi içinde kasıtlı bir suç işlemesi halinde, ertelenen cezanın kısmen veya tamamen infaz kurumunda çektirilmesine karar verileceğinin ihtarına” cümlesinin eklenmesine karar verilmesi suretiyle, diğer yönleri usul ve yasaya uygun olan hükmün DÜZELTİLEREK ONANMASINA, 06/07/2015 gününde oybirliğiyle karar verildi.
