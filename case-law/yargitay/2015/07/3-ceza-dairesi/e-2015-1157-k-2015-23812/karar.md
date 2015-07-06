@@ -1,0 +1,7 @@
+3. Ceza Dairesi 2015/1157 E. , 2015/23812 K.
+
+"İçtihat Metni"MAHKEMESİ : Asliye Ceza Mahkemesi
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü;
+Sanık ...hakkında katılan ... yönelik hakaret suçundan 5237 sayılı TCK'nin 125/1, 53 ve 58. maddeleri gereğince, tüm sanıklar hakkında ayrı ayrı basit kasten yaralama suçundan 5237 sayılı TCK'nin 86/2, 53 ve 58. maddeleri gereğince cezalandırılmaları istemi ile kamu davası açıldığı, atılı basit kasten yaralama suçlarından sanıkların mahkumiyetine, sanık... ise hakaret suçundan beraatine karar verildiği, katılan-sanık ... temyiz istemini açıkça hakkında basit kasten yaralama suçundan kurulan mahkumiyet hükümleri ile sınırlamadığı, bu nedenle diğer sanıklar hakkındaki basit kasten yaralama suçundan kurulan mahkumiyet hükümleri ile sanık ... hakkında hakaret suçundan kurulan beraat hükmünün temyiz kapsamında olduğu belirlenmekle; iddianamedeki nitelendirmeye, sevk maddelerine, sanıklara isnat edilen suçlarla ilgili cezaların üst sınırına, temyizin kapsamına, tebliğname tarihine ve Yargıtay 1. Başkanlık Kurulunun 19.01.2015 tarih ve 2015/8 sayılı kararına göre, işin incelenmesi 6545 sayılı Kanunun 31. maddesi ile değişik 2797 sayılı Yargıtay Kanununun 14. maddesi gereğince Yargıtay 18. Ceza Dairesine ait olduğundan, Dairemizin GÖREVSİZLİĞİNE, dosyanın ilgili Daireye GÖNDERİLMESİNE, 06.07.2015 gününde oybirliğiyle karar verildi.
