@@ -1,0 +1,9 @@
+2. Ceza Dairesi 2014/12736 E. , 2015/13981 K.
+
+"İçtihat Metni"MAHKEMESİ : ... Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+
+Dosya incelenerek gereği düşünüldü:
+Yapılan duruşmaya, toplanan delillere, mahkemenin soruşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine göre diğer temyiz itirazları yerinde görülmemiştir. Ancak;
+Hükümden önce 01.03.2008 tarihli Resmi Gazete'de yayınlanarak aynı gün yürürlüğe giren 5739 sayılı Kanun'un 4. maddesi ile 5237 sayılı TCK'nın 50. maddesinin 6. fıkrasında yer alan "yaptırımın" ibaresi "tedbirin" olarak değiştirilerek, 5275 sayılı Ceza ve Güvenlik Tedbirlerinin İnfazı Hakkında Kanun'un 106. maddesinin 4. ve 9. fıkraları yeniden düzenlenmiş ve 10. fıkrası yürürlükten kaldırılmış olup, yasa değişikliğinin doğrudan hükmedilen ve hapisten çevrilen adli para cezalarının infazına ilişkin farklı rejimleri ortadan kaldırmak amacıyla gerçekleştirildiği, adli para cezalarının tamamının bu değişiklikten sonra 5275 sayılı Kanun'un 106. maddesinde belirtilen yönteme uygun biçimde infaz edileceği ve hapisten çevrilen adli para cezasının yerine getirilmemesi durumunda, sanık hakkında 5237 sayılı TCK’nın 50/6. maddesinin uygulanamayacağının gözetilmemesi,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün 1412 sayılı CMUK'nın 321. maddesi uyarınca bu sebepten dolayı BOZULMASINA, ancak bu aykırılığın aynı Kanun'un 322. maddesi gereğince düzeltilmesi mümkün bulunduğundan, hüküm fıkrasından "Sanığa cezanın infazı aşamasında yapılacak tebligattan itibaren 30 gün içinde infaza başlamaması yada başlayıp da ara vermesi halinde TCK'nın 50/6 mad. gereğince adli para cezasının hapse çevrileceğinin ihtarına” dair bendin çıkartılmasına, karar verilmek suretiyle diğer yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 06/07/2015 gününde oybirliğiyle karar verildi.
