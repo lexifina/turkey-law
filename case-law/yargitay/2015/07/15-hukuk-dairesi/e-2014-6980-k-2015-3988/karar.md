@@ -1,0 +1,7 @@
+15. Hukuk Dairesi 2014/6980 E. , 2015/3988 K.
+
+"İçtihat Metni"Davacı-k.davalı B.. K.. ile davalı-k.davacı M.. T.. arasındaki davadan dolayı Kocaeli Asliye Ticaret Mahkemesince verilen 03.07.2010 gün ve 2010/769-2014/163 sayılı hükmün Yargıtayca incelenmesi davalı-k.davacı vekili tarafından istenilmekle dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+
+- K A R A R -
+
+Davalı-karşı davacı vekili tarafından sunulan temyiz dilekçesi içeriğinden hem asıl dava hakkında verilen davanın kabulüne dair kararın, hem de karşı davada verilen davanın kısmen kabulüne dair kararın temyiz edilldiği anlaşılmaktadır. Asıl ve karşı dava birbirinden bağımsız davalar olup, her bir kararın temyiz incelemesinin yapılabilmesi için ayrı ayrı temyiz harçlarının yatırılması zorunludur. Asıl ve karşı davada ayrı ayrı verilen kararları temyiz eden davalı-karşı davacıdan sadece asıl davanın kabulüne ilişkin verilen karar nedeniyle alınması gerekli 123,60 TL temyiz başvurma harcı ile 25,20 TL maktu temyiz harcı alınmamıştır. Bu nedenle 6100 sayılı Hukuk Muhakemeleri Kanunu'nun geçici 3. maddesi yollamasıyla 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu'nun 434/III. maddesinde gösterilen prosedürün uygulanması suretiyle davalı-karşı davacı tarafından karşı davanın kısmen kabulüne ilişkin verilen karar nedeniyle yatırılması gereken harcın yatırılmasının sağlanması, ondan sonra temyiz incelemesi yaptırılmak üzere dosyanın Dairemize gönderilmesi için mahalline GERİ ÇEVRİLMESİNE, 06.07.2015 gününde oybirliğiyle karar verildi.
