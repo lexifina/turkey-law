@@ -1,0 +1,9 @@
+8. Ceza Dairesi 2015/9814 E. , 2015/20961 K.
+
+"İçtihat Metni"Tebliğname No : 8 - 2014/212628
+
+Resmi belgede sahtecilik suçundan sanık ... hakkında 16.03.2010 tarihli verilen hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanmasına ve 765 sayılı TCK.nun 350/3. madde ve fıkrası uyarınca hüküm lülüğüne dair; Ağır Ceza Mahkemesinin 17.04.2014 gün ve 2014/38 esas, 2014/128 karar sayılı hükmün süresi içinde Yargıtay'ca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+
+Gereği görüşülüp düşünüldü:
+5237 sayılı Türk Ceza Kanununun 7, 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri karşısında; sanığa yüklenen suçun yasa maddesinde öngörülen cezasının türü ve üst sınırı itibariyle tabi olduğu suç tarihi olan 28.03.2005'de yürürlükte bulunan ve lehe olan 765 sayılı TCK.nun 102/4. ve 104/2. maddelerinde belirlenen 7 yıl 6 aylık dava zamanaşımının hükmün açıklanmasının geri bırakılmasına karar verilen dönemdeki durma süresi de belirtilen olağan üstü zamanaşımı süresine eklendikten sonra suç tarihinden hüküm tarihine kadar gerçekleştiği gözetilmeden, yargılamaya devamla yazılı şekilde mahkumiyet hükmü kurulması,
+Yasaya aykırı, sanık müdafiinin temyiz itirazları bu nedenle yerinde görülmekle sair yönleri incelenmeyen hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca (BOZULMASINA), ancak; yeniden yargılama yapılmasını gerektirmeyen bu hususta anılan yasanın 322. maddesinin verdiği yetkiye dayanılarak karar verilmesi mümkün olduğundan sanık hakkında açılan kamu davasının gerçekleşen dava zamanaşımı nedeniyle, 765 sayılı TCK.nun 102/4. ve 104/2. CMK.nun 223. maddeleri gözetilerek (DÜŞÜRÜLMESİNE), 06.07.2015 gününde oybirliğiyle karar verildi.
