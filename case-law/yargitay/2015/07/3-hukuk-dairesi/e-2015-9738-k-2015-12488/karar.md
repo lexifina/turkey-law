@@ -1,0 +1,10 @@
+3. Hukuk Dairesi 2015/9738 E. , 2015/12488 K.
+
+"İçtihat Metni"MAHKEMESİ : AKÇADAĞ ASLİYE HUKUK MAHKEMESİ
+TARİHİ : 11/12/2014
+NUMARASI : 2008/137-2014/117
+
+Uyuşmazlık; asıl davada, taraflarca imzalan 23.06.1992 tarihli sözleşme uyarınca tazminat, birleşen 2008/255 E, 2012/1 E ve 2013/3 E sayılı davalarda ise; 23.06.1992 tarihli sözleşmenin feshi ile kira bedelinin tahsili istemine ilişkin olup, aldırılan bilirkişi raporunda; 23.06.1992 tarihli sözleşmenin adi ortaklık sözleşmesi niteliğinde olduğu ve bu sözleşmenin yine taraflarca imzalanan 25.09.2002 tarihli hasılat kirası sözleşmesi ile ortadan kaldırıldığı belirtilmiş, yerel mahkemece bilirkişi raporu esas alınarak; asıl ve birleşen 2008/255 E. sayılı davaların kısmen kabulüne, birleşen 2012/1 E. ve 2013/3 E. sayılı davaların ise reddine karar verilmiş; hüküm taraflarca temyiz edilmiştir.
+Yargıtay Birinci Başkanlık Kurulunun 19.01.2015 tarih ve 8 sayılı kararı ile kabul edilen İş Bölümü Kararının "Ortak Hükümler" başlıklı bölümünün 10. maddesinde:" Bir davada, uyuşmazlık konusu hukuki Türk Borçlar Kanunu'nda (TBK) yazılı özel sözleşme türleri arasındaki karma bir sözleşmeye ya da TBK'da düzenlenen birden fazla özel sözleşme türüne ayrı ayrı dayanıyorsa, temyiz incelemesi, özel sözleşme türlerinin kanunda yer aldığı sıralama dikkate alınarak önce düzenlenen sözleşme türüne ilişkin davalara ait hüküm ve kararları incelemekle görevli daire tarafından yapılır." hükmü düzenlenmiştir.
+Mahkemenin nitelendirmesine göre, birleştirilen davalardaki hukuki ilişki; hasılat kirası ve adi ortaklık sözleşmesinden kaynaklanmakta olup, bu sözleşme türlerinin TBK'da yer aldığı sıralama dikkate alındığında temyiz inceleme görevi Yüksek Yargıtay 6. Hukuk Dairesinindir.
+Bu itibarla, 11.04.2015 tarihinde yürürlüğe giren 6644 Sayılı Yasanın 2. maddesi ile değiştirilen 2797 Sayılı Yargıtay Kanununun 60. maddesi uyarınca temyiz incelemesini yapacak daire belirtilmek üzere dosyanın Hukuk İş Bölümü İnceleme Kuruluna gönderilmesine, 07+.07.2015 gününde oybirliğiyle karar verildi.
