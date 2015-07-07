@@ -1,0 +1,11 @@
+22. Ceza Dairesi 2015/3148 E. , 2015/3256 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle, kararın süresi, niteliği ile suç tarihine göre dosya görüşüldü:
+Diğer temyiz itirazları yerinde görülmemiştir.
+Ancak;
+Sanık hakkında 5237 sayılı TCK’nun 58. maddesiyle yapılan uygulamaya esas alınan ... Asliye Ceza Mahkemesi'nin 12/05/2006 tarih, 2005/559 esas ve 2005/374 karar sayılı ilamıyla, kasten yaralama suçundan hükmedilen 200,00 TL adli para cezasının, miktar yönünden kesin nitelikli olup 5320 sayılı Yasanın 8/1.maddesi yollamasıyla halen yürürlükte bulunan 1412 sayılı CMUK’nın 305/son maddesi uyarınca tekerrüre esas alınamayacağı, sanığın adli sicil kaydına göre, tekerrüre esas alınabilecek mahkumiyetin ... Asliye Ceza Mahkemesi’nin 21/11/2006 tarih, 2006/207 esas, 2006/303 karar sayılı ilamı ile hükmedilen on ay hapis cezası olduğu ve bu hükümlülüğün tekerrüre esas alınması gerektiğinin gözetilmemesi,
+Bozmayı gerektirmiş, sanık ...'ın temyiz itirazı bu itibarla yerinde görülmüş olduğundan, hükmün açıklanan nedenlerle BOZULMASINA, bozma nedenleri yeniden yargılama yapılmasını gerektirmediğinden, 5320 sayılı Yasanın 8/1. Maddesi yollamasıyla 1412 sayılı CMUK'nın 322. maddesinin verdiği yetkiye dayanılarak, hüküm fıkrasından 58.maddesinin uygulanmasına ilişkin bölümün çıkartılarak, yerine, “5237 sayılı TCK’nın 58/6-7. Maddesi gereğince, sanık hakkında hükmolunan cezanın, ... Asliye Ceza Mahkemesi’nin 21/11/2006 tarih, 2006/207 esas, 2006/303 karar sayılı ilamı uyarınca, bu ilamdaki suçuna ilişkin önceki hükümlülüğü nedeni ile mükerrirlere özgü infaz rejimine göre çektirilmesine, infazdan sonra sanık hakkında denetimli serbestlik tedbirinin uygulanmasına, halen yürürlükte bulunan 1412 sayılı CMUK'nın 326/son maddesi uyarınca aleyhe değiştirme ilkesi gözetilerek, 5275 sayılı Yasanın 108/2. maddesi gereğince mükerrir olan sanık hakkında koşullu salıverme süresine eklenecek miktarın ... Asliye Ceza Mahkemesinin 12/05/2006 tarih, 2005/559 esas ve 2005/374 karar sayılı ilamına konu para cezasının esas alınarak belirlenmesine,” cümlelerinin yazılması suretiyle, diğer yönleri usul ve yasaya uygun bulunan hükmün istem gibi DÜZELTİLEREK ONANMASINA , 07.07.2015 tarihinde oybirliğiyle karar verildi.
