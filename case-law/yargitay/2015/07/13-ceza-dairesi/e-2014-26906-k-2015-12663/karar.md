@@ -1,0 +1,12 @@
+13. Ceza Dairesi 2014/26906 E. , 2015/12663 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Sanığın tekerrüre esas olduğu belirtilen ... Asliye Ceza Mahkemesi'nin 23.03.2011 tarih, 2011/47-134 E-K. sayılı ilamında hükümlülüğün birden fazla suçtan verilen cezalardan oluşması karşısında, en ağır cezayı içeren hükümlülüğün tekerrüre esas alınması gerektiği gözetilmemiş ise de; 5275 sayılı kanunun 108/2 maddesinde, “Tekerrür nedeniyle koşullu salıverme süresine eklenecek miktar, tekerrüre esas alınacak cezanın en ağırından fazla olamaz” hükmü uyarınca tekerrüre esas alınacak miktarın infaz aşamasında belirlenebilecek olması nedeniyle ve sanık hakkında tekerrür hükümlerinin uygulanması sırasında cezanın infazından sonra denetimli serbestlik tedbirinin uygulanmasına karar verilmemesi aleyhe temyiz bulunmadığından bozma sebebi yapılmamıştır.
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre; suçun sanık tarafından işlendiğini kabulde ve nitelendirmede usul ve yasaya aykırılık bulunmadığı anlaşılmış, diğer temyiz itirazları da yerinde görülmemiştir.
+Ancak;
+Sanıktan tahsiline karar verilen toplam 9,60 TL yargılama giderinin inceleme tarihi itibariyle 6183 sayılı Amme Alacaklarının Tahsil Usulü Hakkında Kanunun 106. maddesindeki terkin edilmesi gereken tutardan daha az olması nedeniyle 5271 sayılı CMK'nın 324/4. maddesi gereğince Devlet hazinesine yüklenilmesi gerektiğinin gözetilmemesi,
+Bozmayı gerektirmiş, sanık ...'ın temyiz istemi bu itibarla yerinde görülmüş olduğundan, hükmün açıklanan nedenle tebliğnameye aykırı olarak BOZULMASINA, bozma nedeni yeniden yargılama yapılmasını gerektirmediğinden, 5320 sayılı Yasa'nın 8/1. maddesi yollamasıyla, 1412 sayılı CMUK’un 322. maddesinin verdiği yetkiye dayanılarak, hüküm fıkrasından yargılama giderlerinin tahsiline ilişkin bölümün çıkarılarak yerine, “yargılama gideri olarak yapılan toplam 9,60 TL'nin inceleme tarihi itibariyle 6183 sayılı Amme Alacaklarının Tahsil Usulü Hakkında Kanunun 106. maddesindeki terkin edilmesi gereken tutardan daha az olması nedeniyle 5271 sayılı CMK'nın 324/4. maddesi gereğince Devlet hazinesine yüklenilmesine'' cümlesinin eklenmesi suretiyle, diğer yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 07.07.2015 gününde oy birliğiyle karar verildi.
