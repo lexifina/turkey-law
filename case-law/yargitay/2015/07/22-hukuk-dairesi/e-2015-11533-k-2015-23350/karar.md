@@ -1,0 +1,22 @@
+22. Hukuk Dairesi 2015/11533 E. , 2015/23350 K.
+
+"İçtihat Metni"
+MAHKEMESİ :İş Mahkemesi
+
+DAVA : Davacı, kıdem, ihbar tazminatı ile yıllık izin ücreti alacaklarının ödetilmesine karar verilmesini istemiştir.
+Mahkeme, isteği kısmen hüküm altına almıştır.
+Hüküm süresi içinde duruşmalı olarak davalı avukatı tarafından temyiz edilmiş ise de; 6100 sayılı Hukuk Muhakemeleri Kanunu'nun geçici 3. maddesi uyarınca uygulanmasına devam olunan mülga 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu'nun 438. maddesi gereğince duruşma isteğinin miktardan reddine ve incelemenin evrak üzerinde yapılmasına karar verildikten sonra Tetkik Hakimi ... tarafından düzenlenen rapor sunuldu, dosya incelendi, gereği konuşulup düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+Davacı vekili, müvekkili işçinin davalı asıl işveren ... Bakanlığına bağlı işyerinde, alt işveren işçisi olarak çalıştığını, iş sözleşmesinin haklı sebep olmadan feshedildiğini, işçilik alacaklarının ödenmediğini ileri sürerek, kıdem tazminatı, ihbar tazminatı ve yıllık izin ücreti alacaklarının hüküm altına alınmasını talep etmiştir.
+Davalı vekili, davanın reddini savunmuştur.
+Mahkemece, toplanan deliller ve bilirkişi raporuna dayanılarak, yazılı gerekçeyle davanın kabulüne karar verilmiştir.
+Kararı davalı vekili temyiz etmiştir.
+1-Dosyadaki yazılara toplanan delillerle kararın dayandığı kanuni gerektirici sebeplere göre, davalının aşağıdaki bendlerin kapsamı dışında kalan temyiz itirazları yerinde değildir.
+2-Genel olarak iş sözleşmesini fesih hakkı, karşı tarafa yöneltilmesi gereken tek taraflı bir irade beyanı ile iş sözleşmesini derhal veya belirli bir sürenin geçmesiyle ortadan kaldırabilme yetkisi veren, bozucu yenilik doğuran bir haktır. İşçinin haklı sebeple iş sözleşmesini derhal feshi 4857 sayılı İş Kanunu'nun 24. maddesinde düzenlenmiştir. İşçinin önelli fesih bildiriminin kanuni düzenlemesi ise aynı Kanun'un 17. maddesinde ele alınmıştır. Bunun dışında Kanunda işçinin istifası özel olarak düzenlenmiş değildir. İşçinin haklı bir sebebe dayanmadan ve bildirim süresi tanımaksızın iş sözleşmesini feshi, istifa olarak değerlendirilmelidir. İstifa iradesinin karşı tarafa ulaşmasıyla birlikte iş ilişkisi sona erer.
+İşçinin istifa dilekçesindeki iradesinin fesada uğratılması da sıkça karşılaşılan bir durumdur. İşverenin tazminatların derhal ödeneceği sözünü vermek ve benzeri baskılarla işçiden yazılı istifa dilekçesi vermesini talep etmesi ve işçinin buna uyması halinde, gerçek bir istifa iradesinden söz edilemez. Bu halde feshin işverence gerçekleştirildiği kabul edilmelidir.İşverenin baskı uygulaması sonucu düzenlenen istifa dilekçesine değer verilemez. Dairemizce bu gibi hallerde feshin işverence gerçekleştirildiği, bununla birlikte işveren feshinin haklı olup olmadığının değerlendirilmesi gerektiği kabul edilmektedir.
+Somut uyuşmazlıkta, mahkemece, iş sözleşmesinin işveren tarafından haklı sebep olmadan feshedildiği kabul edilmiş ise de, davalı vekili tarafından dosyaya sunulan işçi imzalı istifa dilekçesinin değerlendirilmeden karar verilmesi hatalı olmuştur.
+3-Gerek 506 sayılı Sosyal Sigortalar Kanunu'nun mülga 77. maddesi, gerekse 5510 sayılı Sosyal Sigortalar ve Genel ... Sigortası Kanunu'nun 80. maddesi uygulaması açısından, yıllık izin ücreti prime esas kazançlar içerisinde olup, hükme esas alınan bilirkişi raporunda yıllık izin ücretinin net miktarının hesaplanmasında, işçi payına düşen prim kesintilerinin nazara alınmaması hatalıdır.
+Yukarıda yazılı sebeplerden, kararın bozulması gerekmiştir.
+SONUÇ: Temyiz olunan kararın yukarıda yazılı sebeplerden BOZULMASINA, 07.07.2015 gününde oybirliğiyle karar verildi.
