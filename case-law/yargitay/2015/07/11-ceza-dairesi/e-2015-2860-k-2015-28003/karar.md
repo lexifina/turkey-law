@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2015/2860 E. , 2015/28003 K.
+
+"İçtihat Metni"Tebliğname No : 8 - 2014/294513
+MAHKEMESİ : Gaziantep 8. Asliye Ceza Mahkemesi
+TARİHİ : 01/04/2014
+NUMARASI : 2014/35 (E) ve 2014/231 (K)
+SUÇ : Mühür bozma
+
+Yüklenen suçun yasal unsurları itibariyle oluşmadığı dosya içeriğine uygun şekilde gerekçeleri gösterilerek mahkemece kabul ve takdir kılınmış olduğundan katılan vekilinin temyiz itirazlarının reddiyle hükmün ONANMASINA, 07.07.2015 gününde oybirliği ile karar verildi.
