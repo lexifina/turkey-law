@@ -1,0 +1,13 @@
+13. Hukuk Dairesi 2015/13014 E. , 2015/23601 K.
+
+"İçtihat Metni"MAHKEMESİ :Tüketici Mahkemesi
+
+Taraflar arasındaki alacak davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kabulüne yönelik olarak verilen hükmün süresi içinde taraflar avukatınca temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+
+KARAR
+Davacı, davalı bankadan Konut Destek Kredisi kullandığını, kendisinden dosya masrafı ve komisyon bedeli adı altında kesilen bedellerin tahsili amacıyla başlatılan icra takibine vaki itirazın iptali ile takibin devamına ve icra inkar tazminatına hükmedilmesine karar verilmesini talep etmiştir.
+Davalı davanın reddini dilemiştir.
+Mahkemece davanın kısmen kabulüne karar verilmiş, hüküm davacı ve davalı tarafça temyiz edilmiştir.
+1-Dava, davacı ile davalı banka arasında akdedilen sözleşmeye istinaden haksız tahsil edilen bedellerin tahsili amacıyla başlatılan icra takibine vaki itirazın iptali istemine ilişkindir. Mahkemece, davacının davasının kabulüne, Ankara 22.İcra Müdürlüğü'nün 2014/339 E. Sayılı dosyasında 3.865,22TL faiz yönünden davanın kabulüyle bu miktar yönünden takibin iptaline, anapara 4.638,89 TL yönünden itirazın iptaline, anapara yönünden takibin devamına, anapara olan 4.638,89TL üzerinden % 20 icra inkar tazminatının davalıdan alınarak davacıya verilmesine karar verilmiştir. 6100 sayılı HMK 297/son maddesi gereğince; hükümde, tarafların iddia ve savunmalarının özeti, anlaştıkları ve anlaşamadıkları hususlar, çekişmeli vakıalar hakkında toplanan deliller delillerin tartışılması ve değerlendirilmesi, sabit görülen vakıalarla bunlardan çıkarılan sonuç ve hukuki sebeplerinin yer alacağı belirtildikten sonra, hükmün sonuç kısmında, gerekçeye ait herhangi bir söz tekrar edilmeksizin, taleplerden her biri hakkında verilen hükümle, taraflara yüklenen borç ve tanınan hakların, sıra numarası altında; açık, şüphe ve tereddüt uyandırmayacak şekilde gösterilmesi gerekli olduğu belirtilmiş yine anılan kanunun 298/2.maddesi gereğince de; gerekçeli kararın, tefhim edilen hüküm sonucuna aykırı olamayacağı belirtilmiştir. Hüküm fıkrasında davacının davasının kabulüne denilerek aynı zamanda takibin iptaline karar verilmiş olması çelişki oluşturmakta ve bu husus HMK.nın 297. maddesine aykırı olup bozma nedenidir.
+2-Bozma nedenine göre tarafların diğer temyiz itirazlarının incelenmesine gerek görülmemiştir.
+SONUÇ:Yukarıda 1.bentte açıklanan nedenlerle hükmün BOZULMASINA, 2.bent gereğince tarafların diğer temyiz itirazlarının incelenmesine şimdilik yer olmadığına, peşin alınan harcın istek halinde davalıya iadesine, 07/07/2015 gününde oybirliğiyle karar verildi.
