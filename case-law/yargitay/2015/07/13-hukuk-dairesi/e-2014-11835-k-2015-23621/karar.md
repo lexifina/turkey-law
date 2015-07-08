@@ -1,0 +1,7 @@
+13. Hukuk Dairesi 2014/11835 E. , 2015/23621 K.
+
+"İçtihat Metni"... vekili avukat ... ile ... vekili avukat ... aralarındaki dava hakkında .... Asliye Hukuk Mahkemesinden verilen 11.12.2013 gün ve 2012/481 2013/674 sayılı hükmün Taraflar avukatınca duruşmalı olarak temyiz edilmesi üzerine ilgililere çağrı kağıdı gönderilmişti. Belli günde temyiz eden davacı vekili avukat ... ile davalı ... Spor Kulübü Derneği vekili avukat ...'nun gelmiş olmalarıyla duruşmaya başlanılmış ve hazır bulunan avukatların sözlü açıklamaları dinlenildikten sonra karar için başka güne bırakılmıştı. Bu kez temyiz dilekçesinin süresinde olduğu saptanarak dosya incelendi, gereği konuşuldu.
+
+K A R A R
+Temyiz incelemesi yapılması için gerekli olan;davalı kulüp tarafından 2011-2012 sezonuna ilişkin çıkarılan Profesyonel Futbol disiplin yönetmeliğinin Profesyonel Futbolcuların statüsü ve transferleri talimatının 24/c meddesine göre ...na tebliğine ilişkin tebliğ evrakı ile bu disiplin yönetmeliğine göre davacı hakkında uygulanan para cezalarının ilgili talimatın 24/d maddesindeki usule göre davacı futbolcuya ve ... tebligine ilişkin tebliğ evrakının davalı kulüpten talep edilmek suretiyle celbedildikten sonra temyiz incelemesi yapılmak üzere dosyanın Dairemize gönderilmesi için mahalline geri çevrilmesine karar verilmesi gerekmiştir.
+SONUÇ:Yukarıda açıklanan nedenlerle dosyanın mahalli mahkemesine GERİ ÇEVRİLMESİNE, 08/07/2015 gününde oybirliğiyle karar verildi.
