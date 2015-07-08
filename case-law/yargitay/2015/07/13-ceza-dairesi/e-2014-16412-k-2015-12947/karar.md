@@ -1,0 +1,13 @@
+13. Ceza Dairesi 2014/16412 E. , 2015/12947 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Müştekinin kollukta vermiş olduğu beyanı ve 19.05.2012 tarihli tutanak dikkate alındığında sanığın kesintisiz takip olmaksızın olay yerinin yaklaşık 75 metre ilerisinde kolluk görevlileri tarafından eşgal bilgileri üzerine yakalandığının anlaşılması karşısında suçun tamamlandığı gözetilmeksizin yazılı şekilde teşebbüs hükümlerinin uygulanması aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre; suçun sanık tarafından işlendiğini kabulde ve nitelendirmede usul ve yasaya aykırılık bulunmadığı anlaşılmış, diğer temyiz itirazları da yerinde görülmemiştir.
+Ancak;
+1-Kararın gerekçe kısmında “sanığın cep telefonunu çalmaya teşebbüs ettiğinin” belirtilmesine karşılık; hüküm fıkrasında “müdahilin çantasının içinden 860 TL parasını çaldığı” belirtilerek hükmün karıştılması
+2--5275 sayılı Yasanın 108. maddesi uyarınca denetim süresini belirleme, gerektiğinde uzatma ve denetimli serbestlik tedbirine karar verme görevinin, hükmü veren Mahkemeye değil, hükümlünün infaz aşamasındaki davranışlarını da değerlendirerek koşullu salıverme ile ilgili kararı verecek olan Mahkemeye ait olduğu gözetilmeden, cezanın infazından sonra denetimli serbestlik tedbirinin uygulanmasına karar verilmesi ile yetinilmesi gerekirken infazı kısıtlar şekilde, "bu süre içinde kendisine rehberlik edecek uzman bir kişi görevlendirilmesine, bu kişinin üçer aylık süreler halinde rapor düzenleyip mahkemeye ibraz etmesine" karar verilmesi,
+Bozmayı gerektirmiş, sanık ...'un temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün açıklanan nedenle tebliğnameye kısmen uygun kısmen aykırı olarak BOZULMASINA, bozma nedeni yeniden yargılama yapılmasını gerektirmediğinden, 5320 sayılı Yasanın 8/1. maddesi yollamasıyla 1412 sayılı CMUK'un 322. maddesinin verdiği yetkiye dayanılarak,hüküm fıkrasından müştekinin çantasının içinden 860 TL parasını çaldığı bölümünün çıkarılarak yerine müştekinin cep telefonunu çaldığı ibaresinin eklenmesi ile hüküm fıkrasından TCK.nın 58. maddesinin tatbikine ilişkin bölümden, "bu süre içinde kendisine rehberlik edecek uzman bir kişi görevlendirilmesine, bu kişinin üçer aylık süreler halinde rapor düzenleyip mahkememize ibraz etmesine" cümlesinin çıkarılması, suretiyle, diğer yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 08.07.2015 tarihinde oybirliği ile karar verildi.
