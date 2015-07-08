@@ -1,0 +1,10 @@
+2. Ceza Dairesi 2014/12603 E. , 2015/14208 K.
+
+"İçtihat Metni"MAHKEMESİ : ... Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+
+Dosya incelenerek gereği düşünüldü;
+Dosya içeriğine göre sair temyiz itirazları yerinde görülmemiştir. Ancak;
+1-Mağdurun soruşturma aşamasındaki ifadesinde, kamyonda biraların konulduğu bölümün kilitli olduğu ve kapı kilidinin kırılmış olduğunu belirtmesine rağmen mahkemedeki ifadesinde pim çekilmek suretiyle kapalı kasa arka kapısının açıldığını kapıda kırık olmadığını beyan etmesi, ... tarihli Görgü Tespit Tutanağında aracın kasasının sağ tarafındaki 3. kapının kilit kısmının kancalı olduğu, kancasının açık olduğu ve her hangi bir zorlama izine rastlanmadığının belirtilmesine göre, sanığın eyleminin 5237 sayılı TCK'nın 141/1. maddesinde düzenlenen suçu oluşturduğu gözetilmeden aynı Kanun'un 142/1-b maddesi uyarınca ceza tayini,
+2-Soruşturma aşamasında dinlenen tanık ... ’nın ifadesinde, sanıkları kasa çalarken gördüğünü ve sanıkların kamyondan iki kasa aldıklarını beyan etmesi, sanıklar .... ve ...’ın savunmalarında da araçtan iki kasa bira aldıklarını beyan etmeleri, mağdurun soruşturma aşamasındaki ifadesinde polisin yolda bir aracın altında 1 kasa bira bulduğunu ve kendisine teslim ettiğini ancak diğer kasa biranın araştırılmasına rağmen bulunamadığını beyan etmesine rağmen mahkemede şikayetinden vazgeçen mağdurun sanıkları suçtan kurtarmaya yönelik olarak polislerin bir kasa kendisine teslim ettiğini ve aracı saydıklarında kayıplarının olmadığı şeklindeki beyanına itibar edilerek sanıkların çaldıkları biralardan bir kasasının caddenin karşısında bir aracın altında bulunması ve bir tanesinin mağdura teslim edilmiş olması nedeniyle hırsızlık eyleminin tamamlanmış olduğu gözetilmeden yazılı şekilde hırsızlığa teşebbüsten hüküm kurulması,
+Bozmayı gerektirmiş, sanık müdafinin temyiz itirazları bu itibari yerinde görülmüş olduğundan 1412 sayılı CMUK.nun 326/son maddesi gözetilerek hükmün bu sebeplerden dolayı BOZULMASINA, 08.07.2015 gününde oybirliğiyle karar verildi.
