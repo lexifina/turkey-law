@@ -1,0 +1,10 @@
+23. Ceza Dairesi 2015/13761 E. , 2015/3359 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Nitelikli mala zarar verme, görevi yaptırmamak için direnme, hakaret
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+Sanığın alkollü bir vaziyette çevreyi rahatsız etmesi nedeniyle yapılan ihbar üzerine olay yerine intikal eden görevli polis memurları olan katılanlar ... ve ...'in sanığı sakinleştirmeye çalıştıkları sırada sanığın katılan ...'a vurup, sanığa kelepçe takmak isteyen katılan ...'i ise kolundan ısırmak suretiyle basit tıbbi müdahale ile iyileşebilecek şekilde yaraladığı ve polis memurlarına hitaben “hepinizi öldürüp karakolun önüne leşinizi sereceğim” diyerek tehdit ettiği, bu suretle katılanlara karşı görevi yaptırmamak için direnme suçunu işlediği; yine kendisini sakinleştirmek isteyen polis memurlarına hitaben sinkaflı sözlerle hakaret ederek kamu görevlilerine karşı görevinden dolayı hakaret suçunu işlediği; sanığın ekip otosuna bindirilip doktor raporunun aldırılması için Gönen Devlet Hastanesi'ne götürüldüğü, müşahade odasında beklediği sırada hastane görevlilerine ve polis memurlarına hitaben tekrar sinkaflı sözlerle hakaret ettiği ve müşahade odasının kapısına vurarak zarar vermek suretiyle kamu malına zarar verme suçunu işlediğinin iddia edildiği olayda; sanığın kaçamaklı ikrarı, katılan ve tanık beyanları, görev yazısı, doktor raporu, olay ve görgü tespit tutanağı ile tüm dosya kapsamına göre, mahkemenin mahkumiyet kararlarına ilişkin kabulünde bir isabetsizlik görülmemiştir
+Dosya içerisindeki adli sicil kaydına göre tekerrüre esas mahkumiyeti bulunan sanık hakkında 5237 sayılı TCK'nın 58/6. maddesi uyarınca mükerrirlere özgü infaz rejiminin uygulanmasına karar verilmemesi aleyhe temyiz bulunmadığından bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın yerinde görülmeyen temyiz itirazlarının reddiyle, hükmün ONANMASINA, 08/07/2015 tarihinde oybirliğiyle karar verildi.
