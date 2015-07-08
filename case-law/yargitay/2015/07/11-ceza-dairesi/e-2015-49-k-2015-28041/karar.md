@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2015/49 E. , 2015/28041 K.
+
+"İçtihat Metni"Tebliğname No : KD - 2012/67002
+
+Mühür bozma suçundan sanık hakkında yapılan yargılama sonucunda; hükmün açıklanmasının geri bırakılması kararının kaldırılmasına ve ceza verilmesine yer olmadığına ilişkin İzmir 1. Asliye Ceza Mahkemesince verilen 12.12.2011 tarihli hükme yönelik, Dairemizin 21.11.2012 gün ve 2012/11709 Esas-2012/20003 sayılı katılan vekilinin temyiz isteminin red kararına karşı Yargıtay Cumhuriyet Başsavcılığı’nın yaptığı itiraz üzerine Dairemizin 16.01.2013 tarihli 2013/7-760 sayılı kararının düzeltilmesine yer olmadığına ve dosyanın Yargıtay Ceza Genel Kuruluna gönderilmesine dair kararı üzerine, Yargıtay Ceza Genel Kurulu’nun 04.11.2014 gün 2014/79 sayılı kararı ile Yargıtay Cumhuriyet Başsavcılığı'nın itirazının kabulüne, Dairemizden verilen temyiz isteminin reddine ilişkin kararının kaldırılmasına karar verilerek dosya dairemize gönderilmekle gereği görüşüldü:
+Yargıtay Cumhuriyet Başsavcılığının itirazının kabulü ile Dairemizin 21.11.2012 gün ve 2012/11709 Esas-2012/20003 sayılı temyiz isteminin red kararının KALDIRILMASINA karar verilerek yapılan incelemede;
+Sanık hakkında koşulları oluşmadığından, hükmün açıklanmasının geri bırakılmasına ilişkin kararın kaldırılmasına ve ceza verilmesine yer olmadığına karar verilmesi gerektiği, dosya içeriğine uygun şekilde gerekçeleri gösterilerek mahkemece kabul ve takdir kılınmış olduğundan, katılan vekilinin yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA, 08.07.2015 gününde oybirliğiyle karar verildi.
