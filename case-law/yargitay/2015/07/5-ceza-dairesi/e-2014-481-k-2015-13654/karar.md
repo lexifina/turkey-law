@@ -1,0 +1,11 @@
+5. Ceza Dairesi 2014/481 E. , 2015/13654 K.
+
+"İçtihat Metni"Tebliğname No : 5 - 2013/28232
+MAHKEMESİ : Gaziantep 11. Asliye Ceza Mahkemesi
+TARİHİ : 24/11/2011
+NUMARASI : 2010/301 Esas, 2011/457 Karar
+SUÇ : Hizmet nedeniyle güveni kötüye kullanma
+
+İlk derece mahkemesince verilen hükümler temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+2797 sayılı Yargıtay Kanununun 6545 sayılı Kanunla değiştirilmeden önceki 14. maddesinde, "Daireler arasındaki işbölümünün belirlenmesinde dava açılan belgedeki nitelendirme esas alınır. Açıklama ile sevk maddelerinin uyumsuz olduğu durumlarda, açıklamaya itibar edilir." hükmü yer almaktadır. Ayrıca "tavsif"in ve buna bağlı olarak görevli dairenin neye göre belirleneceğine ilişkin Ceza Daireleri Başkanlar Kurulunun 15/07/2009 gün ve 2009/7-7, 15/07/2009 gün ve 2009/8-8, 25/12/2009 gün ve 2009/13-13 sayılı ve benzeri kararlarında da belirtildiği üzere, iddianamedeki anlatım ile sevk maddeleri arasında uyumsuzluk bulunması ve sevk maddelerinin yanılgı sonucu belirlenmesi durumunda görevli dairenin yanlış belirlenmiş sevk maddelerine göre değil, vasfı iddianame metninden açıkça saptanabilen suça göre belirlenmesi gerekmektedir.
+İddianame içeriğine göre özetle “Sanıkların E.. M.. Gıda Sanayi ve Ticaret Limited Şirketinin Gaziantep şubesindeki mağazalarında yönetici ve satış temsilcisi olarak çalıştıkları, meslek ve hizmet nedeniyle kendilerine teslim edilen eşyaları tasarruf amacı dışında kullandıkları” iddia edilmiş ve sevk maddesi olarak 5237 sayılı TCK'nın 257/1, 53. maddeleri gösterilmiş ise de, niteleme ve anlatımın TCK'nın 155/2. maddesindeki hizmet nedeniyle güveni kötüye kullanma suçuna ilişkin olduğu, Yargıtay Kanununun 14. maddesi ve yukarıda açıklanan Ceza Daireleri Başkanlar Kurulu kararlarında ortaya konan ilkeler doğrultusunda, tesis edilen hükmün incelemesini yapmakla görevli dairenin belirlenmesinde, yanlış gösterilen sevk maddelerinin değil vasfı iddianame metninde açıkça anlatılan suçun dikkate alınması gerektiği ve bu durumda temyiz inceleme görevinin Yüksek 15. Ceza Dairesine ait olduğu anlaşıldığından Dairemizin GÖREVSİZLİĞİNE, dosyanın ilgili daireye gönderilmesine, 09/07/2015 tarihinde oybirliğiyle karar verildi.
