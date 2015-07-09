@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2015/7319 E. , 2015/13608 K.
+
+"İçtihat Metni"Tebliğname No : 5 - 2015/152714
+
+Nitelikli dolandırıcılık ve özel belgede sahtecilik suçlarından sanık Mahmut Kollik'in yapılan yargılanması sırasında; İstanbul Anadolu 5. Ağır Ceza Mahkemesiyle İstanbul Anadolu 3. Ağır Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine ve iddianamelerde olayın anlatılış biçimine göre; her iki mahkemenin dava dosyaları arasında şahsi irtibat bulunmakla birlikte İstanbul Anadolu 5. Ağır Ceza Mahkemesinin dava dosyasındaki müştekiler ve suç tarihleri farklı olup, davaların birlikte yürütülmesinde bu itibarla zorunluluk görülmediğinden İstanbul Anadolu 5. Ağır Ceza Mahkemesinin 2014/349 Esas sayılı dava dosyası ile İstanbul Anadolu 3. Ağır Ceza Mahkemesinin 2015/172 Esas sayılı dava dosyalarının BİRLEŞTİRİLMESİNE YER OLMADIĞINA, davaların ayrı ayrı yürütülmesine, İstanbul Anadolu 3. Ağır Ceza Mahkemesinin 2015/172 Esas sayılı BİRLEŞTİRME KARARININ KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 09/07/2015 tarihinde oybirliğiyle karar verildi.
