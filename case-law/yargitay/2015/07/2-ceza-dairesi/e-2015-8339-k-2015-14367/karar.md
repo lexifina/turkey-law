@@ -1,0 +1,10 @@
+2. Ceza Dairesi 2015/8339 E. , 2015/14367 K.
+
+"İçtihat Metni"MAHKEMESİ : ... Asliye Ceza Mahkemesi
+SUÇ : Karşılıksız yararlanma, mühür bozma
+
+Dosya incelenerek gereği düşünüldü;
+Gerekçeli karar başlığında, 13.03.2013 şeklinde yanlış yazılan suç tarihinin mahallinde 18.03.2013 olarak düzeltilmesi mümkün görülmüştür.
+1-Sanık hakkında 18/03/2013 tarihli kaçak/usulsüz elektrik tespit tutanağından, sanığın borcundan dolayı kesik olan elektrik enerjisini açarak sayaçtan geçecek şekilde kullandığının anlaşılması, sanığın ise kaçak elektrik kullanmadığını, kullandığı elektriğin sayaçtan geçtiğini savunması karşısında; sanığın suç işlemek kastı ile hareket edip etmediğinin belirlenmesi için, suç tarihinden en az bir yıl önceki ve bir yıl sonraki tüketim föyleri getirtilip, gerektiğinde keşif yapılarak kurulu gücün tespit edilmesi, suça konu yerdeki kurulu güce göre kaçak elektrik tespit tutanağında belirtilen endeks değerinin uyumlu olup olmadığı konusunda bilirkişiden rapor alınması, sonucuna göre sanığın karşılıksız yararlanma kastı ile hareket edip etmediğinin değerlendirilmesi gerektiği gözetilmeden, eksik araştırmaya dayanılarak yazılı şekilde karar verilmesi,
+2-Sanığın, ödenmeyen elektrik borcundan dolayı katılan kurum tarafından 22.02.2013 tarihinde 1397789 numaralı pens ile mühürlenmek suretiyle kullanıma kapatılan elektrik sayacının konulan mührüne herhangi bir zarar vermeden mührün konuluş amacına aykırı hareket ederek sayaç ile elektrik kullanmaya devam ettiğinin 18.03.2013 tarihli kaçak elektrik tespit tutanağı ile belirtilmiş olması ve sanığın savunmasına göre de; sayacın mührünü sökerek elektrik kullandığını belirtmesi karşısında, her iki halde de mühür bozma suçunun oluştuğu gözetilerek sanığın atılı mühür bozma suçundan mahkumiyetine karar verilmesi gerekirken yazılı şekilde beraatine karar verilmesi,
+Bozmayı gerektirmiş, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün 1412 sayılı CMUK'nın 321. maddesi uyarınca bu sebeplerden dolayı istem gibi BOZULMASINA, 09/07/2015 gününde oybirliğiyle karar verildi.
