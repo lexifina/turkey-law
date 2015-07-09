@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2015/7303 E. , 2015/13635 K.
+
+"İçtihat Metni"Tebliğname No : 5 - 2015/146639
+
+Bakım ve koruma tedbir kararına istinaden düzenlenen bakım tedbir planının onaylanması istemine ilişkin yapılan yargılama sırasında; Adana 4. Çocuk Mahkemesiyle Adana 1. Aile Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+Yargıtay İçtihadı Birleştirme Kurulunun 20/06/1960 tarih ve 1960/14 sayılı Kararıyla; "Hukuk ve Ceza mahkemeleri arasında selbi vazife uyuşmazlığı çıktığı takdirde, dava konusu işin hukuka ait olması halinde Hukuk Dairesinin, cezaya ilişkin olduğu takdirde de Ceza Dairesinin mercii tayinine vazifeli olacağına" karar verilmiş olmasına, uyuşmazlık konusu olayda herhangi bir suç soruşturması bulunmaksızın çocuk için bakım tedbir planının onaylanması yönünde talepte bulunulmasına göre; Adana 4. Çocuk Mahkemesi ile Adana 1. Aile Mahkemesi arasında meydana gelen görev uyuşmazlığını çözme görevi 6100 sayılı HMK'nın 21, 22 ve 23. maddeleri gereğince Yüksek 20. Hukuk Dairesine ait olduğundan Dairemizin GÖREVSİZLİĞİNE, dosyanın ilgili daireye GÖNDERİLMESİNE, 09/07/2015 tarihinde oybirliğiyle karar verildi.
