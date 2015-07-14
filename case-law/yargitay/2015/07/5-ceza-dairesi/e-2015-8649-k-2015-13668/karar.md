@@ -1,0 +1,7 @@
+5. Ceza Dairesi 2015/8649 E. , 2015/13668 K.
+
+"İçtihat Metni"Tebliğname No : YY - 2015/155628
+
+Adalet Bakanlığı Ceza İşleri Genel Müdürlüğünün 28/04/2015 gün ve 75723908- 106-02-0457-2015-1805/25241 sayılı yazısıyla;
+Türk vatandaşları S.. S.. ve Ibraım Islamı'nın sevk ve idarelerindeki araçta Yunanistan Makedonya sınırında yapılan aramada 10 kg eroin maddesi ele geçirilmesi üzerine başlatılan soruşturmada Ceza Muhakemesi Kanununun 14/3. maddesi gereğince yetkili yargı yerinin tayini talebinde bulunulması üzerine dosya Yargıtay C.Başsavcılığının 26/06/2015 gün ve 2015/155628 sayılı yazısı ekinde Dairemize gönderilmekle incelenerek gereği düşünüldü:
+Edirne ve İpsala Cumhuriyet Başsavcılıklarının yetkisizlik kararları ve soruşturma evrakı içeriğine göre; şüphelilere isnat edilen uyuşturucu madde ihraç etme suçunun niteliği itibariyle ancak Türkiye sınırları içerisinde işlenebileceği ve dolayısıyla yabancı ülkede işlenen bir suçtan bahsedilemeyeceği, CMK'nın 14/3. maddesi kapsamında Dairemizce yargı yerinin belirlenmesine konu olabilecek bir durumun söz konusu olmadığı, inceleme konusu dosyada, CMK'nın 161/7. maddesi kapsamında değerlendirilmesi gereken savcılıklar arası yetki uyuşmazlığı bulunduğu ve bu uyuşmazlığı çözmeye yetkili merciin, sonraki yetkisizlik kararını veren İpsala C.Başsavcılığına en yakın yer Ağır Ceza Mahkemesi olduğu anlaşılmakla, incelenmeyen dosyanın mahalline gönderilmek üzere Yargıtay C.Başsavcılığına TEVDİİNE, 14/07/2015 tarihinde oybirliğiyle karar verildi.
