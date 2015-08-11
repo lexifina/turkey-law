@@ -1,0 +1,9 @@
+19. Ceza Dairesi 2015/10718 E. , 2015/3803 K.
+
+"İçtihat Metni"
+Tebliğname No : KYB - 2015/252970
+
+Ödeme şartını ihlâl suçundan sanık O.. A..'ın beraatine dair Sakarya 2. İcra Ceza Mahkemesinin 19/03/2015 tarihli ve 2014/1137 esas, 2015/305 karar sayılı kararına yönelik itirazın kabulü ile sanığın 2004 sayılı İcra ve İflas Kanunu'nun 340. maddesi gereğince 3 aya kadar tazyik hapsi ile cezalandırılmasına ilişkin mercii Sakarya 1. İcra Ceza Mahkemesinin 01/04/2015 tarihli ve 2015/166 değişik iş sayılı kararı aleyhine Adalet Bakanlığının 03/07/2015 gün ve 44984 sayılı kanun yararına bozma istemini içeren yazısı ekindeki dava dosyası Yargıtay Cumhuriyet Başsavcılığının 13/07/2015 gün ve KYB.2015-252970 sayılı ihbarnamesi ile daireye verilmekle okundu.
+Anılan ihbarnamede;
+Dosya kapsamına göre, Yargıtay Ceza Genel Kurulu'nun 2001/16-181 esas, 2001/200 karar sayılı ve 9.10.2001 günlü kararında da belirtildiği üzere, yapılan ödeme taahhüdünde borç miktarının tüm ferileriyle birlikte dökümlü olarak hesaplanıp, rakamsal olarak açıkça gösterilmesi gerekmesine rağmen, ödeme taahhüt tarihi ile taksit tarihleri arasındaki işleyecek faiz alacağının gösterilmediği, dolayısıyla söz konusu taahhüdün hukuken geçersiz olduğu ve sanığa isnat edilen suçun oluşmadığı nazara alınmadan, itirazın reddi yerine yazılı şekilde kabulüne karar verilmesinde isabet görülmediği gerekçesiyle 5271 sayılı Ceza Muhakemesi Kanununun 309. maddesi uyarınca anılan kararın kanun yararına bozulması isteminde bulunulmakla gereği görüşülüp düşünüldü;
+Yargıtay Cumhuriyet Başsavcılığının kanun yararına bozma istemine dayanan ihbarname içeriği yerinde görüldüğünden, Sakarya 1. İcra Ceza Mahkemesinin 01/04/2015 tarihli ve 2015/166 değişik iş sayılı kararının CMK'nın 309/4-d. maddesi uyarınca BOZULMASINA, kabahatli hakkında ödeme şartını ihlal eyleminden dolayı hükmolunan tazyik hapsi cezasının kaldırılmasına, 11.08.2015 tarihinde oybirliğiyle karar verildi.
