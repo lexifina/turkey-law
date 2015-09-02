@@ -1,0 +1,8 @@
+2. Ceza Dairesi 2015/10504 E. , 2015/14547 K.
+
+"İçtihat Metni"MAHKEMESİ : Asliye Ceza Mahkemesi
+SUÇ : Karşılıksız yararlanma
+
+Dosya incelenerek gereği düşünüldü;
+Sanığın iş yerinde yapılan denetimde düzenlenen kaçak elektrik tespit tutanağında “İdareye kayıtsız sayaçtan elektrik kullanıldığı ve endeksin 84665 kwh olduğunun” belirtilmesi ve sanığın savunmasında iş yerini ... isimli kişiden devraldığını, mal sahibi ile kira kontratı olmadığını, bu iş yerine 2009 yılının ikinci ayında girip, 2010 yılının Haziran ayının sonunda iş yerini terk ettiğini” beyan etmesi karşısında; kuruma kaydı bulunmayan sayacın kullanıcı tarafından istenildiği zaman değiştirilmesi mümkün olduğu da dikkate alındığında, karşılıksız yararlanma kastının bulunup bulunmadığı yönünden, sanığın suça konu sayacı ne kadar süredir kullandığı araştırılarak kaçak kullanım süresi belirlendikten sonra, kayıtlı olmayan sayacın kullanıldığı süreye ve iş yerindeki kurulu güce göre kaçak elektrik tespit tutanağında belirtilen endeks değerinin uyumlu olup olmadığı ve sayaca herhangi bir müdahalenin bulunup bulunmadığı konusunda bilirkişiden ek rapor alınarak sonucuna göre, yine bilirkişi raporuna dayanak yapıldığı anlaşılan 17/06/2010 tarihli tutanağın akıbeti sorulup, açılmış dava varsa birleştirilerek, mümkün olmaması durumunda ilgili evrakın onaylı birer sureti temin edildikten sonra incelenip tüm deliller birlikte değerlendirilerek sonucuna göre sanığın hukuki durumunun belirlenmesi gerektiği gözetilmeden, eksik araştırma ile yazılı şekilde beraat kararı verilmesi,
+Bozmayı gerektirmiş, katılan vekilinin temyiz itirazları bu bakımdan yerinde görülmüş olduğundan, hükmün açıklanan nedenlerle istem gibi BOZULMASINA, 02/09/2015 gününde oybirliğiyle karar verildi.
