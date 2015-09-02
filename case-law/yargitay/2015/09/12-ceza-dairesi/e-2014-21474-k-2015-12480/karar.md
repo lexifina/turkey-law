@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2014/21474 E. , 2015/12480 K.
+
+"İçtihat Metni"Mahkemesi : Sulh Ceza Mahkemesi
+Suç :Taksirle yaralama
+
+Taksirle yaralama suçundan sanığın mahkûmiyetine ilişkin hüküm, sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanık ...’in saat 00.10 sıralarında idaresindeki araç ile tek yönlü, çift şeritli yolun sağ şeridinde seyretmekte iken, yasak olmasına rağmen U dönüşü yaparak karşı yol bölümüne geçmek üzere soluna manevra yaptığı sırada, kendisi ile aynı istikamette sol şeritte seyreden sanık ... idaresindeki kamyonet ile sanığın idaresindeki araca ve karşı yol bölümü kaldırımında yürümekte olan katılana çarpması sonucu katılanın hayat fonksiyonlarını 5. derecede etkileyen kemik kırkları oluşacak şekilde yaralandığı olayda, sanık ...’in yasaklanmış olmasına ve trafik tabelası ile U dönüşünün yasak olduğunun gösterilmesine rağmen U dönüşü yapmak üzere manevra yapmak şeklindeki eyleminde bilinçli taksirin koşullarının oluştuğunun gözetilmemesi aleyhe temyiz bulunmadığından bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafiinin kusura ilişkin sair temyiz itirazlarının reddine, ancak;
+TCK'nın 51/1. maddesi gereğince erteleme hükümlerinin sadece cezalara ilişkin olduğu gözetilmeksizin, sanık hakkındaki güvenlik tedbiri niteliğinde olan sürücü belgesinin geri alınmasına dair hükmün de ertelenmesine karar verilmesi,
+Kanuna aykırı olup, hükmün bu nedenle 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA; ancak, yeniden yargılamayı gerektirmeyen bu hususta, aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden; hüküm fıkrasının (C) bendindeki “ve bu cezanın da TCK nun 51 maddesi gereğince ERTELENMESİNE,” şeklindeki ibarelerin hükümden çıkarılması suretiyle, sair yönleri usul ve kanuna uygun bulunan hükmün isteme uygun olarak DÜZELTİLEREK ONANMASINA, 02/09/2015 tarihinde oybirliğiyle karar verildi.
