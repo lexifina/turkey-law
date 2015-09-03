@@ -1,0 +1,9 @@
+2. Ceza Dairesi 2015/10551 E. , 2015/14629 K.
+
+"İçtihat Metni"MAHKEMESİ : Asliye Ceza Mahkemesi
+SUÇ : Karşılıksız yararlanma
+
+Dosya incelenerek gereği düşünüldü:
+Yakalama emri üzerine mahkemesince 21/07/2011 günü sanığın savunmasının alındığı anlaşıldığından tebliğnamedeki bozma gerekçesine katılınmamıştır.
+02/07/2012 tarihinde kabul edilip 28344 sayılı Resmi Gazete'de yayımlanan ve 05/07/2012 tarihinde yürürlüğe giren 6352 sayılı “Yargı Hizmetlerinin Etkinleştirilmesi Amacıyla Bazı Kanunlarda Değişiklik Yapılması ve Basın Yoluyla İşlenen Suçlara İlişkin Dava ve Cezaların Ertelenmesi Hakkındaki” Kanun'un geçici 2. maddesinin 1. ve 2. fıkrası hükümleri birlikte ele alınıp değerlendirildiğinde, "yapılan değişiklikle amaçlananın bu kapsam dahilindeki suçlar bakımından kurum zararının ödenmesi halinde, olayın sanık ya da sanıkları hakkında ceza verilmesine yer olmadığına karar verilerek işin esasına girilmesinin önlenmesi" olduğu dikkate alınarak, sanığa zararın giderilmesi hususunda ihtarlı davetiye çıkarılmış ise de, adreste tanınmadığından bahisle iade edildiği anlaşılmakla; sanığa “şikayetçi kurumun zararını gidermesi durumunda 6352 sayılı Kanun'un geçici 2. maddesi gereğince hakkında ceza verilmesine yer olmadığına karar verileceğine" ilişkin usulüne uygun olarak bildirimde bulunulduktan sonra yasal sürenin geçmesi nedeni ile makul bir süre de tanınıp bu süre beklenilerek, sonucuna göre hakkında 6352 sayılı Kanun'un geçici 2. maddesi gereğince ceza verilmesine yer olmadığına karar verilip verilmeyeceğinin değerlendirilmesi gerekirken, eksik araştırma ile yazılı şekilde hüküm kurulması,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan diğer yönleri incelenmeyen hükmün bu sebepten dolayı istem gibi BOZULMASINA, 03/09/2015 gününde oybirliğiyle karar verildi.
