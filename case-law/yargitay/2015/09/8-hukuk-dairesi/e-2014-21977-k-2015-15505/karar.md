@@ -1,0 +1,13 @@
+8. Hukuk Dairesi 2014/21977 E. , 2015/15505 K.
+
+"İçtihat Metni"MAHKEMESİ : Gelibolu Asliye Hukuk Mahkemesi
+TARİHİ : 28/07/2011
+NUMARASI : 2008/9-2011/212
+
+M.. T.. ve müşterekleri ile İ.. S.. ve müşterekleri aralarındaki dava hakkında Gelibolu Asliye Hukuk Mahkemesi'nden verilen 28.07.2011 tarih ve 9/212 sayılı hükmün Daire'nin 01.11.2013 gün ve 2012/13296-2013/15553 sayılı ilamıyla bozulmasına karar verilmişti. Davalılar vekili tarafından süresinde kararın düzeltilmesi istenilmiş olmakla; dosya incelendi, gereği düşünüldü:
+
+K A R A R
+
+Davacılar vekili tarafından davalılar aleyhine açılan tapu iptali ve tescil davasının yapılan yargılaması sonunda Mahkemece “...Anayasa Mahkemesi'nin iptal kararı ile dava yasal dayanaktan yoksun hale geldiğinden davanın reddine...” karar verilmesi üzerine, hükmü esası bakımından davacılar vekili, harç bakımından ise davalılardan Ş.. A.., R.. G.., E.. T.. ve U.. M.. vekili temyiz etmişler, Dairenin 01.11.2013 tarih 2012/13296 Esas 2013/15553 Karar sayılı ilamı ile yerel mahkeme kararı bozulmuştur. Davalılar Ş.. A.., R.. G.., E.. T.. ve U.. M.. vekili tarafından süresinde karar düzeltme isteğinde bulunulmuş, karar düzeltme isteği sonrasında vekaletnamesinde feragat yetkisi bulunan davacılar vekili Av. R.. Ş.. tarafından verilen 19.08.2015 tarihli dilekçe ile davadan, temyiz isteğinde bulunan davalılar vekili Av. G.. Y.. tarafından verilen 19.08.2015 tarihli dilekçe ile karar düzeltme isteğinden feragat edildiği görülmüştür.
+HMK'nun 310. maddesine göre davadan feragat, hüküm kesinleşinceye kadar her zaman yapılabilir. 311. maddesinde ise feragat kesin hüküm gibi hukuki sonuç doğurur. Karar kesinleşinceye kadar davadan feragat mümkün olduğuna, Mahkemece, bir karar verilip, davadan el çekildikten sonra karar düzeltme aşamasında davacılar vekili Av.R.. Ş.. tarafından davadan feragat edildiğine ve bu aşamada feragat hakkında karar verme yetkisi yerel mahkemeye ait bulunduğuna, davadan ve karar düzeltme isteminden feragat edilen durumlarda öncelikle davadan feragat hakkında Mahkemesi'nce bir karar verilmesi gerektiğine göre davacılar vekilinin davadan feragat beyanı hakkında bir karar verilmek üzere hükmün bozulması gerekmiştir.
+SONUÇ: Yukanda açıklanan nedenle, davacılar vekilinin davadan feragati dikkate alınmak suretiyle davadan feragat ile ilgili hüküm kurulmak üzere Yerel Mahkeme kararının 6100 sayılı HMK'nun Geçici 3. maddesi yollamasıyla 1086 sayılı HUMK'nun 428. maddesi uyarınca BOZULMASINA, bozma nedenine göre davalılar vekilinin karar düzeltme itirazlarının incelenmesi yer olmadığına, 52,40 TL peşin harcın istek halinde karar düzeltme isteyen davalılara iadesine, 03.09.2015 tarihinde oybirliğiyle karar verildi.
