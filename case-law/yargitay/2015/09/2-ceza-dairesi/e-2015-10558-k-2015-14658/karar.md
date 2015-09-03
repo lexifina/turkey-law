@@ -1,0 +1,8 @@
+2. Ceza Dairesi 2015/10558 E. , 2015/14658 K.
+
+"İçtihat Metni"MAHKEMESİ : Asliye Ceza Mahkemesi
+SUÇ : Karşılıksız yararlanma
+
+Dosya incelenerek gereği düşünüldü:
+Gerekçeli karar başlığında suç tarihinin 07/02/2011 yerine 07/02/2012 şeklinde yazılması, mahallinde düzeltilmesi mümkün yazım hatası olarak kabul edilmiştir. Katılan kurum tarafından 11/01/2013 tarihli yazı cevabı ile 3.304,80 TL tutarındaki kaçak kullanım bedelinin ödenmediği bildirilmiş ise de, sanığın 24/12/2013 tarihli duruşmadaki savunmasında kurum zararını tamamen giderdiğini beyan ettiğinin anlaşılması karşısında; öncelikle sanığın ödeme yapıp yapmadığı katılan kurumdan yeniden sorulup, sanığın ödeme yapmış olması halinde, ödediği miktarın dosya içerisindeki bilirkişi raporu ile 1.022,00 TL olarak hesaplanan kurum zararını karşılayıp karşılamadığı araştırılıp, karşılaması halinde, hakkında 6352 sayılı Kanun'un geçici 2. maddesi gereğince ceza verilmesine yer olmadığına, karşılamadığının anlaşılması halinde ise, sanığa “şikayetçi kurumun bilirkişi tarafından hesaplanan 1.022,00 TL tutarındaki zararını gidermesi durumunda 6352 sayılı Kanun'un geçici 2. maddesi gereğince hakkında ceza verilmesine yer olmadığına karar verileceğine" ilişkin usulüne uygun olarak bildirimde bulunulduktan sonra yasal sürenin geçmesi nedeni ile sanığa makul bir süre de tanınıp bu süre beklenilerek, sonucuna göre hukuki durumunun belirlenmesi gerektiği gözetilmeden yazılı şekilde hüküm kurulması,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu bakımdan yerinde görülmüş olduğundan, diğer yönleri incelenmeyen hükmün açıklanan nedenlerle istem gibi BOZULMASINA, 03/09/2015 gününde oybirliğiyle karar verildi.
