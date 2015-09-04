@@ -1,0 +1,14 @@
+13. Hukuk Dairesi 2015/26830 E. , 2015/25447 K.
+
+"İçtihat Metni"MAHKEMESİ :Tüketici Mahkemesi
+
+Taraflar arasındaki alacak davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kısmen kabulüne kısmen reddine yönelik olarak verilen hükmün süresi içinde davalı avukatınca temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+
+KARAR
+
+Davacı, davalının bankacılık hizmet sözleşmesi kapsamında davacı bankadan kredi kullandığını, borcunu ödemediğini bu nedenle... İcra müdürlüğünün 2014/3599 E. Sayılı dosyası ile takip başlatıldığını, davalı tüketicinin haksız ve hukuka aykırı olarak takibe itiraz ettiğini ileri sürerek itirazın iptalini istemiştir.
+Davalı, davanın reddini dilemiştir.
+Mahkemece, davanın kısmen kabulüne, icra takibinin 2.567,36 TL üzerinden devamına karar verilmiş; hüküm davalı tarafından temyiz edilmiştir.
+1-Dosyadaki yazılara, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere ve özellikle delillerin takdirinde bir isabetsizlik bulunmamasına göre davalının sair temyiz itirazlarının reddi gerekir.
+2-Davacı, eldeki davanın dava dilekçesinde 2.724,82 TL alacağın tahsili için yapılan icra takibine vaki itirazın iptalini istemiş, mahkemece davanın kısmen kabulüne, icra takibinin 2.567,36 TL üzerinden devamına karar verilmiştir. Karar tarihinde yürürlükte olan Avukatlık Asgari Ücret Tarifesi'nin 12.maddesine göre; “ (1) Tarifenin ikinci kısmının ikinci bölümünde gösterilen hukuki yardımların konusu para veya para ile değerlendirilebiliyor ise avukatlık ücreti, davanın görüldüğü mahkeme için Tarifenin İkinci Kısmında belirtilen maktu ücretlerin altında kalmamak kaydıyla (yedinci maddenin ikinci fıkrası, dokuzuncu maddenin birinci fıkrasının son cümlesi ile onuncu maddenin son fıkrası hükümleri saklı kalmak kaydıyla,) Tarifenin üçüncü kısmına göre belirlenir. (2) Ancak hükmedilen ücret kabul veya reddedilen miktarı geçemez.” Buna göre reddedilen kısım için yargılama sırasında kendisini vekille temsil ettiren davalı lehine 157 TL vekalet ücretine hükmedilmesi gerekirken bu konuda olumlu ya da olumsuz bir karar verilmemiş olması usul ve yasaya aykırı olup bozmayı gerektirir. Ne var ki yapılan bu yanlışlığın giderilmesi yeniden yargılama yapılmasını gerektirmediğinden kararın düzeltilerek onanması usulün 438/7 maddesi gereğidir.
+SONUÇ; Yukarıda (1) numaralı bentte açıklanan nedenlerle; davalının diğer temyiz itirazlarının reddine, (2) numaralı bent uyarınca hüküm fıkrasına 7.bent olarak “Davalı yargılama sırasında kendisini vekille temsil ettirdiğinden reddedilen kısım için 157 TL vekalet ücretinin davacıdan alınarak davalıya verilmesine” söz ve rakamlarının yazılmasına, hükmün düzeltilmiş bu şekliyle ONANMASINA, HUMK’nun 440/III-2 maddesi uyarınca karar düzeltme yolu kapalı olmak üzere, 4.9.2015 gününde oybirliğiyle karar verildi.
