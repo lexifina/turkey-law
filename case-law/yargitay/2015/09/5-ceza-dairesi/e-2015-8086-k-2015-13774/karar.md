@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2015/8086 E. , 2015/13774 K.
+
+"İçtihat Metni"Tebliğname No : 5 - 2015/187858
+
+Suç işlemek amacıyla kurulan örgüte üye olma ve nitelikli hırsızlık suçlarından sanık E.. M.. ve suç ortaklarının yapılan yargılanmaları sırasında; Küçükçekmece 1. Asliye Ceza Mahkemesiyle İstanbul 32. Asliye Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine göre her iki mahkemenin dava dosyaları arasında sanıkları ve suçları yönünden şahsi, hukuki ve fiili irtibat bulunduğu anlaşılmakla, davaların birlikte yürütülmesinde yarar görüldüğünden Küçükçekmece 1. Asliye Ceza Mahkemesinin 2008/53 Esas sayılı dava dosyası ile İstanbul 32. Asliye Ceza Mahkemesinin 2009/97 Esas sayılı dava dosyalarının BİRLEŞTİRİLMESİNE, davanın Küçükçekmece 1. Asliye Ceza Mahkemesinin dosyası üzerinden yürütülmesine, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 07/09/2015 tarihinde oybirliğiyle karar verildi.
