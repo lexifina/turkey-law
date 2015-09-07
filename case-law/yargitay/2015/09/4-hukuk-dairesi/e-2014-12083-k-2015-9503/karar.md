@@ -1,0 +1,14 @@
+4. Hukuk Dairesi 2014/12083 E. , 2015/9503 K.
+
+"İçtihat Metni"MAHKEMESİ : Büyükçekmece 3. Asliye Hukuk Mahkemesi
+TARİHİ : 20/03/2014
+NUMARASI : 2012/295-2014/145
+
+Davacı D.. B.. tarafından, davalı V.. Y.. aleyhine 16/07/2012 gününde verilen dilekçe ile yayın yolu ile kişilik haklarının ihlali istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne dair verilen 20/03/2014 günlü kararın Yargıtay’ca incelenmesi davalı tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dava, basın yoluyla kişilik haklarına saldırı nedeniyle manevi tazminat istemine ilişkindir. Mahkemece istem kısmen kabul edilmiş; karar, davalı tarafından temyiz edilmiştir.
+Davacı, davalının sahibi olduğu ''www.....com '' adlı sitede yer alan 26 Nisan 2012 tarihli '' D.. B..' a Ceza Yağdı! '' başlıklı haber içeriğinin doğru olmadığını, verilen haber ile kişilik haklarına saldırıda bulunulduğunu belirterek, uğradığı manevi zararın giderilmesi isteminde bulunmuştur.
+Davalı ise, haber içeriğinin gerçek ve güncel olduğunu, yayınlanmasında kamu yararı bulunduğunu belirterek davanın reddedilmesi gerektiğini savunmuştur.
+Mahkemece, dava konusu haberin kişilik haklarına saldırı oluşturduğu, yayının kendisinin haber değeri bulunmadığından yayınlanmasında kamusal yarar bulunmadığının kabulü ile manevi tazminat isteminin kısmen kabulüne karar verilmiştir.
+Dava dosyasında bulunan bilgi ve belgelerin incelenmesinde; Büyükçekmece 1.Sulh Ceza Mahkemesi 2010/1686 esas sayılı dosyasında; sanık D.. B..' ın icra katibi katılan Adem Varışlı' ya yönelik hakaret ettiği gerekçesi ile adli para cezası verildiği, Büyükçekmece 2.Asliye Hukuk Mahkemesi 2010/1759 esas sayılı dosyasında ise; davacının Alkent 2000 sitesi, davalının ise D.. B.. olduğu, dava konusunun itirazın iptali olduğu, mahkemece itirazın iptaline karar verildiği ve Yargıtay 18.Hukuk Dairesi tarafından kararın onandığı anlaşılmaktadır.
+Davaya konu yayında , haberin içeriğinin ortaya konan görünür gerçeğe uygun olduğu, haber başlığının toplumun ilgisini çekmek için çarpıcı nitelikte verilebileceği bu kapsamda yayının basın özgürlüğü kapsamında kaleme alındığı anlaşıldığına göre, kişilik haklarının saldırıya uğradığından söz edilemeyeceği ve davalının da manevi tazminat ile sorumlu tutulamayacağı benimsenmelidir. Şu durumda, mahkemece açıklanan yönler gözetilerek, istemin tümden reddedilmesi gerekirken, yerinde olmayan gerekçeyle, davalının manevi tazminat ile sorumlu tutulmuş olması usul ve yasaya uygun düşmediğinden kararın bozulması gerekmiştir.
+SONUÇ: Temyiz olunan kararın yukarıda gösterilen nedenlerle BOZULMASINA; bozma nedenine göre davalının diğer temyiz itirazlarının şimdilik incelenmesine yer olmadığına ve peşin alınan harcın istek halinde geri verilmesine 07/09/2015 gününde oybirliğiyle karar verildi.
