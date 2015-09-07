@@ -1,0 +1,10 @@
+11. Ceza Dairesi 2013/16231 E. , 2015/28246 K.
+
+"İçtihat Metni"Tebliğname No : 11 - 2012/85002
+MAHKEMESİ : Sandıklı Asliye Ceza Mahkemesi
+TARİHİ : 22/12/2011
+NUMARASI : 2011/73 (E) ve 2011/509 (K)
+SUÇ : Resmi belgede sahtecilik
+
+Sanığın fiilen kullandığı ... plakalı aracın 1. muayene işlemini sahte yaptırmak suretiyle resmi belgede sahtecilik suçunu işlediği iddia edilen olayda; yol kontrolü sırasında sanık yakalandığında "muayene tarihleri arasındaki çelişki, hologram pulunun devamında petek hologramın olmaması, pulun kolayca trafik belgesi üzerinden çıkması" sebepleri ile sahtecilikten şüphelenildiği yönünde tutanak tutulması, ayrıca bilirkişi raporunda da muayene işlemi üzerinde mühür izi bulunmadığından aldatma yeteneği olmadığının bildirilmesi karşısında; öncelikle belgelerde sahtecilik suçlarında aldatma yeteneğinin bulunup bulunmadığının takdirinin mahkemeye ait olduğu gözönüne alınıp, suça konu motorlu araç trafik belgesi aslının duruşmaya getirtilip ayrıntılı olarak yeniden incelenmesi suretiyle, özellikleri duruşma tutanağına yazıldıktan ve denetime olanak verecek şekilde dosyada bulundurulduktan sonra, aldatma yeteneği bulunup bulunmadığı yöntemince araştırılıp aldatma yeteneğinin bulunduğunun anlaşılması halinde, sanık Ali'nin 17.07.2010 tarihli beyanında aracı muayeneye kardeşi O.. K..'ın götürdüğünü iddia etmesi sebebiyle tanık sıfatıyla O.. K..'ın dinlenilmesi, sanık Ali'nin savunmalarındaki çelişkilerin giderilmesi, suça konu aracın muayenelerin yapıldığı iddia edilen tarihler itibariyle vergi borcunun bulunup bulunmadığının ilgili vergi dairesinden sorulması ve tüm deliller birlikte değerlendirilerek sanık Ali yönünden suçun sabit olup olmadığı hususunun değerlendirilmesi gerekirken eksik araştırma, inceleme ve yetersiz gerekçe ile yazılı şekilde hüküm kurulması
+Yasaya aykırı; sanığın ve Cumhuriyet savcısının sanık lehine olan temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nun 321.maddesi uyarınca BOZULMASINA, 07.09.2015 gününde oybirliği ile karar verildi.
