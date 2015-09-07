@@ -1,0 +1,8 @@
+15. Hukuk Dairesi 2015/3937 E. , 2015/4190 K.
+
+"İçtihat Metni"Davacı-k.davalı O.. M.. ile davalı-k.davacılar M.. T.. vs. arasındaki davadan dolayı Aladağ Asliye Hukuk Hakimliğince verilen 25.12.2014 gün ve 2007/19-2014/165 sayılı hükmün Yargıtayca incelenmesi taraf vekillerince istenilmekle dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+
+- K A R A R -
+
+Davacı-karşı davalı vekilince sunulan temyiz dilekçesi içeriğinden, hem asıl dava hakkında verilen davanın reddine dair kararın hem de karşı dava hakkında verilen kabul kararının temyiz edildiği anlaşılmaktadır. Asıl ve karşı dava birbirinden bağımsız davalar olup, her bir kararın temyiz incelemesinin yapılabilmesi için ayrı ayrı temyiz harçlarının yatırılması zorunludur. İki ayrı uyuşmazlığın tek dosya üzerinden çözüme kavuşturulması da, bu davaların bağımsız niteliklerinin ortadan kalkmasına neden olmaz. Buna karşılık, asıl ve karşı davada ayrı ayrı verilen kararları temyiz eden davacı-karşı davalıdan sadece asıl davanın reddine yönelik 136,00 TL temyiz başvurma harcı ve 27,70 TL maktu temyiz harcı alınmış, ancak karşı dava hakkında verilen kararın temyiz başvurusuna ilişkin olarak alınması gerekli 123,60 TL maktu temyiz başvuru harcı ile 409,86 TL nispi temyiz karar harcı alınmamıştır. Bu nedenle, 6100 sayılı HMK'nın geçici 3. maddesi yollamasıyla 1086 sayılı HUMK'nın 434/III. maddesinde gösterilen prosedürün uygulanması suretiyle davacı-karşı davalı tarafından eksik yatırılan harcın ikmâlinin sağlanması, ondan sonra dosyanın Dairemize gönderilmesi için mahalline geri çevrilmesi gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle dosyanın mahalline GERİ ÇEVRİLMESİNE, 07.09.2015 gününde oybirliğiyle karar verildi.
