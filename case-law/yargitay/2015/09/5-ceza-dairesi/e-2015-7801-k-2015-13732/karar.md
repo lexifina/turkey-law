@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2015/7801 E. , 2015/13732 K.
+
+"İçtihat Metni"Tebliğname No : 5 - 2015/161941
+
+Vergi Usul Kanununa muhalefet, resmi belgede sahtecilik ve nitelikli dolandırıcılık suçlarından sanıklar M.. S.. ve A.. Ö..'ın yapılan yargılanmaları sırasında; Batman 2. Asliye Ceza Mahkemesiyle Batman 1. Ağır Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamelerde olayların anlatılış biçimlerine göre; her iki mahkemenin dava dosyaları arasında sanıkları yönünden şahsi irtibat bulunduğu halde, suç tarihleri ile olayların farklı olması nedeniyle fiili irtibat bulunmadığı anlaşılmakla, davaların birlikte yürütülmesinde yarar görülmediğinden, Batman 2. Asliye Ceza Mahkemesinin 2013/439 Esas sayılı dava dosyası ile Batman 1. Ağır Ceza Mahkemesinin 2010/400 Esas sayılı dava dosyalarının BİRLEŞTİRİLMESİNE YER OLMADIĞINA, davaların ayrı ayrı yürütülmesine, Batman 2. Asliye Ceza Mahkemesinin 14/01/2015 gün ve 2013/439 Esas, 2015/28 Karar sayılı BİRLEŞTİRME KARARININ KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 07/09/2015 tarihinde oybirliğiyle karar verildi.
