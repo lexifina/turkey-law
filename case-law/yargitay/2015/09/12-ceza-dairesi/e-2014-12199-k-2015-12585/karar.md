@@ -1,0 +1,7 @@
+12. Ceza Dairesi 2014/12199 E. , 2015/12585 K.
+
+"İçtihat Metni"Mahkemesi : Ağır Ceza Mahkemesi
+
+Davacının tazminat talebinin reddine ilişkin hüküm, davacı vekili tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü:
+''04/07/2013'' olan dava tarihinin gerekçeli karar başlığına ''06/08/2013'' olarak yazılmış olması, mahallinde düzeltilmesi mümkün yazım yanlışlığı olarak kabul edilmiş ve davanın tamamen reddedilmesi karşısında, kendisini vekil ile temsil ettiren davalı hazine yararına vekalet ücreti yerine, dilekçe yazım ücretine hükmedilmesi temyiz edenin sıfatına göre bozma nedeni yapılmamıştır.
+Yapılan incelemeye, toplanıp karar yerinde gösterilen delillere, incelenen dosya kapsamına göre; mahkemece tutuklama işleminin gerçekleştiği tarihte yürürlükte bulunan 466 sayılı Kanun Dışı Yakalanan veya Tutuklanan Kimselere Tazminat Verilmesi Hakkında Kanunun 1. maddesinin 6. fıkrasında hangi hallerde tazminat istenebileceğinin tahdidi şekilde sıralandığı ve anılan Kanunun 1. maddesi kapsamında belirtilen tazminat isteme koşullarının davacı yönünden oluşmadığı gerekçeleri gösterilerek davanın reddine karar verilmesi gerekirken, tazminat talebinin yasal koşullarının oluşmadığı gerekçesi ile tutuklama işleminin gerçekleştiği tarihte yürürlükte olmayan 5271 sayılı Ceza Muhakemeleri Kanunu'nun 141-142. maddeleri gereğince davanın reddine karar verilmesi sonucu itibariyle doğru olduğundan, davacı vekilinin temyiz itirazlarının reddiyle, hükmün isteme uygun olarak ONANMASINA, 07.09.2015 tarihinde oybirliğiyle karar verildi.
