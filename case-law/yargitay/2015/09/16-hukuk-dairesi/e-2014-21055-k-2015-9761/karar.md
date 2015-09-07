@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2014/21055 E. , 2015/9761 K.
+
+"İçtihat Metni"MAHKEMESİ : GENÇ ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sonucu... Köyü çalışma alanında bulunan 153 ada 45, 46 ve 48 parsel sayılı 2.667.95, 2.026.84 ve 4.805.05 metrekare yüzölçümündeki taşınmazlar kazandırıcı zamanaşımı zilyetliği nedeniyle davacılar... ve ..... adına eşit hisse ile, davalılardan ..... adına tam hisse ile,..... adına 3/4 hisse ile ..... adına 1/ 4 hisse ile tespit ve tescil edilmiştir. Davacılar .. ve .... adlarına kayıtlı 153 ada 45 parsel sayılı taşınmazın 2.000 m2 yüzölçümünde eksik tespit yapıldığını ve eksik olan kısmın davalılar adına kayıtlı 153 ada 46 ve 48 parsellere dahil edildiğini iddia ederek tapu iptal ve tescil istemiyle dava açmıştır. Mahkemece yapılan yargılama sonunda davanın reddine karar verilmiş; hüküm, davacı ..... tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı bakiye temyiz karar harcının temyiz edenden alınmasına, 07.09.2015 gününde oybirliği ile karar verildi.
