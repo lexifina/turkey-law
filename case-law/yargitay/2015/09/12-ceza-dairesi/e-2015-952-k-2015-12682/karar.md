@@ -1,0 +1,7 @@
+12. Ceza Dairesi 2015/952 E. , 2015/12682 K.
+
+"İçtihat Metni"Mahkemesi : Ağır Ceza Mahkemesi
+
+Davacının tazminat talebinin kısmen kabulüne ilişkin hüküm, davacı vekili ve davalı vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Davalı vekilinin davacı tarafın temyiz dilekçesinin kendisine tebliğinden itibaren süresi içinde verdiği cevap dilekçesinde hükme ilişkin itirazlarını bildirerek, Hukuk Usulü Muhakemeleri Kanunu hükümlerine uygun olarak katılma yoluyla temyiz isteğinde bulunduğu anlaşıldığından tebliğnamedeki davalı vekilinin temyiz isteminin reddine dair görüşe ve manevi tazminatın davacının sosyal ve ekonomik durumu, üzerine atılı suçun vasıf, mahiyet ve niteliği, gözaltına alınmasına neden olan olayın cereyan tarzı, gözaltında kaldığı süre, tazminat davasının kesinleştiği tarihe kadar davacının elde edeceği parasal değer ve benzeri hususlar da gözetilmek suretiyle, hakkaniyet ölçüsünü aşmayacak bir şekilde, hak ve nasafet kurallarına uygun makul bir miktar olarak tayin ve tespit edildiğinden hükmolunan manevi tazminat miktarının az olduğuna ilişkin bozma öneren görüşe iştirak edilmemiştir.
+Yapılan incelemeye, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre davacı vekilinin tazminat miktarına, davalı vekilinin eksik araştırmaya ve vekalet ücretine ilişkin temyiz itirazlarının reddiyle hükmün, isteme aykırı olarak ONANMASINA, 07.09.2015 tarihinde oybirliğiyle karar verildi.
