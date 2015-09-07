@@ -1,0 +1,18 @@
+8. Ceza Dairesi 2015/10139 E. , 2015/21051 K.
+
+"İçtihat Metni"İhbarname No : KYB - 2015/176973
+
+6136 sayılı Ateşli Silahlar ve Bıçaklar ile Diğer Aletler Hakkında Kanun'a aykırı davranmak suçundan sanık F.. B..'un, anılan Kanun’un 13/4, 5237 sayılı Türk Ceza Kanunu’nun 62/1, 52/2, 6136 sayılı Kanun'un 13/3, 5237 sayılı Kanun'un 62/1 ve 52/2 maddeleri uyarınca 10 ay hapis ve 500,00 Türk lirası adli para cezası ile ayrı ayrı iki kez cezalandırılmasına dair (DÜZCE) 4. Asliye Ceza Mah- kemesinin 23.12.2014 tarihli ve 2014/361 esas, 2014/549 sayılı kararını kapsayan dosyası ile ilgili olarak;
+Dosya kapsamına göre;
+1- Sanık hakkında 02.03.2014 günü işlediği iddia olunan 6136 sayılı Kanun hükümlerine aykırı olarak silah bulundurmak suçundan Düzce Cumhuriyet Başsavcılığınca kamu davası açıldığı, Düzce 4. Asliye Ceza Mahkemesinin 23.12.2014 tarihli kararı ile 2 silah bulundurmak suçundan anılan yasa maddeleri gereğince 2 ayrı ceza verildiği, Yargıtay 8. Ceza Dairesinin 01.10.2007 tarihli ve 2007/8660 esas, 2007/6471 karar sayılı ilamında belirtildiği üzere, işlediği bir fiil ile 6136 sayılı Kanun'un birden fazla maddesini ihlal eden sanığın 5237 sayılı Türk Ceza Kanunu'nun 44. maddesi çerçevesinde, bunlardan en ağır cezayı gerektiren suç yönünden ce- zalandırılması gerekirken, sanığın evinde yapılan aramada bulunan ve 6136 sayılı Kanun'un 13. maddesinin 2 ayrı fıkrasını ihlal eden eylemlerden dolayı ayrı ayrı cezalandırılmasına karar verilmesinde,
+2- Sanığın adli sicil kaydında görünen ve tekerrüre esas alınan Düzce 2. Asliye Ceza Mahkemesinin 2008/49 esas, 1045 sayılı kararında, 5237 sayılı Kanun gereğince hükmedilen 2.000,00 Türk Lirası adli para cezasının kesin olduğu gö- zetilmeden tekerrüre esas kabul edilmesinde, isabet görülmediğinden bahisle 5271 sayılı CMK.nun 309. maddesi uyarınca anılan kararın bozulması lüzumu Yüksek Adalet Bakanlığı Ceza İşleri Genel Müdürlüğünün 11.05.2015 gün ve 30403 sayılı Kanun Yararına Bozma istemine atfen Yargıtay Cumhuriyet Başsavcılığının 21.05.2015 gün ve KYB/2015-176973 sayılı ihbarnamesi ile dairemize tevdii kılınmakla incelendi.
+
+TÜRK MİLLETİ ADINA
+
+Gereği görüşülüp düşünüldü:
+
+1- Hükümlünün ikamet ettiği evden, 6136 sayılı Yasa kapsamında olduğu anlaşılan 2 adet ruhsatsız tabancanın ele geçirilmiş olması, hükümlünün bu silahları satın aldığına veya taşıdığına dair bir beyanda bulunmayıp, 1 tanesinin abisinden kaldığını, diğerini ise oğlunun bularak eve getirdiğini beyan etmesi karşısında, eyleminin 6136 sayılı Kanunun 13/1. maddesi uyarınca tek bir suç teşkil ettiği gözetilmeden, 6136 sayılı Yasanın 13/1. madde ve fıkrası yanında ayrıca aynı yasanın 13/3. madde ve fıkrası uyarınca da cezaya hükmedilmesi suretiyle fazla ceza tayini,
+
+2- 5237 sayılı TCK.nun 58/5. maddesi ile 5320 sayılı Ceza Muhakemesi Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nun 305/1-1 bend ile 305/son maddeleri uyarınca hükümlünün adli sicil kaydında yer alan sabıkasının tekerrüre esas alına- mayacağının gözetilmemesi,
+
+Yasaya aykırı ve Adalet Bakanlığı'nın Kanun Yararına Bozma istemine dayalı Yargıtay Cumhuriyet Başsavcılığının ihbarname içeriği bu itibarla yerinde görüldüğünden Düzce 4. Asliye Ceza Mahkemesinin 23.12.2014 gün, 2014/361 esas, 2014/549 karar nolu kararının CMK.nun 309. maddesi gereğince (BOZULMASINA), hükümden 6136 sayılı Yasanın 13/3. madde ve fıkrası uyarınca tayin edilen ceza uygulamasının çıkartılmasına, bu cezanın infaz edilmemesine, hükümden TCK.nun 58. maddesinin uygulanmasına ilişkin 13. fıkrasının çıkarılmasına, infazın bu şekilde yapılmasına, dosyanın Adalet Bakanlığına gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına tevdiine, 07.09.2015 gününde oybirliğiyle karar verildi.
