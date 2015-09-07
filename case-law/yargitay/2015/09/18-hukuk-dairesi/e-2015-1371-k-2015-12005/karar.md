@@ -1,0 +1,8 @@
+18. Hukuk Dairesi 2015/1371 E. , 2015/12005 K.
+
+"İçtihat Metni"Davacı ... ile davalı ... aralarındaki ... sayılı taşınmazın kamulaştırma bedelinin tespiti ve idare adına tescili davasına dair ... Asliye Hukuk Mahkemesinden verilen 01.04.2014 günlü ve 2013/458-2014/216 sayılı hükmün düzeltilerek onanması hakkında Dairece verilen 02.10.2014 günlü ve 2014/11829-2014/13869 sayılı ilama karşı taraf vekillerince karar düzeltme isteminde bulunulmuştur.
+Bu isteklerin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+Taraf vekillerinin karar düzeltme istemi üzerine dosya ve eklerinin yeniden incelenmesi sonucunda, mahkemece kamulaştırma bedeline faize hükmedilirken faizin başlangıç tarihinde hata yapılması nedeniyle de hükmün düzeltilerek onanması gerektiği bu kez yapılan incelemeden anlaşıldığından, davacı vekilinin karar düzeltme isteminin kabulüne Dairemizin 02.10.2014 gün ve 2014/11829 Esas, 2014/13869 Karar sayılı düzeltilerek onama kararının son paragrafının beşinci satırında yer alan "hükmedilmesi" kelimesinden sonra gelmek üzere "ve mahkemece faize hükmedilirken faizin başlangıç tarihinde hata yapılması" ibaresinin eklenmesine, yine Yargıtay ilamının son paragrafının dokuzuncu satırında yer alan "yazılmak" kelimesinden sonra gelmek üzere "ve yine gerekçeli kararın 2 numaralı bendinde yer alan "01.06.2012" tarihinin hükümden çıkartılarak yerine "30.06.2012" tarihi yazılmak" ibaresinin eklenmesine, ilamda yer alan diğer düzeltme sebepleri ve ilamın diğer kısımlarının aynen muhafazasına, karar düzeltme harçlarının istek halinde düzeltme isteyenlere iadesine, 07.09.2015 gününde oybirliğiyle karar verildi.
