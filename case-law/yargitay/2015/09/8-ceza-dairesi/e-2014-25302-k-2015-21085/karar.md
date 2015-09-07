@@ -1,0 +1,8 @@
+8. Ceza Dairesi 2014/25302 E. , 2015/21085 K.
+
+"İçtihat Metni" 6136 sayılı Yasaya aykırılık suçundan sanık ... hakkında 19.06.2012 tarihli verilen hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanmasına ve 6136 sayılı Yasanın 13/1. madde ve fıkrası uyarınca hükümlülüğüne ve ertelemeye dair; Asliye Ceza Mahkemesinin 29.11.2013 gün ve 2013/135 esas, 2013/218 karar sayılı hükmün süresi içinde Yargıtay'ca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+Gereği görüşülüp düşünüldü:
+Yerinde görülmeyen sair itirazların reddine, ancak;
+1- Hükmün açıklamasına esas alınan Asliye Ceza Mahkemesinin 21.06.2013 gün ve 2013/22 esas, 112 sayılı hükmün açıklanmasının geri bırakılmasına ilişkin kararı mahkumiyet niteliğinde olmayıp, CMK.nun 231/11. maddesi uyarınca hükmün açıklanmasına esas alınamayacağı cihetle, sanığın adli sicil kaydında yer alan ve denetim süresi içinde işlendiği anlaşılan diğer suçlara ilişkin ilamları getirtilerek sonucuna göre hukuki durumunun tayin ve takdiri gerekirken, eksik incelemeyle yazılı biçimde hüküm kurulması,
+2- Uygulamaya göre de; denetim süresi içinde kasten yeni bir suç işleyen sanık hakkında açıklanan hükümde, CMK.nun 231/11. maddesine aykırı olarak hapis cezasının ertelenmesine karar verilmesi,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK.nun 321. ve 326/son. maddeleri uyarınca (BOZULMASINA), 07.09.2015 gününde oybirliğiyle karar verildi.
