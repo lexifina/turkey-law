@@ -1,0 +1,8 @@
+16. Hukuk Dairesi 2014/15103 E. , 2015/9775 K.
+
+"İçtihat Metni"MAHKEMESİ : AKÇAKOCA ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sonucu ....Köyü çalışma alanında bulunan 128 ada 4 parsel sayılı 500,30 metrekare yüzölçümündeki taşınmaz, tapu kaydı, taksim ve kazandırıcı zamanaşımı ziyletliği nedeniyle davalılar murisi Mevlüt adına tespit ve tescil edilmiştir. Davacı....., 128 ada 4 parsel sayılı taşınmazın kadastro sırasında belirlenen yüzölçümünün dayanak tapu kaydından daha fazla tespit edildiğini, davalının taşınmazın güneyinde bulunan yola ve kuzeyinde bulunan kayalık ve kumsala elatarak köylünün istifadesini engellediğini öne sürerek devletin hüküm ve tasarrufu altında bulunması gerektiği halde davalılar adına tapuya tescil edilen bölümün tapu kaydının iptali, davalının köylünün istifadesine vaki elatmasının önlenmesine karar verilmesi istemiyle dava açmıştır. Mahkemece yapılan yargılama sonunda davanın kısmen kabulüne, yol niteliğinde tespit dışı bırakılan ve hükme esas alınan bilirkişi raporunda (A) harfi ile gösterilen 79,18 metrekare yüzölçüme sahip bölüme davalıların müdahalesinin men'ine, fazlaya ilişkin istemin reddine karar verilmiş; hüküm, davacı ..... vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı bakiye temyiz karar harcının temyiz edenden alınmasına, 07.09.2015
+gününde oybirliği ile karar verildi.
