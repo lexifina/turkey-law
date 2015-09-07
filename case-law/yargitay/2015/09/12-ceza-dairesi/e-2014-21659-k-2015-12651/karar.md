@@ -1,0 +1,8 @@
+12. Ceza Dairesi 2014/21659 E. , 2015/12651 K.
+
+"İçtihat Metni"Mahkemesi : Asliye Ceza Mahkemesi
+Suç : Taksirle yaralama
+
+Taksirle yaralama suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+İdaresindeki ticari taksi ile taşıt giremez levhası bulunan yola ters yönden girip seyrine devam ederek geldiği kontrolsüz kavşaktan geçtiği sırada, istikametine göre sağından gelen motorsiklet ile çarpışması sonucu, asli kusurlu olarak iki kişinin kemik kırığı oluşacak şekilde yaralanmasına neden olan sanık hakkında, TCK'nın 89/4. maddesinde düzenlenen suçun alt ve üst sınır ceza miktarları da dikkate alındığında, mahkemenin alt sınırdan uzaklaşılarak ceza tayininde isabetsizlik bulunmadığından tebliğnamedeki (1) nolu ve 5237 sayılı TCK'nın 62. maddesinin uygulanıp uygulanmayacağı hususunun mahkeme hakiminin takdirinde olduğu ve ancak uygulanması halinde gerekçe gösterilmesi gerektiğinden tebliğnamede bu konuya ilişkin bozma öneren görüşlere iştirak edilmemiş olup, taşıt giremez levhası bulunan yola ters yönden girilmesi nedeni ile bilinçli taksir koşullarının oluştuğu ve bu nedenle sanığın cezasında 5237 sayılı TCK'nın 22/3. maddesi gereğince arttırım yapılması gerektiğinin gözetilmemesi, aleyhe temyiz bulunmadığından bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafinin eksik inceleme ile hüküm kurulduğuna, kusur durumuna ve hükmün açıklanmasının geri bırakılması gerektiğine ilişkin temyiz itirazlarının reddiyle, hükmün isteme aykırı olarak ONANMASINA, 07/09/2015 tarihinde oybirliğiyle karar verildi.
