@@ -1,0 +1,11 @@
+18. Hukuk Dairesi 2015/11524 E. , 2015/12017 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Dava ve birleşen dava dilekçesinde, ....in kamulaştırmasız el atma nedenine dayalı olarak taşınmaz bedelinin faiz ve masraflarla birlikte davalı taraftan tahsili istenilmiştir. Mahkemece asıl davanın kabulüne birleşen davanın husumetten reddine karar verilmiş, hüküm davacı vekili tarafından temyiz edilmiştir.
+Y A R G I T A Y K A R A R I
+
+Temyiz isteminin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+Dosyadaki yazılara, kararın dayandığı kanıtlarla yasal gerektirici nedenlere ve özellikle kanıtların takdirinde bir isabetsizlik görülmemesine göre sair temyiz itirazları yerinde değildir.
+Ancak;
+Hükme esas alınan harita ve kadastro mühendisinin 18.07.2013 tarihli raporu ve ekindeki krokiye göre; tamamı 1310 m² olan dava konusu taşınmazın kırmızı ile boyalı A ile gösterilen 16,32 m² lik kısmına trafo binası, mavi ile boyalı B ile gösterilen 6,12 m² lik kısmın üzerine trafo yanı beton saha, içerisinde 2 adet elektrik direği olan ve etrafı beton direk ve tel örgü ile çevrilerek trafo giriş çıkış alanı olarak kullanılan sarı ile boyalı C ile gösterilen 43,60 m² lik kısım olmak üzere toplam 66,04 m² lik kısma el atıldığının tespit edildiği ve mahkemece 66,04 m² lik kısmın mülkiyet değerinin hesaplanarak davacıya verilmesine hükmedilmesine karşın el atılan 66,04 m² lik kısmın davalı idare adına tescili yerine bu kısım üzerinde davalı lehine daimi irtifak hakkı tesisine karar verilmiş olması doğru değil ise de bu hususun düzeltilmesi yeniden yargılama yapılmasını gerektirmediğinden gerekçeli kararın hüküm kısmının 2. paragrafında yer alan "Taşınmaz üzerindeki yapıların kapladığı 66,04 m² lik miktar için davalı lehine daimi irtifak tesisine" cümlesinin metinden çıkartılarak yerine "Davalı idarece el atıldığı saptanan 66,04 m² lik kısmın davacı adına olan tapu kaydının iptali ile davalı ... adına tesciline" cümlesinin yazılması suretiyle 6100 sayılı HMK.ya 6217 sayılı Kanunla eklenen Geçici 3. madde gözetilerek HUMK.nun 438. maddesi uyarınca hükmün düzeltilmesine ve düzeltilmiş bu şekli ile ONANMASINA, temyiz peşin harcının istek halinde temyiz edene iadesine, 07.09.2015 gününde oybirliğiyle karar verildi.
