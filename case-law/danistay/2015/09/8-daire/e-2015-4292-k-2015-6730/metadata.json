@@ -1,0 +1,15 @@
+{
+  "court": "Danıştay",
+  "chamber": "8. Daire",
+  "chamber_as_listed": "Danıştay 8. Daire Başkanlığı",
+  "esas_no": "2015/4292",
+  "karar_no": "2015/6730",
+  "decision_date": "2015-09-07",
+  "source_system": "Danıştay Karar Arama",
+  "source_url": "https://karararama.danistay.gov.tr/getDokuman?id=122343900",
+  "source_id": "122343900",
+  "source_sha256": "18483a4b53eafe10bace437aa95f6a76e1922a8c45d874188c48f9946c32a716",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row danistay:122343900)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published by the Danıştay (names replaced by \"...\")"
+}
