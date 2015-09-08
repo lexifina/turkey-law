@@ -1,0 +1,8 @@
+16. Hukuk Dairesi 2015/5676 E. , 2015/9934 K.
+
+"İçtihat Metni"MAHKEMESİ : YATAĞAN KADASTRO MAHKEMESİ
+TARİHİ : 17/01/2013
+NUMARASI : 2004/38-2013/1
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Önceki geri çevirme kararının gerekleri tam olarak yerine getirilmemiş, sadece çekişmeli taşınmazların tespitine esas tapu kayıtlarının ilk tesisi olan Mart 1295 tarih ve 3 sayılı tapu kaydı üzerinde eski yazı uzmanı tarafından inceleme yaptırılmış, ancak tedavül kayıtları gönderilmemiştir. Dosya içerisinde mevcut tedavül tapu kayıtlarından tapu kayıt maliklerinden kimin payını sattığı, bağışladığı vs. kimin ne kadar payı olduğu ya da kimin üzerinde pay kalıp kalmadığı anlaşılamamaktadır. Bu sebeple çekişmeli 151 ada 1, 2, 152 ada 1, 2, 3, 6, 7, 15 ve 16 parsel sayılı taşınmazların tespitine esas 26.06.1964 tarih ve 44 sayılı, 31.03.1983 tarih ve 19 sayılı, 06.08.1984 tarih ve 3 sayılı, 11.09.1985 tarih ve 7 sayılı ve 25.04.1988 tarih ve 84 sayılı tapu kayıtlarının ilk tesisi olan Mart 1295 tarih ve 3 sayılı tapu kaydının ilk oluştuğu tarihten itibaren tüm tedavüllerinin (iktisap sebeplerini gösterir şekilde) bilgisayar ortamında hazırlanacak suretlerinin, açıkta pay kalmayacak şekilde Tapu Müdürlüğü ile Tapu ve Kadastro Genel Müdürlüğü Arşiv Daire Başkanlığından getirtilerek dosya içine konulması, geri çevirme gereğinin yerine getirildiğinin yetkili hakim tarafından denetlenmesi, bundan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 08.09.2015 gününde oybirliğiyle karar verildi.
