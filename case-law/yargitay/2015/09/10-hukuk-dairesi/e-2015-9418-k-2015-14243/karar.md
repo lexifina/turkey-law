@@ -1,0 +1,4 @@
+10. Hukuk Dairesi 2015/9418 E. , 2015/14243 K.
+
+"İçtihat Metni"... adına Av. ... ile ... adına Av. ... aralarındaki dava hakkında, ... İş Mahkemesi tarafından verilen 05.11.2014 günlü ve 2014/870 E., 2014/1796 K. sayılı hükmün temyizen incelenmesi davalı Kurum avukatı tarafından istenilmesi üzerine, dosya incelendi gereği konuşulup düşünüldü.
+Davacı avukatı ...'ün 6552 sayılı Yasa'dan yararlanmak için davadan feragat ettiklerine ilişkin dilekçe verdiği anlaşılmışsa da, davacı asil tarafından Av. ...'ün yetkilendirildiği vekaletnamede "davadan feragat yetkisi" bulunmadığı görülmekle, davacı asilden feragate icazet verip vermediği sorularak veya feragat yetkisi içeren yeni bir vekaletname istenilerek dosya içine konulduktan sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, bu eksiklik giderilip dosya geldikten sonra temyiz itirazlarının incelenmesine, 08.09.2015 gününde oybirliğiyle karar verildi.
