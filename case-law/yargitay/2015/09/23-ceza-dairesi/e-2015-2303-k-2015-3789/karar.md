@@ -1,0 +1,13 @@
+23. Ceza Dairesi 2015/2303 E. , 2015/3789 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik, nitelikli dolandırıcılık
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+Sanığın katılan bankaya ... adına nüfus idaresince düzenlenmiş sahte nüfus cüzdanına fotokopisi ve ikametgah senedi ile müracaat ederek 32.000 TL'lik kredi alarak taksitlerini ödemediği ve bu şekilde haksız menfaat temin ettiği anlaşıldığından nitelikli dolandırıcılık ve resmi belgede sahtecilik suçlarının oluştuğuna yönelik kabulde bir isabetsizlik görülmemiştir.
+1-Sanık hakkında resmi belgede sahtecilik suçu yönünden yapılan incelemede;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafiinin yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA,
+2-Sanık hakkında nitelikli dolandırıcılık suçu yönünden yapılan incelemede;
+5237 Sayılı TCK'nın 158. maddesinin 1. fıkrasının (e), (f), (j) ve (k) bentlerinde belirtilen nitelikli hallerde suçtan elde edilen haksız menfaati belli ise; TCK'nın 52. madde hükmü de gözetilmek sureti ile haksız menfaatin iki katından az olmayacak şekilde temel adli para cezası aynı Kanun'un 61. maddesi uyarınca gün olarak belirlenerek artırım ve indirimler gün üzerinden yapıldıktan sonra, ortaya çıkacak sonuç gün sayısı ile bir gün karşılığı 52/2. madde hükmü gereğince 20-100 TL arasında takdir edilecek miktarın çarpılması neticesinde sonuç adli para cezasının belirlenmesi gerekirken yazılı şekilde uygulama yapılması,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, ancak yeniden duruşma yapılmasını gerektirmeyen bu hususun aynı Kanun'un 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, hüküm fıkrasından öncelikle birinci ve ikinci paragrafın çıkartılarak üçüncü paragraf ilk sıraya gelecek şekilde bütün paragraflar teselsül ettirildikten sonra, “64,000,00 TL” ve “53,333,00 TL” ibarelerinin çıkartılarak yerlerine sırasıyla “3200 gün” ve “2666 gün” ibarelerinin ve bunlardan sonra gelecek şekilde “Hükmedilen adli para cezasının sanığın TCK'nın 52. maddesi uyarınca günlüğü 20 TL den hesaplanarak sanığın 53.320 TL adli para cezası ile cezalandırılmasına'' cümlesinin eklenmesi suretiyle sair yönleri usul ve kanuna uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 08/09/2015 tarihinde oybirliğiyle karar verildi.
