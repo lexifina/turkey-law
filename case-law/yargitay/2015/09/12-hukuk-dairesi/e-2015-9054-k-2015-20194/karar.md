@@ -1,0 +1,9 @@
+12. Hukuk Dairesi 2015/9054 E. , 2015/20194 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki borçlular tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+Alacaklı tarafından beş adet bonoya dayalı olarak kambiyo senetlerine özgü haciz yoluyla icra takibine başlandığı, borçluların, taraflar arasında yapılan 26.5.2014 tarihli protokol ve 20.6.2014 tarihli ibraname gereğince borcun ödendiğini ileri sürerek takibin iptali talebi ile icra mahkemesine başvurdukları, mahkemece, istemin borca itiraz niteliğinde olduğu kabul edilerek istemin süreden reddine karar verildiği görülmüştür.
+Somut olayda, örnek 10 numaralı ödeme emrinin borçlulara 29.5.2014 tarihinde tebliğ edildiği, borçluların icra mahkemesine şikayet tarihinin 17.7.2014 olduğu, taleplerinin ise İİK'nun 71. maddesine dayalı, takibin kesinleşmesinden sonraki döneme ilişkin itfa itirazı olduğu anlaşılmış olup, anılan maddenin 1. fıkrası uyarınca bu talep süreye tabi değildir.
+O halde, mahkemece, şikayetin esası incelenerek, takibin kesinleşmesinden sonra yapılan ödemeler yönünden araştırma yapılarak oluşacak sonuca göre karar verilmesi gerekirken yazılı şekilde istemin süreden reddi yönünde hüküm tesisi isabetsizdir.
+SONUÇ : Borçluların temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 08.09.2015 gününde oybirliğiyle karar verildi.
