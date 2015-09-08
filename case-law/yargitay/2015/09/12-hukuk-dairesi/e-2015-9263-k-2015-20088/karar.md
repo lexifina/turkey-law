@@ -1,0 +1,9 @@
+12. Hukuk Dairesi 2015/9263 E. , 2015/20088 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki borçlu tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+Alacaklı tarafından borçlu aleyhine bir adet bonoya dayalı olarak kambiyo senetlerine özgü haciz yoluyla icra takibine başlandığı, borçlunun icra mahkemesine başvurarak kendisine yapılan (10) örnek ödeme emri tebligatından il dışında olması sebebiyle geç haberdar olduğunu belirterek gecikmiş itirazla birlikte imzaya itiraz sebeplerini ileri sürdüğü, mahkemece istemin reddine karar verildiği anlaşılmaktadır.
+İİK'nun 168/4. maddesine göre borçlu, ödeme emrinin tebliğinden itibaren 5 gün içinde imzanın kendisine ait olmadığına yönelik icra mahkemesinde itirazda bulunabilir. Bu süre geçirildikten sonra yapılan itiraz geçersizdir.
+O halde mahkemece, öncelikle tebligat usulsüzlüğü şikayetinin incelenip tebligatın usulsüzlüğünün tespiti halinde işin esasının incelenmesi, tebligatın usulüne uygun olduğunun belirlenmesi durumunda ise istemin süreden reddi gerekirken, bu konuda olumlu ya da olumsuz bir karar verilmeden imzaya itirazın süresinde olmadığından bahisle sonuca gidilmesi isabetsizdir.
+SONUÇ: Borçlunun temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), bozma nedenine göre borçlunun sair temyiz itirazlarının bu aşamada incelenmesine yer olmadığına, peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 08.09.2015 gününde oybirliğiyle karar verildi.
