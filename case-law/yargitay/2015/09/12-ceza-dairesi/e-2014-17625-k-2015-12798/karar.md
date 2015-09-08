@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2014/17625 E. , 2015/12798 K.
+
+"İçtihat Metni"Mahkemesi : Asliye Ceza Mahkemesi
+Suç : 2863 sayılı Kanuna aykırılık
+
+2863 sayılı Kanuna aykırılık suçundan sanıklar ... ve ...'ın mahkumiyetlerine ilişkin hüküm ve sanık ...'ın temyiz isteminin reddine dair ek karar, sanık ... ile sanıklar ... ve ... müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Gerekçeli kararın, hüküm yokluğunda tefhim edilen sanık ...'a askerde olduğu tarihte kendisi ile birlikte yaşayan kardeşine tebliğ edildiği, Tebligat Kanunun 14. maddesinde asker kişilere tebligatın ne şekilde yapılacağının düzenlendiği, ancak sanığa gerekçeli kararın tebliğinin belirtilen usulüne uygun olarak yapılmadığı, bu itibarla, sanık ...'ın temyiz isteminin süresinde olduğu kabul edilerek, 01/04/2014 tarihli ek karar kaldırılmak suretiyle yapılan incelemede;
+Sanıkların, 2863 sayılı Kanunun 6. maddesi kapsamında korunması gerekli taşınmaz kültür varlığı niteliğini haiz olan höyükte, adli emanette kayıtlı bulunan kazı aletleri ile 130 cm derinliğinde 90-160 cm genişliğinde kazı yaptıkları tüm dosya kapsamı itibarıyla sanıkların 2863 sayılı Kanunun 74/1-1. cümlesine temas eden izinsiz kazı yapmak suçunu işlediklerinin sabit olduğu anlaşılmakla;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık... ile sanıklar ... ve ... müdafiinin, sanıkların üzerlerine atılı suçu işlediklerine dair somut bir delilin bulunmadığına, aksi düşünülse dahi eylemin define araştırma suçunu oluşturacağına, alt sınırdan uzaklaşılarak ceza verilmesinin hakkaniyete aykırı olduğuna ilişkin temyiz itirazlarının reddiyle, hükmün isteme uygun olarak ONANMASINA, 08/09/2015 tarihinde oybirliğiyle karar verildi.
