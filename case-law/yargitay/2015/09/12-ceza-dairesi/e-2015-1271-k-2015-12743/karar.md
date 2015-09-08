@@ -1,0 +1,7 @@
+12. Ceza Dairesi 2015/1271 E. , 2015/12743 K.
+
+"İçtihat Metni"Mahkemesi : Ağır Ceza Mahkemesi
+
+Davacılar vekilinin 11.03.2013 tarihli dilekçesi ile müvekkili davacıların bir suç soruşturması nedeniyle tutuklu kaldıklarını, yapılan yargılama sonunda üzerlerine atılı suçtan beraatlerine hükmedildiğini belirterek CMK’nın 141. ve devamı maddeleri gereğince maddi ve manevi tazminat istemine ilişkin açılan davaların mahkemece kısmen kabulüne ilişkin hükümler, davalı vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Tazminat davalarının dayanağı olan ...Ağır Ceza Mahkemesinin, 2011/330 Esas - 2013/15 Karar sayılı ceza dava dosyasının incelenmesinde; sanıkların (davacıların) uyuşturucu veya uyarıcı madde ticareti yapma veya sağlama suçundan tutuklu kaldıkları, yapılan yargılama sonunda beraatlerine hükmedildiği, hükümlerin temyiz edilmeksizin 29.01.2013 tarihinde kesinleştiği, tazminat davalarının 11.03.2013 tarihinde, CMK’nın 142/1. maddesinde öngörülen süre içinde yetkili ve görevli mahkemeye açıldığı, kanunda öngörülen yasal şartların oluştuğu anlaşılmakla,
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, davalı vekilinin temyiz itirazlarının reddiyle hükümlerin isteme uygun olarak ONANMASINA, 08.09.2015 tarihinde oy birliğiyle karar verildi.
