@@ -1,0 +1,9 @@
+21. Hukuk Dairesi 2014/25751 E. , 2015/15977 K.
+
+"İçtihat Metni"MAHKEMESİ : Kozan 1. Asliye Hukuk (İş) Mahkemesi
+TARİHİ : 22/10/2014
+NUMARASI : 2014/502-2014/708
+
+Davacılar murisinin, iş kazası sonucu ölümünden doğan maddi ve manevi tazminatın ödetilmesi davasının yapılan yargılaması sonunda; bozmaya uyarak ilamda yazılı nedenlerle, kısmen kabulüne ilişkin hükmün süresi içinde temyizen incelenmesi davalılardan E.. A.. Vekilince duruşmalı, Ö.... İnş. Tic. San. A.Ş. Ve C.... İnşaat San. Tic. A.Ş. Vekillerince de duruşmasız olarak istenilmesi üzerine, dosya incelenerek, işin duruşmaya tabi olduğu anlaşılmış ve duruşma için 08.09.2015 Salı günü tayin edilerek taraflara çağrı kağıdı gönderilmişti. Duruşma günü davalılardan E....-Sa E...Üretim A.Ş vekili Av. Z.... B...., C.... İnş. San. Tic. A.Ş. vekili Av. E.... Ö... Ö.... İnş. Ve San. A.Ş. vekili Av. F...S... U..ile karşı taraf vekili Avukat M... Y....geldiler. Diğer davalılar adına gelen olmadı. Duruşmaya başlanarak hazır bulunan Avukatların sözlü açıklamaları dinlendikten sonra duruşmaya son verilerek aynı gün Tetkik Hakimi düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği konuşulup düşünüldü ve aşağıdaki karar tesbit edildi.
+K A R A R
+Dosyadaki yazılara, hükmün uyulan önceki Yargıtay bozma ilamına uygun biçimde verilmiş olmasına, bozma ile kesinleşen ve karşı taraf yararına kazanılmış hak durumunu oluşturan yönlerin yeniden incelenmesine hukukça ve yasaca cevaz bulunmamasına göre, davalılardan Ö.... İnş. Tic. Ve S.... A.Ş., C.... İnş. San. Tic. A.Ş. Ve E.. A.. vekillerinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun olan hükmün ONANMASINA, Davacı yararına takdir edilen 1.100.00TL. duruşma Avukatlık parasının karşı tarafa yükletilmesine, aşağıda yazılı temyiz harcının temyiz eden davalılara yükletilmesine, 08/09/2015 gününde oybirliğiyle karar verildi.
