@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2014/19837 E. , 2015/9917 K.
+
+"İçtihat Metni"MAHKEMESİ : ŞEBİNKARAHİSAR KADASTRO MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+1- Davalı tarafın tutunduğu 03.5.1938 tarih ve 6 sayılı tapu kaydının ilk tesisi 21 Haziran 1931 tarih ve 277 sıra sayılı tapu kaydının iktisap bölümünde taşınmazın mübadil eşhasın iken komisyon tarafından tahsis edildiği belirtilmek suretiyle iskanen oluştuğu anlaşılmakla dava konusu taşınmazın bulunduğu .... Köyünde iskanen dağıtımı yapılan taşınmazlar hakkında dağıtım cetveli, pafta düzenlenip düzenlenmediği sorularak varsa haritasının da dosyasına konulması,
+2- Dava konusu 185 ada 8 parsel sayılı taşınmazın tespitine esas 15.12.1949 tarih ve 42 (41) sayılı tapu kaydı ile taraflar arasında dava konusu taşınmaz ile ilgili görülen Asliye Hukuk Mahkemesinin 1976/68 Esas sayılı dava dosyasında dava konusu taşınmazın komşularına uygulanan 03.10.1940 tarih ve 22 sayılı, 02.3.1951 tarih ve 11 sayılı tapu kayıtlarının tesisinden itibaren tüm tedavülleri, varsa dayanağı olan belgeleri ile haritalarının Tapu Müdürlüğü ve Tapu Kadastro Genel Müdürlüğü Arşiv Daire Başkanlığından getirtilerek dosya içine konulması, bundan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 08.09.2015 gününde oybirliğiyle karar verildi.
