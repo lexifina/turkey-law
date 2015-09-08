@@ -1,0 +1,10 @@
+8. Ceza Dairesi 2014/33522 E. , 2015/21118 K.
+
+"İçtihat Metni"MAHKEMESİ : Asliye Ceza Mahkemesi
+SUÇ : Banka veya kredi kartlarının kötüye kullanılması
+
+Gereği görüşülüp düşünüldü:
+1- TCK.nun 245/1. maddesinde düzenlenen suçun oluşabilmesi için her ne suretle olursa olsun ele geçirilen veya elde bulundurulan banka veya kredi kartının, kart sahibinin ya da kart kendisine verilmesi gereken kişinin rızası olmaksızın kullanılması suretiyle haksız yarar sağlanması ya da haksız yarar sağlamaya yönelik icra hareketlerine başlanması ancak engel nedenlerle yarar sağlanmayarak suçun teşebbüs aşamasında kalması gerekmekte olup; somut olayda ATM'ye para çekmek amacıyla gelen şikayetçiye ait banka kartının ATM cihazına yerleştirdiği düzenek sayesinde sıkışmasını sağlayıp, bunun üzerine yardım amacıyla şikayetçinin yanına gelen sanığın, şikayetçiyi ATM'den uzaklaştırmak için yakındaki Ziraat Bankasına yönlendirdiği, ancak şikayetçinin ATM'den ayrılmayıp uğraşarak kartını cihazda çıkardığı ve kartta yapışkanlı bantı farkeden şikayetçinin polisi araması üzerine olay yerine gelen banka görevlisinin ATM cihazında düzeneği tespit etmesi, sanığın kartı zilyetliğine geçirdiği ve kullanmaya yönelik icra hareketlerine başladığına dair herhangi bir delil bulunmaması karşısında, sanığın eyleminin hırsızlık suçuna teşebbüs oluşturduğu gözetilmeden, yazılı şekilde uygulama alanı bulunmayan TCK.nun 245/1. madde ve fıkrasında tanımlanan banka veya kredi kartlarının kötüye kullanılması suçundan mahkumiyetine hükmedilmesi,
+2- Kabul ve Uygulamaya göre de;
+Sanık hakkında temel ceza belirlenirken hapis cezası alt sınırdan tayin olduğu halde, aynı gerekçeyle adli para cezasına esas alınan birim gün sayısının alt sınırdan uzaklaşarak belirlenmesi suretiyle çelişkiye neden olunması,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş oldu- ğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi gereğince (BOZULMASINA), 08.09.2015 gününde oybirliğiyle karar verildi.
