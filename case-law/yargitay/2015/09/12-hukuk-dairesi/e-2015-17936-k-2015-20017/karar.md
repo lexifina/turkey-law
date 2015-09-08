@@ -1,0 +1,6 @@
+12. Hukuk Dairesi 2015/17936 E. , 2015/20017 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki davacılar tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Takipte İİK'nun 150/a maddesinin göndermesi ile uygulanması gereken aynı Kanun'nun 68/b maddesine göre kredi borçlularına gönderilmiş bir hesap kat ihtarına dayanılmamış olmasına, takip dayanağı ipotek akit tablosunun İİK'nun 68. maddesindeki yazılı belge niteliği taşımamasına, tarafların karşılıklı iddia ve savunmalarına, dayandıkları belgelere, temyiz olunan kararda yazılı gerekçelere göre yerinde bulunmayan temyiz itirazlarının reddiyle usul ve kanuna uygun mahkeme kararının İİK'nun 366. ve HUMK'nun 438. maddeleri uyarınca (ONANMASINA), alınması gereken 27,70 TL temyiz harcından, evvelce alınan harç varsa mahsubu ile eksik harcın temyiz edenden tahsiline, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 08/09/2015 gününde oybirliğiyle karar verildi.
