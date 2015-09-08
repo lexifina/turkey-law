@@ -1,0 +1,8 @@
+12. Ceza Dairesi 2014/17559 E. , 2015/12816 K.
+
+"İçtihat Metni"Mahkemesi : Asliye Ceza Mahkemesi
+Suç : 2863 sayılı Kanuna aykırılık
+
+Korunması gerekli kültür varlığına kasten zarar vermek suçundan sanıkların mahkumiyetlerine ilişkin hüküm, sanıklar ve katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanıklar... ve...'in, haklarında hükmün açıklanmasının geri bırakılmasına karar verilen sanıklar... ve ... ile fikir ve eylem birliği içerisinde hareket ederek kültür varlıkları bulmak amacıyla... Kültür ve Tabiat Varlıklarını Koruma Bölge Kurulunun 10/11/2000 tarihli ve 1294 sayılı kararı ile belirlenen... Kalesi 1. derece arkeolojik sit alanı içerisinde yer alan bölgede kepçe ile 3x3 metre eninde, 2 metre derinliğinde kazı yaparak 2863 sayılı Kanun kapsamında korunması gerekli taşınmaz kültür varlığı niteliğini haiz olan Grekçe yazıt ele geçirdikleri iddiasıyla korunması gerekli taşınmaz kültür varlığına kasten zarar vermek suçundan cezalandırılmaları istemi ile kamu davası açılmış ise de, sanıklar... ve...'in, üzerlerine atılı suçu işlediklerine dair mahkumiyetlerine yeterli, her türlü şüpheden uzak kesin ve inandırıcı delil mevcut olmadığı, sanıkları olay mahallinde gören kimsenin bulunmadığı dosya içerisinde mevcut bilgi ve belgelere dayanılarak sanıklar hakkında mahkumiyet hükmü tesis edilemeyeceği gözetilmeksizin, hatalı değerlendirme ve yetersiz gerekçe ile yazılı şekilde karar verilmesi,
+Kanuna aykırı olup, sanıkların ve katılan vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu sebepten dolayı 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince isteme aykırı olarak BOZULMASINA, 08/09/2015 tarihinde oybirliğiyle karar verildi.
