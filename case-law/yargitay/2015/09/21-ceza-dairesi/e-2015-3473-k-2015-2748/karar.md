@@ -1,0 +1,11 @@
+21. Ceza Dairesi 2015/3473 E. , 2015/2748 K.
+
+"İçtihat Metni"Tebliğname No : 11 - 2012/84848
+MAHKEMESİ : Ankara 13. Asliye Ceza Mahkemesi
+TARİHİ : 27/12/2011
+NUMARASI : 2010/704 (E) ve 2011/736 (K)
+SUÇ : Özel belgede sahtecilik
+
+Sanık H.. E.. müdafiinin, beraat hükmü nedeniyle sanık lehine vekalet ücreti verilmesi gerektiğine ilişkin temyiz istemiyle sınırlı olarak yapılan incelemede;
+1136 sayılı Kanun'un 168 ve hüküm tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesinin 13. maddesinin 5. fıkrası uyarınca, beraat eden ve kendisini vekil ile temsil ettiren sanık lehine maktu avukatlık ücretine hükmedilmesi gerektiğinin gözetilmemesi,
+Yasaya aykırı ise de, yeniden yargılama yapılmasını gerektirmeyen bu hususun 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nun 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, hüküm fıkrasına ‘Sanık H.. E..'in, kendisini vekil ile temsil ettirdiği anlaşıldığından hüküm tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi uyarınca 1.200,00 TL vekalet ücretinin hazineden alınıp sanığa verilmesine’ ibarelerinin eklenmek suretiyle hükmün DÜZELTİLEREK ONANMASINA, 08/09/2015 gününde oybirliğiyle karar verildi.
