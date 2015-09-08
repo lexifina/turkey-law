@@ -1,0 +1,10 @@
+12. Hukuk Dairesi 2015/9188 E. , 2015/20209 K.
+
+"İçtihat Metni"MAHKEMESİ : İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki borçlu tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Alacaklı tarafından çeke dayalı olarak kambiyo senetlerine mahsus haciz yoluyla başlatılan takibe karşı borçlunun, ticaret mahkemesince verilen tedbir kararı nedeniyle çekin ödenmediğini, bu nedenle takip yapılmasının mümkün olmadığını ileri sürerek, takibin iptali istemi ile icra mahkemesine başvurduğu, mahkemece, şikayetin esası incelenerek istemin reddine karar verildiği görülmektedir.
+İİK'nun 170/a maddesi hükmü gereği, borçlunun, alacaklının takip hakkı olmadığını, aynı Kanunun 168 inci maddesinin 3. bendine göre 5 gün içinde şikayet yolu ile icra mahkemesine bildirmesi gerekir.
+Somut olayda, alacaklı tarafından bonoya dayalı olarak kambiyo senetlerine mahsus haciz yolu ile icra takibine başlandığı, örnek 10 nolu ödeme emrinin borçlu ...'a 31.10.2013 tarihinde tebliğ edildiği, adı geçen borçlunun ise, İİK.'nun 170/a maddesi delaletiyle uygulanması gereken aynı Yasanın 168/3.maddesinde öngörülen yasal beş günlük süreden sonra 11.11.2013 tarihinde icra mahkemesine başvurarak şikayetini bildirdiği görülmektedir.
+O halde; mahkemece, şikayetin süre aşımı nedeniyle reddine karar verilmesi gerekirken işin esası incelenerek yazılı gerekçe ile istemin reddi isabetsiz ise de, sonuçta istem reddedildiğinden sonucu doğru mahkeme kararının onanması gerekmiştir.
+SONUÇ : Borçlunun temyiz itirazlarının reddi ile sonucu doğru mahkeme kararının yukarıda yazılı nedenlerle İİK.'nun 366. ve HUMK.'nun 438. maddeleri uyarınca (ONANMASINA), alınması gereken 27,70 TL temyiz harcından, evvelce alınan harç varsa mahsubu ile eksik harcın temyiz edenden tahsiline, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 08/09/2015 gününde oybirliğiyle karar verildi.
