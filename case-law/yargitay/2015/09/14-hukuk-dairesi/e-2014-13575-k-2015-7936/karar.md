@@ -1,0 +1,16 @@
+14. Hukuk Dairesi 2014/13575 E. , 2015/7936 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı vekili tarafından, davalılar aleyhine 19.08.2005 gününde verilen dilekçe ile tapu iptali ve tescil istenmesi üzerine yapılan duruşma sonunda; davanın kabulüne dair verilen 26.03.2014 günlü hükmün Yargıtayca incelenmesi davalılar vekili tarafından istenilmekle süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya ve içerisindeki bütün evrak incelenerek gereği düşünüldü:
+_ K A R A R _
+Dava, satış vaadi sözleşmesine dayalı tapu iptali ve tescil istemine ilişkindir.
+Mahkemece, davanın kabulüne, 3918 parselin tapu kaydının iptaliyle 1/5 payın davacı adına tesciline karar verilmiştir.
+Hükmü, davalılar vekili temyiz etmiştir.
+5044 ada 5 parsel sayılı taşınmaz üzerine dava dışı yüklenici ....... Yapı Kooperatifi tarafından inşa edilen binada davalı arsa sahibi tarafından ..... Noterliğinin 17.06.2008 tarihli satış vaadi sözleşmesi uyarınca mesken niteliğindeki bir adet brüt 130 m2'lik 2. kat güney-doğu cepheli dairenin davacıya satışı vaat edilmiştir.
+Mahkemece, taşınmazın tapu kaydında kat irtifakı veya kat mülkiyeti kurulmamış olduğu gerekçesiyle tapu iptali ve tescil isteminin reddine, ikinci kademedeki tazminat istemi hakkında da aynen ifanın ileri bir tarihte yerine getirilebilme durumu söz konusu olduğundan davanın reddine karar verilmiştir.
+24.04.1978 tarihli ve 3/4 sayılı YİBBGK Kararı ile “634 sayılı Kat Mülkiyeti Kanunun yürürlüğe girmesinden sonra, ana taşınmazda henüz kat mülkiyeti ya da kat irtifakı kurulmadan önce, bağımsız bölüme ilişkin ve arsa payı ile bağlantılı veya bağlantısız, eş deyişle arsa payı belirlenmiş veya belirlenmemiş olarak Noterlerce düzenlenen kat mülkiyeti ya da kat irtifakı satış vaadi sözleşmelerinin geçerli olduğuna, bu tür bir satış vaadi sözleşmesinin Tapu Memurunca düzenlenmesinin zorunlu bulunmadığına...” karar verilmiştir.
+Bu Yargıtay İçtihadı Birleştirme Kararının konusu yasalara uygun olarak inşa edilmiş bir yapıdır.
+Tapuda arsa niteliğinde kayıtlı olmasına rağmen ileride kat irtifakı veya kat mülkiyeti kurulduğunda arsa payına bağlanacak bağımsız bölümün ayrı bir taşınmaz niteliği kazanmadan önce satışının vaat edilmesi veya alacağın temliki suretiyle hakkın üçüncü bir kişiye nakli halinde temlik işlemine değer tanımak ve temlik edilen bağımsız bölümün nitelikleri gözetilerek yapıda ileride kurulacak kat irtifakına esas bağımsız bölüme düşecek arsa payının bilirkişiye belirletilmesi suretiyle bu payın temlik alacaklısı adına tesciline olanak vardır.
+Somut uyuşmazlığa gelince; dava konusu dairenin bulunduğu binada henüz kat irtifakı kurulmadığı anlaşıldığından mahkemece, binanın varsa onaylı ruhsatıyla onaylı mimari projesi getirtilerek, mahallinde keşif yapılmalı, satışa konu daireye isabet edecek arsa payı hesaplatılmalı, davacı ... yönünden bulunacak arsa payının adına tesciline karar vermek gerekirken yazılı gerekçelerle davanın reddi doğru görülmemiş, bu nedenle hükmün bozulması gerekmiştir.
+SONUÇ: Yukarıda yazılı nedenlerle davalılar vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA, peşin yatırılan temyiz harcının istek halinde yatıranlara iadesine, kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere, 14.10.2014 tarihinde oybirliği ile karar verildi.
