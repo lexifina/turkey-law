@@ -1,0 +1,9 @@
+16. Hukuk Dairesi 2014/19907 E. , 2015/9921 K.
+
+"İçtihat Metni"MAHKEMESİ : AZDAVAY KADASTRO MAHKEMESİ
+TARİHİ : 16/07/2014
+NUMARASI : 2008/140-2014/48
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında Ü. Köyü çalışma alanında bulunan temyize konu 111 ada 2 parsel sayılı 3.509,45 metrekare yüzölçümündeki taşınmaz kadastro tutanağının edinme bölümünde ekonomik yarar sağlanması mümkün olan yerlerden olduğu ve kimsenin mülkiyet iddiasında bulunmadığı belirtilmek suretiyle ham toprak vasfıyla Hazine adına, 110 ada 2, 114 ada 24, 111 ada 15 ve 121 ada 5 parsel sayılı taşınmazlar ise kazandırıcı zamanaşımı zilyetliği nedeniyle ayrı ayrı davalılar S.. B.. ve arkadaşları adlarına tespit edilmiştir. Davacı S.. Ü.., 111 ada 2 ve 111 ada 15 parsel sayılı taşınmazlara yönelik kazandırıcı zamanaşımı zilyetliğine dayanarak çekişmeli taşınmazların kendi adına tescili istemiyle, 110 ada 2, 121 ada 5 ve 114 ada 24 parsel sayılı taşınmazlara yönelik ise çekişmeli taşınmazların mera olduklarını ileri sürerek, Hazine adına tescili istemiyle dava açmıştır. Mahkemece yapılan yargılama sonunda temyize konu 110 ada 2, 114 ada 2, 111 ada 2, 111 ada 15, 121 ada 5 parsel sayılı taşınmazlara yönelik davanın reddine, çekişmeli taşınmazların tespit gibi tapuya tesciline, karar verilmiş; hüküm, davacı S.. Ü.. vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı bakiye temyiz karar harcının temyiz edenden alınmasına, 08.09.2015 gününde oybirliği ile karar verildi.
