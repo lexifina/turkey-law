@@ -1,0 +1,9 @@
+13. Ceza Dairesi 2014/18051 E. , 2015/13315 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Kovuşturma aşamasında inkar savunmasında bulunan sanıkların suçta kullanılan ve suçtan elde elde edilen eşyalar ile yakalandıklarına dair kollukça tutulan tutanağın dosyada bulunmadığının ve ayrıca suç yeri ve nitelikleri itibariyle yakın ve benzer başkaca eylem nedeniyle haklarında ...Asliye Ceza Mahkemesi'nin 2011/371 esas sayılı dosyası ile yürütülen kovuşturma dosyasının da istenmesine rağmen getirtilmediğinin anlaşılması ve CMK 148/4. maddesi gereğince müdafiisiz kollukça alınan ifadelerin tek başına hükme esas alınamayacağı da gözetilerek sanıkların yakalandıkları yer ve elde edilen suç eşyalarının atılı eylemle bağlantısının tespiti ve suçun sanıklar tarafından işlendiğine dair delillerin neler olduğunun irdelenmesi zorunluluğu karşısında, öncelikle bahse konu yakalama tutanağı akıbetinin araştırılarak getirtilmesi bulunamaması halinde yakalama işlemi yapan kolluk görevlilerinin tanık sıfatı ile özellikle sanıkların yakalandıkları yer ile suç yerleri arasındaki mesafe ve ele geçen eşyalarında niteliği ve ne şekilde yakalandıkları hususlarında ayrıntılı beyanlarının alınması ile ...Asliye Ceza Mahkemesi'nin 2011/371 esas sayılı kovuşturma dosyasının aslı veya onaylı örneğinin eklenmesi de sağlandıktan sonra kanıtların bir bütün halinde değerlendirilerek sonucuna göre sanıkların hukuki durumunun takdiri gerekirken eksik inceleme ile yazılı şekilde mahkumiyetlerine karar verilmesi,
+Bozmayı gerektirmiş, sanıklar ..., ... ve ...'ın temyiz itirazı bu itibarla yerinde görülmüş olduğundan, diğer yönleri incelenmeyen hükümlerin açıklanan nedenle tebliğnameye aykırı olarak BOZULMASINA, 09/09/2015 tarihinde oybirliği ile karar verildi.
