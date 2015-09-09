@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2015/8031 E. , 2015/13960 K.
+
+"İçtihat Metni"Tebliğname No : 5 - 2015/194183
+
+Kaçakçılık suçundan sanık S.. A.. ve suç ortaklarının yapılan yargılanmaları sırasında; Elazığ 1. Asliye Ceza Mahkemesiyle İstanbul Anadolu 1. Asliye Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine ve iddianamede olayın anlatılış biçimine göre her iki mahkemenin dava dosyaları arasında sanıkları ve suçları yönünden şahsi, hukuki ve fiili irtibat bulunmadığı anlaşılmakla, davaların birlikte yürütülmesinde yarar görülmediğinden, Elazığ 1. Asliye Ceza Mahkemesinin 2014/794 Esas sayılı dava dosyası ile İstanbul Anadolu 1. Asliye Ceza Mahkemesinin 2014/690 Esas sayılı dava dosyalarının BİRLEŞTİRİLMESİNE YER OLMADIĞINA, davaların ayrı ayrı yürütülmesine, Elazığ 1. Asliye Ceza Mahkemesinin 2014/794 Esas sayılı ve İstanbul Anadolu 1. Asliye Ceza Mahkemesinin 2014/690 Esas sayılı BİRLEŞTİRME KARARLARININ KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 09/09/2015 tarihinde oybirliğiyle karar verildi.
