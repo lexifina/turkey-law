@@ -1,0 +1,12 @@
+15. Ceza Dairesi 2015/111 E. , 2015/28367 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ : Salihli(Kapatılan) 3. Asliye Ceza Mahkemesi
+
+SUÇ : Hırsızlık, kamu malına zarar verme, iftira
+
+Dosya incelenerek gereği düşünüldü;
+Mala zarar verme suçu başkasının mülkiyetinde bulunan taşınır veya taşınmaz malın kısmen veya tamamen yıkılması, tahrip edilmesi, yok edilmesi, bozulması kullanılamaz hâle getirilmesi veya kirletilmesiyle oluşur. Bu bakımdan, söz konusu suç, seçimlik hareketli bir suçtur. Yıkma, yalnızca taşınmazlar için söz konusudur. Taşınmazın önceki kullanış biçimine uygun olarak bir daha kullanılamaz duruma getirilmesini ifade eder. Yok etme, suça konu şeyin maddî varlığını ortadan kaldırmaktır. Bozma, suça konu şeyin, amacına uygun olarak kullanılması olanağını ortadan kaldırmaktır. Kirletme, başkasının binasının duvarına yazı yazmak, resim yapmak, afiş ve ilân yapıştırmak şeklinde gerçekleştirilmektedir.
+Sanığın, temyiz dışı diğer sanıklar İ A, S K ve T K'un 35 TC 854 plakalı kamyonet ile odun satma kisvesi altında Salihli ilçesine geldikleri, şikayetçinin odun almak istemesi üzerine şikayetçiyle anlaştıkları, odunları şikayetçinin ikamet ettiği binanın üçüncü katındaki odunluğa taşıdıkları, bu sırada şikayetçiden odunların parasını istedikleri, şikayetçinin evinin yatak odasında sakladığı 1500 TL para içinden 135 TL odun parasını alarak sanıklara verdiği, bu sırada sanıkların müştekinin parayı aldığı yeri gözetledikleri, sanıkların paranın verildiği sırada paranın eksik olduğunu söyleyerek kargaşa yarattıkları, bu sırada sanık İsmail Akdestan’ın evin yatak odası kısmına girerek şikayetçinin sakladığı parayı çaldığı, daha sonra sanıkların olay yerinden kaçtıkları, olay sonrası yakalanan sanıkların şikayetçi tarafından teşhis edildiği, sanığın göz altına alındığı sırada polis merkezi amirliğinin camlarını kırdığı, sanığın İ.. A.. isimli şahsın kimlik bilgilerini kullanması nedeniyle bu şahıs hakkında kamu malına zarar verme suçundan yargılama yapıldığı, yargılama aşamasında sanığın bu şahsın kimliğini kullandığı tespit edildiğinden İ.. A.. isimli şahıs hakkında beraat kararı verildiği somut olayda; hırsızlık, kamu malına zarar verme, iftira suçlarının oluştuğuna yönelik mahkeme kabulünde bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA, 09.09.2015 tarihinde oybirliğiyle karar verildi.
