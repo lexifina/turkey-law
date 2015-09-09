@@ -1,0 +1,16 @@
+15. Ceza Dairesi 2015/12245 E. , 2015/28330 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+Dolandırıcılık suçunun oluşabilmesi için; failin bir kimseyi, kandırabilecek nitelikte hileli davranışlarla hataya düşürüp, onun veya başkasının zararına, kendisine veya başkasına yarar sağlaması gerekmektedir.
+Hile nitelikli bir yalandır. Fail tarafından yapılan hileli davranış belli oranda ağır, yoğun ve ustaca olmalı, sergileniş açısından mağdurun inceleme olanağını ortadan kaldıracak nitelikte bir takım hareketler olmalıdır. Kullanılan hileli davranışlarla mağdur yanılgıya düşürülmeli ve bu yanıltma sonucu yalanlara inanan mağdur tarafından sanık veya bir başkasına haksız çıkar sağlanmalıdır.
+Hilenin kandırıcı nitelikte olup olmadığı olaysal olarak değerlendirilmeli, olayın özelliği, mağdurun durumu, fiille olan ilişkisi, kullanılan hilenin şekli, kullanılmışsa gizlenen veya değiştirilen belgenin nitelikleri ayrı ayrı nazara alınmalıdır.
+Somut olayda; katılanın aracını almak isteyen sanığın, aracı gördükten sonra katılanı lüks bir araçla satış işlemleri için önceden iş yeri olarak kiraladığı bürosuna götürdüğü, burada kendisini başka bir isimde tanıttığı ve katılanı ikna ederek arcın devrini herhangi bir bedel ödemeden temyize gelmeyen diğer sanık ...'ın üzerine yaptığı, aracın kısa bir süre sonra üçüncü kişilere satıldığı ve sanığın işyerini terkederek izini kaybettirdiği şeklindeki olayda;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın yerinde görülmeyen diğer temyiz itirazlarının reddine, ancak;
+1- Yargıtay Ceza Genel Kurulunun 06.10.2009 tarih ve 8-124-224 sayılı kararında açıkça belirlendiği gibi, temel cezanın belirlenmesinde hakim somut olayda TCK'nın 61/1. maddesini gözönünde bulundurarak işlenen suçun kanuni tanımında öngörülen cezanın alt ve üst sınırları arasında temel cezayı belirlerken aynı kanunun 3/1. maddesi uyarınca hüküm ile işlenen fiil arasında "orantı" bulunmasını gözetmek durumundadır. Hakimin temel cezayı belirlerken dayandığı gerekçenin yasal ve yeterli olması denetime izin verecek şekilde açıkça gösterilmesi gereklidir.
+Bu açıklamalar ışığında somut olay değerlendirildiğinde; kullanılan gerekçenin TCK'nın 61. maddesi anlamında yasal ve buna bağlı olarak alt sınırdan uzaklaşarak ceza tayin edilmesi doğru bir uygulama olarak kabul edilebilir ise de; suça konu değer gözetildiğinde alt sınırı 1 yıl olan bir suçun temel cezasının 5 yıl hapis ve 100 gün adli para cezası olarak belirlenmiş olması orantılılık ilkesi ile bağdaşmadığından, takdir hakkının hak ve nesafet kuralları sınırlarını aşar şekilde kullanılması suretiyle ceza tayini,
+2- Adli para cezasının, tayin edilen 100 gününün TCK’nın 52. maddesi uyarınca 20-100 TL arasında belirlenecek bir gün karşılığı para miktarı ile çarpılması suretiyle tayin edilmesi gerektiğinin gözetilmemesi,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan, sair yönleri incelenmeyen hükmün bu sebepten dolayı 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, 09/09/2015 tarihinde oybirliği ile karar verildi.
