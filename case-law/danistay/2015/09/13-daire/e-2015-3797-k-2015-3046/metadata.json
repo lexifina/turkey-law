@@ -1,0 +1,15 @@
+{
+  "court": "Danıştay",
+  "chamber": "13. Daire",
+  "chamber_as_listed": "Danıştay 13. Daire Başkanlığı",
+  "esas_no": "2015/3797",
+  "karar_no": "2015/3046",
+  "decision_date": "2015-09-09",
+  "source_system": "Danıştay Karar Arama",
+  "source_url": "https://karararama.danistay.gov.tr/getDokuman?id=105298800",
+  "source_id": "105298800",
+  "source_sha256": "2731ba9b35e26f8494bcdb1e58ccb3c5132104f09ca57a9e81f00621345366d4",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row danistay:105298800)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published by the Danıştay (names replaced by \"...\")"
+}
