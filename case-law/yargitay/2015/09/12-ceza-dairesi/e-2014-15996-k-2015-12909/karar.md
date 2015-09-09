@@ -1,0 +1,8 @@
+12. Ceza Dairesi 2014/15996 E. , 2015/12909 K.
+
+"İçtihat Metni"Mahkemesi : Sulh Ceza Mahkemesi
+Suç : Trafik güvenliğini tehlikeye sokma
+
+Trafik güvenliğini tehlikeye sokma suçundan sanığın beraatine ilişkin hüküm, mahalli Cumhuriyet savcısı tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Gece vakti, idaresindeki otomobil ile, meskun mahaldeki ışık kontrollü dört yönlü kavşakta seyir yönüne kırmızı ışık yanmakta iken ön sırada bekleyen sanığın, yeşil ışığın yanmasına 6 saniye kalmasına rağmen ve yan tarafındaki araçların kırmızı ışıkta beklemeye devam ettikleri halde harekete geçerek kavşak içine doğru ilerlediği sırada, aynı kavşağa sağ taraftan seyir yönüne sarı ışık yanmakta iken giriş yapan bir başka aracın darbesine maruz kalması şeklinde gerçekleşen olayda, kavşak mahalline giriş yaptığı anda dahi seyir yönüne halen kırmızı ışık yanmakta olan sanığın, araç trafiği yönünden işlek olan mahalde gece vakti, etrafındaki diğer araçların beklemesine rağmen yanan kırmızı ışığa ve farklı yönlerden geçmekte olan başka araçlara aldırış etmeyerek kavşaktan geçişini sürdürmek suretiyle kişilerin hayatı, sağlığı veya malvarlığı açısından tehlikeye neden olduğu, olay yerine ait kamera görüntülerine ilişkin CD'nin heyetçe yapılan incelenmesinden anlaşılmakla atılı trafik güvenliğini tehlikeye sokma suçunu işlediği dikkate alınmaksızın, mahkumiyeti yerine, suçun unsurlarının oluşmadığından bahisle beraatine karar verilmesi,
+Kanuna aykırı olup, mahalli Cumhuriyet savcısının temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu sebepten dolayı 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince isteme uygun olarak BOZULMASINA, 09.09.2015 tarihinde oybirliğiyle karar verildi.
