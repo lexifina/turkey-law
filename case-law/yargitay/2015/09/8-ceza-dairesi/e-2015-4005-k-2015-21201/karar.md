@@ -1,0 +1,11 @@
+8. Ceza Dairesi 2015/4005 E. , 2015/21201 K.
+
+"İçtihat Metni"Tebliğname No : 14 - 2012/136639
+MAHKEMESİ : İzmir (Kapatılan) 3. Sulh Ceza Mahkemesi
+TARİHİ : 05/04/2012
+NUMARASI : 2012/377 (E) ve 2012/599 (K)
+SUÇ : Kumar oynanması için yer ve imkan sağlama
+
+Gereği görüşülüp düşünüldü:
+
+Yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin soruşturma sonucunda oluşan inanç ve takdirine, suçun oluşumuna ve niteliğine uygun kabul ve uygulamasına, hukuka uygun, yasal ve yeterli olarak açıklanan gerekçeye göre sanığın, kararın usul ve yasaya aykırı olduğuna yönelik temyiz itirazı yerinde görülmediğinden reddiyle hükmün (ONAN- MASINA), 09.09.2015 gününde oybirliğiyle karar verildi.
