@@ -1,0 +1,10 @@
+15. Ceza Dairesi 2015/1873 E. , 2015/28506 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Mala zarar verme, hakaret, tehdit
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+Mala zarar verme suçu başkasının mülkiyetinde bulunan taşınır veya taşınmaz malın kısmen veya tamamen yıkılması, tahrip edilmesi, yok edilmesi, bozulması kullanılamaz hâle getirilmesi veya kirletilmesiyle oluşur. Bu bakımdan, söz konusu suç, seçimlik hareketli bir suçtur. Yıkma, yalnızca taşınmazlar için söz konusudur. Taşınmazın önceki kullanış biçimine uygun olarak bir daha kullanılamaz duruma getirilmesini ifade eder. Yok etme, suça konu şeyin maddî varlığını ortadan kaldırmaktır. Bozma, suça konu şeyin, amacına uygun olarak kullanılması olanağını ortadan kaldırmaktır. Kirletme, başkasının binasının duvarına yazı yazmak, resim yapmak, afiş ve ilân yapıştırmak şeklinde gerçekleştirilmektedir.
+Katılan ...'in yanında tanık olarak dinlenen kızı ... ile birlikte ağabeyi olan diğer katılan ...'in evine gittiği, aracını yol kenarına parke ettiği, bir süre sonra aynı binada oturan sanık ...'ın aşağıdan seslenerek katılanlardan araçlarını çekmelerini, kendisinin sürekli olarak motosikletini park ettiği yeri kapattıklarını söylediği, katılanların motosikletini kenara bir yere park etmesini söylemeleri üzerine, sanığın hakaret etmeye başladığı, “inin aşağıya, kanınızı içeceğim” dediği, motosikletini bağladığı demir profili yerinden sökerek katılan ...'in aracının camına vurarak kırdığı somut olayda; sanığın suça konu araca zarar verdiğine yönelik ikrarı ve görgü tespit tutanağı ile katılanlara hakaret edip tehdit ettiğine yönelik tanık beyanı karşısında mala zarar verme, tehdit ve hakaret suçlarının oluştuğuna yönelik kabulde bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafiinin yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA, 10.09.2015 tarihinde oybirliğiyle karar verildi.
