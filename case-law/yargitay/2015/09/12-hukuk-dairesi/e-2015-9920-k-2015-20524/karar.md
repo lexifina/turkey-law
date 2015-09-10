@@ -1,0 +1,10 @@
+12. Hukuk Dairesi 2015/9920 E. , 2015/20524 K.
+
+"İçtihat Metni"MAHKEMESİ : İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki alacaklı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Sair temyiz itirazları yerinde değil ise de;
+Alacaklı tarafından genel haciz yoluyla takip başlatıldığı, borçlunun süresinde itiraz etmesi üzerine takibin durduğu, alacaklının, itirazın kaldırılması istemi ile icra mahkemesine başvurduğu; mahkemece, talebin reddi ile birlikte alacaklı aleyhine tazminata hükmedildiği görülmektedir.
+İİK'nun 68/son maddesinde; “İtirazın kaldırılması talebinin esasa ilişkin nedenlerle kabulü halinde borçlu, talebin aynı nedenlerle reddi halinde ise alacaklı, diğer tarafın talebi üzerine tazminata mahkum edilir.” hükmüne yer verilmiştir.
+İcra mahkemesince, alacaklının itirazın kaldırılması istemi takip dayanağı belgenin İİK'nun 68. maddesinde belirtilen belgelerden olmadığı gerekçe gösterilerek reddedildiğine göre; mahkemece istem, işin esası incelenmeksizin reddedildiğinden ve bu durumda borçlu yararına tazminata hükmedilmesi için yasada öngörülen "talebin esasa ilişkin nedenlerle reddi" koşulu oluşmadığından, alacaklının tazminatla sorumlu tutulması isabetsiz olup hükmün bu nedenle bozulması gerekir ise de, anılan yanlışlığın giderilmesi yeniden yargılama yapılmasını zorunlu kılmadığından kararın düzeltilerek onanması gerekmiştir.
+SONUÇ: Alacaklının temyiz itirazlarının kısmen kabulü ile ... İcra Hukuk Mahkemesi'nin 11.12.2014 tarih ve 2014/650 E. - 2014/821 K. sayılı kararının hüküm bölümünün tazminata ilişkin (2) no’lu bendinin karar metninden tamamen çıkarılmasına, kararın düzeltilmiş bu şekliyle İİK'nun 366. ve HUMK’nun 438. maddeleri uyarınca (ONANMASINA), mahkeme kararı düzeltilerek onandığından harç alınmasına yer olmadığına, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 10/09/2015 gününde oybirliğiyle karar verildi.
