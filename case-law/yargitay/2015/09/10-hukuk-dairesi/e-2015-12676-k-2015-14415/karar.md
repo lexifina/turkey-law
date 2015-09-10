@@ -1,0 +1,14 @@
+10. Hukuk Dairesi 2015/12676 E. , 2015/14415 K.
+
+"İçtihat Metni"Mahkemesi : İş Mahkemesi
+
+Dava, ... Yaşlılık Sigortasına giriş tarihinin Türkiye'de sigorta başlangıç tarihi olduğunun tespiti istemine ilişkindir.
+Mahkemece, ilâmında belirtildiği şekilde davanın kabulüne karar verilmiştir.
+Hükmün, davalı Kurum vekili tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi tarafından düzenlenen raporla dosyadaki kâğıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+Dava, Türkiye Cumhuriyeti ile ... arasındaki Sosyal Güvenlik Sözleşmesinin 29’uncu maddesi hükmü gereğince, ...’da çalışmağa başladığı 20.08.1993 tarihinin Türkiye’de sigorta başlangıcı olduğunun tespiti istemine ilişkin olup; Mahkemece, davanın kabulüne karar verilmiştir.
+Türkiye Cumhuriyeti ile ... arasında imzalanan Sosyal Güvenlik Sözleşmesinin, konuya ilişkin 29’uncu maddesi hükmü, Malûllük, Yaşlılık ve Ölüm sigortaları hakkındaki Türk mevzuatının uygulanmasında, sigortalı, Türkiye’de yaşlılık sigortasına tabi işe girmeden önce, ...’da bir yaşlılık sigortasına tabi olmuşsa, bahis konusu ... rejimine tabi olduğu ilk günün, Türk mevzuatına göre yaşlılık sigortasına tabi işe ilk defa girdiği gün olarak kabul edileceğini öngörmüştür. Ancak bunun için ... Sigorta Merciinden anılan sözleşmenin 29’uncu maddesine uygun şekilde yurtdışı çalışmalarını gösterir çalışma belgeleri getirtilerek sigortalının ... yaşlılık rejimine ilk tabi olunan tarih tereddüde mahal bırakmayacak şekilde belirlenmelidir.
+Somut olayda; her ne kadar ... Başkonsolosluğu ... Ateşeliği’nin hükme esas alınan yazısında, davacının ...’da çalıştığı işyerleri ve dönemleri gösterilmiş ise de; anılan belgenin, davacının Ateşeliğe ibraz ettiği belgelere istinaden düzenlendiği, ... Sigorta Merciine ait bulunmadığı ve ... yaşlılık sigorta rejimi bilgilerini içermediği anlaşılmaktadır. Bu durumda; yukarıdaki açıklamalar çerçevesinde, davacıya ait ... yaşlılık sigorta rejimine tabi sigortalılık sürelerini gösterir ... Sigorta Mercii hizmet cetvelleri gibi ilgili kayıt ve belgeler davalı Kurum’dan usulünce celbedilip, ... yaşlılık rejimine ilk tabi olunan tarih belirlenmeli ve sonucuna bir bir karar verilmelidir.
+Ayrıca; 11.09.2014 tarihli Mükerrer Resmî Gazete'de yayımlanarak yürürlüğe giren 6552 sayılı Kanunun ile 3201 sayılı Kanunda yapılan değişiklikler kapsamında davacının davalı Kuruma başvurup başvurmadığı ve giderek uyuşmazlığın devam edip etmediği araştırılmalıdır.
+Mahkemece, bu maddi ve hukuki olgular gözönünde tutulmaksızın, eksik inceleme ve araştırmayla yazılı şekilde hüküm kurulması usul ve yasaya aykırı olup bozma gerekir.
+O hâlde, davalı Kurum vekilinin bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ: Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA, 10.09.2015 gününde oybirliğiyle karar verildi.
