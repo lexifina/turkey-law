@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2015/8175 E. , 2015/14093 K.
+
+"İçtihat Metni"Tebliğname No : 5 - 2015/194359
+
+5607 sayılı Kanuna aykırılık suçundan sanık M.. B.. ve suç ortaklarının yapılan yargılanmaları sırasında; Elazığ 1. Asliye Ceza Mahkemesiyle Güroymak Asliye Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine ve iddianamelerde olayın anlatılış biçimine göre; her iki mahkemenin dava dosyaları arasında sanıkları ve suçları yönünden şahsi, hukuki ve fiili irtibat bulunduğu anlaşılmakla, davaların birlikte yürütülmesinde yarar görüldüğünden, Elazığ 1. Asliye Ceza Mahkemesinin 2013/789 Esas sayılı dava dosyası ile Güroymak Asliye Ceza Mahkemesinin 2014/31 Esas sayılı dava dosyalarının BİRLEŞTİRİLMESİNE, Elazığ 1. Asliye Ceza Mahkemesinin 26/03/2015 gün ve 2013/789 E. 2015/235 K. sayılı BİRLEŞTİRME KARARININ KALDIRILMASINA, davanın Elazığ 1. Asliye Ceza Mahkemesinin 2013/789 Esas sayılı dosyası üzerinden yürütülmesine, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 10/09/2015 tarihinde oybirliğiyle karar verildi.
