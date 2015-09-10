@@ -1,0 +1,11 @@
+4. Hukuk Dairesi 2015/7745 E. , 2015/9645 K.
+
+"İçtihat Metni"MAHKEMESİ : Elmadağ Asliye Hukuk Mahkemesi
+TARİHİ : 31/03/2015
+NUMARASI : 2015/46-2015/100
+
+Davacı N.. A.. vekili Avukat Mustafa tarafından, davalı S.. O.. aleyhine 17/01/2012 gününde verilen dilekçe ile manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın reddine dair verilen 31/03/2015 günlü kararın Yargıtay’ca incelenmesi davacı vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+1-Dosyadaki yazılara, kararın bozmaya uygun olmasına, delillerin değerlendirilmesinde bir isabetsizlik bulunmamasına göre davacının aşağıdaki bendin kapsamı dışında kalan temyiz itirazları reddedilmelidir.
+2- Davacının diğer temyiz itirazlarına gelince; dava kişilik haklarına saldırı iddiasına dayalı manevi tazminat istemine ilişkindir. Mahkemece davanın reddine karar verilmiş; hüküm, davacı tarafından temyiz edilmiştir.
+Mahkemece yargılama giderleri gösterilirken 24/01/2013 tarih ve 2012/19 esas, 2013/30 karar sayılı hükmün temyizi sırasında davalı tarafından yatırılan ve Yargıtay ilamı ile istek halinde iadesine karar verilen temyiz harcının hesaplamaya dahil edilmiş olması doğru değildir. Ancak anılan yanılgının giderilmesi yeniden yargılama yapılmasını gerektirmediğinden kararın 6100 sayılı HMK'nın geçici 3. maddesi uyarınca uygulanmasına devam olunan 1086 sayılı HUMK.’nun 438. maddesi uyarınca düzeltilerek onanması uygun görülmüştür.
+SONUÇ: Temyiz olunan kararın yukarıda (2) sayılı bentte gösterilen nedenlerle hüküm fıkrasının yargılama gideri ile iligili '' Davalı tarafından yapılan 119,00 TL temyiz yoluna başvurma harcı ve tebligat gideri 20,00 TL olmak üzere toplam 139,00 TL yargılama giderinin davacıdan tahsili ile davalıya ödenmesine , '' şeklindeki bendinin silinerek yerine '' Davalı tarafından yapılan 20 TL tebligat giderinin davacıdan alınarak davalıya ödenmesine '' sözcük dizesinin eklenmesine, davacının diğer temyiz itirazlarının ilk bentte gösterilen nedenlerle reddiyle kararın düzeltilmiş bu biçiminin ONANMASINA ve peşin alınan harcın istek halinde geri verilmesine 10/09/2015 gününde oybirliğiyle karar verildi.
