@@ -1,0 +1,10 @@
+21. Ceza Dairesi 2015/2313 E. , 2015/2948 K.
+
+"İçtihat Metni"Tebliğname No : 11 - 2011/367984
+MAHKEMESİ : Silivri 1. Asliye Ceza Mahkemesi
+TARİHİ : 21/07/2011
+NUMARASI : 2011/251 (E) ve 2011/375 (K)
+SUÇ : Resmi belgede sahtecilik
+
+Sanığın bir başka suç nedeniyle yakalandığında, yapılan üst aramasında üzerinde kendi fotoğrafı bulunan, N.. A.. adına düzenlenmiş sürücü belgesinin ele geçirildiği, aynı gün ikametinde yapılan aramada ise yine üzerlerinde sanığın fotoğrafları bulunan M.. C.. Ü.. adına düzenlenmiş pasaport ile nüfus cüzdanının ele geçirildiğinin ve alınan ekspertiz raporlarından suça konu her üç belge üzerinde de herhangi bir tahrifat izine rastlanmadığının ve bu belgelerin sahte belgelerin yetkililere ibrazına istinaden ilgili makamlardan alınmış olabileceklerinin belirtilmesi karşısında, ilgili makamlardan, bu belgelerin başka belgelere istinaden kurumlarınca düzenlenip düzenlenmediği sorularak belgelerin içerik itibariyle sahte belgelere istinaden ilgili kurumlardan alındıklarının anlaşılması halinde, farklı kişiler adına düzenlenmiş olan suça konu belgelerin veriliş tarihleri arasındaki süre de nazara alındığında N..A.. adına düzenlenmiş sürücü belgesi ile M.. C. Ü.. adına düzenlenmiş pasaport ve nüfus cüzdanının kendi içlerinde zincirleme olarak gerçekleşen iki ayrı resmi belgede sahtecilik suçunu oluşturacağı gözetilmeden eksik inceleme ile eylemlerin zincirleme şekilde gerçekleşen tek bir suçu oluşturduğunun kabulü ile yazılı şekilde eksik ceza tayini isabetsizliği aleyhe temyiz bulunmadığından bozma nedeni yapılmamıştır.
+Bozmaya uyulmak suretiyle yapılan yargılama sonunda, toplanan deliller karar yerinde incelenip, sanığın suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde vasfı tayin, cezayı arttırıcı ve azaltıcı sebeplerin nitelik ve dereceleri takdir kılınmış, hükmün açıklanmasının geri bırakılmama nedenleri gösterilmiş ve incelenen dosyaya göre verilen hükümde eleştiri dışında bir isabetsizlik görülmemiş olduğundan sanığın yerinde görülmeyen temyiz itirazlarının reddiyle hükmün istem gibi ONANMASINA, 10.09.2015 gününde oybirliğiyle karar verildi.
