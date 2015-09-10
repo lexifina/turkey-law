@@ -1,0 +1,15 @@
+15. Ceza Dairesi 2015/12344 E. , 2015/28521 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ : İzmir 9. Ağır Ceza Mahkemesi
+
+SUÇ : Dolandırıcılık
+
+Dosya incelenerek gereği düşünüldü;
+Dolandırıcılık suçunun oluşabilmesi için; failin bir kimseyi, kandırabilecek nitelikte hileli davranışlarla hataya düşürüp, onun veya başkasının zararına, kendisine veya başkasına yarar sağlaması gerekmektedir. Hile nitelikli bir yalandır. Fail tarafından yapılan hileli davranış belli oranda ağır, yoğun ve ustaca olmalı, sergileniş açısından mağdurun inceleme olanağını ortadan kaldıracak nitelikte bir takım hareketler olmalıdır. Kullanılan hileli davranışlarla mağdur yanılgıya düşürülmeli ve bu yanıltma sonucu yalanlara inanan mağdur tarafından sanık veya bir başkasına haksız çıkar sağlanmalıdır. Hilenin kandırıcı nitelikte olup olmadığı olaysal olarak değerlendirilmeli, olayın özelliği, fiille olan ilişkisi, mağdurun durumu, kullanılmışsa gizlenen veya değiştirilen belgenin nitelikleri ayrı ayrı nazara alınmalıdır.
+TCK'nın 158/1-d bendinde belirtilen, kamu kurum ve kuruluşlarının, kamu meslek kuruluşlarının, siyasî parti, vakıf veya dernek tüzel kişiliklerinin araç olarak kullanılması suretiyle dolandırıcılık suçunun işlenmesi, nitelikli hâl kabul edilmiştir. Söz konusu kurum yada kuruluşların konumunun suçun işlenmesinde kolaylık sağlayacağı düşüncesi, bu kurum ve kuruluşların bu suçta araç olarak kulanılmasının, ağırlaştırıcı neden olmasını gerektirmiştir.
+Bu nitelikli halin uygulanabilmesi için, bunların isminin kullanılması yeterli olmayıp maddi varlığının kullanılması gerekmektedir. Araç olarak kullanılma, bu kurum veya kuruluşlara ait yazı veya belgeleri amaç dışı olarak kullanmak şeklinde olabilir.Bu kurumlara ait kimlik belgesinin gösterilmesi, basılı evraklarının, kıyafetlerinin, taşıtlarının kullanılması mağdurda güven oluşumunu sağlayacaktır.
+
+Sanığın, araç kiralama işi yapan şikayetçilere K D adına düzenlenmiş sürücü belgesi, kimlik kartı ve kredi kartı vererek araç kiraladığı, daha sonra bu araçların plakalarının değiştirilerek başkalarına satıldığı, bu araçlardan şikayetçi M.. B..'ye ait aracın 2.000,00 TL ödenerek sanığın aracı kıldığı kişilerden teslim alındığı, katılan A.. T..'e ait aracın ise T.. Y.. isimli kişiden ele geçirildiği somut olayda; Trafik Tescil Büro Amirliği'nin maddi varlıklarından sayılan sahte sürücü belgesi ve Nüfus Müdürlüğü'nün maddi varlığı olan kimlik kartının kullanılması nedeniyle, 5237 sayılı TCK’nın 158/1-d maddesinde düzenlenen “kamu kurum ve kuruluşlarının araç olarak kullanılması suçunun oluştuğu gözetilmeden suçun hukuki vasfında hataya düşülerek TCK'nın 157/1 maddesi gereğince hüküm kurulması,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan, diğer yönleri incelenmeyen hükmün bu sebepten dolayı 5320 Sayılı Yasanın 8/1.maddesi gereğince uygulanması gereken 1412 sayılı CMUK'un 321.maddesi uyarınca BOZULMASINA, aynı yasanın 326/son madde hükmü uyarınca kazanılmış hakkın gözetilmesine, 10.09.2015 tarihinde oybirliğiyle karar verildi.
