@@ -1,0 +1,12 @@
+13. Ceza Dairesi 2014/4164 E. , 2015/13456 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Karşılıksız yararlanma, mühür bozma
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+1- Sanık hakkında mühür bozma suçundan kurulan hükmün temyiz incelemesinde;
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre sanık ... müdafiinin temyiz itirazları yerinde görülmemiş olduğundan reddiyle usul ve kanuna uygun bulunan hükmün tebliğnameye aykırı olarak ONANMASINA,
+2- Sanık hakkında karşılıksız yararlanma suçundan kurulan hükmün temyiz incelemesinde;
+02.07.2012 tarihinde kabul edilip 28344 sayılı Resmi Gazetede yayımlanan ve 05.07.2012 tarihinde yürürlüğe giren 6352 sayılı Yargı Hizmetlerinin Etkinleştirilmesi Amacıyla Bazı Kanunlarda Değişiklik Yapılması Ve Basın Yoluyla İşlenen Suçlara İlişkin Dava Ve Cezaların Ertelenmesi Hakkında Kanunun Geçici 2. maddesinin l. fıkrası uyarınca aynı maddenin 2. fıkrası gereğince, şikayetçi kurumun zararını tazmin etmesi halinde sanık hakkında ceza verilmesine yer olmadığına karar verilmesi gerektiği hususu gözetilerek, sanığın kurumun zararını giderip gidermediği sorularak, gidermediğinin tespiti halinde, öncelikle bilirkişiden normal tarifeye göre (vergiler dahil cezasız) kurum zararının belirlenmesine esas olmak üzere rapor aldırılıp ilgili kurumun 14.02.2013 tarihli belgesine göre sanığın ödediği anlaşılan bedelin bilirkişi tarafından belirlenen zarar miktarına karşılık gelmesi halinde “Ceza Verilmesine Yer Olmadığına” kararı verilmesi ; aksi takdirde “gerektiğinde keşif yapılarak bilirkişi tarafından belirlenecek miktardan peşin ödenen bedel mahsup edildikten sonra bâkiye zararın, duruşmada bizzat sanığa açıklanmak , duruşmaya gelmemesi halinde ise gönderilecek “ihtarname” ye yazılmak suretiyle geriye kalan kurum zararını tazmin etmesi durumunda 6352 sayılı Yasının Geçici 2/2. maddesi gereğince hakkında ceza verilmesine yer olmadığına karar verileceğine” dair bildirimde bulunularak sonucuna göre karar verilmesi gerekirken eksik araştırma ile yazılı şekilde karar verilmesi,
+Bozmayı gerektirmiş, sanık ... müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı tebliğnameye kısmen uygun olarak BOZULMASINA, 10.09.2015 gününde oy birliğiyle karar verildi.
