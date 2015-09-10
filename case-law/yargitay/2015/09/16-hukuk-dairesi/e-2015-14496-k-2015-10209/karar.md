@@ -1,0 +1,5 @@
+16. Hukuk Dairesi 2015/14496 E. , 2015/10209 K.
+
+"İçtihat Metni"MAHKEMESİ : AKYAZI ASLİYE HUKUK MAHKEMESİ
+
+Davacı Orman İdaresi tarafından, öncesinde orman iken 2/B kapsamında orman sınırları dışına çıkarılan ancak hükmen orman sınırları içine alınan taşınmazların 5831 sayılı Kanun'la eklenen 3402 sayılı Kanun'un Ek-4. maddesi uyarınca sehven 2/B kapsamında imiş gibi haklarında tutanak düzenlendiğini öne sürerek, ada-parsel numaraları belirtilen taşınmazların yeniden orman sınırları içine alınması talebiyle dava açıldığı diğer bir anlatımla, mülkiyete yönelik dava bulunduğu anlaşılmakla, 2797 sayılı Yargıtay Kanunu'nun Geçici 14. maddesi ve Yargıtay Birinci Başkanlık Kurulu'nun 2015/8 sayılı iş bölümü kararı uyarınca temyiz inceleme görevinin Yargıtay 20. Hukuk Dairesine ait bulunması nedeniyle görevli Dairenin belirlenmesi bakımından dosyanın, 6644 sayılı Kanunla değişik 2797 sayılı Yargıtay Kanunu'nun 60/2 maddesi uyarınca Hukuk İş Bölümü İnceleme Kurulu'na GÖNDERİLMESİNE, 10.09.2015 gününde oybirliğiyle karar verildi.
