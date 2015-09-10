@@ -1,0 +1,17 @@
+14. Hukuk Dairesi 2015/8566 E. , 2015/8056 K.
+
+"İçtihat Metni"MAHKEMESİ : Kayseri 1. Sulh Hukuk Mahkemesi
+TARİHİ : 06/03/2014
+NUMARASI : 2012/484-2014/268
+
+Davacı vekili tarafından, davalılar aleyhine 24.04.2012 gününde verilen dilekçe ile ortaklığın giderilmesi istenmesi üzerine yapılan duruşma sonunda; davanın kabulüne dair verilen 06.03.2014 günlü hükmün Yargıtayca incelenmesi davalı H.. K.. tarafından istenilmekle süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+_ K A R A R _
+Dava, borçlu ortağın alacaklısı tarafından yapılan icra takibi sonucu alınan yetki belgesine dayanılarak açılan, ortaklığın giderilmesi isteğine ilişkindir.
+Davalılar, davanın reddini savunmuşlardır.
+Mahkemece, davanın kabulü ile satış suretiyle ortaklığın giderilmesine karar verilmiştir.
+Hükmü, davalı H.. K.. temyiz etmiştir.
+1-Yapılan yargılamaya, toplanan delillere ve tüm dosya içeriğine göre davalı H.. K..'ın aşağıdaki bendin kapsamı dışında kalan temyiz itirazları yerinde görülmemiş, reddi gerekmiştir.
+2-Paydaşlığın (ortaklığın) giderilmesi davaları paylı ve elbirliği mülkiyeti hükümlerine tabi mallarda paydaşlar veya ortaklar arasındaki hukuki ilişkiyi sona erdiren, birlikte mülkiyetten ferdi mülkiyete geçmeyi sağlayan iki taraflı, taraflar için benzer sonuçlar doğuran davalardır.
+Mahkemece paydaşlığın (ortaklığın) satış suretiyle giderilmesine karar verilmesi halinde satışın nasıl yapılacağının ve satış bedelinin ne şekilde dağıtılacağının karar yerinde gösterilmesi gerekir. Satış bedelinin, satışına karar verilen taşınmaz paylı mülkiyet hükümlerine konu ise paydaşların tapudaki payları oranında, elbirliği halinde mülkiyet hükümlerine tabi olması halinde mirasçılık belgesindeki payları oranında hem paylı, hem de elbirliği mülkiyet halinin bir arada bulunması halinde ise tapudaki ve mirasçılık belgesindeki paylar nazara alınarak dağıtılmasına karar verilmesi gerekir.Öte yandan, paydaşlığın (ortaklığın) giderilmesi davaları iki taraflı, taraflar için benzer sonuçlar doğuran davalar olup, sonuçta kazanan ve kaybeden taraftan söz edilemeyeceğinden yargılama giderleri ve vekalet ücretinin taraflara payları oranında yükletilmesi gerekir.
+Mahkemece, hem paylı hem de elbirliği mülkiyet halinin bir arada bulunan taşınmazların satış bedelinin tapu kaydındaki ve veraset ilamındaki paylar oranında paydaşlara dağıtılmasına karar verilmesi gerekirken paydaşlara hisseleri oranında dağıtılması, taşınmazların satış bedeli üzerinden alınacak harcın kimlerden hangi oranda alınacağının hüküm sonucunda gösterilmemesi doğru görülmemiş ise de bu hususlar kararın bozulmasını ve yeniden yargılama yapılmasını gerektirmediğinden HUMK'nın 438/7 maddesi gereğince hüküm sonucunun aşağıdaki şekilde düzeltilerek onanmasına karar vermek gerekmiştir.
+SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle davalı H.. K..'ın diğer temyiz itirazlarının reddine, (2) numaralı bentte açıklanan nedenlerle davalının temyiz itirazlarının kabulü ile hüküm sonucunun ikinci bendinde yer alan "taraflara" kelimesinden sonra gelmek üzere "tapu kaydındaki ve veraset ilamındaki" ibaresinin eklenmesine, üçüncü bendinde yer alan "harç alınmasına" sözcüğünden sonra gelmek üzere "harcın tapudaki ve veraset ilamındaki payları oranında paydaşlardan alınmasına" ibaresinin eklenmesi suretiyle düzeltilmesine, hükmün DÜZELTİLMİŞ ve değiştirilmiş bu şekli ile ONANMASINA, peşin yatırılan harcın istek halinde yatırana iadesine, 10.09.2015 tarihinde oybirliği ile karar verildi.
