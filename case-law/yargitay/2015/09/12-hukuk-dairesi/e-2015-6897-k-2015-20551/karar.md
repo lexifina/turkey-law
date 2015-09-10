@@ -1,0 +1,9 @@
+12. Hukuk Dairesi 2015/6897 E. , 2015/20551 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki borçlu tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Alacaklı tarafından çeke dayalı olarak kambiyo senetlerine özgü haczi yolu ile başlatılan icra takibinde borçlunun, takip tarihinden önce İİK'nun 179/b maddesi hükmü gereğince açılan iflasın ertelenmesi davası nedeniyle verilen ihtiyati tedbir kararı gereğince takibin iptali ile hacizlerin kaldırılmasını talep ettiği, mahkemece tedbir kararında yapılacak icra takiplerine ilişkin hüküm bulunmadığı gerekçesiyle şikayetin reddine ve hacizlerin kaldırılmasına karar verildiği görülmektedir.
+... Asliye Ticaret Mahkemesi'nin 2012/1281 Esas sayılı dosyasında borçlu tarafça iflasın ertelenmesi davası açıldığı, bu dosyada mahkemece 19.11.2012 tarihinde; "İİK.nun 206/1. maddesinde yazılı haklar hariç olmak üzere ... tüm icra ve iflas takipleri, haciz, ihtiyati haciz, e-haciz, tedbir, satış ve muhafaza işlemlerinin ihtiyati tedbir yoluyla durdurulmasına" yönelik tedbir kararı verildiği, takibin ise tedbir kararından sonra 19.03.2013 tarihinde başlatıldığı anlaşılmıştır.
+Bu durumda mahkemece ihtiyati tedbir kararı gözetilerek borçlu şirket hakkındaki takibin durudurulmasına karar verilmesi gerekirken, yanılgılı değendirme ile şikayetin reddi isabetsiz olup bozmayı gerektirmiştir.
+SONUÇ : Borçlunun temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 10/09/2015 gününde oybirliğiyle karar verildi.
