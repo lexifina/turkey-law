@@ -1,0 +1,7 @@
+8. Ceza Dairesi 2015/1844 E. , 2015/21337 K.
+
+"İçtihat Metni"MAHKEMESİ : Ağır Ceza Mahkemesi
+SUÇ : Mühürde sahtecilik, resmi belgede sahtecilik, parada sahtecilik, hırsızlık malını bilerek satın alma ve dolandırıcılık
+
+Gereği görüşülüp düşünüldü:
+Sanıklardan şikayetçi olan ve 31.08.2007 günü Ağır Ceza Mahkemesinde talimatla alınan ifadesinde katılma talebinde bulunan ... ile resmi belgede sahtecilik suçundan zarar görme ihtimalleri bulunan ve duruşmadan da haberdar edilmeyen kimlik bilgilerine göre adlarına sahte kimlik ve sürücü belgesi düzenlendiği anlaşılan ..., ..., ...ve ... isimli şahısların yokluklarında verilen hükmün tebliğ edildiğine ilişkin herhangi bir belgeye rastlanmadığından, varsa dosyasına konulması, aksi halde gıyabi hükmün CMK.nun 34/2. madde ve fıkrasında belirtilen başvurabilecek kanun yolu, süresi, mercii ve şekli de belirtilmek suretiyle yöntemine uygun olarak yukarıda yazılı taraflara tebliği sağlanarak, temyiz etmeleri halinde dilekçeleri de eklenip ek tebliğname düzenlendikten sonra iadesi, temyiz etmemeleri halinde ise sanıklar ... ve ... ile diğer sanıklar müdafiilerinin temyizlerine hasren inceleme yapılmak üzere dosyanın, adli emanette bulunan tüm iletişim tespit tutanakları, iletişimin tespitlerine ilişkin tüm mahkeme karar asılları ve iğfal kabiliyetinin değerlendirilmesi bakımından el konulan sahte kimlikler ile birlikte incelenmek üzere dairemize geri gönderilmesi için Yargıtay Cumhuriyet Başsavcılığına (TEVDİİNE), 10.09.2015 gününde oybirliğiyle karar verildi.
