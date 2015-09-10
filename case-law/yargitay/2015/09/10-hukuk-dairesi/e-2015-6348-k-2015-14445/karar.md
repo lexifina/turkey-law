@@ -1,0 +1,12 @@
+10. Hukuk Dairesi 2015/6348 E. , 2015/14445 K.
+
+"İçtihat Metni"Mahkemesi : İş Mahkemesi
+
+Dava, yurtdışında Türk vatandaşlığında geçen borçlanmaya esas süreleri talep tarihinde Türk vatandaşı olma şartı aranmaksızın 3201 sayılı Kanun kapsamında borçlanabileceğinin tespiti istemine ilişkindir.
+Mahkemece, ilamında belirtildiği şekilde davanın kabulüne karar verilmiştir.
+Hükmün, davalı Kurum vekili tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi tarafından düzenlenen raporla dosyadaki kâğıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+6100 sayılı Hukuk Muhakemeleri Kanununun 297’nci maddesindeki; “...taleplerden her biri hakkında verilen hükümle, taraflara yüklenen borç ve tanınan hakların, sıra numarası altında; açık, şüphe ve tereddüt uyandırmayacak şekilde gösterilmesi gereklidir” düzenlemesi uyarınca; hükümlerin çelişkiden uzak ve infaza elverişli olması, gerçeğe ve hukuka uygun bir karar verilmesi gerekir.
+Dairemizin istikrar kazanmış uygulama ve içtihatları ile 403 sayılı Türk Vatandaşlığı Kanununun 20 ve 29'uncu maddeleri gereğince, Türk vatandaşlığından izinle çıkan ve borçlanma başvurusunda bulunduğu tarihte Türk vatandaşı olmayan kişilerin 3201 sayılı Kanun kapsamındaki borçlanma istemlerinin, talep tarihinde Türk vatandaşı olma şartı aranmaksızın kabul edilmesi gerekmekte olup, bu açıdan Mahkeme gerekçesi yerindedir. Ancak bu kişilerin, yurt dışında geçirdiği sürelerin Türk vatandaşlığından izinle çıkmadan önceki dönemini borçlanabilecekleri nazara alınmaksızın hükmün infazında tereddüte neden olacak ve tüm yurtdışı çalışmalarını içerecek şekilde hüküm kurulması, usul ve yasaya aykırı olup, bozma nedenidir.
+Ne var ki; bu hususun düzeltilmesi yeniden yargılama yapılmasını gerektirmediğinden hüküm bozulmamalı, 6217 sayılı Kanunun 30'uncu maddesi ile 6100 sayılı Hukuk Muhakemeleri Kanunu'na eklenen Geçici 3'üncü madde atfıyla uygulanmakta olan 1086 sayılı Hukuk Muhakemeleri Kanununun 438'inci maddesi gereğince düzeltilerek onanmalıdır.
+
+SONUÇ: Hüküm fıkrasının birinci bendinde yeralan “3201 sayılı Yasa kapsamındaki yurt dışı sürelerini”ibaresi silinerek yerine “yurtdışında Türk vatandaşlığında geçen borçlanmaya esas süreleri talep tarihinde Türk vatandaşı olma şartı aranmaksızın 3201 sayılı Kanun kapsamında” ibaresinin yazılmasına ve hükmün bu şekliyle DÜZELTİLEREK ONANMASINA, 10.09.2015 gününde oybirliğiyle karar verildi.
