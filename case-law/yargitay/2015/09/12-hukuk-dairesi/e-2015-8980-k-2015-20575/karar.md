@@ -1,0 +1,10 @@
+12. Hukuk Dairesi 2015/8980 E. , 2015/20575 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi (İcra Hukuk)
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki borçlu tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+Alacaklı tarafından, borçlu hakkında genel haciz yolu ile başlatılan takipte borçlu tarafından, 7 örnek ödeme emri tebligatının usulüne uygun yapılmadığı şikayeti ile icra mahkemesine başvurduğu, mahkemece ödeme emri tebliğ işleminin Tebligat Kanunu'nun 21/2. maddesine göre usulüne uygun olduğu gerekçesi ile şikayetin reddine karar verildiği görülmüştür.
+Somut olayda borçluya ödeme emri tebliğ işleminin “Tebligat Kanunu'nun 21. maddesi ve Nizamnamenin 28. maddesi gereği komşu ...'ten soruldu. İmzasız beyanına göre () işte () çarşıda (..) diğer kapalı gittiği bu nedenle tebliğ evrakı mahalle muhtarı ... 'a tebliğ edildi. Muhatabın kapısına 2 nolu örnek haber kağıdı yapıştırılıp muhataba haber vermek üzere komşusuna haber verildi” şerhiyle 12.09.2014 tarihinde Tebligat Kanunu'nun 21/1. maddesine göre yapıldığı, icra dosyası kapsamından Tebligat Kanunu'nun 21/2. maddesi koşullarının oluşmadığı görülmektedir.
+Hukuk Genel Kurulunun 07.04.1982 tarih 1979/10-1377 Esas -1982/337 Karar sayılı kararı gereğince, tebliğ belgesindeki kayıtların aksi her türlü delille kanıtlanabilir.
+O halde mahkemece, borçlunun delilleri sorularak, Tebligat Kanunu'nun 21/1. maddesi'nde belirtilen koşulların oluşup oluşmadığı ve borçlunun ... Köyü .../...'da ikamet edip etmediği araştırılarak, oluşacak sonuca göre bir karar verilmesi gerekirken, yazılı şekilde hüküm tesisi isabetsizdir.
+SONUÇ : Borçlunun temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 10.09.2015 gününde oybirliğiyle karar verildi.
