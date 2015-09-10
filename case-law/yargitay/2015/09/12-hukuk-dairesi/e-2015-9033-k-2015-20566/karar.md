@@ -1,0 +1,10 @@
+12. Hukuk Dairesi 2015/9033 E. , 2015/20566 K.
+
+"İçtihat Metni"MAHKEMESİ : İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki borçlular tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+Adi ortaklığın tüzel kişiliği olmadığından aktif ve pasif dava ehliyeti yoktur. Bu nedenledir ki, takibin veya davanın bütün ortaklara karşı açılması zorunludur.
+Somut olayda, alacaklı tarafından borçlu “..." (adi ortaklık) hakkında genel haciz yolu ile ilamsız takibe başlandığı, örnek 7 no'lu ödeme emrinin, “..." (adi ortaklık) adına tebliğ edildiği anlaşılmaktadır.
+Takipte, adi ortaklık adına tek bir ödeme emri çıkarılmış olup, adi ortaklığı oluşturan ortaklar adına ayrı ayrı çıkarılmış ve tebliğ edilmiş bir ödeme emri yoktur. 6098 Sayılı Türk Borçlar Kanunu'nun 620.maddesine göre (mülga 818 Sayılı BK'nun 520. maddesi) adi ortaklığın tüzel kişiliği bulunmadığından taraf ehliyeti de yoktur. Bu nedenle, icra takibinde adi ortakların ayrı ayrı gösterilmesi ve ayrı ayrı ödeme emri tebliği gerekmekte olup, taraf ehliyeti olmayan adi ortaklık adına tek bir ödeme emri tebliğe çıkarılarak takip yapılması usulsüzdür. Yasanın emredici kuralından kaynaklanan bu husus hakkında şikayetçinin İİK'nun 16/2.maddesi gereğince süresiz şikayet hakkı vardır. Öte yandan, taraf ehliyeti kamu düzeninden olup, mahkemece de, kendiliğinden gözönüne alınmalıdır.
+O halde, adi ortaklık adına çıkarılan ödeme emrinin ve takibin geçerliliği bulunmadığından mahkemece takibin iptaline karar verilmesi gerekirken yazılı şekilde hüküm tesisi isabetsizdir.
+SONUÇ : Borçluların temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 10.09.2015 gününde oybirliğiyle karar verildi.
