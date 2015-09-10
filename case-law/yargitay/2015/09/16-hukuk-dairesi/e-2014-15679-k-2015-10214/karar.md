@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2014/15679 E. , 2015/10214 K.
+
+"İçtihat Metni"MAHKEMESİ : BALIKESİR KADASTRO MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında ....Köyü çalışma alanında bulunan 1145 parsel sayılı 6.161,58 metrekare yüzölçümündeki taşınmaz tespit dışı bırakılan yerlerin kadastrosu kapsamında Hazine adına tespit edilmiş, Asliye Hukuk Mahkemesinde dava konusu olduğundan söz edilerek davalı hale getirilmiştir. Davacı ..... tarafından davalı Hazine ve Köy Tüzel Kişiliği aleyhine Asliye Hukuk Mahkemesinde açılan tescil davası davaya konu olan parsel hakkında tutanak düzenlenmiş olması nedeniyle görevsizlik kararı verilerek Kadastro Mahkemesine aktarılmıştır. Kadastro Mahkemesinde çekişmeli parsel tutanağı ile dava dosyaları birleştirilerek yapılan yargılama sonunda davanın kabulü ile dava konusu 1145 parsel sayılı taşınmazın kadastro tespitinin iptali ile davacı adına tapuya kayıt ve tesciline karar verilmiş; hüküm, davalı Hazine vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, 10.09.2015 gününde oybirliği ile karar verildi.
