@@ -1,0 +1,16 @@
+10. Hukuk Dairesi 2015/6721 E. , 2015/14629 K.
+
+"İçtihat Metni"Mahkemesi : İş Mahkemesi
+
+Dava, yurtdışında Türk vatandaşlığında geçen borçlanmaya esas süreleri talep tarihinde Türk vatandaşı olma şartı aranmaksızın 3201 sayılı Kanuna göre borçlanma hakkı bulunduğunun tespiti istemine ilişkindir.
+Mahkemece, ilamında belirtildiği şekilde, davanın kabulüne karar verilmiştir.
+Hükmün, davalı Kurum vekili tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi tarafından düzenlenen raporla dosyadaki kâğıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+1-Dosyadaki yazılara, toplanan delillere ve hükmün dayandığı gerektirici sebeplere göre, sair temyiz itirazlarının reddi gerekir.
+2-Türkiye’de tescili bulunmayan davacı, dava dilekçesinde yurtdışında Türk vatandaşlığında geçen borçlanmaya esas süreleri talep tarihinde Türk vatandaşı olma şartı aranmaksızın 3201 sayılı Kanuna göre 5510 sayılı Kanunun 4/1-a maddesi kapsamında borçlanma hakkı bulunduğunun, ... sigortasına giriş tarihinin Türkiye’de sigortalılık başlangıç tarihi olarak kabul edilmesi gerektiğinin, yaşlılık aylığına hak kazandığının ve ödenmeyen aylıkların yasal faizi ile ödenmesi gerektiğinin tespitini istemiş, yargılama aşamasında istemini yurtdışında Türk vatandaşlığında geçen borçlanmaya esas süreleri talep tarihinde Türk vatandaşı olma şartı aranmaksızın 3201 sayılı Kanuna göre borçlanma hakkı bulunduğunun tespiti olarak daraltmış ve mahkemece, daraltılan talebe göre kabul hükmü kurulduğu anlaşılmıştır.
+Hukuk Muhakemeleri Kanununun 326'ncı maddesinde belirtildiği üzere, vekâlet ücreti de dâhil yargılama giderlerinin davada haksız çıkan, yani aleyhe hüküm verilen tarafa yükletileceği ve davacının yargılama aşamasında istemini daralttığı kısmının hüküm altına alınmasından dolayı davalı Kurum lehine vekalet ücreti ve kısmen kabule göre yargılama giderine hükmedilmesinin yasal bir zorunluluk olduğu gözetilmeksizin, buna ilişkin karar verilmemiş olması, usul ve yasaya aykırı olup, bozma nedenidir.
+
+Ne var ki; bu hususların düzeltilmesi, yeniden yargılamayı gerektirmediğinden, hüküm bozulmamalı, (6100 sayılı Hukuk Muhakemeleri Kanununun Geçici 3. maddesinde yer alan, 1086 sayılı Yasanın temyize ilişkin hükümlerinin uygulanmasının gerektiğine ilişkin düzenleme uyarınca) Hukuk Usulü Muhakemeleri Kanununun 438. maddesi uyarınca düzeltilerek onanmalıdır.
+SONUÇ: Yukarıda açıklanan nedenlerle;
+1-Hüküm fıkrasının (1) numaralı paragrafında yer alan “Davanın Kabulü ile” sözcüklerinin silinerek, yerine, “Daraltılan isteme göre davanın kabulü ile,” sözcüklerinin yazılmasına,
+2-Hüküm fıkrasının (3) numaralı paragrafının sonuna, “Davalı Kurum kendini vekille temsil ettirdiğinden karar tarihinde yürürlükte bulunan A.A.Ü.T. gereği taktiren 1.500,00 TL vekalet ücretinin davacıdan alınarak, davalıya verilmesine,” cümlesinin eklenmesine,
+3-Hüküm fıkrasının (2) numaralı bendinin silinerek, yerine, “Davacı tarafından yapılan 3 davetiye ve 2 müzekkere gideri olmak üzere toplam 31,70 TL yargılama giderinin 15,85 TL’sinin davalıdan alınarak davacıya verilmesine,” cümlesinin yazılmasına ve hükmün bu şekliyle DÜZELTİLEREK ONANMASINA, 10.09.2015 gününde oybirliğiyle karar verildi.
