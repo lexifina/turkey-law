@@ -1,0 +1,36 @@
+9. Hukuk Dairesi 2015/17745 E. , 2015/25607 K.
+
+"İçtihat Metni"MAHKEMESİ : İŞ MAHKEMESİ
+DAVA : Davacı, kıdem tazminatı, ihbar tazminatı ile yıllık izin ücreti alacaklarının ödetilmesine karar verilmesini istemiştir.
+Yerel mahkemece, davanın görevsizliğine karar verilmiştir.
+Hüküm duruşmalı olarak süresi içinde davacı avukatı tarafından temyiz edilmiş ise de; işin mahiyeti itibarıyla duruşma isteminin reddine, incelemenin evrak üzerinde yapılmasına karar verilmiş olmakla dava dosyası için ... tarafından düzenlenen rapor dinlendikten sonra dosya incelendi, gereği konuşulup düşünüldü:
+
+Y A R G I T A Y K A R A R I
+A) Davacı İsteminin Özeti:
+Davacı vekili dava dilekçesinde; davacının davalı klüpte antrenör olarak 01/06/2000 tarihinde çalışmaya başladığını, sözleşmenin her yıl yenilerek 2009 yılına kadar uzatıldığını, sözleşme bitiminden 5 ay önce müvekkilinin açığa alındığını ve 30 Haziran 2009 tarihinde de haksız olarak iş akdinin feshedildiğini iddia ederek, kıdem, ihbar ve yıllık izin ücreti alacaklarının davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
+B) Davalı Cevabının Özeti:
+Davalı vekili cevap dilekçesinde; taraflar arasındaki Tip Sözleşmenin 2. sayfasında açıkça, uyuşmazlıkların basketbol federasyonu hukuk kurulunca incelenerek yönetim kurulunca çözümlenmesinin düzenlendiğini, öncelikle buraya müracaat edilmesinin dava şartı olduğunu, görevli mahkemenin asliye hukuk mahkemesi olduğunu, iş sözleşmenin belirli süreli olduğu, bu sebeple ihbar tazminatı hakkının da bulunmadığını, kıdem tazminatı hakkının da bulunmadığını, yıllık izinlerin kullandırıldığını, zaman aşımı itirazının bulunduğunu savunarak davanın reddini talep etmiştir.
+C) Yerel Mahkeme Kararının Özeti:
+Mahkemece, davacının yaptığı işin niteliği itibariyle sporcu kavramı ve kapsamı içinde olduğu, 1475 sayılı İş Kanunun 5. maddesi uyarınca sporcuların, haklarında iş kanunu uygulanmayan istisnalar içinde sayıldığı, bu nedenle uyuşmazlıkta asliye hukuk mahkemesinin görevli olduğu gerekçesiyle görevsizlik kararı verilmiştir.
+D) Temyiz:
+Kararı davacı vekili temyiz etmiştir.
+E) Gerekçe:
+Uyuşmazlık, taraflar arasındaki ilişkinin İş Kanunu kapsamında değerlendirilip değerlendirilemeyeceği ve bu bağlamda iş mahkemesinin görevi noktasında toplanmaktadır.
+4857 sayılı İş Kanununun 1 inci maddesinin ikinci fıkrası gereğince, 4 üncü maddedeki istisnalar dışında kalan bütün işyerlerine, işverenler ile işveren vekillerine ve işçilerine, çalışma konularına bakılmaksızın bu Kanunun uygulanacağı belirtilmiştir.
+İş Mahkemelerinin bulunmadığı yerlerde iş davalarına bakmak üzere bir asliye hukuk mahkemesi görevlendirilir. İş davalarına bakmakla görevli asliye hukuk mahkemesine açılan dava "iş mahkemesi sıfatıyla" açılmamış ise, mahkeme görevsizlik kararı veremez. Bu durumda asliye hukuk mahkemesi tarafından, verilecek bir ara kararı ile davaya "iş mahkemesi sıfatıyla " bakmaya devam olunur.
+Davanın, İş Kanunu kapsamı dışında kalması halinde, dava dilekçesinin görev nedeniyle reddi ve dosyanın görevli hukuk mahkemesine gönderilmesine karar verilmesi gerekir. Davanın esastan reddi usule aykırıdır.
+5521 sayılı İş Mahkemeleri Kanununun 1 inci maddesi uyarınca, İş Kanununa göre işçi sayılan kimselerle işveren veya işveren vekilleri arasında, iş akdinden veya İş Kanununa dayanan her türlü hak iddialarından doğan hukuk uyuşmazlıklarının çözüm yeri iş mahkemeleridir.
+4857 sayılı İş Kanununun 4 üncü maddesinin birinci fıkrasının (g) bendi uyarınca, “sporcular” hakkında bu kanun hükümleri uygulanmaz.
+Sporcular, kulüplerinin (işverenlerinin) gösterdiği yerlerde tespit edilmiş çalışma saatlerine tâbi olarak ve işverenin emir ve gözetimi altında antrenman ve müsabakalar yaptıkları ve karşılığında önceden kararlaştırılmış bir ücret aldıklarına göre, kulüpleri ile bağları iş sözleşmesine dayanmaktadır. Faaliyetin sporla ilgili oluşu sporcu ile kulüp arasındaki bağın iş ilişkisi sayılmasına engel oluşturmaz.
+Federasyon ile kulüp, federasyon ile hakem, sporcu, teknik direktör, antrenör, idareci ve benzeri spor elemanları ile kulüpler arasında çıkan uyuşmazlıklar için federasyonun kendi özel yasalarında veya hukuk talimatlarında özel kurullar ve tahkim şartı benimsenmiştir. Bu nedenle sporcu, antrenör gibi kimselerin işverenleri olan kulüplerle ilgili uyuşmazlıklarda öncelikle bağlı olduğu federasyonun kurullarına başvurması gerekmektedir.
+Spor, kişisel veya toplu oyunlar biçimde yapılan genellikle yarışmaya yol açan bir takım kurallara göre uygulanan beden hareketlerinin tümü olarak tanımlanabilir. Buna göre sporcu, sporla uğraşan, aktif olarak içinde yer alan, yarışan, maç yapan kişidir.
+Antrenör, sahip olduğu bilgiyi bilim ışığında sporcunun başarısı için kullanan, bu bilgileri spor becerileri ve stratejisi ile birleştiren kişidir.
+Teknik direktör ise eğitim sonucu aldığı teknik bilgileri sporcunun ve doğal olarak çalıştırdığı takımın başarısı için ortaya koyan, bu bilgileri strateji ve eğitici kimliğini kullanarak spor becerileriyle birleştiren ve bunları antrenör ve yardımcıları aracılığı ile uygulatan, eğiten, bu anlamda direktif veren kişidir.
+Yargıtay İçtihadı Birleştirme Genel Kurulu’nun 23.05.1960 gün, 11-10 sayılı ve 10.05.1974 gün, 3-44 sayılı kararları uyarınca, özellikle iş hukukunda istisnaî hükmün genişletilerek değil, dar yorumlanması gerekir. İşçiler yararına düzenlenen hükümlerin, işçiler yararına yorumlanması asıldır.
+Yukarıdaki tanımlar ve içtihadı birleştirme kararları ışığında, sporla doğrudan uğraşan sporcunun İş Kanunu kapsamında kalmadığı açıktır.
+Ancak, doğrudan aktif spor yapmayan, sporcuyu aktif spor yapması için hazırlayan antrenör ile aktif görevi daha çok direktif vermek olan ve takımı başarıya ulaştırma görevi de bulunan teknik direktörün sporcu sayılmaması ve İş Kanunu kapsamında bir işçi olarak kabul edilmesi gerekir. Bu nedenle antrenör veya teknik direktör ile kulüpleri işveren arasındaki iş sözleşmesinden kaynaklanan uyuşmazlıklarının iş mahkemesinde görülmesi gerekir.
+İş güvencesine yönelik hükümler dışında, İş Kanununda işçilik alacakları ile ilgili olarak tahkim yoluna gidilmesine yönelik bir düzenleme olmadığından, antrenör veya teknik direktör ile işveren arasındaki uyuşmazlıkların çözümü için, bu kişilerin bağlı bulundukları federasyonun yönetmelik veya genelgelerinde özel hukuk veya tahkim kurulunun öngörülmesi iş mahkemesinin görevini ortadan kaldırmaz.
+Gerek özel hakem, gerekse genel mahkemelerde görülen sporcu ile kulübü arasındaki alacaklara ilişkin uyuşmazlıklarda, 4857 sayılı Kanun hükümlerinin uygulanması olanağı bulunmamaktadır. Ancak antrenör, teknik direktör, idareci, masör ve benzeri elemanlar ile kulüpleri arasında çıkan uyuşmazlıklarda, özel yasal düzenlemeler dışında İş Kanunu hükümlerinin uygulanmasına engel bir durum bulunmamaktadır.
+Somut olayda; davacının antrenör olduğu tartışma konusu olmayıp, yukarıda açıklanan yasal düzenlemeler karşısında davacının sporcu olmadığı anlaşıldığından İş Mahkemesinin görevli olup, mahkemece işin esasına girilmesi gerekirken hatalı değerlendirme ile görevsizlik kararı verilmesi bozmayı gerektirmiştir.
+F) Sonuç:
+Temyiz olunan kararın, yukarıda yazılı sebepten dolayı BOZULMASINA, peşin alınan temyiz harcının istek halinde ilgiliye iadesine 14.09.2015 tarihinde oybirliğiyle karar verildi.
