@@ -1,0 +1,8 @@
+1. Ceza Dairesi 2015/1858 E. , 2015/4506 K.
+
+"İçtihat Metni"MAHKEMESİ : Ağır Ceza Mahkemesi
+SUÇ : Beden bakımından kendisini savunamayacak durumda bulunan çocuğunu öldürme
+
+Toplanan deliller karar yerinde incelenip, sanık ..’ün yeni doğurduğu kız çocuğunu nitelikli kasten öldürme suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suç niteliği tayin, takdire ilişen cezayı azaltıcı sebebin niteliği takdir kılınmış, savunmaları değerlendirilip inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre verilen hükümde düzeltme nedeni dışında bir isabetsizlik görülmediğinden, sanık müdafiinin nedene dayanmayan ve yerinde görülmeyen temyiz itirazlarının reddiyle,
+Türkiye Cumhuriyeti Anayasası'nın 90. maddesinin son fıkrası ve Avrupa İnsan Hakları Sözleşmesinin 6/3-c maddesi uyarınca, 5271 sayılı CMK'nun 150, 234 ve 239. maddeleri ile 5320 sayılı Kanunun 13. maddesine dayanılarak hazırlanan Ceza Muhakemesi Kanunu gereğince Müdafii ve Vekillerin Görevlendirilmeleri ile Yapılacak Ödemelerin Usul ve Esaslarına İlişkin Yönetmeliğin 8. maddesi kapsamında baro tarafından görevlendirilen zorunlu müdafii ücretinin alınmasına hükmedilemeyeceği gözetilmeksizin, yazılı biçimde sanıktan tahsiline karar verilmesi, kanuna aykırı ise de bu husus yeniden yargılama yapılmasını gerektirmediğinden CMUK’nun 322. maddesindeki yetkiye dayanılarak;
+Yargılama giderlerinin yer aldığı hüküm fıkrasından zorunlu müdafii ücretinin çıkartılmasına ve "1.195,48 TL" olan yargılama giderleri toplamının "435,48 TL" olarak değiştirilmesine karar verilmek suretiyle DÜZELTİLEN, hükmün kısmen tebliğnamedeki düşünce gibi ONANMASINA, 14/09/2015 gününde oybirliği ile karar verildi.
