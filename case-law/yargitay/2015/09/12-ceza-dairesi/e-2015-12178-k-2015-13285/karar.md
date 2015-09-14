@@ -1,0 +1,12 @@
+12. Ceza Dairesi 2015/12178 E. , 2015/13285 K.
+
+"İçtihat Metni"Tebliğname No : 12 - 2014/356115
+Mahkemesi : Adana 2. Ağır Ceza Mahkemesi
+Tarihi : 18/07/2014
+Numarası : 2014/20 - 2014/284
+
+Davacının tazminat talebinin kısmen kabulüne ilişkin hüküm, davalı vekili ve davacı vekilleri tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Nesnel bir ölçüt olmamakla birlikte, davacının sosyal ve ekonomik durumu, üzerine atılı suçun niteliği, tutuklanmasına neden olan olayın cereyan tarzı, tutuklu kaldığı süre ve benzeri hususlar ile tazminat davasının kesinleşeceği tarihe kadar yasal faizi ile birlikte elde edeceği parasal değer dikkate alınıp değerlendirildiğinde, hükmedilen manevi tazminatın hak ve nasafet ilkelerine uygun makul bir miktar olduğunun anlaşılması nedeniyle tebliğnamedeki (2) nolu bozma düşüncesine iştirak edilmemiştir.
+Bozma ilamına uyularak yapılan incelemeye, toplanıp karar yerinde gösterilen delillere, incelenen dosya kapsamına göre, davacı vekillerinin tüm, davalı vekilinin sair temyiz itirazlarının reddine, ancak;
+29/05/1957 tarih ve 4-16 sayılı Yargıtay İçtihadı Birleştirme Kararında da belirtildiği üzere, vekalet ücreti, yargılama giderleri kapsamında olup bu hakkın asıl davadan bağımsız olarak dava konusu yapılamayacağı ancak ait olduğu davada hüküm altına alınması gereken ve ilgili davada temyizen incelenebilecek haklardan olduğundan, ceza davasında ödenmeyen vekalet ücretinin, maddi tazminat kapsamında ayrıca dava konusu edilemeyeceği anlaşılmakla birlikte, tazminat talebinin dayanağı olan ceza dava dosyasında, beraatine hükmedilen davacının kendisini vekil ile temsil ettirmiş olması nedeniyle, beraat hükmünün verildiği tarihte yürürlükte olan Avukatlık Asgari Ücret Tarifesi üzerinden lehine ''2.000'' TL maktu vekalet ücretine hükmedildiği gözetilmeden, aynı miktarın mükerrer olacak şekilde maddi tazminat kapsamında hüküm altına alınması suretiyle, davacı yararına fazla maddi tazminata hükmedilmesi,
+İsabetsiz olup, davalı vekilinin temyiz itirazları bu nedenle yerinde görüldüğünden hükmün 5320 sayılı Kanunun 8/1. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince BOZULMASINA, ancak yeniden yargılama yapmayı gerektirmeyen bu hususun aynı Kanunun 322. maddesine göre düzeltilmesi mümkün bulunduğundan, hüküm fıkrasının birinci bendinde davacı lehine hükmolunan maddi tazminat miktarının ''4.607,63'' TL'ye indirilmesi suretiyle sair yönleri usul ve kanuna uygun olan hükmün DÜZELTİLEREK ONANMASINA, 14.09.2015 tarihinde oybirliğiyle karar verildi.
