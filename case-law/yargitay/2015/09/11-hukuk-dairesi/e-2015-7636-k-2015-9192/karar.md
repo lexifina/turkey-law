@@ -1,0 +1,13 @@
+11. Hukuk Dairesi 2015/7636 E. , 2015/9192 K.
+
+"İçtihat Metni"MAHKEMESİ : BAKIRKÖY 1. FİKRİ VE SINAÎ HAKLAR HUKUK MAHKEMESİ
+TARİHİ : 30/09/2014
+NUMARASI : 2014/121-2014/165
+
+Taraflar arasında görülen davada Bakırköy 1. Fikri ve Sınaî Haklar Hukuk Mahkemesi’nce bozmaya uyularak verilen 30/09/2014 tarih ve 2014/121-2014/165 sayılı kararın Yargıtayca incelenmesi davacı vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla bazı noksanlıkların ikmali için dosya mahalline gönderilmişti. Bu noksanlıkların giderilerek dosyanın gönderildiği anlaşılmakla, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, davalı şirketin belge kullanma sözleşmesi bulunmaksızın müvekkiline ait TSE markasını yangın söndürme tüpü ürünlerinde ve reklâmlarında kullandığını ileri sürerek marka hakkına tecavüzün önlenmesini, 5.000 TL maddi, 25.000 TL manevi tazminatın tahsilini talep ve dava etmiştir.
+Davalı, şirketin TSE Hizmete Yeterlilik Belgesine sahip olduğunu, bu doğrultuda yangın söndürme cihazı dolum hizmeti verdiğini, dava konusu tüplerin kendileri tarafından imal edilmediğini, davalı şirketin değil dolum hizmeti verdikleri müşterilerin bu logoyu tüpler üzerinde kullandığını savunarak davanın reddini istemiştir.
+Mahkemece, iddia, savunma, uyulan bozma ilamı ve tüm dosya kapsamına göre; davalının yangın tüpü dolumu yaptığı, verilen yetki kapsamında kendi cihazları üzerinde dolum yaparken herhangi bir TSE ibaresi kullanmadığı, TSE markasının dolum için gelen tüplerde bulunduğu gerekçesiyle davanın reddine karar verilmiştir.
+Kararı, davacı vekili temyiz etmiştir.
+Dava, marka hakkına tecavüzün önlenmesi, maddi ve manevi tazminatın tahsili istemine ilişkindir. Mahkemece, davanın reddine karar verilmişse de, delil tespiti dosyasında çekilen fotoğraflarda TSE markası ile damgalı tüpler üzerinde davalının ticaret ünvanını gösteren etiketlerin bulunduğu görülmektedir. Bu durumda davacıya ait TSE markasını taşıyan tüplerin davalı tarafça piyasaya sürüldüğü, uyuşmazlıkta 556 sayılı KHK'nın 61. maddesindeki şartların oluştuğu ve davalı eyleminin davacının marka hakkına tecavüz teşkil ettiği sabit olup yanılgılı değerlendirme ile yazılı şekilde davanın reddine karar verilmesi doğru olmamış, bozmayı gerektirmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarının kabulü ile kararın davacı yararına BOZULMASINA, ödediği temyiz peşin harcın isteği halinde temyiz edene iadesine, 14/09/2015 tarihinde oybirliğiyle karar verildi.
