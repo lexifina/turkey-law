@@ -1,0 +1,8 @@
+1. Ceza Dairesi 2015/3829 E. , 2015/4477 K.
+
+"İçtihat Metni"(KANUN YARARINA BOZMA İSTEMİ)
+Kasten yaralama suçundan sanıklar ... hakkında yapılan yargılama sonunda mahkemenin görevsizliğine, sanık ...'ın eyleminin kasten öldürmeye teşebbüs suçunu oluşturacağı kanaatiyle 5237 sayılı Türk Ceza Kanunu'nun 81/1 ve 35. maddeleri uyarınca yargılanabilmesi için dosyanın görevli ve yetkili .. Nöbetçi Ağır Ceza Mahkemesine gönderilmesine dair ...Asliye Ceza Mahkemesinin 26.03.2015 tarihli, esas 2014/427, karar 2015/285 sayılı görevsizlik kararı üzerine dosyanın gönderildiği ..Ağır Ceza Mahkemesi tarafından da 11.05.2015 tarihli, esas 2015/196, karar 2015/144 sayılı kararı ile sanık ....'ın eyleminin silahla kasten yaralama suçunu oluşturduğu gerekçesiyle karşı görevsizlik kararı verildiği; ...Asliye Ceza Mahkemesinin görevsizlik kararının yerinde olmadığı ve kaldırılması gerektiği yönünde düzenlenen Yargıtay Cumhuriyet Başsavcılığının tebliğnamesine bağlı olarak dosyanın Dairemize gönderildiği anlaşılmakla, dosya incelenerek gereği düşünüldü;
+
+TÜRK MİLLETİ ADINA
+
+Yargıtay Cumhuriyet Başsavcılığının isteminin kapsamına, Yargıtay Kanunu’nun 6545 sayılı Kanun'un 31. maddesiyle değişik 14. maddesine ve Yargıtay Büyük Genel Kurulu'nun 19.01.2015 gün ve 2015/8 sayılı kararına göre; adli yargı içerisindeki mahkemeler arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi hususunda inceleme yapma görevi Yargıtay 5. Ceza Dairesine ait olduğundan Dairemizin GÖREVSİZLİĞİNE, dosyanın Yargıtay 5.Ceza Dairesine GÖNDERİLMESİNE, 14/09/2015 gününde oybirliğiyle karar verildi.
