@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2015/11648 E. , 2015/10324 K.
+
+"İçtihat Metni"MAHKEMESİ : BATMAN KADASTRO MAHKEMESİ
+
+Taraflar arasında görülmekte olan kadastro tespitine itiraz davasının yargılaması sırasında, ara kararı ile verilen ihtiyati tedbir talebinin reddine ilişkin kararın Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Yargılama sırasında davalı ..... vekilinin dava konusu taşınmazların mülkiyet durumu kesinleşene kadar 3.kişilere kiralanması, satılması ve devir ve temliki üzerine ihtiyati tedbir konulması talebi hakkında mahkemece 26.05.2015 tarih ve 2012/21 Esas sayılı ara karar ile ihtiyati tedbir talep eden idarenin davanın bulunduğu aşamada davanın esası bakımından haklılığını yaklaşık olarak ispat edemediği kabul edilerek ihtiyati tedbir talebinin reddine karar verilmiş; ihtiyati tedbir talebinin reddi kararı davalı ..... vekili tarafından temyiz edilmiştir.
+6100 sayılı HMK'nın geçici 3. maddesi uyarınca yürürlükte bulunan 1086 sayılı 427. maddesi ve Yargıtay İçtihadı Birleştirme Hukuk Genel Kurulu'nun 21.02.2014 tarih ve 2013/1 Esas, 2014/1 Karar sayılı kararı uyarınca; nihai karar niteliğinde bulunmayan ihtiyati tedbir taleplerine ilişkin kararların temyizen inceleme olanağı bulunmamaktadır. Davacı vekilinin temyiz inceleme isteğinin bu nedenlerle REDDİNE, 14.09.2015 gününde oybirliğiyle karar verildi.
