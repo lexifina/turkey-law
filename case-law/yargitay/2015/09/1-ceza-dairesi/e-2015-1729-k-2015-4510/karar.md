@@ -1,0 +1,8 @@
+1. Ceza Dairesi 2015/1729 E. , 2015/4510 K.
+
+"İçtihat Metni"MAHKEMESİ : Ağır Ceza Mahkemesi
+SUÇ : Kardeşini öldürme
+
+Toplanan deliller karar yerinde incelenip, sanık ..’un kardeşi maktul ..'ü nitelikli kasten öldürme suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suç niteliği tayin, tahrike ve takdire ilişen cezayı azaltıcı sebeplerin nitelik ve derecesi takdir kılınmış, savunmaları inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre verilen hükümde düzeltme nedeni dışında bir isabetsizlik görülmediğinden, sanık müdafiinin 5237 sayılı TCK'nun 32/2. maddesinin uygulanması gerektiğine yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle,
+Türkiye Cumhuriyeti Anayasası'nın 90. maddesinin son fıkrası ve Avrupa İnsan Hakları Sözleşmesinin 6/3-c maddesi uyarınca, 5271 sayılı CMK'nun 150, 234 ve 239. maddeleri ile 5320 sayılı Kanunun 13. maddesine dayanılarak hazırlanan Ceza Muhakemesi Kanunu gereğince Müdafii ve Vekillerin Görevlendirilmeleri ile Yapılacak Ödemelerin Usul ve Esaslarına İlişkin Yönetmeliğin 8. maddesi kapsamında baro tarafından görevlendirilen zorunlu müdafii ücretinin alınmasına hükmedilemeyeceği gözetilmeksizin, yazılı biçimde sanıktan tahsiline karar verilmesi kanuna aykırı ise de bu husus yeniden yargılama yapılmasını gerektirmediğinden CMUK’nun 322. maddesindeki yetkiye dayanılarak;
+Yargılama giderlerinin yer aldığı hüküm fıkrasından zorunlu müdafii ücretinin çıkartılmasına, ve "396.TL" olan yargılama giderleri toplamının "32.TL" olarak değiştirilmesine karar verilmek suretiyle DÜZELTİLEN hükmün tebliğnamedeki düşünce gibi ONANMASINA, 14/09/2015 gününde oybirliği ile karar verildi.
