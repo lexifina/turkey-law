@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2015/8480 E. , 2015/14134 K.
+
+"İçtihat Metni"Tebliğname No : 5 - 2015/217474
+
+5607 sayılı Kanuna muhalefet suçundan sanık H.. B.. ve suç ortaklarının yapılan yargılanmaları sırasında; Elazığ 1. Asliye Ceza Mahkemesiyle Divriği Asliye Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine göre; her iki mahkemenin dava dosyaları arasında sanıkları ve suçları yönünden şahsi, hukuki ve fiili irtibat bulunduğu anlaşılmakla, davaların birlikte yürütülmesinde yarar görüldüğünden Elazığ 1. Asliye Ceza Mahkemesinin 2014/784 E. sayılı dava dosyası ile Divriği Asliye Ceza Mahkemesinin 2014/370 E. sayılı dava dosyalarının BİRLEŞTİRİLMESİNE, Elazığ 1. Asliye Ceza Mahkemesinin 30/04/2015 gün ve 2014/784 E. 2015/347 K. sayılı BİRLEŞTİRME KARARININ KALDIRILMASINA, davanın Elazığ 1. Asliye Ceza Mahkemesi dosyası üzerinden yürütülmesine, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 14/09/2015 tarihinde oybirliğiyle karar verildi.
