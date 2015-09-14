@@ -1,0 +1,11 @@
+18. Hukuk Dairesi 2015/9735 E. , 2015/12629 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Asıl ve birleşen dava dilekçesinde, .... taşınmazın kamulaştırmasız el atma nedenine dayalı olarak bedelinin faiz ve masraflarla birlikte davalı taraftan tahsili ile müdahalenin men'i ve kâl istenilmiştir. Mahkemece asıl davanın kısmen kabulüne birleşen davanın reddine karar verilmiş, hüküm taraf vekillerince temyiz edilmiştir.
+
+Y A R G I T A Y K A R A R I
+
+Dairenin geri çevirme kararının gereği tam olarak yerine getirilmeden dosyanın gönderildiği anlaşılmaktadır.
+Bu nedenle;
+Dairenin geri çevirme kararı ile dosya arasına alınan belediye başkanlığının 06.05.2015 tarihli yazısında dava konusu taşınmazın 2015 olan değerlendirme tarihi itibariyle imar planı içerisine alındığı 1/1000 imar planında olduğu belirtilmiş olup, buna göre davaya konu taşınmazın 1/1000 imar planına alındığı tarih, davaya konu taşınmazın 1/1000 imar planı içerisine alınış amacı, ölçeği ve türü (nazım-uygulama), belediye ve diğer altyapı hizmetlerinden (yol, su, elektrik, çöp toplama, kanalizasyon, aydınlatma gibi) yararlanma durumu, etrafının meskun olup olmadığı, nazım imar planı içinde ise Yargıtay İçtihadı Birleştirme Büyük Genel Kurulu'nun 17.04.1998 gün ve 1996/3-1998/1 sayılı kararı uyarınca (nazım imar planı içinde bulunan ancak, belediye hizmetlerinden yararlanmayan ve meskûn yerler arasında yer almayan bir taşınmazın arsa olarak değerlendirilebilmesi için) bu plan içine alındığı tarih ve plandaki konumu, hangi amaçla plan kapsamına alındığı, yerleşim merkezlerine uzaklığı, sınırları ve mücavir alan içinde yer aldığı belediyenin nüfus ve yapılaşma yoğunluğu, genişleme hızı, taşınmazın altyapı hizmetlerine yakınlığı, ulaşım olanakları, kullanma biçimi itibariyle iskan amacına yönelik yapılaşma imkanları, bu verilere göre taşınmazın nazım planının hazırlanma amacı olan uygulama imar planı kapsamına alınmasının yakın bir olasılık olması vs. hususlarının belediye başkanlığından getirtilerek dosyaya konulmasından ve istenilen hususun yerine getirildiğinin mahkeme hakimince bizzat denetlenmesinden sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın mahkemesine yeniden GERİ ÇEVRİLMESİNE, 14.09.2015 gününde oybirliğiyle karar verildi.
