@@ -1,0 +1,10 @@
+19. Hukuk Dairesi 2015/212 E. , 2015/10908 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+Taraflar arasındaki alacak davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın reddine yönelik olarak verilen hükmün süresi içinde davacı vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Davacı vekili, müvekkilinin davalı .. Şubesinden 10.01.2011 tarihinde .. marka dizüstü bilgisayarı aparatları ile birlikte aldığını, bilgisayarı kullanmaya başlamasından 1 yıl sonra bilgisayarın kendi pili ile çalışmamaya başladığını, davalı...'ne 18.09.2012 tarihinde başvurduğunu, davalı..'nin verdiği cevapta bilgisayar bataryasının 1 yıl garantide olduğu, başvuru anında 1 yıllık sürenin geçtiği bu nedenle ücretli değişim yapılması gerektiğinin bildirildiğini belirterek ayıplı ürünün iadesi ile müvekkili tarafından ödenen 1.931,28 TL bedelin dava tarihinden itibaren işleyecek ticari faiziyle birlikte tahsiline karar verilmesini talep ve dava etmiştir.
+Davalı.. vekili, davacının ürünü özensiz kullandığını ve kendi kusuru ile ürünün arızalanmasına neden olduğunu, yasal süre içinde ayıp ihbarında bulunmadığını belirterek davanın reddini istemiştir.
+Davalı ... vekili, dava konusu bilgisayarın ayıplı olmadığını, 1,5 yılı aşan kullanım sonucu bataryanın ömrünün azaldığını, bataryada arıza bulunmadığını, bu durumda batarya değişiminin garanti kapsamı dışında kaldığını ve ücretli yapılabildiğini belirterek davanın reddini istemiştir.
+Mahkemece, toplanan delillere göre, garanti süresi içinde 1 kez ve satım tarihinden 20 ay sonra davacı tarafından müracaat edildiği, garanti belgesinde öngörülen iadeye ilişkin koşulların gerçekleşmediği gerekçesiyle davanın reddine karar verilmiş, hüküm davacı vekili tarafından temyiz edilmiştir.
+Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davacı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenden alınmasına, 14.09.2015 gününde oybirliğiyle karar verildi.
