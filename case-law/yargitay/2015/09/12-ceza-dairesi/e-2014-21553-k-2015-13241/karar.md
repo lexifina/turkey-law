@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2014/21553 E. , 2015/13241 K.
+
+"İçtihat Metni"Tebliğname no : 12 - 2014/218033
+Mahkemesi : Soma Sulh Ceza Mahkemesi
+Karar Tarihi : 02/04/2014
+Numarası : 2013/653 - 2014/254
+Suç : Taksirle yaralama
+
+Taksirle yaralama suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Taksirli suçlar açısından temel cezanın belirlenmesinde TCK'nın 61/1 ve 22/4. madde ve fıkralarında yer alan ölçütlerden olan failin kusuru, meydana gelen zararın ağırlığı, suçun işleniş biçimi ile suçun işlendiği yer ve zaman nazara alınmak suretiyle TCK'nın 3/1. maddesi uyarınca işlenen fiilin ağırlığıyla orantılı olacak şekilde maddede öngörülen cezanın alt ve üst sınırları arasında hakkaniyete uygun bir cezaya hükmolunması gerekirken, sağa dönüş kurallarına uymaması nedeni ile asli kusurlu olan sanık hakkındaki temel cezanın asgari hadden uzaklaşılarak belirlenmesi gerektiğinin gözetilmemesi aleyhe temyiz bulunmadığından bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın kusura ve eksik inceleme ile hüküm verildiğine ilişkin temyiz itirazlarının reddiyle, eleştirilen husus dışında sair yönleri usul ve yasaya uygun olan hükmün isteme uygun olarak ONANMASINA, 14/09/2015 tarihinde oybirliğiyle karar verildi.
