@@ -1,0 +1,14 @@
+23. Ceza Dairesi 2015/14295 E. , 2015/4034 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Kasten yaralama, hakaret, kamu malına zarar verme, görevi yaptırmamak için direnme
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+Olay tarihinde sanık ile mağdur ...'un kavga ettikleri, kavga sırasında sanığın mağdurun kafasına silahtan sayılan sopa ile vurmak suretiyle BTM ile giderilebilecek şekilde yaraladığı, kavga olayının ihbar edilmesi üzerine olay yerine gelerek emniyet görevlilerinin kavga ile ilgili bilgi aldıktan sonra polis merkez amirliğine geri döndükleri, yüksek miktarda alkollü olan sanığın Polis Amirliğine gittiği ve eline almış olduğu sandalye ile polis merkezindeki camları kırdığı, görev yapan polis memurlarına hitaben sinkaflı sözlerle hakaretlerde bulunduğu, bu sırada olaya müdahale eden polis memurlarından müşteki Ali Hamdi'ye yönelik "Seni bir yerde yakalarım, o zaman ne yapacaksın" demek suretiyle tehdit ettiği, daha sonra Emniyet Amirliği nezaretine alınmak istendiği sırada sanığın nezarethane talimatnamesini duvara vurmak suretiyle kırdığının iddia edildiği olayda;
+1-Kasten yaralama, hakaret, kamu malına zarar verme, suçlarından kurulan hükümlere yönelik temyiz itirazlarının incelenmesinde;
+Sanık savunması, mağdur, şikayetçiler ve tanık beyanları ile tüm dosya kapsamına göre; sanığın kaste yaralama, hakaret, kamu malına zarar verme, görevi yaptırmamak için direnme suçlarını işlediğine yönelik mahkemenin kabulünde bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre; sanığın yerinde görülmeyen temyiz itirazlarının reddiyle, hükümlerin ONANMASINA,
+2-Görevi yaptırmamak için direnme suçundan kurulan hükme yönelik temyiz itirazlarının incelenmesinde;
+Görevi yaptırmamak için direnme suçu, seçimlik hareketli bir suç olup kamu görevlisinin görevini yapmasını engellemek amacıyla, cebir ve tehdit kullanılması ile oluşabilecektir. Bu ilkeler ışığında somut olay incelendiğinde; mağdur ...'u yaralayan sanığın alkollü şekilde karakola kendiğinden geldiği ve kapı camını kırıp görevli polislere hakaret etmesi nedeniyle nezarete alındığı ve buradaki talimatname levhasını da kırdığı kabul edilen olayda; sanığın hangi görevlilere karşı ne şekilde direndiği ve görevi yaptırmamak için direnme suçunun unsuru olan cebir ve/veya tehdit eyleminin olayda ne şekilde ve hangi işleme direnmek suretiyle gerçekleştirdiği belirtilip buna ilişkin deliller açıkca tartışılmadan, sanık hakkında yazılı şekilde karar verilmesi,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, 14.09.2015 tarihinde oybirliği ile karar verildi.
