@@ -1,0 +1,8 @@
+10. Hukuk Dairesi 2015/11132 E. , 2015/14821 K.
+
+"İçtihat Metni"Mahkemesi : İş Mahkemesi
+
+İstem, ... Başkanlığı tarafından açılan dava yönünden yersiz ödendiği ve karşılandığı ileri sürülen ölüm aylıkları ve sağlık hizmet giderlerinin yasal faiziyle birlikte geri alınmasına, hak sahibince açılan dava bakımından ise ölüm aylığının kesilmesine dair Kurum işleminin iptali ve aylığın yeniden bağlanarak yasal faiziyle birlikte ödenmesine ilişkindir.
+Mahkemece, bozma ilamına uyularak hükümde belirtilen gerekçelerle, Kurum tarafından açılan davanın kısmen kabulüne, hak sahibince açılan davanın reddine karar verilmiştir.
+Hükmün, taraf avukatları tarafından temyiz edilmesi üzerine, temyiz isteklerinin süresinde olduğu anlaşıldıktan sonra Tetkik Hâkimi tarafından düzenlenen raporla dosyadaki kağıtlar okundu. Temyiz konusu hükme ilişkin dava, 01.10.2011 tarihinde yürürlüğe giren 6100 sayılı Hukuk Muhakemeleri Kanununun Geçici 3. Maddesi delaletiyle 1086 sayılı Hukuk Usulü Muhakemeleri Kanununun 438. maddesinde sayılı ve sınırlı olarak gösterilen hâllerden hiçbirine uymadığından, temyiz incelemesinin duruşmalı olarak yapılmasına ilişkin asıl davanın davalısı, birleşen davanın davacısı avukatı tarafından yapılan duruşma isteğinin reddine karar verildikten sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+Dosyadaki yazılara, kararın bozmaya uygun olmasına, delillerin taktirinde bir isabetsizlik bulunmamasına göre, yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun olan hükmün ONANMASINA, temyiz harcının istek halinde davalıya iadesine, 14.09.2015 gününde oybirliğiyle karar verildi.
