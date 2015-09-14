@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2015/8505 E. , 2015/14191 K.
+
+"İçtihat Metni"Tebliğname No : 5 - 2014/412251
+
+İcra İflas Kanununun 89/4. maddesi gereğince yapılan yargılama sırasında; Söke İcra Hukuk Mahkemesiyle Söke İcra Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+Yargıtay İçtihadı Birleştirme Kurulunun 20/06/1960 tarih ve 1960/14 sayılı Kararıyla; "Hukuk ve Ceza Mahkemeleri arasında selbi vazife uyuşmazlığı çıktığı takdirde, dava konusu işin hukuka ait olması halinde Hukuk Dairesinin, cezaya ilişkin olduğu takdirde de Ceza Dairesinin mercii tayinine vazifeli olacağına" karar verilmiş olmasına, uyuşmazlık konusunun davacının tazminata yönelik talebi ile ilgili olduğu anlaşılmakla; Söke İcra Hukuk Mahkemesi ile Söke İcra Ceza Mahkemesi arasında meydana gelen görev uyuşmazlığını çözme görevi 6100 sayılı HMK'nın 21, 22 ve 23. maddeleri gereğince Yüksek Yargıtay 20. Hukuk Dairesine ait olduğundan Dairemizin GÖREVSİZLİĞİNE, bu nedenle dosyanın Yargıtay 20. Hukuk Dairesine GÖNDERİLMESİNE, 14/09/2015 tarihinde oybirliğiyle karar verildi.
