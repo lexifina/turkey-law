@@ -1,0 +1,9 @@
+12. Hukuk Dairesi 2015/17046 E. , 2015/20786 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki borçlu tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+Borçlu ...'in şikayet yoluyla İcra Mahkemesi'ne yaptığı başvuruda; taşınmazın usulüne uygun olarak satılmadığını, maddi ve manevi olarak mağdur olduğunu, yasalara uygun olarak yapılmayan işlemlerden dolayı satışın iptali ve mağduriyetinin giderilmesini istediği, mahkemece, şikayetin satışa hazırlık işlemlerine ilişkin olmayıp borcun doğumu ve tarafların sıfatlarına ilişkin olduğu gerekçesi ile istemin usulden reddine karar verildiği anlaşılmaktadır.
+Borçlunun, icra mahkemesine 16.10.2014 tarihli başvurusu 13.10.2014 tarihinde yapılan 15 nolu bağımsız bölümün ihalesinin feshi istemine ilişkin olup başvuruda satışın iptali denilmesi HMK'nun 33. maddesinde yer alan hukuki nitelendirmenin hakime ait olduğu kuralı karşısında sonuca etkili değildir.
+O halde mahkemece, başvuru ihalenin feshi şikayeti olarak nitelendirilerek ve taraf teşkili sağlandıktan sonra, başvuruda ihalenin feshi istemi yönünden somut bir sebep ileri sürülmemiş olsa da resen dikkati alınması gereken hususlar yönünden değerlendirilerek sonucuna göre bir karar verilmesi gerekirken yazılı şekilde hüküm tesisi isabetsizdir.
+SONUÇ : Mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca re'sen (BOZULMASINA), bozma nedenine göre borçlunun temyiz itirazlarının bu aşamada incelenmesine yer olmadığına, peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 14.09.2015 gününde oybirliğiyle karar verildi.
