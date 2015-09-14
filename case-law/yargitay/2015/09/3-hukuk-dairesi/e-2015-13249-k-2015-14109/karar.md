@@ -1,0 +1,10 @@
+3. Hukuk Dairesi 2015/13249 E. , 2015/14109 K.
+
+"İçtihat Metni"MAHKEMESİ : İZMİR 1. TÜKETİCİ MAHKEMESİ
+TARİHİ : 19/09/2013
+NUMARASI : 2013/899-2013/803
+
+Uyuşmazlık; davalı (yüklenici) şirketin, dava dışı arsa sahibi ile 30.09.2010 tarihinde yaptığı Kat Karşılığı İnşaat sözleşmesinden doğan şahsi hakkını davacıya (alıcı) temlik etmesine ve davacının temellük sözleşmesiyle davalıdan devir aldığı bu şahsi hakka dayanarak açtığı tapu iptali tescil, olmadığı takdirde alacak istemine ilişkin olup, mahkemece 31.10.2012 tarihli kararda direnilmesine, tapu iptali ve tescil isteminin reddine, alacak isteminin ise kabulüne dair verilen hüküm davalı (yüklenici) tarafından temyiz edilmiş, Yargıtay Hukuk Genel Kurulunun 19.06.2015 günlü ve 2014/3-98 E. 2015/1714 K. Sayılı ilamı ile direnme kararı yerinde olduğundan, işin esasına yönelik temyiz itirazlarının incelenmesi için dava dosyası dairemize gönderilmiştir.
+Yargıtay Birinci Başkanlık Kurulunun 19.01.2015 günlü ve 8 sayılı kararı ile kabul edilen İş Bölümü Kararı ile Yargıtay 3. Hukuk Dairesinin temyiz inceleme görevinin; kararı veren mahkemenin sıfatına, nitelendirmesine ve sözleşme ilişkisi bulunup bulunmamasına bakılmaksızın, geçersiz sözleşmeden kaynaklanan (sebepsiz zenginleşmeden) (TBK. m. 77 ila 82) davalar sonucu verilen hüküm ve kararlara, Yargıtay 13. Hukuk Dairesinin temyiz inceleme görevinin ise; 6098 sayılı Türk Borçlar Kanunu'nun ikinci kısmında yer alan ve diğer dairelerin görevine girmeyen sözleşmelerden kaynaklanan davalar sonucu verilen hüküm ve kararlara ilişkin olduğu belirlenmiştir.
+Dava dosyasının dairemize gönderildiği tarihte yürürlükte bulunan İş Bölümü Kararına göre, geçerli temlik sözleşmesinden kaynaklanan davanın temyiz inceleme görevi Yüksek Yargıtay 13. Hukuk Dairesinindir.
+11.04.2015 tarihinde yürürlüğe giren 6644 Sayılı Yasanın 2. maddesi ile değiştirilen 2797 Sayılı Yargıtay Kanununun 60. maddesi uyarınca temyiz incelemesini yapacak daire belirtilmek üzere dosyanın Hukuk İş Bölümü İnceleme Kuruluna gönderilmesine, 14.09.2015 gününde oybirliğiyle karar verildi.
