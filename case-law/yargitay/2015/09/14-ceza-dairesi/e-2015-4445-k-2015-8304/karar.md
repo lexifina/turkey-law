@@ -1,0 +1,7 @@
+14. Ceza Dairesi 2015/4445 E. , 2015/8304 K.
+
+"İçtihat Metni"MAHKEMESİ : Ağır Ceza Mahkemesi
+SUÇ : Kişiyi hürriyetinden yoksun kılma
+
+İlk derece mahkemesince bozma üzerine verilen hükümler temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Sanıklar hakkında yağma, kasten yaralama ve kişiyi hürriyetinden yoksun kılma suçlarından verilen 08.06.2010 tarihli hükümlerin Yargıtay 6. Ceza Dairesince işin esasına girilerek 02.03.2011 tarihli kararla incelenip yağma ve kasten yaralama suçlarından kurulan hükümlerin onanmasına, kişiyi hürriyetinden yoksun kılma suçundan kurulan beraat hükümlerinin ise bozulmasına karar verildiği, bozma kararından sonra sanıkların kişiyi hürriyetinden yoksun kılma suçundan mahkûmiyetine karar verilip hükümlerin temyizi üzerine dosyanın Yargıtay 6. Ceza Dairesine gönderildiği, 6. Ceza Dairesince de Yargıtay Birinci Başkanlık Kurulunun 19.01.2015 gün ve 2015/8 sayılı iş bölümü kararı gerekçe gösterilerek dosyanın sehven Yargıtay 17. Ceza Dairesine devredilip 17. Ceza Dairesince de görevsizlik kararı ile Dairemize gönderildiği anlaşılmakla, Yargıtay Kanununun 14. maddesine, Yargıtay Büyük Genel Kurulunun 12.05.2011 gün ve 2011/1 sayılı Kararına ve sanıklar hakkında kurulan 08.06.2010 tarihli hükümlerin Yargıtay 6. Ceza Dairesince işin esasına girilerek incelenmiş olmasına göre temyiz incelemesini yapma görevi Yargıtay 6. Ceza Dairesine ait bulunduğundan Dairemizin GÖREVSİZLİĞİNE, esası incelenmeyen dosyanın görevli Daireye Tevdiine, 14.09.2015 tarihinde oybirliğiyle karar verildi.
