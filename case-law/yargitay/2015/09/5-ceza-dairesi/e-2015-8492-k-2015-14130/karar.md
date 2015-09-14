@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2015/8492 E. , 2015/14130 K.
+
+"İçtihat Metni"Tebliğname No : 5 - 2015/216801
+
+Resmi belgede sahtecilik, 213 sayılı Vergi Usul Kanununa muhalefet ve suç işlemek amacıyla örgüt kurma suçlarından sanık K.. K.. ve suç ortaklarının yapılan yargılanmaları sırasında; Tavşanlı 1. Asliye Ceza Mahkemesiyle Salihli 1. Asliye Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine göre; her iki mahkemenin dava dosyaları arasında sanıkları ve suçları yönünden şahsi, hukuki ve fiili irtibat bulunduğu anlaşılmakla, davaların birlikte yürütülmesinde yarar görüldüğünden Salihli 1. Asliye Ceza Mahkemesinin 2010/62 Esas sayılı dava dosyası ile Tavşanlı 1. Asliye Ceza Mahkemesinin 2014/39 Esas sayılı dava dosyalarının BİRLEŞTİRİLMESİNE, davanın Salihli 1. Asliye Ceza Mahkemesinin dosyası üzerinden yürütülmesine, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 14/09/2015 tarihinde oybirliğiyle karar verildi.
