@@ -1,0 +1,10 @@
+17. Ceza Dairesi 2015/102 E. , 2015/5820 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle incelenerek, gereği görüşülüp düşünüldü:
+Yargıtay Birinci Başkanlık Kurulu'nun, dairelerin işbölümünü düzenleyen 19.01.2015 tarih 2015/8 sayılı Kararının "Ortak Hükümler" başlığını taşıyan 3. bendinde, “Daireler arasındaki işbölümünün belirlenmesinde, 28.06.2014 tarihinden önce düzenlenen tebliğnameler bakımından iddianame veya iddianame yerine geçen belgedeki nitelendirmeye göre görevli dairenin belirleneceği, bu tarihten sonra düzenlenen tebliğnameler bakımından ise mahkeme kararındaki nitelendirme, mahkumiyet dışındaki kararlarda da iddianame veya iddianame yerine geçen belgedeki nitelendirmenin esas alınacağı"nın düzenlendiği;
+Hükümlüler ..., ..., ... ve ... hakkında yağma ve 6136 sayılı Yasa'ya aykırılık suçlarından cezalandırılmaları için açılan davada ... Ağır Ceza Mahkemesi'nin 30.10.2003 tarihli kararıyla hükümlülerin hırsızlık, 6136 sayılı Yasa'ya aykırılık ve memura mukavemet suçlarından mahkumiyetlerine karar verildiği, hükmün hükümlüler müdafiileri tarafından temyiz edildiği, Yargıtay 6. Ceza Dairesi'nin 19.04.2004 tarihli kararıyla hükümlerin onanmasına karar verildiği, infaz aşamasında uyarlama yargılaması sonucunda kurulan hükümlerin hükümlüler müdafiileri tarafından temyiz edildiği anlaşılmakla;
+Sevk maddeleri, temyizin kapsamı, Yargıtay Kanunu'nun 14. maddesi ve Yargıtay Büyük Genel Kurulu’nun 09.02.2012 gün ve 2012/1 sayılı kararına göre, 27.06.2012 tarihli tebliğname itibariyle işin incelenmesi Yüksek 6. Ceza Dairesi'nin görevine girdiğinden Dairemizin GÖREVSİZLİĞİNE, adı geçen Daire tarafından 2797 sayılı Yargıtay Kanunu'na 6572 sayılı Kanun'un 27. maddesi ile eklenen Geçici 14. maddesi gereğince Birinci Başkanlık Kurulu'nca yapılan ve 22.01.2015 günlü Resmi Gazetede yayımlanarak yürürlüğe giren işbölümü kararı uyarınca incelemeye konu dosyanın idari tasarruf niteliğinde olan Başkanlık Kararı ile Dairemize devredilmesine karar verildiğinden, dosyanın adı geçen Daireye İADESİNE, 14.09.2015 tarihinde oybirliğiyle karar verildi.
