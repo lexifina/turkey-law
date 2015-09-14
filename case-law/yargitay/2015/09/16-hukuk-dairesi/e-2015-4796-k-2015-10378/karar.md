@@ -1,0 +1,8 @@
+16. Hukuk Dairesi 2015/4796 E. , 2015/10378 K.
+
+"İçtihat Metni"MAHKEMESİ : ANKARA BATI KADASTRO MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kullanım kadastrosu sırasında.... Köyü çalışma alanında bulunan 1463 parsel sayılı 2.096.53 metrekare yüzölçümündeki taşınmaz, kadastro tutanağının beyanlar hanesine, 6831 sayılı Yasa'nın 2/B maddesi uyarınca orman sınırları dışına çıkarıldığı ve 1953 yılından beri Galip fiili kullanımında bulunduğu belirtilerek tarla vasfıyla Hazine adına tespit edilmiştir. Davacı ....., miras yoluyla gelen hakka dayanarak dava açmıştır. Mahkemece yapılan yargılama sonunda davanın kabulüne, çekişmeli 1463 parsel sayılı taşınmazın kadastro tespit tutanağının beyanlar hanesindeki şerhin iptali ile kadastro tespit tutanağının beyanlar hanesine 6831 sayılı Yasa'nın 2/B maddesi uyarınca Hazine adına orman sınırları dışına çıkarıldığı ve taşınmazın 26.11.1992 tarihinden beri ve halen ölü ... 15.08.1930 d.lu, ölü ... mirasçıları olan...... isimli tüm mirasçılarının verasette iştirak olarak kullanmakta oldukları şeklinde şerh yazılmak suretiyle tarla niteliği ile Hazine adına tapuya tesciline karar verilmiş; hüküm, davalı Hazine vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına,
+14.09.2015 gününde oybirliği ile karar verildi.
