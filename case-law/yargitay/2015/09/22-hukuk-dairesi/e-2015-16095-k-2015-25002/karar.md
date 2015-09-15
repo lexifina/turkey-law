@@ -1,0 +1,11 @@
+22. Hukuk Dairesi 2015/16095 E. , 2015/25002 K.
+
+"İçtihat Metni"MAHKEMESİ :İş Mahkemesi
+
+DAVA : Taraflar arasındaki, kıdem, ihbar tazminatı, yıllık izin, ücret alacağı, fazla mesai ile ulusal bayram ve genel tatil ücreti alacaklarının ödetilmesi davasının yapılan yargılaması sonunda; ilamda yazılı sebeplerle gerçekleşen miktarın faiziyle birlikte davalıdan alınarak davacıya verilmesine ilişkin hükmün süresi içinde duruşmalı olarak temyizen incelenmesi davalı .... avukatınca istenilmesi üzerine dosya incelenerek işin duruşmaya tabi olduğu anlaşılmış ve duruşma için 15.09.2015 Salı günü tayin edilerek taraflara çağrı kağıdı gönderilmişti. Duruşma günü davalı .... adına Avukat .... geldi, davalı ... ile karşı taraf adına kimse gelmedi. Duruşmaya başlanarak hazır bulunan avukatın sözlü açıklaması dinlendikten sonra duruşmaya son verilerek Tetkik Hakimi ... tarafından düzenlenen rapor sunuldu, dosya incelendi, gereği konuşulup düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+1-Dosyadaki yazılara toplanan delillerle kararın dayandığı kanuni gerektirici sebeplere göre, davalı ....'nin aşağıdaki bendin kapsamı dışında kalan temyiz itirazları yerinde değildir.
+2-Takdiri indirim sebebiyle reddedilen kısım hariç olmak üzere, davanın reddedilen miktarına göre, kendisini vekille temsil ettiren davalı ..... lehine, karar tarihinde (25.03.2015) yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi'nin 13. maddesi uyarınca 2.302,97 TL vekalet ücretine hükmedilmesi gerekirken, vekalet ücretine hükmedilmemesi hatalı olmuştur. Bu husus bozma sebebi ise de, yeniden yargılamayı gerektirmediğinden, hükmün 6100 sayılı Hukuk Muhakemeleri Kanunu'nun geçici 3. maddesi uyarınca uygulanmasına devam olunan mülga 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu'nun 438/7. maddesi uyarınca aşağıda belirtilen şekilde düzeltilerek onanması uygun bulunmuştur.
+SONUÇ: Temyiz olunan kararın hüküm sonucuna, “7-Karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi'nin 13. maddesi uyarınca belirlenen 2.302,97 TL vekalet ücretinin davacıdan alınarak davalı .....'ye verilmesine” şeklindeki yeni bendin yazılmasına ve hükmün bu şekilde DÜZELTİLEREK ONANMASINA, davalı yararına takdir edilen 1.100,00 TL duruşma vekalet ücretinin karşı tarafa, aşağıda yazılı temyiz giderinin temyiz edene yükletilmesine, 15.09.2015 günü oybirliği ile karar verildi.
