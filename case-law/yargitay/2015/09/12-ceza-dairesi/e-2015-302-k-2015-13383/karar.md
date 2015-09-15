@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2015/302 E. , 2015/13383 K.
+
+"İçtihat Metni"Tebliğname No : 12 - 2014/181061
+Mahkemesi : Hakkari 1. Ağır Ceza Mahkemesi
+Tarihi : 13/02/2014
+Numarası : 2013/423 – 2014/71
+
+Davacı vekilinin 15.05.2009 tarihli dilekçesi ile müvekkili davacının bir suç soruşturması nedeniyle tutuklu kaldığını, yapılan yargılama sonunda üzerine atılı suçtan beraatine hükmedildiğini belirterek 466 sayılı Kanun gereğince maddi ve manevi tazminat istemine ilişkin açılan davanın mahkemece maddi kısmen kabulüne ilişkin hüküm, davacı vekili ve davalı vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Tazminat davasının dayanağını oluşturan Diyarbakır 4. Devlet Güvenlik Mahkemesinin, 1999/88 Esas - 2001/191 Karar sayılı ceza dava dosyasının incelenmesinde; sanığın (davacının) teşekkül halinde uyuşturucu madde ticareti yapma suçundan, tutuklandığı ve yapılan yargılama sonunda beraatine hükmedildiği, hükmün temyiz edilmeksizin 31.07.2001 tarihinde kesinleştiği, tazminat davasının 15.05.2009 tarihinde işlem tarihi itibariyle yürürlükte bulunan 466 sayılı Kanun gereğince öngörülen süre içinde yetkili ve görevli mahkemeye açıldığı, dava için kanunda öngörülen yasal şartların oluştuğu anlaşılmış, manevi tazminatın davacının sosyal ve ekonomik durumu, üzerine atılı suçun vasıf, mahiyet ve niteliği, tutuklanmasına neden olan olayın cereyan tarzı, tutuklu kaldığı süre, tazminat davasının kesinleştiği tarihe kadar davacının elde edeceği parasal değer ve benzeri hususlar da gözetilmek suretiyle, hakkaniyet ölçüsünü aşmayacak bir şekilde, hak ve nasafet kurallarına uygun makul bir miktar olarak tayin ve tespit edildiğinden tebliğnamede yer alan bozma düşüncesine iştirak edilmemiştir.
+Bozma ilamına uyularak yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, davacı vekilinin ve davalı vekilinin temyiz itirazlarının reddiyle hükmün, isteme aykırı olarak ONANMASINA, 15.09.2015 tarihinde oy birliğiyle karar verildi.
