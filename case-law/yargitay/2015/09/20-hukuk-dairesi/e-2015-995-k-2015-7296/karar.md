@@ -1,0 +1,12 @@
+20. Hukuk Dairesi 2015/995 E. , 2015/7296 K.
+
+"İçtihat Metni"MAHKEMESİ : Kadastro Mahkemesi
+
+Taraflar arasındaki davadan dolayı yerel mahkemece verilen hüküm davalılar vekili tarafından temyiz edilmekle, dosya incelendi gereği düşünüldü:
+
+K A R A R
+
+Temyiz incelemesi yapılabilmesi için;
+Dava konusu taşınmaza komşu bulunan 102 ada 497, 582 ve 583 sayılı parsellere ait kesinleşme şerhleri de bulunan kadastro tutanak örnekleri ile varsa tespite esas alınan tapu ve vergi kayıtlarının; itirazlı olmaları halinde ilgili dava dosyalarının; tapu kayıtları mahkeme kararı sonucu oluşmuş ise kesinleşme şerhlerini içerir karar örneklerinin bu dava dosyası içine konulması,
+Ayrıca, dava dosyasının 6100 sayılı Kanunun geçici 3. maddesi atfıyla HUMK'nın 433/3. maddesi ve Hukuk Muhakemeleri Kanunu Yönetmeliğine uygun olarak tarih ve işlem sırasına göre düzenlenip, dizi pusulasına bağlandıktan sonra gönderilmesi gerekmektedir.
+SONUÇ: Değinilen eksiklikler giderilmek üzere, dosyanın yerel mahkemeye gönderilmesine 15/09/2015 günü oy birliği ile karar verildi.
