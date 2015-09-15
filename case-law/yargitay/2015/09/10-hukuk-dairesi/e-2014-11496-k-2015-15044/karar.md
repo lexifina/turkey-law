@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2014/11496 E. , 2015/15044 K.
+
+"İçtihat Metni"... Başkanlığı adına ... ile ... arasındaki dava hakkında .../... Asliye (İş) Mahkemesinden verilen 10.10.2013 günlü ve 2011/24-2013/876 sayılı hükmün, davacı Kurum vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+
+Davalı ... 'ın hükümlülük süresi, şartla tahliye tarihi araştırılarak, davalıya vasi tayin edilip edilmediği, davalıya vasi tayini gerekli olup olmadığı saptanarak, vasi kararı varsa eklenerek, annesi ... vasi tayin edilmişse dosyanın işlem yapılmaksızın iadesi, başka bir kişi vasi tayin edilmişse vasisine gerekçeli kararın tebliği, tutuklu ise bizzat kendisine gerekçeli kararın tebliği ile temyiz süresi geçtikten ve gerektiğinde 01.10.2011 tarihinde yürürlüğe giren 6100 sayılı Hukuk Muhakemeleri Kanunun'un geçici 3. maddesi gereğince uygulanan Hukuk Usulü Muhakemelri Kanunun 432. maddesindeki prosedür işletildikten sonra,gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, 15.09.2015 gününde oybirliğiyle karar verildi.
