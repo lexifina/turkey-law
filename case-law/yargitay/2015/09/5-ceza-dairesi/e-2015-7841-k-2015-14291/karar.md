@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2015/7841 E. , 2015/14291 K.
+
+"İçtihat Metni"Tebliğname No : 5 - 2015/187720
+
+Nitelikli yağma suçundan sanıklar V.. Ç.. ve M.. Y..'in yapılan yargılanmaları sırasında; Aydın 2. Ağır Ceza Mahkemesiyle Denizli 3. Ağır Ceza (Kapatılan İzmir 12. Ağır Ceza Mahkemesinin 2013/51 Esas) Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine ve iddianamede olayın anlatılış biçimine göre her iki mahkemenin dava dosyaları arasında sanıkları ve suçları yönünden şahsi, hukuki ve fiili irtibat bulunuğu anlaşılmakla, davaların birlikte yürütülmesinde yarar görüldüğünden, Aydın 2. Ağır Ceza Mahkemesinin 2013/159 Esas sayılı dosyası ile Denizli 3. Ağır Ceza (Kapatılan İzmir 12. Ağır Ceza Mahkemesinin 2013/51 Esas) Mahkemesinin 2014/80 Esas sayılı dava dosyalarının BİRLEŞTİRİLMESİNE, davanın Denizli 3. Ağır Ceza Mahkemesi dosyası üzerinden yürütülmesine, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 15/09/2015 tarihinde oybirliğiyle karar verildi.
