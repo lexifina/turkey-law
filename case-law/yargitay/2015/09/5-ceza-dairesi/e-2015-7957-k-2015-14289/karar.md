@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2015/7957 E. , 2015/14289 K.
+
+"İçtihat Metni"Tebliğname No : 5 - 2015/205099
+
+Hırsızlık ve mala zarar verme suçlarından sanık S.. A.. ve suç ortaklarının yapılan yargılanmaları sırasında; Küçükçekmece 8. Asliye Ceza Mahkemesiyle İstanbul Anadolu 33. Asliye Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine göre; İstanbul Anadolu 33. Asliye Ceza Mahkemesince birleştirme uyuşmazlığının çözümünden önce kamu davasının karara bağlandığı anlaşılmakla, bu aşamada davaların birlikte yürütülmesinde yarar görülmediğinden, Küçükçekmece 8. Asliye Ceza Mahkemesinin 2012/20 Esas sayılı dava dosyası ile İstanbul Anadolu 33. Asliye Ceza Mahkemesinin 2012/641 Esas sayılı dava dosyalarının BİRLEŞTİRİLMESİNE YER OLMADIĞINA, davaların ayrı ayrı yürütülmesine, Küçükçekmece 8. Asliye Ceza Mahkemesinin 29/04/2015 gün ve 2012/20 Esas, 2015/215 Karar sayılı BİRLEŞTİRME KARARININ KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 15/09/2015 tarihinde oybirliğiyle karar verildi.
