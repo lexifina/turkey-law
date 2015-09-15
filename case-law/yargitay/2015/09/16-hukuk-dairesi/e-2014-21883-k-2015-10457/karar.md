@@ -1,0 +1,8 @@
+16. Hukuk Dairesi 2014/21883 E. , 2015/10457 K.
+
+"İçtihat Metni"MAHKEMESİ : MESUDİYE KADASTRO MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında .... Köyü çalışma alanında bulunan 153 ada 45 parsel sayılı 565.16 metrekare yüzölçümündeki taşınmaz irsen intikal, taksim ve kazandırıcı zamanaşımı zilyetliği nedeniyle ..... adına, 153 ada 47 parsel sayılı 892.35 metrekare yüzölçümündeki taşınmaz irsen intikal, taksim ve kazandırıcı zamanaşımı zilyetliği nedeniyle .... ve müşterekleri adına tespit edilmiştir. Davacı ....., irsen intikal ve kazandırıcı zamanaşımı zilyetliğine dayanarak dava açmıştır. Mahkemece verilen önceki tarihli hüküm 7. Hukuk Dairesinin 3.12.2012 tarih, 2012/3386-8720 Esas, Karar sayılı ilamı ile; “tarafların delillerinin toplanması, dosyanın keşif için hazır hale getirilmesi ondan sonra tüm deliller birlikte değerlendirilerek karar verilmesi” gereğine değinilerek bozulmuştur. Mahkemece bozma ilamına uyularak yapılan yargılama sonunda davanın reddine, çekişmeli 153 ada 45 ve 47 parsel sayılı taşınmazların tespit gibi tescillerine karar verilmiş; hüküm, davacı ..... tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı bakiye temyiz karar harcının temyiz edenden alınmasına,
+15.09.2015 gününde oybirliği ile karar verildi.
