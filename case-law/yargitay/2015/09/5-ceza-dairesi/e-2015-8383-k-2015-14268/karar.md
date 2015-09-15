@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2015/8383 E. , 2015/14268 K.
+
+"İçtihat Metni"Tebliğname No : 5 - 2015/198254
+
+Özel hayatın gizliliğini ihlal etmek, suç uydurma, kamu görevlisinin resmi belgede sahteciliği, kişiler arasındaki aleni olmayan konuşmaları kayıt etmek, gizlilik ihlalinde haberleşme içeriklerinin kaydedilmesi ve hukuka aykırı olarak kişisel verileri kaydetmek suçlarından sanık A.. Ş.. ve suç ortaklarının yapılan yargılanmaları sırasında; Adana 1. Ağır Ceza Mahkemesiyle Adana 8. Ağır Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamelerde olayın anlatılış biçimine göre, her iki mahkemenin dava dosyaları arasında sanıkları ve suçları yönünden şahsi, hukuki ve fiili irtibat bulunduğu anlaşılmakla, davaların birlikte yürütülmesinde yarar görüldüğünden, Adana 1. Ağır Ceza Mahkemesinin 2014/411 Esas sayılı dava dosyası ile Adana 8. Ağır Ceza Mahkemesinin 2014/106 Esas sayılı dava dosyalarının BİRLEŞTİRİLMESİNE, davanın Adana 8. Ağır Ceza Mahkemesi dosyası üzerinden yürütülmesine, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 15/09/2015 tarihinde oybirliğiyle karar verildi.
