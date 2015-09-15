@@ -1,0 +1,9 @@
+9. Hukuk Dairesi 2014/33966 E. , 2015/25769 K.
+
+"İçtihat Metni"MAHKEMESİ :İŞ MAHKEMESİ
+
+Y A R G I T A Y K A R A R I
+
+Davalı vekilinin kararı temyizinden sonra davacı vekili 03.07.2015 tarihli UYAP ortamında elektronik imzalı dilekçe ile davadan feragat ettiğinden, feragat konusunda bir karar verilmek üzere hükmün BOZULMASINA karar vermek gerekmiştir.
+SONUÇ:
+Temyiz edilen kararın yukarıda gösterilen sebeple BOZULMASINA, nisbi temyiz harcının istek halinde temyiz edene iadesine 15.09.2015 tarihinde oybirliğiyle karar verildi.
