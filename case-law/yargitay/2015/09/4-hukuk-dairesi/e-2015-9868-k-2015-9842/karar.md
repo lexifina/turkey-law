@@ -1,0 +1,11 @@
+4. Hukuk Dairesi 2015/9868 E. , 2015/9842 K.
+
+"İçtihat Metni"MAHKEMESİ : Bursa 7. Asliye Hukuk Mahkemesi
+TARİHİ : 12/02/2015
+NUMARASI : 2013/508-2015/68
+
+Davacı B.. M.. vekili Avukat Nigar tarafından, davalı B.. A.. aleyhine 27/11/2013 gününde verilen dilekçe ile itirazın iptali istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne dair verilen 12/02/2015 günlü kararın Yargıtay’ca incelenmesi davacı ve davalı vekilleri tarafından süresi içinde istenilmekle temyiz dilekçelerinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dava, itirazın iptalı istemine ilişkindir. Yerel mahkemece, davanın kısmen kabulüne karar verilmiş; hüküm, taraflarca temyiz edilmiştir.
+Dosya incelendiğinde, davanın, 6335 sayılı Yasa ile değişik 6102 sayılı TTK'nun 5. maddesi hükmünün yürürlüğe girdiği 01/07/2012 tarihinden sonra Asliye Hukuk Mahkemesinde açıldığı anlaşılmaktadır. Anılan yasa hükmüne göre; “Asliye Ticaret Mahkemesi ile Asliye Hukuk Mahkemesi ve diğer Hukuk Mahkemeleri arasındaki ilişki görev ilişkisi olup, bu durumda göreve ilişkin usul hükümleri uygulanır.” Yine 6102 sayılı TTK'nun 4. maddesine göre, bir davanın ticari dava olabilmesi için uyuşmazlığın her iki tarafının da tacir olması ve ticari işletmeleriyle ilgili hususlardan doğmuş bulunması veya anılan yasa maddesinde sayılan mutlak ticari davalardan olması gerekli ve yeterlidir. Bu tür ticari davalara ise, ayrı Asliye Ticaret Mahkemesi olan yerlerde, o yerdeki Asliye Ticaret Mahkemesinde bakılır. (TTK m.5/2) Eldeki dosyada ise, taraflar tacir olup, davacı şirketin kazı çalışması yaparken davacıya ait yer altındaki boru hattına hasar vermesi şeklinde gerçekleşen olay, her iki tarafın ticari işletmeleri ile ilgilidir.
+Şu halde, haksız fiilden kaynaklanan eldeki ticari davada, Asliye Ticaret Mahkemesinin görevli olduğu gözetilip görevsizlik kararı verilmesi gerekirken, işin esasının incelenerek yazılı şekilde karar verilmesi doğru olmamış, kararın bu nedenle bozulması gerekmiştir.
+SONUÇ: Temyiz olunan kararın yukarıda gösterilen nedenle BOZULMASINA, bozma nedenine göre tarafların diğer temyiz itirazlarının şimdilik incelenmesine yer olmadığına ve taraflardan peşin alınan harçların istek halinde geri verilmesine 15/09/2015 gününde oybirliğiyle karar verildi.
