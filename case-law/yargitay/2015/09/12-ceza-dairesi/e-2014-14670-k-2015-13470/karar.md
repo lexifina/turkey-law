@@ -1,0 +1,8 @@
+12. Ceza Dairesi 2014/14670 E. , 2015/13470 K.
+
+"İçtihat Metni"Mahkemesi : ..... (Kapatılan) .... Sulh Ceza Mahkemesi
+Suç : Trafik güvenliğini tehlikeye sokma
+
+Trafik güvenliğini tehlikeye sokma suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanık hakkında 28/11/2009 tarihinde işlediği iddia olunan eylemle ilgili olarak yapılan yargılama sonunda Mahkemenin, 16/04/2010 tarihli 2009/1304 Esas, 2010/658 Karar sayılı kararı ile sanığın trafik güvenliğini tehlikeye sokma suçundan TCK'nın 179/3-2, 62/1 maddeleri gereğince 2 ay 15 gün hapis cezası ile cezalandırılmasına, CMK'nın 231/5. maddesi gereğince hükmün açıklanmasının geri bırakılmasına ve aynı Kanunun 231/8. maddesi uyarınca, 5 yıl süre ile denetim süresine tabi tutulmasına karar verildiği; bu kararın 18/05/2010 tarihinde kesinleşmesi akabinde sanığın deneme süresi içerisinde 24/11/2013 tarihinde trafik güvenliğini tehlikeye sokma suçunu işlediği ve ....... Sulh Ceza Mahkemesi’nce sanığın bu suçtan 500 TL para cezası ile mahkumiyetine karar verildiği ve hükmün 30/01/2014 tarihinde kesinleştiği ve ihbar üzerine duruşma açılarak önceki hükmün 5271 sayılı Ceza Muhakemesi Kanunu'nun 231/11. maddesi gereğince açıklanmasına dair aynı Mahkemenin 09/04/2014 tarihli ve 2009/1304 Esas, 2010/658 sayılı kararını kapsayan dosya incelendi:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın, bir nedene dayanmayan temyiz itirazlarının reddiyle, hükmün isteme uygun olarak ONANMASINA, 15.09.2015 tarihinde oybirliğiyle karar verildi.
