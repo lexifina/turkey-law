@@ -1,0 +1,19 @@
+19. Hukuk Dairesi 2015/3714 E. , 2015/10998 K.
+
+"İçtihat Metni"MAHKEMESİ : İzmir 12. Asliye Hukuk Mahkemesi
+TARİHİ : 28/11/2014
+NUMARASI : 2012/435-2014/440
+
+Taraflar arasındaki menfi tespit davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kabulüne yönelik olarak verilen hükmün davalı vekilince duruşmalı olarak temyiz edilmesi üzerine ilgililere çağrı kağıdı gönderilmişti. Belli günde davacı asil Ç.. E.. ile davalı vek. Av. E.. K..'ın gelmiş olmalarıyla duruşmaya başlanarak hazır bulunan asilin ve avukatın sözlü açıklamaları dinlenildikten ve temyiz dilekçesinin süresinde olduğu anlaşıldıktan sonra dosya incelendi, gereği konuşulup düşünüldü.
+
+-KARAR-
+
+Davacı vekili; davalının müvekkili aleyhine başlattığı icra takibine konu senetteki imzanın müvekkiline ait olmadığını belirterek senet nedeniyle müvekkilinin borçlu olmadığının tespitine karar verilmesini talep ve dava etmiştir.
+Davalı vekili; davanın reddini istemiştir.
+Mahkemece; alınan bilirkişi raporları ile dava konusu senetteki imzanın davacı eli ürünü olup olmadığının tespit edilemediği gerekçesiyle davanın kabulüne karar verilmiş, hüküm davalı vekili tarafından temyiz edilmiştir.
+1- Dosyadaki yazılara, kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davalı vekilinin aşağıdaki bendin kapsamı dışında kalan ve yerinde görülmeyen sair temyiz itirazlarının reddi gerekmiştir.
+2- Mahkemece Adli Tıp Kurumu Fizik İhtisas Dairesi Adli Belge İnceleme Şubesinden alınan 08.01.2013 tarihli raporda; “İnceleme konusu senette Ç.. E.. adına atılı imzaların basit tersimli taklidi kolay, teşhise götürecek önemli karakteristik materyal ve yazı unsuru içermeyen imzalar olması nedeniyle söz konusu imzaların aidiyetinin, bu meyanda sorulduğu üzere Ç.. E..'nin eli ürünü olup olmadığı hususunun tespit edilemediği” belirtilmiştir. Davalı vekilinin anılan rapora itirazı üzerine 3 kişilik bilirkişi heyetinden alınan 03.04.2013 tarihli bilirkişi raporunda; “davaya konu olan senet üzerindeki ödeyecek kısmının ve imzaların anılan şahsın (Ç.. E..) yazı ve imzaları ile benzerlikler arzettiği” tespit edilmiştir. Davacı vekilinin bu rapora itiraz etmesi üzerine aynı bilirkişi heyetinden alınan 25.07.2013 tarihli rapor ile 03.04.2013 tarihli kök rapordaki görüş tekrarlanmıştır. Davacı vekilinin ek rapora da itiraz etmesi üzerine grafolog bilirkişiden alınan 11.12.2013 tarihli raporda “Tetkike konu senet üzerinde Ç.. E.. adına atılı bulunan borçlu imzalarının, Ç.. E.. elinden çıkmış olması kuvvetle mümkün ve muhtemel olarak değerlendirilmiş olup, anılan olumsuzluk sebebiyle daha ileri derecede bir kanaat beyanında bulunmak mümkün olmamıştır” denilmiştir.
+Yukarıda belirtilen bilirkişi raporlarından 03.04.2013 tarihli kök, 25.07.2013 tarihli ek rapor ve 11.12.2013 tarihli rapor, senetteki imzanın davacı imzaları ile benzer olduğu yönündedir. Yani anılan bu raporlar birbirini doğrular niteliktedir. Her ne kadar belirtilen bilirkişi raporlarında dava konusu senetteki imzanın davacı eli ürünü olduğu yönünde bir tespit bulunmamakta ise de, davacının İzmir C. Başsavcılığının 2012/16566 soruşturma dosyasında alınan 16.02.2012 tarihli beyanındaki ve aynı tarihli şikayet dilekçesindeki ikrarı karşısında davanın reddi yerine, yazılı gerekçelerle davanın kabulüne karar verilmesi isabetsiz olup hükmün bu nedenle bozulmasına karar verilmesi gerekmiştir.
+.../...
+
+SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle davalı vekilinin sair temyiz itirazlarının reddine, (2) nolu bentte açıklanan nedenlerle hükmün BOZULMASINA, vekili Yargıtay duruşmasında hazır bulunan davalı yararına takdir olunan 1.100,00 TL. duruşma vekalet ücretinin davacıdan alınarak davalıya verilmesine, peşin harcın istek halinde iadesine 15.09.2015 gününde oybirliğiyle karar verildi.
