@@ -1,0 +1,4 @@
+10. Hukuk Dairesi 2015/4098 E. , 2015/15172 K.
+
+"İçtihat Metni"... adına Av. ... ile ... Başkanlığı adına Av. ... arasındaki dava hakkında ... İş Mahkemesinden verilen 26.12.2014 gün ve 2014/144 E -2014/432 K sayılı hükmün temyiz yolu ile incelenmesi, davalı Kurum avukatı tarafından istenilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Davacının yaşlılık aylığı talebine yönelik yurda kesin dönüş şartlarının denetimine imkan verecek şekilde ...’daki sigortalılık durumunun tamamını gösterir yeni tarihli TR 4 belgesi getirtilerek, eklendikten sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, bu eksiklikler giderilip dosya geldikten sonra temyiz itirazlarının incelenmesine, 15.09.2015 günü oybirliğiyle karar verildi.
