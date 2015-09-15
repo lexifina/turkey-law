@@ -1,0 +1,10 @@
+12. Hukuk Dairesi 2015/9881 E. , 2015/21094 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki alacaklı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Sair temyiz itirazları yerinde değil ise de;
+Alacaklı tarafından kambiyo senetlerine mahsus haciz yolu ile icra takibine başlandığı, örnek (10) numaralı ödeme emrinin tebliği üzerine borçlunun, icra mahkemesine yaptığı başvuruda dayanak senedin teminat amacıyla verildiğini ileri sürerek takibin iptalini talep ettiği görülmektedir.
+Bu haliyle borçluların başvurusu borca itiraz niteliğinde olup, anılan itiraz hakkında uygulanması gereken İİK'nun 169/a-5. maddesine göre, itirazın kabulü kararı ile takip durur.
+Somut olayda, takibe konu senedin teminat olarak verildiği ve alacağın yargılamaya muhtaç olduğu sabit olup, mahkemece borçlunun, borca itirazı kabul edildiğine göre, İİK'nun 169/a-5. maddesi uyarınca takibin borçlular yönünden durdurulmasına karar verilmesi gerekirken, takibin iptaline hükmedilmesi isabetsiz olmakla hükmün bu nedenle bozulması gerekir ise de, anılan yanlışlığın giderilmesi yeniden yargılama yapılmasını zorunlu kılmadığından kararın düzeltilerek onanması gerekmiştir.
+SONUÇ : Alacaklının temyiz itirazlarının kısmen kabulü ile ... İcra Hukuk Mahkemesi'nin 24.02.2015 tarih ve 2014/1173 E.- 2015/118 K. sayılı kararının hüküm bölümünün ikinci bendindeki "iptaline" sözcüğünün karar metninden çıkartılmasına, yerine "durdurulmasına" sözcüğünün yazılmasına, kararın düzeltilmiş bu şekliyle İİK'nun 366. ve HUMK’nun 438. maddeleri uyarınca (ONANMASINA), mahkeme kararı düzeltilerek onandığından harç alınmasına yer olmadığına, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 15/09/2015 gününde oybirliğiyle karar verildi.
