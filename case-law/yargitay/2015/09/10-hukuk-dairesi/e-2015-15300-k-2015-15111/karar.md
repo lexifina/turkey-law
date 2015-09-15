@@ -1,0 +1,13 @@
+10. Hukuk Dairesi 2015/15300 E. , 2015/15111 K.
+
+"İçtihat Metni"Mahkemesi : İş Mahkemesi
+
+Dava, ödeme emirlerinin iptali istemine ilişkindir.
+Mahkemece, bozma ilamına uyduktan sonra yapılan yargılama sonucu davanın kabulüne karar verilmiştir.
+Hükmün, davalı avukatı tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi tarafından düzenlenen raporla dosyadaki kâğıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+09.05.1960 gün ve 21/9 sayılı Yargıtay İçtihadı Birleştirme kararında da açıkça vurgulandığı üzere, bir Mahkemenin Yargıtay Dairesince verilen bozma kararına uyması sonunda; Mahkeme yönünden o kararda gösterilen şekilde inceleme ve araştırma yaparak, yine bozma kararında açıklanan hukuki esaslar çerçevesinde hüküm kurmak yükümlülüğü doğar. Bu hukuki aşama "usuli kazanılmış hak" olarak adlandırılır. Bu hukuki müessese Mahkemeye; hükmüne uyduğu Yargıtay bozma kararındaki esaslar ve istenilenler kapsamında işlem yapmak ve hüküm kurma zorunluluğunu getirir.
+Uzun yıllardan beri Yargıtay’ın kökleşmiş, sapma göstermeyen uygulamaları ve öğretide benimsenen usuli kazanılmış hak müessesesi, usul hukukunun dayandığı vazgeçilmez ana temellerinden biridir.
+Bu hukuki kuralın ancak iki istisnası bulunmaktadır. Bunlardan biri, Mahkemece Yargıtay bozma kararına uyulduktan sonra görülmekte olan davaya uygulama imkanı olan yeni bir içtihadı birleştirme kararı çıkması; diğeri de, 4.2.1959 gün ve 13/5 sayılı İçtihadı Birleştirme Kararında belirlendiği üzere, hükmüne uyulan bozma kararından sonra görevle ilgili yeni bir yasal düzenlemenin getirilmiş olmasıdır. Olayda, Dairemizin bozma kararına uyulmakla, meydana gelen usuli kazanılmış hakkın sonuç doğurmayacağı haller söz konusu değildir.
+Yapılan açıklamalar çerçevesinde mahkemenin uyma kararı verdiği Dairemizin bozma ilamında açıklanan "506 sayılı Kanunun 80. maddesindeki primlerin ödenmesi süresi ve davacı avukatının temyiz dilekçesindeki talebi de gözetildiğinde, 2004 yılı Aralık ayı dahil ve sonrasına ilişkin davacının kendisinden sonra şirket adına yetkili temsilcilerin ödemesi gereken bir borçtan dolayı şahsi sorumluluğu bulunmadığı" gözetilerek, 2004 yılı Temmuz – Kasım ayları (dahil) arasında kalan davaya konu borçlardan davacının sorumlu olduğu dikkate alınarak yapılacak değerlendirme sonucuna göre karar verilmesi gerekirken, eksik inceleme ve yanılgılı değerlendirme sonucu yazılı şekilde karar verilmiş olması, usul ve yasaya aykırı olup bozma nedenidir.
+O halde, davalının avukatının bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ: Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA, 15.09.2015 gününde oybirliğiyle karar verildi.
