@@ -1,0 +1,16 @@
+23. Ceza Dairesi 2015/13808 E. , 2015/4076 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Mala zarar verme, tehdit
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+Olay tarihinde sanığın eski eşi olan şikayetçi ... ile buluştuğu, konuşma sırasında sanığın sinirlenerek şikayetçinin telefonunu yere atarak zarar verdiği, sonrasında şikayetçinin sanığı telefonla aradığı, sanığın telefonda şikayetçiyi öldürmekle tehdit ettiği iddia edilen somut olayda;
+1- Sanık hakkında mala zarar verme suçundan kurulan hükme yönelik temyiz talebinin incelenmesinde;
+Sanığın atılı suçu işlediği kendi ikrarı ile de sabit olduğundan mahkemenin kabulünde bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın yerinde görülmeyen diğer temyiz itirazlarının reddine, ancak;
+Sanık hakkında tekerrüre esas alınacak bütün ilamlar karar yerinde gösterilerek sanığın cezasının mükerrirlere özgü infaz rejimine göre çektirilmesine karar verilmesi ve mükerrirlere özgü infaz rejimi ve denetimli serbestlik tedbirinin ne şekilde uygulanacağı, süresi ve bu konuda karar verecek merci 5275 sayılı Ceza ve Güvenlik Tedbirlerinin İnfazı Hakkında Kanun'un 108. maddesinde düzenlenmiş olup aynı maddenin 5. fıkrası ile de tekerrür dolayısıyla belirlenen denetim süresinde koşullu salıverilmeye ilişkin hükümlerin uygulanacağı hükme bağlanmıştır. Bu nedenlerle denetimli serbestlik tedbirinin süresinin infaz aşamasında 5275 sayılı Kanun hükümleri uyarınca tayin ve tespiti gerektiği gözetilmeden, infazı kısıtlar biçimde 1 yıl süre ile denetimli serbestlik tedbiri uygulanmasına karar verilmesi,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görüldüğünden hükmün 5320 sayılı Kanun'un 8/1.maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321.maddesi uyarınca BOZULMASINA, ancak yeniden duruşma yapılmasını gerektirmeyen bu hususun 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan hüküm fıkrasından TCK'nın 58. maddesinin uygulanmasına ilişkin bölümün çıkartılarak yerine "sanığın Akyazı Sulh Ceza Mahkemesinin 20/01/2011 tarih ve 2010/179 esas 2011/31 karar sayılı hükmü ile mükerrir olduğu anlaşıldığından TCK'nın 58. maddesi uyarınca cezasının mükerrirlere özgü infaz rejimine göre çektirilmesine, cezanın infazından sonra denetimli serbestlik tedbiri uygulanmasına” cümlesinin eklenmesi suretiyle sair yönleri usul ve kanuna uygun bulunan hükmün DÜZELTİLEREK ONANMASINA,
+2- Sanık hakkında tehdit suçundan kurulan hükme yönelik temyiz talebinin incelenmesinde;
+Sanığın atılı suçu işlediğine dair şikayetçinin iddiası dışında her türlü şüpheden uzam kesin ve inandırıcı deliller elde edilemediğinden beraat kararı verilmesi gerektiği gözetilmeden yazılı şekilde karar verilmesi,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, 15/09/2015 tarihinde oybirliği ile karar verildi.
