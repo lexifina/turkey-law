@@ -1,0 +1,5 @@
+19. Hukuk Dairesi 2015/8871 E. , 2015/10988 K.
+
+"İçtihat Metni"Davacı O.. A.. vek. Av. E. D. ile davalılar 1-.......... Tic. Ltd. Şti. 2- ..............Tic. Ltd. Şti. vek. Av. F.. D.. 3-A.. D.. ihbar olunan .......... Tic. Ltd. Şti. arasında görülen dava hakkında İstanbul(Kapatılan) 40. Asliye Ticaret Mahkemesi 'nden verilen 05/11/2013 gün ve 2011/390 - 2013/237 E.K. sayılı hükmün bozulmasına ilişkin Dairemizin 27/01/2015 gün ve 2014/3934 - 2015/1054 E.K. sayılı ilamına karşı davacı vekili ve davalı ............. Tic. Ltd. Şti. vekili tarafından süresi içinde karar düzeltme yoluna başvurulmuş olmakla dosya incelendi, gereği konuşulup düşünüldü:
+- K A R A R -
+Yargıtay ilamında belirtilen gerektirici sebeplere göre, Hukuk Usulü Muhakemeleri Kanununun 440.maddesinde sayılan hallerden hiçbirisine uymayan davacı vekili ve davalı ..............Tic. Ltd. Şti. vekilinin karar düzeltme isteminin REDDİNE, takdiren 248.00 TL. para cezasının karar düzeltme isteyenlerden alınarak hazineye gelir kaydedilmesine, 15.09.2015 gününde oybirliğiyle karar verildi.
