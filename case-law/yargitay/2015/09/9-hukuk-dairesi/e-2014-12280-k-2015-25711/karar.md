@@ -1,0 +1,31 @@
+9. Hukuk Dairesi 2014/12280 E. , 2015/25711 K.
+
+"İçtihat Metni"MAHKEMESİ :İŞ MAHKEMESİ
+DAVA : Davacı, kıdem tazminatı, ihbar tazminatı ile yıllık izin ücreti, fazla mesai ücreti, ücret alacağı, ikramiye alacaklarının ödetilmesine karar verilmesini istemiştir.
+Yerel mahkemece, davanın kısmen kabulüne karar verilmiştir.
+Hüküm süresi içinde davalı avukatı tarafından temyiz edilmiş olmakla, dava dosyası için ... tarafından düzenlenen rapor dinlendikten sonra dosya incelendi, gereği konuşulup düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+A) Davacı İsteminin Özeti:
+Davacı, iş sözleşmesinin işverence haksız feshedildiğini ileri sürerek kıdem ve ihbar tazminatı ile fazla çalışma, yıllık izin, ikramiye ve ücret alacaklarının davalıdan tahsiline karar verilmesini istemiştir.
+B) Davalı Cevabının Özeti:
+Davalı, davacının zimmetine para geçirdiğini savunarak, davanın reddine karar verilmesini istemiştir.
+C) Yerel Mahkeme Kararının Özeti:
+Mahkemece, toplanan kanıtlar ve bilirkişi raporuna dayanılarak, davalının iş sözleşmesini fesihte haksız olduğu gerekçesiyle kıdem ve ihbar tazminatı ile fazla çalışma alcağının kabulüne, yıllık izin, ikramiye ve ücret alacağı istemlerinin reddine karar verilmiştir.
+D) Temyiz:
+Kararı davalı vekili temyiz etmiştir.
+E) Gerekçe:
+1- Dosyadaki yazılara, toplanan delillerle kararın dayandığı kanuni gerektirici sebeplere göre davalı vekilinin aşağıdaki bendin kapsamı dışında kalan temyiz itirazları yerinde değildir.
+2- Fazla çalışma ücretlerinin hesabı konusunda taraflar arasında uyuşmazlık bulunmaktadır.
+4857 sayılı İş Kanununun 63 üncü maddesinde çalışma süresi haftada en çok 45 saat olarak belirtilmiştir. Ancak tarafların anlaşması ile bu normal çalışma süresinin, haftanın çalışılan günlerine günde onbir saati aşmamak koşulu ile farklı şekilde dağıtılabileceği ilkesi benimsenmiştir. Yasanın 41 inci maddesine göre fazla çalışma, kanunda yazılı koşullar çerçevesinde haftalık 45 saati aşan çalışmalar olup, 63 üncü madde hükmüne göre denkleştirme esasının uygulandığı hallerde, işçinin haftalık çalışma süresi, normal haftalık iş süresini aşmamak koşulu ile bazı haftalarda toplam 45 saati aşsa dahi bu çalışmalar fazla çalışma sayılmaz.
+4857 sayılı İş Kanununun 41 inci maddesinin ikinci fıkrası uyarınca, fazla çalışma saat ücreti, normal çalışma saat ücretinin yüzde elli fazlasıdır. İşçiye fazla çalışma yaptığı saatler için normal çalışma ücreti ödenmişse, sadece kalan yüzde elli kısmı ödenir.
+Kanunda öngörülen yüzde elli fazlasıyla ödeme kuralı nispi emredici niteliktedir. Tarafların sözleşmeyle bunun altında bir oran belirlemeleri mümkün değilse de, daha yüksek bir oran tespiti olanaklıdır.
+Fazla çalışma ücretinin son ücrete göre hesaplanması doğru olmayıp, ait olduğu dönem ücretiyle hesaplanması gerekir. Yargıtay kararları da bu yöndedir (Yargıtay 9.HD. 16.2.2006 gün 2006/20318 E, 2006/3820 K.). Bu durumda fazla çalışma ücretlerinin hesabı için işçinin son ücretinin bilinmesi yeterli olmaz. İstek konusu dönemler açısından da ücret miktarlarının tespit edilmesi gerekir. İşçinin geçmiş dönemlere ait ücretinin belirlenememesi halinde, bilinen ücretin asgari ücrete oranı yapılarak buna göre tespiti gerekir. Ancak işçinin işyerinde çalıştığı süre içinde terfi ederek çeşitli unvanlar alması veya son dönemlerde toplu iş sözleşmesinden yararlanılması gibi durumlarda, meslek kuruluşundan bilinmeyen dönemler için ücret araştırması yapılmalı ve dosyadaki diğer delillerle birlikte değerlendirmeye tabi tutularak bir karar verilmelidir.
+İşçinin normal çalışma ücretinin sözleşmelerle haftalık kırbeş saatin altında belirlenmesi halinde, işçinin bu süreden fazla, ancak kırkbeş saate kadar olan çalışmaları “fazla sürelerle çalışma” olarak adlandırılır (İş Kanunu, Md. 41/3). Bu şekilde fazla saatlerde çalışma halinde ücret, normal çalışma saat ücretinin yüzde yirmibeş fazlasıdır.
+Satış temsilcilerinin fazla çalışma yapıp yapmadıkları hususu, günlük faaliyet planları ile iş çizelgeleri de dikkate alınarak belirlenmelidir. Satış temsilcileri genelde belli hedeflerin gerçekleşmesine bağlı olarak prim karşılığı çalışmaktadırlar. Prim, çalışanı özendirici ve ödüllendirici bir ücret ödemesi olup işverence işçiye garanti edilmiş bir temel ücretin üzerine belirli bir usule bağlı olarak ödenen ek bir ücrettir. İşverenin istek ve değerlendirmesine bağlı olabileceği gibi, sözleşme gereği olarak da verilebilir. Fazla mesai ise kural olarak 4857 sayılı İş Kanunu’na göre, kanunda yazılı şartlar çerçevesinde, haftalık 45 saati aşan çalışmalardır. İşçi fazla mesai yapsın yapmasın prim ödemesi var ise bu ek ücrete hak kazanır. Ancak ister gezerek, isterse işyerinde çalışsın satış temsilcisi mesaisi artıkça prim alacağı artacağından, bir anlamda yüzde usulü ile çalışması sözkonusu olduğundan fazla çalışma ücretinin yüzde usulünde olduğu gibi sadece zamlı kısmının (% 50) hesaplanması gerekir.
+Fazla çalışmaların aylık ücret içinde ödendiğinin öngörülmesi ve buna uygun ödeme yapılması halinde, yıllık 270 saatlik fazla çalışma süresinin ispatlanan fazla çalışmalardan indirilmesi gerekir.
+Fazla çalışmaların uzun bir süre için hesaplanması ve miktarın yüksek çıkması halinde Yargıtay’ca son yıllarda taktiri indirim yapılması gerektiği istikrarlı uygulama halini almıştır (Yargıtay 9.HD. 11.2.2010 gün 2008/17722 E, 2010/3192 K; Yargıtay, 9.HD. 18.7.2008 gün 2007/25857 E, 2008/20636 K.). Ancak fazla çalışmanın tanık anlatımları yerine yazılı belgelere ve işveren kayıtlarına dayanması durumunda böyle bir indirime gidilmemektedir. Yapılacak indirim, işçinin çalışma şekline ve işin düzenlenmesine ve hesaplanan fazla çalışma miktarına göre takdir edilmelidir. Hakkın özünü ortadan kaldıracak oranda bir indirime gidilmemelidir(Yargıtay 9.HD. 21.03.2012 gün, 2009/48913 E, 2012/9400 K).
+Somut olayda, davacının sabit ücret + prim usulü çalıştığı toplanan deliller ve hükme etkili olacak tanık beyanlarından anlaşılmaktadır. Mahkemece fazla çalışma ücret hesabında sadece zamlı kısmının (% 50) hesaplanması gerekirken yanılgılı değerlendirmeye dayalı bilirkişi raporuna itibar edilmesi hatalıdır.
+F) Sonuç:
+Temyiz olunan kararın, yukarıda yazılı sebepten dolayı BOZULMASINA, peşin alınan temyiz harcının istek halinde ilgiliye iadesine, 15.09.2015 tarihinde oy birliği ile karar verildi.
