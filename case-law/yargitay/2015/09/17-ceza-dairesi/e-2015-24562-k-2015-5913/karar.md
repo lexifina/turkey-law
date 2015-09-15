@@ -1,0 +1,11 @@
+17. Ceza Dairesi 2015/24562 E. , 2015/5913 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık, mala zarar vermek
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle incelenerek, gereği görüşülüp düşünüldü:
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre; suçların sanık tarafından işlendiğini kabulde ve nitelendirmede usul ve yasaya aykırılık bulunmadığı anlaşılmış, diğer temyiz nedenleri yerinde görülmemiştir.
+Ancak;
+Sanığın adli sicil kaydında yazılı olan ...Asliye Ceza Mahkemesi'nin 21.05.2013 günü kesinleşen ve 16.04.2013 gün - 2012/31-2013/252 sayılı kararına konu olan hırsızlık suçundan hükmedilen 3 yıl 6 ay hapis cezası yerine, 27.04.2010 tarihinde yerine getirilen ve suçun işlendiği 24.09.2013 tarihinde, infazı üzerinden 3 yıllık süre geçmiş olan ... Asliye Ceza Mahkemesi'nin 2008/345-2010/40 sayılı ilamının tekerrür uygulamasına esas alınması,
+Bozmayı gerektirmiş, sanık ...'in temyiz nedenleri bu bakımdan yerinde görülmüş olduğundan, hükümlerin açıklanan nedenle tebliğnameye aykırı olarak BOZULMASINA, bozma nedeni yeniden yargılama yapılmasını gerektirmediğinden, 5320 sayılı Yasanın 8/1. maddesi yollamasıyla 1412 sayılı CMUK’nun 322. maddesinin verdiği yetkiye dayanılarak, hüküm fıkrasından “5237 sayılı TCK'nın 58. maddesinin uygulanmasına” ilişkin bölümler çıkartılarak, yerlerine “5237 sayılı TCK'nın 58/6-7. maddesi gereğince, sanık hakkında hükmolunan cezanın, adli sicil kaydında yer alan ...Asliye Ceza Mahkemesi'nin 21.05.2013 günü kesinleşen ve 16.04.2013 gün - 2012/31-2013/252 sayılı kararına konu olan hırsızlık suçundan hükmedilen 3 yıl 6 ay hapis cezasının mükerrirliğe esas alınmasına, 5320 sayılı Yasanın 8. maddesi uyarınca halen yürürlükte bulunan 1412 sayılı CMUK 326/ son maddesi uyarınca aleyhe değiştirmeme ilkesi gözetilerek 5275 sayılı Yasa'nın 108/2 maddesi gereğince mükerrir olan sanık hakkında koşullu salıverme süresine eklenecek miktarın sanığın adli sicil kaydında yer alan ... Asliye Ceza Mahkemesi'nin 2008/345-2010/40 sayılı hükmünde yer alan 7 ay 10 gün hapis cezası esas alınarak belirlenmesine” cümleleri eklenmek suretiyle, diğer yönleri usul ve yasaya uygun bulunan hükümlerin DÜZELTİLEREK ONANMASINA, 15.09.2015 tarihinde oybirliğiyle karar verildi.
