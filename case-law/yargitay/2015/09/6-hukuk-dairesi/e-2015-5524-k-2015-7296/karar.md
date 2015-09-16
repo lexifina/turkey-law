@@ -1,0 +1,8 @@
+6. Hukuk Dairesi 2015/5524 E. , 2015/7296 K.
+
+"İçtihat Metni"MAHKEMESİ : . Sulh Hukuk Mahkemesi
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı kiracılık sıfatının tesbiti davasına dair karar Dairemizin 15/01/2015 gün ve 2014/13210-2015/351 sayılı ilamı ile onanmasına karar verilmesi üzerine bu defa davacı tarafından yasal süresinde karar düzeltme isteminde bulunulmuş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı kiracılık sıfatının tesbiti davasına dair karar Dairemizin 15/01/2015 gün ve 2014/13210-2015/351 sayılı ilamı ile onanmasına karar verilmesi üzerine bu defa davacı tarafından yasal süresinde karar düzeltme isteminde bulunulmuş, Mahkeme tarafından verilen ek karar ile süresinde harç yatırılmadığından talebin reddine karar verilmiştir.
+10.05.1965 gün 1/1 İ.B.K. gereğince karar düzeltme isteyen taraftan başvurma harcı alınmaz. Yargıtay onama-bozma ilamlarına karşı karar düzeltme inceleme görevi Yargıtayın ilgili dairesine aittir. Bu nedenle mahkemenin karar düzeltme isteminin süresinde olmadığına ilişkin red kararı oybirliği ile kaldırıldı. Dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Mahkemenin kararında ve Yargıtay ilamında yazılı sebeplere göre 6100 sayılı HMK.ya 6217 Sayılı Kanunla eklenen geçici 3.madde hükmü gözetilerek HUMK.nın 440.maddesinde yazılı hallerden hiçbirine uymayan karar düzeltme isteminin REDDİNE ve aynı yasanın 442.maddesi gereğince takdiren 248.-TL para cezasının karar düzeltme isteyenden alınmasına, aşağıda yazılı karar düzeltme harcının karar düzeltme isteyen davacıdan alınmasına 16.09.2015 tarihinde oybirliğiyle karar verildi.
