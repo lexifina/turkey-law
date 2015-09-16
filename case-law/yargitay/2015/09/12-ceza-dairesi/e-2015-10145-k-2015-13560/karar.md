@@ -1,0 +1,12 @@
+12. Ceza Dairesi 2015/10145 E. , 2015/13560 K.
+
+"İçtihat Metni"Tebliğname no : 12 - 2015/185517
+Mahkemesi : Edirne 2. Ağır Ceza Mahkemesi
+Tarihi : 02/10/2013
+Numarası : 2012/234-2013/160
+Suç : Taksirle öldürme
+
+Taksirle öldürme suçundan sanığın mahkûmiyetine ilişkin hüküm, sanık müdafii ve katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Katılan vekilinin temyiz isteminin, haklarında iddianame düzenlenmeyen ve hüküm verilmeyen B.. K.. ile Midibüsçüler ve Otobüsçüler Motorlu Taşıyıcılar Kooperatifinin yöneticilerine yönelik olduğu, sanık hakkında verilen mahkumiyet hükmüne yönelik temyiz itirazları bulunmadığı anlaşıldığından, sanık müdafiinin temyiz istemine hasredilerek yapılan incelemede;
+Sanığın idaresindeki yolcu taşımacılığına tahsis edilen minibüs ile, 7 metre genişliğinde sağında ve solunda yaya kaldırımı bulunan meskun mahaldeki asfalt kaplamalı yolda, gündüz vakti, önündeki aracı yakın mesafeden takiple seyir halinde iken, olay mahalli üç yönlü Y kavşağa geldiğinde önündeki aracın frene basması nedeniyle frene bastığı ancak frenin tutmaması ve direksiyonu sola kırması neticesinde, direksiyon hakimiyetini kaybederek, ilk olarak minibüsün sol ön kısmıyla taksi durağında bekleyen aracın ön tamponuna sürterek akabinde Balık Pazarı Caddesini trafiğe kapatan sabit dubalara ve burada bulunan yayalara çarptığı, hızını alamayan sanık sürücünün aynı yönde ve önünde düz seyreden mağdur sürücü ... sevk ve idaresindeki otomobile sol arkadan çarparak üzerine düşmesi neticesinde 1 kişinin ölümüne, 1 kişinin 4.derece kemik kırığı oluşacak şekilde yaralanmasına sebebiyet verdiği olayda, 30/10/2012 tarihli bilirkişi raporunda sanığın kullandığı minibüsün muayenesinin geçmiş, fren tertibatı bozuk ve lastikleri kullanıma elverişli olmayan 1998 model araç olduğu dikkate alındığında, meydana gelen olayda bilinçli taksirin şartları oluştuğu halde, bilinçli taksir hükümlerinin uygulanmaması, aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafiinin, kusur durumuna, eksik incelemeye ilişkin temyiz itirazlarının reddiyle, eleştirilen husus dışında sair yönleri usul ve kanuna uygun olan hükmün isteme uygun olarak ONANMASINA, 16/09/2015 tarihinde oybirliğiyle karar verildi.
