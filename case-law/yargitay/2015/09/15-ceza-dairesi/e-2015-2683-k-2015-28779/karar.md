@@ -1,0 +1,11 @@
+15. Ceza Dairesi 2015/2683 E. , 2015/28779 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Nitelikli mala zarar verme
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+Mala zarar verme suçu başkasının mülkiyetinde bulunan taşınır veya taşınmaz malın kısmen veya tamamen yıkılması, tahrip edilmesi, yok edilmesi, bozulması kullanılamaz hâle getirilmesi veya kirletilmesiyle oluşur. Bu bakımdan, söz konusu suç, seçimlik hareketli bir suçtur. Yıkma, yalnızca taşınmazlar için söz konusudur. Taşınmazın önceki kullanış biçimine uygun olarak bir daha kullanılamaz duruma getirilmesini ifade eder. Yok etme, suça konu şeyin maddî varlığını ortadan kaldırmaktır. Bozma, suça konu şeyin, amacına uygun olarak kullanılması olanağını ortadan kaldırmaktır. Kirletme, başkasının binasının duvarına yazı yazmak, resim yapmak, afiş ve ilân yapıştırmak şeklinde gerçekleştirilmektedir.
+...nda hükümlü olan sanığın yatakhane kısmına çıkan merdivenlere dolap, yatak, ranza, battaniye gibi malzemelerle barikat kurarak yangın çıkardığı, çıkan yangında ceza infaz kurumu demirbaşına kayıtlı bir adet sünger yatağın yandığı, bu suretle sanığın yakarak kamu malına zarar verme suçunu işlediğinin iddia edildiği olayda;
+28/06/2014 tarih ve 29044 sayılı Resmi Gazete ‘de yayımlanarak yürürlüğe giren 6545 sayılı Kanun'un 65. maddesiyle 5237 sayılı TCK'nın 152/2-son maddesinde yapılan değişikliğe göre, mala zarar verme suçunun yakarak, yakıcı veya patlayıcı madde kullanılarak işlenmiş olması halinde artırım miktarının öngörüldüğü bölümde yer alan, “verilecek ceza iki katına kadar artırılır” cümlesindeki “iki katına” ibaresinin çıkartılarak yerine “bir katına” ibaresinin eklenmiş olması ve 5237 sayılı TCK'nın 152/1 maddesinde yapılan değişikliğe göre ise, öngörülecek ceza miktarının üst sınırının altı yıldan dört yıla indirilmesi ile sanık hakkında hüküm kurulurken alt sınırdan uzaklaşılarak ceza tertip edilmesi karşısında söz konusu kanun değişikliğine göre sanığın hukuki durumunun yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, 16/09/2015 tarihinde oybirliğiyle karar verildi.
