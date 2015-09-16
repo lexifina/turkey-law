@@ -1,0 +1,9 @@
+13. Ceza Dairesi 2013/28940 E. , 2015/13997 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Karşılıksız yararlanma
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+02.07.2012 tarihinde kabul edilip 28344 sayılı Resmi Gazetede yayımlanan ve 05.07.2012 tarihinde yürürlüğe giren 6352 sayılı Yargı Hizmetlerinin Etkinleştirilmesi Amacıyla Bazı Kanunlarda Değişiklik Yapılması Ve Basın Yoluyla İşlenen Suçlara İlişkin Dava Ve Cezaların Ertelenmesi Hakkındaki Kanunun Geçici 2. maddesinin l. fıkrası uyarınca aynı maddenin 2. fıkrası gereğince, şikayetçi kurumun zararını tazmin etmesi halinde sanık hakkında ceza verilmesine yer olmadığına karar verilmesi gerektiği hususu gözetilerek, katılan kurumun 11.02.2013 tarihli yazısında, 479,87 TL değerinde ödeme yapıldığının, 29.01.2013 havale tarihli yazısında ise 1.238,33 TL değerinde ödeme yapıldığının belirtildiğinin anlaşılması karşısında; öncelikle ödeme iradesini ortaya koyan sanığın, ödeme yaptığı yanılgısı içerisinde olabileceği gözönünde tutularak, yaptığı ödemelerin (bilirkişi tarafından hesaplanan) suça konu tutanağa ilişkin olup olmadığının ve ödemelerin kurum zararını karşılayıp karşılamadığının belirlenmesi, karşılamadığının tespiti halinde ise sanığa bilirkişi tarafından hesaplanan 20,41 YTL değerindeki kaçak kullanım bedelini (yapılan kısmi ödeme çıkarıldıktan sonra kalan) ödeyerek şikayetçi kurumun zararını gidermesi halinde 6352 sayılı Yasanın Geçici 2/2. maddesi gereğince hakkında ceza verilmesine yer olmadığına karar verileceğine dair bildirimde bulunularak sonucuna göre karar verilmesi zorunluluğu,
+Bozmayı gerektirmiş, sanık ...'nın temyiz itirazı bu itibarla yerinde görülmüş olduğundan, hükmün açıklanan nedenle tebliğnameye aykırı olarak BOZULMASINA, 16.09.2015 gününde oybirliğiyle karar verildi.
