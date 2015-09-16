@@ -1,0 +1,7 @@
+6. Hukuk Dairesi 2015/5186 E. , 2015/7341 K.
+
+"İçtihat Metni"MAHKEMESİ : Sulh Hukuk Mahkemesi
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı kira bedelinin tespiti davasına dair karar, davalı tarafından süresi içinde temyiz edilmiş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Dava, kira bedelinin tespiti istemine ilişkindir. Mahkemece istemin kısmen kabulüne 01.05.2014 tarihinden geçerli olmak üzere kira parasının brüt 3.375 TL olarak tespitine karar verilmiş, hüküm davalı vekili tarafından temyiz edilmiştir.
+Dosya kapsamına, toplanan delillere, mevcut deliller mahkemece takdir edilerek karar verilmiş olmasına ve takdirde de bir isabetsizlik bulunmamasına göre davalı vekilinin diğer temyiz itirazları yerinde değildir. Ancak, davacı net 1.100 TL olarak ödenen kira parasının net 4000-TL olarak tespitini istemiş, mahkemece kira parasının brüt 3.375 TL olarak tespitine karar verilmiştir. Yargılama giderlerinin davada kabul ve red edilen miktarlar dikkate alınmak suretiyle hesaplama yapılmaması usul ve yasaya aykırı ise de hükümdeki bu yanlışlığın düzeltilmesi için yeniden yargılama yapılarak hüküm verilmesine gerek olmadığından hüküm fıkrasının 7.bendindeki "350,77-TL" rakamının çıkartılarak yerine "315,69 TL" ibaresinin yazılmak suretiyle hükmün DÜZELTİLEREK ONANMASINA ve aşağıda yazılı temyiz giderinin temyiz edenden alınmasına, 16/09/2015 tarihinde oybirliğiyle karar verildi.
