@@ -1,0 +1,14 @@
+13. Hukuk Dairesi 2014/20433 E. , 2015/27096 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın reddine yönelik olarak verilen hükmün süresi içinde davacı avukatınca temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+
+KARAR
+
+Davacı,davalıdan 22.11.2011 tarihli sözleşme ile araç satın aldığını, aracın hasarlı olduğunu davalının gizlediğini ,aracı değerinin altında 3.kişiye sattığını, alış fiyatı ile satış fiyatı arasında değer kaybı oluştuğunu ileri sürerek 10.000 TL değer kaybı alacağının davalıdan tahsiline karar verilmesini istemiştir.
+Davalı, davanın reddini dilemiştir.
+Mahkemece, araçta değer kaybı talebi hasar esnasında aracın mülkiyeti üzerinde olan kişi tarafından yapılabileceği, aracın kayıtlı hasarları davacının mülkiyetinde meydana gelmediğinden, hasar kaynaklı değer kaybının davalıdan talep edilemeyeceği gerekçeleri ile davanın reddine karar verilmiş, hüküm davacı tarafından temyiz edilmiştir.
+Taraflar arasındaki uyuşmazlık, Borçlar Kanununun 194 ve devamı maddelerinde düzenlenen, ayıba karşı tekeffül hükümlerinden kaynaklanmaktadır. Davacının, satın aldığı araçla ilgili olarak Trafik Şube Müdürlüğü'nce tutulan kayıtları, aracın sigorta kayıtlarını, ... kayıtlarını inceleme, ...'e... atarak bilgi edinme yükümlülüğü de yoktur. Davalı taraf, satış öncesinde davacıyı aracın hasarlı olduğu konusunda bilgilendirdiğini veya davacının bu hususu bildiğini ispatlayamamıştır. Satışa konu araç hukuki ayıplıdır. Satıcı ayıpların varlığını bilmese bile onlardan sorumludur. Davalı satıcının ayıba karşı tekeffül borcu bulunmaktadır. Bu nedenle davacının sözleşmeden dönmesi haklı nedene dayanmaktadır.
+Somut olayda, davacının 22.11.2011 tarihinde davalıdan satın aldığı aracın 24.11.2006,9.12.2009,18.12.2009 ve 15.12.2010 tarihli hasar kayıtları mevcuttur.Yine Sigorta... ve ... Merkezinin yazısına göre 3.3.2011 tarihinde maddi hasarlı kaza yaptığı anlaşılmaktadır. Davacının olayda kusurundan söz edilemez. Az yukarıda açıklanan ilkeler doğrultusunda ayıba karşı tekeffül hükümleri gereğince davacı uğradığı zararları akidi olan davalıdan isteyebilir. Davacı BK 194 ve sonraki ayıba karşı tekeffül maddeleri hükümlerine göre davalıdan tazminat istemekte haklıdır. Mahkemece davacının talep edebileceği tazminat miktarı konusunda uzman bilirkişi aracılığı ile taraf, mahkeme ve Yargıtay denetimine elverişli şekilde araştırılıp tespit edilerek hasıl olacak sonuca uygun şekilde karar verilmesi gerekirken, yazılı şekilde davanın reddi usul ve yasaya aykırı olup bozma nedenidir
+SONUÇ: Yukarıda açıklanan nedenlerle temyiz olunan kararın davacı yararına BOZULMASINA, peşin alınan 25,20 TL harcın istek halinde iadesine, 16/09/2015 gününde oybirliğiyle karar verildi.
