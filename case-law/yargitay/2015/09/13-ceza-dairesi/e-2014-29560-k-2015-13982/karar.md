@@ -1,0 +1,14 @@
+13. Ceza Dairesi 2014/29560 E. , 2015/13982 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık, mala zarar verme, konut dokunulmazlığını ihlal
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+I-Sanık hakkında mala zarar verme suçundan kurulan hükmün incelenmesinde;
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre sanık ...'un temyiz itirazı yerinde görülmemiş olduğundan reddiyle eleştiri dışında usul ve kanuna uygun bulunan hükmün tebliğnameye uygun olarak ONANMASINA,
+II-Sanık hakkında hırsızlık ve konut dokunulmazlığını ihlal suçlarından kurulan hükümlerin incelenmesinde;
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre; suçun sanık tarafından işlendiğini kabulde ve nitelendirmede usul ve yasaya aykırılık bulunmadığı anlaşılmış, diğer temyiz itirazları da yerinde görülmemiştir.
+Ancak;
+Şikayetçinin saat 20:00 sıralarında evden ayrıldığını, saat 23:30 sıralarında evine geldiğinde hırsızlık eyleminin gerçekleştiğini anladığı, sanığın aşamalardaki savunmasında ise suç saatine ilişkin açıklamada bulunmayışı dikkate alındığında, TCK'nın 6/1-e maddesine göre, eylemin gece gerçekleştiğine dair kesin delil bulunmadığı halde, şüpheden sanık yararlanır ilkesi gereği hırsızlık ve konut dokulunmazlığını ihlal eylemlerinin gündüz vakti işlendiğinin kabul edilmesi gerekirken TCK'nın 143 ve 116/4. maddelerince artırım yapılıp yazılı şekilde hükümler kurularak sanık hakkında fazla ceza tayin edilmiş olması,
+Bozmayı gerektirmiş, sanık ...'un temyiz itirazı bu itibarla yerinde görülmüş olduğundan hükmün açıklanan nedenle tebliğnameye uygun olarak BOZULMASINA, bozma nedeni yeniden yargılama yapılmasını gerektirmediğinden 5320 sayılı Yasanın 8/1. maddesi aracılığıyla CMUK’un 322. maddesinin verdiği yetkiye dayanılarak sanık hakkında hırsızlık suçu ile ilgili hüküm fıkrasından TCK'nın 143. maddesine ilişkin bölüm karardan çıkartılması suretiyle; hakimin takdir hakkına dokunulmadan sanık hakkında TCK'nın 142/1-b maddesi uyarınca sonuç olarak 2 yıl hapis cezası ile cezalandırılması konut dokunulmazlığını ihlal suçu ile ilgili hüküm fıkrasından da TCK'nın 116/4. maddesine ilişkin bölüm karardan çıkartılması suretiyle; hakimin takdir hakkına dokunulmadan sanık hakkında hırsızlık suçu bakımından TCK'nın 142/1-b maddesi uyarınca sonuç olarak 2 yıl hapis cezası ile cezalandırılması konut dokunulmazlığını ihlal suçu bakımından ise TCK'nın 116/1 maddesi uyarınca sonuç olarak 6 ay hapis cezası ile cezalandırılması tümcelerinin eklenmesi suretiyle, diğer yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 16.09.2015 tarihinde oybirliği ile karar verildi
