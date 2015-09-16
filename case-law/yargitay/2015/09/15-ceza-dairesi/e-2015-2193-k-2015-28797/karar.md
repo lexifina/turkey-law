@@ -1,0 +1,17 @@
+15. Ceza Dairesi 2015/2193 E. , 2015/28797 K.
+
+"İçtihat Metni"
+Tebliğname No : 15 - 2013/277893
+
+İNCELENEN KARARIN;
+MAHKEMESİ : Avanos Asliye Ceza Mahkemesi
+TARİHİ : 02/07/2013
+NUMARASI : 2013/128 (E) ve 2013/202 (K)
+SANIK : O.. O..
+SUÇ : Mala zarar verme
+
+Dosya incelenerek gereği düşünüldü;
+Mala zarar verme suçu başkasının mülkiyetinde bulunan taşınır veya taşınmaz malın kısmen veya tamamen yıkılması, tahrip edilmesi, yok edilmesi, bozulması kullanılamaz hâle getirilmesi veya kirletilmesiyle oluşur. Bu bakımdan,söz konusu suç,seçimlik hareketli bir suçtur. Yıkma yalnızca taşınmazlar için söz konusudur. Taşınmazın önceki kullanış biçimine uygun olarak bir daha kullanılamaz duruma getirilmesini ifade eder. Yok etme, suça konu şeyin maddî varlığını ortadan kaldırmaktır. Bozma, suça konu şeyin, amacına uygun olarak kullanılması olanağını ortadan kaldırmaktır. Kirletme, başkasının binasının duvarına yazı yazmak, resim yapmak, afiş ve ilân yapıştırmak şeklinde gerçekleştirilmektedir.
+Şikayetçi M.. Ö..'in, kardeşi şikayetçi F.. Ö.. adına tescilli Renault Clio marka aracı 25/04/2013 günü akşam saat 20:00 sıralarında ikamet ettiği .......Sk. No:18'de bulunan evinin önüne park ederek istirahat için evine girdiği, ancak 26/04/2013 günü sabah saat:04:55 sıralarında ikamet önünde park halinde bulunan aracın yandığı olay yerinde hızlandırıcı madde içerikli pet şişe ve yangın artığı kalıntısının elde edildiği ve bunun üzerine şikayetçi M.. Ö..'in ikametinde bulunan ve olay yerini gören kameranın görüntülerin yapılan incelemesinde, 26/04/2013 tarihi saat:03:31 sıralarında siyah şalvar pantolonlu mavi kota benzer kısa montlu saçları olmayan hafif kilolu göbekli 40-45 yaşlarında orta boylu bir erkek şahsın sağ elinde şişeye benzer bir nesne ile aracın arkasından yaklaşarak pet şişede bulunan yakıcı maddeyi araca döküp ateşe verdiği ve bu şekilde aracın yanmaya başladığının tespit olunduğu, şikayetçi M.. Ö..'in kamera kaydında gördüğü aracı yakan şahsın daha önceden aralarında husumet bulunan sanık O.. O.. olduğunu teşhis ettiği, yapılan araştırma neticesi sanığın Tokat Açık Ceza İnfaz Kurumu'nda hükümlü iken özel izinle Avanos İlçesi'ne geldiği ve atılı suçu da izinli bulunduğu 26/04/2013 tarihinde işlediği böylece sanığın üzerine atılı yakarak mala zarar verme suçunu işlediği iddia edilen olayda;
+Tüm dosya kapsamındaki delillerin birlikte değerlendirilmesi neticesinde, kamera kaydının düşük kalitede olmasından ötürü Adli Tıp Kurumunca herhangi bir tespitte bulunulmasının mümkün olmadığı, her ne kadar tutanakta şikayetçilerin beyanı üzerine suça konu eylemi gerçekleştiren kişinin sanık O.. O.. olduğunun tespit edildiği belirtilmiş ise de, mahkeme huzurunda kamera görüntülerindeki şahsın kim olduğunu teşhis edemediklerini beyan etmeleri karşısında, davaya konu yakarak mala zarar verme suçunu sanığın gerçekleştirdiği hususunda her türlü şüpheden uzak kesin bir delil elde edilemediği, suç tarihinden önce başka suçtan cezaevinde bulunan sanığın suç işlendiği tarihler arasında cezaevinden izin alarak ayrılmasının tek başına bu suçu işlediğine delil teşkil etmeyeceği gerekçesine dayanan mahkemenin kabülünde bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, o yer Cumhuriyet savcısının temyiz itirazlarının reddiyle hükmün ONANMASINA, 16/09/2015 tarihinde oy birliğiyle karar verildi.
