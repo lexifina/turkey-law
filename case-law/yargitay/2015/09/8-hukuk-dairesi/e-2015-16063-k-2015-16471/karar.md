@@ -1,0 +1,15 @@
+8. Hukuk Dairesi 2015/16063 E. , 2015/16471 K.
+
+"İçtihat Metni"MAHKEMESİ : Konya 2. İcra Hukuk Mahkemesi
+TARİHİ : 04/02/2014
+NUMARASI : 2014/139-2014/219
+
+Yukarıda tarih ve numarası yazılı Mahkeme kararının müddeti içinde temyizen tetkiki davacı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden Daire'ye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+
+KARAR
+
+İİK'nun 36. maddesi gereğince; ilâma karşı istinaf veya temyiz yoluna başvuran borçlu, hükmolunan para veya eşyanın resmî bir mercie depo edildiğini ispat eder yahut hükmolunan para veya eşya kıymetinde İcra Mahkemesi tarafından kabul edilecek taşınır rehni veya esham veya tahvilât veya taşınmaz rehni veya muteber banka kefaleti gösterirse veya borçlunun hükmolunan para ve eşyayı karşılayacak malı mahcuz ise icranın geri bırakılması için bölge adliye mahkemesi veya Yargıtay'dan karar alınmak üzere İcra Müdürü tarafından kendisine uygun bir süre verilir.
+Somut olayda, 24.01.2014 tarihinde alacaklı tarafından borçlu aleyhine ilamlı takip başlatıldığı, borçlu tarafça İş Bankasının 300.000 TL bedelli kesin ve süresiz teminat mektubunun dosyaya ibraz edildiği, 04.02.2014 tarihinde borçlu vekilinin tehir-i icra kararı getirebilmek için İcra Müdürlüğü'nden mehil belgesi aldığı, bu sırada takibin kesinleşmesi üzerine alacaklı vekilinin talebiyle ve İcra Müdürlüğü'nün 23/01/2014 tarihli kararıyla borçlunun menkul ve gayrimenkulleri ile bankalardaki hak ve alacakları üzerine haciz konulmasına karar verildiği, borçlu vekilinin İcra Mahkemesi'ne başvurarak, dosya borcunun tamamını karşılayan teminat mektubunu takip dosyasına ibraz etmiş olmalarına rağmen, mevcut hacizlerin kaldırılması taleplerinin İcra Müdürlüğü'nce reddedildiğini belirterek takip dosyasındaki tüm hacizlerin kaldırılmasını istediği, Mahkemece, şikayetin kabulüne, İcra Müdürlüğü'nün 04/02/2014 tarihli kararının iptaline ve takip dosyasında borçlu adına konulan tüm hacizlerin kaldırılmasına karar verildiği, hükmün alacaklı vekili tarafından temyiz edildiği anlaşılmaktadır.
+İİK’nun 36. maddesine dayanılarak mehil vesikası verilmesi ve bilahare tehir-i icra kararının sunulması sadece takibi olduğu yerde durdurur, daha önce yapılmış hacizlerin kaldırılmasını sağlamaz. Bu nedenle hacizlerin kaldırılması da doğru olmamıştır.
+Bu durumda Mahkemece, şikayete konu İcra Müdürlüğü'nün 04/02/2014 tarihli kararının doğru olduğu gözetilerek şikayetin reddine karar verilmesi gerekirken yazılı şekilde karar verilmesi isabetsizdir.
+SONUÇ: Alacaklı vekilinin temyiz itirazlarının kabulü ile Mahkeme kararının yukarıda yazılı nedenlerle 6100 sayılı HMK'nun Geçici 3. maddesi yollamasıyla 1086 sayılı HUMK'nun 428. ve İİK'nun 366. maddeleri uyarınca BOZULMASINA, taraflarca HUMK'nun 388/4. (HMK m. 297/ç) ve İİK'nun 366/3. maddeleri gereğince Yargıtay Daire ilamının tebliğinden itibaren ilama karşı 10 gün içinde karar düzeltme isteğinde bulunulabileceğine ve 25,20 TL peşin harcın istek halinde temyiz eden davacıya iadesine 16.09.2015 tarihinde oybirliğiyle karar verildi.
