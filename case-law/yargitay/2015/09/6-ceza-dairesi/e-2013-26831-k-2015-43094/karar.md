@@ -1,0 +1,11 @@
+6. Ceza Dairesi 2013/26831 E. , 2015/43094 K.
+
+"İçtihat Metni"Tebliğname No : 6 - 2012/178892
+MAHKEMESİ : Bakırköy 10. Ağır Ceza Mahkemesi
+TARİHİ : 28/02/2012
+NUMARASI : 2008/367 (E) ve 2012/55 (K)
+SUÇ : Yağma
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya görüşüldü:
+
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve Hakimler Kurulunun takdirine göre; sanıklar M.. D.. ve C.. D.. savunmanlarının temyiz itirazları yerinde görülmemiş olduğundan reddiyle usul ve yasaya uygun olan hükmün tebliğname gibi ONANMASINA, 16.09.2015 tarihinde oybirliği ile karar verildi.
