@@ -1,0 +1,15 @@
+13. Ceza Dairesi 2014/28558 E. , 2015/13842 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık, mala zarar verme, konut dokunulmazlığını ihlal
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+I-Sanık hakkında mala zarar verme suçundan kurulan hükmün incelenmesinde;
+Hükmolunan cezanın miktar ve türüne göre; 21/07/2004 tarihinde yürürlüğe giren 5219 sayılı Kanunun 3-B maddesiyle değişik 1412 sayılı CMUK’un 305/1.maddesi gereğince hüküm tarihine göre temyizi olanaklı olmadığından sanık ...’nun temyiz isteğinin 5320 sayılı Yasanın 8/1.maddesi yollamasıyla 1412 sayılı CMUK'un 317. maddesi gereğince tebliğnameye uygun olarak REDDİNE,
+II-Sanık hakkında hırsızlık ve konut dokunulmazlığını ihlal suçlarından kurulan hükümlerin incelenmesinde;
+Olay gecesi hırsızlık yaptığından şüphelendiği için sanığın kendi evinde kalmasına müsaade etmeyen, evinin bahçesine sanık tarafından koyulan ve içerisinde suça konu eşyaların bulunduğu çuvalı bulup kolluk görevlilerine teslim eden .. .ın beyanı üzerine sanığın tespit edildiği, bir kısım suça konu eşyanın da bu şekilde müştekiye iadelerinin sağlandığı, olaydan 3 gün sonra 120 TL değerindeki parfümün sanığın evinde yapılan aramada ele geçirilip müştekiye iade edildiği, çalınan cep telefonunun ise müştekiye iade edilmediğinin anlaşıldığı olayda, sanık tarafından etkin pişmanlığa dayalı bir iadenin söz konusu olmadığı gözetilmeden, hırsızlık suçundan kurulan hükümde TCK'nın 168/1. maddesi ile cezasından indirim yapılması aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre; suçların sanık tarafından işlendiğini kabulde ve nitelendirmede usul ve yasaya aykırılık bulunmadığı anlaşılmış, diğer temyiz itirazları da yerinde görülmemiştir.
+Ancak;
+6352 sayılı yasanın 100. maddesi ile CMK'nın 324. maddesinin dördüncü fıkrasına eklenen cümle gereğince, sanığa yüklenen yargılama giderinin 6183 sayılı Amme Alacaklarının Tahsil Usulü Hakkında Kanunun 106. maddesindeki terkin edilmesi gereken tutardan az olması,
+Bozmayı gerektirmiş, sanığın temyiz itirazı bu itibarla yerinde görülmüş olduğundan, hükmün açıklanan nedenle tebliğnameye uygun olarak BOZULMASINA, bozma nedeni yeniden yargılama yapılmasını gerektirmediğinden, 5320 sayılı Yasanın 8/1. maddesi yollamasıyla 1412 sayılı CMUK'un 322. maddesinin verdiği yetkiye dayanılarak, hüküm fıkrasında yargılama giderleri ile ilgili bölümde yer alan “sanıktan alınarak hazineye gelir kaydına” ibaresinin çıkarılarak, yerine ''6183 sayılı Amme Alacaklarının Tahsil Usulü Hakkında Kanunun 106. maddesindeki terkin edilmesi gereken tutardan az olması nedeniyle 5271 sayılı CMK'nın 324/4. maddesi uyarınca Devlet Hazinesine yüklenmesine” ibaresinin eklenmesi suretiyle, eleştiri dışında diğer yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 16.09.2015 tarihinde oy birliği ile karar verildi.
