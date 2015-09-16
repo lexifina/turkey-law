@@ -1,0 +1,7 @@
+1. Ceza Dairesi 2015/4036 E. , 2015/4571 K.
+
+"İçtihat Metni"MAHKEMESİ : Ağır Ceza Mahkemesi
+SUÇ : Eşini öldürmeye teşebbüs
+
+1- Sanık hakkında uyulan bozma ilamında da yer almasına rağmen 5237 sayılı TCK’nun 58. maddesinin uygulanmaması, aleyhe temyiz bulunmadığından bozma nedeni yapılmamıştır.
+2- Toplanan deliller karar yerinde incelenip, sanık ...'in katılan eşine karşı öldürmeye teşebbüs suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suç niteliği tayin, takdire ilişen cezayı azaltıcı sebebin niteliği takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre verilen hükümde eleştiri ve düzeltme nedenleri dışında isabetsizlik görülmemiş olduğundan sanık müdafiinin vasfa yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle, Türkiye Cumhuriyeti Anayasası’nın 90. maddesi son fıkrası ve Avrupa İnsan Hakları Sözleşmesinin 6/3-c maddesi uyarınca, 5271 sayılı CMK’nun 150, 234 ve 239. Maddeleri gereğince, sanık ve katılan için Baro tarafından görevlendirilen zorunlu müdafii ücretlerinin yargılama gideri olarak tahsiline karar verilmesi yasaya aykırı ise de, bu husus yeniden yargılamayı gerektirmediğinden, hüküm fıkrasında masraf dökümünde yer alan 561,00.TL müdafii ücretinin çıkarılmasına ve yargılama gideri toplamının 41,35.TL olarak değiştirilmesine, karar verilmek suretiyle DÜZELTİLEN hükmün tebliğnamedeki düşünce gibi ONANMASINA, 16/09/2015 gününde oybirliği ile karar verildi.
