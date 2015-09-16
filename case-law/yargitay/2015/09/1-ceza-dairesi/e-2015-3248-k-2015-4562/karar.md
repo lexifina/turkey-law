@@ -1,0 +1,7 @@
+1. Ceza Dairesi 2015/3248 E. , 2015/4562 K.
+
+"İçtihat Metni"MAHKEMESİ : Ağır Ceza Mahkemesi
+SUÇ : Kasten öldürmeye teşebbüs
+
+1-) Oluşa ve dosya içeriğine göre; sanık ..'in av tüfeği ile mağdur ..’a ateş ederek sağ kolundan vurduğu, sinir ve tendon kesileriyle karakterize lezyon, radius kemik kırığı, radial ve median sinirlerde dejenerasyon meydana getirerek, hayati tehlike geçirmeden, 25 gün iş ve gücüne engel olacak, uzuv tatili oluşacak şekilde yaraladığı olayda, 9-15 yıl arasında hapis cezası öngören 5237 sayılı TCK.nun 35. maddesinin uygulanması sırasında, meydana gelen zarar ve tehlikenin ağırlığı birlikte dikkate alınarak makul bir ceza tayin edilmesi gerekirken 9 yıl hapis cezası verilmesi aleyhe temyiz bulunmadığından bozma nedeni sayılmamıştır.
+2-) Toplanan deliller karar yerinde incelenip, sanık ..'in mağdur ..'ı kasten öldürmeye teşebbüs suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suç niteliği tayin, takdire ilişen cezayı azaltıcı sebebin nitelik ve derecesi takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre bozmaya uyularak verilen hükümde eleştiri nedeni dışında isabetsizlik görülmemiş olduğundan, sanık müdafiinin beraat kararı verilmesi gerektiğine, suç niteliğine, sair nedenlere yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle, hükmün tebliğnamedeki düşünce gibi ONANMASINA,16/09/2015 gününde oybirliği ile karar verildi.
