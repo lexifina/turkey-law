@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2015/8613 E. , 2015/14402 K.
+
+"İçtihat Metni"Tebliğname No : 5 - 2015/215755
+
+Dolandırıcılık suçundan sanık Y.. B.. ve suç ortaklarının yapılan yargılanmaları sırasında; Denizli 3. Ağır Ceza Mahkemesiyle Denizli 4. Ağır Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine ve iddianamede olayın anlatılış biçimine göre; her iki mahkemenin dava dosyaları arasında sanıkları ve suçları yönünden şahsi, hukuki ve fiili irtibat bulunmadığı anlaşılmakla, davaların birlikte yürütülmesinde yarar görülmediğinden, Denizli 3. Ağır Ceza Mahkemesinin 2015/31 Esas sayılı dava dosyası ile Denizli 4. Ağır Ceza Mahkemesinin 2011/244 Esas sayılı dava dosyalarının BİRLEŞTİRİLMESİNE YER OLMADIĞINA, davaların ayrı ayrı yürütülmesine, Denizli 3. Ağır Ceza Mahkemesinin 12/05/2015 gün ve 2015/31 Esas sayılı BİRLEŞTİRME KARARININ KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 16/09/2015 tarihinde oybirliğiyle karar verildi.
