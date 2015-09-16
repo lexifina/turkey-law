@@ -1,0 +1,10 @@
+16. Hukuk Dairesi 2014/20483 E. , 2015/10518 K.
+
+"İçtihat Metni"MAHKEMESİ : İSKENDERUN KADASTRO MAHKEMESİ
+TARİHİ : 24/09/2014
+NUMARASI : 2013/4-2014/8
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kullanım kadastrosu sırasında K. Köyü çalışma alanında bulunan 1449 (eski 1314) parsel sayılı 698,95 metrekare yüzölçümündeki taşınmaz, kadastro tutanağının beyanlar hanesine, 6831 sayılı Yasa'nın 2/B maddesi uyarınca orman sınırları dışına çıkarıldığı ve 1990 yılından itibaren M.. C..'nun fiili kullanımında bulunduğu şerhi verilerek tarla vasfıyla ve 1450 (eski 1315) parsel sayılı 1365,99 metrekare yüzölçümündeki taşınmaz, kadastro tutanağının beyanlar hanesine, 6831 sayılı yasanın 2/B maddesi uyarınca orman sınırları dışına çıkarıldığı şerhi yazılarak çalılık vasfıyla Maliye Hazinesi adına tespit edilmiştir. Davacı A.. C.., taşınmazların evvelinde bütün halinde olup müşterek muristen intikal ettiği ve tüm mirasçıların hak sahibi olduğu iddiasına dayanarak mirasçılar adına tescil istemiyle dava açmıştır. Mahkemece yapılan yargılama sonunda; davanın kabulüne, 1449 (eski 1314) ve 1450 (Eski 1315) parsel sayılı taşınmazların kadastro tespitlerinin iptali ile beyanlar hanelerine "Taşınmaz 6831 sayılı Kanun'un 2/B maddesi uyarınca Hazine adına orman sınırları dışına çıkartılmıştır. Taşınmaz Ahmet oğlu 1930 doğumlu Osman Cerrahoğlu mirasçılarının kullanımındadır." şerhi verilerek tarla vasfı ile Hazine adına tapuya tesciline karar verilmiş; hüküm, davalı Hazine vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına,
+16.09.2015 gününde oybirliği ile karar verildi.
