@@ -1,0 +1,6 @@
+1. Ceza Dairesi 2015/4005 E. , 2015/4549 K.
+
+"İçtihat Metni"MAHKEMESİ : Ağır Ceza Mahkemesi
+SUÇ : Kasten yaralamak, 6136 sayılı Kanuna muhalefet etmek.
+
+Dairemizin 16.04.2015 tarih ve 2279-2384 sayılı ilamı ile "yokluğunda verilen karar kendisine tebliğ edilmeyen kamu malına zarar verme suçundan katılan maliye ...si vekili ...'un 5271 sayılı CMK'nun 260. maddesi uyarınca hükmü temyize yetkisi bulunduğundan, adı geçene Yasanın 291. maddesi uyarınca "hükmün tebliğinden itibaren yedi gün içinde hükmü veren mahkemeye bir dilekçe verilmesi veya zabıt katibine yapılacak bir beyanla hükmü temyiz edebileceği"ni gösterir açıklamalı tebligatla birlikte 11.12.2012 tarihli gerekçeli kararın tebliği ile tebligatı gösteren belge ve verilirse temyiz dilekçesi ile bu durumda düzenlenecek ek tebliğnameyle birlikte Dairemize iadesi için dosyanın incelenmeksizin mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığı'na tevdiine "karar verildiği, mahkeme tarafından kararın tebliğ edildiği maliye ....si vekilinin hükmü süresinde temyiz ettiği halde dosyanın ek tebliğname düzenlenmeden gönderildiği anlaşılmakla, ek tebliğname düzenlenmesi, sağlandıktan sonra dosyanın Dairemize iadesi için Yargıtay Cumhuriyet Başsavcılığına (TEVDİİNE), 16.09.2015 gününde oybirliği ile karar verildi.
