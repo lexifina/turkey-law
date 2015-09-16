@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2015/7835 E. , 2015/14325 K.
+
+"İçtihat Metni"Tebliğname No : 5 - 2015/71267
+
+Resmi belgede sahtecilik, özel belgede sahtecilik ve görevi kötüye kullanma suçlarından sanık S.. K.. ve suç ortaklarının yapılan yargılanmaları sırasında; İstanbul Anadolu 54. Asliye Ceza Mahkemesiyle İstanbul Anadolu 8. Ağır Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine göre; her iki mahkemenin dava dosyaları arasında sanıklar, suçlar ve olaylar yönünden şahsi, hukuki ve fiili irtibat bulunduğu anlaşılmakla, davaların birlikte yürütülmesinde yarar görüldüğünden, İstanbul Anadolu 54. Asliye Ceza Mahkemesinin 2014/957 E. sayılı dava dosyası ile İstanbul Anadolu 8. Ağır Ceza Mahkemesinin 2014/114 E. sayılı dava dosyalarının BİRLEŞTİRİLMESİNE, davanın İstanbul Anadolu 8. Ağır Ceza Mahkemesinin 2014/114 E. sayılı dosyası üzerinden yürütülmesine, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 16/09/2015 tarihinde oybirliğiyle karar verildi.
