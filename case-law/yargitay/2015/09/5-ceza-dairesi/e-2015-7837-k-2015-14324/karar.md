@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2015/7837 E. , 2015/14324 K.
+
+"İçtihat Metni"Tebliğname No : 5 - 2015/140168
+
+Silahlı terör örgütüne üye olmak ve terör örgütünün propagandasını yapmak suçlarından sanık Z.. Ç.. ve suç ortaklarının yapılan yargılanmaları sırasında; Adana 3. Ağır Ceza Mahkemesiyle İzmir 6. Ağır Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine göre her iki mahkemenin dava dosyaları arasında suç tarihleri ve olayları yönünden hukuki ve fiili irtibat bulunmamasına, dosyaların geldiği aşamaya ve onaylı örneklerinin getirilmesi olanağına göre; davaların birlikte yürütülmesinde yarar görülmediğinden, Adana 3 Ağır Ceza Mahkemesinin 2014/218 Esas sayılı dava dosyası ile İzmir 6. Ağır Ceza Mahkemesinin 2014/109 Esas sayılı dava dosyalarının BİRLEŞTİRİLMESİNE YER OLMADIĞINA, davaların ayrı ayrı yürütülmesine, Adana 3. Ağır Ceza Mahkemesinin 2014/218 Esas, 2015/137 Karar sayılı BİRLEŞTİRME KARARININ KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 16/09/2015 tarihinde oybirliğiyle karar verildi.
