@@ -1,0 +1,10 @@
+10. Hukuk Dairesi 2015/8818 E. , 2015/15332 K.
+
+"İçtihat Metni"Mahkemesi : İş Mahkemesi
+
+Dava, yurtdışında Türk vatandaşlığında geçen borçlanmaya esas süreleri talep tarihinde Türk vatandaşı olma şartı aranmaksızın 3201 sayılı Kanunun kapsamında borçlanabileceğinin tespiti istemine ilişkindir.
+Mahkemece, ilamında belirtildiği şekilde davanın kabulüne karar verilmiştir.
+Hükmün, davalı Kurum vekili tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+6100 sayılı Hukuk Muhakemeleri Kanununun “Taleple bağlılık ilkesi” başlığını taşıyan 26'ncı maddesinde hakimin, tarafların istem sonuçlarıyla bağlı olduğu, ondan fazlasına veya başka bir şeye karar veremeyeceği açıklanmış olmakla, hukuk yargılamasına “istemle bağlılık” ilkesi egemen kılınmıştır. Bu çerçevede; davacının yurtdışında Türk vatandaşlığında geçen borçlanmaya esas süreleri başvuru tarihinde Türk vatandaşı olma şartı aranmaksızın borçlanabileceğinin tespitine karar verilmesini istemesine karşın, henüz uyuşmazlık konusu olmayan hangi sigortalılık statüsünde borçlanma yapacağını da belirleyecek ve taleple bağlılık ilkesini ihlal edecek şekilde hüküm kurulmuş olması, usul ve yasaya aykırı olup, bozma nedenidir.
+Ne var ki; bu hususun düzeltilmesi yeniden yargılama yapılmasını gerektirmediğinden hüküm bozulmamalı, 6217 sayılı Kanunun 30'uncu maddesi ile 6100 sayılı Hukuk Muhakemeleri Kanunu'na eklenen Geçici 3'üncü madde atfıyla uygulanmakta olan 1086 sayılı Hukuk Muhakemeleri Kanununun 438'inci maddesi gereğince düzeltilerek onanmalıdır.
+SONUÇ : Hükmün üçüncü paragrafında yer alan ''Davacının Türkiye'de sigortalılığının bulunması sebebiyle borçlanmanın 5510 SY nın 4/1-a maddesi kapsamında kabul edilmesi gerektiğinin tespitine'' sözcüklerinin silinerek hüküm fıkrasından çıkartılmasına ve hükmün bu şekliyle DÜZELTİLEREK ONANMASINA, 17.09.2015 günü oybirliğiyle karar verildi.
