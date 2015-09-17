@@ -1,0 +1,7 @@
+6. Hukuk Dairesi 2014/8843 E. , 2015/7398 K.
+
+"İçtihat Metni"MAHKEMESİ : Asliye Hukuk Mahkemesi
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı müdahalenin önlenmesi, tazminat ve kira bedelinin indirilmesi davasına dair karar, davacı tarafından süresi içinde temyiz edilmiş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Dava, kiralanana yapılan haksız müdahalenin önlenmesi, eski hale getirmeden kaynaklanan tazminat istemi ile kira bedelinin indirilmesi istemlerine ilişkindir. Mahkemece, şartları oluşmadığından davanın esastan reddine karar verilmiş, hüküm davacı tarafından temyiz edilmiştir.
+Taraflar arasında uyuşmazlık konusu olmayan 01.05.2000 başlangıç tarihli ve bir yıl süreli kira sözleşmesi ile ..Caddesi . nolu yerin “düğün salonu” olarak kullanılmak üzere kiralandığı, kira sözleşmesinden kiraya verenin ... adına vekaleten davalı ..., kiracıların ise.... ve...olduğu anlaşılmaktadır. Kiracılar arasında zorunlu dava arkadaşlığı olup birlikte dava açmaları gerekir. Kiracılardan ... ...’nın tek başına dava açtığı anlaşıldığından davanın bu nedenle reddine karar verilmesi gerekirken yazılı gerekçeyle esastan reddine karar verilmesi doğru değil ise de, bu durum yeniden yargılamayı gerektirmediğinden gerekçenin 6100 sayılı HMK.ya 6217 Sayılı Kanunla eklenen geçici 3.madde hükmü gözetilerek HUMK.nın 438.maddesi uyarınca düzeltilmesine ve bu düzeltilmiş şekli ile ONANMASINA ve aşağıda yazılı temyiz harcının temyiz edene iadesine, 17/09/2015 tarihinde oybirliğiyle karar verildi.
