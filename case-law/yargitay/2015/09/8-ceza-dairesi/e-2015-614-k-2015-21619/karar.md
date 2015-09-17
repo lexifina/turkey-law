@@ -1,0 +1,5 @@
+8. Ceza Dairesi 2015/614 E. , 2015/21619 K.
+
+"İçtihat Metni" Bilişim suçundan sanık ... hakkında 07.12.2011 tarihli verilen hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanmasına ve TCK.nun 244/2. maddesi uyarınca hükümlülüğüne dair; ... Asliye Ceza Mahkemesinin 29.11.2013 gün, 2013/457 esas, 2013/742 karar sayılı hükmün süresi içinde Yargıtay'ca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelendi:
+Gereği görüşülüp düşünüldü:
+Yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin soruşturma sonucunda oluşan inanç ve takdirine, suçun oluşumuna ve niteliğine uygun kabul ve uygulamasına, hukuka uygun, yasal ve yeterli olarak açıklanan gerekçeye göre sanığın, suç kastının bulunmadığına yönelik temyiz itirazları yerinde görülmediğinden reddiyle hükmün (ONANMASINA), 17.09.2015 gününde oybirliğiyle karar verildi.
