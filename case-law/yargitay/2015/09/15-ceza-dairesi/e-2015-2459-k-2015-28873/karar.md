@@ -1,0 +1,10 @@
+15. Ceza Dairesi 2015/2459 E. , 2015/28873 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Nitelikli (kamu malına) mala zarar verme, görevi yaptırmamak için direnme
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+Mala zarar verme suçu başkasının mülkiyetinde bulunan taşınır veya taşınmaz malın kısmen veya tamamen yıkılması, tahrip edilmesi, yok edilmesi, bozulması kullanılamaz hâle getirilmesi veya kirletilmesiyle oluşur. Bu bakımdan, söz konusu suç, seçimlik hareketli bir suçtur. Yıkma, yalnızca taşınmazlar için söz konusudur. Taşınmazın önceki kullanış biçimine uygun olarak bir daha kullanılamaz duruma getirilmesini ifade eder. Yok etme, suça konu şeyin maddî varlığını ortadan kaldırmaktır. Bozma, suça konu şeyin, amacına uygun olarak kullanılması olanağını ortadan kaldırmaktır. Kirletme, başkasının binasının duvarına yazı yazmak, resim yapmak, afiş ve ilân yapıştırmak şeklinde gerçekleştirilmektedir.
+Somut olayda; hakkında yakalama kararları bulunan ve bu nedenle aranmakta olan ve yakalanıp Kartal C. Başsavcılığına sevkedilen, oradan da şikayetçi-polis memuru Hasan'ın sevk ve idaresindeki 94-814 kod no.lu ekip minibüsü ile doktor raporu alınmak üzere Devlet Hastanesine götürülmekte olan sanığın, aracın sol orta camının sürgülü ikinci kısmını bir fırsatını bularak kırıp, araçtan kaçmayı başarması sonucu, görevli memurlarca yapılan takip neticesinde yakalandığında, onların vazifelerini yapmalarını engelleyecek şekilde kendini yere atıp, şikayetçilere tekme-yumruk vurarak aktif direnç göstermesi eylemlerinin "nitelikli (kamu malına) mala zarar verme" ve "zincirleme görevi yaptırmamak için direnme" suçlarını oluşturduğunu takdir eden mahkemenin kabul ve uygulamalarında bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın yerinde görülmeyen temyiz itirazlarının reddiyle, hükümlerin ONANMASINA, 17.09.2015 tarihinde oybirliğiyle karar verildi.
