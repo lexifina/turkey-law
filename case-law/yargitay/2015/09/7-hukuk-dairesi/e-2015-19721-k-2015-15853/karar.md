@@ -1,0 +1,8 @@
+7. Hukuk Dairesi 2015/19721 E. , 2015/15853 K.
+
+"İçtihat Metni"Asliye Hukuk Mahkemesi
+(İş Mahkemesi Sıfatıyla)
+Dava Türü : İşe iade
+
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtay'ca incelenmesi davacı vekili tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Dosyadaki yazılara, kararın dayandığı delillerle kanuni gerektirici sebeplere ve özellikle mahkemece dosya içerisinde bulunan istifa dilekçesinin işveren tarafından baskı ile alındığının kabulü isabetli olmakla birlikte, davacının iş akdinin fuhşa aracılık edenlerle ilişki içinde olması nedeniyle feshedildiğinin, fuhşa yönelik operasyon kapsamında davacının tanık olarak ifadesine başvurulmuş olmasının ... Cumhuriyet Başsavcılığı tarafından işverene bildirilmesi ile feshe konu edilen eylemin öğrenildiğinin, bu eylemin fesih için haklı bir neden oluşturmayacağının ancak davacının kalorifer yakma işçisi olarak çalıştığı işyerinin Yüksek Öğrenim ve Kredi Yurtlar Kurumuna bağlı bir erkek öğrenci yurdu olduğu dikkate alındığında işverenin davacı ile çalışması beklenemeyeceğinden feshin geçerli nedene dayalı olduğunun kabul edilmesi gerektiğinin anlaşılmasına göre, davanın feshin geçerli nedene dayalı olması nedeniyle reddine karar verilmesi gerekirken, feshi haklı kabul eden mahkeme gerekçesi yerinde değil ise de karar sonucu itibariyle doğru olduğundan davacının yerinde bulunmayan tüm temyiz itirazlarının reddiyle hükmün bu gerekçe ile ONANMASINA, aşağıda yazılı temyiz harcının davacıya yükletilmesine, 17.09.2015 gününde oybirliğiyle KESİN olarak karar verildi.
