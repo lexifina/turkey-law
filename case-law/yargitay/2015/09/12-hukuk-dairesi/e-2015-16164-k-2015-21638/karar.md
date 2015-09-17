@@ -1,0 +1,12 @@
+12. Hukuk Dairesi 2015/16164 E. , 2015/21638 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki borçlular tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Borçlu şirketin icra mahkemesine başvurusunda, satış ilanı tebliğ işleminin usulsüz olduğunu ileri sürerek ihalenin feshini istediği, mahkemece, istemin reddine karar verildiği anlaşılmaktadır.
+7201 sayılı Tebligat Kanunu’nun (Değişik fıkra: 11/01/2011-6099 S.K./9.mad.) 35/4. maddesine göre; “Daha önce tebligat yapılmamış olsa bile, tüzel kişiler bakımından resmî kayıtlardaki adresleri esas alınır ve bu madde hükümleri uygulanır.” hükmüne yer verilmiştir.
+Tebligat Yönetmeliğinin “Değiştirilen adresin bildirilmesi zorunluluğu ve yapılacak işlemler” başlıklı 57.maddesinin 4.fıkrasında ise; “Daha önce tebligat yapılmamış olsa bile, tüzel kişiler bakımından ana statü, sicil, tüzük ve kuruluş senedi gibi resmî kayıtlardaki adresleri esas alınır ve bu madde hükümleri uygulanır.” hususu yer almaktadır.
+Somut olayda, borçlu şirketin Ticaret Sicilinde kayıtlı "..." adresine çıkartılan satış ilanı tebligatının 17.06.2014 tarihinde “Tebligat Kanunu'nun 35. maddesi uygulanmış olup en yakın komşusu...'e haberdar edildi” şerhiyle TK'nun 35. maddesi uyarınca tebliğ edildiği görülmektedir. Tebligat Yönetmeliğini 57.maddesinin 2.fıkrası, uyarınca ek-1 yer alan (6) numaralı örneğe göre düzenlenecek tebliğ evrakının bir nushası adresin kapısına yapıştırılmadığından Tebligat Kanunu’nun 35.maddesine göre yapılan tebliğ işlemi usulsüzdür.
+İİK'nun 127.maddesi gereğince, satış ilanının borçluya tebliği zorunlu olup, borçluya satış ilanının tebliğ edilmemesi veya usulsüz tebliğ edilmesi başlı başına ihalenin feshi sebebidir.
+O halde; mahkemece, borçlunun şikayetinin kabulü ile ihalenin feshine karar verilmesi gerekirken yazılı şekilde istemin reddi yönünde hüküm tesisi isabetsizdir.
+SONUÇ : Borçluların temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 17/09/2015 gününde oybirliğiyle karar verildi.
