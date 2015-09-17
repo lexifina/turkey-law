@@ -1,0 +1,8 @@
+19. Ceza Dairesi 2015/2709 E. , 2015/4568 K.
+
+"İçtihat Metni"Tebliğname No : KYB - 2015/109849
+
+Borçlunun ödeme şartını ihlâli suçundan sanık B.. G..’nun beraatine dair Kocaeli 1. İcra Ceza Mahkemesinin 19/12/2014 tarihli ve 2014/710 esas, 2014/1043 karar sayılı kararına karşı müşteki vekili tarafından yapılan itirazın kabulü ile anılan kararın ortadan kaldırılmasına ilişkin Kocaeli 2. İcra Ceza Mahkemesinin 16/01/2015 tarihli ve 2015/1 değişik iş sayılı kararı aleyhine Adalet Bakanlığının 23/03/2015 gün ve 20346 sayılı kanun yararına bozma istemini içeren yazısı ekindeki dava dosyası Yargıtay Cumhuriyet Başsavcılığının 03/04/2015 gün ve KYB.2015-109849 sayılı ihbarnamesi ile daireye verilmekle okundu.
+Anılan ihbarnamede;
+Dosya kapsamına göre, mahkemesince sanık adına yapılan tebligatın usulsüz olduğu gerekçesi ile bahse konu beraat kararının kaldırılmasına karar verilmiş ise de, beraat kararına yalnızca müşteki vekilinin itiraz ettiği, sanığın yararına olan hukuk kuralına aykırılık, sanık aleyhine hükmün kaldırılması sonucunu doğuramayacağı hususu gözetilmeksizin, yazılı şekilde karar verilmesinde isabet görülmediği gerekçesiyle 5271 sayılı Ceza Muhakemesi Kanununun 309. maddesi uyarınca anılan kararın kanun yararına bozulması isteminde bulunulmakla gereği görüşülüp düşünüldü;
+Yargıtay Cumhuriyet Başsavcılığının kanun yararına bozma istemine dayanan ihbarname içeriği yerinde görüldüğünden, Kocaeli 2. İcra Ceza Mahkemesinin 16/01/2015 tarihli ve 2015/1 değişik iş sayılı kararının CMK'nın 309/4. maddesi uyarınca BOZULMASINA, müteakip işlemlerin mahallinde mahkemesince yerine getirilmesine, 17/09/2015 tarihinde oybirliğiyle karar verildi.
