@@ -1,0 +1,18 @@
+18. Ceza Dairesi 2015/5615 E. , 2015/5696 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Ceza Mahkemesi
+SUÇ : Hakaret
+HÜKÜM : Mahkumiyet
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede başkaca nedenler yerinde görülmemiştir.
+Ancak;
+1-Hakaret fiillerinin cezalandırılmasıyla korunan hukuki değer, kişilerin onur, şeref ve saygınlığı olup, bu suçun oluşabilmesi için, davranışın kişiyi küçük düşürmeye matuf olarak gerçekleşmesi gerekmektedir. Bir hareketin tahkir edici olup olmadığı bazı durumlarda nispi olup, zamana, yere ve duruma göre değişebilmektedir. Kamu görevlileri veya sivil vatandaşa yönelik her türlü ağır eleştiri veya rahatsız edici sözlerin hakaret suçu bağlamında değerlendirilmemesi, sözlerin açıkça, onur, şeref, ve saygınlığı rencide edebilecek nitelikte somut bir fiil veya olgu isnadını veya sövmek fiilini oluşturması gerekmektedir. Olay günü katılanla arasında önceye dayalı anlaşmazlık bulunan sanığın katılana güvenmediğini beyan ederek kendisini bir başkasının aramasını talep ederken söylediği sözlerinin muhattabının onur, şeref ve saygınlığını rencide edebilecek tarzda somut bir fiil isnadı ya da sövme içermediği, dolayısıyla hakaret suçunun unsurları itibari ile oluşmadığı gözetilmeden, sanığın beraati yerine mahkumiyetine karar verilmesi,
+2-Kabule göre de;
+a-) TCK'da hapis cezası ile adli para cezasının seçenekli yaptırım olarak öngörüldüğü hallerde, TCK'nın 61. maddesinde öngörülen ölçütlere göre somut olay irdelenip, anılan Kanunun 3. maddesindeki fiilin ağırlığı ile orantılı ceza ve güvenlik tedbirine hükmolunur ilkesi de gözetilerek, seçenekli yaptırımlardan hangisinin seçildiğinin gösterilmesi, sonra da alt ve üst sınırlar arasında temel cezanın belirlenmesi gerekir.
+Her ne kadar TCK'nın 125/3. maddesinde hapis cezasının alt sınırının 1 yıldan az olamayacağı düzenlenmiş ise de, bu düzenlemenin temel cezanın adli para cezası olarak seçilmesine engel olmayacağı, ancak adli para cezasının tercih edilmesi halinde, suç tarihi TCK'nın 61/9. maddesine ek yapan 06.12.2006 tarih ve 5560 sayılı Kanunun yürürlüğe girdiği 19.12.2006 tarihinden sonraysa, gün biriminin alt sınırının 365 günden az olamayacağı dikkate alınarak temel cezanın belirlenmesi gerekirken, tekerrüre esas sabıkası bulunmayan sanık hakkında, gerekçesi gösterilmeksizin hapis cezasının tercih edilmesi,
+b-) Hakaret suçunun gerçekleştiği tam olarak belirlenerek aleni yerlerden olup olmadığının tartışılmaması,
+c-) Suç tarihi itibariyle sanığın kesinleşmiş bir mahkumiyetinin bulunmaması karşısında, sanığın kişilik özellikleri, duruşmadaki tutum ve davranışları, pişmanlığı göz önünde bulundurularak, yeniden suç işleyip işlemeyeceği konusunda değerlendirme yapılıp, sonucuna göre bir karar verilmesi gerektiği gözetilmeden, “sanık hakkında daha önce hagb kararı verilmiş olduğu anlaşıldığından” biçimindeki kanuni olmayan gerekçe ile hükmün açıklanmasının geri bırakılmasına yer olmadığına karar verilmesi,
+d-) Temel ceza alt sınırdan belirlenmesine karşın gerekçesi gösterilmeksizin denetim süresinin alt sınırdan uzaklaşılarak tayin edilmesi suretiyle çelişkiye düşülmesi,
+Kanuna aykırı, sanık ...'ın temyiz nedenleri yerinde görüldüğünden, tebliğnamedeki düşünceye uygun olarak, HÜKMÜN BOZULMASINA, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın esas/hüküm mahkemesine gönderilmesine, 17/09/2015 tarihinde oy birliğiyle karar verildi.
