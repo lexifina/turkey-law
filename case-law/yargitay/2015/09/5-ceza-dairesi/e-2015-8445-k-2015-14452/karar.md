@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2015/8445 E. , 2015/14452 K.
+
+"İçtihat Metni"Tebliğname No : 5 - 2015/209495
+
+Kasten öldürme ve 6136 sayılı Yasaya muhalefet suçlarından sanık Murat Öncel'in yapılan yargılanması sırasında; Samsun 1. Ağır Ceza Mahkemesiyle Şanlıurfa 1. Ağır Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamelerde olayın anlatılış biçimine göre her iki mahkemenin dava dosyaları arasında hukuki ve fiili irtibat bulunmakla birlikte Samsun 1. Ağır Ceza Mahkemesindeki dava dosyasındaki bilgi ve belgelerden de yararlanılarak ayrı yargılama yaparak hüküm verme olanağının bulunması karşısında, davaların birlikte yürütülmesinde zorunluluk görülmediğinden Şanlıurfa 1. Ağır Ceza Mahkemesinin 2014/585 Esas sayılı dava dosyası ile Samsun 1. Ağır Ceza Mahkemesinin 2015/12 Esas sayılı dava dosyalarının BİRLEŞTİRİLMESİNE YER OLMADIĞINA, davaların ayrı ayrı yürütülmesine, Şanlıurfa 1.Ağır Ceza Mahkemesinin 2014/585 Esas sayılı BİRLEŞTİRME KARARININ KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 17/09/2015 tarihinde oybirliğiyle karar verildi.
