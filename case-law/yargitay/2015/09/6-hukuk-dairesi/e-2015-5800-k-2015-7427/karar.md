@@ -1,0 +1,6 @@
+6. Hukuk Dairesi 2015/5800 E. , 2015/7427 K.
+
+"İçtihat Metni"MAHKEMESİ : . Sulh Hukuk Mahkemesi
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı alacak davasına dair karar, Dairemizin 19.01.2015 tarih ve 2014/4482 Esas 2015/390 Karar sayılı ilamı ile onanmasına-bozulmasına karar verilmesi üzerine bu kez davacı vekili tarafından yasal süresinde karar düzeltme isteminde bulunulmuş olmakla dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Yargıtay Kararı, davalının 25/03/2015 havale tarihli dilekçesi ile istifa ettiğini bildiren vekili Av...’na 31/03/2015 tarihinde tebliğ edilmiş olup, davalının yeni vekili Av.... ise 25/03/2015 havale tarihli dilekçesi ile dosyaya vekaletnamesini sunarak tüm evrakların kendisine tebliğini talep etmiştir. Dosyada Yargıtay kararının davalının yeni vekiline tebliğine ilişkin belgeye rastlanamamıştır. Bu sebeple Dairemizin 19/01/2015 tarih ve 2014/4482 Esas 2015/390 Karar sayılı ilamının davalının dosyaya vekaletname ibraz eden yeni vekiline tebliği ile buna ilişkin belgenin dosya arasına konulması ondan sonra dosyanın gönderilmesi için dosyanın mahalline GERİ ÇEVRİLMESİNE, 17.09.2015 tarihinde oybirliğiyle karar verildi.
