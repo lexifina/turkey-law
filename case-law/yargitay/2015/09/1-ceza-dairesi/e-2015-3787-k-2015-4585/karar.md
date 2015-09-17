@@ -1,0 +1,8 @@
+1. Ceza Dairesi 2015/3787 E. , 2015/4585 K.
+
+"İçtihat Metni"MAHKEMESİ : Ağır Ceza Mahkemesi
+SUÇ : Tasarlayarak öldürme
+
+Toplanan deliller karar yerinde incelenip, sanık ..'ın, maktul ..'u tasarlayarak öldürme suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suç niteliği tayin, takdire ilişen cezayı azaltıcı sebebin derecesi takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre verilen hükümde düzeltme nedeni dışında bir isabetsizlik görülmemiş olduğundan, sanık müdafiinin “eksik araştırma ile karar verildiğine, meşru savunma ve haksız tahrik hükümlerinin uygulanması gerektiğine”, vesaireye yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle,
+Türkiye Cumhuriyeti Anayasası'nın 90. maddesinin delaleti ile Ülkemizin de taraf olduğu Avrupa İnsan Hakları Sözleşmesi'nin 6/3-c. maddesi gereğince, ayrıca Avrupa İnsan Hakları Mahkemesinin, anılan maddede yer alan ücretsiz müdafii yardımından yararlanma koşullarından “adaletin selametinin gerektirmesi” kıstası ile ilgili yerleşmiş içtihatları dikkate alınarak; sanığın 5271 sayılı CMK'nun 150/3. maddesi gereğince kendisine atanan zorunlu müdafii yardımından ücretsiz olarak faydalanma hakkı bulunduğu halde, yargılama giderleri arasında gösterilmesi hukuka aykırı ise de, bu husus yeniden yargılama yapılmasını gerektirmediğinden,
+1412 sayılı CMUK'nun 322. maddesinin verdiği yetkiye dayanılarak, hüküm fıkrasında yer alan zorunlu müdafii ücretinin çıkartılmasına ve yargılama giderleri toplamının 317,75 TL olarak değiştirilmesine karar verilmek suretiyle DÜZELTİLEN ve re'sen de temyize tâbi bulunan hükmün tebliğnamedeki düşünceye uygun olarak ONANMASINA, 17/ 09/2015 tarihinde oybirliğiyle karar verildi.
