@@ -1,0 +1,10 @@
+7. Ceza Dairesi 2014/8337 E. , 2015/19154 K.
+
+"İçtihat Metni"Tebliğname No : 7 - 2013/134600
+MAHKEMESİ : Gaziantep 1. Asliye Ceza Mahkemesi
+TARİHİ : 20/12/2012
+NUMARASI : 2012/532 (E) ve 2012/1372 (K)
+SUÇ : 4733 sayılı Yasaya aykırılık
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Avukat M. D.'ın 28.12.2012 havale tarihli temyiz dilekçesi ile sanık Ş.. G.. müdafii sıfatıyla, avukat M. O.'un da 28.01.2013 havale tarihli temyiz dilekçesi ile sanık Y.. B.. müdafii sıfatıyla hükmü temyiz ettikleri cihetle, avukat M. D. ve M. O.'un dosyada sanıklar Ş.. G.. ve Y.. B.. müdafiileri olduğuna ilişkin vekaletnamelerinin veya yetki belgelerinin bulunmadığı, sanıkların hazır bulunduğu her hangi bir duruşmaya müdafii sıfatıyla sanıklarla birlikte iştirak etmedikleri anlaşılmakla, anılan avukatlara temyiz tarihi veya öncesi itibariyle sanıklar tarafından verilmiş bir vekaletname olup olmadığı ilgili avukatlardan sorulmak suretiyle araştırılarak varsa dosyaya eklendikten ve avukat M. D.'ın süre tutum dilekçesi ile hükmü temyiz edip gerekçeli kararın tebliğini istediği hususu da gözetilerek gerekçeli karar Avukat M. D.'a tebliğ edildikten, verildiği takdirde ayrıntılı temyiz dilekçesinin eklenmesinden ve ayrıntılı temyiz dilekçesine ilişkin görüşleri içeren ek tebliğname de düzenlendikten sonra iadesi için, ayrıca sanık M.. K.. müdafii 26.12.2012 havale tarihli süre tutum dilekçesi ile hükmü temyiz edip gerekçeli kararın tebliğini istediği halde mahkemece gerekçeli kararın vekil yerine asile tebliğ edildiği anlaşıldığından, anılan tebligat noksanlığı giderilerek, verildiği takdirde ayrıntılı temyiz dilekçesinin eklenmesinden ve ayrıntılı temyiz dilekçesine ilişkin görüşleri içeren ek tebliğname de düzenlendikten sonra Dairemize iade edilmek üzere dosyanın mahalline gönderilmesi için Yargıtay Cumhuriyet Başsavcılığı'na TEVDİİNE, 17.09.2015 günü oybirliğiyle karar verildi.
