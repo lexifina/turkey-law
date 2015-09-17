@@ -1,0 +1,7 @@
+7. Ceza Dairesi 2014/11469 E. , 2015/19188 K.
+
+"İçtihat Metni"MAHKEMESİ : Asliye Ceza Mahkemesi
+SUÇ : 5607 sayılı Yasaya aykırılık
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Sanığın benzer eylemleri nedeniyle hakkında açılan davalar bakımından uyap kayıtlarında yapılan incelemeye göre, Dairemizin 2014/30478 esas sırasına kayıtlı, .Asliye Ceza Mahkemesi'nin 2011/775 esas ve 2013/360 karar sayılı dosyasında, suç tarihinin 05.10.2011, iddianame düzenleme tarihinin ise 15.11.2011 olduğu, yine halen Yargıtay Cumhuriyet Başsavcılığında bulunan ve..esas numarası 2015/197232 olan ...Asliye Ceza Mahkemesi'nin 2015/85 esas ve 2015/221 karar sayılı dosyasında, suç tarihinin 12/10/2011, iddianame düzenleme tarihinin ise 27/10/2011 olduğu gözetilerek, sanığın eylemlerinin TCK'nın 43/1 maddesi kapsamında kalıp kalmadığının belirlenmesi bakımından, anılan dosyaların temyiz incelemesine konu bu dosya ile birleştirildikten sonra tüm delillerin birlikte değerlendirilerek sonucuna göre hüküm kurulması gerektiğinin gözetilmemesi,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görüldüğünden, sair hususları incelenmeyen hükmün 5320 sayılı Yasa'nın 8/1.maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321.maddesi uyarınca BOZULMASINA, 17.09.2015 günü oybirliğiyle karar verildi.
