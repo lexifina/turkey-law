@@ -1,0 +1,8 @@
+19. Ceza Dairesi 2015/2 E. , 2015/4578 K.
+
+"İçtihat Metni"Tebliğname No : KYB - 2014/13010
+
+Seyirden yasaklı kişinin kanunda belirtilen şekilde kolluk kuvvetine müracaat etmemesi suçundan sanık A.. B..’ın, 6222 sayılı Sporda Şiddet Ve Düzensizliğinin Önlenmesine Dair Kanun’un 18/9, 5237 sayılı Türk Ceza Kanunu’nun 62/1 ve 52/1-2. maddeleri gereğince 400,00 Türk Lirası adlî para cezası ile cezalandırılmasına dair İstanbul Anadolu 3. Sulh Ceza Mahkemesinin 20/09/2013 tarihli ve 2013/387 esas, 2013/848 karar sayılı kararı aleyhine Adalet Bakanlığının 06/01/2014 gün ve 807 sayılı kanun yararına bozma istemini içeren yazısı ekindeki dava dosyası Yargıtay Cumhuriyet Başsavcılığının 14/01/2014 gün ve KYB.2014-13010 sayılı ihbarnamesi ile daireye verilmekle okundu.
+Anılan ihbarnamede;
+Dosya kapsamına göre, sanık hakkındaki seyir yasağı kararının İstanbul Anadolu 16. Ağır Ceza Mahkemesinin 2011/63 esas sayılı dosyasında yapılan yargılama sırasında, 24/02/2012 tarihli ara kararıyla kaldırılmış olması karşısında, sanığın üzerine atılı suçtan beraati yerine yazılı şekilde mahkûmiyetine karar verilmesinde, isabet görülmediği gerekçesiyle 5271 sayılı Ceza Muhakemesi Kanununun 309. maddesi uyarınca anılan kararın kanun yararına bozulması isteminde bulunulmakla gereği görüşülüp düşünüldü;
+Yargıtay Cumhuriyet Başsavcılığının kanun yararına bozma istemine dayanan ihbarname içeriği yerinde görüldüğünden, İstanbul Anadolu 3. Sulh Ceza Mahkemesinin 20/09/2013 tarihli ve 2013/387 esas, 2013/848 karar sayılı kararının CMK'nın 309/4-d. maddesi uyarınca BOZULMASINA, sanığın atılı suçtan BERAATİNE, tayin olunan cezanın çektirilmemesine, 17/09/2015 tarihinde oybirliğiyle karar verildi.
