@@ -1,0 +1,24 @@
+21. Hukuk Dairesi 2014/26723 E. , 2015/16892 K.
+
+"İçtihat Metni"MAHKEMESİ : Bakırköy 25. İş Mahkemesi
+TARİHİ : 06/11/2014
+NUMARASI : 2013/3-2014/412
+
+Davacı, iş kazası sonucu malüliyetinden doğan maddi ve manevi tazminatın ödetilmesine karar verilmesini istemiştir.
+Mahkeme ilamında belirtildiği şekilde, isteğin kısmen kabulüne karar vermiştir.
+Hükmün taraf vekillerince temyiz edilmesi üzerine temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tesbit edildi.
+
+K A R A R
+
+1-Dosyadaki yazılara, toplanan delillere, hükmün dayandığı gerektirici nedenlere göre; tarafların aşağıdaki bendin kapsamı dışında kalan sair temyiz itirazlarının reddine,
+2-Dava, zararlandırıcı sigorta olayı sonucu sürekli iş göremezliğe uğrayan sigortalının maddi ve manevi zararlarının giderilmesi istemine ilişkindir.
+Mahkemece, davanın kısmen kabulüne karar verilmiştir.
+Tazminatın saptanmasında, zarar ve tazminata doğrudan etkili olan işçinin net geliri, bakiye ömrü, iş görebilirlik çağı, iş göremezlik oranı, kusur dağılımı, Sosyal Güvenlik Kurumu tarafından bağlanan gelirin ilk peşin sermaye değeri ve ödenen geçici iş göremezlik ödeneği gibi tüm verilerin hiçbir kuşku ve duraksamaya yer vermeyecek şekilde öncelikle belirlenmesi gerektiği tartışmasızdır. Öte yandan tazminat miktarının işçinin kaza tarihindeki bakiye ömrü esas alınarak aktif ve pasif dönemde elde edeceği kazançlar toplamından oluştuğu yönü ise söz götürmez. Başka bir anlatımla, işçinin günlük net geliri tespit edilerek bilinen dönemdeki kazancı mevcut veriler nazara alınarak iskontolama ve artırma işlemi yapılmadan hesaplanacağı, bilinmeyen dönemdeki kazancının ise; 60 yaşına kadar (aktif) dönemde, bilinen son kazancının yıllık olarak %10 arttırılıp %10 iskontoya tabi tutulması suretiyle, 60 yaşından sonrada bakiye ömrüne kadar (pasif) dönemde ise asgari geçim indirimi dikkate alınmaksızın hesaplanacak net asgari ücretle elde edeceği kazançların ortalama yöntemine başvurulmadan her yıl için ayrı ayrı hesaplanacağı Yargıtay'ın oturmuş ve yerleşmiş görüşlerindendir.
+Öteyandan, 6101 sayılı Türk Borçlar Kanununun Yürürlüğü ve Uygulama Şekli Hakkındaki Kanun 01.07.2012 tarihinde yürürlüğe girmiştir. Kanunun 2. maddesine göre “Türk Borçlar Kanununun kamu düzenine ve genel ahlaka ilişkin kuralları, gerçekleştirildikleri tarihe bakılmaksızın bütün fiil ve işlemlere uygulanır”. hükmüne yer verilmiştir. Dairemizin ve giderek Yargıtay'ın yerleşmiş görüşleri, Kurumca bağlanan gelirlerin peşin sermaye değerinin ve geçici işgöremezlik ödeneklerinin hesaplanan zarardan indirilmesi, Kurumun rücu hakkının korunması ve mükerrer ödemeyi önleme ilkesine dayandığından, kamu düzenine ilişkin olarak kabul edilmiştir. Kaldı ki, 6098 sayılı Kanunun 55. maddesi de emredici bir hükme yer verdiğinden gerçekleştiği tarihe bakılmaksızın tüm fiil ve işlemlere uygulanmalıdır.
+Yine, 6100 sayılı HMK'nın 326. maddesine göre Kanunda yazılı hâller dışında, yargılama giderlerinin, aleyhine hüküm verilen taraftan alınmasına karar verilir. Davada iki taraftan her biri kısmen haklı çıkarsa, mahkeme, yargılama giderlerini tarafların haklılık oranına göre paylaştırır. Aleyhine hüküm verilenler birden fazla ise Mahkeme yargılama giderlerini, bunlar arasında paylaştırabileceği gibi, müteselsilen sorumlu tutulmalarına da karar verebilir.
+Somut olayda, maddi tazminat hesabında davacıya SGK tarafından ödenen geçici iş göremezlik ödeneğinin davalı işverene rücu edilebilir kısmının, hesaplanan maddi zarardan tenzili gerekirken, geçici iş göremezlik ödeneğinin rücu edilebilir kısmı hesaplanmadan, bütün olarak, tenzil edilip maddi zararın tespit edilmesi suretiyle yerleşik içtihatlara ve TBK.nın 55. maddesine aykırı olacak şekilde hüküm kurulması ve yargılama giderlerinin tarafların haklılık oranına göre paylaştırılması sırasında taraflarca yapılan yargılama giderlerinin miktarları ve bunların paylaştırma oranları konusunda hata yapılması doğru olmamıştır.
+Yapılacak iş; Davacıya Kurumca ödenen geçici iş göremezlik ödeneğinin işverene rücu edilebilir kısmının hesaplanarak, bu miktarın hükme esas alınan bilirkişi hesap raporunda belirlenen maddi zarar tutarından tenzil edilmesi suretiyle davacının nihai maddi zararını belirlemek, oluşacak sonuca ve tarafların davadaki haklılık oranlarına göre yargılama giderleri hakkında bir karar verilmesinden ibarettir.
+Mahkemece, bu maddi ve hukuki olgular göz önünde tutulmaksızın hüküm kurulması usul ve yasaya aykırı olup bozma nedenidir.
+O halde, tarafların bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ: Hükmün yukarıda açıklanan nedenlerle BOZULMASINA,temyiz harcının istek halinde temyiz edenlere iadesine
+17/09/2015 gününde oybirliğiyle karar verildi.
