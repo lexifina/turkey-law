@@ -1,0 +1,12 @@
+17. Ceza Dairesi 2015/18681 E. , 2015/6142 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Mühür bozma
+HÜKÜM : Beraat
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle incelenerek, gereği görüşülüp düşünüldü:
+1-Sanık hakkında karşılıksız yararlanma suçundan kurulan hükmün temyiz incelemesinde;
+Dosya ve duruşma tutanakları içeriğine, kararın dayandığı gerekçeye ve takdire göre, katılan vekilinin temyiz nedeni yerinde görülmemiş olduğundan reddiyle usul ve kanuna uygun ve takdire dayalı bulunan hükmün tebliğnameye uygun olarak ONANMASINA,
+2- Sanık hakkında mühür bozma suçundan kurulan hükmün temyiz incelemesinde;
+15.03.2010 tarihinde elektriği kesilip mühürlenen sayacın, mührünü bozup elektriği açtığının 15.06.2010 tarihinde yapılan tespitle anlaşıldığı ve bu tarihte elektrik kesilip yeniden sayaç mühürlendiği, sanığın elektriği tekrar açtığını, 13.08.2010 tarihli tespit tutanağı ile belirlendiği, dolayısıyla katılan kurumca yapılan mührün konuluş amacına aykırı olarak kesilen elektriğin yeniden bağlanması nedeni ile mühür bozma suçunun unsurları oluştuğu halde, hatalı gerekçe ile sanık hakkında mühür bozma suçundan yazılı şekilde beraat kararı verilmesi,
+Bozmayı gerektirmiş, katılan vekilinin temyiz nedeni bu itibarla yerinde görülmüş olduğundan, hükmün açıklanan nedenle tebliğnameye aykırı olarak BOZULMASINA, 17.09.2015 gününde oybirliğiyle karar verildi.
