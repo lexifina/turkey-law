@@ -1,0 +1,7 @@
+12. Hukuk Dairesi 2015/16744 E. , 2015/21934 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının onanmasını mutazammın 26.03.2015 tarih ve 2014/31672 Esas, 2015/7467 Karar sayılı daire ilamının müddeti içinde tashihen tetkiki şikayetçi tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+İcra mahkemesi kararlarından hangilerinin temyiz olunabileceği özel hükümlerle ve genel olarak da İİK.nun 363. maddesinde birer birer açıklanıp gösterilmiştir. Bunların dışında kalan mahkeme kararları kesindir. Yargıtay’ca incelenmesi istenen karar, ihale öncesi satışa hazırlık işlemlerine ilişkin olup İİK'nun 363. maddesinde tespit edilen kararlar arasına girmeyip kesin nitelikte bulunduğundan Dairemizce temyiz dilekçesinin reddine karar verilmesi gerekirken, sehven maddi hataya dayalı olarak temyiz isteminin incelenerek mahkeme kararının onandığı anlaşıldığından şikayetçinin karar düzeltme isteminin kabulü gerekmiştir.
+SONUÇ : Şikayetçinin karar düzeltme itirazlarının kabulü ile Dairemizin 26.03.2015 tarih ve 2014/31672 E.- 2015/7467 K. sayılı ilamının “2” nolu bendinden yer alan “onama” kararının yukarıda açıklanan nedenlerle kaldırılmasına, şikayetçinin temyiz dilekçesinin yukarıda açıklanan nedenlerle (REDDİNE), 17.09.2015 gününde oybirliğiyle karar verildi.
