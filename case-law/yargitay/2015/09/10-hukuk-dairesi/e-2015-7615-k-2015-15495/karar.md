@@ -1,0 +1,4 @@
+10. Hukuk Dairesi 2015/7615 E. , 2015/15495 K.
+
+"İçtihat Metni"... adına Av. ... ile ... adına Av. ... arasındaki dava hakkında ... İş Mahkemesi'nden verilen 18.07.2014 günlü ve 2014/2436-2014/1942 karar sayılı hükmün, davalı Kurum Avukatı tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Davacıya ait, 16.05.2013 tarihli ve 24.12.2013 tarihli 3201 sayılı Kanun kapsamındaki borçlanma talepleri hakkında yapılan işlemler ve ödemelere ilişkin ilgili tüm kayıt ve belgelerin bulunduğu davalı Kurum nezdindeki şahsi sicil dosyası eksiksiz, okunaklı, onaylı suretleri davalı Kurumdan celbedilip, dosyaya eklendikten sonra gönderilmek üzere, dosyanın mahalline GERİ ÇEVRİLMESİNE, temyiz itirazlarının bu noksanlıklar giderilip dosya geldikten sonra incelenmesine, 17.09.2015 gününde oybirliğiyle karar verildi.
