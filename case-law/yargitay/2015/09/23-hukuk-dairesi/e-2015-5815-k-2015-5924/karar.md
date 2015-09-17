@@ -1,0 +1,14 @@
+23. Hukuk Dairesi 2015/5815 E. , 2015/5924 K.
+
+"İçtihat Metni"MAHKEMESİ : Eskişehir Asliye Ticaret Mahkemesi
+TARİHİ : 26/05/2015
+NUMARASI : 2014/245-2015/366
+
+Taraflar arasındaki kooperatif üyeliğinden ihraç kararının iptali davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kabulüne yönelik olarak verilen hükmün süresi içinde davalı vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Davacı vekili, müvekkili ile davalı kooperatif arasında sözleşme yapıldığını, bu sözleşmeye göre müvekkilinin borcunun bitmesi üzerine kooperatife üye olarak kaydının yapıldığını, fakat 20.09.2011 gün ve 80 sayılı kararı ile müvekkilinin aidat borcunu ödemediği gerekçesiyle üyeliğinin iptal edildiğini, müvekkiline borcunun bulunduğuna ilişkin hiçbir ikaz yazısı gönderilmediğini, çünkü müvekkilinin yurtdışında ikamet ettiğini, kanunda belirtilen süreler beklenmeden ihraç kararı verildiğini ileri sürerek, kooperatif yönetim kurulunun 20.09.2011 gün ve 80 sayılı müvekkilinin ortaklıktan ihracına ilişkin kararının iptaline karar verilmesini talep ve dava etmiştir.
+Davalı vekili, davacının kooperatif üyeliğine kayıt için herhangi bir resmi belge vermediğini, kooperatif hesabına para yatırmadığını, 31.10.2008 tarihli protokol adı altındaki kayıtların anasözleşmeye ve 1163 sayılı Kanuna aykırı olduğundan davacının kooperatif üyeliğinin iptal edildiğini, 26.06.2011 tarihli genel kurula herhangi bir itiraz olmadığından genel kurul kararının geçerli olduğunu, ayrıca davanın hak düşürücü süre geçtikten sonra açıldığını savunarak, davanın reddini istemiştir.
+Mahkemece, iddia, savunma, deliller ve tüm dosya kapsamına göre; davacının ihraç kararının davalı kooperatifçe davacıya usulen tebliğ edilmediği, davacının anılan kooperatifte 2 üyeliği bulunmasına rağmen her iki ihtar ve ihraç kararında davacının hangi üyelikten dolayı ne kadar borcunun olduğunun ve hangi üyelik dolayısı ile ihraç edildiğinin ihraç kararında belirtilmediği, davalı kooperatifin ihraç kararının anasözleşme ve yasal mevzuata aykırı olduğu gerekçesiyle davanın kabulü ile davacının, davalı S.S. Şirinkent Konut Yapı Kooperatifi'nin üyeliğinden ihracına ilişkin Yönetim Kurulu'nun 20.09.2011 tarih, 80 sayılı kararının iptaline karar verilmiştir.
+Kararı, davalı vekili temyiz etmiştir.
+Dosyadaki yazılara, kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davalı vekilinin temyiz itirazları yerinde görülmemiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, davalı vekilinin tüm temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, alınması gereken harç peşin yatırıldığından yeniden harç alınmasına yer olmadığına, kararın tebliğinden itibaren 15 gün içerisinde karar düzeltme yolu açık olmak üzere, 17.09.2015 tarihinde oybirliğiyle karar verildi.
