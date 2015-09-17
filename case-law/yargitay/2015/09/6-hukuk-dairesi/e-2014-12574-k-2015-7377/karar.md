@@ -1,0 +1,9 @@
+6. Hukuk Dairesi 2014/12574 E. , 2015/7377 K.
+
+"İçtihat Metni"MAHKEMESİ : Sulh Hukuk Mahkemesi
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı itirazın iptali davasına dair karar, davacı tarafından süresi içinde temyiz edilmiş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Dava, faydalı masrafların tahsili amacı ile başlatılan icra takibine itirazın iptali istemine ilişkindir. Mahkemece davalı okul aile birliğinin taraf sıfatının bulunmadığı ve husumetin... Bakanlığına yöneltilmesi gerekçesi ile davanın reddine karar verilmiş, hüküm davacı tarafından temyiz edilmiştir.
+Takibe dayanak yapılan ve hükme esas alınan 27/04/2011başlangıç tarihli ve beş yıl süreli kira sözleşmesi konusunda taraflar arasında bir uyuşmazlık bulunmamaktadır. Okul Aile Birliği...Temel Kanun'una göre ilgili yönetmelik hükümleri doğrultusunda kurulmuş olup, kamu tüzel kişiliği statüsü tanınmamıştır. Buna karşın yönetmelik hükümleri gereğince Okul Aile Birliğine özel hukuk alanında hukuki işlem, kiralama sözleşmesi yapma yetkisi verilmiştir. Bu durumda davalı Okul Aile Birliğinin tüzel kişiliği bulunmadığından pasif husumet ehliyeti bulunmamaktadır. Ancak Okul Aile Birliğine karşı açılan davanın ... ... Bakanlığına karşı açıldığının kabulü gerekir. Bu nedenle... Bakanlığına davanın yöneltilerek dava dilekçesinin tebliğ edilmesi taraf teşkili sağlandıktan sonra işin esasının incelenmesi gerekirken yazılı gerekçeyle davanın reddine karar verilmesi doğru değildir.
+Hüküm bu nedenle bozulmalıdır.
+SONUÇ: Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulü ile 6100 sayılı HMK. ya 6217 Sayılı Kanunla eklenen geçici 3.madde hükmü gözetilerek HUMK.nın 428.maddesi uyarınca hükmün BOZULMASINA, istek halinde peşin alınan temyiz harcının temyiz edene iadesine, 17/09/2015 tarihinde oybirliğiyle karar verildi.
