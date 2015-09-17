@@ -1,0 +1,14 @@
+9. Ceza Dairesi 2015/604 E. , 2015/6200 K.
+
+"İçtihat Metni"Mahkemesi : Ağır Ceza
+Suç : Uyuşturucu madde ticareti yapma
+Hüküm : 1- Sanıklar ... hakkında: TCK'nın 188/3-4, 62, 52, 53, 54, 63. maddeleri uyarınca mahkumiyet ve müsadere 2- Sanık ... hakkında: Beraat
+
+Sanık... hakkındaki hükmün müdafii tarafından yasal süresi içinde 15.01.2013 tarihinde temyiz edilmesinden sonra sanığın 01.09.2015 tarihli dilekçesi ile temyizden vazgeçtiği anlaşıldığından adı geçen sanık yönünden inceleme yapılmamıştır.
+1- Sanık ... hakkındaki hükmün incelenmesinde:
+Yapılan yargılama sonunda yüklenen suçun sanık tarafından işlendiğinin sabit olmadığı, gerekçeleri gösterilerek mahkemece kabul ve takdir kılınmış olduğundan Cumhuriyet savcısının yerinde görülmeyen temyiz itirazlarının reddiyle, beraate ilişkin hükmün ONANMASINA,
+2- Sanıklar ... hakkındaki hükümlerin incelenmesinde ise:
+Sanıklar müdafileri ve sanık...'in tüm temyiz itirazlarının reddine, ancak;
+İşlenen bir fiil ile birden fazla suçun oluşmasına sebebiyet verilmesi halinde ihlal edilen her bir suç bakımından ilgili kanun maddesinde verilmesi öngörülen soyut cezanın nev'i ve miktarı dikkate alınarak en ağır cezayı gerektiren suçun belirlenmesi ve uygulamanın buna göre yapılması, bu belirleme yapılırken suçlardan birinin teşebbüs aşamasında kalmasının öneminin bulunmadığı gözetilerek teşebbüs aşamasında kalan suçun tamamlanmış haline göre öngörülen cezanın nev'i ve miktarının esas alınması, ancak bu halde sonuç cezanın diğer suç esas alınarak belirlenecek sonuç cezadan da aşağı olmaması gerekir.
+Bu açıklamalar ışığında somut olaya gelince; suça konu uyuşturucu maddenin Atatürk Havalimanının "şut altı" kısmı olarak tabir edilen pasaport sonrası gümrük alanı içinde ele geçirildiği, sanıkların tek olan fiillerinin "teşebbüs aşamasında kalan uyuşturucu madde ihraç etme" ve "uyuşturucu madde nakletme" suçlarını oluşturduğu, TCK'nın 188.maddesinin 1. fıkrasında düzenlenen uyuşturucu madde ihraç etme suçu için öngörülen hapis cezasının suç tarihi itibariyle on yıldan yirmi yıla kadar, aynı maddenin 3. fıkrasında düzenlenen uyuşturucu madde nakletme suçu için öngörülen hapis cezasının ise suç tarihi itibariyle beş yıldan on beş yıla kadar olduğu, buna göre uyuşturucu madde ihraç etme suçunun daha ağır olduğu gözetilmeden, anılan suçlarla ilgili somut uygulama yapılarak uyuşturucu madde ihraç etme suçundan teşebbüs nedeniyle yapılan indirim oranına göre ağır olan suç saptanıp suç vasfında yanılgıya düşülerek TCK'nın 188/1-4, 35. maddeleri yerine TCK'nın 188/3-4. maddesi uyarınca hüküm kurulması,
+Kanuna aykırı, sanıklar müdafileri ve sanık...'in temyiz itirazları bu nedenle yerinde olduğundan, hükümlerin bu sebepten dolayı BOZULMASINA, sonuç ceza yönünden kazanılmış haklarının saklı tutulmasına, 17.09.2015 tarihinde oybirliğiyle karar verildi.
