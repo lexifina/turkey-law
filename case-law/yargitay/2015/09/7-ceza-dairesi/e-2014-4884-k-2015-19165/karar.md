@@ -1,0 +1,8 @@
+7. Ceza Dairesi 2014/4884 E. , 2015/19165 K.
+
+"İçtihat Metni"MAHKEMESİ : Asliye Ceza Mahkemesi
+SUÇ : 4733 sayılı kanuna muhalefet
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Kısa süreli olmayan hapis cezası ertelenen sanık hakkında 5237 sayılı TCK'nın 53/1. maddesinde düzenlenen hak yoksunluğuna hükmedilirken 53/1- (c) ve (e) bentlerinin cezanın infazının tamamlanmasına kadar uygulanmasına karar verildikten sonra aynı bentlerin uygulanmamasına karar verilmek suretiyle çelişkiye düşülmesi,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görüldüğünden ve bu husus yeniden yargılamayı gerektirmediğinden, 5320 sayılı Yasa'nın 8. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 322. maddesi uyarınca, 5237 sayılı TCK'nın 53. maddesinin uygulanmasına ilişkin hükmün 1. fıkrasının 6 ve7. bentlerinin hükümden çıkarılarak yerine "Sanığın, 5237 sayılı TCK'nın 53/1. maddesinin (a)-(b)-(d) bentlerinde belirtilen haklardan TCK'nın 53/2. maddesi gereğince hapis cezasının infazı tamamlanıncaya kadar yoksun bırakılmasına, 5237 sayılı TCK'nın 53/1-(c) bendinde belirtilen hak yoksunluklarının aynı Yasa'nın 53/3. maddesi gereğince kendi altsoyu yönünden uygulanmamasına, altsoyu haricindeki kişiler yönünden ise 53/1-(c) bendinde belirtilen hak yoksunluklarının hapis cezasının infazı tamamlanıncaya kadar uygulanmasına, 53/1-(e) bendinde belirtilen hak yoksunluklarının uygulanmamasına," bendinin eklenmesine ve sair yönlerin aynen bırakılması suretiyle hükmün DÜZELTİLEREK ONANMASINA, 17/09/2015 günü oybirliğiyle karar verildi.
