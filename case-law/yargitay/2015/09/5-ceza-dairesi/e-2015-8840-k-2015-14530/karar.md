@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2015/8840 E. , 2015/14530 K.
+
+"İçtihat Metni"Tebliğname No : 5 - 2013/393992
+
+Suç işlemek amacıyla örgüt kurma ve yönetme, kurulan örgüte üye olma, nitelikli yağma ve dolandırıcılık suçlarından sanık V.. S.. ve suç ortaklarının yapılan yargılanmaları sırasında; Kütahya 2. Asliye Ceza Mahkemesiyle Ankara 11. Ağır Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerlerine atılan suçların niteliğine, iddianamelerde olayların anlatılış biçimlerine göre; her iki mahkemenin dava dosyaları arasında sanıkları ve suçları yönünden şahsi, hukuki ve fiili irtibat bulunduğu anlaşılmakla, davaların birlikte yürütülmesinde yarar görüldüğünden, Kütahya 2. Asliye Ceza Mahkemesinin 2012/489 Esas sayılı dava dosyası ile Ankara 11. Ağır Ceza Mahkemesinin 2012/132 Esas sayılı dava dosyalarının BİRLEŞTİRİLMESİNE, davanın Ankara 11. Ağır Ceza Mahkemesi dosyası üzerinden yürütülmesine, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 28/09/2015 tarihinde oybirliğiyle karar verildi.
