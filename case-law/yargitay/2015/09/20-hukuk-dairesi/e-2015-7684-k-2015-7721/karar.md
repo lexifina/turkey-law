@@ -1,0 +1,14 @@
+20. Hukuk Dairesi 2015/7684 E. , 2015/7721 K.
+
+"İçtihat Metni"MAHKEMESİ : Tüketici Mahkemesi
+
+Taraflar arasında görülen davada ... Asliye Hukuk Mahkemesi ve ... Tüketici Mahkemelerince ayrı ayrı görevsizlik kararı verilmesi nedeni ile yargı yerinin belirlenmesi için gönderilen dosya içindeki tüm belgeler incelendi, gereği düşünüldü:
+
+K A R A R
+
+Dava, internet hizmeti abonelik sözleşmesi uyarınca haksız olarak alınan cezai şartın iadesi stemine ilişkindir.
+4822 sayılı Kanun ile değişik 4077 sayılı Tüketicinin Korunması Hakkında Kanunun Amaç başlıklı 1. maddesinde yasanın amacı açıklandıktan sonra kapsam başlıklı 2. maddesinde “Bu kanun, birinci maddesinde belirtilen amaçlarla mal ve hizmet piyasalarında tüketicinin taraflardan birini oluşturduğu her türlü tüketici işlemini kapsar” hükmüne yer verilmiştir. Kanunun 3. maddesinde mal; alışverişe konu olan taşınır eşyayı, konut ve tatil amaçlı taşınmaz malları ve elektronik ortamda kullanılmak üzere hazırlanan yazılım, ses, görüntü ve benzeri gayri maddi malları, hizmet; bir ücret veya menfaat karşılığında yapılan mal sağlama dışındaki her türlü faaliyeti ifade eder. Satıcı; kamu tüzel kişileri de dahil olmak üzere ticari veya mesleki faaliyetleri kapsamında tüketiciye mal sunan gerçek veya tüzel kişileri kapsar. Tüketici ise bir mal veya hizmeti ticari veya mesleki olmayan amaçlarla edinen kullanan veya yararlanan gerçek ya da tüzel kişiyi ifade eder şeklinde tanımlanmıştır.
+Bir hukukî işlemin 4077 sayılı Kanun kapsamında kaldığının kabul edilmesi için Kanunun amacı içerisinde yukarıda tanımları verilen taraflar arasında mal ve hizmet satışına ilişkin bir hukukî işlemin olması gerekir.
+Somut uyuşmazlıkta davacı, davalı ile arasındaki sözleşmeyi haklı sebeple feshetmesine rağmen davalı şirket yetkilileri tarafından 9 Şubat 2011 tarihinde internet hizmetini iki yıl kullanacağına dair taahhüt verdiğini belirterek tarafına 271,87.- TL. cezai şart uyguladıklarını, cezai şart parasını da kredi kartından otomatik olarak 12/09/2012 tarihinde çektiklerini belirterek, davalının haksız olarak aldığı 271,87.- TL.nin davalıdan tahsiline karar verilmesini talep etmiş olup, taraflar arasındaki temel ilişkinin abonelik sözleşmesi olduğu ve alınan cezai şartın geçerli olup olmadığı hususunun tüketici mahkemesinde değerlendirileceği nazara alındığında, taraflar arasındaki ilişkinin 4077 sayılı Kanun kapsamında kaldığı anlaşılmaktadır.
+4077 sayılı Kanunun 23. maddesi bu kanunun uygulanması ile ilgili her türlü ihtilafa tüketici mahkemelerinde bakılacağını öngörmüştür. Taraflar arasındaki uyuşmazlık Tüketicinin Korunması Hakkındaki Kanun kapsamında kaldığına göre davaya bakmaya tüketici mahkemesi görevli olduğundan, uyuşmazlığın tüketici mahkemesinde görülüp sonuçlandırılması gerekmektedir.
+SONUÇ:Yukarıda açıklanan nedenlerle; 6100 sayılı HMK'nın 21 ve 22. maddeleri gereğince Samsun 1. Tüketici Mahkemesinin YARGI YERİ OLARAK BELİRLENMESİNE 28/09/2015 gününde oy birliği ile karar verildi.
