@@ -1,0 +1,9 @@
+12. Hukuk Dairesi 2015/11203 E. , 2015/22171 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki alacaklı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+Genel haciz yoluyla yapılan takipte borçlu tarafından ödeme emri tebligatının usulsüz tebliğ edildiği ileri sürülerek şikayette bulunulmuş, mahkemece dosya üzerinde yapılan inceleme sonucunda şikayetin reddine karar verilmiştir.
+Tebligat Kanunu ve Tebligat Yönetmeliği, tebliğ belgesindeki işlemin aksinin iddia edilmesi halinde bunun tahkik şeklini ve yöntemini göstermemiştir. Mahkemece, her somut olayın özelliği, cereyan şekli, gerçekleşen maddi olgular en ufak ayrıntılarına kadar göz önünde bulundurup iddia tahkik edilmelidir. Ödeme emri tebliğ işleminin usulsüzlüğüne yönelik iddia, mahkemede her türlü delille ispat edilebileceğinden, öncelikle duruşma açılarak şikayetçiye (borçluya) ve karşı tarafa (alacaklıya) anılan konudaki delillerini mahkemeye ibraz etmeleri için imkan tanınmadan dosya üzerinden karar verilmesi usule aykırıdır(HGK.nun 2003/12-600 E. - 2003/606 K.).
+Bu durumda mahkemece, şikayetin niteliği gereği duruşma açılıp, taraf teşkili sağlandıktan ve tarafların gösterecekleri deliller toplandıktan sonra oluşacak sonuca göre bir karar verilmesi gerekirken, eksik inceleme ile yazılı şekilde hüküm tesisi isabetsizdir.
+SONUÇ : Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 28.09.2015 gününde oybirliğiyle karar verildi.
