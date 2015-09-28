@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2015/8972 E. , 2015/14529 K.
+
+"İçtihat Metni"Tebliğname No : 5 - 2015/121309
+
+Özel belgede sahtecilik, nitelikli dolandırıcılık ve iftira suçlarından sanık M.. G.. ve suç ortaklarının yapılan yargılanmaları sırasında; İzmir 8. Ağır Ceza Mahkemesiyle Bakırköy 9. Ağır Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerlerine atılan suçların niteliğine, iddianamelerde olayların anlatılış biçimlerine göre; her iki mahkemenin dava dosyaları arasında şahsi irtibat bulunmakta ise de, suç tarihleri ile olayların farklı olması nedeniyle suçları yönünden hukuki ve fiili irtibat bulunmadığı anlaşılmakla, davaların birlikte yürütülmesinde yarar görülmediğinden, İzmir 8. Ağır Ceza Mahkemesinin 2014/52 Esas sayılı dava dosyası ile Bakırköy 9. Ağır Ceza Mahkemesinin 2014/416 Esas sayılı dava dosyalarının BİRLEŞTİRİLMESİNE YER OLMADIĞINA, davaların ayrı ayrı yürütülmesine, Bakırköy 9. Ağır Ceza Mahkemesinin 14/11/2014 gün ve 2014/416 E. 2014/350 K. sayılı BİRLEŞTİRME KARARININ KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 28/09/2015 tarihinde oybirliğiyle karar verildi.
