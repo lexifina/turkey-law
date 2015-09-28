@@ -1,0 +1,10 @@
+21. Ceza Dairesi 2015/2682 E. , 2015/3236 K.
+
+"İçtihat Metni"Tebliğname No : 11 - 2011/379261
+MAHKEMESİ : İstanbul Anadolu 15. Asliye Ceza Mahkemesi
+TARİHİ : 27/09/2011
+NUMARASI : 2010/753 (E) ve 2011/536 (K)
+SUÇ : Resmi belgede sahtecilik
+
+UYAP üzerinden yapılan inceleme ve dosya kapsamından, sanığın 13.03.2010 tarihinde uyuşturucu madde ticareti yapmak suçlamasıyla yakalanması üzerine sahte sürücü belgesini ibraz ettiği, soruşturma işlemlerinin sahte belgeye göre sürdürülerek tutuklandığı,sonrasında cezaevinde yine sahte belgeyi kullarak 17.03.2010 tarihinde müdafiilerine vekalet verdiği ve vekaletnamenin sahte olarak düzenlenmesine neden olduğu , sanık hakkında sahte sürücü belgesi nedeniyle resmi belgede sahtecilik ve iftira suçlarından İstanbul Anadolu 33. Asliye Ceza Mahkemesi'nde yargılama yapıldığı,sahte vekaletname yönünden ise bu dava dosyası üzerinden yargılama yapılıp, dosyanın karara bağlandığının anlaşılması karşısında ; sanığın fiillerinin her biri yenilenen kastla işlenmiş ayrı suçları mı, yoksa bir suç işleme kararının yerine getirilmesi amacıyla kanunun aynı hükmünün, kısa zaman aralıkları içerisinde, birkaç kez ihlal etmek suretiyle zincirleme tek suçu mu oluşturduğunun değerlendirilmesi açısından, sanık hakkında bu dosya ile benzer nitelikteki İstanbul Anadolu 33. Asliye Ceza Mahkemesi'nin 2010/412 Esas sayılı dosyası getirtilip incelenerek özetlerinin duruşma tutanağına geçirilmesi, mümkünse birleştirilmesi, birleştirme olanağının bulunmaması durumunda bu davayı ilgilendiren delillerin onaylı örneklerinin dava dosyasına intikal ettirilmesi ve sonucuna göre sanığın hukuki durumunun belirlenmesi gerektiği gözetilmeden eksik soruşturma sonucu yazılı şekilde karar verilmesi,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan sair yönlerden incelenmeyen hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 28.09.2015 gününde oybirliği ile karar verildi.
