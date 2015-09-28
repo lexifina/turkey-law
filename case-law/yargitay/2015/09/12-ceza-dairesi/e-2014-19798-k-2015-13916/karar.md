@@ -1,0 +1,14 @@
+12. Ceza Dairesi 2014/19798 E. , 2015/13916 K.
+
+"İçtihat Metni"Tebliğname No : 12 - 2014/124813
+Mahkemesi : İzmir 11. Ağır Ceza Mahkemesi
+Tarihi : 30/12/2013
+Numarası : 2012/481 - 2013/466
+
+Davacının tazminat talebinin kısmen kabulüne ilişkin hüküm, davalı vekili ve davacı vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Yapılan incelemeye, toplanıp karar yerinde gösterilen delillere, incelenen dosya kapsamına göre, davacı vekili ve davalı vekilinin sair temyiz itirazlarının reddine, ancak;
+1-Manevi tazminat davaları kişilik hakkını koruyan, haksız tecavüzün doğurmuş olduğu olumsuz sonuçlarını, yani zararın giderilmesini, telafi edilmesini amaçlar, manevi tazminat davası için, kişilik haklarının ihlal edilmesi özellikle sosyal ve duygusal kişilik değerlerinin ihlali ve hukuka aykırı bir fiilin bulunması gerekir. Yakalanan veya tutuklanan kimsenin gerek aile gerek iş çevresinde itibarının sarsılması, aile, çocuk ve yakınları için tutukevinde hasret çekilmesi, kişinin tutuklanması nedeniyle ruhi sıkıntılar çekmesi, cezaevi şartları, buralarda duyduğu acı ve ızdıraplar kişinin manevi zararının giderilmesini gerekli kılar, tutuklanan kimseye verilecek manevi tazminatın tespitinde; tutukluluk süresi, kişinin sosyal ve ekonomik durumu üzerine yüklenen ve ceza kovuşturmasına konu olan suçun nitelik ve kapsamı göz önünde bulundurulur. Bu açıklamalar ışığında, haksız el koyma nedeniyle manevi tazminat şartlarının oluşmayacağı gözetilerek manevi tazminat talebinin reddine karar verilmesi gerekirken, davacı lehine el koyma nedeniyle 1.000 TL manevi tazminata hükmedilmesi,
+2-Kendisini vekil ile temsil ettiren davacı lehine, hükmedilen maddi ve manevi tazminat miktarlarının toplamı üzerinden yürürlükte bulunan Avukatlık Asgari Ücret Tarifesinin üçüncü kısmında yer verilen oranlar üzerinden, nispi vekalet ücretine yerine, karar tarihindeki maktu vekalet ücretine hükmedilmesi,
+3-''27/12/2013'' olan dava tarihinin gerekçeli karar başlığında ''2005'' olarak yazılması,
+4-Yapılan temyiz incelemeleri sırasında, aynı konu ve nedene dayalı olarak birden fazla dava açıldığının tespit edilmesi nedeniyle, hazine zararına yol açan mükerrer davalara ilişkin ödemelerin önlenmesinin temini ve kamu kaynaklarının etkili, verimli ve hukuka uygun kullanılması bakımından, davacı lehine aynı konu ve nedene dayalı açılmış başka dava bulunup bulunmadığının, Ulusal Yargı Ağı Bilişim Sistemi (UYAP) üzerinden sorgulanıp, ilgili maliye hazinesinden sorularak tespit edilmesi gerektiğinin gözetilmemesi,
+İsabetsiz olup, davalı ve davacı vekillerinin temyiz itirazları bu nedenle yerinde görüldüğünden hükmün 5320 sayılı Kanunun 8/1. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince isteme uygun olarak BOZULMASINA, 28.09.2015 tarihinde oybirliğiyle karar verildi.
