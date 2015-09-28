@@ -1,0 +1,10 @@
+15. Ceza Dairesi 2015/11095 E. , 2015/28972 K.
+
+"İçtihat Metni"
+Tebliğname No : KYB - 2015/178364
+
+Kamu malına zarar verme suçundan sanık E.. S..'in, 5237 sayılı Türk Ceza Kanunu’nun 152/1-a ve 62/1. maddeleri uyarınca 10 ay hapis cezası ile cezalandırılmalarına, aynı Kanun'un 51. maddesi gereğince cezanın ertelenmesine ve 53/1. maddesindeki haklardan hapis cezasının infazı tamamlanıncaya kadar, 53/1-c bendindeki haklardan ise koşullu salıvermeye kadar yoksun bırakılmasına dair Edremit 1. Asliye Ceza Mahkemesinin 25/11/2014 tarihli ve 2013/544 esas, 2014/790 sayılı karar aleyhine Yüksek Adalet Bakanlığınca verilen 11.05.2015 gün ve 2015/9188/29849 sayılı kanun yararına bozma talebine dayanılarak dava dosyası Yargıtay Cumhuriyet Başsavcılığının 25.05.2015 gün ve 2015/178364 sayılı tebliğnamesiyle dairemize gönderilmekle okundu.
+Kanun yararına bozma isteyen tebliğnamede;
+5237 sayılı Türk Ceza Kanunu’nun 53/4. maddesinde yer alan “Kısa süreli hapis cezası ertelenmiş veya fiili işlediği sırada onsekiz yaşını doldurmamış olan kişiler hakkında birinci fıkra hükmü uygulanmaz.” şeklindeki düzenleme karşısında, cezası ertelenen sanık hakkında, aynı Kanun’un 53/1. maddesindeki haklardan yoksun bırakılmasına karar verilmesinde isabet görülmediğinden 5271 Sayılı CMK.nun 309. maddesi uyarınca anılan kararın bozulması lüzumu kanun yararına bozma talebine dayanılarak ihbar olunmuştur.
+GEREĞİ DÜŞÜNÜLDÜ:
+Sanık hakkında, mala zarar verme suçundan hükmolunan kısa süreli hapis cezası ertelendiği halde, TCK'nın 53. maddesinin 4. fıkrası hükmüne aykırı olarak aynı maddenin 1. fıkrasındaki hak yoksunluklarına hükmedilmesi nedeniyle kanun yararına bozma istemi yerinde görüldüğünden, Edremit 1. Asliye Ceza Mahkemesi’nden verilip kesinleşen, 25.11.2014 tarih ve 2013/544-2014/790 sayılı kararın, 5271 sayılı Ceza Muhakemesi Kanunu’nun 309. maddesinin 4. fıkra (d) bendi gereğince BOZULMASINA, hükümde yer alan TCK'nın 53. maddesindeki hak yoksunluklarının uygulanmasına ilişkin kısmın hüküm fıkrasından çıkarılmasına, hükmün diğer bölümlerinin aynen korunmasına, 28.09.2015 tarihinde oybirliğiyle karar verildi.
