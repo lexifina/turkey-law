@@ -1,0 +1,10 @@
+18. Hukuk Dairesi 2015/2905 E. , 2015/13080 K.
+
+"İçtihat Metni"
+Davacı ... ile davalılar ... Belediye Başkanlığı vd. aralarındaki .... taşınmaza kamulaştırmasız el atılması nedeniyle taşınmaz bedelinin tahsili davasına dair .... Asliye Hukuk Mahkemesinden verilen 17.05.2013 günlü ve 2012/383-2013/205 sayılı hükmün bozulması hakkında Dairece verilen 03.11.2014 günlü ve 2014/14141-2014/15414 sayılı ilama karşı davacı vekili ile davalılardan Büyükşehir Belediye Başkanlığı vekili tarafından karar düzeltme isteminde bulunulmuştur.
+Bu isteklerin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+Taraf vekillerinin karar düzeltme istemine ilişkin dilekçesi ile tüm dosya içerisindekilerin yeniden incelenmesi sonucunda;
+6487 sayılı Yasa ile 2942 sayılı Kamulaştırma Kanununun değiştirilen Geçici 6.maddesinin 7. ve 13. fıkraları uyarınca maktu vekalet ücreti takdir edilmesi ve maktu harca hükmedilmesi gerektiğinden de mahkeme kararının bozulduğu, ancak 2942 sayılı Kamulaştırma Kanunu'nun 6487 sayılı Kanunla değiştirilen Geçici 6.maddesinin onikinci ve onüçüncü fıkraları 13.03.2015 tarihli Resmi Gazete'de yayımlanan Anayasa Mahkemesi'nin 13.11.2014 tarih, 2013/95 Esas ve 2014/176 Karar sayılı kararıyla iptal edildiğinden; 04.11.1983 tarihinden sonra el atılan taşınmazlar yönünden, kamulaştırmasız el atma nedeniyle açılan davalarda, mahkeme ve icra harçları ile her türlü vekalet ücretinin nispi olarak uygulanması gerektiği, mahkemece de nispi vekalet ücreti ve nispi harca hükmedilmiş olduğu bu kez yapılan incelemeden anlaşıldığından taraf vekillerinin sair karar düzeltme istemlerinin reddi ile karar düzeltme isteminin yukarıda açıklanan nedenle kabulüne, Dairemizin 03.11.2014 gün ve 2014/14141 Esas 2014/15414 Karar sayılı bozma ilamının (2) numaralı bendinin ve bozmanın (1) nolu bendi ile başlayan paragraf başındaki (1-) numarasının bozma ilamından çıkartılmasına, bozma ilamının diğer kısımlarının aynen muhafazasına, karar düzeltme harçlarının istek halinde düzeltme isteyenlere iadesine, 28.09.2015 gününde oybirliğiyle karar verildi.
