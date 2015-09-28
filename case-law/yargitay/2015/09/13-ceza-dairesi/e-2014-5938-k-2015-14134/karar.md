@@ -1,0 +1,10 @@
+13. Ceza Dairesi 2014/5938 E. , 2015/14134 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Karşılıksız yararlanma
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+1- Sanık hakkında 12.04.2010 tarihli kaçak su tespit tutanağı ile çeşme takarak kaçak su kullanması nedeniyle açılan kamu davasında, sanığın son celsede borcun 3 taksidini ödediğini ileri sürmesi karşısında; 02.07.2012 tarihinde kabul edilerek, 28344 sayılı Resmi Gazetede yayımlanan ve 05.07.2012 tarihinde yürürlüğe giren 6352 sayılı Yargı Hizmetlerinin Etkinleştirilmesi Amacıyla Bazı Kanunlarda Değişiklik Yapılması Ve Basın Yoluyla İşlenen Suçlara İlişkin Dava ve Cezaların Ertelenmesi Hakkında Kanunun Geçici 2. maddesinin 1. fıkrası uyarınca aynı maddenin 2. fıkrası gereğince, şikayetçi kurumun zararını tazmin etmesi halinde sanık hakkında ceza verilmesine yer olmadığına karar verilmesi gerektiği gözetilerek, sanığın ödeme yapıp yapmadığı hususu ilgili kurumdan tereddüte mahal vermeyecek şekilde sorulması, yapılan ödeme suç tutanağı ile ilgili ise bilirkişinin tespit edeceği zarar miktarını karşılaması halinde sanık hakkında ceza verilmesine yer olmadığına karar verilmesi, kurum zararının ödenmediğinin tespiti durumunda “bilirkişi tarafından tespit edilecek normal tarifeye göre vergiler dahil, cezasız kaçak kullanım bedeline ilişkin zararı gidermesi halinde 6352 sayılı Yasının Geçici 2/2 maddesi gereğince hakkında ceza verilmesine yer olmadığına karar verileceğine” dair bildirimde bulunularak sonucuna göre karar verilmesi gerektiğinin düşünülmemesi,
+2- Sanığa verilen kısa süreli hapis cezasının ertelenmesi halinde sanık hakkında 5237 Sayılı TCK'nın 53/1. madde ve fıkrasının aynı yasanın 53/4. maddesi uyarınca uygulanamayacağının gözetilmemesi,
+Bozmayı gerektirmiş, sanık ...'in temyiz itirazı bu bakımdan yerinde görülmüş olduğundan, hükmün açıklanan nedenle tebliğnameye uygun olarak BOZULMASINA, 28.09.2015 gününde oy birliğiyle karar verildi.
