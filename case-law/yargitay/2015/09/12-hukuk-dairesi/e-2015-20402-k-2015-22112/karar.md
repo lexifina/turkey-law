@@ -1,0 +1,8 @@
+12. Hukuk Dairesi 2015/20402 E. , 2015/22112 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki borçlu vekili tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+Alacaklı tarafından borçlu ... aleyhine bir adet bonoya dayalı olarak kambiyo senetlerine özgü haciz yoluyla icra takibine başlandığı, borçlunun bonodaki imzaya itiraz ettiği, mahkemece imza örneği almak için gelinmemesi halinde belgedeki imzanın ikrar edilmiş sayılacağına ilişkin ihtarlı davetiyeye rağmen kesin sürede mahkemeye gelinmediğinden itirazın reddine karar verildiği, borçlu vekilince temyiz yoluna başvurulduğu, Dairece UYAP sistemi üzerinden yapılan incelemede, borçlu ...'nin 11.11.2011 tarihinde öldüğü anlaşılmıştır.
+BK'nun 513. maddesi uyarınca vekalet sözleşmesi ile kurulan vekalet ilişkisi vekalet verenin ölümü ile sona erer. Vekil tarafından 14.11.2014 tarihinde temyiz yoluna başvurulduğu, temyiz tarihi itibariyle vekalet veren borçlunun ölü olduğu ve vekalet ilişkisinin sona erdiği anlaşılmaktadır. Mahkemece borçlunun mirasçılarına gerekçeli karar tebliğ edilmiş, mirasçılar tarafından süresi içerisinde temyiz yoluna başvurulmamış olmakla, ölü ... adına adı geçen vekil tarafından verilen temyiz dilekçesinin reddine karar vermek gerekmiştir.
+SONUÇ : ...'nin ölümüyle vekalet ilişkisi son bulduğundan temyiz isteminin (REDDİNE), ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 28.09.2015 gününde oybirliğiyle karar verildi.
