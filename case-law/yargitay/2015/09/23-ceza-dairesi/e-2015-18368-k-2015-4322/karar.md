@@ -1,0 +1,16 @@
+23. Ceza Dairesi 2015/18368 E. , 2015/4322 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Ceza Mahkemesi
+SUÇ : Güveni kötüye kullanma
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+1-Sanığın temyiz istemine yönelik incelemede;
+Sanığın savunmasında beyan ettiği MERNİS adresine 26.12.2011 tarihinde tebliğ edilen 01.12.2011 tarihli mahkumiyet hükmüne yönelik, yasal süresi geçtikten sonra yaptığı 23.01.2012 tarihli temyiz inceleme başvurusunun, 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 317. maddesi uyarınca REDDİNE,
+2-O yer Cumhuriyet savcısının temyiz istemine yönelik incelemede;
+Gerekçeli karar başlığında katılan yerine müşteki yazılması mahallinde düzeltilebilir yazım hatası kabul edilmiştir.
+Sanığın, katılana ait iş yerinde kiracı olarak bulunmakta iken, taşınma esnasında dükkan içerisinde bulunan ve katılana ait olduğu anlaşılan suntadan yapılma tahta bölmeyi de alıp götürmek suretiyle güveni kötüye kullanma suçunu işlediği iddia edilen olayda;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, yerinde görülmeyen diğer temyiz itirazlarının reddine, ancak;
+a-Hapis cezasının alt sınırdan tayin edilmesine rağmen, adli para cezasının belirlenmesi sırasında, yeterli ve yasal gerekçe gösterilmeksizin, aynı gerekçeye dayanılarak tam gün sayısının asgari hadden uzaklaşılması suretiyle sanık hakkında fazla ceza tayin edilmesi,
+b-TCK’nın 50/1-b maddesine göre; kısa süreli hapis cezasının, mağdurun veya kamunun uğradığı zararın aynen iade, suçtan önceki hâle getirme veya tazmin suretiyle, tamamen giderilmesi tedbirine çevrilebileceğinin hüküm altına alındığı, aynı Kanun'un, malvarlığına yönelik bazı suçlarda etkin pişmanlığı düzenleyen 168. maddesinde, failin, azmettirenin veya yardım edenin etkin pişmanlık göstererek mağdurun uğradığı zararı aynen geri verme ya da tazmin suretiyle tamamen gidermesi halinde mağdurun rızası aranmaksızın, kısmî geri verme veya tazmin halinde ise mağdurun rıza göstermesi koşuluyla ve etkin pişmanlığın gerçekleştiği yargılama aşamasında dikkate alınarak ceza indirimi öngörüldüğü, öte yandan aynen geri verme veya tazmin tedbiri aynı Kanun'un 50/1. maddesinde hapis cezasına seçenek yaptırımlar arasında gösterilmiş ise de, yasal bir indirim nedeninin, bundan yararlanmama iradesini ortaya koyan failin cezasını etkisiz kılacak biçimde aynen tazmin tedbirine dönüştürülmesinin mümkün olmadığı, böyle bir uygulamanın mağdurun zararını soruşturma veya kovuşturma aşamalarında gidermeyen faillere yeni bir olanak tanıma olacakken, soruşturma veya kovuşturma aşamalarında zararı ödeyen sanık aleyhine ve adalete aykırı bir sonuç doğuracağı, maddenin düzenleniş amacının da bu şekilde yorumlanamayacağı gözetilmeyerek, etkin pişmanlık hükümlerinden yararlanmayan sanık hakkında verilen hapis cezasının 5237 sayılı TCK’nın 50/1-b maddesi uyarınca mağdurun uğradığı zararın giderilmesi tedbirine dönüştürülmesi,
+Bozmayı gerektirmiş, o yer Cumhuriyet savcısının itirazları bu itibarla yerinde görülmüş olduğundan, hükmün bu nedenlerle, 5320 sayılı Kanun’un 8/1. maddesine istinaden uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, 28.09.2015 tarihinde oybirliğiyle karar verildi.
