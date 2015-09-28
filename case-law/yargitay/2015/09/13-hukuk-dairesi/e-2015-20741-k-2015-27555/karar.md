@@ -1,0 +1,13 @@
+13. Hukuk Dairesi 2015/20741 E. , 2015/27555 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi (Tüketici mahkemesi sıfatıyla)
+
+Taraflar arasındaki alacak davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın reddine yönelik olarak verilen hükmün süresi içinde davacı avukatınca temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+
+KARAR
+
+Davacı, kullandığı konut kredisi nedeniyle davalı bankaca masraf ve komisyon adı altında 3.669,18 TL kesinti yapıldığını ileri sürerek, fazlaya dair haklarını saklı tutmak kaydı ile şimdilik 100,00 TL’nin dava tarihinden itibaren işleyecek yasal faiziyle birlikte davalıdan tahsiline karar verilmesini istemiştir.
+Davalı; davanın reddini dilemiştir.
+Mahkemece, davanın görevsizlik nedeniyle reddine karar verilmiş; hüküm, davacı tarafça temyiz edilmiştir.
+Eldeki davada, davacı davayı açarken, kendisinden 3.669,18 TL masraf ve komisyon alındığını, başkaca bir masraf ve komisyon alınıp alınmadığını tespit edemediğinden belirsiz alacak davası açtığını ve fazlaya ilişkin hakları saklı kalmak kaydı ile şimdilik 100,00 TL’nin dava tarihinden itibaren işleyecek yasal faiziyle birlikte iadesini talep ettiğini belirtmiştir. Mahkemece; 6502 sayılı Tüketicinin Korunması Hakkında Kanunun 68/1. maddesinde öngörülen;“Değeri ikibin Türk Lirasının altında bulunan uyuşmazlıklarda ilçe tüketici hakem heyetlerine, üç bin Türk Lirasının altında bulunan uyuşmazlıklarda il tüketici hakem heyetlerine, büyükşehir statüsünde bulunan illerde ise iki bin Türk Lirası ile üç bin Türk Lirası arasındaki uyuşmazlıklarda il tüketici hakem heyetlerine başvuru zorunludur. Bu uyuşmazlıklarda heyetin vereceği kararlar tarafları bağlar. Taraflar bu kararlara karşı 15 gün içinde Tüketici Mahkemesine itiraz edebilirler. Tüketici Hakem Heyeti kararlarına karşı yapılan itiraz üzerine Tüketici Mahkemesinin vereceği karar kesindir” hükmü uyarınca (3.000 TL’lik parasal sınırın 1.1.2015 tarihi itibariyle 3.300,00 TL olduğu da belirtilerek) 6502 sayılı Kanunun uygulanmasından kaynaklanan ve dava tarihi itibariyle 3.300,00 TL'nin altında bulunan uyuşmazlıklarda tüketici hakem heyetine başvurulmadan tüketici mahkemesinde dava açılamayacağı gerekçesiyle görevsizlik nedeni ile davanınreddine karar verilmiştir. Ne var ki davacı dava açarken fazlaya dair haklarını saklı tutmuş olup, uyuşmazlık miktarının 3.669,18 TL olduğuna göre; mahkemece, işin esasına girilmesi gerekirken bu husus gözetilmeksizin hatalı değerlendirme ile yazılı şekilde karar verilmiş olması usul ve yasaya aykırı olup, bozmayı gerektirir.
+SONUÇ: Yukarıda açıklanan nedenle hükmün davacı yararına BOZULMASINA, peşin alınan harcın istek halinde iadesine, 28.9.2015 gününde oybirliğiyle karar verildi.
