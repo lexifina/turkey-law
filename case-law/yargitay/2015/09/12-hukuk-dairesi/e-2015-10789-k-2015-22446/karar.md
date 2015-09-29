@@ -1,0 +1,10 @@
+12. Hukuk Dairesi 2015/10789 E. , 2015/22446 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki alacaklı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+Alacaklı tarafından borçlu aleyhine bonoya dayalı olarak kambiyo senetlerine mahsus haciz yoluyla icra takibine geçildiği, borçlunun icra mahkemesine yaptığı başvuruda, takip konusu bononun, lehdara, teminat senedi olarak verildiğini ileri sürerek borca itiraz ettiği, mahkemece takibin iptaline karar verildiği anlaşılmaktadır.
+HGK'nun 14.3.2001 tarih ve 12-233/257 sayılı ve yine 20.6.2001 tarih ve 12-496/534 sayılı kararlarında da benimsendiği üzere; dayanak belgenin teminat senedi olduğu iddiası, hangi ilişkinin teminatı olduğu senet üzerine yazılmak suretiyle ya da yazılı belge ile kanıtlanmalıdır. Yazılı belge sunulduğu takdirde, İİK'nun 169/a maddesi uyarınca belgede takip dayanağı senede açıkça atıf yapılması zorunludur.
+Somut olayda, takibe konu bononun ön yüzünde “3 yıl teminat” arka yüzünde ise “Bu senet teminat senedidir. Avukata verildiği takdirde kabul etmem” yazdığı görülmüştür. Senet metninde hangi hukuki ilişkinin teminatı olarak verildiğine dair bir ibare bulunmadığından takip alacaklısına karşı senedin teminat senedi olduğu ileri sürülemez.
+Hal böyle olunca, mahkemece, şikayetin reddine karar verilmesi gerekirken, yanılgılı değerlendirmeyle, takibin iptali yönünde yazılı şekilde hüküm tesisi isabetsizdir.
+SONUÇ : Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 29.09.2015 gününde oybirliğiyle karar verildi.
