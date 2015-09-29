@@ -1,0 +1,11 @@
+12. Hukuk Dairesi 2015/18521 E. , 2015/22434 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki borçlu tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Şikayetçi borçlu, ihalenin feshini talep etmiş, mahkeme, istemin reddine karar vermiştir.
+İhalenin feshine ilişkin şikayette verilen yetkisizlik kararı İİK.nun 134/4.maddesi gereğince kesin niteliktedir.
+6100 sayılı HMK.nun 20/1 maddesi “Görevsizlik veya yetkisizlik kararı verilmesi hâlinde, taraflardan birinin, bu karar verildiği anda kesin ise bu tarihten, süresi içinde kanun yoluna başvurulmayarak kesinleşmiş ise kararın kesinleştiği tarihten; kanun yoluna başvurulmuşsa bu başvurunun reddi kararının tebliğ tarihinden itibaren iki hafta içinde kararı veren mahkemeye başvurarak, dava dosyasının görevli yada yetkili mahkemeye gönderilmesini talep etmesi gerekir. Aksi takdirde, bu mahkemece davanın açılmamış sayılmasına karar verilir.” şeklinde düzenlenmiştir.
+Somut olayda, ... İcra Hukuk Mahkemesi, 30.10.2014 tarih 2014/1333-1147 EK sayılı ilamında, ihalenin feshi isteminde yetkisizlik kararı vermiş, bunun üzerine şikayetçi borçlu vekili 20.11.2014 tarihinde dosyanın görevli mahkemeye gönderilmesini talep etmiştir.
+O halde mahkemece, ... İcra Hukuk Mahkemesi 2014/1333-1147 EK sayılı ilamında yetkisizlik kararı 30.10.2014 tarihinde verildiği halde dosyanın iki hafta süre geçtikten sonra 20.11.2014 tarihinde yetkili mahkemeye gönderilmesi talebinde bulunulduğu anlaşıldığından davanın açılmamış sayılmasına karar verilmesi gerekirken istemin esasının incelenerek yazılı şekilde hüküm tesisi isabetsizdir.
+SONUÇ : Borçlunun temyiz itirazlarının kısmen kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366. ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), bozma nedenine göre borçlunun sair temyiz itirazlarının incelenmesine bu aşamada yer olmadığına, peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 29/09/2015 gününde oybirliğiyle karar verildi.
