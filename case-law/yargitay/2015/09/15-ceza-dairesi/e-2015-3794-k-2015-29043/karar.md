@@ -1,0 +1,14 @@
+15. Ceza Dairesi 2015/3794 E. , 2015/29043 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ : Asliye Ceza Mahkemesi
+
+SUÇ : Kamu malına zarar verme
+
+Dosya incelenerek gereği düşünüldü:
+Mala zarar verme suçu başkasının mülkiyetinde bulunan taşınır veya taşınmaz malın kısmen veya tamamen yıkılması, tahrip edilmesi, yok edilmesi, bozulması kullanılamaz hâle getirilmesi veya kirletilmesiyle oluşur. Bu bakımdan, söz konusu suç, seçimlik hareketli bir suçtur. Yıkma, yalnızca taşınmazlar için söz konusudur. Taşınmazın önceki kullanış biçimine uygun olarak bir daha kullanılamaz duruma getirilmesini ifade eder. Yok etme, suça konu şeyin maddî varlığını ortadan kaldırmaktır. Bozma, suça konu şeyin, amacına uygun olarak kullanılması olanağını ortadan kaldırmaktır. Kirletme, başkasının binasının duvarına yazı yazmak, resim yapmak, afiş ve ilân yapıştırmak şeklinde gerçekleştirilmektedir.
+Sanığın trafik kazası yaptığı, kaza sonrası tedavi amaçlı ... Devlet Hastanesine sevk edildiği, sanığın muayenesi sırasında alkol metreye üflemesinin istendiği, bunun üzerine şahsın bir anda öfkelenerek muayene odasının kapısının camına eliyle vurması sonucu kapı camının kırıldığı, sanığın bu şekilde üzerine atılı suçu işlediğinin iddia edildiği olayda, sanık ve tanık beyanları ile tüm dosya kapsamına göre sanığın atılı suçu işlediği anlaşılmakla hakkında verilen mahkumiyet kararında bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, yerinde görülmeyen diğer temyiz itirazlarının reddine, ancak;
+6352 sayılı Kanun'un 100. maddesi ile 5271 sayılı CMK'nın 324. maddesinin 4. fıkrasına eklenen “Devlete ait yargılama giderlerinin 21.07.1953 tarihli ve 6183 sayılı Amme Alacaklarının Tahsil Usulü Hakkında Kanun'un 106. maddesindeki terkin edilmesi gereken tutarlardan (20,00 TL dahil) az olması halinde, bu giderin Devlet Hazinesine yüklenmesine karar verilir” şeklindeki hüküm dikkate alınmadan, sanık hakkında toplam 10,75 TL yargılama giderinin sanıktan tahsiline karar verilmesi,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün bu nedenle, 5320 sayılı Kanun'un 8/1. maddesine istinaden uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, ancak yeniden duruşma yapılmasını gerektirmeyen bu hususun aynı kanunun 322. maddesi uyarınca düzeltilmesi mümkün görüldüğünden, hüküm fıkrasından yargılama giderlerine ilişkin bölümün çıkarılarak yerine “10.75 TL yargılama giderinin inceleme tarihi itibariyle 6183 sayılı Amme Alacaklarının Tahsil Usulü Hakkında Kanun'un 106. maddesindeki terkin edilmesi gereken tutardan (20,00 TL'den) daha az olması nedeniyle 5271 sayılı CMK'nın 324/4. maddesi gereğince hazine üzerinde bırakılmasına" denilmesi suretiyle hükmün DÜZELTİLEREK ONANMASINA, 29.09.2015 tarihinde oybirliğiyle karar verildi.
