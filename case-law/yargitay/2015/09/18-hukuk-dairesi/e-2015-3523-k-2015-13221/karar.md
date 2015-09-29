@@ -1,0 +1,10 @@
+18. Hukuk Dairesi 2015/3523 E. , 2015/13221 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Dava dilekçesinde, dava konusu taşınmazın Kamulaştırma Kanununun 23. maddesi uyarınca geri alımına karar verilmesi istenilmiştir. Mahkemece davanın reddine karar verilmiş, hükmün temyiz incelemesinin duruşmalı olarak yapılması davacılar vekili tarafından yasal süresi içinde verilen temyiz dilekçesi ile istenilmekle taraflara yapılan tebligat üzerine duruşma için tayin olunan günde temyiz eden davacılar vekili Av.... ile aleyhine temyiz olunan davalı ... vekili Av.... ve davalı ... vekili Av.... geldiler. Gelen vekillerin sözlü açıklamaları dinlendikten sonra dosyadaki bütün kağıtlar okunarak, tetkik hakiminin açıklamaları dinlenip, gereği düşünüldü:
+Y A R G I T A Y K A R A R I
+1-Davacı idare vekili tarafından temyiz dilekçesinde aynı kamulaştırma kapsamında kamulaştırılan ...nde bulunan 95 parsel numaralı taşınmazın kamulaştırma işlemlerinin tamamlanmadığı iddia edildiğinden, bu ve aynı idarenin .... kapsamında kamulaştırdığı 167 adet parsele ilişkin kamulaştırma evrakının maliklerine tebliğ edilip edilmediği, ihtilafsız kamulaştırma bedellerinin kısıtlamasız adlarına bankaya yatırılıp yatırılmadığı, maliklerince çekilip çekilmediği, ferağ verilip verilmediği, bedele veya kamulaştırma işlemine karşı adli ve idari yargıda dava açılıp açılmadığı, açılmışsa davaların kesinleşip kesinleşmediği, bedel artırılmışsa bununda malikleri adına bankaya yatırılıp yatırılmadığı ilgili idare, noterlik, tapu müdürlükleri ve bankalardan,
+2-Bahsi geçen ....nde bulunan 95 parsel sayılı taşınmazın tapu kaydının ilgili tapu müdürlüğünden getirtilmesinden,
+3-... Belediyesi tarafından ... kapsamında kamulaştırılan ...le ilgili kamulaştırma amacına uygun olarak tapu ve belediyede hukuki işlemler yapılıp yapılmadığı (tevhit-ifraz-kamulaştırma amacına uygun tahsis vs. malikler adına tapu oluşumu gibi) ilgili belediye başkanlıkları ile tapu müdürlüğünden sorulduktan,
+Sonra alınacak yazı cevaplarıyla birlikte temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 29.09.2015 gününde oybirliğiyle karar verildi.
