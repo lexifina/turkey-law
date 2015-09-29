@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2015/8311 E. , 2015/14571 K.
+
+"İçtihat Metni"Tebliğname No : 5 - 2015/212288
+
+Devletin birliğini ve ülke bütünlüğünü bozma, mala zarar verme suçlarından sanık D.. M..'ın yapılan yargılanması sırasında; Ordu Ağır Ceza Mahkemesiyle İstanbul 14. Ağır Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine ve iddianamede olayın anlatılış biçimine göre; her iki mahkemenin dava dosyaları arasında sanıkları ve suçları yönünden şahsi, hukuki ve fiili irtibat bulunduğu anlaşılmakla, davaların birlikte yürütülmesinde yarar görüldüğünden, Ordu Ağır Ceza Mahkemesinin 2014/86 Esas sayılı dosyası ile İstanbul 14. Ağır Ceza Mahkemesinin 2015/122 Esas sayılı dava dosyalarının BİRLEŞTİRİLMESİNE, birleştirme hususunda olumsuz görüş niteliğindeki Ordu Ağır Ceza Mahkemesinin 08/05/2015 gün ve 2015/111 E. ve 2015/74 K. sayılı YETKİSİZLİK KARARININ KALDIRILMASINA, davanın Ordu Ağır Ceza Mahkemesinin 2014/86 Esas sayılı dosyası üzerinden yürütülmesine, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 29/09/2015 tarihinde oybirliğiyle karar verildi.
