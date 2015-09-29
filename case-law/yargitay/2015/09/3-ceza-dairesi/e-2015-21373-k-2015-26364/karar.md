@@ -1,0 +1,11 @@
+3. Ceza Dairesi 2015/21373 E. , 2015/26364 K.
+
+"İçtihat Metni"Tebliğname No : 4 - 2014/213007
+MAHKEMESİ : Kars 2. Asliye Ceza Mahkemesi
+TARİHİ : 01/04/2014
+NUMARASI : 2013/383 (E) ve 2014/159 (K)
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü:
+Sanığın üzerine atılı suçun kanunda öngörülen türü ve üst sınırına göre, açılan davanın 765 sayılı TCK'nin 102/4 ve 104/2 maddelerinde öngörülen 7 yıl 6 aylık zamanaşımı süresine tabi olup; suç tarihi olan 22/10/2004 tarihi ile karar tarihi arasında 765 sayılı TCK’nin 102/4 ve 104/2 maddelerinde öngörülen zamanaşımı süresinin gerçekleşmiş bulunduğunun gözetilmemesi,
+Bozmayı gerektirmiş,sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Kanunun 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA ve gerçekleşen zamanaşımı nedeniyle sanık hakkında açılan kamu davasının CMUK’un 322/1. maddesinin verdiği yetkiyle 5271 sayılı CMK’nin 223/8. maddeleri uyarınca DÜŞÜRÜLMESİNE, 29/09/2015 gününde oy birliğiyle karar verildi.
