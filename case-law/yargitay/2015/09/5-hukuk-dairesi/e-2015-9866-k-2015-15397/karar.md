@@ -1,0 +1,15 @@
+5. Hukuk Dairesi 2015/9866 E. , 2015/15397 K.
+
+"İçtihat Metni"MAHKEMESİ : Büyükçekmece 4. Asliye Hukuk Mahkemesi
+TARİHİ : 01/10/2014
+NUMARASI : 2014/109-2014/459
+
+Taraflar arasındaki kamulaştırmasız el atılan taşınmaz bedelinin tahsili davasından dolayı yapılan yargılama sonunda: Davanın kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca incelenmesi, taraf vekillerince verilen dilekçeler ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+- K A R A R –
+
+Mahkemece, uyulan bozma kararı gereğince inceleme ve işlem yapılarak hüküm kurulmuş; karar, taraf vekillerince temyiz edilmiştir.
+13.03.2015 gün ve 29294 sayılı Resmi Gazete’de yayımlanan Anayasa Mahkemesinin 13.11.2014 gün ve 2013/95-2014/176 sayılı kararı ile;
+6487 sayılı Yasanın 21. maddesi ile 2942 sayılı Kamulaştırma Kanununun başlığı ile birlikte değiştirilen geçici 6. maddesinin; “2981 sayılı Kanuna göre yapılan imar uygulamalarından doğan ve ipotekle teminat altına alınanlarda dâhil olmak üzere her türlü alacak ve bedellerinin borçlu idarelerce ödenmesine” ilişkin usulü düzenleyen 12. fıkrası Anayasanın 2, 35 ve 36. maddelerine aykırı görülerek iptal edilmiştir.
+Bu durumda; imar uygulaması sırasında bedele dönüştürülen davacı payına takdir edilen ya da davacı lehine tesis edilen ipotek karşılığının arttırılması davalarında, 6487 sayılı Yasanın 21. maddesi ile 2942 sayılı Yasaya eklenen geçici 6. maddenin 12. fıkrasının uygulanması mümkün olmadığından,
+Taşınmazın dava tarihindeki değerini belirleyen 11.07.2012 ve 24.12.2012 günlü bilirkişi kurulu raporlarına göre karar verilmesi; ayrıca nispi harç ve nispi vekalet ücretine hükmedilmesi gerektiğinden,
+Mahkeme kararının açıklanan nedenlerle taraf vekillerinin temyiz itirazları doğrultusunda BOZULMASINA, taraflardan peşin alınan temyiz harçlarının istenildiğinde iadesine ve temyize başvurma harçlarının Hazineye irad kaydedilmesine, 29/09/2015 gününde oybirliğiyle karar verildi.
