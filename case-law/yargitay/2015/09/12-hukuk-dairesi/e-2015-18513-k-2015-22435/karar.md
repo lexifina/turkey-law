@@ -1,0 +1,10 @@
+12. Hukuk Dairesi 2015/18513 E. , 2015/22435 K.
+
+"İçtihat Metni"MAHKEMESİ : İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki şikayetçi tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+1- İcra mahkemesinin ihalenin feshi isteminin reddine yönelik kararı yönünden;
+Tarafların karşılıklı iddia ve savunmalarına, dayandıkları belgelere, temyiz olunan kararda yazılı gerekçelere göre yerinde bulunmayan temyiz itirazlarının reddiyle usul ve kanuna uygun mahkeme kararının İİK'nun 366. ve HUMK'nun 438. maddeleri uyarınca (ONANMASINA);
+2- İİK'nun 134. maddesinin ikinci fıkrasının son cümlesinde; işin esasına girilmeden ihalenin feshi talebinin reddi halinde davacının para cezasına hükmedilemeyeceği düzenlenmesine yer verilmiştir.
+Bu durumda şikayetçi borçlunun ihalenin feshi istemi zarar unsuru yokluğu nedeniyle reddedildiğinden aleyhine ihale bedelinin %10'u oranında para cezasına hükmedilmesi isabetsiz olup, mahkeme kararının bu nedenle bozulması gerekmekte ise de anılan yanlışlığın giderilmesi yeniden yargılama yapılmasını zorunlu kılmadığından hükmün düzeltilerek onanması yoluna gidilmiştir.
+SONUÇ : Şikayetçinin temyiz itirazlarının kısmen kabulü ile ... İcra Hukuk Mahkemesi'nin 22.01.2015 tarih ve 2014/277 E. - 2015/25 K. sayılı kararının hüküm bölümünün 2. bendinde yer alan; "İhale bedeli 155.001 TL’nin %10’u olan 15.500,10 TL para cezasının davacıdan alınarak hazineye irad kaydına," cümlesinin karar metninden çıkarılmasına, kararın düzeltilmiş bu şekliyle İİK'nun 366. ve HUMK’nun 438. maddeleri uyarınca (ONANMASINA), mahkeme kararı düzeltilerek onandığından harç alınmasına yer olmadığına, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 29/09/2015 gününde oybirliğiyle karar verildi.
