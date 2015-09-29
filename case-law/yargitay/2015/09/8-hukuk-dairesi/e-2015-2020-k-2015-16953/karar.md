@@ -1,0 +1,11 @@
+8. Hukuk Dairesi 2015/2020 E. , 2015/16953 K.
+
+"İçtihat Metni"MAHKEMESİ : Bakırköy 1. İcra Hukuk Mahkemesi
+TARİHİ : 19/09/2013
+NUMARASI : 2013/707-2013/1085
+
+Yukarıda tarih ve numarası yazılı Mahkeme kararının onanmasına dair 06.11.2014 tarih, 2014/1566 Esas, 2014/20389 Karar sayılı Daire ilâmının müddeti içinde tashihen tetkiki davalı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden Daireye gönderilmiş olmakla okundu ve gereği görüşülüp düşünüldü:
+
+K A R A R
+
+Düzeltilmesi istenen Yargıtay ilamıyla bunda atıf yapılan mahkeme kararında yazılı gerekçeler ve dosyada mevcut belgeler karşısında karar düzeltme isteği yerinde görülmediği gibi HUMK'nun 440. maddesinde yazılı dört halden hiç birine de uymadığından İİK'nun 366. ve HUMK'nun 442. maddeleri uyarınca REDDİNE, takdiren 248,00 TL para cezasının karar düzeltme isteyenden alınmasına, 52,40 TL peşin harcın red harcına mahsubu ile kalan 5,20 TL’nin karar düzeltme isteyen davalıdan alınmasına, 29.09.2015 tarihinde oybirliğiyle karar verildi.
