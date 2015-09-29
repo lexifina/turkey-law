@@ -1,0 +1,11 @@
+12. Hukuk Dairesi 2015/18630 E. , 2015/22393 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki ihale alıcısı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Şikayetçi ihale alıcısı icra mahkemesine yaptığı 05.05.2015 tarihli başvuruda; 28.04.2015 tarihinde kendisine teslim edilen araçta gizli ayıp olduğunu ileri sürerek 09.04.2015 tarihli ihalenin feshini istemiş, mahkemece, ihale tarihinden itibaren yedi günlük sürede dava açılmadığı gerekçesiyle şikayetin reddine karar verildiği anlaşılmıştır.
+İİK'nun 134. maddesinin 2. fıkrası uyarınca, ihalenin feshi isteminin, ihale tarihinden itibaren yedi gün içinde yapılması gerektiği, aynı maddenin 7. fıkrasında ise satış ilanı tebliğ edilmemiş veya satılan malın esaslı vasıflarındaki hataya veya ihalede fesada bilahare vakıf olunmuşsa, şikayet süresinin ıttıla tarihinden başlayacağı, ancak bu müddetin ihaleden itibaren bir seneyi geçemeyeceği düzenlenmiştir.
+Somut olayda, ihalenin 09.04.2015 tarihinde yapıldığı, 28.04.2015 tarihli tutanakla aracın ihale alıcısı ...'na teslim edildiği, icra mahkemesine başvurunun 05.05.2015 tarihinde yapıldığı görülmüştür.
+Buna göre ihale edilen araçta gizli ayıp olduğu iddiasında bulunan alıcının, gizli ayıbı sonradan öğrendiğini beyan ettiğine göre, öğrenme tarihi olarak 28.04.2015 tarihinin kabulü gerekeceğinden, 05.05.2015 tarihinde icra mahkemesine yaptığı başvuru yasal sürededir.
+O halde mahkemece, duruşma açılıp taraf teşkili sağlanarak, gizli ayıp bulunup bulunmadığı yönünde işin esası incelenip oluşacak sonuca göre bir karar verilmesi gerekirken, yazılı şekilde istemin süreden reddi yönünde hüküm tesisi isabetsizdir.
+SONUÇ : İhale alcısının temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366. ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 29/09/2015 gününde oybirliğiyle karar verildi.
