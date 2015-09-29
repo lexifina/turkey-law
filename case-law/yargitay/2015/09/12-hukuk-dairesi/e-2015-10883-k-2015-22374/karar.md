@@ -1,0 +1,10 @@
+12. Hukuk Dairesi 2015/10883 E. , 2015/22374 K.
+
+"İçtihat Metni"MAHKEMESİ : İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki borçlu tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+Alacaklı tarafından borçlu aleyhinde başlatılan kambiyo senetlerine özgü haciz yolu ile takipte borçlu, sadece imza atarak teminat senedi verdiklerini, borcun 2000 TL'sini ödediklerini 3.500 TL borç kaldığını, ancak alacaklının senedi anlaşmaya aykırı doldurarak takibe koyduğunu belirterek takibin iptalini talep etmiştir.
+İcra mahkemeleri, genel olarak icra ve iflas takibi sırasında doğan uyuşmazlıkları sınırlı ve biçimsel olarak incelemeye ve karara bağlamaya yetkili olup, genel mahkemeler gibi geniş yetkili değildir. Bu mahkemelerde kural olarak tanık dinlenmez, yemin teklif edilemez, bilirkişi incelemesine başvurulamaz.
+İİK.nun 169/a-l. maddesi gereğince, borcun bulunmadığı veya itfa yahut imhal edildiği resmi veya imzası ikrar edilmiş bir belge ile kanıtlandığı takdirde mahkemece borçlunun borca itirazı kabul edilir.
+Somut olayda, borçlunun itirazını İİK'nun 169/a-l. maddesinde belirtilen belgelerden biri ile ispatlayamaması nedeni ile davanın reddi gerekirken ve yine icra hukuk mahkemesinde yemin teklif edilemeyeceği gözetilmeden yemin talebinin usulüne uygun olmadığından bahisle davanın reddi isabetsiz ise de, sonuçta istem reddedildiğinden sonucu doğru mahkeme kararının onanması gerekmiştir.
+SONUÇ: Borçlunun temyiz itirazlarının reddi ile sonucu doğru mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366. ve HUMK'nun 438. maddeleri uyarınca (ONANMASINA), alınması gereken 27,70 TL temyiz harcından, evvelce alınan harç varsa mahsubu ile eksik harcın temyiz edenden tahsiline, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 29.09.2015 gününde oybirliğiyle karar verildi.
