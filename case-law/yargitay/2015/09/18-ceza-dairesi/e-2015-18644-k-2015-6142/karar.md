@@ -1,0 +1,12 @@
+18. Ceza Dairesi 2015/18644 E. , 2015/6142 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Ceza Mahkemesi
+SUÇ : Hakaret
+HÜKÜM : Beraat
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü :
+Temiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede; başkaca nedenler yerinde görülmemiştir.
+Ancak;
+Katılanın hükümden sonra verdiği 03/03/2015 tarihli dilekçe ile şikayetinden vazgeçmesi karşısında. TCK'nın 73/4. maddesi uyarınca sanıktan şikayetten vazgeçmeyi kabul edip etmediği sorularak, sonucuna göre sanığın hukuki durumunun değerlendirilmesi zorunluluğu,
+Bozmayı gerektirmiş, katılan vekilinin temyiz nedenleri yerinde görüldüğünden HÜKMÜN BOZULMASINA, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın esas/hüküm mahkemesine gönderilmesine 29/9/2015 günü oy birliğiyle karar verildi.
