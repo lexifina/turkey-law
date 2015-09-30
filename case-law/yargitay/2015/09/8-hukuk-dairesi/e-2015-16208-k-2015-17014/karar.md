@@ -1,0 +1,8 @@
+8. Hukuk Dairesi 2015/16208 E. , 2015/17014 K.
+
+"İçtihat Metni"MAHKEMESİ : Gönen(Balıkesir) Asliye Hukuk Mahkemesi
+TARİHİ : 05/11/2013
+NUMARASI : 2009/389-2013/506
+
+Dairemizin 10.06.2015 tarih, 2014/15081 Esas ve 2015/12825 Karar sayılı geri çevirme yazısında, T.C. Başbakanlık Toplu Konut İdaresi'nce yaptırılıp .. Bankası A.Ş. tarafından satışına aracılık edilen Gökçeada konutları ile ilgili olarak dava konusu 169 ada 1 parselde bulunan 2 nolu bağımsız bölümün davalı tarafından TOKİ'den iktisap edilmesine dair yapılan satışa ilişkin sözleşme örneği ile bu taşınmazın alınmasına ve yapılan ödemelere ilişkin kayıt ve belgelerin getirtilmesi istenmiş olup T.C. Başbakanlık Toplu Konut İdaresi'nden ve bankadan istenmeden sadece Tapu Müdürlüğü'nden kayıtlar getirtilmiştir. Geri çevirme yazısında belirtilen hususlar yerine getirilmeden dosya Yargıtay'a iade edilmiştir.
+Bu kez evrak içeriğinin dikkatli bir biçimde okunması, dava konusu bağımsız bölümün davalı tarafından TOKİ'den iktisap edilmesine dair yapılan satışa ilişkin sözleşme örneği ile bu taşınmazın alınmasına ve yapılan ödemelere ilişkin kayıt ve belgelerin T.C. Başbakanlık Toplu Konut İdaresi'nden ve bankadan ( .. Bankası veya .. Bankası ) getirtilerek, geri çevirme yazısına istinaden gelen yazı cevabının içeriğinin geri çevirme kararındaki hususları kapsayıp kapsamadığının bizzat Mahkeme Hakimi tarafından denetlendikten sonra dosyanın Yargıtay'a iadesinin düşünülmesi, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın Yerel Mahkeme'ye GERİ ÇEVRİLMESİNE, 30.09.2015 tarihinde oybirliğiyle karar verildi.
