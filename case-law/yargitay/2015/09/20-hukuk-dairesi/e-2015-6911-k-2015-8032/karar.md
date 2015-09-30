@@ -1,0 +1,14 @@
+20. Hukuk Dairesi 2015/6911 E. , 2015/8032 K.
+
+"İçtihat Metni"MAHKEMESİ : Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki itirazın iptali davasında ... Asliye Hukuk ile ... Sulh Hukuk Mahkemelerince ayrı ayrı görevsizlik kararı verilmesi nedeni ile yargı yerinin belirlenmesi için gönderilen dosya içindeki tüm belgeler incelendi, gereği düşünüldü:
+
+K A R A R
+
+Dava, davacının kira alacağının tahsili ve kiralananın tahliyesi amacıyla başlattığı ilâmsız icra takibine davalının yaptığı itirazın iptali istemine ilişkindir.
+Sulh hukuk mahkemesince, davacı ile davalı arasında akdedilen 07/05/2007 tarihli kullanım sözleşmesinin 6 ve 13. maddesinde bu kullanım sözleşmesine 6570 sayılı Kanun ve 818 sayılı Borçlar Kanununun kirayla ilgili hükümlerinin uygulanmayacağının düzenlenmiş olduğu gerekçesiyle görevsizlik kararı verilmiştir.
+Asliye hukuk mahkemesi tarafından ise, davanın kira sözleşmesinden kaynaklandığı gerekçesiyle görevsizlik kararı verilmiştir.
+Dava tarihinde yürürlükte bulunan 6100 sayılı HMK'nın 4/1. maddesi gereğince sulh hukuk mahkemeleri, dava konusunun değer veya tutarına bakılmaksızın; kiralanan taşınmazların, 09/06/1932 tarihli ve 2004 sayılı İcra ve İflas Kanununa göre ilâmsız icra yoluyla tahliyesine ilişkin hükümler ayrık olmak üzere, kira ilişkisinden doğan alacak davaları da dâhil olmak üzere tüm uyuşmazlıkları konu alan davalar ile bu davalara karşı açılan davalara bakmakla görevlidir.
+Somut olayda; davacı ile davalı arasında 07/05/2007 tarihinde, akülü araba çalıştırmak üzere, aylık araç başına 100.-TL bedelli, 6 ay süreli, park alanı kullanım sözleşmesi düzenlendiği ve sözleşmenin 6. maddesinin 13. bendinde bu kullanım sözleşmesine 6570 sayılı Kanun ve 818 sayılı Borçlar Kanununun kirayla ilgili hükümlerinin uygulanmayacağının belirtildiği, davanın, davacının bu sözleşmeye dayalı kira alacağının tahsili ve kiralananın tahliyesi amacıyla başlattığı ilâmsız icra takibine davalının yaptığı itirazın iptali istemine ilişkin olduğu anlaşılmıştır. Her ne kadar taraflar arasında düzenlenen sözleşme kullanım sözleşmesi olarak adlandırılmışsa da, davacı takip talebinin kira alacağına ve kiralananın tahliyesine ilişkin başlatıldığı, davalı borçlunun da itirazında kira bedellerini ödediği ... Parktan 9. ayda ayrıldığını, ayrıldıktan sonra kullanmadığı yerin kirasının istendiğini belirtmiş olup; taraflar arasındaki sözleşmenin kira sözleşmesi niteliğinde olduğu anlaşıldığından, davaya bakma görevi HMK'nın 4/1. maddesi gereğince sulh hukuk mahkemesine aittir. Buna göre, kira sözleşmesi hükümleri uyarınca çözümlenecek olan uyuşmazlığın sulh hukuk mahkemesinde görülüp sonuçlandırılması gerekmektedir.
+SONUÇ: Yukarıda açıklanan nedenlerle; 6100 sayılı HMK'nın 21 ve 22. maddeleri gereğince; ... Sulh Hukuk Mahkemesinin YARGI YERİ OLARAK BELİRLENMESİNE 30/09/2015 gününde oy birliğiyle karar verildi.
