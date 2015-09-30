@@ -1,0 +1,11 @@
+6. Hukuk Dairesi 2015/5460 E. , 2015/7718 K.
+
+"İçtihat Metni"MAHKEMESİ : Milas İcra Hukuk Mahkemesi
+TARİHİ : 16/12/2014
+NUMARASI : 2014/18-2014/223
+
+İcra mahkemesince verilmiş bulunan yukarıda tarih ve numarası yazılı karar, davalı tarafından süresi içinde temyiz edilmiş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Dava, kira alacağının tahsili için başlatılan takibe itirazın kaldırılması ve kiralananın tahliyesi istemlerine ilişkindir. Mahkemece dava konusu . nolu taşınmazda tahliye gerçekleştiğinden karar verilmesine yerolmadığına, . nolu taşınmazdan davalının temerrüt nedeniyle tahliyesine, 5000-TL üzerinden itirazın kaldırılması ve takibin devamına karar verilmiş, hüküm davalı tarafından temyiz edilmiştir.
+1-Tarafların karşılıklı iddia ve savunmalarına, dayandıkları belgelere, temyiz olunan kararda yazılı gerekçelere göre davalının aşağıdaki bendin kapsamı dışında kalan temyiz itirazları yerinde değildir.
+2-Takibe dayanak yapılan ve karara esas alınan . nolu taşınmaz için 15.12.2011 başlangıç tarihli kira sözleşmesi konusunda taraflar arasında uyuşmazlık bulunmamaktadır. Davacı alacaklı 13.12.2013 tarihinde başlatmış olduğu haciz ve tahliye istemli icra takibinde ödenmediği iddia olunan kira bedellerinin tahsilini istemiştir. Ödeme emrinin davalı borçluya 24.12.2013 tarihinde tebliğ edilmesinden sonra yasal otuz günlük ödeme süresi beklenmeden 22/01/2014 tarihinde açmış olduğu dava ile kiralananın tahliyesini istemiştir. Bu durumda davanın İİK.nun 269/1.maddesinin göndermesi ile uygulanması gereken ve TBK'nun 315/2.maddelerinde yazılı 30 günlük sürenin dolması beklendikten sonra açılması gerekirken, yasal ödeme süresi dolmadan dava açılmıştır. Bu nedenle temerrüt koşulları oluşmadan açılan tahliye davasının reddine karar verilmesi gerekir.
+SONUÇ:Yukarıda . bentte açıklanan nedenlerle temyiz itirazlarının kabulü ile 6100 sayılı HMK.ya 6217 Sayılı Kanunla eklenen geçici 3.madde hükmü gözetilerek HUMK.nın 428 ve İİK.nın 366.maddesi uyarınca kararın .No'lu kiralananın tahliyesine ilişkin kısmının BOZULMASINA, bozma nedenine göre vekalet ücretine yönelik temyiz itirazlarının şimdilik incelenmesine yer olmadığına, istek halinde peşin alınan temyiz harcının temyiz edene iadesine 30/09/2015 tarihinde oybirliğiyle karar verildi.
