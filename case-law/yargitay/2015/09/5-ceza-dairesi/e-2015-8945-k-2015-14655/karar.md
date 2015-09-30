@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2015/8945 E. , 2015/14655 K.
+
+"İçtihat Metni"Tebliğname No : 5 - 2015/230705
+
+Örgüt faaliyeti çerçevesinde patlayıcı madde bulundurma, görevi yaptırmamak için direnme, 2911 sayılı Kanuna aykırılık suçlarından sanık H.. E..'in yapılan yargılanması sırasında; İstanbul 14. Ağır Ceza Mahkemesiyle İstanbul Anadolu 2. Ağır Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamelerde olayın anlatılış biçimine göre, her iki mahkemenin dava dosyaları arasında sanıkları ve suçları yönünden şahsi, hukuki ve fiili irtibat bulunduğu anlaşılmakla, davaların birlikte yürütülmesinde yarar görüldüğünden, İstanbul 14. Ağır Ceza Mahkemesinin 2014/307 Esas sayılı dava dosyası ile İstanbul Anadolu 2. Ağır Ceza Mahkemesinin 2014/265 Esas sayılı dava dosyalarının BİRLEŞTİRİLMESİNE, davanın İstanbul Anadolu 2. Ağır Ceza Mahkemesinin 2014/265 Esas sayılı dosyası üzerinden yürütülmesine, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 30/09/2015 tarihinde oybirliğiyle karar verildi.
