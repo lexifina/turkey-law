@@ -1,0 +1,10 @@
+8. Ceza Dairesi 2014/37072 E. , 2015/21948 K.
+
+"İçtihat Metni"Tebliğname No : 8 - 2014/75430
+
+Banka veya kredi kartlarının kötüye kullanılması suçundan sanık İ.. A.. hakkında 15.03.2011 tarihli verilen hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanmasına ve 5237 sayılı TCK.nun 245/1. madde ve fıkrası uyarınca hükümlülüğüne dair; (YOZGAT) 1. Asliye Ceza Mahkemesinin 11.02.2014 gün ve 2013/777 esas, 2014/58 karar sayılı hükmün süresi içinde Yargıtay'ca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+
+Gereği görüşülüp düşünüldü:
+
+Denetim süresi içinde kasten yeni bir suç işleyen sanık hakkında açıklanan hükümde, CMK.nun 231/11. madde ve fıkrasına aykırı olarak, hapis cezasının paraya çevrilip taksitlendirilmesine karar verilmesi, sanığın kredi kartını birden fazla kullanması nedeniyle zincirleme suç hükümlerinin uygulanması gerektiği gözetilerek TCK.nun 43/1. madde ve fıkrası uyarınca cezasından artırım yapılması gerektiğinin gözetilmemesi aleyhe temyiz olmadığından bozma nedeni yapılmamış; TCK.nun 245/1 ve 168/1. madde ve fıkraları gereğince hükmolunan 1 yıl hapis cezasının TCK.nun 62. maddesi ile indirilmesine karar verilirken 10 ay yerine, 10 ay 4 gün yazılması ve hapis cezası yanında tayin edilen adli para cezasına esas birim gün sayısında, TCK.nun 62. maddesi gereğince indirim yapılırken 4 gün yerine 2 gün yazılması hükmolunan sonuç cezalar doğru olduğundan mahalinde giderilebilir yazım hataları olarak kabul edilmekle,
+Yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin soruşturma sonucunda oluşan inanç ve takdirine, suçun oluşumuna ve niteliğine uygun kabul ve uygulamasına, hukuka uygun, yasal ve yeterli olarak açıklanan gerekçeye göre sanığın, suç kastının olmadığına yönelik temyiz itirazlarının reddiyle hükmün (ONANMASINA), 30.09.2015 gününde oybir- liğiyle karar verildi.
