@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2015/8979 E. , 2015/14668 K.
+
+"İçtihat Metni"Tebliğname No : 5 - 2015/120175
+
+Görevi kötüye kullanma suçundan sanıklar M.. D.. ve İ.. H..'ın yapılan yargılanmaları sırasında; Yalova 5. Asliye Ceza Mahkemesiyle Yalova Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+Dairemizce 25/04/2014 gün, 2014/3990 Esas, 2014/4634 Karar sayılı ilam ile Yalova 2. Sulh Ceza Mahkemesinin görevsizlik kararının kaldırıldığı, söz konusu dosyanın 6545 sayılı Yasa hükümleri gereğince Yalova 5. Asliye Ceza Mahkemesine devredildiği, Yalova 5. Asliye Ceza Mahkemesince benzer bir gerekçeyle görevsizlik kararı verilerek yeniden görüşülmek üzere dairemize gönderildiği anlaşılmışsa da halen geçerliliğini sürdüren 10/06/1942 gün ve 26-16 sayılı Yargıtay İçtihadı Birleştirme Kurulu Kararı ile dairemizce de benimsenen Yargıtay Ceza Genel Kurulunun 23/05/2000 gün ve 111-117; 27/12/2011 gün ve 2010/1-158 E. 2011/296 K. sayılı Kararlarında vurgulandığı gibi merci tayini kararları kesin nitelikte olup görev hususu tekrar değerlendirme konusu yapılamayacağından istemin reddine, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 30/09/2015 tarihinde oybirliğiyle karar verildi.
