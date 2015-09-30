@@ -1,0 +1,12 @@
+6. Hukuk Dairesi 2015/5279 E. , 2015/7681 K.
+
+"İçtihat Metni"MAHKEMESİ : Gaziantep 1. İcra Hukuk Mahkemesi
+TARİHİ : 12/06/2014
+NUMARASI : 2014/56-2014/295
+
+İcra mahkemesince verilmiş bulunan yukarıda tarih ve numarası yazılı itirazın kaldırılması ve tahliye davasına dair karar, davacı tarafından süresi içinde temyiz edilmiş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Dava, kira alacağı ve tahliye istekli olarak başlatılan icra takibine yapılan itirazın kaldırılması ve tahliye istemine ilişkindir. Mahkemece, davanın reddine karar verilmiş, karar davacı tarafından temyiz edilmiştir.
+Davacı tarafından, 01/01/2011 başlangıç tarihli yazılı kira sözleşmesine dayanılarak 09/01/2014 tarihinde başlatılan icra takibi ile ödenmediği iddia olunan 30.000 TL kira alacağının davalıdan tahsili talep edilmiştir. Takibe yasal süresi içinde itiraz eden borçlu davalı vekili itirazında, 01/01/2011 tarihli sözleşmede müvekkilin imzası olmadığını, kaynağı belli olmayan başka bir sözleşmenin arka sayfalarına müvekkilimin imzası bulunmayan bir ön sayfa eklenerek hazırlanan bu sözleşmeden müvekkilinin haberi olmadığını, borcu kabul etmediklerini beyan etmiştir. Mahkemece, davalının itirazında kira sözleşmesindeki imzasını inkar ettiğinden alacaklı kiraya verenin icra mahkemesinden itirazın kaldırılmasını ve tahliye isteyemeyeceği, alacaklının borçlu ile arasında kira sözleşmesi bulunduğunu ispat edecek bir belge ibraz edemediği gerekçesiyle davanın reddine karar verilmiştir.
+Davalı, davada dayanılan 01/01/2011 başlangıç tarihli kira sözleşmesindeki imzasını inkar etmemektedir. Kira sözleşmesinin, davalının imzası bulunan başka bir belge ile oluşturulduğunu iddia etmektedir. Dayanak kira sözleşmesinin aslı tek parça olup sözleşmenin ön sayfasında davalının imzası bulunmasa da Yargıtay'ın yerleşmiş kararlarına göre metin, içerik, anlam ve devam eden maddelerin bir bütünlük taşıması kaydıyla birden çok sayfadan oluşan yazılı sözleşmelerin tüm sayfalarının taraflarca imza edilmesi zorunluluğu bulunmamaktadır. Bu nedenle Mahkemece, işin esası incelenerek sonucuna göre bir karar verilmesi gerekirken, uyuşmazlığın yargılamayı gerektirdiği gerekçesiyle davanın reddine karar verilmesi doğru değildir.
+Karar bu nedenle bozulmalıdır.
+SONUÇ:Yukarıda açıklanan nedenlerle kararın BOZULMASINA, bozma nedenine göre sair temyiz itirazlarının şimdilik incelenmesine yer olmadığına, istek halinde peşin alınan temyiz harcının temyiz edene iadesine, 30/09/2015 tarihinde oybirliğiyle karar verildi.
