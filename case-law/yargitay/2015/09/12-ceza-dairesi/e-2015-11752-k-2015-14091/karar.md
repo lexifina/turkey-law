@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2015/11752 E. , 2015/14091 K.
+
+"İçtihat Metni"Tebliğname No : 12 - 2015/214445
+Mahkemesi : Aksaray 2. Asliye Ceza Mahkemesi
+Karar Tarihi : 30/04/2015
+Numarası : 2015/102 - 2015/286
+Suç : 2863 sayılı Kanuna aykırılık
+
+2863 sayılı Kanuna aykırılık suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Aksaray İl Emniyet Müdürlüğü'ne yapılan ihbar üzerine, kolluk görevlilerince, mahkumiyetine karar verilip hakkında hükmün açıklanmasının geri bırakılmasına karar verilen ve kararı temyiz incelemesine gelmeyen sanık ... ait Aksaray ili, ... ilçesi, ...mahalle, 1043 sayılı parselde bulunan müstakil evine gidildiği, Aksaray Cumhuriyet Başsavcılığı'nca verilen arama iznine binaen evin içerisinde yapılan incelemede, evin giriş kapısının karşısındaki oda içerisinde 120x140 cm genişliğinde ve 180 cm derinliğinde kazı yapıldığının tespit edildiği, olay anında ikamet içerisinde sanık M.. T.. ile haklarında hükmün açıklanmasının geri bırakılması uygulanan ve kararları temyiz incelemesine gelmeyen sanıklar ....oldukları ve kazma, kürek, karot makinesi gibi suç aletleriyle kazıyı birlikte yaptıklarının tespit edildiği, gerek 20.11.2008 tarihli Müze Müdürlüğü raporundan, gerekse de olay yeri keşfine iştirak eden arkeolog bilirkişiden alınan 10.11.2010 tarihli rapordan anlaşılacağı üzere, izinsiz kazı eyleminin gerçekleştirildiği binanın tescilli bir bina olmadığı, ancak bu binanın bulunduğu yerin, kentsel ve 3. derece arkeolojik sit alanı ilan edilen bölge içerisinde bulunduğu, her ne kadar sanık M.. T.. verdiği ifadelerde, üzerine atılı suçlamayı kabul etmemiş ise de, kararı temyiz incelemesine gelmeyen sanıklar ... verdikleri ifadelerden, sanıkların fikir ve eylem birliği ile evin içerisinde kültür varlığı bulabilmek için kazı yaptıkları ve eylemin sabit olduğu anlaşılmakla,
+Bozma ilamına uyularak yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın, üzerine atılı suçu işlemediğine, bu nedenle beraatine karar verilmesi, olmadığı takdirde hakkında lehe hükümlerin uygulanması gerektiğine ilişkin temyiz itirazlarının reddiyle, hükmün isteme uygun olarak ONANMASINA, 30.09.2015 tarihinde oybirliği ile karar verildi.
