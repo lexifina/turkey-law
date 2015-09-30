@@ -1,0 +1,10 @@
+3. Ceza Dairesi 2015/20815 E. , 2015/26783 K.
+
+"İçtihat Metni"Tebliğname No : 2015/214434 Kanun Yararına Bozma
+
+Kasten yaralama suçundan sanıklar A.. S.., N.. S.., İ.. A.. ve M.. S..'nun, 5237 sayılı Türk Ceza Kanunu'nun 86/2, 62 ve 52/2. maddeleri uyarınca 2.000,00 Türk lirası adli para, kasten yaralama ve hakaret suçlarından sanık Necati Sağlam'ın 5237 sayılı Türk Ceza Kanunu'nun 86/2, 125/1, 125/4, 43/2, 62 ve 52/2. maddeleri uyarınca 2.000,00 Türk Lirası ve 2.320,00 Türk Lirası adli para cezaları ile cezalandınlmalarına dair Erzincan Ağır Ceza Mahkemesinin 12/02/2015 tarihli ve 2014/191 esas, 2015/25 sayılı kararına karşı Adalet Bakanlığı'nın 02.06.2015 tarih ve 2015/11206–36419 sayılı yazısıyla kanun yararına bozma isteminde bulunulduğundan bu işe ait dava dosyası Yargıtay Cumhuriyet Başsavcılığı'nın 18.06.2015 tarih ve 2015/214434 sayılı tebliğnamesi ile Dairemize gönderilmekle incelendi.
+Mezkur ihbarnamede;
+Dosya aslının, diğer sanık tarafından temyiz edilmekle Yargıtay incelemesinde bulunduğu anlaşıldığından onaylı suret üzerinden yapılan incelemede;
+Sanıklar hakkında hükmolunan cezanın adli para cezası olması ve sabıka kayıtlarının da bulunmaması karşısında, 5728 sayılı Kanun’la değişik 5271 sayılı Ceza Muhakemesi Kanunu'nun 231. maddesi uyarınca, sanıklar hakkında kurulan hükmün açıklanmasının geri bırakılıp bırakılmayacağı hususunda bir değerlendirme yapılmamasında; isabet görülmediğinden bahisle, 5271 sayılı CMK'nin 309. maddesi gereğince anılan kararın bozulması lüzumunun ihbar olunduğu anlaşıldı.
+Gereği görüşülüp düşünüldü:
+Kanun yararına bozma isteminin kapsamına, talebin niteliğine göre,Yargıtay Birinci Başkanlık Kurulu'nun 19.01.2015 gün ve 2015/8 sayılı kararının “Yargıtay Ceza Daireleri İş Bölümüne İlişkin Ortak Hükümler" kısmı ve 6545 sayılı Kanunun 31. maddesi ile değişik Yargıtay Yasasının 14. maddesi uyarınca işin incelenmesi Yüksek Yargıtay 18. Ceza Dairesine ait olduğundan, Dairemizin GÖREVSİZLİĞİNE, dosyanın incelenmek üzere ilgili Daireye GÖNDERİLMESİNE, 30.09.2015 gününde oybirliğiyle karar verildi.
