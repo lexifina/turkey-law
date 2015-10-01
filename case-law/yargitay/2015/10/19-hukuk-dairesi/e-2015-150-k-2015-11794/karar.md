@@ -1,0 +1,7 @@
+19. Hukuk Dairesi 2015/150 E. , 2015/11794 K.
+
+"İçtihat Metni"Asıl ve birleşen dosya davacısı F.. B.. vek.Av.H. T. ile asıl ve birleşen dosya davalıları 1-A.. M.. vek.Av.L. M. 2-T.. Ş.. vek.Av.K.l D. aralarındaki ipoteğin terkini davası hakkında Aksaray 2. Asliye Hukuk Mahkemesinden verilen 15/05/2013 gün ve 2010/299-2013/395 E.K.sayılı hükmün bozulmasına ilişkin Dairemizin 02.06.2014 gün ve 2014/5865-10353 E.K. sayılı ilamına karşı asıl ve birleşen dosya davacısı vekili tarafından süresi içinde karar düzeltme yoluna başvurulmuş olmakla dosya incelendi, gereği konuşulup düşünüldü.
+
+- K A R A R -
+
+Davacı-birleşen dava davacısı vekilinin açmış olduğu davalarda mahkemece asıl davanın kabulüne, birleşen davanın reddine dair verilen karar davacı-birleşen dava davacı vekili ile davalı-birleşen dava davalı banka vekilinin temyizi üzerine Dairemizce 02.06.2014 günlü, 2014/565 Esas, 2014/10353 Karar sayılı karar ile bozulmuş, bozmadan sonra davacı-birleşen dava davacısı F.. B..'in mahkemeye vermiş olduğu 07.08.2014 günlü dilekçesi ile davalarından feragat etmesi üzerine mahkemece 14.08.2014 günlü ek karar ile asıl ve birleşen davanın vaki feragat nedeniyle HMK Yönetmeliği'nin 57.maddesi uyarınca reddine karar verilmiş olduğundan, davacı-birleşen davacı vekilinin 25.08.2014 tarihli karar düzeltme istemi incelenemeyeceğinden dosyanın yerel mahkemesine tetkiksiz İADESİNE, peşin harcın istek halinde iadesine, 01.10.2015 gününde oybirliğiyle karar verildi.
