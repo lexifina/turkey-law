@@ -1,0 +1,9 @@
+11. Hukuk Dairesi 2015/2473 E. , 2015/9741 K.
+
+"İçtihat Metni"MAHKEMESİ : İSTANBUL (KAPATILAN) 49. ASLİYE TİCARET MAHKEMESİ
+TARİHİ : 23/09/2013
+NUMARASI : 2012/34-2013/220
+
+Taraflar arasında görülen davada İstanbul (Kapatılan) 49. Asliye Ticaret Mahkemesi’nce verilen 23/09/2013 gün ve 2012/34-2013/220 sayılı kararı onayan Daire’nin 27.11.2014 gün ve 2013/18434-2014/18523 sayılı kararı aleyhinde davalı-karşı davacı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği görüşülüp düşünüldü:
+Hukuk Usulü Muhakemeleri Kanununun 5219 sayılı Kanun ile değişik 440/III-1.maddesi uyarınca 01.01.2014 tarihinden sonra karar düzeltme sınırı 11.540 TL.sına yükseltilmiştir. Davacı/karşı davalı vekili davalıya ödenen 42.000,00 TL'den müvekkiline iade edilen 33.000,00 TL'nin sözleşmenin feshi tarihinden davalının uhdesinde kaldığı tarihe kadar olan dönemdeki ticari faizi ile iade edilmeyen 9.000,00 TL'nin ticari faiziyle birlikte tahsilini, davalı/karşı davacı vekili ise 5.000,00 TL manevi, 4.000,00 TL maddi tazminatın tahsilini talep ve dava etmiş, mahkemece, asıl davanın kısmen kabulüne; karşı davanın ise reddine dair verilen karar davalı-karşı davacı vekilinin temyizi üzerine Dairemizce gerekçe ilave edilerek onanmıştır. Bu bağlamda asıl ve karşı davada karar düzeltme istemine konu miktar 11.540 TL.nın altında olup, davalı/karşı davacı vekilinin karar düzeltme dilekçesinin miktar yönünden reddi gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, davalı/karşı davacı vekilinin karar düzeltme dilekçesinin miktar yönünden REDDİNE, ödediği karar düzeltme harcının isteği halinde karar düzeltme isteyene iadesine, 01/10/2015 tarihinde oybirliğiyle karar verildi.
