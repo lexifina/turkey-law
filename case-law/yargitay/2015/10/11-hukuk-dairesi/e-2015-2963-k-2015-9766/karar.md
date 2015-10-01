@@ -1,0 +1,13 @@
+11. Hukuk Dairesi 2015/2963 E. , 2015/9766 K.
+
+"İçtihat Metni"MAHKEMESİ : İSTANBUL(KAPATILAN) 52. ASLİYE TİCARET MAHKEMESİ
+TARİHİ : 14/01/2014
+NUMARASI : 2012/471-2014/5
+
+Taraflar arasında görülen davada İstanbul(Kapatılan) 52. Asliye Ticaret Mahkemesi’nce verilen 14/01/2014 gün ve 2012/471-2014/5 sayılı kararı onayan Daire’nin 19/12/2014 gün ve 2014/12243-2014/20138 sayılı kararı aleyhinde taraf vekilleri tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği görüşülüp düşünüldü:
+Davacı vekili, davalı tarafa ait emtianın müvekkili şirket tarafından 09/12/2011 tarihinde İstanbul limanından R.'nın N. limanına tam ve eksiksiz olarak taşındığını, müvekkili şirketin acentesine navlunun peşin ödendiğini, yükün konişmentoda gösterilen malın alıcısı Stroydizayn şirketi tarafından teslim alınmadığını, konişmentoya göre 70 günlük süre için tahakkuk eden demuraj ücreti 5.700 USD ve 7.000 USD konteyner bedeli tutarında tazminat alacakları olduğunu ileri sürerek, 12.700 USD'nin dava tarihinden itibaren işleyecek ticari faizi ile birlikte davalıdan tahsilini talep ve dava etmiştir.
+Davalı vekili, davanın reddini talep etmiştir.
+Mahkemece, iddia, savunma ve benimsenen bilirkişi raporu kapsamından, davanın kısmen kabulü ile 5.700 USD demuraj bedelinin dava tarihinden itibaren 3095 sayılı yasanın 4/a maddesi gereğince devlet bankalarının USD ile açılmış 1 yıl vadeli mevduat faizine ödediği en yüksek faiz oranı uygulanmak suretiyle davalıdan tahsiline, davacı vekilinin konteyner bedeli talebinin reddine dair verilen kararın taraf vekillerince temyizi üzerine karar dairemizce onanmıştır.
+Taraf vekilleri, bu kez karar düzeltme isteminde bulunmuştur.
+Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre, taraf vekillerinin HUMK’nın 440. maddesinde sayılan hallerden hiçbirisini ihtiva etmeyen karar düzeltme isteğinin reddi gerekir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, taraf vekillerinin karar düzeltme isteğinin HUMK’nın 442. maddesi gereğince REDDİNE, alınması gereken 57,60 TL karar düzeltme harcı peşin ödenmiş olduğundan yeniden alınmasına yer olmadığına, 3506 sayılı Yasa ile değiştirilen HUMK'nın 442/3. maddesi hükmü uyarınca, takdiren 251,00 TL para cezasının karar düzeltilmesini isteyen taraflardan alınarak Hazine’ye gelir kaydedilmesine, 01/10/2015 tarihinde oybirliğiyle karar verildi.
