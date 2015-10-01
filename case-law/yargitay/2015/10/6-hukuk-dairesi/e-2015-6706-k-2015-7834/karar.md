@@ -1,0 +1,10 @@
+6. Hukuk Dairesi 2015/6706 E. , 2015/7834 K.
+
+"İçtihat Metni"MAHKEMESİ : Söke Sulh Hukuk Mahkemesi
+TARİHİ : 07/05/2014
+NUMARASI : 2013/651-2014/532
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı kira bedelinin tespiti davasına dair karar, davacı ve davalı tarafından süresi içinde temyiz edilmiş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Dava, kira parasının tespiti istemine ilişkindir. Mahkemece istemin kısmen kabulüne karar verilmesi üzerine hüküm, davacı vekili ve davalı vekili tarafından temyiz edilmiştir.
+1-) Dosya kapsamına, toplanan delillere, mevcut deliller mahkemece takdir edilerek karar verilmiş olmasına ve takdirde de bir isabetsizlik bulunmamasına göre davalı vekilinin tüm davacı vekilinin aşağıdaki bendin kapsamı dışında kalan temyiz itirazları yerinde değildir.
+2-) Davacı vekilinin, davalı yararına hesaplanan vekalet ücretinin 3.743,20 TL olması gerektiğine yönelik temyiz itirazlarına gelince; davacı vekili dava dilekçesinde aylık kira bedelinin 12.000,00 TL olarak tespitine karar verilmesini talep etmiş, mahkemece yapılan yargılama sonucunda ise aylık kira bedelinin 9400,54 TL olarak tespitine karar verilmiştir. Avukatlık Asgari Ücret Tarifesinin 9.maddesi gereğince kira tespiti davalarında tespit olunan kira bedeli farkının bir yıllık tutarı üzerinden tarifenin üçüncü kısmı gereğince hesaplanacak miktarın tamamı, vekalet ücreti olarak hükmolunur. Mahkemece, davada talep edilen kira bedeli ile hüküm altına alınan kira bedeli farkının bir yıllık tutarı üzerinden davalı yararına vekalet ücreti hesaplanması gerekirken, tarife dışına çıkılarak gerekçesi gösterilmeksizin fazla vekalet ücreti tayin edilmesi usul ve yasaya aykırı ise de hükümdeki bu yanlışlığın düzeltilmesi için yeniden yargılama yapılarak hüküm verilmesine gerek olmadığından hüküm fıkrasının 5.bendindeki “3.929,03 TL (3.000 TL + 929,03 TL)” ibaresinin çıkarılarak yerine “3.743,20 TL” ibaresinin yazılmak suretiyle hükmün düzeltilerek ONANMASINA, aşağıda yazılı harcın davalıdan alınmasına, istek halinde fazla alınan temyiz giderinin davacıya iadesine, 01.10.2015 tarihinde oybirliğiyle karar verildi.
