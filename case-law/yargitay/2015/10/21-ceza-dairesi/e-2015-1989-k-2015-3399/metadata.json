@@ -1,0 +1,15 @@
+{
+  "court": "Yargıtay",
+  "chamber": "21. Ceza Dairesi",
+  "chamber_as_listed": "21. Ceza Dairesi",
+  "esas_no": "2015/1989",
+  "karar_no": "2015/3399",
+  "decision_date": "2015-10-01",
+  "source_system": "Yargıtay Karar Arama",
+  "source_url": "https://karararama.yargitay.gov.tr/getDokuman?id=126432400",
+  "source_id": "126432400",
+  "source_sha256": "fc3445c48dbfd50d3cf29690e8857744f34651468fcc5a47d05d079826f33dcd",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row yargitay:126432400)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published by the Yargıtay (names replaced by \"...\")"
+}
