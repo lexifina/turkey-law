@@ -1,0 +1,8 @@
+2. Ceza Dairesi 2015/13668 E. , 2015/16911 K.
+
+"İçtihat Metni"MAHKEMESİ : Asliye Ceza Mahkemesi
+SUÇ : Karşılıksız yararlanma
+
+Dosya incelenerek gereği düşünüldü:
+02.07.2012 tarihinde kabul edilip 28344 sayılı Resmi Gazete'de yayımlanan ve 05.07.2012 tarihinde yürürlüğe giren 6352 sayılı Kanun'un geçici 2. maddesinin 1. ve 2. fıkrası hükümleri birlikte ele alınıp değerlendirildiğinde yapılan değişiklikle amaçlananın bu kapsam dahilindeki suçlar bakımından, kurum zararının ödenmesi halinde sanık hakkında ceza verilmesine yer olmadığı kararı verilerek işin esasına girilmesinin önlenmesi olduğu gözetilerek, kurumun 27/01/2014 tarihli yazısında zarar miktarının 1.601,34 lira olduğu, sanığın 6111 sayılı Kanun kapsamında borcu taksitlendirdiği, vade tarihi gelen 16 taksidi ödediği, yazıya ekli belgede sanığın ödediği taksit tutarları toplamının bilirkişi tarafından tespit edilen gerçek zarar miktarı olan 338,65 lirayı karşıladığının anlaşılması karşısında, katılan kurumun gerçek zararını tazmin etmiş olan sanık hakkında, 6352 sayılı Kanun'un geçici 2.maddesinin 2.fıkrası uyarınca ceza verilmesine yer olmadığına karar verilmesi gerektiği gözetilmeden, esastan inceleme yapılarak yazılı şekilde sanığın beraatine karar verilmesi,
+Bozmayı gerektirmiş, katılan vekilinin temyiz itirazları bu bakımdan yerinde görülmüş olduğundan, hükmün açıklanan nedenle istem gibi BOZULMASINA, bozma nedeni yeniden yargılama yapılmasını gerektirmediğinden, CMUK’nın 322.maddesinin verdiği yetkiye dayanılarak, 6352 sayılı Kanun'un geçici 2/2. ve CMK’nın 223/4-a. maddeleri uyarınca sanık hakkında CEZA VERİLMESİNE YER OLMADIĞINA, 01/10/2015 tarihinde oybirliğiyle karar verildi.
