@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2015/8243 E. , 2015/14708 K.
+
+"İçtihat Metni"Tebliğname No : 5 - 2015/191976
+
+Resmi belgede sahtecilik ve bilişim sistemlerinin, banka veya kredi kurumlarının araç olarak kullanılması suretiyle dolandırıcılık suçlarından sanıklar O.. K.. ve Y.. K..'ın yapılan yargılanmaları sırasında; İstanbul 19. Ağır Ceza Mahkemesiyle Konya 4. Ağır Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine, her iki mahkemenin dava dosyaları arasında sanık ve suçlar yönünden şahsi, hukuki ve fiili irtibat bulunduğu anlaşılmakla, davaların birlikte yürütülmesinde yarar görüldüğünden, İstanbul 19. Ağır Ceza Mahkemesinin 2014/280 E. sayılı dava dosyası ile Konya 4. Ağır Ceza Mahkemesinin 2014/407 E. ve 2015/93 E. sayılı dava dosyalarının BİRLEŞTİRİLMESİNE, davanın Konya 4. Ağır Ceza Mahkemesi dosyası üzerinden yürütülmesine, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 01/10/2015 tarihinde oybirliğiyle karar verildi.
