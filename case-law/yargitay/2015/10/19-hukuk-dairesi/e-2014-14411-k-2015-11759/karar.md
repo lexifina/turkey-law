@@ -1,0 +1,12 @@
+19. Hukuk Dairesi 2014/14411 E. , 2015/11759 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki alacak-tazminat davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın reddine yönelik olarak verilen hükmün davacı vekilince duruşmalı olarak temyiz edilmesi üzerine ilgililere çağrı kağıdı gönderilmişti. Belli günde davalı vekili Av. ... gelmiş, diğer taraftan kimse gelmemiş olduğundan onun yokluğunda duruşmaya başlanarak hazır bulunan avukatın sözlü açıklaması dinlenildikten ve temyiz dilekçesinin süresinde olduğu anlaşıldıktan sonra dosya incelendi, gereği konuşulup düşünüldü.
+
+-KARAR-
+Davacı vekili, müvekkili ile davalı arasında bayilik anlaşması bulunduğunu, davalının akde aykırı davrandığını bu nedenle sözleşme ve ekleri gereğince cezai şart ve kar mahrumiyeti talep etme hakkı doğduğunu belirterek, cezai şart tutarı 25.000 USD olup 15.000 TL teminat mektubunun mahsubu sonucu 16.595,70 TL cezai şart alacaklarının, fazlaya ilişkin hakları saklı kalmak suretiyle 5.000 TL kar mahrumiyeti alacağının tahsilini talep ve dava etmiştir.
+Davalı vekili, davacının müvekkiline yeterli ekonomik desteği vermediğini ve sözleşmenin çekilmez hale gelmesi nedeniyle 06.02.2012 tarihli ihtarla taraflarınca feshedildiğini, feshin haklı olması nedeniyle cezai şart ve kar mahrumiyeti talep edilemeyeceğini ve teminatın irad kaydının da haksız olduğunu savunarak, davanın reddini istemiştir.
+Mahkemece, davacının dosyaya iddiasını kanıtlayacak delil ibraz edemediği, ayrıca akdin davalı yanca 06.02.2012 tarihinde feshedildiği, tespit işleminin ise 09.03.2012 tarihinde yapıldığı gerekçesiyle davanın reddine karar verilmiş, hüküm davacı vekilince temyiz edilmiştir.
+Davacı, davalının akdi haksız nedenle feshettiğini ve bu durumun sözleşmeyi ihlal anlamına geldiğini iddia ederek kar mahrumiyeti ve cezai şart talep etmiştir. Yerel mahkeme kararının 5. sayfasının 4. paragrafında akdin davalı yanca feshedilmesinin haklı olup olmadığı yönünde bir tartışma ve inceleme yapılması gerektiği belirtildiği halde dosya içerisinde bu yönde bir inceleme ve araştırma yapılmadığı görülmektedir. Bu durumda öncelikle akdin haklı nedenle feshedildiğinin belirlenmesi gerekir. Mahkemece bu yön gözetilmeksizin eksik inceleme ile yazılı şekilde hüküm kurulması doğru görülmemiş, mahkeme kararının bozulması gerekmiştir.
+SONUÇ:Yukarıda açıklanan nedenlerle hükmün BOZULMASINA, peşin harcın istek halinde iadesine, 01.10.2015 gününde oybirliğiyle karar verildi.
