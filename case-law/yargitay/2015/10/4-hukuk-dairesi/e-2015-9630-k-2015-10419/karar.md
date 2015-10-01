@@ -1,0 +1,11 @@
+4. Hukuk Dairesi 2015/9630 E. , 2015/10419 K.
+
+"İçtihat Metni"MAHKEMESİ : İstanbul Anadolu 22. Asliye Hukuk Mahkemesi
+TARİHİ : 29/01/2015
+NUMARASI : 2014/417-2015/27
+
+Davacı-karşı davalı A..Ö.. vekili Avukat H..M..tarafından, davalı-karşı davacı S.. A..ve diğeri aleyhine 02/07/2012 gününde verilen dilekçe ile manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; asıl dava kesinleşmiş olduğundan bu konuda karar verilmesine yer olmadığına ve karşı davanın kısmen kabulüne dair verilen 29/01/2015 günlü kararın Yargıtay’ca incelenmesi taraflar vekillerince süresi içinde istenilmekle temyiz dilekçelerinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+1- Dosyadaki yazılara, kararın bozmaya uygun olmasına, delillerin değerlendirilmesinde bir isabetsizlik bulunmamasına göre davacı- karşı davalının tüm; davalı- karşı davacıların aşağıdaki bendin kapsamı dışında kalan temyiz itirazları reddedilmelidir.
+2- Davalı- karşı davacıların diğer temyiz itirazlarına gelince; karşı dava kişilik haklarına saldırı iddiasına dayalı manevi tazminat istemine ilişkindir. Mahkemece karşı davanın kısmen kabulüne, asıl dava kesinleşmiş olduğundan bu konuda karar verilmesine yer olmadığına karar verilmiştir. Hüküm taraflarca temyiz edilmiştir.
+Mahkemece, karşı davaya ilişkin hüküm bölümünde davalı- karşı davacıların iki kişi olması gözardı edilmiş ve bu şekilde hüküm kurulmuştur. Ancak anılan yanılgının giderilmesi yeniden yargılama yapılmasını gerektirmediğinden kararın 6100 sayılı HMK'nın geçici 3. maddesi uyarınca yürürlükte bulunan HMUK' un 438. maddesi uyarınca düzeltilerek onanması uygun görülmüştür.
+SONUÇ: Temyiz olunan kararın, yukarıda (2) sayılı bentte gösterilen nedenlerle hüküm fıkrasının 2 nolu bendinde yer alan ''karşı davacı'' sözcüklerinin silinerek yerine '' karşı davacılar'' , ''… karşı davacıya..'' sözcüklerinin silinerek yerine ''…karşı davacılara…'' sözcüklerinin yazılmasına, davacı – karşı davalının tüm, davalı- karşı davacıların öteki temyiz itirazlarının ilk bentte açıklanan nedenlerle reddi ile kararın düzeltilmiş bu biçimi ile ONANMASINA ve aşağıda yazılı onama harcının davacı-karşı davalıya yükletilmesine ve davalı-karşı davacıdan peşin alınan harcın istek halinde geri verilmesine 01/10/2015 gününde oybirliğiyle karar verildi.
