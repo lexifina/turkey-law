@@ -1,0 +1,8 @@
+6. Hukuk Dairesi 2015/6847 E. , 2015/7839 K.
+
+"İçtihat Metni"MAHKEMESİ : İcra Hukuk Mahkemesi
+
+İcra mahkemesince verilmiş bulunan yukarıda tarih ve numarası yazılı karar, Dairemizin 15.04.2015 gün 2015/3808-3730 esas-karar sayılı ilamı ile hükmün onanmasına karar verilmesi üzerine bu kez davalı tarafından yasal süresinde karar düzeltme isteminde bulunulmuş olmakla, dosyadaki bütün kâğıtlar okunup gereği düşünüldü.
+Davalı tarafından süresinde sunulan karar düzeltme talep dilekçesi üzerine, mahalli mahkemece dosyanın karar düzeltme incelemesi için Dairemize gönderilmeyerek 14.05.2015 tarihli ek kararla davalının karar düzeltme talebinin reddine karar verildiği verilen bu ek kararın davalı tarafından süresinde temyiz edilmiş olduğu görülmüştür.
+1-Davalının karar düzeltme talebi ile ilgili karar verme yetkisi ilgili Yargıtay Dairesine ait bulunduğundan, mahalli mahkemece karar düzeltme talebiyle ilgili ek karar verilmesi doğru olmadığından, mahkemenin 14.05.2015 günlü 2014/94-2014/135 sayılı ek kararının bozularak kaldırılmasına karar verilerek dosyadaki bütün kağıtlar okunup, gereği görüşülüp düşünüldü.
+2-Düzeltilmesi istenen Yargıtay ilamıyla bunda atıf yapılan mahkeme kararında yazılı gerekçeler ve dosyada mevcut belgeler karşısında karar düzeltme isteği yerinde görülmediği gibi karar düzeltme istemi 6100 sayılı HMK.ya 6217 Sayılı Kanunla eklenen geçici 3.madde hükmü gözetilerek HUMK.nın 440.maddesinde yazılı hallerden hiç birine de uymadığından İİK.nın 366.ve HUMK.nın 442.maddeleri uyarınca REDDİNE, takdiren 248.00.-TL para cezasının karar düzeltme isteyenden alınmasına, karar düzeltme harcı peşin alındığından başkaca harç alınmasına yer olmadığına, 01/10/2015 tarihinde oybirliğiyle karar verildi.
