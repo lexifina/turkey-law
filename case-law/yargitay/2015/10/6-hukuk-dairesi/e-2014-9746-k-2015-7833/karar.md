@@ -1,0 +1,8 @@
+6. Hukuk Dairesi 2014/9746 E. , 2015/7833 K.
+
+"İçtihat Metni"MAHKEMESİ : Sulh Hukuk Mahkemesi
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı kira bedelinin uyarlanması davasına dair karar, davacı tarafından süresi içinde temyiz edilmiş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Dava, kira bedelinin değişen şartlara uyarlanması istemine ilişkindir. Mahkemece davanın reddine karar verilmiş, hüküm davacı tarafından temyiz edilmiştir.
+Davada dayanılan ve hükme esas alınan 17.09.2012 başlangıç tarihli ve bir yıl süreli kira sözleşmesi konusunda taraflar arasında bir uyuşmazlık bulunmamaktadır. Sözleşme... ve... Lisesi... ile davacı arasında imzalanmıştır. ... birlikleri 31.01.2005 tarih 25831 sayılı Yönetmelik ve ... Temel Kanun'una göre ilgili yönetmelik hükümleri doğrultusunda kurulmuş olup, kamu tüzel kişiliği statüsü tanınmamıştır. Buna karşın yönetmelik hükümleri gereğince... Birliğine özel hukuk alanında hukuki işlem, kiralama sözleşmesi yapma yetkisi verilmiştir. Eldeki dava ise okul müdürlüğü aleyhine açılmış olup okul müdürlüğü aleyhine açılan davanın ... Bakanlığı aleyhine açıldığının kabulü gerekir. Bu nedenle... Bakanlığı'na davanın yöneltilerek dava dilekçesinin tebliğ edilmesi taraf teşkili sağlandıktan sonra işin esasının incelenmesi gerekirken taraf teşkili sağlanmadan yazılı gerekçeyle davanın reddine karar verilmesi doğru olmadığından hükmün bozulması gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulü ile 6100 sayılı HMK.ya 6217 Sayılı Kanunla eklenen geçici 3.madde hükmü gözetilerek HUMK.nın 428.maddesi uyarınca hükmün BOZULMASINA, istek halinde peşin alınan temyiz harcının temyiz edene iadesine, 01.10.2015 gününde oybirliğiyle karar verildi.
