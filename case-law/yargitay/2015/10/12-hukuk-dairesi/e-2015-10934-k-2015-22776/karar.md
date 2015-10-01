@@ -1,0 +1,9 @@
+12. Hukuk Dairesi 2015/10934 E. , 2015/22776 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki borçlu tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Alacaklı tarafından 3 adet çeke dayalı olarak kambiyo senetlerine mahsus haciz yoluyla icra takibine başlandığı, örnek 10 numaralı ödeme emri tebliği üzerine borçlunun İİK.nun 168/5.maddesinde öngörülen yasal süre içinde icra mahkemesine yaptığı başvurusunda, sair itirazlar ile birlikte borçlu şirketin merkezinin... olduğunu ileri sürerek yetki itirazında bulunduğu, mahkemece, davanın kısmen kabulü ile 537,00 TL faizin takipten çıkarılmasına, sair itirazların reddine karar verildiği anlaşılmıştır.
+Çeke dayalı takip, borçlunun ikametgahının bulunduğu yerdeki genel yetkili icra dairesinde (HMK. 6.md.) ve muhatap bankanın bulunduğu yer, ödeme yeri sayıldığından buradaki icra dairesinde (HMK. 10.md.) ve ayrıca İİK.nun 50/1.maddesi uyarınca çekin keşide edildiği yerdeki icra dairesinde yapılabilir.
+Somut olayda; itiraz eden borçlunun adresinin... olduğu ve örnek 10 ödeme emrinin ... adresinde tebliğ edildiği anlaşıldığından, mahkemece yetkiye itirazın kabulüne karar verilmesi gerekirken işin esasının incelenerek sair itirazların reddi yönünde hüküm tesisi isabetsizdir.
+SONUÇ : Borçlunun temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 01/10/2015 gününde oybirliğiyle karar verildi.
