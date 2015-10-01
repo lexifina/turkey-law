@@ -1,0 +1,10 @@
+19. Hukuk Dairesi 2014/20604 E. , 2015/11789 K.
+
+"İçtihat Metni"Davacı ... vek. Av. ... ile davalı .... vek.Av. ... arasında görülen dava hakkında .... Asliye Ticaret Mahkemesinden verilen 18.06.2013 gün ve 2013/6 E. 2013/210 K. sayılı hükmün onanmasına ilişkin Dairemizin 24.09.2014 gün ve 2014/533 E. 2014/14006 K. sayılı ilamına karşı davacı vekili tarafından süresi içinde karar düzeltme yoluna başvurulmuş olmakla dosya incelendi, gereği konuşulup düşünüldü.
+
+- K A R A R -
+
+Mahkemece, davanın reddine dair verilen karar davacı vekilinin temyizi üzerine Dairemizin 24.09.2014 günlü kararı ile onanmış olup, bu karara karşı davacı vekilinin karar düzeltme istemi ile yeniden yapılan inceleme sonucu;
+Dosya içeriğinden, şirket eski muhasebe müdürü ..'un, ...'ın imzasını taklit etmek suretiyle noterden temliknameler düzenlemesi nedeniyle her ikisi hakkında resmi belgede sahtecilik suçundan dolayı açılan ceza davalarının bulunduğu anlaşılmaktadır.
+Bu durumda mahkemece, söz konusu ceza dosyaları ile bu dosyalara ilişkin Yargıtay ilamlarının incelenmesi ve dava konusu temlikler ile ilişkisinin araştırılması gerekir. Olası bir mahkumiyet kararının 818 sayılı Borçlar Kanunu'nun 53.(6098 sayılı Türk Borçlar Kanunu'nun 74.) maddesi uyarınca hukuk hakimini bağlayacağı düşünülerek, ceza davalarının sonuçlarının gerektiğinde HMK' nun 165.maddesi uyarınca bekletici mesele yapılması da mümkün olabilir. Dolayısıyla, mahkemece bu yönler gözetilmeden yazılı şekilde hüküm kurulması usul ve yasaya aykırı olduğundan ve kararın bu nedenlerle bozulması gerekirken ilamda yazılı gerekçelerle onandığı anlaşıldığından davacı vekilinin karar düzeltme isteminin kabulü ile hükmün bozulması gerekmiştir.
+SONUÇ : Yukarıda açıklanan nedenlerle Dairemizin 24.09.2014 gün, 2014/533 Esas,2014/14006 Karar sayılı onama kararının kaldırılmasına ve yerel mahkeme hükmünün açıklanan nedenlerle BOZULMASINA, evvelce alınan onama harcı ile peşin harcın istek halinde iadesine, 01.10.2015 gününde oybirliğiyle karar verildi.
