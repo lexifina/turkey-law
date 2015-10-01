@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2015/7814 E. , 2015/14706 K.
+
+"İçtihat Metni"Tebliğname No : 5 - 2015/167123
+
+Resmi belgede sahtecilik, nitelikli dolandırıcılık suçlarından sanık H.. K..'ın yapılan yargılanması sırasında; Bakırköy 7. Ağır Ceza Mahkemesiyle Bakırköy 12. Ağır Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine, her iki mahkemenin dava dosyaları arasında sanık ve suçlar yönünden şahsi, hukuki ve fiili irtibat bulunduğu anlaşılmakla, davaların birlikte yürütülmesinde yarar görüldüğünden, Bakırköy 7. Ağır Ceza Mahkemesinin 2014/392 E. sayılı dava dosyası ile Bakırköy 12. Ağır Ceza Mahkemesinin 2011/78 E. sayılı dava dosyalarının BİRLEŞTİRİLMESİNE, Bakırköy 7. Ağır Ceza Mahkemesinin 28/01/2015 gün ve 2014/392 E. 2015/18 K. sayılı BİRLEŞTİRME KARARININ KALDIRILMASINA, davanın Bakırköy 7. Ağır Ceza Mahkemesi dosyası üzerinden yürütülmesine, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 01/10/2015 tarihinde oybirliğiyle karar verildi.
