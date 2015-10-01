@@ -1,0 +1,17 @@
+9. Ceza Dairesi 2015/16094 E. , 2015/6320 K.
+
+"İçtihat Metni"Mahkemesi : Ağır Ceza
+Suç : Uyuşturucu madde ticareti yapma
+Hüküm : TCK'nın 188/3, 43/1, 62/1, 52/2, 53, 54/1. maddeleri uyarınca mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+Yapılan yargılama sonunda aşamalarda ileri sürülen iddia ve savunmaların toplanan tüm delillerle birlikte gerekçeli kararda tartışılıp, sanığın suçunun sübutu kabul, olay niteliğine ve kovuşturma sonuçlarına uygun şekilde vasfı tayin edilmiş, cezayı azaltıcı sebebin niteliği takdir kılınmış, incelenen dosyaya göre verilen hükümde aşağıdaki husus dışında bir isabetsizlik görülmemiş olduğundan, sanık müdafiinin yerinde görülmeyen diğer temyiz itirazlarının reddine, ancak;
+Yargıtay Ceza Genel Kurulunun Dairemizce de benimsenen 28.04.2015 tarih, 2014/462 esas ve 2015/135 sayılı kararında da belirtildiği üzere, CMK'nın 139. maddesinin 4 ve 5. fıkralarındaki açık hükümler karşısında; gizli soruşturmacının ancak suç işlemek amacıyla örgüt kurma (iki, yedi ve sekizinci fıkralar hariç, TCK'nın 220. maddesinde tanımlanan suç) ve suç işlemek için kurulan bir örgütün faaliyeti çerçevesinde işlenmeleri şartıyla sadece aynı maddenin yedinci fıkrasında sayılan suçlar için görevlendirilebileceği, olayımızda ise sanığın eylemlerinin örgüt faaliyeti kapsamında olmayıp bireysel olarak uyuşturucu madde satma niteliğinde olduğu, ancak kolluk görevlilerinin Cumhuriyet savcısının emri doğrultusunda ve genel görevi kapsamında, suçu ve failini belirlemek, suçla ilgili delilleri elde etmek amacıyla kimliklerini gizleyerek alıcı rolüne girip sanıktan uyuşturucu madde almalarının mümkün olduğu, bu şekilde faaliyette bulunan kolluk görevlilerini kimliğini gizleyen alıcı görevli olarak kabul etmek gerektiği ve elde edilen delillerin hukuka uygun bulunduğu,
+Somut olaya gelince; asıl amaçları uyuşturucu veya uyarıcı madde satın almak olmayıp suçu ve failini belirlemek, suçla ilgili delilleri elde etmekten ibaret olan kolluk görevlilerinin sanıktan ilk defa uyuşturucu madde almaları üzerine esasen tek bir alım olayı ile "satmak için uyuşturucu madde bulundurma" suçunun ve faillerinin belirlendiği, delillerinin elde edildiği, ancak böyle bir durumda kolluk görevlilerinin aldıkları uyuşturucu maddeyi devralma ve mal edinme iradeleri bulunmadığından gerçek anlamda bir alım-satım ilişkisinden söz edilemeyeceği, dolayısıyla ilk alımdan sonra kolluk görevlilerinin sanıktan yeniden uyuşturucu madde almaları şeklinde gerçekleşen eylemlerinin delil elde etme faaliyeti kapsamında olduğu, sanığın sonraki alımlara konu uyuşturucu veya uyarıcı maddeyi önceki alımlardan sonra temin ettiğine ilişkin delil bulunmadığından satmak amacıyla uyuşturucu madde bulundurmanın temadi ettiği ve sonraki alımların TCK'nın 43. maddesi anlamında ayrı bir suç oluşturmayacağı gözetilmeden sanık hakkında yazılı şekilde uygulama yapılarak fazla ceza tayini,
+Kanuna aykırı olup, hükmün bu nedenlerle BOZULMASINA, bu hususların yeniden yargılama yapılmaksızın CMUK'nın 322. maddesine göre düzeltilmesi mümkün bulunduğundan, TCK’nın 43/1. maddesinin uygulanmasına ilişkin bölümün hükümden çıkartılarak, sonuç cezanın 8 yıl 4 ay hapis ve 500 TL adli para cezasına indirilmesi, suretiyle diğer yönleri usul ve kanuna uygun olan hükmün DÜZELTİLEREK ONANMASINA, 01.10.2015 tarihinde oybirliğiyle karar verildi.
+
+E. Ertuğrul B. Karaloğlu Ş. Şen Ş. Akyıldırım O. Erdoğan
+Başkan Üye Üye Üye Üye
+
+Kararına Uygundur. F. D.
+Yazı İşl. Md.
