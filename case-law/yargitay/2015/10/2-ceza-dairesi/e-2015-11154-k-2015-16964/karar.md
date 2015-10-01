@@ -1,0 +1,8 @@
+2. Ceza Dairesi 2015/11154 E. , 2015/16964 K.
+
+"İçtihat Metni"MAHKEMESİ : Asliye Ceza Mahkemesi
+SUÇ : Karşılıksız yararlanma
+
+Dosya incelenerek gereği düşünüldü;
+Dosya kapsamına göre,sanığın tüm aşamalarda dört kardeş ortaklaşa olarak kardeşi ... adına kayıtlı özel trafo elektrik aboneliği üzerinden elektrik kullandıklarını faturaları ödediklerini beyan etmesi, temyiz dilekçesi ekinde bulunan .. Asliye Ceza Mahkemesinin 2013/541 E-134K sayılı kararı ile tutanağa konu aynı yer ile ilgili olarak birden fazla sayıda tutanak düzenlendiğinin anlaşılması karşısında kurumdan sanık ve kardeşleri hakkında düzenlenen başkaca tutanak bulunup bulunmadığı sorularak, bu tutanaklara istinaden açılan dava dosyalarının bulunup bulunmadığı da araştırılarak, sanık ve kardeşleri hakkındaki kaçak elektrik tutanakları ile ilgili olarak açılan başka dava dosyalarının ilgili yerlerden getirtilip incelenerek zapta geçirilmesi, dava dosyalarının bu davayı ilgilendiren delillerinin onaylı örneklerinin dosya içine konulması sağlandıktan sonra, mahallinde bilirkişi marifetiyle keşif yapılarak, kurulu güç tespit edilip, sayaçsız ve abonesiz enerji kullanımı bulunup bulunmadığı, elektriğin kayıtlı trafo ile sağlanıp sağlanmadığı yönünde bilirkişiden rapor alınıp, sanığın karşılıksız yararlanma kastıyla hareket edip etmediği belirlenerek sonucuna göre hukuki durumunun tayin ve tespit edilmesi gerekirken eksik inceleme ve soruşturma sonucu yazılı biçimde hüküm kurulması,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı BOZULMASINA, 01/10/2015 tarihinde oy birliğiyle karar verildi.
