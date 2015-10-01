@@ -1,0 +1,13 @@
+11. Hukuk Dairesi 2015/2976 E. , 2015/9761 K.
+
+"İçtihat Metni"MAHKEMESİ : EDİRNE 1. ASLİYE HUKUK MAHKEMESİ
+TARİHİ : 17/04/2014
+NUMARASI : 2013/217-2014/140
+
+Taraflar arasında görülen davada Edirne 1. Asliye Hukuk Mahkemesi’nce verilen 17/04/2014 gün ve 2013/217-2014/140 sayılı kararı Bozan Daire’nin 11.11.2014 gün ve 2014/11077-2014/17348 sayılı kararı aleyhinde davalı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği görüşülüp düşünüldü:
+Davacı vekili, müvekkilinin tanınmış ve tescilli "T. B." markasının ve logosunun davalı tarafça satılan E. ayçiçek yağı ürününün tanıtımında kullanıldığının tespit edildiğini, bu konuda Antalya 1. Sulh Hukuk Mahkemesi'nin 2013/24 D.İş sayılı dosyası ile tespit yaptırıldığını, davalının gerçek dışı, yanıltıcı açıklamalarda bulunarak haksız rekabete sebebiyet verdiğini, müvekkilinin kazanç kaybına uğradığını, müşteri portföyünde daralma olduğunu belirterek marka hakkına tecavüzün tespitine, şimdilik 30.000,00 TL maddi tazminatın, 40.000,00 TL manevi tazminatın (olay tarihinden itibaren işleyecek avans faizi ile birlikte) ve 30.000,00 TL itibar tazminatının davalıdan tahsiline, hükmün ilanına karar verilmesini talep ve dava etmiştir.
+Davalı vekili, davanın reddini istemiştir.
+Mahkemece, iddia, savunma, bilirkişi raporu ve toplanan delillere göre, davanın kısmen kabulüne, davacının marka hakkına tecavüzünün tespitine, toplam 11.987,39 TL maddi tazminatın dava tarihinden itibaren avans faizi ile birlikte davalıdan tahsiline, 20.000,00 TL manevi tazminatın dava tarihinden itibaren yasal faizi ile birlikte davalıdan tahsiline, hükmün ilanına dair verilen kararın davalı vekillince temyizi üzerine karar dairemizce bozulmuştur.
+Davalı vekili, bu kez karar düzeltme isteminde bulunmuştur.
+Yargıtay ilamında benimsenen gerektirici sebeplere göre, davalı vekilinin HUMK’nın 440. maddesinde sayılan hallerden hiçbirini ihtiva etmeyen karar düzeltme isteğinin reddi gerekir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davalı vekilinin karar düzeltme isteğinin HUMK’nın 442. maddesi gereğince REDDİNE, alınması gereken 57,60 TL karar düzeltme harcı peşin ödenmiş olduğundan yeniden alınmasına yer olmadığına, 3506 sayılı Yasa ile değiştirilen HUMK'nın 442/3. maddesi hükmü uyarınca, takdiren 251,00 TL para cezasının karar düzeltilmesini isteyenden alınarak Hazine’ye gelir kaydedilmesine, 01/10/2015 tarihinde oybirliğiyle karar verildi.
