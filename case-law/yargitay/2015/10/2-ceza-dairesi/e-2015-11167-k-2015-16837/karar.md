@@ -1,0 +1,9 @@
+2. Ceza Dairesi 2015/11167 E. , 2015/16837 K.
+
+"İçtihat Metni"MAHKEMESİ : Asliye Ceza Mahkemesi
+SUÇ : Karşılıksız Yararlanma
+
+Dosya incelenerek gereği düşünüldü;
+Dosya incelenerek gereği düşünüldü:
+Katılan kurum tarafından kaçak elektrik kullanım bedelinin 1.897.46TL olarak hesaplanarak ödenmediğinin belirtilmesine karşın, elektrik bilirkişisi tarafından kaçak elektrik kullanım bedelinin katılan kurumun bildirdiği kaçak elektrik kullanım bedelinden bariz biçimde farklı olarak 170.50TL olarak hesaplanması, kurumun tahakkuk ve talep ettiği kaçak elektrik kullanım bedeli ile bilirkişi tarafından hesaplanan kaçak elektrik kullanım bedeli arasında açık farklılık bulunması karşısında, 02.07.2012 tarihinde kabul edilerek, 28344 sayılı Resmi Gazete'de yayımlanan ve 05.07.2012 tarihinde yürürlüğe giren 6352 sayılı Yargı Hizmetlerinin Etkinleştirilmesi Amacıyla Bazı Kanunlarda Değişiklik Yapılması ve Basın Yoluyla İşlenen Suçlara İlişkin Dava ve Cezaların Ertelenmesi Hakkında Kanun'un geçici 2. maddesinin l. fıkrası uyarınca aynı maddenin 2. fıkrası gereğince, bilirkişi tarafından hesap edilen vergiler ve cezalar hariç normal tarifeye göre belirlenen 170.50 TL'lik kaçak elektrik kullanım bedelini tazmin etmesi halinde sanık hakkında ceza verilmesine yer olmadığına karar verilmesi gerektiği gözetilerek, sanığa “katılan kurumun bilirkişi tarafından belirlenen 170.50TL miktarındaki zararının yasal süre içerisinde giderilmesi halinde 6352 sayılı Kanun'un geçici 2/2 maddesi gereğince hakkında ceza verilmesine yer olmadığına karar verileceğine” dair bildirimde bulunularak sonucuna göre sanığın hukuki durumunun belirlenmesi gerektiği gözetilmeden eksik inceleme ve soruşturma sonucu yazılı biçimde hüküm kurulması,
+Bozmayı gerektirmiş,sanık ve katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün bu sebepten dolayı istem gibi BOZULMASINA, 01/10/2015 tarihinde oy birliğiyle karar verildi.
