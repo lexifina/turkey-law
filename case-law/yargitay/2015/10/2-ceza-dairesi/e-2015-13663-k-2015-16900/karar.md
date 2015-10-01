@@ -1,0 +1,10 @@
+2. Ceza Dairesi 2015/13663 E. , 2015/16900 K.
+
+"İçtihat Metni"MAHKEMESİ : Asliye Ceza Mahkemesi
+SUÇ : Karşılıksız yararlanma
+
+Dosya incelenerek gereği düşünüldü;
+Dosya içeriğine göre diğer temyiz itirazları yerinde görülmemiştir.Ancak;
+1-)02.07.2012 tarihinde kabul edilerek, 28344 sayılı Resmi Gazete'de yayımlanan ve 05.07.2012 tarihinde yürürlüğe giren 6352 sayılı Yargı Hizmetlerinin Etkinleştirilmesi Amacıyla Bazı Kanunlarda Değişiklik Yapılması ve Basın Yoluyla İşlenen Suçlara İlişkin Dava ve Cezaların Ertelenmesi Hakkında Kanun'un geçici 2. maddesinin l. fıkrası uyarınca aynı maddenin 2. fıkrası gereğince, şikayetçi kurumun zararını tazmin etmesi halinde sanık hakkında ceza verilmesine yer olmadığına karar verilmesi gerektiği gözetilerek katılan kurumun cezasız ve vergisiz gerçek zararı bilirkişiye hesaplattırılıp, "sanığa bilirkişinin hesapladığı kurum zararını gidermesi durumunda 6352 sayılı Kanun'un geçici 2. maddesi gereğince hakkında ceza verilmesine yer olmadığına karar verileceğine" ilişkin bildirimde bulunularak ve ödemesi için makul bir süre verilerek, sonucuna göre sanığın hukuki durumunun takdir ve tayini gerektiği gözetilmeden yazılı biçimde karar verilmesi,
+2-)Sanık tarafından ödeme yapılmaması halinde ise, sanığın evine yapılan denetimde düzenlenen 24/03/2010 tarihli ölçüler ve ayar şubesi raporuna göre“Bakanlık mühürleri ile oynandığı,sayaç üst kapak açılarak akım uçlarına köprü atıldığı,sayaca müdahale edildiği daha sonra köprünün açıldığı,akım uçları arasındaki iletkenden tespit edildiğinin” belirtilmesi karşısında; suça konu sayacın enerji tüketimini eksik kaydedip kaydetmediği hususunda bilirkişiden ek rapor alınması, sonucuna göre sanığın karşılıksız yararlanma kastı ile hareket edip etmediğinin değerlendirilmesi gerekirken, eksik inceleme ile yazılı şekilde karar verilmesi,
+Bozmayı gerektirmiş, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı istem gibi BOZULMASINA, 01/10/2015 tarihinde oybirliğiyle karar verildi.
