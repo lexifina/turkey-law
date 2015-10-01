@@ -1,0 +1,11 @@
+11. Hukuk Dairesi 2014/12472 E. , 2015/9774 K.
+
+"İçtihat Metni"MAHKEMESİ : İZMİR 1. ASLİYE TİCARET MAHKEMESİ
+TARİHİ : 28/12/2012
+NUMARASI : 2004/289-2012/208
+
+Taraflar arasındaki davadan dolayı İzmir 1. Asliye Ticaret Mahkemesi’nce verilen 28/12/2012 gün ve 2004/289-2012/208 sayılı hükmün Yargıtayca incelenmesi davacı vekili, katılma yoluyla davalılar N.. D.. ve E.. Ö.. vekilleri tarafından istenilmekle dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+1-Mahkemece verilen karar davacı vekili ve katılma yoluyla davalılar N.. D.. ile E.. Ö.. vekilleri tarafından temyiz edilmişse de, dosya içeriğinden adı geçen mümeyyiz davalılar vekilleri tarafından temyiz harcının yatırıldığına ilişkin bir makbuza rastlanmamıştır. 21.05.1985 gün ve 1984/5 esas, 1985/1 sayılı Yargıtay İçtihadı Birleştirme Kararında, harca tabi olmasına rağmen hesap edilip ilgilisinden alınmadan temyiz defterine kaydedilen temyiz dilekçeleri hakkında da HUMK`nın 434/3. maddesinde öngörülen eksik harç ödenmesi ile ilgili işlemin kıyasen uygulanması ve bu durumda temyiz isteminin, temyiz defterine kaydedildiği tarihte yapılmış sayılması gerektiği açıklanmıştır.
+Bu itibarla, davalılar N.. D.. ile E.. Ö.. vekillerince harç yatırılmış ise makbuzlarının dosyaya konulması, aksi taktirde belirtilen hususun uygulanması ve sonucuna göre işlem yapılması gerekmekte olup; her halükarda davacı vekilinin temyiz isteminin incelenmesi için anılan eksikliğin giderilmesini teminen iadesi sağlanmak üzere dosyanın mahal mahkemesine geri çevrilmesine karar verilmiştir.
+2- Ayrıca, birleşen dava davalılarından A.. Ö.. ve A.. A.. adına çıkarılan temyiz duruşma gününü bildirir tebligat belgesinin adı geçenlerin “adresten ayrıldığı ve tanınmadığı” meşruhatı ile geri çevrildiği anlaşılmakla, adı geçen birleşen dava davalılarından A.. Ö.. ve A.. A..'ın tebligata elverişli adreslerinin tespitleri ile yeni bir duruşma günü verilebilmesi için gerekli tebligat pulunun (70.00 TL) temin edilerek gönderilmesi için dosyanın mahalline geri çevrilmesine karar vermek gerekmiştir.
+SONUÇ: Yukarıda (1) ve (2) numaralı bentlerde açıklanan nedenlerle dosyanın mahal mahkemesine GERİ ÇEVRİLMESİNE, 01/10/2015 tarihinde oybirliğiyle karar verildi.
