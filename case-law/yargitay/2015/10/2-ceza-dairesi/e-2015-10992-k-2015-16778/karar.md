@@ -1,0 +1,12 @@
+2. Ceza Dairesi 2015/10992 E. , 2015/16778 K.
+
+"İçtihat Metni"Asliye Ceza Mahkemesi
+SUÇ : Karşılıksız yararlanma
+
+Dosya incelenerek gereği düşünüldü;
+I- Sanık ... hakkındaki temyiz talebinin incelenmesinde;
+Elektronik ortamda UYAP-MERNİS’ten alınan nüfus kayıt örneğinden sanığın hükümden sonra 20/10/2014 tarihinde öldüğünün anlaşılması karşısında, TCK’nın 64/1. maddesi uyarınca sanığın hukuki durumunun yerel mahkemece değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, diğer yönleri incelenmeyen hükmün açıklanan sebepten dolayı BOZULMASINA,
+II-Sanık ... hakkındaki hükmün incelenmesi;
+TCK'nın 168. maddesine 02.07.2012 tarihinde kabul edilip 28344 sayılı Resmi Gazete'de yayımlanan ve 05.07.2012 tarihinde yürürlüğe giren 6352 sayılı “Yargı Hizmetlerinin Etkinleştirilmesi Amacıyla Bazı Kanunlarda Değişiklik Yapılması ve Basın Yoluyla İşlenen Suçlara İlişkin Dava ve Cezaların Ertelenmesi Hakkındaki” Kanun'un 84. maddesi ile eklenen 5. fıkrası ile “karşılıksız yararlanma suçunda, fail, azmettiren veya yardım edenin pişmanlık göstererek mağdurun, kamunun veya özel hukuk tüzel kişisinin uğradığı zararı, soruşturma tamamlanmadan önce tamamen tazmin etmesi halinde kamu davası açılmaz....” hükmü getirilmiştir.
+Dosya kapsamından sanık hakkındaki kamu davasının 10/07/2013 tarihli iddianame ile açıldığı, iddianamenin 24/07/2013 tarihinde kabul edildiği, sanığın da iddianame ile kamu davası açılmadan önce 12/07/2013 tarihinde katılan kurumun zararını tazmin ettiği anlaşılmaktadır. Buna göre soruşturma aşamasında katılan kurumun zararını tazmin eden sanık hakkında kamu davası açılamayacağından 5271 sayılı CMK'nın 223/8. maddesi uyarınca kovuşturma şartının gerçekleşmemesi nedeniyle sanık hakkındaki kamu davasının düşürülmesi yerine kovuşturmaya devamla yazılı şekilde ceza verilmesine yer olmadığına karar verilmesi, Bozmayı gerektirmiş, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün 1412 sayılı CMK'nın 321. maddesi gereğince BOZULMASINA, ancak bu aykırılığın aynı Kanun'un 322. maddesine göre düzeltilmesi mümkün olduğundan, pişmanlık göstererek katılan kurumun uğradığı zararı, soruşturma tamamlanmadan önce tamamen tazmin ettiği anlaşılan sanık hakkındaki kamu davasının 5271 sayılı CMK'nın 223/8. maddesi uyarınca DÜŞÜRÜLMESİNE, 01/10/2015 gününde oybirliğiyle karar verildi.
