@@ -1,0 +1,11 @@
+15. Hukuk Dairesi 2015/1549 E. , 2015/4756 K.
+
+"İçtihat Metni"Yukarıda tarih ve numarası yazılı hüküm taraf vekillerince temyiz edilmiş, davacı vekili tarafından duruşma istenmiş olmakla duruşma için tayin edilen günde davacı vekili Avukat E..F.. ile davalı vekili Avukat D.. İ..l E.. geldi. Temyiz dilekçelerinin süresi içinde verildiği anlaşıldıktan ve hazır bulunan taraflar avukatları dinlendikten sonra vaktin darlığından ötürü işin incelenerek karara bağlanması başka güne bırakılmıştı. Bu kere dosyadaki kağıtlar okunduktan sonra işin gereği konuşulup düşünüldü:
+
+- K A R A R -
+
+Dava, eser sözleşmesinden kaynaklanan bakiye iş bedelinin tahsili istemine ilişkindir.
+Yerel mahkemede görülen davanın yapılan açık yargılaması sonucunda davanın kısmen kabulüne karar verilmiş, hüküm taraf vekillerince temyiz edilmiştir.
+Mahkemece 03.07.2014 tarihli kısa kararda davanın kısmen kabulüne 995,00 TL’nin dava tarihinden itibaren işleyecek ticari reeskont faizi ile birlikte davalıdan alınarak davacıya verilmesine karar verildiği halde gerekçeli kararda davanın kısmen kabulüne 5.995,00 TL’nin dava tarihinden itibaren işleyecek ticari reeskont faizi ile birlikte davalıdan alınarak davacıya ödenmesine hükmedilmiştir. Bu durumda kısa karar ile gerekçeli karar arasında çelişki meydana gelmiştir. Asıl olan gerekçeli kararın kısa karara uygun olmasıdır. 6100 sayılı HMK'nın 298/2. maddesinde gerekçeli kararın tefhim edilen hüküm sonucuna aykırı olamayacağı hükme bağlanmış olup 10.04.1992 gün ve 7/4 sayılı Yargıtay İçtihadı Birleştirme Kurulu'nun kararına göre de kısa karar ile gerekçeli kararın çelişik olması mutlak bozma nedeni sayılmıştır.
+Tüm bu nedenlerle, kararın bozulması uygun görülmüştür.
+SONUÇ: Yukarıda yazılı nedenlerle kararın BOZULMASINA, bozma nedenine göre tarafların sair temyiz itirazlarının şimdilik incelenmesine yer olmadığına, 1.100,00'er TL duruşma vekillik ücretinin taraflardan karşılıklı olarak alınarak Yargıtay'daki duruşmada vekille temsil olunan diğer tarafa verilmesine, ödedikleri temyiz peşin harçlarının istek halinde temyiz eden taraflara geri verilmesine, karara karşı tebliğ tarihinden itibaren 15 gün içinde karar düzeltme isteminde bulunulabileceğine 05.10.2015 gününde oybirliğiyle karar verildi.
