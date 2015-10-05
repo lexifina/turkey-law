@@ -1,0 +1,12 @@
+15. Hukuk Dairesi 2014/6383 E. , 2015/4777 K.
+
+"İçtihat Metni"Davacı Vakıflar Genel Müdürlüğü'ne İzafeten Vakıflar Bölge Müdürlüğü ile davalılar A.. L.. vs. arasındaki davadan dolayı İzmir 2. Asliye Hukuk Mahkemesince verilen 17.03.2014 tarih ve 2008/322-2014/72 sayılı hüküm taraf vekillerince temyiz edilmiş, birleşen dosya davalısı Z.. Ö.. vekili tarafından duruşma istenmiş olmakla duruşma için tayin edilen günde davacı vekili Avukat H..N..B..ş ile davalı B.. Mimarlık Mühendislik Müşavirlik Hizmetleri Ltd. Şti. vekili Avukat A..T..Ç.., davalı B.. E.. vekili Avukat R..M..E.., birleşen dosya davalısı Z.. Ö.. vekili Avukat Y..T.. geldi. Diğer davalılar vekilleri gelmedi. Hazır bulunan taraflar avukatları dinlendikten sonra vaktin darlığından ötürü işin incelenerek karara bağlanması başka güne bırakılmıştı. Bu kere dosyadaki kağıtlar okunduktan sonra işin gereği konuşulup düşünüldü:
+
+- K A R A R -
+
+Mahalli mahkemesince verilen hükmün temyiz edildiğinden bahisle dosya temyiz incelemesi yapılmak üzere Dairemize gönderilmişse de;
+1-Davacı vekilince asıl dosyaya sunulan 25.09.2008 tarihli delil listesi ekinde sunulduğu belirtilen 1 klasörden ibaret delil ile mahkemece Karaburun Asliye Hukuk Mahkemesi'ne yazılan 21.05.2009 tarihli talimat yazısında mahkeme kaleminde bulunduğu belirtilen 4 klasör ek dosya içerisinde bulunmadığından, sözü edilen delillerin bulunduğu klasörlerin mahallinden temin edilerek dosyasına eklenmesi,
+2-1 numaralı geri çevirme sebebine dayanak teşkil eden evraklar arasında yoksa davacı idare ile müşavir B.. Mimarlık Mühendislik Müşavirlik Hizmetleri Ltd. Şti. arasında akdedildiği belirtilen sözleşmenin bir örneğinin temin edilerek dosyasına eklenmesi,
+3-05.10.2010 tarihli oturumda duruşma günü 13.12.2010 tarihine bırakıldığı halde 13.12.2010 tarihli oturuma ilişkin duruşma tutanağı dosyada bulunmayıp, duruşma tutanaklarının 05.10.2010 tarihinden 20.06.2011 tarihine atladığı belirlendiğinden, arada bulunan duruşmalara ilişkin tutanakların ve yoksa bunun sebeplerini gösteren tutanağın dosyasına konulması,
+4-İzmir 6. Ağır Ceza Mahkemesi'nin 2010/220 Esas sayılı dosyasının dosyasına kazandırılması, ondan sonra temyiz incelemesi yapılmak üzere Dairemize gönderilmesi amacıyla dosyanın mahalline geri çevrilmesine karar verilmesi gerekir.
+SONUÇ: Yukarıda açıklanan eksikliklerin ikmâl edilerek temyiz incelemesi yapılmak üzere Dairemize gönderilmesi için dosyanın mahalline GERİ ÇEVRİLMESİNE, 05.10.2015 gününde oybirliğiyle karar verildi.
