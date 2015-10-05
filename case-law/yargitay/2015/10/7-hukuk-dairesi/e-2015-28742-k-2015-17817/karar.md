@@ -1,0 +1,10 @@
+7. Hukuk Dairesi 2015/28742 E. , 2015/17817 K.
+
+"İçtihat Metni"Mahkemesi : Bursa 10. İş Mahkemesi
+Tarihi : 31/03/2015 (Ek Karar Tarihi:19/06/2015)
+Numarası : 2014/884-2015/285
+
+Taraflar arasında görülen dava sonucunda verilen19.06.2015 tarihli ek kararın Yargıtay’ca incelenmesi davalı vekili tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Yerel Mahkemece 19/06/2015 tarihli ek karar ile temyiz edilen miktarın kesinlik sınırının altında olduğu gerekçesiyle davalının temyiz talebinin reddine karar verilmiş, karar davalı vekiline tebliğ edildikten sonra davalı tarafça süresi içinde ek karar temyiz edilmiştir. Mahkemece taleple bağlı kalınarak alacaklar hüküm altına alınmış olup, davacının 2.553,60 TL ihbar tazminatı alacağı olduğu belirlenmiştir. Davacının fazlaya ilişkin alacağının saklı tutulmasına karar verilmiştir. Davacının mahkemece belirlenen alacağı toplam 2.553,60 TL'dir. Karar tarihinde kesinlik sınırı 2.080,00 TL olup davacının belirlenen alacağı kesinlik sınırının üzerindedir. Mahkemenin davalının temyiz talebinin kesinlik sınırının altında olduğu gerekçesiyle temyiz talebinin reddine dair verdiği 19/06/2015 tarihli ek kararı hatalı olduğundan bozulup kaldırılmalı ve davalının 31.03.2015 tarihli karara yönelik temyiz itirazları incelenmelidir.
+Dosyadaki yazılara, kararın dayandığı delillerle kanuni gerektirici sebeplere ve özellikle her ne kadar dosya içerisinde davacının iş sözleşmesini feshettiğine yönelik belge bulunmakta ise de aynı tarihte işten çıkarılan çok sayıda işçinin açtığı ve Yargıtay denetiminden geçerek kesinleşen dosya içeriklerine göre bu belgenin işçinin iradesi dışında alındığı anlaşılmakla sonucu itibariyle doğru olan kararın bu gerekçe ile onanmasına karar verilmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle 19.06.2015 tarihli ek kararın BOZULUP KALDIRILMASINA, temyiz olunan 31.03.2015 tarihli kararın ONANMASINA, aşağıda yazılı temyiz harcının davalıya yükletilmesine, 05/10/2015 gününde oybirliğiyle karar verildi.
