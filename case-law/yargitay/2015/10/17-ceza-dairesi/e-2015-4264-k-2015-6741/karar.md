@@ -1,0 +1,12 @@
+17. Ceza Dairesi 2015/4264 E. , 2015/6741 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık, mala zarar verme
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle incelenerek, gereği görüşülüp düşünüldü:
+Hırsızlık suçundan neticeten hükmedilen 1 yıl 11 ay 10 gün hapis cezasının 5237 sayılı TCK'nın 51. maddesi uyarınca ertelenmesine karar verildiği, aynı Yasa'nın 53/4. maddesi gereğince "kısa süreli hapis cezası ertelenmiş olan kişiler hakkında aynı maddenin 1. fıkra hükmünün uygulanamayacağı" öngörüldüğünden, bu haliyle uzun süreli hapis cezası ertelenen sanıklar hakkında, TCK 53/1-c maddesindeki kendi altsoyları üzerindeki haklar dışında diğer haklardan yoksun kılınma kararı verilmemiş ise de bu husus infaz aşamasında gözetilmesi olanaklı görüldüğünden bozma nedeni yapılmamıştır.
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre; suçların sanıklar tarafından işlendiğini kabulde usul ve yasaya aykırılık bulunmadığı anlaşıldığından, diğer temyiz nedenleri yerinde görülmemiştir.
+Ancak;
+Yargılama gideri olarak hesaplanan 1,20 TL'nin, CMK'nın 324/4. maddesine 6352 sayılı Kanunun 100. maddesiyle eklenen değişiklik gözetilerek, terkin edilecek miktar olan 20 TL'nin altında kaldığının anlaşılması karşısında, Hazineye yükletilmesine karar verilmesi gerektiğinin düşünülmemesi,
+Bozmayı gerektirmiş, sanıklar ... müdafiilerinin temyiz nedeni bu bakımdan yerinde görülmüş olduğundan, hükümlerin açıklanan nedenle tebliğnameye aykırı olarak BOZULMASINA, bozma nedeni yeniden yargılama yapılmasını gerektirmediğinden, 5320 sayılı Yasa'nın 8/1. maddesi yollamasıyla 1412 sayılı CMUK’nun 322. maddesinin verdiği yetkiye dayanılarak, hüküm fıkrasından yargılama gideri ile ilgili bölümde yer alan "1 Müzekkere posta gideri 1,20 TL yargılama giderinin sanıklardan eşit olarak tahsili ile hazineye irat kaydına" cümlesinin çıkarılarak, yerine ''1.20 TL yargılama giderinin 6183 sayılı Kanun'un 106/1. maddesinde belirlenen 20 TL'den az olması nedeniyle 6352 sayılı Kanun'un 100. maddesi ile eklenen 5271 sayılı CMK'nın 324/4 maddesi gereğince Devlet Hazinesine yükletilmesine” cümlesinin eklenmesi suretiyle, eleştiri dışında, diğer yönleri usul ve yasaya uygun bulunan hükümlerin DÜZELTİLEREK ONANMASINA, 05.10.2015 tarihinde oybirliğiyle karar verildi.
