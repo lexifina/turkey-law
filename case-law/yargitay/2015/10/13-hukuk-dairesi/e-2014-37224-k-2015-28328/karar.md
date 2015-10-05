@@ -1,0 +1,15 @@
+13. Hukuk Dairesi 2014/37224 E. , 2015/28328 K.
+
+"İçtihat Metni"MAHKEMESİ : İstanbul 5. Tüketici Mahkemesi
+TARİHİ : 24/03/2014
+NUMARASI : 2013/962-2014/593
+
+Taraflar arasındaki alacak davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın reddine yönelik olarak verilen hükmün süresi içinde davacı avukatınca temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+
+KARAR
+
+Davacı, 01/09/2008 tarihli sözleşme ile satın aldığı taşınmazın 03/01/2013 tarihinde kendisine teslim edildiğini, teknik şartnamede belirtilen malzemelerin kullanılmadığını ve proje kapsamında müşterilere vaat edilen taahhütlerin yerine getirmediğini ileri sürerek fazlaya ilişkin hakları saklı kalmak kaydıyla ayıp nedeni ile oluşan 10.000,00 TL değer kaybının konut bedelinin ödendiği tarihten itibaren işleyecek en yüksek faizi ile davalılardan müştereken ve müteselsilen tahsiline karar verilmesini istemiştir.
+Davalılar, davanın reddine karar verilmesini dilemişlerdir.
+Mahkemece, davanın reddine karar verilmiş; hüküm davacı tarafından temyiz edilmiştir.
+Dava, konuttaki ayıplar nedeni ile konutta meydana gelen değer kaybının tahsili istemine yöneliktir. Davalılar, taraflar arasında sulh sözleşmesi ve ibranameye göre biribirini ibra ettiklerini, konutta ayıp olmadığını savunarak davanın reddine karar verilmesini dilemişlerdir. Mahkemece sulh sözleşmesi ve ibranamede "konut satım sözleşmesi, icra takibi ve itirazın iptali davası ile ilgili olarak borçluları ve G.. K.. Akiş adi ortaklığının diğer ortağını gayrikabili rücu şekilnde ayrı ayrı ibra ettiğini beyan , kabul ve taahhüt eder." ibaresi bulunduğundan ve davacının konut satış sözleşmesinden doğan haklarından da rücu etmiş olduğu anlaşıldığından davanın reddine karar verilmiştir. Ne var ki taraflar arasında düzenlenmiş bulunan sözleşmenin konusu başlıklı maddesinde davacının geç teslim nedeni ile 14 ayılk gecikme cezasına istinaden icra takibi başlattığı ve itiraz üzerine itirazın iptali davası açıldığı açıklandıktan sonra konutun geç teslimi nedeni ile aralarında doğan uyuşmazlığın sözleşmede öngörülen hüküm ve sonuçlar dahilinde sulhen sona erdirilmesi hususunda mutabakata varıldığı belirtilmiştir. Eldeki dava ise taşınmazda tespit edilen ayıplar nedeni ile oluşan değer kaybına ilişkindir. İbranamenin konusunun eldeki davadan farklı olması karşısında mahkemenin anılan ibranameyi esas alarak davanın reddine karar verilmesi doğru değildir. Kaldı ki ibra sözleşmesi 14/05/2012 tarihinde düzenlenmiş, dava konusu taşınmaz ise 03/01/2013 tarihinde teslim edilmiştir. Taşınmazdaki ayıpların ancak teslim edildikten sonra tespitinin yapılması mümkün olduğuna göre ibra sözleşmesinin ayıpları kapsamış olması durumunda dahi eldeki bu davayı açabilir. Zira bir hak doğmadan o haktan vazgeçilmesi mümkün değildir. Mahkemece değinilen bu husus gözardı edilerek davanın reddinep karar verilmesi usul ve yasaya aykırı olup bozma nedenidir.
+SONUÇ: Yukarıda açıklanan nedenlerle davacının temyiz itirazlarının kabulü ile hükmün davacı lehine BOZULMASINA, 05/10/2015 gününde oybirliğiyle karar verildi.
