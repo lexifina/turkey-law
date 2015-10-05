@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2015/15162 E. , 2015/15621 K.
+
+"İçtihat Metni"Davacı H.. S.. adına Av. S.. G.. ile davalı 1-Sosyal Güvenlik Kurumu Başkanlığı adına Av. E.. C.. 2-Yenice Orman İşl.Müdürlüğü adına Av. S.. Y.. arasındaki dava hakkında Yenice Asliye Hukuk (İş) Mahkemesinden verilen 04.11.2014 gün ve 2014/99-2014/172 sayılı hükmün, Dairemizin 17.02.2015 tarih ve 2015/3086 E. 2015/2504 K. numaralı ilamı ile onanmasına karar verilmiştir. Davacı vekilince bu kez Dairemizin anılan kararının düzeltilmesi 23.03.2015 tarihli başvuruyla istenilmiş olmakla dosya incelendi, gereği konuşulup düşünüldü.
+5521 sayılı İş Mahkemeleri Kanunu'nun 8. maddesinin son fıkrasında, iş mahkemelerinden verilen hükümlerin Yargıtay tarafından incelenip karara bağlanmasından sonra bu kararlara karşı karar düzeltme yoluna başvurulamayacağı öngörülmüş olup özellikle ilamda herhangi bir maddi hata da bulunmadığnıdan, karar düzeltme istemi niteliğini taşıyan başvurunun reddi gerekmektedir.
+SONUÇ: Yukarıda açıklanan nedenle karar düzeltme isteminin REDDİNE, 05.10.2015 gününde oybirliğiyle karar verildi.
