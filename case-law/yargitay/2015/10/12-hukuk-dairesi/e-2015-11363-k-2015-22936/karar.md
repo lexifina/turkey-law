@@ -1,0 +1,10 @@
+12. Hukuk Dairesi 2015/11363 E. , 2015/22936 K.
+
+"İçtihat Metni"
+MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki 3. kişi tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+3. kişinin şikayet yoluyla icra mahkemesine yaptığı bavuruda tahliyesine karar verilen taşınmazın 2009 yılında inançlı işlem ile borçluya devredildiğini, 2007 yılından itibaren adreste 3. kişinin faaliyet gösterdiğini, tahliye için taşınmazın bulunduğu adrese gelen icra müdürünün, taşınmazı takip dayanağı sözleşme tarihinden evvelki bir zamandan beri 3. kişinin kullandığı yönünde araştırma yapmadığını ileri sürerek tahliye işleminin iptalini istediği ve mahkemece şikayetin reddine karar verildiği anlaşılmaktadır.
+İİK'nun 276/2. maddesinde; "Şu kadar ki, bu şahıs resmi bir vesika gösterememekle beraber daireye ibraz olunan mukavele tarihinden evvelki bir zamandan beri orayı işgal etmekte bulunduğunu beyan eder ve bu beyanı icra memuru tarafından mahallinde yapılacak tahkikatla teeyyüt ederse memur, tahliyeyi tehirle üç gün içinde keyfiyeti icra mahkemesine bildirir" hükmü ile aynı maddenin 3. fıkrasında; "Merci, tarafları dinleyerek icabına göre tahliyeyi emreder veya taraflardan birinin yedi gün içinde mahkemeye müracaat etmesi lüzumuna karar verir..." hükmü yer almaktadır.
+O halde mahkemece, duruşma açılmak suretiyle taraflar dinlenilerek ve varsa gösterecekleri deliller taplanılarak oluşacak sonuca göre bir karar verilmesi gerekirken duruşma açılmaksızın evrak üzerinden yazılı şekilde hüküm tesisi isabetsizdir.
+SONUÇ : 3. kişinin temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366. ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 05/10/2015 gününde oybirliğiyle karar verildi.
