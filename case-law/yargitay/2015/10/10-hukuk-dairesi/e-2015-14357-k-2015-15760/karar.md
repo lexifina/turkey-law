@@ -1,0 +1,4 @@
+10. Hukuk Dairesi 2015/14357 E. , 2015/15760 K.
+
+"İçtihat Metni"M.. K.. adına Av. M.. K.. ile S.. B.. adına Av. T.. S.. arasındaki dava hakkında Ankara 13. İş Mahkemesi’nden verilen 18.02.2015 gün ve 2014/1934 E -2015/141 K sayılı hükmün temyiz yolu ile incelenmesi davalı Kurum avukatı tarafından istenilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Yeniden geri çevirmeye neden olunmayacak şekilde davacının aylık için yurda kesin dönüş şartlarının denetimine imkan verecek şekilde Belçika’daki sigortalılık durumunun tamamını gösterir yeni tarihli çalışma belgesi getirtilip dosyaya konulduktan sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, bu eksiklikler giderilip dosya geldikten sonra temyiz itirazlarının incelenmesine, 05.10.2015 gününde oybirliğiyle karar verildi.
