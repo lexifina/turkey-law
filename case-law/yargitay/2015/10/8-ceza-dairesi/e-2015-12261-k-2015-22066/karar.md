@@ -1,0 +1,16 @@
+8. Ceza Dairesi 2015/12261 E. , 2015/22066 K.
+
+"İçtihat Metni"İhbarname No : KYB - 2015/243845
+
+6136 sayılı Ateşli Silâhlar ve Bıçaklar ile Diğer Aletler Hakkında Kanun’a aykırı davranmak suçundan sanık G.. B..’ın, 6136 sayılı Kanun'un 13/1, 647 sayılı Cezaların İnfazı Hakkında Kanun’un 4, 765 sayılı Türk Ceza Kanunu’nun 72. maddeleri gereğince 2.835.353.059 Türk lirası ağır para cezası ile cezalandırılmasına dair Eyüp 3. Asliye Ceza Mahkemesinin 07.04.2013 tarihli ve 2002/891 esas, 2003/110 sayılı kararını müteakip, hükümlü müdafiinin adli sicil arşiv kaydının silinmesi talebi üzerine, 5352 sayılı Adli Sicil Kanunu’nun geçici 2/2. maddesi uyarınca adli sicil arşiv kaydının silinmesine ilişkin İstanbul 49. Asliye Ceza Mahkemesinin 29.12.2014 tarihli ve 2014/293 değişik iş sayılı kararına karşı yapılan itirazın reddine dair İstanbul 20. Ağır Ceza Mahkemesinin 14.01.2015 tarihli ve 2015/5 değişik iş sayılı kararını kapsayan dosyası ile ilgili olarak;
+5352 sayılı Adli Sicil Kanunu’nun geçici 2. maddesi 2. fıkrasında “Birinci fıkra gereğince işlem yapılarak arşive alınan kayıtlar hakkında, 3682 sayılı Kanun’un 8 inci maddesinde öngörülen sürelerin dolduğu veya ertelenmiş olan hükmün esasen vaki olmamış sayıldığı hallerde bu tarih esas alınarak, Anayasanın 76 ncı maddesi ve özel kanunlarda sayılan suç ve mahkûmiyetler dışındaki kayıtlar için ilgilinin, Cumhuriyet Başsavcılığının veya Adli Sicil ve İstatistik Genel Müdürlüğünün talebi üzerine hükmü veren mahkemece veya talep edenin bulunduğu yer asliye ceza mahke- mesince arşiv kaydının silinmesine karar verilir.” şeklindeki düzenleme nazara alındığında, sanığın eyleminin 6136 sayılı Kanun kapsamında olduğu anlaşıldığından, 5352 sayılı Kanunun geçici 2. maddesinin 2. fıkrası uyarınca mahkûmiyet hükmünün arşiv kaydından çıkarılmasının mümkün olmadığı gözetilmeden, yazılı şekilde karar verilmesinde isabet görülmediğinden bahisle 5271 sayılı CMK.nun 309. maddesi uya- rınca anılan kararın bozulması lüzumu Yüksek Adalet Bakanlığı Ceza İşleri Genel Müdürlüğünün 29.06.2015 gün ve 42999 sayılı kanun yararına bozma istemine atfen Yargıtay Cumhuriyet Başsavcılığının 03.07.2015 gün ve KYB/2015-243845 sayılı ihbarnamesi ile Dairemize tevdii kılınmakla incelendi.
+
+TÜRK MİLLETİ ADINA
+
+Gereği görüşülüp düşünüldü:
+
+11.04.2012 tarihinde Resmi Gazete'de yayınlanarak yürürlüğe giren 6290 sayılı Kanunla değişik 5352 sayılı Adli Sicil Kanununun geçici 2/3 maddesi uyarınca arşive alınan kayıtların şartları oluştuğunda Adli Sicil ve İstatistik Genel Müdürlüğünce
+
+silineceği gözetilerek, İstanbul 49. Asliye Ceza Mahkemesince arşiv kaydının silinmesine karar verilmiş olması nedeniyle itirazın kabulüne karar verilmesi gerektiğinin gözetilmemesi,
+
+Yasaya aykırı ve Adalet Bakanlığı'nın Kanun Yararına Bozma istemine dayalı Yargıtay Cumhuriyet Başsavcılığının ihbarname içeriği bu itibarla yerinde görül- düğünden İstanbul 20. Ağır Ceza Mahkemesinin 14.01.2015 gün, 2015/5 değişik iş nolu itirazın reddine ilişkin kararının CMK.nun 309. maddesi gereğince (BOZULMASINA), müteakip işlemlerin mahallinde yapılmasına, dosyanın Adalet Bakanlığına gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına (TEVDİİNE), 05.10.2015 gününde oybir- liğiyle karar verildi.
