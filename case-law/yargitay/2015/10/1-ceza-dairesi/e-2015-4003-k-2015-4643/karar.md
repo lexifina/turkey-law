@@ -1,0 +1,9 @@
+1. Ceza Dairesi 2015/4003 E. , 2015/4643 K.
+
+"İçtihat Metni"Tebliğname No : 1 - 2015/225977
+MAHKEMESİ : Kocaeli 3. Ağır Ceza Mahkemesi
+TARİHİ VE NO : 05/05/2015, 2014/404 (E) ve 2015/249 (K)
+SUÇ : Kasten öldürme, kasten yaralama
+
+Toplanan deliller karar yerinde incelenip, sanık ..’in, maktul ..’i kasten öldürme ve annesi olan mağdure ..'i kasten yaralama suçlarının sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suçların niteliği tayin, tahrike ve takdire ilişen cezayı azaltıcı sebeplerin derecesi ve niteliği takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre bozma üzerine verilen hükümlerde düzeltme nedeni dışında bir isabetsizlik görülmediğinden, sanık müdafiinin haksız tahrik indiriminin az olduğuna yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle, Türkiye Cumhuriyeti Anayasası'nın 90. maddesi delaleti ile Ülkemizin de taraf olduğu Avrupa İnsan Hakları Sözleşmesinin 6/3-c maddesi uyarınca, ayrıca Avrupa İnsan Hakları Mahkemesinin, Sözleşmenin anılan maddesinde yer alan ücretsiz müdafii yardımından yararlanma koşullarından "adaletin selametinin gerektirmesi" kıstası ile ilgili yerleşmiş içtihatları da dikkate alınarak; sanığın, CMK’nun 150/2-3. maddesi uyarınca kendisine atanan müdafii yardımından ücretsiz faydalanma hakkı bulunduğu halde, müdafii ücretinin yargılama giderleri arasında gösterilmesi hukuka aykırı ise de bu husus yeniden
+yargılama yapılmasını gerektirmediğinden, CMUK'nun 322. maddesindeki yetkiye dayanılarak; "533,00.TL" tayin edilen müdafii ücretinin yargılama giderlerinden çıkartılmasına, "2.499,63.TL" olarak belirlenen bozma öncesi yargılama giderlerinin "1.966,63.TL" olarak, toplam yargılama giderlerinin ise "1.982,63.TL" olarak değiştirilmesine karar verilmek suretiyle DÜZELTİLEN, kısmen re’sen de temyize tabi bulunan hükümlerin tebliğnamedeki düşünce gibi ONANMASINA, 05/10/2015 gününde oybirliği ile karar verildi.
