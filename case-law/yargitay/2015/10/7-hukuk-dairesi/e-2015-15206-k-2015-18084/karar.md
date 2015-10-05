@@ -1,0 +1,10 @@
+7. Hukuk Dairesi 2015/15206 E. , 2015/18084 K.
+
+"İçtihat Metni"Mahkemesi : Antalya 6. İş Mahkemesi
+Tarihi : 20/11/2014
+Numarası : 2014/303-2014/562
+
+Harç konusu kamu düzenine ilişkin olup yargı mercilerince res'en dikkate alınır ve yargı harcından muafiyet 492 sayılı Harçlar Kanunu ile kurum veya kuruluşlarla ilgili yasal mevzuata göre belirlenir.
+Davalı Antalya Büyükşehir Belediyesi Su ve Atık İdaresi Genel Müdürlüğünün kuruluşuna ilişkin Bakanlar Kurulu Kararının dayanağı olan 2560 sayılı İstanbul Büyükşehir Belediyesi Su ve Kanalizasyon idaresi Genel Müdürlüğü Kuruluş ve Görevleri Hakkındaki Kanunun 21. maddesinde İSKİ'nin görevleri için kullandığı taşınmaz malları, tesisleri, işlemleri ve faaliyetlerinin her türlü vergi, resim ve harçtan muaf olduğu bildirilmiş ise de bu muafiyetin yargı harcını da kapsadığına ilişkin açık bir düzenleme bulunmadığından davalı kuruluşun yargı harçlarından muaf olduğundan sözedilemez.
+Adalet Bakanlığı Hukuk İşleri Genel Müdürlüğü'nün 15/07/2014 tarihli yazısının mahkemeleri bağlamayacağı ve mahkemece adliye mahkemelerince verilen nihai kararları son merci olarak inceleyip karara bağlayan Yargıtay Dairesinin geri çevirme kararının gereğinin ivedilikle yerine getirilmemesi yargılamanın uzamasına da sebebiyet verecektir.
+Yapılacak iş; 25/01/1985 gün ve 5/1 sayılı İBK gözönünde tutularak Antalya Büyükşehir Belediyesi Su ve Atık Su İdaresi Genel Müdürlüğüne temyiz harcını yatırması için HUMK.'nun 434/3 maddesi uyarınca muhtıra çıkarılarak, süresi içinde harç yatırıldığı takdirde davalıların temyizlerinin incelemesinin yapılabilmesi için Dairemize gönderilmesi, süresi içinde harç yatırılmadığı takdirde kararın Antalya Büyükşehir Belediyesi Su ve Atık Su İdaresi Genel Müdürlüğünce temyiz edilmemiş sayılmasına karar verilip davalı Antalya Su ve Atık Su İdaresi Genel Müdürlüğüne tebliğ edilerek bu kararın temyiz edilmesi halinde davalılar temyizlerinin incelenmesinin yapılması amacıyla Dairemize gönderilmesi için dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 05/10/2015 gününde oybirliğiyle karar verildi.
