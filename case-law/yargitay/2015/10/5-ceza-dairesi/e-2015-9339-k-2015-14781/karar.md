@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2015/9339 E. , 2015/14781 K.
+
+"İçtihat Metni"Tebliğname No : 5 - 2015/255947
+
+Silahlı terör örgütüne üye olma, terör örgütü propagandası yapma, mala zarar verme, izinsiz gösteri ve yürüyüş yapma ve terör amaçlı yağmaya teşebbüs suçlarından sanık T.. D.. ve suç ortaklarının yapılan yargılanmaları sırasında; İstanbul Anadolu 6. Ağır Ceza Mahkemesiyle İstanbul Anadolu Çocuk Ağır Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+Her ne kadar Dairemizin 21/05/2015 tarih, 2015/2240 Esas, 2015/11748 sayılı Kararı ile İstanbul Anadolu 6. Ağır Ceza Mahkemesinin 2014/120 Esas sayılı dava dosyası ile İstanbul Anadolu Çocuk Ağır Ceza Mahkemesinin 2014/211 Esas sayılı dava dosyalarının birleştirilmesine karar verilmiş ise de, İstanbul Anadolu 6. Ağır Ceza Mahkemesinin 2014/120 Esas sayılı dosyasının 15/05/2015 tarihinde karara çıktığı anlaşılmakla dosyaların birleştirilmesine olanak bulunmadığından; İstanbul Anadolu Çocuk Ağır Ceza Mahkemesinin 04/12/2014 gün ve 2014/211 Esas, 2014/366 Karar sayılı BİRLEŞTİRME KARARININ KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 05/10/2015 tarihinde oybirliğiyle karar verildi.
