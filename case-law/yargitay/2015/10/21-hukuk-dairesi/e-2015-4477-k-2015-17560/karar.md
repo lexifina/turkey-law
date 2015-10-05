@@ -1,0 +1,18 @@
+21. Hukuk Dairesi 2015/4477 E. , 2015/17560 K.
+
+"İçtihat Metni"MAHKEMESİ : Beyşehir Asliye Hukuk ( İŞ)Mahkemesi
+TARİHİ : 26/11/2014
+NUMARASI : 2008/302-2014/613
+
+Davacı, iş kazası sonucu maluliyetinden doğan maddi ve manevi tazminatın ödetilmesine karar verilmesini istemiştir.
+Mahkeme ilamında belirtildiği şekilde, isteğin kısmen kabulüne karar vermiştir.
+Hükmün, G... Mermer İnş. Nak. San.Tic. Ltd. Şti. vekili tarafından duruşmalı olarak temyiz edilmesi üzerine temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan ve temyiz konusu hükme ilişkin dava, Hukuk Usulü Muhakemeleri Kanununun 438. maddesinde sayılı ve sınırlı olarak gösterilen hallerden hiçbirine uymadığından Yargıtay incelemesinin duruşmalı olarak yapılmasına ilişkin isteğin reddine karar verildikten sonra işin gereği düşünüldü ve aşağıdaki karar tesbit edildi.
+Dava, iş kazası sonucu sürekli iş göremezliğe uğrayan sigortalının maddi ve manevi zararlarının giderilmesi istemine ilişkindir.
+Mahkemece, davanın kabulüne karar verilmiştir.
+Dosya kapsamındaki kayıt ve belgelerin incelenmesinden; zararlandırıcı olayın SGK Teftiş Kurulu Başkanlığı tarafından iş kazası olduğunun tespit edildiği ve iş kazasının meydana gelmesinde davalı işveren Ganimer Mermer İnş. Nak. San. Tic. Ltd. Şti'nin %100 kusurlu olduğunun belitildiği, mahkemece kusur oranlarının tespiti husunda bilirkişi incelemesi yaptırılmadığı anlaşılmaktadır.
+İş kazalarında olay, İş Hukuku ve Sosyal Güvenlik İlkeleri çerçevesinde değerlendirilmeye tabi tutulmalıdır. İşverenin iş kazası sonucu meydana gelen zarar nedeniyle hukuki sorumluluğu yasa ve içtihatlarla belirlenmiş olan ayrık haller dışında ilke olarak iş aktinden doğan işçiyi gözetme ( koruma ) borcuna aykırılıktan kaynaklanan kusura dayalı sorumluluktur. İnsan yaşamının kutsallığı çerçevesinde işverenin işçilerin sağlığını ve güvenliğini sağlamak için gerekli olanı yapmak ve bu husustaki şartları sağlamak ve araçları noksansız bulundurmakla yükümlü olduğu İş Kanunu'nun 77. maddesinin açık buyruğudur.
+İş kazasından doğan tazminat davalarının özelliği gereği, İş Kanunu'nun 77. maddesinin öngördüğü koşulları göz önünde tutarak ve özellikle işverenin niteliğine göre, işyerinde uygulanması gereken İşçi Sağlığı ve İş Güvenliği Tüzüğü'nün ilgili maddelerini incelemek suretiyle, işverenin işyerinde alması gerekli önlemlerin neler olduğu, hangi önlemleri aldığı, hangi önlemleri almadığı, alınan önlemlere işçinin uyup uymadığı gibi hususlar ayrıntılı bir biçimde incelenmek suretiyle kusurun aidiyeti ve oranı hiçbir kuşku ve duraksamaya yer vermeyecek biçimde belirlenmelidir. (Hukuk Genel Kurulunun 16.06.2004 gün ve 2004/21-365 E.-369 K.sayılı kararı da aynı yöndedir )
+Somut olayda, zararlandırıcı olay tarihinde yürürlükte bulunan İş Kanunu'nun 77. maddesinin öngördüğü koşullar göz önünde tutularak iş güvenliği uzmanlarından teşkil edilecek üç kişilik bilirkişi heyetine dosyanın incelettirilerek tarafların kusur ve sorumluluklarının belirlenmesi ile sonuca gidilmesi gerekirken, yetersiz kusur raporunun hükme asas alınarak yazılı şekilde karar verilmesi doğru olmamıştır.
+Mahkemece, bu maddi ve hukuki olgular gözetilmeksizin eksik araştırma sonucu yazılı şekilde karar verilmesi usul ve yasaya aykırı olup, bozma nedenidir.
+O halde, davalı Gani Mermer İnş. Nak. San.Tic. Ltd. Şti.nin bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ: Hükmün yukarıda açıklanan nedenlerle sair yönleri incelenmeksizin BOZULMASINA, temyiz harcının istek halinde davalılardan Gani Mermer İnş. Nak. San.Tic. Ltd. Şti. iadesine, 05.10.2015 gününde oybirliğiyle karar verildi.
