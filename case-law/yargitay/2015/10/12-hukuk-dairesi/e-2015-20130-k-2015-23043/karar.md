@@ -1,0 +1,12 @@
+12. Hukuk Dairesi 2015/20130 E. , 2015/23043 K.
+
+"İçtihat Metni"
+MAHKEMESİ : İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki borçlu tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+Alacaklı vekili tarafından icra mahkemesine yapılan başvuruda, alacaklı şirketin ... mukim olmasından ötürü icra müdürlüğünce takipte kesinleşen miktar üzerinden %15 oranında teminat alınmasına karar verildiğini, belirlenen yabancılık teminatının fahiş olduğunu belirterek teminat oranının indirilmesi talep edilmiş, mahkemece şikayetin kabulü ile teminat miktarının 37.000,00 TL olarak belirlenmesine karar vermiştir.
+Türk Hukukunda kişilerin hak arama özgürlüklerini kullanmaları herhangi bir sınırlandırmaya tâbi tutulmamıştır. Ancak bazı istisnai durumlarda dava açan veya takip hakkını kullananın önceden belirlenen bazı özel yükümlülükleri yerine getirmesi şart koşulabilir. Bu istisnai şartlardan biri de teminat gösterme yükümlülüğüdür (cauta judicatum solvi).
+Alacaklının takipte haksız çıkması halinde borçlunun uğrayacağı muhtemel zararların istenebilmesinin zor veya imkansız olacağı zannedilen bazı özel durumlarda kanun koyucu tarafından teminat gösterilmesi gerekli görülmüştür.
+5718 sayılı MÖHUK madde 48/1'e göre; “Türk mahkemesinde dava açan, davaya katılan veya icra takibinde bulunan yabancı gerçek ve tüzel kişiler, yargılama ve takip giderleriyle karşı tarafın zarar ve ziyanını karşılamak üzere mahkemenin belirleyeceği teminatı göstermek zorundadır”.
+Buna göre, teminatın belirlenmesinde icra takibi nedeniyle karşı tarafın uğrayabileceği zararların da dikkate alınması gerektiğinden, mahkemece yalnızca yargılama giderleri nazara alınarak teminat miktarının belirlenmesi doğru olmadığı gibi şikayet konusu işlemde borçluya atfı kabil bir kusur bulunmadığı halde aleyhine yargılama gideri ve vekalet ücretine hükmedilmesi de isabetsizdir.
+SONUÇ : Borçlunun temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 05.10.2015 gününde oybirliğiyle karar verildi.
