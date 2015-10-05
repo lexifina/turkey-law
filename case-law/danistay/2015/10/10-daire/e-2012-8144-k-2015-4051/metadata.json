@@ -1,0 +1,15 @@
+{
+  "court": "Danıştay",
+  "chamber": "10. Daire",
+  "chamber_as_listed": "Danıştay 10. Daire Başkanlığı",
+  "esas_no": "2012/8144",
+  "karar_no": "2015/4051",
+  "decision_date": "2015-10-05",
+  "source_system": "Danıştay Karar Arama",
+  "source_url": "https://karararama.danistay.gov.tr/getDokuman?id=148510600",
+  "source_id": "148510600",
+  "source_sha256": "ac246c34dc2e535e6bc5fc123eee05c8d67a93cfbbe0659ca153d3e6ad480ae3",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row danistay:148510600)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published by the Danıştay (names replaced by \"...\")"
+}
