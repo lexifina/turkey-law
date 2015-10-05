@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2015/14765 E. , 2015/15622 K.
+
+"İçtihat Metni"Davacı SGK Başkanlığı adına Av. E.. Ş.. ile davalı S.. Y.. adına Av. Z.. A.. arasındaki dava hakkında Bulancak Asliye Hukuk (İş) Mahkemesinden verilen 02.07.2014 gün ve 2010/436-2014/453 sayılı hükmün, Dairemizin 16.02.2015 tarih ve 2014/27774 E. 2015/2317 K. numaralı ilamı ile bozulmasına karar verilmiştir. Davalı vekilince bu kez Dairemizin anılan kararının düzeltilmesi 08.04.2015 tarihli başvuruyla istenilmiş olmakla dosya incelendi, gereği konuşulup düşünüldü.
+5521 sayılı İş Mahkemeleri Kanunu'nun 8. maddesinin son fıkrasında, iş mahkemelerinden verilen hükümlerin Yargıtay tarafından incelenip karara bağlanmasından sonra bu kararlara karşı karar düzeltme yoluna başvurulamayacağı öngörülmüş olup özellikle ilamda herhangi bir maddi hata da bulunmadığnıdan, karar düzeltme istemi niteliğini taşıyan başvurunun reddi gerekmektedir.
+SONUÇ: Yukarıda açıklanan nedenle karar düzeltme isteminin REDDİNE, 05.10.2015 gününde oybirliğiyle karar verildi.
