@@ -1,0 +1,17 @@
+18. Hukuk Dairesi 2015/14650 E. , 2015/13580 K.
+
+"İçtihat Metni"Davacı ..... Genel Müdürlüğü ile davalılar .... vd. aralarındaki ... İli ... İlçesi ... Köyü 1105 parsel sayılı taşınmazın kamulaştırma bedelinin tespiti ve idare adına tescili davasına dair Asliye Hukuk Mahkemesinden verilen 15.01.2013 günlü ve 2010/195-2013/16 sayılı hükmün düzeltilerek onanması hakkında Dairece verilen 21.01.2014 günlü ve 2013/20570-2014/793 sayılı ilama karşı davacı vekili tarafından karar düzeltme isteminde bulunulmuştur.
+Bu isteğin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+Davacı vekilinin karar düzeltme istemi üzerine dosya ve eklerinin yeniden incelenmesi sonucunda; mahkeme kararının aşağıda açıklanan nedenlerle bozulması gerekirken salt harçtan muaf olduğu ve tescil yerine terkin kararı verilmesi yönünde düzeltilerek onandığı bu kez yapılan incelemeden anlaşıldığından, davacı vekilinin karar düzeltme isteminin kabulüne, Dairemizin 21.01.2014 gün ve 2013/20570-2014/793 sayılı düzeltilerek onama kararının kaldırılmasına karar verilip dosya içindeki tüm kağıtların yeniden incelenmesi sonucunda;
+Dosyadaki yazılara, kararın dayandığı kanıtlarla yasal gerektirici nedenlere ve özellikle kanıtların takdirinde bir isabetsizlik görülmemesine göre sair temyiz itirazları yerinde değildir.
+Ancak;
+1-Dosya içerisine getirtilen belgelerin ve özellikle satış akit tablosunun incelenmesinden, kamulaştırılan 4418 parsel yönünden hükme esas alınan bilirkişi kurulu raporunda somut emsal olarak .... Köyü 5101 parsel sayılı hızar atölyesi nitelikli taşınmazın 30.06.2009 tarihli iki paydaşı tarafından iki paydaşa satışı emsal alınarak incelenmiştir. Hızar atölyesi niteliğindeki emsal taşınmazın satışının serbest satış olmadığı, taşınmazın nitelikleri dikkate alındığında ticari amaçlı bir satış olduğu ve taşınmazın gerçek değerini yansıtmadığı izlenimini uyandırmaktadır.
+Bu sebeple bilirkişi kurulunun emsal seçimini isabetli yaptığından söz edilemez. Emsalin özel amaçlı olmayan, özel nitelikleri bulunmayan gerçekci bir sonuca ulaştıran taşınmaz satışlarından seçilmesi gerekir. Bu hususlar dikkate alınmadan düzenlenen bilirkişi kurulu raporuna göre hüküm kurulması,
+2-Kamulaştırılan taşınmazın tescili yönündeki talep dikkate alınarak davacı idare adına tapuya tescili ile yetinilmesi gerekirken infazda tereddüt yaratacak şekilde yol olarak terkinine karar verilmesi,
+3-Dava konusu taşınmazın tapu kaydında bulunan şerhlerle birlikte davacı adına tesciline karar verilmesi gerektiğinin düşünülmemesi,
+4-10.12.2003 tarih ve 5018 sayılı Yasaya 5436 sayılı Yasa ile eklenen (1) sayılı cetvelin 41.sırasında .... Genel Müdürlüğü genel bütçe kapsamındaki kamu idareleri arasında gösterilmiş olup, bu yasal düzenleme 5436 sayılı Yasanın 18.maddesinin (f) bendi uyarınca 01.01.2006 tarihinde yürürlüğe girmiş bulunmaktadır. Buna göre, genel bütçe kapsamında kalan .... Genel Müdürlüğünün 492 sayılı Harçlar Yasasının 13/J maddesi hükmüne göre (1) sayılı tarifedeki yargı harçlarından müstesna tutulduğu ve davacı idarenin harçtan muaf olduğu dikkate alınmadan davacıya harç yüklenmiş olması,
+Doğru görülmemiştir.
+Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA, 05.10.2015 gününde oybirliğiyle karar verildi.
