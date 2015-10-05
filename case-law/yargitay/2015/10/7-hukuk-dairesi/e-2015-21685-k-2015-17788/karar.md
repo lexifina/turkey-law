@@ -1,0 +1,7 @@
+7. Hukuk Dairesi 2015/21685 E. , 2015/17788 K.
+
+"İçtihat Metni"Mahkemesi : İzmir 7. İş Mahkemesi
+Tarihi : 09/04/2015
+Numarası : 2014/116-2015/206
+
+Davacı vekili olduğunu bildiren Avukat S. O.'a ait davacı asil tarafından verilmiş olan vekaletnamenin dosyada bulunmadığı anlaşılmakla, vekaletname var ise temini ile dosyaya eklenerek gönderilmesi için dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 05/10/2015 gününde oybirliğiyle karar verildi.
