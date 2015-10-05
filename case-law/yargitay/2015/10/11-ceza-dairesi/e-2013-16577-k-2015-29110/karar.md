@@ -1,0 +1,6 @@
+11. Ceza Dairesi 2013/16577 E. , 2015/29110 K.
+RESMİ BELGEDE SAHTECİLİK
+SAHTECİLİĞİN ALDATICILIK NİTELİĞİNİN BULUNMASI GEREKTİĞİ
+
+"İçtihat Metni"Resmi belgede sahtecilik suçunun oluşabilmesi için yapılan sahteciliğin aldatıcılık niteliğinin bulunması gerektiği, suç tarihinde yurtdışına gitmek üzere havaalanına giden sanığın ibraz ettiği pasaportun 10. sayfasında yer alan vize pulunun kriminal polis laboratuvarı uzmanlarınca düzenlenmiş 04.01.2011 tarihli bilirkişi raporuna göre sahte olduğu, aynı hususun mahkemece alınan bilirkişi raporunda da tekrar edildiği, temyiz incelemesi sırasında dosya arasında bulunan suça konu belge üzerinde heyetimizce yapılan incelemede sahteliğin ilk bakışta dikkat çekmeyecek nitelikte olduğu ve belgenin bu hali ile aldatıcılık niteliğini haiz olduğu anlaşılmasına göre, sanığın savunmasının usulüne uygun şekilde alınmasından sonra hüküm kurulması gerektiği gözetilmeden yazılı gerekçelerle beraatine karar verilmesi,
+Yasaya aykırı, Cumhuriyet savcısının temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı, 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nun 321. maddesi uyarınca BOZULMASINA, 05.10.2015 tarihinde oybirliği ile karar verildi.
