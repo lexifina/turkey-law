@@ -1,0 +1,11 @@
+5. Ceza Dairesi 2013/11578 E. , 2015/14777 K.
+
+"İçtihat Metni"Tebliğname No : 4 - 2011/292846
+MAHKEMESİ : Elazığ 3. Asliye Ceza Mahkemesi
+TARİHİ : 12/07/2011
+NUMARASI : 2009/720 Esas, 2011/461 Karar
+SUÇ : Görevi kötüye kullanma
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+2797 sayılı Yargıtay Kanununun 6545 sayılı Kanunla değiştirilmeden önceki 14. maddesinde, "Daireler arasındaki işbölümünün belirlenmesinde dava açılan belgedeki nitelendirme esas alınır. Açıklama ile sevk maddelerinin uyumsuz olduğu durumlarda, açıklamaya itibar edilir." hükmü yer almaktadır. Ayrıca "tavsif"in ve buna bağlı olarak görevli dairenin neye göre belirleneceğine ilişkin Ceza Daireleri Başkanlar Kurulunun 15/07/2009 gün ve 2009/7-7, 15/07/2009 gün ve 2009/8-8, 25/12/2009 gün ve 2009/13-13 sayılı ve benzeri kararlarında da belirtildiği üzere, iddianamedeki anlatım ile sevk maddeleri arasında uyumsuzluk bulunması ve sevk maddelerinin yanılgı sonucu belirlenmesi durumunda görevli dairenin yanlış belirlenmiş sevk maddelerine göre değil, vasfı iddianame metninden açıkça saptanabilen suça göre belirlenmesi gerekmektedir.
+İddianame içeriğine göre özetle; "Fırat Üniversitesi Hastanesi Çocuk Acil Servisinde nöbetçi asistan doktor olan ve mağduru muayene eden sanığın, diş çıkardığı ön tanısı ve aynı gün özel sağlık merkezinde verilen ilaçların kesilmesi suretiyle mağduru taburcu ettiği, söz konusu rahatsızlığının artması üzerine aynı servise getirilen mağdurun menenjit olduğu ve beyninin hasar gördüğü, bu nedenle de ağır özürlü hale geldiği" iddia edilmiş ve sevk maddesi olarak 5237 sayılı TCK'nın 257/1. maddesi gösterilmiş ise de, niteleme ve anlatımın taksirle yaralama suçuna ilişkin olduğu, Yargıtay Kanununun 14. maddesi ve yukarıda açıklanan Ceza Daireleri Başkanlar Kurulu kararlarında ortaya konan ilkeler doğrultusunda, tesis edilen hükmün incelemesini yapmakla görevli dairenin belirlenmesinde, yanlış gösterilen sevk maddelerinin değil vasfı iddianame metninde açıkça anlatılan taksirle yaralama suçunun dikkate alınması gerektiği ve tebliğname tarihi de gözetilerek temyiz inceleme görevinin Yüksek 12. Ceza Dairesine ait olduğu anlaşıldığından Dairemizin GÖREVSİZLİĞİNE, dosyanın ilgili daireye gönderilmesine, 05/10/2015 tarihinde oybirliğiyle karar verildi.
