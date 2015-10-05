@@ -1,0 +1,14 @@
+18. Hukuk Dairesi 2015/13506 E. , 2015/13561 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Dava dilekçesinde, ... İlçesi ... Mahallesi 3030 ada 21 parsel sayılı taşınmazın Kamulaştırma Yasasının 4650 Sayılı Yasayla değişik hükümleri uyarınca, kamulaştırma bedelinin tespiti ve idare adına tescili istenilmiştir. Mahkemece davanın kabulüne karar verilmiş, hüküm taraf vekillerince temyiz edilmiş, davalı vekili tarafından duruşma istenilmiştir.
+
+Y A R G I T A Y K A R A R I
+Temyiz istemlerinin süresi içinde olduğu anlaşıldıktan ve davalı tarafın duruşma istemi pul yokluğu nedeniyle reddedildikten sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+Dosyadaki yazılara, kararın dayandığı kanıtlarla yasal gerektirici nedenlere ve özellikle kanıtların takdirinde bir isabetsizlik görülmemesine göre sair temyiz itirazları yerinde değildir.
+Ancak;
+1-Mahkemenin ilk kararında tespit edilip idarece davalı adına bankaya yatırılan bedel ile bozmadan sonra saptanıp hüküm altında alınan bedel arasındaki farkın (idarece fazladan yatırılmış olan paranın) davalı tarafça bankadan çekilmesine kadar varsa işlemiş mevduat faiziyle birlikte davacı idareye ödenmesine karar verilmesi gerekirken infazda tereddüt yaratacak şekilde bu bedelin bankadan çekildiği tarihten itibaren işleyecek mevduat faizi ile iadesi yolunda hüküm kurulması,
+2-Dairenin bir önceki bozma ilamında davanın 4 ayda bitirilememesi nedeniyle kamulaştırma bedeline yasal faiz uygulanması gerektiğine değinilmiş olup, mahkemece bozmaya uyulduğu, bozma öncesi ilk kararla tespit edilen kamulaştırma bedeli davalı adına bankaya yatırıldığı ve hükümle davalıya ödenmesine de karar verildiği halde (bozma öncesi tesbit edilen bedelin bozma sonrası azaldığı da gözetilerek) tesbit edilen kamulaştırma bedeline dava tarihinden itibaren dört aylık sürenin bittiği 24.05.2013 tarihinden, ilk karar tarihi olan 01.11.2013 tarihine kadar yasal faiz uygulanması gerektiğinin düşünülmemiş olması,
+Doğru değil ise de, bu hususların düzeltilmesi yeniden yargılama yapılmasını gerektirmediğinden, gerekçeli kararın hüküm fıkrasının (1) numaralı bendindeki "TESPİTİNE" kelimesinden sonra gelmek üzere "bu bedele dava tarihinden itibaren
+dört aylık sürenin bittiği 24.05.2013 tarihinden ilk karar tarihi olan 01.11.2013 tarihine kadar yasal faiz uygulanmasına" ibaresi eklenmek ve yine hüküm fıkrasının (1) nolu bendinin 5. satırında yer alan "bankadan çekildiği tarihten itibaren uygulanacak" ibaresinin hükümden çıkartılarak yerine "davalı tarafça bankadan çekilmesine kadar varsa işlemiş" ibaresi eklenmek suretiyle 6100 sayılı HMK.ya 6217 sayılı Kanunla eklenen Geçici 3. madde gözetilerek HUMK.nun 438. maddesi uyarınca hükmün düzeltilmesine ve düzeltilmiş bu şekli ile ONANMASINA, temyiz peşin harcının istek halinde temyiz edenlerden davalı tarafa iadesine, 05.10.2015 gününde oybirliğiyle karar verildi.
