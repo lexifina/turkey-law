@@ -1,0 +1,11 @@
+4. Hukuk Dairesi 2014/12579 E. , 2015/10797 K.
+
+"İçtihat Metni"MAHKEMESİ : İzmir 1. Asliye Hukuk Mahkemesi
+TARİHİ : 08/04/2014
+NUMARASI : 2014/54-2014/245
+
+Davacı İZBETON (İzmir Büyükşehir Belediyesi Beton ve Asfalt Üretim ve Dağıtım Tesisleri Su ve Kanalizasyon Tic. San. A.Ş.) vekili Avukat Ahmet tarafından, davalı Türkiye İş Kurumu Genel Müdürlüğü aleyhine 06/02/2012 gününde verilen dilekçe ile tespit istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kabulüne dair verilen 08/04/2014 günlü kararın Yargıtay’ca incelenmesi davalı vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dava, kamu kurumu olunmadığının tespiti ile bu yolda davalı tarafça yazı gönderilmek suretiyle oluşan muarazanın giderilmesi istemine ilişkindir. Mahkemece davanın kabulüne karar verilmiş; hüküm, davalı tarafından temyiz edilmiştir.
+Davacı, davalı kurum tarafından “kamu kurumu statülü şirketler” konulu yazılar gönderildiğini, kendilerinin Türk Ticaret Kanunu'na göre kurulmuş Özel Hukuk Tüzel Kişisi niteliğinde şirket olduklarının tespitini ve davalı tarafından işçi alım ilanlarının davacı kurumun internet sitesinde yayınlanması ve İş Kanunu kapsamında eski hükümlü çalıştırma yükümlüsü olduğu yönündeki yazılarla yaratılan muarazanın giderilmesini istemiştir.
+Davalı Türkiye İş Kurumunun faaliyetleri kamu hizmeti kapsamında olup davacıya gönderdiği yazılar idari işlem niteliğindedir. Davanın niteliği de esas itibariyle idari bir işlem olan yazıların iptali mahiyetindedir. 2577 sayılı İdari Yargılama Usulü Kanunu 2/ 1-a maddesi hükmünce iptal davaları ise idari yargıda görülmek zorundadır. Bu koşul HMK'nın 114. maddesinde düzenlenen dava şartlarındandır. Re'sen gözetilebileceği gibi yargılamanın her aşamasında taraflarca da ileri sürülebilir. Buna göre, dava dilekçesinin yargı yolu bakımından reddedilmesi gerekirken esastan incelenmesi doğru değildir. Kararın bu nedenle bozulması gerekmiştir.
+SONUÇ: Temyiz olunan kararın, yukarıda gösterilen nedenle BOZULMASINA, bozma nedenine göre davalının diğer temyiz itirazlarının şimdilik incelenmesine yer olmadığına 06/10/2015 gününde oybirliğiyle karar verildi.
