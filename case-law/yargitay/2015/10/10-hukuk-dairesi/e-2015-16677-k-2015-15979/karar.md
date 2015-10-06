@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2015/16677 E. , 2015/15979 K.
+
+"İçtihat Metni"Sosyal Güvenlik Kurumu Başkanlığı adına Av. S.. Y.. ile 1-A.. K.. adına Av. M.. O.. 2-V.. G.. adına Av. A.. A.. arasındaki dava hakkında Nazilli 1. Asliye Hukuk (İş) Mahkemesinden verilen 02.07.2013 günlü ve 2006/200-2013/213 sayılı hükmün, Dairemizin 24.02.2015 tarih ve 26760/2985 sayılı ilamı ile düzeltilerek onanmasına karar verilmiştir. Davalı A.. K.. avukatı tarafından kararın düzeltilmesi istenilmiş olmakla dosya incelendi, gereği konuşulup düşünüldü.
+5521 sayılı İş Mahkemeleri Kanununun 8. maddesinin son fıkrasında, iş mahkemelerinden verilen hükümlerin Yargıtay tarafından incelenip karara bağlanmasından sonra bu kararlara karşı karar düzeltme yoluna başvurulamayacağı öngörülmüş olup, ilamda herhangi bir maddi hata da bulunmadığından, davalılardan A.. K.. vekilinin karar düzeltme istemi niteliğini taşıyan başvurusunun reddi gerekmektedir.
+SONUÇ : Yukarıda açıklanan nedenle karar düzeltme isteminin REDDİNE, 06.10.2015 gününde oybirliğiyle karar verildi.
