@@ -1,0 +1,8 @@
+4. Hukuk Dairesi 2014/9804 E. , 2015/10823 K.
+
+"İçtihat Metni"MAHKEMESİ : Manisa 1. Asliye Hukuk Mahkemesi
+TARİHİ : 20/03/2014
+NUMARASI : 2012/283-2014/143
+
+Davacı M.. Ç.. vekili Avukat Ali tarafından, davalı D.. A.. aleyhine 05/06/2012 gününde verilen dilekçe ile maddi ve manevi tazminat istenmesi üzerine yapılan yargılama sonunda; Mahkemece davanın kısmen kabulüne dair verilen 20/03/2014 günlü kararın Yargıtay’da duruşmalı olarak incelenmesi davacı vekili, duruşmasız olarak incelenmesi de davalı vekili tarafından süresi içinde istenilmekle, daha önceden belirlenen 06/10/2015 duruşma günü için yapılan tebligat üzerine temyiz eden davacı asil M.. Ç.. geldi, davalı adına gelen olmadı. Davalı vekili Avukat Jülide mazeret dilekçesi gönderdiği görüldü. Okundu, başka duruşmaları olduğundan gelemeyeceğini, duruşmanın ertelenmesini istediği anlaşıldı. Mazeret reddedildi. Açık duruşmaya devam edildi. Süresinde olduğu anlaşılan temyiz dilekçelerinin kabulüne karar verildikten ve hazır bulunanın sözlü açıklaması dinlendikten sonra tarafa duruşmanın bittiği bildirildi. Dosyanın görüşülmesine geçildi. Tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği düşünüldü.
+Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre tarafların yerinde bulunmayan bütün temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA ve aşağıda yazılı onama harcının 27,70 TL'sinin davacıya, 854.00 TL'sinin de davalıya yükletilmesine, peşin alınan harçların bundan mahsubuna 06/10/2015 gününde oybirliğiyle karar verildi.
