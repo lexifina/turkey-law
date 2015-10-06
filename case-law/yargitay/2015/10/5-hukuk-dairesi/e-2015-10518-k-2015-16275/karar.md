@@ -1,0 +1,9 @@
+5. Hukuk Dairesi 2015/10518 E. , 2015/16275 K.
+
+"İçtihat Metni"MAHKEMESİ : Siirt 2. Asliye Hukuk Mahkemesi
+TARİHİ : 06/01/2015
+NUMARASI : 2014/1009-2015/6
+
+01.04.2015 tarihinde kabul edilip, 11.04.2015 günlü Resmi Gazete'de yayımlanarak yürürlüğe giren 6644 sayılı Yasa'nın 2. maddesi ile 2797 sayılı Yargıtay Kanununun 60. maddesi başlığı ile birlikte değiştirilmiştir. Bu düzenlemeye göre, dosya kendisine gönderilen ilgili hukuk dairesi yapacağı ön inceleme sonucunda işbölümü bakımından kendisini görevli görmez ise, gerekçeleri ile birlikte dosyayı Hukuk İşbölümü İnceleme Kurulu'na gönderecektir.
+Bu durumda Dairemizce verilen bozma kararına karşı direnilmiş olmasına göre, temyiz inceleme görevi Yargıtay Hukuk Genel Kurulu'na aittir.
+Yukarıdaki yasal düzenleme de dikkate alındığında, dosyanın Yargıtay Hukuk Genel Kurulu'na gönderilmek üzere Hukuk İşbölümü İnceleme Kurulu'na GÖNDERİLMESİNE, 06.10.2015 gününde oybirliğiyle karar verildi.
