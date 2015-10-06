@@ -1,0 +1,14 @@
+11. Hukuk Dairesi 2015/8807 E. , 2015/10006 K.
+
+"İçtihat Metni"MAHKEMESİ : BÜYÜKÇEKMECE 3. ASLİYE HUKUK MAHKEMESİ
+TARİHİ : 07/03/2013
+NUMARASI : 2009/435-2013/150
+
+Taraflar arasında görülen davada Büyükçekmece 3. Asliye Hukuk Mahkemesi’nce verilen 07/03/2013 gün ve 2009/435-2013/150 sayılı kararı bozan Daire’nin 12/11/2014 gün ve 2014/12818-2014/17484 sayılı kararı aleyhinde taraf vekilleri tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği görüşülüp düşünüldü:
+Davacı vekili; müvekkilinin imzasının taklit edilerek 2006 yılı Nisan, Haziran ve Ekim ayları içerisinde sahte imza ve faks yoluyla müvekkilinin sahibi bulunduğu TGT Lojistik Dağıtım Nak. Tic. Ltd. Şti. adına ve yine müvekkilinin talimatı varmış gibi imzasının taklit edilerek çek karnesi talebinde bulunulduğunu, bankanın herhangi bir araştırma yapmaksızın yapılan başvuruya olumlu cevap vererek çek karnelerini verdiğini, müvekkilinin bilgisi dışında ve imzası taklit edilerek alınan çeklerden dolayı aile düzeninin bozulduğunu, sağlığını önemli ölçüde etkilediğini, bu olay nedeniyle müvekkilinin karşılıksız çek keşide etmek suçu nedeniyle cezaevinde yatmak zorunda kaldığını ileri sürerek davalının sebebiyet verdiği zararlar nedeniyle dava tarihinden işleyecek yasal faizi ile birlikte 1.000,00 TL maddi tazminat ile 40.000,00 TL manevi tazminatın davalıdan tahsiline karar verilmesini talep ve dava etmiş, sonrasında maddi tazminat talebini ıslah ederek 31.000,00 TL'ye arttırmıştır.
+Davalı vekili, davanın reddini istemiştir.
+Mahkemece, davanın kısmen kabulüne dair verilen karar, davalı vekilinin temyiz istemi üzerine Dairemizin 12.11.2014 tarihli kararı ile davalı yararına bozulmuştur.
+Bu kez taraf vekilleri, karar düzeltme isteminde bulunmuşlardır.
+Yargıtay ilamında benimsenen gerektirici sebeplere göre, taraf vekillerinin HUMK’nın 440. maddesinde sayılan hallerden hiçbirini ihtiva etmeyen karar düzeltme isteğinin reddi gerekir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, taraf vekillerinin karar düzeltme isteğinin HUMK’nın 442. maddesi gereğince REDDİNE, alınması gereken 57,60 TL karar düzeltme harcı peşin ödenmiş olduğundan yeniden alınmasına yer olmadığına, 3506 sayılı Yasa ile değiştirilen HUMK'nın 442/3. maddesi hükmü uyarınca, takdiren 251,00 TL para cezasının karar düzeltilmesini isteyen davalıdan alınarak Hazine’ye gelir kaydedilmesine,
+alınmadığı anlaşılan 57,60 TL karar düzeltme harcının ve 3506 sayılı Yasa ile değiştirilen HUMK'nın 442/3. maddesi hükmü uyarınca, takdiren 251,00 TL para cezasının karar düzeltilmesini isteyen davacıdan alınarak Hazine’ye gelir kaydedilmesine, 06/10/2015 tarihinde oybirliğiyle karar verildi.
