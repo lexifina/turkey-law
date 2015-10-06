@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2015/10525 E. , 2015/14563 K.
+
+"İçtihat Metni"Tebliğname No : 12 - 2014/319264
+Mahkemesi : Midyat Ağır Ceza Mahkemesi
+Tarihi : 19/06/2014
+Numarası : 2014/135 - 2014/103
+
+Davacı vekilinin 15.12.2009 tarihli dilekçesi ile müvekkili davacının bir suç soruşturması nedeniyle tutuklu kaldığını, yapılan yargılama sonunda üzerine atılı suçtan beraatine hükmedildiğini belirterek 466 sayılı Kanun gereğince maddi ve manevi tazminat istemine ilişkin açılan davanın mahkemece kısmen kabulüne ilişkin hüküm, davacı vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Tazminat davasının dayanağını oluşturan Diyarbakır 2. Devlet Güvenlik Mahkemesinin, 2000/133 Esas - 2001/284 Karar sayılı ceza dava dosyasının incelenmesinde; sanığın (davacının) terör örgütüne üye olma suçundan tutuklu kaldığı ve yapılan yargılama sonunda beraatine hükmedildiği, hükmün temyiz edilmeksizin 02.10.2001 tarihinde kesinleştiği, tazminat davasının 15.12.2009 tarihinde işlem tarihi itibariyle yürürlükte bulunan 466 sayılı Kanun gereğince öngörülen süre içinde yetkili ve görevli mahkemeye açıldığı, dava için kanunda öngörülen yasal şartların oluştuğu anlaşılmış, dairemizce sonradan benimsenen görüşe göre, 29/05/1957 tarih ve 4-16 sayılı Yargıtay İçtihadı Birleştirme Kararında belirtildiği üzere, ait olduğu davada hüküm altına alınması gereken vekalet ücreti, yargılama giderleri kapsamında olup bu hak asıl davadan bağımsız olarak dava konusu yapılamayacağından ceza davasında ödenmeyen vekalet ücretinin, maddi tazminat kapsamına dahil edilemeyeceği gözetilmeden, davacı lehine beraat hükmünün verildiği tarihte geçerli Avukatlık Asgari Ücret Tarifesi gereğince, hükmedilmesi gereken vekalet ücretinin maddi tazminat hesabına dahil edilmesi suretiyle fazla tayini temyiz edenin sıfatına göre bozma nedeni yapılmamıştır,
+Bozma ilamına uyularak yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, davacı vekilinin temyiz itirazlarının reddiyle hükmün, isteme uygun olarak ONANMASINA, 06.10.2015 tarihinde oy birliğiyle karar verildi.
