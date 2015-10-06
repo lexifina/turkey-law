@@ -1,0 +1,8 @@
+4. Hukuk Dairesi 2015/2737 E. , 2015/10830 K.
+
+"İçtihat Metni"MAHKEMESİ : Ankara 18. Asliye Hukuk Mahkemesi
+TARİHİ : 04/12/2014
+NUMARASI : 2014/389-2014/689
+
+Davacılar A.. D.. ve diğeri vekili Avukat Ali tarafından, davalılar G.. E.. ve diğerleri aleyhine 06/08/2012 ve 25/08/2014 gününde verilen dilekçe ile tazminat istenmesi üzerine yapılan yargılama sonunda; asıl davanın kabulüne, birleşen davanın reddine dair verilen 04/12/2014 günlü kararın Yargıtay’da duruşmalı olarak incelenmesi davalılar vekili, duruşmasız olarak incelenmesi de davacılar vekili tarafından süresi içinde istenilmekle, daha önceden belirlenen 06/10/2015 duruşma günü için yapılan tebligat üzerine temyiz eden davacılar vekili Avukat Ali ile karşı taraftan davalılar vekili Avukat Şevket geldiler. Açık duruşmaya başlandı. Süresinde olduğu anlaşılan temyiz dilekçelerinin kabulüne karar verildikten ve hazır bulunanların sözlü açıklamaları dinlendikten sonra taraflara duruşmanın bittiği bildirildi. Dosyanın görüşülmesine geçildi. Tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği düşünüldü.
+Dosyadaki yazılara, kararın bozmaya uygun olmasına, delillerin değerlendirilmesinde bir isabetsizlik bulunmamasına göre tarafların yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA ve davacılar yararına takdir olunan 1.100,00 TL duruşma avukatlık ücreti ile aşağıda yazılı onama harcının 27,70 TL'sinin davalılara, 27,70 TL'sininde davacılara yükletilmesine, peşin alınan harçların bundan mahsubuna 06/10/2015 gününde oybirliğiyle karar verildi.
