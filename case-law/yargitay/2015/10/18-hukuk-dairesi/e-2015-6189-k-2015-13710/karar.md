@@ -1,0 +1,8 @@
+18. Hukuk Dairesi 2015/6189 E. , 2015/13710 K.
+
+"İçtihat Metni" MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Y A R G I T A Y K A R A R I
+
+Dava 2860 sayılı Yardım Toplama Kanununun 29. maddesine dayanan kanuna aykırı toplanan yardımların mülkiyetinin kamuya geçirilmesi amacıyla açılan alacak istemine ilişkindir. Uyuşmazlık özel kanundan doğmakta ve diğer dairelerin görevine girmemektedir.
+Davanın bu niteliğine göre, inceleme görevi Yargıtay 4. Hukuk Dairesinindir. Ancak 11.04.2015 tarihli Resmi Gazete'de yayımlanan 2797 Sayılı Yargıtay Kanunu'nun 6644 sayılı Kanun ile değiştirilen 60. maddesinin üçüncü fıkrası gereğince dosyanın gerekli inceleme yapılmak üzere Hukuk İş Bölümü İnceleme Kurulu'na gönderilmesine, 06.10.2015 gününde oybirliğiyle karar verildi.
