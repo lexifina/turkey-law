@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2013/20053 E. , 2015/29165 K.
+
+"İçtihat Metni"Tebliğname No : 11 - 2013/230483
+MAHKEMESİ : Konya 1. Asliye Ceza Mahkemesi
+TARİHİ : 21/06/2011
+NUMARASI : 2009/64 (E) ve 2011/507 (K)
+SUÇ : Resmi belgede sahtecilik
+
+Toplanan deliller karar yerinde incelenip, sanığın suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde vasfı tayin, cezayı artırıcı ve azaltıcı sebeplerin nitelik ve derecesi takdir kılınmış, incelenen dosyaya göre verilen hükümlerde bir isabetsizlik görülmemiş olduğundan, sanığın yerinde görülmeyen temyiz itirazlarının reddiyle hükmün istem gibi ONANMASINA, 06.10.2015 gününde oybirliğiyle karar verildi.
