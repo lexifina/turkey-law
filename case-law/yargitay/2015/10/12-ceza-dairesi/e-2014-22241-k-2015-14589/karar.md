@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2014/22241 E. , 2015/14589 K.
+
+"İçtihat Metni"Tebliğname No : 12 - 2014/149917
+Mahkemesi : Boğazlıyan (Kapatılan) Sulh Ceza Mahkemesi
+Tarihi : 16/01/2014
+Numarası : 2013/354 - 2014/12
+Suç : 2863 sayılı Kanuna aykırılık
+
+2863 sayılı Kanuna aykırılık suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sulh Ceza Mahkemesi'ne hitaben düzenlenen 19/09/2013 tarihli iddianame ile sanık Ö.. G..'nün, haklarında hükmün açıklanmasının geri bırakılması kararı verilen sanıklar Y.. B.., O.. İ.. ve S.. T.. ile birlikte define bulmak amacıyla kazı yaptığı iddia edilerek 2863 sayılı Kanunun 74/2 maddesi uyarınca cezalandırılması istemi ile dava açıldığı, sanığa isnat olunan kültür varlıkları bulmak amacıyla izinsiz kazı yapma suçunun 2863 sayılı Kanunun 6. maddesi kapsamında kalan bir yerde işlenmesi halinde, aynı Kanunun 74/1. cümlesinin uygulanacağı, belirtilen kapsam dışında bir yerde işlenmesi halinde ise 74/1-1. cümleye göre belirlenecek temel cezadan, 74/1-2. cümle uyarınca indirim yapılacağı, 2863 sayılı Kanunun 5728 sayılı Kanun ile değişik 74/2 maddesinin, izinsiz kazı yapılması halinde uygulanmayıp, 2863 sayılı Kanun kapsamında tescilli veya 6. madde uyarınca tescile gerek olmadan korunması gerekli yerlerde icra edilmek kaydıyla araziye fiziki müdahale teşkil etmeyen yüzeysel araştırma faaliyetlerinde bulunulması durumunda mevzu bahis olacağı, bu bakımdan sanığın soruşturma ve kovuşturma aşamasındaki beyanları ile diğer tüm deliller birlikte değerlendirilerek, yine olay yerinde keşif yapılıp kazı mahallinin niteliği kesin biçimde tespit edilerek yargılama yapma görevinin 5235 sayılı Adli Yargı İlk Derece Mahkemeleri ile Bölge Adliye Mahkemelerinin Kuruluş, Görev ve Yetkileri Hakkında Kanunun 10, 11 ve 12. maddeleri uyarınca Asliye Ceza Mahkemesine ait olduğu gözetilmeksizin, yargılamaya devamla davanın sonuçlandırılması,
+Kanuna aykırı olup, sanığın temyiz itirazları bu itibarla yerinde görüldüğünden, sair yönleri incelenmeyen hükmün bu sebepten dolayı 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince isteme uygun olarak BOZULMASINA, 06/10/2015 tarihinde oybirliğiyle karar verildi
