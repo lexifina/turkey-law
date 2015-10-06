@@ -1,0 +1,15 @@
+20. Hukuk Dairesi 2015/3218 E. , 2015/8488 K.
+
+"İçtihat Metni"MAHKEMESİ : Tüketici Mahkemesi
+
+Taraflar arasında görülen davada ... Tüketici ve ... Asliye Ticaret Mahkemelerince ayrı ayrı görevsizlik kararı verilmesi nedeni ile yargı yerinin belirlenmesi için gönderilen dosya içindeki tüm belgeler incelendi, gereği düşünüldü:
+
+K A R A R
+
+Davacı ..., 17.10.2014 tarihli dilekçeyle; davalı bankadan kasa kiraladığını, kasada bulunan değerli eşyalarının davalı bankanın kusurlu hareketleriyle çalındığını, şikayet üzerine bankanın güvenlik görevlisinin parmak izine rastlandığını, ceza davasının devam ettiğini ileri sürerek, çalınan yabancı para, altın vb 'nin aynı miktar ve değerde iadesi veya nakdi ödeme yapılması istemiyle asliye ticaret mahkemesinde dava açmıştır.
+... Asliye Ticaret Mahkemesince, "...davanın ayıplı hizmet iddiasına dayalı olduğundan 6502 sayılı Kanun uyarınca davaya bakma görevinin tüketici mahkemesine ait bulunduğu..." gerekçesiyle görevsizlik kararı verilmiş, temyiz edilmeksizin kesinleşmiştir.
+... Tüketici Mahkemesi tarafından ise, "...uyuşmazlığın kiralama sözleşmesinden kaynaklandığı, kasa kiralayan davacının 6502 sayılı Kanunun 3/k maddesindeki tüketici tanımına uymadığı, kiralayan bankanında satıcı tanımına uymadığından davaya bakma görevinin asliye ticaret mahkemesine ait olduğu..." gerekçesiyle görevsizlik kararı verilmiş, temyiz edilmeksizin kesinleşmiştir.
+28.11.2013 tarihli Resmî Gazetede yayımlanan ve 28.05.2014 tarihinde yürürlüğe giren 6502 sayılı Tüketicinin Korunması Hakkında Kanunun (TKHK) 2. maddesinde Kanunun kapsamı “Bu Kanun, her türlü tüketici işlemi ile tüketiciye yönelik uygulamaları kapsar” şeklinde açıklanmıştır. Kanunun “tanımlar” başlıklı 3. maddesinin (l) bendinde ise tüketici işlemi, “Mal veya hizmet piyasalarında kamu tüzel kişileri de dâhil olmak üzere ticari veya mesleki amaçlarla hareket eden veya onun adına ya da hesabına hareket eden gerçek veya tüzel kişiler ile tüketiciler arasında kurulan, eser, taşıma, simsarlık, sigorta, vekâlet, bankacılık ve benzeri sözleşmeler de dâhil olmak üzere her türlü sözleşme ve hukukî işlemi ifade eder” biçiminde tanımlanmıştır.
+6502 sayılı TKHK'nın 73. maddesi uyarınca tüketici işlemleri ile tüketiciye yönelik uygulamalardan doğacak uyuşmazlıklara ilişkin davalarda tüketici mahkemesi görevli kılınmıştır.
+Bir hukukî işlemin 4077 sayılı Kanun kapsamında kaldığının kabul edilmesi için Kanunun amacı içerisinde yukarıda tanımları verilen taraflar arasında mal ve hizmet satışına ilişkin bir hukukî işlemin olması gerekir. Somut olayda, davacı tüketici olup taraflar arasında bankacılık hizmet sözleşmesinden kaynaklı hizmet alım ve satımı sözkonusu olduğundan uyuşmazlığın dava tarihinde yürürlükte bulunan 6502 sayılı Kanunun 2, 3 ve 73. maddeleri uyarınca tüketici mahkemesinde görülüp sonuçlandırılması gerekmektedir.
+SONUÇ: Yukarıda belirtilen nedenlerle; 6100 sayılı HMK'nın 21 ve 22. maddeleri gereğince ... Tüketici Mahkemesinin YARGI YERİ OLARAK BELİRLENMESİNE 06/10/2015 gününde oy birliği ile karar verildi.
