@@ -1,0 +1,16 @@
+12. Ceza Dairesi 2014/22280 E. , 2015/14633 K.
+
+"İçtihat Metni"Tebliğname No : 12 - 2014/293049
+Mahkemesi :İnegöl 1. Asliye Ceza Mahkemesi
+Tarihi : 26.03.2014
+Numarası : 2013/340- 2014/222
+Suç :Taksirle yaralama,Trafik güvenliğini tehlikeye sokma
+
+Taksirle yaralama ve trafik güvenliğini tehlikeye sokma suçlarından sanığın mahkumiyetine ilişkin hükümler, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+1-Sanığın taksirle yaralama suçundan mahkumiyetine ilişkin hükme yönelik temyiz itirazlarının incelemesinde;
+Sanığın olaydan sonra alınan ifadesinde alkollü olduğu için olayın nasıl olduğunu hatırlamadığına ilişkin beyanı ve yapılan ölçümde de 85 promil alkollü olduğunun tespit ve kabulü karşısında meydana gelen olayda sanığın eyleminde bilinçli taksirin koşullarının oluştuğu ve tayin olunan cezasında bu nedenle 5237 sayılı TCK'nın 22/3. maddesi uyarınca arttırım yapılması gerektiği gözetilmeden, yazılı şekilde hüküm kurularak, sanık hakkında eksik ceza tayini, aleyhe temyiz bulunmadığından bozma sebebi sayılmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın bir nedene dayanmayan sair temyiz itirazlarının reddiyle; eleştirilen husus dışında sair yönleri usul ve kanuna uygun olan hükmün isteme uygun olarak ONANMASINA,
+2-Sanığın trafik güvenliğini tehlikeye sokma suçundan mahkumiyetine ilişkin hükme yönelik temyiz itirazlarının incelemesine gelince;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, incelenen dosya kapsamına göre, sanığın sair temyiz itirazlarının reddine, ancak;
+Sanığın olay tarihinde alkollü şekilde kullandığı aracıyla kaza yapması sonucu yaralamalı ve maddi hasarlı trafik kazasına sebebiyet verdiğinden bahisle trafik güvenliğini tehlikeye sokma ve taksirle yaralama suçlarından ayrı ayrı cezalandırılmasına karar verilmiş ise de, Türk Ceza Kanunu'nun "Trafik güvenliğini tehlikeye sokma" başlıklı 179. maddesinin 3. fıkrasında alkol veya uyuşturucu madde etkisiyle emniyetli bir şekilde araç sevk ve idare edemeyecek olan kişinin araç kullanma hâlinin suç olarak düzenlendiği, maddede belirtilen suçun tehlike suçu olduğu, somut olayımızda ise beş kişinin yaralanmış olması sebebiyle zarar suçunun oluştuğu, bir suçtan dolayı sanığın bir kez cezalandırabileceği, taksirle yaralama suçundan sanığın mahkûmiyetine karar verildiğinden trafik güvenliğini tehlikeye sokma suçundan hüküm kurulmasına yer olmadığına karar verilmesi gerektiği, gözetilmeden, sanığın trafik güvenliğini tehlikeye sokma suçundan da cezalandırılmasına karar verilmesi,
+Kanuna aykırı olup, hükmün bu nedenle 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılamayı gerektirmeyen bu konuda, aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, maddenin verdiği yetkiye istinaden, hüküm fıkrasının 2. bendinin tümüyle hükümden çıkartılarak yerine "sanık hakkında trafik güvenliğini tehlikeye sokma suçundan hüküm verilmesine yer olmadığına" ibarelerinin eklenmesi suretiyle, sair yönleri usul ve kanuna uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 06.10.2015 tarihinde oybirliği ile karar verildi.
