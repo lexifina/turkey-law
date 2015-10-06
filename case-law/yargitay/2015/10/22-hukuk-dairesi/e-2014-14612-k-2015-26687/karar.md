@@ -1,0 +1,13 @@
+22. Hukuk Dairesi 2014/14612 E. , 2015/26687 K.
+
+"İçtihat Metni"MAHKEMESİ : Kuşadası 1. Asliye Hukuk Mahkemesi
+TARİHİ : 04/02/2014
+NUMARASI : 2008/364-2014/66
+
+DAVA : Davacı, kıdem, ihbar tazminatı, yıllık izin ücreti, ücret alacağı, fazla mesai, ulusal bayram ve genel tatil ile hafta tatili ücreti alacaklarının ödetilmesine karar verilmesini istemiştir.
+Mahkeme, isteği kısmen hüküm altına almıştır.
+Hüküm süresi içinde davacı avukatı tarafından temyiz edilmiş olmakla, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten sonra dosya incelendi, gereği konuşulup düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+Dosyadaki yazılara, kararın dayandığı delillerle kanuni gerektirici sebeplere ve özellikle delillerin takdirinde bir isabetsizlik görülmemesine göre, yerinde bulunmayan bütün temyiz itirazlarının reddi ile usul ve kanuna uygun olan hükmün ONANMASINA, aşağıda yazılı temyiz giderinin temyiz edene yükletilmesine, 06.10.2015 gününde oybirliği ile karar verildi.
