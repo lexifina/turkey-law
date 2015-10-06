@@ -1,0 +1,11 @@
+9. Hukuk Dairesi 2015/28443 E. , 2015/27575 K.
+
+"İçtihat Metni"MAHKEMESİ : İŞ MAHKEMESİ
+DAVA : Davalı, Sendika Disiplin Kurulu'nun müvekkil hakkında vermiş olduğu 13 Haziran tarih ve 6 sayılı, davacıların sendika üyeliğinden ihracına ilişkin disiplin kurulu kararının iptali ile uygulanmasının ihtiyati tedbir yolu ile durdurulmasına karar verilmesini istemiştir.
+Yerel mahkemece, davanın reddine karar verilmiştir.
+Hüküm süresi içinde davacılar avukatı tarafından temyiz edilmiş olmakla, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten sonra dosya incelendi, gereği konuşulup düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+İş Mahkemesinin 2013/446 E. sayılı dosyası üzerinden yürütülen ...nın 04.08.2013 tarihli Olağanüstü Genel Kurulun tüm sonuçlarıyla iptali istemli davanın reddine ilişkin hüküm Dairemiz 2015/8678 esas 2015/12611 karar sayılı ilamıyla onanmıştır. İş Mahkemesinin 2013/428 E. sayılı dosyası üzerinden yürütülen Olağanüstü Genel Kurulda alınan sendika üyeliğinden ihraç ve ihraç nedeniyle maddi haklardan yoksun bırakılma kararlarının iptali istemli davanın reddine ilişkin hükmün temyiz talebi Dairemiz 2015/10054 esas 2015/15211 karar sayılı ilamıyla sendika üyeliğinden çıkarmaya ilişkin kararlara karşı başvurulan ilk derece mahkemesi tarafından verilen kararlar kesin olduğundan temyiz talebinin 6100 sayılı Hukuk Muhakemeleri Kanunu'nun geçici 3. maddesi yollamasıyla, 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu'nun 432. maddesi uyarınca reddedilmiştir.
+Dosyadaki bilgi ve belgelere göre delillerin taktirinde bir isabetsizlik görülmemesine rağmen; davacılar hakkında verilmiş 13 Haziran tarih ve 6 sayılı, sendika üyeliğinden ihraç edilmelerine ilişkin disiplin kurulu kararına dayanarak 04.08.2013 tarihli Olağanüstü Genel Kurulda alınan ihraç kararı ve bu kararın iptali talebiyle açılan davaların reddedilerek kesinleşmesi neticesi davacıların 13 Haziran tarih ve 6 sayılı disiplin kurulu kararının iptalini talep etmekte hukuki menfaati bulunmadığından davanın reddi gerekirken, yazılı gerekçeyle hüküm kurulması hatalı ise de sonuca etkisinin olmamasına göre davacı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, 06.10.2015 gününde oybirliği ile karar verildi.
