@@ -1,0 +1,11 @@
+1. Hukuk Dairesi 2015/9395 E. , 2015/11384 K.
+
+"İçtihat Metni"MAHKEMESİ : İSKENDERUN 2. ASLİYE HUKUK MAHKEMESİ
+TARİHİ : 12/11/2013
+NUMARASI : 2010/461-2013/617
+
+Taraflar arasındaki davadan dolayı İskenderun 2.Asliye Hukuk Hakimliğinden verilen 12.11.2013 gün ve 2010/461 esas 2013/617 karar sayılı hükmün onanmasına ilişkin olan 10.02.2015 gün ve 7961-1803 sayılı kararın düzeltilmesi süresinde davacı vekili tarafından istenilmiş olmakla, dosya incelendi gereği görüşülüp düşünüldü:
+
+-KARAR-
+
+Karar düzeltme dilekçesinde yazılı nedenler HUMK'un 440.maddesinde gösterilen dört halden hiçbirine uymamaktadır. Bu nedenle, 6100 sayılı Yasanın geçici 3.maddesi yollamasıyla karar düzeltme isteğinin REDDİNE, davacı hazineden harç alınmasına yer olmadığına, 06.10.2015 tarihinde oybirliğiyle karar verildi.
