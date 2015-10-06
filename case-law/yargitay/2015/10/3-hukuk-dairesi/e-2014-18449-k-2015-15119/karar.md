@@ -1,0 +1,19 @@
+3. Hukuk Dairesi 2014/18449 E. , 2015/15119 K.
+
+"İçtihat Metni"MAHKEMESİ : ÇANAKKALE 2. ASLİYE HUKUK MAHKEMESİ
+TARİHİ : 14/03/2014
+NUMARASI : 2013/7-2014/106
+
+Taraflar arasındaki itirazın iptali (elektrik aboneliğinden kaynaklanan) davasının mahkemece yapılan yargılaması sonucunda, davanın kısmen kabulüne yönelik olarak verilen hükmün, süresi içinde davalı vekili tarafından temyiz edilmesi üzerine; temyiz dilekçesinin kabulüne karar verildikten sonra, dosya içerisindeki kağıtlar okunup gereği düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+Davacı vekili dava dilekçesinde; davalı abonenin ödenmeyen elektrik borcundan dolayı hakkında yapılan takibe itiraz ettiğini ve bu suretle icra takibini durdurduğunu ancak davalının bu itirazında haksız olduğunu belirterek, davalının Çanakkale .....İcra Müdürlüğü'nün 2012/5728 esas sayılı takip dosyasına vaki itirazının iptali ile takibin devamına ve davalı aleyhine %20 icra inkar tazminatına karar verilmesini talep ve dava etmiştir.
+Davalı vekili cevap dilekçesinde; davalı müvekkilinin tüm fatura borcunu ödediği halde davalı kurum tarafından adresi terk etmelerinden 11 yıl sonra kendilerine borç taahhuk ettirildiğini belirterek davanın reddini istemiştir.
+Mahkemece, davanın kısmen kabulüne ve davalının Çanakkale ......İcra Müdürlüğü'nün 2012/5728 esas sayılı dosyasına vaki itirazının kısmen iptali ile takibin 4.704,28 TL üzerinden devamına, bu miktar alacağa takip tarihinden itibaren %16,80 den az olmamak üzere değişen oranlarda avans faizi yürütülmesine, alacağın %20'si oranında icra inkar tazminatının davalıdan alınarak davacıya verilmesine karar verilmiştir.
+4822 sayılı yasa ile değişik 4077 sayılı Tüketicinin Korunması Hakkında Kanunun Amaç başlıklı 1.maddesinde yasanın amacı açıklandıktan sonra kapsam başlıklı 2.maddesinde "Bu kanun, birinci maddesinde belirtilen amaçlarla mal ve hizmet piyasalarında tüketicinin taraflardan birini oluşturduğu her türlü tüketici işlemini kapsar" hükmüne yer verilmiştir. Yasanın 3.maddesinde mal; alışverişe konu olan taşınır eşyayı, konut ve tatil amaçlı taşınmaz malları ve elektronik ortamda kullanılmak üzere hazırlanan yazılım, ses, görüntü ve benzeri gayri maddi malları ifade eder. Satıcı; kamu tüzel kişileri de dâhil olmak üzere ticari veya mesleki faaliyetleri kapsamında tüketiciye mal sunan gerçek veya tüzel kişileri kapsar. Tüketici ise bir mal veya hizmeti ticari veya mesleki olmayan amaçlarla edinen kullanan veya yararlanan gerçek ya da tüzel kişiyi ifade eder şeklinde tanımlanmıştır.
+Bir hukuki işlemin 4077 sayılı yasa kapsamında kaldığının kabul edilmesi için yasanın amacı içerisinde yukarıda tanımları verilen taraflar arasında mal ve hizmet satışına ilişkin bir hukuki işlemin olması gerekir.
+Somut uyuşmazlıkta, 3490 nolu abonelik ilişkisinin bulunduğu, aboneliğin meskene ait olduğu ve taraflar arasındaki ilişkinin 4077 sayılı yasa kapsamında kaldığı anlaşılmaktadır.
+4077 sayılı yasanın 23.maddesi bu kanunun uygulanması ile ilgili her türlü ihtilafa Tüketici Mahkemelerinde bakılacağını öngörmüştür. Taraflar arasındaki uyuşmazlık Tüketicinin Korunması Hakkındaki Kanun kapsamında kaldığına göre davaya bakmaya Tüketici Mahkemesi görevlidir. Görevle ilgili düzenlemeler kamu düzenine ilişkin olup taraflar ileri sürmese dahi yargılamanın her aşamasında resen gözetilir. Görevle ilgili hususlarda kazanılmış hak sözkonusu olmaz.
+O halde mahkemece bu yönler gözönünde tutularak ayrı bir Tüketici Mahkemesi varsa görevsizlik kararı verilmesi, yok ise ara kararı verilerek davaya Tüketici Mahkemesi sıfatıyla bakılması gerekirken yazılı şekilde hüküm tesisi usul ve yasaya aykırıdır.
+SONUÇ: Yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA ve peşin alınan temyiz harcının istek halinde temyiz edene iadesine, 06.10.2015 tarihinde oybirliğiyle karar verildi.
