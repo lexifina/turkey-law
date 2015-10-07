@@ -1,0 +1,10 @@
+11. Ceza Dairesi 2013/17465 E. , 2015/29252 K.
+
+"İçtihat Metni"Tebliğname No : 11 - 2012/113959
+MAHKEMESİ : Bakırköy 4. Asliye Ceza Mahkemesi
+TARİHİ : 27/01/2012
+NUMARASI : 2011/273 (E) ve 2012/72 (K)
+SUÇ : Resmi belgede sahtecilik
+
+Sanığın, sahte pasaport düzenletmek sureti ile resmi belgede sahtecilik suçunu işlediği iddia olunan kamu davasında, adli emanetin 2011/5420 sırasında kayıtlı suça konu pasaportun sahte olup olmadığı hususunda yapılmış bir araştırma olmadığı, İstanbul Kriminal Polis Laboratuvarı Müdürlüğünün 29/03/2011 tarihli raporunda, pasaportun değil, 8. sayfasında yer alan... Hudut Kapısına ait gibi görünen 27/09/2010 tarih ve 30 numaralı giriş damgasının sahte olduğunun belirtildiği cihetle, gerçeğin kuşkuya yer bırakmayacak biçimde ortaya çıkarılması açısından, gerekirse Moğolistan yetkili mercilerinden de sorulmak sureti ile suça konu pasaportun sahte olup olmadığının tespiti, mühür izinde ve gerçek olmaması halinde pasaportta yapılan sahteciliğin iğfal kabiliyetini haiz olup olmadığının orjinalleriyle de karşılaştırılarak belirlenmesi, suça konu belgenin iğfal kabiliyetini haiz olduğunun anlaşılması halinde ise, Yargıtay Ceza Genel Kurulunun 27/11/2007 gün ve 248-251 ve benzeri kararları ile uyum gösteren Genel Kurul ve Daire kararlarında açıklandığı üzere, ceza yargılamasında mahkemeye gelmemiş sanık hakkında duruşma yapılamayacağına ilişkin temel kuralın istisnalarından biri olarak öngörülen 5271 sayılı CMK'nın 193/2. maddesinin dosya kapsamına göre ilk bakışta mahkumiyet dışında bir hüküm kurulması gerektiğinin anlaşılması hali ile sınırlı olarak uygulama yerinin mevcut olduğu da gözetilerek, sanığın savunmasının alınması ve sonucuna göre hukuki durumunun tayini gerekirken eksik inceleme ile yazılı şekilde hüküm kurulması,
+Yasaya aykırı, Cumhuriyet savcısının temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, 07/10/2015 gününde oybirliğiyle karar verildi.
