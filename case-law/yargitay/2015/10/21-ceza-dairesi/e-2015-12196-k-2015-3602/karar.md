@@ -1,0 +1,9 @@
+21. Ceza Dairesi 2015/12196 E. , 2015/3602 K.
+
+"İçtihat Metni"Tebliğname No : 11 - 2014/166531
+MAHKEMESİ : Çifteler Asliye Ceza Mahkemesi
+TARİHİ : 15/07/2010
+NUMARASI : 2009/119 (E) ve 2010/74 (K)
+SUÇ : Mühür bozma
+
+Sanık hakkında "mühür bozma ve elektrik hırsızlığı" suçlarından 09.07.2009 ve 03.08.2009 tarihli iddianamelerle açılıp birleştirilerek görülen kamu davasında 15.07.2010 gün ve 2009/119 Esas ve 2010/74 Karar sayılı kararla her iki suçtan mahkumiyetine karar verildiği, kararın sanık tarafından temyiz edilmesi sonrasında, Yargıtay Cumhuriyet Başsavcılığının 27.07.2012 tarihli yazısı ile dava dosyasının, 6352 sayılı Yargı Hizmetlerinin Etkinleştirilmesi Amacıyla Bazı Kanunlarda Değişiklik Yapılması ve Basın Yoluyla İşlenen Suçlara İlişkin Dava ve Cezaların Ertelenmesi Hakkında Kanunun Geçici 2. maddesinin l. fıkrası uyarınca aynı maddenin 2. fıkrasına göre işlem yapılması" için iade edildiği, mahkemesince mühür bozma suçu yönünden temyiz incelemesi yapılabilmesi amacıyla elektrik hırsızlığı yönünden uyarlama yapılmadan önce mühür bozma suçu yönünden de tefrik kararı da verilmeksizin dosyanın onaylı bir suretinin Dairemize gönderildiği ve 2015/9885 esasını aldığı, uyarlama sonrası elektrik hırsızlığından kurulan hükümle birlikte dosya aslının temyiz için Yargıtay 13. Ceza Dairesine gönderildiği, 2013/28787 Esasına kaydedildiği ve Yargıtay 13. Ceza Dairesinin 01.07.2015 tarih 2013/28787 Esas 2015/12314 Karar sayılı kararı ile hem 15.07.2010 tarihli mühür bozma suçundan verilen hem de 30.01.2013 tarihli elektrik hırsızlığı suçundan verilen hükümlere yönelik temyiz incelemesi yapılarak onama ve bozma kararları verildiği görüldüğünden; mühür bozma suçuna yönelik temyiz istemi yönünden mükerrer incelemeye neden olunmaması için dosyanın incelenmeksizin Yüksek 13. Ceza Dairesine GÖNDERİLMESİNE, 07.10.2015 gününde oybirliği ile karar verildi.
