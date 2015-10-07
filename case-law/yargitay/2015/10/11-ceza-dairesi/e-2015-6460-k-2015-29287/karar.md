@@ -1,0 +1,10 @@
+11. Ceza Dairesi 2015/6460 E. , 2015/29287 K.
+
+"İçtihat Metni"Tebliğname No : 11 - 2015/227735
+MAHKEMESİ : Şanlıurfa 2. Asliye Ceza Mahkemesi
+TARİHİ : 06/05/2015
+NUMARASI : 2014/1313 (E) ve 2015/563 (K)
+SUÇ : Mühür bozma
+
+Mühür bozma suçundan açılan davaların mükerrer olduğunun kabul edilebilmesi için aynı tutanak nedeniyle iki ayrı dava açılmış olmasının gerekeceği, farklı tarihlerde düzenlenen mühür bozma tutanaklarının, iddianame tarihlerine göre, zincirleme suç ya da ayrı suçları oluşturacağı, zincirleme suç ilişkisi içindeki eylemlerden bazılarının kesinleşmiş mahkumiyet hükmüne konu olması diğer eylemlerin dava konusu yapılmasına engel teşkil etmeyeceği, bu kapsamda mükerrer kabul edilen Şanlıurfa 5. Asliye Ceza Mahkemesine ait 2011/260 esas, 2011/403 Karar sayılı davasının konusunun, 28.03.2011 tarihli iddianame ile açılan 10.02.2011 tarihli tutanakla tespit edilen mühür bozma fiili olduğu, temyiz incelemesine konu işbu davanın konusunun ise 07.06.2011 tarihli iddianame ile açılan 26.03.2011 tarihinde tespit edilen mühür bozma fiili olup, ilk davanın tutanakların düzenlenmesinden sonra 28.03.2011 tarihinde açılmış olması nedeniyle hukuki kesintinin oluşmadığı, farklı tarihlerde işlenen suçlar olması nedeniyle davanın mükerrer olmadığı, her iki davaya konu tutanakların bütün halinde zincirleme olarak işlenmiş tek mühür bozma suçunu oluşturacağı, Şanlıurfa 5. Asliye Ceza Mahkemesine ait 2011/260 esas, 2011/403 Karar sayılı dava dosyasının kesinleştiği anlaşıldığından eldeki davaya konu mühür bozma suçundan diğer davaya konu eyleminden hükmedilen cezaya TCK'nun 43/1. maddesi uygulanarak belirlenen artırım miktarının tespiti ile bu miktarın hüküm altına alınması gerekirken yazılı şekilde davanın mükerrer olduğu gerekçesiyle reddine karar verilmesi,
+Yasaya aykırı, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 07.10.2015 gününde oybirliğiyle karar verildi.
