@@ -1,0 +1,17 @@
+2. Ceza Dairesi 2015/16253 E. , 2015/17427 K.
+KASTEN YARALAMA
+KANUN YARARINA BOZMA
+
+CEZA VE GÜVENLİK TEDBİRLERİNİN İNFAZI HAKKINDA KANUN (5275) Madde 44
+
+CEZA VE GÜVENLİK TEDBİRLERİNİN İNFAZI HAKKINDA KANUN (5275) Madde 47
+
+İNFAZ HAKİMLİĞİ KANUNU (4675) Madde 7
+
+CEZA MUHAKEMESİ KANUNU (CMK) (5271) Madde 309
+
+"İçtihat Metni" Ceza İnfaz Kurumu’nda hükümlü ...'ün, hükümlü ve tutukluları daha az cezayı gerektiren şekilde kasten yaralama eyleminden 5275 sayılı Ceza ve Güvenlik Tedbirlerinin İnfazı Hakkında Kanun’un 44/2-(e) maddesi gereğince 5 gün hücreye koyma cezası ile cezalandırılmasına dair Ceza İnfaz Müdürlüğü Disiplin Kurulu Başkanlığının 12/01/2015 tarihli ve 2015/17 sayılı kararına yönelik hükümlü tarafından yapılan itirazın kısmen kabulüne ve anılan karar ile verilen 5 gün hücre hapis cezasının 3 gün hücre hapis cezası olarak düzeltilerek onanmasına ilişkin İnfaz Hakimliğinin 27/01/2015 tarihli ve 2015/24 esas, 2015/41 sayılı kararına yönelik itirazın reddine Ağır Ceza Mahkemesinin 16/02/2015 tarihli ve 2015/103 değişik iş sayılı karar aleyhine Yüksek Adalet Bakanlığınca verilen 29/06/2015 gün ve 2015-13264/42871 sayılı kanun yararına bozma talebine dayanılarak dava dosyası Yargıtay Cumhuriyet Başsavcılığının 10/07/2015 gün ve 2015/245841 sayılı tebliğnamesiyle dairemize gönderilmekle okundu.
+Kanun yararına bozma isteyen tebliğnamede;
+Dosya kapsamına göre, Hükümlünün cezasını infaz etmekte iken 06/01/2015 tarihli tutanağa konu olay ile ilgili olarak hakkında yürütülen disiplin soruşturması sonucu 5275 sayılı Ceza ve Güvenlik Tedbirlerinin İnfazı Hakkında Kanun’un 44/2-(e) maddesi gereğince 5 gün hücreye koyma cezası ile cezalandırılmasına dair karara yönelik hükümlü itirazı üzerine İnfaz Hâkimliğince hücre cezası 3 gün olarak düzeltilip onanmış ise de; 5275 sayılı Ceza ve Güvenlik Tedbirlerinin İnfazı Hakkında Kanun'un 47/5. maddesi gereğince “Disiplin cezaları disiplin kurulunca evrak üzerinden görüşülerek en geç üç gün içinde karara bağlanır. Disiplin kurulu, yasada yazılı disiplin cezası uygulanmasına veya disiplin cezası verilmesine yer olmadığına karar verebilir. Disiplin kurulu kararları gerekçeli olarak yazılır ve kararda şikâyet mercii ve süresi açıkça gösterilir. 4675 sayılı İnfaz Hâkimliği Kanunu’nun 7/2. maddesinde belirtilen “Yukarıda belirtilen disiplin cezaları ve tedbirlere dair kararlar, ilgili kurul veya memurlar tarafından alınır ve infaz hakiminin onayına sunulur. Kararlar infaz hâkiminin onayından sonra uygulanır. Acil hallerde bu kararlar, ilgili kurul veya memurlar tarafından alınarak uygulamaya konulur ve derhal infaz hakiminin onayına sunulur”, hükümlerine göre İnfaz Hâkimliğince anılan karara yönelik incelemede itirazı kabul ya da onaması gerekirken hücre cezasını azaltmak sureti düzeltip onanmasına ilişkin karara karşı yapılan itirazın kabulü yerine reddine karar verilmesinde isabet görülmediğinden 5271 sayılı CMK'nın 309. maddesi uyarınca anılan kararın bozulması lüzumu kanun yararına bozma talebine dayanılarak ihbar olunmuştur.
+GEREĞİ DÜŞÜNÜLDÜ:
+Kanun yararına bozma istemine konu disiplin cezasının, kasten yaralama suçuna ilişkin olması nedeniyle,Yargıtay Kanunu'nun 14.maddesi ve Birinci Başkanlık Kurulunun 19.01.2015 gün ve 2015/8 sayılı kararına göre kanun yararına bozma istemini inceleme görevi Yargıtay 3.Ceza Dairesine ait olduğundan, Dairemizin GÖREVSİZLİĞİNE, dosyanın görevli Daireye gönderilmesine, 07.10.2015 tarihinde oybirliğiyle karar verildi.
