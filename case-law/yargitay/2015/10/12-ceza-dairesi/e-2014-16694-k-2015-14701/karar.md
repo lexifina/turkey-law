@@ -1,0 +1,12 @@
+12. Ceza Dairesi 2014/16694 E. , 2015/14701 K.
+
+"İçtihat Metni"Tebliğname No : 12 - 2014/259899
+Mahkemesi : Foça Asliye Ceza Mahkemesi
+Tarihi : 21/03/2014
+Numarası : 2011/192 - 2014/213
+Suç : 2863 sayılı Kanuna aykırılık
+
+2863 sayılı Kanuna aykırılık suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanığın tescilli yapıda gerçekleştirdiği uygulamaları eski hale getirmediğinden hakkında erteleme hükümlerinin uygulanmayacağının gözetilmemesi aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+İzmir 1 Numaralı Kültür ve Tabiat Varlıklarını Koruma Kurulu'nun 09/09/1993 gün, 4685 sayılı kararı ile kentsel ve arkeolojik sit alanı olarak belirlenen, üzerinde yer alan yapı aynı Kurul'un 30/01/2001 gün, 9021 sayılı kararı ile korunması gerekli taşınmaz kültür varlığı olarak tescil edilen İzmir ili,...ilçesi, .... mahallesi, 77 ada 10 parsel üzerinde bulunan tescilli yapıda ve müştemilatlarından izinsiz inşai müdahalelerde bulunulduğundan bahisle açılan kamu davası ile ilgili olarak, tescil kararlarının taşınmazın bulunduğu mahalde ilan edilmiş olması, suça konu taşınmaza ait tapu kaydının beyanlar hanesine korunması gerekli kültür varlığı olduğuna ilişkin ibarenin 13/03/2001 tarihinde, tescilli eser olması sebebiyle yıkımı ve onarımının İzmir Müze Müdürlüğü vasıtasıyla Bakanlık onayı ile yapılabileceğinin 09/09/1977 tarihinde şerh düşülmüş olması, çevrede yaşayan şahısların bölgenin kentsel ve arkeolojik sit alanı sınırlarında kaldığını bilmeleri ve sanığın dosya kapsamında mevcut savunması incelendiğinde, suça konu taşınmaz üzerindeki yapının korunması gerekli taşınmaz kültür varlığı niteliğine haiz olduğunu, bahçede bulunan müştemilatların ise kentsel ve arkeolojik sit alanı sınırlarında kaldığını bildiği, buna rağmen Kurul'dan izin almaksızın dava konusu taşınmaz üzerinde bulunan tescilli yapı ve müştemilatlarda inşai müdahalelerde bulunarak, üzerine atılı suçu işlediğinin tüm dosya kapsamı ile sabit olduğu, anlaşılmakla;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre sanık müdafinin, eksik inceleme ile karar verildiğine, sanığın dava konu olayda kastının bulunmadığına ilişkin temyiz itirazlarının reddiyle, hükmün isteme uygun olarak ONANMASINA, 07/10/2015 tarihinde oybirliğiyle karar verildi.
