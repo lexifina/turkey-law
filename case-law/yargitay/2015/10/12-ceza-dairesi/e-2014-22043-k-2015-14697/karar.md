@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2014/22043 E. , 2015/14697 K.
+
+"İçtihat Metni"Tebliğname No : 7 - 2013/281607
+Mahkemesi : Develi Asliye Ceza Mahkemesi
+Tarihi : 12/06/2013
+Numarası : 2013/49 - 2013/265
+Suç : 2863 sayılı Kanuna aykırılık
+
+2863 sayılı Kanuna aykırılık suçundan sanığın beraatine ilişkin hüküm, katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Suç tarihinde, Kayseri Kültür ve Tabiat Varlıklarını Koruma Kurulu'nun 26/06/1993 gün, 1493 sayılı kararıyla 1. derece doğal sit alanı olarak tescil edilen sınırlar dahilinde yer alan Kayseri ili, ...İlçesi, .... köyü, 4522 parsel üzerine sanık tarafından samanlık olarak kullanılmak üzere yapı inşa edildiğinden bahisle açılan kamu davası ile ilgili olaraki, suç tarihi itibariyle 12-15 yaş gurubu içerisinde bulunan sanığa atılı eylemin 5237 sayılı TCK'nın 66/1-e, 66/2, 67/4 maddeleri gereğince 6 yıllık olağanüstü zamanaşımı süresine tabi olduğu ve bu sürenin yargılama sırasında 20/11/2011 tarihinde dolduğu anlaşılmakla;
+Sanığa isnat edilen ve daha ağır bir suçu oluşturma ihtimali bulunmayan eylem 2863 sayılı Kanunun 65/1. maddesinde yaptırıma bağlanmış olup, anılan suç 5237 sayılı TCK’nın 66/1-e maddesi uyarınca 8 yıllık zamanaşımına tabidir, aynı Kanunun 66/2 maddesi uyarınca, fiili işlediği sırada on iki yaşını doldurmuş olup da on beş yaşını doldurmamış olanlar hakkında bu sürelenin yarısının zamanaşımı süresinin hesaplanmasında dikkate alınacağı, dava zamanaşımını kesen nedenlerin varlığı halinde süre yeniden işlemekte ise de, bu sürenin TCK'nın 67/4 maddesi uyarınca en fazla yarı oranında uzayacağı, suç tarihi olan 20/11/2005 tarihinden itibaren TCK’nın 66/1-e, 66/2, 67/4 maddelerinde öngörülen 6 yıllık zamanaşımının inceleme tarihinden önce gerçekleşmiş olduğundan, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olup, hükmün gerçekleşen zamanaşımı nedeniyle 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK’un 321. maddesi gereğince BOZULMASINA, aynı Kanunun 322. maddesinin verdiği yetkiye dayanılarak, 5237 sayılı TCK’nın 66/1-e, 66/2, 67/4 ve 5271 sayılı CMK’nın 223/8. maddeleri gereğince kamu davasının isteme uygun olarak DÜŞMESİNE, 07/10/2015 tarihinde oybirliğiyle karar verildi.
