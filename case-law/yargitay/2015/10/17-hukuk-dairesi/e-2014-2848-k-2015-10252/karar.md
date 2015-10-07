@@ -1,0 +1,17 @@
+17. Hukuk Dairesi 2014/2848 E. , 2015/10252 K.
+
+"İçtihat Metni"MAHKEMESİ : Ankara 11. Asliye Ticaret Mahkemesi
+TARİHİ : 23/09/2013
+NUMARASI : 2012/125-2013/270
+
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın kısmen kabulüne dair verilen hükmün süresi içinde davalı D.. A... vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+- K A R A R -
+Davacı vekili, 18.09.2011 tarihinde davalı .... Group Sigorta şirketine sigortalı 06 ND 516 plakalı aracın müvekkili S.. G..’in yolcu olarak bulunduğu davalı.... Sigorta şirketine sigortalı ..... plakalı motosiklete çarpması sonucu müvekkilinin GSİG (h.. parçalı kırık olacak)şekilde yaralandığını, ıslah ile birlikte davalı.... Sigorta şirketinden 19.493,60-TL ve davalı Dubai ....Sigorta şirketinden 21.659,56-TL tazminatın dava tarihinden avans faiziyle tahsilini istemiştir.
+Davalı vekilleri ayrı ayrı davanın reddini istemiştir.
+Mahkemece, iddia, savunma ve toplanan kanıtlara göre; davanın kısmen kabulü ile davalı .... Sigorta şirketinden 19.493,60-TL ve davalı Dubai .... Sigorta şirketinden 21.659,56-TL tazminatın dava tarihinden yasal faiziyle tahsiline, faizin niteliğine dair fazlaya ilişkin istemin reddine karar verilmiş; hüküm davalı D.. A...vekili tarafından temyiz edilmiştir.
+1-Dava, trafik kazasından kaynaklanan cismani zarar nedeniyle maddi tazminat istemine ilişkindir.
+“Cismani Zarar Halinde Lazım Gelen Zarar ve Ziyan” başlığı altında düzenlenen TBK'nın 46. maddesinde, bedensel zarara uğranılması nedeni ile talep edilebilecek zarar türleri belirtilmekte olup manevi tazminat da bu zarar türleri arasında yer almaktadır. Haksız fiil sonucu çalışma gücü kaybının olduğu iddiası ve buna yönelik bir talebinin bulunması halinde, zararın kapsamının belirlenmesi açısından
+
+maluliyetin varlığı ve oranının belirlenmesi gerekmektedir. Söz konusu belirlemenin ise Adli Tıp Kurumu İhtisas Dairesi veya Üniversite Hastanelerinin Adli Tıp Anabilim Dalı Bölümleri gibi kuruluşların çalışma gücü kaybı olduğu iddia edilen kişide bulunan şikâyetler dikkate alınarak oluşturulacak uzman doktor heyetinden, haksız fiilin gerçekleştiği tarihte yürürlükte olan Sosyal Sigortalar Sağlık İşlemleri Tüzüğü veya Çalışma Gücü ve Meslekte Kazanma Gücü Kaybı Oranı Tespit İşlemleri Yönetmeliği hükümleri dikkate alınarak yapılması gerekmektedir.
+Dava, trafik kazasından kaynaklanan işgücü kaybı tazminatı istemine ilişkindir. Mahkemece davacının kaza nedeniyle meydana gelen işgücü kaybı hususunda Ankara Üniversitesi Tıp Fakültesi Adli Tıp Ana Bilim Dalı Başkanlığından alınan raporu hükme esas alınmış ise de rapor kaza tarihinde yürürlükte bulunmayan Sosyal Sigortalar Sağlık İşlemleri Tüzüğüne göre düzenlenmiştir. Kaza, 18.09.2011 tarihinde gerçekleşmiş olup maluliyet oranının tespiti açısından Çalışma Gücü ve Meslekte Kazanma Gücü Kaybı Oranı Tespit İşlemleri Yönetmeliği yürürlüktedir. Davacının trafik kazası nedeniyle işgücü kaybı oranının kesin olarak belirlenmesi için kaza tarihinde yürürlükte bulunan Çalışma Gücü ve Meslekte Kazanma Gücü Kaybı Oranı Tespit İşlemleri Yönetmeliği’ne göre rapor alınarak sonucuna göre karar vermek gerekirken yazılı şekilde hüküm kurulması isabetli bulunmamıştır.
+SONUÇ:Yukarıda açıklanan nedenlerle davalı D.. A... vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA, peşin alınan harcın istek halinde temyiz eden davalı D.. A..'ye geri verilmesine 07/10/2015 gününde oybirliğiyle karar verildi.
