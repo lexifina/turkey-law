@@ -1,0 +1,11 @@
+11. Ceza Dairesi 2013/19301 E. , 2015/29217 K.
+
+"İçtihat Metni"Tebliğname No : 11 - 2012/115275
+MAHKEMESİ : Karşıyaka 1. Asliye Ceza Mahkemesi
+TARİHİ : 08/02/2012
+NUMARASI : 2008/323 (E) ve 2012/35 (K)
+SUÇ : Resmi belgede sahtecilik
+
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma neticelerine uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre, sanığın bir sebebe dayanmayan ve yerinde görülmeyen sair temyiz itirazlarının reddine, ancak;
+Resmi evrakta sahtecilik suçlarının konusunu oluşturan belgenin, taşınabilen bir şey üzerine yazılıp da hukuki hüküm ifade eden, bir olayı kanıtlamaya yarayan, üzerinde yazıların bulunduğu nesne olduğu, 5237 sayılı TCK'nun 204. maddesinin gerekçesinde de belirtildiği üzere, belgenin varlığının kabulü için yazılı kağıdın bulunmasının zorunlu olmadığı, bir metal levha üzerine yazı yazılması halinde de diğer unsurların varlığı durumunda, belgeden söz edilebileceği, bu bakımdan araç plakalarının da resmi belge olarak kabulü gerekeceğinin vurgulanması karşısında, olay tarihinde ele geçirilen sahte motorlu araç trafik ve tescil belgeleri ile plakaların TCK.nun 204/1. maddesi kapsamında resmi belge niteliğinde bulunduğu, trafik ve tescil belgeleri ile plakalar üzerindeki mühürlerin resmi belgenin zorunlu unsuru olup fikri içtima kuralları gereğince sadece resmi belgede sahtecilik suçunun işlendiğinin kabulünde zorunluluk bulunup ayrıca mühürde sahtecilik suçundan ceza verilemeyeceği gibi sanığın olay tarihinde kullandığı çalıntı araç üzerinde aynı anda ele geçirilen suç konusu sahte belgeler ve plakalar nedeniyle tek bir resmi belgede sahtecilik suçundan hüküm kurulması gerektiği ve aynı araca ait birden fazla sahte belge düzenlenip kullanılmış olması olgusunun 5237 sayılı TCK.nun 61. maddesi uyarınca temel cezanın belirlenmesi sırasında nazara alınabileceği gözetilmeden, sahte belgeler ve bu belgelerde sahte mühür kullanılmasından dolayı resmi belgede sahtecilik ve mühürde sahtecilik suçlarından ayrı ayrı cezaya hükmolunması,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 07.10.2015 gününde oybirliğiyle karar verildi.
