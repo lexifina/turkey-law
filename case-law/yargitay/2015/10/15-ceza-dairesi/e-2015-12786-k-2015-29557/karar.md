@@ -1,0 +1,12 @@
+15. Ceza Dairesi 2015/12786 E. , 2015/29557 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ : Asliye Ceza Mahkemesi
+
+SUÇ : Kamu malına zarar verme
+
+Dosya incelenerek gereği düşünüldü;
+Mala zarar verme suçu başkasının mülkiyetinde bulunan taşınır veya taşınmaz malın kısmen veya tamamen yıkılması, tahrip edilmesi, yok edilmesi, bozulması kullanılamaz hâle getirilmesi veya kirletilmesiyle oluşur. Bu bakımdan, söz konusu suç, seçimlik hareketli bir suçtur. Yıkma, yalnızca taşınmazlar için söz konusudur. Taşınmazın önceki kullanış biçimine uygun olarak bir daha kullanılamaz duruma getirilmesini ifade eder. Yok etme, suça konu şeyin maddî varlığını ortadan kaldırmaktır. Bozma, suça konu şeyin, amacına uygun olarak kullanılması olanağını ortadan kaldırmaktır. Kirletme, başkasının binasının duvarına yazı yazmak, resim yapmak, afiş ve ilân yapıştırmak şeklinde gerçekleştirilmektedir.
+Sanığın Ceza İnfaz Kurumunda hükümlü olarak bulunduğu, 14.09.2010 günü kurum görevlileri tarafından koğuşlara yemek dağıtımı yapıldığı sırada sanık Z.. T..'ın bulunduğu koğuş içerisindeki yatağı, nevresim ve battaniyeyi yaktığı ve koğuş havalandırma penceresinin dış korkuluk demirini yerinden oynatarak çıkardığı, 16.09.2010 günü sanığın kurum görevlilerine bilgisayar odasına ve havalandırma bahçesine çıkmak istediğini söylediği, görevliler tarafından bu talebin yerine getirilmesinin mümkün olmadığının belirtilmesi üzerine yine bu defa koğuşun havalandırma camını kırdığı, koğuşta bulunan kendisine ait dolabı devirerek kapıları tekmelemeye başladığı ve koğuşta bulunan yatak ve çarşafını yaktığı olayda, mahkemece verilen 19/01/2012 tarihli kararın dairemizce 03.03.2015 tarihinde "TCK'nın 152/2-a-son maddesinde yer alan "verilecek ceza iki katına kadar artırılır" fıkrasındaki "iki" ibaresinin, hükümden sonra, 28/06/2014 tarihinde yürürlüğe giren 6545 sayılı Kanun'un 65. maddesiyle "bir" şeklinde değiştirilmiş olmakla mahkemece bu hususta yeniden değerlendirme yapılmasında zorunluluk bulunması," gerekçesiyle bozulması üzerine mahkemece bozma sonrası yapılan yargılamada, kamu malına zarar verme suçunun oluştuğuna yönelik kabulünde bir isabetsizlik görülmemiştir.
+Bozma sonrası yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın yerinde görülmeyen temyiz itirazlarının reddiyle, hükmün ONANMASINA, 07.10.2015 tarihinde oybirliğiyle karar verildi.
