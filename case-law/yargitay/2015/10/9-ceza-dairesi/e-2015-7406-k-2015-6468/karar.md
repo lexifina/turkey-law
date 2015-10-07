@@ -1,0 +1,13 @@
+9. Ceza Dairesi 2015/7406 E. , 2015/6468 K.
+
+"İçtihat Metni"Mahkemesi : Ağır Ceza
+Suç : Uyuşturucu madde ticareti yapma
+Hüküm : TCK'nın 188/3, 62/1, 52/2, 53/1, 54/4. maddeleri uyarınca mahkumiyet, müsadere
+
+Ağır Ceza Mahkemesi'nin 2011/71 Esas ve 2011/149 karar sayılı dosyası ile birlikte yapılan incelemede:
+Yapılan yargılama sonunda aşamalarda ileri sürülen iddia ve savunmaların toplanan tüm delillerle birlikte gerekçeli kararda tartışılıp sanıkların suçunun sübutu kabul, olay niteliğine ve kovuşturma sonuçlarına uygun şekilde vasfı tayin edilmiş, cezaları azaltıcı sebebin niteliği takdir kılınmış, incelenen dosyaya göre verilen hükümde düzeltme nedenleri dışında bir isabetsizlik görülmemiş olduğundan, sanık müdafiinin yerinde görülmeyen diğer temyiz itirazlarının reddine, ancak;
+a- Sanık hakkında tayin olunan 5 yıl hapis 60 gün adli para cezasından TCK'nın 62. maddesi uyarınca 1/6 oranında indirim yapılırken, hapis cezasından da indirim yapılması gerektiğinin gözetilmemesi,
+b- TCK'nın 53/1-c maddesindeki hak yoksunluğunun aynı maddenin 3. fıkrası hükmü uyarınca kendi altsoyu üzerindekiler bakımından koşullu salıverme tarihine, diğerleri yönünden ise cezanın infazı tamamlanıncaya kadar uygulanabileceğinin gözetilmemesi,
+c- ... Kriminal Polis Laboratuvarı Müdürlüğünce suça konu uyuşturucu maddeden alınan şahit numunenin de müsaderesine karar verilmesi gerektiğinin gözetilmemesi,
+d- Şahsi hürriyeti sınırlama sonucunu doğuran sürenin, mahsubuna karar verilmesi sırasında uygulanan kanun ve maddesinin kararda gösterilmesi gerektiğinin gözetilmemesi,
+Kanuna aykırı olup, hükmün bu nedenlerle BOZULMASINA, bu hususların yeniden yargılama yapılmaksızın CMUK'nın 322. maddesine göre düzeltilmesi mümkün bulunduğundan; hüküm fıkrasında sanık hakkında tayin edilen sonuç cezadaki "BEŞ YIL" ibaresinin karardan çıkarılarak yerine "DÖRT YIL İKİ AY" ibaresinin eklenmesi, hüküm fıkrasının mahsuba ilişkin bölümünde paragrafın başına "TCK'nın 63 maddesi uyarınca" ibaresinin eklenmesi, hüküm fıkrasının 2. bendinin 4. paragrafında “TCK’nın 53/1-c bendindeki haklardan koşullu salıverilmesine kadar yoksun bırakılmasına” ibarelerinin çıkarılarak yerine "TCK'nın 53/1-c maddesindeki hak yoksunluğunun aynı maddenin 3. fıkrası gereğince kendi altsoyu üzerindekiler bakımından koşullu salıverme tarihine, diğerleri yönünden ise cezanın infazı tamamlanıncaya kadar sürdürülmesine" ibaresinin eklenmesi ve müsadereye ilişkin bölümüne “kayıtlı esrar” ibaresinden sonra gelmek üzere “ve... Kriminal Polis Laboratuvarı Müdürlüğünce alınan şahit numunenin” ibaresinin eklenmesi suretiyle, diğer yönleri usul ve kanuna uygun olan hükmün DÜZELTİLEREK ONANMASINA, 07.10.2015 tarihinde oybirliğiyle karar verildi.
