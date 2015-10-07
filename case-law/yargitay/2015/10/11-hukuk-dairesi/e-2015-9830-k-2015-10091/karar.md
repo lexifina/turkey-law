@@ -1,0 +1,15 @@
+11. Hukuk Dairesi 2015/9830 E. , 2015/10091 K.
+
+"İçtihat Metni"MAHKEMESİ : KAYNARCA ASLİYE HUKUK MAHKEMESİ
+TARİHİ : 20/02/2014
+NUMARASI : 2013/155-2014/78
+
+Taraflar arasında görülen davada Kaynarca Asliye Hukuk Mahkemesi’nce verilen 20/02/2014 tarih ve 2013/155-2014/78 sayılı kararın Yargıtayca incelenmesi davalı vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, davalı tarafından müvekkili aleyhine icra takibi başlatıldığını, müvekkilinin borcun bir kısmını takip dosyasına, bakiye kısmı ise davalının avukatına elden teslim ettiğini ve ibraname aldığını, buna rağmen davalının takibe devam ettiğini ileri sürerek, borçlu olmadığının tespitini ve davalı aleyhine kötü niyet tazminatına hükmedilmesini talep etmiştir.
+Davalı vekili, gerek takip dosyasına, gerekse avukata elden ödendiği iddia olunan paranın müvekkili hesabına aktarılmadığını, ibranamenin ödemenin gerçekleştiğini ispat için yeterli olmadığını, avukatın tanık olarak dinlenmesi gerektiğini savunarak davanın reddini talep etmiştir.
+Mahkemece, kendisine ödeme yapıldığı iddia edilen avukatın davacının borcunun tamamını ödediğini ve davacının ibra edildiğini beyan ettiği gerekçesi ile davanın kabulüne, ve davalının kötü niyetli olması nedeniyle %20 kötü niyet tazminatının davalıdan tahsiline karar verilmiştir.
+Kararı davalı vekili temyiz etmiştir.
+(1) Dava dosyası içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre davalı vekilinin sair temyiz itirazları yerinde değildir.
+(2) Dava, menfi tespit istemine ilişkindir. 6100 sayılı HMK'nın 297 ve 298. maddeleri uyarınca mahkeme kararları, asgari olarak iki tarafın iddia ve savunmalarının özetlerini, incelenen maddi ve hukuki olayın özünü, mahkemeyi sonuca götüren gerekçelerin neler olduğu hususlarını ihtiva etmelidir. Anayasanın 141. maddesinin 3. fıkrası hükmü de mahkeme kararlarının gerekçeli olması gerektiğini düzenlemektedir. Karar aleyhine yasa yollarına başvurulduğunda da Yargıtay incelemesi sırasında gerekçe sayesinde kararın usul ve yasaya uygun olup olmadığı denetlenebilir.
+Somut olayda davalı aleyhine gerekçesi açıklanmadan kötüniyet tazminatına hükmedilmiştir. Mahkemece, yukarıda anılan hükümler nazara alınmadan gerekçesiz olarak davalı aleyhine kötüniyet tazminatına hükmedilmesi doğru görülmemiş, bozmayı gerektirmiştir.
+SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle davalı vekilinin sair temyiz itirazlarının reddine, (2) nolu bentte açıklanan nedenlerle davalı vekilinin temyiz itirazlarının kabulü ile kararın davalı yararına BOZULMASINA, ödediği temyiz peşin harcın isteği halinde temyiz edene iadesine, 07/10/2015 tarihinde oybirliğiyle karar verildi.
