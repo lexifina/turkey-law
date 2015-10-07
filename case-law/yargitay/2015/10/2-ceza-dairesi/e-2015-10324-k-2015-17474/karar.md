@@ -1,0 +1,11 @@
+2. Ceza Dairesi 2015/10324 E. , 2015/17474 K.
+
+"İçtihat Metni"MAHKEMESİ : Asliye Ceza Mahkemesi
+SUÇ : Karşılıksız yararlanma, mühür bozma
+
+Dosya incelenerek gereği düşünüldü:
+Mühür bozma suçundan kurulan hükme yönelik yapılan temyiz itirazlarının incelenmesinde;
+Doğrudan hükmolunan adli para cezasının miktar ve türüne göre; 14/04/2011 tarihli Resmi Gazete'de yayımlanarak aynı gün yürürlüğe giren 31/03/2011 tarih ve 6217 sayılı Kanun'un 26.maddesi ile 5320 sayılı Ceza Muhakemesi Kanunu'nun Yürürlük ve Uygulama Şekli Hakkında Kanun'a eklenen geçici 2.maddesi gereğince doğrudan hükmolunan 3.000 TL dahil adli para cezasına mahkumiyet hükümlerinin temyizi mümkün olmadığından sanık müdafiinin temyiz isteminin CMUK'nın 317.maddesi gereğince istem gibi REDDİNE,
+Karşılıksız yararlanma suçundan kurulan hükme yönelik yapılan temyiz itirazlarına gelince;
+02/07/2012 tarihinde kabul edilip 28344 sayılı Resmi Gazete'de yayımlanan ve 05/07/2012 tarihinde yürürlüğe giren 6352 sayılı Kanun'un geçici 2. maddesinin 1. ve 2. fıkrası hükümleri birlikte ele alınıp değerlendirildiğinde, "yapılan değişiklikle amaçlananın bu kapsam dahilindeki suçlar bakımından kurum zararının ödenmesi halinde, olayın sanık ya da sanıkları hakkında ceza verilmesine yer olmadığına karar verilerek işin esasına girilmesinin önlenmesi" olduğu dikkate alınarak, katılan kurum tarafından kaçak kullanım bedelinin 14.541,85 TL olarak bildirildiği halde, dosya içerisindeki bilirkişi raporu ile kurumun gerçek zararının, vergisiz ve cezasız olarak normal tarifeye göre toplam 5.806,7 TL olarak hesaplandığının anlaşılması karşısında; sanığa “şikayetçi kurumun bilirkişi tarafından hesaplanan 5.806,7 TL tutarındaki zararını gidermesi durumunda 6352 sayılı Kanun'un geçici 2. maddesi gereğince hakkında ceza verilmesine yer olmadığına karar verileceğine" ilişkin usulüne uygun olarak bildirimde bulunulduktan sonra yasal sürenin geçmesi nedeni ile sanığa makul bir süre de tanınıp bu süre beklenilerek, sonucuna göre hukuki durumunun belirlenmesi gerektiği gözetilmeden yazılı şekilde hüküm kurulması,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz itirazları bu bakımdan yerinde görülmüş olduğundan, diğer yönleri incelenmeyen hükmün açıklanan nedenlerle istem gibi BOZULMASINA, 07/10/2015 gününde oybirliğiyle karar verildi.
