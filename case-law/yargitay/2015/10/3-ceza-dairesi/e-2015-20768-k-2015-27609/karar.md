@@ -1,0 +1,8 @@
+3. Ceza Dairesi 2015/20768 E. , 2015/27609 K.
+
+"İçtihat Metni"
+Kasten yaralama suçundan sanık ...'nın, 5237 sayılı Türk Ceza Kanunu'nun 86/2. maddesi gereğince 1 yıl 3 ay hapis cezası ile cezalandırılmasına dair ... Asliye Ceza Mahkemesinin 10/07/2013 tarihli ve 2011/329 esas, 2013/265 sayılı kararına karşı ... Bakanlığı'nın 11.05.2015 tarih ve 2015/9270–29931 sayılı yazısıyla kanun yararına bozma isteminde bulunulduğundan bu işe ait dava dosyası Yargıtay Cumhuriyet Başsavcılığı'nın 04.06.2015 tarih ve 2015/187289 sayılı tebliğnamesi ile Dairemize gönderilmekle incelendi.
+Mezkur ihbarnamede;
+Dosya kapsamına göre, 5237 sayılı Kanun'un 86/2. maddesinde tanımlanan kasten yaralama suçu nedeniyle 4 aydan 1 yıla kadar hapis veya adli para cezasına hükmedilmesi gerekmesine karşın, mahkemesince yasada öngörülen üst sınır aşılmak suretiyle sanık hakkında işlediği kabul edilen kasten yaralama suçundan 5237 sayılı Kanun'un 86/2. maddesi gereğince takdiren teşdiden 1 yıl 3 ay hapis cezasına hükmedilmesinde; isabet görülmediğinden bahisle, 5271 sayılı CMK'nin 309.maddesi gereğince anılan kararın bozulması lüzumunun ihbar olunduğu anlaşıldı.
+Gereği görüşülüp düşünüldü:
+...Bakanlığı'nın kanun yararına bozma isteyen yazısına dayanan tebliğnamede ileri sürülen düşünce yerinde görüldüğünden; ... Asliye Ceza Mahkemesinin 10/07/2013 tarihli ve 2011/329 esas, 2013/265 sayılı kararının 5271 sayılı CMK'nin 309/4. maddesinin (d) bendi gereğince kanun yararına BOZULMASINA; sanığın TCK'nin 86/2. maddesi uyarınca takdiren ve teşdiden 1 yıl hapis cezasıyla cezalandırılmasına, infazın bu miktar üzerinden yapılmasına, dosyanın mahalline gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE; 07.10.2015 gününde oybirliğiyle karar verildi.
