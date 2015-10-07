@@ -1,0 +1,12 @@
+6. Hukuk Dairesi 2015/3493 E. , 2015/8107 K.
+
+"İçtihat Metni"MAHKEMESİ : Elazığ 2. Sulh Hukuk Mahkemesi
+TARİHİ : 30/01/2014
+NUMARASI : 2012/1016-2014/127
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı alacak davasına dair karar Dairemizin 29.01.2015 gün ve 2014/5573-2015/942 sayılı ilamı ile onanmasına karar verilmesi üzerine bu defa davacı ve davalılar tarafından yasal süresinde karar düzeltme isteminde bulunulmuş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+1-Davacının karar düzeltme istemine gelince,
+Mahkemece verilen karar, davacı vekili tarafından süresinde temyiz edildiği halde davacının temyiz istemi hakkında inceleme yapılmadığı bu defaki incelemeden anlaşılmakla davacı tarafın karar düzeltme isteğinin kabulüne karar verilerek işin esası incelendi. Dosya kapsamına, toplanan delillere, mevcut deliller mahkemece takdir edilerek karar verilmiş olmasına ve takdirde de bir isabetsizlik bulunmamasına göre davacı vekilinin temyiz itirazları yerinde değildir.
+2-Mahkemenin kararında ve Yargıtay ilamında yazılı sebeplere göre HUMK.nun 440.maddesinde yazılı hallerden hiçbirine uymayan davalıların aşağıdaki bendin kapsamı dışında kalan karar düzeltme istemi yerinde değildir.
+3-Davacı tarafından, kira sözleşmesinin haklı nedenle feshi nedeniyle peşin ödenen 110.000 TL kira bedelinin istirdatı talep edilmiş, mahkemece davacının fesih ihtarnamesinin davalılara en son tebliğ tarihi olan 11/11/2011 tarihine kadar olan süre açısından kira alacağı ve buna bağlı stopaj ve damga vergisinden sorumlu olacağı kabul edilerek sonuca gidilmiş ise de fesih ihtarnamesinin davalılardan S.. B..'a 16/11/2011 tarihinde tebliğ edildiği bu nedenle davacının bu tarihe kira bedelinden sorumlu tutulması gerektiği bu defaki incelemeden anlaşılmakla davalıların bu yöne ilişkin karar düzeltme isteminin kabulü ile hükmün bozulması gerekmiştir.
+SONUÇ: Yukarıda (1) No'lu bentte açıklanan nedenlerle davacının karar düzeltme isteminin kabulü ile hükme yönelik temyiz itirazlarının REDDİNE, (3) No'lu bentte açıklanan nedenlerle davalıların karar düzeltme isteminin kabulü ile Dairemizin 29/01/2015 gün ve 2014/5573-2015/942 sayılı onama ilamının kaldırılarak hükmün yukarıda açıklanan nedenle BOZULMASINA ve istek halinde peşin alınan temyiz ve karar düzeltme harcının karar düzeltme isteyen davalıya iadesine 07.10.2015 tarihinde oybirliğiyle karar verildi.
