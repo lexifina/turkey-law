@@ -1,0 +1,9 @@
+16. Hukuk Dairesi 2014/22397 E. , 2015/11427 K.
+
+"İçtihat Metni"MAHKEMESİ : MARDİN SULH HUKUK MAHKEMESİ
+TARİHİ : 18/09/2014
+NUMARASI : 2011/71-2014/632
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sonucu O.Köyü çalışma alanında bulunan 198 parsel sayılı 20.000 metrekare yüzölçümündeki taşınmaz kazandırıcı zamanaşımı zilyetliği nedeniyle Hüsnü adına 11.10.1973 tarihinde tespit ve 30.07.1974 tarihinde tescil edilmiş, 25.01.2007 tarihinde intikal yoluyla M.. Ç.. ve arkadaşları adına tescil edilmiştir. Davacı Hazine vekili, 24.01.2011 tarihinde, taşınmazın toplulaştırma işlemi nedeniyle 41. maddeye tabi tutularak yüzölçümünün 23.530,17 metrekare olarak düzeltildiği, 3402 sayılı Kadastro Kanunu öncesinde yürürlükte bulunan 766 sayılı Tapulama Kanunu'nun 33. maddesindeki 100 dönüm sınırının 19.07.1972 tarihli ve 1617 sayılı Kanun ile değiştirilerek 20 dönüm sınırlaması getirildiği, taşınmazın tecviz sınırını aşan miktar fazlasının Hazineye ait olduğu iddiasına dayanarak tapu iptal ve tescil istemiyle dava açmıştır. Mahkemece yapılan yargılama sonunda 3402 sayılı Kadastro Kanunu'nun 12/3. maddesinde belirtilen hak düşürücü sürenin geçmesi nedeniyle davanın reddine karar verilmiş; hüküm, davacı Hazine vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, toplanan delillere, kararda yazılı gerektirici nedenlere ve kadastro tespitinin kesinleştiği tarih ile dava tarihi arasında 3402 sayılı Kadastro Kanunu'nun 12/3. maddesinde yazılı 10 yıllık hak düşürücü süre geçmiş bulunduğuna göre, yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, 07.10.2015 gününde oybirliği ile karar verildi.
