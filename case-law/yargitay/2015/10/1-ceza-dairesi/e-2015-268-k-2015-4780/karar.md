@@ -1,0 +1,11 @@
+1. Ceza Dairesi 2015/268 E. , 2015/4780 K.
+
+"İçtihat Metni"Tebliğname No : 1 - 2014/3278
+MAHKEMESİ : Manisa 2. Ağır Ceza Mahkemesi
+KARAR VE NO : 20/11/2013, 2012/111 (E) ve 2013/324 (K)
+SUÇ : Kasten öldürmeye teşebbüse yardım, 6136 sayılı Kanuna muhalefet
+
+O yer Cumhuriyet savcısının temyiz dilekçesinin içeriğine göre, sanık .. hakkında mağdur ..'a yönelik kasten öldürmeye teşebbüs suçuna yardım etme ve 6136 sayılı Kanuna muhalefet suçlarından kurulan beraat hükümlerine yönelik temyiz itirazlarıyla sınırlı olarak yapılan incelemede,
+Oluşa, tüm dosya kapsamına, tanıklar .., .., ..'ın beyanlarına ve sanık ..'ın 25/06/2012 tarihli duruşmada "Benim hasımlarım olduğu için ağabeyimin evinde olduğunu bildiğim el yapımı tabancayı ağabeyimin haberi olmadan olaydan bir gün önce yanıma aldım.... aracı ben kullanıyordum ve o arada .. arkadaşım olduğu için zaman zaman silahı ben bazen o taşıyordu, o an için silah onun üzerinde idi, öğleden sonra saat 15.00 sularında cezaevinin bulunduğu .. caddesi üzerinde giderken .. bana gri bir arabayı göstererek "dön dön, çabuk şunu takip et" dedi, ben ani bir refleksle onun dediğini yaptım ve ben geri döndüğümde araç .. evlerinin orada ışıklara geldiğinde kırmızı ışık yandığı için aracın içindeki bir kişinin aracı bırakarak kaçtığını gördüm, bu aracın yanına geldiğimizde .. belinden çıkardığı ve benim kendisine verdiğim tabanca ile arabanın lastiklerine doğru 3-5 el, havaya da 3-5 el ateş etti ve sonra hızla oradan uzaklaştık ......" şeklindeki anlatımına göre sanığın olay sırasında daha sonra ölen ..'ın yanında yer aldığı, aracın takip talebini yerine getirdiği ve atışları yaptıktan sonra bu kişiyi olay yerinden kaçırarak yakalanmasını engellediği anlaşılan olayda,
+Sanığın mağdur ..'e yönelik kasten öldürmeye teşebbüs suçuna yardım ettiği ve ağabeyi ..'a ait ruhsatsız tabancayı taşıyarak 6136 sayılı Kanuna muhalefet suçunu işlediği sübuta ermesine rağmen, bu suçlardan mahkumiyeti yerine oluşa uygun düşmeyen gerekçelerle yanılgılı değerlendirme sonucu yazılı şekilde beraat hükümleri kurulması,
+Bozmayı gerektirmiş olup, Cumhuriyet Savcısının temyiz itirazları bu itibarla yerinde görüldüğünden, hükümlerin tebliğnamedeki düşünceye aykırı olarak (BOZULMASINA), 08/10/2015 gününde oybirliği ile karar verildi.
