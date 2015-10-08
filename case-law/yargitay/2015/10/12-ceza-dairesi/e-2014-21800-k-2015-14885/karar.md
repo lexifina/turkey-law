@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2014/21800 E. , 2015/14885 K.
+
+"İçtihat Metni"Tebliğname No : 12 - 2014/281592
+Mahkemesi : İstanbul 51. Asliye Ceza Mahkemesi
+Tarihi : 03/06/2014
+Numarası : 2013/153 - 2014/301
+Suç : Taksirle yaralama
+
+Taksirle yaralama suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanığın lehe hükümlerin uygulanması hususunda talebi bulunmasına karşılık, mahkemece TCK'nın 62. maddesinin uygulanması konusunda bir değerlendirme yapmamış ise de; 5237 sayılı TCK'nın 62. maddesinin uygulanıp uygulanmaması yönünde hakime geniş bir takdir yetkisi tanınmış, takdiri indirim nedenleri ise örnekseme yoluyla sayılmış, sınırlı olmayan bu hallerin tamamının sayılmasının da mümkün olmayacağı nazara alınarak, benzer durumların da bu kapsamda değerlendirilebileceği "gibi" şeklinde ifade edilmiş, takdiri indirim nedeni olarak kabul edilen hususların kararda gösterilmesi gerektiği belirtilmiştir. Anılan hüküm uyarınca taktiri indirim nedeni uygulandığında, hangi nedenlerle bu müessesenin uygulandığı kararda gösterilecek, uygulanmadığı takdirde ise taktirin bu yönde olduğu kabul edilecek ve bu husus ancak gösterilen gerekçenin yasal ve yeterli olmaması veya fiili taktirin uygulanan diğer müesseler karşısında hukuka aykırılık oluşturduğu yada dosya kapsamı itibariyle açıkça kanuna aykırı olduğunun saptanması halinde bozma nedeni oluşturacaktır. Mahkemece, olayda takdiri indirim nedenlerinin uygulanmamasına ilişkin fiili takdirde dosya kapsamına bir uyumsuzluk veya açık bir hukuka aykırılık bulunmadığı, sanık hakkında tayin edilen 4.000 TL adli para cezasının taksitlendirilmesi konusunda bir değerlendirme yapılmamış ise de, miktarı da gözetilerek infaz aşamasında para cezasının 3 taksit halinde infazının mümkün olması ve hükmün açıklanmasının geri bırakılması konusunda olumlu yada olumsuz bir karar verilmemesinde önceden kasıtlı suçtan mahkumiyeti bulunduğundan, belirtilen hususlarda bozma öneren görüşe iştirak edilmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın, bilinçli olarak kazaya neden olmadığına ilişkin temyiz itirazının reddiyle, hükmün aykırı uygun olarak ONANMASINA, 08/10/2015 tarihinde oybirliğiyle karar verildi.
