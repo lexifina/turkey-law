@@ -1,0 +1,13 @@
+20. Hukuk Dairesi 2015/6107 E. , 2015/8785 K.
+
+"İçtihat Metni"MAHKEMESİ : Asliye Ticaret Mahkemesi
+
+Taraflar arasındaki Kooperatif üyeliğinden İhraç Kararının iptali davasında, ... Asliye Ticaret ile ... Asliye Ticaret Mahkemeleri arasındaki dosyaların birleştirilmesi konusundaki uyuşmazlığın giderilmesi için gönderilen dosya içindeki tüm belgeler incelendi, gereği düşünüldü:
+
+K A R A R
+
+... Asliye Ticaret Mahkemesinin 2014/788 Esas sayılı (... Asliye Ticaret Mahkemesinin 2013/477 Esas) dosyasının ... Asliye Ticaret Mahkemesinin 2013/503 Esas sayılı dosyası ile hukukî ve fiili bağlantı bulunduğu gerekçesi ile birleştirilmesine karar verilmiş, ... Asliye Ticaret Mahkemesi ise; birleştirme kararının ikinci davanın açıldığı mahkeme tarafından verilebileceği, UYAP kayıtlarına göre ilk davanın açıldığı ... Asliye Ticaret Mahkemesi tarafından verilen birleştirme kararının kendi mahkemelerini bağlamayacağı gerekçesi ile birleştirilen dosyanın ayrılmasına ve mahkemesine iadesine karar verilerek, ... Asliye Ticaret Mahkemesinin, 2014/788 Esas sayılı dosya mahkemesine iade edilmiş, ... Asliye Ticaret Mahkemesi, bu defa yargılama yapma yetkisinin dosyaların birleştirildiği mahkemede olduğu gerekçesi ile dosyanın ... Asliye Ticaret Mahkemesine aynen iadesine karar vermiş, ... Asliye Ticaret Mahkemesince birleştirme uyuşmazlığı konusunda karar verilmek üzere dosya Yargıtay 17. Hukuk Dairesine gönderilmiştir.
+HMK’nın 22/2. maddesinde “İki mahkemenin aynı dava hakkında göreve veya yetkiye ilişkin olarak verdikleri kararlar kanun yoluna başvurulmaksızın kesinleştiği takdirde, görevli veya yetkili mahkeme, ilgisine göre bölge adliye mahkemesince veya Yargıtayca belirlenir.” hükmüne yer verilmiştir.
+HMK'nın 168. maddesinde ise "Aynı yargı çevresinde yer alan, aynı düzey ve sıfattaki hukuk mahkemelerinde görülmekte olan davalar yönünden verilen birleştirme ve ayırma hususundaki ilk derece mahkemesi kararlarına karşı istinaf yoluna; bölge adliye mahkemesi kararları hakkında ise, temyiz yoluna ancak, hükümle birlikte gidilebilir. Şu kadar ki, bu husus tek başına, bölge adliye mahkemesinde hükmün kaldırılarak esastan incelenme; Yargıtay’da ise, bozma sebebi teşkil etmez." hükmüne yer verilmiştir.
+Somut olayda, mahkemeler arasında mercii tayinine konu bir uyuşmazlık bulunmamakta olup, davaların birleştirilmesine yönelik kararlara karşı ancak, esas hükümle birlikte kanun yoluna başvurulabilecek olup, birleştirme uyuşmazlığı hakkında karar verilmesine yer olmadığından dosyanın mahalline iadesine karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle; dosyanın mahalline iadesine 08/10/2015 gününde oy birliğiyle karar verildi.
