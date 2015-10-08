@@ -1,0 +1,52 @@
+Danıştay 15. Daire Başkanlığı 2015/5281 E. , 2015/5729 K.
+
+"İçtihat Metni"T.C.
+D A N I Ş T A Y
+ONBEŞİNCİ DAİRE
+Esas No : 2015/5281
+Karar No : 2015/5729
+
+Karar Düzeltme İsteminde Bulunan (Davacı) :
+Vekili :
+Karşı Taraf (Davalı) :
+Vekilleri :
+Müdahil (Davalı) :
+Vekili :
+
+İstemin Özeti :Dairemizin 14/11/2014 tarih ve E:2013/8452, K:2014/8264 sayılı kararının, hukuka uygun olmadığı ileri sürülerek 2577 sayılı İdari Yargılama Usulü Kanununun 54. maddesi uyarınca düzeltilmesi istenilmektedir.
+Savunmanın Özeti : Karar düzeltme isteminin reddi gerektiği savunulmaktadır.
+Düşüncesi : Davacıların karar düzeltme isteminin kısmen kabulü ile Mahkeme kararının nispi vekalet ücretine ilişkin kısmının bozulması gerektiği düşünülmektedir.
+
+TÜRK MİLLETİ ADINA
+
+Karar veren Danıştay Onbeşinci Dairesince, dosyanın tekemmül ettiği görüldüğünden yürütmenin durdurulması talebi görüşülmeden, 2577 sayılı Kanunun 17. maddesinin ikinci fıkrası uyarınca davacıların duruşma istemi yerinde görülmeyerek gereği görüşüldü:
+Davacıların karar düzeltme dilekçesinde ileri sürdükleri hususlar, Dairemizin 14/11/2014 tarih ve E:2013/8452, K:2014/8264 sayılı kararının davanın esasına ilişkin kısmının düzeltilmesini gerektirecek nitelikte görülmediğinden anılan kısma yönelik düzeltme isteminin reddine, kararın düzeltilmesi isteminin kısmen kabulü ile anılan kararın nispi vekalet ücretine ilişkin kısmı kaldırılarak temyiz istemi yeniden incelenmek suretiyle işin gereği görüşüldü:
+Dava, davacı ... ...'ın sol ayağından ameliyatı sırasında ve sonrasındaki tedaviler nedeniyle davalı idarenin hizmet kusurunun bulunduğundan bahisle maddi ve manevi zararlarının tazmini istemiyle açılmıştır.
+İzmir 2. İdare Mahkemesi'nce; olayda davalı idareye yüklenebilecek herhangi bir hizmet kusuru bulunmadığından, davacıların tazminat istemlerinin reddine karar verilmiştir.
+Temyiz istemine konu Mahkeme kararının, talep edilen maddi tazminat miktarı üzerinden davalı idare lehine nispi vekalet ücretine hükmedilmesine ilişkin kısmı incelendiğinde;
+Mahkeme kararının, davalı İdare lehine vekalet ücreti ödenmesi ile ilgili kısmının, davanın açıldığı tarihteki hukuksal düzen, davacıların içinde bulundukları maddi koşullar ve adil yargılanma ilkesi çerçevesinde irdelenmesi gerekmektedir.
+İdari eylemlerden doğan zararın miktarı olayın meydana geldiği anda tam olarak bilinmeyebilir. Uyuşmazlığın çıktığı tarihte 2577 sayılı İdari Yargılama Usulü Kanunu, tam yargı davalarında fazlaya ilişkin hakkın saklı tutulmasına veya Hukuk Muhakemeleri Usulü Kanunundaki gibi bir ıslah müessesine yer vermemiştir. Bu nedenle, davacılar hak kaybına uğramamak için açtıkları tam yargı davalarında çoğunlukla müddeabihi yüksek tutmaktadırlar.
+Bu davada da aynı durum söz konusudur.
+Öte yandan, davacıların maddi durumlarının böyle bir davanın yükünü taşımaya elverişli olmaması nedeniyle adli yardım talebinde bulundukları ve bu yöndeki taleplerinin Mahkemece kabul edildiği dosyadan anlaşılmaktadır.
+Yukarıda belirtilen hukuki ve maddi veriler karşısında, Mahkeme kararındaki, davalı İdare lehine vekalet ücretine hükmedilmesiyle ilgili kısmın “adil yargılanma” ilkesi çerçevesinde değerlendirilmesi gerekmektedir.
+Anayasa'nın 36. maddesinin birinci fıkrasında, herkesin, meşru vasıta ve yollardan faydalanmak suretiyle yargı mercileri önünde davacı veya davalı olarak iddia ve savunma ile adil yargılanma hakkına sahip olduğu belirtilmektedir.
+İnsan Hakları Avrupa Sözleşmesi’nin “adil yargılanma hakkı” ile ilgili 6. maddesinin (1) numaralı fıkrası şöyledir:
+“Herkes medeni hak ve yükümlülükleri ile ilgili uyuşmazlıklar ya da cezai alanda kendisine yöneltilen suçlamalar konusunda karar verecek olan, kanunla kurulmuş bağımsız ve tarafsız bir mahkeme tarafından davasının makul bir süre içinde, hakkaniyete uygun ve açık olarak görülmesini istemek hakkına sahiptir.”
+Adil yargılanma hakkının kapsam ve içeriği açık olarak belirtilmemiştir. Ancak somut olayın koşullarının bu hak karşısındaki durumunun değerlendirilmesi gerekmektedir.
+Anayasa'nın 36. maddesinde, hak arama özgürlüğü için herhangi bir sınırlama nedeni öngörülmemiş olmakla birlikte, bunun hiçbir şekilde sınırlandırılması mümkün olmayan mutlak bir hak olduğu söylenemez. Özel sınırlama nedeni öngörülmemiş hakların da hakkın doğasından kaynaklanan bazı sınırlarının bulunduğu kabul edilmektedir. Ayrıca hakkı düzenleyen maddede herhangi bir sınırlama nedenine yer verilmemiş olsa da, Anayasanın başka maddelerinde yer alan kurallara dayanarak bu hakların sınırlandırılması da mümkün olabilir. Dava açma hakkının kapsamına ve kullanım koşullarına ilişkin bir kısım düzenlemelerin hak arama özgürlüğünün doğasından kaynaklanan sınırları ortaya koyan ve hakkın norm alanını belirleyen kurallar olduğu açıktır. Ancak bu sınırlamalar Anayasa'nın 13. maddesinde yer alan güvencelere aykırı olamaz (AYM, 01.11.2012 tarih, E.2010/83, K.2012/169 sayılı karar).
+Avrupa İnsan Hakları Mahkemesi'nde mahkemeye erişim hakkının dayanağı olan Sözleşme'nin 6. maddesinde adil yargılanma hakkının sınırlandırılması rejimi düzenlenmemiş olmasına rağmen, bunun hiçbir surette mahkemeye erişim hakkının sınırlandırılamayacağı anlamını taşımadığını, hakkın niteliği gereği, mahkemeye erişim konusunda devletin bir takım sınırlama ve düzenlemeler yapmasının kaçınılmaz olduğunu kabul etmektedir. Ancak, bu sınırlamaların hakkın özüne zarar vermeyecek nitelikte, meşru bir amaca dayalı ve kullanılan aracın sınırlama amacı ile orantılı olması, kamu yararının gerekleri ile bireyin hakları arasında kurulmaya çalışılan adil dengeyi bozacak şekilde birey aleyhine katlanılması zor külfetler yüklenmemiş olması gerekir ( Ashingdane/Birleşik Krallık, B. No: 8225/78, 28.05.1985, § 57).
+Anayasa'nın 13. maddesi, temel hak ve hürriyetlerin, özlerine dokunulmaksızın yalnızca Anayasanın ilgili maddelerinde belirtilen sebeplere bağlı olarak ve ancak kanunla sınırlanabileceğini, bu sınırlamaların, Anayasanın sözüne ve ruhuna, demokratik toplum düzeninin ve lâik Cumhuriyetin gereklerine ve ölçülülük ilkesine aykırı olamayacağını düzenlemektedir.
+Avukatlık Asgari Ücret Tarifesi uyarınca, reddedilen manevi tazminat nedeniyle 660,00-TL. maktu vekalet ücretinin davacılardan alınarak davalı İdareye verilmesine hükmedilmesi, mahkemeye erişim hakkına getirilen, yasal dayanağı bulunan, meşru ve ölçülü bir sınırlamadır. Bu nedenle de, hukuka uygun olarak değerlendirilmelidir.
+Hüküm tarihinde yürürlükte olan Avukatlık Asgari Ücret Tarifesi uyarınca, reddedilen maddi tazminat miktarı üzerinden davacılar aleyhine toplam 15.850-TL. nispi vekalet ücretine hükmedilmesi de aynı şekilde, mahkemeye erişim hakkına bir sınırlama olarak değerlendirilmelidir. Bu sınırlamanın yasal dayanağı bulunmaktadır ve meşrudur. Ancak bu miktarın ölçülü olup olmadığının değerlendirilmesi de gerekmektedir. Bu değerlendirme de yukarıda belirtildiği gibi, hukuki ve maddi veriler gözönünde tutularak yapılmalıdır.
+Yukarıda açıklandığı gibi, davanın açıldığı tarihte 2577 sayılı Kanunda tam yargı davalarında fazlaya ilişkin hakkın saklı tutulmasına veya müddeabihin dava açıldıktan sonra artırılmasına olanak sağlayan “ıslah” müessesine yer verilmemişti.
+11/04/2013 tarih ve 6459 sayılı İnsan Hakları ve İfade Özgürlüğü Bağlamında Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanun'un 4. maddesi ile, 2577 sayılı İdari Yargılama Usulü Kanununun 16. maddesinin dördüncü fıkrasına;
+“Ancak, tam yargı davalarında dava dilekçesinde belirtilen miktar, süre veya diğer usul kuralları gözetilmeksizin nihai karar verilinceye kadar, harcı ödenmek suretiyle bir defaya mahsus olmak üzere artırılabilir ve miktarın artırılmasına ilişkin dilekçe otuz gün içinde cevap verilmek üzere karşı tarafa tebliğ edilir.” cümlesi eklenmiştir.
+Yine, aynı Kanunun 5. maddesi ile, 2577 sayılı Kanuna Geçici 7. madde olarak; “ Bu maddeyi ihdas eden Kanunla, bu Kanunun 16 ncı maddesinin dördüncü fıkrasına eklenen hüküm, kanun yolu aşaması dâhil, yürürlük tarihinde derdest olan davalarda da uygulanır.” hükmü eklenmiştir.
+Bu değişikliğin davacıların açtığı davanın koşulları açısından bir yararı bulunmamaktadır. Çünkü dava reddedilmiştir.
+Davacılar, uyuşmazlık tarihinde idari yargılama usulüne ilişkin mevzuatın fazlaya ilişkin hakkın saklı tutulmasına veya ıslaha izin vermemesi nedeniyle, davayı açarken dava miktarını yüksek göstermek zorunda kalmışlardır. Mevzuatın neden olduğu bu çaresizlik, davanın reddine karar verilmesi nedeniyle, Avukatlık Asgari Ücret Tarifesi uyarınca, reddedilen miktar üzerinden davacılar aleyhine toplam 15.850-TL vekalet ücretine hükmedilmesiyle sonuçlanmıştır. Bu sonuç, vekalet ücreti yönünden mahkemeye erişim hakkına ölçüsüz bir sınırlama oluşturmaktadır.
+Öte yandan, 11/04/2013 tarih ve 6459 sayılı İnsan Hakları ve İfade Özgürlüğü Bağlamında Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanun'un 24. maddesi ile, 6100 sayılı Kanunun 339. maddesine eklenen fıkrada;
+“ Adli yardım kararından dolayı Devletçe ödenen veya muaf tutulan yargılama giderlerinin tahsilinin, adli yardımdan yararlananın mağduriyetine neden olacağı mahkemece açıkça anlaşılırsa, mahkeme, hükümde tamamen veya kısmen ödemeden muaf tutulmasına karar verebilir.” hükmü yer almaktadır.
+Maddede her ne kadar Devletçe ödenen veya muaf tutulan yargılama giderlerinden bahsedilmekte ise de, davanın reddine karar verilmesi halinde, adli yardımdan yararlanan bir davacı aleyhine hükmedilecek vekalet ücretinin miktarını da bu çerçevede değerlendirmek gerekmektedir.
+Somut olayda maddi tazminat isteminin reddine karar verilmiş olması nedeniyle, adli yardım istemi kabul edilmiş olan davacılar aleyhine, Avukatlık Asgari Ücret Tarifesi uyarınca, reddedilen maddi tazminat miktarı üzerinden hesaplanan 15.850-TL nispi vekalet ücretine hükmedilmesi, bu açıdan da mahkemeye erişim hakkına ölçüsüz bir sınırlama olarak değerlendirilmelidir. Bu nedenle de Anayasa'nın 36. ve İnsan Hakları Avrupa Sözleşmesi’nin 6. maddesine aykırılık oluşturmaktadır.
+Durum böyle olunca, talep edilen maddi tazminata ilişkin davalı idare lehine maktu vekalet ücretine hükmedilmelidir.
+Açıklanan nedenlerle, davacıların temyiz isteminin kısmen kabulü ile ... 2. İdare Mahkemesi'nin ... tarih ve ... sayılı kararının, davacılar tarafından talep edilen maddi tazminat değeri üzerinden hükmedilen nispi avukatlık ücretine ilişkin kısmının BOZULMASINA, bozulan kısım hakkında yeniden bir karar verilmek üzere dosyanın anılan Mahkemeye gönderilmesine, 08/10/2015 tarihinde oybirliğiyle karar verildi.
