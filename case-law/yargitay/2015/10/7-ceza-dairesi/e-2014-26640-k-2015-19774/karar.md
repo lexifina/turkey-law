@@ -1,0 +1,11 @@
+7. Ceza Dairesi 2014/26640 E. , 2015/19774 K.
+
+"İçtihat Metni"Tebliğname No : 7 - 2013/342987
+MAHKEMESİ : Ankara 1. Asliye Ceza Mahkemesi
+TARİHİ : 11/07/2013
+NUMARASI : 2012/1314 (E) ve 2013/941 (K)
+SUÇ : 4733 sayılı Yasaya Muhalefet
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Sanığın benzer eylemleri nedeniyle hakkında açılan davalar bakımından uyap kayıtlarında yapılan incelemeye göre, Dairemizin 2014/26616 Esas sırasına kayıtlı, Ankara 1.Asliye Ceza Mahkemesi'nin 2012/1482 Esas ve 2013/977 Karar sayılı dosyasında, suç tarihinin 12/02/2012, iddianame düzenleme tarihinin ise 21/05/2012 olduğu, Dairemizin 2014/26637 Esas sırasına kayıtlı, aynı Mahkeme'nin 2012/1779 Esas ve 2013/475 Karar sayılı dosyasında, suç tarihinin 13/04/2012, iddianame düzenleme tarihinin ise 25/07/2012 olduğu, yine Dairemizin 2014/26643 Esas sırasına kayıtlı, aynı Mahkeme'nin 2012/1946 Esas ve 2013/664 Karar sayılı dosyasında, suç tarihinin 27/04/2012, iddianame düzenleme tarihinin ise 16/08/2012 olduğu, ayrıca yargılaması halen devam etmekte olan Ankara 8.Asliye Ceza Mahkemesi'nin 2015/208 Esas sayılı dosyasında, suç tarihinin 02/03/2012, iddianame düzenleme tarihinin ise 07/06/2012 olduğu, bu dosya ile birleştirilmesine karar verilen Ankara 1.Asliye Ceza Mahkemesi'nin 2012/1159 Esas ve 2014/207 Karar sayılı dosyasında, suç tarihinin 01/02/2012, iddianame düzenleme tarihinin ise 08/05/2012 olduğu, yine 2005/208 Esas sayılı dosya ile birleştirilmesine karar verilen Ankara 1.Asliye Ceza Mahkemesi'nin 2012/1475 Esas ve 2014/263 Karar sayılı dosyasında, suç tarihinin 11/02/2012, iddianame düzenleme tarihinin ise 22/05/2012 olduğu gözetilerek, sanığın eylemlerinin TCK'nın 43/1 maddesi kapsamında kalıp kalmadığının belirlenmesi bakımından, anılan dosyaların temyiz incelemesine konu bu dosya ile birleştirildikten sonra tüm delillerin birlikte değerlendirilerek sonucuna göre hüküm kurulması gerektiğinin gözetilmemesi,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görüldüğünden, sair hususları incelenmeyen hükmün 5320 sayılı Yasa'nın 8/1.maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321.maddesi uyarınca BOZULMASINA, 08.10.2015 günü oy birliğiyle karar verildi.
