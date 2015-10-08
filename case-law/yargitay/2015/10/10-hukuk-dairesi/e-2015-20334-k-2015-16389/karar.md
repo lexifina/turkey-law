@@ -1,0 +1,4 @@
+10. Hukuk Dairesi 2015/20334 E. , 2015/16389 K.
+
+"İçtihat Metni"E.. A.. adına Av.A. K. ile S.. B.. adına Av. A.. B.. arasındaki dava hakkında Ankara 13. İş Mahkemesinden verilen 02.06.2015 günlü ve 2014/2687 Esas, 2015/591 Karar sayılı hükmün, davalı Kurum vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Dosya içeriğinden kurum tarafından gönderilen dosyanın davacı ile aynı ismi taşıyan başka bir şahsa ait olduğu anlaşıldığından, yeniden geri çevirmeye mahal verilmeksizin, davacının vatandaşlık numarası belirtilmek suretiyle Kurum dosyasının kurumdan celbi ile dosyaya eklendikten sonra dosyanın incelenmek üzere gönderilmesi için mahalline GERİ ÇEVRİLMESİNE, temyiz itirazlarının bu noksanlıklar giderilip dosya geldikten sonra incelenmesine, 08.10.2015 gününde oybirliğiyle karar verildi.
