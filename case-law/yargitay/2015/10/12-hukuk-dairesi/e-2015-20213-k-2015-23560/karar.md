@@ -1,0 +1,10 @@
+12. Hukuk Dairesi 2015/20213 E. , 2015/23560 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının onanmasını mutazammın 27.03.2015 tarih ve 2015/8255-7528 Karar sayılı daire ilamının müddeti içinde tashihen tetkiki alacaklı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Sair karar düzeltme nedenleri yerinde değil ise de;
+Adi kiraya ve hasılat kiralarına ilişkin başlatılan ilamsız icra takibinde, borçlunun, ödeme emri tebligatının usulsüz olduğu şikayetinde bulunduğu, mahkemece şikayetin kabulü ile ödeme emrinin iptaline ve ıttıla tarihinin 26.05.2014 olarak kabulüne dair verilen kararın Dairemizce onandığı görülmektedir.
+7201 sayılı Tebligat Kanunu'nun 32. maddesi gereğince, tebliğ usulüne aykırı yapılmış olsa bile, muhatabı tebliğ işleminden haberdar olmuş ise geçerli sayılır. Muhatabın beyan ettiği öğrenme tarihi, tebliğ tarihi olarak kabul edilir.
+Mahkemece, tebliğ tarihinin öğrenme tarihi olarak düzeltilmesi ile yetinilmesi gerekirken ayrıca ödeme emrinin iptaline dair hüküm kurulması isabetsiz olup, kararın belirtilen nedenle bozulması gerekmekle birlikte, bu yanlışlığın giderilmesi yeniden yargılama yapılmasını zorunlu kılmadığından, kararın düzeltilerek onanması gerekirken Dairemizce doğrudan onandığı anlaşılmakla, alacaklının karar düzeltme isteminin kısmen kabulüne karar vermek gerekmiştir.
+SONUÇ : Alacaklının karar düzeltme isteminin kısmen kabulü ile Dairemizin 27/03/2015 tarih ve 2015/8255 - 7528 sayılı onama ilâmının kaldırılmasına, ...2. İcra Hukuk Mahkemesi'nin 26.11.2014 tarih ve 2014/617 - 1252 sayılı kararının hüküm bölümünün “1” nolu bendinde yer alan “ödeme emrinin iptaline” sözcüklerinin silinerek karar metninden çıkarılmasına, kararın düzeltilmiş bu şekliyle İİK'nun 366. ve HUMK’nun 438. maddeleri uyarınca (ONANMASINA), 08.10.2015 gününde oybirliğiyle karar verildi.
