@@ -1,0 +1,15 @@
+15. Ceza Dairesi 2015/12750 E. , 2015/29734 K.
+
+"İçtihat Metni"
+.
+MAHKEMESİ : .Asliye Ceza Mahkemesi
+.
+SUÇ : Hizmet nedeni ile güveni kötüye kullanma
+
+Dosya incelenerek gereği düşünüldü;
+Güveni kötüye kullanma suçunun oluşabilmesi için; failin bir malın zilyedi olması,malın iade edilmek veya belirli bir şekilde kullanmak üzere faile rızayla tevdi ve teslim edilmesi, failin kendisine verilen malı, veriliş gayesinin dışında, zilyedi olduğu malda malikmiş gibi satması, rehnetmesi tüketmesi, değiştirmesi veya bozması ve benzeri şekillerde tasarrufta bulunması ya da devir olgusunu inkar etmesi şeklinde, kendisine veya başkasına yarar sağlaması gerekmektedir.
+Suçun, meslek ve sanat, ticaret veya hizmet ilişkisinin ya da hangi nedenden doğmuş olursa olsun, başkasının mallarını idare etmek yetkisinin gereği olarak tevdi ve teslim edilmiş eşya hakkında işlenmesi hâlinde, nitelikli hali oluşmaktadır.
+Katılan şirketin nakliyesini üstlendiği dolum tesislerinden JP8 yakıtı yükleyen ve tartım yapıldıktan sonra aracı mühürlenen sanığın araçla Habur'a ulaştığında, gümrük memurları tarafından araçta yapılan incelemede 330 kg JP8 yükünün eksik olduğunun tespit edildiği, sanığın bu miktar JP8 yükünü mal edindiğinin iddia edildiği somut olayda; katılan şirketten aynı gün yüklenen diğer araçlarından sadece üç tanesinde yük eksikliğinin tespit edilmiş olması karşısında hizmet nedeni ile güveni kötüye kullanma suçunun oluşuğuna yönelik kabulde bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın yerinde görülmeyen diğer temyiz itirazlarının reddine,ancak;
+5275 sayılı Kanun'un 106/3. maddesinde “Hükümlü, tebliğ olunan ödeme emri üzerine belli süre içinde adlî para cezasını ödemezse, Cumhuriyet savcısının kararı ile ödenmeyen kısma karşılık gelen gün miktarınca hapsedilir.” denmesine rağmen, infazı kısıtlar şekilde hükümlünün iki saat çalışması karşılığı bir gün olmak üzere kamuya yararlı bir işte çalıştırılmasına karar verileceği hususunun ihtar edilmesi,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görüldüğünden hükmün 5320 sayılı Kanunun 8/1.maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321.maddesi gereğince BOZULMASINA, ancak yeniden duruşma yapılmasını gerektirmeyen bu hususun aynı kanunun 322.maddesi uyarınca düzeltilmesi mümkün bulunduğundan, hüküm fıkrasından 5275 sayılı Ceza ve Güvenlik Tedbirlerinin İnfazı hakkındaki kanunun 6545 sayılı yasa ile değişik 106/3.maddesi uyarınca Cumhuriyet savcısının kararı ile ödenmeyen kısma karşılık gelen gün miktarı hapis cezasına cümlesinden sonra gelmek üzere “çevrilerek” kelimesi çıkartılıp yerine “çevrileceğinin” ibaresinin eklenmesi, “hükümlünün iki saat çalışması karşılığı bir gün olmak üzere kamuya yararlı bir işte çalıştırılmasına karar verileceği hususunun sanığa” ibaresinin tamamen çıkartılması suretiyle sair yönleri usul ve yasaya uygun olan hükmün DÜZELTİLEREK ONANMASINA, 08.10.2015 tarihinde oybirliğiyle karar verildi.
