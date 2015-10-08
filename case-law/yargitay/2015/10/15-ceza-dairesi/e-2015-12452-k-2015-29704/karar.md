@@ -1,0 +1,10 @@
+15. Ceza Dairesi 2015/12452 E. , 2015/29704 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Nitelikli mala zarar verme
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+Mala zarar verme suçu başkasının mülkiyetinde bulunan taşınır veya taşınmaz malın kısmen veya tamamen yıkılması, tahrip edilmesi, yok edilmesi, bozulması kullanılamaz hâle getirilmesi veya kirletilmesiyle oluşur. Bu bakımdan, söz konusu suç, seçimlik hareketli bir suçtur. Yıkma, yalnızca taşınmazlar için söz konusudur. Taşınmazın önceki kullanış biçimine uygun olarak bir daha kullanılamaz duruma getirilmesini ifade eder. Yok etme, suça konu şeyin maddî varlığını ortadan kaldırmaktır. Bozma, suça konu şeyin, amacına uygun olarak kullanılması olanağını ortadan kaldırmaktır. Kirletme, başkasının binasının duvarına yazı yazmak, resim yapmak, afiş ve ilân yapıştırmak şeklinde gerçekleştirilmektedir.
+Somut olayda; Sanığın, alkollü olduğu halde kendisinin de ikamet ettiği apartman önünde, çevreyi rahatsız eder biçimde davranışlar sergilediği ihbarı üzerine olay yerine intikal eden görevli polislerin uyarılarını dikkate almadan benzer olumsuz davranışlarını devam ettirmesi nedeniyle, polis merkezine götürülmek üzere 48 A 8566 plakalı ekip otosunun "nezaret" denilen arka kısmına alınmasını müteakip; tekme atarak 22/09/2010 tarihli tutanakla tespit edildiği şekliyle "...sol ön kapı kolunun 3cm üzerinde kaportanın içe doğru göçmesine..." neden olması eyleminin, Dairemizin 23/10/2014 tarih ve 2013/26406 E, 2014/17114 K sayılı "bozma ilamına" uyularak, "nitelikli (kamu malına) mala zarar verme" suçunu oluşturduğunu takdir eden mahkemenin kabul ve uygulamasında bir isabetsizlik görülmemiştir.
+Bozmaya uyularak yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre sanığın yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA, 08/10/2015 tarihinde oybirliğiyle karar verildi.
