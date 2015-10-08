@@ -1,0 +1,6 @@
+19. Hukuk Dairesi 2015/9239 E. , 2015/12352 K.
+
+"İçtihat Metni"Davacılar 1-... 2-... vek.Av.... davalı ... vek.Av.... arasında görülen dava hakkında .... Asliye Hukuk Mahkemesinden verilen 15/01/2014 gün ve 2013/430-2014/18 E.K. Sayılı hükmün bozulmasına ilişkin Dairemizin 16.02.2015 gün ve 2014/15064-2015/1973 E.K. sayılı ilamına karşı davalı vekili tarafından süresi içinde karar düzeltme yoluna başvurulmuş olmakla dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Yerel mahkemece verilen davanın reddine dair hüküm davacılar vekilince temyiz edilmiş davalı vekili ise temyize cevap dilekçesinde temyiz incelemesinin duruşmalı olarak yapılmasını istemiş ise de maddi hata sonucu Dairemizce temyiz incelemesi duruşmasız yapılarak 16.02.2015 gün, 2014/15064 E, 2015/1973 K. sayılı ilamla yerel mahkeme kararı bozulmuştur. Davalı vekili, bu hususu karar düzeltme itirazı olarak ileri sürmüş olup bu istemin kabulü gerekmiştir.
+SONUÇ : Yukarıda açıklanan nedenlerle Dairemizin 16.02.2015 tarih, 2014/15064 E, 2015/1973 K. sayılı bozma kararının kaldırılarak temyiz isteminin duruşmalı olarak incelenmesine ve gerekli işlemlerin yapılmasına, peşin harcın istek halinde iadesine, 08.10.2015 gününde oybirliğiyle karar verildi.
