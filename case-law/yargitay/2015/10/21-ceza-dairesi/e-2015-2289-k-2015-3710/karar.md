@@ -1,0 +1,10 @@
+21. Ceza Dairesi 2015/2289 E. , 2015/3710 K.
+
+"İçtihat Metni"Tebliğname No : 11 - 2011/333954
+MAHKEMESİ : Kahramanmaraş 3. Asliye Ceza Mahkemesi
+TARİHİ : 10/12/2010
+NUMARASI : 2010/155 (E) ve 2010/1050 (K)
+SUÇ : Resmi belgede sahtecilik
+
+5434 Sayılı T.C. Emekli Sandığı Kanununun 3284 sayılı kanun ile değişik 123. maddesine istinaden 11.09.1990/20632 tarih ve sayılı Resmi Gazete'de yayımlanan T.C. Emekli Sandığı Yoklama Yönetmeliğinin 12. maddesine göre Emekli Sandığınca bağlanan aylıkların, aylık sahiplerinin nüfus kayıt örneği ve emeklilik sicil numarası belirtilmek suretiyle aylık sahibinin kayıtlı olduğu Nüfus Müdürlüğüne bildirilmesi, yapılan bildirimin Nüfus Müdürlüğünce aylık sahibinin nüfus kütüğüne kaydedilmesi, anılan yönetmeliğin 13. maddesine göre ise Emekli Sandığınca aylık bağlanmış olanların durumlarında aylıkların kesilmesini gerektiren ölüm, evlenme gibi değişikliklerin meydana gelmesi halinde nüfus Müdürlüğünün T.C. Emekli Sandığı'na bildirimde bulunması gerektiğinin belirtilmiş olması karşısında, Emekli Sandığınca N.. Y... bağlanan aylıkların ilgili nüfus Müdürlüğüne bildirilip bildirilmediği, nüfus müdürlüğünce ilgiliye aylık bağlandığının nüfus kütüğüne kaydedilip edilmediği, edilmiş ise kayıt tarihi, ilgilinin ölümünün nüfusa bildirilip bildirilmediği, bildirilmiş ise nüfus müdürlüğünce Emekli Sandığına bildirilip bildirilmediği ilgili kurumlardan sorularak, Emekli Sandığından maaş alanlarla ilgili aylıklarının kesilmesini gerektiren bir durumun bulunup bulunmadığı hususunda mutad araştırma yapılıp yapılmadığı da araştırılıp, mutad araştırma yapıldığının belirlenmesi halinde, yüklenen sahtecilik suçunun unsurları itibariyle oluşmayacağı gözetilerek karar verilmesi gerekirken eksik inceleme ile yazılı şekilde hüküm kurulması,
+Yasaya aykırı, sanık R.. Y.. müdafii ile sanık E.. T..'nun temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükümlerin bu sebepten 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca isteme aykırı olarak BOZULMASINA, 08.10.2015 gününde oybirliğiyle karar verildi.
