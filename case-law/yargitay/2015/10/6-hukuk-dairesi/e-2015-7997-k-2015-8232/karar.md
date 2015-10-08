@@ -1,0 +1,8 @@
+6. Hukuk Dairesi 2015/7997 E. , 2015/8232 K.
+
+"İçtihat Metni"MAHKEMESİ : Bakırköy 4. Sulh Hukuk Mahkemesi
+TARİHİ : 21/11/2013
+NUMARASI : 2012/1144-2013/927
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı tahliye davasına dair karar Dairemizin 29.05.2014 gün ve 2014/3059-7032 sayılı ilamı ile onanmasına karar verilmesi üzerine bu defa davalı tarafından yasal süresinde karar düzeltme isteminde bulunulmuş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Dairemizin 11.06.2015 tarihli ve 2015/2589-5829 sayılı geri çevirme kararı ile Büyükçekmece 9. Noterliğinin 22.08.2012 tarihli ve 9115 yevmiyeli ihtarnamesinin muhattabı N.. A.. olan sureti hakkında araştırma yapılarak davalı N.. A..' a gönderilen ihtarname ve ihtarnamenin tebliğ şerhinin ilgili merciden temin edilmesi, yine dava dilekçesi ekinde davalıya iadeli taahütlü olarak gönderilen ihtar tebliğinin varsa ilgili merciden temin edilmesi istenmiştir. Mahkemece ilgili noterlik ile yazışma yapılmış ve cevabi yazı dosyaya eklenmiş ise de dava dilekçesi ekinde davalıya iadeli taahütlü olarak gönderildiği beyan edilen ihtar yönünden geri çevirme kararının gereği yapılmamıştır. Mahkemece dava dilekçesi ekinde davalıya iadeli taahütlü olarak gönderildiği beyan edilen 22.08.2012 tanzim tarihli ihtarnamenin tebliğine dair tebligat belgesinin ilgili merciiden temini ile dosyaya eklenmesi, Geri çevirme kararının gereğinin Mahkemece titizlikle yerine getirilmesi ve evraka eklenmesi ondan sonra temyiz incelemesi yapılmak üzere dosyanın mahalline GERİ ÇEVRİLMESİNE 08.10.2015 tarihinde oybirliğiyle karar verildi.
