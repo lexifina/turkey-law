@@ -1,0 +1,7 @@
+8. Hukuk Dairesi 2015/12596 E. , 2015/17773 K.
+
+"İçtihat Metni"MAHKEMESİ : Araban Asliye Hukuk Mahkemesi
+TARİHİ : 24/06/2009
+NUMARASI : 2003/71-2009/153
+
+Dairemizin önceki geri çevirme yazısında; davalılar S.. T.., S.. K.., V.. T.., M.. Ç.., S.. T.., Z.. T.., E.. T.., M.. E.., Ş.. N.. E.., A.. T.. E.., C.. K.. E.. ve M.. E..'a hükmün ve müdahil davacıların temyiz dilekçesinin tebliğ edilmiş ise davetiye parçalarının bulunduğu yerden getirtilmesi, hiç tebliğ edilmemiş ise 7201 sayılı Tebligat Kanunu hükümlerine göre tebliğinin sağlanması ve temyiz sürelerinin beklenilmesi, dava konusu 134 ada 8 parsel sayılı taşınmaza kadastro sırasında uygulanan vergi kaydının bulunduğu yerden getirtilmesi, 134 ada 6 parsel sayılı taşınmaza kadastro sırasında revizyon gören 29.09.1947 tarih ve 61 sıra numaralı tapunun geldisi olan T. Sani/1329 tarih ve 83 sayılı tapu kaydının ilk tesisinden itibaren tüm tedavülleri ile dayanak belgelerinin bulunduğu yerden getirtilmesi dosya arasına konulması istenilmişti. Ne var ki mahkemece belirtilen eksiklikler ikmal edilmeden dosya Dairemize geri çevrilmiştir. Bu defa 3. bir yazışmaya meydan verilmemesi bakımından bizzat mahkeme hakimi gözetim ve denetiminde yukarıda belirtilen eksik hususların eksiksiz olarak yerine getirilmesi, belgelerin dosyaya eklenmesi ondan sonra temyiz incelemesi yapılmak üzere dosyanın Yerel Mahkeme'ye GERİ ÇEVRİLMESİNE, 08.10.2015 tarihinde oybirliğiyle karar verildi.
