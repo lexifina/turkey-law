@@ -1,0 +1,14 @@
+23. Hukuk Dairesi 2014/8769 E. , 2015/6423 K.
+
+"İçtihat Metni"MAHKEMESİ : Bolu 2. Asliye Hukuk Mahkemesi
+TARİHİ : 01/11/2013
+NUMARASI : 2012/286-2013/348
+
+Taraflar arasında görülen tapu iptali ve tescil davası sonucunda verilen hükmün bozulmasına ilişkin Dairemizin 14.07.2014 gün ve 2128 Esas, 5184 Karar sayılı ilamının karar düzeltme yoluyla incelenmesi davacı vekili tarafından istenilmekle, dosya incelendi, gereği görüşüldü.
+Davacı vekili, müvekkili ile davalılardan .... İnş. Mühendislik Turizm San. ve Tic. Ltd. Şti. arasında 06.12.2006 tarihinde, müvekkiline ait 1109/1100 adalarda bulunan toplam 17 parsel taşınmaz üzerinde inşaat yapılması konusunda arsa payı karşılığı inşaat sözleşmesi düzenlendiğini, parsellerin tevhit ifraz sonucu 1109 ada 14,100 ada 15 ve 1110 ada 11 parsellere revizyon gördüğünü, sözleşme uyarınca müvekkiline 21 daire verileceğini, müvekkilinin muvafakati ile davalı yüklenici ile diğer davalı kooperatif arasında 07.12.2007 tarihinde düzenlenen devir sözleşmesi ile kooperatifin inşaat yapımını üstlendiğini, inşaatın tamamlanmaması nedeniyle 26.02.2009 tarihinde yapılan sözleşme uyarınca 21 adet dairenin teslimi gerekirken teslim edilmediğini ileri sürerek, sözleşme konusu tapuların iptali ile müvekkili adına tesciline, olmadığı takdirde sözleşme gereği verilmesi gereken 21 adet daire bedeli karşılığı şimdilik 100.000,00 TL nin tahsiline, teslim edilmeyen daireler nedeniyle Eylül 2009 tarihinden itibaren gecikme tazminatının hesaplanarak tahsiline, olmadığı takdirde sebepsiz zenginleşme hükümlerine göre uğradığı zarar karşılığı şimdilik 100.000,00 TL'nin tahsiline karar verilmesini talep ve dava etmiştir.
+Davalı .... İnş. Ltd. vekili, davanın reddini istemiştir.
+Davalı kooperatif vekili, davanın reddini istemiştir.
+Mahkemece, uyulmasına karar verilen bozma ilamı ve dosya kapsamına göre; taraflar arasındaki arsa payı karşılığı inşaat sözleşmesindeki edimlerin yüklenicilerce yerine getirilmemesi nedeniyle tescil ve tazminat istendiği, arsa sahibine ait dairelerin inşaasına başlanmadığı, ilk karar sonrası davacı ile davalı şirket arasında düzenlenen protokol gereklerinin kısmen yerine getirildiği gerekçesiyle 770.213,52 TL tazminatın davalılardan tahsiline, gecikme tazminatına yönelik fazla istemin reddine dair verilen karar, davacı ve davalı kooperatif vekillerinin temyizi üzerine Dairemiz'in 14.07.2014 tarih, 2128 esas ve 5184 karar sayılı ilamı ile bozulmuştur.
+Bu kez, davacı vekili karar düzeltme isteminde bulunmuştur.
+Yargıtay ilamında belirtilen gerektirici sebeplere göre, HUMK'nın 440. maddesinde sayılan hallerden hiçbirisine uymayan karar düzeltme isteminin reddi gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, davacı vekilinin karar düzeltme isteminin REDDİNE, 5,20 TL harç ve takdiren 248,00 TL para cezasının karar düzeltme isteyenden alınarak Hazine'ye gelir kaydedilmesine, 09.10.2015 tarihinde oybirliğiyle karar verildi.
