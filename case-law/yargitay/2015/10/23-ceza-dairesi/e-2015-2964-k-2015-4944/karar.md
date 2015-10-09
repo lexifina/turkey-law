@@ -1,0 +1,17 @@
+23. Ceza Dairesi 2015/2964 E. , 2015/4944 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Nitelikli dolandırıcılık, resmi belgede sahtecilik
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+Sanığın, şirket devri karşılığı vermiş olduğu 20/12/2008 tarih ve 3.800 TL tutarlı çekin tamamen sahte olarak üretildiği, sanığın bu şekilde resmi belgede sahtecilik ve nitelikli dolandırıcılık suçlarını işlediği iddia edilen olayda;
+1-Sanık hakkında resmi belgede sahtecilik suçundan verilen mahkumiyet hükmüne yönelik temyiz incelemesinde ;
+Sanığın savunması, katılan beyanı ve alınan bilirkişi raporu ile çekin tamamen sahte olarak oluşturulduğu, bu haliyle iğfal kabiliyetine haiz olduğunun tespit edildiği, sanığın çekteki imzasını kabulü, tanıkların aşamalardaki beyanları, banka yazısı ve tüm dosya kapsamından sanığın sahte olarak üretilmiş çeki ciro ederek kullandığı anlaşıldığından resmi belgede sahtecilik suçunun oluştuğuna yönelik kabulde bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafinin yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA,
+2- Sanık hakkında nitelikli dolandırıcılık suçundan verilen mahkumiyet hükmüne yönelik temyiz incelemesinde;
+Sanığın savunması, katılan beyanı ve alınan bilirkişi raporu ile çekin tamamen sahte olarak oluşturulduğu, bu haliyle iğfal kabiliyetine haiz olduğunun tespit edildiği, sanığın çekteki imzasını kabulü, tanıkların aşamalardaki beyanları, banka yazısı ve tüm dosya kapsamından sanığın sahte çeki kullanmak suretiyle menfaat temin ettiği anlaşıldığından nitelikli dolandırıcılık suçunun oluştuğuna yönelik kabulde bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafinin yerinde görülmeyen temyiz itirazlarının reddine, ancak ;
+1-5237 sayılı TCK'nın 158. maddesinin 1. fıkrasının (e), (f), (j) ve (k) bentlerinde belirtilen nitelikli hallerde suçtan elde edilen haksız menfaati belli ise; TCK'nın 52. madde hükmü de gözetilmek sureti ile haksız menfaatin iki katından az olmayacak şekilde temel adli para cezası aynı Kanun'un 61. maddesi uyarınca gün olarak belirlenerek artırım ve indirimler gün üzerinden yapıldıktan sonra, ortaya çıkacak sonuç gün sayısı ile bir gün karşılığı 52/2. madde hükmü gereğince 20-100 TL arasında takdir edilecek miktarın çarpılması neticesinde sonuç adli para cezasının 380 gün karşılığı 7.600 TL olarak belirlenmesi gerekirken doğrudan elde edilen haksız menfaatin iki katı esas alınması,
+2-Sanığın tekerrüre esas alınan ilamının, 3167 sayılı Kanun'un 13/1. maddesinde öngörülen karşılıksız çek keşide etme suçundan verilen mahkûmiyet hükmüne ilişkin olması ve 5941 sayılı Kanun'un 03.02.2012 tarih ve 6273 sayılı Kanun ile değişik 5. maddesinde öngörülen yaptırımın idari para cezasına dönüşmesi karşısında, sanık hakkında TCK'nın 58. maddesindeki tekerrür hükümlerinin uygulanamayacağının gözetilmemesi,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, 09.10.2015 tarihinde oybirliği ile karar verildi.
