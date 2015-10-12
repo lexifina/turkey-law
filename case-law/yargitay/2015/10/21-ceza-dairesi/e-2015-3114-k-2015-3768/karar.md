@@ -1,0 +1,10 @@
+21. Ceza Dairesi 2015/3114 E. , 2015/3768 K.
+
+"İçtihat Metni"Tebliğname No : 11 - 2012/27739
+MAHKEMESİ : İzmir 4. Asliye Ceza Mahkemesi
+TARİHİ : 02/11/2011
+NUMARASI : 2010/632 (E) ve 2011/1356 (K)
+SUÇ : Resmi belgede sahtecilik
+
+Sanık tarafından müştekiye verilen çekin sahte olduğunun anlaşılması ve sanığın sahte çeki kullanmak suretiyle resmi belgede sahtecilik suçunu işlediğinin iddia olunması; sanığın, keşideci olarak görünen ....... Desan Saç Nakliye Damper San. Ve Tic. Ltd. Şti ile ilk ciranta ....... saç Profil Ltd. Şti. nin ortağı olduğunu, bu nedenle çekin arkasını kendisine ciro ettirdiklerini, mali kriz nedeniyle her iki firmaya hisse devri yoluyla Yusuf Karınca'yı ortak olarak aldıklarını, resmiyette M.. O.. ve O.. S.. yetkili olarak görünseler de asıl idarenin Y.. K... olduğunu ve söz konusu çekin onun tarafından düzenlenip onun bilgisi dahilinde kendisi tarafından ciro edildiğini savunması ve dosyada mevcut bilirkişi raporunda suça konu çek yaprağının orjinal çek yapraklarından farklı olduğunun tespit edilmesi karşısında; gerçeğin kuşkuya yer vermeyecek şekilde belirlenmesi bakımından; sanığın anılan şirketlerdeki ortaklık durumunun tespiti ile suç tarihinde çek düzenleme yetkisinin bulunup bulunmadığı hakkında kapsamlıca araştırma yapılıp ilgili belgelerin onaylı örneklerinin dosya arasına alınması, söz konusu şirket temsilcilerinin ve sanığın savunmasında adı geçen Y.. K... tanık sıfatıyla dinlenmeleri, suça konu çekteki durumlarının ve olay hakkında bilgi ve görgülerinin tespiti, yazı ve imza örneklerinin alınarak bilirkişi incelemesi yaptırılmasından sonra gerekirse sanık ile yüzleştirildikten sonra toplanan tüm delillerin birlikte değerlendirilerek sonucuna göre sanığın hukuki durumunun takdir ve tayini gerekirken eksik inceleme ile yazılı şekilde hüküm tesisi
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan sair yönler incelenmeksizin hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 12.10.2015 gününde oybirliği ile karar verildi.
