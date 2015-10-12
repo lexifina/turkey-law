@@ -1,0 +1,9 @@
+2. Ceza Dairesi 2015/14270 E. , 2015/17814 K.
+
+"İçtihat Metni"MAHKEMESİ : Asliye Ceza Mahkemesi
+SUÇ : Karşılıksız yararlanma
+
+Dosya incelenerek gereği düşünüldü;
+Dosya içeriğine göre diğer temyiz itirazları yerinde görülmemiştir. Ancak;
+Sanığın konutunda idareye kayıtsız sayaçtan kaçak elektrik kullandığının iddia edildiği olayda, kuruma kaydı bulunmayan sayacın kullanıcı tarafından istenildiği zaman değiştirilmesinin mümkün olduğu da dikkate alınarak, tüketim miktarının belirlenmesini engelleyecek şekilde sayaca müdahale edip etmediğinin tespiti açısından; sanığın tutanağa konu evde ne zamandan beri ikamet ettiği konusunda kolluk araştırması yaptırılarak kaçak elektrik kullanım süresi tespit edildikten ve suça konu sayacın ne zaman taktırıldığı araştırıldıktan sonra, mahallinde keşif yapılmak suretiyle bilirkişi aracılığıyla evde tespit edilecek tüketim miktarı ile sayaçtaki tüketim miktarının, sayacın takıldığı tarihe göre karşılaştırılması yapılarak, sayaca herhangi bir müdahalenin bulunup bulunmadığı ve kurulu güce göre bilirkişi tarafından hesaplanacak abonesiz dönemde normal kullanıma göre tüketebileceği ortalama elektrik miktarının kayıtsız sayaçtan geçirilen tüketim miktarıyla uyumlu olup olmadığına dair rapor alınıp, sanığın karşılıksız yararlanma kastıyla hareket edip etmediği belirlenerek, suçun sabit olduğunun tespiti halinde ise bilirkişi tarafından hesaplanacak kaçak kullanım bedelini ödemesi halinde hakkında 6352 sayılı Kanun'un geçici 2. maddesinin 2. fıkrası uyarınca ceza verilmesine yer olmadığına karar verileceği ihtarında bulunulup, ödemesi için makul bir süre de verilerek sonucuna göre, hukuki durumunun tayin ve tespiti gerekirken eksik araştırma ve inceleme sonucu, yazılı şekilde beraatine karar verilmesi,
+Bozmayı gerektirmiş, katılan vekilinin temyiz itirazları bu bakımdan yerinde görülmüş olduğundan hükmün açıklanan nedenlerle istem gibi BOZULMASINA, 12/10/2015 gününde oybirliğiyle karar verildi.
