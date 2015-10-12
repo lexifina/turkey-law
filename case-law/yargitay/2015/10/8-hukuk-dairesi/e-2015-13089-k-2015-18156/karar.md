@@ -1,0 +1,17 @@
+8. Hukuk Dairesi 2015/13089 E. , 2015/18156 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+DAVA TÜRÜ : Tapu İptali
+
+... ile ... aralarındaki Tapu İptali davasının kabulüne dair ... 1. Asliye Hukuk Mahkemesi'nden verilen 30.03.2015 gün ve 533/148 sayılı hükmün Yargıtay'ca incelenmesi davalı vekili tarafından süresinde istenilmiş olmakla; dosya incelendi, gereği düşünüldü:
+
+... A R A R
+
+Davacı ... vekili, tapuda davalı adına kayıtlı 101 ada 440 parsel sayılı taşınmazın yaklaşık 49 m2'lik kısmının kıyı kenar çizgisi içinde kaldığını açıklayarak bu kısmın tapu kaydının iptaliyle kıyı olarak terkinine karar verilmesini istemiştir.
+Davalı vekili, idarece belirlenen kıyı kenar çizgisinin davalıya tebliğ edilmediğini belirterek davanın reddini savunmuştur.
+Mahkemece, davanın kabulüne ve dava konusu 101 ada 440 parsel sayılı taşınmazın teknik bilirkişi raporunda A harfiyle gösterilen 49 m2'lik kısmının kıyı kenar çizgisi içerisinde kaldığı gerekçesiyle bu kısmın tapu kaydının iptali ile tapudan terkinine karar verilmesi üzerine; hüküm, davalı vekili tarafından temyiz edilmiştir.
+Mahkemece, hükme esas alınan bilirkişi raporları hüküm kurmaya elverişli değildir. Söz konusu raporlar incelendiğinde; 1 tane jeoloji mühendisi bilirkişi tarafından düzenlenen raporda; gözleme dayalı değerlendirmeler yapılmış ve idarece belirlenen kıyı kenar çizgisinin bir kısmının hatalı olduğu, bu nedenle yeniden ölçüm yapılması gerektiği belirtilmiş; ancak buna rağmen idarece belirlenen kıyı kenar çizgisi teknik bilirkişi tarafından dava konusu taşınmaza uygulanmış ve buna göre hüküm kurulmuştur. Uzman bilirkişilerle usulüne uygun şekilde kıyı kenar çizgisi tespiti yapılmadan yazılı şekilde hüküm kurulması doğru olmamıştır.
+O halde mahkemece yapılacak iş; 3 jeolog ya da jeomorfolg, 1 harita mühendisi ve 1 ... mühendisinden oluşacak bilirkişi kuruluyla yeniden dava konusu taşınmazda keşif yapılması, taşınmazın farklı noktalarında gözlem çukurları açılarak bu çukurlardan alınan verilerin incelenmesi, açılan gözlem çukurlarının harita üzerinde işaretlenerek gösterilmesi ve topoğrafik memleket haritalarından da yararlanılarak kıyı kenar çizgisinin tespit edilmesi, keşfen tespit edilen kıyı kenar çizgisi ile Bakanlık tarafından onaylanan kıyı kenar çizgisinin fen bilirkişi tarafından kroki üzerinde gösterilmesi, her ikisinin çakışmaması halinde çelişkinin nedenlerinin bilimsel verilere dayalı olarak bilirkişiye açıklattırılması, ayrıca
+
+19.01.2011 tarihinde yürürlüğe giren 6099 sayılı Yasa'nın 16. maddesiyle 3402 sayılı Yasa'nın 36. maddesine bazı ilaveler getiren 36/A maddesi hükmüne göre kadastro işlemleri sebebiyle açılan davalar nedeniyle, yargılama giderlerinden ve avukatlık ücretinden davalı tarafın sorumlu tutulamayacağı hususunun da gözetilmesi, Mahkemece bu konudaki görüşünün ortaya konulması ve ondan sonra tüm deliller birlikte değerlendirilerek sonucuna göre bir karar verilmesinden ibarettir. Bu hususlar gözetilmeden eksik araştırma ve inceleme ile yazılı şekilde hüküm kurulması bozmayı gerektirmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle davalı vekilinin temyiz itirazları yerinde olduğundan kabulüyle, usul ve yasaya uygun bulunmayan hükmün 6100 sayılı HMK'nın Geçici 3.maddesi yollamasıyla 1086 sayılı HUMK'un 428. maddesi uyarınca BOZULMASINA, HUMK'un 440/1 maddeleri gereğince Yargıtay Daire ilamının tebliğinden itibaren ilama karşı 15 gün içinde karar düzeltme isteğinde bulunulabileceğine, 12.10.2015 tarihinde oybirliğiyle karar verildi.
