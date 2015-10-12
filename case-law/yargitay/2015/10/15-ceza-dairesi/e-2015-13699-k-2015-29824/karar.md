@@ -1,0 +1,22 @@
+15. Ceza Dairesi 2015/13699 E. , 2015/29824 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ : İstanbul 3. Ağır Ceza Mahkemesi
+
+SUÇ : Nitelikli dolandırıcılık, resmi belgede sahtecilik
+
+Dosya incelenerek gereği düşünüldü:
+Çeklerin arkasında bulunan ciro silsilesine göre, yetkili hamil konumunda bulunan Tekstil Bank'ın, katılan sıfatı bulunduğu anlaşıldığından, tebliğnamedeki düşünceye iştirak edilmeyerek yapılan incelemede;
+Dolandırıcılık suçunun oluşabilmesi için;
+Failin bir kimseyi, kandırabilecek nitelikte hileli davranışlarla hataya düşürüp, onun veya başkasının zararına, kendisine veya başkasına yarar sağlaması gerekmektedir. Hile nitelikli bir yalandır. Fail tarafından yapılan hileli davranış belli oranda ağır, yoğun ve ustaca olmalı, sergileniş açısından mağdurun inceleme olanağını ortadan kaldıracak nitelikte bir takım hareketler olmalıdır. Kullanılan hileli davranışlarla mağdur yanılgıya düşürülmeli ve bu yanıltma sonucu yalanlara inanan mağdur tarafından sanık veya bir başkasına haksız çıkar sağlanmalıdır. Hilenin kandırıcı nitelikte olup olmadığı olaysal olarak değerlendirilmeli, olayın özelliği, fiille olan ilişkisi, mağdurun durumu, kullanılmışsa gizlenen veya değiştirilen belgenin nitelikleri ayrı ayrı nazara alınmalıdır.
+Ticarî faaliyeti meslek olarak icra eden kişilerin, güvenilirliğini sağlamak amacıyla, bu suçun, tacir (kişisel olarak ticaretle uğraşan kimseler) veya şirket yöneticisi olan yada şirket adına hareket eden kişilerin ticarî faaliyetleri sırasında işlenmesi, TCK'nın 158/1-h bendinde nitelikli hâl kabul edilmiştir. Bu kavramlar Türk Ticaret Kanunu’nun ilgili hükümlerine göre belirlenecektir.
+Türk Ticaret Kanunu’nun 14. maddesinde, Tacir;
+"(1) Kişisel durumları ya da yaptığı işlerin niteliği nedeniyle yahut meslek ve görevleri dolayısıyla, kanundan veya bir yargı kararından doğan bir yasağa aykırı bir şekilde ya da başka bir kişinin veya resmî bir makamın iznine gerek olmasına rağmen izin veya onay almadan bir ticari işletmeyi işleten kişi de tacir sayılır. “denilmektedir.
+Ticaret şirketleri, aynı yasanın madde 124’de;
+(1) Ticaret şirketleri; kollektif, komandit, anonim, limited ve kooperatif şirketlerden ibarettir.
+(2) Bu Kanunda, kollektif ile komandit şirket şahıs; anonim, limited ve sermayesi paylara bölünmüş komandit şirket sermaye şirketi sayılır” şeklinde tanımlanmıştır.
+Kooperatif yöneticilerinin, kooperatifin faaliyeti kapsamında, dolandırıcılık suçunu işlemeleri de nitelikli hâl, kabul edilmiştir. Üye sayısı dolmasına rağmen, üyeliğe kabulün devamından bahsederek üye kayıt edilmiş gibi kişinin parasının alınması bu suç tipine örnek gösterilebilir. Kooperatif yöneticilerinin kimler olduğu 1163 sayılı Kooperatifler Kanunu’nun 55. ve devamı maddelerinde tanımlanmıştır. Madde 55 - Yönetim Kurulu, kanun ve ana sözleşme hükümleri içinde kooperatifin faaliyetini yöneten ve onu temsil eden icra organıdır. Yönetim Kurulu en az üç üyeden kurulur. Bunların ve yedeklerinin kooperatif ortağı olmaları şarttır. Yönetim Kurulu üyeliğine seçilen tüzel kişiler, temsilcilerinin isimlerini kooperatife bildirir.
+Bu suçun oluşabilmesi için, Tacir veya şirket yöneticisi olan ya da şirket adına hareket eden kişilerin dolandırıcılık suçunu ticari faaliyetleri sırasında işlemiş olmaları gerekir. Keza, kooperatif yöneticilerinin bu nitelikli halden cezalandırılabilmeleri için suçun kooperatifin faaliyeti kapsamında, işlenmesi gereklidir. Bu suçun faili tacir veya şirket yöneticisi ya da şirket adına hareket eden kişi ya da kooperatif yöneticisi olabilir.
+Sanığın suça konu çekleri başkalarına imzalatarak birlikte iş yaptıkları tanık S verdiği, onunda çekleri katılan Tekstil Bankası’na ciro ettiğinin iddia edildiği olayda; sanığın çeklerin kendisine ait olduğunu, suç tarihi itibariyle Sabri’nin gayri resmi ortağı olduğunu, çek fotokopilerindeki keşideci imzalarının kendisine ait olmadığını, bu imzaların şirketin diğer ortağı S ya da alım satım müdürü olan M ait olabileceğini savunması, tanık S katılan ile ticari ilişkilerinin olduğunu çeklerdeki 1. ciranta yerindeki Ekin Gıda üzerindeki imzaların kendisine ait olduğunu beyan ettiğinin anlaşılması karşısında; sanık hakkında her iki suçtan unsurları oluşmadığından beraatına yönelik kabulde bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, katılan vekilinin yerinde görülmeyen temyiz itirazlarının reddiyle, hükmün ONANMASINA, 12/10/2015 tarihinde oybirliği ile karar verildi.
