@@ -1,0 +1,11 @@
+15. Ceza Dairesi 2013/15147 E. , 2015/29769 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Dolandırıcılık, özel belgede sahtecilik
+HÜKÜM : Beraat
+
+Dosya incelenerek gereği düşünüldü;
+Dolandırıcılık suçunun oluşabilmesi için; Failin bir kimseyi, kandırabilecek nitelikte hileli davranışlarla hataya düşürüp, onun veya başkasının zararına, kendisine veya başkasına yarar sağlaması gerekmektedir. Hile nitelikli bir yalandır. Fail tarafından yapılan hileli davranış belli oranda ağır, yoğun ve ustaca olmalı,sergileniş açısından mağdurun inceleme olanağını ortadan kaldıracak nitelikte bir takım hareketler olmalıdır. Kullanılan hileli davranışlarla mağdur yanılgıya düşürülmeli ve bu yanıltma sonucu yalanlara inanan mağdur tarafından sanık veya bir başkasına haksız çıkar sağlanmalıdır. Hilenin kandırıcı nitelikte olup olmadığı olaysal olarak değerlendirilmeli, olayın özelliği, fiille olan ilişkisi, mağdurun durumu, kullanılmışsa gizlenen veya değiştirilen belgenin nitelikleri ayrı ayrı nazara alınmalıdır.
+Sanığın, ... A.Ş ile ilgisi bulunmamasına rağmen kendisini bu şirketin temsilcisi olarak tanıtarak, katılana ait evin tadilat işlerinin yapımı konusunda teklif formu verdiği, şirket kaşesi ile taahhütname ve tadilat sözleşmesi imzaladığı, katılan tarafından sözleşme gereği ödenmesi gereken para ödendiği halde tadilat işlemlerinin tamamlanmadığı, bu şekilde özel belgede sahtecilik ve dolandırıcılık suçunu işlediği iddia edilen olayda;
+Sanığın üzerine atılı dolandırıcılık suçunu, kendisini ... A.Ş isimli şirketin yetkilisi olarak göstermek suretiyle gerçekleştirdiği dikkate alınarak, eylemin suç tarihinde yürürlükte bulunan 5237 sayılı TCK'nın 158/1-h maddesinde belirtilen nitelikli dolandırıcılık suçunu oluşturup oluşturmayacağına ilişkin delillerin takdirinin üst dereceli Ağır Ceza Mahkemesine ait olduğu gözetilerek görevsizlik kararı verilmesi yerine, yargılamaya devamla yazılı şekilde hüküm kurulması,
+Bozmayı gerektirmiş, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, sair yönleri incelenmeyen hükümlerin, 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, 12/10/2015 tarihinde oybirliğiyle karar verildi.
