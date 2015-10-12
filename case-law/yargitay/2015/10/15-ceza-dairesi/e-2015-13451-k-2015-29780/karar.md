@@ -1,0 +1,10 @@
+15. Ceza Dairesi 2015/13451 E. , 2015/29780 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ : 28. Asliye Ceza Mahkemesi
+
+SUÇ : Mala zarar verme
+
+Dosya incelenerek gereği düşünüldü;
+Sanık hakkında mala zarar verme suçundan hükmolunan cezanın miktar ve türüne göre hükmün 21/07/2004 tarihinde yürürlüğe giren 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 5219 sayılı Kanunun 3-B maddesi ile değişik 1412 sayılı CMUK’nın 305/1. maddesi gereğince hüküm tarihine göre, temyizi mümkün olmadığından sanığın bu suçtan kurulan hükme yönelik temyiz isteğinin aynı kanunun 317. maddesi gereğince REDDİNE, 12/10/2015 tarihinde oybirliğiyle karar verildi.
