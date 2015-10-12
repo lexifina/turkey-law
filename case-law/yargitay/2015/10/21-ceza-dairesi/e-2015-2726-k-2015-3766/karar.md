@@ -1,0 +1,10 @@
+21. Ceza Dairesi 2015/2726 E. , 2015/3766 K.
+
+"İçtihat Metni"Tebliğname No : 11 - 2012/14153
+MAHKEMESİ : Zonguldak 2. Asliye Ceza Mahkemesi
+TARİHİ : 01/12/2011
+NUMARASI : 2011/34 (E) ve 2011/457 (K)
+SUÇ : Resmi belgede sahtecilik
+
+....... plaka sayılı aracına ait motorlu araç trafik belgesindeki muayene işleminin sahte olduğu iddia olunan sanığın, söz konusu muayene işlemini Ankara İlinde kimlik bilgilerini bilmediği trafik müşavirliği yapan birine yaptırdığını, belgenin sahte olduğunu bilmediğini savunmasına, 01/01/2010 tarihli trafik bilirkişisinin hazırladığı raporda muayene süresinin 08/06/2011 olduğu, 2006 model olan bir aracın ilk muayene süresinin 5 yıl olamayacağı, aracın cinsinin kamyonet olması sebebiyle 1 yıllık muayene yapılabileceği, araç üzerinde bulunan 20 adet haciz ve tedbirlerin kaldırılabilmesi için vekaletname verilmesi gerektiği ve 2010 haziran ayında araç üzerinde Zonguldak trafik tescil denetleme şube müdürlüğünce konulan 1/1/2010 tarihli trafikten men kaydının bulunduğu ve bu kaydın silinebilmesi için araç sahibi veya vekilinin olması gerektiği, Karaelmas Vergi Dairesi ile yapılan yazışma sonucu 31/12/2008 tarihi itibariyle muayene işlemlerinin özel muayene istasyonunca yapıldığının öğrenilmesi üzerine TÜVTÜRK firması ile görüşülmesi sonucu aracın Türkiye genelinde her hangi bir muayene kaydının bulunmadığı ve söz konusu araca ait trafik belgesinin ilk muayene geçerlilik süresi olan 08/06/2011 tarihli muayenesinin sahte olduğunun belirtilmesi karşısında; sanığın savunmasının hayatın olağan akışına uygun bulunmamasına ve motorlu araç trafik belgesinin muayenesinin sahte olduğunun sabit olmasına göre eyleminin, 5237 sayılı TCK.nun 204/1. madde ve fıkrası uyarınca mahkumiyeti gerektirdiği gözetilmeden soyut savunmaya itibarla yazılı şekilde beraat kararı verilmesi,
+Yasaya aykırı, Cumhuriyet savcısının temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, 12.10.2015 gününde oybirliğiyle karar verildi.
