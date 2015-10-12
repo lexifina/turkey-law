@@ -1,0 +1,14 @@
+11. Ceza Dairesi 2013/19571 E. , 2015/29431 K.
+
+"İçtihat Metni"Tebliğname No : 11 - 2012/127915
+MAHKEMESİ : Ankara 19. Asliye Ceza Mahkemesi
+TARİHİ : 27/02/2012
+NUMARASI : 2011/1013 (E) ve 2012/299 (K)
+SUÇ : Özel belgede sahtecilik
+
+TCK'nun 51/1. maddesi uyarınca erteleme hükmünün sadece hapis cezaları hakkında uygulanabileceği gözetilmeden, yazılı şekilde adli para cezasından ibaret mahkumiyet hükmünün ertelenmesi aleyhe temyiz bulunmadığından bozma nedeni yapılmamıştır.
+1- Suç tarihi itibariyle cep telefonu bayii işleten sanığın, şikayetçi adına sahte abonelik sözleşmesiyle bir adet GSM hattı çıkarttığının iddia olunduğu olayda, gerçeğin kuşkuya yer vermeyecek biçimde saptanabilmesi bakımından; sanıktan alınacak imza ve yazı ile şikayetçiden alınacak yazı örnekleri ile birlikte suça konu abonelik sözleşmesindeki imza ve yazıların da aidiyeti konusunda bilirkişi incelemesi yaptırılması ve temyiz dilekçesinde belirtilen tanık N.. A..' ın dinlenmesinden sonra, toplanan deliller bir bütün halinde değerlendirilip sanığın hukuki durumunun belirlenmesi gerektiği gözetilmeden eksik incelemeyle yazılı şekilde hüküm kurulması,
+2- Kabule göre de;
+a- Hükümden sonra 19.02.2014 tarih ve 28918 sayılı Resmi Gazete’de yayımlanarak aynı gün yürürlüğe giren 6518 sayılı Kanunun 104 ve 105. maddeleri ile değişik 5809 sayılı Elektronik Haberleşme Kanunu'nun 63. maddesinin 10. fıkrası ile yaptırıma bağlanan 56. maddesinin 4. fıkrasındaki "Kişinin bilgisi ve rızası dışında işletmeci veya adına iş yapan temsilcisi tarafından abonelik tesisi, işlemi veya elektronik kimlik bilgisini haiz cihazların kayıt işlemi yapılamaz ve yaptırılamaz, bu amaçla gerçeğe aykırı evrak düzenlenemez, evrakta değişiklik yapılamaz ve bunlar kullanılamaz" ve 5. fıkrasındaki "Gerçeğe aykırı evrak düzenlemek veya değiştirmek suretiyle kişinin bilgi ve rızası dışında tesis edilmiş olan abonelikler kullanılamaz" hükmü karşısında; özel hüküm niteliğinde bulunan 5809 sayılı Elektronik Haberleşme Kanunu'nun 56. maddesindeki düzenleme de gözetilerek, sanığın hukuki durumunun yeniden değerlendirilmesinde zorunluluk bulunmaması, bozmayı gerektirmiş,
+b- Hakkında takdiri indirim uygulanıp cezasıda suç işlemeyeceği kanaatiyle ertelenen sanık hakkında, hüküm tarihinde yürürlükte bulunan ve 08.02.2008 günlü 26781 sayılı Resmi Gazete’de yayımlanarak aynı gün yürürlüğe giren 5728 sayılı Yasanın 562. maddesiyle değişik 5271 sayılı CMK'nun 231. maddesi gereğince “hükmün açıklanmasının geri bırakılması”na karar verilip verilmeyeceğinin karar yerinde tartışılmaması,
+Yasaya aykırı, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nun 321. maddesi uyarınca BOZULMASINA, 12.10.2015 gününde oybirliğiyle karar verildi.
