@@ -1,0 +1,16 @@
+10. Hukuk Dairesi 2014/11124 E. , 2015/16455 K.
+
+"İçtihat Metni"Mahkemesi : Isparta İş Mahkemesi
+Tarihi : 03.02.2014
+No : 2012/101-2014/51
+
+Dava, iş kazasında sürekli işgöremezlik durumuna giren sigortalıya bağlanan gelir ile yapılan ödemelerin, 5510 sayılı Kanunun 21. ve 76. maddelerince rücûan tazmini istemine ilişkindir.
+Mahkemece, ilâmında belirtildiği şekilde, davanın ve birleşen davanın kabullerine karar vermiştir.
+Hükmün, davalı vekili tarafından temyiz edilmesi üzerine temyiz isteklerinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi tarafından düzenlenen raporla dosyadaki kâğıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+Kazalanan ve sürekli işgöremezlik durumuna giren sigortalı yönünden bildirilen ilk peşin değerli gelir dikkate alınarak hüküm kurulmuşsa da, bildirilen meblağın 5510 sayılı Kanunun 54. maddesinde belirlenen ilkelere uygun bulunmadığı anlaşılmıştır. 506 sayılı Yasa'nın 92. maddesinde olduğu gibi, 5510 sayılı Kanunun 54. maddesinde de, "Bu Kanuna göre bağlanacak aylık ve gelirlerin birleşmesi durumunda; ...c) Malûllük, yaşlılık, ölüm sigortaları ve vazife malûllüğü ile iş kazası ve meslek hastalığı sigortasından hak kazanılan aylık ve gelirler birleşirse, sigortalıya veya hak sahibine bu aylık veya gelirlerden yüksek olanın tamamı, az olanın yarısı, eşitliği halinde ise iş kazası ve meslek hastalığından bağlanan gelirin tümü, malûllük, vazife malûllüğü veya yaşlılık aylığının yarısı bağlanır..."hükmü yer almaktadır.
+Kurumun, sigortalıya bağladığı ilk peşin sermaye değerli gelirden fazlasını isteme hakkı bulunmadığı gibi; bağlanan gelirin kesildiği veya kesilmesi gereğinin, yargılama sürecinde ortaya çıktığı durumlarda; Kurumun ödemediği veya ödemeyecek olduğu gelir kesimini rücuan isteyemeyeceği yönü de, tazmine yönelik davada gözetilmesi gereken genel ilkeler arasında bulunmaktadır.
+Dava konusu edilen gelirlerin, 5510 sayılı Yasa’nın 54. maddesi uyarınca indirildiğinin anlaşılması halinde; davalının tazminle sorumlu olduğu ilk peşin sermaye değerli gelir miktarının; gelirin başladığı tarih itibariyle 5510 sayılı Yasa’nın 54. maddesi uyarınca indirilmiş hâli üzerinden hesaplanan ilk peşin sermaye değerli gelir miktarına, indirme tarihine kadar yapılan fiili ödeme miktarının yarısının da eklenmesi suretiyle belirlenmelidir.
+Mahkemece; dava konusu edilen gelirlerin, 5510 sayılı Yasa’nın 54. maddesi uyarınca yarıya indirilmesi nedeniyle gelirin başlangıç tarihi itibariyle 5510 sayılı Yasa’nın 54. maddesi uygulaması gözetilerek belirlenmiş (yukarıda anlatılan şekilde hesaplanmış) miktarını gösterir ilk peşin sermaye değeri Kurum'dan sorulmalı, davalının tazminle sorumlu olduğu ilk peşin sermaye değerli gelir miktarı hiçbir kuşku ve duraksamaya yer bırakmayacak şekilde belirlenmeli ve hasıl olacak sonuca göre karar verilmelidir.
+Mahkemece, bu maddi ve hukuki olgular göz önünde tutulmaksızın eksik inceleme sonucu, yazılı şekilde hüküm kurulmuş olması, usul ve yasaya aykırı olup bozma nedenidir.
+O hâlde, davalı vekilinin bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ : Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA, temyiz harcının istem hâlinde davalıya iadesine, 12.10.2015 günü oybirliği ile karar verildi.
