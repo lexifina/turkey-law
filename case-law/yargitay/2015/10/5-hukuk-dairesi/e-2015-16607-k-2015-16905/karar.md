@@ -1,0 +1,18 @@
+5. Hukuk Dairesi 2015/16607 E. , 2015/16905 K.
+
+"İçtihat Metni"MAHKEMESİ : Diyarbakır 2. Asliye Hukuk Mahkemesi
+TARİHİ : 02/10/2012
+NUMARASI : 2011/290-2012/497
+
+Taraflar arasındaki 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın Hazine adına tescili davasının kabulüne dair verilen yukarıda tarih ve numaraları yazılı hükmün Yargıtayca incelenmesi taraf vekillerince verilen dilekçeler ile istenilmiş, davalılar vekili de temyiz dilekçesinde duruşma isteminde bulunmuş olmakla, duruşma için belirlenen 13.05.2014 günü temyiz eden davacı idare vekilinin yüzüne karşı; usulüne göre çağrı kağıdı gönderilmesine rağmen gelmediğinden temyiz eden davalılar vekilinin yokluğunda duruşmaya başlanarak davacı idare vekilinin sözlü açıklamaları dinlenip, verilen geri çevirme kararı üzerine gelen dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü.
+
+- K A R A R -
+Dava, 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın Hazine adına tescili istemine ilişkindir.
+Mahkemece davanın kabulüne karar verilmiş; hüküm, taraf vekillerince temyiz edilmiştir.
+Bilirkişi incelemesi yaptırılmıştır. Kamulaştırılan taşınmazın tarım arazisi niteliğinde kabulü ile olduğu gibi kullanılması halinde getireceği net geliri üzerinden bilimsel yolla değerinin tespit edilmesi yöntem olarak doğrudur. Ancak;
+1) ..... Gıda, Tarım ve Hayvancılık İlçe Müdürlüğü’nün resmi verilerine göre; değerlendirmede esas alınan pamuk, buğday ve silajlık mısırın değerlendirme tarihi itibari ile hasat zamanı ortalama kilogram satış fiyatları sırasıyla 1,60-TL., 0,60-TL. ve 0,18-TL. olarak bildirilmesine karşılık bu verilerden daha yüksek alınmak suretiyle bedel tespit edilmiştir. Sözü edilen verilere göre taşınmaz bedelinin tespiti için bilirkişi kurulundan ek rapor alınıp, sonucuna göre karar verilmesi gerektiğinin düşünülmemesi,
+2) Hükme esas alınan bilirkişi raporunda objektif değer artış nedeni olarak gösterilen taşınmazın köy merkezine, anayol veya köy yoluna, organize sanayi bölgesine ve mücavir alana yakınlığı dışındaki unsurların objektif değer artışı oranının belirlenmesinde dikkate alınamayacağı, aynı köyden gelen bazı dosyalarda mahkemece re’sen yukarıda sayılan unsurlar dikkate alarak objektif değer artış oranının % 26 olarak belirlediği ve bu oranın Dairemizce de uygun bulunduğu gözetilerek, belirlenecek metrekare birim fiyatına % 26 oranında objektif değer artışı uygulanması gerekirken, daha yüksek oranda alan rapora göre fazlaya hükmedilmesi,
+3) 6491 sayılı Türk Petrol Kanununun 10/2. maddesi gereğince kullanma hakkının davacı idareye ait olduğu belirtilerek mülkiyetinin Hazine adına tescil edilmesi gerektiği gözetilmeden davacı idare adına tesciline karar verilmesi,
+Doğru olmadığı gibi,
+4) 2942 sayılı Kamulaştırma Kanununun 10. maddesine 6459 sayılı Yasanın 6. maddesi ile eklenen hüküm uyarınca, dava dört ay içerisinde sonuçlandırılamadığından, Anayasa Mahkemesi’nin 19.12.2013 tarih ve 2013/817 başvuru numaralı 1. Bölüm kararı da göz önüne alınarak, kamulaştırma bedeline bu sürenin bitimi tarihinden, karar tarihine kadar geçen süre için yasal faiz yürütülmesi gerektiğinden,
+Hükmün taraf vekillerinin temyiz itirazları doğrultusunda yukarıda açıklanan nedenlerle HUMK’nun 428.maddesi gereğince BOZULMASINA, peşin alınan temyiz harçlarının istenildiğinde iadesine, temyiz eden davacı idare yararına yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi uyarınca takdir olunan 1.100,00-TL. vekalet ücretinin karşı tarafa yükletilmesine, 12/10/2015 gününde oybirliğiyle karar verildi.
