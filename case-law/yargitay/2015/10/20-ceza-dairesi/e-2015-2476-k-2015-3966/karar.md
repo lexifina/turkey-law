@@ -1,0 +1,6 @@
+20. Ceza Dairesi 2015/2476 E. , 2015/3966 K.
+
+"İçtihat Metni"Yüksek ... Bakanlığı'nın, kullanmak için uyuşturucu madde bulundurma suçundan sanık ... hakkında ... Sulh Ceza Mahkemesi'nce 22.03.2013 tarihinde 2010/459 esas ve 2010/578 karar sayı ile verilen mahkûmiyet hükmünün kanun yararına bozulmasına ilişkin talebi üzerine, Yargıtay Cumhuriyet Başsavcılığı'nın 12.12.2014 tarihli ihbar yazısı ekinde dosyanın Dairemize gönderildiği anlaşıldı.
+Dosya incelendi.
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ :
+2797 sayılı Yargıtay Kanunu'na 6572 sayılı Kanun'un 14. maddesi ile eklenen geçici 14. madde uyarınca oluşturulan Yargıtay Birinci Başkanlık Kurulu tarafından hazırlanarak 22.01.2015 tarih ve 29244 sayılı Resmi Gazete'de yayımlanarak yürürlüğe girip 03.02.2015 tarihi itibariyle uygulanmaya başlanan Yargıtay Birinci Başkanlık Kurulu'nun 19.01.2015 tarih ve 2015/8 sayılı iş bölümü kararının Yargıtay Ceza Daireleri İş Bölümü Ortak Hükümler II/A bölümünde yer alan "Ceza Daireleri yürürlük tarihinden önce kendisine gelip bozma veya başka nedenlerle Daire dışına gönderdiği işlerden kendisine geri gelenlere bakar" kuralı gereğince işin incelenmesi görevi daha önce incelenmeksizin iade kararı veren Yargıtay 10. Ceza Dairesi'ne ait olduğundan, Dairemizin GÖREVSİZLİĞİNE, dosyanın Yargıtay 10. Ceza Dairesi'ne gönderilmesine, 12.10.2015 tarihinde oybirliğiyle karar verildi.
