@@ -1,0 +1,6 @@
+11. Ceza Dairesi 2013/21221 E. , 2015/29458 K.
+RESMİ BELGEDE SAHTECİLİK
+SAHTECİLİĞİN OBJEKTİF OLARAK HERKESE KARŞI ALDATMA YETENEĞİNİN OLMASI GEREKMESİ
+
+"İçtihat Metni"Sahtecilik suçlarında yapılan sahteciliğin belli bazı kişilere karşı değil, objektif olarak herkese karşı aldatma yeteneğine sahip olması gerektiği cihetle; suç tarihinde sanığın havalimanında görevli memurlara ibraz ettiği pasaportun sahte olduğunun iddia olunması, Kriminal Laboratuvarının 28.08.2010 tarihli raporu ile vize pulun sahte olduğu ve yapılan sahteciliğin ilk nazarda ve kolaylıkla farkedilemeyecek nitelikte olduğundan aldatma kabiliyetini haiz olduğunun belirlenmesi, mahkemece yapılan gözlemde vize pulunun sahte olduğunun fark edilememesi, aslı dosya arasında bulunan suça konu pasaport üzerinde heyetimizce yapılan gözlemde, değişikliğin ilk bakışta dikkat çekmediği ve belgenin iğfal kabiliyetinin bulunduğunun tespit edilmesi karşısında, sanığın savunması alındıktan sonra hukuki durumunun takdir ve tayini gerekirken hatalı gerekçe ile yazılı şekilde beraat kararı verilmesi,
+Yasaya aykırı, Cumhuriyet savcısının temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı, 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nun 321. maddesi uyarınca istem gibi BOZULMASINA, 12.10.2015 gününde oybirliği ile karar verildi.
