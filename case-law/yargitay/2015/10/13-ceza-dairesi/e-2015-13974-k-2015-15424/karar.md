@@ -1,0 +1,9 @@
+13. Ceza Dairesi 2015/13974 E. , 2015/15424 K.
+
+"İçtihat Metni"
+Hırsızlık, konut dokunulmazlığını ihlal ve mala zarar verme suçlarından sanık hakkında yapılan duruşma sonunda; anılan suçlardan sanık hakkında verilen mahkumiyet kararına ilişkin ... Asliye Ceza Mahkemesince verilen 14.03.2013 tarih 2012/849-2013/190 sayılı hükmün sanık müdafii tarafından temyizi üzerine Dairemizin 26.05.2015 tarih ve 2014/23793-2015/9479 sayılı ilamı ile sanık hakkında kurulan hükümlerin onanmasına karar verildiği, bu karara karşı, Yargıtay Cumhuriyet Başsavcılığı’nın 30.09.2015 tarih ve KD-2015/283653 sayılı yazısı ile özetle, benzer dosyaların varlığı karşısında, özellikle sanık ...'nin beyanlarındaki çelişkiler ve ikrarları dikkate alınarak, tüm dava dosyaları getirtilip incelenerek dosyaların birleştirilmesi hususunun düşünülmemesi, bu mümkün olmadığı takdirde dosyalardan gerekli onaylı suretlerin alınarak, mevcut kanıtlara göre karar verilmesi gerekirken, yazılı şekilde eksik soruşturmayla hüküm kurulması yasaya aykırı bulunduğundan itiraz talebinde bulunulması üzerine dosya Daireye gönderilmekle okunarak gereği görüşülüp düşünüldü:
+
+TÜRK MİLLETİ ADINA
+Yargıtay C.Başsavcılığı'nın 30.09.2015 tarih ve KD-2015/283653 sayılı itiraz istemi yerinde görülmüş olduğundan Dairemizin 26.05.2015 tarih ve 2014/23793-2015/9479 karar sayılı onama kararı kaldırılarak yeniden yapılan incelemede;
+Sanık hakkında benzer dosyaların varlığı karşısında tüm dava dosyaları getirtilip incelenerek dosyaların birleştirilmesi, bu mümkün olmadığı takdirde dosyalardan gerekli onaylı suretlerin alınarak, mevcut kanıtlara göre karar verilmesi gerekirken, yazılı şekilde eksik soruşturmayla hüküm kurulması,
+Bozmayı gerektirmiş, sanık ... müdafiinin temyiz itirazı bu itibarla yerinde görülmüş olduğundan, hükmün açıklanan nedenle tebliğnameye uygun olarak BOZULMASINA, 13.10.2015 gününde oybirliğiyle karar verildi.
