@@ -1,0 +1,7 @@
+6. Hukuk Dairesi 2014/10454 E. , 2015/8337 K.
+
+"İçtihat Metni"MAHKEMESİ : . Sulh Hukuk Mahkemesi
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı menfi tespit davasına dair karar davalı tarafından süresi içinde temyiz edilmediğinden, mahkemece 27/06/2014 tarih ve 2013/587-2013/1170 sayılı kararla temyiz dilekçesi reddedilmiş, red kararı yasal süre içinde temyiz edilmiş olmakla dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Mahkemece verilmiş bulunan yukarıda tarih ve numarası yazılı karar, davalı vekili tarafından süresi içinde temyiz edilmediğinden bahisle mahkemece 27.06.2014 tarih ve 2013/587-2013/1170 sayılı kararla temyiz dilekçesi reddedilmiş ise de, karar temyiz talebinde bulunana 07.02.2014 tarihinde tebliğ edilmiş, temyiz dilekçesi 8 günlük temyiz süresinin sonu olan 15.02.2014 gününün tatil gününe rastlaması üzerine, ilk mesai günü olan 17.02.2014 tarihinde verildiği temyiz isteminin süresinde olduğu anlaşılmakla, mahkemenin 27.06.2014 tarih ve E. 2013/587 – K. 2013/1170 sayılı temyiz isteminin reddine ilişkin ek kararın kaldırılmasına oybirliğiyle karar verilip, gereği düşünüldü.
+Dosya kapsamına, toplanan delillere, mevcut deliller mahkemece takdir edilerek karar verilmiş olmasına ve takdirde de bir isabetsizlik bulunmamasına göre yerinde görülmeyen temyiz itirazlarının reddi ile usul ve kanuna uygun olan hükmün ONANMASINA ve aşağıda yazılı temyiz giderinin temyiz edenden alınmasına 12/10/2015 tarihinde oybirliğiyle karar verildi.
