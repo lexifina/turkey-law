@@ -1,0 +1,15 @@
+23. Ceza Dairesi 2015/2260 E. , 2015/5046 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Nitelikli dolandırıcılık, resmi belgede sahtecilik
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+Sanık ... olaydan daha önce aynı davada yargılanan ve hakkında beraat kararı verilen ...'a sahte olarak üretilen ... Bank ... Şubesi'ne ait, keşidecisi ... ... Şti. olan, 01.03.2008 keşide tarihli, 6.900 TL bedelli 4275793 seri numaralı çeki verdiği, ... olay günü gıda malzemesi almak için müşteki ...'ın sahibi olduğu ... isimli işyerine çeki cirolayarak teslim ettiği, işyeri sahibi tarafından bankaya sorulan söz konusu çekin sahte olarak tanzim edildiğinin tespit edildiği, bu şekilde sanığın üzerine atılı suçları işlediği iddia edilen olayda; sanığın beyanı, kriminal raporu, tanık ifadesi, müşteki anlatımları ve tüm dosya kapsamına göre sanığın eyleminin resmi evrakta sahtecilik ve nitelikli dolandırıcılık suçlarını oluşturduğuna yönelik kabulde bir isabetsizlik görülmemiştir.
+1-Resmi belgede sahtecilik suçu hakkında verilen mahkumiyet hükmüne yönelik temyiz incelemesinde;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın yerinde görülmeyen temyiz itirazlarının reddiyle resmi belgede sahtecilik suçundan verilen hükmün ONANMASINA;
+2- Nitelikli dolandırıcılık suçundan verilen mahkumiyet kararına yönelik incelemede ise;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın yerinde görülmeyen sair temyiz itirazlarının reddine,
+Ancak;
+5237 sayılı TCK'nın 158. maddesinin 1. fıkrasının (j) bendinde sayılan hallerde adli para cezasının tayininde eğer suçtan elde edilen haksız menfaat miktarı belli ise; o takdirde tespit olunacak temel gün, suçtan elde olunan haksız menfaatin iki katından az olmayacak şekilde asgari bu miktara yükseltilerek belirlenecek gün sayısı üzerinden arttırma ve eksiltmeler yapıldıktan sonra ortaya çıkacak sonuç gün sayısı ile bir gün karşılığı aynı kanunun 52. maddesi uyarınca, 20-100 TL arasında takdir olunacak miktarın çarpılması neticesinde sonuç adli para cezası belirlenecektir. Bu açıklama kapsamında sonuç adli para cezasının gün karşılığı belirlenmesi gerekirken, yazılı şekilde sonuç cezanın doğrudan haksız elde olunan menfaatin iki katı esas alınmak suretiyle karar verilmesi,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, ancak yeniden duruşma yapılmasını gerektirmeyen bu hususun aynı Kanun'un 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, hüküm fıkrasında "13.800" ibaresinin yer aldığın cümlenin tamamen çıkartılarak, yerlerine sırasıyla "690 GÜN", "575 GÜN" ve "575X20=10.500 TL" ibarelerinin eklenmesi suretiyle sair yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 13.10.2015 tarihinde oybirliği ile karar verildi.
