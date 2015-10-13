@@ -1,0 +1,15 @@
+19. Ceza Dairesi 2015/7235 E. , 2015/5543 K.
+
+"İçtihat Metni"Tebliğname No : 7 - 2012/74995
+MAHKEMESİ : İstanbul 3.Fikrî ve Sınaî Haklar Ceza Mahkemesi
+TARİHİ : 23/01/2012
+NUMARASI : 2011/176 (E) ve 2012/17 (K)
+SUÇ : 5846 Sayılı Kanuna Aykırılık
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya incelendi, gereği görüşülüp düşünüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede, başkaca nedenler yerinde görülmemiştir.
+Ancak;
+Yargıtay Ceza Genel Kurulunun Dairemizce de benimsenen 08/04/2014 tarih 2013/7-591 Esas 2014/171 karar sayılı kararında açıklandığı üzere, bandrol yükümlülüğüne aykırılık suçlarında suçun mağdurunun doğrudan eser sahipleri olmayıp toplum olduğu cihetle; UYAP ortamında yapılan araştırmada benzer eylemler nedeniyle sanık hakkında İstanbul 2. Fikri ve Sınai Haklar Ceza Mahkemesince 08/02/2012 tarih ve 2010/32 Esas 2012/52 Karar sayılı karar ile verilip aynı gün incelemesi yapılan ve bozulmasına karar verilen Dairemizin 2015/5552 Esasında kayıtlı olan, İstanbul 2. Fikri ve Sınai Haklar Ceza Mahkemesince 10/04/2013 tarih, 2012/202 Esas 2013/251 Karar sayılı karar ile verilip aynı gün incelemesi yapılan ve bozulmasına karar verilen Dairemizin 2015/16316 Esasında kayıtlı olan, İstanbul 1. Fikri ve Sınai Haklar Ceza Mahkemesince 08/10/2009 tarih, 2008/532 Esas 2009/1279 Karar sayılı karar ile verilip aynı gün incelemesi yapılan ve bozulmasına karar verilen Dairemizin 2015/6811 Esasında kayıtlı olan, yine İstanbul 2. Fikri ve Sınai Haklar Ceza Mahkemesinin 2009/372 Esas 2012/34 Karar sayılı karar ile verilip Dairemizin 2015/5121 Esasında kayıtlı olan ve daha önceden onanarak kesinleşen dava dosyaları ile birlikte, İstanbul 3. Fikri ve Sınai Haklar Ceza Mahkemesinin 2009/73 Esas 2010/85 Karar sayılı karar ile verilip 03/04/2013 tarihinde Yargıtay 7. Ceza Dairesinin 2012/15126 Esasında kayıtlı olup onanarak kesinleşen dava dosyalarının da mevcut bulunduğunun anlaşılması karşısında;
+Anılan dosyalar getirtilip incelenerek mümkün olanların birleştirilmesi, kesinleşmiş olanların ise suç, iddianame tarihleri dikkate alınıp hukuki kesintinin iddanamenin düzenlenmesiyle gerçekleşeceği gözetilmek suretiyle,sanığın bir suç işleme kararının icrası kapsamında, değişik zamanlarda aynı mağdura karşı aynı suçu birden fazla işleyip işlemediğinin ve hakkında TCK'nın 43/1. maddesinin uygulanması gerekip gerekmediğinin tartışılması zorunluluğu,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görüldüğünden, tebliğnamedeki düşünceye aykırı olarak, hükmün 5320 sayılı Kanun'un 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın esas/hüküm mahkemesine gönderilmesine, 13/10/2015 tarihinde oybirliğiyle karar verildi.
