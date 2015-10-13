@@ -1,0 +1,8 @@
+4. Hukuk Dairesi 2015/4650 E. , 2015/11303 K.
+
+"İçtihat Metni"MAHKEMESİ : Gölbaşı (Adıyaman) 1. Asliye Hukuk Mahkemesi
+TARİHİ : 13/11/2014
+NUMARASI : 2014/187-2014/302
+
+Davacılar M.. B.. ve diğerleri vekili Avukat Songü tarafından, davalı T. Enerji ve Ticaret A.Ş. aleyhine 05/06/2010 gününde verilen dilekçe ile maddi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; Mahkemece davanın kısmen kabulüne dair verilen 13/11/2014 günlü kararın Yargıtay’da duruşmalı olarak incelenmesi davacılar vekili, duruşmasız olarak incelenmesi de davalı vekili tarafından süresi içinde istenilmekle, daha önceden belirlenen 13/10/2015 duruşma günü için yapılan tebligat üzerine temyiz eden davacılar vekili Avukat Deniz ile karşı taraftan davalı vekili Avukat Tolga geldiler. Açık duruşmaya başlandı. Süresinde olduğu anlaşılan temyiz dilekçelerinin kabulüne karar verildikten ve hazır bulunanların sözlü açıklamaları dinlendikten sonra taraflara duruşmanın bittiği bildirildi. Dosyanın görüşülmesine geçildi. Tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği düşünüldü.
+Dosyadaki yazılara, kararın bozmaya uygun olmasına, delillerin değerlendirilmesinde bir isabetsizlik bulunmamasına göre tarafların yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA ve davalı yararına takdir olunan 1.100,00 TL duruşma avukatlık ücreti ile aşağıda yazılı onama harcının 27,70 TL'sinin davacılara, 5.997,00 TL'sinin de davalıya yükletilmesine, peşin alınan harçların bundan mahsubuna 13/10/2015 gününde oybirliğiyle karar verildi.
