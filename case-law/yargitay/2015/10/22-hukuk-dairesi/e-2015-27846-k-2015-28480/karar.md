@@ -1,0 +1,26 @@
+22. Hukuk Dairesi 2015/27846 E. , 2015/28480 K.
+
+"İçtihat Metni"MAHKEMESİ : Ankara 19. İş Mahkemesi
+TARİHİ : 09/01/2014
+NUMARASI : 2013/426-2014/2
+
+DAVA : Davacı, fazla çalışma, yıllık izin, hafta tatili, ulusal bayram ve genel tatil, ücret, prim ödemesi ile kıdem tazminatı alacaklarının ödetilmesine karar verilmesini istemiştir.
+Mahkeme, isteği kısmen hüküm altına almıştır.
+Hüküm süresi içinde davalı avukatı tarafından temyiz edilmiş olmakla, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten sonra dosya incelendi, gereği konuşulup düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+Davacı İsteminin Özeti:
+Davacı, iş sözleşmesini işçilik alacaklarının eksik ödenmesi gerekçesiyle haklı nedenle feshettiğini ileri sürerek, kıdem tazminatı ve bir kısım işçilik alacağının hüküm altına alınmasını talep etmiştir.
+Davalı Cevabının Özeti:
+Davalı, davacının iş sözleşmesini istifa ederek sonlandırdığını savunarak davanın reddini istemiştir.
+Mahkeme Kararının Özeti:
+Mahkemece, toplanan deliller ve bilirkişi raporuna dayanılarak, davanın kısmen kabulüne karar verilmiştir.
+Temyiz:
+Kararı davalı temyiz etmiştir.
+Gerekçe:
+1-Dosyadaki yazılara toplanan delillerle kararın dayandığı kanuni gerektirici sebeplere göre, davalının aşağıdaki bendin kapsamı dışında kalan temyiz itirazları yerinde değildir.
+2-Davalı tarafça, yıllık izin ücretinin davacıya ödendiği savunulmuş ve dosyaya işyeri ile banka kayıtları sunulmuştur. Ödeme belgeleri itiraz niteliğindedir.
+Mahkemece davacı işçiden davalının ödemeye ilişkin savunmasına ve sunulan işyeri ve banka kayıtlarına diyecekleri sorulup, ödeme yapılıp yapılmadığı araştırılmadan eksik inceleme ile karar verilmiş olması hatalıdır.
+Sonuç:
+Temyiz olunan kararın yukarıda yazılı sebepten BOZULMASINA, peşin alınan temyiz harcının istek halinde ilgiliye iadesine, 13.10.2015 gününde oybirliğiyle karar verildi.
