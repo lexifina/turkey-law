@@ -1,0 +1,6 @@
+15. Ceza Dairesi 2015/14048 E. , 2015/29866 K.
+
+"İçtihat Metni"Dolandırıcılık suçundan sanık ...'nin mahkumiyetine dair ... Asliye Ceza Mahkemesi'nin 08/03/2011 gün ve 2010/181 E. 2011/130 K. sayılı karar aleyhine vaki müdafinin temyiz istemi üzerine bozma talebine dayanılarak dava dosyası Yargıtay Cumhuriyet Başsavcılığı'nın 2011/271401 sayılı tebliğnamesiyle dairemize gönderilmiş, dairemizin 01/04/2014 gün ve 2012/15289Esas, 2014/5981 Karar sayılı kararıyla hükmün onanmasına karar verilmiştir.
+6352 sayılı Yargı Hizmetlerinin Etkinleştirilmesi Amacıyla Bazı Kanunlarda Değişiklik Yapılmasına ve Basın Yoluyla İşlenen Suçlara İlişkin Dava ve Cezaların Ertelenmesi Hakkında Kanun'un yürürlüğe girmesi üzerine anılan kanunun 99. maddesiyle değişik 5271 sayılı CMK'nın 308.maddesi uyarınca Yargıtay Cumhuriyet Başsavcılığı'ndan yapılan itiraz üzerine dosya incelenerek gereği düşünüldü.
+Yargıtay Cumhuriyet Başsavcılığının itiraz dilekçesinde ileri sürülen düşünce yerinde görülmediğinden REDDİNE,
+Dairemizin 01/04/2014 gün ve 2012/15289 esas 2014/5981 sayılı kararının KALDIRILMASINA YER OLMADIĞINA, itirazın incelenmesi için dosyanın Yargıtay Ceza Genel Kurul Başkanlığına GÖNDERİLMESİNE, 13/10/2015 tarihinde oybirliğiyle karar verildi.
