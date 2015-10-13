@@ -1,0 +1,13 @@
+15. Ceza Dairesi 2015/4880 E. , 2015/29872 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Mala zarar verme
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+Mala zarar verme suçu başkasının mülkiyetinde bulunan taşınır veya taşınmaz malın kısmen veya tamamen yıkılması, tahrip edilmesi, yok edilmesi, bozulması kullanılamaz hâle getirilmesi veya kirletilmesiyle oluşur. Bu bakımdan,söz konusu suç, seçimlik hareketli bir suçtur. Yıkma, yalnızca taşınmazlar için söz konusudur. Taşınmazın önceki kullanış biçimine uygun olarak bir daha kullanılamaz duruma getirilmesini ifade eder. Yok etme, suça konu şeyin maddî varlığını ortadan kaldırmaktır. Bozma,suça konu şeyin, amacına uygun olarak kullanılması olanağını ortadan kaldırmaktır. Kirletme, başkasının binasının duvarına yazı yazmak, resim yapmak, afiş ve ilân yapıştırmak şeklinde gerçekleştirilmektedir.
+Somut olayda; katılan ...’ın eşi ...ile ...arasında duygusal bir yakınlaşma olduğunu öğrenen Yıldız Karagöl’ün kardeşi sanık ...’ın katılan adına kayıtlı olan ... plakalı araca kaportasını çizmek ve lastiklerini tornavida ile patlatmak suretiyle zarar verdiği anlaşılmakla mahkemenin kabulünde bir isabetizlik görülmemiştir.
+Hapis cezası ile adli para cezası yaptırımlarının seçenek olarak düzenlendiği TCK'nın 151/1. maddesi gereğince hapis cezası tercih edilerek uygulama yapılmasına rağmen aynı Kanunun 50/2. maddesi hükmü gereğince hapis cezasının adli para cezasına çevrilemeyeceğinin gözetilmemesi ve katılan tarafından kabul edilmeyen zararın ödenmesine ilişkin sanığın savunması esas alınarak TCK'nın 168. madde gereğince etkin pişmanlık nedeniyle cezada indirim yapılması aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın yerinde görülmeyen sair temyiz itirazlarının reddine, ancak;
+5237 sayılı Kanunun 53. maddesinin hapis cezasına mahkumiyetin kanuni sonucu olarak uygulanabileceği gözetilmeden yazılı şekilde adli para cezasına mahkumiyetten sonra hüküm kurulması,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, ancak yeniden duruşma yapılmasını gerektirmeyen bu hususların aynı kanunun 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, hüküm fıkrasından "5237 sayılı TCK'nın 53. maddelerinin uygulanmasına" ilişkin bölümün çıkartılması suretiyle sair yönleri usul ve yasaya uygun bulunan hükmün, DÜZELTİLEREK ONANMASINA, 13.10.2015 tarihinde oybirliğiyle karar verildi.
