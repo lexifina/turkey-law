@@ -1,0 +1,14 @@
+17. Hukuk Dairesi 2014/3810 E. , 2015/10560 K.
+
+"İçtihat Metni"MAHKEMESİ : Adana 4. Asliye Ticaret Mahkemesi
+TARİHİ : 01/10/2013
+NUMARASI : 2012/405-2013/315
+
+Taraflar arasındaki maddi tazminat davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın kabulüne dair verilen hükmün süresi içinde davalı sigorta şirketi vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+-K A R A R-
+Davacılar vekili; müvekkillerinin desteği Mehmet Ali'nin, sürücüsü olduğu araçla kusurlu olarak sebebiyet verdiği iki taraflı kazada hayatını kaybettiğini, aracın davalı nezdinde zorunlu mali sorumluluk sigortalı olduğunu belirterek, fazlaya ilişkin hakları saklı kalmak kaydıyla, davacı eş Zülfinaz için 2.000 TL, çocuklar Hasan, Şahin ve Kıymet için 500'er TL destek tazminatının dava tarihinden itibaren işleyecek yasal faiziyle tahsilini talep etmiş, 10.7.2013 tarihinde talebini Zülfinaz için 96.648,97 TL, Hasan için 13.637,62 TL, Şahin için 4.710 TL, Kıymet için 2.857,75 TL'ye yükseltmiştir.
+Davalı sigorta şirketi vekili, davanın reddini savunmuştur.
+Mahkemece; bilirkişi raporu benimsenerek, davanın kabulüne, Zülfinaz için 96.648,97 TL, Hasan için 13.637,62 TL, Şahin için 4.710 TL, Kıymet için 2.857,75 TL tazminatın dava tarihinden itibaren işleyecek yasal faizi ile birlikte tahsiline karar verilmiş, karar davalı sigorta şirketi vekili tarafından temyiz edilmiştir.
+Dosya içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp değerlendirilmesinde, özellikle oluşa uygun olarak düzenlenen aktüerya bilirkişisi raporunda belirtilen destek tazminatına ilişkin hesaplamanın hükme esas alınmasında bir usulsüzlük bulunmamasına, davacıların ölenin salt mirasçısı sıfatıyla değil, destekten yoksun kalan üçüncü kişi sıfatıyla dava
+
+açtıklarına, ölüm nedeniyle doğrudan davacılar üzerinde doğan destekten yoksunluk zararının oluşumundaki kusurun davacılara yansıtılamayacağına; dolayısıyla araç sürücüsü desteğin tam kusurlu olması halinde, desteğinden yoksun kalan davacıları etkilemeyeceğine; 2918 sayılı Karayolları Trafik Kanunu ve Karayolları Motorlu Araçlar Zorunlu Mali Sorumluluk Sigortası Genel Şartları’na göre, aracın zorunlu mali sorumluluk sigortacısı davalı sigorta şirketinin, işletenin üçüncü kişilere verdiği zararları teminat altına aldığına ve olayda sürücü tam kusurlu olsa bile, destekten yoksun kalan davacılar da zarar gören üçüncü kişi konumunda bulunduğundan, davalı sigorta şirketinin sorumlu olacağına (HGK'nun 15.6.2011 gün ve 2011/17-142 esas-411 karar, HGK'nun 22.2.2012 gün 2011/17-787 esas 2012/92 karar sayılı ilamları uyarınca) göre, davalı sigorta şirketi vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddiyle usul ve yasaya uygun bulunan hükmün ONANMASINA ve aşağıda dökümü yazılı 6.037,98 TL kalan onama harcının temyiz eden davalıdan alınmasına 13/10/2015 gününde oybirliğiyle karar verildi.
