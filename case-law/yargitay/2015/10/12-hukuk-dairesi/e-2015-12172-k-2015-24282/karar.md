@@ -1,0 +1,11 @@
+12. Hukuk Dairesi 2015/12172 E. , 2015/24282 K.
+
+"İçtihat Metni"MAHKEMESİ : Alanya 1. İcra Hukuk Mahkemesi
+TARİHİ : 17/02/2015
+NUMARASI : 2014/92-2015/98
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki alacaklı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Sair temyiz itirazları yerinde değil ise de;
+İİK'nun 170/3. maddesine göre, icra mahkemesi, aynı Kanun'un 68/a maddesine göre yapacağı inceleme sonunda, inkar edilen imzanın borçluya ait olmadığı kanaatine varırsa, itirazın kabulü ile birlikte takibin durdurulmasına ve 4.fıkra uyarınca alacaklının senedi takibe koymada kötü niyeti veya ağır kusuru bulunduğu takdirde, borçlu yararına takip konusu alacağın %20’sinden aşağı olmamak üzere tazminata ve alacağın %10’u oranında para cezasına hükmeder.
+Somut olayda, mahkemece imzaya itirazın kabulüne karar verildiğine göre, takibin durdurulması yerine iptali yönünde hüküm tesisi doğru olmadığı gibi, takip alacaklısının ciranta olduğu gözetildiğinde, adı geçenin, takip konusu senetteki imzaların keşideci borçlunun eli ürünü olup olmadığını bilebilecek konumda olmadığı, ağır kusurunun ya da kötü niyetinin de ispatlanamadığı, dolayısıyla tazminat ile sorumlu tutulmasının isabetsiz olduğu anlaşıldığından kararın belirtilen nedenlerle bozulması gerekir ise de, yapılan yanlışlıkların giderilmesi yeniden yargılama yapılmasını zorunlu kılmadığından kararın düzeltilerek onanması gerekmiştir.
+SONUÇ : Alacaklının temyiz itirazlarının kısmen kabulü ile Alanya 1.İcra Hukuk Mahkemesi'nin 17.02.2015 tarih ve 2014/92 E., 2015/98 K. sayılı kararının hüküm bölümünün 2. paragrafında yer alan "iptaline" sözcüğünün karar metninden çıkartılarak yerine "durdurulmasına" sözcüğünün yazılmasına, ayrıca tazminata ilişkin 3. paragrafın ve para cezasına ilişkin 4. paragrafın tamamının karar metninden çıkarılmasına, kararın düzeltilmiş bu şekliyle İİK'nun 366. ve HUMK’nun 438. maddeleri uyarınca (ONANMASINA), mahkeme kararı düzeltilerek onandığından harç alınmasına yer olmadığına, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 13.10.2015 gününde oybirliğiyle karar verildi.
