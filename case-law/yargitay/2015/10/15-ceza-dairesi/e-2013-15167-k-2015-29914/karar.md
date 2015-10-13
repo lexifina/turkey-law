@@ -1,0 +1,15 @@
+15. Ceza Dairesi 2013/15167 E. , 2015/29914 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Dolandırıcılık, resmi belgede sahtecilik
+HÜKÜM : Beraat
+
+Dosya incelenerek gereği düşünüldü;
+Dolandırıcılık suçunun oluşabilmesi için; Failin bir kimseyi, kandırabilecek nitelikte hileli davranışlarla hataya düşürüp, onun veya başkasının zararına, kendisine veya başkasına yarar sağlaması gerekmektedir. Hile nitelikli bir yalandır. Fail tarafından yapılan hileli davranış belli oranda ağır, yoğun ve ustaca olmalı, sergileniş açısından mağdurun inceleme olanağını ortadan kaldıracak nitelikte bir takım hareketler olmalıdır. Kullanılan hileli davranışlarla mağdur yanılgıya düşürülmeli ve bu yanıltma sonucu yalanlara inanan mağdur tarafından sanık veya bir başkasına haksız çıkar sağlanmalıdır. Hilenin kandırıcı nitelikte olup olmadığı olaysal olarak değerlendirilmeli, olayın özelliği, fiille olan ilişkisi, mağdurun durumu, kullanılmışsa gizlenen veya değiştirilen belgenin nitelikleri ayrı ayrı nazara alınmalıdır.
+Diyarbakır ili Kulp ilçesi ... köyünde 2004-2005 yılları arasında 5233 sayılı kanundan kaynaklanan zararların belirlenmesi için keşif ve tespit işlemlerinin yapıldığı, sanık ...'in Karabulak köyünde imam olduğu, sanık İkrameddin'in devlete ait olan lojmanı kendisinin eviymiş gibi kayıt ve tespit ettirdiği, sanık İkrameddin adına düzenlenen 28/04/2006 keşif ve tespit tutanağının diğer sanıklar ... ve ... tarafından da imzalandığı, böylece sanıkların nitelikli dolandırıcılık ve resmi belgede sahtecilik suçlarını işlediğinin iddia edildiği olayda,
+1-Sanıklar ... ve ... hakkında nitelikli dollandırıcılık ve resmi belgede sahtecilik suçundan kurulan beraat hükümlerine yönelik temyiz itirazlarının incelenmesinde;
+Sanık ...'in keşif yapılırken orada bulunmadığı, ayrıca evin üzerine yazılarak tespit edildiğini öğrendiğinde söz konusu ev nedeniyle hesaplanan tazminatı almayarak geri kalanını iade ettiği, diğer sanık ...'ın ise tespit yapılan evin yıkıntı olduğunu o haliyle lojman olup olmadığını bilemediği yönünde savunması karşısında sanıkların atılı suçlardan beraatlerine yönelik mahkemenin kabulünde bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, katılan vekilinin yerinde görülmeyen temyiz itirazlarının reddiyle, hükümlerin ONANMASINA,
+2-Sanık ... hakkında nitelikli dolandırıcılık ve resmi belgede sahtecilik suçlarından kurulan beraat hükmüne yönelik temyiz itirazlarının incelenmesinde;
+Sanığın hükümden sonra 26/07/2013 tarihinde öldüğünün UYAP'tan temin edilen nüfus kaydından anlaşılması karşısında, hakkında açılan kamu davasının 5237 sayılı TCK'nın 64/1 maddesi uyarınca düşürülmesine karar verilip verilmeyeceğinin mahkemesince değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükümlerin bu nedenlerle, 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, 13/10/2015 tarihinde oybirliğiyle karar verildi.
