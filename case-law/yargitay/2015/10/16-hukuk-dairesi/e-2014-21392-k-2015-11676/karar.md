@@ -1,0 +1,9 @@
+16. Hukuk Dairesi 2014/21392 E. , 2015/11676 K.
+
+"İçtihat Metni"MAHKEMESİ : AZDAVAY ASLİYE HUKUK MAHKEMESİ
+TARİHİ : 17/07/2014
+NUMARASI : 2014/6-2014/121
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Davacı, Ç.Köyü çalışma alanında bulunan ve kadastro sırasında tespit harici bırakılan taşınmaz hakkında dedesi Lütfullah adına tescil istemiyle Kadastro Mahkemesine dava açmış, mahkemece verilen önceki tarihli hüküm Dairemizin 27.11.2012 gün ve 2012/8189 Esas, 2012/9961 Karar sayılı ilamı ile usuli nedenlerle bozulmuş, bozma üzerine Kadastro Mahkemesince görevsizlik kararı verilerek Asliye Hukuk Mahkemesine gönderilmiştir. Asliye Hukuk Mahkemesince yapılan yargılama sonunda davanın Köy Tüzel Kişiliği yönünden esastan, diğer davalılar yönünden ise husumetten reddine karar verilmiş; hüküm, davacı İ.. Y.. tarafından temyiz edilmiştir.
+Dava kadastro tespiti sırasında yol olarak bırakılan taşınmazın tescili istemine ilişkindir. TMK'nın 713/3. maddesine göre kadastro davalarında Hazine ve ilgili Kamu Tüzel Kişiliği yasal hasımdır. Tespit harici bırakılan taşınmazlara ilişkin davalar, bu ikisi hasım göstermek suretiyle açılır. Ancak somut olayda Hazineye yöneltilmiş bir dava olmadığı gibi davacı tarafça davaya dahil edilmesi yoluna da gidilmemiştir. Hal böyle olunca öncelikle davacıya, davasının Hazineye de yöneltmesi için süre ve imkan tanınmalı, verilen süre içerisinde Hazineyi davaya dahil etmesi halinde dava dilekçesi ekli duruşma gün ve saatini bildirir meşruhatlı davetiye tebliğ edilmeli, verilen kesin süre içerisinde Hazineyi davaya dahil etmemesi halinde ise dava usulden reddedilmelidir. Açıklanan nedenlerle hükmün BOZULMASINA, peşin yatırılan temyiz karar harcının talep halinde temyiz edene iadesine, 13.10.2015 gününde oybirliğiyle karar verildi.
