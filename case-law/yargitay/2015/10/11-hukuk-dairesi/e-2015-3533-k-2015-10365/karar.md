@@ -1,0 +1,13 @@
+11. Hukuk Dairesi 2015/3533 E. , 2015/10365 K.
+
+"İçtihat Metni"MAHKEMESİ : ŞANLIURFA 1. ASLİYE HUKUK MAHKEMESİ
+TARİHİ : 20/11/2014
+NUMARASI : 2014/164-2014/659
+
+Taraflar arasında görülen davada Şanlıurfa 1. Asliye Hukuk Mahkemesi’nce bozmaya uyularak verilen 20/11/2014 tarih ve 2014/164-2014/659 sayılı kararın Yargıtayca incelenmesi davalı vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, davalıya ait elektrik tellerinin müvekkilinin inşaatına engel olması nedeniyle tellerin yükseltilmesi için davalıya 11.02.2002 tarihinde başvurduklarını, gerekli masrafı yatırdıklarını, davalı tarafça bir yıl sonra Aralık 2002 tarihinde tellerin yükseltildiğini, geçen bu zaman kaybı nedeniyle müvekkili firmanın inşaatı yapmak üzere anlaştığı taşeron ve kişilere fazladan ücret ödemek zorunda kaldığını, paranın alım gücü azaldığı için inşaat malzemelerine gelen zam nedeniyle inşaatın maliyetinin arttığını, inşaatın zamanında bitirilememesi ve plazanın açılmasının gecikmesi nedeniyle müvekkili firmanın mevcut işyeriyle 19.03.2002 tarihinde kira sözleşmesini yenileyerek bir yıl daha kira bedeli ödemek zorunda kaldığını, müvekkilinin zarara uğradığını ileri sürerek, fazlaya ilişkin hakları saklı kalmak kaydı ile 1.000.000.000 TL maddi, 4.000.000.000 TL manevi tazminatın, ıslahla 44.834,33 YTL maddi tazminatın temerrüt faiziyle tahsilini talep ve dava etmiştir.
+Davalı vekili, beton direk bulunamadığı için değişikliğin yapılamadığını, davalının daha sonra yatırdığı paranın iadesini talep ettiğini ve kötü niyetli olduğunu savunarak, davanın reddini istemiştir.
+Mahkemece bozmaya uyularak yapılan yargılama sonucu, davacının, davalının sebep olduğu gecikme nedeniyle maddi zarara uğradığı gerekçesiyle, davacının maddi tazminat isteminin kabulüne, 44.834,33 TL tazminatın 1.000,00 TL'sine dava tarihi olan 08.04.2003 tarih, 43.834,33 TL'sine ıslah tarihi olan 16.05.2008 tarihinden itibaren işleyecek yasal faiziyle birlikte davalıdan tahsiline karar verilmiştir.
+Kararı, davalı vekili temyiz etmiştir.
+Dosyadaki yazılara, mahkemece uyulan bozma kararı gereğince hüküm verilmiş olmasına ve delillerin takdirinde bir isabetsizlik bulunmamasına göre, davalı vekilinin bütün temyiz itirazları yerinde değildir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davalı vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı bakiye 2.296,00 TL temyiz ilam harcının temyiz edenden alınmasına, 13/10/2015 tarihinde oybirliğiyle karar verildi.
