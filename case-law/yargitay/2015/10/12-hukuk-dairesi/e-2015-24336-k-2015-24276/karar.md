@@ -1,0 +1,10 @@
+12. Hukuk Dairesi 2015/24336 E. , 2015/24276 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki borçlu tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ..... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+Alacaklı tarafından kambiyo senetlerine özgü haciz yolu ile icra takibine başlandığı, borçlunun, iflas erteleme davasında verilen tedbir ara kararı nedeniyle takibin iptali talebiyle icra mahkemesine başvurduğu, mahkemece, takibin durdurulmasına karar verildiği anlaşılmıştır.
+.... 7. Asliye Ticaret Mahkemesi'nin 2013/605 Esas (eski ...1. Asliye Ticaret Mahkemesi'nin 2012/1614 Esas) sayılı dosyasında, borçlu tarafından açılan iflasın ertelenmesi davasında, mahkemece 28.12.2012 tarihinde; "davacı şirket hakkında iflasın ertelenmesi hakkında bir karar verilinceye kadar İİK'nun 206. maddesinin 1. sırasındaki yazılı alacaklar için (hariç) olmak üzere, davacı şirket lehine, 6183 Sayılı Kanuna göre yapılan takiplerde dahil olmak üzere hiçbir takip yapılmamasına ve yapılmış olan takiplerin tedbiren durdurulmasına …" şeklinde tedbir kararı verildiği, takibin ise tedbir kararından sonra 09.10.2013 tarihinde başlatıldığı görülmüştür.
+İhtiyati tedbir kararının içeriği dikkate alındığından, tedbir kararından sonra icra takibi yapılmasının mümkün olmadığı sonucuna varılmaktadır.
+Bu durumda ihtiyati tedbir kararında, hiçbir takip yapılmamasına karar verildiğine ve icra takibi de ihtiyati tedbirden sonra başlatıldığına göre mahkemece, şikayetin kabulü ile icra takibinin iptaline karar verilmesi gerekirken, takibin durdurulması yönünde hüküm tesisi isabetsizdir.
+SONUÇ : Borçlunun temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 13.10.2015 gününde oybirliğiyle karar verildi.
