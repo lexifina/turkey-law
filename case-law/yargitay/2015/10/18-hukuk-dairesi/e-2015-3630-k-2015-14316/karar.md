@@ -1,0 +1,7 @@
+18. Hukuk Dairesi 2015/3630 E. , 2015/14316 K.
+
+"İçtihat Metni"Davacı ... Büyükşehir Belediye Başkanlığı ile davalı ..... Kayyımı ... aralarındaki ... İli ... Mahallesi (... ) 55 ada 9 parsel sayılı taşınmazın kamulaştırma bedelinin tespiti ve idare adına tescili davasına dair Asliye Hukuk Mahkemesinden verilen 25.10.2013 günlü ve 2012/154-2013/365 sayılı hükmün bozulması hakkında Dairece verilen 23.10.2014 günlü ve 2014/16091-14650 sayılı ilama karşı davalı vekili tarafından karar düzeltme isteminde bulunulmuştur.
+
+Y A R G I T A Y K A R A R I
+
+Davalı .... Kayyımı vekili tarafından verilen karar düzeltme dilekçesinin temyiz defterine kaydedilip edilmediği ve harç alınıp alınmadığı anlaşılamamış olup, Harçlar Kanunu'nun 13. maddesine 2588 sayılı Yasa ile eklenen (J) bendi hükmü uyarınca ... harçtan muaf ise de iş bu davada ... taraf olmayıp davalı... adına defterdar kayyım olarak tayin edilmiş olduğundan ve ayrıca 3561 sayılı Kanunun 2/4. maddesinde kayyımlıkla ilgili işlemlerin de yargı harçlarından ayrık tutulduğuna ilişkin açık bir hüküm bulunmadığından (Y.H.G.K. nun 08.06.2011 gün ve 2011/3-243-392) karar düzeltmeye gelen taraftan harç alınması gerektiği hususu da dikkate alınarak deftere kayıt ve harç durumunun araştırılarak buna ilişkin bilgi ve belgelerin dosyaya getirtilmesinden sonra karar düzeltme incelemesi yapılmak üzere iadesi için dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 13.10.2015 gününde oybirliğiyle karar verildi.
