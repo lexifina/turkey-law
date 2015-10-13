@@ -1,0 +1,20 @@
+17. Hukuk Dairesi 2014/2346 E. , 2015/10552 K.
+
+"İçtihat Metni"MAHKEMESİ : Erdemli 1. Asliye Hukuk Mahkemesi
+TARİHİ : 10/10/2013
+NUMARASI : 2012/126-2013/424
+
+Taraflar arasındaki maddi ve manevi tazminat davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı maddi tazminat davasının kabulüne, manevi tazminat davasının kısmen kabulüne dair verilen hükmün süresi içinde davalı O.. Ç.. tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+-K A R A R-
+Davacı vekili; davalıların sürücüsü ve zorunlu mali sorumluluk sigortacısı oldukları aracın müvekkilinin kullandığı motosiklete çarpması sonucu müvekkilinin yaralandığını ve tedavi gördüğünü, müvekkilinde işgücü kaybı oluştuğunu belirterek, fazlaya ilişkin hakları saklı kalmak kaydıyla, sürekli iş göremezlik nedeniyle 500 TL maddi, 30.000 TL manevi tazminatın davalı Osman'dan kaza, sigorta şirketinden temerrüt tarihinden itibaren işleyecek yasal faiziyle tahsiline karar verilmesini talep etmiş, 17.7.2013 tarihli dilekçesi ile maddi tazminat talebini 37.674,50 TL'ye yükseltmiştir.
+Davalı sigorta şirketi vekili; müvekkilinin maddi zarardan sigortalı aracın sürücüsünün kusuru ve poliçe limitiyle sınırlı olarak sorumlu olduğunu öne sürerek, davanın reddini savunmuştur.
+Davalı O.. Ç.. vekili; kazada müvekkilinin kusurunun bulunmadığını, tazminat istemlerinin fahiş olduğunu ileri sürerek, davanın reddini istemiştir.
+Mahkemece; bilirkişi raporu benimsenerek, 37.674,50 TL maddi, 15.000 TL manevi tazminatın davalı Osman yönünden kaza, sigorta şirketi maddi tazminattan sorumlu olmak üzere 11.1.2012 temerrüt tarihinden itibaren işleyecek yasal faiziyle birlikte müştereken ve müteselsilen tahsiline karar verilmiş; hüküm, davalı O.. Ç.. tarafından temyiz edilmiştir.
+1-Mahkemece toplanıp değerlendirilen delillere, özellikle, oluşa ve dosya içeriğine uygun olarak düzenlenen uzman bilirkişi raporunda belirtilen kusur oranının hükme esas
+alınmasında bir usulsüzlük bulunmamasına göre, davalının aşağıdaki bendin kapsamı dışında kalan sair temyiz itirazlarının reddi gerekmiştir.
+2-Dava, trafik kazasından kaynaklanan yaralanma nedeniyle maddi ve manevi tazminat istemine ilişkindir.
+Haksız fiil sonucu çalışma gücü kaybının olduğu iddiası ve buna yönelik bir talebin bulunması halinde, zararın kapsamının belirlenmesi açısından maluliyetin varlığı ve oranının belirlenmesi gerekmektedir. Söz konusu belirlemenin ise Adli Tıp Kurumu İhtisas Dairesi veya Üniversite Hastanelerinin Adli Tıp Anabilim Dalı bölümleri gibi kuruluşların çalışma gücü kaybı olduğu iddia edilen kişide bulunan şikayetler dikkate alınarak oluşturulacak uzman doktor heyetinden, haksız fiilin gerçekleştiği tarihte yürürlükte olan Sosyal Sigortalar Sağlık İşlemleri Tüzüğü veya Çalışma Gücü ve Meslekte Kazanma Gücü Kaybı Oranı Tespit İşlemleri Yönetmeliği hükümleri dikkate alınarak yapılması gerekmektedir.
+Somut olayda, kaza neticesinde davacının maruz kaldığı yaralanma nedeniyle yukarıdaki açıklamalar kapsamında herhangi bir maluliyet raporu alınmamış olup, davacı tarafça ibraz edilen 18.02.2013 tarihli özürlü sağlık kurulu raporundaki %13 maluliyet oranına istinaden hazırlanan bilirkişi raporu uyarınca tazminata hükmedilmiştir.
+Bu durumda, mahkemece, kazayla ilgili tüm tedavi evrakları celbedilerek yukarıda belirtilen açıklamalar ışığında, 30.03.2010 kaza tarihinde yürürlükte bulunan Çalışma Gücü ve Meslekte Kazanma Gücü Kaybı Oranı Tespit İşlemleri Yönetmeliği hükümleri doğrultusunda yukarıda belirtilen kurumlardan denetime elverişli bilirkişi raporu alınarak maluliyet oranının belirlenmesi ve sonucuna göre karar verilmesi gerekirken eksik inceleme ile yazılı şekilde karar verilmesi doğru görülmemiştir.
+3-Bozma neden ve şekline göre, davalının manevi tazminata ilişkin temyiz itirazlarının incelenmesine şimdilik gerek görülmemiştir.
+SONUÇ: Yukarıda 1 nolu bentte açıklanan nedenlerle davalının sair temyiz itirazlarının reddine, 2 ve 3 nolu bentlerde açıklanan nedenlerle hükmün BOZULMASINA, peşin alınan harcın istek halinde temyiz eden davalı O.. Ç..'ye geri verilmesine, 13.10.2015 gününde oybirliğiyle karar verildi.
