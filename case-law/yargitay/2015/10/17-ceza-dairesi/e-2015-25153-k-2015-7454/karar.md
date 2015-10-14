@@ -1,0 +1,9 @@
+17. Ceza Dairesi 2015/25153 E. , 2015/7454 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık, mala zarar verme
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle incelenerek, gereği görüşülüp düşünüldü:
+Sanık ...'nın bulunduğu cezaevi aracılığıyla gönderdiği 25.02.2014 tarihli dilekçesinde, “... Ağır Ceza Mahkemesi'nin 2006/281-2009/259 Kara sayılı dosyasından 13.11.2006 tarihinde tutuklanıp, 01.03.2007 tarihinde de tahliye olduğunu, geçirdiği sürenin mahkemenin dosya numarasını bilmediği şu an infaz ettiği 1 yıl 10 ay içtimalı başka suçlardan da mahsup edilmesini istediğini” belirttiğinin ve mahkemenin 06.11.2012 gün, 2012/173 Esas, 2012/1426 Karar sayılı kararıyla, sanık hakkında 5237 sayılı TCK'nın 142/1-b, 143, 35. maddesi uyarınca 1 yıl 2 ay; 151/1. maddesi uyarınca 4 ay hapis cezasına hükmedildiğinin anlaşılması karşısında, tebliğnamede yer alan sanığın mahsup talepli dilekçesi içeriği nedeniyle hakkında verilen karardan haberdar olduğuna ilişkin düşünceye iştirak edilmemiştir.
+... Asliye Ceza Mahkemesi'nin 06.11.2012 tarihli hükmünün, sanığın yokluğunda verildiği, gerekçeli kararın 28.12.2012 tarihinde Tebligat Kanunu'nun 21. maddesine göre tebliğ edildiği, sanığın 20.05.2015 tarihli dilekçesinde kararın tebliğ edilmediğini ve karar tarihinde askerde olduğunu belirttiğinin anlaşılması karşısında; sanık ...'nın bağlı olduğu Askerlik Şubesi Başkanlığı'na müzekkere yazılarak sanığın 28.12.2012 tarihinde askerde olup olmadığı, askerde ise izinli olup olmadığı ve iznini geçirdiği yer ve tarih aralıklarıyla terhis tarihinin sorulması ve buna ilişkin belge de eklendikten sonra incelenmek üzere Dairemize gönderilmesinin sağlanması için dosyanın Yargıtay Cumhuriyet Başsavcılığı'na İADESİNE, 14.10.2015 tarihinde oybirliğiyle karar verildi.
