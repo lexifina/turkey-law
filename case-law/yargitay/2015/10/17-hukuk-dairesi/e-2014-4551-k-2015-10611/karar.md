@@ -1,0 +1,13 @@
+17. Hukuk Dairesi 2014/4551 E. , 2015/10611 K.
+
+"İçtihat Metni"MAHKEMESİ :Çayeli Asliye Hukuk Mahkemesi
+TARİHİ :05/11/2013
+NUMARASI :2012/231-2013/293
+
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın kısmen kabulüne dair verilen hükmün süresi içinde davacılar vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+- K A R A R -
+Davacılar vekili, 31/07/2010 tarihinde ... plakalı araç sürücüsü H.R. A.'ın, K.l P.'nin sevk ve idaresindeki .. plakalı araca tam kusuru ile çarpması sonucu meydana gelen trafik kazası neticesinde .. plakalı araç içerisinde yolcu olarak bulunan, davacılardan M.. A..'nun eşi, K.l E.ve Tunahan Al.'nun anneleri M. Al.'nun önce bitkisel hayata girecek şekilde yaralandığını, ardından da bitkisel hayattan kurtulamayarak 17/03/2012 tarihinde vefat ettiğini, kazaya sebebiyet veren aracın trafik sigortası poliçesinin davalı sigorta şirketi tarafından yapıldığını belirterek her bir davacı yönünden 250'şer TL destekten yoksun kalma tazminatının fazlaya ilişkin hakları saklı kalmak kaydıyla davalı Euro sigorta şirketinden sigorta limiti ile sınırlı olmak üzere dava tarihinden işleyecek yasal faizi ile birlikte tahsilini istemiştir.
+Davalı sigorta şirketi vekili, poliçeye göre teminatlarının 150.000 TL ile sınırlı olduğunu, bu meblağın gerçek kusur, gelir ve destek oranına göre belirleneceğini, kazanın meydana gelmesinde sigortalı araç sürücüsünün kusursuz olduğunu, müvekkil şirketlerinin temerrüde düşürülmediğini belirterek davanın reddini savunmuştur.
+Mahkemece, iddia, savunma ve toplanan kanıtlara göre; davanın kısmen kabulü ile,davacıların murisi M. Al.'nun 31/07/2010 tarihinde meydana gelen trafik kazası sonucunda 17/03/2012 tarihinde hayatını kaybetmesi nedeniyle; davacı eşi M.. A.. için hesaplanan 85.893,43 TL, davacı oğlu K. E. Al. için hesaplanan 9.278,98 TL,
+davacı oğlu Tu.Al. için hesaplanan 1.806,26 TL destekten yoksun kalma tazminatının sigorta limitleri ile sınırlı olmak üzere (150.000 TL) dava tarihinden itibaren uygulanacak yasal faizi ile birlikte davalı .....Sigorta A.Ş şirketinden alınarak davacılara verilmesine, fazlaya ilişkin talebin reddine karar verilmiş; hüküm, davacılar vekili tarafından temyiz edilmiştir.
+Dosya içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde, dayanılan delillerin tartışılıp değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre, davacılar vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA ve aşağıda dökümü yazılı 304,05 TL fazla alınan temyiz peşin harcın temyiz eden davacılara geri verilmesine 14.10.2015 gününde oybirliğiyle karar verildi.
