@@ -1,0 +1,15 @@
+19. Ceza Dairesi 2015/8856 E. , 2015/5621 K.
+
+"İçtihat Metni"Tebliğname No : 11 - 2011/321476
+MAHKEMESİ : Konya 5. Asliye Ceza Mahkemesi
+TARİHİ : 16/06/2011
+NUMARASI : 2010/833 (E) ve 2011/436 (K)
+SUÇ : 213 Sayılı Kanuna Aykırılık
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya incelendi, gereği görüşülüp düşünüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+1- Defter ve belgeleri gizlemek suçunun oluşabilmesi için, bunların vergi incelemesi amacıyla ibrazının istenmesi gerektiğinden, vergi suçu raporundan varlığı anlaşılan ve sanığa tebliğ edildiği belirtilen isteme yazısı ile tebliğe ilişkin evrakın aslı veya onaylı sureti istendikten sonra sanığın hukuki durumunun takdir ve tayini gerekirken, eksik kovuşturma sonucu yazılı şekilde karar verilmesi,
+2- 213 sayılı VUK’nın 359. maddesinin (a) fıkrasındaki cezanın alt sınırının, 08/02/2008 tarih ve 26781 sayılı Resmi Gazete’de yayımlanarak yürürlüğe giren 23/01/2008 tarih ve 5728 sayılı Kanunun 276. maddesi ile "altı ay” dan, "bir yıl” hapis cezasına yükseltilmesi, madde metninde 03/07/2009 tarih ve 27277 sayılı Resmi Gazete’de yayımlanan 16/06/2009 tarih ve 5904 sayılı Kanunun 23. maddesiyle yapılan değişiklikle de cezanın alt sınırının on sekiz aya yükseltilmiş olması karşısında, suç tarihi itibariyle anılan maddede öngörülen hapis cezasının asgari haddinin "on sekiz ay" olduğu gözetilmeden yazılı şekilde uygulama yapılarak eksik ceza tayini,
+3- 2005 takvim yılına ilişkin satış faturalarını vergi incelemesine esas olmak üzere merciine teslim etmediğinden bahisle eylemine uyan 213 sayılı Vergi Usul Kanununun 359/a-2 maddesi uyarınca cezalandırılması istemiyle kamu davası açılan sanık hakkında düzenlenen vergi inceleme raporlarında somut bir zarara yer verilmediği, ancak defter ve belgelerin incelemeye ibraz edilmemesinden dolayı, geçmiş dönemlere ilişkin vergi beyanları yeniden hesaplanmak suretiyle, bu vergiler tarh edilerek, bunlara bağlı bir kısım cezalara hükmedildiği, bir başka ifade ile tarh edilen bu vergi ve cezaların eylemden doğan zarar niteliğinde bulunmadıkları anlaşılmaktadır. Şu halde hüküm tarihi itibari ile engel olmayan sabıkası olan ve hakkında verilen cezası ertelenen sanık hakkında hükmün açıklanmasının geri bırakılması müessesesinin uygulanmasına engel oluşturabilecek somut bir zararın meydana geldiğinin kanıtlanamadığı cihetle, hüküm tarihinde yürürlükte bulunan CMK'nın 231. maddesinin zarar giderilmediğinden bahisle uygulanmaması,
+Kanuna aykırı ve sanık müdafiinin temyiz nedenleri bu itibarla yerinde görüldüğünden tebliğnameye uygun olarak HÜKMÜN BOZULMASINA, CMUK 326/son maddesi gereği sanığın kazanılmış hakkının saklı tutulmasına yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın esas/hüküm mahkemesine gönderilmesine, 14.10.2015 tarihinde oybirliğiyle karar verildi.
