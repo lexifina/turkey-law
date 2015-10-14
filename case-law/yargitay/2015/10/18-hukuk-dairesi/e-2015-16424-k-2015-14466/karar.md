@@ -1,0 +1,10 @@
+18. Hukuk Dairesi 2015/16424 E. , 2015/14466 K.
+
+"İçtihat Metni" MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Dava dilekçesinde, Kamulaştırma Yasasının 4650 Sayılı Yasayla değişik hükümleri uyarınca, .... İlçesi ... Köyü 102 ada 208 parsel sayılı taşınmazın kamulaştırma bedelinin tespiti ve idare adına tescili istenilmiştir. Mahkemece davanın kabulüne karar verilmiş, hüküm taraf vekillerince temyiz edilmiştir.
+Y A R G I T A Y K A R A R I
+Temyiz istemlerinin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+Dosyadaki yazılara, kararın dayandığı kanıtlarla yasal gerektirici nedenlere ve özellikle kanıtların takdirinde bir isabetsizlik görülmemesine göre sair temyiz itirazları yerinde değildir.
+Ancak;
+Mahkemenin ilk kararında tespit edilip idarece davalı adına bankaya yatırılan bedel ile bozmadan sonra saptanıp hüküm altına alınan bedel arasındaki farkın davalı tarafça bankadan çekilmesine kadar varsa işlemiş olan mevduat faiziyle birlikte davacı idareye ödenmesine karar verilmesi gerektiğinin düşünülmemesi ve tespit edilen bedelin ilk kararda hükmedilen bedelden daha düşük olduğu dikkate alınarak dava tarihinden ilk karar tarihine kadar faize hükmedilmesi gerekirken son karar tarihine kadar faize hükmedilmesi doğru değil ise de bu yanılgıların giderilmesi yeniden yargılama yapılmasını gerektirmediğinden gerekçeli kararın hüküm fıkrasının 1 nolu bendindeki ''TESPİTİNE" ibaresinden sonra gelen kısımların hükümden çıkarılarak yerlerine "davalı lehine 10.215,19 TL kamulaştırma bedeline 03.11.2008 tarihinden ilk karar tarihi olan 14.01.2009 tarihine kadar yasal faiziyle birlikte davacıdan alınarak davalıya verilmesine, fazla yatan 5.565,08 TL'nin davalı tarafça bankadan çekilmesine kadar varsa işlemiş olan mevduat faiziyle birlikte davalıdan alınarak davacıya verilmesine" ibarelerinin yazılması suretiyle 6100 sayılı HMK.ya 6217 sayılı Kanunla eklenen Geçici 3. madde gözetilerek HUMK.nun 438. maddesi uyarınca hükmün düzeltilmesine ve düzeltilmiş bu şekli ile ONANMASINA, temyiz peşin harcının istek halinde temyiz edenlerden davalı tarafa iadesine, 14.10.2015 gününde oybirliğiyle karar verildi.
