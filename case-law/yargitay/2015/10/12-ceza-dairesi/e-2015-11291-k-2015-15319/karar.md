@@ -1,0 +1,12 @@
+12. Ceza Dairesi 2015/11291 E. , 2015/15319 K.
+
+"İçtihat Metni"Tebliğname no : KYB - 2015/186865
+Mahkemesi : Muğla 2. Ağır Ceza Mahkemesi
+Karar Tarihi : 12/02/2015
+Numarası : 2015/167 Değişik iş
+
+Taksirle öldürme suçundan sanık C.. T..'ın, 5237 sayılı Türk Ceza Kanunu'nun 85/1 ve 62. maddeleri uyarınca 1 yıl 8 ay hapis cezası ile cezalandırılmasına, 5271 sayılı Ceza Muhakemesi Kanunu'nun 231/5-6. maddesi gereğince hükmün açıklanmasının geri bırakılmasına dair Marmaris 2. Asliye Ceza Mahkemesinin 11.11.2014 tarihli ve 2012/276 esas, 2014/323 sayılı kararına karşı şikayetçiler vekili tarafından yapılan itiraz üzerine verilen Muğla 2. Ağır Ceza Mahkemesinin 12.02.2015 tarihli ve 2015/167 değişik iş sayılı kararını kapsayan dosya incelendi.
+Yargıtay Ceza Genel Kurulunun 22.01.2013 tarihli ve 2012/10-534 esas, 2013/15 sayılı kararı uyarınca, itiraz merciinin yapacağı incelemeyi sadece 5271 sayılı Ceza Muhakemesi Kanunu'nun 231. maddesinin 6. fıkrasının (a) ve (c) bentlerinde yer alan suça ve sanığa ilişkin objektif (nesnel) uygulama koşullarının var olup olmadığı ile sınırlı olarak değil, hem maddi olay hem de hukuki yönden yapması gerektiği yönündeki açıklama nazara alınarak,
+Marmaris 2. Asliye Ceza Mahkemesinin 11.11.2014 tarihli ve 2012/276 esas, 2014/323 sayılı kararına yönelik yapılan incelemede, şikayetçi vekili Av. Elvan Küçükyıldız'ın 18.03.2014 tarihli müdahale talebini içerir dilekçesi değerlendirilerek, davaya katılma talebi hususunda bir karar verilmesi gerektiğinin gözetilmemesinde isabet görülmediğinden bahisle 5271 sayılı Ceza Muhakemesi Kanunu'nun 309. maddesi uyarınca anılan kararın bozulması lüzumu Adalet Bakanlığının 18.05.2015 gün ve 32154 sayılı kanun yararına bozma talebine atfen, Yargıtay Cumhuriyet Başsavcılığının 04.06.2015 gün ve 2015/186865 sayılı tebliğnamesi ile daireye ihbar ve dava evrakı tevdi kılınmakla;
+Dosya incelenerek gereği düşünüldü:
+Marmaris 2. Asliye Ceza Mahkemesinin 11.11.2014 tarihli ve 2012/276 esas, 2014/323 sayılı kararına karşı şikayetçiler vekili tarafından yapılan itiraz üzerine, merci Muğla 2. Ağır Ceza Mahkemesince 12.02.2015 tarihli, 2015/167 değişik iş sayılı kararın verildiği ve bu karara karşı kanun yararına bozma isteminde bulunulmamış olduğu anlaşılmakla, bu karara karşı 5271 sayılı CMK'nın 309. maddesi uyarınca kanun yararına bozma yoluna gidilip gidilmeyeceğinin takdirinden sonra gönderilmesinin temini için dosyanın Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 14.10.2015 tarihinde oybirliğiyle karar verildi.
