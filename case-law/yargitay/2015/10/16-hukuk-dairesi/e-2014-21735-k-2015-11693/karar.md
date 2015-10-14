@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2014/21735 E. , 2015/11693 K.
+
+"İçtihat Metni"MAHKEMESİ : ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sonucu ... Köyü çalışma alanında bulunan temyize konu 115 ada 88 parsel sayılı 1.643.59 metrekare yüzölçümündeki taşınmaz satın alma ve kazandırıcı zamanaşımı zilyetliği nedeniyle davalı .... adına tespit ve tescil edilmiştir. Davacı Hazine, davalı lehine zilyetlikle edinim koşullarının oluşmadığı ve taşınmazın devletin hüküm ve tasarrufu altındaki yerlerden olduğu gerekçesiyle tapu iptal ve tescil istemiyle, mümkün olmadığı takdirde yayla vasfıyla özel siciline kaydı talebiyle dava açmıştır. Mahkemece yapılan yargılama sonunda davanın kabulüne, temyize konu çekişmeli 115 ada 88 parsel sayılı taşınmazın davalı adına olan tapu kaydının iptali ile yayla olarak sınırlandırılmasına ve özel siciline kaydına karar verilmiş; hüküm, davalı .... ... vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, peşin yatırılan temyiz karar harcının talep halinde temyiz eden davalıya iadesine, 14.10.2015 gününde oybirliği ile karar verildi.
