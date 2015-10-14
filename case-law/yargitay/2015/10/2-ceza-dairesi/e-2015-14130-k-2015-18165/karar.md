@@ -1,0 +1,9 @@
+2. Ceza Dairesi 2015/14130 E. , 2015/18165 K.
+
+"İçtihat Metni"MAHKEMESİ : Asliye Ceza Mahkemesi
+SUÇ : Karşılıksız yararlanma, mühür bozma
+
+Dosya incelenerek gereği düşünüldü;
+1-Yargıtay Ceza Genel Kurulu'nun 09.12.2014 günlü, 455-541 sayılı kararına göre katılan kurumun mühürleme yetkisinin bulunduğu ve yapılan mühürleme işleminin geçerli bir mühürleme olduğu gözetilmeden katılan kurumun mühürleme tarihinden önce özelleştirilmesi nedeniyle eylemin 5237 sayılı TCK'nın 203. maddesindeki suçu oluşturmayacağı şeklindeki gerekçeyle sanığın mahkumiyeti yerine yazılı şekilde beraatine karar verilmesi,
+2-02.07.2012 tarihinde kabul edilerek, 28344 sayılı Resmi Gazete'de yayımlanan ve 05.07.2012 tarihinde yürürlüğe giren 6352 sayılı Yargı Hizmetlerinin Etkinleştirilmesi Amacıyla Bazı Kanunlarda Değişiklik Yapılması Ve Basın Yoluyla İşlenen Suçlara İlişkin Dava Cezaların Ertelenmesi Hakkında Kanun'un geçici 2. maddesinin l. fıkrası uyarınca aynı maddenin 2. fıkrası gereğince, bilirkişi tarafından hesap edilen 259,45 TL tutarındaki katılan kurumun suçtan doğan gerçek zararının tazmin edilmesi halinde sanık hakkında ceza verilmesine yer olmadığına karar verilmesi gerektiği gözetilerek, sanığa “katılan kurumun bilirkişi tarafından belirlenen 259,45 TL miktarındaki gerçek zararının yasal süre içerisinde giderilmesi halinde 6352 sayılı Yasa'nın geçici 2/2 maddesi gereğince hakkında ceza verilmesine yer olmadığına kararı verileceğine” dair bildirimde bulunularak sonucuna göre sanığın hukuki durumunun takdir ve tayini gerektiği gözetilmeden eksik inceleme ve araştırma sonucu yazılı biçimde hüküm kurulması,
+Bozmayı gerektirmiş, katılan vekilinin ve sanığın temyiz itirazları bu bakımdan yerinde görülmüş olduğundan, hükmün açıklanan nedenle BOZULMASINA, 14.10.2015 gününde oybirliğiyle karar verildi.
