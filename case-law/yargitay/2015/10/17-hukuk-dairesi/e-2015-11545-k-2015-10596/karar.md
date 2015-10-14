@@ -1,0 +1,5 @@
+17. Hukuk Dairesi 2015/11545 E. , 2015/10596 K.
+
+"İçtihat Metni"Davacı S.. Ş.., A.. Ş.. ve N.. G.. ile davalılar M.. B.. ve S.. D.. arasındaki dava hakkında Balıkesir 1. Asliye Hukuk Mahkemesi'nce verilen 25/04/2013 gün ve 2006/296 Esas 2013/95 Karar sayılı hükmün, Dairemizin 23/02/2015 gün ve 2013/16464-2015/3187 sayılı kararı ile bozulmasına karar verilmiş olup, süresi içinde davalı S.. D.. vekili tarafından kararın düzeltilmesi istenilmiş olmakla, dosya incelendi, gereği düşünüldü:
+- K A R A R -
+Dosya içeriğine, Yargıtay ilamında benimsenen gerektirici sebeplere göre 6100 Sayılı HMK.nın geçici 3. maddesinin 2.fıkrası delaletiyle 1086 Sayılı HUMK.nın 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteğinin REDDİNE, aynı Yasanın 442. maddesi uyarınca 251,00 TL para cezasının davalı S.. D..'den alınarak Hazineye gelir kaydettirilmesine ve aşağıda dökümü yazılı 57,60 TL peşin harcın karar düzeltme harcına mahsubuna 14/10/2015 tarihinde oybirliğiyle karar verildi.
