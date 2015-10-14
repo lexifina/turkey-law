@@ -1,0 +1,11 @@
+4. Hukuk Dairesi 2015/12343 E. , 2015/11401 K.
+
+"İçtihat Metni"MAHKEMESİ : Ankara 21. Asliye Hukuk Mahkemesi
+TARİHİ : 11/06/2015
+NUMARASI : 2014/457-2015/336
+
+Davacılar Y.. P.. ve diğeri vekili Avukat Muharrem tarafından, davalılar S.. Ç.. ve diğeri aleyhine 17/09/2012 gününde verilen dilekçe ile manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne dair verilen 11/06/2015 günlü kararın Yargıtay’ca incelenmesi davacılar vekili ve davalı Ö.. Ş.. vekili tarafından süresi içinde istenilmekle temyiz dilekçelerinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Mahkemece verilen karar, davacılar vekili tarafından da temyiz edilmiş; fakat temyiz harcını yatırmadıkları görülmüştür.
+Hukuk Usulü Muhakemeleri Kanunu’nun değişik 434. maddesinin üçüncü fıkrası hükmüne göre temyiz dilekçesi verilirken gerekli harç ve giderlerin tamamı ödenir. Bunların eksik ödenmiş olduğu sonradan anlaşılırsa, kararı veren hakim veya mahkeme başkanı tarafından verilecek yedi günlük kesin süre içinde tamamlanması aksi halde temyizden vazgeçilmiş sayılacağı hususu temyiz edene yazılı olarak bildirilir. Verilen kesin süre içinde harç ve giderler tamamlanmadığı takdirde mahkemece kararının temyiz edilmemiş sayılmasına karar verilir. 25/01/1985 günlü, Esas: 1984/5 ve Karar: 1985/1 sayılı Yargıtay İçtihadı Birleştirme Kararına göre, harca tabi olmasına rağmen mahkeme kalemince harç hesap edilip ilgilisinden istenilmeden ve dolayısıyla harç alınmadan temyiz defterine kaydedilen temyiz dilekçeleri hakkında da sözü edilen fıkrada öngörülen eksik harç ödenmesi halinde yapılacak işlemle ilgili kuralın kıyasen uygulanması ve bu durumda dilekçenin temyiz defterine kaydedildiği tarihte temyizin yapılmış sayılması gerekir.
+Şu halde, davacılar vekili kararı temyiz etmesine rağmen, temyiz harcının yatırılmaması nedeniyle mahkemece yukarıda açıklandığı şekilde işlem yapılmaması uygun görülmemiş, açıklanan işlemin yerine getirilmesi için dosyanın geri çevrilmesi gerekmiştir.
+SONUÇ: Dosyanın, yukarıda belirtildiği şekilde işlem yapılması için GERİ ÇEVRİLMESİNE 14/10/2015 gününde oybirliğiyle karar verildi.
