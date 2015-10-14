@@ -1,0 +1,13 @@
+19. Hukuk Dairesi 2014/15362 E. , 2015/12792 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki menfi tespit davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın reddine yönelik olarak verilen hükmün davacılar vekilince duruşmalı olarak temyiz edilmesi üzerine ilgililere çağrı kağıdı gönderilmişti. Belli günde davacılar vek. Av. ... gelmiş, diğer taraftan kimse gelmemiş olduğundan onların yokluğunda duruşmaya başlanarak hazır bulunan avukatın sözlü açıklamaları dinlenildikten ve temyiz dilekçesinin süresinde olduğu anlaşıldıktan sonra dosya incelendi, gereği konuşulup düşünüldü.
+
+- K A R A R -
+
+Davacılar vekili, müvekkilinin keşideci ve avalisti, davalılardan ....’nin lehdarı, diğer davalı ... Köprülüoğlu’nun ciro yoluyla hamili olarak yer aldığı bonoya dayalı olarak davalı hamil tarafından müvekkilleri aleyhine takip yapılmış ise de, bu senedin hizmet akdi sözleşmesi kapsamında teminat olarak davalı lehtara teslim edildiğini ancak bedelsiz bulunduğunu, buna rağmen yetkiliye ait olmayan ciranta imzasıyla davalı hamile intikal ettirildiğini, bedelsiz senedin usulsüz şekilde ciro yapıldığını, senette avalist olarak ... adına atılan imzanın da bu davacıya ait bulunmadığını belirterek, takibe konu senetten dolayı davalılara borçlu olunmadığının tesbitine, %40 oranında tazminatın davalılardan tahsiline karar verilmesini talep ve dava etmiştir.
+Davalı ... vekili, davalılardan ...’ın, diğer davalı .... adına borcuna karşılık ciro etmek suretiyle takibe konu senedi müvekkiline verdiğini, bu senedin teminat senedi olduğuna dair yazılı delil bulunmadığını ve ciro silsilesinde kopukluk olmadığını bildirerek, davanın reddi gerektiğini savunmuştur.
+Diğer davalılar davaya cevap vermemiştir.
+Mahkemece, yapılan yargılamada toplanan delillere göre, davacı yanın takibe konu senedin teminat senedi olduğuna dair iddialarını usulüne uygun delillerle kanıtlayamadığı gibi, imzaların iskiklali prensibi uyarınca, davacının davalı lehtarın imzasının sahte olduğuna dair iddiaları ileri süremeyeceği ve böylece ciro silsilesinde bir kopukluk bulunmadığı gerekçesiyle, kanıtlanamayan davanın reddine karar verilmiş, hüküm davacılar vekilince temyiz edilmiştir.
+Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere ve özellikle davacılardan ...’un icra dosyasında bulunan 14/05/2012 tarihli haciz tutanağında yer alan borcu kabul beyanının kendisini bağlayıcı nitelikte olmasına göre, davacılar vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenden alınmasına, 14.10.2015 gününde oybirliğiyle karar verildi.
