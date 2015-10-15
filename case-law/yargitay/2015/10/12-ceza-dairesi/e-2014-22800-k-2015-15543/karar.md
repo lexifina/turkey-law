@@ -1,0 +1,13 @@
+12. Ceza Dairesi 2014/22800 E. , 2015/15543 K.
+
+"İçtihat Metni"Tebliğname No : 12 - 2014/159883
+Mahkemesi : Tokat Ağır Ceza Mahkemesi
+Tarihi : 14/03/2014
+Numarası : 2013/318 - 2014/116
+Suç : Taksirle öldürme
+
+Taksirle öldürme suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü:
+13.09.2013 günü saat 19:30 sıralarında sanık sürücü O.. M..'nin traktörün arkasında takılı olan römorkun kum ve sac levhalarla, traktör kabinindeki ışıkları kapatacak şekilde yüklü ve römork arkasında ışıklandırma veya reflektör bulunmayan traktörü ile yerleşim yeri dışında, 7 metre genişliğinde, aydınlatması olmayan, yol yapım çalışması nedeniyle iki yönlü, kuru, düz, eğimsiz, asfalt kaplama yolda seyir halindeyken, olay mahalline geldiğinde, aynı istikamete arkasından gelmekte olan sürücü B.. K.. yönetimindeki otomobilin ön kısımları ile traktör römorkunun sol arka köşesi ve sol tekerlek kısımlarına çarpması ve 1 kişinin ölümü ile sonuçlanan olayda, römork üzerinde, arkasında reflektör veya ışıklı uyarı cihazının olmadığı, kabin üst kısmında bulunan flaşörün sönük vaziyette olduğu, römork üzerinde bulunan yükün kabin üzerindeki ışıkların görülmesini engellediğine ilişkin olay yeri inceleme raporu ve olay yeri inceleme tutanağı gözetilerek, sanığın traktöre kapasitesinin üzerinde yük yükleyerek, aydınlatma olmayan yolda, reflektör ve tepe lambasının görünürlüğünü ortadan kaldırmak suretiyle sonucu öngördüğü ve eyleminde bilinçli taksir koşullarının oluştuğu, tayin olunan cezasında bu nedenle TCK'nın 22/3. maddesi uyarınca arttırım yapılması gerektiğinin gözetilmemesi, aleyhe temyiz olmadığından bozma sebebi yapılmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafiinin kusura, hükmün açıklanmasının geri bırakılması kararı verilmesi gerektiğine ve sair temyiz itirazlarının reddine, ancak;
+Sanık hakkında hükmedilen hapis cezasından TCK'nın 62. maddesi gereğince indirim yapılırken hesap hatası sonucu 2 yıl 1 ay yerine, 1 yıl 13 ay hapis cezasına hükmedilmesi,
+Kanuna aykırı olup, hükmün bu nedenlerle 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılamayı gerektirmeyen bu konuda, aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden hüküm fıkrasının 2. bendinde yer alan "1 yıl 13 ay" ibaresinin "2 yıl 1 ay" olarak düzeltilmesi suretiyle, sair yönleri usul ve yasaya uygun bulunan hükmün isteme uygun olarak DÜZELTİLEREK ONANMASINA, 15/10/2015 tarihinde oybirliğiyle karar verildi.
