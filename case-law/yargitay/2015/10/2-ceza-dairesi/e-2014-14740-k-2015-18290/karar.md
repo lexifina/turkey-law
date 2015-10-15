@@ -1,0 +1,9 @@
+2. Ceza Dairesi 2014/14740 E. , 2015/18290 K.
+
+"İçtihat Metni"MAHKEMESİ : Asliye Ceza Mahkemesi
+SUÇ : Suç eşyasının satın alınması veya kabul edilmesi
+
+Dosya incelenerek gereği düşünüldü;
+TCK'nın 165. maddesinde düzenlenen suç eşyasının satın alınması, kabul edilmesi suçunda uygulama imkanı bulunmayan aynı Kanun'un 168/1. maddesi uyarınca sanığın cezasında indirim yapılarak sanığa eksik ceza tayini aleyhe temyiz bulunmadığından bozma nedeni yapılmamış ve sanığın lehe hükümlerin uygulanması yönünde bir talebi bulunmadığı dosya kapsamından anlaşılmakla mahkemenin kabul ve uygulamasında isabetsizlik görülmediğinden bu yöndeki bozma düşüncesine iştirak edilmemiş, dosya içeriğine göre sair temyiz itirazları yerinde görülmemiştir. Ancak,
+5271 sayılı CMK'nın 324/4. maddesi uyarınca Devlete ait yargılama giderlerinin 6183 sayılı Amme Alacaklarının Tahsil Usulü Hakkında Kanun'un 106. maddesindeki terkin edilmesi gereken (20,00 TL dahil) tutardan az olması halinde bu giderin Devlet Hazinesi'ne yükletilmesine karar verilmesi gerekirken sanıktan tahsiline karar verilmesi,
+Bozmayı gerektirmiş, o yer Cumhuriyet savcısının temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 1412 sayılı CMUK'nın 321. maddesi gereğince BOZULMASINA, ancak bu aykırılığın aynı Kanun'un 322. maddesine göre düzeltilmesi mümkün olduğundan, hüküm fıkrasının yargılama giderleriyle ilgili bölümdeki 14,00 TL den ibaret yargılama giderinin 6183 sayılı Amme Alacaklarının Tahsili Usulü Hakkında Kanun'un 106. maddesindeki terkin edilmesi gereken tutardan daha az olması nedeniyle 5271 sayılı CMK'nın 324/4. maddesi gereğince Devlet Hazinesi'ne yüklenilmesine'' karar verilmek suretiyle diğer yönleri usul ve yasaya uygun olan hükmün DÜZELTİLEREK ONANMASINA, 15.10.2015 tarihinde oy birliğiyle karar verildi.
