@@ -1,0 +1,10 @@
+12. Hukuk Dairesi 2015/12258 E. , 2015/24650 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki borçlu tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi .... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+6098 Sayılı Türk Borçlar Kanunu'nun 622-623. maddeleri gereğince adi ortaklıkta her ortak şirketin kârına iştirak hakkına sahip olduğundan, ortağın kişisel alacaklıları, borçlu ortağın şirketteki kâr payını haczettirebilirler. Ayrıca, aynı Kanunun 638. maddesine göre, adi ortaklığın tasfiye edilmesi halinde borçluya isabet edecek tasfiye payının da haczi mümkün bulunmaktadır. Ne var ki, henüz adi ortaklığa ait kazancın ortaklar arasında taksim edilmediği veya ortaklığın tasfiyesi halinde borçlu ortağa isabet edecek tasfiye payının belirlenmediği bir aşamada, adi ortaklığın yaptığı işin karşılığında üçüncü kişiden olan alacağının haczi mümkün değildir (Hukuk Genel Kurulu’nun 03.04.2013 gün ve E: 2012/12-863, K: 2013/432 sayılı ilamı).
+Nihayet, ortaklık geliri henüz taksim edilmeden, onun üzerinde bütün ortakların iştirak halinde mülkiyet hakları vardır (Hukuk Genel Kurulu’nun 10.04.1991 gün, E:1991/13-76, K:1991/199 sayılı ve 10.12.2014 tarih, 2013/12-1233 esas, 2014/1014 karar sayılı ilamları).
+Açıklanan bu hükümlere aykırı olarak adi ortaklığın malları üzerine haciz konulması halinde bu husus, ortaklardan her biri tarafından şikayet konusu yapılabilir.
+O halde mahkemece, şikayetin kabulüne karar verilmesi gerekirken, yazılı gerekçeyle istemin reddi isabetsizdir.
+SONUÇ : Borçlunun temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 15.10.2015 gününde oybirliğiyle karar verildi.
