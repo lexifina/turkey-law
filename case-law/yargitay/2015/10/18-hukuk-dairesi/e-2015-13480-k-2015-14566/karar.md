@@ -1,0 +1,11 @@
+18. Hukuk Dairesi 2015/13480 E. , 2015/14566 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Dava dilekçesinde, Kamulaştırma Yasasının 4650 Sayılı Yasayla değişik hükümleri uyarınca, ... İli .... İlçesi ... Köyü 143 ada 64 parsel sayılı taşınmazın kamulaştırma bedelinin tespiti ve idare adına tescili istenilmiştir. Mahkemece davanın kabulüne karar verilmiş, hüküm davalı ... ve davacı vekili tarafından temyiz edilmiştir.
+
+Y A R G I T A Y K A R A R I
+Temyiz istemlerinin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+Dosyadaki yazılara, kararın dayandığı kanıtlarla yasal gerektirici nedenlere ve özellikle kanıtların takdirinde bir isabetsizlik görülmemesine göre sair temyiz itirazları yerinde değildir.
+Ancak;
+Davacı idare tarafından fazla yatırılan bedelin davalı tarafından bankadan çekilmesine kadar varsa işlemiş mevduat faizi ile iadesi yerine fazla yatırılan bedelin davalı tarafından bankadan çekilinceye kadarki nemaları ve hesaptan çekildikten sonraki dönem yönünden yasal faizi ile iadesine karar verilmesi ve mahkemece tespit edilen kamulaştırma bedeli mahkemenin ilk kararı ile birlikte davalılara ödenmesine karar verildiğinden işletilecek faizin ilk karar tarihine kadar olacağının hükümde gösterilmemiş olması doğru değil ise de; bu hususların düzeltilmesi yeniden yargılama yapılmasını gerektirmediğinden, gerekçeli kararın (3) numaralı fıkrasının ikinci satırında yer alan “ karar tarihine” ibarelerinin metinden çıkartılarak yerine “ilk karar tarihi olan 31.01.2013” ibarelerinin yazılması, (4) numaralı fıkrada yer alan “hesaptan çekilinceye kadarki birikmiş nemaları ile hesaptan çekildikten sonraki dönem yönenden yasal faiziyle birlikte davalıdan alınarak davacılara verilmesine” ibarelerinin metinden çıkartılarak yerine “bankadan çekilmesine kadar varsa işlemiş mevduat faizi ile birlikte davalılardan alınarak davacıya verilmesine” ibarelerinin yazılması suretiyle 6100 sayılı HMK.ya 6217 sayılı Kanunla eklenen Geçici 3. madde gözetilerek HUMK.nun 438. maddesi uyarınca hükmün düzeltilmesine ve düzeltilmiş bu şekli ile ONANMASINA, temyiz peşin harcının istek halinde temyiz edenlerden davalı tarafa iadesine, 15.10.2015 gününde oybirliğiyle karar verildi.
