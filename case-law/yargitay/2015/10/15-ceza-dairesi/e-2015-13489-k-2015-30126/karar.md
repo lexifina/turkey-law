@@ -1,0 +1,14 @@
+15. Ceza Dairesi 2015/13489 E. , 2015/30126 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ : Isparta 1. Ağır Ceza Mahkemesi
+
+SUÇ : Hizmet nedeniyle güveni kötüye kullanma
+
+Dosya incelenerek gereği düşünüldü:
+Güveni kötüye kullanma suçunun oluşabilmesi için; failin bir malın zilyedi olması,malın iade edilmek veya belirli bir şekilde kullanmak üzere faile rızayla tevdi ve teslim edilmesi, failin kendisine verilen malı, veriliş gayesinin dışında, zilyedi olduğu malda malikmiş gibi satması, rehnetmesi tüketmesi, değiştirmesi veya bozması ve benzeri şekillerde tasarrufta bulunması ya da devir olgusunu inkar etmesi şeklinde, kendisine veya başkasına yarar sağlaması gerekmektedir.
+Müştekinin, 32 DP 431 plakalı aracının kasko sigortasını 21/03/2007 tarihinde Ergoisviçre adlı Sigorta şirketinin Isparta acenteliğini yapan sanığa yaptırıp, primlerinin tamamını zamanında acenteye yatırdığı, ancak sanığın müştekiden tahsil ettiği primleri şirketin Antalya bölge müdürlüğüne göndermeyip uhdesinde tuttuğu, müştekinin aracının Antalya İlinde bir kazaya karışması nedeni ile kasko şirketine müracaat ettiğinde durumun tespit edildiği, bu şekilde sanığın üzerine atılı suçu işlediğinin iddia edildiği olayda, sanık savunması, mağdur ifadesi, kasko sigorta poliçesi ve tüm dosya kapsamına göre suçun sanık tarafından işlendiği sabit olmakla bu gerekçelere dayanan mahkemenin kabulünde aşağıda belirtilen neden dışında bir isabetsizlik bulunmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafiinin yerinde görülmeyen temyiz itirazlarının reddine, Ancak;
+Mahkeme masrafı olarak yapılan toplam 11,60 TL yargılama giderinin 6183 sayılı Kanunun 106/1. maddesinde belirlenen 20 TL'den az olması nedeniyle 6352 sayılı Kanunun 100. maddesi ile eklenen 5271 sayılı CMK'nın 324/4 maddesi gereğince Devlet Hazinesine yükletilmesi yerine sanıktan tahsiline karar verilmesi,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün açıklanan nedenle tebliğnameye aykırı olarak BOZULMASINA, bozma nedeni yeniden yargılama yapılmasını gerektirmediğinden, 5320 sayılı Kanunun 8/1. maddesi yollamasıyla 1412 sayılı CMUK'nın 322. maddesinin verdiği yetkiye dayanılarak, hüküm fıkrasında yargılama giderleri ile ilgili bölümde yer alan ''sanıktan alınarak hazineye gelir kaydına'' ibaresinin çıkarılarak, yerine ''6183 sayılı Amme Alacaklarının Tahsil Usulü Hakkında Kanunun 106. maddesindeki terkin edilmesi gereken tutardan az olması nedeniyle 5271 sayılı CMK'nın 324/4. maddesi uyarınca Devlet Hazinesine yüklenmesine” ibaresinin eklenmesi suretiyle, diğer yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 15.10.2015 tarihinde oybirliğiyle karar verildi.
