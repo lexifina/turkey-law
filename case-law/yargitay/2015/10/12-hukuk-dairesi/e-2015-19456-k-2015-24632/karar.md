@@ -1,0 +1,8 @@
+12. Hukuk Dairesi 2015/19456 E. , 2015/24632 K.
+
+"İçtihat Metni"MAHKEMESİ : Düziçi (İcra Hukuk) Asliye Hukuk Mahkemesi
+TARİHİ : 27/05/2014
+NUMARASI : 2014/16-2014/42
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının onanmasını mutazammın 31.03.2015 tarih ve 2014/28825 Esas, 2015/7959 Karar sayılı daire ilamının müddeti içinde tashihen tetkiki davalı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+Düzeltilmesi istenen Yargıtay ilamıyla bunda atıf yapılan mahkeme kararında yazılı gerekçeler ve dosyada mevcut belgeler karşısında karar düzeltme isteği yerinde görülmediği gibi HUMK. nun 440. maddesinde yazılı dört halden hiç birine de uymadığından İİK.nun 366. ve HUMK.nun 442. maddeleri uyarınca (REDDİNE), takdiren 250,00 TL para cezasının karar düzeltme isteyenden alınmasına, harç alınmasına yer olmadığına, 15.10.2015 gününde oybirliğiyle karar verildi.
