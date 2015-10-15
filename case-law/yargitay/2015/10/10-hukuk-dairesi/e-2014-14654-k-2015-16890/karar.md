@@ -1,0 +1,4 @@
+10. Hukuk Dairesi 2014/14654 E. , 2015/16890 K.
+
+"İçtihat Metni"Sosyal Güvenlik Kurumu Başkanlığı adına Av. H.. S.. ile 1-T.. Ş... 2- N.. M.. arasındaki dava hakkında Elazığ İş Mahkemesinden verilen 15.01.2014 günlü ve 2011/741-2014/43 sayılı hükmün, davacı Kurum avukatı tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Dava konusu olaya ilişkin ceza dava dosyasında verilen kararda davalı işveren şirkette vardiya sorumlusu olan M. G. hakkında taksirle adam öldürme suçundan Cumhuriyet Savcılığına suç duyurusunda bulunulmasına karar verildiği görülmekle, M.G. hakkındaki ceza dosyasının araştırılıp, dosya alındıktan sonra, gönderilmek üzere; dosyanın mahalline GERİ ÇEVRİLMESİNE, bu eksiklikler giderilip dosya geldikten sonra temyiz itirazlarının incelenmesine 15.10.2015 gününde oybirliğiyle karar verildi.
