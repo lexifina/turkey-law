@@ -1,0 +1,13 @@
+9. Ceza Dairesi 2015/9660 E. , 2015/6635 K.
+
+"İçtihat Metni"Mahkemesi : Ağır Ceza
+Suç : Uyuşturucu madde ticareti yapma
+Hüküm : 1- Sanık ... ve ... haklarında TCK'nın 188/3, 62/1, 52/2-4, 53, 63 ve 4. maddeleri uyarınca mahkumiyet 2- Sanık ... hakkında TCK'nın 188/3, 62/1, 52/2-4, 53, 58, 63 ve 4. maddeleri uyarınca mahkumiyet 3- Sanık ... hakkında TCK'nın 188/3, 43, 62/1, 52/2-4, 53, 63 ve 4. maddeleri uyarınca mahkumiyet 4- Sanık ... hakkında TCK'nın 188/3, 39, 62/1, 52/2-4, 53, 63 ve 4. maddeleri uyarınca mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+Kısa kararda sanık "...'ın" adının ... olarak yazılması ile gerekçeli karar başlığında sanıklar ... ve ...'ın suç tarihlerinin “09.05.2014 - 16.07.2014'' yerine “09.05.2015” olarak ve sanık...'nun suç tarihinin ''05.05.2014 - 16.07.2014'' yerine ''05.05.2014-18.05.2014'' olarak gösterilmesi mahallinde düzeltilmesi mümkün maddi hatalar kabul edilmiştir.
+Tekerrüre esas sabıkası bulunan sanık... hakkında TCK'nın 58/6. maddesinin uygulanmaması,
+Tüm dosya kapsamına göre sanık ...’ın diğer sanık... ile eylem ve fikir birliği içinde hareket ettiği anlaşıldığından TCK'nın 39/2-c maddesinde belirtilen suçun işlenmesine yardım ederek icrasını kolaylaştıran sıfatıyla değil, TCK'nın 37/1. maddesi gereğince uyuşturucu madde ticareti yapma fiilini birlikte gerçekleştiren kişi sıfatıyla sorumlu tutulması gerektiği gözetilmeksizin yazılı şekilde uygulama yapılarak anılan sanık hakkında eksik ceza tayini aleyhe temyiz bulunmadığından bozma nedeni yapılmamıştır.
+Yapılan yargılama sonunda aşamalarda ileri sürülen iddia ve savunmaların toplanan tüm delillerle birlikte gerekçeli kararda tartışılıp sanıkların suçunun sübutu kabul, olay niteliğine ve kovuşturma sonuçlarına uygun şekilde vasfı tayin edilmiş, cezayı azaltıcı sebebin niteliği takdir kılınmış, incelenen dosyaya göre verilen hükümlerde eleştiri ve düzeltme nedeni dışında bir isabetsizlik görülmemiş olduğundan, sanıklar... ve... müdafileri ile sanıklar... ve ...'nun yerinde görülmeyen diğer temyiz itirazlarının reddine, ancak;
+Suça konu uyuşturucu maddenin TCK'nın 54. maddesinin 4. fıkrası yerine anılan kanunun 4. maddesi gereğince müsaderesine karar verilmesi,
+Kanuna aykırı olup, hükümlerin bu nedenle BOZULMASINA, bu hususun yeniden yargılama yapılmaksızın CMUK'nın 322. maddesine göre düzeltilmesi mümkün bulunduğundan; hüküm fıkrasının müsadereye ilişkin bölümünde yer alan ''TCK 4 maddesi'' ibaresinin hüküm fıkrasından çıkarılarak yerine ''TCK'nın 54/4. maddesi'' ibaresinin yazılması suretiyle, diğer yönleri usul ve kanuna uygun olan hükümlerin DÜZELTİLEREK ONANMASINA, 15.10.2015 tarihinde oybirliğiyle karar verildi.
