@@ -1,0 +1,7 @@
+19. Hukuk Dairesi 2014/15464 E. , 2015/12895 K.
+
+"İçtihat Metni"Asıl ve birleşen dosya davacıları 1- .... 2- .... vek.Av. ... ile asıl ve birleşen dosya davalısı .... vek. Av.... aralarındaki birleşen itirazın iptali-menfi tespit davaları hakkında .... Asliye Ticaret Mahkemesinden verilen 22.05.2014 gün ve 2009/1029 E. 2014/155 K. sayılı hükmün asıl ve birleşen dosya davalısı vekilince duruşmalı olarak temyiz edilmesi üzerine ilgililere çağrı kağıdı gönderilmişti. Belli günde davacı .... yetkili temsilcisi ..., davacılar vekilleri Av. ... ve Av. ... ile davalı vek. Av. ...'ün gelmiş olmalarıyla duruşmaya başlanarak hazır bulunan davacı şirket yetkili temsilicisi ve avukatların sözlü açıklamaları dinlenildikten ve temyiz dilekçesinin süresinde olduğu anlaşıldıktan sonra dosya incelendi, gereği konuşulup düşünüldü.
+
+- K A R A R -
+
+Hükmü temyiz eden asıl ve birleşen dosya davalısı vekili tarafından, asıl davaya ilişkin nisbi temyiz harcı yatırılmış ise de, asıl ve birleşen davaların bağımsızlıklarını korudukları gözetilerek, temyiz istemine konu birleşen davaya ilişkin olarak da Harçlar Kanununa göre nisbi temyiz harcı yatırılması gerekirken, temyiz harcının yatırılmaması nedeniyle eksik harcın tamamlanması için muhtıra çıkarılarak HUMK’un 434/3 maddesi uyarınca işlem yapıldıktan sonra sonucuna göre gönderilmesi için dosyanın yerel mahkemesine GERİ ÇEVRİLMESİNE, 15.10.2015 gününde oybirliğiyle karar verildi.
