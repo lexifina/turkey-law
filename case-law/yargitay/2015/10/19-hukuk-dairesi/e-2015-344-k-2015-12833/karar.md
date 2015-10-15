@@ -1,0 +1,7 @@
+19. Hukuk Dairesi 2015/344 E. , 2015/12833 K.
+
+"İçtihat Metni" Davacı ... vek.Av.... ile davalılar 1-....vek.Av.... 2-.... vek.Av.... 3-...-... vek.Av.... arasında görülen dava hakkında .... Asliye Ticaret Mahkemesinden verilen 21/11/2013 gün ve 2012/221-2013/294 E.K.sayılı hükmün süresi içinde temyiz posta masrafı yatırılmadığından temyiz talebinden vazgeçilmiş sayıldığından, temyiz isteminin reddine ilişkin Dairemizin 03.06.2014 gün ve 2014/6596-10456 E.K. sayılı ilamına karşı davacı vekili tarafından süresi içinde temyiz gideri yatırıldığı belirtilerek başvuru yapılmış olmakla dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+
+Mahkemece çıkarılıp tebliğ edilen muhtırada verilen kesin süre içinde temyiz posta giderlerinin yatırılmadığı gerekçesiyle “…HUMK.nun 434/3.maddesi uyarınca davacı vekilinin temyiz talebinden vazgeçmiş sayılması nedeniyle temyiz isteminin reddi”ne ilişkin Dairemizce verilen karara karşı, muhtırada verilen süre içinde giderin yatırıldığı ileri sürülerek başvuruda bulunulması üzerine yapılan incelemede, davacı vekilince temyiz posta masrafının muhtırada verilen kesin süre içinde yatırılmadığı anlaşılmakla talebin reddine karar verilmesi gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin maddi hatanın giderilmesi talebi yerinde görülmediğinden REDDİNE, peşin harcın istek halinde iadesine, 15.10.2015 gününde oybirliğiyle karar verildi.
