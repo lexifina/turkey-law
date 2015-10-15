@@ -1,0 +1,14 @@
+21. Ceza Dairesi 2015/2521 E. , 2015/3948 K.
+
+"İçtihat Metni"Tebliğname No : 11 - 2011/375613
+MAHKEMESİ : Küçükçekmece 5. Asliye Ceza Mahkemesi
+TARİHİ : 27/06/2011
+NUMARASI : 2008/937 (E) ve 2011/576 (K)
+SUÇ : Resmi belgede sahtecilik
+
+Resmi belgede sahtecilik suçundan hüküm kurulurken uygulama maddesinin TCK'nun 204/1. maddesi yerine 104/1. maddesi olarak yanlış yazılması hususu mahallinde düzeltilmesi mümkün maddi hata olarak kabul edilmiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma sonuçlarına uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre Cumhuriyet savcısının yerinde görülmeyen sair temyiz itirazlarının reddine,
+Ancak;
+1-Sanık hakkında, hükmün açıklanmasının geri bırakılmasına yer olmadığına karar verilirken, 5271 sayılı CMK’nun 231. maddesinde sayılan nesnel (objektif) ve öznel koşulların değerlendirilip buna ilişkin gerekçelerin gösterilmesi gerektiği, sanığın adli sicil kaydına göre engel hükümlülüğünün bulunmadığı, dolayısıyla hükmün açıklanmasının geri bırakılmasına karar verilmesi için aranan 5271 sayılı CMK’nun 231/6-a maddesinde gösterilen, “kasıtlı suçtan mahkum olmama” nesnel (objektif) koşulunun bulunduğu, aynı Yasanın 231/6-c maddesinde gösterilen ve hükmün açıklanmasının geri bırakılmasına ilişkin nesnel (objektif) koşullardan bir diğeri olan suçun işlenmesi ile mağdurun veya kamunun uğradığı zararın aynen iade, suçtan önceki hale getirme veya tazmin suretiyle tamamen giderilmesinde esas alınacak zararın, kanaat getirici basit bir araştırmayla belirlenecek maddi zarar olduğu, manevi zararın bu kapsama dahil edilmemesi gerektiği, somut olayda sanığa yüklenen suçtan dolayı herhangi bir zarar doğmadığı gözetilerek, sanık hakkında 5271 sayılı CMK’nun 231. maddesinin 6. fıkrasının (b) bendinde belirtilen, 'sanığın kişilik özellikleri ile duruşmadaki tutum ve davranışları göz önünde bulundurularak sonucuna göre sanığın hukuki durumunun belirlenmesi gerekirken, “sanığın müştekinin zararlarını tam olarak karşılamadığı” şeklindeki yasal ve yeterli olmayan gerekçe ile sanık hakkında hükmün açıklanmasının geri bırakılmasına yer olmadığına karar verilmesi,
+2-5237 sayılı TCK'nun 51/7. maddesinde "hükümlünün deneme süresi içinde kasıtlı bir suç işlemesi veya kendisine yüklenen yükümlülüklere hakimin uyarısına rağmen uymamakta ısrar etmesi halinde ertelenen cezanın kısmen veya tamamen infaz kurumunda çektirilmesine karar verileceğinin" belirtilmesi karşısında; mahkemece "denetim süresi içinde kasıtlı bir suç işlemesi halinde ertelenen cezanın aynen yerine getirilmesine" karar verilerek infazı kısıtlayacak şekilde hüküm tesisi,
+Yasaya aykırı, Cumhuriyet savcısının temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden 5320 Sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 Sayılı CMUK. nun 321. maddesi uyarınca istem gibi BOZULMASINA, 15.10.2015 gününde oybirliğiyle karar verildi.
