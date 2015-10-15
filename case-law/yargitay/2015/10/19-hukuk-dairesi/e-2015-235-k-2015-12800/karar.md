@@ -1,0 +1,12 @@
+19. Hukuk Dairesi 2015/235 E. , 2015/12800 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki itirazın iptali davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kabulüne yönelik olarak verilen hükmün süresi içinde davalı tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+
+- K A R A R -
+
+Davacı vekili; müvekkili şirketin davalının dava dışı bankadan kullandığı kredinin borcunu kefil sıfatıyla ödediğine ilişkin 21.09.2010 tarihli ödeme dekontuna istinaden alacağının tahsili için davalı aleyhine başlattığı icra takibinin davalının haksız kısmi itirazı ile durduğunu belirterek, davalının itirazının iptali icra takibinin devamına ve %40'dan az olmamak üzere icra inkar tazminatına karar verilmesini talep ve dava etmiştir.
+Davalı davaya cevap vermemiştir.
+Mahkemece yapılan yargılama ve toplanan delillere göre; davalı tarafın ödeme emrine itirazında takip konusu alacağın 19.000-TL'lik kısmının davacıya verilen çekle ödendiğini belirterek asıl alacağın 19.000-TL'lik kısmına ve alacağa işlemiş faize itiraz ettiği, sözkonusu ...na ait 15.10.2010 keşide tarihli çekle ilgili olarak ... Cumhuriyet Başsavcılığı'nın 2013/59325 hazırlık sayılı soruşturma dosyasında düzenlenen 20.11.2013 tarihli Adli Tıp Kurumu Fizik İhtisas Dairesi'nin raporunda ... adına atılan imzanın basit tersimli bir imza olması nedeniyle aidiyetinin tespit edilemediğinin bildirildiği, bilirkişi ... tarafından hazırlanan 28.04.2014 tarihli bilirkişi raporunda sözkonusu çekin davalı tarafından dava konusu alacağın karşılığı olarak davacı şirkete verilen bir çek olmadığı, dava dışı ... tarafından ticari ilişkiden kaynaklanan borcu karşılığında davacıya verilen bir çek olduğunun saptandığı, böylece davacının ödeme iddiasını ispatlayamadığı gerekçesiyle davanın kabulü ile .... İcra Dairesinin 2012/11137 takip numaralı dosyasında davalının kısmi itirazının iptali ile itiraza konu 19.000-TL alacak ve faizi yönünden takibin devamına, 19.000-TL üzerinden hesaplanacak %40 icra inkar tazminatının davalıdan tahsili ile davacı tarafa ödenmesine karar verilmiş, hüküm davalı tarafından temyiz edilmiştir.
+Dosyadaki yazılara, kararın dayandığı delillere gerektirici sebeplere ve özellikle davacının icra takibinde bulunan ...'nin olduğunun anlaşılmasına göre davalının yerinde görülmeyen bütün temyiz itirazlarının reddiyle, usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenden alınmasına , 15.10.2015 gününde oybirliğiyle karar verildi.
