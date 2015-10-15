@@ -1,0 +1,6 @@
+16. Hukuk Dairesi 2015/12715 E. , 2015/11874 K.
+
+"İçtihat Metni"MAHKEMESİ : ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Dairemizin önceki 31.10.2014 tarih ve 2014/9213 Esas, 2014/12148 Karar sayılı geri çevirme kararında davalılardan ... gerekçeli kararın adı geçenlerin adreslerinin Mernis ortamından tespit edilerek Tebligat Kanununa uygun olarak tebliğ edilmesinin istendiği, davalıların Mernis adreslerinin tespit edildiği, davalı ... Mernis adresi aynı olup diğer davalıların Mernis adreslerinin ise farklı olmasına rağmen gerekçeli kararın tüm davalılar yönünden aynı konutta oturduklarından bahisle amcaları Kazım imzasına tebliğ edildiği anlaşılmakla davalılara yapılan tebliğin usulüne uygun olmadığının kabulü gerekir. Bu halde, adı geçenlere gerekçeli kararın Tebligat Kanunu ile Tebligat Kanunu'nun Uygulanmasına Dair Yönetmelik hükümlerine uygun şekilde tebliğ edilerek temyiz süresinin beklenmesi, bundan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 15.10.2015 gününde oybirliğiyle karar verildi.
