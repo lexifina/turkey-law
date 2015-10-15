@@ -1,0 +1,10 @@
+12. Hukuk Dairesi 2015/12259 E. , 2015/24649 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki borçlu tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi .... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Alacaklı tarafından bonoya dayalı olarak kambiyo senetlerine mahsus haciz yoluyla başlatılan takibe karşı, borçlunun, borca itirazlarını belirterek icra mahkemesine başvurduğu, mahkemece, dosya üzerinden yapılan inceleme sonucunda itirazın reddine karar verildiği anlaşılmaktadır.
+İİK'nun 169. maddesine göre, borçlu, aynı Kanun'un 168/5. maddesi kapsamında, borçlu olmadığı, borcun itfa edildiği, mehil verildiği, alacağın zamanaşımına uğradığı veya yetki itirazlarını sebepleri ile birlikte ödeme emrinin tebliğinden itibaren beş gün içinde bir dilekçe ile icra mahkemesine bildirir. Borçlunun bu başvurusu üzerine, icra mahkemesi, İİK'nun 169/a-1. maddesi gereğince itiraz sebeplerinin tahkiki için iki tarafı en geç otuz gün içinde duruşmaya çağırır. Hakim duruşma sonucunda borcun olmadığının veya itfa veya imhal edildiğinin resmi veya imzası ikrar edilmiş belge ile ispatı halinde itirazı kabul eder.
+Somut olayda, borçlunun başvurusu İİK'nun 169. maddesi kapsamında borca itiraz niteliğindedir.
+Bu durumda, mahkemece, yukarıda açıklandığı üzere İİK'nun 169/a-1. maddesi gereğince duruşma açılarak taraf teşkili sağlanıp deliller toplandıktan sonra oluşacak sonuca göre karar verilmesi gerekirken, savunma hakkını kısıtlayacak şekilde dosya üzerinden yapılan inceleme ile hüküm kurulması isabetsizdir.
+SONUÇ : Borçlunun temyiz itirazlarının kısmen kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366. ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 15/10/2015 gününde oybirliğiyle karar verildi.
