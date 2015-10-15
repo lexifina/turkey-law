@@ -1,0 +1,8 @@
+16. Hukuk Dairesi 2015/7271 E. , 2015/11761 K.
+
+"İçtihat Metni"MAHKEMESİ : KADASTRO MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Dairemizin, 04.06.2014 tarihli geri çevirme kararında; dahili davalı Hazine'ye gerekçeli kararın usulünce tebliğ edilmesi ve çekişme konusu 1 ve 211 parsel sayılı taşınmazlara revizyon gören 16.11.1953 tarih ve 16, 17 sıra numaralı tapu kayıtlarının tüm tesis ve tedavülleri ile birlikte getirtilmesi istenilmiştir. Ancak dosya içerisinde gerekçeli kararın Hazine'ye tebliğine ilişkin bir belge veya bilgi de bulunmadığı gibi getirtilen tapu kayıtları 20.10.1953 tarih ve 16, 17 sıra numaralı tapu kayıtlarıdır. Bu nedenle;
+1- Gerekçeli karar Hazine'ye tebliğ edilmiş ise, tebliğ belgesinin eklenmesi veya kayıtlara dayanılarak tebliğ gününün açıklanması; tebliğ edilmemiş ise, kararın adı geçene 7201 sayılı Tebligat Kanunu ile Tebligat Kanunu'nun Uygulanmasına Dair Yönetmelik hükümlerine uygun şekilde tebliğ edilerek temyiz süresinin beklenmesi,
+2- Çekişme konusu 1 ve 211 parsel sayılı taşınmazlara revizyon gören 16.11.1953 tarih ve 16, 17 sıra numaralı tapu kayıtlarının tesisinden itibaren tüm tedavüllerinin (geldi-gitti kayıtları dahil) ve dayanaklarının getirtilerek dosyasına konulması, geri çevirme kararında sözü edilen eksikliğin titizlikle takip edilmesi, geri çevirme kararının tam olarak yerine getirilmemesinde ihmali ya da kusuru bulunanlar hakkında yasal sorumluluğun doğacağı hususunun unutulmaması, bundan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 15.10.2015 gününde oybirliğiyle karar verildi.
