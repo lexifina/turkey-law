@@ -1,0 +1,15 @@
+12. Hukuk Dairesi 2015/11829 E. , 2015/24479 K.
+
+"İçtihat Metni"MAHKEMESİ : Salihli İcra Hukuk Mahkemesi
+TARİHİ : 23/12/2014
+NUMARASI : 2014/134-2014/287
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki alacaklı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Borçlu vekili, haczedilen ve tapuda borçlu adına kayıtlı M... ili, S... ilçesi, K... Mah., ...ada, ... parsel sayılı taşınmazın müvekkilinin haline münasip evi olduğundan bahisle haczin kaldırılması istemi ile icra mahkemesine başvurduğu; mahkemece, şikayetin kabulüne karar verildiği anlaşılmaktadır.
+İİK'nun 4.maddesi gereğince takip hangi icra dairesinde başlamış ise, bu takiple ilgili itiraz ve şikayetler, takibin yapıldığı yer icra müdürlüğünün bağlı bulunduğu icra mahkemesinde çözümlenir. Bu husus, kamu düzenine ilişkin kesin yetki niteliğindedir. Yasal koşulların oluşması halinde İİK'nun 79 ve 360.maddeleri, bu husustaki yetki ile ilgili istisnalardır.
+İİK'nun 79. maddesi gereğince, haczolunacak malların başka bir yerde bulunması halinde icra dairesi, malların bulunduğu yer icra dairesine talimat yazarak haczin yapılmasını ister. Bu halde, hacizle ilgili şikayetler, kendisine talimat yazılan icra dairesinin bağlı bulunduğu icra mahkemesince çözümlenir. Anılan husus, kesin yetki kuralı olup mahkemece re'sen uygulanmalıdır.
+Ancak, talimat yazısı, borçluya ait menkul ve gayrimenkul mallar ile 3. kişilerdeki hak ve alacakların haczi yönünde ve genel nitelikli olmayıp da belli bir malın haczini isteyen "nokta haczi" biçiminde yazılmış ise, bu halde anılan hacizle ilgili şikayet, talimatı yazan icra dairesinin bağlı olduğu icra mahkemesince incelenir. Bir başka deyişle böyle hallerde İİK'nun 79. maddesi hükmü uygulanamaz. Yine, haciz işlemi talimat yoluyla değil de doğrudan müzekkere yazılarak yapılmış ise, haciz işlemini yapan icra dairesinin bağlı olduğu icra mahkemesi şikayetleri incelemede yetkilidir.
+Somut olayda, tapu kaydının incelenmesinde taşınmaza, asıl takip dosyası olan İstanbul 27. İcra Müdürlüğü'nün 2013/3895 Esas sayılı dosyasından yazılan yazılar ile doğrudan haciz konulduğundan, yukarıda açıklanan yasal düzenleme ve kurallar gereğince anılan takip dosyası ile ilgili meskeniyet şikayetini inceleme yetkisi, haciz işlemini yapan icra dairesinin bağlı olduğu İstanbul İcra Hukuk Mahkemesi'ne aittir.
+O halde, mahkemece; yetkisizlik kararı verilmesi gerekirken işin esası incelenerek yazılı şekilde hüküm tesisi isabetsizdir.
+
+SONUÇ : Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 15/10/2015 gününde oybirliğiyle karar verildi.
