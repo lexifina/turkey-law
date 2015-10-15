@@ -1,0 +1,11 @@
+10. Hukuk Dairesi 2015/13076 E. , 2015/16838 K.
+
+"İçtihat Metni"Mahkemesi : İş Mahkemesi
+Dava, yurtdışında Türk vatandaşlığında geçen borçlanmaya esas süreleri talep tarihinde Türk vatandaşı olma şartı aranmaksızın talep tarihindeki borçlanmaya esas prim tutarı üzerinden 3201 sayılı Kanun kapsamında borçlanabileceğinin tespiti istemine ilişkindir.
+Mahkemece, ilamında belirtildiği şekilde davanın kabulüne karar verilmiştir.
+Hükmün, davalı Kurum vekili tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kâğıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+1-Dosyadaki yazılara, toplanan delillere ve hükmün dayandığı gerektirici sebeplere göre, davalı Kurum vekilinin sair temyiz itirazlarının reddi gerekir.
+2-6100 sayılı Hukuk Muhakemeleri Kanununun 297’nci maddesindeki; “...taleplerden her biri hakkında verilen hükümle, taraflara yüklenen borç ve tanınan hakların, sıra numarası altında; açık, şüphe ve tereddüt uyandırmayacak şekilde gösterilmesi gereklidir” düzenlemesi uyarınca; hükümlerin çelişkiden uzak ve infaza elverişli olması, gerçeğe ve hukuka uygun bir karar verilmesi gerekir.
+Somut olayda; davacının yurtdışında geçen borçlanmaya esas süreleri 3201 sayılı Kanun kapsamında borçlanma istemiyle 19.12.2013 tarihinde davalı Kuruma başvurarak, isteminin reddi üzerine süresinde eldeki davayı açması nedeniyle borçlanmaya esas prim tutarının da anılan tarih itibariyle belirlenmesi gerekirken, Mahkemece maddi hataya düşülmek suretiyle talep tarihinin 19.02.2013 olarak gösterilmesi, hükmün infazında tereddüte neden olabileceğinden, usul ve yasaya aykırı olup bozma nedenidir.
+Ne var ki; bu hususun düzeltilmesi yeniden yargılama yapılmasını gerektirmediğinden hüküm bozulmamalı, 6217 sayılı Kanunun 30'uncu maddesi ile 6100 sayılı Hukuk Muhakemeleri Kanunu'na eklenen Geçici 3'üncü madde atfıyla uygulanmakta olan 1086 sayılı Hukuk Muhakemeleri Kanununun 438'inci maddesi gereğince düzeltilerek onanmalıdır.
+SONUÇ : Hüküm fıkrasının birinci bendine yer alan “19.02.2013” tarihi silinerek yerine “19.12.2013” tarihinin yazılmasına ve hükmün bu şekliyle DÜZELTİLEREK ONANMASINA, 15.10.2015 gününde oybirliği ile karar verildi.
