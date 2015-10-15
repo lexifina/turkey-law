@@ -1,0 +1,10 @@
+2. Ceza Dairesi 2014/12873 E. , 2015/18311 K.
+
+"İçtihat Metni"Tebliğname No : 6 - 2013/199528
+MAHKEMESİ : Adana 3. Çocuk Mahkemesi
+TARİHİ : 26/04/2013
+NUMARASI : 2012/371 (E) ve 2013/439 (K)
+SUÇ : Hırsızlık
+
+Dosya incelenerek gereği düşünüldü;
+Yapılan duruşmaya, toplanan delillere, gerekçeye, hakimin kanaat ve takdirine göre temyiz itirazları yerinde olmadığından reddiyle hükmün istem gibi ONANMASINA, 15.10.2015 gününde oybirliğiyle karar verildi.
