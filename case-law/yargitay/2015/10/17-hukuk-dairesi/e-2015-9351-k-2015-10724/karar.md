@@ -1,0 +1,5 @@
+17. Hukuk Dairesi 2015/9351 E. , 2015/10724 K.
+
+"İçtihat Metni"Davacı ...Sigorta A.Ş. ile davalı N.. A.. arasındaki dava hakkında, Kayseri Asliye 3. Hukuk Mahkemesi’nden verilen 10/07/2013 gün ve 2012/68 Esas -2013/461 Karar sayılı hükmün, Dairemizin 10.02.2015 tarih, 2013/15593 Esas, 2015/2429 karar sayılı ilamı ile Onanmasına karar verilmiştir. Süresi içinde davac....Sigorta A.Ş. vekilince kararın düzeltilmesi istenilmiş olmakla, dosya incelendi, gereği düşünüldü:
+-K A R A R-
+Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilâmında benimsenen gerektirici sebeplere göre, 6100 sayılı HMK’nin geçici 3. maddesinin 2. fıkrası delaletiyle 1086 sayılı HUMK’nin 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteğinin REDDİNE, aynı Yasanın 442. maddesi uyarınca 251,00 TL para cezasının davacıdan alınarak Hazineye gelir kaydettirilmesine ve aşağıda dökümü yazılı 57,60 TL peşin harcın karar düzeltme harcına mahsubuna 15/10/2015 tarihinde oybirliğiyle karar verildi.
