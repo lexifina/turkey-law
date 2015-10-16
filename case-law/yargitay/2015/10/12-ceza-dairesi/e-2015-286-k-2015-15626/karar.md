@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2015/286 E. , 2015/15626 K.
+
+"İçtihat Metni"Tebliğname No : 12 - 2014/181147
+Mahkemesi : Gönen (Balıkesir) Asliye Ceza Mahkemesi
+Tarihi : 06/03/2014
+Numarası : 2013/303-2014/80
+Suç : Taksirle öldürme
+
+Taksirle öldürme suçundan sanığın beraatine ilişkin hüküm, katılanlar vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+İnşaat mühendisi olan sanığın şantiye şefi olarak 1.350 TL ücret karşılığında görev aldığı......İnşaat Şirketi tarafından yapılmakta olan Gönen-Bandırma karayolu inşaatında çalışan M.. K..'ın, 20.07.2010 tarihinde Tuzakçı köyü, Üçgöz köprü mevkiinde bulunan Gönen Ovası Sulama Birliği Başkanlığı tarafından işletilen üzeri açık sulama kanalının 1,10 metre yüksekliğindeki rögarının üstünde dinlenme sırasında otururken, dengesini kaybedip sulama kanalı rögarına düşmesi ve su kanalında 27.50 metre ileride bulunan rögar içindeki demir kapana kadar sürüklenmesi sonucu boğularak ölmesi şeklinde gerçekleşen olayda, sanık savunmasında “...anılan şirketin inşaat mühendisi diplomasına ihtiyacı olduğunu, iş yerine gelmeme ihtiyaç olmadığını, başka iş yapabileceğimi bildirmesi üzerine aylık 1.350 TL karşılığında şirketin diplomamı kullanmasına izin verdim. Ben bu şirkette fiilen çalışmadım. Olayı görmedim. Suçlamayı kabul etmiyorum. ...olayda kusurum yoktur, olay tarihinde ben şantiye şefi değildim, ben inşaat mühendisi olarak görev yapıyordum” şeklindeki savunmasının, sanığın anılan yol yapım inşaat şirketinin resmi olarak şantiye şefi görevini üstlenmesi nedeniyle, fiilen inşaat alanında çalışmaması veya bulunmamasının sanığı cezai sorumluluktan kurtarması söz konusu olmamakla birlikte, olayın meydana geliş şekli itibarıyla sanığa atfedilebilecek bir kusurun bulunmaması nedeniyle verilen kararda bir isabetsizlik görülmemiştir.
+Yapılan yargılama sonunda, yüklenen suç açısından sanığın taksirinin bulunmadığı, gerekçeleri gösterilerek mahkemece kabul ve takdir kılınmış olduğundan, katılanlar vekilinin sanığın hiç görmediği ve gitmediği iş sahasının sorumluluğunu inşaat şirketi ile anlaşarak diplomasını işverene vermek suretiyle üstlenmesi ve iş güvenliği ile ilgili tedbirleri almaması suretiyle ölümün meydana gelmesinde kusurlu olduğuna ilişkin temyiz itirazlarının reddiyle, beraate ilişkin hükmün isteme uygun olarak ONANMASINA, 16.10.2015 tarihinde oybirliğiyle karar verildi.
