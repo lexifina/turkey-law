@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2014/17606 E. , 2015/15644 K.
+
+"İçtihat Metni"Tebliğname no : 12 - 2014/65547
+Mahkemesi : Demre Asliye Ceza Mahkemesi
+Tarihi : 20/09/2013
+Numarası : 2011/117-2013/188
+Suç : Trafik güvenliğini taksirle tehlikeye sokma
+
+Trafik güvenliğini taksirle tehlikeye sokma suçundan sanıkların beraatlerine ilişkin hükümler, mahalli Cumhuriyet savcısı tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Cumhuriyet savcılarının nezdinde görev yaptıkları Asliye Ceza Mahkemesi kararlarına karşı, 5271 sayılı CMK'nın 260/2 ve 5320 sayılı Kanun'un 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 310. maddesi uyarınca tefhimden itibaren bir hafta içinde kanun yollarına başvuru hakkı mevcut iken, 14/04/2011 tarihinde yürürlüğe giren 6217 sayılı Kanun'un 26. maddesi ile 5320 sayılı Kanun'a eklenen Geçici 3. maddesi ile 01/01/2014 tarihine kadar Asliye Ceza Mahkemesinde yapılan duruşmalarda Cumhuriyet savcısının bulunmayacağı, ancak verilen hükümlere karşı kanun yollarına başvurabilmesi amacıyla dosyanın Cumhuriyet Başsavcılığına gönderileceği hüküm altına alınmıştır. Üst Cumhuriyet savcıları ile mahalli Cumhuriyet savcılarının Sulh Ceza Mahkemesi kararlarını 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 310. maddesi gereğince tefhim tarihinden itibaren bir ay içinde temyiz etmelerine ilişkin düzenlemeye kıyasen, Asliye Ceza Mahkemelerinde Cumhuriyet savcısının Kanun gereği hazır bulunmadığı süreç içerisinde verilen kararlarda temyiz süresinin Yargıtay Ceza Genel Kurulunun 26.11.2013 gün, 2013/4-50 esas, 2013/525 sayılı kararıyla tefhimden itibaren 1 ay olduğu kabul edilmesi karşısında, Cumhuriyet savcısının 20.09.2013 tarihinde tefhim edilen hükme karşı 20.10.2013 tarihine kadar temyiz kanun yoluna başvurma hakkının bulunduğu, Cumhuriyet savcısı tarafından 04.11.2013 tarihinde yapılan temyiz isteminin süresinde olmadığı anlaşıldığından, mahalli Cumhuriyet savcısının temyiz isteminin 1412 sayılı CMUK'un 310 ve 317. maddeleri uyarınca isteme aykırı olarak REDDİNE, 16.10.2015 tarihinde oybirliğiyle karar verildi.
