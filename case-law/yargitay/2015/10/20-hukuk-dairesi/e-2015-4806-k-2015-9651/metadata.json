@@ -1,0 +1,15 @@
+{
+  "court": "Yargıtay",
+  "chamber": "20. Hukuk Dairesi",
+  "chamber_as_listed": "20. Hukuk Dairesi",
+  "esas_no": "2015/4806",
+  "karar_no": "2015/9651",
+  "decision_date": "2015-10-19",
+  "source_system": "Yargıtay Karar Arama",
+  "source_url": "https://karararama.yargitay.gov.tr/getDokuman?id=136109400",
+  "source_id": "136109400",
+  "source_sha256": "b2fb2e7cbc93ce4b85ee26e3da439318045c2081c8847d20c3f1c199cd14c4ba",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row yargitay:136109400)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published by the Yargıtay (names replaced by \"...\")"
+}
