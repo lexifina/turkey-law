@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2015/9485 E. , 2015/15185 K.
+
+"İçtihat Metni"Tebliğname No : 5 - 2015/243250
+
+Hırsızlık, suç işlemek amacıyla örgüt kurma, suç işlemek amacıyla kurulan örgüte üye olma ve resmi belgede sahtecilik suçlarından sanık M.. Ş.. ve suç ortaklarının yapılan yargılanmaları sırasında; Küçükçekmece 13. Asliye Ceza Mahkemesiyle Sakarya 1. Asliye Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine göre, her iki mahkemenin dava dosyaları arasında olayları, suç tarihleri ve suçları yönünden şahsi, hukuki ve fiili irtibat bulunduğu anlaşılmakla, davaların birlikte yürütülmesinde yarar görüldüğünden, Küçükçekmece 13. Asliye Ceza Mahkemesinin 2013/65 Esas sayılı dava dosyası ile Sakarya 1. Asliye Ceza Mahkemesinin 2008/403 Esas sayılı dava dosyalarının BİRLEŞTİRİLMESİNE, davanın Küçükçekmece 13. Asliye Ceza Mahkemesinin 2013/65 Esas sayılı dosyası üzerinden yürütülmesine, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 19/10/2015 tarihinde oybirliğiyle karar verildi.
