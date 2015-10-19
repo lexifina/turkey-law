@@ -1,0 +1,7 @@
+8. Hukuk Dairesi 2015/12908 E. , 2015/18602 K.
+
+"İçtihat Metni"MAHKEMESİ : İstanbul Anadolu 7. Asliye Hukuk Mahkemesi
+TARİHİ : 16/10/2012
+NUMARASI : 2012/298-2012/655
+
+Dairenin 30.10.2014 tarih, 2014/21839 Esas- 2014/19633 Karar sayılı geri çevirme yazısıyla; dava konusu 3954 sayılı parselin hükmen tesciline ilişkin dava dosyasının incelenmek ve iade edilmek koşuluyla bulunduğu yerden getirtilerek dosyaya eklenmesi, bulunamaması halinde ise kararın onaylı bir örneğinin karar kartonundan temin edilmesi ve dosyaya eklenmesi istenilmiş, ancak yapılan incelemede farklı bir dava dosyasının istenildiği ve temin edilemediği anlaşılmıştır. Kadastro Müdürlüğü tarafından dava konusu 3954 parsel sayılı taşınmazın hükmen tesciline ilişkin Kartal Tapulama Mahkemesi'nin 1963/1876 Esas-1966/222 Karar sayılı dava dosyasının Kartal 1. Asliye Hukuk Mahkemesi'nin 1970/34 Esas-1979/79 Karar sayılı dava dosyasının içerisinde olduğu bildirildiğinden Kartal 1. Asliye Hukuk Mahkemesi'nin 1970/34 Esas-1979/79 Karar sayılı dava dosyasının incelenmek ve iade edilmek koşuluyla bulunduğu yerden getirtilerek dosyaya eklenmesi, bulunamaması halinde ise kararın onaylı ve okunaklı bir örneğinin karar kartonundan temin edilmesi ve dosyaya eklenmesi, yeni bir yazışmaya neden olunmaması için getirtilen kayıtların mahkeme hakiminin denetiminden geçtikten sonra temyiz incelemesi yapılmak üzere dosyanın gönderilmesi için Yerel Mahkeme'ye GERİ ÇEVRİLMESİNE, 19.10.2015 tarihinde oybirliğiyle karar verildi.
