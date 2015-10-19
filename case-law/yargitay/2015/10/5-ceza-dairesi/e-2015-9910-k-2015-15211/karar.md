@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2015/9910 E. , 2015/15211 K.
+
+"İçtihat Metni"Tebliğname No : 5 - 2015/271204
+
+Nitelikli hırsızlık ve suç eşyasının satın alınması veya kabul edilmesi suçlarından sanık M.. A.. ve suç ortaklarının yapılan yargılanmaları sırasında; İstanbul 60. Asliye Ceza Mahkemesiyle Mersin 6. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Mersin 6. Asliye Ceza Mahkemesi kararındaki gerekçeye göre yerinde görülmeyen İstanbul 60. Asliye Ceza Mahkemesinin 21/05/2015 gün ve 2015/593 E. 2015/521 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, sanık M.. A..'e yüklenen suçun niteliği dikkate alındığında, 5271 sayılı CMK'nın 102. maddesinde öngörülen tutuklama sürelerindeki sınırların aşılmadığı, sürdürülen tutuklama tedbirinin orantılı olduğu, tutuklama koşullarında bir değişiklik bulunmadığı ve bu aşamada bir mağduriyet ile hak ihlalinin söz konusu olmadığı anlaşılmakla, tahliye isteminin REDDİNE, karardan bir suretin istemde bulunana tebliğine, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 19/10/2015 tarihinde oybirliğiyle karar verildi.
