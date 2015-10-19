@@ -1,0 +1,8 @@
+8. Hukuk Dairesi 2015/14782 E. , 2015/18605 K.
+
+"İçtihat Metni"MAHKEMESİ : Erdemli 1. Asliye Hukuk Mahkemesi
+TARİHİ : 18/09/2008
+NUMARASI : 2004/626-2008/231
+
+1- Dava konusu 1976 parsel sayılı taşınmazın tapu kaydının intikalleri ve maliklerini gösterir biçimde ilk tesisinden itibaren tüm tedavüllerinin eksiksiz bir şekilde bulundukları yerlerden getirtilerek dosya arasına konulması,
+2- Davalı K.. B.. vekili hükmü temyiz etmiştir. Ancak temyiz karar harcı ile temyiz başvuru harcının yatırıldığına ilişkin herhangi bir tahsilat ya da para makbuzu dosya arasında bulunmamaktadır. Bu nedenle, hükmü temyiz eden davalı vekili temyiz karar harcı ile temyiz başvuru harcını yatırmışsa, buna ait tahsilat, saymanlık ya da para makbuzunun bulunarak dosya arasına konulması, temyiz karar harcı yatırılmamışsa HUMK 434/3. (HMK'nun 366. maddesi yollamasıyla aynı Kanun'un 344.) maddesi gereğince temyiz karar harcını yatırması için muhtıra çıkarılması, verilecek 7 günlük kesin süre içerisinde temyiz karar harcının yatırılması, aksi halde temyizden vazgeçmiş sayılacağı hususunun muhtırada belirtilmesi, verilen kesin süre içinde istenen temyiz harcı tamamlanmadığı takdirde Mahkemece başvurunun yapılmamış sayılmasına karar verileceği konusunda aynı biçimde muhtırada uyarı yapılması, tebliğ tarihinden itibaren 7 günlük kesin sürenin dolmasının beklenilmesi, bu konuda 25.01.1985 tarih ve 5/1 sayılı Yargıtay İçtihatları Birleştirme Kararının kapsamının gözönünde bulundurulması, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın Yerel Mahkemesi'ne GERİ ÇEVRİLMESİNE, 19.10.2015 tarihinde oybirliğiyle karar verildi.
