@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2013/23667 E. , 2015/29837 K.
+
+"İçtihat Metni"Tebliğname No : 11 - 2012/218802
+MAHKEMESİ : Konya 4. Asliye Ceza Mahkemesi
+TARİHİ : 03/05/2012
+NUMARASI : 2010/677 (E) ve 2012/705 (K)
+SUÇ : Memur olmayan kimsenin resmi belgede sahtecilik, doandırıcılık
+
+5237 sayılı Türk Ceza Kanununun 7 ve 5349 sayılı Kanunla değişik 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükmü karşısında; sanığa yüklenen “resmi belgede sahtecilik” suçunun suç tarihinden sonra 01.06.2005 tarihinde yürürlüğe giren ve sanık lehine olan 5237 sayılı TCK.nun 204/1. maddesinde öngörülen cezasının türü ve üst sınırı itibariyle tabi olduğu aynı Yasanın 66/1-e ve 67/4. maddelerinde öngörülen olağanüstü dava zamanaşımının, suç tarihinden temyiz inceleme tarihine kadar gerçekleştiği ayrıca 5237 sayılı Türk Ceza Kanununun 7 ve 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükmü karşısında; sanığa yüklenen “dolandırıcılık'' suçunun yasada gerektirdiği cezasının türü ve üst sınırı itibariyle tabi olduğu, suç tarihinde yürürlükte bulunan ve sanıklar lehine olan 765 sayılı TCK.nun 102/4 ve 104/2. maddelerinde öngörülen olağanüstü dava zamanaşımının, suçun işlendiği 20/08/2003 tarihinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış, sanık müdafinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün, 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılama yapılmasını gerektirmediğinden, aynı Yasanın 322. maddesindeki yetkiye dayanılarak sanıklar hakkındaki kamu davalarının gerçekleşen zamanaşımı nedeniyle 5237 sayılı TCK'nun Yasanın 66/1-e ve 67/4. ile 765 sayılı TCK'nun 102/4, 104/2 ve 5271 sayılı CMK’nun 223/8. maddeleri gereğince DÜŞÜRÜLMESİNE, 19.10.2015 gününde oybirliğiyle karar verildi.
