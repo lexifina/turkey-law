@@ -1,0 +1,9 @@
+8. Hukuk Dairesi 2015/16147 E. , 2015/18603 K.
+
+"İçtihat Metni"MAHKEMESİ : İstanbul 11. Asliye Hukuk Mahkemesi
+TARİHİ : 21/02/2012
+NUMARASI : 2011/125-2012/51
+
+Dairenin 25.04.2014 tarih, 2013/5001 Esas-2014/8257 Karar sayılı geri çevirme yazısı ve 01.06.2015 tarih, 2015/9245 Esas- 2015/12147 Karar sayılı geri çevirme yazısıyla; dava konusu 10374 ada 11 parsel sayılı taşınmaza ait kadastro tutanağının tüm sayfalarının onaylı ve okunaklı fotokopileri ile varsa kadastro sırasında uygulanan tapu ve vergi kayıtları ve kadastro sonucu oluşan tapu kaydının intikalleri ve maliklerini gösterir biçimde tüm tedavüllerinin bulundukları yerlerden getirtilerek dosya arasına konulması istenilmiş, ancak yapılan incelemede; 20.10.1972 tarihinde ifraz sonucu oluşan 2070 ada 391 parselin tapu kaydının gönderildiği, ayrıca taşınmaza ait doğru kadastro tutanağının gönderilmediği anlaşılmıştır. İmar uygulamasından önce kadastro sonucu oluşan ve Şişli Tapu Müdürlüğü'nün 06.08.2014 tarihli cevabi yazısında 1535 ada 10 parsel olduğu belirtilen taşınmazın ilk tapu kaydının da getirtilmediği anlaşılmıştır. Bu nedenle;
+1- Dava konusu 10374 ada 11 parsel sayılı taşınmazın tapu kaydının intikalleri ve maliklerini gösterir biçimde ilk tesisinden itibaren tüm tedavüllerinin eksiksiz bir şekilde bulundukları yerlerden getirtilerek dosya arasına konulması,
+2- Şişli Tapu Müdürlüğü'nün 06.08.2014 tarihli cevabi yazısında 1535 ada 10 parsel olduğu belirtilen taşınmaza ait kadastro tutanağının tüm sayfalarının onaylı ve okunaklı fotokopileri ile varsa kadastro sırasında uygulanan tapu ve vergi kayıtlarının bulundukları yerlerden getirtilerek dosya arasına konulması, yeni bir yazışmaya neden olunmaması için getirtilen kayıtların mahkeme hakiminin denetiminden geçtikten sonra temyiz incelemesi yapılmaküzere dosyanın gönderilmesi için Yerel Mahkemeye GERİ ÇEVRİLMESİNE, 19.10.2015 tarihinde oybirliğiyle karar verildi.
