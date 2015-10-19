@@ -1,0 +1,22 @@
+(Kapatılan) 7. Hukuk Dairesi 2014/18190 E. , 2015/19718 K.
+
+"İçtihat Metni"
+Mahkemesi :İş Mahkemesi
+Dava Türü : Alacak
+YARGITAY İLAMI
+
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtay'ca incelenmesi taraf vekillerince istenilmekle, temyiz isteklerinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+1- Dosyadaki yazılara, hükmün Dairemizce de benimsenmiş bulunan yasal ve hukuksal gerekçeleriyle dayandığı maddi delillere ve özellikle bu delillerin takdirinde bir isabetsizlik görülmemesine göre davalının tüm, davacının aşağıdaki bendin kapsamı dışında kalan tüm temyiz itirazlarının reddine,
+2-Davacı; davalı işyerinde 20/12/2005 tarihinde çalışmaya başladığını ve 24/04/2012 tarihine kadar çalıştığını ve bu tarihte işlerinin ağır olması ve bir kısım işçilik haklarının ödenmemesi nedeni ile işi kendisinin bıraktığını iddia ederek kıdem tazminatı ile yıllık izin, fazla çalışma ücret alacağının davalıdan tahsiline karar verilmesini talep etmiştir.
+Davalı; davacının 2 dönem halinde çalıştığını, ilk dönem çalışmasından tüm alacaklarını aldığını 2. dönem çalışmasında 1 yıldan kısa çalıştığı için talep ettiği alacaklara hak kazanmadığını istifa ettiğini savunmuştur.
+Mahkemece; davanın kısmen kabulüne karar verilmiştir.
+İşçinin ödenmeyen işçilik hakları sebebiyle iş sözleşmesini haklı olarak feshedip feshetmediği konusu taraflar arasında uyuşmazlık konusudur.
+İşçinin emeğinin karşılığı olan ücret işçi için en önemli hak, işveren için en temel borçtur. 4857 sayılı İş Kanununun 327nci maddesinin dördüncü fıkrasında, ücretin en geç ayda bir ödeneceği kurala bağlanmıştır. 5953 sayılı Basın İş Kanununun 14 üncü maddesinin aksine, 4857 sayılı Yasada ücretin peşin ödeneceği yönünde bir hüküm bulunmamaktadır. Buna göre, aksi bireysel ya da toplu iş sözleşmesinde kararlaştırılmadığı sürece işçinin ücreti bir ay çalışıldıktan sora ödenmelidir.
+Ücreti ödenmeyen işçinin, bu ücretini işverenden dava ya da icra takibi gibi yasal yollardan talep etmesi mümkündür.
+1475 sayılı Yasa döneminde, toplu olarak hareket etmemek ve kanun dışı grev kapsamında sayılmamak kaydıyla 818 sayılı Borçlar Kanununun 81 inci maddesi uyarınca ücreti ödeninceye kadar iş görme edimini ifa etmekten, yani çalışmaktan kaçınabileceği kabul edilmekteydi. 01.07.2012 tarihinde yürürlüğe giren 6098 sayılı Türk Borçlar Kanunu’nun 97'inci maddesinde de benzer bir düzenleme yer almaktadır. 4857 sayılı İş Kanununda ise ücret daha fazla güvence altına alınmış ve işçi ücretinin yirmi gün içinde ödenmemesi durumunda, işçinin iş görme edimini yerine getirmekten kaçınabileceği açıkça düzenlenmiş, toplu bir nitelik kazanması halinde dahi bunun kanun dışı grev sayılamayacağı kurala bağlanmıştır.
+Ücreti ödenmeyen işçinin alacağı konusunda takibe geçmesi ya da ücreti ödeninceye kadar iş görme edimini yerine getirmekten kaçınması, iş ilişkisinin devamında bazı sorunlara yol açabilir. Bu bakımdan, işverenle bir çekişme içine girmek istemeyen işçinin, haklı nedene dayanarak iş sözleşmesini feshetme hakkı da bulunmaktadır. Ücretin hiç ya da bir kısmının ödenmemiş olması bu konuda önemsizdir.
+Ücretin ödenmediğinden söz edebilmek için işçinin yasa ya da sözleşme ile belirlenen ücret ödenme döneminin gelmiş olması ve işçinin bu ücrete hak kazanması gerekir.
+4857 sayılı İş Kanununun 24'üncü maddesinin (II) numaralı bendinin (e) alt bendinde sözü edilen ücret, geniş anlamda ücret olarak değerlendirilmelidir. İkramiye, prim, yakacak yardımı, giyecek yardımı, fazla mesai, hafta tatili, genel tatil gibi alacakların ödenmemesi durumunda da işçinin haklı fesih imkânı bulunmaktadır.
+İşçinin ücretinin işverenin içine düştüğü ödeme güçlüğü nedeniyle ödenememiş olmasının sonuca bir etkisi yoktur. İşçinin, ücretinin bir kısmını Yasanın 33'üncü maddesinde öngörülen ücret garanti fonundan alabilecek olması da işçinin fesih hakkını ortadan kaldırmaz.
+Somut olayda; davacı fesih dilekçesinde istifa gerekçesini belirtmediği halde, dava dilekçesinde hak ve alacaklarının ödenmemesi nedeniyle istifa ettiğini beyan ettiği ve davacının fazla mesai alacağının bulunması nedeniyle iş akdini haklı nedenle feshettiği anlaşıldığı halde kıdem tazminatı talebinin reddine karar verilmiş olması hatalı olup bozma nedenidir.
+SONUÇ: Temyiz olunan kararın yukarıda açıklanan nedenle BOZULMASINA, peşin alınan temyiz harcının istek halinde davacıya iadesine, aşağıda yazılı temyiz harcının davalıya yükletilmesine, 19/10/2015 gününde oybirliğiyle karar verildi.
