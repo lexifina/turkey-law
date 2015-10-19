@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2015/9487 E. , 2015/15187 K.
+
+"İçtihat Metni"Tebliğname No : 5 - 2015/222849
+
+Resmi belgede sahtecilik ve özel belgede sahtecilik suçlarından sanıklar H.. A.. ve R.. A..'ın yapılan yargılanmaları sırasında; Foça Asliye Ceza Mahkemesiyle Beykoz 2. Asliye Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine göre, her iki mahkemenin dava dosyaları arasında olayları, suç tarihleri ve suçları yönünden şahsi, hukuki ve fiili irtibat bulunduğu anlaşılmakla, davaların birlikte yürütülmesinde yarar görüldüğünden, Foça Asliye Ceza Mahkemesinin 2011/57 Esas sayılı dava dosyası ile Beykoz 2. Asliye Ceza Mahkemesinin 2014/827 Esas sayılı dava dosyalarının BİRLEŞTİRİLMESİNE, Beykoz 2. Asliye Ceza Mahkemesinin 04/02/2015 gün ve 2014/827 Esas, 2015/80 Karar sayılı BİRLEŞTİRME KARARININ KALDIRILMASINA, davanın Beykoz 2. Asliye Ceza Mahkemesi dosyası üzerinden yürütülmesine, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 19/10/2015 tarihinde oybirliğiyle karar verildi.
