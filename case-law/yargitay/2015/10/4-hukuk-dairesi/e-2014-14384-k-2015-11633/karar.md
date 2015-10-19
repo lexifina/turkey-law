@@ -1,0 +1,15 @@
+4. Hukuk Dairesi 2014/14384 E. , 2015/11633 K.
+
+"İçtihat Metni"MAHKEMESİ : Akhisar 1. Asliye Hukuk Mahkemesi
+TARİHİ : 17/06/2014
+NUMARASI : 2012/800-2014/181
+
+Davacı İ.. A.. vekili Avukat Mustafa tarafından, davalı V.. A.. aleyhine 11/12/2012 gününde verilen dilekçe ile tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; açılan davanın kısmen kabulüne dair verilen 17/06/2014 günlü kararın Yargıtay’ca incelenmesi davalı vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+1-Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre davalının aşağıdaki bendin kapsamı dışında kalan temyiz itirazları reddedilmelidir.
+2-Davalının diğer temyiz itirazlarına gelince; dava, haksız eylem nedeniyle manevi tazminat istemine ilişkindir. Mahkemece, davanın kısmen kabulüne karar verilmiş; hüküm, davalı vekili tarafından temyiz edilmiştir.
+Davacı, davalının kendisini kasten ve basit tıbbi müdahale ile giderilemez şekilde yaraladığını iddia ederek, uğranılan zararın davalıdan tazmini isteminde bulunmuştur.
+Davalı, kusursuz olduğunu beyanla davanın reddini gerektiğini savunmuştur.
+Mahkemece, davacıda meydana gelen yaralanmanın mahiyeti ve tedavi süreci de gözetilerek istemin kısmen kabulüne karar verilmiştir.
+Borçlar Kanunu’nun 47. maddesi hükmüne göre hakimin özel halleri göz önünde tutarak manevi zarar adı ile hak sahibine verilmesine karar vereceği bir para tutarı adalete uygun olmalıdır. Hükmedilecek bu para, zarara uğrayanda manevi huzuru doğurmayı gerçekleştirecek tazminata benzer bir fonksiyonu olan özgün bir nitelik taşır. Bir ceza olmadığı gibi malvarlığı hukukuna ilişkin bir zararın karşılanmasını da amaç edinmemiştir. O halde bu tazminatın sınırı onun amacına göre belirlenmelidir. Takdir edilecek miktar, mevcut halde elde edilmek istenilen tatmin duygusunun etkisine ulaşmak için gerekli olan kadar olmalıdır. 22/06/1966 günlü ve 7/7 sayılı Yargıtay İçtihadı Birleştirme Kararının gerekçesinde takdir olunacak manevi tazminatın tutarını etkileyecek özel hal ve şartlar da açıkça gösterilmiştir. Bunlar her olaya göre değişebileceğinden hakim bu konuda takdir hakkını kullanırken ona etkili olan nedenleri de karar yerinde objektif ölçülere göre isabetli bir biçimde göstermelidir.
+Davaya konu olayda; olay tarihi, tarafların kusur durumu, olayın oluş şekli, davalının eylemini davacının haksız tahriki altında gerçekleştirmesi, tarafların ekonomik ve sosyal durumu ile yukarıdaki ilkeler gözetildiğinde; davacı yararına hükmedilen manevi tazminat miktarı fazladır, daha alt düzeyde manevi tazminata hükmedilmek üzere kararın bozulması gerekmiştir.
+SONUÇ: Temyiz olunan kararın yukarıda (2) sayılı bentte açıklanan nedenlerle davalı yararına BOZULMASINA, davalının diğer temyiz itirazlarının ilk bentte açıklanan nedenlerle reddine ve peşin alınan harcın istek halinde geri verilmesine 19/10/2015 gününde oybirliğiyle karar verildi.
