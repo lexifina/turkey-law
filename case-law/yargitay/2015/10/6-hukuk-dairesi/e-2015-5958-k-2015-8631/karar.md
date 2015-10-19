@@ -1,0 +1,9 @@
+6. Hukuk Dairesi 2015/5958 E. , 2015/8631 K.
+
+"İçtihat Metni"MAHKEMESİ : İcra Hukuk Mahkemesi
+
+İcra mahkemesince verilmiş bulunan yukarıda tarih ve numarası yazılı karar, davalı tarafından süresi içinde temyiz edilmiş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Davacı alacaklı tarafından, davalı borçlu hakkında kira alacağının tahsili amacıyla tahliye istekli olarak başlatılan icra takibine davalı borçlunun süresinde itirazı üzerine, davacı alacaklı icra mahkemesinden itirazın kaldırılması, takibin devamı ve %20 icra inkar tazminatının tahsili ile tahliye isteminde bulunmuştur. Mahkemece, davanın kabulü ile İİK'nun 269/a maddesi gereğince davalının kiralanandan tahliyesine karar verilmiş, karar davalı tarafından temyiz edilmiştir.
+Davada dayanılan ve karara esas alınan 28.04.2012 başlangıç tarihli ve 1 yıl süreli kira sözleşmesi konusunda taraflar arasında uyuşmazlık bulunmamaktadır. Davacı, 28.8.2014 tarihinde başlatmış olduğu icra takibinde 2014 yılı Temmuz ayı kira parasının tahsili ve tahliye isteminde bulunmuş, ödeme emrinin davalıya 5.9.2014 tarihinde tebliğ edilmesi üzerine, davalı 10.9.2014 tarihinde yasal süresinde kira bedellerinin posta aracılığı ile yatırıldığını bildirerek borca itiraz etmiştir. Davacı dava dilekçesinde, kiralananın tahliyesi ve itirazın kaldırılması isteminde bulunmuştur.Davalı borçlu tarafından süresinde yapılan bir itiraz olduğu halde mahkemece borçlunun itirazı dikkate alınmayarak, davacının itirazın kaldırılması talebi incelenmeden yazılı şekilde karar verilmesi doğru değildir.
+Karar bu nedenle bozulmalıdır.
+SONUÇ:Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulü ile 6100 sayılı HMK.ya 6217 Sayılı Kanunla eklenen geçici 3.madde hükmü gözetilerek HUMK.nın 428 ve İİK.nın 366.maddesi uyarınca kararın BOZULMASINA, istek halinde peşin alınan temyiz harcının temyiz edene iadesine, 19/10/2015 tarihinde oybirliğiyle karar verildi.
