@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2014/21695 E. , 2015/12047 K.
+
+"İçtihat Metni"MAHKEMESİ : SULH HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sonucu .. Köyü çalışma alanında bulunan ve daha sonra yapılan 41. madde uygulaması ile yüzölçümünün 23.264,66 metrekare olduğu belirlenen 47 parsel sayılı taşınmaz satın alma ve kazandırıcı zamanaşımı zilyetliği nedeniyle İbrahim İlhan ve arkadaşları adına tespit ve 06.09.1973 tarihinde tescil edilmiş, daha sonra veraseten intikal ve satış yolu ile davalı M.. İ..'a geçmiştir. Davacı Hazine vekili, kadastro tespiti yapıldığı sırada yürürlükte bulunan 1617 sayılı Kanun uyarınca taşınmazın 20 dönümlük kısmın miktar fazlasının Hazine adına tescili gerektiğini öne sürerek tapu iptal ve tescil istemiyle dava açmıştır. Mahkemece yapılan yargılama sonunda davanın reddine karar verilmiş; hüküm, davacı Hazine vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, toplanan delillere, kararda yazılı gerektirici nedenlere ve kadastro tespitinin kesinleştiği tarih ile dava tarihi arasında 3402 sayılı Kadastro Kanunu'nun 12/3. maddesinde yazılı 10 yıllık hak düşürücü süre geçmiş bulunduğuna göre, yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, 19.10.2015 gününde oybirliği ile karar verildi.
