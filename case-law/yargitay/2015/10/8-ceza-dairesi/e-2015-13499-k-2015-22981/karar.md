@@ -1,0 +1,14 @@
+8. Ceza Dairesi 2015/13499 E. , 2015/22981 K.
+
+"İçtihat Metni"Tebliğname No : 8 - 2015/323389
+
+6136 sayılı Yasaya aykırılık suçundan sanık Y.. T.. hakkında 17.03.2011 tarihli verilen hükmün açıklanmasının geri bırakılmasına ilişkin karar kal- dırılarak hükmün açıklanmasına ve 6136 sayılı Yasanın 13/1. madde ve fıkrası uyarınca hükümlülüğüne dair; ADANA 15. Asliye Ceza Mahkemesinin 05.06.2014 gün, 2013/724 esas, 2014/584 karar sayılı hükmün süresi içinde Yargıtay'ca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+Gereği görüşülüp düşünüldü:
+
+1- Adana Kriminal Polis Laboratuvarınca düzenlenen 01.10.2010 tarihli raporda; sanıktan ele geçen tabancanın namlusunun iç kısmında bulunması gereken gaz ayırıcı parçasının bulunmadığı, namlunun boru tipi namlu özelliğinde olduğu ve bu nedenle mevcut haliyle 8 mm çapındaki ses fişeklerinin yanı sıra yine bu fişeklerin uç kısmına uygun çapta kurşun-metal bilya veya benzeri cisimler takılarak tadil edilmiş yasak niteliği haiz fişekleride atabildiğinin tespit edilmesi ve silahla birlikte tadil edilmiş fişek ele geçmemesi karşısında; davaya konu tabancanın marka, model ve üretim yılı tespit edilerek Bilim, Sanayi ve Teknoloji Bakanlığından marka, model ve üretim yılı itibariyle bu silahın mevcut haliyle üretilmesine izin verilip verilmediği sorulup, bu silahların üretim şeması getirtilip, üretim şemasının temin edilememesi halinde suça konu silahın gaz ayırıcı parçasının fotoğrafları, varsa faturası ve dosyadaki Polis Kriminal Raporu eklenip üretici firmadan gaz ayırıcı parçanın mevcut şekli ile imal edilip edilmediği, izne uygun imalattan sonra gaz ayırıcı parça üzerinde mermi çekirdeği geçişine imkan verecek şekilde tadilat yapılıp yapılmadığı sorulup dosya kül halinde Adli Tıp Kurumu'na gönderilerek silahın üretim izni verilen orjinal haline uygun şekilde bilye geçişine imkan verecek nitelikte gaz ayırıcı parçasının tadil edilip edilmediğine dair alınacak bir rapor ile 6136 sayılı Yasa kapsamında kalıp kalmadığı hususu kesin olarak saptandıktan sonra sonucuna göre sanığın hukuki durumunun tayin ve takdiri gerektiği gözetilmeden, eksik araştırma ile yazılı biçimde hüküm kurulması,
+
+2- Kabul ve uygulamaya göre de; denetim süresi içinde kasten yeni bir suç
+
+işleyen sanık hakkında açıklanan hükümde, CMK.nun 231/11. madde ve fıkrasına aykırı olarak hapis cezasının paraya çevrilmesine karar verilmesi,
+
+Yasaya aykırı, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nun 321. madde gereğince (BOZUL- MASINA), sanığın kazanılmış haklarının saklı tutulmasına, 19.10.2015 gününde oybir- liğiyle karar verildi.
