@@ -1,0 +1,9 @@
+15. Hukuk Dairesi 2015/4625 E. , 2015/5163 K.
+
+"İçtihat Metni"Davacı İ.. Ş.. ile davalı V.. M.. arasındaki davadan dolayı Kayseri 2. Asliye Hukuk Hakimliğince verilen 09.07.2015 gün ve 2013/193-2015/309 sayılı hüküm davalı vekili tarafından temyiz edilmiş, davacı vekili tarafından duruşmalı olarak istenilmiş ise de davetiye masrafı bulunmadığından duruşma isteğinin reddiyle incelemenin evrak üzerinde yapılmasına karar verildikten sonra dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+
+- K A R A R -
+
+Mahalli mahkemesince verilen kararın davalı vekilince temyiz edildiğinden bahisle dosya temyiz incelemesi yapılmak üzere Dairemize gönderilmişse de;
+01.01.2013 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 69 seri numaralı Harçlar Kanunu Genel Tebliği uyarınca nisbi temyiz karar harcının oranı %6,831 olarak belirlenmiştir. Davalı vekilince karar 18.08.2015 tarihinde temyiz edildiğinden, hesaplanacak nisbi temyiz karar harcının bu oran üzerinden hesaplanması zorunludur. 492 sayılı Harçlar Kanunu'nun 16, 30 ve 32. maddeleri uyarınca temyiz incelemesinin yapılabilmesi için davalı tarafça mahkemece kabul edilen 1.557.987,64 TL'nin %6,831'inin 1/4'ünün ödenmesi zorunludur. Bu miktar, 26.606,55 TL olmasına rağmen 22.547,95 TL yatırıldığından, davalı tarafça nisbi peşin temyiz karar harcının 4.058,60 TL eksik yatırıldığı anlaşılmaktadır. Açıklanan gerekçe ile 6100 sayılı HMK'nın geçici 3. maddesi yollamasıyla 1086 sayılı HUMK'nın 434/III. maddesinde gösterilen prosedürün uygulanması suretiyle eksik harcın davalı tarafça ikmalinin sağlanması, ondan sonra temyiz incelemesi yapılmak üzere dosyanın Dairemize gönderilmesi amacıyla mahalline geri çevrilmesine karar verilmesi gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle dosyanın ikmalinin sağlanarak temyiz incelemesi yapılmak üzere Dairemize gönderilmesi için mahalline GERİ ÇEVRİLMESİNE, 19.10.2015 gününde oybirliğiyle karar verildi.
