@@ -1,0 +1,12 @@
+20. Hukuk Dairesi 2015/7997 E. , 2015/9580 K.
+
+"İçtihat Metni"MAHKEMESİ : Torul Asliye Hukuk Mahkemesi (Tüketici Mahkemesi sıfatıyla)
+TARİHİ : 11/11/2014
+NUMARASI : 2014/211-2014/177
+
+Taraflar arasındaki Tüketici Hakem Heyeti Kararının iptaline ilişkin davada Trabzon 1. Asliye Hukuk (Tüketici Mahkemesi sıfatıyla) ile Torul Asliye Hukuk (Tüketici Mahkemesi sıfatıyla) Mahkemelerince ayrı ayrı yetkisizlik kararı verilmesi nedeni ile yargı yerinin belirlenmesi için gönderilen dosya içindeki tüm belgeler incelendi, gereği düşünüldü:
+K A R A R
+Dosya kapsamından Trabzon 1. Asliye Hukuk Mahkemesinin (Tüketici Mahkemesi sıfatıyla) verdiği 16.09.2014 günlü kararı ve Torul Asliye Hukuk Mahkemesince (Tüketici Mahkemesi sıfatıyla) verilen 24.04.2010 günlü kararının taraflara tebliğ edilip kesinleşme şerhi verilmeden gönderildiği anlaşıldığından Yargıtay 17. Hukuk Dairesinin 12.01.2015 gün ve 2014/23622-2015/57 sayılı geri çevirme kararı ile kararlarının mahkemesince taraflara tebliğinin sağlanması, temyiz edilmesi halinde dosyanın Yargıtay ilgili hukuk dairesine, temyiz edilmeden kesinleşmesi halinde kesinleşme şerhi verildikten sonra yargı yeri belirlenmesi için Daireye gönderilmesine karar verildiği, geri çevirme kararı sonrasında Torul Asliye Hukuk Mahkemesince (Tüketici Mahkemesi sıfatıyla) verilen 24.04.2010 günlü kararının taraflara tebliğ edilip kesinleşme şerhinin verildiği, Trabzon 1. Asliye Hukuk Mahkemesinin (Tüketici Mahkemesi sıfatıyla) verdiği 16.09.2014 günlü kararın ise taraflara tebliğ edilip kesinleşme şerhi verilmeksizin dosyanın merci tayini için Daireye gönderildiği anlaşılmaktadır.
+6100 sayılı HMK’nın 22/2. maddesinde "İki mahkemenin aynı dava hakkında göreve veya yetkiye ilişkin olarak verdikleri kararlar kanun yoluna başvurulmaksızın kesinleştiği takdirde, görevli veya yetkili mahkeme, ilgisine göre bölge adliye mahkemesince veya Yargıtayca belirlenir." hükmüne yer verilmiştir.
+Yargı yeri belirlenebilmesi için, her iki kararın da temyiz edilmeksizin kesinleşmiş olması gerektiğinden öncelikle, Trabzon 1. Asliye Hukuk Mahkemesinin (Tüketici Mahkemesi Sıfatıyla) verdiği 16.09.2014 günlü görevsizlik kararının mahkemesince taraflara tebliği sağlanmalı, temyiz edilmesi halinde dosyanın Yargıtay ilgili hukuk dairesine, temyiz edilmeden kesinleşmesi halinde kesinleşme şerhi verildikten sonra yargı yeri belirlenmesi için Daireye gönderilmesi gerekmektedir.
+SONUÇ: Bu aşamada yargı yeri belirleme koşulları bulunmayan dosyanın mahalline İADESİNE 19/10/2015 günü oy birliği ile karar verildi.
