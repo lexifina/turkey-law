@@ -1,0 +1,6 @@
+10. Hukuk Dairesi 2015/40 E. , 2015/17187 K.
+
+"İçtihat Metni"Y A R G I T A Y İ L A M I
+
+... arasındaki dava hakkında ...İş Mahkemesinden verilen 23.09.2014 günlü ve 2008/83 E; 2014/677 K. sayılı hükmün, davalı Kurum avukatı tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Dosya arasından, davacının 1989 tarihinde geçirdiği iş kazası nedeniyle %14.3 oranında sürekli iş göremezlik derecesi ile davacıya iş kazası meslek hastalığı sigorta kolundan iş göremezlik geliri bağlanıp bağlanmadığı, buna ilişkin belgeler ve iş göremezlik gelir kararının bulunup bulunmadığı, ayrıca davacının 21.10.2003 tarihli maluliyet aylığı talebi sonrasında davacıya bağlanan maluliyet aylığına ilişkin karar ve tahsis dosyasının onaylı bir örneği ile aylık bağlanması sırasında davacı hakkında 506 sayılı Yasanın 92'nci maddesinin uygulanıp uygulanmadığı hususları belli olmadığından, belirtilen hususlarının davalı kurumdan sorulması ile iş kazası ve maluliyet tahsis dosyalarının onaylı ve okunaklı birer örneklerinin davalı kurumdan celbi ile gelecek evrakların bu dosyaya eklenmesinden sonra gönderilmek üzere, dosyanın mahal mahkemesine GERİ ÇEVRİLMESİNE, 19.10.2015 gününde oybirliğiyle karar verildi.
