@@ -1,0 +1,34 @@
+22. Hukuk Dairesi 2015/25160 E. , 2015/29141 K.
+
+"İçtihat Metni"Y A R G I T A Y İ L A M I
+
+MAHKEMESİ : İş Mahkemesi
+
+DAVA : Davacı, feshin geçersizliğine ve işe iadesine karar verilmesini istemiştir.
+Mahkeme, isteği kısmen hüküm altına almıştır.
+Hüküm süresi içinde davalı avukatı tarafından temyiz edilmiş olmakla, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten sonra dosya incelendi, gereği konuşulup düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+Davacı İsteminin Özeti:
+Davacı vekili; müvekkilinin iş sözleşmesinin haklı sebep olmaksızın feshedildiğini belirterek, feshin geçersizliğine ve işe iadesine karar verilmesini, işe başlatılmama halinde ödenmesi gereken tazminat ile boşta geçen süre ücret ve diğer haklarının belirlenmesini talep etmiştir.
+Davalı Cevabının Özeti:
+Davalı vekili; davacının iş sözleşmesinin haklı sebeple feshedildiğini savunarak davanın reddini istemiştir.
+Mahkeme Kararının Özeti:
+Mahkemece, dosya kapsamına göre davacının sanal satış yöntemine başvurduğuna ilişkin herhangi bir delil elde edilemediği, davacı işçi yönünden iş sözleşmesinin haklı sebeplerle feshine esas olabilecek nitelikte olmak üzere davalı işverence somut ve inandırıcı delilleriyle ispatlanamadığı gerekçeleri ile davanın kabulüne, feshin geçersizliği ile davacının işe iadesine, dört aylık ücret tutarında işe başlatmama tazminatı belirlenmesine ve boşta geçen süre için en çok dört aya kadar ücret ve diğer hakların davalıdan alınıp davacıya verilmesine karar verilmiştir.
+Temyiz:
+Kararı davalı vekili temyiz etmiştir.
+Gerekçe:
+4857 sayılı İş Kanunu’nun 18. maddesi işverene, işçinin davranışlarından ve yeterliliğinden kaynaklanan sebeplerle iş sözleşmesini feshetme yetkisi vermiştir. İşçinin davranışlarından ve yeterliliğinden kaynaklanan sebepler, aynı Kanun'un 25. maddesinde belirtilen sebepler yanında, bu nitelikte olmamakla birlikte, işyerlerinde işin görülmesini önemli ölçüde olumsuz etkileyen nedenlerdir. İşçinin davranışlarından veya yetersizliğinden kaynaklanan sebeplerde, iş ilişkisinin sürdürülmesinin işveren açısından önemli ve makul ölçüler içinde beklenemeyeceği durumlarda, feshin geçerli sebeplere dayandığını kabul etmek gerekecektir. Bu sebeple, geçerli fesih için söz konusu olabilecek sebepler, işçinin iş görme borcunu kendisinden kaynaklanan veya işyerinden kaynaklanan sebeplerle ciddi bir biçimde olumsuz etkileyen ve iş görme borcunu gerektiği şekilde yerine getirmesine olanak vermeyen sebepler olabilecektir. Sonuçta, iş ilişkisinin sürdürülmesinin işveren açısından önemli ve makul ölçüler içinde beklenemeyeceği durumlarda, feshin geçerli sebeplere dayandığını kabul etmek gerekecektir.
+Keza işçinin iş sözleşmesini ihlal edip etmediğinin tespitinde, sadece asli edim yükümlülükleri değil; kanundan veya dürüstlük kuralından doğan yan edim yükümlülükleri ile yan yükümlerin de dikkate alınması gerekir. Sadakat yükümü, sözleşmenin taraflarına sözleşme ilişkisinden doğan borçların ifasında, karşı tarafın şahsına, mülkiyetine ve hukuken korunan diğer varlıklarına zarar vermeme, keza sözleşme ilişkisinin kapsamı dışında sözleşme ile güdülen amacı tehlikeye sokacak özellikle karşılıklı duyulan güveni sarsacak her türlü davranıştan kaçınma yükümlülüğünü yüklemektedir.
+Dosya içeriğine göre; tıbbi tanıtım temsilcisi olan davacının iş sözleşmesi davalı işveren tarafından, tanıttığı ilaçların ecza depoları tarafından bildirilen ve anlaşmalı olan uluslararası istatistik şirketi tarafından bildirilen IMS verilerinin gerçek satış oranları ile farklılık oluşturmasından ve davacının bu nedenle menfaat temin etmesinden dolayı feshedilmiştir. Ortada IMS verileri ile ecza depolarından çıkış oranları arasında bir fark bulunduğu sabittir. Davalı işverenin bu olayın saptanması üzerine, sanal satış farkı sebebi ile gerçekleştiren ecza satış depo sorumluları hakkında suç duyurusunda bulunduğu, IMS verileri ile ecza depo çıkış kayıtları farklılık arzeden tıbbi tanıtım temsilcileri ile bağlı bulundukları bölge müdürlerinin savunmasını aldığı ve sanal satış sebebi ile haksız prim elde eden davacı gibi çalışan yaklaşık üçyüz kişinin iş sözleşmelerini 4857 sayılı Kanun’un 25/II.e maddesi uyarınca feshettiği anlaşılmaktadır.
+Davalı tarafından sunulan iddianameye göre davacının da aralarında bulunduğu 338 kişi hakkında Ağır Ceza Mahkemesi’ne “7 adet depo sahibi şüphelinin müşteki firma çalışanları olan diğer şüphelilerin bilgisi ve isteği dahilinde onların satmadıkları ilaçları eczanelere satmış gibi göstererek müşteki firma ile anlaşmalı IMS İstatistik isimli firmaya yanlış ve yanıltıcı bilgiler verdikleri, ardından müşteki firmaya gerçek satış bilgilerini geçtikleri, bu şekilde ilk bildirimlerle tıbbi tanıtım temsilcilerinin haksız prim ödemesi almalarını sağladıkları, ardından gerçek rakamları üzerinden kendilerinin de müşteki firmadan prim ödemesi aldıkları, bu hususun evrak içerinden mevcut üç ayrı inceleme raporu ve bir kısım tıbbi tanıtım temsilcilerinin beyanlarında da anlaşıldığı” gerekçesi ile nitelikli dolandırıcılık ve güveni kötüye kullanma suçundan kamu davası açılmıştır.
+Her ne kadar fesih bildirimi ile dava açıldığında tıbbi tanıtım temsilcisi olan ve bu sebeple sadece tanıtım görevi olan davacının IMS verileri üzerinde doğrudan yetkisi yok ise de, sonuç itibariyle davacı bu veriler üzerinden prim almakta ve performans değerlendirmesine tabi tutulmaktadır. Kısaca davacının bu sanal satış nedeni ile menfaat temin ettiği, davalının ise zarar gördüğü açıktır. Davacı hakkında kamu davasının açılmasına sebep olacak kadar emare kabul edilmiştir. Davacının menfaat temin etmesi ve davalının zarar görmesi sebebi ile taraflar arasında güven ilişkisinin zedelendiği, iş ilişkisinin olumsuz etkilendiği, davalı işveren açısından en azından fesih tarihi itibari ile geçerli sebepleri bulunduğu anlaşılmaktadır. Geçerli olan bu feshin daha ağır olan haklı sebep niteliğinde olup olmadığı açılan kamu davasının veya davacı tarafından açılacak kıdem ve ihbar tazminatı davasının sonucunda ortaya çıkacaktır. Davalı işverenin iş sözleşmesini feshetmesi geçerli sebebe dayandığından, davanın reddi yerine yazılı gerekçe ile kabulü hatalı olmuştur.
+Belirtilen sebeplerle, 4857 sayılı Kanun’un 20. maddesinin 3. fıkrası uyarınca, hükmün bozulmak suretiyle ortadan kaldırılması ve aşağıdaki gibi karar verilmesi gerekmiştir.
+HÜKÜM: Yukarda açıklanan gerekçe ile;
+1-Mahkemenin yukarıda tarih ve sayısı belirtilen kararının BOZULARAK ORTADAN KALDIRILMASINA,
+2-Davanın REDDİNE,
+3-Harç peşin alındığından yeniden alınmasına yer olmadığına,
+4-Davacının yaptığı yargılama giderinin üzerinde bırakılmasına, davalının yaptığı 1.750,00 TL yargılama giderinin davacıdan tahsili ile davalıya ödenmesine,
+5-Karar tarihinde yürürlükte bulunan tarifeye göre 1.500,00 TL vekalet ücretinin davacıdan alınarak davalıya verilmesine,
+6-Peşin alınan temyiz harcının isteği halinde ilgiliye iadesine, kesin olarak 19.10.2015 tarihinde oybirliği ile karar verildi.
