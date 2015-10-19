@@ -1,0 +1,9 @@
+12. Hukuk Dairesi 2015/18021 E. , 2015/24801 K.
+
+"İçtihat Metni"MAHKEMESİ : İstanbul 6. İcra Hukuk Mahkemesi
+TARİHİ : 11/03/2015
+NUMARASI : 2014/1146-2015/286
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki borçlu tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Alacaklı tarafından borçlu aleyhine bonoya dayalı olarak kambiyo senetlerine mahsus haciz yoluyla takip başlatıldığı, borçlunun, şikayet yoluyla İcra Mahkemesi'ne yaptığı başvuruda, örnek 10 ödeme emrinin usulüne uygun olarak tebliğ edilmediğini ileri sürerek tebliğ tarihinin düzeltilmesine istediği, Mahkemece, Dairemizin bozma kararı doğrultusunda ve yerinde bir gerekçe ile ödeme emri tebliğ tarihinin düzeltilmesine karar verildiği, ancak borca itiraz olmadığı halde borca itirazın da reddedildiği görülmektedir. Borca yönelik bir başvuru olmadığı halde borca itirazın reddi yönünde hüküm tesisi isabetsiz olup, kararın bu nedenle bozulması gerekir ise de; anılan yanlışlığın giderilmesi yeniden yargılama yapılmasını zorunlu kılmadığından kararın düzeltilerek onanması yoluna gidilmiştir.
+SONUÇ : Borçlunun temyiz itirazlarının kısmen kabulü ile İstanbul 6. İcra Hukuk Mahkemesi'nin 11.03.2015 tarih ve 2014/1146E. 2015/286 K. sayılı kararının hüküm bölümünün ikinci parağrafında yer alan “Borca itirazının REDDİNE,” cümlesinin silinerek karar metninden çıkartılmasına, kararın düzeltilmiş bu şekliyle İİK'nun 366. ve HUMK’nun 438. maddeleri uyarınca (ONANMASINA), mahkeme kararı düzeltilerek onandığından harç alınmasına yer olmadığına, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 19/10/2015 gününde oybirliğiyle karar verildi.
