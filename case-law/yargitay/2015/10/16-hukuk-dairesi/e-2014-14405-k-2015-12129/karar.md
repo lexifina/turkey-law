@@ -1,0 +1,8 @@
+16. Hukuk Dairesi 2014/14405 E. , 2015/12129 K.
+
+"İçtihat Metni"MAHKEMESİ : KADASTRO MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında ... Köyü çalışma alanında bulunan 108 ada 93, 94, 95, 99, 105, 106 ve 110 parsel sayılı 2.531.01, 4.368.32, 19.751.39, 1.738.26, 3.313.77, 934.09 ve 2.659.39 metrekare yüzölçümündeki taşınmazlar Asliye Hukuk Mahkemesinde dava konusu olduğundan söz edilerek malik hanesi açık bırakılmak suretiyle tespit edilmiştir. Davacı ...Köyü Tüzel Kişiliği tarafından davalılar .... ve arkadaşları aleyhine Asliye Hukuk Mahkemesinde açılan elatmanın önlenmesi davası, davaya konu olan parseller hakkında tutanak düzenlenmiş olması nedeniyle Kadastro Mahkemesine aktarılmıştır. Kadastro Mahkemesinde, çekişmeli parsel tutanakları ile aktarılan dava dosyası birleştirilerek yapılan yargılama sonunda davanın reddine, çekişmeli 108 ada 99 parsel sayılı taşınmazın .... mirasçıları adına tapuya kayıt ve tesciline, çekişmeli 108 ada 93, 94, 95, 105, 106 ve 110 parsel sayılı taşınmazların .... mirasçıları adına tapuya kayıt ve tesciline karar verilmiş; hüküm, davacı Hazine temsilcisi tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına,
+20.10.2015 gününde oybirliği ile karar verildi.
