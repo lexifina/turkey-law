@@ -1,0 +1,7 @@
+19. Hukuk Dairesi 2015/7297 E. , 2015/13129 K.
+
+"İçtihat Metni"Davacı ... vek. Av. ... ile davalı ...vek. Av. ..., feri müdahil TMSF vek. Av. ... aralarındaki alacak davası hakkında ....Asliye Ticaret Mahkemesinden verilen 19/12/2013 gün ve 2012/679 E.-2013/672 K.sayılı hükmün fer'i müdahil TMSF vekilince duruşmalı, davalı vekilince duruşmasız olarak temyiz edilmesi üzerine ilgililere çağrı kağıdı gönderilmişti. Belli günde davacı vekili Av. ... davalı vekili Av. ... ve fer'i müdahil vekili Av. ...'nun gelmiş olmalarıyla duruşmaya başlanarak hazır bulunan avukatların sözlü açıklamaları dinlenildikten ve temyiz dilekçesinin süresinde olduğu anlaşıldıktan sonra dosya incelendi, gereği konuşulup düşünüldü.
+
+- K A R A R -
+
+Dosya, dairemizin 03.03.2015 tarih 2014/6524 E.- 2015/2928 K. sayılı kararı ile eksiklikler nedeniyle geri çevrilmiş ise de geri çevirme kararının gereğinin tam olarak yerine getirilmediği, gönderilen belgelerin eksik olduğu görülmekle; heyetçe incelenmesine gerek görülen .... Ağır Ceza Mahkemesi'nin 29/11/2009 tarih 2005/102 E.- 2009/100 K .sayılı kararının ve bu kararın gerekçesine dayanak teşkil eden bilirkişi raporuna ekli olduğu belirtilen müşteki/ katılan listesinin tasdikli örneklerinin eklenerek gönderilmesi, herhangi bir hak kaybına sebebiyet vermemek için geri çevirme kararımızın gereklerinin titizlikle yerine getirilmesi için dosyanın yerel mahkemesine GERİ ÇEVRİLMESİNE, 20.10.2015 gününde oybirliğiyle karar verildi.
