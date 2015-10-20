@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2015/5558 E. , 2015/12078 K.
+
+"İçtihat Metni"MAHKEMESİ : KADASTRO MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca duruşmalı olarak incelenmesi istenilmekle; duruşma için belli edilen gün ve saatte temyiz eden .... vekili Avukat .. ve .... vekili Avukat .. geldi. Aleyhine temyiz istenilen taraftan gelen olmadı. Gelenin yüzüne karşı duruşmaya başlandı. Sözlü açıklamaları dinlendikten sonra duruşmanın bittiği bildirildi. Süresi içinde inceleme raporu ve dosyadaki belgeler okundu. GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında...Köyü çalışma alanında bulunan 262 ada 8 parsel sayılı 11.922,68 metrekare yüzölçümündeki taşınmaz kazandırıcı zamanaşımı zilyetliği nedeni ile .. adına tespit edilmiştir. Davacı ..., taşınmazda .. mirasçılarından .... .. 1/3 payını satın aldığı iddiası ile bu payın adına tescili istemi ile dava açmıştır. Mahkemece yapılan yargılama sonunda davanın reddine, dava konusu taşınmazın veraset ilamındaki payları oranında ... Hopa mirasçıları adına tapuya kayıt ve tesciline karar verilmiş; hüküm, davacı vekili ve davalı ... tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, temyiz karar harcı davacı tarafından peşin yatırıldığından harç alınmasına yer olmadığına, aşağıda yazılı bakiye temyiz karar harcının temyiz eden davalıdan alınmasına, 20.10.2015 gününde oybirliği ile karar verildi.
