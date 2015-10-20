@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2015/12197 E. , 2015/17247 K.
+
+"İçtihat Metni"Mahkemesi : Asliye Hukuk (İş) Mahkemesi
+Rucüan tazminat davasının bozma ilamına uyulduktan sonra yapılan yargılaması sonunda, ilamda yazılı nedenlerle davanın kabulüne ilişkin hükmün süresi içinde temyizen incelenmesine, taraflar avukatları tarafından istenmesi ve davalı avukatının duruşma talep etmesi üzerine, dosya incelenerek, işin duruşmaya tabi olduğu anlaşılımş ve duruşma için 20.10.2015 günü tayin edilerek taraflara çağrı kağıdı gönderilmiştir. Duruşma günü davalı adına Av. ... ile karşı taraf adına Av. ... geldiler. Duruşmaya başlandı. Hazır bulunanların açıklamaları dinlendikten sonra duruşmaya son verilerek aynı günde Tetkik Hakimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+Dosyadaki yazılara, kararın bozmaya uygun olmasına, delillerin takdirinde bir isabetsizlik bulunmamasına göre, yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun olan hükmün ONANMASINA, aşağıda yazılı temyiz harcının davalıdan alınmasına, 20.10.2015 gününde oybirliğiyle karar verildi.
