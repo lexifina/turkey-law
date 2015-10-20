@@ -1,0 +1,12 @@
+12. Hukuk Dairesi 2015/21110 E. , 2015/25205 K.
+
+"İçtihat Metni"MAHKEMESİ : Ankara Batı İcra Hukuk Mahkemesi
+TARİHİ : 16/06/2015
+NUMARASI : 2015/311-2015/596
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki borçlu tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+Sair temyiz itirazları yerinde değil ise de;
+İİK'nun 134/2. maddesi hükmü gereğince, ihalenin feshini ilgililer ihale tarihinden itibaren 7 gün içinde isteyebilirler. Aynı maddenin 7. fıkrasına göre satış ilanı tebliğ edilmemiş veya satılan malın esaslı vasıflarındaki hata sonradan öğrenilmiş ise şikayet süresi öğrenme tarihinden başlar.
+Somut olayda, feshi istenen ihalenin 01.4.2015 tarihinde yapıldığı, şikayetçi borçlunun ise İİK'nun 134/2. maddesinde öngörülen 7 günlük süreden sonra 10.4.2015 tarihinde icra mahkemesine başvurarak, kıymet takdirinin çok düşük belirlendiği nedenine dayalı olarak ihalenin feshini istediği anlaşılmıştır. Bu durumda istemin süre aşımı nedeniyle reddi yerine esasının incelenmesi doğru değil ise de, sonuçta istem reddedildiğinden bu husus bozma nedeni yapılmamıştır.
+Ancak, İİK'nun 134. maddesinin ikinci fıkrasının son cümlesinde; ihalenin feshi talebinin işin esasına girilmeden reddi halinde şikayetçi aleyhine para cezasına hükmedilemeyeceği öngörülmektedir. Şikayetçinin ihalenin feshi isteminin süre aşımı nedeniyle ve işin esasına girilmeden reddi gerektiğinden, aleyhine ihale bedelinin % 10'u oranında para cezasına hükmedilmesi isabetsiz olup, mahkeme kararının bu nedenle bozulması gerekir ise de, anılan yanlışlığın giderilmesi yeniden yargılama yapılmasını zorunlu kılmadığından kararın düzeltilerek onanması gerekmiştir.
+SONUÇ :Borçlunun temyiz itirazlarının kısmen kabulü ile Ankara Batı İcra Hukuk Mahkemesi'nin 16.6.2015 tarih ve 2015/311 E-2015/596 K. sayılı kararının hüküm bölümünün para cezasına ilişkin 2 numaralı bendinin tümünün silinerek karar metninden çıkarılmasına, kararın düzeltilmiş bu şekliyle İİK.nun 366. ve HUMK’nun 438. maddeleri uyarınca (ONANMASINA), mahkeme kararı düzeltilerek onandığından harç alınmasına yer olmadığına, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 20.10.2015 gününde oybirliğiyle karar verildi.
