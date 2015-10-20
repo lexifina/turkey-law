@@ -1,0 +1,10 @@
+23. Ceza Dairesi 2015/4183 E. , 2015/5388 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+Sanık ...'ın suça konu 2005 model ... plakalı Honda Civic marka aracı kazalı bir halde İstanbul'da satın alarak tamir ettiği, aracı...'da trafiğe tescil ettirerek ... plakasını aldığı ve arkadaşı olan diğer sanık ...'un sahibinden.com adlı internet sitesindeki hesabından satışa çıkardığı, satış ilanında araçta iki parça yüzeysel boya olduğunun ve kazasının bulunmadığının yazıldığı, katılanın söz konusu ilan üzerine aracı bir ustaya baktırarak satın aldığı, ancak satıştan bir yıl sonra aracın kasko sigortasını yeniletmek istediğinde aracın pert kaydının olduğunun ortaya çıktığı iddia olunan olayda;
+5237 sayılı TCK'nın 6. maddesinde “Basın ve yayın yolu ile deyiminden; her türlü yazılı, görsel, işitsel ve elektronik kitle iletişim aracıyla yapılan yayınlar” anlaşılır denilmekle internet yoluyla yapılan yayınların da basın ve yayın aracı olarak kabulünün gerekeceği, sanıkların verdiği ilanda “araçta iki parça yüzeysel boya olduğu ve kazasının bulunmadığı” ibarelerinin yer aldığı, katılanın yanıltıcı ve hile unsuru barındıran ilanı görmesi üzerine, ilandaki numarayı arayarak irtibat kurmuş olması karşısında, sanıkların eyleminin 5327 sayılı TCK’nın 158/1-g maddesinde düzenlenen basın ve yayın araçlarının sağladığı kolaylıktan yararlanmak suretiyle nitelikli dolandırıcılık suçunu oluşturacağı gözet ilmeyerek, suç vasfında yanılgıya düşülmek suretiyle aynı Kanun'un 157/1. maddesinde düzenlenen dolandırıcılık suçundan hüküm kurulması suretiyle sanıklar hakkında eksik ceza tayini,
+Bozmayı gerektirmiş, o yer Cumhuriyet savcısı, katılan vekili ve sanıklar müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükümlerin bu sebeplerden dolayı 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nm 321. maddesi uyarlıca BOZULMASINA, 20/10/2015 tarihinde oybirliği ile karar verildi.
