@@ -1,0 +1,9 @@
+10. Hukuk Dairesi 2014/11439 E. , 2015/17315 K.
+
+"İçtihat Metni"Mahkemesi : İş Mahkemesi
+Dava, ... sigortalılığının tespiti istemine ilişkindir.
+Mahkemece, ilâmında belirtildiği şekilde davanın kısmen kabulüne, kısmen reddine karar verilmiştir.
+Hükmün, taraflar avukatlarınca temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kâğıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+Davanın yasal dayanağı olan 2926 sayılı Kanunun “Sigortalılığın başlangıcı ve zorunlu oluşu” başlığını taşıyan 5. maddesinin birinci fıkrasında, “2. madde kapsamına girenler, on sekiz yaşını doldurdukları tarihi takip eden yıl başından itibaren sigortalı sayılırlar. Ancak, 7. maddede belirtilen süre içinde kayıt ve tescillerini yaptırmayan sigortalıların hak ve yükümlülükleri kayıt ve tescil edildikleri tarihi takip eden ay başından itibaren başlar.” düzenlemesi ile anılan Kanunun 36. maddesi gereği olarak da, Kurum'un prim alacaklarını Bakanlar Kurulu kararıyla ürün bedellerinden tevkif suretiyle tahsilinin olanaklı kılınması karşısında, davacı adına tespitine karar verilen sigortalılık süresi yönünden, ... tarafından, 17.09.2008 tarihinde yapılan tevkifatı takip eden aybaşı olan, 01.10.2008 tarihinden itibaren sigortalılığın başlatılması yerine, yazılı şekilde karar verilmiş olması isabetsizdir.
+Ne var ki; bu aykırılığın giderilmesi yeniden yargılamayı gerektirmediğinden karar bozulmamalı, 6100 sayılı Hukuk Muhakemeleri Kanunu'nun geçici 3. maddesi delaletiyle 1086 sayılı Hukuk Usûlü Muhakemeleri Kanunu'nun 438. maddesi uyarınca düzeltilerek onanmalıdır.
+SONUÇ : Hükmün 1. bendinde yer alan "01.11.2008" tarihinin silinmesine, yerine "01.10.2008" yazılmasına ve bu şekliyle hükmün DÜZELTİLEREK ONANMASINA, aşağıda yazılı temyiz harcının davacıdan alınmasına, 20.10.2015 gününde oybirliğiyle karar verildi.
