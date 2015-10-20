@@ -1,0 +1,9 @@
+16. Hukuk Dairesi 2015/5665 E. , 2015/12079 K.
+
+"İçtihat Metni"MAHKEMESİ : KADASTRO MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca duruşmalı olarak incelenmesi istenilmekle; duruşma için belli edilen gün ve saatte temyiz eden .... vekili Avukat .. ile aleyhine temyiz istenilen .... vekili Avukat..... geldiler. Gelenlerin yüzlerine karşı duruşmaya başlandı. Tarafların sözlü açıklamaları dinlendikten sonra duruşmanın bittiği bildirildi. Süresi içinde inceleme raporu ve dosyadaki belgeler okundu. GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında K.Köyü çalışma alanında bulunan dava ve temyize konu olan 303 ada 7 parsel sayılı 5.770,84 metrekare yüzölçümündeki taşınmaz irsen intikal, taksim ve kazandırıcı zamanaşımı zilyetliği nedeni ile davalı ... adına tespit edilmiştir. Davacılar .... ve müşterekleri, taşınmazın Muris... ölümünden sonra yapılan paylaşımda miras bırakan anneleri .. verildiği iddiası ile dava açmışlardır. Mahkemece yapılan yargılama sonunda davanın kısmen kabulüne, dava konusu taşınmazın 11.11.2014 havale tarihli bilirkişi rapor ve krokisinde (D) harfi ile gösterilen bölümünün ... mirasçıları olan davacılar adına, bu bölüm dışında kalan taşınmazın tespit gibi davalı adına tapuya kayıt ve tesciline karar verilmiş; hüküm, davalı vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, Yargıtay duruşması için belirlenen 1.100,00 TL vekalet ücretinin temyiz eden davalıdan alınarak, duruşmada kendisini vekil ile temsil ettiren davacı tarafa verilmesine,
+aşağıda yazılı bakiye nispi temyiz karar harcının temyiz edenden alınmasına,
+20.10.2015 gününde oybirliği ile karar verildi.
