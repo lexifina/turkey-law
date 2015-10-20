@@ -1,0 +1,6 @@
+10. Hukuk Dairesi 2015/11474 E. , 2015/17255 K.
+
+"İçtihat Metni"Mahkemesi : Asliye Hukuk (İş) Mahkemesi
+Rücûan tazminat davasının bozma ilâmına uyulduktan sonra yapılan yargılaması sonunda; davanın kabulüne ilişkin hükmün süresi içinde temyizen incelenmesini tarafların avukatlarının istemesi ve davalı ... avukatının da duruşma talep etmesi üzerine, dosya incelenerek, işin duruşmaya tâbi olduğu anlaşılmış ve duruşma için 03.03.2015 günü tayin edilerek taraflara çağrı kâğıdı gönderilmiştir. Duruşma günü duruşmalı temyiz eden davalı adına Av. ... ile karşı taraf adına Av. ... ve temyiz eden diğer davalı adına Av. ... geldiler. Diğer davalılar adlarına gelen olmadı. Duruşmaya başlandı. Hazır bulunanların açıklamaları dinlendikten sonra duruşmaya son verilerek aynı günde Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kâğıtlar okunduktan ve gerekçeli kararın tebliğ eksikliğinin tamamlanması için mahalline geri çevrilen dosya tekrar geldikten sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+
+Dosyadaki yazılara, kararın bozmaya uygun olmasına, delillerin takdirinde bir isabetsizlik bulunmamasına göre, yerinde görülmeyen bütün temyiz itirazlarının reddiyle usûl ve kanuna uygun olan hükmün ONANMASINA, aşağıda yazılı temyiz harcının davalılardan alınmasına, 20.10.2015 gününde oybirliğiyle karar verildi.
