@@ -1,0 +1,11 @@
+13. Ceza Dairesi 2015/14479 E. , 2015/16027 K.
+
+"İçtihat Metni"Suç işlemek için kurulan örgüte üye olma, suç eşyasının kabul edilmesi, mala zarar verme suçlarından sanık ...’nın 5237 sayılı TCK'nın 220/2 maddesi gereğince 2 yıl 6 ay, 151/1 maddesi gereğince 2 yıl 6 ay ve 165/1 ve 52/2 maddeleri uyarınca 2 yıl 6 ay hapis ve 4.000 TL. adlî para cezası ile cezalandırılmasına; suç işlemek için kurulan örgüte üye olma suçundan sanık ...’nin 5237 sayılı TCK'nın 220/2 maddesi gereğince 2 yıl 6 ay hapis cezası ile cezalandırılmasına dair ...Asliye Ceza Mahkemesinin 29.05.2012 tarih ve 2006/978 esas, 2012/520 karar sayılı kararına karşı,... Bakanlığı'nın 24.07.2014 gün ve 94660652-105-41-7262-2014-15221/51466 sayılı yazısı ile kanun yararına bozma ihbarında bulunulduğundan Yargıtay Cumhuriyet Başsavcılığı'nın 04.09.2014 gün ve 2014/292458 sayılı ihbarnamesiyle Dairemize gönderildiği,
+
+TÜRK MİLLETİ ADINA
+
+MEZKUR İHBARNAMEDE;
+Dosya kapsamına göre; mahkeme kararlarının Yargıtay denetimine olanak verecek şekilde açık olması ve Yargıtay’ın bu işlevini yerine getirmesi için kararın dayandığı tüm kanıtların, bu kanıtlara göre mahkemenin ulaştığı sonuçların iddia, savunma ve dosyadaki diğer belgelere göre sanıklara isnat edilen ve suç oluşturduğu kabul edilen eylemin karar yerinde gösterilmesi ve bu hususun gerekçeye yansıtılması gerektiği gözetilmeden, gerekçeden yoksun şekilde hüküm tesisi sureti ile Anayasa’nın 141, 5271 sayılı CMK'nın 34 ve 230. maddelerine muhalefet edilmesinde isabet görülmediğinden anılan kararın bozulması gerektiğinin ihbar olunduğu anlaşılmıştır.
+
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ:
+Kanun yararına bozma istemine dayanan Yargıtay C. Başsavcılığının ihbar yazısı, incelenen dosya içeriğine göre yerinde görüldüğünden kabulü ile suç işlemek için kurulan örgüte üye olma, suç eşyasının kabul edilmesi, mala zarar verme suçlarından hükümlü ... ve suç işlemek için kurulan örgüte üye olma suçundan sanık ... hakkında ...Asliye Ceza Mahkemesinin 29.05.2012 tarih ve 2006/978 esas, 2012/520 karar sayılı kararın 5271 sayılı CMK'nın 309. maddesinin 4. fıkrasının (b) bendi gereğince BOZULMASINA, müteakip işlemlerin mahallinde yerine getirilmesine, 20.10.2015 tarihinde oybirliğiyle karar verildi.
