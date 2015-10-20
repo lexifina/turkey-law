@@ -1,0 +1,10 @@
+10. Hukuk Dairesi 2015/12828 E. , 2015/17288 K.
+
+"İçtihat Metni"Mahkemesi :İş Mahkemesi
+Dava, hizmet tespiti istemine ilişkindir.
+Mahkemece, ilamında belirtildiği şekilde davanın reddine karar verilmiştir.
+Hükmün, davacı vekili tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+Davanın yasal dayanağı 506 sayılı Yasanın 79/10. maddesi olup bu tür sigortalı hizmetlerin tespitine ilişkin davaların, kamu düzeniyle ilgili olduğu ve bu nedenle de özel bir duyarlılıkla ve özenle yürütülmesinin zorunlu ve gerekli bulunduğu açıktır. Bu çerçevede, hak kayıplarının ve gerçeğe aykırı sigortalılık süresi edinme durumlarının önlenmesi, temel insan haklarından olan sosyal güvenlik hakkının korunabilmesi için, bu tür davalarda tarafların gösterdiği kanıtlarla yetinilmeyip, gerek görüldüğünde resen araştırma yapılarak kanıt toplanabileceği de göz önünde bulundurulmalıdır.
+Eldeki dosyada davacı 20.05.2000-01.08.2005 tarihleri arasında hizmetlerinin tespiti istemiyle açtığı davayı mahkemece, çalışma iddiası ispatlanamadığından reddine karar vermiştir. Dosyada yer alan bilgi ve belgeler karar vermeye elverişli görünmemektedir. Davacının hizmet cetvelinde talep konusu dönem içerisinde 2000 yılında 11060069 işyeri nolu yerden bildirim yapıldığı görülmekle birlikte dosya kapsamından bu işyerinin neresi olduğu anlaşılamamakta, bu işyeri araştırılarak ... bir bağlantısı araştırılarak sonucuna göre bir karar verilmesi gerekirken, eksik inceleme ve yanılgılı değerlendirme sonucu yazılı şekilde karar verilmiş olması, usule ve yasaya aykırı olup, bozma nedenidir.
+O hâlde, davacı vekilinin bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm sair yönler incelenmeksizin bozulmalıdır.
+SONUÇ : Temyiz edilen hükmün, sair yönleri incelenmeksizin yukarıda açıklanan nedenlerle BOZULMASINA, temyiz harcının istem halinde davacıya iadesine, 20.10.2015 gününde oybirliğiyle karar verildi.
