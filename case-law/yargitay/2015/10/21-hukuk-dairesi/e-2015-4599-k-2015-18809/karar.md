@@ -1,0 +1,8 @@
+21. Hukuk Dairesi 2015/4599 E. , 2015/18809 K.
+
+"İçtihat Metni"MAHKEMESİ : Bakırköy 29. İş Mahkemesi
+TARİHİ : 17/12/2014
+NUMARASI : 2014/178-2014/501
+
+Davacılar murisinin, iş kazası sonucu ölümünden doğan maddi ve manevi tazminatın ödetilmesi davasının yapılan yargılaması sonunda; bozmaya uyarak ilamda yazılı nedenlerle, davalılardan ....hakkındaki davanın husumet yönünden reddine, 59.490,37 TL maddi ve manevi tazminatın yasal faiziyle birlikte diğer davalıdan alınarak davacılara verilmesine ilişkin hükmün süresi içinde temyizen incelenmesi davalılardan S.. Uluslararası Taşımacılık Oto. San. Tic. Ltd. Şti. vekilince istenilmesi ve de duruşma talep edilmesi üzerine, dosya incelenerek, işin duruşmaya tabi olduğu anlaşılmış ve duruşma için 20/10/2015 Salı günü tayin edilerek taraflara çağrı kağıdı gönderilmişti. Duruşma günü davalılardan Sargut Uluslararası Taşımacılık Oto. San. Tic. Ltd. Şti. vekili Avukat ....geldi. Karşı taraf adına gelen olmadı. Duruşmaya başlanarak hazır bulunan Avukatın sözlü açıklaması dinlendikten sonra duruşmaya son verilerek aynı gün Tetkik Hakimi tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği konuşulup düşünüldü ve aşağıda karar tesbit edildi.
+Dosyadaki yazılara, kararın bozmaya uygun olmasına, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davalılardan Sargut Uluslararası Taşımacılık Oto. San. Tic. Ltd. Şti. vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun olan hükmün ONANMASINA, aşağıda yazılı temyiz harcının temyiz edene yükletilmesine, 20/10/2015 gününde oybirliğiyle karar verildi.
