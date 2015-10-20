@@ -1,0 +1,33 @@
+Danıştay 15. Daire Başkanlığı 2015/7232 E. , 2015/6313 K.
+
+"İçtihat Metni" T.C.
+D A N I Ş T A Y
+ONBEŞİNCİ DAİRE
+Esas No : 2015/7232
+Karar No : 2015/6313
+
+Temyiz Eden (Davacı) :
+Vekili :
+İstemin Özeti : ... İdare Mahkemesi'nin ... tarih ve E:...; K:... sayılı kararının hukuka uygun olmadığı ileri sürülerek temyizen incelenerek bozulması istenilmektedir.
+Savunmanın Özeti : Mahkeme kararının hukuka uygun olduğu, temyiz isteminin reddi gerektiği savunulmaktadır.
+Düşüncesi : Mahkeme kararının bozulması gerektğiği düşünülmektedir.
+
+TÜRK MİLLETİ ADINA
+
+Hüküm veren Danıştay Onbeşinci Dairesi'nce tetkik hakiminin açıklamaları dinlenip, dosyadaki belgeler incelenerek gereği görüşüldü:
+Dava, davacı hakkında ... Eğitim ve Araştırma Hastanesi tarafından düzenlenen, %39 oranında özürlü olduğuna ilişkin 26/03/2015 tarih ve 1881 sayılı engelli sağlık kurulu raporunun iptali istemiyle açılmıştır.
+.... İdare Mahkemesi'nce; ... Eğitim Araştırma Hastanesi tarafından verilen 26/03/2015 tarih ve1881 sayılı engelli sağlık raporunun, tek başına yeni bir hukuki durum yaratmadığı iptal davasına konu olabilecek kesin ve icrai (yürütülmesi gerekli) nitelikte bir işlem niteliğinin olmadığı gerekçesiyle davanın incelenmeksizin reddine karar verilmiştir.
+Davacı tarafından, anılan mahkeme kararının hukuka aykırı olduğu ileri sürülerek temyizen incelenip bozulması istenilmektedir.
+2577 sayılı İdari Yargılama Usulü Kanunu'nun 2. maddesinde tanımlanan iptal davalarına, idarenin tek yanlı irade beyanıyla, kişilerin hukuksal durumlarında değişiklik meydana getiren etkili ve yürütülmesi zorunlu idari işlemler konu edilir.
+Kesin ve yürütülmesi zorunlu olan ve idari davaya konu edilebilecek işlemler; idarelerin kamu gücüne dayanarak, tek yanlı irade beyanıyla tesis ettikleri, hukuk düzeninde değişiklik yapan, başka bir ifadeyle ilgililerin hukukunu etkileyen işlemlerdir.
+2577 sayılı İdari Yargılama Usulü Kanunu'nun 14. maddesinin 3. fıkrasının (d) bendinde; dava konusu işlemlerin, idari davaya konu olacak kesin ve yürütülmesi gereken bir işlem olup olmadığı yönünden inceleneceği; aynı yasanın 15. maddesinin 1. fıkrasının (b) bendinde ise kesin ve yürütülmesi gerekli olmayan işlemlere karşı açılan davaların incelenmeksizin reddedileceği belirtilmiştir.
+30.03.2013 tarih ve 28603 sayılı Resmi Gazete'de yayınlanan Özürlülük Ölçütü, Sınıflandırması Ve Özürlülere Verilecek Sağlık Kurulu Raporları Hakkında Yönetmeliğin 1. maddesinde; Bu Yönetmeliğin; özürlü sağlık kurulu raporlarının alınışı, geçerliliği, değerlendirilmesi ve özürlü sağlık kurulu raporu verebilecek yetkili sağlık kurumlarının tespiti ile ilgili usul ve esasları belirlemek; özürlülerle ilgili derecelendirmelere, sınıflandırmalara ve tanımlamalara gereksinim duyulan alanlarda ortak bir uygulama geliştirmek ve uluslararası sınıflandırma ve ölçütlerin kullanımının yaygınlaştırılmasını sağlamak amacıyla hazırlandığı belirtilmiş; "Özürlü Sağlık Kurulu Raporuna İtiraz" başlıklı 10. Maddesinde ise;
+" (1) Özürlü sağlık kurulu raporuna; özürlü, velisi veya vasisi veyahut raporu isteyen kurum tarafından itiraz edilebilir. İlgililer itiraz dilekçesi ve ilk özürlü sağlık kurulu raporunun tasdikli bir örneği ile birlikte, bulunduğu ilin sağlık müdürlüğüne başvurur. İl sağlık müdürlüğünce, özürlü sağlık kurulu raporu alacak kişi en yakın farklı bir özürlü sağlık kurulu raporu vermeye yetkili hastaneye gönderilir. İtiraz edilen özürlü sağlık kurulu raporu ile itiraz üzerine verilen özürlü sağlık kurulu raporundaki kararlar aynı yönde ise özürlü sağlık kurulu raporu kesinleşir.
+(2) Özürlü sağlık kurulu raporlarının farklı olması durumunda, Sağlık Bakanlığınca
+belirlenmiş olan hakem hastanelerden, kişinin ikamet ettiği yere en yakın bir hakem hastaneye, kişi yeniden muayene edilmesi ve özürlü sağlık kurulu raporu tanzim edilmesi amacıyla yine il sağlık müdürlüğü kanalıyla gönderilir. Hakem hastanenin özürlü sağlık kurulunca verilen kararı kesindir.
+(3) Milli Savunma Bakanlığına bağlı asker hastanelerince; Türk Silahlı Kuvvetleri personeline verilecek özürlü sağlık kurulu raporlarına itiraz esas ve usulleri Türk Silahlı Kuvvetlerinin ilgili mevzuat hükümlerine tabidir. Türk Silahlı Kuvvetleri personeline verilecek özürlü sağlık kurulu raporlarına yapılan itirazlar, Gülhane Askeri Tıp Akademisi Eğitim Hastanesi ve Gülhane Askeri Tıp Akademisi Haydarpaşa Eğitim Hastanesi ile yetkilendirilecek hastanelerce kesin olarak karara bağlanır." hükmü getirilmiştir.
+Dosyanın incelenmesinden; davacının özür oranının, ... Eğitim Araştırma Hastanesi'nin 28/02/2013 tarih ve 1557 sayılı raporu ile %30 oranında belirlendiği, daha sonrasında ...Numune Hastanesi'nin 27/02/2015 tarih ve ... sayılı raporu ile %40 oranında belirlendiği, arada doğan çelişkiden dolayı tekrar ... Eğitim Araştırma Hastanesi tarafından verilen 26/03/2015 tarih ve .. sayılı davaya konu engelli sağlık kurulu raporu ile %39 oranında özür oranının belirlendiği, işbu davanın ... Eğitim Araştırma Hastanesi tarafından verilen 26/03/2015 tarih ve ... sayılı engelli sağlık kurulu raporunun iptali istemiyle açıldığı anlaşılmıştır.
+Uyuşmazlık ile ilgili olan Özürlülük ölçütü, Sınıflandırması Ve Özürlülere Verilecek Sağlık Kurulu Raporları Hakkında Yönetmeliğin 10. maddesi irdelendiğinde; özürlü sağlık kurulu raporuna yapılan itiraz üzerine raporların aynı olması durumunda özürlü sağlık kurulu raporunun kesinleşeceği, farklı olması durumunda ise hakem hastanenin vereceği karar üzerine özürlü sağlık kurulu raporunun kesinleşeceği yani uygulanması halinde kişilerin hukuki durumunda değişikliğe ve hak kaybına yol açabileceği, sonuçları itibari ile kişilere bir statü vereceği sonucuna ulaşılmıştır.
+Bu durumda, davacının daha önce aldığı iki özürlü sağlık kurulu raporunun yanlış olduğu düşüncesi ile hakem hastane olan ... Eğitim Araştırma Hastanesi tarafından verilen 26/03/2015 tarih ve... sayılı engelli sağlık kurulu raporunun davacının hukuki durumunda değişikliğe ve hak kaybına yol açabileceği, bu haliylede idari davaya konu olabilecek icrai, kesin ve yürütülebilir işlemler olduğu ve ilgilinin hukukunu etkilediği sonucuna ulaşılmıştır.
+Dolayısıyla idare mahkemesince işin esası incelenmek suretiyle bir karar verilmesi gerekirken aksi yöndeki kararında hukuki isabet görülmemiştir.
+Açıklanan nedenlerle, ... İdare Mahkemesi'nin ... tarih ve E:...; K:... sayılı kararının BOZULMASINA, yeniden bir karar verilmek üzere dosyanın adı geçen mahkemeye gönderilmesine, 2577 sayılı Kanunun 54. maddesinin 1. fıkrası uyarınca bu kararın tebliğ tarihini izleyen günden itibaren onbeş gün içinde karar düzeltme yolu açık olmak üzere, 20/10/2015 tarihinde oyçokluğuyla karar verildi.
