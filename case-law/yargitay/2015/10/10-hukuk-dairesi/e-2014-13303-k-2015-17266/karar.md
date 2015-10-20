@@ -1,0 +1,11 @@
+10. Hukuk Dairesi 2014/13303 E. , 2015/17266 K.
+
+"İçtihat Metni"Y A R G I T A Y İ L A M I
+
+... arasındaki dava hakkında ... Asliye Hukuk(İş) Mahkemesinden verilen 05.02.2014 günlü ve 2009/302-2014/62 sayılı hükmün, davalılar avukatı tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Kararı temyiz eden davalılar arasında zorunlu dava arkadaşlığı bulunmadığından, her bir davalı adına ayrı ayrı başvurma ve nispi temyiz harcının yatırılması gerekirken, kararı temyiz eden davalılar adına tek bir başvurma ve nisbi harç yatırılması nedeniyle eksik yatırıldığı anlaşılmaktadır.
+“Hukuk Usulü Muhakemeleri Kanununun 434. maddesi ile ilgili 25.01.1985 gün ve 5/1 sayılı İçtihadı Birleştirme Kararı hükmü gereğince, temyiz isteği, dilekçenin temyiz defterine kaydettirildiği tarihte yapılmış sayılır ve temyiz dilekçesi verilirken gerekli harç ve giderlerin tamamı ödenir. Temyiz harç ve giderlerinin eksik ödenmiş veya hiç ödenmemiş olduğunun sonradan anlaşılmış bulunması halinde, karar veren Hakim tarafından yedi günlük kesin süre tanınarak, bu süre içerisinde tamamlanması veya ödenmesi, aksi halde temyizden vazgeçmiş sayılacağı temyiz edene yöntemince ve yazılı olarak bildirilir. Ancak temyiz harcının mahkeme kalemince hesaplanıp temyiz edenden istendiği halde süresinde ödenmediği belgelendirilmiş ise temyiz isteğinin reddi gerekir.”
+Davada ise, yukarıda sözü edilen yasa ve İçtihadı Birleştirme Kararı hükmüne aykırı olarak hükmü temyiz eden anılan davalılar vekili tarafından temyiz dilekçesinin verildiği sırada ve yasal temyiz süresi içerisinde gerekli harç ve giderlerin tamamı ödenmemiş bulunmaktadır. Böyle olunca da;
+(a)Hukuk Usulü Muhakemeleri Kanununun anılan maddesinde öngörülen prosedür işletildikten,
+(b)Davalılar adına başvurma ve nispi temyiz harcının yatırılmaması halinde başvuru ve nisbi temyiz harcının hangi davalı adına yatırıldığı tespit edildikten sonra,
+(c)Adına temyiz harcı yatırılmayan davalı yönünden temyiz dilekçesinin reddi yönüne gidilirse ilgili ek kararın anılan davalı vekiline tebliğ edilerek temyiz süresi geçtikten, temyizin süresinde yapıldığı sonucuna varıldığı takdirde doğrudan iade edilmek üzere, dosyanın mahalline GERİ ÇEVRİLMESİNE, 20.10.2015 gününde oybirliğiyle karar verildi.
