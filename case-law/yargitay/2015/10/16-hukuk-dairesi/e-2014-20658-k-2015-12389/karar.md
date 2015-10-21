@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2014/20658 E. , 2015/12389 K.
+
+"İçtihat Metni"MAHKEMESİ : KANGAL ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Davacı.... çalışma alanında bulunan ve kadastro sırasında tespit harici bırakılan taşınmazın bir bölümü hakkında tapu kaydı, irsen intikal, hibe ve kazandırıcı zamanaşımı zilyetliğine dayanarak adına tescil istemiyle dava açmıştır. Mahkemece yapılan yargılama sonunda; davanın kabulüne, fen bilirkişi krokisinde kırmızı boya ile gösterilen yerin arsa vasfıyla davacı adına tesciline karar verilmiş; hüküm, davalı Hazine vekili tarafından temyiz edilmiştir.
+Davalı Hazine vekilinin sair temyiz itirazları yerinde değildir. Ancak, dava tescil istemine ilişkin olup, Türk Medeni Kanunu'nun 713. maddesinde tescil davalarında, davanın konusunun mahkemece gazeteyle bir defa ve ayrıca taşınmazın bulunduğu yerde uygun araç ve aralıklarla en az üç defa ilan olunacağı ve son ilandan başlayarak üç ay içinde koşulların gerçekleşmediğini ileri sürerek itiraz eden bulunmaz ya da itiraz yerinde görülmez ve davacı iddiasını ispatlamış olursa, hakimin tescile karar vereceği düzenlenmiştir. Mahkemece, davanın konusu ile ilgili yasal ilanlar yapılmadan hüküm kurulması isabetsiz olup davalı Hazine vekilinin açıklanan nedenle temyiz itirazının kabulü ile hükmün BOZULMASINA, 21.10.2015 gününde oybirliğiyle karar verildi.
