@@ -1,0 +1,15 @@
+19. Ceza Dairesi 2015/8762 E. , 2015/5976 K.
+
+"İçtihat Metni"Tebliğname No : 11 - 2011/211231
+MAHKEMESİ : KDZ.Ereğli 1. Asliye Ceza Mahkemesi
+TARİHİ : 24/01/2011
+NUMARASI : 2009/801 (E) ve 2011/13 (K)
+SUÇ : 213 Sayılı Kanuna Aykırılık
+
+Yerel Mahkemece verilen hükümler temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya incelendi, gereği görüşülüp düşünüldü:
+Vergi Dairesi Başkanlığı' nın 24.05.2010 havale tarihli dilekçesi ile sanık hakkında açılan davaya katılma isteminde bulunmasına rağmen mahkemece bu konuda bir karar verilmemiş ise de, adı geçenin hükmü temyiz etmesiyle kamu davasına katılma iradesini gösterdiğinden CMK 237. madde 2. fıkrasınının verdiği yetkiye dayanılarak Maliye Bakanlığının kamu davasına katılmasına karar verilerek yapılan incelemede;
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+1-5271 sayılı CMK'nın 225. maddesi uyarınca hükmün konusu duruşmanın neticesine göre iddianamede gösterilen fiilden ibaret olup, iddianame ile, mütalaa ve vergi suçu raporuna uygun olarak sanık hakkında, “2007 takvim yılında sahte fatura düzenlemek” suçundan kamu davası açıldığı, “sahte fatura kullanmak” suçundan açılmış bir dava ve yargılama koşulu olan mütalaa bulunmadığı gibi birbirinden ayrı ve bağımsız suçlar olan “sahte fatura düzenlemek” ve “sahte fatura kullanmak” suçlarının birbirine dönüşmeyeceği de gözetilmeden iddianame dışına çıkılarak ''sahte fatura kullanmak'' suçundan beraat kararı verilmesi,
+2-2007 takvim yılına ilişkin defter ve belgelerini vergi incelemesine esas olmak üzere merciine teslim etmediğinden bahisle eylemine uyan 213 sayılı Vergi Usul Kanunu'nun 359/a-2 maddesi uyarınca cezalandırılması istemiyle kamu davası açılan sanık hakkında düzenlenen vergi inceleme raporlarında somut bir zarara yer verilmediği, ancak defter ve belgelerin incelemeye ibraz edilmemesinden dolayı, geçmiş dönemlere ilişkin vergi beyanları yeniden hesaplanmak suretiyle, bu vergiler tarh edilerek, bunlara bağlı bir kısım cezalara hükmedildiği, bir başka ifade ile tarh edilen bu vergi ve cezaların eylemden doğan zarar niteliğinde bulunmadıkları anlaşılmaktadır. Şu halde hüküm tarihi itibari ile sabıkasız olan ve hakkında takdiri indirim uygulanan ve cezası ertelenen sanık hakkında "defter ve belgeleri gizlemek" eylemi nedeniyle CMK'nın 231. maddesinde düzenlenen hükmün açıklanmasının geri bırakılması müessesesinin uygulanmasına engel oluşturabilecek somut bir zararın meydana geldiğinin kanıtlanamadığı cihetle, hüküm tarihinde yürürlükte bulunan 08.02.2008 günlü Resmi Gazetede yayımlanarak aynı tarihte yürürlüğe giren 5728 sayılı Kanun'un 562. maddesiyle değişik CMK'nın 231. maddesinin zarar giderilmediğinden bahisle uygulanmaması,
+Kanuna aykırı ve katılan vekilinin temyiz nedenleri yerinde görüldüğünden, tebliğnameye kısmen aykırı olarak hükümlerin BOZULMASINA, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın esas/hüküm mahkemesine gönderilmesine, 21.10.2015 tarihinde oybirliğiyle karar verildi.
