@@ -1,0 +1,15 @@
+6. Ceza Dairesi 2013/18958 E. , 2015/43946 K.
+
+"İçtihat Metni"MAHKEMESİ : Ağır Ceza Mahkemesi
+SUÇ : Yağma
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya görüşüldü:
+Sanığın yağma ve kişiyi hüriyetinden yoksun kılma suçunu işlemek için kullandığı kemerin, 5237 sayılı TCK'nun 6/1-f maddesinin 4. bendi uyarınca, saldırı ve savunma amacıyla yapılmış olmasa bile yapısı itibariyle fiilen saldırı ve savunmada kullanılmaya elverişli olması özelliğiyle silah olarak kabullü gerektiğinden, sanık hakkında 5237 sayılı TCK’nın 149/1. maddesinin (a) bendinden ve 109/3. maddesinin (a) bendinden uygulanma yapılması gerektiğinin düşünülmemesi ve sanık yakalandığında, yapılacak üst araması sırasında bulunup zapt edilmesi muhakkak olan suça konu cep telefonunu kolluk görevlilerine teslim ettiğinden rızai iade olmadan ele geçtiği, sim kartının ise iade edilmediği, ancak 20,00.-TL para ve nüfus cüzdanının ise sanık tarafından soruşturma aşamasında karşılandığı, bu nedenle kısmi iade durumu söz konusu olduğundan, 5237 sayılı TCK'nın 168/4. maddesi uyarınca mağdurun rızası sorulmadan aynı kanunun 168/3- 1. maddesi ile cezasından indirim yapılması karşı temyiz olmadığından bozma nedeni yapılmamıştır.
+
+Dosya içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve Hakimler Kurulunun takdirine göre; suçun sanık tarafından işlendiğini kabulde ve nitelendirmede usul ve yasaya aykırılık bulunmadığından diğer temyiz itirazları yerinde görülmemiştir.
+
+Ancak;
+
+TC. Anayasası'nın 90. maddesinin son fıkrası ve Avrupa İnsan Hakları Sözleşmesi’nin 6/3-c maddesi ışığında, 5271 sayılı CMK'nın 150, 234 ve 239. maddeleri ile 5320 sayılı Yasanın 13. maddesine dayanılarak hazırlanan, Ceza Muhakemesi Kanunu Gereğince Müdafi ve Vekillerin Görevlendirilmeleri ile Yapılacak Ödemelerin Usul ve Esaslarına İlişkin Yönetmeliğin 8. maddesi gereğince, baro tarafından görevlendirilen zorunlu savunmanının ücretinin sanıktan alınmasına hükmedilemeyeceği, bu ücretlerin Adalet Bakanlığı bütçesinde bu amaçla ayrılan ödenekten karşılanacağı gözetilmeden, yazılı şekilde zorunlu savunman ücretinin sanıktan alınmasına hükmedilmesi,
+
+Bozmayı gerektirmiş, sanık ... savunmanının temyiz itirazları bu bakımdan yerinde görülmüş olduğundan, hükmün açıklanan nedenle tebliğnameye aykırı olarak BOZULMASINA, bozma nedeni yeniden yargılama yapılmasını gerektirmediğinden, 5320 sayılı Yasanın 8/1.maddesi yollamasıyla 1412 sayılı CMUK’nın 322.maddesinin verdiği yetkiye dayanılarak, hüküm fıkrasından “yargılama giderlerine ilişkin” bölüm çıkartılarak yerine “Bu dava nedeni ile, sanığın yargılama gideri olarak sarfına neden olduğu 2 davetiye gideri 10.-TL, posta gideri 4,50.-TL, bilirkişi gideri 50.-TL olmak üzere toplam 64,50.-TL Mahkeme masrafının sanıktan tahsili ile hazineye gelir kaydına” cümlesi yazılmak suretiyle, eleştiri dışında diğer yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 21.10.2015 tarihinde oybirliği ile karar verildi.
