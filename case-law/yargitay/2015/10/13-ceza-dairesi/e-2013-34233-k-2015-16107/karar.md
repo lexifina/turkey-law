@@ -1,0 +1,11 @@
+13. Ceza Dairesi 2013/34233 E. , 2015/16107 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Karşılıksız yararlanma
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Hakkında suça konu iş yerinde sayaçsız olarak kaçak elektrik kullandığı iddiasıyla tutanak düzenlenen ve fakat aşamalarda suçlamayı kabul etmeyen sanığın sözkonusu yerin kendisine ait olduğunu ancak tutanağın düzenlendiği tarihte bu adreste ... isimli kişinin kiracı olarak faaliyet gösterdiğini beyan ettiğinin, kolluk görevlilerince düzenlenen 22/04/2008 tarihli tutanakta ... isimli kişinin suç tarihinde suça konu iş yerinde emlakçılık yaptığının tespit edildiğinin ve Türk Telekom tarafından gönderilen yazı içeriğinden bu adreste kurulu bulunan telefon hattı aboneliğinin ... adına olduğunun anlaşılması karşısında; suç tarihinde sözkonusu dükkanın fiili olarak sanık ... tarafından işletilip dükkanda onun tarafından sayaçsız olarak kaçak elektrik kullanıldığına dair sanığın mahkumiyetine yeterli deliller karar yerinde gösterilip tartışılmadan yazılı şekilde karar verilmesi,
+Kabule göre de;
+02.07.2012 tarihinde kabul edilip 28344 sayılı Resmi Gazetede yayımlanan ve 05.07.2012 tarihinde yürürlüğe giren 6352 sayılı Yargı Hizmetlerinin Etkinleştirilmesi Amacıyla Bazı Kanunlarda Değişiklik Yapılması Ve Basın Yoluyla İşlenen Suçlara İlişkin Dava Ve Cezaların Ertelenmesi Hakkındaki Kanunun Geçici 2. maddesinin l. fıkrası uyarınca aynı maddenin 2. fıkrası gereğince, şikayetçi kurumun zararını tazmin etmesi halinde sanık hakkında ceza verilmesine yer olmadığına karar verilmesi gerektiği hususu gözetilerek, sanığa kurum tarafından hesaplanan kaçak kullanım bedeli olan 1.360,32 TL'yi ödeyerek şikayetçi kurumun zararını gidermesi halinde 6352 sayılı Yasanın Geçici 2/2 maddesi gereğince hakkında ceza verilmesine yer olmadığına karar verileceğine dair bildirimde bulunularak sonucuna göre karar verilmesi gerektiği gözetilmeden yazılı şekilde karar verilmesi,
+Bozmayı gerektirmiş, sanık ...'nin temyiz itirazı bu itibarla yerinde görülmüş olduğundan, hükmün açıklanan nedenlerle tebliğnameye uygun olarak BOZULMASINA, 21.10.2015 gününde oybirliğiyle karar verildi.
