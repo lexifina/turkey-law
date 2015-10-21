@@ -1,0 +1,11 @@
+19. Hukuk Dairesi 2015/2359 E. , 2015/13228 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki menfi tespit davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kısmen kabulüne, kısmen reddine yönelik olarak verilen hükmün süresi içinde davalı vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Davacı vekili, taraflar arasındaki ticari ilişki kapsamında davalıdan mal alımı yapıldığını, davalı yanca takibe konu yapılan fatura bedellerinin de müvekkilince ödendiğini buna rağmen davalının bedelini tahsil ettiği faturaları takibe koyduğunu ileri sürerek müvekkilinin davalıya borçlu olmadığının tespitine karar verilmesini talep ve dava etmiştir.
+Davalı vekili; davacı yanın takibe konu faturalara ilişkin malları teslim aldığı halde bedellerini ödemediğini savunarak, davanın reddini ve %20 oranında tazminatın davacıdan tahsilini istemiştir.
+Mahkemece; toplanan tüm deliller gözetilerek, benimsenen bilirkişi raporu doğrultusunda davalının takip tarihi itibarıyla 8.849,47 TL davacıdan alacaklı olduğunun saptandığı gerekçesiyle davanın kısmen kabulüne, davacının davalıya 8.849,47 TL asıl borç tutarı dışında borçlu olmadığının tespitine, koşulları oluşmadığından davacının tazminat isteminin reddine karar verilmiş, hüküm davalı vekilince temyiz edilmiştir.
+Davalı tarafından toplam 12.013,07 TL tutarlı 26 adet faturaya dayalı olarak davacı aleyhine takip başlatılmıştır. Davacı yan ise, takibe konu tüm fatura bedellerini ödediğini iddia ederek iş bu menfi tespit davasını açmış, böylece 26 adet faturanın bedelini ödediğini ispatla yükümlü hale gelmiştir. Bu olgular karşısında davacının takibe konu tüm fatura bedellerini ödediğini kanıtlamakla sorumlu olduğu gözetilmeksizin, benimsenen bilirkişi raporundaki tespite uyularak takibe konu 6 adet faturanın davacı ticari defterlerinde kayıtlı olmadığı ve bu faturalara konu malların davalı yanca davacıya teslim edildiğinin ispatlanamadığı böylece 6 adet fatura toplamı 3.163,61 TL'den davacının sorumlu tutulamayacağından bahisle yanılgılı değerlendirme sonucu yazılı şekilde hüküm tesisinde isabet görülmemiştir.
+SONUÇ:Yukarıda açıklanan nedenlerle hükmün davalı yararına BOZULMASINA, peşin harcın istek halinde iadesine, 21.10.2015 gününde oybirliğiyle karar verildi.
