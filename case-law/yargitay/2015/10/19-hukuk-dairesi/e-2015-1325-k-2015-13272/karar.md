@@ -1,0 +1,11 @@
+19. Hukuk Dairesi 2015/1325 E. , 2015/13272 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki itirazın iptali davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kabulüne yönelik olarak verilen hükmün süresi içinde davalı vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Davacı vekili taraflar arasında yapılmış Ticari Ürün Satın Alma Sözleşmesi, satıcı firma sözleşmeleri ve cari hesap uyarınca doğmuş 45.717,16 TL. asıl alacak ve faizinin tahsili amacıyla davalı aleyhine takip başlatıldığını, borçlu vekilinin borca ve yetkiye itirazının yerinde olmadığını ileri sürerek itirazın iptaline karar verilmesini talep ve dava etmiştir.
+Davalı vekili müvekkili şirketin takip tarihi itibariyle borçlu bulunduğu 5.002,23 TL yi icra dosyasına yatırdıklarını, davacıya başkaca borçlarının olmadığını, davalının ticari ilişki kapsamında düzenlenen faturaları kendi kayıtlarına işlemekten kaçındığını ve bu suretle dava konusu alacağın oluşturulduğunu, temerrüdün söz konusu olmadığını, bu nedenle talep edilen faizin kabulünün mümkün olmadığını, icra inkar tazminatı talebinin de reddi gerektiğini beyan etmiştir.
+Mahkemece yapılan bilirkişi incelemeleri sonucu davacının davalıdan icra takip tarihi itibari ile 40.714,93 TL alacaklı olduğunun anlaşıldığı gerekçesi ile davanın kabulüne karar verilmiş, hüküm davalı vekilince temyiz edilmiştir.
+Dava itirazın iptali davası olup icra takibinde borca kısmen itiraz edilmekle birlikte icra dairesinin yetkisine de itiraz edilmiştir. Yetkili icra dairesinde takip yapılması itirazın iptali davasının koşullarından biridir. Dava koşulları, davanın her safhasında mahkemece Resen (kendiliğinden) gözetilmelidir. Somut olayda mahkemece öncelikle icra dairesinin yetkisine yönelik itiraz incelenip sonucuna göre işlem yapılması gerekirken bu yön üzerinde durulmadan işin esasına girilerek yazılı şekilde hüküm kurulması doğru görülmemiştir.
+SONUÇ : Yukarıda açıklanan nedenlerle davalı vekilinin temyize itirazlarının kabulü ile hükmün BOZULMASINA, bozma nedenine göre sair temyiz itirazlarının şimdilik incelenmesine yer olmadığına 21.10.2015 gününde oybirliğiyle karar verildi.
