@@ -1,0 +1,7 @@
+1. Ceza Dairesi 2015/982 E. , 2015/5009 K.
+
+"İçtihat Metni"MAHKEMESİ : Ağır Ceza Mahkemesi
+SUÇ : Birden fazla kişiyi kan gütme saikiyle öldürme, birden fazla kişiyi kasten öldürme ve kasten öldürmeye teşebbüs
+
+Yaklaşık 10 yıl süren yargılama sırasında davaya katılma hakları olduğunda tereddüt bulunmayan maktuller ..., ..., ... ve ...'in yasal mirasçılarının araştırılmadığı, usulüne uygun olarak davetiye ile celbedilip, hakları hatırlatılmak suretiyle şikayet ve delillerinin tespit edilmediği, kamu davasına katılma imkanı verilmediği anlaşılmakla; bütün maktullerin yasal mirasçılarının tespit edilerek gerekçeli kararın 1412 sayılı CMUK'nun 310. maddesi uyarınca “hükmün tebliğinden itibaren bir hafta içinde hükmü veren mahkemeye, bu mümkün olmadığı takdirde hükmü veren mahkemeye gönderilmek üzere başka bir mahkemeye dilekçe verilmesi veya zabıt katibine bir beyanda bulunulması suretiyle temyiz isteminde bulunulabileceğini” gösterir şekilde meşruhatlı olarak adı geçenlere tebliği, tebliğ evrakı ve verilirse temyiz dilekçeleri ile birlikte bu durumda ek tebliğname düzenlendikten sonra dairemize iadesi için mahkemesine gönderilmek üzere dosyanın Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 21/10/2015 gününde oybirliği ile karar verildi.
+21/10/2015 gününde verilen iş bu karar Yargıtay Cumhuriyet Savcısı ... ....'nin huzurunda ve duruşmada savunmasını yapmış bulunan sanıklar ..., ... müdafii Avukatlar ... ... ..., Av. ......'in yokluklarında, 22/10/2015 gününde usulen ve açık olarak anlatıldı.
