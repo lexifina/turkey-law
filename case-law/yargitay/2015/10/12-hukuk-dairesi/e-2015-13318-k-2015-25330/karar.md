@@ -1,0 +1,11 @@
+12. Hukuk Dairesi 2015/13318 E. , 2015/25330 K.
+
+"İçtihat Metni"MAHKEMESİ : İstanbul 12. İcra Hukuk Mahkemesi
+TARİHİ : 24/02/2015
+NUMARASI : 2014/1461-2015/218
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki alacaklı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Alacaklı tarafından borçlu aleyhine protokol ve noter ihtarına dayalı olarak genel haciz yoluyla ilamsız takip başlatıldığı, örnek 7 ödeme emrinin tebliği üzerine borçlunun icra dairesine yaptığı itirazda öncelikle takibin yapıldığı yer icra dairelerinin yetkisine itiraz ettiği, yetki itirazı ile birlikte borca itirazlarını da ileri sürdüğü, takibin durdurulması üzerine alacaklının itirazın kaldırılması istemi ile icra mahkemesine başvurduğu, mahkemece yetkiye itirazın kaldırılması hakkında olumlu ya da olumsuz bir karar verilmeden, esastan inceleme yapılarak yazılı gerekçe ile itirazın kaldırılması isteminin reddi yönünde hüküm tesis edildiği görülmektedir.
+6100 sayılı HMK'nun "Hükmün Kapsamı" başlığını taşıyan 297/2. maddesinde hükmün sonuç kısmında gerekçeye ait herhangi bir söz tekrar edilmeksizin, taleplerden herbiri hakkında verilen hükümle taraflara yüklenen borç ve tanınan hakların sıra numarası altında; açık, şüphe ve tereddüt uyandırmayacak şekilde gösterilmesi gerektiği öngörülmüştür. Buna göre, itiraz dilekçesinde öne sürülen taleplerin ve dava nedenlerinin herbirinin ayrı ayrı tartışılarak bunlar hakkında hangi sonuca ulaşıldığı ve verilen kararın ne olduğu hükümde birer birer açıklanıp gösterilmelidir.
+Somut olayda borçlunun yetki itirazı da bulunduğuna göre bu yöndeki itirazın kaldırılması hususunda mahkemece bir değerlendirme yapılmamış olması HMK'nun 297/2. maddesine aykırı olup kararın bu nedenle bozulması gerekmiştir.
+SONUÇ : Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366. ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 21/10/2015 gününde oybirliğiyle karar verildi.
