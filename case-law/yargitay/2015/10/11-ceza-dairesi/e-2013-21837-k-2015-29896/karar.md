@@ -1,0 +1,11 @@
+11. Ceza Dairesi 2013/21837 E. , 2015/29896 K.
+
+"İçtihat Metni"Tebliğname No : 11 - 2012/187066
+MAHKEMESİ : Denizli 8. Asliye Ceza Mahkemesi
+TARİHİ : 03/04/2012
+NUMARASI : 2011/320 (E) ve 2012/577 (K)
+SUÇ : Özel belgede sahtecilik
+
+1- ... Cep Market isimli işyeri yetkilisi olan sanığın katılan adına sahte GSM abonelik sözleşmesi düzenlemek suretiyle özel belgede sahtecilik suçunu işlediğinden bahisle hakkında açılan kamu davasında,sanığın, suça konu sözleşmenin suç tarihinde işyerinde çalışan elemanı S.. Ö.. tarafından düzenlediğini savunması karşısında, gerçeğin kuşkuya yer vermeyecek biçimde belirlenmesi bakımından, savunmada adı geçen şahsın celbedilerek tanık sıfatıyla beyanının tespitini müteakip suç tarihinden önceki resmi kurumlardan temin edilecek imza ve yazı örnekleri getirtilip, huzurda alınan yazı ve imza örnekleri ile birlikte GSM abonelik sözleşmesi üzerindeki yazı ve imzanın adı geçenin eli ürünü olup olmadığının tespiti yönünden bilirkişi incelemesi yaptırılarak sonucuna göre sanığın hukuki durumunun tayin ve takdiri gerekirken eksik inceleme ile yazılı şekilde hüküm kurulması yasaya aykırı,
+2– Suçun sübutu halinde, hükümden sonra 19.02.2014 tarih ve 28918 sayılı Resmi Gazete'de yayımlanarak aynı gün yürürlüğe giren 6518 sayılı Kanunun 104 ve 105. maddeleri ile değişik 5809 sayılı Elektronik Haberleşme Kanunu'nun 63. maddesinin 10. fkrası ile yaptırıma bağlanan aynı Kanunun 56. maddesinin 4. fıkrasındaki "Kişinin bilgisi ve rızası dışında işletmeci veya adına iş yapan temsilcisi tarafından abonelik tesisi, işlemi veya elektronik kimlik bilgisini haiz cihazların kayıt işlemi yapılamaz ve yaptırılamaz, bu amaçla gerçeğe aykırı evrak düzenlenemez, evrakta değişiklik yapılamaz ve bunlar kullanılamaz" ve 5. fıkrasındaki "Gerçeğe aykırı evrak düzenlemek veya değiştirmek suretiyle kişinin bilgi ve rızası dışında tesis edilmiş olan abonelikler kullanılamaz" hükümleri ve TCK.nun 7. maddesi karşısında; özel hüküm niteliğinde bulunup lehe olan ve önödeme önerisi gerektiren eylemin yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, 21.10.2015 gününde oybirliğiyle karar verildi.
