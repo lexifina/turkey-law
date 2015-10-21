@@ -1,0 +1,11 @@
+14. Hukuk Dairesi 2015/10004 E. , 2015/9327 K.
+
+"İçtihat Metni"MAHKEMESİ : Mesudiye Asliye Hukuk Mahkemesi
+TARİHİ : 04/10/2012
+NUMARASI : 2008/91-2012/250
+
+Taraflar arasındaki mera komisyon kararının iptali davasından dolayı mahal mahkemesinden verilen yukarıda gün ve sayısı yazılı hükmün; Dairemizin 14.05.2014 günlü ve 2014/1262-2014/6356 sayılı ilamı ile Düzeltilerek Onanmasına karar verilmişti. Süresi içinde davacılar vekili tarafından kararın düzeltilmesi istenilmiş olmakla, dosya içerisindeki bütün evrak incelenerek gereği düşünüldü:
+K A R A R
+Mahkemenizce Dairemizin 2014/1262 Esas ve 2014/6356 Karar sayılı ilamında “Ordu Valiliği İl Tarım Müdürlüğü'nün 13.02.2008 tarihli yazısından dava konusu taşınmazın bulunduğu Kabadüz ilçesi sınırları içinde bulunan yaylaların tespit ve tahdit işlemlerinin devam ettiği anlaşılmaktadır. İptali istenen 16.03.2007 tarih ve 2007/10 sayılı mera komisyon kararı mera tahsisine ilişkin olmayıp, yayla tahdidine ilişkin olup, dava konusu taşınmazın bulunduğu yerde tamamlanmış bir komisyon çalışması bulunmamaktadır” kısmının hatalı yazıldığı gerekçesiyle maddi hatanın düzeltilmesi için dosya Dairemize karar düzeltme talebiyle gönderilmiş ve 2015/10004 Esas numarasını almıştır.
+Yapılan inceleme sonucunda maddi hatanın UYAP ekranı açtırılarak “Ordu Valiliği İl Tarım Müdürlüğü'nün 2.04.2012 tarihli yazısından dava konusu taşınmazın bulunduğu M... ilçesi sınırları içinde bulunan yaylaların tespit ve tahdit işlemlerinin devam ettiği anlaşılmaktadır. İptali istenen 1.02.2008 tarih ve 2008/3 sayılı mera komisyon kararı mera tahsisine ilişkin olmayıp, yayla tahdidine ilişkin olup, dava konusu taşınmazın bulunduğu yerde tamamlanmış bir komisyon çalışması bulunmamaktadır” şeklinde düzeltildiği ve dosyanın 11.12.2014 tarihinde mahkemesine gönderildiği ve ilam çıktısının dosyaya eklendiği, ancak mahkemenizce ilamın düzeltilmeden önceki halinin taraflara tebliğ edildiği anlaşılmıştır.
+UYAP ekranında Dairemizin ilamı düzeltilmiş son hali ile kayıtlı olduğundan ve bu ilamın esas alınması gerektiğinden mükerrer olarak kayda giren 2015/10004 Esas sayılı dosyanın yeniden incelenmesine gerek olmadığından TETKİKSİZ İADESİNE, peşin yatırılan harcın istek halinde yatıranlara iadesine, 21.10.2015 tarihinde oybirliği ile karar verildi.
