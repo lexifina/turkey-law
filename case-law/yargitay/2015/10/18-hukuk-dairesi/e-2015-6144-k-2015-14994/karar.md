@@ -1,0 +1,9 @@
+18. Hukuk Dairesi 2015/6144 E. , 2015/14994 K.
+
+"İçtihat Metni"MAHKEMESİ : Asliye Hukuk Mahkemesi
+
+Dava dilekçesinde, Kamulaştırma Yasasının 4650 Sayılı Yasayla değişik hükümleri uyarınca, ... İli ... İlçesi ... Mahallesi 3030 ada 26 parsel sayılı taşınmazın kamulaştırma bedelinin tespiti ve idare adına tescili istenilmiştir. Mahkemece davanın kabulüne karar verilmiş, hüküm taraf vekillerince temyiz edilmiştir.
+
+Y A R G I T A Y K A R A R I
+
+Bilirkişi kurulu tarafından münavebeye alınan marul(güzlük), yazlık patlıcan, buğday dane ve buğday samanının 2012 yılı itibariyle sulu ve kuru şartlarda dekar başına asgari ve azami verimine, toptan satış fiyatına ve ürünlerin dekar başına ayrıntılı üretim giderlerine (masrafları oluşturan kalemler ayrı ayrı yazılmak suretiyle) ilişkin veri listesinin .....nden getirtilerek dosyaya konulmasından sonra temyiz incelemesi yapılmak üzere iadesi için dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 21.10.2015 gününde oybirliğiyle karar verildi.
