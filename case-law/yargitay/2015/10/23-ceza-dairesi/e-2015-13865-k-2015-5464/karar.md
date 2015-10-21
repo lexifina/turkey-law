@@ -1,0 +1,9 @@
+23. Ceza Dairesi 2015/13865 E. , 2015/5464 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Görevi yaptırmamak için direnme, hakaret, mala zarar verme
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+Sanığın, alkollü bir şekilde trafik kazası yaptıktan sonra olay yerinden kaçarken görevli polis memurlarınca takibe alındığı, evinin önüne gelip durduğunda, katılan polis memurunun sanıktan evraklarını istemesi üzerine "Vermiyorum lan, ne ehliyeti ruhsatı, dombili" demek suretiyle hakaret ettiği, daha sonra tekrar "Şerefsizliğin lüzumu yok, senin ananı, avradını, peygamberini, kitabını sinkaf ederim, seninle görüşeceğiz, bu burada kalmayacak" şeklinde hakaret ve tehdit ettiği, katılanın üzerine yürüdüğü esnada diğer polis memurlarının araya girmesiyle herhangi bir yaralanmanın olmadığı, emniyet amirliğine götürülmesi gerektiği söylenmesi üzerine kamu malı olan araca yumruk vurmak suretiyle aracın arka kısmına zarar verdiği, sanığın emniyet amirliğine götürüldüğü, burada da aynı polis memurunun üzerine yürüdüğü ve "Senden polis olmaz, sen şerefsizsin, seninle işim bitmedi, senin ile bundan sonra görüşeceğiz" demek suretiyle hakaret ve tehdit ettiği, olay yerinde bulunan polis memurlarının olayı doğruladıkları, araçta 250,00 TL'lik hasarın bulunduğunun belirlendiği anlaşıldığından, kamu görevlisine görevinden dolayı hakaret, kamu malına zarar verme ve kamu görevlisine görevini yaptırmamak için direnme suçlarının oluştuğuna yönelik kabulde bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA, 21/10/2015 tarihinde oybirliği ile karar verildi.
