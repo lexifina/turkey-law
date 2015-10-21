@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2015/9502 E. , 2015/15415 K.
+
+"İçtihat Metni"Tebliğname No : 5 - 2015/238131
+
+Görevi kötüye kullanma suçundan sanık M.. Ç.. ve suç ortaklarının yapılan yargılanmaları sırasında; Korkuteli Sulh Ceza Mahkemesiyle Antalya 4. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, Antalya 4. Ağır Ceza Mahkemesinin 21/03/2014 tarih ve 2014/92-2014/89 sayılı görevsizlik kararına yapılan itirazı inceleyen Antalya 6. Ağır Ceza Mahkemesi itirazı yerinde bularak 16/04/2014 gün ve 2014/264 Değişik İş sayılı karar ile Antalya 4. Ağır Ceza Mahkemesinin görevsizlik kararının kaldırılmasına karar verdiği, bu kararın kanun yararına bozma yoluyla kaldırılmadığı sürece kesin nitelikte olduğu, kararla ilgili başvurulan kanun yararına bozma talebinin de dairemizin 27/03/2015 gün ve 2015/5366 E. 2015/8950 K. sayılı kararı ile reddedildiği, bu itibarla ortada çözümü gereken görev uyuşmazlığının bulunmadığı anlaşıldığından, incelenmeyen dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 21/10/2015 tarihinde oybirliğiyle karar verildi.
