@@ -1,0 +1,8 @@
+19. Ceza Dairesi 2015/8932 E. , 2015/6024 K.
+
+"İçtihat Metni"Tebliğname No : KYB - 2015/187436
+
+Ödeme şartını ihlal suçundan sanık H.. K..’ın 2004 sayılı İcra ve İflas Kanunu’nun 340/1. maddesi gereğince 3 aya kadar tazyik hapsi ile cezalandırılmasına ilişkin Akhisar İcra Ceza Mahkemesinin 18/09/2014 tarihli ve 2014/252 Esas, 2014/322 sayılı kararına yönelik itirazın kabulü ile tazyik hapsine ilişkin kararın kaldırılmasına dair Akhisar 2. Asliye Ceza Mahkemesinin 13/11/2014 tarihli ve 2014/363 değişik iş sayılı kararı aleyhine Adalet Bakanlığının 18/05/2015 gün ve 32483 sayılı kanun yararına bozma istemini içeren yazısı ekindeki dava dosyası Yargıtay Cumhuriyet Başsavcılığının 04/06/2015 gün ve KYB.2015-187436 sayılı ihbarnamesi ile daireye verilmekle okundu.
+Anılan ihbarnamede;
+Dosya kapsamına göre, takibe konu asıl alacak miktarının 1.050,00 Türk Lirası olduğu, 2012 yılı için Asgari Ücret Tespit Komisyonunca belirlenen en yüksek aylık asgari ücret miktarının ise 940,50 Türk Lirası olduğunun anlaşılması karşısında itirazın reddi yerine yazılı şekilde karar tarihi itibariyle alacak miktarının asgari ücret tutarından az olduğundan bahisle, kabulüne karar verilmesinde isabet görülmediği gerekçesiyle 5271 sayılı Ceza Muhakemesi Kanunu’nun 309.maddesi uyarınca anılan kararın kanun yararına bozulması isteminde bulunulmakla gereği görüşülüp düşünüldü;
+Yargıtay Cumhuriyet Başsavcılığının kanun yararına bozma istemine dayanan ihbarname içeriği yerinde görüldüğünden, Akhisar 2. Asliye Ceza Mahkemesinin 13/11/2014 tarihli ve 2014/363 değişik iş sayılı kararının CMK'nın 309/4-c. maddesi uyarınca aleyhe tesir etmemek üzere BOZULMASINA, 22/10/2015 tarihinde oybirliğiyle karar verildi.
