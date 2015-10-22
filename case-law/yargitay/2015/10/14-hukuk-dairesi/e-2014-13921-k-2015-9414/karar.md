@@ -1,0 +1,29 @@
+14. Hukuk Dairesi 2014/13921 E. , 2015/9414 K.
+
+"İçtihat Metni"MAHKEMESİ : Eğirdir Asliye Hukuk Mahkemesi
+TARİHİ : 08/07/2014
+NUMARASI : 2011/273-2014/302
+
+Davacı vekili tarafından, davalı aleyhine 30.09.2011 gününde verilen dilekçe ile elatmanın önlenmesi ve kal, birleştirilen davada taşkın inşaat nedeniyle temliken tescil istenmesi üzerine yapılan duruşma sonunda; davanın reddine, birleştirilen davanın kabulüne dair verilen 08.07.2014 günlü hükmün Yargıtayca incelenmesi davacı- davalı vekili tarafından istenilmekle süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+K A R A R
+Asıl dava, elatmanın önlenmesi ve kal istemine ilişkin olup; birleştirilen dava ise TMK'nın 725. maddesine dayalı tapu iptali ve tescil istemine ilişkindir.
+Davacı-davalı vekili, müvekkilinin 222 ada 3 ve 4 no'lu parsellerin maliki olduğunu, davalının da 5 no'lu parselin maliki olduğunu, davalının kendisine ait 5 no'lu parsel üzerine inşaat yaparken müvekkiline ait taşınmaza müdahale ettiğini, tüm itirazlara rağmen söz konusu müdahaleyi sona erdirmediğini belirterek elatmanın önlenmesi ve kal istemiştir.
+Davalı-davacı, davanın reddini savunmuş, birleştirilen dava ile de iyiniyetli olduğunu, temliken tescil şartlarının oluştuğunu bu nedenle tecavüzlü yerin bedelinin ödenmesi kaydıyla adına tescilini istemiştir.
+Mahkemece, asıl davanın reddine, birleştirilen davanın kabulüne karar verilmiştir.
+Hükmü, davacı- davalı vekili temyiz etmiştir.
+Yasal ayrıcalıklar dışında, TMK’nın 684/1 ve 718/2 maddeleri hükümlerine göre, arazinin mülkiyeti ve buna bağlı olan tasarruf hakkı o arazide kalıcı olmak koşuluyla yapılan şeyleri de kapsar TMK’nın 725. maddesinde bu kuralın istisnalarından birisi düzenlenmiş, böylece muhdesatla arasındaki bağlantı kesilmiş bina sahibine bazı koşulların oluşması halinde ayrılmaz parça niteliğindeki taşkın yapı için üzerinde bulunduğu taşınmaza malik olabilme olanağı tanınmıştır.
+Bunun için, tapuya kayıtlı özel mülkiyete konu bir taşınmaz üzerinde, temelli kalması amacıyla yapılan binanın ayrılmaz parçası yine tapuda kayıtlı üçüncü kişiye ait taşınmaza taşkın yapılmış olmalıdır.
+Taşkın inşaat, taşkın yapı ile iki komşu taşınmazı fiilen birleştirmekte, ekonomik bir bütünlük oluşturmaktadır. Bu özelliğinden dolayı taşkın yapıya dayanan temliken tescil isteği taşınmaza bağlı kişisel hak niteliğindedir. Taşılan arazi malikinin devir borcu eşyaya bağlı bir borç olduğundan inşaat maliki hakkını taşılan arazinin her malikine karşı kullanabilir. Yeni malikler de Türk Medeni Kanununun 725. maddesinde belirtilen haklardan yararlanabilecekleri gibi borçlardan da sorumlu olur.
+Bu tür davalarda taşkın yapıyı yapan kişinin taşınmazı lehine, taşırılan arazi üzerinde bir irtifak hakkı yoksa durum ve koşullar da haklı gösterdiği takdirde taşkın yapıyı yapan kimse, taşan kısım için uygun bir bedel karşılığında irtifak hakkı kurulmasını veya bu kısmın bulunduğu arazi parçasının mülkiyetinin kendisine devredilmesini isteyebilir.
+TMK’nın 725. maddesine dayanılarak tescil talebinde bulunulabilmesi bazı koşulların varlığına bağlıdır;
+a) Birinci koşul, malzeme sahibinin iyiniyetli olmasıdır.
+TMK’nın 725. maddesi hükmünden açıkça anlaşılacağı üzere, taşkın yapının bulunduğu arazi parçasının mülkiyetinin yapı sahibine verilebilmesi için öncelikli koşul iyiniyettir. Öngörülen iyiniyetin TMK’nın 3. maddesinde hükme bağlanan sübjektif iyiniyet olduğunda da kuşku yoktur.
+Bu kural, taşkın inşaatı yapan kimsenin, elattığı taşınmazın başkasının mülkü olduğunu bilmemesini veya beklenen tüm dikkat ve özeni göstermesine karşılık bilebilecek durumda olmamasını ya da taşkın inşaat yapmakta haklı bir sebebinin bulunmasını ifade eder.
+İyiniyetin varlığı iddia ve savunmaya bakılmaksızın mahkemece re’sen araştırılmalıdır. Ne var ki, 14.02.1951 tarihli ve 17/1 sayılı Yargıtay İçtihadı Birleştirme Kararında belirtildiği gibi olay ve karinelerden, durumun özelliklerine göre kendisinden beklenen dikkat ve özeni göstermemiş olduğu açık bulunan taşkın inşaat sahibinin temliken tescil talebinde bulunması mümkün değildir. Çünkü bu gibi durumlarda kötüniyet karşı tarafın ispatı gerekmeden belirlenmiş olur. Ayrıca iyiniyet inşaatın başladığı andan tamamlandığı ana kadar devam etmelidir.
+İyiniyet koşulunun gerçekleşmediği durumlarda diğer koşulların gerçekleşip gerçekleşmediğinin araştırılmasına gerek bulunmamaktadır. (Sübjektif koşul)
+b) İkinci koşul, yapı kıymetinin taşılan arazi parçasının değerinden açıkça fazla olmasıdır. (Objektif koşul)
+c) Üçüncü koşul ise taşkın inşaat yapanın, taşınmaz malikine bu bedeli ödemesidir.
+d)Yukarıda değinilen üç koşulun yanısıra, mahkemece iptal ve tescile karar verilebilmesi için taşkın yapının zeminindeki arazi parçasının ana taşınmazdan ifrazının da mümkün olması gereklidir.
+Yukarıda açıklanan ilkeler ışığında somut olaya gelince; dosya kapsamına, toplanan delillere göre temliken tescil talebinde bulunan davacının, davalının çaplı taşınmazına yakın tarihlerde taşkın inşaat yapmış olduğu ve özellikle davalı tanıklarının beyanlarına göre davalının, tecavüze konu yere inşaat yapılması hususunda açık muvafakatı bulunmadığı anlaşıldığından davacının iyiniyetli olduğuna ilişkin gerekçe yerinde değildir.
+İyiniyet koşulunun gerçekleşmediği hallerde diğer koşulların gerçekleşip gerçekleşmediğinin araştırılmasına da gerek bulunmadığından mahkemece temliken tescil talebinin reddine, elatmanın önlenmesi isteminin kabulüne karar verilmesi gerekirken yazılı şekilde hüküm kurulması doğru görülmemiş, bu sebeple kararın bozulması gerekmiştir.
+SONUÇ : Yukarıda açıklanan sebeplerle davacı- davalı vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA, peşin yatırılan temyiz harcının istenmesi halinde yatırana iadesine, kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere, 22.10.2015 tarihinde oybirliği ile karar verildi.
