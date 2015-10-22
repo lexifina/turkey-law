@@ -1,0 +1,11 @@
+12. Hukuk Dairesi 2015/12519 E. , 2015/25397 K.
+
+"İçtihat Metni"MAHKEMESİ : Kocaeli 1. İcra Hukuk Mahkemesi
+TARİHİ : 17/02/2015
+NUMARASI : 2015/101-2015/91
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki borçlu tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+Alacaklı tarafından borçlu aleyhine kambiyo senetlerine mahsuz haciz yolu ile başlatılan takibe karşı borçlu icra mahkemesine başvurarak, iflas erteleme davasında verilen tedbir ara kararı nedeniyle takibin iptalini talep ettiği, mahkemece, ihtiyati haciz kararı ve haciz işlemleri takip işlemi olmadığından ve verilen tedbir ara kararında “ihtiyati haciz icra takibi olmadığından borçlu hakkında ihtiyati haciz kararı verilmesine kanuni engel bulunmadığına ancak haczedilenlerin muhafaza altına alınmasının tedbiren durdurulmasına” kararı verilmiş olduğu gerekçesi ile şikayetin reddine karar verildği görülmektedir.
+Kocaeli Asliye Ticaret Mahkemesi'nin 2014/1420 Esas sayılı, borçlu tarafından açılan iflasın ertelenmesi davasında, ilgili mahkemece 02/12/2014 tarihinde; "Davacı borçlu şirket aleyhine 6183 sayılı Kanuna göre yapılan takipler de dahil olmak üzere hiçbir takıp yapılmamasına ve evvelce başlamış takiplerin durdurulmasına, …" şeklinde tedbir kararı verildiği görülmüştür.
+Yukarıdaki açıklamadan da anlaşılacağı üzere Kocaeli Asliye Ticaret Mahkemesi'nce, borçlu tarafından açılan iflâsın ertelenmesine ilişkin dava nedeniyle 02/12/2014 tarihinde borçlu aleyhine hiç bir takip yapılmamasına dair ihtiyati tedbir kararı verilmiş olup, mahkemece, borçlu hakkındaki takibin tedbir kararından sonra 27/01/2015 tarihinde başlatıldığı gözetilerek takibin iptaline karar verilmesi gerekirken, şikayetin reddi yönünden hüküm tesisi isabetsizdir.
+SONUÇ : Borçlunun temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 22.10.2015 gününde oybirliğiyle karar verildi.
