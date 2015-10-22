@@ -1,0 +1,11 @@
+4. Hukuk Dairesi 2014/15097 E. , 2015/11972 K.
+
+"İçtihat Metni"MAHKEMESİ : Erzurum 1. Asliye Hukuk Mahkemesi
+TARİHİ : 27/02/2014
+NUMARASI : 2013/768-2014/205
+
+Davacı Ç.. A.. vekili Avukat Ercüment tarafından, davalılar B.. Ç.. ve diğeri aleyhine 23/09/2013 gününde verilen dilekçe ile manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne dair verilen 27/02/2014 günlü kararın Yargıtay’ca incelenmesi davacı vekili ile davalılar vekili tarafından istenilmekle dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+1- Mahkemece verilen karar taraflarca temyiz edilmiştir. Gerçekten davacı diğer tarafın temyizine cevap verirken hem onun temyiz itirazlarının reddine karar verilmesini istemiş, hem de kendisi yönünden kararın bozulmasını talep etmiştir. Ancak bu dilekçe hakim tarafından kaleme havale edildikten sonra temyiz peşin harcı alınmamıştır.
+Hukuk Usulü Muhakemeleri Kanunu’nun değişik 434. maddesinin üçüncü fıkrası hükmüne göre temyiz dilekçesi verilirken gerekli harç ve giderlerin tamamı ödenir. Bunların eksik ödenmiş olduğu sonradan anlaşılırsa, kararı veren hakim veya mahkeme başkanı tarafından verilecek yedi günlük kesin süre içinde tamamlanması aksi halde temyizden vazgeçilmiş sayılacağı hususu temyiz edene yazılı olarak bildirilir. Verilen kesin süre içinde harç ve giderler tamamlanmadığı takdirde mahkeme kararının temyiz edilmemiş sayılmasına karar verir. 25/01/1985 günlü, Esas: 1984/5 ve Karar: 1985/1 sayılı Yargıtay İçtihadı Birleştirme Kararına göre, harca tabi olmasına rağmen mahkeme kalemince harç hesap edilip ilgilisinden istenilmeden ve dolayısıyla harç alınmadan temyiz defterine kaydedilen temyiz dilekçeleri hakkında da sözü edilen fıkrada öngörülen eksik harç ödenmesi halinde yapılacak işlemle ilgili kuralın kıyasen uygulanması ve bu durumda temyiz isteğinin temyiz defterine kaydedildiği tarihte yapılmış sayılması gerekir.
+2- Temyiz incelemesi sırasında incelenmesine gerek görülen Erzurum 1. Sulh Ceza Mahkemesinin 2013/501 esas sayılı dava dosyası ile Erzurum 2. Sulh Ceza Mahkemesinin 2014/185 esas, 2014/463 karar sayılı dava dosyasının aslı veya onaylı örneklerinin getirtilerek temyiz incelemesi için gönderilmesi gerekmiştir.
+SONUÇ: Dosyanın yukarıda (1 ve 2) nolu bentlerde gösterilen nedenlerle mahkemesine GERİ ÇEVRİLMESİNE 22/10/2015 gününde oybirliğiyle karar verildi.
