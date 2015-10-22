@@ -1,0 +1,12 @@
+15. Ceza Dairesi 2015/14286 E. , 2015/30546 K.
+
+"İçtihat Metni"
+Tebliğname No : KD - 2015/270908
+
+Mala zarar verme ve görevi yaptırmamak için direnme suçlarından sanıklar ......'in Türk Ceza Kanunu'nun 152/1-a, 168/2, 62, 53. maddeleri gereğince 5'er ay, 265/1-3, 62, 53. maddeleri gereğince 7'şer ay 20'şer gün hapis cezası ile cezalandırılmalarına dair Kocaeli 5. Asliye Ceza Mahkemesi'nin 25.12.2012 tarihli ve 2011/242 esas, 2012/1039 sayılı karar aleyhine vaki temyiz istemi üzerine bozma talebine dayanılarak dava dosyası Yargıtay Cumhuriyet Başsavcılığının 18.09.2014 gün ve 2015/116875 sayılı tebliğnamesiyle dairemize gönderilmiş, Dairemizin 03.06.2015 gün ve 2014/18695 Esas, 2015/26175 sayılı kararıyla hükümlerin onanmasına karar verilmiştir.
+6352 sayılı Yargı Hizmetlerinin Etkinleştirilmesi Amacıyla Bazı Kanunlarda Değişiklik Yapılmasına ve Basın Yoluyla İşlenen Suçlara İlişkin Dava ve Cezaların Ertelenmesi Hakkında Kanunun yürürlüğe girmesi üzerine anılan kanunun 99.maddesiyle değişik 5271 sayılı CMK'nın 308.maddesi uyarınca Yargıtay Cumhuriyet Başsavcılığından yapılan itiraz üzerine dosya incelenerek gereği düşünüldü;
+Yargıtay Cumhuriyet Başsavcılığının itiraz dilekçesinde ileri sürülen düşünce yerinde görüldüğünden KABULÜNE,
+Görevi yaptırmamak için direnme suçuna ilişkin Dairemizin03.06.2015 gün ve 2014/18695 E, 2015/26175 sayılı kararının KALDIRILMASINA,
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanıkların yerinde görülmeyen temyiz itirazlarının reddine, ancak;
+Sanıklar hakkında görevi yaptırmamak için direnme suçundan tayin olunan hapis cezasından TCK'nun 62/1. maddesi uyarınca indirim sırasında hapis cezasının 6'şar ay 20'şer gün yerine 7'şer ay 20'şer gün olarak fazla tayini,
+Bozmayı gerektirmiş, sanıkların temyiz itirazları bu itibarla yerinde görülmüş olduğundan diğer yönleri incelenmeyen hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, ancak bu aykırılık aynı Kanun'un 322. Maddesi gereğince yeniden yargılamayı gerektirmediğinden hüküm fıkrasından "7'şer ay 20'şer" gün hapis cezasının tamamen çıkartılarak yerine, "6'şar ay 20'şer" gün hapis cezası ibarelerinin eklenmesi suretiyle sair yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 22.10.2015 tarihinde oybirliğiyle karar verildi.
