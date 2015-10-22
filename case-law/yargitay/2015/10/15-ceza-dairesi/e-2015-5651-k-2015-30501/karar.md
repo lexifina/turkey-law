@@ -1,0 +1,10 @@
+15. Ceza Dairesi 2015/5651 E. , 2015/30501 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Mala zarar verme, kasten yaralama
+HÜKÜM : Beraat
+
+Dosya incelenerek gereği düşünüldü:
+Mala zarar verme suçu, başkasının mülkiyetinde bulunan taşınır veya taşınmaz malın kısmen veya tamamen yıkılması, tahrip edilmesi, yok edilmesi, bozulması kullanılamaz hâle getirilmesi veya kirletilmesiyle oluşur. Bu bakımdan, söz konusu suç, seçimlik hareketli bir suçtur. Yıkma, yalnızca taşınmazlar için söz konusudur. Taşınmazın önceki kullanılış biçimine uygun olarak bir daha kullanılamaz duruma getirilmesini ifade eder. Yok etme, suça konu şeyin maddî varlığını ortadan kaldırmaktır. Bozma, suça konu şeyin, amacına uygun olarak kullanılması olanağını ortadan kaldırmaktır. Kirletme, başkasının binasının duvarına yazı yazmak, resim yapmak, afiş ve ilân yapıştırmak şeklinde gerçekleştirilmektedir.
+Somut olayda; ... apartmanı kapıcı dairesinin kiraya verilmesi işini üstlenen ve ... isimli işyerini işleten müdahil-sanık ...'ın dükkanına gelen, anılan apartmanın bir önceki dönem yöneticisi olduğu bildirilen müdahil-sanık ...in, "kiraya verilme" hususu konuşulurken, tartışmaya başlamaları neticesince birbirlerini 13.02.2012 tarihli adli raporları kapsamında darp etmeleri, sanık ...'in 04.11.2011 tarihli tutanakla tespit olunduğu şekliyle işyeri camını kırması eylemlerinin "mala zarar verme" ve "kasten yaralama" suçlarını oluşturduğu iddia edilen atılı suçların yasal unsurları gerçekleşecek şekilde sübut bulduğuna dair, sanıkların mahkumiyetlerine yetecek nitelikte kesin delil bulunmadığını bu nedenle "beraatlerine" karar verilmesi gerektiğini takdir eden mahkemenin kabul ve uygulamasında bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, katılan sanıkların yerinde görülmeyen temyiz itirazlarının reddiyle, hükümlerin ONANMASINA, 22.10.2015 tarihinde oybirliğiyle karar verildi.
