@@ -1,0 +1,12 @@
+12. Hukuk Dairesi 2015/22285 E. , 2015/25691 K.
+
+"İçtihat Metni"MAHKEMESİ : Tavas İcra Hukuk Mahkemesi
+TARİHİ : 04/03/2015
+NUMARASI : 2014/30-2015/17
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki borçlu tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+6100 sayılı HMK'nun 294. maddesi gereğince hükmün tefhimi, her halde hüküm sonucunun duruşma tutanağına geçirilerek okunması suretiyle olur. Aynı Kanun'un 297/2. maddesine göre hükmün sonuç kısmında, gerekçeye ait herhangi bir söz tekrar edilmeksizin, taleplerden her biri hakkında verilen hükümle, taraflara yüklenen borç ve tanınan hakların, sıra numarası altında; açık, şüphe ve tereddüt uyandırmayacak şekilde gösterilmesi gereklidir.
+Yine aynı Kanun'un 298/2. maddesinde; gerekçeli kararın tefhim edilen hüküm sonucuna aykırı olamayacağı düzenlenmiştir. Esasen kısa kararı yazıp, tefhim etmekle davadan elini çekmiş olan hakimin artık bu kararını değiştirmesine yasal olanak da yoktur. Kısa kararla gerekçeli kararın birbirinden farklı olması, yargılamanın aleniyeti ve kararların alenen tefhim olunmasına ilişkin Anayasa'nın 141.maddesi ile HMK'nun yukarıda değinilen emredici nitelikteki maddelerine de aykırı bir durum yaratır. Ayrıca bu husus kamu düzeni ile ilgili olup, re'sen gözetilmesi yasa ile hakime yüklenmiş bir görevdir.
+Somut olayda; mahkemece verilen kısa kararla, davanın reddine karar verilmesine karşın, gerekçeli kararda davanın reddi ile birlikte şikayetçinin para cezası ile cezalandırılmasına karar verilerek kısa karar ile gerekçeli karar arasında çelişki meydana getirilmiştir.
+10.04.1992 tarih ve 1991/7 E. - 1992/4 K. sayılı Yargıtay İçtihadı Birleştirme Kararına göre kısa kararla gerekçeli kararın çelişkili olması bozma nedeni olup, bu durumda mahkemece, anılan İçtihadı Birleştirme Kararında da belirtildiği üzere, bozmadan önce verilen kararla bağlı olmaksızın aradaki çelişkiyi giderecek şekilde yeniden karar verilebilmesi için hükmün bozulması gerekmiştir.
+SONUÇ : Mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366. ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), bozma nedenine göre sair temyiz itirazlarının şimdilik incelenmesine yer olmadığına, peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 22/10/2015 gününde oybirliğiyle karar verildi.
