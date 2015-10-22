@@ -1,0 +1,11 @@
+11. Ceza Dairesi 2013/13893 E. , 2015/30083 K.
+
+"İçtihat Metni"Tebliğname No : 11 - 2012/35543
+MAHKEMESİ : Küçükçekmece 1. Asliye Ceza Mahkemesi
+TARİHİ : 23/02/2011
+NUMARASI : 2008/400 (E) ve 2011/305 (K)
+SUÇ : Resmi belgede sahtecilik
+
+1- Hakkında motorin kaçakçılığından soruşturma yapılan A.. B..'ın, kaçakçılıkta kullanıldığı tahmin edilen ... plakalı Yeşilköy Otomotiv İhtisas Gümrük Müdürlüğüne teslim edilen aracı teslim almak için başvurduğu, yapılan incelemede ... plakalı ... marka aracın gerçek plakasının ... plakalı minibüs olduğu ve çalıntı olduğu belirlendiğinden minibüsün içinde yapılan aramada ... plakaya uygun olarak tanzim edilmiş olan tescil belgesinin sahte olduğunun ve iğfal kabiliyetinin bulunduğunun ekspertiz raporu ile belirlendiği, hırsızlık suçu ile ilgili yapılan soruşturmada A.. B..'ın alınan ifadesinde ... plakalı (gerçek plakası ... olan ) aracın şüpheli F.. A..'a ait olduğunu, kendisinin F.. A..'ın yanında işçi olarak çalıştığını beyan ettiği, böylece sanığın sahtecilik suçunu işlediği iddiası ile açılan davada; sanığın aracın kendisine ait olmadığı, hiç aracı olmadığını, A.. B..'ın ara sıra çalıştırdığı otoparka araçlarını getirdiği, ancak yanında çalıştığını hatırlamadığını savunması karşısında, tanık Abdurrahman ile sanık arasındaki irtibatın saptanması ve sanığın yanında çalışıp çalışmadığının anlaşılması bakımından, Abdurrahman'ın tanık olarak dinlenmesi, ayrıca sanık ile tanık Abdurrahman hakkında hırsızlık suçundan açılan dava dosyası getirtilip incelenerek durumuna göre birleştirilmesi, mümkün olmaması halinde onaylı örneklerinin alınarak elde edilen tüm deliller değerlendirildikten sonra sonucuna göre sanığın hukuki durumunun takdir ve tayini gerektiği gözetilmeden, eksik araştırma ve inceleme ile yazılı şekilde karar verilmesi,
+2- Kabule göre de; Emanetin 2007/1481 sırasına kayıtlı suça konu sahte plaka ve belgelerin dosyada delil olarak saklanması yerine müsaderesine hükmedilmesi,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, 22.10.2015 gününde oybirliğiyle karar verildi.
