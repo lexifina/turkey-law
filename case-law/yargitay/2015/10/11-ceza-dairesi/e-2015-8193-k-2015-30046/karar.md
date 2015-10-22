@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2015/8193 E. , 2015/30046 K.
+
+"İçtihat Metni"Tebliğname No : 11 - 2015/250902
+MAHKEMESİ : İzmir 24. Asliye Ceza Mahkemesi
+TARİHİ : 25/05/2015
+NUMARASI : 2014/698 (E) ve 2015/453 (K)
+SUÇ : Başkasına ait kimlik veya kimlik bilgilerinin kullanılması
+
+22.01.2015 tarih ve 29244 sayılı Resmi Gazete’de yayımlanarak 02.02.2015 tarihinde yürürlüğe giren Yargıtay Birinci Başkanlık Kurulunun işbölümüne ilişkin 19.01.2015 tarih ve 8 sayılı kararının Yargıtay Ceza Daireleri İş Bölümünü düzenleyen A-Ortak hükümler kısmının 5. bendindeki "Ceza daireleri yürürlük tarihinden önce kendisine gelip bozma veya başka nedenlerle daire dışına gönderdiği işlerden kendisine geri gelenlere bakar. Ancak; bu iş bölümüyle konusu bakımından başka daireye verilen ve bozma veya başka nedenlerle Yargıtay incelemesinden geçmiş bulunan dosyaların tekrar Yargıtay'a gelmesi halinde yeni iş bölümüne göre görevli daire tarafından incelenir" şeklindeki düzenlemeye göre; bendin ilk cümlesinde önceki iş bölümlerinde de yer verilen Yargıtay'ın ilgili dairesine gelip de bozma veya herhangi bir nedenle daire dışına gönderilen bir dosyanın tekrar gelmesi halinde incelemesinin bu daire tarafından yapılacağının, bendin ikinci cümlesinde ise, 19.01.2015 tarihli iş bölümü ile dairesi değiştirilen işe ait dosyanın daha önce bozma veya başka nedenlerle Yargıtay incelemesinden geçmiş olsa bile tekrar Yargıtay'a gelmesi halinde bozma veya herhangi bir nedenle dosyayı inceleyen daireye değil anılan iş bölümüyle belirlenen yeni dairesinin bakacağının hükme bağlandığı anlaşılmakla, anılan iş bölümüne, hükmün konusuna, temyizin kapsamına göre temyiz inceleme görevi Yüksek 16. Ceza Dairesine ait olduğundan Dairemizin GÖREVSİZLİĞİNE, dosyanın görevli Daireye gönderilmesine,22.10.2015 gününde oybirliğiyle karar verildi.
