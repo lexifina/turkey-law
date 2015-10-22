@@ -1,0 +1,12 @@
+13. Ceza Dairesi 2014/4623 E. , 2015/16229 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Karşılıksız yararlanma
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+1-Sanık hakkında 03.09.2005 tarihli tutanağa ilişkin kurulan hükmün temyiz incelemesinde;
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre sanık ...'in temyiz itirazları yerinde görülmemiş olduğundan reddiyle usul ve kanuna uygun bulunan hükmün tebliğnameye aykırı olarak ONANMASINA,
+2- Sanık hakkında 31.12.2005 tarihli tutanağa ilişkin kurulan hükmün temyiz incelemesinde;
+Sanık hakkında 03.09.2005 ve 31.12.2005 tarihli tutanaklara ilişkin açılan kamu davasında 22.01.2013 tarihli kurum cevap yazısına göre sanığın 173.32 TL ödeme yapması karşısında; 02.07.2012 tarihinde kabul edilerek, 28344 sayılı Resmi Gazetede yayımlanan ve 05.07.2012 tarihinde yürürlüğe giren 6352 sayılı Yargı Hizmetlerinin Etkinleştirilmesi Amacıyla Bazı Kanunlarda Değişiklik Yapılması Ve Basın Yoluyla İşlenen Suçlara İlişkin Dava Ve Cezaların Ertelenmesi Hakkında Kanunun Geçici 2. maddesinin l. fıkrası uyarınca aynı maddenin 2. fıkrası gereğince, şikayetçi kurumun zararını tazmin etmesi halinde sanık hakkında ceza verilmesine yer olmadığına karar verilmesi gerektiği gözetilerek, sanığın yaptığı ödemenin suç tutanağı ile ilgili olup olmadığının kurumdan tereddüte mahal vermeyecek şekilde sorulması, sanığın yaptığı ödeme suç tutanağına ilişkin ise 14.12.2009 tarihli bilirkişi raporunda bildirilen 57.68 TL zararı karşılaması halinde sanık hakkında ceza verilmesine yer olmadığına karar verilmesi gerektiğinin gözetilmemesi,
+Bozmayı gerektirmiş, sanık ...'in temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı tebliğnameye uygun olarak BOZULMASINA, 22.10.2015 gününde oy birliğiyle karar verildi.
