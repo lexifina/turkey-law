@@ -1,0 +1,7 @@
+13. Hukuk Dairesi 2015/22706 E. , 2015/31278 K.
+
+"İçtihat Metni"1-..., 2-..., 3-... vekili avukat ... ile ... vekili avukat ... aralarındaki dava hakkında .... Asliye Hukuk Mahkemesinden verilen 13/11/2013 tarih ve 2013/220-2013/611 sayılı hükmün Dairenin 23/03/2015 tarih ve 2014/18098-2015/9088 sayılı ilamıyla onanmasına karar verilmişti. Süresi içinde davacılar avukatınca kararın düzeltilmesi istenilmiş olmakla dosya incelendi, gereği konuşuldu.
+
+KARAR
+
+Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre HUMK.nun 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteğinin REDDİNE, ve aynı kanunun 442 maddesi hükmünce 250.00 (ikiyüzelli) Lira para cezasının karar düzeltme isteyene yükletilmesine, 22/10/2015 gününde oybirliğiyle karar verildi.
