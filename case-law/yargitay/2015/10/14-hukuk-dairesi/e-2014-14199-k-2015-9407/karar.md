@@ -1,0 +1,18 @@
+14. Hukuk Dairesi 2014/14199 E. , 2015/9407 K.
+
+"İçtihat Metni"MAHKEMESİ : Develi 1. Asliye Hukuk Mahkemesi
+TARİHİ : 05/06/2014
+NUMARASI : 2012/425-2014/273
+
+Davacı tarafından, davalılar aleyhine 06.08.2012 gününde verilen dilekçe ile komşuluk hukukuna dayalı elatmanın önlenmesi istenmesi üzerine yapılan duruşma sonunda; davanın kabulüne dair verilen 05.06.2014 günlü hükmün Yargıtayca incelenmesi davalılar tarafından istenilmekle süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+_ K A R A R _
+Dava, komşuluk hukukundan kaynaklanan elatmanın önlenmesi istemine ilişkindir.
+Davacı, 3 (eski 4009) parsel sayılı taşınmazda oturduğunu, davalıların komşu 4 (eski 3985) parsel sayılı taşınmaz üzerindeki binalarında aile mahremiyetine zarar verecek şekilde kendi taşınmazına bakan 6 adet pencere açtıklarını belirterek pencerelerin kapatılmasını istemiştir.
+Davalılar, davanın reddini savunmuşlardır.
+Mahkemece, davanın kabulüne karar verilmiştir.
+Hükmü, davalılar temyiz etmişlerdir.
+Elatmanın önlenmesi davası açılabilmesi için kural olarak zararın doğmuş olması gerekir. İleride zarar doğacağından bahisle dava açılamayacağından bu şekilde açılan davalar reddedilmelidir. Ancak, istisnai durumlarda, henüz zarar doğmadığı halde, yakın gelecekte zarar doğacağı pek muhtemel veya muhakkak ise davacıya zarar tehlikesinin önlenmesi davasını açma hakkı tanınmalı, zararın doğması beklenmemelidir.
+Komşuluk hukukundan kaynaklanan elatmanın önlenmesi davlarında davalının kusurlu olması aranmaz. Davalının kusurlu olup olmaması, kasıtlı hareket edip etmemesi, elatmanın önlenmesi davasına etkili değildir. Yeter ki, davalının eylemi ile davacının zararı arasında illiyet bağı bulunsun. Davalının hiçbir kusuru olmasa dahi elatmanın önlenmesine, eski hale getirme ve tazminata hükmedilebilir. Kural olarak davacının zararının doğmaması için bir önlem almaması da elatmanın önlenmesi davasını etkilemez.
+Mahkemece yapılacak araştırmalarda somut olayın özelliği, komşu taşınmazların yerleri, nitelikleri, konumları ve kullanma amaçları gözönünde tutularak, normal bir insanın hoşgörü ve tahammül sınırlarını aşan bir elatmanın bulunup bulunmadığı tespit edilmelidir. Davacının sübjektif ve aşırı duyarlılığı ile değil, objektif her normal insanın duyarlılığına göre elatmaya katlanıp katlanamayacağı araştırılmalı; sonuçta katlanılabilir, hoşgörü sınırlarını aşan bir zarar veya elatmanın varlığı tespit edildiği takdirde mülkiyet hakkının taşkın olarak kullanıldığı sonucuna varılmalıdır.
+Bu ilkeler ışığında somut olaya gelince; dosya içerisindeki belge ve delillere göre taraflara ait parsellerin imar planında "bitişik nizam" olarak yer aldıkları, tarafların her ikisinin de müşterek sınıra yakın bina inşa etmiş oldukları görülmektedir. Ayrıca davacının 3 no'lu parselinde halen harabe halinde bir ev mevcut olduğu ve bu nedenle kullanım durumuna göre davalıların eylemi nedeniyle henüz doğmuş bir zararın söz konusu olmadığı, davalının parseli üzerine yaptığı binanın ise salt imara aykırı bulunması nedeniyle muhtemel zarar söz konusu olduğunda men veya yasaklama yönünde bir karar verilemeyeceğinden mahkemece davanın reddine karar verilmesi gerekirken yazılı şekilde hüküm kurulması doğru görülmemiş, bu sebeple kararın bozulması gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle davalıların temyiz itirazlarının kabulü ile hükmün BOZULMASINA, peşin harcın istek halinde yatıranlara iadesine, kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere, 22.10.2015 gününde oybirliği ile karar verildi.
