@@ -1,0 +1,7 @@
+13. Ceza Dairesi 2015/14534 E. , 2015/16154 K.
+
+"İçtihat Metni"Hırsızlık ve konut dokunulmazlığını bozma suçlarından sanıklar ... ve ... hakkında yapılan duruşma sonunda; hırsızlık ve konut dokunulmazlığını bozma suçlarından 5237 sayılı TCK’nın 142/1-e, 142/2-h, 116/1, 119/1-c, 53. maddelerinden mahkumiyetlerine ilişkin Selçuk Asliye Mahkemesince verilen 23.09.2014 tarih 2014/381 ve 2014/268 sayılı hükmün sanık ... ve müdafii ile sanık ... müdafiinin temyizi üzerine Dairemizin 12.03.2015 tarih ve 2014/36871-2015/4193 sayılı ilamı ile onanması yönündeki kararına karşı, Yargıtay Cumhuriyet Başsavcılığının 12.10.2015 tarih ve 2015/305475 sayılı yazısı ile sanıkların eylemlerinin 5237 sayılı TCK’nın 146. maddesine uyması, müştekilerin şikayetten vazgeçmiş olmaları sebebiyle düşme kararı verilmesi gerektiği; dolayısıyla verilen kararın bozulması yönünde Yargıtay 13. Ceza Dairesi Başkanlığı'na itiraz talebinde bulunulması üzerine dosya Dairemize gönderilmekle okunarak gereği görüşülüp düşünüldü:
+
+TÜRK MİLLETİ ADINA
+
+Dairemizin anılan kararında usul ve yasaya aykırı bir yön bulunmaması nedeniyle Yargıtay C.Başsavcılığının 12.10.2015 tarih ve 2015/305475 sayılı itiraz istemi yerinde görülmemiş olduğundan itirazın REDDİ ile 5271 sayılı CMK’nın 308/2.fıkrası uyarınca Dairemizin 12.03.2015 tarih ve 2014/36871-2015/4193 sayılı onama kararı ile ilgili itirazı incelemek üzere dosyanın Yargıtay Ceza Genel Kuruluna GÖNDERİLMESİNE, 22.10.2015 gününde oybirliğiyle karar verildi.
