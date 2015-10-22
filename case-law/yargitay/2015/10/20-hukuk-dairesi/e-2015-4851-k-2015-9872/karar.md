@@ -1,0 +1,17 @@
+20. Hukuk Dairesi 2015/4851 E. , 2015/9872 K.
+
+"İçtihat Metni"MAHKEMESİ : Şanlıurfa 2. Sulh Hukuk Mahkemesi
+TARİHİ : 11/02/2015
+NUMARASI : 2015/122-2015/122
+
+Taraflar arasındaki tapu kaydında düzeltim istemine ilişkin davada Şanlıurfa 3. Asliye Hukuk ve Şanlıurfa 2. Sulh Hukuk Mahkemelerince ayrı ayrı görevsizlik kararı verilmesi nedeni ile yargı yerinin belirlenmesi için gönderilen dosya içindeki tüm belgeler incelendi, gereği düşünüldü:
+K A R A R
+Dava, tapu kaydında düzeltim istemine ilişkindir.
+Asliye Hukuk Mahkemesince, tapu kaydında düzeltim davalarının çekişmesiz yargı işi olduğu ve sulh hukuk mahkemesinde görüleceği gerekçesiyle görevsizlik yönünde hüküm kurulmuştur.
+Sulh Hukuk Mahkemesince ise, tapu kaydının değişmesi ile mülkiyet nakli sözkonusu olabileceği, uyuşmazlığın çekişmesiz yargı kapsamında bulunmadığı gerekçesi ile görevsizlik yönünde hüküm kurulmuştur.
+Somut olayda; davacı, maliki olduğu taşınmazın tapu kaydında adının sadece ''Kadir'' olarak yazıldığını, oysa gerçekte adının “Abdulkadir” olduğunu, baba hanesinin “Mahmut” olarak belirtildiğini, oysa gerçekte baba adının “Ali” olduğunu, "Doğan" olan soyadının ise hiç yazılmadığını belirterek tapu kayıtlarının buna göre düzeltilmesini talep etmiştir.
+Taşınmazların, kadastro tespiti ya da tapuya tescili sırasında mülkiyet hakkı sahibinin adı, soyadı, baba adı gibi kimlik bilgilerinin kayda eksik ya da hatalı işlenmesi, kayıt düzeltme davalarının kaynağını oluşturur. Bu tür davalarda, kimlik bilgileri düzeltilirken, taşınmaz malikinin değişmemesi, diğer bir anlatımla mülkiyet aktarımına neden olunmaması gerekir.
+6100 sayılı Hukuk Muhakemeleri Kanununun 382/1 maddesinde çekişmesiz yargının genel çerçevesi belirlenmiş, mümkün olduğunca çekişmesiz yargı işleri sayılarak belirtilmiştir. Ancak, bu sayma sınırlı olmadığından, kanun maddesinde sayılmayan fakat çekişmesiz yargı ölçütlerini taşıyan diğer işlerin de çekişmesiz yargı işi olarak kabulü gerekir.
+Tapu kayıtlarında kimlik bilgilerinin düzeltilmesi davasında, davacı taraf tapu kayıtlarındaki kimlik bilgilerinin nüfus kayıtlarına uygun hale getirilmesini talep etmekte olup, bu tür davalarda hasım gösterilen Tapu Müdürlüğü (Hazine) ile aralarında bir uyuşmazlık yoktur. Tapu Müdürlüğü (Hazine), davada sadece yasal hasım olarak yer almaktadır. Gerçekte davada taraf değil, sadece ilgilidir. İlgililerin uzlaşması halinde, çekişmenin ortadan kalktığından sözedilemez veya bu davalarda ilgili tarafın davayı kabulü sonuç doğurmaz. Taraflar arasında bu anlamda gerçek bir çekişmenin varlığı sözkonusu değildir.
+Bu değerlendirmelere göre, 01.10.2011 tarihinde yürürlüğe giren 6100 sayılı Hukuk Muhakemeleri Kanununun 382. maddesi uyarınca bu tarihten sonra açılan tapu kayıtlarında kimlik bilgilerinin düzeltilmesi davaları da çekişmesiz yargı işlerinden sayılmalıdır. Kaldı ki, 382. maddenin 2-ç/1 fıkrasında “Taşınmaz üzerinde taraf oluşturulmasına ve hak ihlaline sebebiyet vermeyecek düzeltmelerin yapılması” çekişmesiz yargı işi sayılmış olup niteliği itibariyle tapu kayıtlarında kimlik bilgilerinin düzeltilmesi davalarından başka bu tarife uyacak bir dava türü de bulunmamaktadır. Bu durumda, mülkiyet nakli ihtimali bulunmayan ve çekişmesiz yargı işi niteliğinde olan uyuşmazlığın sulh hukuk mahkemesinde görülüp sonuçlandırılması gerekmektedir.
+SONUÇ: Yukarıda açıklanan nedenlerle; 6100 sayılı HMK’nın 21 ve 22. maddeleri gereğince Şanlıurfa 2. Sulh Hukuk Mahkemesinin YARGI YERİ OLARAK BELİRLENMESİNE 22/10/2015 gününde oy birliğiyle karar verildi.
