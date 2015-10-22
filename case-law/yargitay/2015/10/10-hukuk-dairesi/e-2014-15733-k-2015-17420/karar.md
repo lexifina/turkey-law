@@ -1,0 +1,10 @@
+10. Hukuk Dairesi 2014/15733 E. , 2015/17420 K.
+
+"İçtihat Metni"Y A R G I T A Y İ L Â M I
+
+... arasındaki dava hakkında ... İş Mahkemesi’nden verilen 27.05.2014 gün ve 2013/698-2014/396 sayılı hükmün davalılar vekillerince temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü.
+Dosya içeriğinden, aralarında zorunlu dava arkadaşlığı bulunmayan davalılar ... vekili tarafından 03.06.2014 tarihinde mahkemeye sunulan dilekçe ile temyiz yoluna başvurulurken, her bir davalı adına ayrı temyiz harcı yerine her iki davalı adına tek bir harç yatırıldığı anlaşılmaktadır.
+1086 sayılı Hukuk Usulü Muhakemeleri Kanununun 434. maddesi ile ilgili 25.01.1985 gün ve 5/1 sayılı İçtihadı Birleştirme Kararı gereğince, temyiz isteği, dilekçenin temyiz defterine kaydettirildiği tarihte yapılmış sayılır ve temyiz dilekçesi verilirken gerekli harç ve giderlerin tümü ödenir. Temyiz harç ve giderlerinin ödenmemiş veya eksik ödenmiş olduğunun sonradan anlaşılması durumunda, hakim tarafından 7 günlük kesin süre tanınarak bu süre içerisinde ödenmesi veya eksikliğin tamamlanması, aksi takdirde temyizden vazgeçmiş sayılacağı temyiz edene yöntemince ve yazılı olarak bildirilir. Ancak, temyiz harcının mahkeme kalemince hesaplanıp temyiz edenden istenilmesine karşın süresinde ödenmediği belgelendirilmiş ise temyiz isteğinin reddi gerekir.
+İnceleme konusu davada, anılan madde ve karara aykırı olarak, temyiz dilekçesinin verildiği sırada ve yasal temyiz süresi içerisinde gerekli harç ve giderlerin tamamı ödenmemiş bulunmaktadır. Bu durumda;
+1-434. maddede öngörülen prosedür işletildikten, söz konusu her iki davalı adına ayrı temyiz harcının yatırılmaması durumunda 03.06.2014 tarihli temyiz harcının hangi davalı adına ödendiği belirlendikten, adına temyiz harcı yatırılmayan davalı yönünden temyiz dilekçesinin reddi yönüne gidilirse ilgili ek karar davalılar vekiline tebliğ edilerek temyiz süresi geçtikten,
+2-Birinci rücu davasına ait dosya getirtilip eklendikten sonra geri gönderilmek üzere dosyanın yerel mahkemesine GERİ ÇEVRİLMESİNE, temyiz itirazlarının bu eksiklikler giderilip dosya geldikten sonra incelenmesine, 22.10.2015 gününde oybirliğiyle karar verildi.
