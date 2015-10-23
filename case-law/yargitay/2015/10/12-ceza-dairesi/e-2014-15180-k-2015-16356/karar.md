@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2014/15180 E. , 2015/16356 K.
+
+"İçtihat Metni"Tebliğname No : 12 - 2014/147539
+Mahkemesi : Kadirli (Kapatılan) 1. Sulh Ceza Mahkemesi
+Karar Tarihi : 15/11/2013
+Numarası : 2013/289-2013/604
+Suç : Trafik güvenliğini tehlikeye sokma
+
+Trafik güvenliğini tehlikeye sokma suçundan sanığın beraatine ilişkin hüküm, mahalli Cumhuriyet savcısı tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Olay günü saat 19:00 sıralarında sevk ve idaresindeki araç ile seyir halinde iken yaralamalı trafik kazasına neden olan sanığın olaydan iki saat sonra 21:10 sıralarında yakalandığı, sanığın kolluk beyanında, akşam saatlerinde iki adet bira içtiğini, aracıyla seyir halinde bulunduğu sırada bir kız çocuğunun kontrolsüz bir şekilde koşarak aniden yolun karşısına geçmek istediğini, kendisinin fren yaptığını, çocuğun araçtan korkarak yere düştüğünü, çocuğa çarpmadığını, alkollü vaziyette araç kullansa da trafik güvenliğini tehlikeye düşürmediğini, alkollü araç kullandığı için pişman olduğunu beyan ettiği, kaza sırasında sanığın aracında bulunan K.. Y.. G.. de kolluk beyanında, sanık Hasan ile birlikte alkol aldıklarını, Hasan'ın alkollü olduğundan hastaneye gitmediğini ifade ettiği, Kadirli Devlet Hastanesi acil polikliniğinde görevli doktor F..G.. tarafından saat 20:59'da tanzim edilen raporda, sanığın alkolmetre ile ölçüm yapılmasını kabul etmediğinin, koklama ile yapılan muayenesinde “ağır alkollü” olduğunun belirtildiği, polis memurları H.. S.. ve A.. T.. tarafından saat 22:00'de düzenlenen tutanakta, sanığın yürürken sağa ve sola aşırı olmayacak şekilde denge kaybının bulunduğunun, bu haliyle araç kullanmasının muntazam olmayacağının tespit edildiği, tüm dosya kapsamından güvenli sürüş yeteneğini kaybettiği anlaşılan sanığın atılı suçtan mahkumiyetine karar verilmesi gerektiği halde, beraatine karar verilmesi isabetsiz olup, mahalli Cumhuriyet savcısının temyiz itirazları bu nedenle yerinde görüldüğünden, hükmün isteme uygun olarak BOZULMASINA, 23/10/2015 tarihinde oybirliğiyle karar verildi.
