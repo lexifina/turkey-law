@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2015/9606 E. , 2015/15506 K.
+
+"İçtihat Metni"Tebliğname No : 5 - 2015/249773
+
+5015 sayılı Yasaya ve 5607 sayılı Yasaya muhalefet suçlarından sanık O.. D.. ve suç ortaklarının yapılan yargılanmaları sırasında; İstanbul Anadolu 7. Asliye Ceza Mahkemesiyle İstanbul Anadolu 1. Ağır Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine ve iddianamelerde olayın anlatılış biçimine göre; her iki mahkemenin dava dosyaları arasında sanıkları ve suçları yönünden şahsi, hukuki ve fiili irtibat bulunduğu anlaşılmakla, davaların birlikte yürütülmesinde yarar görüldüğünden, İstanbul Anadolu 7. Asliye Ceza Mahkemesinin 2013/13 Esas sayılı dava dosyası ile İstanbul Anadolu 1. Ağır Ceza Mahkemesinin 2014/489 Esas sayılı dava dosyalarının BİRLEŞTİRİLMESİNE, davanın İstanbul Anadolu 1. Ağır Ceza Mahkemesinin 2014/489 Esas sayılı dosyası üzerinden yürütülmesine, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 23/10/2015 tarihinde oybirliğiyle karar verildi.
