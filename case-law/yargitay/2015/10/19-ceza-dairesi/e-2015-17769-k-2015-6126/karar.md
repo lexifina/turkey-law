@@ -1,0 +1,8 @@
+19. Ceza Dairesi 2015/17769 E. , 2015/6126 K.
+
+"İçtihat Metni"Tebliğname No : KYB - 2015/294127
+
+Mahkeme kararını yasal süresi içinde bildirmemek eyleminden dolayı N.. S.. hakkında, 5490 sayılı Nüfus Hizmetleri Kanunu’nun 68/1-a maddesi uyarınca 38,00 Türk lirası İdarî para cezası uygulanmasına dair Düzce Merkez Nüfus Müdürlüğünün 21/08/2014 tarihli ve 1292/2014/2440 sayılı idari yaptırım kararına yönelik başvurunun reddine ilişkin Düzce Sulh Ceza Hâkimliğinin 10/04/2015 tarihli ve 2014/645 değişik iş sayılı kararı aleyhine Adalet Bakanlığının 12/08/2015 gün ve 53021 sayılı kanun yararına bozma istemini içeren dava dosyası Yargıtay Cumhuriyet Başsavcılığının 18/09/2015 gün ve KYB.2015-294127 sayılı ihbarnamesi ile daireye verilmekle okundu.
+Anılan ihbarnamede;
+İdari yaptırım kararına konu Düzce 2. Aile Mahkemesinin 03/04/2013 tarihli ve 2013/443 esas, 2014/171 sayılı kararının 03/06/2014 tarihinde kesinleştiği, kesinleşme şerhinin ise 03/07/2014 tarihinde hâkim tarafından onaylanması üzerine 10 günlük kanuni süresi içinde 07/07/2014 tarihinde Düzce Nüfus Müdürlüğüne gönderildiğinin anlaşılması karşısında, başvurunun kabulü yerine, yazılı şekilde reddine karar verilmesinde isabet görülmediği gerekçesiyle 5271 Sayılı Ceza Muhakemesi Kanunu’nun 309.maddesi uyarınca anılan kararın kanun yararına bozulması isteminde bulunulmakla gereği görüşülüp düşünüldü;
+Yargıtay Cumhuriyet Başsavcılığı'nın kanun yararına bozma istemine dayanan ihbarname içeriği yerinde görüldüğünden Düzce Sulh Ceza Hâkimliğinin 10/04/2015 tarihli ve 2014/645 değişik iş sayılı kararının CMK'nın 309/4-d. maddesi uyarınca BOZULMASINA, kabahatli N.. S..’a verilen idari para cezasının kaldırılmasına, 26/10/2015 tarihinde oybirliğiyle karar verildi.
