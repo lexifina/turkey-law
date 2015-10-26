@@ -1,0 +1,10 @@
+11. Ceza Dairesi 2013/18475 E. , 2015/30132 K.
+
+"İçtihat Metni"Tebliğname No : 11 - 2012/156738
+MAHKEMESİ : Konya 10. Asliye Ceza Mahkemesi
+TARİHİ : 29/03/2012
+NUMARASI : 2010/688 (E) ve 2012/279 (K)
+SUÇ : Resmi belgede sahtecilik
+
+Sahte araç muayenesi yapmak suçundan açılan kamu davasında, UYAP ortamında yapılan araştırmada, sanığın benzer nitelikteki fiilleri nedeniyle mahkumiyetine karar verilmiş başka dosyalarının da bulunduğu anlaşılmakla; Yargıtay Ceza Genel Kurulu'nun 22.04.2014 gün, 2013/11-397 Esas, 2014/202 Karar sayılı kararında da belirtildiği üzere, 765 sayılı TCK ile 5237 sayılı TCK'nun “Kamu güvenine karşı suçlar” bölümünde düzenlenen ve belgenin gerçeğe aykırı olarak düzenlenmesi ile kamu güveninin sarsıldığı kabul edilerek suç sayılıp yaptırıma bağlanan “resmi belgede sahtecilik” suçlarının hukuki konusunun kamu güveni olduğuda gözetilerek açıklanan ilkeler doğrultusunda sanığın fiillerinin her biri yenilenen kastla işlenmiş ayrı suçları mı, yoksa bir suç işleme kararının yerine getirilmesi amacıyla kanunun aynı hükmünü, kısa zaman aralıkları içerisinde, birkaç kez ihlal etmek suretiyle zincirleme tek suçu mu oluşturduğunun değerlendirilmesi açısından, bu dosya ile benzer nitelikteki, Konya 3. Ağır Ceza Mahkemesi'nin 2011/30 Esas, Konya 11. Asliye Ceza Mahkemesi'nin 2010/362 Esas ve Konya Cumhuriyet Başsavcılığının 2010/9166 soruşturma sayılı dosyaları ile sanık hakkında muayenede sahtecilik suçundan açılmış başka davaların bulunup bulunmadığı da araştırılarak mümkünse mevcut dava ile birleştirilmesi, aksi halde özetlerinin duruşma tutanağına geçirilip, bu davayı ilgilendiren belgelerin onaylı örnekleri dosyaya intikal ettirilerek sonucuna göre sanığın hukuki durumunun belirlenmesi gerektiğinin gözetilmemesi,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görüldüğünden sair yönleri incelenmeyen hükmün bu sebepten dolayı 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 26.10.2015 gününde oybirliğiyle karar verildi.
