@@ -1,0 +1,7 @@
+8. Hukuk Dairesi 2015/11424 E. , 2015/19152 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+DAVA TÜRÜ : Tespit İstemli
+
+Mahkemece, 01.12.2011 tarih, 2009/520 Esas-2011/695 sayılı kararla davanın reddine karar verilmiş, hüküm Yargıtay 7. Hukuk Dairesi'nin 18.04.2013 tarih, 2013/3281 Esas, 2013/6936 Karar sayılı ilamıyla bozulmuştur. Bozma kararından sonra yerel mahkeme önceki kararında direnerek davanın reddine karar vermiştir. Bu durumda temyiz inceleme görevi Yargıtay Hukuk Genel Kurulu'na aittir. 11.04.2015 tarihinde Resmi Gazetede yayımlanarak yürürlüğe giren 6644 sayılı Kanun'un 2. maddesi ile değişik 2797 sayılı Kanun'un 60. maddesinin 1. ve 3. fıkraları uyarınca dosyanın HUKUK İŞ BÖLÜMÜ İNCELEME KURULU'NA GÖNDERİLMESİNE, 26.10.2015 tarihinde oyçokluğuyla karar verildi
+6644 sayılı Kanunla ihdas edilen "Hukuk İşbölümü İnceleme Kurulu", temyiz üzerine gelen dosyalarda hukuk daireleri arasında çıkabilecek görev ve işbölümü uyuşmazlıklarını çözmekle görevlidir (6644 s. ....m.2/2). Hüküm, direnmeye ilişkindir. Direnme kararlarının temyizi halinde, temyiz incelemesinin Yargıtay Hukuk Genel Kurulu'nca yapıldığı kanun gereğidir (HUMK.m.429/3). Hukuk İşbölümü İnceleme Kurulu'nca çözümü gereken bir görev ve işbölümü uyuşmazlığı yoktur. Böyle bir uyuşmazlık olmadığına göre, dosyanın bu kurula gönderilmesine gerek de bulunmamaktadır. Dosya doğrudan Hukuk Genel Kurulu'na gönderilmelidir. Bu sebeple de sayın çoğunluğun yukarıdaki kararına katılamıyorum
