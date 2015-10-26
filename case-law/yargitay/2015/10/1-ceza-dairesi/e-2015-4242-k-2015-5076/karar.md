@@ -1,0 +1,6 @@
+1. Ceza Dairesi 2015/4242 E. , 2015/5076 K.
+
+"İçtihat Metni"MAHKEMESİ : Ağır Ceza Mahkemesi
+SUÇ : Kasten öldürmeye teşebbüs etmek
+
+Toplanan deliller karar yerinde incelenip, sanık ...'ın mağdur Müdür'ü kasten öldürmeye teşebbüs suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suç niteliği tayin, tahrike ve takdire ilişen cezayı azaltıcı sebeplerin derecesi ve niteliği takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre bozmaya uyularak verilen hükümde düzeltme nedeni dışında bir isabetsizlik görülmediğinden, sanık müdafiinin bir nedene dayanmayan ve yerinde görülmeyen temyiz itirazlarının reddiyle, sanık hakkında tekerrür hükümlerinin uygulanmasına ve şartla tahliyesinin geri alınmasının ihbarına karar verilen hükmün 6. ve 7. paragraflarında; mahkeme isminin hatalı olarak . Asliye Ceza Mahkemesi olarak gösterilmesi yasaya aykırı ise de; bu husus yeniden yargılamayı gerektirmediğinden, CMUK 322. maddesindeki yetkiye dayanılarak, bu fıkralarda geçen " Asliye Ceza Mahkemesi" ibaresinin Ankara 8. Ağır Ceza Mahkemesi olarak değiştirilmesine karar verilmek suretiyle DÜZELTİLEN, hükmün tebliğnamedeki düşünce gibi (ONANMASINA), 26/10/2015 gününde oybirliği ile karar verildi.
