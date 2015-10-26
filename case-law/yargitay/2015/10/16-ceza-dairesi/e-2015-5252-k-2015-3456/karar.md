@@ -1,0 +1,10 @@
+16. Ceza Dairesi 2015/5252 E. , 2015/3456 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Suç : Suç işlemek amacıyla kurulan örgüte yardım etme
+Hüküm : TCK'nın 220/7. maddesi delaletiyle 220/2-3,
+220/7-2.cümle, 62/1, 50/1-a, 52/2. maddeleri
+gereğince mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+Kesinleşmiş hükümde 6352 sayılı Kanun ile 5237 sayılı Türk Ceza Kanununda yapılan değişikler nedeniyle uyarlama yapılması talebi üzerine verilen karar infaza ilişkin olduğundan, 5275 sayılı Kanunun 98 ila 101. maddeleri uyarınca itiraza tabi olup temyizi mümkün bulunmadığından inceleme yapılmasına yer olmadığına, gereğinin merciince yerine getirilmesi için dosyanın mahalline gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 26.10.2015 tarihinde oybirliğiyle karar verildi.
