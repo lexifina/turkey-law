@@ -1,0 +1,8 @@
+19. Ceza Dairesi 2015/17741 E. , 2015/6121 K.
+
+"İçtihat Metni"Tebliğname No : KYB - 2015/288938
+
+Karşılıksız çek keşide etmek suçundan sanık T.. T.. hakkında 6273 sayılı Çek Kanununda Değişiklik Yapılmasına Dair Kanun’un 3. maddesi ile değişik 5941 sayılı Çek Kanunu'nun 5. maddesi uyarınca çek düzenleme ve çek hesabı açmaktan yasaklanmasına dair Fethiye 1. Asliye Ceza Mahkemesinin 03/04/2012 tarihli ve 2012/349 Esas, 2012/381 sayılı kararı aleyhine Adalet Bakanlığının 03/08/2015 gün ve 51355 sayılı kanun yararına bozma istemini içeren yazısı ekindeki dava dosyası Yargıtay Cumhuriyet Başsavcılığının 17/09/2015 gün ve KYB.2015-288938 sayılı ihbarnamesi ile daireye verilmekle okundu.
+Anılan ihbarnamede;
+5941 sayılı Çek Kanunu’nun 6273 sayılı Kanun ile değişik 5/1. maddesi uyarınca, çek hesabı sahibi gerçek veya tüzel kişi hakkında çek düzenleme ve çek hesabı açma yasağı kararı verilebileceği, dosya kapsamına göre de, sanığın çek hesabı sahibi T... Müh. İnş. Tah. Em. San. ve Tic. Ltd. Şti.’ni temsile yetkili kişi olduğu nazara alındığında, sanık hakkında çek düzenleme ve çek hesabı açma yasağı kararı verilemeyeceği gözetilmeden yazılı şekilde karar verilmesinde isabet görülmediği gerekçesiyle 5271 sayılı Ceza Muhakemesi Kanunu’nun 309. maddesi uyarınca anılan kararın kanun yararına bozulması isteminde bulunulmakla gereği görüşülüp düşünüldü;
+Yargıtay Cumhuriyet Başsavcılığının kanun yararına bozma istemine dayanan ihbarname içeriği yerinde görüldüğünden, Fethiye 1. Asliye Ceza Mahkemesinin 03/04/2012 tarihli ve 2012/349 Esas, 2012/381 sayılı kararının CMK’nın 309/4-d maddesi uyarınca BOZULMASINA, kabahatli T.. T.. hakkında verilen çek düzenleme ve çek hesabı açma yasağının kaldırılmasına, 26/10/2015 tarihinde oybirliğiyle karar verildi.
