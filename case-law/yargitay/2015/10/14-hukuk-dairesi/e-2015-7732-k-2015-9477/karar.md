@@ -1,0 +1,17 @@
+14. Hukuk Dairesi 2015/7732 E. , 2015/9477 K.
+
+"İçtihat Metni"MAHKEMESİ : Edirne 1. Asliye Hukuk Mahkemesi
+TARİHİ : 13/11/2014
+NUMARASI : 2014/225-2014/482
+
+Davacı vekili tarafından, davalı aleyhine 22.04.2014 gününde verilen dilekçe ile önalım hakkı nedeniyle tapu iptali ve tescil istenmesi üzerine yapılan muhakeme sonunda; davanın kabulüne dair verilen 13.11.2014 günlü hükmün Yargıtayca duruşmalı olarak incelenmesi davalı vekili tarafından istenilmekle tayin olunan 15.09.2015 günü için yapılan tebligat üzerine temyiz eden davalı vekili Av. Y.. Ş.. geldi. Karşı taraftan gelen olmadı. Açık duruşmaya başlandı. Süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra gelenlerin sözlü açıklamaları dinlendi. Duruşmanın bittiği bildirildi. İş karara bırakıldı. Bilahare dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+_ K A R A R _
+Davacı, paydaşı olduğu 1644, 1645 ve 1455 parsel sayılı taşınmazların dava dışı önceki paydaşının payını davalıya satış yoluyla devrettiğini, bildirim yapılmadığını ileri sürerek payın önalım hakkı nedeniyle adına tescilini istemiştir.
+Davalı, davanın reddini savunmuştur.
+Mahkemece, davanın kabulüne karar verilmiştir.
+Hükmü, davalı vekili temyiz etmiştir.
+Dava, önalım hakkı nedeniyle tapu iptali ve tescil isteğine ilişkindir.
+Önalım davasına konu payın ilişkin bulunduğu taşınmaz paydaşlarca özel olarak kendi aralarında taksim edilip her bir paydaş belirli bir kısmı kullanırken bunlardan biri kendisinin kullandığı yeri ve bu yere tekabül eden payı bir üçüncü şahsa satarsa, satıcı zamanında bu yerde hak iddia etmeyen davacının tapuda yapılan satış nedeniyle önalım hakkını kullanması TMK'nın 2. maddesinde yer alan dürüst davranma kuralı ile bağdaşmaz. Kötüniyet iddiası 14.2.1951 tarihli ve 17/1 sayılı Yargıtay İçtihadı Birleştirme Kararı uyarınca davanın her aşamasında ileri sürülebileceği gibi mahkemece de kendiliğinden nazara alınması gerekir. Bu gibi halde savunmanın genişletilmesi söz konusu değildir. Eylemli paylaşmanın varlığı halinde davanın reddi gerekir.Somut uyuşmazlıkta, tarla niteliğindeki 118.850 m2 yüzölçümlü 1644, 20.000 m2 yüzölçümlü 1645 ve 51.900 m2 yüzölçümlü 1455 parsel sayılı taşınmazda davacı ve davalı pay malikidir. Davalının bu payları dava dışı önceki paydaşlardan edindiği anlaşılmaktadır. Davalı, davacının önalım isteminin kabulüne ilişkin kararı taşınmazlarda fiili taksim bulunduğunu gerekçesiyle temyiz etmiştir. Önalım davasına konu taşınmazlardaki fili bölüşüm savunması davanın her aşamasında ileri sürülebileceği gibi mahkemece de re'sen araştırılması gerekir.
+Mahkemece yapılması gereken iş, taşınmazlarda uzman bilirkişilerin katılımı ile keşif yapılarak ve bu konuda tarafların gösterdiği tanıklar dinlenerek ve keşfi izlemeye olanak sağlayacak bilirkişi raporu düzenlettirilerek eylemli bölüşümün bulunup bulunmadığını saptadıktan sonra bir karar vermek olmalıdır.
+Mahkemece, eksik inceleme ile yazılı şekilde karar verilmesi doğru görülmemiş, hükmün bu nedenle bozulması gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle davalı vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA, bozma nedenine göre diğer temyiz itirazlarının şimdilik incelenmesine yer olmadığına, 1.100,00 TL Yargıtay duruşma vekalet ücretinin davacıdan alınarak davalıya verilmesine, peşin yatırılan harcın istek halinde yatırana iadesine, kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere 26.10.2015 tarihinde oybirliği ile karar verildi.
