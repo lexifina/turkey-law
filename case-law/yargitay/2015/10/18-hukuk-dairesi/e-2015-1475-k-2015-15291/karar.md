@@ -1,0 +1,12 @@
+18. Hukuk Dairesi 2015/1475 E. , 2015/15291 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+Dava dilekçesinde, Kamulaştırma Yasasının 4650 Sayılı Yasayla değişik hükümleri uyarınca, ... İli ... İlçesi ... Mahallesi 82 ada 27 parsel sayılı taşınmazın kamulaştırma bedelinin tespiti ve idare adına tescili istenilmiştir. Mahkemece davanın kabulüne karar verilmiş, hüküm davacı vekili tarafından temyiz edilmiştir.
+Y A R G I T A Y K A R A R I
+Temyiz isteminin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+Dosyadaki yazılara, kararın dayandığı kanıtlarla yasal gerektirici nedenlere ve özellikle kanıtların takdirinde bir isabetsizlik görülmemesine göre sair temyiz itirazları yerinde değildir.
+Ancak;
+1-Kamulaştırma Yasası’nın 4650 sayılı Yasayla değişik 11. maddesinin birinci fıkrasının arazilere ilişkin (f) bendinde taşınmaz malın kamulaştırma (dava) tarihindeki mevki ve şartlarına göre olduğu gibi kullanılması halinde getireceği net gelir üzerinden değerinin belirleneceği öngörülmektedir. Taşınmaz üzerinde taşınmaza kapama bahçe niteliği verebilecek yaşta ve sayıda ağaç mevcut olması halinde bunların kaplayacağı alana göre kapama bahçe olarak değerlendirilmesi gerekir.Hükme esas alınan bilirkişi raporunda kamulaştırılan alan kapama zeytin bahçesi olarak kabul edildiğine göre, kamulaştırılan alandaki 4 adet ceviz ağacının değerinin de kapama zeytin bahçe içinde yer alacağı düşünülmeden ayrıca bu ağaçlar için tespit edilen bedeli kamulaştırma bedeline ekleyen rapora göre hüküm kurulmuş olması,
+2-Kamulaştırma Yasası'nın 4650 sayılı Yasayla değişik 10.maddesinin onbirinci fıkrasına göre kamulaştırması yapılan taşınmaz mal tahsis edildiği kamu hizmeti itibariyle sicile kaydı gerekmeyen bir niteliğe dönüşmüş ise, istek halinde mahkemece sicil kaydının terkinine karar verilir. Dava dilekçesinde dava konusu taşınmazın kamulaştırma bedelinin tespiti ile .... adına tescili istendiğine göre, mahkemece dava konusu taşınmazın tapu kaydının iptali ile .... adına tesciline karar verilmesi gerekirken, talebi aşacak şekilde dava konusu taşınmazın TMK'nun 999 ve 3402 sayılı Kadastro Kanunu'nun 16/c maddesi gereğince tapudan terkinine karar verilmesi,
+Doğru görülmemiştir.
+Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA, 26.10.2015 gününde oybirliğiyle karar verildi.
