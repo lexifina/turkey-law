@@ -1,0 +1,12 @@
+23. Ceza Dairesi 2015/3333 E. , 2015/5596 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Nitelikli dolandırıcılık
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+Sanığın, www.....com adlı internet sitesinde satılık telefon ilanı verdiği ve ilanında gösterdiği irtibat numarasının şikayetçi tarafından arandığı, sanığın, şikayetçi ile yaptığı telefon görüşmesinde; ilanda belirttiği telefonu satma konusunda sözde pazarlık yaparak anlaştıktan sonra, 600 TL para istediği, şikayetçinin, ... havalesi yoluyla sanığa istenilen parayı gönderdiği, sanığın, parayı almasına rağmen bir daha şikayetçi ile görüşmeyerek haksız menfaat temin ettiğinin iddia edildiği olayda;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın yerinde görülmeyen sair temyiz itirazlarının reddine, ancak;
+1- 5237 sayılı TCK'nın 6. maddesinde “Basın ve yayın yolu ile deyiminden; her türlü yazılı, görsel, işitsel ve elektronik kitle iletişim aracıyla yapılan yayınlar” anlaşılır denilmekle internet yoluyla yapılan yayınların da basın ve yayın aracı olarak kabulünün gerekeceği, bu bağlamda şikayetçinin ''acil satılık tertemiz faturalı Sİ9000” ibarelerinin yer aldığı, yanıltıcı ve hile unsuru barındıran reklam içerikli ilanı görmesi üzerine, ilandaki numarayı arayarak irtibat kurmuş olması karşısında, sanığın eyleminin 5327 sayılı TCK'nın 158/1-g maddesinde düzenlenen basın ve yayın araçlarının sağladığı kolaylıktan yararlanmak suretiyle nitelikli dolandırıcılık suçunu oluşturacağı gözetilmeyerek, suç vasfında yanılgıya düşülmek suretiyle aynı Kanun'un 158/1-f maddesinde düzenlenen nitelikli dolandırıcılık suçundan hüküm kurulması suretiyle sanık hakkında fazla ceza tayini,
+2- Kabule göre de; 5237 sayılı TCK'nın cezaların toplanması kuralına yer vermediği dikkate alınarak, sanık hakkında hükmolunan her bir cezanın diğerinden bağımsız olduğu gözetilmeden, TCK'nın 158/1.f-son maddesi kapsamında verilen hapisten çevrilen 6.000 TL para cezası ve 320 TL adli para cezalarının toplanması suretiyle sonuç olarak 6.320 TL adli para cezasına hükmedilmesi,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün bu nedenlerle, 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA, 26.10.2015 tarihinde oybirliğiyle karar verildi.
