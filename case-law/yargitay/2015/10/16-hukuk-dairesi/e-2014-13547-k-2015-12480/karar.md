@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2014/13547 E. , 2015/12480 K.
+
+"İçtihat Metni"MAHKEMESİ : KADASTRO MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+1- Dosyada, kararın dahili davalılar Hazine ile ... Köyü Tüzel Kişiliğine ve davalı Tapu Müdürlüğü'ne tebliğine ilişkin tebligat parçası bulunmamaktadır. Dahili davalılar Hazine ile ... Köyü Tüzel Kişiliğine ve davalı Tapu Müdürlüğüne karar tebliğ edilmişse buna ilişkin tebliğ belgesinin dosyaya eklenmesi veya kayıtlara dayanılarak tebliğ gününün açıklanması; tebliğ edilmemişse, kararın adı geçenlere 7201 sayılı Tebligat Kanunu ile Tebligat Kanunu'nun Uygulanmasına Dair Yönetmelik hükümlerine uygun şekilde tebliğ edilerek temyiz süresinin beklenmesine ve temyiz süresi geçtikten sonra, inceleme yapılmak üzere gönderilmesine,
+2- Dosyada, dava konusu edilen 106 ada 11 parsel sayılı taşınmaza ait kadastro tutanağı aslı bulunmamaktadır. Kadastro davalarında, tutanak aslının dosyada bulunması zorunludur. Bu nedenle, tutanak aslının ve dayanak kayıtlarının bulunduğu yerden getirtilerek dosya içine konulması; aynı parsel hakkında Kadastro Mahkemesinde başka bir dava olup olmadığı araştırılarak, var ise dava dosyasının da getirtilmesi tutanak kesinleşmiş ise tapu kaydının onaylı örneğinin dosya arasına alınarak temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 26.10.2015 gününde oybirliğiyle karar verildi.
