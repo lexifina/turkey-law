@@ -1,0 +1,11 @@
+16. Ceza Dairesi 2015/1700 E. , 2015/3461 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Suç : Silahlı terör örgütüne üye olmamakla birlikte örgüt adına suç işleme
+Hüküm : TCK'nın 314/3, 220/6. maddeleri yollamasıyla 314/2, 3713 sayılı Kanunun 5, TCK'nın 220/6-2.cümle, 62, 53/1, 63. maddeleri uyarınca mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+1- 09.12.2010 tarihli hükmün sanık müdafii tarafından temyiz edilmesi üzerine 05.07.2012 tarihinde yürürlüğe giren 6352 sayılı Kanun hükümlerinin uygulanıp uygulanmayacağının değerlendirilmesi için Yargıtay Cumhuriyet Başsavcılığınca 23.07.2012 tarihinde dosyanın mahalline iade edildiği, Ceza Genel Kurulunun 27.06.2006 tarih ve 2006/172-168, 23.01.2007 tarih ve 2006/143-2007/8 sayılı kararları çerçevesinde, iade kararının bozma etkisi gösteren, temyiz sürecini sonlandırıp yeni bir süreç başlatan nitelikte olduğu, iade edilen dosya ile ilgili olarak mahkemenin duruşma günü belirleyip hazır bulunması gereken kişileri de çağırmak suretiyle yargılamayı sürdürerek yeni bir hüküm kurması gerektiği gözetilmeden, Yargıtay Cumhuriyet Başsavcılığının iadesi üzerine duruşma açılmadan tensiple yeniden hüküm kurulması,
+2- Silahlı örgütün hiyerarşik yapısına dahil üyesi olduğu kanıtlanamayan ve örgüt adına propaganda suçunu işleyen sanığın, hükümden sonra 30.04.2013 tarihli Resmî Gazete'de yayımlanarak yürürlüğe giren 6459 sayılı Kanunun 8. maddesiyle 3713 sayılı Kanunun 7. maddesine eklenen 4. fıkra hükmü uyarınca bu maddenin 2. fıkrasında tanımlanan suçu örgüt adına işlemesi nedeniyle TCK'nın 220. maddesinin altıncı fıkrasında tanımlanan suçtan dolayı ayrıca cezalandırılamayacağı ve işlenen fiilinin suç olma özelliğini devam ettirdiği de nazara alınarak sanık hakkında CMK'nın 223/4. maddesi kapsamında ceza verilmesine yer olmadığına karar verilmesinde zorunluluk bulunması,
+3- Kabule göre de; öncelikle temel ceza tayin edilip sonrasında TCK'nın 220/6. maddesinin 2. cümlesi uyarınca gerekli indirim uygulandıktan sonra devamında 3713 sayılı Kanunun 5. maddesi gereğince arttırım yapılması gerekirken, yazılı şekilde uygulama yapılması,
+Kanuna aykırı, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı BOZULMASINA, 26.10.2015 tarihinde oybirliğiyle karar verildi.
