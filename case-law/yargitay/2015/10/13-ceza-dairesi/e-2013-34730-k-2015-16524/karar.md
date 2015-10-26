@@ -1,0 +1,13 @@
+13. Ceza Dairesi 2013/34730 E. , 2015/16524 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Karşılıksız yararlanma
+HÜKÜM : 29.05.2009 tarihli eylem nedeni ile beraat, 15.07.2009 tarihli eylem nedeni ile mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+1-Sanık hakkında 29.05.2009 tarihinde düzenlenen tutanak yönünden verilen hüküm bakımından yapılan incelemede;
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre katılan vekilinin temyiz itirazları yerinde görülmemiş olduğundan reddiyle, usul ve kanuna uygun bulunan hükümlerin tebliğnameye uygun olarak ONANMASINA,
+2-Sanık hakkında 15.07.2009 tarihinde düzenlenen tutanak yönünden verilen hüküm bakımından yapılan incelemeye gelince;
+05.07.2012 tarihine kadar işlenen suçlar yönünden 6352 sayılı Yasanın Geçici 2. maddesinin 2. Fıkrasındaki abonelik esasına göre yararlanılabilen elektrik enerjisinin, suyun ve doğal gazın sahibinin rızası olmaksızın ve tüketim miktarının belirlenmesini engelleyecek şekilde tüketilmesi dolayısıyla bu Kanunun yürürlüğe girdiği tarih itibarıyla hakkında hırsızlık suçundan dolayı kovuşturma yapılan veya kesinleşmiş olup olmadığına bakılmaksızın hakkında hüküm verilen kişinin, bu Kanunun yürürlüğe girdiği tarihten itibaren altı ay içinde, zararı tamamen tazmin etmesi hâlinde, hakkında cezaya hükmolunmaz, verilen ceza tüm sonuçlarıyla ortadan kalkar biçimdeki hüküm uyarınca zararın tazmin edilmiş olması halinde ilgili hakkında ceza verilmesine yer olmadığına karar verilmesi gerektiği ancak geçici bir dönemi kapsayan bu düzenleme nedeniyle verilen kararların ise 6352 sayılı Yasanın 84. maddesi ile 5237 sayılı TCK'nın 168. maddesine eklenen 5. fıkrasında öngörülen etkin pişmanlık hükmünden ikiden fazla yararlanamayacağına ilişkin sayı kısıtlaması kapsamında değerlendirilmesinin mümkün olmadığı gözetilmeden, 6352 sayılı Yasanın Geçici 2/2. ve 5271 sayılı CMK'nın 223/4. maddesi uyarınca sanık hakkında verilen ceza verilmesine yer olmadığına ilişkin kararın adli sicile kaydedilmesine karar verilmesi,
+Bozmayı gerektirmiş, katılan vekilinin temyiz itirazı bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 1412 sayılı CMUK’un 321. maddesi gereğince tebliğnameye aykırı olarak BOZULMASINA, ancak bu aykırılığın aynı Kanunun 322. maddesine göre düzeltilmesi mümkün olduğundan hüküm fıkrasından "Kararın bir suretinin Adli Sicil İstatislik Genel Müdürlüğüne gönderilmesine" dair bölümün çıkartılmasına karar verilmesi suretiyle diğer yönleri usul ve yasaya uygun olan hükmün DÜZELTİLEREK ONANMASINA, 26.10.2015 gününde oybirliğiyle karar verildi.
+Kararına uygundur.
