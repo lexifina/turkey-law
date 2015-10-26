@@ -1,0 +1,6 @@
+16. Hukuk Dairesi 2015/351 E. , 2015/12545 K.
+
+"İçtihat Metni"MAHKEMESİ : KADASTRO MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Dosya içeriğinden; davacılardan ... gerekçeli kararın tebliğ edilmediği, daha sonra bir kısım kimselere yapılan tebligatlar içerisinde de ... ait evrakın bulunmadığı anlaşılmakla; davacıya ait nüfus kayıt örneği dosya içerisinde bulunmadığından vefat edip etmediği, daha sonra tebliğ yapılanlar arasında mirasçılarının bulunup bulunmadığı veya tüm mirasçılara tebligat yapılıp yapılmadığı belirlenememektedir. Bu nedenle; mahkemece, öncelikle davacı ... ait nüfus kayıt örneği getirtilmeli, vefat etmediğinin anlaşılması halinde davacıya, vefat etmiş olduğunun tespiti halinde ise mirasçıları belirlenerek, mirasçılardan gerekçeli karar tebliğ edilmeyenler bulunması halinde bu kişilere, 7201 sayılı Tebligat Kanunu ile Tebligat Kanunu'nun Uygulanmasına Dair Yönetmelik hükümlerine uygun şekilde mahkeme hükmü tebliğ edilerek temyiz süresinin beklenilmesi, bundan sonra dosyanın temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 26.10.2015 gününde oybirliğiyle karar verildi.
