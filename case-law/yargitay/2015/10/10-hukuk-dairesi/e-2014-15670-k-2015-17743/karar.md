@@ -1,0 +1,11 @@
+10. Hukuk Dairesi 2014/15670 E. , 2015/17743 K.
+
+"İçtihat Metni"Mahkemesi : İş Mahkemesi
+Dava, rücûan tazminat istemine ilişkindir.
+Mahkemece, ilâmında belirtildiği şekilde, davanın kısmen kabulüne karar verilmiştir.
+Hükmün, taraf vekilleri tarafından temyiz edilmesi üzerine temyiz isteklerinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kâğıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+1-Dosyadaki yazılara, toplanan delillere ve hükmün dayandığı gerekçelere göre taraf vekillerinin sair temyiz itirazlarının reddi gerekir.
+2-5510 sayılı Yasa'nın 01.10.2008 tarihinde yürürlüğe giren 21. maddesinde iş kazası ve meslek hastalığı, hastalık bakımından işverenin ve üçüncü kişinin sorumluluğu konusunda yeni düzenleme getirilmiş ise de, anılan kanunda söz konusu düzenlemenin yürürlüğü öncesinde gerçekleşen olaylardan kaynaklanan rücûan tazminat davalarında uygulanmasına olanak veren bir hüküm bulunmadığı ve genel olarak Kanunların geriye yürümemesi kuralı karşısında, davanın yasal dayanağı 506 sayılı Yasa'nın 26. maddesidir.
+Anılan maddedeki halefiyet ilkesi uyarınca, Kurum'un rücû alacağı; hak sahiplerinin tazmin sorumlularından isteyebileceği maddi zarar (Tavan) miktarı ile sınırlı iken, Anayasa Mahkemesi’nin, 21.03.2007 gün ve 26649 sayılı Resmî Gazete'de yayınlanan 23.11.2006 gün ve E:2003/10, K:2006/106 sayılı kararı ile 26. maddedeki “…sigortalı veya hak sahibi kimselerin işverenden isteyebilecekleri miktarla sınırlı olmak üzere…” bölümünün Anayasa'ya aykırılık nedeniyle iptali sonrasında, Kurum'un rücû hakkının, yasadan doğan kendine özgü ve sigortalı ya da hak sahiplerinin hakkından bağımsız basit rücû hakkına dönüşmüş olması karşısında, ilk peşin değerli gelirlerin; davalının tazmin sorumluluğu olan % 50 oranındaki kusuruna isabet eden miktarıyla sınırlı kısmına hükmedilmesi gerekirken, Mahkemece, gerçek zarar tavan hesabı yapan bilirkişi raporu esas alınması, usul ve yasaya aykırı olup bozma nedenidir.
+O hâlde, taraf vekillerinin bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ: Temyiz edilen kararın yukarıda açıklanan nedenlerle BOZULMASINA, temyiz harcının istem hâlinde davalı şirkete iadesine, 26.10.2015 gününde oybirliğiyle karar verildi.
