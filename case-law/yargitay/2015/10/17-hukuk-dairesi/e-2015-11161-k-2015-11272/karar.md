@@ -1,0 +1,5 @@
+17. Hukuk Dairesi 2015/11161 E. , 2015/11272 K.
+
+"İçtihat Metni"Davacılar ..., ... ile davalılar ..., ..., ..., ... ... A.Ş. arasındaki dava hakkında ... 19.Asliye Hukuk Mahkemesi'nden verilen 04/12/2012 gün ve 2008/268-2012/413 sayılı hükmün Dairemizin 29.12.2014 gün ve 2013/11142-2014/19842 sayılı kararı ile kararın onanmasına karar verilmiştir. Süresi içinde davalılar ... vekili ve ... vekili tarafından kararın düzeltilmesi istenilmekle, dosya incelendi, gereği düşünüldü:
+- K A R A R -
+Dosya içeriğine, mahkeme kararında belirtilip ... ilamında benimsenen gerektirici sebeplere göre 6100 Sayılı Hukuk Muhakemeleri Kanunu'nun geçici 3.maddesinin 2.fıkrası delaletiyle 1086 Sayılı Hukuk Usulü Muhakemeleri Kanunu'nun 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteğinin REDDİNE, aynı Yasanın 442. maddesi uyarınca 265,00'er TL para cezasının davalılar ... vekili ve ... alınarak Hazineye gelir kaydettirilmesine ve aşağıda yazılı 57,65 TL tashihi karar peşin harcının karar düzeltme isteyen davalılar ... vekili ve ...'ne geri verilmesine 26.10.2015 tarihinde oybirliğiyle karar verildi.
