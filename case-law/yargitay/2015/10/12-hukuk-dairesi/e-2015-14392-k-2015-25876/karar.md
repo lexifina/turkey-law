@@ -1,0 +1,10 @@
+12. Hukuk Dairesi 2015/14392 E. , 2015/25876 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki alacaklı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi.... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+Sair temyiz itirazları yerinde değilse de;
+Alacaklı tarafından bonoya dayalı olarak kambiyo senetlerine mahsus haciz yolu ile başlatılan takipte, borçlunun süresinde icra mahkemesine vermiş olduğu dilekçe ile takibe konu bonoda tahrifat yapıldığını ileri sürerek borca kısmi itirazının kabulüne karar verilmesini talep ettiği, mahkemece, tahrifat iddiasının ispatlandığı gerekçesiyle davanın kabulü ile alacak müktarının 5.000 TL'ye, işlemiş faizinin 1.760,00 TL'ye indirilmesine,aşan kısmının iptaline karar verilmiştir.
+İİK'nun 169/a-5. maddesi gereğince; borca itirazın kabulü halinde takibin durdurulmasına karar verilir.
+Borçlunun icra mahkemesine başvurusu; takibe konu senedin bedel bölümünde tahrifat yapıldığına ilişkin olup, bu haliyle başvuru borca itiraz niteliğindedir. Bu durumda mahkemece yukarıda anılan madde gereğince takibin durdurulması yerine iptaline karar verilmesi isabetsiz olup, kararın belirtilen nedenle bozulması gerekir ise de, bu yanlışlığın giderilmesi yeniden yargılama yapılmasını zorunlu kılmadığından kararın düzeltilerek onanması gerekmiştir.
+SONUÇ :Alacaklının temyiz itirazlarının kısmen kabulü ile .... 4. İcra Hukuk Mahkemesinin 12.02.2015 tarih ve 2014/450 esas 2015/37 karar sayılı kararının hüküm bölümünün 2. paragrafında yer alan ''iptaline'' sözcüğünün karar metninden çıkarılmasına, yerine ''durdurulmasına'' sözcüğünün yazılmasına, kararın düzeltilmiş bu şekliyle İİK.nun 366. ve HUMK’nun 438. maddeleri uyarınca (ONANMASINA), mahkeme kararı düzeltilerek onandığından harç alınmasına yer olmadığına, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 26.10.2015 gününde oybirliğiyle karar verildi.
