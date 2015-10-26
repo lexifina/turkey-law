@@ -1,0 +1,16 @@
+10. Hukuk Dairesi 2015/15962 E. , 2015/17628 K.
+
+"İçtihat Metni"Mahkemesi : İş Mahkemesi
+Dava, rücuan tazminat istemine ilişkindir.
+Mahkemece, bozmaya uyularak ilâmında belirtilen gerekçelerle davanın kabulüne karar verilmiştir.
+Hükmün, davalılardan .... avukatı tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kâğıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+1-) Dosyadaki yazılara, toplanan delillere ve hükmün dayandığı gerektirici sebeplere göre, davalılardan .... avukatının aşağıdaki bendin kapsamı dışında kalan sair temyiz itirazlarının reddi gerekir.
+2-) Davanın yasal dayanağını oluşturan 506 sayılı Kanunun 26.maddesindeki halefiyet ilkesi uyarınca, Kurumun rücû alacağı; hak sahiplerinin tazmin sorumlularından isteyebileceği maddi zarar (Tavan) miktarı ile sınırlı iken, Anayasa Mahkemesi’nin, 21.03.2007 gün ve 26649 sayılı Resmi Gazete'de yayınlanan 23.11.2006 gün ve E:2003/10, K:2006/106 sayılı kararı ile 26. maddedeki “…sigortalı veya hak sahibi kimselerin işverenden isteyebilecekleri miktarla sınırlı olmak üzere…” bölümünün Anayasa'ya aykırılık nedeniyle iptali sonrasında, Kurumun rücû hakkının, yasadan doğan kendine özgü ve sigortalı ya da hak sahiplerinin hakkından bağımsız basit rücu hakkına dönüşmüş olması karşısında, Mahkemece, sigortalıya bağlanan ilk peşin sermaye değerli gelir 84.236,85TL, sosyal yardım zammı 561,92 TL, yapılan ödemeler 17.130,54 TL’nin davalıların sorumlu olduğu %90 karşılığı 76.318,89 TL gelir ve 15.417,49 TL masrafın davalılardan müteselsilen tahsiline karar verilmesi gerekirken, yazılı şekilde hüküm kurulması, usul ve yasaya aykırı olup, bozma nedenidir.
+Ne var ki, bu aykırılığın giderilmesi yeniden yargılamayı gerektirmediğinden, karar bozulmamalı, (6100 sayılı Hukuk Muhakemeleri Kanunu’nun geçici 3. maddesi gereğince) Hukuk Usûlü Muhakemeleri Kanunu’nun 438. maddesi uyarınca düzeltilerek onanmalıdır.
+SONUÇ : Hüküm fıkrasının tamamen silinerek yerine,
+1.Davanın kısmen kabulüne, 76.318,89 TL gelirin tahsis onay tarihinden, 15.417,49 TL masrafın ayrı ayrı sarf ve ödeme tarihlerinden itibaren işleyecek yasal faizi ile birlikte davalılardan müteselsilen alınarak davacıya verilmesine, fazlaya ilişkin talebin reddine,
+2. Alınması gerekli 6.266,51 TL karar ve ilam harcından bozma öncesi alınan 5.716,95 TL harç mahsup edilerek bakiye 549,56 TL’nin davalılardan müteselsilen alınarak hazineye gelir kaydına,
+3. Davacı tarafından yapılan toplam 1.270,00 TL yargılama giderinin kabul ve ret oranına göre 1.207,00 TL’sinin davalılardan müteselsilen alınarak davacı Kuruma verilmesine,
+4. Davacı Kurum kendisini bir vekille temsil ettirdiğinden 9.738,91 TL vekalet ücretinin davalılardan müteselsilen alınarak davacı Kuruma verilmesine,
+5.Davalılar kendisini bir vekille temsil ettirdiğinden 1.500,00 TL vekalet ücretinin davacı Kurumdan alınarak davalılara verilmesine,
+6.Taraflarca yatırılan gider-delil avanslarından karşılanan masraflar düşüldükten sonra kalanın karar kesinleştikten sonra iadesine, yazılmasına ve hüküm ile gerekçenin bu şekliyle DÜZELTİLEREK ONANMASINA, aşağıda yazılı temyiz harcının davalılardan ....'den alınmasına, 26.10.2015 gününde oybirliği ile karar verildi.
