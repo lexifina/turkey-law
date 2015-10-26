@@ -1,0 +1,12 @@
+10. Hukuk Dairesi 2015/15122 E. , 2015/17777 K.
+
+"İçtihat Metni"Mahkemesi : İş Mahkemesi
+Dava, hizmet tespiti istemine ilişkindir.
+Mahkemece, ilamında belirtildiği şekilde davanın reddine karar verilmiştir.
+Hükmün, davacı kurum vekili tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+Davanın yasal dayanağı 506 sayılı Yasanın 79/10. ve 5510 sayılı Yasanın 86/9. maddeleri olup bu tür sigortalı hizmetlerin tespitine ilişkin davaların, kamu düzeniyle ilgili olduğu ve bu nedenle de özel bir duyarlılıkla ve özenle yürütülmesinin zorunlu ve gerekli bulunduğu açıktır. Bu çerçevede, hak kayıplarının ve gerçeğe aykırı sigortalılık süresi edinme durumlarının önlenmesi, temel insan haklarından olan sosyal güvenlik hakkının korunabilmesi için, bu tür davalarda tarafların gösterdiği kanıtlarla yetinilmeyip, gerek görüldüğünde resen araştırma yapılarak kanıt toplanabileceği de göz önünde bulundurulmalıdır.
+İnceleme konusu davada; davacı, davalı şirket nezdinde 01.09.2004-04.02.2011 tarihleri arasında bildirilmeyen çalışmalarının tespitini talep etmiştir. Mahkemece, davacının dava konusu edilen dönemde, günlük çalışma saatine göre de belirlenen gün sayısının sigortalı hizmet olarak kuruma bildirildiği gerekçesiyle davanın reddine karar vermiş ise de, dosyada yer alan bilgi ve belgeler karar vermeye elverişli görünmemektedir. Bu bakımdan; davacının çalışmasının gerçekliği, işin ve işyerinin kapsam ve niteliğiyle süresinin belirlenebilmesi amacıyla; öncelikle, çalışılan yerin güvenlik kamerası kayıtları getirtilmeli, plaza güvenlik görevlilerinin beyanlarına başvurulmalı; plaza dahilinde yapılan iş ve bu işte kaç kişinin çalıştığı araştırılmalı, davacının çalıştığını iddia ettiği diğer firmaların neler
+olduğu ve buna ilişkin delillerinde re'sen araştırma ilkesi gereğince toplanarak, tüm kanıtlar birlikte değerlendirildikten sonra elde edilecek sonuca göre bir karar verilmelidir.
+Mahkemece, bu maddi ve hukuki olgular göz ardı edilerek eksik araştırma ve inceleme sonucu yazılı şekilde hüküm kurulması, usul ve yasaya aykırı olup, bozma nedenidir.
+O hâlde, davacı vekilinin bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ : Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA, 26.10.2015 gününde oybirliğiyle karar verildi.
