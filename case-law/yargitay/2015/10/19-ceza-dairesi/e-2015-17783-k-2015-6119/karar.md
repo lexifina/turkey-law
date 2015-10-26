@@ -1,0 +1,8 @@
+19. Ceza Dairesi 2015/17783 E. , 2015/6119 K.
+
+"İçtihat Metni"Tebliğname No : KYB - 2015/269818
+
+Karşılıksız çek düzenleme suçundan sanık T.. T..'ın, 6273 sayılı Kanun'la değişik 5941 sayılı Çek Kanunu’nun 5/1. maddesi uyarınca çek düzenleme ve çek hesabı açmaktan yasaklanmasına dair Fethiye 1. Asliye Ceza Mahkemesinin 30/03/2012 tarihli ve 2012/364 esas, 2012/367 sayılı kararı aleyhine Adalet Bakanlığının 21/07/2015 gün ve 49258 sayılı kanun yararına bozma istemini içeren yazısı ekindeki dava dosyası Yargıtay Cumhuriyet Başsavcılığının 16/09/2015 gün ve KYB.2015-269818 sayılı ihbarnamesi ile daireye verilmekle okundu.
+Anılan ihbarnamede;
+5941 sayılı Çek Kanunu’nun 6273 sayılı Kanun ile değişik 5/1. maddesi uyarınca, çek hesabı sahibi gerçek veya tüzel kişi hakkında çek düzenleme ve çek hesabı açma yasağı kararı verilebileceği, ancak dosya kapsamına göre, sanığın çek hesabı sahibi T.. Mühendislik İnşaat Emlak Tarım Akaryakıt Nakliyat Gıda ve Hayvancılık Turizm Ticaret ve Sanayi Ltd. Şti.’ni temsile yetkili kişi olduğu nazara alındığında, sanık hakkında çek düzenleme ve çek hesabı açma yasağı kararı verilemeyeceği gözetilmeden, yazılı şekilde karar verilmesinde isabet görülmediği gerekçesiyle 5271 Sayılı Ceza Muhakemesi Kanunu’nun 309.maddesi uyarınca anılan kararın kanun yararına bozulması isteminde bulunulmakla gereği görüşülüp düşünüldü;
+Yargıtay Cumhuriyet Başsavcılığının kanun yararına bozma istemine dayanan ihbarname içeriği yerinde görüldüğünden, Fethiye 1. Asliye Ceza Mahkemesinin 30/03/2012 tarihli ve 2012/364 esas, 2012/367 sayılı kararının CMK’nın 309/4-d. maddesi uyarınca BOZULMASINA, kabahatli T.. T.. hakkında verilen çek düzenleme ve çek hesabı açma yasağının kaldırılmasına, 26/10/2015 tarihinde oybirliğiyle karar verildi.
