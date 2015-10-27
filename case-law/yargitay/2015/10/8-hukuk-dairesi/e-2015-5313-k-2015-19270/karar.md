@@ -1,0 +1,11 @@
+8. Hukuk Dairesi 2015/5313 E. , 2015/19270 K.
+
+"İçtihat Metni"MAHKEMESİ : Antalya 5. İcra Hukuk Mahkemesi
+TARİHİ : 24/03/2014
+NUMARASI : 2014/343-2014/332
+
+Yukarıda tarih ve numarası yazılı Mahkeme kararının bozulmasına dair 07.11.2014 tarih, 2014/19167 Esas, 2014/20465 Karar sayılı Daire ilâmının müddeti içinde tashihen tetkiki davacı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden Daireye gönderilmiş olmakla okundu ve gereği görüşülüp düşünüldü:
+
+K A R A R
+
+Düzeltilmesi istenen Yargıtay ilamıyla bunda atıf yapılan mahkeme kararında yazılı gerekçeler ve dosyada mevcut belgeler karşısında karar düzeltme isteği yerinde görülmediği gibi HUMK'nun 440. maddesinde yazılı dört halden hiç birine de uymadığından İİK'nun 366. ve HUMK'nun 442. maddeleri uyarınca REDDİNE, takdiren 248,00 TL para cezasının karar düzeltme isteyenden alınmasına, harç alınmasına mahal olmadığına, 27.10.2015 tarihinde oybirliğiyle karar verildi.
