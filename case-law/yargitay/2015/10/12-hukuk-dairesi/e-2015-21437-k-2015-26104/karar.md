@@ -1,0 +1,12 @@
+12. Hukuk Dairesi 2015/21437 E. , 2015/26104 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki şikayetçi tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ..... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+İhale alıcısı olan şikayetçi icra mahkemesine başvurusunda, satışı yapılan araç için hesap edilen %18 KDV'yi ödediğini, KDV oranının %1 olması gerektiği yönündeki taleplerinin icra müdürlüğünce reddedildiğini iddia ederek bu kararın iptalini talep ettiği, mahkemece yasal 7 günlük sürede yapılmadığı gerekçesiyle şikayetin reddine karar verildiği görülmüştür.
+İcra memurunun işleminin yasaya veya olaya uygun bulunmaması nedeniyle icra mahkemesine başvurularak şikayet yolu ile kaldırılmasının istenmesi, İİK'nun 16/1. maddesi gereğince şikayete konu işlemin öğrenildiği günden itibaren kural olarak 7 günlük süreye tâbidir. Bu kuralın iki önemli istisnası vardır:
+1-İİK'nun 16/2. maddesi gereğince bir hakkın yerine getirilmemesinden veya sebepsiz sürüncemede bırakılmasından dolayı her zaman şikayet yoluna başvurulabilir. Bu hükmün amacı, ilgilileri icra memurunun bir hakkı yerine getirmekten kaçınmasına karşı korumaktır.
+2-Kamu düzenine aykırı olan işlemlere karşı da süresiz şikayet yoluna gidilebilir. Anılan ilke doktrinde benimsenmiş ve Yargıtay uygulamalarında da kabul edilmiştir.
+Somut olayda, şikayetin konusu, alınacak KDV oranı ile ilgili olup bir hakkın yerine getirilmemesine ilişkin olduğundan İİK'nun 16/2. maddesi uyarınca şikayet süreye tâbi değildir. Kaldı ki alıcının takip dosyasında 05.06.2014 tarihli başvurusu bulunsa da, söz konusu başvuruda, şikayet konusu işleme dair bir açıklamanın mevcut olmadığı, dolayısı ile yapılmış bu başvuru neticesi alıcının, şikayet konusu 15.05.2014 tarihli işlemi öğrendiğinin kabulü de mümkün değildir.
+O halde mahkemece, gerektiğinde bilirkişi incelemesi de yaptırılmak suretiyle şikayetin esasının incelenerek, oluşacak sonuca göre karar verilmesi gerekirken, istemin süre aşımı nedeniyle reddi isabetsizdir.
+SONUÇ : Şikayetçinin temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366. ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 27/10/2015 gününde oybirliğiyle karar verildi.
