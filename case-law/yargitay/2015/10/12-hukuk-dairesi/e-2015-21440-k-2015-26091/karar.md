@@ -1,0 +1,10 @@
+12. Hukuk Dairesi 2015/21440 E. , 2015/26091 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki alacaklı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi .... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Sair temyiz itirazları yerinde değil ise de;
+“Konut Finansman Kredileri ve Tüketici Kredi Sözleşmesi” kapsamında alınan limit ipoteğine dayalı olarak ipoteğin paraya çevrilmesi yolu ile ilamlı takibe geçilip, borçluya İİK.nun 150/ı. maddesi kapsamında icra emri gönderilmiş, borçlu icra mahkemesine başvurarak takibin iptalini istemiştir.
+Alacak, tüketici kredisi niteliğinde olan konut kredisi alacağı olsa da, bu durum alacaklının borçlu aleyhine takip yapmasına engel değildir. Ancak tüketici kredisi niteliğinde olan konut kredisi alacağına ilişkin ipotek akit tablosu, kesin borç ikrarı içermediğinden, borçlu aleyhine ancak ipoteğin paraya çevrilmesi yoluyla ilamsız takip yapılabilir ve dolayısıyla borçluya örnek 9 ödeme emri gönderilmesi gerekir.
+Bu durumda mahkemece, icra emrinin iptaline karar verilmesi ile yetinilmesi gerekirken, yazılı şekilde takibin iptaline hükmedilmesi isabetsiz olup, kararın belirtilen nedenlerle bozulması gerekir ise de, anılan yanlışlığın giderilmesi yeniden yargılama yapılmasını zorunlu kılmadığından kararın düzeltilerek onanması gerekmiştir.
+SONUÇ : Alacaklının temyiz itirazlarının kısmen kabulü ile .....İcra Hukuk Mahkemesi’nin 28.11.2014 tarih ve 2014/934E.-2014/986K. sayılı kararının hüküm bölümünün ikinci paragrafında yer alan; “takibin iptaline” sözcüğünün karar metninden çıkarılarak yerine; “icra emrinin iptaline” sözcüğünün yazılmasına, kararın düzeltilmiş bu şekliyle İİK'nun 366. ve HUMK’nun 438. maddeleri uyarınca (ONANMASINA), mahkeme kararı düzeltilerek onandığından harç alınmasına yer olmadığına, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 27.10.2015 gününde oybirliğiyle karar verildi.
