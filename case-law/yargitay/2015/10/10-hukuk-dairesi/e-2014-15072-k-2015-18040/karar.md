@@ -1,0 +1,11 @@
+10. Hukuk Dairesi 2014/15072 E. , 2015/18040 K.
+
+"İçtihat Metni"Mahkemesi : İş Mahkemesi
+Dava, rücuan tazminat istemine ilişkindir.
+Mahkemece, ilamında belirtildiği şekilde davanın kabulüne karar verilmiştir.
+Hükmün, davacı Kurum vekili ve davalının vasisi tarafından temyiz edilmesi üzerine, temyiz isteklerinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+1- 6100 sayılı Hukuk Muhakemesi Kanununun Geçici 3. maddesinin (1). fıkra hükmü; “Bölge adliye mahkemelerinin, 26.09.2004 tarihli ve 5235 sayılı Adli Yargı İlk Derece Mahkemeleri ile Bölge Adliye Mahkemelerinin Kuruluş, Görev ve Yetkileri Hakkında Kanunun Geçici 2 nci maddesi uyarınca Resmî Gazete’de ilan edilecek göreve başlama tarihine kadar, 1086 sayılı Kanunun temyize ilişkin yürürlükteki hükümlerinin uygulanmasına devam olunur.” şeklindedir.
+1086 sayılı HUMK’nın 434. maddesi gereğince, temyiz isteği, dilekçenin temyiz defterine kaydettirildiği tarihte yapılmış sayılır ve temyiz dilekçesi verilirken gerekli harç ve giderlerin tamamı ödenir. Temyiz harç ve giderlerinin ödenmemiş veya eksik ödenmiş olduğunun sonradan anlaşılması durumunda, karar veren hakim tarafından yedi günlük kesin süre tanınarak, bu süre içerisinde ödenmesi veya eksikliğin tamamlanması, aksi halde temyizden vazgeçmiş sayılacağı temyiz edene yöntemince ve yazılı olarak bildirilir. Ancak, temyiz harcının mahkeme kalemince hesaplanıp temyiz edenden istendiği halde süresinde ödenmediği belgelendirilmiş ise temyiz isteğinin reddi gerekir.
+Temyiz harç ve giderlerinin ödenmesi için çıkarılan muhtıra 21.05.2014 tarihinde davalının vasisine tebliğ edilmiş olup, yasada belirtilen yedi günlük süre içerisinde temyiz harç ve giderleri ödenmediğinden, davalının vasisinin temyiz dilekçesinin REDDİNE;
+2- Davacı Kurum vekilinin temyiz itirazlarının incelenmesine gelince;
+Dosyadaki yazılara, hükmün Dairemizce de benimsenmiş bulunan yasal ve hukuksal gerekçeleriyle dayanağı maddî delillere ve özellikle bu delillerin takdirinde bir isabetsizlik görülmemesine göre, yerinde bulunmayan bütün temyiz itirazlarının reddiyle usul ve kanuna uygun olan hükmün ONANMASINA, 28.10.2015 gününde oybirliğiyle karar verildi.
