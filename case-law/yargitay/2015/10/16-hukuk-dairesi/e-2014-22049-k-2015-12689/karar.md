@@ -1,0 +1,9 @@
+16. Hukuk Dairesi 2014/22049 E. , 2015/12689 K.
+
+"İçtihat Metni"MAHKEMESİ : İSTANBUL ANADOLU 1. KADASTRO MAHKEMESİ
+TARİHİ : 13/06/2013
+NUMARASI : 2010/2230-2013/243
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kullanım kadastrosu sırasında İ. Mahallesi çalışma alanında bulunan temyize konu 2481 ada 10 parsel sayılı 228.29 metrekare yüzölçümündeki taşınmaz, kadastro tutanağının beyanlar hanesine, 6831 sayılı Yasa'nın 2/B maddesi uyarınca orman sınırları dışına çıkarıldığı ve 1995 tarihinden itibaren davalı F.. B..'in fiili kullanımında bulunduğu, 2481 ada 11 parsel sayılı 160.91 metrekare yüzölçümündeki taşınmaz, kadastro tutanağının beyanlar hanesine, 6831 sayılı Yasa'nın 2/B maddesi uyarınca orman sınırları dışına çıkarıldığı ve 1996 tarihinden itibaren davacı İ.. Ş..'nın fiili kullanımında bulunduğu şerhi yazılarak bahçe vasfıyla Hazine adına tespit edilmiştir. Davacı İ.. Ş.., fiili kullanımındaki taşınmazın yüzölçümünün eksik yazıldığı iddiasına dayanarak dava açmıştır. Mahkemece yapılan yargılama sonunda davanın kısmen kabulüne, temyize konu çekişmeli 2481 ada 10 parsel sayılı taşınmazın 03.01.2013 tarihli bilirkişi raporunda (A 42) harfi ile gösterilen 78.40 metrekarelik kısmın ifrazı ile 2481 ada 11 parsel sayılı taşınmaza birleştirilmesine karar verilmiş; hüküm, davalı F.. B.. vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı bakiye temyiz karar harcının temyiz edenden alınmasına, 27.10.2015 gününde oybirliği ile karar verildi.
