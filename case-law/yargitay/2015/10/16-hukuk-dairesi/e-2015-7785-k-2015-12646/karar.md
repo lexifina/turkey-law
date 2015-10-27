@@ -1,0 +1,10 @@
+16. Hukuk Dairesi 2015/7785 E. , 2015/12646 K.
+
+"İçtihat Metni"MAHKEMESİ : KARADENİZ EREĞLİ KADASTRO MAHKEMESİ
+TARİHİ : 11/06/2014
+NUMARASI : 2012/3-2014/144
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca duruşmalı olarak incelenmesi istenilmekle; Duruşma için belli edilen gün ve saatte taraflardan gelen olmadığı görülerek evrak üzerinde inceleme yapılmasına karar verildi. İnceleme raporu ve dosyadaki belgeler okundu. GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında O. Köyü çalışma alanında bulunan 153 ada 4 parsel sayılı 2.077,26 metrekare yüzölçümündeki taşınmaz satın alma ve kazandırıcı zamanaşımı zilyetliği nedeniyle davalı H.. Ç.. adına tespit edilmiştir. Davacı N.. K.. taşınmazın Nazım ve Recep tarafından D.San. Ham Madde A.Ş'ye devredildiği, 1995'te şirketin tasfiye edilmesi nedeniyle zilyetliğin tekrar kendilerine devir ve teslim edildiği iddiasına dayanarak dava açmıştır. Mahkemece yapılan yargılama sonunda 3402 sayılı Kadastro Kanunu'nun 28. maddesi gereğince davanın açılmamış sayılmasına taşınmazın tespit gibi tesciline karar verilmiş; kararın temyiz üzerine Yargıtay bozma ilamında özetle; "davacının dava dilekçesi içeriği ve davacının istemi, belgelere, tanık beyanlarına ve tüm yasal delillere, ilgili yasa maddelerine dayandığı nazara alındığında dava sebep ve delillerini bildirdiğinin kabulü gerektiğinden bildirilen deliller toplanarak ve değerlendirilerek esastan karar verilmesi" gereğine değinilmiştir. Mahkemece bozma ilamına uyularak yapılan yargılama sonunda davanın reddine, çekişmeli 153 ada 4 parsel sayılı taşınmazın tespit gibi tapuya tesciline karar verilmiş; hüküm, davacı N.. K.. mirasçısı Y.. K.. vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı bakiye temyiz karar harcının temyiz edenden alınmasına,
+27.10.2015 gününde oybirliği ile karar verildi.
