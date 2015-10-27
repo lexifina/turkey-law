@@ -1,0 +1,10 @@
+12. Hukuk Dairesi 2015/13209 E. , 2015/26027 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki alacaklı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi .... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+Alacaklı tarafından kambiyo senetlerine mahsus haciz yoluyla başlatılan icra takibinde borçlu vekili yasal süresinde icra mahkemesine başvurarak takip dayanağı senedin 23.08.2014 tarihli taşeron sözleşmesinin teminatı olarak düzenlendiğini, ayrıca lehtar ....'ın verdiği protokolde borcun bulunmadığının belirtildiğini, senedin kambiyo vasfına haiz olmadığını belirterek takibin iptalini istemiş, mahkemece davanın kabulü ile takibin iptaline karar verilmiştir.
+6102 Sayılı TTK.nun 778. maddesi göndermesiyle bonolar hakkında da uygulanması gereken aynı kanunun 687. maddesine göre; "...kendisine başvurulan kişi, düzenleyen veya önceki hamillerden biriyle kendi arasında doğrudan doğruya var olan ilişkilere dayanan def'ileri başvuran hamile karşı ileri süremez; meğerki, hamil, poliçeyi iktisap ederken bile bile borçlunun zararına hareket etmiş olsun."
+Somut olayda, takip alacaklısı senette ciranta olup, keşideci hakkında takip yapmıştır. Taşeron sözleşmesinin tarafları keşideci ve lehtardır. Protokol de lehtar tarafından keşideciye karşı verilmiştir. Yukarıdaki yasa hükmü gözetildiğinde alacaklı cirantanın taraf olmadığı sözleşme, alacaklıyı bağlamaz.
+O halde mahkemece istemin reddi gerekirken kabulü ile takibin iptaline karar verilmesi isabetsizdir.
+SONUÇ : Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 27.10.2015 gününde oybirliğiyle karar verildi.
