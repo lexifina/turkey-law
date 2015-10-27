@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2014/22017 E. , 2015/12688 K.
+
+"İçtihat Metni"MAHKEMESİ : KADASTRO MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında ...Köyü çalışma alanında bulunan 172 ada 3, 4, 76 ve 84 parsel sayılı 441.72, 304.17, 59.62 ve 20.91 metrekare yüzölçümündeki taşınmazlar Asliye Hukuk Mahkemesinde dava konusu olduğundan söz edilerek malik hanesi açık bırakılmak suretiyle tespit edilmiştir. Davacı ....., tarafından Asliye Hukuk Mahkemesinde açılan tescil davası davaya konu parseller hakkında tutanak düzenlenmiş olması nedeniyle Kadastro Mahkemesine aktarılmıştır. Kadastro Mahkemesinde çekişmeli parsel tutanakları ile aktarılan dava dosyası birleştirilerek yapılan yargılama sonunda davanın kabulüne, çekişmeli 172 ada 3, 4, 76 ve 84 parsel sayılı taşınmazların davacı .... adına tesciline karar verilmiş; hüküm, davalı Hazine temsilcisi ve davalı .... vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, Hazine ve .... harçtan muaf olduğundan harç alınmasına yer olmadığına, 27.10.2015 gününde oybirliği ile karar verildi.
