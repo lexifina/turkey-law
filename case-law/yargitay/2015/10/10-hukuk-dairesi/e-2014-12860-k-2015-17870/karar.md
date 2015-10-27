@@ -1,0 +1,7 @@
+10. Hukuk Dairesi 2014/12860 E. , 2015/17870 K.
+
+"İçtihat Metni"Y A R G I T A Y İ L A M I
+
+... aralarındaki dava hakkında ... Asliye Hukuk (İş) Mahkemesinden verilen 01.11.2013 günlü ve 2011/558-2013/281 sayılı hükmün, davacı Kurum ve .... avukatları tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Dosya kapsamına göre, davalı ... tarafından avukat ...'e vekaletname verilmiş olup, dosyada azil, istifa, ölüm, vekillerin iflası veya medeni hakları kullanma ehliyetini kaybettiğine ilişkin bilgi ve belgenin bulunmamasına rağmen, anılan avukat yerine gıyabi hükmün doğrudan doğruya davalı asile tebliğ edildiği anlaşılmaktadır.
+Hal böyle olunca; 7201 sayılı Tebligat Kanunu'nun 11. maddesinde, vekil ile takip edilen dava ve işlerde tebligatın vekile yapılacağı gözetilerek, davalı avukatının vekalet görevinin sona erip ermediği, sona ermişse ne zaman sona erdiği ve nedeni, davalı asil, baro ve ilgili yerlerden araştırılıp, dayanak belgeleri celp edilip dosyaya eklenerek, vekalet görevi sona ermişse dosyanın aynen gönderilmesi; sona ermemişse davalı avukatlarına, yöntemince, gerekirse güncel adresi baro aracılığıyla araştırılarak, gıyabi hüküm tebliğ edilip, temyiz süresi geçtikten ve gerektiğinde 6100 sayılı Hukuk Muhakemeleri Kanunu'nun geçici 3. maddesi uyarınca 1086 sayılı Hukuk Usûlü Muhakemeleri Kanunu'nun 432. maddesindeki prosedür işletildikten sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, 27.10.2015 gününde oybirliğiyle karar verildi.
