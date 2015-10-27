@@ -1,0 +1,8 @@
+10. Hukuk Dairesi 2015/19357 E. , 2015/17983 K.
+
+"İçtihat Metni"
+
+S.. K.. B... adına Av. N.. Ş.. ile P.. B.. adına Av. Ş... D...aralarındaki dava hakkında Çüngüş Asliye Hukuk Hakimliğinden (İş) Mahkemesi sıfatıyla verilen 08.07.2015 günlü ve 2015/4-2015/127 sayılı hükmün, temyizen incelenmesi davalı avukatı tarafından istenilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+1-)Hükmün tefhiminin, 01.10.2011 tarihinde yürürlüğe giren 6100 sayılı Hukuk Usulü Muhakemeleri Kanunu'nun Geçici 3'üncü maddesi uyarınca 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu'nun 489'uncu maddesinin yollamada bulunduğu, aynı Kanunun 388'inci maddesindeki unsurları içerir biçimde yapılmadığı gibi gerekçeli kararın da tebliğ edilmediği anlaşıldığından, Anayasa Mahkemesi'nin 2012/1034 bireysel başvuru numaralı talep konusunda verdiği, 10 Mayıs 2014 tarihli ve 28996 sayılı Resmi Gazete'de yayımlanan 20.03.2014 tarihli kararında yer alan “...başvurucuya ilk derece mahkemesi kararının gerekçesini bilerek ve bu gerekçeye karşı iddialarını sunacak şekilde temyiz başvurusu yapma imkânı verilmesinde hukuki yarar bulunduğu...” şeklindeki gerekçe de dikkate alınmak suretiyle;
+Gerekçeli kararın; davacı vekiline yöntemince tebliğ edilerek, temyiz süresi geçtikten ve gerektiğinde Hukuk Usulü Muhakemeleri Kanunu'nun 432'inci maddesindeki prosedür işletildikten;
+2-)Davalı avukatı temyiz dilekçesinde duruşma yapılmasını istemiş olup, gider avansı alındığı halde duruşma için gerekli posta pulları dosya içerisinden çıkmamıştır. Hal böyle olunca davalı avukatının yatırdığı gider avansı kullanılarak duruşma yapılması için gerekli posta pulları temin edildikten sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, 27.10.2015 gününde oybirliğiyle karar verildi.
