@@ -1,0 +1,15 @@
+6. Ceza Dairesi 2015/367 E. , 2015/44470 K.
+
+"İçtihat Metni"MAHKEMESİ : Ağır Ceza Mahkemesi
+SUÇ : Yağma
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya görüşüldü:
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve Hakimler Kurulu'nun takdirine göre; suçun sanıklar tarafından işlendiğini kabulde usul ve yasaya aykırılık bulunmadığı anlaşıldığından, diğer temyiz itirazları yerinde görülmemiştir.
+
+Ancak;
+
+1-Sanıkların tekerrüre esas sabıkası nedeniyle TCK'nın 58/6. maddesi gereğince cezalarının mükerrirlere özgü infaz rejimine göre çektirilmesine karar verilirken aynı Yasanın 58/7. maddesi gereğince kararda, infazlarından sonra denetimli serbestlik tedbirinin uygulanacağının belirtilmemesi,
+
+2-5275 sayılı Ceza ve Güvenlik Tedbirlerinin İnfazı Hakkındaki Kanunun 108/2.maddesi uyarınca, tekerrür nedeniyle koşullu salıverme süresine eklenecek miktarın, tekerrüre esas alınan cezanın en ağırından fazla olamayacağının anlaşılması karşısında; 5237 sayılı TCK.nun 58/7.maddesinin uygulanma koşullarının değerlendirilebilmesi ve infazda duraksamaya neden olmaması için, sanıklar ... ve ... tekerrüre esas alınan önceki mahkumiyet hükmünün birden fazla suçtan ibaret olup birden fazla cezayı içermesi nedeniyle, en ağır cezayı hükümlülüğün denetim olanağı verecek biçimde karar yerinde gösterilmemesi,
+
+Bozmayı gerektirmiş, sanık ... ve savunmanı ile sanıklar ... savunmanlarının temyiz itirazı bu bakımdan yerinde görülmüş olduğundan, hükmün açıklanan nedenlerle isteme aykırı olarak BOZULMASINA, bozma nedenleri yeniden yargılama yapılmasını gerektirmediğinden, 5320 sayılı Yasanın 8/1. maddesi yollamasıyla 1412 sayılı CMUK’nın 322. maddesinin verdiği yetkiye dayanılarak, sanık ... hakkındaki hükmün tekerrür uygulamasına ilişkin bölümünün sonuna “TCK'nın 58/6-7 maddesi gereğince cezasının infazından sonra denetimli serbestlik tedbirinin uygulanmasına” ibaresi yazılarak, sanıklar ... ve ... hakkındaki hükümden ise “tekerrür” ile ilgili bölümler çıkartılarak yerlerine "Sanık...'in adli sicil kaydında yer alan, ... Asliye Ceza Mahkemesinin 22/01/2010 tarih, 2009/466 Esas ve 2010/44 Karar sayılı kararına konu hırsızlık suçundan verilen 1 yıl 8 ay hapis cezası hükmü esas alınarak, 5237 sayılı TCK 58/6-7.maddesi uyarınca hükmolunan cezanın mükerirlere özgü infaz rejimine göre çektirilmesine ve cezanın infazından sonra denetimli serbestlik tedbiri uygulanmasına” ve "Sanık ....'ın adli sicil kaydında yer alan, ....Asliye Ceza Mahkemesinin tarih, 2010/625 Esas ve 2011/658 sayılı kararına konu hakaret suçundan verilen 1 yıl 3 ay hapis cezası hükmü esas alınarak, 5237 sayılı TCK 58/6-7.maddesi uyarınca hükmolunan cezanın mükerirlere özgü infaz rejimine göre çektirilmesine ve cezanın infazından sonra denetimli serbestlik tedbiri uygulanmasına” cümlelerinin yazılması suretiyle, diğer yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 27.10.2015 tarihinde oybirliğiyle karar verildi.
