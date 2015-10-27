@@ -1,0 +1,10 @@
+12. Hukuk Dairesi 2015/22294 E. , 2015/26124 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki alacaklı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi .... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Alacaklı tarafından borçlulara örnek 6 nolu icra emri tebliğ edildiği, borçluların icra mahkemesine başvurusunda mükerrer takip olduğunu ileri sürerek takibin iptalini istediği, mahkemece, mükerrer takip yapıldığı gerekçesi ile davanın kabulüne karar verildiği anlaşılmıştır.
+Somut olayda alacaklı tarafından önce 07.05.2013 tarihinde .... İcra Müdürlüğü'nün 2013/6917 Esas sayılı dosyasında, ipotek belgesine dayanılarak borçlu .... hakkında ipoteğin paraya çevrilmesi yolu ile icra takibine başlanıldığı ve borçlu ....'ya örnek 9 nolu ödeme emri tebliğ edildiği, borçlunun itirazı üzerine takibin durduğu, daha sonra aynı alacaklı tarafından borçlular .... ve ... aleyhine 03.10.2013 tarihinde, .... İcra Müdürlüğü'nün 2013/15629 Esas sayılı dosyası ile aynı ipotek belgesine dayalı olarak ipoteğin paraya çevrilmesi yolu ile ilamlı icra takibi başlatıldığı görülmüştür.
+İlk takipten açıkça feragat edilmediği sürece aynı ipotek belgesine dayalı olarak yeni bir takip yapılamaz. Somut olayda ipoteğin paraya çevrilmesi yolu ile ilamsız icra takibinin borçlusu sadece .... olup, mükerrerlik yalnızca bu borçlu açısından sonuç doğuracaktır.
+O halde, mahkemece borçlu .... yönünden .... İcra Müdürlüğü'nün 2013/15629 Esas sayılı dosyası yönünden mükerrerlik itirazının kabulüne karar verilmesi gerekirken yazılı gerekçe ile istemin tümden kabulü yönünde hüküm tesisi isabetsizdir.
+SONUÇ : Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366. ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 27/10/2015 gününde oybirliğiyle karar verildi.
