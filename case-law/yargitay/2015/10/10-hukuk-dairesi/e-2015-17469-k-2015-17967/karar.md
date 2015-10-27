@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2015/17469 E. , 2015/17967 K.
+
+"İçtihat Metni"Mahkemesi : Asliye Hukuk(İş) Mahkemesi
+Rucüan tazminat davasının yapılan yargılaması sonunda; ilamda yazılı nedenlerle asıl davanın kabulüne, birleşen davanın kısmen kabulüne ilişkin hükmün süresi içinde duruşmalı olarak temyizen incelenmesi, davacı avukatınca istenilmesi üzerine, dosya incelenerek, işin duruşmaya tabi olduğu anlaşılmış ve duruşma için 27.10.2015 Salı günü tayin edilerek taraflara çağrı kağıdı gönderilmiştir. Duruşma günü davacı adına Av. ... geldi. Davalılar adlarına gelen olmadı. Duruşmaya başlanarak, hazır bulunan avukatın sözlü açıklamaları dinlendikten sonra duruşmaya son verilerek aynı gün Tetkik Hakimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+Dosyadaki yazılara, hükmün Dairemizce de benimsenmiş bulunan yasal ve hukuksal gerekçeleriyle dayanağı maddî delillere ve özellikle bu delillerin takdirinde bir isabetsizlik görülmemesine göre, yerinde bulunmayan bütün temyiz itirazlarının reddiyle usul ve kanuna uygun olan hükmün ONANMASINA, 27.10.2015 gününde oybirliğiyle karar verildi.
