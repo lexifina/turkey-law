@@ -1,0 +1,15 @@
+{
+  "court": "Yargıtay",
+  "chamber": "10. Hukuk Dairesi",
+  "chamber_as_listed": "10. Hukuk Dairesi",
+  "esas_no": "2015/17683",
+  "karar_no": "2015/17969",
+  "decision_date": "2015-10-27",
+  "source_system": "Yargıtay Karar Arama",
+  "source_url": "https://karararama.yargitay.gov.tr/getDokuman?id=168799700",
+  "source_id": "168799700",
+  "source_sha256": "200648969a4c2a9cc62a2f212faace76326c4665eb880b5583216f7a0c855221",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row yargitay:168799700)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published by the Yargıtay (names replaced by \"...\")"
+}
