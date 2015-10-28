@@ -1,0 +1,14 @@
+18. Ceza Dairesi 2015/4500 E. , 2015/9442 K.
+
+"İçtihat Metni"Tebliğname No : 4 - 2013/110652
+MAHKEMESİ : Nevşehir(Kapatılan) 2. Sulh Ceza Mahkemesi
+TARİHİ : 12/02/2013
+NUMARASI : 2012/517 (E) ve 2013/145 (K)
+SUÇ : Hakaret
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar belgeler ve gerekçe içeriğine göre yapılan incelemede başkaca nedenler yerinde görülmemiştir.
+Ancak;
+Sanığın üzerine atılı kamu görevlisine hakaret suçunun takibinin TCK'nın 131/1. maddesi uyarınca şikayete bağlı olmadığı gözetilmeden, şikayetten vazgeçme sebebiyle düşme kararı verilmesi,
+Kanuna aykırı ve O Yer Cumhuriyet Savcısının temyiz nedenleri ile tebliğnamedeki düşünce yerinde görüldüğünden HÜKMÜN BOZULMASINA, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın esas/hüküm mahkemesine gönderilmesine, 28/10/2015 tarihinde oy birliğiyle karar verildi.
