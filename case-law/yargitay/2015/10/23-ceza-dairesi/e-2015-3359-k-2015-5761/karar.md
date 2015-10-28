@@ -1,0 +1,9 @@
+23. Ceza Dairesi 2015/3359 E. , 2015/5761 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hizmet nedeniyle güveni kötüye kullanma
+HÜKÜM : Beraat
+
+Dosya incelenerek gereği düşünüldü:
+Katılanın, yeğeni olan sanığa kamulaştırmaya konu taşınmazlarının kamulaştırma işlemlerini takip etmek ve kamulaştırma bedellerini almak amacıyla ... Noterliğinde düzenleme şeklinde vekaletname verdiği, sanığın ise aldığı kamulaştırma bedellerini katılana iade etmeyip, hizmet nedeniyle güveni kötüye kullanma suçunu işlediği iddia olunan somut olayda; sanığın baştan itibaren katılanın İstanbul'da bir ev alırken kendisinden borç para aldığını, bu borç para karşılığı olarak da kamulaştırma bedelini sanığın alması amacıyla vekaletname verdiğini, kendisinin de buna istinaden katılanın rızasıyla kamulaştırma bedelini aldığını savunması, tanık olarak beyanına başvurulan ...'ün sanığın beyanını doğrular şekilde katılanın sanığa borcu olduğunu beyan ettiği, yine tanık olarak beyanda bulunan, sanık ve katılanın yeğeni olan ...'ün de katılanın babasından geriye kalan tarlalar ve annesinden kalan tarlaların kamulaştırma bedeline karşılık sanığa vekaletname verdiğini ve borcunu buradan almasını istediğini, duyduğunu beyan etmesi karşısında sanığın kendi alacağına karşılık katılanla anlaşma yoluna gittiği ve bu anlaşma uyarınca kamulaştırma bedelini aldığı, bu suretle suç işleme kastı ile hareket etmediği anlaşıldığından kasıt yokluğundan hizmet nedeniyle güveni kötüye kullanma suçundan verilen beraat kararında bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, katılanın yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA, 28/10/2015 tarihinde oybirliği ile karar verildi.
