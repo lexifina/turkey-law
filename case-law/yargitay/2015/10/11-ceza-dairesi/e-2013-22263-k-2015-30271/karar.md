@@ -1,0 +1,12 @@
+11. Ceza Dairesi 2013/22263 E. , 2015/30271 K.
+
+"İçtihat Metni"Tebliğname No : 11 - 2012/212151
+MAHKEMESİ : Bakırköy 8. Asliye Ceza Mahkemesi
+TARİHİ : 09/04/2012
+NUMARASI : 2011/585 (E) ve 2012/268 (K)
+SUÇ : Resmi belgede sahtecilik
+
+Yapılan duruşmaya toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma ve kovuşturma neticelerine uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre sanığın yerinde görülmeyen sair temyiz itirazlarının reddine; ancak:
+Sanık hakkında, hükmün açıklanmasının geri bırakılmasına yer olmadığına karar verilirken, 5271 sayılı CMK'nun 231. maddesinde sayılan nesnel (objektif) ve öznel koşulların değerlendirilip buna ilişkin gerekçelerin gösterilmesi gerektiği, sanığın sabıkasız
+olduğu ve hükmün açıklanmasının geri bırakılmasına karar verilmesi için aranan 5271 sayılı CMK'nun 231/6-a maddesinde gösterilen "kasıtlı suçtan mahkum olmama" nesnel (objektif) koşuluna aykırılık olmadığı, aynı Yasanın 231/6-c maddesinde gösterilen ve hükmün açıklanmasının geri bırakılmasına ilişkin nesnel (objektif) koşullardan bir diğeri olan suçun işlenmesi ile mağdurun veya kamunun uğradığı zararın aynen iade, suçtan önceki hale getirme veya tazmin suretiyle tamamen giderilmesinde esas alınacak zararın, kanaat verici basit bir araştırmayla belirlenecek maddi zarar olduğu, manevi zararın bu kapsama dahil edilmemesi gerektiği, somut olayda sanığa yüklenen suçtan dolayı herhangi bir somut zarar doğmadığı gözetilerek, sanık hakkında 5271 sayılı CMK'nun 231. maddesinin 6. fıkrasının (b) bendinde belirtilen, "sanığın kişilik özellikleri ile duruşmadaki tutum ve davranışları göz önünde bulundurularak yeniden suç işlemeyeceği hususunda kanaate varılması" öznel (sübjektif) koşulunun oluşup oluşmadığı değerlendirilerek sonucuna göre sanığın hukuki durumunun belirlenmesi gerekirken, suçunu ikrar edip, dosya safahatında herhangi bir olumsuzluğu tespit edilemeyen, fiilden sonraki ve yargılama aşamasındaki davranışları nedeniyle hakkında takdiri indirim yapılan sanık hakkında "...koşulları oluşmadığından " biçimindeki yasal, yeterli olmayan, çelişkili gerekçe ile TCK.nun 51. maddesi uyarınca ertelemeye ve hükmün açıklanmasının geri bırakılmasına yer olmadığına karar verilmesi,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı, 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 28.10.2015 gününde oybirliğiyle karar verildi.
