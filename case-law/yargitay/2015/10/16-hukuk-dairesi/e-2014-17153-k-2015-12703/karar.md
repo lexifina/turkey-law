@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2014/17153 E. , 2015/12703 K.
+
+"İçtihat Metni"MAHKEMESİ : KADASTRO MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi süresinde duruşmalı olarak istenmiştir. Yargıtay duruşması için gerekli tebligat giderlerinin ödenmemesi nedeniyle duruşma isteminin reddine, incelemenin evrak üzerinde yapılmasına karar verildi. İnceleme raporu ve dosyadaki belgeler okundu. GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında, ...Köyü çalışma alanında bulunan 2900 parsel sayılı 4.725,42 metrekare yüzölçümündeki taşınmaz kazandırıcı zamanaşımı zilyetliği nedeniyle davalı .... adına tespit edilmiştir. Davacı Hazine çekişme konusu taşınmazın devletin hüküm ve tasarrufu altındaki yerlerden olduğu iddiası ile dava açmıştır. Mahkemece yapılan yargılama sonunda davanın kısmen kabulüne, çekişme konusu 2900 parsel sayılı taşınmazın 20.05.2014 tarihli fen bilirkişisi raporunda (B) harfi ile gösterilen 3.285,82 metrekare yüzölçümündeki bölümünün ham toprak vasfı ile Hazine adına, kalan bölümünün tespit gibi davalı .... adına tapuya tesciline karar verilmiş; hüküm, davacı Hazine temsilcisi ve davalı vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, 28.10.2015 gününde oybirliği ile karar verildi.
