@@ -1,0 +1,9 @@
+10. Hukuk Dairesi 2014/24932 E. , 2015/18027 K.
+
+"İçtihat Metni"Mahkemesi :İş Mahkemesi
+Dava, davacının davalı işveren yanındaki çalışmaları kapsamında itibari hizmet süresinin tespiti istemine ilişkindir.
+Mahkemece, ilâmında belirtildiği şekilde davanın kabulüne karar verilmiştir.
+Hükmün, davalılar vekilleri tarafından temyiz edilmesi üzerine, temyiz isteklerinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+Davanın yasal dayanağı 506 sayılı Kanunun ek 5’inci maddesinin II numaralı bendi olup, Yargıtay İçtihatları Birleştirme Büyük Genel Kurulu'nun 16.05.2000 tarihinde Resmi Gazete'de yayımlanan 18.02.2000 gün ve 1997/1 Esas - 2000/1 Karar sayılı kararında, anılan Kanunun Ek 5'inci maddesinde öngörülen itibari hizmet süresinin, salt sigortalılık süresine eklenmesi gerekeceği, ayrıca bu sürenin fiili prim ödeme gün sayısına eklenmesinin söz konusu olamayacağı açıklanmıştır. İnceleme konusu davada; anılan Yargıtay İçtihadı Birleştirme Kararı göz ardı edilerek, davacının yararlanması gereken itibari hizmet sürelerinin, sigortalılık süresine eklenmesi gereğinin hükümde belirtilmemiş olması, usul ve yasaya aykırı olup, bozma nedenidir.
+Ne var ki, bu yanlışlığın giderilmesi yeniden yargılamayı gerektirmediğinden hüküm bozulmamalı, 01.10.2011 tarihinde yürürlüğe giren 6100 sayılı Hukuk Usulü Muhakemeleri Kanunu’nun geçici 3. maddesi yollaması ile 1086 sayılı Hukuk Usulü Muhakemeleri Kanununun 438. maddesi gereğince düzeltilerek onanmalıdır.
+SONUÇ: Hüküm fıkrasının 1 numaralı bendinin sonuna, “bu sürenin sigortalılık süresine eklenmesine” ibaresinin yazılmasına ve hükmün bu şekliyle DÜZELTİLEREK ONANMASINA, aşağıda yazılı temyiz harcının davalılardan ...'den alınmasına, 28.10.2015 günü oybirliğiyle karar verildi.
