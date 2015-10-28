@@ -1,0 +1,9 @@
+3. Ceza Dairesi 2015/28556 E. , 2015/30334 K.
+
+"İçtihat Metni"Tebliğname No : KYB - 2015/298953
+
+Kasten yaralamaya teşebbüs suçundan katılan sanık M.. K..'nın, 5237 sayılı Türk Ceza Kanunu’nun 86/2, 35, 62 ve 52. maddeleri gereğince 1.000,00 Türk lirası adli para cezası ile cezalandırılmasına dair Çanakkale 4. Asliye Ceza Mahkemesinin 10/02/2015 tarihli ve 2014/92 esas, 2015/113 sayılı kararına karşı Adalet Bakanlığı'nın 13.08.2015 tarih ve 2015/16652–53206 sayılı yazısıyla kanun yararına bozma isteminde bulunulduğundan bu işe ait dava dosyası Yargıtay Cumhuriyet Başsavcılığı'nın 07.09.2015 tarih ve 2015/298953 sayılı tebliğnamesi ile Dairemize gönderilmekle incelendi.
+Mezkur ihbarnamede;
+Sanığa isnat olunan suçtan dolayı dosyaya yansıyan herhangi bir maddi zararın olmaması, sabıka kaydının bulunmaması, hakkında hükmün açıklanmasının geri bırakılması hükümlerinin uygulanmasını kabul etmesi ve hükmolunan ceza süresi itibariyle hükmün açıklanmasının geri bırakılmasının olanaklı olması karşısında, 5271 sayılı Ceza Muhakemesi Kanunu'nun 231. maddesi uyarınca, sanık hakkında kurulan hükmün açıklanmasının geri bırakılıp bırakılmayacağı hususunda bir değerlendirme yapılmamasında; isabet görülmediğinden bahisle, 5271 sayılı CMK'nin 309.maddesi gereğince anılan kararın bozulması lüzumunun ihbar olunduğu anlaşıldı.
+Gereği görüşülüp düşünüldü:
+Adalet Bakanlığı'nın kanun yararına bozma isteyen yazısına dayanan tebliğnamede ileri sürülen düşünce yerinde görüldüğünden; Bursa 10. Asliye Ceza Mahkemesinin 01/10/2014 tarihli ve 2014/531 esas, 2014/595 sayılı kararının 5271 sayılı CMK'nin 309/4. maddesi gereğince kanun yararına BOZULMASINA, müteakip işlemlerin mahallinde yerine getirilmesine, dosyanın mahalline gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE; 28.10.2015 gününde oybirliğiyle karar verildi.
