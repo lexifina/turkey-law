@@ -1,0 +1,32 @@
+10. Hukuk Dairesi 2015/20399 E. , 2015/18023 K.
+
+"İçtihat Metni"Mahkemesi : İş Mahkemesi
+Dava, hizmet tespiti istemine ilişkindir.
+Mahkemece, bozmaya uyularak, ilâmında belirtilen gerekçelerle davanın kısmen kabulüne karar verilmiştir.
+Hükmün, davacı asil ve davalılardan Kurum avukatı tarafından temyiz edilmesi üzerine, temyiz isteklerinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+1-Dosyadaki yazılara, kararın bozmaya uygun olmasına, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davalı Kurum vekilinin tüm, davacının aşağıdaki bendin kapsamı dışında kalan sair temyiz itirazlarının reddi gerekir.
+2-Davanın yasal dayanağını teşkil eden 506 sayılı Kanunun 79/10. maddesi hükmüne göre; Kuruma bildirilmeyen hizmetlerin sigortalı hizmet olarak değerlendirilmesine ilişkin davanın, tespiti istenen hizmetin geçtiği yılın sonundan başlayarak 5 yıl içinde açılması gerekir. Kuruma bildirilen dönemle bir bütün teşkil eden önceki bildirimsiz dönem için hak düşürücü süre, çalışmanın sona erdiği yılın sonundan başlayarak hesaplanacak 5 yılın sonudur.
+Diğer taraftan, Anayasamızın 141. maddesinde, yargılamanın aleniyeti ilkesini benimsenmiştir. Bunun anlamı yargılama açık olarak yapılacak ve yargılamanın sonunda verilen karar da açıkça belirtilecektir. Hukuk Usulü Muhakemeleri Kanununun 149. (HMK’nun 28.) maddesinde de bu husus belirtilmiştir.
+Hukuk Usulü Muhakemeleri Kanununun 381. (HMK’nun 294.) maddesi gereğince mahkeme, hazır olan tarafları iddia ve savunmalarını dinledikten sonra yargılamanın sona erdiğini bildirerek kararını tefhim eder. Kararın tefhimi en az aynı Kanunun 388. (HMK’nun 297.) maddesinde belirtilen hüküm sonucunun tutanağa geçirilerek okunması suretiyle olur.
+1086 sayılı Hukuk Usulü Muhakemeleri Kanunu'nun 388/1-3. maddesi ile 6100 sayılı Hukuk Muhakemeleri Kanunu’nun 297/1-c. maddesinde, bir mahkeme hükmünün kapsamının ne şekilde olması gerektiği açıklanmıştır.
+Mülga 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu'nun 388. maddesinde:
+“Karar aşağıdaki hususları kapsar:
+1.Kararı veren mahkeme ile hakim veya hakimlerin ve tutanak katibinin ad ve soyadları ve sicil numaraları, mahkeme çeşitli sıfatlarla görev yapıyorsa kararın hangi sıfatla verildiği,
+2.Tarafların ve davaya katılanların kimlikleri ile varsa kanuni temsilci ve vekillerinin ad ve soyadları ile adresleri,
+3.İki tarafın iddia ve savunmalarının özeti, anlaştıkları ve anlaşamadıkları hususlar, ihtilaflı konular hakkında toplanan deliller, delillerin tartışması ret ve üstün tutma sebepleri, sabit görülen vakıalarda bunlardan çıkarılan sonuç ve hukuki sebep,
+4.Hüküm sonucu ile varsa kanun yolu ve süresi,
+5.Kararın verildiği tarih ve hakim veya hakimlerin ve tutanak katibinin imzaları,
+Hüküm sonucu kısmında, gerekçeye ait herhangi bir söz tekrar edilmeksizin, istek sonuçlarından her biri hakkında verilen hükümle taraflara yüklenen borç ve tanınan hakların, mümkünse sıra numarası altında birer birer, açık, şüphe ve tereddüt uyandırmayacak şekilde gösterilmesi gereklidir.” hükmü yer almaktadır.
+01.10.2011 tarihinde yürürlüğe giren 6100 Sayılı Hukuk Muhakemeleri Kanunu’nun “Hükmün Kapsamı” başlıklı 297. maddesinde ise:
+“(1) Hüküm “Türk Milleti Adına” verilir ve bu ibareden sonra aşağıdaki hususları kapsar:
+a)Hükmü veren mahkeme ile hâkim veya hâkimlerin ve zabıt kâtibinin ad ve soyadları ile sicil numaraları, mahkeme çeşitli sıfatlarla görev yapıyorsa hükmün hangi sıfatla verildiğini,
+b)Tarafların ve davaya katılanların kimlikleri ile Türkiye Cumhuriyeti kimlik numarası, varsa kanuni temsilci ve vekillerinin ad ve soyadları ile adreslerini,
+c)Tarafların iddia ve savunmalarının özetini, anlaştıkları ve anlaşamadıkları hususları, çekişmeli vakıalar hakkında toplanan delilleri, delillerin tartışılması ve değerlendirilmesini, sabit görülen vakıalarla bunlardan çıkarılan sonuç ve hukuki sebepleri,
+ç)Hüküm sonucu, yargılama giderleri ile taraflardan alınan avansın harcanmayan kısmının iadesi, varsa kanun yolları ve süresini,
+d)Hükmün verildiği tarih ve hâkim veya hâkimlerin ve zabıt kâtibinin imzalarını,
+e)Gerekçeli kararın yazıldığı tarihi,
+(2)Hükmün sonuç kısmında, gerekçeye ait herhangi bir söz tekrar edilmeksizin, taleplerden her biri hakkında verilen hükümle, taraflara yüklenen borç
+ve tanınan hakların, sıra numarası altında; açık, şüphe ve tereddüt uyandırmayacak şekilde gösterilmesi gereklidir.” şeklinde düzenleme getirilmiştir.
+Eldeki davada, karar gerekçesinde de kısmen değinildiği şekilde, davacının 28.01.2000 tarihinde başlayan bildirimlerinden önceki döneme ilişkin talebinin, davanın açılma tarihinde 5 yıllık hak düşürücü sürenin geçmesi sebebiyle değerlendirilmeye tabi tutulamayacağı belirgin olup, hüküm fıkrasında bu döneme ilişkin istemin red gerekçesinin “hak düşürücü süre” olduğu belirtilmeden “Fazlaya ilişkin talebin reddine” denilmekle yetinilmesi, usul ve yasaya aykırı olup bozma sebebidir.
+Ne var ki, bu yanlışlığın giderilmesi, yeniden yargılamayı gerektirmediğinden, hüküm bozulmamalı, 01.10.2011 tarihinde yürürlüğe giren 6100 sayılı Hukuk Usulü Muhakemeleri Kanunu’nun geçici 3. maddesi yollaması ile 1086 sayılı Hukuk Usulü Muhakemeleri Kanununun 438. maddesi gereğince düzeltilerek onanmalıdır.
+S O N U Ç : Hüküm fıkrasının 2 nolu bendinde yer alan, “Fazlaya ilişkin talebinin reddine” sözcüklerinden önce gelmek üzere “hak düşürücü nedeniyle” sözcüklerinin yazılmasına ve hükmün bu şekli ile DÜZELTİLEREK ONANMASINA, 28.10.2015 gününde oybirliğiyle karar verildi.
