@@ -1,0 +1,15 @@
+{
+  "court": "Danıştay",
+  "chamber": "12. Daire",
+  "chamber_as_listed": "Danıştay 12. Daire Başkanlığı",
+  "esas_no": "2014/8102",
+  "karar_no": "2015/5658",
+  "decision_date": "2015-10-28",
+  "source_system": "Danıştay Karar Arama",
+  "source_url": "https://karararama.danistay.gov.tr/getDokuman?id=147121200",
+  "source_id": "147121200",
+  "source_sha256": "ccb5aa746de472cc3968144afc9f49cff2f4c99c2e37eb54f566d964293f1cc3",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row danistay:147121200)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published by the Danıştay (names replaced by \"...\")"
+}
