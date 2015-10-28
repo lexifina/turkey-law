@@ -1,0 +1,10 @@
+10. Hukuk Dairesi 2015/10737 E. , 2015/18025 K.
+
+"İçtihat Metni"Mahkemesi : İş Mahkemesi
+Dava, Kurum işleminin iptali ve menfi tespit istemine ilişkindir.
+Mahkemece, bozma ilâmına uyularak, ilâmında belirtilen gerekçelerle davanın kabulüne karar verilmiştir.
+Hükmün, davalı Kurum avukatı tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kâğıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+1-Dosyadaki yazılara, toplanan delillere ve hükmün dayandığı gerektirici sebeplere göre, davalı Kurum vekilinin sair temyiz itirazlarının reddi gerekir.
+2-03.07.2009 tarihli Resmî Gazete'de yayımlanarak yürürlüğe giren 5904 sayılı Kanunun 35’nci maddesi ile 1136 sayılı Avukatlık Kanunu'nun 168’nci maddesine eklenen cümle uyarınca; “...hazırlanan tarifede; genel bütçeye, il özel idareleri, belediye ve köylere ait vergi, resim, harç ve benzeri mali yükümlülükler ve bunların zam ve cezaları ile tarifelere ilişkin davalar ve 6183 sayılı Amme Alacaklarının Tahsil Usûlü Hakkında Kanunun uygulanmasından doğan her türlü davalar için avukatlık ücreti tutarı maktu olarak belirlenir.” hükmü öngörülmüş olduğundan, 6183 sayılı Kanun'dan kaynaklanan işbu davada davacı lehine maktu vekâlet ücretine karar verilmesi gerekirken, nispi vekalet ücretine hükmedilmesi usul ve yasaya aykırı olup, bozma nedenidir.
+Ne var ki, bu yanlışlığın giderilmesi, yeniden yargılamayı gerektirmediğinden, hüküm bozulmamalı, 01.10.2011 tarihinde yürürlüğe giren 6100 sayılı Hukuk Usûlü Muhakemeleri Kanunu’nun geçici 3. maddesi yollaması ile 1086 sayılı Hukuk Usûlü Muhakemeleri Kanunu'nun 436. maddesi gereğince düzeltilerek onanmalıdır.
+S O N U Ç : Hüküm fıkrasının davacı lehine vekalet ücretine ilişkin 8 nolu bendinin silinerek yerine, “Avukatlık Asgari Ücret Tarifesi gereğince belirlenen 1.500,00 TL maktu vekalet ücretinin davalı Kurumdan alınarak davacıya verilmesine,” cümlesinin yazılmasına ve hükmün bu şekli ile DÜZELTİLEREK ONANMASINA, 28.10.2015 gününde oybirliğiyle karar verildi.
