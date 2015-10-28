@@ -1,0 +1,10 @@
+11. Hukuk Dairesi 2015/3627 E. , 2015/11242 K.
+
+"İçtihat Metni"MAHKEMESİ : ESKİŞEHİR ASLİYE TİCARET MAHKEMESİ
+TARİHİ : 25/02/2014
+NUMARASI : 2013/285-2014/61
+
+Taraflar arasındaki davadan dolayı Eskişehir Asliye Ticaret Mahkemesi’nce verilen 25/02/2014 gün ve 2013/285-2014/61 sayılı hükmün Yargıtayca incelenmesi davalı banka vekili ve fer'i müdahil T.. T.. vekili tarafından istenilmekle dosyadaki kağıtlar elektronik ortamda okundu gereği konuşulup düşünüldü:
+Ulusal Yargı Ağı Bilişim Sistemi (UYAP) kullanılarak Yargıtay'a elektronik ortamda gönderilen dosyaların elektronik ortamda incelenebilmesi için dosyadaki tüm evrakların “taranma” suretiyle okunaklı biçimde elektronik ortama aktarılmış olması zorunludur. (HMK.md.445) Hiç kaydedilmemiş veya sisteme kaydedildiği halde taranmamış, eksik ya da hatalı taranmış veya usulüne uygun tarandığı halde doğru isimlendirilmemiş evrak barındıran dosyaların elektronik ortamda incelenebilmesi mümkün değildir. Açıklanan sebeple, fiziki imkansızlık sebebiyle taranmayan belge var ise, dosyanın elektronik ortamda değil, fiziki olarak gönderilmesi (duruşmalı dosyaların her halükarda elektronik değil, fiziki olarak gönderilmesi) gerekmektedir.
+Karar düzeltmeye konu, Dairemize elektronik ortamda gönderilen ve sisteme kaydedilen dosyanın yapılan ön incelemesinde, yukarıdaki esaslara uyulmadığı, davalı Bankanın karar düzeltme dilekçesinin taranmadığı, kararın taraflara tebliğini gösterir belgenin bulunmadığı, var olan bir kısım evrakların okunaklı olmadığı anlaşılmıştır. Bu halde, dosyanın elektronik ortamda incelenebilmesi mümkün değildir. Mahkemesince dosyanın yeniden kontrol edilerek eksiklerin gösterilen şekilde tamamlanması, fiziki imkansızlık sebebiyle bunun mümkün olmaması halinde ise, hem elektronik ortamda hem de fiziki olarak gönderilmesi amacıyla dosyanın mahalli mahkemesine iadesine karar vermek gerekmiştir.
+SONUÇ:Yukarıda açıklanan nedenlerle eksik hususların tamamlanması için dosyanın mahal mahkemesine GERİ ÇEVRİLMESİNE, 28/10/2015 tarihinde oybirliğiyle karar verildi.
