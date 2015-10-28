@@ -1,0 +1,12 @@
+18. Ceza Dairesi 2015/10811 E. , 2015/9535 K.
+
+"İçtihat Metni"Tebliğname No : 4 - 2013/287905
+MAHKEMESİ : Ordu(Kapatılan) 1. Sulh Ceza Mahkemesi
+TARİHİ : 03/06/2013
+NUMARASI : 2013/137 (E) ve 2013/390 (K)
+SUÇ : Hakaret
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede,
+Eyleme ve yükletilen suça yönelik, katılan O.. G.. vekilinin temyiz iddiaları yerinde görülmediğinden, tebliğnameye uygun olarak TEMYİZ DAVASININ ESASTAN REDDİYLE HÜKMÜN ONANMASINA, 28/10/2015 tarihinde oy birliğiyle karar verildi.
