@@ -1,0 +1,15 @@
+{
+  "court": "Danıştay",
+  "chamber": "10. Daire",
+  "chamber_as_listed": "Danıştay 10. Daire Başkanlığı",
+  "esas_no": "2015/2554",
+  "karar_no": "2015/4732",
+  "decision_date": "2015-11-02",
+  "source_system": "Danıştay Karar Arama",
+  "source_url": "https://karararama.danistay.gov.tr/getDokuman?id=207565400",
+  "source_id": "207565400",
+  "source_sha256": "ef839fbdbe5d882021edecbbaaf2716cdb3b9ff3659a18e8b5796bf0658f80fc",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row danistay:207565400)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published by the Danıştay (names replaced by \"...\")"
+}
