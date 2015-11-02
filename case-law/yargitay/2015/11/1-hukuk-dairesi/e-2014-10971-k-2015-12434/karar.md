@@ -1,0 +1,19 @@
+1. Hukuk Dairesi 2014/10971 E. , 2015/12434 K.
+
+"İçtihat Metni"MAHKEMESİ : KIRIKHAN 1. ASLİYE HUKUK MAHKEMESİ
+TARİHİ : 18/02/2014
+NUMARASI : 2012/689-2014/88
+
+Taraflar arasında görülen elatmanın önlenmesi davası sonunda, yerel mahkemece davanın, kabulüne ilişkin olarak verilen karar davalılardan H. B. G. tarafından yasal süre içerisinde temyiz edilmiş olmakla dosya incelendi, Tetkik Hakimi .....'ın raporu okundu, açıklamaları dinlendi, gereği görüşülüp düşünüldü;
+
+-KARAR-
+
+Dava, paydaşlar arasında elatmanın önlenmesi isteğine ilişkindir.
+Mahkemece, 23/10/2013 havale tarihli fen bilirkişi raporu esas alınarak, davalılar Ş.. G.. ve H. B. G.. yönünden davanın kabulüne karar verilmiştir.
+Çekişme konusu 7 parsel sayılı taşınmazda tarafların paydaş bulundukları sabittir.
+Bilindiği üzere; paylı mülkiyette taşınmazdan yararlanamayan paydaş, engel olan öteki paydaş veya paydaşlardan payına vaki elatmanın önlenilmesini her zaman isteyebilir. Hatta elbirliği mülkiyetinde dahi paydaşlardan biri öteki paydaşların olurlarını almadan veya miras şirketine temsilci atanmadan tek başına ortak taşınmazdan yararlanmasına engel olan ortaklar aleyhine elatmanın önlenilmesi davası açabilir. Ancak, o paydaşın, payına karşılık çekişmesiz olarak kullandığı bir kısım yer varsa açacağı elatmanın önlenilmesi davasının dinlenme olanağı yoktur. Yerleşmiş Yargıtay İçtihatlarına ve aynı doğrultudaki bilimsel görüşlere göre payından az yer kullandığını ileri süren paydaşın sorununu elatmanın önlenilmesi davası ile değil, kesin sonuç getiren taksim veya şuyun satış yoluyla giderilmesi davası açmak suretiyle çözümlemesi gerekmektedir.
+Öte yandan, Türk Medeni Kanunu'nun 706., Türk Borçlar Kanunu'nun (TBK) 237., Borçlar Kanunu’nun (BK) 2l3., Tapu Kanunu’nun 26. maddeleri hilafına tapulu taşınmazlarda harici veya fiili taksim ile payların mülkiyeti ana taşınmazdan ayrılamaz. Ne var ki, taşınmazın kullanma biçimi tüm paydaşlar arasında varılan bir anlaşma ile belirlenmiş yada fiili bir kullanma biçimi oluşmuş, uzun süre paydaşlar bu durumu benimsemişlerse kayıtta paylı, eylemsel olarak ( fiilen) bağımsız bu oluşumun tapuda yapılacak resmi taksime veya şuyun satış suretiyle giderilmesine yahut o yerde bir imar uygulaması yapılmasına kadar korunması, "ahde vefa" kuralının yanında M.K’nun 2. maddesinde düzenlenen iyi niyet kuralının da bir gereğidir. Aksi halde, pekçok kimse zarar görecek toplum düzeni ve barışı bozulacaktır.
+O halde, paydaşlar arasındaki elatmanın önlenilmesi davalarında öncelikle tüm paydaşları bağlayan harici bir taksim sözleşmesi ve özel bir parselasyon planının olup olmadığı veya fiili kullanma biçiminin oluşup oluşmadığı üzerinde özenle durulmalı, varsa çekişmeli yerin kimin kullanımına terk edildiği saptanılmalı, harici veya fiili taksim yoksa uyuşmazlık yukarıda değinildiği gibi, TMK'nin müşterek mülkiyet hükümlerine göre çözümlenmelidir.
+Somut olayda, çekişme konusu 7 parsel sayılı taşınmazda davacı ve davalıların paydaş oldukları görülmüş, keşif sonrası düzenlenmiş olan 23/10/2010 tarihli bilirkişi raporu ve tanık O. K.'ın beyanına göre tüm paydaşların taşınmazda kullandıkları yer bulunduğu saptanmıştır.
+Yukarıda belirtilen ilkeler ve somut olaya göre, davacının dava konusu taşınmazda kullandığı yer bulunduğu, payından az yer kullandığını iddia eden davacının elatmanın önlenmesi davasıyla değil taksim veya ortaklığın giderilmesi davası açmak suretiyle uyuşmazlığın çözümlenmesi gerektiği gözetilerek, davanın reddine karar verilmesi gerekirken, yanılgılı değerlendirmeyle davanın kabulüne karar verilmesi doğru olmamıştır.
+Davalı H. B. G.' ın bu yöne değinen temyiz itirazları yerindedir. Kabulüyle hükmün (6100 sayılı Yasanın geçici 3.maddesi yollaması ile) 1086 sayılı HUMK'un 428.maddesi gereğince BOZULMASINA, alınan peşin harcın temyiz edene geri verilmesine, 02.11.2015 tarihinde oybirliğiyle karar verildi.
