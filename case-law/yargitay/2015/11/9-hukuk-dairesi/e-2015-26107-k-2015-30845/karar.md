@@ -1,0 +1,11 @@
+9. Hukuk Dairesi 2015/26107 E. , 2015/30845 K.
+
+"İçtihat Metni"MAHKEMESİ : ÇORLU 1. İŞ MAHKEMESİ
+TARİHİ : 26/02/2015
+NUMARASI : 2013/627-2015/161
+
+Davacı, kıdem tazminatı alacağının ödetilmesine karar verilmesini istemiştir.
+Yerel mahkemece, davanın kabulüne karar verilmiştir.
+Hüküm süresi içinde davalı ve dahili davalılardan T.. B.. B.. B..T.. ve K.. İ.. G..M.. avukatları tarafından temyiz edilmiş olmakla, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten sonra dosya incelendi, gereği konuşulup düşünüldü:
+Y A R G I T A Y K A R A R I
+Dosyadaki yazılara, kararın dayandığı delillerle kanuni gerektirici sebeplere ve özellikle delillerin takdirinde bir isabetsizlik görülmemesine göre, yerinde bulunmayan bütün temyiz itirazlarının reddi ile usul ve kanuna uygun olan hükmün ONANMASINA, aşağıda yazılı temyiz giderinin temyiz eden davalı ve dahili davalılardan T..B.. B.. B.. T..S.. ve K.. İ..i G.. M.. yükletilmesine, 02/11/2015 gününde oybirliği ile karar verildi.
