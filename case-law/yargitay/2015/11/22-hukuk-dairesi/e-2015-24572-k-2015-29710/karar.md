@@ -1,0 +1,37 @@
+22. Hukuk Dairesi 2015/24572 E. , 2015/29710 K.
+
+"İçtihat Metni"MAHKEMESİ : Kayseri 3. İş Mahkemesi
+TARİHİ : 09/07/2015
+NUMARASI : 2015/238-2015/344
+
+DAVA : Davacı, feshin geçersizliğine ve işe iadesine karar verilmesini istemiştir.
+Mahkeme, isteği kısmen hüküm altına almıştır.
+Hüküm süresi içinde davalı avukatı tarafından temyiz edilmiş olmakla, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten sonra dosya incelendi, gereği konuşulup düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+Davacı İsteminin Özeti:
+Davacı vekili dava dilekçesinde; müvekkilinin davalı şirkete ait işyerinde döşeme elemanı olarak 26.01.2012 tarihinde işe başladığını, iş sözleşmesinin 16.03.2015 tarihinde herhangi bir geçerli hukuki sebep gösterilmeksizin feshedildiğini, iş sözleşmesine ait feshin ihbarının müvekkiline tebliğ edilmediğini, ancak müvekkilinin işyerine gittiğinde işten çıkarıldığını öğrendiğini bildirerek, iş sözleşmesinin feshinin geçersizliği ve müvekkilinin işe iadesi ile boşta geçen süreye ilişkin 1.040,00 TL aylık ücret alacağının ve işe başlatılmaması halinde dört aylık ücreti tutarında işe başlatmama tazminatının davalıdan tahsiline, yargılama giderleri ve vekalet ücretinin karşı tarafa yükletilmesine karar verilmesini talep ve dava etmiştir.
+Davalı Cevabının Özeti:
+Davalı vekili cevap dilekçesinde; davacının işyerinde önceleri de sürekli problem çıkaran, hakkında defalarca tutanak tutulan, uyarılmış, disiplin cezaları almış bir personel olduğunu, son zamanlarda da devamsızlık yaptığım ve işe gelmeyerek işlerin aksamasına sebebiyet verdiğini, davacının daha önceleri birçok konuda uyarıldığını ve davranışlarının tekrarı halinde iş sözleşmesinin feshedileceğinin kendisine ihtar edildiğini, son olarak davacının devamsızlık yaptığını ve ayrıca paydos saatinden önce görev yerini terkettiğini, bunun üzerine toplanan disiplin kurulunun yaptığı inceleme sonucunda iş akdinin 4857 sayılı İş Kanunu'nun 25/II-e maddeleri gereğince haklı sebeple feshedildiğini bildirerek, davanın reddine karar verilmesini talep etmiştir.
+Mahkeme Kararının Özeti:
+Mahkemece, davacıya isnat olunan eylemler yönünden usulünce yapılmış bir soruşturmanın bulunmadığı, feshin haklılığının davalı işverence kanuni ve yöntemince ispat edilemediği, 4857 sayılı Kanun'un 19. maddesinde, "Hakkındaki iddialara karşı savunmasını almadan bir işçinin belirsiz süreli iş sözleşmesi, o işçinin davranışı veya verimi ile ilgili nedenlerle feshedilemez." hükmünün düzenlenmesine rağmen davalı işverence davacının iddia olunan eylemleri nedeniyle savunmasının alınmadığı gerekçeleriyle davanın kabulü ile, feshin geçersizliğine karar verilmiştir.
+Temyiz:
+Karar süresi içerisinde davalı vekili tarafından temyiz edilmiştir.
+Gerekçe:
+Taraflar arasında iş sözleşmesinin feshinin geçerli sebebe dayanıp dayanmadığı uyuşmazlık konusu olup, normatif dayanak 4857 sayılı Kanun’un 18. ve devamı maddeleridir.
+4857 sayılı Kanun'un 18. maddesi işverene, işçinin davranışlarından ve yeterliliğinden kaynaklanan sebeplerle iş sözleşmesini feshetme yetkisi vermiştir. İşçinin davranışlarından kaynaklanan fesihte takip edilen amaç, işçinin daha önce işlediği iş sözleşmesine aykırı davranışları cezalandırmak veya yaptırıma bağlamak değil; onun sözleşmesel yükümlülükleri ihlale devam etmesi, tekrarlaması ihtimalinden kaçınmaktır. İşçinin davranışları sebebiyle iş sözleşmesinin feshedilebilmesi için, işçinin iş sözleşmesine aykırı, sözleşmeyi ihlal eden bir davranışının varlığı gerekir. İşçinin kusurlu davranışı ile sözleşmeye aykırı davranmış ve bunun sonucunda iş ilişkisi olumsuz bir şekilde etkilenmişse işçinin davranışından kaynaklanan geçerli bir fesih söz konusu olur. Buna karşılık, işçinin kusur ve ihmaline dayanmayan sözleşmeye aykırı davranışlarından dolayı işçiye bir sorumluluk yüklenemeyeceğinden işçinin davranışlarından kaynaklanan geçerli fesih sebebinden dc bahsedilemez.
+İşçinin davranışlarından ve yeterliliğinden kaynaklanan sebepler, aynı Kanun'un 25. maddesinde belirtilen sebepler yanında, bu nitelikte olmamakla birlikte, işyerlerinde işin görülmesini önemli ölçüde olumsuz etkileyen sebeplerdir. İşçinin davranışlarından veya yetersizliğinden kaynaklanan sebeplerde, iş ilişkisinin sürdürülmesinin işveren açısından önemli ve makul ölçüler içinde beklenemeyeceği durumlarda, feshin geçerli sebeplere dayandığını kabul etmek gerekecektir.
+İşçinin davranışlarına dayanan fesih, herşeyden önce, iş sözleşmesinin işçi tarafından ihlal edilmesini şart koşmaktadır. Bu itibarla, önce işçiye somut olarak hangi sözleşmesel yükümlülüğün yüklendiği belirlenip, daha sonra işçinin, hangi davranışı ile somut sözleşme yükümlülüğünü ihlal ettiğinin eksiksiz olarak tespit edilmesi gerekir. Daha sonra ise işçinin isteseydi yükümlülüğünü somut olarak ihlal etmekten kaçınabilip kaçınamayacağının belirlenmesi gerekir. İşçinin somut olarak tespit edilmiş sözleşme ihlali sebebiyle işverenin işletmesel menfaatlerinin zarar görmüş olması şarttır.
+Geçerli fesih sebebinden bahsedilebilmesi için, işçinin sözleşmesel yükümlülüklerini mutlaka kasıtlı ihlal etmesi şart değildir. Göstermesi gereken özen yükümlülüğünün ihlal edilerek ihmali davranış ile ihlali yeterlidir. Buna karşılık, işçinin kusuruna dayanmayan davranışları, kural olarak işverene işçinin davranışlarına dayanarak sözleşmeyi feshetme hakkı vermez. Kusurun derecesi, iş sözleşmesinin feshinden sonra iş ilişkisinin arz edebileceği olumsuzluklara ilişkin yapılan tahminî teşhislerde ve menfaatlerin tartılıp dengelenmesinde rol oynayacaktır.
+İşçinin iş sözleşmesini ihlal edip etmediğinin tespitinde, sadece asli edim yükümlülükleri değil; kanundan veya dürüstlük kuralından doğan yan edim yükümlülükleri ile yan yükümlerin de dikkate alınması gerekir. Sadakat yükümü, sözleşmenin taraflarına sözleşme ilişkisinden doğan borçların ifasında, karşı tarafın şahsına, mülkiyetine ve hukuken korunan diğer varlıklarına zarar vermeme, keza sözleşme ilişkisinin kapsamı dışında sözleşme ile güdülen amacı tehlikeye sokacak özellikle karşılıklı duyulan güveni sarsacak her türlü davranıştan kaçınma yükümlülüğünü yüklemektedir.
+Somut olayda, her ne kadar davacı işçi mahkemece işe iade edilmiş ise de, davalı tarafça dosyaya ibraz edilen şirket içi yazışmalar, tutanak ve disiplin kurulu kararı da nazarı dikkate alınmak suretiyle davacı işçinin aşamalarda gerçekleşen eylemleri bir bütün olarak değerlendirildiğinde, iş yürütümünü bozucu nitelikteki söz konusu eylemlerin davalı işverenin davacı işçi ile çalışmaya devam etmesini beklenemez kıldığı ve fesih için geçerli sebep oluşturduğu anlaşılmaktadır. Yukarıdaki açıklamalar ışığında mahkemece, davanın reddine karar verilmesi gerekirken yazılı gerekçe ile kabulüne karar verilmesi hatalıdır.
+Sonuç:
+Belirtilen sebeplerle, 4857 sayılı Kanun’un 20. maddesinin 3. fıkrası uyarınca, hükmün bozulmak suretiyle ortadan kaldırılması ve aşağıdaki gibi karar verilmesi gerekmiştir.
+HÜKÜM: Yukarıda belirtilen sebeplerle;
+1-Mahkemenin yukarıda tarih ve sayısı belirtilen kararının BOZULARAK ORTADAN KALDIRILMASINA,
+2- Davanın REDDİNE,
+3-Harç peşin alındığından yeniden alınmasına yer olmadığına,
+4-Davacının yapmış olduğu yargılama giderinin üzerinde bırakılmasına, davalının yaptığı 150,00 TL yargılama giderinin davacıdan tahsili ile davalıya ödenmesine,
+5-Karar tarihinde yürürlükte bulunan tarifeye göre 1.500,00 TL vekâlet ücretinin davacıdan alınarak davalıya verilmesine,
+6-Peşin alınan temyiz harcının istek halinde ilgiliye iadesine, kesin olarak 02.11.2015 tarihinde oybirliği ile karar verildi.
