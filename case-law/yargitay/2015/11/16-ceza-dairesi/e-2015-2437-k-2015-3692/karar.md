@@ -1,0 +1,11 @@
+16. Ceza Dairesi 2015/2437 E. , 2015/3692 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Suç : Silahlı terör örgütüne yardım etme
+Hüküm : TCK'nın 220/7. maddesi delaletiyle 314/2, 3713 sayılı Kanunun 5, TCK'nın 62, 53, 63, 58/9. maddeleri uyarınca mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+Hükmolunan cezanın süresine göre şartları bulunmadığından sanık müdafiinin duruşmalı inceleme isteminin CMUK’nın 318. maddesi uyarınca REDDİNE,
+Terör örgütlerinin yurtiçi ve yurtdışındaki kamplarına örgüte katılmak üzere eleman göndermenin, bu örgütlere üye sağlamanın başlıca yollarından biri olduğu, terör örgütlerinin amaç suçun işlenmesi yolunda güven, disiplin ve sıkı irtibata önem veren iş bölümüne dayalı hiyerarşik düzene sahip yapılar olarak istihbarat, gizlilik, güvenlik ve denetim konularında duyarlı oldukları, işleyiş ve yapılanma itibariyle bu özellikleri gösteren terör örgütlerinin, örgütün "hiyerarşik yapısına" dahil edilmek üzere gönderilen elemanları, irtibat halinde olmadıkları, güvenilir bulmadıkları, denetlemedikleri kaynaklardan kabul etmeyecekleri gibi, gizlilik ve güvenlik kuralları ile hiyerarşiye uymayan kişilerin bu tür faaliyetlerine de izin vermeyecekleri, terör örgütlerine yeni eleman temin etme, barındırma, gönderme veya ulaşımını sağlama gibi faaliyetlere ilişkin organizasyonun örgütsel yapı dışında değerlendirilemeyeceği göz önüne alındığında;
+Somut olay bakımından; sanığın, PKK terör örgütünün dağ kadrosuna katılmaya karar veren tanık ...'i örgütün kırsalına gitmesi için aracılık ettiğinin anlaşıldığı, sanığın eyleminin, hiyerarşik yapısına dahil olmak suretiyle örgüte üye olma suçunu oluşturacağı, hukukî durumunun tayin ve takdiri gerekirken suç vasfında yanılgıya düşülerek yazılı şekilde hüküm kurulması, TCK’nın 314/3 ve 220/7. maddelerindeki atfın niteliği ve aleyhe temyiz bulunmaması karşısında sonuca etkili görülmemiştir.
+Yapılan yargılama sonunda toplanan deliller karar yerinde incelenip, sanığın suçunun sübutu kabul, olay niteliğine ve kovuşturma sonuçlarına uygun şekilde suç vasfı tayin edilmiş, cezayı azaltıcı sebebin niteliği takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre verilen hükümde bir isabetsizlik görülmemiş olduğundan, sanık müdafiinin yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA, 02.11.2015 tarihinde oybirliğiyle karar verildi.
