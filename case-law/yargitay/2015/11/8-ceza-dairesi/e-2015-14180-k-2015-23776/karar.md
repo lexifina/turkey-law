@@ -1,0 +1,12 @@
+8. Ceza Dairesi 2015/14180 E. , 2015/23776 K.
+
+"İçtihat Metni"İhbarname No : KYB - 2015/277951
+
+6136 sayılı Ateşli Silâhlar ve Bıçaklar ile Diğer Aletler Hakkında Kanun'a muhalefet suçundan sanık M.. Ş..'in, 6136 sayılı Kanunun 15/1, 5237 sayılı Türk Ceza Kanununun 62/1 ve 52/2. maddeleri uyarınca 5 ay ve 500 Türk Lirası adli para cezası ile cezalandırılmasına dair (KAYSERİ) 5. Asliye Ceza Mahkemesinin 06.04.2015 tarihli ve 2014/640 esas, 2015/334 sayılı kararını kapsayan dosyası ile ilgili olarak;
+Dosya kapsamına göre; 6136 sayılı Kanun'un 15/1. maddesinde, "Bu Kanun hükümlerine aykırı olarak 4 üncü maddede yazılı olan bıçak veya diğer aletleri veya benzerlerini satanlar, satmaya aracılık edenler, satın alanlar, taşıyanlar veya bulunduranlar hakkında altı aydan bir yıla kadar hapis ve yirmibeş günden az olmamak üzere adlî para cezasına hükmolunur.” 5237 sayılı Kanunun 52/1 ve 2. fıkrasında ise, “Adlî para cezası, beş günden az ve kanunda aksine hüküm bulunmayan hâllerde yediyüzotuz günden fazla olmamak üzere belirlenen tam gün sayısının, bir gün karşılığı olarak takdir edilen miktar ile çarpılması suretiyle hesaplanan meblağın hükümlü tarafından Devlet Hâzinesine ödenmesinden ibarettir. En az yirmi ve en fazla yüz Türk lirası olan bir gün karşılığı adlî para cezasının miktarı, kişinin ekonomik ve diğer şahsi hâlleri göz önünde bulundurularak takdir edilir.” hükümlerinin yer alması karşısında, sanık hakkında hapis cezası alt sınırdan tayin edildiği halde, herhangi bir teşdit sebebi ve farklı uygulamanın gerekçesi gösterilmeden adlî para cezasının alt sınırın üzerinde belirlenmesinde isabet görülmediğinden bahisle 5271 sayılı CMK.nun 309. maddesi uyarınca anılan kararın bozulması lüzumu Yüksek Adalet Bakanlığı Ceza İşleri Genel Müdürlüğünün 13.07.2015 gün ve 48059 sayılı Kanun Yararına Bozma istemine atfen Yargıtay Cumhuriyet Başsavcılığının 14.09.2015 gün ve KYB/2015-277951 sayılı ihbarnamesi ile dairemize tevdii kılınmakla incelendi.
+
+5237 sayılı TCK.nun 53/4. maddesi uyarınca, kısa süreli hapis cezası
+
+ertelenen hükümlü hakkında, aynı yasanın 53. maddesinde belirtili hak yoksunluklarına hükmolunmayacağının gözetilmemesi,
+
+Hususuna yönelik olarak Kanun Yararına Bozma isteminde bulunulup bulunulmayacağının takdiri için dosyanın Adalet Bakanlığına sunulmak üzere Yargıtay Cumhuriyet Başsavcılığına (TEVDİİNE), sonucuna göre diğer Kanun Yararına Bozma isteminin incelenmesine, 02.11.2015 gününde oybirliğiyle karar verildi.
