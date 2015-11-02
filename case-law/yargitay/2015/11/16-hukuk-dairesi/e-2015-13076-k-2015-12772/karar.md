@@ -1,0 +1,9 @@
+16. Hukuk Dairesi 2015/13076 E. , 2015/12772 K.
+
+"İçtihat Metni"MAHKEMESİ : MUSTAFAKEMALPAŞA KADASTRO MAHKEMESİ
+TARİHİ : 16/02/2015
+NUMARASI : 2012/9-2015/32
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kullanım kadastrosu sırasında K .Köyü çalışma alanında bulunan 376, 411, 425, 435, 444 parsel sayılı 9661.20, 15159.21, 28290.13, 7341.24, 400.11 metrekare yüzölçümündeki taşınmazlar, kadastro tutanağının beyanlar hanesine, 6831 sayılı Yasa'nın 2/B maddesi uyarınca orman sınırları dışına çıkarıldığı ve 2000 tarihinden itibaren 376 parselin S.. A.., 411,435 ve 444 parselin C.. A.., 425 parselin C.. A..'ın fiili kullanımında bulunduğu şerhi yazılarak tarla vasfıyla Hazine adına tespit edilmiştir. Davacılar C.. A.. ve diğerleri, birleşen dosya davacıları A.. D.. ve diğerleri, dava konusu taşınmazın müşterek muris S.. A..'dan intikal ettiği ve tüm mirasçıların hak sahibi olduğu iddiasina dayanarak ayrı ayrı dava açmıştır. Yargılama sırasında Sünün Güleç, aynı iddiaya dayanarak davaya katılmıştır. Mahkemece dosyalar birleştirilerek yapılan yargılama sonunda davanın kabulüne, çekişmeli taşınmazların kadastro tutanağının beyanlar hanesindeki davalılar adına olan kullanım şerhinin iptali ile, taşınmazın 6831 sayılı Yasa'nın 2/B maddesi uyarınca orman sınırları dışına çıkarıldığı ve 1981 tarihinden beri S.. A.. mirasçıları'nın fiili kullanımında bulunduğu şerhinin yazılmasına karar verilmiş; hüküm, davalı Hazine vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, 02.11.2015 gününde oybirliği ile karar verildi.
