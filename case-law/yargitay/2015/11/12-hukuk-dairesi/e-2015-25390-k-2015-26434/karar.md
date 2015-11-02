@@ -1,0 +1,12 @@
+12. Hukuk Dairesi 2015/25390 E. , 2015/26434 K.
+
+"İçtihat Metni"MAHKEMESİ : İstanbul Anadolu 6. İcra Hukuk Mahkemesi
+TARİHİ : 22/07/2015
+NUMARASI : 2014/791-2015/511
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki şikayetçiler tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+İflas idaresince gerçekleştirilen ihaleye karşı taşınmazdaki bir kısım paydaşlar vekili, ihalenin usulsüz olduğu iddisıyla ihalenin feshini istemiş, mahkemece iflas ile ilgili artırma suretiyle satışın şartlarını düzenleyen İİK 244. maddede İİK 127. maddeye atıf yapılmadığından kendisine tebligat yapılmayan ilgililerin ihale tarihinden itibaren yasal 7 günlük süre içerisinde ihalenin feshini istemediği gerekçesiyle şikayetin süre yönünden reddine karar verilmiştir.
+İİK.nun 134/2.maddesi uyarınca “ihalenin feshini, Borçlar Kanunu'nun 226. maddesinde yazılı sebepler de dahil olmak üzere yalnız satış isteyen alacaklı, borçlu, tapu sicilindeki ilgililer ve pey sürmek suretiyle ihaleye iştirak edenler yurt içinde bir adres göstermek koşuluyla icra mahkemesinden şikayet yolu ile ihale tarihinden itibaren yedi gün içinde isteyebilirler.” Aynı maddenin 6.fıkrasına göre ise; “satış ilanı tebliğ edilmemiş veya satılan malın esaslı vasıflarındaki hataya veya ihalede fesada bilahare vakıf olunmuşsa şikayet müddeti ıttıla tarihinden başlar. Şu kadar ki, bu müddet ihaleden itibaren bir seneyi geçemez.”
+Somut olayda, ihalenin feshini isteyen ilgililere satış ilanı tebliğ edilmediği, ıttıla tarihi olarak bildirilen 08.12.2014 tarihinden itibaren yasal yedi günlük süre içinde 10.12.2014 tarihinde icra mahkemesine başvurdukları anlaşılmıştır.
+O halde mahkemece, ihalenin feshi isteminin İİK.nun 134/2. maddesinde öngörülen yasal sürede olduğu kabul edilerek şikayetin esasının incelenerek oluşacak sonuca göre bir karar verilmesi gerekirken yazılı gerekçe ile istemin süre aşımından reddi isabetsizdir.
+SONUÇ : Şikayetçilerin temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 02/11/2015 gününde oybirliğiyle karar verildi.
