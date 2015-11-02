@@ -1,0 +1,9 @@
+7. Hukuk Dairesi 2015/20311 E. , 2015/21144 K.
+
+"İçtihat Metni"Mahkemesi : Artvin Asliye Hukuk Mahkemesi
+(İş Mahkemesi Sıfatıyla)
+Tarihi : 19/03/2015
+Numarası : 2014/409-2015/194
+
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtay'ca incelenmesi taraf vekillerince istenilmekle, temyiz isteklerinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Dosyadaki yazılara, hükmün uyulan önceki Yargıtay bozma ilamına uygun biçimde verilmiş olmasına, bozma ile kesinleşen ve karşı taraf yararına kazanılmış hak durumunu oluşturan yönlerin yeniden incelenmesine hukukça ve yasaca cevaz bulunmamasına ve özellikle delillerin taktirinde bir isabetsizlik bulunmamasına göre taraf vekillerinin yerinde görülmeyen tüm temyiz itirazlarının reddiyle usul ve kanuna uygun olan hükmün ONANMASINA, aşağıda yazılı temyiz harcının davalıya yükletilmesine, davacıdan temyiz harcı peşin alındığından yeniden alınmasına yer olmadığına, 02/11/2015 gününde oybirliğiyle karar verildi.
