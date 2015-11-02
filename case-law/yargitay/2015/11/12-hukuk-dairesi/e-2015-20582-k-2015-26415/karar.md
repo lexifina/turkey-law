@@ -1,0 +1,9 @@
+12. Hukuk Dairesi 2015/20582 E. , 2015/26415 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının onanmasını mutazammın 12/03/2015 tarih, 2014/29247 Esas - 2015/5560 Karar sayılı daire ilamının müddeti içinde tashihen tetkiki borçlu tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+İİK.nun 170/4. maddesine göre, imzaya itirazın kabulüne karar verilmesi halinde icra mahkemesi, senedi takibe koymada kötü niyeti veya ağır kusuru bulunduğu takdirde alacaklıyı senede dayanan takip konusu alacağın % 20’sinden aşağı olmamak üzere tazminata ve alacağın % 10’u oranında para cezasına mahkum eder.
+Somut olayda, alacaklının, takip dayanağı senette lehtar, borçlunun ise avalist olduğu görülmektedir. Bu durumda alacaklı, borçlu ile doğrudan ilişki içinde olduğundan imzanın adı geçene ait olup olmadığını bilebilecek durumdadır. Bonodaki imzanın borçlu avalistin eli ürünü olduğunu kontrol etmeden ya da imzanın huzurunda atılmasını sağlamadan bonoyu alan alacaklı imzaya itirazı kabul edilene karşı başlattığı takipte ağır kusurlu kabul edileceğinden tazminat ve para cezası ile sorumlu tutulması gerekir.
+O halde, mahkemece borçlu lehine tazminata hükmedilmesi gerekirken bu yöndeki talebin reddi isabetsiz olup hükmün bu nedenle bozulması gerekirken onandığı anlaşılmakla alacaklının karar düzeltme isteminin kabulü gerekmiştir.
+SONUÇ: Borçlunun karar düzeltme isteminin kabulü ile Dairemizin 12.03.2015 tarih ve 2014/29247 E., 2015/5560 K. sayılı onama ilamının kaldırılmasına, mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366. ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), 02/11/2015 gününde oybirliğiyle karar verildi.
