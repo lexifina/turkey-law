@@ -1,0 +1,6 @@
+8. Ceza Dairesi 2015/5492 E. , 2015/23698 K.
+
+"İçtihat Metni"Tebliğname No : 8 - 2014/133694
+
+6136 sayılı Yasaya aykırılık ve genel güvenliği kasten tehlikeye sokacak şekilde silahla ateş etme suçlarından sanık K.. Y.. hakkında 07.03.2012 tarihli verilen hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanmasına ve 6136 sayılı Yasanın 13/1 ve TCK.nun 170/1-c maddeleri ile fıkralarıı uyarınca hükümlülüğüne ve müsadereye dair; SAMSUN 2. Asliye Ceza Mahkemesinin 11.03.2014 gün ve 2013/827 esas, 2014/141 karar sayılı hükmün süresi içinde Yargıtay'ca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+Yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin soruşturma sonucunda oluşan inanç ve takdirine, suçun oluşumuna ve niteliğine uygun kabul ve uygulamasına, hukuka uygun, yasal ve yeterli olarak açıklanan gerekçeye göre sanığın, suçların sabit olmadığına ve lehe hükümlerin uygulanması gerektiğine yönelik temyiz itirazları yerinde görülmediğinden reddiyle hükümlerin (ONANMASINA), 02.11.2015 gününde oybirliğiyle karar verildi.
