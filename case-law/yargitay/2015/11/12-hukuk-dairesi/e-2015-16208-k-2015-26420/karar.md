@@ -1,0 +1,13 @@
+12. Hukuk Dairesi 2015/16208 E. , 2015/26420 K.
+
+"İçtihat Metni"MAHKEMESİ : Denizli 1. İcra Hukuk Mahkemesi
+TARİHİ : 27/04/2015
+NUMARASI : 2015/298-2015/341
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki alacaklı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Alacaklı Ziraat Bankası A.Ş. tarafından borçlu aleyhine başlatılan kambiyo senetlerine özgü haciz yolu ile takipte, alacaklının, 19.03.2015 tarihinde alacağın 417.716,38 TL'lik kısmından vazgeçtiğini bildirmesi ve harç alınmaksızın gereğinin yapılmasını talep etmesi üzerine, icra müdürlüğünce 6322 sayılı yasa ile harç muafiyetinin sona erdiği gerekçesi ile talebin reddine karar verildiği, alacaklı bankanın vazgeçme harcından muaf olduğunu belirterek müdürlük işlemini şikayet konusu ettiği ve mahkemece şikayetin reddine karar verildiği anlaşılmıştır.
+4603 Sayılı Yasa ile Türkiye Cumhuriyeti Ziraat Bankası, Türkiye Halk Bankası Anonim Şirketi ve Türkiye Emlak Bankası Anonim Şirketinin (bankalar) çağdaş bankacılığın ve uluslararası rekabetin gereklerine göre çalışmalarını ve özelleştirmeye hazır1anmalarını sağlayacak şekilde yeniden yapılanmaya tabi tutulmuştur.
+5230 Sayılı Yasa'nın 11.maddesinde "4603 Sayılı Kanuna tabi bankalarca yeniden yapılandırma sürecinde açılmış veya açılacak dava ve takipler sonuçlandırılıncaya kadar 492 Sayılı Harçlar Kanunu'nun 2, 23 ve 29.maddeleriyle 2548 Sayılı Cezaevleri ile Mahkeme Binaları İnşaası Karşılığı Olarak Alınacak Harçlar ve Mahkumlara Ödettirilecek Yiyecek Bedelleri Hakkında Kanunun 1.maddesi hükmü uygulanmaz. İhtiyati tedbir ve ihtiyati haciz taleplerinde teminat şartı aranmaz. Bankaların mahkeme ilamını alması ve tebliğe çıkarması işlemlerinde karşı tarafa yükletilmiş olan harcın ödenmiş olması şartı aranmaz." hükmü yer almaktadır.
+Görüldüğü üzere, sözü geçen yasa maddesinde öngörülen muafiyet, 492 Sayılı Harçlar Kanunu'nun tahsil harcına ilişkin 28. maddesini kapsamaz ise de; 492 sayılı Yasa'nın 23 maddesinde düzenlenen vazgeçme harcından muafiyeti içerdiği açıktır.
+O halde, mahkemece şikayetin kabulü gerekirken, reddine karar verilmesi isabetsizdir.
+SONUÇ : Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366. ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 02/11/2015 gününde oybirliğiyle karar verildi.
