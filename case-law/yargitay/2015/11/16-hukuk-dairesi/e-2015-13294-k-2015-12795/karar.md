@@ -1,0 +1,10 @@
+16. Hukuk Dairesi 2015/13294 E. , 2015/12795 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+DAVA TÜRÜ : KULLANIM KADASTROSU
+KANUN YOLU : TEMYİZ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kullanım kadastrosu sırasında ... Mahallesi çalışma alanında bulunan 1093 ada 18 parsel sayılı 9.374,21 metrekare yüzölçümündeki taşınmaz, kadastro tutanağının beyanlar hanesine, 6831 sayılı Yasa'nın 2/B maddesi uyarınca orman sınırları dışına çıkarıldığı ve ... oğlu ...'nun fiili kullanımında bulunduğu şerhi yazılarak tarla vasfıyla ... adına tespit edilmiştir. Davacılar ... ve ...'in, taşınmazın kendi fiili kullanımında bulunduğu iddiasına dayanarak dava açmıştır. Mahkemece yapılan yargılama sonunda davanın kabulüne, çekişmeli taşınmazın tarla vasfıyla ... adına tapuya tesciline, tapu kaydının beyanlar hanesine, taşınmazın 6831 sayılı Yasa'nın 2/B maddesi uyarınca orman sınırları dışına çıkarıldığı, ... mirasçıları ve ...'in fiili kullanımında bulunduğu şerhinin yazılmasına karar verilmiş; hüküm, davalı ... vekili ve davalı ... vekili tarafından ayrı ayrı temyiz edilmiştir.
+1- Davalı Hazinenin temyiz itirazları yönünden, dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının REDDİNE,
+2- Davalı ... yönünden ise, her ne kadar mahkemece her iki davacı yönünden de davanın kabulüne karar verilmiş ise de verilen bu karar usul ve yasaya aykırıdır. Kullanım kadastrosu tespit tutanağında ... lehine herhangi bir şerh bulunmadığı gibi, yasal hasım da olmadığından hakkında açılan davanın husumet yokluğu nedeni ile reddine karar verilmesi gerekirken esastan karar verilmesi isabetsiz olduğundan hükmün BOZULMASINA, peşin yatırılan temyiz karar harcının talep halinde temyiz eden Orman İdaresine iadesine, 02.11.2015 gününde oybirliğiyle karar verildi.
