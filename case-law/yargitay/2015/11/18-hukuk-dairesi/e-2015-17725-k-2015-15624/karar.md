@@ -1,0 +1,21 @@
+18. Hukuk Dairesi 2015/17725 E. , 2015/15624 K.
+
+"İçtihat Metni"MAHKEMESİ : Nevşehir 2.Asliye Hukuk Mahkemesi
+TARİHİ : 03/07/2014
+NUMARASI : 2012/448-2014/342
+
+Dava dilekçesinde, Kamulaştırma Yasasının 4650 Sayılı Yasayla değişik hükümleri uyarınca, .... Köyü 145 ada 5 parsel sayılı taşınmazın kamulaştırma bedelinin tespiti ve idare adına tescili istenilmiştir. Mahkemece davanın kabulüne karar verilmiş, hüküm davalı vekili tarafından temyiz edilmiştir.
+
+Y A R G I T A Y K A R A R I
+
+Temyiz isteminin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+Mahkemece bilirkişi incelemesi yaptırılmışsa da alınan rapor hüküm kurmaya elverişli değildir.
+Şöyle ki;
+1-2942 sayılı Kamulaştırma Yasası'nın 4650 sayılı Yasayla değişik 11. maddesinin birinci fıkrasının (g) bendi gereğince arsalarda kamulaştırma gününden önceki özel amacı olmayan emsal satışlara göre değer tespiti gerekir. Satış akit tablosunun incelenmesinden, hükme esas alınan bilirkişi kurulu raporunda somut emsal alınarak incelenen Bekdik 4. Mıntıka Mahallesi 1101 ada 136 parsel sayılı taşınmazın 10.08.2007 tarihli satışının serbest satış olmadığı, tarafları ve taşınmazın nitelikleri dikkate alındığında birden fazla parselin birlikte AŞ'ye satışı olup belirli bir amaçla satın alındığı anlaşılmakla, bu haliyle özel amaçlı bir satış olduğu ve taşınmazın gerçek değerini yansıtmadığı izlenimini uyandırmaktadır. Ayrıca bundan başka dava konusu taşınmazın emsal taşınmazdan 4 kat daha değerli olduğu belirtildiğine göre uygun emsal olduğu kabul edilemez.
+Mahkemece tarafların vereceği ya da re'sen getirtilecek kayıtlar üzerinden yukarıda açıklanan ilkelere uygun taşınmaz satışları araştırılarak emsal olabilme niteliklerine uygun bulunanlar tespit edilip bu emsallerin 11. maddenin (d) bendinde öngörülen vergiye esas olmak üzere ilgili belediyelerce bulundukları cadde veya sokak için değerlendirme tarihindeki asgari m² değerleri getirtilip, dava konusu taşınmazın değerlendirme, emsal taşınmazların ise değerlendirmeye esas alınan satış tarihleri itibarıyla imar düzenlemesi sonucu meydana gelen imar parselleri olup olmadıkları da belediye imar ve tapu müdürlüklerinden araştırılıp bu emsallere göre ve ayrıntılı olarak karşılaştırma yapan raporlar alınarak oluşacak duruma göre karar verilmemiş olması doğru görülmemiştir.
+
+2-Bundan ayrı olarak;
+Anayasa Mahkemesi 1. Bölümünün 19.12.2013 tarih ve 2013/817 sayılı kararında, kamulaştırma bedelinin tespiti için açılan davada uzun süren bir yargılama sonunda, dava tarihi itibarıyla belirlenen bedele hükmedilmesinin Anayasanın 35. maddesinde güvence altına alınan mülkiyet hakkının ihlal edildiği kabul edilerek mal sahibine tazminat ödenmesi gerektiği belirtilmiştir.
+Yasa koyucu da, bu hak ihlalini dikkate alarak, 6459 sayılı Kanunun 6. maddesiyle 2942 sayılı Kanunun 10. maddesine eklenen fıkrada (yürürlük tarihi 30.04.2013) kamulaştırma bedelinin tesbiti için açılan davanın dört ay içinde sonuçlandırılmaması halinde, tespit edilen bedele bu sürenin bitiminden itibaren faiz uygulanmasına ilişkin düzenleme getirmiştir.
+Her ne kadar, getirilen bu faiz hükmü maddi hukuka ilişkin olup, aynı yasanın 29. maddesi gereğince yayımı tarihinden sonra açılacak davalara uygulanması gerekir ise de; 30.04.2013 tarihinden sonra açılacak davalar için yapılan bu düzenleme ile Anayasa Mahkemesinin makul süreyi aşan yargılamanın hak ihlali oluşturduğuna ilişkin kararı birlikte değerlendirildiğinde, 30.04.2013 tarihinden önce açılmış ve henüz kesinleşmemiş kamulaştırma bedelinin tespiti ve tescili davalarında öngörülen dört aylık yargılama süresinin makul süre kabul edilerek, hakkaniyet gereğince taşınmaz malikinin zararının giderilmesi amacıyla dava tarihinden itibaren dört aylık sürenin bittiği tarihten, karar tarihine kadar tespit edilen kamulaştırma bedeline faiz uygulanması gerektiğinin düşünülmemesi yönüyle de kararın bozulması gerekmiştir.
+Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA, temyiz peşin harcının istek halinde temyiz edene iadesine, 02.11.2015 gününde oybirliğiyle karar verildi.
