@@ -1,0 +1,11 @@
+12. Hukuk Dairesi 2015/13994 E. , 2015/26293 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki borçlu tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+Sair temyiz itirazları yerinde değil ise de;
+Alacaklı, borçlunun itirazı ile duran icra takibinin devamı için itirazın kaldırılması istemi ile icra mahkemesine başvurmuş, mahkemece istem kabul edilerek itirazın kaldırılmasına ve tazminata hükmedilmiştir.
+Genel haciz yoluyla başlatılan ilamsız icra takibine karşı, borçlunun İİK’nun 62/1. maddesinde öngörülen yasal sürede icra müdürlüğüne başvurarak; yetki itirazı ile birlikte borcun 200TL'lik kısmına itiraz ettiği, alacaklının icra mahkemesine başvurusunda ise, borca yapılan kısmı itirazı kabul ettiğini belirterek, sadece yetki itirazının kaldırılmasını talep ettiği, mahkemece, davanın kabulü ile itirazın kaldırılmasına ve alacaklı yararına tazminata hükmedildiği anlaşılmaktadır.
+İİK.nun 68/son maddesinin ilk cümlesine göre; "İtirazın kaldırılması talebinin esasa ilişkin nedenlerle kabulü halinde borçlu, talebin aynı nedenlerle reddi halinde ise alacaklı, diğer tarafın talebi üzerine tazminata mahkum edilir."
+Somut olayda, alacaklının, yetki itirazının kaldırılması istemi, işin esası incelenmeksizin kabul edilmekle ve bu nedenle alacaklı yararına tazminat verilmesi koşulu oluşmamakla, borçlunun tazminatla sorumlu tutulması isabetsiz olup hükmün, bu nedenle bozulması gerekir ise de; anılan yanlışlığın giderilmesi yeniden yargılama yapılmasını zorunlu kılmadığından kararın düzeltilerek onanması gerekmiştir.
+SONUÇ : Borçlunun temyiz itirazlarının kısmen kabulü ile .... İcra Hukuk Mahkemesi'nin 25.03.2015 tarih ve 2014/938 E.- 2015/160 K. sayılı kararının hüküm bölümünün tazminata ilişkin ikinci paragrafının tamamının karar metninden çıkarılmasına, kararın düzeltilmiş bu şekliyle İİK.nun 366. ve HUMK’nun 438. maddeleri uyarınca (ONANMASINA), mahkeme kararı düzeltilerek onandığından harç alınmasına yer olmadığına, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 02.11.2015 gününde oybirliğiyle karar verildi.
