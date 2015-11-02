@@ -1,0 +1,9 @@
+7. Ceza Dairesi 2015/19835 E. , 2015/20925 K.
+
+"İçtihat Metni"Tebliğname No : 7 - 2014/108664
+MAHKEMESİ : Mucur Asliye Ceza Mahkemesi
+TARİHİ : 11/12/2013
+NUMARASI : 2013/157 (E) ve 2013/161 (K)
+SUÇ : 5607 sayılı yasaya muhalefet
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Açılan kamu davasının niteliğine ve suç tarihine göre suçtan doğrudan zarar görmeyen ve katılma hakkı bulunmayan TAPDK'nin temyiz inceleme isteğinin 5320 sayılı Yasa'nın 8/1 maddesi gereğince yürürlükte bulunan CMUK'nun 317. maddesi uyarınca REDDİNE, 02/11/2015 tarihinde oybirliğiyle karar verildi.
