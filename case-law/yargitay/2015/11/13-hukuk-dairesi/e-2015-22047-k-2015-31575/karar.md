@@ -1,0 +1,15 @@
+13. Hukuk Dairesi 2015/22047 E. , 2015/31575 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki alacak davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kabulüne yönelik olarak verilen hükmün süresi içinde davalı avukatınca temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+
+KARAR
+
+Davacı, davalı bankadan konut kredisi kullandığını, faizlerin düşmesi üzerine kredinin yeniden yapılandırıldığını, davalı banka tarafından dosya masrafı ve yapılandırma ücreti adı altında kesinti yapıldığını ileri sürerek, fazlaya ilişkin hakları saklı kalmak üzere şimdilik 1.280,00 TL’nin dava tarihinden itibaren işleyecek avans faizi ile birlikte davalıdan tahsiline karar verilmesini istemiş, ıslahla talep miktarını 4.494,67 TL’ye çıkarmıştır.
+Davalı, davanın reddini dilemiştir.
+Mahkemece, bozma ilamına uyularak yapılan yargılama sonunda davanın kabulü ile 4.494,67 TL’nin dava tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan tahsiline karar verilmiş; hüküm, davalı tarafından temyiz edilmiştir.
+1-Dosyadaki yazılara, kararın bozmaya uygun olmasına, delillerin takdirinde bir isabetsizlik bulunmamasına göre davalının aşağıdaki bendin kapsamı dışında kalan sair temyiz itirazlarının reddi gerekir.
+2-Dava, konut kredisi sözleşmesi nedeniyle davacıdan haksız olarak alınan masrafların tahsili istemine ilişkin olup, davada fazlaya ilişkin haklar saklı tutulmak suretiyle 1.280,00 TL’nin faizi ile birlikte tahsili talep edilmiş, ıslahla talep miktarı artırılmıştır. 6098 sayılı Borçlar Kanunu’nun 117.maddesi gereğince muaccel bir borcun borçlusu, alacaklının ihtarı ile mütemerrit olur. Dava konusu olayda davacının, davalıyı dava ve ıslah tarihlerinden önce temerrüde düşürdüğü ispat edilemediğine göre, mahkemece hükmedilen alacak miktarının, dava dilekçesi ile talep edilen miktarına dava tarihinden, ıslahla talep edilen miktarına ise ıslah tarihinden itibaren faiz yürütülmesi gerekirken, açıklanan husus göz ardı edilerek, tüm alacak miktarına dava tarihinden itibaren faiz yürütülmüş olması usul ve yasaya aykırı olup, bozmayı gerektirir.
+Ne var ki; yapılan bu yanlışlığın giderilmesi yeniden yargılama yapılmasını gerektirmediğinden kararın düzeltilerek onanması HMUK’un 438/7 maddesi gereğidir.
+SONUÇ : (1) no‘lu bent gereğince davalının sair temyiz itirazlarının reddine, (2) no‘lu bentte açıklanan nedenlerle mahkeme kararının “Hüküm” başlıklı bölümünde geçen “Davanın ıslah talebi doğrultusunda kabulüne 4.494,67 TL alacağın dava tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan alınıp davacıya verilmesine” söz ve rakamlarının karardan çıkarılarak, yerine “Davanın kabulü ile 4.494,67 TL alacağın, 1.280,00 TL’lik kısmına dava tarihi olan 8.1.2014 tarihinden, ıslahla artırılan 3.214,67 TL’lik kısmına ise ıslah tarihi olan 20.2.2014 tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan alınarak davacıya verilmesine” söz ve rakamlarının yazılmasına, hükmün düzeltilmiş bu şekliyle ONANMASINA, peşin alınan harcın istek halinde iadesine, 2.11.2015 gününde oybirliğiyle karar verildi.
