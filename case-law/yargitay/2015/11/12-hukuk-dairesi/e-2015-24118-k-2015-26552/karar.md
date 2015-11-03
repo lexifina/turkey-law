@@ -1,0 +1,13 @@
+12. Hukuk Dairesi 2015/24118 E. , 2015/26552 K.
+
+"İçtihat Metni"MAHKEMESİ : Kuşadası İcra Hukuk Mahkemesi
+TARİHİ : 16/06/2015
+NUMARASI : 2015/237-2015/220
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki borçlu tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+Borçlu vekilinin, diğer fesih nedenleri yanında; tebligat yapılmadığını ileri sürerek ihalenin feshi istemi ile icra mahkemesine başvurduğu, mahkemece şikayetin reddine karar verildiği anlaşılmaktadır.
+7201 sayılı Tebligat Kanunu'nun 11 ve Tebligat Kanunu'nun Uygulanmasına Dair Yönetmeliğin 18. maddeleri gereğince vekil ile takip edilen işlerde, tebligatın vekile yapılması zorunludur.
+Borçlunun, Kuşadası İcra Hukuk Mahkemesi'nin 2014/265 E. sayılı dosyasında yapmış olduğu şikayette kendisini Av. A.. U.. ile temsil ettirdiği görülmektedir. Bu durumda, yukarıda açıklanan maddeler gereğince, satış ilanının, vekile tebliği gerekir. Takip dosyasına ayrıca vekaletname sunulmamış olması, artık borçlunun takipte vekille temsil edildiği gerçeğini ortadan kaldırmaz. Öte yandan, vekilin satış kararından önce azledildiğine veya vekalet görevinden çekildiğine dair bir belge de bulunmamaktadır. Emredici nitelikteki bu düzenlemelerden kaynaklanan yasal zorunluluğa aykırı olarak, vekili varken asile gönderilen satış ilanı tebligatı yok hükmünde olup sonuç doğurmaz. Şu hale göre, vekil ile takip edilen işlerde vekile tebligat zorunlu olduğundan asile yapılan tebligatın usulüne uygun olup olmaması da sonuca etkili değildir.
+İİK.nun 127. maddesi gereğince taşınmaz satışlarında, satış ilanının bir örneği borçluya tebliğ edilmelidir. Borçluya satış ilanının tebliğ edilmemiş olması veya usulsüz tebliğ edilmesi Dairemizin süreklilik arz eden içtihatlarına göre başlı başına ihalenin feshi sebebi olup, borçlu vekiline satış ilanının tebliğ edilmemesi veya usulsüz tebliğ edilmesi de aynı hukuki sonuçları doğurur.
+O halde, mahkemece şikayetin kabulü ile ihalenin feshine karar verilmesi gerekirken istemin reddi yönünde hüküm tesisi isabetsizdir.
+SONUÇ : Borçlunun temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), bozma nedenine göre sair temyiz nedenlerinin incelenmesine yer olmadığına, peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 03.11.2015 gününde oybirliğiyle karar verildi.
