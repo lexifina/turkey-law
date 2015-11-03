@@ -1,0 +1,8 @@
+12. Ceza Dairesi 2015/9739 E. , 2015/16646 K.
+
+"İçtihat Metni"Mahkemesi : Asliye Ceza Mahkemesi
+Suç : 2863 sayılı Kanuna aykırılık
+
+2863 sayılı Kanuna aykırılık suçundan sanığın beraatine ilişkin hüküm, katılan vekili tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü:
+2863 sayılı Kanunun 4. maddesinde “haber verme zorunluluğu” başlığı altında taşınır ve taşınmaz kültür ve tabiat varlıklarını bulanların, malik oldukları veya kullandıkları arazinin içinde kültür ve tabiat varlığı bulunduğunu bilenlerin veya yeni haberdar olan malik ve zilyetlerin, bunu en geç üç gün içinde, en yakın müze müdürlüğüne veya köyde muhtara veya diğer yerlerde mülki idare amirlerine bildirmeye mecbur oldukları belirtilmiş, buna aykırı hareket edenlerin cezası aynı Kanunun 67/1 maddesinde düzenlenmiş olup, somut durumda, sanık ... suç tarihinde temyize gelmeyen sanıklar ile birlikte kazı yaptığı sırada yakalanması karşısında, 2863 sayılı Kanunun 4. maddesinde belirtilen üç günlük bildirim süresi içerisinde eserlerin ele geçirilmesi nedeniyle haber verme yükümlülüğüne aykırılık suçunun kanuni unsurlarının oluşmadığı, bu itibarla mahkemece sanığın beraatine karar verilmesinde bir isabetsizlik bulunmadığı anlaşılmakla,
+Bozma ilamına uyularak yapılan yargılama sonunda, sanığa atılı suçun unsurlarının oluşmadığı gerekçe gösterilerek mahkemece kabul ve takdir kılınmış olduğundan, katılan vekilinin, sanığın cezalandırılmasına karar verilmesi gerektiğine ilişkin temyiz itirazlarının reddiyle, beraate ilişkin hükmün isteme uygun olarak ONANMASINA, 03/11/2015 tarihinde oybirliğiyle karar verildi.
