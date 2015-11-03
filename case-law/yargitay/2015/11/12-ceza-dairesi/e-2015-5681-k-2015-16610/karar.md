@@ -1,0 +1,7 @@
+12. Ceza Dairesi 2015/5681 E. , 2015/16610 K.
+
+"İçtihat Metni"Mahkemesi :. Sulh Ceza Mahkemesi
+Suç :Trafik güvenliğini tehlikeye sokma
+
+Trafik güvenliğini tehlikeye sokma sanığın mahkumiyetine ilişkin hükmün, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+... Sulh Ceza Mahkemesi'nin 24.06.2014 tarih 2013/532 esas 2014/809 karar sayılı ilamı ile sanığın 2.700,00 TL adli para cezası ile cezalandırılmasına karar verildiği, kararın 17.10.2014 tarihinde kesinleşerek infaza verildiği, sanığın gerekçeli kararın tebliğine itiraz ederek karardan haberi olmadığı, bu nedenle temyiz hakkını kullanmak ve infazın durdurulması talebi üzere 23.01.2015 tarihli ek karar ile temyiz ve infazın durdurulması taleplerinin reddine karar verildiği, sanığın itirazı üzerine ... Ağır Ceza Mahkemesi'nin 10.02.2015 tarih ve 2015/72 D. iş sayılı kararı ile tebligat evrakındaki imzanın hükümlüye ait olup olmadığı hususunda bilirkişi incelemesi yaptırılarak neticesine göre infazın durdulması talebinin yeniden değerlendirilmesi gerekçesiyle ek kararın kaldırıldığı, karar doğrultusunda dosyanın bilirkişiye tevdii edildiği, bilirkişi tarafından ibraz edilen 17.02.2015 tarihli raporda, tebliğ mazbatasındaki imzanın sanığın elinden çıktığının bildirildiği anlaşılmakla, infazın durdurulması talebinin reddine karar verildiği, infazın durdurulması talebinin reddine ilişkin kararın, 25.02.2015 tarihinde tebliğ edildiği, karara karşı, itiraz veya temyiz bulunmadığından, dosyanın incelenmeksizin mahalline İADESİNE, 03.11.2015 tarihinde oybirliğiyle karar verildi.
