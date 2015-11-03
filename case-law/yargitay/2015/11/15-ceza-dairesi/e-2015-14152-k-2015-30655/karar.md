@@ -1,0 +1,17 @@
+15. Ceza Dairesi 2015/14152 E. , 2015/30655 K.
+
+"İçtihat Metni"
+Tebliğname No : 15 - 2015/279097
+
+İNCELENEN KARARIN;
+MAHKEMESİ : Bakırköy 14. Ağır Ceza Mahkemesi
+TARİHİ : 15/06/2015
+NUMARASI : 2015/161 (E) ve 2015/237 (K)
+SANIK : G.. A..
+SUÇ : Nitelikli dolandırıcılık
+
+Dosya incelenerek gereği düşünüldü;
+Dolandırıcılık suçunun oluşabilmesi için; failin bir kimseyi, kandırabilecek nitelikte hileli davranışlarla hataya düşürüp, onun veya başkasının zararına, kendisine veya başkasına yarar sağlaması gerekmektedir. Hile nitelikli bir yalandır. Fail tarafından yapılan hileli davranış belli oranda ağır, yoğun ve ustaca olmalı, sergileniş açısından mağdurun inceleme olanağını ortadan kaldıracak nitelikte bir takım hareketler olmalıdır. Kullanılan hileli davranışlarla mağdur yanılgıya düşürülmeli ve bu yanıltma sonucu yalanlara inanan mağdur tarafından sanık veya bir başkasına haksız çıkar sağlanmalıdır. Hilenin kandırıcı nitelikte olup olmadığı olaysal olarak değerlendirilmeli, olayın özelliği, fiille olan ilişkisi, mağdurun durumu, kullanılmışsa gizlenen veya değiştirilen belgenin nitelikleri ayrı ayrı nazara alınmalıdır.
+5237 sayılı TCK'nın 158/1-j bendinde, dolandırıcılık suçunun, Banka veya diğer kredi kurumlarınca tahsis edilmemesi gereken bir kredinin açılmasını sağlamak maksadıyla, işlenmesi, nitelikli hal olarak kabul edilmiştir. Bu suçun oluşabilmesi için, Kredi elde eden kişinin banka veya diğer kredi kurumu görevlilerini hile ile aldatmış olması gerekir. Krediyi alan kişinin aldatıcı herhangi bir eylemi olmaksızın, sırf banka elemanlarının kendi görevlerini layıkıyla yerine getirmemeleri yüzünden bir kredi açılmışsa, dolandırıcılıktan bahsedilemez, şartları varsa bankacılık suçundan bahsedilebilir. Bu suçun mağdurları banka ve diğer kredi kurumlarıdır. 5411 sayılı “Bankacılık Kanununun 3. maddesinde banka, 48. maddesinde ise kredinin tanımı yapılmıştır. Tahsis edilmemesi gereken bir kredinin açılmasını sağlama suçun konusudur. Kredinin tahsis edilmesinin gerekli olup olmadığı,kredi verecek kuruluşun mevzuatında öngörülen düzenlemeler çerçevesinde belirlenir. Fiil, sahte kıymet takdiri raporları veya gerçeğe aykırı belgeler, bilançolar düzenleyerek hileli davranışıyla bunları aldatmaktadır. Kredi kurumu banka olmamasına karşın faiz karşılığında olsun veya olmasın, kanunen borç vermeye yetkili kılınan kurumlar anlaşılır. Bu itibarla böyle bir yetkiye sahip olmayan bir kişi veya kuruluşa karşı bu fiilin işlenmesi hâlinde koşulları varsa, basit dolandırıcılık suçu söz konusu olacaktır.
+Sanık G.. A..'nin ...... Muhasebecilik firmasının sahibi olan temyiz dışı sanık E. G....ün yanında çalışmadığı halde, E...G.....'ün imzası ile çalışıyormuş ve düzenli geliri varmış gibi yazı aldığı, yine E... G....'e ait vergi levhasının örneğini de E... G..'ün bilgisi dahilinde alarak bankadan kredi talebinde bulunduğu, ancak banka görevlilerinin şüphelenip polis çağırması üzerine sanık G...’in yakalandığı, sanığın bu şekilde üzerine atılı suçu işlediğinin iddia edildiği olayda, sanık ve tanık beyanları ile tüm dosya kapsamına göre sanığın atılı suçu işlediği anlaşılmakla hakkında verilen mahkumiyet kararında bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın yerinde görülmeyen temyiz itirazlarının reddiyle, hükmün ONANMASINA, 03.11.2015 tarihinde oybirliğiyle karar verildi.
