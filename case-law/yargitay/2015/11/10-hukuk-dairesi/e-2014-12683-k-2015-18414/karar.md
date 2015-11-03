@@ -1,0 +1,4 @@
+10. Hukuk Dairesi 2014/12683 E. , 2015/18414 K.
+
+"İçtihat Metni"... Başkanlığı adına Av. ... ile 1-... Tem. Taş. Tic. Ltd. Şti. adına Av. ... 2-... Bel. Baş. adına Av. ... 3-... adına Av. ... aralarındaki dava hakkında ... 2. İş Mahkemesinden verilen 25.03.2014 günlü ve 2013/279-2014/181 Esas sayılı hükmün, temyizen incelenmesi davacı Kurum ve davalı ... Avukatları tarafından istenilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Davalı ... vekilinin temyizden feragat etmesi nedeniyle temyiz talebinin reddine dair 30.05.2014 tarihli ek kararın adı geçen avukata yöntemince tebliğine ilişkin telbigat mazbatası varsa dosya içine konulduktan, yoksa yöntemince tebliği ile temyiz süresinin geçmesi beklendikten sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, bu eksiklik giderilip dosya geldikten sonra temyiz itirazlarının incelenmesine, 03.11.2015 gününde oybirliğiyle karar verildi.
