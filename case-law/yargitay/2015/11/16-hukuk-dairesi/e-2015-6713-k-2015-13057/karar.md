@@ -1,0 +1,9 @@
+16. Hukuk Dairesi 2015/6713 E. , 2015/13057 K.
+
+"İçtihat Metni"MAHKEMESİ: İSTANBUL ANADOLU 12. ASLİYE HUKUK MAHKEMESİ
+TARİHİ : 30/12/2014
+NUMARASI : 2012/939-2014/691
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca duruşmalı olarak incelenmesi istenilmekle; duruşma için belli edilen gün ve saatte temyiz eden N.. A.. vekili Avukat M. D. ile aleyhine temyiz istenilen Hazine vekili Avukat M. A. geldiler. Gelenlerin yüzlerine karşı duruşmaya başlandı. Tarafların sözlü açıklamaları dinlendikten sonra duruşmanın bittiği bildirildi. Süresi içinde inceleme raporu ve dosyadaki belgeler okundu. GEREĞİ GÖRÜŞÜLDÜ:
+Kullanım kadastrosu sonucunda Alemdar-Adalı Mahallesi çalışma alanında bulunan 200 ada 30 ve 277 ada 4 parsel sayılı 389,32 ve 507,93 metrekare yüzölçümündeki taşınmazlar, beyanlar hanesine 6831 sayılı Yasa'nın 2/B maddesi uyarınca Hazine adına orman sınırları dışına çıkarıldığı, 200 ada 30 parselin davalılar B. ve N. (H. oğlu) A.'ın, 277 ada 4 parsel davalıların miras bırakan H. A.'ın tasarrufunda olduğu belirtilerek bahçe niteliği ile davalı Hazine adına tespit ve tescil edilmiştir. Davacı N.. A.. (İ. oğlu) taşınmazın fiili kullanıcısının kendisi olduğunu öne sürerek dava açmıştır. Mahkemece yapılan yargılama sonunda davanın reddine karar verilmiş; hüküm, davacı vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, Yargıtay duruşması için belirlenen 1.100,00 TL vekalet ücretinin temyiz eden davacı taraftan alınarak, duruşmada kendisini vekil ile temsil ettiren Hazineye verilmesine, temyiz karar harcı peşin yatırıldığından harç alınmasına yer olmadığına, 03.11.2015 gününde oybirliği ile karar verildi.
