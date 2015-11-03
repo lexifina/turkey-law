@@ -1,0 +1,4 @@
+10. Hukuk Dairesi 2015/18535 E. , 2015/18455 K.
+
+"İçtihat Metni"... Başkanlığı adına Av. ... ile ... San. Tic. ve Nak. A.Ş. adına Av. ... ve ... aralarındaki dava hakkında ... İş Mahkemesi'nden verilen 07.07.2015 günlü ve 2012/672-2015/502 sayılı hükmün, davacı Kurum ile davalı ... San. Tic. ve Nak. A.Ş. avukatları tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Davalı avukatı temyiz dilekçesinde duruşma yapılmasını istemiş olup, gider avansı alındığı halde duruşma için gerekli posta pulları dosya içerisinden çıkmamıştır. Hal böyle olunca davalı avukatının yatırdığı gider avansı kullanılarak duruşma yapılması için gerekli posta pulları temin edildikten sonra eklenerek gönderilmesi için dosyanın mahalline GERİ ÇEVRİLMESİNE, 03.11.2015 gününde oybirliğiyle karar verildi.
