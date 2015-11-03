@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2015/1492 E. , 2015/16565 K.
+
+"İçtihat Metni"Mahkemesi : Asliye Ceza Mahkemesi
+Suç : Taksirle öldürme
+
+Taksirle öldürme suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Olay tarihinde, sanığın idaresindeki kamyon ile gündüz vakti meskun mahalde bulunan iki yönlü yolda seyir halindeyken gidiş istikametine göre yolun solunda yer alan sokağa, karşı istikametten gelen ölenin sürücüsü olduğu motorsikletin önünü kapatacak şekilde dönüş yapması neticesinde motorsiklet sürücüsünün kamyonetin sağ arka tekerine çaparak öldüğü olayda;....Dairesi Raporu ve trafik bilirkişi raporu ile asli kusurlu olarak kazaya sebebiyet verdiği belirlenen sanığın kusur durumu, meydana gelen zararın ağırlığı dikkate alınarak temel ceza tayin edilirken alt sınırdan uzaklaşılması gerektiğinin gözetilmemesi aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafiinin sair temyiz itirazlarının reddine, ancak;
+Taksirle işlenen suçlarda uygulama yeri bulunmadığı gözetilmeden sanık hakkında 5237 sayılı TCK’nın 53/1. maddesindeki haklardan yoksun bırakılmasına karar verilmesi,
+Kanuna aykırı olup, sanığın temyiz itirazları bu nedenlerle yerinde görüldüğünden, hükmün bu sebepten dolayı 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince isteme uygun olarak BOZULMASINA, ancak yeniden yargılamayı gerektirmeyen bu konuda, aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden, hüküm fıkrasının hak yoksunluğu uygulamasına ilişkin 6. paragrafının hükümden çıkarılması suretiyle, eleştiri dışında sair yönleri usul ve kanuna uygun bulunan hükmün isteme uygun olarak DÜZELTİLEREK ONANMASINA, 03.11.2015 tarihinde oybirliğiyle karar verildi.
