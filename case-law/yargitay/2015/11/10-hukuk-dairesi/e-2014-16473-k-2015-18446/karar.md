@@ -1,0 +1,4 @@
+10. Hukuk Dairesi 2014/16473 E. , 2015/18446 K.
+
+"İçtihat Metni"... Başkanlığı adına Av. ... ile 1-... Mad. Tic. ve San. Ltd. Şti. 2-... adlarına Av. ... 3-... 4-... arasındaki dava hakkında ... 1. İş Mahkemesinden verilen 02.10.2013 günlü ve 2010/95-2013/946 sayılı hükmün, davacı ve davalılardan ..., Mad. Tic. ve San. Ltd. Şti. ile ... avukatları tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Uyap sisteminden yapılan kontrol sonucu davalı ...'nun mernis adresi olduğu tespit edilen ...Mah. 279/1 Sok. No:6/2 /... adresine gıyabi hükmün yöntemince tebliği edilerek, temyiz süresi geçtikten ve 01.10.2011 tarihinde yürürlüğe giren 6100 sayılı Hukuk Muhakemeleri Kanunu'nun geçici 3. maddesi yollamasıyla gerektiğinde Hukuk Usûlü Muhakemeleri Kanunu'nun 432. maddesindeki prosedür işletildikten sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, 03.11.2015 gününde oybirliğiyle karar verildi.
