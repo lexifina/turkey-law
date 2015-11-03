@@ -1,0 +1,12 @@
+10. Hukuk Dairesi 2015/18252 E. , 2015/18440 K.
+
+"İçtihat Metni"Mahkemesi : Bakırköy 19. İş Mahkemesi
+Tarihi : 08.06.2015
+No : 2014/226-2015/334
+
+Rücuan tazminat davasının yapılan yargılaması sonunda; davanın kısmen kabulüne ilişkin verilen kararın yasal süresi içinde temyizen incelenmesini tarafların avukatlarının istemesi ve davalı avukatının duruşma talep etmesi üzerine dosya incelenerek, işin duruşmaya tâbi olduğu anlaşılıp, duruşma için 03.11.2015 günü tayin edilerek taraflara çağrı kağıdı gönderildi. Duruşma günü davalı adına Naci Kunter Bozkurt ile karşı taraf adına Av. G. B. geldiler. Duruşmaya başlandı. Hazır bulunanların sözlü açıklamaları dinlenip duruşmaya son verilerek aynı günde, Tetkik Hâkimi ... ... tarafından düzenlenen raporla dosyadaki kâğıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+1-)21.07.2004 gün ve 25529 sayılı Resmi Gazete’de yayımlanarak, öngördüğü istisnalar dışındaki hükümleri yayım tarihinde yürürlüğe giren, 14.07.2004 tarih ve 5219 sayılı “Çeşitli Kanunlarda Değişiklik Yapılmasına Dair Kanun” ve ayrıca 5236 sayılı Kanun, katsayı artışı da uygulanmak suretiyle bu kanunların yürürlük tarihinden sonra yerel mahkemelerce verilen hükümler yönünden 2015 yılı için 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu’nun 427’nci maddesindeki temyiz (kesinlik) sınırını 2080,00 TL olarak değiştirmiştir.
+Alacağın bir kısmının dava edilmiş olması halinde temyiz (kesinlik) sınırının saptanmasında alacağın tamamının gözetilmesi; tümü dava konusu yapılan bir alacağın kısmen kabulünde ise temyiz (kesinlik) sınırının belirlenmesinde kabul ve reddedilen miktarların esas alınması, 6100 sayılı Hukuk Muhakemeleri Kanunu'nun Geçici 3. maddesi delaletiyle, 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu’nun 427’nci maddesi hükmü gereğidir.
+İnceleme konusu davada, ret edilen ve temyiz denetimine konu olan tutar 1569,76 TL olup yukarıda değinilen temyiz (kesinlik) sınırını aşmadığından, davacı avukatının temyiz dilekçesinin miktar itibariyle kesinlik nedeniyle REDDİNE,
+2-)Davalının avukatının temyiz talebi yönünden;
+Dosyadaki yazılara, hükmün Dairemizce de benimsenmiş bulunan yasal ve hukuksal gerekçeleriyle dayanağı maddi delillere ve özellikle bu delillerin takdirinde bir isabetsizlik görülmemesine göre, davalı avukatının yerinde bulunmayan temyiz itirazlarının reddiyle usul ve kanuna uygun olan hükmün ONANMASINA, aşağıda yazılı temyiz harcının davalıdan alınmasına, 03.11.2015 gününde oybirliği ile karar verildi.
