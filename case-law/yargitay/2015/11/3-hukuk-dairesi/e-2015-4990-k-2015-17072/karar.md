@@ -1,0 +1,10 @@
+3. Hukuk Dairesi 2015/4990 E. , 2015/17072 K.
+ELEKTRİK KAYIP KAÇAK BEDELİ
+
+"İçtihat Metni"Taraflar arasındaki alacak davasının mahkemece yapılan yargılaması sonucunda, davanın kabulüne yönelik olarak verilen hükmün, duruşmalı olarak incelenmesi davalı vekili tarafından istenilmekle; daha önceden belirlenen, 03.11.2015 tarihli duruşma günü için yapılan tebligat üzerine; temyiz eden davalı vekili Av.D..N.. geldi. Karşı taraf davacı vekili Av.H..E..K..geldi. Açık duruşmaya başlandı ve hazır bulunanların sözlü açıklamaları dinlenildikten sonra işin incelenerek karara bağlanması için saat 14.00'e bırakılması uygun görüldüğünden, belli saatte dosyadaki bütün kağıtlar okunarak, Tetkik Hakiminin açıklamaları dinlenip, gereği düşünüldü:
+
+Y A R G I T A Y K A R A R I
+Davacı vekili dilekçesinde, davalı şirketin müvekkili olan davacıdan kayıp kaçak bedeli adı altında haksız tahsilat yaptığını beyan ederek, 330.544,654 TL kayıp kaçak bedelinin avans faiziyle birlikte davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
+Davalı vekili savunmasında, alınan bedelin yürürlükteki mevzuata uygun olduğunu, bu davanın tarifeleri uygulamakla yükümlü davalıya değil, tarifeleri belirleyen EPDK'ya yöneltilmesi gerektiğini beyan ederek, davanın reddine karar verilmesini istemiştir.
+Mahkemece, davacının davasının kabulü ile ; 330.544,654 TL nin dava tarihi olan 21/02/2014 tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan alınarak davacıya ödenmesine karar verilmiş, verilen bu karar süresi içinde davalı vekili tarafından temyiz edilmiştir.
+Dosyadaki yazılara, kararın dayandığı delillerle kanuni gerektirici sebeplere ve özellikle delillerin takdirinde bir isabetsizlik görülmemesine göre, yerinde bulunmayan bütün temyiz itirazlarının reddi ile usul ve kanuna uygun olan hükmün ONANMASINA, Yargıtay duruşmasında vekille temsil edilen davacı taraf için duruşma tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi hükümlerine göre takdir edilen 1.100 TL vekalet ücretinin davalıdan alınıp davacı tarafa verilmesine, 16.934.25 TL bakiye temyiz harcının temyiz eden davalıya yükletilmesine, 03.11.2015 günü oybirliğiyle karar verildi.
