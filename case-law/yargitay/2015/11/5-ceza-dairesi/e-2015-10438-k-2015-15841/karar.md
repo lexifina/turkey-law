@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2015/10438 E. , 2015/15841 K.
+
+"İçtihat Metni"Tebliğname No : 5 - 2015/262211 TUTUKLU
+
+Uyuşturucu veya uyarıcı madde imal ve ticareti suçundan sanık Y.. Ç.. ve suç ortaklarının yapılan yargılanmaları sırasında; Aydın 1. Ağır Ceza Mahkemesiyle Aydın 3. (Kapatılan) Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Aydın 1. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Aydın 3. (Kapatılan) Ağır Ceza Mahkemesinin 09/07/2015 gün ve 2015/151 E. 2015/110 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, yüklenen suçun ağır cezalık işlerden olduğu, 5271 sayılı CMK'nın 102. maddesinde öngörülen tutuklama sürelerindeki sınırların aşılmadığı, sürdürülen tutuklama tedbirinin orantılı olduğu, tutuklama koşullarında bir değişiklik bulunmadığı ve bu aşamada bir mağduriyet ile hak ihlalinin söz konusu olmadığı anlaşılmakla, tahliye istemlerinin REDDİNE, karardan bir suretin istemde bulunana tebliğine, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 04/11/2015 tarihinde oybirliğiyle karar verildi.
