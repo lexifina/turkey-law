@@ -1,0 +1,8 @@
+12. Ceza Dairesi 2014/17741 E. , 2015/16662 K.
+
+"İçtihat Metni"Mahkemesi :Sulh Ceza Mahkemesi
+Suç : Trafik güvenliğini tehlikeye sokma
+
+Trafik güvenliğini tehlikeye sokma suçundan sanıkların mahkumiyetine ilişkin hüküm, sanıklar tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Olay tarihi olan 26.06.2010 günü, katılan ... sevk ve idaresindeki aracı ile seyir halinde iken, idarelerindeki araçlarıyla arka arkaya seyreden ve baba oğul olan sanıklar ... ve ... ile trafik meselesinden tartıştıkları, .... Polis Merkezi Amirliğine giderek şikayetçi olan katılanın verdiği ifadesinde, her iki sanığın araçlarıyla kendi aracını sıkıştırdığını ve bu şekilde durmasını sağladıklarını, bundan sonrada sanıkların kendisine hakaret ettiğini ve sanık ...kendisini tehdit ettiğini beyan ederek sanıklardan şikayetçi olduğu, katılanın aracında bulunan eşinin ifadelerinin de beyanlarının bu yönde olduğu, bu nedenlerle sanıkların üzerlerine atılı suçun yasal unsurlarının oluştuğu, sanıkların eylemleri ile yarattıkları tehlikenin ağırlığı gözetildiğinde, sanıklar hakkında hükmün açıklanmasının geri bırakılmasına yer olmadığına karar verilmesinde isabetsizlik bulunmadığından; bu hususta bozma öneren tebliğname görüşüne iştirak edilmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanıkların, atılı suçu işlemediklerine, bu nedenle beraatlerine karar verilmesi gerektiğine ilişkin temyiz itirazlarının reddiyle, hükmün isteme aykırı olarak ONANMASINA, 03.11.2015 tarihinde oybirliği ile karar verildi.
