@@ -1,0 +1,7 @@
+5. Ceza Dairesi 2015/10408 E. , 2015/15842 K.
+
+"İçtihat Metni"Tebliğname No : 5 - 2015/265898
+
+Kasten yaralama ve silahla tehdit suçlarından sanık B.. K.. ve suç ortaklarının yapılan yargılanmaları sırasında; Tavşanlı 2. Asliye Ceza Mahkemesiyle Tavşanlı Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+Tavşanlı Ağır Ceza Mahkemesinin itiraz üzerine verdiği 09/07/2015 gün ve 2015/334 Değişik İş sayılı kararın zımni görevsizlik kararı niteliğinde olduğu gözetilerek yapılan incelemede;
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçların niteliğine, iddianamede olayın anlatılış biçimine ve Tavşanlı 2. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Tavşanlı Ağır Ceza Mahkemesinin 09/07/2015 gün ve 2015/334 Değişik İş sayılı GÖREVSİZLİK kararının KALDIRILMASINA, 5271 sayılı CMK'nın 102. maddesinde öngörülen tutuklama sürelerindeki sınırların aşılmadığı, sürdürülen tutuklama tedbirinin orantılı olduğu, tutuklama koşullarında bir değişiklik bulunmadığı, dosyanın esastan incelenmesi sırasında hukuki durumunun yeniden değerlendirileceği ve bu aşamada bir mağduriyet ile hak ihlalinin söz konusu olmadığı anlaşılmakla, tahliye istemlerinin şimdilik REDDİNE, karardan bir suretin istemde bulunana tebliğine, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 04/11/2015 tarihinde oybirliğiyle karar verildi.
