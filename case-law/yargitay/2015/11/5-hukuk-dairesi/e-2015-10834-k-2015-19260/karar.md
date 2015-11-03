@@ -1,0 +1,14 @@
+5. Hukuk Dairesi 2015/10834 E. , 2015/19260 K.
+
+"İçtihat Metni"MAHKEMESİ : Kars 1. Asliye Hukuk Mahkemesi
+TARİHİ : 16/10/2014
+NUMARASI : 2014/716-2014/794
+
+Taraflar arasındaki 4650 Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın baraj gölü rezervuar alanı olarak tapudan terkini davasının kabulüne dair verilen yukarıda tarih ve numaraları yazılı hükmün Yargıtayca incelenmesi taraf vekillerince verilen dilekçeler ile istenilmiş, davacı idare vekili de temyiz dilekçesinde duruşma isteminde bulunmuş olmakla, duruşma için belirlenen 03.11.2015 günü usulüne göre çağrı kağıdı gönderilmesine rağmen gelmediklerinden taraf vekillerinin yokluklarında incelemenin evrak üzerinden yapılmasına karar verilerek dosyadaki kağıtlar okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü.
+Dava, 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın baraj gölü rezervuar alanı olarak tapudan terkini istemine ilişkindir.
+Mahkemece davanın kabulüne karar verilmiş; hüküm, taraf vekillerince temyiz edilmiştir.
+Bilirkişi incelemesi yaptırılmıştır. Taşınmazın tarım arazisi niteliğinde kabulü ile olduğu gibi kullanılması halinde getireceği net geliri üzerinden bilimsel yolla değerinin tesbit edilmesi yöntem olarak doğrudur.
+Bu nedenle davacı idare vekilinin tüm, davalı vekilinin ise aşağıdaki bent dışında kalan sair temyiz itirazları yerinde değildir. Şöyle ki;
+Taşınmazın değeri belirlenirken, üretim giderlerine idarecilik giderleri ve sermaye faizinin eklenmesi sureti ile üretim gideri yüksek alınarak kamulaştırma bedelinin düşük tespiti,
+Doğru görülmemiştir.
+Davalı vekilinin temyiz itirazları yerinde olduğundan hükmün açıklanan nedenle HUMK’nun 428.maddesi gereğince BOZULMASINA, davalılardan peşin alınan temyiz harçlarının istenildiğinde iadesine, davacı idareden peşin alınan temyiz ve taraflardan peşin alınan temyize başvurma harçlarının Hazineye irad kaydedilmesine, 03/11/2015 gününde oybirliğiyle karar verildi.
