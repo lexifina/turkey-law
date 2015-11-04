@@ -1,0 +1,8 @@
+12. Ceza Dairesi 2014/16967 E. , 2015/16826 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Trafik güvenliğini tehlikeye sokma
+
+Trafik güvenliğini tehlikeye sokma suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Kasıtlı suçlar açısından temel cezanın belirlenmesinde TCK’nın 61/1. maddesinde yer alan ölçütlerden olan failin kastı, suçun işleniş biçimi ile meydana gelen tehlikenin ağırlığı nazara alınmak suretiyle TCK’nın 3/1. maddesi uyarınca işlenen fiilin ağırlığıyla orantılı olacak şekilde maddede öngörülen alt ve üst sınırlar arasında hakkaniyete uygun bir cezaya hükmolunması gerekirken, benzer suçtan tekerrüre esas sabıkası bulunan sanığın olaydan yaklaşık 3 saat sonraki ölçüme göre 1,90 promil alkollü halde seyir halindeyken, yaklaştığı ışık kontrollü kavşakta seyir yönüne kırmızı ışık yanması nedeniyle beklemekte olan bir başka araca duramayarak arkadan çarptığı ve olay yerinden kaçmak istediği an kolluk görevlilerinde durdurulduğu olayda, sanığın kastının yoğunluğu, suçun işleniş biçimi, almış olduğu alkolün miktarı ve meydana gelen tehlikenin ağırlığı gözetilerek, alt sınır aşılarak hak ve nasafete uygun bir ceza yerine alt sınırdan ceza tayini aleyhe temyiz bulunmadığından bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın suçun unsurları itibarıyla oluşmadığına ve eksik incelemeye ilişkin temyiz itirazlarının reddiyle, hükmün eleştirilen husus dışında isteme uygun olarak ONANMASINA, 04.11.2015 tarihinde oybirliğiyle karar verildi.
