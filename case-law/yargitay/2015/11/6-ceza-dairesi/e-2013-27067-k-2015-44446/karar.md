@@ -1,0 +1,8 @@
+6. Ceza Dairesi 2013/27067 E. , 2015/44446 K.
+
+"İçtihat Metni"MAHKEMESİ : Ağır Ceza Mahkemesi
+SUÇLAR : Yağma, hakaret, mala zarar verme
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya görüşüldü:
+Sanığın, yağma eylemini, gece vakti ve işyerinde işlediğinin anlaşılıp, kabul edilmesi karşısında; olayda birden fazla nitelikli halin gerçekleşmiş olması ve aynı Yasanın 61. maddesi gereğince temel ceza belirlenirken alt sınırdan uzaklaşılması gerektiğinin gözetilmemesi ile değerin azlığının, 5237 sayılı Yasaya özgü ayrı ve yeni bir kavram olduğu, Yasa koyucunun amacı ile suçun işleniş biçimi, olayın özelliği ve sanığın özgülenen kastı da gözetilmek suretiyle, daha çoğunu alma olanağı varken yalnızca gereksinimi kadar ve değer olarak da gerçekten az olan şeylerin alınması durumunda, yasal ve yeterli gerekçeleri de açıklanarak uygulanabileceği gözetilmeden, somut olayda koşulları bulunmadığı halde, 150/2. maddesinin düzenleniş amacının dışında yorumlar getirilerek cezadan indirim yapılması ve ayrıca adli sicil kaydına göre tekerrüre esas hükümlülüğü bulunduğu halde hakkında 5237 sayılı Yasanın 58/6-7. maddesi ile uygulama yapılmaması karşı temyiz olmadığından bozma nedeni yapılmamıştır.
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan elverişli kanıtlara, gerekçeye ve Hakimler Kurulunun takdirine göre, sanık ... savunmanının temyiz itirazları yerinde görülmemiş olduğundan reddiyle, eleştiriler dışında, diğer yönleri usul ve yasaya uygun bulunan hükmün, tebliğnameye aykırı olarak ONANMASINA, 04.11.2015 tarihinde oybirliğiyle karar verildi.
