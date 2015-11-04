@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2014/23137 E. , 2015/16828 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle öldürme
+
+Taksirle öldürme suçundan sanığın mahkumiyetine ilişkin hüküm, sanık, katılan .. vekili ve katılanlar .. ile .. tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın kusura ve hükmün açıklanmasının geri bırakılması kararı verilmesi gerektiğine; katılan ...vekili ve diğer katılanların kusura, ceza miktarına, sanık hakkında TCK'nın 50. ve 62. maddelerinin uygulanmaması gerektiğine ilişkin sair temyiz itirazlarının reddine, ancak;
+1-Yargıtay Ceza Genel Kurulu'nun 07/07/2009 tarih 2009/9-62-191 sayılı kararında da vurgulandığı üzere, taksirli suçlar açısından temel cezanın belirlenmesinde TCK'nın 61/1. maddesinin (b) bendinde yer alan ''suçun işlenmesinde kullanılan araçlar'' ve (g) bendinde yer alan "failin güttüğü amaç ve saik" gerekçelerine dayanılamayacağının gözetilmemesi,
+2-Sanık hakkında tayin olunan adli para cezasının taksitlendirilmesi sırasında taksitlendirme aralıklarının gösterilmeyerek infazda tereddüt oluşturulması,
+İsabetsiz olup, hükmün bu nedenlerle 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA; ancak, yeniden yargılamayı gerektirmeyen bu hususlarda, aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden; sanığa verilen temel cezanın belirlenmesinde gösterilen diğer gerekçeler yasal ve yeterli olduğundan, hüküm fıkrasının temel cezanın belirlenmesine ilişkin ilk bendindeki ''suçun işlenmesinde kullanılan araç” ve “sanığın amacı" ibarelerinin çıkartılması ve taksitlendirmeye ilişkin 5. bentteki “20 eşit taksitte” ibaresinden önce gelmek üzere “birer ay ara ile” ibaresinin getirilmesi suretiyle, sair yönleri usul ve kanuna uygun bulunan hükmün isteme uygun şekilde DÜZELTİLEREK ONANMASINA, 04.11.2015 tarihinde oybirliğiyle karar verildi.
