@@ -1,0 +1,13 @@
+11. Hukuk Dairesi 2015/4589 E. , 2015/11516 K.
+
+"İçtihat Metni"MAHKEMESİ : ANKARA 4. ASLİYE TİCARET MAHKEMESİ
+TARİHİ : 04/10/2013
+NUMARASI : 2012/393-2013/447
+
+Taraflar arasında görülen davada Ankara 4. Asliye Ticaret Mahkemesi’nce verilen 04/10/2013 tarih ve 2012/393-2013/447 sayılı kararın Yargıtayca incelenmesi davalı vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi Sonay Demiralp Yavaş tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, TEDAŞ'ın özelleştirme kapsamına alınması ve 20 ayrı dağıtım şirketine ayrılması kapsamında müvekkili ile davalı arasında 24.07.2006 tarihinde "İşletme Hakkı Devir Sözleşmesi" akdedildiğini, anılan sözleşmenin 7.1, 7.2, 7.3, 7.4, 7.5 ve 7.6 maddelerinde dağıtım faaliyetinin yürütülmesi amacıyla gerçekleştirilen iş ve işlemlerden kaynaklanan sorumluluğun dönemsel olarak paylaştırıldığını, davalının sözleşme öncesi gerçekleştirdiği işlemler nedeniyle açılan tazminat davası nedeniyle Samsun İş Mahkemesi'nin 2003/982 E.- 2005/484 K.sayılı kararına istinaden müvekkilinin 12.175,69TL ödediğini ileri sürerek, bu meblağın ödeme tarihinden itibaren işleyecek avans faiziyle davalıdan rücuen tahsilini talep ve dava etmiştir.
+Davalı vekili, davacı şirketin özelleştirilmesinin hisse satışı suretiyle gerçekleştirildiğini, "İhale Şartnamesi ve Hisse Satış Sözleşmesi" hükümleri uyarınca müvekkilinden talepte bulunulamayacağını, ayrıca davacı tarafından düzenlenen devre esas bilanço ile geçmişe yönelik borç ve alacak işlemlerinin kesinleştirildiğini savunarak, davanın reddini istemiştir.
+Mahkemece, iddia, savunma, benimsenen bilirkişi raporu ve tüm dosya kapsamına göre, İşletme Hakkı Devir Sözleşmesi'nin 7. maddesinin 7.4 ve 7.6 bendlerine dayanarak rücu talebinde bulunabileceği gerekçesiyle, davanın kabulü ile 12.175,69 TL'nin ödeme tarihinden itibaren avans faiziyle davalıdan tahsiline karar verilmiştir.
+Kararı, davalı vekili temyiz etmiştir.
+Dava dosyası içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre, davalı vekilinin tüm temyiz itirazları yerinde değildir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davalı vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı bakiye 624,00 TL temyiz ilam harcının temyiz edenden alınmasına, 04/11/2015 tarihinde oybirliğiyle karar verildi.
