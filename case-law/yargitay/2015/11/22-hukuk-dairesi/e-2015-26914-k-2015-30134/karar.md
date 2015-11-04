@@ -1,0 +1,6 @@
+22. Hukuk Dairesi 2015/26914 E. , 2015/30134 K.
+
+"İçtihat Metni"Davacı S.. Y.. adına Avukat N. K.. ile G... Turistik Restaurant İşletmeleri Ltd. Şti. adına Avukat B.A.. aralarındaki dava hakkında İstanbul 11. İş Mahkemesinden verilen 04.06.2014 tarihli ve 2014/120 esas 2014/513 sayılı kararı Dairenin 20.05.2015 tarihli ve 2015/13283 esas 2015/17985 karar sayılı ilamıyla ONANMASINA karar verilmiştir. Davacı avukatınca kararın maddi hataya dayandığı gerekçesiyle ortadan kaldırılması istenilmiş olmakla dosya incelendi, gereği konuşulup düşünüldü:
+YARGITAY KARARI
+
+Dosya içeriğine göre, davacının 27.11.2012 tarihli mahkemenin tavzih kararını temyiz dilekçesinin Dairemizin 12.12.2013 tarihli bozma kararında davacının tüm temyiz itirazlarının reddedildiği belirtilerek değerlendirildiği, Dairemizce temyiz incelemesi sonucunda verilen kararda maddi hata saptanamadığı gibi, maddi hataya dayandığı ileri sürülen hususun hukuki takdire ilişkin olduğu ve 5521 sayılı İş Mahkemeleri Kanunu’nun 8. maddesi gereğince İş Mahkemelerinin kararları ile ilgili Yargıtay kararlarına karşı karar düzeltme istenemeyeceği de dikkate alınarak davalı vekilinin dilekçesinin REDDİNE, 04.11.2015 gününde oybirliği ile karar verildi.
