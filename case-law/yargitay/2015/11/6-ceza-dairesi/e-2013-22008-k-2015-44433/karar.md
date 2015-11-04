@@ -1,0 +1,10 @@
+6. Ceza Dairesi 2013/22008 E. , 2015/44433 K.
+
+"İçtihat Metni"MAHKEMESİ : Ağır Ceza Mahkemesi
+SUÇ : Yağma
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya görüşüldü:
+
+Oluş ve dosya kapsamına göre; olaydan 1 ay önce sanık ... kullanmış olduğu telefondan, katılana mesaj atarak ve arayarak ilişki kurmaya çalıştığı, katılanın bu mesajlara karşılık verdiği, yaklaşık bir ay boyunca birbirlerine cinsel içerikli mesajlar gönderdikleri, olay günü sanık İzlem'in katılanı arayarak birlikte olmak istediğini söylemesi üzerine, dışarda biryerde buluşup, birlikte sanık İzlem'in evine gittikleri, yapmış oldukları plan gereğince diğer sanıklar ... ve ...'un evin bir başka odasında saklandıkları, katılanın yatak odasına geçtiği sırada sanıklar ... ve ...'un odaya girdikleri, sanık ...'ın “kurban kendi ayağıyla geldi, karımla birlikte olmaya geldin, ama seni yakaladık” dediği, yanlarında zincirle bağlı bir köpek tuttukları, katılandan, ceplerini boşaltmasını istedikleri, katılanın cebindeki 2 adet cep telefonu ve 2000.-TL parayı sanıklara verdiği, daha sonra sanıkların tekme ve yumrukla katılanı darp etmeye başladıkları, ellerindeki bıçakla bacaklarına vurdukları, sigara yakıp, katılanın bacağında söndürdükleri, sanık ...'un da zincirini elinde tuttuğu köpeği katılanın üzerine saldığı, köpeğin katılanı başından ısırdığı, daha sonra katılana 3 adet boş senet imzalattıkları, sanık ...'ın “gerekirse evini arabanı satıp, senetleri ödeyeceksin, yoksa mafyaya veririz” dediği, sanık İzlem'in annesinin katılanı görerek, “ben bunu tanıyorum, yazıktır, bırakın gitsin” demesi üzerine katılanı serbest bıraktıklarının anlaşılması karşısında; sanıkların üzerlerine atılı yağma suçunun sübut bulduğu gözetilmeksizin, olayda sanıkların mal edinme ve haksız menfaat sağlama amaçlarının olmadığı gerekçesiyle yazılı biçimde beraatlerine karar verilmesi,
+
+Bozmayı gerektirmiş, katılan ....vekilinin temyiz itirazı bu bakımdan yerinde görülmüş olduğundan, hükmün açıklanan nedenlerle isteme aykırı olarak BOZULMASINA, 04.11.2015 tarihinde oybirliğiyle karar verildi.
