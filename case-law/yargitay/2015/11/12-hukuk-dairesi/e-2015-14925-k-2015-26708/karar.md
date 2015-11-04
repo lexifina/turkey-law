@@ -1,0 +1,13 @@
+12. Hukuk Dairesi 2015/14925 E. , 2015/26708 K.
+
+"İçtihat Metni"MAHKEMESİ : Antalya 3. İcra Hukuk Mahkemesi
+TARİHİ : 21/01/2015
+NUMARASI : 2015/35-2015/53
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki alacaklı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Kambiyo senetlerine mahsus haciz yolu ile icra takibinde, kendisine haciz ihbarnamesi gönderilen D.. T.. Tarım San. Ve Tic. A.Ş icra mahkemesine başvurusunda, 2. haciz ihbarnamesinin usulsüz tebliğ edildiğini ileri sürerek tebliğ tarihinin düzeltilmesini istediği, mahkemece şikayetin kabulüne karar verildiği görülmektedir.
+7201 sayılı Tebligat Kanunu'nun 32.maddesi gereğince tebliğ, usulüne aykırı yapılmış olsa bile muhatabı tebliğe muttali olmuş ise muteber sayılır. Muhatabın beyan ettiği tarih, tebliğ tarihi olarak kabul edilir.
+Haciz ihbarında bulunulan 3.kişinin kendisine gönderilen haciz ihbarı tebliğ işleminin usulsüz olduğunu ileri sürmesi İİK'nun 16. maddesi anlamında bir "şikayet" olup, aynı Yasanın 16/l. maddesi gereğince bu şikayetini işlemi öğrenme tarihinden itibaren 7 günlük sürede icra mahkemesine yapması gerekir.
+Hukuk Genel Kurulu'nun 05.06.1991 tarih ve 1991/12-258 Esas-1991/344 Karar sayılı ilamında da vurgulandığı üzere, seçilen takip şekline göre borçlunun icra dairesine itiraz etmesinden ayrı olarak yedi günlük şikayet süresi içinde tebliğ tarihinin düzeltilmesi için icra mahkemesine başvurması zorunludur.
+Somut olayda, 3.kişi icra mahkemesine yaptığı 12.01.2015 tarihli başvurusunda; 2. haciz haciz ihbarnamesinden 05.11.2014 tarihinde haberdar olduklarını belirterek 27.10.2014 tarihinde tebliğ edilen 2. haciz ihbarnamesinden tebliğ tarihinin öğrenme tarihi olan 05.01.2014 olarak düzeltilmesini istemiş ise de; anılan haciz ihbarnamesine karşı şikayetçinin 03.11.2014 tarihinde düzenlediği itiraz dilekçesini 05.11.2014 günü icra müdürlüğüne sunduğu görülmektedir. Bu durumda 3.kişinin icra mahkemesine yaptığı 12.01.2015 tarihli başvurunun İİK'nun 16/1. maddesinde öngörülen yedi günlük süreden sonra olduğu dikkate alınarak şikayetin süre aşımı nedeniyle reddine karar verilmesi gerekirken, işin esasının incelenerek yazılı şekilde kabulü yönünde hüküm tesisi isabetsizdir.
+SONUÇ : Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 04/11/2015 gününde oybirliğiyle karar verildi.
