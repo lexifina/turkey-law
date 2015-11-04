@@ -1,0 +1,9 @@
+21. Ceza Dairesi 2015/12519 E. , 2015/4573 K.
+
+"İçtihat Metni"Tebliğname No : 11 - 2014/116446
+MAHKEMESİ : Çorlu 2. Asliye Ceza Mahkemesi
+TARİHİ : 22/01/2014
+NUMARASI : 2013/39 (E) ve 2014/3 (K)
+SUÇ : Mühür bozma
+
+Yüklenen suçun unsurları itibariyle oluşmadığı dosya içeriğine uygun şekilde gerekçeleri gösterilerek mahkemece kabul ve takdir kılınmış olduğundan, katılan vekilinin yerinde görülmeyen temyiz itirazlarının reddiyle hükmün istem gibi ONANMASINA, 04.11.2015 gününde oybirliği ile karar verildi.
