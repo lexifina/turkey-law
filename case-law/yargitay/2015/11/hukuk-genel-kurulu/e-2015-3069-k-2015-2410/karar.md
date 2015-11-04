@@ -1,0 +1,6 @@
+Hukuk Genel Kurulu 2015/3069 E. , 2015/2410 K.
+
+"İçtihat Metni"MAHKEMESİ :Fikri ve Sınaî Haklar Hukuk Mahkemesi
+
+Taraflar arasındaki "marka hakkına tecavüzün önlenmesi ve tazminat" davasından dolayı, bozma üzerine direnme yoluyla; Ankara 2. Fikrî ve Sınaî Haklar Hukuk Mahkemesince verilen 27.03.2013 gün ve 2013/31 Esas, 2013/69 Karar sayılı kararın bozulmasını kapsayan ve Yargıtay Hukuk Genel Kurulu'ndan çıkan 18.02.2015 gün ve 2013/11-1358 Esas, 2015/820 Karar sayılı ilamın, karar düzeltilmesi yoluyla incelenmesi davalı vekili tarafından verilen dilekçe ile istenilmiş olmakla; Hukuk Genel Kurulunca dilekçe, düzeltilmesi istenen ilam ve dosyadaki ilgili bütün kağıtlar okunduktan sonra gereği görüşüldü:
+Temyiz ilamında gösterilen gerektirici nedenlere göre 6217 sayılı Kanunun 30.maddesi ile 6100 sayılı Hukuk Muhakemeleri Kanununa eklenen “Geçici madde 3” atfıyla uygulanmakta olan 1086 sayılı Hukuk Usulü Muhakemeleri Kanununun 440.maddesinde sayılan sebeplerden hiçbirisine uygun olmayan karar düzeltme isteğinin REDDİNE, aynı Kanunun 442/3. ve 4421 sayılı Kanunun 4/b-1 maddeleri gereğince takdiren 248,00 TL para cezasının karar düzeltme isteyenden alınarak hazineye gelir kaydedilmesine, Harçlar Kanunu uyarınca karar düzeltme harcı peşin alındığından başkaca harç alınmasına mahal olmadığına, 04.11.2015 gününde oybirliği ile karar verildi.
