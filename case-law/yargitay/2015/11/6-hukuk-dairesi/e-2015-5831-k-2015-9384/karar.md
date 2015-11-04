@@ -1,0 +1,11 @@
+6. Hukuk Dairesi 2015/5831 E. , 2015/9384 K.
+
+"İçtihat Metni"MAHKEMESİ : Beykoz Sulh Hukuk Mahkemesi
+TARİHİ : 03/03/2015
+NUMARASI : 2013/148-2015/300
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı kira bedelinin tespiti davasına dair karar, davalı tarafından süresi içinde temyiz edilmiş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+
+Dava, kira bedelinin tespiti istemine ilişkindir. Mahkemece, davanın kısmen kabulüne karar verilmiş, hüküm davalı vekili tarafından temyiz edilmiştir.
+1-Dosya kapsamına, toplanan delillere, mevcut deliller mahkemece takdir edilerek karar verilmiş olmasına ve takdirde de bir isabetsizlik bulunmamasına göre davalı vekilinin aşağıda yazılı bent kapsamı dışında kalan temyiz itirazları yerinde değildir.
+2-492 Sayılı Harçlar Yasasında kira tesbit davalarında harcın aylık kira parasına göre mi, yoksa yıllık kira parasına göre mi hesap edileceğine dair bir açıklık bulunmamaktadır. 07.07.1965 tarih ve 5/5 Sayılı İçtihadı Birleştirme Kararında, en kısa ve en az külfetli bir usul uygulanması, en az masraf yapılması ilkesinden hareket edilerek, aylık kira parası esas alınmak suretiyle görevli mahkemenin tayin edileceği kabul edildiğinden aylık kira parasının tesbitine ilişkin davalarda da aynı ilkelere dayanılarak aylık kira farkı üzerinden harç alınması gerekeceği sonucuna varılmıştır. Bu durumda mahkemece aylık kira farkı üzerinden harç alınması gerekirken yıllık kira bedeli üzerinden harç tahsiline karar verilmesi de doğru değildir. Ancak bu yanlışlığın düzeltilmesi için hükmün bozularak yeniden yargılama yapılmasında usul ekonomisi açısından yarar görülmediğinden harç ile ilgili hükmün "Yargılama harcı 563,55 TL'nin peşin alınan 43,10-TL'den mahsubu ile kalan 520,45-TL harcın davalı tarafından tamamlanmasına," ibaresinin çıkarılarak "Yargılama harcı 46,97 TL'nin peşin alınan 24,30-TL'den mahsubu ile kalan 22,67 TL harcın davalı tarafından tamamlanmasına," ibaresinin eklenerek hükmün 6100 Sayılı HMK.ya 6217 Sayılı Kanunla eklenen geçici 3.madde hükmü gözetilerek HUMK.nın 438/7. maddesi gereğince değiştirilerek ve düzeltilerek ONANMASINA ve aşağıda yazılı temyiz harcının temyiz edenden alınmasına, 04.11.2015 tarihinde oybirliğiyle karar verildi.
