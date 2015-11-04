@@ -1,0 +1,15 @@
+5. Hukuk Dairesi 2015/7365 E. , 2015/19396 K.
+
+"İçtihat Metni"MAHKEMESİ : Nizip 1. Asliye Hukuk Mahkemesi
+TARİHİ : 27/11/2014
+NUMARASI : 2014/668-2014/1202
+
+Taraflar arasındaki kamulaştırmasız el atılan taşınmazların bedellerinin tahsili davasından dolayı yapılan yargılama sonunda: Davanın kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca incelenmesi, davalı idare vekilince verilen dilekçe ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü.
+
+Dava, kamulaştırmasız el atılan taşınmazların bedellerinin tahsili istemine ilişkindir.
+Mahkemece, davanın kabulüne karar verilmiş; hüküm, davalı idare vekilince temyiz edilmiştir.
+Mahallinde yapılan keşif sonucu, taşınmazların dava tarihindeki değerinin biçilmesinde ve alınan rapor uyarınca bedelinin tahsiline karar verilmesinde bir isabetsizlik görülmemiştir. Ancak;
+Başvuru harcının davacı üzerinde bırakılması gerektiği dikkate alınmadan davalı idareye yüklenmesi,
+Doğru değilse de; bu yanılgının giderilmesi yeniden yargılama yapılmasını gerektirmediğinden,
+Gerekçeli kararın hüküm fıkrasının 7 nolu bendindeki (25,20 TL başvuru harcı ve) ile (olmak üzere toplam 975,20 TL) kelimeleri ve rakamlarının hükümden çıkartılmasına,
+Hükmün böylece DÜZELTİLEREK ONANMASINA, peşin alınan temyiz harcının istenildiğinde iadesine ve temyize başvurma harcının Hazineye irad kaydedilmesine, 04/11/2015 gününde oybirliğiyle karar verildi.
