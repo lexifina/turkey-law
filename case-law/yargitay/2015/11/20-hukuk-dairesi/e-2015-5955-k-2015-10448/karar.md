@@ -1,0 +1,15 @@
+20. Hukuk Dairesi 2015/5955 E. , 2015/10448 K.
+
+"İçtihat Metni"MAHKEMESİ : ...Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki sıra cetveline itiraza ilişkin davada ... İcra Hukuk ve ... 2. Asliye Hukuk Mahkemelerince ayrı ayrı görevsizlik kararı verilmesi nedeni ile yargı yerinin belirlenmesi için gönderilen dosya içindeki tüm belgeler incelendi, gereği düşünüldü:
+
+K A R A R
+
+Dava, sıra cetvelinde sıraya itiraza ilişkindir.
+Davacı, ... 1. İcra Müdürlüğünün 2014/1520 E. sayılı dosyasında rehin alacaklısı ... Bankası TAO'nun rehin sözleşmesi gereğince borçlu ... Kılınç'a ait 32 LK 316 plaka sayılı araç için rehnin paraya cevrilmesi yoluyla icra takibi yaptığını, rehinli aracın 26/05/2014 tarihinde 44.000,00.-TL bedelle satışı yapıldığını ve ihalenin kesinleştiğini, ihale bedelinin araç üzerinde bulunan tüm alacaklıların alacağını karşılamadığından İİK'nın 140 maddesi gereğince derece kararı ve sıra cetveli düzenlendiğini, sıra cetvelinde ... Bankasının 1. sıraya yazıldığını, bu konuda bir ihtilaf olmadığını, ancak müvekkili bankanın aynı borçludan olan kredi kartı alacağını tahsil için 11/02/2013 tarihinde ... 3 İcra Müdürlüğünün 2013/744 E. sayılı dosyası ile icra takibi başlattığını, dosyanın halen derdest olduğunu, müvekkili bankanın bu dosyadan olan alacağının 7. sıraya konulduğunu, 7. sıraya koyma işleminin usule ve yasaya aykırı olduğunu, ... Bankasının 3. İcra Müdürlüğünün 2013/744 E. sayılı dosya alacağının da 1. İcra Müdürlüğü dosyasındaki alacakla birleştirilerek 1. sıraya yazılması gerektiğini belirterek sıra cetvelindeki sırasına itiraz istemiştir.
+... İcra Hukuk Mahkemesi, İİK'nın 142. maddesinden kaynaklanan sıra cetveline itiraz davasının genel mahkemelerde görülmesi gerektiği gerekçesi ile görevsizlik kararı vermiştir.
+... 2. Asliye Hukuk Mahkemesi ise, davacının sıra cetvelinde sırasına itiraz ettiği alacağın esas ve miktarına itiraz etmediği gerekçesi ile görevsizlik kararı vermiştir.
+Borçluya ait mahcuzun satış bedelinin tüm alacaklıların alacağını karşılamaması halinde düzenlenecek sıra cetveline, şikayet yoluyla İcra Tetkik Merciinde, dava yoluyla mahkemede itiraz edilebilir. İtiraz, alacağın esas ve miktarına ise dava yoluyla mahkemede (İİK madde 142/1), yalnız sıraya ilişkinse şikayet yoluyla İcra Tetkik Merciinde (İİK madde 142/son) ileri sürülmelidir.
+Davacı alacaklı dava dilekçesinde; kendi veya başkasının alacağının miktarına ve esasına itiraz etmeyip, kredi kartı kullanımından kaynaklanan alacağının satışa konu aracın rehni ile teminat altına alındığını, ancak sıra cetvelinin düzenlenmesi sırasında bu alacağının rehinle teminat altına alındığı gözetilmeksizin sıra cetvelinin 7. sırasına kaydedildiğini, oysa 1. sırada yer alması gerektiğini belirterek açıkça İİK'nın 142/son maddesi uyarınca cetveldeki sıraya itiraz ettiğini belirttiğine göre, uyuşmazlığın icra mahkemesince görülüp karara bağlanması gerekir.
+SONUÇ: Yukarıda açıklanan nedenlerle; 6100 sayılı HMK'nın 21 ve 22. maddeleri gereğince ... İcra Hukuk Mahkemesinin YARGI YERİ OLARAK BELİRLENMESİNE 04/11/2015 gününde oy birliğiyle karar verildi.
