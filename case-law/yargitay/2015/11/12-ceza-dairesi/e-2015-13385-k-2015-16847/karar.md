@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2015/13385 E. , 2015/16847 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : 2863 sayılı Kanuna aykırılık
+
+2863 sayılı Kanun'a aykırılık suçundan sanıklar hakkında açılan kamu davasının düşürülmesine ilişkin hüküm, katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+1990 olan suç tarihinin gerekçeli karar başlığında 21/12/2010 olarak gösterilmesi, mahallinde düzeltilebilir yazım yanlışlığı olarak değerlendirilmiş, 20/03/2015 tarihli keşif zaptında hakim imzası yok ise de, her iki sayfanın zabıt katibi tarafından, son sayfanın ise keşfe iştirak eden diğer şahıslar tarafından imzalanmış olması karşısında, bu husus sonuca etkili görülmediğinden, bozma nedeni yapılmamıştır.
+...Koruma Bölge Kurulu'nun 10/02/1994 gün ve 1735 sayılı karar ile uygun bulunan koruma amaçlı imar planı sınırları dahilinde yer alan ve aynı zamanda anıt eser olarak tescilli,... ili, ... ilçesi,.. mahallesi, 311 ada 17 parsel sayılı taşınmaz üzerindeki yapının, cephe doğramasının alüminyum, yer döşemesinin mozaik malzeme ile yenilendiği, çatı ve saçağın onarıldığının tespit edildiği, mahallinde yapılan keşif sırasında görevlendirilen inşaat mühendisi tarafından düzenlenen raporda, suça konu uygulamaların 1990 yılında yapıldığının belirlendiği, suç tarihi ile iddianamenin düzenlendiği tarih arasında, lehe olan 765 sayılı TCK'nın 102/4 maddelerinde öngörülen 5 yıllık olağan zamanaşımı süresinin dolduğu, anlaşılmakla;
+Bozma ilamına uyularak yapılan yargılama sonunda, sanıklar hakkında açılan kamu davasının, zamanaşımının dolduğu gerekçe gösterilerek mahkemece düşmesine karar verilmesinde isabetsizlik bulunmadığından, katılan vekilinin, hükmün usul ve yasaya aykırı olduğuna, eksik soruşturma ile karar verildiğine ilişkin temyiz itirazlarının reddiyle, kamu davasının düşmesine ilişkin hükmün isteme uygun olarak ONANMASINA, 04/11/2015 tarihinde oybirliğiyle karar verildi.
