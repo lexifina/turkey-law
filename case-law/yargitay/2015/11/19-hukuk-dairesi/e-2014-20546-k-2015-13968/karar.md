@@ -1,0 +1,10 @@
+19. Hukuk Dairesi 2014/20546 E. , 2015/13968 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki menfi tespit davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın reddine yönelik olarak verilen hükmün süresi içinde davacılar vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Davacı vekili, müvekkilleri ile davalı arasındaki 18.04.2011 tarihli protokole göre müvekkilleri tarafından davalıya takip konusu 285.000,00 TL bedelli bono verildiğini, protokolde borcun ifa ve ödeme zamanı şartlara bağlandığından, şarta bağlanan bononun emre muharrer senet niteliğini kaybettiğini, yine protokolde taraflar arasındaki borcun 285.000,00 TL olduğu hususunda anlaşma bulunduğunu, protokolün 5. maddesine göre borçlulardan Bayram Karaman'a ait taşınmaz değerinin senet bedelinden fazla olduğunu taşınmazın davalı şirket yetkilisine devredildiğini, taşınmaz değerinin senet bedelinden fazla olduğunu, taşınmazın devri ile borcun sona erdiğini ileri sürerek, müvekkillerinin davalıya borçlu olmadığının tespitine karar verilmesini talep ve dava etmiştir.
+Davalı vekili, protokole konu taşınmazın müvekkiline teslim edilmediğini, davacı tarafından müvekkiline yapılan ödeme olmadığını savunarak, davanın reddine karar verilmesini istemiştir.
+Mahkemece, ...'ın zilyetliğindeki taşınmazın takip konusu bonodaki 285.000,00 TL alacağın ödenmesini temin amaçlı davalı şirket temsilcisine devredildiği, davacı tarafın taşınmaz devri dışında bono bedeline mahsuben ödeme iddiasında bulunmadığı, davacı vekili tarafından 20.01.2011 tarihli taşınmaz satış vaadi sözleşmesi başlıklı sözleşmenin yeni delil niteliğinde olduğundan itibar edilemeyeceği gerekçesiyle davanın reddine karar verilmiş, hüküm davacılar vekili tarafından temyiz edilmiştir.
+Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davacılar vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenden alınmasına, 04.11.2015 gününde oybirliğiyle karar verildi.
