@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2014/17274 E. , 2015/16733 K.
+
+"İçtihat Metni"Mahkemesi : Yatağan Asliye Ceza Mahkemesi
+Suç : Trafik güvenliğini tehlikeye sokma
+
+Trafik güvenliğini tehlikeye sokma suçundan sanığın mahkûmiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın, atılı suçu işlemediğine ve aracı olay anında kullanmadığına ilişkin sair temyiz itirazlarının reddine, ancak;
+Sanığın adli sicil kaydında belirlenen ... Asliye Ceza Mahkemesinin 2010/45 E, 2011/48 K. sayılı ve 03.05.2011 kesinleşme tarihli tehdit suçundan hükmedilen 1 yıl 8 ay hapis cezasına ilişkin ilamın en ağır cezayı içerdiği ve tekerrüre esas alınması gerekirken adli sicil kaydındaki ... Sulh Ceza Mahkemesinin 2008/255 esas 2009/24 karar sayılı ve 05.12.2012 kesinleşme tarihli kasten yaralama suçundan hükmedilen 2 ay 15 gün hapis cezasına ilişkin ilamında tekerrüre esas alınması,
+Kanuna aykırı olup, hükmün bu sebepten dolayı 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA, bu hususların yeniden yargılama yapılmaksızın aynı Kanunun 322. maddesine göre düzeltilmesi mümkün bulunduğundan, hükümden tekerrüre ilişkin 3. bendin hükümden çıkarılarak yerine “Sanığın adli sicil kaydında bulunan ... Asliye Ceza Mahkemesinin 2010/45 E, 2011/48 K. sayılı kararının tekerrüre esas olduğu anlaşılmakla hükmolunan hapis cezasının 5237 sayılı TCK'nın 58. maddesinin 6. fıkrası gereğince sanık hakkında mükerrirlere özgü infaz rejiminin ve cezanın infazından sonra denetimli serbestlik tedbirinin uygulanmasına” bendi eklenmesine, hükümdeki usul ve kanuna uygun bulunan sair hususların aynen bırakılmasına karar verilmesi suretiyle hükmün DÜZELTİLEREK ONANMASINA, 04/11/2015 tarihinde oybirliğiyle karar verildi.
