@@ -1,0 +1,8 @@
+12. Ceza Dairesi 2014/23424 E. , 2015/16732 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle öldürme
+
+Taksirle öldürme suçundan sanığın mahkûmiyetine ilişkin hüküm, sanık müdafii ve mahalli Cumhuriyet savcısı tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanığın idaresindeki kamyonet ile, meskun mahalde bulunan 7 metre genişliğindeki asfalt kaplamalı, tek yönlü, kuru zeminli yolun sol şeridinde gündüz vakti seyir halinde iken, olay mahalli T kaşak niteliğindeki yere geldiğinde yaya şeridi üzerinde yolun sağ şeridinde park halinde bulunan aracın arasından aniden çıkarak sol karşı tarafa geçmek isteyen 2000 doğumlu öleni görüp kamyoneti sola kırdıktan sonra, ölene kamyonetin sağ arka kasa kısmıyla çarptığı ve sağ arka tekerin altına alarak 22 metre sürükledikten sonra durması neticesinde 1 kişinin öldüğü olayda, kaza tespit tutanağından, olay mahallinde yaya geçidi levhası bulunduğu ve kazanın yaya geçidi üzerinde meydana geldiği, ölene çarptıktan sonra 22 metre sürüklediği dikkate alındığında, yaya geçidine yaklaşan sanığın, her an birinin çıkabileceğini göz önünde bulundurarak hızını buna uygun hale getirmesi gerekirken buna uymadığı, bu nedenle bilinçli taksir hükümlerinin uygulanmasında bir isabetsizlik görülmemiş, tebliğnamede bozma öneren görüşe iştirak edilmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafiinin, kararın usül ve yasaya aykırı olduğuna, mahalli Cumhuriyet savcısının, bilinçli taksirin şartlarının oluşmadığına ilişkin temyiz itirazlarının reddiyle, hükmün isteme aykırı olarak ONANMASINA, 04/11/2015 tarihinde oybirliğiyle karar verildi.
