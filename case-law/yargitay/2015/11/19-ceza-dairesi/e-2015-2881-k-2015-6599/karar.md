@@ -1,0 +1,14 @@
+19. Ceza Dairesi 2015/2881 E. , 2015/6599 K.
+
+"İçtihat Metni"Tebliğname No : 11 - 2011/94555
+MAHKEMESİ : İzmir 4. Asliye Ceza Mahkemesi
+TARİHİ : 30/09/2010
+NUMARASI : 2010/384 (E) ve 2010/667 (K)
+SUÇ : 213 Sayılı Kanuna Aykırılık
+Yerel mahkemece verilen hüküm temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya incelendi, gereği görüşülüp düşünüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede başkaca nedenler yerinde görülmemiştir.
+Ancak;
+1- 213 sayılı VUK’nın 359. maddesinin (a) fıkrasındaki cezanın alt sınırının, 08/02/2008 tarih ve 26781 sayılı Resmi Gazete’de yayımlanarak yürürlüğe giren 23/01/2008 tarih ve 5728 sayılı Kanun'un 276. maddesi ile "altı ay” dan, "bir yıl” hapis cezasına yükseltilmesi, madde metninde 03/07/2009 tarih ve 27277 sayılı Resmi Gazete’de yayımlanan 16/06/2009 tarih ve 5904 sayılı Kanun'un 23. maddesiyle yapılan değişiklikle de cezanın alt sınırının on sekiz aya yükseltilmiş olması karşısında, defter ve belgelerin istem yazısının tebliğ edildiği tarihten onbeş gün sonrası olan suç tarihi itibariyle anılan maddede öngörülen hapis cezasının asgari haddinin "bir yıl" olduğu gözetilmeden ve yazılı şekilde uygulama yapılarak eksik ceza tayini,
+2- Sanık hakkında defter ve belge ibraz etmemek suçundan verilen mahkumiyet kararına ilişkin olarak; ayrıntıları Yargıtay Ceza Genel Kurulu’nun 03.02.2009 gün ve 2008/250-13 sayılı kararında açıklandığı üzere, hükmün açıklanmasının geri bırakılmasına ilişkin 5271 sayılı CMK'nın 231/6-c madde ve bendinde işaret olunan zarar kavramının kanaat verici basit bir araştırma ile belirlenebilir, ölçülebilir maddi zararlara ilişkin olduğu, manevi zararların bu kapsama dahil edilmemesi gerektiği, zarar koşulunun ancak zarar suçlarında dikkate alınması gereken bir unsur olduğu, defter ve belge ibraz etmemek suçunda somut bir zarardan söz edilemeyeceği dikkate alındığında, hüküm tarihi itibari ile engel oluşturacak adli sicil kaydı da bulunmayan sanık hakkında "defter ve belgeleri gizlemek" eylemi nedeniyle CMK'nın 231. maddesinde düzenlenen hükmün açıklanmasının geri bırakılması müessesesinin uygulanmasına engel oluşturabilecek somut bir zararın meydana geldiğinin kanıtlanamadığı cihetle, hüküm tarihinde yürürlükte bulunan 08.02.2008 günlü Resmi Gazetede yayımlanarak aynı tarihte yürürlüğe giren 5728 sayılı Kanun'un 562. maddesiyle değişik CMK'nın 231. maddesinin zarar giderilmediğinden bahisle uygulanmaması,
+Kanuna aykırı ve katılan vekilinin temyiz nedenleri yerinde görüldüğünden tebliğnamedeki bozma düşüncesine uygun olarak HÜKMÜN BOZULMASINA, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın esas/hüküm mahkemesine gönderilmesine, 04.11.2015 tarihinde oybirliğiyle karar verildi.
