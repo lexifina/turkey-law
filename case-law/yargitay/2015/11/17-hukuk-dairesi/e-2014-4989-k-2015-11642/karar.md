@@ -1,0 +1,17 @@
+17. Hukuk Dairesi 2014/4989 E. , 2015/11642 K.
+
+"İçtihat Metni"
+MAHKEMESİ : Gaziantep 5. Asliye Hukuk Mahkemesi
+TARİHİ : 14/05/2013
+NUMARASI : 2012/512-2013/255
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın kısmen kabulü kısmen reddine dair verilen hükmün süresi içinde davacılar vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+-K A R A R-
+Davacılar vekili; 12/08/2010 tarihinde davalı sürücünün kusurlu olarak, müvekkillerinin çocuğuna çarpması sonucu meydana gelen trafik kazasında davacıların çocuğunun vefat ettiğini, kazanın meydana gelmesinde davalı araç sürücünün % 75 kusurlu olduğunu belirterek her bir müvekkili için 35.000,00 TL manevi tazminatın olay tarihinden itibaren yasal faizi ile birlikte davalılardan müteselsilen tahsilini talep etmiştir.
+Davalılar vekili, davanın reddini istemiştir.
+Mahkemece, iddia, savunma, toplanan delillere ve benimsenen bilirkişi raporuna göre; davanın kısmen kabulü ile davacıların her birine 7.500,00 er TL olmak üzere toplam 15.000,00 TL manevi tazminatın olay tarihi olan 12/08/2010 tarihinden itibaren işleyecek yasal faizi ile davalılardan müştereken ve müteselsilen tahsiline karar verilmiş; hüküm, davacılar vekili tarafından temyiz edilmiştir.
+Dava, trafik kazasından kaynaklanan manevi tazminat istemine ilişkindir.
+Borçlar Kanunu’nun 47. maddesi hükmüne göre (6098 sayılı BK. md. 56), hakimin özel halleri göz önünde tutarak manevi zarar adı ile hak sahibine verilmesine karar vereceği bir para tutarı adalete uygun olmalıdır. Manevi tazminat, zarara uğrayanda, manevi huzuru gerçekleştirecek ve tazminata benzer bir fonksiyonu da olan özgün bir nitelik taşır. Manevi tazminat bir ceza olmadığı gibi, mamelek hukukuna ilişkin zararın karşılanmasını da amaç edinmemiştir. Zarar görenin zenginleşmemesi, zarar sorumlusunun da fakirleşmemesi gerekmektedir. Takdir edilecek miktarın, mevcut halde elde edilmek istenen tatmin duygusunun etkisine ulaşmak için gerekli olan kadar olmalıdır. 22.6.1976 günlü ve 7/7 sayılı İçtihadı Birleştirme Kararı’nın gerekçesinde de takdir edilecek manevi tazminatın tutarını etkileyecek özel hal ve şartlar da açıkça gösterilmiştir. Bunlar her olaya göre değişebileceğinden, hakim bu konuda takdir hakkını kullanır iken ona etkili olan nedenleri de karar yerinde objektif ölçülere göre isabetli bir biçimde göstermelidir.
+Somut olayda, davacıların altsoyu olan 2001 doğumlu Muhammet Gürler meydana gelen kazada vefat etmiştir.
+Manevi tazminat zenginleşme aracı olmamakla beraber, bu yöndeki talep hakkındaki hüküm kurulurken olay sebebiyle duyulan acı ve elemin kısmen de olsa giderilmesi amaçlanmalı ve bu sebeple tarafların sosyal ve ekonomik durumları ile birlikte olayın meydana geliş şekli de gözönünde tutularak, hak ve nesafet kuralları çerçevesinde bir sonuca varılmalıdır. Zira, Türk Medeni Kanununun 4. maddesinde, kanunun takdir hakkı verdiği hallerde hakimin hukuka ve hakkaniyete göre hükmedeceği öngörülmüştür.
+Yukarıda belirtilen hususlar dikkate alındığında, takdir olunan manevi tazminatın, bir miktar az olduğu görülmüş ve hakkaniyete uygun bir manevi tazminata hükmedilmek üzere kararın bozulması gerekmiştir.
+SONUÇ: Yukarıda açıklanan ndenlerle davacılar vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA, peşin alınan harcın temyiz eden davacılara geri verilmesine 05.11.2015 tarihinde oybirliği ile karar verildi.
