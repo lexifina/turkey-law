@@ -1,0 +1,15 @@
+{
+  "court": "Danıştay",
+  "chamber": "14. Daire",
+  "chamber_as_listed": "Danıştay 14. Daire Başkanlığı",
+  "esas_no": "2014/5232",
+  "karar_no": "2015/8318",
+  "decision_date": "2015-11-05",
+  "source_system": "Danıştay Karar Arama",
+  "source_url": "https://karararama.danistay.gov.tr/getDokuman?id=144030700",
+  "source_id": "144030700",
+  "source_sha256": "06f32fddc2ed4a5cf1382dc165056f2531d6ed2be4843ea8ad277405ddac37ba",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row danistay:144030700)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published by the Danıştay (names replaced by \"...\")"
+}
