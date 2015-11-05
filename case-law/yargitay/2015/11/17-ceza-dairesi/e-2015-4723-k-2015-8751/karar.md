@@ -1,0 +1,17 @@
+17. Ceza Dairesi 2015/4723 E. , 2015/8751 K.
+
+"İçtihat Metni"MAHKEMESİ : Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık, mala zarar verme, konut dokunulmazlığı ihlal
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle incelenerek, gereği görüşülüp düşünüldü:
+A-Sanık ........ hakkında hırsızlık, konut dokunulmazlığını bozma ve mala zarar verme suçlarından kurulan hükümlere yönelik temyiz incelemesinde;
+10.11.2010 tarihinde yüzüne karşı verilen hükmü, 1412 sayılı CMUK'nun 310. maddesinde öngörülen bir haftalık yasal süreden sonra 03.01.2011 tarihinde temyiz eden sanık ........müdafinin temyiz talebinin 5320 sayılı Yasa'nın 8/1. maddesi yollamasıyla 1412 sayılı CMUK'nun 317. maddesi uyarınca tebliğnameye aykırı olarak REDDİNE,
+B-Sanık ........ hakkında hırsızlık ve konut dokunulmazlığını bozma suçlarından kurulan hükümlere yönelik temyiz incelemesinde:
+Sanık ........... hakkında hırsızlık ve konut dokunulmazlığını bozma suçları ile ilgili olarak, 5271 sayılı CMK'nın 231/5. maddesi uyarınca verilen ‘hükmün açıklanmasının geri bırakılmasına’ ilişkin karara karşı, aynı Yasa'nın 231/12. maddesi uyarınca itiraz yolu açık olup, temyiz olanağı bulunmadığından, sanık ........ müdafinin bu konudaki temyiz talebinin 5320 sayılı Yasa'nın 8/1. maddesi yollamasıyla 1412 sayılı CMUK'nun 317. maddesi gereğince tebliğnameye uygun REDDİNE, itirazı incelemeye yetkili ve görevli mahkemeye iletilmek üzere, dosyanın incelenmeksizin Yargıtay Cumhuriyet Başsavcılığına İADESİNE,
+C-Sanık ...... hakkında hırsızlık, konut dokunulmazlığını bozma ve mala zarar verme suçları ile sanık .........hakkında mala zarar verme suçundan kurulan hükümlere yönelik temyiz incelemesine gelince;
+Sanık ......... hakkında mala zarar verme suçu ile ilgili olarak uygulama yapılırken kanun maddesinin 151/1. yerine 157/1., sanık ..........hakkında mala zarar verme suçu ile ilgili olarak uygulama yapılırken kanun maddesinin 151/1. yerine 86/2. olarak yanlış yazılması, yerinde düzeltilmesi olanaklı yazım hatası olduğundan, bozma nedeni yapılmamıştır.
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre; suçların sanıklar tarafından işlendiğini kabulde ve nitelendirmede usul ve yasaya aykırılık bulunmadığından, diğer temyiz nedenleri yerinde görülmemiştir.
+Ancak;
+Sanıkların paylarına düşen 18,30'er TL yargılama giderinin, 5271 sayılı CMK'nın 324/4. maddesine 6352 sayılı Kanun'un 100. maddesiyle eklenen değişiklik doğrultusunda terkin edilecek miktar olan 20 TL'nin altında kaldığının anlaşılması karşısında, hazineye yükletilmesi gerektiğinin düşünülmemesi,
+Bozmayı gerektirmiş, sanık .......müdafi ile sanık ..........'ın temyiz nedenleri bu itibarla yerinde görülmüş olduğundan, hükümlerin açıklanan nedenle tebliğnameye aykırı olarak BOZULMASINA, bozma nedeni yeniden yargılama yapılmasını gerektirmediğinden, 5320 sayılı Yasa'nın 8/1. maddesi yollamasıyla 1412 sayılı CMUK'nun 322. maddesinin verdiği yetkiye dayanılarak, hüküm fıkrasından yargılama giderine ilişkin kısmın çıkartılarak yerine ''Sanıkların paylarına düşen 18,30'er TL yargılama giderinin, 5271 sayılı CMK'nın 324/4. maddesine 6352 sayılı Kanun'un 100. maddesiyle eklenen değişiklik doğrultusunda hazineye yükletilmesine'' cümlesinin eklenmesi suretiyle, diğer yönleri usul ve yasaya uygun bulunan hükümlerin DÜZELTİLEREK ONANMASINA, 05.11.2015 tarihinde oybirliği ile karar verildi.
