@@ -1,0 +1,10 @@
+5. Ceza Dairesi 2013/12404 E. , 2015/15932 K.
+
+"İçtihat Metni"Tebliğname No : 5 - 2013/208017
+MAHKEMESİ : Silifke 1. Ağır Ceza Mahkemesi
+TARİHİ : 08/03/2013
+NUMARASI : 2012/33 Esas, 2013/84 Karar
+SUÇ : İhaleye fesat karıştırma
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+26/12/2003 günlü Resmi Gazete'de yayımlanarak yürürlüğe giren 5020 sayılı Kanunun 12 ve 13. maddeleriyle; 3628 sayılı Kanunun 17. maddesinin 1. fıkrasında yapılan değişiklik ve 18. maddesinin birinci fıkrasından sonra gelmek üzere eklenen fıkralarda yer alan “... resmi ihale ve alım ve satımlara fesat karıştırma... suçlarından veya bu suçlara iştirak etmekten sanık olanlar hakkında, yapılan ihbar veya takipsizlik kararı ve iddianame Cumhuriyet Başsavcılığınca, Maliye Bakanlığı Baş Hukuk Müşavirliği ve Muhakemat Genel Müdürlüğü ile varsa diğer ilgili kamu kurum veya kuruluşlarına bildirilir. Hazine avukatının yazılı başvuruda bulunması halinde Maliye Bakanlığı, başvuru tarihinde müdahil sıfatını kazanır.” şeklindeki düzenleme karşısında; CMK'nın 260/1. maddesi uyarınca kamu davasından haberdar edilmemiş olup da katılan sıfatını alabilecek surette suçtan zarar görmüş olanların kanun yollarına başvurma haklarının bulunduğu gözetilerek hükmün bildirilmesinin gerektiği, ancak dosyada ilgili Milli Eğitim Bakanlığı ile Hazinenin duruşmadan haberdar edildiğine ve temyiz hakkını kullanabilmeleri için, hükmün tebliğ edildiğine ilişkin bilgi ve belgeye rastlanmadığı anlaşıldığından, evvela davanın Hazineye ve Milli Eğitim Bakanlığına haber verildiğini ve hükmün tebliğ edildiğini gösteren bilgi ve belgeler var ise dosya içine konulması, aksi halde anılan tebligat noksanlığının giderilmesi ile tebellüğ belgesinin ve verildiği takdirde temyiz ve cevap dilekçelerinin eklenmesinden, hükmün temyiz edilmesi halinde ise bu konuda ek tebliğname düzenlenmesinden sonra iade edilmek üzere esası incelenmeyen dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 05/11/2015 tarihinde oybirliğiyle karar verildi.
