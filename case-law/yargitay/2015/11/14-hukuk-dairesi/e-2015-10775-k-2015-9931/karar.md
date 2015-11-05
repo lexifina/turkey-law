@@ -1,0 +1,14 @@
+14. Hukuk Dairesi 2015/10775 E. , 2015/9931 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı vekili tarafından, davalı aleyhine 21.10.2013 gününde verilen dilekçe ile önalım hakkı nedeniyle tapu iptali ve tescil istenmesi üzerine yapılan duruşma sonunda; davanın reddine dair verilen 19.12.2014 günlü hükmün Yargıtayca incelenmesi davacı vekili tarafından istenilmekle süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+_ K A R A R _
+Dava, önalım hakkına dayalı tapu iptali ve tescil isteğine ilişkindir.
+Mahkemece, davanın reddine karar verilmiştir.
+Hükmü, davacı vekili temyiz etmiştir.
+Önalım hakkı, paylı mülkiyet hükümlerine tabi taşınmazlarda bir paydaşın taşınmazdaki payını kısmen veya tamamen üçüncü kişiye satması halinde, diğer paydaşlara, satılan bu payı öncelikle satın alma yetkisi veren bir haktır. Bu hak, paylı mülkiyet ilişkisi kurulduğu anda doğar ve pay satışı yapılmasıyla kullanılabilir hale gelir.
+Paydaşın pay edinmesinde cebri satışlarda ve trampa gibi satış dışındaki mülkiyet devralınması hallerinde önalım hakkı kullanılamaz. Bunun yanında, paydaş payını karı ve kocaya, çocuklarına yahut akrabaya temlik ederse görünüşte satış sözleşmesi yapılsa bile miras hukuku ile ilgili amaçların ya da bağışlama gibi düşüncelerin hakim olduğu durumlarda önalım hakkı kullanılamaz (27.03.1957 günlü, 1956/12 E. 1957/2 K. YİBK).
+Somut olayda; davacı ve müdahil davacılar, paydaşı oldukları ..... ada.... parsel sayılı taşınmazdaki 5 ve 8 no'lu bağımsız bölümler ile 10806 ada 4 parsel sayılı taşınmazdaki 2 ve 4 no'lu bağımsız bölümlerdeki dava dışı önceki paydaş ....'ın payını 30.07.2013 tarihinde satış yoluyla davalıya devrettiğini ve kendilerine bildirim yapılmadığını ileri sürerek payın önalım nedeniyle adlarına tescilini istemişlerdir. Davalı, pay devri yapan paydaşın birlikte yaşadığı eşi olduğunu, payın hibe ile edinildiğini, bu nedenle önalım hakkının kullanılamayacağını belirterek davanın reddini savunmuştur.
+Mahkemece davalının savunmasına itibar edilerek davanın reddine karar verilmiş ise de sözü edilen Yargıtay İçtihadı Birleştirme Kararı bir kimsenin payını mirasçısına satması hali ile ilgilidir. Davaya konu olayda satış tarihi itibariyle davalı ile payını devreden Leyla arasında mirasçılık ilişkisi bulunmadığına göre davacı ve asli müdahillere tapu kaydında gösterilen satış bedeli ve tapu harç ve masrafları üzerinden önalım bedelini 1/2'şer oranda depo etmeleri için uygun bir süre tanınarak sonucuna göre karar verilmesi gerekirken yazılı gerekçeyle davanın reddi doğru görülmemiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA, peşin harcın istek halinde iadesine, kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere, 05.11.2015 tarihinde oybirliği ile karar verildi.
