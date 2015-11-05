@@ -1,0 +1,12 @@
+12. Hukuk Dairesi 2015/22466 E. , 2015/27016 K.
+
+"İçtihat Metni"MAHKEMESİ : İstanbul 19. İcra Hukuk Mahkemesi
+TARİHİ : 10/03/2015
+NUMARASI : 2014/1458-2015/220
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki borçlular tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+Alacaklı tarafından ipoteğin paraya çevrilmesi yolu ile ilamsız icra takibine başlandığı, borçlulara örnek 9 numaralı ödeme emrinin tebliğ edildiği, borçluların icra mahkemesine yaptığı başvuruda; ipotek belgesi, hesap özeti ve ihtarnamenin, takip talebi ve ödeme emrinde dayanak olarak gösterilmediği halde tebligat zarfı üzerine el yazısı ile sonradan eklendiğini, ödeme emrinin İİK ve Yönetmeliğe aykırı düzenlendiğini, ipotek veren malik Y.. A..'ın takipte borçlu olarak gösterilemeyeceğini ileri sürerek ödeme emrinin ve takibin iptalini istedikleri, mahkemece ilamsız takipte şikayet ve itirazların icra dairesine yapılması gerektiğinden bahisle davanın reddine karar verildiği anlaşılmıştır.
+İİK'nun 150/a maddesinin göndermesi ile uygulanması gereken aynı Kanun'un 62/1. maddesi hükmüne göre; ipoteğin paraya çevrilmesi yolu ile yapılan ilamsız icra takibinde, her türlü itirazın, ödeme emrinin tebliğinden itibaren yedi gün içinde icra dairesine yapılması zorunludur.
+Somut olayda, borçluların ileri sürdüğü hususlar İİK'nun 16. maddesi kapsamında şikayet niteliğinde olup, icra mahkemesine başvurulmasında yasaya aykırılık olmadığı gibi, itiraz üzerine takibin durmuş olması, başvurunun niteliği itibariyle, borçlunun şikayet yoluyla icra mahkemesine başvurarak takibin iptalini istemesine de engel değildir.
+O halde, mahkemece, yukarıda yapılan açıklamalar doğrultusunda şikayet olarak ileri sürülen iddiaların esasının incelenerek oluşacak sonuca göre karar verilmesi gerekirken, yanılgılı değerlendirme ile istemin reddi yönünde hüküm tesisi isabetsizdir.
+SONUÇ : Borçluların temyiz itirazlarının kısmen kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), bozma nedenine göre borçluların sair temyiz itirazlarının bu aşamada incelenmesine yer olmadığına, peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 05.11.2015 gününde oybirliğiyle karar verildi.
