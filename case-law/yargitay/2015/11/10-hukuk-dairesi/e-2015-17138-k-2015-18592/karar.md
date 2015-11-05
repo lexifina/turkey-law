@@ -1,0 +1,4 @@
+10. Hukuk Dairesi 2015/17138 E. , 2015/18592 K.
+
+"İçtihat Metni" Davacı ... vekili Av. ... ile davalılar 1-... vekili Av. ... 2-... Orman Ür. Paz.İml.Tic.San.Ltd.Şti vekili ... arasındaki dava hakkında ... 5. İş Mahkemesinden verilen 13/05/2015 günlü ve 2014/918 E. 2015/887 K. sayılı hükmün tüm taraf vekilleri tarafından temyiz edilmesi üzerine doysa incelendi, gereği konuşulup düşünüldü,
+Dosya temyiz aşamasında iken davacı asil adına 03/09/2015 tarihli “temyizden ve davadan feragat ve vazgeçiyorum” içerikli dilekçenin verildiği anlaşılmakla, temyizden feragat edip etmediği hususuna ilişkin beyan ve imza yazı işleri müdürlüğünce yöntemince onaylanıp tutanak eklenmek suretiyle gönderilmek üzere, dosyanın mahalline GERİ ÇEVRİLMESİNE, temyiz itirazlarının bu noksanlıklar giderilip dosya geldikten sonra incelenmesine, 05.11.2015 gününde oybirliğiyle karar verildi.
