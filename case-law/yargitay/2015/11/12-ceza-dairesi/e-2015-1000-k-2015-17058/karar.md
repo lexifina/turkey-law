@@ -1,0 +1,8 @@
+12. Ceza Dairesi 2015/1000 E. , 2015/17058 K.
+
+"İçtihat Metni"Mahkemesi:Asliye Ceza Mahkemesi
+Suç : Taksirle öldürme
+
+Taksirle öldürme suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Olay tarihinde alacakaranlıkta, saat 06:00 sıralarında, sanığın yönetimindeki otomobil ile meskun mahal dışında, aydınlatmanın olduğu, 10.30 metre genişliğinde, eğimsiz, virajlı, asfalt kaplama, tek yönlü bölünmüş yolda, kuru zeminde, açık havada, seyri sırasında virajı alamayıp önünde sağ banket üzerinde aynı istikamete seyretmekte olan sürücü ... yönetimindeki motosiklete, sol direksiyon kısmından aracının sağ yan ayna ve kapı kesimiyle çarpması sonucu motosiklet sürücüsünün öldüğü olayda; kaza tespit tutanağı ve....Dairesi raporu ile tam kusurlu olarak kazaya sebebiyet verdiği belirlenen sanık hakkında, kusur durumu, meydana gelen zararın ağırlığı dikkate alınarak, iki sınır arasında temel ceza belirlenirken suçun işleniş biçimi, failin taksire dayalı kusurunun yoğunluğu, maddede öngörülen cezanın üst sınırı nazara alınmak suretiyle, adalet ve hakkaniyet kurallarına uygun şekilde asgari hadden daha fazla uzaklaşmak suretiyle ceza tayini gerektiğinin gözetilmemesi aleyhe temyiz bulunmadığından bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafiinin eksik inceleme ile hüküm tesis edildiğine ilişkin temyiz itirazlarının reddiyle, eleştirilen husus dışında hükmün isteme uygun olarak ONANMASINA, 05/11/2015 tarihinde oybirliğiyle karar verildi.
