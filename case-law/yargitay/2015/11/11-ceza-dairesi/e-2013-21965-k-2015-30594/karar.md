@@ -1,0 +1,17 @@
+11. Ceza Dairesi 2013/21965 E. , 2015/30594 K.
+
+"İçtihat Metni"Esas No : 2013/21965
+Tebliğname No : 11 - 2012/207380
+MAHKEMESİ : Diyarbakır 5. Asliye Ceza Mahkemesi
+TARİHİ : 12/06/2012
+NUMARASI : 2010/474 (E) ve 2012/672 (K)
+SUÇ : Suç eşyasının satın alınması veya kabul edilmesi, mala zarar vermek, resmi belgeyi bozmak, yok etmek veya gizlemek
+
+1-Sanık hakkında suç eşyasının satın alınması veya kabul edilmesi suçundan kurulan hükme yönelik yapılan temyiz itirazlarının incelenmesinde;
+Toplanan deliller karar yerinde incelenip, sanığın suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde vasfı tayin olunmuş, savunması inandırıcı gerekçelerle reddedilmiş ve incelenen dosyaya göre verilen hükümde bir isabetsizlik görülmemiş olduğundan sanık müdafiinin yerinde görülmeyen temyiz itirazlarının reddiyle hükümlerin ONANMASINA,
+2- “Mala zarar vermek” ve değişen suç vasfına göre “resmi belgeyi bozmak, yok etmek veya gizlemek” suçlarından kurulan hükümlere ilişkin temyiz itirazlarının incelenmesine gelince;
+a)Resmi belgeyi bozmak, yok etmek veya gizlemek suçu ile ilgili olarak sanığın, aracın plakasını değiştirmek için çalışmalar yaptığının iddia olunması, alınan bilirkişi raporundan şasi numarasının başka araçtan kesildikten sonra kaynakla monte edildiğinin
+ancak “Kahverengi araca sonradan kaynakla monte edilen şasi numarasının bulunduğu bölümün etrafındaki kaynak izlerinin taşlanarak üzerine macun çekilmesi suretiyle gözükmez hale gelmesini müteakip aracın gövde rengine boyanması neticesinde yapılacak bu değişikliğin iğfal kabiliyetini haiz olacağı” kanaatine varıldığının açıklanması karşısında; sanığın kastının gerçek bir resmi belgeyi bozmak olmayıp, şasi değişikliği suretiyle belgenin içindeki gerçeği değiştirmek olduğu ve herhangi bir hakkın kullanılmasının engellenmemesi nedeniyle de TCK'nun 205. maddesindeki suçun unsurlarının oluşmadığı, 5237 sayılı TCK'nun 204/1. maddesindeki resmi belgede sahtecilik suçunun oluşması için belgenin sahte olarak düzenlenmesi, başkasını aldatacak şekilde değiştirilmesi veya sahte olarak düzenlenen belgenin kullanılması eylemlerinden birisinin gerçekleştirilmesinin yanı sıra sahte belgenin hukuki sonuç doğurmaya elverişli olması da gerekeceğinden; sanığın suça konu araçlar üzerindeki motor ve şasi numaralarının silinmesi şeklindeki eyleminde, suçun konusunu oluşturan motor ve şasinin mevcut hali ile hukuki sonuç doğurmaya elverişli bir hale gelmediği, yüklenen eylemin resmi belgede sahtecilik suçunun hazırlık hareketleri niteliğinde kabul edilebileceği, bu itibarla yasada tanımını bulan seçimlik hareketlerin herhangi birisinin somut olayda gerçekleşmediği cihetle, unsurları itibariyle oluşmayan suçtan sanığın beraati yerine mahkumiyetine karar verilmesi,
+b) Mala zarar vermek suçundan kurulan hükümle ilgili olarak ise hırsızlık suçuna konu aracın alındıktan sonra parçalamak suretiyle zarar verme eyleminin suçtan sonra cezalandırılmayan hareket kapsamında kalması ve her iki suçun aynı konusu olması cihetiyle, sanığa yüklenen suçun unsurları itibariyle oluşmadığı gözetilmeden, beraati yerine isabetsiz gerekçelerle mahkûmiyetine hükmolunması,
+Yasaya aykırı, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı Kanunun 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi gereğince BOZULMASINA,
+05.11.2015 gününde oybirliği ile karar verildi.
