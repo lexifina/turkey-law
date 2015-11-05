@@ -1,0 +1,8 @@
+12. Ceza Dairesi 2014/22850 E. , 2015/17009 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle yaralama
+
+Taksirle yaralama suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü:
+30/07/2012 günü saat: 22.30 sıralarında katılan sürücü ... yönetimindeki otomobil ile yerleşim yeri dışında, 6 metre genişliğinde, aydınlatması olmayan, çift yönlü, kuru, düz, eğimsiz, asfalt kaplama yolda seyir halindeyken, olay mahalline geldiğinde, arızalanması nedeniyle şeridi kapatacak şekilde yolda duran sanık ... ait buğday yüklü römorka arkadan çarpması sonucunda, katılan.. sabit ize ve hayati tehlikeye neden olacak şekilde, eşi olan diğer katılan ... ise basit tıbbi müdahale ile giderilecek şekilde yaralandığı olayda, sanığın aydınlatması olmayan yolda, arkasında bulunan 2 adet reflektörün yıpranmış ve eski olması sebebiyle görünürlülüğü azalmış olan buğday yüklü römorkunu, yol ortasında hiçbir önlem almaksızın bırakarak bilinçli taksirle hareket edip, tam kusuru ile kazanın meydana gelmesine neden olduğu gözetilerek, adalet ve hakkaniyet kuralları uyarınca da alt sınırdan daha fazla uzaklaşmak suretiyle ceza tayini ve bilinçli taksir nedeniyle cezanın TCK'nın 22/3. maddesi uyarınca arttırılması gerekirken, yazılı şekilde hüküm kurulması, aleyhe temyiz olmadığından bozma sebebi yapılmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın bir nedene dayanmayan temyiz itirazlarının reddiyle, hükmün isteme uygun olarak ONANMASINA, 05/11/2015 tarihinde oybirliğiyle karar verildi.
