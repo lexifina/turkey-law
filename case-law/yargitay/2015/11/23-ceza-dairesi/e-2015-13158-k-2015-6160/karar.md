@@ -1,0 +1,15 @@
+23. Ceza Dairesi 2015/13158 E. , 2015/6160 K.
+
+"İçtihat Metni"Tebliğname No : 15 - 2013/192406
+MAHKEMESİ : Bursa 1. Ağır Ceza Mahkemesi
+TARİHİ : 10/04/2013
+NUMARASI : 2013/81 (E) ve 2013/128 (K)
+SUÇ : Nitelikli dolandırıcılık, özel belgede sahtecilik
+
+Dosya incelenerek gereği düşünüldü;
+Sanıklar Zilan, Emir, Hasime ve S.. B..'ın, diğer sanık N.. Ö..'in yetkilisi bulunduğu işyerinde çalışmadıkları halde 2010 yılında sigortalı olarak gösterilip gerçeğe aykırı olarak “Sosyal Sigortalar Kurumu İş Yeri Bildirgesi” tanzim edip katılan kuruma vermek suretiyle kurumu zarara uğrattığı iddia edilen olayda;
+5510 sayılı Sosyal Sigortalar ve Genel Sağlık Sigortası Kanunu’nun “Genel Sağlık Sigortalısı Sayılanlar” başlıklı 60. maddesinde ikametgahı Türkiye'de olan kişilerden, Kanun'un 4. maddesinin birinci fıkrasının (b) bendi gereğince sigortalı sayılan kişiler ile isteğe bağlı sigortalı olan kişiler genel sağlık sigortalısı sayılmışlardır.
+Genel sağlık sigortası geçiş sürecinin sona erdiği 01/01/2012 tarihinden itibaren hiçbir sosyal güvencesi olmayan ve Türkiye’de yaşayan Türk vatandaşları ile Türkiye’de bir yıldan fazla ikamet eden yabancı uyruklu vatandaşların Sosyal Güvenlik Kurumu kapsamına alınarak durumlarına göre yalnızca genel sağlık sigortası primi ödeyerek sağlık hizmetleri karşılanacaktır.
+5510 sayılı Kanun'un 67. maddesi sigortalıların sağlık hizmetlerinden yararlanma şartlarını, sigortalılık süresi, ödeme gün sayısı, prim borcu bulunup bulunmadığı gibi bazı koşullara bağlamış ise de; 18 yaşını doldurmamış olan kişiler, tıbben başkasının bakımına muhtaç olan kişiler, trafik kazası halleri, acil haller, iş kazası ile meslek hastalığı halleri, bildirimi zorunlu bulaşıcı hastalıklar, 63. maddenin birinci fıkrasının (a) bendinde yer alan, kişilerin hastalanmalarına bakılmaksızın kişiye yönelik koruyucu sağlık hizmetleri ile insan sağlığına zararlı madde bağımlılığını önlemeye yönelik koruyucu sağlık hizmetleri ve (c) bendinde yer alan analık nedeninden kaynaklı ayakta veya yatarak yapılan tıbbi bakım ve tedavi giderlerine yönelik sağlanan sağlık hizmetleri, 75. maddede sayılan afet ve savaş ile grev ve lokavt halleri bu koşullardan bağışık tutulmuştur.
+Bu açıklamalar ışığında somut olay değerlendirildiğinde; sanıkların çalıştığı işyerinin idari ve vergi mevzuatlarına uygun olarak kurulmuş bulunan gerçek bir işyeri olması, S.. B..'na verilmiş bulunan işe giriş bildirgesinin sahte olmaması, sigorta primlerinin muntazaman ödenmiş bulunması nedenleriyle katılan kurumun zararından da bahsedilemeyeceği hususları nazara alındığında, sanıklara yüklenen suçların unsurlarının oluşmadığı anlaşıldığından nitelikli dolandırıcılık ve özel belgede sahtecilik suçlarından verilen beraat kararlarında bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre; katılan vekilinin yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA, 05.11.2015 tarihinde oybirliğiyle karar verildi.
