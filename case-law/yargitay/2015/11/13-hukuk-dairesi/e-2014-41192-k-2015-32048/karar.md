@@ -1,0 +1,13 @@
+13. Hukuk Dairesi 2014/41192 E. , 2015/32048 K.
+
+"İçtihat Metni"MAHKEMESİ : İzmir 3. Tüketici Mahkemesi
+TARİHİ : 09/07/2014
+NUMARASI : 2014/1235-2014/966
+
+Taraflar arasındaki alacak davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kısmen kabulüne kısmen reddine yönelik olarak verilen hükmün davalı avukatınca duruşmalı olarak temyiz edilmesi üzerine ilgililere çağrı kağıdı gönderilmişti. Belli günde davalı vekili avukat F.. Ö.. ile davacı vekili avukat Y.. Ö..'in gelmeleriyle duruşmaya başlanılmış ve hazır bulunan avukatların sözlü açıklamaları dinlenildikten sonra karar için başka güne bırakılmıştı. Bu kez temyiz dilekçesinin süresinde olduğu saptanarak dosya incelendi, gereği konuşulup düşünüldü.
+KARAR
+Davacı,davalıdan 18.7.2003 tarihinde satın aldığı 5. kat 18 numaralı taşınmazın tapusunu 2008 tarihinde aldığını, taşınmazın bulunduğu bina hakkında Buca Belediye Başkanlığının 27.2.2009 günlü yazıları ile imar planına aykırı olarak yapıldığı, belediye görevlilerinin imara aykırı olarak onay verdiği, satın aldığı dairenin bulunduğu katın da dahil olduğu kısım hakkında yıkım kararı verildiğini bildirerek fazlaya ilişkin hakları saklı kalarak 150.000 TL nin yasal faizi ile tahsiline karar verilmesini talep etmiştir.
+Davalı davanın reddini dilemiştir.
+Mahkemece, davanın kısmen kabulü ile,taşınmazın rayiç değeri 125.000 TL'nin faizi ile birlikte tahsiline karar verilmiş, hüküm davalı tarafından temyiz edilmiştir.
+Davalı tarafından davacıya satılan taşınmazın imara aykırı yapıldığının tesbiti nedeniyle belediyece yıkım kararı verildiği dosya kapsamından anlaşılmaktadır. Mahkemece, taşınmazın rayiç değerinin davalıdan tahsiline karar verilmiştir. Ne var ki taşınmazın tapusunun da iptali ile davalı adına tesciline karar verilmeksizin hüküm kurulması usul ve yasaya aykırı olup bozmayı gerektirir. Nevar ki bu yanlışlığın düzeltilmesi yeniden yargılama yapılmasını gerektirmediğinden hükmün düzeltilerek onanması HMUK'un 438/7 maddesi hükmü gereğidir.
+SONUÇ: Yukarıda 1. bentte açıklanan nedenle davalının sair temyiz taleplerinin reddine, 2. bentte açıklanan nedenle kararın hüküm fıkrasının 1. bendine eklenmek üzere “Dava konusu taşınmazın tapu kaydının iptali ile davalı adına tesciline” cümlesi yazılarak kararın düzeltilmesine ve düzeltilmiş bu şekliyle kararın ONANMASINA, 1100,00 TL duruşma avukatlık parasının davacıdan alınarak davalıya ödenmesine, peşin alınan 1.635,00 TL harcın istek halinde davalıya iadesine, HUMK’nun 440/1 maddesi uyarınca tebliğden itibaren 15 gün içerisinde karar düzeltme yolu açık olmak üzere, 05/11/2015 gününde oybirliğiyle karar verildi.
