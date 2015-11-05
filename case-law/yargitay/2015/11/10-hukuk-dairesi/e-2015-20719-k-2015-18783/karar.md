@@ -1,0 +1,4 @@
+10. Hukuk Dairesi 2015/20719 E. , 2015/18783 K.
+
+"İçtihat Metni" Davacı ... Başkanlığı adına Av. ... ile davalılar 1-) ... adına Av. ... 2-) ... arasındaki dava hakkında ... Asliye Hukuk Mahkemesi’nden verilen 13.06.2013 gün ve 2011/113-2013/189 sayılı hükmün temyiz yolu ile incelenmesi davacı Kurum vekili ile davalı ... vekili tarafından istenilmesi üzerine dosya incelendi, gereği düşünüldü :
+09.04.2015 tarih ve 7515/6845 numaralı geri çevirme yönündeki ilamımızda belirtilmesine karşın bu gerek yerine getirilmediğinden, yokluğunda verilen kararın davalı ...’e yöntemince tebliğ edilerek temyiz süresi geçtikten ve gerektiğinde 1086 sayılı Hukuk Usûlü Muhakemeleri Kanunu'nun 432. maddesindeki prosedür işletildikten sonra gönderilmek üzere dosyanın yerel mahkemesine GERİ ÇEVRİLMESİNE, temyiz itirazlarının bu eksiklik giderilip dosya geldikten sonra incelenmesine, 05.11.2015 gününde oybirliğiyle karar verildi.
