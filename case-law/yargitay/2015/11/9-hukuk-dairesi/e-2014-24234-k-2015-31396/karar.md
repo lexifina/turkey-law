@@ -1,0 +1,9 @@
+9. Hukuk Dairesi 2014/24234 E. , 2015/31396 K.
+
+"İçtihat Metni"MAHKEMESİ : KOCAELİ 6. İŞ MAHKEMESİ
+TARİHİ : 22/04/2014
+NUMARASI : 2013/248-2014/158
+
+Y A R G I T A Y K A R A R I
+
+Dosyadaki yazılara, kararın dayandığı delillerle kanuni gerektirici sebeplere ve özellikle delillerin takdirinde bir isabetsizlik görülmemesine göre, yerinde bulunmayan bütün temyiz itirazlarının reddi ile usul ve kanuna uygun olan hükmün ONANMASINA, aşağıda yazılı temyiz giderinin davalı H.. A..'ye yükletilmesine, 05/11/2015 gününde oybirliği ile karar verildi.
