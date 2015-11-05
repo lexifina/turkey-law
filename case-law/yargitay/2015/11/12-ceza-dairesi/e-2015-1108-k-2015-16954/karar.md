@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2015/1108 E. , 2015/16954 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle öldürme
+
+Taksirle öldürme suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Asli kusurlu sanık hakkında temel cezanın alt sınırdan uzaklaşılarak belirlenmesi gerektiğinin gözetilmemesi, aleyhe temyiz olmadığından, bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine incelenen dosya kapsamına göre sanık müdafiinin sanığın kusursuz olduğuna ilişkin temyiz itirazlarının reddine, ancak;
+Sanık hakkında hükmolunan 1 yıl 8 ay hapis cezasının adli para cezasına çevrilmesi sırasında TCK'nın 50/1-a., adli para cezasının gün karşılığının belirlenmesinin yasal dayanağını oluşturan TCK'nın 52/2. maddelerinin gösterilmemesi ve adli para cezasının belirlenmesine esas tam gün sayısının belirtilmemesi suretiyle CMK'nın 232/6. ve TCK'nın 52/3. maddelerine aykırı davranılması,
+Kanuna aykırı olup, hükmün bu nedenlerle 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK’un 321. maddesi gereğince BOZULMASINA, ancak yeniden yargılamayı gerektirmeyen bu hususlarda aynı Kanunun 322. maddesi uyarınca karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden; hükmün 3. paragrafının yerine “Sanığa verilen 1 yıl 8 ay hapis cezasının sanığın şahsi, sosyal ve ekonomik durumu ile suçun işlenmesindeki özellikler nazara alınarak TCK'nın 50/4. maddesi delaletiyle TCK'nın 50/1-a maddesi gereğince adli para cezasına çevrilmesine; TCK'nın 52/3. maddesi gereğince adli para cezasının belirlenmesine esas tam gün sayısının 605 tam gün olarak belirlenmesine; TCK'nın 52/2. maddesi gereğince sanığın ekonomik ve diğer şahsi halleri göz önünde bulundurularak bir gün karşılığı adli para cezasının takdiren 20 TL olarak hesabıyla 12.100 TL adli para cezası ile cezalandırılmasına” cümlesinin eklenmesi suretiyle, sair yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 05.11.2015 tarihinde oybirliğiyle karar verildi.
