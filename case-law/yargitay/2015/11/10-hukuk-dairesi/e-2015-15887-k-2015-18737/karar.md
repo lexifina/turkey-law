@@ -1,0 +1,4 @@
+10. Hukuk Dairesi 2015/15887 E. , 2015/18737 K.
+
+"İçtihat Metni" M.. Y.. adına Av.M..Y.. ile 1-) S.. K.. Başkanlığı adına Av. S.. A.. ve 2-) A.. B.. arasındaki dava hakkında Bakırköy 19. İş Mahkemesi’nden verilen 07.01.2015 gün ve 2014/34-2015/4 E.-K. sayılı hükmün temyiz yolu ile incelenmesi davacı tarafından istenilmesi üzerine dosya incelendi, gereği düşünüldü :
+Davalı A.. B..’a gerekçeli kararın yöntemince tebliğ edilip temyiz süresi geçtikten ve gerektiğinde 6100 Sayılı Hukuk Muhakemeleri Kanununun geçici 3. maddesi uyarınca 1086 Sayılı Hukuk Usulü Muhakemeleri Kanununun 432. maddesindeki prosedür işletildikten sonra gönderilmek üzere dosyanın yerel mahkemesine GERİ ÇEVRİLMESİNE, temyiz itirazlarının bu eksiklik giderilip dosya geldikten sonra incelenmesine, 05.11.2015 gününde oybirliğiyle karar verildi.
