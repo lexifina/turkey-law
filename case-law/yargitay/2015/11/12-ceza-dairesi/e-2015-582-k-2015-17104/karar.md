@@ -1,0 +1,8 @@
+12. Ceza Dairesi 2015/582 E. , 2015/17104 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Trafik güvenliğini tehlikeye sokma
+
+Trafik güvenliğini tehlikeye sokma suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Trafik güvenliğini tehlikeye sokma suçundan yapılan yargılama sonucunda, sanığın TCK’nın 179/3-2. maddeleri gereğince 2 ay 15 gün hapis cezasıyla cezalandırılmasına, CMK’nın 231/5. maddesi gereğince sanık hakkındaki hükmün açıklanmasının geri bırakılmasına, aynı maddenin 8. fıkrası uyarınca sanığın 5 yıllık denetim süresine tabi tutulmasına dair ... Asliye Ceza Mahkemesi'nin 28/05/2009 tarih, 2008/742-2009/443 sayılı kararının 14/07/2009 tarihinde kesinleştiği, denetim süresi içinde, sanık hakkında 15/07/2013 tarihinde işlediği kullanmak için uyuşturucu madde satın almak suçundan ... Sulh Ceza Mahkemesi'nin 2013/934-2014/16 sayılı 10/01/2014 tarihli kararı ile mahkumiyetine karar verildiği ve bu kararın kesinleşmesiyle, 5 yıllık denetim süresi içerisinde suç işlediği gerekçesiyle hükmün açıklanmasının geri bırakılmasına karar verilen dosyaya ihbarda bulunulduğu, hükmün CMK'nın 231/11. maddesi gereğince açıklanmasına ilişkin ... Asliye Ceza Mahkemesinin 26/06/2014 tarih, 2014/151-2014/525 sayılı kararını kapsayan dosya incelendi.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın, bir nedene dayanmayan temyiz itirazlarının reddiyle, hükmün isteme uygun olarak ONANMASINA, 06/11/2015 tarihinde oybirliğiyle karar verildi.
