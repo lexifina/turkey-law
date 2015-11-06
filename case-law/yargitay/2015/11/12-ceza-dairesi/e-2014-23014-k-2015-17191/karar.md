@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2014/23014 E. , 2015/17191 K.
+
+"İçtihat Metni"Mahkemesi : Asliye Ceza Mahkemesi
+Suç : Taksirle yaralama
+
+Taksirle yaralama suçundan sanığın mahkumiyetine ilişkin hüküm, sanık ve katılanlar vekili tarafından temyiz edilmekle, dosya incelendi gereği düşünüldü;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, incelenen dosya kapsamına göre, sanık ve katılanlar vekilinin sair temyiz itirazlarının reddine, ancak;
+Olay gecesi sanığın idaresindeki kamyonet ile tek gidiş iki geliş olmak üzere 3 şeritli bölünmüş ve virajlı yolda sola dönmek istediği sırada, arkasından aynı yöne gelen mağdur idaresindeki otomobilin sağ önü ile, sanığın aracının sol yanına çarpması sonucu meydana gelen olayda, sola dönüş hareketi ile arkasından gelen aracın önünü kapatmak suretiyle kazaya neden olan sanığın asli kusurlu olduğu halde tali kusurlu kabul edilmesi ve asli kusurlu olduğu anlaşılan sanık hakkında, iki sınır arasında temel ceza belirlenirken suçun işleniş biçimi, failin taksire dayalı kusurunun yoğunluğu, meydana gelen zararın ağırlığı, maddede öngörülen cezanın alt sınırı da nazara alınmak suretiyle, uygun bir cezaya hükmedilmesi gerektiği nazara alınmadan, asli kusurlu olarak meydana getirdiği kaza sonucu üç kişinin nitelikli şekilde, bir kişinin de basit tıbbi müdahale ile giderilebilecek şekilde yaralanmasına neden olan sanık hakkında adalet ve hakkaniyet kuralları uyarınca alt sınırdan uzaklaşmak suretiyle ceza tayini gerekirken, alt sınırdan ceza tayini,
+Kanuna aykırı olup, katılanlar vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu sebepten dolayı 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince isteme aykırı olarak BOZULMASINA; 06.11.2015 tarihinde oybirliğiyle karar verildi.
