@@ -1,0 +1,14 @@
+20. Hukuk Dairesi 2015/11700 E. , 2015/10777 K.
+
+"İçtihat Metni"İNCELENEN KARARIN
+MAHKEMESİ : 2. Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki davada Denizli 2. Asliye Hukuk Mahkemesi ve Denizli 4. İş Mahkemesince ayrı ayrı görevsizlik kararı verilmesi nedeni ile yargı yerinin belirlenmesi için gönderilen dosya içindeki tüm belgeler incelendi, gereği düşünüldü:
+-K A R A R-
+Dava, itirazın iptali istemine ilişkindir.
+Denizli 4. İş Mahkemesince, 2004 sayılı İcra İflas Kanununun 67’nci maddesi gereğince Asliye Hukuk Mahkemesinin görevli olduğu gerekçesi ile görevsizlik kararı verilmiştir.
+Denizli 2. Asliye Hukuk Mahkemesi ise, uyuşmazlığın 5510 sayılı Kanun hükümlerinin uygulanmasından kaynaklandığından İş Mahkemelerinin görevli olduğu gerekçesiyle görevsizlik kararı vermiş, kararlar temyiz edilmeksizin kesinleşmiştir.
+Somut olayda; davacı Kurum, ölen sigortalı babasından dolayı yetim aylığı alan davalının evlendiği halde durumu davacı Kuruma bildirmeyerek 01.09.1999 – 31.07.2007 tarihleri arasında aylık almaya devam ettiği, yersiz aylıkların tahsili amacıyla başlatılan takibe de itiraz ettiği iddiasıyla, itirazın iptali ve takibin devamına karar verilmesini istemiştir.
+5521 sayılı İş Mahkemeleri Kanununun 1. maddesinde, İş Kanununa göre işçi sayılan kimselerle (o kanunun değiştirilen 2. maddesinin (Ç), (D) ve (E) fıkralarında istisna edilen işlerde çalışanlar hariç) işveren veya işveren vekilleri arasında iş akdinden veya İş Kanununa dayanan her türlü hak iddialarından doğan hukuk uyuşmazlıklarının çözülmesi ile görevli olarak gerek görülen yerlerde iş mahkemeleri kurulacağı, bu mahkemelerin, İşçi Sigortaları Kurumu ile sigortalılar veya yerine kaim olan hak sahipleri arasındaki uyuşmazlıklardan doğan itiraz ve davalara da bakacağı belirtilmiş, 506 sayılı Kanunun 134. ve 1479 sayılı Kanunun 70. maddelerinde, bu Kanunun uygulanmasından doğan uzlaşmazlıkların, yetkili iş mahkemelerinde veya bu davalara bakmakla görevli mahkemelerde görüleceği açıklanmış, 5510 sayılı Kanunun 01.10.2008 tarihinde yürürlüğe giren 101. maddesinde de, bu Kanun'da aksine hüküm bulunmayan durumlarda, bu Kanun hükümlerinin uygulanmasıyla ilgili ortaya çıkan uyuşmazlıkların iş mahkemelerinde görüleceği hüküm altına alınmıştır.
+Yukarıdaki yasal düzenlemeler ışığında dava değerlendirildiğinde, taraflar arasındaki uyuşmazlık haksız fiilden kaynaklanmakta olup, çekişmenin niteliği ve dayanılan hukukî sebep dikkate alındığında, ihtilafın çözümünde 506, 1479, 4857 ve 5510 sayılı Kanunların uygulama yeri bulunmamaktadır. Sınırlı yetki ile donatılmış iş mahkemeleri görevli olmadığından HMK'nın 2/1. maddesi uyarınca görevli mahkeme, asliye hukuk mahkemesidir.
+SONUÇ: Yukarıda açıklanan nedenlerle; 6100 sayılı HMK’nın 21 ve 22. maddeleri gereğince Denizli 2. Asliye Hukuk Mahkemesinin YARGI YERİ OLARAK BELİRLENMESİNE, 06/11/2015 gününde oy birliğiyle karar verildi.
