@@ -1,0 +1,8 @@
+12. Ceza Dairesi 2015/1214 E. , 2015/17156 K.
+
+"İçtihat Metni"Mahkemesi : Sulh Ceza Mahkemesi
+Suç : Taksirle yaralama
+
+Taksirle yaralama suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii tarafından temyiz edilmekle, dosya incelendi gereği düşünüldü;
+Olay gecesi sanığın idaresindeki otomobille, tek yönlü devlet yolunda, seyri sırasında, sanığın seyrine hitaben trafik akışını tek şeride düşürmek için jandarma devriyeleri tarafından sol şeride dizilen sırası ile çakar lamba ve yavaş, jandarma kontrol noktası levhası, dur levhası, jandarma dur levhası, ışıklı dur jandarma ikaz levhası ve devamında sağ şeride kadar devam eden huniler bulunduğu halde, sol şeritten seyreden sanığın sol şeritteki dubaya çarpıp, yine sol şeritte bulunan hunilerden itibaren sağa yönelen 25 metre fren izi ile yolun sağında demir korkuluk yanında, yol kontrolü için görevli olan mağdur jandarma erine ve demir korkuluğa çarpması sonucu mağdurun 6 metre yükseklikten köprüden aşağı düşerek yaralanmasına neden olduğu olayda, kendisine hitap eden birden çok uyarıcı levha ve ikazı dikkate almadan, kendisini ikaz eden ilk levhadan itibaren 306 metre ileride mağdura çarpan sanık hakkında TCK'nın 22/3. maddesindeki bilinçli taksir hükümlerinin uygulanması gerektiğinin gözetilmemesi, aleyhe temyiz bulunmadığından bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafinin kusura, eksik incelemeye, ceza miktarına ve lehe hükümlerin uygulanmadığına ilişkin temyiz itirazlarının reddiyle, eleştiri dışında usul ve kanuna ugun olan hükmün, isteme uygun olarak ONANMASINA; 06.11.2015 tarihinde oybirliğiyle karar verildi.
