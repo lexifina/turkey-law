@@ -1,0 +1,6 @@
+Hukuk Genel Kurulu 2015/2315 E. , 2015/2485 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki “manevi tazminat” davasından dolayı, bozma üzerine direnme yoluyla; Ankara 22. Asliye Hukuk Mahkemesinden verilen 27.02.2013 gün 2013/22 E., 2013/87 K. sayılı kararın bozulmasını kapsayan ve Yargıtay Hukuk Genel Kurulu’ndan çıkan 14.01.2015 gün ve 2013/4-1553 E., 2015/11 K. sayılı ilamın, karar düzeltme yoluyla incelenmesi davalılardan ... vekili tarafından verilen dilekçe ile istenilmiş olmakla; Hukuk Genel Kurulu’nca dilekçe, düzeltilmesi istenen ilam ve dosyadaki ilgili bütün kâğıtlar okunduktan sonra gereği görüşüldü:
+Temyiz ilamında yer alan açıklamalara göre 6217 sayılı Kanunun 30. maddesi ile 6100 sayılı Hukuk Muhakemeleri Kanunu’na eklenen “Geçici madde 3” atfıyla uygulanmakta olan 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu’nun 440. maddesinde sayılan sebeplerden hiçbirisine uygun olmayan karar düzeltme isteğinin REDDİNE, aynı Kanunun 442/3 ve 4421 sayılı Kanunun 4/b-1. maddeleri gereğince takdiren 248,00 TL para cezasının karar düzeltme isteyenden alınarak Hazineye gelir kaydedilmesine, 492 sayılı Harçlar Kanunu uyarınca 57,60 TL. karar düzeltme harcı peşin alındığından başkaca harç alınmasına mahal olmadığına, 06.11.2015 gününde oybirliği ile karar verildi.
