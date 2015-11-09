@@ -1,0 +1,15 @@
+20. Hukuk Dairesi 2015/12891 E. , 2015/10864 K.
+
+"İçtihat Metni"
+
+İNCELENEN KARARIN
+MAHKEMESİ : Adana 1. Asliye Hukuk Mahkemesi
+TARİHİ : 27/02/2014
+NUMARASI : 2007/351-2014/84
+
+Taraflar arasındaki tapu iptali ve tescil istemine ilişkin davadan dolayı yerel mahkemece verilen yukarıda gün ve sayısı yazılı hükmün; Dairemizin 25/05/2015 gün ve ..... sayılı ilâmıyla bozulmasına karar verilmiş, süresi içinde davacı vekili tarafından kararın düzeltilmesi istenilmiş olmakla, dosya içindeki tüm belgeler incelenip gereği düşünüldü:
+
+K A R A R
+
+Dairemiz kararı, karar düzeltme dilekçesinde değinilen hususlara cevap teşkil edecek nitelikte olduğu gibi, usûl ve kanuna da uygundur.
+SONUÇ: Yukarıda açıklanan nedenlerle; 6100 sayılı Kanunun geçici 3. maddesi atfıyla HUMK'nın 440. maddesinde yazılı hallerden hiçbirine uymayan karar düzeltme isteğinin REDDİNE, aynı Kanunun 442. maddesi uyarınca takdiren 248.00.- TL. para cezasının düzeltme isteyenden alınmasına 09/11/2015 gününde oy birliği ile karar verildi.
