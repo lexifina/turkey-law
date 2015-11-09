@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2015/9967 E. , 2015/16047 K.
+
+"İçtihat Metni"Tebliğname No : 5 - 2015/251590
+
+Resmi belgede sahtecilik ve nitelikli dolandırıcılık suçlarından sanık N.. U..'ın yapılan yargılanması sırasında; Silivri Ağır Ceza Mahkemesiyle Çanakkale Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine, halen geçerliliğini sürdüren 10/06/1942 gün ve 26-16 sayılı Yargıtay İçtihadı Birleştirme Kurulu Kararı ile Dairemizce de benimsenen Yargıtay Ceza Genel Kurulunun 23/05/2000 gün ve 111-117; 27/12/2011 gün ve 2010/1-158 E. 2011/296 K. sayılı kararında vurgulandığı gibi merci tayini kararları kesin olup görev hususu tekrar değerlendirme konusu yapılamayacağından, Dairemizce aynı dosya hakkında 20/01/2015 gün ve 2015/534 Esas, 2015/1332 Karar sayılı ilam ile Silivri Ağır Ceza Mahkemesinin 25/02/2015 gün ve 2015/52 Esas, 2015/44 Karar sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 09/11/2015 tarihinde oybirliğiyle karar verildi.
