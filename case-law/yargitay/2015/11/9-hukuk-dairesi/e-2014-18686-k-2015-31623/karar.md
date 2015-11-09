@@ -1,0 +1,41 @@
+9. Hukuk Dairesi 2014/18686 E. , 2015/31623 K.
+
+"İçtihat Metni"MAHKEMESİ : BAKIRKÖY 29. İŞ MAHKEMESİ
+TARİHİ : 30/04/2014
+NUMARASI : 2013/211-2014/103
+
+Davacı, fazla çalışma ücreti, ulusal bayram ve genel tatil ücreti, yıllık izin ücreti alacaklarının ödetilmesine karar verilmesini istemiştir.
+Yerel mahkemece, davanın kısmen kabulüne karar verilmiştir.
+Hüküm süresi içinde taraflar avukatlarınca temyiz edilmiş olmakla, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten sonra dosya incelendi, gereği konuşulup düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+A)Davacı İsteminin Özeti:
+Davacı, davalı işyerinde 15.07.1998-26.03.2012 tarihleri arasında güvenlik görevlisi olarak çalıştığını, en son aylık 1.560.00 TL ücret ödendiğini, yol ve yemek yardımı yapıldığını, işyerinde 12-24 esasına çalıştığını, nöbet çizelgeleri ile bu durumun ispatlanacağını, fazla mesailerin ödenmediğini, son yıla ait yıllık ücretli izin alacağının ödenmediğini, nöbetin denk gelmesi halinde dini ve milli bayramlarda çalıştığını iddia ederek, fazla mesai ücreti, ulusal bayram-genel tatil ücreti ve yıllık izin ücreti alacaklarının davalıdan tahsiline karar verilmesini talep etmiştir.
+B) Davalı Cevabının Özeti:
+Davalı, davacının taleplerinin zamanaşımına uğradığını, davacının müvekkili şirkette 12 saat çalışma 24 saat dinlenme şeklinde vardiya usulü ile çalıştığını, fazla mesai alacağı bulunmadığını, davacının yapmış olduğu fazla mesai ücretlerinin tam ve eksiksiz olarak davacının maaş hesabına yatırıldığını, davacının bayram ve genel tatil ile yıllık izin alacağının bulunmadığını, davacının hak etmiş olduğu ücretlerin tam ve eksiksiz olarak ödendiğini belirterek davanın reddine karar verilmesini talep etmiştir.
+C) Yerel Mahkeme Kararının Özeti:
+Mahkemece, toplanan kanıtlar ve bilirkişi raporuna dayanılarak, davacının fazla mesai çalışması yaptığı ve yıllık izinlerin tam kullandırılmadığı gerekçesi ile fazla mesai ücreti ile yıllık izin ücreti taleplerinin kabulüne, ulusal- bayram genel tatil ücreti talebinin reddine karar verilmiştir.
+D) Temyiz:
+Kararı taraflar yasal süresi içinde temyiz etmiştir.
+
+E) Gerekçe:
+1- Dosyadaki yazılara toplanan delillerle kararın dayandığı kanuni gerektirici sebeplere göre, tarafların aşağıdaki bentlerin kapsamı dışında kalan temyiz itirazları yerinde değildir.
+2- Fazla çalışma ücretlerinin hesabı konusunda taraflar arasında uyuşmazlık bulunmaktadır.
+4857 sayılı İş Kanununun 63 üncü maddesinde çalışma süresi haftada en çok 45 saat olarak belirtilmiştir. Ancak tarafların anlaşması ile bu normal çalışma süresinin, haftanın çalışılan günlerine günde onbir saati aşmamak koşulu ile farklı şekilde dağıtılabileceği ilkesi benimsenmiştir. Yasanın 41 inci maddesine göre fazla çalışma, kanunda yazılı koşullar çerçevesinde haftalık 45 saati aşan çalışmalar olup, 63 üncü madde hükmüne göre denkleştirme esasının uygulandığı hallerde, işçinin haftalık çalışma süresi, normal haftalık iş süresini aşmamak koşulu ile bazı haftalarda toplam 45 saati aşsa dahi bu çalışmalar fazla çalışma sayılmaz.
+Yargıtay Hukuk Genel Kurulunca da benimsenen Dairemizin yerleşik uygulamasına göre, bir işçinin günde en fazla fiilen 14 saat çalışabileceğinin kabulü gerekir. Bu durumda 24 saat çalışıp 24 saat dinlenme usulüyle yapılan çalışmalarda bir hafta 3 gün diğer hafta ise 4 gün çalışma yapılacağından, yukarıda bahsedilen 63 üncü madde hükmü gereğince, haftalık normal çalışma süresi dolmamış olsa dahi günlük 11 saati aşan çalışmalar fazla çalışma sayılması nedeniyle, bu çalışma sisteminde işçi ilk bir hafta (3x3=) 9 saat takip eden hafta ise (4x3=) 12 saat fazla çalışma yapmış sayılmalıdır.
+Çalışma şeklinin 24 saat mesai 48 saat dinlenme şeklinde olduğu durumlarda ise, işçi birinci hafta 3 gün ikinci ve üçüncü haftalar 2 gün dördüncü hafta yine 3 gün çalışacağından, ilk hafta (3x3=) 9 saat, ikinci ve üçüncü haftalarda (2x3=) 6 saat, dördüncü hafta ise yine (3x3=) 9 saat fazla çalışmış sayılacaktır.
+1475 sayılı önceki İş Yasasında günlük 11 saati aşan çalışmaların fazla çalışma sayılacağına ilişkin bir hüküm bulunmadığından, söz konusu Yasanın yürürlükte olduğu dönemde gerçekleşen, 24 saat çalışıp 48 saat dinlenme usulüyle yapılan çalışmalarda, haftalık 45 saatlik normal çalışma süresinden fazla çalışma yapılması mümkün olmadığından, işçinin fazla çalışma yaptığının kabulü mümkün değildir. Ancak değinilen Yasa döneminde gerçekleşen 24 saat mesai 24 saat dinlenme usulüyle yapılan çalışmalarda, 4 gün çalışılan haftalarda (4x14=) 56 saat çalışma yapılacağından, sadece bu haftalarda işçinin haftalık (5645=) 11 saat fazla çalışma yaptığının kabulü gerekir.
+4857 sayılı İş Kanununun 41 inci maddesinin ikinci fıkrası uyarınca, fazla çalışma saat ücreti, normal çalışma saat ücretinin yüzde elli fazlasıdır. İşçiye fazla çalışma yaptığı saatler için normal çalışma ücreti ödenmişse, sadece kalan yüzde elli kısmı ödenir.
+Kanunda öngörülen yüzde elli fazlasıyla ödeme kuralı nispi emredici niteliktedir. Tarafların sözleşmeyle bunun altında bir oran belirlemeleri mümkün değilse de, daha yüksek bir oran tespiti olanaklıdır.
+Fazla çalışma ücretinin son ücrete göre hesaplanması doğru olmayıp, ait olduğu dönem ücretiyle hesaplanması gerekir. Yargıtay kararları da bu yöndedir. Bu durumda fazla çalışma ücretlerinin hesabı için işçinin son ücretinin bilinmesi yeterli olmaz. İstek konusu dönemler açısından da ücret miktarlarının tespit edilmesi gerekir. İşçinin geçmiş dönemlere ait ücretinin belirlenememesi halinde, bilinen ücretin asgari ücrete oranı yapılarak buna göre tespiti gerekir. Ancak işçinin işyerinde çalıştığı süre içinde terfi ederek çeşitli unvanlar alması veya son dönemlerde toplu iş sözleşmesinden yararlanılması gibi durumlarda, meslek kuruluşundan bilinmeyen dönemler için ücret araştırması yapılmalı ve dosyadaki diğer delillerle birlikte değerlendirmeye tabi tutularak bir karar verilmelidir.
+
+İşçinin normal çalışma ücretinin sözleşmelerle haftalık kırkbeş saatin altında belirlenmesi halinde, işçinin bu süreden fazla, ancak kırkbeş saate kadar olan çalışmaları “fazla sürelerle çalışma” olarak adlandırılır (İş Kanunu, Md. 41/3). Bu şekilde fazla saatlerde çalışma halinde ücret, normal çalışma saat ücretinin yüzde yirmibeş fazlasıdır.
+4857 sayılı Yasanın 41 inci maddesinin dördüncü fıkrası, işçiye isterse ücreti yerine serbest zaman kullanma hakkı tanımıştır. Bu süre, fazla çalışma için her saat karşılığı bir saat otuz dakika, fazla süreli çalışmada ise bir saat onbeş dakika olarak belirlenmiştir. Bu sürelerin de sözleşmelerle attırılması mümkündür.
+Fazla çalışmaların aylık ücret içinde ödendiğinin öngörülmesi ve buna uygun ödeme yapılması halinde, yıllık 270 saatlik fazla çalışma süresinin ispatlanan fazla çalışmalardan indirilmesi gerekir.
+Fazla çalışmaların uzun bir süre için hesaplanması ve miktarın yüksek çıkması halinde Yargıtay’ca son yıllarda taktiri indirim yapılması gerektiği istikrarlı uygulama halini almıştır Ancak fazla çalışmanın tanık anlatımları yerine yazılı belgelere ve işveren kayıtlarına dayanması durumunda böyle bir indirime gidilmemektedir. Yapılacak indirim, işçinin çalışma şekline ve işin düzenlenmesine ve hesaplanan fazla çalışma miktarına göre takdir edilmelidir. Hakkın özünü ortadan kaldıracak oranda bir indirime gidilmemelidir
+Somut olayda; dosyada davacının çalışma saatlerini gösteren nöbet çizelgelerinin bulunduğu görülmektedir. Davacının fazla mesai çalışmasının tayini açısından kayıt bulunan dönem için bu kayıtlara göre, kayıt bulunmayan dönem için ise tanık beyanlarına göre hesaplama yapılması gerekirken, hükme esas alınan bilirkişi raporunda sadece 12 saat çalışma- 24 saat dinlenme sistemine göre hesaplama yapılması hatalıdır. Nöbet çizelgelerinin tek tek incelenmesi sureti ile kayıt bulunan dönemde yapılan fazla mesai çalışmasının tespiti gerekmektedir.
+3- Mahkemece verilecek kararda harç ve yargılama giderlerinin değişeceği gözden kaçırılmamalıdır.
+4- Hükmedilen miktarların net mi, yoksa brüt mü olduğunun hüküm fıkrasında belirtilmemesinin infazda tereddüde yol açacağının düşünülmemesi hatalıdır.
+F) Sonuç:
+Temyiz olunan kararın, yukarıda yazılı sebeplerden dolayı BOZULMASINA, peşin alınan temyiz harcının istek halinde ilgiliye iadesine 09.11.2015 tarihinde oybirliğiyle karar verildi.
