@@ -1,0 +1,18 @@
+20. Hukuk Dairesi 2015/12667 E. , 2015/10853 K.
+
+"İçtihat Metni"
+İNCELENENARARIN
+MAHKEMESİ :aracabey.sliyeukukahkemesi
+TARİHİ :2/12/2013
+NUMARASI :011/374-2013/540
+DAVACI :rmanönetimi
+DAVALI :ursalzeldaresi
+DAVAONUSU :arakocaöyü406ayılıarsel
+
+Taraflarrasındakiesinleşenrmanadastroınırlarıçindealanerddiasınaayalıapuptalieescillelatmanınnlenmesisteklerinelişkinavadanolayıerelahkemeceerilenukarıdaüneayısıazılıükmün;airemizin3/03/2015üne015/2905015/1127ayılılâmıylaüzeltilereknanmasınaararerilmiş,üresiçindeavalıekiliarafındanararınüzeltilmesistenilmişlmakla,osyaçindekiümelgelerncelenipereğiüşünüldü:
+
+KRAR
+
+Kararüzeltmeilekçesindeeğinilenususlaremyizşamasındaaleriürülmüştür.
+Dairemizararıuonularaevapeşkildecekiteliktelduğuibi,sûleanunaaygundur.
+SONUÇ:ukarıdaçıklananedenlerle;100ayılıanununeçici.addesitfıylaUMK'nın40.addesindeazılıallerdeniçbirineymayanararüzeltmesteğininEDDİNE,ynıanunun42.addesiyarıncaakdiren48.00.-L.araezasınınüzeltmesteyendenlınmasına9/11/2015ünündeyirliğileararerildi.
