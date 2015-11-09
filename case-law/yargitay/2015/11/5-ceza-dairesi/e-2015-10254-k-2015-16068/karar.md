@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2015/10254 E. , 2015/16068 K.
+
+"İçtihat Metni"Tebliğname No : 5 - 2015/260043
+
+Güveni kötüye kullanma ve nitelikli dolandırıcılık suçlarından sanık Y.. Ç..'nin yapılan yargılanması sırasında; Bakırköy 13. Ağır Ceza Mahkemesiyle Bakırköy 15. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Bakırköy 13. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Bakırköy 15. Asliye Ceza Mahkemesinin 22/06/2015 gün ve 2015/330 E. 2015/365 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 09/11/2015 tarihinde oybirliğiyle karar verildi.
