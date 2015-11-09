@@ -1,0 +1,10 @@
+9. Ceza Dairesi 2015/1050 E. , 2015/6968 K.
+
+"İçtihat Metni"Tebliğname No : 10 - 2010/251186
+Mahkemesi : İstanbul 14. Ağır Ceza
+Tarihi : 30.12.2009
+Numarası : 2006/214 - 2009/382
+Suç : Uyuşturucu madde ticareti yapma
+
+Dosya incelenerek gereği düşünüldü:
+Yapılan yargılama sonunda aşamalarda ileri sürülen iddia ve savunmaların toplanan tüm delillerle birlikte gerekçeli kararda tartışılıp sanığın suçunun sübutu kabul, olay niteliğine ve kovuşturma sonuçlarına uygun şekilde vasfı tayin edilmiş, cezayı azaltıcı sebebin niteliği takdir kılınmış, incelenen dosyaya göre verilen hükümde bir isabetsizlik görülmemiş olduğundan, sanığın yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA, 09.11.2015 tarihinde oybirliğiyle karar verildi.
