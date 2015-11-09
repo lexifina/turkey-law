@@ -1,0 +1,8 @@
+12. Ceza Dairesi 2015/986 E. , 2015/17301 K.
+
+"İçtihat Metni"Mahkemesi : Asliye Ceza Mahkemesi
+Suç : Taksirle yaralama
+
+Taksirle yaralama suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+20.01.2013 günü saat 19:04 sıralarında, sanık ... yönetimindeki .... plakalı otomobili ile meskun mahalde, gece vakti, 10 m genişliğinde, bölünmüş, kuru, asfalt yolda seyir halinde iken, olay mahalli olan ışık kontrollü 4 yönlü kavşağa geldiğinde, kırmızı ışık ihlali yaparak geçişi sırasında, seyrine göre solundaki yoldan yanan yeşil ışıkta kavşağa giren sürücü ... yönetimindeki 26 ... ..6 plakalı otomobilin ön sağ çamurluk kısımlarına çarpması sonrası, sola doğru savrulan bu aracın da sol tarafındaki sürücü ... idaresindeki ... plakalı otomobilin ön sağ çamurluk taraflarına çarpmasıyla, katılan ... ile sürücü ... aracında yolcu olarak bulunan mağdur ... basit tibbi müdahale ile giderilebilir şekilde yaralandıkları olayda; sanığın eylemi bilinçli taksirle gerçekleştirdiği gözetilmeksizin tayin edilen temel cezada TCK'nın 22/3. maddesi uyarınca artırım yapılmaması suretiyle eksik ceza tayini, aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın, kusurunun bulunmadığına, hükmün açıklanmasının geri bırakılması hükümlerinin uygulanması gerektiğine ve 1 yıl süreyle sürücü belgesinin geri alınması kararına ilişkin temyiz itirazlarının reddiyle, hükmün isteme uygun olarak ONANMASINA, 09/11/2015 tarihinde oybirliğiyle karar verildi.
