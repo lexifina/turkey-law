@@ -1,0 +1,11 @@
+12. Hukuk Dairesi 2015/27550 E. , 2015/27285 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki ihale alıcısı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+Şikayetçi hissedar tarafından icra mahkemesine yapılan başvuruda, ihalenin feshi sebebi olarak ileri sürdüğü sair iddialarının yanı sıra, satış ilanı tebliği işleminin usulüne uygun yapılmadığı iddiasıyla ihalenin feshi talep edilmiş, mahkemece satış ilanı tebliğ işleminin usulsüz olduğu gerekçesiyle şikayetin kabulü ile ihalenin feshine karar verilmiştir.
+7201 Sayılı Tebligat Kanunu'nun “Aynı konutta oturan kişilere veya hizmetçiye tebligat” başlıklı 16. maddesine göre “Kendisine tebliğ yapılacak şahıs adresinde bulunmazsa tebliğ kendisi ile aynı konutta oturan kişilere veya hizmetçilerinden birine yapılır.”
+Tebligat Kanunu'nun Uygulanmasına Dair Yönetmeliğin 25. maddesinde ise “Kendisine tebligat yapılacak kişi adresinde bulunmazsa tebliğ, kendisi ile aynı konutta oturan kişilere veya hizmetçilerinden birine yapılır.” hükmüne yer verilmiştir.
+Somut olayda ihalenin feshini isteyen şikayetçi hissedara satış ilanının 15/05/2015 tarihinde “gösterilen adreste muhatabına rastlanmadığından aynı adreste daimi birlikte oturan oğlu Yasin Türkmen imzasına tebliğ edildi” açıklaması ile Tebligat Kanunu'nun 16. maddesine göre tebliğ edildiği görülmektedir. Satış ilanının anılan yasal düzenleme ve yönetmelik hükmü uyarınca muhataba usulüne uygun olarak tebliğ edildiği anlaşılmıştır.
+Hal böyle olunca, mahkemece, açıklanan nedenlerle ve başkaca fesih sebebi de bulunmadığı göz önünde bulundurularak ihalenin feshi isteminin reddine karar verilmesi gerekirken; şikayetin kabulü yönünde hüküm tesisi isabetsizdir.
+SONUÇ : İhale alıcısının temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 09.11.2015 gününde oybirliğiyle karar verildi.
