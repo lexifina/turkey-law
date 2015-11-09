@@ -1,0 +1,11 @@
+6. Hukuk Dairesi 2015/7050 E. , 2015/9566 K.
+
+"İçtihat Metni"MAHKEMESİ : İstanbul 15. İcra Hukuk Mahkemesi
+TARİHİ : 21/04/2015
+NUMARASI : 2014/1199-2015/389
+
+İcra mahkemesince verilmiş bulunan yukarıda tarih ve numarası yazılı karar, davalı tarafından süresi içinde temyiz edilmiş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Dava, kira alacağının tahsili için tahliye istekli olarak başlatılan icra takibine vaki itirazın kaldırılması ve kiralananın tahliyesi istemine ilişkindir. Mahkemece, itirazın kaldırılması talebinin reddine, davalının tahliyesine karar verilmiş, karar davalı tarafından temyiz edilmiştir.
+Davacı alacaklı 01.01.2000 tarihli kira sözleşmesine dayanarak, 04.07.2014 tarihinde başlattığı icra takibinde, aylık 4.200 TL'den 2014 yılı Mayıs ve Eylül ayları arası beş aylık toplam 21.000 TL kira bedelinin tahsili isteminde bulunmuştur. Davalı borçluya ödeme emri 21.07.2014 tarihinde tebliğ edilmiş, davalı borçlu 31.07.2014 tarihli dilekçesiyle borca itirazda bulunmuştur. Mahkemece itirazın 01.08.2014 tarihinde yapıldığı bu nedenle itirazın süresinde olmadığı gerekçesiyle itirazın kaldırılması talebinin reddine karar verilmiş ise de ; ödeme emri yukarıda belirtildiği üzere davalı borçluya 21.07.2014 tarihinde tebliğ edilmiş olup itiraz süresinin son günü 28.07.2014 Pazartesi günü Ramazan Bayramı'nın birinci gününe denk gelmektedir. 29 ve 30.07.2014 günleri de bayram tatili olup, davalı borçlu 31.07.2014 günü uyap sistemi üzerinden itiraz dilekçesini göndermiş, İcra Müdürlüğü'de takibin durdurulmasına karar vermiştir. Bu durumda ödeme emrine yapılan itiraz süresinde olup itiraz kaldırılmadan tahliye kararı verilemez. Belirtilen nedenle öncelikle itirazın kaldırılması talebi konusunda bir karar verilerek sonucuna göre tahliyeye karar verilmesi gerekirken yazılı gerekçe ile verilen karar doğru değildir.
+Karar bu nedenle bozulmalıdır.
+SONUÇ:Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulü ile 6100 sayılı HMK.ya 6217 Sayılı Kanunla eklenen geçici 3.madde hükmü gözetilerek HUMK.nın 428 ve İİK.nın 366.maddesi uyarınca kararın BOZULMASINA ve istek halinde peşin alınan temyiz harcının temyiz edene iadesine, 09/11/2015 tarihinde oybirliğiyle karar verildi.
