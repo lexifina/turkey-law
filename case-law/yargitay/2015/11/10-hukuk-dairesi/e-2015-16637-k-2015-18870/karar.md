@@ -1,0 +1,16 @@
+10. Hukuk Dairesi 2015/16637 E. , 2015/18870 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Hukuk (İş) Mahkemesi
+
+Dava, rücuan tazminat istemine ilişkindir.
+Mahkemece, ilamında belirtildiği üzere davanın kısmen kabulüne karar verilmiştir.
+Hükmün, taraf avukatları tarafından temyiz edilmesi üzerine, temyiz isteklerinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+1-Dosyadaki yazılara, toplanan delillere ve hükmün dayandığı gerektirici sebeplere göre, tarafların aşağıdaki bent kapsamı dışında kalan sair temyiz itirazlarının reddi gerekir.
+2-(a)Davacı Kurum, 16.03.2001 tarihli iş kazası sonucu yaralanan sigortalıya bağlanan gelir ve yapılan masrafların rücuan tahsilini talep etmiştir.
+506 sayılı Yasanın 92. maddesi, “malullük, yaşlılık ve ölüm sigortaları ile iş kazalarıyla meslek hastalıkları sigortasından hak kazanılan aylık ve gelirler birleşirse, sigortalıya veya hak sahibine bu aylık ve gelirlerden yüksek olanın tümü, eksik olanın da yarısı bağlanır. Bu aylık ve gelirler eşitse, iş kazalarıyla meslek hastalıkları sigortasından bağlanan gelirin tümü, malullük, yaşlılık ve ölüm sigortalarından bağlanan aylığın da yarısı verilir.” düzenlemesini içermektedir.
+Kurumun, sigortalı veya hak sahiplerine bağladığı ilk peşin sermaye değerli gelirden fazlasını isteme hakkı bulunmadığı gibi; bağlanan gelirin kesildiği veya kesilmesi gereğinin, yargılama sürecinde ortaya çıktığı durumlarda; Kurumun ödemediği veya ödemeyecek olduğu gelir kesimini rücuan isteyemeyeceği yönü de, tazmine yönelik davada gözetilmesi gereken genel ilkeler arasında bulunmaktadır.
+Dava konusu edilen gelirlerin, 506 sayılı Yasanın 92. maddesi uyarınca indirildiğinin anlaşıldığı eldeki davada; davalının tazminle sorumlu olduğu ilk peşin sermaye değerli gelir miktarının; gelirin başladığı tarih itibariyle 506 sayılı Yasanın 92. maddesi uyarınca indirilmiş hali üzerinden hesaplanan ilk peşin sermaye değerli gelir miktarına, indirme tarihine kadar yapılan fiili ödeme miktarının yarısının da eklenmesi suretiyle belirlenecek değere davalının kusur oranı uygulanmak suretiyle belirlenmesi gerekirken, eksik inceleme ve yanılgılı değerlendirme sonucu yazılı şekilde karar verilmesi usul ve yasaya aykırı olup bozma nedenidir.
+(b) Sigortalıya 4.797,91 TL tedavi masrafının yapıldığından bahisle açılan eldeki davada, dava dilekçesine ekli sunulan tedavi masrafları belgesinde 4.621,00 TL masraf yapıldığının belirtildiği, 15.01.2014 tarihli yazı cevabında ise 17.11.2009 tarihinden sonra karşılanmış olan tedavi giderlerinin miktarının bildirilerek dayanak belgelerin gönderildiği anlaşılmaktadır.
+Mahkemece, dava konusu 16.03.2001 tarihli iş kazası nedeniyle sigortalıya yapılan tedavi masraflarına ilişkin, dayanak belgeleri de getirtilmek suretiyle, çelişki giderilerek, hasıl olacak sonuca göre bir karar verilmesi gerekirken, yazılı şekilde hüküm kurulması, usul ve yasaya aykırı olup, bozma nedenidir.
+O halde, taraflar avukatlarının bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ: Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA, temyiz harcının istek halinde davalıya iadesine, 09.11.2015 gününde oybirliğiyle karar verildi.
