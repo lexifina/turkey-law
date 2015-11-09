@@ -1,0 +1,10 @@
+16. Ceza Dairesi 2015/1950 E. , 2015/3787 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Suç : Silahla terör örgütüne üye olmamakla birlikte örgüt adına suç işleme
+Hüküm : 5237 sayılı TCK'nın 314/3 ve 220/6. maddeleri yollaması ile 314/2, 3713 sayılı Kanun 5, TCK'nın 220/6, 62, 53, 58/9, 63. maddeleri uyarınca mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+Sanığın örgüt adına işlediği 2911 sayılı Kanunun 33/1. maddesine aykırılık suçunun 6459 sayılı Kanunun 8. maddesi ile 3713 sayılı Kanunun 7. maddesine eklenen 4. fıkra kapsamında sayılan suçlardan olmadığı belirlenerek yapılan incelemede;
+Terör örgütüne üye olmamakla birlikte örgüt adına suç işleme suçundan öncelikle temel ceza tayin edilip sonrasında TCK'nın 220. maddesinin 6. fıkrasındaki indirim uygulandıktan sonra devamında 3713 sayılı Kanunun 5. maddesi gereğince artırım yapılması gerekirken, yazılı şekilde uygulama yapılması sonuç ceza değişmediğinden, sanık hakkında TCK'nın 314/2 ve 3713 sayılı Kanunun 5. maddesi uyarınca ceza tayin edildikten sonra TCK'nın 220/6. maddesi gereğince indirim yapılırken sanığın eyleminin niteliği, sanığın katıldığı gösteride meydana gelen tehlike ve zararın ağırlığı, dosya kapsamı, TCK'nın 3. maddesinde yazılı orantılılık ilkesi ile hak ve nesafet kuralları da gözetilerek tayin olunan indirim yapılması gerekirken, güvenlik güçlerine taşlı saldırıda bulunulan, kamu binalarına zarar verilen gösteri yürüyüşüne yüzünü kapatmak suretiyle katılan sanık hakkında TCK'nın 220/6. madde ve fıkrasının 2. cümlesinde öngörülen indirimin üst sınırdan yapılması aleyhe temyiz bulunmadığından bozma nedeni yapılmamıştır.
+Yapılan yargılama sonunda toplanan deliller karar yerinde incelenip sanığın suçunun sübutu kabul, olay niteliğine ve kovuşturma sonuçlarına uygun şekilde vasfı tayin edilmiş, cezayı azaltıcı sebebin niteliği takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre verilen hükümde bir isabetsizlik görülmemiş olduğundan, sanık müdafiinin yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA, 09.11.2015 tarihinde oybirliğiyle karar verildi.
