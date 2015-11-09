@@ -1,0 +1,9 @@
+14. Ceza Dairesi 2013/9530 E. , 2015/10380 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Kişiyi hürriyetinden yoksun kılma, iftira
+HÜKÜM : Mahkûmiyet
+
+İlk derece mahkemesince verilen hükümler temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Geçimini hayat kadınlığı yaparak temin eden sanığın arkadaşı ... ile birlikte telefonla kendileriyle irtibat kuran müştekilerden ikisiyle cinsel ilişkiye girme konusunda anlaşarak buluştukları, şahısların sanıkla arkadaşını bir eve götürdükleri, iki kişiyle ilişkiye girmek üzere eve gelen sanıkla ...ün evde bulunan toplam yedi erkekle ilişkiye girmek zorunda kaldıkları, sanık ... ve temyiz dışı sanık ...'ün olay akabinde kolluk birimlerine başvurarak şahısların kendileriyle zorla ve normal olmayan yollardan ilişkiye girdiklerini, tehdit ettiklerini, üzerlerindeki kıymetli eşyaları yağmaladıklarını beyan ederek şikayetçi oldukları, .... 'nin vücudunda yapılan doktor muayenesinde çeşitli ekimotik alanlar ile anüsünde akut ve kronik livata bulgularına rastlandığı, sanıkların müracaatlarından iki gün sonra Cumhuriyet Başsavcılığına gelerek şikayet ve iddialarından vazgeçtikleri, sanık hakkında iftira suçundan açılan dava sırasında, kollukta verdiği ifadesinin doğru olduğunu ancak yalnız yaşadığı için hayati tehlikesinin olduğunu, korktuğu için şikayetinden vazgeçtiğini beyan ettiği, sanığın yaşadığı hayat koşulları dikkate alındığında söz konusu kişilere yönelik şikayet ve iddialarını sürdürmesinin kendisinden beklenemeyeceği gibi kolluktaki şikayetinde belirttiği livata iddiasınında doktor raporu ile teyit edildiği gözetilmeden, müsnet suçlardan beraatine karar verilmesi yerine yazılı şekilde mahkûmiyetine karar verilmesi,
+Kanuna aykırı, sanığın temyiz itirazları bu itibarla yerinde görüldüğünden, hükümlerin 5320 sayılı Kanunun 8/1. maddesi gözetilerek 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, 09.11.2015 tarihinde oybirliğiyle karar verildi.
