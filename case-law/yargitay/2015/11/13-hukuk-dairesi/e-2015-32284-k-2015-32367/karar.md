@@ -1,0 +1,13 @@
+13. Hukuk Dairesi 2015/32284 E. , 2015/32367 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi (Tüketici Mahkemesi sıfatıyla)
+
+Taraflar arasındaki alacak davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın reddine yönelik olarak verilen hükmün süresi içinde davacı avukatınca temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+
+KARAR
+
+Davacı, davalı bankadan konut kredisi kullandığını, faizlerin düşmesi üzerine kredinin yeniden yapılandırıldığını, davalı banka tarafından dosya masrafı ve yapılandırma adı altında 7.056,30 TL kesinti yapıldığını ileri sürerek, yapılan bu kesintinin yasal faizi ile birlikte davalıdan tahsiline karar verilmesini istemiştir.
+Davalı, davanın reddini dilemiştir.
+Mahkemece, davalı banka şubesinin taraf ehliyetinin bulunmaması nedeniyle davanın dava şartı yokluğundan usulden reddine karar verilmiş, hüküm davacı tarafından temyiz edilmiştir.
+6100 sayılı HMK'nun 14/1. maddesinde bir şubenin işlemlerinden doğan davalarda, o şubenin bulunduğu yer mahkemesinin de yetkili olduğu düzenlenmiştir. Aynı Yasa’nın 52. maddesine göre tüzel kişiler yetkili organları tarafından temsil edilirler. 5411 Sayılı Bankacılık Kanunun tanımlar başlıklı 3. maddesinde şube, elektronik işlem cihazlarından ibaret birimler hariç olmak üzere, bankaların bağımlı bir parçasını oluşturan ve bu kuruluşların faaliyetlerinin tamamını veya bir kısmını kendi başına yapan, sabit ya da seyyar bürolar gibi her türlü işyerleri olarak tanımlanmıştır. Banka şubeleri, banka adına kuruluş faaliyetlerinin tamamını veya bir kısmını kendi başına yapan birimler olup, şubenin yapmış olduğu işlemlerden doğan davalarda şubenin bulunduğu yer mahkemeleri de yetkilidir. Bankayı tüm faaliyetlerinde temsile yetkili olan şubelerin davada taraf ehliyetine sahip olmadığını kabul etmek, yukarıda belirtilen kanun maddelerinin amacına aykırı düşmektedir. Dosya kapsamından davaya konu konut kredisinin, davalı banka şubesince verildiği anlaşılmaktadır. Diğer yandan davalı ..., dava dilekçesinde taraf olarak da gösterilmiş ve bu kapsamda, davalı taraf davaya karşı savunmada bulunmuştur. Bu nedenlerle davalı banka şubesinin, kendi işlemlerinden dolayı açılan davada bankayı temsile yetkili olduğunun kabulü ile işin esasına girilerek hâsıl olacak sonuca uygun bir karar verilmesi gerekirken, belirtilen gerekçelerle davanın husumet nedeniyle dava şartı yokluğundan davanın usulden reddine karar verilmesi usul ve yasaya aykırı olup, bozma nedenidir.
+SONUÇ: Yukarıda açıklanan nedenlerle hükmün davacı yararına BOZULMASINA, 09/11/2015 gününde oybirliğiyle karar verildi.
