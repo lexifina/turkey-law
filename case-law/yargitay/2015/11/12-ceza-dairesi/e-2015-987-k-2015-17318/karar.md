@@ -1,0 +1,8 @@
+12. Ceza Dairesi 2015/987 E. , 2015/17318 K.
+
+"İçtihat Metni"Mahkemesi : Asliye Ceza Mahkemesi
+Suç : Taksirle öldürme
+
+Taksirle öldürme suçundan sanığın beraatine ilişkin hüküm, katılanlar vekili ve mahalli Cumhuriyet savcısı tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+15.07.2012 günü saat 21.10 sıralarında sanık sürücü .. sevk ve idaresindeki otobüs ile gece vakti, meskun mahalde, tek yönlü, iki şeritli, kuru, asfalt yolda seyir halinde iken, olay mahalline geldiğinde, yolcu indirmek üzere emniyet şeridine girip durakladığı sırada, otobüste yolcu olarak bulunan 0.86 promil alkollü olduğu tespit edilen 63 yaşındaki... orta kapıdan inmeye çalıştığı sırada dengesini kaybederek yere düşmesi neticesi yaralı olarak kaldırıldığı hastahanede hayatını kaybettiği olayda; tanık . .. olay akabinde alınan beyanında otobüs durduktan sonra sürücünün kapıyı açtığı şeklindeki dosya kapsamına uygun beyanı karşısında bilahare dinlenilen tanıklar ... ve ... alınan beyanlarında otobüsün durmadan kapılarının açık olduğunu ve maktulün inmeye çalıştığı esnada dengesini kaybederek yere düştüğü şeklindeki beyanlara itibar edilmemesinde isabetsizlik görülmemiş, tanık ... beyanına üstünlük tanınmak suretiyle sanık hakkında beraat kararı verilmesinde dosya kapsamı itibariyle isabetsizlik görülmediğinden tebliğnamedeki bozma öneren görüşe iştirak edilmemiştir.
+Yapılan yargılama sonunda, yüklenen suç açısından failin taksirinin bulunmadığı, gerekçeleri gösterilerek mahkemece kabul ve takdir kılınmış olduğundan, katılanlar vekili ve mahalli Cumhuriyet savcısının temyiz itirazlarının reddiyle, beraate ilişkin hükmün isteme aykırı olarak ONANMASINA, 09/11/2015 tarihinde oybirliğiyle karar verildi.
