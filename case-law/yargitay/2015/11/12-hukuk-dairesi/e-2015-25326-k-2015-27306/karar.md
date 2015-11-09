@@ -1,0 +1,12 @@
+12. Hukuk Dairesi 2015/25326 E. , 2015/27306 K.
+
+"İçtihat Metni"MAHKEMESİ : Bursa 6. İcra Hukuk Mahkemesi
+TARİHİ : 07/07/2015
+NUMARASI : 2015/339-2015/439
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki şikayetçi tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+Sair temyiz itirazları yerinde değil ise de;
+İİK'nun 134/2. maddesinde; "İhalenin feshini, Borçlar Kanunu'nun 226. maddesinde yazılı sebepler de dahil olmak üzere yalnız satış isteyen alacaklı, borçlu, tapu sicilindeki ilgililer ve pey sürmek suretiyle ihaleye iştirak edenler, yurt içinde bir adres göstermek koşuluyla icra mahkemesinden şikayet yolu ile ihale tarihinden itibaren 7 gün içinde isteyebilirler" hükmüne yer verilmiştir.
+Somut olayda; şikayetçi aynı taşınmazlar üzerinde kendi yaptığı takipten dolayı haciz koyduran alacaklı olup tapudaki ilgili sıfatıyla ihalenin feshi isteminde bulunmuştur. Ancak her ne kadar taşınmazların tapu kaydında şikayetçi lehine haciz şerhi var ise de bu şerhin tapu kaydına satış kararının verildiği 19.03.2014 tarihinden sonra 03.06.2014 tarihinde işlendiği anlaşılmıştır.
+Bu durumda istemin aktif husumet yokluğu nedeniyle reddedilerek şikayetçi aleyhine para cezasına hükmedilmemesi gerekir. Mahkemece istemin aktif husumet yokluğu nedeniyle reddedilerek şikayetçi aleyhine para cezasına hükmedilmemesi gerekirken, işin esasının incelenerek ihalenin feshi talebinin reddine karar verilmesi sonucu itibari ile doğru ise de, şikayetçi aleyhine %10 para cezasına hükmedilmesi isabetsiz olup, hükmün bu nedenle bozulması gerekmekle birlikte anılan yanlışlığın giderilmesi yeniden yargılama yapılmasını zorunlu kılmadığından mahkeme kararının düzeltilerek onanması yoluna gidilmiştir.
+SONUÇ : Şikayetçinin temyiz itirazlarının kısmen kabulü ile Bursa 6. İcra Hukuk Mahkemesi'nin 07.07.2015 tarih ve 2015/339 Esas - 2015/439 Karar sayılı kararının hüküm bölümünün para cezasına ilişkin “2” nolu bendinin karar metninden çıkartılmasına, kararın düzeltilmiş bu şekliyle İİK.nun 366. ve HUMK’nun 438. maddeleri uyarınca (ONANMASINA), mahkeme kararı düzeltilerek onandığından harç alınmasına yer olmadığına, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 09.11.2015 gününde oybirliğiyle karar verildi.
