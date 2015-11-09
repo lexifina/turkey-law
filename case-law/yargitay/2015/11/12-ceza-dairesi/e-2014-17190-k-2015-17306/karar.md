@@ -1,0 +1,8 @@
+12. Ceza Dairesi 2014/17190 E. , 2015/17306 K.
+
+"İçtihat Metni"Mahkemesi : Sulh Ceza Mahkemesi
+Suç : Trafik güvenliğini tehlikeye sokma
+
+Trafik güvenliğini tehlikeye sokma suçundan sanığın mahkumiyetine ilişkin hüküm mahalli Cumhuriyet savcısı tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Trafik güvenliğini tehlikeye sokma suçundan sanık hakkında yapılan yargılama sonucunda, Türk Ceza Kanunu'nun 179/3-2, 62/1. maddeleri gereğince 25 gün hapis cezası ile cezalandırılmasına, 5271 sayılı Ceza Muhakemesi Kanunu'nun 231/5. maddesi gereğince sanık hakkındaki hükmün açıklanmasının geri bırakılmasına, aynı maddenin 8. fıkrası uyarınca 5 yıllık denetim süresine tâbi tutulmasına dair ... Sulh Ceza Mahkemesi'nin 15/09/2009 tarih, 2009/210 esas, 2009/563 karar sayılı kararını müteakip sanığın deneme süresi içerisinde 02/12/2013 tarihinde eşe karşı basit yaralama suçunu işlediği; ... Sulh Ceza Mahkemesi’nin bu suçtan sanığın mahkumiyetine karar verdiği ve hükmün 26/03/2014 tarihinde kesinleştiği ve ihbar üzerine dosya yeniden ele alınarak önceki hükmün 5271 sayılı Ceza Muhakemesi Kanunu'nun 231/11. maddesi gereğince açıklanmasına dair ...Sulh Ceza Mahkemesi'nin 29/05/2014 tarih, 2014/120 esas, 2014/237 sayılı kararını kapsayan dosya incelendi.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, mahalli Cumhuriyet savcısının açıklanan hükümde 25 gün hapis cezasının adli para cezasına çevrilmemesi gerektiğine ilişkin temyiz itirazlarının reddiyle, hükmün isteme uygun olarak ONANMASINA, 09/11/2015 tarihinde oybirliğiyle karar verildi.
