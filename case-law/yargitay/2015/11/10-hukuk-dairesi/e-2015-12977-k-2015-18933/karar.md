@@ -1,0 +1,16 @@
+10. Hukuk Dairesi 2015/12977 E. , 2015/18933 K.
+
+"İçtihat Metni"ESAS NO : 2015/12977
+KARAR NO : 2015/18933
+
+Mahkemesi : Aydın 2. İş Mahkemesi
+Tarihi : 04.05.2015
+No : 2014/264-2015/127
+
+Dava, davacının 01.04.2002-05.08.2005 tarihleri arasındaki 1479 sayılı Yasa'ya tabi sigortalılığının iptali ile yaşlılık aylığı tahsisi istemine ilişkindir.
+Mahkemece, bozma ilâmına uyularak hükümde belirtilen gerekçelerle davanın feragat nedeni ile reddine karar verilmiştir.
+Hükmün, davalı K...vekili tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi tarafından düzenlenen raporla dosyadaki kâğıtlar okunduktan sonra, işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+1479 sayılı Yasa'nın 26. maddesinin “Sigortalı olmak hak ve yükümlülüğünden vazgeçilemez ve kaçınılamaz.” hükmü öngörülmüş olup sigortalı olmak, kamu düzenine ilişkin, kişiye bağlı, vazgeçilemez ve kaçınılamaz hak ve yükümlülük doğuran bir hukuksal statü meydana getirmektedir. Kişilerin ve sosyal güvenlik kuruluşlarının bu statünün oluşumundaki rolü, yenilik doğurucu ve iradi bir durum değil, Kanun gereği kendiliğinden oluşan statüyü belirlemekten ibarettir. Dolayısıyla, Sosyal Güvenlik hakkında Hukuk Muhakemeleri Kanunu'nun 307. maddesi kapsamında feragat olanaksızdır ve açıklanan sigortalılığın, sigortalı hizmetlerin tespitine yada Kurumca bu yönde yapılan tespit işlemlerinin iptaline ilişkin davadan da vazgeçilemez. Davacı ancak, HMK 123. maddesinde düzenlenen hakkını kullanabilir ve ileride yeniden dava açabilme hakkını saklı tutarak, davalının rızası ile davanın takibinden vazgeçebilir veya HMK 150. maddesi hükmü gereğince davayı takip etmeyerek yenileninceye kadar dosyanın işlemden kaldırılması ve giderek davanın açılmamış sayılması sonucunu elde edebilir.
+Bu nedenle; inceleme konusu davada mahkemece, sigortalılık süresinin iptaline yönelik talep yönünden davadan feragat edilemeyeceği gözetilerek, mevcut deliller ışığında bu yöndeki talebin esastan reddine, yaşlılık aylığı tahsisi yönündeki talebin ise feragat nedeni ile reddine karar verilmesi gerekirken, hatalı değerlendirme sonucu yazılı şekilde hüküm kurulmuş olması, usul ve yasaya aykırı olup bozma nedenidir.
+Ne var ki; bu aykırılığın giderilmesi yeniden yargılamayı gerektirmediğinden, karar bozulmamalı, 6100 sayılı Hukuk Muhakemeleri Kanunu'nun Geçici 3. maddesi delaletiyle 1086 sayılı Hukuk Usûlü Muhakemeleri Kanunu'nun 438. maddesi uyarınca düzeltilerek onanmalıdır.
+SONUÇ: Hüküm fıkrasının 1. bendinin silinerek yerine “1-Davacının 01.04.2002-05.08.2005 tarihleri arasındaki 1479 sayılı Yasa'ya tabi sigortalılığının iptaline yönelik talebinin kesin hüküm nedeni ile reddine, davacının yaşlılık aylığı tahsisine yönelik talebinin ise feragat nedeni ile reddine,” sözcüklerinin yazılmasına, 5. bendin devamına "davalı tarafından yapılan 230,00 TL bilirkişi masrafı ve 62,00 TL posta masrafı olmak üzere 292,00 TL yargılama giderinin davacıdan alınarak davalı Kuruma verilmesine" sözcüklerinin yazılmasına, 6. bendin silinerek yerine, "6-Hüküm tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi gereği 1.500,00 TL vekalet ücretinin davacıdan alınarak davalı K...'a verilmesine" sözcüklerinin yazılmasına ve hükmün bu şekliyle DÜZELTİLEREK ONANMASINA, 09.11.2015 gününde oybirliğiyle karar verildi.
