@@ -1,0 +1,11 @@
+12. Hukuk Dairesi 2015/25913 E. , 2015/27186 K.
+
+"İçtihat Metni"MAHKEMESİ : İstanbul Anadolu 2. İcra Hukuk Mahkemesi
+TARİHİ : 28/05/2015
+NUMARASI : 2015/191-2015/393
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki borçlu tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+1) İcra mahkemesinin ihalenin feshi isteminin reddine yönelik kararı yönünden;
+Borçlunun, vekilini azlettiğine ilişkin Kartal 9. Noterliği'nce düzenlenen 09.12.2014 tarih ve 28328 yevmiye no'lu azilname ile anılan azilnamenin borçlu vekiline tebliğine dair tebliğ evrakının süresi içerisinde icra müdürlüğüne ibraz edilmediğinin anlaşılmasına ve bu durumda, HMK.'nun 81. maddesi uyarınca söz konusu azlin icra müdürlüğü ve karşı taraf hakkında hüküm ifade etmeyeceğinin tabii bulunmasına; tarafların karşılıklı iddia ve savunmalarına, dayandıkları belgelere, temyiz olunan kararda yazılı gerekçelere göre yerinde bulunmayan temyiz itirazlarının reddiyle usul ve kanuna uygun mahkeme kararının İİK.'nun 366. ve HUMK.'nun 438. maddeleri uyarınca (ONANMASINA),
+2)İİK.'nun 134/2. maddesi uyarınca ihalenin feshi talebinin reddine karar verilmesi halinde mahkeme şikayetçiyi feshi istenilen ihale bedelinin yüzde onu oranında para cezasına mahkum eder. Yasa'nın bu hükmü emredici nitelikte olup; kamu düzenine ilişkin bulunduğundan mahkemece re’sen uygulanmalıdır. Öte yandan, Hukuk Genel Kurulu'nun 06.10.2004 tarih ve 2004/1-433 Esas sayılı kararında da benimsendiği üzere kamu düzenine aykırılıkta aleyhe bozma ilkesi nazara alınamaz. Bu durumda, şikayetçi borçlunun ihalenin feshi istemi, işin esasının incelenmesi suretiyle reddedildiğinden borçlu aleyhine para cezasına hükmedilmesi gerekirken, bu konuda karar verilmemesi isabetsizdir.
+SONUÇ : Mahkeme kararının yukarıda (2) no'lu bentte yazılı nedenlerle İİK. 366. ve HUMK. 428. maddeleri uyarınca para cezasına hasren (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 09.11.2015 gününde oybirliğiyle karar verildi.
