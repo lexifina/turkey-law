@@ -1,0 +1,10 @@
+11. Hukuk Dairesi 2015/5704 E. , 2015/11799 K.
+
+"İçtihat Metni"MAHKEMESİ : İSTANBUL 7. ASLİYE TİCARET MAHKEMESİ
+TARİHİ : 27/06/2013
+NUMARASI : 2005/397-2013/161
+
+Taraflar arasındaki davadan dolayı İstanbul 7. Asliye Ticaret Mahkemesi’nce verilen 27.06.2013 gün ve 2005/397-2013/161 sayılı hükmün Yargıtayca incelenmesi davacı vekili, davalı M.. T.. mirasçıları vekili, davalı H.. A.., İ. Ş., M.H. A., C.. B.., T.R.T., İ.. E.. ve A.. Ö.. vekili tarafından istenilmekle dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+1- Dosyanın heyetçe yapılan incelemesinde, davalı A.. K.. Mirasçısı M. K. A.adına çıkarılan duruşma gününü bildirir çağrı tebligat belgesinin adı geçenin "adresten ayrıldığı açık adresinin bilinmediği" meşruhatı ile geri çevrildiği anlaşılmakla; adı geçen davalı M. K.A.'ın veya yeni vekilinin tebligata elverişli adresinin tespit edilmesine karar verilmiştir.
+2- Mahkemece verilen kararı davacı vekili, davalı M.. T.. mirasçıları vekili, davalı H.. A.., İ.. Ş.., M. H. A., C.. B.., T. R.T., İ.. E.. ve A.. Ö.. vekilinin duruşma istemli olarak temyiz ettiği, davalı A.. Ö.. vekilinin 19.02.2015 tarihli dilekçesi ile müvekkilinin temyizden sonra 15.12.2013 tarihinde vefat ettiğini bildirdiği, davacı-karşı davalı G.. A.. vekilinin 10.11.2015 tarihli dilekçesiyle davalı E.. E..'ın vefat ettiğini bildirdiği, Avukatlık Kanunu hükümleri uyarınca vekillik görevlerinin sona erdiği, bundan sonra yapılacak tebligatların müvekkillerinin mirasçılarına yapılmasına gerektiğini bildirmesi karşısında, davalı A.. Ö.. ve davalı E.. E..'ın mirasçılarının belirlenerek, tebligata elverişli adreslerinin tespiti ve yeni duruşma günü verilebilmesi için mirasçılar ve dosyadaki taraf sayısına göre tebligat pulunun temin edilerek gönderilmesi için dosyanın mahalline geri çevrilmesine karar vermek gerekmiştir.
+SONUÇ: Yukarıda (1) ve (2) nolu bentlerde açıklanan nedenlerle eksik hususların tamamlanması için dosyanın mahal mahkemesine GERİ ÇEVRİLMESİNE, 10.11.2015 tarihinde oybirliğiyle karar verildi.
