@@ -1,0 +1,15 @@
+10. Hukuk Dairesi 2014/16113 E. , 2015/19051 K.
+
+"İçtihat Metni"
+Mahkemesi : Kocaeli 1. İş Mahkemesi
+Tarihi : 17.04.2014
+No : 2013/429-2014/156
+
+Dava, rücuan tazminat istemine ilişkindir.
+Mahkemece, ilamında belirtildiği şekilde davanın kabulüne karar verilmiştir.
+Hükmün davalılardan G... S...A.Ş. avukatı tarafından temyiz edilmesi üzerine, temyiz isteklerinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi tarafından düzenlenen raporla dosyadaki kâğıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+Dava, 07.10.2008 tarihli trafik kazasından doğan Kurum zararının, ilk davadan kalan kusur farkının rücu tazminatı istemine ilişkin olup, davanın yasal dayanağı 5510 sayılı Yasanın 21. maddesi, sigorta şirketi yönünden ise anılan maddenin 4. fıkrasıdır. Anılan maddeye göre; " İş kazası, meslek hastalığı ve hastalık, üçüncü bir kişinin kusuru nedeniyle meydana gelmişse, sigortalıya ve hak sahiplerine yapılan veya ileride yapılması gereken ödemeler ile bağlanan gelirin başladığı tarihteki ilk peşin sermaye değerinin yarısı, zarara sebep olan üçüncü kişilere ve şayet kusuru varsa bunları çalıştıranlara rücû edilir. " hükmü öngörülmüş olup, tazmin sorumlularının bağlanan gelirlerin yarısının kusur karşılığı ile, geçici iş göremezlik ödemeleri ve tedavi gideri yönündense kusur karşılığı ile sorumlu oldukları gözetilmesi ve ayrıca sigorta şirketinin hak sahiplerine ödeme iddiasının da araştırılması gerekmektedir.
+Sigorta şirketleri, sigortaladığı aracın sürücüsü ile şayet tespit edilmişse araç malikinin kusurlarıyla ve poliçe limitleriyle sınırlı biçimde zarardan sorumlu tutulabilirler. Kurumun kanundan doğan basit rücu hakkı nedeniyle, tazmin sorumlularının sigortalı ya da hak sahiplerine yapmış oldukları ödemelerin rücu alacağından düşülmemesi gerekmekte ise de; sigorta şirketlerinin 2918 sayılı Kanun kapsamında poliçeye dayalı akdi sorumluluğu nedeniyle poliçe limitini teşkil eden miktarın sigortalı ya da hak sahiplerine ödediğinin geçerli belgelerle kanıtlanması durumunda; sigorta şirketlerinin mükerrer ödeme ile karşı karşıya bırakılmaması bakımından ödedikleri miktar oranında sorumlu tutulmaması, yargılama giderleriyle vekalet ücretinden sorumluluğun da, poliçe limiti kapsamındaki ödeme yükümlülüğüyle orantılı olarak belirlenmesi gerekir.
+Mahkemece; yukarıda açıklanan ilkeler gözetilmek suretiyle ödeme yapılıp yapılmadığı, yapılmışsa kime yapıldığı ve poliçedeki hangi teminat yönünden ödeme yapıldığı, tarih ve miktarı dayanağı belgeler de getirtilerek, gerektiğinde sigorta şirketi kayıtları üzerinde inceleme yapılarak yöntemince araştırıldıktan sonra hasıl olacak sonuca göre bir karar verilmesi gerekirken, eksik araştırma ve inceleme ile yazılı şekilde karar verilmiş olması, usul ve yasaya aykırı olup, bozma nedenidir.
+O halde, davalılardan G... S...A.Ş. avukatının bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ: Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA, temyiz harcının istek halinde davalı G.. A...'ye iadesine, 10.11.2015 gününde oybirliği ile karar verildi.
