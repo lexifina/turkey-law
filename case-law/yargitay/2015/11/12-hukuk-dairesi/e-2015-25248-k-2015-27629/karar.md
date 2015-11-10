@@ -1,0 +1,6 @@
+12. Hukuk Dairesi 2015/25248 E. , 2015/27629 K.
+
+"İçtihat Metni"MAHKEMESİ:İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki şikayetçi tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+...2. İcra Hukuk Mahkemesinin 02/7/2015 tarih ve 2015/826 E. - 2015/914 K. sayılı kararının şikayetçi üçüncü kişi ... tarafından temyiz edilmesinden sonra adı geçen şikayetçinin kimliği ekli 01.10.2015 tarihli dilekçesi ile temyizden ve davadan feragat ettiği anlaşılmıştır.HGK'nun 20.09.1995 tarih ve 1995/12-661 E.-1995/763 K. sayılı kararında da benimsendiği üzere; davadan ve temyiz isteminden feragat edilen durumlarda öncelikle davadan feragat hakkında mahkemesince bir karar verilmek üzere hükmün bozulması gerekmiştir.SONUÇ : Şikayetçinin davadan feragatı hakkında bir karar verilmek üzere mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), 10/11/2015 gününde oybirliğiyle karar verildi.
