@@ -1,0 +1,7 @@
+17. Ceza Dairesi 2015/6746 E. , 2015/9007 K.
+
+"İçtihat Metni"MAHKEMESİ : Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle incelenerek, gereği görüşülüp düşünüldü:
+Sanık ...'ın yokluğunda verilen hükmün, sanığın yargılama aşamasında bildirdiği “... Cad. ... mah. No:140 İç Kapı no:A ...” adresine tebligat çıkarıldığı ve tebligatın muhatabın adres bildirmeden taşındığından bahisle bila geldiği ve bu adrese Tebligat Kanunu'nun 35. maddesine göre tebligat yapıldığı, ancak sanığın tebligat tarihinde cezaevinde olduğu anlaşıldığından, dosyanın Yargıtay Cumhuriyet Başsavcılığı'nın 15.01.2013 tarihli yazısı ile “sanığa yeniden usulüne uygun tebligat yapılsın” diye mahkemesine iade edildiği, mahkemenin bu kez sanığın “...mah. ... cad. No:20 İç Kapı no:1 ...” olan mernis adresine Tebligat Kanunu'nun 21. maddesine göre 07.02.2013 tarihinde tebligat yapıldığı ancak yine Uyap'tan yapılan incelemede sanığın tebligat tarihinde ...Cezaevi'nde başka suçtan hükümlü olarak bulunduğu ve bu şekilde yapılan tebligatların usulsuz olduğunun anlaşılması karşısında; sanık ...'a, hükmü temyiz etme yetkisi olduğu, nereye, nasıl ve ne şekilde başvurabileceği ve temyiz süresi de gösterilmek suretiyle, açıklamalı davetiye ile tebliği ile bunu gösterir belgeler ve sunarsa temyiz dilekçesi eklendikten ve bu konuda ek tebliğname de düzenlendikten sonra, incelenmek üzere Dairemize gönderilmesi için dosyanın Yargıtay Cumhuriyet Başsavcılığına İADESİNE, 10.11.2015 tarihinde oybirliğiyle karar verildi.
