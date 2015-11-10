@@ -1,0 +1,4 @@
+10. Hukuk Dairesi 2015/21091 E. , 2015/19169 K.
+
+"İçtihat Metni"... Başkanlığı adına Av. ... ile ... İnş. Taah. Hiz. San. Tic. Ltd. Şti adına Av. ... arasındaki dava hakkında ... 3. İş Mahkemesinden verilen 17.12.2013 günlü ve 2012/453-2013/657 sayılı hükmün, taraflar avukatları tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+24.03.2015 tarihli geri çevirme kararında;" Davalının temyiz itirazlarında belirtilen, hastane inşaatının maliki olduğu ileri sürülen ... ... Hastanesi A.Ş. ile davalı firma arasında yapılan taşeronluk sözleşmesi davalı vekilinden celbedilmesi" istendiği halde; sözleşme yerine" mekanik tesisat ve inşaat teknik şartnamesinin" gönderildiği anlaşılmakla, başka bir geri çevirmeye mahal vermeksizin, anılan geri çevirme kararı yerine getirilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, bu eksiklik giderilip dosya geldikten sonra temyiz itirazlarının incelenmesine, 10.11.2015 gününde oybirliğiyle karar verildi.
