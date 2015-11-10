@@ -1,0 +1,9 @@
+16. Hukuk Dairesi 2015/1948 E. , 2015/13381 K.
+
+"İçtihat Metni"MAHKEMESİ: YÜKSEKOVA KADASTRO MAHKEMESİ
+TARİHİ : 26/05/2014
+NUMARASI : 2007/1476-2014/451
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında Adaklı Köyü çalışma alanında bulunan 127 ada 23, 24, 33, 40, 44, 45, 57, 71 ve 73 parsel sayılı 871,87; 1367,34; 2245,05; 786,64; 5295,82; 4717,62; 1497,10; 9193,17 ve 1643,91 metrekare yüzölçümündeki taşınmazlar 4753 sayılı Yasa uyarınca oluşturulan tapu kaydı nedeni ile davalı H.. H.. adına tespit edilmiştir. Davacılar M.. A.., A.. D.. ve A. T.; miras yolu ile gelen hakka, paylaşmaya ve kazandırıcı zamanaşımı zilyetliğine dayanarak dava açmıştır. Mahkemece, dava dosyaları birleştirilerek yapılan yargılama sonunda; davaların kabulüne, çekişmeli taşınmazların kadastro tespitinin iptali ile 127 ada 23,44, 57 ve 73 parsel sayılı taşınmazların davacı M.. A.., 127 ada 24, 33, 40, 45 parsel sayılı taşınmazların davacı A.. T.., 127 ada 71 parsel sayılı taşınmazın eşit paylarla davacılar A.. T.., A.. D.. ve M.. A.. adına tapuya kayıt ve tesciline karar verilmiş; hüküm, davalı H.. H.. temsilcisi tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına ve H.. H.. tapusunun oluşturulduğu tarihe kadar 3402 sayılı Kadastro Kanunu'nun 46/1 ve 14. maddelerinde öngörülen zilyetlikle mülk edinme şartlarının gerçekleştiği mahkemece yapılan keşif, uygulama, bilirkişi ve tanık sözleri ile belirlendiğine göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, H.. H.. harçtan muaf olduğundan harç alınmasına yer olmadığına, 10.11.2015 gününde oybirliği ile karar verildi.
