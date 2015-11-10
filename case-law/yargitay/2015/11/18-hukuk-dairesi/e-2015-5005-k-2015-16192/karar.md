@@ -1,0 +1,18 @@
+18. Hukuk Dairesi 2015/5005 E. , 2015/16192 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Dava dilekçesinde, Kamulaştırma Yasasının 4650 Sayılı Yasayla değişik hükümleri uyarınca, ...130 ada 8 parsel sayılı taşınmazın kamulaştırma bedelinin tespiti ve idare adına tescili istenilmiştir. Mahkemece davanın kabulüne karar verilmiş, hükmün temyiz incelemesi taraf vekillerince, incelemenin duruşmalı olarak yapılması ise davalılar vekili tarafından yasal süresi içinde verilen temyiz dilekçesi ile istenilmekle taraflara yapılan tebligat üzerine duruşma için tayin olunan 10.11.2015 gününde temyiz eden davalılar ve davacı adına gelen olmadı. Dosyadaki bütün kağıtlar okunarak, tetkik hakiminin açıklamaları dinlenip, gereği düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+Dosyadaki yazılara, kararın dayandığı kanıtlarla yasal gerektirici nedenlere ve özellikle kanıtların takdirinde bir isabetsizlik görülmemesine göre sair temyiz itirazları yerinde değildir.
+Ancak;
+1-2942 sayılı Yasa'nın 4650 sayılı Yasayla değişik 15. maddesinin son fıkrası uyarınca bilirkişilerce yapılan değer tespitinde, idarece belgelerin mahkemeye verildiği gün (dava tarihi) esas tutulur. Buna göre tarım arazisi olan dava konusu taşınmazın değerlendirme tarihindeki (2014 yılı) mevki ve şartlarına (sulu arazi niteliğine) göre ve olduğu gibi kullanılması halinde getireceği net gelirinin tespitinde, münavebeye alınacak ürünlerin 2014 yılına ait dekar başına asgari ve azami verimi ayrıntılı üretim giderleri ve kg başına toptan satış fiyatlarının esas alınması gerekir.
+Mahkemece bilirkişi raporunda münavebeye alınan buğday, saman, ayçiçeği, kuru fasülye ve şeker pancarının 2014 yılında dekar başına asgari ve azami verimini, satış fiyatını ve ayrıntılı üretim giderlerini gösteren veri listesi gıda tarım ve hayvancılık ilçe müdürlüğünden getirtilerek buna göre bilirkişi kurulundan ek rapor alınması gerekirken 2013 yılı verilerine göre bedel tespiti,
+2-Kamulaştırılan taşınmazda bulunan enkazın alınması mal sahibinden istenemez. Başka bir ifade ile taşınmaz maliki enkazı almaya zorlanamaz. Takdir komisyonu, enkazın mal sahibine ait olduğunu belirtmiş mal sahibi de buna itiraz etmemiş ve dava konusu yapmamış ise enkaz değeri tespit edilerek bu bedelin kamulaştırma bedelinden düşülmesi gerekir. Böyle bir durum yoksa enkaz, belirlenen bedelden düşülemez. Mahkemece enkazın akıbetinin araştırılması, kim tarafından alındığının saptanması ve sonucuna göre karar verilmesi gerekirken, bu konuda hiçbir inceleme yapılmadan ağaçların bedellerinin enkaz değeri düşülmek suretiyle hesaplanması,
+Kabule göre de;
+3-Yargıtay uygulamalarına göre, dikkate alınması gereken özel bir neden bulunmadığı takdirde ciddi istatistiki bilgilere dayandığı bilinen gıda, tarım ve hayvancılık müdürlüğü ortalama verilerinin (dekar başına verim, üretim gideri ve toptan satış fiyatı) değerlendirmeye esas alınması gerekir. Şu kadar ki, üretim giderlerinin içerisine tarla kirası, masrafların faiz karşılığı ve genel idari giderler dahil edilmemelidir.
+Bilirkişi raporunda, resmi veri listesindeki üretim giderlerini oluşturan unsurlar arasında yer alan masrafların faiz karşılığı ve genel idari giderler düşülmeden hesaplama yapıldığından üretim giderlerini yüksek almak suretiyle taşınmazın net gelirini düşük bulan raporun hükme esas alınması,
+Doğru görülmemiştir.
+Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA, temyiz peşin harçlarının istek halinde temyiz edenlere iadesine, 10.11.2015 gününde oybirliğiyle karar verildi.
