@@ -1,0 +1,8 @@
+12. Ceza Dairesi 2015/3 E. , 2015/17484 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç :Taksirle öldürme
+
+Taksirle öldürme suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii ve katılan vekili tarafından temyiz edilmekle, dosya incelendi, gereği düşünüldü:
+TCK'nın 50/4. fıkrasındaki “taksirli suçlardan dolayı hükmolunan hapis cezası uzun süreli de olsa; bu ceza, diğer koşulların varlığı hâlinde, birinci fıkranın (a) bendine göre adlî para cezasına çevrilebilir. Ancak, bu hüküm, bilinçli taksir hâlinde uygulanmaz.” hükmü gözetildiğinde sanığa verilen uzun süreli hapis cezasının adli para cezasına çevrilemeyeceği anlaşılmakla bu konuda bozma öneren görüşe iştirak edilmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, katılan vekilinin ve sanık müdafiinin kusura ve ceza miktarına ilişkin temyiz itirazlarının reddiyle, hükmün isteme aykırı olarak ONANMASINA, 10.11.2015 tarihinde oybirliğiyle karar verildi.
