@@ -1,0 +1,13 @@
+11. Hukuk Dairesi 2014/17031 E. , 2015/11823 K.
+
+"İçtihat Metni"MAHKEMESİ : NİZİP 2. ASLİYE HUKUK MAHKEMESİ
+TARİHİ : 15/04/2014
+NUMARASI : 2013/169-2014/92
+
+Taraflar arasında görülen davada Nizip 2. Asliye Hukuk Mahkemesi’nce bozmaya uyularak verilen 15/04/2014 tarih ve 2013/169-2014/92 sayılı kararın duruşmalı olarak incelenmesi davalı vekili tarafından istenmiş olup, duruşma için belirlenen 10/11/2015 günü tebligata rağmen gelen olmadığı yoklama ile anlaşıldı, duruşmalı işlerin yoğunluğu ve süre darlığından ötürü işin incelenerek karara bağlanması ileriye bırakıldı. Tetkik Hakimi tarafından düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, müvekkili ile davalının fuel oil emtiasının Irak’tan Türkiye’ye taşınması konusunda anlaştıklarını ancak dönüşte Habur Gümrük Kapısı’nda yükten kaynaklanan sorunlar nedeniyle 120 gün beklemek durumunda kaldığını, 228,80 TL nakliye ücretinin davalı tarafından ödenmesine rağmen günlük 121 USD’den hesaplanan 14.520 USD karşılığı 19.600,00 TL bekleme ücretinin ödenmediğini ileri sürerek, bekleme ücreti olan 19.600 TL’nin davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
+Davalı vekili, davacı tarafın gümrük sahasında bekletilmesinin sorumluluğunun müvekkiline ait olmadığını, olay nedeniyle müvekkilinin herhangi bir ihmali ve kusurunun bulunmadığını, araçların çıkışına izin vermeye yetkili kurumun Habur Gümrük Müdürlüğü olduğunu, anılan nedenlerle husumet itirazında bulunduklarını savunarak, davanın reddini istemiştir.
+Mahkemece iddia, savunma, uyulan bozma ilamı ve tüm dosya kapsamına göre, davalı şirketin davacıya karşı taşıtan sıfatını haiz olduğu, davacının taşıma sırasında Irak'tan Habur Gümrük Kapısı'na giriş yaparken gümrük sahasında bekletildiği, davacının bekletilmesinin kendisinden kaynaklanmadığı, beklemenin gerekli yasal belge ve izinlerin tamamlanmamasından kaynaklandığı, bu durumda davalı taşıtanın bekleme ücretinden sorumlu bulunduğu gerekçesiyle davanın kısmen kabulüne, 17.881,98 TL'nin davalıdan tahsiline karar verilmiştir.
+Kararı, davalı vekili temyiz etmiştir.
+Dosyadaki yazılara, mahkemece uyulan bozma kararı gereğince hüküm verilmiş olmasına ve delillerin takdirinde bir isabetsizlik bulunmamasına göre, davalı vekilinin bütün temyiz itirazları yerinde değildir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davalı vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı bakiye 916,15 TL temyiz ilam harcının temyiz edenden alınmasına, 10/11/2015 tarihinde oybirliğiyle karar verildi.
