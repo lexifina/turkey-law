@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2015/10262 E. , 2015/16157 K.
+
+"İçtihat Metni"Suç eşyasının satın alınması, kabul edilmesi ve kullanılması suçundan sanık ...'ın yapılan yargılanması sırasında; Malatya 5. Asliye Ceza Mahkemesiyle İzmir 34. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve İzmir 34. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Malatya 5. Asliye Ceza Mahkemesinin 04/06/2015 gün ve 2015/287 E. 2015/317 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 11/11/2015 tarihinde oybirliğiyle karar verildi.
