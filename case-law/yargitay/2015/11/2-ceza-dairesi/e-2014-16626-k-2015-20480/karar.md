@@ -1,0 +1,13 @@
+2. Ceza Dairesi 2014/16626 E. , 2015/20480 K.
+
+"İçtihat Metni"Tebliğname No : 2 - 2013/40742
+MAHKEMESİ : Kırkağaç Asliye Ceza Mahkemesi
+TARİHİ : 31/10/2012
+NUMARASI : 2012/145 (E) ve 2012/161 (K)
+SUÇ : Hırsızlık
+
+Dosya incelenerek gereği düşünüldü;
+Sanığın gözaltında geçen süreye ilişkin TCK'nın 63. maddesi uyarınca cezalarından mahsubuna karar verilmemesi infaz aşamasında gözetilebileceğinden, ayrıca sanık hakkında daha önce 13/01/2010 tarihinde erteleme yapılmaksızın hapis cezasına hükmedildikten sonra hükmün açıklanmasının geri bırakılmasına karar verildiğine göre, sanığın deneme süresinde yeniden suç işlemesi nedeniyle, açıklanması geri bırakılan hükmün aynen açıklanmasına karar verilmesi gerektiği halde, ancak CMK'nın 231/11. maddesi uyarınca kendisine yüklenen yükümlülükleri yerine getiremeyen sanık hakkında koşullarının varlığı halinde cezanın ertelenmesine veya seçenek yaptırımlara çevrilmesine karar verilerek yeni bir mahkumiyet hükmü kurabilecekken, sanığın tekrar suç işlemesi durumunda açıklanması geri bırakılan hükmün aynen açıklanması dışında mahkemeye bir imkan tanınmadığı gözetilmeden sanık hakkında hükmedilen hapis cezasını bu kez erteleyerek yazılı şekilde karar verilmesi üst Cumhuriyet savcısının lehe temyiz ettiği de gözetildiğinde aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+Yapılan duruşmaya, toplanan delillere, gerekçeye, hakimin kanaat ve takdirine göre diğer temyiz nedenleri yerinde görülmemiş, ancak;
+CMK'nın 324/4. maddesi uyarınca Devlete ait yargılama giderlerinin 21/07/1953 tarihli ve 6183 sayılı Amme Alacaklarının Tahsil Usulü Hakkında Kanun'un 106. maddesindeki terkin edilmesi gereken tutarlardan (20 TL dahil) az olması halinde, bu giderin Devlet Hazinesine yüklenmesine karar verilmesi gerekirken, 12,65 TL tutarındaki yargılama giderinin sanıktan tahsiline karar verilmesi,
+Bozmayı gerektirmiş, sanığın ve üst Cumhuriyet savcısının temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün CMUK'nın 321. maddesi gereğince BOZULMASINA, ancak bu aykırılığın aynı Kanun'un 322. maddesine göre düzeltilmesi mümkün olduğundan, hüküm fıkrasından yargılama giderlerine ilişkin bölümün çıkartılarak,yerine “12.65 TL yargılama giderinin inceleme tarihi itibariyle 6183 sayılı Amme Alacaklarının Tahsil Usulü Hakkında Kanun'un 106. maddesindeki terkin edilmesi gereken tutardan (20,00 TL'den) daha az olması nedeniyle CMK'nın 324/4. maddesi gereğince Devlet Hazinesi üzerinde bırakılmasına'' şeklinde yazılmak suretiyle diğer yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 11.11.2015 tarihinde oybirliğiyle karar verildi.
