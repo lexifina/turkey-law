@@ -1,0 +1,8 @@
+17. Ceza Dairesi 2015/16462 E. , 2015/9118 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle incelenerek, gereği görüşülüp düşünüldü:
+Sanıklar ... ve ... hakkında 14/03/2007 tarih, 2007/21 Esas ve 2007/156 Karar sayılı kararla mahkumiyet hükmü kurulduğu sanık ...'ın temyiz talebi üzerine Yargıtay 6. Ceza Dairesinin 23/12/2010 tarih, 2007/22335 Esas ve 2010/21142 Karar sayılı ilamı ile 5271 sayılı CMK'nın 196/5 maddesine aykırı olarak savunma hakkının kısıtlanması gerekçesiyle bozulmasına karar verildiği, bozma sonrası mahkemesine gönderilen dosyada 09/03/2011 tarihinde sanık ...'nin 14/03/2007 tarih, 2007/21 Esas ve 2007/156 Karar sayılı yüzüne karşı kurulan hükümde yasa yoluna başvuru şeklinin belirtilmediği anlaşılarak davetiye çıkartılmasına ilişkin tutanak tanzim edildiği, sanık ...nin 25/04/2011 tarihinde temyiz dilekçesi sunduğu, mahkemesince bozmaya uyularak yapılan yargılamada sanık ... hakkında 02/06/2011 tarih, 2011/110 Esas ve 2011/157 Karar sayılı ilam ile yeniden karar verildiği ancak her iki sanık yönünden 14/03/2007 tarih, 2007/21 Esas ve 2007/156 Karar sayılı karara ilişkin temyiz talebinin Yargıtay 22. Ceza Dairesinin 2015/7925 Esasına kayıtlı olduğunun anlaşılması karşısında, aralarındaki hukuki ve fiili irtibat gözönüne alınarak, dosyaların aynı Daire tarafından birlikte değerlendirilmesinde zorunluluk bulunması, aksi durumun telafisi mümkün olmayan sonuçlar doğurabileceği nedenleri ile mahkemesince önce karara bağlanan ve daha önce Yargıtay'a gelen dosya ile temyiz incelemesinin birlikte yapılabilmesi için Dairemizin GÖREVSİZLİĞİNE, dosyanın Yargıtay 22. Ceza Dairesi'ne GÖNDERİLMESİNE, 11.11.2015 tarihinde oybirliği ile karar verildi.
