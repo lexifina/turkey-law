@@ -1,0 +1,7 @@
+11. Hukuk Dairesi 2015/12588 E. , 2015/11888 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasındaki davadan dolayı ...Asliye Hukuk Mahkemesi’nce verilen 20/11/2007 gün ve 1998/246-2007/505 sayılı hükmün Yargıtayca incelenmesi davalı ... vekili tarafından istenilmekle dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+Dairemizin 2011/12132 Esas 2012/19122 Karar sayılı ilamı ile asıl ve birleşen dava davalısı Internatıonal Oil Overseas İnc 'ye gerekçeli kararın tebliğinin sağlanması amacıyla mahalline iade edilen dava dosyasında, mahkemece 26.05.2015 tarihli ara karar ile temyiz eden taraflara gerekli masrafların yatırılması konusunda gönderilecek olan muhtıraya rağmen gerekli masrafların karşılanmaması halinde dosyanın bu şekli ile Dairemize gönderilmesine karar verilmiş ve gerekli masrafların yatırılmaması üzerine karar gereği yapılarak dosya Dairemize gönderilmiş ise de, gerekçeli kararın tüm taraflara, temyiz dilekçelerinin ise karşı tarafa/taraflara tebliği sağlanmaksızın temyiz incelemesi yapılması imkanı bulunmamakta olup, 26/11/2012 günlü Dairemiz geri çevirme ilamının gereğinin ivedilikle yapılarak, ve gereksiz işlemlere sebebiyet verilmeyerek eksikliklerin tamamlanmasını müteakip dosyanın Dairemize gönderilmesi amacıyla dosyanın yeniden mahalline iadesine karar vermek gerekmiştir.
+SONUÇ: Yukarıda yazılı eksikliğin giderilmesi amacıyla dosyanın mahalline GERİ ÇEVRİLMESİNE, 11/11/2015 tarihinde oybirliğiyle karar verildi.
