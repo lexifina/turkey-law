@@ -1,0 +1,12 @@
+4. Hukuk Dairesi 2015/13070 E. , 2015/12823 K.
+TEMYİZ HARCININ EKSİK ALINMASI
+TEMYİZ DİLEKÇESİNİN HARÇ ALINMADAN TEMYİZ DEFTERİNE İŞLENMESİ
+TEMYİZ TARİHİ
+
+HUKUK USULÜ MUHAKEMELERİ KANUNU(MÜLGA) (1086) Madde 434
+
+"İçtihat Metni"Davacılar R.. Ö.. ve diğeri vekili Avukat S.. G.. tarafından, davalı B..M.. aleyhine 01/03/2013 gününde verilen dilekçe ile haksız eylem nedeniyle maddi ve manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne dair verilen 07/07/2015 günlü kararın Yargıtay’ca incelenmesi davalı vekili tarafından istenilmekle dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dava, haksız eylem nedeni ile maddi ve manevi tazminat istemine ilişkindir. Mahkemece, davanın kısmen kabulüne karar verilmiş; hüküm davalı tarafından temyiz edilmiştir.
+Hukuk Usulü Muhakemeleri Kanunu’nun değişik 434. maddesinin üçüncü fıkrası hükmüne göre temyiz dilekçesi verilirken gerekli harç ve giderlerin tamamı ödenir. Bunların eksik ödenmiş olduğu sonradan anlaşılırsa, kararı veren hâkim veya mahkeme başkanı tarafından verilecek yedi günlük kesin süre içinde tamamlanması aksi halde temyizden vazgeçilmiş sayılacağı hususu temyiz edene yazılı olarak bildirilir. Verilen kesin süre içinde harç ve giderler tamamlanmadığı takdirde mahkeme kararının temyiz edilmemiş sayılmasına karar verilir. 25/01/1985 günlü, Esas: 1984/5 ve Karar: 1985/1 sayılı Yargıtay İçtihadı Birleştirme Kararına göre, harca tabi olmasına rağmen mahkeme kalemince harç hesap edilip ilgilisinden istenilmeden ve dolayısıyla harç alınmadan temyiz defterine kaydedilen temyiz dilekçeleri hakkında da sözü edilen fıkrada öngörülen eksik harç ödenmesi halinde yapılacak işlemle ilgili kuralın kıyasen uygulanması ve bu durumda dilekçenin temyiz defterine kaydedildiği tarihte temyizin yapılmış sayılması gerekir.
+Mahkeme kararı, davalı B.. M.. tarafından 17/09/2015 tarihinde temyiz edilmiştir. Ancak dilekçe hakim tarafından havele edildikten sonra temyiz harcı alınmamıştır. Yargıtay Hukuk Genel Kurulunun ve Dairemizin yerleşik içtihatları uyarınca B.. M.. tacir sıfatını haiz olup yargı harçlarından muafiyeti bulunmamaktadır. Açıklanan nedenle ve yukarıda belirtilen şekilde işlem yapılmak üzere dosyanın mahal mahkememesine geri çevrilmesi gerekmiştir.
+SONUÇ: Dosyanın, yukarıda gösterilen nedenlerle ve yukarıda bildirilen şekilde işlem yapılmak üzere mahal mahkemesine GERİ ÇEVRİLMESİNE ve bu işlemler yapıldıktan sonra temyiz isteklerinin incelenmesine 11/11/2015 gününde oybirliğiyle karar verildi.
