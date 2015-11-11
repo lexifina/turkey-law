@@ -1,0 +1,10 @@
+11. Ceza Dairesi 2013/20257 E. , 2015/30789 K.
+
+"İçtihat Metni"Tebliğname No : 11 - 2012/166030
+MAHKEMESİ : İstanbul 30. Asliye Ceza Mahkemesi
+TARİHİ : 15/03/2012
+NUMARASI : 2011/395 (E) ve 2012/152 (K)
+SUÇ : Resmi belgede sahtecilik
+
+Olay tarihinde .... Hastanesinde doktor olarak görev yapan sanık M.. K..'ın hastaları görmeden eczacı kalfaları tarafından getirilen sağlık karnelerine reçeteler yazmak, tıbbi sekreter olarak görev yapan sanık Y.. Z..'nun ise bu reçetelere göre sağlık raporu düzenlemek sureti ile resmi belgede sahtecilik suçunu işledikleri iddia olunan kamu davasında, UYAP sistemi üzerinden yapılan incelemede sahte olduğu belirtilen reçetelerin SGK'ya fatura edilmesi sureti ile nitelikli dolandırıcılık suçunu işlediği iddiasıyla eczacı Y. E. hakkında kamu davası açıldığı, İstanbul 5. Ağır Ceza Mahkemesinin 2008/281 Esas ve 2011/265 Karar sayılı dosyası ile yapılan yargılama sonucunda beraat kararı verildiği ancak bu kararın Yargıtay 15. Ceza Dairesinin 2013/6591 Esas ve 2014/22188 Karar sayılı ilamı ile bozulduğu anlaşılmakla, dosyalar arasında fiili ve hukuki irtibat bulunması nedeni ile yargılamaların birlikte yapılması ve bu kapsamda delillerin birlikte değerlendirilmesinde zorunluluk bulunması karşısında, anılan dosyanın akıbetinin araştırılması, her iki dava dosyasının birleştirilmesinin mümkün olması halinde, dava dosyaların birleştirilerek görülmesi, birleştirmenin mümkün olmaması halinde ise İstanbul 5. Ağır Ceza Mahkemesinde görülen dava dosyasının getirtilip incelenmesi, özetinin duruşma tutanağı yazılması, ayrıca suça konu reçeteler üzerinde yer alan imzaların sanıklara ait olup olmadığı hususunda rapor aldırılması ve sonucuna göre sanığın hukuki durumunun tayini gerekirken eksik inceleme ile yazılı şekilde hüküm kurulması;
+Yasaya aykırı, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 11/11/2015 gününde oybirliğiyle karar verildi.
