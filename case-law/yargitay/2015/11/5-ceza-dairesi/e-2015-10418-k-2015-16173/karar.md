@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2015/10418 E. , 2015/16173 K.
+
+"İçtihat Metni"Resmi belgede sahtecilik ve dolandırıcılık suçlarından sanıklar ... ve ...'nın yapılan yargılanmaları sırasında; Bakırköy 3. Ağır Ceza Mahkemesiyle Silivri Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Bakırköy 3. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Silivri Ağır Ceza Mahkemesinin 24/06/2015 gün ve 2015/146 E. 2015/178 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 11/11/2015 tarihinde oybirliğiyle karar verildi.
