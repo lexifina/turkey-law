@@ -1,0 +1,27 @@
+22. Hukuk Dairesi 2015/29260 E. , 2015/30750 K.
+
+"İçtihat Metni"MAHKEMESİ :İş Mahkemesi
+DAVA : Davacı, feshin geçersizliğine ve işe iadesine karar verilmesini istemiştir.
+Mahkeme, isteği kısmen hüküm altına almıştır.
+Hüküm süresi içinde davalı avukatı tarafından temyiz edilmiş olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten sonra dosya incelendi, gereği konuşulup düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+Davacı işçi, iş sözleşmesinin geçerli bir sebep olmadan işverence feshedildiğini ileri sürerek feshin geçersizliğine ve işe iadesine karar verilmesini, işe başlatılmama halinde ödenmesi gereken tazminat ile boşta geçen süre ücret ve diğer haklarının belirlenmesini istemiştir.
+Davalı işveren vekili, davacının iş sözleşmesinin belirli süreli olduğunu ve iş güvencesi hükümlerinden yararlanamayacağını savunarak davanın reddine karar verilmesini talep etmiştir.
+Mahkemece taraflar arasındaki sözleşme belirsiz süreli kabul edilerek feshin geçersizliği sebebiyle davanın kabulüne karar verilmiştir.
+Karar davalı vekilince temyiz edilmiştir.
+Taraflar arasındaki uyuşmazlık davacının iş sözleşmesinin belirli süreli kabul edilip edilemeyeceği noktasında toplanmaktadır.
+Belirli süreli iş sözleşmesinden söz edilebilmesi için sözleşmenin açık veya örtülü olarak süreye bağlanması ve bunun için objektif sebeplerinin bulunması gerekir.
+4857 sayılı İş Kanunu'nun 11. maddesinde, “İş ilişkisinin bir süreye bağlı olarak yapılmadığı halde sözleşme belirsiz süreli sayılır. Belirli süreli işlerde veya belli bir işin tamamlanması veya belirli bir olgunun ortaya çıkması gibi objektif şartlara bağlı olarak işveren ile işçi arasında yazılı şekilde yapılan iş sözleşmesi belirli süreli iş sözleşmesidir. Belirli süreli iş sözleşmesi, esaslı bir sebep olmadıkça, birden fazla üst üste (zincirleme) yapılamaz. Aksi halde iş sözleşmesi başlangıçtan itibaren belirsiz süreli kabul edilir. Esaslı sebebe dayalı zincirleme iş sözleşmeleri, belirli süreli olma özelliğini korurlar” şeklinde düzenleme ile bu konudaki esaslar belirlenmiştir.
+İş ilişkisinin süreye bağlı olarak yapılmadığı hallerde sözleşmenin belirsiz süreli sayılacağı vurgulanarak ana kural ortaya konulmuştur. İş sözleşmelerinin belirsiz süreli olması asıl, belirli süreli olması istisnadır. Kanunda belirli süreli işlerle, belirli bir işin tamamlanması veya belli bir olgunun ortaya çıkması gibi objektif şartlara bağlı olarak belirli süreli iş sözleşmesi yapılabilecektir.
+Belirli süreli iş sözleşmesinin varlığının kabulü için hangi durumların objektif sebep olarak kabul edilebileceği 4857 sayılı Kanun'un 11. maddesinde işin niteliği gereği belirli bir süre devam etmesi, belirli bir işin tamamlanması veya belirli bir olgunun ortaya çıkması, tahdidi olarak değil; örnek kabilinden verilmiş; benzer hallerde belirli süreli iş sözleşmesi kurulması imkanı açık tutulmuştur. Zira, sözkonusu hükümde açık olarak “...gibi objektif koşullara bağlı olarak” ifadesine yer verilmiştir.
+Somut olayda 15.02.2013 tarihinde düzenlenen deneme süreli iş sözleşmesinin bitiminde taraflar arasında bir yıllık belirli süreli iş sözleşmesi imzalanmış ve Fatih projesi kapsamında proje elemanı olarak davacı göreve başlamıştır. Bir yılın sonunda proje henüz bitmediği için davacının belirli süreli iş sözleşmesi 31.12.2013 tarihine kadar yinelenmiştir. Her ne kadar hükme esas alınan bilirkişi raporunda yönetmelik gereği deneme süresi sonunda belirsiz süreli iş sözleşmesi imzalanacağı belirtilmiş ise de aynı yönetmeliğin 2. maddesi gereği proje elemanlarının yönetmelik kapsamı dışında bulunduğu sabittir. Gerek ilk sözleşme ve gerekse ilk sözleşmede öngörülen sürenin uzatılmasına ilişkin ek sözleşmenin Fatih projesine ilişkin olarak düzenlendiği açıktır. Belli bir sürede bitirilecek işler, bu işlerde çalışanlarla iş sözleşmesinin belirli süreli olarak yapılmasına imkan veren objektif şartı oluşturur. Başka bir anlatımla; işçinin sadece işverenin bir projesinde çalıştırılması kaydıyla işe alınması durumunda projeye bağlı olarak iş sözleşmesininde belirli süreli yapılması mümkündür. Taraflar arasındaki iş sözleşmesi belli bir işin tamamlanması amacıyla yapılmış olduğundan sözleşmenin belirli süreli olması için 4857 sayılı Kanun'un 11. maddesinde öngörülen objektif şart gerçekleşmiş ve projenin zamanında bitirilememesi üzerine ek iş sözleşmesinin de belirli süreli olarak yapılmasının esaslı sebebini oluşturmuştur. Açıklanan sebeplerle iş sözleşmesinin belirli süreli sözleşme olduğu gözetilmeden yanılgılı değerlendirme ile davacının iş güvencesinden yararlandırılması suretiyle yazılı gerekçe ile davanın kabulüne karar verilmesi hatalı olup bozmayı gerektirmiştir.
+Belirtilen sebeplerle, 4857 sayılı Kanun'un 20. maddesinin 3. fıkrası uyarınca, hükmün bozulmak suretiyle ortadan kaldırılması ve aşağıdaki gibi karar verilmesi gerekmiştir.
+HÜKÜM: Yukarıda açıklanan gerekçe ile;
+1-Mahkemenin yukarıda tarih ve sayısı belirtilen kararının BOZULARAK ORTADAN KALDIRILMASINA,
+2-Davanın REDDİNE,
+3-Harç peşin alındığından yeniden alınmasına yer olmadığına,
+4-Davacının yapmış olduğu yargılama giderinin üzerinde bırakılmasına, davalının yaptığı 150,00 TL yargılama giderinin davacıdan tahsili ile davalıya ödenmesine,
+5-Karar tarihinde yürürlükte bulunan tarifeye göre 1.500,00 TL ücreti vekâletin davacıdan alınarak davalıya verilmesine,
+6-Peşin alınan temyiz harcının istek halinde ilgiliye iadesine, kesin olarak 11.11.2015 tarihinde oybirliği ile karar verildi.
