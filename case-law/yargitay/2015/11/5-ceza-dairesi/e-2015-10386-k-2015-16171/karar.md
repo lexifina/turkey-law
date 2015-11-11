@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2015/10386 E. , 2015/16171 K.
+
+"İçtihat Metni"Resmi belgede sahtecilik ve nitelikli dolandırıcılık suçlarından sanık ...'nin yapılan yargılanması sırasında; Antalya 4. Ağır Ceza Mahkemesiyle Manavgat 2. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Antalya 4. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Manavgat 2. Ağır Ceza Mahkemesinin 02/07/2015 gün ve 2015/179 E. 2015/166 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 11/11/2015 tarihinde oybirliğiyle karar verildi.
