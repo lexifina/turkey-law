@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2015/9973 E. , 2015/16118 K.
+
+"İçtihat Metni"Tebliğname No : 5 - 2015/245128
+
+Nitelikli dolandırıcılık ve özel belgede sahtecilik suçlarından sanık U.. K.. ve suç ortaklarının yapılan yargılanmaları sırasında; Sakarya 1. Ağır Ceza Mahkemesiyle Sakarya 2. Ağır Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay Cumhuriyet Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamelerde olayın anlatılış biçimine göre, her iki mahkemenin dava dosyaları arasında sanıkları ve suçları yönünden şahsi, hukuki ve fiili irtibat bulunduğu anlaşılmakla, davaların birlikte yürütülmesinde yarar görüldüğünden, Sakarya 2. Ağır Ceza Mahkemesinin 2013/361 Esas sayılı dava dosyası ile Sakarya 1. Ağır Ceza Mahkemesinin 2008/395 Esas sayılı dava dosyalarının BİRLEŞTİRİLMESİNE, Sakarya 1. Ağır Ceza Mahkemesinin 19/02/2015 gün, 2008/395 Esas, 2015/73 Karar sayılı BİRLEŞTİRME KARARININ KALDIRILMASINA, davanın Sakarya 1. Ağır Ceza Mahkemesi dosyası üzerinden yürütülmesine, dosyanın mahalline gönderilmesi için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 11/11/2015 tarihinde oybirliğiyle karar verildi.
