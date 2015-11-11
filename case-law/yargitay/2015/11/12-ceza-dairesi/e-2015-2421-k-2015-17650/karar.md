@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2015/2421 E. , 2015/17650 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle öldürme
+
+Taksirle öldürme suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii ve katılanlar vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafinin kusura, eksik incelemeye, ceza miktarına ve illiyet bağına; katılanlar vekilinin ise eksik incelemeye, kusura ve ceza miktarına ilişkin sair temyiz itirazlarının reddine, ancak;
+Sanık hakkında tayin olunan adli para cezasının taksitlendirilmesi sırasında taksitlendirme aralıklarının gösterilmeyerek infazda tereddüt oluşturulması ve tayin olunan adli para cezasının taksitlerinden birinin zamanında ödenmemesi halinde, cezanın hapse çevrileceğinin ihtaratı ile yetinilmesi gerekirken, “Taksitlerden birinin zamanında ödenmemesi halinde geri kalan miktarın tamamının tahsiline ve ödenmeyen adli para cezasının hapse çevrilmesine” karar verilmesi,
+Kanuna aykırı olup, hükmün bu nedenle 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA; ancak, yeniden yargılamayı gerektirmeyen bu hususta, aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden; hüküm fıkrasının taksitlendirmeye ilişkin 5. bendine “24 eşit taksitte” ibaresinden önce gelmek üzere “birer ay ara ile” ibaresinin getirilmesi ve bir sonraki bentte yer alan “tahsiline” ve “hapse çevrilmesine” ibarelerinin çıkartılarak yerlerine sırasıyla “tahsil edileceğinin” ve “hapse çevrileceğinin ihtarına” ibarelerinin getirilmesi suretiyle, sair yönleri usul ve kanuna uygun bulunan hükmün isteme uygun olarak DÜZELTİLEREK ONANMASINA, 11.11.2015 tarihinde oybirliğiyle karar verildi.
