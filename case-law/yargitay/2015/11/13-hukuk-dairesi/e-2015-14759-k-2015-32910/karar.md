@@ -1,0 +1,16 @@
+13. Hukuk Dairesi 2015/14759 E. , 2015/32910 K.
+
+"İçtihat Metni"MAHKEMESİ : Susurluk Asliye Hukuk Mahkemesi
+TARİHİ : 14/10/2014
+NUMARASI : 2014/93-2014/285
+
+Taraflar arasındaki alacak davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın mahkemenin yetkisizliğine yönelik olarak verilen hükmün süresi içinde taraflar avukatınca temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+
+KARAR
+
+Davacı, TCDD Manisa – Bandırma hattı hemzemin geçitlerinde meydana gelebilecek kazaların önlenmesi, can ve mal güvenliğinin sağlanması amacıyla davalı Belediyenin sorumluluk sahasında bulunan hemzemin geçitte Ocak 2008 – Şubat 2010 döneminde bekçilik hizmetlerinin davalı Belediye tarafından yerine getirilmemesi üzerine bu hizmetin ihale yöntemi ile hizmet alımı yaparak vekaletsiz iş görme hükümleri gereğince yerine getirilmesini sağladığını ve bunun için toplam 258.703.71.TL ödediğini ileri sürerek, 258.703.71.TL alacağın temerrüt tarihinden itibaren yasal faizi ile birlikte davalıdan tahsiline karar verilmesini istemiştir.
+Davalı, dava tarihi itibariyle yürürlüğe giren 6360 sayılı Yasa gereğince sorumluluğun Balıkesir Büyükşehir Belediyesi' ne geçtiğini yani kendisine husumet yöneltilmeyeceğini ileri sürerek öncelikle husumet ve esas yönünden davanın reddini dilemiştir.
+Mahkemece, 6360 sayılı Yasa' nın geçici 1. maddesinin 8. bendi gereğince sorumluluğun Balıkesir Büyükşehir Belediyesine geçtiği ve taraflarca ileri sürülmese bile res' en mahkeme tarafından yetki hususunun dikkate alınacağı buna göre Balıkesir Asliye Hukuk Mahkemesi' nin yetkili olduğu gerekçesiyle mahkemenin yetkisizliği nedeniyle davanın reddine, karar verilmiş; hüküm, taraflarca temyiz edilmiştir.
+HMK.' nun 6. maddesi gereğince bir davada genel yetkili mahkeme, davalının ikametgahının bulunduğu yer mahkemesidir. Öte yandan yine aynı Kanun' un 18. maddesinde tarafların yetki sözleşmesi yapmak suretiyle yetkili olmayan bir mahkemenin yetkisini kabul edebilecekleri belirtilmiştir. Dolayısıyla dava, kesin yetki kuralı olmadığı takdirde davacının seçimine göre, hem genel ve hem de özel yetkili mahkemede açılabilir. (Bkz. HGK. 5.11.2003, 2003/13-640-627 sayılı kararı)
+Somut olayda, az yukarıda anılan ve davanın açıldığı 31.03.2014 tarihi itibariyle yürürlükte bulunan HMK.' nun 6. maddesi gereğince davalının ikametgahının Susurluk olması nedeniyle davanın açıldığı Susurluk Mahkemesi bu davaya bakmaya yetkilidir. Kaldı ki, davalı ne ilk itiraz olarak süresinde ne de davanın açıldığı tarihten karar tarihine kadar herhangi bir yetki ilk itirazında bulunmamıştır. Vekaletsiz iş görmeden doğan alacak davasında da yetki ile ilgili kamu düzenini ilgilendiren bir yetki kuralı bulanmamaktadır. Mahkemece değinilen bu yönler gözetilerek işin esasına girilip hasıl olacak sonuca uygun bir karar verilmesi gerekirken yanlış gerekçe ile yazılı şekilde yetkisizlik kararı verilmesi usul ve yasaya aykırı olup, bozmayı gerektirir.
+SONUÇ: Yukarda açıklanan nedenlerle temyiz edilen hükmün taraflar yararına BOZULMASINA, peşin alınan 25,20 TL. harcın istek halinde taraflara iadesine , HUMK’nun 440/III-2 maddesi uyarınca karar düzeltme yolu kapalı olmak üzere, 11/11/2015 gününde oybirliğiyle karar verildi.
