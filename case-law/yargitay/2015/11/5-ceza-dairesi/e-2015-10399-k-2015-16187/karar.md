@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2015/10399 E. , 2015/16187 K.
+
+"İçtihat Metni"Resmi belgede sahtecilik ve dolandırıcılık suçlarından sanık ...'ın yapılan yargılanması sırasında; Büyükçekmece 6. Asliye Ceza Mahkemesiyle Bakırköy 9. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Büyükçekmece 6. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Bakırköy 9. Ağır Ceza Mahkemesinin 03/06/2015 gün ve 2015/238 E. 2015/223 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 11/11/2015 tarihinde oybirliğiyle karar verildi.
