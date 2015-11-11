@@ -1,0 +1,15 @@
+9. Ceza Dairesi 2015/16756 E. , 2015/7035 K.
+
+"İçtihat Metni"Tebliğname No : 10 - 2014/255709
+Mahkemesi : Konya 4. Ağır Ceza
+Tarihi : 02.05.2014
+Numarası : 2014/71 - 2014/194
+Suç : Uyuşturucu madde ticareti yapma
+
+Dosya incelenerek gereği düşünüldü:
+1- Sanıklar M.. S.. ve F.. Ü.. hakkında uyuşturucu madde ticareti yapma suçundan kurulan hükümlerin incelenmesinde;
+Yapılan yargılama sonunda aşamalarda ileri sürülen iddia ve savunmaların toplanan tüm delillerle birlikte gerekçeli kararda tartışılıp sanıkların suçlarının sübutu kabul, olay niteliğine ve kovuşturma sonuçlarına uygun şekilde vasfı tayin edilmiş, cezayı azaltıcı sebebin niteliği takdir kılınmış, incelenen dosyaya göre verilen hükümlerde bir isabetsizlik görülmemiş olduğundan, sanıklar müdafilerinin yerinde görülmeyen temyiz itirazlarının reddiyle hükümlerin ONANMASINA,
+2- Sanıklar G.. H.. ve Ş.. S.. hakkında uyuşturucu madde ticareti yapma suçundan kurulan hükümlerin incelenmesinde;
+Yapılan yargılama sonunda aşamalarda ileri sürülen iddia ve savunmaların toplanan tüm delillerle birlikte gerekçeli kararda tartışılıp, sanıkların suçlarının sübutu kabul, olay niteliğine ve kovuşturma sonuçlarına uygun şekilde vasfı tayin edilmiş, cezaları azaltıcı sebebin niteliği takdir kılınmış, incelenen dosyaya göre verilen hükümlerde aşağıdaki husus dışında bir isabetsizlik görülmemiş olduğundan, sanıklar müdafilerinin yerinde görülmeyen diğer temyiz itirazlarının reddine, ancak;
+Asıl amaçları uyuşturucu veya uyarıcı madde satın almak olmayıp suçu ve failini belirlemek, suçla ilgili delilleri elde etmekten ibaret olan kolluk görevlilerinin sanıklardan ilk defa uyuşturucu madde almaları üzerine esasen tek bir alım olayı ile "satmak için uyuşturucu madde bulundurma" suçunun ve faillerinin belirlendiği, delillerinin elde edildiği, ancak böyle bir durumda kolluk görevlilerinin aldıkları uyuşturucu maddeyi devralma ve mal edinme iradeleri bulunmadığından gerçek anlamda bir alım-satım ilişkisinden söz edilemeyeceği, dolayısıyla ilk alımdan sonra kolluk görevlilerinin sanıklardan yeniden uyuşturucu madde almaları şeklinde gerçekleşen eylemlerinin delil elde etme faaliyeti kapsamında olduğu, sanıkların sonraki alımlara konu uyuşturucu veya uyarıcı maddeyi önceki alımlardan sonra temin ettiğine ilişkin delil bulunmadığından satmak amacıyla uyuşturucu madde bulundurmanın temadi ettiği ve sonraki alımların TCK'nın 43. maddesi anlamında ayrı bir suç oluşturmayacağı gözetilmeden sanıklar hakkında yazılı şekilde uygulama yapılarak fazla ceza tayini,
+Kanuna aykırı olup, hükümlerin bu nedenle BOZULMASINA, bu hususun yeniden yargılama yapılmaksızın CMUK'nın 322. maddesine göre düzeltilmesi mümkün bulunduğundan, TCK’nın 43/1. maddesinin uygulanmasına ilişkin bölümlerin hükümlerden çıkartılarak, sanıklar G.. H.. ve Ş.. S.. haklarındaki sonuç cezanın "4 yıl 2 ay hapis ve 1000 TL adli para cezasına" indirilmesi suretiyle diğer yönleri usul ve kanuna uygun olan hükümlerin DÜZELTİLEREK ONANMASINA, 11.11.2015 tarihinde oybirliğiyle karar verildi.
