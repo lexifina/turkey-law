@@ -1,0 +1,12 @@
+7. Ceza Dairesi 2015/17066 E. , 2015/21672 K.
+
+"İçtihat Metni"Tebliğname No : 7 - 2014/73583
+MAHKEMESİ : Gaziantep 1. Asliye Ceza Mahkemesi
+TARİHİ : 20/09/2011
+NUMARASI : 2011/548 (E) ve 2011/989 (K)
+SUÇ : 5607 sayılı Yasa'ya Muhalefet
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Katılan Gümrük İdaresi vekili 27.10.2011 havale tarihli dilekçeyle temyiz başvurusundan vazgeçtiğinden sanık A.. A..'ın temyizine hasren yapılan incelemede,
+Sanık hakkında Dairemizde UYAP kayıtlarının incelenmesi sonunda temyiz incelemesi yapılan bu dosya ile daha önce temyiz incelemesi yapılmış Dairemizin 2013/15564 Esas (Malatya l. Asliye Ceza Mahkemesi'nin 2011/317 Esas); aynı gün incelemesi yapılan Dairemizin 2014/21563 Esas (Malatya 1. Asliye Ceza Mahkemesi'nin 2012/678 Esas) numarasına kayıtlı aynı neviden kamu davalarının açılmış olduğu anlaşıldığından; Yargıtay CGK'nun 08.04.2014 tarih ve 2013/591 E., 2014/171 K. sayılı kararında ayrıntıları belirtildiği gibi suçun işleniş biçimi, suçun işlenmesindeki özellikler, fiillerin işlendikleri yer ve işleme zamanı, fiiller arasında geçen süre, korunan değer ve yarar, hareketin yöneldiği maddi konunun niteliği, olayların oluş ve gelişimi ile dış dünyaya yansıyan tüm özellikler birlikte değerlendirilerek sanığın aynı suç işleme kararıyla hareket edip etmediği ve hakkında 5237 sayılı TCK'nun 43. maddesi uyarınca zincirleme suç hükümlerinin uygulanıp uygulanamayacağı hususu tartışıldıktan sonra bir karar verilmesi gerektiğinin gözetilmemesi,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün 5320 sayılı Yasa'nın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 12/11/2015 günü oybirliğiyle karar verildi.
