@@ -1,0 +1,12 @@
+12. Hukuk Dairesi 2015/14196 E. , 2015/27810 K.
+
+"İçtihat Metni"MAHKEMESİ : Antalya 4. İcra Hukuk Mahkemesi
+TARİHİ : 31/12/2014
+NUMARASI : 2014/1365-2014/1368
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki alacaklı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+İİK.nun 140. maddesi gereğince; “Satış tutarı bütün alacaklıların alacağını tamamen ödemeye yetmezse icra dairesi alacaklıların bir sıra cetvelini yapar.” Sıra cetvelini düzenleme yetkisi ilk haczi koyan icra dairesine aittir.
+İİK.nun 100. maddesi gereğince, borçluya ait paranın veya satılan malın tutarı vezneye girinceye kadar birden fazla alacaklı tarafından haciz konulması halinde anılan madde hükmü gereği icra müdürlüğünce derece kararı yapılması gerekir. Derece kararının yapılması için mutlaka satış sonucu para elde edilmesi zorunlu değildir.
+Somut olayda üzerinde başkaca hacizlerin de bulunduğu aracın ihalesinin kesinleştiği ve satış bedelinin, araç üzerindeki rehin ve haciz alacaklarının tamamını karşılamadığı görülmektedir. Her ne kadar icra müdürlüğünce sıra cetveli yapılmaksızın bakiye ihale bedelinin rehin alacaklısı olarak V... Dokuma Şube Müdürlüğü'ne ödenmesine karar verilmiş ise de; şikayetçi alacaklı, kendi alacağının öncelikli olduğunu ileri sürdüğüne göre, bu iddianın yapılacak sıra cetvelinde tartışılması mümkün olacağından sıra cetveli yapılması ve bu şekilde şikayetçiye itirazlarını ileri sürme imkanı verilmesi gerekir. Bu itirazlar sırasında tartışılması gereken alacağın rüçhanlı olması durumu hakkında sıra cetveli yapılmadan icra müdürlüğünün karar verme yetkisi yoktur.
+O halde, mahkemece, birden fazla alacaklı bulunması ve ihale bedelinin alacağı karşılamaması nedeniyle, HMK'nun 33. maddesine göre hukuki tavsif hakime ait olduğundan, İİK.nun 140. maddesi gereğince icra müdürlüğünce sıra cetveli yapılması gerektiğine karar verilmesi gerekirken yazılı gerekçe ile şikayetin reddi isabetsizdir.
+SONUÇ : Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 12/11/2015 gününde oybirliğiyle karar verildi.
