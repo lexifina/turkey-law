@@ -1,0 +1,11 @@
+11. Ceza Dairesi 2013/16153 E. , 2015/30853 K.
+
+"İçtihat Metni"Tebliğname No : 11 - 2012/82130
+MAHKEMESİ : Hatay 2. Ağır Ceza Mahkemesi
+TARİHİ : 28/12/2011
+NUMARASI : 2009/38 (E) ve 2011/334 (K)
+SUÇ : Resmi belgede sahtecilik, dolandırıcılık
+
+Adli emanetin 2009/934 sırasına kayıtlı suça konu belgeler hakkında mahallinde bir karar verilmesi mümkün görülmüştür.
+Sanık M.. B..’nın diğer sanıklar ile temasa geçerek kendileri ile eş ve çocukları diğer vatandaşların yeşil kart veya sağlık karnelerini alarak, hiç muayene olmadıkları halde sahte sevk işlemleri yaparak, hastanelerden kendilerini, yakınlarını veya diğer vatandaşları il dışına sevk ettirdikleri, yine sanık M.'nin, Hatay S.. V..'na başvurarak il dışına sevk için her sevk başına 200 TL yardım çeki aldığı, daha sonra birlikte bankaya giderek bu çekleri nakde çevirdikleri, il dışına sevk edilen hastaların sadece yardım almak için sahte sevk işlemi yaptırdıkları, böylece sanıkların, Devlet hastanesinden doktorlar aracılığıyla sahte sevk belgeleri almış gibi, bu sevkleri de yeşil kart ve sağlık karneleri üzerine işleterek S.. V..'ndan haksız menfaat temin ettiklerinin iddia edilmesi karşısında, sanıklara yüklenen dolandırıcılık eyleminin, Sağlık Bakanlığı'nın maddi varlıkları olan yeşil kartlar, sağlık karneleri, sevk belgeleri ve reçetelerin araç olarak kullanılması suretiyle işlendiği dikkate alınarak, eylemin, 5237 sayılı TCK'nun 158/1-d maddesi kapsamında kamu kurumunun aracı kılınması suretiyle dolandırıcılık suçunu oluşturduğu dikkate alınmadan yazılı şekilde ceza tayini ve tekerrüre esas sabıkası bulunan sanık hakkında, 5237 TCK.'nun 58/7. maddesi gereğince mükerrirler hakkındaki infaz rejiminin ve cezanın infazından sonra denetimli serbestlik tedbirinin uygulanmasına karar verilmemesi isabetsizliği aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+Yapılan yargılama, toplanan deliller karar yerinde incelenip, yüklenen suçların sübutu kabul, oluş ve soruşturma sonucuna uygun şekilde vasfı tayin, cezayı arttırıcı ve azaltıcı sebeplerin nitelik ve derecesi takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre hükümlerde eleştiri dışında bir isabetsizlik görülmemiş olduğundan sanık müdafiinin yerinde görülmeyen temyiz itirazlarının reddiyle hükümlerin istem gibi ONANMASINA, 12.11.2015 gününde oybirliğiyle karar verildi.
