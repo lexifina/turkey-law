@@ -1,0 +1,8 @@
+21. Hukuk Dairesi 2015/13646 E. , 2015/20018 K.
+
+"İçtihat Metni"MAHKEMESİ :İş Mahkemesi
+KARAR
+
+Dairemizin19.03.2015 gün ve 2015/5324 E, 2015/5709 K. sayılı kararı ile dosyanın eksiklikler tamamlanarak gönderilmesi için mahalline geri çevrilmesine karar verilmiş ise de karar gereği tam olarak yerine getirilmeden dosya temyiz incelemesi için Dairemize gönderilmiştir.
+Bir önceki geri çevirme kararında, davacının 506 sayılı Yasa kapsamındaki çalışmalarını gösterir hizmet cetveli davalı ...'ndan sorularak gönderilmesi istenilmişse de, Kurumun cevabi yazısının daha önce dosya içerisine giren belgelerle çelişkili olduğu ve hizmet süresinin net olarak belirlenemediği anlaşılmaktadır.
+Kurumca geri çevirme kararı doğrultusunda gönderilen 27.05.2015 tarihli cevabi yazıda, davacının 2014 yılı ve sonrası SSK'lı çalışmalarının gözüktüğü ve 176 gün sigortalılığının bulunduğu, ancak Kurumun önceki yazışmalarında davacının SSK'lı çalışmalarının 374 gün olduğunun bildirildiği ve yine dosya içine daha önce giren hizmet cetvelinden hizmetinin 309 gün olduğunun bildirildiği (3.5.2000-10.3.2001 tarihleri arasında), bu haliyle belgelerin birbiri ile çelişkili olduğu anlaşıldığından; mahkemece dosyadaki önceki hizmet cetvelleri ile geri çevirme kararı doğrultusunda gönderilen hizmet cetvelleri ve Kurumun iç yazışmalarındaki sigortalılık süresine ilişkin yazısı da eklenmek sureti ile hizmet sürelerindeki hatanın nerden kaynaklandığı da sorularak,davacının en son güncel 506 sayılı Yasa'ya tabi çalışmalarını gösteren hizmet cetvelinin gönderilmek üzere dosyanın mahalli mahkemesine GERİ ÇEVRİLMESİNE, 12.11.2015 gününde oybirliğiyle karar verildi.
