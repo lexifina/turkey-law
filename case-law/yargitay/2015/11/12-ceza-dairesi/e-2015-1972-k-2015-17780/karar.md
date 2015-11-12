@@ -1,0 +1,8 @@
+12. Ceza Dairesi 2015/1972 E. , 2015/17780 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle öldürme
+
+Taksirle öldürme suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü:
+15.12.2012 tarihinde, saat 10:45 sıralarında sanık sürücü... yönetimindeki minibüs ile yerleşim yerinde, 11.5 metre genişliğinde, bölünmüş, tek yönlü, düz, eğimsiz, kuru, asfalt kaplama yolda seyir halindeyken, olay yeri ışık kontrollü kavşak mahallinde duraklayıp, kendisine hitaben yanan yeşil trafik lambasında tekrar harekete geçtiği sırada, istikametine göre sağ taraftan kendisine hitaben yanan kırmızı trafik lambasını dikkate almadan, koşarak yola giren ve kayarak düşen yayaya, aracının sağ ön kısmı ile çarparak üzerinden geçmesi neticesinde, yaya ...'in ölümü ile sonuçlanan olayda, yayanın CD'deki görüntülerden de anlaşılacağı üzere, kendisine hitaben yanan kırmızı ışığa rağmen karşıdan karşıya geçmek istediği, bu sırada araçların hareket etmesi üzerine tekrar kaldırıma dönmek istediği, ancak ayağının kayması neticesinde sanığa ait minübüsün altında kalarak kazaya tam kusurlu olarak sebebiyet verdiği anlaşılmakla, bu oluş karşısında sanığa atfedilecek kusur bulunmadığı gözetilmeden, yazılı şekilde sanığın mahkumiyetine karar verilmesi,
+Kanuna aykırı olup, sanığın temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu sebeplerden dolayı 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince isteme aykırı olarak BOZULMASINA, 12/11/2015 tarihinde oybirliğiyle karar verildi.
