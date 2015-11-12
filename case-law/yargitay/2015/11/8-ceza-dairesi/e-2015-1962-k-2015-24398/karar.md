@@ -1,0 +1,8 @@
+8. Ceza Dairesi 2015/1962 E. , 2015/24398 K.
+
+"İçtihat Metni"Tebliğname No : 8 - 2014/399159
+
+6136 sayılı Yasaya aykırılık suçundan sanık E.. K.. hakkında 21.11.2011 tarihli verilen hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldı- rılarak hükmün açıklanmasına ve 6136 sayılı Yasanın 13/3. madde ve fıkrası uyarınca hükümlülüğüne dair; (SAMSUN) (kapatılan) 6. Sulh Ceza Mahkemesinin 19.12.2013 gün, 2013/80 esas, 2013/34 karar sayılı hükmün süresi içinde Yargıtay'ca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+Sanığın, suça konu silahı satın aldığını beyan etmesi karşısında eyleminin 6136 sayılı Yasanın 13/1. maddesinde düzenlenen yasak nitelikte silah taşıma suçunu oluşturup oluşturmayacağına ilişkin delilleri takdir, tartışma ve davaya bakma görevinin, anılan maddedeki hapis cezasının üst sınırına göre 5235 sayılı Yasanın 11. maddesi uyarınca Asliye Ceza Mahkemesine ait bulunduğu gözetilerek görevsizlik kararı verilmesi gerekirken, yargılamaya devamla yazılı biçimde hüküm kurulmuş ise de; 28.06.2014 tarihli Resmi Gazetede yayınlanan 6545 sayılı Kanunun 84. maddesi ile 5320 sayılı Kanuna eklenen Geçici 6. madde ile Sulh Ceza Mahkemelerinin kaldırıldığı gözetilerek Asliye Ceza Mahkemesince değerlendirme yapılmasında zorunluluk bulunması,
+
+Yasaya aykırı, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nun 321. ve 326/son maddeleri gereğince (BOZULMASINA), 12.11.2015 gününde oybirliğiyle karar verildi.
