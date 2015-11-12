@@ -1,0 +1,8 @@
+12. Ceza Dairesi 2015/260 E. , 2015/17851 K.
+
+"İçtihat Metni"Mahkemesi : Ağır Ceza Mahkemesi
+Suç : Taksirle öldürme
+
+Taksirle öldürme suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanığın idaresindeki yolcu otobüsü ile sabah 06.45 sıralarında, 7.5 metre genişliğindeki tek yönlü yolda seyir halinde iken uyuması nedeniyle yolun sağ tarafından yoldan çıkarak, banketten itibaren 60 metre içerdeki mevsimlik işçilerin bulunduğu çadıra fren izi olmadan çarptığı ve devamında tekrar yola döndüğü ve 157 metre sonra durduğu, tam kusurlu olarak bir kişinin ölümü ile 2 kişinin nitelikli ve bir kişinin basit tıbbi müdahale ile giderilebilir şekilde yaralanmasına neden olan sanık hakkında; iki sınır arasında temel ceza belirlenirken, suçun işleniş şekli, meydana gelen zararın ağırlığı, failin taksire dayalı kusurunun yoğunluğu, maddede öngörülen cezanın üst sınırı nazara alınmak suretiyle, adalet ve hakkaniyet kurallarına uygun şekilde, asgari hadden daha fazla uzaklaşmak suretiyle ceza tayini gerekirken, teşdidin derecesinde yanılgıya düşülmek suretiyle az ceza tayini, aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafiinin eksik incelemeye, bilinçli taksir koşullarının oluşmadığına, keşif yapılarak rapor alınması gerektiğine ilişkin temyiz itirazlarının reddiyle, eleştirilen husus dışında siar yönleri usul ve kanuna uygun olan hükmün isteme uygun olarak ONANMASINA, 12.11.2015 tarihinde oybirliğiyle karar verildi.
