@@ -1,0 +1,10 @@
+11. Ceza Dairesi 2013/11653 E. , 2015/30865 K.
+
+"İçtihat Metni"Tebliğname No : 9 - 2011/333712
+MAHKEMESİ : Afyonkarahisar 1. Ağır Ceza Mahkemesi
+TARİHİ : 26/04/2011
+NUMARASI : 2005/124 (E) ve 2011/70 (K)
+SUÇ : Dolandırıcılık, memur olmayan kimsenin resmi belgede sahteciliği
+
+Kambiyo senetlerinde yapılan sahteciliğin resmi belgede yapılmış sayılabilmesi için ilgili kambiyo senedinin Türk Ticaret Kanunu'nda öngörülen bütün unsurlarını taşıması gerekli olup Yargıtay İBK'nun 14.12.1992 tarih ve 1/5 sayılı kararında da açıklandığı üzere; kambiyo senetlerinde bulunması zorunlu olan keşide yerinin bir duraksamaya meydan vermeyecek biçimde açık ve anlaşılır olması gerekmektedir. Suça konu çekin dosyada bulunan fotokopisinde keşide yerinin bulunmadığı, bu durumda eylemin “özel belgede sahtecilik” suçunu oluşturacağı kapsamında kaldığının kabulüyle yapılan incelemede gereği görüşüldü;
+5237 sayılı Türk Ceza Kanununun 7 ve 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükümleri karşısında; sanığa yüklenen ve değişen suç vasfına göre “özel belgede sahtecilik” ve “nitelikli dolandırıcılık” suçlarının yasada gerektirdiği cezasının türü ve üst sınırı itibariyle tabi olduğu, suç tarihinde yürürlükte bulunan ve lehe olan 765 sayılı TCK’nun 102/4 ve 104/2. maddelerinde öngörülen dava zamanaşımının, suçun işlendiği 24.08.2004 tarihinden, temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış ve sanık ve müdafinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, sair yönleri incelenmeyen hükmün 5320 sayılı Yasanın 8/1.maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nun 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılamayı gerektirmeyen bu hususta aynı yasanın 322. maddesinde öngörülen yetkiye dayanılarak karar verilmesi mümkün olduğundan sanık hakkındaki kamu davasının gerçekleşen zamanaşımı nedeniyle 765 sayılı TCK’nun 102/4, 104/2. ve 5271 sayılı CMK’nun 223/8. maddeleri uyarınca DÜŞÜRÜLMESİNE, 12.11.2015 gününde oybirliği ile karar verildi.
