@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2015/2999 E. , 2015/17802 K.
+
+"İçtihat Metni"Mahkemesi : Sulh Ceza Mahkemesi
+Suç : Trafik güvenliğini tehlikeye sokma
+
+Trafik güvenliğini tehlikeye sokma suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın, aldığı alkolün kendisini emniyetli şekilde araç kullanamayacak hale getirmediğine, suç kastı ve somut bir zarar bulunmadığına ilişkin sair temyiz itirazlarının reddine, ancak;
+1- Daha önce hapis cezasına mahkum edilmemiş bulunan sanık hakkında tayin edilen 25 gün hapis cezasının adli para cezasına çevrilmesine karar verilirken, 5237 sayılı TCK’nın 50/3. maddesinin dayanak gösterilmesi gerektiğinin gözetilmemesi kanuna aykırı,
+2- Sanık hakkında bir tam gün karşılığı takdir edilen adli para cezasının miktarı belirlenirken uygulanan kanun maddesinin gösterilmemesi suretiyle 5271 sayılı CMK'nın 232/6 maddesine muhalefet edilmesi,
+İsabetsiz olup, hükmün bu nedenlerle 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA; ancak, yeniden yargılamayı gerektirmeyen bu hususlarda, aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden; hüküm fıkrasının dördüncü paragrafının, “Sanık hakkında tayin edilen kısa süreli hapis cezasının, 5237 sayılı TCK'nın 50/3. maddesi yollamasıyla aynı Kanunun 50/1-a maddesi uyarınca adli para cezasına çevrilmesine; 5237 sayılı TCK'nın 52/2. maddesi uyarınca, sanığın ekonomik ve diğer şahsi halleri dikkate alınarak günlüğü takdiren 20 TL'den paraya çevrilerek, sanığın 500 TL adli para cezası ile cezalandırılmasına” şeklinde düzeltilmesi suretiyle, sair yönleri usul ve kanuna uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 12/11/2015 tarihinde oybirliğiyle karar verildi.
