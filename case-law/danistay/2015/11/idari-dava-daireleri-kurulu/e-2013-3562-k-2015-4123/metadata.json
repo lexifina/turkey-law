@@ -1,0 +1,15 @@
+{
+  "court": "Danıştay",
+  "chamber": "İDARİ DAVA DAİRELERİ KURULU",
+  "chamber_as_listed": "DANIŞTAY İDARİ DAVA DAİRELERİ KURULU",
+  "esas_no": "2013/3562",
+  "karar_no": "2015/4123",
+  "decision_date": "2015-11-12",
+  "source_system": "Danıştay Karar Arama",
+  "source_url": "https://karararama.danistay.gov.tr/getDokuman?id=167226600",
+  "source_id": "167226600",
+  "source_sha256": "b586c9463f9bee1719d16cae4c6c81dc0a5bb166d08bd485d64fd5685d5ec184",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row danistay:167226600)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published by the Danıştay (names replaced by \"...\")"
+}
