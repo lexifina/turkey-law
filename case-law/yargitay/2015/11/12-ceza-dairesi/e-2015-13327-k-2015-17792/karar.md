@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2015/13327 E. , 2015/17792 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : 2863 sayılı Kanuna aykırılık
+
+2863 sayılı Kanuna aykırılık suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Bozma ilamına uyularak yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafinin bir nedene dayanmayan sair temyiz itirazlarının reddine, ancak;
+1- 22/02/2012 tarihli ilk hükmün sanık müdafii tarafından temyizi üzerine, Dairemizin 28/11/2013 tarih, 2013/13899 - 2013/27289 sayılı ilamı ile, sanığın kazanılmış hakkı saklı kalmak kaydıyla bozma kararı verildiği halde, sanık hakkında hükmedilen hapis cezasının, 5237 sayılı TCK'nın 58/6. maddesi uyarınca mükerrirlere özgü infaz rejimine göre çektirilmesine dair hüküm tesisi,
+2- 2863 sayılı Kanunun 75. maddesinde, anılan kanun kapsamında kalan suçlar nedeniyle el konulan taşınır kültür ve tabiat varlıklarının, tasnif ve tescili yapılmak üzere müzeye teslim edileceği öngörülmüş olmasına, mahkemelerin belirtilen hususu karar altına almamaları halinde, idarenin dava konusu eşyaların mülkiyeti ve yapılacak işlemler konusunda karşılaşacağı tereddüte rağmen, suça konu kültür varlıkları, taklit sikkeler ve modern takının akıbeti ile ilgili bir karar verilmemesi,
+Kanuna aykırı olup, hükmün bu nedenlerle 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA; ancak, yeniden yargılamayı gerektirmeyen bu hususlarda, aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden; hüküm fıkrasının dördüncü paragrafının hükümden çıkartılması, altıncı paragrafının, “Dosya içerisinde mevcut
+16/02/2015 tarihli bilirkişi raporunda, 2863 sayılı Kanun kapsamında kaldığı belirtilen 320 adet sikke ile taklit olduğu belirtilen 16 adet sikkenin, aynı Kanunun 75. maddesi uyarınca Müze Müdürlüğü'ne teslimine, 1 adet bakır modern takının ise sanığa iadesine” şeklinde düzeltilmesi suretiyle, sair yönleri usul ve kanuna uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 12/11/2015 tarihinde oybirliğiyle karar verildi.
