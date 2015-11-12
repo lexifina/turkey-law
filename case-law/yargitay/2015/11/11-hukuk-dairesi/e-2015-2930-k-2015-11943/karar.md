@@ -1,0 +1,13 @@
+11. Hukuk Dairesi 2015/2930 E. , 2015/11943 K.
+
+"İçtihat Metni"MAHKEMESİ : BAKIRKÖY 2. FİKRİ VE SINAÎ HAKLAR HUKUK MAHKEMESİ
+TARİHİ : 24/09/2013
+NUMARASI : 2013/32-2013/29
+
+Taraflar arasında görülen davada Bakırköy 2. Fikri ve Sınaî Haklar Hukuk Mahkemesi’nce verilen 24/09/2013 gün ve 2013/32-2013/29 sayılı kararı düzeltilerek onayan Daire’nin 09/12/2014 gün ve 2014/304-2014/19360 sayılı kararı aleyhinde davalı-karşı davacı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği görüşülüp düşünüldü:
+Davacı vekili, davalı şirket adına TPE nezdinde tescilli TR 2009/07879 Y nolu faydalı model belgesinin yenilik vasfını taşımadığını ileri sürerek, hükümsüzlüğüne ve sicilden terkinine karar verilmesini talep ve dava etmiştir.
+Davalı vekili, dava konusu faydalı model belgesine konu buluşun yenilik vasfını taşıdığını savunarak, asıl davanın reddini istemiş, karşı dava ile de, davacı-karşı davalının hiç bir teknik zorunluluk yok iken müvekkilinin faydalı modeline konu ürünlerin aynısını yaptığını iddia ederek, müvekkilinin faydalı modeline tecavüzün ve haksız rekabetin tespitine, men'ine, ürünlere ve bunların üretimde kullanılan vasıtalara el konulmasına, 10.000 TL maddi ve 10.000 TL manevi tazminatın davalıdan tahsiline ve hükmün ilanına karar verilmesini istemiştir.
+Mahkemece, davalı-karşı davacıya ait dava konusu faydalı modele konu buluşun yenilik içermediği, davalı- karşı davacının dünyada ve Türkiye de ilk defa bu faydalı modeli uygulamadığı, bu kapsamda ileri sürülecek bir hakkının bulunmadığı, objektif iltibas koşullarının oluşmadığı gerekçesiyle asıl davanın kabulüne, karşı davanın ise reddine dair verilen karar asıl ve karşı davada davalı-karşı davacı vekili tarafından temyizi üzerine Dairemizin 09/12/2014 tarihli kararı ile düzeltilerek onanmıştır.
+Davalı-karşı davacı vekili, karar düzeltme isteminde bulunmuştur.
+Yargıtay ilamında benimsenen gerektirici sebeplere göre, davalı-karşı davacı vekilinin HUMK’nın 440. maddesinde sayılan hallerden hiçbirini ihtiva etmeyen karar düzeltme isteğinin reddi gerekir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davalı-karşı davacı vekilinin karar düzeltme isteğinin HUMK’nın 442. maddesi gereğince REDDİNE, alınması gereken 57,60 TL karar düzeltme harcı peşin ödenmiş olduğundan yeniden alınmasına yer olmadığına, 3506 sayılı Yasa ile değiştirilen HUMK'nın 442/3. maddesi hükmü uyarınca, takdiren 251,00 TL para cezasının karar düzeltilmesini isteyenden alınarak Hazine’ye gelir kaydedilmesine, 12/11/2015 tarihinde oybirliğiyle karar verildi.
