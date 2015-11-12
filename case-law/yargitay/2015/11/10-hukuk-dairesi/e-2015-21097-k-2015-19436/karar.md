@@ -1,0 +1,8 @@
+10. Hukuk Dairesi 2015/21097 E. , 2015/19436 K.
+
+"İçtihat Metni"Mahkemesi :İş Mahkemesi
+
+Dava, aksi kurum işleminin iptali, yaşlılık aylığın yeniden bağlanarak ödenmeyen aylıkların ödenmesi istemine ilişkindir.
+Mahkemece, uyulan bozma ilamı uyarınca davanın reddine karar verilmiştir.
+Hükmün, davacı vekili tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+Dosyadaki yazılara, kararın dayandığı delillerle kanunî gerektirici sebeplere ve özellikle; 22.03.1985-30.05.1997 tarihleri arası zorunlu, 30.05.1997-31.03.2000 tarihleri arası isteğe bağlı Bağ-Kur sigortalılığı olmak üzere 15 yıl 9 gün üzerinden ve 01.04.2000 tarihinden itibaren bağlanan 1479 sayılı Yasa kapsamındaki yaşlılık aylığın, usulsüz oda kaydı nedeniyle 22.03.1985-07.02.1994 arası sigortalılığın geçersiz sayılmasıyla iptal edilmiş olmasına, geçersiz sayılan 22.03.1985-07.02.1994 tarihleri arası dönem primlerinin 1995 yılı ve sonrasında ödenmiş olması karşısında, anılan döneme ilişkin oluşan fazla prim ödemelerinin, 01.04.2000 tarihi ve sonrası dönem yönünden karşılık geldiği süre kadar isteğe bağlı sigortalılık süresi olarak değerlendirilmesinin mümkün bulunmasına, ancak buna ilişkin eksikliğin yaşlılık aylığı şartlarının oluşumu yönünden sonuca etkili bulunmamasına göre yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun olan hükmün ONANMASINA, aşağıda yazılı temyiz harcının davacıdan alınmasına, 12/11/2015 gününde oybirliğiyle karar verildi.
