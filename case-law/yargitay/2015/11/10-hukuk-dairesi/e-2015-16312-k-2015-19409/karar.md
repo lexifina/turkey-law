@@ -1,0 +1,15 @@
+10. Hukuk Dairesi 2015/16312 E. , 2015/19409 K.
+
+"İçtihat Metni"
+
+Mahkemesi : Şanlıurfa 1. İş Mahkemesi
+Tarihi : 21.05.2015
+No : 2014/627-2015/190
+
+Dava, yaşlılık aylığı bağlanarak birikmiş aylıkların ödenmesi, prim borcunun silinmesi ve basamak farkından doğan borcun birikmiş aylıklardan kesilmesi istemine ilişkindir.
+
+Mahkemece, bozmaya uyularak ilâmında belirtildiği şekilde davanın kabulüne karar verilmiştir.
+
+Hükmün, davalı avukatı tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+
+Dosyadaki yazılara, kararın bozmaya uygun olmasına, delillerin takdirinde bir isabetsizlik bulunmamasına göre, yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun olan hükmün ONANMASINA, 12.11.2015 gününde oybirliğiyle karar verildi.
