@@ -1,0 +1,14 @@
+10. Hukuk Dairesi 2015/19020 E. , 2015/19396 K.
+
+"İçtihat Metni"Mahkemesi : Konya 2. İş Mahkemesi
+Tarihi :16.06.2015
+No :2014/319-2015/317
+
+Dava hizmet tespiti istemine ilişkindir.
+Mahkemece, uyulan bozma ilamı sonrası davanın kısmen kabulüne karar verilmiştir.
+Hükmün, davacı ve davalı Kurum vekili tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi tarafından düzenlenen raporla dosyadaki kâğıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+1-Dosyadaki yazılara, toplanan delillere, hükmün dayandığı gerektirici sebeplere göre, yerinde görülmeyen sair temyiz itirazlarının reddi gerekir.
+2- Bozma ilamımızda, 29.01.2002-01.06.2007 tarihleri arasına ilişkin tespit hükmü ile 02.06.2007-21.06.2008 tarihine ilişkin red kararı yerinde görülmüş sadece 17.08.1999-28.01.2002 tarihleri arasındaki çalışmanın hak düşürücü süreye uğramadığı ve bu dönem için yöntemince araştırma yapılması belirtilmiş ise de, mahkemece 17.08.1999-28.01.2002 tarihleri arasındaki dönem açısından gerekçe kısmında çalışma olmadığından bu döneme ilişkin davanın reddine denilmesine karşılık, hüküm kısmında hak düşürücü süre yönünden reddine karar verilmesi, 29.01.2002-01.06.2007 arasındaki dönem açısından ise gerekçe kısmında kanıtlanmamış olduğundan reddine denilip, hüküm kısmında kabul kararı verilmesi, gerekçe ile hüküm arasında çelişki oluşturduğu, dosya kapsamından 17.08.1999-28.01.2002 tarihleri arasındaki dönemin kanıtlanamadığından reddine, 29.01.2002-01.06.2007 tarihleri arasındaki dönemde çalışma sabit olduğundan bu dönem yönünden kabulüne denilmek suretiyle gerekçe ve hüküm kurulması gerekliyken yazılı şekilde hüküm kurulması usul ve yasaya aykırı olup bozma nedenidir.
+Ne var ki, bu konuların düzeltilmesi, yeniden yargılama yapılmasını gerektirmediğinden, hüküm bozulmamalı, 01.10.2011 tarihinde yürürlüğe giren 6100 sayılı Hukuk Muhakemeleri Kanunu'nun geçici 3. maddesi yollamasıyla 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu'nun 438. maddesi gereğince düzeltilerek onanmalıdır.
+SONUÇ : 1- Hükmün gerekçesindeki “Davacı 29.01.2002 tarihinden 01.06.2007 tarihine kadar açmış olduğu dava daha önce mahkememizce verilen kararda belirtildiği gibi kanıtlanmamış olduğundan bu döneme ilişkin davanın reddine karar vermek gerekmiştir.” kısmın silinerek yerine “Davacı 29.01.2002 tarihinden 01.06.2007 tarihine kadar açmış olduğu dava daha önce mahkememizce verilen kararda belirtildiği gibi kanıtlanmış olduğundan bu döneme ilişkin davanın kabulüne karar vermek gerekmiştir.” ibaresinin yazılmasına,
+2- Hükmün 2 nolu bendindeki “tarihine kadar olan dönem için davasının hak düşürücü süre nedeniyle” ibaresinin silinerek yerine “tarihleri arasındaki dönem kanıtlanamadığından” ibaresinin yazılmasına, gerekçe ve hükmün bu şekilde DÜZELTİLEREK ONANMASINA 12.11.2015 gününde oybirliğiyle karar verildi.
