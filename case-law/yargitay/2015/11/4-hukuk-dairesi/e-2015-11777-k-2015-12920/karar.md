@@ -1,0 +1,11 @@
+4. Hukuk Dairesi 2015/11777 E. , 2015/12920 K.
+
+"İçtihat Metni"MAHKEMESİ : Ünye 3. Asliye Hukuk Mahkemesi
+TARİHİ : 31/10/2014
+NUMARASI : 2014/334-2014/527
+
+Davacı Ü.. M.. vekili Avukat Demet tarafından, davalı M.. E.. aleyhine 03/07/2014 gününde verilen dilekçe ile maddi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın konusuz kalması nedeniyle karar verilmesine yer olmadığına dair verilen 31/10/2014 günlü kararın Yargıtay’ca incelenmesi davacı vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dava, haksız fiilden kaynaklanan maddi tazminat istemine ilişkindir. Yerel mahkemece, davanın konusuz kalması nedeniyle karar verilmesine yer olmadığına karar verilmiş; hüküm davacı vekili tarafından temyiz edilmiştir.
+Karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi'nin 6. maddesinde "Anlaşmazlık, davanın konusuz kalması, feragat, kabul, sulh veya herhangi bir nedenle; ön inceleme tutanağı imzalanıncaya kadar giderilirse, Tarife hükümleriyle belirlenen ücretlerin yarısına, ön inceleme tutanağı imzalandıktan sonra giderilirse tamamına hükmolunur. Bu madde yargı mercileri tarafından hesaplanan akdi avukatlık ücreti sözleşmelerinde uygulanmaz.” hükmü düzenlenmiştir.
+Dosya içeriğinden, davalının ön inceleme tutanağı imzalanmadan önce, davacı idarenin uğradığı zararı tazmin ettiği görülmüştür. Şu durumda, karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi'nin 6. maddesi uyarınca, kendisini vekille temsil ettirmiş olan davacı yararına davanın değeri nazara alınarak vekalet ücreti takdir edilmesi gerekirken, yerel mahkemece bu konuda karar verilmemiş olması yanlış ise de yanılgının giderilmesi yeniden yargılamayı gerektirmediğinden HUMK'un 438. maddesi uyarınca kararın düzeltilmesi gerekmiştir.
+SONUÇ: Temyiz olunan kararın yukarıda gösterilen nedenle hüküm fıkrasına yeni bir bent olarak “Davacı taraf kendisini vekille temsil ettirdiğinden yürürlükte olan Avukatlık Asgari Ücret Tarifesi'nin 6. maddesi uyarınca hesap ve takdir olunan 750,00 TL vekalet ücretinin davalı taraftan alınıp davacı tarafa verilmesine” sözcük dizisinin yazılmasına, kararın düzeltilmiş bu biçiminin ONANMASINA 12/11/2015 gününde oybirliğiyle karar verildi.
