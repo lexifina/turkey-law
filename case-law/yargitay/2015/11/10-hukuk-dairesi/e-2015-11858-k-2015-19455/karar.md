@@ -1,0 +1,16 @@
+10. Hukuk Dairesi 2015/11858 E. , 2015/19455 K.
+
+"İçtihat Metni"
+Mahkemesi :İş Mahkemesi
+
+Davacı, davalı işverene ait işyerindeki çalışmaları kapsamında itibari hizmet süresinin tespitini istemiştir.
+Mahkemece, hükümde belirtilen gerekçelerle davanın kabulüne karar verilmiştir.
+Hükmün davalılar vekilleri tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi tarafından düzenlenen raporla dosyadaki kâğıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+1-Davalı S..... M........ K...... Kırtasiye Tic. ve San. Ltd. Şti. vekilinin temyiz itirazlarına gelince;
+Hüküm İş Mahkemesi'nden verilmiştir. 5521 sayılı İş Mahkemeleri Kanununun 8. maddesi hükmüne göre, iş mahkemelerinden verilmiş bulunan nihai kararların 8 gün içinde temyiz olunması gerekir.
+Olayda hüküm, davalı S.... M...... K...... Kırtasiye Tic. ve San. Ltd. Şti. vekili Av. S.... Y.....’a 24.06.2013 tarihinde yöntemince tebliğ edilmiş, temyiz ise 09.12.2013 tarihinde vuku bulmuştur. Şu duruma göre davada 8 günlük temyiz süresi geçtiğinden 01.06.1990 gün ve ..../... E. ..../... K. sayılı Yargıtay İçtihadı Birleştirme Büyük Genel Kurulu Kararı da gözönünde tutularak davalı şirketin temyiz dilekçesinin süre aşımı yönünden reddine karar verilmiştir.
+2-Davalı Kurum vekilinin temyiz itirazlarına gelince;
+A) Dosyadaki yazılara, kararın bozmaya uygun olmasına, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davalı Kurum vekilinin sair temyiz itirazlarının reddi gerekir.
+B) Hukuk Muhakemeleri Kanunu’nun 297. maddesinin (2). fıkrasında “hükmün sonuç kısmında, gerekçeye ait herhangi bir söz tekrar edilmeksizin, taleplerden her biri hakkında verilen hükümle, taraflara yüklenen borç ve tanınan hakların, mümkünse sıra numarası altında açık, şüphe ve tereddüt uyandırmayacak şekilde gösterilmesi gereklidir”, hükmü öngörülmüş olup, 506 sayılı Yasa'nın Ek 5. maddesinin 3. fıkrasının “… Fiilen çalışılmış güne eklenecek itibari hizmet günü sayısının bulunmasında (Çalışılan gün sayısı x 0,25) formülü uygulanır.” hükmü gereği, davacının 15.10.1999 ila 02.03.2002 tarihleri arasında davalı işyerinde çalışılan, sigorta primi ödenmiş günleri x 0,25 formülüyle hesaplanan 199 gün itibari hizmet süresi bulunduğunun ve bu sürenin sigortalılık süresine itibari hizmet süresi olarak eklenmesi gerektiğinin tespitine karar verilmesi gerekirken, infazda tereddüt oluşturacak şekilde, yazılı şekilde karar verilmesi usul ve yasaya aykırı olup, bozma nedenidir.
+Ne var ki; bu aykırılıkların giderilmesi yeniden yargılamayı gerektirmediğinden, karar bozulmamalı, 6100 sayılı Hukuk Muhakemeleri Kanunu'nun geçici 3. maddesi delaletiyle 1086 sayılı Hukuk Usûlü Muhakemeleri Kanunu'nun 438. maddesi uyarınca düzeltilerek onanmalıdır.
+SONUÇ: Hüküm fıkrasının 1. bendinin silinerek yerine, “Davanın kabulü ile davacının davalı işverene ait işyerinde 15.10.1999 ila 02.03.2002 tarihleri arasında çalışılan, sigorta primi ödenmiş günleri x 0,25 formülüyle hesaplanan 199 gün itibari hizmet süresi bulunduğunun ve bu sürenin sigortalılık süresine itibari hizmet süresi olarak eklenmesi gerektiğinin tespitine,” cümlesinin yazılmasına ve hükmün bu şekliyle DÜZELTİLEREK ONANMASINA, 12.11.2015 gününde oybirliğiyle karar verildi.
