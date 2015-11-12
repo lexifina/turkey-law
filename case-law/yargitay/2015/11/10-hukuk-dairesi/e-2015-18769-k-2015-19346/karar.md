@@ -1,0 +1,16 @@
+10. Hukuk Dairesi 2015/18769 E. , 2015/19346 K.
+
+"İçtihat Metni"Mahkemesi :İş Mahkemesi
+
+Dava, tedavide kullanılan ilaç salınımlı stent bedelinin tahsili istemine ilişkindir.
+Mahkemece, uyulan bozma ilamı sonrasında davanın kısmen kabulüne karar verilmiştir.
+Hükmün, taraflar vekilleri tarafından temyiz edilmesi üzerine, temyiz isteklerinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+1-Davalı Kurum vekilinin temyiz istemi yönünden;
+21.07.2004 gün ve 25529 sayılı Resmi Gazete’de yayımlanarak, öngördüğü istisnalar dışındaki hükümleri yayım tarihinde yürürlüğe giren, 14.07.2004 tarih ve 5219 sayılı “Çeşitli Kanunlarda Değişiklik Yapılmasına Dair Kanun” ve ayrıca 5236 sayılı Kanun; katsayı artışı da uygulanmak suretiyle bu kanunların yürürlük tarihinden sonra yerel mahkemelerce verilen hükümler yönünden 2015 yılı için 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu’nun 427.maddesindeki temyiz (kesinlik) sınırını 2.080,00 TL olarak değiştirmiştir.
+Alacağın bir kısmının dava edilmiş olması halinde temyiz (kesinlik) sınırının belirlenmesinde alacağın tamamının gözetilmesi; tamamı dava edilen alacağın kısmen kabulünde ise temyiz (kesinlik) sınırının belirlenmesinde kabul ve reddedilen miktarların esas alınması, 6100 sayılı Hukuk Muhakemeleri Kanununun geçici 3. maddesindeki düzenleme gereği, Hukuk Usulü Muhakemeleri Kanunu’nun 427. maddesi hükmü gereğidir.
+İnceleme konusu davada, kabul edilen ve temyiz denetimine konu olan tutar 1.667,95 TL. olup yukarıda değinilen temyiz (kesinlik) sınırını aşmadığından, davalı vekilinin temyiz dilekçesinin miktar itibariyle kesinlik nedeniyle REDDİNE,
+2- Davacı vekilinin temyiz itirazları yönünden;
+A-) Dosyadaki yazılara, toplanan delillere, hükmün dayandığı gerektirici sebeplere göre, davacı vekilinin yerinde görülmeyen sair temyiz itirazlarının reddi gerekir.
+B-) Dairemizin uyulan bozma kararında, tedavide kullanılan tıbbi cihaz bedelinin belirlenecek rayiç fiyatı esas alınarak karar verilmesi gerektiği belirtilmiştir. Dosyadaki belgelerden, ilaç salınımlı stent için bir adedi KDV hariç 1.018,00 TL bedelin rayice uygun olduğu, bu bedele % 8 oranındaki KDV eklendiğinde 1.099,44 TL esas alınarak, taraflar arasındaki uyuşmazlık konusu 2 adet stent bedeli olan 2.198,88 TL’nin tahsiline karar verilmesi gerekirken, mahkemece eksik tutarın hüküm altına alınması, usul ve yasaya aykırı olup bozma nedenidir.
+Ne var ki; bu hususun düzeltilmesi yeniden yargılama yapılmasını gerektirmediğinden hüküm bozulmamalı, 6217 sayılı Kanunun 30'uncu maddesi ile 6100 sayılı Hukuk Muhakemeleri Kanunu'na eklenen Geçici 3'üncü madde atfıyla uygulanmakta olan 1086 sayılı Hukuk Muhakemeleri Kanununun 438'inci maddesi gereğince düzeltilerek onanmalıdır.
+SONUÇ: Hüküm fıkrasının (1) no’lu bendinin silinerek, yerine, “Davanın kısmen kabulü ile 2.198,88 TL’nin 01.04.2008 tarihinden itibaren yasal faizi ile davalıdan tahsili ile davacıya verilmesine” cümlesinin; (5) no’lu bendinde yer alan “182,84 TL” rakamlarının silinerek, yerine, “241,05 TL” rakamlarının; (6) no’lu bendinde yer alan “12,99 TL” rakamlarının silinerek, yerine, “6,59 TL” rakamlarının yazılmasına ve kararın bu şekliyle DÜZELTİLEREK ONANMASINA, 12.11.2015 gününde oybirliğiyle karar verildi.
