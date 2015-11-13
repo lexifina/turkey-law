@@ -1,0 +1,16 @@
+14. Hukuk Dairesi 2015/10774 E. , 2015/10298 K.
+
+"İçtihat Metni"MAHKEMESİ : Giresun 1. Asliye Hukuk Mahkemesi
+TARİHİ : 27/11/2014
+NUMARASI : 2012/480-2014/898
+
+Davacı vekili tarafından, davalılar aleyhine 06.09.2012 gününde verilen dilekçe ile satış vaadi sözleşmesine dayalı tapu iptali ve tescil istenmesi üzerine yapılan duruşma sonunda; davanın kabulüne dair verilen 27.11.2014 günlü hükmün Yargıtayca incelenmesi davalı Ş... A.... vekili ve davalılar M.....A.., H.. K.., R... A..., I.. S.. tarafından istenilmekle süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+_ K A R A R _
+Dava, satış vaadi sözleşmesine dayalı tapu iptali ve tescil isteğine ilişkindir.
+Davalılar, davacı tarafın herhangi bir ödeme yapmadığını belirterek davanın reddine karar verilmesini savunmuştur.
+Mahkemece, satış bedelinin dava tarihindeki güncelleştirilmiş değeri depo ettirilerek tapu iptali ve tescil isteminin kabulüne karar vermiştir.
+Hükmü davalılar temyiz etmiştir.
+Kaynağını Türk Borçlar Kanununun 29. maddesinden alan taşınmaz satış vaadi sözleşmeleri, Türk Borçlar Kanununun 237. maddesi ile Türk Medeni Kanununun 706. ve Noterlik Kanununun 89. maddesi hükümleri uyarınca noter önünde re’sen düzenlenmesi gereken, bir başka anlatımla geçerliliği resmi şekil şartına bağlı kılınan, tam iki tarafa borç yükleyen ve kişisel hak sağlayan sözleşme türüdür. Vaat alacaklısı, taşınmaz satış vaadi sözleşmesi ile mülkiyet devir borcu yüklenen satıcıdan edim yerine getirilmediğinde Türk Medeni Kanununun 716. maddesi uyarınca açacağı tapu iptali ve tescil davasında borcun hükmen yerine getirilmesini isteyebilir.
+Taşınmaz mal satış vaadi sözleşmesine dayanan tescil isteminin hüküm altına alınabilmesi için sözleşmede kararlaştırılan bedel ödenmiş olmalıdır. Ancak, bedelden ödenmeyen bir kısım var ise, bu bedel Borçlar Kanununun 97. maddesi uyarınca depo ettirilmelidir
+Yukarıda yapılan açıklamaların ışığı altında somut olaya gelince; dava konusu 1226(103 ada 3) sayılı parsel, Giresun .. Noterliği'nin 18.01.1993 tarihli ve 7.. yevmiye numaralı satış vaadi sözleşmesi gereğince davalıların murisi Ş.. A... tarafından 10.000.000,00 ETL'ye dava dışı A..Y..'e satmayı vaad edildiği onun da taşınmazdaki hak ve hisselerinin tamamını 20.02.1990 tarih 2... yevmiye numaralı satış vaadi sözleşmesi ile davacıya satmayı vaad ettiği anlaşılmaktadır. Satış vaadi sözleşmesinin taraflarınca satış bedelinin 5.000.000,00 ETL kısmı peşin kalan kısmının ise tapu devrinde ödeneceği kararlaştırılmıştır. Davacı satış bedelinin tamamının ödendiği kanıtlanayamadığına göre dava konusu taşınmazın dava tarihindeki rayiç değeri belirlenerek, ödenen 5.000.000,00 ETL taşınmazın sözleşmedeki satış bedeli olan 10.000.000,00 ETL’ye oranlanmalı ve bu orana göre dava konusu bağımsız bölümün dava tarihindeki rayiç değeri üzerinden belirlenecek bakiye satış bedelinin depo edilmesi için davacıya süre verilerek sonucuna göre karar verilmesi gerekirken, satış bedelinin ödenmeyen kısmının güncelleştirilmiş değeri esas alınarak hüküm kurulması doğru görülmemiş, bu sebeple kararın bozulması gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle davalıların temyiz itirazlarının kabulü ile hükmün BOZULMASINA, peşin harcın istek halinde yatıranlara iadesine, 13.11.2015 tarihinde oybirliği ile karar verildi.
