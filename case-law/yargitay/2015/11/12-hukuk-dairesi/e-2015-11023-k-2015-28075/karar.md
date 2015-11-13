@@ -1,0 +1,6 @@
+12. Hukuk Dairesi 2015/11023 E. , 2015/28075 K.
+
+"İçtihat Metni"MAHKEMESİ:İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki borçlular tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Sair temyiz itirazları yerinde değil ise de,Takip borçlusu ...'nin ölümüyle mirasının ½ oranında takip alacaklısıyla itiraz eden ...'e intikal ettiğine göre, alacaklı ...'in alacaklı-borçlu sıfatının birleşmesi nedeniyle miras hissesi oranında borç sona ermiştir.O halde takip konusu alacağın, takip alacaklısının miras hissesi oranında sona erdiği dikkate alınarak bu miktar üzerinden itirazın kabulüne karar verilmesi gerekirken tümden reddi yönünde hüküm tesisi isabetsizdir.SONUÇ: Borçlulardan ... yönünden temyiz itirazlarının kısmen kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366. ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 13/11/2015 gününde oybirliğiyle karar verildi.
