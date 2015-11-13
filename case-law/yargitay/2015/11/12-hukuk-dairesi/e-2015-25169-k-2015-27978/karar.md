@@ -1,0 +1,13 @@
+12. Hukuk Dairesi 2015/25169 E. , 2015/27978 K.
+
+"İçtihat Metni"MAHKEMESİ : Şarköy İcra Hukuk Mahkemesi
+TARİHİ : 18/03/2015
+NUMARASI : 2012/21-2015/8
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki alacaklı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+6100 Sayılı HMK'nun 20. maddesinde; görevsizlik veya yetkisizlik kararı verilmesi halinde, bu karar verildiği anda kesin ise bu tarihten, süresi içinde kanun yoluna başvurulmayarak kesinleşmiş ise kararın kesinleştiği tarihten; kanun yoluna başvurulmuşsa bu başvurunun reddi kararının tebliğ tarihinden itibaren iki hafta içinde taraflardan birinin kararı veren mahkemeye başvurarak, dava dosyasının görevli ya da yetkili mahkemeye gönderilmesini talep etmesi gerektiği, aksi takdirde, bu mahkemece davanın açılmamış sayılmasına karar verileceği hükme bağlanmıştır.
+İİK'nun 134/4. maddesine göre, ihalenin feshine ilişkin şikayet, görevsiz veya yetkisiz icra mahkemesine yapılırsa, mahkemece evrak üzerinde inceleme ile başvuru tarihinden itibaren en geç on gün içinde görevsizlik veya yetkisizlik kararı verilir. Bu kararlar kesindir.
+Somut olayda; Kartal 2. İcra Hukuk Mahkemesi'nce ihalenin feshi istemine dair şikayet hakkında dosya üzerinden yapılan inceleme sonucu 09.03.2012 tarihinde yetkisizlik kararı verildiği, İİK’nun 134/4. maddesi hükmüne göre verildiği anda kesin olan bu yetkisizlik kararına ilişkin olarak yetkili mahkemeye gönderme talebinde bulunma süresinin HMK’nun yukarıda yer verilen hükmü uyarınca yetkisizlik kararının verildiği 09.03.2012 tarihinden başlayacağı, şikayetçi vekilinin ise yetkisizlik kararı tarihinden itibaren yasa maddesinde öngörülen iki haftalık yasal süre dolduktan sonra 29.03.2012 tarihinde gönderme talebinde bulunduğu görülmüştür.
+HMK'nun 20. maddesi hükmünün kamu düzenine ilişkin olması nedeniyle bu husus yargılamanın her aşamasında re'sen nazara alınmalıdır.
+O halde, mahkemece, kamu düzeni ile ilgili olan HMK'nun 20. maddesi uyarınca re’sen davanın açılmamış sayılmasına karar verilmesi gerekirken, işin esasının incelenerek istemin kabulü yönünde hüküm tesisi isabetsizdir.
+SONUÇ : Mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca re'sen (BOZULMASINA), bozma nedenine göre alacaklının temyiz itirazlarının incelenmesine yer olmadığına, peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 13.11.2015 gününde oybirliğiyle karar verildi.
