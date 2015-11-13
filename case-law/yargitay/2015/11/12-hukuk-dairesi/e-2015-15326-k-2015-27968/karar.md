@@ -1,0 +1,13 @@
+12. Hukuk Dairesi 2015/15326 E. , 2015/27968 K.
+
+"İçtihat Metni"MAHKEMESİ : Kocaeli 2. İcra Hukuk Mahkemesi
+TARİHİ : 09/04/2015
+NUMARASI : 2014/660-2015/114
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki şikayetçi tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+Şikayetçi üçüncü kişi icra mahkemesine başvurusunda; Menderes Asliye Hukuk Mahkemesinde borçlulara karşı açtığı tapu iptali ve tescil davası sonucunda, davanın kabulü ile taşınmazın borçlu adına olan kaydının iptaline karar verildiğinden kesinleşen mahkeme ilamı doğrultusunda 04.11.2013 tarihli haczin kaldırılmasını talep etmiştir.
+İcra müdürünün haciz işlemini gerçekleştirdiği sırada, bir başka anlatımla haciz tarihinde, taşınmazın borçlu adına kayıtlı olması zorunlu ve yeterlidir. Böyle olduğu takdirde icra müdürünün haciz işleminde bir usulsüzlük bulunmadığı sonucuna varılmalıdır (HGK. nun 13.6.2001 tarih, 2001/12-461 E. - 2001/516 K.) Haciz tarihinde borçlu adına kayıtlı taşınmaz için 3. kişinin açmış olduğu tapu iptali ve tescil davasının kabul edilip kesinleşmesi dahi, haciz tarihindeki mülkiyet durumunu etkilemez. Tescil kararı hacizden sonra verildiğinden ve tapudaki hacizlerin kaldırılması yönünde bir hüküm de taşımadığından haczin kaldırılması istemi ancak 3. kişinin genel mahkemede açacağı davada tartışılabilir.
+Somut olayda, taşınmaz üzerine haciz konulması için 04.11.2013 tarihinde haciz müzekkeresi yazıldığı, taşınmaza konan haczin 06.11.2013 tarihli olduğu, Menderes Asliye Hukuk Mahkemesi’nin tapu kaydının iptali ve tescil kararının ise 22.02.2011 tarihli olup kararın 15.06.2012 de kesinleştiği, mahkeme kararının 30.12.2013 tarihinde tapuda tescil edildiği görülmektedir.
+Dairemizin 18.11.2014 tarihli, 2014/28478E-27459K sayılı ilamı maddi hataya dayalı olup, şikayet konusu 06.11.2013 tarihli haczin dairemizin anılan kararında gösterilmemesi usuli kazanılmış hak oluşturmaz.
+O halde mahkemece, şikayetin kısmen kabulü ile 06.11.2013 tarihli haczin kaldırılmasına karar verilmesi geekirken yazılı şekilde hüküm tesisi isabetsizdir.
+SONUÇ : Şikayetçinin temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 13.11.2015 gününde oybirliğiyle karar verildi.
