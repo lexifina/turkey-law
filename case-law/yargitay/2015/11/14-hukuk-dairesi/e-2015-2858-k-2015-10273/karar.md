@@ -1,0 +1,15 @@
+14. Hukuk Dairesi 2015/2858 E. , 2015/10273 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Davacı vekili tarafından, 27.12.2007 gününde verilen dilekçe ile mirasçılık belgesi istenmesi üzerine yapılan duruşma sonunda; davanın kabulüne dair verilen 16.10.2014 günlü hükmün Yargıtayca incelenmesi davacı vekili tarafından istenilmekle süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+K A R A R
+Davacı vekili, mütevaffa ...........'in ......... Noterliğince düzenlenen 20.10.1982 tarihli vasiyetnamesi ile tüm malvarlığını davacı ...ne bıraktığını açıklayarak bu vasiyetname hükümlerine göre vekil edeni adına mirasçılık belgesi verilmesini istemiştir.
+Mahkemece, murisin mirasçı bırakmaksızın ölümü nedeni ile mirasının Hazine'ye isabet ve intikaline karar verilmiştir.
+Hükmü, davacı vekili temyiz etmiştir.
+TMK'nın 598. maddesinde "Başvurusu üzerine yasal mirasçı oldukları belirlenenlere, Sulh Mahkemesi'nce veya Noter'likçe mirasçılık sıfatlarını gösteren bir belge verilir. Mirasçı atamaya veya vasiyete ilişkin ölüme bağlı tasarrufa mirasçılar veya başka vasiyet alacaklıları tarafından kendilerine bildirilmesinden başlayarak bir ay içinde itiraz edilmedikçe, lehine tasarrufta bulunulan kimseye, Sulh Mahkemesi'nce atanmış mirasçı veya vasiyet alacaklısı olduğunu gösteren bir belge verilir. Mirasçılık belgesinin geçersizliği her zaman ileri sürülebilir. Ölüme bağlı tasarrufun iptaline ilişkin dava hakkı saklıdır" hükmü mevcut olup madde metninden de anlaşılacağı üzere atanmış mirasçı belgesi verilmesi, vasiyetnamenin usulünce açılıp, mirasçılara tebliğ edilmesi ve mirasçılar tarafından 1 aylık süre içerisinde itiraz edilmemesi ile mümkündür. Yasal mirasçılar tarafından vasiyetnameye 1 ay içerisinde itiraz edildiğinde, vasiyetnamenin okunma kararının tebliğinden sonra iptaline ilişkin dava açmak için 1 yıllık hak düşürücü süre işlemeye başlayacak olup, bu süre içerisinde vasiyetnamenin iptaline ilişkin dava açılmadığı takdirde vasiyetname kesinleşeceği için mirasçı atanana atanmış mirasçı belgesi verilmesi mümkün olacaktır.
+Atanmış mirasçı da, yasal mirasçılar gibi mirası, mirasbırakanın ölümü ile kazanır (TMK m. 599/son).
+Somut olaya gelince; vasiyetçi ............'in .......... Noterliğinin 20.10.1982 tarihli vasiyetnamesinde tüm terekesini ...'ne vasiyet ettiğini belirtmiş bulunmaktadır. İçeriği itibariyle vasiyetname; mirasçı atanmasına ilişkindir.
+Ancak, vasiyetnameye itiraz edilip edilmediği ve vasiyetnamenin iptaline ilişkin dava açılıp açılmadığı araştırılmamıştır.
+Mahkemece, vasiyetnamenin iptaline ilişkin dava açılıp açılmadığının usulüne uygun olarak araştırılarak tespit edilmesi, açılmadığının tespit edilmesi halinde 4721 sayılı TMK'nın 598. maddesi gereği davacı tarafa atanmış mirasçı belgesi verilmesi gerekirken, yazılı şekilde hüküm kurulması doğru görülmemiş, bu sebeple hükmün bozulması gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA, 13.11.2015 tarihinde oybirliği ile karar verildi.
