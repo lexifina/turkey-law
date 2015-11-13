@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2015/2314 E. , 2015/17887 K.
+
+"İçtihat Metni"Mahkemesi :Sulh Ceza Mahkemesi
+Suç : Taksirle yaralama
+
+Taksirle yaralama suçundan sanığın beraatine ilişkin hüküm müşteki tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Temyiz eden müştekinin bu suçun mağduru ve suçtan zarar göreni olduğu, bu sıfatının gereği olarak CMK'nın 234/1-b maddesi gereğince kovuşturma evresinde davadan, dava dosyasındaki uzlaşma tutanağında bulunan son adresine, usulüne uygun olarak tebligat yapılarak haberdar edilmemiş, ancak karardan sonra gerekçeli kararın tebliğ edilmesi üzerine hükmü temyiz ederek davaya katılma iradesini açıkça ortaya koyduğu anlaşılmakla, müştekinin, CMK'nın 260. maddesi gereğince katılan sıfatını alabilecek surette suçtan zarar gören sıfatıyla temyiz hakkının bulunduğu kabul edilip CMK'nın 237 ve 238. maddeleri gereğince davaya katılmasına karar verilerek yapılan incelemede:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, incelenen dosya kapsamına göre, katılanın sair temyiz itirazlarının reddine, ancak;
+1) Suçun mağduru ve zarar göreni olan müştekinin, kovuşturma evresinde dava dosyasındaki uzlaşma tutanağında bulunan son adresine veya Mernis adresine usulüne uygun olarak tebligat yapılarak, davadan haberdar edilmeden, ifadesi alınmadan ve bu husustaki delilleri sorulmadan, eksik inceleme ile hüküm kurulması,
+2) Sanık ile müştekinin ifadelerinin, olayın oluş şeklini farklı olarak belirtmeleri ve katılanın kaza sonrasında bilincini kaybederek hastaneye kaldırılması, sanığın katılanı sağ tarafta gördüğünü, korna ile ikaz ettiğini ve fren yaptığını belirtmesi, kaza yerinin meskun mahal ve vaktin gündüz, görüşün de açık olması karşısında, olay yerinde keşif yapılarak kusur durumunun belirlenmesi ve sonucuna göre sanığın hukuki durumunun tayin ve takdiri gerektiği gözetilmeden, trafik kazası tespit tutanağındaki kusur tespiti esas alınarak hüküm kurulması,
+Kanuna aykırı olup, katılanın temyiz itirazları bu nedenle yerinde görülmüş olduğundan 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca hükmün isteme aykırı olarak BOZULMASINA, 13.11.2015 tarihinde oybirliğiyle karar verildi.
