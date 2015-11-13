@@ -1,0 +1,15 @@
+{
+  "court": "Danıştay",
+  "chamber": "17. Daire",
+  "chamber_as_listed": "17. Daire",
+  "esas_no": "2015/4480",
+  "karar_no": "2015/4890",
+  "decision_date": "2015-11-13",
+  "source_system": "Danıştay Karar Arama",
+  "source_url": "https://karararama.danistay.gov.tr/getDokuman?id=1041752500",
+  "source_id": "1041752500",
+  "source_sha256": "a4e51999696441a31d80cd0122ab0e2d56814b637f799347c6a68ef3b46fae2e",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row danistay:1041752500)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published by the Danıştay (names replaced by \"...\")"
+}
