@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2015/10669 E. , 2015/16309 K.
+
+"İçtihat Metni"Görevi yaptırmamak için direnme ve silahlı terör örgütüne üye olma suçlarından sanık ...'ün yapılan yargılanması sırasında; Van 1. Ağır Ceza Mahkemesiyle Yüksekova Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Van 1. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Yüksekova Ağır Ceza Mahkemesinin 18/03/2015 gün ve 2015/26 E. 2015/139 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 16/11/2015 tarihinde oybirliğiyle karar verildi.
