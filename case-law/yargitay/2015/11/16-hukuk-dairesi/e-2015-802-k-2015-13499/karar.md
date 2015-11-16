@@ -1,0 +1,8 @@
+16. Hukuk Dairesi 2015/802 E. , 2015/13499 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+DAVA TÜRÜ : KADASTRO
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında ... Köyü çalışma alanında bulunan 103 ada 15 parsel sayılı 13.734,50 metrekare yüzölçümündeki taşınmaz ..., 103 ada 16 parsel sayılı 39.296,66 ve 104 ada 5 parsel sayılı 218,03 metrekare yüzölçümündeki taşınmazlar ... ve 103 ada 64 parsel sayılı 33.000,24 metrekare yüzölçümündeki taşınmaz ..., ... ve ... adlarına satın alma ve kazandırıcı zamanaşımı zilyetliği nedeniyle tespit edilmiştir. Davacı Hazine, belgesiz zilyetlik yolu ile edinilebilecek miktar aşıldığı ve zilyetlik koşulları gerçekleşmediği iddiasına dayanarak Hazine adına tescili istemiyle dava açmıştır. Davacı Hazine tarafından 103 ada 16, 64 ve 104 ada 5 parsele yönelik aynı nedene dayalı olarak açılan davalar da bu dosya ile birleştirilmiştir. Mahkemece yapılan yargılama sonunda davanın reddine, çekişmeli 103 ada 15, 16, 64 ve 104 ada 5 parsel sayılı taşınmazların tespit gibi tesciline karar verilmiş; hüküm, davacı Hazine vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, 16.11.2015 gününde oybirliği ile karar verildi.
