@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2015/9975 E. , 2015/16235 K.
+
+"İçtihat Metni"Tebliğname No : 5 - 2015/266426
+
+Suç işlemek amacıyla örgüt kurma, resmi belgede sahtecilik ve 5607 sayılı Yasaya muhalefet suçlarından sanık S.. G.. ve suç ortaklarının yapılan yargılanmaları sırasında; İstanbul 4. Ağır Ceza Mahkemesi, İstanbul 12. Asliye Ceza Mahkemesi ve İstanbul 57. Asliye Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamelerde olayın anlatılış biçimine göre, mahkemelerin dava dosyaları arasında olayları, suç tarihleri ve suçları yönünden şahsi, hukuki ve fiili irtibat bulunduğu anlaşılmakla, davaların birlikte yürütülmesinde yarar görüldüğünden, İstanbul 4. Ağır Ceza Mahkemesinin 2008/313 Esas, İstanbul 12. Asliye Ceza Mahkemesinin 2013/53 Esas ve İstanbul 57. Asliye Ceza Mahkemesinin 2013/60 Esas sayılı dava dosyalarının BİRLEŞTİRİLMESİNE, davanın İstanbul 4. Ağır Ceza Mahkemesi dosyası üzerinden yürütülmesine, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 16/11/2015 tarihinde oybirliğiyle karar verildi.
