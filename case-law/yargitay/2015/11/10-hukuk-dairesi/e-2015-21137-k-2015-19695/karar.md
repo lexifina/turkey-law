@@ -1,0 +1,4 @@
+10. Hukuk Dairesi 2015/21137 E. , 2015/19695 K.
+
+"İçtihat Metni" Davacı ... adına Av. ... ile davalı ... adına Av. ... arasındaki dava hakkında ... 3. İş Mahkemesi'nden verilen 01.07.2015 günlü ve 2013/626 E. 2015/841 K. sayılı hükmün, davalı kurum vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Davacının askerlik durumunun (sevk ve terhis tarihlerini, izinli ve raporlu olduğu süreleri ve kaçak olup olmadığına ilişkin bilgileri de içerecek şekilde), bağlı olduğu Askerlik Şubesi Başkanlığı'ndan araştırılarak bu konudaki belgelerin temininden sonra, dosyanın temyiz incelemesi için gönderilmek üzere dosyanın mahallîne GERİ ÇEVRİLMESİNE, davalı vekilinin temyiz itirazlarının bu noksanlık giderilip dosya geldikten sonra incelenmesine, 16.11.2015 gününde oybirliğiyle karar verildi.
