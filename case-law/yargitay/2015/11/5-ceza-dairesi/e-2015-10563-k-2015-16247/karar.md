@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2015/10563 E. , 2015/16247 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık suçundan sanık ...'nın yapılan yargılanması sırasında; İskenderun 1. Ağır Ceza Mahkemesiyle İskenderun 6. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine, CMK'nın 6. maddesi hükmüne ve İskenderun 6. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen İskenderun 1. Ağır Ceza Mahkemesinin 30/12/2014 gün ve 2014/197 E. 2014/354 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 16/11/2015 tarihinde oybirliğiyle karar verildi.
