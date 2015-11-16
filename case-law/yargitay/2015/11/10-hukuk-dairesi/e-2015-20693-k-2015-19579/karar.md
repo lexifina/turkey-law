@@ -1,0 +1,8 @@
+10. Hukuk Dairesi 2015/20693 E. , 2015/19579 K.
+
+"İçtihat Metni"
+
+N.. M.. adına Av. S.. G.. ile 1-B.... İnş. Tur. ve Tic. A.Ş. adına Av. A.. K.. 2-S.. B.. adına Av. A.. B.. arasındaki dava hakkında İstanbul 22. İş Mahkemesinden verilen 05.03.2015 günlü ve 2015/15-2015/202 sayılı hükmün, davalı Kurum avukatı tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Hükmi şahıslara tebligatı düzenleyen 7201 sayılı Yasanın 12. maddesinde açıklandığı gibi, tebligat selahiyetli mümessillere yapılır. Aynı Yasanın 13. maddesine göre de, bunlar mutad iş saatlerinde işyerinde bulunmadıkları veya o sırada evrakı bizzat alamayacak bir halde oldukları takdirde, tebligat, memur veya müstahdemlerinden birine yapılır.
+Gıyabi hükmün davalı şirkete tebliğe çıktığı ancak iade olduğu başka da bir tebligatın yapılmadığı anlaşılmaktadır.
+Davalı şirketin, Ticaret Sicil Memurluğundan, adresi ve yetkili mümessillerinin isimleri sorularak, davalı şirkete, Tebligat Kanununu 12, 13 ve gerektiğinde 35’inci maddesi hükümleri gözetilerek gıyabi hüküm yöntemince tebliğ edilerek, tescilli adres bulunamadığı takdirde ise, anılan Kanunun 28 ve devamı maddelerinde düzenlenen ilanen tebligat yoluyla tebliğ edilmesini müteakip, temyiz süresi geçtikten ve gerektiğinde (6100 sayılı Hukuk Muhakemeleri Kanunun Geçici 3. maddesinde yer alan 1086 sayılı Yasanın temyize ilişkin hükümlerin uygulanması gerektiğine ilişkin düzenleme gereğince) 1086 sayılı Hukuk Usulü Muhakemeleri Kanununun 432’inci maddesindeki prosedür işletildikten sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, temyiz itirazlarının bu noksanlıklar giderilip dosya geldikten sonra incelenmesine, 16.11.2015 gününde oybirliğiyle karar verildi.
