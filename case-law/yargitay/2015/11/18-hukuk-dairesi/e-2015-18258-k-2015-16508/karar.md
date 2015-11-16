@@ -1,0 +1,11 @@
+18. Hukuk Dairesi 2015/18258 E. , 2015/16508 K.
+
+"İçtihat Metni"
+MAHKEMESİ : Denizli 1. Asliye Hukuk Mahkemesi
+TARİHİ : 07/07/2015
+NUMARASI : 2015/9-2015/563
+
+Dava dilekçesinde, Kamulaştırma Yasasının 4650 Sayılı Yasayla değişik hükümleri uyarınca, Denizli İli .... Köyü 51 parsel sayılı taşınmazın kamulaştırma bedelinin tespiti ve idare adına tescili istenilmiştir. Mahkemece davanın kabulüne karar verilmiş, hüküm davacı vekili tarafından temyiz edilmiştir.
+Y A R G I T A Y K A R A R I
+Temyiz isteminin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+Mahkemece tespit edilen ve davalılar adına banka hesabına yatırtılan kamulaştırma bedelinin hükümle birlikte davalılara ödenmesine karar verildiğine göre; Kamulaştırma Kanunu'nun 27.maddesi gereği acele el koyma bedeli olarak yatırılan miktarın bozma öncesi ilk kararda hüküm altına alınan bedelden mahsup edilerek tespit edilen fark bedele dava tarihinden itibaren dört aylık sürenin bittiği tarihten ilk karar tarihine kadar, bozmadan sonra artan kamulaştırma bedeline de ikinci karar tarihine kadar faiz uygulanması gerekirken bozmadan sonra hüküm altına alınan bedelden Kamulaştırma Kanunu'nun 27.maddesi gereği acele el koyma bedelinin mahsup edilerek fark bedele 4. aydan ikinci karar tarihine kadar faiz yürütülmüş olması doğru değil ise de, bu hususun düzeltilmesi yeniden yargılama yapılmasını gerektirmediğinden, gerekçeli kararın hüküm fıkrasının; 3. bendinin hükümden çıkarılarak yerine "3-Bozmadan önce ilk karar ile hüküm altına alınan 6.499,61TL'den Kamulaştırma Kanunu'nun 27.maddesi gereği acele el koyma bedeli olarak tespit edilen 5.620,23 TL'nin mahsubu ile fark 879,38 TL'ye dava tarihinden sonra 4 aylık sürenin bitimi olan 05.11.2012 gününden itibaren ilk karar tarihi olan 03.11.2014 gününe kadar, bozmadan sonra hüküm altına alınan 8.448,95TL'den ilk karar ile hüküm altına alınan bedelin mahsubu ile fark 1949,34 TL'ye 05.11.2012 gününden son karar tarihi olan 07.07.2015 gününe kadar yasal faiz uygulanmasına” ibaresi eklenmek suretiyle 6100 sayılı HMK.ya 6217 sayılı Kanunla eklenen Geçici 3. madde gözetilerek HUMK.nun 438. maddesi uyarınca hükmün düzeltilmesine ve düzeltilmiş bu şekli ile ONANMASINA, temyiz peşin harcının istek halinde temyiz edene iadesine, 16.11.2015 gününde oybirliğiyle karar verildi.
