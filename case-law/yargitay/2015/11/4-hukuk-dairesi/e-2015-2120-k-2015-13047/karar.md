@@ -1,0 +1,26 @@
+4. Hukuk Dairesi 2015/2120 E. , 2015/13047 K.
+BASIN YOLUYLA KİŞİLİK HAKLARINA SALDIRI
+KİŞİLİK HAKLARINA SALDIRI BAKIMINDAN HABERİN BAŞLIĞI
+HABERİN SUNULMASINDA ÖZLE BİÇİM ARASINDA DENGE OLUŞTURULMASI
+
+TÜRK MEDENİ KANUNU (TMK) (4721) Madde 24
+
+TÜRK MEDENİ KANUNU (TMK) (4721) Madde 25
+
+BASIN KANUNU (5187) Madde 3
+
+BASIN KANUNU (5187) Madde 1
+
+"İçtihat Metni" Davacılar M.. Y.. ve diğeri vekili Avukat G.. S.. tarafından, davalı M.. Ç.. aleyhine 14/08/2012 gününde verilen dilekçe ile manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne dair verilen 16/10/2014 günlü kararın Yargıtay’ca incelenmesi davalı vekilleri tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dava, basın yoluyla kişilik haklarına saldırı nedeniyle uğranılan manevi zararın ödetilmesi istemine ilişkindir. Mahkemece istemin bir bölümü kabul edilmiş, karar davalı tarafından temyiz edilmiştir.
+Davacılar, davalının imtiyaz sahibi olduğu gazetenin 24/02/2012 tarihli nüshasının 3. sayfasında “...” başlığı ile haklarında yapılan haberin manşetten yayınlandığını, haber nedeniyle kişilik haklarının zarar gördüğünü belirterek davalının manevi tazminat ile sorumlu tutulmasını istemişlerdir.
+Davalı, davanın reddedilmesi gerektiğini savunmuştur.
+Mahkemece, dava konusu haberde davacılarla ilgili yazılı ve resimli olarak verilen bilgilerde düşünsel bağlılık bulunmadığı, haberin öz ve biçim yönünden hukuka aykırı olması nedeniyle davacıların kişilik haklarının ihlal edildiği, haber verme niteliğinin aşıldığı, Basın Kanunu ve diğer mevzuat ile etik kuralların ihlal edildiği gerekçesiyle istemin bir bölümü kabul edilmiştir.
+Basın özgürlüğü, Anayasa'nın 28. maddesi ile 5187 sayılı Basın Kanunu'nun 1. ve 3. maddelerinde düzenlenmiştir. Bu düzenlemelerde basının özgürce yayın yapmasının güvence altına alındığı görülmektedir. Basına sağlanan güvencenin amacı; toplumun sağlıklı, mutlu ve güvenlik içinde yaşayabilmesini gerçekleştirmektir. Bu durum da halkın dünyada ve özellikle içinde yaşadığı toplumda meydana gelen ve toplumu ilgilendiren konularda bilgi sahibi olması ile olanaklıdır. Basın, olayları izleme, araştırma, değerlendirme, yayma ve böylece kişileri bilgilendirme, öğretme, aydınlatma ve yönlendirmede yetkili ve aynı zamanda sorumludur. Basının bu nedenle ayrı bir konumu bulunmaktadır. Bunun içindir ki, bu tür davaların çözüme kavuşturulmasında ayrı ölçütlerin koşul olarak aranması, genel durumlardaki hukuka aykırılık teşkil eden eylemlerin değerlendirilmesinden farklı bir yöntemin izlenmesi gerekmektedir. Basın dışı bir olaydaki davranış biçiminin hukuka aykırılık oluşturduğunun kabul edildiği durumlarda, basın yoluyla yapılan bir yayındaki olay hukuka aykırılık oluşturmayabilir.
+Ne var ki basın özgürlüğü sınırsız olmayıp, yayınlarında Anayasa'nın Temel Hak ve Özgürlükler bölümü ile Türk Medeni Kanunu'nun 24 ve 25. maddesinde yer alan ve yine özel yasalarla güvence altına alınmış bulunan kişilik haklarına saldırıda bulunulmaması da yasal ve hukuki bir zorunluluktur.
+
+Basın özgürlüğü ile kişilik değerlerinin karşı karşıya geldiği durumlarda; hukuk düzeninin çatışan iki değeri aynı zamanda koruma altına alması düşünülemez. Bu iki değerden birinin diğerine üstün tutulması gerektiği, bunun sonucunda da, daha az üstün olan yararın daha çok üstün tutulması gereken yarar karşısında o olayda ve o an için korumasız kalmasının uygunluğu kabul edilecektir. Bunun için temel ölçüt kamu yararıdır. Gerek yazılı ve gerekse görsel basın bu işlevini yerine getirirken, özellikle yayının gerçek olmasını, kamu yararı bulunmasını, toplumsal ilginin varlığını, konunun güncelliğini gözetmeli, haberi verirken özle biçim arasındaki dengeyi de korumalıdır. Yine basın, objektif sınırlar içinde kalmak suretiyle yayın yapmalıdır. O anda ve görünürde var olup da sonradan gerçek olmadığı anlaşılan olayların yayınından da basın sorumlu tutulmamalıdır.
+Davalıya ait A.. G..24/02/2012 günlü sayısında “..” başlığı altında yayımlanan haberin özetle; isimlerinin baş harfleri kısaltılmak suretiyle yediemin otoparkçılığı yapan davacıların, hacizli araçlardan parça sökerek değerini düşürüp ihaleden kendilerinin satın alarak parçaları ekleyip yüksek fiyata sattıkları iddiası ile gözaltına alındıkları yönünde olduğu anlaşılmaktadır.
+Okuyucunun ilgisini artırmak amacıyla, habercilik tekniğine uygun olarak, özle biçim arasındaki denge korunarak kullanılan çarpıcı başlık kişilik haklarına saldırı oluşturmaz. Dava konusu haberde kullanılan başlık haberin içeriği ile birlikte bir bütün olarak değerlendirildiğinde; özle biçim arasındaki dengenin korunduğu, yargılamanın dayanağı olan belgelere dayanılarak yayımlanan haberin görünür gerçekliğe uygun olduğu, hukuka aykırılık unsurunun gerçekleşmediği ve davacının kişilik haklarına saldırı oluşturmadığı sonucuna varılmaktadır.
+Mahkemece açıklanan yönler gözetilerek, istemin tümden reddedilmesi gerekirken, yerinde olmayan yazılı gerekçeyle, davalının tazminat ile sorumlu tutulmuş olması usul ve yasaya uygun düşmediğinden kararın bozulması gerekmiştir.
+SONUÇ: Temyiz edilen kararın yukarıda gösterilen nedenlerle BOZULMASINA ve peşin alınan harcın istek halinde geri verilmesine 16/11/2015 gününde oybirliğiyle karar verildi.
