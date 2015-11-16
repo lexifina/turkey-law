@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2015/10568 E. , 2015/16239 K.
+
+"İçtihat Metni"Resmi belgede sahtecilik suçundan sanıklar ... ve ...'un yapılan yargılanmaları sırasında; Van 3. Ağır Ceza Mahkemesiyle Van 5. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine, CMK'nın 225/1. maddesi hükmüne ve Van 3. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Van 5. Asliye Ceza Mahkemesinin 18/03/2015 gün ve 2015/151 E. 2015/208 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 16/11/2015 tarihinde oybirliğiyle karar verildi.
