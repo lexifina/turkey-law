@@ -1,0 +1,11 @@
+5. Hukuk Dairesi 2015/11119 E. , 2015/20723 K.
+
+"İçtihat Metni"MAHKEMESİ : Karasu 1. Asliye Hukuk Mahkemesi
+TARİHİ : 04/07/2014
+NUMARASI : 2014/256-2014/605
+
+Taraflar arasındaki 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davacı idare adına tescili davasından dolayı yapılan yargılama sonunda: Davanın kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca incelenmesi taraf vekillerince verilen dilekçeler ile istenilmiş olmakla dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+
+- K A R A R -
+
+Bilirkişi raporunda değerlendirmeye esas alınan münavebe ürünleri buğday, beyaz lahana ve mısırın değerlendirme tarihi olan 2014 yılındaki dekara verim miktarları, hasat dönemi oluşan toptan kilogram satış fiyatları ile dekara giderlerinin İl ve İlçe Tarım Müdürlüklerinden, fındığın dekara satış fiyatının ise Toprak Mahsulleri Ofisinden ayrı ayrı sorularak alınacak cevaplarla birlikte gönderilmek üzere dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 16/11/2015 gününde oybirliğiyle karar verildi.
