@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2015/10581 E. , 2015/16249 K.
+
+"İçtihat Metni"Resmi belgede sahtecilik suçundan sanık ...'in yapılan yargılanması sırasında; Ortaca 2. Asliye Ceza Mahkemesiyle Mudanya 2. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Mudanya 2. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Ortaca 2. Asliye Ceza Mahkemesinin 29/04/2015 gün ve 2015/177 E. 2015/247 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 16/11/2015 tarihinde oybirliğiyle karar verildi.
