@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2015/10672 E. , 2015/16301 K.
+
+"İçtihat Metni"Basit yaralama ve hakaret suçlarından sanıklar ... ve ...'ın yapılan yargılanmaları sırasında; Bakırköy 44. Asliye Ceza Mahkemesiyle Bakırköy 30. Asliye Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+Aynı Ağır Ceza Mahkemesi yargı çevresinde bulunan Bakırköy 44. Asliye Ceza Mahkemesi ile Bakırköy 30. Asliye Ceza Mahkemesi arasında meydana gelen olumsuz birleştirme uyuşmazlığının çözüm yeri CMK'nın 10/1. maddesi uyarınca ortak yüksek görevli Ağır Ceza Mahkemesi olduğundan Dairemizin GÖREVSİZLİĞİNE, gereği yapılmak üzere dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 16/11/2015 tarihinde oybirliğiyle karar verildi.
