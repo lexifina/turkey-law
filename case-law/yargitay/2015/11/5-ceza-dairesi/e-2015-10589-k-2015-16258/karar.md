@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2015/10589 E. , 2015/16258 K.
+
+"İçtihat Metni"Tebliğname No : 5 - 2015/271789
+
+Kişisel verileri, hukuka aykırı olarak ele geçirmek veya yaymak ve nitelikli dolandırıcılık suçlarından sanıklar T.. K.. ve S.. S..'ın yapılan yargılanmaları sırasında; Edirne 2. Ağır Ceza Mahkemesiyle Keşan 1. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine göre, Keşan 1. Asliye Ceza Mahkemesince verilen görevsizlik kararının 5271 sayılı CMK'nın 5/2. maddesi uyarınca itiraza tabi olduğu, aynı Kanunun 264/1. maddesi uyarınca kabul edilebilir bir başvuruda kanun yolunun veya merciin belirlenmesindeki yanılmanın başvuranın haklarını ortadan kaldırmayacağı gözetildiğinde, sanık müdafiin temyiz isteğinin itiraz mahiyetinde olduğu kabul edilerek itiraz merciince usulünce incelenip bir karar verilmesi yerine dosyanın dairemize gönderildiği anlaşılmakla, bu aşamada henüz dairemizce çözümü gereken bir görev uyuşmazlığı bulunmadığından dosyanın, incelenmeksizin mahalline gönderilmesi için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 16/11/2015 tarihinde oybirliğiyle karar verildi.
