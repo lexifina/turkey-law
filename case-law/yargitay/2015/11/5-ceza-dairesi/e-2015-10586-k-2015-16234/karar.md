@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2015/10586 E. , 2015/16234 K.
+
+"İçtihat Metni"Tebliğname No : 5 - 2015/267176
+
+Uyuşturucu veya uyarıcı madde ticareti yapma veya sağlama suçundan sanık S.. Y..'in yapılan yargılanması sırasında; Bursa 1. Ağır Ceza Mahkemesiyle Bursa 3. Ağır Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine göre, her iki mahkemenin dava dosyaları arasında olayları, suç tarihleri ve suçları yönünden şahsi, hukuki ve fiili irtibat bulunduğu anlaşılmakla, davaların birlikte yürütülmesinde yarar görüldüğünden, Bursa 1. Ağır Ceza Mahkemesinin 2015/177 Esas sayılı dava dosyası ile Bursa 3. Ağır Ceza Mahkemesinin 2015/282 Esas sayılı dava dosyalarının BİRLEŞTİRİLMESİNE, Bursa 1. Ağır Ceza Mahkemesinin 01/06/2015 gün, 2015/177 Esas, 2015/179 Karar sayılı BİRLEŞTİRME KARARININ KALDIRILMASINA, davanın Bursa 1. Ağır Ceza Mahkemesi dosyası üzerinden yürütülmesine, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 16/11/2015 tarihinde oybirliğiyle karar verildi.
