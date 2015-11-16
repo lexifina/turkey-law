@@ -1,0 +1,8 @@
+11. Hukuk Dairesi 2015/12710 E. , 2015/12092 K.
+
+"İçtihat Metni"MAHKEMESİ :TİCARET MAHKEMESİ
+
+... Asliye Ticaret Mahkemesi’nce verilen 28.04.2015 tarih ve 2015/660-2015/660 sayılı kararın Yargıtayca incelenmesi ihtiyati haciz kararına itiraz eden vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+1-Talep, ilama dayalı işçilik alacaklarına dayalı olarak verilen ihtiyati haciz kararına itiraza ilişkindir. 5521 sayılı İş Mahkemeleri Kanunu'nun 1. maddesi hükmü uyarınca İş Kanunu'na göre işçi sayılan kimseler ile işveren veya işveren vekilleri arasında iş akdinden veya İş Kanunu'na dayalı her türlü hak iddialarından doğan hukuk uyuşmazlıklarının çözümünde iş mahkemesi görevlidir. Görev hususu, kamu düzenine ilişkin olup, mahkemece kendiliğinden dikkate alınmak zorundadır. Bu durumda, somut olayda mahkemece işçilik alacaklarına ilişkin ilama dayalı ihtiyati haciz isteminde görevli mahkemenin İş Mahkemesi olduğu gözönüne alınarak itirazın bu nedenle kabulüne karar verilmesi gerekirken yazılı şekilde işin esasına girilerek hüküm kurulması doğru görülmemiş, kararın bozulması gerekmiştir.
+2-Bozma sebep ve şekline göre, ihtiyati hacze itiraz eden vekilinin sair temyiz itirazlarının şimdilik incelenmesine gerek görülmemiştir.
+SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle kararın BOZULMASINA, (2) numaralı bentte açıklanan nedenlerle ihtiyati hacze itiraz eden vekilinin sair temyiz itirazlarının şimdilik incelenmesine gerek bulunmadığına, ödediği temyiz peşin harcın isteği halinde temyiz edene iadesine, 16.11.2015 tarihinde oybirliğiyle karar verildi.
