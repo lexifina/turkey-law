@@ -1,0 +1,15 @@
+19. Ceza Dairesi 2015/11129 E. , 2015/7163 K.
+
+"İçtihat Metni"Tebliğname No : 7 - 2013/14862
+MAHKEMESİ : Adana 3. Asliye Ceza Mahkemesi
+TARİHİ : 23/10/2012
+NUMARASI : 2012/110 (E) ve 2012/988 (K)
+SUÇ : 5846 Sayılı Kanuna Aykırılık
+Yerel Mahkemece verilen hüküm temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya incelendi, gereği görüşülüp düşünüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede, başkaca nedenler yerinde görülmemiştir.
+Ancak;
+1-Yargıtay Ceza Genel Kurulunun Dairemizin de benimsediği 08/04/2014 tarih 2013/7-591 Esas 2014/171 karar sayılı kararında açıklandığı üzere, bandrol yükümlülüğüne aykırılık suçlarında suçun mağdurunun doğrudan eser sahipleri olmayıp toplum olduğu cihetle, UYAP ortamında yapılan araştırmada benzer eylemler nedeniyle sanık hakkında, Adana 3.Asliye Ceza Mahkemesi'nin 14/02/2012 tarih, 2011/443 Esas, 2012/65 sayılı kararı ile verilip aynı gün incelemesi yapılan ve bozulmasına karar verilen Dairemizin 2015/. Esasında Adana 3.Asliye Ceza Mahkemesi'nin 14/02/2012 tarih, 2011/437 Esas, 2012/66 sayılı kararı ile verilip aynı gün incelemesi yapılan ve bozulmasına karar verilen Dairemizin 2015/. Esasında, Adana 3.Asliye Ceza Mahkemesi'nin 14/12/2012 tarih, 2012/113 Esas, 2012/1245 sayılı kararı ile verilip aynı gün incelemesi yapılan ve bozulmasına karar verilen Dairemizin 2015/. Esasında, Adana 3.Asliye Ceza Mahkemesi'nin 14/05/2013 tarih, 2012/1231 Esas, 2013/358 sayılı kararı ile verilip aynı gün incelemesi yapılan ve bozulmasına karar verilen Dairemizin 2015/. Esasında, Adana 3.Asliye Ceza Mahkemesi'nin 30/09/2011 tarih, 2011/85 Esas, 2011/722 sayılı kararı ile verilip aynı gün incelemesi yapılan ve bozulmasına karar verilen Dairemizin 2015/. Esasında, Adana 3.Asliye Ceza Mahkemesi'nin 05/12/2012 tarih, 2011/830 Esas, 2012/1209 sayılı kararı ile verilip aynı gün incelemesi yapılan ve bozulmasına karar verilen Dairemizin 2015/. Esasında kayıtlı olan dava dosyalarının da mevcut bulunduğunun anlaşılması karşısında,
+Anılan dosyalar getirtilip incelenerek birleştirilmesi, suç ve iddianame tarihleri dikkate alınıp hukuki kesintinin iddianamenin düzenlenmesiyle gerçekleşeceği gözetilmek suretiyle, sanığın bir suç işleme kararının icrası kapsamında, değişik zamanlarda aynı mağdura karşı aynı suçu birden fazla işleyip işlemediğinin ve hakkında TCK'nın 43/1. maddesinin uygulanması gerekip gerekmediğinin tartışılması zorunluluğu,
+2-06.01.2012 tarihli raporu tanzim eden S. R.'nun kimlik tespiti ve yemininin yaptırılmaması,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün 5320 sayılı Kanun'un 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nın 321. maddesi uyarınca tebliğnamedeki düşünceye uygun olarak BOZULMASINA, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın esas mahkemesine gönderilmesine, 16/11/2015 tarihinde oybirliğiyle karar verildi.
