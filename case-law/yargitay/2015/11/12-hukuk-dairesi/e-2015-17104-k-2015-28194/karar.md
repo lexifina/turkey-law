@@ -1,0 +1,12 @@
+12. Hukuk Dairesi 2015/17104 E. , 2015/28194 K.
+
+"İçtihat Metni"MAHKEMESİ : İstanbul Anadolu 1. İcra Hukuk Mahkemesi
+TARİHİ : 04/05/2015
+NUMARASI : 2015/509-2015/434
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki ipotek alacaklısı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+İİK'nun 153/1. maddesinde; "İpotekle temin edilmiş ve vadesi gelmiş bir alacağın borçlusu icra dairesine müracaatla alacaklısının gaip ve yerleşim yerinin meçhul bulunduğunu veya borcu almaktan ve ipoteği çözmekten imtina ettiğini beyan ederse, icra dairesi, on beş gün içinde daireye gelerek parayı almasını ve ipoteği çözmesini alacaklıya usulüne göre tebliğ eder. Alacaklı bu müddet içinde gelmediği veya gelip de kanunen makbul bir sebep beyan etmeksizin parayı almaktan ve ipoteği çözmekten imtina eylediği takdirde borçlu borcunu icra dairesine tamamıyla yatırırsa icra mahkemesi verilen paranın alacaklı namına hıfzına ve ipotek kaydının terkinine karar verir... " düzenlemesi yer almaktadır.
+Somut olayda; ipotek borçlusu M..G.. mirasçıları tarafından ipotek bedeli olarak 2,76 TL'nin (eski 2.756,850 TL) icra müdürlüğüne depo edildiği, ipotek alacaklısına çıkarılan muhtıranın usulünce tebliğ edilmesine rağmen bedelin alınmadığı ve ipoteğin da terkin edilmemiş olması sebebiyle Mahkemece ipoteğin terkini talebinin kabulüne karar verildiği görülmüştür.
+İpotek alacaklısı Ü.. B.. tarafından icra dosyasına yasal itiraz süresinden sonra sunulan dilekçeden ve ipotek borçlularının talep dilekçeleri ekinden de anlaşıldığı üzere, taraflar arasında düzenlenmiş bir ipotek sözleşmesi bulunmamaktadır. Kaldırılması talep edilen ipotek, Ümraniye Belediye Encümeninin 02/02/1990 Tarih, 153 no'lu Islah İmar Planı nedeniyle İmar Yasası gereğince kurulmuş olduğundan ipoteğin İİK'nun 153. maddesi gereğince kaldırılmasına yasal olanak bulunmamaktadır.
+Bu nedenle ipoteğin kaldırılması talebinin reddi gerekirken yazılı gerekçe ile kabulü isabetsizdir.
+SONUÇ : İpotek alacaklısının temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366. ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 16/11/2015 gününde oybirliğiyle karar verildi.
