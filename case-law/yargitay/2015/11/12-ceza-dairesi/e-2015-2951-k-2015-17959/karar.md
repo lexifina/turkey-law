@@ -1,0 +1,8 @@
+12. Ceza Dairesi 2015/2951 E. , 2015/17959 K.
+
+"İçtihat Metni"Mahkemesi : Asliye Ceza Mahkemesi
+Suç : Taksirle öldürme
+
+Taksirle öldürme suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+10/10/2009 günü saat 15:00 sıralarında sanık sürücü ...'in sevk ve idaresindeki araç ile, gündüz vakti, meskun mahalde, yağmurlu havada, iki yönlü, düz, asfalt, ıslak yolda seyir halinde iken, olay mahalline geldiğinde, direksiyon hakimiyetini kaybedip yoldan çıkarak devrilmesi sonucu, araçta yolcu olarak bulunan 1944 doğumlu . ..'in hayatını kaybettiği olayda, ölenin yaralı bir şekilde... Devlet Hastanesi'ne götürüldüğü, aynı gün içerisinde ... Eğitim Araştırma Hastanesi'ne sevk edildiği, bir gece hastanede kaldıktan sonra taburcu edildiği, 27/07/2011 tarihli.... İhtisas Kurulu raporunda, parapleji tarifleyen bir travma hastasının ayrıntılı incelenmeden, ertesi gün taburcu edilmesinin hata olduğu, ölüm nedenin ise boyun omuru ayrılması ve gelişen komplikasyonlar sonucu meydana gelmiş olduğunun belirtildiği, ölenin C 6- C 7 omurlarının ayrılması nedeniyle öldüğünün tespiti karşısında, zamanında müdahale ve ayrıntılı muayene sonucunda yine de ölümün meydana gelip gelmeyeceği hususunda ... İhtisas Kurulun'dan rapor alınmadan eksik inceleme ile sanık hakkında mahkumiyet kararı verilmesi,
+Kanuna aykırı olup, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün bu sebeple 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK’un 321. maddesi uyarınca isteme aykırı olarak BOZULMASINA, 16/11/2015 tarihinde oybirliğiyle karar verildi.
