@@ -1,0 +1,9 @@
+16. Hukuk Dairesi 2015/10555 E. , 2015/13513 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+DAVA TÜRÜ : KADASTRO
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca duruşmalı olarak incelenmesi istenilmekle; duruşma için belli edilen gün ve saatte temyiz eden ... vekili Avukat ... ile aleyhine temyiz istenilen ... vekili Avukat ... geldiler. Gelenlerin yüzlerine karşı duruşmaya başlandı. Tarafların sözlü açıklamaları dinlendikten sonra duruşmanın bittiği bildirildi. Süresi içinde inceleme raporu ve dosyadaki belgeler okundu. GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında ... Köyü çalışma alanında bulunan temyize konu 101 ada 677, 778, 784, 789, 881, 971, 1066, 1234, 1237, 1267, 1303, 1353, 1359 ve 136 ada 1 parsel sayılı sırasıyla 4.853.88, 1.330.37, 3.747.91, 2.232.16, 1.299.26, 4.862.55, 12.982.55, 13.544.10, 1.396.08, 1.852.14, 1.015.43, 38.899.56, 2.360.56 ve 923,15 metrekare yüzölçümündeki taşınmazlar irsen intikal, paylaşma ve kazandırıcı zamanaşımı zilyetliği nedeniyle davalı ... adına tespit edilmiştir. Davacı ... miras yoluyla gelen hakka dayanarak tereke adına dava açmıştır. Mahkemece yapılan yargılama sonunda temyize konu taşınmazlar yönünden davanın reddine, bu taşınmazların tespit gibi tapuya tesciline karar verilmiş; hüküm, davacı vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, Yargıtay duruşması için belirlenen 1.100.00 TL vekalet ücretinin davacıdan alınarak duruşmada kendisini vekil ile temsil ettiren davalı tarafa verilmesine,
+aşağıda yazılı bakiye temyiz karar harcının temyiz eden davacıdan alınmasına, 17.11.2015 gününde oybirliği ile karar verildi.
