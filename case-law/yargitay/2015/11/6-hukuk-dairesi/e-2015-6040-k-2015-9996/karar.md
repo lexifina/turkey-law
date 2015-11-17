@@ -1,0 +1,9 @@
+6. Hukuk Dairesi 2015/6040 E. , 2015/9996 K.
+
+"İçtihat Metni"MAHKEMESİ : İstanbul 24. İcra Hukuk Mahkemesi
+TARİHİ : 24/12/2013
+NUMARASI : 2012/246-2013/674
+
+İcra mahkemesince verilmiş bulunan yukarıda tarih ve numarası yazılı karar, Dairemizin 19.03.2015 gün ve 2014/12196 esas, 2015/2716 karar sayılı ilamı ile bozulmasına karar verilmesi üzerine bu defa davacı tarafından yasal süresinde maddi hatanın düzeltilmesi isteminde bulunulmuş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Davacı alacaklı tarafından kira parasının tahsiline yönelik tahliye istekli olarak yapılan icra takibine davalı borçlunun itiraz etmesi üzerine, davacı alacaklı icra mahkemesine başvurarak itirazın kaldırılması, takibin devamı, kiralananın tahliyesi ve icra inkar tazminatı isteminde bulunmuş, mahkemece davanın reddine karar verilmesi üzerine karar davacı alacaklı vekili tarafından temyiz edilmiştir.
+Düzeltilmesi istenen Dairenin 19.03.2015 tarih ve 2014/12196 esas, 2015/2716 karar sayılı ilamında davacı vekilinin temyiz itirazları haklı bulunarak yerel mahkeme kararının bozulmasına karar verilmiş ise de ilamın sonuç kısmında davacının temyiz itirazlarının kabulü yerine maddi hata sonucu "davalının temyiz itirazlarının kabulü..." şeklinde yazıldığı görülmektedir. İlamdaki bu maddi hatanın düzeltilmesi her hangi bir süreye bağlı bulunmadığından davacı tarafın maddi hata düzeltme isteminin kabulü ile Dairenin 19.03.2015 tarih ve 2014/12196 esas, 2015/2716 karar sayılı ilamının sonuç kısmındaki ; “davalının” kelimeleri ile başlayıp “temyiz itirazlarının kabulü” kelimeleri ile biten bölümünün kaldırılarak yerine “davacının temyiz itirazlarının kabulü....” ibaresinin konularak maddi hatanın bu şekilde DÜZELTİLMESİNE, istek halinde peşin alınan karar düzeltme harcının düzeltme isteyene iadesine, 17.11.2015 tarihinde oybirliğiyle karar verildi.
