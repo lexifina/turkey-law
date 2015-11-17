@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2015/10701 E. , 2015/16338 K.
+
+"İçtihat Metni"Tebliğname No : 5 - 2013/396976
+
+İhaleye fesat karıştırma suçundan sanık A.. E.. ve suç ortaklarının yapılan yargılanmaları sırasında; İstanbul Anadolu 7. Ağır Ceza Mahkemesiyle İstanbul Anadolu 1. Ağır Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine göre; her iki mahkemenin dava dosyaları arasında sanıkları ve suçları yönünden şahsi, hukuki ve fiili irtibat bulunmadığı anlaşılmakla, davaların birlikte yürütülmesinde yarar görülmediğinden, İstanbul Anadolu 7. Ağır Ceza Mahkemesinin 2009/131 E. sayılı dava dosyası ile İstanbul Anadolu 1. Ağır Ceza Mahkemesinin 2013/253 E. sayılı dava dosyalarının BİRLEŞTİRİLMESİNE YER OLMADIĞINA, davaların ayrı ayrı yürütülmesine, İstanbul Anadolu 7. Ağır Ceza Mahkemesinin 06/11/2013 gün ve 2009/131 E. 2013/222 K. sayılı birleştirme kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 17/11/2015 tarihinde oybirliğiyle karar verildi.
