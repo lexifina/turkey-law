@@ -1,0 +1,4 @@
+10. Hukuk Dairesi 2015/17867 E. , 2015/19845 K.
+
+"İçtihat Metni"... Başkanlığı adına Av. ... ile 1-... adına Av. ... 2-... Sigorta A.Ş. adına Av. ... 3-... aralarındaki dava hakkında ... İş Mahkemesi'nden verilen 28.05.2015 günlü ve 2015/138-2015/412 sayılı hükmün, davacı ve davalılardan ... avukatları tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Davalı ... şirketine yapılan tebligata ilişkin olarak PTT internet sorgu ekranı çıktısı dosya içine konulmuşsa da; tebligatın yöntemine uygun olup olmadığı belirlenemediğinden; gerekçeli kararın tebliğine ilişkin mazbata varsa dosya içine konulduktan sonra, mazbata bulunamıyorsa yeniden yöntemince tebliği ile temyiz süresinin geçirilmesi beklendikten sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, bu eksiklik giderilip dosya geldikten sonra temyiz itirazlarının incelenmesine, 17.11.2015 gününde oybirliğiyle karar verildi.
