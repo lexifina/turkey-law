@@ -1,0 +1,10 @@
+12. Hukuk Dairesi 2015/16777 E. , 2015/28473 K.
+
+"İçtihat Metni"MAHKEMESİ:İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki alacaklı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+Sair temyiz ititrazları yerinde değil ise de;Genel haciz yolu ile yapılan takipte, borçlu icra mahkemesine başvurusunda, usulsüz tebliğ şikayeti ile birlikte takip konusu borca, faize ve yetkiye itiraz etmiş, mahkemece borçluya çıkarılan ödeme emri tebligatının öğrenme tarihinin düzeltilmesine ve ... İcra Dairelerinin yetkisiz olduğuna dair yetkisizlik kararı verilmiştir. Hüküm davacı vekilince temyiz etdilmiştir.
+Alacaklı tarafından borçlu hakkında genel haciz yolu ile başlatılan ilamsız icra takibine karşı borçlunun icra mahkemesine yaptığı başvuruda tebligat usulsüzlüğü ile birlikte yetki itirazında bulunduğu anlaşılmaktadır. Mahkemece tebligatın ıusulsüz olduğunun kabulü doğru ise de; alacaklı tarafından seçilen takibin şekline göre uygulanması gereken İİK.'nun 62. maddesi hükmüne göre; her türlü itirazın, ödeme emrinin tebliği tarihinden itibaren yedi gün içinde icra dairesine yapılması zorunludur.
+Bu durumda, borçlunun itirazlarını, icra dairesi yerine icra mahkemesine bildirmesi fuzuli olduğu gibi bir hukuki sonuç da doğurmaz.
+Hal böyle olunca, mahkemece, takibin şekli bakımından icra mahkemesine yapılan itirazın geçersiz olduğu göz önünde bulundurularak borçlunun isteminin reddine karar verilmesi gerekirken, işin esasının incelenerek yetki itirazının kabulü yönünde hüküm tesisi isabetsizdir.
+SONUÇ : Alacaklının temyiz itirazlarının kısmen kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 17.11.2015 gününde oybirliğiyle karar verildi.
