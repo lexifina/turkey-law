@@ -1,0 +1,14 @@
+23. Ceza Dairesi 2015/14016 E. , 2015/6715 K.
+
+"İçtihat Metni"
+Tebliğname No : 15 - 2012/226267
+MAHKEMESİ : Ferizli Asliye Ceza Mahkemesi
+TARİHİ : 20/06/2012
+NUMARASI : 2009/114 (E) ve 2012/157 (K)
+SUÇ : Dikili ağaç, fidan veya bağ çubuğuna zarar verme
+SUÇ TARİHİ : 16/07/2009
+
+Dosya incelenerek gereği düşünüldü:
+Sanık D.. A.. olay tarihinde daha önce aralarında husumet bulunan ve dayısı olan katılan R.. E..'ya ait bahçesinde yer alan iki adet fındık ağacının dallarını kestiği anlaşıldığından Dikili ağaç, fidan veya bağ çubuğuna zarar verme suçunun oluştuğuna yönelik kabulde bir isabetsizlik görülmemiştir.
+TCK'nın 51/1-a maddesi gereğince, daha önce kasıtlı suçtan dolayı 3 aydan fazla hapis cezasına mahkum edilmiş olan sanık hakkında, erteleme hükümlerinin uygulanamayacağının gözetilmemiş, yine bu sabıka dolasıyla TCK'nın 58. maddesi uygulanmaması ve TCK'nın 51/2. maddesine göre, cezanın ertelenmesi, mağdurun veya kamunun uğradığı zararın aynen iade, suçtan önceki hâle getirme veya tazmin suretiyle tamamen giderilmesi koşuluna bağlı tutulabileceği, koşul gerçekleşinceye kadar cezanın infaz kurumunda çektirilmesine devam edileceği, koşulun yerine getirilmesi hâlinde, hâkim kararıyla hükümlü infaz kurumundan derhâl salıverileceği hükmüne yer verildiği, malvarlığına yönelik bazı suçlarda etkin pişmanlığı düzenleyen aynı Kanun'un 168. maddesinde, failin, azmettirenin veya yardım edenin etkin pişmanlık göstererek mağdurun uğradığı zararı aynen geri verme ya da tazmin suretiyle tamamen gidermesi halinde mağdurun rızası aranmaksızın, kısmî geri verme veya tazmin halinde ise mağdurun rıza göstermesi koşuluyla ve etkin pişmanlığın gerçekleştiği yargılama aşaması dikkate alınarak ceza indirimi öngörüldüğü, öte yandan aynen geri verme veya tazmin tedbiri aynı Kanun'un 51. maddesinde bir koşul olarak gösterilmiş ise de, yasal bir indirim nedeninin, bundan yararlanmama iradesini ortaya koyan failin cezasını etkisiz kılacak biçimde aynen tazmin tedbir şartına bağlı tutulması imkanının bulunmadığı, böyle bir uygulamanın, mağdurun zararını soruşturma veya kovuşturma aşamalarında gidermeyen faillere yeni bir olanak tanırken, soruşturma veya kovuşturma aşamalarında zararı ödeyen sanık veya sanıklar aleyhine ve adalete aykırı bir sonuç doğuracağı, maddenin düzenleniş amacının da bu şekilde yorumlanamayacağı gözetilmeyerek etkin pişmanlık hükümlerinden yararlanmayan sanık hakkında ertelemenin, katılanın uğradığı zararın giderilmesi şartına tabi tutulması karşı temyiz olmadığından bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA, 17/11/2015 tarihinde oybirliği ile karar verildi.
