@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2015/10702 E. , 2015/16337 K.
+
+"İçtihat Metni"Tebliğname No : 5 - 2015/297066
+
+Uyuşturucu veya uyarıcı madde ticareti yapma veya sağlama suçundan sanık N.. K.. ve suç ortaklarının yapılan yargılanmaları sırasında; Kocaeli 3. Ağır Ceza Mahkemesiyle İstanbul 16. Ağır Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine göre; her iki mahkemenin dava dosyaları arasında sanıkları ve suçları yönünden şahsi, hukuki ve fiili irtibat bulunmadığı anlaşılmakla, davaların birlikte yürütülmesinde yarar görülmediğinden, Kocaeli 3. Ağır Ceza Mahkemesinin 2014/202 E. sayılı dava dosyası ile İstanbul 16. Ağır Ceza Mahkemesinin 2014/130 E. sayılı dava dosyalarının BİRLEŞTİRİLMESİNE YER OLMADIĞINA, davaların ayrı ayrı yürütülmesine, Kocaeli 3. Ağır Ceza Mahkemesinin 14/07/2015 gün ve 2014/202 E. 2015/374 K. sayılı birleştirme kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 17/11/2015 tarihinde oybirliğiyle karar verildi.
