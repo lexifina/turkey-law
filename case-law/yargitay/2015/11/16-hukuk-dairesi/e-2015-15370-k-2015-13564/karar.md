@@ -1,0 +1,9 @@
+16. Hukuk Dairesi 2015/15370 E. , 2015/13564 K.
+
+"İçtihat Metni"MAHKEMESİ : BEYKOZ 2. ASLİYE HUKUK MAHKEMESİ
+TARİHİ : 04/05/2015
+NUMARASI : 2014/166-2015/86
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kullanım kadastrosu sırasında G. Mahallesi çalışma alanında bulunan 1830 ada 5 parsel sayılı 99,91 metrekare yüzölçümündeki taşınmaz, kadastro tutanağının beyanlar hanesine, 6831 sayılı Yasa'nın 2/B maddesi uyarınca orman sınırları dışına çıkarıldığı şerhi yazılarak bahçe vasfıyla, 1830 ada 6 parsel sayılı 157,12 metrekare yüzölçümündeki taşınmaz ise, kadastro tutanağının beyanlar hanesine, 6831 sayılı Yasa'nın 2/B maddesi uyarınca orman sınırları dışına çıkarıldığı ve bahçe üzerindeki 2 katlı kargir evin 25 yıldan beri S.. K..'nın fiili kullanımında bulunduğu şerhi yazılarak bahçe vasfıyla Hazine adına tespit ve tescil edilmiş, daha sonra 6292 sayılı Yasa gereğince satış nedeniyle 1830 ada 5 parsel sayılı taşınmaz B.. B.. adına, 1830 ada 6 parsel sayılı taşınmazın ise S.. K.. adına tescil edilmiştir. Davacı A.. U.., 1830 ada 5 parsel sayılı taşınmazın tamamı ile 1830 ada 6 parsel sayılı taşınmazın bir bölümünün kendi fiili kullanımında bulunduğu iddiasına dayanarak dava açmıştır. Yargılama sırasında B.. B.. davaya dahil edilmiştir. Mahkemece yapılan yargılama sonunda davanın reddine karar verilmiş; hüküm, davacı A.. U.. vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, temyiz karar harcı peşin yatırıldığından harç alınmasına yer olmadığına, 17.11.2015 gününde oybirliği ile karar verildi.
