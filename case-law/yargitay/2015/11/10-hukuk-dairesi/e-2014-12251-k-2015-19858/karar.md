@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2014/12251 E. , 2015/19858 K.
+
+"İçtihat Metni"... adına Av. ... ile 1-... Başkanlığı adına Av. ... 2-... Teks. San. ve Tic. Ltd. Şti. arasındaki dava hakkında ... 2. İş Mahkemesinden verilen 19.12.2013 günlü ve 2004/2259-2013/628 sayılı hükmün, davalılardan Kurum avukatı tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+
+7201 sayılı Kanunun 11’inci maddesi uyarınca vekil vasıtasıyla takip edilen işlerde tebligat vekile yapılır. Anılan madde gereğince gıyabi hükmün davalılardan ... Teks. San. ve Tic. Ltd. Şti. vekili yerine asile tebliği usulsüz olduğundan; gıyabi hükmün davalı ... Teks. San. ve Tic. Ltd. Şti. vekiline yöntemince tebliğ edilerek, temyiz süresi geçtikten ve gerektiğinde 6100 sayılı Hukuk Muhakemeleri Kanununun geçici 3. maddesindeki düzenleme de gözetilerek, Hukuk Usulü Muhakemeleri Kanununun 432. maddesindeki prosedür işletildikten sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, temyiz itirazlarının bu noksanlık giderilip dosya geldikten sonra incelenmesine, 17.11.2015 gününde oybirliğiyle karar verildi.
