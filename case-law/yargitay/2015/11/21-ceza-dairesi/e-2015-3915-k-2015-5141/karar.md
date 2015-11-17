@@ -1,0 +1,10 @@
+21. Ceza Dairesi 2015/3915 E. , 2015/5141 K.
+
+"İçtihat Metni"Tebliğname No : 11 - 2012/51787
+MAHKEMESİ : Konya 9. Asliye Ceza Mahkemesi
+TARİHİ : 03/11/2011
+NUMARASI : 2010/222 (E) ve 2011/748 (K)
+SUÇ : Resmi belgede sahtecilik
+
+Sanığın, katılana ait işyerinden, soruşturması ......... Cumhuriyet Savcılığı tarafından yürütülen arkadaşı ..........ile birlikte çaldığı, suça konu çeki doldurarak kullandığı, çekin üç kez el değiştirdikten sonra ............ı şubesine ibraz edildiği, bu suretle resmi belgede sahtecilik suçunu işlediği iddiasıyla açılan davada; sanığın aşamalarda hırsızlık suçunu işlediğini ikrar etmesi ancak suça konu çeki aldığına ve doldurduğuna dair iddiayı reddetmesi karşısında; gerçeğin kuşkuya yer vermeyecek şekilde belirlenmesi bakımından, sanığın arkadaşı .......... ile gerçekleştirdiği ve ............Cumhuriyet Savcılığı tarafından soruşturmasının yürütüldüğü iddia olunan hırsızlık suçunun akıbetinin araştırılarak açılmış olan kamu davası/davaları var ise bu davalara ilişkin dosyaların celp edilip, incelenerek özetlerinin duruşma tutanağına geçirilmesi, suça konu çek üzerinde isimleri yer alan kişilerin gerçekte var olup olmadığı araştırılarak, ifadelerine başvurulması, haklarında suça konu çek yönünden açılmış olan kamu davası/davaları var ise bu davalara ilişkin dosyaların celp edilip, incelenerek özetlerinin duruşma tutanağına geçirilmesi, sanığın ve çekte ismi bulunan ve gerçek kişi oldukları tespit edilecek kişilerin imza ve yazı örnekleri alınarak, suça konu çek üzerindeki yazı ve imzaların aidiyeti ile ilgili bilirkişi incelemesi yaptırılması, sonucuna göre hukuki durumunun değerlendirilmesi gerektiği gözetilmeden eksik incelemeyle yazılı şekilde hüküm kurulması
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca istem gibi BOZULMASINA, 17.11.2015 gününde oybirliği ile karar verildi
