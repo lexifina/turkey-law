@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2015/10691 E. , 2015/16319 K.
+
+"İçtihat Metni"Kasten yaralama, tehdit ve korku, kaygı veya panik oluşturabilecek tarzda silahla ateş etme suçlarından sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; Manavgat 2. Ağır Ceza Mahkemesiyle Manavgat 1. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Manavgat 1. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Manavgat 2. Ağır Ceza Mahkemesinin 14/07/2015 gün ve 2015/190 E. 2015/175 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 17/11/2015 tarihinde oybirliğiyle karar verildi.
