@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2015/10712 E. , 2015/16335 K.
+
+"İçtihat Metni"Hakaret ve tehdit suçlarından sanık ...'ın yapılan yargılanması sırasında; İzmir 7. Ağır Ceza Mahkemesiyle İzmir 25. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve İzmir 7. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen İzmir 25. Asliye Ceza Mahkemesinin 18/11/2014 gün ve 2014/393 E. 2014/189 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 17/11/2015 tarihinde oybirliğiyle karar verildi.
