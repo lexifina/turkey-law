@@ -1,0 +1,14 @@
+11. Hukuk Dairesi 2014/17144 E. , 2015/12143 K.
+
+"İçtihat Metni"
+MAHKEMESİ : GAZİOSMANPAŞA 3. ASLİYE HUKUK MAHKEMESİ
+TARİHİ : 10/07/2014
+NUMARASI : 2014/1-2014/270
+
+Taraflar arasında görülen davada Gaziosmanpaşa 3. Asliye Hukuk Mahkemesi’nce bozmaya uyularak verilen 10/07/2014 tarih ve 2014/1-2014/270 sayılı kararın duruşmalı olarak incelenmesi davacı vekili tarafından istenmiş olup, duruşma için belirlenen 17/11/2015 günü hazır bulunan davacı vekili Av. S.K., davalı M.. A.. vekili Av. F.. T.. ile davalı S.. A.. vekili Av. B.. P.. dinlenildikten sonra duruşmalı işlerin yoğunluğu ve süre darlığından ötürü işin incelenerek karara bağlanması ileriye bırakıldı. Tetkik Hakimi tarafından düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, müvekkilinin dava dışı ....İplik San. A.Ş’nin hissedarı olduğunu, hissedarlardan R. A.’nın mirasçısı bulunduğunu, anılan hissedarın 12.11.2003 tarihinde öldüğünü, öncesinde akli melekelerini yitirdiğini, bu dönemde hisselerinin bazılarını devir ettiğinin ortaya çıktığını, davalılara da devir yaptığını, bunun müvekkilini yönetimden uzaklaştırmak amacıyla gerçekleştirildiğini, devirlerin hukuki temellerinin olmadığını ileri sürerek ve ıslah isteminde bulunarak, R. A.’nın akli melekelerinin bozulduğu dönemlerde hisse devir işlemlerinin hangi tarihlerde ve kimler arasında yapıldığının tespitine ve bu devirlerin iptaline karar verilmesini talep ve dava etmiştir.
+Davalılar vekilleri davanın reddini istemiştir.
+Mahkemece, Dairemizin bozma ilamına uyularak, tüm dosya kapsamına göre, T. İ. Anonim Şirketi'nin hisse senetlerinin hamiline yazılı olduğu, ayrıca dosyaya gelen hisse devir sözleşmesinde hisse senetlerinin devralan M.. A..'ya teslim edildiğinin belirtildiği, geçerli bir biçimde pay sahipliğinin kazanılması için söz konusu hisse senetlerinin zilyetliğinin devralınmış olması gerektiğinden bu nedenle de dava konusu hisse devir isteminin iptalini gerektirir bir husus bulunmadığı gerekçesiyle davacı vekilinin davalı S.. A.. yönünden ıslah edilmiş davasının husumet yönünden reddine , davacı vekilinin davalı M.. A.. hakkındaki ıslah edilmiş davasının reddine karar verilmiştir.
+Kararı, davacı vekili temyiz etmiştir.
+Dosyadaki yazılara, mahkemece uyulan bozma kararı gereğince hüküm verilmiş olmasına, delillerin takdirinde bir isabetsizlik bulunmamasına ve çıplak payın alacağın temliki hükümleri uyarınca devredilebilecek olmasına göre, davacı vekilinin bütün temyiz itirazları yerinde değildir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacı vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, takdir olunan 1.100,00 TL duruşma vekalet ücretinin davacıdan alınarak davalılara verilmesine, aşağıda yazılı bakiye 2,50 TL temyiz ilam harcının temyiz edenden alınmasına, 17/11/2015 tarihinde oybirliğiyle karar verildi.
