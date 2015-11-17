@@ -1,0 +1,5 @@
+17. Hukuk Dairesi 2015/3488 E. , 2015/12256 K.
+
+"İçtihat Metni"Davacı ... ile davalılar ... ve ...t İth.İhr.Tic. Ve San.Ltd.Şti. arasındaki dava hakkında ... Asliye Hukuk Mahkemesi’nden verilen 16/04/2014 gün ve 2012/509-2014/384 Esas-Karar sayılı kararı ile kabulüne dair verilen hükmün, Dairemizin 13.10.2014 gün ve 2014/15716 – 2014/13211 Esas-Karar sayılı kararı ile onanmasına karar verilmişti. Süresi içerisinde davalılar vekili tarafından kararın düzeltilmesi istenilmiş olmakla, dosya incelendi,gereği düşünüldü;
+- K A R A R -
+Dosya içeriğine, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre 6100 sayılı HMK.nun geçici 3.maddesi 2.fıkrası delaletiyle 1086 sayılı HUMK.nun 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteğinin REDDİNE, aynı Yasanın 442. maddesi uyarınca 251,00 TL para cezasının davalılardan alınarak Hazineye gelir kaydettirilmesine ve aşağıda dökümü yazılı 57,60 TL peşin harcın karar düzeltme harcına mahsubuna 17/11/2015 tarihinde oybirliğiyle karar verildi.
