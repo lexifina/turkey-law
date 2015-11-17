@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2015/10708 E. , 2015/16333 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık ve sahtecilik suçlarından sanık ...'ın yapılan yargılanması sırasında; Akhisar 3. Asliye Ceza Mahkemesiyle Akhisar Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Akhisar 3. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Akhisar Ağır Ceza Mahkemesinin 09/04/2015 gün ve 2015/125 E. 2015/120 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 17/11/2015 tarihinde oybirliğiyle karar verildi.
