@@ -1,0 +1,13 @@
+2. Ceza Dairesi 2015/16553 E. , 2015/21094 K.
+
+"İçtihat Metni"Tebliğname No : 2 - 2015/272582
+MAHKEMESİ : Bursa 11. Asliye Ceza Mahkemesi
+TARİHİ : 20/06/2013
+NUMARASI : 2012/188 (E) ve 2013/371 (K)
+SANIK : A.. F..
+TEBLİĞNAMEDEKİ DÜŞÜNCE : Bozma
+
+Dosya incelenerek gereği düşünüldü;
+Dosya içeriğine göre diğer temyiz itirazları yerinde görülmemiştir.Ançak;
+6352 sayılı Yasa'nın geçici 2. maddesinin 1. ve 2. fıkra hükümleri birlikte değerlendirildiğinde, kurum zararının giderilmesi halinde öncelikle ceza verilmesine yer olmadığına karar verilmesi gerekeceğinden, kurum zararı normal tarifeye göre vergi ve cezalar hariç olarak bilirkişiye hesaplattırılıp, bilirkişi tarafından belirlenen zararı gidermesi halinde, 6352 sayılı Yasa'nın geçici 2/2. maddesi gereğince ceza verilmesine yer olmadığına karar verileceğine dair sanığa bildirimde bulunulması, ödeme için makul bir süre verilip, sonucuna göre hukuki durumunun takdir ve tayini gerekirken eksik kovuşturma ile hüküm kurulması,
+Bozmayı gerektirmiş, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün açıklanan nedenle BOZULMASINA, 18.11.2015 tarihinde oybirliğiyle karar verildi.
