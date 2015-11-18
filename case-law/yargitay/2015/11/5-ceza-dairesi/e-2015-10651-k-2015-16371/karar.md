@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2015/10651 E. , 2015/16371 K.
+
+"İçtihat Metni"2313 sayılı Yasaya aykırılık suçundan sanıklar ... ve ...'in yapılan yargılanmaları sırasında; Selçuk Asliye Ceza Mahkemesiyle İzmir 11. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Selçuk Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen İzmir 11. Ağır Ceza Mahkemesinin 10/07/2015 gün ve 2015/279 E. 2015/197 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 18/11/2015 tarihinde oybirliğiyle karar verildi.
