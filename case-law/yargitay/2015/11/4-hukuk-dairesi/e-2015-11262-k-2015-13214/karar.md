@@ -1,0 +1,9 @@
+4. Hukuk Dairesi 2015/11262 E. , 2015/13214 K.
+
+"İçtihat Metni"MAHKEMESİ : Antalya 4. Asliye Hukuk Mahkemesi
+TARİHİ : 13/03/2015
+NUMARASI : 2015/12-2015/49
+
+Yargılamanın yenilenmesini isteyen davalı Ö.. A.. vekili Avukat E. Y. tarafından, davacı Maliye Bakanlığı aleyhine 09/01/2015 gününde verilen dilekçe ile Antalya 4. Asliye Hukuk Mahkemesinin 2012/639 esas, 2013/708 karar sayılı rücuen tazminat davasının yargılamasının yenilenmesi istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın reddine dair verilen 13/03/2015 günlü kararın Yargıtay’ca incelenmesi davalı M.. K.. vekili tarafından istenilmekle dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dava dosyasının incelenmesinde; davacı Maliye Bakanlığı tarafından davalılar H.. Ç.., Ö.. A.., M.. A.., M.. K.. ve M.. K.. aleyhine açılan rücuen tazminat davasının yargılaması sonunda davalılar M.. K.. ve M.. A.. yönünden davanın reddine, diğer davalılar yönünden kısmen kabulüne dair Antalya 4. Asliye Hukuk Mahkemesinin 06/12/2013 gün ve 2012/639 esas, 2013/708 karar sayılı kararının onanarak 12/11/2014 tarihinde kesinleştiği, davalılardan Ö.. A.. tarafından 09/01/2015 tarihli dava dilekçesi ile kesinleşen rücuen tazminat davası ile ilgili yargılamanın iadesi talebinde bulunulduğu, Antalya 4. Asliye Hukuk Mahkemesinin 13/03/2015 gün ve 2015/12 esas 2015/49 karar sayılı kararı ile yargılamanın iadesi talebinin reddine karar verildiği anlaşılmıştır. Kararı temyiz eden davalı M.. K.. tarafından yargılamanın iadesi talebinde bulunulmadığı gibi, mahkemece aleyhine verilen bir hüküm de bulunmadığından yargılamanın iadesi ile ilgili verilen kararı temyiz hakkı bulunmamaktadır.
+SONUÇ: Bu nedenle temyiz dilekçesinin REDDİNE ve temyiz eden davalıdan peşin alınan harcın istek halinde geri verilmesine 18/11/2015 gününde oybirliğiyle karar verildi.
