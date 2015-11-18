@@ -1,0 +1,12 @@
+19. Ceza Dairesi 2015/14614 E. , 2015/7355 K.
+
+"İçtihat Metni"Tebliğname No : 11 - 2011/329088
+MAHKEMESİ : Kocaeli 5. Asliye Ceza Mahkemesi
+TARİHİ : 21/06/2011
+NUMARASI : 2010/488 (E) ve 2011/279 (K)
+SUÇ : 213 Sayılı Kanuna Aykırılık
+Yerel Mahkemece verilen hüküm temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya incelendi, gereği görüşülüp düşünüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede,
+213 sayılı Kanun'da 01.01.1999 tarihinde yürürlüğe giren 4369 sayılı Kanun ile yapılan değişiklikle 359. maddedeki suçlar yönünden genel olarak vergi ziyaı (kaybı) suçun unsuru olmaktan çıkarılmış, defter ve belgeleri ibraz etmemek suçunun, varlığı noter tasdik kayıtları veya sair suretlerle sabit ve saklama mecburiyeti bulunan defter ve belgelerin vergi incelemesine yetkili olan kimselere ibraz edilmemesi ile oluşacağı, 213 sayılı Kanun'un 253. maddesi uyarınca defter ve belgelerin ait olduğu yılı takip eden takvim yılından başlamak üzere 5 yıl saklama ve tekrar istendiğinde ibraz edilme zorunluluğunun bulunduğu, bunları saklama sorumluluğunun ise mükellef sanığa ait olduğu, somut olayda da; varlığı noter tasdik kayıtları ile sabit olan defterlerin dosya içinde bulunan 09.05.2009 gün ve VDENY-2009-2196/121 sayılı yazı ile istenildiği ve bu yazının da yine dosya içinde bulunan ve sayı ile tarihini de belirtir şekildeki yazının alındığını belirten tebligatın sanığın kendisine 12.05.2009 tarihinde tebliğ edildiği ve sanığın alındıyı imzaladığı halde, geçerli bir mazeret ileri sürmeksizin defter ve belgeleri yasal süresinde ibraz etmediğinin anlaşılması karşısında; gelen davetiyeye icabet edemediği, daha sonra ibraz ettiği şeklinde savunmanın, 213 sayılı VUK’nın 13. maddesinde belirtilen mücbir sebeplere veya kastı kaldıran diğer nedenlerden birine dayanmaması nedeniyle saklama ve ibraz etme zorunluluğunu ortadan kaldırmayacağı cihetle; atılı suçun unsurları itibariyle oluştuğu gözetilerek mahkûmiyeti yerine yazılı şekilde hatalı gerekçe ile beraatine karar verilmesi,
+Kanuna aykırı ve katılan vekilinin temyiz nedenleri ile tebliğnamedeki düşünce yerinde görüldüğünden, hükmün BOZULMASINA, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın esas/hüküm mahkemesine gönderilmesine, 18.11.2015 tarihinde oybirliğiyle karar verildi.
