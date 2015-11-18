@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2015/10593 E. , 2015/16441 K.
+
+"İçtihat Metni"Vergi Usul Kanununa muhalefet suçundan sanıklar ... ve...'nın yapılan yargılanmaları sırasında; Gaziosmanpaşa 7. Asliye Ceza Mahkemesiyle Bakırköy 53. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Gaziosmanpaşa 7. Asliye Ceza Mahkemesi kararındaki gerekçeye göre yerinde görülmeyen Bakırköy 53. Asliye Ceza Mahkemesinin 12/03/2015 gün ve 2015/136 E. 2015/188 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 18/11/2015 tarihinde oybirliğiyle karar verildi.
