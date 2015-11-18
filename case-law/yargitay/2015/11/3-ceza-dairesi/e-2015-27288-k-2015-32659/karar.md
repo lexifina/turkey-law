@@ -1,0 +1,9 @@
+3. Ceza Dairesi 2015/27288 E. , 2015/32659 K.
+
+"İçtihat Metni"Tebliğname No : 3 - 2015/167057
+MAHKEMESİ : Nizip 3. Asliye Ceza Mahkemesi
+TARİHİ : 22/01/2015
+NUMARASI : 2014/394 (E) ve 2015/64 (K)
+
+Gereği görüşülüp düşünüldü;
+O yer Cumhuriyet savcısının hükmün tefhiminden itibaren CMUK'un 310/3. maddesinde öngörülen bir aylık yasal süre içinde temyiz etmesinin gerekmesine rağmen, mahkemenin 22.01.2015 tarihinde tefhim olunan kararını 08.03.2015 tarihinde temyiz etmesine göre, o yer Cumhuriyet savcısının süreden sonraki temyiz isteminin 5320 sayılı Kanunun 8. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'un 317. maddesi uyarınca REDDİNE, 18.11.2015 gününde oybirliğiyle karar verildi.
