@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2015/10599 E. , 2015/16433 K.
+
+"İçtihat Metni"Resmi belgede sahtecilik ve 4708 sayılı Kanuna muhalefet suçlarından sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; Bandırma 1. Asliye Ceza Mahkemesiyle Bandırma Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+Bandırma Ağır Ceza Mahkemesinin itiraz üzerine verdiği 10/07/2015 gün ve 2015/552 Değişik İş sayılı kararın zımni görevsizlik kararı niteliğinde olduğu gözetilerek yapılan incelemede;
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Bandırma 1. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Bandırma Ağır Ceza Mahkemesinin 10/07/2015 gün ve 2015/552 Değişik İş sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 18/11/2015 tarihinde oybirliğiyle karar verildi.
