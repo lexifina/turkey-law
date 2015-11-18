@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2015/9979 E. , 2015/16364 K.
+
+"İçtihat Metni"Tebliğname No : 5 - 2015/286620
+
+Resmi belgede sahtecilik suçundan sanık İ.. İ.. ve suç ortaklarının yapılan yargılanmaları sırasında; İzmir 5. Ağır Ceza Mahkemesiyle İzmir 7. Ağır Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamelerde olayın anlatılış biçimine göre, her iki mahkemenin dava dosyaları arasında suçları yönünden hukuki ve fiili irtibat bulunduğu anlaşılmakla, davaların birlikte yürütülmesinde yarar görüldüğünden, İzmir 5. Ağır Ceza Mahkemesinin 2013/293 Esas sayılı dava dosyası ile İzmir 7. Ağır Ceza Mahkemesinin 2013/234 Esas sayılı dava dosyalarının BİRLEŞTİRİLMESİNE, İzmir 5. Ağır Ceza Mahkemesinin 27/09/2013 gün ve 2013/293 Esas, 2013/352 Karar sayılı BİRLEŞTİRME KARARININ KALDIRILMASINA, davanın İzmir 5. Ağır Ceza Mahkemesi dosyası üzerinden yürütülmesine, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 18/11/2015 tarihinde oybirliğiyle karar verildi.
