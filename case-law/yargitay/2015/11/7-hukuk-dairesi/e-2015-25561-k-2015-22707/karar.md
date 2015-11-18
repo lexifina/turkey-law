@@ -1,0 +1,7 @@
+7. Hukuk Dairesi 2015/25561 E. , 2015/22707 K.
+
+"İçtihat Metni"Mahkemesi :İş Mahkemesi
+Dava Türü : İşe iade
+
+Taraflar arasındaki alacak davasının yapılan yargılaması sonunda; hüküm taraflarca süresi içinde temyiz edilmiş, davacı vekili tarafından duruşma istenmiş ise de; işin mahiyeti itibariyle duruşma isteminin reddine, incelemenin evrak üzerinde yapılmasına karar verildikten sonra dosya incelendi, gereği görüşüldü:
+Dosyadaki yazılara, hükmün Dairemizce de benimsenmiş bulunan yasal ve hukuksal gerekçeleriyle dayandığı maddi delillere ve özellikle dosya içeriğine göre davacı hakkında kamu davasının açılmasına neden olacak kadar emare kabul edildiği, davacının menfaat temin etmesi ve davalının zarar görmesi nedeni ile taraflar arasında güven ilişkisinin zedelendiği, iş ilişkisinin olumsuz etkilendiği, davalı işveren açısından en azından fesih tarihi itibari ile geçerli nedenlerin bulunduğu anlaşılmaktadır. Geçerli olan bu feshin daha ağır olan haklı neden niteliğinde olup olmadığı açılan kamu davası veya davacı tarafından açılacak kıdem ve ihbar tazminatı davasında tartışılabileceğinden karar sonucu bakımından doğru olmakla taraf vekillerinin yerinde bulunmayan tüm temyiz itirazlarının reddiyle usul ve kanuna uygun olan hükmün ONANMASINA, taraflardan temyiz harçları peşin alındığından yeniden alınmasına yer olmadığına, 18.11.2015 gününde oybirliğiyle KESİN olarak karar verildi.
