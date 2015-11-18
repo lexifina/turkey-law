@@ -1,0 +1,14 @@
+11. Hukuk Dairesi 2015/4628 E. , 2015/12176 K.
+
+"İçtihat Metni"MAHKEMESİ : YOZGAT 2. ASLİYE HUKUK MAHKEMESİ
+( TİCARET MAHKEMESİ SIFATIYLA )
+TARİHİ : 13/02/2014
+NUMARASI : 2012/255-2014/120
+
+Taraflar arasında görülen davada Yozgat 2. Asliye Hukuk Mahkemesi’nce verilen 13/02/2014 gün ve 2012/255-2014/120 sayılı kararı bozan Daire’nin 24/12/2014 gün ve 2014/13166-2014/20327 sayılı kararı aleyhinde davalılar vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği görüşülüp düşünüldü:
+Davacı vekili, davalıların hileli ve aldatıcı davranışlarıyla hayali vaatlerde bulunarak yurt dışında yaşayan binlerce vatandaşın iradesini sakatlayıp hataya düşürüp dolandırdıklarını, davalıların yöneticileri hakkında yurt içi ve yurtdışında gerçekleştirmiş oldukları faaliyetlerin izinsiz ve yasa dışı para toplamak, SPK’ya muhalefet ve nitelikli dolandırıcılık suçları kapsamında davalar açıldığını ve mahkum olduklarını, cezalarının infazına başlandığını, müvekkillerinden bir yıl sonra geri almak koşulu ile (80.000) DM.’ın şirket yetkilisi Ş. İ. tarafından alındığını, bir yıl sonra müvekkiline bu kişilerce (10.000) DM fazlası ile (90.000) DM teslim edildiğini, bakiye (1000-1500) DM’lik kısmının bu kişilerin ricaları ile D. F. adlı yardım kuruluşuna bırakıldığını, 1998 ile 2004 yılları arasında müvekkil tarafından bu şirkete sürekli paralar yatırıldığını, müvekkilin Y. A.Ş’ye yatırdığı paraların diğer şirketlere aktarıldığını, müvekkilinin yatırdığı para miktarının (90.015) DM ve (28.500) Euro, toplam (77.080,40) Euro olduğunu ileri sürerek, anılan alacaklarının temerrüt faizi ile birlikte davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
+Davalılar vekili, davanın reddine karar verilmesini istemiştir.
+Mahkemece, davalı şirketler hakkında açılan davanın reddine, davalı D.. U.. hakkındaki davanın husumet yönünden reddine dair verilen kararın davacı vekilince temyizi üzerine karar Dairemizin 24.12.2014 gün 2014/13166 Esas, 2014/20327 Karar sayılı ilamıyla ilamda yer alan gerekçelerle bozulmuştur.
+Bu kez davalılar vekili karar düzeltme isteminde bulunmuştur.
+Yargıtay ilamında benimsenen gerektirici sebeplere göre, davalılar vekilinin HUMK’nın 440. maddesinde sayılan hallerden hiçbirini ihtiva etmeyen karar düzeltme isteğinin reddi gerekir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davalılar vekilinin karar düzeltme isteğinin HUMK’nın 442. maddesi gereğince REDDİNE, alınması gereken 57,60 TL karar düzeltme harcı peşin ödenmiş olduğundan yeniden alınmasına yer olmadığına, 3506 sayılı Yasa ile değiştirilen HUMK'nın 442/3. maddesi hükmü uyarınca, takdiren 251,00 TL para cezasının karar düzeltilmesini isteyenden alınarak Hazine’ye gelir kaydedilmesine, 18/11/2015 tarihinde oybirliğiyle karar verildi.
