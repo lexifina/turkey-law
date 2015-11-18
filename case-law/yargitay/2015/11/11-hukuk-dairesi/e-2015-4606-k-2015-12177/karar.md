@@ -1,0 +1,13 @@
+11. Hukuk Dairesi 2015/4606 E. , 2015/12177 K.
+
+"İçtihat Metni"MAHKEMESİ : İSTANBUL (KAPATILAN) 48. ASLİYE TİCARET MAHKEMESİ
+TARİHİ : 08/07/2014
+NUMARASI : 2013/224-2014/199
+
+Taraflar arasında görülen davada İstanbul (Kapatılan) 48. Asliye Ticaret Mahkemesi’nce verilen 08/07/2014 gün ve 2013/224-2014/199 sayılı kararı düzeltilerek onayan Daire’nin 03/12/2014 gün ve 2014/13440-2014/18901 sayılı kararı aleyhinde davalı vekili ve fer'i müdahil TMSF vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği görüşülüp düşünüldü:
+Davacı vekili, müvekkilinin 24/11/1999 tarihinde ..... A.Ş'nin Merkez Şubesi'ne 100.000 USD para yatırdığını, bu paranın müvekkilinin iradesi sakatlanarak imzalatılan havale talimatı ile Off-Shore bankasına aktarıldığını, bankaya el konulmasından sonra paranın geri alınamadığını, banka sahibi ve ilgililer hakkında ceza mahkemesinde mahkeme kararı verildiğini, bankanın bu alacaktan sorumlu olduğunu ileri sürerek, yatırılan 100.000 USD'nin bankaya yattığı tarihten itibaren 3095 sayılı Kanun'un 4/a maddesi gereğince faizi ile davalı bankadan tahsilini talep ve dava etmiştir.
+Davalı vekili, hesabın açıldığı tarihten itibaren zamanaşımı süresinin dolduğunu, müvekkilinin davacının verdiği talimat doğrultusunda ayrı tüzel kişiliği olan dava dışı .....Off-Shore Ltd'ye bu parayı havale ettiğini, bu sebeple sıfat yokluğundan davanın reddi gerektiğini, müvekkilinin yaptığı havaleden dolayı sorumluluğunun bulunmadığını, banka nezdinde davacının hesabının bulunmadığını, ceza dosyasında kendilerinin sanık değil, suçtan zarar gören olduğunu savunarak, davanın reddini istemiştir.
+Mahkemece davanın kabulüne dair verilen kararın davalı vekili ve feri müdahil TMSF vekilince temyizi üzerine karar Dairemizin 03.12.2014 gün 2014/13440 Esas, 2014/18901 Karar sayılı ilamıyla düzeltilerek onanmıştır.
+Davalı vekili ve feri müdahil TMSF vekilleri bu kez karar düzeltme isteminde bulunmuştur.
+Yargıtay ilamında benimsenen gerektirici sebeplere göre, davalı vekili ve fer'i müdahil TMSF vekilinin HUMK’nın 440. maddesinde sayılan hallerden hiçbirini ihtiva etmeyen karar düzeltme isteğinin reddi gerekir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davalı vekili ve fer'i müdahil TMSF vekilinin karar düzeltme isteğinin HUMK’nın 442. maddesi gereğince REDDİNE, ödediği karar düzeltme harcının isteği halinde karar düzeltme isteyen davalıya iadesine, temyiz eden fer'i müdahil TMSF harç ve cezadan muaf olduğundan harç ve ceza alınmasına yer olmadığına, 18/11/2015 tarihinde oybirliğiyle karar verildi.
