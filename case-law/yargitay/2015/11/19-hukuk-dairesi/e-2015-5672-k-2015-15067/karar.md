@@ -1,0 +1,18 @@
+19. Hukuk Dairesi 2015/5672 E. , 2015/15067 K.
+
+"İçtihat Metni"
+MAHKEMESİ : İzmir(Kapatılan) 8. Asliye Ticaret Mahkemesi
+TARİHİ : 19/06/2014
+NUMARASI : 2013/397-2014/219
+
+Taraflar arasındaki alacak davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kabulüne yönelik olarak verilen hükmün süresi içinde davalı vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+
+- K A R A R -
+Davacı vekili, davalının davacı ve distribütör ile 01.01.2012 tarihinde imzaladığı sözleşmeye göre sözleşme süresi boyunca adresinde yazılı iş yerinde davacı şirketin pazarlama, dağıtım ve satışını gerçekleştirdiği ürünlerini satmayı ve bulundurmayı, ayrıca iş yerini başkalarına devir ve temlik etmemeyi taahhüt ettiğini, sözleşmeye konu iş yerinde mahkemece yapılan tespitle iş yerinin sözleşmeye aykırı olarak kapatılarak üçüncü şahsa devredildiğini, taraflar arasında imzalanan sözleşme gereği sözleşmenin ihlal edilmesi veya iş yerini kısmen veya tamamen çalıştırmaması halinde davalının aldığı her türlü maddi yardım, katkı payı ile birlikte 16.000,00 USD cezai şartı ödemeyi kabul ve taahhüt ettiğini ileri sürerek davalı tarafa verilen 19.000,00 TL katkı payı ile 16.000,00 USD cezai şartın dava tarihinden itibaren işleyecek ticari faizi ile birlikte davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
+Davalı, davaya cevap vermemiştir.
+Mahkemece, benimsenen bilirkişi raporuyla davalının sözleşme şartlarını ihlal ettiği, sözleşmenin ihlalinde katkı bedeli ile 16.000 USD cezai şartın ödenmesinin kararlaştırıldığı, sözleşmenin ihlali nedeniyle katkı bedeli ve cezai şarttan davalının sorumlu olduğu gerekçesiyle davanın kabulü ile 16.000 USD cezai şartın dava tarihinden itibaren devlet bankalarınca USD'ye uygulanan en yüksek faiz ile birlikte fiili ödeme günündeki TL karşılığının ve 19.000,00 TL katkı bedelinin ise dava tarihinden itibaren ticari faizi ile birlikte davalıdan tahsiline karar verilmiş, hüküm davalı vekili tarafından temyiz edilmiştir.
+(1) Dosyadaki yazılara, kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davalı vekilinin aşağıdaki bent dışındaki yerinde görülmeyen sair temyiz itirazlarının reddi gerekmiştir.
+(2) Dava, taraflar arasındaki 01.01.2012 tarihli sözleşmenin 16. maddesinden kaynaklanan işletmenin başka birine devredilmesi nedeniyle cezai şart ve katkı bedeli istemine ilişkindir. Mahkemece davanın kabulüne ve sözleşmede kararlaştırılan 16.000 USD cezai şartın da tahsiline hükmedilmiştir. Dava tarihinde yürürlükte bulunan 6102 sayılı TTK'nın 22.maddesi uyarınca tacir sıfatını haiz borçlu, fahiş olduğu iddiasıyla cezai şarttan indirim yapılmasını mahkemeden isteyemez ise de, kararlaştırılan cezai şartın tarafların ekonomik yönden yıkımına sebep olacak derecede fahiş olduğunun belirlenmesi halinde makul düzeyde indirim yapılabileceği Yargıtay'ca kabul edilmektedir. Bu itibarla mahkemece, bu davada talep edilen ve hüküm altına alınan cezai şartın ekonomik yönden davalının yıkımına sebep olup olmayacağı yönünden, davalının mali durumu gözetilerek ticari defter kayıtları ve bilançoları üzerinde konusunda uzman bir bilirkişiye inceleme yaptırılıp, ayrıntılı ve Yargıtay denetimine elverişli rapor alınarak deliller hep birlikte değerlendirilmek suretiyle varılacak uygun sonuç dairesinde bir karar verilmesi gerekirken, eksik inceleme ile yazılı şekilde hüküm kurulması doğru görülmemiştir.
+../..
+
+SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle davalı vekilinin sair temyiz itirazlarının reddine, (2) nolu bentte belirtilen sebeplerle hükmün davalı yararına BOZULMASINA, peşin harcın istek halinde iadesine, 18.11.2015 gününde oybirliğiyle karar verildi.
