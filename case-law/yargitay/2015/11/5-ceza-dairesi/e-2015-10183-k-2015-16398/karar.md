@@ -1,0 +1,7 @@
+5. Ceza Dairesi 2015/10183 E. , 2015/16398 K.
+
+"İçtihat Metni"Tebliğname No : 5 - 2015/259824
+
+Resmi belgede sahtecilik ve ihmali davranışla görevi kötüye kullanma suçlarından sanık E.. E.. ve suç ortaklarının yapılan yargılanmaları sırasında; Körfez 1. Asliye Ceza Mahkemesiyle İstanbul Anadolu 9. Ağır Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+Sanık E.. E.. müdafii Körfez 1. Asliye Ceza Mahkemesinin birleştirme kararını temyiz etmiş ve dosya bu suretle Dairemize gelmiş ise de; birleştirme kararlarına karşı temyiz yasa yoluna başvurulamayacağından iki mahkeme arasında birleştirme uyuşmazlığının çıktığı gözetilerek yapılan inceleme sonucunda,
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamelerde olayın anlatılış biçimine göre, her iki mahkemenin dava dosyaları arasında sanıkları ve suçları yönünden şahsi, hukuki ve fiili irtibat bulunduğu anlaşılmakla, davaların birlikte yürütülmesinde yarar görüldüğünden, Körfez 1. Asliye Ceza Mahkemesinin 2014/175 Esas sayılı dava dosyası ile İstanbul Anadolu 9. Ağır Ceza Mahkemesinin 2013/320 Esas sayılı dava dosyalarının BİRLEŞTİRİLMESİNE, davanın İstanbul Anadolu 9. Ağır Ceza Mahkemesinin 2013/320 Esas sayılı dava dosyası üzerinden yürütülmesine, dosyanın mahalline gönderilmesi için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 18/11/2015 tarihinde oybirliğiyle karar verildi.
