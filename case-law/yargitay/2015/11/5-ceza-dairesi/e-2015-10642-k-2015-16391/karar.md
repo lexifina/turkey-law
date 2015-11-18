@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2015/10642 E. , 2015/16391 K.
+
+"İçtihat Metni"Özel işaret ve kıyafetleri usulsüz kullanma ve dolandırıcılık suçlarından sanık ...'nın yapılan yargılanması sırasında; İstanbul Anadolu 39. Asliye Ceza Mahkemesiyle İstanbul Anadolu 7. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve İstanbul Anadolu 39. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen İstanbul Anadolu 7. Ağır Ceza Mahkemesinin 02/06/2015 gün ve 2015/212 E. 2015/217 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 18/11/2015 tarihinde oybirliğiyle karar verildi.
