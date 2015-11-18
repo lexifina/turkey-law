@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2015/10349 E. , 2015/16359 K.
+
+"İçtihat Metni"Tebliğname No : 5 - 2015/274655
+
+5607 sayılı Yasaya muhalefet suçundan sanıklar S.. T.. ve İ.D.'nin yapılan yargılanmaları sırasında; Elazığ 1. Asliye Ceza Mahkemesiyle Ergani 1. Asliye Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamelerde olayın anlatılış biçimine göre, her iki mahkemenin dava dosyaları arasında sanıkları ve suçları yönünden şahsi, hukuki ve fiili irtibat bulunduğu anlaşılmakla, davaların birlikte yürütülmesinde yarar görüldüğünden, Elazığ 1. Asliye Ceza Mahkemesinin 2014/380 Esas sayılı dava dosyası ile Ergani 1. Asliye Ceza Mahkemesinin 2014/139 Esas sayılı dava dosyalarının BİRLEŞTİRİLMESİNE, Elazığ 1. Asliye Ceza Mahkemesinin 19/03/2015 gün ve 2014/380 Esas, 2015/200 Karar sayılı BİRLEŞTİRME KARARININ KALDIRILMASINA, davanın Elazığ 1. Asliye Ceza Mahkemesi dosyası üzerinden yürütülmesine, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 18/11/2015 tarihinde oybirliğiyle karar verildi.
