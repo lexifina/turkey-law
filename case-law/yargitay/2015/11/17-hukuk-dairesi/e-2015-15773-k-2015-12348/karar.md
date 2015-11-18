@@ -1,0 +1,11 @@
+17. Hukuk Dairesi 2015/15773 E. , 2015/12348 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki rücuen tazminat davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı mahkemenin görevsizliğine dair verilen hükmün süresi içinde davacı ... şirketi vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+-K A R A R-
+
+Davacı vekili, davacı ... şirketine zorunlu mali mesuliyet sigorta poliçesi ile sigortalı olan, davalının sürücüsü ve işleteni olduğu aracın direksiyon hakimiyetini kaybederek yolun sağındaki kaldırımda bulunan iki yayaya çarpması sonucunda meydana gelen kazada yayalar ...lar'ın yaralandığını, kaza nedeniyle yaralanan yayalara müvekkil şirket tarafından 03.02.2014 tarihinde toplam 101.551,00 TL tazminat ödendiğini, kaza sırasında sigortalı araç sürücüsü olan davalının alkollü olduğunun anlaşıldığını, fazlaya ilşkin hakları saklı kalmak kaydıyla 5.112,00 TL tazminatın ödeme tarihinden itibaren işleyecek avans faizi ile birlikte davalıdan rücuen tahsiline karar verilmesini talep ve dava etmiştir.
+Mahkemece, iddia, savunma ve toplanan kanıtlara göre; davacı tacir ile davalı özel araç sahibi arasında sigorta ilişkisinin bulunduğu, bu ilişkinin tüketici ilişkisi olup uyuşmazlık ticari dava niteliğinde olmadığından davanın tüketici mahkmesince sonuçlandırılması gerektiği gerekçesiyle dava dilekçesinin görev yönünden reddine, karar kesinleştiğinde ve talep halinde dosyanın görevli Tüketici Mahkemesine gönderilmesine karar verilmiş; hüküm, davacı ... şirketi vekili tarafından temyiz edilmiştir.
+Dava, sigorta şirketinin kendi sigortalısına karşı açtığı rücuen tazminat istemine ilişkindir.
+Dosya içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde, dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına, dava tarihinde yürürlükte bulunan 6502 sayılı Yasanın 73/1 maddesine göre davalı sigortalı gerçek kişi ile davacı ... şirketi arasındaki sözleşmenin tüketici işlemi olmasına göre davacı ... şirketi vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddiyle usul ve yasaya uygun bulunan hükmün ONANMASINA aşağıda dökümü yazılı 27,70 TL peşin harcın onama harcına mahsubuna 18/11/2015 gününde oybirliğiyle karar verildi.
