@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2015/10629 E. , 2015/16381 K.
+
+"İçtihat Metni"Kasten yaralama ve hakaret suçlarından sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; Antalya 9. Asliye Ceza Mahkemesiyle Antalya 4. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Antalya 9. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Antalya 4. Ağır Ceza Mahkemesinin 07/05/2015 gün ve 2015/49 E. 2015/85 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 18/11/2015 tarihinde oybirliğiyle karar verildi.
