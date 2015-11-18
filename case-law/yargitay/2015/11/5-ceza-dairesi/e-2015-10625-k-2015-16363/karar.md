@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2015/10625 E. , 2015/16363 K.
+
+"İçtihat Metni"Hırsızlık suçundan sanık ...'ın yapılan yargılanması sırasında; İzmir 39. Asliye Ceza Mahkemesiyle İzmir 8. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve İzmir 39. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen İzmir 8. Ağır Ceza Mahkemesinin 13/07/2015 gün ve 2015/218 E. 2015/199 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 18/11/2015 tarihinde oybirliğiyle karar verildi.
