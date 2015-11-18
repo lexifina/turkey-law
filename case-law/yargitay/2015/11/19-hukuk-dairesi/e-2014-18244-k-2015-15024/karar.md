@@ -1,0 +1,7 @@
+19. Hukuk Dairesi 2014/18244 E. , 2015/15024 K.
+
+"İçtihat Metni"Davacı-birleşen dosyada davalı M. R. S vek.Av.E. Ö. ile davalılar-birleşen dosyada davacılar 1-K.. M.. 2-Ö.. D.. vek.O. S. aralarındaki menfi tespit-itirazın iptali davası hakkında Ankara 2. Asliye Ticaret Mahkemesinden verilen 10/06/2014 gün ve 2010/7-2014/375 E.K.sayılı hükmün taraf vekillerince duruşmalı olarak temyiz edilmesi üzerine ilgililere çağrı kağıdı gönderilmiştir. Belli günde davalılar-birleşen dosyada davacılar vek.Av.O. S. gelmiş, diğer taraftan gelen olmadığından, onların yokluğunda duruşmaya başlanarak hazır bulunan avukatın sözlü açıklaması dinlenildikten ve temyiz dilekçesinin süresinde olduğu anlaşıldıktan sonra dosya incelendi, gereği konuşulup düşünüldü.
+
+- K A R A R -
+
+Taraf vekilleri asıl ve birleşen davaya konu kararları ayrı ayrı temyiz ettikleri halde, her dava yönünden ayrı ayrı temyiz yoluna başvurma harcı yatırmaları gerekirken, birer adet temyiz yoluna başvurma harcının taraflardan tahsil edildiği dosyadaki sayman mutemedi alındı belgelerinin tetkikinden anlaşılmıştır. Asıl ve birleşen davalar bağımsızlıklarını koruyacağından dolayı kararların temyiz incelemesinin yapılabilmesi için gerekli olan birer adet temyiz yoluna başvurma harcının taraflardan tahsiline yönelik HUMK.nun 434/son maddesi uyarınca işlem yapıldıktan sonra sonucuna göre dosyanın yeniden gönderilmek üzere mahkemesine GERİ ÇEVRİLMESİNE, 18.11.2015 gününde oybirliğiyle karar verildi.
