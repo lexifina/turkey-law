@@ -1,0 +1,17 @@
+6. Ceza Dairesi 2013/27292 E. , 2015/45040 K.
+
+"İçtihat Metni"Tebliğname No : 6 - 2012/155002
+MAHKEMESİ : Bakırköy 2. Çocuk Ağır Ceza Mahkemesi
+TARİHİ : 19/04/2012
+NUMARASI : 2011/278 (E) ve 2012/123 (K)
+SUÇ : Yağma
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya görüşüldü:
+
+Dosya içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara gerekçeye ve Hakimler Kurulunun takdirine göre; suçun sanık tarafından işlendiğini kabulde ve nitelendirmede usul ve yasaya aykırılk bulunmadığından, diğer temyiz itirazları yerinde görülmemiştir.
+
+Ancak;
+
+TC. Anayasası'nın 90. maddesinin son fıkrası ve Avrupa İnsan Hakları Sözleşmesinin 6/3-c maddesi ışığında, 5271 sayılı CMK'nın 150, 234 ve 239. maddeleri ile 5320 sayılı Yasanın 13. maddesine dayanılarak hazırlanan, Ceza Mahakemesi Kanunu Greğince Müdafi ve Vekillerin Görevlendirilmeleri ile Yapılacak Ödemelerin Usul ve Esaslarını İlişkin Yönetmeliğin 8.maddesi gereğince, sanık için baro tarafından görevlendirilen zorunlu savunman ücretlerinin sanıktan alınmasını hükmedilemeyeceği, bu ücretlerin Adalet Bakanlığı bütçesinde bu amaçla ayrılan ödenekten karşılanacağı gözetilmeden, yazılı şekilde zorunlu savunman ücretinin sanıktan alınmasına hükmedilmesi,
+
+Bozmayı gerektirmiş, sanık E.. P.. savunmanının temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün açıklanan nedenle isteme uygun olarak BOZULMASINA, bozma nedeni yeniden yargılama yapılmasını gerektirmediğinden, 5320 sayılı Yasanın 8/1. maddesi aracılığıyla CMUK'nın 322. maddesinin verdiği yetkiye dayanılarak, hüküm fıkrasından yargılama giderlerinin tahsiline ilişkin bölümden sanık hakkında hükmolunan, "533,00 TL zorunlu müdafii gideri"ne ilişkin bölüm çıkartılması suretiyle, diğer yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 18.11.2015 tarihinde oybirliğiyle karar verildi.
