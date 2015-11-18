@@ -1,0 +1,9 @@
+3. Ceza Dairesi 2015/31156 E. , 2015/32849 K.
+
+"İçtihat Metni"Tebliğname No : 2015/261500 Kanun Yararına Bozma
+
+Basit yaralama ve hakaret suçlarından (mağdur M.. H..'a karşı) sanık H.. K..’ın, 5237 sayılı Türk Ceza Kanunu’nun 86/2, 62, 52/2, 125/1-4, 62 ve 52/2. maddeleri uyarınca 2.000,00 TL ve 1.740,00 Türk lirası adli para cezaları ile cezalandırılmasına dair Konya 16. Asliye Ceza Mahkemesinin 09/02/2015 tarihli ve 2014/302 esas, 2015/166 sayılı kararına karşı Adalet Bakanlığı'nın 10.07.2015 tarih ve 2015/1... – 4... sayılı yazısıyla kanun yararına bozma isteminde bulunulduğundan bu işe ait dava dosyası Yargıtay Cumhuriyet Başsavcılığı'nın 16.09.2015 tarih ve 2015/261500 sayılı tebliğnamesi ile Dairemize gönderilmekle incelendi.
+Mezkur ihbarnamede;
+Sanığa atılı basit yaralama ve hakaret suçlarının soruşturulması ve kovuşturulması şikayete bağlı olup, mağdur M.. H..'ın, duruşmadaki 04/02/2015 tarihli ifadesinde şikayetten vazgeçtiği, sanığın da vazgeçmeden haberdar olduğu halde vazgeçmeye karşı çıkmadığı anlaşıldığından, sanık hakkında açılan davaların 5237 sayılı Türk Ceza Kanunu'nun 73/4. maddesi uyarınca düşürülmesi yerine yazılı şekilde karar verilmesinde; isabet görülmediğinden bahisle, 5271 sayılı CMK'nin 309.maddesi gereğince anılan kararın bozulması lüzumunun ihbar olunduğu anlaşıldı.
+Gereği görüşülüp düşünüldü:
+Kanun yararına bozma isteminin kapsamına, talebin niteliğine ve uygulanan yasa maddelerine göre,Yargıtay 1. Başkanlık Kurulunun 19/01/2015 tarih ve 2015/8.. sayılı Kararının "Yargıtay Ceza Daireleri İşbölümüne İlişkin Ortak Hükümler" kısmı ile 6545 sayılı Kanunun 31. maddesi ile değişik Yargıtay Yasasının 14. maddesi uyarınca işin incelenmesi Yüksek Yargıtay 18. Ceza Dairesine ait olduğundan, Dairemizin GÖREVSİZLİĞİNE; dosyanın incelenmek üzere ilgili Daireye GÖNDERİLMESİNE; 18.11.2015 gününde oybirliğiyle karar verildi.
