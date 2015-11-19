@@ -1,0 +1,17 @@
+20. Hukuk Dairesi 2015/8480 E. , 2015/11531 K.
+
+"İçtihat Metni"
+İNCELENEN KARARIN
+MAHKEMESİ : Kadastro Mahkemesi
+
+Taraflar arasındaki davanın yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı ... vekili ve asli müdahil ... ... vekili tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+
+Kadastro sırasında ... köyü 145 ada 2 parsel sayılı 6453,06 m² yüzölçümündeki taşınmaz, tarla niteliğiyle ve kazandırıcı zamanaşımı zilyetliği nedeniyle davalı adına tespit edilmiştir.
+Davacı ..., davalının yaşı itibariyle lehine zilyetlik ile taşınmaz edinme koşulunun oluşmadığını, ayrıca dava konusu taşınmazın Devletin hüküm ve tasarrufu altında olan ve kazandırıcı zamanaşımı zilyetliği yoluyla kazanılması mümkün olmayan yerlerden olduğunu iddia ederek, yapılan tespitinin iptali ile taşınmazın ... adına tapuya kayıt ve tescilini istemiştir.
+Mahkemece, davanın kısmen kabulüne ve ... Merkez, ... köyü, ... Mevkiinde bulunan 148 ada 2 parsel sayılı taşınmazın kadastro tutanağının iptali ile,11/08/2014 tarihli fen ve orman bilirkişilerinin ortaklaşa düzenlediği raporda (A) harfi ile gösterilen 2574,19 m²'lik bölümün ifrazı ile en son parsel numarası verilerek orman niteliğiyle davacı ... adına tapuya kayıt ve tesciline, (B) harfi ile gösterilen 3878,87 m²'lik bölümün tespit gibi aynı ada ve parsel numarası ile davalılar adına tapuya kayıt ve tesciline karar verilmiş, hüküm davacı ... vekili tarafından (B) harfli bölümüne yönelik, müdahil davacı ... ... tarafından ise (A) harfli bölümüne yönelik olarak temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya göre dava, kadastro tespitine itiraza ilişkindir.
+Çekişmeli taşınmazın bulunduğu yerde orman kadastrosu 3402 sayılı Kanunun 4. maddesi hükmüne göre yapılmış, çekişmeli taşınmaz orman alanı dışında bırakılmıştır.
+1) Davalı ... ...'in 145 ada 2 parsel sayılı taşınmazın (A) harfi ile işaretli bölümüne yönelik temyiz itirazları bakımından;
+Çekişmeli taşınmazın uzman orman bilirkişi tarafından eski tarihli hava fotoğrafları ve memleket haritasına dayalı olarak yöntemine uygun biçimde yapılan inceleme ve araştırmada çekişmeli taşınmazın (A) harfi ile gösterilen bölümünün hem eski, hem de yeni tarihli resmî belgelerde orman sayılan yerlerden olduğu belirlenerek yazılı şekilde karar verilmesinde isabetsizlik bulunmadığına göre, bu bölüme yönelik müdahil davacı ... ...'in temyiz itirazlarının reddi ile hükmün ONANMASINA, aşağıda yazılı onama harcının ... ...'e yükletilmesine,
+2) ... vekilinin gerçek kişi adına tescile karar verilen 145 ada 2 parsel sayılı taşınmazın (B) bölümüne yönelik temyiz itirazlarına gelince; incelenen dosya kapsamına, kararın dayandığı gerekçeye, uzman orman bilirkişi tarafından eski tarihli hava fotoğrafları ve memleket haritasına dayalı olarak yöntemine uygun biçimde yapılan inceleme ve araştırmada çekişmeli taşınmazın (B) harfi ile gösterilen bölümünün orman sayılmayan yerlerden olduğu anlaşıldığına ve adına tescil kararı verilen kişi yararına 3402 sayılı Kanunun 14. maddesinde yazılı kazandırıcı zamanaşımı zilyetliği yoluyla taşınmaz edinme koşullarının oluştuğu belirlenerek yazılı biçimde hüküm kurulmasında bir isabetsizlik bulunmadığına göre, davacı ... yerinde görülmeyen temyiz itirazlarının reddi ile usûl ve kanuna uygun olan hükmün ONANMASINA,Harçlar Kanununun değişik 13/j maddesi gereğince harç alınmasına yer olmadığına 19/11/2015 gününde oybirliği ile karar verildi.
