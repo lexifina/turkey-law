@@ -1,0 +1,4 @@
+10. Hukuk Dairesi 2014/15105 E. , 2015/19925 K.
+
+"İçtihat Metni" ... adına Av. ... ile ... vasisi ... arasındaki dava hakkında ... 31. İş Mahkemesi'nden verilen 21.04.2014 günlü ve 2013/172 E. 2014/107 K. sayılı hükmün, davacı Kurum avukatı tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Davalı ...'e ... Sulh Hukuk Mahkemesi'nin 2012/344 E, 2012/652 K. sayılı ilâm ile vasi olarak ...'in atandığı ancak gıyabî hükmün anılan vasiye tebliğ edilmediği anlaşılmakla; gerekçeli kararın davalının vasisine yöntemince tebliğ edilerek temyiz süresi geçtikten ve gerektiğinde 6100 sayılı Hukuk Muhakemeleri Kanunu'nun geçici 3. maddesi gereğince uygulanan Hukuk Usûlü Muhakemeleri Kanunu'nun 432. maddesindeki prosedür işletildikten sonra gönderilmek dosyanın mahalline GERİ ÇEVRİLMESİNE, 19.11.2015 gününde oybirliğiyle karar verildi.
