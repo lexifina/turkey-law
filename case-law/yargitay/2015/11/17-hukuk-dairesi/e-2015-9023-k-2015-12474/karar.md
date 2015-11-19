@@ -1,0 +1,5 @@
+17. Hukuk Dairesi 2015/9023 E. , 2015/12474 K.
+
+"İçtihat Metni"Davacı ... ile davalı .... arasındaki uyuşmazlık hakkında, Hakem Heyeti tarafından verilen 28.03.2014 gün ve 2013/ E-3527-40 Esas, 2014/927 Karar sayılı karara itiraz üzerine İtiraz Hakem Heyeti tarafından verilen 16.06.2014 traih 2014/İHK.400 sayılı karar, Dairemizin 20.11.2014 tarih, 2014/20894 Esas, 2014/16549 Karar sayılı ilamı ile Onanmasına karar verilmişti. Süresi içinde davacı vekilince kararın düzeltilmesi istenilmiş olmakla, dosya incelendi, gereği düşünüldü:
+-K A R A R-
+6100 sayılı Hukuk Muhakemeleri Kanunu'nun 3/2. maddesi delaletiyle 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu'nun 1711 sayılı yasa ile değişik 440/III-4. maddesi "Hakemlerin verdiği hükümlerin ve bu kanunun tahkim hükümlerine göre mahkemece verilecek kararlara ilişkin Yargıtay kararları" hakkında karar düzeltmesi yoluna gidilemeyeceği hükmünü içerdiğinden; davacı vekilinin karar düzeltme isteminin (dilekçesinin) REDDİNE, tashihi karar peşin harcın istek halinde davacıya geri verilmesine 19/11/2015 tarihinde oybirliğiyle karar verildi.
