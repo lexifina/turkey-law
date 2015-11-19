@@ -1,0 +1,9 @@
+16. Hukuk Dairesi 2014/17168 E. , 2015/13660 K.
+
+"İçtihat Metni"MAHKEMESİ : ARALIK KADASTRO MAHKEMESİ
+TARİHİ : 17/06/2014
+NUMARASI : 2011/134-2014/196
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında, A. Köyü çalışma alanında bulunan temyize konu 2673 ve 3846 parsel sayılı 39.462,33 ve 1.253,51 metrekare yüzölçümündeki taşınmazlar kazandırıcı zamanaşımı zilyetliği nedeniyle 1/3 paylı olarak davalılar İsmail, Hasan ve T.. A.. adlarına tespit edilmiştir. Davacı Hazine çekişme konusu taşınmazların devletin hüküm ve tasarrufu altındaki yerlerden olduğu iddiası ile dava açmıştır. Karayolları Genel Müdürlüğü 3846 parsel sayılı taşınmazın yol olduğu iddiası ile Hazine yanında davaya katılmıştır. Davacı H.. Z.. 2673 parsel sayılı taşınmazın bir bölümü hakkında kazandırıcı zamanaşımı zilyetliğine dayanarak dava açmıştır. Mahkemece davalar birleştirilerek yapılan yargılama sonunda davanın H.. Z.. yönünden reddine, Hazine yönünden kısmen kabulüne, çekişme konusu, 2673 parsel sayılı taşınmazın tespit gibi davalılar adına tapuya tesciline, 3846 parsel sayılı taşınmazın tespit tutanağının iptali ile tutanak kapsamında kalan kısmın yol olarak haritasında gösterilmesine, davalılar Hasan, İsmail ve T.. A..'ün mülkiyet hakkının tespitine karar verilmiş; hüküm, davacı Hazine temsilcisi ve Karayolları Genel Müdürlüğü vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, Hazine ve Karayolları Genel Müdürlüğü harçtan muaf olduğundan harç alınmasına yer olmadığına, 19.11.2015 gününde oybirliği ile karar verildi.
