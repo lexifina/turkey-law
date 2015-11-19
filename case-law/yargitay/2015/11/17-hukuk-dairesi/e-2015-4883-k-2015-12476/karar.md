@@ -1,0 +1,16 @@
+17. Hukuk Dairesi 2015/4883 E. , 2015/12476 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı mahkemenin görevsizliğine dair verilen hükmün süresi içinde davacı vekili tarafından temyiz edilmesi üzerine dosya incelendi gereği düşünüldü:
+
+-K A R A R-
+
+Davacı vekili, müvekkiline kasko sigortalı aracın davalı KASKİ'ye ait logar kapağına çarparak hasarlandığını ve sigortalıya 12.500,00 TL ödendiğini açıklayıp ödenenin rücuan tahsiline karar verilmesini talep etmiştir.
+Mahkemece, iddia, savunma, toplanan kanıtlara göre; davalının hizmet kusuruna dayalı olarak açılan davada idare mahkemelerinin görevli olduğu gerekçesi ile mahkemenin görevsizliğine karar verilmiş, hüküm davacı vekili tarafından temyiz edilmiştir.
+Dava; 6102 sayılı TTK.nin 1472 (6762 sayılı TTK.nin 1301) maddesi uyarınca sigorta şirketi tarafından sigortalısına ödenen tazminatın haksız fiile sebebiyet veren davalıdan rücuen tahsili isteminden ibarettir.
+Yargı yolu kavramı, bir hukuk sisteminde, herhangi bir davanın, o hukuk sistemine dahil yargı kollarından hangisinde bakılacağını ifade eder. Uyuşmazlığın hangi yargı kolunda bakılacağı hususu, davanın genel koşullarından olup mahkemece resen dikkate alınması gereklidir.
+TTK.nın 18’inci maddesinde kendi kuruluş kanunları gereğince özel hukuk hükümleri dairesinde idare edilmek ve ticari şekilde işletilmek üzere devlet, vilayet, belediye gibi kamu tüzel kişileri tarafından kurulan teşekkül ve müesseselerin dahi tacir sayılacakları belirtilmiş, aynı Yasanın 12/II. maddesinde su, gaz, elektrik dağıtım, telefon, radyo ile haberleşme ve yayın yapma gibi işlerle uğraşan müesseselerin ticarethane sayılacakları hükme bağlanmıştır.
+Yargıtay Hukuk Genel Kurulunca KASKİ gibi kuruluşların, gördüğü hizmetin kamu hizmeti olmasına rağmen, faaliyetini özel hukuk kuralları altında yapması itibariyle TTK.nun 18/I. maddesi anlamında tacir sayılacağını ve tacir olan davalı ile davacı arasındaki haksız fiilden kaynaklanan (TTK.nun 3. maddesi) davaya bakma görevinin adli yargının görevine girdiğini 21.09.1983 gün ve Esas 1980/II – 2721 Karar, 1983/323 sayılı kararında benimsemiştir. Her ne kadar 12.02.1959 gün 1958-17E.1959-15K sayılı idari eylemlerle ilgili bir içtihadı birleştirme kararı mevcutsa da 23.11.1981 tarihinde yürürlüğe giren 2560 sayılı Yasanın hükümleri karşısında anılan içtihadı birleştirme kararının ASKİ, İSKİ ve KASKİ bakımından uygulama alanın kalmadığı sonucuna varılmalıdır. Nitekim bu hususlar, YHGK’nın 29.11.1995 gün 1995/11-647, 1043K. sayılı içtihadında da aynen kabul edilmiştir.
+Bu durum karşısında, TTK.nun 3, 11, 12/11, 14, 18/1. maddeleri ve 2560 sayılı Kanun hükümleri uyarınca davalı KASKİ’nin tacir, davacının iddia ettiği olayın ise, haksız fiil niteliğinde olduğu ve tacirin haksız fiilinden kaynaklanan tazminat davasının adli yargıda bakılması gerektiği nazara alınarak işin esasına girilip sonucuna göre bir hüküm kurulması gerekirken yazılı şekilde karar verilmesi doğru görülmemiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA, peşin alınan harcın istek halinde temyiz eden davacıya geri verilmesine 19/11/2015 gününde oybirliğiyle karar verildi.
