@@ -1,0 +1,16 @@
+13. Hukuk Dairesi 2014/29470 E. , 2015/33656 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki menfi tespit davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kısmen kabulüne kısmen reddine yönelik olarak verilen hükmün süresi içinde davacı tarafından temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+
+KARAR
+
+Davacı, davalının, 8.020,00TL asıl alacak üzerinden başlattığı icra takibinden dolayı borçlu olmadığının tespitini istemiştir.
+Davalı, davanın reddini dilemiştir.
+Mahkemece, davanın kısmen kabulü ile, ... İcra Müdürlüğü'nün 2010/129 Esas sayılı dosyası ile takip konusu yapılan alacak ile ilgili davacının davalıya 368,94TL borçlu olduğunun tespitine, fazlaya ilişkin isteminin reddine, karar verilmiş; hükmün gerekçe kısmında ise davacının davalıya 7.651,06TL borçlu olduğunun, 368,94TL borçlu olmadığının tesbit edildiği izah edilerek, hüküm ve gerekçe arasında çelişki yaratılmış; hüküm, davalı tarafından temyiz edilmiştir.
+1-Yargıtay Hukuk Genel Kurulu' nun 2009/19-109 Esas ve 2009/123 Karar sayılı ilamında değinildiği üzere, 10.04.1992 tarih, 1991-7 Esas 1992-4 Karar Sayılı İçtihadı Birleştirme Kararı, hâkimin tefhim etmiş olduğu kısa kararla gerekçeli kararın uyum içinde olması gerektiğini öngörmektedir. Yargı erkinin görev ve yetkisi, Anayasa ile yasaları amaçlarına uygun olarak yorumlayıp uygulamak, keza İçtihadı Birleştirme Kararlarının bağlayıcılığını gözetmekten ibarettir. Kısa kararla gerekçeli karar ve hüküm arasındaki çelişkiye cevaz verilmemesinin amacı, kamunun mahkemelere olan güveninin sarsılmamasına yöneliktir. Tefhim edilen hüküm başka, gerekçeli karardaki hüküm veya gerekçe başka ise bu durumun mahkemelere olan güveni sarsacağı tartışmasızdır.
+Öyle ki, İçtihadı Birleştirme Kararında bu konuya çok büyük bir önem verilmiş, çelişkinin varlığı tespit edildiği takdirde, başka hiçbir incelemeye gerek görülmeksizin ve tarafların bu konuyu temyiz sebebi yapıp yapmadıklarına bakılmaksızın kararın salt bu nedenle bozulması gerektiğine işaret edilmiştir. Ayrıca 1086 sayılı Hukuk Usulü Muhakemeleri Kanununun 381, 388. ve 389. maddelerinde (yeni HMK 294,297) maddelerinde düzenlenmiş olup, hüküm fıkrasında nelerin yer alacağı açıklanmış; 388. maddesinin son fıkrası (yeni HMK 297/son) ile "Hüküm sonucu kısmında gerekçeye ait herhangi bir söz tekrar edilmeksizin, istek sonuçlarından her biri hakkında verilen hükümle taraflara yüklenen borç ve tanınan hakların, mümkünse sıra numarası altında birer birer açık, şüphe ve tereddüt uyandırmayacak şekilde gösterilmesi gereklidir" hükmü getirilmiştir.
+Somut uyuşmazlıkta açıklanan yasal düzenleme gözetilmeyerek gerekçe ile hüküm arasında çelişki oluşturulmuştur. Her ne kadar yaratılan çelişki tavzihle düzeltilmeye çalışılsa da, hükme dair olan hususlar tavzihle düzeltilemeyeceğinden, HUMK.'nun 388/son (yeni HMK 297/son) madde ve fıkrası gereğince hükmün bozulması gerekmiştir.
+2-Bozma nedenine göre davalının temyiz itirazlarının incelenmesine gerek görülmemiştir.
+SONUÇ: Yukarıda 1. bentte açıklanan nedenle hükmün BOZULMASINA, 2.bent gereğince davalının temyiz itirazlarının incelenmesine şimdilik yer olmadığına, 19/11/2015 gününde oybirliğiyle karar verildi.
