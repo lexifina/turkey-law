@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2015/9895 E. , 2015/16479 K.
+
+"İçtihat Metni"Mala zarar verme, tehdit ve yaralama suçlarından sanık ...'ın yapılan yargılanması sırasında; Gaziantep 4. Ağır Ceza Mahkemesiyle Gaziantep 20. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Gaziantep 20. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Gaziantep 4. Ağır Ceza Mahkemesinin 12/06/2015 gün ve 2015/260 E. 2015/170 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 19/11/2015 tarihinde oybirliğiyle karar verildi.
