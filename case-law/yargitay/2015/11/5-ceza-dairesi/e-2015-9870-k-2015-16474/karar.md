@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2015/9870 E. , 2015/16474 K.
+
+"İçtihat Metni"Tebliğname No : 5 - 2015/139585
+
+Uyuşturucu veya uyarıcı madde ticareti yapma ve sağlama suçundan sanık E.. Ö.. ve suç ortaklarının yapılan yargılanmaları sırasında; İstanbul Anadolu 9. Ağır Ceza Mahkemesiyle İstanbul Anadolu 3. Ağır Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine göre, her iki mahkemenin dava dosyaları arasında sanıkları ve suçları yönünden şahsi, hukuki ve fiili irtibat bulunduğu anlaşılmakla, davaların birlikte yürütülmesinde yarar görüldüğünden, İstanbul Anadolu 9. Ağır Ceza Mahkemesinin 2014/293 Esas sayılı dava dosyası ile İstanbul Anadolu 3. Ağır Ceza Mahkemesinin 2014/244 Esas sayılı dava dosyalarının BİRLEŞTİRİLMESİNE, davanın İstanbul Anadolu 3. Ağır Ceza Mahkemesi dosyası üzerinden yürütülmesine, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 19/11/2015 tarihinde oybirliğiyle karar verildi.
