@@ -1,0 +1,6 @@
+12. Hukuk Dairesi 2015/15876 E. , 2015/28835 K.
+
+"İçtihat Metni"MAHKEMESİ:İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki borçlu tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Sair temyiz itirazları yerinde değil ise de;Alacaklı tarafından bonoya dayalı olarak kambiyo senetlerine özgü haciz yoluyla başlatılan takibe karşı, borçlunun ödeme nedeniyle borca kısmen itiraz ile birlikte faize de itiraz ettiği, mahkemece iddia ispat edilemediğinden davanın reddine karar verildiği anlaşılmıştır.Borçlu icra mahkemesine başvurusunda, takipte talep edilen işlemiş faiz miktarına ve işleyecek faiz oranına da itiraz ettiği halde, mahkemece bu konuda olumlu ya da olumsuz bir karar verilmemesi doğru olmayıp kararın belirtilen nedenle bozulması gerekmiştir.SONUÇ : Borçlunun temyiz itirazlarının kısmen kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 19/11/2015 gününde oybirliğiyle karar verildi.
