@@ -1,0 +1,15 @@
+20. Hukuk Dairesi 2015/12920 E. , 2015/11574 K.
+
+"İçtihat Metni"MAHKEMESİ : ...Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki davada ... ... 2. Tüketici ile ... ... 27. Asliye Hukuk Mahkemelerince ayrı ayrı görevsizlik kararı verilmesi nedeni ile yargı yerinin belirlenmesi için gönderilen dosya içindeki tüm belgeler incelendi, gereği düşünüldü:
+
+-K A R A R-
+
+Dava, tapu iptali ve tescil, olmadığı taktirde bedelinin tahsili istemine ilişkindir.
+... ... 2. Tüketici Mahkemesince, "davacının tüketici olduğu ancak davalının müteşebbis olması gerektiği oysa açılan davada davalı olarak arsa sahibi ... ve ...'ın gösterildiği davaya bakma görevinin asliye hukuk mahkemesine ait olduğu" gerekçesiyle görevsizlik kararı verilmiştir.
+... ... 27. Asliye Hukuk Mahkemesi tarafından ise;" davacı ... ile müteahhit olan davalı arasında düzenleme şeklinde taşınmaz satış vaadi sözleşmesi bulunduğu, bu nedenle davacı ile davalı aralarındaki sözleşmenin tarafı olan ve davalı müteahhit... ... Aydın arasındaki davaya bakma görevinin tüketici mahkemesinde olduğu" gerekçesiyle görevsizlik kararı verilmiştir.
+4822 sayılı Kanun ile değişik 4077 sayılı Tüketicinin Korunması Hakkında Kanunun Amaç başlıklı 1. maddesinde kanunun amacı açıklandıktan sonra kapsam başlıklı 2. maddesinde “Bu kanun, birinci maddesinde belirtilen amaçlarla mal ve hizmet piyasalarında tüketicinin taraflardan birini oluşturduğu her türlü tüketici işlemini kapsar” hükmüne yer verilmiştir. Kanunun 3. maddesinde mal; alışverişe konu olan taşınır eşyayı, konut ve tatil amaçlı taşınmaz malları ve elektronik ortamda kullanılmak üzere hazırlanan yazılım, ses, görüntü ve benzeri gayri maddi malları, hizmet; bir ücret veya menfaat karşılığında yapılan mal sağlama dışındaki her türlü faaliyeti ifade eder. Satıcı; kamu tüzel kişileri de dahil olmak üzere ticari veya mesleki faaliyetleri kapsamında tüketiciye mal sunan gerçek veya tüzel kişileri kapsar. Tüketici ise bir mal veya hizmeti ticari veya mesleki olmayan amaçlarla edinen kullanan veya yararlanan gerçek ya da tüzel kişiyi ifade eder" şeklinde tanımlanmıştır.
+Bir hukukî işlemin 4077 sayılı Kanun kapsamında kaldığının kabul edilmesi için Kanunun amacı içerisinde yukarıda tanımları verilen taraflar arasında mal ve hizmet satışına ilişkin bir hukukî işlemin olması gerekir.
+Somut olayda; davacı, gayrimenkul satış sözleşmesi gereğince süresinde teslim edilmeyen taşınmazın tescili veya davalılara ödenen bedelin ve cezai şartın tahsilini talep etmektedir. Buna göre davacının 4077 sayılı Kanunda belirtilen “Tüketici” tanımına girdiği, davalı müteahhitin ise “satıcı” konumunda olduğu ve uyuşmazlığın bir tüketici işlemi olan taşınmaz satış vaadi sözleşmesinden kaynaklandığı anlaşılmakla, 4077 sayılı Kanun kapsamındaki uyuşmazlığın tüketici mahkemesinde görülüp sonuçlandırılması gerekmektedir.
+SONUÇ: Yukarıda açıklanan nedenlerle; 6100 sayılı HMK’nın 21 ve 22. maddeleri gereğince ... ... 2. Tüketici Mahkemesinin YARGI YERİ OLARAK BELİRLENMESİNE 20/11/2015 gününde oy birliğiyle karar verildi.
