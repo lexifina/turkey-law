@@ -1,0 +1,14 @@
+14. Hukuk Dairesi 2014/14880 E. , 2015/10616 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı vekili tarafından, davalı aleyhine 04.01.2013 gününde verilen dilekçe ile önalım hakkına dayalı tapu iptali ve tescil istenmesi üzerine yapılan duruşma sonunda; davanın açılmamış sayılmasına dair verilen 05.03.2014 günlü hükmün Yargıtayca incelenmesi davacı vekili tarafından istenilmekle süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+_ K A R A R _
+Dava önalım hakkına dayalı tapu iptali ve tescil isteğine ilişkindir.
+Davalı vekili, davanın reddini savunmuştur.
+Mahkemece, davanın açılmamış sayılmasına karar verilmiştir.
+Hükmü, davacı vekili temyiz etmiştir.
+492 sayılı Harçlar Kanunun 30. Maddesi gereğince; "Muhakeme sırasında tesbit olunan değerin, dava dilekçesinde bildirilen değerden fazla olduğu anlaşılırsa, yalnız o celse için muhakemeye devam olunur, takip eden celseye kadar noksan değer üzerinden peşin karar ve ilam harcı tamamlanmadıkça davaya devam olunmaz. (HMK'nın 447/2 maddesi yollamasıyla 150. maddesi) Hukuk Usulü Muhakemeleri Kanunu'nun 409. maddesinde gösterilen süre içinde dosyanın muameleye konulması, noksan olan harcın ödenmesine bağlıdır." Madde metninden eksik harcın tamamlanmaması durumunda öncelikle dosyanın işlemden kaldırılmasına karar verilmesi, yasada belirtilen süre içerisinde eksik harcın tamamlanmaması durumunda davanın açılmamış sayılmasına karar verilmesi gerektiği açıktır.
+Mahkemece, davacıya verilen süre içinde eksik harcın tamamlanmadığı gerekçesiyle davanın açılmamış sayılmasına karar verilmişse de 492 sayılı Harçlar Kanunu’nun 30 ve 32. maddeleri uyarınca davacı, dava harçlarını ödemek zorundadır. 492 sayılı Harçlar Kanunu’nun 30 ve 32. maddelerinde, harcın ödenmemesi halinde yargılamaya devam olunamayacağı ve müteakip işlemlerin yapılamayacağı öngörülmüştür. Dava açılırken peşin olarak ödenmesi gereken harcın eksik ödenmesi halinde, eksik harcın ne şekilde tamamlatılacağı 492 sayılı Harçlar Kanunu’nun 30. maddesinde açıklanmıştır.
+Buna göre dava harçlarının eksik ödendiğinin yargılama sırasında anlaşılması halinde, yalnızca o celseye devam olunur ve davacı tarafa eksik harcı tamamlaması için uygun bir mehil verilir. Harç tamamlanmadıkça yargılamaya devam olunmaz. Mahkemece verilen süre içinde eksik harcın tamamlanmaması halinde, dosyanın işlemden kaldırılmasına karar vermek gerekir. Bu durumda, mahkemece, eksik harcın tamamlatılması için anılan Kanun'un 30. maddesi gereği işlem yapılması gerekirken, yazılı şekilde hüküm kurulması doğru görülmemiştir.
+SONUÇ:Yukarıda yazılı nedenlerle hükmün BOZULMASINA, peşin yatırılan harcın istek halinde yatırana iadesine, kararın tebliğinden itibaren 15 günlük yasal süre içerisinde karar düzeltme yolu açık olmak üzere, 20.11.2015 tarihinde oybirliği ile karar verildi.
