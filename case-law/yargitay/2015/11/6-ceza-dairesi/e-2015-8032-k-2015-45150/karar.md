@@ -1,0 +1,18 @@
+6. Ceza Dairesi 2015/8032 E. , 2015/45150 K.
+
+"İçtihat Metni"Tebliğname No : Kanun Yararına Bozma-2015/305372
+
+Muhtelif suçlardan İzmir Açık Ceza İnfaz Kurumunda hükümlü S.. H..'nın, 24/01/2015 tarihinde özel izne gittiği ve 30/01/2015 tarihinde izinden dönmeyerek firar etmesi eylemi sebebiyle 5275 sayılı Ceza ve Güvenlik Tedbirlerinin İnfazı Hakkında Kanun'un 44/3-ı maddesi uyarınca 11 gün hücre hapsi cezası ile cezalandırılmasına dair aynı Ceza İnfaz Kurumu Disiplin Kurulu Başkanlığının 05/02/2015 tarihli ve 2015/134 sayılı kararına karşı yapılan itirazın, hükümlünün eyleminin izin tecavüzü olduğundan bahisle kabulü ile disiplin kurulu kararının iptaline ilişkin Karşıyaka İnfaz Hakimliğinin 23/02/2015 tarihli ve 2015/277 esas, 2015/320 sayılı kararına yönelik itirazın reddine dair Karşıyaka 2. Ağır Ceza Mahkemesinin 06/03/2015 tarihli ve 2015/455 değişik iş sayılı kararını müteakip, hükümlü S.. H..’nın, 24/01/2015 tarihinde özel izne gittiği ve 30/01/2015 tarihinde izinden dönmeyerek izin tecavüzü eylemi sebebiyle 5275 sayılı Ceza ve Güvenlik Tedbirlerinin İnfazı Hakkında Kanun’un 44/2-ı maddesi uyarınca 5 gün hücre hapsi cezası ile cezalandırılmasına dair İzmir Açık Ceza İnfaz Kurumu Disiplin Kurulu Başkanlığının 16/03/2015 tarihli ve 2015/134 sayılı ek kararına karşı yapılan itirazın reddi ile anılan kararın onanmasına ilişkin Karşıyaka İnfaz Hakimliğinin 07/04/2015 tarihli ve 2015/523 esas, 2015/569 sayılı kararına yönelik itirazın reddine dair KARŞIYAKA 2. Ağır Ceza Mahkemesinin 22/04/2015 tarihli ve 2015/751 değişik iş sayılı kararına karşı Adalet Bakanlığının 31/08/2015 gün ve 2015-E.17668/57205 sayılı kanun yararına bozma istemine dayalı Yargıtay Cumhuriyet Başsavcılığının 28/09/2015 gün ve KYB/2015/305372 sayılı ihbar yazısı ile infaz dosyası 26/10/2015 tarihinde Dairemize gönderilmekle incelendi:
+
+Anılan Yazıda;
+
+(Yargıtay Ceza Genel Kurulunun 18/09/2007 tarihli ve 2007/1-214-181 sayılı kararında belirtildiği üzere infaza ilişkin lehe oluşan hataların kazanılmış hakka konu olmayacağı gözetilerek yapılan incelemede,
+
+İzmir Açık Ceza İnfaz Kurumunda hükümlü olan sanığın özel izinle 24/01/2015 tarihinde 7 gün izne ayrılıp 30/01/2015 tarihinde İzmir açık cezaevinde dönmeyerek 2 gün 20 saat sonra 01/02/2015 tarihinde Aliağa Açık Ceza İnfaz Kurumuna kendiliğinden gelerek teslim olduğu, 5275 sayılı Ceza ve Güvenlik Tedbirlerinin İnfazı Hakkında Kanunu’nun 97. maddesinde:
+“(1) İzinden dönmeyen veya iki günden fazla bir süre geçtikten sonra dönen hükümlüler hakkında Türk Ceza Kanununun 292 nci ve izleyen maddelerinde yazılı hükümler uygulanır.(2) İzin süresini iki gün veya daha az bir süre geçiren hükümlüler hakkında disiplin işlemi yapılır. İzinli iken firar eden hükümlüye bir daha izin verilmez.”
+
+Şeklinde ifadesi ile, firar suçunun oluşması için 2 günden fazla bir sürenin geçmiş olması karşısında hükümlünün 5275 sayılı Ceza ve Güvenlik Tedbirlerinin İnfazı Hakkında Kanun’un 44/3-ı maddesi uyarınca cezalandırılması gerektiğinin gözetilerek itirazın kabulü yerine yazılı şekilde reddine karar verilmesinde isabet görülmemiş olduğundan bahisle 5271 sayılı CMK’nın 309.maddesi uyarınca anılan kararın bozulması) Dairemizden istenilmiş ise de;
+
+TÜ R K M İ L L E T İ A D I N A
+
+Kanun yararına bozma istemine konu hükmün niteliğine, Yargıtay Kanununun 14. maddesi ile Yargıtay Birinci Başkanlık Kurulu'nun 19/01/2015 tarih ve 2015/8 sayılı iş bölümüne ilişkin kararına göre; işin incelenmesi Yüksek 19. Ceza Dairesinin görevine girdiğinden, Dairemizin GÖREVSİZLİĞİNE, dosyanın incelenmek üzere adı geçen Daireye GÖNDERİLMESİNE, 20/11/2015 tarihinde oybirliğiyle karar verildi.
