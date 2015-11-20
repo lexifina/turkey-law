@@ -1,0 +1,18 @@
+20. Hukuk Dairesi 2015/13133 E. , 2015/11570 K.
+
+"İçtihat Metni"MAHKEMESİ : Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki davada Ankara 16. İş Mahkemesi ile Ankara 17. Asliye Hukuk Mahkemelerince ayrı ayrı görevsizlik kararı verilmesi nedeniyle yargı yerinin belirlenmesi için gönderilen dosya içindeki tüm belgeler incelendi, gereği düşünüldü:
+
+K A R A R
+
+Dava, davacının trafik kazası sonucu dava dışı üçüncü kişi için yaptığı sağlık harcamalarının tazmini istemine ilişkindir.
+İş Mahkemesince, uyuşmazlığın iş akdinden veya iş kanunu ile 1479 ve 5510 sayılı kanunlardan kaynaklanmadığı, genel hükümlerden kaynaklandığı gerekçesiyle görevsizlik kararı verilmiştir.
+Asliye Hukuk Mahkemesi ise, tedavi masraflarının SGK tarafından ödenmesi gerektiğine ilişkin uyuşmazlığın 5510 sayılı Kanun hükümlerine dayandığı, bu durumda aynı kanunun 101. maddesi gereğince görevli mahkemenin iş mahkemesi olduğu gerekçesiyle görevsizlik kararı vermiş, kararlar temyiz edilmeksizin kesinleşmiştir.
+5521 sayılı İş Mahkemeleri Kanununun 1 ve 7/3. maddeleri uyarınca iş mahkemeleri, sosyal güvenlik hukukundan kaynaklanan ve sigortalı ile Sosyal Güvenlik Kurumu arasındaki davalara bakmakla da görevlidir. 5510 sayılı Sosyal Sigortalar Kanununun 101. maddesinde ise "bu kanun hükümlerinin uygulanmasıyla ilgili" ortaya çıkan uyuşmazlıkların, iş mahkemelerinde görüleceği belirtilmiştir.
+Dava tarihinde yürürlükte bulunan, 2918 sayılı Karayolları Trafik Kanununun 6111 sayılı Kanunla değişik 98. maddesi, "Trafik kazaları sebebiyle üniversitelere bağlı hastaneler ve diğer bütün resmî ve özel sağlık kurum ve kuruluşlarının sundukları sağlık hizmet bedelleri, kazazedenin sosyal güvencesi olup olmadığına bakılmaksızın Sosyal Güvenlik Kurumu tarafından karşılanır." hükmünü içermektedir. Madde bu konuda açıklık içermese de, "sosyal güvencesi olmayan" kazazedelerin tedavi giderlerinin SGK tarafından, "kendi mevzuatına uygun" olarak karşılanacağı açıktır. Nitekim, daha sonra, sözkonusu maddeye 6645 sayılı Kanun ile ilave yapılarak, bu husus daha açık vurgulanmış ve sağlık hizmet bedellerinin, kazazedenin sosyal güvencesi olup olmadığına bakılmaksızın "genel sağlık sigortalısı sayılanlar için belirlenen sağlık hizmeti geri ödeme usul ve esasları çerçevesinde" Sosyal Güvenlik Kurumu tarafından karşılanacağı belirtilmiştir. Bu nedenlerle, trafik kazası sonucu yapılan sağlık harcamalarının karşılanması prosedürü, doğrudan 5510 sayılı Kanunun ve buna göre çıkarılan yönetmeliklerin uygulanması ile ilgilidir.
+Somut olaya gelince, davacı, trafik kazası sonucu yaralanan üçüncü kişi için sağlık harcamaları yaptığı, ancak 2918 sayılı Kanunun 98. maddesi karşısında SGK'nın sorumlu olduğu sağlık giderlerinin SGK'dan tahsili istemiyle dava açmaktadır. Davacı ile davalı kurum arasında bir haksız fiîl ilişkisi bulunmamaktadır. Başka bir ifadeyle, davalı kurumun sorumluluğu, kurum tarafından gerçekleştirilen bir haksız fiile dayalı bulunmayıp, 2918 sayılı Kanunun 98. madesi atfıyla, kazazedeye 5510 sayılı Kanun çerçevesinde yapılacak tedavi yardımı kapsamı ile ilgilidir. Bu haliyle dava, kapsamını 5510 sayılı Kanunun belirlediği sosyal güvenlik hukukunu ilgilendirmekte olup; uyuşmazlığın, 5521 sayılı İş Mahkemeleri Kanununun 1 ve 7/3. maddeleri ile 5510 sayılı Kanunun 101. maddesi uyarınca, iş (sosyal güvenlik) mahkemesinde çözümlenmesi gerekmektedir.
+Bu durumda uyuşmazlığın Ankara 16. İş Mahkemesinde görülerek sonuçlandırılması gerekir.
+SONUÇ: Yukarıda açıklanan nedenlerle; 6100 sayılı HMK’nın 21 ve 22. maddeleri gereğince Ankara 16. İş Mahkemesinin YARGI YERİ OLARAK BELİRLENMESİNE 20/11/2015 gününde oy birliğiyle karar verildi.
+
+.
