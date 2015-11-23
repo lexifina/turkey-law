@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2015/19958 E. , 2015/20331 K.
+
+"İçtihat Metni"... adına Av. ... ile ... Başkanlığı adına Av. ... arasındaki dava hakkında ... 19. İş Mahkemesinden verilen 09.07.2015 günlü ve 2015/118 E., 2015/337 K. sayılı hükmün, temyizen incelenmesi taraf avukatları tarafından istenilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+
+Dosya arasından, davacının sigorta sürelerinin Kurumca hangi sigortalılık üzerinden kabul edildiği, hangi sigortalılığın ise iptal edildiği anlaşılmamakla, davacının tüm sigortalılık sürelerini gösterir şekilde 506 sayılı Yasa ve 1479 sayılı Yasa kapsamındaki hizmet cetvelleri ile şahsi sicil dosyaları, 506 sayılı yasa kapsamında davacının adına bildirim yapılan işyerlerinin adı ve işyeri numaralarının da belirtilerek temin edilecek şahsi sicil dosyalarının celbi ile davalı kurumdan sorulmak suretiyle temini ve işbu dosyaya ekledikten sonra gönderilmek üzere, dosyanın mahalline GERİ ÇEVRİLMESİNE, bu eksiklik giderilip dosya geldikten sonra temyiz itirazlarının incelenmesine 23.11.2015 gününde oybirliğiyle karar verildi.
