@@ -1,0 +1,13 @@
+12. Hukuk Dairesi 2015/15330 E. , 2015/29090 K.
+
+"İçtihat Metni"MAHKEMESİ : Osmaniye İcra Hukuk Mahkemesi
+TARİHİ : 18/02/2015
+NUMARASI : 2014/279-2015/26
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki alacaklı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Alacaklı tarafından borçlu aleyhine çeke dayalı kambiyo senetlerine mahsus haciz yoluyla icra takibine başlandığı, borçlunun süresi içinde imzaya ve borca itiraz ettiği ve icra hukuk mahmesince borçlunun imzaya itirazının kabulüne, icra takibinin durmasına, alacaklının icra inkar tazminatına ve para cezasına mahkum edilmesine karar verildiği anlaşılmaktadır.
+Sair temyiz itirazların yerinde değil ise de;
+İİK'nun 170/3. maddesi uyarınca; icra mahkemesi, yapacağı inceleme sonucunda inkar edilen imazının borçluya ait olmadığına kanaat getirirse, itirazın kabulüne karar verir. İtirazın kabulü ile takip durur. Aynı maddenin 4. fıkrasında ise; icra mahkemesince itirazın kabulüne karar verilmesi halinde senedi takibe koymada kötüniyetli veya ağır kusuru bulunduğu takdirde alacaklının takip konusu alacağın %20'sinden aşağı olmamak üzere tazminatla sorumlu tutulacağı ve alacağın %10'u oranında da para cezasına mahkum edileceği hususu düzenlenmiştir.
+Somut olayda, imzaya itiraz üzerine icra mahkemesince Adli Tıp Kurumu'ndan alınan raporda imzanın aidiyetinin tespit edilemediğinin belirtildiği, bu rapor esas alınarak imzaya itirazın kabulü ile takibin durmasına ve alacaklının kötüniyet tazminatı ile para cezasına mahkum edilmesine karar verildiği anlaşılmıştır.
+Yukarıda belirtildiği üzere Adli Tıp Kurumu'ndan alınan raporda imzanın aidiyeti tespit edilememiş olmakla alacaklının tazminat ve para cezası ile sorumlu tutulması isabetsiz olup, kararın belirtilen nedenlerle bozulması gerekir ise de, anılan yanlışlığın giderilmesi yeniden yargılama yapılmasını zorunlu kılmadığından kararın düzeltilerek onanması gerekmiştir.
+SONUÇ: Alacaklının temyiz itirazlarının kısmen kabulü ile Osmaniye İcra Hukuk Mahkemesi'nin 18/02/2015 tarih ve 2014/279 E.-2015/26 K. sayılı kararının hüküm bülümünün ikinci maddesinde yer alan tazminat ve para cezası ile ilgili bölümün karar metninden çıkarılmasına ve kararın düzeltilmiş bu şekliyle İİK'nun 366. ve HUMK’nun 438. maddeleri uyarınca (ONANMASINA), mahkeme kararı düzeltilerek onandığından harç alınmasına yer olmadığına, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 23/11/2015 gününde oybirliğiyle karar verildi.
