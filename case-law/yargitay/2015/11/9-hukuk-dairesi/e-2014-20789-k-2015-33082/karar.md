@@ -1,0 +1,26 @@
+9. Hukuk Dairesi 2014/20789 E. , 2015/33082 K.
+
+"İçtihat Metni"MAHKEMESİ : BAKIRKÖY 4. İŞ MAHKEMESİ
+TARİHİ : 18/02/2014
+NUMARASI : 2011/582-2014/51
+
+Y A R G I T A Y K A R A R I
+
+A) Davacı İsteminin Özeti
+Davacı, davalıya ait TV kanalında .. olarak çalışırken iş sözleşmesinin haksız şekilde feshedildiğini iddia ederek, fazla çalışma ücreti ve genel tatil ücretinin ödetilmesini istemiştir.
+B) Davalı Cevabının Özeti
+Davalı .. A.Ş. vekili, davacının fazla çalışma yapmadığını ve genel tatil çalışmaları karşılığının ödendiğini savunarak, davanın reddini istemiştir.
+C) Yerel Mahkeme Kararının Özeti
+Mahkemece yapılan yargılama sonunda, davacının işçilik alacakları 4857 sayılı İş Kanunu hükümleri uyarınca hesaplanarak hüküm altına alınmış ve davanın kısmen kabulüne karar verilmiştir.
+D) Temyiz
+Kararı, davalı vekili temyiz etmiştir.
+E) Gerekçe
+6100 sayılı HMK.’un 33. Maddesi uyarınca “Hâkim, Türk hukukunu resen uygular”. Uygulanacak hukuk kuralının da olaya uygulanabilmesi ve uyuşmazlığın bu kural kapsamında kalması gerekir.
+Buna göre Kanunun kapsamında kalan işyerleri Türkiye’de yayınlanan gazete ve mevkutelerle haber ve fotoğraf ajansları olarak sıralanabilir. Kanunda bahsi geçen “gazete” ve “mevkute” gibi kavramların nesne anlamında olmadığı günlük gazete ya da daha uzun dönemsel yayınların basıldığı yer olan işletmenin anlaşılması gerektiği açıktır. Bununla birlikte gazete ve dönemsel yayının Türkiye’de yayınlanması bir başka zorunluluktur. Bahsi geçen dört tür işyerinde fikir ve sanat işlerinde ücret karşılığı çalışanlar, Kanunda gazeteci olarak adlandırılmıştır.
+Günlük veya çok kısa aralıklarla yayınlanan, günlük haber ileten, nispeten büyük boyutta basılı eser olarak tanımlanabilen gazetenin umuma hitap etmesi ve devamlılık göstermesi gerekir. Gazetenin yayınlanması bir başka anlatımla basılıp çoğaltılması gerekirse de, günümüzde teknoloji ve iletişimin geldiği nokta itibarıyla, gazetenin nesne olarak basımı ve dağıtımı bir zorunluluk değildir. Gazetenin elektronik ortamda, umuma açık olarak yayınlanması ve okuyucunun yararlanmasına sunulması da mümkündür. Dairemizce elektronik gazetelerin yayın koordinatörlüğünü yapan çalışanın, 5953 sayılı Yasa kapsamında gazeteci olduğu kabul edilmiştir (Yargıtay 9. HD. 17.4.2007 gün 2006/33909 E, 2007/11104 K.).
+Fikir ve sanat işinde çalışma ölçütü, gazetecilik mesleğinin yerine getirilmesine dair ve doğrudan doğruya söz konusu alanlarda çalışmayı ifade eder. Buna göre, yazar, muhabir, redaktör, düzeltmen, çevirmen, fotoğrafçı, kameraman, ressam, karikatürist gibi çalışanlar gazetecilik mesleği ile doğrudan doğruya ilgili olup, gazeteci olarak değerlendirilmelidir. Ancak aynı tür işyerlerinde teknik sorumlu, şoför, sekreter, muhasebe elemanı, satış ve pazarlama gibi işlerde çalışanlar gazeteci olarak değerlendirilemezler.
+Öte yandan 3984 sayılı Radyo ve Televizyonların Kuruluş ve Yayınları Hakkında Kanunun 38 inci maddesinde, özel radyo ve televizyonların haberle ilgili birimlerinde çalışanların da 5953 sayılı Kanunun kapsamında olduğunu açıklanmıştır. Özel radyo ve televizyonların haberle ilgili birimlerinde çalışanlar yönünden fikir ve sanat işi yapma koşulu söz konusu değildir. Ancak haberle ilgili birimde çalışma kavramı, haberin oluşumuna doğrudan katkı sağlama olarak değerlendirilmelidir. Buna göre haber müdürü, muhabir, foto muhabiri, spiker, haber kameramanı gibi çalışanlar gazeteci olarak değerlendirilmelidir. Bununla birlikte, uplink görevlisi, şoför, diğer teknik ve idari personelin, haberin oluşumuna doğrudan katkıları olmadığından gazeteci kavramına dahil değildirler.
+Günlük veya çok kısa aralıklarla yayımlanan, günlük haber ileten nispeten büyük boyutta basılı eser olarak tanımlanabilen gazetenin umuma hitap etmesi ve devamlılık göstermesi gerekir. Gazetenin yayınlanması bir başka anlatımla basılıp çoğaltılması gerekirse de, günümüzde teknoloji ve iletişimin geldiği nokta itibarıyla, gazetenin nesne olarak basımı ve dağıtımı bir zorunluluk değildir. Gazetenin elektronik ortamda, umuma açık olarak yayınlanması ve okuyucunun yararlanmasına sunulması da mümkündür. Dairemizce elektronik gazetelerin yayın koordinatörlüğünü yapan bir çalışanın 5953 sayılı Basın Mesleğinde Çalışanlarla Çalıştırılanlar Arasındaki Münasebetlerin Tanzimi Hakkında Kanunun kapsamında gazeteci olduğu kabul edilmiştir (Yargıtay 9. HD. 17.4.2007 gün 2006/ 33909 E, 2007/11104 K.).
+Somut uyuşmazlıkta davacı davalı işverene ait TV kanalında yayın akışı planlayıcısı olarak çalışmıştır. Davalının basın faaliyeti ile iştigal ettiği, davacının da yayın akışı planlayıcısı olarak fikir ve sanat işi kapsamında çalıştığı, basın çalışanı olduğu ve Basın İş Kanunu kapsamında kaldığı, davacının işçilik alacaklarının bu yasa hükümleri dikkate alınarak hesaplanması ve hüküm altına alınması gerektiği açıktır. Mahkemece davacının kapsamında kalmadığı 4857 sayılı İş Kanunu hükümlerine göre alacaklarının belirlenerek hüküm altına alınması hatalıdır.
+F) Sonuç
+Temyiz olunan kararın, yukarıda yazılı nedenlerden dolayı BOZULMASINA, bozma sebebine göre sair temyiz itirazlarının şimdilik incelemesine yer olmadığına, peşin alınan temyiz harcının istek hâlinde ilgiliye iadesine, 23.11.2015 tarihinde oybirliği ile karar verildi.
