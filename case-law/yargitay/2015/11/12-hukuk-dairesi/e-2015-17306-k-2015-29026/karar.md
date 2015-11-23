@@ -1,0 +1,9 @@
+12. Hukuk Dairesi 2015/17306 E. , 2015/29026 K.
+
+"İçtihat Metni"MAHKEMESİ:İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki taraflarca istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Alacaklı tarafından borçlu aleyhine başlatılan ilamsız takipte, borçlunun süresi içinde yetkiye, borca itirazı üzerine takibin durduğu, alacaklının icra mahkemesinde başvurarak itirazın kaldırılmasını talep ettiği, mahkemece borçlunun yetki itirazının yerinde görülerek yetkili icra dairesinin ... İcra Müdürlüğü olarak tespitine karar verdiği kararın alacaklı ve borçlu tarafça temyiz edildiği görülmektedir.
+Borçlunun süresi içinde icra dairesine yaptığı itirazında; icra müdürlüğünün yetkisiz olduğunu İİK gereğince takibin borçlunun ikametgahı icra müdürlüğünde yapılabileceğini belirttiği ancak; borçlunun itirazında yetkili icra dairesini bildirmediği görülmektedir.
+HMK'nun 19/2. maddesine göre yetki itirazında bulunanın yetkili icra dairesini doğru olarak göstermesi gerekir. Aksi halde geçerli bir yetki itirazının varlığından söz edilemez. O halde mahkemece yetki itirazının kaldırılmasına ilişkin talebin kabul edilerek diğer itirazlarının incelenmesi gerekirken ... İcra Müdürlüğünün yetkili olduğunun tespitine karar verilmesi isabetsiz olup bozmayı gerektirmiştir.
+SONUÇ: Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), borçlunun temyiz itirazlarının bozma nedenine göre bu aşamada incelenmesine yer olmadığına, peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 23/11/2015 gününde oybirliğiyle karar verildi.
