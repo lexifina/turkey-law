@@ -1,0 +1,4 @@
+10. Hukuk Dairesi 2015/17338 E. , 2015/20192 K.
+
+"İçtihat Metni"... adına Av. ... ile 1-... Başkanlığı adına Av. ... 2-... adına Av. ... aralarındaki dava hakkında ... 1. Asliye Hukuk (İş) Mahkemesinden verilen 20.01.2015 günlü ve 2006/683-2015/54 sayılı hükmün, davacı ve davalılardan ... Başkanlığı avukatları tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Karar gerekçesinde bahsi geçen 24/11/2011 tarihli Sosyal Sigortalar Kurumu Yoklama Memurları Tarafından Düzenlenen İşyeri Durum Tespit Tutanağını da içerir şekilde ekleriyle ilgili Kurum Raporu ve 22.10.2004 tarihli işe giriş bildirgesinin okunaklı bir suretinin dosya arasına alınarak, iş bu dosyaya eklendikten sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, bu eksiklik giderilip dosya geldikten sonra temyiz itirazlarının incelenmesine 23.11.2015 gününde oybirliğiyle karar verildi.
