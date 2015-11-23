@@ -1,0 +1,16 @@
+19. Hukuk Dairesi 2015/2578 E. , 2015/15224 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki itirazın iptali davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı mahkemenin görevsizliğine yönelik olarak verilen hükmün süresi içinde davacı vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+
+- K A R A R -
+
+Davacı vekili, müvekkili banka tarafından davalıya kredi kartı teslim edildiğini, davalı yanca kullanılan kredi kartından kaynaklı borcun ödenmediğini, hesabın kat edilerek davalı borçluya ihtarname keşide edildiğini, alacağın tahsili için davalı aleyhine girişilen icra takibinin kısmi itiraz sonucu durduğunu ileri sürerek itirazın iptali ile takibin devamına ve icra inkar tazminatına karar verilmesini talep ve dava etmiştir.
+Mahkemece, somut olayda uyuşmazlık, davacı banka tarafından çıkartılan kredi kartının kullanılmasından kaynaklanmakta olup, kart çıkaran banka tarafından açılan bu davada 5464 sayılı Kanunun 44/2. maddesinde 1086 sayılı HUMK'na atıf yapıldığı, 6100 sayılı HMK'nın 2. maddesi gereğince uyuşmazlıkta görevli mahkemenin asliye hukuk mahkemeleri olduğu gerekçesiyle dava dilekçesinin görev yönünden reddine,...Asliye Hukuk Mahkemesinin görevli olduğunun tespitine, karar kesinleştiğinde ve talep halinde dosyanın görevli ve yetkili ... Nöbetçi Asliye Hukuk Mahkemesine gönderilmesine karar verilmiş, hüküm davacı banka vekilince temyiz edilmiştir.
+Taraflar arasındaki uyuşmazlık, kredi kartı borcundan kaynaklanmaktadır.
+28.05.2014'te yürürlüğe giren 6502 sayılı Tüketicinin Korunması Hakkındaki Kanun'un 3/1-k maddesinde “tüketici”, ticari veya mesleki olmayan amaçlarla hareket eden gerçek veya tüzel kişi olarak, 3/1-e maddesinde ise “tüketici işlemi”, mal veya hizmet piyasalarında kamu tüzel kişileri de dahil olmak üzere ticari veya mesleki amaçlarla hareket veya onun adına ya da hesabına hareket eden gerçek veya tüzel kişiler ile tüketiciler arasında kurulan eser, taşıma, simsarlık, sigorta, vekalet, bankacılık ve benzeri sözleşmeler de dahil olmak üzere her türlü sözleşme ve hukuki işlem olarak ifade edilmiştir.
+Yine anılan Yasanın 73/1 maddesinde tüketici işlemleri ile tüketiciye yönelik uygulamalardan doğabilecek uyuşmazlıklara ilişkin davalarda tüketici mahkemelerinin görevli olduğu, 83/2 maddesinde ise taraflardan birini tüketicinin oluşturduğu işlemler ile ilgili diğer kanunlarda düzenleme olmasının bu işlemin tüketici işlemi sayılmasını ve bu kanunun göreve ve yetkiye ilişkin hükümlerinin uygulanmasını engellemeyeceği hükme bağlanmıştır.
+Yukarıdaki açıklamalardan sonra somut olaya dönersek; itirazın iptali davası, 17.09.2014 tarihinde açılmıştır.
+Davacı bankanın alacağı, kredi kartı üyelik sözleşmesinden kaynaklanmaktadır. Bu durumda tüketici işlemi niteliğindeki kredi kartı üyelik sözleşmesinden kaynaklanan alacak istemiyle ilgili olarak dava tarihi itibariyle Tüketici Mahkemesi'nin görevli olduğu gözetilerek Tüketici Mahkemesine görevsizlik kararı verilmesi gerekirken yanılgılı değerlendirme sonucu yazılı şekilde Asliye Hukuk Mahkemesine görevsizlik verilmesi usul ve yasaya aykırıdır.
+SONUÇ: Yukarıda açıklanan nedenlerle kararın BOZULMASINA, peşin harcın istek halinde iadesine, 23.11.2015 gününde oybirliğiyle karar verildi.
