@@ -1,0 +1,8 @@
+10. Hukuk Dairesi 2014/16266 E. , 2015/20183 K.
+
+"İçtihat Metni"... Başkanlığı adına Av. ... ile ... adına Av. ... aralarıındaki dava hakkında ... 1. Asliye Hukuk (İş) Mahkemesi'nden verilen 04.03.2014 günlü ve 2012/574 E. - 2014/151 K. sayılı hükmün, davacı Kurum avukatı tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Dosyaya sunulan tabloda, ... sigortalısı ...’ün hak sahipleri ...’e bağlanan ölüm aylıklarının peşin değer hesabının gösterildiği, peşin değer tutarının yarı değer olarak hesaplandığının bildirildiği, olayın iş kazası olduğuna dair Kurum raporunun sunulduğu anlaşılmış olmakla,
+a. Ölen sigortalının hak sahiplerine ölüm aylığı mı yoksa iş kazası ölüm geliri mi bağlandığı, dosyaya sunulan tablo eklenerek, tabloda gösterilen miktarların ölüm aylığına mı yoksa ölüm gelirine mi ilişkin olduğu,
+b. Kısa vadeli sigorta kolundan iş kazası ölüm geliri bağlanmış ise, gelir bağlama kararı ve gelir başlangıç tarihinde geçerli ilk peşin sermaye değerli gelir miktarları,
+c. Hem ölüm aylığı hem de ölüm gelirinin bağlandığının bildirilmesi halinde 5510 sayılı Yasa'nın 54. maddesinin (506 sayılı Yasa'nın 92.) ölüm aylığına mı yoksa gelire mi uygulandığı, iş kazası sigorta kolundan bağlanan gelire uygulandığının bildirilmesi hâlinde, gelir başlangıç tarihinde 54. madde uygulanmış hâliyle ilk peşin sermaye değerli gelir miktarları ile indirim tarihine kadar ödenen gelir (fiili ödeme) miktarları,
+Davacı Kurum'dan sorularak, ilgili belgeler eklendikten sonra gönderilmesi için dosyanın mahalline GERİ ÇEVRİLMESİNE, temyiz itirazlarının bu noksanlıklar giderilip dosya geldikten sonra incelenmesine, 23.11.2015 gününde oybirliğiyle karar verildi.
