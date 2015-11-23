@@ -1,0 +1,16 @@
+8. Ceza Dairesi 2015/14337 E. , 2015/24962 K.
+
+"İçtihat Metni"İhbarname No : KYB - 2015/312165
+
+Kumar oynanması için yer ve imkan sağlama suçundan sanık A.. Y..’ın, 5237 sayılı Türk Ceza Kanunu’nun 228/1, 62 ve 52/2. maddeleri uyarınca 25 gün hapis ve 80,00 Türk lirası adli para cezası ile cezalandırılmasına, 5271 sayılı Ceza Muhakemesi Kanunu'nun 231/5. maddeleri gereğince hükmün açıklanmasının geri bırakılmasına, 5 yıl denetim süresi belirlenmesine dair Bakırköy 9. Sulh Ceza Mahkemesinin 12.02.2013 tarihli ve 2012/1886 esas, 2013/245 sayılı kararını müteakip, sanığın deneme süresi içerisinde yeni bir suç işlemesi nedeniyle anılan Mahkeme tarafından daha önce verilen hükmün açıklanmasına, sanığın 5237 sayılı Kanunun 228/1, 62 ve 52/2. maddeleri uyarınca 25 gün hapis ve 80 Türk lirası adli para cezası ile cezalandırılmasına dair BAKIRKÖY 55. Asliye Ceza Mahkemesinin 13.03.2015 tarihli ve 2014/1073 esas, 2015/220 sayılı kararını kapsayan dosyası ile ilgili olarak;
+Dosya kapsamına göre, 5237 sayılı Türk Ceza Kanunu'nun 50/3. bendinde yer alan "Daha önce hapis cezasına mahkûm edilmemiş olmak koşuluyla, mahkûm olunan otuz gün ve daha az süreli hapis cezası ile fiili işlediği tarihte onsekiz yaşını doldurmamış veya altmışbeş yaşını bitirmiş bulunanların mahkûm edildiği bir yıl veya daha az süreli hapis cezası, birinci fıkrada yazılı seçenek yaptırımlardan birine çevrilir." şeklindeki düzenleme karşısında, daha önce hapis cezasına mahkûm edilmemiş bulunan sanık hakkında tayin olunan 25 gün kısa süreli hapis cezasının 50/1. maddede öngörülen seçenek yaptırımlardan birine çevrilmesinde zorunluluk olduğunun gözetil- memesinde isabet görülmediğinden bahisle 5271 sayılı CMK.nun 309. maddesi uyarınca anılan kararın bozulması lüzumu Yüksek Adalet Bakanlığı Ceza İşleri Genel Mü- dürlüğünün 08.09.2015 gün ve 58962 sayılı kanun yararına bozma istemine atfen Yargıtay Cumhuriyet Başsavcılığının 06.10.2015 gün ve KYB/2015-312165 sayılı ihbarnamesi ile dairemize tevdii kılınmakla incelendi.
+
+TÜRK MİLLETİ ADINA
+
+Gereği görüşülüp düşünüldü:
+
+Daha önce hapis cezasına mahkum edilmemiş olan hükümlü hakkında,
+
+5237 sayılı TCK.nun 228/1, 62 maddeleri uyarınca hükmedilen 25 gün hapis cezasının, TCK.nun 50/3. maddesi uyarınca, TCK.nun 50/1. maddesinde belirtilen seçenek yap- tırımlardan birine çevrilmesi zorunluluğunun gözetilmemesi,
+
+Yasaya aykırı ve Adalet Bakanlığı'nın Kanun Yararına Bozma istemine dayalı Yargıtay Cumhuriyet Başsavcılığının ihbarname içeriği bu itibarla yerinde görüldüğünden Bakırköy 55. Asliye Ceza Mahkemesinin 13.03.2015 gün, 2014/1073 esas, 2015/220 sayılı kararının CMK.nun 309. maddesi uyarınca (BOZULMASINA), hükümlü hakkında 5237 sayılı TCK.nun 228/1, 62/1. maddeleri uyarınca tayin edilen 25 gün hapis cezasının, 5237 sayılı TCK.nun 50/3. madde ve fıkrası yollamasıyla aynı yasanın 50/1. maddesi uyarınca suçlunun kişiliği, şahsi ve ekonomik durumu gözetilerek, TCK.nun 52/2. maddesi gereğince günlüğü 20 TL'den 500 TL adli para cezasına çevrilmesine, adli para cezasının ödenmemesi halinde 5275 sayılı Yasanın 106/3 mad- desi uyarınca işlem yapılmasına, infazın bu şekilde yapılmasına, dosyanın Adalet Ba- kanlığına gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına tevdiine, 23.11.2015 gününde oybirliğiyle karar verildi.
