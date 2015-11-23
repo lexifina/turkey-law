@@ -1,0 +1,13 @@
+4. Hukuk Dairesi 2015/13385 E. , 2015/13448 K.
+
+"İçtihat Metni"MAHKEMESİ : İstanbul 6. Asliye Hukuk Mahkemesi
+TARİHİ : 16/02/2015
+NUMARASI : 2015/45-2015/17
+
+Davacı F.. E.. vekili Avukat Burhanettin tarafından, davalı İ.. E.. aleyhine 23/01/2015 gününde verilen dilekçe ile maddi ve manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; mahkemenin görevsizliğine dair verilen 16/02/2015 günlü kararın Yargıtay’ca duruşmalı olarak incelenmesi davacı vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne görevsizliğe dair işlerde duruşma yapılamayacağından istemin reddine karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dava, haksız ihtiyati haciz nedeniyle uğranılan maddi ve manevi zararın ödetilmesi istemine ilişkindir. Mahkemece, görev yönünden davanın usulden reddine karar verilmiş; karar, davacı tarafından temyiz edilmiştir.
+Davacı, kendi imzası kullanılarak oluşturulan bonoya dayalı olarak davalı tarafından haksız ihtiyati haciz kararı alınarak hakkında haksız takip yapıldığını, maddi ve manevi zararları oluştuğunu belirterek uğradığı zararların ödetilmesini istemiştir.
+Davalı, senedi davacının işlerini yürütmek için vekalet verdiği akrabasından aldığını, senedi davalının düzenlemediğini belirterek davanın reddini istemiştir.
+Mahkemece, uyuşmazlığın bonodan kaynaklandığı, davanın ticari dava sayılması gerektiği, uyuşmazlığın çözümünün Asliye Ticaret Mahkemesinin görevinde olduğu belirtilerek davanın usulden reddine karar verilmiş; hüküm, davacı tarafından temyiz edilmiştir.
+Dosya kapsamından; dava konusu 03/09/2013 keşide, 03/11/2013 vade tarihli, 35.000,00 TL bedelli, keşidecisi davacı F.. E.., lehtarı İ.. E.. olan bonoya istinaden davalı tarafından, İstanbul 6.Asliye Ticaret Mahkemesi’nin 13/02/2014 gün ve 2014/72-69 D. İş Es.-Kar. sayılı kararı ile ihtiyati haciz kararı alındığı, ardından İstanbul 33. İcra Müdürlüğü'nün 2014/3501 Es. sayılı dosyası ile icra takibi başlatıldığı, İstanbul 6. İcra Mahkemesinin 2014/166-558 E.-K. sayılı dosyasındaki 04/06/2014 tarihli kararıyla davacının borca ve imzaya itirazı kabul edilerek takibin durdurulmasına karar verildiği anlaşılmaktadır. Dava, haksız haciz nedenine dayalı olarak açılmış olan maddi ve manevi tazminat istemine ilişkin olup davaya bakmakla genel mahkeme olan Asliye Hukuk Mahkemesi görevlidir. Mahkemece işin esasının incelenmesi gerekirken yazılı şekilde görev yönünden davanın usulden reddine karar verilmiş olması usul ve yasaya aykırı bulunduğundan kararın bozulması gerekmiştir.
+SONUÇ: Temyiz olunan kararın yukarıda gösterilen nedenle BOZULMASINA ve peşin alınan harcın istek halinde geri verilmesine 23/11/2015 gününde oybirliğiyle karar verildi.
