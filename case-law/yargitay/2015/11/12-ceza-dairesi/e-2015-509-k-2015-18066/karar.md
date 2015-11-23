@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2015/509 E. , 2015/18066 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+
+Davacının tazminat talebinin kısmen kabulüne ilişkin hüküm, davalı vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Gerekçeli karar başlığında ‘’dava’’ yerine ‘’suç’’ ibaresine yer verilmiş olması ve ''22/08/2013'' olan dava tarihinin ''06/09/2013'' olarak yazılmış olması mahallinde düzeltilmesi mümkün yazım yanlışlığı olarak kabul edilmiş ve maddi tazminatın, davacının gözaltına alındığı 10.01.2013 tarihi ile tahliye olduğu 21.02.2013 tarihleri arasında tutuklu kalınan 42 gün yerine, 40 gün üzerinden hesaplandığının dikkate alınmaması suretiyle eksik maddi tazminata hükmedilmesi, temyiz edenin sıfatına göre bozma nedeni yapılmamıştır.
+Yapılan incelemeye, toplanıp karar yerinde gösterilen delillere, incelenen dosya kapsamına göre, davalı vekilinin sair temyiz itirazlarının reddine, ancak;
+Dava dilekçesinde, tahliye tarihinden itibaren faiz talebinde bulunulmasına rağmen, davacı lehine hükmolunan maddi ve manevi tazminatlar için gözaltına alınma tarihinden itibaren faize hükmedilmesi,
+İsabetsiz olup, davalı vekilinin temyiz itirazları bu nedenle yerinde görüldüğünden hükmün 5320 sayılı Kanunun 8/1. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince BOZULMASINA, ancak yeniden yargılamayı gerektirmeyen bu hususun aynı Kanunun 322. maddesine göre düzeltilmesi mümkün bulunduğundan, hükmün 1. fıkrasının (a ve b) bentlerinde davacı lehine hükmolunan maddi ve manevi tazminatların faize ilişkin kısmında yer alan ''gözaltına alma tarihi olan 10/01/2013'' ibaresi çıkartılıp yerine ''tahliye tarihi olan 21/02/2013'' ibaresinin yazılması suretiyle sair yönleri usul ve kanuna uygun olan hükmün isteme uygun olarak DÜZELTİLEREK ONANMASINA, 23.11.2015 tarihinde oybirliğiyle karar verildi.
