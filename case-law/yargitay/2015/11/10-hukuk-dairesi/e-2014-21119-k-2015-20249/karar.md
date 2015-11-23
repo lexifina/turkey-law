@@ -1,0 +1,14 @@
+10. Hukuk Dairesi 2014/21119 E. , 2015/20249 K.
+
+"İçtihat Metni"
+Mahkemesi : Bakırköy 17. İş Mahkemesi
+Tarihi : 22.04.2014
+No : 2013/1063-2014/181
+
+Dava, yersiz aylıkların tahsili amacıyla yapılan icra takibinde, itirazın iptali, takibin devamı ve icra inkar tazminatı istemine ilişkindir.
+Mahkemece, itirazın iptali yönünden davanın kabulune, icra inkar tazminatı yönünden talebin reddine karar verilmiştir.
+Hükmün, davacı Kurum vekili ve davalı tarafından temyiz edilmesi üzerine temyiz isteklerinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+Davalıya yersiz ödendiği ileri sürülen aylıklarının yasal faiziyle birlikte kendisinden geri alınması için başlatılan icra takibine yönelik itiraz üzerine açılan davanın yasal dayanaklarından olan 2004 sayılı İcra ve İflas Kanununun icra takip tarihinde yürürlükte olan 67. maddesinin ikinci fıkrasında, borçlunun itirazının haksızlığına karar verilirse alacaklı yararına ve istem üzerine tarafların durumuna, davanın ve hüküm altına alınan şeyin tahammülüne göre, hüküm altına alınan tutarın %40’ından aşağı olmamak üzere uygun bir tazminata karar verileceği yönünde düzenleme öngörülmüştür. İtirazın iptali davalarında icra inkâr tazminatına hükmedilebilmesi için, diğer koşulların yanında takibe konu alacağın likit olması da zorunludur. Anılan tür bir alacaktan söz edilebilmesi için ise gerçek tutarın belli ve sabit olması veya borçlu tarafından belirlenebilmesi için alacağın tüm unsurlarının bilinmesi ya da bilinebilecek durumda bulunması gereklidir. Buna göre, alacağın likit nitelikte olduğunun kabulü için borçlu tarafından tutarın araştırılarak belirlenmesi olanağının varlığı yeterlidir.
+Yukarıdaki açıklamalar ışığında dava değerlendirildiğinde, asıl alacak niteliğindeki yersiz ödenen ve icra takibine konu yapılan aylığın, takip ve dava tarihi itibarıyla varlığı ve tutarının belli ve sabit dolayısıyla, likit nitelikte olduğu belirgin bulunduğundan, davacı alacaklı Kurum yararına icra inkar tazminatıyla sorumluluğuna karar verilmesi gerekirken, mahkemece bu talebin reddedilmesi usûl ve yasaya aykırı olup, bozma nedenidir.
+Ne var ki, bu yanlışlığın giderilmesi, yeniden yargılamayı gerektirmediğinden, hüküm bozulmamalı, 01.10.2011 tarihinde yürürlüğe giren 6100 sayılı Hukuk Usulü Muhakemeleri Kanunu’nun geçici 3. maddesi yollaması ile 1086 sayılı Hukuk Usulü Muhakemeleri Kanununun 438. maddesi gereğince düzeltilerek onanmalıdır.
+SONUÇ : Hükümdeki, “Alacak likit ve hesaplanabilir kabul edilmediğinden icra inkar tazminatı talebinin reddine” kısmının çıkarılarak yerine, “Asıl alacağın %40’ı oranında icra inkâr tazminatının davalıdan alınarak davacı Kuruma verilmesine” sözcüklerinin yazılmasına ve hükmün bu şekli ile DÜZELTİLEREK ONANMASINA, aşağıda yazılı temyiz harcının davalıdan alınmasına, 23.11.2015 gününde oybirliğiyle karar verildi.
