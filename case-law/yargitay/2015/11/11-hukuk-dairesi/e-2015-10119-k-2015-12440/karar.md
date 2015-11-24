@@ -1,0 +1,14 @@
+11. Hukuk Dairesi 2015/10119 E. , 2015/12440 K.
+
+"İçtihat Metni"MAHKEMESİ : KEÇİBORLU ASLİYE HUKUK MAHKEMESİ
+TARİHİ : 27/11/2014
+NUMARASI : 2013/22-2014/200
+
+Taraflar arasında görülen davada Keçiborlu Asliye Hukuk Mahkemesi’nce verilen 27/11/2014 tarih ve 2013/22-2014/200 sayılı kararın Yargıtayca incelenmesi davacı vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, müvekkili ile davalı arasındaki nakliye sözleşmesi gereği davalı ait emtianın Isparta Bulgaristan-Rusya arası taşındığını, navlun bedelinin ödenmediğini, navlun bedelinin tahsili için yapılan icra takibine davalının haksız olarak itiraz ettiğini ileri sürerek, itirazın iptali ile takibin devamına, %20 oranında icra inkar tazminatına karar verilmesini talep ve dava etmiştir.
+Davalı vekili, müvekkili ile davacı arasında herhangi bir sözleşme ilişkisi bulunmadığını, taşıma masraflarının alıcıya ait olduğunu savunarak, davanın reddi ile %20'den aşağı olmamak üzere kötü niyet tazminatına karar verilmesini istemiştir.
+Mahkemece, iddia, savunma ve tüm dosya kapsamına göre, davalı tarafın navlun ödeme yükümlüsü olduğuna ilişkin delil bulunmadığı, davacının davasını ispat edemediği gerekçesiyle, davanın reddine, alacağın % 20 oranında icra inkar tazminatının davacıdan tahsiline karar verilmiştir.
+Kararı, davacı vekili temyiz etmiştir.
+1- Dava dosyası içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre davacı vekilinin aşağıdaki bendin kapsamı dışında kalan sair temyiz itirazları yerinde değildir.
+2- Dava, taşıma hizmeti karşılığında düzenlenen faturaya dayalı icra takibine vaki itirazın iptali istemine ilişkindir. Mahkemece, davanın reddedildiğinden davalı lehine kötüniyet tazminatına hükmedilmiştir. Davacı aleyhine kötüniyet tazminatına hükmedilebilmesi için, davacının yaptığı icra takibinin haksız olması yeterli olmayıp aynı zamanda bu icra takibinin kötüniyetli olarak yapıldığının ispat edilmesi gerekir. Dosya kapsamında davacının kötüniyetle takip başlattığını gösteren bir delil bulunmadığından davalının kötüniyet tazminatı isteminin reddi gerekirken yazılı şekilde kabulüne karar verilmesi doğru olmamış, bozmayı gerektirmiştir.
+SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle davacı vekilinin diğer temyiz itirazlarının REDDİNE, (2) nolu bentte açıklanan nedenlerle davacı vekilinin temyiz itirazlarının kabulü ile kararın davacı yararına BOZULMASINA, ödediği temyiz peşin harcın isteği halinde temyiz edene iadesine, 24/11/2015 tarihinde oybirliğiyle karar verildi.
