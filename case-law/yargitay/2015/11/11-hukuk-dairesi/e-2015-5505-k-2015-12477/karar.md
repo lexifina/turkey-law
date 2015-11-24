@@ -1,0 +1,13 @@
+11. Hukuk Dairesi 2015/5505 E. , 2015/12477 K.
+
+"İçtihat Metni"MAHKEMESİ : İSTANBUL (KAPATILAN) 46. ASLİYE TİCARET MAHKEMESİ
+TARİHİ : 14/03/2013
+NUMARASI : 2010/509-2013/60
+
+Taraflar arasında görülen davada İstanbul (Kapatılan) 46. Asliye Ticaret Mahkemesi’nce verilen 14/03/2013 gün ve 2010/509-2013/60 sayılı kararı bozan Daire’nin 23/12/2014 gün ve 2014/10958-2014/20311 sayılı kararı aleyhinde taraf vekilleri tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği görüşülüp düşünüldü:
+Davacı vekili, 2006 yılı yatırım programı kapsamında yer alan "Mevcut Bilgisayar Yenilenmesi" projesinin davalı tarafın ihtiyaçlarını da kapsayacak şekilde yapılması konusunda taraflar arası 26/07/2006 tarihli "Bilgisayar Sistemi Kurulum Protokolü" (BİSKİP) imzalandığı, bilahare davacı ile dava dışı S... Bilişim Teknolojileri San. Tic. A.Ş. arasında 17/04/2008 tarihinde 1.099.000,00 TL bedelli sözleşme imzalandığını, tarafların ortak olarak oluşturdukları komisyon tarafından yapılan çalışmalar neticesinde 12/07/2010 tarihinde Hizmet İşleri Kabul Tutanağı düzenlendiğini, düzenlenen bu tutanak doğrultusunda davacının dava dışı yüklenici firmaya hak ediş bakiyesini ödediğini, proje kapsamında davacı tarafından 1.134.818,00 TL harcama yapıldığını, taraflar arasında 26/07/2006 tarihinde düzenlenen protokolün ilgili maddeleri gereği, davacının yaptığı harcamaların yarısından da davalının sorumlu olduğunu ileri sürerek 567.409,00 TL+KDV'nin talep tarihi olan 26/08/2010 tarihinden itibaren işlemek üzere en yüksek ticari temerrüt faizi ile davalıdan tahsilini talep ve dava etmiştir.
+Davalı vekili, davanın reddini istemiştir.
+Mahkemece, davanın kısmen kabulüne dair verilen karar taraf vekillerinin temyizi üzerine Dairemizce bozulmuştur.
+Taraf vekilleri, bu kez karar düzeltme isteminde bulunmuştur.
+Yargıtay ilamında benimsenen gerektirici sebeplere göre, taraf vekillerinin HUMK’nın 440. maddesinde sayılan hallerden hiçbirini ihtiva etmeyen karar düzeltme isteğinin reddi gerekir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, taraf vekillerinin karar düzeltme isteğinin HUMK’nın 442. maddesi gereğince REDDİNE, alınması gereken 57,60 TL karar düzeltme harcı peşin ödenmiş olduğundan yeniden alınmasına yer olmadığına, 3506 sayılı Yasa ile değiştirilen HUMK'nın 442/3. maddesi hükmü uyarınca, takdiren 251,00 TL para cezasının karar düzeltilmesini isteyenlerden alınarak Hazine’ye gelir kaydedilmesine, 24/11/2015 tarihinde oybirliğiyle karar verildi.
