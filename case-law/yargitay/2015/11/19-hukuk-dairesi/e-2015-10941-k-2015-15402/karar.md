@@ -1,0 +1,5 @@
+19. Hukuk Dairesi 2015/10941 E. , 2015/15402 K.
+
+"İçtihat Metni"Davacı ........... San. Tic. Ltd. Şti. vek. Av. B.. K.. ile davalılar 1-Ç.. A.. vek. Av. H.. Ç.. 2-Y.. H.. vek. Av. S.I.arasında görülen dava hakkında Bursa 1. Asliye Ticaret Mahkemesinden verilen 02/10/2014 gün ve 2014/1307 - 2014/379 E.K. sayılı hükmün onanmasına ilişkin Dairemizin 13/04/2015 gün ve 2015/325 - 2015/5352 E.K. sayılı ilamına karşı davacı ve davalılardan Y.. H.. ve Ç.. A.. vekilleri tarafından süresi içinde karar düzeltme yoluna başvurulmuş olmakla dosya incelendi, gereği konuşulup düşünüldü:
+- K A R A R -
+Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre, Hukuk Usulü Muhakemeleri Kanununun 440.maddesinde sayılan hallerden hiçbirisine uymayan davacı ve davalılardan Y.. H.. ve Ç.. A.. vekillerinin karar düzeltme isteminin REDDİNE, takdiren 248.00'er TL. para cezasının karar düzeltme isteyenlerden alınarak Hazineye gelir kaydedilmesine, 24.11.2015 gününde oybirliğiyle karar verildi.
