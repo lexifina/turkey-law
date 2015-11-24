@@ -1,0 +1,14 @@
+16. Ceza Dairesi 2015/6549 E. , 2015/4446 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Suç : Silahlı terör örgütüne üye olmamakla birlikte terör örgütü adına suç işlemek, Terör örgütünün propagandasını yapmak
+Hüküm : Terör örgütünün propagandasını yapmak suçundan; Hükmün açıklamasının geri bırakılmasına
+TCK'nın 314/3 ve 220/6. maddeleri delaletiyle aynı Kanunun 314/2, 3713 sayılı Kanunun 5, TCK'nın 220/6, 62, 53, 58, 63. maddeleri uyarınca mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+Sanık hakkında propaganda suçundan açıklanması geri bırakılan hükümle ilgili itiraz kanun yolu uyarınca değerlendirme yapılarak ret kararı verildiği anlaşılmakla, temyiz incelemesinin silahlı terör örgütüne üye olmamakla birlikte terör örgütü adına suç işleme suçuyla sınırlı tutularak yapılan incelemede;
+Sanığın örgüt adına işlediği görevi yaptırmamak için direnme ile 2911 sayılı Kanunun 32/1 ve 33/1. maddelerine aykırılık suçlarının hükümden sonra yürürlüğe giren 6459 sayılı Kanunun 8. maddesi ile 3713 sayılı Kanunun 7. maddesine eklenen 4. fıkra kapsamında sayılan suçlardan olmadığı belirlenerek yapılan incelemede;
+Sanık hakkında silahlı terör örgütüne üye olmamakla birlikte örgüt adına suç işleme suçundan temel ceza tayin edildikten sonra öncelikle TCK'nın 220/6. maddesindeki indirim uygulandıktan sonra 3713 sayılı Kanunun 5. maddesindeki artırımın uygulanması gerektiği gözetilmeyerek yazılı şekilde hüküm kurulması sonuca etkili görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafiinin yerinde görülmeyen diğer temyiz itirazlarının reddine, ancak ;
+Anayasa Mahkemesinin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarih, 2014/140 E., 2015/85 sayılı iptal kararı ile TCK'nın 53-1 maddesindeki bazı düzenlemelerin iptal edilmiş olması nedeniyle bu karar doğrultusunda hüküm kurulmasında zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılama yapılması gerektirmeyen bu hususun aynı Kanunun 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan hükümdeki TCK'nın 53. maddesinin uygulanmasına ilişkin kısımlarının bütünüyle çıkarılarak "Anayasa Mahkemesinin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarih, 2014/140 E., 2015/85 sayılı iptal kararı doğrultusunda yürürlükte bulunan TCK'nın 53/1. maddesinin sanık hakkında uygulanmasına" denilmek suretiyle sair yönleri usul ve kanuna uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 24.11.2015 tarihinde oybirliğiyle karar verildi.
