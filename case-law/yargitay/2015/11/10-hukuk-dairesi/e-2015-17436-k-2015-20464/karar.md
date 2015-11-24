@@ -1,0 +1,22 @@
+10. Hukuk Dairesi 2015/17436 E. , 2015/20464 K.
+
+"İçtihat Metni"Mahkemesi : İstanbul 13. İş Mahkemesi
+Tarihi : 28.01.2015
+No : 2011/1316-2015/42
+
+Dava, hizmet süresinin tespiti istemine ilişkindir.
+Mahkemece, hükümde belirtilen gerekçelerle, davanın kabulüne karar verilmiştir.
+Hükmün, davalı Kurum vekili tarafından temyiz edilmesi üzerine temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi tarafından hazırlanan raporla dosyadaki kâğıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+1-Dosyadaki yazılara, toplanan delillere ve hükmün dayandığı gerektirici sebeplere göre, davalı Kurum vekilinin sair temyiz itirazlarının reddi gerekir.
+2-6552 sayılı Kanunun 11.09.2014 günü yürürlüğe giren 64. maddesiyle 5521 sayılı İş Mahkemeleri Kanunu'nun 7. maddesine eklenen 4. fıkrada, hizmet akdine tabi çalışmaları nedeniyle zorunlu sigortalılık sürelerinin tespiti talebi ile işveren aleyhine açılan davalarda, davanın Kuruma re'sen ihbar edileceği, ihbar üzerine davaya davalı yanında fer'î müdahil olarak katılan Kurumun, yanında katıldığı taraf başvurmasa dahi kanun yoluna başvurabileceği belirtilmiştir.
+6552 sayılı Kanun ile ilgili olarak öncesinde Türkiye Büyük Millet Meclisine sunulan hükümet teklifinde, söz konusu düzenleme 54. madde olarak yer almış, izleyen 55. maddede “5521 sayılı Kanuna aşağıdaki geçici madde eklenmiştir.” denildikten sonra “7'nci maddeye bu Kanunla eklenen dördüncü fıkra hükmü, bu maddenin yürürlüğe girdiği tarihten önce açılmış olan davalarda da uygulanır.” hükmü geçici 3. madde olarak öngörülmüş, ancak yasalaşma aşamasında anılan geçici madde çıkarılıp 6552 sayılı Kanun'da bu türden düzenlemeye yer verilmemiştir.
+Diğer taraftan, 5521 sayılı Kanunun 15. maddesinde, bu Kanunda açıklık bulunmayan durumlarda Hukuk Muhakemeleri Usulü Kanunu hükümlerinin uygulanacağı, 01.10.2011 günü yürürlüğe giren 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 66. maddesinde, üçüncü kişinin, davayı kazanmasında hukuki yararı bulunan taraf yanında ve ona yardımcı olmak amacıyla, tahkikat sona erinceye kadar,
+fer’î müdahil olarak davada yer alabileceği, 447/2. maddesinde, mevzuatta, yürürlükten kaldırılan 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu'na yapılan yollamaların, Hukuk Muhakemeleri Kanunu'nun bu hükümlerin karşılığını oluşturan maddelerine yapılmış sayılacağı, 448. maddesinde, bu Kanun hükümlerinin, tamamlanmış işlemleri etkilememek kaydıyla derhâl uygulanacağı açıklanmıştır.
+Şu durumda, hizmet tespiti davalarında Kurumun fer'î müdahilliğine ilişkin hükmün geçmişe yürütüleceği yönündeki düzenlemenin kanun koyucu tarafından benimsenmemiş olması, ayrıca ve özellikle yukarıda değinilen 448. madde kapsamında, Kurum bakımından taraf oluşumu gerçekleştiğinden tamamlanmamış işlemden söz edilemeyeceğinin de belirgin bulunması karşısında 5521 sayılı Kanunun 7. maddesine eklenen 4. fıkranın 11.09.2014 tarihinden önce açılan davalarda uygulanamayacağı açıktır.
+Somut olayda, mahkemece davalı Sosyal Güvenlik Kurumu Başkanlığı'nın fer'i müdahil olarak benimsenip, yargılama gideri ve vekalet ücretini davalıya yükletilmesi bozma sebebidir.
+Ne var ki; bu konuların düzeltilmesi, yeniden yargılama yapılmasını gerektirmediğinden, hüküm bozulmamalı, 01.10.2011 tarihinde yürürlüğe giren 6100 sayılı Hukuk Muhakemeleri Kanunu'nun geçici 3. maddesi yollamasıyla 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu'nun 438. maddesi gereğince düzeltilerek onanmalıdır.
+SONUÇ : Yukarıda açıklanan nedenlerle,
+1-Karar başlığında yer alan "FERİ MÜDAHİL" sözcüklerinin silinerek yerine "DAVALI" sözcüğünün yazılmasına,
+2-Hüküm fıkrasının harç hesaplamasına ilişkin 2 .bendinde yer alan "davalı " ibaresinin yanına "E.. Ç.. " sözcüklerinin yazılmasına,
+3-Hüküm fıkrasının vekalet ücretine ilişkin 3. bendinin silinerek, yerine “...Davacı kendisini vekille temsil ettirmiş olduğundan karar tarihinde yürürlükte bulunan A.A.Ü.T gereğince hesaplanan 1.500,00 TL vekalet ücretinin davalılar E.. Ç.. ve Sosyal Güvenlik Kurumu'ndan müştereken ve müteselsilen tahsiliyle davacı tarafa ödenmesine”, sözcüklerinin yazılmasına
+4-Hüküm fıkrasının yargılama giderine ilişkin 4.üncü bendin silinerek yerine "Davacı vekili tarafından yatırılan 36,50 TL harç giderinin davalı E.. Ç.. 'dan 300,00 TL bilirkişi ücreti ve 147,10 TL posta masrafı toplamı olan 447,10 TL yargılama giderinin davalılardan müştereken ve müteselsilen tahsili ile davacıya verilmesine, " sözcüklerinin eklenmesine ve hükmün bu şekliyle DÜZELTİLEREK ONANMASINA, 24.11.2015 gününde oybirliğiyle karar verildi.
