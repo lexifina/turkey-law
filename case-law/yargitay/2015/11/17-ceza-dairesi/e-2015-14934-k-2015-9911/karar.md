@@ -1,0 +1,21 @@
+17. Ceza Dairesi 2015/14934 E. , 2015/9911 K.
+
+"İçtihat Metni"MAHKEMESİ : Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık, konut dokunulmazlığını bozma, kamu görevlisine hakaret ve görevi yaptırmamak için direnme
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle incelenerek, gereği görüşülüp düşünüldü:
+A-Sanıklar.... ve... hakkında hırsızlık, sanıklar... ve... hakkında kamu görevlisine hakaret ve görevi yaptırmamak için direnme suçlarından kurulan hükümlerin incelenmesinde;
+Sanıkla...ve ...'ın adli sicil kayıtlarına göre tekerrüre esas alınan mahkumiyet hükümlerinden daha ağır ceza ihtiva eden mahkumiyet hükümlerinin bulunduğu gözetilmeden yazılı şekilde TCK'nın 58. maddenin uygulanması karşı temyiz olmadığından bozma nedeni yapılmamıştır.
+Sanık ...'nın polis memurlarına direnmesi esnasında, elindeki bıçağı savurarak polis memurlarından ... ve ...'ın yaralanmasına sebep olduğu ve sanık ...'ın yerden aldığı taşları olay yerinde bulunan polis memurlarına doğru fırlattığının anlaşılması karşısında; sanıklar ... ve ... hakkında görevi yaptırmamak için direnme suçunun TCK'nın 43/2. maddesi kapsamında işlendiği ve TCK'nın 43/2. maddesi gereğince cezadan artırım yapılması gerektiği halde yazılı şekilde hüküm kurulması karşı temyiz olmadığından bozma nedeni yapılmamıştır.
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye, uyulan bozmaya ve hakimin takdirine göre; suçların sanıklar tarafından işlendiğini kabulde usul ve yasaya aykırılık bulunmadığı anlaşıldığından, diğer temyiz nedenleri yerinde görülmemiştir.
+Ancak;
+T.C. Anayasa Mahkemesi'nin, TCK'nın 53. maddesine ilişkin olan, 2014/140 Esas ve 2015/85 Karar sayılı iptal kararının, 24.11.2015 gün ve 29542 sayılı Resmi Gazete'de yayımlanmış olması nedeniyle iptal kararı doğrultusunda TCK'nın 53. maddesindeki hak yoksunluklarının yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanıklar ... ve... müdafilerinin temyiz nedenleri bu bakımdan yerinde görülmüş olduğundan, hükümlerin açıklanan nedenle isteme aykırı olarak BOZULMASINA, bozma nedeni yeniden yargılama yapılmasını gerektirmediğinden, 5320 sayılı Yasa'nın 8/1. maddesi yollamasıyla 1412 sayılı CMUK’nun 322. maddesinin verdiği yetkiye dayanılarak, hüküm fıkrasından “ TCK'nın 53. maddesinin uygulanmasına” ilişkin bölümün çıkartılarak, yerine “T.C. Anayasa Mahkemesi'nin, TCK'nın 53. maddesine ilişkin olan, 2014/140 Esas ve 2015/85 Karar sayılı iptal kararının 24.11.2015 gün ve 29542 sayılı Resmi Gazete'de yayımlanmış olmasından kaynaklanan zorunluluk nedeniyle; "TCK'nın 53. maddesinin uygulanmasına ilişkin olan tüm kısımların" hükümden çıkartılması ile yerine "TCK'nın 53. maddesinin Anayasa Mahkemesi'nin 2014/140 Esas ve 2015/85 Karar sayılı iptal kararı da gözetilmek suretiyle uygulanmasına" cümlesinin eklenmesi suretiyle, eleştiri dışında diğer yönleri usul ve yasaya uygun bulunan hükümlerin DÜZELTİLEREK ONANMASINA,
+B-Sanıklar... ve... hakkında konut dokunulmazlığını bozmak suçundan kurulan hükmün incelenmesine gelince;
+Sanıklar ...ve...'ın adli sicil kayıtlarına göre tekerrüre esas alınan mahkumiyet hükümlerinden daha ağır ceza ihtiva eden mahkumiyet hükümlerinin bulunduğu gözetilmeden yazılı şekilde TCK'nın 58. maddenin uygulanması karşı temyiz olmadığından bozma nedeni yapılmamıştır.
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye, uyulan bozmaya ve hakimin takdirine göre; suçun sanıklar tarafından işlendiğini kabulde usul ve yasaya aykırılık bulunmadığı anlaşıldığından, diğer temyiz nedenleri yerinde görülmemiştir.
+Ancak;
+1-Suçun birden fazla kişi tarafından işlendiği halde TCK'nın 119/1-c maddesi ile uygulama yapılmaması,
+2-T.C. Anayasa Mahkemesi'nin, TCK'nın 53. maddesine ilişkin olan, 2014/140 Esas ve 2015/85 Karar sayılı iptal kararının, 24.11.2015 gün ve 29542 sayılı Resmi Gazete'de yayımlanmış olması nedeniyle iptal kararı doğrultusunda TCK'nın 53. maddesindeki hak yoksunluklarının yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, Üst Cumhuriyet Savcısı ile sanıklar ...ve...müdafilerinin temyiz nedenleri bu bakımdan yerinde görülmüş olduğundan, hükmün açıklanan nedenlerle isteme uygun olarak BOZULMASINA, 24.11.2015 tarihinde oybirliğiyle karar verildi.
