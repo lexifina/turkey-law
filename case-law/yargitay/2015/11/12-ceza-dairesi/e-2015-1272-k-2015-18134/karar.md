@@ -1,0 +1,7 @@
+12. Ceza Dairesi 2015/1272 E. , 2015/18134 K.
+
+"İçtihat Metni"Mahkemesi : Ağır Ceza Mahkemesi
+
+Davacı vekilinin 06.08.2013 tarihli dilekçesi ile müvekkili davacının bir suç soruşturması nedeniyle tutuklu kaldığını, yapılan yargılama sonunda üzerine atılı suçtan beraatine hükmedildiğini belirterek CMK’nın 141. ve devamı maddeleri gereğince maddi ve manevi tazminat istemine ilişkin açılan davanın mahkemece reddine ilişkin hüküm, davacı vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Davacı hakkında, tazminat davasına dayanak teşkil eden ... Ağır Ceza Mahkemesinin, 2012/41 Esas - 2012/62 Karar sayılı ceza dosyasında yapılan yargılama sonunda eyleminin TCK'nın 27/2. maddesi kapsamında olduğu belirtilerek ceza verilmesine yer olmadığına karar verildiği Dairemizin 14.05.2012 tarih ve 2011/6479 Esas - 2012/12071 sayılı Kararı emsal alınarak ve CMK'nın 144. maddesinde tazminat verilemeyecek kişiler arasında hakkında ceza verilmesine yer olmadığına karar verilenlerin sayıldığının anlaşılması karşısında davanın reddine karar verilmesinde isabetsizlik görülmemekle,
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, davacı vekilinin temyiz itirazlarının reddiyle hükmün, isteme uygun olarak ONANMASINA, 24.11.2015 tarihinde oy birliğiyle karar verildi.
