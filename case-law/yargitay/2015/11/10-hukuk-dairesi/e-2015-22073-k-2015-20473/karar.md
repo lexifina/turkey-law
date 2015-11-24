@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2015/22073 E. , 2015/20473 K.
+
+"İçtihat Metni" ... Av. ... ile ... Başkanlığı adına Av. ... 2- ... Klima Havalandırma Ltd. Şti. adına Av. ... arasındaki dava hakkında ... 12. İş Mahkemesi tarafından verilen 10.06.2014 günlü 2010/91 Esas 2014/403 Karar sayılı hükmün Dairemizin 01.12.2014 tarih ve 2014/20530 Esas 2014/25250 Karar sayılı ilâmı ile düzeltilerek onanmasına karar verilmiştir. Davalılardan ... Klima Havalandırma Ltd. Şti. avukatı tarafından kararın düzeltilmesi istenilmiş olmakla dosya incelendi gereği konuşulup düşünüldü.
+5521 sayılı İş Mahkemeleri Kanunu'nun 8. maddesinin son fıkrası hükmüne göre İş Mahkemelerinden verilen kararlara karşı karar düzeltme yoluna başvurulamayacağı gibi, yasal düzenlemeler gözetildiğinde. Dairemizin kararında maddi hatanın bulunmadığı hususu da gözetildiğinde, davalılardan ... Klima Havalandırma Ltd. Şti. avukatının karar düzeltme isteği niteliğini taşıyan başvurusunun reddi gerekir.
+SONUÇ: Yukarıda yazılı sebepten ötürü karar düzeltme talebinin REDDİNE, 24.11.2015 gününde oybirliğiyle karar verildi.
