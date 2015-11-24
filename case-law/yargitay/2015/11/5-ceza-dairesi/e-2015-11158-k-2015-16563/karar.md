@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2015/11158 E. , 2015/16563 K.
+
+"İçtihat Metni"Kullanmak için uyuşturucu veya uyarıcı madde kabul etme veya bulundurma suçundan sanık ...'nin yapılan yargılanması sırasında; Kocaeli 4. Asliye Ceza Mahkemesiyle İstanbul Anadolu 64. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve İstanbul Anadolu 64. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Kocaeli 4. Asliye Ceza Mahkemesinin 27/05/2015 gün ve 2015/404 E. 2015/292 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 24/11/2015 tarihinde oybirliğiyle karar verildi.
