@@ -1,0 +1,5 @@
+17. Hukuk Dairesi 2015/14344 E. , 2015/12648 K.
+
+"İçtihat Metni"Davacı...'a vekaleten ... ile davalılar ... ve ... arasındaki dava hakkında ... 9.Asliye Hukuk Mahkemesinden verilen 03.07.2014 gün ve 2013 /315 Esas ve 2014/325 Karar sayılı hüküm, Dairemizin 02.06.2015 gün ve 2014/24495 Esas-2015/8120 sayılı kararı ile Bozulmuş, süresi içinde davalı ... vekili tarafından kararın düzeltilmesi istenilmiş olmakla, dosya incelendi, gereği düşünüldü:
+- K A R A R -
+Dosya içeriğine, Yargıtay ilamında benimsenen gerektirici sebeplere göre 6100 sayılı Hukuk Muhakemeleri Kanunu'nun geçici 3.maddesi 2.fıkrası delaletiyle 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu (HUMK’nın)nun 440.maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteğinin REDDİNE, aynı Yasanın 442. maddesi uyarınca 251,00 TL para cezasının davalı Fuad Okay Gökakın'dan alınarak Hazineye gelir kaydettirilmesine ve aşağıda dökümü yazılı 57,60 TL red harcının karar düzeltme isteyen davalı Fuad Okay Gökakın'dan alınmasına 24/11/2015 tarihinde oybirliğiyle karar verildi.
