@@ -1,0 +1,10 @@
+16. Hukuk Dairesi 2015/15088 E. , 2015/14004 K.
+
+"İçtihat Metni"MAHKEMESİ : KOCAELİ KADASTRO MAHKEMESİ
+TARİHİ : 27/05/2015
+NUMARASI : 2013/46-2015/72
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kullanım kadastrosu sırasında D.Köyü çalışma alanında bulunan 161 ada 1 parsel sayılı 18.696,61 metrekare yüzölçümündeki taşınmaz, kadastro tutanağının beyanlar hanesine, 6831 sayılı Yasa'nın 2/B maddesi uyarınca orman sınırları dışına çıkarıldığı, 2005 yılından beri A.. T.. ve arkadaşları, 1980 yılından beri ölü Şerife Emre ve 1985 yılından beri Fatma Zihniye kullanımında olduğu şerhi yazılarak tarla vasfıyla Hazine adına tespit edilmiştir. Davacı A.. T.. ve arkadaşları, taşınmazın yalnızca kendi fiili kullanımlarında bulunduğu iddiasına dayanarak beyanlar hanesinden Şerife Emre Yalçın ve Fatma Zihniye kullanımında olduğu şerhinin çıkarılması istemiyle dava açmışlardır. Mahkemece yapılan yargılama sonunda davanın kabulüne, 161 ada 1 parsel sayılı taşınmazın kadastro tespitinin iptali ile, kadastro tutanağının beyanlar hanesine "iş bu taşınmazın 2005 yılından beri ölü Ali Osman evlatları Ahmet, Salih, Sevil ve S.. T..'nin kullanımındadır. 1995 yılında Ali Osman oğlu S.. T.. tarafından taşınmaz üzerine ahır yapılmıştır, taşınmazın tamamı 6831 sayılı Kanun'un 2/B maddesi gereği Hazine adına orman sınırı dışına çıkarılmıştır." ibaresi eklenerek tarla niteliği ile Hazine adına tapuya kayıt ve tesciline karar verilmiş; hüküm, davalılar F.. Y.. ve arkadaşları vekili ile M.. K.. ve arkadaşları vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, temyiz karar harcı peşin yatırıldığından harç alınmasına yer olmadığına,
+24.11.2015 gününde oybirliği ile karar verildi.
