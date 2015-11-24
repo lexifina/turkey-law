@@ -1,0 +1,10 @@
+12. Hukuk Dairesi 2015/24352 E. , 2015/29167 K.
+
+"İçtihat Metni"MAHKEMESİ:İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki borçlu ... ve alacaklı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+1-Borçlu ...’ın temyiz itirazlarının incelenmesinde;
+Tarafların iddia ve savunmalarına, dosya içeriğindeki bilgi ve belgelere ve kararın gerekçesine göre borçlunun temyiz itirazlarının (REDDİNE);
+2- Alacaklının temyiz itirazlarının incelenmesinde;Sair temyiz itirazları yerinde değilse de;İİK'nun 134/8. maddesinde; "İhalenin feshini şikayet yolu ile talep eden ilgili, vaki yolsuzluk neticesinde kendi menfaatlerinin muhtel olduğunu ispata mecburdur" düzenlemesi yer almaktadır.
+Yerleşik Yargıtay uygulamasına göre satış bedelinin muhammen bedelin yüzde yüzünün üstünde olması halinde zarar unsuru oluşmayacağından, ihalede zarar unsurunun gerçekleşmediğinin kabulü gerekir.
+Somut olayda, 90 ada 14 parsel sayılı, 46.740 TL muhammen bedelli taşınmazın 49.100 TL'ye satıldığı ve dolayısıyla satış bedelinin taşınmazın muhammen bedelinin üzerinde olduğu, kıymet takdirine de usulünce yapılmış bir şikayetin bulunmadığı anlaşılmaktadır. Bu durumda şikayetçilerin anılan taşınmaz yönünden ihalenin feshini istemekte hukuki yararı yoktur.O halde Mahkemece muhammen bedelin üzerinde satışı yapılan 90 ada 14 parsel yönünden ihalenin feshi isteminin reddi gerekir iken söz konusu taşınmaz yönünden de istemin kabulü yönünde hüküm tesisi isabetsizdir.SONUÇ : Alacaklının temyiz itirazlarının kısmen kabulü ile mahkeme kararının yukarıda (2) nolu bentte yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 24/11/2015 gününde oybirliğiyle karar verildi.
