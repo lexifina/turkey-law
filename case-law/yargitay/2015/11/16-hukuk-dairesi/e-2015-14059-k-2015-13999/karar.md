@@ -1,0 +1,11 @@
+16. Hukuk Dairesi 2015/14059 E. , 2015/13999 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ: ANTALYA 2. ASLİYE HUKUK MAHKEMESİ
+TARİHİ : 11/11/2014
+NUMARASI : 2011/235-2014/512
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kullanım kadastrosu sırasında Hisarçandır Köyü çalışma alanında bulunan 243 ada 2 parsel sayılı 1.342,94 metrekare yüzölçümündeki taşınmaz, kadastro tutanağının beyanlar hanesine, 6831 sayılı Yasa'nın 2/B maddesi uyarınca orman sınırları dışına çıkarıldığı ve 1992 yılından itibaren 1/8 hisseyle Ş.. E.., Şükran Altuğ, M.. A.., F.. A.., D.. K.., R.. D.., Dudu Darbaş, A.. D..'ın fiili kullanımında bulunduğu şerhi yazılarak tarla vasfıyla Hazine adına tespit edilmiştir. Davacı M..C.., taşınmazın içinde evi olduğu ve yaklaşık 500 metrekarelik alanın kendi fiili kullanımında bulunduğu iddiasına dayanarak beyanlar hanesine bu kısmın şerh verilmesi istemiyle dava açmıştır. Mahkemece yapılan yargılama sonunda 243 ada 2 parsel numaralı taşınmazda muhtesat bilgileri kısmındaki şerhin iptali ile iptal edilen bu şerhin yerine, karara ekli fen bilirkişisi tarafından düzenlenmiş 11.02.2014 tarihli rapor ekindeki krokide (A) harfi ile gösterilen 378,94 metrekarelik kısımdaki zilyedliğin ve muhtesatların davacı C..oğlu 1970 doğumlu M.. C..'na ait olduğu, taşınmazın kalan bölümlerinin ise 1/8 hisseler ile R.. evlatları 1958 doğumlu Ş.. E.., 1966 doğumlu Ş.. A.., 1962 doğumlu M.. A.., 1955 doğumlu F.. A.., 1953 doğumlu D.. K.. ile Mehmet evlatları 1961 doğumlu R.. D.., 1965 doğumlu Mehmet kızı D.. U.. (Darbaş) ile 1963 doğumlu A.. D..'ın 1992 yılından beri kullanımında olduğu şeklindeki şerhin yine beyanlar hanesine tesciline karar verilmiş; hüküm, davalılar M.. A.., F.. A.. ve D.. K.. tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, temyiz karar harcı peşin yatırıldığından harç alınmasına yer olmadığına, 24.11.2015 gününde oybirliği ile karar verildi.
