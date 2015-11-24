@@ -1,0 +1,18 @@
+17. Ceza Dairesi 2015/6584 E. , 2015/9917 K.
+
+"İçtihat Metni"MAHKEMESİ : Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık, suç eşyasının satın alınması veya kabul edilmesi
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle incelenerek, gereği görüşülüp düşünüldü:
+1-Sanık... hakkında kurulan hükmün yapılan incelemesinde;
+Sanık hakkında mala zarar verme suçundan zamanaşımı süresince işlem yapılması olanaklı görülmüştür.
+Dosya ve duruşma tutanakları içeriğine,toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre; suçun sanık tarafından işlendiğini kabulde ve nitelendirmede usul ve yasaya aykırılık bulunmadığı anlaşıldığından, diğer temyiz nedenleri yerinde görülmemiştir.
+Ancak;
+1-T.C. Anayasa Mahkemesi'nin, TCK'nın 53. maddesine ilişkin olan, 2014/140 Esas ve 2015/85 Karar sayılı iptal kararının, 24.11.2015 gün ve 29542 sayılı Resmi Gazete'de yayımlanmış olması nedeniyle iptal kararı doğrultusunda TCK'nın 53. maddesindeki hak yoksunluklarının yeniden değerlendirilmesinde zorunluluk bulunması,
+2-Yargılama giderlerinin her bir sanığın sebep olduğu tutar kadar ayrı ayrı yükletilmesi gerektiği gözetilmeden, “eşit” alınmasına karar verilmesi suretiyle 5271 sayılı CMK’nın 326/2. maddesine aykırı davranılması,
+Bozmayı gerektirmiş, sanık ... müdafinin temyiz nedenleri bu bakımdan yerinde görülmüş olduğundan, hükmün açıklanan nedenle tebliğnameye aykırı olarak BOZULMASINA, bozma nedeni yeniden yargılama yapılmasını gerektirmediğinden, 5320 sayılı Yasa'nın 8/1. maddesi yollamasıyla 1412 sayılı CMUK’nun 322. maddesinin verdiği yetkiye dayanılarak, hüküm fıkrasından “T.C. Anayasa Mahkemesi'nin, TCK'nın 53. maddesine ilişkin olan, 2014/140 Esas ve 2015/85 Karar sayılı iptal kararının 24.11.2015 gün ve 29542 sayılı Resmi Gazete'de yayımlanmış olmasından kaynaklanan zorunluluk nedeniyle; "TCK'nın 53. maddesinin uygulanmasına ilişkin olan tüm kısımların ve yargılama giderlerine” ilişkin bölümler çıkartılarak, yerlerine “TCK'nın 53. maddesinin Anayasa Mahkemesi'nin 2014/140 Esas ve 2015/85 Karar sayılı iptal kararı da gözetilmek suretiyle
+uygulanmasına ve yargılama giderlerinin sanığın payı oranında 412 TL olarak alınmasına” cümlesi yazılmak suretiyle, diğer yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA,
+2-Sanık... hakkında kurulan hükmün yapılan incelemesinde;
+Sanık... 'ın 2010 yılı nisan ayında müşteki ... 'ın evinden kombi çalıp, sanık ... 'e sattığından bahisle dava açıldığı, sanık... 'in 5237 sayılı TCK'nın 165. maddesinde düzenlenen suç eşyasının satın alnması veya kabul edilmesi suçundan mahkum olduğu, dosya kapsamındaki beyanlarından sanık ... sanık ... birden fazla kez bu şekilde kombi sattığının iddia olunduğunun anlaşıldığı, Uyap'tan yapılan incelemede sanık ... hakkında aynı şekilde ve aynı tarihlerde müştekileri farklı olmakla birlikte hırsızlık suçundan sanık olan... tarafından satıldığı anlaşılmakla sanık ... hakkında 5237 sayılı TCK'nın 165. maddesinden işlem yapıldığı, bir kısmından beraat edip, bir kısmından da mahkum olduğunun anlaşılması karşısında; suç tarihleri gözönüne alınarak, sanık ... tarafından satıldığı anlaşılan sanığın eylemleri için aynı Yasa'nın 43. maddesi kapsamında değerlendirme yapılmasının gerekmesi nedeniyle, sanık... 'in bu suça ilişkin tüm dosyaları tespit edilerek, aslı ya da onaylı örnekleri dosya içerisinde bulundurulup; deliller bir bütün halinde değerlendirilip, sonucuna göre hüküm kurulması gerektiğinin gözetilmemesi,
+Bozmayı gerektirmiş, sanık... 'in temyiz nedenleri bu bakımdan yerinde görülmüş olduğundan, hükmün açıklanan nedenle tebliğnameye aykırı olarak BOZULMASINA, 24.11.2015 tarihinde oybirliğiyle karar verildi.
