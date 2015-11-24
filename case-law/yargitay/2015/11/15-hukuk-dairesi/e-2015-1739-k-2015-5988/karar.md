@@ -1,0 +1,14 @@
+15. Hukuk Dairesi 2015/1739 E. , 2015/5988 K.
+
+"İçtihat Metni"Mahkemesi :Şanlıurfa 2. Asliye Hukuk Hakimliği
+Tarihi :18.12.2014
+Numarası :2012/542-2014/823
+
+Yukarıda tarih ve numarası yazılı hükmün temyizen tetkiki davacı vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+
+- K A R A R -
+
+Dava, eser sözleşmesinden kaynaklanan hakedişe dahil edilmeyen imalât bedeli ile haksız yapılan kesintinin, sözleşmede adet olarak kararlaştırılan baca elemanlarının adet yerine metre fiyatıyla ödenmesinden kaynaklanan fark alacağının tahsiline karar verilmesi istemiyle açılmıştır. Davalı cevabında, sözleşme eki Yapım İşleri Genel Şartnamesi hükümlerince düzenlenen hakedişlere usulüne uygun itirazı bulunmadığından davanın reddini savunmuştur. Mahkemece davanın savunma doğrultusunda reddine karar verilmiş, karar davacı vekilince temyiz edilmiştir.
+Taraflar arasında düzenlenen 19.04.2011 tarihli sözleşmenin 8.2.1. maddesinde Yapım İşleri Genel Şartnamesi'nin sözleşme eklerinden olduğu belirtilmiştir. Bu Şartname'nin 40. maddesinde yüklenicinin ara hakedişlere itirazı bulunduğu takdirde hakedişin bir örneğini idareye verdiği “... tarihli dilekçemde yazılıp itirazi kayıtla” şerhi vermek suretiyle itiraz etmesi gerekir. Aksi takdirde hakediş yüklenici bakımından kesinleşir. Mahkemece hakedişe dahil edilen miktarlar yönünden şartnamenin belirtilen hükmüne göre davanın reddine karar verilmesi isabetli ise de; davada hakedişe dahil edilmeyen imalât bedellerinden kaynaklanan alacakların da ödenmesi istenmiştir. Hakedişe dahil edilmeyen imalâtlar yönünden ayrıca itiraza gerek olmayıp zamanaşımı süresince bu işlerin bedeli istenebilir. Dairemizin yerleşen uygulaması da bu doğrultudadır. O halde mahkemece yapılması gereken iş, 6100 sayılı HMK'nın 266 ve devamı maddeleri uyarınca uzman bilirkişilerle mahallinde inceleme yapılarak davada istenilen kalemler yönünden hakedişe girenler ile hakedişe dahil edilmeyen imalâtların ayrımı yaptırılmalı, hakedişte yer alanlar yönünden (18.000,00 TL kesinti ile baca malzemelerine ilişkin fiyat farkı 44.000,00 TL vb.) usulüne uygun itirazı bulunmadığından reddine, hakedişe girmeyen imalâtlar için ise anılan Şartname'nin 22 ve 23. maddelerinde gösterilen yönteme göre bedeli hesaplanarak varsa alacağı hüküm altına alınmalıdır.
+Bu hususlar üzerinde durulmadan eksik inceleme ile verilen karar usul ve yasaya aykırı olmuş, kararın bozulması gerekmiştir.
+SONUÇ:Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarının kabulü ile hükmün davacı yararına BOZULMASINA, ödediği temyiz peşin harcının istek halinde temyiz eden davacıya geri verilmesine, karara karşı tebliğ tarihinden itibaren 15 gün içinde karar düzeltme isteminde bulunulabileceğine 24.11.2015 gününde oybirliğiyle karar verildi.
