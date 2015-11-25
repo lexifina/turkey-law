@@ -1,0 +1,7 @@
+1. Ceza Dairesi 2015/3552 E. , 2015/5710 K.
+
+"İçtihat Metni"MAHKEMESİ : Ağır Ceza Mahkemesi
+SUÇ : Kasten öldürmeye teşebbüs
+
+Toplanan deliller karar yerinde incelenip, sanık ...'in mağdur ...'ye yönelik öldürmeye teşebbüs suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suç niteliği tayin, takdire ilişen cezayı azaltıcı sebebin niteliği takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre bozma üzerine verilen hükümde düzeltme nedeni dışında bir isabetsizlik görülmemiş olduğundan, sanık müdafiinin sübuta, yasal savunma koşullarının oluştuğuna, eksik incelemeye vesaireye yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle,
+24.11.2015 tarihli Resmi Gazetede yayımlanan Anayasa Mahkemesinin 08.10.2015 tarih, 2014/140 esas ve 2015/85 karar sayılı kararı ile 5237 sayılı Yasanın TCK'nun 53. maddesindeki iptal edilen bölümleri nazara alındığında mahkemenin bu madde ile yaptığı uygulama yasaya aykırı ise de, bu husus yeniden yargılamayı gerektirmediğinden, hüküm fıkrasındaki 5237 sayılı Yasanın TCK'nun 53. maddesinin uygulanmasına ilişkin bölümlerin "Anayasa Mahkemesinin iptal kararındaki hususlar gözetilerek, 5237 sayılı TCK'nun 53/1-2-3 maddelerinin tatbikine" şeklinde değiştirilmesine karar verilmek suretiyle CMUK.nun 322. maddesindeki yetkiye dayanılarak DÜZELTİLEN hükmün tebliğnamedeki düşünce gibi ONANMASINA, 25/11/2015 gününde oybirliği ile karar verildi.
