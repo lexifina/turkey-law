@@ -1,0 +1,11 @@
+6. Hukuk Dairesi 2015/7428 E. , 2015/10378 K.
+
+"İçtihat Metni"MAHKEMESİ : İzmir 2. İcra Hukuk Mahkemesi
+TARİHİ : 02/06/2015
+NUMARASI : 2014/593-2015/276
+
+İcra mahkemesince verilmiş bulunan yukarıda tarih ve numarası yazılı karar, davacı tarafından süresi içinde temyiz edilmiş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Dava, kira alacağının tahsili için başlatılan icra takibine yapılan itirazın kaldırılması ve tahliye istemine ilişkindir. Mahkemece, uyuşmazlığın yargılamayı gerektirdiği gerekçesiyle davanın reddine karar verilmiş, karar davacı vekili tarafından temyiz edilmiştir.
+Davacı alacaklı, 11/07/2011 başlangıç tarihli yazılı kira sözleşmesine dayalı olarak 07/05/2014 tarihinde başlattığı icra takibi ile Kasım-Aralık 2012, Ocak-Mart 2013 kira bedeli, gecikme zammı, KDV ve işlemiş faiz alacağı toplam 6.316,08 TL alacağın tahsilini talep etmiştir. Takibe yasal süresi içinde itiraz eden borçlu davalı, İzmir 8. Sulh Hukuk Mahkemesinin 2014/331 esas sayılı dosyasında, kira başlangıç tarihinden itibaren geçerli olacak şekilde kira bedelinin ayıp nedeniyle indirimi için dava açıldığını, kira alacağının bu dava neticesinde belirleneceğini bildirmiştir. Mahkemece, davalı borçlunun talebi doğrultusunda kira bedelinin hüküm altına alındığı, davalı borçlunun aylık kira bedeline yönelik itirazında takipten önce İzmir 8.Sulh Hukuk Mahkemesinde dava açtığı da belirtildiğinden uyuşmazlığın çözümü yargılamayı gerektirdiği gerekçesi ile davanın reddine karar verilmiştir. Davalı borçlu icra takibine itirazında kira akdine ve kira bedeline açık ve kesin olarak karşı çıkmamış olup, itirazları borca itiraz niteliğindedir. Davalı borçlunun kira borcunu ödediğini İİK.nun 269/c.maddesinde yazılan belgelerle ispatlaması gerekir. Uyuşmazlıkta yargılamayı gerektiren bir durum bulunmadığından, işin esası hakkında bir karar verilmesi gerekirken yazılı şekilde karar verilmesi doğru değildir.
+Karar bu nedenle bozulmalıdır.
+SONUÇ:Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulü ile 6100 sayılı HMK.ya 6217 Sayılı Kanunla eklenen geçici 3.madde hükmü gözetilerek HUMK.nın 428 ve İİK.nın 366.maddesi uyarınca kararın BOZULMASINA, istek halinde peşin alınan temyiz harcının temyiz edene iadesine, 25.11.2015 tarihinde oybirliğiyle karar verildi.
