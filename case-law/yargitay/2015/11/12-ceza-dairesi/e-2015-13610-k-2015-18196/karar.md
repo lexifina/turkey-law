@@ -1,0 +1,7 @@
+12. Ceza Dairesi 2015/13610 E. , 2015/18196 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Trafik güvenliğini tehlikeye sokma
+
+Temyiz talebinin reddine ilişkin hüküm, mahalli Cumhuriyet savcısı tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Mahkeme gerekçesinde temyizin bir haftalık süre içinde yapılmaması nedeniyle reddine karar verilmiş ise de; ayrıntıları Yargıtay Ceza Genel Kurulu'nun 10/06/2014 gün ve 2013/834 Esas, 2014/321 sayılı kararında belirtildiği üzere, 6217 sayılı Kanun'un 26. maddesi ile 5320 sayılı Ceza Muhakemesi Kanunu'nun Yürürlük ve Uygulama Şekli Hakkında Kanun'a eklenen geçici 3. madde uyarınca mahalli Cumhuriyet savcılarının, duruşmalarına iştirak etmedikleri Asliye Ceza Mahkemesi kararlarına karşı, 5320 sayılı Kanun'un 8. maddesi uyarınca halen yürürlükte olan 1412 sayılı CMUK'un 310. maddesinin 3. fıkrası kıyasen uygulanmak suretiyle, tefhim tarihinden itibaren bir ay içinde temyiz kanun yoluna başvurabilecekleri, temyiz süresinin görüldü ile değil tefhimle başlayacağı, 21.04.2015 tarihinde verilen hükme karşı 22.05.2015 tarihinde yapılan temyiz isteminin süresinde olmadığı anlaşılmakla, mahalli Cumhuriyet savcısının temyiz isteminin reddine karar verilmesinde isabetsizlik bulunmadığına ilişkin karar sonucu itibariyle doğru olduğundan ... Asliye Ceza Mahkemesinin 22.05.2015 gün ve 2015/128 – 2015/267 sayılı ret kararının ONANMASINA, 25/11/2015 tarihinde oybirliğiyle karar verildi.
