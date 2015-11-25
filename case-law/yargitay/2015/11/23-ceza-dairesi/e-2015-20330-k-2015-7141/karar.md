@@ -1,0 +1,10 @@
+23. Ceza Dairesi 2015/20330 E. , 2015/7141 K.
+
+"İçtihat Metni"
+Tebliğname No : KYB - 2015/310684
+
+Mala zarar verme suçundan sanıklar Ş.. G.. ve A.. Ş..'in, 5237 sayılı Türk Ceza Kanunu’nun 151/1, 152/2-a, 62 ve 52/2. maddeleri uyarınca ayrı ayrı 3.000,00 Türk Lirası adlî para cezası ile cezalandırılmalarına dair ... 13. Asliye Ceza Mahkemesinin 25/02/2015 tarihli ve 2013/210 esas, 2015/97 sayılı kararı aleyhine Yüksek Adalet Bakanlığınca verilen 03.09.2015 gün ve 18068/58282 sayılı kanun yararına bozma talebine dayanılarak dava dosyası Yargıtay Cumhuriyet Başsavcılığının 06.10.2015 gün ve 2015/310684 sayılı yazısıyla dairemize gönderilmekle okundu.
+Kanun yararına bozma isteminde;
+5237 sayılı Türk Ceza Kanunu'nun 168/1. maddesinde düzenlenen etkin pişmanlık hükümlerine göre, kovuşturma başlamadan önce mağdurun zararının giderilmesi halinde, verilecek cezanın üçte ikisine kadarının indirilmesi, 2. fıkra uyarınca da etkin pişmanlığın kovuşturma başlandıktan sonra ve fakat hüküm verilmezden önce gösterilmesi halinde ise, verilecek cezanın yarısına kadarının indirilmesi gerektiği nazara alındığında, somut olayda sanıkların hüküm verilmezden önce anılan Mahkeme tarafından gönderilen davetiyede yazılı mağdura ait hesap numarasına mağdurun zararı olan 1.220,00 Türk Lirası paranın 10/02/2015 tarihinde yatırmak suretiyle mağdurun zararını gidermiş olmaları karşısında, anılan maddenin 2.fıkrası gereğince cezanın indirilmesi gerektiği gözetilmeden, yazılı şekilde fazla ceza tayin olunmasında isabet görülmediğinden 5271 sayılı CMK'nın 309. maddesi uyarınca anılan kararın bozulması lüzumu kanun yararına bozma talebine dayanılarak ihbar olunmuştur.
+GEREĞİ DÜŞÜNÜLDÜ:
+Kanun yararına bozmaya atfen düzenlenen ihbarnamedeki düşünce yerinde görüldüğünden İstanbul Anadolu 13. Asliye Ceza Mahkemesinin 25.02.2015 tarihli 2013/210 Esas, 2015/97 karar sayılı kararının 5271 sayılı CMK'nın 309. maddesi gereğince BOZULMASINA, bozma sebebine nazaran müteakip işlemlerin merciince yapılmasına, dosyanın mahalline gönderilmesi için Yargıtay Cumhuriyet Başsavcılığı'na TEVDİİNE, 25/11/2015 tarihinde oybirliğiyle karar verildi.
