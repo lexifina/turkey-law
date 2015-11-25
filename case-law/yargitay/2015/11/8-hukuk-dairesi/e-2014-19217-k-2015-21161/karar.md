@@ -1,0 +1,25 @@
+8. Hukuk Dairesi 2014/19217 E. , 2015/21161 K.
+
+"İçtihat Metni"
+
+İNCELENEN KARARIN
+MAHKEMESİ : Besni İcra Hukuk Mahkemesi
+TARİHİ : 06/06/2014
+NUMARASI :
+DAVACI : B.. B..
+DAVALI : B.. M.. vs.
+DAVA TÜRÜ : Şikayet
+
+Yukarıda tarih ve numarası yazılı Mahkeme kararının müddeti içinde temyizen tetkiki davalı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden Daire'ye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+
+K A R A R
+
+Borçlu Belediye vekili İcra Mahkemesi'ne başvurusunda; kamulaştırmasız elatma tazminat alacağı ilamına dayalı olarak müvekkili aleyhine başlatılan takipte, banka hesapları üzerine konulan hacizlerin 6487 sayılı Kanun'un 21. maddesi ile değişik 2942 sayılı Kamulaştırma Kanunu'nun Geçici 6. maddesine aykırı olduğunu, bu kanunla değişiklik yapılmadan önce de 2942 sayılı Kamulaştırma Kanunu'na 5999 sayılı Kanun ile eklenen Geçici 6. maddesinde haciz yasağı bulunduğunu açıklayarak banka hesapları üzerindeki haczin kaldırılmasını talep etmiştir.
+Mahkemece, 6487 sayılı Yasa'nın 21. maddesine göre kamulaştırma bedelinin tahsili sebebi ile idareye ait mal, hak ve alacakların haczedilemeyeceği gerekçesiyle şikayetin kabulüne karar verilmesi üzerine; hüküm, alacaklılar vekilince temyiz edilmiştir.
+11.06.2013 tarihinde yürürlüğe giren 6487 sayılı Yasa’nın 21. maddesi ile değişik 2942 sayılı Yasa'nın Geçici 6. maddesinin 13. fıkrasında; "4/11/1983 tarihinden bu fıkranın yürürlüğe girdiği tarihe kadar kamulaştırma işlemleri tamamlanmamış veya kamulaştırması hiç yapılmamış olmasına rağmen fiilen kamu hizmetine ayrılan veya kamu yararına ilişkin bir ihtiyaca tahsis edilerek üzerinde tesis yapılan taşınmazların idare tarafından kamulaştırılması hâlinde kamulaştırma bedeli ve mahkemelerce malikleri lehine hükmedilen tazminat ile bu davalara ilişkin mahkeme ve icra vekalet ücretleri de, idarelerce bu maddenin sekizinci fıkrasına göre bütçelerden ayrılacak paydan ve aynı fıkrada belirtilen usule göre ödenir ve işlem yapılır. Bu alacaklar için de bu maddenin on birinci fıkrası, bu fıkra kapsamında kalan taşınmazlar hakkında açılan her türlü davalarda ise yedinci fıkra hükümleri uygulanır. Bu fıkra hükmü, bu fıkra kapsamında kalan taşınmazlar hakkında açılan ve kesinleşmeyen davalarda da uygulanır” düzenlemesi mevcuttur.
+Ancak 6487 sayılı Yasa'yla değişen, 2942 sayılı Kamulaştırma Kanunu'nun Geçici 6. maddesinin 13. fıkrası, Anayasa Mahkemesi'nin 13/11/2014 tarihli ve Esas, 2013/95 Karar 2014/176 sayılı Kararı ile iptal edilmiştir. İptal kararının Resmi Gazete’de yayımlanmasından
+.//..
+başlayarak altı ay sonra, yürürlüğe girmesine karar verilmiş ise de; Anayasa'nın 11. maddesinde, Anayasa'nın bağlayıcılığı ve üstünlüğü ilkesi düzenlenmiş, 138. maddesi ise hakimlere herşeyden önce Anayasa'ya uygun olarak hüküm verme yetkisi tanımıştır. Anayasa'nın 11. ve 138. maddeleri, hakime Anayasa'ya arama hürriyetinin içini boşaltma anlamına gelecek ve Hukuk Devleti ilkesi ihlal edilmiş olacaktır. Nitekim, Uyuşmazlık Mahkemesi ve Danıştay'ın iptal kararının yürürlüğe girmemiş olması halinde dahi Anayasa'ya aykırılığı saptanmış yasa hükümlerinin uygulanamayacağına işaret eden kararları vardır. Anayasa Mahkemesi'nin iptal kararını duyurması, iptal edilen yasanın uygulanmasını durdurucu bir tedbir niteliğine bürünmektedir. Karar gerekçelerinin yazımı ve yayımlanmasının uzun süre alması karşısında hiç olmazsa iptal kararının duyurulması, Anayasa'ya aykırı yasa hükmünün uygulanmasını engelleyecektir. (Turan Yıldırım Marmara Üniversitesi Hukuk Fakültesi İd. Huk. Ana Bilim Dalı Öğretim Üyesi-Amme İdaresi Dergisi, cilt:26) İptal hükmünün Resmi Gazete'de yayımlanmasından 6 ay sonra yürürlüğe girecek olması Kanun Koyucuya Anayasa'ya uygun yeni yasa maddesi hazırlanması için verilmiş süre olup, bu süre iptal hükmünün uygulanmasını engellemeyecektir.
+Somut olayda; 19.07.2012 karar tarihli takip konusu ilamda; İdarenin kamulaştırmasız elatma eylemi 1983 yılından sonrasına ait olup olayda uygulanması gerekli 2942 sayılı Kamulaştırma Kanunu'nun Geçici 6. maddesinin 13. fıkrası Anayasa'ya aykırı görülerek 13.11.2014 tarihinde Anayasa Mahkemesi'nce iptal edilmiş olmakla uygulanırlığı kalmamıştır. Böylece 1983 yılından sonraki el koymaya ilişkin kamulaştırmasız el atma davalarında borçlunun gayrimenkul, menkul, hak ve alacaklarına haciz uygulanması hukuka uygundur.
+Bu durumda, Mahkemece, borçlu Belediye vekilinin şikayetinin açıklanan nedenle reddine karar verilmesi gerekirken yazılı gerekçeyle kabulü isabetsizdir.
+SONUÇ: Alacaklılar vekilinin temyiz itirazlarının kabulü ile Mahkeme kararının yukarıda yazılı nedenlerle 6100 sayılı HMK'nun Geçici 3. maddesi yollamasıyla 1086 sayılı HUMK'nun 428. maddesi uyarınca BOZULMASINA, taraflarca HUMK'nun 388/4. (HMK b. 297/ç) ve İİK'nun 366/3. maddeleri gereğince Yargıtay Daire ilamının tebliğinden itibaren ilama karış 10 gün içinde karar düzeltme isteğinde bulunulabileceğine, 25,20 TL peşin harcın temyiz edene iadesine, 25.11.2015 tarihinde oybirliğiyle karar verildi.
