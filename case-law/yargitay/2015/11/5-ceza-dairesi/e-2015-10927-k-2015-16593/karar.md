@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2015/10927 E. , 2015/16593 K.
+
+"İçtihat Metni"Sürüde bulunan büyük ve küçükbaş hayvan hakkında hırsızlık ve suç eşyasının satın alınması veya kabul edilmesi suçlarından sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; Erciş 1. Asliye Ceza Mahkemesiyle Erciş Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+Erciş Ağır Ceza Mahkemesinin itiraz üzerine verdiği 03/08/2015 gün ve 2015/475 Değişik İş sayılı kararın zımni görevsizlik kararı niteliğinde olduğu gözetilerek yapılan incelemede;
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Erciş 1. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Erciş Ağır Ceza Mahkemesinin 03/08/2015 gün ve 2015/475 Değişik İş sayılı zımni GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 25/11/2015 tarihinde oybirliğiyle karar verildi.
