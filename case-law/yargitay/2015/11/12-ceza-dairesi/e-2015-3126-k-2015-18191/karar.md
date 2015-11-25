@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2015/3126 E. , 2015/18191 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle öldürme
+
+Taksirle öldürme suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre sanığın diğer temyiz itirazlarının reddine ancak;
+1-Sanık hakkında; 5271 sayılı CMK'nın 5728 sayılı Kanunun 562. maddesi ile değişik 231. maddesindeki "hükmün açıklanmasının geri bırakılması'na ilişkin düzenlemenin sanık hakkında uygulanıp uygulanmamasına karar verilirken, dosyaya yansıyan bilgi ve kanıtlar birlikte ve isabetle değerlendirilip, denetime olanak verecek şekilde ve somut gerekçeler de gösterilmek suretiyle takdir hakkının kullanılması gerektiği, suç tarihi itibariyle sanığın sabıkasının ve dosyaya yansıyan olumsuz bir davranışının bulunmadığı, ölenin mirasçılarının yargılama aşamasında şikayetçi olmadığını ve davaya katılmak istemediğini beyan ettiği, sanık vekilinin zararın giderildiğine ilişkin temyizine göre zararın giderilip giderilmediği araştırılarak sonucuna göre sanık hakkında hükmün açıklanmasının geri bırakılmasına yer olup olmadığına karar verilmesi gerekirken eksik soruşturma ile yazılı şekilde hükmün açıklanmasına geri bırakılmasına yer olmadığına karar verilmesi,
+2- TCK'nın 52. maddesi 4. fıkrası, son cümlesi uyarınca taksitlerden birinin zamanında ödenmemesi halinde geri kalan kısmın tamamının tahsil edileceği ve ödenmeyen adli para cezasının hapse çevrileceği ihtarı ile yetinilmeyip 5275 sayılı Kanunun 106/3. maddesi uyarınca ödenmeyen adli para cezasının hapse çevrilmesine karar verilmesi,
+Kanuna aykırı olup, sanığın temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu sebepten dolayı 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince isteme uygun olarak BOZULMASINA, 25/11/2015 tarihinde oybirliğiyle karar verildi.
