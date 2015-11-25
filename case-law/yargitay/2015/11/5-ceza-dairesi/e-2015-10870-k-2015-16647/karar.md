@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2015/10870 E. , 2015/16647 K.
+
+"İçtihat Metni"Müsadere talebi üzerine yapılan yargılama sırasında; Lüleburgaz 1. Asliye Ceza Mahkemesiyle Lüleburgaz Sulh Ceza Hakimliği arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+Aynı Ağır Ceza Mahkemesi yargı çevresinde bulunan Lüleburgaz Sulh Ceza Hakimliğiyle Lüleburgaz 1. Asliye Ceza Mahkemesi arasında meydana gelen olumsuz görev uyuşmazlığının çözüm yeri 5271 sayılı CMK'nın 4/2 maddesi uyarınca ortak yüksek görevli Ağır Ceza Mahkemesi olduğundan Dairemizin GÖREVSİZLİĞİNE, gereği yapılmak üzere dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 25/11/2015 tarihinde oybirliğiyle karar verildi.
