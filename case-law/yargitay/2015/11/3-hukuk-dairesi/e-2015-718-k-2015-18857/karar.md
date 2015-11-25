@@ -1,0 +1,23 @@
+3. Hukuk Dairesi 2015/718 E. , 2015/18857 K.
+
+"İçtihat Metni"MAHKEMESİ : İZMİR 2. TÜKETİCİ MAHKEMESİ
+TARİHİ : 20/11/2014
+NUMARASI : 2012/250-2014/2390
+
+Taraflar arasındaki Tüketici Sorunları Hakem Heyeti Kararının İptali davasının mahkemece yapılan yargılaması sonucunda, davanın reddine yönelik olarak verilen hükmün, süresi içinde davacı vekili tarafından temyiz edilmesi üzerine; temyiz dilekçesinin kabulüne karar verildikten sonra, dosya içerisindeki kağıtlar okunup gereği düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+Dava; elektrik abonelerinden tahsil edilen kayıp/kaçak bedeli hakkında verilen Tüketici Sorunları Hakem Heyeti kararının itiraz yolu ile iptali istemine ilişkindir.
+Mahkemece; davacının itirazının reddi ile; Narlıdere Tüketici Sorunları Hakem Heyeti'nin 06/04/2012 tarih 2012/201 sayılı kararının "uygulamanın başladığı Nisan 2011 ayından, tüketicinin hakem heyetine başvuru tarihi olan 06/12/2011 tarihine kadar yapılan kayıp/kaçak bedeli kesintilerin satıcıdan alınarak tüketiciye iadesine" şeklinde düzeltilmesine karar verilmiş, hüküm davacı vekili tarafından temyiz edilmiştir.
+Davaya konu Narlıdere Kaykamkamlığı Tüketici Sorunları Hakem Heyeti Başkanlığının 06.04.2012 tarih ve 2012/201 karar nolu kararının incelenmesinde; davalı tüketicinin 8197350, 8031961 ve 8011361 numaralı aboneliklerinden tahsil edilen kayıp kaçak bedellerinin tüketiciye iadesine karar verildiği görülmüştür.
+Dosyadaki bilgi ve belgelerden; davalı tüketicinin 8011361 nolu aboneliğinin tarımsal sulama aboneliğine ilişkin olduğu, diğer iki aboneliğinin ise mesken aboneliğine ilişkin olduğu, davalının tüm bu abonelikleri için yaptığı başvuru üzerine davaya konu hakem heyeti kararının tesis edildiği anlaşılmaktadır.
+1-Davacı tarafın 8197350 ve 8031961 nolu mesken aboneliklerine yönelik temyiz itirazlarının incelenmesinde;
+Dosyadaki yazılara, kararın dayandığı delillerle kanuni gerektirici sebeplere ve özellikle Hukuk Genel Kurulunun aynı konuya ilişkin 21.05.2014 günlü ve 2013/7-2454 E.-2014/679 K. sayılı kararı doğrultusunda yerleşmiş ve kararlılık kazanmış Dairemiz uygulamasına göre, yerinde görülmeyen bütün temyiz itirazlarının reddi ile usul ve kanuna uygun olan hükmün ONANMASINA,
+2- Davacı tarafın 8011361 nolu tarımsal sulama aboneliğine yönelik temyiz itirazlarının incelenmesinde;
+Dava tarihinde yürürlükte bulunan 4822 sayılı kanun ile değişik 4077 sayılı Tüketicinin Korunması Hakkında Kanunun 1.maddesinde kanunun amacı açıklandıktan sonra, “Kapsam” başlıklı 2.maddesinde; “Bu kanun, birinci maddesinde belirtilen amaçlarla mal ve hizmet piyasalarında tüketicinin taraflardan birini oluşturduğu her türlü tüketici işlemini kapsar.” hükmüne yer verilmiştir. Kanunun 3.maddesinde; “Mal; alışverişe konu olan taşınır eşyayı, konut ve tatil amaçlı taşınmaz malları ve elektronik ortamda kullanılmak üzere hazırlanan yazılım, ses, görüntü ve benzeri gayri maddi malları ifade eder. Satıcı; kamu tüzel kişileri de dahil olmak üzere ticari veya mesleki faaliyetleri kapsamında tüketiciye mal sunan gerçek veya tüzel kişileri kapsar. Tüketici ise, bir mal veya hizmeti ticari veya mesleki olmayan amaçlarla edinen kullanan veya yararlanan gerçek yada tüzel kişiyi ifade eder.” şeklinde tanımlanmıştır. Yine anılan kanunun 3/d maddesinde; “Hizmet; bir ücret veya menfaat karşılığında yapılan mal sağlama dışındaki her türlü faaliyet” olarak tanımlanmıştır.
+Bir hukuki işlemin 4077 sayılı kanun kapsamında kaldığının kabul edilmesi için kanunun amacı içerisinde yukarıda tanımları verilen taraflar arasında mal ve hizmet satışına ilişkin bir hukuki işlemin olması gerekir.
+Buna göre, tarımsal sulama aboneliği üzerinden verilen hizmetten yararlanan davalının, yukarıda açıklandığı üzere tüketici olmadığı, dolayısıyla olayda 4077 sayılı kanun hükümleri yerine genel hükümlerin uygulanacağı ortadadır. Buna bağlı olarak, ihtilafa tüketici hakem heyetinin bakma yetkisi ve görevi bulunmamaktadır.
+Buna karşın, 4077 sayılı kanunun 22/5 maddesi uyarınca, tüketici hakem heyeti kararlarına karşı ancak tüketici mahkemeleri nezdinde itiraz olunabileceğinden, mahkemece davaya tüketici mahkemesi sıfatıyla bakılması yerindedir.
+Bu durumda, mahkemece; 8011361 nolu aboneliğe ilişkin olarak yetkili ve görevli bulunmayan tüketici hakem heyeti tarafından verilen kararın iptaline karar verilmesi gerekirken, bu abonelik yönünden de davanın reddine karar verilmesi usul ve yasaya aykırıdır.
+SONUÇ: Yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA ve peşin alınan temyiz harcının istek halinde temyiz edene iadesine, 25.11.2015 tarihinde oybirliğiyle karar verildi.
