@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2015/10794 E. , 2015/16625 K.
+
+"İçtihat Metni"Kasten yaralama suçundan sanık ...'nun yapılan yargılanması sırasında; Sürmene Asliye Ceza Mahkemesiyle Trabzon 2. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Sürmene Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Trabzon 2. Ağır Ceza Mahkemesinin 10/07/2015 gün ve 2015/128 E. 2015/129 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 25/11/2015 tarihinde oybirliğiyle karar verildi.
