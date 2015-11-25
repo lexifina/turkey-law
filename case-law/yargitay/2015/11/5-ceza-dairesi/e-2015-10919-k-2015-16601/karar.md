@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2015/10919 E. , 2015/16601 K.
+
+"İçtihat Metni"Dolandırıcılık suçundan sanıklar ... ve ...'ın yapılan yargılanmaları sırasında; Bakırköy 16. Ağır Ceza Mahkemesiyle Küçükçekmece 9. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Bakırköy 16. Ağır Ceza Mahkemesi kararındaki gerekçeye göre yerinde görülmeyen Küçükçekmece 9. Asliye Ceza Mahkemesinin 31/03/2015 gün ve 2015/235 E. 2015/151 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 25/11/2015 tarihinde oybirliğiyle karar verildi.
