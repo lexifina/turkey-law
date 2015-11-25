@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2015/10949 E. , 2015/16603 K.
+
+"İçtihat Metni"Özel belgede sahtecilik ve dolandırıcılık suçlarından sanık ...'un yapılan yargılanması sırasında; Adıyaman 1. Asliye Ceza Mahkemesiyle Adıyaman Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+Adıyaman Ağır Ceza Mahkemesinin itiraz üzerine verdiği 07/11/2014 gün ve 2014/3089 Değişik İş sayılı kararın zımni görevsizlik kararı niteliğinde olduğu gözetilerek yapılan incelemede;
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Adıyaman Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Adıyaman 1. Asliye Ceza Mahkemesinin 23/09/2014 gün ve 2013/555 E. 2014/582 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 25/11/2015 tarihinde oybirliğiyle karar verildi.
