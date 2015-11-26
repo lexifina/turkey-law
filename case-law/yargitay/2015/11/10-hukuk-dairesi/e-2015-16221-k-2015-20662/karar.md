@@ -1,0 +1,4 @@
+10. Hukuk Dairesi 2015/16221 E. , 2015/20662 K.
+
+"İçtihat Metni"... adına Av.... ile ... adına Av.... arasındaki dava hakkında ... İş Mahkemesinden verilen 14/04/2015 günlü ve 2014/380 Esas, 2015/160 Karar sayılı hükmün, davacı ve davalı Kurum vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Mahkemece, davacının talebinin 6552 sayılı Yasa kapsamında kabul edildiğinden bahisle dava konusuz kaldığından karar verilmesine yer olmadığına karar verilmiş ise de, davacının talebinin kabul edilip edilmediği dosya kapsamından anlaşılamadığından, davacının Kurum kayıtlarındaki sicil dosyasının celbi ile dosyaya eklendikten sonra, dosyanın incelenmek üzere gönderilmesi için mahalline GERİ ÇEVRİLMESİNE, temyiz itirazlarının bu noksanlıklar giderilip dosya geldikten sonra incelenmesine, 26.11.2015 gününde oybirliğiyle karar verildi.
