@@ -1,0 +1,9 @@
+12. Hukuk Dairesi 2015/17523 E. , 2015/29447 K.
+
+"İçtihat Metni"MAHKEMESİ:İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki alacaklı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Alacaklı tarafından başlatılan kambiyo senetlerine mahsuz haciz yolu ile takibe karşı borçlunun, icra mahkemesine başvurusunda, meskeniyet iddiası ile taşınmaz üzerindeki haczin kaldırılmasını talep ettiği, mahkemece, şikayetin kabulüne karar verildiği anlaşılmaktadır.
+İİK'nun 82. maddesinin 1. fıkrasının 12. bendinde yer alan haczedilmezlik şikayeti, İİK'nun 16/1. maddesi uyarınca 7 günlük süreye tabidir. Bu süre öğrenme tarihinden başlar. Somut olayda, borçlunun meskeniyet şikayetine konu ettiği taşınmaza 20.01.2014 tarihinde haciz konulduğu, borçlunun 22.01.2014 tarihinde... 9. İcra Hukuk Mahkemesi'nin 2014/104 Esas sayılı dosyasında borca itirazını ileri sürerek takibin iptalini talep ettiği görülmektedir. Takibin iptali talebi ile borçlunun icra takibinden, icra takip dosyası içindeki belgelerden ve şikayet konusu hacizden en geç bu tarihte haberdar olup, 14.04.2014 tarihinde icra mahkemesine başvurusunun 7 günlük süreden sonra olduğunun kabulü gerekir.
+O halde mahkemece, şikayetin süre aşımından reddi gerekirken, esasının incelenerek kabulü yönünde hüküm tesisi isabetsizdir.
+SONUÇ : Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366. ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 26/11/2015 gününde oybirliğiyle karar verildi.
