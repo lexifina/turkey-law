@@ -1,0 +1,7 @@
+7. Hukuk Dairesi 2015/37795 E. , 2015/23454 K.
+
+"İçtihat Metni"
+Taraflar arasındaki alacak davasının yapılan yargılaması sonunda; hüküm taraf vekillerince temyiz edilmiş, davalı vekili tarafından duruşma istenmiş ise de; HUMK'nun 435.maddesi gereğince duruşma isteğinin süreden reddine ve incelemenin evrak üzerinde yapılmasına karar verildikten sonra dosya incelendi, gereği görüşüldü;
+1-Davacının temyizi yönünden; Dosyadaki yazılara, kararın dayandığı delillerle kanuni gerektirici sebeplere ve özellikle davacı vekilinin sunduğu dilekçede mahkeme kararının hangi nedenlerle bozulması gerektiğine dair neden bildirilmemiş olması, Dairemizce gerekçeli olarak temyiz edilen dosyalarda da incelemenin belirtilen nedenlere bağlı kalınarak yapılması ile yine mahkeme kararında Dairemizce kamu düzenini ilgilendiren ve re'sen bozma nedeni yapılmasını gerektirecek bir hata bulunmadığının anlaşılmasına göre davacı vekilinin bozma isteğinin reddine,
+2-Davalının temyizi yönünden; Dosyadaki yazılara, hükmün Dairemizce de benimsenmiş bulunan yasal ve hukuksal gerekçeleriyle dayandığı maddi delillere ve özellikle bu delillerin takdirinde bir isabetsizlik görülmemesine göre davalı vekilinin yerinde bulunmayan tüm temyiz itirazlarının reddine,
+SONUÇ; Yukarıda açıklanan nedenlerle tarafların temyiz itirazlarının reddiyle usul ve kanuna uygun olan hükmün ONANMASINA, davacıdan temyiz harcı peşin alındığından yeniden alınmasına yer olmadığına, aşağıda yazılı temyiz harcının davalıya yükletilmesine, 26/11/2015 gününde oybirliğiyle karar verildi.
