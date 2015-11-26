@@ -1,0 +1,13 @@
+9. Hukuk Dairesi 2014/19750 E. , 2015/33577 K.
+
+"İçtihat Metni"MAHKEMESİ : BAKIRKÖY 28. İŞ MAHKEMESİ
+TARİHİ : 29/04/2014
+NUMARASI : 2013/298-2014/133
+
+Davacı, kıdem tazminatı, ihbar tazminatı ile fazla mesai ücreti, asgari geçim indirimi alacaklarının ödetilmesine karar verilmesini istemiştir.
+Yerel mahkemece, davanın kısmen kabulüne karar verilmiştir.
+Hüküm süresi içinde taraflar avukatlarınca temyiz edilmiş olmakla, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten sonra dosya incelendi, gereği konuşulup düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+Dosyadaki yazılara, kararın dayandığı delillerle kanuni gerektirici sebeplere ve özellikle delillerin takdirinde bir isabetsizlik görülmemesine göre, iki tarafın yerinde bulunmayan bütün temyiz itirazlarının reddi ile usul ve kanuna uygun olan hükmün ONANMASINA, aşağıda yazılı temyiz giderinin temyiz edenlere yükletilmesine, 26/11/2015 gününde oybirliği ile karar verildi.
