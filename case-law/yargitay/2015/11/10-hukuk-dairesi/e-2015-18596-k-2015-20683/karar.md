@@ -1,0 +1,15 @@
+10. Hukuk Dairesi 2015/18596 E. , 2015/20683 K.
+
+"İçtihat Metni"
+
+Mahkemesi : Ankara 8. İş Mahkemesi
+Tarihi : 03.07.2015
+No : 2014/1703-2015/1059
+
+Dava, Alman rant sigorta rejimine giriş tarihinin Türkiye’de sigorta başlangıç tarihi olduğunun ve yaşlılık aylığı bağlanması gerektiğinin tespiti ile ödenmeyen aylıkların yasal faizi ile birlikte tahsili istemine ilişkindir.
+Mahkemece, ilâmında belirtildiği gerekçelerle davanın kabulüne karar verilmiştir.
+Hükmün, davalı Kurum avukatı tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi tarafından düzenlenen raporla dosyadaki kâğıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+1-Dosyadaki yazılara, toplanan delillere ve hükmün dayandığı gerektirici sebeplere göre, davalı vekilinin sair temyiz itirazlarının reddi gerekir.
+2-Mahkemece, süresinde ödenmeyen yaşlılık aylıkları nedeniyle, davalı Kurum'un faiz alacağı ile sorumlu tutulmasında bir isabetsizlik yok ise de, faizin başlangıç tarihi belirlenmesinde, Kurum'a tanınan 5510 sayılı Yasa'nın 42. maddesinde yazılı üç aylık işlem süresinin varlığı karşısında; Kurum'un, yaşlılık aylığı tahsis tarihini takip eden 3 aylık sürenin sonundan itibaren faiz alacağı ile sorumlu tutulması gerekirken, yazılı şekilde, yasal faize hükmolunması, usûl ve yasaya aykırı olup, bozma nedenidir.
+Ne var ki; bu aykırılığın giderilmesi yeniden yargılamayı gerektirmediğinden karar bozulmamalı, 6100 sayılı Hukuk Muhakemeleri Kanunu'nun geçici 3. maddesi delaletiyle 1086 sayılı Hukuk Usûlü Muhakemeleri Kanunu'nun 438. maddesi uyarınca düzeltilerek onanmalıdır.
+SONUÇ : Hüküm fıkrasının 2. bendinde yer alan “bağlanacak aylıkların yasal faizili ile almaya hak kazandığının tespitine” kelimeleri silinerek yerine, "ödenmesi gereken aylıkların, 01.09.2014 tarihi başlangıç kabul edilerek, her bir aylık için aylığa hak kazanılan tarihten itibaren yasal faizi ile davalıdan alınarak davacıya ödenmesine” kelimelerinin yazılmasına ve hükmün bu şekliyle DÜZELTİLEREK ONANMASINA, 26.11.2015 gününde oybirliğiyle karar verildi.
