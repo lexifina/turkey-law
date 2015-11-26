@@ -1,0 +1,6 @@
+17. Hukuk Dairesi 2015/12435 E. , 2015/12867 K.
+
+"İçtihat Metni"
+Asıl Birleşen davacı E.. E.. B.. ile asıl-birleşen davalılar M..Ş.., M.. Ş.., C.. Ş.., N..Ş.., F.. Ş.., E.. A.., Z.. Ç.., U.. Y.., A.. Ş.., M.. Ş.. aralarındaki dava hakkında Çorum 3.Asliye (Çorum 2.) Asliye Hukuk Mahkemesinden verilen 24.05.2002-19.04.2001 gün ve 1998/146-2002/330 - 1999/230-2001/267 sayılı hükmün Dairenin 20.01.2015 gün ve 2013/14537-2015/575 sayılı kararı ile onanmasına karar verilmiş olup, süresi içinde asıl-birleşen davalılar vekili tarafından kararın düzeltilmesi istenilmekle, dosya incelendi, gereği düşünüldü:
+- K A R A R -
+Dosya içeriğine, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre 6100 Sayılı HMK.nin geçici 3.maddesinin 2.fıkrası delaletiyle 1086 Sayılı HUMK.nin 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteğinin REDDİNE, aynı Yasanın 442. maddesi uyarınca 251,00 TL para cezasının davalılar M... Ş.., M...Ş..., C.. Ş...'den alınarak Hazineye gelir kaydettirilmesine, aynı Yasanın 442. maddesi uyarınca 251,00 TL para cezasının davalılar A.. Ş.., F.. Ş.., E.. A.. ve M.. Ş..'den alınarak Hazineye gelir kaydettirilmesine, ve aşağıda dökümü yazılı 57,60 TL fazla alınan peşin harcın karar düzeltme isteyen davalılara geri verilmesine 26/11/2015 tarihinde oybirliğiyle karar verildi.
