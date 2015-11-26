@@ -1,0 +1,9 @@
+17. Ceza Dairesi 2015/13273 E. , 2015/10090 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle incelenerek, gereği görüşülüp düşünüldü:
+Hükümlüler ... ve ... hakkında kurulan 12.11.2004 gün, 2003/62 Esas ve 2004/259 Karar sayılı önceki hükmün temyiz edilmeksizin kesinleşmesi ve ayrıntıları Yargıtay Ceza Genel Kurulu'nun 18.09.2007 günlü, 2007/125-186 sayılı kararında açıklandığı gibi, adı geçen hükümlüler hakkındaki temyiz edilmeksizin kesinleşen ilk hükmün, ancak suç tarihinden sonra yürürlüğe giren yasalar yönünden uyarlama yargısının konusu olabileceği ve genel yargı ile uyarlama yargılamasının birlikte görülemeyeceğinin anlaşılması karşısında; hükümlüler hakkındaki kararın kesinleşmesinden sonra, aynı dosyada sanık olan ... ve ...'e ilişkin ilk hükmün, adı geçen sanıkların müdafiileri tarafından temyiz edilmesi ve Yargıtay Cumhuriyet Başsavcılığı'nca 5320 sayılı Yasa'nın 8/2. maddesinin verdiği yetkiye dayanılarak 5237 sayılı Yasa hükümleri uyarınca değerlendirme yapılması için iadesi üzerine, hakkında hüküm kesinleşmiş olan hükümlüler ... ve ...'in tekrar yargılama sürecine dahil edilerek, 2. hükmün kurulduğu anlaşılmaktadır. Kurulan bu ikinci hüküm, hukuki değerden yoksun ve yok hükmünde olduğundan, hukuken varlık kazanmayan bir kararın temyiz davasına konu edilmesi de mümkün değildir.
+Bu nedenlerle, sanıklar ... ve ... hakkında yeniden kurulan 2. hükme yönelik, sanık ... ve sanıklar müdafiilerinin konusu bulunmayan temyiz taleplerinin 5320 sayılı Yasa'nın 8/1. maddesi yollamasıyla 1412 sayılı CMUK’nun 317. maddesi uyarınca REDDİNE, 5252 sayılı Kanun'un 9/3. maddesine göre, gereğinin taktiri yönünden, mahkemesine gönderilmesi için dosyanın incelenmeden Yargıtay Cumhuriyet Başsavcılığı'na İADESİNE, 26.11.2015 tarihinde oybirliğiyle karar verildi.
