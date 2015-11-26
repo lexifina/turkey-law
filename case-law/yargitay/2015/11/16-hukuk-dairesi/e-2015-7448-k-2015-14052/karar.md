@@ -1,0 +1,9 @@
+16. Hukuk Dairesi 2015/7448 E. , 2015/14052 K.
+
+"İçtihat Metni"MAHKEMESİ : YÜKSEKOVA KADASTRO MAHKEMESİ
+TARİHİ : 11/12/2014
+NUMARASI : 2007/1275-2014/1363
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında B.Köyü çalışma alanında bulunan 191 ada 4 parsel sayılı 2647,27 metrekare yüzölçümündeki taşınmaz davalılar K.. Ç.., Güli ve İ.. Ç.. adına, 191 ada 5 parsel sayılı 602,73 metrekare yüzölçümündeki taşınmaz ise davalılar S.. A.. ve Z.. A.. adına, irsen intikal ve kazandırıcı zamanaşımı zilyetliği nedeniyle tespit edilmiştir. Davacı Hazine, 4753 sayılı Yasa ile oluşan tapu kaydına ve taşınmazların 1936 yılından beri devletin hüküm ve tasarrufu altındaki yerlerden olduğu iddiasına dayanarak dava açmıştır. Mahkemece yapılan yargılama sonunda davanın reddine, 119 ada 4 ve 5 parsel sayılı taşınmazların tespit gibi tesciline karar verilmiş; hüküm, davacı Hazine vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre davacı Hazine vekilinin sair temyiz itirazları yerinde değildir. Ancak, davanın 191 ada 4 ve 5 parsel sayılı taşınmazlar hakkında açıldığı, tüm araştırma ve incelemenin de bu parseller yönünden yapıldığı ancak hüküm fıkrasında 119 ada 4 ve 5 sayılı parseller hakkında karar verildiği anlaşılmaktadır. Mahkemece dava konusu olmayan parseller hakkında hüküm kurulması isabetsiz olup bozma nedeni ise de; bu hususun maddi hatadan kaynaklandığı ve düzeltilmesi yeniden yargılama yapmayı gerektirmediğinden kararın hüküm fıkrasının 1. bendinin 2. satırındaki “119” sayısı kaldırılarak yerine “191” sayısının yazılmasına, hükmün DÜZELTİLMİŞ bu şekli ile ONANMASINA, 26.11.2015 gününde oybirliğiyle karar verildi.
