@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2015/11135 E. , 2015/16683 K.
+
+"İçtihat Metni"Silahli terör örgütüne üye olma suçundan sanık ...'in yapılan yargılanması sırasında; Mersin 2. Ağır Ceza Mahkemesiyle Mersin 4. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Mersin 2. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Mersin 4. Ağır Ceza Mahkemesinin 14/07/2015 gün ve 2015/319 E. 2015/184 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 26/11/2015 tarihinde oybirliğiyle karar verildi.
