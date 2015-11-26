@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2015/10889 E. , 2015/16751 K.
+
+"İçtihat Metni"Mala zarar verme, tehdit, yaralama, hakaret ve görevi yaptırmamak için direnme suçlarından sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; Osmaniye 2. Ağır Ceza Mahkemesiyle Osmaniye 5. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Osmaniye 5. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Osmaniye 2. Ağır Ceza Mahkemesinin 02/07/2015 gün ve 2015/159 E. 2015/218 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 26/11/2015 tarihinde oybirliğiyle karar verildi.
