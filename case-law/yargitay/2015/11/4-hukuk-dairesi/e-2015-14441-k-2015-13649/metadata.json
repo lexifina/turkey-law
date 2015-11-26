@@ -1,0 +1,15 @@
+{
+  "court": "Yargıtay",
+  "chamber": "4. Hukuk Dairesi",
+  "chamber_as_listed": "4. Hukuk Dairesi",
+  "esas_no": "2015/14441",
+  "karar_no": "2015/13649",
+  "decision_date": "2015-11-26",
+  "source_system": "Yargıtay Karar Arama",
+  "source_url": "https://karararama.yargitay.gov.tr/getDokuman?id=119826400",
+  "source_id": "119826400",
+  "source_sha256": "1e0c906e16e1f9dabf6b1f1d82f253d2ac4a91bdae0d712718edf10629b910ec",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row yargitay:119826400)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published by the Yargıtay (names replaced by \"...\")"
+}
