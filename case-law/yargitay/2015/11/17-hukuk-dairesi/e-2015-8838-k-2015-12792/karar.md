@@ -1,0 +1,11 @@
+17. Hukuk Dairesi 2015/8838 E. , 2015/12792 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+-K A R A R-
+
+Aleyhine hüküm kurulan davalı ...'ün nüfus kaydına göre yerleşim yeri ... Nüfusta açık adresi kayıtlı değildir. Adı geçen davalı adına ... Başkonsolosluğu'nca, nüfusta belirtilen adres ile ...adresinde karar tebliğ edilmek istenmiş ise de; şahsın gösterilen adreslerde ikamet etmediğinden bahisle tebligat yapılamamıştır. Bunun üzerine mahkemece, Türkiye genelinde yayınlanan gazetede ilanen tebligat yapılmıştır.
+Davalı ...'ün T.C vatandaşı olduğu ve yerleşim yerinin Fransa olduğu dosya kapsamından anlaşılmaktadır. Bu durumda Türkiye genelinde yayınlanan gazetede ilanen tebligat yapılması usulüne uygun değildir.
+7201 Sayılı Tebligat Kanunu'nun 25.maddesi ile 4829 sayılı Yasa ile değişik 25/a maddesinde Tebligat Yönetmeliği'nin 38 ila 42.maddelerinde yabancı memlekette tebligat usulü düzenlenmiş olup aynı Kanunun 28.maddesinde de Yabancı memleketlerde oturanlara ilanen tebligat hususu düzenlenmiştir.
+Somut olayda, davalı ...'e gösterilen adreste ikamet etmediğinden karar tebliğ edilememiştir. Nüfus kaydında açık adresi gösterilmemiştir. Bu durumda öncelikle, davalının açık adresinin ilgili konsolosluk tarafından tespitinin istenilmesi, bu şekilde, önceki tebligat yapılamayan adresten farklı bir adresin gösterilmesi durumunda yine Tebligat Kanunu'nun 25 ve 25/a maddeleri gereğince muhataba tebligat yapılması, yine tebliğin benzer sebeplerle mümkün olmaması halinde 15 Kasım 1965 tarihli Hukuki ve Ticari Konularda Adli ve Gayri Adli Belgelerin
+Yabancı Memleketlerde Tebliğine Dair La Haye Sözleşmesi hükümlerine göre tebligat yapılmasının denenmesi, buna göre de tebligatın yapılamaması, halinde ise muhatabın yerleşim yeri adresi olan Metz/Fransa'da yayınlanan, Türkçe gazetede, Türk Konsolosluğu vasıtası ile ilanen tebligat yapılması, 7201 Sayılı Tebligat Kanunu'nun 28/son maddesi gereğince, tebliğ olunacak evrak ile ilan suretlerinin davalı ... Öztürk'ün malum adresine ayrıca iadeli taahhütlü mektupla gönderilip, posta makbuzunun ve tebliğiyle ilgili yapılan tüm işlemlerle ilgili belgelerin dosya içine konulması, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın mahkemesine GERİ ÇEVRİLMESİNE 26.11.2015 gününde oybirliğiyle karar verildi.
