@@ -1,0 +1,18 @@
+10. Hukuk Dairesi 2014/14127 E. , 2015/20593 K.
+
+"İçtihat Metni"
+
+Mahkemesi : İnegöl 1. Asliye Hukuk (İş) Mahkemesi
+Tarihi : 01.04.2014
+No : 2012/435-2014/142
+
+Dava, rücûan tazminat istemine ilişkindir.
+Mahkemece, ilâmında belirtildiği şekilde davanın kabulüne karar verilmiştir.
+Hükmün, davalı vekili tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi tarafından düzenlenen raporla dosyadaki kâğıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+1-Dosyadaki yazılara, toplanan delillere ve hükmün dayandığı gerektirici sebeplere göre sair temyiz itirazlarının reddi gerekir.
+2-Dava, 12.05.2011 tarihli iş kazasında ölen sigortalı K.Ç.'ın hak sahiplerine bağlanan gelirlerin tahsili istemine ilişkin olup, davanın yasal dayanağı olay tarihinde yürürlükte olan 5510 sayılı Kanunun 21/1 ve 23’üncü maddeleridir.
+5510 sayılı Kanunun süresinde bildirilmeyen sigortalılıktan doğan sorumluluk bakımından işverenin sorumluluğunu düzenleyen 23’üncü maddesi hükmüne göre; sigortalı çalıştırmaya başlandığının süresi içinde sigortalı işe giriş bildirgesi ile Kuruma bildirilmemesi halinde, bildirgenin sonradan verildiği veya sigortalı çalıştırıldığının Kurumca tespit edildiği tarihten önce iş kazası meslek hastalığı ve hastalık meydana gelmiş ise, sigortalıya ve hak sahiplerine yapılan veya ileride yapılması gereken her türlü masraflar ile bağlanan gelirin başladığı tarihteki ilk peşin sermaye değeri, 21 inci maddenin birinci fıkrasında yazılı sorumluluk halleri aranmaksızın işverene ödettirilecektir.
+Sözü edilen madde ile işverenin kaçak işçi çalıştırmasının önlemesi amaçlanmış olup, maddenin düzenleniş şeklinden de açıkça anlaşılacağı üzere, 23’üncü maddeye göre işverenin sorumluluğu kusursuz sorumluluk ilkesine dayanır. Zararlandırıcı sigorta olayında işverenin hiç kusuru olmasa bile, şayet sigortalının işe girişi süresinde Kuruma bildirilmemiş ise, Kurumca yapılan sosyal sigorta yardımlarının tamamından sorumlu tutulması gerekir. Öte yandan; 6098 sayılı Türk Borçlar Kanununun 51’inci maddesindeki; “Hâkim, tazminatın kapsamını ve ödenme biçimini, durumun gereğini ve özellikle kusurun ağırlığını göz önüne alarak belirler.” ve 52’nci maddesindeki “Zarar gören, zararı doğuran fiile razı olmuş veya zararın doğmasında ya da artmasında etkili olmuş yahut tazminat yükümlüsünün durumunu ağırlaştırmış ise hâkim, tazminatı indirebilir veya tamamen kaldırabilir.” hükümleri gözetilerek, zarar gören(sigortalının) müterafik kusurları da nazara alınarak söz konusu maddeler kapsamında Hâkim tarafından takdir edilecek uygun bir indirimin yapılması gereği de göz önünde bulundurulmalıdır.
+Somut olayda; sigortalının %30 oranında müterafik kusurunun bulunduğu ve 5510 sayılı Kanunun 23'üncü maddesi koşullarının gerçekleştiği çekişmesizdir. Buna göre; Mahkemece davalı işverenin sorumlu olduğu Kurum zararı; yukarıda açıklandığı üzere sigortalıya bağlanan gelirlerin ilk peşin sermaye değeri toplamından, sigortalının müterafik kusuru nazara alınarak takdir edilecek oranda hakkaniyet indirimi yapılarak belirlendikten sonra, hasıl olacak sonuca göre bir karar verilmesi gerekirken, eksik inceleme ve yanılgılı değerlendirme sonucunda peşin sermaye değerinin tümünden sorumlu olduğu gerekçesiyle yazılı şekilde hüküm kurulması, usul ve yasaya aykırı olup, bozmayı gerektirir.
+O hâlde, davalı vekilinin bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ: Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA, temyiz harcının istem hâlinde davalıya iadesine, 26.11.2015 gününde oybirliğiyle karar verildi.
