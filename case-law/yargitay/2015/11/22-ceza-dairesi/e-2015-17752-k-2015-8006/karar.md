@@ -1,0 +1,10 @@
+22. Ceza Dairesi 2015/17752 E. , 2015/8006 K.
+
+"İçtihat Metni"Tebliğname No : 2 - 2014/170034
+MAHKEMESİ : Elazığ Çocuk Mahkemesi
+TARİHİ : 20/03/2014
+NUMARASI : 2013/789 (E) ve 2014/187 (K)
+SUÇ : Hırsızlık, kamu malına zarar verme
+
+Yerel Mahkemece verilen hükümler temyiz edilmekle, kararların nitelik, ceza türü, süresi ve suç tarihine göre dosya görüşüldü:
+İddianamedeki sevk ve nitelendirme ile, 2797 sayılı Yargıtay Kanunu'nun 6110 sayılı Kanun'un 8. maddesi ile değişik 14. maddesine, 6110 sayılı Kanun'un geçici 1. maddesinin 2. fıkrası ve 26/01/2013 gün ve 28540 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren Yargıtay Büyük Genel Kurulu'nun 21/01/2013 gün ve 2013/1 sayılı iş bölümü kararına, temyizin kapsamına göre sanıklara atılı suçlardan en ağır cezayı içeren ve 5237 sayılı TCK'nın 152/1-a maddesine uyan kamu malına zarar verme suçundan açılan davaya ve kurulan hükme yönelik temyizi inceleme görevi Yüksek 23. Ceza Dairesine ait olduğundan Dairemizin GÖREVSİZLİĞİNE, dosyanın ilgili Daireye GÖNDERİLMESİNE, 27 /11 / 2015 tarihinde oybirliğiyle karar verildi.
