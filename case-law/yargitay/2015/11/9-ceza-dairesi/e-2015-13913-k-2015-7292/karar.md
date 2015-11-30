@@ -1,0 +1,12 @@
+9. Ceza Dairesi 2015/13913 E. , 2015/7292 K.
+
+"İçtihat Metni"Tebliğname No : 10 - 2013/401934
+Mahkemesi : İstanbul 12. Ağır Ceza
+Tarihi : 11.06.2013
+Numarası : 2011/128 - 2013/141
+Suç : Uyuşturucu madde ticareti yapma, suç işlemek amacıyla örgüt kurma, suç işlemek amacıyla kurulmuş örgüte üye olma
+
+Dosya incelenerek gereği düşünüldü:
+1- UYAP sisteminden alınan ve dosya içerisine konulan nüfus kayıt örneğine göre sanık İ.. M..'nun hükümden sonra 04.11.2015 tarihinde öldüğüne ilişkin kayıt araştırılarak TCK'nın 64/1. maddesi gereğince hukuki durumunun tayin ve takdirinde zorunluluk bulunması,
+2- Ceza yargılamasının amacı doğrultusunda, maddi gerçeğin kuşkuya yer bırakmayacak biçimde ortaya çıkarılabilmesi bakımından; sanık M.. E.. hakkında Gölcük Cumhuriyet Başsavcılığı'nın 2010/2997 soruşturma numarasıyla, sanık A.. A.. hakkında Kocaeli Cumhuriyet Başsavcılığı'nın 2010/17931 ve 2011/1029 soruşturma numaralarıyla, sanık F.. B.. hakkında Kocaeli Cumhuriyet Başsavcılığı'nın 2010/15294 soruşturma numarasıyla, sanık İ.. B.. hakkında Kocaeli Cumhuriyet Başsavcılığı'nın 2011/1143 soruşturma numarasıyla, sanık F.. B.. hakkında Karamürsel Cumhuriyet Başsavcılığı'nın 2010/2063 soruşturma numarasıyla açılan, sanık İ.. M..'nun yargılanmasıyla ilgili Konya 3. Ağır Ceza Mahkemesi'nin 2012/353 Esas sayılı, sanıklar S.. F.. ile A.. B..'un yargılanmalarına ilişkin aynı mahkemenin 2013/148 Esas sayılı dosyalarının akıbetlerinin araştırılarak sanıklar hakkında dava açılıp açılmadığının araştırılması, dava açılmış ve derdest ise davaların birleştirilmesi, hüküm verilmiş ve kesinleşmiş ise dosyanın aslı ya da onaylı örneklerinin Yargıtay denetimine olanak verecek biçimde dosya içine konulup tüm deliller birlikte değerlendirilerek, sanıkların örgüt içindeki konumları, ortada bir örgütün bulunup bulunmadığı ve her bir sanık yönünden hangi eylemden dolayı örgüt faaliyeti kapsamında uyuşturucu veya uyarıcı madde ticareti yapma veya sağlama suçunun oluşup oluşmadığının ve hukuki durumlarının tüm delilleriyle ve denetime olanak verecek şekilde taktiri yerine, eksik inceleme ve araştırma ile yazılı şekilde hükümler kurulması,
+Kanuna aykırı, sanıklar S.. F.., A.. F.., A.. B.., F.. B.., F.. B.., A.. A.., Y.Ö müdafileri ile sanıklar M.. K.., F.. K.., A.. İ.., İ.. B.., A.. Ç.., sanık F.. G.., İ.. M.., M.. E..'un temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükümlerin, diğer yönleri incelenmeksizin öncelikle bu sebepten dolayı BOZULMASINA, 30.11.2015 tarihinde oybirliğiyle karar verildi.
