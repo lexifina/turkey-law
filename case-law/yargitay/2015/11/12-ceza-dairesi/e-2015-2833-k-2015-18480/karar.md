@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2015/2833 E. , 2015/18480 K.
+
+"İçtihat Metni"Mahkemesi : Ağır Ceza Mahkemesi
+
+Davacının tazminat talebinin kısmen kabulüne ilişkin hüküm, davalı vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Davacı yararına hükmedilen toplam tazminat miktarına göre karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi uyarınca nisbi vekalet ücretine hükmedilmesi gerekirken 3.000 TL maktu vekalet ücretine hükmolunması temyiz edenin sıfatına göre bozma nedeni yapılmamıştır.
+Yapılan incelemeye, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre davalı vekilinin yerinde görülmeyen sair temyiz itirazlarının reddine, ancak;
+1- Davacının hükümlülüğünden fazla yattığı süreye ilişkin olarak ... Bakanlığınca belirlenen net asgari ücret miktarları üzerinden hesaplanacak 14.254 TL’nin maddi tazminat olarak ödenmesine karar verilmesi gerekirken, hükme esas alınan bilirkişi raporunda brüt asgari ücret üzerinden eksik yasal kesinti yapılması suretiyle belirlenen 17.146,15 TL'nin maddi tazminat olarak fazla tayini,
+2- Davacı tarafça 15.000 TL manevi tazminat talep edilmiş olması karşısında, HMK‘nın 26. maddesinde düzenlenen “taleple bağlılık” kuralı uyarınca talep edilen miktarı geçmeyecek şekilde manevi tazminata hükmedilmesi gerekirken, yazılı şekilde talepten fazla olarak 26.000 TL manevi tazminata hükmedilmiş olması,
+Kanuna aykırı olup, davalı vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu nedenlerle 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılamayı gerektirmeyen bu konuda, aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden maddi tazminat miktarının 14.254 TL'ye, manevi tazminat miktarının ise 15.000 TL'ye indirilmesi suretiyle sair yönleri usul ve yasaya uygun bulunan hükmün isteme uygun olarak DÜZELTİLEREK ONANMASINA, 30.11.2015 tarihinde oybirliğiyle karar verildi.
