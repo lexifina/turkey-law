@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2015/2899 E. , 2015/18485 K.
+
+"İçtihat Metni"Mahkemesi : Ağır Ceza Mahkemesi
+Dava : Koruma tedbirleri nedeniyle tazminat
+
+Davacının tazminat talebinin kısmen kabulüne ilişkin hüküm, davalı vekili ve davacı vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Yapılan incelemeye, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre davalı vekili ve davacı vekilinin yerinde görülmeyen sair temyiz itirazlarının reddine, ancak;
+1- Davacının tutuklu kaldığı döneme ilişkin olarak ... Bakanlığınca belirlenen net asgari ücret miktarları üzerinden hesaplanacak 12.037 TL’nin maddi tazminat olarak ödenmesine karar verilmesi gerekirken, yazılı şekilde brüt asgari ücret üzerinden kesinti yapılmadan maddi zararın fazla hesaplanması,
+2- Davacı yararına karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi uyarınca nisbi vekalet ücretine hükmedilmesi gerekirken, bu miktarın altında kalacak şekilde 3.000 TL maktu vekalet ücretine hükmolunması,
+Kanuna aykırı olup, davacı vekili ve davalı vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu nedenlerle 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılamayı gerektirmeyen bu konuda, aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden maddi tazminat miktarının 12.037 TL'ye indirilmesi, buna göre değişen toplam tazminat miktarı da göz önünde bulundurularak hükmün vekalet ücretine ilişkin 3 numaralı fıkrasının hüküm fıkrasından çıkarılması yerine ''Davacı kendisini vekil ile temsil ettirdiğinden, karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi gereğince, hükmolunan toplam tazminat miktarına göre hesaplanan 3.244,44 TL nisbi vekalet ücretinin davalı hazineden alınarak davacıya verilmesine'' ibaresinin yazılması suretiyle sair yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 30.11.2015 tarihinde oybirliğiyle karar verildi.
