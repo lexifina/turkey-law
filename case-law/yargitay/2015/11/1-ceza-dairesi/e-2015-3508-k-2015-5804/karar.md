@@ -1,0 +1,13 @@
+1. Ceza Dairesi 2015/3508 E. , 2015/5804 K.
+
+"İçtihat Metni"Tebliğname No : 8 - 2014/210609
+MAHKEMESİ : Diyarbakır 2. Ağır Ceza Mahkemesi
+TARİHİ VE NO : 24/03/2014, 2013/421 (E) ve 2014/128 (K)
+SUÇ : Kasten öldürmeye teşebbüs, 6136 sayılı Kanuna muhalefet
+
+1)Sanık Battal hakkında mağdur Hüseyin'e yönelik kasten öldürmeye teşebbüs suçundan kurulan mahkumiyet hükmünde;
+a)Sanığın üzerinde bulunan ruhsatsız tabancası ile aynı oda içerisinde bulunan mağduru hedef alıp üç kez ateş ettiği, olay yerinde bulunanların sanığın tabanca bulunan eline müdahale etmeleri üzerine mağdurun yara almadığı olayda; teşebbüs nedeniyle 9 yıldan 15 yıla kadar hapis cezası öngören 5237 sayılı TCK'nun 35. maddesi ile yapılan uygulama sırasında meydana gelen tehlikenin ağırlığı gözetilerek makul bir ceza tayini yerine yazılı şekilde 9 yıl hapis cezasına hükmolunması,
+b)Sanık ile mağdur arasında yaşanan tartışmada ilk haksız hareketin kimden geldiğinin tespit edilememesi nedeniyle sanık hakkında haksız tahrik nedeniyle TCK'nun 29. maddesi uyarınca asgari oranda indirim yapılması gerektiği gözetilmeden yazılı şekilde 1/3 oranında indirim uygulanması,
+Suretiyle eksik ceza tayini, aleyhe temyiz bulunmadığından bozma nedeni yapılmamıştır.
+2)Toplanan deliller karar yerinde incelenip, sanık Battal'ın mağdur Hüseyin'e yönelik kasten öldürmeye teşebbüs ve 6136 sayılı Kanuna muhalefet suçlarının sübutu
+kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suçların niteliği tayin, eleştiri nedeni saklı kalmak kaydıyla kusurluluğu etkileyen sebeplerden haksız tahrikin nitelik ve derecesi ile takdiri indirim sebebi takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre bozma üzerine verilen hükümlerde eleştiri ve düzeltme nedenleri dışında bir isabetsizlik görülmemiş olduğundan sanık müdafiinin eksik incelemeye, sübuta yönelen ve yerinde görülmeyen sair temyiz itirazlarının reddiyle, 24.11.2015 tarihli Resmi Gazetede yayımlanan Anayasa Mahkemesinin 08.10.2015 tarih, 2014/140 esas ve 2015/85 karar sayılı kararı ile TCK'nun 53. maddesinin iptal edilen bölümleri nazara alındığında bu madde ile yapılan uygulamalar kanuna aykırı ise de bu hususlar yeniden yargılama yapılmasını gerektirmediğinden CMUK'un 322. maddesinin tanıdığı yetkiye dayanılarak hüküm fıkrasının TCK'nun 53. maddesinin uygulanmasına ilişkin bölümlerinin "Anayasa Mahkemesinin iptal kararındaki hususlar gözetilerek 5237 sayılı TCK'nun 53/1-2-3 maddelerinin tatbikine" şeklinde değiştirilmesine karar verilmesi suretiyle DÜZELTİLEN, hükümlerin kısmen tebliğnamedeki düşünce gibi ONANMASINA, 30/11/2015 gününde oybirliği ile karar verildi.
