@@ -1,0 +1,25 @@
+1. Hukuk Dairesi 2014/11578 E. , 2015/13874 K.
+
+"İçtihat Metni"
+MAHKEMESİ : SİLOPİ ASLİYE HUKUK MAHKEMESİ
+TARİHİ : 16/12/2013
+NUMARASI : 2009/4-2013/556
+
+Taraflar arasında görülen tapu iptal ve tescil davası sonunda, yerel mahkemece davanın, reddine ilişkin olarak verilen karar davacı tarafından yasal süre içerisinde temyiz edilmiş olmakla dosya incelendi, Tetkik Hakimi .......raporu okundu, açıklamaları dinlendi, gereği görüşülüp düşünüldü;
+-KARAR-
+
+Dava, vekalet görevinin kötüye kullanılması hukuksal nedenine dayalı tapu iptal ve tescil isteğine ilişkindir.
+Mahkemece, davacının 06/09/2002 tarih ve 3535 yevmiye numaralı ve 08/02/2005 tarih ve 632 yevmiye numaralı vekaletnameleri kendi iradesi ile içeriğini bilerek imzaladığı, bu nedenle de yapılan satış işleminin geçerli olduğu gerekçesiyle davanın reddine karar verilmiştir.
+Dosya içeriği ve toplanan delillerden; davacı B.. E..'in, davalı olan kardeşi Nizamettin Tanrıkolu'nu Silopi 2. Noterliği'nin 08/02/2005 tarih ve 632 yevmiye no'lu düzenleme şeklindeki genel vekaletname ile vekil tayin ettiği, davalı Nizamettin'in bu vekaletnameye istinaden 27/07/2006 tarih ve 351 yevmiye no'lu akit ile dava konusu 174 ve 175 parsel sayılı taşınmazlar üzerindeki el birliği mülkiyetinin müşterek mülkiyete çevrilmesi konusunda davacı adına muvafakat verdikten sonra yine ayni akit ile davacının payını davalılar İsmet, İslam, Hasan ve M.. T..'ya satış suretiyle temlik ettiği anlaşılmaktadır.
+6100 sayılı HMK'nun 26. ve 33. (1086 sayılı HUMK'nun 74 ve 76.) maddeleri hükümleri gereğince davada vakıaları bildirmek taraflara; bildirilen vakıalara göre hukuki sebepleri belirlemek ve buna uygun yasa hükümlerini uygulamak hakime yüklenen bir görevdir.
+Eldeki davada ise de; dava dilekçesinde belirtilen olgulardan ve ileri sürülen hususlardan, davada vekalet görevinin kötüye kullanılması hukuksal nedenine dayanıldığı açıktır.
+Ne var ki belirtilen hukuki sebebe yönelik bir inceleme yapılmamıştır.
+Bilindiği üzere; Borçlar Kanununun temsil ve vekalet bağıtını düzenleyen hükümlerine göre, vekalet sözleşmesi büyük ölçüde tarafların karşılıklı güvenine dayanır. Vekilin borçlarının çoğu bu güven unsurundan, onun vekil edenin yararına ve iradesine uygun davranış yükümlülüğünden doğar.
+
+./..
+
+Borçlar Kanunu'nda sadakat ve özen borcu, vekilin vekil edene karşı en önde gelen borcu kabul edilmiş ve 6098 sayılı TBK' nun 506/2. (818 sayılı BK' nun 390/2.) maddesinde "vekil, müvekkiline karşı vekaleti hüsnüniyetle ifa ile mükelleftir..." hükmüne yer verilmiştir. Bu itibarla vekil, vekil edenin yararına ve iradesine uygun hareket etme, onu zararlandırıcı davranışlardan kaçınma yükümlülüğü altındadır. Sözleşmede vekaletin nasıl yerine getirileceği hakkında açık bir hüküm bulunmasa veya yapılan işlem dış temsil yetkisinin sınırları içerisinde kalsa dahi vekilin bu yükümlülüğü daima mevcuttur. Hatta malik tarafından vekilin bir taşınmazın satışında, dilediği bedelle dilediği kimseye satış yapabileceği şeklinde yetkili kılınması, satacağı kimseyi dahi belirtmesi,ona dürüstlük kuralını, sadakat ve özen borcunu gözardı etmek suretiyle, makul sayılacak ölçüler dışına çıkarak satış yapma hakkını vermez. Vekil edenin yararı ile bağdaşmayacak bir eylem veya işlem yapan vekil değinilen maddenin birinci fıkrası uyarınca sorumlu olur.
+Öte yandan, vekil ile sözleşme yapan kişi Türk Medeni Kanunu'nun 3. maddesi anlamında iyi niyetli ise yani vekilin vekalet görevini kötüye kullandığını bilmiyor veya kendisinden beklenen özeni göstermesine rağmen bilmesine olanak yoksa, vekil ile yaptığı sözleşme geçerlidir ve vekil edeni bağlar. Vekil vekalet görevini kötüye kullansa dahi bu husus vekil ile vekil eden arasında bir iç sorun olarak kalır, vekil ile sözleşme yapan kişinin kazandığı haklara etkili olamaz.
+Ne var ki, üçüncü kişi vekil ile çıkar ve işbirliği içerisinde ise veya kötü niyetli olup vekilin vekalet görevini kötüye kullandığını biliyor veya bilmesi gerekiyorsa vekil edenin sözleşme ile bağlı sayılmaması, Türk Medeni Kanunu'nun 2. maddesinde yazılı dürüstlük kuralının doğal bir sonucu olarak kabul edilmelidir. Söz konusu yasa maddesi buyurucu nitelik taşıdığından hakim tarafından kendiliğinden (resen) göz önünde tutulması zorunludur. Aksine düşünce kötü niyeti teşvik etmek en azından ona göz yummak olur. Oysa bütün çağdaş hukuk sistemlerinde kötü niyet korunmamış daima mahkum edilmiştir. Nitekim uygulama ve bilimsel görüşler bu yönde gelişmiş ve kararlılık kazanmıştır.
+Hal böyle olunca; yukarıda açıklanan ilke ve olgular uyarınca araştırma ve inceleme yapılması, taraf delilleri toplanarak hasıl olacak sonuca göre bir karar verilmesi gerekirken hatalı hukuki nitelendirme ve noksan soruşturma ile yetinilerek yazılı biçimde hüküm tesisi isabetsizdir.
+Davacı vekilinin temyiz itirazları yerindedir. Kabulü ile yerel mahkeme kararının açıklanan nedenlerle (6100 sayılı Yasanın geçici 3.maddesi yollaması ile) 1086 sayılı HUMK'nun 428.maddesi gereğince BOZULMASINA, alınan peşin harcın temyiz edene geri verilmesine, 30.11.2015 tarihinde oybirliğiyle karar verildi.
