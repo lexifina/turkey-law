@@ -1,0 +1,15 @@
+8. Hukuk Dairesi 2015/19961 E. , 2015/21474 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+DAVA TÜRÜ : Kıymet takdirine itiraz
+
+Yukarıda tarih ve numarası yazılı Mahkeme kararının müddeti içinde temyizen tetkiki davacı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden Daire'ye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+
+Alacaklı tarafından borçlu aleyhine ilama dayalı olarak başlatılan takipte, borçlu vekili İcra Mahkemesi'ne başvurusunda, haczedilen taşınmazın borçlunun haline uygun meskeni olduğunu açıklayarak, İİK'nun 82/12. maddesine göre haczin kaldırılmasına karar verilmesini talep etmiştir.
+Mahkemece, kolluk araştırmasına göre borçlunun yurt dışında yaşadığı, taşınmazın yerleşim yeri olarak kullanılmadığı, bu haliyle borçlunun meskeniyet iddiasını ispatlayamadığı gerekçesiyle şikayetin reddine karar verilmiştir. Hüküm borçlu vekili tarafından temyiz edilmiştir.
+İİK'nun 82/1-12. maddesi gereğince, borçlunun “haline münasip” evi haczedilemez. Bir meskenin borçlunun haline uygun olup olmadığı adı geçenin haciz anındaki sosyal durumuna ve borçlu ile ailesinin ihtiyaçlarına göre belirlenir. Buradaki “aile” terimi, borçlu ile birlikte aynı çatı altında yaşayan, bakmakla yükümlü olduğu kişileri kapsar. İcra Mahkemesi'nce, borçlunun sözü edilenlerle birlikte barınması için zorunlu olan haline münasip meskeni temin etmesi için gerekli bedel bilirkişilere tespit ettirildikten sonra, haczedilen yerin kıymeti bundan fazla ise satılmasına karar verilmeli ve satış bedelinden yukarıda nitelikleri belirlenen mesken için gerekli olan miktar borçluya bırakılmalı, kalanı alacaklıya ödenmelidir.
+Bu kıstasları aşan nitelik ve evsaftaki yerlerle, makul ölçüleri geçen oda ve salonu kapsayan ve ikamet için zorunlu öğeleri içeren bir meskenin dışındaki yerler, maddede öngörülen amaca aykırıdır.
+Mahkemece, borçlunun haczedilmezlik şikayeti nizalı taşınmazda ikamet etmediği gerekçesiyle reddedilmiştir. İİK'nun 82/12. maddesi gereği meskeniyet şikayetinde bulunulabilmesi için, borçlunun adına kayıtlı meskende bizzat oturması şart olmadığı gibi, burayı kiraya vermesi dahi bu talepte bulunmasına engel değildir.
+
+Bu halde Mahkeme'ce yukarıda açıklanan ilkeler ışığında, bilirkişiden rapor alınarak sonucuna göre karar verilmesi gerekirken, eksik inceleme ile yazılı gerekçeyle karar verilmesi isabetsizdir.
+SONUÇ: Borçlu vekilinin temyiz itirazının kabulü ile Mahkeme kararının yukarıda açıklanan nedenle İİK'nun 366 ve 6100 sayılı HMK'nun Geçici 3. maddesi yollamasıyla 1086 sayılı HUMK'nun 428. maddesi uyarınca BOZULMASINA, taraflarca HUMK'nun 388/4. (HMK m.297/ç) ve İİKnun 366/3. maddeleri gereğince Yargıtay Daire ilamının tebliğinden itibaren ilama karşı 10 gün içinde karar düzeltme isteğinde bulunulabileceğine, 27,70 TL peşin harcın istek halinde temyiz eden davacıya iadesine, 30.11.2015 tarihinde oybirliğiyle karar verildi.
