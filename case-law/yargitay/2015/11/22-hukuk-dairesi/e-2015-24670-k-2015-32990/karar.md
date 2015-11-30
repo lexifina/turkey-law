@@ -1,0 +1,7 @@
+22. Hukuk Dairesi 2015/24670 E. , 2015/32990 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Yukarıda mahkemesi, tarihi, esas ve karar numarası yazılı kararın temyiz incelemesi sırasında tetkikine ihtiyaç duyulduğundan;
+1-Davacının, dava tarihine kadar olan süreyi kapsayacak şekilde hizmet döküm cetvelinin ve hizmet döküm cetvelinde yer alan işyerlerine ait işe giriş ve çıkış bildirgelerinin, Sosyal Güvenlik Kurumundan,
+2-Hizmet döküm cetvelinde dava tarihine kadar, davacı için sigortalı hizmet bildirimi yapmış olan işyerlerinin isimlerinin, bu işyerleriyle ilgili bilgilerin yanısıra alt işveren olup olmadığının değerlendirilmesi için varsa ihale sözleşme ve şartnamelerinin olup olmadığının davalı ...'den sorularak bu belge ve bilgilerin eklenerek gönderilmesi için dosyasının mahkemesine GERİ ÇEVRİLMESİNE, temyiz itirazlarının bu noksanlık giderilip dosya geldikten sonra incelenmesine 30.11.2015 gününde oybirliğiyle karar verildi.
