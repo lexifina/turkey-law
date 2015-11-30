@@ -1,0 +1,11 @@
+11. Hukuk Dairesi 2015/5261 E. , 2015/12706 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen davada .... Asliye Hukuk Mahkemesi’nce bozmaya uyularak verilen 16/12/2014 tarih ve 2014/582-2014/894 sayılı kararın Yargıtayca incelenmesi davalı vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi .... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, müvekkilinin “...” ibareli markası bulunduğunu, davalı şirket adına ... nezdinde tescilli “...” ibareli markanın tescilli olduğu 29, 32. sınıfın tamamı ve 30.sınıftaki malların büyük bir kısmında 5 yılı aşkın süredir kesintisiz olarak kullanılmadığını ileri sürerek, davalıya ait markanın 29 ve 32. sınıfların tamamı, 30. sınıfta “pastacılık, fırıncılık mamulleri, şekerlemeler, çikolatalar, bisküviler, gofretler, kekler, hububat ve mamulleri” alt grupları dışında kalan mallar yönünden hükümsüzlüğünü talep ve dava etmiştir.
+Davalı vekili, müvekkilinin markayı kullandığını, davacının dava açmakta hukuki yararı bulunmadığını savunarak, davanın reddini istemiştir.
+Mahkemece, uyulan bozma ilamına göre, davanın kabulü ile, davalı şirket adına ... nezdinde 2000/4524 numarası ile kayıtlı ... ibareli markanın tescilli olduğu 29 ve 32'nci sınıflara dahil malların tamamı, 30'ncu sınıfta “pastacılık ve fırıncılık mamulleri, şekerlemeler, çikolatalar, bisküviler, gofretler, kekler, hububat ve mamulleri” alt grupları dışında kalan mallar yönünden 556 sayılı KHK'nın 14'ncü maddesi gereğince iptaline karar verilmiştir.
+Kararı davalı vekili temyiz etmiştir.
+Dosyadaki yazılara, mahkemece uyulan bozma kararı gereğince hüküm verilmiş olmasına ve delillerin takdirinde bir isabetsizlik bulunmamasına göre, davalı vekilinin bütün temyiz itirazları yerinde değildir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davalı vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, temyiz harcı peşin alındığından başkaca harç alınmasına mahal olmadığına, 30/11/2015 tarihinde oybirliğiyle karar verildi.
