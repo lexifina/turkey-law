@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2015/2963 E. , 2015/18563 K.
+
+"İçtihat Metni"Mahkemesi : Asliye Ceza Mahkemesi
+Suç : Taksirle öldürme
+
+Taksirle öldürme suçundan sanıkların mahkumiyetlerine ilişkin hükümler, sanık ... müdafii ve sanık ... tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, incelenen dosya kapsamına göre, sanık ... müdafi ve sanık ...'ın sair temyiz itirazlarının reddine, ancak;
+2004 yılından beri belirli aralıklarla .... Tic. A.Ş'de kum-çakıl karıştırma mikseri operatörü olarak sigortalı çalışan 1987 doğumlu maktul ...'ın,.... Tic. A.Ş. ve ... İnş. Ltd. Şti. iş ortaklığı tarafından işletilen ...Köyü mevkiinde kurulu olan taş ocağı kum-çakıl şantiyesinde, 09.03.2012 tarih saat 14.00 sıralarında kapakları açık vaziyette çalışan ve kapak üzerinde emniyet swithcleri olmayan kum ve çakıl karıştırma mikserinin üstüne çıktığı ve akabinde çalışmakta olan mikserin içine düşerek hayatını kaybettiği olayda, bahsi geçen makinanın üretim ruhsatına esas orijinal sistemin ... Bakanlığı kayıtlarından da yararlanılmak suretiyle ortaya konulması, kaza anı itibariyle orijinal çalışma sistemine müdahalede bulunulup bulunulmadığının tespiti yapılarak bilirkişi raporlarında sanıklara kusur izafe edilmesine neden olan swithclerin, makinanın kum-çakıl karıştırma işlemi de gözetilerek mecburi olup olmadığının değerlendirilmesi ve makinanın orijinal halinde kapakların bulunduğunun saptanması halinde kapakların kimin tarafından söküldüğünün araştırılması suretiyle sanıkların hukuki durumlarının tayin ve takdiri yerine eksik inceleme ile hüküm kurulması,
+Kanuna aykırı olup, sanık ... müdafii ve sanık ...'ın temyiz itirazları bu nedenlerle yerinde görüldüğünden, hükmün 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince isteme aykırı olarak BOZULMASINA, 30/11/2015 tarihinde oybirliğiyle karar verildi.
