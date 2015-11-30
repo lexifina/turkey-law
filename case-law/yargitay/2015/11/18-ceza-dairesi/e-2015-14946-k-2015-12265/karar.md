@@ -1,0 +1,13 @@
+18. Ceza Dairesi 2015/14946 E. , 2015/12265 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : İmar kirliliğine neden olma
+HÜKÜM : Beraat
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede, başkaca nedenler yerinde görülmemiştir.
+Ancak;
+1- TCK’nın 184/4. maddesindeki, “Üçüncü fıkra hariç, bu madde hükümleri ancak belediye sınırları içinde veya özel imar rejimine tabi yerlerde uygulanır.” hükmü ile 23.07.2004 tarihinde Resmi Gazete'de yayımlanan, 5216 sayılı Büyükşehir Belediyesi Kanunu'nun geçici ikinci maddesindeki, “Bu Kanunun yürürlüğe girdiği tarihte, büyükşehir belediye sınırları, İstanbul ve Kocaeli ilinde il mülki sınırıdır. Diğer büyükşehir belediyelerinde, mevcut valilik binası merkez kabul edilmek ve il mülkî sınırları içinde kalmak şartıyla, nüfusu birmilyona kadar olan büyükşehirlerde yarıçapı yirmi kilometre, nüfusu birmilyondan ikimilyona kadar olan büyükşehirlerde yarıçapı otuz kilometre, nüfusu ikimilyondan fazla olan büyükşehirlerde yarıçapı elli kilometre olan dairenin sınırı büyükşehir belediyesinin sınırını oluşturur.” hükmü uyarınca, ...’nın 10.07.2013 tarihli cevabi yazısı ve 24.11.2013 tarihli bilirkişi raporunda suça konu yerin, Kocaeli İli, ... İlçesi, ...Köyü ormanlık alanında kaldığının belirtilmesi karşısında, anılan yerin suç tarihi itibariyle özel imar rejimine tabi yerlerden olup olmadığı ve 5216 sayılı Kanunun geçici ikinci maddesi kapsamında kalıp kalmadığı hususlarında, konusunda uzman bilirkişiden ek rapor alınıp, sonucuna göre sanığın hukuki durumunun belirlenmesi gerektiği gözetilmeyerek, eksik kovuşturma ile beraat kararı verilmesi,
+2- ...’nın 10.07.2013 tarihli cevabi yazısında ve 24.11.2013 tarihli bilirkişi raporunda suça konu yerin, ormanlık alanda kaldığının belirtilmesi nedeniyle, Orman Kanunu'na muhalefet eyleminden suç duyurusunda bulunulması karşısında, yapılacak soruşturma sonucu beklenerek, dava açılması halinde CMK'nın 8 ve 11. maddeleri gereğince delillerin birlikte değerlendirilmesi, açılan davaların birleştirilmesi ve sonucuna göre CMK'nın 225/2. maddesi de dikkate alınarak sanığın hukuki durumunun tayin ve takdiri gerekirken, eksik incelemeyle hüküm kurulması,
+Kanuna aykırı ve katılan ... vekilinin temyiz nedenleri yerinde görüldüğünden, tebliğnameye aykırı olarak, HÜKMÜN BOZULMASINA, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın esas/hüküm mahkemesine gönderilmesine, 30/11/2015 tarihinde oy birliğiyle karar verildi.
