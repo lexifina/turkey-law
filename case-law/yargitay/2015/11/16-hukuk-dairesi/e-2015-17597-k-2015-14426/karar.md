@@ -1,0 +1,9 @@
+16. Hukuk Dairesi 2015/17597 E. , 2015/14426 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+DAVA TÜRÜ : KULLANIM KADASTROSU
+KANUN YOLU : TEMYİZ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kullanım kadastrosu sırasında ... çalışma alanında bulunan 1528 ada 3 ve 4 parsel sayılı 1.207,24 ve 6.324,56 metrekare yüzölçümündeki taşınmazlar, kadastro tutanağının beyanlar hanesine, 6831 sayılı Yasa'nın 2/B maddesi uyarınca orman sınırları dışına çıkarıldığı ve imar planında hastane alanında kalmakta olduğu şerhi yazılarak arsa vasfıyla Hazine adına tespit edilmiştir. Davacı ..., taşınmazların bir bölümünün kendi fiili kullanımında olduğu iddiasına dayanarak dava açmıştır. Mahkemece yapılan yargılama sonunda davanın kabulüne, çekişmeli taşınmazların arsa vasfıyla Hazine adına tapuya tesciline, tapu kaydının beyanlar hanesine, taşınmazın 6831 sayılı Yasa'nın 2/B maddesi uyarınca orman sınırları dışına çıkarıldığı ve kadastro bilirkişinin raporunda; 3 parselde (B) harfi ile gösterilen 1.039,76 metrekarelik kısmın, 4 parselde ise (A) harfi ile gösterilen 1.450,00 metrekarelik kısmın davacı ...'nın kullanımında olduğunun ve parsellerin imar planında hastane alanında kaldığı şerhinin yazılmasına karar verilmiş; hüküm, davacı ... vekili ile davalılar Hazine ve ... vekilleri tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, Hazine ve ... harçtan muaf olduğundan harç alınmasına yer olmadığına, aşağıda yazılı bakiye temyiz karar harcının temyiz eden davacıdan alınmasına, 30.11.2015 gününde oybirliği ile karar verildi.
