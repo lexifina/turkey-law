@@ -1,0 +1,13 @@
+22. Hukuk Dairesi 2015/29995 E. , 2015/32434 K.
+
+"İçtihat Metni"MAHKEMESİ : Manisa 1. İş Mahkemesi
+TARİHİ : 31/07/2015
+NUMARASI : 2015/394-2015/544
+
+DAVA : Davacı, yıllık izin alacağının ödetilmesine karar verilmesini istemiştir.
+Mahkeme, bozmaya uyarak isteği kısmen hüküm altına almıştır.
+Hüküm süresi içinde davalı avukatı tarafından temyiz edilmiş olmakla, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten sonra dosya incelendi, gereği konuşulup düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+Dosyadaki yazılara, kararın bozmaya uygun olmasına delillerin takdirinde bir isabetsizlik bulunmamasına göre, yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun olan hükmün ONANMASINA, 30.11.2015 gününde oybirliği ile karar verildi.
