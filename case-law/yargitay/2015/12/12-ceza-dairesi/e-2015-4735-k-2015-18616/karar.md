@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2015/4735 E. , 2015/18616 K.
+
+"İçtihat Metni"Mahkemesi : Sulh Ceza Mahkemesi
+Suç :Trafik güvenliğini tehlikeye sokma
+
+Trafik güvenliğini tehlikeye sokma suçundan sanığın mahkûmiyetine ilişkin hüküm, sanık ve mahalli Cumhuriyet savcısı tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Anayasa Mahkemesinin, TCK'nın 53. maddesindeki hak yoksunluklarına ilişkin 24.11.2015 günlü Resmi Gazete ‘de yayımlanan 08.10.2015 tarihli, 2014/140 esas, 2015/85 karar sayılı iptal kararının infaz aşamasında gözetilebileceği değerlendirilerek yapılan incelemede:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık ve mahalli Cumhuriyet savcısının, sanığa ek savunma hakkı verilmesi gerektiğine ilişkin sair temyiz itirazlarının reddine, ancak;
+Sanık hakkında TCK’nın 58. maddesinin uygulanmasına karar verildiği sırada adli sicil kaydındaki tüm sabıkaların değil de ceza bakımından en ağır olanın tekerrüre esas alınacağının gözetilmemesi,
+Kanuna aykırı olup, hükmün bu nedenle 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA; ancak, yeniden yargılamayı gerektirmeyen bu hususta, aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden; hüküm fıkrasının (7.) bendinin ”Sanık hakkında... Asliye Ceza Mahkemesinin 03.12.2008 tarih 2008/186 Esas, 2008/493 Karar sayılı ilamı ile kasten yaralama suçundan verilen ve 10.10.2012 tarihinde kesinleşmiş bulunan erteli 1 yıl 8 ay hapis cezasına ilişkin ilamı nedeniyle TCK’nın 58/1-6-7. maddeleri uyarınca tekerrür hükümlerinin uygulanmasına, sanık hakkında hükmolunan cezanın MÜKERRİRLERE ÖZGÜ İNFAZ REJİMİNE GÖRE ÇEKTİRİLMESİNE cezanın infazından sonra hükümlü hakkında 5275 sayılı yasanın 108/4. maddesinde düzenlenen DENETİMLİ SERBESTLİK TEDBİRİNİN UYGULANMASINA;” şeklinde değiştirilmesi suretiyle, sair yönleri usul ve kanuna uygun bulunan hükmün isteme uygun olarak DÜZELTİLEREK ONANMASINA, 01/12/2015 tarihinde oybirliğiyle karar verildi.
