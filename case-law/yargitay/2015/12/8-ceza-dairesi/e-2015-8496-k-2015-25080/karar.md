@@ -1,0 +1,9 @@
+8. Ceza Dairesi 2015/8496 E. , 2015/25080 K.
+
+"İçtihat Metni"Tebliğname No : 3 - 2014/24345
+
+6136 sayılı Yasaya aykırılık ve kasten yaralama suçlarından sanık F.. A.. hakkında 28.12.2009 tarihli verilen hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanmasına ve 6136 sayılı Yasanın 15/1. ve 5237 sayılı TCK.nun 86/2, 86/3-a madde ve fıkraları uyarınca hükümlülüğüne ve kasten yaralama suçundan verilen cezanın ertelenmesine dair; ELAZIĞ (kapatılan) 1. Sulh Ceza Mahkemesinin 19.11.2013 gün ve 2012/746 esas, 2013/711 karar sayılı hükmün süresi içinde Yargıtay'ca incelenmesi Cumhuriyet Savcısı tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+
+Gereği görüşülüp düşünüldü:
+5271 sayılı CMK.nun 231/7, 11. madde ve fıkralarındaki düzenleme karşısında, denetim süresi içinde suç işlemesi sebebiyle hükmün açıklanması halinde hapis cezasının ertelenmesi mümkün olmadığı halde, yazılı şekilde kasten yaralama suçundan hapis cezasının ertelenmesine karar verilmesi karşı temyiz olmadığından bozma nedeni yapılmamış ve 6136 sayılı Yasaya aykırılık suçundan hükümden sonra Anayasa Mahkemesi'nin 08.10.2015 tarih ve 2014/140 esas, 2015/85 karar sayılı ilamı ile bir kısım ibareleri iptal edilerek, Resmi Gazete'de 24.11.2015 tarihinde yayımlanıp yürürlüğe giren 5237 sayılı TCK.nun 53. maddesinin infaz aşamasında nazara alınması mümkün görülmüştür.
+Yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin soruşturma sonucunda oluşan inanç ve takdirine, suçların oluşumuna ve niteliğine uygun kabul ve uygulamasına, hukuka uygun, yasal ve yeterli olarak açıklanan gerekçeye göre Cumhuriyet Savcısının, 6136 sayılı Yasa aykırılık suçundan erteleme hükmünün tartışılmadığına yönelik temyiz itirazı yerinde görülmediğinden reddiyle hükümlerin (ONANMASINA), 01.12.2015 gününde oybirliğiyle karar verildi.
