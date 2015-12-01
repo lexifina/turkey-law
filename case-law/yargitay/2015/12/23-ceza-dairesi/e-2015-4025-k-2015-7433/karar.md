@@ -1,0 +1,15 @@
+23. Ceza Dairesi 2015/4025 E. , 2015/7433 K.
+
+"İçtihat Metni"Tebliğname No : 15 - 2012/37248
+İNCELENEN KARARIN;
+MAHKEMESİ : Eskişehir 1. Asliye Ceza Mahkemesi
+TARİHİ : 17/11/2011
+NUMARASI : 2010/480 (E) ve 2011/607 (K)
+SUÇ : Dolandırıcılık
+SUÇ TARİHİ : 01/07/2010
+
+Dosya incelenerek gereği düşünüldü:
+Hükmolunan ceza miktarına nazaran sanığın duruşmalı inceleme talebinin 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 318. maddesi uyarınca reddine karar verilerek yapılan incelemede;
+Katılanın polis memuru olarak görev yaptığı, sanığın olay tarihinden önce Eskişehir'e gelerek sokakta görev yapmakta olan katılana istasyonu sorduğu, katılanın da sanığa istasyonu tarif ettiği, aynı gün katılanı kendisini birinci sınıf emniyet müdürü olarak tanıtan Ş. Y. kimliği ile tanıtan birinin aradığı, adres soran kişiye kimlik sorduğunu, bu kişinin Milli Eğitim Bakanı Nimet Çubukçu'nun oğlu olduğunu belirttiği ve katılana bu şahsın telefonunu verip konuşmasını istediği, katılanın da sanıkla telefon irtibatı kurduğu ve yanlış anlaşılmayı düzelttiği, bu şekilde katılanın aynı kişi olan hem kadın sesi taklidi yaparak konuşan Ş. Y. isimli kişi ile hem de Nimet Çubukçu'nun oğlu olan kişi ile telefonda görüşmeler yaptığı, her iki kişinin de sanık olduğu, hatta sanığın katılanın evinde misafir olarak konakladığı, olay günü sanığın Ş. Y. kimliği ile ve taklit sesiyle katılanı telefonla aradığı, İstanbul'da olduğunu, merkeze uzak olduğunu, Antalya-Alanya ilçesinde Saray Polis Merkezinde görev yapan Serhat ve Dilek Komiser eşlerin yeni bebeklerinin dünyaya geldiğini, onlara bir hediye göndermek istediğini ancak merkeze uzak olduğundan dolayı hediye alamadığını, kendisinin adına bir çeyrek altın alıp, kargo ile göndermesini istediği, bunun üzerine katılanın bir çeyrek altın alıp kargo paketi yaptığı içine de bir kutlama mesajı yazdığı, alıcı olarak S.. Ö..'a gönderdiği , halbuki sanığın suç tarihinde Alanya'da olduğu ve yine Ş. Y. ismini kullanarak Ş. Y.'ın yeğeni olarak tanıtıp komiser Serhat'ın yardımı ile bir otele yerleştiği, normal fiyatından çok daha az bir fiyata konaklama imkanı elde etmesinden dolayı Serhat'a teşekkür etmek amacıyla bu iş için katılanı kullanarak ona bir çeyrek altın gönderttiği, sanığın bu suretle hileli hareketi ile katılanı dolandırdığı anlaşıldığından mahkemenin kabulünde bir isabetsizlik görülmemiştir.
+5237 sayılı TCK'nın 53/1. maddesinde düzenlenen hak yoksunluklarının uygulanması bakımından, Anayasa Mahkemesi'nin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarih, 2014/140 E, 2015/85 sayılı iptal kararının uygulanması zorunluluğunun infaz aşamasında gözetilmesi mümkün görülmüştür.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA, 01/12/2015 tarihinde oybirliği ile karar verildi.
