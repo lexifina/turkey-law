@@ -1,0 +1,28 @@
+1. Hukuk Dairesi 2015/11063 E. , 2015/13885 K.
+
+"İçtihat Metni"
+MAHKEMESİ : SARIGÖL ASLİYE HUKUK MAHKEMESİ
+TARİHİ : 29/03/2013
+NUMARASI : 2011/104-2013/97
+
+Taraflar arasında görülen ecrimisil davası sonunda, yerel mahkemece davanın, kabulüne ilişkin olarak verilen karar davalı vekili tarafından yasal süre içerisinde temyiz edilmiş olmakla dosya incelendi, Tetkik Hakimi ....................raporu okundu, açıklamaları dinlendi, gereği görüşülüp düşünüldü;
+
+-KARAR-
+
+Dava, ecrimisil isteğine ilişkindir.
+Davacı, kayden maliki olduğu 1784 parsel sayılı taşınmazdaki binanın ikinci katındaki meskenin davalı tarafından işgal edildiğini, derecattan geçerek kesinleşen elatmanın önlenmesi kararına rağmen davalının kullanmayı sürdürdüğünü ileri sürerek, dava tarihinden önceki beş yıl için 8.000,00 TL ecrimisil istemiş, ıslahla talebini 9.126,00 TL ye yükseltmiştir.
+Davalı, davacının babası olduğunu, dava konusu taşınmazda babasının isteği ile oturduğunu, taşınmaz için yaptığı faydalı ve zorunlu masraflar ile yaptığı çatı katı bedelinin ödenmesi gerektiğini belirterek, davanın reddini savunmuştur.
+Mahkemece, davalının işgalinin haksız olduğu gerekçesiyle davanın kabulüne karar verilmiştir.
+Dosya içeriği ve toplanan deliller ile kayden davacıya ait 1784 parsel sayılı taşınmazın ikinci katındaki meskenin davalı tarafından rızaya dayalı olarak kullanıldığı, ancak muvafakatin 2004 yılında geri alındığı soruşturma dosyasındaki delillerle saptanarak davanın kabul edilmesinde kural olarak bir isabetsizlik yoktur.
+Ancak; bilindiği, gerek öğretide ve gerekse yargısal uygulamalarda ifade edildiği üzere ecrimisil, diğer bir deyişle haksız işgal tazminatı, zilyet olmayan malikin, malik olmayan kötüniyetli zilyetten isteyebileceği bir tazminat olup, 08.03.1950 tarih 22/4 sayılı İçtihadı Birleştirme Kararında; fuzuli işgalin tarafların karşılıklı birbirine uygun iradeleri ile kurduğu kira sözleşmesine benzetilemeyeceği, niteliği itibarı ile haksız bir eylem sayılması gerektiği, haksız işgal nedeniyle oluşan zararın tazmin edilmesi gerekeceği vurgulanmıştır. Ecrimisil, haksız işgal nedeniyle tazminat olarak nitelendirilen özel bir zarar giderim biçimi olması nedeniyle, en azı kira geliri karşılığı zarardır. Bu nedenle, haksız işgalden doğan normal kullanma sonucu eskime şeklinde oluşan ve kullanmadan kaynaklanan olumlu zarar ile malik ya da zilyedin yoksun kaldığı fayda (olumsuz zarar) ecrimisilin kapsamını belirler. Haksız işgal, haksız eylem niteliğindedir. (YHGK'nun 25.02.2004 gün ve 2004/1-120-96 sayılı kararı)
+25.05.1938 tarih ve 29/10 sayılı Yargıtay İçtihadı Birleştirme Kararı ve Yargıtay'ın aynı yoldaki yerleşmiş içtihatları uyarınca ecrimisil davaları beş yıllık zamanaşımına tabi olup bu beş yıllık süre dava tarihinden geriye doğru işlemeye başlar.
+
+./..
+
+Hemen belirtilmelidir ki, ecrimisil hesabı uzmanlık gerektiren bir husus olup, taşınmazın niteliğine uygun bilirkişi marifetiyle keşif ve inceleme yapılarak ve taleple bağlı kalınarak haksız işgal tazminatı miktarı belirlenmelidir. Alınan bilirkişi raporu, somut bilgi ve belgeye dayanmalı, tarafların ve hakimin denetimine açık, değerlendirmenin gerekçeleri bilimsel verilere ve HMK'nin 266 vd. maddelerine uygun olmalıdır.
+Bu nedenle, özellikle tarım arazilerinin haksız kullanımı nedeniyle ürün esasına göre talep varsa, bu konudaki resmi veriler, taşınmazın bulunduğu bölgede ekilen tarım ürünlerinin neler olduğu tarım il veya ilçe müdürlüğünden sorulmalı, ekildiği bildirilen ürünlerin ecrimisil talep edilen yıllara göre birim fiyatları ve dekara verim değerleri, hal müdürlüğünden ilgili dönem için getirtilmeli, bölgede münavebeli ekim yapılıp yapılmadığı, taşınmazın nadasa bırakılıp bırakılmadığı tespit edilmelidir.
+Eğer, özellikle arsa ve binalarda kira esasına göre talep varsa, taraflardan emsal kira sözleşmeleri istenmeli, gerekirse benzer nitelikli yerlerin işgal tarihindeki kira bedelleri araştırılıp, varsa emsal kira sözleşmeleri de getirtilmeli, dava konusu taşınmaz ile emsalin somut karşılaştırması yapılmalı, üstün veya eksik tarafları belirlenmelidir.
+İlke olarak, kira geliri üzerinden ecrimisil belirlenmesinde, taşınmazın dava konusu ilk dönemde mevcut haliyle serbest şartlarda getirebileceği kira parası, emsal kira sözleşmeleri ile karşılaştırılarak, taşınmazın büyüklüğü, niteliği ve çevre özellikleri de nazara alınarak yöredeki rayiçe göre belirlenir. Sonraki dönemler için ecrimisil değeri ise ilk dönem için belirlenen miktara ÜFE artış oranının tamamının yansıtılması suretiyle bulunacak miktardan az olmamak üzere takdir edilir.
+Somut olaya gelince; davacı ikinci kattaki daire için ecrimisil istediği halde teras katı da hesaba dahil edildiği gibi, taşınmazın 2012 yılı için getireceği ecrimisil belirlenip geriye gidilerek hesaplama yapılmıştır.
+Hâl böyle olunca, yukarıda açıklanan ilke ve olgular uyarınca araştırma ve inceleme yapılması, dava konusu edilen dairenin ecrimisil istenen ilk dönemde getireceği kira gelirinin yukarıda değinilen yöntem izlenmek suretiyle belirlenmesi ve ilk dönem için belirlenen bu miktara ÜFE artış oranı yansıtılarak ecrimisil istenen son döneme kadar her dönem için ayrı ayrı hesaplama yapılması, hasıl olacak sonuca göre ecrimisile hükmedilmesi gerekirken yanılgılı değerlendirme ile yazılı şekilde karar verilmesi doğru değildir.
+Davalı vekilinin temyiz itirazları değinilen yön itibariyle yerindedir. Kabulü ile hükmün açıklanan nedenden ötürü (6100 sayılı Yasanın geçici 3.maddesi yollaması ile) 1086 sayılı HUMK'un 428.maddesi gereğince BOZULMASINA, alınan peşin harcın temyiz edene geri verilmesine, 01.12.2015 tarihinde oybirliğiyle karar verildi.
