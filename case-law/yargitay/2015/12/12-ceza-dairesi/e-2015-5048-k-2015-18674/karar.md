@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2015/5048 E. , 2015/18674 K.
+
+"İçtihat Metni"Mahkemesi : Asliye Ceza Mahkemesi
+Suç :Trafik güvenliğini tehlikeye sokma
+
+Trafik güvenliğini tehlikeye sokma suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Kasıtlı suçlar açısından temel cezanın belirlenmesinde TCK’nın 61/1. madde ve fıkralarında yer alan ölçütlerden olan failin kastı, suçun işleniş biçimi ile meydana gelen tehlikenin ağırlığı nazara alınmak suretiyle TCK’nın 3/1. maddesi uyarınca işlenen fiilin ağırlığıyla orantılı olacak şekilde maddede öngörülen alt ve üst sınırlar arasında hakkaniyete uygun bir cezaya hükmolunması gerekirken, sanığın 179 promil alkollü olarak araç kullandığının tespit edildiği somut olayda, sanığın kastının yoğunluğu ve meydana gelen tehlikenin ağırlığı gözetilerek, alt sınırdan uzaklaşılarak, hak ve nesafete uygun bir ceza yerine, sanığa alt sınırdan ceza tayini, aleyhe temyiz bulunmadığından bozma sebebi sayılmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın bir nedene dayanmayan temyiz itirazlarının reddine, ancak;
+TCK'nın 52/4. maddesi gereğince, taksitlerden birinin ödenmemesi halinde, geri kalan kısmın tamamının tahsil edileceği ihtarından sonra, aynı madde gereğince “ödenmeyen adli para cezasının hapse çevrileceği” ihtar edildiği halde, infaz aşamasında nazara alınması gereken 5275 sayılı Kanunun 106/3. maddesi gereğince de ihtarına karar verilmesi
+İsabetsiz olup, hükmün bu nedenlerle 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK' un 321. maddesi uyarınca BOZULMASINA; ancak, yeniden yargılamayı gerektirmeyen bu konuda aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden; hüküm fıkrasının 5. bendindeki 5275 sayılı Kanunun uygulanmasına ilişkin ibarelerin hükümden çıkarılması suretiyle, sair yönleri usul ve kanuna uygun olan hükmün DÜZELTİLEREK ONANMASINA, 01.12.2015 tarihinde oybirliği ile karar verildi.
