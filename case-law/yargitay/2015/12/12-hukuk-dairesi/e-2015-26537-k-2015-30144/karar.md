@@ -1,0 +1,11 @@
+12. Hukuk Dairesi 2015/26537 E. , 2015/30144 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki borçlu tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+Alacaklı tarafından ipoteğin paraya çevrilmesi yolu ile başlatılan ilamlı icra takibinde şikayetçi borçlunun diğer fesih nedenleri ile birlikte yasal süresinde satış istenmediğini ileri sürerek ihalenin feshi talebiyle icra mahkemesine başvurduğu, mahkemece şikayetin reddine karar verildiği anlaşılmıştır.
+İİK'nun 150/e maddesinin icra emri tebliğ tarihi itibariyle uygulanması gereken hükmüne göre; taşınmaz rehninin satışının, ödeme veya icra emrinin tebliğinden itibaren iki sene içinde istenmesi gerekir. Dairemizin içtihatlarına göre, anılan maddede düzenlenen iki yıllık sürenin hesabında, ödeme ya da icra emrinin tebliğinden itibaren ilk satış talebinin tarihi esas alınmaktadır.
+İİK'nun 150/e-2. maddesinde ise; anılan süre içinde satışın istenmemesi veya talep geri alınıp da bu süre içinde yenilenmemesi halinde takibin düşeceği hüküm altına alınmıştır. Takibin düştüğü tarihten sonra yapılan işlemler ise yok hükmünde olacağından bu tarihten sonra yapılan ihalenin de sırf bu nedenle feshi gerekir.
+Somut olayda, icra emrinin borçluya 10.08.1999 tarihinde tebliğ edildiği, alacaklı tarafından iki yıllık süre geçtikten sonra satış talebinde bulunulduğu anlaşılmıştır. Bu durumda İİK'nun 150/e maddesi gereğince takip düşmüş bulunmaktadır.
+O halde, mahkemece, iki yıllık sürede usulüne uygun satış istenilmemesi nedeniyle takip düştüğünden ve takibin düştüğü tarihten sonra yapılan işlemler yok hükmünde olacağından ihalenin feshi isteminin kabulü gerekirken, yazılı gerekçe ile reddi isabetsizdir.
+SONUÇ : Borçlunun temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 01.12.2015 gününde oybirliğiyle karar verildi.
