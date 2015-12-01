@@ -1,0 +1,9 @@
+(Kapatılan) 7. Hukuk Dairesi 2015/20423 E. , 2015/23831 K.
+
+"İçtihat Metni"Mahkemesi :İş Mahkemesi
+Dava Türü : Alacak
+
+YARGITAY İLAMI
+
+Taraflar arasındaki alacak davasının yapılan yargılaması sonunda; hüküm duruşmalı olarak davacı vekili tarafından temyiz edilmiş ise de; HUMK'nun 435.maddesi gereğince duruşma isteğinin süreden reddine ve incelemenin evrak üzerinde yapılmasına karar verildikten ve temyiz isteğinin süresinde olduğu anlaşıldıktan sonra dosya incelendi, gereği görüşüldü:
+Dosyadaki yazılara, kararın bozmaya uygun olmasına, delillerin takdirinde bir isabetsizlik bulunmamasına göre davacı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddiyle usul ve kanuna uygun olan hükmün ONANMASINA, davacıdan temyiz harcı peşin alındığından yeniden alınmasına yer olmadığına, 01/12/2015 gününde oybirliğiyle karar verildi.
