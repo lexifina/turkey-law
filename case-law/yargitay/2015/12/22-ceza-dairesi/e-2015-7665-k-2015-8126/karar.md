@@ -1,0 +1,12 @@
+22. Ceza Dairesi 2015/7665 E. , 2015/8126 K.
+
+"İçtihat Metni"
+Tebliğname No : 6 - 2013/112978
+MAHKEMESİ : İzmir 1. Asliye Ceza Mahkemesi
+TARİHİ : 18/12/2006
+NUMARASI : 2004/256 (E) ve 2006/697 (K)
+SUÇ : Hırsızlık
+
+Yerel Mahkemece verilen hükümler temyiz edilmekle, kararların nitelik, ceza türü, süresi ve suç tarihine göre dosya görüşüldü:
+Ayrıntıları Ceza Genel Kurulu'nun 18.03.2008 tarih ve 9-7-56 sayılı kararında açıklandığı üzere, kovuşturma evresinde kendisine zorunlu müdafii atandığından sanığın haberdar edilmediği durumlarda zorunlu müdafiye yapılan tefhim ve tebliğlerin kendisine bağlanan hukuki sonuçları doğurmayacağı gözetildiğinde; kovuşturma aşamasında sorgusunun yapıldığı oturumda müdafii hazır bulundurulmayan ve bu suçtan salıverildikten sonra kendisine müdafii atanan sanık M.. S..'nın kendisine müdafii atandığından haberi olmadığı, sanık müdafiinin yüzüne karşı ve sanığın yokluğunda verilen kararın müdafiine tefhim edildiği ve müdafiinin temyiz isteminde bulunduğu ancak, 6. Ceza Dairesi'nin 07.02.2013 tarihli, 2010/1898 esas ve 2013/1765 karar sayılı kararıyla gerekçeli kararın adı geçen sanığa tebliği gerektiği gerekçesiyle dosyanın iade edildiği, bunun üzerine gerekçeli karar sanığın kovuşturma aşamasında sorgusu sırasında bildirdiği adresine tebliğe çıkartılıp adresten tanınmadığından bahisle iade edilince aynı adrese 7201 sayılı Tebligat Kanunu'nun 35. maddesine göre tebliğ edilmiş ise de, 7201 sayılı Tebligat Kanununun 11.01.2011 tarihinde yürürlüğe giren 6099 sayılı Yasa ile yapılan değişiklikten sonra anılan madde uyarınca yapılan tebligatın geçerli olabilmesi için bildirilen adrese daha önceden usulüne uygun bir tebligatın yapılması gerektiği ve sanığın bildirdiği adrese daha önceden usulüne uygun olarak yapılmış bir tebligat bulunmadığından 15.03.2013 tarihinde yapılan tebliğin usule uygun olmadığı anlaşıldığından; sanık M.. S..'nın MERNİS adresinin olup olmadığı tespit edilerek, MERNİS adresinin bulunması halinde MERNİS adresine, bulunmaması halinde ise, önce adres araştırması yapılıp tespit edilememesi halinde ilanen tebliğ yapılarak usulüne uygun olarak tebliği ile, tebligat belgesi ile birlikte verilmesi halinde, temyiz dilekçesi de eklendikten ve bu konuda ek tebliğname
+düzenlendikten sonra incelenmek üzere İADESİNİN mahallince sağlanması için dosyanın Yargıtay Cumhuriyet Başsavcılığına gönderilmesine, 01/12/2015 tarihinde oybirliğiyle karar verildi.
