@@ -1,0 +1,8 @@
+6. Ceza Dairesi 2015/5426 E. , 2015/45568 K.
+
+"İçtihat Metni"MAHKEMESİ : Asliye Ceza Mahkemesi
+SUÇ : Tehdit, hakaret, kasten basit yaralama
+
+Yağma suçu, TCK'nın 148. maddesinde düzenlenmiştir. Aynı kanunun 149. maddesinde bu suçun nitelikli hali ve 150. maddesinde de daha az cezayı gerektiren haline yer verilmiştir.
+Sanıkların hukuki ilişkiye dayanan alacaklarını tahsil etmek amacıyla 5237 sayılı TCK'nın 150/1. maddesi yollamasıyla aynı Yasanın 106/2-c, 86/2. maddeleri uyarınca cezalandırılmaları istemi ile haklarında.... Asliye Ceza Mahkemesi'ne kamu davası açıldığı, iddianamede müştekinin sanık ...'dan bir miktar borç para aldığı, bilahare kendi iddiasına göre kısım kısım borcunu ödediği, ancak sanık...'ın beyanına göre borcun ödenmediği, bu nedenle sanık ...'nın müştekiye hitaben "Telefonu niye açmıyorsun? Hocaya yanlış olur mu, hocaya yanlış yapanı öldürür çaya atarım keserim" şeklinde sözler söyleyip bir kaç tokat vurduğu, sanıklar ... ve ...'nın müştekiye hitaben "Maaşı aldığında 400-TL hazırla, hazırlamazsan sen düşün" şeklinde tehditte bulunduklarının ifade edilmiş olması karşısında, yağma suçunda daha az cezayı gerektiren hal ile ilgili kamu davasına da bakma yetki ve görevi Ağır Ceza Mahkemesine ait olduğu ve öncelikle görevsizlik kararı verilerek dosyanın görevli Ağır Ceza Mahkemesine gönderilmesi gerektiği gözetilmeden ve görev konusunun da kamu düzenine ilişkin olduğu dikkate alınmadan yargılamaya devamla hüküm kurulması,
+Bozmayı gerektirmiş, O Yer Cumhuriyet Savcısının temyiz itirazları bu bakımdan yerinde görülmüş olduğundan, diğer yönleri incelenmeyen hükmün, açıklanan nedenle, isteme aykırı olarak BOZULMASINA, 01.12.2015 tarihinde oybirliğiyle karar verildi.
