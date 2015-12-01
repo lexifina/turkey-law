@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2013/19565 E. , 2015/31396 K.
+
+"İçtihat Metni"MAHKEMESİ : 17. Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik, hizmet nedeniyle güveni kötüye kullanmak
+
+Uzun süreli hapis cezası ertelenen sanık ... hakkında 5237 sayılı TCK'nun 53. maddesindeki hak yoksunluklarının uygulanması gerektiğinin gözetilmemesi isabetsizliğinin Anayasa Mahkemesinin 08.10.2015 gün 2014/140 Esas, 2015/85 sayılı iptal kararı ile birlikte infaz aşamasında yeniden değerlendirilmesi mümkün görülmüştür.
+Sanıklara yüklenen resmi belgede sahtecilik suçunun yasal unsurları itibariyle oluşmadığı, sanıklar ... ve...'a yüklenen hizmet nedeniyle güveni kötüye kullanma suçunda elde edilen delillerin hükümlülüğe yeter nitelik ve derecede bulunmadığı, sanık ... hakkında hizmet nedeniyle güveni kötüye kullanma suçundan verilen mahkumiyet hükmü yönünden ise, toplanan deliller karar yerinde incelenip, sanığın suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde vasfı tayin, cezayı artırıcı ve azaltıcı sebeplerin nitelik ve derecesi takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş ve incelenen dosyaya göre verilen hükümlerde mahkumiyet hükmüne ilişkin eleştiri dışında bir isabetsizlik görülmemiş olduğundan sanık ... müdafileri ile katılan vekilinin yerinde görülmeyen temyiz itirazlarının reddiyle hükümlerin istem gibi ONANMASINA, 01.12.2015 gününde oybirliği ile karar verildi.
