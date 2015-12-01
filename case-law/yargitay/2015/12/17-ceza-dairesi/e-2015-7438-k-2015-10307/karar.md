@@ -1,0 +1,18 @@
+17. Ceza Dairesi 2015/7438 E. , 2015/10307 K.
+
+"İçtihat Metni"MAHKEMESİ : Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık, mala zarar verme, konut dokunulmazlığını ihlal
+HÜKÜM : Mahkumiyet, düşme
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle incelenerek, gereği görüşülüp düşünüldü:
+Sanık hakkında müşteki ... ...'a yönelik hırsızlık, konut dokunulmazlığının ihlali ve mala zarar verme suçlarından usulüne uygun bir şekilde kamu davası açıldığı halde herhangi bir şekilde hüküm kurulmamış ise de; mahkemece zamanaşımı süresince karar verilmesi olanaklı kabul edilmiştir.
+1-Sanığın hırsızlık suçundan kurulan hükmün yapılan incelemesinde;
+Teşebbüs aşamasında kalan hırsızlık suçunda 5237 sayılı TCK'nın 168/1. maddesinde düzenlenen etkin pişmanlık hükümlerinin uygulanamayağının gözetilmemesi ve tekerrüre esas hükümlülüğü bulunan sanık hakkında 5237 sayılı TCK'nın 58. maddesinin uygulanmaması, karşı temyiz olmadığından, bozma nedeni yapılmamıştır.
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre; suçun sanık tarafından işlendiğini kabulde ve nitelendirmede usul ve yasaya aykırılık bulunmadığı anlaşıldığından, diğer temyiz nedenleri yerinde görülmemiştir.
+Ancak;
+T.C. Anayasa Mahkemesi'nin, TCK'nın 53. maddesine ilişkin olan, 2014/140 Esas ve 2015/85 Karar sayılı iptal kararının, 24.11.2015 gün ve 29542 sayılı Resmi Gazete'de yayımlanmış olması nedeniyle iptal kararı doğrultusunda TCK'nın 53. maddesindeki hak yoksunluklarının yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık ... ... müdafinin temyiz nedenleri bu bakımdan yerinde görülmüş olduğundan, hükmün açıklanan nedenle tebliğnameye aykırı olarak BOZULMASINA, bozma nedeni yeniden yargılama yapılmasını gerektirmediğinden, 5320 sayılı Yasa'nın 8/1. maddesi yollamasıyla 1412 sayılı CMUK’nun 322. maddesinin verdiği yetkiye dayanılarak, hüküm fıkrasından “T.C. Anayasa Mahkemesi'nin, TCK'nın 53. maddesine ilişkin olan, 2014/140 Esas ve 2015/85 Karar sayılı İPTAL kararının 24.11.2015 gün ve 29542 sayılı Resmi Gazete'de yayımlanmış olmasından kaynaklanan zorunluluk nedeniyle; "TCK'nın 53. maddesinin uygulanmasına ilişkin olan tüm kısımların ” çıkartılması ile yerine “TCK'nın 53. maddesinin Anayasa Mahkemesi'nin 2014/140 Esas ve 2015/85 Karar sayılı iptal kararı da gözetilmek suretiyle uygulanmasına” ibaresi yazılmak suretiyle, eleştiriler dışında diğer yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA,
+2-Sanığın konut dokunulmazlığının ihlali ve mala zarar verme suçlarından kurulan hükümlerin yapılan incelemesinde;
+1-Suç tarihi (02/07/2009) itibariyle, konut dokunulmazlığının ihlali ve mala zarar verme suçlarının hırsızlık suçu ile birlikte işlenmesi durumunda kovuşturulmalarının şikayete bağlı olmaması sebebiyle; sanık hakkında konut dokunulmazlığının ihlali ve mala zarar verme suçlarından açılan kamu davasının, müştekinin şikayetinden vazgeçmesiyle, 5237 sayılı TCK'nın 73. ve 5271 sayılı CMK'nın 223/8 maddesi uyarınca düşürülmesine karar verilemeyemeyeceğinin gözetilmemesi,
+2-Suç tarihi itibari ile hırsızlık suçu ile birlikte işlenen konut dokunulmazlığını ihlal suçu uzlaşma kapsamında olması nedeniyle, uzlaşma işlemlerinin 5271 sayılı CMK’nın 253 ve 254. madde fıkralarında öngörülen yöntemin izlenmesi suretiyle yerine getirilmesi zorunlu olduğu halde, anılan yasa maddelerine uygun biçimde uzlaştırma işlemlerine girişilmeden, eksik kovuşturma ile yazılı şekilde hüküm kurulması
+Bozmayı gerektirmiş, Cumhuriyet Savcısı'nın temyiz nedenleri bu bakımdan yerinde görülmüş olduğundan, hükümlerin açıklanan nedenlerle tebliğnameye uygun olarak BOZULMASINA, 01.12.2015 tarihinde oybirliğiyle karar verildi.
