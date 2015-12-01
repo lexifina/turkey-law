@@ -1,0 +1,4 @@
+10. Hukuk Dairesi 2014/16973 E. , 2015/21003 K.
+
+"İçtihat Metni"... adına Av. ... ile ... ... Tar. San. .... A.Ş. adına Av. ... aralarındaki dava hakkında ... ... İş Mahkemesi'nden verilen 03.04.2014 günlü ve 2011/962 E. - 2014/144 K. sayılı hükmün, davacı Kurum avukatı tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Davalı şirket vekilince gerekçeli kararın tebliğine ilişkin mazbata yerine internet ... sorgu ekranı sureti dosya içine konulmuşsa da; tebligatın yöntemine uygun olup olmadığı denetlenemediğinden, tebligat mazbatası dosya içine konularak, dönen mazbata yoksa yeniden yöntemince tebligat yapıldıktan ve temyiz süresinin geçmesi beklendikten sonra gönderilmek üzere, dosyanın mahalline GERİ ÇEVRİLMESİNE, bu eksiklik giderilip dosya geldikten sonra incelenmesine, 01.12.2015 gününde oybirliğiyle karar verildi.
