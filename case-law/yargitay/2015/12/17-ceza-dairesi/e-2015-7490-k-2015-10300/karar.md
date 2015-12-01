@@ -1,0 +1,15 @@
+17. Ceza Dairesi 2015/7490 E. , 2015/10300 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık, konut dokunulmazlığını bozma, mala zarar verme
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle incelenerek, gereği görüşülüp düşünüldü:
+1-Sanığın konut dokunulmazlığının ihlali ve mala zarar verme suçlarından kurulan hükümlerin yapılan incelemesinde;
+Mahkemenin 03/11/2009 gün ve 2009/1322 Esas ve 2009/1117 Karar sayılı konut dokunulmazlığının ihlali ve mala zarar verme suçlarına yönelik mahkumiyet hükmünün, sanık müdafinin temyizi üzerine Yargıtay 6. Ceza Dairesi'nin 29.11.2010 tarih ve 2010/644 esas 2010/18621 sayılı kararıyla onanmasına karar verilerek hükümlerin kesinleşmesine karşın, bu suçlar hakkında yeniden kurulan hükümlerin hukuken geçersiz ve yok hükmünde olduğu ve taraflara temyiz hak ve yetkisi kazandıramayacağı anlaşıldığından, dosyanın incelenmeksizin mahalline gönderilmesi için Yargıtay Cumhuriyet Başsavcılığına İADESİNE,
+2-Sanığın hırsızlık suçundan kurulan hükmün yapılan incelemesinde;
+5237 sayılı TCK'nın 53. maddesinin uygulanması sırasında aynı maddenin birinci, ikinci ve dördüncü fıkralarındaki bazı sözcüklerin iptaline ilişkin Anayasa Mahkemesi'nin 24.11.2015 gün ve 29542 sayılı Resmi Gazete'de yayınlanarak yürürlüğe giren 08.10.2015 gün ve 2014/140 Esas 2015/85 Karar sayılı iptal kararının anılan kanun maddesinin 1. fıkrasındaki ''hapis cezasına mahkumiyetin kanuni sonucu olarak'' hükmü gereğince infaz aşamasında gözetilmesi mümkün görüldüğünden ve tekerrüre esas hükümlülüğü bulunan sanık hakkında 5237 sayılı TCK'nın 58. maddesinin uygulanmaması, kazanılmış hakkı olduğundan ve karşı temyiz olmadığından, bozma nedeni yapılmamıştır.
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye, uyulan bozmaya ve hakimin takdirine göre; suçun sanık tarafından işlendiğini kabulde ve nitelendirmede usul ve yasaya aykırılık bulunmadığı anlaşıldığından, diğer temyiz nedenleri yerinde görülmemiştir.
+Ancak;
+6183 sayılı Kanun'un 106/1. maddesinde belirlenen miktardan az gerçekleşen yargılama masrafının, 6352 sayılı Kanun'un 100. maddesi ile eklenen 5271 sayılı CMK'nın 324/4 maddesi gereğince devlet hazinesine yüklenmesine karar verilmesi gerektiğinin düşünülmemesi,
+Bozmayı gerektirmiş, sanık ... müdafinin temyiz nedenleri bu bakımdan yerinde görülmüş olduğundan, hükmün açıklanan nedenle tebliğnameye aykırı olarak BOZULMASINA, bozma nedeni yeniden yargılama yapılmasını gerektirmediğinden, 5320 sayılı Yasa'nın 8/1. maddesi yollamasıyla 1412 sayılı CMUK’nun 322. maddesinin verdiği yetkiye dayanılarak, hüküm fıkrasından “ yargılama giderlerine” ilişkin bölüm çıkartılarak, yerine "Toplam 20 TL yargılama giderinin 6183 sayılı Kanun'un 106/1. maddesinde belirlenen miktardan az olması nedeniyle 6352 sayılı Kanun'un 100. maddesi ile eklenen 5271 sayılı CMK'nın 324/4 maddesi gereğince devlet hazinesine yüklenmesine” cümlesi yazılmak suretiyle, eleştiri dışında diğer yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 01.12.2015 tarihinde oybirliğiyle karar verildi.
