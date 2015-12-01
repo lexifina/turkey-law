@@ -1,0 +1,33 @@
+22. Hukuk Dairesi 2014/21550 E. , 2015/33136 K.
+
+"İçtihat Metni"MAHKEMESİ :İş Mahkemesi
+
+DAVA : Davacı, fazla mesai, hafta tatili, ulusal bayram ve genel tatil, kıdemli işçiliği teşvik primi, ilave tediye, yıllık izin ücreti ile yemek yardımı alacaklarının ödetilmesine karar verilmesini istemiştir.
+Mahkeme, isteği kısmen hüküm altına almıştır.
+Hüküm süresi içinde taraflar avukatlarınca temyiz edilmiş olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten sonra dosya incelendi, gereği konuşulup düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+Davacı İsteminin Özeti:
+Davacı, çalışması boyunca bir kısım işçilik alacaklarının ödenmediğini ileri sürerek, fazla çalışma, hafta tatili, genel tatil, ilave tediye, izin, yemek yardımı ve kıdemli işçiliği teşvik primi alacaklarını istemiştir.
+Davalı Cevabının Özeti:
+Davalı, zamanaşımı def'inde bulunarak, davanın reddini istemiştir.
+Mahkeme Kararının Özeti:
+Mahkemece, toplanan kanıtlar ve bilirkişi raporuna dayanılarak, davanın kısmen kablüne karar verilmiştir.
+Temyiz:
+Kararı davacı ve davalı temyiz etmiştir.
+Gerekçe:
+1.Dosyadaki yazılara toplanan delillerle kararın dayandığı kanuni gerektirici sebeplere göre, davalının tüm, davacının aşağıdaki bendin kapsamı dışındaki sair temyiz itirazlarının reddine karar vermek gerekmiştir.
+2. Davalı tarafından ıslaha karşı ileri sürülen zaman aşımı definin dikkate alınıp alınamayacağı taraflar arasında uyuşmazlık konusudur.
+Zamanaşımı, alacak hakkının belli bir süre kullanılmaması yüzünden dava edilebilme niteliğinden yoksun kalmasını ifade eder. Bu tanımdan da anlaşılacağı üzere zamanaşımı, alacak hakkını sona erdirmeyip sadece onu "eksik bir borç" haline dönüştürür ve alacağın dava edilebilme özelliğini ortadan kaldırır.
+Bu itibarla zamanaşımı savunması ileri sürüldüğünde, eğer savunma gerçekleşirse hakkın dava edilebilme niteliği ortadan kalkacağından, artık mahkemenin işin esasına girip onu incelemesi mümkün değildir.
+Zamanaşımı, bir maddi hukuk kurumu değildir. Diğer bir anlatımla zamanaşımı, bir borcu doğuran, değiştiren ortadan kaldıran bir olgu olmayıp, salt doğmuş ve var olan bir hakkın istenmesini ortadan kaldıran bir savunma aracıdır. Bu bakımdan zamanaşımı alacağın varlığını değil, istenebilirliğini ortadan kaldırır. Bunun sonucu olarak da, yargılamayı yapan yargıç tarafından yürüttüğü görevinin bir gereği olarak kendiliğinden göz önünde tutulamaz. Borçlunun böyle bir olgunun var olduğunu, kanunda öngörülen süre ve usul içinde ileri sürmesi zorunludur. Demek oluyor ki zamanaşımı, borcun doğumu ile ilgili olmayıp, istenmesini önleyen bir savunma olgusudur. Şu durumda zamanaşımı, savunması ileri sürülmedikçe, istemin konusu olan hakkın var olduğu ve kabulüne karar verilmesinde hukuksal ve kanuni bir engel bulunmamaktadır.
+5521 sayılı İş Mahkemeleri Kanunu'nun 7. maddesinde, iş mahkemelerinde sözlü yargılama usulü uygulanır. Ancak 01.10.2011 tarihinde yürürlüğe giren 6100 sayılı Hukuk Muhakemeleri Kanunu’nun 447. maddesi ile sözlü yargılama usulü kaldırılmış, aynı Kanun'un 316 ve devamı maddeleri gereğince iş davaları için basit yargılama usulü benimsenmiştir.
+Sözlü yargılama usulünün uygulandığı dönemde zamanaşımı def'i ilk oturuma kadar ve en geç ilk oturumda yapılabilir. Ancak 6100 sayılı Kanun’un yürürlükte olduğu dönemde 319. madde hükmü uyarınca savunmanın değiştirilmesi yasağı cevap dilekçesinin verilmesiyle başlayacağından, zamanaşımı defi cevap dilekçesi ile ileri sürülmelidir. 01.10.2011 tarihinden sonraki dönemde ilk oturuma kadar zamanaşımı definin iler sürülmesi ve hatta ilk oturumda sözlü olarak bildirilmesi mümkün değildir.
+Dava konusunun ıslah yoluyla arttırılması durumunda, 1086 sayılı Kanun hükümlerinin uygulandığı dönemde, ıslah dilekçesinin tebliğini izleyen ilk oturuma kadar ya da ilk oturumda yapılan zamanaşımı defi de ıslaha konu alacaklar yönünden hüküm ifade eder. Ancak 6100 sayılı Kanun’un yürürlüğe girdiği 01.10.2011 tarihinden sonraki uygulamada, 317/2 ve 319. maddeler uyarınca ıslah dilekçesinin davalı tarafa tebliği üzerine iki haftalık süre içinde ıslaha konu kısımlar için zamanaşımı definde bulunulabileceği kabul edilmelidir.
+Cevap dilekçesinde zamanaşımı def'i ileri sürülmemiş ya da süresi içince cevap dilekçesi verilmemişse ilerleyen aşamalarda 6100 sayılı Kanun’un 141/2 maddesi uyarınca zamanaşımı def'i davacının açık muvafakati ile yapılabilir.
+1086 sayılı Kanun yürürlükte iken süre geçtikten sonra yapılan zamanaşımı def'ine davacı taraf süre yönünden hemen ve açıkça karşı çıkmamışsa (suskun kalınmışsa) zamanaşımı def'i geçerli sayılmakta iken, 6100 sayılı Kanun’un uygulandığı dönemde süre geçtikten sonra yapılan zamanaşımı def'inin geçerli sayılabilmesi için davacının açıkça muvafakat etmesi gerekir. Başka bir anlatımla 01.10.2011 tarihinden sonraki uygulamalar bakımından süre geçtikten sonra ileri sürülen zamanaşımı def'ine davacı taraf muvafakat etmez ise zamanaşımı def'i dikkate alınmaz.
+Dosya içeriğine göre davanın 1086 sayılı Kanun zamanında açıldığı, ıslahın ise 6100 sayılı Kanun zamanında yapıldığı anlaşılmaktadır. Bu itibarla yukarıdaki açıklamalara göre ıslaha karşı zamanaşımı def'i süresinde yapılmış ise mahkemece dikkate alınması, süresinde yapılmamış ise davacının açıkça muvafakati olmadığından dikkate alınmaması gereklidir.
+Somut olayda, davacının 09.01.2014 harçlandırma tarihli ıslah dilekçesinin davalı vekiline 20.01.2014 tarihinde tebliğ edildiği, sonraki ilk duruşmanın 21.01.2014 tarihinde yapıldığı ve davalı vekilinin ıslah dilekçesine karşı beyanda bulunmak üzere süre istediği, mahkemece kaç gün olduğu belirtilmeden ıslaha karşı beyanda bulunmak üzere davalı vekiline süre verildiği, bundan sonraki 18.02.2014 tarihli duruşmada davalının ıslaha karşı beyan dilekçesinin okunup dosyasına konulduğunun zapta geçirildiği ve davacının ıslaha karşı beyanda bulunduğu dilekçede havale tarihinin bulunmadığı dosya kapsamı ile sabittir. 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 90. maddesi gereğince, kanunda belirtilen istisnai durumlar dışında, hakimin kanunda belirtilen süreleri arttırması ya da eksiltmesi mümkün değildir. Bu durumda; ıslaha karşı zamanaşımı definde bulunma süresi iki hafta olup, 20.01.2014 tarihinde tebliğ edilen ıslah dilekçesine karşı süresinde zamanaşımı def'inde bulunulmadığı anlaşıldığından, davalının ıslaha karşı zamanaşımı defin dikkate alınmaması gerekir. Mahkemece ıslaha karşı zamanaşımı def'i dikkate alınarak sonuca gidilmesi isabetsiz olup bozmayı gerektirmiştir.
+Sonuç:
+Temyiz olunan kararın, yukarıda yazılı sebepten dolayı BOZULMASINA, peşin alınan temyiz harcının istek halinde ilgiliye iadesine 01.12.2015 tarihinde oybirliğiyle karar verildi.
