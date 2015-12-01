@@ -1,0 +1,8 @@
+6. Ceza Dairesi 2013/15286 E. , 2015/45538 K.
+
+"İçtihat Metni"MAHKEMESİ : Çocuk Ağır Ceza Mahkemesi
+SUÇLAR : Yağma, hırsızlık
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya görüşüldü:
+Sanık hakkında yağma ve hırsızlık suçlarından yapılan yargılama sonucunda; 16.07.2007 gün ve 2006/1348 Esas, 2007/385 Karar sayılı ilam ile hükmün açıklanmasının geri bırakılmasına karar verildiği, bu kararın 31.07.2007 günü kesinleştiği, bu tarihten sonra denetim süresi içindeki 02/12/2008 tarihinde kasten yaralama ve 6136 sayılı Yasaya aykırılık suçlarından yapılan yargılama neticesinde 09/11/2009 gün ve 2009/214-767 Esas ve Karar sayılı ilam ile sanığa ayrı ayrı 1000 ve 500.-TL adli para cezası verildiği ve yapılan ihbar üzerine sanığın bahse konu suçu işlediği dayanak gösterilerek açılan duruşma sonunda 21/03/2011 tarihli kararla, sanığın yağma ve hırsızlık suçlarından mahkumiyetine karar verilmiş ise de; ikinci suç olarak değerlendirme konusu yapılan 1000 ve 500.-TL mahkumiyet hükmüne dayanak suçların, hapis cezasını gerektiren kasıtlı suç olmadığı ve hükmün açıklanmasına esas oluşturmayacağının anlaşılması karşısında; sanık hakkında 08/09/2009 gün ve 2009/38 Esas, 2009/151 Karar sayılı ilam ile verilen "hükmün açıklanmasının geri bırakılması kararının" açıklanamayacağı dikkate alınmadan, duruşma açılarak yazılı şekilde karar verilmesi,
+Bozmayı gerektirmiş, sanık... savunmanının temyiz itirazı bu bakımdan yerinde görülmüş olduğundan, diğer yönleri incelenmeyen hükmün açıklanan nedenle BOZULMASINA, 01.12.2015 tarihinde oybirliğiyle karar verildi.
