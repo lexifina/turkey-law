@@ -1,0 +1,11 @@
+18. Hukuk Dairesi 2015/12029 E. , 2015/17506 K.
+
+"İçtihat Metni" MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Dava dilekçesinde, bağımsız bölümlerin tapu kayıtlarının iptali ile yeni mimari projeye uygun olarak yeniden tapuya tescili istenilmiştir. Mahkemece davanın reddine karar verilmiş, hükmün temyiz incelemesinin duruşmalı olarak yapılması davacılar vekili tarafından yasal süresi içinde verilen temyiz dilekçesi ile istenilmekle taraflara yapılan tebligat üzerine duruşma için tayin olunan 01.12.2015 gününde temyiz eden davacılar vekili Av. ... geldi. Aleyhine temyiz olunan davalılar adına gelen olmadı. Gelen vekilin sözlü açıklaması dinlendikten sonra dosyadaki bütün kağıtlar okunarak, tetkik hakiminin açıklamaları dinlenip, gereği düşünüldü:
+
+Y A R G I T A Y K A R A R I
+Dava, kat irtifaklı anataşınmazda tapu müdürlüğünde kayıtlı bağımsız bölüm numaraları ile anataşınmazın sonraki tadilat projesindeki ve fiili bağımsız bölüm numaralarının birbirlerini doğrulamaması nedeni ile kat irtifakına esas alınan onaylı mimari projeye göre oluşan tapu kaydındaki bağımsız bölümlerin tapularının iptali ile yeniden tadilat projesine uygun olarak tapuya tescili istenilmiş, mahkemece davanın reddine karar verilmiştir.
+Kat mülkiyetli veya kat irtifaklı bağımsız bölümlerle ilgili uyuşmazlıkların Kat Mülkiyeti Yasası hükümlerinin uygulanmasıyla çözümlenmesi gerekmekte olup, sözü edilen yasanın Ek 1.maddesi hükmüne göre bu tür uyuşmazlıklar, dava değerine bakılmaksızın, sulh hukuk mahkemelerinin görevine dahildir.
+Mahkemece bu yön gözetilerek, davaya sulh hukuk mahkemesinde bakılmak üzere dava dilekçesinin görev yönünden reddine karar verilmesi gerekirken, davanın esasıyla ilgili hüküm kurulması doğru görülmemiştir.
+Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile şimdilik diğer yönleri incelenmeksizin hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA, Yargıtay duruşmasında vekille temsil edilen davacılar yararına takdir edilen 1.100,00 TL. vekalet ücretinin davalılardan alınarak davacılara verilmesine, temyiz peşin harcının istek halinde temyiz edene iadesine, 01.12.2015 gününde oybirliğiyle karar verildi.
