@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2015/14995 E. , 2015/18631 K.
+
+"İçtihat Metni"Mahkemesi : Ağır Ceza Mahkemesi
+Suç :Taksirle öldürme
+
+Taksirle öldürme suçundan sanığın mahkûmiyetine ilişkin hüküm, sanık müdafii ve mağdurlar vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+I-Sanık müdafinin temyiz talebinin incelenmesinde;
+Sanık müdafinin hükmü temyiz etmesinden sonra, sanığın bulunduğu ceza infaz kurumu müdürlüğü kanalıyla mahkemeye verdiği 06.04.2015 tarihli dilekçesi ile temyiz isteminden feragat ettiği anlaşılmakla; sanık müdafinin temyiz isteminin reddine ilişkin ... Ağır Ceza Mahkemesi’nin 11.05.2015 gün ve 2014/141 E. 2015/16 K. sayılı ek kararında herhangi bir isabetsizlik bulunmadığından, verilen ret kararının isteme uygun olarak ONANMASINA,
+II-Mağdurlar vekilinin temyiz talebinin incelenmesine gelince;
+Ebeveynleri katılanların sanıktan şikâyetçi olmasına rağmen, soruşturma ve kovuşturma safhalarında ifadeleri alınmayan, yargılama sırasında ve halen 18 yaşını ikmal etmemiş bulunan ve yargılama sırasında mahkeme tarafından kendilerine baro tarafından vekil atanması sağlanmamış olduğu anlaşılan mağdurlar .... ve..’e, temyiz aşamasında Yargıtay Cumhuriyet Başsavcılığının istemi üzerine mahkemece baro tarafından vekil atanması sağlanarak gerekçeli kararın vekile tebliğ edildiği ve atanan vekilin de hükmü temyiz ettiği, bu şekilde şikayet ve katılma hakkını kullanamayan küçük mağdurların 5271 sayılı CMK'nın 260. maddesi uyarınca katılan sıfatını alabilecek surette suçtan zarar gören sıfatıyla temyiz haklarının bulunduğu kabul edilerek, olayda yaralanarak suçtan doğrudan zarar gördüğü anlaşılan ve vekilleri aracılığıyla hükmü temyiz etmek suretiyle katılma iradesini ortaya koyan mağdurların 5271 sayılı CMK'nın 237/2. maddesi uyarınca davaya katılmasına karar verilerek yapılan incelemede;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, katılanlar vekilinin ceza miktarına ve sanık hakkında TCK’nın 62. Maddesinin uygulanmaması gerektiğine ilişkin temyiz itirazlarının reddiyle, hükmün isteme uygun olarak ONANMASINA, 01/12/2015 tarihinde oybirliğiyle karar verildi.
