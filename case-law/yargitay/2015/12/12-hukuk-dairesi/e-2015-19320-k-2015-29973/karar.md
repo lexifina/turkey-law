@@ -1,0 +1,13 @@
+12. Hukuk Dairesi 2015/19320 E. , 2015/29973 K.
+
+"İçtihat Metni"MAHKEMESİ : İcra Ceza Mahkemesi
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki 3. kişi tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+1-İşin niteliği bakımından temyiz tetkikatının duruşmalı olarak yapılmasına HUMK.nun 438. ve İİK'nun 366. maddeleri hükümleri müsait bulunmadığından bu yoldaki isteğin reddi oybirliğiyle kararlaştırıldıktan sonra işin esası incelendi:
+2-Sair temyiz itirazları yerinde değil ise de;
+İİK.nun 89/4. maddesinde; "Üçüncü şahıs, haciz ihbarnamesine müddeti içinde itiraz ederse, alacaklı, üçüncü şahsın verdiği cevabın aksini icra mahkemesinde ispat ederek üçüncü şahsın 338. maddesinin 1. fıkrası hükmüne göre cezalandırılmasını ve ayrıca tazminata mahkum edilmesini isteyebilir. İcra mahkemesi tazminat hakkındaki davayı genel hükümlere göre halleder" düzenlemesi yer almaktadır.
+Kanun hükmünde yer alan tazminatın konusu, haciz ihbarnamesine karşı üçüncü kişinin gerçeğe aykırı beyanda bulunması sebebiyle takip alacaklısının uğradığı zarardır. Bu davada üçüncü kişinin gerçeğe aykırı beyanda bulunduğunu davacı takip alacaklısı ispat etmelidir. Üçüncü kişinin beyanının aksi, İİK.nun 68. maddesinde sayılan belgelere bağlı olmaksızın her türlü delille ispat edilebilir. Anılan maddenin açık hükmü gereğince; icra mahkemesince, genel hükümlere göre yargılama yapılarak sonuca gidilmelidir.
+Dava, genel hükümlere göre karara bağlanacağından dava değeri üzerinden nispi harç yatırılması gerekir. Somut olayda, dava açılırken herhangi bir harç yatırılmadığı, yargılama sırasında harcın tamamlatılmadığı ve kararda da harca ilişkin hüküm kurulmadığı görülmektedir.
+Bu durumda mahkemece öncelikle eksik harç tamamlatılarak, İİK'nun 89/4. maddesi uyarınca tarafların göstereceği deliller, ticari defterler ve kayıtlar üzerinde bilirkişi incelemesi yapılarak, ihbarnamenin tebliğ tarihi itibariyle, borçlunun, 3. kişiden istenebilir, kesin nitelikte bir alacağının mevcut olup olmadığı genel hükümler çerçevesinde belirlenerek oluşacak sonuca göre karar verilmesi gerekirken eksik inceleme ve yazılı gerekçeyle istemin kabulü yönünde hüküm tesisi isabetsizdir.
+SONUÇ : 3. kişinin temyiz itirazlarının kısmen kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 01.12.2015 gününde oybirliğiyle karar verildi.
+
+ZA
