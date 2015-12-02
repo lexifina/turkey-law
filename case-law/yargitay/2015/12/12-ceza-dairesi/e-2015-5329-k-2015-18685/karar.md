@@ -1,0 +1,8 @@
+12. Ceza Dairesi 2015/5329 E. , 2015/18685 K.
+
+"İçtihat Metni"Mahkemesi : Asliye Ceza Mahkemesi
+Suç : Trafik güvenliğini tehlikeye sokma
+
+Trafik güvenliğini tehlikeye sokma suçundan sanığın mahkumiyetine ilişkin hüküm, Cumhuriyet savcısı tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Trafik güvenliğini tehlikeye sokma suçundan yapılan yargılama sonucunda, sanığın TCK’nın 179/3-2, 62/1. maddeleri gereğince 25 gün hapis cezasıyla cezalandırılmasına, CMK’nın 231/5. maddesi gereğince sanık hakkındaki hükmün açıklanmasının geri bırakılmasına, aynı maddenin 8. fıkrası uyarınca sanığın 5 yıllık denetim süresine tabi tutulmasına dair... Sulh Ceza Mahkemesi'nin 21.10.2010 tarih, 2010/388 esas, 2010/131 karar sayılı kararının 01.11.2010 tarihinde kesinleştiği, denetim süresi içinde, sanık hakkında 02.05.2014 tarihinde işlediği trafik güvenliğini tehlikeye sokma suçundan ... Sulh Ceza Mahkemesinin 2014/677 esas, 2014/924 karar sayılı 18.07.2014 tarihli kararı ile mahkumiyetine karar verildiği ve bu kararın 04.09.2014 tarihinde kesinleşmesiyle, 5 yıllık denetim süresi içerisinde kasten suç işlediği gerekçesiyle yapılan ihbar üzerine CMK'nın 231/11. maddesi gereğince hükmün açıklanmasına ilişkin ... Sulh Ceza Mahkemesinin 21.10.2010 tarih ve 2010/388 esas, 2010/131 sayılı ek kararını kapsayan dosya incelendi:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre Cumhuriyet savcısının temyiz itirazlarının reddiyle, hükmün isteme uygun olarak ONANMASINA, 02/12/2015 tarihinde oybirliğiyle karar verildi.
