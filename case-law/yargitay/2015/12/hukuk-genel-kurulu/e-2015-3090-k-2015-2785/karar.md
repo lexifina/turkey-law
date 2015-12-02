@@ -1,0 +1,6 @@
+Hukuk Genel Kurulu 2015/3090 E. , 2015/2785 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki “tazminat” davasından dolayı verilen kararın bozulması üzerine direnme yoluyla; Ankara 8. Asliye Hukuk Mahkemesinden verilen 06.06.2013 gün ve 2013/205 E., 2013/315 K. sayılı kararın onanmasını kapsayan ve Yargıtay Hukuk Genel Kurulundan çıkan 18.03.2015 gün ve 2013/4-1760 E., 2015/1054 K. sayılı ilamın, karar düzeltilmesi yoluyla incelenmesi davacı vekili tarafından verilen dilekçe ile istenilmiş olmakla; Hukuk Genel Kurulunca dilekçe, düzeltilmesi istenen ilam ve dosyadaki ilgili bütün kağıtlar okunduktan sonra gereği görüşüldü:
+Temyiz ilamında yer alan açıklamalara göre 6217 sayılı Kanun’un 30. maddesi ile 6100 sayılı Hukuk Muhakemeleri Kanunu’na eklenen “Geçici madde 3” atfıyla uygulanmakta olan 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu’nun 440. maddesinde sayılan sebeplerden hiçbirisine uygun olmayan karar düzeltme isteğinin REDDİNE, aynı Kanun’un 442/3. ve 4421 sayılı Kanun’un 4/b-1 maddeleri gereğince takdiren 248 TL para cezasının karar düzeltme isteyenden alınarak Hazineye gelir kaydedilmesine; 492 sayılı Harçlar Kanunu uyarınca 57,60 TL karar düzeltme harcı peşin alındığından başkaca harç alınmasına mahal olmadığına, 02.12.2015 gününde oyçokluğuyla karar verildi.
