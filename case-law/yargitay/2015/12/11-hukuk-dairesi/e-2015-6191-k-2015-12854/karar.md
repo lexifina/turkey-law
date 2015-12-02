@@ -1,0 +1,13 @@
+11. Hukuk Dairesi 2015/6191 E. , 2015/12854 K.
+
+"İçtihat Metni"MAHKEMESİ : .....FİKRİ VE SINAÎ HAKLAR HUKUK MAHKEMESİ
+TARİHİ : 03/12/2013
+NUMARASI : 2012/255-2013/222
+
+Taraflar arasında görülen davada ...... Fikri ve Sınaî Haklar Hukuk Mahkemesi’nce verilen 03.12.2013 gün ve 2012/255-2013/222 sayılı kararı onayan Daire’nin 10.11.2014 gün ve 2014/10066-2014/17207 sayılı kararı aleyhinde davacı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği görüşülüp düşünüldü:
+Davacı vekili, müvekkilinin "A..." ibareli tanınmış markanın sahibi olduğunu, davalının, bu marka ile karıştırma ihtimali bulunacak derecede benzer nitelikteki “A..... INTERNATİONAL+şekil” ibaresini marka olarak tescil ettirmek üzere davalı TPE’ye başvuruda bulunduğunu, başvurunun ilanı üzerine müvekkili tarafından Markalar Dairesi Başkanlığına itirazda bulunulduğunu, ancak itirazın yerinde görülmeyerek reddedildiğini, bu kararın yeniden incelenmesi talebinin de nihai olarak YİDK tarafından reddedildiğini, oysa davalı başvurusunun müvekkili markası ile iltibas yaratacak derecede benzer olduğunu bu nedenle davaya konu kararın hukuka aykırı olduğunu ileri sürerek 2012-M-3035 sayılı YİDK kararının iptaline, tescili halinde markanın hükümsüzlüğüne ve sicilden terkinine karar verilmesini talep ve dava etmiştir.
+Davalılar vekilleri, davanın reddini istemişlerdir.
+Mahkemece, davanın reddine dair verilen kararın davacı vekilince temyizi üzerine karar Dairemizce onanmıştır.
+Davacı vekili bu kez karar düzeltme isteminde bulunmuştur.
+Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebepler ile Dairemizin 17/12/2012 tarihli 2011/9773 Esas 2012/21003 Karar sayılı ilamına konu marka başvurusunun farklı sınıf emtiaya ilişkin olup, her bir başvurunun 556 Sayılı KHK'nın 8/1-b bendi uyarınca somut koşulları dikkate alınmak suretiyle değerlendirilecek olmasına göre, davacı vekilinin HUMK’nın 440. maddesinde sayılan hallerden hiçbirisini ihtiva etmeyen karar düzeltme isteminin reddi gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin karar düzeltme isteminin HUMK’nın 442. maddesi gereğince REDDİNE, alınması gereken 57,60 TL karar düzeltme harcı peşin ödenmiş olduğundan yeniden alınmasına yer olmadığına, 3506 sayılı Yasa ile değiştirilen HUMK'nın 442/3. maddesi hükmü uyarınca, takdiren 251,00 TL para cezasının karar düzeltilmesini isteyenden alınarak Hazine’ye gelir kaydedilmesine, 02.12.2015 tarihinde oybirliğiyle karar verildi.
