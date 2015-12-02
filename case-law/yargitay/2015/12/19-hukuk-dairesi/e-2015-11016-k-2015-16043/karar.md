@@ -1,0 +1,7 @@
+19. Hukuk Dairesi 2015/11016 E. , 2015/16043 K.
+
+"İçtihat Metni"Asıl ve birleşen davada davacı ...vek.Av.... ile asıl ve birleşen davada davalı ...vek.Av.... aralarındaki tazminat-alacak davası hakkında... Asliye Ticaret Mahkemesinden verilen 06/03/2014 gün ve 2013/194-2014/52 E.K. sayılı hükmün davalı vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşuldu.
+- K A R A R -
+
+Dairemizin 2014/11656 Esas, 2015/8582 Karar sayılı geri çevirme kararıyla asıl ve birleşen davanın davalısından birleşen davaya yönelik nisbi temyiz harcı ve temyiz yoluna başvurma harcının tahsil edilmesi istenmesi üzerine yerel mahkemece geri çevirme kararının gereğinin kısmen ikmal edilerek, davalıdan 58.31 TL.nisbi temyiz harcı ve 136.00 TL.temyiz yoluna başvurma harcı tahsil olunmak suretiyle dosyanın gönderildiği görülmektedir.
+Yerel mahkemece birleşen davanın kabulüne dair kararda 2.673.00 TL.karar ve ilam harcının davalıdan tahsiline karar verildiği görülmektedir. Bu kararın da davalı vekilince temyiz edilmesi nedeniyle kararda gösterilen nisbi karar ve ilam harcının ¼ oranındaki (2.673.00/4=668.25 TL.) 668.25 TL.nisbi temyiz harcının davalıdan tahsili gerekirken, 58.31 TL.tahsil edildiği saptanmıştır. Bu durumda dosyanın temyiz incelemesinin yapılabilmesi için gerekli olan ve eksik yatırılan nisbi temyiz harcının ikmal olunması için HUMK.nun 434/3.maddesi uyarınca işlem yapıldıktan sonra yeniden gönderilmek üzere dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 02.12.2015 gününde oybirliğiyle karar verildi.
