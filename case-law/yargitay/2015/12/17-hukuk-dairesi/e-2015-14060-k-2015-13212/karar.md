@@ -1,0 +1,5 @@
+17. Hukuk Dairesi 2015/14060 E. , 2015/13212 K.
+
+"İçtihat Metni"Asıl dava ve birleştirilen dosya davacısı S.. Ç.. ile davalı ....... Sigorta A.Ş, E.. B.., K.. A.., birleştirilen dosya davalısı G.. A.. arasındaki dava hakkında Sakarya 3.Asliye Hukuk Mahkemesi'nce verilen 13.02.2014 gün ve 2013/363 Esas 2014/38 Karar sayılı hükmün, Dairemizin 18.06.2015 gün ve 2015/6017–2015/8875 sayılı ilamı ile onanmasına karar verilmiş olup, süresi içinde ...... Sigorta A.Ş dışındaki esas dosya ve birleştirilen dosya davalıları vekili tarafından kararın düzeltilmesi istenilmiş olmakla, dosya incelendi, gereği düşünüldü:
+- K A R A R -
+Dosya içeriğine, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre 6100 sayılı HMK.nin geçici 3. maddesinin 2. fıkrası delaletiyle 1086 sayılı HUMK.nin 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteğinin REDDİNE, aynı Yasanın 442. maddesi uyarınca 251,00 TL para cezasının davalılar E.. B.., K.. A.., G.. A..'dan alınarak Hazineye gelir kaydettirilmesine, aşağıda dökümü yazılı 57,60 TL peşin harcın karar düzeltme harcına mahsubuna 2.12.2015 tarihinde oybirliğiyle karar verildi.
