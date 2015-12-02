@@ -1,0 +1,9 @@
+4. Hukuk Dairesi 2014/17086 E. , 2015/13996 K.
+
+"İçtihat Metni"....
+Davacı ... vekili Avukat ... tarafından, davalı ... aleyhine 02/05/2013 gününde verilen dilekçe ile rücuen tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kısmen kabülüne dair verilen 21/05/2014 günlü kararın Yargıtay’ca incelenmesi davacı vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+1-Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre aşağıdaki bendin kapsamı dışında kalan temyiz itirazları reddedilmelidir.
+2-Diger temyiz itirazlarına gelince;
+Dava, rücuen tazminat istemine ilişkindir. Mahkemece, davanın kısmen kabulüne karar verilmiş; hüküm, davacı tarafından temyiz edilmiştir.
+Davacı, dava dilekçesinde ödeme tarihinden itibaren yasal faiz isteminde bulunmuştur. Rücu yoluyla ödetilmesi istenen davalarda davacının zararının ödeme gününde oluştuğu benimsenerek, kabul edilen tazminata ödeme gününden itibaren faiz yürütülmesine karar verilmesi gerekir. Mahkemece, bu husus gözetilmeksizin dava tarihinden işleyecek yasal faize karar verilmiş olması bozmayı gerektirir ise de, bu yanılgının giderilmesi yeniden yargılamayı gerektirmediğinden HUMK’nun 438. maddesi uyarınca karar düzeltilerek onanmalıdır.
+SONUÇ: Temyiz edilen kararın yukarıda (2) sayılı bentte gösterilen nedenle hüküm fıkrasının 1. bendinde yer alan ''dava tarihinden itibaren'' ifadesinin çıkarılarak yerine ''30.04.2012 ödeme tarihinden itibaren'' cümlesinin yazılmasına, davacının diğer temyiz itirazlarının ilk bentte açıklanan nedenlerle reddi ile kararın düzeltilmiş bu biçimi ile ONANMASINA 02/12/2015 gününde oybirliğiyle karar verildi.
