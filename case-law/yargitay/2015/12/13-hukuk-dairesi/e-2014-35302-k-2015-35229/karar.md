@@ -1,0 +1,14 @@
+13. Hukuk Dairesi 2014/35302 E. , 2015/35229 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki alacak davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kabulüne yönelik olarak verilen hükmün süresi içinde taraflar avukatınca temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+
+KARAR
+
+Davacı, davalıya teslim fişleri ile tarımsal ihtiyaç malzemeleri sattığını, bedelini ödenmeyince davalı aleyhine icra takibi yaptığını, davalının haksız olarak imza ve borç yönünden takibe itiraz ettiğini ileri sürerek vaki itirazın iptaline karar verilmesini istemiştir.
+Davalı, davanın reddini dilemiştir.
+Mahkemece, davanın reddine karar verilmiş; hüküm, taraflarca temyiz edilmiştir.
+1-Davalının temyizi yönünden; 14.7.2004 günlü ve 5219 sayılı yasa ile HUMK.’ nun 427/2 maddesindeki temyiz ile ilgili parasal sınır 1.000.000.000 TL, 5236 sayılı yasanın 19. maddesi uyarınca 01.01.2014 tarihinden itibaren 1.890.00.TL.’ ye çıkarılmıştır. Anılan yasada derdest davalar yönünden ne şekilde uygulanacağı yönünde açık bir uygulama hükmü bulunmamakta ise de Yargıtay Hukuk Genel Kurulu' nun 23.2.2005 gün ve ...sayılı kararı uyarınca yerel mahkemelerce kurulan hükümlerin temyizinin ve temyiz incelemesi sonucunda Yargıtay Daireleri ya da Hukuk Genel Kurulunca verilen kararlara karşı karar düzeltme yoluna gidilmesi durumunda temyiz ya da karar düzeltme istemi hangi karara yönelik ise, o karar tarihinde yürürlükte bulunan kanun hükmünün esas alınacağı belirtilmiştir. Yine Yargıtay Hukuk Genel Kurulu' nun 10.06.2015 tarih ve ...Karar sayılı kararı gereğince, tarafların temyiz talebinde bulunup bulunamayacakları davanın kabul ve red miktarlarına göre ayrı ayrı belirlenecektir. Temyiz eden davalı tarafından bilirkişi ücret ve masrafı yönünden yatırılan 560.00.TL yargılama gideri ile ilgili temyiz itirazı karar tarihi itibariyle 1.890.00.TL.’yi geçmediğinden HUMK.’ nun 5219 sayılı yasa ile değiştirilen 427. maddesinin 2. fıkrası gereğince davalının temyiz hakkı bulunmamaktadır. O nedenle miktar itibariyle kesin olan karara ilişkin temyiz dilekçesinin reddine karar verilmesi gerekmiştir.
+2-Davacının temyiz itirazları yönünden; Dosyadaki yazılara, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere ve özellikle delillerin takdirinde bir isabetsizlik bulunmamasına göre davacının bütün temyiz itirazlarının reddi gerekir.
+SONUÇ: Yukarıda 1. bentte açıklanan nedenle davalının temyiz dilekçesinin REDDİNE, 2. bent gereğince davacının temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda dökümü yazılı 2,50 TL kalan harcın davacıdan alınmasına, peşin alınan harcın istek halinde davalıya iadesine, HUMK’nun 440/III-2 maddesi uyarınca karar düzeltme yolu kapalı olmak üzere, 02/12/2015 gününde oybirliğiyle karar verildi.
