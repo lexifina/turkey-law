@@ -1,0 +1,11 @@
+17. Hukuk Dairesi 2015/13769 E. , 2015/13234 K.
+
+"İçtihat Metni"Davacı ...ile davalılar ..., ..., ... ve diğerleri aralarındaki dava hakkında ... 38. Asliye Ticaret Mahkemesinden verilen 30.04.2012 gün ve 2011/115-2012/101 sayılı hükmün Dairenin 30.03.2015 gün ve 2014/16990-2015/5073 sayılı kararı ile bozulmasına karar verilmiş olup, süresi içinde davalı ... ve davalı ... tarafından kararın düzeltilmesi istenilmekle, dosya incelendi, gereği düşünüldü:
+
+- K A R A R -
+
+Dosyanın yeniden yapılan incelemesi sonunda;
+1-Dosya içeriğine, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre davalı ... vekilinin tüm, davalı ... vekilinin aşağıdaki bendin kapsamı dışında kalan 6100 Sayılı HMK.nin geçici 3/2.maddesi delaletiyle 1086 Sayılı HUMK.nin 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan diğer karar düzeltme istemlerinin reddine,
+2-İİK'nın 277.vd.maddelerine göra açılan tasarrufun iptali davalarında takip konusu alacak miktarı ile tasarruf konusu malın değerinden hangisi az ise o değer üzerinden yargılama giderine (harca) hükmedilmesi gerekir. Somut olayda dava konusu taşınmazlardan birisini alan ... ve ...'ün sehven fazla onama harcı ile sorumlu tutulmalarına karar verilmesi doğru değil bozma nedeni ise de bu yanılgının giderilmesi yargılamanın tekrarını gerektirir nitelikte görülmediğinden 6100 sayılı HMK'nun geçici 3/2.maddesi delaletiyle 1086 sayılı HUMK'nun 438/7.maddesi uyarınca Dairemiz kararının düzeltilmesi uygun görülmüştür.
+SONUÇ:Yukarıda (1) nolu bentte açıklanan nedenlerle davalı ... vekilinin tüm, davalı ... vekilinin sair karar düzeltme istemlerinin reddine, (2) nolu bentte açıklanan nedenlerle davalı ... vekilinin karar düzeltme isteminin kabulü ile Dairemizin 30.03.2015 gün ve 2014/16990-2015/5073 sayılı bozma
+ilamındaki maddi hataya dayalı harç dökümündeki "24.850,72 TL ve 23.967,12 TL" ibarelerinin karardan çıkarılarak yerlerine sırasıyla "2.732,40 TL ve 1.848,80 TL" ibarelerinin yazılmasına ve Dairemiz kararın bu şekli ile DÜZELTİLMESİNE, aynı Yasanın 442. maddesi uyarınca 251,00 TL para cezasının davalı ...'den alınarak Hazineye gelir kaydettirilmesine ve aşağıda dökümü yazılı 57,60 TL peşin harcın karar düzeltme harcına mahsubuna, tashihi karar peşin harcının istek halinde davalı ...'a geri verilmesine, 03/12/2015 tarihinde oybirliğiyle karar verildi.
