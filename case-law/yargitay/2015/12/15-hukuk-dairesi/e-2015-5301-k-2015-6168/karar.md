@@ -1,0 +1,7 @@
+15. Hukuk Dairesi 2015/5301 E. , 2015/6168 K.
+
+"İçtihat Metni"Davacı Ü.. A.. ile davalılar 1-E.. A... 2-İ.. A... vs. arasındaki davadan dolayı İstanbul 24. Asliye Hukuk Hakimliğince verilen 09.07.2015 gün ve 2013/704-2015/261 sayılı hüküm davacılar ile davalılar E.. A... ve İ.. A... vekillerince temyiz edilmiş, davacı vekili tarafından duruşma istenilmiş ise de davetiye masrafı bulunmadığından duruşma isteğinin reddiyle incelemenin evrak üzerinde yapılmasına karar verildikten sonra dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+
+- K A R A R -
+
+Davacı vekilinin temyiz dilekçesi davalılar E.. A... ve İntema İnşaat ve Tesisat Malz. Yat. ve Paz. A.Ş. vekiline 22.10.2015 tarihinde tebliğ edilmiş, bu davalılar vekilince 30.10.2015 tarihinde katılma yoluyla temyiz talebinde bulunulmuştur. Davalılar E.. A... ve İ..İnşaat ve Tesisat Malz.Yat. ve Paz. A.Ş. vekilince sunulan katılma yoluyla temyiz dilekçesinin davacı Ü.. A..'a tebliğine dair tebligat mazbatası dosya içinde bulunmamaktadır. Bu nedenle davalılar E.. A... ve İ.. İnşaat ve Tesisat Malz.Yat. ve Paz. A.Ş.'nin katılma yoluyla temyiz dilekçesinin davacıya tebliğ edilmiş ise buna ilişkin tebligat evrakının yada tebliğ tarihleri mahkeme kayıtlarından araştırılarak tutulacak tutanağın dosya içine konulmasından, tebliğe çıkartılmamışsa gerekli tebligat yapılarak cevap süresinin dolmasından sonra temyiz incelemesi yapılmak üzere birlikte gönderilmesi dosyanın mahalline GERİ ÇEVRİLMESİNE, 03.12.2015 gününde oybirliğiyle karar verildi.
