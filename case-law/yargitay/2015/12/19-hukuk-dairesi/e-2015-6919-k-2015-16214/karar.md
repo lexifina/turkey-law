@@ -1,0 +1,9 @@
+19. Hukuk Dairesi 2015/6919 E. , 2015/16214 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki menfi tespit davasının bozma kararına uyularak yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kabulüne yönelik olarak verilen hükmün davalı vekilince duruşmalı olarak temyiz edilmesi üzerine ilgililere çağrı kağıdı gönderilmişti. Belli günde davalı vek.Av.... gelmiş, diğer taraftan kimse gelmemiş olduğundan, onun yokluğunda duruşmaya başlanarak hazır bulunan avukatın sözlü açıklaması dinlenildikten ve temyiz dilekçesinin süresinde olduğu anlaşıldıktan sonra dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+1-Dosyadaki yazılara, mahkemece uyulan bozma kararı gereğince hüküm verilmiş olmasına ve bozmanın kapsamı dışında kesinleşmiş olan yönlere ilişkin temyiz itirazları incelenemeyeceğine göre, davalı vekilinin aşağıdaki bendin kapsamı dışında kalan temyiz itirazlarının reddi gerekmiştir.
+2-Dava, İİK.nın 89.maddesine dayalı menfi tespit isteğine ilişkindir. İİK.nın 89/3.maddesinin son cümlesinde; “Bu fıkraya göre açılacak menfi tespit davaları maktu harca tabidir” hükmü yer almaktadır. Anılan Yasa hükmüne rağmen mahkemece nisbi karar ve ilam harcına hükmedilmesi doğru olmadığı gibi, mahkemece dava kabul edilmiş olup, İİK.nın 89.maddesinde davanın kabulü halinde davalının kötüniyet tazminatıyla sorumlu tutulacağına ilişkin hüküm bulunmadığından, davacı yararına tazminata karar verilmesi de doğru görülmemiştir.
+SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle davalı vekilinin öteki temyiz itirazlarının reddine, (2) nolu bentte gösterilen nedenlerle hükmün davalı yararına BOZULMASINA, vekili Yargıtay duruşmasında hazır bulunan davalı yararına takdir edilen 1.100,00 TL duruşma vekalet ücretinin davacıdan alınarak davalıya ödenmesine, peşin harcın istek halinde iadesine, 03.12.2015 gününde oybirliğiyle karar verildi.
