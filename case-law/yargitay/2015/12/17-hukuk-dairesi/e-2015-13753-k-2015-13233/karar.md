@@ -1,0 +1,6 @@
+17. Hukuk Dairesi 2015/13753 E. , 2015/13233 K.
+
+"İçtihat Metni"
+Davacı M.. İ.. ile davalılar M. Ali S., N.. A.., M.. B.. aralarındaki dava hakkında Konya 1.Asliye Hukuk Mahkemesinden verilen 23.5.2013 gün ve 2010/516 2013/286 sayılı hükmün Dairenin 24.2.2015 gün ve 2013/16144 2015/3312 sayılı kararı ile onanmasına karar verilmiş olup, süresi içinde davalı M.. B.. vekili tarafından kararın düzeltilmesi istenilmekle, dosya incelendi, Gereği düşünüldü:
+- K A R A R -
+Dosya içeriğine, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere dava konusu taşınmazı 11.11.2008 tarihinde devir alan 4.kişi konumunda olan davalı M.. B.. ile borçlu arasında uzaktan akrabalık ve ortaklık ilişkisi bulunması nedeniyle borçlunun mali durumu ile alacaklıları ızrar kasdını bilen veya bilmesi gereken kişilerden olmasına, bu durumda davalı M.. B..'ın iyi niyetli olduğunun kabul edilememesine, keza takip konusu alacağın danışıklı olduğunun bir davalı tarafından ispat edilememiş olmasına göre HYUY.nin 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteğinin REDDİNE, aynı Yasanın 442. maddesi uyarınca 251,00 TL para cezasının davalı M.S.B.'dan alınarak Hazineye gelir kaydettirilmesine ve aşağıda dökümü yazılı 57,60 TL peşin harcın karar düzeltme harcına mahsubuna 03.12.2015 tarihinde oybirliğiyle karar verildi.
