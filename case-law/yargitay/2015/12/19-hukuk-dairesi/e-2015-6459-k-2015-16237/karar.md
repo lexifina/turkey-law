@@ -1,0 +1,12 @@
+19. Hukuk Dairesi 2015/6459 E. , 2015/16237 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki itirazın iptali davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın yetki yönünden reddine yönelik olarak verilen hükmün süresi içinde davacı vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Davacı vekili; müvekkilinin faturaya dayalı alacağının tahsili için davalı aleyhine başlatılan icra takibinin davalının haksız itirazı ile durduğunu belirterek, davalının yetkiye ve borca ilişkin itirazının iptali ile takibin devamına ve %20'den az olmamak üzere icra inkar tazminatına karar verilmesini talep ve dava etmiştir.
+Davalı vekili; taraflar arasındaki satış sözleşmesi uyarınca yetkili mahkemenin ve icra dairesinin... mahkemeleri ve icra daireleri olduğunu savunarak yetki itirazında bulunmuş ve davanın reddini istemiştir.
+Mahkemece yapılan yargılama sonunda; davalı şirketin merkezinin ...'da, şubesinin ise İstanbul'da bulunduğu, davalı tarafın icra dosyasında ve mahkemede yetki itirazında bulunduğu, taraflar arasında yapılan sözleşmede vuku bulacak ihtilaflarda İstanbul mahkeme ve icra dairelerinin yetkili olduğunun belirtildiği, yine genel yetki kuralı gereğince de.... veya şubenin bulunduğu İstanbul mahkeme ve icra dairelerinin yetkili ve görevli olduğu gerekçesiyle davalı tarafın yetki itirazının kabulü ile dava dilekçesinin yetki yönünden reddine,... Adliyesi'nin yetkili ve görevli olduğuna karar verilmiş, hüküm davacı vekilince temyiz edilmiştir.
+Davalı taraf ödeme emrine karşı icra müdürlüğüne yaptığı itirazında... Müdürlüğü'nün yetkili olduğunu bildirmiştir. İtirazın iptali davaları takip hukukundan kaynaklandığından icra takibi ile sıkı sıkıya bağlıdır. Yetkili icra müdürlüğünde icra takibinin yapılması dava şartıdır.
+Mahkemece öncelikli olarak icra takibinin yapıldığı icra müdürlüğünün yetkili olup olmadığı konusunda inceleme yapılması, icra müdürlüğünün yetkisiz olduğunun kabulü halinde ise, dava şartı yokluğundan davanın reddine karar verilmesi gerekirken, mahkemenin yetkisine ilişkin itiraz dikkate alınarak yazılı şekilde karar verilmesi doğru olmamış, mahkeme kararının bozulması gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle hükmün BOZULMASINA, bozma nedenine göre sair temyiz itirazlarının şimdilik incelenmesine yer olmadığına, peşin harcın istek halinde iadesine, 03.12.2015 gününde oybirliğiyle karar verildi.
