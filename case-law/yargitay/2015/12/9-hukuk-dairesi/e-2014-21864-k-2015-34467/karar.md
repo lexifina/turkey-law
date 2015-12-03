@@ -1,0 +1,13 @@
+9. Hukuk Dairesi 2014/21864 E. , 2015/34467 K.
+
+"İçtihat Metni"MAHKEMESİ : İSTANBUL 4. İŞ MAHKEMESİ
+TARİHİ : 19/02/2014
+NUMARASI : 2012/151-2014/17
+
+Davacı, kıdem tazminatı ile yıllık izin ücreti alacağının ödetilmesine karar verilmesini istemiştir.
+Yerel mahkemece, davanın kabulüne karar verilmiştir.
+Hüküm süresi içinde davalı avukatı tarafından temyiz edilmiş olmakla, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten sonra dosya incelendi, gereği konuşulup düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+Dosyadaki yazılara, kararın dayandığı delillerle kanuni gerektirici sebeplere göre, yerinde bulunmayan ve sebepleri bildirilmeyen bozma isteğinin reddiyle usul ve kanuna uygun olan hükmün ONANMASINA, 03/12/2015 gününde oybirliği ile karar verildi.
