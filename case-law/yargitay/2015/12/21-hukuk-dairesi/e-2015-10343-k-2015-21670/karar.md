@@ -1,0 +1,14 @@
+21. Hukuk Dairesi 2015/10343 E. , 2015/21670 K.
+
+"İçtihat Metni"Davacı, S.. Y.. Vek. Av. A.. K.. ile Davalı Sosyal Güvenlik Kurumu Vek. Av. B.. Ö.. aralarındaki tesbit davası hakkında Ankara 3. İş Mahkemesince verilen 12/09/2013 gün ve 535/800 sayılı kararın Düzeltilerek Onanmasına ilişkin Dairemizin 09/12/2013 gün ve 20745/23372 sayılı ilamına karşı davacı vekili tarafından süresi içinde maddi hatanın düzeltilmesi yoluna başvurulmuş olmakla dosya incelendi. Gereği konuşulup düşünüldü.
+K A R A R
+İstem, maddi yanılgının düzeltilmesine ilişkindir.
+Maddi yanılgının varlığı halinde usuli kazanılmış haktan söz edilemeyeceği ve maddi hatanın düzeltilmesi gerektiği Yargıtay'ın ve Dairemizin yerleşmiş görüşlerindendir.
+Ankara 3.İş Mahkemesinin 12.09.2013 gün ve 2013/535-800 E.K.sayılı kararı; davalı Kurumun temyizi üzerine Dairemizin 09.12.2013 gün ve 2013/20745-23372 E.K.sayılı kararı ile harç yönünden düzeltilerek onanmıştır.
+Davacı vekili, 01.04.2015 tarihli dilekçesi ile gerekçeli karar başlığında davacının TC Kimlik Numarasının yanlış yazılması nedeniyle kesinleşmiş kararın icra edilemediğini belirterek maddi hatanın düzeltilmesini talep etmiştir.
+Dairemizin anılan kararında, Kurumun harçtan muaf olması nedeniyle yerel mahkeme kararının harç yönünden düzeltilmesi yerinde ise de karar başlığında davacının TC Kimlik Numarası "[TCKN]" olduğu halde "[TCKN]" olarak yazıldığının gözden kaçırılması ve düzelterek onama kararında bu hususa değinilmemiş olması maddi yanılgıya dayalı olup davacı vekilinin bu yöndeki itirazları yerindedir.
+Yukarıda yer alan açıklamalar ışığında; davacının maddi hata isteminin kabulü ile karar başlığında davacıya ait TC Kimlik numarasının hatalı olarak yazılması ve Kurumun 5502 sayılı Kanun'un 36.maddesine göre harçtan muaf olduğu düşünülmeden davacı tarafından peşin yatırılan harcın davalı Kurumdan tahsili ile davacıya ödenmesine karar verilmesi usul ve yasaya aykırı olup bozma nedenidir.
+Ne var ki, bu yanlışlığın giderilmesi yeniden yargılama yapılmasını gerektirmediğinden, davacı vekilinin maddi hatanın düzeltilmesi istemi kabul edilmeli, Dairemizin 09.12.2013 gün ve 2013/20745-23372 E.K.sayılı düzelterek onama kararı kaldırılmalı ve yerel mahkeme kararı harç ve TC Kimlik Numarası yönünden düzeltilerek onanmalıdır.
+SONUÇ: Yukarıda açıklanan nedenlerle Dairemizin 09.12.2013 gün ve 2013/20745-23372 E.K.sayılı kararının KALDIRILMASINA,
+a) Karar başlığında davacının TC Kimlik Numarası olarak yazılan ""[TCKN]" numarasının silinerek yerine ""[TCKN]" numarasının yazılmasına,
+b) Hüküm fıkrasının üçüncü bendinin tümüyle silinerek yerine "3-Davacı tarafından peşin yatırılan 24,30 TL harcın kararın kesinleşmesinden sonra talebi halinde davacıya iadesine," rakam ve sözcüklerinin yazılmasına ve hükmün bu düzeltilmiş şekli ile ONANMASINA, 03.12.2015 gününde oybirliği ile karar verildi.
