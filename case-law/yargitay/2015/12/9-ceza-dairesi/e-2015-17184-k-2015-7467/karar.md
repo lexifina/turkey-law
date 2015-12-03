@@ -1,0 +1,11 @@
+9. Ceza Dairesi 2015/17184 E. , 2015/7467 K.
+
+"İçtihat Metni"Tebliğname No : KYB - 2015/313781
+Mahkemesi : Ankara 7. Sulh Ceza
+Tarihi : 13.11.2014 (Ek karar tarihi)
+Numarası : 2011/202 - 2011/914
+
+Kullanmak için uyuşturucu satın almak suçundan sanık A.. C..'in, 5237 sayılı Türk Ceza Kanununun 191/1 ve 62. maddeleri uyarınca 10 ay hapis cezası ile cezalandırılmasına, aynı Kanunun 191/2. maddesi gereğince sanık hakkında tedavi ve denetimli serbestlik tedbiri uygulanmasına, 6. fıkra uyarınca infazın ertelenmesine, 7. fıkra gereğince sanığın tedavi ve denetimli serbestlik tedbirinin gereklerine uygun davranması halinde cezanın infaz edilmiş sayılmasına dair Ankara 7. Sulh Ceza Mahkemesinin 30.05.2011 tarihli ve 2011/202 esas, 2011/914 karar sayılı kararının infazını müteakip, hükümlünün denetimli serbestlik tedbirine uyduğunun anlaşılması sebebiyle açılan kamu davasının düşürülmesine dair Ankara 7. Sulh Ceza Mahkemesinin 13.11.2014 tarihli ve 2011/202 esas, 2011/914 karar sayılı ek kararı ile ilgili olarak;
+5237 sayılı Türk Ceza Kanununun 191/7. maddesi uyarınca, sanığın tedavi ve denetimli serbestlik tedbirinin gereklerine uygun davranması hâlinde mahkum olduğu cezanın infaz edilmiş sayılacağı ve Cumhuriyet savcılığınca sadece yerine getirme fişi tanzim edilmesi gerektiği gözetilmeden, sanığın tedavi ve denetimli serbestlik tedbirine uyduğundan bahisle kamu davasının düşürülmesine karar verilmesinde isabet görülmediğinden bahisle, 5271 sayılı Ceza Muhakemesi Kanununun 309. maddesi uyarınca anılan kararın bozulması lüzumu Adalet Bakanlığının 08.09.2015 gün ve 2015/18526/53133 sayılı kanun yararına bozma talebine atfen, Yargıtay Cumhuriyet Başsavcılığının 07.10.2015 gün ve 2015/313781 sayılı tebliğnamesi ile daireye ihbar ve dava evrakı tevdi kılınmakla;
+Dosya incelenerek gereği düşünüldü:
+Kanun yararına bozma talebine atfen düzenlenen tebliğnamedeki bozma isteği incelenen dosya kapsamına nazaran yerinde görüldüğünden, Ankara 7. Sulh Ceza Mahkemesinin 13.11.2014 tarih ve 2011/202- 2011/914 esas ve karar sayılı ek kararının CMK'nın 309. maddesi uyarınca BOZULMASINA, müteakip işlemlerin mahallinde yapılmasına, dosyanın gereği için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 03.12.2015 tarihinde oybirliğiyle karar verildi.
