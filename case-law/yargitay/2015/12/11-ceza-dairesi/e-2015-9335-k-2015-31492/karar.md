@@ -1,0 +1,10 @@
+11. Ceza Dairesi 2015/9335 E. , 2015/31492 K.
+
+"İçtihat Metni"Tebliğname No : 15 - 2012/4511
+MAHKEMESİ : Kadınhanı Asliye Ceza Mahkemesi
+TARİHİ : 23/06/2011
+NUMARASI : 2011/69 (E) ve 2011/213 (K)
+SUÇ : Resmi belgede sahtecilik, kamu kurumunun araç kullanılması suretiyle dolandırıcılık
+
+Tebliğname tarihinde yürürlükte bulunan 2797 sayılı Yargıtay Kanununun 6545 sayılı Yasa ile değişiklikten önceki 14. maddesinde yer alan “Ceza dairelerinin görevlerinin tayininde, davadaki tavsif esas alınır. Muhtelif suçlara ait davalarda en ağırını incelemeye yetkili daire görevlidir.” hükmüne göre Yasa, sevk maddelerine değil, iddianamedeki tavsife ağırlık tanımıştır. Bu nedenle Ceza Dairelerinin görevinde Ceza Daireleri Başkanlar Kurulu'nun yerleşik kararlarında da belirtildiği üzere iddianamedeki tavsif esas alınmalıdır.
+24.02.2009 günlü iddianame ile sanık hakkında 01.10.2007 düzenleme tarihli 04.10.2007 vadeli 7100,00 TL miktarlı senedi Kadınhanı İcra Müdürlüğünde müşteki aleyhine icra takibine koyduğundan bahisle resmi belgede sahtecilik suçundan açılan kamu davasında, mahkemece, iddianamede senedin İcra Müdürlüğünde takibe konulmuş olduğunun anlatılması nedeniyle sanık hakkında kamu kurumu olan icra müdürlüğünü aracı kılmak suretiyle dolandırıcılık suçundan açılmış kamu davası var kabul edilerek resmi belgede sahtecilik suçu yanında nitelikli dolandırıcılık suçundan da mahkumiyet hükmü kurulduğu ve bu hükmün de temyizin kapsamında olduğu dolayısıyla olayda tebliğname tarihinde yürürlükte bulunan ve “vasfı” esas alan yukarıda belirtilen ilkenin uygulanabileceği iddianame konusu yapılan bir eylemin vasfında hata edilmesi halinin söz konusu olmadığı bu nedenle de temyize konu nitelikli dolandırıcılık suçundan açılmış bir kamu davası bulunup bulunmadığı ve buna ilişkin temyiz inceleme görevinin temyizin kapsamına ve Yargıtay Kanunu'nun 14. maddesine göre Yüksek 15. Ceza Dairesi'ne ait olduğundan Dairemizin GÖREVSİZLİĞİNE, Dairemiz ile 15. Ceza Dairesi arasında doğan görev uyuşmazlığının giderilmesi için dosyanın Ceza Daireleri Başkanlar Kuruluna gönderilmesine,03.12.2015 gününde oybirliğiyle karar verildi.
