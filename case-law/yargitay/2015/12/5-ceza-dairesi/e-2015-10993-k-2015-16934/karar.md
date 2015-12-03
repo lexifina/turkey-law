@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2015/10993 E. , 2015/16934 K.
+
+"İçtihat Metni"Tebliğname No : 5 - 2015/300340
+
+Nitelikli dolandırıcılık ve resmi belgede sahtecilik suçlarından sanık F.. T.. ve suç ortaklarının yapılan yargılanmaları sırasında; İstanbul Anadolu 9. Ağır Mahkemesiyle İstanbul Anadolu 2. Ağır Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine göre, her iki mahkemenin dava dosyaları arasında olayları, suç tarihleri ve suçları yönünden şahsi, hukuki ve fiili irtibat bulunduğu anlaşılmakla, davaların birlikte yürütülmesinde yarar görüldüğünden, İstanbul Anadolu 9. Ağır Ceza Mahkemesinin 2015/235 Esas sayılı dava dosyası ile İstanbul Anadolu 2. Ağır Ceza Mahkemesinin 2013/121 Esas sayılı dava dosyalarının BİRLEŞTİRİLMESİNE, davanın İstanbul Anadolu 2. Ağır Ceza Mahkemesi dosyası üzerinden yürütülmesine, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 03/12/2015 tarihinde oybirliğiyle karar verildi.
