@@ -1,0 +1,10 @@
+12. Hukuk Dairesi 2015/17562 E. , 2015/30330 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki borçlu tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+Borçlu tarafından haczedilen taşınmazın haline uygun meskeni olduğu ileri sürülerek haczin kaldırılması istemiyle icra mahkemesine başvurulduğu, mahkemece yasal sürede satış istenmemesi nedeniyle haczin düştüğü gerekçesi ile şikayetin konusunun bulunmadığı gerekçe gösterilerek reddine karar verdiği anlaşılmıştır.
+16/09/2013 günlü haciz tarihi itibari ile yürürlükte bulunan 6352 Sayılı Yasa ile değişik İİK'nun 106. maddesinde; “Alacaklı, haczolunan mal taşınır ise hacizden itibaren altı ay, taşınmaz ise hacizden itibaren bir yıl içinde satılmasını isteyebilir. Aynı Kanunun 110.maddesinde ise; “Bir malın satılması kanuni müddet içinde istenmez veya talep geri alınıp da, bu müddet içinde yenilenmezse o mal üzerindeki haciz kalkar” hükmü yer almaktadır.
+Somut olayda, şikayete konu taşınmaz üzerinde 16.09.2013 tarihinde haciz konulduğu, şikayet tarihi olan 09.06.2014 tarihinde haczin düşmediği görülmüş olmakla, mahkemenin süresi içerisinde satış istenmediğinden haczin düşmüş olduğu yönündeki gerekçesi yerinde değildir.
+Bu durumda meskeniyet şikayetine konu edilen taşınmaz üzerindeki haciz geçerliliğini sürdürdüğüne göre, mahkemece şikayetin esası incelenerek oluşacak sonuca göre karar verilmesi gerekirken, yazılı gerekçe ile istemin reddi yönünde hüküm tesisi isabetsizdir.
+SONUÇ : Borçlunun temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 03.12.2015 gününde oybirliğiyle karar verildi.
