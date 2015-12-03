@@ -1,0 +1,10 @@
+10. Hukuk Dairesi 2014/16832 E. , 2015/21356 K.
+
+"İçtihat Metni" ... adına Av. ... ile 1-...A.Ş. (... adına Av. ... 2-... adına Av. Av. ..., 3-... arasındaki dava hakkında ... Asliye Hukuk (İş) Mahkemesi sıfatıyla verilen 22.04.2014 günlü ve 2012/221-2014/255 sayılı hükmün, davacı Kurum avukatı tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü
+1-) Gerekçeli karar başlığında davalı olarak ... A.Ş. (...) olarak belirtildiği, hükümde ise davalı sigorta şirketi hakkında kurulduğu ancak unvanı belirtilmediği, gıyabi hükmün dosyada ...A.Ş. adına vekaletnamesi bulunan Av. ...’a ... A.Ş. vekili olarak ... . adresine, ...ismine tebliğ edildiği anlaşılmaktadır.
+Gerekçeli kararda davalı olarak belirtilen ... A.Ş.’ye ve yargılama aşamasında cevap dilekçesi veren ve gerekçeli kararda unvan olarak ...olarak belirtilen ...Şirketi vekili Av. ...’a yöntemince tebliğ edilen gıyabi hüküm bulunmamaktadır.
+7201 sayılı Tebligat Kanunu'nun 12. maddesine göre; hükmi şahıslara tebligat selahiyetli mümessillerine, bunlar birden fazla ise yalnız birine yapılır. Aynı Kanunun 13. maddesine göre de, tebliğ yapılacak bu kişiler herhangi bir sebeple mutad iş saatlerinde işyerinde bulunmadıkları veya o sırada evrakı bizzat alamayacak bir halde oldukları takdirde tebliğ orada hazır bulunan memur ve müstahdemlerinden birine yapılır.
+7201 sayılı Kanunun 11’inci maddesi uyarınca vekil vasıtasıyla takip edilen işlerde tebligat vekile yapılır.
+Yukarıda açıklanan nedenlerle; davalı ...Ş.’ye ve ...A.Ş. vekili Av. ...’a Tebligat Kanunun ilgili maddeleri gözetilerek yöntemince tebliğ edilerek, temyiz süresinin geçtikten ve gerektiğinde Hukuk Usûlü Muhakemeleri Kanunu'nun 432. maddesindeki prosedürün işletildikten sonra gönderilmek üzere;
+2- Davaya konu olay ile ilgili ceza dosyası ve hak sahipleri tarafından açılan tazminat dosyası bulunması halinde, ilgili dosyaların mahkemelerinden celbedilip, dosya içerisine alındıktan sonra, gönderilmek üzere;
+Dosyanın mahalline GERİ ÇEVRİLMESİNE, temyiz itirazlarının bu noksanlıklar giderilip dosya geldikten sonra incelenmesine, 03.12.2015 gününde oybirliğiyle karar verildi.
