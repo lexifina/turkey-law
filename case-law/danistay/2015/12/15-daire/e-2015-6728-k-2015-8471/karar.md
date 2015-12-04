@@ -1,0 +1,32 @@
+Danıştay 15. Daire Başkanlığı 2015/6728 E. , 2015/8471 K.
+
+"İçtihat Metni"T.C.
+D A N I Ş T A Y
+ON BEŞİNCİ DAİRE
+Esas No : 2015/6728
+Karar No : 2015/8471
+
+Temyiz Eden (Davalı) :
+Vekili :
+Karşı Taraf(Davacı) :
+İstemin Özeti : ... İdare Mahkemesi'nin ... tarih ve E:...; K:.... sayılı kararının hukuka aykırı olduğu ileri sürülerek temyizen incelenerek bozulması istenilmektedir.
+Savunmanın Özeti : Savunma verilmemiştir.
+Danıştay Tetkik Hakimi :
+Düşüncesi : Temyize konu Mahkeme kararının bozulması gerektiği düşünülmektedir.
+
+TÜRK MİLLETİ ADINA
+
+Hüküm veren Danıştay Onbeşinci Dairesi'nce, gereği görüşüldü:
+Dava, davacıya ait aracın 2918 sayılı Karayolları Trafik Kanunu'nun Ek 2/3. maddesi uyarınca altmış gün süreyle trafikten men edilmesine ilişkin 08.03.2014 tarih ve 0374906 sayılı işlemin iptali istemiyle açılmıştır.
+... İdare Mahkemesi'nce, davacıya ait ....plakalı araç ile D2 yetki belgesi kapsamında yurtiçi ticari turizm kapsamında yolcu taşımacılığı yapıldığı ve personel servisi olmadığı, güzergah izin belgesi bulunmaması nedeniyle izinsiz taşımacılık yaptığından söz edilemeyeceği, dava konusu işlemde hukuka uyarlık bulunmadığı gerekçesiyle iptaline karar verilmiştir.
+Davalı idare tarafından, anılan İdare Mahkemesi kararının hukuka aykırı olduğu ileri sürülerek temyizen incelenerek bozulması istenilmektedir.
+2918 sayılı Karayolları Trafik Kanunu'nun "Araçların tescil edildikleri amacın dışında kullanılması" başlıklı Ek 2. maddesinde; araçlarını motorlu araç tescil ve trafik belgesinde gösterilen maksadın dışında kullananlar ile sürülmesine izin veren araç sahiplerinin 14.400.000 lira para cezası ile cezalandırılacağı, ayrıca, aracın onbeş gün süre ile trafikten men edileceği, ilgili belediyeden izin veya ruhsat almaksızın, belediye sınırları dahilinde ticari amaçlı yolcu taşıyan kişiye, araç sahibine, bağlı bulunduğu durak, işyeri ve işletmelerin sorumlularına birinci fıkrada gösterilen idari para cezasının üç kat olarak, fiilin işlendiği tarihten itibaren bir yıl içinde tekerrürü halinde ise beş kat olarak uygulanacağı, ayrıca, aracın her defasında altmış gün süre ile trafikten men edileceği hükmüne yer verilmiştir.
+Anılan maddenin ilk halinde aracın üretim amacı dışında yolcu veya yük taşımacılığında kullanılması hali için ceza öngörülmüşken, maddeye 31.05.2012 tarihinde kabul edilen 6321 sayılı Kanunla eklenen üçüncü fıkrayla, "korsan" olarak tabir edilen şehir içinde ticari amaçlı kayıt dışı yolcu taşımacılığının engellenerek, hem taşımacılık hizmetlerinin düzene sokulması hem de kurallara bağlı olarak yolcu taşımacılığı yapan esnafın haklarının korunmasının amaçlandığı görülmektedir.
+5216 sayılı Büyükşehir Belediyesi Kanununun "Ulaşım hizmetleri" başlıklı 9. maddesinde; büyükşehir içindeki karayolu üzerinde her türlü taşımacılık hizmetlerinin koordinasyon içinde yürütülmesi amacıyla ulaşım koordinasyon merkezi (UKOME) kurulacağı ve bu Kanun ile büyükşehir belediyesine verilen trafik hizmetlerini plânlama, koordinasyon ve güzergâh belirlemesi ile taksi, dolmuş ve servis araçlarının durak ve araç park yerleri ile sayısının tespitine ilişkin yetkiler ile büyükşehir sınırları dâhilinde il trafik komisyonunun yetkilerinin ulaşım koordinasyon merkezi tarafından kullanılacağı, büyükşehir belediyelerine bu Kanun ile verilen görev ve yetkilerin uygulanmasında 2918 sayılı Karayolları Trafik Kanunu'nun bu Kanun'a aykırı hükümlerinin uygulanmayacağı kurala bağlanmıştır.
+5216 sayılı Kanunun anılan hükmüne istinaden hazırlanan ve 15/06/2006 gün ve 26199 sayılı Resmi Gazetede yayımlanarak yürürlüğe konulan Büyükşehir Belediyeleri Koordinasyon Merkezleri Yönetmeliği'nin 28/2 maddesinde, "Taksi, dolmuş, minibüs ve umum servis araçları ile toplu taşım araçlarının tahsis süreleri, ticarî plâka sayıları ile bu plâkaların verilmesine ilişkin usûl, esas ve devir ücretleri UKOME’ce tespit edilir." kuralı yer almıştır.
+Yukarıda yer verilen Kanun ve Yönetmelik maddeleri birlikte değerlendirildiğinde; belediye sınırları içinde karayolu taşımacılığı yapacak olan servis araçlarının güzergâh ile sayılarının UKOME tarafından tespit edileceği, UKOME tarafından bu hususta alınmış bir izin belgesi ile güzergâh belirleme kararı bulunmayan araçlarla, Karayolu Taşıma Kanunu uyarınca düzenlenmiş yetki belgelerine istinaden servis taşımacılığı yapılmasının mümkün olmadığı, aksine davranışın 2918 sayılı Kanun'un ek 2. maddesinde belirtilen müeyyidelerin uygulanmasını gerektirdiği sonucuna varılmaktadır.
+Dava dosyasının incelenmesinden; görevli polis memurlarınca 08.03.2014 tarihinde yapılan denetimde düzenlenen tutanakta ...'den ...'e 140 TL karşılığında taşımacılık yapıldığın tespit edildiği; yolcu tarafından davacıya ait aracın kendilerini okula götürmesi için çağrıldığının beyan edildiği, yolcu listesinde beş kişinin isimleri ile kalkış ve varış yerlerinin yazıldığı, söz konusu tutanağın araç sürücüsü ve yolcu tarafından imzalandığı, bu tespitler üzerine dava konusu işlemlerin tesis edildiği anlaşılmaktadır
+4925 sayılı Karayolu Taşıma Kanunu'na dayanılarak çıkarılan, Karayolu Taşıma Yönetmeliği'nin "Yetki belgesi türleri" başlıklı 6. maddesinde ise, D türü yetki belgesinin otobüsle yurtiçi yolcu taşımacılığı yapacak gerçek ve tüzel kişilere verileceği, taşımanın şekline göre türlere ayrıldığı, D2 yetki belgesinin, tarifesiz olarak yurt içi ticari yolcu taşımacılığı yapacaklara verileceği kuralı düzenlenmiştir.
+Olayda, uyuşmazlığa konu aracın, tescil belgesinde kullanım amacının 'ticari' olduğu, yurt içi ticari yolcu taşımacılığı yetkisi veren D2 yetki belgesi eki taşıt belgesine kayıtlı olduğu ve taşıt kartı bulunduğu görülmekle birlikte yalnızca D2 yetki belgesi ile ilgili belediyeden izin alınmaksızın belediye sınırları içinde servis taşımacılığı yapılamayacağı sonucuna varılmaktadır.
+Bu durumda, davacıya ait araçla, ilgili belediyeden izin alınmaksızın ticari amaçlı yolcu taşımacılığı yapıldığı hususu, görevli trafik ekiplerince düzenlenen tespit tutanağı ile sabit olduğundan tesis edilen dava konusu işlemlerde hukuka aykırılık bulunmamakta olup, davanın reddine karar verilmesi gerekirken, dava konusu işlemleri iptal eden İdare Mahkemesi kararında hukuka uygunluk görülmemiştir.
+Açıklanan nedenlerle, ... İdare Mahkemesi'nin ... tarih ve E:....; K:.. sayılı kararının BOZULMASINA, dosyanın yeniden karar verilmek üzere anılan Mahkemeye gönderilmesine, 2577 sayılı Kanunun 54. maddesinin 1. fıkrası uyarınca bu kararın tebliğ tarihini izleyen günden itibaren onbeş gün içinde karar düzeltme yolu açık olmak üzere, 04/12/2015 tarihinde oybirliğiyle karar verildi.
