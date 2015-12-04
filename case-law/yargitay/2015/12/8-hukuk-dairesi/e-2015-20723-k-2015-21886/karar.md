@@ -1,0 +1,6 @@
+8. Hukuk Dairesi 2015/20723 E. , 2015/21886 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+DAVA TÜRÜ : Orman Niteliğini Yitiren Taşınmazlar
+
+Mahkeme tarafından yapılan nitelendirmeden de anlaşıldığı üzere taraflar arasındaki uyuşmazlık, 6831 sayılı Yasa'nın 2-B maddesine göre ... Hazinesi adına orman sınırları dışına çıkarılan taşınmazın tapu kaydına 5831 sayılı Yasa ile Değişik 3402 sayılı Kanun'un Ek-4. maddesi gereği, 6831 sayılı Yasa'nın 2-B maddesine göre orman sınırına çıkarıldığı, 15.10.1998 tarihinden beri davacı İsmet oğlu ...'ın fiili kullanımında olduğu şerhinin verilmesi isteğine ilişkin bulunduğuna göre, Yargıtay Kanunu'nun 14. maddesi uyarınca Yargıtay Birinci Başkanlık Kurulu'nun 19.01.2015 tarih 2015/8 sayılı Kararı ile hazırlanıp, 22.01.2015 tarihli ve 29244 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren hukuk dairelerine ilişkin iş bölümü uyarınca, hükme yöneltilen temyiz itirazlarının incelenmesi Yargıtay (16.) Hukuk Dairesi'nin görevine girmektedir. 11 Nisan 2015 tarihi itibariyle Resmi Gazete'de yayımlanarak yürürlüğe giren 6644 sayılı Kanun'un 2. maddesi ile değişik 2797 sayılı Kanun'un 60. maddesinin 1. ve 3. fıkraları uyarınca dosyanın görevli daireyi belirlemek üzere HUKUK İŞBÖLÜMÜ İNCELEME KURULU'NA GÖNDERİLMESİNE, 04.12.2015 tarihinde oybirliğiyle karar verildi.
