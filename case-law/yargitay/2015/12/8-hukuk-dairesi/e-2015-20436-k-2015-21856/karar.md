@@ -1,0 +1,6 @@
+8. Hukuk Dairesi 2015/20436 E. , 2015/21856 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+DAVA TÜRÜ : Tapu iptali ve tescil
+
+Mahkeme tarafından yapılan nitelendirme ve Yargıtay 20. Hukuk Dairesi'nin bozma ilamından da anlaşıldığı üzere taraflar arasındaki uyuşmazlık, kadastro çalışmalarında taşlık, çalılık ve çamlık niteliğiyle ... adına tespit ve tescil edilen 106 ada 126 parsele ait tapu kaydının kadastro öncesi nedene (zilyetliğe) dayanılarak iptali ve tescili isteğine ilişkin olup, davada bozma doğrultusunda taşınmazın orman niteliğinde olup olmadığının tespiti bakımından orman mühendisi bilirkişi aracılığı ile inceleme yapıldığına göre, Yargıtay Kanunu'nun 14. maddesi uyarınca Yargıtay Birinci Başkanlık Kurulu'nun 19.01.2015 tarih 2015/8 sayılı Kararı ile hazırlanıp, 22.01.2015 tarihli ve 29244 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren hukuk dairelerine ilişkin iş bölümü uyarınca, hükme yöneltilen temyiz itirazlarının incelenmesi Yargıtay (20.) Hukuk Dairesi'nin görevine girmektedir. 11 Nisan 2015 tarihi itibariyle Resmi Gazete'de yayımlanarak yürürlüğe giren 6644 sayılı Kanun'un 2. maddesi ile değişik 2797 sayılı Kanun'un 60. maddesinin 1. ve 3. fıkraları uyarınca dosyanın görevli daireyi belirlemek üzere HUKUK İŞBÖLÜMÜ İNCELEME KURULU'NA GÖNDERİLMESİNE, 04.12.2015 tarihinde oybirliğiyle karar verildi.
