@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2015/11172 E. , 2015/17035 K.
+
+"İçtihat Metni"Tebliğname No : 5 - 2015/318914
+
+Kasten öldürmeye teşebbüs, yağma, kişiyi hürriyetinden yoksun kılma, 6136 sayılı Kanuna muhalefet, mala zarar verme, görevi yaptırmamak için direnme suçlarından sanık S... D... ve suç ortaklarının yapılan yargılanmaları sırasında; Ankara 6. Ağır Ceza Mahkemesiyle Ankara 12. Ağır Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine ve iddianamelerde olayın anlatılış biçimine göre; her iki mahkemenin dava dosyaları arasında sanıkları ve suçları yönünden şahsi, hukuki ve fiili irtibat bulunmadığı anlaşılmakla, davaların birlikte yürütülmesinde yarar görülmediğinden, Ankara 6. Ağır Ceza Mahkemesinin 2015/212 E. sayılı dava dosyası ile Ankara 12. Ağır Ceza Mahkemesinin 2015/68 E. sayılı dava dosyalarının BİRLEŞTİRİLMESİNE YER OLMADIĞINA, davaların ayrı ayrı yürütülmesine, Ankara 6. Ağır Ceza Mahkemesinin 13/07/2015 gün ve 2015/212 E, 2015/240 K. sayılı birleştirme kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 04/12/2015 tarihinde oybirliğiyle karar verildi.
