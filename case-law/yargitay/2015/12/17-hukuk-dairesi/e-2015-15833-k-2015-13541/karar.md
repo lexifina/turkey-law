@@ -1,0 +1,6 @@
+17. Hukuk Dairesi 2015/15833 E. , 2015/13541 K.
+
+"İçtihat Metni"
+Davacılar H.. A.., H.. A.., H.. Ö.. vekili, davacılar için ayrı ayrı 10.000,00 TL manevi tazminat ve davacı H. için 10.000,00 TL maddi tazminatın davalılar A.. T.., H.. T..'den tahsili amacıyla açtığı tazminat davası hakkında İzmir 4.Asliye Hukuk Mahkemesi’nin 17.11.2014 gün 2014/448 Esas - 2014/557 Karar sayılı kararı ile davanın kısmen kabulüne dair verilen karar davacılar vekilinin temyiz istemi üzerine Dairemizin 30.04.2015 tarih 2015/1216 Esas–2015/6226 Karar sayılı kararı ile kararın bozmaya uygun olduğundan onanmasına karar verilmişti. Süresi içerisinde davacılar vekili tarafından kararın düzeltilmesi istenilmiş olmakla, dosya incelendi, gereği düşünüldü;
+- K A R A R -
+07.10.2004 tarih, 25606 sayılı Resmi Gazetede yayınlanan ve 01.06.2005 tarihinde yürürlüğe giren 5236 sayılı Kanun ile 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu'nun 427/5,440/III-1.maddesinde öngörülen karar düzeltme parasal sınırı 01.01.2015 tarihinden itibaren 12.706,69 TL’sine çıkarılmıştır. Mahkeme hükmü anılan tarihten sonra incelenmekle davacılar vekilinin karar düzeltme isteminin REDDİNE, tashihi karar peşin harcın karar düzeltme isteyen davacılara geri verilmesine 7.12.2015 tarihinde oybirliğiyle karar verildi.
