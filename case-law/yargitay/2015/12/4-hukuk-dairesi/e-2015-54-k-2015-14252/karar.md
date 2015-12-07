@@ -1,0 +1,11 @@
+4. Hukuk Dairesi 2015/54 E. , 2015/14252 K.
+
+"İçtihat Metni"....
+Davacı ... vekili Avukat ... tarafından, davalı ... aleyhine 24/07/2013 gününde verilen dilekçe ile kişilik haklarının ihlali nedeniyele manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne dair verilen 27/05/2014 günlü kararın Yargıtay’ca incelenmesi davacı vekili ve davalı vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dava, kişilik haklarının ihlali nedeni ile manevi tazminat istemine ilişkindir. Mahkemece, davanın kısmen kabulüne karar verilmiş; hüküm, taraflarca temyiz edilmiştir.
+Davacı, davalının şahsi twitter hesabından yayınlamış olduğu ''.... terörist saldırı ... ..... Milltevekili ... teröristi komisyon sıralarında oturan bakanımız ....'e alçakça saldırdı.'' şeklindeki mesajı ile kendisine hakaret ettiğini belirterek uğramış olduğu manevi zararın tazminini talep etmiştir.
+Davalı, davacının o gün ..... saldırdığını, olayın olduğunu ve davacının siyasi kişi olması nedeni ile eleştirilere katlanması gerektiğini belirterek davanın reddini savunmuştur.
+Mahkemece, sarf edilen sözlerin kişilik haklarına saldırı niteliğinde olduğu belirtilerek talebin kısmen kabulüne karar verilmiştir.
+Dosya kapsamından, davalının twitter hesabından dava konusu mesajı yayınladığı 06/07/2013 tarihinde, davacının dava dışı .....a saldırdığı fotoğraflardan ve yine aynı tarihli olarak yayınlanan haberlerden anlaşılmaktadır.
+Bu durumda, kişilik haklarının saldırıya uğradığından söz edilemeyeceği ve davalıların da manevi tazminat ile sorumlu tutulamayacağı benimsenmelidir. Mahkemece açıklanan yönler gözetilerek, istemin tümden reddedilmesi gerekirken, yerinde olmayan gerekçeyle davalının sorumlu tutulmuş olması usul ve yasaya uygun düşmediğinden kararın bozulması gerekmiştir.
+SONUÇ: Temyiz edilen kararın yukarıda açıklanan nedenlerle BOZULMASINA, bozma nedenine göre tarafların diğer temyiz itirazlarının şimdilik incelenmesine yer olmadığına ve davalıdan peşin alınan harcın istek halinde geri verilmesine 07/12/2015 gününde oybirliğiyle karar verildi.
