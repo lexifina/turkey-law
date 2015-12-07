@@ -1,0 +1,17 @@
+11. Ceza Dairesi 2014/11503 E. , 2015/31562 K.
+
+"İçtihat Metni"Tebliğname No : 11 - 2013/68066
+MAHKEMESİ : Tire 1. Asliye Ceza Mahkemesi
+TARİHİ : 06/12/2012
+NUMARASI : 2011/18 (E) ve 2012/514 (K)
+SANIK : M.. M..
+SUÇ : Resmi belgede sahtecilik
+
+Yapılan duruşmaya, toplanıp karar yerinde gösterilen delillere, mahkemenin tahkikat neticelerine uygun olarak tecelli eden kanaat ve takdirine, tetkik olunan dosya içeriğine göre Cumhuriyet savcısı ve sanık müdafinin yerinde görülmeyen sair temyiz itirazlarının reddine; ancak:
+1- Sahte araç muayenesi yaptığı iddia ve kabul olunan sanık hakkında, UYAP sisteminde yapılan araştırmada, benzer eylemlerden dolayı resmi belgede sahtecilik suçundan derdest ve temyiz aşamasında dosyaları bulunduğu anlaşılmakla; Yargıtay Ceza Genel Kurulu'nun 22.04.2014 gün, 2013/11-397 E., 2014/202 K. sayılı kararında da belirtildiği üzere, “resmi belgede sahtecilik” suçunun hukuki konusunun kamu güveni olduğu gözetilerek, sanığın fiillerinin her biri yenilenen kastla işlenmiş ayrı suçları mı, yoksa bir suç işleme kararının yerine getirilmesi amacıyla kanunun aynı hükmünü, kısa zaman aralıkları içerisinde, birkaç kez ihlal etmek suretiyle zincirleme tek suçu mu oluşturduğunun değerlendirilmesi açısından, ilgili soruşturmaların akıbeti ile UYAP ortamından ve sair surette tespit edilebilecek benzer suçlara ilişkin dosyaları araştılarak, mümkünse mevcut dava ile birleştirilmesi, aksi halde özetlerinin duruşma tutanağına geçirilip, bu davayı ilgilendiren onaylı örneklerinin intikal ettirilerek sonucuna göre hukuki durumunun tayin ve takdiri gerektiğinin gözetilmemesi,
+Kabule göre de;
+2- 5237 sayılı TCK’nun 53. maddesinin, Anayasa Mahkemesi' nin 08.10.2015 gün 2014/140 Esas, 2015/85 sayılı iptal kararı ile birlikte yeniden değerlendirilmesinde zorunluluk bulunması,
+3- Hükmolunan 1 yıl 8 ay hapis cezası ertelenen sanık hakkında 5237 sayılı TCK’nun 51/7. maddesi uyarınca ihtarat yapılmasına karar verilmesi gerektiğinin gözetilmemesi,
+4– 5271 sayılı CMK'nun 5728 sayılı Yasa ile değişik 231/5. maddesi uyarınca 2 yıl veya daha az süreli hapis veya adli para cezasına ilişkin mahkumiyet hükmünün açıklanmasının geri bırakılmasına karar verilebilmesi için, sanığın daha önce kasıtlı bir suçtan
+mahkum olmamış bulunması, mahkemece sanığın kişilik özellikleri ile duruşmadaki tutum ve davranışları gözönünde bulundurularak yeniden suç işlemeyeceği hususunda kanaate varılması, sanığın kabul etmesi ve suçun işlenmesiyle mağdurun veya kamunun uğradığı zararın aynen iade, suçtan önceki hale getirme veya tazmin suretiyle tamamen giderilmesi gerekmektedir. İncelenen dosyada sanığa yüklenen "resmi belgede sahtecilik" suçu neticesinde meydana gelen somut bir zarar bulunmadığı ve kanaat oluşması nedeniyle cezasının ertelendiği de gözetilip, sabıkası bulunmayan sanığın hukuksal durumunun belirtilen yasal ölçütlere göre değerlendirilerek hakkında hükmün açıklanmasının geri bırakılıp bırakılmayacağının tartışılması gerektiği gözetilmeden, “hakkında benzer suçlardan yargılandığı” şeklindeki yasal ve yeterli olmayan gerekçeyle hükmün açıklanmasının geri bırakılmasına yer olmadığına karar verilmesi,
+Yasaya aykırı, Cumhuriyet savcısı ve sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, 07.12.2015 gününde oybirliğiyle karar verildi.
