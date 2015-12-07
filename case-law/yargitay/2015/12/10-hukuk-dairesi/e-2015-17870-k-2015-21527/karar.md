@@ -1,0 +1,18 @@
+10. Hukuk Dairesi 2015/17870 E. , 2015/21527 K.
+
+"İçtihat Metni"
+Mahkemesi : Alanya İş Mahkemesi
+Tarihi : 21.05.2015
+No : 2012/199-2015/390
+
+Dava, hizmet tespiti istemine ilişkindir.
+Mahkemece, ilamında belirtildiği şekilde davanın kısmen kabulüne karar verilmiştir.
+Hükmün, taraf vekilleri tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+Davanın yasal dayanağı 506 sayılı Yasanın 79/10. ve 5510 sayılı Yasanın 86/9. maddeleri olup bu tür sigortalı hizmetlerin tespitine ilişkin davaların, kamu düzeniyle ilgili olduğu ve bu nedenle de özel bir duyarlılıkla ve özenle yürütülmesinin zorunlu ve gerekli bulunduğu açıktır. Bu çerçevede, hak kayıplarının ve gerçeğe aykırı sigortalılık süresi edinme durumlarının önlenmesi, temel insan haklarından olan sosyal güvenlik hakkının korunabilmesi için, bu tür davalarda tarafların gösterdiği kanıtlarla yetinilmeyip, gerek görüldüğünde resen araştırma yapılarak kanıt toplanabileceği de göz önünde bulundurulmalıdır.
+İnceleme konusu davada davacı, davalı işverene ait işyerinde 2005 Mayıs-26.06.2012 tarihleri arasında (2007-2008 yıllarında 8 ay ve 2009/2. - 2010/6. ayları arasındaki askerlik dönemi hariç) kesintisiz çalıştığı halde, bildirilmeyen bu hizmetlerin tespitini talep etmiştir. Mahkemece ilamında belirtilen şekilde, davacının talep ettiği tarihlerde kuruma bildirilen süreler haricinde davalı işyerinde çalıştığına karar verilmiş ise de, dosyada yer alan bilgi ve belgeler karar vermeye elverişli görünmemektedir. Bu bakımdan; öncelikle kurumdan davalı işyerine ait tüm belgeler ve işyeri bordroları getirtilerek, davaya konu çalışmanın gerçekliği, işin ve işyerinin kapsam ve niteliğiyle süresinin belirlenebilmesi amacıyla, dava konusu dönemde davacı ile birlikte çalışan ve işverenin bordrolarında kayıtlı kişiler ile aynı yörede komşu veya benzeri işleri yapan başka işverenler ve bu işverenlerin çalıştırdığı
+./..
+
+bordrolara geçmiş kişiler resen saptanarak, çalışmaların varlığı ve süresi yönünden bilgi ve görgülerine başvurulmalı, davalı ve birtakım tanıkların davacının hastalığı ve askerlik önce ve sonrası çalışma süreleriyle ilgili iddiaları irdelenmeli, davacının talep bitim tarihi gözetilerek hüküm fıkrasında davacının son çalışmasının 24.12.2012 tarihinde bittiğine dair tespitte talebin aşılıp aşılmadığı ya da maddi hata yapılıp yapılmadığı belirlenmeli, bunun dışında sigortalının kayıtlarda gözükmeyen çalışmalarının hangi nedenlerle kayıtlara geçmediği ya da bildirim dışı kaldığı hususu gereğince tespit edilerek, davalı işyerinde tespiti istenen dönemde Kurum müfettişlerince inceleme yapılıp yapılmadığı sorulmalı, inceleme yapılmışsa, belgeler getirtilmeli, yargılama sürecinde dinlenen tanık anlatımlarının değerlendirilmesinde; iş yerlerinin kapsamı, kapasitesi ile işin ve işyerinin niteliği nazara alınmalı, böylece bu konuda gerekli tüm soruşturma yapılarak uyuşmazlık konusu husus, hiçbir kuşku ve duraksamaya yer bırakmayacak biçimde çözümlenip, deliller hep birlikte değerlendirilip takdir edilerek, davacının çalıştığı iddia edilen süreler tereddütsüz belirlenerek, varılacak sonuca göre bir karar verilmelidir.
+Mahkemece bu maddi ve hukuki olgular göz önünde tutulmaksızın eksik inceleme sonucu, yazılı şekilde hüküm kurulmuş olması, usul ve yasaya aykırı olup bozma nedenidir.
+O hâlde, taraf vekillerinin bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ : Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA, temyiz harcının istek halinde davacı ve davalılardan İ.. B..'a iadesine, 07.12.2015 gününde oybirliğiyle karar verildi.
