@@ -1,0 +1,27 @@
+22. Hukuk Dairesi 2014/20022 E. , 2015/33812 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+DAVA: Davacı, kıdem, ihbar tazminatı, fazla mesai, hafta tatili ile yıllık ücretli izin alacaklarının ödetilmesine karar verilmesini istemiştir.
+Mahkeme, isteği kısmen hüküm altına almıştır.
+Hüküm süresi içinde taraflar avukatları tarafından temyiz edilmiş olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten sonra dosya incelendi, gereği konuşulup düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+Davacı İsteminin Özeti:
+Davacı vekili, müvekkilinin davalı işyerinde 2005 yılında çalışmaya başladığını, davalının...Gümrük Müdürlüğü nezdindeki resmi işlerini takip etmek için görevlendirildiğini, çalışma süresinin bir kısmını da İran'da gerçekleştirdiğini ve işverenin muhasebe kayıtlarını tuttuğunu,... bilmesi sebebiyle rehberlik yaptığını, iş sözleşmesinin davalı işveren tarafından haklı sebep olmaksızın feshedildiğini ileri sürerek kıdem tazminatı, ihbar tazminatı, fazla mesai, hafta tatili ve yıllık ücretli izin alacaklarını istemiştir.
+Davalı Cevabının Özeti:
+Davalı vekili, müvekkili şirketin Türkiye-İran arasında geçici olarak akaryakıt taşıma işini üstlendiğini, davacının bu işle ilgili evrak takipçisi olarak belirli süreli iş sözleşmesi ile çalıştığını, davacının ücret konusundaki beyanının doğru olmadığını ve davacının taleplerinin yerinde olmadığını beyanla davanın reddini istemiştir.
+Mahkeme Kararının Özeti:
+Mahkemece, toplanan delillere ve bilirkişi raporuna göre, yazılı gerekçe ile davanın kısmen kabulüne karar verilmiştir.
+Temyiz:
+Karar süresi içinde taraflar vekilleri tarafından temyiz edilmiştir.
+Gerekçe:
+1-Dosyadaki yazılara, toplanan delillerle kararın dayandığı kanuni gerektirici sebeplere göre, tarafların aşağıdaki bendin kapsamı dışında kalan temyiz itirazları yerinde değildir.
+2-Taraflar arasında işçiye ödenen aylık ücretin miktarı konusunda uyuşmazlık bulunmaktadır.
+4857 sayılı İş Kanunu’nun 32. maddesinin ilk fıkrasında, genel anlamda ücret, bir kimseye bir iş karşılığında işveren veya üçüncü kişiler tarafından sağlanan ve para ile ödenen tutar olarak tanımlanmıştır.
+İş sözleşmesinin tarafları, asgarî ücretin altında kalmamak kaydıyla sözleşme özgürlüğü çerçevesinde ücretin miktarını serbestçe kararlaştırabilirler. İş sözleşmesinde ücretin miktarının açıkça belirtilmemiş olması, taraflar arasında iş sözleşmesinin bulunmadığı anlamına gelmez. Böyle bir durumda dahi ücret, 6098 sayılı Türk Borçlar Kanunu’nun 401. maddesine göre tespit olunmalıdır. İş sözleşmesinde ücretin kararlaştırılmadığı hallerde ücretin miktarı, asgari ücretten az olmamak üzere emsal ücret göz önünde tutularak belirlenir.
+4857 sayılı Kanun’un 8. maddesinde, işçi ile işveren arasında yazılı iş sözleşmesi yapılmayan hallerde en geç iki ay içinde işçiye çalışma şartlarını, temel ücret ve varsa eklerini, ücret ödeme zamanını belirten bir belgenin verilmesi zorunlu tutulmuştur. Aynı Kanun’un 37. maddesinde, işçi ücretlerinin işyerinde ödenmesi ya da banka hesabına yatırılması hallerinde, ücret hesap pusulası türünde bir belgenin işçiye verilmesinin zorunlu olduğu hükme bağlanmıştır. Usulünce düzenlenmiş olan bu tür belgeler, işçinin ücreti noktasında işverenden sadır olan yazılı delil niteliğindedir. Kişi kendi muvazaasına dayanamayacağından, belgenin muvazaalı biçimde işçinin isteği üzerine verildiği iddiası işverence ileri sürülemez. Ancak böyle bir husus ileri sürülsün ya da sürülmesin, muvazaa olgusu mahkemece re'sen araştırılmalıdır.
+Çalışma hayatında daha az vergi ya da sigorta primi ödenmesi amacıyla zaman zaman, iş sözleşmesi veya ücret bordrolarında gösterilen ücretlerin gerçeği yansıtmadığı görülmektedir. Bu durumda gerçek ücretin tespiti önem kazanır. İşçinin kıdemi, meslek unvanı, fiilen yaptığı iş, işyerinin özellikleri ve emsal işçilere ödenen ücretler gibi hususlar dikkate alındığında imzalı bordrolarda yer alan ücretin gerçeği yansıtmadığı şüphesi ortaya çıktığında, bu konuda tanık beyanları gözetilmeli ve işçinin meslekte geçirdiği süre, işyerinde çalıştığı tarihler, meslek unvanı ve fiilen yaptığı iş bildirilerek, ilgili işçi ve işveren kuruluşları ile Türkiye İstatistik Kurumu Başkanlığı internet sitesinde bulunan “Kazanç bilgisi sorgulama” ekranından emsal ücretin ne olabileceği araştırılmalı ve tüm deliller birlikte değerlendirilerek bir sonuca gidilmelidir.
+Somut olayda, davacı işçi aylık net 1.100 ABD Doları ücret ve 360 ABD Doları harcırah aldığını iddia etmiş, davalı taraf davacının asgari ücretle çalıştığını savunmuştur. Davalı tanıkları davacının net 380,46 TL ücret aldığını beyan etmiştir. Davacı tanığı ... ücrete ilişkin olarak “...ben diğer işçiler maaşımızı dolar üzerinden alırdık, aylık maaşımız 1.100 Dolar ve 360 Dolar harcırah idi...” şeklinde beyanda bulunmuştur. Hükme esas alınan bilirkişi raporunda tanık beyanına göre davacının en son aylık net 1.100 ABD Doları ücret aldığı kabul edilmiştir. Davacının ücreti mahkemece yeterli araştırma yapılmaksızın tespit edildiği anlaşılmasına göre yukarıda açıklanan şekilde emsal ücret araştırması yapılarak sonucuna göre tüm deliller birlikte değerlendirilerek karar verilmesi gerekirken, eksik inceleme ile yazılı şekilde karar verilmesi isabetsizdir.
+SONUÇ: Temyiz olunan kararın yukarıda yazılı sebeplerden BOZULMASINA, peşin alınan temyiz harcının istek halinde ilgiliye iadesine, 07.12.2015 gününde oybirliğiyle karar verildi.
