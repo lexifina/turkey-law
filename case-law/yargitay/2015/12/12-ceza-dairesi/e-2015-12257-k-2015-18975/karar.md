@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2015/12257 E. , 2015/18975 K.
+
+"İçtihat Metni"Mahkemesi : Ağır Ceza Mahkemesi
+Dava : Koruma tedbirleri nedeniyle tazminat
+
+Davacının tazminat talebinin kısmen kabulüne ilişkin hüküm, davalı vekili tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Hükmün esasını oluşturan kısa kararda davacı yerine, davacı vekili olan ... ’ın ‘’maddi ve manevi tazminat taleplerinin kısmen kabulüne’’ ibareleri ile gerekçeli kararın dördüncü (ıv) bölümünün ikinci paragrafında davacı yerine dava ile ilgisiz ‘... ’’ ismine yer verilmiş olması mahallinde düzeltilmesi mümkün yazım yanlışlığı olarak kabul edilmiştir.
+Yapılan incelemeye, toplanıp karar yerinde gösterilen delillere, incelenen dosya kapsamına göre, davalı vekilinin sair temyiz itirazlarının reddine, ancak;
+1-Davacının ceza infaz kurumunda tutuklu bulunduğu süre içerisinde yapmış olduğu harcamaların maddi tazminat kapsamına dahil edilemeyeceğinin gözetilmemesi suretiyle, davacı yararına fazla maddi tazminata hükmedilmesi,
+2-Davacı vekili tarafından dosyaya sunulan 27.08.2014 havale tarihli ıslah dilekçesinde gözaltı tarihi olan 27.10.2011 tarihinden itibaren faiz talebinde bulunulmasına rağmen, davacı lehine hükmolunan maddi ve manevi tazminatlar için 27.10.2010 tarihinden itibaren faize hükmedilmesi,
+İsabetsiz olup, davalı vekilinin temyiz itirazları bu nedenle yerinde görüldüğünden hükmün 5320 sayılı Kanunun 8/1. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321.maddesi gereğince BOZULMASINA, ancak yeniden yargılamayı gerektirmeyen bu hususların aynı Kanunun 322. maddesine göre düzeltilmesi mümkün bulunduğundan, hüküm fıkrasının ilk bendinde davacı lehine hükmolunan maddi tazminat miktarı ''10.710,62'' TL'ye indirilerek, hükmolunan maddi ve manevi tazminat miktarı toplamının ‘’20.710,62’’ TL olarak belirlenmesi ve hüküm fıkrasının üçüncü bendinde davacı lehine hükmolunan maddi ve manevi tazminatların faize ilişkin kısmında yer alan ''27/10/2010'' ibaresi çıkartılarak yerine ‘’27/10/2011’’ ibaresinin yazılması ve hükmün ceza infaz kurumuna ilişkin harcama tutarları toplamına ilişkin ikinci bendinin hüküm fıkrasından tamamen çıkartılması suretiyle, sair yönleri usul ve kanuna uygun olan hükmün DÜZELTİLEREK ONANMASINA, 07.12.2015 tarihinde oybirliğiyle karar verildi.
