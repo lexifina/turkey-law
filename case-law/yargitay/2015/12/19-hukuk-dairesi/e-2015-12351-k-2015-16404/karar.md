@@ -1,0 +1,7 @@
+19. Hukuk Dairesi 2015/12351 E. , 2015/16404 K.
+
+"İçtihat Metni"Davacı B.. Ö.. vek.Av. S.. Ö.. ile davalı A.. G.. vek.Av. M.. Ö.. aralarındaki menfi tespit davası hakkında Antalya 1. Asliye Hukuk Mahkemesinden verilen 15.12.2014 gün ve 2013/386 E. 2014/674 K. sayılı hükmün davalı vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşuldu.
+
+- K A R A R -
+
+Dairemizin 24/06/2015 tarihli, 2015/6058 E. - 2015/9346 K. sayılı ilamıyla; davaya konu senetle ilgili bedelsiz senedi kullanmak suçundan senet lehtarı H. T.'ın Antalya 11. Sulh Ceza Mahkemesi'nin 2013/222 Esas sayılı dosyasında (Antalya 28. Asliye Ceza Mahkemesi'nin 2014/607 Esasını almıştır.) yargılandığı dosya kapsamından anlaşıldığından ilgili ceza davasının akıbetinin araştırılarak, karar verilmiş ise kesinleşme şerhini de içerir tasdikli suretinin eklenmesi, sonuçlanmamış ise iddianameden onaylı bir örneğinin eklenerek birlikte gönderilmesinin istenildiği halde yerel mahkemece geri çevirme kararında belirtilen ceza dosyası dışında dava dosyası ile ilgisi bulunmayan başka bir ceza dosyasına ait ilamının gönderildiği dosyanın tetkikinden anlaşılmıştır. Yerel mahkemece gerekli dikkat ve özenin gösterilerek, herhangi bir gecikmeye yol açılmaksızın geri çevirme kararında gösterilen eksikliğin ikmalinden sonra gönderilmesi için dosyanın yerel mahkemesine GERİ ÇEVRİLMESİNE, 07.12.2015 gününde oybirliğiyle karar verildi.
