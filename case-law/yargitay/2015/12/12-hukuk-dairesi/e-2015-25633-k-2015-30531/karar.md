@@ -1,0 +1,13 @@
+12. Hukuk Dairesi 2015/25633 E. , 2015/30531 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki borçlu ..., alacaklı ve ihale alıcısı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+1) Borçlu ...'ın icra mahkemesinin birleştirilen dosyadaki ihalenin feshi şikayetinin reddine ilişkin kararına yönelik temyiz itirazlarının incelenmesinde;
+Tarafların iddia ve savunmalarına, dosya içeriğindeki bilgi ve belgelere ve kararın gerekçesine göre borçlunun temyiz itirazlarının REDDİNE,
+2) Borçlu ..., alacaklı ve ihale alıcısının asıl dosyadaki ihalenin feshi şikayetinin kabulüne ilişkin kararına yönelik temyiz itirazlarının incelenmesinde;
+Şikayetçi borçlunun icra mahkemesine başvurusunda icra emri, kıymet takdir raporu ve satış ilanı tebliğ işlemlerinin usulsüz olduğunu ileri sürerek ihalenin feshi isteminde bulunduğu, mahkemece, borçluya satış ilanı tebliğ edilmediği gerekçesiyle ihalenin feshine karar verildiği görülmektedir.
+İİK.'nun 134/8. maddesinde; "İhalenin feshini şikayet yolu ile talep eden ilgili, vaki yolsuzluk neticesinde kendi menfaatlerinin muhtel olduğunu ispata mecburdur" düzenlemesi yer almaktadır.
+Somut olayda, borçluya satış ilanı tebliğ edilmediği dosya kapsamı ile sabittir. Ne var ki, şikayet konusu 730.800,00 TL muhammen bedelli taşınmazın ihale gününde 1.100.500,00 TL bedelle satıldığı, dolayısıyla satış bedelinin taşınmazın muhammen bedelinin üzerinde olduğu anlaşılmaktadır. Öte yandan, borçlu şikayet dilekçesinde kıymet takdir raporu tebligatının usulsüz olduğunu ileri sürmüş ise de; kıymet takdirine itiraz etmediği görülmektedir. Bu durumda, zarar unsuru gerçekleşmemiş olup; borçlu ..., İİK'nun 134/8. maddesi kapsamında kendi menfaatinin muhtel olduğunu ispatlayamadığından adı geçen borçlunun ihalenin feshini istemekte hukuki yararı yoktur.
+O halde, mahkemece, ihalenin feshi isteminin reddine karar verilmesi gerekirken; şikayetin kabulü ile ihalenin feshi yönünde hüküm tesisi isabetsizdir
+SONUÇ : Alacaklının ve ihale alıcısının temyiz itirazlarının kabulü ile mahkeme kararının yukarıda (2) no'lu bentte yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), bozma nedenine göre borçlunun temyiz itirazlarının incelenmesine yer olmadığına, peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 07.12.2015 gününde oybirliğiyle karar verildi.
