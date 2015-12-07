@@ -1,0 +1,18 @@
+17. Hukuk Dairesi 2014/5772 E. , 2015/13536 K.
+
+"İçtihat Metni"
+MAHKEMESİ : ...Ticaret Mahkemesi
+
+Taraflar arasındaki ... davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın kabulüne dair verilen hükmün süresi içinde davalı vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+
+- K A R A R -
+
+Davacı vekili, davacının eşinin maliki ve sürücüsü, davalının ... sigorta şirketi olduğu aracın tek taraflı ... kazası sonucu vefat ettiğini davacının destekten yoksun kaldığını belirterek 4.000,00 TL'nin temerrüt tarihinden itibaren işleyecek avans faizi ile birlikte davalıdan tahsilini talep etmiştir.
+Davacı vekili, 31.05.2013 tarihli talep arttırım dilekçesi ile 34.461,01 TL'nin 31.07.2012 temerrüt tarihinden itibaren işleyecek avans faizi ile tahsilini talep etmiştir.
+Davalı vekili, davanın reddini savunmuştur.
+Mahkemece, toplanan deliller ve benimsenen bilirkişi raporuna göre, davanın kabulü ile 34.461,01 TL'nin 31/07/2012 tarihinden itibaren yasal faizi ile birlikte davalıdan alınarak davacılara verilmesine, karar verilmiş; hüküm, davalı vekili tarafından temyiz edilmiştir.
+1-Dosya içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp değerlendirilmesinde, davacının ölenin salt mirasçısı sıfatıyla değil, destekten yoksun kalan üçüncü kişi sıfatıyla dava açmasına, ölüm nedeniyle doğrudan davacı üzerinde doğan destekten yoksunluk zararının oluşumundaki kusurun davacıya yansıtılamayacağına; dolayısıyla araç sürücüsünün veya işletenin tam kusurlu olmaları halinde, desteğinden yoksun kalan davacıyı etkilemeyeceğine; 2918 sayılı Karayolları ...... ... Şartları’na göre, aracın zorunlu mali sorumluluk sigortacısı davalı ... şirketi, işletenin üçüncü kişilere verdiği zararları teminat altına aldığına ve olayda işleten veya sürücü tam kusurlu olsalar bile, destekten yoksun kalan davacı da zarar gören üçüncü kişi konumunda bulunduğundan, davalı ... şirketinin sorumlu olacağına (HGK'nun 15.6.2011 gün ve 2011/17-142 esas-411 karar, HGK'nun 22.2.2012 gün 2011/17-787 esas 2012/92 karar sayılı, HGK nun 16.1.2013 gün ve 2012/17-1491 esas,2013/74 karar sayılı ilamları uyarınca) göre, usul ve yasaya aykırı bir yön bulunmamasına göre, davalı vekilinin aşağıdaki bendin kapsamı dışında kalan sair temyiz itirazlarının reddi gerekmiştir.
+2-Dava, ... kazasından kaynaklanan destekten yoksun kalma ...ı istemine ilişkindir.
+Pasif devre zararının hesaplanması sırasında esas alınan ücret, bir çalışmanın karşılığı değil ekonomik bir değer taşıyan yaşamsal faaliyetlerin sürdürülmesinin karşılığıdır. Hal böyle olunca da ücretle fiilen çalışanlara uygulanmak için getirilen asgari geçim indiriminin, ücretli bir çalışmanın söz konusu olmadığı pasif devre zararının hesaplanması sırasında dikkate alınamayacağı açıktır. Zira, asgari geçim indirimi ücretin eki olmadığından, ... alacaklarının hesaplanmasında esas ücrete dahil edilemez.
+Somut olayda, destekten yoksun kalan davacı ...'nın desteğe ilişkin pasif dönem zararı asgari geçim indirimi olmaksızın asgari ücret üzerinden hesaplanması gerektiğinden hükme esas alınan bilirkişi raporunda ise asgari geçim indirimi uygulanmış asgari ücretin esas alındığı görülmekle mahkemece, bilirkişiden bu yönde ek rapor alındıktan sonra varılacak sonuca göre karar vermek gerekirken, eksik incelemeyle yazılı şekilde karar verilmesi doğru görülmemiştir.
+SONUÇ : Yukarıda (1) nolu bentte açıklanan nedenlerle davalı vekilinin sair temyiz itirazlarının reddine, (2) nolu bentte açıklanan nedenlerle davalı vekilinin temyiz itirazının kabulü ile hükmün BOZULMASINA, peşin alınan harcın istek halinde temyiz eden davalıya geri verilmesine 07/12/2015 gününde oybirliğiyle karar verildi.
