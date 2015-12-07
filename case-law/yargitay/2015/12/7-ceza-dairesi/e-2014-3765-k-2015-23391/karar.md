@@ -1,0 +1,15 @@
+7. Ceza Dairesi 2014/3765 E. , 2015/23391 K.
+
+"İçtihat Metni"Tebliğname No : 7 - 2012/59774
+MAHKEMESİ : Mardin 1. Asliye Ceza Mahkemesi
+TARİHİ : 21/12/2011
+NUMARASI : 2011/471 (E) ve 2011/710 (K)
+SUÇ : 4926 sayılı Yasa'ya Muhalefet
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+1-Sanığın mahkeme huzurunda alman beyanında, minibüsün bagajında ele geçen sigaraların kendisine ait olmadığını savunması karşısında maddi gerçeğin ortaya çıkartılabilmesi için tutanak mümzileri dinlenerek ele geçen kaçak sigaraların tutanakta ne şekilde sanıkla ilişkilendirildiğinin sorulması gerekirken eksik inceleme ile hüküm tesisi,
+2- Dosya içeresinde arama kararı bulunmadığı cihetle yakalama tutanağında Mardin Cumhuriyet savcısından alındığı belirtilen arama kararının dosya içerisine alınması gerekirken bu yapılmadan karar verilmesi,
+Kabule göre de;
+1-4926 sayılı Yasa'nın 34. maddesinin son fıkrasında öngörülen "bu maddenin uygulanmasında para cezasına esas alınacak değer gümrük idaresince belirlenen değerdir." düzenlemesindeki "gümrük idaresince" ibaresinin hükümden önce 30.12.2008 gün ve 27906 sayılı Resmi Gazetede yayımlanarak yürürlüğe giren Anayasa Mahkemesi'nin 18.09.2008 gün ve 2006/47 esas, 2008/144 karar sayılı kararı ile Anayasaya aykırı görülerek iptal edildiği de dikkate alınmak suretiyle kovuşturma aşamasında, ele geçen kaçak eşyaya ilişkin bağımsız bilirkişiye yaptırılan inceleme neticesinde belirlenen ve önceki kemt varakasından daha düşük olan Cif değer üzerinden Gümrük İdaresi'nce düzenlenen kemt varakasındaki gümrüklenmiş değer esasa alınmak suretiyle yeniden ön ödeme önerisi tebliğ edilip sonucuna göre karar verilmesi gerektiğinin gözetilmemesi,
+2-4926 sayılı Kaçakçılıkla Mücadele Kanunu'nun 4/a-2 maddesinde atılı eylemin müeyyidesi adli para cezasını, 5607 sayılı Kaçakçılıkla Mücadele Kanunu'nun 3/5 maddesinde ise hürriyeti bağlayıcı cezanın yanında adli para cezasını da içermekte olduğu; kısa süreli hürriyeti bağlayıcı cezanın 5237 sayılı TCK'nin 50.maddesi gereğince adli para cezasına veya diğer seçenek yaptırımlara çevrilmesi halinde verilen sonuç ceza itibariyle 5607 sayılı Yasa'nın sanık lehine olabileceği gözetilerek olaya suç tarihinde yürürlükte bulunan 4926 sayılı Kaçakçılıkla Mücadele Kanunu ile suç tarihinden sonra 31.03.2007 tarihinde yürürlüğe giren 5607 sayılı Kaçakçılıkla Mücadele Kanunu'nun ilgili bütün hükümleri uygulanarak elde edilecek sonuçların birbiriyle karşılaştırılması ve karar yerinde tartışılması suretiyle lehe olan yasanın belirlenmesi ve sonucuna göre hüküm kurulması gerekirken denetime olanak verecek şekilde bu husus tartışılmadan yazılı şekilde hüküm tesisi,
+Yasaya aykırı, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün 5320 sayılı Yasa'nın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 07/12/2015 tarihinde oybirliğiyle karar verildi.
