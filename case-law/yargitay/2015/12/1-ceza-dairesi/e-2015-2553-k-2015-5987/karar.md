@@ -1,0 +1,15 @@
+1. Ceza Dairesi 2015/2553 E. , 2015/5987 K.
+
+"İçtihat Metni"
+Tebliğname No : 1 - 2014/156493
+MAHKEMESİ : Elbistan Ağır Ceza Mahkemesi
+TARİHİ VE NO : 13/02/2014, 2013/152 (E) ve 2014/42 (K)
+SUÇ : Kasten öldürmeye teşebbüs ve bu suça azmettirme
+
+TÜRK MİLLETİ ADINA
+
+1)Gerekçeli karar başlığında suç tarihinin 21.03.2013 yerine 22.03.2013 olarak yazılması mahallinde düzeltilmesi mümkün yazım hatası olarak kabul edilmiştir.
+2)A)Sanık Bayram müdafii ile katılan Gazi vekilinin yasal süresindeki temyiz istemlerinden sonra, sanık Bayram'ın cezaevinden göndermiş olduğu 14.02.2014 ve 03.03.2014 tarihli dilekçeleri ile hükmün onaylanmasını istediği ve inceleme isteğinden de feragat ettiğini belirtmesi, katılan Gazi vekilinin ise 20.03.2014 tarihli dilekçesi ile sanık Bayram yönünden verilen kararın usul ve yasaya uygun olduğunu, kararın onanmasını talep ettiği anlaşılmakla; dairemizce de benimsenen Ceza Genel Kurulu’nun 05.02.2008 gün ve 2008/1-9-15 sayılı kararı uyarınca, cezanın onanması isteği, temyiz isteminden vazgeçme niteliği taşıdığından, sanık Bayram müdafii ile katılan Gazi vekilinin "sanık Bayram hakkında mağdur Gazi'ye yönelik kasten öldürmeye teşebbüs" suçundan kurulan mahkumiyet hükmüne yönelik temyiz istemlerinin;
+B)Sanık Ekrem hakkında mağdur Gazi'ye yönelik azmettiren sıfatıyla kasten öldürmeye teşebbüs suçundan kurulan beraat hükmünün gerekçesine yönelmeyen müdafiinin temyiz isteminin;
+CMUK’un 317. maddesi uyarınca reddine karar verilmiş, katılan Gazi vekilinin temyizi üzerine inceleme, sanık Ekrem hakkında mağdur Gazi'ye yönelik azmettiren sıfatıyla kasten öldürmeye teşebbüs suçundan kurulan beraat hükmü ile sınırlı olarak yapılmıştır.
+3)Oluşa, dosya içeriğine ve olay yerinde bulunan tanıklar M.. Ö.., M.. G.. ve A.. Y..'ın anlatımlarına göre; sanık Ekrem ile mağdur Gazi arasında yaşanan ilk tartışmada tarafların birbirlerine yönelik herhangi bir hakaret veya darp eylemlerinin olmaması, on dakika sonra yine sanık Ekrem ile mağdur Gazi arasında yaşanan ve sözlü münakaşanın ötesine geçmeyen tartışma sırasında sanık Ekrem'in arkadaşı olan diğer sanık Bayram'ın ani gelişen kastla üzerinde bulunan kemerini çıkararak mağdur Gazi'ye vurması ve sonrasında mağdur Gazi'nin bıçak çekmesi üzerine de az ileride bulunan çalışır vaziyetteki otomobile binerek mağdur Gazi'nin üzerine sürmesi ve çarpmak suretiyle onu yaralaması şeklinde gerçekleşen olayda; sanık Bayram tarafından mağdur Gazi'ye yönelen kemer ile vurma ve araç ile çarpma eylemlerine sanık Ekrem'in katıldığına ilişkin her türlü şüpheden uzak kesin ve yeterli delil bulunmadığının anlaşılması karşısında, sanık Ekrem hakkında mağdur Gazi'ye yönelik azmettiren sıfatıyla kasten öldürmeye teşebbüs suçundan 5271 sayılı CMK'nun 223/2-e maddesi uyarınca, elde edilen delillerin mahkumiyete yeter nitelik ve derecede bulunmadığı gerekçeleri gösterilerek mahkemece kabul ve takdir kılınmış olduğundan, katılan vekilinin sanık hakkında hükmolunan beraat kararının hatalı olduğuna yönelen ve yerinde görülmeyen sair temyiz itirazlarının reddiyle, hükmün tebliğnamedeki düşünceye aykırı olarak ONANMASINA, 07/12/2015 gününde oybirliği ile karar verildi.
