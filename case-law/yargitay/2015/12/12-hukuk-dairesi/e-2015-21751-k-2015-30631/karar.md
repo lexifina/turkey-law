@@ -1,0 +1,11 @@
+12. Hukuk Dairesi 2015/21751 E. , 2015/30631 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki borçlu tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ...tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+Alacaklı tarafından yapılan kambiyo senetlerine mahsus haciz yoluyla takipte dayanılan çek fotokopisi üzerinde “çek aslı bankamızda teminatta olduğu için aslı verilememiştir” şerhinin ve muhatap bankanın tasdikinin bulunduğu görülmüştür.
+Alacaklının kambiyo senetlerine mahsus haciz yoluyla takip yapabilmesi için takipte çek aslına dayanması ve takip talebi ekinde çek aslını icra müdürlüğüne sunması zorunlu olup, bu kuralın yasal istisnası Çek Kanununun 3/6. maddesidir. Anılan madde uyarınca, çekin muhatap bankaya ibraz edilerek bankanın çek yaprağı için ödemekle yükümlü olduğu miktarın tahsili halinde, bankaca, çeke, anılan şerh düşülmek suretiyle aslı uhdesinde tutularak onaylı bir fotokopisi çek hamiline verilir ve hamil, bu şekilde muhatap bankaca tasdik edilmiş çek fotokopisine dayalı olarak kambiyo senetlerine mahsus haciz yoluyla icra takibi yapabilir.
+Öte yandan, bir dava veya ceza soruşturması nedeniyle çek aslının muhafaza altına alınmış olması halinde de, çekin bulunduğu mahkemenin veya Cumhuriyet Savcılığının dosya numarası belirtilmek suretiyle çek aslı icra müdürlüğüne sunulmaksızın takip başlatılabilir.
+Somut olayda, takip dayanağı çek fotokopisi üzerinde bulunan şerh, Çek Kanununun 3/6. maddesi uyarınca düşülmüş bir şerh olmadığından, anılan fotokopiye dayalı olarak kambiyo senetlerine mahsus haciz yoluyla takip yapılamaz.
+O halde, mahkemece şikayetin kabulü ile takibin iptaline karar verilmesi gerekirken, yazılı gerekçe ile istemin reddi yönünde hüküm tesisi isabetsizdir.
+SONUÇ : Borçlunun temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 07.12.2015 gününde oybirliğiyle karar verildi.
