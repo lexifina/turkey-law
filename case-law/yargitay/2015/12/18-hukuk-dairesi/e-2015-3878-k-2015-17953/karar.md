@@ -1,0 +1,19 @@
+18. Hukuk Dairesi 2015/3878 E. , 2015/17953 K.
+
+"İçtihat Metni" T.C.
+YARGITAY
+18. Hukuk Dairesi
+
+Y A R G I T A Y İ L A M I
+
+MAHKEMESİ : Kovancılar Asliye Hukuk Mahkemesi
+TARİHİ : 06/06/2014
+NUMARASI : 2013/325-2014/457
+
+Dava dilekçesinde, Kamulaştırma Yasasının 4650 Sayılı Yasayla değişik hükümleri uyarınca, sayılı taşınmazın kamulaştırma bedelinin tespiti ve idare adına tescili istenilmiştir. Mahkemece davanın kabulüne karar verilmiş, hüküm davacı vekili tarafından temyiz edilmiştir.
+
+Y A R G I T A Y K A R A R I
+
+Temyiz dilekçesinde temyiz eden olarak verilmiş vekaletnamenin dosya içerisine konulmasından sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 07.12.2015 gününde oybirliğiyle karar verildi.
+
+Karşılaştırıldı NE.
