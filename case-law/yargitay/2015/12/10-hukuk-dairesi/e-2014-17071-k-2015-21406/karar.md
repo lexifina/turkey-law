@@ -1,0 +1,4 @@
+10. Hukuk Dairesi 2014/17071 E. , 2015/21406 K.
+
+"İçtihat Metni".... Başkanlığı adına Av. ... ile 1-.... LPG .... Tevzii Tic. ve San. A.Ş adına Av. ... Bayın, 2-.... Kaluman aralarındaki dava hakkında .... İş Mahkemesinden verilen 04.03.2014 günlü ve 2012/523-2014/109 sayılı hükmün, temyizen incelenmesi, davalılardan .... LPG Dolum Tevzii Tic. ve San. A.Ş avukatı tarafından istenilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Davalı .... LPG Dolum Tevzii Tic. ve San. A.Ş vekilinin temyiz dilekçesinde duruşma istemiş olup, gider avansı alındığı halde duruşma için gerekli posta pulları dosya içerisinden çıkmamıştır. Yatırılan gider avansı kullanılarak duruşma yapılması için gerekli posta pullarının temin edildikten sonra eklenerek gönderilmesi için dosyanın mahalline GERİ ÇEVRİLMESİNE, 07.12.2015 gününde oybirliğiyle karar verildi.
