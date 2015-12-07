@@ -1,0 +1,17 @@
+4. Hukuk Dairesi 2015/14290 E. , 2015/14283 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ : Küçükçekmece 3. Asliye Hukuk Mahkemesi
+TARİHİ : 20/11/2014
+NUMARASI : 2014/120-2014/691
+
+Davacı N.. I.. vekili Avukat F.. Ç.. tarafından, davalı E.. E.. aleyhine 05/03/2014 gününde verilen dilekçe ile manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; husumet nedeniyle davanın usulden reddine dair verilen 20/11/2014 günlü kararın Yargıtay’ca incelenmesi davacı vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dava, haksız eylem nedenine dayalı manevi tazminat istemine ilişkindir. Mahkemece, husumet yokluğu nedeniyle davanın usulden reddine karar verilmiş; hüküm, davacı tarafından temyiz edilmiştir.
+Davacı, K..M.. hemşire olarak çalıştığını, aynı yerde çalışan davalı doktorun kendisine E..2011 ve 07/06/2012 tarihlerinde hakaretler ettiğini belirterek manevi tazminat istemiştir.
+Mahkemece; Anayasanın 129/5. maddesi ve 657 Sayılı Devlet Memurları Kanunu gereği, kamu görevlilerinin yetkilerini kullanırken işledikleri kusurlardan doğan zarar nedeniyle ilgili idare aleyhine dava açılması gerektiği gerekçesi ile davanın husumet yokluğu nedeniyle usulden reddine karar verilmiştir.
+Anayasa’nın 129/5. maddesi ile 657 sayılı Devlet Memurları Yasası’nın 13/1. maddesi gereğince memurlar ve diğer kamu görevlilerinin yetkilerini kullanırken kusurlu eylemleri nedeniyle oluşan zararlardan doğan tazminat davaları, kendilerine rücu edilmek kaydıyla ve yasada gösterilen biçim ve koşullara uygun olarak idare aleyhine açılabilir. Ne var ki, bu kural mutlak olmayıp İdare aleyhine böyle bir davanın açılabilmesi, hizmet kusurundan kaynaklanmış, idari işlem ve eylem niteliğini yitirmemiş davranışlar ile sınırlıdır. Kamu görevlisinin, özellikle haksız eylemlerde, Anayasa ve özel yasalardaki bu güvenceden yararlanma olanağı bulunmamaktadır.
+Somut olayda, davalının davacıya hakaret ettiği ileri sürülmüş olup dava dilekçesinde belirtilen maddi olgulardan, davacının, açıkça davalının kişisel kusur ve eylemine dayandığı anlaşılmaktadır. Kamu görevlisinin bu eylemi açıkça kişisel kusurunu oluşturur ve hiçbir biçimde görev ile ilişkilendirilemez. Bu iddiaya dayanan davaların, Anayasa'nın 129/5 maddesi kapsamında değerlendirilmesi de mümkün değildir. Açıklanan nedenlerle, davacının hakaret iddiasına dayanarak açtığı davada, davalıya husumet yöneltebileceği benimsenmelidir. Hukuk Genel Kurulu’nun 15/11/2000 gün ve E:2001/4-1650; 2000/1690, 26/09/2001 gün ve E.2001/4-595 K:2001/643, 29/03/2006 gün ve E.2006/4-86 K:2006/111; 17/10/2007 gün ve E:2007/4-640 K.2007/725; 31/10/2007 gün ve E:2007/4-800 K:2007/797; 20/02/2008 gün ve 2008/4-156 K:2008/140 sayılı ilamlarında da aynı ilke benimsenmiştir.
+
+Yerel mahkemece açıklanan hususlar gözetilerek, davanın esası ile ilgili deliller toplanıp değerlendirilerek sonucuna göre bir karar verilmesi gerekirken, yanılgılı gerekçe ile husumet yokluğu nedeniyle davanın usulden reddine karar verilmesi usul ve yasaya uygun düşmediğinden kararın bozulması gerekmiştir.
+SONUÇ: Temyiz edilen kararın yukarıda açıklanan nedenlerle davacı yararına BOZULMASINA; bozma nedenine göre davacının diğer temyiz itirazlarının şimdilik incelenmesine yer olmadığına ve peşin alınan harcın istek halinde geri verilmesine 07/12/2015 gününde oybirliğiyle karar verildi.
