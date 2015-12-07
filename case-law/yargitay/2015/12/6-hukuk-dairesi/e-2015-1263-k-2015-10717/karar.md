@@ -1,0 +1,15 @@
+6. Hukuk Dairesi 2015/1263 E. , 2015/10717 K.
+
+"İçtihat Metni"
+MAHKEMESİ : İstanbul 9. Sulh Hukuk Mahkemesi
+TARİHİ : 11/12/2014
+NUMARASI : 2014/261-2014/784
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı itirazın iptali davasına dair karar, davalılar tarafından süresi içinde temyiz edilmiş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Dava kira bedelinin tahsili için icra takibine yapılan itirazın iptali istemine ilişkindir:mahkemece davanın kısmen kabulüne karar verilmiş, hüküm davalılar vekilince temyiz edilmiştir.
+1-Davalı Kefil D.. C.. vekilinin temyiz istemine gelince;
+Takibe dayanak yapılan ve hükme esas alınan 01.08.2012 başlangıç tarihli ve bir yıl süreli kira sözleşmesinde taraflar arasında bir uyuşmazlık bulunmamaktadır. Sözleşmenin 20 maddesinde: ”iş bu kontrat Ağustos 2011 kirası ve 9.000 TL depozito ödendiğinde geçerli olacaktır. Ayrıca müşterek ve müteselsil kefil başlıklı maddede ise ”Ben kefil D.. C.. kefaletim iş bu kira akdinin daha sonraki yıllarda da kendiliğinden uzaması halinde de kefaletimin devam etmesi kaydıyla kiracının kira ve işletme giderlerinden çıkabilecek borcunun 45.000 TL'ye kadar borcuna müşterek ve müteselsil kefil sıfatıyla altı yıl süre ile sorumluyum“ diye matbu olarak yazılıp kefil D.. C.. tarafından imzalandığı anlaşılmaktadır. Kiralananın tahliye edilip anahtarları 10.3.2014 tarihinde kiraya verene teslim edilmiştir. Taraflar arasındaki sözleşme 6098 Sayılı TBK yürürlülük tarihi olan 01.07.2012 tarihinden sonra imzalanmıştır. 6098 Sayılı TBK kefalet sözleşmesinde kefalet şartını düzenleyen 583.maddesinde.”kefalet sözleşmesi yazılı şekilde yapılmadıkça ve kefilin sorumlu olacağı azami miktar ile kefalet tarihi belirtilmedikçe geçerli olmaz. Kefilin sorumlu olduğu azami miktarı, kefalet tarihini,ve müteselsil kefil olması durumunda ,bu sıfatla veya bu anlama gelen herhangi bir ifadeyle yükümlülük altına girdiğini kefalet sözleşmesinde kendi el yazısıyla belirtmesi şarttır.”hükmünü içermektedir.Takibe konu kira sözleşmesinde TBK'nun 583.maddesinde belirtilen şekil şartına uyulmadığından kefalet sözleşmesi geçersizdir. Öte yandan istenilen ve takibe konu kira bedeli tahliyeden sonraki makul süre tazminatına ilişkin olup kefil tazminattanda sorumlu tutulamayacağından kefil hakkında açılan davanın reddine karar verilmesi gerekirken sorumlu tutulması doğru değildir.
+2-Davalı kiracı şirket vekilinin temyiz istemine gelince:
+Kira sözleşmesinin 20.maddesinde yazılı 9.000 TL güvence parasının .. bankasının 07.08.2012 tarihli makbuzla ödendiği anlaşılmaktadır.Kiracı davalı bu bedelin mahsubunu talep ettiğine göre güvence parası üzerinde durularak mahsubu gerekip gerekmediğine göre bir karar verilmesi gerekirken bu konuda olumlu yada olumsuz bir karar verilmemesi de doğru değildir.
+Hüküm bu nedenle bozulmalıdır.
+SONUÇ:Hükmün yukarda 1 ve 2. bentlerde açıklanan nedenlerle BOZULMASINA, istek halinde peşin alınan temyiz harcının temyiz edenlere iadesine, 07.12.2015 tarihinde oybirliğiyle karar verildi.
