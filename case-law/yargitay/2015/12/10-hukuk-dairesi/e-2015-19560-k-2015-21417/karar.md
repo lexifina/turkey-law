@@ -1,0 +1,4 @@
+10. Hukuk Dairesi 2015/19560 E. , 2015/21417 K.
+
+"İçtihat Metni"... adına Av. ... ile 1-Sosyal Güvenlik Kurumu Başkanlığı adına Av. ..., 2-.... Turz. İnş. ve Dış Tic. Ltd. Şti. adına Av. ... arasındaki dava hakkında, .... 2. İş Mahkemesi tarafından verilen 09.06.2015 gün ve 2013/331 Esas, 2015/184 Karar sayılı hükmün temyizen incelenmesi, davalılar vekilleri tarafından istenilmesi üzerine, dosya incelendi gereği konuşulup düşünüldü.
+Dosya kapsamında bulunan, davalı işveren tarafından ibraz edilen dönem bordroları ve aylık ücret bordrolarında kuruma intikal ettiğine dair kaşe olmasına göre, söz konusu belgelerin kurum kayıtlarına geçip geçmediği, geçmemiş ise neden kayıtlara geçmediğinin, ilgili belgelerde eklenerek davalı Kurumdan sorulup, cevabın eklendikten sonra gönderilmek üzere, dosyanın mahalline GERİ ÇEVRİLMESİNE, 07.12.2015 gününde oybirliğiyle karar verildi.
