@@ -1,0 +1,10 @@
+11. Hukuk Dairesi 2015/5652 E. , 2015/13077 K.
+
+"İçtihat Metni"MAHKEMESİ : ... ASLİYE HUKUK MAHKEMESİ
+TARİHİ : 29/04/2014
+NUMARASI : 2012/222-2014/175
+
+Taraflar arasındaki davadan dolayı.... Asliye Hukuk Mahkemesi’nce verilen 29/04/2014 gün ve 2012/222-2014/175 sayılı hükmün Yargıtayca incelenmesi davalı vekili tarafından istenilmekle dosyadaki kağıtlar elektronik ortamda okundu gereği konuşulup düşünüldü:
+Ulusal Yargı Ağı Bilişim Sistemi (UYAP) kullanılarak Yargıtay'a elektronik ortamda gönderilen dosyaların elektronik ortamda incelenebilmesi için dosyadaki tüm evrakların “taranma” suretiyle okunaklı biçimde elektronik ortama aktarılmış olması zorunludur. (HMK.md.445) Hiç kaydedilmemiş veya sisteme kaydedildiği halde taranmamış, eksik ya da hatalı taranmış veya usulüne uygun tarandığı halde doğru isimlendirilmemiş evrak barındıran dosyaların elektronik ortamda incelenebilmesi mümkün değildir. Açıklanan sebeple, fiziki imkansızlık sebebiyle taranmayan belge var ise, dosyanın elektronik ortamda değil, fiziki olarak gönderilmesi (duruşmalı dosyaların her halükarda elektronik değil, fiziki olarak gönderilmesi) gerekmektedir.
+Temyize konu, Dairemize elektronik ortamda gönderilen ve sisteme kaydedilen dosyanın yapılan ön incelemesinde, yukarıdaki esaslara uyulmadığı, bir kısım evrakların dosyada görülmediği (mahkemece celbedilip incelenen İş Mahkemesi dosyalarına ait gerekçeli kararlar, incelenmek üzere gönderilmesi mahkemesinden istenen Balıkesir 2. Asliye Hukuk Mahkemesinin 2008/304 Esas sayılı dosyası gibi), doğru isimlendirilmediği gibi, var olan bir kısım evrakların da okunaklı olmadığı anlaşılmıştır. Bu halde, dosyanın elektronik ortamda incelenebilmesi mümkün değildir. Mahkemesince dosyanın yeniden kontrol edilerek eksiklerin gösterilen şekilde tamamlanması, fiziki imkansızlık sebebiyle bunun mümkün olmaması halinde ise, hem elektronik ortamda hem de fiziki olarak gönderilmesi amacıyla dosyanın mahalli mahkemesine iadesine karar vermek gerekmiştir.
+SONUÇ: Yukarıdaki nedenlerden dolayı dosyanın yerel mahkemesine GERİ ÇEVRİLMESİNE, 06/12/2015 tarihinde oybirliğiyle karar verildi.
