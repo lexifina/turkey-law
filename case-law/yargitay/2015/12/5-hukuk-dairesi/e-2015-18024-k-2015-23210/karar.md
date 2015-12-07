@@ -1,0 +1,17 @@
+5. Hukuk Dairesi 2015/18024 E. , 2015/23210 K.
+
+"İçtihat Metni"
+MAHKEMESİ : Oltu Asliye Hukuk Mahkemesi
+TARİHİ : 02/10/2014
+NUMARASI : 2014/998-2014/1448
+
+Taraflar arasındaki 4650 sayılı Yasa ile değişik 2942 sayılı Kamulaştırma Kanunun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davacı idare adına tescili davasının kabulüne dair verilen yukarıda tarih ve numaraları yazılı hükmün duruşmalı olarak Yargıtayca incelenmesi taraf vekillerince verilen dilekçeler ile istenilmiş olmakla, duruşma için belirlenen 26.05.2015 günü temyiz eden taraf vekillerinin yüzlerine karşı duruşmaya başlanarak, tarafların sözlü açıklamaları dinlenip verilen geri çevirme kararı üzerine gelen dosyadaki kağıtlar okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü.
+
+- K A R A R -
+
+Dava, 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davacı idare adına tescili istemine ilişkindir.
+Bilirkişi incelemesi yaptırılmıştır. Kısmen kapama karışık meyve bahçesi, kısmen de arazi niteliğindeki taşınmaza gelir metodu esas alınarak değer biçilmesi yöntem itibariyle doğrudur. Ancak;
+Kamulaştırma Kanununun 15/son maddesi uyarınca değerlendirme tarihinin, idarece belgelerin mahkemeye verildiği gün, yani dava tarihi olan 2014 yılı esas alınmak suretiyle değer biçilmesi gerekir.
+Bu nedenle, münavebe ürünlerinin dekara verim miktarları ve 2014 yılı hasat dönemindeki toptan kilogram satış fiyatları ile üretim giderlerinin resmi kuruluşlardan getirtilip bilirkişi kurulundan bu yönde ek rapor alınması gerektiği düşünülmeden eksik inceleme ile 2013 yılı verilerine göre değerlendirme yapan rapora göre hüküm kurulması,
+Doğru görülmemiştir.
+Taraf vekillerinin temyiz itirazları yerinde olduğundan hükmün açıklanan nedenlerle H.U.M.K.nun 428. maddesi gereğince BOZULMASINA, peşin alınan temyiz harçlarının istenildiğinde iadesine, Avukatlık Asgari Ücret Tarifesi gereğince 1.100,00-TL vekalet ücretinin davalıdan alınarak davacıya, 1.100,00-TL vekalet ücretinin de davacıdan alınarak davalıya verilmesine, 07/12/2015 gününde oybirliğiyle karar verildi.
