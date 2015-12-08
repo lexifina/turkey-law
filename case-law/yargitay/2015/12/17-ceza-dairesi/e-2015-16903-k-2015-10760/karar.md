@@ -1,0 +1,20 @@
+17. Ceza Dairesi 2015/16903 E. , 2015/10760 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Hırsızlık, görevi yaptırmamak için direnme
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle incelenerek, gereği görüşülüp düşünüldü:
+I-Sanık ... hakkında görevi yaptırmamak için direnme suçundan kurulan hükmün temyiz incelemesinde;
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre; atılı suçun sanık tarafından işlendiğini kabulde ve nitelendirmede usul ve yasaya aykırılık bulunmadığı anlaşılmış, diğer temyiz nedenleri yerinde görülmemiştir.
+Ancak;
+T.C. Anayasa Mahkemesi'nin, TCK'nın 53. maddesine ilişkin olan, 2014/140 Esas ve 2015/85 Karar sayılı iptal kararının, 24.11.2015 gün ve 29542 sayılı Resmi Gazete'de yayımlanmış olması nedeniyle iptal kararı doğrultusunda TCK'nın 53. maddesindeki hak yoksunluklarının yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık ... müdafiinin temyiz nedenleri bu itibarla yerinde görülmüş olduğundan, hükmün açıklanan nedenle tebliğnameye aykırı olarak BOZULMASINA, bozma nedeni yeniden yargılama yapılmasını gerektirmediğinden, 5320 sayılı Yasa'nın 8/1. maddesi aracılığıyla 1412 sayılı CMUK'nun 322. maddesinin verdiği yetkiye dayanılarak, T.C. Anayasa Mahkemesi'nin, TCK'nın 53. maddesine ilişkin olan, 2014/140 Esas ve 2015/85 Karar sayılı iptal kararının 24.11.2015 gün ve 29542 sayılı Resmi Gazete'de yayımlanmış olmasından kaynaklanan zorunluluk nedeniyle; "TCK'nın 53. maddesinin uygulanmasına ilişkin olan tüm kısımların" hüküm fıkrasından çıkartılması ile yerine "TCK'nın 53. maddesinin Anayasa Mahkemesi'nin 2014/140 Esas ve 2015/85 Karar sayılı iptal kararı da gözetilmek suretiyle uygulanmasına" ibarelerinin eklenmesi suretiyle, diğer yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA,
+II-Sanıklar ... ve ... hakkında hırsızlık suçundan kurulan hükmün temyiz incelemesine gelince;
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre; atılı suçun sanıklar tarafından işlendiğini kabulde usul ve yasaya aykırılık bulunmadığı anlaşılmış, diğer temyiz nedenleri yerinde görülmemiştir.
+Ancak;
+1-Dosya kapsamından, olay günü gündüz bir vakitte, sanıkların, katılan ...ne ait kampüs alanına hırsızlık amacıyla gelerek, kampüs alanı içinde bulunan, suç tarihinde faaliyette olmayan, alınan beyanlardan eğitim ve öğretim faaliyetinin icra edilmediği anlaşılan ve bekçisinin bulunması nedeniyle güvenlik önlemleri alınmış bina niteliğindeki yerin çatısından bakır levhaları söktükleri sırada özel güvenlik görevlisi ...'ın polisi araması üzerine olay yerinde yakalanmaları şeklinde gerçekleşen eylemlerinin, TCK'nın 142/1-b maddesinde yazılı bulunan suça uyduğu gözetilmeden sanıklar hakkında aynı yasanın 141/1. maddesi uygulanmak suretiyle eksik cezaya hükmedilmesi,
+2-Sanık ...'in adli sicil kaydında yer alan ... Sulh Ceza Mahkemesi'nin 23.3.2004 tarih 2002/1558 Esas 2004/427 Karar sayılı ilamı ile 765 sayılı TCK'nın 491/1, 647. sayılı Yasa'nın 4 ve 6. maddeleri uyarınca hükmedilen erteli 872.280.000 TL (872 YTL) para cezasına ilişkin mahkumiyet hükmünün TCK'nın 58. maddesi uyarınca tekerrüre esas bulunduğunun gözetilmemesi,
+3-T.C. Anayasa Mahkemesi'nin, TCK'nın 53. maddesine ilişkin olan, 2014/140 Esas ve 2015/85 Karar sayılı iptal kararının, 24.11.2015 gün ve 29542 sayılı Resmi Gazete'de yayımlanmış olması nedeniyle iptal kararı doğrultusunda TCK'nın 53. maddesindeki hak yoksunluklarının yeniden değerlendirilmesinde zorunluluk bulunması,
+4-Sanık ...'ın tutuklulukta geçirdiği sürelerin TCK'nın 63. maddesi uyarınca ceza mahkumiyetinden mahsubuna karar verilmemesi,
+Bozmayı gerektirmiş, sanık ... müdafii ile katılan ... vekilinin temyiz nedenleri bu itibarla yerinde görülmüş olduğundan, hükmün açıklanan nedenlerle tebliğnameye aykırı olarak BOZULMASINA, 08.12.2015 gününde oy birliğiyle karar verildi.
