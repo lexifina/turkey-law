@@ -1,0 +1,15 @@
+10. Hukuk Dairesi 2015/20743 E. , 2015/21632 K.
+
+"İçtihat Metni"Mahkemesi :İş Mahkemesi
+
+Dava, iş kazası sonucu sürekli işgöremezlik durumuna giren sigortalıya bağlanan gelir ile diğer ödemelerin 506 sayılı Kanunun 26. ve 87. maddelerince tazmini istemine ilişkindir.
+Mahkemece, ilamında belirtildiği şekilde, davanın kabulüne karar verilmiştir.
+Hükmü, davacı Kurum ve davalılardan .... Endüstriyel San.Tic.A.Ş. ile ... avukatlarının temyiz etmeleri üzerine, temyiz isteklerinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kâğıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+1-) Dosyadaki yazılara, toplanan delillere ve hükmün dayandığı gerektirici sebeplere göre, davacı Kurum ve davalılardan .... Endüstriyel San.Tic.A.Ş. avukatının tüm; davalılardan ... avukatlarının sair temyiz itirazlarının reddine;
+2-) Zamanaşımı defi davanın esası hakkında her türlü muameleye manidir. Bu sorun halledilmeden davanın esası incelenemez (11.1.1940 tarihli 15/70 sayılı İçt. Bir. Kararı).
+Borcu ortadan kaldırmamakla birlikte, yerine getirmekten kaçınma yetkisi veren zamanaşımı defi, ancak, bunu ileri süren taraf yönünden sonuç doğurmakta, bir başka anlatımla, mahkemece kendiliğinden gözetilemeyen zamanaşımı defi, yasal süresinde ileri sürüldüğü takdirde değerlendirmeye alınabilmektedir.
+506 sayılı Kanun’un 26. maddesinde üçüncü kişiler aleyhine açılan rücu davalarının tabi olduğu zamanaşımı süresine ilişkin açık hüküm bulunmamaktadır. Üçüncü kişi ile sigortalı arasında akdi bir ilişki de söz konusu değildir. Ancak anılan maddenin ikinci fıkrasında Borçlar Kanunu’na yollamada bulunulmuştur. Hal böyle olunca; üçüncü kişiler aleyhine açılan davalar Borçlar Kanunu’nun 60. maddesinde gösterilen bir ve on yıllık zamanaşımı süresine tabidir.
+Zamanaşımı başlangıcı ise; “zarar ve faile ıttıla” tarihidir. Bilindiği üzere zarar ve faile ıttılanın birlikte gerçekleşmesi gerekmekte olup, sadece birinin gerçekleşmesi bir yıllık zamanaşımı süresinin başlaması için yeterli değildir. Zarara ve faile ıttıla, Kurumun yetkili organının ıttılaı olduğundan, zararın ıttıla tarihi gelirler yönünden onay, masraf ve ödemeler yönünden sarf ve ödeme tarihidir. Faile ıttılanın ise özel bir duyarlılıkla araştırılıp incelenmesi gerekmektedir. Uygulamada, devam eden ceza davasında verilen mahkûmiyet kararının kesinleşmesi, Kurum sigorta müfettişi veya Çalışma Bakanlığı iş müfettişi raporunun Kurumun yetkili makamlarına intikal tarihi ya da ilk rücu davasının açılma tarihi faile ıttıla tarihi olarak kabul edilmektedir.
+Bu çerçevede, davalı ... avukatının yasal süresi içerisinde yaptığı anlaşılan zamanaşımı defi irdelenmeksizin, yanılgılı değerlendirme sonucu yazılı şekilde karar verilmiş olması usul ve yasaya aykırı olup, bozma nedenleridir.
+O hâlde, davalılardan ... avukatının bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+S O N U Ç : Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA, temyiz harcının istek halinde davalı ...'a iadesine, 08.12.2015 gününde oybirliğiyle karar verildi.
