@@ -1,0 +1,31 @@
+21. Hukuk Dairesi 2015/1339 E. , 2015/22007 K.
+
+"İçtihat Metni"
+
+İNCELENEN KARARIN
+MAHKEMESİ : Eskişehir 2. İş Mahkemesi
+TARİHİ : 24/11/2014
+NUMARASI : 2014/659-2014/737
+
+Davacı, yetim aylığının kesilmesine ilişkin Kurum işleminin iptali ile borçlu olmadığının tespitine, kesilen aylıkların ödenmesi gerektiğinin tespitine karar verilmesini istemiştir.
+Mahkeme ilamında belirtildiği şekilde, isteğin kısmen kabulüne karar vermiştir.
+Hükmün, davalı vekili tarafından temyiz edilmesi üzerine temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tesbit edildi.
+
+K A R A R
+
+Dava, davacının eşinden dolayı aylık alırken babasından dolayı da aylık aldığı gerekçesiyle davalı Kurumca yersiz ödeme yapıldığından bahisle borç çıkarılması nedeniyle davalı kuruma borçlu olmadığının tespiti ile kesilen ölüm aylığının ödenmesi gerektiğinin tespiti istemine ilişkindir.
+Mahkemece, davacının isteminin kısmen kabulü ile, davacının babasından almakta olduğu aylığın kesilmesi nedeni ile davacıya ödenen aylıkların yersiz ödeme nedeni ile tahsiline ilişkin kurum işleminin iptaline, davacının babası aylık almaya hak kazandığının tespitine yönelik talebinin reddine karar verilmiştir.
+Dosyadaki kayıt ve belgelerden, davacının eşinin 20.10.2003 tarihinde, babasının ise 02.02.1998 tarihinde öldüğü, eşinin emekli sandığı, babasının ise tarım bağ-kur sigortalısı olduğu, davacının 18/09/2008 tarihinde babasından maaş almak için başvurduğu ve 01/10/2008 tarihi itibariyle babasından maaş bağlandığı, ancak davalı kurumca davacının eşinden aldığı 4/c ölüm aylığı brüt asgari ücretten fazla olduğundan kurumun hatalı işleminden dolayı ölüm aylığı bağlandığından bahisle yersiz ödenen 19250,01 TL' nin faizsiz olarak davacıdan istendiği anlaşılmaktadır.
+01.10.2008 tarihi itibariyle yürürlükten kalkan 506 sayılı Yasanın 121/2. maddesinde yanlış ve yersiz ödendiği anlaşılan her türlü gelir, aylık ve sigorta yardımlarının 84. maddenin son fıkrası saklı kalmak kaydıyla ilgililerin sonraki her çeşit istihkaklarından kesilmek suretiyle geri alınacağı, Kurumun genel hükümlere göre takip hakkının saklı olduğu bildirilmiştir.
+01.10.2008 tarihinde yürürlüğe giren 5510 sayılı Yasa’nın 96. maddesinde; “Kurum'ca işverenlere, sigortalılara, isteğe bağlı sigortalılara gelir veya aylık almakta olanlara ve bunların hak sahiplerine, genel sağlık sigortalılarına ve bunların bakmakla yükümlü olduğu kişilere, fazla veya yersiz olarak yapıldığı tespit edilen bu kanun kapsamındaki her türlü ödemelerin;a) Kasıtlı veya kusurlu davranışlarından doğmuşsa, hatalı işlemin tespit tarihinden geriye doğru en fazla on yıllık sürede yapılan ödemeler, bu ödemelerin yapıldığı tarihlerden,b) Kurum'un hatalı işlemlerinden kaynaklanmışsa, hatalı
+.../..
+
+- işlemin tespit tarihinden geriye doğru en fazla beş yıllık sürede yapılan ödemeler toplamı, ilgiliye tebliğ edildiği tarihten itibaren üç ay içinde yapılacak ödemelerde faizsiz, üç aylık sürenin dolduğu tarihten sonra yapılacak ödemelerde ise bu süre sonundan itibaren hesaplanacak olan kanunî faizi ile birlikte, ilgililerin Kurum'dan alacağı varsa bu alacaklarından mahsup edileceği, alacakları yoksa genel hükümlere göre geri Alınacağı, alacakların yersiz ödemelere mahsubunun en eski borçtan başlanarak borç aslına yapılacağı, kanunî faizin kalan borca uygulanacağı bu hüküm ilgili hak sahiplerinin muvafakat etmeleri kaydıyla, aynı dosyadan diğer bir hak sahibine yapılan yersiz ödemelere mahsubunda da uygulanacağı, yersiz ödemenin gelir ve aylıklardan kesilmesinde, kesintinin başlayacağı ödeme dönemi başı itibarıyla kanunî faizi ile birlikte hesaplanan borç tutarı, gelir ve aylıktan % 25 oranında kesilmek suretiyle uygulanacağı, yersiz ödemelerin tespiti ile geri alınmasına ve bu maddenin uygulanmasına ilişkin usûl ve esasların, Kurum tarafından çıkarılacak yönetmelikle düzenleneceği” bildirilmiştir.
+Konuya ilişkin 5510 sayılı Yasa öncesi mevzuata bakıldığında, 506 sayılı Yasanın "Yersiz ve yanlış ödemelerin tahsili"ni düzenleyen 121. maddesinde yersiz ödeme halinde iade yükümünün kapsamını belirleyen bir düzenleme bulunmadığı gibi, anılan Yasa içeriğinde konuyu düzenleyen başka bir düzenlemenin de yer almadığı görülmektedir. 5510 sayılı Yasanın 96. maddesi ile 506 sayılı Yasada yer almayan yeni bir düzenleme getirilmiş, sebepsiz zenginleşmenin sigortalının kasıtlı kusurlu davranışından veya Kurumun hatalı işleminden kaynaklanmasına bağlı olarak istirdadı mümkün ödeme miktarları belirlenmiştir. Kapsam belirlendikten sonra, ilgilinin Kurumdan alacağı yoksa geri alma işleminin genel hükümlere göre yapılacağı öngörülmüştür. 5510 sayılı Yasanın geçici maddelerinde ise, yersiz ödemelerin tahsili konusunda önceki hükümlerin uygulanması gereğini öngören herhangi bir kural yer almamaktadır.
+Belirtilen nedenlerle; 5510 sayılı Yasanın 96. maddesi hükmünün, Kurumun yersiz ödemeden kaynaklanan alacakları konusunda süren uyuşmazlıklara uygulanması gerekmektedir.
+HGK.'nun 06.04.2011 günlü, 2010/21-726 E, 2011/68 K., 15.06.2011 günlü, 2011/21-362 E., 2011/409 K., 06.07.2011 günlü, 2011/21-402 E., 2011/472 K. Sayılı kararları da bu yöndedir.
+Somut olayda; gerek 506 sayılı gerekse 5510 sayılı Yasa’nın 96. maddesinde, Kurum'un kusurlu olduğu işlemler sonucu yapılan yersiz ödemelerin ve yersiz ödemeden faydalananın iyi niyetli olması hallerinde yapılan fuzuli ödemelerin geri alınamayacağına dair bir düzenleme bulunmaması karşısında, mahkemece sebepsiz zenginleşme hiç olmasa idi davacının bulunduğu durumdan daha kötü duruma düşeceği anlaşıldığından Borçlar Kanunun 63. maddesi gerekçe gösterilerek yazılı şekilde karar verilmesi isabetsiz olmuştur.
+Yapılacak iş; davaya konu istem ile ilgili sigortalı ve hak sahipleri yararına hükümler içeren 5510 sayılı Yasa’nın 96. maddesi doğrultusunda inceleme yapmak, davacının davalı Kuruma iade ile sorumlu olduğu yersiz ödeme ve faiz miktarını belirleyip çıkacak sonuca göre bir karar vermektir.
+Mahkemece açıklanan doğrultuda işlem yapılmaksızın yazılı şekilde hüküm kurulması usul ve yasaya aykırı olup bozma nedenidir.
+O halde, davalının bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ: Hükmün yukarıda açıklanan nedenlerle BOZULMASINA, 08.12.2015 gününde oybirliğiyle karar verildi.
