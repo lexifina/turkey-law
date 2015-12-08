@@ -1,0 +1,4 @@
+10. Hukuk Dairesi 2015/20687 E. , 2015/21683 K.
+
+"İçtihat Metni"Sosyal Güvenlik Kurumu Başkanlığı adına Av. ... ile ... aralarındaki dava hakkında ... Asliye Hukuk (İş) Mahkemesi'nden verilen 06.07.2015 günlü ve 2013/34 E. - 2015/169 K. sayılı hükmün, davalı avukatı tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Gıyabi hükmün, davalı ...'in kayıtlı adresi yerine, ... Köyü ... adresinde muhtara yapılmış tebligat geçersizdir. Gıyabi hükmün, anılan davalıya kayıtlı adresinde yötemince tebliğ edilerek, temyiz süresi geçtikten ve gerektiğinde Hukuk Usûlü Muhakemeleri Kanununun 432. maddesindeki prosedür işletildikten sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, temyiz itirazlarının bu noksanlıklar giderilip dosya geldikten sonra incelenmesine, 08.12.2015 gününde oybirliğiyle karar verildi.
