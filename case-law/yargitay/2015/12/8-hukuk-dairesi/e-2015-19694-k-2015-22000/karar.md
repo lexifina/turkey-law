@@ -1,0 +1,6 @@
+8. Hukuk Dairesi 2015/19694 E. , 2015/22000 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+DAVA TÜRÜ : Tapu İptali ve Tescil
+
+Mahkeme nitelendirilmesinden de anlaşılacağı üzere taraflar arasındaki uyuşmazlık, davacı ... tarafından kadastro öncesi nedene (1938 tarih 34 sıra numaralı tapu kaydı) dayanılarak açılan, kadastro çalışmalarında davalı adına 28.08.2003 tarih 4 sıra tapu kaydı uygulanarak tespit ve tescil edilen 102 ada 7 parsele ait tapu kaydının iptali ile dava konusu kısmın ... adına ifrazen ayrı parsel numarası ile tapuya tescili isteğine ilişkin bulunduğuna göre, Yargıtay Kanununun 14. maddesi uyarınca Yargıtay Birinci Başkanlık Kurulu'nun 19.01.2015 tarih 2015/8 sayılı Kararı ile hazırlanıp, 22.01.2015 tarihli ve 29244 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren Hukuk Daireleri'ne ilişkin iş bölümü uyarınca, hükme yöneltilen temyiz itirazlarının incelenmesi Yargıtay (16.) Hukuk Dairesinin görevine girmektedir. 11 Nisan 2015 tarihi itibariyle Resmi Gazetede yayımlanarak yürürlüğe giren 6644 Sayılı Kanunun 2. maddesi ile değişik 2797 Sayılı Kanunun 60. maddesinin 1. ve 3. fıkraları uyarınca dosyanın görevli Daireyi belirlemek üzere HUKUK İŞBÖLÜMÜ İNCELEME KURULUNA GÖNDERİLMESİNE, 08.12.2015 tarihinde oybirliğiyle karar verildi.
