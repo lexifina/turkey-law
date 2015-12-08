@@ -1,0 +1,11 @@
+12. Hukuk Dairesi 2015/19729 E. , 2015/30958 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki borçlu tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+Alacaklı tarafından ilama dayalı olarak ilamlı icra takibine başlandığı, borçluya örnek 4-5 nolu icra emrinin tebliği üzerine, borçlunun icra mahkemesine başvurusunda; alacaklının taraf ve takip ehliyeti olmadığını ileri sürerek takibin iptalini talep ettiği, mahkemece istemin reddine karar verildiği anlaşılmıştır.
+Hukuk davalarında olduğu gibi, icra takibinin taraflarının da taraf ve takip ehliyetine sahip olmaları gerekir. Dava ve takip ehliyeti, kişinin bizzat veya temsilcisi aracılığıyla, bir davada veya takipte, usul veya takip işlemlerini yapabilme ehliyetidir. Medeni hakları kullanma ehliyetine sahip olan bütün gerçek veya tüzel kişiler, dava ve takip ehliyetine de sahiptir. Taraf ve takip ehliyeti olmayanlar tarafından başlatılmış veya taraf ve takip ehliyeti olmayanlara karşı başlatılmış veya devam edilmiş icra takipleri ve takip işlemleri geçersizdir.
+Somut olayda, takip yapan alacaklının ehliyetsiz olduğu hususu, yerleşik Yargıtay İçtihatlarına göre kamu düzenine ilişkin olduğundan, İİK'nun 16/2. maddesi gereğince her zaman (süresiz) şikayet yolu ile ileri sürülebilir. İcra müdürü ve icra mahkemesi, bu işlemlerin geçersizliğini kendiliğinden (re'sen) gözetmelidir.
+O halde mahkemece, işin esasının incelenerek oluşacak sonuca göre karar verilmesi gerekirken, yazılı gerekçe ile istemin reddi yönünde hüküm tesisi isabetsizdir.
+Öte yandan HMK’nun 297. maddesinin (1). fıkrası gereği hükümde “gerekçeli kararın yazıldığı tarihin” yer alması zorunlu olup, kanunun bu emredici hükmüne aykırı davranılması da doğru bulunmamıştır.
+SONUÇ : Borçlunun temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 08.12.2015 gününde oybirliğiyle karar verildi.
