@@ -1,0 +1,10 @@
+21. Ceza Dairesi 2015/10364 E. , 2015/5961 K.
+
+"İçtihat Metni"Tebliğname No : 8 - 2014/257304
+MAHKEMESİ : Düzce 2. Asliye Ceza Mahkemesi
+TARİHİ : 06/05/2014
+NUMARASI : 2012/381 (E) ve 2014/188 (K)
+SUÇ : Mühür bozma
+
+Yargıtay Ceza Genel Kurulu'nun 20.10.2009 tarih, 2009/11-89 Esas ve 2009/243 Karar sayılı kararında belirtildiği üzere; 5271 sayılı Ceza Yargılaması Yasası'nın, "sanığın duruşmada hazır bulunmaması" başlığını taşıyan 193. maddesine, 01.06.2005 günlü Resmi Gazete'de yayımlanarak yürürlüğe giren 5353 sayılı Yasa ile eklenen 2. fıkrası gerekçesinde, "sanık hakkında, toplanan delillere göre mahkumiyet dışında bir karar verilmesi gerektiği kanısına varılırsa, sorgusu yapılmamış olsa dahi dava gıyabında bitirilebilir. Böylece sanığın lehine bir düzenleme getirilmiş ve gereksiz yere davanın uzaması önlenmek istenmiştir" şeklinde açıklanmış olup, sanık hakkında, mahkumiyet dışında bir karar verileceği, toplanan delillerin değerlendirilmesinden anlaşılan hallerde, davanın gereksiz yere uzamaması için sorgusu yapılmadan da davanın bitirilmesi olanaklı hale gelmiştir. Somut olayda; Başbakanlık Özelleştirme İdaresi Başkanlığınca, Dairemize gönderilen 12.11.2013 tarih ve 29415146/2525 sayılı cevabi yazı uyarınca, suça konu mühürleme tutanağını düzenleyen Sakarya Elektrik Dağıtım A.Ş'nin, mühürleme tarihinden önce 11.02.2009 tarihinde özelleştirildiği ve özel hukuk tüzel kişisi olarak kamusal yetki kullanma hakkı olmadığından, Anayasa ve Kanuna dayalı kamusal yetkiyi kullanan bir makam tarafından konulmuş mühürleme işleminin bulunmaması nedeniyle sanığa yüklenen "mühür bozma" suçunun unsurları oluşmayacağından, sanığın savunması alınmadan beraat kararı verilmesinde bir isabetsizlik görülmeyerek tebliğnamedeki bu hususa ilişen bozma düşüncesine iştirak edilmemiştir.
+Yüklenen suçun yasal unsurları itibariyle oluşmadığı dosya içeriğine uygun şekilde gerekçeleri gösterilerek mahkemece kabul ve takdir kılınmış olduğundan Cumhuriyet savcısının temyiz itirazlarının reddiyle hükmün ONANMASINA, 08.12.2015 gününde oybirliği ile karar verildi.
