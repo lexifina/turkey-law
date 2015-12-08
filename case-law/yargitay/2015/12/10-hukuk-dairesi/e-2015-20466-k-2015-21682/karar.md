@@ -1,0 +1,4 @@
+10. Hukuk Dairesi 2015/20466 E. , 2015/21682 K.
+
+"İçtihat Metni" Davacı ... ile davalı ... Başkanlığı adına Av. ... arasındaki dava hakkında ... İş Mahkemesi’nce verilen 27.05.2015 günlü ve 2014/273 esas, 2015/157 karar sayılı hükmün temyizen incelenmesi davalı kurum tarafından istenilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+Dava, Kurum işleminin iptali iştemine ilişkin olup, 10.06.2014 tarihli kurum işleminin dayanağı olan ve hükme esas alınan 09.05.2014 tarih ve ... sayılı ... ... Müdürlüğü'nün raporu ile, 17.02.2015 tarihli celsede celbine karar verilen ... 1. Asliye Hukuk Mahkemesinin 2012/99-592, ve 2001/763-945 sayılı dosyaları dosyada yer almamaktadır. Anılan rapor ve dosyalar eklendikten sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, temyiz itirazlarının bu noksanlıklar giderilip dosya geldikten sonra incelenmesine 08.12.2015 gününde oybirliğiyle karar verildi.
