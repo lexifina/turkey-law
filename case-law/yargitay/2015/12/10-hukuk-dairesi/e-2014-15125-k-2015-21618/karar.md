@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2014/15125 E. , 2015/21618 K.
+
+"İçtihat Metni"SGK Başkanlığı adına Av. ... ile 1-... adına Av. ... .... 2.... Konut Yapı Koop. aralarındaki dava hakkında .... İş Mahkemesinden verilen 10.04.2014 günlü ve 2013/556-2014/243 sayılı hükmün, temyizen incelenmesi davalı ... Avukatı tarafından istenilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Eldeki davada evvelinden yapılan tebligatın usulüne uygun olmaması nedeniyle davalılardan .... Yapı Koop.'ne gıyabi hükmün Tebligat Kanununun 35. maddesi hükmüne göre tebliği yasal değildir.
+Bu nedenle, gıyabi hükmün anılan kooperatifin Ticaret sicilinde kaıyıtlı olduğu adresi, araştırlarak; bu adreste bu mümkün olmazsa gazete ilanı yoluyla yöntemince tebliğ edilerek, yasal temyiz süresi geçtikten ve gerektiğinde 6100 sayılı Hukuk Muhakemeleri Kanunun'un Geçici 3. maddei gereğince, 1086 sayılı Hukuk Usulü Muhakemeleri Kanununun 432. maddesindeki prosedür işletildikten sonra iade edilmek üzere, dosyanın mahalline GERİ ÇEVRİLMESİNE, 08.12.2015 gününde oybirliğiyle karar verildi.
