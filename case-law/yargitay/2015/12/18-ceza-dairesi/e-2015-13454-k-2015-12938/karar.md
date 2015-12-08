@@ -1,0 +1,14 @@
+18. Ceza Dairesi 2015/13454 E. , 2015/12938 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : İmar kirliliğine neden olma
+HÜKÜM : Mahkumiyet
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre, yapılan incelemede; başkaca nedenler yerinde görülmemiştir.
+Ancak;
+1-TCK'nın 184/4. maddesi ''3. fıkra hariç, bu madde hükümleri ancak belediye sınırları içinde veya özel imar rejimine tabi yerlerde uygulanır'' hükmü karşısında, belediye başkanlığına yazılacak yazı ile söz konusu yerin suç tarihi itibariyle belediye sınırları içinde olup olmadığı ve özel imar rejimine tabi yer kapsamında kalıp kalmadığının belirlenmesi gerektiğinin gözetilmemesi ,
+2-3194 sayılı İmar Kanunu'nun 5. maddesinde bina kavramının, "kendi başına kullanılabilen, üstü örtülü ve insanların içine girebilecekleri ve insanların oturma, çalışma, eğlenme ve dinlenmelerine veya ibadet etmelerine yarayan, hayvanların ve eşyaların korunmasına yarayan yapılardır" biçiminde tanımlanması, 21. maddesinde de diğer yapılarla birlikte binaların da ruhsata tabi kılınması ve 3194 sayılı İmar Kanunu'nun 21/3. maddesine göre "derz, iç ve dış sıva, boya, badana, oluk, dere, doğrama, döşeme ve tavan kaplamaları, elektrik ve sıhhi tesisat tamirleri ile çatı onarımı ve kiremit aktarılması ve yönetmeliğe uygun olarak mahallin hususiyetine göre belediyelerce hazırlanacak imar yönetmeliklerinde belirtilecek taşıyıcı unsuru etkilemeyen diğer tadilatlar ve tamiratlar ruhsata tabi değildir". Planlı Alanlar Tip İmar Yönetmeliği'nin 14 ve 3030 sayılı Kanun Kapsamı Dışında Kalan Belediyeler Tip İmar Yönetmeliği'nin 16. maddesine göre esaslı tadilat, "yapılarda taşıyıcı unsuru etkileyen ve/veya inşaat alanını ve ruhsat eki projelerini değiştiren işlemler" şeklinde tanımlanarak, esaslı tadilatın, ruhsata tabi olduğu ifade edilmiştir.,
+Dava konusu çatı katının, bina vasfında sayılıp sayılmayacağı ve yapılan inşai faaliyetin taşıyıcı unsuru etkileyen ve/veya inşaat alanını ve ruhsat eki projelerini değiştiren işlemler olup olmadığı konusunda, ayrıca TCK'nın 184. maddesinin 12/10/2004 tarihinde yürürlüğe girdiği gözetilerek dava konusu olan çatının hangi tarihte yapıldığı hususunda bilirkişiden ek rapor alınarak, sonucuna göre sanığın hukuki durumunun belirlenmesi gerekirken, yerinde olmayan ve eksik kovuşturmaya dayananan gerekçeyle beraat hükümleri kurulması,
+Kanuna aykırı, sanık ... müdafiinin temyiz nedenleri yerinde görüldüğünden, tebliğnameye aykırı olarak HÜKMÜN BOZULMASINA, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın esas/hüküm mahkemesine gönderilmesine, 08/12/2015 tarihinde oy birliğiyle karar verildi.
