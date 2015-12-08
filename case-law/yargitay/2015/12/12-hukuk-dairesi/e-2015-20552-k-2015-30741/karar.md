@@ -1,0 +1,13 @@
+12. Hukuk Dairesi 2015/20552 E. , 2015/30741 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki alacaklı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Sair temyiz itirazları yerinde değil ise de;
+Alacaklı tarafından bonoya dayalı olarak kambiyo senetlerine özgü haciz yolu ile başlatılan icra takibinde, borçlunun örnek 10 numaralı ödeme emrinin tebliği üzerine yasal süre içerisinde icra mahkemesine başvurusunda; borca itirazı ile birlikte İzmir İcra Müdürlüğü'nün yetkisine de itiraz ettiği, mahkemece yetki itirazının kabulüne karar verildiği görülmektedir.
+İİK'nun 50/1. maddesine göre, para ve teminat borçlarına ilişkin icra takiplerinde yetkili icra dairesi, HMK'nun 447/2. maddesi atfıyla aynı Kanun'un yetkiye dair hükümleri kıyas yoluyla uygulanmak suretiyle belirlenir. Ayrıca, takip dayanağı akdin yapıldığı yer icra dairesi de takibe yetkilidir.
+Buna göre, bonoya dayalı takip, genel yetkili yer olan borçlunun yerleşim yerindeki icra dairesinde (HMK'nun 6. md.), bonoda öngörülen ödeme yerinde (6102 Sayılı TTK'nun 777/3. maddesine göre ödeme yeri gösterilmeyen bonoda, ödeme yeri olarak düzenlenme yeri kabul edilir) (HMK'nun 10. md.) ve ayrıca İİK'nun 50/1. maddesi uyarınca bononun düzenlendiği yerdeki icra dairesinde yapılabilir.
+Öte yandan HMK'nun 19/2. maddesi uyarınca borçlu yetki itirazında seçtiği icra dairesini bildirmelidir. Aksi takdirde yetki itirazı dikkate alınmaz.
+Somut olayda; icra takibinin... İcra Müdürlüğü'nde başlatıldığı, borçlu vekilinin mahkemeye sunduğu itiraz dilekçesinde müvekkilinin adresinin Denizli, Beyağaç İlçesi olduğu açıklamasıyla yetki itirazında bulunmuş ise de, yetkili icra dairesini açıkça belirtmediğinden usulüne uygun bir yetki itirazından bahsedilemez. Diğer yandan senette keşide yeri İzmir olduğundan, yetki itirazı geçerli kabul edilse dahi, İzmir 'de takip başlatılmasında usulsüzlük yoktur.
+O halde, mahkemece; yetki itirazının reddi ile borca itirazın esasının incelenmesi ve oluşacak sonuca göre karar verilmesi gerekirken, yazılı şekilde hüküm tesisi isabetsizdir.
+SONUÇ : Alacaklının temyiz itirazlarının kısmen kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366. ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 08/12/2015 gününde oybirliğiyle karar verildi.
