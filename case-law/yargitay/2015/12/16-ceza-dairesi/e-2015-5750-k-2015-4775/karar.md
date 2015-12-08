@@ -1,0 +1,11 @@
+16. Ceza Dairesi 2015/5750 E. , 2015/4775 K.
+
+"İçtihat Metni"Tebliğname No : 16 - 2015/61603
+Mahkemesi : İzmir 22. Asliye Ceza Mahkemesi
+Tarihi : 28.01.2015
+Numarası : 2014/159 - 2015/50
+Suç : Hükümlü veya tutuklunun kaçması
+
+Dosya incelenerek gereği düşünüldü:
+Anayasa Mahkemesinin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarih, 2014/140 E. 2015/85 K. sayılı iptal kararının TCK'nın 53. maddesinin uygulanması yönünden infaz aşamasında gözetilmesi mümkün görülmüştür.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre sanığın yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA, 08.12.2015 tarihinde oybirliğiyle karar verildi.
