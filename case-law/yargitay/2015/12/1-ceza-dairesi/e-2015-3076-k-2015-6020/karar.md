@@ -1,0 +1,18 @@
+1. Ceza Dairesi 2015/3076 E. , 2015/6020 K.
+
+"İçtihat Metni"Tebliğname No : 1 - 2014/207172
+MAHKEMESİ : İzmir 6. Ağır Ceza Mahkemesi
+TARİHİ VE NO : 21/04/2014, 2013/306 (E) ve 2014/94 (K)
+SUÇ : Kasten öldürmeye teşebbüs, 6136 sayılı Yasaya muhalefet
+
+TÜRK MİLLETİ ADINA
+
+Toplanan deliller karar yerinde incelenip, sanık Hamit’in katılan Mustafa’ya yönelik kasten öldürmeye teşebbüs ve 6136 sayılı Yasaya aykırılık suçlarının sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suç nitelikleri tayin, kusurluluğu azaltan nedenlerden haksız tahrikin nitelik ve derecesi ile takdiri indirim sebebi takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre verilen hükümlerde bozma ve düzeltme nedenleri dışında bir isabetsizlik görülmemiş olduğundan, sanık müdafiinin 6136 sayılı Yasaya aykırılık suçu yönünden unsurlarının gerçekleşmediğine, kasten öldürmeye teşebbüs suçu yönünden vasfa, meşru savunmaya, tahrikin oranına yönelen ve yerinde görülmeyen diğer temyiz itirazlarının reddiyle,
+1- 6136 sayılı Yasaya aykırılık suçundan kurulan hükme yönelik;
+24.11.2015 tarihli Resmi Gazete'de yayımlanan Anayasa Mahkemesi'nin 08.10.2015 tarih, 2014/140 esas, 2015/85 sayılı kararı ile 5237 sayılı TCK'nun 53. maddesindeki iptal edilen hususlar gözetildiğinde, mahkemenin bu madde ile yaptığı uygulama yasaya aykırı ise de, bu husus yeniden yargılamayı gerektirmediğinden, CMUK'nun 322. maddesindeki yetkiye dayanılarak, sanık hakkında kurulan hüküm fıkrasındaki 5237 sayılı TCK'nun 53. maddesinin uygulamasına ilişkin bölümün çıkartılarak yerine, "24.11.2015 tarihli Resmi Gazete'de yayımlanan Anayasa Mahkemesi'nin 08.10.2015 tarih, 2014/140 esas, 2015/85 karar sayılı kararındaki iptal
+edilen hususlar gözetilerek, 5237 sayılı TCK'nun 53/1-2-3. maddelerinin tatbikine" ibaresinin eklenmesine karar verilerek DÜZELTİLEN hükmün tebliğnamedeki düşünce gibi ONANMASINA,
+2- Kasten öldürmeye teşebbüs suçundan kurulan hükme yönelik;
+Oluşa ve dosya kapsamına göre; Olay tarihinden bir süre önce sanık Hamit’in satmak amacıyla tekel büfesi işleten katılana 11 adet şarap şişesini getirdiği, katılanın hırsızlık malı olduğundan şüphelenmesi üzerine şarapları almadığı ve kısa süre sonra da sanığı polise ihbar ettiği, bu sebeple sanık ile katılan arasında husumet başladığı, olay günü sanığın hakkında aynı suçtan beraat kararı verilen kız arkadaşı Özge ile birlikte motosikletiyle katılanın işyerinin önünden geçerken, işyerinin önünde oturanlar tarafından sanığa laf atılması üzerine çıkan tartışmanın kavgaya dönüştüğü, katılanın da karıştığı kavga sırasında sanığın katılan ve diğer şahıslarca darp edilmesi üzerine sanığın katılanı 4 bıçak darbesi ile göğüs, sol kol, sol el ve kalçadan olmak üzere toraksa nafiz, pnömotoraksa ve hayati tehlike geçirmesine neden olacak şekilde yaraladığı ve olay yerinden kaçtığı olayda;
+a) 9-15 yıl arasında hapis cezası öngören 5237 sayılı TCK.nun 35. maddesinin uygulanması sırasında meydana gelen zarar ve tehlikenin ağırlığı birlikte dikkate alınarak makul bir ceza tayin edilmesi gerekirken yazılı şekilde 14 yıl hapis cezası verilmesi suretiyle fazla ceza tayini,
+b-) 24.11.2015 tarihli Resmi Gazete'de yayımlanan Anayasa Mahkemesi'nin 08.10.2015 tarih, 2014/140 esas, 2015/85 karar sayılı kararı ile 5237 sayılı TCK'nun 53. maddesindeki iptal edilen hususlarla ilgili olarak yeniden bir değerlendirme yapılmasında zorunluluk bulunması,
+Bozmayı gerektirmiş olup, sanık müdafiinin temyiz itirazları bu itibarla yerinde görüldüğünden, kasten öldürmeye teşebbüs suçundan kurulan hükmün bu sebeplerden dolayı tebliğnamedeki düşünce gibi BOZULMASINA, 08/12/2015 gününde oybirliği ile karar verildi.
