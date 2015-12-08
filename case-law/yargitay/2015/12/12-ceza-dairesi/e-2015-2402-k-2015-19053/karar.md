@@ -1,0 +1,12 @@
+12. Ceza Dairesi 2015/2402 E. , 2015/19053 K.
+
+"İçtihat Metni"Mahkemesi : Asliye Ceza Mahkemesi
+Suç : Taksirle öldürme
+
+Taksirle öldürme suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+TCK'nın 52/4. maddesinde yer alan adli para cezasının ödenmesi hususunda mehil verme ya da cezanın belirli taksitler halinde ödenmesine karar verilmesi durumunun birbirlerine seçenek olanaklar olduğu, bu suretle bunlardan sadece birine karar verilebileceği gözetilmeden, hükmolunan adli para cezasının ödenmesi için 1 yıl süre ile mehil verilmesine ve 10 eşit taksitte alınmasına karar verilmesi, aleyhe temyiz bulunmadığından bozma nedeni sayılmamış, ölen... gerekçeli karar başlığına yazılmamış ise de; bu husus mahallinde ilavesi mümkün bir eksiklik olarak kabul edilmiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafiinin kusura ilişkin sair temyiz itirazlarının reddine, ancak;
+1-Yargıtay Ceza Genel Kurulu'nun 07/07/2009 tarih 2009/9-62-191 sayılı kararında da vurgulandığı üzere, taksirli suçlar açısından temel cezanın belirlenmesinde TCK'nın 61/1. maddesinin (g) bendinde yer alan "failin güttüğü amaç ve saik" gerekçesine dayanılamayacağının gözetilmemesi,
+2- Hükmün esasını teşkil eden kısa kararda ve gerekçeli kararın hüküm kısmında, sanığa hükmolunan hapis cezasının adli para cezasına çevrilmesine karar verilirken, uygulama maddesinin gösterilmemesi suretiyle CMK'nın 232/6. maddesine aykırı hareket edilmesi,
+3-Sanık hakkında tayin edilen adli para cezasının taksitlendirilmesi sırasında taksit aralığının gösterilmemesi,
+Kanuna aykırı olup, hükmün bu nedenlerle 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılamayı gerektirmeyen bu konularda, aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden hükmün C-1. bendinde yer alan, “amaç ve saiki” ibaresinin hükümden çıkartılması, hükmün C-3. paragrafına “TCK'nın 50/1-a maddesi atfıyla 50/4. maddesi” ibaresinin eklenmesi hüküm fıkrasının C-5. bendine "10 eşit taksit" ibaresinden önce gelmek üzere “birer ay ara ile” ibaresinin eklenmesi suretiyle sair yönleri usul ve kanuna uygun bulunan hükmün isteme uygun olarak DÜZELTİLEREK ONANMASINA, 08.12.2015 tarihinde oybirliğiyle karar verildi.
