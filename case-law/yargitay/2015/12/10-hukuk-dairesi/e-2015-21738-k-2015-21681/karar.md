@@ -1,0 +1,4 @@
+10. Hukuk Dairesi 2015/21738 E. , 2015/21681 K.
+
+"İçtihat Metni"... adına Av. ... ile ... Başkanlığı adına Av. ... arasındaki dava hakkında ... 3. İş Mahkemesinden verilen 26.05.2015 günlü ve 2014/39 esas ve 2015/616 karar sayılı hükmün temyizen incelenmesi davalı Kurum tarafından istenilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Davalı Kurumun, 02.09.2015 tarihli temyiz dilekçesinde, davacı ile davalı Kurum arasında görülen davanın hizmet tespiti davası olduğundan bahisle temyiz sebeplerinin bu doğrultuda ileri sürüldüğü anlaşılmakla, davalı Kurumun bu davaya ilişkin temyiz dilekçesi eklenmek suretiyle gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, temyiz itirazlarının bu noksanlıklar giderilip dosya geldikten sonra incelenmesine, 08.12.2015 gününde oybirliğiyle karar verildi.
