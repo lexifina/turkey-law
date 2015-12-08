@@ -1,0 +1,5 @@
+21. Hukuk Dairesi 2015/18668 E. , 2015/21981 K.
+
+"İçtihat Metni"MAHKEMESİ :İş Mahkemesi
+
+Davacının dava dışı sigortalıların Kooperatif işçisi olarak çalışmadıklarının tespitine ilişkin olarak açtığı ve Dairemizin 23/02/2015 tarihli onama kararıyla kesinleşen... İş Mahkemesi'nin 29/04/2014 tarih 2013/666 E. 2014/161 K. sayılı dosyasının getirtilerek; davaya konu ödeme emrinin konusu idari para cezası olduğundan, 5510 sayılı Kanun'un 102 ve 86. maddelerini dikkate alarak, 5510 sayılı Kanunun 102. maddesine istinaden çıkartılan idari para cezasının davacıya tebliğ edilip edilmediği, tebliğ edilmiş ise, bu cezaya ilişkin davacının komisyona bir itirazının bulunup bununmadığı, davacının komisyon kararına işikin itirazı var ise, komisyon kararının davacıya tebliğ edilip edilmediği, tebliğ edilmiş ise, komisyon kararının reddedilmesi halinde davacının İdari Yargı yolunda dava açıp açmadığının ilgili Kurum şubesinden sorulup buna ilişkin bilgi ve belgeler getirtildikten sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, 08.12.2015 gününde oybirliğiyle karar verildi.
