@@ -1,0 +1,11 @@
+18. Hukuk Dairesi 2015/4416 E. , 2015/18064 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Dava dilekçesinde, Kamulaştırma Yasasının 4650 Sayılı Yasayla değişik hükümleri uyarınca, .. İli .. İlçesi .. Köyü 658 (10149 ada 1) parsel sayılı taşınmazın kamulaştırma bedelinin tespiti ve idare adına tescili istenilmiştir. Mahkemece davanın kabulüne karar verilmiş, hüküm davalı vekili tarafından temyiz edilmiştir.
+Y A R G I T A Y K A R A R I
+
+1-Dava konusu taşınmazın kamulaştırma (değerlendirme) tarihi olan 28.02.2014 gününden önce, imar planı içinde olup olmadığı, imar planı içinde ise tarihi, ölçeği ve türü (nazım-uygulama), belediye ve diğer altyapı hizmetlerinden, (yol, su, elektrik, çöp toplama, kanalizasyon, aydınlatma gibi) yararlanma durumu, etrafının meskûn olup olmadığı, nazım imar planı içinde ise Yargıtay İçtihadı Birleştirme Büyük Genel Kurulu'nun 17.04.1998 gün ve 1996/3-1998/1 sayılı kararı uyarınca (nazım imar planı içinde bulunan ancak, belediye hizmetlerinden yararlanmayan ve meskûn yerler arasında yer almayan bir taşınmazın arsa olarak değerlendirilebilmesi için) bu plan içine alındığı tarih ve plandaki konumu, hangi amaçla plan kapsamına alındığı, yerleşim merkezlerine uzaklığı, sınırları ve mücavir alan içinde yer aldığı belediyenin nüfus ve yapılaşma yoğunluğu, genişleme hızı, taşınmazın altyapı hizmetlerine yakınlığı, ulaşım olanakları, kullanma biçimi itibariyle iskan amacına yönelik yapılaşma imkanları, bu verilere göre taşınmazın nazım planının hazırlanma amacı olan uygulama imar planı kapsamına alınmasının yakın bir olasılık olması vs. hususlarının belediye başkanlığından,
+2-Bilirkişi kurulu tarafından değerlendirmeye alınan incirin 2014 yılı itibarıyla kuru ve sulu şartlarda dekar başına asgari ve azami verimi, kilogram başına toptan satış fiyatı ve ayrıntılı üretim giderlerine (üretim maliyet cetvelini oluşturan masraf kalemlerini gösterir biçimde tüm harcama kalemlerini açıklayan) ilişkin veri listesinin gıda, tarım ve hayvancılık il müdürlüğünden,
+Sorularak alınacak cevap yazılarının ve belgelerinin dosyaya konulmasından sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 08.12.2015 gününde oybirliğiyle karar verildi.
