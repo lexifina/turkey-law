@@ -1,0 +1,8 @@
+13. Hukuk Dairesi 2014/27928 E. , 2015/35874 K.
+
+"İçtihat Metni" ... vekili avukat ... ile 1-... 2-... vekili avukat ... aralarındaki dava hakkında ...Asliye Hukuk Mahkemesinden verilen 11.03.2014 gün ve ...sayılı hükmün davalılar avukatı tarafından temyiz edilmesi üzerine dosya incelendi gereği konuşuldu.
+
+KARAR
+1-Yerel Mahkemece verilen 11.03.2014 tarihli karar, davalı tarafça temyiz edilmiş, olup, temyiz dilekçesinde aynı zamanda HMK 336.maddesi gereğince adli yardım isteğinde bulunulmuştur. Öncelikle belirtmek gerekir ki, adli yardım talebinin temyiz aşamasında ileri sürülmesine hukuken bir engel bulunmamaktadır. Ne var ki dava konusu olayda temyize konu miktar ile bu miktar üzerinden hesaplanacak temyiz harcı miktarı dikkate alındığında, Adli yardım talebinin kabulü halinde, devletin mahkeme harcı almaktaki menfaati ile başvuranın mahkemeler vasıtasıyla hakkını korumaktaki çıkarları arasında adil dengenin sarsılacağı, yine temyiz eden davalıyı temyiz harcı ödemekle yükümlü tutmanın kendisine aşırı bir yük getirmeyeceği bu nedenle adli yardım talebinin koşulları itibariyle oluşmadığı anlaşılmakla, Adli yardım talebinin reddine karar vermek gerekmiştir.
+2-Yukarıda açıklanan nedenle davalı tarafın adli yardım talebinin reddine karar verilmiş olmakla, harca tabi olmasına rağmen harç alınmadan temyiz defterine kayıt edilen temyiz dilekçesi hakkında HUMK.nun 434/3 maddesi uyarınca işlem yapılmak üzere dosyanın mahalline geri çevrilmesi gerekir.
+SONUÇ:Yukarıda birinci bentte açıklanan nedenle davalının adli yardım talebinin reddine, ikinci bentte açıklanan nedenle gereğinin yapılması için dosyanın mahalline GERİ ÇEVRİLMESİNE, 08.12.2015 gününde oybirliğiyle karar verildi.
