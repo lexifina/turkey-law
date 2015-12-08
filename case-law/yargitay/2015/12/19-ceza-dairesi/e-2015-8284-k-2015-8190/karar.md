@@ -1,0 +1,11 @@
+19. Ceza Dairesi 2015/8284 E. , 2015/8190 K.
+
+"İçtihat Metni"Tebliğname No : 3 - 2013/296037
+MAHKEMESİ : Tire(Kapatılan) 2. Sulh Ceza Mahkemesi
+TARİHİ : 31/05/2013
+NUMARASI : 2012/108 (E) ve 2013/596 (K)
+SUÇ : 6831 Sayılı Kanuna Aykırılık
+Yerel Mahkemece verilen hüküm temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre, dosya incelendi, gereği görüşülüp düşünüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Aksi sabit oluncaya kadar geçerli suç tutanağına göre; sanığa yüklenen pırnal meşesi kesmek eyleminin 6831 sayılı Kanun’un 91/5. maddesi kapsamında olduğu ve 14.04.2011 tarih 27905 sayılı Resmi Gazete'de yayınlanarak yürürlüğe giren 6217 sayılı Kanun’un 11. maddesi ile 6831 sayılı Kanun’un 91/5. maddesinde yapılan değişiklik nazara alındığında bu suçun 5326 sayılı Kabahatler Kanunu gereğince kabahat nev’ine dönüşüp suç tarihi ile inceleme tarihi arasında 5326 sayılı Kanun’un 20/2-c maddesinde öngörülen zamanaşımı süresinin gerçekleşmiş bulunduğunun anlaşılması,
+Bozmayı gerektirmiş ve katılan vekilinin temyiz nedenleri ile tebliğnamedeki düşünce yerinde görüldüğünden, HÜKMÜN BOZULMASINA, gerçekleşen zamanaşımı nedeniyle 5326 sayılı Kanun'un 20. maddesi gereğince sanık hakkında İDARİ PARA CEZASI VERİLMESİNE YER OLMADIĞINA, 08.12.2015 tarihinde oybirliğiyle karar verildi.
