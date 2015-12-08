@@ -1,0 +1,6 @@
+17. Hukuk Dairesi 2015/14045 E. , 2015/13589 K.
+
+"İçtihat Metni"
+Davacılar... ile davalı .. arasındaki dava hakkında ..Asliye Hukuk Mahkemesinden verilen 20.03.2013 gün ve 2009/73 Esas ve 2013/180 Karar sayılı hüküm, Dairemizin 20.01.2015 gün ve 2013/13447 Esas-2015/569 sayılı kararı ile Düzeltilerek Onanmış, süresi içinde davacı..vekili ve davalı ... vekili tarafından kararın düzeltilmesi istenilmiş olmakla, dosya incelendi, gereği düşünüldü:
+- K A R A R -
+Dosya içeriğine, Yargıtay ilamında benimsenen gerektirici sebeplere davalı üçüncü kişi Aysel'in kocası ile davalı dördüncü kişi Hacı'nın aynı şirkette ortak oldukları üçüncü kişinin, cevap dilekçesinde borcunun paraya ihtiyacı olduğunu eşinden öğrendiği beyanı karşısında, eşin ortağı olan davalı Hacı'nın borçlunun mali durumunu bilebilecek şahıslardan olduğunun anlaşılmış bulunmasına ve dava konusu takip dosyalarından 2008/16301 sayılı dosyada borçlunun taraf olmamısına, diğer 2008/13943 sayılı takip dosyasındaki borcun sadece 18.000 TL kısmından borçlu Murat'ın sorumlu bulunmasına göre 6100 sayılı Hukuk Muhakemeleri Kanunu(HMK'nin)nun geçici 3.maddesi 2.fıkrası delaletiyle 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu(HUMK’nın)nun 440.maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteklerinin REDDİNE, a 08/12/2015 tarihinde oybirliğiyle karar verildi.
