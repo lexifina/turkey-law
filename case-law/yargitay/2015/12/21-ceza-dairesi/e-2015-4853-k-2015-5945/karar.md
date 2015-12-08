@@ -1,0 +1,10 @@
+21. Ceza Dairesi 2015/4853 E. , 2015/5945 K.
+
+"İçtihat Metni"Tebliğname No : 11 - 2012/187798
+MAHKEMESİ : Antalya 7. Asliye Ceza Mahkemesi
+TARİHİ : 26/04/2012
+NUMARASI : 2009/282 (E) ve 2012/385 (K)
+SUÇ : Resmi belgede sahtecilik
+
+Sanık hakkında kardeşine ait nüfus cüzdanına kendi fotoğrafını yapıştırarak sahte oluşturduğu bu belge ile Antalya Emniyet Müdürlüğü'nden 12.11.2003 tarihli ............ seri numaralı içerik itibariyle sahte pasaport aldığından bahisle resmi belgede sahtecilik suçundan açılan kamu davasında, ayrıntıları Yargıtay Ceza Genel Kurulunun 14.10.2003 gün ve 232-250 sayılı, 09.10.2012 gün 2011/8-335 Esas, 2012/1804 sayılı kararlarında da açıklandığı üzere, belgenin nesnel olarak aldatıcılık yeteneğinin bulunması ve aldatma keyfiyetinin belgeden objektif olarak anlaşılması gerektiği cihetle; sahteciliğe konu pasaportun resmi makamlardan alındığının tespiti halinde iğfal kabiliyetinin bulunduğunun kabul edilip sanığın mahkumiyetine karar verilebileceği, kanuni yollardan alınmamış olması halinde ise belge aslı ele geçirilemediğinden iğfal kabiliyeti bulunup bulunmadığının tespitinin mümkün olmaması nedeniyle şüpheden sanık yararlanır ilkesi gereğince beraatine karar verilmesi gerekeceği, bu nedenle suça konu nüfus cüzdanı ve pasaport aslı ele geçirilememiş ise de ,sahte pasaportun ilgili Emniyet Müdürlüğünden sahte oluşturulmuş nüfus cüzdanı ve sanığın fotoğrafının bulunduğu 12.11.2013 tarihli pasaport istek formu ile talep edilerek çıkarılmış olması ve sanık tarafından pek çok kez yurt dışına giriş-çıkışlarda kullanılması dikkate alınarak aldatma yeteneğinin bulunduğunun kabulü gerekeceği ve koşulları oluştuğu halde resmi belgede sahtecilik suçu yönünden mahkumiyet yerine yazılı şekilde karar verilmesi,
+Yasaya aykırı, Cumhuriyet savcısının temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı, 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nun 321. maddesi uyarınca istem gibi BOZULMASINA, 08.12.2015 gününde oybirliği ile karar verildi.
