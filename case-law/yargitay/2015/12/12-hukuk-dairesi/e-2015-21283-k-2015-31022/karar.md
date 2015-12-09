@@ -1,0 +1,10 @@
+12. Hukuk Dairesi 2015/21283 E. , 2015/31022 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki borçlu tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ...tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+Alacaklının, borçlu aleyhinde bir adet bonoya dayanarak kambiyo senetlerine özgü haciz yolu ile başlattığı icra takibinde; borçlunun icra mahkemesine başvurusunda; senedin düzenlenme tarihinin vade tarihinden ileri olduğunu, bu nedenle senedin kambiyo vasfını haiz olmadığını iddia ederek takibin iptalini talep ettiği, mahkemece, kambiyo senedinde yazılan tarihle gerçek tarihin örtüşmesinin gerekmediği belirtilerek, takibin iptali talebinin reddine karar verildiği görülmektedir.
+İİK'nun 170/a maddesi uyarınca; "İcra mahkemesi, müddetinde yapılan şikayet veya itiraz dolayısıyle, usulü dairesinde kendisine intikal eden işlerde takibin müstenidi olan kambiyo senedinin bu vasfı haiz olmadığı veya alacaklının kambiyo hukuku mucibince takip hakkına sahip bulunmadığı hususlarını re’sen nazara alarak bu fasla göre yapılan takibi iptal edebilir."
+Takibe dayanak bononun düzenlenme tarihi 19.12.2014 olup, vade tarihi ise 30.03.2014'tür. Buna göre senedin düzenlenme tarihi, vade tarihinden sonrasına ait olmakla, bu durum ...'nun 778/b maddesinin göndermesi ile bonolar hakkında da uygulanması gereken aynı Kanun'un vadenin belirlenmesine ilişkin 703. maddesine aykırı olduğundan senedin kambiyo (bono) vasfı bulunmamaktadır.
+O halde, mahkemece, İİK’nun 170/a-2. maddesi gereğince takibin iptaline karar verilmesi gerekirken, yazılı gerekçe ile istemin reddi yönünde hüküm tesisi isabetsizdir.
+SONUÇ : Borçlunun temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 09.12.2015 gününde oybirliğiyle karar verildi.
