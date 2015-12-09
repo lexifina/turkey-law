@@ -1,0 +1,9 @@
+14. Ceza Dairesi 2015/2276 E. , 2015/11542 K.
+
+"İçtihat Metni"MAHKEMESİ : Asliye Ceza Mahkemesi
+SUÇ : Kişiyi hürriyetinden yoksun kılma, kasten yaralama
+
+İlk derece mahkemesince verilen hükümler temyiz edilmekle dosya incelendi.
+Sanık.. müdafiin 23.05.2013 havale tarihli dilekçesi ile sadece kişiyi hürriyetinden yoksun kılma suçu ile ilgili hükmü temyiz ettiği görülmekle, anılan hükümle sınırlı yapılmasına, ayrıca sanık... hakkında kasten yaralama suçundan CMK'nın 231. maddesi uyarınca verilen hükmün açıklanmasının geri bırakılmasına dair karar itirazı kâbil kararlardan olup, temyizinin mümkün bulunmadığı anlaşıldığından, vaki temyiz isteminin, aynı Kanunun 264. maddesi hükmüne göre itiraz niteliğinde kabul edilip gerekli karar merciince mahallinde verilmek üzere, incelemenin sanıklar haklarında kişiyi hürriyetinden yoksun kılma suçundan kurulan hükümler ile sınırlı olarak yapılmasına karar verildikten sonra gereği düşünüldü:
+Dosya içeriğine göre, sanıklar haklarında haksız tahrik hükümlerinin uygulanmasını gerektirir bir fiil bulunmamasına rağmen, cezalarında TCK'nın 29. maddesi uyarınca indirim yapılması suretiyle eksik ceza tayini, karşı temyiz olmadığından bozma nedeni yapılmamış ve hükümlerden sonra 5237 sayılı TCK'nın 53. maddesi ile ilgili olarak Anayasa Mahkemesinin 24.11.2015 tarihli, 29542 sayılı Resmî Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 gün ve 2014/140 Esas, 2015/85 Karar sayılı ilamıyla verilen iptal kararının infaz aşamasında nazara alınması mümkün görülmüştür.
+Delillerle iddia ve savunma; duruşma göz önünde tutularak tahlil ve takdir edilmiş, sübutu kabul olunan fiillerin eleştiri dışında unsurlarına uygun şekilde tavsif ve tatbikatları yapılmış bulunduğundan, sanık.. müdafii ile sanık M...'nın yerinde görülmeyen temyiz itirazlarının reddiyle hükümlerin ONANMASINA, 09.12.2015 tarihinde oybirliğiyle karar verildi.
