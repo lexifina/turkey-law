@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2015/2225 E. , 2015/19096 K.
+
+"İçtihat Metni"Mahkemesi : Asliye Ceza Mahkemesi
+Suç : Taksirle öldürme
+
+Taksirle öldürme suçundan sanıkların mahkûmiyetlerine ilişkin hükümler, katılanlar vekili ve sanıklar müdafiileri tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, incelenen dosya kapsamına göre, sanık... müdafinin, alt sınırdan uzaklaşılarak ceza verildiğine ve erteleme hükümlerinin uygulanması istemine ilişkin tüm, sanık.... müdafiinin ise sair temyiz itirazlarının reddine, ancak;
+Sanık... idaresinde bulunan çöp kamyonu ile, gece vakti olay mahalli çok yönlü ışık kontrolsüz kavşağa geldiğinde, kendisine hitaben sola dönüş yasağı bulunan kavşaktan, orta refüj boşluğunu geçerek kontrolsüz şekilde 10 metre genişliğindeki 2 şeritli yola girmek üzere sola manevra yaptığı sırada, yoluna düz devam eden diğer sanık ...’nın idaresindeki motosikletin ön kısmına sanığın idaresindeki kamyonetin sağ ön köşe kısmı ile çarpması neticesinde, motosiklette yolcu olarak bulunan 1 kişinin ölümüne neden olduğu olayda,
+1-Sola dönüş yasağı bulunan yola soldan giren sanık .... eyleminde bilinçli taksir koşullarının oluştuğu gözetilerek, sanığın bilinçli taksirle bir kişinin ölümüne neden olmak suçundan TCK'nın 85/1, 22/3. maddeleri ile cezalandırılması yerine, yazılı şekilde hüküm kurulmak suretiyle eksik ceza tayin edilmesi,
+2- Kendi şeridinde nizami olarak seyri sırasında, sanık ...'ın idaresindeki kamyonete çarpması ve ölümle sonuçlanan olayda, sanık ...’nın dikkatsiz, tedbirsiz veya hızlı araç kullandığına dair bir tespit bulunmadığı gibi sanık ...’in seyir istikametine göre, orta refüj boşluğundan kendi şeridine yasak olmasına rağmen bir aracın girmesi eyleminden sorumlu tutulamayacağı gözetilmeksizin, sanık hakkında beraat kararı verilmesi gerekirken, isabetsiz gerekçeyle mahkumiyet hükmü kurulması,
+Kanuna aykırı olup, katılanlar vekilinin ve sanık ... müdafiinin temyiz itirazları bu itibarla yerinde görüldüğünden, sanıklar haklarındaki hükümlerin bu sebeplerden dolayı 5320 sayılı Kanun'un 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince isteme aykırı olarak BOZULMASINA, 09/12/2015 tarihinde oybirliğiyle karar verildi.
