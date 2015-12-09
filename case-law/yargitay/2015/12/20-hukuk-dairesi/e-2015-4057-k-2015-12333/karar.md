@@ -1,0 +1,16 @@
+20. Hukuk Dairesi 2015/4057 E. , 2015/12333 K.
+
+"İçtihat Metni"
+MAHKEMESİ : Of Kadastro Mahkemesi
+TARİHİ : 04/07/2014
+NUMARASI : 2011/65-2014/97
+DAVACI : Orman Yönetimi
+DAVALILAR : Ulaştırma Bakanlığı Demiryolları Limanlar ve Hava Meydanları İnşaatı Genel Müdürlüğü - Hazine - H.. O.. ve Ark.
+Taraflar arasındaki davanın yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı Orman Yönetimi tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+Kadastro sırasında, Kaban mahallesi 540 ada 17 parsel sayılı 4304,25 m2 yüzölçümlü taşınmazın, çay bahçesi ve ağaçlık niteliğinde ve davalılar murisi zilyetliğinde olduğu, ancak; Orman Yönetimince dava konusu taşınmaz hakkında kadastro mahkemesinde dava açıldığı belirtilmek sureti ile sınır ve mülkiyetinin kadastro mahkemesince belirlenmesi amacıyla kadastro tutanak ve ekleri kadastro mahkemesine devredilmiştir.
+Davacı Orman Yönetimi, 03.03.2008 havale tarihli dilekçesiyle; Kaban mahallesinde 3402 sayılı Kanunun 5304 sayılı Kanun ile değişik 4. maddesine göre yapılan kadastro çalışmaları sırasında, 502 ada 1 nolu orman parselinin kuzey kısmı ile 503 ada 1 sayılı orman parselinin kuzey ve doğu kısımlarının orman sınırları dışında bırakılmasına rağmen, eski tarihli memleket haritası ve hava fotoğraflarında orman olarak gözüktüğünü iddia ederek, tesbitin iptali ve taşınmazların orman olarak sınırlandırılması talebi ile dava açmıştır.
+Mahkemece, 31.12.2010 tarihli celsede; davacının tek dilekçe ile 90 ayrı parsele dava açtığı hususu değerlendirilerek tefrik kararı verilmiş; 540 ada 17 parsel sayılı taşınmaz için bu dosya üzerinden yapılan yargılama sonucu, davacı Orman Yönetimi tarafından açılan davanın reddine, 540 ada 17 parselin Ulaştırma Bakanlığı Demiryolları Limanlar ve Hava Meydanları İnşaatı Genel Müdürlüğü adına (5018 sayılı Kanunun geçici 12. maddesi uyarınca Hazine adına) tapuya kayıt ve tesciline, kamulaştırma tarihinden önce davalı parselin davalı Ş.. K..'ün mirasçıları adına 8 hisse kabul edilerek, 2 hissesinin N.. K..'ün, 1 hissesinin A.. A..'ün, 1 hissesinin M.. K..'ün, 1 hissesinin H.. K..'ün, 1 hissesinin E.. Ö..'ın, 1 hissesinin C.. K..'nün, 1 hissesinin H.. O..'un mülkiyetlerinde olduğunun tesbitine karar verilmiş, hüküm davacı Orman Yönetimi tarafından temyiz edilmiştir.
+Dava, kısmî ilân süresi içinde açılan kadastro tesbitine itiraza ilişkindir.
+Çekişmeli taşınmazın bulunduğu yerde 5304 sayılı Kanun ile değişik 3402 sayılı Kanunun 4. maddesi hükmüne göre orman kadastrosu yapılmış, taşınmaz kesinleşmeyen bu uygulamada orman sınırları dışında bırakılmıştır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye, uzman orman bilirkişi kurulu tarafından eski tarihli hava fotoğrafları ve memleket haritasına dayalı olarak yöntemine uygun biçimde yapılan inceleme ve araştırma sonucunda çekişmeli taşınmazın orman sayılmayan yerlerden olduğu anlaşıldığına ve yazılı biçimde hüküm kurulmasında bir isabetsizlik bulunmadığına göre, yerinde görülmeyen temyiz itirazlarının reddi ile usûl ve kanuna uygun olan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edene yükletilmesine 09/12/2015 gününde oy birliği ile karar verildi.
