@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2015/10996 E. , 2015/17157 K.
+
+"İçtihat Metni"Tebliğname No : 5 - 2015/282090
+
+Resmi belgede sahtecilik suçundan sanıklar Z.. K.., B.. A.., A.. E.., A.. B.., H.. Ş.., M.. A..'ın yapılan yargılanmaları sırasında; Diyarbakır 2. Ağır Ceza Mahkemesiyle Bakırköy 3. Ağır Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine göre her iki mahkemenin dava dosyaları arasında suç tarihleri ve olayları yönünden hukuki ve fiili irtibat bulunmamasına, dosyaların geldiği aşamaya ve onaylı örneklerinin getirilmesi olanağına göre; davaların birlikte yürütülmesinde yarar görülmediğinden, Diyarbakır 2. Ağır Ceza Mahkemesinin 2013/490 Esas sayılı dava dosyası ile Bakırköy 3. Ağır Ceza Mahkemesinin 2007/193 Esas sayılı dava dosyalarının BİRLEŞTİRİLMESİNE YER OLMADIĞINA, davaların ayrı ayrı yürütülmesine, Diyarbakır 2. Ağır Ceza Mahkemesinin 2013/490 Esas, 2015/260 Karar sayılı BİRLEŞTİRME KARARININ KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 09/12/2015 tarihinde oybirliğiyle karar verildi.
