@@ -1,0 +1,11 @@
+6. Hukuk Dairesi 2015/7862 E. , 2015/10884 K.
+
+"İçtihat Metni"MAHKEMESİ : Aksaray İcra Hukuk Mahkemesi
+TARİHİ : 11/03/2015
+NUMARASI : 2014/302-2015/108
+
+İcra mahkemesince verilmiş bulunan yukarıda tarih ve numarası yazılı karar, davalı tarafından süresi içinde temyiz edilmiş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Dava, İ.İ.K.'nun 269/a maddesi gereğince temerrüt nedeniyle tahliye istemine ilişkindir. Mahkemece davanın kabulüne karar verilmiş, karar davalı vekili tarafından temyiz edilmiştir.
+Türk Borçlar Kanunu'nun 315.maddesi hükmü uyarınca temerrüt nedeniyle açılacak tahliye davasının kural olarak kiraya verenler tarafından açılması gerekir. Kiraya verenler birden fazla ise aralarında zorunlu dava arkadaşlığı bulunduğundan ihtarnameyi birlikte göndermeleri ve yine davayı da birlikte açmaları zorunludur. Kiraya veren durumunda olmayan malik veya kiralananı sonradan iktisap eden yeni malikin önceden kiracıya ihbar göndererek kira paralarının kendisine ödenmesini istemesi bu ihbarın sonuçsuz kalması halinde yasal içerikli ihtarname tebliğ ettirmek suretiyle dava açması gerekir. Kiralanan paylı mülkiyete konu ise pay ve paydaş çoğunluğunun sağlanması, elbirliği halinde mülkiyete konu teşkil ediyorsa tüm ortakların davaya katılmaları gerekir. Dava hakkına ilişkin bu husus mahkemece kendiliğinden göz önünde bulundurulmalıdır. Dava konusu taşınmaza ait olduğu konusunda uyuşmazlık bulunmayan tapu kaydının incelenmesinde taşınmazın ½ payının R.K. adına kayıtlı iken 27.06.2013 tarihli satış ile davacılara satıldığı ve taşınmazın 1/4'er pay olarak adlarına tescil edildiği anlaşılmaktadır. Diğer ½ pay ise dava dışı H. Ç. adına kayıtlı bulunmaktadır.Takibin ve davanın açılmasında paydaş çoğunluğu sağlanmışsa da pay çoğunluğu sağlanamadığından Mahkemece davanın reddine karar verilmesi gerekirken yazılı gerekçeyle davanın kabulüne karar verilmesi doğru değildir.
+Karar bu nedenle bozulmalıdır.
+SONUÇ:Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulü ile 6100 sayılı HMK.ya 6217 Sayılı Kanunla eklenen geçici 3.madde hükmü gözetilerek HUMK.nın 428 ve İİK.nın 366.maddesi uyarınca kararın BOZULMASINA, istek halinde peşin alınan temyiz harcının temyiz edene iadesine, 09.12.2015 tarihinde oybirliğiyle karar verildi.
