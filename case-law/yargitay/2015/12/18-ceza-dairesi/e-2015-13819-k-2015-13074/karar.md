@@ -1,0 +1,12 @@
+18. Ceza Dairesi 2015/13819 E. , 2015/13074 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : İmar kirliliğine neden olmak
+HÜKÜM : Düşme
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede başkaca nedenler yerinde görülmemiştir.
+Ancak;
+1-TCK’nın 184/4. maddesindeki, “Üçüncü fıkra hariç, bu madde hükümleri ancak belediye sınırları içinde veya özel imar rejimine tabi yerlerde uygulanır.” hükmü ile 23.07.2004 tarihinde Resmi Gazete'de yayımlanan, 5216 sayılı Büyükşehir Belediyesi Kanunu'nun geçici ikinci maddesindeki, “Bu Kanunun yürürlüğe girdiği tarihte, büyükşehir belediye sınırları, İstanbul ve Kocaeli ilinde il mülki sınırıdır. Diğer büyükşehir belediyelerinde, mevcut valilik binası merkez kabul edilmek ve il mülkî sınırları içinde kalmak şartıyla, nüfusu birmilyona kadar olan büyükşehirlerde yarıçapı yirmi kilometre, nüfusu birmilyondan ikimilyona kadar olan büyükşehirlerde yarıçapı otuz kilometre, nüfusu ikimilyondan fazla olan büyükşehirlerde yarıçapı elli kilometre olan dairenin sınırı büyükşehir belediyesinin sınırını oluşturur.” hükmü uyarınca, suça konu Osmangazi ilçesi Selçukgazi Mahallesi Sıraharmanlar Mevkiindeki taşınmazın, mücavir alan ve belediye sınırları içinde kalıp kalmadığı ile 5216 sayılı Kanun gereğince, büyükşehir belediyesi idari sınırları içerisinde bulunup bulunmadığının araştırılmaması karşısında, anılan yerin suç tarihi itibariyle belediye sınırları, mücavir alan ya da 5126 sayılı Kanunun geçici ikinci maddesi kapsamında kalıp kalmadığının tespit edilmesi, suça konu binanın, belediye veya büyükşehir belediye sınırları içinde ya da özel imar rejimine tabi alanlar içinde kaldığının anlaşılması halinde ise, yıkımının belediye tarafından gerçekleştirilmiş olması nedeniyle yıkım masraflarının sanık tarafından ilgili belediyeye ödenip ödenmediği araştırılmadan eksik inceleme ve yetersiz gerekçeyle karar verilmesi,
+Kanuna aykırı ve katılan ... vekilinin temyiz nedenleri yerinde görüldüğünden, tebliğnameye uygun olarak, HÜKMÜN BOZULMASINA, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın esas/hüküm mahkemesine gönderilmesine, 09/12/2015 tarihinde oy birliğiyle karar verildi.
