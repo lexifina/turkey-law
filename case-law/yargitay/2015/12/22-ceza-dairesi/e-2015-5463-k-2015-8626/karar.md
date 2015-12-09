@@ -1,0 +1,9 @@
+22. Ceza Dairesi 2015/5463 E. , 2015/8626 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık, suç eşyasının satın alınması veya kabul edilmesi
+HÜKÜM : Mahkumiyet
+
+Yerel Mahkemece verilen hükümler temyiz edilmekle, kararların nitelik, ceza türü, süresi ve suç tarihine göre dosya görüşüldü:
+Yargıtay Ceza Genel Kurulu' nun 26.03.2013 günlü, 2012/6-1232 Esas ve 2013/106 karar sayılı içtihadında belirtildiği üzere, çalınan malın 3. kişiye satılması halinde; 5237 sayılı TCK'nın 168. maddesinin uygulanabilmesi için hırsızlık suçunun failinin, sattığı yeri veya kişiyi söyleyerek çalınan malın, hırsızlık suçunun mağduruna iadesini sağlamasının yanında, failin bizzat pişmanlık göstererek, aynen geri verme veya tazmin suretiyle satın alanın zararını da gidermesi gerektiği göz önüne alındığında sanık ... hakkında 5237 sayılı TCK'nın 168. maddesinin uygulanma koşulları bulunmadığının anlaşılması karşısında, tebliğnamedeki bu yönden bozma isteyen düşünceye iştirak edilmemiş; Anayasa Mahkemesi'nin karar tarihinden sonra 24.11.2015 günlü Resmi Gazetede yayımlanarak yürürlüğe giren 08.10.2015 gün ve 2014-140 esas, 2015/85 Karar sayılı TCK'nın 53. maddesinin bazı bölümlerinin iptaline ilişkin kararı ile 6352 sayılı Yasanın 100. maddesi ile 5271 sayılı CMK'nın 324. maddesinin dördüncü fıkrasına eklenen cümle gereğince, yargılama giderinin 6183 sayılı Amme Alacaklarının Tahsili Usulü Hakkında Kanunun 106. maddesindeki terkin edilmesi gereken tutardan az olması nedeniyle Devlet Hazinesi üzerinde bırakılması gerekirken sanıklara yükletilmesi hususu, infazda gözetilmesi olanaklı görülmüştür.
+Yapılan duruşmaya, toplanan delillere, gerekçeye, hakimin kanaat ve takdirine göre sanıklar ... ve ...'ün temyiz itirazları yerinde olmadığından reddiyle, usul ve yasaya uygun bulunan hükümlerin ONANMASINA, 09.12.2015 gününde oybirliğiyle karar verildi.
