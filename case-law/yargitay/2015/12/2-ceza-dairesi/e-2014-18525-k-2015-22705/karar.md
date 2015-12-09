@@ -1,0 +1,14 @@
+2. Ceza Dairesi 2014/18525 E. , 2015/22705 K.
+
+"İçtihat Metni"
+Tebliğname No : 2 - 2013/139619
+MAHKEMESİ : Marmaris 2. Asliye Ceza Mahkemesi
+TARİHİ : 21/02/2013
+NUMARASI : 2010/394 (E) ve 2013/81 (K)
+SUÇ : Hırsızlık
+
+Dosya incelenerek gereği düşünüldü;
+5237 sayılı TCK'nın 53. maddesinin bazı bölümlerinin iptaline ilişkin Anayasa Mahkemesinin 24/11/2015 tarihinde yürürlüğe giren 08/10/2015 gün ve 2014/140 esas, 2015/85 karar sayılı iptal kararı da nazara alınarak, anılan madde uygulamasının infaz aşamasında gözetilmesi mümkün görülmüştür.
+Dosya içeriğine göre diğer temyiz itirazları yerinde görülmemiştir. Ancak;
+Sanığın adli sicil kaydına konu ve tekerrüre esas olan en ağır cezaya ilişkin Bandırma 2. Asliye Ceza Mahkemesinin 14/09/2006 gün ve 2006 /147-366 sayılı 28/11/2006 tarihinde kesinleşerek, 13/08/2008 tarihinde infaz edilen 1 yıl 6 ay hapis cezasını içeren ilamı yerine, daha hafif cezayı içeren Marmaris 2. Asliye Ceza Mahkemesinin 19/03/2010 gün ve 2009/131-2010/113 sayılı ilamındaki, hırsızlık suçundan 1 yıl hapis ve mala zarar verme suçundan 4 ay hapis cezasını içeren her iki hükümlülük kararı birden tekerrüre esas alınarak sanık hakkında mükerrirlere özgü infaz rejiminin ve buna bağlı olarak denetimli serbestlik tedbirinin uygulanmasına karar verilmesi,
+Bozmayı gerektirmiş sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 1412 sayılı CMUK'nın 321.maddesi gereğince istem gibi BOZULMASINA, ancak bu aykırılığın aynı Kanun’un 322. maddesine göre düzeltilmesi mümkün olduğundan, hüküm fıkrasından “Sanığın Marmaris 2. Asliye Ceza Mahkemesinin 2009/131 esas ve 2010/113 karar sayılı kararı ile mükerrir olduğu anlaşıldığından TCK’nın 58/1-6 maddesi uyarınca sanığın cezasını mükerrirlere özgü infaz rejimine göre çektirilmesine, mükerrir hakkında cezanın infazından sonra denetimli serbestlik tedbirinin uygulanmasına” ilişkin bölüm çıkartılarak yerine, “Bandırma 2. Asliye Ceza Mahkemesinin 14/09/2006 gün ve 2006 /147-366 sayılı 1 yıl 6 ay hapis cezasını içeren ilamının tekerrüre esas olduğu anlaşıldığından, 5237 sayılı TCK’nın 58/6. maddesi gereğince sanığa hükmolunan cezanın mükerrirlere özgü infaz rejimine göre çektirilmesine ve cezanın infazından sonra denetimli serbestlik tedbiri uygulanmasına; ancak karşı temyiz bulunmaması nedeniyle, bozma sonrası kurulacak hükümde 1412 sayılı CMUK'nın 326/son maddesinin gözetilmesine, 5275 sayılı Kanun’un 108/2. maddesine göre koşullu salıverilmeye eklenecek sürenin, yanılgılı uygulama sonucu hükümde gösterilen Marmaris 2. Asliye Ceza Mahkemesinin 19/03/2010 gün ve 2009/131-2010/113 sayılı ilamı nedeniyle koşullu salıverilmeye eklenecek süreden fazla olamayacağına” karar verilmek suretiyle diğer yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 09/12/2015 gününde oybirliğiyle karar verildi.
