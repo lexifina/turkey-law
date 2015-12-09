@@ -1,0 +1,8 @@
+19. Hukuk Dairesi 2015/649 E. , 2015/16503 K.
+
+"İçtihat Metni"Davacılar 1... ve...i. 2-... vek.Av.... ile davalılar 1-...vek.Av.... 2-....vek.Av.... aralarındaki ipoteğin fekki davası hakkında... Asliye Hukuk Mahkemesinden verilen 16/10/2014 gün ve 2011/601-2014/921 E.K.sayılı hükmün davalılardan .....ve ...vekilince duruşmalı, diğer banka vekilince de duruşmasız olarak temyiz edilmesi üzerine ilgililere çağrı kağıdı gönderilmiştir. Belli günde taraflardan kimse gelmemiş olduğundan, incelemenin evrak üzerinde yapılmasına karar verildikten ve temyiz dilekçesinin süresinde olduğu anlaşıldıktan sonra dosya incelendi, gereği konuşulup düşünüldü.
+
+- K A R A R -
+
+Dava dosyasına ...vekilince sunulan cevap dilekçesi ekinde davalı şirket tarafından Av....’ya 08.03.2012 tarihine kadar geçerli olmak üzere süreli vekaletname verildiği görülmektedir. Yargılama sırasında ise eski ünvanlı olarak ...gösterilerek aynı vekil tarafından....adına beyanda bulunulduğu görülmektedir. Ancak, unvan değişikliğine dayanak oluşturacak bir delil dosyaya sunulmadığı gibi, vekaletname süresi sona erdiği halde hükmü....adına temyiz eden Av....’ya bu şirket tarafından verilmiş, yeni bir vekaletnameye de dosyada rastlanılamamıştır.
+Bu durum karşısında davalı ...nin unvan değiştirerek....olduğunu kanıtlayacak ticaret sicil kaydı vs.delillerin dosyaya eklenmesi, eğer bu şekilde bir unvan değişikliği mevcut ise hükmü temyiz eden avukata verilmiş yeni bir vekaletnamede var ise dosyaya sunulması, aksi halde davalı asile gerekçeli karar ve davalı temyiz dilekçesi tebliğ olunarak, yasal temyiz süresi de beklenildikten sonra yeniden gönderilmek üzere dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 09.12.2015 gününde oybirliğiyle karar verildi.
