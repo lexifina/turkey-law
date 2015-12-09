@@ -1,0 +1,6 @@
+Hukuk Genel Kurulu 2015/3405 E. , 2015/2882 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki “kurum kararının iptali” davasından dolayı, bozma üzerine direnme yoluyla; Adana 5. Asliye Hukuk Mahkemesinden verilen 19.11.2013 gün ve 2013/379 E., 2013/675 K. sayılı kararın bozulmasını kapsayan ve Yargıtay Hukuk Genel Kurulundan çıkan 17.06.2015 gün, 2014/13-267 E., 2015/1673 K. sayılı ilamın, karar düzeltme yoluyla incelenmesi davacılar vekili tarafından verilen dilekçe ile istenilmiş olmakla; Hukuk Genel Kurulunca dilekçe, düzeltilmesi istenen ilam ve dosyadaki ilgili bütün kağıtlar okunduktan sonra gereği görüşüldü:
+Temyiz ilamında yer alan açıklamalara göre 6217 sayılı Kanunun 30.maddesi ile 6100 sayılı Hukuk Muhakemeleri Kanunu’na eklenen “Geçici madde 3” atfıyla uygulanmakta olan 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu’nun 440.maddesinde sayılan sebeplerden hiçbirisine uygun olmayan karar düzeltme isteğinin REDDİNE, aynı Kanunun 442/3. ve 4421 sayılı Kanunun 4/b-1 maddeleri gereğince takdiren 248 TL para cezasının karar düzeltme isteyenden alınarak hazineye gelir kaydedilmesine, 492 sayılı Harçlar Kanunu uyarınca 57,60 TL. karar düzeltme harcı peşin alındığından başkaca harç alınmasına mahal olmadığına, 09.12.2015 gününde oybirliğiyle karar verildi.
