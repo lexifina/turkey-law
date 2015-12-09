@@ -1,0 +1,24 @@
+(Kapatılan) 7. Hukuk Dairesi 2015/39868 E. , 2015/24746 K.
+
+"İçtihat Metni"Mahkemesi :İş Mahkemesi
+Dava Türü : Alacak
+
+YARGITAY İLAMI
+
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtay'ca incelenmesi davalı vekili tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Davacı, ... bünyesinde ... Halk Eğitim Merkezi Müdürlüğünde usta öğretici olarak çalıştığını, belirtilen tarihler arasında sigortasının ödendiğini, tatil dönemlerinde usta öğreticilerin sigortası ödenmediğinden müvekkilinin dışarıdan sigorta primi ödeyerek emekli olduğundan bahisle kıdem tazminatı alacağının hüküm altına alınmasını talep etmiştir.
+Davalı, davacının muhtelif yıllarda kesintili olarak 657 sayılı Devlet Memurları Kanunundaki 4/C maddesindeki geçici personel olarak, işçi sayılmayan ancak sigorta ile ilişkilendirilen kadrosuz usta öğretici olarak çalıştığını, Valilik veya Kaymakamlık onayına istinaden saat üzerinden saat başı kabul edilen ücrete göre çalıştırıldığını, bu duruma göre çalışanların tam gün esasına göre değil, part-time esasına göre çalıştığının kabul edildiğini, usta öğreticilerin görevlendirme yetkisinin Valiliklere bırakılmış olup, kimin hangi kursta kaç saat görevli olduğunun yine Valiliklerce belirlendiğini, bu nedenle hukuki ilişkinin hizmet akdi, yani işçi-işveren ilişkisi olarak nitelendirilmesinin mümkün olmadığını savunarak, davanın reddini istemiştir.
+Mahkemece, davanın kabulüne karar verilmiştir.
+657 sayılı Devlet Memurları Kanunu’nun 89. maddesinde “Her derecedeki eğitim ve öğretim kurumları ile Üniversite ve Akademi (Askeri Akademiler dahil), okul, kurs veya yaygın eğitim yapan kurumlarda ve benzeri kuruluşlarda öğretmen veya öğretim üyesi bulunmaması halinde öğretmenlere, öğretim üyelerine veya diğer memurlara veyahut açıktan atanacaklara ücret ile ek ders görevi verilebilir. Ücretle okutulacak ders saatlerinin sayısı, ders görevi alacakların nitelikleri ve diğer hususlar ilgili Bakanlığın teklifi ve Bakanlar Kurulunun kararı ile tespit olunur, hükümleri yer almaktadır.
+Bu maddeye istinaden çıkarılan, ... kurumlarında sözleşmeli veya ek ders görevi ile görevlendirilecek uzman ve usta öğreticiler hakkında yönetmeliğin 5/2 maddesi uyarınca da, Uzman ve Usta Öğreticilerin 657 sayılı Devlet Memurları Kanununun 89 uncu maddesi uyarınca 02/12/1998 tarihli ve 98/12120 sayılı Bakanlar Kurulu Kararı ile yürürlüğe konulan ... Öğretmen ve Yöneticilerinin Ders ve Ek Ders Saatlerine İlişkin Esaslarda belirtilen miktarda ek ders görevi verilebileceği belirtilmiştir.
+Görev konusu kamu düzenine ilişkin olup, mahkemece kendiliğinden dikkate alınmalıdır.
+5521 sayılı İş Mahkemeleri Kanunu’nun 1. maddesi uyarınca İş Kanununa göre işçi sayılan kimselerle işveren veya işveren vekilleri arasında iş akdinden veya iş Kanununa dayanan her türlü hak iddialarından doğan hukuk uyuşmazlıklarının çözüm yeri iş mahkemeleridir.
+İş mahkemelerinin görev alanını hakim, tarafların iddia ve savunmalarına göre değil, 5521 sayılı İş Mahkemeleri Kanunu'nun 1. maddesini esas alarak belirleyecektir.
+Ayrıca belirtmek gerekir ki, işçinin İş Kanunu kapsamında kalmaması halinde iş mahkemesine açılan davada, davanın esastan reddi usule aykırıdır. Dava dilekçesinin görev nedeni ile reddi ve adli yargı görevli ise davanın görevli hukuk mahkemesine gönderilmesine karar verilmesi gerekir.
+İdari Yargının görevli olması halinde ise “dava dilekçesinin yargı yolu yanlışlığı nedeni ile reddine” karar verilmesi gerekir. İdari Yargı görevli ise gönderme kararı verilemez.
+Davacının dışarıdan ücretli usta öğretici olarak İlçe Milli Eğitim Müdürlüğü’nün istemi ve İlçe Kaymakamlığı’nın onayı ile görevlendirildiği, davacıya ücretlerinin 657 sayılı Devlet Memurları kanununun 89.maddesine uygun olarak Bakanlar Kurulunca çıkarılan kararlar uyarınca Maliye Bakanlığınca belirlenen ders ücretleriyle ödendiği anlaşılmaktadır.
+Davacının sosyal güvenlik hukuku yönünden Sosyal Sigortalar Kurumu kapsamında gösterilmesi iş sözleşmesi ile çalıştığını göstermez.
+Davacı 657 sayılı Yasanın 89. maddesinde belirtilen statü içinde ve Kaymakamlık onayı ile görevlendirilmiştir. Davacı ile davalı arasında iş sözleşmesi bulunmamaktadır. Taraflar arasındaki ilişkinin statü hukukuna tabi olduğunun kabulü gerekir. Aradaki hukuki ilişki iş sözleşmesi, bir başka anlatımla işçi-işveren ilişkisi olarak nitelenemez.
+Bu hukuki olguya göre uyuşmazlığın çözüm yeri idari yargı yeri olup, Mahkemece “dava dilekçesinin yargı yolu yanlışlığı nedeni ile reddine” karar verilmesi gerekirken uyuşmazlığın esası hakkında karar verilmesi hatalı olup, bozmayı gerektirmiştir.
+O halde davalı vekilinin bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve karar bozulmalıdır.
+SONUÇ: Temyiz olunan kararın yukarıda yazılı nedenlerle BOZULMASINA, bozma nedenine göre davalının diğer temyiz itirazlarının incelenmesine yer olmadığına, 09/12/2015 tarihinde oybirliğiyle karar verildi.
