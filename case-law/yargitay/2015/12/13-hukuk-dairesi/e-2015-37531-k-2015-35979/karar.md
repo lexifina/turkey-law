@@ -1,0 +1,7 @@
+13. Hukuk Dairesi 2015/37531 E. , 2015/35979 K.
+
+"İçtihat Metni"... vekili avukat ... ile 1-... vekili avukat ..., 2-... aralarındaki dava hakkında... Tüketici Mahkemesinden verilen 18.12.2012 gün ve .... sayılı hükmün davalılardan ... avukatı tarafından temyiz edilmesi üzerine dosya incelendi gereği konuşuldu.
+
+KARAR
+Dosyanın incelenmesinde, davanın kısmen kabulüne dair mahkeme kararının davalı vekilince temyiz edilmesine rağmen davalı asılın temyizden feragat ettiğine dair dilekçe verdiği, davacının da katılma yolu ile kararı temyiz ettiği, davalı asılın temyizden feragat dilekçesine kimlik bilgilerinin şerh verilmemesi nedeniyle bu eksikliğin tamamlanması için dosyanın Dairemizce mahkemesine geri çevrildiği, bu esnada davacı vekilinin de temyizden vazgeçme dilekçesi verdiği, mahkemece, dosyanın taraflarına temyiz gider avansının ödenmesi için muhtıra çıkarıldığı ve ancak taraflarca gider avansının ödenmediği, mahkemenin 24.6.2015 tarihli ek kararla gider avansının yatırılmaması nedeniyle davacının ve davalının temyiz isteminin reddine karar verilerek dosyanın temyiz edilmemesine rağmen res'en Dairemize gönderildiği anlaşılmış olup, mahkemenin temyiz isteminin reddine dair kararı temyiz edilmediği için ek kararın dairemizce incelenmesinin mümkün bulunmadığı ve bu bağlamda dairemizce bu aşamada yapılacak bir işlem olmadığından dosyanın mahkemesine iadesine karar verilmesi gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle; dosyanın mahalline GERİ ÇEVRİLMESİNE, 09/12/2015 gününde oybirliğiyle karar verild.
