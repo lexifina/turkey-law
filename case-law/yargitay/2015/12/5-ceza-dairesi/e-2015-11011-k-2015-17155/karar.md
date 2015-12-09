@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2015/11011 E. , 2015/17155 K.
+
+"İçtihat Metni"Tebliğname No : 5 - 2015/183266
+
+Resmi belgede sahtecilik, bilişim sistemleri banka veya kredi kurumlarının araç olarak kullanılması suretiyle dolandırıcılık suçlarından sanık F.. Ö..'in yapılan yargılanması sırasında; İstanbul 12. Ağır Ceza Mahkemesiyle Bursa 5. Ağır Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine göre her iki mahkemenin dava dosyaları arasında suç tarihleri ve olayları yönünden hukuki ve fiili irtibat bulunmamasına, dosyaların geldiği aşamaya ve onaylı örneklerinin getirilmesi olanağına göre; davaların birlikte yürütülmesinde yarar görülmediğinden, İstanbul 12. Ağır Ceza Mahkemesinin 2014/108 Esas sayılı dava dosyası ile Bursa 5. Ağır Ceza Mahkemesinin 2012/295 Esas sayılı dava dosyalarının BİRLEŞTİRİLMESİNE YER OLMADIĞINA, davaların ayrı ayrı yürütülmesine, Bursa 5. Ağır Ceza Mahkemesinin 2012/295 Esas, 2014/510 Karar sayılı BİRLEŞTİRME KARARININ KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 09/12/2015 tarihinde oybirliğiyle karar verildi.
