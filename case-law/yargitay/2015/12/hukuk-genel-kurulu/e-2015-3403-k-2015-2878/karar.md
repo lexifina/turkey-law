@@ -1,0 +1,6 @@
+Hukuk Genel Kurulu 2015/3403 E. , 2015/2878 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki "itirazın iptali" davasından dolayı, bozma üzerine direnme yoluyla; Bakırköy 2. Asliye Ticaret Mahkemesince verilen 08.05.2013 gün ve 2013/169 Esas, 2013/218 Karar sayılı kararın bozulmasını kapsayan ve Yargıtay Hukuk Genel Kurulundan çıkan 17.06.2015 gün ve 2014/15-11 Esas, 2015/1670 Karar sayılı ilamın, karar düzeltilmesi yoluyla incelenmesi davacı vekili tarafından verilen dilekçe ile istenilmiş olmakla; Hukuk Genel Kurulunca dilekçe, düzeltilmesi istenen ilam ve dosyadaki ilgili bütün kağıtlar okunduktan sonra gereği görüşüldü:
+Temyiz ilamında gösterilen gerektirici nedenlere göre 6217 sayılı Kanunun 30.maddesi ile 6100 sayılı Hukuk Muhakemeleri Kanununa eklenen “Geçici madde 3” atfıyla uygulanmakta olan 1086 sayılı Hukuk Usulü Muhakemeleri Kanununun 440.maddesinde sayılan sebeplerden hiçbirisine uygun olmayan karar düzeltme isteğinin REDDİNE, aynı Kanunun 442/3. ve 4421 sayılı Kanunun 4/b-1 maddeleri gereğince takdiren 248,00 TL para cezasının karar düzeltme isteyenden alınarak hazineye gelir kaydedilmesine, 492 sayılı Harçlar Kanunu uyarınca 57,60 TL. karar düzeltme harcı peşin alındığından başkaca harç alınmasına mahal olmadığına, 09.12.2015 gününde oybirliği ile karar verildi.
