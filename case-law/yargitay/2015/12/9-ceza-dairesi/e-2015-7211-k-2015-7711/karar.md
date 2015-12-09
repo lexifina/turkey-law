@@ -1,0 +1,11 @@
+9. Ceza Dairesi 2015/7211 E. , 2015/7711 K.
+
+"İçtihat Metni"Tebliğname No : 7 - 2011/182019
+Mahkemesi : Nazilli 2. Asliye Ceza
+Tarihi : 02.03.2011
+Numarası : 2010/798 - 2011/158
+Suç : Kenevir ekme
+
+Dosya incelenerek gereği düşünüldü:
+Sanıkta ekili halde kenevir ele geçirilemediği gibi, sanığın kenevir ektiğini belirttiği yerde herhangi bir araştırma ve inceleme yapılmadığı için kenevir kökü veya hasat artığı gibi bir maddi bulgu elde edilmediği, aradan geçen zaman nedeniyle elde edilmesinin de mümkün olamayacağının anlaşılması karşısında, atılı suçu işlediğine ilişkin soyut beyanı dışında, kuşku sınırlarını aşan, yeterli ve kesin delil bulunmayan sanığın kuşkudan sanık yararlanır ceza hukuku genel ilkeside gözetilerek beraati yerine mahkumiyetine karar verilmesi,
+Kanuna aykırı, sanığın temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu sebepten dolayı BOZULMASINA, 09.12.2015 tarihinde oybirliğiyle karar verildi.
