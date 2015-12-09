@@ -1,0 +1,14 @@
+15. Ceza Dairesi 2013/19305 E. , 2015/32037 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Nitelikli dolandırıcılık, resmi belgede sahtecilik
+HÜKÜM : TCK'nın 158/1-f-h-son, 62, 52/4, 53 ve 204/1, 62, 53. maddeleri gereğince mahkumiyet
+
+Nitelikli dolandırıcılık ve resmi belgede sahtecilik suçundan sanığın mahkumiyetine ilişkin hükümler, sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre sanık müdafiinin yerinde görülmeyen sair temyiz itirazlarının reddine, ancak;
+1- Sanığın, önceden doğmuş bir zarar veya doğmuş bir borç için hileli davranışlarda bulunması halinde zarar veya borç, kandırıcı nitelikteki davranışlar sonucu doğmayacağından dolandırıcılık suçunun oluşmayacağı, somut olayda; sanığın, yargılama konusu olan 10000 TL bedelli sahte çekin arkasını cirolayarak daha önceki bir borcundan dolayı katılana borcuna mahsuben verdiğinin anlaşılması karşısında, çekin önceden doğan borcu nedeniyle sonradan verildiği ve dolandırıcılık suçunun unsurlarının oluşmadığı gözetilmeden, sanığın beraati yerine yazılı şekilde mahkumiyetine karar verilmesi,
+Kabule göre de:
+a- Sonuç adli para cezası belirlenmesi gerekirken, yazılı şekilde nitelikli dolandırıcılık suçundan, 5275 sayılı Kanun'un 106. maddesinde öngörülen adli para cezası yerine çektirilecek hapis cezası süresinin belirlenmesi açısından, infazda tereddüt oluşturacak şekilde doğrudan haksız elde olunan yararın iki katı esas alınıp arttırım ve indirimlerin bu miktar üzerinden yapılması suretiyle sonuç olarak 17.660 TL yerine, 16.666 TL verilerek eksik ceza tayini,
+b- 5237 sayılı TCK'nın 53.maddesinin (1), (2), ve (4) numaralı fıkralarıyla ilgili olarak Anayasa Mahkemesi'nin verdiği 08.10.2015 tarihli ve E.2014/140, K.2015/85 sayılı kısmi iptal kararının, 24.11.2015 tarihli Resmi Gazete'de yayımlanarak yürürlüğe girdiğinden bu yönde değerlendirme yapılmaması,
+2-Sanık hakkında resmi belgede sahtecilik suçu yönünden hükmün açıklanmasının geri bırakılmasına yer olmadığına karar verilirken 5271, sayılı CMK'nın 231.maddesinde sayılan nesnel (objektif) ve öznel koşulların değerlendirilip buna ilişkin gerekçelerin gösterilmesi gerektiği gözetilmeden; "cezanın ertelenmesi nedeniyle" biçimindeki 5271 sayılı CMK'nın 231.maddesinin 6. fıkrasının a, b ve c bentlerinde belirtilen gerekçeleri içermediği için yasal olmayan gerekçeyle sanık hakkında aynı Kanunun 231/5.maddesinin uygulanmasına yer olmadığına karar verilmesi,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, 09/12/2015 tarihinde oybirliğiyle karar verildi.
