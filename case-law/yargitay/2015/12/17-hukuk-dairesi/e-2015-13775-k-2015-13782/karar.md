@@ -1,0 +1,8 @@
+17. Hukuk Dairesi 2015/13775 E. , 2015/13782 K.
+
+"İçtihat Metni"Davacılar ... vd ile davalılar ... Turizm Seyahat ve Taşımacılık Ltd. Şti., ... Otomotiv San ve Tic. A.Ş., ..., ... ... Sigorta A.Ş. arasındaki tazminat davası hakkında ... 12.Asliye Hukuk Mahkemesinin 08.10.2013 gün ve 2013/330-2013/465 esas-karar sayılı hükmün Dairenin 12.05.2015 gün ve 2014/2559 - 2015/7327 esas-karar sayılı kararı ile onanmasına karar verilmiş olup, süresi içinde davalı ... ve Tic Ltd. Şti vekili tarafından kararın düzeltilmesi istenilmiş olmakla, dosya incelendi, gereği düşünüldü:
+
+-K A R A R-
+
+1-6100 Sayılı HMK.nun geçici 3/2.maddesi delaletiyle, HUMK.nun 427/5, 440/III-1.maddesinde öngörülen karar düzeltme parasal sınırı 01.01.2015 tarihinden itibaren 12.690,00 TL'ye çıkarılmıştır. Karar düzeltmeye konu bölümün bu miktardan az olması durumunda karar düzeltilmesi yoluna gidilemez. Mahkeme hükmünde yer alan 4.000,00'er TL lik manevi tazminat kararlarına ilişkin hüküm anılan tarihten sonra incelenmekle, davalı ... Ltd.Şti vekilinin bu yönlereden karar düzeltme dilekçesinin REDDİNE,
+2-20.000,00'er TL manevi tazminat yönünden ise; Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilâmında benimsenen gerektirici sebeplere göre, 6100 sayılı HMK’nin geçici 3. maddesinin 2. fıkrası delaletiyle 1086 sayılı HUMK’nin 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteğinin REDDİNE, aynı Yasanın 442. maddesi uyarınca 251,00 TL para cezasının davalılardan alınarak Hazineye gelir kaydettirilmesine ve aşağıda dökümü yazılı 57,60 TL peşin harcın karar düzeltme harcına mahsubuna 10.12.2015 gününde oybirliğiyle karar verildi.
