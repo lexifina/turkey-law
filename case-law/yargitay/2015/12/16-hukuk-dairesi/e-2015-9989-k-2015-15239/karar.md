@@ -1,0 +1,8 @@
+16. Hukuk Dairesi 2015/9989 E. , 2015/15239 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+DAVA TÜRÜ : KADASTRO
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında ... Köyü çalışma alanında bulunan 143 ada 7 parsel sayılı 14.281,99 metrekare yüzölçümündeki taşınmaz kazandırıcı zamanaşımı zilyetliği nedeniyle ölü olduğu tutanağın beyanlar hanesinde belirtilen Ahmet Yalçın adına, 144 ada 1 parsel sayılı 5.446,27 metrekare yüzölçümündeki taşınmaz ise kazandırıcı zamanaşımı zilyetliği nedeniyle davalı ... adına tespit edilmiştir. Davacı ..., çekişmeli taşınmazların müşterek muristen intikal ettiği ve mirasçılar arasında terekenin taksim edilmediği iddiasına, davacı ... miras yoluyla gelen hakka dayanarak ayrı ayrı dava açmışlardır. Mahkemece yapılan yargılama sonunda davacı ...’nın davasının reddine, davacı ...’ın davasının kısmen kabulüne, çekişmeli 143 ada 7 parsel sayılı taşınmazdan fen bilirkişi raporunda (A) harfi ile gösterilen 2514,60 metrekare yüzölçümündeki bölümün ifrazı ile davacı ... ... adına, geri kalan kısmın tespit gibi tapuya tesciline, çekişmeli 144 ada 1 parsel sayılı taşınmazın tespit gibi tesciline karar verilmiş; hüküm, davacı ... tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı fazla yatırılan bakiye temyiz karar harcının temyiz eden davacıya iadesine, 10.12.2015 gününde oybirliği ile karar verildi.
