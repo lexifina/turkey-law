@@ -1,0 +1,17 @@
+20. Hukuk Dairesi 2015/13729 E. , 2015/12436 K.
+
+"İçtihat Metni"MAHKEMESİ : ...Ticaret Mahkemesi
+
+Taraflar arasındaki davada ... 1. Asliye Hukuk ile ... ... 8. Asliye Ticaret Mahkemelerince ayrı ayrı görevsizlik kararı verilmesi nedeniyle yargı yerinin belirlenmesi için gönderilen dosya içindeki tüm belgeler incelendi, gereği düşünüldü:
+
+K A R A R
+
+Dava, ... sigorta sözleşmesinden kaynaklanan rücuan tazminat istemine ilişkindir.
+Asliye Hukuk Mahkemesince, davacının sigorta şirketi olup davanın da 6102 sayılı TTK'nın 4. maddesine giren ticari dava olduğu gerekçesiyle görevsizlik yönünde hüküm kurulmuştur
+Asliye Ticaret Mahkemesi ise, davanın haksız fiilden kaynaklandığı, sigorta şirketinin halefiyet prensibine dayanarak dava açtığı belirtilerek görevsizlik kararı vermiştir.
+Somut olayda uyuşmazlık, 6762 sayılı Türk Ticaret Kanununun 1301. maddesi uyarınca, sigorta şirketi tarafından sigortalısına ödenen tazminatın, kusurlu olan davalıdan rücuan tahsiline ilişkindir.
+TTK m. 1301’de düzenlenen halefiyet, yasal, sınırlı ve cüz’î halefiyet niteliğindedir. Bu maddeden doğan halefiyet hakkına istinaden açılan veya açılacak olan dava, esas itibariyle sigortalının, kendisine zarar verene karşı açacağı tazminat davasının, onun halefi sıfatıyla sigortacı tarafından açılmasıdır. TTK'nın 1301. maddesi uyarınca sigortacı, sigorta bedelini ödedikten sonra hukuken sigorta ettiren yerine geçer ve dava, tazmin ettiği bedel nisbetinde sigortacıya intikal eder. Bu şekilde sigortalısının haklarına halef olan sigorta şirketinin, ödediği tazminat miktarınca hukuken sigortalı yerine geçerek açtığı rücû davası, aslında bir tazminat davası olup, bu niteliği itibariyle aynı zamanda şahsî nitelikte bir eda davasıdır. Burada sigortacı, sigorta ettiren yerine geçtiği için şahsî ve rücû ödediği bedelle sınırlı olduğundan dolayı da cüz'î haleftir.
+Sigortacının, sigortalıya ödediği tazminat oranında sigortalının yerine geçeceği ve onun kanunî halefi olacağı, ilke olarak 31.03.1954 gün ve 1953/18 E. - 1954/11 K. sayılı Yargıtay... ... Kararında da belirtilmiştir. 17.01.1972 tarih. ve 1970/2 E. - 1972/1 K. sayılı Yargıtay... ... Kararında da, sigortacının, zarara sebebiyet veren aleyhinde açtığı rücû davasının, kanundan doğan halefiyete dayandığı ve halef olanın, halefiyet yolu ile nasıl bir hak iktisap etmiş ise, o hakka sahip olacağı vurgulanmış; velhasıl sigorta ettirenin ne hakkı varsa bunların, şartları gerçekleşince sigortacıya geçeceği; sigortacının, sigorta ettirenin bütün def’ilerini üçüncü şahsa karşı ileri sürebileceği ve Borçlar Kanununun 44 üncü maddesine (TBK m.52) de dayanabileceği; tabiatıyla sigorta ettirenin olayda dava hakkı yoksa, sigortacıya da bu yönde bir hakkın intikal etmeyeceği açıklanmıştır.
+Diğer taraftan, Yargıtay... ... Genel Kurulunun 22.03.1944 tarihli ve 37 E - 9 K. Kararına göre de "Sigortacının sigorta poliçesinden münbais olmayıp kanundan aldığı bir salâhiyete istinaden ve haksız fiil sebebiyle alacaklı yerine kaim olarak hareket ettiği dâvada hukuk mahkemesine başvurması gerekir."
+Davacı ... şirketi olup, uyuşmazlık haksız fiilden kaynaklanmaktadır. Bu durumda uyuşmazlığın, ... 1. Asliye Hukuk Mahkemesinde görülüp, sonuçlandırılması gerekmektedir.
+SONUÇ: Yukarıda açıklanan nedenlerle; 6100 sayılı HMK'nın 21. ve 22. maddeleri gereğince ... 1. Asliye Hukuk Mahkemesinin YARGI YERİ OLARAK BELİRLENMESİNE 10/12/2015 tarihinde oy birliğiyle karar verildi.
