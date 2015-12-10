@@ -1,0 +1,8 @@
+15. Hukuk Dairesi 2015/2567 E. , 2015/6317 K.
+
+"İçtihat Metni"
+Davacı İ.. B.. ile davalı R.. B.. arasındaki davadan dolayı Ankara 21. Asliye Hukuk Hakimliğince verilen 28.05.2013 gün ve 2011/439-2013/244 sayılı hükmü bozan Dairemizin 24.02.2015 gün ve 2014/2454-2015/948 sayılı ilâmı aleyhinde davalı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+
+- K A R A R -
+
+Yargıtay ilâmında belirtilen gerektirici nedenler karşısında HUMK’nın 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteğinin REDDİNE ve HUMK’nın 442. maddesi hükmünce 248,00 TL para cezasının karar düzeltme isteyen davalıya yükletilmesine, 10.12.2015 gününde oybirliğiyle karar verildi.
