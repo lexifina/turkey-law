@@ -1,0 +1,7 @@
+10. Hukuk Dairesi 2014/21155 E. , 2015/21806 K.
+
+"İçtihat Metni"... adına Av. ... ile 1-... Başkanlığı adına Av. ... 2-... Gazeteciler ... A.Ş. adına Av. ... 3-... ... A.Ş. adına Av. ... aralarındaki dava hakkında ... 6. İş Mahkemesinden verilen 08.07.2014 günlü ve 2012/587 E. 2014/411 K. sayılı hükmün, davalılardan Bağımsız Gazeteciler Yayıncılık A.Ş. vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+1-Davalı ...Ş.'nin ticaret sicilden terkin edilip edilmediği, tüzelkişiliğinin devam edip etmeği, işyeri devri olup olmadığı hususlarının tespit edilebilmesi için ilgili ticaret sicil memurluğundan davalı şirkete ilişkin bilgi ve belgeler celbedilip, dosyaya eklendikten sonra;
+2-Davalı ...Ş. hakkında ...Fonu tarafından işlem yapılıp yapılmadığı, işyeri devrinin söz konusu olup olmadığı, devrin söz konusu olması halinde devralan şirketin unvanı ile dayanak ilgili bilgi ve belgelerin celbedilip, dosyaya eklendikten sonra;
+3- İşyeri devrinin söz konusu olması halinde devralan şirkete gerekçeli kararın yöntemince tebliğ edilerek, yasal temyiz süresi geçtikten ve gerektiğinde 6100 sayılı Hukuk Muhakemeleri Kanununun Geçici 3.maddesi gereğince, 1086 sayılı Hukuk Usulü Muhakemeleri Kanununun 432. maddesindeki prosedür işletildikten sonra;
+Gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, bu eksiklikler giderilip dosya geldikten sonra temyiz itirazlarının incelenmesine, 10.12.2015 gününde oybirliğiyle karar verildi.
