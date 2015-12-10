@@ -1,0 +1,5 @@
+19. Hukuk Dairesi 2015/7071 E. , 2015/16672 K.
+
+"İçtihat Metni"Davacı Ü.. A.. ek. Av. S.. E.. ile davalı :1-................... A.Ş. vek. Mersin Bölge Şubesi Av. E.. B.. 2- ............... Tic A.Ş.vek. Av. T.. K.. arasında görülen dava hakkında Denizli Asliye Ticaret Mahkemesinden verilen 27/11/2012 gün ve 2012/231-2012/493 E.K. Sayılı hükmün bozulmasına ilişkin Dairemizin 17/03/2014 gün ve 2014/408-2014/5157 E.K. sayılı ilamına karşı davalılardan .......................... A.Ş. vekili tarafından süresi içinde karar düzeltme yoluna başvurulmuş olmakla dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Yargıtay ilamında belirtilen gerektirici sebeplere göre, Hukuk Usulü Muhakemeleri Kanununun 440.maddesinde sayılan hallerden hiçbirisine uymayan davalılardan Türkiye Vakıflar Bankası A.Ş. vekilinin karar düzeltme isteminin REDDİNE, 5.20 TL harç ve takdiren 248.00 TL. para cezasının karar düzeltme isteyenden alınarak hazineye gelir kaydedilmesine, 10.12.2015 gününde oybirliğiyle karar verildi.
