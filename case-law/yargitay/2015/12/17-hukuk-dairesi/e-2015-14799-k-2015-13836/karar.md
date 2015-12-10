@@ -1,0 +1,5 @@
+17. Hukuk Dairesi 2015/14799 E. , 2015/13836 K.
+
+"İçtihat Metni"Davacı M.. T.. ile davalılar H.. O.., Adana B.. B.. ve ...... Sigorta A.Ş arasındaki dava hakkında, Adana 5. Asliye Hukuk Mahkemesi’nden verilen 17/09/2013 gün ve 2010/669 Esas-2013/523 Karar sayılı hükmün, Dairemizin 09.04.2015 tarih, 2013/19949 esas, 2015/5705 karar sayılı ilamı ile onanmasına karar verilmişti. Süresi içinde davalı Adana B.. B.. vekilince kararın düzeltilmesi istenilmiş olmakla, dosya incelendi, gereği düşünüldü:
+- K A R A R -
+Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilâmında benimsenen gerektirici sebeplere göre, 6100 sayılı Hukuk Muhakemeleri Kanunu'nun geçici 3. maddesinin 2. fıkrası delaletiyle 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu'nun 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteğinin REDDİNE, aynı Yasanın 442. maddesi uyarınca 251,00 TL para cezasının davalı Adana B.. B..ndan alınarak Hazineye gelir kaydettirilmesine ve aşağıda dökümü yazılı 57,60 TL peşin harcın karar düzeltme harcına mahsubuna 10/12/2015 tarihinde oybirliğiyle karar verildi.
