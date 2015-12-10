@@ -1,0 +1,6 @@
+15. Hukuk Dairesi 2015/2917 E. , 2015/6314 K.
+
+"İçtihat Metni"Davacı-birleşen davanın davalısı ......... İş Ortaklığı Ortakları ile davalı-birleşen davanın davacısı ... ilişkili kişi ... arasında çıkan anlaşmazlığın cözülmesi için seçilen ....., .........ve ........'dan oluşan hakem kurulu tarafından verilen 21.03.2014 tarih ve 2014/17 D.İş - 2014/18 sayılı hükmün duruşmalı olarak temyizen tetkiki taraf vekillerince istenmiş ve dosya....... Asliye Hukuk Mahkemesince 15/06/2015 tarihli yazı ile gönderilmiş olmakla duruşma için tayin edilen günde davacı-k.davalı vekili Avukat ..... ile davalı-k.davacı vekilleri ..........ve Av.... ve ilişikli kişi vekili Av. ..... geldi. Hazır bulunan taraflar avukatları dinlendikten sonra eksiklik nedeniyle mahalline iade edilen dosyadaki kağıtlar okundu işin gereği konuşulup düşünüldü:
+- K A R A R -
+
+Hakem yargılama sırasında davaya müdahale talebinde bulunan ve hakemlerce müdahale istemi reddedilen Batı Faktoring A.Ş'ye hakem kararının tebliğ edilerek temyiz süresinin beklenmesi, temyiz edilmesi halinde temyiz dilekçesinin eklenmesinden sonra dosyanın temyiz incelemesinin yapılmak üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, 10.12.2015 gününde oybirliğiyle karar verildi.
