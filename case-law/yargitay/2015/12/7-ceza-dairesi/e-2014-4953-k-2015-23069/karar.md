@@ -1,0 +1,16 @@
+7. Ceza Dairesi 2014/4953 E. , 2015/23069 K.
+
+"İçtihat Metni"Tebliğname No : 7 - 2014/6994
+MAHKEMESİ : Yüksekova 1. Asliye Ceza Mahkemesi
+TARİHİ : 28/05/2013 (asıl karar), 09/12/2013 (ek karar)
+NUMARASI : 2013/123 (E) ve 2013/333 (K)
+SUÇ : 5015 sayılı kanuna muhalefet
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+I-Gümrük İdaresi vekilinin temyizine göre yapılan incelemede;
+Sanığın eyleminin suç tarihi ve ele geçen eşyanın niteliği itibariyle 5015 sayılı Yasa kapsamında kaldığı cihetle, suçtan doğrudan zarar görmeyen gümrük idaresinin davaya katılma ve hükmü temyize yetkisi bulunmadığı gibi katılmasına karar verilmesi de hükmü temyiz yetkisi vermeyeceğinden, gümrük idaresi vekilinin vaki temyiz talebinin 5320 sayılı yasanın 8/1.maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK.nun 317.maddesi gereğince REDDİNE,
+II- Sanığın yüzüne karşı verilen karara yönelik olarak tefhimden itibaren yasa yoluna başvuru süresi başlayacağı halde hüküm fıkrasında "tebliğ/tefhim tarihinden itibaren" denilmek suretiyle yasa yolunda yanıltma yapıldığı ve gerekçeli kararın sanığa tebliğ edildiğine ilişkin tebligat parçasının da dosyada yer almadığı anlaşıldığından, yerel mahkemenin 9/12/2013 tarihli temyiz talebi süresinde olmadığından reddine ilişkin ek kararı hukuken geçersiz ve yok hükmünde kabul edilip kaldırılarak yapılan incelemede;
+Sanığın temyizine göre yapılan incelemede;
+Suç tarihi ve ele geçen eşyanın niteliği itibariyle sanığın eyleminin 5015 sayılı Kanunun ek 5/1. fıkrası kapsamında kaldığı Yargıtay 7. Ceza Dairesinin 2010/4405 E, 2013/4033 K sayılı bozma ilamında suçun sübutununda kabul edildiği gözetilmeden 5607 sayılı Yasa'ya muhalefetten yazılı şekilde hüküm kurulması, aleyhe temyiz bulunmadığından bozma nedeni yapılmamıştır.
+24.11.2015 günlü 29542 mükerrer sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren Anayasa Mahkemesi'nin 08.10.2015 tarih ve 2014/140 esas, 2015/85 sayılı iptal kararı ile 5237 sayılı TCK.nın 53.maddesinin bazı bölümlerinin iptal edilmesi nedeniyle, anılan maddenin yeniden değerlendirilmesinde zorunluluk bulunması,5237 sayılı TCK.nun 53. maddesinin 3. fıkrası uyarınca, aynı maddenin 1.fıkrasının (c) bendinin sanığın kendi altsoyu yönünden uygulanmamasına, altsoyu dışında kalanlarla ilgili bu hak ve yetkilerden ise cezanın infazı tamamlanıncaya kadar yoksun bırakılmasına karar verilmesi gerektiği gözetilmeden, yazılı şekilde hüküm tesisi,
+Yasaya aykırı, sanığın temyiz itirazları bu nedenlerle yerinde görüldüğünden ve bu hususlar yeniden yargılamayı gerektirmediğinden, 5320 sayılı Yasa'nın 8/1.maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK.nun 322.maddesi uyarınca, hükümden TCK.nın 53.maddesinin uygulanmasına ilişkin bölümün çıkarılması, yerine 24/11/2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanan Anayasa Mahkemesinin 08/10/2015 tarih ve 2014/140 E., 2015/85 K. sayılı kararındaki iptal edilen hususlar gözetilerek, 5237 sayılı TCK’nın 53/1-2-3 madde fıkralarının (“e” bendi dışında) tatbikine,” ifadesinin eklenmesi ve sair kısımların aynen bırakılması suretiyle hükmün DÜZELTİLEREK ONANMASINA, 10.12.2015 tarihinde oybirliğiyle karar verildi.
