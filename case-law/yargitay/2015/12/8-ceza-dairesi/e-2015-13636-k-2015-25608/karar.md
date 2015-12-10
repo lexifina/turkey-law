@@ -1,0 +1,10 @@
+8. Ceza Dairesi 2015/13636 E. , 2015/25608 K.
+
+"İçtihat Metni"Tebliğname No : 8 - 2015/297294
+
+6136 sayılı Yasaya aykırılık suçundan sanık H.. G.. hakkında 24.09.2009 tarihli verilen hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanmasına ve 6136 sayılı Yasanın 13/1. madde ve fıkrası uyarınca hükümlülüğüne dair; ANTALYA 12. Asliye Ceza Mahkemesinin 21.05.2015 gün, 2015/69 esas, 2015/414 karar sayılı hükmün süresi içinde Yargıtay'ca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+Gereği görüşülüp düşünüldü:
+TCK.nun 53. maddesinin uygulanması ile ilgili olarak 24.11.2015 tarih ve 29542 sayılı Resmi Gazetede yayımlanarak yürürlüğe giren Anayasa Mahkemesi'nin 08.10.2015 tarih ve 2014/140 esas-2015/85 sayılı kararının infaz aşamasında gözetilmesi mümkün görülmüştür.
+Bozmaya uyularak; yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin soruşturma sonucunda oluşan inanç ve takdirine, suçun oluşumuna ve niteliğine uygun kabul ve uygulamasına, hukuka uygun, yasal ve yeterli olarak açıklanan gerekçeye göre sanığın, yerinde görülmeyen sair temyiz itirazlarının reddine, ancak:
+İnfaza olanak verecek biçimde emanette kayıtlı suça konu tabanca ve eklerinin müsaderesine karar verilmesi gerekirken, ortadan kalkan önceki karardan bahisle yazılı biçimde hüküm kurulması,
+Yasaya aykırı ise de, yeniden yargılama yapılmasını gerektirmeyen bu hususun, 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nun 322. maddesi gereğince düzeltilmesi mümkün bulunduğundan, hükümden müsadere hususunda karar verilmesine yer olmadığına ilişkin bölüm çıkarılarak yerine "emanetin 2009/2114 sırasında kayıtlı tabanca ve eklerinin TCK.nun 54. maddesi uyarınca müsaderesine" ibaresinin yazılması suretiyle sair yönleri usul ve yasaya uygun olan hükmün (DÜZELTİLEREK ONANMASINA), 10.12.2015 gününde oybirliğiyle karar verildi.
