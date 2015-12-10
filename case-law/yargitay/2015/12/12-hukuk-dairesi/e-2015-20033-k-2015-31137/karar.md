@@ -1,0 +1,10 @@
+12. Hukuk Dairesi 2015/20033 E. , 2015/31137 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki alacaklı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Alacaklı tarafından kambiyo senetlerine mahsus haciz yoluyla başlatılan takipte, borçlu, emekli maaşına konulan haczin kaldırılmasını talep etmiş olup, mahkemece emekli maaşı üzerine konan haczin tamamen kaldırılmasına karar verilmiştir.
+İcra mahkemesince verilen kararlar, kural olarak maddi anlamda kesin hüküm teşkil etmemekle birlikte, aynı takip dosyası nedeniyle, aynı taraflar arasında ve aynı konuda daha önce verilen icra mahkemesi kararları, kesinleşmek koşuluyla sonraki şikayet yönünden kesin hüküm teşkil ederler.
+Somut olayda, borçlunun, daha önce de emekli maaşına konulan haczin kaldırılması için icra mahkemesine başvurduğu ve ... İcra Hukuk Mahkemesi'nin 23/11/2005 tarih ve 2005/555 E.-562 K. sayılı kararı ile “şikayetin kabulüne, .... icra Müdürlüğü'nün 12/01/2004 tarihli işleminin, davacının talebi ile bağlı kalınarak kısmen iptali ile davacının maaşı üzerindeki haczin 1/4'ü baki kalmak üzere haczin kaldırılmasına” karar verildiği, kararın 23/12/2005 tarihinde kesinleştiği görülmüştür.
+Bu durumda anılan icra mahkemesi kararı aynı konuda yapılan diğer şikayet yönünden kesin hüküm teşkil edeceğinden, mahkemece kesin hüküm nedeniyle şikayetin reddine karar verilmesi gerekirken, yazılı şekilde hüküm tesisi isabetsizdir.
+SONUÇ : Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366. ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 10/12/2015 gününde oybirliğiyle karar verildi.
