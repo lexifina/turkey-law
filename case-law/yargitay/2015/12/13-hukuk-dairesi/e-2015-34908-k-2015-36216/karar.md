@@ -1,0 +1,12 @@
+13. Hukuk Dairesi 2015/34908 E. , 2015/36216 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki alacak davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın reddine yönelik olarak verilen hükmün süresi içinde davacı avukatınca temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+KARAR
+
+Davacı, avukat olduğunu, davalılar ile avukatlık sözleşmesi imzalayarak davalılara vekaleten dava açıp yürüttüğünü, davanın lehlerine sonuçlanması üzerine vekalet ücreti ödememek için haksız olarak kendisini azlettiklerini, vekalet ücretinin ödenmediğini ileri sürerek, fazlası saklı kalmak üzere 30.000 TL vekalet ücreti alacağının faiziyle birlikte davalılardan tahsilini istemiştir.
+Davalılar, davanın reddini dilemişlerdir.
+Mahkemece davanın vekalet sözleşmesinden kaynaklandığı, davaya bakma görevinin Tüketici Mahkemesine ait olduğu gerekçesiyle dava dilekçesinin görev yönünden reddine, yargılamanın görevli ve yetkili ...Nöbetçi Tüketici Mahkemesinde görülmesine karar verilmiş; hüküm, davacı tarafından temyiz edilmiştir.
+Davacı avukat eldeki davada ödenmeyen vekalet ücreti alacağının davalılardan tahsilini istemekte olup, bu husustaki ihtilafın taraflar arasındaki vekalet akdinden kaynaklandığı hususunda duraksama bulunmamaktadır. Dava, 29.9.2011 tarihinde açılmış olup, dava tarihi itibariyle 4077 sayılı yasa yürürlüktedir. 4077 sayılı yasanın yürürlükte bulunduğu dönemde ise vekalet akdi ve bu ilişkiden kaynaklanan uyuşmazlıklar Tüketici Yasası kapsamı dışında bulunmaktadır. Öte yandan 28.5.2014 tarihinde yürürlüğe giren 6502 sayılı yasanın geçici 1.maddesinde "bu kanunun yürürlüğe girdiği tarihten önce açılmış olan davalar açıldıkları mahkemelerde görülmeye devam eder" hükmü mevcut olup, bu hüküm uyarınca 6502 sayılı yasada düzenlenen vekalet akdi hususunda Tüketici Mahkemesinin görevli olabilmesi için davanın 28.5.2014 tarihinden sonra açılması zorunludur. Eldeki dava 4077 sayılı yasa yürürlükte iken açıldığından davaya bakma görevi dava tarihinde mevcut düzenlemeye göre genel mahkemeye ait olduğundan, mahkemece işin esasına girilerek hasıl olacak sonuca göre karar verilmesi gerekirken yanlış değerlendirme ile yazılı şekilde görevsizlik kararı verilmiş olması usul ve yasaya aykırıdır. Bozmayı gerektirir.
+SONUÇ: Yukarıda açıklanan nedenlerle temyiz olunan kararın BOZULMASINA, peşin alınan 27,70 TL harcın istek halinde iadesine, HUMK’nun 440/III-2 maddesi uyarınca karar düzeltme yolu kapalı olmak üzere, 10/12/2015 gününde oybirliğiyle karar verildi.
