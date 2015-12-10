@@ -1,0 +1,7 @@
+23. Ceza Dairesi 2015/20390 E. , 2015/7968 K.
+
+"İçtihat Metni"
+Sanık ...'ın TCK'nın 57/1, 62, 53/1 maddeleri gereğince 10 ay hapis cezası ile cezalandırılmasına dair Pazar Asliye Ceza Mahkemesi'nin 14.06.2011 tarihli ve 2009/195 esas, 2011/220 sayılı kararı düzeltilerek onama talebine dayanılarak dava dosyası Yargıtay Cumhuriyet Başsavcılığının 18.05.2013 tarihli tebliğnamesiyle dairemize gönderilmiş, Dairemizin 08.10.2015 tarih ve 2015/2894 Esas, 2015/4910 sayılı kararıyla hükmün bozulmasına karar verilmiştir.
+6352 sayılı Yargı Hizmetlerinin Etkinleştirilmesi Amacıyla Bazı Kanunlarda Değişiklik Yapılmasına ve Basın Yoluyla İşlenen Suçlara İlişkin Dava ve Cezaların Ertelenmesi Hakkında Kanun'un yürürlüğe girmesi üzerine anılan Kanun'un 99. maddesiyle değişik 5271 sayılı CMK'nın 308. maddesi uyarınca Yargıtay Cumhuriyet Başsavcılığı'ndan yapılan itiraz üzerine dosya incelenerek gereği görüşülüp düşünüldü.
+Üst Cumhuriyet Savcısının sanığın gerçekleştirdiği 2. eylemin teşebbüs aşamasında kaldığını bu nedenle bozulmasını talep etmesi karşısında sanık hakkında aleyhe temyiz bulunduğu anlaşıldığından Yargıtay Cumhuriyet Başsavcılığı'nın itiraz dilekçesinde ileri sürülen düşünce yerinde görülmediğinden REDDİNE,
+Dairemizin 08/10/2015 tarih ve 2015/2894 esas, 4910 K. sayılı kararının KALDIRILMASINA YER OLMADIĞINA, itirazın incelenmesi için dosyanın Yargıtay Ceza Genel Kurul Başkanlığına sunulmak üzere Yargıtay Cumhuriyet Başsavcılığı'na GÖNDERİLMESİNE, 10/12/2015 tarihinde oybirliğiyle karar verildi.
