@@ -1,0 +1,9 @@
+11. Hukuk Dairesi 2015/14313 E. , 2015/13354 K.
+
+"İçtihat Metni"MAHKEMESİ : ..... ASLİYE HUKUK MAHKEMESİ
+TARİHİ : 30/09/2015
+NUMARASI : 2014/562-2015/477
+
+Taraflar arasındaki dava, işyeri sigorta poliçesinden kaynaklı alacak istemine ilişkindir.
+Uyuşmazlığın niteliğine ve tarafların sıfatına göre, dosyanın temyiz incelemesi Yargıtay 17. Hukuk Dairesi'nin görevine girmektedir.
+SONUÇ: Yukarıda açıklanan nedenlerle, dosyanın işbölümü yönünden bir karar verilmek üzere Hukuk İşbölümü İnceleme Kurulu'na GÖNDERİLMESİNE, 10.12.2015 tarihinde oybirliğiyle karar verildi.
