@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2015/1706 E. , 2015/19147 K.
+
+"İçtihat Metni"Mahkemesi : Asliye Ceza Mahkemesi
+Suç : Taksirle öldürme
+
+Taksirle öldürme suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii ve katılanlar vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafiinin ve katılanlar vekilinin sair temyiz itirazlarının reddine, ancak;
+1- Sanık ile ölen ...ve tanık ...'ın arkadaş oldukları, zaman zaman birlikte ava gittikleri, olay gününden bir gün önce de ertesi gün ava gitmeyi kararlaştırdıkları, olay tarihinde sabah saat 08:00 sıralarında birlikte ava çıktıkları,... mahallesi denilen dağlık kesimde çoğu zaman birbirlerinden uzaklaşarak 2 saat kadar dolaştıkları, saat 10:30 sıralarında sanık ...'ın ayakta dik durarak geçişi mümkün olmayan, 1 metre kadar yüksekliği bulunan, bu sebeple eğilerek geçilmek zorunda olunan, yoğun ağaç ve çalılık bir alandan geçmekte olan arkadaşı ...'ı av hayvanı zannederek ateş ederek ölümüne sebep olduğu olayda; kusur durumu, meydana gelen zararın ağırlığı dikkate alınıp, iki sınır arasında temel ceza belirlenirken, suçun işleniş biçimi, failin taksire dayalı kusurunun yoğunluğu, maddede öngörülen cezanın üst sınırı nazara alınmak suretiyle, adalet ve hakkaniyet kurallarına uygun şekilde asgari hadden uzaklaşmak suretiyle ceza tayini gerektiğinin gözetilmemesi,
+2-Sanık hakkında TCK'nın 85/1. ve 22/3. maddeleri gereğince tayin edilen 2 yıl 8 ay hapis cezasından TCK'nın 62. maddesi gereğince indirim yapılırken, 2 yıl 2 ay 20 gün yerine, hesap hatası sonucu 1 yıl 14 ay 20 gün hapis cezası belirlenmesi,
+Kanuna aykırı olup, katılanlar vekilinin temyiz itirazları bu nedenle yerinde görüldüğünden hükmün bu sebepden dolayı 5320 sayılı Kanunun 8/1. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince BOZULMASINA, 10.12.2015 tarihinde oybirliğiyle karar verildi.
