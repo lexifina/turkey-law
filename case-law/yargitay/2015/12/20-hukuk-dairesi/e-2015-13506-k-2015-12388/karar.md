@@ -1,0 +1,16 @@
+20. Hukuk Dairesi 2015/13506 E. , 2015/12388 K.
+
+"İçtihat Metni"MAHKEMESİ : ...Kadastro Mahkemesi
+
+Taraflar arasındaki davanın yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı ... tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+
+K A R A R
+
+Kadastro sırasında ... ilçesi, ... köyü 170 ada 1 parsel sayılı 8899,13 m2 yüzölçümündeki taşınmaz, tarla niteliğiyle belgesizden davalı adına tesbit edilmiştir.
+Davacı ... vekili, çekişmeli taşınmazın eski ... yerleşim alanı olduğundan ... ... Kanunları uyarınca ... adına tescil edilmesi gerektiğini, 3402 sayılı Kanunun 18. maddesinin ikinci fıkrası uyarınca bu yerlerin kazandırıcı zamanaşımı yoluyla kazanılmayacağından tesbitin iptali ile çekişmeli taşınmazın ... adına tesciline karar verilmesini talep etmiştir.
+Mahkemece yargılama sırasında verilen kesin süre içinde gider avansı yatırılmadığından ... vekili tarafından açılan davanın HMK'nın 115/2. maddesi uyarınca usulden reddine karar verilmiş; davalı ... vekilinin temyizi üzerine, hüküm, Yargıtay 7. Hukuk Dairesinin 10/12/2012 tarih ve 2012/9033 E. - 2012/9009 K. sayılı kararı ile bozulmuştur.
+Hükmüne uyulan bozma kararında özetle; "Davacı ... vekilinin yargılama sırasında niza konusu yerlere ait Temmuz 289, Mayıs 291 ve Kanunievvel 325 tarihli tapu kayıtları ile 1937 tarihli vergi kayıtlarının olduğunu bildirerek 2 sayfadan oluşan vergi kayıtlarını dosyaya ibraz ettiği, mahkemece de tapu kayıtları yerel tapu sicil müdürlüğünden bilirkişi eliyle tercüme ettirilerek dosyaya getirtildiğine göre, bu durumda mahkemece davacı ...nin bu kayıtlardan hangilerine dayandığı belirlenerek, dayanılan kayıtların kadastro tespiti sırasında hangi taşınmaz veya taşınmazlara revizyon gördüğü tespit edilmeli, revizyon gördüğü taşınmazlara ait kadastro tesbit tutanak örnekleri getirtilmeli, tapu kaydına dayanıldığı taktirde bu kayıt yerel tapu sicil müdürlüğü ve ... ... Genel Müdürlüğü ... Daire Başkanlığından tüm geldi ve gittileri ve varsa haritası ile birlikte vergi kayıtları ise Özel İdare Müdürlüğünden getirtilmelidir. Mahkemece bu doğrultuda bir araştırma yapılmadığı dikkate alındığında, dosyanın keşfe hazır hale geldiğinden söz edilemeyeceğinden 08.02.2012 tarihli ara kararın kesin önel sonuçlarının uygulanmasını gerektirecek nitelikte olmadığı"na değinilmiştir.
+Mahkemece, bozma kararına uyulduktan sonra, davanın reddi ile 170 ada 1 sayılı parselin aynı vasıf ve nitelikte tespit gibi tapuya tesciline karar verilmiş, hüküm davacı ... tarafından temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya göre dava, kadastro tespitine itiraza ilişkindir.
+Çekişmeli taşınmazın bulunduğu yerde 5304 sayılı Kanun hükümlerine göre yapılan orman kadastrosu çalışmaları bulunmaktadır.
+Dosya kapsamına, kararın dayandığı gerekçeye, toplanan delillere göre ...nin dayandığı tapu kayıtlarının dava konusu taşınmaza uymadığı ve davalı yararına zilyetlikle kazanma koşullarının oluştuğu anlaşıldığından, yerinde görülmeyen temyiz itirazlarının reddiyle, usûl ve kanuna uygun olan hükmün ONANMASINA, Harçlar Kanununun değişik 13/j maddesi gereğince harç alınmasına yer olmadığına 10/12/2015 gününde oy birliği ile karar verildi.
