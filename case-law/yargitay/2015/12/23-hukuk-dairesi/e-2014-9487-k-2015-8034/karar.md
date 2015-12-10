@@ -1,0 +1,10 @@
+23. Hukuk Dairesi 2014/9487 E. , 2015/8034 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Ticaret Mahkemesi
+
+-KARAR-
+
+Temyiz dilekçesinin verilme usulü HUMK'nın 434. maddesinde açıklanmış olup, buna göre harca tabi ise temyiz dilekçesinin temyiz defterine kayıt ettirilip, temyiz harcının yatırılmış olması gerekmektedir. Temyiz defterine kayıt ettirilip,harcı alınmayan temyiz dilekçeleri bakımından çözüm getiren 21.05.1985 gün ve 1984/5 Esas,1985/1 Karar sayılı Yargıtay İçtihadı Birleştirme Kararında, harca tabi olmasına rağmen hesap edilip ilgilisinden alınmadan temyiz defterine kaydedilen temyiz dilekçeleri hakkında da HUMK`nın 434/3. maddesinde öngörülen eksik harç ödenmesi ile ilgili işlemin kıyasen uygulanması ve bu durumda temyiz isteminin, temyiz defterine kaydedildiği tarihte yapılmış sayılması gerektiği açıklanmıştır.
+Asıl ve birleşen davada davalı-karşı davada davacı vekilince, her 3 dava yönünden kurulan hüküm temyiz edildiği halde, sadece asıl dava yönünden temyiz yoluna başvurma harcı ile nisbi temyiz karar harcı yatırılmış, birleşen dava yönünden yatırılması gererken temyiz yoluna başvurma harcı ve nisbi temyiz karar harcı ile karşı dava yönünden yatırılması gereken temyiz yoluna başvurma harcı ile maktu temyiz karar harcının yatırılmadığı anlaşılmıştır. Oysa, 03.04.2012 tarihinde yürürlüğe giren Hukuk Muhakemeleri Kanunu Yönetmeliği'nin 48. maddesi uyarınca temyiz dilekçesinin süresinde temyiz kaydı yapılmış ise de, asıl ve birleşen ve karşı dava için ayrı ayrı temyiz başvuru ve temyiz karar harcının yatırılması gerekmektedir. Hükmü temyiz eden asıl davada davacı-birleşen davada davalı-karşı davacı vekili tarafından, anılan harçlar yatırılmışsa buna ilişkin belgenin eklenmesi, yatırılmamışsa anılan harçları yatırması için anılan vekile HUMK'nın 434/3. maddesi uyarınca muhtıra çıkarılması, yatırılmaması halinde harçları yatırılmayan dava yönünden mahkemece aynı madde hükmü uyarınca bir karar verilmesi için dosyanın yerel mahkemesine geri çevrilmesi gerekmiştir.
+SONUÇ:Yukarıda açıklanan nedenlerle, dosyanın yerel mahkemesine GERİ ÇEVRİLMESİNE, 10.12.2015 tarihinde oybirliğile karar verildi.
