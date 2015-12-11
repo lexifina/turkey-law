@@ -1,0 +1,11 @@
+12. Hukuk Dairesi 2015/17561 E. , 2015/31340 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki alacaklılar tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+Alacaklı tarafından genel haciz yolu ile ilamsız icra takibine başlandığı, borca itiraz üzerine takibin durdurulduğu, alacaklının, icra mahkemesine başvurusunda icra dosyasında şirket adına borca itiraz eden kişinin şirketin yetkili temsilcisi olmadığını ileri sürerek, usulsüz itirazın reddi ile takibin devamına karar verilmesini talep ettiği, mahkemece istemin reddine karar verildiği görülmektedir.
+İİK'nun 62. maddesi uyarınca; genel haciz yoluyla yapılan takibe karşı itiraz etmek isteyen borçlu, itirazını, ödeme emrinin tebliği tarihinden itibaren 7 gün içerisinde dilekçe veya sözlü olarak icra dairesine bildirmeye mecburdur.
+Tüzel kişiler aleyhine yapılan takiplerde, borçlu tüzel kişinin organı (temsilcisi) ödeme emrine itiraz edebilir.
+Somut olayda, borçlu şirket adına icra dairesine verilen 27.11.2014 havale tarihli itiraz dilekçesinde borçlu şirket adına borçlu şirketin yetkili temsilcisi olmayan ...'ın itiraz ettiği, borçlu şirketi temsil ve...'nın yetkili olduğu görülmektedir. Bu durumda borçlu şirketin süresi içinde icra dairesine yaptığı geçerli bir itiraz olmadığından icra dairesince takibin devamına karar verilmesi gerekirken takibin durdurulmuş olması, "bir hakkın yerine getirilmemesi" niteliğinde olup, İİK.nun 16/2. maddesi uyarınca süresiz olarak şikayet konusu edilebilir.
+O halde; mahkemece, şikayetin kabulüne karar verilmesi gerekirken reddi yönünde hüküm tesisi isabetsizdir.
+SONUÇ : Alacaklıların temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 11.12.2015 gününde oybirliğiyle karar verildi.
