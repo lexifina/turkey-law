@@ -1,0 +1,15 @@
+23. Hukuk Dairesi 2015/1586 E. , 2015/8052 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasında görülen alacak davası sonucunda verilen hükmün onanmasına ilişkin Dairemizin 13.10.2014 gün ve 2666 Esas, 6235 Karar sayılı ilamının karar düzeltme yoluyla incelenmesi davalılar vekili tarafından istenilmekle, dosya incelendi, gereği görüşüldü.
+
+- KARAR -
+
+Davacı vekili, müvekkilinin paydaşı olduğu taşınmaz üzerinde inşaat yapmak üzere dava dışı .... ile arsa payı karşılığı inşaat sözleşmesi yapıldığın, müvekkilinin daire farkı nedeniyle arsa payı devri yanında 29.000,00 TL ödemeyi kabul ederek bono verdiğini, sözleşme öncesi görüşmelerin yüklenici adına davalılar ... ve ... ile yapıldığını, davalıların kendilerini dava dışı yüklenici olarak tanıttıklarını, sözleşmenin yüklenici adına vekaletten davalı ... tarafından imzalandığını, anılan kişilerin aynı zamanda davalı şirketin temsilcisi ve ortakları olduklarını, daha sonra müvekkilinin borçlu olduğu miktardan mahsup edilmek üzere ...plakalı aracın 19.000,00 TL bedel ile davalı şirkete devredildiğini, devir bedelinin alınmadığını, arsa payı karşılığı inşaat sözleşmesinin arsa maliki ile yükleniciler arasında yapılan sözleşmeyle feshedilerek tarafların bir birini ibra ettiğini, verilen bonoların geri alındığını, diğer şirketlere verilen araçların iadesinin kararlaştırıldığını, ihtara rağmen araç bedelinin iade edilmediğini ileri sürerek, aracın aynen iadesi veya araç bedeli olan 19.100,00 TL ile satım tarihinden teslim tarihine kadar geçen süre için aylık 1.000,00 TL kira bedelinin faiziyle birlikte tahsiline karar verilmesini talep ve dava etmiştir.
+Davalılar vekili, davanın reddini istemişlerdir.
+Mahkemece, davacının da aralarında bulunduğu arsa sahipleri ile dava dışı .... arasında yapılan arsa payı karşılığı inşaat sözleşmesi düzenlendiği, davacının daire farkı nedeniyle aracını davalı şirkete devrettiği, sözleşmenin ifa edilmediği, tarafların 08.05.2010 tarihli protokol ile arsa payı karşılığı inşaat sözleşmesini feshederek aldıklarını geri vermeyi kararlaştırdıklarından bedelsiz devredilen araç bedelinin sözleşmenin feshi nedeniyle iadesi gerektiği, gerçek kişi davalıların da sözleşme öncesi aşamada arsa sahiplerine güven telkin ederek ve yüklenici izlenimi vererek devri sağladıkları gerekçesiyle davanın kısmen kabulü ile 19.000,00 TL'nin temerrüt faiziyle birlikte davalılardan tahsiline dair verilen karar, davalılar vekilinin temyiz istemi üzerine, Dairemizin 13.10.2014 tarih ve 2014/2666 E., 6235 K. sayılı ilamıyla onanmıştır.
+Bu kez, davalılar vekili karar düzeltme isteminde bulunmuştur.
+Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre, HUMK'nın 440. maddesinde sayılan hallerden hiçbirisine uymayan karar düzeltme isteminin reddi gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, davalılar vekilinin karar düzeltme isteminin REDDİNE, 5,20 TL harç ve takdiren 248,00 TL para cezasının karar düzeltme isteyenden alınarak Hazine'ye gelir kaydedilmesine, 11.12.2015 tarihinde oybirliğiyle karar verildi.
