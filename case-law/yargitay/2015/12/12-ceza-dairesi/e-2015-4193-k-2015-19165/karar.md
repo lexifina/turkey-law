@@ -1,0 +1,8 @@
+12. Ceza Dairesi 2015/4193 E. , 2015/19165 K.
+
+"İçtihat Metni"Mahkemesi : Asliye Ceza Mahkemesi
+Suç : 2863 Sayılı Kanuna Aykırılık
+
+2863 sayılı Kanuna aykırılık suçundan sanık hakkında açılan kamu davasının ortadan kaldırılmasına ilişkin hüküm, katılan vekili tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü:
+...Yüksek Kurulu'nun 14/07/1979 tarih ve 11395 sayılı kararı ile korunması gerekli kültür varlığı olarak tescil edilen taşınmazda yapılan denetimler sonucunda, ön bahçeden yan bahçeye geçişi sağlayan 1,50 x 3,50 m ebatlarında 2,70 m yüksekliğinde betonarme merdiven yapıldığının 29/06/2007 tarihli yapı tatil zaptı ile tespit edilmesi üzerine sanık ... hakkında dava açıldığı, ... Koruma Kurulu'nun 28/07/2009 tarih ve 3824-2 sayılı kararı ile, .... Noterliği'nin 10/03/2009 tarih ve 5890 sayılı muvaffakatname sureti ve aynı noterliğin düzenlediği 21/07/2009 tarih ve 15704 sayılı taahhütname doğrultusunda proje müellifi değişikliğinin uygun olduğuna, uygulamadan bu tarihten itibaren yeni müellifin sorumlu olmasına karar verildiği, dosya kapsamında mevcut 10/03/2009 tarihli muvaffakatname incelendiğinde, yeni müellifin sanık ... olduğunun anlaşıldığı, tüm bilgi ve belgeler değerlendirildiğinde, yapı tatil zaptının düzenlendiği 29/06/2007 tarihinde proje müellifi olmadığı anlaşılan ve atılı suçu işlemediği sabit olan sanık hakkında beraat kararı verilmesi gerektiği gözetilmeksizin yazılı şekilde hüküm tesis edilmesi,
+Kanuna aykırı olup, katılan vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu sebepten dolayı 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince isteme uygun olarak BOZULMASINA, 11/12/2015 tarihinde oybirliğiyle karar verildi.
