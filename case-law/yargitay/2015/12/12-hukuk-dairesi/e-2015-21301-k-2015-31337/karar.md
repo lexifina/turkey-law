@@ -1,0 +1,10 @@
+12. Hukuk Dairesi 2015/21301 E. , 2015/31337 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki alacaklı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Sair temyiz itirazları yerinde değil ise de:
+Alacaklı tarafından çeke dayalı olarak kambiyo senetlerine mahsus haciz yoluyla başlatılan takipte borçlunun imzaya itiraz ettiği, mahkemece alınan rapor doğrultusunda imzaya itirazın kabulüne ve takibin iptaline karar verildiği anlaşılmıştır.
+İİK.nun 170/3.maddesine göre, icra mahkemesi aynı Kanunun 68/a maddesine göre yapacağı inceleme sonunda inkar edilen imzanın borçluya ait olmadığı kanaatine varırsa itirazın kabulü ile birlikte takibin durdurulmasına ve 4. fıkra uyarınca alacaklının senedi takibe koymada kötü niyeti veya ağır kusuru bulunduğu takdirde, borçlu yararına takip konusu alacağın %20’sinden aşağı olmamak üzere tazminata ve alacağın %10’u oranında para cezasına karar verir.
+İmzaya itirazın kabulü halinde İİK'nun 170/3. maddesi gereğince takibin durdurulmasına karar verilmesi gerekirken, takibin iptaline hükmolunması isabetsiz olup, kararın belirtilen nedenlerle bozulması gerekir ise de, anılan yanlışlıkların giderilmesi yeniden yargılama yapılmasını zorunlu kılmadığından kararın düzeltilerek onanması gerekmiştir.
+SONUÇ : Alacaklının temyiz itirazlarının kısmen kabulü ile ...İcra Hukuk Mahkemesi'nin 19.02.2015 tarih ve 2012/16 E.-2015/10 K. sayılı kararının hüküm bölümünün (1) nolu bendinde yer alan "iptaline" sözcüğünün karar metninden çıkartılmasına, yerine "durdurulmasına" sözcüğünün yazılmasına, kararın düzeltilmiş bu şekliyle İİK'nun 366. ve HUMK’nun 438. maddeleri uyarınca (ONANMASINA), mahkeme kararı düzeltilerek onandığından harç alınmasına yer olmadığına, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 11.12.2015 gününde oybirliğiyle karar verildi.
