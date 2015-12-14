@@ -1,0 +1,17 @@
+17. Hukuk Dairesi 2014/2801 E. , 2015/14091 K.
+
+"İçtihat Metni"
+MAHKEMESİ :............Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda verilen hükmün duruşmalı olarak temyizen tetkiki davalı vekilince istenmiş olmakla duruşma için tayin edilen 08.12.2015 Salı günü davalı vekili Av. ....... geldi. Davacılar tarafından gelen olmadı. Temyiz dilekçesinin süresi içinde verildiği anlaşıldıktan ve hazır bulunan davalı vekili dinlendikten sonra vaktin darlığından dolayı işin incelenerek karara bağlanması başka güne bırakılmış olup dosya incelendi, gereği düşünüldü.
+-K A R A R-
+Davacılar vekili, davalıya trafik sigortalı aracın, davacıların çocuğu olan küçük .......'ye çarparak ölümüne neden olduğunu, davalı ......... tarafından müvekkillerine kısmi ödeme yapıldığını belirterek ıslahla birlikte davacı....... için 35.845,00 TL, davacı ......... için 34.465,00 TL destekten yoksun kalma tazminatının kaza tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan tahsiline karar verilmesini talep etmiştir.
+Davalı vekili, sorumluluklarının teminat limiti ile sınırlı olduğunu, davacılara ödeme yapıldığını ileri sürerek davanın reddini savunmuştur.
+Mahkemece, toplanan deliller ve benimsenen bilirkişi raporuna göre; davanın kabulü ile davacı ... yararına 35.845.00 TL tazminatın, davacı ... yararına 34.465.00 TL tazminatın dava tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan alınarak davacılara verilmesine karar verilmiş; hüküm, davalı vekili tarafından temyiz edilmiştir.
+1-Dosya içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre, davalı vekilinin aşağıdaki bentlerin kapsamı dışında kalan ve yerinde görülmeyen sair temyiz itirazlarının reddine karar vermek gerekmiştir.
+2-Dava, trafik kazasından kaynaklanan destekten yoksun kalma tazminatı istemine ilişkindir.
+MK'nun 185. madde hükmü gereğince, anne-baba birlikte çocukların bakımından sorumludur, aynı yasanın 327.maddesinde ise “Çocuğun bakımı, eğitimi ve korunması için gerekli giderler ana ve baba tarafından karşılanır” denilmektedir.
+Her baba ve annenin çocuğunu belli bir yaşa kadar büyütmek, yetiştirmek ödevi olup çocuğun ölümü nedeni ile artık yapılması gerekmeyecek yetiştirme giderlerinin belirlenecek destekten yoksun kalma tazminatından düşülmesi gerekmektedir. O halde mahkemece, yetiştirme gideri mahsubu yapılmadan hesaplanan tazminata hükmolunması doğru görülmemiştir.
+3-Davalı ...... tarafından yapılan ödemeyi destekten yoksun kalma tazminatı hesabı yapılmadan önce alan davacılar, hesap tarihine kadar geçen süre nedeni ile aldıkları paranın yasal faizi kadar kazanım elde etmişlerdir.
+Zarar ve yararın denkleştirilmesi ilkesi gereğince, davacılara yapılan sigorta ödemesinin, ödeme günü ile destekten yoksun kalma tazminatının hesaplandığı güne kadar geçen süredeki işlemiş yasal faizi de hesaplanarak, ödeme tutarı ile birlikte hesaplanan destekten yoksun kalma tazminatından indirilmesi gerekir. Mahkemece açıklanan yönler gözetilmeden yazılı biçimde karar verilmiş olması usul ve yasaya uygun görülmediğinden kararın bozulması gerekmiştir.
+SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle, davalı vekilinin sair temyiz itirazlarının reddine, (2) ve (3) nolu bentlerde açıklanan nedenlerle davalı vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA, 14/12/2015 gününde oybirliği ile karar verildi.
