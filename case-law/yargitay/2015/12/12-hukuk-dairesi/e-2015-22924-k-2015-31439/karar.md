@@ -1,0 +1,10 @@
+12. Hukuk Dairesi 2015/22924 E. , 2015/31439 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi (İcra Hukuk)
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki alacaklı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Alacaklı tarafından bonoya dayalı başlatılan kambiyo senetlerine mahsus haciz yolu ile takipte, borçlunun icra mahkemesine başvurusunda bono üzerinde düzenleme tarihi bulunmadığından bahisle takibin iptalini talep ettiği, mahkemece şikayetin kabulü ile şikayetçi borçlu yönünden takibin iptaline karar verildiği, kararın alacaklı tarafından temyiz edildiği görülmektedir.
+İİK'nun 170/a-1 ve 168/3-5. maddeleri gereğince kambiyo senetlerine mahsus haciz yolu ile icra takibinde borca itiraz ile takibin müstenidi olan senedin kambiyo senedi vasfına haiz olmadığına yönelik şikayetin yasal 5 günlük süresi içerisinde icra mahkemesine yapılması zorunludur. Bu süre, hak düşürücü nitelikte olup mahkemece re'sen gözetilmelidir.
+Somut olayda borçluya ödeme emrinin 19/01/2015 tarihinde tebliğ edildiği, yasal 5 günlük itiraz ve şikayet süresinin 26/01/2015 Pazartesi günü sona erdiği halde borçlunun süresinden sonra 06/02/2015 tarihinde icra mahkemesine müracaatla takibin iptalini talep ettiği, borçlunun tebligat usulsüzlüğüne yönelik bir iddiasının da bulunmadığı anlaşılmıştır.
+O halde mahkemece başvurunun, süreaşımı nedeniyle reddi gerekir iken işin esasının incelenmesi suretiyle yazılı şekilde kabulü ile takibin iptaline karar verilmesi isabetsizdir.
+SONUÇ : Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366. ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 14/12/2015 gününde oybirliğiyle karar verildi.
