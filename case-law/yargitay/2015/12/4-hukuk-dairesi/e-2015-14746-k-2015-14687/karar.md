@@ -1,0 +1,11 @@
+4. Hukuk Dairesi 2015/14746 E. , 2015/14687 K.
+
+"İçtihat Metni"MAHKEMESİ : Diyarbakır 5. Asliye Hukuk Mahkemesi
+TARİHİ : 12/03/2015
+NUMARASI : 2014/851-2015/69
+
+Davacı D.. M.. vekili Avukat M.. F.. tarafından, davalı K.. M.. aleyhine 13/06/2014 gününde verilen dilekçe ile maddi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; idari yargı görevli olduğundan dava dilekçesinin reddine dair verilen 12/03/2015 günlü kararın Yargıtay’ca incelenmesi davacı vekili tarafından istenilmekle dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dosyanın incelenmesinde; yerel mahkeme kararını temyiz eden davacının temyiz harcını yatırmadığı anlaşılmıştır.
+1086 sayılı H.. K.. değişik 434. maddesinin üçüncü fıkrası hükmüne göre temyiz dilekçesi verilirken gerekli harç ve giderlerin tamamı ödenir. Bunların eksik ödenmiş olduğu sonradan anlaşılırsa, kararı veren hakim veya mahkeme başkanı tarafından verilecek yedi günlük kesin süre içinde tamamlanması aksi halde temyizden vazgeçilmiş sayılacağı hususu temyiz edene yazılı olarak bildirilir. Verilen kesin süre içinde harç ve giderler tamamlanmadığı takdirde mahkeme kararının temyiz edilmemiş sayılmasına karar verilir. 25/01/1985 günlü, Esas: 1984/5 ve Karar: 1985/1 sayılı Y..K.. göre, harca tabi olmasına rağmen mahkeme kalemince harç hesap edilip ilgilisinden istenilmeden ve dolayısıyla harç alınmadan temyiz defterine kaydedilen temyiz dilekçeleri hakkında da sözü edilen fıkrada öngörülen eksik harç ödenmesi halinde yapılacak işlemle ilgili kuralın kıyasen uygulanması ve bu durumda dilekçenin temyiz defterine kaydedildiği tarihte temyizin yapılmış sayılması gerekir.
+Mahkeme kararı davacı D.. M.. tarafından 13/10/2015 tarihinde temyiz edilmiştir. Ancak dilekçe havale edildikten sonra temyiz harcı alınmamıştır. Y..K..ve Dairemizin yerleşik içtihatları uyarınca İ..M.. tacir sıfatına haiz olup yargı harçlarından muafiyeti bulunmamaktadır. Davacı D.. M.. de aynı nitelikte olduğundan açıklanan nedenle, yukarıda belirtilen şekilde işlem yapılmak üzere dosyanın mahal mahkemesine geri çevrilmesi gerekmiştir.
+SONUÇ: Dosyanın gösterilen nedenle ve yukarıda bildirilen şekilde işlem yapılmak üzere GERİ ÇEVRİLMESİNE 14/12/2015 gününde oybirliğiyle karar verildi.
