@@ -1,0 +1,10 @@
+2. Ceza Dairesi 2014/20037 E. , 2015/23012 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+Tekerrüre esas alınan ilamın verildiği mahkemenin adının Denizli 2. Ağır Ceza Mahkemesi yerine Denizli 2. Asliye Mahkemesi olarak yazılması mahallinde düzeltilmesi mümkün yazım hatası olarak görülmüş; Denizli 2. Ağır Ceza Mahkemesinin 21/06/2010 tarih ve 2010/33 E, 2010/146 K sayılı ilamında da sanık hakkında 5237 sayılı TCK'nın 58. maddesinin uygulanmış olması karşısında, sanığın ikinci kez mükerrir olduğunun gözetilmemesi karşı temyiz olmadığından bozma nedeni yapılmamış; Anayasa Mahkemesi'nin 5237 sayılı TCK'nın 53. maddesinin bazı bölümlerinin iptaline ilişkin 24/11/2015 tarihinde yürürlüğe giren 08/10/2015 gün ve 2014/140 esas, 2015/85 karar sayılı iptal kararı da nazara alınarak, anılan madde uygulamasının infaz aşamasında gözetilmesi mümkün görülmüş; yapılan duruşmaya, toplanan delillere, mahkemenin soruşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine göre diğer temyiz itirazları yerinde görülmemiştir. Ancak;
+Sanığın adli sicil kaydında yer alan ve tekerrüre esas alınan Denizli 2. Ağır Ceza Mahkemesi'nin 21/06/2010 tarih ve 2010/33 E, 2010/146 K sayılı ilamında birden fazla suçtan verilmiş cezalar olduğu gözetilerek, bu cezalardan en ağırının tekerrüre esas alınması gerektiği gözetilmeden, ilamın tamamının tekerrüre esas alınması suretiyle yazılı şekilde hüküm kurulması,
+Bozmayı gerektirmiş, sanığın temyiz itirazları, bu itibarla yerinde görüldüğünden hükmün 1412 sayılı CMUK'nın 321. maddesi gereğince BOZULMASINA; ancak bu aykırılığın aynı Kanun'un 322. maddesine göre düzeltilmesi mümkün bulunduğundan; sanık hakkında Denizli 2. Ağır Ceza Mahkemesi'nin 21/06/2010 tarih ve 2010/33 E, 2010/146 K sayılı ilamındaki dolandırıcılık suçundan verilen cezanın tekerrüre esas alınarak sanık hakkında mükerrirlere özgü infaz rejiminin ve infazdan sonra denetimli serbestlik tedbirinin uygulanmasına karar verilmesi suretiyle sair yönleri usul ve yasaya uygun olan hükmün DÜZELTİLEREK ONANMASINA, 14/12/2015 gününde oybirliğiyle karar verildi.
