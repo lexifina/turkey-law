@@ -1,0 +1,8 @@
+16. Ceza Dairesi 2015/7093 E. , 2015/5004 K.
+
+"İçtihat Metni"
+
+Suç işlemek amacıyla örgüte üye olma, hürriyetten yoksun kılma ve 6136 sayılı Kanuna aykırılık suçlarından hükümlü ...'nin, TCK'nın 220/2-3; 109/2-3-a-b; 6136 sayılı Kanun 13/1. maddeleri uyarınca cezalandırılmasına dair İstanbul Anadolu 5. Ağır Ceza Mahkemesinin 2007/367 Esas, 2009/431 Karar sayılı (kapatılan İstanbul 14. Ağır Ceza Mahkemesinin 18.02.2009 gün ve 2007/431 E.-2009/30 K.) kararının infazı hususunda düzenlenen müddetnameye yapılan itirazın kabulüne ilişkin aynı mahkemenin 16.06.2015 gün ve 2007/367 E., 2009/431 sayılı ek kararına yapılan itirazın reddine dair İstanbul Anadolu 6. Ağır Ceza Mahkemesinin 19.06.2015 gün ve 2015/973 değişik iş sayılı kararı ile ilgili olarak;
+Dosya kapsamına göre, 5275 sayılı Kanunun 107/4. maddesi hükmü karşısında, hükümlü hakkında örgüt faaliyeti kapsamında hürriyetten yoksun kılma ve 6136 sayılı Kanuna aykırılık suçlarından TCK'nın 109. ve 6136 sayılı Kanunun 13/1. maddeleri uyarınca verilen mahkumiyet hükümlerinin infazının 5275 sayılı Kanunun 107/4. maddesi gereğince yapılması gerektiğinin gözetilmemesinden bahisle, CMK'nın 309. maddesi uyarınca anılan kararın bozulması lüzumu kanun yararına bozma talebine atfen tebliğname ile daireye ihbar ve dava evrakı tevdii kılınmakla;
+Dosya incelenerek gereği düşünüldü:
+Kanun yararına bozma talebine atfen düzenlenen tebliğname kapsamına, dosya içeriğine göre, Yargıtay Birinci Başkanlık Kurulunun 22.01.2015 tarih ve 29244 sayılı Resmi Gazete'de yayımlanan işbölümüne dair kararı uyarınca işin incelenmesi Dairemizin görevine girmediğinden Dairemizin GÖREVSİZLİĞİNE, dosyanın görevli ve yetkili Yargıtay 14. Ceza Dairesine TEVDİİNE, 14.12.2015 tarihinde oybirliğiyle karar verildi.
