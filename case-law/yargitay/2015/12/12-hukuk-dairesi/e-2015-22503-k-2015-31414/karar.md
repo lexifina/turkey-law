@@ -1,0 +1,10 @@
+12. Hukuk Dairesi 2015/22503 E. , 2015/31414 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki borçluların tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Sair temyiz itirazları yerinde değil ise de;
+HMK'nun 297. maddesinin 1. fıkrasının (c) bendinde, hükmün, tarafların iddia ve savunmalarının özetini, anlaştıkları ve anlaşamadıkları hususları, çekişmeli vakıalar hakkında toplanan delilleri, delillerin tartışılması ve değerlendirilmesi, sabit görülen vakıalarla bunlardan çıkarılan sonuç ve hukuki sebepleri içermesi gerektiği; aynı maddenin 2. fıkrasında ise; hükmün sonuç kısmında, gerekçeye ait herhangi bir söz tekrar edilmeksizin, taleplerden her biri hakkında verilen hükümle, taraflara yüklenen borç ve tanınan hakların, sıra numarası altında; açık, şüphe ve tereddüt uyandırmayacak şekilde gösterilmesinin zorunlu olduğu ifade edilmiştir.
+Somut olayda; alacaklı banka tarafından başlatılan ipoteğin paraya çevrilmesi yolu ile ilamlı icra takibine karşı borçluların icra mahkemesine yaptıkları başvuruda, mahkemece incelenip karar verilen icra dairesinin yetkili olmadığına ilişkin itirazları yanında takipte talep edilen işlemiş faiz miktarına da itiraz ettikleri görülmektedir.
+O halde, mahkemece, borçluların dilekçelerinde ileri sürdükleri işlemiş faize yönelik itirazları incelenmeksizin ve bu talepleri konusunda HMK'nun 297. maddesinde belirtilen ilkelere göre olumlu ya da olumsuz bir karar verilmeksizin eksik incelemeyle yazılı şekilde hüküm tesisi isabetsizdir.
+SONUÇ : Borçluların temyiz itirazlarının kısmen kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366. ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 14/12/2015 gününde oybirliğiyle karar verildi.
