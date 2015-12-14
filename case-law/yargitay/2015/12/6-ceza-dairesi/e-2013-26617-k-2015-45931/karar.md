@@ -1,0 +1,13 @@
+6. Ceza Dairesi 2013/26617 E. , 2015/45931 K.
+
+"İçtihat Metni"Tebliğname No : 6 - 2012/79121
+MAHKEMESİ : Niğde Ağır Ceza Mahkemesi
+TARİHİ : 03/02/2012
+NUMARASI : 2011/194 (E) ve 2012/20 (K)
+SUÇ : Yağma
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya görüşüldü:
+
+Oluşa ve dosya içeriğine göre; sanıkların, mağdur ve diğer tutuklu ve hükümlülerle birlikte kaldıkları cezaevi koğuşuna, mağdurun koğuşa gelmesinden önceki bir tarihte sanık S.. D.. tarafından bir buzdolabı alındığı, koğuşta kalanlar tarafından 4,5 TL bedelli 6 paket sigara alınarak Salih'e verilmesi ve bu şekilde 27 TL karşılığında koğuşun diğer sakinlerinin de dolaptan istifade etmeleri konusunda mutabakata vardıkları, koğuşta kalan tanık O.. S..'ın anlaşma gereğince vermesi gereken 6 paket sigarayı vermeden koğuştan ayrıldığı, sanıkların Osman'dan alamadıkları 6 paket sigarayı koğuşa sonradan gelen mağdurdan istedikleri, koğuşta kalan tutuklu ve hükümlülerden kendilerine karşı gelenlerin saçlarını zorla sıfır numara makine ile traş ettiklerini, birlikte hareket ederek bu şekilde korkutup sindirdikleri koğuş sakinlerinden menfaat temin ettiklerini bilen ve bu nedenle kendilerinden korkan mağduru da aynı şekilde birlikte hareket ederek zorla traş edip baskı altına aldıkları, buzdolabı için verilmesi gereken 27 TL değerindeki 6 paket sigara ile yetinmeyerek, hesabına 190 TL civarında para geldiğini öğrendikleri mağdura zorla 95 TL değerinde 20 paket sigara ve ayrıca çeşitli gıda maddeleri aldırarak el koyduklarının anlaşılması karşısında, yağma suçunun oluşması için mağdurun açıkça söylenen tehdit sözleri ile tehdit edilerek korkutulmasının şart olmadığı, sanıkların eylemleri ile mağduru korkutup sindirerek maddi menfaat temin etmeleri halinde de yağma suçunun tehdit unsurunun oluşacağı, mağdurun saçlarının zorla traş edilmesinin de yağmanın cebir unsuru içinde mütalaa edilmesi gerektiği, buzdolabının kullanılmasının karşılığında verilmesi gereken 27 TL değerindeki sigara ile orantısız bir şekilde mağdura zorla 95 TL değerinde sigara ve ayrıca gıda maddesi aldıran sanıkların hukuki alacağın tahsili maksadıyla hareket ettiklerinin kabulünün de mümkün olmadığı, TCK'nın 149/1-c,d, 58, 53. maddelerine uygun birden fazla kişi ile birlikte yağma suçlarının sübut bulduğu gözetilmeksizin, yüklenen suçlarından hükümlülükleri yerine, yerinde olmayan gerekçe ile yazılı şekilde beraatlerine karar verilmesi,
+
+Bozmayı gerektirmiş, o yer Cumhuriyet Savcısının temyiz itirazları bu bakımdan yerinde görülmüş olduğundan, hükümlerin açıklanan nedenlerle isteme aykırı olarak BOZULMASINA, 14/12/2015 tarihinde oybirliğiyle karar verildi.
