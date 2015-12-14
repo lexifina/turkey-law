@@ -1,0 +1,22 @@
+18. Hukuk Dairesi 2015/20202 E. , 2015/18420 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Dava dilekçesinde, Kamulaştırma Yasasının 4650 Sayılı Yasayla değişik hükümleri uyarınca, ... İli ... İlçesi ... Mahallesi 112 ada 2 parsel sayılı taşınmazın kamulaştırma bedelinin tespiti ve idare adına tescili istenilmiştir. Mahkemece davanın kabulüne karar verilmiş, hüküm davacı vekili tarafından temyiz edilmiştir.
+
+Y A R G I T A Y K A R A R I
+
+Temyiz isteminin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+Dosyadaki yazılara, kararın dayandığı kanıtlarla yasal gerektirici nedenlere ve özellikle kanıtların takdirinde bir isabetsizlik görülmemesine göre sair temyiz itirazları yerinde değildir.
+Ancak;
+Kamulaştırma Yasası'nın bedelin tespiti esaslarını düzenleyen 11. maddenin (g) bendi hükmüne göre; kamulaştırılacak taşınmazın arsa olarak kabulü halinde değerlendirme gününden önceki özel amacı olmayan emsallerin satış değeri esas alınarak değerinin tespit edilmesi gerekir.
+Bu esaslara göre gerçekçi ve doğru sonuçlara ulaşılabilmesi için; emsal alınan taşınmazın satış tarihinin değerlendirme tarihinden önce ve değerlendirme tarihine yakın bulunması, dava konusu taşınmaza örnek teşkil edebilecek nitelikte, dava konusu taşınmaz ile aynı veya yakın semtlerde bulunması, topografik yapısı, manzarası, konumu, üzerinde yapılabilecek inşaat ve katlar için izin ve ruhsat sınırları, yüzölçümleri, imar uygulamasına konu edilmiş olup olmadıkları, sokak, cadde veya şehir alanlarına cepheleri ve mesafeleri gibi yönlerden benzer ya da yakın özelliklere sahip bulunması gereklidir.
+Emsalin kamulaştırılan taşınmazla aynı konumda ve taşınmaza yakın mesafede bulunması, aynı nitelik ve özellikleri taşıması, benzer yüzölçümünde olması veya kamulaştırmaya yakın günlerde satılması zorunlu değildir. Aynı özellik ve nitelikleri taşıyan başka yerlerde bulunan ve kamulaştırma gününden önce satılan taşınmazlar da emsal alınabilir. Bu emsalin satış fiyatına Türkiye İstatistik Kurumu üretici fiyat endeksi uygulanmak suretiyle değerlendirme tarihinde oluşan fiyatları bulunduktan sonra dava konusu taşınmazla karşılaştırılıp incelenerek aradaki farklılıklar gösterilip üstün ve eksik yönleri açıklanmalı, bu nitelik ve farklılıkların taşınmazın değerine olan etkilerinin ne olduğu belirtilmeli ve bu suretle yapılacak karşılaştırma ile dava konusu taşınmazın değeri tespit edilmelidir.
+./..
+2015/20202/2015/18420 -2-
+
+Emsal kayıtlar tapu müdürlüğünden getirtildikten sonra bunun imar parseli olup olmadığı da sorulup saptanmalıdır. İncelenen emsal imar parseli olup da dava konusu taşınmazın bu nitelikte olmaması halinde, dava konusu taşınmazın yapılacak karşılaştırmadan sonra bulunacak değerinden, İmar Yasası'nın 18.maddesinin 2. fıkrası gözetilerek, düzenleme ortaklık payına tekabül edecek oranda indirim yapılması gerektiği de dikkate alınmalıdır.
+2942 sayılı Yasa'nın 4650 sayılı Yasa ile değişik 11. maddesinin birinci fıkrasının (d) bendi gereği emlak vergi değerlerinin de dava konusu taşınmazın emsalle karşılaştırılmasında gözönünde tutulması gerekir. Buna göre dava konusu taşınmaz ve emsallerin emlak vergisine esas tutulan asgari m² değerlerinin ilgili belediye başkanlığından 2012 yılı itibarıyla getirtilerek karşılaştırılması ve değerlendirmeye esas alınan oranlar fahiş ölçüde farklı olduğunda bu farklılık ve çelişkinin giderilmiş olması gerekir. Dosyadaki kayıtlara göre 2012 yılında dava konusu 112 ada 2 parsel sayılı taşınmazın emlak vergisine esas değeri 8,02 TL, emsal alınan 113 ada 2 parselin değeri ise 28,62 TL dir. Buna göre emsal taşınmazın dava konusu taşınmazdan daha değerli olduğu anlaşıldığı halde hükme esas alınan bilirkişi raporunda dava konusu taşınmazın daha değerli kabulü, emsalin dava konusu taşınmaza uygun emsal olmadığı izlenimini uyandırmaktadır.
+Mahkemece, dava konusu taşınmazın yer aldığı ilde emsal olabilecek özel amacı olmayan arsa satışlarının bulunmadığı düşünülemeyeceğinden uygun emsal araştırması yapılarak emsal kayıtları getirtilip yukarıda açıklandığı şekilde değerlendirme yapan ek rapor alınarak karar verilmesi gerektiğinin düşünülmemesi,
+Doğru görülmemiştir.
+Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA, 14.12.2015 gününde oybirliğiyle karar verildi.
