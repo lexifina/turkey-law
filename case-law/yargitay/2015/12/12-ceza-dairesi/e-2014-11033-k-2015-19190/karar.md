@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2014/11033 E. , 2015/19190 K.
+
+"İçtihat Metni"Mahkemesi : Asliye Ceza Mahkemesi
+Suç : Taksirle yaralama
+
+Taksirle yaralama suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafinin, sair temyiz itirazlarının reddine, ancak;
+Sanığın sahibi olduğu pastahane tarafından 17.05.2009 tarihinde imal edilen ve aynı gün üç ayrı düğün salonunda ikram olarak misafirlere servis edilen pasta dilimlerini yiyen kişilerin rahatsızlanarak kaldırıldıkları hastanede besin zehirlenmesi teşhisi konulması sebebiyle sanık hakkında birden fazla kişinin yaralanmasına neden olma suçundan cezalandırılması istemiyle dava açıldığı ve mahkemece sanığın mahkumiyetine hükmedildiği,
+Dairemize temyiz istemi ile gelen ... Asliye Ceza Mahkemesi dosyasının yapılan incelemesinde;
+Alaşehir Cumhuriyet Başsavcılığının 12/07/2010 tarih, 2010/465 numaralı iddianamesi ile iş bu dosyanın sanığı hakkında, sanığın sahibi olduğu pastahane tarafından 17/05/2009 tarihinde imal edilen ve aynı gün katılan tarafından satın alınan pastayı yiyen katılanların rahatsızlandığı, sağlık kuruluşunda yapılan muayeneleri sonucu gıda zehirlenmesi tanısı konulduğu gerekçesiyle sanık hakkında TCK'nın 89/4. maddesi gereğince cezalandırılması istemiyle dava açıldığı, ... Asliye Ceza Mahkemesi'nin 04.04.2012 tarih 2011/252 - 2012/244 sayılı kararı ile sanığın mahkumiyetine karar verildiği anlaşılmakla; ...Asliye Ceza Mahkemesi'nin 2011/252 - 2012/244 karar sayılı dosyası ile temyize konu iş bu dosya arasında fiili ve hukuki irtibat bulunduğu bu nedenle her iki dosyanın, iddianame tarihi de gözetilerek ... Asliye Ceza Mahkemesi'nde birleştirilerek sanığın hukuki durumunun tayin ve takdiri yerine, yazılı şekilde hüküm tesisi,
+Kanuna aykırı olup, sanık müdafinin temyiz itirazları bu itibarla yerinde görüldüğünden hükmün bu sebepten dolayı 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince isteme aykırı olarak BOZULMASINA, 14.12.2015 tarihinde oybirliğiyle karar verildi.
