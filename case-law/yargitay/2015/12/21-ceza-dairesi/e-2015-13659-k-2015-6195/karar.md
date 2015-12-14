@@ -1,0 +1,10 @@
+21. Ceza Dairesi 2015/13659 E. , 2015/6195 K.
+
+"İçtihat Metni"Tebliğname No : 11 - 2015/363402
+MAHKEMESİ : İzmir 22. Asliye Ceza Mahkemesi
+TARİHİ : 07/09/2015
+NUMARASI : 2015/652 (E) ve 2015/666 (K)
+SUÇ : Resmi belgede sahtecilik
+
+Yapılan duruşmaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, tetkik olunan dosya içeriğine göre bozmaya uyularak verilen hükümde başka bir isabetsizlik görülmediğinden sanığın, yerinde görülmeyen sair temyiz itirazlarının reddiyle;
+Yalnızca sanık tarafından temyiz edilen önceki hükümde sanık hakkında tekerrür uygulamasına yer verilmediği halde, bozma ilamında sonra kurulan hükümde 5237 sayılı yasanın 58. maddesinin uygulanması suretiyle 1412 sayılı CMUK 326/son maddesine aykırı davranılması ve T.C. Anayasa Mahkemesi'nin, TCK’nın 53. maddesine ilişkin olan, 2014/140 Esas ve 2015/85 Karar sayılı iptal kararının 24.11.2015 gün ve 29542 sayılı Resmi Gazetede yayımlanmış olmasından kaynaklanan zorunluluk nedeniyle; “TCK'nın 53. maddesinin uygulanmasına ilişkin olan tüm kısımların” hükümden çıkartılması ile yerine “TCK'nın 53. maddesinin Anayasa Mahkemesi'nin 2014/140 Esas ve 2015/85 Karar sayılı iptal kararı da gözetilmek suretiyle uygulanmasına” ibaresinin eklenmesi ile “Sanığın Menemen 2. Asliye Ceza Mahkemesi'nin 18/02/2008 gün, 2007/184 Esas ve 2008/19 Karar sayılı ilamı ile hırsızlık suçundan dolayı para cezasından çevrili 1.836 TL adli para cezası ile cezalandırılmasına karar verildiği, kararın 02/05/2008 tarihinde kesinleştiği ve henüz 3 yıllık silinme koşulları oluşmadan yeniden suç işlediği, dolayısıyla mükerrir olduğu anlaşılmakla cezasının TCK'nın 58/6 maddesi uyarınca mükerrirlere özgü infaz rejimine göre çektirilmesine, ayrıca hakkında cezanın infazından sonra denetimli serbestlik tedbirinin uygulanmasına, bu tedbirin süre ve koşullarının 5275 sayılı kanunun 4-5 maddeleri gereğince infaz aşamasında tespit edilmesine” ibaresinin çıkarılması suretiyle sair yönleri usul ve yasaya uygun bulunan hükmün isteme kısmen uygun olarak DÜZELTİLEREK ONANMASINA, 14.12.2015 gününde oybirliği ile karar verildi.
