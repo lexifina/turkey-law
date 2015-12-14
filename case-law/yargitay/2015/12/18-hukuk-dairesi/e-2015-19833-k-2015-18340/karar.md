@@ -1,0 +1,24 @@
+18. Hukuk Dairesi 2015/19833 E. , 2015/18340 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Dava dilekçesinde, .. İli ...kisi Köyü 697 parsel sayılı taşınmazın Kamulaştırma Yasasının 4650 Sayılı Yasayla değişik hükümleri uyarınca, kamulaştırma bedelinin tespiti ve idare adına tescili istenilmiştir. Mahkemece davanın kabulüne karar verilmiş, hükmün temyiz incelemesi taraf vekillerince, incelemenin duruşmalı olarak yapılması ise davalı vekili tarafından yasal süresi içinde verilen temyiz dilekçesi ile istenilmekle taraflara yapılan tebligat üzerine duruşma için tayin olunan 18.02.2014 gününde temyiz edenlerden davalı vekili Av.... ile davacı vekili .. ... geldiler. Gelen vekillerin sözlü açıklamaları dinlendikten sonra dosya eksiklik nedeniyle mahalline geri çevrilmiş, bu kez iade edilmekle dosyadaki bütün kağıtlar okunarak, tetkik hakiminin açıklamaları dinlenip, gereği düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+Mahkemece yapılan araştırma ve inceleme ile alınan bilirkişi raporu hüküm kurmaya yeterli değildir.
+Şöyle ki;
+1-Hükme esas alınan birinci bilirkişi kurulunca somut emsal olarak incelenen .... 8957 ada 4 parsel sayılı taşınmazın, dava konusu taşınmaz ile karşılaştırılması sonucunda, dava konusu taşınmazın emsal taşınmazdan 1,10 kat daha değerli olduğu kabul edilmiş ise de, 2942 Sayılı Yasanın 11. maddesinin (d) bendi gereğince emlak vergi değerlerinin de dava konusu taşınmaz ile emsalin karşılaştırılmasında gözönünde tutulması gerektiğinden, dava konusu taşınmazın ve emsalin emlak vergisine esas tutulan asgari m² değerlerinin oranı ile bilirkişi raporunda değerlendirmeye esas alınan oran birbirinden fahiş ölçüde farklı olduğunda bu farklılık ve çelişki giderilmelidir.
+Dosyadaki kayıtlara göre, dava konusu taşınmazın emlak vergisine esas asgari m² değeri 5,51 TL, emsal alınan taşınmazın asgari m² değeri ise 36,34 TL'dir. Emlak vergi değerleri, dava konusu taşınmazın emsal taşınmazdan daha değersiz olduğunu göstermektedir. Buna göre dava konusu taşınmazın en fazla emsal ile eşdeğer olduğunun tespiti gerekirken dava konusu taşınmazın emsal taşınmazdan 1,10 kat daha fazla değerde olduğu kabul edilerek vergi değerlerine ters düşecek şekilde yeterli, inandırıcı ve somut gerekçelere de dayandırılmayan rapora göre hüküm kurulmuş olması,
+./..
+
+2015/19833-18340 -2-
+
+2-Kamulaştırma Yasası'nın 4650 Sayılı Yasayla değişik 10. maddesinin onbirinci fıkrasına göre, kamulaştırması yapılan taşınmaz mal tahsis edildiği kamu hizmeti itibariyle sicile kaydı gerekmeyen bir niteliğe dönüşmüş ise, istek halinde mahkemece sicil kaydının terkinine karar verilir. Mahkemece yukarıda sözü edilen Yasa hükmü dikkate alınmadan, istem gibi kamulaştırılan taşınmazın idare adına tescili yerine yol olarak terkinine karar verilmiş olması,
+
+Doğru görülmemiştir.
+Bundan ayrı;
+3-Anayasa Mahkemesi 1. Bölümünün 19.12.2013 tarih ve 2013/817 sayılı kararında, kamulaştırma bedelinin tespiti için açılan davada uzun süren bir yargılama sonunda, dava tarihi itibarıyla belirlenen bedele hükmedilmesinin Anayasanın 35. maddesinde güvence altına alınan mülkiyet hakkının ihlal edildiği kabul edilerek mal sahibine tazminat ödenmesi gerektiği belirtilmiştir.
+Yasa koyucu da, bu hak ihlalini dikkate alarak, 6459 sayılı Kanunun 6. maddesiyle 2942 sayılı Kanunun 10. maddesine eklenen fıkrada (yürürlük tarihi 30.04.2013) kamulaştırma bedelinin tesbiti için açılan davanın dört ay içinde sonuçlandırılmaması halinde, tespit edilen bedele bu sürenin bitiminden itibaren faiz uygulanmasına ilişkin düzenleme getirmiştir.
+Her ne kadar, getirilen bu faiz hükmü maddi hukuka ilişkin olup, aynı yasanın 29. maddesi gereğince yayımı tarihinden sonra açılacak davalara uygulanması gerekir ise de; 30.04.2013 tarihinden sonra açılacak davalar için yapılan bu düzenleme ile Anayasa Mahkemesinin makul süreyi aşan yargılamanın hak ihlali oluşturduğuna ilişkin kararı birlikte değerlendirildiğinde, 30.04.2013 tarihinden önce açılmış ve henüz kesinleşmemiş kamulaştırma bedelinin tespiti ve tescili davalarında öngörülen dört aylık yargılama süresinin makul süre kabul edilerek, hakkaniyet gereğince taşınmaz malikinin zararının giderilmesi amacıyla dava tarihinden itibaren dört aylık sürenin bittiği tarihten karar tarihine kadar tespit edilen kamulaştırma bedeline yasal faiz uygulanması gerektiğinden bu yönden de mahkeme kararının bozulması gerekmiştir.
+Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA, Yargıtay duruşmasında vekille temsil edilen davalı ve davacı yararına takdir edilen 1.100,00 TL vekalet ücretinin davacıdan alınarak davalı tarafa, davalıdan alınarak davacı tarafa verilmesine, temyiz peşin harcının istek halinde temyiz edenlerden davalı tarafa iadesine, 14.12.2015 gününde oybirliğiyle karar verildi.
