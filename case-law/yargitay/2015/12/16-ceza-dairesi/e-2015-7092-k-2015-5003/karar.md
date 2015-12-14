@@ -1,0 +1,8 @@
+16. Ceza Dairesi 2015/7092 E. , 2015/5003 K.
+
+"İçtihat Metni"
+
+Tekirdağ 1 Nolu F Tipi Yüksek Güvenlikli Ceza İnfaz Kurumunda hükümlü olarak bulundukları sırada ..., ... ve ...'ün; kurum tesislerine, araç ve gereçlerine zarar verdikleri gerekçesiyle 5275 sayılı Kanunun 44/2-a. maddesi uyarınca 1'er gün hücreye koyma disiplin cezası ile cezalandırılmalarına dair Tekirdağ 1 Nolu F Tipi Yüksek Güvenlikli Kapalı Ceza İnfaz Kurumu Müdürlüğü Disiplin Kurulu Başkanlığının 22.02.2011 gün ve 2011/202 sayılı kararına yönelik şikayetlerin yerinde bulunup kabulü ile cezaların ortadan kaldırılmasına ilişkin Tekirdağ İnfaz Hakimliğinin 15.06.2012 gün ve 2011/938 dosya, 2012/1570 sayılı kararına karşı Cumhuriyet savcısınca yapılan itirazın kabulü ile anılan kararın ortadan kaldırılmasına dair Tekirdağ 2. Ağır Ceza Mahkemesinin 18.07.2012 gün ve 2012/1167 değişik iş sayılı kararı ile ilgili olarak;
+Hükümlülerin boru deliğine bir müdahalede bulunmadıkları yönündeki beyanlarının aksini kanıtlayacak disiplin yaptırımı ile karşılanmasını gerektirir kesin bir delil bulunmadığından yapılan itirazın reddi yerine kabulüne karar verilmesinde isabet görülmediğinden bahisle CMK 309. maddesi uyarınca anılan kararın bozulması lüzumu daireye ihbar ve dava evrakı tebliğ olunmakla;
+Dosya incelenerek gereği düşünüldü:
+Kanun yararına bozma talebine atfen düzenlenen tebliğname içeriğine, dosya kapsamına göre, Yargıtay Birinci Başkanlık Kurulu'nun 22.01.2015 tarih ve 29244 sayılı Resmi Gazete'de yayımlanan iş bölümü kararı uyarınca işin incelenmesi Dairemizin görevine girmediğinden Dairemizin GÖREVSİZLİĞİNE, dosyanın görevli Yargıtay 19. Ceza Dairesine TEVDİİNE, 14.12.2015 tarihinde oybirliğiyle karar verildi.
