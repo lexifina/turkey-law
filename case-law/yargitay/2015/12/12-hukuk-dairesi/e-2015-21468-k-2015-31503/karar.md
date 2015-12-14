@@ -1,0 +1,10 @@
+12. Hukuk Dairesi 2015/21468 E. , 2015/31503 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki borçlular tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Alacaklı tarafından borçlular aleyhine bir adet bonoya dayalı olarak kambiyo senetlerine özgü haciz yoluyla icra takibine başlandığı, borçluların senedin teminat amaçlı olarak boş şekilde verildiğini ve sonradan doldurulduğunu ileri sürerek icra mahkemesinde borca itiraz ettikleri, mahkemece; itirazın esası incelenerek istemin reddine karar verildiği anlaşılmaktadır.
+İİK'nun 168/5. maddesi hükmü gereği kambiyo senetlerine mahsus haciz yoluyla takiplerde borçlunun, borcu olmadığını veya borcun itfa edildiğini, mehil verildiğini, alacağın zamanaşımına uğradığını, yetki itirazını sebepleri ile birlikte 5 gün içinde icra mahkemesine bildirmesi gerekir. Bu süre, hak düşürücü süre niteliğinde olup mahkemece re'sen gözetilmelidir.
+Somut olayda borçlulara örnek 10 numaralı ödeme emrinin 04.12.2014 tarihinde tebliğ edildiği, yapılan bu tebligata karşı tebligat usulsüzlüğünün ileri sürülmediği, borçluların yasal 5 günlük itiraz süresinin sona ermesinden sonra 10.12.2014 tarihinde icra mahkemesine başvurarak borca itiraz ettikleri görülmektedir.
+O halde mahkemece, İİK’nun 168/5. maddesi uyarınca itirazın süre aşımından reddi gerekirken işin esasının incelenerek sonuca gidilmesi doğru değil ise de, sonuçta istem reddedildiğinden sonucu itibariyle doğru kararın onanması gerekmiştir.
+SONUÇ: Borçluların temyiz itirazlarının reddi ile sonucu doğru mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366. ve HUMK'nun 438. maddeleri uyarınca (ONANMASINA), alınması gereken 27,70 TL temyiz harcından, evvelce alınan harç varsa mahsubu ile eksik harcın temyiz edenden tahsiline, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 14/12/2015 gününde oybirliğiyle karar verildi.
