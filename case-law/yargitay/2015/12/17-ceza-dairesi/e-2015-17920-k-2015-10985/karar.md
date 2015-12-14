@@ -1,0 +1,21 @@
+17. Ceza Dairesi 2015/17920 E. , 2015/10985 K.
+
+"İçtihat Metni"MAHKEMESİ : Asliye Ceza Mahkemesi
+SUÇLAR : Hırsızlık, işyeri dokunulmazlığını ihlal, mala zarar verme
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle incelenerek, gereği görüşülüp düşünüldü:
+A-Sanıklar hakkında hırsızlık ve mala zarar verme suçlarından kurulan hükümlerin temyiz incelemesinde;
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre; suçların sanıklar tarafından işlendiğini kabulde ve nitelendirmede usul ve yasaya aykırılık bulunmadığı anlaşılmış, diğer temyiz nedenleri yerinde görülmemiştir.
+Ancak;
+1)Suç tarihi itibariyle güneşin batış saatinin 19.15 olup bir saat sonrasının geceye tekabül ettiği, tanık beyanları ve tutulan tutanaklar dikkate alındığında olayın saat 19.00 civarında gerçekleştiğinin anlaşılması karşısında suçun gündüz işlendiğinin kabulünün gerektiği gözetilmeden sanıklar hakkında hırsızlık suçundan TCK'nın 143. maddesinin uygulanması ile fazla ceza tayinine gidilmesi,
+2)T.C. Anayasa Mahkemesi'nin, TCK'nun 53. maddesine ilişkin olan, 2014/140 Esas ve 2015/85 Karar sayılı iptal kararının, 24.11.2015 gün ve 29542 sayılı Resmi Gazete'de yayımlanmış olması nedeniyle iptal kararı doğrultusunda TCK'nın 53. maddesindeki hak yoksunluklarının yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanıklar... ve ...'ın temyiz nedeni bu bakımdan yerinde görülmüş olduğundan, hükümlerin açıklanan nedenlerle tebliğnameye aykırı olarak BOZULMASINA, bozma nedenleri yeniden yargılama yapılmasını gerektirmediğinden 5320 sayılı Yasa'nın 8/1. maddesi yollamasıyla 1412 sayılı CMUK’nun 322. maddesinin verdiği yetkiye dayanılarak, sanıklar hakkında ceza tayin edilirken 143. maddenin uygulanmasının hükümden çıkarılarak ''35. madde uyarınca 1/2 oranında indirim yapılarak 1 yıl hapis cezası ile, 62. madde uyarınca 1/6 oranında inidirim yapılarak 10 ay hapis cezası ile cezalandırılması'' cümlesinin eklenmesine ve T.C. Anayasa Mahkemesi'nin, TCK’nın 53. maddesine ilişkin olan, 2014/140 Esas ve 2015/85 Karar sayılı iptal kararının 24.11.2015 gün
+ve 29542 sayılı Resmi Gazete'de yayımlanmış olmasından kaynaklanan zorunluluk nedeniyle; "TCK'nun 53. maddesinin uygulanmasına ilişkin olan tüm kısımların" hükümlerden çıkartılması ile yerine "TCK'nun 53. maddesinin Anayasa Mahkemesi'nin 2014/140 Esas ve 2015/85 Karar saydı iptal kararı da gözetilmek suretiyle uygulanmasına" cümlesinin eklenmesi suretiyle, diğer yönleri usul ve yasaya uygun olan hükümlerin DÜZELTİLEREK ONANMASINA,
+B-Sanıklar hakkında işyeri dokunulmazlığını bozma suçundan kurulan hükmün temyiz incelemesine gelince;
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre; suçun sanıklar tarafından işlendiğini kabulde ve nitelendirmede usul ve yasaya aykırılık bulunmadığı anlaşılmış, diğer temyiz nedenleri yerinde görülmemiştir.
+Ancak;
+1)İşyeri dokunulmazlığı suçunun oluştuğunun kabulü için işyerine girilmesi mutad olan saatler dışında işyerine girilmesi gerektiğinin anlaşılması karşısında,... Dispanseri'nin suçun işlendiği saatte açık olup olmadığının araştırılması gerektiğinin gözetilmemesi,
+2)Suç tarihi itibariyle güneşin batış saatinin 19.15 olup bir saat sonrasının geceye tekabül ettiği, tanık beyanları ve tutulan tutanaklar dikkate alındığında olayın saat 19.00 civarında gerçekleştiğinin anlaşılması karşısında suçun gündüz işlendiğinin kabulünün gerektiği gözetilmeden sanık hakkında TCK'nın 116/4. maddesinin uygulanması ile fazla ceza tayinine gidilmesi,
+3)T.C. Anayasa Mahkemesi'nin, TCK'nun 53. maddesine ilişkin olan, 2014/140 Esas ve 2015/85 Karar sayılı iptal kararının, 24.11.2015 gün ve 29542 sayılı Resmi Gazete'de yayımlanmış olması nedeniyle iptal kararı doğrultusunda TCK'nın 53. Maddesindeki hak yoksunluklarının yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanıklar... ve...'ın temyiz nedeni bu bakımdan yerinde görülmüş olduğundan, hükmün açıklanan nedenlerle tebliğnameye aykırı olarak BOZULMASINA, 14.12.2015 tarihinde oybirliğiyle karar verildi.
