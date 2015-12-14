@@ -1,0 +1,9 @@
+4. Hukuk Dairesi 2015/1658 E. , 2015/14600 K.
+
+"İçtihat Metni"....
+Davacı ... vekili Avukat ... tarafından, davalılar ... ve diğerleri aleyhine 22/02/2008 gününde verilen dilekçe ile menfi tespit istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne dair verilen 24/12/2013 günlü kararın Yargıtay’ca incelenmesi davacı vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+1- Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre davacının aşağıdaki bendin kapsamı dışında kalan temyiz itirazları reddedilmelidir.
+2- Davacının diğer temyiz itirazlarına gelince;
+Dava, menfi tespit istemine ilişkindir. Mahkemece, davanın kısmen kabulüne karar verilmiş; hüküm, davacı tarafından temyiz olunmuştur.
+6352 sayılı Yasa'nın 38. maddesi ile değişik İİK'nın geçici 10. maddesine göre, İcra ve İflas Kanunu'nun 72. maddesindeki değişikliklerin, yasanın yürürlüğünden önce yapılan takipler yönünden uygulanmaması gerekir. Mahkemece, takip tarihindeki düzenleme itibariyle %40 oranında tazminata hükmedilmelidir. Karar, bu bakımdan yerinde görülmemiştir. Ancak, yanılgının giderilmesi yeniden yargılama yapılmasını da gerektirmediğinden; kararın, HUMK'un 438. maddesi uyarınca düzeltilerek onanması gerekmiştir.
+SONUÇ: Temyiz olunan kararın, yukarıda (2) sayılı bentte gösterilen nedenle hüküm bölümünün 4. bendinde yer alan: "%20" rakamının yerine: "%40" rakamının yazılmasına; öteki temyiz itirazlarının ise (1) sayılı bentte açıklanan nedenlerle reddine ve kararın düzeltilmiş bu biçiminin ONANMASINA ve peşin alınan harcın istek halinde geri verilmesine 14/12/2015 gününde oybirliğiyle karar verildi.
