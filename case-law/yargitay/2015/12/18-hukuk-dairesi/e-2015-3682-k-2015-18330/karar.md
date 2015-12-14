@@ -1,0 +1,10 @@
+18. Hukuk Dairesi 2015/3682 E. , 2015/18330 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Dava dilekçesinde, .... İlçesi ... Köyü 116 ada 6 parsel sayılı taşınmazın kamulaştırmasız el atma nedenine dayalı olarak bedelinin faiz ve masraflarla birlikte davalı taraftan tahsili istenilmiştir. Mahkemece davanın kabulüne karar verilmiş, hüküm davalılar vekilleri tarafından temyiz edilmiştir.
+Y A R G I T A Y K A R A R I
+1-Kamulaştırma (değerlendirme) tarihi olan 14.03.2013 gününden önce; dava konusu taşınmazın kesinleşmiş 1/1000 ölçekli uygulama imar planı içinde bulunup bulunmadığı, bu tarih itibariyle kesinleşmiş imar planı içinde olmadığının anlaşılması halinde, belediye veya mücavir alan sınırları içinde olmakla beraber, belediye ve altyapı hizmetlerinden (yol, su, elektrik, çöp toplama, kanalizasyon, aydınlatma vd. gibi) yararlanıp yararlanmadığı, özellikle etrafının meskûn olup olmadığı, taşınmaz belediye nazım imar planı içinde ise Yargıtay İçtihadı Birleştirme Büyük Genel Kurulunun 17.04.1998 gün ve 1996/3-1998/1 sayılı kararı uyarınca bu plan kapsamına alındığı tarih ve plandaki konumu, hangi amaçla plan kapsamına alındığı, yerleşim merkezlerine uzaklığı, altyapı hizmetlerinden yararlanma ve ulaşım olanakları, kullanma biçimi itibariyle iskan amacına yönelik yapılaşma olasılıkları vs. hususlarının belediye başkanlığından sorularak alınacak cevap yazılarının dosyaya konulmasından,
+2-Dava konusu taşınmaza somut emsal alınan ... Mahallesi 175 ada 1 parsel sayılı taşınmazın bulunduğu cadde ve sokak itibariyle belediyece belirlenen 2013 yılındaki emlak vergisine esas asgari m² değerinin belediye başkanlığından getirtilerek dosyaya konulmasından,
+3-Davacılardan 1340 doğumlu ... ile ...'ın Av....'e, davalı ... da Av....'a verdiği vekaletnameler dosyada bulunmamaktadır. Varsa vekaletnamelerin yahut yetki belgesinin dosya içerisine konulmasından yoksa gerekçeli karar ve temyiz dilekçesinin adı geçen davalılara yöntemince tebliği sağlanıp temyiz ve cevap sürelerinin beklenmesinden,
+Sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 14.12.2015 gününde oybirliğiyle karar verildi.
