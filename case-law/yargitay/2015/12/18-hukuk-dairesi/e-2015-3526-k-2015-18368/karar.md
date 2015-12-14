@@ -1,0 +1,11 @@
+18. Hukuk Dairesi 2015/3526 E. , 2015/18368 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Dava dilekçesinde, .... İli .... İlçesi ... Mahallesi 1496 parsel sayılı taşınmazın kamulaştırmasız el atma nedenine dayalı olarak bedelinin faiz ve masraflarla birlikte davalı taraftan tahsili istenilmiştir. Mahkemece davanın kısmen kabulüne karar verilmiş, hüküm davacılar vekili tarafından temyiz edilmiştir.
+
+Y A R G I T A Y K A R A R I
+
+1-Dava konusu taşınmazın değerlendirme (09.12.2009) tarihi itibariyle imar planı içinde olup olmadığı, imar planı içinde ise tarihi, ölçeği ve türü (nazım-uygulama), belediye ve diğer altyapı hizmetlerinden (yol, su, elektrik, çöp toplama, kanalizasyon, aydınlatma gibi) yararlanma durumu, etrafının meskun olup olmadığı, nazım imar planı içinde ise Yargıtay İçtihadı Birleştirme Büyük Genel Kurulu'nun 17.04.1998 gün ve 1996/3-1998/1 sayılı kararı uyarınca (nazım imar planı içinde bulunan ancak, belediye hizmetlerinden yararlanmayan ve meskûn yerler arasında yer almayan bir taşınmazın arsa olarak değerlendirilebilmesi için) bu plan içine alındığı tarih ve plandaki konumu, hangi amaçla plan kapsamına alındığı, yerleşim merkezlerine uzaklığı, sınırları ve mücavir alan içinde yer aldığı belediyenin nüfus ve yapılaşma yoğunluğu, genişleme hızı, taşınmazın altyapı hizmetlerine yakınlığı, ulaşım olanakları, kullanma biçimi itibariyle iskan amacına yönelik yapılaşma imkanları, bu verilere göre taşınmazın nazım planının hazırlanma amacı olan uygulama imar planı kapsamına alınmasının yakın bir olasılık olması vs. hususlarının belediye başkanlığından,
+2-Bilirkişi kurulu tarafından münavebeye alınan domates, taze fasülye, karpuz ve patlıcana ait 2009, 2008, 2007, 2006, 2005, 2004, 2003, 2002, 2001 ve 2000 yılları itibariyle sulu ve kuru şartlarda dekar başına asgari ve azami verimi ile ortalama toptan satış fiyatının ve ürünlerin dekar başına ayrıntılı üretim giderine (masrafları oluşturan kalemler ayrı ayrı yazılmak suretiyle) ilişkin veri listesinin gıda, tarım ve hayvancılık ilçe müdürlüğünden,
+Getirtilerek dosya içerisine konulmasından sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 14.12.2015 gününde oybirliğiyle karar verildi.
