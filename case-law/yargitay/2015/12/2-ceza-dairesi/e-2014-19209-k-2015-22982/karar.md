@@ -1,0 +1,13 @@
+2. Ceza Dairesi 2014/19209 E. , 2015/22982 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Suç eşyasının satın alınması veya kabul edilmesi
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+Dosya içeriğine göre sair temyiz itirazları yerinde görülmemiştir. Ancak,
+1- Sanığa atılı suç eşyasının satın alınması veya kabul edilmesi suçunun düzenlendiği 5237 sayılı TCK.nun 165/1. maddesinin suç tarihinde yürürlükte bulunan şekli ile altı aydan üç yıla kadar hapis ve on bin güne kadar adli para cezası şeklindeki yaptırımlarının, her ikisinin de birlikte öngörüldüğü, kanunda hapisle birlikte öngörülen adli para cezasının gün sayısının alt sınırının gösterilmediği hallerde aynı Kanunun 52/1. maddesi gereğince alt sınırın beş gün olduğu; somut olayda hüküm fıkrasında sanık hakkında uygulama maddesindeki temel cezalardan hapis cezası alt sınırdan tayin edildiği halde farklı bir gerekçe gösterilmeden aynı gerekçelerle adli para cezasının, gün sayısının 5 gün yerine, 180 gün olarak belirlenmesi suretiyle fazla adli para cezasına hükmedilmesi,
+2- 5271 sayılı CMK'nın 324/4 maddesi uyarınca Devlete ait yargılama giderlerinin 21/07/1953 tarihli ve 6183 sayılı Amme Alacaklarının Tahsil Usulü Hakkında Kanun'un 106. maddesindeki terkin edilmesi gereken tutarlardan (20 TL dahil) az olması halinde, bu giderin Devlet Hâzinesine yüklenmesine karar verilmesi gerekirken, toplam 15.00 TL'den ibaret yargılama giderinin sanıktan tahsiline karar verilmesi,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu bakımdan yerinde görülmüş olduğundan, hükmün açıklanan nedenlerle BOZULMASINA, bozma nedenleri yeniden yargılama yapılmasını gerektirmediğinden, 5320 sayılı Yasanın 8. maddesi uyarınca halen yürürlükte bulunan, 1412 sayılı CMUK'nm 322. maddesinin verdiği yetkiye dayanılarak,
+1- “5237 sayılı TCK.nun 165/1. maddesi uyarınca hükmolunan temel adli para cezasının 5 gün olarak belirlenmesine, aynı kanunun 62.maddesi uyarınca 1/6 oranında indirilerek 4 gün adli para cezasına indirilmesine ve aynı Kanunun 52/2. maddesi uyarınca mahkemenin takdiri gözetilerek bir gün karşılığı 20 TL kabul edilerek sonuç adli para cezasının 80 TL olarak belirlenmesine”
+2- Yargılama nedeniyle yapılan 15.00 TL' den ibaret yargılama giderinin inceleme tarihi itibariyle 6183 sayılı Amme Alacaklarının Tahsil Usulü Hakkında Kanunun 106. maddesindeki terkin edilmesi gereken tutardan (20,00 TL'den) daha az olması nedeniyle 5271 sayılı CMK'nın 324/4.maddesi gereğince Devlet Hâzinesi üzerinde bırakılmasına karar verilmek suretiyle diğer yönleri usul ve yasaya uygun olan hükmün DÜZELTİLEREK ONANMASINA, 14.12.2015 gününde oybirliğiyle karar verildi.
