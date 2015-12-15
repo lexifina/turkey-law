@@ -1,0 +1,9 @@
+12. Hukuk Dairesi 2015/29850 E. , 2015/31647 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki borçlu tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Borçlu tarafından, İİK'nun 134. maddesindeki nedenlere dayalı olarak ihalenin feshi istemi ile icra mahkemesine başvurulduğu, mahkemece, ihale alıcısının verilen sürede ihale bedelini yatırmaması nedeniyle İİK'nun 133. maddesi gereğince satışın düştüğü gerekçesiyle dava konusuz kaldığından karar verilmesine yer olmadığı şeklinde sonuca gidildiği görülmüştür.
+İİK'nun 133. maddesi gereğince işlem yapılmış olması, aynı Kanun'un 134. maddesine göre yargılama yapılmasını engellemez. Alıcının sorumluluğunu doğuran İİK'nun 133. maddesi hükmü uyarınca, icra müdürlüğünce ihale kararının kaldırılmış olması, farklı kuralları ve hukuki sonuçları içeren aynı Kanun'un 134. maddesine dayanılarak açılan ihalenin feshi davasının incelenmesine engel teşkil etmez ve kesin hüküm oluşturmaz. İİK'nun 133 ve 134. maddelerindeki fesihler, ayrı sebeplere bağlı olup, farklı hukuki sonuçlar doğurur.
+O halde mahkemece, Hukuk Muhakemeleri Kanunu'nun 26. maddesinde düzenlenen taleple bağlılık ilkesi gereğince, İİK'nun 134. maddesi kapsamında inceleme yapılarak sonucuna göre karar verilmesi gerekirken, yazılı gerekçe ile hüküm tesisi isabetsizdir.
+SONUÇ : Borçlunun temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366. ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 15/12/2015 gününde oybirliğiyle karar verildi.
