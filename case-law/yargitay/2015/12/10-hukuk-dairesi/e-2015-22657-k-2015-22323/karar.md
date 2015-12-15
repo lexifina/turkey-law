@@ -1,0 +1,4 @@
+10. Hukuk Dairesi 2015/22657 E. , 2015/22323 K.
+
+"İçtihat Metni"... adına Av. ... ile; 1-... Başkanlığı adına adına Av. ..., arasındaki dava hakkında ... 4. İş Mahkemesi'nden verilen 20.10.2015 günlü ve 2015/160 Esas, 2015/579 Karar sayılı hükmün, davalılar tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Dosya kapsamından, davacının doğum tarihinin 01.04.1967 olduğu dikkate alınarak, askerlik durumunun (sevk ve terhis tarihlerine ilişkin bilgileri de içerecek şekilde), bağlı olduğu .. ... Başkanlığı'ndan araştırılarak, bu konudaki belgelerin temininden sonra, temyiz incelemesi için gönderilmek üzere dosyanın mahallîne GERİ ÇEVRİLMESİNE, bu eksiklik giderilip dosya geldikten sonra temyiz itirazlarının incelenmesine, 15.12.2015 gününde oybirliğiyle karar verildi.
