@@ -1,0 +1,4 @@
+10. Hukuk Dairesi 2015/21946 E. , 2015/22330 K.
+
+"İçtihat Metni"... adına Av. ... ile; 1-Sosyal Güvenlik Kurumu Başkanlığı adına Av. ..., 2- ...San.ve ... adına Av. ... arasındaki dava hakkında ... .... İş Mahkemesinden verilen 16.09.2015 günlü ve 2013/622 Esas , 2015/372 Karar sayılı hükmün, davalılar tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Dosya kapsamından, davacının doğum tarihinin 10.02.1966 olduğu dikkate alınarak, askerlik durumunun (sevk ve terhis tarihlerine ilişkin bilgileri de içerecek şekilde), bağlı olduğu ... ....Başkanlığından araştırılarak, bu konudaki belgelerin temininden sonra, temyiz incelemesi için gönderilmek üzere dosyanın mahallîne GERİ ÇEVRİLMESİNE, bu eksiklik giderilip dosya geldikten sonra temyiz itirazlarının incelenmesine, 15.12.2015 gününde oybirliğiyle karar verildi.
