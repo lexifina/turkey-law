@@ -1,0 +1,10 @@
+12. Hukuk Dairesi 2015/20391 E. , 2015/31696 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki borçlu tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+Alacaklı tarafından genel haciz yoluyla ilamsız icra takibine başlandığı, borçlunun, takibin kesinleşmesinden sonra icra mahkemesine yaptığı başvuruda borcun ödendiğini ileri sürerek takibin iptalini ve satışın durdurulmasını talep ettiği mahkemece dosya üzerinden yapılan inceleme sonucunda, satış ilanının tebliğinden itibaren İİK'nun 16. maddesi gereği yedi günlük süreden sonra talepte bulunulduğundan bahisle istemin süreden reddine karar verildiği anlaşılmıştır.
+Başvuru bu hali ile İİK.nun 71.maddesine dayalı takibin kesinleşmesinden sonraki döneme ilişkin itfa itirazıdır.
+İİK'nun 71/1. maddesine göre, borçlu, takibin kesinleşmesinden sonraki devrede borcun ve fer'ilerinin itfa edildiğini yahut alacaklının kendisine bir mühlet verdiğini noterden tasdikli veya imzası ikrar edilmiş bir belge ile ispat ederse, takibin iptal veya talikini her zaman icra mahkemesinden isteyebilir. Bir diğer anlatımla takibin kesinleşmesinden sonraki döneme ilişkin itfa itirazı süreye tabi değildir.
+O halde mahkemece, öncelikle duruşma açılarak taraf teşkili sağlandıktan sonra, borçlunun haricen ödemeye ilişkin olarak sunduğu 01.9.2013 tarihli belge alacaklıya gösterilip beyanı alındıktan sonra, sonucuna göre İİK'nun 71. maddesi kapsamında değerlendirme yapılarak karar verilmesi gerekirken, eksik inceleme ile yazılı şekilde hüküm tesisi isabetsizdir.
+SONUÇ : Borçlunun temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 15.12.2015 gününde oybirliğiyle karar verildi.
