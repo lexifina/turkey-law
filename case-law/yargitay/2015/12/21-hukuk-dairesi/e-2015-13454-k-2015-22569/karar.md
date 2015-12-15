@@ -1,0 +1,21 @@
+21. Hukuk Dairesi 2015/13454 E. , 2015/22569 K.
+
+"İçtihat Metni"
+MAHKEMESİ: Bakırköy 3. İş Mahkemesi
+TARİHİ : 10/02/2015
+NUMARASI : 2010/296-2015/34
+
+Davacılar murisinin, iş kazası sonucu ölümünden doğan maddi ve manevi tazminatın ödetilmesi davasının yapılan yargılaması sonunda; ilamda yazılı nedenlerle, maddi tazminat talebinin reddine, 198.000.00TL manevi tazminatın yasal faiziyle birlikte davalılardan müştereken ve müteselsilen alınarak davacılara verilmesine ilişkin hükmün süresi içinde temyizen incelenmesi davacılar ile davalılar vekillerince istenilmesi ve davalılardan Şti. vekilince de duruşma talep edilmesi üzerine, dosya incelenerek, işin duruşmaya tabi olduğu anlaşılmış ve duruşma için 15/12/2015 Salı günü tayin edilerek taraflara çağrı kağıdı gönderilmişti. Duruşma günü davalılardan Şti vekili Avukat geldi. Karşı taraf ile diğer davalı ve ihbar olunanlar adına gelen olmadı. Duruşmaya başlanarak hazır bulunan Avukatın sözlü açıklaması dinlendikten sonra duruşmaya son verilerek aynı gün Tetkik Hakimi tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği konuşulup düşünüldü ve aşağıda karar tesbit edildi.
+
+K A R A R
+
+1-Dosyadaki yazılara, toplanan delillere, hükmün dayandığı gerektirici nedenlere göre davacıların tüm, davalıların aşağıdaki bendin kapsamı dışındaki diğer temyiz itirazlarının reddine,
+2- Dava 22.06.2009 tarihinde meydana gelen iş kazası sonucu ölen sigortalının hak sahiplerinin maddi ve manevi zararlarının giderilmesi istemine ilişkindir.
+Mahkemece davacıların maddi tazminat istemlerinin reddine, manevi tazminat istemlerinin ise kısmen kabulüne karar verilmişse de davacı kardeşler bakımından manevi tazminatın takdirinde yanılgıya düşüldüğü, davacı kardeşler yararına manevi tazminatın çok fazla takdir edildiği anlaşılmaktadır.
+Davacıların çocuğu ve kardeşi olan sigortalı H.. S..’in öldüğü iş kazasında sigortalının % 20, davalı asıl ve alt işveren ile dava dışı üçüncü kişinin toplam olarak % 80 oranında kusurlu olduğu dosya içeriğinden anlaşılmaktadır.
+Gerek mülga B.K'nun 47 ve gerekse yürürlükteki 6098 sayılı T.B.K’nun 56. maddesi hükmüne göre Hakim: ölenin yakınlarına da manevi tazminat olarak uygun bir miktar paranın ödenmesine karar verebilir. Hakimin özel halleri göz önünde tutarak manevi zarar adı ile ölenin yakınlarına verilmesine karar vereceği para tutarı adalete uygun olmalıdır. Hükmedilecek bu para, zarara uğrayanda manevi huzuru doğurmayı gerçekleştirecek tazminata benzer bir fonksiyonu olan özgün bir nitelik taşır. Bir ceza olmadığı gibi, mamelek hukukuna ilişkin zararın karşılanmasını da amaç edinmemiştir. O halde, bu tazminatın sınırı onun amacına göre belirlenmelidir. Takdir edilecek miktar, mevcut halde elde edilmek istenilen tatmin duygusunun etkisine ulaşmak için gerekli olan kadar olmalıdır. 26.06.1966 günlü ve 7/7 sayılı Yargıtay İçtihadı Birleştirme Kararı’nın gerekçesinde takdir olunacak manevi tazminatın tutarını etkileyecek özel hal ve şartlar da açıkça gösterilmiştir. Bunlar her olaya göre değişebileceğinden hakim bu konuda takdir hakkını kullanırken ona etkili olan nedenleri de karar yerinde objektif ölçülere göre isabetli bir biçimde göstermelidir.
+Hakimin bu takdir hakkını kullanırken, ülkenin ekonomik koşulları tarafların sosyal ve ekonomik durumları paranın satın alma gücü, tarafların kusur durumu olayın ağırlığı, olay tarihi gibi özellikleri göz önünde tutması, hükmedilecek tutarın manevi tatmin duygusu yanında caydırıcılık uyandıran oranda olması gerektiği de söz götürmez.
+Bu ilkeler gözetildiğinde davacı kardeşlerden her biri yararına hüküm altına alınan 8.000,00’er TL manevi tazminatın çok fazla olduğu açıkça belli olmaktadır.
+Mahkemece yukarıda açıklanan maddi ve hukuksal olgular dikkate alınmadan, manevi tazminatların takdirinde yanılgıya düşülerek ve özellikle davacı kardeşlerden her biri yararına manevi tazminatların çok fazla takdiri suretiyle yazılı şekilde hüküm kurması usul ve yasaya aykırı olup, bozma nedenidir.
+O halde, davalılar vekillerinin bu yönleri amaçlayan temyiz itirazları kabul olunmalı ve hüküm bozulmalıdır.
+SONUÇ: Hükmün yukarıda açıklanan nedenle BOZULMASINA, davalılardan Şti yararına takdir edilen 1.100.00TL. duruşma Avukatlık parasının karşı tarafa yükletilmesine, temyiz harcının istek halinde davalılara iadesine, 15/12/2015 gününde oybirliğiyle karar verildi.
