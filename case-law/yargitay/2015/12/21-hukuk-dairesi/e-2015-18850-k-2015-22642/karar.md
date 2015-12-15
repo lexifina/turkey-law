@@ -1,0 +1,13 @@
+21. Hukuk Dairesi 2015/18850 E. , 2015/22642 K.
+
+"İçtihat Metni"MAHKEMESİ : Hatay İş Mahkemesi(Müstemir Yetkili)
+TARİHİ : 12/06/2015
+NUMARASI : 2015/36-2015/225
+
+Davacı, sigortalılık başlangıç tarihinin 23/05/1985 olduğunun ve 1 gün süreyle çalıştığının tespitine karar verilmesini istemiştir.
+Mahkeme ilamında belirtildiği şekilde, isteğin reddine karar vermiştir.
+Hükmün, davacı vekili tarafından temyiz edilmesi üzerine temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+
+K A R A R
+
+Dosyadaki yazılara, hükmün Dairemizce de benimsenmiş bulunan yasal ve hukuksal gerekçeleriyle dayanağı maddi delillere ve özellikle bu delillerin takdirinde bir isabetsizlik görülmemesine göre, davacı vekilinin yerinde bulunmayan bütün temyiz itirazlarının reddiyle usul ve kanuna uygun olan hükmün ONANMASINA, 15/12/2015 gününde oybirliğiyle karar verildi.
