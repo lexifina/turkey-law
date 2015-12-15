@@ -1,0 +1,21 @@
+9. Hukuk Dairesi 2014/24937 E. , 2015/35530 K.
+
+"İçtihat Metni"MAHKEMESİ : İŞ MAHKEMESİ
+DAVA : Davacı, kıdem tazminatı, ihbar tazminatı ile fazla mesai ücreti, hafta tatili ücreti, ulusal bayram ve genel tatil ücreti, yıllık izin ücreti alacaklarının ödetilmesine karar verilmesini istemiştir.
+Yerel mahkemece, davanın kısmen kabulüne karar verilmiştir.
+Hüküm süresi içinde davalı avukatı tarafından temyiz edilmiş olmakla, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten sonra dosya incelendi, gereği konuşulup düşünüldü:
+Y A R G I T A Y K A R A R I
+A) Davacı isteminin özeti:
+Davacı vekili, davacının yıllık izinlerinin gereğince kullandırılmadığını, bir kısım işçilik alacaklarının ödenmediğini ileri sürerek kıdem tazminatı, ihbar tazminatı, yıllık izin ücreti, fazla mesai ücreti, hafta tatili ücreti, ulusal bayram ve genel tatil ücreti alacaklarını istemiştir.
+B)Davalı cevabının özeti:
+Davalı vekili, iddia ve taleplerin yersiz olduğunu savunarak davanın reddini istemiştir.
+C)Yerel Mahkeme kararının özeti:
+Mahkemece, toplanan delillere ve bilirkişi raporuna göre, davacının yıllık izinlerini kullandığına ilişkin dosyaya belge ibraz edilmediği ve sübut bulduğu gerekçesi ile hafta tatili haricindeki taleplerin kabulüne karar verilmiştir.
+D)Temyiz:
+Karar süresi içinde davalı vekili tarafından temyiz edilmiştir.
+E)Gerekçe:
+1- Dosyadaki yazılara, toplanan delillerle kararın dayandığı kanuni gerektirici sebeplere göre davalının aşağıdaki bentlerin kapsamı dışında kalan temyiz itirazları yerinde değildir.
+2- Somut olayda, davalı vekili temyiz safhasında davacının 01/02/2012-07/02/2012 tarihleri arasında yıllık izin kullandığına ilişkin yıllık izin formu ibraz etmiştir.
+Davacı asıla ve vekiline ödeme def'i niteliğinde olup, hakkı ortadan kaldıracak bu yıllık izin formu gösterilerek ve sorularak bu belgenin yıllık izin ücreti alacağına etkisi olup olmadığının irdelenmesi için kararın bozulması gerekmektedir.
+F)SONUÇ:
+Temyiz olunan kararın yukarda yazılı sebepten BOZULMASINA, peşin alınan temyiz harcının istek halinde ilgiliye iadesine, 15/12/2015 tarihinde oybirliği ile karar verildi.
