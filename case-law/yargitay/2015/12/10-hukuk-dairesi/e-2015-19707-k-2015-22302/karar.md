@@ -1,0 +1,4 @@
+10. Hukuk Dairesi 2015/19707 E. , 2015/22302 K.
+
+"İçtihat Metni"... adına Av. ... ile 1-... adına Av. ... 2-... adına Av. ... aralarındaki dava hakkında .. ... İş Mahkemesinden verilen 09.07.2015 günlü ve 2011/938-2015/509 sayılı hükmün, temyizen incelenmesi davalılar avukatı tarafından istenilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Dosya arasında bulunan, ... Cumhuriyet Başsavcılığı Sahtecilik ve Dolandırıcılık Bürosunun 2010/41176 Soruşturma No,.... Nolu 28.06.2012 tarihli İddianame ile taraf beyanlarından ... 6.Ağır Ceza Mahkemesinde açıldığı anlaşılan dosyanın ve davacının, davalı kuruma hitaben yazdığı hizmet cetvelinde görülen çalışmalarının iptali isteğini içerir tüm dilekçelerinin celp edilerek ,iş bu dosyaya eklendikten sonra gönderilmek üzere, dosyanın mahalline GERİ ÇEVRİLMESİNE, 15.12.2015 gününde oybirliğiyle karar verildi.
