@@ -1,0 +1,7 @@
+12. Hukuk Dairesi 2015/26928 E. , 2015/31792 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının onanmasını mutazammın 22.01.2015 tarih ve 2014/27188 Esas, 2015/1574 Karar sayılı daire ilamının müddeti içinde tashihen tetkiki borçlu ... tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Dairemiz onama kararının 17.02.2015 tarihinde borçlu vekili Av. ...’a tebliğ edildiği, tebliğ tarihi itibariyle vekilin azledildiği veya istifasına dair bir belge ibraz edilmediği kararın kesinleşmesinden sonra 27.07.2015 tarihinde borçlu vekilinin karar düzeltme istemine ilişkin dilekçe verdiği karar düzeltme talebi ile birlikte davadan feragat ettiği anlaşılmaktadır. Davadan feragat kararının kesinleşmesine kadar yapılabileceğinden, söz konusu davadan feragat bir hüküm ve sonuç doğurmaz. Yargıtay ilamı, kararın düzeltilmesini isteyene 17.02.2015 tarihinde tebliğ edildiği halde karar düzeltme dilekçesi belirli süre geçirildikten sonra, 27.07.2015 tarihinde verilip kaydettirildiğinden karar düzeltme talebinin süreden reddine karar verilmesi gerekmiştir.
+SONUÇ: Borçlunun karar düzeltme dilekçesinin yukarıda belirtilen nedenlerle süre aşımı bakımından (REDDİNE), 15.12.2015 gününde oybirliğiyle karar verildi.
