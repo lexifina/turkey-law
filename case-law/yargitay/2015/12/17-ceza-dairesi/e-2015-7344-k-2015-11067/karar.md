@@ -1,0 +1,13 @@
+17. Ceza Dairesi 2015/7344 E. , 2015/11067 K.
+
+"İçtihat Metni"MAHKEMESİ : Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık, suç eşyasının satın alınması ve kabul edilmesi
+HÜKÜM : Beraat
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle incelenerek, gereği görüşülüp düşünüldü:
+Sanıklar ... ..., ... ...,... ... ve... ... hakkında konut dokunulmazlığının ihlali ve mala zarar verme suçlarından usulüne uygun bir şekilde kamu davası açıldığı halde herhangi bir şekilde hüküm kurulmamış ise de; mahkemece zamanaşımı süresince karar verilmesi olanaklı kabul edilmiştir.
+1-Sanıklar ... ...'nın hırsızlık suçu ile ... ...'nun suç eşyasının satın alınması veya kabul edilmesi suçundan hakkında kurulan hükümlerin yapılan incelemesinde;
+Dosya ve duruşma tutanakları içeriğine, kararın dayandığı gerekçeye ve takdire göre, katılan ... ...'in temyiz nedeni yerinde görülmemiş olduğundan reddiyle, usul ve kanuna uygun ve de takdire dayalı bulunan hükmün tebliğnameye uygun olarak ONANMASINA,
+2-Sanıklar ... ..., ... .... ve ... ... hakkında hırsızlık suçundan kurulan hükmün yapılan incelemesinde;
+Oluşa, delillere ve dosya içeriğine göre, suç tarihinde katılana ait yazlık evin ikinci katında bulunan pencerenin camı kırılmak suretiyle içeri girildiği ve evden katılana ait tüfekler ile mermilerin çalındığı, olayın soruşturması sırasında sanık ... ...'ya ait evde arama yapılacağı söylenmesi üzerine adı geçen sanık tarafından rızasıyla bir adet tüfeğin kolluğa teslim edildiği, diğer tüfeğinde ögrenci evi olarak kullanılan yerde ele geçirildiği, katılanın teşhis etmesi ile çalınan tüfeklerin katılana ait olduğunun anlaşıldığı, sanık ... ...'nun soruşturma sırasında silahı sanık ... ...'un saklaması için kendine verdiğini beyan ettiği, sanık ... ...'un savunmasında tüfeği sanık ... ...'in sakladığı yerden sanık... ...'nun aldığını söylediği, sanık ... ... beraber oldukları sırada eylemi sanık ... ...'nun gerçekleştirdiğini belirttiği, sanık ... ...'nun ise sanıklar .... ... ve ... ...'in hırsızlığı gerçekleştirdiklerini, kendisine saklamak için tüfek vermek istediklerini, ancak kabul etmediğini beyan ettiği, bu şekilde sanıkların kaçamaklı savunmaları, teşhis, arama tutanakları ve diğer elde edilen delilerle sanıklar ... ..., ... ... ve ... ...'in hırsızlık suçundan cezalandırılmasına ilişkin yeterli, inandırıcı deliller bulunduğu gözetilmeden, kanıtların takdirinde yanılgıya düşülerek yazılı biçimde uygulama yapılması,
+Bozmayı gerektirmiş, katılan ... ...'in temyiz nedenleri bu bakımdan yerinde görülmüş olduğundan, hükmün açıklanan nedenle tebliğnameye uygun olarak BOZULMASINA, 15.12.2015 tarihinde oybirliğiyle karar verildi.
