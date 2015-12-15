@@ -1,0 +1,10 @@
+8. Hukuk Dairesi 2015/14918 E. , 2015/22580 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+DAVA TÜRÜ : Tapu İptali ve Tescil
+
+... ile ... ve ... Köyü Tüzel Kişiliği aralarındaki tapu iptali ve tescil davasının açılmamış sayılmasına dair ... 1. Asliye Hukuk Mahkemesi'nden verilen 05.10.2012 gün ve 268/969 sayılı hükmün Yargıtay'ca incelenmesi davalı ... vekili tarafından süresinde istenilmiş olmakla; dosya incelendi, gereği düşünüldü:
+
+Davacı vekili tarafından davalılar ... ve ... Köyü Tüzel Kişiliği aleyhine açılan tescil davasının yapılan yargılaması sonunuda Mahkemece davanın açılmamış sayılmasına karar verilmiş, hüküm davalı ... vekili tarafından temyiz edilmiştir.
+Karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi 7/1. maddesinde düzenlenen " Görevsizlik veya yetkisizlik nedeniyle dava dilekçesinin reddine, davanın nakline veya davanın açılmamış sayılmasına ön inceleme tutanağı imzalanıncaya kadar karar verilmesi durumunda Tarifede yazılı ücretin yarısına, ön inceleme tutanağı imzalandıktan sonra karar verilmesi durumunda tamamına hükmolunur. Şu kadar ki davanın görüldüğü mahkemeye göre hükmolunacak avukatlık ücreti, ikinci kısmın ikinci bölümünde yazılı miktarları geçemez. " hükmü uyarınca dava dilekçesinde harcı tamamlanmış 10.000 TL üzerinden davalı ... yararına vekalet ücreti takdiri gerekirken bu konuda karar verilmemesi doğru olmamıştır. Ne var ki, bu husus yeniden yargılamayı gerektirmediğinden kararın düzeltilerek onanması uygun görülmüştür (HUMK. m. 438/7, HMK. 370/2).
+SONUÇ: Temyiz edilen gerekçeli kararın hüküm fıkrasına (5) nolu bent eklenerek " Yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi 7/1. maddesi uyarınca kendisini vekili temsil ettiren davalı ... yararına 1.200,00 TL vekalet ücretinin davacıdan alınarak davalı ...'ye verilmesine " sözcük ve rakamlarının yazılmasına; hükmün yazılan bu bentle DÜZELTİLEREK ONANMASINA; taraflarca HUMK'nun 388/4. (HMK m.297/ç) ve HUMK'nun 440/I maddeleri gereğince Yargıtay Daire ilamının tebliğinden itibaren ilama karşı 15 gün içinde karar düzeltme isteğinde bulunulabileceğine, 15.12.2015 tarihinde oybirliğiyle karar verildi.
