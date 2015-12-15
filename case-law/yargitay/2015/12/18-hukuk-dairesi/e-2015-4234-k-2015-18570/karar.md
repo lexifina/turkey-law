@@ -1,0 +1,15 @@
+18. Hukuk Dairesi 2015/4234 E. , 2015/18570 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Dava dilekçesinde, Kamulaştırma Yasasının 4650 Sayılı Yasayla değişik hükümleri uyarınca, .. İli .. İlçesi .. Köyü 7820 ada 18 parsel sayılı taşınmazın kamulaştırma bedelinin tespiti ve idare adına tescili istenilmiştir. Mahkemece davanın kabulüne karar verilmiş, hüküm taraf vekillerince temyiz edilmiştir.
+
+Y A R G I T A Y K A R A R I
+
+1- Dava konusu taşınmazın kamulaştırma (değerlendirme) tarihi olan 17.03.2014 tarihinden, emsal olarak alınan 6982 ada 5 parsel sayılı taşınmazın ise satış tarihi olan 07.02.2012 tarihinden önce; imar planı içinde olup olmadığı, imar planı içinde ise tarihi, ölçeği ve türü (nazım-uygulama), belediye ve diğer altyapı hizmetlerinden, (yol, su, elektrik, çöp toplama, kanalizasyon, aydınlatma gibi) yararlanma durumu, etrafının meskun olup olmadığı, nazım imar planı içinde ise Yargıtay İçtihadı Birleştirme Büyük Genel Kurulu'nun 17.04.1998 gün ve 1996/3-1998/1 sayılı kararı uyarınca (nazım imar planı içinde bulunan ancak, belediye hizmetlerinden yararlanmayan ve meskûn yerler arasında yer almayan bir taşınmazın arsa olarak değerlendirilebilmesi için) bu plan içine alındığı tarih ve plandaki konumu, hangi amaçla plan kapsamına alındığı, yerleşim merkezlerine uzaklığı, sınırları ve mücavir alan içinde yer aldığı belediyenin nüfus ve yapılaşma yoğunluğu, genişleme hızı, taşınmazın altyapı hizmetlerine yakınlığı, ulaşım olanakları, kullanma biçimi itibariyle iskan amacına yönelik yapılaşma imkanları, bu verilere göre taşınmazın nazım planının hazırlanma amacı olan uygulama imar planı kapsamına alınmasının yakın bir olasılık olması vs. hususlarının belediye başkanlığından,
+2-Dava konusu 7820 ada 18 parsel sayılı taşınmazın 17.03.2014 olan değerlendirme ve somut emsal olarak incelenen ... Mahallesi 6982 ada 5 parsel sayılı taşınmazın ise değerlendirmeye esas alınan 07.02.2012 olan satış tarihi itibariyle imar düzenlemesi sonucu meydana gelen imar parselleri olup olmadıklarının, imar parseli iseler düzenleme ortaklık payının düşülüp düşülmediğinin, düşülmüş ise oranının belediye imar ve tapu müdürlüklerinden,
+
+3-Dava konusu taşınmaz ile somut emsal alınarak incelenen ... Mahallesi 6982 ada 5 parsel sayılı taşınmazın bağlı bulundukları cadde veya sokak bazında 2014 yılı için belirlenen emlak vergisine esas asgari m² değerlerinin (belediyenin cadde ve sokak itibariyle belirlediği m² değeri) belediye başkanlığından,
+4-Davaya konu taşınmaz ile emsal taşınmazın ilk tesis tarihinden itibaren tüm tedavülleri ile birlikte tapu kayıtlarının tapu müdürlüğünden,
+5-Dava konusu taşınmaz üzerindeki ağaçların yaş ve cinslerine göre 2014 yılı itibariyle rayiç fiyatlarını gösterir listenin gıda, tarım ve hayvancılık il/ilçe müdürlüklerinden,
+Sorularak alınacak cevap yazılarının ve belgelerin dosyaya konulmasından sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 15.12.2015 gününde oybirliğiyle karar verildi.
