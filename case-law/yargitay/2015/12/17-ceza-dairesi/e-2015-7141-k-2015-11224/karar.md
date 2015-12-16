@@ -1,0 +1,10 @@
+17. Ceza Dairesi 2015/7141 E. , 2015/11224 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Hırsızlık, hizmet nedeniyle güveni kötüye kullanmak
+HÜKÜM : Beraat
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle incelenerek, gereği görüşülüp düşünüldü:
+Kurulan hükmün niteliğine göre katılan vekilinin duruşmalı inceleme isteminin 5320 sayılı Kanun'un 8/1. maddesi aracılığıyla 1412 sayılı CMUK'nun 318. maddesi gereğince REDDİNE,
+Sanıklar hakkında ... Cumhuriyet Başsavcılığı'nın 2009/15349 soruşturma numaralı evrakında yapılan soruşturmada sanık ...'in ... şirketinin yetkilisi olduğu, ...'nın ise ... şirketi yetkilisi olduğu, ...'ın da ... şirketinin yetkilisi olduğu, ... ve ... şirketlerinin yetkililerinin anlaşmak suretiyle müşteki ... şirketini devre dışı bırakarak inşaat alanında bulunan ve müştekiye ait yaklaşık 1.687.000.TL değerindeki malzemeyi olduğu yerden alıp ...'te bulunan depoya götürüp sakladıkları iddiasıyla ... ve ... hakkında ... Asliye Ceza Mahkemesi'ne güveni kötüye kullanmak suçundan kamu davası açıldığı, suça konu malzemelerin depodan çalınması olayıyla ilgili de Cumhuriyet Başsavcılığı'nın 2010/35082 numaralı evrakında yapılan soruşturma sonucunda 12/10/2010 tarihinde ... hakkında hırsızlık suçundan ... Asliye Ceza Mahkemesi'ne kamu davası açıldığı, her iki dosyanın birleştirildiği taraflar arasında malzemeler ve yapılan işler ile ilgili uyuşmazlıklarında dava konusu yapıldığı ve hukuk mahkemelerinde davaların devam ettiği yapılan yargılama sonucunda uyuşmazlığın hukuk mahkemesinde yargılama konusu yapıldığı, hukuk mahkemelerinde görülen davaların sonucunun beklenerek, sonucuna göre sanıkların hukuki durumlarının tayini gerekirken eksik soruşturma ve araştırma ile yazılı şekilde sanıkların beraatlerine kararı verilmesi,
+Bozmayı gerektirmiş, O yer Cumhuriyet Savcısı ve katılan vekilinin temyiz nedenleri bu itibarla yerinde görülmüş olduğundan, hükümlerin açıklanan nedenle tebliğnameye uygun olarak BOZULMASINA, 16.12.2015 tarihinde oybirliğiyle karar verildi.
