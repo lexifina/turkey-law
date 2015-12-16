@@ -1,0 +1,20 @@
+20. Hukuk Dairesi 2015/9792 E. , 2015/12685 K.
+
+"İçtihat Metni"
+İNCELENEN KARARIN
+MAHKEMESİ : Sakarya Kadastro Mahkemesi
+TARİHİ : 16/05/2014
+NUMARASI : 2013/151-2014/58
+DAVACI : Orman Yönetimi
+DAVALILAR : O.. B.. - Hazine
+
+Taraflar arasındaki davanın yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı Orman Yönetimi tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+
+K A R A R
+
+Kocatöngel köyünde 2005 yılında yapılan kadastro sırasında 150 ada 55 parsel sayılı 25123,77 m² yüzölçümündeki taşınmaz, fındıklık niteliği ile N.. C.. adına tesbit edilmiş, Orman Yönetiminin açtığı dava neticesinde 150 ada 55 numaralı parselin (A) harfi ile gösterilen 18582,04 m2 kısmının tespitinin iptali ile "Orman" olarak Hazine adına tesciline, (B) harfi ile gösterilen 6541,58 m2 kısmının fındıklık niteliği ile N.. C.. adına tesciline karar verilmiş ve (A) harfi ile gösterilen kısım 150 ada 119 numaralı parsel numarası alarak hükmen orman niteliğinde tapuya tescil edilmiştir. Daha sonra 25.04.2013 tarihinde ilân edilen orman kadastrosu ve 2/B çalışmasında 150 ada 119 sayılı parselin içinde bulunduğu XXIX nolu 2/B bloğunun, 31.12.1981 tarihinden önce bilim ve fen bakımından orman niteliğini tam olarak kaybetmiş olduğu, tarım alanı haline dönüştüğü, halen aynı özelliği taşıdığı, tarım alanı olarak kullanılmasında yarar olduğu düşüncesi ile O.S. noktaları ile çevrilerek 6831 sayılı Kanunun 3302 sayılı Kanunla değişik 2/B maddesi uyarınca Hazine adına orman sınırları dışına çıkarılmıştır.
+Davacı Orman Yönetimi, Sakarya ili, Hendek ilçesi, Kocatöngel köyünde 41 nolu Orman Kadastro Komisyonu tarafından orman kadastro ve 2/B çalışmalarının yapıldığını, sonuçlarının 25/04/2013 tarihinde askıya çıkarıldığını, yapılan çalışmalar sırasında Kocatöngel köyü 150 ada 119 nolu parselin dava dilekçesinde belirtilen noktalarla çevrili alanda 2/B arazisi olarak tesbit edildiğini, işletme müdürlüklerince yapılan incelemede dava konusu taşınmazın 6831 sayılı Orman Kanununun 2/B maddesinde belirtilen şartları taşımadığını, 31/12/1981 tarihi öncesinde bilim ve fen bakımından orman niteliğini yitiren yerlerden olmadığını ileri sürerek, 41 numaralı Orman Kadastro Komisyonunca çekişmeli parselle ilgili olarak yapılan 2/B tesbitinin iptali ve taşınmazın orman niteliğinde Hazine adına tapuya tescilini istemiştir.
+Mahkemece; "...dava konusu taşınmazın orman olduğuna dair mahkeme kararının dayanağının 1947 yılı hava fotoğrafından üretilen 1959 baskılı memleket haritası olduğu, taşınmazın 31/12/1981 tarihinden önce orman vasfını yitirmiş olduğu ve 6831 sayılı Kanunun 2/B maddesinde belirtilen orman sınırları dışına çıkarılma şartlarını taşıdığı, dolayısıyla 41 nolu Orman Kadastro Komisyonunun dava konusu taşınmaz hakkındaki orman sınırları dışına çıkarma işleminin doğru olduğu...” gerekçesi ile davanın reddine karar verilmiş; hüküm, davacı Orman Yönetimi tarafından temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya göre dava, 2/B madde uygulamasına itiraz ve tescile ilişkindir.
+Çekişmeli taşınmazın bulunduğu yörede ilk kez 1978 yılında orman kadastrosu ve 2. madde uygulamaları yapılmışsa da itirazlar incelenerek karara bağlanmamış, orman kadastro haritası düzenlenerek ilâna çıkartılmamıştır. Daha sonra 2005 yılında 3402 sayılı Kanun hükümlerine göre orman kadastrosu yapılmış ve kesinleşmiştir. 2013 yılında yapılan 2/B uygulaması 25/04/2013 tarihinde ilân edilmiş, temyize konu dava 22/05/2013 tarihinde süresi içinde açılmıştır. 352.3682,66 m2 yüzölçümünde, belgesizden, orman niteliği ile davalı Hazine adına tespit edilmiştir.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye ve çekişmeli taşınmazın 1981 yılı itibariyle nitelik yitirdiği ve halen fındık bahçesi olarak kullanıldığı eylemli orman olmadığına göre, yerinde görülmeyen temyiz itirazlarının reddi ile usûl ve kanuna uygun olan hükmün ONANMASINA, aşağıda yazılı onama harcının Orman Yönetimine yükletilmesine 16/12/2015 gününde oy birliği ile karar verildi.
