@@ -1,0 +1,10 @@
+12. Hukuk Dairesi 2015/21005 E. , 2015/31927 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki alacaklı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Sair temyiz itirazları yerinde değil ise de;
+İİK'nun 170/3. maddesine göre tetkik mercii aynı Kanun'un 68/a maddesine göre yapacağı inceleme sonunda inkar edilen imzanın borçluya ait olmadığı kanaatine varırsa itirazın kabulü birlikte takibin durdurulmasına ve 4. fıkra uyarınca şartların oluşması halinde borçlu yararına tazminata ve para cezasına karar verir.
+Somut olayda, mahkemece hükme esas alınan ... Kurumu Başkanlığı'nca düzenlenen 09/03/2015 tarihli raporda, itiraza konu olan imzanın borçlunun eli ürünü olup olmadığının tespit edilemediğinin belirtildiği ve imzanın aidiyeti konusunda kesin bir görüş bildiriminde bulunulmadığı görülmüştür.
+Bu durumda itiraza konu imzanın borçlunun eli ürünü olup olmadığı kesin olarak tespit edilemediği halde alacaklı aleyhine tazminata ve para cezasına hükmedilmesi isabetsiz olup hükmün bu nedenle bozulması gerekir ise de anılan yanlışlığın giderilmesi yeniden yargılama yapılmasını zorunlu kılmadığından kararın düzeltilerek onanması yoluna gidilmiştir.
+SONUÇ : Alacaklının temyiz itirazlarının kısmen kabulü ile ... İcra Hukuk Mahkemesi'nin 09/04/2015 tarih ve 2014/557 E.-2015/408 K. sayılı kararının hüküm fıkrasının 1. paragrafında yer alan tazminata ilişkin “asıl alacağın kötü niyet tazminatının %20 oranında davalıdan alınarak davacıya verilmesine” sözcüklerinin silinerek karar metninden çıkartılmasına, kararın düzeltilmiş bu şekliyle İİK'nun 366. ve HUMK’nun 438. maddeleri uyarınca (ONANMASINA), mahkeme kararı düzeltilerek onandığından harç alınmasına yer olmadığına, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 16/12/2015 gününde oybirliğiyle karar verildi.
