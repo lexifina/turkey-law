@@ -1,0 +1,5 @@
+19. Hukuk Dairesi 2015/2482 E. , 2015/17042 K.
+
+"İçtihat Metni"Davacı ............ Petrol Ofisi AŞ.vek. Av. S.. S.. ile davalı .......... Tic. A.Ş.vek. Av. V.. G.. arasında görülen itirazın iptali davası hakkında İstanbul 14. Asliye Ticaret Mahkemesinden verilen 05/11/2014 gün ve 2014/821-2014/362 E.K. sayılı hükmün davalı vekilince duruşmalı olarak temyiz edilmesi üzerine ilgililere çağrı kağıdı gönderilmişti. Belli günde davacı vek. Av. M.. G.. ile davalı vek. Av. E. O.'in gelmiş olmalarıyla duruşmaya başlanarak hazır bulunan avukatların sözlü açıklamaları dinlenildikten ve temyiz dilekçesinin süresinde olduğu anlaşıldıktan sonra dosya incelendi, gereği konuşulup düşünüldü.
+-K A R A R-
+Hükmü temyiz eden davalı vekili Av. V.. G..'ün yetki belgesine dayanak teşkil eden dosya kapsamındaki vekaletnamesinin 31.12.2013 tarihine kadar süreli olduğu ve temyiz tarihi itibariyle bu sürenin dolmuş olduğu anlaşılmakla; adı geçen vekile davalı şirket tarafından verilen yeni tarihli vekaletname ile birlikte gönderilmesi için dosyanın Yerel Mahkemesine GERİ ÇEVRİLMESİNE, 16.12.2015 gününde oybirliğiyle karar verildi.
