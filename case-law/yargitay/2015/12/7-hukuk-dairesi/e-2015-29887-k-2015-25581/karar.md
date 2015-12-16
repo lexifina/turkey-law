@@ -1,0 +1,25 @@
+(Kapatılan) 7. Hukuk Dairesi 2015/29887 E. , 2015/25581 K.
+
+"İçtihat Metni"Mahkemesi :İş Mahkemesi
+Dava Türü : İşe iade
+
+YARGITAY İLAMI
+
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtay'ca incelenmesi davalı .... Teşkilatı A.Ş. vekili tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Davacı, davalı işyerinde 26.06.2014 tarihine kadar çalıştığını, iş akdinin sendikal faaliyet sebebiyle sona erdirildiğini öne sürerek feshin geçersizliğinin tespiti ile işe iadesine karar verilmesini talep etmiştir.
+Davalı ... vekili husumet itirazında bulunarak davacının ... şirketi çalışanı olup feshin de bu şirketçe yapıldığını, ve feshe engel olunamadığını, davalı ... Şirketi ise haberleşme işkolunda örgütlü bulunmayan Nakliyat İş sendikasının davacı adına dava açma yetkisi olmadığını, davacının sırf sendikal tazminat almak için kötüniyetle bu davayı açtığını belirterek davanın reddini istemişlerdir.
+Mahkemece davanın kabulüne ve sendikal tazminata karar verilmiş ancak asıl işveren ... Genel Müdürlüğünün sorumluluğu belirtilmemiştir.
+4857 sayılı İş Kanunu'nun 2/6 son cümlesi uyarınca asıl işveren, alt işverenin işçilerine karşı o işyeri ile ilgili olarak bu Kanundan, iş sözleşmesinden veya alt işverenin taraf olduğu toplu iş sözleşmesinden doğan yükümlülüklerden alt işverenle birlikte sorumludur. 4857 sayılı İş Kanunu ile asıl işverenin, bu kanundan, iş sözleşmesinden ve alt işverenin taraf olduğu toplu iş sözleşmesinden doğan yükümlülüklerden sorumlu tutulması şeklindeki düzenleme, asıl işverenin sorumluluğunun genişletilmesi olarak değerlendirilmelidir. Bu durumda, ihbar, kıdem, kötüniyet ve işe iade sonucu işe başlatmama tazminatları ile ücret, fazla çalışma, hafta tatili, bayram ve genel tatili, yıllık izin, ikramiye, prim, yemek yardımı, yol yardımı gibi tüm işçilik haklarından birlikte sorumluluk esastır.
+Feshin geçersizliği ve işe iade davasının alt ve asıl işveren ilişkisinde, her iki işverene birlikte açılması halinde, davacı işçi alt işveren işçisi olup, iş sözleşmesi alt işveren tarafından feshedildiğinden, feshin geçersizliği ve işe iade yükümlülüğü alt işverenindir. Asıl işverenin iş ilişkisinde sözleşmenin taraf sıfat bulunmadığından, asıl işverenin işe iade yönünde bir yükümlülüğünden sözedilemez. Asıl işverenin işe iade kararı sonrası işçinin işe başlamak için başvurması ve alt işverenin işe almamasından kaynaklanan işe başlatmama tazminatı ile dört aya kadar boşta geçen süre ücretinden yukarıda belirtilen hüküm sebebi ile alt işverenle birlikte sorumluluğu vardır.
+Somut uyuşmazlıkta, davalı kurum ile davalı şirket arasında, posta gönderilerinin taşınması ve dağıtımı işi hizmetlerinin yapımı konusunda sözleşme yapıldığı, davacı işçinin işvereni olan şirketin bu işi üstlendiği, davalılar arasında asıl işveren-alt işveren ilişkisi olduğu, iş sözleşmesinin davalı alt işveren tarafından geçerli sebep olmadan feshedildiği dosya içeriğinden anlaşılmaktadır. Mahkemece feshin geçersizliğine ve davacının alt işveren işyerine işe iadesine karar verilmesi isabetli ise de asıl işveren alt işverenle birlikte sendikal tazminat ve boşta geçen süreye ilişkin ücretten müştereken ve müteselsilen sorumlu tutulması gerekirken Mahkemece bu yönde karar verilmeyerek infazda tereddüt uyandırılması hatalı olup bozmayı gerektirmiştir.
+Belirtilen sebeplerle, 4857 sayılı İş Kanunun 20. maddesinin 3. fıkrası uyarınca, hükmün bozulmak suretiyle ortadan kaldırılması ve aşağıdaki gibi karar verilmesi gerekmiştir.
+HÜKÜM: Yukarıda açıklanan gerekçe ile;
+1-Mahkemenin yukarıda tarih ve sayısı belirtilen kararının BOZULARAK ORTADAN KALDIRILMASINA,
+2-Davalı alt işveren tarafından gerçekleştirilen feshin GEÇERSİZLİĞİNE ve davacının ... Tur. Teks. İnş. ve Oto San. Tic. Ltd. Şirketinin işyerine İŞE İADESİNE,
+3-6356 sayılı Yasanın 25/5.fıkrası uyarınca davacının işe başlatılması veya başlatılmaması şartına bağlı olmaksızın davalılar müştereken ve müteselsilen sorumlu olmak kaydı ile tazminat tutarının işçinin 1 yıllık ücreti olarak belirlenmesine,
+4-Davacı işçinin işe iadesi için davalı alt işverene süresi içinde müracaatı halinde hak kazanılacak olan ve kararın kesinleşmesine kadar en çok 4 aya kadar ücret ve diğer haklarının davalılardan müştereken ve müteselsilen tahsilinin GEREKTİĞİNE,
+5- Alınması gereken 27.70 TL harçtan peşin alınan 24,30 TL harcın mahsubu ile bakiye 2,50 TL karar ve ilam harcının davalılardan alınarak hazineye irad kaydına,
+6-Davacının yapmış olduğu 459.50 TL yargılama giderinin davalılardan müştereken ve müteselsilen tahsili ile davacıya verilmesine, davalıların yaptığı yargılama giderinin üzerinde bırakılmasına,
+7-Tarafların yatırdıkları avanslardan kalan miktarın, karar kesinleştiğinde ilgililere iadesine,
+8-Davacı vekille temsil edildiğinden, karar tarihinde yürürlükte olan AAÜT'ne göre 1.500.00 TL avukatlık davalılardan müştereken ve müteselsilen alınarak davacıya verilmesine,
+9-Peşin alınan temyiz harcının istek halinde davalı.... Teşkilatı A.Ş.'ne iadesine, 16.12.2015 tarihinde oybirliğiyle KESİN olarak karar verildi.
