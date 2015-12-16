@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2015/11310 E. , 2015/17417 K.
+
+"İçtihat Metni"Tebliğname No : 5 - 2015/313557
+
+Kasten öldürme ve 6136 sayılı Yasaya muhalefet suçlarından sanık K.. T.. ve suç ortaklarının yapılan yargılanmaları sırasında; Adana 3. Ağır Ceza Mahkemesiyle Adana 7. Ağır Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine, her iki mahkemenin dava dosyaları arasında suçları yönünden doğrudan hukuki ve fiili irtibat bulunmadığı, suç tarihleri ve olayların farklı olduğu gibi varsa ortak delillerin onaylı örneklerinin karşılıklı olarak temininin de mümkün bulunması karşısında, davaların birlikte yürütülmesinde hukuki ve fiili yarar görülmediğinden Adana 3. Ağır Ceza Mahkemesinin 25/06/2015 gün ve 2015/104 Esas, 2015/324 Karar sayılı BİRLEŞTİRME KARARININ KALDIRILMASINA, davaların her mahkemenin kendi dosyası üzerinden yürütülmesine, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 16/12/2015 tarihinde oybirliğiyle karar verildi.
