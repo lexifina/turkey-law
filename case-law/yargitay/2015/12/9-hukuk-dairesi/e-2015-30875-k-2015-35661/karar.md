@@ -1,0 +1,13 @@
+9. Hukuk Dairesi 2015/30875 E. , 2015/35661 K.
+
+"İçtihat Metni"MAHKEMESİ : BURHANİYE 1. ASLİYE HUKUK (İŞ) MAHKEMESİ
+TARİHİ : 07/07/2015
+NUMARASI : 2015/112-2015/278
+
+Davacı, fazla mesai ücreti, genel tatil ücreti, izin ücreti alacaklarının ödetilmesine karar verilmesini istemiştir.
+Yerel mahkemece, bozmaya uyarak davanın kısmen kabulüne karar verilmiştir.
+Hüküm süresi içinde davalı avukatı tarafından temyiz edilmiş olmakla, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten sonra dosya incelendi, gereği konuşulup düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+Dosyadaki yazılara, kararın bozmaya uygun olmasına delillerin takdirinde bir isabetsizlik bulunmamasına göre, yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun olan hükmün ONANMASINA, aşağıda yazılı temyiz giderinin temyiz edene yükletilmesine, 16/12/2015 gününde oybirliği ile karar verildi.
