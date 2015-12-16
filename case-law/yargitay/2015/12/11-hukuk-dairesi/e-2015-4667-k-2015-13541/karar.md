@@ -1,0 +1,13 @@
+11. Hukuk Dairesi 2015/4667 E. , 2015/13541 K.
+
+"İçtihat Metni"MAHKEMESİ : ... ... ASLİYE TİCARET MAHKEMESİ
+TARİHİ : 20/02/2014
+NUMARASI : 2014/13-2014/83
+
+Taraflar arasında görülen davada ... ... Asliye Ticaret Mahkemesi’nce verilen 20/02/2014 gün ve 2014/13-2014/83 sayılı kararı bozan Daire’nin 12/11/2014 gün ve 2014/10984sayılı kararı aleyhinde davacı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği görüşülüp düşünüldü:
+Davacı vekili, müvekkili şirkete ait boru hatları ve tesislerin davalı sigorta şirketi tarafından düzenlenen Yangın All Risk ve Makine Kırılması Sigorta Poliçeleri ile teminat altına alındığını, müvekkili şirkete ait ... lrak-Türkiye 40 ham petrol boru hattının 373.750 km.'sinde elektriksel nedenle acil kapanma alarmı sonucunda dört vananın kapanarak basıncın artması neticesinde patlama meydana geldiğini, olayın davalı sigorta şirketine bildirilmesi üzerine hasar dosyası açılarak ekspertiz incelemesi yaptırıldığını, hasarın müvekkili şirket tarafından onarıldığını, ekspertiz incelemesi sonucunda zarar miktarının muafiyet hariç toplam 3.909.491,03 USD olduğunun belirlendiğini, sigorta sözleşmesinin 5/c maddesi uyarınca bedelin 15 gün içerisinde ödenmesi gerektiği halde davalı tarafından ödeme yapılmadığını ileri sürerek, 3.909.491,03 USD'nin hasar tarihinden itibaren işleyecek en yüksek reeskont faizi ile davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
+Davalı vekili, davanın reddini istemiştir.
+Mahkemece, asıl alacak miktarı olan 3.909.491,03 USD yargılama sırasında ödenmiş olduğundan bu konuda karar verilmesine yer olmadığına, asıl alacak miktarı 3.909.491,03 USD'ye 28.01.2010 tarihinden 14.10.2010 tarihine kadar en yüksek reeskont faiz oranına göre faiz işletilmesine dair verilen kararın davacı vekilince temyizi üzerine karar dairemizce bozulmuştur.
+Davacı vekili bu kez karar düzeltme isteminde bulunmuştur.
+Yargıtay ilamında benimsenen gerektirici sebeplere göre, davacı vekilinin HUMK’nın 440. maddesinde sayılan hallerden hiçbirini ihtiva etmeyen karar düzeltme isteğinin reddi gerekir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacı vekilinin karar düzeltme isteğinin HUMK’nın 442. maddesi gereğince REDDİNE, alınması gereken 57,60 TL karar düzeltme harcı peşin ödenmiş olduğundan yeniden alınmasına yer olmadığına, 3506 sayılı Yasa ile değiştirilen HUMK'nın 442/3. maddesi hükmü uyarınca, takdiren 251,00 TL para cezasının karar düzeltilmesini isteyenden alınarak Hazine’ye gelir kaydedilmesine, 16/12/2015 tarihinde oybirliğiyle karar verildi.
