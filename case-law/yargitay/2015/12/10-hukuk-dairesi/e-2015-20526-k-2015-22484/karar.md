@@ -1,0 +1,4 @@
+10. Hukuk Dairesi 2015/20526 E. , 2015/22484 K.
+
+"İçtihat Metni" ... adına Av. ... ile 1-) Sosyal Güvenlik Kurumu Başkanlığı adına Av. ... ve 2-) ...ve... Tic. Aş. arasındaki dava hakkında ... Asliye Hukuk (İş) Mahkemesi’nden verilen 29.05.2015 gün ve 2011/325-2015/345 E.-K. sayılı hükmün temyiz yolu ile incelenmesi davalı Kurum vekili tarafından istenilmesi üzerine dosya incelendi, gereği düşünüldü :
+Davacının askere alınış ve terhis tarihlerini gösterir belgenin ilgili ... Şube Başkanlığı’ndan, davalı işverenin vergi kayıtlarının ilgili vergi dairesinden, kanun kapsamına alınış tarihlerini gösterir tescil bilgilerinin de davalı Kurum’dan celbedilerek dosyaya eklendikten sonra gönderilmek üzere dosyanın yerel mahkemesine GERİ ÇEVRİLMESİNE, temyiz itirazlarının bu eksiklik giderilip dosya geldikten sonra incelenmesine, 17.12.2015 gününde oybirliğiyle karar verildi.
