@@ -1,0 +1,8 @@
+9. Ceza Dairesi 2015/7278 E. , 2015/8238 K.
+
+"İçtihat Metni"Mahkemesi : Asliye Ceza
+Suç : Kenevir ekmek
+Hüküm : 2313 sayılı Kanunun 23/5, TCK'nın 62,50/1-a, 52/4, 54. uyarınca mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+Yapılan yargılama sonunda aşamalarda ileri sürülen iddia ve savunmaların toplanan tüm delillerle birlikte gerekçeli kararda tartışılıp sanığın suçunun sübutu kabul, olay niteliğine ve kovuşturma sonucuna uygun şekilde vasfı tayin edilmiş, cezayı azaltıcı sebebin niteliği takdir kılınmış, incelenen dosyaya göre verilen hükümde bir isabetsizlik görülmemiş olduğundan, sanığın yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA, 17.12.2015 tarihinde oybirliğiyle karar verildi.
