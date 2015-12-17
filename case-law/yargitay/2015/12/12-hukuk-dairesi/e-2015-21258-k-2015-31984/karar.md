@@ -1,0 +1,10 @@
+12. Hukuk Dairesi 2015/21258 E. , 2015/31984 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki alacaklı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+Alacaklı tarafından borçlu aleyhine bonoya dayalı olarak kambiyo senetlerine mahsus haciz yoluyla ilamsız takip başlatıldığı, borçlunun icra mahkemesine başvurarak, örnek 10 ödeme emrinin usulüne uygun olarak tebliğ edilmediğini ve takipten 28.08.2014 tarihinde haberdar olunduğunu ileri sürerek usulsüz tebligat şikayeti ile birlikte imzaya itiraz ettiği, mahkemece, imzaya itirazının kabulüne karar verildiği anlaşılmaktadır.
+İİK'nun 168/5. maddesi uyarınca imzaya itirazının yasal 5 günlük süre içerisinde yapılması gerekir.
+Somut olayda; örnek 10 ödeme emrinin itiraz eden borçlu ...'e 20.08.2014 tarihinde tebliğ edildiği, usulsüz tebligat şikayeti ile birlikte imzaya itirazının ise yasal 5 günlük süreden sonra 29.08.2014 tarihinde yapıldığı anlaşılmaktadır.
+Bu durumda mahkemece, öncelikle usulsüz tebligat şikayetinin değerlendirilerek, ödeme emrinin usulüne uygun olarak tebliğ edilmediğinin tesbiti halinde, Tebligat Kanunu'nun 32. maddesi uyarınca tebliğ tarihinin düzeltilmesine ve düzeltilen tebliğ tarihine göre imzaya itirazı süresinde ise itirazın esası yönünden inceleme yapılarak oluşacak sonuca göre karar verilmesi gerekirken, usulsüz tebligat şikayeti değerlendirilmeksizin eksik inceleme ile yazılı şekilde hüküm tesisi isabetsizdir.
+SONUÇ : Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 17.12.2015 gününde oybirliğiyle karar verildi.
