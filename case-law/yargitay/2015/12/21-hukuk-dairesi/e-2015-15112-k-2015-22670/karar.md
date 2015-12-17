@@ -1,0 +1,19 @@
+21. Hukuk Dairesi 2015/15112 E. , 2015/22670 K.
+
+"İçtihat Metni"MAHKEMESİ : Bursa 6. İş Mahkemesi
+TARİHİ : 03/06/2014
+NUMARASI : 2013/145-2014/388
+
+Davacı, 17/09/1985 tarihinden itibaren kabul edilmediği takdirde 01/01/1987 tarihinden itibaren Bağ-Kur sigortalısı olduğunun tespitine karar verilmesini istemiştir.
+Mahkeme ilamında belirtildiği şekilde, kanıtlanamayan davanın reddine karar vermiştir.
+Hükmün, davacı vekili tarafından temyiz edilmesi üzerine temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tesbit edildi.
+
+K A R A R
+
+Dava, davacının 1479 sayılı Yasa'ya tabi sigortalılık başlangıcının oda ve sicil kaydına göre 17.09.1985, bu tarihin kabul edilmemesi halinde ise vergi kaydına göre 01.01.1987 tarihi olduğunun tespiti istemine ilişkindir.
+Mahkemece süresinde Kuruma başvuru yapılamadığı gerekçesi ile davanın reddine karar verilmiştir.
+Davanın yasal dayanağını oluşturan, 1479 sayılı Yasa'ya 4956 sayılı Yasa ile eklenen Geçici 18. maddesinde “Bu Kanuna göre sigortalılık niteliği taşıdıkları halde 04.10.2000 tarihine kadar kayıt ve tescilini yaptırmamış olan sigortalıların sigortalılık hak ve mükellefiyetleri 04.10.2000 tarihinden itibaren başlayacağı ancak bu Kanuna göre zorunlu, sigortalı olarak tescil edilmiş olanların sigortalılıklarının, bu kanunun yürürlük tarihinden itibaren altı ay içinde kuruma yazılı olarak başvurmaları ve 20.4.1982-4.10.2000 tarihleri arasındaki vergi kayıtlarını belgelemek ve belgelenen bu sürelere ilişkin olarak prim borçlarının tamamını tebliğ tarihinden itibaren 1 yıl içinde ödemek kaydıyla bu sürelerin sigortalılık süresi olarak değerlendirileceği bildirilmiştir. Aynı şekilde 8.5.2008 tarihli 5754 sayılı Kanunun 68. maddesi ile değişik 5510 sayılı Kanunun Geçici 8. maddesinde, "Bu Kanunun 4 üncü maddesinin birinci fıkrasının (b) bendinin (4) numaralı alt bendi hariç diğer alt bentlerine göre sigortalılık niteliği taşıdıkları halde bu Kanunun yürürlük tarihine kadar kayıt ve tescillerini yaptırmayanların sigortalılık hak ve yükümlülüğünün bu Kanunun yürürlük tarihinden itibaren başlayacağı; ancak, bu Kanunun 4 üncü maddesinin birinci fıkrasının (b) bendinin (1) ve (3) numaralı alt bentlerine göre sigortalı sayılanlardan bu Kanunun yürürlük tarihinden itibaren sigortalılıkları başlatılanların, bu Kanunun yürürlük tarihi ile 4/10/2000 tarihi arasında geçen vergi mükellefiyet süreleri bulunmak kaydıyla, sigortalının bu Kanunun yürürlük tarihinden itibaren 6 ay içinde talepte bulunmak ve kendisine tebliğ edilen borçlanma tutarının tamamını tebliğ tarihinden itibaren 6 ay içinde ödemesi halinde, bu sürelerin sigortalılık süresi olarak değerlendirileceği bildirilmiştir.
+Somut olayda, davacının 26.08.2003 tarihinde Kuruma intikal eden giriş bildirgesi uyarınca 04.10 2000 tarihinde 1479 sayılı Yasa uyarınca sigorta kaydının yapıldığı, davacının 01.01.1987-31.05.2004, 01.06.2004-devam şeklinde vergi kaydının, 17.09.1985-devam şeklinde oda ve esnaf sicil kaydının bulunduğu, Dairemizin 26.05.2005 tarih 2014/17065 E., 2015/11964 K. Sayılı ilamı ile davacının borçlanma talebinin bulunup bulunmadığı davalı Kurumdan sorulmuş, Kurumun cevabi yazısından; davacının 27.08.2003 tarihinde yeniden yapılandırma talebinin bulunduğu ve 04.10.2000-30.04.2003 tarihleri arasındaki borçlarının yapılandırıldığı ve davacının yapılandırma borcunu ödediği anlaşılmaktadır.
+Yapılacak iş; yukarıda açıklanan Yasal düzenleme uyarınca, süresinde borcunu ödeyen davacının davasının kabulüne karar vermekten ibarettir.
+O halde, davacının bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ: Hükmün yukarıda açıklanan nedenlerle BOZULMASINA, temyiz harcının istek halinde davacıya iadesine, 17.12.2015 gününde oybirliğiyle karar verildi.
