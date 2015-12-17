@@ -1,0 +1,11 @@
+6. Hukuk Dairesi 2015/2007 E. , 2015/11186 K.
+
+"İçtihat Metni"MAHKEMESİ : Mersin(Kapatılan) 3. Asliye Ticaret Mahkemesi
+TARİHİ : 01/04/2014
+NUMARASI : 2013/97-2014/98
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı menfi tespit davasına dair karar, davacı tarafından süresi içinde temyiz edilmiş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Dava, sözlü kira sözleşmesine dayalı, icra takibi nedeniyle kiracının borçlu olmadığının tespiti istemine ilişkindir. Mahkemece, davanın reddine karar verilmiş, hüküm davacı tarafından temyiz edilmiştir.
+01.10.2011 tarihinde yürürlüğe giren 6100 Sayılı HMK.'nun Sulh Hukuk Mahkemelerinin görevini düzenleyen 4. maddesinin 1/a bendi gereğince kiralanan taşınmazların İcra ve İflas Kanunu'na göre ilamsız icra yolu ile tahliyesine ilişkin hükümler ayrık olmak üzere, kira ilişkisinden doğan alacak davaları da dahil tüm uyuşmazlıkları konu alan davalar ile bu davalara karşı açılan davalar Sulh Hukuk Mahkemesinin görevine girmektedir. Mülga 1086 Sayılı HMUK.'dan farklı olarak bu düzenlemede miktar ayırımı yapılmaksızın tahliye, alacak, tazminat, kiracılık sıfatının tespiti gibi tüm kira ilişkisinden kaynaklanan uyuşmazlıkların çözüm yeri Sulh Hukuk Mahkemesi olarak gösterilmiştir.
+Dava, kiracı hakkında başlatılan icra takibi nedeniyle borçlu olmadığının tespiti istemine ilişkin olup, dava konusu alacak taraflar arasındaki kira ilişkisinden kaynaklanmaktadır. Davanın, 6100 Sayılı HMK.'nun yürürlüğe girmesinden sonra 19.07.2013 tarihinde Asliye Ticaret Mahkemesinde açıldığı anlaşılmıştır. Bu durumda mahkemenin yukarıda belirtilen yasal düzenleme gereği dava dilekçesini görev yönünden ret ederek görevsizlik kararı ile dosyayı görevli Sulh Hukuk Mahkemesine göndermesi gerekirken, işin esasının incelenerek yazılı şekilde karar verilmesi doğru görülmediğinden hükmün bozulması gerekmiştir.
+SONUÇ:Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulü ile 6100 sayılı HMK.ya 6217 Sayılı Kanunla eklenen geçici 3.madde hükmü gözetilerek HUMK.nın 428.maddesi uyarınca hükmün BOZULMASINA, bozma nedenine göre sair temyiz itirazlarının incelenmesine yer olmadığına, istek halinde peşin alınan temyiz harcının temyiz edene iadesine, 17.12.2015 tarihinde oybirliğiyle karar verildi.
