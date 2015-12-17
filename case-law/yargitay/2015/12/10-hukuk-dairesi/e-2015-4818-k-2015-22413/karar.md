@@ -1,0 +1,15 @@
+10. Hukuk Dairesi 2015/4818 E. , 2015/22413 K.
+
+"İçtihat Metni"
+
+Mahkemesi : İzmir 6. İş Mahkemesi
+Tarihi : 31.12.2014
+No : 2012/456-2014/740
+
+Dava, malûllük aylığı bağlanması istemine ilişkindir.
+Mahkemece, ilâmında belirtildiği şekilde davanın kısmen kabulüne karar verilmiştir.
+Hükmün, davalı K... vekili tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi tarafından düzenlenen raporla dosyadaki kâğıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+1-) Dosyadaki yazılara, toplanan delillere ve hükmün dayandığı gerektirici sebeplere göre sair temyiz itirazlarının REDDİNE;
+2-) Malûllük sigortasından aylık bağlanması istemine ilişkin davalarda, davalı K...'a başvuruda bulunulduğu tarih itibarıyla tümüyle oluşmayan tahsis koşullarının yargılama aşamasında gerçekleşmesi durumunda, özellikle, Anayasa’nın “Duruşmaların açık ve kararların gerekçeli olması” başlığını taşıyan 141. maddesindeki, davaların en az giderle ve mümkün olan süratle sonuçlandırılmasının, yargının görevi olduğunu belirten hüküm, 01.10.2011 günü yürürlüğe giren 6100 sayılı Hukuk Muhakemeleri Kanunu'nun “Usûl ekonomisi ilkesi” başlıklı 30. maddesinde yer alan, hâkimin, yargılamanın kabul edilebilir süre içinde ve düzenli bir biçimde yürütülmesini ve gereksiz gider yapılmamasını sağlamakla yükümlü olduğu yönündeki düzenleme, sosyal koruma, dayanışma, sosyal denkleştirme ve zorunluluk ilkelerine dayanan sosyal sigortalar, bireyin onuru ile kişiliğinin geliştirilmesi için kaçınılmaz ekonomik, sosyal ve kültürel hakların doyurulması temeline dayanan sosyal güvenlik hukukunun ilkeleri dikkate alındığında, bütün şartların yerine getirildiği tarihi izleyen ay başından itibaren aylığa hak kazanıldığının tespitine ilişkin hüküm kurulmalı, ancak, yargılama aşamasında aylık bağlama koşulları gerçekleşen davacı sigortalı yönünden, tahsis talep günü itibariyle şartlar oluşmamakla Kurum'un dava açılmasına sebep olan herhangi bir haksız işlemi de söz konusu bulunmadığından yargılama giderlerinin davacı üzerinde bırakılması gerektiği gözetilerek karar verilmesi gerekirken yazılı şekilde karar verilmiş olması, usûl ve yasaya aykırı olup, bozma nedenidir.
+Ne var ki; bu hususun düzeltilmesi yeniden yargılama yapılmasını gerektirmediğinden hüküm bozulmamalı, 6217 sayılı Kanunun 30’uncu maddesi ile 6100 sayılı Hukuk Muhakemeleri Kanununa eklenen geçici 3’üncü madde atfıyla uygulanmakta olan 1086 sayılı Hukuk Usûlü Muhakemeleri Kanunu'nun 438’inci maddesi gereğince düzeltilerek onanmalıdır.
+SONUÇ : Hükmün 2 nolu bendinde yer alan "Davacı yararına yürürlükte bulunan Av ücret tarifesine göre 1500 TL vekalet ücretinin davalıdan alınıp davacıya verilmesine,'' ibaresinin silinerek hükümden çıkarılmasına; hükmün 3 nolu bendinde yer alan ''665,75 TL yargılama giderinin (harç hariç) davalıdan alınıp davacıya verilmesine,'' ibaresi silinerek yerine "Davacı tarafından yapılan yargılama giderlerinin kendisi üzerinde bırakılmasına" ibaresinin yazılmasına ve hükmün bu şekliyle DÜZELTİLEREK ONANMASINA, 17.12.2015 gününde oybirliğiyle karar verildi.
