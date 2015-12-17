@@ -1,0 +1,9 @@
+16. Hukuk Dairesi 2015/4701 E. , 2015/15749 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+DAVA TÜRÜ : KADASTRO
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında ... Köyü çalışma alanında bulunan 101 ada 51 parsel sayılı 20.660,19 metrekare yüzölçümündeki taşınmaz kazandırıcı zamanaşımı zilyetliği ve satın alma nedeni ile davalı ..., 101 ada 52 parsel sayılı 6.929,31 metrekare yüzölçümündeki taşınmaz aynı nedenle davalı ... adına tespit edilmiştir. Davacı Hazine, 4753 sayılı Yasa'ya göre oluşan tapu kaydına ve taşınmazın 1936 yılından bu yana Hazinenin hüküm ve tasarrufu altında bulunduğu iddiasına dayanarak, davacılar Seyfettin ve ... ise 101 ada 51 parsel sayılı taşınmaz hakkında kazandırıcı zamanaşımı zilyetliğine dayanarak dava açmıştır. Mahkemece dava dosyaları birleştirilerek yapılan yargılama sonunda Hazine tarafından açılan davanın reddine, dava konusu 101 ada 52 parsel sayılı taşınmazın tespit gibi tesciline, davacılar ... ve ... tarafından açılan davanın kabulüne, çekişmeli 101 ada 51 parsel sayılı taşınmazın kadastro tespitinin iptali ile taşınmazın eşit paylarla ... ve ... adına tapuya kayıt ve tesciline karar verilmiş; hüküm, davacı Hazine vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına ve Hazine tapusunun oluşturulduğu tarihe kadar 3402 sayılı Kadastro Kanunu'nun 46/1 ve 14. maddelerinde öngörülen zilyetlikle mülk edinme şartlarının gerçekleştiği mahkemece yapılan keşif, uygulama, bilirkişi ve tanık sözleri ile belirlendiğine göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına,
+17.12.2015 gününde oybirliği ile karar verildi.
