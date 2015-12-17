@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2015/11580 E. , 2015/17459 K.
+
+"İçtihat Metni"Tebliğname No : 5 - 2015/336759
+
+Suç işlemek amacıyla örgüt kurma ve yönetme, suç işlemek amacıyla kurulan örgüte üye olma ve dolandırıcılık suçlarından sanık Z.. T.. ve suç ortaklarının yapılan yargılanmaları sırasında; İstanbul 60. Asliye Ceza Mahkemesiyle İstanbul 15. Ağır Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine göre, her iki mahkemenin dava dosyaları arasında olayları, suç tarihleri ve suçları yönünden şahsi, hukuki ve fiili irtibat bulunduğu anlaşılmakla, davaların birlikte yürütülmesinde yarar görüldüğünden, İstanbul 15. Ağır Ceza Mahkemesinin 2015/315 Esas sayılı dava dosyası ile İstanbul 60. Asliye Ceza Mahkemesinin 2015/1010 Esas sayılı dava dosyalarının BİRLŞTİRİLMESİNE, davanın İstanbul 15. Ağır Ceza Mahkemesi dosyası üzerinden yürütülmesine, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 17/12/2015 tarihinde oybirliğiyle karar verildi.
