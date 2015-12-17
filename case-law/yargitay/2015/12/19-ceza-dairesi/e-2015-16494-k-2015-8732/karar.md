@@ -1,0 +1,7 @@
+19. Ceza Dairesi 2015/16494 E. , 2015/8732 K.
+
+"İçtihat Metni"Tebliğname No :...
+Ödeme şartını ihlal suçundan sanık ...hakkında yapılan yargılama sonucunda üzerine atılı suçun unsurları oluşmadığından beraatine dair İcra Ceza Mahkemesinin ... tarihli ve ...esas, ...karar sayılı kararına karşı müşteki vekilince yapılan itirazın kabulü ile 09/03/2015 tarihli beraat kararının kaldırılmasına ilişkin Asliye Ceza Mahkemesinin ... tarihli ve ...değişik iş sayılı kararı aleyhine Adalet Bakanlığının ... gün ve ...sayılı kanun yararına bozma istemini içeren yazısı ekindeki dava dosyası Yargıtay Cumhuriyet Başsavcılığının ... gün ve ...sayılı ihbarnamesi ile daireye verilmekle okundu.
+Anılan ihbarnamede;
+5271 sayılı Ceza Muhakemesi Kanunu'nun 271/2. maddesi uyarınca, itirazı yerinde gören merciin, aynı zamanda itiraz konusu hakkında da bir karar vermesi gerektiğinin anlaşılması karşısında, itirazın kabulüne mercii sıfatıyla karar veren Asliye Ceza Mahkemesi tarafından itiraz konusu hakkında bir karar verilmemesinde isabet görülmediği gerekçesiyle 5271 sayılı Ceza Muhakemesi Kanununun 309. maddesi uyarınca anılan kararın kanun yararına bozulması isteminde bulunulmakla gereği görüşülüp düşünüldü;
+Yargıtay Cumhuriyet Başsavcılığının kanun yararına bozma istemine dayanan ihbarname içeriği yerinde görüldüğünden, Asliye Ceza Mahkemesinin ... tarihli ve ... değişik iş sayılı kararının CMK'nın 309/4. maddesi uyarınca BOZULMASINA, müteakip işlemlerin mahallinde mahkemesince yapılmasına, 17/12/2015 tarihinde oybirliğiyle karar verildi.
