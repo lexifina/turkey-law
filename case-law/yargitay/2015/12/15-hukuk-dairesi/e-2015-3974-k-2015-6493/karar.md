@@ -1,0 +1,7 @@
+15. Hukuk Dairesi 2015/3974 E. , 2015/6493 K.
+
+"İçtihat Metni"Davacı-k.davalı K... 29 İç ve Dış Tic. San. Ltd. Şti. ile davalı-k.davacı M.. E.. arasındaki davadan dolayı Gümüşhane Asliye Hukuk Hakimliğince verilen 04.12.2012 gün ve 2011/132-2012/551 sayılı hükmün Yargıtayca incelenmesi davacı-k.davalı vekili tarafından istenilmiş, eksiklik nedeniyle mahalline iade edilen dosya gelmiş olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+
+- K A R A R -
+
+Dairemizin 22.06.2015 tarihinde yapılan 3. geri çevirme kararı üzerine dosyaya getirtilen Gümüşhane Ticaret Sicil Müdürlüğü'nün yetki belgesi ile 07.08.2015 tarihli yazılarında mahkeme kararı kendisine tebliğ edilen M..K..'nın 14.11.2011 tarihi itibariyle şirket ortaklığı ve müdürlük yetkisinin sona erdiği ve aynı tarihte A.. Y.. şirket müdürü olduğu bu haliyle mahkeme kararının verildiği 04.12.2012 ve kararın kendisine tebliğ edildiği 29.12.2014 tarihleri itibariyle M.. K..'nın ortaklık ve müdürlük yetkisinin sona ermiş olması nedeniyle 29.12.2014 tarihinde mahkeme kaleminde yapılan karar tebliğinin geçersiz olduğundan, davacı-karşı davalı şirketin yeni ünvanı da belirtilerek mahkeme kararının Ticaret Sicil Müdürlüğü yazısında bildirilen Gümüşhane Trabzon Karayolu 12. kilometre İ.. Köyü, İ.. Mev.., ../..Gümüşhane adresine tebliğ edilip, temyiz süresinin geçmesi beklendikten ve temyiz edilmesi halinde gerekli işlemlerin tamamlandıktan sonra gönderilmek üzere dosyanın 4. kez mahalline GERİ ÇEVRİLMESİNE, 17.12.2015 gününde oybirliğiyle karar verildi.
