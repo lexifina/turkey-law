@@ -1,0 +1,7 @@
+5. Ceza Dairesi 2015/11568 E. , 2015/17463 K.
+
+"İçtihat Metni"Tebliğname No : 5 - 2015/354056
+
+Yaralama ve mala zarar verme suçlarından sanık M.. O..'ın yapılan yargılanması sırasında; Kütahya 1. Ağır Ceza Mahkemesiyle Kütahya 1. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+Kütahya 1. Ağır Ceza Mahkemesinin itiraz üzerine verdiği 08/10/2015 gün ve 2015/720 Değişik İş sayılı kararın zımni görevsizlik kararı niteliğinde olduğu gözetilerek yapılan incelemede;
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Kütahya 1. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Kütahya 1. Asliye Ceza Mahkemesinin 09/09/2015 gün ve 2015/514 E. 2015/597 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, 5271 sayılı CMK'nın 102. maddesinde öngörülen tutuklama sürelerindeki sınırların aşılmadığı, sürdürülen tutuklama tedbirinin orantılı olduğu, tutuklama koşullarında bir değişiklik bulunmadığı ve bu aşamada bir mağduriyet ile hak ihlalinin söz konusu olmadığı anlaşılmakla, sanık müdafiin tahliye isteminin REDDİNE, karardan bir suretin istemde bulanana tebliğine, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 17/12/2015 tarihinde oybirliğiyle karar verildi.
