@@ -1,0 +1,14 @@
+18. Hukuk Dairesi 2015/2390 E. , 2015/18740 K.
+
+"İçtihat Metni" MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Dava dilekçesinde, .. İli .. İlçesi .. Mahallesi 1591 ada 2043 ve 2044 parsel sayılı taşınmazların kamulaştırmasız el atma nedenine dayalı olarak bedelinin faiz ve masraflarla birlikte davalı taraftan tahsili istenilmiştir. Mahkemece davanın kabulüne karar verilmiş, hüküm taraf vekilleri tarafından temyiz edilmiştir.
+Y A R G I T A Y K A R A R I
+
+1-Dava konusu taşınmaza, hangi kurum tarafından hangi tarihte (gün, ay, yıl olarak) el atıldığının taraflardan,
+2-El atma tarihi tespit edildikten sonra, el atma tarihinin 09.10.1956- 04.11.1983 tarihleri arasında olduğunun belirlenmesi halinde o tarih itibariyle, 04.11.1983 tarihinden sonra el atıldığının anlaşılması halinde ise, dava tarihi itibariyle imar planı içinde olup olmadığının, imar planı içinde ise ilk olarak imara alınış tarihi, ölçeği ve türü (nazım-uygulama), belediye veya mücavir alan sınırları içinde olmakla beraber tüm belediye ve altyapı hizmetlerinden (yol, su, elektrik, çöp toplama, kanalizasyon, aydınlatma vd. gibi) yararlanıp yararlanmadığı, özellikle etrafının meskûn olup olmadığı, taşınmaz belediye nazım imar planı içinde ise Yargıtay İçtihadı Birleştirme Büyük Genel Kurulu'nun 17.04.1998 gün ve 1996/3-1998/1 sayılı kararı uyarınca (nazım imar planı içinde bulunan ancak, belediye hizmetlerinden yararlanmayan ve meskûn yerler arasında yer almayan bir taşınmazın arsa olarak değerlendirilebilmesi için) bu plan içine alındığı tarih ve plandaki konumu, hangi amaçla plan kapsamına alındığı, yerleşim merkezlerine uzaklığı, sınırları ve mücavir alan içinde yer aldığı belediyenin nüfus ve yapılaşma yoğunluğu, genişleme hızı, taşınmazın altyapı hizmetlerine yakınlığı, ulaşım olanakları, kullanma biçimi itibariyle iskan amacına yönelik yapılaşma imkanları, bu verilere göre taşınmazın nazım planının hazırlanma amacı olan uygulama imar planı kapsamına alınmasının yakın bir olasılık olması vs. hususlarının belediye başkanlığından,
+3-Bilirkişi kurulunca somut emsal alınarak incelenen 4861 ada 2 parsel sayılı taşınmazın 29.07.2009 tarihli ihalesine ilişkin belgelerin (alıcı, satıcı ve satış bedelini gösteren ) ve resmi satış akit tablosunun onaylı bir örneği ile tapu kaydının tapu müdürlüğünden,
+4-Dava konusu taşınmaz ile somut emsalin ilk tesisten itibaren tedavüllü tapu kayıtlarının ilgili tapu müdürlüğünden,
+
+5-Dava konusu taşınmazın 02.01.2013 tarihi, somut emsal alınan 4861 ada 2 parsel sayılı taşınmazın ise 29.07.2009 tarihi itibarıyla imar düzenlemesi sonucu meydana gelen imar parselleri olup olmadıklarının ve imar parseli iseler düzenleme ortaklık payı düşülüp düşülmediğinin ve ne oranda düşüldüğünün belediye imar ve tapu müdürlüklerinden,
+Getirtilerek dosyaya konulmasından sonra temyiz incelemesi yapılmak üzere iadesi için dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 17.12.2015 gününde oybirliğiyle karar verildi.
