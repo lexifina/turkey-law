@@ -1,0 +1,8 @@
+12. Ceza Dairesi 2015/1549 E. , 2015/19325 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Suç : Taksirle öldürme
+
+Taksirle öldürme suçundan katılan sanıkların mahkumiyetlerine ilişkin hükümler, katılan sanıklar müdafileri ile katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+07.06.2013 günü saat 11:05 sıralarında sürücü .. idaresindeki ... plakalı motosiklet ile ... istikametinden ...istikametine doğru seyir halindeyken olay mahalline geldiğinde, sağ ilerisindeki banket kısmından sola doğrultu değiştirme manevrası ile "U" dönüşüne geçen sürüş eğitmeni sanık ... ve sürücü adayı şüpheli ... idaresindeki ... plakalı eğitim aracı otomobilin sol ön kapısına çarpması sonucu motosiklet sürücüsünün ölümü ile sonuçlanan olayda; sanık ....'nın sürücü eğitmeni olarak diğer sanık ve araç üzerindeki denetim ve gözetim yetkisini yeterli şekilde kullanmaması sonucu meydana gelen kazada asli kusurlu kabul edilmesinde ve sanık ...'nun aday sürücü olmasına rağmen U dönüşü yaptığı sırada geriden gelen araç olup olmadığını yeterli şekilde kontrol etmemesi nedeniyle tali kusurlu kabul edilmesinde bir isabetsizlik olmadığı gibi, dosya içerisindeki raporların oluşa ve dosyaya uygun olup yeniden rapor alınmasına gerek olmadığı anlaşılmakla, tebliğnamedeki bu yönde bozma isteyen görüşe iştirak edilmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanıklar müdafilerinin kusura, eksik incelemeye, ceza miktarına, katılan vekilinin ise bir nedene dayanmayan temyiz itirazlarının reddiyle, hükmün isteme aykırı olarak ONANMASINA, 17/12/2015 tarihinde oybirliğiyle karar verildi.
