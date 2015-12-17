@@ -1,0 +1,10 @@
+12. Hukuk Dairesi 2015/29872 E. , 2015/32001 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki alacaklı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+Sair temyiz itirazları yerinde değil ise de;
+Alacaklı tarafından 4 adet bonoya dayalı olarak başlatılan kambiyo senetlerine mahsus haciz yoluyla takibe karşı borçlunun, takibe konu bonoları şirket yetkilisi sıfatı ile ve şirketi borçlandırmak amacıyla imzaladığını, her iki imzayı da şirket kaşesi üzerine attığını, açığa atılı imzasının bulunmadığını bu nedenle şahsi sorumluluğunun olmadığını belirterek takibin iptali istemi ile icra mahkemesine başvurduğu, mahkemece, itirazın kabulü ile takibin iptaline karar verildiği anlaşılmaktadır.
+İİK.nun 169/a-5. maddesi gereğince, borçlunun itirazının kabulü kararı ile takip durur.
+Somut olayda, borçlunun başvurusu İİK.nun 169/a maddesi kapsamında borca itiraz niteliğinde olup, kabulü halinde takibin durdurulmasına karar verilmesi gerekirken takibin iptaline karar verilmesi isabetsiz olup, kararın bu nedenle bozulması gerekir ise de, anılan yanlışlığın giderilmesi yeniden yargılama yapılmasını zorunlu kılmadığından kararın düzeltilerek onanması gerekmiştir.
+SONUÇ : Alacaklının temyiz itirazlarının kısmen kabulü ile ... İcra Hukuk Mahkemesi'nin 24/12/2014 tarih ve 2014/1108 E.-2014/1217 K. sayılı kararının hüküm bölümünün ikinci bendindeki “takibin iptaline” ifadesinin karar metninden çıkartılmasına, yerine “takibin durdurulmasına” ifadesinin yazılarak kararın düzeltilmesine ve kararın düzeltilmiş bu şekliyle İİK.nun 366. ve HUMK’nun 438. maddeleri uyarınca (ONANMASINA), mahkeme kararı düzeltilerek onandığından harç alınmasına yer olmadığına, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 17.12.2015 gününde oybirliğiyle karar verildi.
