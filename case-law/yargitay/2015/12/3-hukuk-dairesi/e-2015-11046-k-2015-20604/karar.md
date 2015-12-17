@@ -1,0 +1,11 @@
+3. Hukuk Dairesi 2015/11046 E. , 2015/20604 K.
+
+"İçtihat Metni"MAHKEMESİ : AĞRI 2. ASLİYE HUKUK MAHKEMESİ
+TARİHİ : 27/11/2014
+NUMARASI : 2014/443-2014/502
+
+Taraflar arasındaki kusursuz sorumluluğa dayalı tazminat davasının mahkemece yapılan yargılaması sonucunda, davanın zamanaşımı nedeniyle reddine yönelik olarak verilen hükmün, süresi içinde davacı vekili tarafından temyiz edilmesi üzerine; temyiz dilekçesinin kabulüne karar verildikten sonra, dosya içerisindeki kağıtlar okunup gereği düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+Dosyadaki yazılara, kararın bozmaya uygun olmasına ve delillerin takdirinde bir isabetsizlik bulunmamasına göre, yerinde görülmeyen bütün temyiz itirazlarının reddi ile usule ve kanuna uygun olan hükmün ONANMASINA, 2.50 TL bakiye temyiz harcının temyiz edene yükletilmesine, 17.12.2015 tarihinde oybirliğiyle karar verildi.
