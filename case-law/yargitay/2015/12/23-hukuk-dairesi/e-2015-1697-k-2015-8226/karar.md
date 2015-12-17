@@ -1,0 +1,15 @@
+23. Hukuk Dairesi 2015/1697 E. , 2015/8226 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasında görülen iflas davası sonucunda verilen hükmün bozulmasına ilişkin Dairemizin 14.10.2014 gün ve 1096 Esas, 6250 Karar sayılı ilamının karar düzeltme yoluyla incelenmesi davalı vekilince istenilmekle, dosya incelendi, gereği görüşüldü.
+
+- KARAR -
+
+Davacı vekili, müvekkilinin ticari alım-satım ilişkisinden kaynaklanan alacağının tahsili için başlattığı takibe davalının itiraz ettiğini, mahkemece müvekkilince açılan itirazın iptali davası kısmen kabul edilerek, 2.756.405,91 TL yönünden borca itirazın iptaline karar verildiğini, kararın alacağın varlığı için kesin hüküm oluşturduğunu, davalının takipte haczi kabil malı bulunmadığını, borca batık durumda olan davalının borcunu ödeyemediğini ileri sürerek, İİK'nın 179 ve 6102 sayılı TTK.'nın 376. maddeleri uyarınca davalı şirketin iflasına karar verilmesini talep ve dava etmiştir.
+Davalı şirket temsilcisi, davalı şirketin gayrıfaal olup 11.12.2011 tarihinde tasfiyeye girdiğini, Ticaret Sicilinde ilan yapıldığından şirketin tüzel kişiliğinin kalmadığını savunarak, davanın reddini istemiştir.
+Davalı vekili ise, davacı tarafından müvekkili aleyhine açılan iflas davasının kabulüne dair ilamın Yargıtayca bozularak yeni esasa kaydedildiğini, diğer dosyanın bu dosya için bekletici mesele yapılması gerektiğini savunarak, davanın reddini istemiştir.
+Mahkemece, şirketin borca batık durumda olduğu gerekçesiyle, davanın kabulüne dair verilen karar, Dairemizin 14.10.2014 tarih ve 1096 E., 6250 K. sayılı ilamıyla, davalı şirketin borca batık durumda olup olmadığı konusunda yeterli inceleme yapılmadığı, aktiflerin rayiç değerden bilançoya geçirilerek borca batıklık bilançosunun çıkarılması gerektiği, bilanço üzerinde mahallinde bilirkişi incelemesi yaptırılarak, rayiç değerler ve yapılan araştırma ve inceleme sonucu elde edilen gerçekçi verilere göre bilirkişilerce yeniden oluşturulacak şirket bilançosu (borca batıklık bilançosu) da dikkate alınıp bir sonuca gidilmesi gerektiği, davalı şirketin borç miktarı, giderleri, üçüncü şahıslardan olan alacakları ve taşınmazları, taşıtları, demirbaşları v.s. tüm mevcut malvarlığı yönüyle mahallinde ve ayrıca defter, kayıt ve belgeleri üzerinde inceleme yaptırılması, davalı şirketin aktif ve pasifini rayiç değerleriyle tereddüde yer vermeyecek şekilde belirleyen; gerekçeli ve denetime elverişli bir rapor alındıktan sonra karar verilmesi gerektiği belirtilerek bozulmuştur.
+Davalı vekili, bu kez karar düzeltme isteminde bulunmuştur.
+Yargıtay ilamında belirtilen gerektirici sebeplere göre, HUMK'nın 440. maddesinde sayılan hallerden hiçbirisine uymayan karar düzeltme isteminin reddi gerekmiştir. SONUÇ: Yukarıda açıklanan nedenlerle, davalı vekilinin karar düzeltme isteminin REDDİNE, alınması gereken harç peşin yatırıldığından yeniden harç alınmasına yer olmadığına, 248,00 TL para cezasının karar düzeltme isteyenden alınarak Hazine'ye gelir kaydedilmesine, 17.12.2015 tarihinde oybirliğiyle karar verildi.
