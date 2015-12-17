@@ -1,0 +1,18 @@
+17. Hukuk Dairesi 2014/6757 E. , 2015/14349 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ : ...1. Asliye Ticaret Mahkemesi
+
+Taraflar arasındaki ... davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın kısmen kabulüne dair verilen hükmün süresi içinde davalı vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+
+-K A R A R-
+
+Davacı vekili,davacıların sürücü olan desteklerinin davalı şirketin ... sigortacısı olduğu araç ile yaşanan tek taraflı ... kazasında vefat ettiğini belirterek, fazlaya ilişkin hakları saklı kalmak kaydı ile 1.000,00 TL destekten yoksun kalma ...ının olay, başvuru ya da dava tarihinden itibaren işleyecek reeskont faizi ile davalıdan tahsiline karar verilmesini talep etmiş iken; talebini yükseltmiştir.
+Davalı vekili, sürücünün tam kusurlu olduğunu ve davacılardan birinin de aracın işleteni olduğunu belirterek davanın reddini savunmuştur.
+Mahkemece, toplanan delillere ve bilirkişi raporuna dayanılarak; davacı H.. G..'nin talebi yönünden; 11.838,00 TL 'nin, F.. G..'nin talebi yönünden; 16.101.00 TL 'nin dava tarihi olan 18.10.2012 tarihinden itibaren hesaplanacak değişen oranlı yasal faizi ile birlikte davalıdan alınıp davacılara ödenmesine ve fazla haklarının saklı tutulmasına karar verilmiş; hüküm davalı vekili tarafından temyiz edilmiştir.
+1-Dosya içindeki bilgi ve belgelere ve kararın dayandığı geciktirici nedenlere göre davalı vekilinin aşağıdaki bendin kapsamı dışında kalan ve yerinde görülmeyen sair temyiz itirazlarının reddine karar verilmiştir.
+2-Dava Borçlar Kanunu'nun 45. maddesi (6098 sayılı BK m. 53) gereğince destekten yoksun kalma ...ı istemine ilişkindir.2918 sayılı Karayolları ... Kanunu’nun 91/1. maddesinde, “işletenlerin, bu kanunun 85/1. maddesine göre olan sorumluluklarının karşılanmasını sağlamak üzere mali sorumluluk sigortası yaptırmaları zorunludur”, aynı Yasa'nın 85/1. maddesinde, “bir ...lu aracın işletilmesi bir kimsenin ölümüne veya yararlanmasına yahut bir şeyin zarara uğramasına sebep olursa, araç işleteninin bu zarardan sorumlu olacağı”, aynı Yasa'nın 85/son maddesinde ise, “işleten ve araç işleticisi teşebbüsün sahibi, aracın sürücüsünün veya aracın kullanılmasına katılan yardımcı kişilerin kusurundan kendi kusuru gibi sorumludur” hükümlerine yer verilmiş, ... Genel Şartları’nın A-1. maddesinde de, “sigortacı bu poliçede tanımlanan ...lu aracın işletilmesi sırasında bir kimsenin ölümüne veya yaralanmasına veya bir şeyin zarara uğramasına sebebiyet vermesinden dolayı 2918 sayılı Karayolları ... Kanunu’na göre işletene düşen hukuki sorumluluğu, zorunlu sigorta limitlerine kadar temin eder” şeklinde ifade edilmiştir.
+Yukarıda açıklanan madde hükümlerinden, ... Sigortası; ...lu bir aracın karayolunda işletilmesi sırasında, bir kimsenin ölümüne veya yaralanmasına veya bir şeyin zarara uğramasına neden olması halinde, o aracı işletenin zarara uğrayan 3. kişilere karşı olan sorumluluğunu belli limitler dahilinde karşılamayı amaçlayan ve yasaca yapılması zorunlu kılınan bir zarar sigortası türü olduğu anlaşılmaktadır.
+Yukarıdaki açıklamalar ışığında eldeki davada davacı H.. G..'in aracın işleteni olduğundan bu davacı hakkında davanın reddine karar verilmesi gerektiği gözetilmeden yazılı şekilde hüküm verilmesi isabetli bulunmamış, bozmayı gerektirmiştir.
+SONUÇ: Yukarıda 1 nolu bentte açıklanan nedenlerle davalı vekilinin sair temyiz itirazlarının REDDİNE, 2 nolu bentte açıklanan nedenlerle davalı vekilinin temyiz itirazlarının kabulü ile verilen hükmün BOZULMASINA, peşin alınan harcın istek halinde temyiz eden davalıya geri verilmesine 17.12.2015 gününde oybirliği ile karar verildi.
