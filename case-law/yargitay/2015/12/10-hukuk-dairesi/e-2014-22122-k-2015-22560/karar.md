@@ -1,0 +1,14 @@
+10. Hukuk Dairesi 2014/22122 E. , 2015/22560 K.
+
+"İçtihat Metni"Mahkemesi :İş Mahkemesi
+
+Dava, rücuan tazminat istemine ilişkindir.
+Mahkemece, ilamında belirtildiği şekilde davanın kabulüne dair karar verilmiştir.
+Hükmün, davalılardan ... tarafından temyiz edilmesi üzerine temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+Eldeki dava, 18.04.2008 tarihinde trafik kazası sonucu vefat eden sigortalının hak sahiplerine bağlanan peşin değerli aylığın ve ödenen cenaze yardımının rücuan tazmini talebine ilişkin olup davanın yasal dayanağı 1479 sayılı Kanunun 63. maddesidir.
+Dosyadaki bilirkişi raporunda davalı ...'ın %75, davalı ...'in %25 oranında kusurlu bulunduğu bildirilmiş, mahkemece, bu raporla örtüşen ceza dosyasında alınan kusur raporuna göre hüküm kurulmuştur.
+Öğretide hatır taşıması konusunda bir kavram birliği olmadığı gözlemlenmekte, ancak "hatır için ücretsiz taşıma" ve "aracı hatır için ücretsiz kullandırma" tanımlamalarının benimsendiği görülmektedir.(... M.“Hatır İçin Taşınanın Uğradığı Zararların Trafik Sigortası Kapsamında Olup Olmadığı Sorunu ve Yargıtay Uygulaması”, ... 2001, C.V, S.1-4, s. 331-347.) 2918 sayılı Karayolları Trafik Kanunu'nun “Genel hükümlerin uygulanması” başlığını taşıyan 87. maddesinde; yaralanan veya ölen kişi, hatır için karşılıksız taşınmakta veya motorlu araç, yaralanan veya ölen kişiye hatır için karşılıksız verilmiş bulunuyorsa, işletenin veya araç işleticisinin bağlı olduğu teşebbüs sahibinin sorumluluğunun, genel hükümlere tabi olacağı belirtilmiş olup, hatır taşımasında araç sahibini borç altına sokmaya matuf bir irade mevcut olmadığı için bu taşımalarda ne bir taşıma sözleşmesi ne de başka bir akit vücut bulur. Hatır taşımacılığında yalnız yolcunun yararı söz konusu olduğu ve araç sahibi ivazsız bir şekilde hareket ettiği cihetle bu gibi hallerde
+818 sayılı Borçlar Kanunu’nun 43-44. maddeleri (6098 sayılı Türk Borçlar Kanunu'nun 51-52. maddeleri) uyarınca uyarınca tazminattan uygun bir indirim yapılması, gerek öğretide gerekse Yargıtay içtihatlarında benimsenmiş ve yerleşmiş bulunmaktadır. Hakim, hatır taşımacılığının sabit olması halinde, tazminattan mutlaka belli bir oranda indirim yapma zorunda değilse de; bunun dahi gerekçesini kararında tartışması ve nedenlerini göstermesi gerekir.
+Somut olayda, mütevaffa sigortalının bulunduğu aracın sürücüsü davalı ... yönünden hatır taşımasının söz konusu olup olmadığı değerlendirilerek, sonucuna göre karar verilmesi gerekirken, yazılı şekilde karar verilmiş olması, usul ve yasaya aykırı olup bozma nedenidir.
+O halde, davalı ...'in bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+S O N U Ç : Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA, temyiz harcının istek halinde davalı ...'e iadesine, 17.12.2015 gününde oybirliğiyle karar verildi.
