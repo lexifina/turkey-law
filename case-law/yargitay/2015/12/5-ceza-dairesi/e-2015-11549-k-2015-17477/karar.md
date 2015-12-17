@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2015/11549 E. , 2015/17477 K.
+
+"İçtihat Metni"Tebliğname No : 5 - 2015/329645
+
+Dolandırıcılık suçundan sanıklar Y.. K.. ve K.. K..'ın yapılan yargılanmaları sırasında; İzmir 7. Ağır Ceza Mahkemesiyle İzmir 17. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+Dairemizce 13/04/2015 gün ve 2015/5101 Esas, 2015/10020 Karar sayılı ilam ile İzmir 17. Asliye Ceza Mahkemesinin görevsizlik kararının kaldırıldığı, söz konusu dosyanın mahkemesince benzer bir gerekçeyle yeniden görüşülmek üzere dairemize gönderildiği anlaşılmışsa da halen geçerliliğini sürdüren 10/06/1942 gün ve 26-16 sayılı Yargıtay İçtihadı Birleştirme Kurulu Kararı ile dairemizce de benimsenen Yargıtay Ceza Genel Kurulunun 23/05/2000 gün ve 111-117; 27/12/2011 gün ve 2010/1-158 E. 2011/296 K. sayılı kararlarında vurgulandığı gibi merci tayini kararları kesin nitelikte olup görev hususu tekrar değerlendirme konusu yapılamayacağından, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 17/12/2015 tarihinde oybirliğiyle karar verildi.
