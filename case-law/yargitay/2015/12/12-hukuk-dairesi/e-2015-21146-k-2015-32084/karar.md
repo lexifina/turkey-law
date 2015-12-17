@@ -1,0 +1,10 @@
+12. Hukuk Dairesi 2015/21146 E. , 2015/32084 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki borçlu tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+İİK.nun 135/2.maddesi; "Taşınmaz borçlu tarafından veya hacizden evvelki bir tarihte yapıldığı resmi bir belge ile belgelenmiş bir akde dayanmayarak başkaları tarafından işgal edilmekte ise, on beş gün içinde tahliyesi için borçluya veya işgal edene bir tahliye emri tebliğ edilir. Bu müddet içinde tahliye edilmezse zorla çıkarılıp taşınmaz alıcıya teslim olunur" hükmünü içermektedir.
+Anılan hükme göre, ihale edilen taşınmaz bir üçüncü kişi tarafından işgal edilmekte ise, ihalenin kesinleşmesi üzerine alıcı, icra dairesinden, üçüncü kişinin taşınmazdan çıkarılmasını isteyebilir.
+Somut olayda, şikayete konu 04.03.2015 tarihli tahliye emri, taşınmazda bulunan üçüncü kişi .... Ve .... adına düzenlenmiş olup, şikayetçi borçlu ... ve ...'ne gönderilen ve tebliğ edilen bir tahliye emri yoktur. Bu durumda tahliye emrinin muhatabı olmayan borçlunun, şikayette aktif husumet ehliyeti de bulunmamaktadır.
+Hal böyle olunca, mahkemece şikayetin aktif husumet yokluğu nedeniyle reddine karar verilmesi gerekirken, işin esasının incelenmesi suretiyle hüküm tesisi yerinde değil ise de, sonuçta istem reddedildiğinden, sonucu doğru mahkeme kararının onanması gerekmiştir.
+SONUÇ: Borçlunun temyiz itirazlarının reddi ile sonucu doğru mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366. ve HUMK'nun 438. maddeleri uyarınca (ONANMASINA), alınması gereken 27,70 TL temyiz harcından, evvelce alınan harç varsa mahsubu ile eksik harcın temyiz edenden tahsiline, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 17.12.2015 gününde oybirliğiyle karar verildi.
