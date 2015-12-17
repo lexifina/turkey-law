@@ -1,0 +1,5 @@
+19. Hukuk Dairesi 2015/11410 E. , 2015/17142 K.
+
+"İçtihat Metni"Asıl dosya davacısı - birleşen dosya davalısı ............ A.Ş. vekili Av. M. E. O.; birleşen dosya davacısı .............. Tic. A.Ş. vekili Av. E.. A.. ile asıl dosya davalısı L.. İ.. vekili Av. K.. A.. arasında görülen dava hakkında İzmir(Kapatılan) 9. Asliye Ticaret Mahkemesi'nden verilen 19/12/2013 gün ve 2013/4 - 2013/410 E.K. sayılı hükmün bozulmasına ilişkin Dairemizin 04.12.2014 gün ve 2014/13735-2014/17448 E.K. sayılı ilamına karşı asıl dosya davacısı - birleşen dosya davalısı vekili tarafından süresi içinde karar düzeltme yoluna başvurulmuş olmakla dosya incelendi, gereği konuşulup düşünüldü:
+- K A R A R -
+Yargıtay ilamında belirtilen gerektirici sebeplere göre, Hukuk Usulü Muhakemeleri Kanununun 440.maddesinde sayılan hallerden hiçbirisine uymayan asıl dosya davacısı - birleşen dosya davalısı vekilinin karar düzeltme isteminin REDDİNE, takdiren 248.00 TL. para cezasının karar düzeltme isteyenden alınarak hazineye gelir kaydedilmesine, 17.12.2015 gününde oybirliğiyle karar verildi.
