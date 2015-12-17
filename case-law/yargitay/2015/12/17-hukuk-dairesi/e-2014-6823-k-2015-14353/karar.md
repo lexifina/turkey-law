@@ -1,0 +1,17 @@
+17. Hukuk Dairesi 2014/6823 E. , 2015/14353 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Gaziantep(Kapatılan) 2. Asliye Ticaret Mahkemesi
+TARİHİ :06/12/2013
+NUMARASI :2013/185-2013/152
+
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın kabulüne dair verilen hükmün süresi içinde davalı tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+-K A R A R-
+Davacı vekili, davacının trafik sigortacısı, davalının işleteni olduğu motorsikletin ehliyetsiz sürücü sevk ve idaresinde iken karışmış olduğu kaza neticesinde motorsikletteki yolcunun yaralanması nedeni ile ödenen 12.328,16 TL maluliyet tazminatının ödeme tarihinden işleyecek yasal faizi ile birlikte davalıdan tahsiline karar verilmesini talep etmiştir.
+Davalı, duruşmadaki beyanında davanın reddini savunmuştur.
+Mahkemece, toplanan delillere ve bilirkişi raporuna dayanılarak; davanın kabulü ile 12.328,16 TL'nin ödeme tarihinden işleyecek yasal faizi ile davalıdan tahsiline karar verilmiş; hüküm, davalı tarafından temyiz edilmiştir.
+1-Dosya içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde, dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre davalının aşağıdaki bendin kapsamı dışında kalan ve yerinde yerinde görülmeyen sair temyiz itirazlarının reddine karar verilmiştir.
+2-Dava, trafik kazasından kaynaklanan maluliyet tazminatının poliçe ilişkisine dayanarak sigortalısından rücuen tahsili istemine ilişkindir.Mahkemece hükme esas alınan bilirkişi raporunda Devlet hastanesinden alınan Özürlülük Ölçütü, Sınıflandırılması ve Özürlülere Verilecek Sağlık Kurulu Raporları Hakkında Yönetmelik ölçütleri dikkate alınarak hazırlanan özürlü sağlık kurulu raporuna dayanarak hesaplama yapılmıştır.
+“Cismani Zarar Halinde Lazım Gelen Zarar ve Ziyan” başlığı altında düzenlenen 818 sayılı Borçlar Kanununun 46. maddesinde (6098 sayılı TBK. Bedensel Zarar madde 54), beden-
+sel zarara uğranılması nedeni ile talep edilebilecek zarar türleri belirtilmekte olup çalışma gücü kaybı da bu zarar türleri arasında yer almaktadır. Haksız fiil sonucu çalışma gücü kaybının olduğu iddiası ve buna yönelik bir talebinin bulunması halinde, zararın kapsamının belirlenmesi açısından maluliyetin varlığı ve oranının belirlenmesi gerekmektedir. Sözkosu belirlemenin ise Adli Tıp Kurumu İhtisas Dairesi veya Üniversite Hastanelerinin Adli Tıp Anabilim Dalı bölümleri gibi kuruluşların çalışma gücü kaybı olduğu iddia edilen kişide bulunan şikayetler dikkate alınarak oluşturulacak uzman doktor heyetinden, haksız fiilin gerçekleştiği tarihte yürürlükte olan Sosyal Sigortalar Sağlık İşlemleri Tüzüğü veya Çalışma Gücü ve Meslekte Kazanma Gücü Kaybı Oranı Tespit İşlemleri Yönetmeliği hükümleri dikkate alınarak yapılması gerekmektedir.O halde mahkemece, rücuen ödemeye konu olan dava dışı kişinin yaralanmasına ilişkin hastane evrakları ve diğer bilgi ve belgeler toplanarak usulüne uygun maluliyet raporu alınıp, bu ran dikkate alınarak maddi tazminatın hesaplanması amacıyla ek rapor alınıp sonucuna göre karar vermek gerekmektedir.
+SONUÇ: Yukarıda 1 nolu bentte açıklanan nedenlerle davalının sair temyiz itirazlarının REDDİNE, 2 nolu bentte açıklanan nedenlerle davalının temyiz itirazlarının kabulü ile verilen hükmün BOZULMASINA, peşin alınan harcın istek halinde temyiz eden davalıya geri verilmesine 17.12.2015 gününde oybirliğiyle karar verildi.
