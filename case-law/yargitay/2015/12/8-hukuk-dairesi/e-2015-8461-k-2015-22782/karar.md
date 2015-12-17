@@ -1,0 +1,11 @@
+8. Hukuk Dairesi 2015/8461 E. , 2015/22782 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+DAVA TÜRÜ : Şikayet
+
+Yukarıda tarih ve numarası yazılı Mahkeme kararının onanmasına dair 18.02.2015 tarih, 2014/27056 Esas, 2015/4429 Karar sayılı Daire ilâmının müddeti içinde tashihen tetkiki davacı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden Daireye gönderilmiş olmakla okundu ve gereği görüşülüp düşünüldü:
+
+Borçlu vekili İcra Mahkemesi'ne başvurusunda; Belediye'nin Türkiye ... Bankası ... Şubesi'nde bulunan 00158....97909 ve 00158....48937 nolu hesaplarına haciz konulduğunu açıklayarak 6487 sayılı Yasa'nın 21. maddesi ile 5393 sayılı Yasa'nın 15/son maddesi ve İİK’nun 82/1. maddesine dayalı olarak hacizlerin kaldırılmasına karar verilmesini talep etmiştir.
+Mahkemece, kamulaştırmasız el atmanın 1983 yılından önce olup takibe konu ilamın karar tarihinin 11.06.2013 tarihinden önce olduğu, haczin de 11.06.2013 tarihinden önceye ait olması nedeniyle davacı ... aleyhine haciz uygulanmasında yanlışlık olmadığından şikayetin reddine karar verilmiş, hükmün borçlu vekili tarafından temyizi üzerine, Dairemizin 18.02.2015 gün 2014/27056 Esas ve 2015/4429 sayılı ilamı ile onanmıştır. Onama ilamına karşı borçlu vekili karar düzeltme talebinde bulunmuştur.
+Şikayet dilekçesinde, şikayete konu banka hesaplarının kullanılış amaçları ve nitelikleri hakkında bilgi verilerek, 5393 sayılı Belediye Yasası'nın 15. maddesi hükmü uyarınca da ilgili hesaplar üzerindeki hacizlerin kaldırılması talep edildiğine göre, Mahkemece şikayete konu banka hesapları araştırılarak nitelikleri değerlendirilip, gerekirse hesaplar üzerinde bilirkişi incelemesi yaptırılarak sonucuna göre hüküm tesisi gerekirken eksik araştırma ve inceleme ile yazılı şekilde karar verilmesi doğru olmayıp hükmün bu nedenle bozulması gerekirken onandığı görülmekle karar düzeltme isteminin kabulü yoluna gidilmiştir.
+SONUÇ: Alacaklı vekilinin karar düzeltme talebinin kabulü ile Dairemiz'in 18.02.2015 gün 2014/27056 Esas ve 2015/4429 Karar sayılı onama kararının kaldırılmasına, Mahkeme kararının yukarıda açıklanan nedenle İİK'nun 366. ve HUMK'nun 438. maddesi uyarınca BOZULMASINA ve 57,60 TL peşin harcın karar düzeltme isteyene iadesine, 17.12.2015 tarihinde oybirliğiyle karar verildi.
