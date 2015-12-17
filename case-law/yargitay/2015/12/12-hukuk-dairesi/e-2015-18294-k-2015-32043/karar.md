@@ -1,0 +1,10 @@
+12. Hukuk Dairesi 2015/18294 E. , 2015/32043 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki alacaklı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Alacaklı tarafından borçlular aleyhine başlatılan kambiyo senetlerine mahsus haciz yolu ile icra takibinde; borçluların İİK'nun 168/5 maddesinde öngörülen sürede borcun ödendiğini ileri sürerek takibin iptaline karar verilmesi istemi ile icra mahkemesine başvurdukları; mahkemece borca itiraz kabul edilerek takibin durdurulmasına ve alacaklı aleyhine tazminata hükmedildiği görülmektedir.
+HMK'nun 298/2. maddesine uygun olarak, tarafların hak ve yükümlülüklerini gösteren kısa karar ile daha sonra yazılan gerekçeli kararın birbirine uygun olması zorunludur. Gerekçeli karar, tefhim edilen hüküm sonucuna aykırı olamaz.
+Somut olayda, mahkemece, duruşmada tefhim edilen kısa karara uygun olarak itirazın kabulüne ve tazminata hükmedildiği halde, karar gerekçesinde; “...davanın reddine karar vermek gerektiği...” belirtilmiş, bu şekilde, hüküm ile gerekçe arasında çelişki yaratılmıştır.
+O halde; mahkemece yapılacak iş, yukarıda değinilen ilke ve yasa hükümleri gözetilmek suretiyle borçluların itirazı hakkında, hüküm ile gerekçe arasındaki çelişki giderilerek, önceki kararla bağlı olmaksızın, vicdani kanaatine göre yeni, açık ve infaz edilebilir bir karar vermekten ibarettir. Bu durumda mahkeme kararı belirtilen nedenlerle bozulmalıdır.
+SONUÇ : Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366. ve HUMK’nun 428. maddeleri uyarınca usulden ve re'sen (BOZULMASINA), bozma nedenine göre alacaklının sair temyiz nedenlerinin incelenmesine yer olmadığına, peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 17/12/2015 gününde oybirliğiyle karar verildi.
