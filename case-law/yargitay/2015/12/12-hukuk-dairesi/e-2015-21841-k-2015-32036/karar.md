@@ -1,0 +1,9 @@
+12. Hukuk Dairesi 2015/21841 E. , 2015/32036 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki borçlu tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+Borçlu vekili; .. İcra Müdürlüğü'nün 2015/1350 Esas sayılı dosyası ile aleyhlerine icra takibi yapıldığını, kurumun taraf olduğu her türlü davalarda kurum aleyhine hükmedilen asıl alacak ve vekalet ücreti ile yargılama giderleri, alacaklı veya vekilinin kuruma ödemeye dayanak makbuz ve belgelerle yazılı şekilde yapacağı müracaat üzerine bildireceği banka hesap numarasına, müracaat tarihinden itibaren 30 gün içinde ödeneceği, bu süre geçmeden kurum aleyhine cebri icra yollarına başvurulamayacağı, belirtilen sürede ödeme yapılmaması halinde söz konusu alacakların genel hükümler dairesinde tahsil olunacağı ileri sürerek takibin iptaline karar verilmesini istemiş, mahkemece, şikayetin reddine karar verilmiştir.
+Borçlu idarenin talebi, genel gaciz yoluyla icra takibinde 5502 sayılı Kanunun 36. maddesine dayanarak takibin iptaline ilişkin olup, şikayet niteliğindedir. Borçlunun doğrudan icra mahkemesinde başvurmasında yasal bir engel bulunmamaktadır.
+O halde, mahkemece, duruşma açılıp, tarafların ileri sürdüğü deliller toplanarak oluşacak sonuca göre karar verilmesi gerekirken, şikayetin icra müdürlüğüne yapılması gerektiğinden bahisle yazılı şekilde hüküm tesisi isabetsizdir.
+SONUÇ : Borçlunun temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 17.12.2015 gününde oybirliğiyle karar verildi.
