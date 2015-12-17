@@ -1,0 +1,9 @@
+16. Hukuk Dairesi 2015/18400 E. , 2015/15822 K.
+
+"İçtihat Metni"MAHKEMESİ : .. ASLİYE HUKUK MAHKEMESİ
+TARİHİ : 27/06/2013
+NUMARASI : 2008/369-2013/290
+
+Taraflar arasında görülen dava sonucunda verilen kararın onanmasına ilişkin yukarda belirtilen ilamın karar düzeltme yolu ile incelenmesi .... tarafından süresinde istenilmekle; inceleme raporu ve dosyadaki belgeler okundu. GEREĞİ GÖRÜŞÜLDÜ:
+Davacı, .. Mahallesi çalışma alanında bulunan ve kadastro sırasında tespit harici bırakılan taşınmazın bir bölümü hakkında kazandırıcı zamanaşımı zilyetliğine dayanarak tescil istemiyle dava açmıştır. Mahkemece yapılan yargılama sonunda davanın reddine karar verilmiş; hüküm, davacı .... vekili tarafından temyiz edilmesi nedeniyle Dairemizin 24.4.2015 tarih ve 2015/6953-4715 sayılı ilamı ile onanmış, davacı .... vekili tarafından karar düzeltme talep edilmiştir.
+Dosya içeriğine, toplanan delillere, kararda yazılı gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davacılar vekilinin sair karar düzeltme itirazları yerinde değildir. Ancak, dava sebebi ve ret sebebi ortak olan ve kendilerini vekille temsil ettiren yasal hasım olan davalılar Hazine ve .... arasında zorunlu dava arkadaşlığı bulunduğundan davalılar lehine tek vekalet ücreti verilmesi gerekirken Avukatlık Asgari Ücret Tarifesinin 3/2. maddesine aykırı olacak şekilde ayrı ayrı vekalet ücretine karar verilmesi isabetsiz olup, hükmün açıklanan nedenlerle bozulması gerekirken, onanmasına karar verilmiş olduğu anlaşılmakla, davalı Hazine vekilinin yerinde görülen karar düzeltme isteminin kabulü ile Dairemizin, 24.4.2015 tarih ve 2015/6953-4715 Esas-Karar sayılı onama kararının kaldırılmasına, hükmün açıklanan nedenlerle BOZULMASINA, peşin yatırılan karar düzeltme harcının talep halinde karar düzeltme isteminde bulunana iadesine, 17.12.2015 gününde oybirliğiyle karar verildi.
