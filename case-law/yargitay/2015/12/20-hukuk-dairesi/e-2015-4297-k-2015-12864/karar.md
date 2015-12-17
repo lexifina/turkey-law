@@ -1,0 +1,15 @@
+20. Hukuk Dairesi 2015/4297 E. , 2015/12864 K.
+
+"İçtihat Metni"MAHKEMESİ : ...... Mahkemesi
+
+Taraflar arasındaki davadan dolayı yerel mahkemece verilen hüküm davalılardan ... Yönetimi tarafından temyiz edilmekle, dosya incelendi gereği düşünüldü:
+
+K A R A R
+
+Yargıtayca temyiz incelemesi yapılabilmesi için;
+1) Dava konusu taşınmazlara komşu ... ilçesi, ... köyü 110 ada 6, 11, 12, 13 ve 14; 161 ada 5 ve 6; 239 ada 1 ve 2; 244 ada 4, 5 ve 6; 250 ada 1; 121 ada 1 ve 2 parsel sayılı taşınmazların ... tutanakları ve eklerinin, tutanaklarda dayanak olarak tapu kaydı veya vergi kaydı gösterilmişse bu kayıtların ilgili yerlerden, davalılarsa dava dosyalarının, mahkeme kararları kesinleşmişse kesinlemiş dava dosyalarının ilgili yerlerden temin edilerek,
+2) Davacıların dayandığı 327, 471, 397 ve 470 parsel sayılı taşınmazlara uygulanan tapu kayıtlarının ilk oluşumundan itibaren tüm gittileri ve varsa krokisi, bu tapular tevzien oluştuğu için tevzi haritası ile birlikte,
+3) Davacıların dayandığı tapu kayıtlarının revizyon görüp görmediğinin, revizyon görmüşse bu kayıtların hangi parsellere revizyon gördüğünün ilgili birimlerden sorulması, revizyon görmesi halinde bu parsellerin ... tutanakları ve eklerinin, çaplarının, kesinleşmişse tapu kayıtlarının ilk oluşumundan itibaren tüm gittileri ile birlikte,
+4) En eski tarihli memleket haritası ve hava fotoğrafları ilgili yerlerden getirtilip dosya keşfe katılan fen ve ... bilirkişisine verilerek orijinal-renkli (renkli fotokopi) memleket haritası, kesinleşen ... ...su, aplikasyon ve 2/B madde uygulama haritalarının ölçekleri ... paftası ölçeğine, yine ... paftası ölçeği de bu haritaların ölçeğine bilgisayar ortamında (Net-Cad veya benzeri programlar kullanılarak) çevrildikten sonra, bu haritalar birbiri üzerine ablike edilerek düzenlenecek haritalarda komşu ve yakın komşu parseller birlikte gösterilecek şekilde kendilerinden müşterek imzalı krokili rapor alınıp,
+5) Dosya keşfe katılan fen ve ... bilirkişisine verilerek değişik açı ve uzaklıklarda olan, en az 4 ya da 5 ... tahdit sınır (OTS) noktası görülecek biçimde, dava konusu taşınmaz ile komşu taşınmazların, memleket haritası, ... paftası, ... ... haritası ile aplikasyon ve 2/B madde uygulama haritasına göre konumu ve ... ... haritasındaki sınır noktaları ile varsa aplikasyon haritasındaki sınır noktaları bu haritalar ile paftaların tümü üzerinde ayrı renkli kalemlerle çizilip gösterilecek şekilde kendilerinden müşterek imzalı krokili rapor alınıp, bu doysa arasına konulması, ayrıca, dava dosyasının, 6100 sayılı Kanunun geçici 3. maddesi atfıyla HUMK’nın 433/3. ve ... Adliye ve Adlî Yargı İlk Derece Mahkemeleri İle Cumhuriyet Başsavcılıkları İdarî ve Yazı İşleri Hizmetlerinin Yürütülmesine Dair Yönetmeliğin 203. maddeleri uyarınca tarih ve işlem sırasına göre düzenlenip, dizi listesine bağlandıktan sonra gönderilmesi gerekmektedir.
+SONUÇ: Yukarıda değinilen eksikliklerin giderilmesi için dosyanın yerel mahkemeye gönderilmesine 17/12/2015 günü oy birliğiyle karar verildi.
