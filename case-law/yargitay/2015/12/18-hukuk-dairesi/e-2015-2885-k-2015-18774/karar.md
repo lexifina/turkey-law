@@ -1,0 +1,12 @@
+18. Hukuk Dairesi 2015/2885 E. , 2015/18774 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Dava dilekçesinde, eğitim ve öğretim giderlerinden kaynaklanan 13.706,43 TL'nin 26.08.2005 tarihinden itibaren yasal faiz ve masraflarla birlikte davalı taraftan tahsili istenilmiştir. Mahkemece davanın kabulüne karar verilmiş, hüküm davalı vekili tarafından temyiz edilmiştir.
+
+Y A R G I T A Y K A R A R I
+Temyiz isteminin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+Davacı vekili dilekçesinde, davalının ... emrinde görevli iken istifa nedeniyle 26.08.2005 tarihinde ilişiğinin kesildiğini, 926 sayılı Türk Silahlı Kuvvetleri Personel Kanunun 68. maddesine göre kamu alacağı doğduğunu, davalının yapılan ödeme planına göre borcun bir kısmını ödediğini kalan taksitlerin ise ödenmediğini ileri sürerek , 13.706,43 TL'nin 26.08.2005 tarihinden yasal faizi ile birlikte tahsilini istemiştir.
+1-926 sayılı Kanunun 115. maddesinin (b) bendinde “Fakülte, yüksek okul veya meslek yüksek okullarından mezun olup da subay veya astsubay nasbedilmek üzere temel askerlik eğitimine alınanlar, yemin ettikten itibaren subay veya astsubay nasbedilinceye kadar geçecek süre içerisinde kendilerine yapılan masrafları, ödemek suretiyle istifa edebilirler. Yapılan hesaplamada personel ve amortisman giderleri hariç, masraflar, sarf tarihinden tahsil tarihine kadar geçen süre için kanuni faizi ile birlikte hesaplanır.” düzenlemesine yer verilmiş olup, bu düzenleme uyarınca masraflar içerisinde yer alan personel ve amortisman giderlerinin hesaplamaya dahil edilmemesi gerektiğinin düşünülmemesi doğru görülmemiştir.
+2-Ayrıca; dava, 926 Sayılı Türk Silahlı Kuvvetleri Personel Kanunundan kaynaklanan eğitim ve öğretim alacağının tahsili istemine ilişkin olup, taraflar arasındaki uyuşmazlığın, 09.11.2013 günlü Resmi Gazete'de yayımlanarak yürürlüğe giren Türk Silahlı Kuvvetleri Personelinin Öğrenim, Eğitim Ve Yetiştirme Masraflarının Tespitine Dair Yönetmelikte Değişiklik Yapılmasına Dair Yönetmelik'in 1. maddesi ile yapılan düzenleme çerçevesinde değerlendirilip oluşacak sonuç doğrultusunda bir karar verilmek üzere mahkeme kararının bozulması gerekmiştir.
+Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA, temyiz peşin harcının istek halinde temyiz edene iadesine, 17.12.2015 gününde oybirliğiyle karar verildi.
