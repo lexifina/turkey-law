@@ -1,0 +1,15 @@
+23. Hukuk Dairesi 2015/89 E. , 2015/8254 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasında görülen alacak davası sonucunda verilen hükmün bozulmasına ilişkin Dairemizin 23.10.2014 gün ve 3545 Esas, 6550 Karar sayılı ilamının karar düzeltme yoluyla incelenmesi taraf vekilleri tarafından istenilmekle, dosya incelendi, gereği görüşüldü.
+
+- KARAR -
+
+Taraflar arasındaki uyuşmazlık; yazılı şekilde yapılan arsa payı karşılığı inşaat sözleşmesinin davalı arsa sahibi tarafından feshedilmesi nedeni ile davacı yüklenici tarafından yapılan imalat bedelinin tahsili istemine ilişkin alacak davasıdır.
+Davalılar vekili, ayrı ayrı davanın reddini savunmuştur.
+Mahkemece, iddia, savunma, bilirkişi kurulu raporu ve tüm dosya içeriğine göre; taraflar arasında yazılı şekilde arsa payı karşılığı inşaat sözleşmeleri imzalandığı, davacı yüklenici aleyhine davalı arsa sahibi tarafından açılan men-i müdahale davası sonucu yüklenicinin işten el çektirildiği, taraflar arasında ... Asliye Hukuk Mahkemesi'nde görülen tazminat davasının temyiz incelemesi sonucu, Yargıtay 15. Hukuk Dairesi'nin ilgili kararında davacı yüklenicinin yaptığı imalatın yasal hale getirilip, kullanılması halinde bedeli konusunda dava açma hakkının bulunduğunun belirtildiği, dava konusu inşaata ... Belediyesi tarafından 12.07.2007 tarihinde yapı ruhsatı verildiği, davacı yüklenicinin davalı arsa sahibine ihtarname keşide ederek onu temerrüde düşürdüğü, bu nedenle zamanaşımı süresinin geçmediği, arsa sahibi ...'nın 14.06.2003 tarihli adi yazılı sözleşme ile inşaatı diğer davalı kooperatife devrettiği, davalı kooperatifin de davacı yükleniciye isabet eden 80 daireyi kabul edip ortaklarına dağıtma kararı aldığı, sözleşmenin feshedilmesinin davacının yaptığı imalat bedelini talep etmeye engel teşkil etmeyeceği, davacı yüklenicinin sözleşme uyarınca inşaat yaptığı ve bitirme aşamasına geldiği, davalıların imalat bedeli çok yüksek olan inşaatı bedelsiz olarak elde etmesinin hukuka aykırı olduğu gerekçesiyle, davanın kabulüne dair verilen karar, taraf vekillerinin temyizi üzerine Dairemiz'in 23.10.2014 tarih, 2014/3545 esas ve 2014/6550 karar sayılı ilamı ile bozulmuştur.
+Bu kez, taraf vekilleri karar düzeltme isteminde bulunmuştur.
+Yargıtay ilamında belirtilen gerektirici sebeplere, özellikle bozma ilamı uyarınca yapılacak yargılama sonucunda davacının varlığı tespit edilecek alacağı için faiz başlangıcı yönünden davacının 12.07.2007 tarihli ihtarıyla talep edilen miktarla sınırlı olarak, tebliğ tarihinden itibaren verilen süre sonundan, artan bir miktarın bulunması halinde ise, dava ve ıslah tarihlerinden faiz yürütüleceğinin tabii bulunmasına göre, HUMK'nun 440. maddesinde sayılan hallerden hiçbirisine uymayan karar düzeltme istemlerinin reddi gerekmiştir.
+SONUÇ: Yukarıda açıklanan sebeplerle taraf vekillerinin karar düzeltme istemlerinin REDDİNE, 5,20'er TL harç ve takdiren 248,00'er TL para cezasının karar düzeltme isteyenlerden alınarak Hazine'ye gelir kaydedilmesine, 18.12.2015 tarihinde oybirliğiyle karar verildi.
