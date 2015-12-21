@@ -1,0 +1,12 @@
+2. Ceza Dairesi 2014/20079 E. , 2015/23511 K.
+
+"İçtihat Metni"
+
+Tebliğname No : 2 - 2013/303679
+MAHKEMESİ : Karşıyaka 2. Asliye Ceza Mahkemesi
+NUMARASI : 2013/241 (E) ve 2013/346 (K)
+SUÇ : Suç eşyasının satın alınması veya kabul edilmesi
+Dosya incelenerek gereği düşünüldü;
+Açıklanması geri bırakılan hükmün, açıklanması için 5271 sayılı CMK’nın 231. maddesinin 1. fıkrası uyarınca duruşma açılarak ve oluşan yeni durum karşısında, duruşma açıldığından ve yargılamaya devam olunduğundan sanık ile varsa katılan haberdar edilip, hakkındaki hükmün açıklanması geri bırakılan sanığın, denetim süresi içinde kasten yeni bir suç işlediğinin ya da denetimli serbestlik tedbirine ilişkin yükümlülükleri yasal ve geçerli bir mazereti bulunmadığı halde yerine getirmediğinin yapılan duruşma sonunda tespiti halinde, 5271 sayılı CMK'nın 231. maddesinin 11. fıkrası gereğince hüküm ilk şekliyle açıklanır. Bu iki halin gerçekleştiğinin saptanması durumunda, mahkemece yapılacak işlem, önceden verilen ancak hükmün açıklanmasının geri bırakılması kararına konu olması nedeniyle hukuki varlık kazanmayan hükmün açıklanmasından ibarettir. Bu iki koşuldan birine aykırılık nedeniyle hükmün açıklanması halinde mahkemece, uygulanmasında yasal zorunluluk bulunduğu halde, hükmün açıklanmasının geri bırakılması kararı verilmesi nedeniyle 5560 sayılı Kanun'un 23. maddesi ile CMK'nın 231. maddesine eklenen 7. fıkra gereğince uygulanamayan yasal hükümler hariç olmak üzere, önceki hükümde bir değişiklik yapılamayacaktır. Açıklanan bu hükümdeki hukuka aykırılıklar ise temyiz ya da kanun yararına bozma yoluyla Yargıtay’ca yapılacak inceleme sonucunda giderilebilecektir.
+Yapılan açıklamalar gözetilerek somut olay değerlendirildiğinde; denetim süresi içerisinde kasten yeni bir suç işlediği anlaşılan sanık hakkındaki, geri bırakılan hükmün açıklanması ile yetinilmesi yerine, CMK’nın 231. maddesinin 11. fıkrasının 2. cümlesindeki hükme aykırı olarak, 26.10.2011 tarihli hükümden farklı olarak hapis cezası ile birlikte verilen temel adli para cezasının 60 gün yerine 5 gün olarak belirlenmesi ve yasal bir zorunluluk da bulunmadığı halde, hükmolunan hapis cezasının para cezasına çevrilmesine karar verilmesi karşı temyiz bulunmadığından bozma nedeni yapılmamıştır.
+Yapılan duruşmaya, toplanan delillere, gerekçeye, hakimin kanaat ve takdirine göre sanığın temyiz itirazları yerinde olmadığından reddiyle hükmün istem gibi ONANMASINA, 21.12.2015 tarihinde oybirliğiyle karar verildi.
