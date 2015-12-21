@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2014/14885 E. , 2015/32044 K.
+
+"İçtihat Metni"MAHKEMESİ : Asliye Ceza Mahkemesi
+SUÇ : Resmi belgeyi bozmak, yok etmek ya da gizlemek
+HÜKÜM : Mahkumiyet
+
+5237 sayılı TCK'nun 205. maddesindeki "resmi belgeyi bozmak, yok etmek ya da gizlemek” suçunun oluşabilmesi için belgenin içeriğindeki bilgilerin anlaşılmaz, kullanılamaz hale getirilmekle birlikte belgenin maddi varlığına dokunulmaksızın ondan faydalanma olanaklarının ortadan kaldırılması ya da belgenin tamamen yok edilmesi gerekeceği, somut olayda sanığın dayısının oğluna ait nüfus cüzdanındaki kimlik bilgileri üzerinde herhangi bir kazıntı ya da silinti yapmadan belgedeki orjinal fotoğraf üzerine kendi fotoğrafını yapıştırmak suretiyle tahrifat yaptığı belgeyi kullanmaktan ibaret eyleminde; 5237 sayılı TCK'nun 205. maddesinde düzenlenen suçun değil, unsurlarının oluşması halinde aynı Yasanın 204/1. maddesindeki suçun oluşacağı dosya arasında bulunan suça konu belge aslının heyetimizce incelenmesi ile... Kriminal Polis Laboratuvarı Müdürlüğünün 30.03.2012 tarihli ekspertiz raporu içeriğinden nüfus cüzdanındaki fotoğraf değişikliğinin ilk bakışta ve kolaylıkla dikkat çekecek nitelikte olması nedeni ile, aldatma kabiliyetinin olmadığının anlaşılması karşısında unsurları itibariyle oluşmayan 'resmi belgede sahtecilik' suçundan beraati yerine, 'resmi belgeyi bozmak, yok etmek veya gizlemek' suçundan yazılı şekilde mahkumiyetine hükmolunması,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nun 321. maddesi uyarınca BOZULMASINA, 21/12/2015 gününde oybirliğiyle karar verildi.
