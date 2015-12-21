@@ -1,0 +1,9 @@
+11. Hukuk Dairesi 2015/6227 E. , 2015/13758 K.
+
+"İçtihat Metni"MAHKEMESİ :FİKRİ VE SINAÎ HAKLAR HUKUK MAHKEMESİ
+
+Taraflar arasındaki davadan dolayı Fikri ve Sınaî Haklar Hukuk Mahkemesi’nce verilen 29/01/2015 gün ve 2014/360-2015/22 sayılı hükmün Yargıtayca incelenmesi davalılar vekili tarafından istenilmekle dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+Mahkemece verilen kararın, davalı ... vekili tarafından, elektronik imzalı olarak HMK 445'e göre UYAP üzerinden Mahkemesine gönderilen dilekçe ile temyiz edildiği anlaşılmakla birlikte temyiz harcının yatırıldığına ilişkin bir kayda rastlanmamıştır.
+6100 sayılı Hukuk Muhakemesi Kanunu'nun geçici 3. maddesi gereğince halen yürürlükte olan, 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu'nun 434. maddesi ile ilgili 25.01.1985 gün ve 5/1 sayılı İçtihadı Birleştirme Kararı hükmü gereğince, temyiz isteği, dilekçenin temyiz defterine kaydettirildiği tarihte yapılmış sayılır ve temyiz dilekçesi verilirken gerekli harç ve giderlerin tamamı ödenir. Temyiz harç ve giderlerinin eksik ödenmiş veya hiç ödenmemiş olduğunun sonradan anlaşılmış bulunması halinde, karar veren Hakim tarafından yedi günlük kesin süre tanınarak, bu süre içerisinde tamamlanması veya ödenmesi, aksi halde temyizden vazgeçmiş sayılacağı temyiz edene yöntemince ve yazılı olarak bildirilir. Ancak temyiz harcının mahkeme kalemince hesaplanıp temyiz edenden istendiği halde süresinde ödenmediği belgelendirilmiş ise temyiz isteğinin reddi gerekir.
+Bu durumda eksik temyiz harcı yönünden HUMK'nın 434. maddesine göre işlem yapılmak ve her halukarda davalı .... vekilinin temyiz itirazlarının incelenmesi için iade edilmek üzere, dosyanın mahalline geri çevrilmesine karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle dosyanın mahalline GERİ ÇEVRİLMESİNE, 21/12/2015 tarihinde oybirliğiyle karar verildi.
