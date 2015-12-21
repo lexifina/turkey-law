@@ -1,0 +1,22 @@
+18. Ceza Dairesi 2015/10447 E. , 2015/13838 K.
+
+"İçtihat Metni"
+KARAR
+
+Antalya 8. Sulh Ceza Mahkemesi'nin 14/02/2014 tarihli ve 2013/844 esas, 2014/88 karar sayılı kararının, Adalet Bakanlığı tarafından kanun yararına bozulmasının istenilmesi üzerine, Yargıtay Cumhuriyet Başsavcılığının 18/07/2014 gün ve 262352 sayılı tebliğnamesiyle dava dosyası Dairemize gönderilmekle incelendi:
+İstem yazısında: “5237 sayılı Türk Ceza Kanunu'nun 51/3. maddesinde yer alan "Cezası ertelenen hükümlü hakkında, bir yıldan az, üç yıldan fazla olmamak üzere, bir denetim süresi belirlenir. Bu sürenin alt sınırı, mahkûm olunan ceza süresinden az olamaz." şeklindeki düzenleme nazara alınmadan, sanığın mahkum olduğu 1 yıl 2 ay 17 gün hapis cezasından az olacak şekilde 1 yıl süre ile denetime tabi tutulmasına karar verilmesinde isabet görülmemiştir.” denilmektedir.
+I-Olay:
+Hakaret suçundan yapılan yargılama sonucunda, sanığın TCK'nın 125/3-a, 125/4, 43 ve 62. maddeleri uyarınca 1 yıl 2 ay 17 gün hapis cezası ile cezalandırılmasına, aynı Kanun'un 51. maddesi uyarınca hapis cezasının ertelenmesine ve 1 yıl denetim süresi belirlenmesine karar verildiği, temyiz edilmemesi nedeniyle hükmün kesinleşmesi üzerine, infaz aşamasında ertelemedeki denetim süresinin hapis cezasının süresinden az olamayacağı nedeniyle kanun yararına bozma talebinde bulunulduğu anlaşılmıştır.
+II- Kanun Yararına Bozma İstemine İlişkin Uyuşmazlığın Kapsamı:
+Hapis cezasının ertelenmesi halinde belirlenecek denetim süresinin TCK'nın 51/3 maddesi uyarınca, alt sınırının mahkum olunan ceza süresinden az olamayacağının gözetilmemesine ilişkindir.
+III- Hukuksal Değerlendirme:
+Uyuşmazlık konusunda bir karar vermeden önce, kanun yararına bozma istemine konu edilen hükümde belirlenen yeni bir hukuka aykırılık durumunun incelenmesi gerekmektedir.
+5237 sayılı TCK’nın “Zincirleme Suç” başlıklı 43. maddesinin 1. fıkrasında; “Bir suç işleme kararının icrası kapsamında, değişik zamanlarda bir kişiye karşı aynı suçun birden fazla işlenmesi durumunda, bir cezaya hükmedilir. Ancak bu ceza, dörtte birinden dörtte üçüne kadar artırılır. Bir suçun temel şekli ile daha ağır veya daha az cezayı gerektiren nitelikli şekilleri, aynı suç sayılır. Mağduru belli bir kişi olmayan suçlarda da bu fıkra hükmü uygulanır” şeklinde zincirleme suç tanımlanmıştır.
+Buna göre zincirleme suç hükümlerinin uygulanabilmesi için, bir suç işleme kararının icrası çerçevesinde bir kişiye karşı aynı suçun birden fazla işlenmesi veya birden fazla kişiye karşı aynı suçun tek bir fiille işlenmesi gerekmektedir.
+İnceleme konusu somut olayda; mahkemece sanık hakkında hakaret suçundan aynı suçun aynı mağdura karşı birden fazla kez işlendiği kabul edilerek TCK'nın 43/1. maddesi uyarınca artırım yapılmıştır.
+TCK’nın 43/1. maddesinin uygulanabilmesi için, bir suç işleme kararıyla, değişik zamanlarda aynı kişiye karşı aynı suçun birden fazla işlenmesi gerekli olup, somut olayda, sanık savunması, müşteki beyanı ve tanık ifadelerinden, sanık ile müşteki arasındaki hakaret içeren görüşmelerin 5 dakika arayla gerçekleştiğinin anlaşılması karşısında, araya belli bir zaman aralığı girmeksizin aynı eylemin devamı niteliğindeki sözlerden dolayı sanık hakkında zincirleme suç hükümleri uygulanarak fazla ceza tayini hukuka uygun bulunmamıştır.
+Yargıtay incelemesi sırasında saptanan ve yukarıda belirtilen yeni hukuka aykırılık nedeni, kanun yararına bozma konusu yapılmadığından belirtilen kanun yolunun niteliği gereği resen giderilemeyecektir. CGK'nın 17.7.2007 gün ve 2007/145-172 sayılı, 27.3.2007 gün ve 2007/73-76 sayılı kararlarında da vurgulandığı üzere hükümdeki diğer yasaya aykırılıklar giderilmeden, uyuşmazlık konusunda karar verilmesi halinde, hukuka aykırılıkları giderme ve ülkede uygulama birliğini hukuka uygunlukla sağlama amacına hizmet için öngörülen "Kanun yararına bozma" kurumu, bünyesinde hukuka aykırılık taşıyan hükümleri onaylama sonucunu doğuracaktır. Bu nedenle kanun yararına bozma konusunun bu aşamada sonuçlandırılmasına yer olmadığına karar verilmiştir.
+IV- Sonuç ve Karar:
+Yukarıda açıklanan nedenlerle;
+1) Kanun yararına bozma isteği hakkında bu aşamada bir KARAR VERMEYE YER OLMADIĞINA,
+2) Hükümde saptanan yeni hukuka aykırılık nedeni açısından, kanun yararına bozma yoluna başvurulup başvurulmayacağının takdiri için, dosyanın Adalet Bakanlığına gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına tevdiine, bu hususun değerlendirilmesinden sonra, diğer kanun yararına bozma isteminin incelenmesine, 21.12.2015 tarihinde oy birliğiyle karar verildi.
