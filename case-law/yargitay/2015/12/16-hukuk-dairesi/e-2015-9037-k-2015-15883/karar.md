@@ -1,0 +1,8 @@
+16. Hukuk Dairesi 2015/9037 E. , 2015/15883 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+DAVA TÜRÜ : KADASTRO
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Yargıtay bozma ilamında özetle; “taşınmazın sınırında mera parseli bulunduğu halde yöntemince mera araştırması yapılmadığından, mahallinde komşu köylerde ikamet eden yaşlı ve tarafsız yerel bilirkişiler taraf tanıkları ve 3 kişilik ziraat bilirkişi kurulu ile keşif yapılarak taşınmazın ve komşu mera parselinin kadim mera olup olmadığı, komşu mera parselinden açılıp açılmadığı hususları sorularak saptanması, ziraat bilirkişi kurulundan taşınmazın niteliği, toprak yapısı, komşu mera parseli ile arada ayırıcı unsur bulunup bulunmadığı meranın devamı niteliğinde olup olmadığı hususlarında rapor alınması, dava konusu taşınmazların kamu orta malı niteliğinde mera olup olmadığının belirlenmesi” gereğine değinilmiştir. Mahkemece bozma ilamına uyularak yapılan yargılama sonunda davanın reddine ve çekişme konusu ... Köyünün 124 ada 55 sayılı parselinin tespit gibi ... adına tesciline karar verilmiş; hüküm, davacı Hazine temscilcisi tarafından temyiz edilmiştir.
+Dosya içeriğine, mahkemece hükmüne uyulan bozma kararında açıklandığı gibi işlem yapılıp sonucuna göre hüküm verilmiş olmasına, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde bulunmayan temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, 21.12.2015 gününde oybirliği ile karar verildi.
