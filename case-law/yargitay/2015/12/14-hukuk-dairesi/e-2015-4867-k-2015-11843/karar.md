@@ -1,0 +1,8 @@
+14. Hukuk Dairesi 2015/4867 E. , 2015/11843 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Davacılar vekili tarafından, 03.12.2014 gününde verilen dilekçe ile yeni bir mirasın reddi süresinin tanınması istenmesi üzerine yapılan duruşma sonunda; hak düşürücü süre nedeniyle davanın reddine dair verilen 19.01.2015 günlü hükmün Yargıtayca incelenmesi davacılar vekili tarafından istenilmekle süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+K A R A R
+Dava mirası ret süresinin uzatılması veya ek süre tanınması talebine ilişkindir. Mahkemece TMK'nın 615. maddesi uyarınca ek süre tanınması için önemli bir neden bulunmadığı kanaatine varıldığından davanın reddine karar verilmesi gerekirken "TMK'nın 606/1. maddesinde belirtilen 3 aylık hak düşürücü süre geçtikten sonra açılan olağanüstü sebeplerden ötürü yeni bir mirasın red süresinin tanınması istemli davanın hak düşürücü süre nedeniyle reddine" karar verilmesi doğru değil ise de hüküm sonucu esas bakımından usul ve kanuna uygun olduğundan HUMK’nın 438/son maddesi gereğince hükmün gerekçesinin ve sonucunun değiştirilerek onanmasına karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle hüküm sonucunun 1. bendinin çıkarılarak yerine "davanın reddine" eklenmesi suretiyle düzeltilmesine, hükmün DÜZELTİLMİŞ ve DEĞİŞTİRİLMİŞ bu şekli ile ONANMASINA, peşin yatırılan harcın istek halinde yatırana iadesine, kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere, 21.12.2015 tarihinde oybirliği ile karar verildi.
