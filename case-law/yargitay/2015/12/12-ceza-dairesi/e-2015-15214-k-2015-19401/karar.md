@@ -1,0 +1,8 @@
+12. Ceza Dairesi 2015/15214 E. , 2015/19401 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle öldürme
+
+Taksirle öldürme suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Taksirle öldürme suçundan yapılan yargılama sonucunda, sanığın TCK’nın 85/1, 62/1. maddeleri gereğince 1 yıl 8 ay hapis cezasıyla cezalandırılmasına, CMK’nın 231/5. maddesi gereğince sanık hakkındaki hükmün açıklanmasının geri bırakılmasına, aynı maddenin 8. fıkrası uyarınca sanığın 5 yıllık denetim süresine tabi tutulmasına dair ... Asliye Ceza Mahkemesinin 01/07/2009 tarih 2009/1248 esas 2009/450 karar sayılı kararının 28/07/2009 tarihinde kesinleşmesini müteakip sanığın denetim süresi içinde 08/03/2012 tarihinde işlediği genel güvenliği kasten tehlikeye düşürme suçu nedeniyle... Asliye Ceza Mahkemesinin 21/03/2013 tarih, 2012/381 esas, 2013/221 karar sayılı ilamı ile 3000-TL adli para cezası ile cezalandırılmasına karar verilmiş olup bu kararın 04/06/2014 tarihinde kesinleşmesi nedeniyle hükmün CMK'nın 231/11. maddesi gereğince açıklanmasına ilişkin... Asliye Ceza Mahkemesinin 11/11/2014 tarih, 2014/488 esas 2014/119 karar sayılı kararını kapsayan dosya incelendi.
+Katılan ...'in, 5271 sayılı CMK'nın 234/b-1. maddesi uyarınca duruşmadan haberdar edilmediği, yokluğunda karar verildiği ve gerekçeli kararın da tebliğ edilmediği anlaşıldığından, katılana gerekçeli hükmün tebliğ edilmesinin sağlanması ile kararı temyiz etmesi durumunda, temyiz dilekçesi eklenip bu hususta ek tebliğname düzenlenmesinden sonra dosyanın iadesinin temini amacıyla Yargıtay Cumhuriyet Başsavcılığı'na TEVDİİNE, 21.12.2015 tarihinde oybirliğiyle karar verildi.
