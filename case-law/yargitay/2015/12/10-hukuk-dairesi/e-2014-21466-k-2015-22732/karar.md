@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2014/21466 E. , 2015/22732 K.
+
+"İçtihat Metni"Sosyal Güvenlik Kurumu Başkanlığı adına Av.... ile 1-.... Et ve Tavuk Ürünleri ve Gıda Mad..... ve Ortakları adına Av.... arasındaki dava hakkında .... 1.Asliye Hukuk Mahkemesinden İş Mahkemesi sıfatıyla verilen 30.04.2014 günlü ve 2011/486E.-2014/128K. Sayılı hükmün, taraf avukatlarınca temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Davalı avukatı temyiz dilekçesinde duruşma istemiş olup, gider avansı alındığı halde duruşma için gerekli posta pulları dosya içerisinden çıkmamıştır. Yatırılan gider avansı kullanılarak duruşma yapılması için gerekli posta pulları temin edildikten sonra eklenerek gönderilmesi,
+Ayrıca, dosya kapsamında, Kurum sigortalısına bağlanan peşin değerli gelire ilişkin gelir bağlama kararı, peşin değerli gelir tablosunun onaylı ve okunaklı bir örneği ile iş kazasına maruz kalan sigortalının sürekli iş göremezlik derecesi tespit kararının davalı kurumdan celp edilerek, iş bu dosyaya eklendikten sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, 21.12.2015 gününde oybirliğiyle karar verildi.
