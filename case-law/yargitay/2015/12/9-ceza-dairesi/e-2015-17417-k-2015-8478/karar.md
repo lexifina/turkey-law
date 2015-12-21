@@ -1,0 +1,9 @@
+9. Ceza Dairesi 2015/17417 E. , 2015/8478 K.
+
+"İçtihat Metni"Mahkemesi : Ağır Ceza
+
+Kullanmak için uyuşturucu veya uyarıcı madde satın almak suçundan sanık ....’ın, 5237 sayılı Türk Ceza Kanununun 191/1, 192/3 ve 62. maddeleri uyarınca 5 ay hapis cezası ile cezalandırılmasına, hakkında tedavi ve denetimli serbestlik tedbirinin uygulanmasına dair ... Ağır Ceza Mahkemesinin 07.03.2008 tarihli ve 2007/353 esas, 2008/91sayılı kararının infazını müteakip hükümlünün tedavi ve denetimli serbestlik tedbirine uyduğunun anlaşılması sebebiyle açılan kamu davasının düşürülmesine ilişkin anılan Mahkemenin 06.04.2015 tarihli ve 2015/391 değişik iş sayılı kararı ile ilgili olarak;
+
+5237 sayılı Türk Ceza Kanunumun 191/7. maddesi uyarınca, sanığın tedavi ve denetimli serbestlik tedbirinin gereklerine uygun davranması hâlinde mahkûm olduğu cezanın infaz edilmiş sayılacağı ve Cumhuriyet savcılığınca sadece yerine getirme fişi tanzim edilmesi gerektiği gözetilmeden, sanığın tedavi ve denetimli serbestlik tedbirine uyduğundan bahisle kamu davasının düşürülmesine karar verilmesinde isabet görülmediğinden bahisle, 5271 sayılı CMK'nın 309. maddesi uyarınca anılan kararın bozulması lüzumu Adalet Bakanlığının 03.11.2015 tarih ve 2015/22323/70767 sayılı kanun yararına bozma talebine atfen, Yargıtay Cumhuriyet Başsavcılığının 25.11.2015 tarih ve 2015/365291 sayılı tebliğnamesi ile daireye ihbar ve dava evrakı tevdii kılınmakla;
+Dosya incelenerek gereği düşünüldü:
+Kanun yararına bozma talebine dayanılarak düzenlenen tebliğnamedeki bozma isteği incelenen dosya kapsamına nazaran yerinde görüldüğünden, ... Ağır Ceza Mahkemesinin 06.04.2015 tarihli ve 2015/391 değişik iş sayılı kararının CMK'nın 309. maddesi uyarınca BOZULMASINA, dosyanın gereği için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 21.12.2015 tarihinde oybirliğiyle karar verildi.
