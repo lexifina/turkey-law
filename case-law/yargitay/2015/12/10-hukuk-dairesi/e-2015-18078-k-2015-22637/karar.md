@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2015/18078 E. , 2015/22637 K.
+
+"İçtihat Metni"... adına Av. ... ile ... adına Av. ... asındaki dava hakkında .... ..... İş Mahkemesince verilen 07.07.2015 günlü ve 2014/594 E. - 2015/1069 K. sayılı hükmün, davalı vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Dosya kapsamından, davacının yurtdışı borçlanma bedeli olarak 20.01.2015 tarihinde 38407,60 TL dava Kuruma ödeme yaptığı, 31.3.2015 tarihinde yatırılan bedelin davalı Kurumundan iadesinin talep edildiği, iadeye konu yazışma yapıldığı, ancak bedelin iadesinin yapılıp yapılmadığı anlaşılamaktadır.
+Gecikmeye ve yeni bir geri çevirmeye mahal verilmeksizin, davalı Kurumdan davacının yaptığı yurtdışı hizmet borçlanmasına ilişkin ödemesinin iade edilip edilmediği sorularak, iade yapılmış ve iadede sonra ödemesi var ise ödeme belgesinin okunaklı bir suretinin gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, davalı vekilinin temyiz itirazlarının bu noksanlık giderilip dosya geldikten sonra incelenmesine, 21.12.2015 gününde oybirliğiyle karar verildi.
