@@ -1,0 +1,4 @@
+10. Hukuk Dairesi 2015/22199 E. , 2015/22626 K.
+
+"İçtihat Metni"... adına Av. ... ile 1-Sosyal Güvenlik Kurumu Başkanlığı adına Av. ..., 2-...ve .... A.Ş., dahili davalı ... ... arasındaki dava hakkında ... 2. İş Mahkemesinden verilen 14.05.2014 günlü ve 2013/110 Esas 2014/219 Karar sayılı hükmün, davalılardan Kurum vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Dava konusu (10905) sicil nolu davalı işyerine ait 01.12.1979-31.12.1985 tarihleri arası döneme ilişkin dönem bordroları ile tanık olarak dinlenen ... ve ...'nın hizmet döküm cetvelerinin Kurumdan celp edilip dosyaya eklendikten sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, davalı Kurum vekilinin temyiz itirazlarının bu noksanlık giderilip dosya geldikten sonra incelenmesine 21.12.2015 gününde oybirliğiyle karar verildi.
