@@ -1,0 +1,9 @@
+17. Hukuk Dairesi 2015/10588 E. , 2015/14669 K.
+
+"İçtihat Metni"
+
+Davacılar A.A., H.A., K.A. ile davalılar A. R.Ş., A. A. aralarındaki dava hakkında Afyonkarahisar 2.Asliye Hukuk Mahkemesinden verilen 27/02/2013 gün ve 2012/324-2013/87 sayılı hükmün Dairenin 29.01.2015 gün ve 2013/10969-2015/1205 sayılı kararı ile bozulmasına karar verilmiş olup, süresi içinde davalı A. R. Ş. tarafından kararın düzeltilmesi istenilmekle, dosya incelendi, Gereği düşünüldü:
+
+- K A R A R -
+
+Dosya içeriğine, Yargıtay ilamında benimsenen gerektirici sebeplere göre 6100 Sayılı HMK.nin geçici 3.maddesinin 2.fıkrası delaletiyle 1086 Sayılı HUMK.nin 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteğinin REDDİNE, aynı Yasanın 442. maddesi uyarınca 251,00 TL para cezasının davalı A. R.Ş.den alınarak Hazineye gelir kaydettirilmesine ve aşağıda dökümü yazılı 57,60 TL peşin harcın karar düzeltme harcına mahsubuna 21/12/2015 tarihinde oybirliğiyle karar verildi.
