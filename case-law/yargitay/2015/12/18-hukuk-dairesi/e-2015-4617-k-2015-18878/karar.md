@@ -1,0 +1,12 @@
+18. Hukuk Dairesi 2015/4617 E. , 2015/18878 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Dava dilekçesinde, karar iptali, yönetici atanması ve yöneticilerce sebep olunan zararların tazmini istenilmiştir. Mahkemece davanın reddine karar verilmiş, hüküm davacı tarafından temyiz edilmiştir.
+
+Y A R G I T A Y K A R A R I
+Temyiz isteminin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+Davada, birden çok parsel üzerinde kurulu sitede Atakent 3. Bölge Yönetimi tarafından 18.04.2009, 23.05.2009, 07.11.2009, tarihli toplantılarda alınan kararların iptali, bu toplantılarda alınan usulsüz kararlar nedeniyle yapılan harcamaların tespiti ile iadesi, 07.11.2009 tarihinden sonra alınan tüm kararların iptali ve usulsüz kararlara dayanan harcamaların iadesi, 07.11.2010 tarihli 1. Etap 3. Bölge Temsilciler Kurulu toplantısında alınan yönetim ve denetim kurulu seçimi ve ibrasına yönelik kararların iptali, blok kat malikleri olağan genel kurul kararlarının iptali, bloklar ve 3. bölge için yönetici atanması, yöneticilerin sebep olduğu zararların karşılanması, şahsi sorumluluklarının tespiti istenilmiş, mahkemece davanın reddine karar verilmiştir.
+Dosyadaki bilgi ve belgelerden; davaya konu sitede yer alan her bir bölgenin birden fazla parsel üzerinde kurulduğu, Kat Mülkiyeti Kanununda Değişiklik Yapılmasına İlişkin 5711 Sayılı Kanunun 22. maddesi ile Kat Mülkiyeti Kanununun 66. ve devamı maddelerinde düzenlenen Toplu Yapılara İlişkin Özel Hükümler uyarınca henüz toplu yapı yönetimine geçilmediği anlaşıldığından, uyuşmazlığa Kat Mülkiyeti Kanunu hükümlerinin değil, genel hükümlerin uygulanması, böylece görev hususunun da genel hükümler uyarınca tayini gerekir.
+Hukuki uyuşmazlıklarda asliye hukuk mahkemelerinin görevi asıl, sulh hukuk mahkemesinin görevi ise istisnadır. Özel bir kanun hükmü ile açıkça sulh hukuk mahkemesinde bakılacağı bildirilmeyen bütün dava ve işler asliye hukuk mahkemesinde görüleceğinden; mahkemece görevsizlik kararı verilerek dosyanın asliye hukuk mahkemesine gönderilmesi gerekirken, işin esası hakkında karar verilmesi doğru görülmemiştir.
+Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA, temyiz peşin harcının istek halinde temyiz edene iadesine, 21.12.2015 gününde oybirliğiyle karar verildi.
