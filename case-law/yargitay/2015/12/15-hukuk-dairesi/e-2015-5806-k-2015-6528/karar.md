@@ -1,0 +1,9 @@
+15. Hukuk Dairesi 2015/5806 E. , 2015/6528 K.
+
+"İçtihat Metni"Davacı-k.davalı M.. K.. ile davalı-k.davacı A.. Y.. arasındaki davadan dolayı Dikili Asliye Hukuk Hakimliğince verilen 17.09.2015 gün ve 2012/331-2015/545 sayılı hükmün Yargıtayca incelenmesi davacı-k.davalı vekili tarafından istenilmekle dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+
+- K A R A R -
+
+Mahalli mahkemesince verilen kararın temyiz edildiğinden bahisle dosya Dairemize gönderilmiş ise de, temyiz incelemesinin yapılabilmesi için;
+Davacı karşı dava davalısı vekilince sunulan temyiz dilekçesi içeriğinden, hem asıl hem de karşı dava hakkında verilen davanın kısmen kabulüne dair kararının temyiz edildiği anlaşılmaktadır. Asıl ve karşı dava birbirinden bağımsız davalar olup, her bir kararın temyiz incelemesinin yapılabilmesi için ayrı ayrı temyiz harçlarının yatırılması zorunludur. İki ayrı uyuşmazlığın tek dosya üzerinden çözüme kavuşturulması da, bu davaların bağımsız niteliklerinin ortadan kalkmasına neden olmaz. Buna karşılık, asıl ve karşı davada ayrı ayrı verilen kararları temyiz eden davacı-karşı dava davalısından sadece karşı davanın kısmen kabulüne yönelik olarak 136,00 TL temyiz başvuru harcı ve 254,00 TL nispi peşin harç alınmış, ancak asıl dava hakkında verilen kararın temyiz başvurusuna ilişkin olarak alınması gerekli 136,00 TL maktu temyiz başvuru harcı ile 27,70 TL maktu temyiz karar harcı alınmamıştır. Bu nedenle, 6100 sayılı HMK’nın geçici 3. maddesi yollamasıyla 1086 sayılı HUMK’nın 434/III. maddesinde gösterilen prosedürün uygulanması suretiyle davacı-karşı dava davalısı tarafından eksik yatırılan 163,70 TL harcın ikmâlinin sağlanması, ondan sonra dosyanın Dairemize gönderilmesi için mahalline geri çevrilmesi gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle dosyanın mahalline GERİ ÇEVRİLMESİNE, 21.12.2015 gününde oybirliğiyle karar verildi.
