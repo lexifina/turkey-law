@@ -1,0 +1,7 @@
+4. Hukuk Dairesi 2015/712 E. , 2015/14972 K.
+
+"İçtihat Metni"....
+
+Davacı ... vekili Avukat ... tarafından, davalı ... aleyhine 20/08/2013 gününde verilen dilekçe ile haksız fiil nedeni ile maddi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne dair verilen 11/09/2014 günlü kararın Yargıtay’ca incelenmesi davacı vekili tarafından istenilmekle dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+
+Hukuk Usulü Muhakemeleri Yasası’nın 5236 sayılı Yasa ile eklenen ek 4. madde gereğince HUMK’nun 427. maddesi uyarınca kararın temyize konu bölümünün 1.890,00 TL’yi geçmemesi durumunda karar kesindir. Somut olayda temyize konu olan tutar, bu düzeye ulaşmadığından davacının temyiz inceleme isteğinin reddine 21/12/2015 gününde oybirliğiyle karar verildi.
