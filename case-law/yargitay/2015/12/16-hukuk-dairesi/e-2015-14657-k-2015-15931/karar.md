@@ -1,0 +1,8 @@
+16. Hukuk Dairesi 2015/14657 E. , 2015/15931 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+DAVA TÜRÜ : KADASTRO
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Yargıtay bozma ilamında özetle; "Taşınmazın sınırında mera parseli bulunduğu halde yöntemince mera araştırması yapılmadığından, mahallinde komşu köylerde ikamet eden yaşlı ve tarafsız yerel bilirkişiler taraf tanıkları ve 3 kişilik ziraat bilirkişi kurulu ile keşif yapılarak taşınmazın öncesinin mera olup olmadığı, komşu mera parselinden açılıp açılmadığı hususları sorularak saptanması, ziraat bilirkişi kurulundan taşınmazın niteliği, toprak yapısı, komşu mera parseli ile arada ayırıcı unsur bulunup bulunmadığı meranın devamı niteliğinde olup olmadığı hususlarında, fen bilirkişiden keşfi takibe imkan verir krokili rapor alınması" gereğine değinilmiştir. Mahkemece bozma ilamına uyularak yapılan yargılama sonunda davanın kabulüne ve çekişme konusu ... Köyü 129 ada 23 sayılı parselin mera olarak sınırlandırılmasına ve özel siciline yazılmasına karar verilmiş; hüküm, davalı vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, mahkemece hükmüne uyulan bozma kararında açıklandığı gibi işlem yapılıp sonucuna göre hüküm verilmiş olmasına, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde bulunmayan temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, peşin yatırılan temyiz karar harcının talep halinde temyiz eden davalıya iadesine, 21.12.2015 gününde oybirliği ile karar verildi.
