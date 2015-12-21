@@ -1,0 +1,5 @@
+19. Hukuk Dairesi 2015/2062 E. , 2015/17352 K.
+
+"İçtihat Metni"Davacı ... vek. Av. ... ile davalılar 1- ... vek. Av. ... 2-... 3-... aralarındaki menfi tespit davası hakkında ...2.Asliye Hukuk Mahkemesinden verilen 01/10/2014 gün ve 2013/297-2014/517 E.K. sayılı hükmün davalılar vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşuldu.
+- K A R A R -
+Yerel mahkeme kararı davalı ... vekili Av. ...’na davalı ... ile davalı ...’e ayrı ayrı tebliğ edilmiş, hüküm tüm davalıların vekili sıfatı ile Av. ... tarafından temyiz edilmiş ise de iş bu davada Av. ... yalnızca davalı ...’in vekaletnamesini dosyaya sunmuştur. Her ne kadar... Asliye Hukuk Mahkeme’sinin 2009/277 Esas, 2012/111 Karar sayılı menfi tespit davasında Av. ... her üç davalının vekili ise de, bu dosyada yalnızca davalı ...’in vekili sıfatı ile yargılamaya katıldığından adı geçen avukat davalı ... ile davalı ...’in bu davada da vekili ise vekaletnamesinin ibrazının temini için dosyanın yerel mahkemeye GERİ ÇEVRİLMESİNE, 21/12/2015 gününde oybirliğiyle karar verildi.
