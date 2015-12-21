@@ -1,0 +1,14 @@
+16. Hukuk Dairesi 2014/14518 E. , 2015/15968 K.
+
+"İçtihat Metni"MAHKEMESİ: .. KADASTRO MAHKEMESİ
+TARİHİ : 29/03/2013
+NUMARASI : 1992/9-2013/8
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+1- Davalı ....' ye gerekçeli karar ve temyiz dilekçesinin, tespit edilen yurtdışı adresinde tebliğ edilememiştir. Adı geçen davalının adres kayıt sistemindeki yerleşim yeri adresi belirlenerek bu adresine, böyle bir adresin olmaması halinde ise ilan yoluyla hükmün 7201 sayılı Tebligat Kanunu ile Tebligat Kanununun Uygulanmasına Dair Yönetmelik hükümlerine uygun şekilde tebliğ edilip temyiz süresinin beklenmesi,
+2- Davalılar ..'e gerekçeli kararın tebliğ edildiğine dair bir belge bulunmadığı anlaşıldığından, karar, adı geçenlere tebliğ edilmişse buna ilişkin tebliğ belgelerinin dosyaya eklenmesi veya kayıtlara dayanılarak tebliğ gününün açıklanması; tebliğ edilmemişse adı geçenlere 7201 sayılı Tebligat Kanunu ve Tebligat Kanununun Uygulanmasına Dair Yönetmelik hükümleri dikkate alınarak gerekçeli karar tebliği, tebliğ evraklarının dosya arasına alınması, temyiz süresinin beklenmesi,
+3- Dava konusu 5263 ve 5270 parsel sayılı taşınmazların komşusu olan 5246, 5261 ve 5276 parsel sayılı taşınmazların kadastro tutanak suretleri ile dayanak belgelerin (tesislerinden itibaren), tutanaklar kesinleşmiş ise kadastro sonucu oluşan tapu kayıtlarının, şayet davalı iseler ilgili dava dosyalarının, temyiz incelemesi için Yargıtay'a gönderilmiş ise onaylı karar örneklerinin,
+4- Dava konusu taşınmazların sınırında bulunan 5272 parsel sayılı taşınmaza revizyon gören Şubat 1338 tarih 9 sıra nolu tapu kaydının oluşum nedenini de gösterecek şekilde tesisinden itibaren (bilgisayar ya da daktilo kullanmak suretiyle çıkartılacak) tüm tedavüllerinin Tapu Arşiv Daire Başkanlığı ve Mahalli Tapu Müdürlüğünden getirtilmesi, taşınmazın tutanağı kesinleşmiş ise kadastro sonucu oluşan tapu kaydının, şayet davalı ise ilgili dava dosyasının, temyiz incelemesi için Yargıtay'a gönderilmiş ise onaylı karar örneğinin,
+5- Dava konusu taşınmazların komşusu olan 5262, 5264, 5269 ve 5271 parsel sayılı taşınmazların kadastro tutanak suretleri ile dayanak belgelerin (tesislerinden itibaren), tutanaklar kesinleşmiş ise kadastro sonucu oluşan tapu kayıtlarının, şayet davalı iseler ilgili dava dosyalarının, temyiz incelemesi için Yargıtay'a gönderilmiş ise onaylı karar örneklerinin,
+6- Toprak Tevzi Komisyonunun 324, 325, 326, 327 ve 328 sayılı parsellerine ilişkin tablendikatif cetvelinin ve toprak tevzi haritasının,
+7- Dava konusu 5263 ve 5270 parsel sayılı taşınmazlar ile komşu taşınmazları bir arada gösterir kadastro paftasının getirtilerek dosya içerisine konulması, bundan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 21.12.2015 gününde oybirliğiyle karar verildi.
