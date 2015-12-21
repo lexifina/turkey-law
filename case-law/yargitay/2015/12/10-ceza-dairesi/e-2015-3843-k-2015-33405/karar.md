@@ -1,0 +1,11 @@
+10. Ceza Dairesi 2015/3843 E. , 2015/33405 K.
+
+"İçtihat Metni"Tebliğname No : 10 - 2009/173040
+Mahkeme : Ankara 11. Ağır Ceza Mahkemesi (CMK. 250. maddesi ile görevli)
+Karar Tarihi- Numarası : 26/05/2009 - 2008/16 esas ve 2009/175 karar
+Suç : Uyuşturucu madde ticareti yapma
+
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ :
+Bozmaya uyulduğu, yargılama sürecindeki işlemlerin yasaya uygun olarak yapıldığı, delillerin gerekçeli kararda gösterilip tartışıldığı, eylemin sanıklar tarafından gerçekleştirildiğinin saptandığı, vicdani kanının dosya içindeki belge ve bilgilerle uyumlu olarak kesin verilere dayandırıldığı, eyleme uyan suç tipinin doğru olarak belirlendiği anlaşıldığından, yerinde görülmeyen diğer temyiz itirazlarının reddine, ancak;
+Hükümden sonra 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren Anayasa Mahkemesi'nin 08.10.2015 tarihli 2014/140 esas ve 2015/85 karar sayılı kararı ile, 5237 sayılı TCK'nın 53. maddesinin bazı hükümlerinin iptal edilmesi nedeniyle, bu maddenin uygulanması açısından, sanıkların durumlarının yeniden belirlenmesinde zorunluluk bulunması
+Bozmayı gerektirmiş, sanıkların müdafilerinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan, hükümlerin BOZULMASINA; ancak bu durumun yeniden yargılama yapılmaksızın CMUK'nın 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, TCK'nın 53. maddesinin uygulanması ile ilgili bölümün hüküm fıkrasından çıkarılması ve yerine “Anayasa Mahkemesi'nin 08.10.2015 tarihli iptal kararından sonra oluşan durumuna göre, sanıklar hakkında, TCK'nın 53. maddesinin 1 ve 2. fıkraları ile 3. fıkrasının birinci cümlesinin uygulanmasına” ibaresinin yazılması suretiyle, hükümlerin DÜZELTİLEREK ONANMASINA, 21/12/2015 tarihinde oybirliğiyle karar verildi.
