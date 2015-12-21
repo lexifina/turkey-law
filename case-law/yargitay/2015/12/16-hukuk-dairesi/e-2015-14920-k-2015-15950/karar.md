@@ -1,0 +1,9 @@
+16. Hukuk Dairesi 2015/14920 E. , 2015/15950 K.
+
+"İçtihat Metni"MAHKEMESİ: .. KADASTRO MAHKEMESİ
+TARİHİ : 09/07/2015
+NUMARASI : 2015/19-2015/253
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro tespiti sırasında .. Köyü çalışma alanında bulunan 113 ada 21 parsel sayılı 33.083,52 metrekare yüzölçümündeki taşınmaz irsen intikal, taksim ve kazandırıcı zamanaşımı zilyetliği nedeniyle davalı .... ve müşterekleri adına tespit edilmiştir. Davacı Hazine, taşınmazın kaçak ve yitik kişilerden kaldığı, 1936 yılı umumi tahririnde kayıtlı bulunduğu ve devletin hüküm ve tasarrufu altındaki yerlerden olduğu iddiasına dayanarak dava açmıştır. Mahkemece yapılan yargılama sonunda çekişmeli taşınmazın mera olarak sınırlandırılmasına karar verilmiş; kararın taraflarca temyizi üzerine “Yargıtay bozma ilamında özetle; “Davalılardan .. 15.07.2007 tarihinde ölmesi nedeniyle mirasçılarına usulüne uygun dava dilekçesi ve duruşma günü tebliğ edilerek taraf teşkili sağlandıktan sonra işin esasına girilmesi” gereğine değinilmiştir. Mahkemece bozma ilamına uyularak yapılan yargılama sonunda davanın kabulüne ve çekişme konusu 113 ada 21 sayılı parselin mera olarak sınırlandırılmasına ve özel siciline yazılmasına karar verilmiş; hüküm, davalı .... mirasçısı .... tarafından temyiz edilmiştir.
+Dosya içeriğine, mahkemece hükmüne uyulan bozma kararında açıklandığı gibi işlem yapılıp sonucuna göre hüküm verilmiş olmasına, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde bulunmayan temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, peşin yatırılan temyiz karar harcının talep halinde temyiz edenlere iadesine, 21.12.2015 gününde oybirliği ile karar verildi.
