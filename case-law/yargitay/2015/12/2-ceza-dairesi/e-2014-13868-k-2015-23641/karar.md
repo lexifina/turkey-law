@@ -1,0 +1,18 @@
+2. Ceza Dairesi 2014/13868 E. , 2015/23641 K.
+
+"İçtihat Metni"
+Tebliğname No : 2 - 2013/35664
+MAHKEMESİ : Konya 8. Asliye Ceza Mahkemesi
+NUMARASI : 2012/12 (E) ve 2012/1561 (K)
+SUÇ : Hırsızlık, suç eşyasının satın alınması veya kabul edilmesi
+
+Dosya incelenerek gereği düşünüldü;
+1- Sanık K.. T.. hakkında suç eşyasının satın alınması veya kabul edilmesi suçundan kurulan mahkumiyet hükmüne yönelik temyiz isteminin incelenmesinde;
+Yokluğunda verilen ve 24/12/2012 tarihinde 7201 sayılı Tebligat Kanunu'nun 21. maddesine göre usulüne uygun olarak tebliğ edilen hükmü, 1412 sayılı CMUK'nın 310. maddesinde öngörülen bir haftalık yasal süreden sonra 15/01/2013 tarihinde temyiz eden sanık müdafiinin, haklı nedene dayanmayan eski hale getirme talebi ile temyiz isteminin, aynı Kanun'un 317. maddesi gereğince REDDİNE,
+2- Sanık M.. Ç.. hakkında suç eşyasının satın alınması veya kabul edilmesi suçundan kurulan mahkumiyet hükmüne yönelik temyiz isteminin incelenmesinde;
+Sanık hakkında, sanığa ek savunma hakkı verilmeden 5237 sayılı TCK'nın 58. maddesinde düzenlenen tekerrür hükümlerinin uygulanmasına karar verilmiş ise de, sanığın mahkemece alınan savunması sırasında okunan adli sicil kaydının kendisine ait olduğunu belirtmesi karşısında, bu aykırılık bozma nedeni yapılmamış; 5237 sayılı TCK'nın 53. maddesinin bazı bölümlerinin iptaline ilişkin Anayasa Mahkemesi'nin 24/11/2015 tarihinde yürürlüğe giren 08/10/2015 gün ve 2014/140 esas, 2015/85 sayılı kararı da nazara alınarak bu maddede öngörülen hak yoksunluklarının uygulanmasının infaz aşamasında gözetilmesi mümkün görülmüş; yapılan duruşmaya, toplanan delillere, mahkemenin soruşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine göre diğer temyiz itirazları yerinde görülmemiştir. Ancak;
+Sanığın adli sicil kaydında yer alan ve tekerrüre esas alınan Konya 1. Sulh Ceza Mahkemesinin 2009/836 E-2010/1446 K sayılı ilamında birden fazla suçtan verilmiş cezalar olduğu gözetilerek, bu cezalardan en ağırının tekerrüre esas alınması gerektiği gözetilmeden, ilamın tamamının tekerrüre esas alınması suretiyle yazılı şekilde hüküm kurulması,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz itirazları, bu itibarla yerinde görüldüğünden hükmün 1412 sayılı CMUK'nın 321. maddesi gereğince BOZULMASINA; ancak bu aykırılığın aynı Kanun'un 322. maddesine göre düzeltilmesi mümkün bulunduğundan; sanık hakkında Konya 1 Sulh Ceza Mahkemesinin 2009/836 E - 2010/1446 K sayılı ilamındaki tehdit suçundan verilen cezanın tekerrüre esas alınarak sanık hakkında mükerrirlere özgü infaz rejiminin ve infazdan sonra denetimli serbestlik tedbirinin uygulanmasına karar verilmesi suretiyle sair yönleri usul ve yasaya uygun olan hükmün DÜZELTİLEREK ONANMASINA,
+3- Sanıklar A.. K.., A.. Y.., İ.. D.. ve M.. Ö.. hakkında hırsızlık suçundan kurulan mahkumiyet hükümlerine yönelik temyiz istemlerinin incelenmesinde;
+Tekerrüre esas alınan Konya 3. Ağır Ceza Mahkemesinin 13/10/2008 gün ve 2008/244-266 Karar sayılı ilamında da sanık A.. K.. hakkında 5237 sayılı TCK'nın 58. maddesinin uygulanmış olması karşısında, sanık A.. K..'un ikinci kez mükerrir olduğunun gözetilmemesi karşı temyiz olmadığından bozma nedeni yapılmamış; 5237 sayılı TCK'nın 53. maddesinin bazı bölümlerinin iptaline ilişkin Anayasa Mahkemesi'nin 24/11/2015 tarihinde yürürlüğe giren 08/10/2015 gün ve 2014/140 esas, 2015/85 sayılı kararı da nazara alınarak bu maddede öngörülen hak yoksunluklarının uygulanmasının infaz aşamasında gözetilmesi mümkün görülmüştür.
+Yapılan duruşmaya, toplanan delillere, gerekçeye hâkimin kanaat ve takdirine göre temyiz itirazları yerinde olmadığından reddiyle hükmün istem gibi ONANMASINA, 21/12/2015 gününde oybirliğiyle karar verildi.
