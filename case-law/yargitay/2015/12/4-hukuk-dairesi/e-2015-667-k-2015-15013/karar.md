@@ -1,0 +1,17 @@
+4. Hukuk Dairesi 2015/667 E. , 2015/15013 K.
+
+"İçtihat Metni"
+MAHKEMESİ : Karaman 1. Asliye Hukuk Mahkemesi
+TARİHİ : 30/09/2014
+NUMARASI : 2014/123-2014/630
+
+Davacı F.. B.. vekili Avukat M.. Ç..tarafından, davalı H.. U.. aleyhine 05/03/2014 gününde verilen dilekçe ile hakaret nedeni ile manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne dair verilen 30/09/2014 günlü kararın Yargıtay’ca incelenmesi davacı vekili ve davalı tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+1-Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre davacının tüm, davalının aşağıdaki bendin kapsamı dışında kalan temyiz itirazları reddedilmelidir.
+2-Davalının diğer temyiz itirazlarına gelince; dava, hakaret nedeniyle kişilik haklarına saldırıdan dolayı uğranılan manevi zararın ödetilmesi istemine ilişkindir. Mahkemece istemin bir bölümü kabul edilmiş, karar taraflarca temyiz olunmuştur.
+Davacı, davalının telefonla hakaret içeren mesaj göndermek suretiyle hakaret ettiği, davalının, bu hakareti nedeniyle K.. M.. 2012/770 esaslı dosyası ile ceza verildiğinden uğradığı manevi zararın ödetilmesi isteminde bulunmuştur.
+Davalı, davacının kendisine telefonla hakaret içeren mesaj göndermesi üzerine dava konusu mesajı attığını beyanla davanın reddine karar verilmesini istemiştir.
+Mahkemece, davalının davacıya yönelik haksız eylem teşkil eden davranışları nedeni ile takdiren .. TL manevi tazminat ödetilmesine karar verilmiştir.
+T..K..58. maddesi (818 sayılı BK 49. maddesi) hükmüne göre kişilik hakları hukuka aykırı olarak saldırıya uğrayan kimse manevi tazminata hükmedilmesini isteyebilir. Hakim manevi tazminatın miktarını tayin ederken saldırı teşkil eden eylem ve olayın özelliği yanında tarafların kusur oranını, sıfatını, işgal ettikleri makamı ve diğer sosyal ve ekonomik durumlarını da dikkate almalıdır. Miktarın belirlenmesinde her olaya göre değişebilecek özel hal ve şartların bulunacağı da gözetilerek takdir hakkını etkileyecek nedenleri karar yerinde objektif olarak göstermelidir. Çünkü kanunun takdir hakkı verdiği hususlarda hakimin hukuka ve hakkaniyete göre hüküm vereceği T.. K.. 4. maddesinde belirtilmiştir. Hükmedilecek bu para, zarara uğrayanda manevi huzuru doğurmayı gerçekleştirecek tazminata benzer bir fonksiyonu olan özgün bir nitelik taşır. Bir ceza olmadığı gibi malvarlığı hukukuna ilişkin bir zararın karşılanmasını da amaç edinmemiştir. O halde bu tazminatın sınırı onun amacına göre belirlenmelidir. Takdir edilecek miktar, mevcut halde elde edilmek istenilen tatmin duygusunun etkisine ulaşmak için gerekli olan kadar olmalıdır.
+
+Somut olaya gelince; taraflar arasındaki olayların gelişim biçimi, olay tarihi, tarafların ekonomik ve sosyal durumları, yukarıda anılan ilkeler gözetildiğinde davacı yararına takdir olunan manevi tazminat tutarı fazladır. Daha alt düzeyde manevi tazminat takdir edilmek üzere kararın bozulması gerekmiştir.
+SONUÇ: Temyiz olunan kararın yukarıda (2) sayılı bentte gösterilen nedenlerle BOZULMASINA, davacının tüm, davalının diğer temyiz itirazlarının (1) sayılı bentte gösterilen nedenlerle reddine ve davalıdan peşin alınan harcın istek halinde geri verilmesine 21/12/2015 gününde oybirliğiyle karar verildi.
