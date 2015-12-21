@@ -1,0 +1,13 @@
+13. Hukuk Dairesi 2015/34614 E. , 2015/37239 K.
+
+"İçtihat Metni"MAHKEMESİ :Tüketici Mahkemesi
+
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kabulüne yönelik olarak verilen hükmün süresi içinde davalı avukatınca temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+
+KARAR
+
+Davacı, davalı ile imzalanan 08.08.2007 tarihli gayrimenkul satış sözleşmesinin 3. maddesi gereğince davalıdan satın aldığı dairenin teslim süresinin 18 ay olduğunu, konutun 2009 yılı başında teslim edilmesi gerekirken 2011 yılında teslimin gerçekleştiğini, 4.858,00 TL gecikme tazminatı zararının yasal faizi ile birlikte davalıdan tahsilne karar verilmesini istemiştir.
+Davalı, davanın reddini dilemiştir.
+Mahkemece, davanın kabulü ile 4.858,00 TL tazminat alacağının davalıdan alınarak davacıya verilmesine, bu tutarın 4.000,00 TL' sine dava tarihinden geri kalan kısmına ıslah tarihinden itibaren yasal faiz işletilmesine karar verilmiş, verilen karar davalı tarafından temyiz edilmiştir.
+Dava, geç teslimden doğan tazminat talebine ilişkindir. Taraflar arasında 08.08.2007 tarihinde ... gayrimenkul satış sözleşmesi imzalanmıştır. Davacı, dava dilekçesi ile her ne kadar sözleşmenin 3. maddesine göre geç teslimden dolayı kira tazminatı talep etmiş ise de, dosyaya ibraz edilen belgelerin tetkiki neticesinde, davacının 10.04.2012 tarihinde verdiği dilekçe ile konutunu davalıya iade ederek ödediği bedellerinde tarafına iade edilmesini talep ettiği, bunun üzerine 12.07.2012 tarihinde talebinin kabul edilerek konut iade tutanağı düzenlendiği ve ödediği satış bedelinin hesabına davalı tarafça havale edildiği anlaşılmıştır. Akdi fesheden taraf 6098 sayılı TBK. nun 125. maddesi gereği menfi zararını talep edebilir. Menfi zarar; yerine getirileceğine inanılan bir sözleşmenin yerine getirilmemesi nedeniyle uğranılan zarardır. Bu bağlamda, sözleşme yapılması için yapılan giderler (harç, noter masrafı vs.), sözleşmenin yerine getirilmesi için yapılan masraflar, sözleşmenin geçerliliğine inanılarak başka bir sözleşme fırsatının kaçırılması gibi zararlar menfi zararlar kapsamına girer. Konutun zamanında teslim edilmemesi nedeniyle uğranılan kira kaybı tazminatı müspet zarar olup, sözleşmenin ayakta tutulduğu durumlarda istenebilir.Sözleşmenin feshi halinde davacı tarafça kira kaybına ilişkin talepte bulunulamaz. Somut olayda, sözleşme davacı tarafça feshedildiğine göre, mahkemece, davanın reddine karar verilmesi gerekirken müspet zarar olan kira kaybına hükmedilmesi usul ve yasaya aykırı olup, bozmayı gerektirir.
+SONUÇ: Yukarıda açıklanan nedenle hükmün davalı lehine BOZULMASINA, peşin alınan harcın istek halinde iadesine, 21/12/2015 gününde oybirliğiyle karar verildi.
