@@ -1,0 +1,19 @@
+17. Ceza Dairesi 2015/7825 E. , 2015/11486 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık, dokunulmazlığını ihlal
+HÜKÜM : Mahkumiyet, beraat
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle incelenerek, gereği görüşülüp düşünüldü:
+I-Sanık ... hakkında konut dokunulmazlığını bozmak suçundan kurulan hükmün temyiz incelemesinde;
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre; suçun sanık tarafından işlendiğini kabulde ve nitelendirmede usul ve yasaya aykırılık bulunmadığı anlaşılmış, diğer temyiz nedenleri de yerinde görülmemiştir.
+Ancak;
+T.C. Anayasa Mahkemesi'nin, TCK'nın 53. maddesine ilişkin olan, 2014/140 Esas ve 2015/85 Karar sayılı iptal kararının, 24.11.2015 gün ve 29542 sayılı Resmi Gazete'de yayımlanmış olması nedeniyle iptal kararı doğrultusunda TCK'nın 53. maddesindeki hak yoksunluklarının yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, O Yer Cumhuriyet Savcısı ve sanık ... 'in temyiz nedenleri bu bakımdan yerinde görülmüş olduğundan, hükmün açıklanan nedenle tebliğnameye uygun olarak BOZULMASINA, bozma nedeni yeniden yargılama yapılmasını gerektirmediğinden, 5320 sayılı Yasa'nın 8/1. maddesi yollamasıyla 1412 sayılı CMUK’nun 322. maddesinin verdiği yetkiye dayanılarak, hüküm fıkrasından “T.C. Anayasa Mahkemesi'nin, TCK'nın 53. maddesine ilişkin olan, 2014/140 Esas ve 2015/85 Karar sayılı iptal kararının 24.11.2015 gün ve 29542 sayılı Resmi Gazete'de yayımlanmış olmasından kaynaklanan zorunluluk nedeniyle; "TCK'nın 53. maddesinin uygulanmasına ilişkin olan tüm kısımların" hükümden çıkartılması ile yerine "TCK'nın 53. maddesinin Anayasa Mahkemesi'nin 2014/140 Esas ve 2015/85 Karar sayılı iptal kararı da gözetilmek suretiyle uygulanmasına" ibaresi eklenmek suretiyle, diğer yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA,
+II-Sanık ... Genç hakkında hırsızlık, sanık ... hakkında hırsızlık ve konut dokunulmazlığını bozmak suçlarından kurulan hükümlerin temyiz incelemesinde;
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre; suçun sanık ... Genç tarafından işlendiğini kabulde ve nitelendirmede usul ve yasaya aykırılık bulunmadığı anlaşılmış, diğer temyiz nedenleri de yerinde görülmemiştir.
+Ancak;
+1-Tanık olarak aşamalarda ifadesi alınan ...'nın, sanıklardan ...'nın fotoğrafı gösterilmesi üzerine teşhis ettiği, ...'nin ise teşhis edilip edilemediğine ilişkin tutanağın dosya içerisinde mevcut olmadığı, olay günü müştekinin evinin bahçesinden çıkarken tanık ...'nın şahısları net bir şekilde gördüğünü ifade ettiği, sanık ...'nin yargılama aşamasında alınan beyanında olay günü diğer sanıkla beraber bohçacılık yapmaya ...'a gittiklerini ifade etmiş olması, ayrıca hırsızlık yapıp evden çıkarken yine şahısları gören soruşturma aşamasında dinlenen tanıklar ... ve ..'nın kovuşturma aşamasında ifadelerine başvurulup, bu kişilerce teşhis yaptırılmadan sanık ...'nin beraatine hükmedilmesi,
+2-Hırsızlık suçunun anahtar veya benzeri aletin anahtar gibi kullanılıp kilit açmak suretiyle gerçekleştirildiğine ilişkin delil bulunmadığı anlaşılmakla, sanık Süheyla hakkında TCK'nın 142/1-b maddesi yerine 142/2-d maddesi ile uygulama yapılması,
+3-T.C. Anayasa Mahkemesi'nin, TCK'nın 53. maddesine ilişkin olan, 2014/140 Esas ve 2015/85 Karar sayılı iptal kararının, 24.11.2015 gün ve 29542 sayılı Resmi Gazete'de yayımlanmış olması nedeniyle iptal kararı doğrultusunda TCK'nın 53. maddesindeki hak yoksunluklarının yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, O Yer Cumhuriyet Savcısı'nın ve sanık ... Genç'in temyiz nedeni bu bakımdan yerinde görülmüş olduğundan, hükümlerin açıklanan nedenlerle tebliğnameye kısmen uygun olarak BOZULMASINA, 22/12/2015 tarihinde oybirliği ile karar verildi.
