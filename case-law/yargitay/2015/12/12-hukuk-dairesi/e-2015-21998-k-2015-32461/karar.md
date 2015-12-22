@@ -1,0 +1,10 @@
+12. Hukuk Dairesi 2015/21998 E. , 2015/32461 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki alacaklı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+Alacaklı tarafından bonolara dayalı olarak kambiyo senetlerine mahsus haciz yoluyla başlatılan takibe karşı borçluların, ... İcra Müdürlüğü'nün yetkili olduğunu belirterek yetki itirazının yanı sıra senetlerin vadesi gelmediği ve borçlu ... hakkında iflasın ertelenmesi davasında tedbir kararı verildiğini ileri sürerek takibin iptali istemi ile icra mahkemesine başvurduğu, mahkemece, yetki itirazının kabulüne karar verildiği görülmektedir.
+İİK.nun 50. maddesi göndermesiyle uygulanması gereken, HMK'nun 6. maddesi uyarınca bonoya dayalı takibin borçlunun ikametgahının bulunduğu yerdeki genel yetkili icra dairesinde, bonoda öngörülen ödeme yerinde, 6102 sayılı TTK'nun 777/3. maddesine göre ödeme yeri gösterilmeyen bonoda tanzim yerinin ödeme yeri olduğunun kabulü gerekeceğinden, bononun tanzim yerinde icra takibi yapılabilir.
+Somut olayda, takibe konu bonoların incelenmesinde, tanzim yerinin ...olup, buna göre yukarıda açıklandığı üzere bononun tanzim (düzenleme) yerinde de takip yapılabileceğinden alacaklının Bursa icra dairesinde takip yapmasında bir usulsüzlük bulunmamaktadır.
+O halde, mahkemece, yetki itirazının reddi ile diğer itiraz nedenleri incelenerek oluşacak sonuca göre karar verilmesi gerekirken yazılı gerekçe ile yetki itirazının kabulü isabetsizdir.
+SONUÇ : Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 22.12.2015 gününde oybirliğiyle karar verildi.
