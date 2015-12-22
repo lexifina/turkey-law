@@ -1,0 +1,10 @@
+12. Hukuk Dairesi 2015/22376 E. , 2015/32517 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki alacaklı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Alacaklı tarafından bonoya dayalı olarak kambiyo senetlerine mahsus haciz yoluyla başlatılan takibe karşı borçlunun,... İcra Dairesi'nin yetkisine itiraz ettiğini ileri sürerek icra mahkemesine başvurduğu, mahkemece, HMK'nun 6. maddesi gereğince takibin, borçlunun yerleşim yerinin bulunduğu ... İcra Müdürlüğü'nde yapılması gerektiği gerekçesi ile yetki itirazının kabulüne karar verildiği görülmektedir.
+İİK'nun 50. maddesi göndermesiyle uygulanması gereken HMK'nun yetkiye ilişkin hükümleri gereğince; bonoya dayalı olarak, borçlunun ikametgahının bulunduğu yerdeki genel yetkili icra dairesinde (HMK 6. md), bonoda öngörülen ödeme yerinde, ancak, TTK'nun 777/3. maddesine göre ödeme yeri gösterilmeyen bonoda, düzenlenme yerinin ödeme yeri olduğunun kabulü gerekeceğinden, bononun düzenlenme yerinde icra takibi yapılabilir.
+Somut olayda; alacaklı tarafından borçlu hakkında, bonoya dayalı olarak kambiyo senetlerine mahsus haciz yoluyla takibe başlanmış olup, bonoda düzenlenme yeri olarak Kayseri ibaresinin bulunduğu anlaşılmakla, bu durumda düzenlenme yerinde takip yapılmasında usul ve yasaya aykırı bir yön bulunmamaktadır.
+O halde mahkemece yetki itirazının reddi ile borçlunun diğer şikayet ve itirazlarının incelenmesi gerekirken, yetki itirazının kabulü yönünde hüküm isabetsizdir.
+SONUÇ : Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366. ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 22/12/2015 gününde oybirliğiyle karar verildi.
