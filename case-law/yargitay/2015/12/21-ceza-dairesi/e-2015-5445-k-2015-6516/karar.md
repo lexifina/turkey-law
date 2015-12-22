@@ -1,0 +1,10 @@
+21. Ceza Dairesi 2015/5445 E. , 2015/6516 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik, dolandırıcılık
+HÜKÜM : ... için beraat, ... için mahkumiyet
+
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma neticelerine uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre, katılan vekili ile sanıklar müdafilerinin yerinde görülmeyen sair temyiz itirazlarının reddiyle;
+1- Sanık ... hakkında kurulan mahkumiyet hükümleri yönünden; T.C. Anayasa Mahkemesi'nin, TCK'nun 53. maddesine ilişkin olan, 2014/140 Esas ve 2015/85 Karar sayılı iptal kararının 24.11.2015 gün ve 29542 sayılı Resmi Gazetede yayımlanmış olmasından kaynaklanan zorunluluk,
+2- Sanık ... hakkında kurulan beraat hükmü yönünden; 1136 sayılı Kanun'un 168 ve hüküm tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesinin 13. maddesinin 5. fıkrası uyarınca, beraat eden ve kendisini vekil ile temsil ettiren sanık lehine maktu avukatlık ücretine hükmedilmesi gerektiğinin gözetilmemesi,
+Bozmayı gerektirmiş ise de, yeniden yargılama yapılmasını gerektirmeyen bu hususların 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, sanık ... hakkında kurulan mahkumiyet hükümleri yönünden; "TCK'nun 53. maddesinin uygulanmasına ilişkin olan tüm kısımların" hükümlerden çıkartılarak yerlerine "TCK'nun 53. maddesinin Anayasa Mahkemesi'nin 2014/140 Esas ve 2015/85 Karar sayılı iptal kararı da gözetilmek suretiyle uygulanmasına" sanık ... hakkında kurulan beraat hükmü yönünden ise; beraat hükmünün sonuna 'sanık ...'in kendisini vekil ile temsil ettirdiği anlaşıldığından hüküm tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi uyarınca 2.400 TL vekalet ücretinin hazineden alınıp sanık ...'e verilmesine' ibareleri eklenmek suretiyle sair yönleri usul ve yasaya uygun olan hükümlerin DÜZELTİLEREK ONANMASINA, 22.12.2015 gününde oybirliğiyle karar verildi.
