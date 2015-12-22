@@ -1,0 +1,10 @@
+12. Hukuk Dairesi 2015/30385 E. , 2015/32488 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki borçlu tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Borçlu, icra mahkemesine başvurusunda, ihalenin feshini talep etmiş, mahkemece, İİK'nun 134/2. maddesine göre sübut bulmayan davanın reddine karar verilmiştir.
+6100 sayılı HMK.'nun "Hükmün kapsamı" başlıklı 297/1-c maddesinde; hükmün, diğer hususların yanısıra; "c) Tarafların iddia ve savunmalarının özetini, anlaştıkları ve anlaşamadıkları hususları, çekişmeli vakıalar hakkında toplanan delilleri, delillerin tartışılması ve değerlendirilmesini, sabit görülen vakıalarla bunlardan çıkarılan sonuç ve hukuki sebepleri" kapsaması gerektiği öngörülmüştür. Bu madde hükmünden de anlaşıldığı üzere, tarafların iddia ve savunmaları, gerekçeli kararda tek tek delilleri ile birlikte tartışılmalı ve sonuca nasıl ve hangi delil ile ulaşıldığı belirtilmelidir.
+Somut olayda ise, mahkemece, borçlunun, şikayet dilekçesinde ihalenin feshi sebebi olarak ileri sürdüğü hiçbir iddia incelenmeden, İİK'nun 134/2. maddesi içeriği aynen yazılmak suretiyle buna dayalı olarak istemin reddine karar verildiği görülmüştür.
+Mahkemece, ihalenin feshi istemine ilişkin sebeplerin eksiksiz olarak, 6100 sayılı HMK.'nun 297. maddesi doğrultusunda, incelenip değerlendirilmesi ve oluşacak sonuca göre karar verilmesi gerekirken, yazılı şekilde hüküm tesisi isabetsizdir.
+SONUÇ : Borçlunun temyiz itirazlarının kısmen kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), bozma nedenine göre sair temyiz itirazlarının bu aşamada incelenmesine yer olmadığına, peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 22/12/2015 gününde oybirliğiyle karar verildi.
