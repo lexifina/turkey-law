@@ -1,0 +1,38 @@
+Ceza Daireleri Başkanlar Kurulu 2015/356 E. , 2015/667 K.
+
+"İçtihat Metni"Görevsizlik Kararı Veren
+Yargıtay Daireleri : 15 ve 6. Ceza Daireleri
+Mahkemesi :. Asliye Ceza
+
+Sanık hakkında hırsızlık, konut dokunulmazlığının ihlali ve mala zarar verme suçlarından açılan kamu davasının yapılan yargılaması sonucunda aynı suçlardan mahkumiyetine karar verilmiş,
+Hükmün sanık müdafii tarafından temyiz edilmesi üzerine dosyayı inceleyen Yargıtay 6. Ceza Dairesince 22.11.2012 gün ve 48-21338 sayı ile; hırsızlık ve konut dokunulmazlığının ihlali suçlarından kurulan hükümlerin onanmasın, mala zarar verme suçundan kurulan hükmün ise bozulmasına karar verilmiştir.
+Özel Dairece verilen bozma kararından sonra yerel mahkemece mala zarar verme suçundan sanığın mahkumiyetine karar verilmiş,
+Bu hükmün de sanık tarafından temyiz edilmesi üzerine Yargıtay Cumhuriyet Başsavcılığının 16.12.2013 tarihli tebliğnamesiyle dosyanın gönderildiği Yargıtay 13. Ceza Dairesince 27.10.2014 gün ve 5523-29603 sayı ile;
+"İddianamede nitelendirmeye, sevke, temyizin kapsamına, incelemenin daha önce Yüksek 6. Ceza Dairesi tarafından 2012/48-21338 sayılı karar ile yapılması, dosyanın incelemeyi yapan dairece neticelendirilmesinin gerekmesi sebepleriyle işin incelenmesi Yüksek 6. Ceza Dairesinin görevine girdiği",
+Yargıtay 6. Ceza Dairesinin 23.02.2015 gün ve 14537-37043 sayılı yazısıyla dosyanın gönderildiği Yargıtay 17. Ceza Dairesince 18.06.2015 gün ve 17703-4208 sayı ile;
+"Yargıtay Birinci Başkanlık Kurulu'nun, Dairelerin işbölümünü düzenleyen 19.01.2015 tarih 2015/8 sayılı kararının 'Ortak Hükümler' başlığını taşıyan 3. bendinde, 'Daireler arasındaki işbölümünün belirlenmesinde, 28.06.2014 tarihinden önce düzenlenen tebliğnameler bakımından iddianame veya iddianame yerine geçen belgedeki nitelendirmeye göre görevli dairenin belirleneceği, bu tarihten sonra düzenlenen tebliğnameler bakımından ise mahkeme kararındaki nitelendirme, mahkumiyet dışındaki kararlarda da iddianame veya iddianame yerine geçen belgedeki nitelendirmenin esas alınacağının, ceza dairelerinin yürürlük tarihinden önce kendisine gelip bozma veya başka nedenlerle daire dışına gönderdiği işlerden kendisine gelenlere bakacağı, ancak bu işbölümüyle konusu bakımından başka daireye verilen ve bozma veya başka nedenlerle Yargıtay incelemesinden geçmiş bulunan dosyaların tekrar Yargıtay'a gelmesi halinde yeni iş bölümüne göre görevli daire tarafından inceleneceğinin' düzenlendiği;
+Sanık A.. Ö..'in 5237 sayılı TCK'nın 142/1-b,143,35,53, maddeleri gereğince yargılanması için açılan davada, Mahkemenin 17.03.2009 gün, 2008/1007 Esas, 2009/186 Karar sayılı kararıyla, sanığın atılı suçlardan cezalandırılmasına karar verildiği, hükmün sanık müdafii tarafından temyiz edildiği, Yargıtay 6. Ceza Dairesi'nin 22.11.2012 gün, 2012/48 Esas, 2012/1338 Karar sayılı kararıyla hırsızlık konut dokunulmazlığını ihlal suçuna ilişkin hükmün onanmasına, mala zarar verme suçuna ilişkin hükmün ise bozulmasına karar verildiği, bozma kararı sonucunda sanığın 5237 sayılı TCK'nın 151/1,madddesi gereğince cezalandırılmasına ilişkin hükmün adı geçen sanık müdafii tarafından temyiz edildiği anlaşılmakla;
+İddianamedeki nitelendirmeye, sevk maddelerine, uygulamaya, temyizin kapsamına, tebliğname tarihine, Yargıtay Kanunu'nun 14. maddesine, Yargıtay Büyük Genel Kurulu'nun 19.01.2015 tarih 2015/8 sayılı kararına göre, işin incelenmesi Yüksek 15. Ceza Dairesi'nin görevine girdiği"
+Dosyanın gönderildiği Yargıtay 15. Ceza Dairesince de 08.10.2015 gün ve 13040-29679 sayı ile ;
+"Yargıtay Büyük Genel Kurulunun 21.01.2013 gün ve 2013/1 sayılı kararının Yargıtay Ceza Daireleri İşbölümünü düzenleyen II nolu bölümün, ortak hükümler başlığının 2. bendinde,'İstisnalar dışında, bu iş bölümüne dayalı olarak dairelerce dosya devri yapılamayacağı gibi her daire önceki iş bölümü gereğince kendisine gelmiş olan işler ile daha önce kendisine gelmiş olmakla bozma veya herhangi bir nedenle daire dışına gönderdiği işlerden geri gelenlere bakmaya devam edecektir' hükmüne yer verilmiştir.
+İncelenen dosya içeriğine göre;
+Ankara 25. Asliye Ceza Mahkemesi'nin 2008/1007 esas, 2009/186 karar sayılı 17/03/2009 tarihli kararı ile sanık hakkında verilen hüküm, Yargıtay 6. Ceza Dairesi'nin 22/11/2012 tarih, 2012/48 esas ve 2012/21338 karar sayılı kararı ile bozularak mahalline gönderilmiştir.
+Açıklanan nedenlerle Yargıtay Kanunu'nun değişik 14. maddesi ve Yargıtay Büyük Genel Kurulu'nun 21/01/2013 gün ve 2013/1 sayılı kararı gereğince temyiz incelemesi Yüksek 6. Ceza Dairesi'nin görevi dahilinde olduğu"
+Dosyanın gönderildiği Yargıtay 6. Ceza Dairesince 20.11.2015 gün ve 7839-45188 sayı ile ;
+"Yargıtay Birinci Başkanlık Kurulu'nun 19/01/2015 tarih ve 2015/8 sayılı iş bölümüne ilişkin kararında “Ceza Daireleri yürürlük tarihinden önce kendisine gelip bozma veya başka nedenle daire dışına gönderdiği işlerden kendisine geri gelenlere bakar. Ancak; bu iş bölümüyle konusu bakımından başka daireye verilen ve bozma veya başka nedenle Yargıtay incelemesinden geçmiş bulunan dosyaların tekrar Yargıtay'a gelmesi halinde yeni iş bölümüne göre görevli daire tarafından incelenir” şeklinde düzenlemeye yer verildiği, konunun hırsızlık suçu olması nedeniyle dosyanın Dairemiz tarafından incelenerek kısmen bozma kararı verildiği, anılan iş bölümü ile hırsızlık suçlarına ilişkin dosyaların, dairemiz tarafından konu bakımından görevli diğer dairelere devredildiği anlaşıldığından, hükümdeki nitelendirmeye ve uygulama maddelerine, temyizin kapsamına, tebliğname tarihine ve Yargıtay Kanununun 14. maddesine göre; işin incelenmesi Yüksek 15. Ceza Dairesinin görevine girdiği"
+Gerekçesiyle karşılıklı görevsizlik kararları verilmiştir.
+Oluşan olumsuz görev uyuşmazlığının çözülmesi için Yargıtay Birinci Başkanlığına gönderilen dosya, Ceza Daireleri Başkanlar Kurulunca değerlendirilmiş ve açıklanan gerekçe ile karara bağlanmıştır.
+
+TÜRK MİLLETİ ADINA
+CEZA DAİRELERİ BAŞKANLAR KURULU KARARI
+Yargıtay 15. ve 6. Ceza Daireleri arasındaki uyuşmazlık, temyiz incelemesinin hangi Özel Dairece yapılması gerektiğinin belirlenmesine ilişkindir.
+2797 sayılı Yargıtay Kanununun 6110 sayılı Kanunla değişik 14. maddesi uyarınca hazırlanan ve tebliğname tarihine göre uygulanması gereken 10.01.2013 gün ve 2013/1 sayılı iş bölümünün; "Yargıtay Ceza Daireleri İşbölümü Ortak Hükümler" bölümünün birinci maddesinde;
+“Bu işbölümünün yürürlüğe girdiği tarih dâhil olmak üzere, tebliğnamesi bu tarihten sonra düzenlenen işlerin temyiz incelemesi, bu işbölümüne göre görevli bulunan ceza dairesi tarafından yapılır.” denildikten sonra ikinci maddesinde;
+“Daireler, bu işbölümü kararının yürürlüğe girdiği tarihte esasına kayıtlı bulunan işler ile daha önce kendisine gelip bozma veya herhangi bir nedenle daire dışına gönderdiği işlerden geri gelenlere bakarlar.” hükmü getirilmiştir.
+İncelemeye konu dosyada daha önce yerel mahkemece verilen hükmün Yargıtay 6. Ceza Dairesince incelenip bozulmasına karar verildiği ve tebliğname tarihinin de 13.12.2013 olduğu anlaşıldığından, hükmü temyizen inceleme görevi 6. Ceza Dairesine aittir.
+Öte yandan Yargıtay 6. Ceza Dairesince görevsizlik kararı verdiği tarihte yürürlükte bulunan iş bölümüyle mala zarar verme suçuna ilişkin bir düzenleme de yapılmamıştır.
+Bu itibarla, yargılama konusu suçla ilgili temyiz incelemesinin Yargıtay 6. Ceza Dairesince yapılması gerektiğinden dosyanın anılan Daireye gönderilmesine karar verilmelidir.
+SONUÇ:
+Açıklanan nedenlerle,
+1- Yargıtay 6. Ceza Dairesinin 20.11.2015 gün ve 7839-45188 sayılı görevsizlik kararının KALDIRILMASINA,
+2- Dosyanın, temyiz incelemesi yapılması için Yargıtay 6. Ceza Dairesine GÖNDERİLMESİNE, 22.12.2015 tarihinde oybirliğiyle karar verildi.
