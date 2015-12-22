@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2015/12081 E. , 2015/17613 K.
+
+"İçtihat Metni"Tebliğname No : 5 - 2015/326638
+
+Dolandırıcılık suçundan sanıklar A.B ve E.. İ..'nın yapılan yargılanmaları sırasında; Çanakkale Ağır Ceza Mahkemesiyle Antalya 4. Ağır Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine ve iddianamelerde olayın anlatılış biçimine göre; her iki mahkemenin dava dosyaları arasında sanıkları ve suçları yönünden şahsi, hukuki ve fiili irtibat bulunmadığı anlaşılmakla, davaların birlikte yürütülmesinde yarar görülmediğinden, Çanakkale Ağır Ceza Mahkemesinin 2013/296 Esas, 2015/195 Karar sayılı dava dosyası ile Antalya 4. Ağır Ceza Mahkemesinin 2011/484 Esas sayılı dava dosyalarının BİRLEŞTİRİLMESİNE YER OLMADIĞINA, davaların ayrı ayrı yürütülmesine, Çanakkale Ağır Ceza Mahkemesinin 14/07/2015 gün ve 2013/296 Esas, 2015/195 Karar sayılı BİRLEŞTİRME KARARININ KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 22/12/2015 tarihinde oybirliğiyle karar verildi.
