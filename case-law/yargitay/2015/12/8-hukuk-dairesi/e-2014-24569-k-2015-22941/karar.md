@@ -1,0 +1,30 @@
+8. Hukuk Dairesi 2014/24569 E. , 2015/22941 K.
+
+"İçtihat Metni"
+
+İNCELENEN KARARIN
+MAHKEMESİ : Zonguldak 1. Asliye Hukuk Mahkemesi
+TARİHİ : 27/07/2011
+NUMARASI :
+DAVACI : Hazine
+DAVALI : D.. O.. vs.
+DAVA TÜRÜ : Tapu İptali ve Terkin
+
+Hazine ile D.. O.. ve müşterekleri aralarındaki Tapu İptali ve Terkin davasının reddine dair Zonguldak 1. Asliye Hukuk Mahkemesi'nden verilen 27.07.2011 gün ve ... sayılı hükmün Yargıtay'ca incelenmesi davacı Hazine vekili tarafından süresinde istenilmiş olmakla; dosya incelendi, gereği düşünüldü:
+
+K A R A R
+
+Davacı Hazine vekili eldeki dava, birleşen dava dilekçeleri ile ıslah dilekçesinde, ... ada ... parsel sınırları içerisinde kalan 2.018,30 m2 yerin 3621 sayılı Kıyı Kanunu uyarınca kıyı kenar çizgisi kapsamında kaldığını ileri sürerek tapu kaydının iptali ile kıyı olarak kamuya terkinine karar verilmesini istemiştir.
+Bir kısım davalılar vekili, davanın reddine karar verilmesini savunmuşlar, bir kısım davalılar yargılama oturumlarında temsil olunmamışlardır.
+Mahkemece, ilk kararda davanın kabulüne karar verilmiş, hüküm davacı vekili ile davalılar vekilleri tarafından temyiz edilmiş, Yargıtay 1.Hukuk Dairesi'nce, 5841 sayılı Kanun'la değişik 3402 sayılı Kanun'un 12/3.maddesi uyarınca hak düşürücü sürenin geçtiğine işaret edilerek bozma sevkedilmiş, davalılar vekilinin karar düzeltme başvurusu üzerine Dairece 6099 sayılı Kanun'la değişik 3402 sayılı Kanun'un 36/A maddesi uyarınca yargılama giderlerine ilişkin gerekçenin bozma ilamından çıkarılmasına karar verilmiştir. Mahkemece bozma ilamına uyularak davanın 3402 sayılı Kanun'un 12/3.maddesi uyarına hak düşürücü süre nedeniyle davanın reddine karar verilmesi üzerine; hüküm, davacı Hazine vekili tarafından temyiz edilmiştir.
+Hemen belirtilmelidir ki, Mahkemenin kararı 5841 sayılı Kanun'un yürürlüğe girdiği 14.03.2009 tarihinden sonra verilmiş olup; bu Kanun'un 2 ve 3. maddeleri ile getirilen yeni düzenlemelere dayanılarak oluşturulmuştur.
+14.03.2009 tarihinde yürürlüğe giren 25.02.2009 günlü 5841 sayılı Çeşitli Kanunlarda Değişiklik Yapılması Hakkında Kanun'un 2. maddesi ile 3402 sayılı Kadastro Kanunu'nun 12. maddesinin 3. fıkrasına eklenen cümlede; "bu hüküm iddia ve taşınmazın niteliğine yahut Devlet ve diğer kamu tüzel kişileri dâhil tarafların sıfatına bakılmaksızın" ve 3. maddesi ile aynı Kanun'a eklenen Geçici 10. maddesinde ise; "Bu Kanun'un 12. maddesinin 3. fıkrası hükmü Devletin hüküm ve tasarrufu altında olduğu iddiası ile yürürlük tarihinden önce açılmış ve henüz kesin hükme bağlanmamış olan davalarda dahi uygulanır." şeklindedir. Bu
+.//..
+değişiklik nedeniyle bu Yasa'nın yürürlük tarihinden sonra Hazine'nin açtığı davalarda da 10 yıllık hak düşürücü süre uygulanmaya başlanmıştır.
+Ne var ki, Yerel Mahkeme kararının temyizi aşamasında Anayasa Mahkemesi'nin 12.05.2011 gün ve 2009/... Esas, 2011/... Karar sayılı kararıyla; "25.02.2009 gün ve 5841 sayılı Çeşitli Kanunlarda Değişiklik Yapılmasına Dair Kanun'un 2. maddesiyle 21.06.1987 günlü 3402 sayılı Kadastro Kanunu'nun 12. maddesinin üçüncü fıkrasına eklenen cümlenin ve 3. maddesiyle 3402 sayılı Yasa'ya eklenen Geçici 10. maddenin Anayasa'ya aykırı olduğuna ve iptaline" karar verilmiş ve bu iptal kararı 23.07.2011 tarihli Resmi Gazete'de yayımlanmıştır.
+Anayasa Mahkemesi'nin iptal kararlarının yasama, yürütme ve yargı organları ile idari makamlar, gerçek ve tüzel kişileri bağlayacağı açıktır.
+Diğer taraftan 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 33.maddesinde yer alan "Hakim, Türk Hukuku'nu re'sen uygular" hükmü ile ifadesini bulan yasal ilke gözetildiğinde; Anayasa Mahkemesi'nin iptal kararlarının derdest dosyalar yönünden uygulanmasının zorunluluğu ortadadır.
+Öyle ise, kesin hüküm halini almamış ve kazanılmış hakkın istisnasını teşkil eden bu durum karşısında 5841 sayılı Yasa hükümleri uyarınca, davanın reddine ilişkin olarak kurulan hükmün, verildiği tarih itibarıyla doğru olduğu düşünülse ve ayrıca Anayasa'nın 153. maddesine göre iptal kararı geriye yürümezse de 10.03.1969 gün ve 1/3 sayılı İçtihadı Birleştirme Kararı'nın gerekçe bölümünde belirtildiği üzere iptal, kesin şekilde çözüme bağlanmış uyuşmazlıkları etkilemez ve henüz anlaşmazlık hali devam ediyorsa iptalin kapsamına girer. Bu durumda davanın hak düşürücü süreden reddine ilişkin kurulan kararı Anayasa Mahkemesi'nin anılan iptal kararından sonra doğru olduğu söylenemez. Zira, kamu düzeninin söz konusu olduğu bütün haller istisnanın kapsamına girer.
+Hal böyle olunca, Anayasa Mahkemesi'nin iptal kararı sonucu oluşan durumun eldeki maddi anlamda kesinleşmemiş ve derdest olan davaya da uygulanması zorunlu olup, kamu malları ile ilgili davalar aynı zamanda kamu düzeni ilkesini de içermektedirler. Bu nedenle Mahkemece, yukarıda açıklanan ilkeler doğrultusunda Anayasa Mahkemesi'nin iptal kararından sonra oluşan yeni yasal durum dikkate alınarak, inceleme yapılıp sonuca ulaşılması gerektiğinde kuşku bulunmamaktadır.
+Somut olayda; işin esasının ve dava konusu taşınmazın 3621 sayılı Kıyı Kanunu hükümleri ve 28.11.1997 tarih 5/3 sayılı İçtihadı Birleştirme Kararıyla belirlenen veya belirlenecek olan kıyı kenar çizgisine göre değerlendirilmesi ve ayrıca 19.01.2011 tarihinde yürürlüğe giren 6099 sayılı Yasa'nın 16. maddesiyle 3402 sayılı Yasa'nın 36. maddesine bazı ilaveler getiren 36/A maddesi hükmüne göre kadastro işlemleri sebebiyle açılan davalar nedeniyle yargılama giderlerinden ve Avukatlık ücretinden davalı tarafın sorumlu tutulamayacağı hususunun da gözetilmesi, ondan sonra tüm deliller birlikte değerlendirilerek sonucuna göre bir karar verilmek üzere hüküm bozulmalıdır.
+SONUÇ:Davacı Hazine vekilinin temyiz itirazları açıklanan nedenlerle yerinde olduğundan kabulü ile hükmün 6100 sayılı HMK'nun Geçici 3. maddesi yollamasıyla 1086 sayılı HUMK'nun 428. maddesi uyarınca BOZULMASINA, taraflarca HUMK'nun 388/4. (HMK m.297/ç) ve HUMK'nun 440/I maddeleri gereğince Yargıtay Daire ilamının tebliğinden itibaren ilama karşı 15 gün içinde karar düzeltme isteğinde bulunulabileceğine, 22.12.2015 tarihinde oybirliğiyle karar verildi.
