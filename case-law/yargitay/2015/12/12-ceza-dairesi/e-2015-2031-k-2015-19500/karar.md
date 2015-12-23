@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2015/2031 E. , 2015/19500 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle öldürme
+
+Taksirle öldürme suçundan sanığın beraatine ilişkin hüküm, katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Katılan vekilinin eksik incelemeye dayalı olarak karar verildiğine ilişkin sair temyiz itirazlarının reddine; ancak,
+Dava konusu ölümlü trafik kazasında sanığın kusursuz olduğunun tespit edilmesi karşısında, yüklenen suç açısından sanığın taksirinin bulunmaması nedeniyle CMK'nın 223/2-c maddesi gereğince beraat kararı verilmesi gerekirken, yüklenen suçun sanık tarafından işlenmediğinin sabit olduğundan bahisle CMK'nın 223/2-b maddesi uyarınca beraat hükmü kurulması,
+Bozmayı gerektirmiş olup, katılan vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu nedenle 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince BOZULMASINA; ancak, yeniden yargılama gerektirmeyen bu hususta aynı Kanun'un 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden; gerekçeli kararın son sayfasındaki, “meydana gelen ölüm neticesi ile sanığın eylemi arasında herhangi bir illiyet bağı kurulamamıştır. Tüm bu nedenlerle yüklenen suçun sanık tarafından işlenmediğinin sabit olması nedeni ile” ibarelerinin, “sanığın yüklenen suç açısından taksirinin bulunmaması nedeniyle 5271 sayılı CMK'nın 223/2-c maddesi gereğince”, ibareleri ile ve hükmün 1 numaralı paragrafının da, “1- Yapılan yargılama sonunda, yüklenen suç açısından sanığın taksirinin bulunmadığı anlaşıldığından, CMK'nın 223/2-c maddesi gereğince sanığın beraatine,” şeklinde değiştirilmesi suretiyle, sair yönleri usul ve kanuna uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 23.12.2015 tarihinde oybirliğiyle karar verildi.
