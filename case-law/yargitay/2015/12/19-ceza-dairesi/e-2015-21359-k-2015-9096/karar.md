@@ -1,0 +1,12 @@
+19. Ceza Dairesi 2015/21359 E. , 2015/9096 K.
+
+"İçtihat Metni"MAHKEMESİ : Asliye Ceza Mahkemesi
+SUÇ : 213 Sayılı Kanuna Aykırılık
+Yerel Mahkemece verilen hükümler temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya incelendi, gereği görüşülüp düşünüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre,
+I- Sahte fatura kullanmak suçundan kurulan hüküm yönünden yapılan incelemede;
+Sanığa yüklenen ''2004 takvim yılında sahte fatura kullanmak'' suçu için, yasada öngörülen cezanın türü ve üst sınırına göre, suçun işlendiği 21/05/2004 tarihi ile hüküm tarihi arasında, suç tarihinde yürürlükte bulunan ve sanık lehine olan 765 sayılı TCK'nın 102/4 ve 104/2. maddelerinde öngörülen zamanaşımının gerçekleşmesi nedeniyle, 5320 sayılı Kanunun 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nın 321. maddesi uyarınca hükmün BOZULMASINA, aynı Kanunun 322. ve CMK'nın 223/8. maddesi uyarınca sanık hakkındaki kamu davasının zamanaşımı nedeniyle DÜŞMESİNE,
+II- Defter ve belgeleri gizlemek suçundan kurulan hüküm yönünden yapılan incelemede;
+Defter ve belgeleri ibraz etmemek suçunun, varlığı noter tasdik kayıtları veya sair suretlerle sabit ve saklama mecburiyeti bulunan defter ve belgelerin vergi incelemesine yetkili olan kimselere ibraz edilmemesi ile oluşacağı, 213 sayılı Kanun'un 253. maddesi uyarınca defter ve belgelerin ait olduğu yılı takip eden takvim yılından başlamak üzere 5 yıl saklama ve tekrar istendiğinde ibraz edilme zorunluluğunun bulunduğu, bunları saklama sorumluluğunun ise sanığa ait olduğu cihetle, Asliye Ticaret Mahkemesi'nce karar bağlanan defter ve belgelerin hırsızlık nedeniyle zayi olduğunun tespitine ilişkin davanın hasımsız olduğu gözetilerek, sanığın hırsızlık iddiası hakkında yetkili mercilere müracaatının bulunup bulunmadığın araştırılması, buna ilişkin evrak ve varsa dosya suretlerinin temin edilmesinin ardından hukuki durumun takdiri gerekirken eksik kovuşturma ile yazılı şekilde beraat kararı verilmesi,
+Kanuna aykırı ve katılan vekilinin temyiz nedenleri yerinde görüldüğünden, tebliğnamedeki onama düşüncesine aykırı olarak HÜKMÜN BOZULMASINA, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın esas/hüküm mahkemesine gönderilmesine, 23.12.2015 tarihinde oybirliğiyle karar verildi.
