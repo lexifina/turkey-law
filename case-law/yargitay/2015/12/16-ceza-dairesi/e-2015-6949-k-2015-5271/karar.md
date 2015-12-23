@@ -1,0 +1,11 @@
+16. Ceza Dairesi 2015/6949 E. , 2015/5271 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Suç delillerini yok etme, gizleme veya değiştirme
+Hüküm : TCK'nın 281/1, 35/2, 62/1, 53/1. maddeleri gereğince mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+Bozmaya uyularak yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenenen dosya kapsamına göre; sanığın sair temyiz itirazlarının reddine, ancak;
+1-Önceki hükmün sanık tarafından temyiz edildiği ve Yargıtay bozma ilamının sanık lehine olduğu gözetilmeden bozma sonrası yapılan yargılama giderlerinin sanıktan tahsiline karar verilmesi,
+2-Anayasa Mahkemesinin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarih, 2014/140 E. 2015/85 sayılı iptal kararı ile TCK'nın 53. maddesindeki bazı düzenlemelerin iptal edilmiş olması nedeniyle bu karar doğrultusunda hüküm kurulmasında zorunluluk bulunması,
+Kanuna aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan 6352 sayılı Kanunun 100. maddesiyle değişik 5271 sayılı Ceza Muhakemesi Kanununun 324/4. maddesi de gözetilerek hükmün bu sebepten 5320 sayılı Kanunun 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılamayı gerektirmediğinden 1412 sayılı CMUK'nın 322. maddesi gereğince, hüküm fıkrasının yargılama giderleri ile ilgili fıkrasının “Bozma öncesi yapılan ve 5271 sayılı CMK'nın 324/4. fıkrasına 6352 sayılı Kanunun 100. maddesine eklenen ek cümle gereğince terkin sınırı altında kalan yargılama gideri ile bozma sonrası yapılan yargılama giderinin kamu üzerine bırakılmasına” şeklinde değiştirilmesi ve hükümdeki TCK'nın 53. maddesinin uygulanmasına ilişkin kısımlarının bütünüyle çıkarılarak yerine "Anayasa Mahkemesinin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarih, 2014/140 E. 2015/85 sayılı iptal kararı doğrultusunda yürürlükte bulunan TCK'nın 53. maddesinin sanık hakkında uygulanmasına" ibaresi eklenmek suretiyle sair yönleri usul ve kanuna uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 23.12.2015 tarihinde oybirliğiyle karar verildi.
