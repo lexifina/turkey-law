@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2015/11581 E. , 2015/17700 K.
+
+"İçtihat Metni"Tebliğname No : 5 - 2015/346690
+
+Kaçak petrol satmak, bulundurmak, ticari amaçla satın almak, taşımak ve saklamak, suç işlemek amacıyla örgüt kurma suçlarından sanık İ.. Y.. ve suç ortaklarının yapılan yargılanmaları sırasında; Batman 1. Asliye Ceza Mahkemesiyle Adana 1. Asliye Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamelerde olayın anlatılış biçimine göre; her iki mahkemenin dava dosyaları arasında sanıkları ve suçları yönünden şahsi, hukuki ve fiili irtibat bulunduğu anlaşılmakla, davaların birlikte yürütülmesinde yarar görüldüğünden, Adana 1. Asliye Ceza Mahkemesinin 2015/46 Esas sayılı dava dosyası ile Batman 1. Asliye Ceza Mahkemesinin 2010/809 Esas sayılı dava dosyasının BİRLEŞTİRİLMESİNE, davanın Batman 1. Asliye Ceza Mahkemesi dosyası üzerinden yürütülmesine, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 23/12/2015 tarihinde oybirliğiyle karar verildi.
