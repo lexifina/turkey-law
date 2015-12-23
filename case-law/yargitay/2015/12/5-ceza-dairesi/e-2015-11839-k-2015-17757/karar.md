@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2015/11839 E. , 2015/17757 K.
+
+"İçtihat Metni"Tebliğname No : 5 - 2015/340121
+
+Devletin birliğini ve ülke bütünlüğünü bozma, kişiyi hürriyetinden yoksun kılma, yağma ve mala zarar verme suçlarından sanık S.. Ç.. ve suç ortaklarının yapılan yargılanmaları sırasında; Diyarbakır 5. Ağır Ceza Mahkemesiyle Diyarbakır 4. Ağır Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamelerde olayın anlatılış biçimine göre, her iki mahkemenin dava dosyaları arasında sanıkları ve suçları yönünden şahsi, hukuki ve fiili irtibat bulunduğu anlaşılmakla, davaların birlikte yürütülmesinde yarar görüldüğünden, Diyarbakır 5. Ağır Ceza Mahkemesinin 2014/305 Esas sayılı dava dosyası ile Diyarbakır 4. Ağır Ceza Mahkemesinin 2014/413 Esas sayılı dava dosyalarının BİRLEŞTİRİLMESİNE, davanın Diyarbakır 5. Ağır Ceza Mahkemesi dosyası üzerinden yürütülmesine, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 23/12/2015 tarihinde oybirliğiyle karar verildi.
