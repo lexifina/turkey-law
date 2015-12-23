@@ -1,0 +1,14 @@
+(Kapatılan) 7. Hukuk Dairesi 2015/21246 E. , 2015/26438 K.
+
+"İçtihat Metni"Mahkemesi :İş Mahkemesi
+Dava Türü : Alacak
+
+YARGITAY İLAMI
+
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davalı vekili tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+1-Dosyadaki yazılara, hükmün Dairemizce de benimsenmiş bulunan yasal ve hukuksal gerekçeleriyle dayandığı maddi delillere ve özellikle bu delillerin takdirinde bir isabetsizlik görülmemesine göre davalının aşağıdaki bendin kapsamı dışında kalan temyiz itirazlarının reddine,
+2-Davacı vekili, mevsimlik işçilik döneminde geçen çalışmalarının derece ve kademesinde dikkate alınmaması nedeniyle derece-kademe tespiti ile kıdem tazminatı farkı alacağının tahsilini talep etmiştir.
+Davalı davanın reddine karar verilmesini istemiştir.
+Mahkemece davanın kabulüne karar verilmiştir.
+Somut olayda, kıdem tazminatı farkı alacağına en yüksek banka mevduat faizi talep edildiği halde yasal faize hükmedilmesi hatalı olup bozma sebebi ise de, bu yanlışlığın giderilmesi yeniden yargılamayı gerektirmediğinden hüküm bozulmamalı düzeltilerek onanmalıdır.
+SONUÇ: Temyiz olunan kararın hüküm fıkrasının kıdem tazminatı farkına ilişkin bentindeki "yasal faiz" sözcüklerinin silinerek yerine "en yüksek mevduat faizi" sözcüklerinin yazılmasına, hükmün bu düzeltilmiş şekliyle ONANMASINA, temyiz harcının istek halinde davalıya iadesine, 23/12/2015 gününde oybirliğiyle karar verildi.
