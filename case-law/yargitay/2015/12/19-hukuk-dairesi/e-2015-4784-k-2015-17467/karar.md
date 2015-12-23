@@ -1,0 +1,9 @@
+19. Hukuk Dairesi 2015/4784 E. , 2015/17467 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki menfi tespit davasının bozma kararına uyularak yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın reddine yönelik olarak verilen hükmün süresi içinde davacı vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Dava ipotek tesisinde kullanılan vekaletnamedeki imzanın davacıya ait olmadığı iddiasıyla açılmış menfi tespit ve ipoteğin kaldırılması istemine ilişkindir. Önceki bozma kararımızda bahsedilen...18. Ağır Ceza Mahkemesi'nin 2010/59 esas sayılı dosyasında verilen beraat kararının Yargıtay 11. Ceza Dairesi'nin 20.01.2014 tarih 2013/20338 Esas – 2014/1000 Karar sayılı kararıyla dava zamanaşımı nedeniyle bozulmuş, kamu davasının 765 sayılı TCK'nın 102/3, 104/2 ve 5271 sayılı CMK' nın 223/8 maddeleri uyarınca düşürülmelerine karar verildiği anlaşılmıştır. Bu haliyle ceza davası sonucunda verilen kararın hukuk hakimini bağlayıcılığı kalmamıştır. Mahkemece davacının iddialarının araştırılması için usulüne uygun bilirkişi incelemesi yapılması gerekir.
+Öte yandan sahteliğe konu olan vekaletnamenin noter tarafından tanzim edilen resmi evrak mahiyetinde olduğu gözetilerek HMK'nın 208/4. maddesi gereğince, bu evraka yönelik iddianın ona resmiyet kazandıran kişiyi de taraf göstermek suretiyle açılacak ayrı bir davada karara bağlanacağı ve bu hususta gerekirse iddia sahibine dava açması için 2 haftalık kesin süre verileceği belirtilmekle anılan madde gereği yerine getirilmeden eksik incelemeyle yazılı şekilde karar verilmesi isabetsiz olup bozmayı gerektirmiştir.
+SONUÇ:Yukarıda açıklanan nedenlerle hükmün davacı yararına BOZULMASINA, peşin harcın istek halinde iadesine, 23.12.2015 gününde oybirliğiyle karar verildi.
