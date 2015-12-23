@@ -1,0 +1,10 @@
+12. Hukuk Dairesi 2015/22097 E. , 2015/32649 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki borçlular tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Alacaklı tarafından borçlular hakkında genel haciz yolu ile başlatılan (7) örnek ilamsız icra takibinde, borçluların icra müdürlüğüne itirazları üzerine takibin durduğu, alacaklının takibin devamı için genel mahkemeden aldığı itirazın iptali ilamını icra dosyasına ibraz ederek takibe devam ettiği, borçluların icra mahkemesine başvurarak, alacak miktarının icra müdürlüğü tarafından fazla tespit edildiğini, hesaplanan borç miktarının itirazın iptali ilamına uygun olmadığını beyan ettikleri, ancak mahkemece borçluların şikayetlerinin borca itiraz olarak değerlendirip reddedildiği görülmektedir.
+İİK'nun 16/2. maddesinde; bir hakkın yerine getirilmemesinden veya sebepsiz sürüncemede bırakılmasından dolayı her zaman şikayet olunabileceği hükmü yer almaktadır.
+Somut olayda, borçluların icra mahkemesine başvurusu; genel mahkemece verilen itirazın iptaline ilişkin kararın, icra müdürlüğünce yanlış uygulandığına ilişkin şikayete yöneliktir. Bir başka anlatımla borçluların başvurusu; borca itiraz niteliğinde olmayıp ilamın yanlış uygulandığına ilişkin İİK'nun 16/2. maddesi kapsamında süresiz şikayet niteliğindedir.
+O halde mahkemece, şikayetin esasının incelenerek oluşacak sonuca göre karar verilmesi gerekirken, başvurunun borca itiraz olarak nitelendirilip yazılı şekilde hüküm tesisi isabetsizdir.
+SONUÇ : Borçluların temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366. ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 23/12/2015 gününde oybirliğiyle karar verildi.
