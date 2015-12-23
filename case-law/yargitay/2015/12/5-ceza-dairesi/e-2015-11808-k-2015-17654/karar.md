@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2015/11808 E. , 2015/17654 K.
+
+"İçtihat Metni"Tebliğname No : 5 - 2015/378537
+
+Uyuşturucu veya uyarıcı madde imal ve ticareti suçundan sanık M.. D.. ve suç ortaklarının yapılan yargılanmaları sırasında; Konya 5. Ağır Ceza Mahkemesiyle Konya 3. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine, CMK'nın 225. maddesi hükmüne ve Konya 3. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Konya 5. Ağır Ceza Mahkemesinin 04/09/2015 gün ve 2015/297 E. 2015/269 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, 5271 sayılı CMK'nın 102. maddesinde öngörülen tutuklama sürelerindeki sınırların aşılmadığı, sürdürülen tutuklama tedbirinin orantılı olduğu, tutuklama koşullarında bir değişiklik bulunmadığı ve bu aşamada bir mağduriyet ile hak ihlalinin söz konusu olmadığı anlaşılmakla, sanık müdafiin tahliye istemlerinin REDDİNE, karardan bir suretin istemde bulunana tebliğine, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 23/12/2015 tarihinde oybirliğiyle karar verildi.
