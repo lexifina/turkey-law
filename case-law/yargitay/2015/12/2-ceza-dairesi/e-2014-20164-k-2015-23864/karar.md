@@ -1,0 +1,10 @@
+2. Ceza Dairesi 2014/20164 E. , 2015/23864 K.
+
+"İçtihat Metni"Tebliğname No : 2 - 2013/161540
+MAHKEMESİ : Çine Asliye Ceza Mahkemesi
+TARİHİ : 12/09/2012
+NUMARASI : 2008/705 (E) ve 2012/622 (K)
+SUÇ : Suç eşyasının satın alınması veya kabul edilmesi
+
+Dosya incelenerek gereği düşünüldü;
+Yapılan duruşmaya, toplanan delillere, gerekçeye, hakimin kanaat ve takdirine göre temyiz itirazları yerinde olmadığından reddiyle hükmün istem gibi ONANMASINA, 23/12/2015 gününde oybirliğiyle karar verildi.
