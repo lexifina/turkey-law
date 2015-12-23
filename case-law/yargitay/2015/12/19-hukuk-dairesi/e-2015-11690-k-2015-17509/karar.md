@@ -1,0 +1,10 @@
+19. Hukuk Dairesi 2015/11690 E. , 2015/17509 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki menfi tespit davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın reddine yönelik olarak verilen hükmün süresi içinde davacı vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Davacı vekili, müvekkilinin keşideci ve avalist olarak yer aldığı iki adet bono ve bir adet çeke dayalı olarak davalılardan ... tarafından üç ayrı icra takibi başlatılmış ise de, bu davalının tefecilik yaptığını, bedelsiz olan bu bonolar ve çekin de yer aldığı kambiyo senetlerinden de dolayı müvekkilinin şikayeti üzerine yargılandığını belirterek belirtilen icra takipleri ve kambiyo senetlerinden dolayı borçlu olmadığının tespitine karar verilmesini talep ve dava etmiştir.
+Davalılar vekili, davacı iddialarının doğru olmadığını, müvekkillerinden ...'in çek ve bonolarda yasal hamil bulunduğu gibi diğer müvekkilinin de üç ayrı icra dosyasına konu alacağı temlik aldığını bu durumda müvekkili ...'e husumet de düşmeyeceğini savunarak davanın reddini istemiştir.
+Mahkemece, davaya konu kambiyo senetleriyle ilgili davalı ...'in tefecilik suçundan sanık olarak yargılanarak hakkında mahkumiyet kararı verilmiş ise de,... Asliye Ceza Mahkemesi kararının Yargıtay 7. Ceza Dairesindeki temyiz incelemesi sonucunda zamanaşımı nedeniyle kararın bozularak sanık hakkındaki kamu davasının ortadan kaldırılmasına karar verildiğinin saptandığı, ayrıca benimsenen bilirkişi raporu doğrultusunda kambiyo senedi vasfındaki senetler nedeniyle davacı tarafın bedelsizlik iddiasını da kanıtlayamadığı gerekçeleriyle davanın reddine karar verilmiş, hüküm davacı vekili tarafından temyiz edilmiştir.
+Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davacı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenden alınmasına, 23.12.2015 gününde oybirliğiyle karar verildi.
