@@ -1,0 +1,7 @@
+19. Hukuk Dairesi 2015/12504 E. , 2015/17574 K.
+
+"İçtihat Metni"Davacı R.. A.. vek.Av.Ö. K. ile davalı ............. Tic.A.Ş.vek.Av.S. C. ve fer'i müdahil ........... Tic. A.Ş.vek.Av.E. C. K. ......Memuru D.. K.. aralarındaki menfi tespit davası hakkında Sakarya 2. Asliye Hukuk Mahkemesinden verilen 16/09/2014 gün ve 2013/812-2014/523 E.K.sayılı hükmün davacı vekilince duruşmalı olarak temyiz edilmesi üzerine ilgililere çağrı kağıdı gönderilmiştir. Belli günde taraflardan kimse gelmemiş olduğundan incelemenin evrak üzerinde yapılmasına karar verildikten ve temyiz dilekçesinin süresinde olduğu anlaşıldıktan sonra dosya incelendi, gereği konuşulup düşünüldü.
+
+- K A R A R -
+
+Her ne kadar dosya daha önce, dava konusu Sakarya ili, ........ ilçesi, ..........l Mahallesi, ...ada, 205 parsel 300/22950 arsa paylı . Blok .. Kat .gir. nolu taşınmazın varsa dava tarihinden sonraki tüm devirlerini gösterir güncel tapu kaydının ilgili tapu sicil müdürlüğünden istenerek dosyaya eklenmesi için geri çevrilmiş, geri çevirme karar gereği yerine getirilerek güncel tapu kaydı dosyaya konulmuş ise de, gelen tapu kaydından dava konusu taşınmazın cebri satış ile 14.05.2015 tarihinde dava dışı H. A. adına tescil edildiği anlaşıldığından, bu kez heyetçe incelenmesine gerek görülen, anılan taşınmazın cebri satış dosyasının getirtilerek eklenmesinden sonra yeniden gönderilmesi için dosyanın mahalline GERİ ÇEVRİLMESİNE, 24.12.2015 gününde oybirliğiyle karar verildi.
