@@ -1,0 +1,10 @@
+16. Ceza Dairesi 2015/2435 E. , 2015/5326 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Suç : Silahlı terör örgütüne üye olmamakla birlikte örgüt adına suç işleme
+Hüküm : TCK'nın 220/6 ve 314/3 . maddeleri yollamasıyla 314/2, 220, 3713 sayılı Kanunun 5. maddesi, TCK'nın 62, 53/1-3, 58/9, 63. maddeleri uyarınca mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+Sanıkların 10.12.2009 tarihinde örgüt adına işledikleri 2911 sayılı Kanunun 33/1. maddesine aykırılık suçlarından Suruç Asliye Ceza Mahkemesinin 2011/33 Esasına kayden yapılan yargılama sonucunda 18.04.2013 tarih ve 2013/551 karar sayı ile 6352 sayılı Kanunun geçici 1/b maddesi uyarınca kovuşturmanın ertelenmesine karar verildiği nazara alınarak 6459 sayılı Kanunun 8. maddesi ile 3713 sayılı Kanunun 7. maddesine eklenen 4. fıkra kapsamında sayılan suçlardan olmadığı belirlenerek yapılan incelemede;
+Sanıklar hakkında silahlı terör örgütüne üye olmamakla birlikte örgüt adına suç işleme suçunda; öncelikle temel ceza tayin edilip sonrasında TCK'nın 220/6. maddesinin ikinci cümlesindeki indirim uygulandıktan sonra devamında 3713 sayılı Kanunun 5. maddesi gereğince artırım yapılması gerekirken yazılı şekilde uygulama yapılması ve tayin olunan cezada TCK'nın 220/6. maddesi ile 1/3 oranında indirim yapılırken “5 yıl ” hapis cezası yerine hesap hatası sonucu “4 yıl 12 ay” hapis cezası olarak hatalı belirlenmesi; akabinde sonuç cezanın doğru olarak belirlenmesi nedeniyle bozmaya konu edilmemiştir.
+Yapılan yargılama sonunda toplanan deliller, karar yerinde incelenip sanıkların suçlarının sübutu kabul, olay niteliğine ve kovuşturma sonuçlarına uygun şekilde vasıfları tayin edilmiş, cezayı azaltıcı sebebin niteliği takdir kılınmış, savunmaları inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre verilen hükümlerde bir isabetsizlik görülmemiş olduğundan, sanık ... müdafii ve sanıklar ... ve ...'in yerinde görülmeyen temyiz itirazlarının reddiyle hükümlerin ONANMASINA, 24.12.2015 tarihinde oybirliğiyle karar verildi.
