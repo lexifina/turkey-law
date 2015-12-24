@@ -1,0 +1,11 @@
+10. Hukuk Dairesi 2015/20498 E. , 2015/23172 K.
+
+"İçtihat Metni"Sosyal Güvenlik Kurumu Başkanlığı adına Av.... ile davalılar 1-... ve 2-... İnş. AŞ. arasındaki dava hakkında ... 3. İş Mahkemesinden verilen 06/11/2013 günlü ve 2013/148 Esas, 2013/123 Karar sayılı hükmün, davacı Kurum vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Tebligat Kanununun Hükmi şahıslara ve ticarethanelere tebligat başlıklı 12. maddesinin son fıkrasına göre, “Bir ticarethanenin muamelelerinden doğan ihtilaflarda, ticari mümessiline yapılan tebliğ muteberdir.” hükmü yer almaktadır.
+Tebligat Kanununun Uygulanmasına Dair Yönetmelik'in 20. maddesinde de; "Tüzel kişilere tebliğ yetkili temsilcilerine, bunlar birden çok ise yalnız birine yapılır" hükmü bulunmaktadır.
+Yine yönetmeliğin 21.maddesinde;
+“(1) Tüzel kişiler adına tebligatı almaya yetkili kişiler, herhangi bir sebeple mutat iş saatlerinde işyerinde bulunmamaları veya o sırada evrakı bizzat alamayacak bir halde olmaları durumunda tebliğ, tüzel kişinin o yerdeki sürekli çalışan memur veya müstahdemlerinden birine yapılır.
+(2) Ancak, kendisine tebliğ yapılacak memur veya müstahdemin, tüzel kişinin o yerdeki teşkilatı veya personeli içinde görev itibariyle tebligatın muhatabı olan tüzel kişinin temsilcisinden sonra gelen bir kimse veya evrak müdürü gibi esasen bu tür işlerle görevlendirilmiş bir kişi olması gereklidir.
+(3) Bu kişilerin de bulunmaması halinde, bu husus tebliğ mazbatasında belirtilir ve tebliğ, o yerdeki diğer bir memur veya müstahdeme yapılır.” denilmektedir.
+Mevcut dosyada, davalı ... İnşaat AŞ. unvanlı işyerine yapılan gerekçeli kararın tebliğ mazbatasının incelenmesinde, tebligatın kurum çalışanı...'ya yapıldığının belirtildiği, ancak yönetmeliğin 21.maddesinde belirtilen prosedür işletilerek, bahse konu kişilerin bulunmaması halinde, bu husus tebliğ mazbatasında belirtilerek, çalışana tebligat yapılması gerekirken, bu hususa riayet edilmeden çalışana tebliğ edildiği, anlaşılmaktadır.
+Yazılı maddeler ve açıklamalar uyarınca gerekçeli kararın davalı şirkete yöntemince tebliği ile temyiz süresinin geçmesi beklenildikten sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, 24.12.2015 gününde oybirliğiyle karar verildi.
