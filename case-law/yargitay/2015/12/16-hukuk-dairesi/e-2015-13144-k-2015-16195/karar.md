@@ -1,0 +1,9 @@
+16. Hukuk Dairesi 2015/13144 E. , 2015/16195 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ : TAPU İPTALİ VE TESCİL
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sonucu ... Köyü çalışma alanında bulunan 101 ada 29, 51 ve 80 parsel sayılı 10.981.36, 21.059.30 ve 47.977,92 metrekare yüzölçümündeki taşınmazlar irsen intikal, taksim ve kazandırıcı zamanaşımı zilyetliği nedeniyle ... adına tespit ve tescil edilmiş, aynı köy çalışma alanında bulunan 105 ada 28, 121 ada 66 ve 122 ada 33 parsel sayılı 14.357.20, 12.912.19 ve 29.350,35 metrekare yüzölçümündeki taşınmazlar ise irsen intikal, taksim ve kazandırıcı zamanaşımı zilyetliği nedeniyle davalı ... adına tespit ve tescil edildikten sonra 25.02.2008 tarihinde satış nedeniyle davalı ... adına tescil edilmiştir. Davacılar ..., ... ve ..., çekişmeli taşınmazların müşterek muristen intikal ettiği ve mirasçılar arasında terekenin taksim edilmediği iddiasına dayanarak tapu iptal ve tescil istemiyle dava açmışlardır. Mahkemece yapılan yargılama sonunda davanın kabulü ile çekişmeli taşınmazların davacıların miras payları oranında tapu kaydının iptali ile miras payları oranında davacılar ..., ... ve ... adlarına tapuya tesciline karar verilmiş; hüküm, davalılar ... ile ... vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı bakiye nispi temyiz karar harcının temyiz edenlerden alınmasına, 24.12.2015
+gününde oybirliği ile karar verildi.
