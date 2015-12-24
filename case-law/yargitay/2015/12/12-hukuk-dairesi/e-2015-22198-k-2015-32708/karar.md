@@ -1,0 +1,9 @@
+12. Hukuk Dairesi 2015/22198 E. , 2015/32708 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki borçlu tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Alacaklı tarafından borçlu aleyhine icra takibine başlandığı, borçlu tarafından takibin kesinleşmesinden sonra tarafından borcun ödendiği belirtilerek takibin iptali talebiyle icra mahkemesine başvurulmuştur. Mahkemece alacaklı vekilinin "hesaplarımıza göre dosya alacağı kalmamıştır" şeklindeki beyanı nedeni ile davanın konusuz kaldığından talep hakkında hüküm kurulmasına yer olmadığına karar verilmiştir.
+6100 sayılı HMK'nun 308. maddesi gereğince, kabul, davacının talep sonucuna, davalının kısmen veya tamamen muvafakat etmesidir. Aynı maddenin ikinci fıkrası hükmüne göre, kabul, ancak, tarafların üzerinde serbestçe tasarruf edebilecekleri davalarda hüküm doğurur. Davayı kabul, kesin hüküm gibi hukuki sonuç doğurur (HMK'nun 311/1). Davalının davayı kabul etmesi ile dava konusu uyuşmazlık sona erer.
+O halde mahkemece, borçlunun başvurusu İİK'nun 71. maddesine dayalı, takibin kesinleşmesinden sonraki döneme ilişkin itfa itirazı olup isteminin esasının alacaklının kabul beyanı da dikkate alınarak incelenerek oluşacak sonuca göre karar verilmesi gerekirken, "dava konusuz kaldığından karar verilmesine yer olmadığına" şeklinde hüküm tesisi isabetsizdir.
+SONUÇ : Borçlunun temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 24/12/2015 gününde oybirliğiyle karar verildi.
