@@ -1,0 +1,15 @@
+5. Ceza Dairesi 2013/14563 E. , 2015/17788 K.
+
+"İçtihat Metni"Tebliğname No : 5 - 2013/6619
+MAHKEMESİ : Hatay 2. Ağır Ceza Mahkemesi
+TARİHİ : 09/11/2012
+NUMARASI : 2012/193 Esas, 2012/252 Karar
+SUÇ : Rüşvet verme
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Reyhanlı Hd.Tb.4.Bl. Komutanlığı emrinde görevli piyade er E..K..'ın, 2011 yılı Haziran ayı için de C.. Ş..'den Suriye sınırından Türkiye'ye geçirdiği canlı küçükbaş hayvanların geçişine göz yumması karşılığında sanıktan bir cep telefonu ve 200 TL aldığı şeklinde gerçekleştiği belirtilen eylem nedeniyle sanık hakkında rüşvet verme suçundan mahkumiyet hükmü kurulmuş ise de;
+5237 sayılı TCK'nın 6352 sayılı Yasa değişikliği öncesinde rüşveti tanımlayan 252/3. maddesinde "rüşvet, bir kamu görevlisinin, görevinin gereklerine aykırı olarak bir işi yapması veya yapmaması için kişiyle vardığı anlaşma çerçevesinde bir yarar sağlamasıdır" denilerek sadece nitelikli rüşvete yer verildiği, kamu görevlisinin yapması gereken işi yapması ya da yapmaması gereken işi yapmaması için yarar sağlamasının veya kişilerin bu şekildeki iş için kamu görevlisine çıkar temin etmelerinin rüşvet tanımından çıkarıldığı, bu durumda diğer koşulların varlığı halinde görevi kötüye kullanma suçunun oluşacağı anlaşılmakla,
+Rüşvet suçlarına konu paraların suç tarihinde yürürlükte bulunan TCK'nın 252/3. maddesi anlamında kamu görevlisi kişiye görevinin gereklerine aykırı olan bir işi yapması için verilip verilmediği hususunun hiçbir duraksamaya yer vermeyecek şekilde belirlenmesi ve buna bağlı olarak suç niteliğinin tayini bakımından, sanık hakkında suç tarihi olan 2011 yılı Haziran ayı itibarıyla 5607 sayılı Kaçakçılık Yasasına muhalefet suçuna ilişkin olarak açılmış bir soruşturma ve/veya dava olup olmadığının tespitiyle varsa bu evrak ile E.. K.. hakkında rüşvet alma suçundan dolayı Askeri Mahkemede görülen kamu davası olup olmadığının araştırılmasından, dava açılmışsa dava evrakı ile karar verildiği takdirde hükmün onaylı örneklerinin bu dosya içine alınmasından sonra, bütün deliller birlikte değerlendirilmek suretiyle görevinin gereklerine aykırı hareket etmesi için kime, nasıl, ne şekilde, hangi iş ve işlemi nedeniyle ne kadar para verildiği karar yerinde denetime imkan verecek biçimde gerekçeleriyle gösterilerek sanığın hukuki durumunun tayin ve takdiri gerektiği gözetilmeden eksik soruşturma ve yetersiz gerekçelerle yazılı şekilde mahkumiyet hükmü kurulması,
+Kabule göre de;
+Anayasa Mahkemesinin 08/10/2015 tarih ve E. 2014/140; K. 2015/85 sayılı Kararının 24/11/2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe girmiş olması nedeniyle TCK'nın 53. Maddesiyle ilgili olarak yeniden değerlendirme yapılmasında zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık müdafiin temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün 5320 sayılı Kanunun 8/1. maddesi de gözetilerek CMUK'nın 321 ve 326/son maddeleri uyarınca BOZULMASINA, 24/12/2015 tarihinde oybirliğiyle karar verildi.
