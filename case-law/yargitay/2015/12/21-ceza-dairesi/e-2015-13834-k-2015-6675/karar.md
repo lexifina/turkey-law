@@ -1,0 +1,12 @@
+21. Ceza Dairesi 2015/13834 E. , 2015/6675 K.
+
+"İçtihat Metni"Tebliğname No : 11 - 2015/344595
+MAHKEMESİ : İstanbul 27. Asliye Ceza Mahkemesi
+TARİHİ : 14/07/2015
+NUMARASI : 2015/291 (E) ve 2015/262 (K)
+SUÇ : Resmi belgede sahtecilik
+
+1-Yargıtay Ceza Genel Kurulu'nun 22.04.2014 gün, 2013/11-397 Esas, 2014/202 Karar sayılı kararında da belirtildiği üzere, 765 sayılı TCK ile 5237 sayılı TCK'nun “Kamu güvenine karşı suçlar” bölümünde düzenlenen ve belgenin gerçeğe aykırı olarak düzenlenmesi ile kamu güveninin sarsıldığı kabul edilerek suç sayılıp yaptırıma bağlanan “resmi belgede sahtecilik” suçlarının hukuki konusunun kamu güveni olduğu, suçun işlenmesi ile kamu güveninin sarsılması dışında, bir veya birden fazla kişinin de haksızlığa uğrayıp, suçtan zarar görmesi halinde dahi, suçun mağdurunun toplumu oluşturan bireylerin tamamının, diğer bir ifadeyle kamunun olduğuna dair kabulünün etkilenmeyeceği, eylemin belirli bir kişinin zararına olarak işlenmesi halinde bu kişinin mağdur değil, suçtan zarar gören olacağının kabulü gerekeceği cihetle; Dairemizin 07.05.2015 gün 2015/10667-927 E.-K. sayılı bozma ilamı doğrultusunda, sanık hakkında aynı hesaptan keşide edilen çekler nedeniyle farklı mahkemelerde devam eden aynı çek hesabı ile ilgili dava dosyalarının araştırılarak varsa getirtilip incelenmesi, bu davayı ilgilendiren delillerin dosya arasına alınması ve toplanan deliller birlikte değerlendirilerek sonucuna göre eylemin yenilenen suç işleme kararı ile mi, yoksa aynı suç işleme kararı kapsamında mı işlendiğinin araştırılarak sanığın hukuki durumunun belirlenmesi gerektiği gözetilmeden anılan bozma ilamına uyulduğu halde ilamın 1. numaralı bendinin gereği yerine getirilmeden eksik inceleme ile yazılı şekilde hüküm kurulması,
+2-Suça konu çek aslının delil olarak dosya arasında saklanmasına karar verilmesi gerektiği gözetilmeden katılan vekiline iadesine karar verilmesi, yasaya aykırı,
+3-T.C. Anayasa Mahkemesi'nin, TCK’nın 53. maddesine ilişkin olan, 2014/140 Esas ve 2015/85 Karar sayılı iptal kararının 24.11.2015 gün ve 29542 sayılı Resmi Gazetede yayımlanmış olmasından kaynaklanan zorunluluk,
+Bozmayı gerektirmiş, sanık ve müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 24.12.2015 gününde oybirliğiyle karar verildi.
