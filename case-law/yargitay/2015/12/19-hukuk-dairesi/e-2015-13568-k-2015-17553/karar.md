@@ -1,0 +1,8 @@
+19. Hukuk Dairesi 2015/13568 E. , 2015/17553 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki birleşen tazminat menfi tespit davalarının bozma ilamına uyularak yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davaların reddine yönelik olarak verilen hükmün süresi içinde davacı ve birleşen dosya davacısı vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Mahkemece, davanın reddine yönelik olarak verilen hükmün davacı vekilince temyiz edilmesi üzerine Dairemizin 15.05.2014 tarih, 2014/3763 E. - 2014/9260 K. Sayılı ilamıyla "Birleşen davalar bağımsızlıklarını korurlar. Bu ilke gözetilerek mahkemece asıl ve birleşen dava yönünden ayrı ayrı hüküm kurulması gerekirken bu husus gözetilmeden duraksamaya yol açacak şekilde karar verilmesi doğru görülmemiştir."gerekçesiyle bozulmuştur. Mahkemece bozmaya uyularak yapılan yargılama sonucunda davacı hayvanlarında meydana gelen hastalık nedeniyle oluşan zararın davalıdan alınan yemden kaynaklı olduğu ıspatlanamadığından asıl dava yönünden maddi tazminat isteğinin, birleşen dava yönünden ise menfi tespit isteğinin reddine, yine birleşen dosyada davalının tazminat isteğinin ise koşulları oluşmadığından reddine karar verilmiş, hüküm asıl ve birleşen dosya davacısı vekilince temyiz edilmiştir.
+Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davacı birleşen dosya davacısı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, 24.12.2015 gününde oybirliğiyle karar verildi.
