@@ -1,0 +1,16 @@
+10. Hukuk Dairesi 2014/17476 E. , 2015/23120 K.
+
+"İçtihat Metni"Mahkemesi :İş Mahkemesi
+
+Dava, hizmet tespiti istemine ilişkindir.
+Mahkeme, ilâmında belirtildiği şekilde isteğin reddine karar vermiştir.
+Hükmün, davacı avukatı tarafından temyiz edilmesi üzerine temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kâğıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+Davacı, davalı işveren Şirkete ait Dayanıklı Tüketim Malları Satışı İşyerinde 03.01.2000-24.08.2004 tarihleri arası dönemde spot beyaz eşya satış sorumlusu olarak kesintisiz ve sürekli asgari ücretin üzerinde bir ücretle çalıştığının tespitini istemiştir.
+Mahkemece, ispatlanamayan davanın reddine karar verilmiştir.
+Mahkemenin hükmü eksik inceleme ve araştırmaya dayalıdır.
+5510 sayılı Yasa'nın geçici 7. maddesinde yer alan “Bu Kanunun yürürlük tarihine kadar 17/07/1964 tarihli ve 506 sayılı, 02/09/1971 tarihli ve 1479 sayılı, 17/10/1983 tarihli ve 2925 sayılı, bu Kanunla mülga 17/10/1983 tarihli ve 2926 sayılı, 08/06/1949 tarihli ve 5434 sayılı Kanunlar ile 17/07/1964 tarihli ve 506 sayılı Kanunun geçici 20 nci maddesine göre sandıklara tabi sigortalılık başlangıçları ile hizmet süreleri, fiilî hizmet süresi zammı, itibarî hizmet süreleri, borçlandırılan ve ihya edilen süreler ve sigortalılık süreleri tabi oldukları kanun hükümlerine göre değerlendirilir.” hükmü uyarınca, davanın yasal dayanağı 506 sayılı Yasa'nın 79/10. maddesidir.
+Bu tür sigortalı hizmetlerin saptanmasına ilişkin davalar kamu düzeniyle ilgili olduğundan özel bir duyarlılıkla ve özenle yürütülmelidir. Bu nedenle,sigortalının kayıtlarda görünmeyen çalışmalarının hangi nedenlerle kayıtlara geçmediği ya da bildirim dışı kaldığı hususu yeterince araştırılmalı; bu çalışmalara ilişkin kurum tespitleri (müfettiş ve yoklama memuru raporları, mahalli denetim
+tutanakları v.s)sorularak celbedilmeli; varsa işçilik alacaklarına ilişkin dava dosyası celbedilmeli ve işçilik hakları davasında dinlenilen tanık anlatımları ile işbu davada bilgi ve görgülerine başvurulan tanık beyanları karşılaştırılarak varsa çelişkiler giderilmeli; çalışmanın geçtiği işyerinin "... mahallesi ... ... 3/A ..." adresinde, davacı sigortalılın da ikamet ettiği apartman niteliğindeki bina girişinde bulunması karşısında, sözkonusu apartmanda çalışmaya ilişkin bilgi ve görgüsü olabilecek kişi veya kişiler usulünce belirlenerek konuya ilişkin bilgilerine başvurulmalı; davacıyla ilgili tüm işyeri kayıtları davalı işverenden istenilmeli; aynı çevrede iş yapan başka işverenler veya bu işverenlerin çalıştırdığı kişiler,komşu işyeri tanıkları re’sen saptanarak bilgi ve görgülerine başvurulmalı;çalışmanın varlığı ve niteliği yöntemince araştırılmalı ve toplanan tüm kanıtlar yeniden değerlendirildikten sonra elde edilecek sonuca göre bir karar verilmelidir.
+Açıklanan maddi ve hukuki esaslar gözetilmeksizin eksik inceleme ve araştırma ile yazılı şekilde karar verilmesi usul ve yasaya aykırı olup bozma nedenidir.
+O hâlde, davacı vekilinin bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ: Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA, temyiz harcının istem hâlinde davacıya iadesine, 24.12.2015 gününde oybirliğiyle karar verildi.
