@@ -1,0 +1,5 @@
+19. Hukuk Dairesi 2015/13042 E. , 2015/17582 K.
+
+"İçtihat Metni"Davacı ........... A.Ş vek. Av. B.. D.. ile davalılar 1- A.. U.. 2- E.. K.. 3- E.. N.. 4- F.. R.. 5- D.. O.. 6- V.. R.. 7- .............. Tic. A.Ş 8-..................Tic. Ltd. Şti 9- .......... Tic. A.Ş vekilleri Av. B.. G.. arasında görülen dava hakkında İstanbul 11. Asliye Ticaret Mahkemesinden verilen 24/12/2013 gün ve 2012/115-2013/355 E.K. Sayılı hükmün onanmasına ilişkin Dairemizin 25/06/2015 gün ve 2015/6028-2015/9501 E.K. sayılı ilamına karşı davacılar vekili tarafından süresi içinde karar düzeltme yoluna başvurulmuş olmakla dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Yargıtay ilamında belirtilen gerektirici sebeplere göre, Hukuk Usulü Muhakemeleri Kanununun 440.maddesinde sayılan hallerden hiçbirisine uymayan davacılar vekilinin karar düzeltme isteminin REDDİNE, takdiren 248.00 TL. para cezasının karar düzeltme isteyenden alınarak hazineye gelir kaydedilmesine, 24.12.2015 gününde oybirliğiyle karar verildi.
