@@ -1,0 +1,7 @@
+12. Hukuk Dairesi 2015/30080 E. , 2015/32725 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının temyiz dilekçesinin reddini mutazammın 17/09/2015 tarih, 2015/25305-21878 sayılı daire ilamının müddeti içinde tashihen tetkiki davalı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+Haczedilmezlik şikayetine konu taşınmazın değerinin İİK 363. maddesinde öngörülen kesinlik sınırının üzerinde kaldığı anlaşıldığından alacaklının karar düzeltme isteminin kabulü ile Dairemizin 17/09/2015 tarih ve 2015/25305 E., 2015/21878 K. sayılı temyiz dilekçesinin reddi kararının kaldırılmasına oybirliğiyle karar verildikten sonra, alacaklının ... İcra Hukuk Mahkemesi'nin 12/16/2015 tarih ve 2014/686 E.- 2015/327 K. sayılı kararına yönelik temyiz itirazlarının incelemesine geçildi:
+Tarafların karşılıklı iddia ve savunmalarına, dayandıkları belgelere, temyiz olunan kararda yazılı gerekçelere göre yerinde bulunmayan temyiz itirazlarının reddiyle usul ve kanuna uygun mahkeme kararının İİK.nun 366. ve HUMK.nun 438. maddeleri uyarınca (ONANMASINA), alınması gereken 29,20 TL temyiz harcından, evvelce alınan harç varsa mahsubu ile eksik harcın temyiz edenden tahsiline, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 24.12.2015 gününde oybirliğiyle karar verildi.
