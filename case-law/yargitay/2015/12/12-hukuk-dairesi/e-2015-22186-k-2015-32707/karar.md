@@ -1,0 +1,10 @@
+12. Hukuk Dairesi 2015/22186 E. , 2015/32707 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki alacaklı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ...tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+Alacaklı tarafından başlatılan bonoya dayalı kambiyo senetlerine mahsus haciz yoluyla takibe karşı borçlu vekilinin, dayanak senedin tanzim tarihinde tahrifat yapıldığından bahisle kambiyo vasfında bulunmadığını belirterek takibin iptali istemi ile icra mahkemesine başvurduğu anlaşılmaktadır
+TTK.nun 778.maddesinin göndermesi ile uygulanması gereken aynı kanunun 703.maddesi hükmüne göre, "poliçe görüldüğünde, görüldüğünden muayyen bir müddet sonra veya keşide gününden muayyen bir müddet sonra ya da muayyen bir günde ödenmek üzere keşide olunabilir. Vadesi başka şekilde yazılan veya birbirini takip eden vadeleri gösteren poliçeler batıldır…" Ayrıca vade tarihinin tanzim tarihinden önceki bir tarih olması halinde de senet bono niteliğini taşımaz.
+Somut olayda, mahkemece hükme esas alınan bilirkişi raporunun incelenmesinde, dayanak senetteki tanzim tarihinin 06/09/2013 iken ay hanesinin birler basamağındaki evvelce mevcut “9” rakamının üzerine “5” yazılarak 06/05/2013 tarihi olarak değiştirildiği tespit edilmiş olup, vade tarihinin ise 06/09/2013 olduğu, senedin tahrifat yapılmadan önceki tanzim tarihi ile vade tarihinin aynı olduğu ve bono olma vasfını da etkiler nitelikte bulunmadığı anlaşılmaktadır.
+O halde, mahkemece istemin reddine karar verilmesi gerekirken, yazılı gerekçe ile istemin kabulüne ve takibin iptaline karar verilmesi isabetsizdir.
+SONUÇ : Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 24.12.2015 gününde oybirliğiyle karar verildi.
