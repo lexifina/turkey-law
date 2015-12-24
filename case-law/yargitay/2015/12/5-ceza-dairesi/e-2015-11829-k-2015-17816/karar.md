@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2015/11829 E. , 2015/17816 K.
+
+"İçtihat Metni"Tebliğname No : 5 - 2015/335414
+
+Silahlı terör örgütüne üye olma suçundan sanık H.. İ..'in yapılan yargılanması sırasında; Erzurum 2. Ağır Ceza Mahkemesiyle Hınıs Ağır Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamelerde olayın anlatılış biçimine göre, her iki mahkemenin dava dosyaları arasında olayları, suç tarihleri ve suçları yönünden şahsi, hukuki ve fiili irtibat bulunduğu anlaşılmakla, davaların birlikte yürütülmesinde yarar görüldüğünden, Erzurum 2. Ağır Ceza Mahkemesinin 2015/110 Esas sayılı dava dosyası ile Hınıs Ağır Ceza Mahkemesinin 2014/102 Esas sayılı dava dosyalarının BİRLEŞTİRİLMESİNE, davanın Hınıs Ağır Ceza Mahkemesi dosyası üzerinden yürütülmesine, sanık H.. İ.. hakkında hükmedilen adli kontrol kararının kaldırılması isteminin mahallinde değerlendirilmesine, karardan bir suretin istemde bulunana tebliğine, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 24/12/2015 tarihinde oybirliğiyle karar verildi.
