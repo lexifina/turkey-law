@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2015/17006 E. , 2015/23159 K.
+
+"İçtihat Metni"
+S..... adına Av. H.....ile M.....adına Av. L.... K.... arasındaki dava hakkında Samsun 1. İş Mahkemesinden verilen 25/05/2015 günlü ve 2015/441 Esas, 2015/563 Karar sayılı hükmün, davalı vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Samsun 2.İş Mahkemesinin 2011/423 Esas, 2014/872 Karar sayılı tazminat dosyasının ilgili mahkemesinden istenilerek ve davalı vekilinin temyiz dilekçesine ekli ödemeye ilişkin banka dekont fotokopileri nazara alındığında, kurumdan davaya konu uyuşmazlığa ilişkin olarak davalı tarafından herhangi bir ödeme yapılıp yapılmadığı hususu sorularak, ödeme yapıldığının belirtilmesi halinde buna ilişkin bilgi ve belgeler kurumdan usulünce celbedilip dosyaya eklendikten sonra, dosyanın incelenmek üzere gönderilmesi için mahalline GERİ ÇEVRİLMESİNE, temyiz itirazlarının bu noksanlıklar giderilip dosya geldikten sonra incelenmesine, 24.12.2015 gününde oybirliğiyle karar verildi.
