@@ -1,0 +1,12 @@
+14. Hukuk Dairesi 2015/4858 E. , 2015/12042 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+Davacı vekili tarafından, 07.03.2013 gününde verilen dilekçe ile mirasçılık belgesi verilmesi istenmesi üzerine yapılan duruşma sonunda; davanın reddine dair verilen 08.05.2013 günlü hükmün Yargıtayca incelenmesi davacı vekili tarafından istenilmekle süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+_ K A R A R _
+Davacı .. vekili, yetki belgesi ile muris ..'ın mirasçılarını gösterir mirasçılık belgesinin düzenlenmesini talep ve dava etmiştir.
+Mahkemece, murisin ölüm kaydında "ölü" yazan muris ve mirasçıların ölüm tarihlerinin nüfusa işletilip nüfus kayıtlarının davacı tarafından mahkemeye sunulması için verilen kesin süreye riayet edilmediği gerekçesiyle davanın reddine karar verilmiştir.
+Hükmü, davacı vekili temyiz etmiştir
+TMK'nın 30. maddesinde doğum ve ölümün nüfus sicilindeki kayıtlarla ispat olunabileceği, nüfus kütüklerinde kayıt bulunmaması veya bulunan kaydın doğru olmadığının anlaşılması halinde, gerçek durumun her türlü delille kanıtlanabileceği belirtilmiştir. Hukukumuzda çekişmeli yargıya tabi davalarda taraflarca hazırlama ilkesi geçerli olup, hakim tarafların talepleri ile bağlıdır. Hakim, talepte bulunan tarafların iddia ettiği olaylar ve ileri sürdüğü deliller ile yetinerek karar vermek zorundadır. Çekişmesiz yargıya tabi davalarda ise re'sen araştırma prensibi egemendir. Hasımsız açılan ve çekişmesiz yargıya tabi olan davalarda verilen kararlar kesin hüküm teşkil etmediği gibi bu kararlar açılacak bir iptal davası sonucunda değiştirilebilir veya ortadan kaldırılabilir.
+Nüfus kayıtlarında "ölü" olduğu belirtilen kişilerin ölüm tarihlerinin nüfus kayıtlarına göre işletilmesi veya ölüm tarihinin tespiti için açılan davalar uzun bir zaman alabileceğinden davacıya ölüm tarihlerinin işletilmesi için kesin süre verilerek davanın reddine karar verilmesi doğru değildir. Bu durumda mahkemece davacıya nüfus kayıtlarında "ölü" olduğu belirtilen muris ve mirasçıların ölüm tarihinin işlenmesi için nüfus müdürlüğüne başvurması veya ölüm tarihinin tespiti için dava açmak üzere yetki ve makul bir süre verilmesi gerekirken yerinde olmayan yazılı gerekçelerle davanın reddi doğru görülmemiştir.
+
+SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA, peşin harcın istek halinde yatıran iadesine, 24.12.2015 gününde oybirliği ile karar verildi.
