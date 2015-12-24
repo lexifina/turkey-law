@@ -1,0 +1,13 @@
+22. Hukuk Dairesi 2015/32831 E. , 2015/35709 K.
+
+"İçtihat Metni"Y A R G I T A Y İ L A M I
+
+MAHKEMESİ : İş Mahkemesi
+
+DAVA: Davacı, toplu iş sözleşmesinden kaynaklanan ücret zammı farkı alacağı, birleştirilmiş sosyal yardım ile ücret farkı alacaklarının ödetilmesine karar verilmesini istemiştir.
+Mahkeme, isteği kısmen hüküm altına almıştır.
+Hüküm süresi içinde davalı avukatı tarafından temyiz edilmiş olmakla, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten sonra dosya incelendi, gereği konuşulup düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+Dosyadaki yazılara, kararın dayandığı delillerle kanuni gerektirici sebeplere ve özellikle delillerin takdirinde bir isabetsizlik görülmemesine göre, yerinde bulunmayan bütün temyiz itirazlarının reddi ile usul ve kanuna uygun olan hükmün ONANMASINA, 24.12.2015 gününde oybirliği ile karar verildi.
