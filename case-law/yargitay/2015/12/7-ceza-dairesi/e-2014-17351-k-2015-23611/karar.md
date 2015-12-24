@@ -1,0 +1,11 @@
+7. Ceza Dairesi 2014/17351 E. , 2015/23611 K.
+
+"İçtihat Metni"Tebliğname No : 11 - 2013/65281
+MAHKEMESİ : İstanbul Anadolu 3. Ağır Ceza Mahkemesi
+TARİHİ : 08/11/2012
+NUMARASI : 2012/190 (E) ve 2012/386 (K)
+SUÇ : Resmi belgede sahtecilik, kaçakçılık kanununa muhalefet
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Sanık M.. E..' nin sahibi olduğu Evli Ticaret ve Pazarlama firmasının 23.05.2008 tarih IM073528 sayılı, 02.07.2008 tarih IM094700 sayılı ve 24.04.2009 tarih IM043623 sayılı serbest dolaşıma giriş beyannameleri ile Turbo İnternational Doo firmasından ceviziçi ithal ettiği, Türkiye ile Bosna Hersek arasında imzalanan Serbest Ticaret Anlaşması gereğince Bosna Hersek Makamları'nca düzenlenen EUR.1 belgeleri gereği vergi indiriminden yararlandığı ancak ithal edilen ceviziçlerinin Bosna Hersek menşeli olmadığının anlaşılması karşısında, resmi makamlar aracılığıyla Bosna Hersek'te bulunan Turbo İnternational Doo isimli firma yetkililerinin araştırılarak böyle bir satışı gerçekleştirip gerçekleştirmediklerine ilişkin beyanlarının alınması ile firmanın resmi belge ve defterleri incelenerek ihracata ekli faturaların defterlere işlenip işlenmediğinin tespit edilmesi, dosyaya celbedilen A0534148 numaralı Eur.1 dolaşım belgesinin bağlı olduğu beyanname ekinde XH59978632 numaralı tır karnesi bulunduğu halde A0500458 ve A0504416 numaralı Eur.1 dolaşım belgelerinin bağlı olduğu beyannamelerin eklerinde tır karnelerinin yer almadığı hususu da gözetilerek anılan tır karneleri de ilgili gümrük idaresinden getirtildikten sonra tır karnelerinde hareket yeri olarak belirtilen ülkenin resmi makamlarından ve XH59978632 numaralı tır karnesinde eşyanın hareket yeri olarak belirtilen Sırbistan resmi makamlarından anılan firmanın çıkış kayıtlarının istenilerek sonucuna göre sanıkların hukuki durumlarının ayrı ayrı tayin ve takdiri gerekirken eksik araştırmaya dayalı yazılı şekilde beraat kararı verilmesi,
+Yasaya aykırı, katılan gümrük idaresi vekilinin temyiz itirazları bu nedenle yerinde görüldüğünden hükmün 5320 sayılı Yasanın 8/1.maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321.maddesi uyarınca BOZULMASINA, 24.12.2015 günü oybirliğiyle karar verildi.
