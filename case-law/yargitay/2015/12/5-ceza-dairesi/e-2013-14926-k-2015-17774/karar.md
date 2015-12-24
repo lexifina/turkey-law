@@ -1,0 +1,13 @@
+5. Ceza Dairesi 2013/14926 E. , 2015/17774 K.
+
+"İçtihat Metni"Tebliğname No : 4 - 2012/40129
+MAHKEMESİ : Elazığ 2. Ağır Ceza Mahkemesi
+TARİHİ : 16/11/2011
+NUMARASI : 2011/214 Esas, 2011/301 Karar
+SUÇ : İhaleye fesat karıştırma
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya içeriğine göre sanıklar haklarında yerinde görülmeyen sair temyiz itirazlarının reddine,
+Ancak;
+Avukatlık Asgari Ücret Tarifesinin 13/5. maddesinde yer alan “Beraat eden ve kendisini vekil ile temsil ettiren sanıklar yararına Hazine aleyhine maktu avukatlık ücretine hükmedilir.” biçimindeki düzenleme ile Dairemizce de benimsenen Yargıtay Ceza Genel Kurulu'nun 16/10/1978-2/324-350 sayılı Kararında belirtilen “Avukatlık Asgari Ücret Tarifesi, vekalet ücretinin tayininde esas ilke olarak sanıkların adedi ya da sanığın birden çok suç işlemiş olmasını değil, usulünce açılan ve avukat tarafından takip edilen davaların adedini esas almış ve taraflara yükletilecek avukatlık parasının her dava için ayrı ayrı tayinini öngörmüş olması karşısında; ayrı ayrı dava açılmadıkça ücreti vekaletin de ayrı ayrı tayin ve takdiri mümkün bulunmadığı,” hususu nazara alınarak kendilerini aynı vekille temsil ettiren ve beraatlerine karar verilen sanıklar V.. E.., N.. D.., S.. T.. ve Ş.. B.. yararına tek, yine A.. E.. ve H.. E.. yararına da tek vekalet ücretine hükmedilmesi gerektiği gözetilmeden yazılı şekilde sanık sayısınca hükmedilmesi,
+Kanuna aykırı ve katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükümlerin bu nedenle 5320 sayılı Kanunun 8/1. maddesi de gözetilerek CMUK'nın 321. maddesi uyarınca BOZULMASINA, ancak bu hususun yeniden duruşma yapılmaksızın aynı Kanunun 322. maddesine göre düzeltilmesi mümkün bulunduğundan, hüküm fıkrasından “Kendilerini vekille temsil eden sanıklara 2.200 TL vekalet ücretinin hazineden alınarak sanıklara ayrı ayrı verilmesine.” cümlesinin çıkartılarak yerine “Hüküm tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi gereğince belirlenen 2.200 TL vekalet ücretinin Hazineden alınarak kendilerini aynı vekille temsil ettiren sanıklar V.. E.., N.. D.., S.. T.. ve Ş.. B..'e, bir başka vekille temsil ettiren sanıklar A.. E.. ve H.. E..'e, ayrı vekille temsil ettiren Z.. G..'e, keza S.. A..'a verilmesine,” cümlesinin eklenmesi suretiyle sair yönleri usul ve yasaya uygun olan hükümlerin DÜZELTİLEREK ONANMASINA, 24/12/2015 tarihinde oybirliğiyle karar verildi.
