@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2015/11810 E. , 2015/17814 K.
+
+"İçtihat Metni"Tebliğname No : 5 - 2015/349999
+
+İcbar suretiyle irtikap suçundan sanıklar A..Y.. ve Ö.. Y..'ın yapılan yargılanmaları sırasında; İstanbul 20. Ağır Ceza Mahkemesiyle İstanbul 5. Ağır Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine sanıkların üzerine atılan suçun niteliğine, iddianamelerde olayın anlatılış biçimine, dava dosyalarının geldikleri aşamaya ve dosyanın onaylı örneği getirtilip ayrı ayrı yargılama yaparak hüküm verme olanağının bulunmasına göre her iki mahkemenin dava dosyaları arasında sanıkları yönünden şahsi irtibat bulunmakla birlikte, davaların birlikte yürütülmesinde zorunluluk görülmediğinden, İstanbul 20. Ağır Ceza Mahkemesinin 2013/458 Esas sayılı dava dosyası ile İstanbul 5. Ağır Ceza Mahkemesinin 2015/70 Esas sayılı dava dosyalarının BİRLEŞTİRİLMESİNE YER OLMADIĞINA, davaların ayrı ayrı yürütülmesine, İstanbul 20. Ağır Ceza Mahkemesinin 10/09/2015 gün, 2013/458 Esas, 2015/242 Karar sayılı BİRLEŞTİRME KARARININ KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 24/12/2015 tarihinde oybirliğiyle karar verildi.
