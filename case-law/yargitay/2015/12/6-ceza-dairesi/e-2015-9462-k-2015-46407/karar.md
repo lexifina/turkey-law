@@ -1,0 +1,11 @@
+6. Ceza Dairesi 2015/9462 E. , 2015/46407 K.
+
+"İçtihat Metni"Tebliğname No : 6 - 2015/107028
+MAHKEMESİ : Tarsus 2. Ağır Ceza Mahkemesi
+TARİHİ : 28/01/2015
+NUMARASI : 2014/207 (E) ve 2015/22 (K)
+SUÇ : Yağma
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya görüşüldü:
+
+Hükümdeki nitelendirmeye ve uygulama maddelerine, temyizin kapsamına, tebliğname tarihine ve Yargıtay Kanununun 14. maddesi ile Yargıtay Birinci Başkanlık Kurulu'nun 19/01/2015 tarih ve 2015/8 sayılı iş bölümüne ilişkin kararına göre; işin incelenmesi Yüksek 8. Ceza Dairesinin görevine girdiğinden, Dairemizin GÖREVSİZLİĞİNE, dosyanın incelenmek üzere adı geçen Daireye GÖNDERİLMESİNE, 24/12/2015 tarihinde oybirliğiyle karar verildi.
