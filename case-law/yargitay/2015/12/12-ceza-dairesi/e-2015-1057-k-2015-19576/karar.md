@@ -1,0 +1,8 @@
+12. Ceza Dairesi 2015/1057 E. , 2015/19576 K.
+
+"İçtihat Metni"Mahkemesi : Asliye Ceza Mahkemesi
+Suç : Taksirle öldürme
+
+Taksirle öldürme suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü:
+29.10.2011 günü saat 08:00 sıralarında, sanık sürücü ...'un yönetimindeki kamyonet ile yerleşim yeri içinde, 7 metre genişliğinde, bölünmüş, düz, kuru, asfalt kaplama yolda sol şeridi takiben seyrettiği sırada, ... sokak kesişimine geldiğinde, gidiş istikametine göre yolun sağında.. durağında yolcu indiren halk otobüsünden inen ve bu otobüsün önünden karşıdan karşıya geçmek için kaplamaya giren yaya ...'e orta refüje yakın yerde bankete 40 cm kala aracının ön kısmı ile çarpması sonucu yayanın vefatı ile sonuçlanan olayda, fren mesafesi dikkate alındığında sanığın hızlı şekilde aracını sevk ve idare ettiği, kavşağa yaklaşırken hızını azaltmadığı, duran otobüsten inerek karşıdan karşıya geçmek isteyen yayaların olabileceğini düşünmeden yayaya orta refüje yakın yerde çarptığı, yayanın da otobüsün önünden dalgın vaziyette arkası yola gelecek şekilde karşıdan karşıya geçtiği sırada meydana gelen kazada, sanık ve ölenin eşit kusurlu olduğu gözetilip alt sınır aşılmak suretiyle hak ve nasafete uygun bir ceza tayini yerine, asgari hadden ceza tayin edilmesi, aleyhe temyiz bulunmadığından bozma sebebi yapılmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafinin bir nedene dayanmayan temyiz itirazlarının reddiyle, hükmün isteme uygun olarak ONANMASINA, 24/12/2015 tarihinde oybirliğiyle karar verildi.
