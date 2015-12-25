@@ -1,0 +1,8 @@
+12. Ceza Dairesi 2015/14027 E. , 2015/19598 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle Öldürme
+
+Taksirle öldürme suçundan sanıkların mahkumiyetine ilişkin hükümler, sanıklar... ve ... müdafi, sanık ... ile katılan vekili tarafından temyiz edilmekle, dosya incelendi gereği düşünüldü;
+Dairemizin 04.07.2014 tarih 2013/6788 - 2014/16595 sayılı ilamı ile, sanık...'in taksirle öldürme suçundan beraati gerekirken mahkumiyetine karar verilmesi, yine sanıklar ... ve ...'in meydana gelen olayda asli kusurlu olmaları nedeniyle alt sınırdan daha fazla uzaklaşılması gerekirken eksik ceza tayini isabetsizliğinden verilen hükmün bozulmasına karar verilmesi üzerine yerel mahkemece sanıklar ... ve ... yönünden bozma ilamına uyularak hüküm kurulurken, sanık... yönünden ise sanığın mahkumiyetine karar verilmesi gerektiği düşüncesi ile hükümle birlikte direnme kararı verildiği anlaşılmakla;
+Yerel Mahkemece, Yargıtay 12. Ceza Dairesinin 04.07.2014 tarih 2013/6788 - 2014/16595 sayılı bozma ilamına yönelik... yönünden direnilmesine karar verildiği, direnme kararının isabetli olup olmadığı, yeni hüküm veya eylemli uyma sonucu verilip verilmediğinin değerlendirme yetkisinin Yargıtay Ceza Genel Kuruluna ait bulunduğu, her ne kadar sanıklar ... ve ... hakkındaki uyma hükmünü inceleme yetkisi Dairemize ait ise de Ceza Genel Kurulunca verilecek hükmün Dairemiz incelemesine konu olan sanıklar ... ve ... hakkındaki hükmü de etkileme ihtimali bulunduğu gözetilerek, öncelikle direnme yönünden inceleme yapılmak üzere, dosyanın Yargıtay Birinci Başkanlığına gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE; 25.12.2015 tarihinde oybirliğiyle karar verildi.
