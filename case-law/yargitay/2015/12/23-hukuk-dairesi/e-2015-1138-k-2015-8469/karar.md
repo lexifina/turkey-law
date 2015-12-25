@@ -1,0 +1,13 @@
+23. Hukuk Dairesi 2015/1138 E. , 2015/8469 K.
+
+"İçtihat Metni"
+MAHKEMESİ : . İcra Hukuk Mahkemesi
+
+Taraflar arasında görülen sıra cetveline şikayetin sonucunda verilen hükmün bozulmasına ilişkin Dairemizin 22.09.2014 gün ve 1902 Esas, 5852 Karar sayılı ilamının karar düzeltme yoluyla incelenmesi şikayetçi vekili tarafından istenilmekle, dosya incelendi, gereği görüşüldü.
+- KARAR -
+Şikayetçi vekili, ... ... İcra Müdürlüğü'nün 2010/20724 Esas sayılı dosyasından düzenlenen sıra cetvelinde, şikayet olunan lehine tasarrufun iptaline karar verildiği gerekçesiyle ihaleden kalan bedelin şikayet olunana ait dosyalara ödenmesine karar verildiğini, İİK'nın 283. maddesine göre, tasarrufun iptaline dair hükmün yalnızca haciz ve satış talep etme hakkı verdiğini, ayni hak kazandırmadığını, müvekkilinin haciz ve haczinin kesinleşme tarihinin şikayet olunanın haciz ve kesinleşme tarihinden önce olduğu gibi, tasarrufun iptali davasından da önce olduğunu, şikayet olunanın hacze iştirak dahi edemeyeceğini ileri sürerek, sıra cetvelinin iptalini talep ve şikayet etmiştir.
+Şikayet olunan vekili, sıra cetvelinin usul ve yasaya uygun olduğunu savunarak, şikayetin reddini istemiştir.
+Mahkemece, şikayetin kabulüne dair verilen karar, şikayet olunan vekilinin temyiz istemi üzerine, Dairemizin 22.09.2014 tarih ve 2014/1902 E., 5852 K. sayılı ilamıyla, “İİK'nın 283. maddesine göre, haciz yolu ile takipte iptal davasını kazanan alacaklı, tasarruf konusu malın haciz ve satışını isteyebilir. Satış sonucu elde edilen paradan alacağını alır. Tasarruf, iptal davası açan alacaklıya karşı hüküm ifade etmeyeceğinden, iptal davasına konu taşınmazı devralan borçlu .. ... alacaklıları tarafından uygulanan haczin iptal edilmiş tasarruf oranında davayı kazanmış olan alacaklıya karşı önceliği bulunmamaktadır. Diğer bir anlatımla, davayı kazanan alacaklı ...'ye iptal edilen tasarruf oranında, sonradan haciz uygulayan ....'den önce ödeme yapılmalıdır. Bu durumda mahkemece, şikayetçinin tasarrufu iptal ettiren alacaklıya karşı önceliği olmadığı gerekçesiyle şikayetin reddine karar verilmesi” gerektiği belirtilerek bozulmuştur.
+Bu kez, şikayetçi vekili karar düzeltme isteminde bulunmuştur.
+Yargıtay ilamında belirtilen gerektirici sebeplere göre, HUMK'nın 440. maddesinde sayılan hallerden hiçbirisine uymayan karar düzeltme isteminin reddi gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, şikayetçi vekilinin karar düzeltme isteminin REDDİNE, 5,20 TL harç ve takdiren 248,00 TL para cezasının karar düzeltme isteyenden alınarak Hazine'ye gelir kaydedilmesine, 25.12.2015 tarihinde oybirliğiyle karar verildi.
