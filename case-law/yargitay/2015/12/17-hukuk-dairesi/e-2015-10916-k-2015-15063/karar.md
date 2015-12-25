@@ -1,0 +1,8 @@
+17. Hukuk Dairesi 2015/10916 E. , 2015/15063 K.
+
+"İçtihat Metni"
+Davacılar İ.. Ş.., K.. Ş.., K.. Ş.., M.. Ş.., A.. Ş.., C.. Ş.., P.Ş., H.. Ş.. ve G.. Ş.. ile davalılar Ş.. P.., F.. P.. ve A. Sigorta AŞ. arasındaki dava hakkında, Bergama 1. Asliye Hukuk Mahkemesi’nce verilen 16/05/2013 gün ve 2009/534 Esas 2013/252 Karar sayılı hükmün, Dairemizin 24/02/2015 gün ve 2013/13745-2015/3284 sayılı kararı ile bozulmasına karar verilmiş olup, süresi içerisinde davalılar Ş. ve F.. P.. vekilince kararın düzeltilmesi istenilmiş olmakla, dosya incelendi, gereği düşünüldü:
+- K A R A R -
+1-Mahkemece davacı İ.için 9.662,07 TL, davacı K. için 9.623,35 TL maddi tazminat ile davacı İ.için 10.000 TL, davacılar A., M., C., P., K., H. ve G. için ayrı ayrı 1.000 TL manevi tazminatın tahsiline karar verilmiştir.
+6100 sayılı HMK.'nun geçici 3/2. maddesi delaletiyle mülga 1086 sayılı HUMK.'nun 440/III-1 maddesinde öngörülen karar düzeltme parasal sınırı (daire kararının tarihi) 01.01.2015 tarihinden itibaren 12.690 TL olarak belirlenmiştir. Mahkeme hükmü anılan tarihten sonra incelenmekle, davalılar vekilinin, bu davacılar yönünden karar düzeltme dilekçesinin REDDİNE,
+2-Davacı Kevser yönünden ise; dosya içeriğine, Yargıtay ilamında benimsenen gerektirici sebeplere göre 6100 sayılı HMK.nın geçici 3. maddesinin 2. fıkrası delaletiyle 1086 sayılı HUMK.nın 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteğinin REDDİNE, aynı Yasanın 442. maddesi uyarınca 251,00 TL para cezasının davalılardan alınarak Hazineye gelir kaydettirilmesine ve aşağıda dökümü yazılı 57,60 TL peşin harcın karar düzeltme harcına mahsubuna 25.12.2015 tarihinde oybirliğiyle karar verildi.
