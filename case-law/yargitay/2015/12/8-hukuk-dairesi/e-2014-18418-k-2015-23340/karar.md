@@ -1,0 +1,8 @@
+8. Hukuk Dairesi 2014/18418 E. , 2015/23340 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+DAVA TÜRÜ : İstihkak
+
+Dairemize ait 23.05.2014 gün, 2013/14866 Esas, 2014/10479 .... sayılı geri çevirme kararının gereğinin kısmen yerine getirilmediği, borçlu firmayla ilgili ticaret sicil bilgilerinin dosyaya kazandırılması için ilgili yere müzekkere yazılmadığı, davacının ticaret sicil bilgilerinin gönderilmesi için ... Ticaret Sicil Müdürlüğü'ne müzekkere yazıldığı ve davacı şirketin merkezinin Tavşanlı/Kütahya'da olduğuna dair bilgi verilmesine rağmen anılan geri çevirme kararının 3 nolu bendinin gereğinin yerine getirilmesi için bu yere yazı yazılmadığı, ayrıca borçlunun 2010 yılından itibaren Kozyatağı-... adresine nakil olduğunun bildirilmesine rağmen geri çevirme kararının 2 nolu bendinin gereğinin tam olarak yerine gelmesi için bu yer Vergi Dairesi'ne de yazı yazılmadığı, bu haliyle 23.05.2014 tarihli geri çevirme gereklerinin tam olarak yerine getirilmediği anlaşıldığından bu kez bizzat hakim denetiminde gerekli dikkat ve özenin gösterilerek yeni bir iade kararına mahal verilmeden;
+1-Borçlu ..... firmasının ticaret sicil kayıtları ile vergi mükellefiyet kaydının, hangi tarihler arasında hangi adreslerde ne işle iştigal ettiğinin ilgili tüm vergi dairelerinden sorularak buna ilişkin yazı cevabının dosyaya eklenmesi,
+2-Davacı ... Şirketi'nin ilk kuruluşundan günümüze değin tüm ortakları ile hisse devirlerini ve faaliyet adreslerini gösterir ticaret sicil kayıt örneklerinin getirtilerek dosya arasına alınmasından sonra gönderilmesi için dosyanın Yerel Mahkemesi'ne GERİ ÇEVRİLMESİNE, 28.12.2015 tarihinde oybirliğiyle karar verildi.
