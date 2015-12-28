@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2015/12083 E. , 2015/17866 K.
+
+"İçtihat Metni"Tebliğname No : 5 - 2015/344955
+
+Silahlı terör örgütüne üye olma, terör örgütü propagandası yapmak suçlarından sanık E.. D.. ve suç ortaklarının yapılan yargılanmaları sırasında; İstanbul 11. Ağır Ceza Mahkemesiyle İstanbul 14. Ağır Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine ve iddianamelerde olayların anlatılış biçimine, suç tarihlerine göre her iki mahkemenin dava dosyaları arasında sanıkları ve suçları yönünden şahsi, hukuki ve fiili irtibat bulunmadığı anlaşılmakla, davaların birlikte yürütülmesinde yarar görülmediğinden, İstanbul 14. Ağır Ceza Mahkemesinin 2015/229 Esas, 2015/220 Karar sayılı dava dosyası ile İstanbul 11. Ağır Ceza Mahkemesinin 2014/145 Esas sayılı dava dosyalarının BİRLEŞTİRİLMESİNE YER OLMADIĞINA, davaların ayrı ayrı yürütülmesine, İstanbul 14. Ağır Ceza Mahkemesinin 19/06/2015 tarih ve 2015/229 E. 2015/220 K. sayılı BİRLEŞTİRME KARARININ KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 28/12/2015 tarihinde oybirliğiyle karar verildi.
