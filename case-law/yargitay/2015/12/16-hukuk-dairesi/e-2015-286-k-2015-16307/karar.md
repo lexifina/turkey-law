@@ -1,0 +1,9 @@
+16. Hukuk Dairesi 2015/286 E. , 2015/16307 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+DAVA TÜRÜ : TAPU İPTALİ VE TESCİL
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Davacı ... ve 33 arkadaşından ölü olanların verasete esas nüfus kayıtlarının dosya içerisine konulmadığı anlaşılmakla, taraf teşkilinin sağlıklı biçimde kontrol edilebilmesi için;
+1- Davacılar ., ..., ... ve ...'ın güncel nüfus kayıtları ile ölü olanların verasete esas nüfus kayıtlarının getirtilerek dosya içerisine konulması, dosyanın tekrar geri çevrilmesine mahal vermemek ve dosyayı sürüncemede bırakmamak amacıyla nüfus kayıtları dosya içerisine getirtildikten sonra temyiz incelemesine gönderilmeden evvel mahkemesince güncel nüfus kayıtlarından davacılara yapılan tebligatlar tekrar gözden geçirilerek, eksiklik bulunduğu takdirde bu kişilere tebligat yapılarak temyiz süresinin beklenmesi,
+2- Dosya içinde, hükmü temyiz eden dahili davacı ...'in, 492 sayılı Harçlar Kanunu uyarınca alınması zorunlu bulunan temyiz harçlarını yatırdığına dair bilgi ve belge bulunmamaktadır. Temyiz eden tarafından, temyiz harçları yatırılmış ise harç makbuzunun dosya içine konulması veya kayıtlara dayanılarak durumun aydınlatılması; temyiz harçları yatırılmamış ise, 6100 sayılı HMK'nın Geçici 3. maddesi uyarınca yürürlükte bulunan 1086 sayılı HUMK'nın 2494 sayılı Kanunla değişik 434/3. fıkrası uyarınca temyiz edene bildirimde bulunularak sonucuna göre işlem yapılması, ondan sonra temyiz incelemesi yapılmak üzere, Dairemizce geri çevrilmesine karar verilen ve bu dosyayla bağlantılı olan Mahkemenizin 2000/3, 2006/9, 12, 21, 30 ve 35 Esas sayılı dosyaları ve yine 2000/3 Esas sayılı dosyadan tefrik edilen aynı nitelikteki diğer geri çevrilen dosyalar ile aynı anda gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 28.12.2015 gününde oybirliğiyle karar verildi.
