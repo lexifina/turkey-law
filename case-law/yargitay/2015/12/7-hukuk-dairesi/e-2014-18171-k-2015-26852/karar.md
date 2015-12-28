@@ -1,0 +1,11 @@
+(Kapatılan) 7. Hukuk Dairesi 2014/18171 E. , 2015/26852 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtay'ca incelenmesi davacı vekili tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+1.Dosyadaki yazılara, hükmün Dairemizce de benimsenmiş bulunan yasal ve hukuksal gerekçeleriyle dayandığı maddi delillere ve özellikle bu delillerin takdirinde bir isabetsizlik görülmemesine göre davacının aşağıdaki bendin kapsamı dışında kalan temyiz itirazlarının reddine.
+2. Davacı vekili, 24/05/2011-28/05/2013 tarihleri arasında çalıştığını, iş sözleşmesini fazla çalışma alacağının ödenmemesi nedeniyle feshettiğini iddia ederek kıdem tazminatı ile yıllık izin, hafta tatili ve ulusal bayram genel tatil alacaklarının tahsilini talep etmiştir.
+Davalı davanın reddine karar verilmesini istemiştir.
+Mahkemece davacının iş akdini feshettiğine dair yazılı bir delil sunmadığı dinlenen tanık beyanları ile devamsızlık tutanakları birlikte değerlendirildiğinde davacının devamsızlık nedeniyle işten işverence haklı nedenle çıkarıldığı kanaatine varıldığı gerekçesiyle davanın kısmen kabulüne karar verilmiştir.
+İşçi ücretlerinin tam ve zamanında ödenmemesi de 24.maddede haklı fesih sebepleri arasında sayılmıştır. Ödenmeyen ücretin az veya çok olmasının bir önemi yoktur. Ücretlerin ödenmemesi halinde iş sözleşmesi işçi tarafımdan yazılı olarak feshedilebileceği gibi eylemli olarak da feshedilebilir. Ücretin tam olarak ödenmesi asıldır. İşveren işçinin ücretini eksik ödeyemeyeceği gibi 62.madde gereği yazılı muvafakat olmadıkça ücretten kesinti de yapamaz.
+Somut olayda davacı fazla çalışma ücretlerinin ödenmemesi nedeniyle iş sözleşmesini kendisinin feshettiğini iddia ettiğinden, ödenmeyen 173,79 TL ulusal bayram genel tatil ücreti alacağı bulunduğundan iş sözleşmesini eylemli feshinin haklı olduğu, devamsızlık tutanaklarının davacı feshinden sonra düzenlendiği, kaldı ki işverenin devamsızlık nedeniyle feshi düzenleyen 29 fesih kodunu kullanmayarak işçi istifasına karşılık gelen 03 kodunu kullandığı dikkate alınmadan kıdem tazminatı talebinin reddi hatalıdır.
+SONUÇ: Temyiz olunan kararın, yukarıda yazılı nedenle BOZULMASINA, peşin alınan temyiz harcının istek halinde davacıya iadesine, 28.12.2015 gününde oybirliğiyle karar verildi.
