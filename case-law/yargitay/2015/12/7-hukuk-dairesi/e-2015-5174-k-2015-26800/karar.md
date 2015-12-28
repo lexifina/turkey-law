@@ -1,0 +1,12 @@
+(Kapatılan) 7. Hukuk Dairesi 2015/5174 E. , 2015/26800 K.
+
+"İçtihat Metni"Mahkemesi :İş Mahkemesi
+Dava Türü : Alacak
+
+YARGITAY İLAMI
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davalılar vekilleri tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+1- Dosyadaki yazılara, kararın dayandığı delillerle kanuni gerektirici sebeplere ve özellikle mahkemece hükme esas alınan 18.06.2013 tarihli bilirkişi raporunda davacının toplam ücret farkı alacağının 33.276,00 TL olarak belirlendiği ve davacının Tarım İl Müdürlüğüne devrinin yapıldığı 24.03.2011 tarihinden dava tarihine kadar olan süreç için hesap edilen 380,00 TL ücret farkından Tarım İl Müdürlüğünün tek başına sorumlu olduğunun belirtildiği ancak davacının ücret farkı alacağına ilişkin talep miktarını 22.752.00 TL ıslah etmesi ve mahkemece ıslah edilen miktarın hüküm altına alınması neticesinde davalı belediyenin hükme esas alınan bilirkişi raporunda hesap edilen bu 380,00 TL ücret farkı alacağından davalı kurum ile müteselsilen sorumlu olmayacağı sabit ise de taleple bağlılık ilkesi gereği hüküm kurulduğundan bu hususta şimdilik inceleme yapılmasına yer olmadığının anlaşılmasına göre davalıların aşağıdaki bendin kapsamı dışında kalan temyiz itirazlarının reddine,
+2- Davalı ... Müdürlüğünün harçtan muaf olduğu gözetilmeksizin aleyhine harca hükmedilmesi ve yargılama giderleri içerisine harçlar ilave edilerek idarenin harçlardan sorumlu tutulması hatalı olup bozma sebebi ise de bu yanlışlığın giderilmesi yeniden yargılamayı gerektirmediğinden karar bozulmamalı düzeltilerek onanmalıdır.
+SONUÇ : Hüküm fıkrasının 3.ve 4. bentlerinin çıkartılarak yerine;
+“ 3- Alınması gereken 2.046,02 TL harçtan peşin alınan 444,75 TL harcın mahsubu ile bakiye 1.601,27 TL harcın davalı Belediyeden alınarak Hazine’ye gelir kaydına, 18,40 TL başvuru harcı, 74,25 TL peşin harç ve 370,50 TL ıslah harcı toplamı olan 463,15 TL nin davalı kurum harçtan muaf olduğundan davalı Belediyeden alınarak davacıya verilmesine,
+4- Davacının bu dosya için yaptığı 11 tebligat gideri olan 75,00 TL ve bilirkişi ücreti olan 400,00 TL olmak üzere toplam 475,00 TL yargılama giderinin davalılardan müştereken ve müteselsilen tahsili ile davacıya ödenmesine” rakam ve sözcüklerinin yazılmasına, hükmün bu düzeltilmiş şekli ile ONANMASINA, temyiz harcının istek halinde davalı ... Belediye Başkanlığı'na iadesine, 28/12/2015 gününde oybirliğiyle karar verildi.
