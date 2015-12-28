@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2015/11912 E. , 2015/17902 K.
+
+"İçtihat Metni"Tebliğname No : 5 - 2015/343381
+
+Hakaret, tehdit, nitelikli hırsızlık ve kasten yaralama suçlarından sanık R.. K.. ve suç ortaklarının yapılan yargılanmaları sırasında; Tire 1. Asliye Ceza Mahkemesiyle Ödemiş Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Ödemiş Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Tire 1. Asliye Ceza Mahkemesinin 28/05/2015 gün ve 2014/254 E. 2015/757 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 28/12/2015 tarihinde oybirliğiyle karar verildi.
