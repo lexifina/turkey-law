@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2015/12268 E. , 2015/17864 K.
+
+"İçtihat Metni"Tebliğname No : 5 - 2015/358560
+
+Silahlı terör örgütüne üye olma ve 6136 sayılı Yasaya aykırılık suçlarından sanık M.. İ..'in yapılan yargılanması sırasında; Kırıkhan Ağır Ceza Mahkemesiyle Hatay 2. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Kırıkhan Ağır Ceza Mahkemesinin kararındaki gerekçeye göre yerinde görülmeyen Hatay 2. Ağır Ceza Mahkemesinin 09/09/2015 tarih ve 2015/199 EA 2015/217 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, sanık M.. İ..'e yüklenen suçların niteliği dikkate alındığında, 5271 sayılı CMK'nın 102. maddesinde öngörülen tutuklama sürelerindeki sınırların aşılmadığı, sürdürülen tutuklama tedbirinin orantılı olduğu, tutuklama koşullarında bir değişiklik bulunmadığı ve bu aşamada bir mağduriyet ile hak ihlalinin söz konusu olmadığı anlaşılmakla, tahliye isteminin REDDİNE, karardan bir suretin istemde bulunana tebliğine, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 28/12/2015 tarihinde oybirliğiyle karar verildi.
