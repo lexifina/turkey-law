@@ -1,0 +1,13 @@
+17. Hukuk Dairesi 2015/18650 E. , 2015/15136 K.
+
+"İçtihat Metni"
+
+Davacı ... ile davalılar ... ve ... aralarındaki dava hakkında ... 11. Asliye Hukuk Mahkemesinden verilen 06/02/2013 gün ve 2011/508-2013/63 sayılı hüküm, Dairemizin 01.06.2015 gün, 2015/7612 E.- 7965 K. sayılı Kararı ile bozulmasına karar verilmişti. Süresi içinde davacı ... vekili tarafından kararın düzeltilmesi istenilmiş olmakla, dosya incelendi, gereği düşünüldü:
+
+- K A R A R -
+
+Hükmüne uyulan bozma ilamında; “Dava, İİK.nun 277 ve devamı maddelerine dayalı tasarrufun iptali istemine ilişkin olup, bu tür davalar elinde kat'i (İİK.nun 143.md) yada geçici (İİK.nun 105.md) ... belgesi bulunan alacaklılar tarafından açılabilir. Bu husus davanın görülebilme koşulu olup mahkemece re'sen (kendiliğinden) gözönüne alınması gerekir. ... belgesinin dava açılmadan dava açıldıktan sonra veya temyiz aşamasından ve hatta hüküm Yargıtay'ca onanmasından veya bozulmasından sonra bile sunulma olanağı vardır. Somut olayda kesin ... belgesi ibraz edilmediği gibi, borçlu davalının taşındığı adresinde 17.11.2011 tarihinde menkul haczine gidilmiş, borçlu davalının sadece adresten ayrıldığı tespit edilmiş, haczi kabil başka malvarlığı olup olmadığına ilişkin bir tespit yapılmamıştır. Bu durumda kesin veya geçici ... belgesinin ibraz edilmemesi nedeniyle dava şartı yokluğundan davanın reddine karar verilmesi gerekirken yazılı olduğu üzere davanın kabulüne karar verilmiş olması doğru bulunmamıştır.” gerekçesiyle yerel mahkeme kararı bozulmuştur.
+Davacı ... vekili tarafından kararın düzeltilmesi istenilmiş olmakla, dosya incelendi, gereği düşünüldü:
+Somut olayda, borçlunun ... adresine gidildiğinde dört yıl önce taşındığına dair tespit yapılmış ve bu husus h... tutanağına şerh edilmiştir. Ayrıca h... dosyasında yapılan araştırmada borçlunun malvarlığı bulunmadığı da belirlenmiştir. Bu durum karşısında borçlunun ... halinde olduğunun kabulü gerekir.
+O halde davacı ... vekilinin karar düzeltme talebinin kabulü ile Dairemizin 01.06.2015 gün, 2015/7612 E.- 7965 K. sayılı bozma ilamının kaldırılarak yerel Mahkemenin 06/02/2013 gün ve 2011/508 E.- 2013/63 K. karar sayılı ilamının onanması gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle davacı ... vekilinin karar düzeltme talebinin kabulü ile Dairemizin 01.06.2015 gün, 2015/7612 E.- 7965 K. karar sayılı bozma ilamının kaldırılarak ... 11. Asliye Hukuk Mahkemesinin 06/02/2013 gün ve 2011/508 E.- 2013/63 K. sayılı ilamının ONANMASINA, aşağıda dökümü yazılı 1.140,20 TL kalan onama harcının davalı ...'dan alınmasına, tashihi karar peşin harcın davacıya geri verilmesine, 29/12/2015 gününde oybirliğiyle karar verildi.
