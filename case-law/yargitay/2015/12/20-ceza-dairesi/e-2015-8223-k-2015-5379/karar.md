@@ -1,0 +1,11 @@
+20. Ceza Dairesi 2015/8223 E. , 2015/5379 K.
+
+"İçtihat Metni"Tebliğname No : KYB - 2015/72796
+
+Dosya incelendi.
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ:
+Mahkemece sanık hakkında TCK'nın 191. maddesinin 1. fıkrası uyarınca tedavi ve denetimli serbestlik tedbiri kararı verilmiştir.
+Kanun yararına bozma talebi ve ihbar yazısında, «6545 sayılı Kanun’un 85. maddesi ile 5320 sayılı Ceza Muhakemesi Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanun’a eklenen geçici 7. maddesinin 2. fıkrasında yer alan, “Bu Kanunun yürürlüğe girdiği tarih itibarıyla Türk Ceza Kanununun 191 inci maddesinde tanımlanan suç nedeniyle yürütülen kovuşturmalarda, hakkında daha önce denetimli serbestlik veya tedavi tedbiri uygulanmayan kişilerle ilgili olarak 191 inci madde hükümleri çerçevesinde hükmün açıklanmasının geri bırakılması kararı verilir.” şeklindeki düzenleme nazara alındığında sanık hakkında hükmün açıklanmasının geri bırakılması kararı verilmesi gerektiğinin gözetilmemesinde isabet görülmemiştir.» denilerek, belirtilen hükmün bozulması istenmiştir.
+Sanık hakkında aynı suçtan açılmış başka dava yoksa veya sanık bu suçu daha önce işlediği suçtan dolayı verilen tedavi ve/veya denetimli serbestlik tedbirinin infazı sırasında işlemiş değilse, bu suç nedeniyle daha önce tedavi ve/veya denetimli serbestlik tedbiri uygulanmamış olan sanık hakkında, hükümden önce 28.06.2014 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 6545 sayılı Kanun'un 68. maddesi ile değiştirilen TCK'nın 191. maddesi ve aynı Kanun'un 85. maddesi ile 5320 sayılı Kanun'a eklenen geçici 7. maddenin 2. fıkrası uyarınca, 191. madde hükümleri çerçevesinde "hükmün açıklanmasının geri bırakılmasına",
+Karar verilmesinde zorunluluk bulunduğunun gözetilmemesi kanuna aykırı,
+Kanun yararına bozma talebi bu nedenle yerinde görüldüğünden; Antalya 27. Asliye Ceza Mahkemesi'nin 05.11.2014 tarihli 2014/570 esas ve 2014/240 karar sayılı hükmünün 5271 sayılı CMK'nın 309. maddesinin 3. fıkrası gereğince kanun yararına BOZULMASINA, aynı Kanun'un 309. maddesinin 4. fıkrasının (a) bendi uyarınca gerekli işlemin yapılması için, dosyanın Adalet Bakanlığı'na iletilmek üzere Yargıtay Cumhuriyet Başsavcılığı'na gönderilmesine, 29.12.2015 tarihinde oybirliğiyle karar verildi.
