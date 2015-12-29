@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2014/11589 E. , 2015/32322 K.
+
+"İçtihat Metni"MAHKEMESİ Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : Mahkumiyet
+
+... Cumhuriyet Başsavcılığı'nın 10.02.2007 tarih, 2007/123 esas sayılı iddianamesi ile sanık hakkında sahte sürücü belgesi düzenlemek suçundan kamu davası açıldığı, sürücü belgesini kullanan ...'in aşamalardaki beyanlarıda dava konusu belgeyi yakalandığı 31.07.2005 tarihinden 6-7 ay önce temin ettiğini beyan etmesi karşısında sanık bakımından suç tarihinin 5237 Sayılı TCK'nın yürürlüğe girdiği 01.06.2005 tarihinden önce olduğu, 5237 sayılı Türk Ceza Kanununun 7 ve 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükmü uyarınca; sanığa yüklenen sahte sürücü belgesi düzenlemek suçunun yasada gerektirdiği cezasının türü ve üst sınırı itibariyle tabi olduğu, suç tarihinde yürürlükte bulunan ve lehe olan 765 sayılı TCK’nun 102/4. ve 104/2. maddelerinde öngörülen dava zamanaşımının, suçun işlendiği en aleyhe kabulle 01.03.2005 tarihinden hüküm tarihine kadar gerçekleştiği gözetilmeden, yargılamaya devamla yazılı şekilde hüküm kurulması,
+Yasaya aykırı ve sanığın temyiz itirazları bu nedenle yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün bu sebepten dolayı 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nun 321. maddesi uyarınca istem gibi BOZULMASINA, ancak bu husus yeniden yargılama yapılmasını gerektirmediğinden, aynı Yasanın 322. maddesindeki yetkiye dayanılarak sanık hakkında açılan kamu davasının gerçekleşen zamanaşımı nedeniyle 765 sayılı TCK’nun 102/4, 104/2 ve 5271 sayılı Kanun'un 223/8. maddeleri uyarınca DÜŞÜRÜLMESİNE, 29.12.2015 gününde oybirliği ile karar verildi.
