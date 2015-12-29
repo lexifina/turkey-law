@@ -1,0 +1,21 @@
+23. Hukuk Dairesi 2015/2281 E. , 2015/8574 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki alacak davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kısmen kabulüne yönelik olarak verilen hükmün süresi içinde davalı vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+
+- K A R A R -
+
+Davacı vekili, ...Asliye Ticaret Mahkemesi'ne sunduğu dava dilekçesinde, müvekkilinin hak edişlerinden haksız kesinti yapıldığını ileri sürerek, 22.692,12 TL'nin dava tarihinden itibaren işleyecek yasal faizi ile birlikte tahsilini talep ve dava etmiştir.
+Davalı vekili, davanın reddini istemiştir.
+...Asliye Ticaret Mahkemesi'nin görevsizlik kararı ile dosyanın gönderildiği mahkemece, iddia, savunma ve tüm dosya kapsamına göre; Kamu İhale Tebliği ile Hazine tarafından karşılanan prim tutarının, hak edişlerden kesileceği belirtilmekte ise de yasa ile verilen bir hakkın Kamu İhale Kurulu tarafından yayınlanan tebliğ ile ortadan kaldırılmasının uygun olmadığı, davalı kurumun yaptığı kesinti sadece tebliğe dayandığından açıkça yasaya aykırı olduğu, kesintinin 18.173,08 TL olduğu, davalıca fiili durum yaratıldığı, kanuna göre özel sektör işverenlerinin %11 olan prim hissesinin %5'inin Hazinece karşılandığı ve davalıca yapılan kesintinin bu hükme aykırı olduğu gerekçesiyle, davanın kısmen kabulü ile 18.173,08 TL'nin dava tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan tahsiline karar verilmiştir.
+Kararı, davalı vekili temyiz etmiştir.
+1-Dava, tacir olan taraflar arasındaki hizmet alım sözleşmesi uyarınca davacı hak edişlerinden yapılan kesintinin tahsili istemine ilişkindir.
+Davalı ..., 6107 sayılı .... Şirketi Hakkında Kanun'un 1. maddesi uyarınca, özel hukuk hükümlerine tabi, tüzel kişiliğe sahip, anonim şirket statüsünde kurulmuş bir kalkınma ve yatırım bankasıdır.
+6100 sayılı HMK'nın 1. maddesindeki göreve ilişkin kuralların kamu düzenine ilişkin olduğu hükmü ile HUMK'nın 428/2. maddesinin mahkemenin görevli olmamasının mutlak bozma nedeni olduğuna ilişkin hükmü karşısında, görev hususu somut olayda olduğu gibi, açıkça temyize gelmese dahi temyiz mahkemesince re'sen gözetilmelidir.
+6762 sayılı Türk Ticaret Kanunu’nun yürürlükte bulunduğu dönemde Asliye Hukuk Mahkemeleri ile Ticaret Mahkemeleri arasındaki ilişki iş bölümü ilişkisi iken 6335 sayılı Kanun'un 2. maddesi ile 6102 sayılı Türk Ticaret Kanunu’nun 5. maddesinde yapılan değişiklikle Asliye Ticaret Mahkemesi ile Asliye Hukuk Mahkemesi ve diğer hukuk mahkemeleri arasında ilişki görev ilişkisi olarak değiştirilmiş ve bu durumda göreve ilişkin usul hükümlerinin uygulanacağı hükme bağlanmıştır. Ancak, 6335 sayılı Yasa’nın 38. maddesi uyarınca 6102 sayılı TTK’na eklenen geçici 9. madde ile bu kanunun göreve ilişkin hükümlerinin, bu kanunun yürürlüğe girdiği 01.07.2012 tarihinden önce açılan davalarda uygulanmayacağı, bu davaların açıldıkları tarihte yürürlükte bulunan kanun hükümlerine tabi olduğu belirtilmiştir. Somut olayda, dava tarihi 18.04.2013 itibariyle yürürlükte olan 6102 sayılı TTK'nın 4. maddesi uyarınca, bu hükümde sayılan mutlak ticari davaların yanısıra her iki tarafın da ticari işletmesi ile ilgili hususlardan doğan hukuk davaları ticari dava sayılır. Mezkur Yasa'nın 5/1. maddesi uyarınca, aksine hüküm bulunmadıkça, dava olunan şeyin değerine ve tutarına bakılmaksızın asliye ticaret mahkemeleri tüm ticari davalara bakmakla görevlidir.
+Bu durumda mahkemece, tarafların tacir oldukları ve TTK'nın 4. maddesi uyarınca davanın nispi ticari dava olduğu, buna göre de ticaret mahkemesinin görevli olduğu gözetilerek, HMK'nın 114/1-c, 115/2. maddesi uyarınca davanın, mahkemenin görevine ilişkin dava şartı yokluğundan, usulden reddine karar verilmesi gerekirken, uyuşmazlığın esası hakkında hüküm tesis edilmesi doğru olmamıştır.
+2-Bozma nedenine göre, davalı vekilinin temyiz itirazlarının incelenmesine gerek görülmemiştir.
+SONUÇ:Yukarıda (1) numaralı bentte açıklanan nedenlerle, hükmün re'sen BOZULMASINA, (2) numaralı bentte açıklanan nedenlerle, davalı vekilinin temyiz itirazlarının incelenmesine yer olmadığına, peşin alınan harcın istek halinde iadesine, kararın tebliğinden itibaren 15 gün içerisinde karar düzeltme yolu açık olmak üzere, 29.12.2015 tarihinde oybirliğiyle karar verildi.
