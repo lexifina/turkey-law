@@ -1,0 +1,8 @@
+16. Hukuk Dairesi 2015/20073 E. , 2015/16407 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+DAVA TÜRÜ : KADASTRO
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+3402 sayılı Kadastro Kanunu'nun Geçici 8. maddesine istinaden yapılan tescil harici yerlerin kadastrosu sırasında ... Köyü çalışma alanında bulunan 107 ada 25 parsel sayılı 1.931,50 metrekare yüzölçümündeki taşınmaz kadastro tutanağının beyanlar hanesinde taşınmaz üzerindeki evin ...'e ait olduğu belirtilmek suretiyle içinde ev olan tarla vasfıyla Hazine adına tespit edilmiştir. Davacı ..., kazandırıcı zamanaşımı zilyetliğine dayanarak dava açmıştır. Mahkemece yapılan yargılama sonunda davanın kısmen kabulüne, çekişmeli 107 ada 25 parsel sayılı taşınmazın tespit gibi Hazine adına tapuya tesciline, tutanağın beyanlar hanesine taşınmaz üzerinde bulunan 1 adet tek katlı ev, 1 adet depo, 2 adet dam ve 3 katlı tamamlanmamış bina ile aşı yaşları ve sayıları 06.05.2015 tarihli bilirkişi rapor ve krokisinde gösterilen 34 adet zeytin ve meyve ağaçlarının ...'e ait olduğu şerhinin yazılmasına karar verilmiş; hüküm, davacı ... vekili ile davalı Hazine vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, Hazine harçtan muaf olduğundan davacı taraf da temyiz karar harcını peşin yatırdığından harç alınmasına yer olmadığına, 29.12.2015 gününde oybirliği ile karar verildi.
