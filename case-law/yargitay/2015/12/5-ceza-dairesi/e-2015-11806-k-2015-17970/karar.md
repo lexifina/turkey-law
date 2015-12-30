@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2015/11806 E. , 2015/17970 K.
+
+"İçtihat Metni"Tebliğname No : 5 - 2015/351861
+
+Uyuşturucu veya uyarıcı madde imal ve ticareti suçundan sanık H.. B.. ve suç ortaklarının yapılan yargılanmaları sırasında; Adana 1. Ağır Ceza Mahkemesiyle Adana 9. Ağır Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine ve iddianamede olayın anlatılış biçimine göre; her iki mahkemenin dava dosyaları arasında sanıkları ve suçları yönünden şahsi ve hukuki irtibat var ise de, birleştirilmesi istenen Adana 1. Ağır Ceza Mahkemesinin dosyasının karara çıktığı anlaşılmakla, Adana 9. Ağır Ceza Mahkemesinin 2015/142 E. sayılı dava dosyası ile Adana 1. Ağır Ceza Mahkemesinin 2015/130 E. sayılı dava dosyalarının BİRLEŞTİRİLMESİNE YER OLMADIĞINA, davaların ayrı ayrı yürütülmesine, Adana 9. Ağır Ceza Mahkemesinin 08/09/2015 gün ve 2015/142 E. 2015/317 K. sayılı BİRLEŞTİRME KARARININ KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 30/12/2015 tarihinde oybirliğiyle karar verildi.
