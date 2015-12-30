@@ -1,0 +1,15 @@
+17. Ceza Dairesi 2015/27050 E. , 2015/11877 K.
+
+"İçtihat Metni"MAHKEMESİ : Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık, işyeri dokunulmazlığını bozma
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle incelenerek, gereği görüşülüp düşünüldü:
+I-Sanıklar hakkında hırsızlık suçundan kurulan hükümlerin temyiz incelemesinde;
+Sanık ......... hakkında kurulan hükümde tekerrüre esas alınacak ilamın gösterilmemesi Y.C.G.K.'nın Dairemizce de benimsenen 22.01.2013 günlü, 2012/1431 Esas ve 2013/18 Karar sayılı içtihadında belirtildiği üzere, “Sanık hakkında hükmolunan cezanın TCK'nın 58/6-7 maddesi gereğince mükerrirlere özgü infaz rejimine göre çektirilmesine” denilmiş olması ve 5275 sayılı Kanun'un 108/2. maddesinde, “Tekerrür nedeniyle koşullu salıverme süresine eklenecek miktar, tekerrüre esas alınacak cezanın en ağırından fazla olamaz” hükmü uyarınca tekerrüre esas alınacak ilamın infaz aşamasında belirlenebilecek olması karşısında, bozma nedeni yapılmamıştır.
+5237 sayılı TCK'nın 53. maddesinin uygulanması sırasında aynı maddenin birinci, ikinci ve dördüncü fıkralarındaki bazı sözcüklerin iptaline ilişkin Anayasa Mahkemesi'nin 24.11.2015 gün ve 29542 sayılı Resmi Gazete'de yayınlanarak yürürlüğe giren 08.10.2015 gün ve 2014/140 Esas 2015/85 Karar sayılı iptal kararının anılan Kanun maddesinin 1. fıkrasındaki ''hapis cezasına mahkumiyetin kanuni sonucu olarak'' hükmü gereğince infaz aşamasında gözetilmesi mümkün görülmüştür.
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre sanıklar ........... ile sanıklar ............... ve ........... müdafilerinin temyiz nedenleri yerinde görülmemiş olduğundan reddiyle, usul ve kanuna uygun bulunan hükümlerin tebliğnameye uygun olarak ONANMASINA,
+II-Sanıklar hakkında işyeri dokunulmazlığını ihlal suçundan kurulan hükümlerin temyiz incelemesine gelince;
+Sanık ...............hakkında kurulan hükümde tekerrüre esas alınacak ilamın gösterilmemesi Y.C.G.K.'nın Dairemizce de benimsenen 22.01.2013 günlü, 2012/1431 Esas ve 2013/18 Karar sayılı içtihadında belirtildiği üzere, “Sanık hakkında hükmolunan cezanın TCK'nın 58/6-7 maddesi gereğince mükerrirlere özgü infaz rejimine göre çektirilmesine” denilmiş olması ve 5275 sayılı Kanun'un 108/2. maddesinde, “Tekerrür nedeniyle koşullu salıverme süresine eklenecek miktar, tekerrüre esas alınacak cezanın en ağırından fazla olamaz” hükmü uyarınca tekerrüre esas alınacak ilamın infaz aşamasında belirlenebilecek olması karşısında, bozma nedeni yapılmamıştır.
+Olay yeri inceme raporunda ve yakınanın anlatımında sanıkların girdiği yerden depo olarak bahsedildiğinin anlaşılması karşısında, suç yerinin ne suretle işyeri olduğu denetime olanak sağlayacak şekilde açıklanmadan işyeri dokunulmazlığını ihlal suçundan yazılı şekilde karar verilmesi,
+Bozmayı gerektirmiş, sanıklar ......... ile sanıklar ............ ve H.. ............... müdafilerinin temyiz nedenleri bu itibarla yerinde görülmüş olduğundan, hükmün açıklanan nedenle tebliğnameye aykırı olarak BOZULMASINA, 30.12.2015 gününde oybirliğiyle karar verildi.
