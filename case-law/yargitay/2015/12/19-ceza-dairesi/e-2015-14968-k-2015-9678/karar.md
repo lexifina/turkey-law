@@ -1,0 +1,9 @@
+19. Ceza Dairesi 2015/14968 E. , 2015/9678 K.
+
+"İçtihat Metni"MAHKEMESİ : Asliye Ceza Mahkemesi
+SUÇ : 213 Sayılı Kanuna Aykırılık
+Yerel Mahkemece verilen hüküm temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya incelendi, gereği görüşülüp düşünüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+Sanık anlatımı ve vergi raporlarından mükellefin 2009 öncesinde faaliyetini terk ettiğinin anlaşılması ve ayrıntıları Ceza Genel Kurulu’nun 23.11.1999 gün ve ... sayılı içtihadında da açıklandığı üzere defter ve belgelerin çalındığı, kaybolduğu ve bulunmadığı ileri sürülerek ibrazından kaçınılması halinde tebligat yapılması zorunluluğu bulunmadığı gibi tebligat yapılması halinde ise usulüne uygunluğunun aranmayacağı cihetle; defter ve belgeleri ibraz etmemek suçunun, varlığı noter tasdik kayıtları veya sair suretlerle sabit ve saklama mecburiyeti bulunan defter ve belgelerin inceleme talep yazısının sanığa usulüne uygun olarak tebliğ edilmesi ve ibraz edilmemesi ile oluşacağı, dava konusu somut olayda defter ve belgeleri inceleme talep yazısının sanığa usulüne uygun olarak tebliğ edildiği, ancak ibraz yükümlülüğünün yerine getirilmediği, defter ve belgeleri gizlemek suçunun tüm yasal unsurları itibariyle oluştuğu gözetilmeden "incelemenin işyerinde yapılması gerektiği" şeklindeki yerinde görülmeyen gerekçeyle sanığın beraatine karar verilmesi,
+Kanuna aykırı ve katılan vekilinin temyiz nedenleri yerinde görüldüğünden tebliğnameye uygun olarak, HÜKMÜN BOZULMASINA, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın esas/hüküm mahkemesine gönderilmesine, 30.12.2015 tarihinde oybirliğiyle karar verildi.
