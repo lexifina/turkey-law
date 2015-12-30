@@ -1,0 +1,21 @@
+17. Ceza Dairesi 2015/15764 E. , 2015/11868 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık, işyeri dokunulmazlığını ihlal, mala zarar verme
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle incelenerek, gereği görüşülüp düşünüldü:
+1-Sanık ... hakkında kurulan hükümlerin yapılan temyiz incelemesinde;
+Sanık müdafıine hükmün 09.04.2009 tarihinde tebliğ edildiği ve sanık müdafıinin CMUK'nun 310/1. maddesindeki bir haftalık temyiz süresini geçirdikten sonra 17.04.2009 tarihinde temyiz dilekçesi verdiği anlaşılmakla, temyiz isteğinin 5320 sayılı Yasa'nın 8/1. maddesi yollamasıyla 1412 sayılı CMUK'nun 317. maddesi gereğince tebliğnameye aykırı olarak REDDİNE,
+2-Sanık ... hakkında iş yeri dokunulmazlığını ihlal suçundan kurulan hükmün yapılan temyiz incelemesinde;
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre; suçun sanık tarafından işlendiğini kabulde ve nitelendirmede usul ve yasaya aykırılık bulunmadığı anlaşılmış, diğer temyiz nedenleri de yerinde görülmemiştir.
+Ancak;
+T.C. Anayasa Mahkemesi'nin, TCK'nın 53. maddesine ilişkin olan, 2014/140 Esas ve 2015/85 Karar sayılı iptal kararının, 24.11.2015 gün ve 29542 sayılı Resmi Gazete'de yayımlanmış olması nedeniyle iptal kararı doğrultusunda TCK’nın 53. maddesindeki hak yoksunluklarının yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık ... müdafiinin temyiz nedenleri bu itibarla yerinde görülmüş olduğundan, hükmün açıklanan nedenle tebliğnameye kısmen uygun olarak BOZULMASINA, bozma nedeni yeniden yargılama yapılmasını gerektirmediğinden, 5320 sayılı Yasa'nın 8/1. maddesi aracılığıyla 1412 sayılı CMUK’nun 322. maddesinin verdiği yetkiye dayanılarak, T.C. Anayasa Mahkemesi’nin, TCK’nın 53. maddesine ilişkin olan, 2014/140 Esas ve 2015/85 Karar sayılı iptal kararının 24.11.2015 gün ve 29542 sayılı Resmi Gazete'de yayımlanmış olmasından kaynaklanan zorunluluk nedeniyle; "TCK'nın 53. maddesinin uygulanmasına ilişkin olan tüm kısımların" hüküm fıkrasından çıkartılması ile yerlerine "TCK'nın 53. maddesinin Anayasa Mahkemesi'nin 2014/140 Esas ve 2015/85 Karar sayılı iptal kararı da gözetilmek suretiyle uygulanmasına" cümlelerinin eklenmesi suretiyle, diğer yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA,
+III-Sanık ... hakkında hırsızlık ve mala zarar verme ve sanık ... hakkında mala zarar verme, hırsızlık ve iş yeri dokunulmazlığını ihlal suçlarından kurulan hükümlerin yapılan temyiz incelemesine gelince;
+1-Müştekiden çalınan eşyaların bir kısmının iadesinin sağlandığının anlaşılması karşısında 5237 sayılı TCK'nın 168/4. maddesi gereğince müştekinin kısmi iade nedeniyle ceza indirimine rıza gösterip göstermeyeceğinin sorularak sanık ...'ın hukuki durumunun değerlendirilmesi gerektiğinin gözetilmemesi,
+2-Mala zarar verme suçunun, suç tarihine göre 5271 sayılı CMK'nın 253 ve 254. maddeleri uyarınca uzlaşma kapsamında kalması dikkate alınarak, taraflara uzlaşma teklif edilerek sonucuna göre sanık ...'ın hukuki durumunun tespit edilmesi gerektiğinin gözetilmemesi,
+3-Sanık ... hakkında T.C. Anayasa Mahkemesi'nin, TCK'nın 53. maddesine ilişkin olan, 2014/140 Esas ve 2015/85 Karar sayılı iptal kararının, 24.11.2015 gün ve 29542 sayılı Resmi Gazete'de yayımlanmış olması nedeniyle iptal kararı doğrultusunda TCK'nın 53. maddesindeki hak yoksunluklarının yeniden değerlendirilmesinde zorunluluk bulunması,
+4-Yargılama giderinin her bir sanığın payına düşen kısım ayrı ayrı ve ortak yapılan giderlerin ise eşit alınması yerine müteselsilen alınmasına karar verilmesi,
+5-UYAP'tan alınan nüfus kaydına göre, sanık ...'ün 31.07.2012 tarihinde öldüğünün belirtilmiş olması karşısında 5271 sayılı CMK'nın 223/8. ve TCK'nın 64/1. maddeleri uyarınca sanığın öldüğünün anlaşılması hâlinde kamu davasının düşürülmesine karar verilmesinde zorunlululuk bulunması,
+Bozmayı gerektirmiş, sanık ... ve ... müdafiinin temyiz nedeni yerinde görülmüş olduğundan hükümlerin açıklanan nedenlerle 1412 sayılı CMUK’nun 321. maddesi uyarınca, tebliğnameye sonuç itibariyle uygun olarak BOZULMASINA, CMUK'nun 325. madde gereğince 1 ve 2 nolu bozma nedenlerinin sanık ...'a sirayetine, 30.12.2015 tarihinde oybirliğiyle karar verildi.
