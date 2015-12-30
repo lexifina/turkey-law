@@ -1,0 +1,13 @@
+19. Ceza Dairesi 2015/15271 E. , 2015/9666 K.
+
+"İçtihat Metni"Tebliğname No : 11 - 2011/401094
+MAHKEMESİ : Bursa 10. Asliye Ceza Mahkemesi
+TARİHİ : 05/10/2011
+NUMARASI : 2010/1431 (E) ve 2011/987 (K)
+SUÇ : 213 Sayılı Kanuna Aykırılık
+Yerel Mahkemece verilen hüküm temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihlerine göre dosya incelendi, gereği görüşülüp düşünüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+1-Sanığın yetkilisi olduğu şirketin 2005-2006 takvim yıllarında sahte fatura kullandığının kabul edildiği olayda; sahte olduğu iddia olunan faturaları düzenleyen U.. Ltd Şirketi hakkında Gebze 2. Asliye Ceza Mahkemesinin 2010/72 Esas sayılı dosyasında dava açıldığı; H. K. ve K...Tekstil Ltd Şirketleri hakkında ise vergi tekniği raporu düzenlendiği görülmekle, açılmış dava dosyası ile diğer şirketler hakkında düzenlenen vergi tekniği raporları ve eklerinin onaylı örnekleri getirtilerek, diğer şirket yetkilileri hakkında da dava açılmış olup olmadığının ilgili vergi dairesinden araştırılması, açıldığının tespiti halinde mümkünse birleştirilmesi mümkün olmadığı takdirde dava dosyaları getirtilip incelenerek bu davayı ilgilendiren delillerin onaylı örneklerinin dava dosyasına intikal ettirilmesi, faturaların gerçek alım-satım karşılığı olup olmadığının belirlenmesi yönünden mal ve para akışını gösteren sevk ve taşıma irsaliyeleri, teslim ve tesellüm belgeleri, bedelinin ödendiğine dair ticari teamüle uygun, kanıtlama yeterliliği olan banka hesapları ve kasa mevcuduyla uyumlu geçerli belgeler, faturaları düzenleyenlerin yeterli mal girişi veya üretimi olup olmadığı da dikkate alınarak faturaları düzenleyen şirketler ile sanığın ticari defter ve belgeleri üzerinde gerekli görülmesi halinde karşılaştırmalı bilirkişi incelemesi yaptırılmasından sonra sonucuna göre sanığın hukuki durumunun belirlenmesi gerekirken eksik kovuşturma ile yetinilerek karar verilmesi,
+2-Suça konu faturaların 2005 ve 2006 yılına ilişkin katma değer vergisi bildiriminde kullanılması karşısında son fatura tarihlerine göre suç tarihinin takip eden ayın 21. günü olduğu gözetilmeden suç tarihlerinin 21.11.2005 ve 21.03.2006 yerine gerekçeli karar başlığında 2010 olarak gösterilmesi,
+Kanuna aykırı ve katılan vekilinin temyiz nedenleri yerinde görüldüğünden tebliğnamedeki bozma düşüncesine uygun olarak HÜKMÜN BOZULMASINA, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın esas/hüküm mahkemesine gönderilmesine, 30.12.2015 tarihinde oybirliğiyle karar verildi.
