@@ -1,0 +1,8 @@
+16. Hukuk Dairesi 2014/16658 E. , 2015/16755 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+DAVA TÜRÜ : KADASTRO
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında dava ve temyiz konusu 174 ada 24 parsel sayılı 1.837,72 metrekare yüzölçümündeki taşınmaz satın almaya, miras yoluyla gelen hakka, pay satışına ve kazandırıcı zamanaşımı zilyetliğine dayanılarak davalı ..., 217 ada 4 parsel sayılı taşınmaz kazandırıcı zamanaşımı zilyetliğine dayanarak ... adına tespit edilmiştir. Davacı ... satın almaya ve kazandırıcı zamanamışı zilyetliğine dayanarak taşınmazlar üzerinde bulunan muhdesat niteliğindeki ev ve balık havuzunun 1/3 payına yönelik olarak dava açmıştır. Mahkemece, keşif giderinin yatırılması için verilen kesin süreye uyulmadığı gerekçesiyle davanın reddine, dava konusu taşınmazın tespit gibi tapuya tesciline dair verilen hükmün temyizi sonucunda hüküm Yargıtay'ca “davacı yana verilen kesin sürenin usulüne uygun olması” gereğine değinilerek bozulmuştur. Mahkemece bozma ilamına uyularak yapılan yargılama sonunda davanın kısmen kabul, kısmen reddine temyize konu taşınmazların eşit hisselerle ..., ... ve ... adına tapuya kayıt ve tesciline karar verilmiş; hüküm, davalılar tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı bakiye nispi temyiz karar harcının temyiz edenlerden alınmasına, 31.12.2015 gününde oybirliği ile karar verildi.
