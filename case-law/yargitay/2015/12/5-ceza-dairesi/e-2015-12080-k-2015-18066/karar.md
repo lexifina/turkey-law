@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2015/12080 E. , 2015/18066 K.
+
+"İçtihat Metni"Tebliğname No : 5 - 2015/325866
+
+Suç işlemek amacıyla örgüt kurma ve kasten öldürme suçlarından sanık A.. T.. ve suç ortaklarının yapılan yargılanmaları sırasında; Ankara 6. Ağır Ceza Mahkemesiyle Diyarbakır 1. Ağır Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine ve iddianamelerde olayın anlatılış biçimine göre; her iki mahkemenin dava dosyaları arasında olayları, suç tarihleri ve suçları yönünden şahsi, hukuki ve fiili irtibat bulunduğu, ayrıca Ankara 6. Ağır Ceza Mahkemesindeki iş bu davanın, Dairemizin 31/12/2014 gün ve 2014/12413 E. 2014/13387 K. sayılı kararıyla CMK'nın 19/2. maddesi uyarınca nakledildiği anlaşılmakla, davaların birlikte yürütülmesinde yarar görüldüğünden, Diyarbakır 1. Ağır Ceza Mahkemesinin 2014/223 Esas sayılı dava dosyası ile Ankara 6. Ağır Ceza Mahkemesinin 2015/64 Esas sayılı dava dosyalarının BİRLEŞTİRİLMESİNE, davanın Ankara 6. Ağır Ceza Mahkemesi dosyası üzerinden yürütülmesine, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 31/12/2015 tarihinde oybirliğiyle karar verildi.
