@@ -1,0 +1,10 @@
+16. Hukuk Dairesi 2015/9918 E. , 2015/16770 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ : KULLANIM KADASTROSU
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kullanım Kadastrosu güncellemeleri sırasında...Mahallesi çalışma alanında bulunan 755 parsel sayılı 8790 metrekare yüzölçümündeki taşınmaz, kadastro tutanağının beyanlar hanesine, 6831 sayılı Yasa'nın 2/B maddesi uyarınca orman sınırları dışına çıkarıldığı ve (O) ile gösterilen 2814 metrekare yüzölçümündeki bölümünün ...'ün fiili kullanımında bulunduğu şerhi yazılarak Hazine adına tespit edilmiştir. Davacılar ... ve müşterekleri taşınmazın müşterek muristen intikal ettiği ve tüm mirasçıların hak sahibi olduğu iddiasına dayanarak dava açmıştır. Mahkemece yapılan yargılama sonunda 755 nolu parselin krokisinde belirtilen şekilde kök muris ....ün mirasçılarının kendi aralarında haricen yaptıkları rıza-i taksim ve bu yöndeki tarafların mutabakatı dikkate alınarak tapunun beyanlar hanesine krokide belirtilen şekilde (O) ile belirtilen 477,57 m² davalı ... ... (O-1) ile gösterilen 346,38 m² yerin davacı ... ..., (O-2) ile gösterilen 347,48 m² nin davacı ... (..:...), (O-3) ile gösterilen 550,24 m² yerin davacı ... ....., (O-4) ile gösterilen 545,28 m² yerin ölü ... mirasçıları ... ..., ... ..., ... ... ün, (O-5) ile gösterilen 547,05 m² yerin davacı ... (.. .) adlarına ve onların kullanımında olduğunun tapunun beyanlar hanesine yazılmasına, karar verilmiş; hüküm, davalı Hazine vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, 31.12.2015 gününde oybirliği ile karar verildi.
+
+.
