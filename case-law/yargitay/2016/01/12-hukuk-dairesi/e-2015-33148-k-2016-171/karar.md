@@ -1,0 +1,9 @@
+12. Hukuk Dairesi 2015/33148 E. , 2016/171 K.
+
+"İçtihat Metni"
+MAHKEMESİ : İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde tavzihen tetkiki alacaklı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi.... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+...İcra Hukuk Mahkemesi'nin 21.10.2014 tarih ve 2014/...E. - 2014/... K. sayılı kararının alacaklı vekilince temyizi üzerine, Dairemizin 11.05.2015 tarih ve 2015/ Esas – 2015/.. Karar sayılı ilamı ile temyiz itirazlarının reddine, mahkeme kararının onanmasına karar verilmiştir. Alacaklı tarafından yasal sürede karar düzeltme talebinde bulunulması üzerine Dairemizin 22.10.2015 tarih ve 2015/... Esas 2015/... Karar sayılı ilamı ile istemin reddine, 250.00 TL para cezasının adı geçenden alınmasına karar verildiği görülmüştür.
+Alacaklı TMSF vekili tarafından verilen 07.12.2015 tarihli dilekçe üzerine yapılan incelemede; 5411 sayılı Bankacılık Yasasının 140. maddesine göre Fon Bankaları her türlü resim ve harçtan muaftır. Aynı Yasanın 138. maddesi ise, fon hakkında 2004 sayılı İcra İflas Kanunu'nda yazılı tazminat ve para cezalarının uygulanmayacağı düzenlenmiştir. Anılan maddelerde Hukuk Usulü Muhakemeleri Kanununda yer alan para cezalarının fon hakkında uygulanmayacağına dair bir hüküm bulunmadığına göre alacaklı bankanın karar düzeltme isteminin reddi halinde HUMK.nun 442/3. maddesi uyarınca para cezasından sorumlu tutulmasında yasaya aykırılık bulunmamaktadır. Bu nedenle Dairemizin 22.10.2015 tarih ve 2015/...Esas-2015/.... Karar sayılı ilamında para cezasına hükmedilmesinde yasaya aykırılık bulunmadığı anlaşıldığından tavzih isteminin reddi gerekmiştir.
+SONUÇ : Alacaklının tavzih isteminin yukarıda açıklanan nedenlerle (REDDİNE), 11/01/2016 gününde oybirliğiyle karar verildi.
