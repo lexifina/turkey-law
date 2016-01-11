@@ -1,0 +1,5 @@
+11. Ceza Dairesi 2015/9440 E. , 2016/58 K.
+
+"İçtihat Metni"
+Mühür bozma suçundan sanık ... hakkında yapılan yargılama sonucunda; sanığa yüklenen suçtan mahkumiyetine ilişkin ... Asliye Ceza Mahkemesince verilen 21/11/2013 gün 2013/332 Esas, 2013/669 Karar sayılı hükmün sanık tarafından temyizi üzerine Dairemizin 19.10.2015 gün ve 2015/1976-29820 Esas-Karar sayılı ilamıyla verilen bozma kararına karşı Yargıtay Cumhuriyet Başsavcılığı’nın yaptığı itiraz üzerine 05.07.2012 günlü Resmi Gazetede yayımlanarak yürürlüğe giren 6352 sayılı Yasa’nın 99. maddesi ile değişik 5271 sayılı CMK'nun 308. maddesi uyarınca dosya dairemize gönderilmekle gereği görüşüldü:
+Dosya içeriği ve Dairemizin kararındaki gerekçeye göre Yargıtay Cumhuriyet Başsavcılığı’nın itirazları yerinde görülmediğinden KARARIN DÜZELTİLMESİNE YER OLMADIĞINA, 6352 sayılı Yasa ile değişik 5271 sayılı CMK'nun 308/3 maddesi uyarınca itiraz konusunda karar verilmek üzere dosyanın Yargıtay Ceza Genel Kurulu’na gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığı'na TEVDİİNE, 11.01.2016 gününde oybirliği ile karar verildi.
