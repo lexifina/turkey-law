@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2015/12166 E. , 2016/56 K.
+
+"İçtihat Metni"5411 sayılı Kanuna aykırılık suçundan sanık ...'ın yapılan yargılanması sırasında;... Asliye Ceza Mahkemesiyle... Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve ... Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... Ağır Ceza Mahkemesinin 06/07/2015 gün ve 2015/288 E. 2015/303 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 11/01/2016 tarihinde oybirliğiyle karar verildi.
