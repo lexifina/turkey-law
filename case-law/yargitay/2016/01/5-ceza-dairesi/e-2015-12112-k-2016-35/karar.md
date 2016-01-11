@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2015/12112 E. , 2016/35 K.
+
+"İçtihat Metni"Dolandırıcılık, şantaj ve özel hayatın gizliliğini ihlal suçlarından sanık ...'in yapılan yargılanması sırasında;... Asliye Ceza Mahkemesiyle... Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve... Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen... Asliye Ceza Mahkemesinin 22/06/2015 gün ve 2015/502 E. 2015/450 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 11/01/2016 tarihinde oybirliğiyle karar verildi.
