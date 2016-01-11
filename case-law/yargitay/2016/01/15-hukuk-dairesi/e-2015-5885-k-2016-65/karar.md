@@ -1,0 +1,8 @@
+15. Hukuk Dairesi 2015/5885 E. , 2016/65 K.
+
+"İçtihat Metni"Davacı ile davalı . arasındaki davadan dolayı Asliye Ticaret Mahkemesince verilen gün ve sayılı hükmün Yargıtayca incelenmesi davalı vekili tarafından istenilmekle dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+
+- K A R A R -
+
+Mahkemece, dosyalar arasında bağlantı bulunduğundan dava dosyası ile Asliye Ticaret Mahkemesi'nin 2014/ Esas sayılı dosyasının birleştirilmesine karar verilmiş, verilen karar davalı vekilince temyiz edilmiştir. 6100 sayılı HMK'nın 168. maddesinde “Aynı yargı çevresinde yer alan aynı düzey ve sıfattaki hukuk mahkemelerinde görülmekte olan davalar yönünden verilen birleştirme ve ayırma hususundaki ilk derece mahkemesi kararlarına karşı istinaf yoluna; bölge adliye mahkemesi kararları hakkında ise temyiz yoluna, ancak hükümle birlikte gidilebilir. Şu kadar ki, bu husus tek başına, bölge adliye mahkemesinde hükmün kaldırılarak esastan incelenme; Yargıtayda ise bozma sebebi teşkil etmez.” düzenlemesi mevcuttur. HMK'nın 168. maddesi gereğince birleştirme kararları ancak hükümle birlikte temyiz edilebilir. Dosya kapsamında verilen bir hüküm bulunmadığı ve sadece birleştirme kararının temyiz edildiği anlaşılmakla birleştirme kararına karşı temyiz yoluna başvurulamayacağından davalının temyiz talebinin reddine karar verilmesi gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle davalının temyiz isteminin, birleştirme kararının tek başına temyiz edilememesi nedeni ile REDDİNE, ödediği temyiz peşin ve Yargıtay başvurma harçlarının istek halinde temyiz eden davalıya geri verilmesine, 11.01.2016 gününde oybirliğiyle karar verildi.
