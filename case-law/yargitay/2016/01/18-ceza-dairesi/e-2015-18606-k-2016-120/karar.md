@@ -1,0 +1,9 @@
+18. Ceza Dairesi 2015/18606 E. , 2016/120 K.
+
+"İçtihat Metni"
+
+KARAR
+Hakaret ve tehdit suçlarından sanık ...'ün, 5237 sayılı Türk Ceza Kanunu'nun 125/1, 125/4, 106/1-2, 62 (iki kez) ve 52/2 (iki kez), maddeleri uyarınca 2.320 Türk lirası adli para cezası ve 500 Türk lirası adli para cezası ile cezalandırılmasına, 5271 sayılı Ceza Muhakemesi Kanunu'nun 231/5. maddesi gereğince hakaret suçu yönünden verilen 2.320 Türk lirası adli para cezasına ilişkin hükmün açıklanmasının geri bırakılmasına dair Torbalı 1. Asliye Ceza Mahkemesinin 24/04/2014 tarih ve 2013/188 esas, 2014/369 sayılı kararının, Adalet Bakanlığı tarafından kanun yararına bozulmasının istenilmesi üzerine, Yargıtay Cumhuriyet Başsavcılığının 03.02.2015 gün ve 32710 sayılı tebliğnamesiyle dava dosyası Dairemize gönderilmekle incelendi:
+İstem yazısında: “Dosya kapsamına göre, Torbalı 1. Asliye Ceza Mahkemesince verilen kararın gerekçe kısmında, sanık hakkında her iki suçtan hükmün açıklanmasının geri bırakılması koşullarının oluştuğunun kabul edildiği nazara alındığında, hakaret suçundan hükmedilen adli para cezası için hükmün açıklanmasının geri bırakılmasına karar verildiği halde, sanık hakkında tehdit suçundan hükmedilen adli para cezası için hükmün açıklanmasının geri bırakılmasına karar verilmeyerek çelişki yaratılmasında isabet görülmemiştir” denilmektedir.
+GEREĞİ DÜŞÜNÜLDÜ:
+İddianamede açıklanan eylemlere, 2797 sayılı Yargıtay Kanunu'na 6752 sayılı Kanun'un 27. maddesi ile eklenen Geçici 14. madde uyarınca oluşturulan Birinci Başkanlık Kurulu'nca hazırlanan ve 22/01/2015 tarih ve 29244 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 19/01/2015 tarih ve 2015/8 sayılı iş bölümü kararına ve kanun yararına bozma talebinin kapsamının tehdit suçuna ilişkin olması ile tebliğname tarihine göre, işin incelenmesi Yüksek 4. Ceza Dairesi'nin görevine girdiğinden, Dairemizin GÖREVSİZLİĞİNE, dosyanın 4. Ceza Dairesi'ne gönderilmesine, 11.01.2016 tarihinde oy birliğiyle karar verildi.
