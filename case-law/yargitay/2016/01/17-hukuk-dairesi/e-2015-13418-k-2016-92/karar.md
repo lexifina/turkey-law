@@ -1,0 +1,5 @@
+17. Hukuk Dairesi 2015/13418 E. , 2016/92 K.
+
+"İçtihat Metni"Davacılar ..., ..., ... ve ... ile davalılar ..., ..., ...., ..., ..., ... arasındaki dava hakkında .... Asliye Hukuk Mahkemesi'nce verilen 22/02/2013 gün ve 2010/132 Esas 2013/68 Karar sayılı hükmün, Dairemizin 12/05/2015 gün ve 2013/18368 Esas 2015/7358 Karar sayılı ilamı ile bozulmasına karar verilmiş olup, süresi içinde davalılar ... ve .... vekili tarafından kararın düzeltilmesi istenilmiş olmakla, dosya incelendi, gereği düşünüldü:
+- K A R A R -
+Dosya içeriğine, Yargıtay ilamında benimsenen gerektirici sebeplere göre 6100 Sayılı HMK.nin geçici 3.maddesinin 2.fıkrası delaletiyle 1086 Sayılı HUMK.nin 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteğinin REDDİNE, aynı Yasanın 442. maddesi uyarınca 265,00 TL para cezasının davalılar ... ve ...'nden alınarak Hazineye gelir kaydettirilmesine ve aşağıda dökümü yazılı 3,20 TL kalan red harcının karar düzeltme isteyen davalılar ... ve ....'nden alınmasına 11.1.2016 tarihinde oybirliğiyle karar verildi.
