@@ -1,0 +1,9 @@
+21. Ceza Dairesi 2015/5452 E. , 2016/32 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : Mahkumiyet
+
+Sanığın, suça konu 25.04.2009 tarihli ve 2.110 TL bedelli, 31.05.2009 tarihli ve 2090 TL bedelli iki adet çeki, imza yetkisi olmamasına rağmen keşide etmek suretiyle daha önce yaptığı alışveriş nedeni ile müşteki .... Ltd. Şirketine verdiğinin iddia ve kabul olunması ile sanığın,...'nın kendisine verdiği vekalet ile şirketi yönettiği, çek keşide etme yetkisi olduğu düşüncesiyle suça konu çekleri imzaladığı şeklindeki savunmasına göre; sanığın çekleri keşide ederken suç kastıyla davrandığının kuşkuya yer vermeyecek şekilde tespiti için; ... ve...'in tanık sıfatıyla beyanına başvurularak, söz konusu alışverişin şirket adına yapılıp yapılmadığı ve daha önceden sanığın bu şekilde çek keşide edip etmediği ile suça konu çeklerle ilgili sözlü muvafakatlarının olup olmadığının sorulması ve temyiz dilekçesinde bahsi geçen ... Ağır Ceza Mahkemesi'nin 2010/256 Esas ve 2010/337 Karar sayılı dosyanın incelenmesi, tüm deliller toplandıktan sonra sonucuna göre sanığın suç kastıyla hareket edip etmediğinin ve hukuki durumunun takdiri ve değerlendirilmesi gerektiği gözetilmeden eksik soruşturmayla yazılı şekilde mahkumiyet hükmü tesis edilmesi,
+Kabule göre de; T.C. Anayasa Mahkemesi'nin, TCK’nın 53. maddesine ilişkin olan, 2014/140 Esas ve 2015/85 Karar sayılı iptal kararının 24.11.2015 gün ve 29542 sayılı Resmi Gazetede yayımlanmış olmasından kaynaklanan zorunluluk,
+Bozmayı gerektirmiş olup sanık müdafiinin temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca isteme aykırı olarak BOZULMASINA, 11.01.2016 gününde oybirliği ile karar verildi.
