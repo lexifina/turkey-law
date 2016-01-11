@@ -1,0 +1,13 @@
+14. Hukuk Dairesi 2015/5110 E. , 2016/51 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Davacı vekili tarafından, 26.02.2010 gününde verilen dilekçe ile mirasçılık belgesi verilmesi istenmesi üzerine yapılan duruşma sonunda; talebin reddine dair verilen 06.05.2014 günlü hükmün Yargıtayca incelenmesi davacı ... vekili tarafından istenilmekle süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+_ K A R A R _
+Dava, ..... Asliye Hukuk Mahkemesinin 2004/547 Esas sayılı dosyasında 01.03.2006 tarihinde verilen yetki belgesine göre kayıt maliki "........."ın mirasçılık belgesinin çıkartılması için verilen yetki belgesine dayanılıp bu şahsın ....... olduğu beyan edilerek açılan mirasçılık belgesi verilmesi istemine ilişkindir.
+Mahkemece, nüfus müdürlüğünün 10.02.2014 tarihli ve 212 sayılı cevabi yazısına göre kök muris ........, eşi ...... ve oğlu ............'in nüfus kayıtlarında yer alan ölüm araştırmasının 5490 sayılı Nüfus Hizmetleri Kanununun 33. maddesi gereğince gerekli tahkikatın yapılamadığının bildirildiği bu kişilerin ölüm kaydı kütüklere işlenmedikçe veya mahkeme hükmü ile kişinin ölmüş olduğu belirlenmedikçe dar yetkili sulh hukuk mahkemesince kişinin sağ olduğunun kabul edilmesi gerektiği gerekçesiyle talebin reddine karar verilmiştir.
+Hükmü, davacı vekili temyiz etmiştir.
+TMK'nın 30. maddesinde doğum ve ölümün nüfus sicilindeki kayıtlarla ispat olunabileceği, nüfus kütüklerinde kayıt bulunmaması veya bulunan kaydın doğru olmadığının anlaşılması halinde gerçek durumun her türlü delille kanıtlanabileceği belirtilmiştir. Hukukumuzda çekişmeli yargıya tabi davalarda taraflarca hazırlama ilkesi geçerli olup, hakim tarafların talepleriyle bağlıdır. Hakim, talepte bulunan tarafların iddia ettiği olaylar ve ileri sürdüğü deliller ile yetinerek karar vermek zorundadır. Çekişmesiz yargıya tabi davalarda ise re'sen araştırma prensibi egemendir. Hasımsız açılan ve çekişmesiz yargıya tabi olan davalarda verilen kararlar kesin hüküm teşkil etmediği gibi bu kararlar açılacak bir iptal davası sonucunda değiştirilebilir veya ortadan kaldırılabilir.
+Somut olaya gelince; mirasçılık belgesi istenen .....'in ve eşi ...... ile oğlu ........'in vefatının tespiti için dava açmak üzere davacı vekiline süre ve yetki verilerek sonucuna göre bir karar verilmesi gerekir.
+Mahkemece, belirtilen husus gözetilmeden yazılı şekilde hüküm kurulması doğru görülmemiş, bu sebeple kararın bozulması gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA, peşin harcın istek halinde yatıran iadesine, 11.01.2016 gününde oybirliği ile karar verildi.
