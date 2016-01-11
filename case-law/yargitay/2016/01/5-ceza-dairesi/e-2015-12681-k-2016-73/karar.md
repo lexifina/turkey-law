@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2015/12681 E. , 2016/73 K.
+
+"İçtihat Metni"Banka veya kredi kartlarının kötüye kullanılması suçundan sanık ...'ın yapılan yargılanması sırasında;...Ağır Ceza Mahkemesiyle ... Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve ... Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... Asliye Ceza Mahkemesinin 17/09/2015 gün ve 2015/877 E. 2015/691 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 11/01/2016 tarihinde oybirliğiyle karar verildi.
