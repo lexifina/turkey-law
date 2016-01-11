@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2015/12162 E. , 2016/37 K.
+
+"İçtihat Metni"Dolandırıcılık suçundan sanık ...'in yapılan yargılanması sırasında; ... Asliye Ceza Mahkemesiyle ...Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve .... Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ...Ağır Ceza Mahkemesinin 05/08/2014 gün ve 2014/251 E. 2014/192 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 11/01/2016 tarihinde oybirliğiyle karar verildi.
