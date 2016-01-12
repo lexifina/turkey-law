@@ -1,0 +1,15 @@
+{
+  "court": "Yargıtay",
+  "chamber": "14. Ceza Dairesi",
+  "chamber_as_listed": "14. Ceza Dairesi",
+  "esas_no": "2014/1102",
+  "karar_no": "2016/80",
+  "decision_date": "2016-01-12",
+  "source_system": "Yargıtay Karar Arama",
+  "source_url": "https://karararama.yargitay.gov.tr/getDokuman?id=226922900",
+  "source_id": "226922900",
+  "source_sha256": "134a553cce53be720531ddf6e27d2751f2995d19247af5ac3dd20d03124bd380",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row yargitay:226922900)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published by the Yargıtay (names replaced by \"...\")"
+}
