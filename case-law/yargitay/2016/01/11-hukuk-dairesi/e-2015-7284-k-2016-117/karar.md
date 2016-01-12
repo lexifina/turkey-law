@@ -1,0 +1,13 @@
+11. Hukuk Dairesi 2015/7284 E. , 2016/117 K.
+
+"İçtihat Metni"MAHKEMESİ : ........
+TARİHİ : 16/04/2014
+NUMARASI : 2010/103-2014/46
+
+Taraflar arasında görülen davada ..... Mahkemesi’nce verilen 16/04/2014 gün ve 2010/103-2014/46 sayılı kararı bozan Daire’nin 23/10/2014 gün ve 2014/13927-2014/16396 sayılı kararı aleyhinde davalı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği görüşülüp düşünüldü:
+Davacı vekili, müvekkilinin yonca ekimi yaptığı taşınmazlarının davalı nezdinde sigortalı olduğunu, taşınmazların bulunduğu Tutak İlçesi'nde 05-06.06.2010 tarihinde dolu yağışı meydana geldiğini, sigorta eksperlerince yapılan incelemede hasar tespit edilmemiş ise de, İl ve Tutak AMahkemesi'nce mahsulün zarar gördüğünün tespit edildiğini, taşınmazlarda verim düşüklüğü meydana geldiğini ileri sürerek 58.208 TL'nin dava tarihinden itibaren yasal faiziyle birlikte davalıdan tahsilini talep ve dava etmiştir.
+Davalı vekili, müvekkili tarafından yapılan ekspertiz incelemesinde dolu hasarına rastlanmadığını, gübreleme ve ilaçlama eksikliği nedeniyle verim düşüklüğü tespit edildiğini, taşınmazda bakım eksiğinin bulunduğunu savunarak davanın reddini istemiştir.
+Mahkemece, kısmen kabulüne dair verilen karar, davalı vekilinin temyiz istemi üzerine Dairemizce bozulmuştur.
+Bu kez davalı vekili karar düzeltme isteminde bulunmuştur.
+Yargıtay ilamında benimsenen gerektirici sebeplere, duruşma için gerekli tebligat giderinin yatırılmamış olması nedeniyle 6100 sayılı Kanun'un geçici 3/2. maddesi delaletiyle uygulanması gereken HUMK'nın 3156 sayılı Kanun ile değişik 438/1 maddesi gereğince duruşma isteğinin reddedilmiş olmasına göre, davalı vekilinin HUMK’nın 440. maddesinde sayılan hallerden hiçbirini ihtiva etmeyen karar düzeltme isteğinin reddi gerekir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davalı vekilinin karar düzeltme isteğinin HUMK’nın 442. maddesi gereğince REDDİNE, aşağıda yazılı bakiye 3,20 TL karar düzeltme harcının ve 3506 sayılı Yasa ile değiştirilen HUMK'nın 442/3. maddesi hükmü uyarınca takdiren 265,00 TL para cezasının karar düzeltilmesini isteyenden alınarak hazineye gelir kaydedilmesine, 12/01/2016 tarihinde oybirliğiyle karar verildi.
