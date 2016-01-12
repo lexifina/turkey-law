@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2015/13719 E. , 2016/224 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm : CMK'nın 231/11. maddesi uyarınca açıklanan; TCK’nın 455/1-son, 59/2. maddeleri uyarınca mahkumiyet
+
+Taksirle öldürme suçundan sanığın mahkûmiyetine ilişkin hüküm, sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanık hakkında Konya 3. Asliye Ceza Mahkemesi'nin 2008/1269 E, 2009/512 K. sayılı 20/04/2009 tarihli kararıyla hükmün açıklanmasının geri bırakılmasına karar verildiği, kararın 30/04/2009 tarihinde kesinleştiği, bu tarih itibariyle zamanaşımı süresinin durduğu, denetim süresi içinde hakaret, tehdit ve kasten yaralama suçlarını işlediğinden sanık hakkında ...Sulh Ceza Mahkemesi'nde yapılan yargılama sonunda mahkumiyet kararı verildiği ve ikinci suç tarihi olan 24/01/2013 tarihi itibariyle zamanaşımı süresinin yeniden işlemeye başladığı anlaşılmakla,
+Sanığa isnat edilen ve daha ağır bir suçu oluşturma ihtimali bulunmayan eylem 765 sayılı TCK’nın 455/1-son maddesinde yaptırıma bağlanmış olup, anılan suç aynı Kanunun 102/4. maddesi uyarınca 5 yıllık zamanaşımına tabidir. Kesen nedenlerin varlığı halinde süre yeniden işlemekte ise de, bu süre 104/2. maddesi uyarınca en fazla yarı oranında uzayacağından, suç tarihi olan 28/05/2004 tarihinden itibaren 765 sayılı TCK’nın 102/4 ve 104/2. maddelerinde öngörülen 7 yıl 6 aylık zamanaşımı durma nedeni de dikkate alındığında inceleme tarihinden önce gerçekleşmiş olmakla, hükmün gerçekleşen zamanaşımı nedeniyle 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK’un 321. maddesi gereğince BOZULMASINA, aynı Kanunun 322. maddesinin verdiği yetkiye dayanılarak, 765 sayılı TCK’nın 102/4, 104/2 ve 5271 sayılı CMK’nın 223/8. maddeleri gereğince kamu davasının DÜŞMESİNE, 12/01/2016 tarihinde oybirliğiyle karar verildi.
