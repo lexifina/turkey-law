@@ -1,0 +1,14 @@
+9. Ceza Dairesi 2015/6892 E. , 2016/62 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza
+Suç : Kenevir ekme, kullanmak için uyuşturucu madde bulundurma
+Hüküm : 1- TCK'nın 191/2-4-5. maddesi uyarınca denetimli serbestlik tedbiri 2- 2313 sayılı Kanunun 23/son, TCK'nın 62, 58, 54, 63. maddeleri uyarınca mahkumiyet, müsadere
+
+Dosya incelenerek gereği düşünüldü:
+1- Kullanmak için uyuşturucu madde bulundurma suçundan verilen karara ilişkin incelemede;
+Yargıtay Ceza Genel Kurulunun, Dairemizce de benimsenen 20.03.2012 tarih ve 2011/785-2012/101 sayılı kararında açıklandığı üzere; “kullanmak için uyuşturucu veya uyarıcı madde satın alma, kabul etme veya bulundurma” suçundan dolayı, TCK'nın 191. maddesinin 2. fıkrası gereğince verilen “tedavi ve denetimli serbestlik tedbiri uygulanmasına” ilişkin kararın, sözü edilen fıkraya 6217 sayılı Kanunla eklenen cümlenin yürürlüğe girdiği 14.04.2011 tarihinden önce ya da sonra verilip verilmediğine bakılmaksızın, temyiz değil itiraz kanun yoluna tabi olması nedeniyle, temyiz incelemesine yer olmadığına, gereğinin yetkili ve görevli itiraz merciince yerine getirilmesine,
+2- Kenevir ekme suçundan kurulan hükme ilişkin temyiz incelemesinde;
+TCK'nın 53/1. maddesindeki hak yoksunluklarının hapis cezasına mahkumiyetin kanuni sonucu olması itibariyle, kararda belirtilmemiş olsa dahi, infaz aşamasında kendiliğinden dikkate alınması mümkün görülmüştür.
+Yapılan yargılama sonunda toplanan deliller karar yerinde incelenip, sanığın sübutu kabul, olay niteliğine ve kovuşturma sonuçlarına uygun şekilde vasfı tayin edilmiş, cezayı azaltıcı sebebin niteliği taktir kılınmış, savunmaları inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre verilen hükümde eleştiri ve düzeltme nedeni dışında bir isabetsizlik görülmemiş olduğundan, sanığın yerinde görülmeyen diğer temyiz itirazlarının reddine, ancak;
+Tekerrüre esas başka mahkumiyetinin bulunduğu gözetilmeden ceza kararnamesi ile verilen önceki mahkumiyetinin mükerirliğe esas alınması,
+Kanuna aykırı olup, hükmün bu nedenle BOZULMASINA, bu hususun yeniden yargılama yapılmaksızın CMUK'nın 322. maddesine göre düzeltilmesi mümkün bulunduğundan, hüküm fıkrasının TCK'nın 58. maddesinin uygulanmasına ilişkin 6. paragrafının çıkarılarak yerine "... Asliye Ceza Mahkemesinin 20.09.2005 tarih, 2004/223 esas, 2005/575 karar sayılı ilamı ile görevi yaptırmamak için direnme suçundan erteli 495.00 TL adli para cezası mahkumiyeti nedeniyle mükerrir olan sanık hakkında TCK'nın 58/6-7. maddeleri gereğince mükerrirlere özgü infaz rejiminin ve cezanın infazından sonra denetimli serbestlik tedbirinin uygulanmasına" ibaresinin eklenmesi ve sanığın CMUK'nın 326/son maddesi uyarınca tekerrürde kazanılmış hakkı saklı tutularak tekerrür uygulamasında ceza kararnamesiyle verilmiş olan 194 TL cezanın esas alınması suretiyle, diğer yönleri usul ve kanuna uygun olan hükmün DÜZELTİLEREK ONANMASINA, 12.01.2016 tarihinde oybirliğiyle karar verildi.
