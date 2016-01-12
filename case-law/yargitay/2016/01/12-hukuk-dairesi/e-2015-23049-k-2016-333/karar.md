@@ -1,0 +1,10 @@
+12. Hukuk Dairesi 2015/23049 E. , 2016/333 K.
+
+"İçtihat Metni"
+MAHKEMESİ : İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki alacaklı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+Alacaklının, borçlunun ipotek hakkı üzerine haciz konulması talebinin icra müdürlüğünce reddi üzerine, alacaklının memurluk kararının iptali talebiyle icra mahkemesine başvurduğu, mahkemece, istemin reddine karar verildiği anlaşılmıştır.
+Türk Medeni Kanunu'nun 881 ve devamı maddelerinde düzenlenmiş olan ipotek, kişisel bir alacağın teminat altına alınması amacını güden ve bir taşınmazın değerinden alacaklının alacağını elde etmesi olanağını sağlayan sınırlı bir ayni haktır. Haciz ise, kesinleşmiş bir icra takibinin konusu olan belli bir para alacağının ödenmesini sağlamak için, bu yolda talepte bulunan alacaklı lehine, söz konusu alacağı karşılayacak miktar ve değerdeki borçluya ait mal ve haklara, icra müdürü tarafından el konulmasıdır (Baki Kuru el kitabı sayfa 357). Sınırlı ayni hakların haczi mümkün olduğundan, sınırlı ayni hak niteliğinde olan borçlunun sahip bulunduğu bir ipotek hakkı da haczedilebilir. Haczin tamamlanması için ipotek hakkının haczedildiğinin tapu siciline şerh verilmesi yeterlidir. İpotek hakkının haczedilemeyeceğine ilişkin yasal bir engel de bulunmamaktadır. Bu durumda, ipotek hakkının haczedilmesinde yasaya uymayan bir yön bulunmamaktadır.
+O halde mahkemece şikayetin kabulüne karar verilmesi gerekirken yazılı gerekçeyle istemin reddi yönünde hüküm tesisi isabetsizdir.
+SONUÇ : Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 12.01.2016 gününde oybirliğiyle karar verildi.
