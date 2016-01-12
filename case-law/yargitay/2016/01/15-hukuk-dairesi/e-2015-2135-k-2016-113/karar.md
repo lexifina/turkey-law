@@ -1,0 +1,14 @@
+15. Hukuk Dairesi 2015/2135 E. , 2016/113 K.
+
+"İçtihat Metni"Mahkemesi : Asliye Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı hükmün temyizen tetkiki davalı vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+
+- K A R A R -
+
+Dava, eser sözleşmesinden kaynaklanan iş bedelinin ve tespit giderlerinin davalı taraftan tahsili istemine ilişkin olup, mahkemenin; davanın kısmen kabulüne dair kararı davalı vekili tarafından temyiz edilmiştir.
+1-Dosyadaki yazılara, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere ve özellikle delillerin takdirinde bir isabetsizlik bulunmamasına göre davalı vekilinin aşağıdaki bendin kapsamı dışında kalan sair temyiz itirazları yerinde görülmemiş, reddi gerekmiştir.
+2-Davalı vekilinin diğer temyiz itirazlarına gelince;
+Davacı yüklenici davasında 34.500,00 TL tutarındaki iş bedeli alacağı ile yaptırmış olduğu tespit dosyasındaki harcama tutarı olan 503,00 TL'nin davalıdan tahsilini istemiş, mahkemece; davanın kısmen kabulüyle 34.500,00 TL tutarındaki iş bedeli alacağının ve 303,00 TL tespit giderinin davalıdan tahsiline karar verilmiştir.
+Davacı tarafından davadan önce “delil tesbiti” isteminde bulunulmuş ve istemi kabul edilerek Sulh Hukuk Mahkemesi'nce delil tespiti yapılmış ve mahkemenin 2013/ Değişik iş esas sayılı dosyasına bilirkişi kurulu raporu sunulmuştur. Delil tespiti dosyası kapsamından; davacı tarafından 331,30 TL delil tespiti gideri yaptığı anlaşılmaktadır. Mahkemece, davacı yanca yapılan delil tespiti gideri yargılama giderlerine katılmamış, aksine dava konusu iş bedeli alacağına katılarak hüküm altına alınmıştır. Oysa, 22.03.1976 tarih ve 1/1 sayılı Yargıtay İçtihadı Birleştirme Kararı gereğince davanın açılmasından önce yapılan delil tespit giderleri yargılama giderlerinden sayılmaktadır. Bu içtihat 6100 sayılı Yasa'nın yürürlüğe girmesinden sonra da bir değişikliğe uğramamış olup geçerliliğini sürdürmektedir. 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 400-406. maddeleri uyarınca yapılan delillerin tespitine ilişkin giderler, aynı Kanun'un 323-333 maddelerinde yer alan yargılama giderlerindendir. Mahkemece, delil tespiti giderlerinin yargılama giderleri kapsamında değerlendirilerek (mahkemece bozmadan önceki kararda tespit giderlerinin 301,30 TL olduğunun kabul edildiği de gözetilerek) hüküm kurulması gerekirken yazılı şekilde müddeabihe eklenerek hüküm altına alınması doğru olmamış, açıklanan nedenle kararın bozulması gerekmiştir.
+SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle davalı vekilinin sair temyiz itirazlarının reddine, 2. bent uyarınca diğer temyiz itirazlarının kabulüyle kararın BOZULMASINA, ödediği temyiz peşin harcının istek halinde temyiz eden davalıya geri verilmesine, karara karşı tebliğ tarihinden itibaren 15 gün içinde karar düzeltme isteminde bulunulabileceğine 12.01.2016 gününde oybirliğiyle karar verildi.
