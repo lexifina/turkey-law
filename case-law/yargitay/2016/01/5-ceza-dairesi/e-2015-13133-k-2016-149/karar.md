@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2015/13133 E. , 2016/149 K.
+
+"İçtihat Metni"Resmi belgede sahtecilik ve suç eşyasının satın alınması veya kabul edilmesi suçlarından sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; ... Asliye Ceza Mahkemesiyle ... Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+... Ağır Ceza Mahkemesinin itiraz üzerine verdiği 17/06/2015 gün ve 2015/189 Değişik İş sayılı kararın zımni görevsizlik kararı niteliğinde olduğu gözetilerek yapılan incelemede;
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine, CMK'nın 225/1. maddesi hükmüne ve ... Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... Asliye Ceza Mahkemesinin 09/04/2015 gün ve 2006/83 E. 2015/254 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 12/01/2016 tarihinde oybirliğiyle karar verildi.
