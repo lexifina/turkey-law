@@ -1,0 +1,6 @@
+4. Hukuk Dairesi 2015/14509 E. , 2016/254 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalı ... ve diğerleri aleyhine 23/08/2012 gününde verilen dilekçe ile manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın reddine dair verilen 25/03/2015 günlü kararın Yargıtay’ca incelenmesi davacı vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dosyadaki yazılara; özellikle dairemizce verilen 20/05/2014 gün, 2013/12992 esas, 2014/8148 karar sayılı bozma kararımız öncesi yargılama ve bozmamıza karşı davacı tarafça istenen karar düzeltme aşamasında ceza davasından hiç söz edilmediği de nazara alındığında, mahkemece bozmaya uyulmakla davalılar lehine usuli kazanılmış hak oluştuğu; kararın bozmaya uygun olmasına, delillerin değerlendirilmesinde bir isabetsizlik bulunmamasına göre, yerinde bulunmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan kararın ONANMASINA ve aşağıda yazılı onama harcının temyiz edene yükletilmesine 12/01/2016 gününde oybirliğiyle karar verildi.
