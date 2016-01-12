@@ -1,0 +1,5 @@
+14. Ceza Dairesi 2015/9118 E. , 2016/83 K.
+
+"İçtihat Metni"
+Sanık ... hakkında çocuk düşürtme suçundan yapılan yargılama sonunda; atılı eylemlerin mağdurları ..., ... ve ... yönünden mahkûmiyetine dair Asliye Ceza Mahkemesinden verilen 02.10.2012 gün ve ... Esas, ... Karar sayılı hükümlerin sanık müdafiince de temyizi üzerine, Dairemizin 17.02.2015 gün ve ... Esas, ... sayılı onama Kararına karşı, Yargıtay Cumhuriyet Başsavcılığının 19.11.2015 gün ve ... sayılı itiraznamesi ile 6352 sayılı Kanunun 99. maddesi ile eklenen 5271 sayılı CMK'nın 308. maddesinin iki ve üçüncü fıkraları gereğince itiraz etmesi üzerine dosya Daireye gönderilmekle incelenerek gereği düşünüldü:
+Dairemizin 17.02.2015 gün ve ... Esas, ... Karar sayılı onama kararı usul ve kanuna uygun olup, Yargıtay Cumhuriyet Başsavcılığı tarafından ileri sürülen itiraz nedenleri yerinde görülmediğinden REDDİ ile, dosyanın Yargıtay Ceza Genel Kurulunca incelenmesi için Yargıtay Birinci Başkanlığına gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına tevdiine, 12.01.2016 tarihinde oybirliğiyle karar verildi.
