@@ -1,0 +1,5 @@
+17. Hukuk Dairesi 2015/13356 E. , 2016/220 K.
+
+"İçtihat Metni"Davacılar ..., ... ve ... ile davalılar ..., ... ve .... arasındaki dava hakkında ... Asliye Hukuk Mahkemesi’nden verilen 07/05/2013 gün ve 2011/267-2013/266 Esas-Karar sayılı kararı ile kısmen kabulüne dair verilen hükmün, Dairemizin 30.03.2015 gün ve 2013/18350 – 2015/5049 Esas-Karar sayılı kararı ile bozulmasına karar verilmişti. Süresi içerisinde davalılar ... vekili ve ... vekili tarafından kararın düzeltilmesi istenilmiş olmakla, dosya incelendi,gereği düşünüldü;
+- K A R A R -
+Dosya içeriğine, Yargıtay ilamında benimsenen gerektirici sebeplere göre 6100 sayılı HMK.nun geçici 3.maddesi 2.fıkrası delaletiyle 1086 sayılı HUMK.nun 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteğinin REDDİNE, aynı Yasanın 442. maddesi uyarınca 265,00'er TL para cezasının davalılar ... ve ...'dan alınarak Hazineye gelir kaydettirilmesine ve 492 sayılı Harçlar Yasasının 13/J maddesi uyarınca davalı ...'nden harç alınmamasına, aşağıda dökümü yazılı 3,20 TL kalan red harcının karar düzeltme isteyen davalı ...'dan alınmasına 12.1.2016 tarihinde oybirliğiyle karar verildi.
