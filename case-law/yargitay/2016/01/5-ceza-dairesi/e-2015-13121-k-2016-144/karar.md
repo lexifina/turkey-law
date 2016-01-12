@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2015/13121 E. , 2016/144 K.
+
+"İçtihat Metni"Silahla tehdit, ruhsatsız ateşli silahlarla mermileri satın alma veya taşıma veya bulundurma ve korku, kaygı veya panik yaratabilecek tarzda silahla ateş etme suçlarından sanık ...'ın yapılan yargılanması sırasında; ... Asliye Ceza Mahkemesiyle... Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve ... Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... Ağır Ceza Mahkemesinin 19/10/2015 gün ve 2015/223 E. 2015/57 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 12/01/2016 tarihinde oybirliğiyle karar verildi.
