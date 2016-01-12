@@ -1,0 +1,10 @@
+12. Hukuk Dairesi 2015/22263 E. , 2016/396 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki alacaklı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+Alacaklı tarafından üç adet bonoya dayalı olarak başlatılan kambiyo senetlerine mahsus haciz yolu ile takibe karşı borçlunun, yetkiye ve imzaya itirazlarını belirterek icra mahkemesine başvurduğu, mahkemece dosya üzerinden yapılan inceleme ile yetki itirazının kabulüne karar verildiği anlaşılmaktadır. HMK'nın 17. maddesi şartları oluşmadığından alacaklının yetki sözleşmesi ile ilgili sair temyiz itirazları yerinde değil ise de;
+İİK.nun 50.maddesi göndermesiyle uygulanması gereken, HMK'nun 6.maddesi uyarınca bonoya dayalı takibin borçlunun ikametgahının bulunduğu yerdeki genel yetkili icra dairesinde, bonoda öngörülen ödeme yerinde, 6102 Sayılı TTK'nun 777/3. maddesine göre ödeme yeri gösterilmeyen bonoda tanzim yerinin ödeme yeri olduğunun kabulü gerekeceğinden, bononun tanzim yerinde icra takibi yapılabilir.
+Somut olayda, takibe konu bonoların incelenmesinde, tanzim yerinin ... olup, buna göre yukarıda açıklandığı üzere bononun tanzim (düzenleme) yerinde de takip yapılabileceğinden alacaklının ... icra dairesinde takip yapmasında bir usulsüzlük bulunmamaktadır.
+O halde, mahkemece, yetki itirazın açıklanan nedenle reddi ile borçlunun diğer itirazlarının incelenmesi ile oluşacak sonuca göre karar verilmesi gerekirken yetki itirazının kabulü yönünde hüküm tesisi isabetsizdir.
+SONUÇ : Alacaklının temyiz itirazlarının kısmen kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 12.01.2016 gününde oybirliğiyle karar verildi.
