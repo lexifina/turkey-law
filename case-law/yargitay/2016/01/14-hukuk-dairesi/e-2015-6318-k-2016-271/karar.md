@@ -1,0 +1,13 @@
+14. Hukuk Dairesi 2015/6318 E. , 2016/271 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacılar vekili tarafından, davalı aleyhine 25.11.2011 gününde verilen dilekçe ile mirasın hükmen reddi istenmesi üzerine yapılan duruşma sonunda; davanın reddine dair verilen 20.11.2012 günlü hükmün Yargıtayca incelenmesi davacılar vekili tarafından istenilmekle süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+_ K A R A R _
+Davacı vekili, davalı SGK Başkanlığı tarafından 13.04.2007 tarihinde vefat eden davacıların murisi .... (......) hakkında ...... İş Mahkemesinde 2009/420 Esas sayılı dosya ile 29.762,96 TL kurum zararı olduğundan bahisle dava açıldığını, terekesinin borca batık olduğunu ve herhangi bir malvarlığının da bulunmadığını belirterek muris .... .... (.....) terekesinin borca batık olduğunun tespitine ve mirasın hükmen reddine karar verilmesini istemiştir.
+Davalı vekili, davanın öncelikle hak düşürücü süre nedeniyle reddi gerektiğini savunmuştur.
+Mahkemece, davanın reddine karar verilmiştir.
+Hüküm, davacılar vekili tarafından temyiz edilmiştir.
+Dava, Türk Medeni Kanununun 605/2 maddesinde yer alan "ölümü tarihinde mirasbırakanın ödemeden aczi açıkça belli veya resmen tespit edilmiş ise miras reddedilmiş sayılır." hükmü gereğince mirasın hükmen reddine (terekenin borca batık olduğunun tespitine) ilişkindir. Bu maddeye dayanan talepler süreye tabi olmayıp, mirasçıların iyiniyetli ya da kötü niyetli olmalarının bir önemi bulunmamaktadır. Mirasbırakanın ödemeden aczi ölüm tarihine göre belirlenir. Ölüm tarihi itibariyle, mirasbırakanın tüm malvarlığı tekenin aktifini, tüm borçları ise terekenin pasifini oluşturur. Terekenin pasifinin aktifinden fazla olması, terekenin ödemeden aczini ve dolayısıyla da terekenin borca batık olduğunu gösterir (TMK m. 605/2). Ancak, tereke borca batık olmasına rağmen, Türk
+Medeni Kanununun 610/2 maddesinde açıklanan şekilde tereke işlemlerine karışan, tereke mallarını gizleyen veya kendine mâl eden mirasçı, mirası reddedemez. Bu hükümler dikkate alınarak muris Fatma Akyüz'ün ölüm tarihi olan 13.4.2007 tarihi itibariyle malik olduğu taşınmazların değeri bilirkişi aracılığı ile tespit edilmeden, terekesinin aktifi ve pasifi belirlenip, terekenin aktif değerinin pasifini karşılayıp karşılamadığı araştırılmaksızın eksik inceleme ile yazılı şekilde hüküm kurulması doğru görülmemiştir.
+SONUÇ: Yukarıda açıklanan sebeplerle hükmün BOZULMASINA, temyiz peşin harcının istek halinde yatırana iadesine, kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere, 13.01.2016 oybirliğiyle karar verildi.
