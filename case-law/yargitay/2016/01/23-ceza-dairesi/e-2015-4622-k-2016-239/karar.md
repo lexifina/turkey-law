@@ -1,0 +1,17 @@
+23. Ceza Dairesi 2015/4622 E. , 2016/239 K.
+
+"İçtihat Metni"Tebliğname No : 15 - 2012/71749
+MAHKEMESİ : Adana 3. Ağır Ceza Mahkemesi
+TARİHİ : 15/11/2011
+NUMARASI : 2010/208 (E) ve 2011/428 (K)
+SUÇ : Nitelikli dolandırıcılık, resmi belgede sahtecilik
+SUÇ TARİHİ : 23/11/2009
+
+Dosya incelenerek gereği düşünüldü:
+1) Sanık Adem hakkında, resmi belgede sahtecilik ve nitelikli dolandırıcılık suçundan verilen mahkumiyet hükümlerine yönelik, Sanık Adem müdafiinin temyiz başvurusunun incelenmesinde;
+Kayadibi Akaryakıt şirketinin temsile yetkili ortağı ve müdürü olan sanık Adem'in, suç tarihinde, katılana ait şirketten almış olduğu akaryakıt malzemesi karşılığında suça konu Türkiye Finans Katılım Bankası'na ait 03.08.2007 keşide tarihli 39.500 TL bedelli çeki keşide ederek katılana verdiği, çekin karşılığının çıkmaması üzerine sanık hakkında açılan karşılıksız çek keşide etme suçundan dolayı yapılan yargılama esnasında çek üzerindeki imzayı inkar ederek imzanın ortağına ait olabileceğini beyan ettiği, suça konu çek üzerinde bulunan imzanın da sanıklar eli ürünü olmadığının tespit edildiği, sanık Adem'in borcuna karşılık olarak başka biri tarafından imzalanmış suça konu çeki katılan şirkete verip mal almak suretiyle haksız menfaat temin ettiği, sanık Adem'in suça konu çeki hatırlamadığı bir elamanı tarafından doldurularak katılan şirkete gönderdiğine yönelik tevil yollu ikrarı, katılan beyanları, kriminal rapor ve tüm dosya kapsamında anlaşıldığından, sanık Adem hakkında nitelikli dolandırıcılık ve resmi belgede sahtecilik suçlarının oluştuğuna yönelik kabulde bir isabetsizlik görülmemiş olup, sanık hakkında hükmedilen adli para cezasının 5237 sayılı TCK'nın 158/1-son maddesinde belirtildiği üzere elde edilen menfaatin iki katından az olmadığı anlaşıldığından tebliğnamede bu yöndeki bozma isteyen düşünceye iştirak edilmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık Adem müdafiinin yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA,
+2) Sanık Mikail müdafiinin, sanık Mikail hakkında verilen beraat kararına ilişkin vekalet ücreti talebine yönelik temyiz başvurusunun incelenmesinde;
+Sanık Mikail müdafiinin temyiz talebi, beraat eden sanık lehine vekalet ücretinin verilmesine ilişkin olup, bu istemle sınırlı olarak yapılan incelemede;
+1136 sayılı Kanun'un 168. ve hüküm tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi'nin 13. maddesinin 5. fıkrası uyarınca, beraat eden ve kendisini vekille temsil ettiren sanık lehine maktu avukatlık ücretine hükmedilmesi gerektiğinin gözetilmemesi,
+Bozmayı gerektirmiş, sanık Mikail müdafisinin temyiz itirazı bu itibarla yerinde görülmüş olduğundan diğer yönleri incelenmeyen hükmün bu sebepten dolayı 5320 sayılı Kanun'un 8/1.maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılama yapılmasını gerektirmeyen bu hususun aynı Kanun'un 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, hüküm fıkrasına "sanık Mikail'in kendisini vekil ile temsil ettirdiği anlaşıldığından, hüküm tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi hükümlerine göre belirlenen 2200 TL vekalet ücretinin hazineden alınarak sanık Mikail'e verilmesi" fıkrasının eklenmesi suretiyle 5320 sayılı Kanun'un 8/1.maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 322. maddesi uyarınca hükmün DÜZELTİLEREK ONANMASINA, 13/01/2016 tarihinde oybirliğiyle karar verildi.
