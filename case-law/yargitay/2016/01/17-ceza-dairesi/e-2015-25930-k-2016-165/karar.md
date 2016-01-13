@@ -1,0 +1,21 @@
+17. Ceza Dairesi 2015/25930 E. , 2016/165 K.
+
+"İçtihat Metni"MAHKEMESİ : Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık, mala zarar verme,
+işyeri dokunulmazlığını ihlal
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle incelenerek, gereği görüşülüp düşünüldü:
+I-Sanık ... ... hakkında hırsızlık, işyeri dokunulmazlığını ihlal ve mala zarar verme suçlarından kurulan hükümlerin yapılan temyiz incelemesinde;
+İşyeri dokunulmazlığını ihlal suçunu birden fazla kişi ile birlikte işlendiği kabul edildiği halde TCK'nın 119/1-c maddesinin uygulanmayarak eksik cezaya hükmedilmesi, aleyhe temyiz olmadığından bozma sebebi yapılmamıştır.
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre; atılı suçların sanık tarafından işlendiğini kabulde usul ve yasaya aykırılık bulunmadığı anlaşılmış, diğer temyiz nedenleri de yerinde görülmemiştir.
+Ancak;
+1-T.C. Anayasa Mahkemesi'nin, TCK'nın 53. maddesine ilişkin olan, 2014/140 Esas ve 2015/85 Karar sayılı iptal kararının, 24.11.2015 gün ve 29542 sayılı Resmi Gazete'de yayımlanmış olması nedeniyle iptal kararı doğrultusunda TCK'nın 53. maddesindeki hak yoksunluklarının yeniden değerlendirilmesinde zorunluluk bulunması,
+2-Toplam 5,15 TL yargılama giderinden sanığın payına düşen miktarın CMK'nın 324/4. maddesine 6352 sayılı Kanun'un 100. maddesiyle eklenen değişiklik gözetilerek, terkin edilecek miktar olan 20,00 TL'nin altında kaldığının anlaşılması karşısında, hazineye yükletilmesine karar verilmesi gerektiğinin düşünülmemesi,
+Bozmayı gerektirmiş, sanık ... ...'ın temyiz nedeni bu bakımdan yerinde görülmüş olduğundan, hükümlerin açıklanan nedenlerle tebliğnameye uygun olarak BOZULMASINA, bozma nedenleri yeniden yargılama yapılmasını gerektirmediğinden 5320 sayılı Yasa'nın 8/1. maddesi yollamasıyla 1412 sayılı CMUK’nun 322. maddesinin verdiği yetkiye dayanılarak, T.C. Anayasa Mahkemesi'nin, TCK'nın 53. maddesine ilişkin olan, 2014/140 Esas ve 2015/85 Karar sayılı iptal kararının 24.11.2015 gün ve 29542 sayılı Resmi Gazete'de yayımlanmış olmasından kaynaklanan zorunluluk nedeniyle; "TCK'nın 53. maddesinin uygulanmasına ilişkin olan tüm kısımların" hükümlerden çıkartılması ile yerine "TCK'nın 53. maddesinin Anayasa Mahkemesi'nin 2014/140 Esas ve 2015/85 Karar sayılı iptal kararı da gözetilmek suretiyle uygulanmasına" ibaresinin eklenmesi ve hüküm fıkrasından yargılama giderlerine ilişkin kısmın çıkartılarak yerine '' yargılama gideri olarak hesaplanan 5,5 TL'nin, CMK'nın 324/4 maddesine 6352 sayılı Kanun'un 100. maddesiyle eklenen değişiklik doğrultusunda hazineye yükletilmesine'' cümlesinin eklenmesi suretiyle, eleştiri dışında diğer yönleri usul ve yasaya uygun bulunan hükümlerin DÜZELTİLEREK ONANMASINA,
+II-Sanıklar ... ..., ... ... ve ... ... hakkında hırsızlık, mala zarar verme ve işyeri dokunulmazlığını ihlal suçlarından kurulan hükümlerin yapılan temyiz incelemesine gelince;
+1-Sanıkların atılı suçu kabul etmediği, dosyada suçun sanıklar tarafından işlendiğine dair, diğer sanık ... ...'ın atfı cürüm mahiyetindeki beyanlarından başka, hükümlülüğüne yeterli hukuka uygun, kuşkudan uzak, kesin ve inandırıcı delil bulunmadığı gözetilmeden, beraatleri yerine yetersiz gerekçe ile yazılı şekilde mahkumiyetine karar verilmesi,
+Kabule göre de;
+2- Sanık ... ...'un adli sicil kaydına konu olan ilamda kasten yaralama suçundan tayin olunan adli para cezasının miktarı itibariyle 1412 sayılı CMUK'nun 305/2. maddesi gereğince kesin olduğu ve aynı maddenin son fıkrası gereğince tekerrüre esas olmayacağı gözetilmeden 5237 sayılı TCK'nın 58. maddesi gereğince sanık hakkında mükerrirlere özgü infaz rejiminin uygulanmasına karar verilmesi,
+3-T.C. Anayasa Mahkemesi'nin, TCK'nın 53. maddesine ilişkin olan, 2014/140 Esas ve 2015/85 Karar sayılı iptal kararının, 24.11.2015 gün ve 29542 sayılı Resmi Gazetede yayımlanmış olması nedeniyle iptal kararı doğrultusunda TCK'nın 53. maddesindeki hak yoksunluklarının yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş sanıklar ... ..., ... ... ve ... ...'in temyiz nedenleri bu itibarla yerinde görülmüş olduğundan hükümlerin açıklanan nedenlerle tebliğnameye kısmen aykırı olarak BOZULMASINA, 13.01.2016 tarihinde oybirliğiyle karar verildi.
