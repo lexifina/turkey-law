@@ -1,0 +1,13 @@
+18. Hukuk Dairesi 2015/5838 E. , 2016/298 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Dava dilekçesinde, Kamulaştırma Yasasının 4650 Sayılı Yasayla değişik hükümleri uyarınca, ... İli ... İlçesi ... Mahallesi 3734 (950 pr. ifr.) parsel sayılı taşınmazın kamulaştırma bedelinin tespiti ve idare adına tescili istenilmiştir. Mahkemece davanın kabulüne karar verilmiş, hüküm taraf vekillerince temyiz edilmiştir.
+
+Y A R G I T A Y K A R A R I
+
+1-Davalı vekili 05.01.2015 havale tarihli dilekçesinde kararın bozulması talebinde bulunduğuna göre, temyiz dilekçesinin temyiz defterine kayıt yapılıp yapılmadığı, yapılmışsa tarihi, temyiz yoluna başvurma ve temyiz karar harcının alınıp alınmadığı araştırılarak, bunlara ilişkin bilgi ve belgelerin dosyaya konulması, süresi içinde temyiz defterine kayıt yapılmış ancak harç alınmamış ise HUMK. nun 434. maddesinin 3. fıkrası hükmü uyarınca gerekli tebligat yapılarak harcın süresinde tamamlanmasından,
+2-Dava konusu ... 3734 (959 pr ifr) parsel sayılı taşınmazın 17.06.2014 olan değerlendirme (dava) tarihinden önce; kesinleşmiş 1/1000 ölçekli belediye uygulama imar planı içinde bulunup bulunmadığı, bu planın onay tarihi, nazım imar planı içerisinde bulunup bulunmadığı, nazım imar planının tarihi ve ölçeği, yapılış amacı, 1/1000 ölçekli plan içerisinde olması halinde bu planın nazım imar planının uygulanması amacı ile yapılmış olup olmadığı, taşınmaz belediye nazım imar planı içinde ise Yargıtay İçtihadı Birleştirme Büyük Genel Kurulunun 17.04.1998 gün ve 1996/3-1998/1 sayılı kararı uyarınca bu plan kapsamına alındığı tarih ve plandaki konumu, hangi amaçla plan kapsamına alındığı, yerleşim merkezlerine uzaklığı, altyapı hizmetlerinden yararlanma ve ulaşım olanakları, kullanma biçimi itibariyle iskan amacına yönelik yapılaşma olasılıkları, değerlendirme tarihi itibariyle kesinleşmiş imar planı içinde olmadığının anlaşılması halinde belediye veya mücavir alan sınırları içinde olmakla beraber belediye ve altyapı hizmetlerinden (yol, su, elektrik, çöp toplama, kanalizasyon, aydınlatma vd. gibi) yararlanıp yararlanmadığı, özellikle etrafının meskûn olup olmadığının ilgili belediye başkanlığından,
+3-Zeytinin 2014 yılı itibariyle kuru ve sulu şartlarda asgari ve azami üretim miktarını gösterir şekilde ortalama verimi ile ortalama toptan satış fiyatının ve dekar başına ayrıntılı üretim giderine (masrafları oluşturan kalemler ayrı ayrı yazılmak suretiyle) ilişkin veri listesinin gıda, tarım ve hayvancılık ilçe müdürlüğünden,
+Sorularak alınacak cevap yazılarının dosyaya konulmasından ve yerindeliğinin bizzat mahkeme hakimliğince denetlenmesinden sonra temyiz incelemesi yapılmak üzere iadesi için dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 13.01.2016 gününde oybirliğiyle karar verildi.
