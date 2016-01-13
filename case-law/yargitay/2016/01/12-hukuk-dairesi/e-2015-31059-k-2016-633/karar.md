@@ -1,0 +1,11 @@
+12. Hukuk Dairesi 2015/31059 E. , 2016/633 K.
+
+"İçtihat Metni"MAHKEMESİ : İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki alacaklı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi....tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Alacaklı vekili tarafından icra mahkemesine verilen 04.11.2014 tarihli cevap dilekçesinde ''...takip dayanağı çek bedelinin banka ile lehtar borçlu taraf arasındaki genel kredi sözleşmesinden doğan kredi borcu ödenmez ise, çekin tahsile konulmasına karşılık devredildiğinin" beyan edilmesi karşısında, çekin teminat olarak verildiği kabul edilmiş olup, buna göre sair temyiz itirazları yerinde değil ise de;
+Alacaklı tarafından çeke dayalı olarak kambiyo senetlerine mahsus haciz yolu ile başlatılan takipte, borçlunun, dayanak çekin teminat senedi olduğunu iddia ederek takibin iptalini talep ettiği, mahkemece davanın kabulü ile takibin İİK'nun 170/a maddesi gereğince iptaline karar verildiği görülmüştür.
+Borçlunun, takip dayanağı çekin teminat senedi olarak verildiği iddiası İİK'nun l69. maddesi kapsamında borca itiraz niteliğinde olup, bu iddianın kabulü halinde aynı Kanun'un 169/a-5. maddesi gereğince takibin durdurulmasına karar verilmesi gerekirken, başvurunun İİK'nun 170/a maddesi kapsamında şikayet olarak vasıflandırılarak takibin iptali yönünde hüküm tesisi isabetsiz olup, mahkeme kararının bu nedenle bozulması gerekir ise de, yapılan yanlışlığın giderilmesi yeniden yargılama yapılmasını zorunlu kılmadığından kararın düzeltilerek onanması gerekmiştir.
+SONUÇ : Alacaklının temyiz itirazlarının kısmen kabulü ile.... İcra Hukuk Mahkemesi'nin 31.03.2015 tarih ve 201....K. sayılı kararının hüküm bölümünün 1. paragrafında yer alan, "...iptaline" sözcüğünün karar metninden çıkarılmasına, yerine "...durdurulmasına" sözcüğünün yazılmasına, kararın düzeltilmiş bu şekliyle İİK'nun 366. ve HUMK’nun 438. maddeleri uyarınca (ONANMASINA), mahkeme kararı düzeltilerek onandığından harç alınmasına yer olmadığına, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 13/01/2016 gününde oybirliğiyle karar verildi.
+
+GB
