@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2015/12548 E. , 2016/220 K.
+
+"İçtihat Metni" Uyuşturucu veya uyarıcı madde imal ve ticareti suçundan sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; ... Ağır Ceza Mahkemesiyle ... Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve ... Ağır Ceza Mahkemesi kararındaki gerekçeye göre yerinde görülmeyen ... Ağır Ceza Mahkemesinin 11/11/2015 gün ve 2015/384 E. 2015/354 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 13/01/2016 tarihinde oybirliğiyle karar verildi.
