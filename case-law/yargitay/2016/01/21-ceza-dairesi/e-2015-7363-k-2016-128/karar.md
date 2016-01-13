@@ -1,0 +1,7 @@
+21. Ceza Dairesi 2015/7363 E. , 2016/128 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : Düşme
+... Tarımsal Kalkınma Kooperatifi yönetim kurulu başkanı ve üyeleri olan sanıkların, kooperatifin faaliyeti çerçevesinde düzenlenen 26/06/2004 tarih ve 2004/3882 sayılı ortaklar sözleşmesine katılanlar ... ve ... adına imza atmak suretiyle üzerlerine atılı resmi belgede sahtecilik suçu işlediklerinin iddia olunması nedeniyle eylemlerinin, 1163 sayılı Kooperatifler Kanununun 62/son maddesi uyarınca; kooperatif yönetim kurulu üyeleri ile memurlarının kooperatifin para ve malları ile evrak ve belgeleri üzerinde işledikleri suçlar nedeniyle kamu görevlisi gibi cezalandırılacağına dair hüküm karşısında; 765 sayılı TCK.nun 339/1. ve muadili olan (5237 sayılı TCK'nun 204/2.) maddesinde yazılı “memurun resmi belgede sahteciliği" suçunu oluşturup oluşturamayacağına ilişkin delilleri takdir ve değerlendirme görevinin üst dereceli ağır ceza mahkemesine ait olduğu gözetilerek, görevsizlik kararı verilmesi gerekirken duruşmaya devamla yazılı şekilde hüküm kurulması,
+Yasaya aykırı, katılanların temyiz itirazları bu itibarla yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca istem gibi BOZULMASINA, 13.01.2016 gününde oybirliğiyle karar verildi.
