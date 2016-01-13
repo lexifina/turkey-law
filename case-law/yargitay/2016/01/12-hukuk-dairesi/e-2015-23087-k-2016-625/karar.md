@@ -1,0 +1,14 @@
+12. Hukuk Dairesi 2015/23087 E. , 2016/625 K.
+
+"İçtihat Metni"MAHKEMESİ : İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki alacaklı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi .... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+Alacaklı tarafından genel haciz yoluyla ilamsız icra takibine başlandığı, örnek (7) numaralı ödeme emrinin tebliği üzerine borçlunun yasal sürede icra dairesine verdiği dilekçe ile yetkiye ve borca itiraz ettiği, alacaklının itirazın kaldırılması istemi ile icra mahkemesine başvurduğu, mahkemece istemin reddedildiği görülmektedir.
+İİK'nun 50. maddesinin birinci fıkrasına göre HMK'da yetkiye ilişkin hükümler para ve teminat alacaklarına dayalı takiplerde kıyas yolu ile uygulanır. Aynı fıkranın ikinci cümlesinde, takibe konu akdin yapıldığı icra dairesinin de yetkili olduğu öngörülmüştür.
+İİK'nun 50. maddesinin göndermesi ile uygulanması gereken HMK'nun 10. maddesine göre, sözleşmeden doğan davalar, sözleşmenin ifa edileceği yer mahkemesinde de açılabilir.
+Sözleşmenin ifa yeri, BK'nun 73. (TBK 89.) maddesinde düzenlenmiştir. Buna göre, öncelikle borcun ifa yeri tarafların açık veya örtülü iradelerine göre belirlenir. Şayet aksine bir anlaşma yoksa para borçlarında borç alacaklısının ödeme zamanındaki ikametgahında ödenir. Ancak aranacak ya da aldırılacak borçlarda bu madde uygulanmaz. Nitekim Hukuk Genel Kurulu'nun 2001/12-1162-1191 sayılı kararında da bu kural benimsenmiştir. Ancak TBK'nun 89. maddesinin uygulanabilmesi için akdi ilişkinin kabul edilmesi gerekmektedir.
+Somut olayda, faturalara dayalı olarak genel haciz yolu ile ilamsız icra takibine karşı borçlu yetki itirazında bulunmuş, icra mahkemesine sunduğu cevap dilekçesinde, alacaklı ile arasındaki hukuki ilişkiyi kabul etmiştir. Borçlunun borcu, bir miktar paradan ibaret olup, TBK’nun yukarıda yer verilen hükmü uyarınca alacaklının ikametgahı ifa yeri sayılır. Borçlu tarafça para borcunun ifa yeri olarak bir başka belge de sunulmadığına göre, BK'nun 73/1. (TBK.nun 89/1) maddesine göre, alacaklının kendi ikametgahında icra takibi başlatılmasında hukuka aykırılık bulunmamaktadır.
+O halde mahkemece, borçlunun yetki itirazının yerinde olmadığı anlaşılmakla yetki itirazının kaldırılarak borca yönelik itirazların esasının incelenmesi ve oluşacak sonuca göre karar verilmesi gerekir iken yazılı gerekçe ile aksi yönde hüküm tesisi isabetsizdir.
+SONUÇ : Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 13.01.2016 gününde oybirliğiyle karar verildi.
+
+L.B.
