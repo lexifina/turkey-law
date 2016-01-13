@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2015/12570 E. , 2016/253 K.
+
+"İçtihat Metni"Dolandırıcılık, banka veya kredi kartının kötüye kullanılması suçlarından sanık ...'in yapılan yargılanması sırasında;... Asliye Ceza Mahkemesiyle... Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve... Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... Asliye Ceza Mahkemesinin 09/06/2015 gün ve 2015/271 E. 2015/254 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 13/01/2016 tarihinde oybirliğiyle karar verildi.
