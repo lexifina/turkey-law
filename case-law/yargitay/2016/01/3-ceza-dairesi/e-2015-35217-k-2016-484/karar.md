@@ -1,0 +1,11 @@
+3. Ceza Dairesi 2015/35217 E. , 2016/484 K.
+
+"İçtihat Metni"Basit tehdit suçundan sanık ...’un, 5237 sayılı Türk Ceza Kanunu’nun 106/1 (2.cümle), 43/2, 29, 62 ve 52/2-4. maddeleri gereğince 1.860,00 Türk lirası adlî para cezası ile cezalandırılmasına dair Koyulhisar Asliye Ceza Mahkemesinin 20/05/2015 tarihli ve 2014/98 esas, 2015/32 sayılı kararına karşı Adalet Bakanlığı'nın 23.10.2015 tarih ve 2015/21746 – 69030 sayılı yazısıyla kanun yararına bozma isteminde bulunulduğundan bu işe ait dava dosyası Yargıtay Cumhuriyet Başsavcılığı'nın 25.11.2015 tarih ve 2015/362115 sayılı tebliğnamesi ile Dairemize gönderilmekle incelendi.
+Mezkur ihbarnamede;
+5237 sayılı Kanun'un 49/1.maddesinde “Süreli hapis cezası, kanunda aksi belirtilmeyen hâllerde bir aydan az, yirmi yıldan fazla olamaz.”, yine aynı Kanun’un temel cezanın belirlenmesi başlıklı 61/9.maddesinde “Adlî para cezasının seçimlik ceza olarak öngörüldüğü suçlarda bu cezaya ilişkin gün biriminin alt sınırı, o suç tanımındaki hapis cezasının alt sınırından az; üst sınırı da, hapis cezasının üst sınırından fazla olamaz.” şeklindeki düzenlemeler ile sanığa atılı suçun düzenlendiği 106/l-2.cümlede yer alan “Mal varlığı itibarıyla büyük bir zarara uğratacağından veya sair bir kötülük edeceğinden bahisle tehditte ise, mağdurun şikâyeti üzerine, altı aya kadar hapis veya adlî para cezasına hükmolunur.” hükmü ile dosya kapsamına göre Mahkemece cezanın alt sınırdan tayin edildiği nazara alındığında, sanık hakkında temel cezanın 30 gün karşılığı adli para cezası olarak tayini yerine yazılı şekilde fazla ceza tayininde; isabet görülmediğinden bahisle, 5271 sayılı CMK'nin 309.maddesi gereğince anılan kararın bozulması lüzumunun ihbar olunduğu anlaşıldı.
+Gereği görüşülüp düşünüldü:
+Kanun yararına bozma isteminin kapsamına, talebin niteliğine ve uygulanan yasa maddelerine göre,Yargıtay 1. Başkanlık Kurulunun 19/01/2015 tarih ve 2015/8 sayılı Kararının "Yargıtay Ceza Daireleri İşbölümüne İlişkin Ortak Hükümler" kısmı ile 6545 sayılı Kanunun 31. maddesi ile değişik YargıtayYasasının 14. maddesi uyarınca işin incelenmesi Yüksek Yargıtay 4. Ceza Dairesine ait olduğundan, Dairemizin GÖREVSİZLİĞİNE; dosyanın incelenmek üzere ilgili Daireye GÖNDERİLMESİNE; 13.01.2016 gününde oybirliğiyle karar verildi.
+
+Ö.Y./TH.Karşılaştırıldı.
+
+.
