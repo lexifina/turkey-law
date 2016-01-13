@@ -1,0 +1,8 @@
+11. Hukuk Dairesi 2015/15338 E. , 2016/239 K.
+
+"İçtihat Metni"MAHKEMESİ :TİCARET MAHKEMESİ
+
+Taraflar arasındaki davadan dolayı Asliye Ticaret Mahkemesi’nce verilen 16.04.2015 gün ve 2011/152-2015/335 sayılı hükmün Yargıtayca incelenmesi davacı vekili tarafından istenilmekle dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+Yargılama sırasında mahkemece yazılan 22/04/2014 tarihli müzekkerenin davalılardan .....'ye tebliği sırasında anılan davalının adresinden ayrıldığından ve yeni adresi bilinmediğinden bahisle tebliğ edilemediği, bunun üzerine mahkemece adres araştırması yapılmaksızın söz konusu müzekkerinin doğrudan TK'nın 35. maddesine göre tebliğ olunduğu, yargılamanın bundan sonraki aşamalarında anılan davalıya yapılan tüm tebligatların ve yine temyiz edilen mahkeme kararının da aynı usülde TK'nın 35. maddesine göre yapıldığı, bununla birlikte davacı vekilinin temyiz dilekçesinin ise anılan davalının taşınmış olduğu eski adresine tebliğe çıkarıldığı ve bila tebliğ merciine iade edildiği anlaşılmaktadır.
+Bu itibarla, mahkemece anılan davalının Ticaret sicilinden adresinin tespit edilerek bu adrese evvela kararın ve davacı vekilinin temyiz dilekçesinin tebliğe çıkarılması, bila tebliğ dönmesi halinde, Yasa'nın 35. maddesine göre tebliğ edilmesi, temyiz süresinin beklenmesi ve bilahare her halukarda davacı vekilinin temyizinin incelenmesi için dosyanın Dairemize gönderilmek üzere yerel mahkemesine geri çevrilmesine karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle eksik hususun ikmali için dosyanın yerel mahkemeye GERİ ÇEVRİLMESİNE, 13.01.2016 tarihinde oybirliğiyle karar verildi.
