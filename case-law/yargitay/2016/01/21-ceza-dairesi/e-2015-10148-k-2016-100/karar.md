@@ -1,0 +1,7 @@
+21. Ceza Dairesi 2015/10148 E. , 2016/100 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : Mahkumiyet
+
+Sanığın, müşteki ... adına sahte nüfus cüzdanı düzenletmesi ve kullanması şeklindeki eyleminin, 765 sayılı TCK'nun 350. maddesi kapsamında “hüviyet cüzdanı, pasaport gibi belgelerde sahtecilik” suçunu oluşturduğu ve suç tarihinin de belgenin en son kullanıldığı 28.12.2004 olduğunun anlaşılması karşısında; değişen suç vasfına göre 5237 sayılı Türk Ceza Kanunu'nun 7 ve 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükmü karşısında; sanığa yüklenen “hüviyet cüzdanında sahtecilik" suçunun yasada gerektirdiği cezasının türü ve üst sınırı itibariyle tabi olduğu, suç tarihinde yürürlükte ve sanık lehine olan 765 sayılı TCK’nun 102/4. maddesinde öngörülen 5 yıllık dava zamanaşımının, suçun işlendiği tarihten iddianamenin düzenlendiği 05.12.2012 tarihine kadar gerçekleştiği anlaşılmış ve sanığın temyiz itirazları bu nedenle yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün bu sebepten dolayı 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nun 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılama yapılmasını gerektirmediğinden, aynı Kanunun 322. maddesindeki yetkiye dayanılarak sanık hakkındaki kamu davasının gerçekleşen zamanaşımı nedeniyle 765 sayılı TCK'nun 102/4 ve 5271 sayılı CMK’nun 223/8. maddeleri uyarınca isteme aykırı olarak DÜŞÜRÜLMESİNE, 13.01.2016 gününde oybirliği ile karar verildi.
