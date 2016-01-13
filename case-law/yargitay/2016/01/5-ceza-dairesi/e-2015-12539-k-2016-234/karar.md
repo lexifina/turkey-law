@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2015/12539 E. , 2016/234 K.
+
+"İçtihat Metni"Dolandırıcılık ve parada sahtecilik suçlarından sanık ...'un yapılan yargılanması sırasında; ... Ağır Ceza Mahkemesiyle ... Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve ... Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... Ağır Ceza Mahkemesinin 30/09/2015 gün ve 2015/374 E. 2015/253 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 13/01/2016 tarihinde oybirliğiyle karar verildi.
