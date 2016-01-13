@@ -1,0 +1,9 @@
+3. Ceza Dairesi 2015/33909 E. , 2016/491 K.
+
+"İçtihat Metni"Tebliğname No : KYB - 2015/352440
+
+Kasten yaralama suçundan sanık ..., 5237 sayılı Türk Ceza Kanunu'nun 86/2, 62 ve 52. maddeleri gereğince 2.000,00 Türk lirası adli para cezası ile cezalandırılmasına dair Siirt .. Asliye Ceza Mahkemesinin 17/03/2015 tarihli ve 2014/369 esas, 2015/174 sayılı kararına karşı Adalet Bakanlığı'nın 19.10.2015 tarih ve 2015/2... – 6... sayılı yazısıyla kanun yararına bozma isteminde bulunulduğundan bu işe ait dava dosyası Yargıtay Cumhuriyet Başsavcılığı'nın 12.11.2015 tarih ve 2015/352440 sayılı tebliğnamesi ile Dairemize gönderilmekle incelendi.
+Mezkur ihbarnamede;
+Dosya kapsamına göre,mağdur ... sanık hakkında şikayetçi olmadığını beyan etmesi karşısında, sanığa hakkındaki şikayetten vazgeçmeyi 5237 sayılı Kanun'un 73/4-6. maddesi gereğince kabul edip etmediği sorularak kabul etmesi halinde hakkındaki ceza davasının düşürülmesine karar verilmesi gerekirken yazılı şekilde sanık aleyhine sonuç doğuracak şekilde karar verilmesinde; isabet görülmediğinden bahisle, 5271 sayılı CMK'nin 309.maddesi gereğince anılan kararın bozulması lüzumunun ihbar olunduğu anlaşıldı.
+Gereği görüşülüp düşünüldü:
+Adalet Bakanlığı'nın kanun yararına bozma isteyen yazısına dayanan tebliğnamede ileri sürülen düşünce yerinde görüldüğünden; Siirt .. Asliye Ceza Mahkemesinin 17/03/2015 tarihli ve 2014/369 esas, 2015/174 sayılı kararının 5271 sayılı CMK'nin 309/4.maddesinin (d) bendi gereğince kanun yararına BOZULMASINA, sanık hakkında açılan kamu davasının 5237 sayılı Türk Ceza Kanununun 73/4. maddesi delaletiyle 5271 sayılı CMK' nin 223/8. maddesi gereğince mağdur ... şikayeti söz konusu olmadığından DÜŞÜRÜLMESİNE; dosyanın mahalline gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE; 13.01.2016 gününde oybirliğiyle karar verildi.
