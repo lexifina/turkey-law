@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2015/12977 E. , 2016/259 K.
+
+"İçtihat Metni"Kasten yaralama, tehdit ve hakaret suçlarından sanıklar ... ve ...'ın yapılan yargılanmaları sırasında; ... Asliye Ceza Mahkemesiyle ... Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine, CMK'nın 225. maddesi hükmüne ve ... Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... Asliye Ceza Mahkemesinin 09/04/2015 gün ve 2015/317 E. 2015/285 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 13/01/2016 tarihinde oybirliğiyle karar verildi.
