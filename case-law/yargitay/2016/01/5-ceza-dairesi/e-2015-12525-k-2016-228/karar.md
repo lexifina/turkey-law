@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2015/12525 E. , 2016/228 K.
+
+"İçtihat Metni"Başkasına ait banka veya kredi kartının izinsiz kullanılması suretiyle yarar sağlama suçundan sanık ...'nın yapılan yargılanması sırasında; ... Asliye Ceza Mahkemesiyle .... Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, ... Asliye Ceza Mahkemesinin görevsizlik kararına yapılan itirazı inceleyen ... Ağır Ceza Mahkemesinin itirazı yerinde bularak, kaldırılmasına karar verdiği, ... ilçesinde birden fazla Ağır Ceza mahkemesi bulunduğu, kararın kesin nitelikte olduğu, bu itibarla ortada çözümü gereken görev uyuşmazlığının bulunmadığı anlaşıldığından, incelenmeyen dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 13/01/2016 tarihinde oybirliğiyle karar verildi.
