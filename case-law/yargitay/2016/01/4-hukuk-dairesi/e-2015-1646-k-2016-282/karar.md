@@ -1,0 +1,12 @@
+4. Hukuk Dairesi 2015/1646 E. , 2016/282 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalı ... aleyhine 04/11/2013 gününde verilen dilekçe ile manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne dair verilen 30/09/2014 günlü kararın Yargıtay’ca incelenmesi davalı tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+1- Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre davalının aşağıdaki bendin kapsamı dışında kalan temyiz itirazları reddedilmelidir.
+2- Davalının diğer temyiz itirazına gelince;
+Dava, kasten yaralama ve haksız şikayet nedenine dayalı manevi tazminat istemine ilişkindir. Mahkemece, davanın kısmen kabulüne karar verilmiş; hüküm, davalı tarafından temyiz edilmiştir.
+Davacı, eski eşinin dostu olan davalı tarafından kesici alet ile parkta otururken yaralandığını, ayrıca davalının haksız şikayeti nedeniyle ağır ceza mahkemesinde nitelikli yağmaya teşebbüs suçundan yargılanıp beraat ettiği belirterek manevi tazminat isteminde bulunmuştur.
+Mahkemece, davacının yaralama ve haksız şikayet iddiası sabit görülerek istem kısmen kabul edilmiştir.
+Dosya kapsamından; davalının şikayeti üzerine davacı hakkında nitelikli yağmaya teşebbüs suçundan açılan davanın yargılaması sonunda Ağır Ceza Mahkemesinin 27/02/2012 tarihli 2012/6-69 esas karar sayılı kararı ile davacının beraatine karar verildiği ve kararın 07/03/2012 tarihinde kesinleştiği anlaşılmaktadır. Mahkemece, yaralama nedeniyle davalının manevi tazminat ile sorumlu tutulması doğru ise de; davalının davacıyı yağmaya teşebbüs suçundan şikayeti sonucunda davacı hakkında ceza davasının da açıldığı gözetildiğinde, davalının sırf zararlandırma kastının bulunmadığı, şikayet için yeterli emare olması nedeniyle davalının yasal şikayet hakkını kullandığı sonucuna varılarak, haksız şikayet nedeniyle manevi tazminat ile sorumlu tutulmuş olması usul ve yasaya uygun düşmediğinden kararın bozulması gerekmiştir.
+SONUÇ: Temyiz edilen kararın yukarıda (2) sayılı bentte açıklanan nedenle davalı yararına BOZULMASINA, davalının diğer temyiz itirazlarının (1) nolu bentte açıklanan nedenlerle reddine ve peşin alınan harcın istek halinde geri verilmesine 13/01/2016 gününde oybirliğiyle karar verildi.
