@@ -1,0 +1,12 @@
+19. Ceza Dairesi 2015/8858 E. , 2016/303 K.
+
+"İçtihat Metni"MAHKEMESİ : Asliye Ceza Mahkemesi
+SUÇ : 213 Sayılı Kanuna Aykırılık
+Yerel Mahkemece verilen hüküm temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya incelendi, gereği görüşülüp düşünüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+1-Sanığın 2006 takvim yılında kullandığı ve sahte olduğu iddia edilen faturaları düzenleyen üç şirket hakkında düzenlenen vergi tekniği raporları nedeniyle ''2006 takvim yılında sahte fatura düzenlemek'' suçundan dava açılmış olup olmadığının ilgili vergi dairesinden araştırılması, açıldığının tespiti halinde mümkünse birleştirilmesi mümkün olmadığı takdirde dava dosyaları getirtilip incelenerek bu davayı ilgilendiren delillerin onaylı örneklerinin dava dosyasına intikal ettirilmesinden sonra sanığın hukuki durumunun belirlenmesi gerektiği gözetilmeden eksik kovuşturma sonucu yazılı şekilde karar verilmesi,
+2-Kabule göre ise;
+a-Sahte kullanmak eylemi bakımından 213 sayılı Vergi Usul Kanunu'nun 4369 sayılı Kanun ile değişik 359/b-1. maddesinde onsekiz aydan üç yıla kadar hapis cezası öngörülmüş olup, 08.02.2008 tarihinde yürürlüğe giren 5728 sayılı Kanun'un 276. maddesi ile değişik 213 sayılı Vergi Usul Kanunu'nun 359/b maddesinde ise üç yıldan beş yıla kadar hapis cezası öngörüldüğü nazara alındığında, suç tarihlerinde sahte fatura kullanmak suçunun temel cezasının 18 ay hapis olduğu gözetilmeden, 3 yıl 3 ay olarak belirlenmesi suretiyle fazla ceza tayini,
+b- Kasıtlı suçtan hapis cezasına mahkumiyetin kanuni sonucu olarak sanık hakkında 5237 sayılı TCK'nın 53. maddesi uyarınca hak yoksunluklarına hükmedilmiş ise de, 24/11/2015 tarih ve ...sayılı Resmi Gazete'de yayımlanan Anayasa Mahkemesinin 08/10/2015 tarih ve ... E., ...K. sayılı kararı ile anılan maddenin bazı hükümlerinin iptal edilmiş olması nedeniyle yeniden değerlendirme yapılması zorunluluğu,
+Bozmayı gerektirmiş ve O Yer Cumhuriyet Savcısı ve sanığın temyiz nedenleri bu itibarla yerinde görüldüğünden, HÜKMÜN 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın mahkemesine gönderilmesine, 13.01.2016 tarihinde oybirliğiyle karar verildi.
