@@ -1,0 +1,13 @@
+11. Hukuk Dairesi 2015/14430 E. , 2016/174 K.
+
+"İçtihat Metni"MAHKEMESİ :..................
+TARİHİ : 10/06/2015
+NUMARASI : 2014/501-2015/165
+
+Taraflar arasında görülen davada................Mahkemesi’nce verilen 10.06.2015 tarih ve 2014/501-2015/165 sayılı kararın Yargıtayca incelenmesi davalı vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, taraflar arasında franchising sözleşmesi akdedildiğini, davalıların sözleşmede öngörülen bedeli ödememeleri üzerine aleyhlerine başlatılan icra takibine itiraz edildiğini ileri sürerek, itirazın iptalini talep etmiştir.
+Davalılar vekili, yetki ve görev itirazında bulunmuştur.
+Mahkemece, davacının bu davada FSEK, marka, patent, tasarım, ıslahçı hakkı gibi bir hakkın ihlalinden veya anılan mevzuatta öngörülen hukuki uyuşmazlıklardan kaynaklanan bir talebinin olmadığı, uyuşmazlığın tacir olan her iki tarafın da ticari işletmesiyle ilgili akdettikleri Franchising Prensipleri Sözleşmesi'nin ifası ve alacağın tahsili istemli itirazın iptali niteliğinde bir ticari dava olduğu, davanın Asliye Ticaret Mahkemesi'nde görülmesi gerektiği belirtilerek, davanın usulden reddine karar verilmiştir.
+Kararı davalı vekili temyiz etmiştir.
+Dava, taraflar arasında akdedilen 15.03.2006 tarihli sözleşme ile davacı tarafından lisans verilen "Flavius" markasının kullanımı sebebiyle belirlenen lisans ücretinin davalıdan tahsili için başlatılan icra takibine vaki itirazın iptali istemine ilişkindir. Tescilli markanın lisans sözleşmesi ile kullandırılması 556 sayılı KHK'nın 20. vd. maddelerinde düzenlenmiş bulunmaktadır. KHK'nın 21/9. maddesine göre, sözleşme şartlarının lisans alan tarafından ihlali halinde, tescilli bir markadan doğan haklar, lisans alana karşı dava yoluyla ileri sürülebilir. Somut uyuşmazlıkta davacı taraf, franchising kapsamında yer alan marka lisans sözleşmesi ile kararlaştırılan ve lisans alan tarafından ödenmeyen lisans ücretinin tahsili amacıyla takipte bulunduğuna ve takibe davalı tarafça itiraz edilmesi üzerine işbu itirazın iptali davası açılmış olduğuna göre, davaya bakma görevi 556 sayılı KHK'nın 63. madde uyarınca Fikri Sınai Haklar Hukuk Mahkemesi'ne ait olup, mahkemece görevsizlik kararı verilmesi doğru görülmemiş hükmün temyiz eden davalı yararına bozulması gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenle, hükmün BOZULMASINA, ödediği temyiz peşin harcın isteği halinde temyiz edene iadesine, 13.01.2016 tarihinde oybirliğiyle karar verildi.
