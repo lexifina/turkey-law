@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2015/13082 E. , 2016/339 K.
+
+"İçtihat Metni"Dolandırıcılık, resmi belgede sahtecilik, başkasına ait kimlik veya kimlik bilgilerinin kullanılması suçlarından sanık ...'in yapılan yargılanması sırasında; ... Asliye Ceza Mahkemesiyle ... Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve ... Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... Ağır Ceza Mahkemesinin 07/07/2015 gün ve 2015/234 E. 2015/180 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 14/01/2016 tarihinde oybirliğiyle karar verildi.
