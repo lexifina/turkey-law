@@ -1,0 +1,11 @@
+11. Ceza Dairesi 2015/9308 E. , 2016/231 K.
+
+"İçtihat Metni"Tebliğname No : 15 - 2015/49231
+MAHKEMESİ : İzmir 3. Ağır Ceza Mahkemesi
+TARİHİ : 20/11/2014
+NUMARASI : 2014/145 (E) ve 2014/475 (K)
+SUÇ : Resmi belgede sahtecilik
+
+Bozmaya uyularak yapılan duruşmaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma ve kovuşturma neticelerine uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre sanıklar müdafilerinin yerinde görülmeyen sair temyiz itirazlarının reddine; ancak:
+Sanık M.. A..'ın komisyon alacağını ödemek üzere bürosuna çağırdığı İngiliz vatandaşı olan katılan A.. L..'a ödediği komisyon bedeline karşılık imzalattığı belgeyi diğer sanık K.. H.. ile iştirak halinde senet şeklinde düzenleyip icra takibi yapması suretiyle resmi belgede sahtecilik suçunu işlediği iddia edilen olayda, mahkemenin kabulünün de belge içeriklerinin sahte oluşturulduğu yönünde olması karşısında, suça konu belgelerin dosyada delil olarak saklanmasına karar verilmesi gerekirken sadece senet miktarında sahtecilik yapılmış ve geçerli bir borç varmış gibi ''Suça konu olup emanete alınan senetlerden 29186.60 GBP bedelli senedin 9186.60 GBP bedeli üzerinden 13790 GBP bedelli senedin 3794 GBP bedeli üzerinden geçerli olmak üzere alacaklısı M.. A..’a iadesine'' karar verilmesi ,
+Yasaya aykırı olup sanıklar müdafilerinin temyiz itirazları bu nedenle yerinde görüldüğünden hükmün bu sebepten dolayı 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılama yapılmasını gerektirmeyen bu hususun 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, hüküm fıkrasından "Suça konu olup emanete alınan senetlerden 29186.60 GBP bedelli senedin 9186.60 GBP bedelli geçerli olmak üzere 13790 GBP bedelli senedin 3794 GBP bedeli üzerinden geçerli olmak üzere alacaklısı M.. A..’a iadesine; " ibaresinin çıkartılıp yerine ''adli emanette kayıtlı suça konu senetlerin dosyada delil olarak saklanmasına'' denilmek suretiyle sair yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 14/01/2016 gününde oybirliği ile karar verildi.
