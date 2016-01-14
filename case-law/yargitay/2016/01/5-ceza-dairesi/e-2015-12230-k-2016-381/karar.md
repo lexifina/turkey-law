@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2015/12230 E. , 2016/381 K.
+
+"İçtihat Metni"Çocuğun kaçırılması ve alıkonulması suçundan sanıklar ... ve ...'ün yapılan yargılanmaları sırasında;... Asliye Ceza Mahkemesiyle ... Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine, CMK'nın 225/1. maddesi hükmüne ve... Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... Asliye Ceza Mahkemesinin 11/06/2015 gün ve 2014/457 E. 2015/371 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 14/01/2016 tarihinde oybirliğiyle karar verildi.
