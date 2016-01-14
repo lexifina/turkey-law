@@ -1,0 +1,11 @@
+12. Hukuk Dairesi 2015/23573 E. , 2016/780 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki alacaklının tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Alacaklı vekili, 02.06.2014 tarihinde yapılan menkul ihalesi nedeniyle ihale bedelinin ödenmesi talebinde bulunmuş, icra müdürlüğü, iflas idaresinin verdiği cevaba göre ihalenin feshi davası açıldığı bu nedenle bedelin kasada tutulmasının istenildiği görülmekle alacaklının ihale bedelinin ödenmesi talebinin reddine dair kararın iptali istemi ile icra mahkemesine başvurduğu, mahkemece, şikayetin reddine karar verildiği görülmektedir.
+İİK'nun 134/6. maddesine göre ihale kesinleşmedikçe ihale bedeli alacaklılara ödenmez. Buradaki kesinleşmeden maksat, ya ihale tarihinden itibaren 7 gün içinde (İİK'nun 134/2. maddesi) şikayette bulunulmamış yani ihalenin feshinin istenmemiş olması ya da ihale tarihinden itibaren 7 gün içinde ihalenin feshi istenmiş olup da, icra mahkemesinin ihalenin feshi talebinin reddine karar vermiş ve bu ret kararının kesinleşmiş olmasıdır.
+İhale tarihinden itibaren 7 gün (İİK.nun 134/2.maddesi) içinde ihalenin feshi istenmemişse ihale kesinleşmiş sayılır ve ihale bedeli alacaklılara ödenir. Ödeme için İİK.nun 134/7.maddesinin son cümlesindeki bir yıllık azami sürenin geçmesine gerek yoktur (Prof.Dr.Baki Kuru, İcra ve İflas Hukuku El Kitabı 2013 Bas.sayfa 717-718).
+Somut olayda, İflas idaresinin süresinden sonra açmış bulunduğu ihalenin feshi davası İcra Mahkemesi'nin 2014/764 E.-2015/472 K. sayılı kararıyla reddedilmiştir.
+O halde mahkemece yukarıda açıklanan kurallar doğrultusunda şikayetin kabulüne karar verilmesi gerekirken yazılı gerekçe ile reddi isabetsizdir.
+SONUÇ : Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366. ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 14/01/2016 gününde oybirliğiyle karar verildi.
