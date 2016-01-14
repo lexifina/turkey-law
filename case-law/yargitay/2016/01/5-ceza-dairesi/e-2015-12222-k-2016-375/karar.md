@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2015/12222 E. , 2016/375 K.
+
+"İçtihat Metni"Dolandırıcılık, özel belgede sahtecilik ve görevi kötüye kullanma suçlarından sanıklar ... ve ...'in yapılan yargılanmaları sırasında; ... Ağır Ceza Mahkemesiyle ... Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+... Ağır Ceza Mahkemesinin itiraz üzerine verdiği 02/09/2015 gün ve 2015/679 Değişik İş sayılı kararın zımni görevsizlik kararı niteliğinde olduğu gözetilerek yapılan incelemede;
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve ... Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... Asliye Ceza Mahkemesinin 14/07/2015 gün ve 2015/427 E. 2015/536 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 14/01/2016 tarihinde oybirliğiyle karar verildi.
