@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2015/13052 E. , 2016/311 K.
+
+"İçtihat Metni"Taksirle ölüme neden olma suçundan sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında;... . Ağır Ceza Mahkemesiyle... Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve... Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen...Asliye Ceza Mahkemesinin 08/08/2014 gün ve 2014/686 E. 2014/488 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 14/01/2016 tarihinde oybirliğiyle karar verildi.
