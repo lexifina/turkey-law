@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2015/3635 E. , 2016/407 K.
+
+"İçtihat Metni"Tebliğname No : 12 - 2014/267813
+Mahkemesi : Eskişehir 4. Asliye Ceza Mahkemesi
+Tarihi : 10/06/2014
+Numarası : 2013/621 - 2014/379
+Suç : Taksirle öldürme
+
+Taksirle öldürme suçundan sanığın beraatine ilişkin hüküm, katılan vekili tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü:
+22.09.2013 günü saat 00:05 sıralarında sürücü İ.. B.. yönetimindeki otomobil ile yerleşim yeri içinde, 13 metre genişliğinde, aydınlatmanın olduğu, bölünmüş, 3 şeritli, düz, kuru, eğimsiz, asfalt kaplama yolda Çevre Yolu üzerinde Ankara istikametine seyir halinde iken Sakarya Kavşağı'nda battı çıktı diye tabir edilen alt geçitten çıkışı sonrasındaki olay yerine geldiğinde, istikametine göre yolun sağından soluna doğru karşıdan karşıya geçmek isteyen 269 promil alkollü yaya R.. G..'e otomobilin sağ ön kesimi ile çarpması neticesinde yayanın vefat ettiği olayda, her ne kadar sanığın kusursuz olduğu kanaatiyle sanığın beraatine karar verilmiş ise de, sanığın savunmasında “Olay günü bana ait araçla geceleyin 24:00 sıralarında evime doğru giderken çevre yolu üzerinde bölünmüş yolun solundan 60-70 km hızla giderken yolun ortasında bir adamın durduğunu gördüm. Kendisini selektörle uyardım. Ancak bu adam yolun ortasında duruyordu. Ben de yolun sol tarafından seyir halindeydim. Kendisini selektörle uyardığım için yolun sağ tarafına çekilir düşüncesi ile şeridimi değiştirmedim. Daha sonra adama doğru yaklaştığımda bu şahıs kendisini yolun soluna doğru attı. Ben de çarpmak zorunda kaldım. Ben olay öncesinde kornaya bastım. Ancak bu şahıs geri çekilmedi ve kazayı önleyemedim” şeklindeki savunması dikkate alındığında, sanığın görüşü açık refüj üzerinde, aydınlatma lambası olan çevre yolunda seyri sırasında yayayı yol ortasında gördüğü halde, müteyakkız seyretmediği, etkili fren ve direksiyon tedbirine başvurmadığı, bu haliyle tali kusurlu olduğunun kabulü gerektiği anlaşılmakla, sanığın atılı suçtan mahkumiyeti yerine isabetsiz bilirkişi raporuna dayanılarak beraatine karar verilmesi,
+Kanuna aykırı olup, katılan vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu sebepten dolayı 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince isteme aykırı olarak BOZULMASINA, 14/01/2016 tarihinde oybirliğiyle karar verildi.
