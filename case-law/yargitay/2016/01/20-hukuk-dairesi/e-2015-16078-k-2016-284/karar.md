@@ -1,0 +1,11 @@
+20. Hukuk Dairesi 2015/16078 E. , 2016/284 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasında görülen dava sırasında davacı tarafından reddi hâkim yoluna başvurulmuştur.
+Ret talebini inceleyen merci tarafından verilen kararın Yargıtayca incelenmesi davacı vekili tarafından istenilmiş olmakla, gereği düşünüldü:
+
+K A R A R
+
+Mahkeme hükmü davalı vekiline 24.07.2015 tarihinde "Aynı adreste birlikte çalışan daimi çalışan ...'ye" tebliğ edilmiş, temyiz dilekçesi ise, 6100 sayılı Kanunun geçici 3. maddesi atfıyla HUMK’nın 36/A maddesinde öngörülen (7) günlük yasal süre geçirildikten sonra davalı vekili tarafından 25.08.2015 havale tarihli dilekçe ile aynı gün temyiz harcı yatırılmak suretiyle verilmiştir. Hâkimin reddi taleplerinin acele işlerden olup adli tatil içinde de sürelerin işleyeceği gözönünde bulundurularak süresinden sonra yapılan temyiz istemleri hakkında mahkemece bir karar verilebileceği gibi, 01.06.1990 gün ve 3/4 sayılı İnançları Birleştirme Kararı uyarınca Yargıtayca da bu yolda karar verilebileceği ve süresinden sonra temyiz isteminde bulunulduğundan temyiz dilekçesinin reddi gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle; davacı vekilinin temyiz dilekçesinin süre yönünden REDDİNE, temyiz harcının istek halinde iadesine 14/01/2016 günü oy birliği ile karar verildi.
