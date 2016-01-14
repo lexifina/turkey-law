@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2015/13023 E. , 2016/324 K.
+
+"İçtihat Metni"Yaralama suçundan mağdur sanıklar ..., ... ve ...'in yapılan yargılanmaları sırasında; ... Ağır Ceza Mahkemesiyle ... Sulh Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve ... Sulh Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... Ağır Ceza Mahkemesinin 18/02/2014 gün ve 2014/23 E. 2014/23 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 14/01/2016 tarihinde oybirliğiyle karar verildi.
