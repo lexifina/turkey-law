@@ -1,0 +1,12 @@
+18. Hukuk Dairesi 2015/6164 E. , 2016/440 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Dava dilekçesinde, ... İli ... İlçesi ... Mahallesi 2314 ada 33 parsel sayılı taşınmazın kamulaştırmasız el koyma nedenine dayalı olarak bedelinin faiz ve masraflarla birlikte davalı taraftan tahsili istenilmiştir. Mahkemece davanın kabulüne karar verilmiş, hüküm davalı vekili tarafından temyiz edilmiştir.
+
+Y A R G I T A Y K A R A R I
+
+Temyiz isteminin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+Dosyadaki yazılara, kararın dayandığı kanıtlarla yasal gerektirici nedenlere ve özellikle kanıtların takdirinde bir isabetsizlik görülmemesine göre sair temyiz itirazları yerinde değildir.
+Ancak;
+2942 Sayılı Kamulaştırma Kanununun 6487 sayılı Kanunla değiştirilen Geçici 6.maddesinin onikinci ve onüçüncü fıkraları 13.03.2015 tarihli Resmi Gazete'de yayımlanan Anayasa Mahkemesinin 13.11.2014 tarih, 2013/95 ve 2014/176 sayılı kararıyla iptal edildiğinden; 04.11.1983 tarihinden sonra el atılan taşınmazlar yönünden, kamulaştırmasız el atma nedeniyle açılan davalarda, mahkeme ve icra harçları ile her türlü vekalet ücretinin nispi olarak uygulanması gerekmekte olup, davalı idare vekilinin temyiz talebine göre yapılan değerlendirmede maktu harca hükmedilmesi doğru değil ise de, bu yanılgıların giderilmesi yeniden yargılama yapılmasını gerektirmediğinden gerekçeli kararın hüküm fıkrasının (4) numaralı fıkrasının birinci satırında yer alan “peşin alınan harcın mahsubu ile başkaca harç alınmasına yer olmadığına, davacılar tarafından sarfedilen 79 TL harç (peşin+ıslah) ile harç dışında kalan” ibareleri ile aynı fıkranın üçüncü satırında yer alan “1.254,00 TL” ibaresinin metinden çıkartılarak sırasıyla yerlerine “Harçlar Kanunu gereğince alınması gereken 1.854,53 TL harçtan, davacı tarafından yatırılan peşin ve ıslah harcı toplamı 50,40 TL harcın mahsubu ile bakiye 1.804,13 TL harcın davalıdan tahsili ile Hazineye irad kaydına, davacılar tarafından yatırılan 50,40 TL peşin ve ıslah harcı ile 25,20 TL başvurma ve 3,80 TL vekalet harcı” ibareleri ve “1.333,40 TL” ibarelerinin yazılması suretiyle 6100 sayılı HMK.ya 6217 sayılı Kanunla eklenen Geçici 3. madde gözetilerek HUMK.nun 438. maddesi uyarınca hükmün düzeltilmesine ve düzeltilmiş bu şekli ile ONANMASINA, temyiz peşin harcının istek halinde temyiz edene iadesine, işbu kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere 14.01.2016 gününde oybirliğiyle karar verildi.
