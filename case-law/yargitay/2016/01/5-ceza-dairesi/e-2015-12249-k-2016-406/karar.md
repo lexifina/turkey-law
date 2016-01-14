@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2015/12249 E. , 2016/406 K.
+
+"İçtihat Metni"Nitelikli yağma suçundan sanıklar ... ve ...'nin yapılan yargılanmaları sırasında; Kırıkhan Ağır Ceza Mahkemesiyle Hatay 2. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Kırıkhan Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Hatay 2. Ağır Ceza Mahkemesinin 04/08/2015 gün ve 2015/265 E. 2015/205 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 14/01/2016 tarihinde oybirliğiyle karar verildi.
