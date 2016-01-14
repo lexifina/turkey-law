@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2015/13037 E. , 2016/322 K.
+
+"İçtihat Metni" 2313 sayılı Kanuna aykırılık ve uyuşturucu veya uyarıcı madde imal ve ticareti suçlarından sanıklar ... ile ...'ın yapılan yargılanmaları sırasında; ... Ağır Ceza Mahkemesiyle ... Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve... Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... Ağır Ceza Mahkemesinin 13/11/2015 gün ve 2015/334 E. 2015/330 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 14/01/2016 tarihinde oybirliğiyle karar verildi.
