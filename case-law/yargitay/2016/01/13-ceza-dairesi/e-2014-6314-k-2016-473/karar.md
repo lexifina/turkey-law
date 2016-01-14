@@ -1,0 +1,13 @@
+13. Ceza Dairesi 2014/6314 E. , 2016/473 K.
+
+"İçtihat Metni"Tebliğname No : 2 - 2013/231984
+MAHKEMESİ : İstanbul Anadolu 24. Asliye Ceza Mahkemesi
+TARİHİ : 11/04/2013
+NUMARASI : 2011/231 (E) ve 2013/191 (K)
+SUÇ : Karşılıksız yararlanma
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+1-Sanık M.. B.. hakkında; 5271 sayılı CMK'nın 147.ve 191.maddelerine uygun şekilde, iddianame okunmadan ve hakları hatırlatılıp sorgusu yapılmadan yazılı şekilde karar verilmesi,
+2-Sanık hakkında kuruma abone olmadan sayaçtan geçirmek suretiyle elektrik- kullandığına dair kaçak elektrik tespit tutanağının düzenlenmesi karşısında; sanığın meskeninde kullanılan elektrik sayacının tüketimi eksik gösterip göstermediği veya sayaca tüketim miktarının belirlenmesini engelleyecek şekilde müdahale edilip edilmediğinin tespit edilebilmesi için kuruma kaydı bulunmayan sayacın kullanıcı tarafından istenildiği zaman değiştirilmesinin mümkün olduğu da dikkate alınarak; sanığın suça konu yerde ne kadar süredir oturduğunun ve kaçak ya da usulsüz kullanımın ne zaman başladığının kesin olarak saptanması, sanık suça konu yerde halen oturmakta ise keşif yapılıp kurulu güç belirlenmek suretiyle; oturmuyor ise tespit tutanağında belirtilen devreden geçen akım miktarına göre yine tespit tutanağında belirtilen endeks değerinin uyumlu olup olmadığı ve usulsüz kullanım bedeli konusunda teknik bilirkişiden rapor alınmadan eksik inceleme ve araştırma ile uygulama yapılması,
+3-Alınan bilirkişi raporu sonucunda, sanığın karşılıksız yararlanma kastıyla hareket ettiğinin tespiti halinde, 02.07.2012 tarihinde kabul edilerek, 28344 sayılı Resmi Gazetede yayımlanan ve 05.07.2012 tarihinde yürürlüğe giren 6352 sayılı Yargı Hizmetlerinin Etkinleştirilmesi Amacıyla Bazı Kanunlarda Değişiklik Yapılması Ve Basın Yoluyla İşlenen Suçlara İlişkin Dava Ve Cezaların Ertelenmesi Hakkında Kanunun Geçici 2. maddesinin l. fıkrası uyarınca aynı maddenin 2. fıkrası gereğince, şikayetçi kurumun zararını tazmin etmesi halinde sanık hakkında ceza verilmesine yer olmadığına karar verilmesi gerektiği gözetilerek, sanığın kurumun zararını giderip gidermediği sorularak, gidermediğinin tespiti halinde, “bilirkişi tarafından tespit edilecek normal tarifeye göre vergiler dahil, cezasız kaçak kullanım bedeline ilişkin zararı gidermesi halinde 6352 sayılı Yasının Geçici 2/2 maddesi gereğince hakkında ceza verilmesine yer olmadığına karar verileceğine” dair bildirimde bulunularak sonucuna göre karar verilmesi gerektiğinin düşünülmemesi,
+Bozmayı gerektirmiş, katılan vekilinin temyiz itirazları bu bakımdan yerinde görülmüş olduğundan, hükmün açıklanan nedenle tebliğnameye uygun olarak BOZULMASINA, 14.01.2016 gününde oy birliğiyle karar verildi.
