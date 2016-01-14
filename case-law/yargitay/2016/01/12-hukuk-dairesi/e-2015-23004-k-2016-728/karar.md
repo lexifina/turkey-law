@@ -1,0 +1,10 @@
+12. Hukuk Dairesi 2015/23004 E. , 2016/728 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki alacaklı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+Alacaklı tarafından borçlu hakkında çeke dayalı olarak kambiyo senetlerine özgü haciz yolu ile takibe karşı borçlu icra mahkemesine başvurusunda, kendisinin de ortağı olduğu adi ortaklığın araçları üzerine haciz konulduğunu, haciz konan araçların adi ortaklığa ait olduğunu ileri sürerek haczin kaldırılmasını talep ettiği, mahkemece şikayetin kabulüne ve hacizlerin kaldırılmasına karar verildiği görülmektedir.
+6098 sayılı Türk Borçlar Kanunu'nun 638/1. maddesinde; "Ortaklık için edinilen veya ortaklığa devredilen şeyler, alacaklar ve ayni haklar, ortaklık sözleşmesi çerçevesinde elbirliği hâlinde bütün ortaklara ait olur" hükmü mevcuttur. Bu hükme göre adi ortaklık mallarının üzerinde, adi ortaklığı oluşturan gerçek ve tüzel kişilerin elbirliği ile mülkiyet hakları bulunmaktadır. Herhangi bir şeyin tamamının veya hissesinin üzerinde adi ortaklığın mülkiyetinin var olabilmesi için, bu şeyin adi ortaklık adına kayıtlı olması gerekmektedir.
+Takip dosyasının incelenmesinde; borçlunun hissesinin bulunduğu araçlar üzerine haciz konulduğu, haciz uygulanan hissenin adi ortaklık adına değil, borçlu şirket adına kayıtlı olduğu anlaşılmaktadır. Bu durumda haciz konan araçların adi ortaklık adına kayıtlı olduğundan bahsedilemez.
+O halde mahkemece, haciz konulan araçlar adi ortaklık adına kayıtlı olmadığından şikayetin reddi gerekirken, yazılı şekilde hüküm tesisi isabetsizdir.
+SONUÇ : Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 14.01.2016 gününde oybirliğiyle karar verildi.
