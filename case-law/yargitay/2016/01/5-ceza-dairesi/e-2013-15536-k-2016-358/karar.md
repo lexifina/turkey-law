@@ -1,0 +1,13 @@
+5. Ceza Dairesi 2013/15536 E. , 2016/358 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Zimmet ve görevi kötüye kullanma
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Anayasa Mahkemesinin 24/11/2015 gün ve 29542 sayılı Resmi Gazete'de yayımlanan 08/10/2015 tarihli ve 2014/140 Esas, 2015/85 Karar sayılı TCK'nın 53/1. maddesinde yer alan bazı ibarelerin iptaline ilişkin kararının infaz aşamasında nazara alınması mümkün görüldüğünden bozma sebebi yapılmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya içeriğine göre yerinde görülmeyen sair temyiz itirazlarının reddine,
+Ancak;
+Sanık hakkında mahkumiyet hükmü kurulmuş olduğu halde yargılama sırasında kendisini vekille temsil ettiren katılan lehine Avukatlık Asgari Ücret Tarifesi gereğince vekalet ücretine hükmedilmemesi,
+5237 sayılı TCK'nın 53/1-a maddesindeki yetkiyi kötüye kullanmak suretiyle atılı suçu işlediği kabul edilen sanık hakkında aynı Kanunun 53/5. madde ve fıkrası gereğince, cezanın infazından sonra başlamak üzere, hükmolunan cezanın yarısından bir katına kadar bu hak ve yetkinin kullanılmasının yasaklanmasına karar verilmesi gerektiğinin gözetilmemesi,
+Kanuna aykırı, katılan vekili, O yer C.Savcısı ve sanık müdafiin temyiz itirazları bu itibarla yerinde görüldüğünden hükümlerin 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK'nın 321. maddesi uyarınca BOZULMASINA, ancak bu cihetin yeniden duruşma yapılmaksızın aynı Kanunun 322. maddesine göre düzeltilmesi mümkün bulunduğundan hüküm fıkrasına "Katılan kendisini vekil ile temsil ettirdiğinden hüküm tarihindeki Avukatlık Asgari Ücret Tarifesi'ne göre takdir edilen 2.200,00 TL vekalet ücretinin sanıktan alınarak katılana verilmesine", ayrıca mahkemenin alt sınırdan ceza tayinine yönelik takdiri de gözetilerek zimmet ve görevi kötüye kullanma suçlarından kurulan hükümlere sırasıyla “suçun 5237 sayılı Yasanın 53/1-a maddesindeki yetkinin kötüye kullanılması suretiyle işlenmesi nedeniyle anılan Yasanın 53/5. maddesi uyarınca takdiren 1 yıl 15 gün süreyle cezanın infazından sonra işlemek üzere 53/1-a maddesinde sayılan hak ve yetkileri kullanmaktan yasaklanmasına” ile "TCK'nın 53/1-a maddesindeki yetkiyi kötüye kullanmak suretiyle atılı suçu işleyen sanığın aynı Yasanın 53/5. maddesi gereğince cezanın infazından sonra başlamak üzere, 94 gün süreyle bu hak ve yetkileri kullanmaktan yasaklanmasına" ibarelerinin eklenmesi suretiyle, sair yönleri usul ve kanuna uygun olan hükümlerin DÜZELTİLEREK ONANMASINA, 14/01/2016 tarihinde oybirliğiyle karar verildi.
