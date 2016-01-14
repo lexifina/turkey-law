@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2015/13021 E. , 2016/325 K.
+
+"İçtihat Metni"Tehdit ve hakaret suçlarından sanıklar ... ve ...'ın yapılan yargılanmaları sırasında; ... Ağır Ceza Mahkemesiyle ... Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve ... Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... Asliye Ceza Mahkemesinin 30/12/2013 gün ve 2013/633 E. 2013/741 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 14/01/2016 tarihinde oybirliğiyle karar verildi.
