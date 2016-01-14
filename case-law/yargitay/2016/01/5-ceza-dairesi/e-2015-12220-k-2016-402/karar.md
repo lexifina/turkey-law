@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2015/12220 E. , 2016/402 K.
+
+"İçtihat Metni"5607 sayılı Yasaya muhalefet suçundan sanıklar ... ve ...'ın yapılan yargılanmaları sırasında; Nusaybin 1. Asliye Ceza Mahkemesiyle Gebze 1. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Nusaybin 1. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Gebze 1. Asliye Ceza Mahkemesinin 21/05/2014 gün ve 2014/512 E. 2014/421 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 14/01/2016 tarihinde oybirliğiyle karar verildi.
