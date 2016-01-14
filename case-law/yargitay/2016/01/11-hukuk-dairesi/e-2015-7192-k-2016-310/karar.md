@@ -1,0 +1,13 @@
+11. Hukuk Dairesi 2015/7192 E. , 2016/310 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :TİCARET MAHKEMESİ
+
+Taraflar arasında görülen davada ... Asliye Ticaret Mahkemesi’nce verilen 24/06/2014 gün ve 2013/724-2014/315 sayılı kararı onayan Daire’nin 27/02/2015 gün ve 2014/16882-2015/2676 sayılı kararı aleyhinde davalı şirket temsilcisi tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği görüşülüp düşünüldü:
+Davacı vekili, davalı şirketin 26.12.2012 tarihinde yapılan genel kurulunda, yönetim kurulu üyesi olarak müvekkili ile birlikte ... ve ,,,,isimli kişilerin seçildiğini, şirket yönetim kurulu üyesi olarak seçilen ....'ın 31.12.2012 tarihinde sahte bir yönetim kurulu toplantısı yaparak bütün üyeler hazırmış gibi gösterip kendisinin yönetim kurulu başkanı ve genel müdür, kardeşi ....'ın ise yönetim kurulu başkan yardımcısı olduğuna ilişkin karar aldığını, bu kararın altında müvekkilinin de toplantıya katıldığına ancak imzadan imtina ettiğine dair kayıt düşüldüğünü, oysa müvekkilinin böyle bir toplantıya katılmadığını, daha sonra da 28.01.2013 tarihinde yönetim kurulunun iki kişi ile toplanarak bazı kararlar aldığını, şirket anasözleşmesinin 12. maddesi uyarınca yönetim kurulu toplantı nisabının, yönetim kurulu üyelerinin yarısından 1 fazla olduğunu, bu durumda toplantı nisabının mecburen 3 kişi olması gerektiğini ve toplantı nisabı sağlanmadan alınan kararların batıl bulunduğunu ileri sürerek, davalı şirketin 31.12.2012 ve 28.01.2013 tarihli yönetim kurulu kararları ile 2013 yılında alınan tüm yönetim kurulu kararlarının batıl olduğunun tespitine karar verilmesini talep ve dava etmiştir.
+Davalı temsilcileri, davanın reddini istemiştir.
+Mahkemece, davanın kısmen kabulüne dair verilen karar davalı şirket temsilcisinin temyizi üzerine Dairemizce onanmıştır.
+Davalı şirket temsilcisi bu kez karar düzeltme isteminde bulunmuştur.
+Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre, davalı şirket temsilcisinin HUMK’nın 440. maddesinde sayılan hallerden hiçbirisini ihtiva etmeyen karar düzeltme isteğinin reddi gerekir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davalı şirket temsilcisinin karar düzeltme isteğinin HUMK’nın 442. maddesi gereğince REDDİNE, aşağıda yazılı bakiye 33,10 TL karar düzeltme harcının ve 3506 sayılı Yasa ile değiştirilen HUMK'nın 442/3. maddesi hükmü uyarınca takdiren 265,00 TL para cezasının karar düzeltilmesini isteyenden alınarak Hazine'ye gelir kaydedilmesine, 14/01/2016 tarihinde oybirliğiyle karar verildi.
