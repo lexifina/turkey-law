@@ -1,0 +1,13 @@
+21. Ceza Dairesi 2015/5875 E. , 2016/260 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : Mahkumiyet
+
+Yapılan duruşmaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma neticelerine uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre sanığın yerinde görülmeyen sair temyiz itirazlarının reddine;
+Ancak:
+1-) 5237 sayılı TCK'nun 61. maddesi uyarınca hakim somut olayda; suçun işleniş biçimini, suçun işlenmesinde kullanılan araçları, suçun işlendiği zaman ve yeri, suçun konusunun önem ve değerini, meydana gelen zarar veya tehlikenin ağırlığını, failin kast veya taksire dayalı kusurunun ağırlığını ve failin güttüğü amaç ve saiki göz önünde bulundurarak, işlenen suçun kanunî tanımında öngörülen cezanın alt ve üst sınırı arasında temel cezayı belirler. Aynı yasanın “Adalet ve kanun önünde eşitlik ilkesi” başlıklı 3/1. maddesi uyarınca suç işleyen kişi hakkında işlenen fiilin ağırlığıyla orantılı ceza ve güvenlik tedbirine hükmolunur. Bu itibarla; kanunda öngörülen alt ve üst sınır arasında temel cezayı belirlemek hâkimin takdir ve değerlendirme yetkisi içindedir, ancak Anayasanın 141, 5271 sayılı CMK'nun 34, 230 ve 289. maddeleri uyarınca hükümde bu takdirin denetime olanak sağlayacak biçimde, hak ve nesafet kurallarına uygun, dosya içeriği ile uyumlu yasal ve yeterli gerekçesinin gösterilmesi zorunludur. Yasa metinlerdeki ifadelerin tekrarı bu metinlerdeki genel nitelikli ölçütler somut olaya ve faile özgülenmediği müddetçe yeterli bir gerekçe değildir.
+Bu açıklamalar ışığında somut olay değerlendirildiğinde; mahalle muhtarına sahte olarak düzenlettirdiği nüfus cüzdanı talep belgesini, ibraz ederek nüfus müdürlüğünden sahte nüfus cüzdanını alma şeklinde gerçekleşen olayda, daha makul bir temel ceza belirlenmesi yerine sanık hakkında yasal ve yeterli olmayan gerekçe ile orantılılık ilkesini zedeleyecek şekilde fazla ceza verilmesi,
+2-)Sanığın temin ettiği sahte nüfus cüzdanı talep belgesi ile ...Nüfus Müdürlüğünden nüfus cüzdanı çıkartıp kullandığının iddia ve kabul olunması karşısında, hakkında TCK'nun 43. maddesinin uygulanmaması,
+3-)T.C. Anayasa Mahkemesi'nin, TCK’nın 53. maddesine ilişkin olan, 2014/140 Esas ve 2015/85 Karar sayılı iptal kararının 24.11.2015 gün ve 29542 sayılı Resmi Gazetede yayımlanmış olmasından kaynaklanan zorunluluk,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca isteme aykırı olarak BOZULMASINA, CMUK'nun 326/son maddesinin gözetilmesine, 14.01.2016 gününde oybirliği ile karar verildi.
