@@ -1,0 +1,13 @@
+14. Hukuk Dairesi 2015/7678 E. , 2016/376 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacılar vekili tarafından, davalı aleyhine 07.05.2014 gününde verilen dilekçe ile mirasın hükmen reddi istenmesi üzerine yapılan duruşma sonunda; davanın reddine dair verilen 31.12.2014 günlü hükmün Yargıtayca incelenmesi davacılar vekili tarafından istenilmekle süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+K A R A R
+Davacılar vekili, müvekkillerinin murisi ...'un 15.11.2013 tarihinde öldüğünü, ölüm tarihinde terekesinin borca batık olduğunu açıklayarak mirasın hükmen reddini istemiştir.
+Davalı vekili, davanın reddini savunmuştur.
+Mahkemece, mirasçılar tarafından mirası kabul anlamına gelecek davranışlarda bulunulduğu gerekçesiyle davanın reddine karar verilmiştir.
+Hüküm, davacılar vekili tarafından temyiz edilmiştir.
+Dava, terekenin borca batık olduğunun tespiti hukuksal nedenine dayalı olarak 4721 sayılı Türk Medeni Kanununun 605/2 maddesi gereğince açılan mirasın hükmen reddi istemine ilişkindir. Ölüm tarihinde mirasbırakanın ödemeden aczi açıkça belli veya resmen tespit edilmiş ise, miras reddedilmiş sayılır (TMK m. 605/2). Bu maddeye dayanan talepler süreye tabi olmayıp, mirasçıların iyi niyetli ya da kötü niyetli olmalarının bir önemi bulunmamaktadır. Mirasbırakanın ödemeden aczi ölüm tarihine göre belirlenir. Ölüm tarihi itibariyle, mirasbırakanın tüm malvarlığı terekenin aktifini, tüm borçları ise terekenin pasifini oluşturur. Terekenin pasifinin aktifinden fazla olması; terekenin ödemeden aczini ve dolayısıyla da terekenin borca batık olduğunu gösterir. Mirasçılar Türk Medeni Kanununun 610/2 maddesinde yazılı eylemlerde bulunmadıkça yani zımnen mirası kabul etmiş duruma düşmüş olmadıkça, her zaman terekenin borca batık olduğunun tespitini isteyebilirler.
+Somut olaya gelince; murisin kredi borcundan dolayı sağlığında yaptırdığı hayat sigortasının ödenmesine ilişkin yapılan başvuru murisin sigorta poliçesinin akti sırasında doğru beyanda bulunmadığı sebebiyle reddedilmiş, davacılara bir ödeme yapılmamıştır. O halde davacıların terekeyi kendilerine mal ettikleri söylenemez. Davanın esası hakkında bir karar verilmesi gerekirken yazılı gerekçeyle davanın reddine karar verilmesi doğru görülmemiş, bu sebeple hükmün bozulması gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle davacılar vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA, peşin harcın istek halinde yatırana iadesine, kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere, 14.01.2016 tarihinde oybirliği ile karar verildi.
