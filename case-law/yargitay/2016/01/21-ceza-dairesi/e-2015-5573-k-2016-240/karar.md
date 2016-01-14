@@ -1,0 +1,9 @@
+21. Ceza Dairesi 2015/5573 E. , 2016/240 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgenin düzenlenmesinde yalan beyan
+HÜKÜM : Mahkumiyet
+
+7201 sayılı Tebligat Kanununun 10. maddesi uyarınca “tebligat, tebliğ yapılacak şahsa bilinen en son adresine yapılır” hükmü ile 6099 sayılı Kanunla yapılan değişiklik sonucunda anılan maddeye eklenen “bilinen en son adresin tebligata elverişli olmadığının anlaşılması veya tebligat yapılamaması halinde, muhatabın adres kayıt sisteminde bulunan yerleşim yeri adresi, bilinen en son adresi olarak kabul edilir ve tebligat buraya yapılır” ek fıkra hükmüne aykırı olarak, sanığın, sorgusunda bildirdiği adresine herhangi bir tebligat yapılmadan başka bir adrese gönderilen tebligatın iade edilmesi üzerine doğrudan mernis adresine anılan Yasanın 21/2. maddesine göre yapılan tebliğ işlemi geçersiz olduğundan, sanığın öğrenme üzerine temyiz isteminin süresinde olduğunun kabulü ile yapılan incelemede;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma neticelerine uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre sanığın yerinde görülmeyen sair temyiz itirazlarının reddiyle,
+T.C. Anayasa Mahkemesi'nin, TCK'nın 53. maddesine ilişkin olan, 2014/140 Esas ve 2015/85 Karar sayılı iptal kararının, 24.11.2015 gün ve 29542 sayılı Resmi Gazetede yayımlanmış olmasından kaynaklanan zorunluluk nedeniyle; "TCK'nın 53. maddesinin uygulanmasına ilişkin olan tüm kısımların" hükümden çıkartılması ile yerine "TCK'nın 53.maddesinin Anayasa Mahkemesi'nin 2014/140 Esas ve 2015/85 Karar sayılı iptal kararı da gözetilmek suretiyle uygulanmasına" ibaresi eklenmek suretiyle sair yönleri usul ve yasaya uygun olan hükmün isteme kısmen uygun olarak DÜZELTİLEREK ONANMASINA,14.01.2016 gününde oybirliği ile karar verildi.
