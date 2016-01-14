@@ -1,0 +1,10 @@
+21. Ceza Dairesi 2015/5668 E. , 2016/291 K.
+
+"İçtihat Metni"Tebliğname No : 11 - 2012/120279
+MAHKEMESİ : İstanbul(Kapatılan) 22. Sulh Ceza Mahkemesi
+TARİHİ : 26/01/2012
+NUMARASI : 2010/2373 (E) ve 2012/34 (K)
+SUÇ : Resmi belgenin düzenlenmesinde yalan beyan
+
+Kamu görevlisinin görevi nedeniyle resmi belge düzenlediği sırada yalan beyanda bulunulması halinde TCK’nun 206. maddesinin uygulanacağı, resmi belge düzenlenmesi sırasında olmayıp da kamu görevinin gereği gibi yerine getirilebilmesi için, kamu görevlisinin göreviyle bağlantılı olarak sorması durumunda, kimliği hakkında gerçeğe aykırı beyanda bulunulması veya kimlik ve adresle ilgili bilgi vermekten kaçınılması halinde Kabahatler Kanunu'nun 40/1. maddesi uyarınca idari para cezası verileceği cihetle; sanığın, şüphe üzerine kimliği sorulduğunda kendisini .............. olarak tanıttığı, yapılan sorgulamada ........... .. olduğunun tespit edildiği, herhangi bir tutanak düzenlenmeden önce gerçek kimliğini bildirdiği ve tutanağın gerçek kimlik bilgilerine göre tanzim edildiği anlaşılmakla; eyleminin 5326 sayılı Kabahatler Kanunu’nun 40. maddesinin birinci fıkrasına uygun bulunduğu, müsnet suçun unsurlarının oluşmadığı gözetilmeden yazılı şekilde hüküm kurulması,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, ancak sanığın lehine bulunan ve eylemine uyan 5326 sayılı Yasanın 40/1. maddesinde öngörülen idari para cezasının miktarına göre 5326 sayılı Kabahatler Kanununun 20/2-c maddesinde yazılı soruşturma zamanaşımının eylemin gerçekleştiği 02.10.2010 tarihinden temyiz inceleme tarihine kadar gerçekleştiği anlaşıldığından yeniden yargılama yapılmasını gerektirmeyen bu hususta CMUK'nun 322 ve Kabahatler Kanununun 24. maddesinin verdiği yetkiye dayanılarak karar verilmesi mümkün bulunduğundan Kabahatler Kanununun 20/1. maddesi uyarınca sanık hakkında İDARİ PARA CEZASI VERİLMESİNE YER OLMADIĞINA, 14.01.2016 gününde oybirliğiyle karar verildi.
