@@ -1,0 +1,6 @@
+4. Hukuk Dairesi 2015/15266 E. , 2016/410 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalı ...-.... aleyhine 19/01/2011 gününde verilen dilekçe ile maddi ve manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davalı .....'ne karşı açılan davada verilen red kararı ile davalı ...-.....'ye karşı açılan davada verilen maddi tazminatın kabulüne dair karar kesinleştiğinden yeniden karar verilmesine yer olmadığına, davacının davalı ...-.....'ye karşı açtığı manevi tazminat talebinin reddine dair verilen 15/09/2015 günlü kararın Yargıtay’ca incelenmesi davalı vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dosyadaki yazılara, mahkemece uyulan bozma kararı gereğince hüküm verilmiş olmasına ve bozmanın kapsamı dışında kalarak kesinleşmiş olan yönlere ilişkin temyiz itirazlarının incelenmesi olanağı bulunmamasına göre yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA ve aşağıda yazılı onama harcının davalıya yükletilmesine, peşin alınan harcın bundan mahsubuna 14/01/2016 gününde oybirliğiyle karar verildi.
