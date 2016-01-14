@@ -1,0 +1,12 @@
+11. Hukuk Dairesi 2015/4632 E. , 2016/285 K.
+
+"İçtihat Metni"
+.
+NUMARASI : 2010/11-2013/295
+Taraflar arasında görülen davada.. Anadolu 9. AMahkemesi'nce verilen 04/07/2013 gün ve 2010/11 - 2013/295 sayılı kararı bozan Daire'nin 20/11/2014 gün ve 2013/17605 - 2014/18066 sayılı kararı aleyhinde davacı vekili tarafından karar düzeltmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği de anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği konuşulup düşünüldü:
+Davacı vekili, davalının 14.04.2008 tarihinde müvekkili şirkete dışarıdan müdür olarak atandığını, şirket menfaatlerine aykırı işlere girişmesi, şirket işleri hakkında bilgi vermemesi, şirkete ait evrakları gizlemesi nedeniyle davalının 11.09.2009 tarihinde azledildiğini, azilnamenin 28.09.2009 tarihinde kendisine tebliğ edildiğini, daha sonra şirket hesapları üzerinde yapılan denetim üzerine davalının şirketin banka hesaplarından 304.028 TL'yi zimmetine geçirdiğinin tespit edildiğini ileri sürerek, şimdilik 50.000 TL'nin 28.09.2009 tarihinden itibaren işleyecek avans faiziyle birlikte davalıdan tahsilini talep ve dava etmiştir.
+Davalı, davanın reddini istemiştir.
+Mahkemece, davalı şirket müdürünün şirketin banka hesabından 304.028 TL'yi kendi hesabına aktardığı, bu parayı şirketin menfaatlerine uygun olarak kullandığını kanıtlayamadığı, bu paranın şirketin gizli sahibi olduğunu iddia edilen Oğuzhan Gökçe'nin belirlemeleri doğrultusunda kullanıldığı savunmasının yeterli olmadığı, zira anılan kişinin şirketle ilişkisinin kanıtlanamadığı gerekçesiyle, davanın kabulüne, 50.000 TL'nin dava tarihinden itibaren işleyecek avans faiziyle birlikte davalıdan tahsiline dair verilen karar davalı vekili tarafından temyizi üzerine Dairemizin 20/11/2014 tarihli kararı ile bozulmuştur.
+Davacı vekili karar düzeltme isteminde bulunmuştur.
+Yargıtay ilamında benimsenen gerektirici sebeplere göre, davacı vekilinin HUMK’nın 440. maddesinde sayılan hallerden hiçbirini ihtiva etmeyen karar düzeltme isteğinin reddi gerekir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacı vekilinin karar düzeltme isteğinin HUMK’nın 442. maddesi gereğince REDDİNE, aşağıda yazılı bakiye 3,20 TL karar düzeltme harcının ve 3506 sayılı Yasa ile değiştirilen HUMK'nın 442/3. maddesi hükmü uyarınca takdiren 265,00 TL para cezasının karar düzeltilmesini isteyenden alınarak hazineye gelir kaydedilmesine, 14/01/2016 tarihinde oybirliğiyle karar verildi.
