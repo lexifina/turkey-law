@@ -1,0 +1,28 @@
+17. Hukuk Dairesi 2015/18015 E. , 2016/363 K.
+
+"İçtihat Metni"
+MAHKEMESİ :...........Ticaret Mahkemesi
+
+Taraflar arasındaki itirazın iptali davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı görevsizlik nedeniyle davanın reddine dair verilen hükmün süresi içinde davacı vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+-K A R A R-
+Davacı vekili; davacı tarafından zorunlu mali sorumluluk sigorta poliçesi ile sigortalı davalının alkollü olarak tek taraflı trafik kazasına sebebiyet verdiğini, araçta yolcu olarak bulunan Melek Sezgin'in vefat ettiğini, belirterek Kalecik İcra Müdürlüğü'nün 2013/79 E sayılı dosyasına vaki itirazın iptalini talep etmiştir.
+Mahkemece, iddia ve toplanan delillere göre; tüketici mahkemelerinin görevli olduğu gerekçesi ile davanın reddine karar verilmiş; hüküm, davacı vekili tarafından temyiz edilmiştir.
+6102 sayılı Türk Ticaret Kanunu'nun 4. maddesinde mutlak ticari davalar “(1)Her iki tarafın da ticari işletmesiyle ilgili hususlardan doğan hukuk davaları (Ek ibare: 26/06/2012-6335 S.K./1.md.) ve çekişmesiz yargı işleri ile tarafların tacir olup olmadıklarına bakılmaksızın;
+A) Bu Kanunda,
+b) Türk Medenî Kanununun, rehin karşılığında ödünç verme işi ile uğraşanlar hakkındaki 962 ilâ 969 uncu maddelerinde,
+c) 11/1/2011 tarihli ve 6098 sayılı Türk Borçlar Kanununun malvarlığının veya işletmenin devralınması ile işletmelerin birleşmesi ve şekil değiştirmesi hakkındaki 202 ve 203, rekabet yasağına ilişkin 444 ve 447, yayın sözleşmesine dair 487 ilâ 501, kredi mektubu ve kredi emrini düzenleyen 515 ilâ 519, komisyon sözleşmesine ilişkin 532 ilâ 545, ticari temsilciler, ticari vekiller ve diğer tacir yardımcıları için öngörülmüş bulunan 547 ilâ 554, havale hakkındaki 555 ilâ 560, saklama sözleşmelerini düzenleyen 561 ilâ 580 inci maddelerinde,
+d) Fikrî mülkiyet hukukuna dair mevzuatta,
+e) Borsa, sergi, panayır ve pazarlar ile antrepo ve ticarete özgü diğer yerlere ilişkin özel hükümlerde,
+f) Bankalara, diğer kredi kuruluşlarına, finansal kurumlara ve ödünç para verme işlerine ilişkin düzenlemelerde, öngörülen hususlardan doğan hukuk davaları ticari dava (Ek ibare: 26/06/2012-6335 S.K./1.md.) ve ticari nitelikte çekişmesiz yargı işi sayılır. Ancak, herhangi bir ticari işletmeyi ilgilendirmeyen havale, vedia ve fikir ve sanat eserlerine ilişkin haklardan doğan davalar bundan istisnadır” şeklinde düzenlenmiştir.
+Bunun yanında TTK'nın 21. maddesi gereğince her iki tarafın tacir olması ve tarafların ticari işletmesi ile ilgili olan davalar, taraflardan birinin ticari işletmesiyle ilgili olması kaydıyla Borçlar Kanunu'nun havale hakkındaki 457-462 ve vedia hakkındaki 463-482. maddelerinde düzenlenen hususlardan doğan nispi nitelikteki ticari davalar yönünden de ticaret mahkemesi görevlidir.
+Türk Ticaret Kanunun 4. maddesinde, bu kanundan doğan hukuk "davalarının" ticari dava sayıldığı, aynı kanunun 5. maddesinin 2.fıkrasında, bir yerde ticaret mahkemesi varsa asliye hukuk mahkemesinin vazifesi içinde bulunan ve bu kanunun 4. maddesi hükmünce ticari sayılan "davalara", ticaret mahkemesinde bakılacağı hususları düzenlenmiştir.
+Türk Ticaret Kanunun 3. maddesi ise, ”Bu Kanunda düzenlenen hususlarla bir ticari işletmeyi ilgilendiren bütün işlem ve fiiller ticari işlerdendir” hükmünü içermektedir.
+Türk Ticaret Kanunu'nun 1401-1520. maddelerinde Sigorta Hukuku'nun düzenlendiği, 5684 sayılı Sigortacılık Kanunu'nun “zorunlu sigortalar” başlıklı 13. maddesinde de sorumluluk sigortalarına ilişkin düzenleme yer aldığı görülmektedir.
+Türk Ticaret Kanunun 1483 ve devamı maddelerinde “zorunlu sorumluluk sigortalar” düzenlenmiştir.
+Bir hukuki işlemin veya fiilin Türk Ticaret Kanun'u kapsamında kaldığının kabul edilmesi için yasanın amacı içerisinde yukarıda tanımları verilen bu kanunda düzenlenen hususlarla bir ticari işletmeyi ilgilendiren bir hukuki işlemin veya fiilin olması gerekir.
+28.11.2013 tarihli Resmi Gazete'de yayımlanan ve 28.05.2014 tarihinde yürürlüğe giren 6502 sayılı “Tüketicinin
+Korunması Hakkında Kanun”un (TKHK) 2. maddesinde Kanun'un kapsamı “bu Kanun, her türlü tüketici işlemi ile tüketiciye yönelik uygulamaları kapsar” şeklinde açıklanmıştır. Kanun'un “tanımlar” başlıklı 3. maddesinin (l) bendinde ise tüketici işlemi, “Mal veya hizmet piyasalarında kamu tüzel kişileri de dâhil olmak üzere ticari veya mesleki amaçlarla hareket eden veya onun adına ya da hesabına hareket eden gerçek veya tüzel kişiler ile tüketiciler arasında kurulan, eser, taşıma, simsarlık, sigorta, vekâlet, bankacılık ve benzeri sözleşmeler de dâhil olmak üzere her türlü sözleşme ve hukuki işlemi ifade eder” biçiminde tanımlanmıştır.
+6502 sayılı TKHK'nın 73. maddesi uyarınca tüketici işlemleri ile tüketiciye yönelik uygulamalardan doğacak uyuşmazlıklara ilişkin davalada tükecici mahkemesi görevli kılınmıştır. Bunun yanında Kanun'un 83. maddesinde de taraflardan birinin tükecinin oluşturduğu işlemler ile ilgili diğer kanunlarda düzenlene olmasının, bu işlemin tüketici işlemi sayılmasını ve bu Kanun'un görev ve yetkiye ilişkin hükümlerinin uygulanmasını engellemeyeceği belirtilmiştir.
+6502 sayılı TKHK'nın “Geçiş Hükümleri” başlıklı geçici maddenin 1. fıkrası ise “bu Kanunun yürürlüğe girdiği tarihten önce açılmış olan davalar açıldıkları mahkemelerde görülmeye devam eder” hükmünü içermektedir.
+Somut olayda; dava tarihi 16.01.2014'tür. Dava tarihi, 6502 sayılı TKHK'nın yürürlük tarihi olan 28.05.2014 tarihinden önce olduğuna göre, mahkemece yargılamaya devam edilmesi gerekirken görevsizlik kararı verilmiş olası isabetli olmamıştır.
+SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA, 14.01.2016 tarihinde oybirliği ile karar verildi.
