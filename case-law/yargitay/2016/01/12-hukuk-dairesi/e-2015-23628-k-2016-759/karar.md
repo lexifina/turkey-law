@@ -1,0 +1,13 @@
+12. Hukuk Dairesi 2015/23628 E. , 2016/759 K.
+
+"İçtihat Metni"MAHKEMESİ : İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki alacaklı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakim... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Alacaklı tarafından borçlu hakkında başlatılan genel haciz yolu ile ilamsız icra takibinde borçlu tarafından dosyaya yatırılan para alacaklıya ödendikten sonra icra müdürlüğünce İİK'nun 361. maddesi kapsamında ödenen paranın iadesine ilişkin tebliğ edilen muhtıra ve alınan kararın iptali istemiyle alacaklı tarafça şikayette bulunulmuş mahkemece şikayetin reddine karar verilmiştir.
+İİK.nun 361. maddesinde; “İcra dairelerince borçludan fazla para tahsil olunarak alacaklıya verildiği yahut yanlışlıkla bir tarafa para tediye olunduğu hesap neticesinde anlaşılırsa verilen para ayrıca hükme hacet kalmaksızın o kimseden geri alınır” hükmü düzenlenmiştir.
+Buna göre İİK.nun 361. maddesi gereğince, dosyaya yatırılan paranın ilgilisine geri verilebilmesi için, borçludan fazla para alınması veya taraflardan birine yanlışlıkla ödeme yapılması durumlarından birinin oluşması gerekir.
+Somut olayın incelenmesinde; düzenlenen örnek 7 ödeme emrinin 27.06.2013 tarihinde borçluya tebliğ edildiği, takibin durmadığı, 10.12.2013 ve 19.03.2014 tarihlerinde borçlu tarafından dosyaya toplam 22.788,90 TL yatırıldığı, bu arada usulsüz tebliğe ilişkin şikayetin.... İcra Mahkemesi'nin 2014/925 E. – 2015/238 K. sayılı kararı ile kabul edilerek tebliğ tarihinin 04.11.2013 olarak düzeltildiği anlaşılmıştır. Bu durumda takibin şeklen kesinleştiği düşüncesiyle borçlu tarafından paranın takip dosyasına yatırılmasından sonra alacaklıya ödeme yapıldığı, daha sonra borçlunun usulsüz tebligat şikayeti kabul edilerek ödeme emri tebliğ tarihinin düzeltildiği anlaşıldığına göre, alacaklıya fazladan ya da yanlışlıkla yapılan bir ödeme sözkonusu olmadığından İİK.nun 361.maddesinin olayda uygulama yeri bulunmamaktadır.
+O halde mahkemece şikayetin kabulü ile icra müdürlüğü işleminin iptaline karar verilmesi gerekirken yazılı gerekçeyle istemin reddi yönünde hüküm tesisi isabetsizdir.
+SONUÇ : Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 14/01/2016 gününde oybirliğiyle karar verildi.
+
+GB
