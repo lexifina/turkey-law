@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2015/3577 E. , 2016/459 K.
+
+"İçtihat Metni"Tebliğname no : 12 - 2014/270515
+Mahkemesi : Gaziosmanpaşa 1. Asliye Ceza Mahkemesi
+Tarihi : 29/05/2014
+Numarası : 2010/513 - 2014/658
+Suç : Taksirle öldürme
+
+Taksirle öldürme suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelendi gereği düşünüldü;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın bir nedene dayanmayan temyiz itirazlarının reddiyle, hükmün isteme uygun olarak ONANMASINA; 15.01.2016 tarihinde oybirliğiyle karar verildi.
