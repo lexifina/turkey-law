@@ -1,0 +1,13 @@
+10. Hukuk Dairesi 2014/20382 E. , 2016/11 K.
+
+"İçtihat Metni"
+
+Mahkemesi . Asliye Hukuk (İş) Mahkemesi
+
+Dava, rücuan tazminat istemine ilişkindir.
+Mahkemece, hükümde belirtilen gerekçelerle davanın kabulüne karar verilmiştir.
+Hükmün, davalı tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+1-Dosyadaki yazılara, toplanan delillere ve hükmün dayandığı gerektirici sebeplere göre, davalı vekilinin sair temyiz itirazlarının reddi gerekir.
+2-Davanın yasal dayanağı 506 sayılı Yasanın 26. maddesidir. Mahkemece, Anayasa Mahkemesi’nin, 21.03.2007 gün ve 26649 sayılı Resmi Gazetede yayınlanan 23.11.2006 gün ve E:2003/10, K:2006/106 sayılı kararı ile anılan maddedeki “…sigortalı veya hak sahibi kimselerin işverenden isteyebilecekleri miktarla sınırlı olmak üzere…” bölümünün Anayasaya aykırılık nedeniyle iptali sonrasında oluşan hukuki durum gözetilerek, gelirlerin ve sosyal yardım zammının ilk peşin sermaye değeri olan 67.026,28 TL. dikkate alınarak, kesinleşen davada %10 kusur karşılığının hüküm altına alındığı gözetilerek, gelirin peşin sermaye değeri yönünden, bakiye %50 kusur karşılığı 33.513,14 TL.’ye hükmedilmesi gerekirken, hatalı değerlendirme sonucu, gelirlerdeki artışlarda dahil gelirin ilk peşin sermaye değeri esas alınarak yazılı şekilde hüküm kurulması, usul ve yasaya aykırı olup bozma nedenidir.
+Ne var ki; bu aykırılığın giderilmesi yeniden yargılamayı gerektirmediğinden, karar bozulmamalı, 6100 sayılı Hukuk Muhakemeleri Kanununun Geçici 3. maddesi delaletiyle 1086 sayılı Hukuk Usulü Muhakemeleri Kanununun 438. maddesi uyarınca düzeltilerek onanmalıdır.
+SONUÇ: Hüküm fıkrasının ilk paragrafının ve devamındaki 1. bendinin silinerek yerine “1-Davanın kısmen kabulü ile gelirin ilk peşin sermaye değeri olan 33.513,14 TL.nin onay, 994,64 TL. geçici iş göremezlik ödeneği ve 17,35 TL. tedavi giderinin sarf ve tediye tarihlerinden itibaren işleyecek yasal faizi ile davalıdan alınarak davacıya verilmesine,” cümlesinin yazılmasına, 2. bentteki “2566,00” rakamlarının silinerek yerine “24.30 TL. başvuru harcı ile 2358.41” rakam ve sözcüklerinin yazılmasına, 3. bendin silinerek, yerine “3-Davacı tarafından yapılan 40,00 TL. yargılama giderinden kabul ret oranına göre takdiren 37,50 TL.sinin davalıdan alınarak davacıya verilmesine, bakiyesinin davacı üzerinde bırakılmasına,” sözcüklerinin yazılmasına, 5. bentteki “4431,96” rakamlarının silinerek yerine “4207,76” rakamlarının yazılmasına, ve hükmün bu şekliyle DÜZELTİLEREK ONANMASINA, aşağıda yazılı temyiz harcının davalıdan alınmasına, 18.01.2016 gününde oybirliğiyle karar verildi.
