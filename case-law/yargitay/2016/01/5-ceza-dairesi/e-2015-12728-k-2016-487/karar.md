@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2015/12728 E. , 2016/487 K.
+
+"İçtihat Metni"Dolandırıcılık suçundan sanıklar ... ve ...'ın yapılan yargılanmaları sırasında; Bakırköy 15. Ağır Ceza Mahkemesiyle Bakırköy 32. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine göre, yerinde görülmeyen Bakırköy 32. Asliye Ceza Mahkemesinin 30/10/2013 tarih ve 2013/516 Esas, 2013/749 Karar sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 18/01/2016 tarihinde oybirliğiyle karar verildi.
