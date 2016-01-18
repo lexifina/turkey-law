@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2015/7914 E. , 2016/308 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : Mahkumiyet
+
+Yapılan duruşmaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma neticelerine uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre sanığın yerinde görülmeyen sair temyiz itirazlarının reddine, ancak:
+Resmi belgede sahtecilik suçunun cezası, 765 sayılı TCK'nun 342/1. maddesinde 2 yıldan 8 yıla kadar ağır hapis, 5237 sayılı TCK'nun 204/1. maddesinde ise 2 yıldan 5 yıla kadar hapis olarak öngörülmesine karşın, temel cezanın alt sınırdan tayini halinde 5237 sayılı TCK'nun 53. maddesinde düzenlenen ve kasıtlı suçtan hapis cezasına mahkumiyetin kanuni sonucu olarak uygulanan güvenlik tedbirlerinin 765 sayılı TCK'nun da bulunmadığı, yine 647 sayılı Yasanın 6 ve 765 TCK'nun 95. maddesi gereğince denetim süresi içerisinde suç işlenmemesi halinde ertelenen mahkumiyetin vaki olmamış sayılacağı ve 5252 sayılı Yasa'nın 6. maddesi uyarınca kanunlarda öngörülen “ağır hapis” cezalarının “hapis” cezasına dönüştürüldüğü dikkate alınarak 5237 sayılı TCK'nun aleyhe sonuç doğurduğu gözetilmeden, cezanın üst sınırı itibariyle 5237 sayılı Yasa hükümlerinin lehe olduğundan bahisle yazılı şekilde hüküm kurulması,
+Yasaya aykırı ise de yeniden yargılama yapılmasını gerektirmeyen bu hususun 5320 sayılı Yasa'nın 8. maddesi uyarınca uygulanması gereken 1412 sayılı Yasa'nın 322. maddesi gereğince düzeltilmesi mümkün bulunduğundan; hüküm fıkrasından “5237 sayılı TCK'nun uygulanmasına ilişkin ibareleri çıkartılarak, yerlerine “765 sayılı Yasa'nın 342/1 ve 59/2 ile 647 sayılı Kanun'un 6. maddeleri” ibareleri yazılmak suretiyle eleştiri dışında sair yönleri usul ve yasaya uygun bulunan hükmün, DÜZELTİLEREK ONANMASINA, 18.01.2016 gününde oybirliği ile karar verildi.
