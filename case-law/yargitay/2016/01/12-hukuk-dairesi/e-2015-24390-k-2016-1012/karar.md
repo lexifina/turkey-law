@@ -1,0 +1,12 @@
+12. Hukuk Dairesi 2015/24390 E. , 2016/1012 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki borçlu tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Alacaklı tarafından çeke dayalı olarak kambiyo senetlerine mahsus haciz yoluyla ilamsız icra takibine başlandığı, takibin kesinleştiği, borçlunun zamanaşımı süresinin dolduğunu ileri sürerek takibin iptali, takibin iptalinin mümkün olmaması halinde icranın geri bırakılması talebiyle icra mahkemesine başvurduğu, mahkemece, dosyanın infaz edilmesi ve davanın konusuz kalması nedeniyle istemin reddine karar verildiği anlaşılmıştır.
+Borçlunun icra mahkemesine başvurusu takibin kesinleşmesinden sonraki döneme ilişkin zamanaşımı itirazı olup, yasal dayanağı İİK. nun 71.maddesidir.
+Somut olayda borçlu ...’ın 04.03.2015 tarihinde icra mahkemesine başvurduğu, dosya borcunun ise 10.04.2015 tarihinde icra kefili .... tarafından ödendiği görülmektedir.
+Açıkça şikayetten vazgeçilmeksizin, borcun cebri icra tehdidi altında ödenmesi şikayeti konusuz kılmaz. Her dava ve şikayet, davanın açıldığı (şikayetin yapıldığı) andaki şartlara göre değerlendirilir.(Hukuk Genel Kurulu’nun 2011/12-177 esas, 2011/300 karar sayılı 11.05.2011 tarihli kararı) Kaldı ki somut olayda icra takibine konu borç, şikayetçi borçlu tarafından değil, icra kefilince ödenmiştir.
+İcra kefili ....'ın, İİK'nun 106-110. maddeleri uyarınca süresinde satış istenilmediği gerekçesi ile haczin kaldırılması istemiyle ilgili olarak İcra Hukuk Mahkemesi'nin 25.03.2015 tarih, 2015/360 E.-2015/268 K. sayılı ilamı ile verilen karar, borçlunun zamanaşımı nedeniyle icranın geri bırakılması isteminin incelenmesine engel değildir.
+O halde, mahkemece, borçlunun zamanaşımı nedeniyle icranın geri bırakılması isteminin esası incelenerek oluşacak sonuca göre bir karar verilmesi gerekirken yazılı şekilde hüküm tesisi isabetsizdir.
+SONUÇ : Borçlunun temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 18/01/2016 gününde oybirliğiyle karar verildi.
